@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.38pt" height="186.46pt" viewBox="0 0 373.38 186.46">
 <!-- figure p2-13-ion-bars from figs/P2/p2-13-ion-bars.py, function ion_bars; fig:sea-ion-bars -->
-<metadata id="m3-figure">{"name": "p2-13-ion-bars", "source": "figs/P2/p2-13-ion-bars.py", "function": "ion_bars", "labels": ["fig:sea-ion-bars"], "sha256": "0f0f28a791fcc00a2cadd2af5bbe04064d9ed0c7de7fc1964cc013f2cdf1ca38", "kind": "graph", "alt": "Fifteen bars on a logarithmic axis, from chloride with 546 millimoles in a kilogram down to hydroxide and carbon dioxide with about a hundredth of a millimole. Chloride, sodium, magnesium, sulfate, calcium and potassium are over 10. Hydrogencarbonate has 1.7, boric acid 0.31, carbonate 0.24, borate 0.10; these are coloured."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-ion-bars", "source": "figs/P2/p2-13-ion-bars.py", "function": "ion_bars", "labels": ["fig:sea-ion-bars"], "sha256": "2f84d32fd661ba00b11a9a20433c5a7a1aa2d21b58b257d65717cfe688cfb1be", "kind": "graph", "alt": "Fifteen bars on a logarithmic axis, from chloride with 546 millimoles in a kilogram down to hydroxide and carbon dioxide with about a hundredth of a millimole. Chloride, sodium, magnesium, sulfate, calcium and potassium are over 10. Hydrogencarbonate has 1.7, boric acid 0.31, carbonate 0.24, borate 0.10; these are coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="181.82pt" viewBox="0 0 360.53 181.82">
 <!-- figure p2-13-hundred from figs/P2/p2-13-hundred.py, function hundred; fig:sea-hundred -->
-<metadata id="m3-figure">{"name": "p2-13-hundred", "source": "figs/P2/p2-13-hundred.py", "function": "hundred", "labels": ["fig:sea-hundred"], "sha256": "6408fadd57a201bcd8241601894ba799ef82135db70db4c540aaa496fd079ee8", "kind": "drawing", "alt": "A flow drawing. 100 carbon dioxide enter from the left and split into four streams, drawn to scale. 64 meet a carbonate ion and give 128 hydrogencarbonate. 28 meet a borate ion and give 28 hydrogencarbonate. 3 meet hydroxide and give 3. 5 stay carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-hundred", "source": "figs/P2/p2-13-hundred.py", "function": "hundred", "labels": ["fig:sea-hundred"], "sha256": "08b9e10a0727f9abdf7dc6947219595e63e59698a9d50b7042f44779e0e6d950", "kind": "drawing", "alt": "A flow drawing. 100 carbon dioxide enter from the left and split into four streams, drawn to scale. 64 meet a carbonate ion and give 128 hydrogencarbonate. 28 meet a borate ion and give 28 hydrogencarbonate. 3 meet hydroxide and give 3. 5 stay carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

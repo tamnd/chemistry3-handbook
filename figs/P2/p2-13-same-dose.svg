@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.66pt" height="164.15pt" viewBox="0 0 379.66 164.15">
 <!-- figure p2-13-same-dose from figs/P2/p2-13-same-dose.py, function same_dose; fig:sea-same-dose -->
-<metadata id="m3-figure">{"name": "p2-13-same-dose", "source": "figs/P2/p2-13-same-dose.py", "function": "same_dose", "labels": ["fig:sea-same-dose"], "sha256": "d2af4f89c870fc4e2b676c6d1ae2995e28205bb75ccb3041a25a371c2983f177", "kind": "graph", "alt": "The pH against the carbon dioxide added to one kilogram of water, from 0 to 50 micromoles. The curve of pure water falls at once from 7 to 5.7 at 10 micromoles and ends at 5.36. The line of sea water goes from 8.04 to 7.95 and looks level."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-same-dose", "source": "figs/P2/p2-13-same-dose.py", "function": "same_dose", "labels": ["fig:sea-same-dose"], "sha256": "cad1c1804e307c1ee9c6243b858e040ab75ed4bbe9b9eb3a1abf50fec41bd62e", "kind": "graph", "alt": "The pH against the carbon dioxide added to one kilogram of water, from 0 to 50 micromoles. The curve of pure water falls at once from 7 to 5.7 at 10 micromoles and ends at 5.36. The line of sea water goes from 8.04 to 7.95 and looks level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

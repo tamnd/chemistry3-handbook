@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.52pt" viewBox="0 0 378.07 127.52">
 <!-- figure p2-13-three-views-sea from figs/P2/p2-13-three-views-sea.py, function three_views_sea; fig:sea-three-views-sea -->
-<metadata id="m3-figure">{"name": "p2-13-three-views-sea", "source": "figs/P2/p2-13-three-views-sea.py", "function": "three_views_sea", "labels": ["fig:sea-three-views-sea"], "sha256": "5b3870475ac4f879ca74e31862b10c382ddc08070ce5c152eb9cc42176c382b9", "kind": "three-views", "alt": "Three panels. What you see: a shell in a glass of sea water, and nothing moves. What the particles do: on the surface of the solid, rows of calcium and carbonate ions; above it, single calcium and carbonate ions in the water, one leaves and one comes. What the symbols say: CaCO3 to Ca2+ and CO3 2-, both ways."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-three-views-sea", "source": "figs/P2/p2-13-three-views-sea.py", "function": "three_views_sea", "labels": ["fig:sea-three-views-sea"], "sha256": "b5cda31858df98fe7feaf2ed6d9d02b702f14a529ea7010ce6385fd7d7f24c99", "kind": "three-views", "alt": "Three panels. What you see: a shell in a glass of sea water, and nothing moves. What the particles do: on the surface of the solid, rows of calcium and carbonate ions; above it, single calcium and carbonate ions in the water, one leaves and one comes. What the symbols say: CaCO3 to Ca2+ and CO3 2-, both ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.28pt" height="119.79pt" viewBox="0 0 378.28 119.79">
 <!-- figure p2-13-salt-in-a-glass from figs/P2/p2-13-salt-in-a-glass.py, function salt_in_a_glass; fig:sea-salt-in-a-glass -->
-<metadata id="m3-figure">{"name": "p2-13-salt-in-a-glass", "source": "figs/P2/p2-13-salt-in-a-glass.py", "function": "salt_in_a_glass", "labels": ["fig:sea-salt-in-a-glass"], "sha256": "7844c1606e996c26c569299bc6765cea18e611377e9ce461621640a5aed5487f", "kind": "drawing", "alt": "Left: a full glass of sea water. An arrow leads to an empty glass with a heap of white salt beside it, 9.0 g. Right: a bar of these 9 grams, cut in proportion: chloride 4.96, sodium 2.76, sulfate 0.70, magnesium 0.33, calcium 0.11 and potassium 0.10 g. A thin line at the end, 0.06 g, is all the rest."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-salt-in-a-glass", "source": "figs/P2/p2-13-salt-in-a-glass.py", "function": "salt_in_a_glass", "labels": ["fig:sea-salt-in-a-glass"], "sha256": "9b0f5bfa727c91e3a614c60e927d4c97fab80e01f4591486e11e75a4598844dd", "kind": "drawing", "alt": "Left: a full glass of sea water. An arrow leads to an empty glass with a heap of white salt beside it, 9.0 g. Right: a bar of these 9 grams, cut in proportion: chloride 4.96, sodium 2.76, sulfate 0.70, magnesium 0.33, calcium 0.11 and potassium 0.10 g. A thin line at the end, 0.06 g, is all the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.03pt" height="146.24pt" viewBox="0 0 375.03 146.24">
 <!-- figure p2-13-opening from figs/P2/p2-13-opening.py, function opening; fig:sea-opening -->
-<metadata id="m3-figure">{"name": "p2-13-opening", "source": "figs/P2/p2-13-opening.py", "function": "opening", "labels": ["fig:sea-opening"], "sha256": "88b65dd6a1bd5d3e16354121005f31ed35e11d92a6fb3b43ebcb19a54f349ba1", "kind": "drawing", "alt": "Left: a glass of sea water with a small ribbed shell on its floor. Right: a graph of the pH of the surface water north of Hawaii from 1988 to 2023. 339 points make a band that goes up and down each year and falls from 8.11 to 8.04."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-opening", "source": "figs/P2/p2-13-opening.py", "function": "opening", "labels": ["fig:sea-opening"], "sha256": "4da76212510c57595e4bd747702b9aa1cb22e0c4657cbddd4e48115dc86c5a7a", "kind": "drawing", "alt": "Left: a glass of sea water with a small ribbed shell on its floor. Right: a graph of the pH of the surface water north of Hawaii from 1988 to 2023. 339 points make a band that goes up and down each year and falls from 8.11 to 8.04."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
