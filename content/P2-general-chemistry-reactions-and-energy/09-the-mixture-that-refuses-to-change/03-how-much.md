@@ -71,7 +71,7 @@ The capacity is a slope, so use it for small changes only. For large ones go bac
 ::: simulation sim:buf-titrate (The break in your own beaker) {sim=titrate}
 The program lets an acid or a base run into a beaker, and it writes the pH and the capacity on the way. The solid line of @fig:buf-duel-curves is `-acid ethanoic:0.20:0:4.76 -strong 0.10 -volume 100 -base -1 -to 12`. Here `-strong` is the sodium that came with the salt, and each millilitre from the burette brings one millimole of strong acid.
 
-- Put in more base than acid, with `-strong 0.15`. Guess first: does the break come sooner or later? Is the capacity at the start larger or smaller?
+- Let the program start with more base than acid, with `-strong 0.15`. Guess first: does the break come sooner or later? Is the capacity at the start larger or smaller?
 - Take ten times less of both partners, with `-acid ethanoic:0.02:0:4.76 -strong 0.01`. What happens to the pH at the start, and what to the break?
 - Take another pair with the same amounts, `-acid boric:0.20:0:9.24`. The start moves. Does the break move too?
 :::
