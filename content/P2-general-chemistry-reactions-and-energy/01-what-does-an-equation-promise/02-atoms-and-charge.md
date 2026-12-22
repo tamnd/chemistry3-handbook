@@ -77,7 +77,7 @@ The two sides of an equation must have the *same* charge. It does not have to be
 Now we can say what the word "balanced" means, and it has two halves:
 
 ::: definition def:eqp-balanced (A balanced equation)
-An equation is **balanced** when each element has the same number of atoms on both sides, and the charge is the same on both sides.
+In a **balanced equation** each element has the same number of atoms on both sides, and the charge is the same on both sides.
 :::
 
 You now have a full test for any equation, and it asks three things:

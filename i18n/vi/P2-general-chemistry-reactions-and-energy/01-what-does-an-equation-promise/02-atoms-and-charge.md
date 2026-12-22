@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử và điện tích
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/02-atoms-and-charge.md
-source_hash: b87fe45c
+source_hash: aea2ca4b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Hai vế của phương trình phải có điện tích *bằng nhau*. Điện t
 Giờ ta có thể nói rõ chữ "cân bằng" nghĩa là gì, và nó có hai nửa:
 
 ::: definition def:eqp-balanced (Phương trình cân bằng)
-Một phương trình là **cân bằng** khi mỗi nguyên tố có số nguyên tử ở hai vế bằng nhau, và điện tích ở hai vế bằng nhau.
+Trong một **phương trình cân bằng**, mỗi nguyên tố có số nguyên tử ở hai vế bằng nhau, và điện tích ở hai vế bằng nhau.
 :::
 
 Giờ bạn đã có một phép thử trọn vẹn cho mọi phương trình, gồm ba câu hỏi:
