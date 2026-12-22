@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.25pt" height="149.45pt" viewBox="0 0 291.25 149.45">
 <!-- figure f3-11-pcb-institutes from figs/F3/f3-11-pcb-institutes.py, function pcb; fig:man-pcb-institutes -->
-<metadata id="m3-figure">{"name": "f3-11-pcb-institutes", "source": "figs/F3/f3-11-pcb-institutes.py", "function": "pcb", "labels": ["fig:man-pcb-institutes"], "sha256": "d7114f03a57b1e718bcc1e6a416b23a16d7b0dec1606f1a1c38a609b67e9fb3c", "kind": "graph", "alt": "Six dots with bars on an axis from 31 to 37. IRMM 34.3, KRISS 32.9, NARL 34.5, NIST 32.4, NMIJ 31.9 and NRC 35.8. The bars of NIST, NMIJ and NRC are short and far from each other. A narrow band at 33.3 marks the weighted mean, and no short bar touches it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-pcb-institutes", "source": "figs/F3/f3-11-pcb-institutes.py", "function": "pcb", "labels": ["fig:man-pcb-institutes"], "sha256": "1fed5d562b67622eb1294e625bb82399c048690f779f99ea6906260ffe84b1f2", "kind": "graph", "alt": "Six dots with bars on an axis from 31 to 37. IRMM 34.3, KRISS 32.9, NARL 34.5, NIST 32.4, NMIJ 31.9 and NRC 35.8. The bars of NIST, NMIJ and NRC are short and far from each other. A narrow band at 33.3 marks the weighted mean, and no short bar touches it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

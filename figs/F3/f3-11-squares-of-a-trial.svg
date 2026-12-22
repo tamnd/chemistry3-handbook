@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.93pt" height="91.34pt" viewBox="0 0 373.93 91.34">
 <!-- figure f3-11-squares-of-a-trial from figs/F3/f3-11-squares-of-a-trial.py, function squares_of_a_trial; fig:man-squares-of-a-trial -->
-<metadata id="m3-figure">{"name": "f3-11-squares-of-a-trial", "source": "figs/F3/f3-11-squares-of-a-trial.py", "function": "squares_of_a_trial", "labels": ["fig:man-squares-of-a-trial"], "sha256": "83a0370dec5eb7fe6da2c7ab4b708e75a8700baf39cff0dcb0b37dcf930e6d37", "alt": "Two triangles with a right angle, drawn to the same scale. In the left one the short sides are 27.6 and 6.4 and the long side is 28.4. In the right one the short sides are 12.9 and 6.8 and the long side is 14.6."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-squares-of-a-trial", "source": "figs/F3/f3-11-squares-of-a-trial.py", "function": "squares_of_a_trial", "labels": ["fig:man-squares-of-a-trial"], "sha256": "1a9ee41cde0e725af092f74ffda1fc549d6eab027abaa5544c34571d33eaf2a8", "alt": "Two triangles with a right angle, drawn to the same scale. In the left one the short sides are 27.6 and 6.4 and the long side is 28.4. In the right one the short sides are 12.9 and 6.8 and the long side is 14.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
