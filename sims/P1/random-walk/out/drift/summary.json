@@ -1,0 +1,18 @@
+{
+  "command": "go run ./P1/random-walk -steps 100 -walkers 10000 -right 0.55 -radius 0.212 -excess 0.2067 -t 20 -step 5 -long 3000 -seed 1909 -out DIR",
+  "excess_g_per_cm3": 0.2067,
+  "half_height_error_um": 0.35,
+  "half_height_law_um": 34.677,
+  "half_height_um": 35.029,
+  "long": 3000,
+  "mean_place": 10.0256,
+  "mean_square": 199.6648,
+  "mean_square_law": 199,
+  "radius_um": 0.212,
+  "right": 0.55,
+  "seed": 1909,
+  "step_um": 5,
+  "steps": 100,
+  "t_C": 20,
+  "walkers": 10000
+}
