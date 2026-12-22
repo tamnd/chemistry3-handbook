@@ -1,0 +1,8 @@
+what: Three tracks of grains of mastic with the radius 0.53 micrometres in water, with a point each 30 seconds, on a grid of which 16 squares are 50 micrometres. Page 165 of Les Atomes, Paris 1913.
+source: https://archive.org/details/perrin-jean-les-atomes-ed.-librairie-felix-alcan-paris-1913
+author: Jean Perrin
+licence: public domain
+date: 1913-01-01
+changed: Cut from the scan of the page, made smaller, and the grey of the paper taken out
+date_read: 2026-12-22
+scale: {from: [16, 1240], to: [1575, 1240], length: 81.25 um}
