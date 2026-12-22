@@ -33,6 +33,6 @@ The picture stands for harm to life in water, as you know from F2, Chapter 2. So
 
 ## Predict
 
-On paper, a laboratory has one litre of an acid with pH 1. It wants pH 3, and it may use only water. How many litres does it have in the end: 3, 10 or 100?
+On paper, a laboratory has one litre of an acid with pH 1. It needs pH 3, and it may use only water. How many litres does it have in the end: 3, 10 or 100?
 
 Write down your number, and beside it how much of the acid is gone then. The answer comes in the second section.

@@ -1,0 +1,37 @@
+# F2, chapter 13. One litre of an acid, 0.10 mol/L, and water that comes in. The dots are the acid: the box grows, and their number stays.
+# The still picture is figs/F2/f2-13-dilute-is-not-gone.py.
+inputs:
+  - key: water
+    label: {en: "Water that you add (L)", vi: "Nước thêm vào (L)"}
+    min: 0
+    max: 9
+    step: 1
+    start: 0
+readout:
+  - key: conc
+    label: {en: "Concentration (mol/L)", vi: "Nồng độ (mol/L)"}
+    digits: 3
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    digits: 2
+  - key: amount
+    label: {en: "Acid in the box (mol)", vi: "Axit trong hộp (mol)"}
+    digits: 2
+say:
+  start:
+    en: "One litre, with 40 dots for 0.10 mol of acid. Add water and count again."
+    vi: "Một lít, với 40 chấm cho 0,10 mol axit. Hãy thêm nước rồi đếm lại."
+  more:
+    en: "The colour is paler, and the pH is higher. How many dots are there?"
+    vi: "Màu nhạt hơn, và pH cao hơn. Có bao nhiêu chấm?"
+  end:
+    en: "Ten times the volume, one step of pH. All 40 dots are still there. The next step of pH would take 90 more litres."
+    vi: "Thể tích gấp mười, pH tăng một bậc. Cả 40 chấm vẫn còn đó. Bậc pH tiếp theo sẽ cần thêm 90 lít."
+# By hand: 0.10 mol in 1 L, in 2 L and in 10 L gives 0.100, 0.050 and 0.010 mol/L; the pH is 1, 1 + log 2 = 1.301 and 2.
+checks:
+  - in: {water: 0}
+    out: {conc: 0.1, ph: 1, amount: 0.1, say: start}
+  - in: {water: 1}
+    out: {conc: 0.05, ph: 1.301029995663981, amount: 0.1, say: more}
+  - in: {water: 9}
+    out: {conc: 0.01, ph: 2, amount: 0.1, say: end}
