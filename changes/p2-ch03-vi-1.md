@@ -1,0 +1,2 @@
+- Added: the opening and sections 1 and 2 of P2 Chapter 3 in Vietnamese.
+- Added: Vietnamese words for fourteen terms of heat and enthalpy in the glossary.
