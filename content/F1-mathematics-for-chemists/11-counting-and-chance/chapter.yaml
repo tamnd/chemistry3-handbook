@@ -1,6 +1,6 @@
 title: Counting and Chance
 budget: 45
 concepts: [binomial-distribution]
-figures: [f1-11-bacterium, f1-11-five-lines, f1-11-tree, f1-11-ways, f1-11-triangle, f1-11-same-choice, f1-11-carbon-count, f1-11-read-the-carbon, f1-11-flashes, f1-11-hundred-coins, f1-11-one-place, f1-11-twenty-coins, f1-11-small-chance, f1-11-flash-counts, f1-11-cell-counts, f1-11-snapshots, f1-11-ph-snapshots, f1-11-cell-three-views]
+figures: [f1-11-bacterium, f1-11-five-lines, f1-11-tree, f1-11-ways, f1-11-triangle, f1-11-same-choice, f1-11-carbon-count, f1-11-read-the-carbon, f1-11-flashes, f1-11-hundred-coins, f1-11-one-place, f1-11-twenty-coins, f1-11-small-chance, f1-11-flash-counts, f1-11-cell-counts, f1-11-snapshots, f1-11-ph-snapshots, f1-11-cell-three-views, f1-11-share-of-heads, f1-11-one-over-root, f1-11-sixteen-boxes, f1-11-drown, f1-11-half-empty-room, f1-11-stirling]
 data: [rutherford-geiger-1910]
 sources: [volkmer2011, martinez2012, iaealivechart2026, rutherford1910]
