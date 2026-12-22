@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="119.51pt" viewBox="0 0 377.57 119.51">
 <!-- figure f3-12-seesaw-of-isotopes from figs/F3/f3-12-seesaw-of-isotopes.py, function seesaw; fig:awt-seesaw-of-isotopes -->
-<metadata id="m3-figure">{"name": "f3-12-seesaw-of-isotopes", "source": "figs/F3/f3-12-seesaw-of-isotopes.py", "function": "seesaw", "labels": ["fig:awt-seesaw-of-isotopes"], "sha256": "45a119f4e4b43f02d102a45df117f43610ffbbffdbd359419607d2d36c6fb1f1", "kind": "drawing", "alt": "A ruler from 62.6 to 65.3 u on a knife edge. At 62.93 stands a tall pile of 69 small squares, the light copper atoms, and at 64.93 a low pile of 31 squares, the heavy ones. The ruler is in balance at 63.55. The arm to the tall pile is 0.62 u long, and the arm to the low pile 1.38 u."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-seesaw-of-isotopes", "source": "figs/F3/f3-12-seesaw-of-isotopes.py", "function": "seesaw", "labels": ["fig:awt-seesaw-of-isotopes"], "sha256": "be6d9345b3afa180cec4aa9c8c11f9019c1e73624f9c61696a41d879ef65d4f4", "kind": "drawing", "alt": "A ruler from 62.6 to 65.3 u on a knife edge. At 62.93 stands a tall pile of 69 small squares, the light copper atoms, and at 64.93 a low pile of 31 squares, the heavy ones. The ruler is in balance at 63.55. The arm to the tall pile is 0.62 u long, and the arm to the low pile 1.38 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

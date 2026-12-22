@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.84pt" height="137.26pt" viewBox="0 0 367.84 137.26">
 <!-- figure f3-12-lead-has-parents from figs/F3/f3-12-lead-has-parents.py, function lead_has_parents; fig:awt-lead-has-parents -->
-<metadata id="m3-figure">{"name": "f3-12-lead-has-parents", "source": "figs/F3/f3-12-lead-has-parents.py", "function": "lead_has_parents", "labels": ["fig:awt-lead-has-parents"], "sha256": "a77063437f5ae976d63274fc358b06ad46675249662e1bc30cb3d4a52d118658", "kind": "drawing", "alt": "Four rows. Uranium-238 with a half-life of 4.5 thousand million years becomes lead-206, and half of it has decayed since the Earth was formed. Uranium-235, 0.704 thousand million years, becomes lead-207, and 99 percent has decayed. Thorium-232, 14 thousand million years, becomes lead-208, and 20 percent has decayed. Lead-204 has no parent."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-lead-has-parents", "source": "figs/F3/f3-12-lead-has-parents.py", "function": "lead_has_parents", "labels": ["fig:awt-lead-has-parents"], "sha256": "cbdfb08a37e72abe1e079ff2338af61b9d36a8af6630e471868cf18a79ca07ce", "kind": "drawing", "alt": "Four rows. Uranium-238 with a half-life of 4.5 thousand million years becomes lead-206, and half of it has decayed since the Earth was formed. Uranium-235, 0.704 thousand million years, becomes lead-207, and 99 percent has decayed. Thorium-232, 14 thousand million years, becomes lead-208, and 20 percent has decayed. Lead-204 has no parent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

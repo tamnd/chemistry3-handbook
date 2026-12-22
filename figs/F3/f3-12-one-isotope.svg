@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.53pt" height="160.77pt" viewBox="0 0 363.53 160.77">
 <!-- figure f3-12-one-isotope from figs/F3/f3-12-one-isotope.py, function one_isotope; fig:awt-one-isotope -->
-<metadata id="m3-figure">{"name": "f3-12-one-isotope", "source": "figs/F3/f3-12-one-isotope.py", "function": "one_isotope", "labels": ["fig:awt-one-isotope"], "sha256": "5ff03817425375d0b5838941031879b04d238af3dbdc9268e43ebef5bf270f06", "kind": "graph", "alt": "Six rows of equal length, one for each element, cut into the shares of the isotopes. Fluorine, phosphorus and gold are one uncut piece. Chlorine has two pieces, zinc five and lead four. Beside each row stands its atomic weight: nine to eleven digits for the uncut rows, few for the others."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-one-isotope", "source": "figs/F3/f3-12-one-isotope.py", "function": "one_isotope", "labels": ["fig:awt-one-isotope"], "sha256": "93a5ab0648edd3367541b273d30e7d19568f7c59881f3f5f752594ff07556731", "kind": "graph", "alt": "Six rows of equal length, one for each element, cut into the shares of the isotopes. Fluorine, phosphorus and gold are one uncut piece. Chlorine has two pieces, zinc five and lead four. Beside each row stands its atomic weight: nine to eleven digits for the uncut rows, few for the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

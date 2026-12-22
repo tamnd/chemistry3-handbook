@@ -20,4 +20,4 @@ def interval_elements(c):
     ptable(c, colours={s: MEAN if s in SPAN else "#" + style.tint(LIGHT[1:], 0.78) for s in el.SYMBOLS if s in WEIGHT})
     for y, words, colour in ((-0.6, "an interval (14 elements)", MEAN), (-1.4, "one number (70 elements)", LIGHT)):
         c.text((3.2, y), words, pos="right", gap=0, color=colour)
-    c.text((3.2, -2.2), "white: no atomic weight", pos="right", gap=0)
+    c.text((3.2, -2.2), "white: no standard atomic weight", pos="right", gap=0)

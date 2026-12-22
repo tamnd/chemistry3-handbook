@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.68pt" height="141.41pt" viewBox="0 0 369.68 141.41">
 <!-- figure f3-12-ratio-against-a-standard from figs/F3/f3-12-ratio-against-a-standard.py, function ratio_against_a_standard; fig:awt-ratio-against-a-standard -->
-<metadata id="m3-figure">{"name": "f3-12-ratio-against-a-standard", "source": "figs/F3/f3-12-ratio-against-a-standard.py", "function": "ratio_against_a_standard", "labels": ["fig:awt-ratio-against-a-standard"], "sha256": "7d6c130e08c6c70fb0507d0ae20534290a218a0887ae2b45c5c61dd71ba8d474", "kind": "drawing", "alt": "Two rows. A glass of juice with the ratio 158.28 and a glass of standard water with 155.76 go into the same box, a machine that shows 1.088 times too much. The readings are 172.20 and 169.45. On the right the two quotients, of the readings and of the true ratios, are both 1.0162."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-ratio-against-a-standard", "source": "figs/F3/f3-12-ratio-against-a-standard.py", "function": "ratio_against_a_standard", "labels": ["fig:awt-ratio-against-a-standard"], "sha256": "c67adcabcc0290abb88d0b4578cec2d5881903b0dde56960e1fd11a6bc260722", "kind": "drawing", "alt": "Two rows. A glass of juice with the ratio 158.28 and a glass of standard water with 155.76 go into the same box, a machine that shows 1.088 times too much. The readings are 172.20 and 169.45. On the right the two quotients, of the readings and of the true ratios, are both 1.0162."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,10 +122,10 @@
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0.996, 0, 0, -0.996, 214.312, 108.63)"/>
 <path fill="none" stroke-width="0.797" stroke="#b3471b" stroke-miterlimit="10" d="M 296.85 -50.17 L 333.5 -50.17 " transform="matrix(0.996, 0, 0, -0.996, -4.456, 1.501)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 296.85 -106.36 L 333.5 -106.36 " transform="matrix(0.996, 0, 0, -0.996, -4.456, 1.501)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 268.76 -58.71 L 289.2 -53.33 " transform="matrix(0.996, 0, 0, -0.996, -4.456, 1.501)"/>
-<path fill="#6b7280" stroke-width="0.794" stroke="#6b7280" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.963, -0.253, -0.253, -0.963, 281.745, 55.084)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 268.76 -92.92 L 290.23 -64.65 " transform="matrix(0.996, 0, 0, -0.996, -4.456, 1.501)"/>
-<path fill="#6b7280" stroke-width="0.794" stroke="#6b7280" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.602, -0.793, -0.793, -0.602, 283.442, 67.362)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 267.54 -45.27 L 289.14 -48.53 " transform="matrix(0.996, 0, 0, -0.996, -4.456, 1.501)"/>
+<path fill="#6b7280" stroke-width="0.794" stroke="#6b7280" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.985, 0.149, 0.149, -0.985, 281.644, 49.553)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 267.54 -102.7 L 290.51 -63.62 " transform="matrix(0.996, 0, 0, -0.996, -4.456, 1.501)"/>
+<path fill="#6b7280" stroke-width="0.794" stroke="#6b7280" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.505, -0.859, -0.859, -0.505, 283.902, 66.456)"/>
 <g fill="#5b3e8c">
 <use xlink:href="#glyph-0-0" x="136.616" y="71.56"/>
 <use xlink:href="#glyph-0-1" x="139.438" y="71.56"/>

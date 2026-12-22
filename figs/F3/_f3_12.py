@@ -87,6 +87,7 @@ RANGES = {"sea water": (-2.5, 3.2), "other natural water": (-495, 129), "fruit j
           "hydrogen from the ground": (-836, -250), "hydrogen from a cylinder": (-813, -56)}
 RIVERS = (-198.3, 12.4)
 assert (f"{weight(-813):.6f}", f"{weight(-836):.6f}", f"{weight(180):.6f}") == ("1.007854", "1.007851", "1.008010")
+assert f"{weight(375):.5f}" == "1.00804" and round(delta_of(1.007845) - delta_of(1.00784)) == 32
 assert (f"{weight(RIVERS[0]):.6f}", f"{weight(RIVERS[1]):.6f}") == ("1.007951", "1.007984")
 
 
