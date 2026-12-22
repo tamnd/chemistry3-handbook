@@ -1,0 +1,1 @@
+- Added: P1, chapter 13: six figures. They show the pushes of the room and the hand on a plunger, the two zeros of a tyre, the air at the sea and on a mountain, the lane of a molecule to scale, the two factors behind the curve of the speeds, and the two repairs of van der Waals.

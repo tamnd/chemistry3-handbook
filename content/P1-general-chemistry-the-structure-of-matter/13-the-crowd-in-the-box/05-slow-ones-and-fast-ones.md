@@ -30,7 +30,11 @@ The curve comes from two things that pull against each other. The share of the m
 
 $$ v^2 \times \mathrm{e}^{-mv^2/(2k_\mathrm{B}T)}. $$ {#eq:gas-maxwell}
 
-The first factor counts the ways to have the speed $v$. The arrow of a velocity can point anywhere, so its tip can lie anywhere on a ball with the radius $v$. The surface of that ball grows as $v^2$. To stand almost still there is only one way, and to be fast there are many. The second factor is the price. A high speed takes much energy from the crowd, and such a share is rare. At low speeds the first factor wins, and at high speeds the second. Between them is the top, for nitrogen at 300 K at 422 m/s.
+The first factor counts the ways to have the speed $v$. The arrow of a velocity can point anywhere, so its tip can lie anywhere on a ball with the radius $v$. The surface of that ball grows as $v^2$. To stand almost still there is only one way, and to be fast there are many. The second factor is the price. A high speed takes much energy from the crowd, and such a share is rare. At low speeds the first factor wins, and at high speeds the second. Between them is the top, for nitrogen at 300 K at 422 m/s. Now go to twice this speed, as in @fig:gas-ways-times-price. There are four times as many ways, but the price cuts the share to a twentieth. Together that leaves a fifth.
+
+::: figure fig:gas-ways-times-price {fig=p1-13-ways-times-price width=1}
+The two factors of @eq:gas-maxwell and their product, for nitrogen at 300 K. The points stand at 422 and 844 m/s, and the words compare the second point with the first. Each graph has its own scale upward.
+:::
 
 The curve is not even on both sides. Its right side is longer, so the mean lies to the right of the top, at 476 m/s. The speed that belongs to the mean energy lies still further right, at 517 m/s, because the square gives the fast ones more weight. Texts give one or another of these three as "the speed" of a molecule. They are not in conflict, but you should ask which one is meant.
 

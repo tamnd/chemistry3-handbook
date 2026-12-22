@@ -18,7 +18,11 @@ Now read the numbers again. At 5 mL your hand adds 16.5 N to the 16.5 N of the r
 The same air before and after the push. No molecule came in or went out, and none of them became smaller. They have half the room. Calculated for a plunger without friction.
 :::
 
-With this you can redo the prediction. Two pushes of 16.5 N and the one of the room are three times 16.5 N. The pressure is three times the first one, and the volume is a third of 10 mL. If you said 2.5 mL, you counted your hand and forgot the room.
+With this you can redo the prediction. Two pushes of 16.5 N and the one of the room are three times 16.5 N. The pressure is three times the first one, and the volume is a third of 10 mL. If you said 2.5 mL, you counted your hand and forgot the room. @fig:gas-pushes-on-the-plunger counts both.
+
+::: figure fig:gas-pushes-on-the-plunger {fig=p1-13-pushes-on-the-plunger width=1}
+The same syringe with no push of the hand, and with one, two and three pushes of 16.5 N. The room always presses too. The volume follows the number of all the blocks. Calculated for a plunger without friction.
+:::
 
 But why should half the room mean twice the pressure, and not three times, or a bit more than twice? The picture of the crowd gives a hint. In half the room the molecules stand twice as close, so twice as many should hit each piece of the wall in a second. That is a guess. It leaves out that the molecules might get in each other's way. Before you trust it, you want numbers.
 
@@ -72,13 +76,17 @@ He read \qty{199.2}{kPa}, which is 1.0 percent more. The volume may have any uni
 The law speaks of the whole pressure. A gauge on a tyre does not. It shows how much the pressure inside is *above* the air of the room.
 
 ::: pitfall pit:gas-gauge (Zero on the gauge is not zero pressure)
-A flat tyre shows 0 on the gauge, and the air in it still has 100 kPa. When the gauge says 400 kPa, the air inside has 500 kPa. Put the whole pressure into $pV$. With the number of the gauge you would find that a flat tyre holds no air at all.
+A flat tyre shows 0 on the gauge, and the air in it still has 100 kPa. When the gauge says 400 kPa, the air inside has 500 kPa. Put the whole pressure into $pV$. With the number of the gauge you would find that a flat tyre holds no air at all. The upper part of @fig:gas-two-zeros has both scales.
 :::
 
 ::: example ex:gas-pump (How far must the pump go?)
 A bicycle pump takes in $V_1 = \qty{100}{mL}$ of air at $p_1 = \qty{100}{kPa}$. The gauge of the tyre says 400 kPa, so the air in it has $p_2 = \qty{500}{kPa}$. The valve opens when the air in the pump has the same pressure. Its volume is then
 $$ V_2 = \frac{p_1V_1}{p_2} = \qty{20}{mL}. $$
 You push four fifths of the way, and until then no air goes into the tyre. If you use the 400 kPa of the gauge, you get 25 mL, and that is wrong.
+:::
+
+::: figure fig:gas-two-zeros {fig=p1-13-two-zeros width=1}
+Above: one tyre and two scales. The gauge has its zero where the whole pressure is 100 kPa. Below: the pump of the example. Its air goes from 100 mL to 20 mL before the valve opens. Calculated for a slow push.
 :::
 
 Try it with a real pump, and you may feel that its end gets warm. Then the law has lost one of its conditions. A quick push heats the air, and warm air needs more pressure for the same volume. The valve opens earlier, before the piston has reached 20 mL. Boyle poured slowly, and the glass and the room kept the air at one temperature. He also held a candle to the closed leg, and saw the air stretch. He stopped only for fear that the glass would break.

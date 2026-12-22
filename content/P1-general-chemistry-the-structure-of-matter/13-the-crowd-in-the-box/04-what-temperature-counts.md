@@ -66,10 +66,14 @@ $$ \sqrt[3]{\frac{\const[7]{k_B} \times T}{p}} = \qty{3.45}{nm}. $$
 Seen as a ball, a molecule of air has a diameter of about 0.365 nm [@noaa1976, p. 4]. So the neighbours are nine to ten diameters away.
 :::
 
-That sounds roomy. But a molecule sweeps a lane through the crowd as it flies, and sooner or later somebody stands in the lane. In air at sea level it gets 66 nm far, about 180 times its own size. Then it hits another one and flies off in a new direction. This happens 6.9 billion times in a second [@noaa1976, Table II]. @fig:gas-smell-is-slow follows one molecule through 400 hits.
+That sounds roomy. But a molecule sweeps a lane through the crowd as it flies, and sooner or later somebody stands in the lane. In air at sea level it gets 66 nm far, about 180 times its own size. @fig:gas-a-lane-through-the-crowd shows the lane to scale. Then it hits another one and flies off in a new direction. This happens 6.9 billion times in a second [@noaa1976, Table II]. @fig:gas-smell-is-slow follows one molecule through 400 hits.
 
 ::: figure fig:gas-smell-is-slow {fig=p1-13-smell-is-slow width=0.8}
 A simulated way of one molecule of air. It has 400 hits behind it and has flown 26.5 µm. The arrow shows how far it got: 1.5 µm.
+:::
+
+::: figure fig:gas-a-lane-through-the-crowd {fig=p1-13-a-lane-through-the-crowd width=1}
+A slice of air, 3.45 nm thick, with the molecules and the gaps to one scale. The places are simulated. The lane is as wide as two molecules, because it is closed for the middle of any other one. Molecules that lie in front of the lane or behind it are left out.
 :::
 
 The molecule forgets at each hit where it was going. How far does such a drunken walk lead? Say each flight has the length $l$. After one flight the distance is $l$. The next flight goes in any direction: sometimes away from the start, sometimes back. Think of the square of the distance. A flight adds $l^2$ to it, and also a term that is as often positive as negative. In the mean this term is zero, and only $l^2$ stays. After $n$ flights the square of the distance is $nl^2$, and the distance is

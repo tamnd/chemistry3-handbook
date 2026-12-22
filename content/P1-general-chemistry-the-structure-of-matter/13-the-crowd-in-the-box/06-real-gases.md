@@ -55,7 +55,11 @@ At 300 K and 40 bar one mole of carbon dioxide takes $V_\mathrm{m} = \qty{0.4785
 $$ \frac{\const[4]{R} \times T}{V_\mathrm{m}} = \qty{52.1}{bar}. $$
 That is 30 percent too much. For carbon dioxide $a = \qty{3.66}{L^2 bar/mol^2}$ and $b = \qty{0.0428}{L/mol}$. The equation of van der Waals gives
 $$ \frac{\const[4]{R} \times T}{V_\mathrm{m} - b} - \frac{a}{V_\mathrm{m}^2} = \qty{41.3}{bar}. $$
-Look at the two parts. The size lifts the pressure from 52.1 to 57.2 bar, and the pull takes 16.0 bar away.
+Look at the two parts. The size lifts the pressure from 52.1 to 57.2 bar, and the pull takes 16.0 bar away. @fig:gas-two-repairs shows them one after the other.
+:::
+
+::: figure fig:gas-two-repairs {fig=p1-13-two-repairs width=0.8}
+One mole of carbon dioxide in 0.47855 L at 300 K: the pressure in bar by the simple law, the two repairs, and the measured value [@webbook2026, carbon dioxide, isotherm at 300 K].
 :::
 
 Where do $a$ and $b$ come from? Not from the point in the example. Above 304 K carbon dioxide cannot be made liquid by any pressure, and at that temperature the first drops need 73.8 bar [@webbook2026, carbon dioxide, critical point]. The two constants are chosen so that the equation has this point right. All the rest it must do by itself. @fig:gas-ideal-against-real tests it on five measured points.
