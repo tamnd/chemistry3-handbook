@@ -2,7 +2,7 @@
 title: Ol, One, Al, Amine
 ---
 
-A bottle of hand gel says "isopropyl alcohol", or "propan-2-ol", or "2-propanol". A list on a perfume says "ethanol". A cream has "glycerol" or "glycerin" in it. Five words, three substances. In this section you learn to see through the words, and you start with molecules that have one kind of group.
+A bottle of hand gel says "isopropyl alcohol", or "propan-2-ol", or "2-propanol". A list on a perfume says "ethanol". A cream has "glycerol" or "glycerin" in it. Six words, three substances. In this section you learn to see through the words, and you start with molecules that have one kind of group.
 
 ## One group, one ending, one number {#sec:grp-one-number}
 
