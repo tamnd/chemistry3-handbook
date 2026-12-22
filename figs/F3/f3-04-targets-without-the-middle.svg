@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="87.09pt" viewBox="0 0 377.76 87.09">
 <!-- figure f3-04-targets-without-the-middle from figs/F3/f3-04-targets-without-the-middle.py, function targets_without_the_middle; fig:tru-targets-without-the-middle -->
-<metadata id="m3-figure">{"name": "f3-04-targets-without-the-middle", "source": "figs/F3/f3-04-targets-without-the-middle.py", "function": "targets_without_the_middle", "labels": ["fig:tru-targets-without-the-middle"], "sha256": "b079a087c03a61990201eefeb28b8eb6076104de2ad8a6a725765e9b7cc4d72c", "kind": "drawing", "alt": "Four white sheets with five holes each and no rings. On sheets 1 and 3 the holes lie far apart. On sheets 2 and 4 they lie close together. Nothing on a sheet shows where the centre of the target was."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-targets-without-the-middle", "source": "figs/F3/f3-04-targets-without-the-middle.py", "function": "targets_without_the_middle", "labels": ["fig:tru-targets-without-the-middle"], "sha256": "a8ee9e629ec8f021c826a158576b50d6c5835412bdcef0d28c4c0404d4ebefab", "kind": "drawing", "alt": "Four white sheets with five holes each and no rings. On sheets 1 and 3 the holes lie far apart. On sheets 2 and 4 they lie close together. Nothing on a sheet shows where the centre of the target was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

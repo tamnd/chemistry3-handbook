@@ -17,3 +17,10 @@ title: Solutions
 3. A reagent takes up something from the air or from its bottle, a vessel is no longer washed well, or the zero of the instrument moves. Two of these are enough.
 4. A bias of the pipette. If it gives 9.9 mL in place of 10 mL, both densities are wrong by the same 1 percent.
 :::
+
+::: answer chk:the-order-of-the-work
+1. You can no longer ask if the readings rise, fall or jump in the course of the time. The mean and $s$ are still there.
+2. No. With 8 pairs, 7 against 1 or a more one-sided count happens by chance in $2(1+8)/2^8 = 0.070$, or 7 percent of the cases. It is a hint and a reason to weigh the jars a third time.
+3. The mean of the two weighings of A is 5.010 g, so B is heavier by 0.020 g. The zero walks down, by 0.002 g for each weighing.
+4. In a mixed order: write the names on ten cards, shuffle them, and take the sheets in the order of the cards. All of the first brand and then all of the second would be the bad choice, because then the temperature of the water is in the difference. One brand after the other in turn is much better, and it still leaves one step of the drift.
+:::

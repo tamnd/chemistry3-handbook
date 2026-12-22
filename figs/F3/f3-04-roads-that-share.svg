@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.44pt" height="160.67pt" viewBox="0 0 374.44 160.67">
 <!-- figure f3-04-roads-that-share from figs/F3/f3-04-roads-that-share.py, function roads_that_share; fig:tru-roads-that-share -->
-<metadata id="m3-figure">{"name": "f3-04-roads-that-share", "source": "figs/F3/f3-04-roads-that-share.py", "function": "roads_that_share", "labels": ["fig:tru-roads-that-share"], "sha256": "8060c1b41931669565dc073eaf4ef46602bb4c2aaf22a2302d03c679986dfccd", "kind": "graph", "alt": "Six rows of dots on an axis from 2.297 to 2.312 grams. The three rows of nitrogen from the air lie close together at 2.310 grams. The three rows of nitrogen from compounds scatter more and lie between 2.298 and 2.302 grams. Between the two groups is an empty space."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-roads-that-share", "source": "figs/F3/f3-04-roads-that-share.py", "function": "roads_that_share", "labels": ["fig:tru-roads-that-share"], "sha256": "b74ad65d3eec65b436aa5ecf6151f4b39bfe3c3d316b853e3592b679e33d6d82", "kind": "graph", "alt": "Six rows of dots on an axis from 2.297 to 2.312 grams. The three rows of nitrogen from the air lie close together at 2.310 grams. The three rows of nitrogen from compounds scatter more and lie between 2.298 and 2.302 grams. Between the two groups is an empty space."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
