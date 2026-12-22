@@ -33,7 +33,7 @@ The letter does not say "good for you" either. It says that somebody has looked 
 ::: example ex:wor-vitamin-c (Four labels and one key)
 *Four packages lie on a table. A German one says* Ascorbinsäure, *a French one says* acide ascorbique, *a packet of biscuits says* E 300, *and a tube of tablets says* vitamin C. *Is it one substance or more?*
 
-*Solution.* The words do not help much, so look for the record of each one. In an open data base all four words lead to the same page [@pubchem2026; @wikidatalabels2026]. It has the formula $\ce{C6H8O6}$, the CAS number 50-81-7 and the key CIWBSHSKHKDKBQ-JLAZNSOCSA-N.
+*Solution.* The words do not help much, so look for the record of each one. In an open database all four words lead to the same page [@pubchem2026; @wikidatalabels2026]. It has the formula $\ce{C6H8O6}$, the CAS number 50-81-7 and the key CIWBSHSKHKDKBQ-JLAZNSOCSA-N.
 
 So it is one substance, four times.
 
