@@ -56,7 +56,7 @@ This number has a name, and you meet it in nearly every paper that compares two 
 The **p-value** $P$ of a gap is the chance to get a gap at least as large, to either side, if the labels of the readings made no difference.
 :::
 
-The most important word of the definition is "if". You start from a world in which the two groups are the same, and you ask how often this world would show you such a gap. A small $P$ says: in that world my result would be rare. So $P$ is a statement about the cards. It is not the chance that the two gases are the same, because the count took that as given from its first line. The whole of Section 8.6 is about this point.
+The most important word of the definition is "if". You start from a world in which the two groups are the same, and you ask how often this world would show you such a gap. A small $P$ says: in that world my result would be rare. So $P$ is a statement about the cards. It is not the chance that the two gases are the same, because the count took that as given from its first line. The whole of @sec:what-the-chance-does-not-say is about this point.
 
 ## What a shuffle takes for granted {#sec:two-what-shuffle-takes}
 
