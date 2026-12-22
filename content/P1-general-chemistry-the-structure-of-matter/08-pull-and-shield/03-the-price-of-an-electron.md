@@ -61,6 +61,14 @@ Where are the steps in the third row? The first must come when 3p begins, from m
 The last step is small, only 12 kJ/mol. The rooms of 3p are larger than those of 2p, and two electrons in one of them disturb each other less.
 :::
 
+::: simulation sim:pul-shells (The row without its spins) {sim=shells}
+The program puts electrons around a nucleus and lets their clouds settle, in the pull of the protons and in the push of all the clouds. It does this for the atom and then for the ion, and the difference in energy is the price. Nothing is fitted to the measured prices, and they come out right within 5 percent. In the program, too, electrons with equal spins keep out of each other's way. You can switch this off.
+
+- Print the first prices from hydrogen to neon with `-first 10`. Boron and oxygen each lie below the element before them. Which of these two steps must go when the spins no longer count? Decide, and then add `-spin=false`.
+- Go on to argon with `-first 18`. Do you find both steps that @ex:pul-dips foretells? The one from phosphorus to sulfur is about 1 percent of the price. Can this program decide it?
+- Take all the electrons of sodium, one by one, with `-take 11`. Where does the price jump? Compare with @fig:pul-eleven-electrons.
+:::
+
 ## Where the steps get lost {#sec:pul-lost-steps}
 
 Follow this thought. In still larger atoms the push in a shared room should matter less and less. In the fourth row the step from arsenic to selenium has shrunk to 0.04 eV. In the fifth row it is gone, and tellurium costs 0.4 eV *more* than antimony. Then in the sixth row a step appears again, but one place too early, from lead to bismuth. There the nucleus has more than 80 protons, the inner electrons move at a good part of the speed of light, and the simple picture of three equal rooms no longer holds.

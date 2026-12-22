@@ -62,7 +62,7 @@ Three guesses for helium. Blue arrows are the pull of the nucleus, and brown arr
 
 The wrong picture has a true part. After sodium has lost one electron, the ten others *are* held more tightly. An electron in 2p costs 38.0 eV in the atom and 47.3 eV in $\ce{Na+}$ [@kramida2024]. But no piece of pull was handed round. Deep inside the atom the force on it hardly changes, since the electron in 3s was outside and did next to nothing there. The difference lies on the way out. In the atom the leaving electron passes the one in 3s, and from there on this one hides a proton too. In $\ce{Na+}$ nobody is there to hide it. The pull stays stronger for the rest of the way, so the whole trip costs more. @fig:pul-way-out follows the electron from the nucleus outward.
 
-::: figure fig:pul-way-out {fig=p1-08-way-out width=1}
+::: figure fig:pul-way-out {fig=p1-08-way-out width=1 interactive=way-out}
 The charge that pulls on a 2p electron of sodium on its way out: the 11 protons less all the electrons that are nearer to the nucleus. In the shaded part the atom pulls less than the ion. Computed with the clouds of Slater's rules.
 :::
 
