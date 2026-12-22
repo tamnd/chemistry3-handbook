@@ -41,7 +41,7 @@ jobs:
             for r in fast-check v0.1.9; do
               echo "== $l $r"
               export CHB_CHECK_DIR=/tmp/s-$r CHB_WEB_DIR=/tmp/w-$r XDG_CACHE_HOME=/tmp/x-$r
-              time /tmp/$r/bin/chb check --lang $l --format json --allowed > /tmp/$l-$r.json
+              time env -u CI -u GITHUB_ACTIONS /tmp/$r/bin/chb check --lang $l --format json --allowed > /tmp/$l-$r.json
               echo "exit $?"
             done
             wc -c /tmp/$l-*.json
