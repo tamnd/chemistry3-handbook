@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.07pt" height="82.97pt" viewBox="0 0 295.07 82.97">
-<!-- figure p2-06-n2o5-first-step from figs/P2/p2-06-n2o5-first-step.py, function n2o5_first_step; no label -->
-<metadata id="m3-figure">{"name": "p2-06-n2o5-first-step", "source": "figs/P2/p2-06-n2o5-first-step.py", "function": "n2o5_first_step", "labels": [], "sha256": "5689a747a64421e440ebf120ae4829bfdc569988621bb163a273f6b51c0e44d6", "kind": "structure", "alt": "The Lewis structure of N2O5: two groups NO2 joined by one oxygen atom. A mark cuts the bond between the left nitrogen and that oxygen. After the arrow stand NO2 with one unpaired electron on nitrogen, and NO3 with one unpaired electron on oxygen."}</metadata>
+<!-- figure p2-06-n2o5-first-step from figs/P2/p2-06-n2o5-first-step.py, function n2o5_first_step; fig:fas-n2o5-first-step -->
+<metadata id="m3-figure">{"name": "p2-06-n2o5-first-step", "source": "figs/P2/p2-06-n2o5-first-step.py", "function": "n2o5_first_step", "labels": ["fig:fas-n2o5-first-step"], "sha256": "5689a747a64421e440ebf120ae4829bfdc569988621bb163a273f6b51c0e44d6", "kind": "structure", "alt": "The Lewis structure of N2O5: two groups NO2 joined by one oxygen atom. A mark cuts the bond between the left nitrogen and that oxygen. After the arrow stand NO2 with one unpaired electron on nitrogen, and NO3 with one unpaired electron on oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

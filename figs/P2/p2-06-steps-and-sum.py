@@ -1,12 +1,13 @@
-"""P2, Chapter 6, fig:fas-steps-and-sum. Three steps add up to the reaction: NO3 and NO are made and used again."""
+"""P2, Chapter 6, fig:fas-steps-and-sum. The steps add up to the reaction: NO3 and NO are made and used."""
 
 from _p2_06 import MARK, N2O5
 
 from chb.figlib import WIDE, figure
 from chb.figlib import chem as ch
 
-STEPS = (({"N2O5": 1}, {"NO2": 1, "NO3": 1}), ({"NO2": 1, "NO3": 1}, {"NO": 1, "O2": 1, "NO2": 1}),
-         ({"NO": 1, "N2O5": 1}, {"NO2": 3}))
+# The first step runs twice, because the second and the third step need one NO3 each.
+BREAK = ({"N2O5": 1}, {"NO2": 1, "NO3": 1})
+STEPS = (BREAK, BREAK, ({"NO2": 1, "NO3": 1}, {"NO": 1, "O2": 1, "NO2": 1}), ({"NO": 1, "NO3": 1}, {"NO2": 2}))
 SUM = ({"N2O5": 2}, {"NO2": 4, "O2": 1})
 for left, right in (*STEPS, SUM):
     ch.conserved(left, right)
@@ -19,16 +20,17 @@ for left, right in STEPS:
 assert {s: n for s, n in _net.items() if n} == {"N2O5": -2, "NO2": 4, "O2": 1}
 
 # Each term: its text, its column, and whether it is struck out. One NO2 of the first step is used in the second.
-ROWS = (((("N2O5", 0, 0),), "<=>", (("NO2", 0, 1), ("NO3", 1, 1))),
-        ((("NO2", 0, 1), ("NO3", 1, 1)), "->", (("NO2", 0, 0), ("NO", 1, 1), ("O2", 2, 0))),
-        ((("N2O5", 0, 0), ("NO", 1, 1)), "->", (("3 NO2", 0, 0),)))
+ROWS = (("1", (("N2O5", 0, 0),), "<=>", (("NO2", 0, 1), ("NO3", 1, 1))),
+        ("1", (("N2O5", 0, 0),), "<=>", (("NO2", 0, 0), ("NO3", 1, 1))),
+        ("2", (("NO2", 0, 1), ("NO3", 1, 1)), "->", (("NO2", 0, 0), ("NO", 1, 1), ("O2", 2, 0))),
+        ("3", (("NO", 0, 1), ("NO3", 1, 1)), "->", (("2 NO2", 0, 0),)))
 STEP, LINE, RIGHT = 2.0, 1.15, 5.4
 
 
-@figure("p2-06-steps-and-sum", size=(WIDE, 2.3), kind="drawing",
-        alt="Three reaction steps, one under the other. N2O5 breaks into NO2 and NO3. NO2 and NO3 give NO2, NO and "
-            "O2. NO and N2O5 give three NO2. NO3, NO and one NO2 are struck out on both sides. Under a line stands "
-            "the sum: 2 N2O5 give 4 NO2 and O2.")
+@figure("p2-06-steps-and-sum", size=(WIDE, 2.7), kind="drawing",
+        alt="Four lines with reaction steps, one under the other. Step 1 stands twice: N2O5 breaks into NO2 and NO3, "
+            "and back. Step 2: NO2 and NO3 give NO2, NO and O2. Step 3: NO and NO3 give two NO2. Both NO3, the NO "
+            "and one NO2 are struck out on both sides. Under a line stands the sum: 2 N2O5 give 4 NO2 and O2.")
 def steps_and_sum(c):
     def term(text, x, y, gone=False):
         n, _, s = text.rpartition(" ")
@@ -43,13 +45,13 @@ def steps_and_sum(c):
             if i:
                 c.label((x0 + STEP * (col - 0.5), y), "+", pos="center")
 
-    for i, (left, sign, right) in enumerate(ROWS):
+    for i, (name, left, sign, right) in enumerate(ROWS):
         y = -LINE * i
-        c.label((-1.6, y), str(i + 1), pos="center", color="muted")
+        c.label((-1.6, y), name, pos="center", color="muted")
         side(left, 0, y)
         side(right, RIGHT, y)
         arrow(c, y, sign)
-    y = -LINE * 3 - 0.25
+    y = -LINE * 4 - 0.25
     c.path([(-1.0, y + 0.7), (RIGHT + 2 * STEP + 0.6, y + 0.7)], width=0.7)
     side((("2 N2O5", 0, 0),), 0, y)
     side((("4 NO2", 0, 0), ("O2", 1, 0)), RIGHT, y)
