@@ -214,9 +214,10 @@
 - id: linear-approximation
   term:
     en: linear approximation
+    vi: xấp xỉ tuyến tính
   forms:
     en: [linear approximations]
-  home: F1/12-approximation
+  home: F1/12-approximation/01-the-tangent-stands-in
   prerequisites: [derivative]
 - id: numerical-solution
   term:
