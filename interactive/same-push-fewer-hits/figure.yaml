@@ -1,0 +1,48 @@
+# P1, chapter 13. The same forty balls at 300 K and at another temperature, in a box with the length that keeps the pressure.
+# Each ball goes to and fro between the walls and does not notice the others, so its way is exact, and no program of sims/ runs
+# here. The box is 20 nm high and 3.45 nm deep. The balls have the mass of a nitrogen molecule. The still picture is
+# figs/P1/p1-13-same-push-fewer-hits.py.
+inputs:
+  - key: T
+    label: {en: "Temperature of the second box, <var>T</var> (K)", vi: "Nhiệt độ của hộp thứ hai, <var>T</var> (K)"}
+    min: 200
+    max: 900
+    step: 50
+    start: 600
+  - key: t
+    label: {en: "Time, <var>t</var> (ps)", vi: "Thời gian, <var>t</var> (ps)"}
+    min: 0
+    max: 100
+    step: 1
+    start: 100
+readout:
+  - key: rate
+    label: {en: "Hits, second box to first", vi: "Số lần va, hộp thứ hai so với hộp thứ nhất"}
+    digits: 2
+  - key: push
+    label: {en: "Push of a hit, second box to first", vi: "Lực đẩy mỗi lần va, hộp thứ hai so với hộp thứ nhất"}
+    digits: 2
+  - key: bar
+    label: {en: "Pressure in the second box", vi: "Áp suất trong hộp thứ hai"}
+    unit: bar
+    digits: 2
+say:
+  hot:
+    en: "At {T} K the gas has more room. Its balls hit the piston less often than at 300 K, and each hit is harder. The pressure is the same."
+    vi: "Ở {T} K khí có nhiều chỗ hơn. Các quả cầu va vào pít-tông ít lần hơn so với ở 300 K, và mỗi lần va mạnh hơn. Áp suất vẫn như cũ."
+  cold:
+    en: "At {T} K the gas has less room. Its balls hit the piston more often than at 300 K, and each hit is softer. The pressure is the same."
+    vi: "Ở {T} K khí có ít chỗ hơn. Các quả cầu va vào pít-tông nhiều lần hơn so với ở 300 K, và mỗi lần va nhẹ hơn. Áp suất vẫn như cũ."
+  same:
+    en: "Both boxes are at 300 K, and they are the same. Make the second one hotter."
+    vi: "Cả hai hộp ở 300 K và giống nhau. Hãy làm hộp thứ hai nóng hơn."
+# At one pressure the hits go as 1/sqrt(T) and the push as sqrt(T): at 600 K 0.70711 and 1.41421.
+checks:
+  - in: {T: 600, t: 100}
+    out: {rate: 0.7071067811865477, push: 1.4142135623730951, bar: 1.0004883404618394, hits: 16, say: hot}
+  - in: {T: 200, t: 100}
+    out: {rate: 1.2247448713915892, push: 0.8164965809277259, bar: 1.0004883404618392, hits: 26, say: cold}
+  - in: {T: 300, t: 0}
+    out: {rate: 1.0, push: 1.0, bar: 1.0004883404618392, hits: 19, say: same}
+  - in: {T: 900, t: 100}
+    out: {rate: 0.5773502691896257, push: 1.7320508075688772, bar: 1.0004883404618392, hits: 15, say: hot}

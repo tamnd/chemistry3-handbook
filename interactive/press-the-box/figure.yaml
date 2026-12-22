@@ -1,0 +1,51 @@
+# P1, chapter 13. Forty balls in a box with a piston. Each goes to and fro between the walls and does not notice the others, so
+# its way is exact, and no program of sims/ runs here. The box is 20 nm high and 3.45 nm deep. The balls have the mass of a
+# nitrogen molecule, and at 300 K and a length of 24 nm the pressure is 1 bar. The still picture is figs/P1/p1-13-press-the-box.py.
+inputs:
+  - key: L
+    label: {en: "Length of the box, <var>L</var> (nm)", vi: "Chiều dài hộp, <var>L</var> (nm)"}
+    min: 10
+    max: 36
+    step: 2
+    start: 24
+  - key: t
+    label: {en: "Time, <var>t</var> (ps)", vi: "Thời gian, <var>t</var> (ps)"}
+    min: 0
+    max: 100
+    step: 0.5
+    start: 100
+readout:
+  - key: rate
+    label: {en: "Hits in 1 ns", vi: "Số lần va trong 1 ns"}
+    digits: 0
+  - key: push
+    label: {en: "Mean push of a hit (10<sup>−23</sup> N s)", vi: "Lực đẩy trung bình mỗi lần (10<sup>−23</sup> N s)"}
+    digits: 2
+  - key: bar
+    label: {en: "Pressure, <var>p</var>", vi: "Áp suất, <var>p</var>"}
+    unit: bar
+    digits: 2
+  - key: product
+    label: {en: "<var>p</var> × <var>L</var>", vi: "<var>p</var> × <var>L</var>"}
+    unit: "bar nm"
+    digits: 1
+say:
+  start:
+    en: "The piston has taken {hits} hits so far. Push it in, and count again."
+    vi: "Pít-tông đã nhận {hits} lần va. Hãy đẩy nó vào và đếm lại."
+  less:
+    en: "The piston has taken {hits} hits so far. With less room the balls hit it more often, and each push is as strong as before."
+    vi: "Pít-tông đã nhận {hits} lần va. Khi chỗ ít hơn, các quả cầu va nhiều lần hơn, và mỗi lần vẫn mạnh như trước."
+  more:
+    en: "The piston has taken {hits} hits so far. With more room the balls hit it less often, and each push is as strong as before."
+    vi: "Pít-tông đã nhận {hits} lần va. Khi chỗ rộng hơn, các quả cầu va ít lần hơn, và mỗi lần vẫn mạnh như trước."
+# The hits are the marks of the still picture. The pressure by hand: 40 x 0.0083144626 x 300/(24 x 20 x 3.45) x 16.6054 = 1.0005 bar.
+checks:
+  - in: {L: 24, t: 100}
+    out: {hits: 19, rate: 200.17499999999998, push: 3.448667196670851, bar: 1.0004883404618392, say: start}
+  - in: {L: 12, t: 100}
+    out: {hits: 39, rate: 400.34999999999997, push: 3.448667196670851, bar: 2.0009766809236784, say: less}
+  - in: {L: 12, t: 50}
+    out: {hits: 19, rate: 400.34999999999997, push: 3.448667196670851, bar: 2.0009766809236784, say: less}
+  - in: {L: 36, t: 100}
+    out: {hits: 15, rate: 133.45, push: 3.4486671966708515, bar: 0.6669922269745596, say: more}

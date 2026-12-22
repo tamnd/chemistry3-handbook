@@ -17,3 +17,10 @@ title: Solutions
 3. In the box with hydrogen, 16 times. The molecule of oxygen has 16 times the mass of the molecule of hydrogen, so 1 g of hydrogen has 16 times as many molecules. The law counts molecules.
 4. Its share is 78 percent, so it has about 78 kPa.
 :::
+
+::: answer chk:hits-on-a-wall
+1. The way to the piston and back is twice as long, so there are half as many hits. The push of one hit stays the same, because the speed does.
+2. Nothing. Its speed toward the piston is zero, so it makes no hit there. It hits the two walls above and below instead.
+3. The can keeps its volume, so $\overline{v^2}$ goes with $T$ and becomes four times as large. The speed doubles. The hits are twice as hard and twice as frequent, and the pressure is four times as high.
+4. Each molecule touches the wall only for a moment, and then it is away for a long time. The push looks steady because an enormous number of hits comes in each second.
+:::
