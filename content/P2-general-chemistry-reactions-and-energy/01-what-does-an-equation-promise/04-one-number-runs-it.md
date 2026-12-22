@@ -18,7 +18,7 @@ The symbol is the Greek letter xi, and the unit is the mole. It tells how many t
 
 The definition speaks of one substance J, and it does not say which one. May you take any? Yes, and this is the reason why the number is useful.
 
-::: derivation der:eqp-extent (All amounts from one number) {lean="none: a planned statement on conserved atoms belongs to it and is not checked yet"}
+::: derivation der:eqp-extent (All amounts from one number)
 Let the reaction happen $N$ times. Each time, the number of particles of J changes by $\nu_\mathrm{J}$, so after $N$ times it has changed by $\nu_\mathrm{J} N$. Divide by the Avogadro constant to get moles:
 $$ n_\mathrm{J} - n_{\mathrm{J},0} = \nu_\mathrm{J}\,\frac{N}{N_\mathrm{A}}. $$
 The fraction $N/N_\mathrm{A}$ is the $\xi$ of the definition, and there is no J in it. So $\xi$ is the same for all substances, and
