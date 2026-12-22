@@ -14,7 +14,7 @@ Liquid oxygen runs down from a cold vessel between the poles of a strong magnet,
 
 Now the other gas of the air. Nitrogen can be made liquid too, and lecture halls show it at the same kind of magnet. It falls through the gap as water does. The magnet does not seem to notice it.
 
-The two are neighbours in the table. A nitrogen molecule has 14 electrons, and an oxygen molecule has 16. Two more electrons, and the liquid hangs on a magnet. Chapter 10 gives us a way to draw these electrons, with dots for the pairs. We draw oxygen, we find all electrons in pairs, and nothing in the drawing tells us about a magnet.
+The two are neighbours in the table. A nitrogen molecule has 14 electrons, and an oxygen molecule has 16. Two more electrons, and the liquid hangs on a magnet. You met this riddle in @sec:where-the-dots-fail. The dots of Chapter 10 put all electrons of oxygen in pairs, and nothing in the drawing tells us about a magnet.
 
 So either the magnet is wrong or the drawing is. This chapter finds out which one, and then it starts again with a better question. The dots ask how the electrons can be shared out in pairs. We shall ask where a single electron can be when it has two nuclei.
 
@@ -41,4 +41,4 @@ The answers are: two, with opposite spins; all three, one in each orbital; nothi
 
 ## Predict
 
-Two hydrogen atoms that meet can form a molecule, and one shared pair holds them together. Two helium atoms bring four electrons. That is enough for two pairs, and still the gas in a balloon is made of single atoms. Nobody finds $\ce{He2}$ in it. Why not? Write down your reason in one or two sentences, and how sure you are. "Because helium is a noble gas" is a name and not a reason. Section 12.2 has an answer that you can count.
+Two hydrogen atoms that meet can form a molecule, and one shared pair holds them together. Two helium atoms bring four electrons. That is enough for two pairs, and still the gas in a balloon is made of single atoms. Nobody finds $\ce{He2}$ in it. Why not? Write down your reason in one or two sentences, and how sure you are. "Because helium is a noble gas" is a name and not a reason. @sec:waves-add-or-cancel has an answer that you can count.

@@ -51,7 +51,7 @@ Three molecules of water. A stick is a covalent bond, and it belongs to one mole
 From here on this book draws a pull between molecules as a dashed line, and never as a stick. The two differ by a factor of ten or more, and @fig:sti-two-energies puts them side by side. Look for $RT$ in it, which is 2.48 kJ/mol at room temperature. It tells you how large the kicks are that a molecule gets from its neighbours at this temperature. A covalent bond does not notice them. An intermolecular force of a few kJ/mol does.
 
 ::: figure fig:sti-two-energies {fig=p1-14-two-energies width=1}
-Teal: energies between molecules. Grey: energies inside them. From one line to the next the scale goes up by a factor of ten, or else the short bars would be too short to see. The values for argon and for ice come in sections 2 and 4.
+Teal: energies between molecules. Grey: energies inside them. From one line to the next the scale goes up by a factor of ten, or else the short bars would be too short to see. The values for argon and for ice come in @sec:clouds-that-lean and @sec:the-hydrogen-bond.
 :::
 
 ## The price list fails, and that is good

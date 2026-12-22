@@ -67,7 +67,7 @@ Good. A picture that fails at one point tells you where to look. Here is a list 
 3. Nitrogen has a short bond that is hard to break, and no single electron.
 4. Oxygen has a double bond *and* two single electrons, which point the same way.
 
-At the end of Section 12.3 we go through this list again, line by line.
+At the end of @sec:the-second-row we go through this list again, line by line.
 
 ::: check chk:oxygen-stays
 1. Why does liquid nitrogen show nothing at the magnet, although each of its molecules has 14 electrons?

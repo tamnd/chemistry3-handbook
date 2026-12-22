@@ -22,7 +22,7 @@ A 2s wave and a 2p wave of one atom, added (above) and subtracted (below). The c
 
 Such a mix of orbitals of one atom is a **hybrid orbital**. It has something that neither parent has: it points one way. For two equal shares, and two waves that fall off alike with the distance, the electron is on the front side in 93 of 100 measurements. A wave of hydrogen that comes from this side meets it better than it would meet a 2p wave, and a better meeting means a lower bonding level.
 
-Two waves went in and two mixes came out, exactly as in Section 12.2. You can also take one s wave and two p waves, or one s and all three p. Then three or four mixes come out. If they are to be equal, each gets an equal share of the s wave, and their directions are fixed, as in @fig:mag-sp-sp2-sp3.
+Two waves went in and two mixes came out, exactly as in @sec:waves-add-or-cancel. You can also take one s wave and two p waves, or one s and all three p. Then three or four mixes come out. If they are to be equal, each gets an equal share of the s wave, and their directions are fixed, as in @fig:mag-sp-sp2-sp3.
 
 ::: figure fig:mag-sp-sp2-sp3 {fig=p1-12-sp-sp2-sp3 width=1 interactive=mix-and-turn}
 The three sets of equal mixes. Only the large lobes are drawn. The name counts the waves that went in: sp³ is made of one s wave and three p waves.
@@ -82,7 +82,7 @@ Left: the two groups of outer electrons in methane. The energies are measured. T
 Does this say that the hybrids are wrong? No, and the reason is a good exercise in what this chapter is about. The four bonds are equal, but they meet at the carbon atom, so they are not independent. Two equal levels that act on each other part, one lower and one higher. What do four do?
 
 ::: derivation der:mag-four-bonds (Four equal levels part into one and three)
-Let each bond have the energy $\alpha$, and let each pair of bonds act on each other with the coupling $\beta$. An orbital has the amounts $c_1, c_2, c_3, c_4$ of the four. As in Section 12.2, what the others do to the first amount has to come out as $E$ times this amount:
+Let each bond have the energy $\alpha$, and let each pair of bonds act on each other with the coupling $\beta$. An orbital has the amounts $c_1, c_2, c_3, c_4$ of the four. As in @sec:waves-add-or-cancel, what the others do to the first amount has to come out as $E$ times this amount:
 $$ \alpha c_1 + \beta\,(c_2 + c_3 + c_4) = E c_1, $$
 and the same for the other three. Write $s$ for the sum of all four amounts. Then $c_2 + c_3 + c_4 = s - c_1$, and each of the four lines says
 $$ (\alpha - \beta - E)\,c_i = -\beta s. $$
