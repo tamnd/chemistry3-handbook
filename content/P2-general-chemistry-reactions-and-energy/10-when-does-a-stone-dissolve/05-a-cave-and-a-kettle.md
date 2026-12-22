@@ -84,6 +84,14 @@ The limestone in a litre of water at 25 °C against the pressure of carbon dioxi
 
 The air in a real cave is not as fresh as the air outside. In the cave in Gibraltar of the chapter's first page it had 2,496 parts in a million, six times the outside air [@baker2014]. The water keeps 88 mg there and leaves 51. When wind blows through a cave, its stones grow faster.
 
+::: simulation sim:sto-cave-drip (Your own cave) {sim=cave-drip}
+The program solves the six facts for one litre three times: in the rock, in the cave when the gas has just left, and in the cave after the stone has come out. Without any change it takes the hill of @fig:sto-cave-map.
+
+- Give the soil eight times the gas, with `-below 0.08`. The water carries twice the stone. Does it also leave twice the stone in the cave? Guess first.
+- Close the cave until its air is like that in Gibraltar, with `-above 0.0025`. How much stone does each litre leave now?
+- Let the water take its gas in the soil and meet the limestone later, far from any air, with `-closed`. What does this drop do to the walls of the cave?
+:::
+
 ## Two full waters make a hungry one {#sec:sto-mixing}
 
 Now something odd. Take water from under a thin soil, with $p = 0.0010$. It is full of limestone, with 65 mg in a litre. Take water from under a thick forest soil, with $p = 0.10$. It is full too, with 299 mg. Neither of them can dissolve another grain. Pour one litre of each together. What can the mixture do?
