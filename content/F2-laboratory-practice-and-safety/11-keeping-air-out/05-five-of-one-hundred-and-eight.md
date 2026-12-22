@@ -34,7 +34,7 @@ The 108 entries, one square for each.
 
 **The flame.** 36 of the 108 entries have it, one in three.
 
-**The sentence.** Five entries have one of the five codes, and all five have a flame: white phosphorus with H250, lithium, sodium and potassium with H260, and calcium with H261. So of the 36 flames only five are of this kind. The other 31 are liquids and gases, such as ethanol and methane. Their sentence says only that they burn, and nearly all of them need a spark or a hot surface for that. One of them does not always. Phosphane is a very poisonous gas, and the agreement of @sec:air-agreement-asks names it among the substances that light themselves in air [@ucagreement2012]. The table has no code for this. So five is the number of the codes, and not the number of the dangers.
+**The sentence.** Five entries have one of the five codes, and all five have a flame: white phosphorus with H250, lithium, sodium and potassium with H260, and calcium with H261. So of the 36 flames only five are of this kind. The other 31 are liquids and gases, such as ethanol and methane. Their sentence says only that they burn, and nearly all of them need a spark or a hot surface for that. One of them does not always. Phosphane is a poisonous gas, and the agreement of @sec:air-agreement-asks names it among the substances that light themselves in air [@ucagreement2012]. The table has no code for this. So five is the number of the codes, and not the number of the dangers.
 
 What does this do to your eye? After thirty bottles with a flame you have learned that a flame means "keep it away from fire". You were right nearly every time. This is how the thirty-first can surprise you.
 
