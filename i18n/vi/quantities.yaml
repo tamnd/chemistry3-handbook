@@ -45,6 +45,10 @@ amount concentration: nồng độ mol
 amount concentration at the start: nồng độ mol ban đầu
 dilution factor: hệ số pha loãng
 number of dilution steps: số bước pha loãng
+intensity of light: cường độ ánh sáng
+absorbance: độ hấp thụ
+length of the way of the light in the liquid: độ dài đường đi của ánh sáng trong chất lỏng
+molar absorption coefficient: hệ số hấp thụ mol
 extent of reaction: độ tiến triển của phản ứng
 heat: nhiệt lượng
 heat capacity at constant pressure: nhiệt dung đẳng áp

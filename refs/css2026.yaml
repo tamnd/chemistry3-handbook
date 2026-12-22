@@ -1,0 +1,10 @@
+key: css2026
+type: web
+title: CSS Color Module Level 4, Editor's Draft
+authors: [Chris Lilley, Lea Verou, Tab Atkins]
+publisher: World Wide Web Consortium
+year: 2026
+url: https://drafts.csswg.org/css-color-4/
+accessed: 2026-12-22
+open: true
+note: The section on the colour space sRGB has the function from the number of a pixel to the light.
