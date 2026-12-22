@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của đường cong
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/04-the-shape-of-the-curve.md
-source_hash: 23b98308
+source_hash: b6527252
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Ta không đoán một nghiệm rồi thử lại. Ta đã bắt đầu từ m�
 Nhiều sách tìm ra cùng đường cong này theo cách khác. Họ viết $\mathrm{d}c/c = -k\,\mathrm{d}t$ rồi lấy tích phân hai vế, và được $\ln c - \ln c_0 = -kt$. Cách này nhanh, và nó cần $c$ luôn lớn hơn không.
 
 ::: lean der:fas-first-order
-**Máy tính đã kiểm tra điều này.** Nếu lúc nào $c$ cũng thay đổi với tốc độ $-k\,c$, và $c = c_0$ lúc đầu, thì $c = c_0\,e^{-kt}$. Lean đã kiểm tra rằng đường cong này tuân theo phương trình ấy, và không đường cong nào khác làm được. Nó cũng đã kiểm tra @der:fas-half-life, với $k$ lớn hơn không, và đường cong của @der:fas-second-order. Lean không kiểm tra rằng phản ứng của bạn có bậc một. Chỉ số liệu của bạn mới nói được điều đó.
+**Máy tính đã kiểm tra điều này.** Nếu lúc nào $c$ cũng thay đổi với tốc độ $-k\,c$, và $c = c_0$ lúc đầu, thì $c = c_0\,e^{-kt}$. Lean đã kiểm tra rằng đường cong này tuân theo phương trình ấy, và không đường cong nào khác làm được. Nó cũng đã kiểm tra @der:fas-half-life, với $k$ lớn hơn không, cùng các đường của @der:fas-second-order và @der:fas-zero-order. Đường thẳng của @der:fas-first-order-line được kiểm tra theo cả hai chiều. Lean không kiểm tra rằng phản ứng của bạn có bậc một. Chỉ số liệu của bạn mới nói được điều đó.
 :::
 
 Vậy những khoảng thời gian gần bằng nhau lúc nãy không phải là ngẫu nhiên.
@@ -98,8 +98,13 @@ hay 7,7 phút, như trong lần chạy 26. Các giá trị khác tính theo cùn
 
 ## Biến nó thành đường thẳng {#sec:fas-make-it-straight}
 
-Mắt người nhận ra một đường thẳng rất giỏi, nhưng so các đường cong thì rất kém. Nhiều đường cong đi xuống rồi thoải dần, và trông giống nhau. Vì vậy ta biến đường cong của bậc một thành một đường thẳng. Lấy logarit của @eq:fas-first-order:
+Mắt người nhận ra một đường thẳng rất giỏi, nhưng so các đường cong thì rất kém. Nhiều đường cong đi xuống rồi thoải dần, và trông giống nhau. Vì vậy ta biến đường cong của bậc một thành một đường thẳng.
+
+::: derivation der:fas-first-order-line (Đường thẳng của bậc một)
+Cho $c$ luôn lớn hơn không. Lấy logarit của @eq:fas-first-order. Logarit của một tích là một tổng, và $\ln e^{-kt} = -kt$:
 $$ \ln c = \ln c_0 - k\,t. $$ {#eq:fas-first-order-line}
+Chiều ngược lại cũng đúng. Nếu logarit của $c$ giảm theo đường thẳng này thì $c = e^{\ln c_0 - kt} = c_0\,e^{-kt}$. Theo @der:fas-first-order, đó là diễn biến của bậc một chứ không của bậc nào khác.
+:::
 
 Trước hết chia mỗi $c$ cho đơn vị của nó, rồi vẽ logarit theo thời gian. Nếu bậc là một, các điểm nằm trên một đường thẳng, và độ dốc của nó là $-k$. Nếu không, bậc không phải là một. Trong một bình kín ở một nhiệt độ, áp suất $p$ của $\ce{N2O5}$ tỉ lệ với $c$, nên $\ln p$ có cùng độ dốc.
 
@@ -147,7 +152,17 @@ Tính theo mô hình của [@kerr2019] cho hỗn hợp thứ ba. Sau lúc chuy�
 
 ## Ba dấu vân tay {#sec:fas-fingerprints}
 
-Còn một bậc nữa mà bạn đã thấy. Trước lúc chuyển màu, vitamin C giảm theo một đường thẳng. Tốc độ của nó không phụ thuộc vào lượng còn lại, nên bậc theo vitamin C là không: $c = c_0 - kt$, cho đến khi hết. Một nửa mất đi lúc $t_{1/2} = c_0/(2k)$. Lần còn một nửa tiếp theo, xuống đến một phần tư, chỉ mất nửa thời gian này, vì lượng phải mất chỉ bằng một nửa còn tốc độ vẫn thế.
+Còn một bậc nữa mà bạn đã thấy. Trước lúc chuyển màu, vitamin C giảm theo một đường thẳng. Tốc độ của nó không phụ thuộc vào lượng còn lại, nên bậc theo vitamin C là không.
+
+::: derivation der:fas-zero-order (Phản ứng bậc không giảm dần thế nào)
+Độ dốc lúc nào cũng như nhau, $\mathrm{d}c/\mathrm{d}t = -k$, chừng nào còn chất. Một đường có cùng độ dốc ở mọi chỗ là một đường thẳng, và nó bắt đầu từ $c_0$:
+$$ c = c_0 - k\,t. $$ {#eq:fas-zero-order}
+Nó chạm số không lúc $t = c_0/k$, và ở đó phương trình này hết hiệu lực. Một nửa mất đi khi $kt = c_0/2$, nên
+$$ t_{1/2} = \frac{c_0}{2k}. $$ {#eq:fas-zero-half-life}
+Đó là một nửa của toàn bộ thời gian.
+:::
+
+Lần còn một nửa tiếp theo, xuống đến một phần tư, chỉ mất nửa thời gian này, vì lượng phải mất chỉ bằng một nửa còn tốc độ vẫn thế.
 
 | Bậc | Tốc độ | Đồ thị thẳng | Chu kì bán huỷ đầu tiên | Chu kì bán huỷ tiếp theo |
 | --- | --- | --- | --- | --- |
