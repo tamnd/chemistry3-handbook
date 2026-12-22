@@ -40,7 +40,7 @@ An uncertainty that you compute from the scatter of repeated readings comes from
 Three places where an uncertainty of type B can come from: a tolerance printed on glass, a certificate, and a line in a table. All numbers in the picture are examples.
 :::
 
-The letter belongs to your way of knowing and not to the cause. Buy ten syringes of ten makers and weigh one fill of each. Then the marks scatter before your eyes, and the same cause has become type A. And if you have never tested your hand, you guess it, and it is type B.
+The letter belongs to your way of knowing and not to the cause. If you had ten syringes of ten makers and weighed one fill of each, the marks would scatter before your eyes. The same cause would then be of type A. And if you have never tested your hand, you guess it, and it is type B.
 
 ## Is a guess as good as a measurement? {#sec:bud-a-guess}
 
