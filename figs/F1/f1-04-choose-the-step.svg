@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.66pt" height="184.33pt" viewBox="0 0 297.66 184.33">
 <!-- figure f1-04-choose-the-step from figs/F1/f1-04-choose-the-step.py, function choose_the_step; fig:slo-choose-the-step -->
-<metadata id="m3-figure">{"name": "f1-04-choose-the-step", "source": "figs/F1/f1-04-choose-the-step.py", "function": "choose_the_step", "labels": ["fig:slo-choose-the-step"], "sha256": "611653c5c59a6300992bdb2386e1fd5125bad0510caab921e528067e02fce34d", "kind": "graph", "alt": "The error of the slope against the time between the two readings, from 1 to 20 minutes. The part from the noise falls steeply, the part from the bend rises, and the two cross at 10 minutes. The error of both together is smallest near 9 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-choose-the-step", "source": "figs/F1/f1-04-choose-the-step.py", "function": "choose_the_step", "labels": ["fig:slo-choose-the-step"], "sha256": "b007f541a1b4c48f58ebe3ff5ac2c0f079abe464118ce1fdffbccaf3ba404d2b", "kind": "graph", "alt": "The error of the slope against the time between the two readings, from 1 to 20 minutes. The part from the noise falls steeply, the part from the bend rises, and the two cross at 10 minutes. The error of both together is smallest near 9 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.41pt" height="131.51pt" viewBox="0 0 374.41 131.51">
 <!-- figure f1-04-hill-or-road from figs/F1/f1-04-hill-or-road.py, function hill_or_road; fig:slo-hill-or-road -->
-<metadata id="m3-figure">{"name": "f1-04-hill-or-road", "source": "figs/F1/f1-04-hill-or-road.py", "function": "hill_or_road", "labels": ["fig:slo-hill-or-road"], "sha256": "b38f5e9ce2a39d3a6fbe8cb50c411e3887f518878ff16a502a260a4c31782e90", "kind": "drawing", "alt": "(a) A road from the side: level from A to B, up to C, down to D, level to E. (b) The distance on this road against the time of a rider. The graph never goes down. From B to C, on the way up, it is flattest, and from C to D, on the way down, it is steepest."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-hill-or-road", "source": "figs/F1/f1-04-hill-or-road.py", "function": "hill_or_road", "labels": ["fig:slo-hill-or-road"], "sha256": "1d3d7b46c056d118e2987b0f98030116d5943ff3e6e27d34dec3ffe982fd1c95", "kind": "drawing", "alt": "(a) A road from the side: level from A to B, up to C, down to D, level to E. (b) The distance on this road against the time of a rider. The graph never goes down. From B to C, on the way up, it is flattest, and from C to D, on the way down, it is steepest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ Left: the twenty readings of 1850. Right: the size of the slope between each rea
 
 What happened in the half hour before noon? Did somebody shake the tube? Did the sun come in? Think of a cause of your own before you read on.
 
-Look at the numbers in the table. They end in .00, .25, .50 or .75, all of them. Wilhelmy read his instrument to a quarter of a degree. A quarter of a degree in 30 minutes is 0.008 degrees per minute, and that is the whole bump. Perhaps nothing happened at all.
+Look at the numbers in the table. They end in .00, .25, .50 or .75, all of them. Wilhelmy read his instrument to a quarter of a degree. A quarter of a degree in 30 minutes is 0.008 degrees per minute, and that is the whole bump. Perhaps nothing happened at all. From this one step you cannot know.
 
 The left picture is smooth, and the right one stumbles. Each slope between neighbours is the *difference* of two numbers that are nearly equal, and the small errors do not go away in it. They are most of what is left.
 
@@ -41,7 +41,7 @@ Put in the sugar. Rounding to a quarter of a degree makes a typical error of 0.0
 So take readings that are far apart. Is there a price? For sugar we cannot check, since nobody knows the true slope. Let us test it on a curve whose slope we know. For @fig:slo-noise a computer takes $\mathrm{e}^{-0.1\,t}$ with $t$ in minutes, reads it each half minute, and adds a random error of about 0.01 to each reading. The rules of @sec:the-rules give the true slope.
 
 ::: figure fig:slo-noise {fig=f1-04-noise width=1}
-Slopes from the same simulated readings. (a) From neighbours. (b) From readings 3 minutes apart. (c) From readings 16 minutes apart.
+Slopes from the same simulated readings. (a) From neighbours. (b) From readings 3 minutes apart. (c) From readings 16 minutes apart. In (a) a few slopes lie outside the picture.
 :::
 
 In (a) the slopes are useless. Some of them are even positive, as if the substance came back. In (b) they follow the line. In (c) they are the smoothest of all, and they are wrong: they lie below the true slope for the first half of the time. Such an error is worse than the scatter in (a), because nothing in the picture warns you.
@@ -105,9 +105,9 @@ In each minute about 0.3 percent of the sugar *that is still there* reacts, in t
 The size of the slope against the distance from the end. The upright bars show the error for $\sigma$ = 0.1 degrees. The line goes through zero.
 :::
 
-The points lie around the line, but not all of them within their bars. Those between 20 and 35 degrees lie above it. They belong to the hours around noon. The table of 1850 also has a few temperatures: 15.5 °C at the start, 18 °C after five and a half hours, and 14.5 °C in the evening. A warmer tube reacts faster, as you saw in @sec:slo-ten-degrees. So the high points may be the warm room. This would be a real effect, and it is larger than the noise. The bump before noon is not.
+The points lie around the line, but not all of them within their bars. Four neighbours between 19 and 32 degrees all lie above it, by three to six times their error. They belong to the hours from half past eleven to half past two. The last two points lie below the line, by two and by almost four times their error. They belong to the last two hours, from half past four to half past six. The table of 1850 also has a few temperatures: 15.5 °C at the start, 18 °C after five and a half hours, and 14.5 °C in the evening. A warmer tube reacts faster, as you saw in @sec:slo-ten-degrees. So the high points may be the warm room, and the low ones the cool evening.
 
-That is the use of an error. It tells you which story to tell and which one to leave out.
+The first of the four high points is the bump. Look back at what you could know about it. The step from 0.108 to 0.117 is no larger than the noise, and that step by itself says nothing. Only the line, which shows where the points should lie, and the three neighbours on the same side make the bump part of something real. This is the use of an error. It tells you when one step is too little to tell a story, and when several of them together are enough.
 
 ::: check chk:slopes-from-data
 1. A thermometer reads to 0.1 K, with a typical error of 0.1 K. You take a reading each second. How large is the error of a slope between neighbours? And over one minute?

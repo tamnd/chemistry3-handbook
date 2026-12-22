@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="112.45pt" viewBox="0 0 378.71 112.45">
 <!-- figure f1-04-prob-which-tangent from figs/F1/f1-04-prob-which-tangent.py, function prob_which_tangent; fig:slo-prob-which-tangent -->
-<metadata id="m3-figure">{"name": "f1-04-prob-which-tangent", "source": "figs/F1/f1-04-prob-which-tangent.py", "function": "prob_which_tangent", "labels": ["fig:slo-prob-which-tangent"], "sha256": "6d2f5b1c7c9d91acd9666c9725c807be8fc32425be1fc68c6ff6f58e3dc70df1", "kind": "graph", "alt": "Four panels, each with a curve and a straight line through a point P. (a) An S-shaped curve and a line that is steeper than the curve at P. (b) A wavy curve and a level line that touches it in its valley P and cuts it again far to the right. (c) A hill and a line that cuts it at P and at a second point nearby. (d) The S-shaped curve and a line that has its direction at P and goes through it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-prob-which-tangent", "source": "figs/F1/f1-04-prob-which-tangent.py", "function": "prob_which_tangent", "labels": ["fig:slo-prob-which-tangent"], "sha256": "bcfff731032b2610110d36d46a1199e813cf74824d74aa0f39f9ff7de7ddbfef", "kind": "graph", "alt": "Four panels, each with a curve and a straight line through a point P. (a) An S-shaped curve and a line that is steeper than the curve at P. (b) A wavy curve and a level line that touches it in its valley P and cuts it again far to the right. (c) A hill and a line that cuts it at P and at a second point nearby. (d) The S-shaped curve and a line that has its direction at P and goes through it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

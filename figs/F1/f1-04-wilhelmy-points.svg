@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.48pt" height="127.69pt" viewBox="0 0 375.48 127.69">
 <!-- figure f1-04-wilhelmy-points from figs/F1/f1-04-wilhelmy-points.py, function wilhelmy_points; fig:slo-wilhelmy-points -->
-<metadata id="m3-figure">{"name": "f1-04-wilhelmy-points", "source": "figs/F1/f1-04-wilhelmy-points.py", "function": "wilhelmy_points", "labels": ["fig:slo-wilhelmy-points"], "sha256": "f579b4efcafb94575985022f5a9d01236c65e5f03df1871df986b6fd3322a410", "kind": "graph", "alt": "Two graphs against the time in minutes. The first has twenty readings of the angle on a smooth falling row. The second has the size of the slope between neighbours as steps. It falls from 0.20 to 0.02 degrees per minute, but not evenly: it stays level for an hour, and between 210 and 240 minutes it goes up again."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-wilhelmy-points", "source": "figs/F1/f1-04-wilhelmy-points.py", "function": "wilhelmy_points", "labels": ["fig:slo-wilhelmy-points"], "sha256": "9ee208e739d2a21745879e32dbf82ace76bd1184e1173a6ae5729939628f3709", "kind": "graph", "alt": "Two graphs against the time in minutes. The first has twenty readings of the angle on a smooth falling row. The second has the size of the slope between neighbours as steps. It falls from 0.20 to 0.02 degrees per minute, but not evenly: it stays level for an hour, and between 210 and 240 minutes it goes up again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

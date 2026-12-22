@@ -1,0 +1,49 @@
+# F1, chapter 4. A fizzy tablet in water: the mass that has left the cup, 0.5 (1 - exp(-k t)) in grams, with the invented rule
+# k = 0.025/s at 22 °C and twice as much for each 12 degrees. The slope falls along the curve, and the slope divided by what is
+# still to come does not. The still picture is figs/F1/f1-04-tablet-data.py.
+inputs:
+  - key: temp
+    label: {en: "Temperature of the water (°C)", vi: "Nhiệt độ của nước (°C)"}
+    min: 10
+    max: 40
+    step: 2
+    start: 22
+  - key: time
+    label: {en: "Time of the slope (s)", vi: "Thời điểm lấy độ dốc (s)"}
+    min: 0
+    max: 200
+    step: 5
+    start: 30
+readout:
+  - key: slope
+    label: {en: "Slope", vi: "Độ dốc"}
+    unit: "mg/s"
+    digits: 2
+  - key: left
+    label: {en: "Still to come", vi: "Còn sẽ thoát ra"}
+    unit: "mg"
+    digits: 0
+  - key: ratio
+    label: {en: "Slope divided by still to come", vi: "Độ dốc chia cho phần còn lại"}
+    unit: "%/s"
+    digits: 2
+say:
+  start:
+    en: "Near the start the curve is steepest, and nearly all of the gas is still to come. Now move the time."
+    vi: "Gần lúc đầu đường cong dốc nhất, và gần như toàn bộ khí còn chưa thoát ra. Hãy đổi thời điểm."
+  middle:
+    en: "The slope and the gas that is still to come get smaller together. Their quotient does not change with the time, only with the temperature."
+    vi: "Độ dốc và lượng khí còn lại cùng giảm. Thương của chúng không đổi theo thời gian, chỉ đổi theo nhiệt độ."
+  end:
+    en: "Hardly any gas is still to come. On a real scale the last digit now hides the slope."
+    vi: "Hầu như không còn khí thoát ra. Trên một cái cân thật, chữ số cuối cùng bây giờ che mất độ dốc."
+# By hand: at 22 °C and 0 s the slope is 0.025 x 500 = 12.5 mg/s. At 34 °C, k = 0.05, and at 20 s 500/e = 183.94 mg are left.
+checks:
+  - in: {temp: 22, time: 0}
+    out: {slope: 12.5, left: 500, ratio: 2.5, say: start}
+  - in: {temp: 34, time: 20}
+    out: {slope: 9.1969860292861, left: 183.9397205857212, ratio: 5, say: middle}
+  - in: {temp: 10, time: 80}
+    out: {slope: 2.2992465073215, left: 183.9397205857212, ratio: 1.25, say: middle}
+  - in: {temp: 34, time: 100}
+    out: {slope: 0.1684486749771, left: 3.3689734995427, ratio: 5, say: end}

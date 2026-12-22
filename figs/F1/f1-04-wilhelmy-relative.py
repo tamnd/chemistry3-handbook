@@ -11,6 +11,9 @@ RATE = np.array([-s for _, _, s in steps()])
 WAIT = np.array([b - a for a, b, _ in steps()])
 RATIO = float((LEFT * RATE).sum() / (LEFT * LEFT).sum())
 assert round(RATIO, 4) == 0.0032
+OFF = (RATE - RATIO * LEFT) / (0.1 * 2 ** 0.5 / WAIT)  # how many errors each point lies above the line
+HIGH = (LEFT > 18.5) & (LEFT < 32)
+assert HIGH.sum() == 4 and [round(float(x)) for x in OFF[HIGH]] == [3, 4, 6, 6] and [round(float(x), 1) for x in OFF[-2:]] == [-2.2, -3.6]
 
 
 @figure("f1-04-wilhelmy-relative", size=(WIDE, 2.8), aspect="auto", kind="graph",

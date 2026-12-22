@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="147.4pt" viewBox="0 0 378.71 147.4">
 <!-- figure f1-04-chapter-map from figs/F1/f1-04-chapter-map.py, function chapter_map; fig:slo-chapter-map -->
-<metadata id="m3-figure">{"name": "f1-04-chapter-map", "source": "figs/F1/f1-04-chapter-map.py", "function": "chapter_map", "labels": ["fig:slo-chapter-map"], "sha256": "10f03e0d4b117eb3796cff6c990e9b2dfcda9da1c7925c322c4198283eb3a039", "kind": "drawing", "alt": "Four small pictures of the same falling curve. Two readings give the mean slope: which interval, which unit? One point gives the tangent: is there a corner, height or slope? A formula gives the slope by rules: is the unknown below or upstairs? A table gives the slope of the best line: too close is noise, too far is the bend."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-chapter-map", "source": "figs/F1/f1-04-chapter-map.py", "function": "chapter_map", "labels": ["fig:slo-chapter-map"], "sha256": "4b9173782cdf2e1a2f40c6afd8825e60963b4fe95f794946a33e4080915f3ddd", "kind": "drawing", "alt": "Four small pictures of the same falling curve. Two readings give the mean slope: which interval, which unit? One point gives the tangent: is there a corner, height or slope? A formula gives the slope by rules: is the unknown below or upstairs? A table gives the slope of the best line: too close is noise, too far is the bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

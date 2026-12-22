@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="122.71pt" viewBox="0 0 378.71 122.71">
 <!-- figure f1-04-bend from figs/F1/f1-04-bend.py, function bend; fig:slo-bend -->
-<metadata id="m3-figure">{"name": "f1-04-bend", "source": "figs/F1/f1-04-bend.py", "function": "bend", "labels": ["fig:slo-bend"], "sha256": "b06b2dcddb0a21690f25cef949d312aba203bea592067b51e6b12242cb7646f8", "kind": "graph", "alt": "Three curves. (a) A curve like a cup, and a dashed chord above it. (b) A curve like a cap, and a dashed chord below it. (c) A curve that is first a cup and then a cap. A dot marks the place where it is steepest and the bend changes."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-bend", "source": "figs/F1/f1-04-bend.py", "function": "bend", "labels": ["fig:slo-bend"], "sha256": "2e03ade6435e136f953268fc9d5b398c0e08d2728f2b2f05f58b69229c89cdd7", "kind": "graph", "alt": "Three curves. (a) A curve like a cup, and a dashed chord above it. (b) A curve like a cap, and a dashed chord below it. (c) A curve that is first a cup and then a cap. A dot marks the place where it is steepest and the bend changes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -3,7 +3,7 @@
 import math
 
 import numpy as np
-from _f1_04 import AIR, OTHER, SIGMA, SLOPE, K
+from _f1_04 import OTHER, SIGMA, SLOPE, K
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
@@ -24,6 +24,7 @@ for _n in SPANS[:2]:
     _off = [s - (math.exp(-K * (t + _n * DT / 2)) - math.exp(-K * (t - _n * DT / 2))) / (_n * DT) for t, s in slopes(_n)]
     assert abs(np.std(_off) / (math.sqrt(2) * SIGMA / (_n * DT)) - 1) < 0.35
 _t, _s = slopes(32)[4]
+assert 0 < sum(not -0.15 <= s <= 0.03 for _, s in slopes(1)) < 10 and all(-0.15 <= s <= 0.03 for n in SPANS[1:] for _, s in slopes(n))
 assert _t == 10.0 and _s < -K * math.exp(-1) - 0.002   # a long step misses the curve by its bend
 
 
@@ -40,6 +41,5 @@ def noise(c):
         c.curve(f.fn(lambda t: -K * math.exp(-K * t), 0, 30), color=OTHER, width=1.6)
         c.points([f(t, s) for t, s in pts], color=SLOPE, r=1.5)
         c.text((7.5 * i + 0.1, 6.3), f"({'abc'[i]}) {n * DT:g} min apart", pos="right", gap=0)
-    c.text((0.0, -1.6), "slope (1/min)", pos="right", gap=0, color=SLOPE)
-    c.text((4.6, -1.6), "true slope", pos="right", gap=0, color=OTHER)
-    c.text((8.6, -1.6), "simulated readings", pos="right", gap=0, color=AIR)
+    c.text((0.0, -1.6), "slope from two readings (1/min)", pos="right", gap=0, color=SLOPE)
+    c.text((9.6, -1.6), "true slope", pos="right", gap=0, color=OTHER)

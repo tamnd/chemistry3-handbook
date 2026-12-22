@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="146.92pt" viewBox="0 0 374.89 146.92">
 <!-- figure f1-04-c-over-t from figs/F1/f1-04-c-over-t.py, function c_over_t; fig:slo-c-over-t -->
-<metadata id="m3-figure">{"name": "f1-04-c-over-t", "source": "figs/F1/f1-04-c-over-t.py", "function": "c_over_t", "labels": ["fig:slo-c-over-t"], "sha256": "56b6342983236ca73f38f9e413eb093507f1fd25a40279921ab43c121416bcf3", "kind": "graph", "alt": "Two graphs of a concentration against the time. (a) A product rises and gets flatter. At 20 minutes the dashed line from the origin has the slope 0.20 and the tangent has the slope 0.09. (b) A substance falls. At 20 minutes the dashed line from the origin goes up with 0.12, and the tangent goes down with 0.17."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-c-over-t", "source": "figs/F1/f1-04-c-over-t.py", "function": "c_over_t", "labels": ["fig:slo-c-over-t"], "sha256": "ae530a8eb9d4a9ee9e306dadca159b933d275be980a47893993c49a46a8c986a", "kind": "graph", "alt": "Two graphs of a concentration against the time. (a) A product rises and gets flatter. At 20 minutes the dashed line from the origin has the slope 0.20 and the tangent has the slope 0.09. (b) A substance falls. At 20 minutes the dashed line from the origin goes up with 0.12, and the tangent goes down with 0.17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
