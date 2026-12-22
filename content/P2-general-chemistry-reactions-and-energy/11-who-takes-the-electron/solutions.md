@@ -30,3 +30,10 @@ title: Solutions
 3. Yes. Chlorine stands lower than bromine and takes the electrons of the bromide ions: $\ce{Cl2 + 2Br- -> 2Cl- + Br2}$, with $E^\circ = 1.36 - 1.08 = 0.28$ V.
 4. Each potential goes down by 0.339 V, so zinc gets $-1.101$ V and silver gets $+0.460$ V. The voltage of the cell is still 1.561 V, because a difference does not care about the zero.
 :::
+
+::: answer chk:voltage-is-gibbs
+1. One mole of copper sends two moles of electrons, and the work is at most $2F \times \qty{0.460}{V} = \qty{88.8}{kJ/mol}$. One mole of silver takes one mole of electrons, so half of it, 44.4 kJ.
+2. $\log K = -0.059/0.05916$, close to $-1$, so $K = 0.10$. A negative voltage does not mean that nothing happens. The reaction runs until the quotient has reached 0.10, and then it stops.
+3. The areas are $2 \times 0.695$ and $2 \times 1.763$. Their sum, 4.916, spread over four electrons gives 1.229 V. This is the value of the rung of oxygen and water. Here the two steps are equally wide, so the result is the plain mean.
+4. Heat is not work. All the energy that leaves the cell is $-\Delta H$, and it may be more than $-\Delta G$. The work is at most $-\Delta G$. Each bit of work that is lost, for example inside the cell, comes out as more heat.
+:::
