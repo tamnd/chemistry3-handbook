@@ -85,7 +85,7 @@ Without borate we charge the 91 µmol of its protons to the carbonate, and the p
 
 Once you think in the two counts, the sea becomes simple. Whatever happens to its carbon is a step on a map (@fig:sea-two-knobs).
 
-::: figure fig:sea-two-knobs {fig=p2-13-two-knobs width=1}
+::: figure fig:sea-two-knobs {fig=p2-13-two-knobs width=1 interactive=sea-map}
 The pH as a map, at 25.75 °C and salinity 35. Along each slanting line the pH is the same. The arrows are 50 µmol/kg of carbon long, much more than one year brings. Computed from @eq:sea-balance.
 :::
 

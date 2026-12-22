@@ -137,7 +137,7 @@ Washing soda, at least 8 g for a tonne; the hunt gives 11 g. And she should bubb
 ::: solution exr:sea-mussel-tank
 1. Baking soda brings one carbon and one charge: one step to the right and one up. Washing soda brings one carbon and two charges: one to the right, two up.
 2. Baking soda: $100 - 100 = 0$. Washing soda: $200 - 100 = +100$.
-3. In @sec:sea-why-carbonate-falls you saw that carbonate less carbon dioxide is $A - C_\mathrm{T}$, if you count the charge of the carbon only. Baking soda does not change this lead, so it hardly helps. (The hunt gives 156 and not 142 after 500 µmol/kg of it.) Washing soda raises the lead. The carbonate has to grow by $215 - 142 = 73$, so she needs at least 73 µmol/kg. For 1000 kg this is $0.073\ \text{mol} \times 105.99 = 7.7$ g. Some of the new carbonate reacts with the gas that is there, and some of its charge goes to borate. The hunt gives 106 µmol/kg, or 11 g. She should put it in slowly and measure.
+3. In @sec:sea-why-carbonate-falls you saw that carbonate less carbon dioxide is $A - C_\mathrm{T}$, if you count the charge of the carbon only. Baking soda does not change this lead, so it hardly helps. (The hunt gives 156 and not 142 after 500 µmol/kg of it.) Washing soda raises the lead. The carbonate has to grow by $215 - 142 = 73$, so she needs at least 73 µmol/kg. For 1000 kg this is $0.073\ \text{mol} \times 105.99 = 7.7$ g. Some of the new carbonate reacts with the gas that is there, and some of its charge goes to borate. The hunt gives 106 µmol/kg, or 11 g. She should put it in slowly and measure. Washing soda hurts the eyes, so she wears safety glasses, and she dissolves it in a bucket before it goes to the animals.
 4. The mussels breathed the gas into the water. Air that bubbles through takes it out again. On the map this is a step to the left, and it costs a pump.
 :::
 
@@ -182,7 +182,9 @@ For the first part, divide $K_1h + 2K_1K_2$ and $h^2 + K_1h + K_1K_2$ by $K_1h$.
 :::
 
 ::: answer exr:sea-average-charge
-Gas 0, down. Baking soda 1, down a little. Washing soda and lime 2, up. A new shell takes a carbon with 2 charges *out*, so down.
+1. With $x = K_2/h$ and $y = h/K_1$ you get $\bar n = (1 + 2x)/(1 + x + y)$. This grows with $x$ and falls with $y$. When $h$ grows, $x$ gets smaller and $y$ larger, so both push $\bar n$ down.
+2. For $q > \bar n$ the new mean is above the old one. By the first part this needs a smaller $h$, so a higher pH. For $q < \bar n$ it is the other way round.
+3. Gas 0, down. Baking soda 1, down a little. Washing soda and lime 2, up. A new shell takes a carbon with 2 charges *out*, so down.
 :::
 
 ::: hint exr:sea-eight-hundred
@@ -201,6 +203,6 @@ In the second question, count the years from the middle. The slope is $S_{xy}/S_
 
 ::: answer exr:sea-bad-calendar
 1. It falls from 0.00007 to 0.00004.
-2. About $-0.0032$ for a year, 1.7 times the true fall.
+2. About $-0.0032$ for a year, 1.7 times the true fall. For the step, $S_{xy} = N \cdot \frac D2 \cdot \frac L4 = NDL/8$ and $S_{xx} = NL^2/12$, and one divided by the other is $\frac32 D/L$.
 3. A standard error counts only the scatter of the dots. It knows nothing of a plan that is wrong. "Sail in all seasons, in every year."
 :::

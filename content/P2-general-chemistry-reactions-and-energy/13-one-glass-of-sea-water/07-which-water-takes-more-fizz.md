@@ -20,7 +20,8 @@ Two people do this together. It takes an hour and a half, and half an hour of it
 - **An adult** cuts the cabbage and pours the warm water. It is never hotter than 50 °C.
 - **Work:** all cups stay open. Open the bottle slowly, over the sink. Never shake sparkling water, never close a cup, and never pull sparkling water into a syringe.
 - **Never mix with a cleaning product.** You need the materials of the list and nothing else.
-- **Not for food.** Nobody drinks from the cups or from the bottle that you use here. The cups and the syringes do not go back to the kitchen.
+- **Not for food.** Nobody drinks from the cups or from the bottle that you use here. The cups and the syringes do not go back to the kitchen. The two spoons do, after a wash with dish soap.
+- **The scale:** a scale that shows tenths of a gram is often a small one with a button battery. A small child who swallows such a battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it up with a wet cloth.
 - **Throw away:** pour the cups into the sink while the water runs. The cabbage goes to the food waste.
 - **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
@@ -28,7 +29,7 @@ Two people do this together. It takes an hour and a half, and half an hour of it
 
 :::
 
-@fig:sea-lab-fizz-setup shows the table. You also need a teaspoon, a pen for the cups, and white paper to put under them.
+@fig:sea-lab-fizz-setup shows the table. You also need two teaspoons, one for the sparkling water and one to stir with, a pen for the cups, and white paper to put under them.
 
 ::: figure fig:sea-lab-fizz-setup {fig=p2-13-lab-fizz-setup width=1}
 What stands on the table. Upper row: what you mix, and the scale. Lower row: the seven cups before any sparkling water, and the cup R that has its colour already. The colours of the juice are our drawing and no photograph.
@@ -43,7 +44,7 @@ What stands on the table. Upper row: what you mix, and the scale. Lower row: the
 1. Take seven clear cups of the same kind and write 0, 1, 2, 4, 6, S and R on them. Then do the same with each cup. Set it on the scale and press zero. Put in 10 mL of juice, and as many millilitres of B as its number says. R gets 4 mL of B, and S gets 3.5 g of salt. Fill up with tap water to 100 g, and stir.
 2. Look at the row. All cups are blue, with hardly a difference.
 3. **The colour to aim at.** Pour half a glass of sparkling water. Set R on the scale, press zero, and spoon in 15 g of it. Stir gently. R turns to a violet blue. This is your colour for the next ten minutes.
-4. **The hunt.** Put the next cup on the scale and press zero. One of you adds sparkling water, half a teaspoon at a time, stirs, and reads the scale without a word. The other one does not see the scale, looks from above at the cup and at R, and says stop when the two colours are the same. Write down the grams.
+4. **The hunt.** Put the next cup on the scale and press zero. One of you adds sparkling water, stirs, and reads the scale without a word. The other one does not see the scale, looks from above at the cup and at R, and says stop when the two colours are the same. Write down the grams. **Go in drops where it counts.** Half a teaspoon is about 2.5 g, and that is more than the cups 0, 1 and S may need in all. Give these three their sparkling water in single drops from the tip of the spoon, and stir after every few drops. In the cups 2, 4 and 6 begin with half teaspoons, and go over to drops when the blue begins to change.
 5. Take the cups in a mixed order: 2, 6, 0, 4, S, 1. The sparkling water loses gas while it stands. If you went from 0 up to 6, this loss would look like an effect of the soda.
 6. **Once more.** Rinse all cups, and do the whole row again with fresh cups, a fresh R and fresh sparkling water. Change places.
 
@@ -58,7 +59,7 @@ What stands on the table. Upper row: what you mix, and the scale. Lower row: the
 
 :::
 
-A scale that shows whole grams will do. It is off by half a gram at most, and your eye is off by more.
+For the cups 2, 4 and 6 a scale that shows whole grams will do. It is off by half a gram at most, and your eye is off by more. The cups 0, 1 and S need tenths of a gram. If your scale does not show them, count the drops. Then let 40 drops from the same spoon fall into an empty cup on the scale, and divide.
 
 ## What you see, what the particles do, what the symbols say
 
@@ -76,17 +77,19 @@ $$ h = K_1\,\frac{[\ce{CO2}]}{[\ce{HCO3-}]}. $$ {#eq:sea-same-colour}
 1. **The graph.** Take the mean of your two rows. Plot the grams of sparkling water against the millilitres of B.
 2. **The line.** Lay a line through the points, by eye or with the recipe of @eq:fas-slope-error. Our simulated row, on the right of @fig:sea-lab-fizz-count, gives a slope of 3.7 g for each millilitre, with an error of 0.1. The rule that we put into the program was 3.5.
 3. **Your prediction.** From 2 to 4 mL the soda doubles. Did the fizz double too? In our row it went from 8.4 g to 16.1 g, a factor of 1.9 and not 2. Is this chance, or is there a reason?
-4. **The tap water.** There is a reason. The line does not go through zero. At 0 mL it still stands at 1.0 g. So the tap water had some hydrogencarbonate before you came. Follow the line to the left until it meets the axis: it does so at $-0.26$ mL, as if somebody had put 0.26 mL of B into each cup beforehand. One millilitre of B has 0.60 mmol, so the tap water of 100 g had 0.16 mmol, or 1.6 mmol in a kilogram.
+4. **What was there before.** There is a reason. The line does not go through zero. At 0 mL it still stands at 1.0 g. So something in the cup took protons before you came with the soda. Follow the line to the left until it meets the axis: it does so at $-0.26$ mL, as if somebody had put 0.26 mL of B into each cup beforehand. One millilitre of B has 0.60 mmol, so the tap water *with its juice* had 0.16 mmol in each cup.
 
 ::: figure fig:sea-lab-fizz-count {fig=p2-13-lab-fizz-count width=1}
 Left: the pH of five cups while sparkling water goes in, computed. The horizontal line is the colour of R. Right: the simulated readings, two for each cup, and the line through their means.
 :::
 
-You have now measured an alkalinity, with a spoon. Remember the small gap of @sec:sea-small-gap: sea water has 2.3 mmol of charge in a kilogram for the ions that take protons. That is what 0.4 mL of B would give to a cup. The Mississippi has 1.9 mmol [@hem1985], so a river can come near to the sea in this.
+How much of this belongs to the tap water? The cup cannot tell you. It holds 10 mL of juice, and the cabbage has weak acids of its own and their ions. If the juice counted for as much as the same amount of tap water, the 0.16 mmol in 100 g would be 1.6 mmol in a kilogram. Take this as a rough guess, and look below for a cup that makes it better.
 
-**The cup with the salt.** With 3.5 g of salt in 100 g of water it is as salty as the sea, and it takes no more fizz than tap water does. The big ions are not the reason why the sea takes in so much gas. The small gap is.
+So you have come close to an alkalinity, with a spoon. Remember the small gap of @sec:sea-small-gap: sea water has 2.3 mmol of charge in a kilogram for the ions that take protons. That is what 0.4 mL of B would give to a cup. The Mississippi has 1.9 mmol [@hem1985], so a river can come near to the sea in this.
 
-**How sure?** Mix the same cup several times and see how your eye scatters. In our program a reading is off by about a tenth of its value, and by 0.4 g on top of that. We did the lab four thousand times with new simulated scatter. The slope was right within 0.24 in two of three times. The place where the line meets the axis moved by 0.14 mL, half of its own value. So your number for the tap water is a rough one. It gets better if you add a cup with 0.5 mL.
+**The cup with the salt.** With 3.5 g of salt in 100 g of water it is as salty as the sea, and it takes no more fizz than tap water does. It may even take a little less, because among many ions the first step gives its proton more easily, and $K_1$ is larger. The big ions are not the reason why the sea takes in so much gas. The small gap is.
+
+**How sure?** Mix the same cup several times and see how your eye scatters. In our program a reading is off by about a tenth of its value, and by 0.4 g on top of that. We did the lab four thousand times with new simulated scatter. The slope was right within 0.24 in two of three times. The place where the line meets the axis moved by 0.14 mL, half of its own value. So your number for the cup without soda is a rough one. It gets better if you add a cup with 0.5 mL.
 
 **Errors that a repeat does not show.** Gas leaves an open cup, and more of it leaves the cup that you stir for longest, which is cup 6. So your cup 6 may take *more* than the line says. The dilution works in the same place: with 25 g of fizz the juice gets paler, and pale blue is easy to take for violet. How would you find out which of the two bends your line?
 
@@ -99,12 +102,14 @@ Your cups are not the sea, in two ways. A cup has so little carbonate that nearl
 No reader has sent a result yet, so these are the causes that we expect.
 
 - **All cups turn at the first spoon.** The stock B was forgotten, or the baking soda was baking powder. Baking powder has its own acid in it.
+- **Cup 0 is violet before any fizz goes in.** Your tap water is soft and holds little hydrogencarbonate, or the juice is a little sour. Leave this cup out of the line. The other cups still give you the slope.
 - **Cup 6 never gets there.** The sparkling water is flat. Take a new bottle, and pour only what you need for ten minutes.
 - **The cups turn pink and not violet.** You went too far. One spoon less, and more slowly: the last grams decide.
 - **The colour of R drifts back to blue.** Its gas is leaving. Make a new R.
 
 ## Change one thing
 
-- Let cup 2 stand open for a day after it has the colour of R. Which colour will it have? Which way does the gas go now?
-- Take a bottled mineral water instead of tap water, with no B in it. The label gives its hydrogencarbonate in mg for a litre. Does your line give the same number?
+- Let cup 2 stand open for a day after it has the colour of R. Write on it that nobody may drink it, and put it where no small child can reach it. Which colour will it have? Which way does the gas go now?
+- Which part of cup 0 is the juice? Think of an eighth cup with the same juice, but with distilled water in place of the tap water. Which difference would you take, and what would it tell you?
+- Take a still mineral water from a bottle instead of tap water, with no B in it. It must be one without fizz, because the fizz is what you count. The label gives its hydrogencarbonate in mg for a litre. Does your line give the same number?
 - Warm water holds less gas. Would a cup of 40 °C take more spoons or fewer? Think first about what you can hold constant.

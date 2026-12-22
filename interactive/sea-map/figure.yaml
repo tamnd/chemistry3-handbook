@@ -1,0 +1,62 @@
+# P2, chapter 13. A walk on the map of total carbon and alkalinity. Gas moves the water to the right by its amount. Lime that
+# dissolves moves it one step to the right and two up, and a shell that is made goes the same way back. 25.75 °C and salinity
+# 35.00. The still picture is figs/P2/p2-13-two-knobs.py.
+inputs:
+  - key: gas
+    label: {en: "Gas that goes in (µmol/kg)", vi: "Khí đi vào nước (µmol/kg)"}
+    min: -60
+    max: 100
+    step: 10
+    start: 50
+  - key: lime
+    label: {en: "Lime that dissolves; below zero, a shell is made (µmol/kg)", vi: "Đá vôi tan ra; số âm là vỏ được tạo thành (µmol/kg)"}
+    min: -50
+    max: 50
+    step: 10
+    start: 0
+readout:
+  - key: pH
+    label: {en: "pH", vi: "pH"}
+    unit: ""
+    digits: 2
+  - key: carbonate
+    label: {en: "Carbonate", vi: "Cacbonat"}
+    unit: "µmol/kg"
+    digits: 0
+  - key: omega
+    label: {en: "Saturation of aragonite", vi: "Độ bão hoà của aragonit"}
+    unit: ""
+    digits: 2
+say:
+  today:
+    en: "The water of 2023. Move one slider and look which lines of equal pH you cross."
+    vi: "Nước biển năm 2023. Hãy kéo một thanh trượt và xem bạn cắt qua những đường cùng pH nào."
+  down:
+    en: "The water has a lower pH than before, and less carbonate for a shell."
+    vi: "pH của nước thấp hơn trước, và có ít cacbonat hơn để làm vỏ."
+  up:
+    en: "The water has a higher pH than before, and more carbonate for a shell."
+    vi: "pH của nước cao hơn trước, và có nhiều cacbonat hơn để làm vỏ."
+  apart:
+    en: "Look at both numbers: the pH and the carbonate have not moved to the same side. One number does not tell you the other."
+    vi: "Hãy nhìn cả hai số: pH và cacbonat không thay đổi về cùng một phía. Biết số này chưa đủ để biết số kia."
+# By another way: a secant on the pH with the ratios of the forms, from the same constants.
+checks:
+  - in: {gas: 0, lime: 0}
+    out: {pH: 8.037941573, carbonate: 215.4074742, omega: 3.430047918, say: today}
+  - in: {gas: 50, lime: 0}
+    out: {pH: 7.949571529, carbonate: 183.5391152, omega: 2.922591066, say: down}
+  - in: {gas: 0, lime: 50}
+    out: {pH: 8.102150485, carbonate: 251.8436059, omega: 4.010239844, say: up}
+  - in: {gas: 0, lime: -50}
+    out: {pH: 7.964076962, carbonate: 180.0204482, omega: 2.866561458, say: down}
+  - in: {gas: 50, lime: 50}
+    out: {pH: 8.022732740, carbonate: 219.1500816, omega: 3.489643447, say: apart}
+  - in: {gas: 100, lime: -50}
+    out: {pH: 7.750886100, carbonate: 119.5951370, omega: 1.904377051, say: down}
+  - in: {gas: -60, lime: -50}
+    out: {pH: 8.070876624, carbonate: 217.8549000, omega: 3.469019581, say: up}
+  - in: {gas: -60, lime: 50}
+    out: {pH: 8.189830052, carbonate: 291.4280410, omega: 4.640563883, say: up}
+  - in: {gas: 20, lime: -20}
+    out: {pH: 7.973798131, carbonate: 188.4453946, omega: 3.000716365, say: down}

@@ -15,15 +15,15 @@ def slopes(length):
 
 
 SLOPES = {n: slopes(n) for n in range(2, 21)}
-assert [(len(SLOPES[n]), sum(s > 0 for s in SLOPES[n])) for n in (2, 5, 8)] == [(34, 16), (31, 3), (28, 0)]
-assert not any(s > 0 for n in range(8, 21) for s in SLOPES[n])
+assert [(len(SLOPES[n]), sum(s > 0 for s in SLOPES[n])) for n in (2, 5, 6)] == [(34, 16), (31, 3), (30, 0)]
+assert not any(s > 0 for n in range(6, 21) for s in SLOPES[n])
 ALL = line(*zip(*YEARLY))[0]
 
 
 @figure("p2-13-hawaii-windows", size=(FULL, 2.9), kind="graph", aspect="auto",
         alt="A graph with the length of a piece of the record across, from 2 to 20 years, and the slope of the pH up. For "
-            "2 years the dots spread from minus 0.014 to plus 0.011. They close in like a funnel, and from 8 years on "
-            "all lie below zero, near minus 0.002.")
+            "2 years the dots spread from minus 0.014 to plus 0.011. They close in like a funnel. From 6 years on all "
+            "lie below zero, and at 20 years all lie near minus 0.002.")
 def hawaii_windows(c):
     f = pl.Frame(c, (1, 21), (-0.016, 0.013), box=(1.5, 0.7, 14.5, 5.2))
     f.axes("\\text{length of the piece}", "\\text{slope of the pH for a year}", xunit="years", xticks=range(2, 21, 2),
