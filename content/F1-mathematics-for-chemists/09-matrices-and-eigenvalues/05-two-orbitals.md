@@ -97,19 +97,21 @@ One promise is open. Carbon dioxide has no line at 1,333 cm⁻¹, and light that
 ::: example ex:eig-fermi (From the lines back to the coupling)
 The measured levels are 1285.40 and 1388.15 cm⁻¹, and for the stretch by itself the source gives 1333 cm⁻¹.
 
-*The other level.* The sum stays. So the double step of the bend by itself is at 1285.40 + 1388.15 − 1333 = 1340.55 cm⁻¹. Twice the wavenumber of the bend, 667 cm⁻¹, is 1334 cm⁻¹. That is near enough to believe the story.
+*The other level.* The sum stays. So the double step of the bend by itself is at 1285.40 + 1388.15 − 1333 = 1341 cm⁻¹, rounded. Twice the wavenumber of the bend, 667 cm⁻¹, is 1334 cm⁻¹. That is near enough to believe the story.
 
 *The coupling.* Half of the new gap is 51.375 cm⁻¹, and half of the old one is 3.775 cm⁻¹. In the triangle of @fig:eig-level-triangle we look for the second short side:
 <!-- chb:allow U003 the coupling is an energy here, and x and d are energies too, not lengths -->
 $$ |\beta| = \sqrt{51.375^2 - 3.775^2}\ \mathrm{cm^{-1}} = \qty{51.2}{cm^{-1}}. $$
 
 *The shares.* Half a gap of 3.8 against 51.4 means shares of 0.54 and 0.46.
+
+*How sure is this?* The source gives the 1333 with an uncertainty of 3 to 6 cm⁻¹. So the two levels could also be equally high, or change their order. The coupling hardly notices it, because half of the old gap is the short side of the triangle. It stays between 50 and 52 cm⁻¹. The shares lie between about 0.4 and 0.6.
 :::
 
 So the coupling is not large, about 4 percent of the levels. But the levels were nearly equal by accident, and then a weak coupling is enough to mix them half and half. Which of the two lines is the stretch? Neither, or both. The question has the same answer as the question which of the two pendulums is the fast one. (Such a pair is called a [Fermi resonance]{.idx}.)
 
 ::: figure fig:eig-fermi-pair {fig=f1-09-fermi-pair width=0.9}
-The pair of levels in carbon dioxide. Outside are the two motions without a coupling, 7.55 cm⁻¹ apart. In the middle are the two measured lines, 102.75 cm⁻¹ apart.
+The pair of levels in carbon dioxide. Outside are the two motions without a coupling, about 8 cm⁻¹ apart. In the middle are the two measured lines, 102.75 cm⁻¹ apart.
 :::
 
 ::: check chk:eig-levels
