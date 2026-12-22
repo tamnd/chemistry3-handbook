@@ -9,7 +9,7 @@ from _s13_lines import Scale
 
 from chb.figlib import FILL, tint
 
-HC = 1239.84                    # eV nm; the text says 1240
+HC = 1240.0                     # eV nm, the number of the text; with more digits it is 1239.84
 FLAME = {"Li": "#E11D48", "Na": "#F59E0B", "K": "#A78BDA", "Ca": "#EA580C", "Sr": "#DC2626", "Ba": "#7FB58A", "Cu": "#22A35A",
          "gas": "#3B82F6"}      # colours for a drawing, close to those of the photographs
 LINES = {"H": (656.28, 486.13, 434.05, 410.17),
@@ -60,4 +60,19 @@ def strip(c, x0, x1, y, h, el, lo=390, hi=720, width=1.6):
     return s
 
 
-__all__ = ["FLAME", "HC", "LINES", "NAMES", "burner", "flame", "ripple", "strip"]
+def packet(nm):
+    """The energy in eV of one packet of light with this wavelength in nm."""
+    return HC / nm
+
+
+INK = {"yellow": "#B7791F", "red": "#DC2626", "blue": "#2563EB", "green": "#15803D", "violet": "#7C3AED"}   # light as ink on white paper
+
+
+def step(c, x0, x1, y, label="", side="right", color="ink", width=1.6):
+    """A step of the ladder of one atom: a level line with its words beside it. A height is an energy, and no place."""
+    c.segment((x0, y), (x1, y), color=color, width=width)
+    if label:
+        c.text((x1 + 0.12, y) if side == "right" else (x0 - 0.12, y), label, pos=side, gap=0, size="small")
+
+
+__all__ = ["FLAME", "HC", "INK", "LINES", "NAMES", "burner", "flame", "packet", "ripple", "step", "strip"]
