@@ -1,0 +1,48 @@
+# P2, chapter 2. A row of glasses. Each gets 1/F of the one before and is filled up with water. The first one has 1 mg of
+# Brilliant Blue FCF (792.84 g/mol, C37H34N2Na2O9S3) in 200 mL, which is a guess for one drop. The colour is the law of
+# Beer and Lambert for 6 cm of liquid with 1.30e5 L/(mol cm), as in figs/P2/_p2_02.py. The still picture is
+# figs/P2/p2-02-serial-dilution.py.
+inputs:
+  - key: f
+    label: {en: "Each step dilutes by", vi: "Mỗi bước pha loãng"}
+    min: 2
+    max: 20
+    step: 1
+    start: 10
+  - key: g
+    label: {en: "Last glass", vi: "Ly cuối"}
+    min: 1
+    max: 24
+    step: 1
+    start: 8
+readout:
+  - key: power
+    label: {en: "Molecules in the last glass, as a power of ten", vi: "Số phân tử trong ly cuối, tính theo lũy thừa của mười"}
+    unit: ""
+    digits: 1
+  - key: red
+    label: {en: "Red light that comes through the last glass", vi: "Ánh sáng đỏ đi qua ly cuối"}
+    unit: "%"
+    digits: 1
+say:
+  blue:
+    en: "You can see that this glass is blue."
+    vi: "Mắt bạn thấy được ly này có màu xanh."
+  hidden:
+    en: "It looks like water. The molecules are there all the same."
+    vi: "Trông như nước lọc. Nhưng các phân tử vẫn ở đó."
+  few:
+    en: "Fewer than a thousand molecules are left. The count is a mean, and two rows of glasses give two counts."
+    vi: "Còn chưa đến một nghìn phân tử. Con số này là trung bình, và hai dãy ly cho hai kết quả đếm khác nhau."
+  chance:
+    en: "The mean is below one. This glass has a molecule in it by chance, or it has none."
+    vi: "Trung bình nhỏ hơn một. Ly này tình cờ có một phân tử, hoặc không có phân tử nào."
+checks:
+  - in: {f: 10, g: 8}
+    out: {power: 10.880563158452102, red: 99.99988673589286, say: hidden}
+  - in: {f: 10, g: 19}
+    out: {power: -0.11943684154789835, red: 100, say: chance}
+  - in: {f: 4, g: 5}
+    out: {power: 15.472323193140252, red: 95.67206643554027, say: blue}
+  - in: {f: 10, g: 17}
+    out: {power: 1.8805631584521016, red: 99.99999999999989, say: few}
