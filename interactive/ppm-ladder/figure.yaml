@@ -31,7 +31,7 @@ say:
     vi: "Đây là cỡ một bồn chở trên xe tải. Ở vạch 6,6 nó chứa 4 tấn, và viên đường là một phần triệu."
   pool:
     en: "This is a swimming pool. A kilogram of it holds a few micrograms of the sugar, or less."
-    vi: "Đây là cỡ một bể bơi. Một kilôgam nước chỉ còn vài chục microgam đường hoặc ít hơn."
+    vi: "Đây là cỡ một bể bơi. Một kilôgam nước chỉ còn vài chục micrôgam đường hoặc ít hơn."
 # By hand: 4 g in 10^6.6 g = 3.981 t is 1.0048 mg/kg; 4 g in 10^2.6 g = 398.1 g is 10,048 mg/kg.
 checks:
   - in: {k: 6.6}
