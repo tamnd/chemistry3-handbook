@@ -20,6 +20,7 @@ You fill six cups, one after the other. Each has the same acid, and each gets an
 - **Keep every cup open.** Never do this in a bottle, a jar with a lid or a bag. One cup makes up to 2 litres of gas, and a closed vessel can burst.
 - **Do not put your face over the cup.** The gas stings in the nose. Open a window.
 - **Not for food.** Nobody drinks what is in the cups. Wash the spoon and the cups before they go back to the kitchen.
+- **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** pour each cup down the sink with water. Wipe up powder with a wet cloth.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Under 14 years:** an adult stays at the table.

@@ -21,6 +21,7 @@ You drop three fizzy vitamin C tablets, one after the other, into 100 mL of cold
 - **Not for drinking.** The cup looks like a drink and is none. Nobody drinks from it, and nobody swallows a tablet that was part of the lab. Write NOT A DRINK on the cup.
 - **Warm water, not hot water.** An adult takes it from the tap and measures it. It stays below 40 °C.
 - **Small children:** they take tablets for sweets, so close the tube and put it away before you start to weigh.
+- **The battery of the scale:** a pocket scale or a thermometer with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** pour the cup down the sink with water. Wipe the table with a wet cloth. The cup does not go back to the kitchen, and the spoon goes back washed.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Under 14 years:** an adult stays at the table.

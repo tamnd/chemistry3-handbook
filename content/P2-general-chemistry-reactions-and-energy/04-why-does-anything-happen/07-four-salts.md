@@ -21,6 +21,7 @@ You dissolve one powder at a time in 50 g of water and read the thermometer. Eac
 - **No old thermometer with mercury in it.** When the glass breaks, the vapour is poisonous.
 - **Do not blow or shake the powders.** Pour them from a folded paper, close to the water.
 - **Not for food.** Nobody tastes a powder or a solution. Epsom salt is a medicine too. Cups and spoons of this lab do not go back to the kitchen.
+- **The scale and the thermometer:** one with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** pour each cup down the sink with water before you fill the next one.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **On the skin:** wash it off with much water. **Swallowed:** rinse the mouth, and call the poison centre [@pubchem2026].
