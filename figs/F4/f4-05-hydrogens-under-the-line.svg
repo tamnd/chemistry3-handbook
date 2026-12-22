@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.29pt" height="248.81pt" viewBox="0 0 368.29 248.81">
 <!-- figure f4-05-hydrogens-under-the-line from figs/F4/f4-05-hydrogens-under-the-line.py, function hydrogens_under_the_line; fig:ske-under-the-line -->
-<metadata id="m3-figure">{"name": "f4-05-hydrogens-under-the-line", "source": "figs/F4/f4-05-hydrogens-under-the-line.py", "function": "hydrogens_under_the_line", "labels": ["fig:ske-under-the-line"], "sha256": "7a1a4abb9b514e8f3b4e8380f59d22867e5f45d6431f84a5418f7ba238d8151a", "kind": "graph", "alt": "A graph with the carbons of a molecule from 0 to 20 across and its hydrogens from 0 to 42 up. A line for 2C plus 2 rises from 2 to 42, and no point lies over it. On the line are urea at 1 carbon, some small molecules and 2,2,4-trimethylpentane at 8 carbons and 18 hydrogens. Stearic acid, 18 and 36, lies a little under it. Vitamin A, 20 and 30, and ibuprofen, 13 and 18, lie far under it, and naphthalene, 10 and 8, the farthest. Points with nitrogen or sodium have a second colour."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-hydrogens-under-the-line", "source": "figs/F4/f4-05-hydrogens-under-the-line.py", "function": "hydrogens_under_the_line", "labels": ["fig:ske-under-the-line"], "sha256": "8226cd5dcb838372902ffdba06baea60755e868a1a8d5266009fe49d404c8248", "kind": "graph", "alt": "A graph with the carbons of a molecule from 0 to 20 across and its hydrogens from 0 to 42 up. A line for 2C plus 2 rises from 2 to 42, and no point lies over it. On the line are urea at 1 carbon, some small molecules and 2,2,4-trimethylpentane at 8 carbons and 18 hydrogens. Stearic acid, 18 and 36, lies a little under it. Vitamin A, 20 and 30, and ibuprofen, 13 and 18, lie far under it, and naphthalene, 10 and 8, the farthest. Points with nitrogen or sodium have a second colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -355,13 +355,13 @@
 <use xlink:href="#glyph-1-5" x="257.945" y="137.743"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="155.495" y="176.079"/>
-<use xlink:href="#glyph-1-1" x="159.326" y="176.079"/>
-<use xlink:href="#glyph-1-23" x="163.415" y="176.079"/>
-<use xlink:href="#glyph-1-11" x="168.624" y="176.079"/>
-<use xlink:href="#glyph-1-9" x="172.624" y="176.079"/>
-<use xlink:href="#glyph-1-5" x="175.049" y="176.079"/>
-<use xlink:href="#glyph-1-11" x="179.9" y="176.079"/>
+<use xlink:href="#glyph-1-0" x="155.495" y="165.526"/>
+<use xlink:href="#glyph-1-1" x="159.326" y="165.526"/>
+<use xlink:href="#glyph-1-23" x="163.415" y="165.526"/>
+<use xlink:href="#glyph-1-11" x="168.624" y="165.526"/>
+<use xlink:href="#glyph-1-9" x="172.624" y="165.526"/>
+<use xlink:href="#glyph-1-5" x="175.049" y="165.526"/>
+<use xlink:href="#glyph-1-11" x="179.9" y="165.526"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="212.844" y="118.589"/>
