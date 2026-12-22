@@ -26,7 +26,7 @@ Read this first. Nothing here is wet or hot. The trouble can come from the edges
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
 - **Throw away:** all foil goes to the metal recycling or into the waste bin, with the small strips from the cutting. Look on the floor too, because a pet or a small child can swallow a strip. The gloves go into the waste bin. Wash your hands at the end.
 - **If something goes wrong:** a cut goes under running water and gets a plaster, and if it does not stop bleeding, a doctor looks at it.
-- **If something hurts an eye:** do not rub it, and see a doctor on the same day. If something has gone into the eye, do not pull it out, and call the emergency number.
+- **If something hurts an eye:** do not rub it, and see a doctor on the same day. If something has gone into the eye, do not pull it out, and call the emergency number at once [@nhseye2026].
 - **If something is swallowed:** when somebody may have swallowed a battery, or cannot breathe, call the emergency number of your country at once. For a piece of foil call the poison centre. Do not make the person vomit. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
