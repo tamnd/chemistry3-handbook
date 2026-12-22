@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-04-last-figure from figs/S13/s13-04-last-figure.py, function cards; no label -->
-<metadata id="m3-figure">{"name": "s13-04-last-figure", "source": "figs/S13/s13-04-last-figure.py", "function": "cards", "labels": [], "sha256": "edf317a03283436c17c68b99305c633cde065b1dba9ceb98713786643462ea13", "kind": "drawing", "alt": "Four fields of the wall table with the width of the band in nature. Lead, 207.2, has a band of 1.8 u, for it has four isotopes, and some of it comes from uranium and thorium. Chlorine, 35.45, has 0.011 u. Carbon, 12.011, has 0.002 u. Gold, 196.966570, has no band, because it has one isotope."}</metadata>
+<!-- figure s13-04-last-figure from figs/S13/s13-04-last-figure.py, function cards; fig:iso-last-figure -->
+<metadata id="m3-figure">{"name": "s13-04-last-figure", "source": "figs/S13/s13-04-last-figure.py", "function": "cards", "labels": ["fig:iso-last-figure"], "sha256": "f823c74a53de6ba9c840d35c3b4eb1dcc244ab8fca879086b2c272b6299c0c1e", "kind": "drawing", "alt": "Four fields of the wall table with the width of the band in nature. Lead, 207.2, has a band of 1.8 u, for it has four isotopes, and some of it comes from uranium and thorium. Chlorine, 35.45, has 0.011 u. Carbon, 12.011, has 0.002 u. Gold, 196.966570, has no band, because it has one isotope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

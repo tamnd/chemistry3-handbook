@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-04-copper-back from figs/S13/s13-04-copper-back.py, function back; no label -->
-<metadata id="m3-figure">{"name": "s13-04-copper-back", "source": "figs/S13/s13-04-copper-back.py", "function": "back", "labels": [], "sha256": "4c95a0b807f0197aa71b16fcf47683e09d408b99af3aba8905a5f683fd6273ca", "kind": "graph", "alt": "A road from the light isotope of copper at 62.930 u to the heavy one at 64.928 u. A flag stands at the mean, 63.546 u. The way from the start to the flag is 0.616 u, and the whole road is 1.998 u. So the flag stands at 30.8 percent of the road."}</metadata>
+<!-- figure s13-04-copper-back from figs/S13/s13-04-copper-back.py, function back; fig:iso-copper-back -->
+<metadata id="m3-figure">{"name": "s13-04-copper-back", "source": "figs/S13/s13-04-copper-back.py", "function": "back", "labels": ["fig:iso-copper-back"], "sha256": "349645d74697d4f74396c3bd8ced8ec176146e89f28ac2f3427d110805da075b", "kind": "graph", "alt": "A road from the light isotope of copper at 62.930 u to the heavy one at 64.928 u. A flag stands at the mean, 63.546 u. The way from the start to the flag is 0.616 u, and the whole road is 1.998 u. So the flag stands at 30.8 percent of the road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

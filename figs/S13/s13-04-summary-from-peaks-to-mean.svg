@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure s13-04-summary-from-peaks-to-mean from figs/S13/s13-04-summary-from-peaks-to-mean.py, function way; no label -->
-<metadata id="m3-figure">{"name": "s13-04-summary-from-peaks-to-mean", "source": "figs/S13/s13-04-summary-from-peaks-to-mean.py", "function": "way", "labels": [], "sha256": "ad392d64c9a9d55e961459d782d54a3dfbd8a31dcd513930a6e417251e24dc95", "kind": "map", "alt": "Three boxes in a row with arrows: the peaks, with their masses and heights; the shares, how many of a hundred atoms; the mean on the wall, 35.45. An arrow goes back from the mean to the shares, with the words only if there are two isotopes and you know both masses."}</metadata>
+<!-- figure s13-04-summary-from-peaks-to-mean from figs/S13/s13-04-summary-from-peaks-to-mean.py, function way; fig:iso-summary-from-peaks-to-mean -->
+<metadata id="m3-figure">{"name": "s13-04-summary-from-peaks-to-mean", "source": "figs/S13/s13-04-summary-from-peaks-to-mean.py", "function": "way", "labels": ["fig:iso-summary-from-peaks-to-mean"], "sha256": "e1aea095300e4bfdbe1b5cad5179af7321bbfbd592cecea0c957083a16dd6ef3", "kind": "map", "alt": "Three boxes in a row with arrows: the peaks, with their masses and heights; the shares, how many of a hundred atoms; the mean on the wall, 35.45. An arrow goes back from the mean to the shares, with the words only if there are two isotopes and you know both masses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

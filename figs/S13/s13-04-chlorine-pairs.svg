@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.33pt" height="192.37pt" viewBox="0 0 366.33 192.37">
-<!-- figure s13-04-chlorine-pairs from figs/S13/s13-04-chlorine-pairs.py, function pairs; no label -->
-<metadata id="m3-figure">{"name": "s13-04-chlorine-pairs", "source": "figs/S13/s13-04-chlorine-pairs.py", "function": "pairs", "labels": [], "sha256": "074efdba8e77ef89f0ced64e6f54367d48709c78dbcfbb5ed8dd403e5cab9451", "kind": "graph", "alt": "On the left a square. Its sides are cut at 76 percent, and so it has four fields: two light atoms, light with heavy, heavy with light, and two heavy atoms. On the right a mass spectrum with three bars: 57.5 percent at 70, 36.7 at 72 and 5.9 at 74."}</metadata>
+<!-- figure s13-04-chlorine-pairs from figs/S13/s13-04-chlorine-pairs.py, function pairs; fig:iso-chlorine-pairs -->
+<metadata id="m3-figure">{"name": "s13-04-chlorine-pairs", "source": "figs/S13/s13-04-chlorine-pairs.py", "function": "pairs", "labels": ["fig:iso-chlorine-pairs"], "sha256": "9d3e933e3ea39676f5eff64a84c1378f9c9f3e92d4dd40a1bc29ee544a330b87", "kind": "graph", "alt": "On the left a square. Its sides are cut at 76 percent, and so it has four fields: two light atoms, light with heavy, heavy with light, and two heavy atoms. On the right a mass spectrum with three bars: 57.5 percent at 70, 36.7 at 72 and 5.9 at 74."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

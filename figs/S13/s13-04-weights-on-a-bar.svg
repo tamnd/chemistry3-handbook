@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.63pt" height="190.31pt" viewBox="0 0 368.63 190.31">
-<!-- figure s13-04-weights-on-a-bar from figs/S13/s13-04-weights-on-a-bar.py, function mixtures; no label -->
-<metadata id="m3-figure">{"name": "s13-04-weights-on-a-bar", "source": "figs/S13/s13-04-weights-on-a-bar.py", "function": "mixtures", "labels": [], "sha256": "16dc2baae77e0453cfac688f6848b3aed26be357a2524aacfa903d8281212407", "kind": "drawing", "alt": "Three bars, one under the other, each with the light isotope of chlorine on the left and the heavy one on the right. With 10 heavy atoms among 100 the foot stands at 35.17, with 50 at 35.97 in the middle, and with 90 at 36.77."}</metadata>
+<!-- figure s13-04-weights-on-a-bar from figs/S13/s13-04-weights-on-a-bar.py, function mixtures; fig:iso-weights-on-a-bar -->
+<metadata id="m3-figure">{"name": "s13-04-weights-on-a-bar", "source": "figs/S13/s13-04-weights-on-a-bar.py", "function": "mixtures", "labels": ["fig:iso-weights-on-a-bar"], "sha256": "4e157673f6b8e1e6be7896d723b78878e36855ae026f6a3aec8ed97648c0a915", "kind": "drawing", "alt": "Three bars, one under the other, each with the light isotope of chlorine on the left and the heavy one on the right. With 10 heavy atoms among 100 the foot stands at 35.17, with 50 at 35.97 in the middle, and with 90 at 36.77."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure s13-04-poster-cell-chlorine from figs/S13/s13-04-poster-cell-chlorine.py, function field; no label -->
-<metadata id="m3-figure">{"name": "s13-04-poster-cell-chlorine", "source": "figs/S13/s13-04-poster-cell-chlorine.py", "function": "field", "labels": [], "sha256": "5e48566ea02b4e9d9dd4ecfe7dea12e6cb950d201d001901ada7d0b5328af1b8", "kind": "drawing", "alt": "On the left one large field of the wall table: the symbol Cl, over it the number 17, which is the proton number, and under it the number 35.45 with a question mark. On the right an open paper bag with small green beans and some larger brown ones."}</metadata>
+<!-- figure s13-04-poster-cell-chlorine from figs/S13/s13-04-poster-cell-chlorine.py, function field; fig:iso-poster-cell-chlorine -->
+<metadata id="m3-figure">{"name": "s13-04-poster-cell-chlorine", "source": "figs/S13/s13-04-poster-cell-chlorine.py", "function": "field", "labels": ["fig:iso-poster-cell-chlorine"], "sha256": "6fcdedd824c672d0a3514c4990b89f74d2f96ace2bf522828e1132a7eebda56a", "kind": "drawing", "alt": "On the left one large field of the wall table: the symbol Cl, over it the number 17, which is the proton number, and under it the number 35.45 with a question mark. On the right an open paper bag with small green beans and some larger brown ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

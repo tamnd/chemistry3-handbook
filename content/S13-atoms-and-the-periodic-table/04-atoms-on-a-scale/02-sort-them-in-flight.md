@@ -12,10 +12,10 @@ Seen from above: two balls with the same speed, and wind from the side. The plac
 
 You have not weighed the balls. You have let them fly and looked where they land. Atoms can be sorted in the same way.
 
-::: model mod:iso-sorting-in-flight (Sorting by a push from the side)
+::: model mod:iso-sorting-in-flight (Sorting by a push from the side) {lean="none: a picture with balls and wind"}
 Give all particles the same push from the side. The light ones bend more and the heavy ones bend less. So particles of different mass arrive at different places.
 
-**This picture is wrong about** the push. Wind does not sort atoms, because it is made of molecules itself. For atoms the push comes from a magnet. The flight happens in an empty space, where no air is in the way.
+In one point the picture is wrong, and that is the push. Wind does not sort atoms, because it is made of molecules itself. For atoms the push comes from a magnet. The flight happens in an empty space, where no air is in the way.
 :::
 
 ## Why ions {#sec:iso-why-ions}
@@ -78,7 +78,7 @@ There was a third line at 21, and Aston found it extremely faint. He was not sur
 The mass spectrum of neon. The peak in the middle is so low that it is only a line on the ground.
 :::
 
-::: definition def:iso-share-of-an-isotope (The share of an isotope)
+::: definition def:iso-share-of-an-isotope (The share of an isotope) {lean="none: a name for a count of atoms"}
 The **share of an isotope** is the part of all atoms of the element that belong to this isotope. It counts atoms, and it is often given in percent.
 :::
 
@@ -97,7 +97,7 @@ One hundred atoms of chlorine and their two peaks. A high peak means many atoms.
 :::
 
 ::: misconception mis:iso-tallest-is-heaviest (The tallest peak is the heaviest isotope)
-*"The peak at 35 is three times as high, so these atoms are heavier."* The height says how many atoms there are. How heavy they are stands along the bottom. In chlorine the light atoms are the many. In lead it is the other way round, as @fig:iso-spectrum-lead shows. The highest peak of lead belongs to its heaviest isotope. You have to look each time.
+*"The peak at 35 is three times as high, so these atoms are heavier."* The height says how many atoms there are. How heavy they are stands along the bottom. In chlorine the light atoms are the many. In lead it is the other way round, as @fig:iso-spectrum-lead shows. The highest peak of lead belongs to its heaviest isotope. You have to look each time, as you will do in @lab:iso-four-spectra.
 :::
 
 ::: figure fig:iso-spectrum-lead {fig=s13-04-spectrum-lead width=1}

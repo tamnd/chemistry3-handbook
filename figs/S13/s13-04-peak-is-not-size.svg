@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure s13-04-peak-is-not-size from figs/S13/s13-04-peak-is-not-size.py, function heights; no label -->
-<metadata id="m3-figure">{"name": "s13-04-peak-is-not-size", "source": "figs/S13/s13-04-peak-is-not-size.py", "function": "heights", "labels": [], "sha256": "4abb15ae51c6c307e7ac82aa4d8d1e7c7e9225f78ab6af785cee2d60f431e7a0", "kind": "particles", "alt": "On the left a box with 100 atoms of chlorine, 76 light ones and 24 heavy ones, mixed. On the right the two bars that belong to this box: 76 at the mass 35 and 24 at the mass 37."}</metadata>
+<!-- figure s13-04-peak-is-not-size from figs/S13/s13-04-peak-is-not-size.py, function heights; fig:iso-peak-is-not-size -->
+<metadata id="m3-figure">{"name": "s13-04-peak-is-not-size", "source": "figs/S13/s13-04-peak-is-not-size.py", "function": "heights", "labels": ["fig:iso-peak-is-not-size"], "sha256": "628d54f87c913800a3239b115b02da2ef2fe14a48a7f4c25a57479a6273123be", "kind": "particles", "alt": "On the left a box with 100 atoms of chlorine, 76 light ones and 24 heavy ones, mixed. On the right the two bars that belong to this box: 76 at the mass 35 and 24 at the mass 37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

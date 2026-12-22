@@ -22,8 +22,8 @@ $$ 63.546 - 62.930 = 0.616 $$
 and the whole road is
 $$ 64.928 - 62.930 = 1.998. $$
 So the share of the heavy isotope is
-$$ x_2 = \frac{0.616}{1.998} = 0.308 = \qty{30.8}{\percent}. $$
-The rest, 69.2 percent, is copper-63.
+$$ x_2 = \frac{0.616}{1.998} = 0.308. $$
+That is 30.8 percent. The rest, 69.2 percent, is copper-63.
 
 *Does it fit?* The measured shares are 69.15 and 30.85 percent [@iaealivechart2026]. Put them into @eq:iso-weighted-mean, and you get 63.546 again.
 :::
@@ -66,7 +66,7 @@ This is a second proof that the number on the wall is a mean. If all chlorine at
 
 So far we have spoken as if the shares were the same everywhere. For most elements this is nearly true. For lead it is not.
 
-In 1914 chemists weighed lead from two kinds of ore. Lead from a common ore gave about 207.2. Lead from an ore full of uranium gave 206.74 [@raynercanham2000]. Both were pure lead, and both were weighed with care. How can one element have two numbers?
+In 1914 Stefanie Horovitz and Otto Hönigschmid in Vienna weighed two kinds of lead. Ordinary lead gave 207.19. Lead from an ore of uranium gave 206.74 [@raynercanham2000]. Both were pure lead, and both were weighed with care. How can one element have two numbers?
 
 @fig:iso-lead-from-two-mines shows the answer. On the left are the shares in the ore of a mine in Idaho [@usgsbelt1984]. On the right there is more lead-206, and so the foot of the seesaw stands farther to the left.
 

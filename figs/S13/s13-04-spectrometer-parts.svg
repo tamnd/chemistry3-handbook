@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure s13-04-spectrometer-parts from figs/S13/s13-04-spectrometer-parts.py, function parts; no label -->
-<metadata id="m3-figure">{"name": "s13-04-spectrometer-parts", "source": "figs/S13/s13-04-spectrometer-parts.py", "function": "parts", "labels": [], "sha256": "f55723c0393400111e9b2ccb521220582490fcef5241ce5d756e8f2ec8f4dba1", "kind": "drawing", "alt": "A mass spectrometer from left to right. One: a little neon gas comes in. Two: electrons knock one electron out of an atom, and an ion is left. Three: two plates pull the ions and make them fast. Four: a magnet bends their way, and the lighter ions bend more. Five: a counter counts the ions that arrive in each place."}</metadata>
+<!-- figure s13-04-spectrometer-parts from figs/S13/s13-04-spectrometer-parts.py, function parts; fig:iso-spectrometer-parts -->
+<metadata id="m3-figure">{"name": "s13-04-spectrometer-parts", "source": "figs/S13/s13-04-spectrometer-parts.py", "function": "parts", "labels": ["fig:iso-spectrometer-parts"], "sha256": "8f992160655db69150c2d25748adc3929133cad9264fd3bbcf94339d0eb5a626", "kind": "apparatus", "alt": "A mass spectrometer from left to right. One: a little neon gas comes in. Two: electrons knock one electron out of an atom, and an ion is left. Three: two plates pull the ions and make them fast. Four: a magnet bends their way, and the lighter ions bend more. Five: a counter counts the ions that arrive in each place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

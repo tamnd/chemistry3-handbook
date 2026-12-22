@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure s13-04-why-ions from figs/S13/s13-04-why-ions.py, function plates; no label -->
-<metadata id="m3-figure">{"name": "s13-04-why-ions", "source": "figs/S13/s13-04-why-ions.py", "function": "plates", "labels": [], "sha256": "0aa08dbccba8227c62a9497ed0af9827e22d2287637ff050aeca6607be6770d2", "kind": "drawing", "alt": "Two pairs of plates, one plate with plus and one with minus. Between the first pair a whole atom stands still. Between the second pair an atom that has lost one electron has the charge plus one, and it flies toward the minus plate."}</metadata>
+<!-- figure s13-04-why-ions from figs/S13/s13-04-why-ions.py, function plates; fig:iso-why-ions -->
+<metadata id="m3-figure">{"name": "s13-04-why-ions", "source": "figs/S13/s13-04-why-ions.py", "function": "plates", "labels": ["fig:iso-why-ions"], "sha256": "9296cfe890107b5553bb07ec9e0c76ef919ed426dea2a6605bc21aa56ac17a38", "kind": "drawing", "alt": "Two pairs of plates, one plate with plus and one with minus. Between the first pair a whole atom stands still. Between the second pair an atom that has lost one electron has the charge plus one, and it flies toward the minus plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

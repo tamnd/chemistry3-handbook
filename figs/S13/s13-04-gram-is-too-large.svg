@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure s13-04-gram-is-too-large from figs/S13/s13-04-gram-is-too-large.py, function zeros; no label -->
-<metadata id="m3-figure">{"name": "s13-04-gram-is-too-large", "source": "figs/S13/s13-04-gram-is-too-large.py", "function": "zeros", "labels": [], "sha256": "ecb596d5704ebfb0ae5f658f5e256c43004fb310b9ab13920b239afdb03b3519", "kind": "drawing", "alt": "A long strip with the mass of one atom of gold in grams: zero, a point, then 21 zeros, then 327. A bracket under the zeros says 21 zeros. Under the strip the same mass in the new unit: 196.97 u."}</metadata>
+<!-- figure s13-04-gram-is-too-large from figs/S13/s13-04-gram-is-too-large.py, function zeros; fig:iso-gram-is-too-large -->
+<metadata id="m3-figure">{"name": "s13-04-gram-is-too-large", "source": "figs/S13/s13-04-gram-is-too-large.py", "function": "zeros", "labels": ["fig:iso-gram-is-too-large"], "sha256": "e81b7020305d32feb8a676b83d04625f15151ee4de864aa6889a3d1edfc85c05", "kind": "drawing", "alt": "A long strip with the mass of one atom of gold in grams: zero, a point, then 21 zeros, then 327. A bracket under the zeros says 21 zeros. Under the strip the same mass in the new unit: 196.97 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

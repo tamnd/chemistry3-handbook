@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure s13-04-mean-between-ends from figs/S13/s13-04-mean-between-ends.py, function six; no label -->
-<metadata id="m3-figure">{"name": "s13-04-mean-between-ends", "source": "figs/S13/s13-04-mean-between-ends.py", "function": "six", "labels": [], "sha256": "5f87954cf340f5408a4217bdbecb0854512e8ecf24e6b0cbc6585ce54cc1e79d", "kind": "graph", "alt": "Six rows, for boron, neon, magnesium, chlorine, gallium and bromine. In each row the isotopes are discs on a line of masses that starts at the lightest one, and a larger disc means a larger share. A small flag marks the mean. It always stands between the first and the last disc and nearer to the large one."}</metadata>
+<!-- figure s13-04-mean-between-ends from figs/S13/s13-04-mean-between-ends.py, function six; fig:iso-mean-between-ends -->
+<metadata id="m3-figure">{"name": "s13-04-mean-between-ends", "source": "figs/S13/s13-04-mean-between-ends.py", "function": "six", "labels": ["fig:iso-mean-between-ends"], "sha256": "6a53bf9f8fcc9f3f531578d39a7e8fc2481f97b368f5d18efb98704db068ac02", "kind": "graph", "alt": "Six rows, for boron, neon, magnesium, chlorine, gallium and bromine. In each row the isotopes are discs on a line of masses that starts at the lightest one, and a larger disc means a larger share. A small flag marks the mean. It always stands between the first and the last disc and nearer to the large one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

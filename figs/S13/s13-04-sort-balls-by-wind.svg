@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure s13-04-sort-balls-by-wind from figs/S13/s13-04-sort-balls-by-wind.py, function wind; no label -->
-<metadata id="m3-figure">{"name": "s13-04-sort-balls-by-wind", "source": "figs/S13/s13-04-sort-balls-by-wind.py", "function": "wind", "labels": [], "sha256": "f2a3c6bae3c718ea5d8332c3649302d19e86ad91d6c0f26264b18bf23a6ae8fe", "kind": "drawing", "alt": "Seen from above, two balls of the same size roll from left to right with the same speed. In the middle a fan blows on them from the side. The light hollow ball is blown far off its way and ends in the lower box. The heavy solid ball is blown off a little and ends in the upper box."}</metadata>
+<!-- figure s13-04-sort-balls-by-wind from figs/S13/s13-04-sort-balls-by-wind.py, function wind; fig:iso-sort-balls-by-wind -->
+<metadata id="m3-figure">{"name": "s13-04-sort-balls-by-wind", "source": "figs/S13/s13-04-sort-balls-by-wind.py", "function": "wind", "labels": ["fig:iso-sort-balls-by-wind"], "sha256": "1ae1ebfe5f7f8ef2d2bea4903a1e37745d7cd0c6fcb5513f06a7921976d86f70", "kind": "drawing", "alt": "Seen from above, two balls of the same size roll from left to right with the same speed. In the middle a fan blows on them from the side. The light hollow ball is blown far off its way and ends in the lower box. The heavy solid ball is blown off a little and ends in the upper box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

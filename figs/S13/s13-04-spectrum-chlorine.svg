@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure s13-04-spectrum-chlorine from figs/S13/s13-04-spectrum-chlorine.py, function chlorine; no label -->
-<metadata id="m3-figure">{"name": "s13-04-spectrum-chlorine", "source": "figs/S13/s13-04-spectrum-chlorine.py", "function": "chlorine", "labels": [], "sha256": "7afbee1f97d8c8eef1142779e5bc68eecef423f9509dde80f05838fe5e87e773", "kind": "graph", "alt": "A graph with the mass from 34 to 38 u and the share of the atoms in percent. One bar at 34.97 has 75.80 percent and one at 36.97 has 24.20 percent. At 35.45 a dashed line stands, and there is no bar."}</metadata>
+<!-- figure s13-04-spectrum-chlorine from figs/S13/s13-04-spectrum-chlorine.py, function chlorine; fig:iso-spectrum-chlorine -->
+<metadata id="m3-figure">{"name": "s13-04-spectrum-chlorine", "source": "figs/S13/s13-04-spectrum-chlorine.py", "function": "chlorine", "labels": ["fig:iso-spectrum-chlorine"], "sha256": "730e0431a15c515e95d83eff98a46371a1e525feaf4334eed35643507f88d6e7", "kind": "graph", "alt": "A graph with the mass from 34 to 38 u and the share of the atoms in percent. One bar at 34.97 has 75.80 percent and one at 36.97 has 24.20 percent. At 35.45 a dashed line stands, and there is no bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

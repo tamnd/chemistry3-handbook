@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure s13-04-neon-first-two-lines from figs/S13/s13-04-neon-first-two-lines.py, function plate; no label -->
-<metadata id="m3-figure">{"name": "s13-04-neon-first-two-lines", "source": "figs/S13/s13-04-neon-first-two-lines.py", "function": "plate", "labels": [], "sha256": "3785bb6a1fef450d21893f548136dbd9c7d04c07ab46d385d3261b4f21ade7b6", "kind": "drawing", "alt": "A dark photographic plate with four bright curves that start near one corner. From top to bottom they belong to helium with 4, neon with 20, which is strong, a weak curve close under it with 22 and the words what is this, and argon with 40."}</metadata>
+<!-- figure s13-04-neon-first-two-lines from figs/S13/s13-04-neon-first-two-lines.py, function plate; fig:iso-neon-first-two-lines -->
+<metadata id="m3-figure">{"name": "s13-04-neon-first-two-lines", "source": "figs/S13/s13-04-neon-first-two-lines.py", "function": "plate", "labels": ["fig:iso-neon-first-two-lines"], "sha256": "8d390572bbcaa600e04c1fe5831518d45c3abd6fe945efbdc76a8769dbef6fc4", "kind": "drawing", "alt": "A dark photographic plate with four bright curves that start near one corner. From top to bottom they belong to helium with 4, neon with 20, which is strong, a weak curve close under it with 22 and the words what is this, and argon with 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

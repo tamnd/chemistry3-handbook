@@ -15,7 +15,7 @@ assert [f"{R * math.sqrt(m / SLIT) * 2.5:.1f}" for m in (12, 20, 28)] == ["7.7",
 
 @figure("s13-04-ions-in-flight", size=(FULL, 2.55), kind="drawing",
         alt="Three ions with the masses 12, 20 and 28 u enter a magnet at the same point and in the same direction. The lightest one flies in the "
-            "smallest circle and the heaviest one in the largest. After a quarter of a turn they meet a wall with one slit. The ion of 20 u goes through, "
+            "smallest circle and the heaviest one in the largest. All three come down on a wall with one slit. The ion of 20 u goes through, "
             "and the other two hit the wall.")
 def flight(c):
     page(c, FULL, 2.55)
@@ -27,10 +27,8 @@ def flight(c):
     c.text((x0 + 5.0, 5.7), "the magnet", pos="center", color="mutedtext")
     for m, ink, at in ((12, LIGHT, 34), (20, MIDDLE, 40), (28, HEAVY, 27)):
         r = R * math.sqrt(m / SLIT)
-        end = math.acos(max(0.0, 1 - R / r)) if r > R else math.pi / 2
+        end = math.acos(1 - R / r)
         pts = [(x0 + r * math.sin(end * k / 50), y0 - r * (1 - math.cos(end * k / 50))) for k in range(51)]
-        if r < R:
-            pts.append((x0 + r, floor))
         c.path(pts, color=ink, width=1.6)
         atom(c, *pts[at], 0.26, ink, m)
     s = x0 + R

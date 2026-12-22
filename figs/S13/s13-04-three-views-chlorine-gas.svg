@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.57pt" viewBox="0 0 378.07 125.57">
-<!-- figure s13-04-three-views-chlorine-gas from figs/S13/s13-04-three-views-chlorine-gas.py, function views; no label -->
-<metadata id="m3-figure">{"name": "s13-04-three-views-chlorine-gas", "source": "figs/S13/s13-04-three-views-chlorine-gas.py", "function": "views", "labels": [], "sha256": "2b59311f88f7ce8a71e4d6f855c4c657039e1c4edacee09e4de2ef11364b2b79", "kind": "three-views", "alt": "Chlorine in three views. What you see: a pale yellow green gas in a closed glass tube. What the particles do: eight pairs of atoms fly about. Twelve atoms are light with 35 and four are heavy with 37. What the symbols say: chlorine-35 with 76 percent, chlorine-37 with 24 percent, and the wall table prints 35.45."}</metadata>
+<!-- figure s13-04-three-views-chlorine-gas from figs/S13/s13-04-three-views-chlorine-gas.py, function views; fig:iso-three-views-chlorine-gas -->
+<metadata id="m3-figure">{"name": "s13-04-three-views-chlorine-gas", "source": "figs/S13/s13-04-three-views-chlorine-gas.py", "function": "views", "labels": ["fig:iso-three-views-chlorine-gas"], "sha256": "2b59311f88f7ce8a71e4d6f855c4c657039e1c4edacee09e4de2ef11364b2b79", "kind": "three-views", "alt": "Chlorine in three views. What you see: a pale yellow green gas in a closed glass tube. What the particles do: eight pairs of atoms fly about. Twelve atoms are light with 35 and four are heavy with 37. What the symbols say: chlorine-35 with 76 percent, chlorine-37 with 24 percent, and the wall table prints 35.45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

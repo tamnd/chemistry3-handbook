@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
-<!-- figure s13-04-check-how-many-times from figs/S13/s13-04-check-how-many-times.py, function four; no label -->
-<metadata id="m3-figure">{"name": "s13-04-check-how-many-times", "source": "figs/S13/s13-04-check-how-many-times.py", "function": "four", "labels": [], "sha256": "126ccee5877d4ce0336e16b059fca5147459a113149436c233aefbad3600caaa", "kind": "drawing", "alt": "Four balances with the letters a to d. In a an atom with the mass number 24 is on the left pan and one with 12 on the right. In b it is 20 against 4, in c 28 against 7, and in d 35 against 4. On each balance the left pan is down."}</metadata>
+<!-- figure s13-04-check-how-many-times from figs/S13/s13-04-check-how-many-times.py, function four; fig:iso-check-how-many-times -->
+<metadata id="m3-figure">{"name": "s13-04-check-how-many-times", "source": "figs/S13/s13-04-check-how-many-times.py", "function": "four", "labels": ["fig:iso-check-how-many-times"], "sha256": "d9eb7f6e8101065311494cd5e7d61b3281c9183c8643e6cc2652193373f73055", "kind": "drawing", "alt": "Four balances with the letters a to d. In a an atom with the mass number 24 is on the left pan and one with 12 on the right. In b it is 20 against 4, in c 28 against 7, and in d 35 against 4. On each balance the left pan is down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

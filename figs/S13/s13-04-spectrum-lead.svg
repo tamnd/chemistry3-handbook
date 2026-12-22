@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure s13-04-spectrum-lead from figs/S13/s13-04-spectrum-lead.py, function lead; no label -->
-<metadata id="m3-figure">{"name": "s13-04-spectrum-lead", "source": "figs/S13/s13-04-spectrum-lead.py", "function": "lead", "labels": [], "sha256": "14f21135676e6b6a58102fcfa021c9352bd2825e0512db3323ec0194c0dc4bb8", "kind": "graph", "alt": "A graph with the mass from 203 to 209 u and the share of the atoms in percent. The bars have 1.4 percent at 204, 24.1 at 206, 22.1 at 207 and 52.4 at 208. At 205 there is none."}</metadata>
+<!-- figure s13-04-spectrum-lead from figs/S13/s13-04-spectrum-lead.py, function lead; fig:iso-spectrum-lead -->
+<metadata id="m3-figure">{"name": "s13-04-spectrum-lead", "source": "figs/S13/s13-04-spectrum-lead.py", "function": "lead", "labels": ["fig:iso-spectrum-lead"], "sha256": "f4e6314f4b5eb37ddde12deb808c35b12d7d08cf1297c93d597665d98500a637", "kind": "graph", "alt": "A graph with the mass from 203 to 209 u and the share of the atoms in percent. The bars have 1.4 percent at 204, 24.1 at 206, 22.1 at 207 and 52.4 at 208. At 205 there is none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

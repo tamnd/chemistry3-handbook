@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure s13-04-bromine-pairs from figs/S13/s13-04-bromine-pairs.py, function pairs; no label -->
-<metadata id="m3-figure">{"name": "s13-04-bromine-pairs", "source": "figs/S13/s13-04-bromine-pairs.py", "function": "pairs", "labels": [], "sha256": "f884fb4e7b6c4704b8dd5bfe70c183e3f65bb3fabd79da1eabd17ed974035404", "kind": "graph", "alt": "A mass spectrum with three bars: 25.7 percent at 158 u, 50.0 percent at 160 and 24.4 percent at 162."}</metadata>
+<!-- figure s13-04-bromine-pairs from figs/S13/s13-04-bromine-pairs.py, function pairs; fig:iso-bromine-pairs -->
+<metadata id="m3-figure">{"name": "s13-04-bromine-pairs", "source": "figs/S13/s13-04-bromine-pairs.py", "function": "pairs", "labels": ["fig:iso-bromine-pairs"], "sha256": "aed59143bb4985bfdf7ac46c733c38d8075948e45b56d83b56564893b4197a5a", "kind": "graph", "alt": "A mass spectrum with three bars: 25.7 percent at 158 u, 50.0 percent at 160 and 24.4 percent at 162."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

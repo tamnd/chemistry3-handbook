@@ -24,7 +24,7 @@ One helium atom is far too light. Three helium atoms and one carbon atom stand n
 
 Now cut the mass of the carbon atom into twelve equal parts. One part is the unit.
 
-::: definition def:iso-atomic-mass-unit (The atomic mass unit)
+::: definition def:iso-atomic-mass-unit (The atomic mass unit) {lean="none: an agreement on a unit"}
 One *atomic mass unit*, written 1 u, is one twelfth of the mass of one atom of carbon-12.
 :::
 

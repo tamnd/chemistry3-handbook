@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure s13-04-mix-to-match from figs/S13/s13-04-mix-to-match.py, function mixes; no label -->
-<metadata id="m3-figure">{"name": "s13-04-mix-to-match", "source": "figs/S13/s13-04-mix-to-match.py", "function": "mixes", "labels": [], "sha256": "42f902ad13dd22ec60b20cac1d5351b4934bf0941bf12dfef2fb6d0a4f8e50f1", "kind": "graph", "alt": "Three mass spectra with bars at 24, 25 and 26 u. The first has 84, 0 and 16 percent, the second 79, 10 and 11, and the third 69, 30 and 1. All three have the mean 24.305 u. The one in the middle is the magnesium of nature."}</metadata>
+<!-- figure s13-04-mix-to-match from figs/S13/s13-04-mix-to-match.py, function mixes; fig:iso-mix-to-match -->
+<metadata id="m3-figure">{"name": "s13-04-mix-to-match", "source": "figs/S13/s13-04-mix-to-match.py", "function": "mixes", "labels": ["fig:iso-mix-to-match"], "sha256": "2ecb6a7a480acfec38eef01f06cdb6e665e72b5b9cf5f59fcb0008c236ae15bc", "kind": "graph", "alt": "Three mass spectra with bars at 24, 25 and 26 u. The first has 84, 0 and 16 percent, the second 79, 10 and 11, and the third 69, 30 and 1. All three have the mean 24.305 u. The one in the middle is the magnesium of nature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

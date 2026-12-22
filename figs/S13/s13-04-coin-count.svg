@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure s13-04-coin-count from figs/S13/s13-04-coin-count.py, function coin; no label -->
-<metadata id="m3-figure">{"name": "s13-04-coin-count", "source": "figs/S13/s13-04-coin-count.py", "function": "coin", "labels": [], "sha256": "241c739a4be7b1d6d345e17cb956598c9bd5c5967912e8ca2374df5288fecefa", "kind": "drawing", "alt": "A copper coin of 5 grams. An arrow with the words divide by the mass of one atom, 1.055 times ten to the minus 22 grams, leads to the count: 4.7 times ten to the 22 atoms."}</metadata>
+<!-- figure s13-04-coin-count from figs/S13/s13-04-coin-count.py, function coin; fig:iso-coin-count -->
+<metadata id="m3-figure">{"name": "s13-04-coin-count", "source": "figs/S13/s13-04-coin-count.py", "function": "coin", "labels": ["fig:iso-coin-count"], "sha256": "a3392558ec070629e86e79cd32492570977612979a018c1bf9ffbfd049cfbd36", "kind": "drawing", "alt": "A copper coin of 5 grams. An arrow with the words divide by the mass of one atom, 1.055 times ten to the minus 22 grams, leads to the count: 4.7 times ten to the 22 atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure s13-04-plain-or-weighted from figs/S13/s13-04-plain-or-weighted.py, function two_means; no label -->
-<metadata id="m3-figure">{"name": "s13-04-plain-or-weighted", "source": "figs/S13/s13-04-plain-or-weighted.py", "function": "two_means", "labels": [], "sha256": "9134d75e182ccc0e19e0e2a79574129f99b596b0daac33770c5fe36b9045ea4f", "kind": "graph", "alt": "A line of masses from 34.8 to 37.2 u with the light isotope at 34.97 and the heavy one at 36.97. The mean with weights, 35.45, lies in the narrow band of the measured value. The plain mean, 35.97, lies half a unit to the right of it."}</metadata>
+<!-- figure s13-04-plain-or-weighted from figs/S13/s13-04-plain-or-weighted.py, function two_means; fig:iso-plain-or-weighted -->
+<metadata id="m3-figure">{"name": "s13-04-plain-or-weighted", "source": "figs/S13/s13-04-plain-or-weighted.py", "function": "two_means", "labels": ["fig:iso-plain-or-weighted"], "sha256": "e65582eb4dd23dfeed8a318e0d497a404a14e310d77a2b61d4624e75f1e4ee43", "kind": "graph", "alt": "A line of masses from 34.8 to 37.2 u with the light isotope at 34.97 and the heavy one at 36.97. The mean with weights, 35.45, lies in the narrow band of the measured value. The plain mean, 35.97, lies half a unit to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

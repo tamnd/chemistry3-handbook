@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.77pt" height="201.19pt" viewBox="0 0 358.77 201.19">
-<!-- figure s13-04-one-u from figs/S13/s13-04-one-u.py, function bricks; no label -->
-<metadata id="m3-figure">{"name": "s13-04-one-u", "source": "figs/S13/s13-04-one-u.py", "function": "bricks", "labels": [], "sha256": "1c6be007887131d2fabca92de6f8bde2adb2a2be28561d86459c462fd8babf26", "kind": "drawing", "alt": "Bricks of the mass one u. Carbon-12 is a row of exactly 12 bricks. Hydrogen is one brick, 1.008 u. Helium is four bricks, 4.003 u. Gold is a wall of 197 bricks, 196.97 u."}</metadata>
+<!-- figure s13-04-one-u from figs/S13/s13-04-one-u.py, function bricks; fig:iso-one-u -->
+<metadata id="m3-figure">{"name": "s13-04-one-u", "source": "figs/S13/s13-04-one-u.py", "function": "bricks", "labels": ["fig:iso-one-u"], "sha256": "5f90ca6a8c4c04cd23b5b261ab43bfe842180d22b6f4c2f72d1b686ae73cab77", "kind": "drawing", "alt": "Bricks of the mass one u. Carbon-12 is a row of exactly 12 bricks. Hydrogen is one brick, 1.008 u. Helium is four bricks, 4.003 u. Gold is a wall of 197 bricks, 196.97 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

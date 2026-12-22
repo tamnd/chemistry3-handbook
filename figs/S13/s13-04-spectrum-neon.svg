@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure s13-04-spectrum-neon from figs/S13/s13-04-spectrum-neon.py, function neon; no label -->
-<metadata id="m3-figure">{"name": "s13-04-spectrum-neon", "source": "figs/S13/s13-04-spectrum-neon.py", "function": "neon", "labels": [], "sha256": "f791faadbb66da3fd6fb421985a252f58d65082e8978f1ea96f2c9e9ad1d4ec5", "kind": "graph", "alt": "A graph with the mass from 19 to 23 u along the bottom and the share of the atoms from 0 to 100 percent upward. A tall bar at 19.99 has 90.48 percent, a bar at 20.99 is so low that it is only a line, 0.27 percent, and a bar at 21.99 has 9.25 percent."}</metadata>
+<!-- figure s13-04-spectrum-neon from figs/S13/s13-04-spectrum-neon.py, function neon; fig:iso-spectrum-neon -->
+<metadata id="m3-figure">{"name": "s13-04-spectrum-neon", "source": "figs/S13/s13-04-spectrum-neon.py", "function": "neon", "labels": ["fig:iso-spectrum-neon"], "sha256": "d0a705cb66c03ee8c52656182c3520219dc55dce82f33d0918a4fe8a4be064a0", "kind": "graph", "alt": "A graph with the mass from 19 to 23 u along the bottom and the share of the atoms from 0 to 100 percent upward. A tall bar at 19.99 has 90.48 percent, a bar at 20.99 is so low that it is only a line, 0.27 percent, and a bar at 21.99 has 9.25 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

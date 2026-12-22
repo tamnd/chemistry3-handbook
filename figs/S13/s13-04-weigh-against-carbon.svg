@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure s13-04-weigh-against-carbon from figs/S13/s13-04-weigh-against-carbon.py, function weigh; no label -->
-<metadata id="m3-figure">{"name": "s13-04-weigh-against-carbon", "source": "figs/S13/s13-04-weigh-against-carbon.py", "function": "weigh", "labels": [], "sha256": "efd12c2cfe4db5f03e73b323675a4bfc635044c07fc40bac657c3aa05c173aff", "kind": "drawing", "alt": "Two balances. On the first one an atom of carbon-12 stands against one atom of helium-4, and the carbon side is far down. On the second one carbon-12 stands against three atoms of helium-4, and the beam is level."}</metadata>
+<!-- figure s13-04-weigh-against-carbon from figs/S13/s13-04-weigh-against-carbon.py, function weigh; fig:iso-weigh-against-carbon -->
+<metadata id="m3-figure">{"name": "s13-04-weigh-against-carbon", "source": "figs/S13/s13-04-weigh-against-carbon.py", "function": "weigh", "labels": ["fig:iso-weigh-against-carbon"], "sha256": "c95e612a83373a5d0af9cb04af5002a3c1b3727433a4b712fa5d2bc127200026", "kind": "drawing", "alt": "Two balances. On the first one an atom of carbon-12 stands against one atom of helium-4, and the carbon side is far down. On the second one carbon-12 stands against three atoms of helium-4, and the beam is level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

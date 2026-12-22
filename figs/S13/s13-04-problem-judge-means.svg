@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
-<!-- figure s13-04-problem-judge-means from figs/S13/s13-04-problem-judge-means.py, function marks; no label -->
-<metadata id="m3-figure">{"name": "s13-04-problem-judge-means", "source": "figs/S13/s13-04-problem-judge-means.py", "function": "marks", "labels": [], "sha256": "c57c0863fb8daafff5f013caec87810f7a5038981ab0f521fd99ff5543b3f6fe", "kind": "graph", "alt": "A line of masses from 9.8 to 11.2 u with boron-10 at 10.01, 20 percent, and boron-11 at 11.01, 80 percent. Four marks stand under the line: A at 9.9, B at 10.2, C at 10.5 and D at 10.81."}</metadata>
+<!-- figure s13-04-problem-judge-means from figs/S13/s13-04-problem-judge-means.py, function marks; fig:iso-problem-judge-means -->
+<metadata id="m3-figure">{"name": "s13-04-problem-judge-means", "source": "figs/S13/s13-04-problem-judge-means.py", "function": "marks", "labels": ["fig:iso-problem-judge-means"], "sha256": "b161413087ff2b400b74badc483ea7e87261dbf30bc228bae03c4cfa22587ed9", "kind": "graph", "alt": "A line of masses from 9.8 to 11.2 u with boron-10 at 10.01, 20 percent, and boron-11 at 11.01, 80 percent. Four marks stand under the line: A at 9.9, B at 10.2, C at 10.5 and D at 10.81."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

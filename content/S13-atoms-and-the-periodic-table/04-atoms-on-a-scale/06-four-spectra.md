@@ -38,7 +38,7 @@ Finish your own table before you read on.
 | Element | With masses | With whole numbers | On the wall | The shortcut misses by |
 | ----- | ---: | ---: | ---: | ---: |
 | Neon | 20.18 | 20.19 | 20.180 | 0.01 |
-| Magnesium | 24.31 | 24.32 | 24.305 | 0.01 |
+| Magnesium | 24.31 | 24.32 | 24.305 | 0.015 |
 | Copper | 63.55 | 63.62 | 63.546 | 0.07 |
 | Lead | 207.22 | 207.24 | 207.2 | nothing that the wall can show |
 
@@ -48,5 +48,5 @@ The missing mass is no error of the machine. A nucleus is a little lighter than 
 
 ## Change one thing
 
-- Which isotope can you leave out, and the mean still agrees with the wall to two figures after the point? Try the 0.3 percent of neon-21 and the 1.4 percent of lead-204. Think of the shares that are left: do they still add up to 100?
+- Leave out the smallest peak, the 0.3 percent of neon-21 or the 1.4 percent of lead-204. Does the mean still agree with the wall? Think of the shares that are left. Do they still add up to 100?
 - Make a fifth spectrum for a friend, with two isotopes that you invent. Give the mean and the masses, and let the friend find the shares.

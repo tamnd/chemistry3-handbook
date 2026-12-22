@@ -13,7 +13,7 @@ R2 = R1 * math.sqrt(22 / 20)
 assert f"{R2 / R1:.3f}" == "1.049"
 
 
-@figure("s13-04-spectrometer-parts", size=(FULL, 2.7), kind="drawing",
+@figure("s13-04-spectrometer-parts", size=(FULL, 2.7), kind="apparatus",
         alt="A mass spectrometer from left to right. One: a little neon gas comes in. Two: electrons knock one electron out of an atom, and an ion is "
             "left. Three: two plates pull the ions and make them fast. Four: a magnet bends their way, and the lighter ions bend more. "
             "Five: a counter counts the ions that arrive in each place.")

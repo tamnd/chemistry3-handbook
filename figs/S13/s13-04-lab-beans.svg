@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-04-lab-beans from figs/S13/s13-04-lab-beans.py, function table; no label -->
-<metadata id="m3-figure">{"name": "s13-04-lab-beans", "source": "figs/S13/s13-04-lab-beans.py", "function": "table", "labels": [], "sha256": "9252625bdda8d1eaeb95e072e0bf2cbc8ff93ab2e2ae21a3fb9daf1e846e5654", "kind": "drawing", "alt": "A table from the front of the lab: a heap of small beans, a heap of large beans, a small flat scale with some beans in a lid and the display 0.96 g, and an open paper bag for the mixture."}</metadata>
+<!-- figure s13-04-lab-beans from figs/S13/s13-04-lab-beans.py, function table; fig:iso-lab-beans -->
+<metadata id="m3-figure">{"name": "s13-04-lab-beans", "source": "figs/S13/s13-04-lab-beans.py", "function": "table", "labels": ["fig:iso-lab-beans"], "sha256": "9252625bdda8d1eaeb95e072e0bf2cbc8ff93ab2e2ae21a3fb9daf1e846e5654", "kind": "drawing", "alt": "A table from the front of the lab: a heap of small beans, a heap of large beans, a small flat scale with some beans in a lid and the display 0.96 g, and an open paper bag for the mixture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

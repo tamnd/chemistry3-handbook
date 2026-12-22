@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-04-bromine-trap from figs/S13/s13-04-bromine-trap.py, function bromine; no label -->
-<metadata id="m3-figure">{"name": "s13-04-bromine-trap", "source": "figs/S13/s13-04-bromine-trap.py", "function": "bromine", "labels": [], "sha256": "a2bd5047dbeeca9dae1d1044d99e1e3f165bed8821e58c8bcd212ec7eb4e6510", "kind": "graph", "alt": "The mass spectrum of bromine from 78 to 82 u. One bar at 78.92 has 50.65 percent and one at 80.92 has 49.35 percent. A dashed line at 79.90 stands between them, where there is no bar."}</metadata>
+<!-- figure s13-04-bromine-trap from figs/S13/s13-04-bromine-trap.py, function bromine; fig:iso-bromine-trap -->
+<metadata id="m3-figure">{"name": "s13-04-bromine-trap", "source": "figs/S13/s13-04-bromine-trap.py", "function": "bromine", "labels": ["fig:iso-bromine-trap"], "sha256": "9d6eca73dd876978524cef1be2ae8a21f380b6701cbde1bc5add44218bd503e4", "kind": "graph", "alt": "The mass spectrum of bromine from 78 to 82 u. One bar at 78.92 has 50.65 percent and one at 80.92 has 49.35 percent. A dashed line at 79.90 stands between them, where there is no bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

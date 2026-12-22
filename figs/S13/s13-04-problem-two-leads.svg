@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure s13-04-problem-two-leads from figs/S13/s13-04-problem-two-leads.py, function leads; no label -->
-<metadata id="m3-figure">{"name": "s13-04-problem-two-leads", "source": "figs/S13/s13-04-problem-two-leads.py", "function": "leads", "labels": [], "sha256": "e0939dbae55be62bad96caee328e27daeb90f46d007d46c0d71cb38c1cf1bb15", "kind": "graph", "alt": "Two mass spectra of lead. Sample 1 has bars of 1, 24, 22 and 52 percent at 204, 206, 207 and 208 u. Sample 2 has bars of 0, 74, 8 and 18 percent."}</metadata>
+<!-- figure s13-04-problem-two-leads from figs/S13/s13-04-problem-two-leads.py, function leads; fig:iso-problem-two-leads -->
+<metadata id="m3-figure">{"name": "s13-04-problem-two-leads", "source": "figs/S13/s13-04-problem-two-leads.py", "function": "leads", "labels": ["fig:iso-problem-two-leads"], "sha256": "8e72ceb386354615bc5071b585736bbccf6c9248adc9cae27386918712f22b91", "kind": "graph", "alt": "Two mass spectra of lead. Sample 1 has bars of 1, 24, 22 and 52 percent at 204, 206, 207 and 208 u. Sample 2 has bars of 0, 74, 8 and 18 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

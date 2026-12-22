@@ -29,7 +29,7 @@ assert RUNS == {5: [90, 86, 140], 10: [118, 113, 99], 20: [113, 114, 122], 40: [
 def run(c):
     page(c, FULL, 2.6)
     f = ph.Frame(c, (0, 45), (60, 160), box=(2.0, 1.35, 12.2, 6.1))
-    f.axes("beans in one draw", "mean mass of a bean", "", "mg", xticks=(5, 10, 20, 40), yticks=(60, 80, 100, 120, 140, 160), grid=False)
+    f.axes(r"\text{beans in one draw}", r"\text{mean mass of a bean}", "", "mg", xticks=(5, 10, 20, 40), yticks=(60, 80, 100, 120, 140, 160), grid=False)
     c.segment(f(0, LINE), f(45, LINE), color=MEAN, width=1.2, dash="dashed")
     c.text(f(45, LINE + 7), "computed: 118 mg", pos="left", gap=0, color=MEAN)
     for n, means in RUNS.items():

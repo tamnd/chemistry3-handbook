@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure s13-04-hundred-atoms from figs/S13/s13-04-hundred-atoms.py, function hundred; no label -->
-<metadata id="m3-figure">{"name": "s13-04-hundred-atoms", "source": "figs/S13/s13-04-hundred-atoms.py", "function": "hundred", "labels": [], "sha256": "41c1c5daaab36917ffa783016dd0ce8ae6eac521f3fce8fd0c7263bd4b19e36f", "kind": "particles", "alt": "One hundred balls in two heaps. The 76 light ones have 34.97 u each, together 2657.7 u. The 24 heavy ones have 36.97 u each, together 887.3 u. All hundred have 3545.0 u, and a hundredth of it is 35.45 u."}</metadata>
+<!-- figure s13-04-hundred-atoms from figs/S13/s13-04-hundred-atoms.py, function hundred; fig:iso-hundred-atoms -->
+<metadata id="m3-figure">{"name": "s13-04-hundred-atoms", "source": "figs/S13/s13-04-hundred-atoms.py", "function": "hundred", "labels": ["fig:iso-hundred-atoms"], "sha256": "3d4d7679b9d93caac69898b37e8daf65df56ed67f31e1e292dddfb8946406d21", "kind": "particles", "alt": "One hundred balls in two heaps. The 76 light ones have 34.97 u each, together 2657.7 u. The 24 heavy ones have 36.97 u each, together 887.3 u. All hundred have 3545.0 u, and a hundredth of it is 35.45 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

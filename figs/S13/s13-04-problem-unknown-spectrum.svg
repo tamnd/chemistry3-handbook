@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-04-problem-unknown-spectrum from figs/S13/s13-04-problem-unknown-spectrum.py, function unknown; no label -->
-<metadata id="m3-figure">{"name": "s13-04-problem-unknown-spectrum", "source": "figs/S13/s13-04-problem-unknown-spectrum.py", "function": "unknown", "labels": [], "sha256": "3932384bb36d217767a8d71c8bb2071c34f5f2978313baf490ea3d8956b56f04", "kind": "graph", "alt": "The mass spectrum of a metal without a name, from 62 to 66 u. One bar at 62.93 has 69.15 percent and one at 64.93 has 30.85 percent."}</metadata>
+<!-- figure s13-04-problem-unknown-spectrum from figs/S13/s13-04-problem-unknown-spectrum.py, function unknown; fig:iso-problem-unknown-spectrum -->
+<metadata id="m3-figure">{"name": "s13-04-problem-unknown-spectrum", "source": "figs/S13/s13-04-problem-unknown-spectrum.py", "function": "unknown", "labels": ["fig:iso-problem-unknown-spectrum"], "sha256": "884787c41ba7b2a0b9542f3379242f9d15015defa3f492557deddfd592851f61", "kind": "graph", "alt": "The mass spectrum of a metal without a name, from 62 to 66 u. One bar at 62.93 has 69.15 percent and one at 64.93 has 30.85 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

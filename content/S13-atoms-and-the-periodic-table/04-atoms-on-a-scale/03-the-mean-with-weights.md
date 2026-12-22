@@ -30,7 +30,7 @@ Two means of the same two masses. Only the one with weights agrees with the wall
 
 A mean in which each value counts with its share is a *weighted mean*. We state it once in words and once as a formula.
 
-::: law law:iso-weighted-mean (The mean mass of the atoms of an element)
+::: law law:iso-weighted-mean (The mean mass of the atoms of an element) {evidence=lab:iso-beans lean="none: the sum of all masses divided by their number, written with shares"}
 Multiply the mass of each isotope by its share, and add up all the products. The sum is the mean mass of an atom.
 
 As a formula, with the masses $m_1$, $m_2$ and so on, and the shares $x_1$, $x_2$ and so on, written as decimal numbers:
@@ -77,7 +77,7 @@ The isotopes of six elements. A larger disc means a larger share, and the flag i
 
 ## What the wall says, in one word {#sec:iso-relative-atomic-mass}
 
-::: definition def:iso-relative-atomic-mass (Relative atomic mass)
+::: definition def:iso-relative-atomic-mass (Relative atomic mass) {lean="none: a name for a mean that is divided by a unit"}
 The **relative atomic mass** of an element is the mean mass of its atoms, divided by 1 u. It is a number without a unit.
 :::
 
@@ -86,7 +86,7 @@ For chlorine the mean mass is 35.45 u, and the relative atomic mass is 35.45. Th
 ::: misconception mis:iso-each-atom (The number on the wall is the mass of each atom)
 *"One atom of chlorine has the mass 35.45 u."* No atom has it, as @fig:iso-misconception-each-atom shows. The number belongs to a crowd. Suppose that the families in your street have 1.6 children in the mean. You will not meet six tenths of a child.
 
-But for a crowd the number is right. A pinch of table salt has so many chlorine atoms that their masses add up as if each one had 35.45 u.
+But for a crowd the number is right, as @sec:iso-one-hundred has shown. A pinch of table salt has so many chlorine atoms that their masses add up as if each one had 35.45 u.
 :::
 
 ::: figure fig:iso-misconception-each-atom {fig=s13-04-misconception-each-atom width=1}

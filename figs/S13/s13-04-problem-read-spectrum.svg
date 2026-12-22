@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-04-problem-read-spectrum from figs/S13/s13-04-problem-read-spectrum.py, function read; no label -->
-<metadata id="m3-figure">{"name": "s13-04-problem-read-spectrum", "source": "figs/S13/s13-04-problem-read-spectrum.py", "function": "read", "labels": [], "sha256": "e1f771803133d71b3223d30276c1b248bc7d57f0b1fd04df336b3dddeef3092a", "kind": "graph", "alt": "A mass spectrum from 68 to 72 u with lines at 25, 50, 75 and 100 percent. One bar stands a little below 69 and is 60 percent high, the other a little below 71 and is 40 percent high. No number stands over the bars."}</metadata>
+<!-- figure s13-04-problem-read-spectrum from figs/S13/s13-04-problem-read-spectrum.py, function read; fig:iso-problem-read-spectrum -->
+<metadata id="m3-figure">{"name": "s13-04-problem-read-spectrum", "source": "figs/S13/s13-04-problem-read-spectrum.py", "function": "read", "labels": ["fig:iso-problem-read-spectrum"], "sha256": "19aee1ec1ba32ac8c0c670fe04fa502e698f15dc85e06ec2efc0535715755450", "kind": "graph", "alt": "A mass spectrum from 68 to 72 u with lines at 25, 50, 75 and 100 percent. One bar stands a little below 69 and is 60 percent high, the other a little below 71 and is 40 percent high. No number stands over the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
