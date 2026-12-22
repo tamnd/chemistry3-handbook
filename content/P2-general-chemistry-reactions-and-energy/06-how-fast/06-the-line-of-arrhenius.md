@@ -84,7 +84,7 @@ The simulation `P2/collide` against the collision theory. The points are simulat
 Now draw the energy of the molecules on their way from $\ce{N2O5}$ to the products. It has to rise by the activation energy first. @fig:fas-profile-n2o5 is such an [energy profile]{.idx}. The products lie 55 kJ/mol above the start, because this reaction takes up heat (Chapter 3 of this volume shows how to compute it from a table).
 
 ::: figure fig:fas-profile-n2o5 {fig=p2-06-profile-n2o5 width=0.8}
-The hill of $\ce{N2O5}$. The activation energy is from the measurements of 1921, the height of the products is from enthalpies of formation [@flowers2019, Appendix G]. Only these two heights are measured; the shape of the curve is drawn.
+The hill of $\ce{N2O5}$. The activation energy is from the measurements of 1921, the height of the products is from enthalpies of formation [@wagman1968, pages 61 and 62]. Only these two heights are measured; the shape of the curve is drawn.
 :::
 
 The two heights answer two questions. The top of the hill says how fast. The place of the products says how much heat goes in or out. Neither tells you the other. A reaction that gives out much heat can have a high hill and take years. Paper in air is one: it burns with much heat, and the book in your hand does not burn by itself.

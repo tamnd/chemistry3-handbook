@@ -5,8 +5,8 @@ from _p2_06 import EA, MARK, N2O5, NO2
 from chb.figlib import WIDE, figure
 from chb.figlib import chem as ch
 
-# Enthalpies of formation at 25 °C in kJ/mol, all gases (flowers2019, Appendix G); O2 has 0.
-FORMATION = {"N2O5": 11.3, "NO2": 33.2}
+# Enthalpies of formation at 25 °C in kJ/mol, all gases (wagman1968, pages 61 and 62); O2 has 0.
+FORMATION = {"N2O5": 11.3, "NO2": 33.18}
 UP = 2 * FORMATION["NO2"] - FORMATION["N2O5"]
 assert round(EA) == 103 and round(UP) == 55
 
@@ -15,7 +15,7 @@ assert round(EA) == 103 and round(UP) == 55
         alt="An energy profile. N2O5 lies at zero. The curve climbs to a hill of 103 kilojoule per mole and falls to "
             "the products, 2 NO2 and half an O2, which lie 55 kilojoule per mole above the start.")
 def profile_n2o5(c):
-    p = ch.profile(c, (0, round(EA), round(UP)), source="daniels1921, flowers2019", height=4.6, step=3.0, half=0.8,
+    p = ch.profile(c, (0, round(EA), round(UP)), source="daniels1921, wagman1968", height=4.6, step=3.0, half=0.8,
                    color=MARK)
     c.label(p.at(0), r"\mathrm{N_2O_5}", pos="above", color=N2O5, gap=4)
     c.label(p.at(2), r"\mathrm{2\,NO_2 + \tfrac{1}{2}\,O_2}", pos="below", color=NO2, gap=4)
