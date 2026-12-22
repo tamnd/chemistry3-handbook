@@ -16,15 +16,15 @@ You do this with an adult. The adult blows up the balloon, ties it, and lets the
 
 ::: safety
 
-- **Latex.** Most balloons are made of natural rubber latex, and some people are allergic to it. Ask everybody who lives with you, and everybody who will come into the room. If one of them has a latex allergy, do not do this lab. A reaction can start within minutes, with a rash or with asthma, and in rare cases it is severe [@medlinelatex2026]. If somebody's skin itches or breathing gets hard, stop and leave the room.
+- **Latex.** Most balloons are made of natural rubber latex, and some people are allergic to it. Ask everybody who lives with you, and everybody who will come into the room. If one of them has a latex allergy, do not do this lab. A reaction can start within minutes, with a rash or with asthma, and in rare cases it is severe [@medlinelatex2026]. If somebody's skin itches, stop and leave the room. If breathing gets hard, leave the room and call the emergency number at once.
 - **Choking.** An empty balloon or a piece of a burst one can block the breathing of a child [@cpsc5087]. Children under eight years and pets stay out of the room until all is in the bin. No piece of a balloon and no bit of paper goes into a mouth.
 - **The adult counts.** Write down how many balloons come out of the bag: ______. When one bursts, the lab stops. The adult picks up all pieces at once, lays them together to see that none is missing, and throws them away. At the end the adult counts again.
-- **Only air, from an adult or from a pump.** No other gas goes into a balloon.
+- **Only air, from an adult or from a pump.** No other gas goes into a balloon. A pump is better, because no balloon touches a mouth.
 - **Not larger than 15 cm across.** A balloon that is not full is soft and seldom bursts.
-- **Wear:** safety glasses, everybody at the table, from the first balloon until the last one is empty. You rub the balloon close to your face, and a piece of rubber is fast.
-- **No flame, no pin, nothing that burns easily.** A rubbed balloon can give a small spark. Candles, a stove that is on, hand gel with alcohol and sprays stay out of the room. Hold no balloon at an ear, because a bang is loud.
+- **Wear:** safety glasses, everybody at the table, from the first balloon until the last one is empty. The balloon can burst near your face, and a piece of rubber is fast.
+- **No flame, no pin, nothing that burns easily.** A rubbed balloon can give a small spark. Candles, a stove that is on, hand gel with alcohol and sprays stay out of the room. Hold and rub no balloon at an ear, because a bang is loud.
 - **Far from sockets, cables and devices.** You use a damp cloth and a stream of water here. Work at least one metre away from each of them, and wipe up water at once.
-- **If something goes wrong:** when a person cannot breathe, call for help at once. When a piece of rubber hits an eye, get medical help. Write the emergency number of your country here before you start: ______
+- **If something goes wrong:** when a person cannot breathe, or breathing gets hard, call the emergency number at once. When a piece of rubber hits an eye, get medical help. Write the emergency number of your country here before you start: ______
 - **Throw away:** all balloons and all pieces, by the adult, into a bin with a lid. The bits of paper go into the waste paper.
 
 :::
@@ -34,7 +34,8 @@ You do this with an adult. The adult blows up the balloon, ties it, and lets the
 - Three balloons of one kind, one to use and two to spare. A pump, if you have one.
 - Two piles of books, 15 cm apart, as a gate for the size.
 - One sheet of thin dry paper, a flat tray and a ruler.
-- Dry hair, or a dry cloth of wool. A damp cloth and a dry towel.
+- A dry cloth of wool, or dry hair. A damp cloth and a dry towel.
+- A soft felt pen. The scissors for the end stay with the adult.
 - Safety glasses for everybody at the table.
 
 ::: figure fig:ray-lab-paper {fig=s13-01-lab-paper-jumps width=0.85}
@@ -46,12 +47,12 @@ The balloon stays 3 cm over the tray for five seconds. A strip of card with a ma
 1. The adult fills one balloon until it still fits through the gate, and ties it.
 2. Tear or cut 40 bits of paper, each about 5 mm wide.
 3. Spread them on the tray, so that no bit lies on another.
-4. Mark one side of the balloon with a small dot of a pen. You rub this side each time.
+4. Mark one side with a small dot, with a soft felt pen. Do not press, and do not use a ball pen, because a hard point can burst the balloon. You rub this side each time.
 
 **Measure.**
 
 1. **Zero rubs.** Wipe the balloon with the damp cloth, and pat it dry. Wait two minutes. Hold the marked side 3 cm over the bits for five seconds. It should lift none. If it lifts some, wipe it again.
-2. **Five rubs.** Rub the marked side five times on your hair or on the wool. Always rub in one direction, and always with the same light push.
+2. **Five rubs.** Rub the marked side five times on the wool, or on the hair on top of your head. Never rub beside an ear or in front of the face, because the balloon can burst there. Always rub in one direction, and always with the same light push.
 3. Hold it 3 cm over the bits for five seconds. Count the bits that hang on it, and write down the number.
 4. Take the bits off, and spread all 40 again. Wipe the balloon as in step 1.
 5. Do this three times for 5 rubs. Then do the same for 10, 20 and 40 rubs.
@@ -64,7 +65,7 @@ The balloon stays 3 cm over the tray for five seconds. A strip of card with a ma
 | 20 | | | | | |
 | 40 | | | | | |
 
-**A stream of water.** Do this last, at the sink. Let cold water run as thin as a string. Rub the balloon 20 times, and hold it 2 cm beside the stream. It must not touch the water. Which way does the stream go? Keep the floor dry.
+**A stream of water.** Do this last, at the sink. Let cold water run as thin as a string. Rub the balloon 20 times as before, and hold it 2 cm beside the stream. It must not touch the water. Which way does the stream go? Keep the floor dry.
 
 **At the end.** With glasses on, the adult makes a small cut close to the knot, where the rubber is thick and loose. The adult holds the balloon away from all faces. It may still burst. Then the adult counts, and everything goes into the bin.
 
