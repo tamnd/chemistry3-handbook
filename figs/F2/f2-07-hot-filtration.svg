@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.14pt" height="184.83pt" viewBox="0 0 373.14 184.83">
 <!-- figure f2-07-hot-filtration from figs/F2/f2-07-hot-filtration.py, function hot; fig:cry-hot-filtration -->
-<metadata id="m3-figure">{"name": "f2-07-hot-filtration", "source": "figs/F2/f2-07-hot-filtration.py", "function": "hot", "labels": ["fig:cry-hot-filtration"], "sha256": "a9cad92b983b6e8bb05d9be92930764c6ad84b270c1c1088d3b02ca4bfee6d25", "kind": "apparatus", "alt": "Left: a glass funnel with a long stem over a flask; crystals line the paper and fill the stem, and only one drop hangs at its end. Right: a funnel without a stem sits on the neck of a flask that stands on a warm plate; steam rises round it, the liquid drips fast, and there are no crystals."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-hot-filtration", "source": "figs/F2/f2-07-hot-filtration.py", "function": "hot", "labels": ["fig:cry-hot-filtration"], "sha256": "b05d178d41172b4f190bef7da3e5437b2d601571bfb24479ea298c20723cc1aa", "kind": "apparatus", "alt": "Left: a glass funnel with a long stem over a flask; crystals line the paper and fill the stem, and only one drop hangs at its end. Right: a funnel without a stem sits on the neck of a flask that stands on a warm plate; steam rises round it, the liquid drips fast, and there are no crystals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

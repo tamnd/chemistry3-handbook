@@ -12,19 +12,19 @@ Write down your guess before you start. The still cup needs ______ times as long
 
 ::: lab lab:bat-two-cups (A still cup and a stirred one) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 450 mL, ice 500 g, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
-You let 150 g of warm water get cold in ice water, three times, always in the same cup. Two times it stands still, and the thermometer is once at the top and once at the ground. The third time you stir. Plan one hour.
+You let 150 g of warm water get cold in ice water, three times, always in the same cup. Two times it stands still, and the thermometer is once at the top and once at the ground. The third time you stir. Two people do this lab, you and an adult. Plan one hour.
 
 ::: safety
 
 - **Warm water, not hot water.** It comes from the tap, and an adult takes it. It is at 45 °C, and never hotter than 50 °C. No kettle, no stove and no microwave oven belong to this lab.
-- **Wear:** safety glasses, you and everyone who helps, because ice that falls into water makes it splash.
+- **Wear:** safety glasses, you and everyone at the table, because ice that falls into water makes it splash.
 - **The cup and the bowl:** steel or strong plastic, and no glass. Glass can crack when it goes from warm to cold, and wet hands drop things. The cup stays open, with no lid.
 - **The ice:** take it out of the freezer with a dry hand or a spoon, because ice can stick to wet skin. Put your hands into the ice water for a moment only. Plain ice from water is enough. Nothing is added to it.
 - **The probe of the thermometer** can be pointed. The tip looks down into the cup, and never at a person. Take one with a display and with no mercury in it.
 - **The button cell:** a thermometer or a scale with a display can have one in it, and a small child who swallows it needs a hospital at once [@poisoncontrolbattery2026]. So the lid of the cell stays closed, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Small children:** an adult is at the table the whole time. No small child is near the bowl, because ice cubes can choke a child and a bowl of water is a danger for a small one. Empty the bowl as soon as you are finished.
 - **The floor:** wipe up spills at once, because a wet floor is slippery. Everything with a plug stays away from the water.
-- **Not for eating:** nobody drinks the water or eats the ice of this lab. Wash the cup, the spoon and the bowl with dish soap before they go back.
+- **Not for eating:** nobody drinks the water or eats the ice of this lab. Wash the cup, the spoon, the bowl and the tip of the thermometer with dish soap before they go back.
 - **Throw away:** water and ice go into the sink.
 - **If something goes wrong, call the emergency number or the poison centre of your country.** Write the number here before you start: ______
 
@@ -102,7 +102,7 @@ and 66 g of ice melt for it. Divide the heat by your time in seconds, and you ha
 
 ## Change one thing
 
-The safety box holds for each of these too.
+Choose one, on another day, with new ice. The safety box holds for it too.
 
 - Stir the bowl and not the cup. Which side needed it more?
 - Do the stirred run in ice cubes with no water between them, as in @sec:bat-ice-water. Write down first what you expect.
