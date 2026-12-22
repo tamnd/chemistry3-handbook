@@ -280,7 +280,7 @@
     vi: entropy
   forms:
     en: [entropies]
-  home: P2/04-why-does-anything-happen
+  home: P2/04-why-does-anything-happen/03-entropy-and-heat
   prerequisites: [energy-level]
   first_met: S17
 - id: gibbs-energy
@@ -289,7 +289,7 @@
     vi: năng lượng Gibbs
   forms:
     en: [Gibbs energies]
-  home: P2/04-why-does-anything-happen
+  home: P2/04-why-does-anything-happen/05-gibbs
   prerequisites: [enthalpy, entropy]
   first_met: S17
 - id: chemical-equilibrium
