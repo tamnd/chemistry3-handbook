@@ -964,6 +964,34 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: ester
+    vi: ester
+    home: P2
+    source: GDPT 2018
+  - en: reversible reaction
+    vi: phản ứng thuận nghịch
+    home: P2
+    source: GDPT 2018
+  - en: dynamic equilibrium
+    vi: cân bằng động
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: partial pressure
+    vi: áp suất riêng phần
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reaction quotient
+    vi: thương số phản ứng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: law of mass action
+    vi: định luật tác dụng khối lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học

@@ -1,0 +1,2 @@
+- Added: the opening and sections 1 and 2 of P2 Chapter 5 in Vietnamese.
+- Added: Vietnamese words for six terms of chemical equilibrium in the glossary.

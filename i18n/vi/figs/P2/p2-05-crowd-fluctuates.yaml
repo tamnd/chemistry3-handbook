@@ -1,0 +1,6 @@
+"(a)~24 coins": "(a)~24 đồng xu"
+"(b)~10 000 coins": "(b)~10 000 đồng xu"
+"part of tails": "phần đồng sấp"
+"\\text{round}": "\\text{lượt}"
+"$\\text{round}$": "$\\text{lượt}$"
+"Two graphs of the part of tails against the round, from 0 to 40, simulated. One run starts with heads only and one with tails only. With 24 coins both lines jump up and down around two thirds. With 10000 coins both are smooth and stay at two thirds after ten rounds.": "Hai đồ thị của phần đồng sấp theo lượt, từ 0 đến 40, mô phỏng. Một lần chạy bắt đầu với toàn ngửa và một lần với toàn sấp. Với 24 đồng xu, cả hai đường nhảy lên nhảy xuống quanh hai phần ba. Với 10000 đồng xu, cả hai đều trơn và ở lại hai phần ba sau mười lượt."
