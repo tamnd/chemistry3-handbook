@@ -21,7 +21,7 @@ You take the mixture apart with a magnet, water, paper and air, and you weigh at
 - **Who is there:** no small child and no pet is in the room, now and on the days of drying. A second person who is old enough can help.
 - **Wear:** safety glasses, each person at the table, because sand and drops can jump into an eye.
 - **The clips and the magnet:** a child who swallows a magnet and a piece of steel can be badly hurt in the gut, because the two pull at each other through its walls [@poisoncontrolmagnets2026]. So take one large, weak magnet from the door of a fridge, and no small strong one. Count the clips and the magnet before the lab and after it, and write both numbers down.
-- **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
+- **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after each weighing, and after the lab, the scale goes where no small child can reach it.
 - **Swallowed?** When somebody has swallowed a clip, a magnet or a battery, or perhaps has, call the emergency number of your country at once and go to a hospital. Do not wait for pain, and do not make the person vomit.
 - **The sand:** pour it slowly and near the bowl, because its dust is bad for the lungs. Do not blow at it, and wipe up what falls with a wet cloth.
 - **The table:** take plastic and no glass. Wipe up water at once, because a wet floor is slippery.
