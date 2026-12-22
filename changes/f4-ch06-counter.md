@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 6: in the figure where you exchange two groups of alanine, the names of the groups no longer touch each other.
