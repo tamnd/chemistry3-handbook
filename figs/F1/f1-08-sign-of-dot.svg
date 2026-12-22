@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.91pt" height="128.96pt" viewBox="0 0 383.91 128.96">
 <!-- figure f1-08-sign-of-dot from figs/F1/f1-08-sign-of-dot.py, function sign_of_dot; fig:vec-sign-of-dot -->
-<metadata id="m3-figure">{"name": "f1-08-sign-of-dot", "source": "figs/F1/f1-08-sign-of-dot.py", "function": "sign_of_dot", "labels": ["fig:vec-sign-of-dot"], "sha256": "fe0190626236f0e65b3813bd21e8e62d4581c184921103dc021d57a127a04e29", "kind": "drawing", "alt": "Three pairs of arrows. The arrow a always goes 3 to the right. The arrow b goes 2 to the right and 1.5 up, or 2.5 straight up, or 2 to the left and 1.5 up. The scalar products are 6, 0 and minus 6."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-sign-of-dot", "source": "figs/F1/f1-08-sign-of-dot.py", "function": "sign_of_dot", "labels": ["fig:vec-sign-of-dot"], "sha256": "1eeddd71bdd6fde298e3c21b93689417ccf725ec137b9e47448cf4682c85c4b3", "kind": "drawing", "alt": "Three pairs of arrows. The arrow a always goes 3 to the right. The arrow b goes 2 to the right and 1.5 up, or 2.5 straight up, or 2 to the left and 1.5 up. The scalar products are 6, 0 and minus 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

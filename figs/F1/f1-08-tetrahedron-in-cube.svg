@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.47pt" height="115.42pt" viewBox="0 0 198.47 115.42">
 <!-- figure f1-08-tetrahedron-in-cube from figs/F1/f1-08-tetrahedron-in-cube.py, function tetrahedron_in_cube; fig:vec-tetrahedron -->
-<metadata id="m3-figure">{"name": "f1-08-tetrahedron-in-cube", "source": "figs/F1/f1-08-tetrahedron-in-cube.py", "function": "tetrahedron_in_cube", "labels": ["fig:vec-tetrahedron"], "sha256": "1ad20d28bbf6e843fa5e11c4eb9f383195a9a5f926b8343446f59b2c58e703f1", "kind": "molecule-3d", "alt": "A cube with a carbon atom in the middle. Hydrogen atoms sit at four of its eight corners, at 1, 1, 1; at 1, minus 1, minus 1; at minus 1, 1, minus 1; and at minus 1, minus 1, 1. An arrow goes from the carbon to each of them."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-tetrahedron-in-cube", "source": "figs/F1/f1-08-tetrahedron-in-cube.py", "function": "tetrahedron_in_cube", "labels": ["fig:vec-tetrahedron"], "sha256": "858881fc046925c990a4352e7874cde54c025810fcdca15229e9038c3d2885c4", "kind": "molecule-3d", "alt": "A cube with a carbon atom in the middle. Hydrogen atoms sit at four of its eight corners, at 1, 1, 1; at 1, minus 1, minus 1; at minus 1, 1, minus 1; and at minus 1, minus 1, 1. An arrow goes from the carbon to each of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

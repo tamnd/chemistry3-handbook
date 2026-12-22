@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.11pt" height="140.79pt" viewBox="0 0 217.11 140.79">
 <!-- figure f1-08-pythagoras-twice from figs/F1/f1-08-pythagoras-twice.py, function pythagoras_twice; fig:vec-pythagoras-twice -->
-<metadata id="m3-figure">{"name": "f1-08-pythagoras-twice", "source": "figs/F1/f1-08-pythagoras-twice.py", "function": "pythagoras_twice", "labels": ["fig:vec-pythagoras-twice"], "sha256": "051e7468358ad61a94e76f4415afc40ffa19dee74d6047e9be9eeeccddaf2fe7", "kind": "drawing", "alt": "A box with an arrow from its front lower left corner to its back upper right corner. On the floor the edges a one and a two and the diagonal s make a right triangle. The diagonal s, the upright edge a three and the arrow make a second right triangle."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-pythagoras-twice", "source": "figs/F1/f1-08-pythagoras-twice.py", "function": "pythagoras_twice", "labels": ["fig:vec-pythagoras-twice"], "sha256": "766051908ed5f0c3ffdeb6d0e0bb9139f2d032f3ba507ad1189e608d4029a473", "kind": "drawing", "alt": "A box with an arrow from its front lower left corner to its back upper right corner. On the floor the edges a one and a two and the diagonal s make a right triangle. The diagonal s, the upright edge a three and the arrow make a second right triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

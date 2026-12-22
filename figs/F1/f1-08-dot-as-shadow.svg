@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.46pt" height="150.37pt" viewBox="0 0 252.46 150.37">
 <!-- figure f1-08-dot-as-shadow from figs/F1/f1-08-dot-as-shadow.py, function dot_as_shadow; fig:vec-dot-as-shadow -->
-<metadata id="m3-figure">{"name": "f1-08-dot-as-shadow", "source": "figs/F1/f1-08-dot-as-shadow.py", "function": "dot_as_shadow", "labels": ["fig:vec-dot-as-shadow"], "sha256": "67f9743a4f74377da4732eee2ad23f9cb7fd8264cebb95f7fabe0abcf90ebadd", "kind": "drawing", "alt": "Squared paper. The arrow a goes 5 squares to the right. The arrow b starts at the same point and goes 3 to the right and 2 up. Light falls straight down, and the shadow of b on a is 3 squares long."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-dot-as-shadow", "source": "figs/F1/f1-08-dot-as-shadow.py", "function": "dot_as_shadow", "labels": ["fig:vec-dot-as-shadow"], "sha256": "27ed9193bfaec06495968286380d0cab2bc8be1ba619c60ddc76238b92dfeb4b", "kind": "drawing", "alt": "Squared paper. The arrow a goes 5 squares to the right. The arrow b starts at the same point and goes 3 to the right and 2 up. Light falls straight down, and the shadow of b on a is 3 squares long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

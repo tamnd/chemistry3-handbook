@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.68pt" height="117.78pt" viewBox="0 0 361.68 117.78">
 <!-- figure f1-08-tip-to-tail from figs/F1/f1-08-tip-to-tail.py, function tip_to_tail; fig:vec-tip-to-tail -->
-<metadata id="m3-figure">{"name": "f1-08-tip-to-tail", "source": "figs/F1/f1-08-tip-to-tail.py", "function": "tip_to_tail", "labels": ["fig:vec-tip-to-tail"], "sha256": "89de5eb6c48651a7c6161f6b74ba4c21acf3df87af5d6f35ebf9eefcdb3e7172", "kind": "drawing", "alt": "Left: arrows in a molecule of water. One goes from O to the first H, the next from there to the second H, and a third one directly from O to the second H. Right: arrow a goes 3 squares to the right and 1 up, arrow b goes 1 to the right and 2 up, and their sum goes 4 to the right and 3 up."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-tip-to-tail", "source": "figs/F1/f1-08-tip-to-tail.py", "function": "tip_to_tail", "labels": ["fig:vec-tip-to-tail"], "sha256": "9d632663220dec9274a22912591e7775dec885b0692f7d58dc5d7a7d858552e9", "kind": "drawing", "alt": "Left: arrows in a molecule of water. One goes from O to the first H, the next from there to the second H, and a third one directly from O to the second H. Right: arrow a goes 3 squares to the right and 1 up, arrow b goes 1 to the right and 2 up, and their sum goes 4 to the right and 3 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
