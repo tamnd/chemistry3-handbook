@@ -1,0 +1,7 @@
+title: Combining
+budget: 38
+concepts: [propagation-of-uncertainty]
+figures: [f3-06-opening, f3-06-four-boxes, f3-06-right-angle, f3-06-three-views-difference, f3-06-difference-gets-worse, f3-06-diamond-levels, f3-06-step-between-rods, f3-06-area, f3-06-density-in-the-head, f3-06-ball-layers, f3-06-powers, f3-06-two-moneys, f3-06-ph-step, f3-06-slope-carries, f3-06-sheet, f3-06-argon-result, f3-06-rate-step]
+sims: []
+data: [rayleigh-1894]
+sources: [rayleigh1894, prosen1944, jcgm2008, ellison2012, noaa1976]

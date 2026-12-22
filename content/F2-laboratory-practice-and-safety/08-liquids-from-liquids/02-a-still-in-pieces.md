@@ -8,11 +8,11 @@ A trained person puts a still together in a few minutes, and then takes longer t
 
 Which part would you start with? Many people pick up the flask and look for something to hold it. Follow the six pictures of @fig:dis-still-in-pieces instead.
 
-::: figure fig:dis-still-in-pieces {fig=f2-08-still-in-pieces width=1}
+::: figure fig:dis-still-in-pieces {fig=f2-08-still-in-pieces width=1 interactive=still-in-pieces}
 A still goes up from below. In each picture one part comes to what already stands safely. The heat comes last.
 :::
 
-The flask hangs in its clamp at the height that it is going to keep. Now the bath can come up to it from below, on the small table. That order looks odd, because it would be easier to stand the flask on the hot plate and build on top of it. But think of the moment when something goes wrong: the foam rises, or the stream of water stops. Then the heat has to go, and at once. With the table, one hand lets the bath down, and there is a gap of air under the flask. If the bath stands on the bench, the flask has to go up, with everything that hangs on it, hot and full.
+The flask hangs in its clamp at the height that it is going to keep. Now the bath can come up to it from below, on the small table. That order looks odd, because it would be easier to stand the flask on the hot plate and build on top of it. But think of the moment when something goes wrong: the foam rises, or the stream of water stops. Then the heat has to go, and at once (@sec:bat-how-it-stops). With the table, one hand lets the bath down, and there is a gap of air under the flask. If the bath stands on the bench, the flask has to go up, with everything that hangs on it, hot and full.
 
 Then the still head comes, then the condenser, then the receiver. The cooling water runs before the heat is on. And at the end, before anybody switches on, there is a walk with the eyes along the whole way of the vapour, from the flask to the open end. The question on this walk is always the same: is there a way out?
 

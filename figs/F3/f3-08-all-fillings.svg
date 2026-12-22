@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.03pt" height="131.09pt" viewBox="0 0 375.03 131.09">
 <!-- figure f3-08-all-fillings from figs/F3/f3-08-all-fillings.py, function all_fillings; fig:two-all-fillings -->
-<metadata id="m3-figure">{"name": "f3-08-all-fillings", "source": "figs/F3/f3-08-all-fillings.py", "function": "all_fillings", "labels": ["fig:two-all-fillings"], "sha256": "8378ee53bd7511db03d0e54749d3e0cd8b9dfc92ff9f620e8c54391778757721", "kind": "graph", "alt": "One axis from 2.297 to 2.312 grams. Eight dots of nitrogen from compounds lie spread between 2.298 and 2.302 grams. Seven dots of nitrogen from air lie close together at 2.310 grams. The space between is empty, and an arrow marks the gap of 0.0106 grams between the two means."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-all-fillings", "source": "figs/F3/f3-08-all-fillings.py", "function": "all_fillings", "labels": ["fig:two-all-fillings"], "sha256": "5069537b8bebee88798d6e39042e1cf4c0bc0b74baac70b0c14335b9ce89d6e1", "kind": "graph", "alt": "One axis from 2.297 to 2.312 grams. Eight dots of nitrogen from compounds lie spread between 2.298 and 2.302 grams. Seven dots of nitrogen from air lie close together at 2.310 grams. The space between is empty, and an arrow marks the gap of 0.0106 grams between the two means."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
