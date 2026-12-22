@@ -1,7 +1,7 @@
 title: Solids from Liquids
 budget: 50
-concepts: [recrystallization, filtration, filtrate, suction-filtration]
-figures: [f2-07-three-in-a-bowl, f2-07-which-property-parts-them, f2-07-what-a-filter-stops, f2-07-filter-from-near, f2-07-fold-the-paper, f2-07-funnel-and-rod, f2-07-three-faults-in-a-funnel, f2-07-what-stays-wet, f2-07-rinse-the-sand, f2-07-suction-flask, f2-07-air-pushes-the-water, f2-07-break-the-vacuum-first]
+concepts: [recrystallization, filtration, filtrate, suction-filtration, solubility-curve, supersaturation, seed-crystal]
+figures: [f2-07-three-in-a-bowl, f2-07-which-property-parts-them, f2-07-what-a-filter-stops, f2-07-filter-from-near, f2-07-fold-the-paper, f2-07-funnel-and-rod, f2-07-three-faults-in-a-funnel, f2-07-what-stays-wet, f2-07-rinse-the-sand, f2-07-suction-flask, f2-07-air-pushes-the-water, f2-07-break-the-vacuum-first, f2-07-solubility-five, f2-07-two-drops-of-the-curve, f2-07-cool-the-sugar, f2-07-clear-and-over-full, f2-07-seed-in-the-syrup, f2-07-three-views-crystal]
 sims: []
-data: []
-sources: [nistwatervapour2026, pitaksit2025, pubchem2026, simon1999, usgs2006]
+data: [solubility-curves]
+sources: [nistwatervapour2026, pitaksit2025, pubchem2026, seidell1919, simon1999, usgs2006]

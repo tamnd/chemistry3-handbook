@@ -45,10 +45,10 @@ Salt: 36.67 g were dissolved, and 35.82 g can stay. So 0.85 g come out, 2 percen
 If you guessed "about the same", you are in good company, because both dissolve so well. But how *well* a solid dissolves is the height of its curve, and what you get back is a difference of heights. @fig:cry-two-drops puts the two side by side. Nobody gets salt by cooling. You take the water away.
 
 ::: figure fig:cry-two-drops {fig=f2-07-two-drops-of-the-curve width=1}
-From 50 to 20 °C. The dark part of each column is what the cold water still holds, and the light part on top has to come out. The number on the right is the share of the solid that you get back.
+From 50 to 20 °C. The dark part of each bar is what the cold water still holds, and the light part has to come out. For salt it is as thin as the line at the end of the bar. The percent are the share of the solid that you get back.
 :::
 
-A smaller glass has the same shares. Take 100 g of sugar in 40 g of water at 50 °C, where 104 g would dissolve. At 20 °C the water holds $203.9 \times 0.40 = \qty{81.6}{g}$, and 18.4 g come out. Move the water and the temperature in @fig:cry-cool-the-sugar and see which of the two helps you more.
+A smaller glass has the same shares. Take 100 g of sugar in 40 g of water at 50 °C, where 104 g would dissolve. At 20 °C the water holds $203.9 \times 0.40 = \qty{81.6}{g}$, and 18.4 g come out. Now play with @fig:cry-cool-the-sugar, and add only 10 g of water. At 20 °C no crystal comes at all.
 
 ::: figure fig:cry-cool-the-sugar {fig=f2-07-cool-the-sugar width=1 interactive=cool-the-sugar}
 100 g of sugar in 40 g of water at three temperatures. The dark part is dissolved, and the light part is crystals.

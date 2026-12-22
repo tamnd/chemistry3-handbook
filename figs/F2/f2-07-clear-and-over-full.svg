@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.42pt" height="190.56pt" viewBox="0 0 301.42 190.56">
 <!-- figure f2-07-clear-and-over-full from figs/F2/f2-07-clear-and-over-full.py, function way; fig:cry-clear-and-over-full -->
-<metadata id="m3-figure">{"name": "f2-07-clear-and-over-full", "source": "figs/F2/f2-07-clear-and-over-full.py", "function": "way", "labels": ["fig:cry-clear-and-over-full"], "sha256": "64a035d6289bc272de0607089c471842bfcdf9d78c9775c508e20e0b2a9e32d4", "kind": "graph", "alt": "The solubility curve of sugar from 10 to 60 degrees. A horizontal line at 250 grams runs from 50 degrees to the left, crosses the curve at 46 degrees and ends at 20 degrees. From there an arrow goes straight down to the curve at 204 grams, marked with the word seed."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-clear-and-over-full", "source": "figs/F2/f2-07-clear-and-over-full.py", "function": "way", "labels": ["fig:cry-clear-and-over-full"], "sha256": "c7c1e7b9664f84a472873892efcfa6a64b53d211e81b52186912f600559c8f49", "kind": "graph", "alt": "The solubility curve of sugar from 10 to 60 degrees. A horizontal line at 250 grams runs from 50 degrees to the left, crosses the curve at 46 degrees and ends at 20 degrees. From there an arrow goes straight down to the curve at 204 grams, marked with the word seed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

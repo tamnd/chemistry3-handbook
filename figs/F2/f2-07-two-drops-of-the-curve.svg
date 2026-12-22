@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="97.98pt" viewBox="0 0 378.1 97.98">
 <!-- figure f2-07-two-drops-of-the-curve from figs/F2/f2-07-two-drops-of-the-curve.py, function drops; fig:cry-two-drops -->
-<metadata id="m3-figure">{"name": "f2-07-two-drops-of-the-curve", "source": "figs/F2/f2-07-two-drops-of-the-curve.py", "function": "drops", "labels": ["fig:cry-two-drops"], "sha256": "8745adc350dcc1069fb8c982a30395ae560c1e884a081c6da41327ddfede90b4", "kind": "graph", "alt": "Two horizontal bars. Sugar: 260.4 grams were dissolved at 50 degrees, 203.9 grams stay at 20 degrees and 56.5 grams come out, 22 percent. Salt: 36.67 grams were dissolved, 35.82 grams stay and 0.85 grams come out, 2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-two-drops-of-the-curve", "source": "figs/F2/f2-07-two-drops-of-the-curve.py", "function": "drops", "labels": ["fig:cry-two-drops"], "sha256": "eb0c8a03a4dea9fbe33d6596abc68318a436a1a4269f2532bf0fb031c286447a", "kind": "graph", "alt": "Two horizontal bars. Sugar: 260.4 grams were dissolved at 50 degrees, 203.9 grams stay at 20 degrees and 56.5 grams come out, 22 percent. Salt: 36.67 grams were dissolved, 35.82 grams stay and 0.85 grams come out, 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

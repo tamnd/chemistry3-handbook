@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.79pt" height="206.72pt" viewBox="0 0 362.79 206.72">
 <!-- figure f2-07-solubility-five from figs/F2/f2-07-solubility-five.py, function five; fig:cry-solubility-five -->
-<metadata id="m3-figure">{"name": "f2-07-solubility-five", "source": "figs/F2/f2-07-solubility-five.py", "function": "five", "labels": ["fig:cry-solubility-five"], "sha256": "024f0e1a56af3bd5b73dc439d51cb5b3672654c59938474f33057ae52df04649", "kind": "graph", "alt": "Two graphs of solubility in grams for 100 grams of water against temperature from 0 to 100 degrees. Left: sugar climbs from 179 to 487. Right, on a scale to 80: Epsom salt climbs from 27 to 68, table salt stays between 36 and 39, and salicylic acid and benzoic acid lie near zero until 60 degrees and reach 8 and 6 at 100 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-solubility-five", "source": "figs/F2/f2-07-solubility-five.py", "function": "five", "labels": ["fig:cry-solubility-five"], "sha256": "fd1a441c346bc75f27350c9ad629a408ab1c90c1fc7f080476ad71b9f9bd18c1", "kind": "graph", "alt": "Two graphs of solubility in grams for 100 grams of water against temperature from 0 to 100 degrees. Left: sugar climbs from 179 to 487. Right, on a scale to 80: Epsom salt climbs from 27 to 68, table salt stays between 36 and 39, and salicylic acid and benzoic acid lie near zero until 60 degrees and reach 8 and 6 at 100 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="164.61pt" viewBox="0 0 378.1 164.61">
 <!-- figure f2-07-seed-in-the-syrup from figs/F2/f2-07-seed-in-the-syrup.py, function seed; fig:cry-seed-in-the-syrup -->
-<metadata id="m3-figure">{"name": "f2-07-seed-in-the-syrup", "source": "figs/F2/f2-07-seed-in-the-syrup.py", "function": "seed", "labels": ["fig:cry-seed-in-the-syrup"], "sha256": "2d24ceb0dab78ebdea0748613f259a73d9ffdbbca70be6e73adc5183c79f3a98", "kind": "particles", "alt": "Two boxes with six-sided tiles for sugar molecules. In the left box the tiles are apart, two of them touch, and an arrow shows that one leaves again. In the right box a block of ordered tiles stands at the ground, and arrows lead three free tiles to empty places in its outline."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-seed-in-the-syrup", "source": "figs/F2/f2-07-seed-in-the-syrup.py", "function": "seed", "labels": ["fig:cry-seed-in-the-syrup"], "sha256": "60988dba7c31b35d5932f934dab503781cf4f1fbff8220a77aab2615d6ad22d3", "kind": "particles", "alt": "Two boxes with six-sided tiles for sugar molecules. In the left box the tiles are apart, two of them touch, and an arrow shows that one leaves again. In the right box a block of ordered tiles stands at the ground, and arrows lead three free tiles to empty places in its outline."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

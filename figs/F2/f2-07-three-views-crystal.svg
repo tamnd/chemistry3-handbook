@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.46pt" viewBox="0 0 378.07 114.46">
 <!-- figure f2-07-three-views-crystal from figs/F2/f2-07-three-views-crystal.py, function three; fig:cry-three-views -->
-<metadata id="m3-figure">{"name": "f2-07-three-views-crystal", "source": "figs/F2/f2-07-three-views-crystal.py", "function": "three", "labels": ["fig:cry-three-views"], "sha256": "56b4adf757faca82a3bfd93f23a31ae4fea6dbaaaff411eff0f75f04fd9e5d4e", "kind": "three-views", "alt": "Three views. What you see: a jar of clear syrup with one large crystal on the ground. What the particles do: a wall of ordered six-sided tiles; one tile arrives and another one leaves. What the symbols say: sugar in water and solid sugar with arrows in both directions; more than the limit, it grows; at the limit, both are equal; less, it dissolves."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-three-views-crystal", "source": "figs/F2/f2-07-three-views-crystal.py", "function": "three", "labels": ["fig:cry-three-views"], "sha256": "b2555c04ded6b0f28780f627e1814a9fe7595e1c06924a1834a5e19f4a3d88ab", "kind": "three-views", "alt": "Three views. What you see: a jar of clear syrup with one large crystal on the ground. What the particles do: a wall of ordered six-sided tiles; one tile arrives and another one leaves. What the symbols say: sugar in water and solid sugar with arrows in both directions; more than the limit, it grows; at the limit, both are equal; less, it dissolves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

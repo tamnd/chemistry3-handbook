@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="99.51pt" viewBox="0 0 378.1 99.51">
 <!-- figure f2-07-cool-the-sugar from figs/F2/f2-07-cool-the-sugar.py, function cool; fig:cry-cool-the-sugar -->
-<metadata id="m3-figure">{"name": "f2-07-cool-the-sugar", "source": "figs/F2/f2-07-cool-the-sugar.py", "function": "cool", "labels": ["fig:cry-cool-the-sugar"], "sha256": "7d2ac01b0ff89823c691dc48611996dcb816ed2c9e3ca010f614de237b61b39a", "kind": "graph", "alt": "Three horizontal bars of 100 grams of sugar in 40 grams of water. At 50 degrees all of it is dissolved. At 35 degrees 91.4 grams are dissolved and 8.6 grams are crystals. At 20 degrees 81.6 grams are dissolved and 18.4 grams are crystals."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-cool-the-sugar", "source": "figs/F2/f2-07-cool-the-sugar.py", "function": "cool", "labels": ["fig:cry-cool-the-sugar"], "sha256": "6af706eb74b5a2a97dc7acc3fa8a3a8e76c6b2e844732bf3c6544317ed0a8c00", "kind": "graph", "alt": "Three horizontal bars of 100 grams of sugar in 40 grams of water. At 50 degrees all of it is dissolved. At 35 degrees 91.4 grams are dissolved and 8.6 grams are crystals. At 20 degrees 81.6 grams are dissolved and 18.4 grams are crystals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
