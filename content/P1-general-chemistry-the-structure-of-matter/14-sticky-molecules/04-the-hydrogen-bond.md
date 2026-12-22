@@ -53,11 +53,11 @@ The same number of molecules of the same mass. Left, ethanol: chains of hydrogen
 
 That is the answer to the riddle of the chapter. The two substances have the same atoms, the same mass, nearly the same clouds and dipoles that are not far apart. But one molecule holds its hydrogen where a neighbour can reach for it, and the other one does not. This is worth 103 degrees.
 
-The riddle from the end of Section 14.3 falls at the same time. Formaldehyde has a larger dipole moment than water, but both of its hydrogens sit on carbon.
+The riddle from the end of @sec:poles-that-turn falls at the same time. Formaldehyde has a larger dipole moment than water, but both of its hydrogens sit on carbon.
 
 ## Two hands and two hooks
 
-Why is water the champion, and not hydrogen fluoride? Fluorine pulls harder than oxygen. Its hydrogen bond should be the stronger one, and it is so strong that many molecules leave the liquid still joined, as you saw in Section 14.1. But strength is not the only number that counts. Count hands and hooks in @fig:sti-hands-and-hooks.
+Why is water the champion, and not hydrogen fluoride? Fluorine pulls harder than oxygen. Its hydrogen bond should be the stronger one, and it is so strong that many molecules leave the liquid still joined, as you saw in @sec:between-and-not-inside. But strength is not the only number that counts. Count hands and hooks in @fig:sti-hands-and-hooks.
 
 ::: figure fig:sti-hands-and-hooks {fig=p1-14-hands-and-hooks width=1}
 Hydrogens to give (solid lines) and lone pairs to take one (bumps). Each bond needs one of each. The number below is what a crowd of such molecules can make for one molecule.
