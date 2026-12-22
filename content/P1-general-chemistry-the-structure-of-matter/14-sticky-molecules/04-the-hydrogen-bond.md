@@ -86,6 +86,10 @@ A piece of ice. Large balls are oxygen, small ones hydrogen, and dashed lines ar
 4. *One mole.* A mole of ice has two moles of hydrogen bonds.
 ::::
 
+::: lean der:sti-ice-count
+**A computer checked this.** Lean took any number of molecules in which each one is bonded to exactly four others, and it counted two bonds for each molecule. A real piece of ice has a surface, and the molecules there have fewer neighbours. In a crystal that you can see, they are a very small part.
+:::
+
 ::: example ex:sti-ice-bond (The price of one hydrogen bond)
 To melt one mole of ice at 0 °C takes 6.01 kJ, and to turn the water into vapour at the same temperature takes 45.05 kJ more [@rossini1952, p. 539]. Together that is 51.06 kJ, and in the vapour the molecules are free. If we give the whole price to the hydrogen bonds, one mole of them costs
 $$ \frac{\qty{51.06}{kJ/mol}}{2} = \qty{25.5}{kJ/mol}. $$

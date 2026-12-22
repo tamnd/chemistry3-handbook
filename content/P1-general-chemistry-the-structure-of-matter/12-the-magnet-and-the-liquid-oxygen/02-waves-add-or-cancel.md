@@ -66,6 +66,10 @@ $$ (\alpha + \beta)(c_1 + c_2) = E\,(c_1 + c_2), \qquad (\alpha - \beta)(c_1 - c
 If $c_1 + c_2$ is not zero, you may divide the first equation by it, and $E = \alpha + \beta$. Then the second one demands $c_1 = c_2$, which is the sum of the waves. If $c_1 + c_2 = 0$, the wave is the difference, $c_2 = -c_1$, and the second equation gives $E = \alpha - \beta$. There is no third way. (If $\beta = 0$, both have the energy $\alpha$, as for two atoms far apart.)
 :::
 
+::: lean der:mag-two-levels
+**A computer checked this.** Lean took the two equations, a coupling $\beta$ that is not zero, and an orbital in which not both numbers are zero. It checked that there are exactly the two cases of the text. The two equations are a model of a molecule. That molecules follow them was not checked by a proof, but by measured energies.
+:::
+
 For two 1s waves $\beta$ is negative. So the sum, with $\alpha + \beta$, lies below the level of the atom, and the difference, with $\alpha - \beta$, lies above it. The nearer the atoms, the stronger the coupling, and the farther the two levels part.
 
 You can also let a computer find the two levels without any trick. Give the left wave the weight 1 and the right one the weight $x$. The first of the two equations then says $E = \alpha + \beta x$, and the second says $E = (\beta + \alpha x)/x$. For most $x$ these are two different energies, so such a mix is no orbital. This function, in the language Go, searches for the $x$ where they agree:
@@ -142,6 +146,10 @@ That is the energy of the four electrons in two separate atoms. The coupling has
 In truth it is a little worse. The sum of two waves had to be scaled down, because the waves lie on each other in the middle. The difference has to be scaled up. If $S$ is the overlap of the waves, a number between 0 and 1, and if we count the energy from $\alpha$, the two levels are $\beta/(1+S)$ and $-\beta/(1-S)$. The way up is longer than the way down, and the four electrons have
 $$ \frac{2\beta}{1+S} - \frac{2\beta}{1-S} = \frac{-4\beta S}{1-S^2}, $$
 which is above zero, because $\beta$ is negative. Two helium atoms that come near push each other away.
+:::
+
+::: lean der:mag-no-helium-molecule
+**A computer checked this.** Lean checked both sums. It also checked that the second one is above zero for each negative $\beta$ and each overlap between 0 and 1. It took the two levels with the overlap as they stand here, because the text does not derive them.
 :::
 
 This is the reason behind the name "noble gas", for helium at least. The tiny 0.00000015 eV that is left in the table has another source, a weak pull between all atoms, which has a chapter of its own later in this volume. In a balloon at room temperature the average knock carries more than a hundred thousand times as much. A pair of helium atoms would not outlive the first one.
