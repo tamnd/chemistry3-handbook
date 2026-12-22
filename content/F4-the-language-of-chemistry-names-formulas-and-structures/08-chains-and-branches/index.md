@@ -12,7 +12,7 @@ This second liquid is the octane of the pump. *Octa* is the Greek word for eight
 
 How can a pentane be an octane?
 
-Take eight balls of clay for the carbons and seven toothpicks for the bonds, and leave out the hydrogens. Ana, Bao and Chidi did this at one table, and @fig:chn-builders shows what they had after five minutes. All three molecules have the formula $\ce{C8H18}$. All three have a right to the word octane. If somebody orders "octane" by telephone, which one comes?
+Ana, Bao and Chidi sat at one table. Each of them took eight balls of clay for the carbons and seven toothpicks for the bonds, and left out the hydrogens. @fig:chn-builders shows what they had after five minutes. All three molecules have the formula $\ce{C8H18}$. All three have a right to the word octane. If somebody orders "octane" by telephone, which one comes?
 
 ::: figure fig:chn-builders {fig=f4-08-three-builders width=1}
 Eight balls and seven sticks, three times. Each model shows only the carbons of $\ce{C8H18}$.
