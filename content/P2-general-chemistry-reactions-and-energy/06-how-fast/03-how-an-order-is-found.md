@@ -65,7 +65,7 @@ A reaction of order one in A goes twice as fast with twice the A. With order two
 The unit of $k$ follows from the order, because $r$ must come out in mol/(L s). For the overall order one it is 1/s. For the overall order two it is L/(mol s).
 
 ::: pitfall pit:fas-order-from-the-equation (An order is not a coefficient)
-You cannot read an order from the balanced equation. Nitrogen dioxide and carbon monoxide react as $\ce{NO2 + CO -> NO + CO2}$, one to one. Measured at 100 °C, the order in $\ce{NO2}$ is two and the order in $\ce{CO}$ is zero [@flowers2019, Section 12.3]. Only an experiment gives an order.
+You cannot read an order from the balanced equation. Nitrogen dioxide and fluorine react as $\ce{2NO2 + F2 -> 2NO2F}$. Two molecules of $\ce{NO2}$ stand in the equation, but the measured order in $\ce{NO2}$ is one [@perrine1953]. Only an experiment gives an order.
 :::
 
 ## The order is a slope {#sec:fas-order-is-a-slope}
