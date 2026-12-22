@@ -1,0 +1,28 @@
+code: P2
+title: "General Chemistry: Reactions and Energy"
+description: >-
+  Why does a clear mixture wait for two minutes and then turn dark blue in one second? Why does ice melt in a warm room and never freeze there? This volume asks four questions of every reaction: how much, how much heat, how far, and how fast. It answers them with experiments on your own table, with data that other people measured, and with laws that you derive yourself. Then it uses the answers on acids, on stones that dissolve, on batteries and rust, and on one glass of sea water.
+slug: general-chemistry-reactions-and-energy
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [P1]
+math3: [N1]
+phys3: []
+cas: [65, 68, 69]
+units: SI
+lean_lib: P2
+chapters:
+  - 01-what-does-an-equation-promise
+  - 02-a-kitchen-of-solutions
+  - 03-where-does-the-heat-come-from
+  - 04-why-does-anything-happen
+  - 05-how-far
+  - 06-how-fast
+  - 07-the-way-over-the-hill
+  - 08-give-a-proton-take-a-proton
+  - 09-the-mixture-that-refuses-to-change
+  - 10-when-does-a-stone-dissolve
+  - 11-who-takes-the-electron
+  - 12-rust-silver-and-aluminium
+  - 13-one-glass-of-sea-water

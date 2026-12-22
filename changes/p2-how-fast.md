@@ -1,0 +1,1 @@
+- Added: Chapter 6 of P2, "How Fast?", the sample chapter: rates, the iodine clock, order, half-life, activation energy and mechanisms.

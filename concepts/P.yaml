@@ -319,6 +319,13 @@
   home: P2/06-how-fast
   prerequisites: [chemical-equation, amount-concentration]
   first_met: S17
+- id: rate-law
+  term:
+    en: rate law
+  forms:
+    en: [rate laws]
+  home: P2/06-how-fast
+  prerequisites: [rate-of-reaction]
 - id: rate-constant
   term:
     en: rate constant
@@ -326,7 +333,7 @@
   forms:
     en: [rate constants]
   home: P2/06-how-fast
-  prerequisites: [rate-of-reaction]
+  prerequisites: [rate-law]
   first_met: S17
 - id: order-of-reaction
   term:
@@ -334,6 +341,14 @@
     vi: bậc phản ứng
   forms:
     en: [orders of reaction]
+  home: P2/06-how-fast
+  prerequisites: [rate-of-reaction]
+- id: half-life
+  term:
+    en: half-life
+    vi: chu kỳ bán huỷ
+  forms:
+    en: [half-lives]
   home: P2/06-how-fast
   prerequisites: [rate-of-reaction]
 - id: activation-energy
@@ -345,6 +360,13 @@
   home: P2/06-how-fast
   prerequisites: [rate-constant]
   first_met: S17
+- id: pre-exponential-factor
+  term:
+    en: pre-exponential factor
+  forms:
+    en: [pre-exponential factors]
+  home: P2/06-how-fast
+  prerequisites: [activation-energy]
 - id: reaction-mechanism
   term:
     en: reaction mechanism
@@ -353,6 +375,27 @@
     en: [reaction mechanisms]
   home: P2/06-how-fast
   prerequisites: [order-of-reaction]
+- id: elementary-step
+  term:
+    en: elementary step
+  forms:
+    en: [elementary steps]
+  home: P2/06-how-fast
+  prerequisites: [rate-law]
+- id: reaction-intermediate
+  term:
+    en: reaction intermediate
+  forms:
+    en: [reaction intermediates, intermediate, intermediates]
+  home: P2/06-how-fast
+  prerequisites: [elementary-step]
+- id: rate-determining-step
+  term:
+    en: rate-determining step
+  forms:
+    en: [rate-determining steps]
+  home: P2/06-how-fast
+  prerequisites: [elementary-step]
 - id: catalyst
   term:
     en: catalyst
