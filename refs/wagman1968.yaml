@@ -1,0 +1,11 @@
+key: wagman1968
+type: report
+authors: [D. D. Wagman, W. H. Evans, V. B. Parker, I. Halow, S. M. Bailey, R. H. Schumm]
+title: "Selected Values of Chemical Thermodynamic Properties: Tables for the First Thirty-Four Elements in the Standard Order of Arrangement"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Technical Note 270-3
+year: 1968
+doi: 10.6028/NBS.TN.270-3
+url: https://doi.org/10.6028/NBS.TN.270-3
+open: true
+note: Enthalpies and Gibbs energies of formation, entropies and heat capacities at 298.15 K. The table of volume P2, thermo/nbs270.yaml, comes from this part and from parts 4, 6 and 8 (1969 to 1981).

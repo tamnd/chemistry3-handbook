@@ -1,0 +1,2 @@
+- Added: The first thermodynamic tables: 148 species for P2 from Technical Note 270 of the National Bureau of Standards, converted to kJ/mol and 1 bar, and small parts of the CODATA key values and of USGS Bulletin 2131.
+- Fixed: The plan of P2 has the values of this table for ammonium nitrate, dinitrogen tetroxide, ammonia and calcite.

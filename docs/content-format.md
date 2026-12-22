@@ -410,7 +410,7 @@ $\Delta_\mathrm{r} G^\circ = \Delta_\mathrm{r} H^\circ - T \Delta_\mathrm{r} S^\
 - **A volume uses one table,** so that no sum mixes two sources. When `thermo/` has more than one, `thermo: codata` in `volume.yaml` names the table. A fault in a table is N008.
 - **`chb` does not see** a value in the prose, in a table or in a figure, and it does not know of a change of phase between the two temperatures.
 
-The handbook has no table yet: the first one comes with the first volume that needs it. `docs/thermo.md` of tamnd/chemistry3-agent has the form of the file and all the symbols.
+The handbook has three tables. `nbs270` is the one of P2, and [data/P2/nbs-270](../data/P2/nbs-270/CITATION.md) says how it was made: do not edit it by hand, add a row to the extract of that folder. `codata` and `usgs` are small. `docs/thermo.md` of tamnd/chemistry3-agent has the form of the file and all the symbols.
 
 ### Still planned
 
