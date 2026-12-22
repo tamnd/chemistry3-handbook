@@ -1,0 +1,1 @@
+- Fixed: safety in P2. The two demonstrations at the end of Chapters 2 and 6 now point to the safety box of their lab, and the box of the vinegar titration names phenolphthalein with its hazards.
