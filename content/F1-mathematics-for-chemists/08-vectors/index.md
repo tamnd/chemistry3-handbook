@@ -51,4 +51,4 @@ The answers are 5 cm; 1, 0 and −1; 1.7 cm and 1.0 cm; 6 and −0.2; a straight
 
 ## Predict
 
-Put four sticks into a ball of clay. All four go out from the centre of the ball, and they point as far away from each other as they can. What is the angle between two neighbouring sticks: 90°, 109.5° or 120°? Write down your answer and a reason. @sec:length-and-angle comes back to it, and it shows more than the angle: it shows that no other arrangement does better.
+Four sticks stand in a ball of clay. All four go out from the centre of the ball, and they point as far away from each other as they can. What is the angle between two neighbouring sticks: 90°, 109.5° or 120°? Write down your answer and a reason. @sec:length-and-angle comes back to it, and it shows more than the angle: it shows that no other arrangement does better.
