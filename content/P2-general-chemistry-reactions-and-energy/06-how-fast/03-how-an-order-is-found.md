@@ -103,7 +103,7 @@ Take $x = \ln m_0$ with $m_0$ in mmol/L, and $y = \ln r$ with $r$ in $10^{-5}$ m
 | $y$ | $-0.329$ | 0.214 | 1.004 | 1.865 | 2.706 |
 
 The mean of $x$ is 1.946. The sums are $S_{xx} = 1.118$ and $\sum X_i\,y_i = 2.569$, so
-$$ n = \frac{2.569}{1.118} = 2.30. $$
+$$ n = \frac{\qty{2.569}{}}{\qty{1.118}{}} = \qty{2.30}{}. $$
 The distances from the line are 0.17, $-0.19$, $-0.05$, $-0.08$ and 0.14. With $N = 5$ they give $u = 0.18$, and $u_B = 0.18/\sqrt{1.118} = 0.17$.
 
 The order in iodide is $2.30 \pm 0.17$. All nine glasses together give $2.30 \pm 0.14$.
