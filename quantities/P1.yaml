@@ -160,6 +160,16 @@
   unit: 1
   home: P1/06-an-electron-is-not-a-planet
   chapters: [P1/07-why-does-the-table-have-this-shape, P1/08-pull-and-shield, P1/12-the-magnet-and-the-liquid-oxygen]
+- symbol: E_\mathrm{level}
+  name: depth of a level, the energy that frees one electron from it
+  dim: M L^2 T^-2
+  unit: J
+  home: P1/07-why-does-the-table-have-this-shape
+- symbol: E_\mathrm{photon}
+  name: energy of one photon
+  dim: M L^2 T^-2
+  unit: J
+  home: P1
 # E_i and E_ea belong to one atom, in J or eV. A value in kJ/mol is the energy times N_A.
 # The wave function \psi has no row: the text gives it no unit, and chb reads no unit with a power of -3/2.
 - symbol: E_\mathrm{i}
