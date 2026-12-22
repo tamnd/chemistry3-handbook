@@ -1,0 +1,1 @@
+- Fixed: F1 Chapter 3 says in the solution of the three tables that six electrons are missing, and not six charges of chromium.
