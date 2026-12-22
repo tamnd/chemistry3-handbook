@@ -16,7 +16,7 @@ So ask a better question. Do not ask how many nuclei go in an hour. That changes
 
 The usual way to write this down takes five steps. It has the name [separation of variables]{.idx}, and it works for a concentration $c$ in the same way as for the nuclei.
 
-::: derivation der:req-first (First order in five steps) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-first (First order in five steps)
 1. *Write the rule and the start.*
 $$ \frac{\mathrm{d}c}{\mathrm{d}t} = -k\,c, \qquad c = c_0 \text{ at } t = 0. $$
 2. *Separate.* Bring everything with $c$ to the left and everything with $t$ to the right. Divide by $c$ and multiply by $\mathrm{d}t$:
@@ -49,7 +49,7 @@ The constant comes in when you integrate, and there it must stand: $\ln c = -kt 
 
 Now to the friend. We do not know her formula, and we do not need it. We test *every* formula that obeys the rule, all at once.
 
-::: derivation der:req-one-solution (Why there is no second curve) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-one-solution (Why there is no second curve)
 <!-- chb:allow U003, U004 the letters stand for any quantity that obeys the rule -->
 Let $y$ be any function of the time that obeys $\mathrm{d}y/\mathrm{d}t = -k\,y$ and starts at $c_0$. Compare it with our curve by dividing. If $y$ is another curve, the quotient must change at some time.
 
@@ -61,6 +61,10 @@ $$ \frac{\mathrm{d}q}{\mathrm{d}t} = -k\,y\,\mathrm{e}^{kt} + k\,y\,\mathrm{e}^{
 <!-- chb:allow U003, U004 the letters stand for any quantity that obeys the rule -->
 The slope of $q$ is zero at all times. A function that never has a slope keeps its first value, and this is $q = c_0$. So $y\,\mathrm{e}^{kt} = c_0$, and
 $$ y = c_0\,\mathrm{e}^{-kt}. $$
+:::
+
+::: lean der:req-one-solution
+**A computer checked this.** Lean checked that two quantities with the same rule $\mathrm{d}y/\mathrm{d}t = -k\,y$ and the same start are equal at every later time. It also checked that @eq:req-exp obeys the rule. One thing went in as it is: the rule holds at every moment from the start on, with the same $k$. That technetium obeys it is not a part of the proof. Only a measurement can show that.
 :::
 
 The friend may write it in any way. If her formula starts at 100 and obeys the rule, it gives 50 at two o'clock. If it gives 62, she has made a mistake, and you know it before you have seen the paper.
