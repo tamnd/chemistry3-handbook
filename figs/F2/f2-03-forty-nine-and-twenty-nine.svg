@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.01pt" height="106.45pt" viewBox="0 0 287.01 106.45">
 <!-- figure f2-03-forty-nine-and-twenty-nine from figs/F2/f2-03-forty-nine-and-twenty-nine.py, function days; fig:eha-forty-nine -->
-<metadata id="m3-figure">{"name": "f2-03-forty-nine-and-twenty-nine", "source": "figs/F2/f2-03-forty-nine-and-twenty-nine.py", "function": "days", "labels": ["fig:eha-forty-nine"], "sha256": "2aae9e306f487725a774e8d46af5c22a25c1437c26700300d1ecbd6be97acefa", "kind": "graph", "alt": "Two bars on a line of days from 0 to 30. The 49 eyes that were rinsed at once healed in 8 days as a mean. The 29 eyes that were not rinsed needed 29 days."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-forty-nine-and-twenty-nine", "source": "figs/F2/f2-03-forty-nine-and-twenty-nine.py", "function": "days", "labels": ["fig:eha-forty-nine"], "sha256": "3fad12fd13b813e0875211b8fe757e9f18a7c19e7e5e4a0c498c815abd136b4d", "kind": "graph", "alt": "Two bars on a line of days from 0 to 30. The 49 eyes that were rinsed at once healed in 8 days as a mean. The 29 eyes that were not rinsed needed 29 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

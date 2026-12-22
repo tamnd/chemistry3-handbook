@@ -188,3 +188,66 @@ def clock(c, at, r, share, words):
         a = 2 * math.pi * i / 12
         c.segment((at[0] + 0.88 * r * math.sin(a), at[1] + 0.88 * r * math.cos(a)), (at[0] + r * math.sin(a), at[1] + r * math.cos(a)), width=0.6)
     c.text((at[0], at[1] - r), words, pos="below", gap=3)
+
+
+# The hood, cut from front to back. One unit is about 0.26 m: the opening is at x = 0, the back wall at x = 3.2, the floor at y = 0.
+HOOD_H = 4.5
+AIR = "#3B78A8"
+
+
+def hood(c, at, size=1.0, sash=1.7, slots=(True, True), duct=0.9):
+    """A fume hood in section. `sash` is the height of the opening; a slot that is False is not drawn as free."""
+    def p(pts):
+        return place(pts, at, size)
+
+    c.polygon(p([(0, 0), (3.2, 0), (3.2, HOOD_H), (0, HOOD_H)]), fill=tint(AIR, 0.93), color=None)
+    c.path(p([(0, 2.55), (0, HOOD_H), (2.2, HOOD_H), (2.2, HOOD_H + duct)]), width=1.3)
+    c.path(p([(2.85, HOOD_H + duct), (2.85, HOOD_H), (3.2, HOOD_H), (3.2, -0.12)]), width=1.3)
+    c.polygon(p([(-0.12, -0.22), (3.2, -0.22), (3.2, 0), (-0.02, 0), (-0.12, -0.08)]), fill=tint(STEEL, 0.45), color="ink", width=0.8)
+    c.path(p([(2.62, 0.38), (2.62, 3.3), (1.75, 4.1)]), color=STEEL, width=2.2)
+    c.path(p([(0.09, sash), (0.09, min(sash + 2.35, HOOD_H - 0.08))]), color=GLASS, width=2.6)
+    c.path(p([(-0.06, sash), (0.2, sash)]), color="ink", width=1.8)
+
+
+def air(c, at, size, pts, colour=AIR, width=0.9, arrow="->"):
+    c.path(place(spline(pts, 7), at, size), color=colour, width=width, arrow=arrow)
+
+
+def stream(c, at, size, sash=1.7, width=0.9):
+    """The way of the air in a hood that works."""
+    air(c, at, size, [(-2.4, 0.35), (0, 0.3), (1.4, 0.24), (2.5, 0.18), (2.9, 0.5), (2.92, 2.4), (2.75, 4.2), (2.6, 5.1)], width=width)
+    air(c, at, size, [(-2.4, 0.95 * sash), (-1.0, 0.8 * sash), (0.4, 0.75 * sash), (1.2, 1.7), (1.55, 3.0), (1.6, 3.9), (1.95, 4.25), (2.4, 4.5), (2.42, 5.1)], width=width)
+
+
+def person(c, at, size=1.0, reach=None, lean=0.0, safe=True):
+    """The upper half of a person at a bench who looks to the right: the shoulder is at `at`. `reach` is where the glove ends, in units from the shoulder."""
+    coat = {"fill": "white", "edge": "ink"}
+    h = (at[0] - 0.02 * size + 0.35 * lean * size, at[1] + 0.8 * size)
+    head(c, h, 0.52 * size)
+    if safe:
+        goggles(c, h, 0.52 * size)
+    c.polygon(place([(-0.55 - lean, -2.5), (0.3 - lean, -2.5), (0.36 - 0.5 * lean, -1.0), (0.34, -0.1), (0.2, 0.16), (-0.4, 0.16), (-0.56, -0.15), (-0.55 - 0.5 * lean, -1.0)], at, size),
+              fill="white", color="ink", width=0.9)
+    if reach:
+        ex, ey = 0.5 * reach[0] - 0.12, 0.5 * reach[1] - 0.3
+        a = math.atan2(reach[1] - ey, reach[0] - ex)
+        limbs(c, [((reach[0] - 0.4 * math.cos(a), reach[1] - 0.4 * math.sin(a)), reach, 0.12, 0.1)], at, size, **glove_colours())
+        limbs(c, [((-0.1, -0.2), (ex, ey), 0.23, 0.19), ((ex, ey), (reach[0] - 0.42 * math.cos(a), reach[1] - 0.42 * math.sin(a)), 0.19, 0.15)], at, size, **coat)
+
+
+def bottle(c, at, w=0.34, h=0.8, colour=LIQUID, level=0.6):
+    x, y = at
+    c.polygon([(x - w / 2, y), (x + w / 2, y), (x + w / 2, y + level * h * 0.66), (x - w / 2, y + level * h * 0.66)], fill=tint(colour, 0.55), color=None)
+    c.path([(x - w / 5, y + h), (x - w / 5, y + 0.78 * h), (x - w / 2, y + 0.62 * h), (x - w / 2, y), (x + w / 2, y), (x + w / 2, y + 0.62 * h), (x + w / 5, y + 0.78 * h), (x + w / 5, y + h)],
+           closed=True, width=0.9)
+
+
+def flask(c, at, w=0.7, h=0.75, colour=LIQUID):
+    x, y = at
+    c.polygon([(x - w / 2, y), (x + w / 2, y), (x + 0.32 * w, y + 0.3 * h), (x - 0.32 * w, y + 0.3 * h)], fill=tint(colour, 0.5), color=None)
+    c.path([(x - 0.13 * w, y + h), (x - 0.13 * w, y + 0.62 * h), (x - w / 2, y), (x + w / 2, y), (x + 0.13 * w, y + 0.62 * h), (x + 0.13 * w, y + h)], width=0.9)
+
+
+def vapour(c, at, pts, r=0.045, colour=LIQUID):
+    for x, y in pts:
+        c.circle((at[0] + x, at[1] + y), r, fill=colour, color=None)

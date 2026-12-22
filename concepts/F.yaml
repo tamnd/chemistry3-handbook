@@ -313,6 +313,27 @@
     en: [breakthrough times]
   home: F2/03-eyes-hands-and-air/02-what-a-glove-knows
   prerequisites: [diffusion]
+- id: fume-hood
+  term:
+    en: fume hood
+  forms:
+    en: [fume hoods, hood, hoods]
+  home: F2/03-eyes-hands-and-air/03-a-wall-of-air
+  prerequisites: []
+- id: air-change
+  term:
+    en: air change
+  forms:
+    en: [air changes]
+  home: F2/03-eyes-hands-and-air/03-a-wall-of-air
+  prerequisites: []
+- id: hierarchy-of-controls
+  term:
+    en: hierarchy of controls
+  forms:
+    en: []
+  home: F2/03-eyes-hands-and-air/04-the-ladder
+  prerequisites: [hazard, personal-protective-equipment, fume-hood]
 - id: tare
   term:
     en: tare

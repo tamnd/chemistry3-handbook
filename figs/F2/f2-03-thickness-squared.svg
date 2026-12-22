@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.19pt" height="170.33pt" viewBox="0 0 287.19 170.33">
 <!-- figure f2-03-thickness-squared from figs/F2/f2-03-thickness-squared.py, function squared; fig:eha-thickness-squared -->
-<metadata id="m3-figure">{"name": "f2-03-thickness-squared", "source": "figs/F2/f2-03-thickness-squared.py", "function": "squared", "labels": ["fig:eha-thickness-squared"], "sha256": "a5cacca0e7903d729fd784aae4ed32b305618c2da574035a3b6aafcc71a27c89", "kind": "graph", "alt": "A curve through 1 at thickness 1, 4 at thickness 2 and 9 at thickness 3. A dashed straight line gives only 2 and 3. A point with a bar at thickness 2 stands on the curve: 4.0 with an uncertainty of 0.8. A small mark shows that the time is 0.64 at thickness 0.8."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-thickness-squared", "source": "figs/F2/f2-03-thickness-squared.py", "function": "squared", "labels": ["fig:eha-thickness-squared"], "sha256": "9142c8efe38235d7b36c391a9cbd7ba339982a5a8f1cfebe41180b147e049608", "kind": "graph", "alt": "A curve through 1 at thickness 1, 4 at thickness 2 and 9 at thickness 3. A dashed straight line gives only 2 and 3. A point with a bar at thickness 2 stands on the curve: 4.0 with an uncertainty of 0.8. A small mark shows that the time is 0.64 at thickness 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

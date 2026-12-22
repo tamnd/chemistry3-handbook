@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.14pt" height="208.87pt" viewBox="0 0 301.14 208.87">
 <!-- figure f2-03-face-shield-and-goggles from figs/F2/f2-03-face-shield-and-goggles.py, function shield_and_goggles; fig:eha-face-shield-and-goggles -->
-<metadata id="m3-figure">{"name": "f2-03-face-shield-and-goggles", "source": "figs/F2/f2-03-face-shield-and-goggles.py", "function": "shield_and_goggles", "labels": ["fig:eha-face-shield-and-goggles"], "sha256": "515bb4b1f668f5c8d31223bd3f5745cf2ba3de4d99a17c3287c1e8eee7bd2f1d", "kind": "drawing", "alt": "Two heads with a face shield, seen from the side, and below each of them a beaker on the bench. In a a drop from the beaker goes up under the edge of the shield and reaches the eye. In b the head has goggles under the shield, and the drop ends at the goggles. In both a drop from the front ends at the shield."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-face-shield-and-goggles", "source": "figs/F2/f2-03-face-shield-and-goggles.py", "function": "shield_and_goggles", "labels": ["fig:eha-face-shield-and-goggles"], "sha256": "a94dafb2d4f26b999aac0cab56d1824e8862ec88cb122058cf72d368c29fa2da", "kind": "drawing", "alt": "Two heads with a face shield, seen from the side, and below each of them a beaker on the bench. In a a drop from the beaker goes up under the edge of the shield and reaches the eye. In b the head has goggles under the shield, and the drop ends at the goggles. In both a drop from the front ends at the shield."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

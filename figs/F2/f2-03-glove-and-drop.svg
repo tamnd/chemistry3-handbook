@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.73pt" height="162.07pt" viewBox="0 0 367.73 162.07">
 <!-- figure f2-03-glove-and-drop from figs/F2/f2-03-glove-and-drop.py, function glove_and_drop; fig:eha-glove-and-drop -->
-<metadata id="m3-figure">{"name": "f2-03-glove-and-drop", "source": "figs/F2/f2-03-glove-and-drop.py", "function": "glove_and_drop", "labels": ["fig:eha-glove-and-drop"], "sha256": "037b2177fe24c916efaa23b00d9be84875f20dd06a7404706feddffe0b038bb9", "kind": "drawing", "alt": "Two pictures of the same hand in a thin blue glove, with a drop on its back. A clock beside the first shows 0 seconds, and a clock beside the second shows 15 seconds. Nothing else is different."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-glove-and-drop", "source": "figs/F2/f2-03-glove-and-drop.py", "function": "glove_and_drop", "labels": ["fig:eha-glove-and-drop"], "sha256": "5bac4b151183381083af5b332eb0d47bb5a85cd1841609b9d32ba96d0258be30", "kind": "drawing", "alt": "Two pictures of the same hand in a thin blue glove, with a drop on its back. A clock beside the first shows 0 seconds, and a clock beside the second shows 15 seconds. Nothing else is different."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
