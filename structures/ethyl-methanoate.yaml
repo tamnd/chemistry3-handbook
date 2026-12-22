@@ -1,0 +1,13 @@
+id: ethyl-methanoate
+name: ethyl methanoate
+formula: C3H6O2
+charge: 0
+smiles: "CCOC=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.2]
+    - [-0.866, 0.3]
+    - [0, -0.2]
+    - [0.866, 0.3]
+    - [1.732, -0.2]

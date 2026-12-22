@@ -1,0 +1,46 @@
+# F4, chapter 9. The reader puts two groups on a chain of four carbons, and the ladder of the groups decides the ending. The still
+# picture is figs/F4/f4-09-ladder-of-groups.py. The 20 names were read back by the program OPSIN.
+inputs:
+  - key: end
+    label: {en: "Group at the end (1 acid, 2 amide, 3 aldehyde, 4 alcohol, 5 amine)", vi: "Nhóm ở cuối mạch (1 acid, 2 amide, 3 aldehyde, 4 alcohol, 5 amine)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: middle
+    label: {en: "Group in the chain (1 ketone, 2 alcohol, 3 amine, 4 chlorine)", vi: "Nhóm ở giữa mạch (1 ketone, 2 alcohol, 3 amine, 4 chlorine)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: endstep
+    label: {en: "Step of the group at the end (1 is the highest)", vi: "Bậc của nhóm ở cuối mạch (1 là cao nhất)"}
+    digits: 0
+  - key: middlestep
+    label: {en: "Step of the group in the chain (9 is the ground)", vi: "Bậc của nhóm ở giữa mạch (9 là mặt đất)"}
+    digits: 0
+say:
+  endwins:
+    en: "Step {endstep} is higher than step {middlestep}. The group at the end of the chain gets the ending, and the other one is a prefix."
+    vi: "Bậc {endstep} cao hơn bậc {middlestep}. Nhóm ở cuối mạch được ở đuôi tên, còn nhóm kia là tiền tố."
+  middlewins:
+    en: "Step {middlestep} is higher than step {endstep}. The group in the chain gets the ending, and it is numbered first too."
+    vi: "Bậc {middlestep} cao hơn bậc {endstep}. Nhóm ở giữa mạch được ở đuôi tên, và cũng được đánh số trước."
+  share:
+    en: "Both stand on step {endstep}. They share the ending, with di and two numbers."
+    vi: "Cả hai cùng ở bậc {endstep}. Chúng chung một đuôi, với di và hai số chỉ vị trí."
+# By hand, from the order acid 1, ester 2, amide 3, nitrile 4, aldehyde 5, ketone 6, alcohol 7, amine 8.
+checks:
+  - in: {end: 1, middle: 2}
+    out: {endstep: 1, middlestep: 7, say: endwins}
+  - in: {end: 4, middle: 1}
+    out: {endstep: 7, middlestep: 6, say: middlewins}
+  - in: {end: 4, middle: 2}
+    out: {endstep: 7, middlestep: 7, say: share}
+  - in: {end: 5, middle: 2}
+    out: {endstep: 8, middlestep: 7, say: middlewins}
+  - in: {end: 5, middle: 4}
+    out: {endstep: 8, middlestep: 9, say: endwins}
+  - in: {end: 3, middle: 1}
+    out: {endstep: 5, middlestep: 6, say: endwins}
