@@ -12,12 +12,12 @@ Somebody gives you five white solids, each with a little dirt that dissolves wel
 
 These are rows from the book of Seidell [@seidell1919]. The people who measured them worked between 1878 and 1914. So the numbers are old, and at the end you check what that does to your answer.
 
-| Solid, in 100 g of water | 0 °C | 20 °C | 50 °C | 80 °C | 100 °C |
+| g in 100 g of water | 0 °C | 20 °C | 50 °C | 80 °C | 100 °C |
 | --- | --- | --- | --- | --- | --- |
-| Sugar, g | 179.2 | 203.9 | 260.4 | 362.1 | 487.2 |
-| Table salt, g | 35.63 | 35.82 | 36.67 | 38.00 | 39.12 |
-| Benzoic acid, g | 0.170 | 0.290 | 0.775 | 2.715 | 5.875 |
-| Salicylic acid, g | 0.124 | 0.200 | 0.642 | 2.258 | 8.116 |
+| Sugar | 179.2 | 203.9 | 260.4 | 362.1 | 487.2 |
+| Table salt | 35.63 | 35.82 | 36.67 | 38.00 | 39.12 |
+| Benzoic acid | 0.170 | 0.290 | 0.775 | 2.715 | 5.875 |
+| Salicylic acid | 0.124 | 0.200 | 0.642 | 2.258 | 8.116 |
 
 The fifth solid is Epsom salt. Its table counts in another way: 100 g of the full *solution* hold 26.2 g of $\ce{MgSO4}$ at 20 °C and 38.6 g at 80 °C. The folder `data/F2/solubility-curves/` of this book has all rows, from 0 to 100 °C.
 
