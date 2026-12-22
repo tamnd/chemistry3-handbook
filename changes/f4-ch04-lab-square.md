@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 4: the last question of the home lab asks for the fourth kind of ligand on paper, because the lab has only three kinds of balls.

@@ -520,6 +520,32 @@
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
   prerequisites: [separating-funnel]
+- id: stationary-phase
+  term:
+    en: stationary phase
+  forms:
+    en: [stationary phases]
+  home: F2/09-following-a-reaction/01-spots-that-walk
+  prerequisites: [intermolecular-force]
+- id: mobile-phase
+  term:
+    en: mobile phase
+  forms:
+    en: [mobile phases]
+  home: F2/09-following-a-reaction/01-spots-that-walk
+  prerequisites: [stationary-phase]
+- id: chromatography
+  term:
+    en: chromatography
+  home: F2/09-following-a-reaction/01-spots-that-walk
+  prerequisites: [stationary-phase, mobile-phase]
+- id: retention-factor
+  term:
+    en: retention factor
+  forms:
+    en: [retention factors]
+  home: F2/09-following-a-reaction/02-a-number-for-a-spot
+  prerequisites: [chromatography]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand

@@ -1,0 +1,1 @@
+- Added: the opening and the first two sections of P2 Chapter 1 in Vietnamese.
