@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure f4-03-five-nitrogen-oxides from figs/F4/f4-03-five-nitrogen-oxides.py, function five_nitrogen_oxides; fig:sal-nitrogen-oxides -->
-<metadata id="m3-figure">{"name": "f4-03-five-nitrogen-oxides", "source": "figs/F4/f4-03-five-nitrogen-oxides.py", "function": "five_nitrogen_oxides", "labels": ["fig:sal-nitrogen-oxides"], "sha256": "26a4f41345a1cd433144840d96907fb3ae4ab40464808a000bb56edba3f65e07", "kind": "structure", "alt": "Lewis structures of five molecules of nitrogen and oxygen with formula and name: dinitrogen monoxide, N2O, nitrogen monoxide, NO, and nitrogen dioxide, NO2, each of these two with a single electron on nitrogen, dinitrogen tetroxide, N2O4, and dinitrogen pentoxide, N2O5."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-five-nitrogen-oxides", "source": "figs/F4/f4-03-five-nitrogen-oxides.py", "function": "five_nitrogen_oxides", "labels": ["fig:sal-nitrogen-oxides"], "sha256": "1c5cd6a7bba3077ca503215263222148b2e14498eca11629c2c55a7bc8e49989", "kind": "structure", "alt": "Lewis structures of five molecules of nitrogen and oxygen with formula and name: dinitrogen monoxide, N2O, nitrogen monoxide, NO, and nitrogen dioxide, NO2, each of these two with a single electron on nitrogen, dinitrogen tetroxide, N2O4, and dinitrogen pentoxide, N2O5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,11 +20,11 @@ Bạn pha 14 cốc nhỏ, mỗi lần chỉ thay đổi một thứ. Bài gồm 
 
 ::: safety {ghs=GHS02,GHS07,GHS09}
 
-Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đầu tiên đến lúc rửa xong lần cuối. Các hình đồ cảnh báo là ngọn lửa (GHS02), dấu chấm than (GHS07) và môi trường (GHS09), cả ba đều của cồn iodine.
+Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đầu tiên đến lúc rửa xong lần cuối. Các hình đồ cảnh báo là ngọn lửa (GHS02), dấu chấm than (GHS07) và môi trường (GHS09), cả ba đều của cồn iodine (cồn i-ốt).
 
 - **Mặc và đeo:** mọi người ngồi ở bàn, kể cả người lớn, đeo kính bảo hộ và găng tay trong suốt buổi làm, và mặc áo cũ. Người dị ứng với iodine không làm bài này và không ngồi ở bàn làm bài, kể cả khi đó là người lớn đi cùng.
 - **Chỗ làm:** trên một cái khay, gần cửa sổ mở. Khoảng một nửa cồn iodine là ethanol, nên trong phòng không có lửa và không ai hút thuốc. Đậy chai lại sau mỗi lần dùng. Mọi cốc đều để hở.
-- **Không bao giờ trộn.** Cồn iodine và nước oxy già không bao giờ gặp ammonia, thuốc tẩy hay bất cứ chất tẩy rửa nào khác. Chỉ dùng nước oxy già 3 phần trăm, không dùng loại đặc hơn.
+- **Không bao giờ trộn.** Cồn iodine và nước oxy già không bao giờ gặp ammonia (amoniac), thuốc tẩy hay bất cứ chất tẩy rửa nào khác. Chỉ dùng nước oxy già 3 phần trăm, không dùng loại đặc hơn.
 - **Không dùng cho đồ ăn.** Cốc, thìa và ống tiêm của bài này không quay lại bếp. Không ai uống hỗn hợp. Không ai ăn viên vitamin.
 - **Khi đổ ra ngoài:** rót dung dịch vitamin C lên chỗ đổ đến khi mất màu, rồi lau bằng khăn ướt. Dung dịch này cũng tẩy vết màu trên da.
 - **Đổ bỏ:** dồn chất lỏng của tất cả các cốc vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già.
@@ -97,7 +97,7 @@ Hai cột mô phỏng do chương trình `P2/vitamin-c-clock` tính, cho phòng 
 
 **Các hạt:** hydrogen peroxide chậm rãi biến ion iodide thành phân tử iodine. Một phân tử vitamin C gặp mỗi phân tử iodine mới và biến nó trở lại thành hai ion iodide. Khi vitamin C đã hết, iodine ở lại, và tinh bột có iodine thì màu xanh.
 
-**Các kí hiệu:** gọi $c_0$ là vitamin C, $b_0$ là phân tử iodine và $m_0$ là tất cả nguyên tử iodine lúc đầu, đều tính bằng mol/L trong 15 mL. Ở cốc A, các phân tử iodine dùng hết một phần vitamin C, nên còn lại $c_0 - b_0$. Bước chậm dùng phần này với tốc độ đều $r$, và cốc đổi màu ở thời điểm $t_\mathrm{s}$:
+**Các kí hiệu:** gọi $c_0$ là vitamin C, $b_0$ là phân tử iodine và $m_0$ là tất cả nguyên tử iodine lúc đầu, đều tính bằng mol/L trong 15 mL. Ở cốc A, các phân tử iodine dùng hết một phần vitamin C, nên còn lại $c_0 - b_0$. Giai đoạn chậm dùng phần này với tốc độ đều $r$, và cốc đổi màu ở thời điểm $t_\mathrm{s}$:
 
 $$ r = \frac{c_0 - b_0}{t_\mathrm{s}}, \qquad r = k\,[\mathrm{I^-}]^n\,[\mathrm{H_2O_2}]^p $$ {#eq:fas-lab-rate}
 
@@ -105,7 +105,7 @@ Trước khi đổi màu, hầu hết iodine ở dạng iodide, nên $[\mathrm{I
 
 ## Phân tích
 
-**Các nồng độ.** Dung dịch V có $c = \qty{0.0284}{}$ mol/L (1,000 g, 176,12 g/mol, 0,200 L). Cồn iodine có 20 g/L iodine và 24 g/L sodium iodide [@dailymed2023] cho dung dịch I có 0,00788 mol/L $\mathrm{I_2}$ và 0,0318 mol/L nguyên tử iodine. Nếu nhãn của bạn ghi số khác, hãy chia lượng iodine cho 253,81 g/mol và lượng iodide cho khối lượng mol của chính nó. Nhân với số mililít rồi chia cho 15. Cốc 1 có $c_0 = \qty{0.00454}{}$, $b_0 = \qty{0.00158}{}$ và $m_0 = \qty{0.00635}{}$ mol/L.
+**Các nồng độ.** Dung dịch V có $c = \qty{0.0284}{}$ mol/L (1,000 g, 176,12 g/mol, 0,200 L). Cồn iodine có 20 g/L iodine và 24 g/L sodium iodide (natri iotua) [@dailymed2023] cho dung dịch I có 0,00788 mol/L $\mathrm{I_2}$ và 0,0318 mol/L nguyên tử iodine. Nếu nhãn của bạn ghi số khác, hãy chia lượng iodine cho 253,81 g/mol và lượng iodide cho khối lượng mol của chính nó. Nhân với số mililít rồi chia cho 15. Cốc 1 có $c_0 = \qty{0.00454}{}$, $b_0 = \qty{0.00158}{}$ và $m_0 = \qty{0.00635}{}$ mol/L.
 
 **Độ bất định của một cốc.** Bạn đọc ống tiêm chính xác đến khoảng 0,1 mL. Với cốc 1, điều này cho 7 phần trăm ở $c_0 - b_0$ và 3 phần trăm ở $m_0$. Một độ làm tốc độ thay đổi khoảng 8 phần trăm. Vì vậy độ tản mát 10 phần trăm của $t_\mathrm{s}$ không có gì lạ: các cặp số đo năm 2019 cũng thế [@kerr2019]. So sánh cốc 1 và cốc 11. Lấy số lớn hơn làm sai số tương đối $s$ của mỗi thời gian. Trên đồ thị của $\ln r$, thanh sai số khi đó bằng $s$ cho mọi điểm.
 

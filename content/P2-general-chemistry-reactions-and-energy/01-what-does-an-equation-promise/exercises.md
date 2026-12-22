@@ -100,7 +100,7 @@ Lime for mortar comes from limestone in a hot kiln: $\ce{CaCO3 -> CaO + CO2}$. A
 :::
 
 ::: exercise exr:eqp-exhaust {level=2 kind=computation}
-An ethanol stove gets too little air. @fig:eqp-problem-exhaust shows a sample of what comes from its flame, and nothing is left over.
+An ethanol stove gets too little air. (Then it makes $\ce{CO}$, a gas that has no smell and kills. This is why no camping stove may burn inside a tent.) @fig:eqp-problem-exhaust shows a sample of what comes from its flame, and nothing is left over.
 
 1. How many molecules of ethanol and of oxygen went in?
 2. Of the ethanol, one part burned only to $\ce{CO}$ and water. Write the balanced equation for that part.

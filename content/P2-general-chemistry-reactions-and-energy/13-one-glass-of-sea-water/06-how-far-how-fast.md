@@ -12,19 +12,19 @@ What happens to the shell? You voted on the first page, and now you can see that
 From a second to a million years, on a scale of tens. The 19 seconds are for 25 °C [@johnson1982]. The times in years are those of the report of the IPCC, Box 6.1 and FAQ 6.2 [@ciais2013].
 :::
 
-The chemistry in the water is quick. A gas molecule that arrives has reacted within a minute or two. Yet the upper water of the sea needs one or two years to follow the air, and the deep sea needs centuries. Why? Because the water has to come to the surface first. The reaction waits for the way. Drop a lump of sugar into a cup and do not stir. The tea at the bottom gets sweet, and the first sip does not.
+The chemistry in the water is quick. A gas molecule that arrives has reacted within a minute or two. Yet the upper water of the sea needs one or two years to follow the air, and the deep sea needs centuries. Why? The upper water is stirred and touches the air, but it hides nearly all its new gas as hydrogencarbonate. So much gas must cross the surface before the pressures are equal, and only so much crosses in a day. The deep water waits for something else. It has to come to the surface first. Drop a lump of sugar into a cup and do not stir. The tea at the bottom gets sweet, and the first sip does not.
 
 So the depths are not in balance with the air of today. The water at 1,000 metres last saw the sky long ago. It does not know yet what we do.
 
 ## Three reactions, one after the other {#sec:sea-three-reactions}
 
-Suppose that people send a large cloud of carbon dioxide into the air, and then stop. How far down does nature bring it again? @fig:sea-how-far-how-fast follows a hundred molecules of the cloud.
+Suppose that people send a large cloud of carbon dioxide into the air, and then stop. How far down does nature bring it again? @fig:sea-how-far-how-fast follows an extra amount of 100 for the whole cloud. (Not the same hundred molecules. A single molecule goes into a leaf or the sea after a few years, and another one comes out for it. What stays is the extra amount.)
 
 ::: figure fig:sea-how-far-how-fast {fig=p2-13-how-far-how-fast width=1}
-How many of a hundred extra molecules are still in the air. The pale part is the range between the models. After [@ciais2013], Box 6.1.
+How much of an extra amount of 100 is still in the air. The pale part is the range that the report gives. The larger the cloud, the more of it stays. After [@ciais2013], Box 6.1.
 :::
 
-*First the sea.* The gas uses up carbonate, as in @rxn:sea-main:
+*First the sea.* In the first two hundred years the plants and soils of the land take about as much as the sea does. Later the sea takes far more, because it is larger. The gas uses up carbonate, as in @rxn:sea-main:
 $$ \ce{CO2 + CO3^2- + H2O <=> 2HCO3-} $$
 This goes far, but not to the end. Each molecule takes a carbonate away from the next one, so the sea gets worse at its work while it does it. After a thousand years 15 to 40 of the hundred are still in the air.
 

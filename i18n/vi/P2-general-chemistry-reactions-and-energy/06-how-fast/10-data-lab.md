@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Dinitrogen pentoxide, $\mathrm{N_2O_5}$, phân huỷ trong một bình kín được giữ ấm và áp suất tăng lên: $\mathrm{N_2O_5} \rightarrow \mathrm{2\,NO_2} + \tfrac{1}{2}\,\mathrm{O_2}$. Năm 1921, Farrington Daniels và Elmer Johnston đã đọc áp suất này ở sáu nhiệt độ [@daniels1921]. Bậc của phản ứng là bao nhiêu, hằng số tốc độ phản ứng lớn cỡ nào, và năng lượng hoạt hoá là bao nhiêu? Bạn chắc chắn được đến đâu?
+Dinitrogen pentoxide (đinitơ pentoxit), $\mathrm{N_2O_5}$, phân huỷ trong một bình kín được giữ ấm và áp suất tăng lên: $\mathrm{N_2O_5} \rightarrow \mathrm{2\,NO_2} + \tfrac{1}{2}\,\mathrm{O_2}$. Năm 1921, Farrington Daniels và Elmer Johnston đã đọc áp suất này ở sáu nhiệt độ [@daniels1921]. Bậc của phản ứng là bao nhiêu, hằng số tốc độ phản ứng lớn cỡ nào, và năng lượng hoạt hoá là bao nhiêu? Bạn chắc chắn được đến đâu?
 
 ::: lab lab:fas-n2o5 (Các tốc độ của năm 1921) {kind=data data=daniels-johnston-1921}
 
@@ -80,7 +80,7 @@ Bảng tính cho cả hai bằng hàm LINEST. Sai số này chỉ chứa độ t
 Hãy tự làm trước. Chương trình `P2/arrhenius-1921` làm đúng các bước ấy và tìm ra những con số dưới đây.
 
 - **Bậc.** Với lần chạy 26, đường thẳng của $\ln c$ bỏ sót 0,01 phần trăm độ phân tán của các điểm, còn đường thẳng của $1/c$ bỏ sót 16 phần trăm. Đường thứ hai bị cong. Vậy lần chạy này loại bỏ bậc hai.
-- **Hằng số tốc độ.** Cả 16 số đo cho 0,0900 ± 0,0003 mỗi phút, còn mười một số đo đầu cho 0,0912 ± 0,0002. Hai kết quả lệch nhau nhiều hơn sai số của chúng. Các tác giả có 0,0909, trung bình của các khoảng thời gian.
+- **Hằng số tốc độ.** Cả 16 số đo cho 0,0900 ± 0,0003 mỗi phút, còn mười một số đo đầu cho 0,0912 ± 0,0002. Hai kết quả lệch nhau nhiều hơn sai số của chúng. Các tác giả có 0,0909, trung bình của các giá trị $k$ tính cho từng khoảng thời gian.
 - **Lúc đầu.** Thêm hoặc bớt 1 mmHg, $k$ thành 0,0881 hoặc 0,0921. Đó là 2 phần trăm, trong khi phép khớp nói 0,3 phần trăm. Cuối lần chạy chỉ còn lại ít chất, nên một sai số nhỏ ở đó có ảnh hưởng lớn. Các tác giả đọc áp suất chính xác đến khoảng 1 mmHg.
 - **Giữa các lần chạy.** Từ 33 đến 696 mmHg, hằng số không tăng theo áp suất (@fig:fas-fourteen-runs). Giá trị cao nhất thuộc về áp suất thấp nhất ở 65 °C, và các tác giả đã không tính lần chạy này vào trung bình.
 - **Năng lượng hoạt hoá.** Sáu điểm cho 103,1 ± 0,5 kJ/mol. Các tác giả có 24 700 cal/mol, tức là 103,3 kJ/mol. Hai giá trị khớp nhau.

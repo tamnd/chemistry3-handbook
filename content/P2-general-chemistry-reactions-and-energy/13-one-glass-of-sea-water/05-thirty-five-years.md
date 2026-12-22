@@ -46,7 +46,7 @@ It is not true. In March the pH lies above its line, and in September below. The
 
 The size of the wave tells a small story. One degree more, with the two counts fixed, lowers the pH of this water by 0.015. From February to September the water gets 3.2 degrees warmer, so the pH should fall by 0.048. It falls by about 0.03. Something works against the heat. The file shows it: in September the total carbon is lower by 12 µmol/kg than in February. Warm water holds less gas, and small algae build with carbon in the light.
 
-How do we get an honest error, then? Make one mean out of each year. The wave cancels in it, and the means of two years know less of each other than two neighbours in one summer. The 35 means give the same slope for the pH, $-0.0019 \pm 0.0001$. For the total carbon the slope stays too, but its error grows from 0.08 to 0.19. That water has slow swings that last for years, and the first recipe did not see them. The next table has the errors from the yearly means.
+How do we get an honest error, then? Make one mean out of each year. The wave cancels in it, and the means of two years know less of each other than two neighbours in one summer. The 35 means from 1989 to 2023 (1988 has only two trips) give the same slope for the pH, $-0.0019 \pm 0.0001$. For the total carbon the slope stays too, but its error grows from 0.08 to 0.19. That water has slow swings that last for years, because wetter and drier years change its salinity. The first recipe did not see them. The next table has the errors from the yearly means.
 
 ## Four numbers and one cause {#sec:sea-one-cause}
 
@@ -77,7 +77,7 @@ Two things went up at the same time, the gas in the air and the carbon in the se
 | only the gas, from 330 to 407 µatm | $+45$ | $-0.073$ |
 | found by the ships | $+46$ | $-0.073$ |
 
-Heat cannot add carbon to a closed glass. It has an effect on the pH, but one eighth of what was found. The gas gives both numbers.
+Heat brings no carbon. In a closed glass the total stays, and in the open sea warmer water even gives gas back: 0.57 °C more would drive about 5 µmol/kg *out*. Heat has an effect on the pH, but one eighth of what was found. The gas gives both numbers.
 
 This gas, does it come from the air? @fig:sea-hot-pco2 puts the sea beside the air at Mauna Loa, the mountain on Hawaii that you know from @lab:eqp-air.
 
@@ -93,7 +93,7 @@ Now the strictest test. Forget the carbon that the ships measured. Take only the
 Dots: the yearly means of the total carbon, all brought to salinity 35. Line: computed from the air of Mauna Loa, for water that stays at 25.0 °C and an alkalinity of 2304 µmol/kg. One number comes from the sea, the mean distance of 24 between air and sea. It sets the height of the line and hardly touches its slope.
 :::
 
-The air asks for 1.23 µmol/kg more each year. The ships found $1.10 \pm 0.07$. The small rest has a reason: the water also got warmer, and warm water holds less. Look at the dots too. Sometimes they leave the line for five years, and then they come back. The line knows the air and not the currents.
+The air asks for 1.23 µmol/kg more each year. The ships found $1.10 \pm 0.07$. (The error is smaller than in the table, because at one fixed salinity the wet and the dry years no longer count.) The small rest has a reason: the water also got warmer, by 0.02 °C a year, and warm water holds less. With this in the account the air asks for 1.07. Look at the dots too. Sometimes they leave the line for five years, and then they come back. The line knows the air and not the currents.
 
 In Chapter 1 a part of the carbon dioxide was missing. The oxygen of the air told how much was burned, and tens of ppm of the gas were not there (@fig:eqp-scripps-missing). Here is some of it. All the seas together took up $2.3 \pm 0.7$ billion tonnes of carbon a year from 2000 to 2009 [@ciais2013]. One ppm of the air is 2.12 billion tonnes of carbon, so this is 1.1 ppm a year. If it went on like this from 2000 to 2024, the sea took 26 ppm, give or take 8. The rest went into the plants and the soils of the land.
 

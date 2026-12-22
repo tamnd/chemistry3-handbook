@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.6pt" height="201.35pt" viewBox="0 0 363.6 201.35">
 <!-- figure p2-13-how-far-how-fast from figs/P2/p2-13-how-far-how-fast.py, function how_far_how_fast; fig:sea-how-far-how-fast -->
-<metadata id="m3-figure">{"name": "p2-13-how-far-how-fast", "source": "figs/P2/p2-13-how-far-how-fast.py", "function": "how_far_how_fast", "labels": ["fig:sea-how-far-how-fast"], "sha256": "7b13ba8b49697bfee57ec01b866d3d1be81d31fd5af4788c7ed99ee1c0073fd2", "kind": "graph", "alt": "Five columns. Of 100 molecules of extra carbon dioxide all are in the air at the start. After some tens of years 50 to 67 are left, after 1000 years 15 to 40, after 10000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: sea and plants, the sea, lime and rock."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-how-far-how-fast", "source": "figs/P2/p2-13-how-far-how-fast.py", "function": "how_far_how_fast", "labels": ["fig:sea-how-far-how-fast"], "sha256": "9a1791f6aa90c9bdbf391c5d887246919da0b474948d9d9959b987daadf7ca35", "kind": "graph", "alt": "Five columns. Of an extra amount of 100 of carbon dioxide all is in the air at the start. After some tens of years 50 to 67 are left, after 1000 years 15 to 40, after 10000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: sea and plants, the sea, lime and rock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

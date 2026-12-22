@@ -1,0 +1,29 @@
+code: F2
+title: Laboratory Practice and Safety
+description: >-
+  A chemist thinks with the hands. In this volume you learn how to weigh, pour, filter, heat, separate and write down, and you learn to see what could go wrong before it goes wrong. You can do half of it in a kitchen. The other half shows you each tool of a teaching laboratory and what a trained person does with it, so that nothing on the bench is a surprise on your first day. At the end you separate sand, salt and iron at home and account for each gram, and you write a full risk assessment for a preparation of aspirin on paper. The book does not replace the supervised hours in a laboratory.
+slug: laboratory-practice-and-safety
+level: undergraduate
+year: 1
+budget: 320
+prerequisites: [S23]
+math3: []
+phys3: []
+cas: [47]
+units: SI
+lean_lib: F2
+chapters:
+  - 01-what-could-go-wrong
+  - 02-reading-the-label
+  - 03-eyes-hands-and-air
+  - 04-weighing-and-volume
+  - 05-making-a-solution
+  - 06-heat-cold-and-stirring
+  - 07-solids-from-liquids
+  - 08-liquids-from-liquids
+  - 09-following-a-reaction
+  - 10-is-it-pure
+  - 11-keeping-air-out
+  - 12-the-notebook
+  - 13-waste-and-storage
+  - 14-when-something-happens

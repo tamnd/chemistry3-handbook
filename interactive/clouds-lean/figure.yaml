@@ -1,0 +1,44 @@
+# P1, chapter 14. Two atoms without charge. The cloud of the left atom leans by chance, and the cloud of the right atom follows.
+# No program of sims/ runs here. The rule of the model: the push of a leaning atom on a cloud falls with the cube of the
+# distance, and the lean of the right cloud goes with this push. The leans are drawn far too large. The still picture is
+# figs/P1/p1-14-clouds-lean.py.
+inputs:
+  - key: s
+    label: {en: "Lean of the left cloud (%)", vi: "Độ lệch của đám mây trái (%)"}
+    min: -100
+    max: 100
+    step: 25
+    start: -100
+  - key: d
+    label: {en: "Distance (times the start)", vi: "Khoảng cách (lần so với lúc đầu)"}
+    min: 1
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: right
+    label: {en: "Lean of the right cloud (%)", vi: "Độ lệch của đám mây phải (%)"}
+    digits: 1
+  - key: pull
+    label: {en: "Energy of the pull (% of the start)", vi: "Năng lượng hút (% so với lúc đầu)"}
+    digits: 1
+say:
+  even:
+    en: "Both clouds are even. No side has a charge, and there is no pull. In a real atom this lasts for no time at all."
+    vi: "Hai đám mây đều nhau. Không phía nào có điện tích, và không có lực hút. Trong nguyên tử thật, điều này không kéo dài."
+  left:
+    en: "The left cloud leans to the left, and the right cloud follows. Plus faces minus, so the atoms pull each other."
+    vi: "Đám mây trái lệch sang trái, và đám mây phải lệch theo. Dương đối diện âm, nên hai nguyên tử hút nhau."
+  right:
+    en: "The left cloud leans to the right and pushes the right cloud away. Minus faces plus: a pull again."
+    vi: "Đám mây trái lệch sang phải và đẩy đám mây phải ra xa. Âm đối diện dương: vẫn là lực hút."
+# By hand: at twice the distance the lean is 100/8 = 12.5 and the energy 100/64 = 1.5625.
+checks:
+  - in: {s: -100, d: 1}
+    out: {right: -100, pull: 100, say: left}
+  - in: {s: 100, d: 2}
+    out: {right: 12.5, pull: 1.5625, say: right}
+  - in: {s: -50, d: 1}
+    out: {right: -50, pull: 25, say: left}
+  - in: {s: 0, d: 1.5}
+    out: {right: 0, pull: 0, say: even}
