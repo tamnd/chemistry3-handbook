@@ -74,7 +74,7 @@ The equation settles it. Give each substance J its [stoichiometric number]{.idx}
 Three slopes, one rate. Calculated for 10 mmol/L of $\ce{N2O5}$ at the start, with the speed of run 26. (a) At 5 min the three slopes differ. (b) Divide each by its stoichiometric number, and they are the same.
 :::
 
-::: definition def:fas-rate (Rate of a reaction)
+::: definition def:fas-rate (Rate of a reaction) {lean="none: a definition, with nothing to prove"}
 A reaction runs in a constant volume. For each substance J in its equation, the **rate of reaction** is
 $$ r = \frac{1}{\nu_\mathrm{J}}\,\frac{\mathrm{d}[\mathrm{J}]}{\mathrm{d}t}. $$ {#eq:fas-rate}
 Its unit is \unit{mol/(L s)}.
@@ -82,7 +82,7 @@ Its unit is \unit{mol/(L s)}.
 
 Why must all substances give the same $r$? Count how often the reaction has happened.
 
-::: derivation der:fas-rate-from-equation (One rate for all substances)
+::: derivation der:fas-rate-from-equation (One rate for all substances) {lean="none: one step, the derivative of a sum with one term that changes"}
 Let $\xi$ be the [extent of reaction]{.idx}: the amount, in moles, by which the reaction as written has gone forward. When it goes forward by $\xi$, the amount of J changes by $\nu_\mathrm{J}\,\xi$. Let $[\mathrm{J}]_0$ be the concentration of J at the start and $V$ the volume. Then
 $$ [\mathrm{J}] = [\mathrm{J}]_0 + \frac{\nu_\mathrm{J}\,\xi}{V}. $$
 The volume is constant, so only $\xi$ depends on the time. Take the derivative and divide by $\nu_\mathrm{J}$:

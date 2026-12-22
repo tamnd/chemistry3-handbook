@@ -115,6 +115,11 @@
   dim: N L^-3
   unit: mol/m^3
   home: P2/06-how-fast
+- symbol: b
+  name: amount concentration of iodine molecules
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2/06-how-fast
 - symbol: \mathrm{pH}
   name: pH
   dim: 1
