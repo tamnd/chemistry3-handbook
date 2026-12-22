@@ -16,7 +16,7 @@
     vi: lượng chất
   forms:
     en: [amounts of substance]
-  home: P1/02-counting-by-weighing
+  home: P1/02-counting-by-weighing/02-the-mole
   prerequisites: [atom, molecule]
   first_met: S15
 - id: mole
@@ -25,7 +25,7 @@
     vi: mol
   forms:
     en: [moles]
-  home: P1/02-counting-by-weighing
+  home: P1/02-counting-by-weighing/02-the-mole
   prerequisites: [amount-of-substance]
   first_met: S15
 - id: molar-mass
@@ -34,13 +34,13 @@
     vi: khối lượng mol
   forms:
     en: [molar masses]
-  home: P1/02-counting-by-weighing
+  home: P1/02-counting-by-weighing/03-molar-mass-and-formula
   prerequisites: [mole]
   first_met: S15
 - id: avogadro-constant
   term:
     en: Avogadro constant
-  home: P1/02-counting-by-weighing
+  home: P1/02-counting-by-weighing/02-the-mole
   prerequisites: [mole]
   first_met: S15
 - id: molar-volume
@@ -48,14 +48,14 @@
     en: molar volume
   forms:
     en: [molar volumes]
-  home: P1/02-counting-by-weighing
+  home: P1/02-counting-by-weighing/04-counting-a-gas
   prerequisites: [mole]
 - id: empirical-formula
   term:
     en: empirical formula
   forms:
     en: [empirical formulas]
-  home: P1/02-counting-by-weighing
+  home: P1/02-counting-by-weighing/03-molar-mass-and-formula
   prerequisites: [mole, chemical-formula]
 - id: limiting-reagent
   term:
