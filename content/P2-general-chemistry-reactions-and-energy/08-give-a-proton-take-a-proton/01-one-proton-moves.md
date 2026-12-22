@@ -2,7 +2,7 @@
 title: One proton moves
 ---
 
-What does vinegar do to the juice? Look at the vinegar by itself first. It is water with a few percent of ethanoic acid (the acetic acid of many labels), $\ce{CH3COOH}$. The interesting part of this molecule is one end of it, the $\ce{O-H}$ group. The oxygen atom pulls the shared pair of electrons to its side, so the hydrogen atom is a little positive. The next molecule of water turns one of its lone pairs toward it. You know this contact from P1, Chapter 14: it is a hydrogen bond.
+What does vinegar do to the juice? Look at the vinegar by itself first. It is water with a few percent of ethanoic acid (the acetic acid of many labels), $\ce{CH3COOH}$. The interesting part of this molecule is one end of it, the $\ce{O-H}$ group. The oxygen atom pulls the shared pair of electrons to its side, so the hydrogen atom is a little positive. The next molecule of water turns one of its lone pairs toward it. You know this contact from volume P1, Chapter 14: it is a hydrogen bond.
 
 Now and then one thing more happens (@fig:pro-proton-handover). The nucleus of the hydrogen atom slides over to the lone pair of the water. The two electrons of the old bond do not go with it. They stay on the oxygen atom where they were.
 
@@ -78,7 +78,7 @@ $$
 $$
 :::
 
-Chemists draw what happens with curved arrows. A [curved arrow]{.idx} shows a *pair of electrons* that changes its place. It starts where the pair is now, at a lone pair or at a bond, and it ends where the pair will be. It never shows the way of an atom. In @fig:pro-ethanoic-hydroxide-arrows there are two.
+Chemists draw what happens with the curved arrows of volume P1, Chapter 10. A [curved arrow]{.idx} shows a *pair of electrons* that changes its place. It starts where the pair is now, at a lone pair or at a bond, and it ends where the pair will be. It never shows the way of an atom. In @fig:pro-ethanoic-hydroxide-arrows there are two.
 
 ::: figure fig:pro-ethanoic-hydroxide-arrows {fig=p2-08-ethanoic-hydroxide-arrows width=1}
 Two pairs of electrons move, and one proton changes its owner. The first arrow makes the new bond, the second one breaks the old bond. Count the dots: seven lone pairs before, seven after.
