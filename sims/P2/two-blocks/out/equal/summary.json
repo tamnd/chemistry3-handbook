@@ -1,0 +1,15 @@
+{
+  "command": "go run ./P2/two-blocks -a 25 -b 25 -qa 40 -qb 10 -show 1000 -steps 20000 -runs 100 -seed 1877 -out DIR",
+  "mean_a": 24.9528,
+  "mean_a_error": 0.0894,
+  "mean_a_ways": 25,
+  "packets": 50,
+  "packets_a_start": 40,
+  "places_a": 25,
+  "places_b": 25,
+  "runs": 100,
+  "sd_a_ways": 4.950738,
+  "seed": 1877,
+  "share_within_5": 0.729264,
+  "steps": 20000
+}

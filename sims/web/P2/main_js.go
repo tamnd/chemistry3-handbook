@@ -84,12 +84,23 @@ func main() {
 			return result(crowdLeft(whole(a[0]), whole(a[1]), a[2], a[3], a[4], whole(a[5])))
 		}),
 	}
+	seven := func(f func(a, b, qa, qb, seed, run, steps int) ([]float64, error)) js.Func {
+		return fn(7, func(a []float64) any {
+			return result(f(whole(a[0]), whole(a[1]), whole(a[2]), whole(a[3]), whole(a[4]), whole(a[5]), whole(a[6])))
+		})
+	}
+	twoBlocks := map[string]any{
+		"trace":  seven(blocksTrace),
+		"places": seven(blocksPlaces),
+		"shares": fn(3, func(a []float64) any { return result(blocksShares(whole(a[0]), whole(a[1]), whole(a[2]))) }),
+	}
 	g := js.Global()
 	if g.Get("chbSim").IsUndefined() {
 		g.Set("chbSim", map[string]any{})
 	}
 	g.Get("chbSim").Set("oneByOne", oneByOne)
 	g.Get("chbSim").Set("collide", crowd)
+	g.Get("chbSim").Set("twoBlocks", twoBlocks)
 	if ready := g.Get("chbSimReady"); ready.Type() == js.TypeFunction {
 		ready.Invoke("P2")
 	}

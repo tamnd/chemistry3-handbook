@@ -1,0 +1,63 @@
+# P2, chapter 4. Two solids that share packets of energy: the places before and after some steps, and the packets in solid
+# A against the steps. Each solid starts with its packets at random places. The numbers come from the Go simulation
+# sims/P2/two-blocks in the WebAssembly bundle of P2 (sims/web/P2), run 1 with the seed 1877; with 25 + 25 places and 40
+# packets in A it is the run of the still picture, figs/P2/p2-04-quanta-in-two-solids.py. Solid B starts with 10 packets.
+sim: P2
+inputs:
+  - key: t
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 1000
+    step: 20
+    start: 1000
+  - key: a
+    label: {en: "Places of solid A", vi: "Số chỗ của vật rắn A"}
+    min: 5
+    max: 50
+    step: 5
+    start: 25
+  - key: b
+    label: {en: "Places of solid B", vi: "Số chỗ của vật rắn B"}
+    min: 5
+    max: 50
+    step: 5
+    start: 25
+  - key: q
+    label: {en: "Packets in A at the start", vi: "Số gói trong A lúc đầu"}
+    min: 0
+    max: 80
+    step: 5
+    start: 40
+readout:
+  - key: pa
+    label: {en: "Packets for each place in A", vi: "Số gói trên mỗi chỗ của A"}
+    unit: ""
+    digits: 2
+  - key: pb
+    label: {en: "Packets for each place in B", vi: "Số gói trên mỗi chỗ của B"}
+    unit: ""
+    digits: 2
+  - key: mean
+    label: {en: "A holds on average, in the long run", vi: "Về lâu dài, A giữ trung bình"}
+    unit: ""
+    digits: 1
+say:
+  start:
+    en: "The start: {na} packets in A and {nb} in B. Move the steps."
+    vi: "Lúc đầu: {na} gói trong A và {nb} gói trong B. Hãy tăng số bước."
+  near:
+    en: "A now holds {na} packets, near its long-run average. It keeps going up and down a little."
+    vi: "Giờ A giữ {na} gói, gần giá trị trung bình lâu dài. Con số này vẫn lên xuống chút ít."
+  above:
+    en: "A holds {na} packets, more than its long-run average. More of its places have a packet to give."
+    vi: "A giữ {na} gói, nhiều hơn giá trị trung bình lâu dài. A có nhiều chỗ còn gói để cho hơn."
+  below:
+    en: "A holds {na} packets, fewer than its long-run average. Chance or the start put it there, and more packets now come in than go out."
+    vi: "A giữ {na} gói, ít hơn giá trị trung bình lâu dài. Do ngẫu nhiên hoặc do lúc đầu, và giờ số gói đi vào nhiều hơn số gói đi ra."
+checks:
+  - in: {t: 0, a: 25, b: 25, q: 40}
+    out: {na: 40, nb: 10, pa: 1.6, pb: 0.4, mean: 25, say: start}
+  - in: {t: 1000, a: 25, b: 25, q: 40}
+    out: {na: 27, nb: 23, pa: 1.08, pb: 0.92, mean: 25, say: near}
+  - in: {t: 1000, a: 10, b: 40, q: 40}
+    out: {mean: 10}

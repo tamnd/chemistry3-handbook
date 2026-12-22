@@ -10,3 +10,10 @@ title: Solutions
 3. Spontaneous means that nobody has to do work on it. The pack takes heat from its surroundings, and it does so without help. A change that takes in heat can run by itself, as melting ice does.
 4. They pull equally hard at this temperature. Above 0 °C one wins, and below 0 °C the other.
 :::
+
+::: answer chk:counting
+1. There are eight arrangements: LLL, LLR, LRL, RLL, LRR, RLR, RRL and RRR. The four splits have 1, 3, 3 and 1 ways.
+2. 184 756 times. Ten heads can come in 184 756 ways and twenty heads in one way.
+3. Each particle has two halves in place of one, so the factor is $2^{40}$, about $1.1\times10^{12}$.
+4. It ends near 10 packets, so it loses about 30. Solid B gets them and gets warmer. It has four times as many places, so the packets for each place rise only from 0.25 to 1.
+:::

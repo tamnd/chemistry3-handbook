@@ -1,0 +1,38 @@
+# P2, chapter 4. The number of ways of each split of N particles between two halves of a box, W = N!/(k! (N - k)!), drawn
+# relative to the largest one. Exact counts, not a simulation. The still picture is figs/P2/p2-04-ways-against-split.py
+# with 4, 20 and 100 particles.
+inputs:
+  - key: n
+    label: {en: "Number of particles, <var>N</var>", vi: "Số hạt, <var>N</var>"}
+    min: 4
+    max: 1000
+    step: 4
+    start: 20
+readout:
+  - key: off
+    label: {en: "Usual distance from one half", vi: "Độ lệch thường gặp so với một nửa"}
+    unit: "%"
+    digits: 1
+  - key: middle
+    label: {en: "Arrangements with 40 to 60 % on the left", vi: "Phần cách sắp xếp có 40 đến 60 % ở bên trái"}
+    unit: "%"
+    digits: 1
+say:
+  few:
+    en: "With {n} particles you see each split sooner or later, also the one with all on the left."
+    vi: "Với {n} hạt, sớm hay muộn ta cũng gặp mọi cách chia, kể cả cách có tất cả các hạt ở bên trái."
+  some:
+    en: "Most arrangements are near the even split now. Move on to 1000 and look at the width of the peak."
+    vi: "Giờ phần lớn cách sắp xếp nằm gần cách chia đều. Hãy kéo đến 1000 và xem bề rộng của đỉnh."
+  many:
+    en: "The peak is narrow: {middle} % of the arrangements have between 40 and 60 % of the particles on the left. All on the left is still one single way."
+    vi: "Đỉnh đã hẹp: {middle} % số cách sắp xếp có từ 40 đến 60 % số hạt ở bên trái. Tất cả ở bên trái vẫn chỉ là một cách duy nhất."
+checks:
+  - in: {n: 4}
+    out: {off: 25, middle: 37.5, say: few}
+  - in: {n: 20}
+    out: {off: 11.180339887498949, middle: 73.68240356445312, say: some}
+  - in: {n: 100}
+    out: {off: 5, middle: 96.47997997822951, say: many}
+  - in: {n: 1000}
+    out: {off: 1.5811388300841898, middle: 99.99999998198318, say: many}
