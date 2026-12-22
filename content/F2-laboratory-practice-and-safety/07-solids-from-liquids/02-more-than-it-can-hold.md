@@ -26,7 +26,7 @@ These numbers are old. Atherton Seidell printed them in 1919, and the measuremen
 
 Now cool a solution that is full. The water can hold less than before, and the difference has nowhere to stay.
 
-::: law law:cry-stays-in-solution (What stays in solution) {lean="none: a balance of mass with a measured number, the subtraction is all there is"}
+::: law law:cry-stays-in-solution (What stays in solution) {lean="none: a balance of mass with a measured number, the subtraction is all there is" evidence=lab:cry-sugar-and-epsom}
 A solution has the mass $m$ of a solid in the mass $m_\text{w}$ of water. At the end it is cold, and there 100 g of water hold the mass $m_\text{s}$. If no water is lost and the crystals take none with them, the mass that comes out is at best
 $$ m_\text{out} = m - m_\text{s} \times \frac{m_\text{w}}{\qty{100}{g}}. $$
 If this is less than zero, nothing comes out.
