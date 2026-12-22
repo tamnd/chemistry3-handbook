@@ -40,12 +40,12 @@ def fault(text):
 def read_table(path):
     """Table D.3 as the text of the extract. The names of the solutes are above, because the signs are set in pieces."""
     text = subprocess.run(["pdftotext", "-f", PAGE, "-l", PAGE, "-layout", path, "-"], capture_output=True, text=True, check=True).stdout
-    row = re.compile(r"\s([+–]?\d)\s+(\d+\.\d[\d ]*)\(\d+\)\s+(\d+)\s+(–?\d+)\s+(0\.\d{7})\s*$")
+    row = re.compile(r"\s([+\u2013]?\d)\s+(\d+\.\d[\d ]*)\(\d+\)\s+(\d+)\s+(\u2013?\d+)\s+(0\.\d{7})\s*$")
     lines = [HEAD]
     for line in text.splitlines():
         m = row.search(line)
         if m:
-            charge, mass, x, xz, w = (g.replace("–", "-").replace(" ", "").lstrip("+") for g in m.groups())
+            charge, mass, x, xz, w = (g.replace("\u2013", "-").replace(" ", "").lstrip("+") for g in m.groups())
             if int(charge) * int(x) != int(xz):
                 fault(f"X times Z is not {xz} in the line {line!r}")
             lines.append(",".join([SOLUTES[len(lines) - 1], charge, mass, x, w]))
