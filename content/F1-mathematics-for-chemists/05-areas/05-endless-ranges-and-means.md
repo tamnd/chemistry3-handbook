@@ -104,6 +104,10 @@ $$ \frac{\mathrm{d}}{\mathrm{d}t}\bigl(-t\,\mathrm{e}^{-kt}\bigr) = -\mathrm{e}^
 6. The other part is @eq:are-endless, and $\tau = 1/k$.
 :::
 
+::: lean der:are-mean-life
+**A computer checked this.** Lean checked that the integral of step 2 is exactly $1/k$, for each $k$ above zero. That the part $k\,\mathrm{e}^{-kt}\,\mathrm{d}t$ of the members goes in each step went in as it is. For nuclei this is the rate law, and the counts of real samples have to support it.
+:::
+
 Step 5 is the trick. @fig:are-there-and-back shows it for $t\,\mathrm{e}^{-kt}$: what the curve climbs, it falls again, so its slope has as much area above the axis as below.
 
 ::: figure fig:are-there-and-back {fig=f1-05-there-and-back width=0.85}
