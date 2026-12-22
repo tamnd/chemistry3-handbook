@@ -16,7 +16,7 @@ Three syringes on paper. Dashed: a true one. The marks of (b) stand too close to
 
 Write down your guess before you start: the lie of my syringe sits mostly in ______, because ______.
 
-::: lab lab:fit-syringe (How a syringe lies) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 1 piece, safety-glasses 1 piece"}
+::: lab lab:fit-syringe (How a syringe lies) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 2 pieces, safety-glasses 1 piece"}
 
 You weigh ten fills, one at each mark from 1 to 10 mL, and draw the line. Then you plan ten more. It takes less than an hour.
 
@@ -37,7 +37,7 @@ Read this first. The lab uses only water, but water, a scale and a syringe can e
 
 | Thing | What to look for |
 | --- | --- |
-| Syringe of 10 mL, without a needle | marks at each 0.2 or 0.5 mL, and some room above the last one |
+| Syringe of 10 mL, without a needle, and a second one for the end | marks at each 0.2 or 0.5 mL, and some room above the last one |
 | Scale | a step of 0.01 g or 0.1 g |
 | Cup on the scale | light, and wide enough for the drops |
 | Glass with water | it has stood in the room for an hour |
@@ -49,7 +49,7 @@ Switch the scale on and wait five minutes. Then do one fill that does not count,
 
 1. Draw water in past the mark. Turn the tip up, and tap the barrel until the air is at the tip, and push slowly until the air is out.
 2. Hold the syringe over the glass and push slowly until the seal stands at the mark. Hold your eye at the height of the mark, and read the edge of the seal that touches the water.
-3. Set the scale with the cup to zero. Empty the syringe into the cup in one steady push. Read the display and write down all its digits.
+3. Set the scale with the cup to zero. Turn the tip down into the cup, clear of the water, and empty the syringe in one steady push. Read the display and write down all its digits.
 
 **Ten fills.** Take the marks in this order: 7, 2, 10, 5, 1, 8, 4, 9, 3, 6 mL. If you go from 1 to 10, everything that drifts looks like a slope (@sec:fit-ends-hide). In a mixed order it looks like scatter, and you can see scatter (@fig:fit-lab-mixed-order). Every fill counts, also one that you do not like. If you saw a bubble or a lost drop, write it into the row. @fig:fit-lab-three-fills shows three of the ten.
 
@@ -127,6 +127,8 @@ Residuals of the simulated fills. (a) The ten fills of @fig:fit-lab-line. (b) Th
 :::
 
 ## Change one thing
+
+The safety box holds for these too: glasses on, and a second syringe is also new, without a needle, with its cap away from small children, and gets the word "lab" afterwards.
 
 - Read the other edge of the seal, on purpose, for five fills. Foretell which of the two numbers changes, and by how much.
 - Touch the inside of the cup with the tip after each push. Does the constant move towards zero?
