@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.88pt" height="203.93pt" viewBox="0 0 378.88 203.93">
 <!-- figure p1-09-crossing-distance from figs/P1/p1-09-crossing-distance.py, function crossing_distance; fig:bon-crossing-distance -->
-<metadata id="m3-figure">{"name": "p1-09-crossing-distance", "source": "figs/P1/p1-09-crossing-distance.py", "function": "crossing_distance", "labels": ["fig:bon-crossing-distance"], "sha256": "5204c7cec590764efb2ad2101c5b4f39dd9f618f0c4204dc41b548694ddf77f7", "kind": "graph", "alt": "Energy of one mole of pairs against the distance of sodium and chlorine, from 200 to 1600 pm. A level dashed line at zero is the pair of neutral atoms. The curve of the two ions starts at minus 441 kJ/mol at 236 pm, rises, crosses the line at 943 pm and comes near 147 kJ/mol far away."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-crossing-distance", "source": "figs/P1/p1-09-crossing-distance.py", "function": "crossing_distance", "labels": ["fig:bon-crossing-distance"], "sha256": "82c63a8fd94e71e45a136ee2f1ffc77d34dd7432808d5d2ac8ce7af646b29f43", "kind": "graph", "alt": "Energy of one mole of pairs against the distance of sodium and chlorine, from 200 to 1600 pm. A level dashed line at zero is the pair of neutral atoms. The curve of the two ions starts at minus 441 kJ/mol at 236 pm, rises, crosses the line at 943 pm and comes near 147 kJ/mol far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
