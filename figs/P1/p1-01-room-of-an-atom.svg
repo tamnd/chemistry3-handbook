@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="108.84pt" viewBox="0 0 377.86 108.84">
 <!-- figure p1-01-room-of-an-atom from figs/P1/p1-01-room-of-an-atom.py, function room_of_an_atom; fig:ato-room-of-an-atom -->
-<metadata id="m3-figure">{"name": "p1-01-room-of-an-atom", "source": "figs/P1/p1-01-room-of-an-atom.py", "function": "room_of_an_atom", "labels": ["fig:ato-room-of-an-atom"], "sha256": "e2a295bc23bd9e5c984433ae0b7ec4c74e59f9574b730a477e406fc63899988d", "kind": "crystal", "alt": "Three cubes from left to right. The first is a cubic centimetre of copper, 8.96 grams. The second is a tiny piece of it, cut into 4 by 4 by 4 small cubes. The third is one of these, with an edge of 0.228 nanometres and one round atom in it."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-room-of-an-atom", "source": "figs/P1/p1-01-room-of-an-atom.py", "function": "room_of_an_atom", "labels": ["fig:ato-room-of-an-atom"], "sha256": "236310da461ad03f3b16f8973fdde0dbdf2fbb9c78c2f5c0c77c618c31d2b41f", "kind": "crystal", "alt": "Three cubes from left to right. The first is a cubic centimetre of copper, 8.96 grams. The second is a tiny piece of it, cut into 4 by 4 by 4 small cubes. The third is one of these, with an edge of 0.228 nanometres and one round atom in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

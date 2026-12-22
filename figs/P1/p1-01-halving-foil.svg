@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.88pt" height="157.33pt" viewBox="0 0 376.88 157.33">
 <!-- figure p1-01-halving-foil from figs/P1/p1-01-halving-foil.py, function halving_foil; fig:ato-halving-foil -->
-<metadata id="m3-figure">{"name": "p1-01-halving-foil", "source": "figs/P1/p1-01-halving-foil.py", "function": "halving_foil", "labels": ["fig:ato-halving-foil"], "sha256": "438dea021155f2807f0c0ea06787727f2ac89a1117a9fc484978e2124b53cb46", "kind": "graph", "alt": "A ruler with 29 equal steps. Each step is a cut in half. Below it are the lengths from 10 centimetres to 0.1 nanometres. Marks: the end of the opening picture after 8 cuts, the thickness of the foil near 13, a grain of Perrin near 18, gold leaf near 20, one atom between 28 and 29."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-halving-foil", "source": "figs/P1/p1-01-halving-foil.py", "function": "halving_foil", "labels": ["fig:ato-halving-foil"], "sha256": "ee30b29df4b55fcc338a149116e8cc7a4831dfc043f3987da8ad9110ad628874", "kind": "graph", "alt": "A ruler with 29 equal steps. Each step is a cut in half. Below it are the lengths from 10 centimetres to 0.1 nanometres. Marks: the end of the opening picture after 8 cuts, the thickness of the foil near 13, a grain of Perrin near 18, gold leaf near 20, one atom between 28 and 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

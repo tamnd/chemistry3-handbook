@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.85pt" height="245.65pt" viewBox="0 0 372.85 245.65">
 <!-- figure p1-01-coin-walk from figs/P1/p1-01-coin-walk.py, function coin_walk; fig:ato-coin-walk -->
-<metadata id="m3-figure">{"name": "p1-01-coin-walk", "source": "figs/P1/p1-01-coin-walk.py", "function": "coin_walk", "labels": ["fig:ato-coin-walk"], "sha256": "5328ec3226ee44dafb2d121eae79d5a31e85bf62f70a570068399b44efa1230c", "kind": "graph", "alt": "Three rows of bars on one line of places from minus 24 to 24. After 4 throws all walkers stand between minus 4 and 4. After 16 throws the heap is twice as wide, and after 64 throws four times as wide and low. A bracket marks 2, 4 and 8 steps to both sides."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-coin-walk", "source": "figs/P1/p1-01-coin-walk.py", "function": "coin_walk", "labels": ["fig:ato-coin-walk"], "sha256": "86555cd5627d1bafb64f8e327272fc5642567f101e5983686f01e573fa312503", "kind": "graph", "alt": "Three rows of bars on one line of places from minus 24 to 24. After 4 throws all walkers stand between minus 4 and 4. After 16 throws the heap is twice as wide, and after 64 throws four times as wide and low. A bracket marks 2, 4 and 8 steps to both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

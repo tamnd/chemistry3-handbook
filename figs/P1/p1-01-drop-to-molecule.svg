@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.55pt" height="103.88pt" viewBox="0 0 377.55 103.88">
 <!-- figure p1-01-drop-to-molecule from figs/P1/p1-01-drop-to-molecule.py, function drop_to_molecule; fig:ato-drop-to-molecule -->
-<metadata id="m3-figure">{"name": "p1-01-drop-to-molecule", "source": "figs/P1/p1-01-drop-to-molecule.py", "function": "drop_to_molecule", "labels": ["fig:ato-drop-to-molecule"], "sha256": "4e3365c5bc90d60ebc65aabd23558515b1d9c2fd0a0dc279de7f7279d218a0db", "kind": "particles", "alt": "Four square windows. The first, 4.6 millimetres wide, has a whole drop of water. The second, 46 micrometres, has a tiny grain in smooth water. In the third, 460 nanometres, the grain fills the window. The fourth, 4.6 nanometres, is full of molecules of water, about fifteen side by side."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-drop-to-molecule", "source": "figs/P1/p1-01-drop-to-molecule.py", "function": "drop_to_molecule", "labels": ["fig:ato-drop-to-molecule"], "sha256": "f9375776792901b9b05975daabcca91ed478b888c79995eb3d8110e4648ac2a0", "kind": "particles", "alt": "Four square windows. The first, 4.6 millimetres wide, has a whole drop of water. The second, 46 micrometres, has a tiny grain in smooth water. In the third, 460 nanometres, the grain fills the window. The fourth, 4.6 nanometres, is full of molecules of water, about fifteen side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

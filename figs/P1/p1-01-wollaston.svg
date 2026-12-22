@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.79pt" height="211.72pt" viewBox="0 0 317.79 211.72">
 <!-- figure p1-01-wollaston from figs/P1/p1-01-wollaston.py, function wollaston; fig:ato-wollaston -->
-<metadata id="m3-figure">{"name": "p1-01-wollaston", "source": "figs/P1/p1-01-wollaston.py", "function": "wollaston", "labels": ["fig:ato-wollaston"], "sha256": "18959afc26aec0f723641728ffd317b664c362324322a317a339ca26e98ad0ca", "kind": "apparatus", "alt": "Two glass tubes that are closed above and stand in a bowl of mercury. Under the left one stand the words two grains, fresh, and under the right one four grains, heated before. The gas fills the same length of both tubes, and a dashed line joins the two levels."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-wollaston", "source": "figs/P1/p1-01-wollaston.py", "function": "wollaston", "labels": ["fig:ato-wollaston"], "sha256": "2fb9cf8214142080ec2b203d03cc27cac04bc44d13f7a2436f791e9591ffe057", "kind": "apparatus", "alt": "Two glass tubes that are closed above and stand in a bowl of mercury. Under the left one stand the words two grains, fresh, and under the right one four grains, heated before. The gas fills the same length of both tubes, and a dashed line joins the two levels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

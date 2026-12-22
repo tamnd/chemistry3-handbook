@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.95pt" height="238.71pt" viewBox="0 0 366.95 238.71">
 <!-- figure p1-01-air-and-grains from figs/P1/p1-01-air-and-grains.py, function air_and_grains; fig:ato-air-and-grains -->
-<metadata id="m3-figure">{"name": "p1-01-air-and-grains", "source": "figs/P1/p1-01-air-and-grains.py", "function": "air_and_grains", "labels": ["fig:ato-air-and-grains"], "sha256": "0d6a53bef078e57f92caee7b993dda08a20cd26fa5c4119bf8d551e6c108a59f", "kind": "graph", "alt": "Two tall columns side by side, each with many dots at the bottom and few at the top. Lines cut both into four equal steps with 50, 25, 12.5 and 6.25 percent of the dots. The steps are 5.9 km for air and 29 micrometres for the grains."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-air-and-grains", "source": "figs/P1/p1-01-air-and-grains.py", "function": "air_and_grains", "labels": ["fig:ato-air-and-grains"], "sha256": "4517ca1c6b4480b75f9b3ebd8ea3c88d2f74ef6b74ba9931b446068664aa1b1b", "kind": "graph", "alt": "Two tall columns side by side, each with many dots at the bottom and few at the top. Lines cut both into four equal steps with 50, 25, 12.5 and 6.25 percent of the dots. The steps are 5.9 km for air and 29 micrometres for the grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.21pt" height="207.09pt" viewBox="0 0 378.21 207.09">
 <!-- figure p1-01-gold-leaf from figs/P1/p1-01-gold-leaf.py, function gold_leaf; fig:ato-gold-leaf -->
-<metadata id="m3-figure">{"name": "p1-01-gold-leaf", "source": "figs/P1/p1-01-gold-leaf.py", "function": "gold_leaf", "labels": ["fig:ato-gold-leaf"], "sha256": "817d7bed7e10876a9e40c474916503de8e7d029759eec714d7e1b42efd10bc72", "kind": "crystal", "alt": "Left, a leaf of gold from the side, 88 nanometres thick, drawn as 34 stripes. Right, one stripe enlarged: ten rows of small squares with one atom of gold in each, 2.6 nanometres high together."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-gold-leaf", "source": "figs/P1/p1-01-gold-leaf.py", "function": "gold_leaf", "labels": ["fig:ato-gold-leaf"], "sha256": "b71f3c26262a12d8eefaf269c9355c98a9610a7a1e4f042f59f0824688db95d5", "kind": "crystal", "alt": "Left, a leaf of gold from the side, 88 nanometres thick, drawn as 34 stripes. Right, one stripe enlarged: ten rows of small squares with one atom of gold in each, 2.6 nanometres high together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
