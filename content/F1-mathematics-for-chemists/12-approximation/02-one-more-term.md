@@ -88,7 +88,7 @@ What each term does for the polonium at 100 days. Each bar shows how far the sum
 
 How much further does the longer sum carry you? In @ex:apx-polonium the line held for 27 days with an error below 1 percent. Three terms hold for 71 days. That is good, and it is less than you may have hoped for. Another term buys you more *digits* close to the point, but it does not buy much more *range*.
 
-Take $kt = 5$ as a warning. The sums begin with 1, −4, 8.5, −12.3 and 13.7, and the true value is 0.0067. The terms grow before they shrink, and you need 21 of them for an error below 1 percent. @eq:apx-three is still true, but a bound of $5^3/6 = 21$ helps nobody. A small $x$ is the condition for the whole idea. Far from the point, choose another point.
+Take $kt = 5$ as a warning. The sums begin with 1, −4, 8.5, −12.3 and 13.7, and the true value is 0.0067. The terms grow before they shrink, and you need 20 of them for an error below 1 percent. @eq:apx-three is still true, but a bound of $5^3/6 = 21$ helps nobody. A small $x$ is the condition for the whole idea. Far from the point, choose another point.
 
 ## Why a bond is a spring {#sec:apx-bond}
 
@@ -132,14 +132,14 @@ For hydrogen $D = 458$ kJ/mol, and $k_\mathrm{s} = 0.347$ kJ/mol per pm² gives 
 | Stretch $x$, pm | Spring, kJ/mol | Bond, kJ/mol | Spring against bond |
 | --- | --- | --- | --- |
 | −10 | 17.3 | 21.8 | 20 percent too low |
-| −5 | 4.3 | 4.8 | 11 percent too low |
+| −5 | 4.3 | 4.8 | about 10 percent too low |
 | +5 | 4.3 | 3.9 | 11 percent too high |
 | +10 | 17.3 | 14.1 | 23 percent too high |
 | +40 | 277 | 132 | more than twice as much |
 
 The estimate was good. It even has the right signs: a bond is harder to press together than its spring, and easier to stretch.
 
-Now the question of the whole chapter: small against what? Look at the first two rows of @fig:apx-spring. A hydrogen molecule can never rest on the floor. It has at least 26 kJ/mol, as you saw in @sec:bon-two-numbers. On the true curve this energy reaches from 11 pm on the short side to 14 pm on the long side. For the spring it would be 12 pm on both. So even the quietest hydrogen molecule is a bad spring, wrong by a quarter at its widest. Heavy atoms move much less, and for them the spring is a good stand-in.
+Now the question of the whole chapter: small against what? Look at the first two rows of @fig:apx-spring. A hydrogen molecule can never rest on the floor. It has at least 26 kJ/mol, as you saw in @sec:bon-two-numbers. On the true curve this energy reaches from 11 pm on the short side to 14 pm on the long side. For the spring it would be 12 pm on both. So even the quietest hydrogen molecule is a bad spring, wrong by a third at its widest. Heavy atoms move much less, and for them the spring is a good stand-in.
 
 ::: figure fig:apx-spring {fig=f1-12-spring width=1}
 One pair of hydrogen atoms at four distances, with the energy that the spring asks for and the energy that the bond asks for. The distances are to scale, and the sizes of the circles are not. A spring never breaks. A bond does.

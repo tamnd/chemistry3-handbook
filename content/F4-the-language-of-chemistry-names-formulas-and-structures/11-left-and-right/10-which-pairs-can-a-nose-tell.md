@@ -59,7 +59,7 @@ The nine substances of 2004, without wedges. All of them have the same group at 
 Is a "no" the same as "both hands smell alike"? It is not. It says that twenty people did not find the odd bottle often enough. A group with other noses, or with more rounds, might find it. And the people were far from equal, as @fig:han-best-and-weakest shows.
 
 ::: figure fig:han-best-and-weakest {fig=f4-11-best-and-weakest width=1}
-How many pairs were told apart. The gray bar is the number of pairs in the study.
+How many pairs were told apart. The grey bar is the number of pairs in the study.
 :::
 
 In both studies the best person told five pairs more apart than the weakest one. So the answer depends on the nose as well as on the substance. What should you say when a friend smells both carvones and finds no difference? About eight people in a hundred do not smell the carvone of spearmint [@geithe2017]. Your friend is not wrong, and neither is the drawing.

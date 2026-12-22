@@ -11,13 +11,13 @@ Sodium has the symbol Na. There is no N in the English word and no a, so a begin
 Two words were made at almost the same time. In 1808 Humphry Davy took *soda* and made *sodium* of it. Jöns Jacob Berzelius, a little later, used *natron*, the old name of the same white salt, and made *natrium* [@wiktionaryelements2026]. The symbol comes from the second word. The English word comes from the first.
 
 ::: example ex:wor-sodium (Counting two families)
-*An open data base has the word for sodium under 203 codes of languages. How do the words divide, and can you find the family of a word in a script that you do not read?*
+*An open database has the word for sodium under 203 codes of languages. How do the words divide, and can you find the family of a word in a script that you do not read?*
 
 *Solution.* We wrote a program that looks only at how a word begins. There are 81 words that begin with the sound *natr-*, such as the Vietnamese *natri*, the Russian *натрий* and the Greek *νάτριο*. Another 101 begin like *soda*: *sodio*, *sód*, *sodyum* and the Hindi word, which sounds like "sodiyam". In 16 more stands the Chinese character 鈉 or its sound, *nà*. It was made for the first part of *natrium* [@wiktionaryelements2026]. That leaves 5 words that we could not place.
 
 *Check.* $81 + 101 + 16 + 5 = 203$. The families do not follow the borders of the continents: Portugal and India say *sod-*, and Iceland, Vietnam and Finland say *natr-*.
 
-*What the count does not say.* The data base has three rows for English and more than ten for Chinese. So these are counts of rows and not of languages, and much less of people [@wikidataelements2026].
+*What the count does not say.* The database has three rows for English and more than ten for Chinese. So these are counts of rows and not of languages, and much less of people [@wikidataelements2026].
 :::
 
 ::: figure fig:wor-sodium {fig=f4-13-sodium-in-the-world width=0.8}

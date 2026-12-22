@@ -33,8 +33,8 @@ say:
     en: "Each rain is lighter than the one before it. The bars below the ground show all of them."
     vi: "Mỗi trận mưa nhẹ hơn trận trước. Các cột dưới mặt đất cho thấy tất cả."
   far:
-    en: "Little water is left. This rain is as light as a river in the high mountains or in Alaska."
-    vi: "Nước còn rất ít. Mưa này nhẹ như nước sông trên núi cao hoặc ở Alaska."
+    en: "Little water is left. This rain is as light as a river in Alaska, or lighter."
+    vi: "Nước còn rất ít. Mưa này nhẹ như nước sông ở Alaska, hoặc còn nhẹ hơn."
 # By hand: one rain leaves 0.8 of the water and changes the ratio by 1 / (0.8 + 0.2 / 0.9) = 45 / 46. Four rains:
 # (45 / 46)^4 = 0.915838, so the rain has -84.162 and the cloud 0.9 * 0.915838 - 1 = -175.746 permil; 0.8^4 = 0.4096.
 checks:

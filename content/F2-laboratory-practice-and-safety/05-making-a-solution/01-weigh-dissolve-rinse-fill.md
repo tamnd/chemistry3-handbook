@@ -79,7 +79,7 @@ In a **quantitative transfer** all of a substance goes from one vessel to anothe
 
 Let $r$ be the volume that stays behind when you pour out, half a millilitre in our case. Add the volume $v$ of clean water, and swirl it round until it has wetted all of the wall. The salt from $r$ is now spread evenly over $r + v$. Pour out, and again $r$ stays behind. It has the share $r/(r + v)$ of the salt that was in the beaker before the rinse.
 
-::: law law:mak-rinse (What a rinse leaves) {lean="none: one division, and then a product of equal factors"}
+::: law law:mak-rinse (What a rinse leaves)
 A vessel keeps the volume $r$ of a solution when it is poured out. You rinse it $k$ times, each time with the volume $v$ of clean solvent that mixes completely with the rest. Then the share of the solute that is still in the vessel is
 $$ \left( \frac{r}{r + v} \right)^{k} $$ {#eq:mak-rinse}
 of what was in it before the first rinse.
@@ -110,6 +110,10 @@ The same 20 mL of water, spent in one, two or four rinses. Each step to the left
 :::
 
 Why? The salt that stays is always in the same half millilitre. What counts is how thin that half millilitre is when you stop, and the second rinse thins what the first has thinned already. It is the same with a coffee cup under the tap: fill and empty it twice, and it is cleaner than after one filling with twice the water.
+
+::: lean law:mak-rinse
+**A computer checked this.** Lean checked @eq:mak-rinse for any number of rinses. It also checked that the same water in one rinse more always leaves less, for each $r$ and each volume $V$ of water. But there is a floor: no number of rinses with $V$ gets the share down to $e^{-V/r}$. For half a millilitre and 20 mL this floor is so low that no balance will ever see it. One thing went in as it is: each rinse mixes with all of the rest.
+:::
 
 Do you then rinse ten times? Look at what the flask can do. A good flask of 100 mL may itself be wrong by 0.08 mL [@grima2003, Table 1], which is 0.08 percent. After one rinse the lost salt is already smaller than that, and after two it is far below anything you can measure here. Two is enough, if they reach all of the wall. A third is for the funnel.
 

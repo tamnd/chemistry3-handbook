@@ -17,3 +17,18 @@ title: Solutions
 3. It is $s_0$ again. Three arrows of this length with 120° between neighbours form a closed triangle, so their sum is zero. Two of them therefore make the third one turned round, and it has the same length. The sum is ahead of the first wave by 60°.
 4. $+300$ Hz and $-300$ Hz. The second shadow is missing, and only it could tell them apart.
 :::
+
+::: answer chk:a-sum-of-tones
+1. The tone at 250 Hz makes five swings in one period of the square, so its amplitude is $4/(5\pi) = 0.255$ times 1 mV, or 0.255 mV. At 100 Hz the tone would make two swings in one period. The even places are empty, so there is no such tone.
+2. No. Both arrows still turn for this runner, with $-1.5$ Hz and $+0.5$ Hz. In 1 s they do not come to a whole number of turns, so their means are not zero. With a record of 2 s they make 3 turns and 1 turn, and the mean is zero.
+3. The two arrows lie at $\theta$ above and at $\theta$ below the level axis. Their upright shadows cancel, and their level shadows add to $2\cos\theta$. So the signal is $2\,\mathrm{e}^{\mathrm{i}2\pi\cdot 100\,t} + 2\,\mathrm{e}^{-\mathrm{i}2\pi\cdot 100\,t}$, and the sieve finds the amplitude 2 at $+100$ Hz and the amplitude 2 at $-100$ Hz. With one shadow it cannot decide which way the arrow turned.
+4. Each mean is doubled, so all the amplitudes are doubled. The phases stay as they are.
+:::
+
+::: answer chk:from-hum-to-spectrum
+1. $\tau = 1/(\pi \times \qty{1.6}{Hz}) = \qty{0.20}{s}$.
+2. The time constant is half as long. The height $s_0\tau$ is half as high, the width $1/(\pi\tau)$ is doubled, and the area $s_0/2$ stays the same.
+3. No new measurement is needed. The phase is wrong by 180°. She multiplies the whole spectrum by $\mathrm{e}^{-\mathrm{i}\pi} = -1$, and the lines point up.
+4. For one hydrogen atom the first compound has the area $6.0/3 = 2.0$, and the second has 1.0. The tube holds two molecules of the first for each molecule of the second.
+5. In ppm nothing changes: $3.645 - 1.175 = 2.470$. One ppm is now 800 Hz, so the groups are $2.470 \times 800 = 1976$ Hz apart, twice as far as at 400 MHz.
+:::

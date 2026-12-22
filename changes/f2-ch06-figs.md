@@ -1,0 +1,1 @@
+- Added: eight figures in F2 Chapter 6, among them the parts of a clamp, the shapes of stirring bars, the set-up and the three runs of the home lab, and two graphs for the lab with the ten solvents.
