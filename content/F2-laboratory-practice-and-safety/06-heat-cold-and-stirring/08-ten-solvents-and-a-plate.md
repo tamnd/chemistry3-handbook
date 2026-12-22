@@ -46,7 +46,7 @@ Finish your own counts first.
 **The second count.** Here the plates differ. At 200 °C there is one, diethyl ether. At 350 °C there are three, with hexane and cyclohexane. At 550 °C there are nine, and dichloromethane is only 6 degrees away in one of the two sources. @fig:bat-count-against-plate has all the steps between. So the second column answers the question about the plate, and the first one answers the question about the spark. A chemist needs both.
 
 ::: figure fig:bat-count-against-plate {fig=f2-06-count-against-plate width=0.92}
-The second count for every temperature, with the lower of the two values for each solvent. The lowest step is at 160 °C, far above a water bath.
+The second count for every temperature, with the lower of the two values for each solvent. The lowest step is at 160 °C, far above a water bath. A hot plate under the bath is a surface of its own, and it counts too.
 :::
 
 Did you see how far the two sources are apart? For 2-propanol it is 456 °C on the card and 399 °C in the other collection. For ethanol it is 400 °C and 363 °C. Nobody should plan with the higher one, and nobody should go near the lower one either.

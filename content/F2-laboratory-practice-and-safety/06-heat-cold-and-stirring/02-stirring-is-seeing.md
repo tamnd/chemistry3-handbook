@@ -38,7 +38,7 @@ Heat from below and a reagent from above. There are as many dots in (a) as in (b
 
 In a flask with a bath around it there is no room for a spoon. Under the top of the hot plate a motor turns a magnet, and in the flask lies a second one, a small bar with a coat of plastic. It follows. Nothing goes through the wall of the flask, and nothing can leak.
 
-The shape of the bar has to go with the ground of the vessel. Lay a straight bar of 3 cm into a round flask of about 100 mL, and it stands on its two ends. Under its middle there are almost 4 mm of nothing. An oval bar lies in the curve. On a flat ground the straight one is good, and many have a small ring around the middle, on which they turn (@fig:bat-stir-bar-shapes).
+The shape of the bar has to go with the ground of the vessel. A straight bar of 3 cm in a round flask of about 100 mL lies on its two ends only. Under its middle there are almost 4 mm of nothing. An oval bar lies in the curve. On a flat ground the straight one is good, and many have a small ring around the middle, on which they turn (@fig:bat-stir-bar-shapes).
 
 ::: figure fig:bat-stir-bar-shapes {fig=f2-06-stir-bar-shapes width=1}
 The same circle in (a) and (b), with a radius of 3.2 cm. The gap in (a) is computed from the circle and the length of the bar.

@@ -35,9 +35,9 @@ def probe(c, tip):
 
 @figure("f2-06-three-runs", size=(FULL, 2.1), panels=3, kind="drawing",
         alt="The same cup three times. In run 1 the tip of the thermometer is one centimetre below the surface. In run 2 it is a little above the ground. In run 3 a spoon goes "
-            "round in the cup, with an arrow, and the tip is in the middle.")
+            "round in the cup, with an arrow, and the tip is at half the height.")
 def runs(a, b, d):
-    for c, words in ((a, "run 1, still"), (b, "run 2, still"), (d, "run 3, stirred")):
+    for c, words in ((a, "run 1, still, at the top"), (b, "run 2, still, at the ground"), (d, "run 3, stirred")):
         c.view(-7, 7, -0.4, 12.4)
         cup(c)
         c.caption = words
@@ -47,6 +47,6 @@ def runs(a, b, d):
     a.text((-5.3, 5.1), "1 cm", pos="left", gap=0, size="footnotesize")
     probe(b, (0, 1.1))
     probe(d, (1.6, 3.2))
-    d.path([(-4.2, 12.0), (-1.7, 3.2)], width=2.4, color=STEEL)
+    d.path([(-3.0, 12.0), (-1.7, 3.2)], width=2.4, color=STEEL)
     d.path([(-2.3, 3.0), (-1.6, 1.2), (-0.8, 1.7), (-1.2, 3.4)], closed=True, smooth=True, fill=tint(STEEL, 0.4), width=0.9)
     d.path([(-2.5, 4.7), (-1.0, 4.0), (1.0, 4.0), (2.5, 4.7)], arrow="->", width=1.2, color=HOT, smooth=True)

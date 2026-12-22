@@ -26,7 +26,7 @@ def ice(c, places, a=1.9):
         c.rounded_rect(x, y, x + a, y + a, 0.3, fill="white", color=COLD, width=0.8)
 
 
-def bowl_and_cup(c, level=5.6, ice_at=((-8.6, 4.2), (-6.2, 3.9), (-7.9, 1.8), (-5.5, 1.5), (4.0, 4.1), (6.5, 4.2), (3.7, 1.7), (6.0, 1.8))):
+def bowl_and_cup(c, level=5.6, ice_at=((-8.5, 3.95), (-5.8, 3.85), (3.8, 3.9), (6.5, 3.95))):
     """A bowl of 22 cm with ice water and in it a steel cup with 150 mL of warm water. The sizes are centimetres."""
     c.path([(-7.6, 0.2), (7.6, 0.2), (7.6 + 3.0 * (level - 0.2) / 8.2, level), (-7.6 - 3.0 * (level - 0.2) / 8.2, level)], closed=True, color=None, fill=tint(COLD, 0.72))
     ice(c, ice_at)
@@ -45,14 +45,14 @@ def meter(c, tip, x_head, y_head, words="45.0"):
 
 
 @figure("f2-06-two-cups-table", size=(FULL, 2.6), kind="drawing",
-        alt="A plastic bowl with water and cubes of ice. In it stands a steel cup with warm water. The ice water outside is about as high as the warm water inside. The probe of a "
-            "thermometer goes into the cup and shows 45.0. A label says that the cup stands on the ground of the bowl.")
+        alt="A plastic bowl with cold water, and cubes of ice that float in it. In the bowl stands a steel cup with warm water. The ice water outside is about as high as the warm water inside. The probe of a "
+            "thermometer goes into the cup and shows 45.0. The labels say: one wall, no lid, both levels about equal.")
 def table(c):
     c.view(-20, 22, -1.0, 14.4)
     c.segment((-14, 0), (14, 0), width=0.9)
     bowl_and_cup(c)
     meter(c, (0.3, 4.6), 1.1, 11.6)
-    for words, p, q, side in (("plastic bowl", (-13.0, 8.6), (-10.3, 7.6), "left"), ("ice and cold water", (-13.0, 4.4), (-7.8, 4.2), "left"),
+    for words, p, q, side in (("plastic bowl", (-13.0, 8.6), (-10.3, 7.6), "left"), ("ice and cold water", (-13.0, 4.4), (-7.7, 4.7), "left"),
                               ("steel cup, one wall", (13.0, 10.2), (3.4, 8.0), "right"), ("150 mL of warm water", (13.0, 7.2), (2.4, 4.4), "right"),
                               ("both levels about equal", (13.0, 3.8), (9.4, 5.6), "right"), ("no lid", (-6.0, 11.4), (-1.6, 9.0), "left"),
                               ("thermometer", (5.2, 12.6), (2.9, 12.6), "right")):

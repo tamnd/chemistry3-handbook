@@ -13,7 +13,7 @@ Write down your guess before you start. The still cup needs ______ times as long
 @fig:bat-cups-table shows the things on the table, and @fig:bat-three-runs the three runs. Read the safety box before you take out the first one.
 
 ::: figure fig:bat-cups-table {fig=f2-06-two-cups-table width=1}
-The table from the side. The cup is drawn for 250 mL, with 150 mL in it, and it stands on the ground of the bowl.
+The table from the side. The cup is drawn for 250 mL, with 150 mL in it, and it stands on the ground of the bowl. Not in the picture: safety glasses for everyone at the table.
 :::
 
 ::: figure fig:bat-three-runs {fig=f2-06-three-runs width=1}
