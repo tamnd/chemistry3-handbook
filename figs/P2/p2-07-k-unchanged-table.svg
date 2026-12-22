@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="93.08pt" viewBox="0 0 302.16 93.08">
 <!-- figure p2-07-k-unchanged-table from figs/P2/p2-07-k-unchanged-table.py, function k_unchanged_table; fig:cat-k-unchanged-table -->
-<metadata id="m3-figure">{"name": "p2-07-k-unchanged-table", "source": "figs/P2/p2-07-k-unchanged-table.py", "function": "k_unchanged_table", "labels": ["fig:cat-k-unchanged-table"], "sha256": "7729d06edafbea8b51f132a8bf9f1a19f6824b4fbe2b1e228acfb9f0c7d37135", "kind": "drawing", "alt": "A table with three rows and the columns k forward, k backward and K. No catalyst: 0.0321, 0.000579, K 55. Both a thousand times faster: 32.1, 0.579, K 55. Only the way there faster: 32.1, 0.000579, K 55,000; this row has a red cross."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-k-unchanged-table", "source": "figs/P2/p2-07-k-unchanged-table.py", "function": "k_unchanged_table", "labels": ["fig:cat-k-unchanged-table"], "sha256": "adb961279487b1a0147fb249a15d61d11a08c0bc1665f33ac62e6698f26c1821", "kind": "drawing", "alt": "A table with three rows and the columns k forward, k backward and K. No catalyst: 0.0321, 0.000579, K 55. Both a thousand times faster: 32.1, 0.579, K 55. Only the way there faster: 32.1, 0.000579, K 55,000; this row has a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

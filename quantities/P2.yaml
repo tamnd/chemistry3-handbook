@@ -252,3 +252,13 @@
   dim: 1
   unit: 1
   home: P2/04-why-does-anything-happen
+- symbol: r_\mathrm{max}
+  name: highest rate of an enzyme reaction
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P2/07-the-way-over-the-hill
+- symbol: K_\mathrm{M}
+  name: Michaelis constant
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2/07-the-way-over-the-hill

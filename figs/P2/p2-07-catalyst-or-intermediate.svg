@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.52pt" height="183.15pt" viewBox="0 0 370.52 183.15">
 <!-- figure p2-07-catalyst-or-intermediate from figs/P2/p2-07-catalyst-or-intermediate.py, function catalyst_or_intermediate; fig:cat-catalyst-or-intermediate -->
-<metadata id="m3-figure">{"name": "p2-07-catalyst-or-intermediate", "source": "figs/P2/p2-07-catalyst-or-intermediate.py", "function": "catalyst_or_intermediate", "labels": ["fig:cat-catalyst-or-intermediate"], "sha256": "50010d8387c65e90ee9cb059157977868a760dcc88e8dd9b33a919f4becc096d", "kind": "graph", "alt": "Two graphs against time over 300 seconds. Left: A falls from 1.0 to zero and the product rises from zero to 1.0. Right: the catalyst starts at 0.20, dips to 0.09 and comes back to 0.20. The intermediate X starts at zero, rises to 0.11 and goes back to zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-catalyst-or-intermediate", "source": "figs/P2/p2-07-catalyst-or-intermediate.py", "function": "catalyst_or_intermediate", "labels": ["fig:cat-catalyst-or-intermediate"], "sha256": "6b2e099cbf9b78b4e075d4b826e6e10fc69cfeb9496cb882da0b793d42836d6c", "kind": "graph", "alt": "Two graphs against time over 300 seconds. Left: A falls from 1.0 to zero and the product rises from zero to 1.0. Right: the catalyst starts at 0.20, dips to 0.09 and comes back to 0.20. The intermediate X starts at zero, rises to 0.11 and goes back to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
