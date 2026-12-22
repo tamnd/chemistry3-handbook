@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
-<!-- figure f4-05-opening-mug from figs/F4/f4-05-opening-mug.py, function opening_mug; no label -->
-<metadata id="m3-figure">{"name": "f4-05-opening-mug", "source": "figs/F4/f4-05-opening-mug.py", "function": "opening_mug", "labels": [], "sha256": "fce3ca5714af901b4d092d036b662e24eb63c30ba3be39ccfac454b88beeaf5e", "kind": "drawing", "alt": "A mug with a line drawing of caffeine on it: a ring of six sides and a ring of five sides, four letters N, two letters O, and no letter C or H. Beside the mug stands the same molecule with a letter for each of its 24 atoms: eight C, ten H, four N and two O."}</metadata>
+<!-- figure f4-05-opening-mug from figs/F4/f4-05-opening-mug.py, function opening_mug; fig:ske-opening -->
+<metadata id="m3-figure">{"name": "f4-05-opening-mug", "source": "figs/F4/f4-05-opening-mug.py", "function": "opening_mug", "labels": ["fig:ske-opening"], "sha256": "7174b897c556e6ac579c4ce79510d4ae7da959d6ec2d26a3ba04f7574c11d591", "kind": "drawing", "alt": "A mug with a line drawing of caffeine on it: a ring of six sides and a ring of five sides, four letters N, two letters O, and no letter C or H. Beside the mug stands the same molecule with a letter for each of its 24 atoms: eight C, ten H, four N and two O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

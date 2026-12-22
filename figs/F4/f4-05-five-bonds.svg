@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure f4-05-five-bonds from figs/F4/f4-05-five-bonds.py, function five_bonds; no label -->
-<metadata id="m3-figure">{"name": "f4-05-five-bonds", "source": "figs/F4/f4-05-five-bonds.py", "function": "five_bonds", "labels": [], "sha256": "f4b4b3f93399919a392866df7c8dc4835f363b913fa05af4daa8b5b555fbc20f", "kind": "drawing", "alt": "Four faulty drawings above, each with a ring around a carbon that has too many bonds, and a repair of each below. A ring with three double lines and two branches on one corner; a corner with too many lines; the letters CH3 in the middle of a chain; a double line to O at a corner that has three more lines."}</metadata>
+<!-- figure f4-05-five-bonds from figs/F4/f4-05-five-bonds.py, function five_bonds; fig:ske-five-bonds -->
+<metadata id="m3-figure">{"name": "f4-05-five-bonds", "source": "figs/F4/f4-05-five-bonds.py", "function": "five_bonds", "labels": ["fig:ske-five-bonds"], "sha256": "1562fb490d21cb6f525e886561cb2f529a2aa30c2a37e2f6f9c21b5190b4e359", "kind": "drawing", "alt": "Four faulty drawings above, each with a ring around a carbon that has too many bonds, and a repair of each below. A ring with three double lines and two branches on one corner; a corner with too many lines; the letters CH3 in the middle of a chain; a double line to O at a corner that has three more lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,7 +110,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 253.96 -45.98 L 271.22 -55.79 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 219.41 -45.98 L 229.21 -52.24 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 253.96 -45.98 L 244.15 -52.24 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 245 -55.79 C 245 -51.28 241.28 -47.62 236.7 -47.62 C 232.11 -47.62 228.39 -51.28 228.39 -55.79 C 228.39 -60.3 232.11 -63.95 236.7 -63.95 C 241.28 -63.95 245 -60.3 245 -55.79 Z M 245 -55.79 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
+<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 250.24 -55.79 C 250.24 -49.48 245.04 -44.36 238.62 -44.36 C 232.2 -44.36 227 -49.48 227 -55.79 C 227 -62.1 232.2 -67.21 238.62 -67.21 C 245.04 -67.21 250.24 -62.1 250.24 -55.79 Z M 250.24 -55.79 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 207.67 -91.17 L 213.23 -85.72 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="1.594" stroke="#be123c" stroke-miterlimit="10" d="M 207.67 -85.72 L 213.23 -91.17 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 202.14 -151.03 L 219.41 -141.22 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>

@@ -20,7 +20,7 @@ where a double line counts as two and a triple line as three.
 A corner with one to four lines, and the hydrogens that it hides. The dotted ends mean that the molecule goes on there. In the lower row one of the lines is double.
 :::
 
-How far can you trust the rule? It has the same limits as the four bonds of carbon. Carbon monoxide breaks it, and so do a few molecules that live for a very short time, in which a carbon has only three bonds and one lone electron. A careful writer gives such a carbon its letter or its dot. When a drawing shows a bare corner, the rule holds.
+How far can you trust the rule? It has the same limits as the four bonds of carbon. Carbon monoxide breaks it, and so do a few molecules that live for a tiny part of a second, in which a carbon has only three bonds and one lone electron. A careful writer gives such a carbon its letter or its dot. When a drawing shows a bare corner, the rule holds.
 
 ::: example ex:ske-caffeine (The ten hydrogens of caffeine)
 *Carbons.* On the skeleton of @fig:ske-count-hidden there are three ends and five corners without a letter. That gives 8 carbons.
@@ -66,7 +66,7 @@ The same count finds the most common mistake in drawings by hand. If the lines a
 Four faulty drawings and a repair of each. In the first one the double line in the ring is easy to miss. In the third one the letters say $\ce{CH3}$, and the two lines add two bonds to those three.
 :::
 
-Nobody draws five plain lines at one corner by mistake. In @fig:ske-five-bonds the second drawing has a branch more than you want, and you see it. The other three are the ones that happen, and they have something in common: a part of the bonds does not look like a line. It is in the second stroke of a double line, or in the small 3 of $\ce{CH3}$. So look at two places first when you check a drawing: a corner of a ring with a double line, and letters in the middle of a chain.
+Five plain lines at one corner catch the eye, as in the second drawing of @fig:ske-five-bonds. The other three slip through more easily, and they have something in common: a part of the bonds does not look like a line. It is in the second stroke of a double line, or in the small 3 of $\ce{CH3}$. So look at two places first when you check a drawing: a corner of a ring with a double line, and letters in the middle of a chain.
 
 There can be more than one repair. The drawing with the ring shows only that something is wrong, and it cannot say which molecule its author had in mind.
 

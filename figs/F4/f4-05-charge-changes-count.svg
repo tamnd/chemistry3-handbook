@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="203.12pt" viewBox="0 0 311.12 203.12">
-<!-- figure f4-05-charge-changes-count from figs/F4/f4-05-charge-changes-count.py, function charge_changes_count; no label -->
-<metadata id="m3-figure">{"name": "f4-05-charge-changes-count", "source": "figs/F4/f4-05-charge-changes-count.py", "function": "charge_changes_count", "labels": [], "sha256": "43c2d6b6ece43f5ffdfa09446485af9ba166838aaf05c9e54b973ee5a4dffa42", "kind": "structure", "alt": "Three columns. Above are methane with four hydrogens, the ion CH3 with a plus and no lone pair, and the ion CH3 with a minus and one lone pair. Below is a corner with two lines in each case: without a charge it hides 2 hydrogens, with a plus 1, and with a minus 1."}</metadata>
+<!-- figure f4-05-charge-changes-count from figs/F4/f4-05-charge-changes-count.py, function charge_changes_count; fig:ske-charge -->
+<metadata id="m3-figure">{"name": "f4-05-charge-changes-count", "source": "figs/F4/f4-05-charge-changes-count.py", "function": "charge_changes_count", "labels": ["fig:ske-charge"], "sha256": "43c2d6b6ece43f5ffdfa09446485af9ba166838aaf05c9e54b973ee5a4dffa42", "kind": "structure", "alt": "Three columns. Above are methane with four hydrogens, the ion CH3 with a plus and no lone pair, and the ion CH3 with a minus and one lone pair. Below is a corner with two lines in each case: without a charge it hides 2 hydrogens, with a plus 1, and with a minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
-<!-- figure f4-05-branch-gallery from figs/F4/f4-05-branch-gallery.py, function branch_gallery; no label -->
-<metadata id="m3-figure">{"name": "f4-05-branch-gallery", "source": "figs/F4/f4-05-branch-gallery.py", "function": "branch_gallery", "labels": [], "sha256": "2b3ee930114163176bc2b42baddfa7fde54f40e57cd6c90c80f5e0481aad625f", "kind": "structure", "alt": "Butane, 2-methylpropane and 2,2,4-trimethylpentane, each as a skeleton and below it as a model with balls and sticks. Butane is a zigzag of three lines. 2-Methylpropane has three lines that meet in one point. Both are C4H10. 2,2,4-Trimethylpentane, C8H18, has a chain of five carbons, two branches on its second carbon and one on its fourth."}</metadata>
+<!-- figure f4-05-branch-gallery from figs/F4/f4-05-branch-gallery.py, function branch_gallery; fig:ske-branches -->
+<metadata id="m3-figure">{"name": "f4-05-branch-gallery", "source": "figs/F4/f4-05-branch-gallery.py", "function": "branch_gallery", "labels": ["fig:ske-branches"], "sha256": "11df3396a297d1f9d12e4df95c0225353fd7cb2ea58e098ba1c25bec64ca9c89", "kind": "structure", "alt": "Butane, 2-methylpropane and 2,2,4-trimethylpentane, each as a skeleton and below it as a model with balls and sticks. Butane is a zigzag of three lines. 2-Methylpropane has three lines that meet in one point. Both are C4H10. 2,2,4-Trimethylpentane, C8H18, has a chain of five carbons, two branches on its second carbon and one on its fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

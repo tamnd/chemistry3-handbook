@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
-<!-- figure f4-05-corners-and-ends from figs/F4/f4-05-corners-and-ends.py, function corners_and_ends; no label -->
-<metadata id="m3-figure">{"name": "f4-05-corners-and-ends", "source": "figs/F4/f4-05-corners-and-ends.py", "function": "corners_and_ends", "labels": [], "sha256": "591fcd6e5a1d6cbae679e415f77d89a2b873f20e510753770df050ebfe7d7018", "kind": "drawing", "alt": "Four skeletons above, and below the same four with a dot on each carbon. Ethane is one line with two ends: 2 carbons. Propane has two ends and one corner: 3 carbons. 2-Methylbutane has three ends and two corners: 5 carbons. Hexane has two ends and four corners: 6 carbons."}</metadata>
+<!-- figure f4-05-corners-and-ends from figs/F4/f4-05-corners-and-ends.py, function corners_and_ends; fig:ske-corners-ends -->
+<metadata id="m3-figure">{"name": "f4-05-corners-and-ends", "source": "figs/F4/f4-05-corners-and-ends.py", "function": "corners_and_ends", "labels": ["fig:ske-corners-ends"], "sha256": "9198f14862c91b12748669ac198e8d43dc06ca2e7e668c8664490db694da52fc", "kind": "drawing", "alt": "Four skeletons above, and below the same four with a dot on each carbon. Ethane is one line with two ends: 2 carbons. Propane has two ends and one corner: 3 carbons. 2-Methylbutane has three ends and two corners: 5 carbons. Hexane has two ends and four corners: 6 carbons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

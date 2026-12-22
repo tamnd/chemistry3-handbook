@@ -35,4 +35,4 @@ The answers are 4, 3 and 2; two; 24; about 109.5°.
 
 ## Predict
 
-Stearic acid is a white solid that melts at about 69 °C [@pubchem2026]. Its formula is $\ce{C18H36O2}$, so a molecule has 56 atoms, and it is one long chain without a ring. Suppose that you draw its skeleton as on the mug. How many carbons can you point at in the drawing, and how many letters do you need? Write down two numbers. The end of Section 5.1 has the answer.
+Stearic acid is a white solid that melts at about 69 °C [@pubchem2026]. Its formula is $\ce{C18H36O2}$, so a molecule has 56 atoms, and it is one long chain without a ring. Suppose that you draw its skeleton as on the mug. How many carbons can you point at in the drawing, and how many letters do you need? Write down two numbers. Section 5.1 has the answer.

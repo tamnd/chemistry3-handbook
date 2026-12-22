@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
-<!-- figure f4-05-six-ways from figs/F4/f4-05-six-ways.py, function six_ways; no label -->
-<metadata id="m3-figure">{"name": "f4-05-six-ways", "source": "figs/F4/f4-05-six-ways.py", "function": "six_ways", "labels": [], "sha256": "713f28cf187746cc7d5bcee99df7b767fe95c7a8cfe24d01347a1592c1530d03", "kind": "structure", "alt": "Caffeine in six ways. The molecular formula C8H10N4O2. All 24 atoms with letters and bonds. Letters for the atoms that are not hydrogen, with the hydrogens written beside them, as CH3. The skeleton: two rings of lines, four N and two O. A model with balls and sticks. A model with full balls that touch."}</metadata>
+<!-- figure f4-05-six-ways from figs/F4/f4-05-six-ways.py, function six_ways; fig:ske-six-ways -->
+<metadata id="m3-figure">{"name": "f4-05-six-ways", "source": "figs/F4/f4-05-six-ways.py", "function": "six_ways", "labels": ["fig:ske-six-ways"], "sha256": "713f28cf187746cc7d5bcee99df7b767fe95c7a8cfe24d01347a1592c1530d03", "kind": "structure", "alt": "Caffeine in six ways. The molecular formula C8H10N4O2. All 24 atoms with letters and bonds. Letters for the atoms that are not hydrogen, with the hydrogens written beside them, as CH3. The skeleton: two rings of lines, four N and two O. A model with balls and sticks. A model with full balls that touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

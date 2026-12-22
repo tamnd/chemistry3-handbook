@@ -20,7 +20,7 @@ Hexane from all letters to the skeleton. The second step takes the letters away 
 
 *First step: leave out the hydrogens on carbon, with their bonds.* Six letters C are left, with five lines between them. Nothing is lost. The second carbon has two lines, so it needs two hydrogens for its four bonds. The first carbon has one line, so it needs three.
 
-*Second step: leave out the letters C.* Now something is lost. The lines run together into one long line. It could be hexane, and it could just as well be a chain of ten.
+*Second step: leave out the letters C.* Now something is lost. The lines run together into one long line. It could be hexane, and it could also be a chain of ten.
 
 *Third step: bend the line at each carbon.* Each corner is a carbon, and each end is a carbon. Two ends and four corners make six. The drawing has no letter at all, and it says as much as the one with twenty.
 
@@ -85,13 +85,13 @@ Stearic acid with all its letters, and as a skeleton. In the upper drawing it is
 A skeleton is a map, but with two numbers it gives you a length. In a chain a bond between two carbons is about 1.53 Å long.
 
 ::: example ex:ske-zigzag (How long is the chain?)
-*Given.* A stretched chain of 18 carbons, bonds of 1.53 Å and angles of 109.5°, as in @fig:ske-chain-length.
+*Given.* A stretched chain of 18 carbons, bonds of 1.53 Å and angles of 109.47°, as in @fig:ske-chain-length.
 
-*One step.* A bond leans away from the direction of the chain. Half the angle at the carbon is 54.7°, so each bond goes $1.53 \times \sin 54.7^\circ = \qty{1.25}{\angstrom}$ forward.
+*One step.* A bond leans away from the direction of the chain. Half the angle at the carbon is 54.74°, so each bond goes $1.53 \times \sin 54.74^\circ = 1.249$, or about 1.25 Å, forward.
 
-*All steps.* Between 18 carbons there are 17 bonds. The first and the last carbon are $17 \times 1.249 = \qty{21.2}{\angstrom}$ apart, about 2 nm.
+*All steps.* Between 18 carbons there are 17 bonds. The first and the last carbon are $17 \times 1.249 = 21.2$ Å apart, about 2 nm.
 
-*Check.* If the chain were straight it would be $17 \times 1.53 = \qty{26.0}{\angstrom}$ long. The zigzag must be shorter, and it is.
+*Check.* If the chain were straight it would be $17 \times 1.53 = 26.0$ Å long. The zigzag must be shorter, and it is.
 :::
 
 ::: figure fig:ske-chain-length {fig=f4-05-chain-length width=1}
@@ -100,7 +100,7 @@ The chain of stearic acid on a scale in ångströms, with only its carbons drawn
 
 ## Six drawings of one molecule {#sec:ske-six}
 
-Back to the mug. In @fig:ske-six-ways you can take the letters away from caffeine step by step and bring the hidden atoms back. Watch the count under the drawing. The number of letters goes from 24 to 14 to 6. The number of atoms in the molecule does not move.
+Back to the mug. @fig:ske-six-ways has caffeine six times. Count the labels in the second, third and fourth drawing, with a group such as $\ce{CH3}$ as one label, and you get 24, 14 and 6. The number of atoms in the molecule does not move. If the figure moves on your screen, take the letters away step by step and bring the hidden atoms back.
 
 ::: figure fig:ske-six-ways {fig=f4-05-six-ways width=1 interactive=every-corner-counts}
 Caffeine in six kinds of drawing, and all six show the same 24 atoms. The skeleton is the fourth one.

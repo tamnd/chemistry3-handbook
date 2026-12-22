@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
-<!-- figure f4-05-stearic-both-ways from figs/F4/f4-05-stearic-both-ways.py, function stearic_both_ways; no label -->
-<metadata id="m3-figure">{"name": "f4-05-stearic-both-ways", "source": "figs/F4/f4-05-stearic-both-ways.py", "function": "stearic_both_ways", "labels": [], "sha256": "ed0b2f8a35513be9a70de7d610a4c196504555b1a7f2c351841f99edf3573b78", "kind": "structure", "alt": "Stearic acid, C18H36O2, twice. Above with a letter for each of its 56 atoms and 55 bonds. Below as a skeleton: a zigzag of 17 lines, with a double line to O and a line to OH at one end. It shows 20 atoms and 19 bonds."}</metadata>
+<!-- figure f4-05-stearic-both-ways from figs/F4/f4-05-stearic-both-ways.py, function stearic_both_ways; fig:ske-stearic -->
+<metadata id="m3-figure">{"name": "f4-05-stearic-both-ways", "source": "figs/F4/f4-05-stearic-both-ways.py", "function": "stearic_both_ways", "labels": ["fig:ske-stearic"], "sha256": "ce8c66059f18c2d3addf852450ad1acbd0100e93589a35ac1820215ef936df6e", "kind": "structure", "alt": "Stearic acid, C18H36O2, twice. Above with a letter for each of its 56 atoms and 55 bonds. Below as a skeleton: a zigzag of 17 lines, with a double line to O and a line to OH at one end. It shows 20 atoms and 19 bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

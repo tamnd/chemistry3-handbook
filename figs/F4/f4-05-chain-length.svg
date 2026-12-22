@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure f4-05-chain-length from figs/F4/f4-05-chain-length.py, function chain_length; no label -->
-<metadata id="m3-figure">{"name": "f4-05-chain-length", "source": "figs/F4/f4-05-chain-length.py", "function": "chain_length", "labels": [], "sha256": "300d1d70339027c5f3caeec820529db70c2970ad76d86a3fb80f032bb47099e7", "kind": "drawing", "alt": "A zigzag of 18 carbons over a ruler in angstroms. It starts at 0 and ends at 21.2. A larger drawing of two bonds shows how the step comes about: a bond of 1.53 angstroms and an angle of 109.5 degrees give a step of 1.25 angstroms along the chain."}</metadata>
+<!-- figure f4-05-chain-length from figs/F4/f4-05-chain-length.py, function chain_length; fig:ske-chain-length -->
+<metadata id="m3-figure">{"name": "f4-05-chain-length", "source": "figs/F4/f4-05-chain-length.py", "function": "chain_length", "labels": ["fig:ske-chain-length"], "sha256": "c5f1cb43edd1f0d53221cedeb7796989594dae676dfaeb5bcb906453896e942d", "kind": "drawing", "alt": "A zigzag of 18 carbons over a ruler in angstroms. It starts at 0 and ends at 21.2. A larger drawing of two bonds shows how the step comes about: a bond of 1.53 angstroms and an angle of 109.5 degrees give a step of 1.25 angstroms along the chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure f4-05-three-lines-one-h from figs/F4/f4-05-three-lines-one-h.py, function three_lines_one_h; no label -->
-<metadata id="m3-figure">{"name": "f4-05-three-lines-one-h", "source": "figs/F4/f4-05-three-lines-one-h.py", "function": "three_lines_one_h", "labels": [], "sha256": "3435cdc6790e4f735fc5bac851c13b3dd0154f4a95ceedd3b6bbd5d2ed99e00d", "kind": "drawing", "alt": "Four columns with a corner of a skeleton, the hydrogens in a second colour. One line: 3 hydrogens. Two lines: 2. Three lines: 1. Four lines: 0. The lower row has corners with a double line, which counts as two: with the double line on its own 2 hydrogens, with one line more 1, with two lines more 0."}</metadata>
+<!-- figure f4-05-three-lines-one-h from figs/F4/f4-05-three-lines-one-h.py, function three_lines_one_h; fig:ske-lines-give-h -->
+<metadata id="m3-figure">{"name": "f4-05-three-lines-one-h", "source": "figs/F4/f4-05-three-lines-one-h.py", "function": "three_lines_one_h", "labels": ["fig:ske-lines-give-h"], "sha256": "3435cdc6790e4f735fc5bac851c13b3dd0154f4a95ceedd3b6bbd5d2ed99e00d", "kind": "drawing", "alt": "Four columns with a corner of a skeleton, the hydrogens in a second colour. One line: 3 hydrogens. Two lines: 2. Three lines: 1. Four lines: 0. The lower row has corners with a double line, which counts as two: with the double line on its own 2 hydrogens, with one line more 1, with two lines more 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

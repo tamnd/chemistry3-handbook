@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="170.72pt" viewBox="0 0 311.12 170.72">
-<!-- figure f4-05-count-by-colour from figs/F4/f4-05-count-by-colour.py, function count_by_colour; no label -->
-<metadata id="m3-figure">{"name": "f4-05-count-by-colour", "source": "figs/F4/f4-05-count-by-colour.py", "function": "count_by_colour", "labels": [], "sha256": "b65eda8827b7074ed0815726466d9cb4eab90d090e00950150e0c0e1b32ed069", "kind": "structure", "alt": "The skeleton of caffeine with a disc on each carbon. The number in the disc is the count of its hidden hydrogens. The three ends have a 3, one corner of the small ring has a 1, and the four other corners have a 0. Beside it the sum: 3 times 3, 1 times 1 and 4 times 0 is 10."}</metadata>
+<!-- figure f4-05-count-by-colour from figs/F4/f4-05-count-by-colour.py, function count_by_colour; fig:ske-count-hidden -->
+<metadata id="m3-figure">{"name": "f4-05-count-by-colour", "source": "figs/F4/f4-05-count-by-colour.py", "function": "count_by_colour", "labels": ["fig:ske-count-hidden"], "sha256": "b65eda8827b7074ed0815726466d9cb4eab90d090e00950150e0c0e1b32ed069", "kind": "structure", "alt": "The skeleton of caffeine with a disc on each carbon. The number in the disc is the count of its hidden hydrogens. The three ends have a 3, one corner of the small ring has a 1, and the four other corners have a 0. Beside it the sum: 3 times 3, 1 times 1 and 4 times 0 is 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

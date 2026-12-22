@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="123.92pt" viewBox="0 0 311.12 123.92">
-<!-- figure f4-05-end-or-hydrogen from figs/F4/f4-05-end-or-hydrogen.py, function end_or_hydrogen; no label -->
-<metadata id="m3-figure">{"name": "f4-05-end-or-hydrogen", "source": "figs/F4/f4-05-end-or-hydrogen.py", "function": "end_or_hydrogen", "labels": [], "sha256": "b00394474288b3de49b96163a9f7f52469b38caf16f893865f9ddf7ef3530859", "kind": "drawing", "alt": "One skeleton of three lines, read in two ways. Right: CH3, CH2, CH2, CH3, which is butane, C4H10. Wrong: H, CH2, CH2, H, as if the two ends were hydrogens, which gives C2H6 and is a different substance."}</metadata>
+<!-- figure f4-05-end-or-hydrogen from figs/F4/f4-05-end-or-hydrogen.py, function end_or_hydrogen; fig:ske-end-or-hydrogen -->
+<metadata id="m3-figure">{"name": "f4-05-end-or-hydrogen", "source": "figs/F4/f4-05-end-or-hydrogen.py", "function": "end_or_hydrogen", "labels": ["fig:ske-end-or-hydrogen"], "sha256": "9489519485cecc6f0807e56a0649c542d38a414ad19585d1ba83efe056f93a36", "kind": "drawing", "alt": "One skeleton of three lines, read in two ways. Right: CH3, CH2, CH2, CH3, which is butane, C4H10. Wrong: H, CH2, CH2, H, as if the two ends were hydrogens, which gives C2H6 and is a different substance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

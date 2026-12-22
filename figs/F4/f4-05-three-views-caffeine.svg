@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="134.55pt" viewBox="0 0 378.07 134.55">
-<!-- figure f4-05-three-views-caffeine from figs/F4/f4-05-three-views-caffeine.py, function three_views_caffeine; no label -->
-<metadata id="m3-figure">{"name": "f4-05-three-views-caffeine", "source": "figs/F4/f4-05-three-views-caffeine.py", "function": "three_views_caffeine", "labels": [], "sha256": "80de9aa48cc0035528268e16db57ea3b0cdd5ca7fbecfcf338048d9dcf19f653", "kind": "three-views", "alt": "Three views of caffeine. What you see: a small heap of white needles on a dish. What the particles do: a model of one molecule from above, with two rings, and the same model from its edge, where it is flat. What the symbols say: the skeleton of caffeine, with lines, four letters N and two letters O."}</metadata>
+<!-- figure f4-05-three-views-caffeine from figs/F4/f4-05-three-views-caffeine.py, function three_views_caffeine; fig:ske-three-views -->
+<metadata id="m3-figure">{"name": "f4-05-three-views-caffeine", "source": "figs/F4/f4-05-three-views-caffeine.py", "function": "three_views_caffeine", "labels": ["fig:ske-three-views"], "sha256": "d322961ae6f6a247294251f5096bd1e6470cdb721a7420e8b2e3323a9a7c0dbc", "kind": "three-views", "alt": "Three views of caffeine. What you see: a small heap of white needles on a dish. What the particles do: a model of one molecule from above, with two rings, and the same model from its edge, where it is flat. What the symbols say: the skeleton of caffeine, with lines, four letters N and two letters O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.38pt" height="200.96pt" viewBox="0 0 382.38 200.96">
-<!-- figure f4-05-three-steps from figs/F4/f4-05-three-steps.py, function three_steps; no label -->
-<metadata id="m3-figure">{"name": "f4-05-three-steps", "source": "figs/F4/f4-05-three-steps.py", "function": "three_steps", "labels": [], "sha256": "cb38a1992b5712240a7b18ba08169d07a3121d3baa65c766442520fb630c5535", "kind": "structure", "alt": "Hexane, C6H14, drawn four times. First with 6 letters C and 14 letters H. Step 1 leaves out the hydrogens, and a straight chain of six letters C stays. Step 2 leaves out the letters C, and one straight line stays, in which nobody can count. Step 3 bends the line at each carbon: a zigzag with two ends and four corners."}</metadata>
+<!-- figure f4-05-three-steps from figs/F4/f4-05-three-steps.py, function three_steps; fig:ske-three-steps -->
+<metadata id="m3-figure">{"name": "f4-05-three-steps", "source": "figs/F4/f4-05-three-steps.py", "function": "three_steps", "labels": ["fig:ske-three-steps"], "sha256": "69286255b1c3b31eec5459093c55ae175acfa4f4746e155bfe31d135e066dd1d", "kind": "structure", "alt": "Hexane, C6H14, drawn four times. First with 6 letters C and 14 letters H. Step 1 leaves out the hydrogens, and a straight chain of six letters C stays. Step 2 leaves out the letters C, and one straight line stays, in which nobody can count. Step 3 bends the line at each carbon: a zigzag with two ends and four corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
