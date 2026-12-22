@@ -54,7 +54,7 @@ The letter p has a job of its own. It means "take the logarithm and turn the sig
 Now you have what you need for the cross that you drew at the start of the chapter.
 
 ::: example ex:lgs-mix (Where is your cross?)
-Equal volumes of a solution of pH 3 and one of pH 5 are mixed. What is the pH? Take one litre of each. The rule about logarithms of sums, or rather the lack of it, says: go back to the ions, add there, and return.
+Equal volumes of a solution of pH 3 and one of pH 5 are mixed. What is the pH? On paper, take one litre of each. The rule about logarithms of sums, or rather the lack of it, says: go back to the ions, add there, and return.
 
 *Count the ions.*
 $$ n_1 = \qty{1e-3}{mol/L} \times \qty{1}{L} = \qty{1.00e-3}{mol}, \qquad n_2 = \qty{1e-5}{mol/L} \times \qty{1}{L} = \qty{0.01e-3}{mol}. $$

@@ -14,7 +14,7 @@ assert near(SUMS[0], 224, 0) and near(SUMS[1], 644, 0)
 @figure("f3-09-squares-on-a-line", size=(FULL, 2.6), panels=2, cols=2, kind="graph",
         alt="Five points and a line, two times. Each point has a square whose side is its vertical distance from the line. "
             "Left, with the slope 1.45, all five squares are small and their areas add to 224. Right, with the slope "
-            "1.65, the squares at both ends are large and the sum is 644.")
+            "1.65, the square of the last point is very large and the sum is 644.")
 def squares_on_a_line(*cs):
     for c, b, s in zip(cs, BEST, SUMS, strict=True):
         f = frame(c, (0, 185), (0, 260), (0, 0, 6.0, 4.6), x="x", y="y", xticks=(0, 40, 80, 120, 160),

@@ -1,0 +1,39 @@
+# F3, chapter 1. A mass slides along the line, and a scale that shows whole grams rounds it. The still picture is
+# figs/F3/f3-01-scale-through-a-lens.py.
+inputs:
+  - key: m
+    label: {en: "Mass on the pan", vi: "Khối lượng trên đĩa cân"}
+    unit: "g"
+    min: 7
+    max: 9
+    step: 0.02
+    start: 7.52
+readout:
+  - key: shown
+    label: {en: "Display", vi: "Số hiện trên cân"}
+    unit: "g"
+    digits: 0
+  - key: error
+    label: {en: "Display minus mass", vi: "Số hiện trừ khối lượng"}
+    unit: "g"
+    digits: 2
+say:
+  near:
+    en: "The display is close to the mass here. The scale itself does not tell you so."
+    vi: "Ở đây số hiện gần với khối lượng. Nhưng bản thân cái cân không cho bạn biết điều đó."
+  far:
+    en: "The display is off by more than 0.29 g, the standard uncertainty."
+    vi: "Số hiện lệch hơn 0,29 g, tức là hơn độ không đảm bảo đo chuẩn."
+  edge:
+    en: "Almost half a gram off. One small push more, and the display jumps."
+    vi: "Lệch gần nửa gam. Chỉ cần đẩy thêm một chút là số hiện nhảy."
+# By hand: 7.52 rounds to 8, and 8 - 7.52 = 0.48. 7.48 rounds to 7, and 7 - 7.48 = -0.48. 8.2 rounds to 8, and the error is -0.2.
+checks:
+  - in: {m: 7.52}
+    out: {shown: 8, error: 0.48, say: edge}
+  - in: {m: 7.48}
+    out: {shown: 7, error: -0.48, say: edge}
+  - in: {m: 8.2}
+    out: {shown: 8, error: -0.2, say: near}
+  - in: {m: 8.4}
+    out: {shown: 8, error: -0.4, say: far}

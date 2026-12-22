@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="149.69pt" viewBox="0 0 373.62 149.69">
 <!-- figure p1-14-hydrogen-bond-parts from figs/P1/p1-14-hydrogen-bond-parts.py, function parts; fig:sti-hydrogen-bond-parts -->
-<metadata id="m3-figure">{"name": "p1-14-hydrogen-bond-parts", "source": "figs/P1/p1-14-hydrogen-bond-parts.py", "function": "parts", "labels": ["fig:sti-hydrogen-bond-parts"], "sha256": "ee49a6ce900b8e429c6904965748a11ed3846cca30376db4b967488fa9b90b75", "kind": "molecule-3d", "alt": "Two water molecules side by side. A hydrogen of the left one points straight at the oxygen of the right one. It meets a bump there, a lone pair. A dashed line marks the hydrogen bond, and the distance from oxygen to oxygen is 277 picometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-hydrogen-bond-parts", "source": "figs/P1/p1-14-hydrogen-bond-parts.py", "function": "parts", "labels": ["fig:sti-hydrogen-bond-parts"], "sha256": "5d1e222dd2097fb26de1866c758485e60e32981e1a8b57ee0e41a1dbcf878bd3", "kind": "molecule-3d", "alt": "Two water molecules side by side. A hydrogen of the left one points straight at the oxygen of the right one. It meets a bump there, a lone pair. A dashed line marks the hydrogen bond, and the distance from oxygen to oxygen is 277 picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

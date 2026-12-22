@@ -31,6 +31,12 @@ Vinegar in three views. The box is not to scale: in vinegar there are 218 whole 
 | $h \approx \sqrt{K_\mathrm{a} c}$ | @eq:pro-short | $c$ far above $K_\mathrm{a}$, and $h$ far above $10^{-7}$ |
 | $\dfrac{[\ce{HCO3-}]}{[\ce{CO2}]} = \dfrac{K_\mathrm{a1}}{h}$ | @eq:pro-share | each pair of an acid and its base, with its own $K_\mathrm{a}$ |
 
+Which formula do you need for the pH of an acid? @fig:pro-which-formula asks two questions, and then you know.
+
+::: figure fig:pro-which-formula {fig=p2-08-which-formula width=1}
+The way to the pH of one acid with one proton in water. For the short formula $h$ must also be far above $10^{-7}$, or the ions of the water count.
+:::
+
 These are of different kinds. The pH and the acid constant are definitions. That $K_\mathrm{w}$ and $K_\mathrm{a}$ stay the same when the concentrations change is the law of Chapter 5, tested by experiment. The equation of the weak acid follows from it by algebra. And the rules about structure are a guide: they give a reason and an order, and no number.
 
 ## Symbols

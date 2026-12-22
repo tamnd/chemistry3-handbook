@@ -1,7 +1,7 @@
 title: A Line through Points
 budget: 42
-concepts: [least-squares, residual]
-figures: [f3-09-opening, f3-09-clock-points, f3-09-three-lines, f3-09-why-vertical, f3-09-squares-on-a-line, f3-09-sum-against-slope, f3-09-move-to-the-middle, f3-09-rectangles-and-squares, f3-09-through-the-mean-point, f3-09-many-lines, f3-09-votes-of-the-points, f3-09-constant-far-away, f3-09-slope-with-bar, f3-09-order-interval, f3-09-sheet-linest, f3-09-anscombe-four, f3-09-anscombe-rest, f3-09-residuals-four-shapes, f3-09-clock-residuals, f3-09-line-to-residual, f3-09-residuals-in-order]
+concepts: [least-squares, residual, coefficient-of-determination]
+figures: [f3-09-opening, f3-09-clock-points, f3-09-three-lines, f3-09-why-vertical, f3-09-squares-on-a-line, f3-09-sum-against-slope, f3-09-move-to-the-middle, f3-09-rectangles-and-squares, f3-09-through-the-mean-point, f3-09-many-lines, f3-09-votes-of-the-points, f3-09-constant-far-away, f3-09-slope-with-bar, f3-09-order-interval, f3-09-sheet-linest, f3-09-anscombe-four, f3-09-anscombe-rest, f3-09-residuals-four-shapes, f3-09-clock-residuals, f3-09-line-to-residual, f3-09-residuals-in-order, f3-09-three-views-line, f3-09-sulfur-dioxide-line, f3-09-read-back, f3-09-read-back-trumpet, f3-09-more-standards-or-more-readings, f3-09-total-and-rest, f3-09-good-r-bad-line, f3-09-same-line-other-range, f3-09-where-to-put-ten, f3-09-ends-hide-a-curve, f3-09-unequal-votes]
 sims: []
 data: [tn1900-so2]
 sources: [possolo2015, kerr2019, casey2015, nistnorris, nisteda2012, anscombe1973, bates1954]

@@ -13,6 +13,12 @@ $$ S = S^\circ - R \ln\frac{p}{\qty{1}{bar}}. $$ {#eq:far-entropy-pressure}
 Below 1 bar the logarithm is negative, and $S$ is larger than $S^\circ$. The enthalpy of an ideal gas does not care about the room, because its molecules do not attract each other. With $G = H - TS$ we get
 $$ G = G^\circ + RT \ln\frac{p}{\qty{1}{bar}}. $$ {#eq:far-gibbs-pressure}
 
+@fig:far-gibbs-and-room draws this for 25 °C. Each factor of ten in the pressure is one step of the same height, 5.7 kJ/mol. On paper the line has no lower end. The first molecules in an empty tube stand far to the left on it, and so they are far down.
+
+::: figure fig:far-gibbs-and-room {fig=p2-05-gibbs-and-room width=0.8}
+The Gibbs energy of one mole of a gas at 25 °C, less its value at 1 bar. The scale of the pressure goes in factors of ten.
+:::
+
 In a mixture each gas has the vessel for itself, as if the others were not there. So $p$ is its partial pressure. For a dissolved substance the count is the same: more water means more places, and $p/(\qty{1}{bar})$ becomes $c/(\qty{1}{mol/L})$. A pure solid or liquid has nothing to spread into. A bigger piece has more moles, but each mole of it has the same $G$. So it gets no logarithm.
 
 ## The equation of the chapter {#sec:far-equation}
@@ -28,7 +34,13 @@ While $\Delta G$ is negative, the reaction goes on to the right. When it is posi
 $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#eq:far-gibbs-constant}
 :::
 
-This answers two old questions. Section 5.2 took the odd form of $Q_\mathrm{r}$, with its product and its powers, from experiments. Now you see where it comes from. Each molecule counts its places, logarithms add up, and the coefficients become powers. And Section 4.5 asked what the small circle hides. It hides the term $RT\ln Q_\mathrm{r}$, which is zero only if all substances are at 1 bar or 1 mol/L.
+@fig:far-downhill-line is the line @eq:far-gibbs-quotient for the brown gas. Find $K$ on it: it is the place where the line goes through zero.
+
+::: figure fig:far-downhill-line {fig=p2-05-downhill-line width=0.8}
+The change of the Gibbs energy for the splitting of $\ce{N2O4}$ at 25 °C, for each quotient. The two coloured dots are the mixtures of @ex:far-which-way. At a quotient of 1 the value is $\Delta G^\circ$.
+:::
+
+The equation answers two old questions. Section 5.2 took the odd form of $Q_\mathrm{r}$, with its product and its powers, from experiments. Now you see where it comes from. Each molecule counts its places, logarithms add up, and the coefficients become powers. And Section 4.5 asked what the small circle hides. It hides the term $RT\ln Q_\mathrm{r}$, which is zero only if all substances are at 1 bar or 1 mol/L.
 
 ::: example ex:far-n2o4 (The brown gas from a table)
 For the reaction
@@ -86,7 +98,11 @@ If the two gases come in equal amounts, the ratio of $\ce{CO2}$ to $\ce{CO}$ at 
 $$ \ce{H2O(l) <=> H2O(g)} $$
 the table gives $\Delta G^\circ = \qty{8.56}{kJ/mol}$, and $K = 0.032$. So water and vapour are at rest with each other at 0.032 bar, and the measured value is 3.17 kPa [@iapws1992]. When the weather report says 50 percent humidity, the air has half of that, 0.016 bar. Then
 $$ \Delta G = \qty{8.56}{kJ/mol} + \qty{2.479}{kJ/mol} \times \ln 0.016 = \qty{-1.7}{kJ/mol}. $$
-Negative, so the towel dries. At 100 percent $\Delta G$ is zero, and it stays wet for ever. Above 100 percent the sign turns, and there is dew on the grass.
+Negative, so the towel dries. At 100 percent $\Delta G$ is zero, and it stays wet for ever. Above 100 percent the sign turns, and there is dew on the grass. @fig:far-wet-towel has the whole range of the weather.
+
+::: figure fig:far-wet-towel {fig=p2-05-wet-towel width=0.8}
+The change of the Gibbs energy when one mole of water goes from the towel into the air at 25 °C. The drier the air, the further it is downhill.
+:::
 
 ## The valley {#sec:far-valley}
 

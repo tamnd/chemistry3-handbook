@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-06-two-exchanges from figs/F4/f4-06-two-exchanges.py, function two_exchanges; fig:dep-two -->
-<metadata id="m3-figure">{"name": "f4-06-two-exchanges", "source": "figs/F4/f4-06-two-exchanges.py", "function": "two_exchanges", "labels": ["fig:dep-two"], "sha256": "20851e0feeeec660495ae01c3890db77f0f83d00493c86925253337925dd0055", "kind": "structure", "alt": "Three drawings in a row. L-alanine. After an exchange of NH2 and H, its mirror image. After an exchange of CH3 and COOH too, L-alanine again, seen from behind."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-two-exchanges", "source": "figs/F4/f4-06-two-exchanges.py", "function": "two_exchanges", "labels": ["fig:dep-two"], "sha256": "996242195493670081ab92a9b93cafa0fd56372822beb4577ec3702a96f44b6c", "kind": "structure", "alt": "Three drawings in a row. L-alanine. After an exchange of NH2 and H, its mirror image. After an exchange of CH3 and COOH too, L-alanine again, seen from behind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

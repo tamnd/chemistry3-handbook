@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.24pt" height="161.84pt" viewBox="0 0 376.24 161.84">
 <!-- figure f3-09-through-the-mean-point from figs/F3/f3-09-through-the-mean-point.py, function through_the_mean_point; fig:fit-through-the-mean-point -->
-<metadata id="m3-figure">{"name": "f3-09-through-the-mean-point", "source": "figs/F3/f3-09-through-the-mean-point.py", "function": "through_the_mean_point", "labels": ["fig:fit-through-the-mean-point"], "sha256": "94c36d8c8a70a51047abacf9599c05bb66416fec5e8c1d23b72380f663a8abc1", "kind": "graph", "alt": "Two graphs of the five points with the best line dashed. Left the third point, near the middle, has moved up by 40 seconds: the new line is a little higher and nearly parallel. Right the last point has moved up by 40: the new line is clearly steeper. A cross marks the mean point, and it lies on every line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-through-the-mean-point", "source": "figs/F3/f3-09-through-the-mean-point.py", "function": "through_the_mean_point", "labels": ["fig:fit-through-the-mean-point"], "sha256": "bf62f6d8682a15c234789e43eae584156a53f8fe2a97dd75799780d9a7740d6a", "kind": "graph", "alt": "Two graphs of the five points with the best line dashed. Left the third point, near the middle, has moved up by 40 seconds: the new line is a little higher and nearly parallel. Right the last point has moved up by 40: the new line is clearly steeper. A cross marks the mean point, and it lies on every line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

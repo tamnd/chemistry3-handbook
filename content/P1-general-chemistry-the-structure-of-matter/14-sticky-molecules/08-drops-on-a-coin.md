@@ -27,7 +27,7 @@ So a liquid with a cheap surface makes small drops. That is why it is no good to
 Two places where the skin holds a weight. (a) The pull around the neck carries the drop. (b) A cut through the dome. The weight of the liquid presses to the side, and the surface on top pulls it back.
 :::
 
-::: lab lab:sti-drops-on-a-coin (Drops on a coin) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="coin 3 pieces, water, vegetable-oil 10 mL, rubbing-alcohol 10 mL 70 %, syringe 3 pieces, safety-glasses 2 pieces"}
+::: lab lab:sti-drops-on-a-coin (Drops on a coin) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="coin 3 pieces, water, vegetable-oil 10 mL, rubbing-alcohol 10 mL 70 %, syringe 3 pieces, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
 You work with an adult. One of you lets the drops fall, and the other one counts and writes. Read the safety box to its end first.
 

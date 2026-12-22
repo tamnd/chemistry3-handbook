@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure f4-07-one-can from figs/F4/f4-07-one-can.py, function one_can; fig:arr-one-can -->
-<metadata id="m3-figure">{"name": "f4-07-one-can", "source": "figs/F4/f4-07-one-can.py", "function": "one_can", "labels": ["fig:arr-one-can"], "sha256": "fac95d71a40487505fbdbbeae7ce4fa7c8a06ae489a15cd8a6ae6a3957302e6a", "kind": "drawing", "alt": "On the left a circle and a rectangle with a two-headed arrow between them. On the right a can, which looks like a circle from above and like a rectangle from the side."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-one-can", "source": "figs/F4/f4-07-one-can.py", "function": "one_can", "labels": ["fig:arr-one-can"], "sha256": "b71dcc2001743e7a442ee77976061e766648e4ca5c30de5dc58777803ae8d45d", "kind": "drawing", "alt": "On the left a circle and a rectangle with a two-headed arrow between them. On the right a can, which looks like a circle from above and like a rectangle from the side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

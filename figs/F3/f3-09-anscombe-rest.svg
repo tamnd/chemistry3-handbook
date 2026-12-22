@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="119.76pt" viewBox="0 0 377.97 119.76">
 <!-- figure f3-09-anscombe-rest from figs/F3/f3-09-anscombe-rest.py, function anscombe_rest; fig:fit-anscombe-rest -->
-<metadata id="m3-figure">{"name": "f3-09-anscombe-rest", "source": "figs/F3/f3-09-anscombe-rest.py", "function": "anscombe_rest", "labels": ["fig:fit-anscombe-rest"], "sha256": "99f61c02fc5e71d4d9ace044af31d7d6363d928ce7ed42c2b556a7531fd1b543", "kind": "graph", "alt": "Three graphs of residuals against x. Set 1: points above and below zero in no order. Set 2: a clean arch, below zero at both ends and above zero in the middle. Set 3: ten points on a falling line and one far above, at 3.2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-anscombe-rest", "source": "figs/F3/f3-09-anscombe-rest.py", "function": "anscombe_rest", "labels": ["fig:fit-anscombe-rest"], "sha256": "7886800b4c6f9c18ec8ee415ad15ed908aba9e5c490c6ffebd4f8183bbff30ae", "kind": "graph", "alt": "Three graphs of residuals against x. Set 1: points above and below zero in no order. Set 2: a clean arch, below zero at both ends and above zero in the middle. Set 3: ten points on a falling line and one far above, at 3.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

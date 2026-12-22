@@ -64,7 +64,7 @@ The first idea is to take the surplus out with a dropper until the level is righ
 Water passed the ring, and the flask was mixed. (a) The solution has too much water in it. (b) After some of it was taken out, the level is right. Each millilitre still has too little salt in it.
 :::
 
-There are two honest ways out. The usual one is to pour it away, wash the flask and start again. It costs 2.19 g of salt and twenty minutes, and that is cheap.
+There are two honest ways out. The usual one is to start again with a clean flask. Salt water may go into the sink, and anything else goes into its waste vessel. It costs 2.19 g of salt and twenty minutes, and that is cheap.
 
 The other one is for a solid that is rare. Put a fine mark on the neck where the liquid stands now. Mix, and use the solution later. When the flask is empty and washed, fill it with water up to your mark, and find out how much that is, for instance on a balance. If it is 100.45 mL, divide the amount by 100.45 mL. You did not get the round number that you wanted, and you do know the number that you have. This is the same lesson as at the balance: it has to be known, and it does not have to be round.
 

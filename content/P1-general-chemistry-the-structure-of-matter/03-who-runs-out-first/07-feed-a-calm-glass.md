@@ -10,7 +10,7 @@ At the start of this chapter you voted on two calm glasses. One more spoon of po
 
 Write your prediction before you start. The loss of mass stops growing at about ______ g of acid. At the end cup 1 needs ______, and cup 5 needs ______.
 
-::: lab lab:lim-soda-and-acid (Five cups with the same soda) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="baking-soda 12 g, citric-acid 9 g 7 %, water, safety-glasses 2 pieces, gloves 4 pieces"}
+::: lab lab:lim-soda-and-acid (Five cups with the same soda) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="baking-soda 12 g, citric-acid 9 g 7 %, water, safety-glasses 2 pieces, gloves 4 pieces, pocket-scale 1 piece"}
 
 You need the two powders, water, five wide and light plastic cups of half a litre, a pocket scale that shows 0.01 g, a light plate, paper and a pen. A cup of glass is too heavy for most pocket scales. The lab takes about an hour.
 

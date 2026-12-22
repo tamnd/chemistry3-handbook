@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.22pt" height="93.57pt" viewBox="0 0 376.22 93.57">
 <!-- figure f1-02-k-and-energy from figs/F1/f1-02-k-and-energy.py, function k_and_energy; fig:lgs-k-and-energy -->
-<metadata id="m3-figure">{"name": "f1-02-k-and-energy", "source": "figs/F1/f1-02-k-and-energy.py", "function": "k_and_energy", "labels": ["fig:lgs-k-and-energy"], "sha256": "57a8468d6bb8380aad06bdd50978b863f4c2733801eaca8405e004bdabce8899", "kind": "graph", "alt": "Two rulers, one above the other. The upper has the energy from plus 20 to minus 50 kilojoules per mole, and the lower has K from ten to the minus 3 to ten to the 8. Dashed lines join minus 20 with 3,200, minus 40 with ten million, and 0 with 1."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-k-and-energy", "source": "figs/F1/f1-02-k-and-energy.py", "function": "k_and_energy", "labels": ["fig:lgs-k-and-energy"], "sha256": "fa9a2b2cc6056046c8c1827a6824b0bdb27a79e5f4c579124e70b03ca1a194e7", "kind": "graph", "alt": "Two rulers, one above the other. The upper has the energy from plus 20 to minus 50 kilojoules per mole, and the lower has K from ten to the minus 3 to ten to the 8. Dashed lines join minus 20 with 3,200, minus 40 with ten million, and 0 with 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

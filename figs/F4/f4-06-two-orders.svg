@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="181.52pt" viewBox="0 0 311.12 181.52">
 <!-- figure f4-06-two-orders from figs/F4/f4-06-two-orders.py, function two_orders; fig:dep-orders -->
-<metadata id="m3-figure">{"name": "f4-06-two-orders", "source": "figs/F4/f4-06-two-orders.py", "function": "two_orders", "labels": ["fig:dep-orders"], "sha256": "918e14c9ad0f1af11b4ca05dc8ab8829258a98b5e265fea1b1c07c157e06b2b2", "kind": "drawing", "alt": "Two clay models from the side of the black ball, which is in front. In the first the balls blue, red and white follow each other against the clock. In the second they follow each other with the clock."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-two-orders", "source": "figs/F4/f4-06-two-orders.py", "function": "two_orders", "labels": ["fig:dep-orders"], "sha256": "cbb677b8547ffc1d07dce1b95bf137a01c9d343e665c69839343c7522dfe743d", "kind": "drawing", "alt": "Two clay models from the side of the black ball, which is in front. In the first the balls blue, red and white follow each other against the clock. In the second they follow each other with the clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

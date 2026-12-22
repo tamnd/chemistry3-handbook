@@ -1,0 +1,10 @@
+key: thompson2008
+type: report
+authors: [Ambler Thompson, Barry N. Taylor]
+title: Guide for the Use of the International System of Units (SI)
+publisher: National Institute of Standards and Technology
+number: Special Publication 811
+year: 2008
+doi: 10.6028/NIST.SP.811e2008
+open: true
+note: The rules of NIST for writing values with units, and in Appendix B a long list of factors between units. A factor in bold type is exact, as 2.54 for the centimetres in an inch.

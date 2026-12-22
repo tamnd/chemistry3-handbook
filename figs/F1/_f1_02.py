@@ -107,3 +107,72 @@ assert round(math.exp(-K_RADON), 4) == 0.8342 and round(math.exp(-10 * K_RADON),
 assert round(3 / lg(2), 2) == 9.97 and round(3 / lg(2) * RADON, 1) == 38.1
 assert [round((1 + 1 / n) ** n, 4) for n in (1, 2, 12, 365)] == [2, 2.25, 2.6130, 2.7146]
 assert round((1 + 1e-6) ** 1e6, 5) == 2.71828 and round(math.log(10), 6) == 2.302585
+
+
+# ------------------------------------------------------------------------------- straight lines from curves
+def log_lines(c, f, lo, hi, axis="y"):
+    """The thin lines of logarithmic paper between the powers of ten from 10^lo to 10^hi, on a frame whose axis is a decimal logarithm."""
+    (x0, x1), (y0, y1) = f.xr, f.yr
+    for k in range(lo, hi):
+        for m in range(2, 10):
+            s = k + lg(m)
+            c.segment(*((f(x0, s), f(x1, s)) if axis == "y" else (f(s, y0), f(s, y1))), color="light", width=0.45, layer=0)
+
+
+def line_of(xs, ys):
+    """The slope and the height at 0 of the best line, the uncertainty of the slope, and what is left of each point."""
+    n = len(xs)
+    mx, my = sum(xs) / n, sum(ys) / n
+    wide = sum((x - mx) ** 2 for x in xs)
+    m = sum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=True)) / wide
+    rest = [y - my - m * (x - mx) for x, y in zip(xs, ys, strict=True)]
+    return m, my - m * mx, math.sqrt(sum(d * d for d in rest) / (n - 2) / wide), rest
+
+
+assert [round(100 * 10 ** (-t / 10), 1) for t in (0, 2, 4, 6, 8, 10)] == [100, 63.1, 39.8, 25.1, 15.8, 10.0]
+assert round(math.log(101 / 100), 2) == 0.01 and round(math.log(3 / 2), 2) == 0.41 and round(math.log(1000), 1) == 6.9
+
+# The vapour pressure of water in Pa from the formula of iapws1992 (data/P2/iapws-ice-water).
+T_C, P_C = 647.096, 22.064e6
+WAGNER = ((-7.85951783, 1), (1.84408259, 1.5), (-11.7866497, 3), (22.6807411, 3.5), (-15.9618719, 4), (1.80122502, 7.5))
+
+
+def vapour(t):
+    return P_C * math.exp(T_C / t * sum(a * (1 - t / T_C) ** x for a, x in WAGNER))
+
+
+WARM = (20, 25, 40, 60, 80, 100)                       # °C
+INVERSE = [1000 / (t + 273.15) for t in WARM]          # 1000 K/T
+LN_P = [math.log(round(vapour(t + 273.15))) for t in WARM]            # from the whole pascals of the table in the text
+assert [round(vapour(t + 273.15)) for t in WARM] == [2339, 3170, 7385, 19947, 47416, 101418]
+assert [round(x, 4) for x in INVERSE] == [3.4112, 3.3540, 3.1934, 3.0017, 2.8317, 2.6799]
+assert [round(y, 4) for y in LN_P] == [7.7575, 8.0615, 8.9072, 9.9008, 10.7667, 11.5270]
+V_SLOPE, V_HEIGHT, _, V_REST = line_of(INVERSE, LN_P)
+R_GAS = 8.314462618e-3                                 # kJ/(mol K)
+assert round(1000 * V_SLOPE, -1) == -5160 and round(-1000 * V_SLOPE * R_GAS, 1) == 42.9
+assert round(1000 * (11.5270 - 7.7575) / (2.6799 - 3.4112)) == -5155            # with the digits that the table prints
+assert [round(d, 3) for d in V_REST] == [-0.013, -0.004, 0.012, 0.017, 0.006, -0.017]
+PAIRS = [1000 * R_GAS * (b - a) / (x - y) for a, b, x, y in zip(LN_P, LN_P[1:], INVERSE, INVERSE[1:], strict=False)]
+assert round(PAIRS[0], 1) == 44.2 and round(PAIRS[-1], 1) == 41.7 and round(vapour(373.15) / vapour(293.15)) == 43
+
+
+# ------------------------------------------------------------------------------- the emanation of 1900 (data/F1/rutherford-1900)
+THORON = 55.8                                          # s, the half-life of radon-220 (lnhb)
+LEAK = 0.006                                           # the rest current that the lab tries
+
+
+def emanation():
+    """The times in s and the currents of Table III."""
+    from chb.figlib import physics as ph
+    t = ph.read_table("data/F1/rutherford-1900/extract/run.csv")
+    ts, cs = [float(x) for x in t["t_s"]], [float(x) for x in t["current"]]
+    m, _, u, rest = line_of(ts, [math.log(x) for x in cs])
+    half = math.log(2) / -m
+    assert round(half, 1) == 60.6 and round(half * u / -m, 1) == 2.2 and round(-m, 5) == 0.01145 and round(u, 5) == 0.00042
+    assert 0.2 < max(abs(d) for d in rest) < 0.25
+    m6, _, u6, _ = line_of(ts[:6], [math.log(x) for x in cs[:6]])
+    assert round(math.log(2) / -m6, 1) == 53.8 and round(math.log(2) / m6 ** 2 * u6, 1) == 1.3
+    ml, _, _, _ = line_of(ts, [math.log(x - LEAK) for x in cs])
+    assert round(math.log(2) / -ml, 1) == THORON
+    assert round(-360 * math.log(2) / math.log(0.018), 1) == 62.1
+    return ts, cs

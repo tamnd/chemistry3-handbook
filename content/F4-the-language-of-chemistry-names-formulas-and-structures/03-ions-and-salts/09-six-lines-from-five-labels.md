@@ -56,7 +56,7 @@ The share of iron on six lines of labels, with the room that the rounding leaves
 | --- | ------- | ------- | ------- | --------------- | -------- |
 | A | 32.2 | 31.9 | 32.5 | near $\ce{FeSO4*H2O}$ | 32.87 |
 | B | 20.0 | 19.8 | 20.2 | $\ce{FeSO4*7H2O}$ | 20.09 |
-| C | 20.1 | 19.9 | 20.3 | $\ce{FeSO4*7H2O}$ | 20.09 |
+| C | 20.1 | 19.9 | 20.2 | $\ce{FeSO4*7H2O}$ | 20.09 |
 | D | 11.7 | 11.6 | 11.9 | $\ce{Fe(C6H11O7)2*2H2O}$ | 11.58 |
 | E | 32.6 | 32.4 | 32.8 | near $\ce{FeC4H2O4}$ | 32.87 |
 | F | 20.0 | 19.8 | 20.2 | $\ce{FeSO4*7H2O}$ | 20.09 |

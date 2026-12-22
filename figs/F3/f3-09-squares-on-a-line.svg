@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.24pt" height="154.07pt" viewBox="0 0 376.24 154.07">
 <!-- figure f3-09-squares-on-a-line from figs/F3/f3-09-squares-on-a-line.py, function squares_on_a_line; fig:fit-squares-on-a-line -->
-<metadata id="m3-figure">{"name": "f3-09-squares-on-a-line", "source": "figs/F3/f3-09-squares-on-a-line.py", "function": "squares_on_a_line", "labels": ["fig:fit-squares-on-a-line"], "sha256": "b52d20e2414819325235b30c5c6aac2114ffa7601dd3fb1624572c1e4fde6b9e", "kind": "graph", "alt": "Five points and a line, two times. Each point has a square whose side is its vertical distance from the line. Left, with the slope 1.45, all five squares are small and their areas add to 224. Right, with the slope 1.65, the squares at both ends are large and the sum is 644."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-squares-on-a-line", "source": "figs/F3/f3-09-squares-on-a-line.py", "function": "squares_on_a_line", "labels": ["fig:fit-squares-on-a-line"], "sha256": "c9d8769d19f9a9eb91489f4f791201b88017cac0dbcce139d997905a35fbaa1b", "kind": "graph", "alt": "Five points and a line, two times. Each point has a square whose side is its vertical distance from the line. Left, with the slope 1.45, all five squares are small and their areas add to 224. Right, with the slope 1.65, the square of the last point is very large and the sum is 644."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

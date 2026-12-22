@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure f4-06-one-exchange from figs/F4/f4-06-one-exchange.py, function one_exchange; fig:dep-one -->
-<metadata id="m3-figure">{"name": "f4-06-one-exchange", "source": "figs/F4/f4-06-one-exchange.py", "function": "one_exchange", "labels": ["fig:dep-one"], "sha256": "a276bfb9c0c6e10cbc0dc93eb453c69a19f56a8faf78cfff8175c88599cb64aa", "kind": "structure", "alt": "At the left L-alanine with NH2 on the full wedge and H on the broken one. An arrow with the words exchange NH2 and H leads to a drawing with H on the full wedge and NH2 on the broken one. At the right both molecules from the edge of the page: the page is a mirror between the N of one and the N of the other."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-one-exchange", "source": "figs/F4/f4-06-one-exchange.py", "function": "one_exchange", "labels": ["fig:dep-one"], "sha256": "434ef840ddb08c53b8d77a09df71c4998051e4f38be74fbfc31db5594c90f5c3", "kind": "structure", "alt": "At the left L-alanine with NH2 on the full wedge and H on the broken one. An arrow with the words exchange NH2 and H leads to a drawing with H on the full wedge and NH2 on the broken one. At the right both molecules from the edge of the page: the page is a mirror between the N of one and the N of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

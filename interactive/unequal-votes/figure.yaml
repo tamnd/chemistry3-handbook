@@ -1,0 +1,40 @@
+# F3, chapter 9. The bar of the last point of the clock grows, and its vote gets smaller. The points are the rounded mean times
+# of the vitamin C clock (Kerr and others 2019, Table 1). The other four bars stay at 10 s to each side.
+# The still picture is figs/F3/f3-09-unequal-votes.py.
+inputs:
+  - key: bar
+    label: {en: "Bar of the last point, in seconds", vi: "Thanh sai số của điểm cuối, tính bằng giây"}
+    min: 5
+    max: 60
+    step: 5
+    start: 30
+readout:
+  - key: slope
+    label: {en: "Slope", vi: "Độ dốc"}
+    unit: "s/mg"
+    digits: 3
+  - key: weight
+    label: {en: "Weight of the last point", vi: "Trọng số của điểm cuối"}
+    digits: 3
+say:
+  strong:
+    en: "The last point is surer than the others. The line comes close to it."
+    vi: "Điểm cuối chắc chắn hơn các điểm khác. Đường thẳng tiến lại gần nó."
+  equal:
+    en: "All bars are equal, and this is the line of the second section."
+    vi: "Mọi thanh sai số bằng nhau, và đây là đường thẳng của mục thứ hai."
+  weak:
+    en: "The last point is less sure, so the other four have more to say. The line gets steeper."
+    vi: "Điểm cuối kém chắc chắn hơn, nên bốn điểm kia có tiếng nói lớn hơn. Đường thẳng dốc hơn."
+  gone:
+    en: "The last point has almost no vote. The line is nearly that of the other four."
+    vi: "Điểm cuối gần như không còn phiếu. Đường thẳng gần như là của bốn điểm kia."
+# By hand: the weight is (10/bar) squared. Bar 10: all weights 1, slope 14237.2/9862.8 = 1.4435. Bar 30: weight 1/9, mean of x
+# (292 + 167/9)/(4 + 1/9) = 75.541, slope 1.5900. Without the last point the slope is 1.6707.
+checks:
+  - in: {bar: 10}
+    out: {slope: 1.4435, weight: 1, mid: 91.8, say: equal}
+  - in: {bar: 30}
+    out: {slope: 1.59, weight: 0.111, mid: 75.54, say: weak}
+  - in: {bar: 60}
+    out: {slope: 1.6453, weight: 0.028, mid: 73.65, say: gone}

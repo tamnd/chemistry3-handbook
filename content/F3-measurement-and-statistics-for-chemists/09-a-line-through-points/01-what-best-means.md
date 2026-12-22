@@ -81,7 +81,7 @@ Is this a law of nature? It is a choice, and there are others. You could add the
 @fig:fit-squares-on-a-line shows the sum as an area. Each residual is the side of a square, and the best line is the one with the least violet paint.
 
 ::: figure fig:fit-squares-on-a-line {fig=f3-09-squares-on-a-line width=1 interactive=squares-on-a-line}
-Each square has a residual as its side. Left: a line close to the best one. Right: the same line turned about its middle until its slope is 1.65. The squares at both ends grow, and their areas add to nearly three times as much. Data: [@kerr2019, Table 1], rounded.
+Each square has a residual as its side. Left: a line close to the best one. Right: the same line turned about its middle until its slope is 1.65. The square of the last point grows to almost ten times its area, and all five areas add to nearly three times as much. Data: [@kerr2019, Table 1], rounded.
 :::
 
 You can do the search with these pictures. Turn the line a little, add the areas, turn again. @fig:fit-sum-against-slope shows what comes out if you try all slopes. The sum is a valley, and the best slope lies at its lowest place, at 1.44 s for each milligram.

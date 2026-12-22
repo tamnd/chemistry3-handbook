@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.51pt" height="161.9pt" viewBox="0 0 293.51 161.9">
 <!-- figure f3-04-dummy-globe from figs/F3/f3-04-dummy-globe.py, function dummy_globe; fig:tru-dummy-globe -->
-<metadata id="m3-figure">{"name": "f3-04-dummy-globe", "source": "figs/F3/f3-04-dummy-globe.py", "function": "dummy_globe", "labels": ["fig:tru-dummy-globe"], "sha256": "bf51f6cb9edc212a56f57409580287264f657d1d778fd5a587bdd93b05601907", "kind": "apparatus", "alt": "A balance with a beam on a post. On the left hangs a glass globe with a tap and gas inside, on the right a closed, empty globe of the same size. Equal arrows point up beside both globes: the push of the air."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-dummy-globe", "source": "figs/F3/f3-04-dummy-globe.py", "function": "dummy_globe", "labels": ["fig:tru-dummy-globe"], "sha256": "c02458029af5633f1096db212c5cd1953799b0c81173d8525b1d2164304fdec0", "kind": "apparatus", "alt": "A balance with a beam on a post. On the left hangs a glass globe with a tap and gas inside, on the right a second globe of the same size. Equal arrows point up beside both globes: the push of the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -42,12 +42,6 @@
 </g>
 <g id="glyph-0-12">
 <path d="M 1.83 1.44 C 1.97 1.19 2.09 0.94 2.19 0.66 C 2.91 -1.06 3.31 -1.98 3.78 -2.98 C 3.95 -3.36 4.08 -3.52 4.5 -3.56 C 4.56 -3.61 4.56 -3.81 4.5 -3.86 C 4.33 -3.84 4.12 -3.84 3.88 -3.84 C 3.59 -3.84 3.33 -3.84 3.05 -3.86 C 3 -3.81 3 -3.61 3.05 -3.56 C 3.34 -3.53 3.62 -3.48 3.48 -3.16 L 2.59 -1.11 C 2.53 -0.97 2.45 -0.94 2.38 -1.12 L 1.58 -2.98 C 1.42 -3.36 1.38 -3.53 1.88 -3.56 C 1.94 -3.61 1.94 -3.81 1.88 -3.86 C 1.55 -3.84 1.19 -3.84 0.88 -3.84 C 0.56 -3.84 0.33 -3.84 0.14 -3.86 C 0.09 -3.81 0.09 -3.61 0.14 -3.56 C 0.5 -3.52 0.62 -3.44 0.84 -2.89 L 1.86 -0.53 C 1.94 -0.36 2.08 0.05 1.98 0.3 C 1.88 0.59 1.77 0.84 1.64 1.12 C 1.55 1.31 1.42 1.39 1.19 1.39 C 1.06 1.39 1.03 1.36 0.94 1.36 C 0.67 1.36 0.53 1.62 0.53 1.75 C 0.53 1.94 0.72 2.08 0.95 2.08 C 1.14 2.08 1.5 2 1.83 1.44 Z M 1.83 1.44 "/>
-</g>
-<g id="glyph-0-13">
-<path d="M 0.94 -0.84 C 0.66 -0.84 0.45 -0.66 0.45 -0.41 C 0.45 -0.14 0.69 -0.05 0.84 -0.02 C 1.02 0 1.17 0.05 1.17 0.27 C 1.17 0.45 0.84 0.86 0.39 0.97 C 0.39 1.06 0.41 1.12 0.47 1.19 C 1 1.09 1.52 0.66 1.52 0.03 C 1.52 -0.5 1.3 -0.84 0.94 -0.84 Z M 0.94 -0.84 "/>
-</g>
-<g id="glyph-0-14">
-<path d="M 1.39 -3.3 C 1.39 -3.56 1.38 -3.8 1.33 -3.89 C 1.31 -3.94 1.3 -3.95 1.22 -3.95 C 0.97 -3.86 0.73 -3.78 0.11 -3.7 C 0.09 -3.64 0.11 -3.5 0.14 -3.45 C 0.62 -3.41 0.72 -3.36 0.72 -2.84 L 0.72 0.98 C 0.72 1.73 0.62 1.77 0.08 1.8 C 0.02 1.86 0.02 2.05 0.08 2.09 C 0.39 2.09 0.72 2.08 1.08 2.08 C 1.44 2.08 1.86 2.09 2.16 2.09 C 2.22 2.05 2.22 1.86 2.16 1.8 C 1.52 1.77 1.42 1.73 1.42 0.98 L 1.42 0.02 C 1.42 -0.09 1.45 -0.09 1.55 -0.05 C 1.77 0.03 2.05 0.09 2.33 0.09 C 2.83 0.09 3.28 -0.06 3.64 -0.41 C 4.06 -0.83 4.31 -1.38 4.31 -2.11 C 4.31 -3.05 3.64 -3.94 2.72 -3.94 C 2.31 -3.94 1.86 -3.66 1.5 -3.27 C 1.44 -3.2 1.41 -3.2 1.39 -3.3 Z M 1.56 -2.97 C 1.8 -3.25 2.22 -3.52 2.47 -3.52 C 3.05 -3.52 3.53 -2.88 3.53 -1.86 C 3.53 -1.12 3.28 -0.22 2.28 -0.22 C 2.11 -0.22 1.8 -0.27 1.64 -0.41 C 1.45 -0.56 1.42 -0.62 1.42 -0.94 L 1.42 -2.56 C 1.42 -2.75 1.45 -2.84 1.56 -2.97 Z M 1.56 -2.97 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -91,26 +85,16 @@
 <use xlink:href="#glyph-0-7" x="9.998" y="94.581"/>
 </g>
 <g fill="#8a5a00">
-<use xlink:href="#glyph-0-2" x="198.999" y="136.029"/>
-<use xlink:href="#glyph-0-3" x="201.828" y="136.029"/>
-<use xlink:href="#glyph-0-8" x="206.644" y="136.029"/>
+<use xlink:href="#glyph-0-2" x="212.418" y="136.038"/>
+<use xlink:href="#glyph-0-3" x="215.246" y="136.038"/>
+<use xlink:href="#glyph-0-8" x="220.062" y="136.038"/>
 </g>
 <g fill="#8a5a00">
-<use xlink:href="#glyph-0-9" x="212.883" y="136.029"/>
-<use xlink:href="#glyph-0-10" x="217.413" y="136.029"/>
-<use xlink:href="#glyph-0-11" x="222.166" y="136.029"/>
-<use xlink:href="#glyph-0-11" x="229.237" y="136.029"/>
-<use xlink:href="#glyph-0-12" x="236.309" y="136.029"/>
-</g>
-<g fill="#8a5a00">
-<use xlink:href="#glyph-0-13" x="240.4" y="136.029"/>
-</g>
-<g fill="#8a5a00">
-<use xlink:href="#glyph-0-8" x="244.598" y="136.029"/>
-<use xlink:href="#glyph-0-11" x="248.599" y="136.029"/>
-<use xlink:href="#glyph-0-14" x="255.671" y="136.029"/>
-<use xlink:href="#glyph-0-2" x="260.317" y="136.029"/>
-<use xlink:href="#glyph-0-12" x="263.145" y="136.029"/>
+<use xlink:href="#glyph-0-9" x="226.302" y="136.038"/>
+<use xlink:href="#glyph-0-10" x="230.831" y="136.038"/>
+<use xlink:href="#glyph-0-11" x="235.584" y="136.038"/>
+<use xlink:href="#glyph-0-11" x="242.656" y="136.038"/>
+<use xlink:href="#glyph-0-12" x="249.727" y="136.038"/>
 </g>
 <g fill="#b3471b">
 <use xlink:href="#glyph-0-5" x="279.697" y="94.581"/>

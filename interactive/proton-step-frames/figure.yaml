@@ -1,0 +1,41 @@
+# F4, chapter 7. The hydroxide ion takes the proton of acetic acid. The reader moves the step from 0 to 3. Lengths in
+# picometres: 97 and 96 are the usual lengths of an O-H bond; 250 pm between the oxygen atoms when they meet, and the
+# straight line, are choices for the drawing. The still picture is figs/F4/f4-07-proton-step-frames.py, with the same places.
+inputs:
+  - key: step
+    label: {en: "The step"}
+    min: 0
+    max: 3
+    step: 0.05
+    start: 0
+readout:
+  - key: old
+    label: {en: "From the proton to the oxygen atom of the acid"}
+    unit: "pm"
+    digits: 0
+  - key: new
+    label: {en: "From the proton to the other oxygen atom"}
+    unit: "pm"
+    digits: 0
+say:
+  near:
+    en: "The hydroxide ion comes near. The proton still belongs to the acid. Find the two coloured pairs, one in the old bond and one at the hydroxide ion."
+  meet:
+    en: "They meet. From here on the proton changes its side. Move the slider slowly, and look at the pairs and not at the proton."
+  between:
+    en: "The proton is between the two oxygen atoms. Each coloured pair is still near its own oxygen atom."
+  part:
+    en: "The proton has a new owner. The pair of the hydroxide ion is a bond now, and the pair of the old bond is a lone pair of the acetate ion. The minus sign went with it."
+  end:
+    en: "A water molecule and an acetate ion. Go back to the start and compare. The proton crossed the gap, and each pair stayed at its own oxygen atom."
+checks:
+  - in: {step: 0}
+    out: {old: 97, new: 243, say: near}
+  - in: {step: 1}
+    out: {old: 97, new: 153, say: meet}
+  - in: {step: 1.5}
+    out: {old: 125.5, new: 124.5, say: between}
+  - in: {step: 2.5}
+    out: {old: 199, new: 96, say: part}
+  - in: {step: 3}
+    out: {old: 244, new: 96, say: end}

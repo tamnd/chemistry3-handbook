@@ -42,6 +42,28 @@ But $L + 2b$ is the number of electrons in the drawing. So the sum is the number
 
 So the sum tests your count. For a molecule it must be zero and for $\ce{NH4+}$ it must be $+1$. If it is not, you have lost an electron or found one.
 
+The two counts are quick to write down in the language Go. The number `q` is the fair division, and `count` is the generous one, in which both partners count each shared pair:
+
+```go file=examples/P1/formal-charge/main.go region=charges
+// charges gives the formal charge of each atom and the electrons that
+// it counts as its own when both partners count a shared pair.
+func charges(atoms []string, lone []int, bonds []bond) (q, count []int) {
+    for i, a := range atoms {
+        q = append(q, outer[a]-lone[i])
+        count = append(count, lone[i])
+    }
+    for _, b := range bonds {
+        for _, i := range []int{b.a, b.b} {
+            q[i] -= b.lines         // one electron of each pair
+            count[i] += 2 * b.lines // both electrons of each pair
+        }
+    }
+    return q, count
+}
+```
+
+The whole program is in the folder `examples/P1/formal-charge` of the repository of this book. You give it the atoms with their lone electrons, then the bonds. It prints the two numbers of each atom, and it complains when an atom has no full count or when the charges do not add up to the charge of the whole. Forget one lone pair of an ion, and it tells you that two electrons are missing.
+
 ## Choosing {#sec:lew-choosing}
 
 Now you can compare drawings. The rules are here in the order of their weight.

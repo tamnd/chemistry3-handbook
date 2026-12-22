@@ -114,7 +114,7 @@ A hexagon asks for three forms, a prism asks for three as well, and the octahedr
 
 It is no full proof, though. A third form could be there, and nobody has made it yet. An empty place on a shelf is weak evidence, and Werner knew it. He went on to foretell something that only the octahedron allows, a complex and its mirror image as two substances, and then he found that too. Today X-rays show the places of the atoms, and he was right. Chapter 7 comes back to mirror images.
 
-@fig:cpx-count has the counts for more cases. You can check each one with balls and toothpicks in the home lab.
+@fig:cpx-count has the counts for more cases. You can check the last ones with balls and toothpicks in the home lab (@lab:cpx-models).
 
 ::: figure fig:cpx-count {fig=f4-04-count-the-forms width=1}
 The number of forms for some squares and octahedra. A star marks a count in which a form and its mirror image are two.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure f4-06-bad-wedges from figs/F4/f4-06-bad-wedges.py, function bad_wedges; fig:dep-bad -->
-<metadata id="m3-figure">{"name": "f4-06-bad-wedges", "source": "figs/F4/f4-06-bad-wedges.py", "function": "bad_wedges", "labels": ["fig:dep-bad"], "sha256": "e5476e6620e5f3a4a3ced11f7f49bb15942a51d568c411d9e2a1ef1354754207", "kind": "drawing", "alt": "Four pairs of drawings of L-alanine, a bad one and a good one in each. The bad ones: the plain lines are opposite to each other; the wide end of the wedge is at the centre; two full wedges and no broken one; no wedge at all. The good ones have two plain lines next to each other and the narrow ends at the centre."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-bad-wedges", "source": "figs/F4/f4-06-bad-wedges.py", "function": "bad_wedges", "labels": ["fig:dep-bad"], "sha256": "b9bfb991aa10accc6fe28e30ba13848cd65e23f8419edbf6de167ec8cdbd44c1", "kind": "drawing", "alt": "Four pairs of drawings of L-alanine, a bad one and a good one in each. The bad ones: the plain lines are opposite to each other; the wide end of the wedge is at the centre; two full wedges and no broken one; no wedge at all. The good ones have two plain lines next to each other and the narrow ends at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

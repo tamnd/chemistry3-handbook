@@ -1,7 +1,7 @@
 title: Skeletons
 budget: 42
 concepts: [skeletal-formula, degree-of-unsaturation]
-figures: [f4-05-opening-mug, f4-05-three-views-caffeine, f4-05-three-steps, f4-05-why-zigzag, f4-05-corners-and-ends, f4-05-end-or-hydrogen, f4-05-branch-gallery, f4-05-stearic-both-ways, f4-05-chain-length, f4-05-six-ways, f4-05-three-lines-one-h, f4-05-count-by-colour, f4-05-vanillin-counted, f4-05-five-bonds, f4-05-charge-changes-count, f4-05-letters-that-stay, f4-05-oh-or-ho, f4-05-lone-pairs-shown, f4-05-nitrogen-four-faces, f4-05-oxygen-three-faces, f4-05-acetate-charge, f4-05-short-forms, f4-05-ring-sizes, f4-05-double-bond-places, f4-05-retinol-reading, f4-05-benzene-two-drawings, f4-05-circle-or-lines, f4-05-good-and-bad-layout, f4-05-ring-costs-two, f4-05-six-of-caffeine, f4-05-unsaturation-ledger, f4-05-half-a-number]
-sources: [pubchem2026, nistgeometry2022]
+figures: [f4-05-opening-mug, f4-05-three-views-caffeine, f4-05-three-steps, f4-05-why-zigzag, f4-05-corners-and-ends, f4-05-end-or-hydrogen, f4-05-branch-gallery, f4-05-stearic-both-ways, f4-05-chain-length, f4-05-six-ways, f4-05-three-lines-one-h, f4-05-count-by-colour, f4-05-vanillin-counted, f4-05-five-bonds, f4-05-charge-changes-count, f4-05-letters-that-stay, f4-05-oh-or-ho, f4-05-lone-pairs-shown, f4-05-nitrogen-four-faces, f4-05-oxygen-three-faces, f4-05-acetate-charge, f4-05-short-forms, f4-05-ring-sizes, f4-05-double-bond-places, f4-05-retinol-reading, f4-05-benzene-two-drawings, f4-05-circle-or-lines, f4-05-good-and-bad-layout, f4-05-ring-costs-two, f4-05-six-of-caffeine, f4-05-unsaturation-ledger, f4-05-half-a-number, f4-05-relay-cards, f4-05-relay-lost, f4-05-hydrogens-under-the-line, f4-05-summary-reading-order, f4-05-problem-ten-skeletons, f4-05-problem-find-the-mistake, f4-05-speed-page, f4-05-problem-which-formula, f4-05-problem-spheres-to-lines, f4-05-problem-same-molecule, f4-05-answer-drawings, f4-05-answer-speed-page, f4-05-answer-same-molecule, f4-05-answer-c4h8]
+sources: [pubchem2026, nistgeometry2022, crumbrown1865, jensen2011, cooper2012, thoms2026, ward2026, flowers2019]
 sims: []
-data: []
+data: [f4-names]

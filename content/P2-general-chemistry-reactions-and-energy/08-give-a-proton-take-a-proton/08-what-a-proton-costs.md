@@ -6,7 +6,11 @@ title: What a proton costs
 
 ## The question
 
-You warm a solution of ammonium chloride. Does the ammonium ion let go of its proton more easily, and how much heat does that take? In 1949 Roger Bates and Gladys Pinching answered this at the National Bureau of Standards in Washington [@bates1949]. They filled a glass cell with ammonia and as much ammonium chloride, and they read a voltage between two electrodes. A voltage can be read to a hundred-thousandth of a volt, so their numbers have four decimals. Chapter 11 says how a voltage knows about oxonium.
+You warm a solution of ammonium chloride. Does the ammonium ion let go of its proton more easily, and how much heat does that take? In 1949 Roger Bates and Gladys Pinching answered this at the National Bureau of Standards in Washington [@bates1949]. They filled a glass cell with ammonia and as much ammonium chloride, and they read a voltage between two electrodes (@fig:pro-glass-cell). A voltage can be read to a hundred-thousandth of a volt, so their numbers have four decimals. Chapter 11 says how a voltage knows about oxonium.
+
+::: figure fig:pro-glass-cell {fig=p2-08-glass-cell width=1}
+The idea of the measurement, and not a copy of the apparatus of 1949. The bath stands for the one temperature that the whole cell must have during a reading.
+:::
 
 ::: lab lab:pro-ammonium (The table of 1949) {kind=data data=bates-pinching-1949}
 
@@ -58,12 +62,16 @@ It holds when $\Delta_\mathrm{r}H$ and $\Delta_\mathrm{r}S$ do not change with t
 
 Do your own work first. A small program, `fetch.py` in the folder of the data, fits the same line. We computed the other numbers with a second script.
 
-- **How it falls.** By 0.351 at the cold end and by 0.266 at the warm end. The graph bends: a straight line against $\theta$ misses the points by up to 0.039, forty times their uncertainty.
+- **How it falls.** By 0.351 at the cold end and by 0.266 at the warm end. The graph bends: a straight line against $\theta$ misses the points by up to 0.039, forty times their uncertainty (@fig:pro-two-axes-two-misses).
 - **The heat.** The slope is $-6284 \pm 5$ K, so $\Delta_\mathrm{r}H = 6284 \times 8.3145 = 5.225\times10^4$ J/mol. This is \qty{52.25}{kJ/mol} with a standard error of 0.04. The authors have 52.22.
 - **What is left.** No point is further from the line than 0.0020 (@fig:pro-ammonium-van-t-hoff). That is at most 2.4 times the stated uncertainty, so a line is nearly good enough, and not perfect.
 - **The disorder.** The line meets the axis at $-0.21$, so $\Delta_\mathrm{r}S = -1.8 \pm 0.1$ J/(mol K). This is almost nothing. One positive ion becomes another one, and the order in the water hardly changes.
 - **Prediction.** The line of nine rows gives $8.535 \pm 0.0014$ at 50 °C. The table has $8.5387 \pm 0.0011$. The miss is 0.0035, about twice what the errors allow. It is small, and it says that the enthalpy changes a little on the way.
 - **The other constant.** Not a line. From 0 to 15 °C the slope gives \qty{8.0}{kJ/mol}, and from 35 to 50 °C only \qty{1.3}{kJ/mol}. $K_\mathrm{b} = K_\mathrm{w}/K_\mathrm{a}$, so its heat is the heat of splitting water less the heat of step 3. The second stays. The first one gets smaller as the water gets warmer.
+
+::: figure fig:pro-two-axes-two-misses {fig=p2-08-two-axes-two-misses width=1}
+What the best straight line misses, on one scale. Against the temperature the misses make a bowl, and on the better axis they nearly vanish.
+:::
 
 ::: figure fig:pro-ammonium-van-t-hoff {fig=p2-08-ammonium-van-t-hoff width=1}
 Eleven temperatures on one line [@bates1949, Table 3]. Below, what the line does not explain, with the uncertainty that the authors give for each point.
@@ -75,7 +83,11 @@ Heat tables give the same number by another road. There the ammonium ion has \qt
 
 ## What it changes in a glass
 
-Take water at pH 8.0 with a little ammonia in it. The share that is $\ce{NH3}$ and not $\ce{NH4+}$ is $1/(1 + 10^{\mathrm{p}K_\mathrm{a} - 8.0})$. At 5 °C this is 1.2 percent, at 25 °C it is 5.4, and at 45 °C it is 18. Only $\ce{NH3}$ can leave the water and reach your nose, because an ion stays with its water. So the same water smells more when it is warm, and there are two reasons. Ammonia leaves warm water more easily: the paper has more than three times as much of it above the water at 25 °C as at 0 °C [@bates1949, page 421]. And here there is also more of it to leave.
+Take water at pH 8.0 with a little ammonia in it. The share that is $\ce{NH3}$ and not $\ce{NH4+}$ is $1/(1 + 10^{\mathrm{p}K_\mathrm{a} - 8.0})$. At 5 °C this is 1.2 percent, at 25 °C it is 5.4, and at 45 °C it is 18 (@fig:pro-ammonia-share). Only $\ce{NH3}$ can leave the water and reach your nose, because an ion stays with its water. So the same water smells more when it is warm, and there are two reasons. Ammonia leaves warm water more easily: the paper has more than three times as much of it above the water at 25 °C as at 0 °C [@bates1949, page 421]. And here there is also more of it to leave.
+
+::: figure fig:pro-ammonia-share {fig=p2-08-ammonia-share width=1}
+The share of ammonia without a charge in water at pH 8.0. It is computed from the measured constants of 1949, and the small dots are their eleven temperatures.
+:::
 
 ## Change one thing
 

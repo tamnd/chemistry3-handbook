@@ -55,7 +55,7 @@ Silver needs one, so there are twice as many atoms, and each of them is heavier.
 @fig:cor-mass-against-charge shows the same count for any charge up to 1000 C, and for a third metal.
 
 ::: figure fig:cor-mass-against-charge {fig=p2-12-mass-against-charge width=0.85 interactive=amperes-to-grams}
-The mass of three metals against the charge. The two points are those of @ex:cor-copper. The slope is $M/(zF)$.
+The mass of three metals against the charge. At 360 C the lines give the copper and the silver of @ex:cor-copper, 0.119 g and 0.402 g. The slope is $M/(zF)$.
 :::
 
 Aluminium has the flattest line, for two reasons. Its atoms are light, and each one costs three electrons. Keep this in mind for the next section, where somebody must pay for them.
@@ -112,7 +112,7 @@ and each atom gave one electron. So
 $$ F = \frac{\qty{3665.4962}{C}}{\qty{0.03799020}{mol}} = \qty{96485.3}{C/mol}. $$
 :::
 
-The table of their paper has 31 runs from 19 months, and @fig:cor-faraday-runs has every one. The points jump by a few coulombs around 96,486. That is a scatter of 2 parts in 100,000. The authors chose the runs with the silver that they trusted most, looked for everything that could be wrong with their weights, clocks and standards, and gave their final value with an error. With the molar mass of silver of today it is $96{,}485.6 \pm 1.6$ C/mol. In @lab:cor-silver-1960 you make this choice yourself.
+The table of their paper has 31 runs from 19 months, and @fig:cor-faraday-runs has every one. The points jump by a few coulombs around 96,486. That is a scatter of 2 parts in 100,000. The authors looked for everything that could be wrong with their weights, clocks and standards. They corrected the runs in which the silver still held a trace of hydrogen, and gave their final value with an error. With the molar mass of silver of today it is $96{,}485.6 \pm 1.6$ C/mol. In @lab:cor-silver-1960 you decide yourself what to do with these runs.
 
 ::: figure fig:cor-faraday-runs {fig=p2-12-faraday-runs width=1}
 The Faraday constant from each of the 31 runs, computed from the data of [@craig1960] with 107.8682 g/mol for silver. Filled: silver from the United States Mint. Open: silver that the authors purified themselves. The line is the value of today.

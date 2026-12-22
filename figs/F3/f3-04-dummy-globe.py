@@ -8,7 +8,7 @@ R = 1.25
 
 
 @figure("f3-04-dummy-globe", size=(WIDE, 2.6), kind="apparatus",
-        alt="A balance with a beam on a post. On the left hangs a glass globe with a tap and gas inside, on the right a closed, empty "
+        alt="A balance with a beam on a post. On the left hangs a glass globe with a tap and gas inside, on the right a second "
             "globe of the same size. Equal arrows point up beside both globes: the push of the air.")
 def dummy_globe(c):
     c.path([(-0.9, 0), (0.9, 0), (0.5, 0.35), (-0.5, 0.35)], closed=True, width=0.9, fill=tint("muted", 0.8))
@@ -16,7 +16,7 @@ def dummy_globe(c):
     c.segment((-3.6, 5.9), (3.6, 5.9), width=2.0)
     c.polygon([(-0.22, 5.65), (0.22, 5.65), (0, 5.95)], fill="ink", color="ink", width=0.4)
     c.segment((0, 5.95), (0, 6.5), width=0.8)
-    for x, colour, name in ((-3.6, READ, "with gas"), (3.6, LATER, "the dummy, empty")):
+    for x, colour, name in ((-3.6, READ, "with gas"), (3.6, LATER, "the dummy")):
         y = 2.75
         c.segment((x, 5.9), (x, y + R + 0.75), width=0.7)
         c.path([(x - 0.13, y + R - 0.05), (x + 0.13, y + R - 0.05), (x + 0.13, y + R + 0.75), (x - 0.13, y + R + 0.75)], closed=True,

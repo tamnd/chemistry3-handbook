@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.82pt" height="195.4pt" viewBox="0 0 360.82 195.4">
 <!-- figure f1-02-steps-to-e from figs/F1/f1-02-steps-to-e.py, function steps_to_e; fig:lgs-steps-to-e -->
-<metadata id="m3-figure">{"name": "f1-02-steps-to-e", "source": "figs/F1/f1-02-steps-to-e.py", "function": "steps_to_e", "labels": ["fig:lgs-steps-to-e"], "sha256": "c0fa9db8a8075cc70035bd994ef5f72ae3728fe5ec0aef9383b74280352b3536", "kind": "graph", "alt": "Four lines rise from 1 at the start of a day. With one step the line is straight and ends at 2. With two steps it has one corner and ends at 2.25. With four steps it ends at 2.44. The smooth curve without a break ends at 2.718, the number e."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-steps-to-e", "source": "figs/F1/f1-02-steps-to-e.py", "function": "steps_to_e", "labels": ["fig:lgs-steps-to-e"], "sha256": "db2bb22abc3452372fd94c9499d70b7b0edeff3e9539b4a792e4a2ea21693c70", "kind": "graph", "alt": "Four lines rise from 1 at the start of a day. With one step the line is straight and ends at 2. With two steps it has one corner and ends at 2.25. With four steps it ends at 2.44. The smooth curve without a break ends at 2.718, the number e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

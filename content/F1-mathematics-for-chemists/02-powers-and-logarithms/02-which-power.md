@@ -6,7 +6,7 @@ A laboratory has one piece of DNA. That is far too little to see or to measure. 
 
 Suppose first that every round made *ten* pieces out of one. Then you would know the answer already. A billion is 1,000,000,000. It has nine zeros, so nine rounds would do.
 
-But the machine doubles. You could go on by hand, 2, 4, 8, 16 and so on, until you pass a billion. There is a shorter way. On the ruler of Section 1 a billion is 9 steps from 1. One doubling is 0.301 of a step. How often does 0.301 fit into 9?
+But the machine doubles. You could go on by hand, 2, 4, 8, 16 and so on, until you pass a billion. There is a shorter way. On the ruler of powers of ten (@sec:lgs-second-ruler) a billion is 9 steps from 1. One doubling is 0.301 of a step. How often does 0.301 fit into 9?
 
 $$ \frac{9}{0.301} = 29.9 $$ {#eq:lgs-rounds}
 
@@ -32,7 +32,7 @@ So $\log_{10}$ is a question: *ten to which power is this?* Whenever you meet th
 - $\log_{10} 1$: ten to which power is one? The power 0.
 - $\log_{10} 2$: ten to which power is two? This is the place of 2 on the ruler, 0.301.
 
-The last line gives the second ruler of Section 1 its proper name. A number stands there at the place of its logarithm, so the ruler is a **logarithmic scale**.
+The last line gives the second ruler of @sec:lgs-second-ruler its proper name. A number stands there at the place of its logarithm, so the ruler is a **logarithmic scale**.
 
 ::: figure fig:lgs-which-power {fig=f1-02-which-power width=1}
 One question, five times. The upper row has the numbers, and the lower row has the answers. The arrow down asks for the logarithm, and the arrow up takes ten to that power.
@@ -102,7 +102,7 @@ Long before there were pocket calculators, people used the first rule with their
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | cm | 0 | 3.0 | 4.8 | 6.0 | 7.0 | 7.8 | 8.5 | 9.0 | 9.5 | 10.0 |
 
-These are the places from Section 1, ten times as large.
+These are the places from @sec:lgs-between, ten times as large.
 
 Now lay one strip below the other, and move the lower one until its 1 is under the 2 of the upper one, as in @fig:lgs-slide-rule. Look at the 3 of the lower strip. Above it stands 6. Look at the 4, and above it stands 8. The strips multiply by 2.
 

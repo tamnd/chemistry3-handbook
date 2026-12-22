@@ -1,0 +1,46 @@
+# F4, chapter 8. The reader picks two ends of 4-ethyl-3-methylheptane, and the way between them lights up with its count of
+# carbons. The still picture is figs/F4/f4-08-chain-finder.py.
+inputs:
+  - key: a
+    label: {en: "First end (1 = A, 2 = B, 3 = C, 4 = D)", vi: "Đầu thứ nhất (1 = A, 2 = B, 3 = C, 4 = D)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Second end (1 = A, 2 = B, 3 = C, 4 = D)", vi: "Đầu thứ hai (1 = A, 2 = B, 3 = C, 4 = D)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+readout:
+  - key: length
+    label: {en: "Carbons on your way", vi: "Số carbon trên đường đi"}
+    digits: 0
+  - key: left
+    label: {en: "Carbons that hang on it", vi: "Số carbon treo trên đường đó"}
+    digits: 0
+say:
+  same:
+    en: "Both marks are at one end, so there is no way to walk. Move one of them."
+    vi: "Cả hai dấu ở cùng một đầu nên không có đường nào để đi. Hãy dời một dấu."
+  shorter:
+    en: "Your way has {length} carbons, and {left} are left over. Another way is longer. Which?"
+    vi: "Đường này có {length} carbon, còn lại {left}. Có một đường khác dài hơn. Đường nào?"
+  longest:
+    en: "Your way has {length} carbons, and no other way has as many. This is the longest chain, and it turns two corners."
+    vi: "Đường này có {length} carbon, không đường nào khác dài bằng. Đây là mạch dài nhất, và nó rẽ hai lần."
+# By hand, on the drawing: A-B 4, A-C 6, A-D 7, B-C 5, B-D 6, C-D 6, of ten carbons.
+checks:
+  - in: {a: 1, b: 2}
+    out: {length: 4, left: 6, say: shorter}
+  - in: {a: 3, b: 1}
+    out: {length: 6, left: 4, say: shorter}
+  - in: {a: 1, b: 4}
+    out: {length: 7, left: 3, say: longest}
+  - in: {a: 2, b: 3}
+    out: {length: 5, left: 5, say: shorter}
+  - in: {a: 2, b: 4}
+    out: {length: 6, left: 4, say: shorter}
+  - in: {a: 3, b: 3}
+    out: {length: 1, left: 9, say: same}

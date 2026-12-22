@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.71pt" height="126.05pt" viewBox="0 0 379.71 126.05">
 <!-- figure f3-09-opening from figs/F3/f3-09-opening.py, function opening; fig:fit-opening -->
-<metadata id="m3-figure">{"name": "f3-09-opening", "source": "figs/F3/f3-09-opening.py", "function": "opening", "labels": ["fig:fit-opening"], "sha256": "7ee8714100d9bd4249cb94dc868cde09960e69a15a4fd3977f2f0ca193dc5a11", "kind": "drawing", "alt": "Six gas cylinders in a row. Below each stands the reading of the instrument: 0.7965, 0.8953, 0.9918, 1.0047, 1.1045 and 1.2060. Five have their fraction of sulfur dioxide on a label: 39.862, 44.685, 50.184, 55.120 and 60.139 micromoles in a mole. The third, C05 with the reading 0.9918, has a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-opening", "source": "figs/F3/f3-09-opening.py", "function": "opening", "labels": ["fig:fit-opening"], "sha256": "2db1b396f9d503098cb76e4fb33c2ed1ec61e74c2150fd70108f057cf59750bd", "kind": "drawing", "alt": "Six gas cylinders in a row. Below each stands the reading of the instrument: 0.7965, 0.8953, 0.9918, 1.0047, 1.1045 and 1.2060. Five have their fraction of sulfur dioxide on a label: 39.862, 44.685, 50.184, 55.120 and 60.139 micromoles in a mole. The third, C05 with the reading 0.9918, has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
