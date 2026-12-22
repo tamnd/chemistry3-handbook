@@ -12,7 +12,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:water-does-not-take-away
-1. Salt in water (1) and blue food colour in water (5): at home the sink, and in a laboratory the sink only if its list says so. Copper sulfate (2): the bottle for metals. Acetone (3): the bottle for solvents. Cold frying oil (4): the bin, or the place where the town collects it. The sixth has no name, and nobody can decide by looking. It stays where it is, gets a note with "unknown" and the date, and the person in charge is told. Look at (2) and (5) once more: without their names nobody could tell them apart either.
+1. Salt in water (1) and blue food colour in water (5): at home the sink, and in a laboratory the sink only if its list says so. Copper sulfate (2): the bottle for metals. Acetone (3): the bottle for solvents. Cold frying oil (4): the bin, or the place where the town collects it. The sixth has no name, and nobody can decide by looking. Nobody opens it, smells at it, pours it into something else or carries it about. The others keep away, and the person in charge is called at once. Look at (2) and (5) once more: without their names nobody could tell them apart either.
 2. One step of pH is a factor of ten, so 2.0 L. Before: $\qty{0.20}{L} \times \qty{0.010}{mol/L} = \qty{0.0020}{mol}$. After: $\qty{2.0}{L} \times \qty{0.0010}{mol/L} = \qty{0.0020}{mol}$.
 3. The last two. The ninth bowl got $(1/2)^8$ and kept half of it, $(1/2)^9$. The other half, $(1/2)^9$, went into the tenth, and it stayed there.
 4. Microorganisms eat the sugar, and it becomes mostly carbon dioxide and water. Copper is an element and stays copper. It goes through to the river, or it ends in the sludge.
@@ -20,7 +20,7 @@ title: Answers and solutions
 
 ::: answer chk:the-right-bottle
 1. All of it, 3.02 L. The 20 mL cannot be taken out again.
-2. You do not pour. Without the names of what is inside, the first two questions of @fig:was-ask have no answer. Your beaker stays covered, with its name on it, and the person in charge decides about the bottle.
+2. You do not pour. Without the names of what is inside, the first two questions of @fig:was-ask have no answer. Your beaker stays in the hood, covered and with its name on it, and the person in charge decides about the bottle.
 3. One day makes $15 \times \qty{40}{mL} = \qty{600}{mL}$, and four fifths of 2.5 L are 2000 mL. That is 3.3 days, so three days fit.
 4. No. Nobody opens it and nobody moves it. You leave together, keep others out, and call the person in charge, or the emergency number where nobody is in charge.
 :::

@@ -10,7 +10,7 @@ ASK = [["Do I know what is in my beaker,", "and what is in the bottle?"], ["Do t
 
 @figure("f2-13-ask-before-you-join", size=(0.95 * FULL, 2.5), kind="map",
         alt="Three questions from top to bottom. Do I know what is in my beaker and what is in the bottle? Do the two bear each other, by section 10 of their data sheets? Is it quiet, "
-            "and is there room up to the line? Three times yes leads to: pour, close, write it on the list. Each no leads to one box at the right: it stays where it is, and you ask "
+            "and is there room up to the line? Three times yes leads to: pour, close, write it on the list. Each no leads to one box at the right: it stays in the hood, and you ask "
             "the person in charge.")
 def ask(c):
     c.view(0, 12.73, 0, 6.7)
@@ -25,4 +25,4 @@ def ask(c):
     c.rounded_rect(0.2, 0.1, 6.6, 0.8, 0.15, fill=tint(GOOD, 0.85), color=GOOD, width=1.0)
     words(c, 3.4, 0.45, "pour, close, write it on the list")
     c.rounded_rect(8.4, 3.1, 12.6, 5.3, 0.15, fill=tint(HOT, 0.88), color=HOT, width=1.0)
-    words(c, 10.5, 4.62, ["It stays where it is,", "with its name on it.", "The person in charge", "decides."], step=0.42)
+    words(c, 10.5, 4.62, ["It stays in the hood,", "with its name on it.", "The person in charge", "decides."], step=0.42)
