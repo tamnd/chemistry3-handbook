@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="118.68pt" viewBox="0 0 377.76 118.68">
 <!-- figure p1-01-perrin-levels from figs/P1/p1-01-perrin-levels.py, function levels; fig:ato-perrin-levels -->
-<metadata id="m3-figure">{"name": "p1-01-perrin-levels", "source": "figs/P1/p1-01-perrin-levels.py", "function": "levels", "labels": ["fig:ato-perrin-levels"], "sha256": "bcb370541a332f6d999da3ea9a7872d35efba91113862c93b7d6ffcbd6ddc6ef", "kind": "graph", "alt": "Four equal squares with orange dots at random places: 100 dots at the height 5 micrometres, 47 at 35, 23 at 65 and 12 at 95 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-perrin-levels", "source": "figs/P1/p1-01-perrin-levels.py", "function": "levels", "labels": ["fig:ato-perrin-levels"], "sha256": "31e3fb8453dac1da387beaa53f8823f0231616f20da77805db74bac66038ac6b", "kind": "graph", "alt": "Four equal squares with orange dots at random places: 100 dots at the height 5 micrometres, 47 at 35, 23 at 65 and 12 at 95 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

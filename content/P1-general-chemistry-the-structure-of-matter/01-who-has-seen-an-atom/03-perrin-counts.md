@@ -96,7 +96,7 @@ $$ N_\mathrm{A} = \frac{\qty{2.36e4}{m^{-1}} \times \const[4]{R} \times \qty{293
 It is the same number as by way of the air, and it has to be, because the air obeys the same law.
 :::
 
-The value of today is $6.022\times10^{23}$. Perrin's four numbers give one that is 18 percent too high. Is that bad? Think of what could be wrong. The radius enters with its third power, because the volume is $\frac{4}{3}\pi r^3$. If each grain were only 5.7 percent larger than he thought, the result would drop by the whole 18 percent. That is an error of 0.012 µm, thirty times less than a wave of light. He measured the radius in three ways that agreed, and still this is the likely weak spot. The data lab at the end of the chapter lets you try it.
+The value of today is $6.022\times10^{23}$. Perrin's four numbers give one that is 18 percent too high. Is that bad? Think of what could be wrong. The radius enters with its third power, because the volume is $\frac{4}{3}\pi r^3$. If each grain were only 5.7 percent larger than he thought, the result would drop by the whole 18 percent. That is an error of 0.012 µm, thirty times less than a wave of light. He had several ways to measure a radius, and they agreed. Still, this is the likely weak spot. The data lab at the end of the chapter lets you try it.
 
 Rather than ask why it is off by a sixth, ask how surprising it is that it is not off by a factor of a thousand.
 

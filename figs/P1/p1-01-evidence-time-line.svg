@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.15pt" height="136.82pt" viewBox="0 0 372.15 136.82">
 <!-- figure p1-01-evidence-time-line from figs/P1/p1-01-evidence-time-line.py, function time_line; fig:ato-time-line -->
-<metadata id="m3-figure">{"name": "p1-01-evidence-time-line", "source": "figs/P1/p1-01-evidence-time-line.py", "function": "time_line", "labels": ["fig:ato-time-line"], "sha256": "942b6dc91dfedada9cb1667329a6852d84983bfbf3db032660ff584498091601", "kind": "story", "alt": "A line with seven dates. 1774 Franklin, oil on a pond, a film of 2 to 3 nm. 1808 Dalton, small whole numbers, portions of fixed mass. 1811 Avogadro, equal volumes of gas, equal numbers of molecules. 1827 Brown, grains never rest, something kicks them. 1909 Perrin, grains at each height, how many are in a mole. 1981 a needle feels single atoms, where each one stands. 2019 the number is fixed, a mole is a count."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-evidence-time-line", "source": "figs/P1/p1-01-evidence-time-line.py", "function": "time_line", "labels": ["fig:ato-time-line"], "sha256": "4428262a3f399ccae2b0586c30962c99128c6d948baa1bcb9c5e74bf47fef149", "kind": "story", "alt": "A line with seven dates. 1774 Franklin, oil on a pond, a film of 2 to 3 nm. 1808 Dalton, small whole numbers, portions of fixed mass. 1811 Avogadro, equal volumes of gas, equal numbers of molecules. 1827 Brown, grains never rest, something kicks them. 1909 Perrin, grains at each height, how many are in a mole. 1981 a needle feels single atoms, where each one stands. 2019 the number is fixed, a mole is a count."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

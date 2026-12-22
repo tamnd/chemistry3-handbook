@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.14pt" height="199.15pt" viewBox="0 0 300.14 199.15">
 <!-- figure p1-01-perrin-log-line from figs/P1/p1-01-perrin-log-line.py, function log_line; fig:ato-perrin-log-line -->
-<metadata id="m3-figure">{"name": "p1-01-perrin-log-line", "source": "figs/P1/p1-01-perrin-log-line.py", "function": "log_line", "labels": ["fig:ato-perrin-log-line"], "sha256": "a0d50d51c06032462f84ac2db777410409e601a11e3f728ece164d6ae57127ca", "kind": "graph", "alt": "A graph with the height from 0 to 100 micrometres and the number of grains on a scale where each step down is a half: 100, 50, 25, 12.5. Four points lie on a falling straight line. Two dashed lines show that the number halves in 29.3 micrometres. A steeper thin line is for grains with a radius ten percent larger."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-perrin-log-line", "source": "figs/P1/p1-01-perrin-log-line.py", "function": "log_line", "labels": ["fig:ato-perrin-log-line"], "sha256": "ee11b6c162e1ed01b9a73441727ce4c29c07dc7b44f2cc3487a8a18e9f8277ac", "kind": "graph", "alt": "A graph with the height from 0 to 100 micrometres and the number of grains on a scale where each step down is a half: 100, 50, 25, 12.5. Four points lie on a falling straight line. Two dashed lines show that the number halves in 29.3 micrometres. A steeper thin line is for grains with a radius ten percent larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

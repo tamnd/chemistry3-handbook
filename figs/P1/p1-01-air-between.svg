@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="172.3pt" viewBox="0 0 377.86 172.3">
 <!-- figure p1-01-air-between from figs/P1/p1-01-air-between.py, function air_between; fig:ato-air-between -->
-<metadata id="m3-figure">{"name": "p1-01-air-between", "source": "figs/P1/p1-01-air-between.py", "function": "air_between", "labels": ["fig:ato-air-between"], "sha256": "d711b4e132ddd31e3baeb5090fc745f3a540170ce5fd38232b9fe17502aea8a7", "kind": "particles", "alt": "Two boxes. The left one is filled with pale blue, and dots swim in it: a question asks of what the blue is made. The right one is empty but for twelve pairs of balls. An arrow points to the space between them: nothing."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-air-between", "source": "figs/P1/p1-01-air-between.py", "function": "air_between", "labels": ["fig:ato-air-between"], "sha256": "223dc6902704beb925bed090cdcfec077ec8eaaf697564b5e6ea0a2e90b9b50b", "kind": "particles", "alt": "Two boxes. The left one is filled with pale blue, and dots swim in it: a question asks of what the blue is made. The right one is empty but for twelve pairs of balls. An arrow points to the space between them: nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

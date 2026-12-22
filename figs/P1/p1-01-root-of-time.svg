@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="153.6pt" viewBox="0 0 374.02 153.6">
 <!-- figure p1-01-root-of-time from figs/P1/p1-01-root-of-time.py, function root_of_time; fig:ato-root-of-time -->
-<metadata id="m3-figure">{"name": "p1-01-root-of-time", "source": "figs/P1/p1-01-root-of-time.py", "function": "root_of_time", "labels": ["fig:ato-root-of-time"], "sha256": "f519eb509325f554eaac118dff0e5adcbe814dbaa519ff1403a0c7913f7a4229", "kind": "graph", "alt": "Two graphs against the time from 0 to 3 minutes. On the left the mean square of the distance has six points with bars near a straight line through zero. On the right the root of it lies on a curve that rises quickly and then more and more slowly."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-root-of-time", "source": "figs/P1/p1-01-root-of-time.py", "function": "root_of_time", "labels": ["fig:ato-root-of-time"], "sha256": "c0fa3e6939dd60b431e08de2c2052bdc11e138f7b7edf7a97a4a0bd1c16fcfb0", "kind": "graph", "alt": "Two graphs against the time from 0 to 3 minutes. On the left the mean square of the distance has six points with bars near a straight line through zero. On the right the root of it lies on a curve that rises quickly and then more and more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

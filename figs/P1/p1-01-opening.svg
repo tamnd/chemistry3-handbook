@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.65pt" height="233.64pt" viewBox="0 0 334.65 233.64">
 <!-- figure p1-01-opening from figs/P1/p1-01-opening.py, function opening; fig:ato-opening -->
-<metadata id="m3-figure">{"name": "p1-01-opening", "source": "figs/P1/p1-01-opening.py", "function": "opening", "labels": ["fig:ato-opening"], "sha256": "b9612da16e6ccce72866d7d629a2e2b914b11c84496c1336eaf5921869a0fa7f", "kind": "drawing", "alt": "Nine strips of foil over a ruler of 10 cm. Each strip is half as long as the one before: 100, 50, 25, 12.5, 6.25, 3.13, 1.56, 0.78 and 0.39 mm. The half that was put away is dashed. The last piece is a speck."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-opening", "source": "figs/P1/p1-01-opening.py", "function": "opening", "labels": ["fig:ato-opening"], "sha256": "5ee0dda508113e2908c4cebe6e4d49b2b7337db141a8b1d5589a78189847cf68", "kind": "drawing", "alt": "Nine strips of foil over a ruler of 10 cm. Each strip is half as long as the one before: 100, 50, 25, 12.5, 6.25, 3.13, 1.56, 0.78 and 0.39 mm. The half that was put away is dashed. The last piece is a speck."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

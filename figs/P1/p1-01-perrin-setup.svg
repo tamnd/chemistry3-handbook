@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.06pt" height="199.63pt" viewBox="0 0 375.06 199.63">
 <!-- figure p1-01-perrin-setup from figs/P1/p1-01-perrin-setup.py, function setup; fig:ato-perrin-setup -->
-<metadata id="m3-figure">{"name": "p1-01-perrin-setup", "source": "figs/P1/p1-01-perrin-setup.py", "function": "setup", "labels": ["fig:ato-perrin-setup"], "sha256": "ef99edb34125b4467d0e19c2df0b890a8cd42ffa1b66cf896b780e493f769164", "kind": "apparatus", "alt": "A flat cell of water, 100 micrometres deep, between two plates of glass. Orange grains are dense at the bottom and rare at the top. The lens of a microscope stands over the cell, and a thin band marks the only layer that is sharp. On the right a small round window shows four sharp grains."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-perrin-setup", "source": "figs/P1/p1-01-perrin-setup.py", "function": "setup", "labels": ["fig:ato-perrin-setup"], "sha256": "f9841d518c6e16c9b52d7a769626a6d51f810e45fedfa8ccd7d48478085d0ca4", "kind": "apparatus", "alt": "A flat cell of water, 100 micrometres deep, between two plates of glass. Orange grains are dense at the bottom and rare at the top. The lens of a microscope stands over the cell, and a thin band marks the only layer that is sharp. On the right a small round window shows four sharp grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

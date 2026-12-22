@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.64pt" height="157.33pt" viewBox="0 0 381.64 157.33">
 <!-- figure p1-01-graphite-stm from figs/P1/p1-01-graphite-stm.py, function graphite; fig:ato-graphite -->
-<metadata id="m3-figure">{"name": "p1-01-graphite-stm", "source": "figs/P1/p1-01-graphite-stm.py", "function": "graphite", "labels": ["fig:ato-graphite"], "sha256": "74a1123d4127ac766c39572eeb791c081ffa69758fef54b7796317e72cf2aa99", "kind": "photograph", "alt": "Left, a grey picture with bright spots in slanting rows, all at the same distance, and a bar of 0.5 nm. Right, on the same scale and in the same direction, a net of six-rings in black over a net in grey. Every second atom of the black net has an orange disc, and the discs form the same rows as the spots."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-graphite-stm", "source": "figs/P1/p1-01-graphite-stm.py", "function": "graphite", "labels": ["fig:ato-graphite"], "sha256": "30258acebe5444f26a7410769f76268d86e17206fbe6dea5d877285432cc0c81", "kind": "photograph", "alt": "Left, a grey picture with bright spots in slanting rows, all at the same distance, and a bar of 0.5 nm. Right, on the same scale and in the same direction, a net of six-rings in black over a net in grey. Every second atom of the black net has an orange disc, and the discs form the same rows as the spots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

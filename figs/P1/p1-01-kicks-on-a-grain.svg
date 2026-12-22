@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="195.32pt" viewBox="0 0 377.31 195.32">
 <!-- figure p1-01-kicks-on-a-grain from figs/P1/p1-01-kicks-on-a-grain.py, function kicks; fig:ato-kicks -->
-<metadata id="m3-figure">{"name": "p1-01-kicks-on-a-grain", "source": "figs/P1/p1-01-kicks-on-a-grain.py", "function": "kicks", "labels": ["fig:ato-kicks"], "sha256": "e285bbeff9edbf6afd266879264b26f20c07968c160339de6bf02d13f12f9a23", "kind": "particles", "alt": "A large orange grain in a crowd of small touching balls, drawn at two moments. Short arrows of different length push on the grain from all sides. The sum of the pushes is a thick arrow, and it has another direction in the second picture."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-kicks-on-a-grain", "source": "figs/P1/p1-01-kicks-on-a-grain.py", "function": "kicks", "labels": ["fig:ato-kicks"], "sha256": "2c9b3d2f48ed3384b8f157587d57d030659d9e5259c0086ed4a309b59974ac3e", "kind": "particles", "alt": "A large orange grain in a crowd of small touching balls, drawn at two moments. Short arrows of different length push on the grain from all sides. The sum of the pushes is a thick arrow, and it has another direction in the second picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

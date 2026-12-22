@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="57.01pt" viewBox="0 0 373.66 57.01">
 <!-- figure p1-01-carbon-oxides-bars from figs/P1/p1-01-carbon-oxides-bars.py, function carbon_oxides; fig:ato-carbon-oxides-bars -->
-<metadata id="m3-figure">{"name": "p1-01-carbon-oxides-bars", "source": "figs/P1/p1-01-carbon-oxides-bars.py", "function": "carbon_oxides", "labels": ["fig:ato-carbon-oxides-bars"], "sha256": "871f701d9999c09348f8d7e80e7f18ed702f9a5ea4f3d767afd384748ae550ad", "kind": "graph", "alt": "Two pairs of bars. Carbon monoxide has 1.000 g of carbon and 1.332 g of oxygen. Carbon dioxide has 1.000 g of carbon and 2.664 g of oxygen, a bar exactly twice as long. Beside each is one molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-carbon-oxides-bars", "source": "figs/P1/p1-01-carbon-oxides-bars.py", "function": "carbon_oxides", "labels": ["fig:ato-carbon-oxides-bars"], "sha256": "fdaef6a8d0f4c61f1ee4697f14bcd2067f9ad82a32f8f5e36872dcbb84531458", "kind": "graph", "alt": "Two pairs of bars. Carbon monoxide has 1.000 g of carbon and 1.332 g of oxygen. Carbon dioxide has 1.000 g of carbon and 2.664 g of oxygen, a bar exactly twice as long. Beside each is one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
