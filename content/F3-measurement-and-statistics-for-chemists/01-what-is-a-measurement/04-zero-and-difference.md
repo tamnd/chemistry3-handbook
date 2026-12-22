@@ -11,17 +11,17 @@ The display of a balance against the mass on its pan. The dashed line is a balan
 :::
 
 ::: derivation der:val-offset (What a difference takes away) {lean="none: one subtraction"}
-Let $f$ be the factor and $z$ the zero, the display of the empty pan. A mass $m$ gives the display $R$
+Let $c$ be the factor and $z$ the zero, the display of the empty pan. A mass $m$ gives the display $R$
 <!-- chb:allow U003 R is the display in grams and z the zero in grams, and the check reads other meanings of the letters -->
-$$ R = f\,m + z. $$ {#eq:val-display}
+$$ R = c\,m + z. $$ {#eq:val-display}
 
 1. The container with the mass $m_\mathrm{c}$ goes on the pan first, and gives the display $R_1$. The powder with the mass $m$ goes into it, and gives $R_2$.
 2. Write @eq:val-display for each of them:
 <!-- chb:allow U003 R is the display in grams and z the zero in grams, and the check reads other meanings of the letters -->
-$$ R_1 = f\,m_\mathrm{c} + z, \qquad R_2 = f\,(m_\mathrm{c} + m) + z. $$
+$$ R_1 = c\,m_\mathrm{c} + z, \qquad R_2 = c\,(m_\mathrm{c} + m) + z. $$
 3. Subtract the first display from the second. The container is in both, and so is the zero:
 <!-- chb:allow U003 R is the display in grams and z the zero in grams, and the check reads other meanings of the letters -->
-$$ R_2 - R_1 = f\,m. $$ {#eq:val-difference}
+$$ R_2 - R_1 = c\,m. $$ {#eq:val-difference}
 :::
 
 The zero is gone, and you never had to know it. @fig:val-difference-removes-the-zero shows why. The zero sits in both displays as a piece of the same height, and the difference looks only at what was added.
@@ -36,7 +36,7 @@ The worn ruler can be saved in this way too. Do not begin at the worn end. Lay t
 
 ## What stays {#sec:val-what-stays}
 
-The factor $f$ is still there in @eq:val-difference. No subtraction gets rid of it.
+The factor $c$ is still there in @eq:val-difference. No subtraction gets rid of it.
 
 ::: example ex:val-factor (A scale that shows 1 percent too much)
 A scale has the factor 1.01 and a zero of 3 g. A bowl of 400 g stands on it, and you add 250 g of flour. The displays are
@@ -44,9 +44,9 @@ $$ 1.01 \times \qty{400}{g} + \qty{3}{g} = \qty{407}{g}, \qquad 1.01 \times \qty
 The difference is 252.5 g. The 3 g are gone. The flour is still 1 percent too heavy, because $1.01 \times \qty{250}{g} = \qty{252.5}{g}$.
 :::
 
-There is a way around the factor also, and it is not a subtraction. Often you do not need the mass itself but a share: how much of this salt is water? You weigh the salt before and after heating, and divide one mass by the other. Both have the factor $f$, and in the quotient it cancels. A scale that shows 1 percent too much gives the right share. So before you worry about a fault of your instrument, write down what you will do with the reading. Sums and differences, products and quotients let different faults through.
+There is a way around the factor also, and it is not a subtraction. Often you do not need the mass itself but a share: how much of this salt is water? A laboratory weighs the salt before and after heating, and divides one mass by the other. Both have the factor $c$, and in the quotient it cancels. A scale that shows 1 percent too much gives the right share. So before you worry about a fault of your instrument, write down what you will do with the reading. Sums and differences, products and quotients let different faults through.
 
-| What you compute | A wrong zero $z$ | A wrong factor $f$ |
+| What you compute | A wrong zero $z$ | A wrong factor $c$ |
 | ---------------------- | ------------------------ | ------------------------ |
 | one display | stays | stays |
 | a difference of two displays | is gone | stays |

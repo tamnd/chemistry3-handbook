@@ -30,7 +30,7 @@ And did the scale make a mistake? No. It is built to round, and it rounded. Erro
 The 96 results of the class, each one a dot. Dots stand on each other when they fall into the same piece of 0.0005 mm. Data: [@youden1984, Table 2].
 :::
 
-It is the fourth result of student U. Her first three are 0.0759, 0.0766 and 0.0772 mm, and then comes 0.0466 mm. The paper did not get thinner. Youden writes that this appears to be a mistake, and he leaves the number out of his mean [@youden1984, Table 2]. We can guess what happened. Read the wrong page number, count the sheets wrong, or write a 4 where a 7 should be: 0.0766 would fit well. But it is a guess, and nobody can ask student U today.
+It is the fourth result of student U. Her first three are 0.0759, 0.0766 and 0.0772 mm, and then comes 0.0466 mm. The paper did not get thinner. Youden writes that this appears to be a mistake, and he leaves the number out of his mean [@youden1984, Table 2]. He thinks that she misread the scale [@youden1984, page 30]. A wrong page number would do it too, or a 4 written in place of a 7, for 0.0766 would fit well. Nobody can ask student U today.
 
 A mistake is not a part of the uncertainty. A range that would cover all possible slips of the pen would be so wide that it says nothing. The guide for uncertainty says the same: it is not meant to account for mistakes [@jcgm2008, 3.4.7]. Against mistakes there are other means. Write down what you read and not only what you computed. Do each reading twice. Look at your numbers while the thing is still on the table, because then you can measure once more.
 
