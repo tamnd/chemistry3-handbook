@@ -1,35 +1,39 @@
 # Figures
 
-Most of chemistry happens where no eye can see it. A figure of Chemistry 3.0 is therefore part of the explanation, not decoration. Each one is a short Python program in `figs/<code>/`. The program draws with `chb.figlib`, the figure library of chemistry3-agent, and `chb figs` writes the picture beside the program. This page shows what the library draws for chemistry today, what is planned, and the steps from a program to the PDF, the web pages and the Vietnamese picture. The reference of the library is `docs/figures.md` of tamnd/chemistry3-agent, with a gallery of every helper in `docs/figures/gallery.md`. The kinds of figure and the reasons are in [plan/42-figures-and-code.md](plan/42-figures-and-code.md).
+Most of chemistry happens where no eye can see it. A figure of Chemistry 3.0 is therefore part of the explanation, not decoration. Each one is a short Python program in `figs/<code>/`. The program draws with `chb.figlib`, the figure library of chemistry3-agent, and `chb figs` writes the picture beside the program. This page shows what the library draws for chemistry, what it cannot draw yet, and the steps from a program to the PDF, the web pages and the Vietnamese picture. The reference of the library is `docs/figures.md` of tamnd/chemistry3-agent, with a gallery of every helper in `docs/figures/gallery.md`. The kinds of figure and the reasons are in [plan/42-figures-and-code.md](plan/42-figures-and-code.md).
 
 The handbook has no figure yet. The names of volume P2 on this page are examples to copy. Their programs come with the sample chapter.
 
-## What the library has today, and what is planned
+## What the library has
 
-The library started as the one of Physics 3.0. It has plots, circuits, fields and the counters of the school volumes. It has no helper for a molecule yet.
+`docs/figures.md` of chemistry3-agent has the arguments of each helper. `ph` is `chb.figlib.physics`, `ch` is `chb.figlib.chem`, and `school`, `molecules`, `models` and `glass` are modules of `chb.figlib`.
 
-| You want to draw | Today | Planned for v0.3.0 (`chb.figlib.chem`) |
-| --- | --- | --- |
-| A graph of data with error bars and a fit | `ph.plot_frame`, `ph.errorbars`, `ph.linear_fit`, `ph.fit_line` | |
-| A picture and a graph on one canvas | `ph.Frame` | |
-| The output of a simulation or a data file | `ph.read_table` | |
-| Bars of energy or of amounts | `ph.energy_bars` | |
-| A cell with a voltmeter, an electrolysis circuit | `ph.battery`, `ph.wire`, `ph.meter`, `ph.lamp`, `ph.resistor`, `ph.switch`, `ph.current` | Glassware for the cell |
-| Ions, dipoles and their fields | `ph.field_lines`, `ph.equipotentials`, `ph.charge` | |
-| Counting particles, conservation of mass at school | `school.dots`, `school.counter`, `school.ten_frame`, `school.balance` | `particles`: a box of particles with the right counts |
-| A length, as a bond length or the edge of a cell | `ph.dimension` | |
-| The three views in one frame | Panels: `@figure(..., panels=3)` | `three_views` |
-| Lewis, skeletal, wedge and Newman drawings | Nothing: wait for the helper | Structures drawn from the SMILES of a record |
-| Curved arrows of a mechanism | Nothing: wait for the helper | `mechanism`, with a count of atoms and electrons |
-| An energy profile of a reaction | A curve in `ph.plot_frame`, marked "drawn, not measured" when it is | `profile`, from numbers with a source |
-| A spectrum | A curve in `ph.plot_frame`, from an open record | `spectrum`, with the axis as chemists draw it |
-| A phase, Pourbaix or speciation diagram | Curves in `ph.plot_frame`, from computed numbers | `phase_map`, from the thermodynamic tables |
-| Glassware and set-ups | Nothing: wait for the helper | `glass`, parts that fit together |
-| The periodic table with a property | Nothing: wait for the helper | `ptable`, from `elements.yaml` |
-| A map of ideas, a time line, a picture story | Panels and labels | `ideas`, `timeline`, `strip` |
-| Crystals, orbitals, molecules in 3D | Nothing: wait for the helper | From records and calculations, with a viewer on the site |
+| You want to draw | Helper |
+| --- | --- |
+| A graph of data with error bars and a fit | `ph.plot_frame`, `ph.errorbars`, `ph.linear_fit`, `ph.fit_line` |
+| A picture and a graph on one canvas | `ph.Frame` |
+| The output of a simulation or a data file | `ph.read_table` |
+| The three views in one frame | `ch.three_views` |
+| Particles in a box, a piston or a beaker, with the right counts | `ch.box`, `ch.piston`, `ch.beaker`, `ch.fill`, `ch.react`, `ch.conserved` |
+| Counting particles, conservation of mass at school | `school.dots`, `school.counter`, `school.ten_frame`, `school.balance` |
+| Concentrations against time, and an Arrhenius line | `ch.Step`, `ch.course`, `ch.half_life`, `ch.arrhenius` |
+| An energy profile of a reaction | `ch.profile`. With no source it says "drawn, not measured" and gives no numbers |
+| Bars of energy or of amounts | `ph.energy_bars` |
+| A titration curve and the band of an indicator | `ch.Titration`, `ch.ph`, `ch.indicator` |
+| A spectrum | `ch.spectrum`, `ch.nmr`, `ch.Diatomic`. A calculated spectrum says so |
+| Lewis, skeletal, wedge and Newman drawings | `molecules.lewis`, `molecules.skeletal`, `molecules.newman`, from a record of `structures/` |
+| Curved arrows of a mechanism | `molecules.steps`, `molecules.state`, from a record of `mechanisms/` |
+| Molecules in space and orbitals | `models.molecule`, `models.pi_orbital`, `models.cloud`. On the web: the moving figures `water`, `benzene`, `carvone` and `orbital`, or your own with `uses: space` |
+| A crystal and its cell | `ch.crystal`, `ch.layer`, `ch.counted`, `ch.packing`, with `ch.rock_salt`, `ch.fcc` and others |
+| Glassware and set-ups | `glass.beaker`, `glass.burette`, `glass.conical_flask`, `glass.still` and others, in cm and mL |
+| The periodic table with a property | `ch.ptable` |
+| A cell with a voltmeter, an electrolysis circuit | `ph.battery`, `ph.wire`, `ph.meter`, `ph.lamp`, `ph.resistor`, `ph.switch`, `ph.current` |
+| Ions, dipoles and their fields | `ph.field_lines`, `ph.equipotentials`, `ph.charge` |
+| A length, as a bond length or the edge of a cell | `ph.dimension` |
+| A phase, Pourbaix or speciation diagram | No helper yet: curves in `ph.plot_frame`, from computed numbers |
+| A map of ideas, a time line, a picture story | No helper yet: panels and labels |
 
-**Do not draw a molecule by hand.** A structure typed point by point has wrong angles, wrong bonds or a missing hydrogen sooner or later, and nothing checks it. Write the text, name the figure in the plan of the chapter, and wait for the helper, or help to write it in chemistry3-agent. The names in the third column are the names of the plan. They can change when the code is written.
+**Do not draw a molecule by hand.** A structure typed point by point has wrong angles, wrong bonds or a missing hydrogen sooner or later, and nothing checks it. Write a record with `chb structure`, compare its formula, its charge and its hands with a source, and let the library draw it. When a helper is missing, help to write it in chemistry3-agent.
 
 ## A first figure
 
@@ -79,7 +83,7 @@ The text uses a figure with a figure block, as in [content-format.md](content-fo
 ## The rules of a chemistry figure
 
 1. **Numbers come from data.** A figure reads its numbers from `data/`, from the output of a simulation or from one constant at the top of the program, and an `assert` checks the numbers that the text gives.
-2. **Atoms and charge are conserved.** A figure of a reaction has the same atoms before and after. Count them in the program, or by eye until the helper does it.
+2. **Atoms and charge are conserved.** A figure of a reaction has the same atoms before and after. `ch.conserved` counts them, and `molecules.row` stops when a reaction does not balance.
 3. **Three views, the same colours.** When a figure shows what you see, what the particles do and what the symbols say, the same thing has the same colour in all three.
 4. **The scale is stated.** A drawing of particles has a scale bar or the words "not to scale".
 5. **Measured or drawn.** Each data set is a plot with error bars, and each fit says what it fits. Readings made by a program say "simulated". A curve with no data behind it says "drawn, not measured".
@@ -93,7 +97,7 @@ Three pictures are never drawn, because readers keep them for years: electrons t
 And the rules of the library:
 
 - One accent. The main object is in the accent, the rust red A1381B. The rest is in ink and grey. A figure uses the accent or the series colours (`series1` to `series5`), not both; the library stops when it finds both.
-- Labels are math, as `"E_1"` or `r"[\mathrm{A}]_0"`. The library puts them in `$...$`. A formula in a label is written with `\mathrm`, as `r"\mathrm{H_2O}"`, until `\ce` works.
+- Labels are math, as `"E_1"` or `r"[\mathrm{A}]_0"`. The library puts them in `$...$`. `ch.tex("SO4^2-", "aq")` gives the label of a species.
 - Units are upright in brackets on an axis: `plot_frame(..., x="t", xunit="s")` gives *t* (s).
 - Sizes are in inches at print size: `FULL` (5.3), `WIDE` (4.25), `HALF` (2.6) and `MARGIN` (1.5) for the width, and at most 3.6 for the height.
 
@@ -127,7 +131,7 @@ With no `yerr` the fit gives each point the same weight, and the uncertainty of 
 
 ## A picture and a graph on one canvas
 
-`Frame(c, xr, yr, box=(x0, y0, x1, y1))` puts a plot of the data range `xr` by `yr` in a box of the drawing, so particles and their graph share one figure. Until `three_views` exists, this is the way to place two views side by side. `axes` draws the axes with units, `curve` draws a function or a list of points, and `point`, `errorbars` and `fit_line` take data units.
+`Frame(c, xr, yr, box=(x0, y0, x1, y1))` puts a plot of the data range `xr` by `yr` in a box of the drawing, so particles and their graph share one figure. For what you see, what the particles do and what the symbols say, use `ch.three_views`. `axes` draws the axes with units, `curve` draws a function or a list of points, and `point`, `errorbars` and `fit_line` take data units.
 
 ```python
 from chb.figlib import school
@@ -211,14 +215,14 @@ On the web a figure can move: the reader changes something and the picture, the 
 | Step | Goes through a derivation or a mechanism one step at a time | From the rate law to the straight line |
 | Measure | Takes data from a virtual instrument that has noise | Titrate, read the burette, find the end point |
 
-**Today `chb` has the kind "slide" only:** sliders, a drawing, a readout and a sentence. The other four kinds and the 3D viewer are planned. The website has no chapter yet, so you see the moving figure of a chapter in a local build with `chb site pages`.
+**Today `chb` has two of the five kinds.** "Slide" has sliders, a drawing, a readout and a sentence. "Turn" is a figure with `uses: space` in its `figure.yaml`: the reader turns a molecule or an orbital, and the still picture comes from `models`. The other three kinds are planned. The website has no chapter yet, so you see the moving figure of a chapter in a local build with `chb site pages`.
 
 A moving figure is a folder `interactive/<name>/` with two files. `figure.yaml` has the sliders, the readout, the sentences in both languages, and at least one check:
 
 ```yaml
 inputs:
   - key: n
-    label: {en: "Half-lives, <var>n</var>", vi: "Số chu kì bán rã, <var>n</var>"}
+    label: {en: "Half-lives, <var>n</var>", vi: "Số chu kỳ bán huỷ, <var>n</var>"}
     min: 0
     max: 5
     step: 1
@@ -231,7 +235,7 @@ readout:
 say:
   half:
     en: "Each half-life takes half of what is left, not half of the start."
-    vi: "Mỗi chu kì bán rã lấy đi một nửa phần còn lại, không phải một nửa lượng ban đầu."
+    vi: "Mỗi chu kỳ bán huỷ lấy đi một nửa phần còn lại, không phải một nửa lượng ban đầu."
 checks:
   - in: {n: 2}
     out: {left: 25, say: half}

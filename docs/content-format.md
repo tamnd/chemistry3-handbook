@@ -2,7 +2,7 @@
 
 This file fixes the source format of chemistry3-handbook. It covers the folders, the YAML files, the Markdown forms, the math and the blocks. It also covers the links to Lean, the concepts, the quantities and the references. The toolchain `chb` of tamnd/chemistry3-agent parses this format and nothing else. A form that is not in this file is a fault. The format is that of the sister projects Math 3.0 and Physics 3.0. The reasons are in [plan/40-the-chapter.md](plan/40-the-chapter.md), [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md) and [plan/45-architecture.md](plan/45-architecture.md).
 
-**Today and planned.** `chb` is a copy of the toolchain of Physics 3.0. It knows every form of sections 1 to 11. The forms that chemistry adds (`\ce{}`, `\sub{}`, reactions, mechanisms, substance cards) are planned for v0.2.0 and are in section 12. Do not use them before: `chb` faults on them. The examples on this page come from volume P2, chapter 6 "How Fast?", which is not written yet.
+**Today and planned.** `chb` is a copy of the toolchain of Physics 3.0. It knows every form of sections 1 to 11, and `\ce{}` for formulas and equations. Other forms of chemistry (`\sub{}`, the blocks for reactions, mechanisms and substances) are planned for v0.2.0. Section 12 has both lists. Do not use a planned form: `chb` faults on it. The examples on this page come from volume P2, chapter 6 "How Fast?", which is not written yet.
 
 ## 1. The repository
 
@@ -153,7 +153,7 @@ Each `.md` file starts with a front matter block with `title`. Then CommonMark w
 - **A numbered display has a label** after it on the same line: `$$ r = k\,c^n $$ {#eq:fas-rate-law}`.
 - **Allowed environments inside math:** `aligned`, `cases`, `matrix`, `pmatrix`, `bmatrix`, `vmatrix`, `array`, `gathered`, `split`.
 - **Only the commands of the math table of `chb`,** so that the PDF and the EPUB agree. The macros of the notation registry are in the table.
-- **A formula in math is upright**, as `$\mathrm{H_2O}$` or `$\mathrm{N_2O_5}$`, until `\ce{}` works (section 12). A short formula with no index, as CO or NaCl, can stand in the prose.
+- **A formula in math is upright**, as `$\mathrm{H_2O}$` or `$\mathrm{N_2O_5}$`, or better as `$\ce{H2O}$` (section 12). A short formula with no index, as CO or NaCl, can stand in the prose.
 - **No `\text{}` with math inside.** No `\left` and `\right` pairs that span lines.
 
 ## 5. Block forms
@@ -204,16 +204,18 @@ Statements, laws, models, derivations, algorithms, examples, remarks, estimates,
 ### Labs and safety
 
 ```markdown
-::: lab lab:fas-vitamin-c (The vitamin C clock) {kind=home kit=kitchen adult=true}
+::: lab lab:fas-vitamin-c (The vitamin C clock) {kind=home kit=kitchen,pharmacy,measuring materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 1 g"}
 Goal, kit, method, analysis and comparison with the published formula.
 
-::: safety
+::: safety {ghs=GHS02,GHS07,GHS09}
 Wear safety glasses and work on a tray. Iodine stains skin and cloth. Use only the products of the kit list and mix nothing else with them. Pour the waste down the sink with much water and wash your hands. If a liquid gets into an eye, rinse it with water for 15 minutes and call the local poison centre or the emergency number.
 :::
 :::
 ```
 
-`kind` is `activity`, `home`, `data` or `reproduction`. `kit` is one of the names that `chb` knows today: `kitchen`, `phone`, `maker`, `optics` or `extras`. The plan has other kits for chemistry, kitchen, pharmacy, measuring, light, electric and models, and one more kind of lab, supervised work ([plan/41-experiments.md](plan/41-experiments.md)). `chb` does not know them yet and faults on them (S004). Until it does, write `kit=kitchen` for a lab that also needs things from the pharmacy, and name them in the kit list of the lab.
+`kind` is `activity`, `home`, `supervised`, `data` or `reproduction`. `kit` names one kit or more: `kitchen`, `pharmacy`, `measuring`, `light`, `electric` and `models` ([plan/41-experiments.md](plan/41-experiments.md)). A lab uses a kit only from the level of the kit on.
+
+A home lab gives its materials in `materials`: the slug of `style/materials.yaml`, the amount for the whole lab and the concentration. A lab that uses none has `materials=none`. `chb` compares each one with the list at the level of the volume (H004). The safety block shows the pictograms of the materials in `ghs` (H006). It says how to throw things away, whom to call and, from middle school on, to wear safety glasses (H005).
 
 A data lab names its data set: `{kind=data data=daniels-johnston-1921}`. In a volume for children, an activity or a home lab with heat, sharp tools, small parts, or water near electricity has `adult=true` (H002). The rules for safety are in [writing.md](writing.md), section 6, and [plan/52-hazard-policy.md](plan/52-hazard-policy.md).
 
@@ -242,7 +244,7 @@ a little over two minutes. After $t = \qty{600}{s}$ the fraction that is left is
 - **Not a result.** A relation with the value 0 whose left side is not one symbol is a condition, as $q_1 + q_2 = 0$. A relation whose left side is not one symbol and that has no `\qty`, as $x^2 + 0.5x = 0.1$, is an equation for an unknown. `chb` does not check them.
 - **The codes.** N001: `chb` cannot compute a printed result (a symbol has no value in the block, or the reader does not know the form). N002: a result of an example is not the computed one at the printed precision. N003: a result of an estimate is not within a factor of 3. N004 and N005 are warnings: a symbol gets a second value with no mark, or a result agrees with the full precision and not with the numbers on the page. A value in a unit of another dimension is a U003 of the units check, not an N code.
 
-`chb` does not check a chemical equation, a molar mass or an oxidation number yet. Until it does (section 12), the writer and the second reader count the atoms and the charge of each equation by hand.
+`chb` counts the atoms and the charge of each equation in `\ce{...}` (Q002, Q003), and it checks an oxidation number that a formula states (Q004). It does not read an equation in words or in `\mathrm`, and it does not check a molar mass that stands in the text.
 
 ### Problems
 
@@ -349,27 +351,36 @@ The label is the tie. In chemistry3-lean the declaration carries `@[book "der:fa
 
 A translated file under `i18n/<lang>/` uses this format, with the extra front matter fields `source`, `source_hash`, `translator` and `reviewed_by`. It has the same blocks, labels, attributes, display math, references and citations as its English file, in the same order ([languages.md](languages.md)).
 
-## 12. What chemistry adds (v0.2.0 of chb)
+## 12. What chemistry adds
 
-The `chb` that `EDITION` pins, v0.1.0, does not read any form of this section. An unknown block is S004 and an unknown command is S013. Use the forms when `EDITION` pins v0.2.0. The section says what comes, so that a writer can plan a chapter. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
+### Formulas and equations
+
+Write each formula and each equation in `\ce{...}`, inside math: `$\ce{SO4^2-}$`. The syntax is the one that chemists know from LaTeX, and `docs/formulas.md` of tamnd/chemistry3-agent has all of it.
+
+```markdown
+$$ \ce{2N2O5 -> 4NO2 + O2} $$ {#eq:fas-n2o5}
+```
+
+- **Each equation balances.** A wrong one is a fault, and the message gives the right coefficients.
+- **A scheme that leaves out a by-product** says so: `\ce{A ->[-H2O] B}`, or a comment `<!-- chb:allow Q002 reason -->` with the reason.
+- **A state** is in brackets after the formula, as `H2O(l)` or `Na+(aq)`.
+- **An arrow** is `->`, `<=>` for an equilibrium or `<->` for resonance.
+
+### Structures and mechanisms
+
+A structure is a record in `structures/` and a mechanism is a record in `mechanisms/`. The figures draw them ([figures.md](figures.md)). `chb check` counts the electrons of each record (M001, M002). It does not know whether a reaction happens, so a mechanism needs a source.
+
+### Planned for v0.2.0
+
+`chb` does not read these forms today. An unknown block is S004 and an unknown command is S013. Use them when `EDITION` pins the release that has them. The section says what comes, so that a writer can plan a chapter. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
 
 | Form | What it will do | Until then |
 | --- | --- | --- |
-| `\ce{...}` | Formulas and equations with charges and states, one parser for the PDF, the EPUB, the web and the checks | `\mathrm`, as `$\mathrm{SO_4^{2-}}$` |
 | `\sub{...}` | The name or the formula of a substance, with a link to its record. Not made yet | The name in words |
 | Block `reaction`, label `rxn:` | An equation with a number, its conditions and its data | A display with a label |
-| Block `mechanism`, label `mech:` | Steps with arrows, checked against the equation of the reaction | No mechanism with drawn arrows; name the steps in words |
+| Block `mechanism`, label `mech:` | Steps with arrows, checked against the equation of the reaction | A figure that draws the record of the mechanism |
 | Block `substance`, label `sub:` | A card made from the record of a substance | A short paragraph |
-| Checks of `substances/` and `elements.yaml` | The structure of a substance against its formula, its name and its key; the mass from the atomic weights | `python tools/elements.py check`, and the format of section 2 |
-| A check of each equation | Atoms and charge on both sides; oxidation numbers | Two people count |
 | A check of each thermodynamic value | Compares the text with the tables | A citation for each value |
-| Checks with `style/materials.yaml`, and the restricted list | Faults on a lab with another material, and starts the safety review | The rules of [writing.md](writing.md), section 6 |
-
-An equation today is a display, with the arrow in LaTeX:
-
-```markdown
-$$ \mathrm{2\,N_2O_5 \rightarrow 4\,NO_2 + O_2} $$ {#eq:fas-n2o5}
-```
 
 The three blocks have a number from the counter of the statements, as Reaction 6.4:
 
@@ -392,5 +403,3 @@ One or two sentences on the substance.
 - **A reaction** has an equation with an arrow (K010). Each species has a record in `substances/` with the same atoms and charge (K011). A species that nobody can keep in a bottle has no record: name it with `intermediates="Cl, H"`.
 - **A mechanism** names its reaction with `reaction=`. Its steps are the record that `record=` names in `mechanisms/`, or the equations in its text, or both. The steps, each one taken as often as needed, add up to the equation of the reaction (K012). The check counts atoms and charge, so it does not see that a step gives the wrong isomer. The text cites the evidence for the mechanism, or refers to an experiment or a lab (K013).
 - **A substance** takes its record from the name in its label, or from `record=` (K014). The card shows the name, the formula, the molar mass, the CAS number, the state and the hazards of the record. Do not write these again in the text.
-
-When `\ce` works, one pull request for each chapter converts its formulas. So keep them simple: `\mathrm`, `_`, `^`, `+`, `\rightarrow` and `\rightleftharpoons`, and nothing else.
