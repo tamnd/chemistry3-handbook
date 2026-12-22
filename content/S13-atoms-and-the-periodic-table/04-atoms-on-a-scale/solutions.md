@@ -72,7 +72,7 @@ The whole road is 70.925 − 68.926 = 1.999 u. The flag stands 69.723 − 68.926
 :::
 
 ::: answer exr:iso-lithium-two-numbers
-The mean is 6.967. To 6.94 belong 7.6 percent. The number 4.85 is the middle of the band. Both can be right, each for its own sample.
+The mean is 6.967. To 6.94 belong 7.6 percent. The number 4.85 is only the middle of the band. The 7.6 percent fit lithium as nature has it.
 :::
 
 ::: solution exr:iso-lithium-two-numbers

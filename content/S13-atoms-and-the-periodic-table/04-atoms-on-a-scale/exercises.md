@@ -81,7 +81,7 @@ Magnesium has isotopes with 23.985, 24.986 and 25.983 u, and the wall says 24.30
 :::
 
 ::: exercise exr:iso-beans-for-one-percent {level=3 kind=estimation}
-In the lab of @lab:iso-beans the mean of 40 beans misses the true one by about 10 percent. That is the usual error, and a single draw can do better or worse. Four times as many beans make the usual error half as large. How many beans from a large sack do you need until the usual error is 1 percent? What is the mass of so many beans, if the mean bean has 118 mg? Now think of 1 mg of table salt. It has about $10^{19}$ atoms of chlorine. What do you conclude for the number on the wall?
+You take 40 beans from a large sack, as in @lab:iso-beans. Their mean misses the true one by about 10 percent. That is the usual error, and a single draw can do better or worse. Four times as many beans make the usual error half as large. How many beans from a large sack do you need until the usual error is 1 percent? What is the mass of so many beans, if the mean bean has 118 mg? Now think of 1 mg of table salt. It has about $10^{19}$ atoms of chlorine. What do you conclude for the number on the wall?
 :::
 
 ::: exercise exr:iso-ring-atom-by-atom {level=3 kind=estimation}

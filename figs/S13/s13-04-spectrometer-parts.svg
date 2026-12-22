@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-04-spectrometer-parts from figs/S13/s13-04-spectrometer-parts.py, function parts; fig:iso-spectrometer-parts -->
-<metadata id="m3-figure">{"name": "s13-04-spectrometer-parts", "source": "figs/S13/s13-04-spectrometer-parts.py", "function": "parts", "labels": ["fig:iso-spectrometer-parts"], "sha256": "8f992160655db69150c2d25748adc3929133cad9264fd3bbcf94339d0eb5a626", "kind": "apparatus", "alt": "A mass spectrometer from left to right. One: a little neon gas comes in. Two: electrons knock one electron out of an atom, and an ion is left. Three: two plates pull the ions and make them fast. Four: a magnet bends their way, and the lighter ions bend more. Five: a counter counts the ions that arrive in each place."}</metadata>
+<metadata id="m3-figure">{"name": "s13-04-spectrometer-parts", "source": "figs/S13/s13-04-spectrometer-parts.py", "function": "parts", "labels": ["fig:iso-spectrometer-parts"], "sha256": "2f9fa037f39cbe05a6bf877d0afa7b5a2b317046491081bd7ad5aac585a3051a", "kind": "apparatus", "alt": "A mass spectrometer from left to right. One: a little neon gas comes in. Two: electrons knock one electron out of an atom, and an ion is left. Three: two plates pull the ions and make them fast. Four: a magnet bends their way, and the lighter ions bend more. Five: a counter counts the ions that arrive in each place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,7 +87,7 @@
 <path clip-rule="nonzero" d="M 2 36 L 90 36 L 90 105 L 2 105 Z M 2 36 "/>
 </clipPath>
 </defs>
-<path fill="#e4e6e8" d="M 197.46 167.88 L 288.14 167.88 L 288.14 48.79 L 197.46 48.79 Z M 197.46 167.88 "/>
+<path fill="#e4e6e8" d="M 197.46 137.14 L 288.14 137.14 L 288.14 48.79 L 197.46 48.79 Z M 197.46 137.14 "/>
 <path fill="#e7f0f0" d="M 68.88 90.74 L 70.64 90.51 L 72.28 89.83 L 73.67 88.75 L 74.75 87.37 L 75.43 85.72 L 75.65 83.97 L 75.65 56.91 L 75.43 55.16 L 74.75 53.52 L 73.67 52.13 L 72.28 51.05 L 70.64 50.37 L 68.88 50.14 L 22.88 50.14 L 21.12 50.37 L 19.48 51.05 L 18.09 52.13 L 17.02 53.52 L 16.34 55.16 L 16.11 56.91 L 16.11 83.97 L 16.34 85.72 L 17.02 87.37 L 18.09 88.75 L 19.48 89.83 L 21.12 90.51 L 22.88 90.74 Z M 68.88 90.74 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 74.84 -88.24 L 76.59 -88.02 L 78.24 -87.34 L 79.63 -86.26 L 80.7 -84.87 L 81.38 -83.22 L 81.61 -81.47 L 81.61 -54.4 L 81.38 -52.64 L 80.7 -51 L 79.63 -49.61 L 78.24 -48.53 L 76.59 -47.85 L 74.84 -47.62 L 28.8 -47.62 L 27.04 -47.85 L 25.4 -48.53 L 24.01 -49.61 L 22.93 -51 L 22.25 -52.64 L 22.03 -54.4 L 22.03 -81.47 L 22.25 -83.22 L 22.93 -84.87 L 24.01 -86.26 L 25.4 -87.34 L 27.04 -88.02 L 28.8 -88.24 Z M 74.84 -88.24 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>

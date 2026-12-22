@@ -38,7 +38,7 @@ Now try magnesium. It has three isotopes with nearly 24, 25 and 26 u, and the wa
 Three mixtures of the isotopes of magnesium with one and the same mean. The numbers are shares in percent. Only (b) is the magnesium of nature.
 :::
 
-One number cannot tell you two unknown shares. If you move some atoms from both ends to the middle, the mean stays where it is. So the wall does not know which mixture it is. For three isotopes or more you need the spectrum.
+One number cannot tell you two unknown shares. Take one atom from each end and put two into the middle. The mean hardly moves. So the wall does not know which mixture it is. For three isotopes or more you need the spectrum.
 
 The way forward always works: from the shares to the mean, there is one answer. The way back works with two isotopes only.
 
@@ -86,7 +86,7 @@ No. Each number has as many figures as nature allows. @fig:iso-last-figure compa
 Four numbers of the table and the width of their band. The number of figures follows from the band.
 :::
 
-Gold has one isotope. There is nothing to mix, so the number is the mass of each gold atom, and it can have many figures. Chlorine has two, and their shares differ a little from place to place. The mean lies between 35.446 and 35.457, and the wall prints 35.45. For lead the band goes from 206.14 to 207.94. A second figure after the point would be right in one mine and wrong in the next.
+Gold has one isotope. There is nothing to mix, so the number is the mass of each gold atom, and it can have many figures. Chlorine has two, and their shares differ a little from place to place. The mean lies between 35.446 and 35.457, and the wall prints 35.45. For lead the band goes from 206.14 to 207.94. Even the 2 after the point is right only for common lead. In some rocks the mean is a whole unit away.
 
 So what is the 35.45? It is the mean mass of the chlorine atoms that you meet on Earth, compared with one twelfth of a carbon-12 atom. It is true for a crowd and for no single atom. And with two known masses it even tells you the crowd: about 76 light ones and 24 heavy ones in a hundred.
 

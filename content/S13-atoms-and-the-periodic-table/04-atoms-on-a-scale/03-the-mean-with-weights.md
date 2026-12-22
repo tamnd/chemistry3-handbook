@@ -61,7 +61,7 @@ You can also see the mean without a sum. In @fig:iso-seesaw-of-chlorine a light 
 Two heaps on a bar. Each small square is one atom. The bar is level when the foot stands at the mean.
 :::
 
-It is like two children on a seesaw. The one with less mass sits farther out. Here the foot stands 0.48 u from the large heap and 1.52 u from the small one. The small heap has the longer arm.
+It is like two children on a seesaw. The one with less mass sits farther out. Here the foot stands 0.48 u from the large heap and 1.52 u from the small one. The small heap has the longer arm. On this bar each atom counts as one, light or heavy. Its mass is its place on the scale, and not its pull.
 
 So you can put the mean on the line before you compute. It lies *between* the isotopes, and it lies *nearer to the heap with more atoms*. In @fig:iso-weights-on-a-bar the shares change, and the foot goes with them.
 
@@ -69,7 +69,7 @@ So you can put the mean on the line before you compute. It lies *between* the is
 Three mixtures of the same two isotopes. Ten, fifty and ninety of a hundred atoms are heavy.
 :::
 
-@fig:iso-mean-between-ends shows six elements from nature. Look for the flag in each row. It never stands outside, and it stands close to the large disc.
+@fig:iso-mean-between-ends shows six elements from nature. Look for the flag in each row. It never stands outside, and it stands nearer to the larger disc.
 
 ::: figure fig:iso-mean-between-ends {fig=s13-04-mean-between-ends width=1}
 The isotopes of six elements. A larger disc means a larger share, and the flag is the mean.

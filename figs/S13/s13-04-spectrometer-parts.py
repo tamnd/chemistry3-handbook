@@ -19,7 +19,7 @@ assert f"{R2 / R1:.3f}" == "1.049"
             "Five: a counter counts the ions that arrive in each place.")
 def parts(c):
     page(c, FULL, 2.7)
-    c.path([(X, 0.75), (X + 3.35, 0.75), (X + 3.35, 5.15), (X, 5.15)], closed=True, color=None, fill=tint("#6B7280", 0.82), layer=FILL)
+    c.path([(X, Y - R2), (X + 3.35, Y - R2), (X + 3.35, 5.15), (X, 5.15)], closed=True, color=None, fill=tint("#6B7280", 0.82), layer=FILL)
     c.text((X + 2.1, 4.75), "4 a magnet bends", pos="center")
     c.rounded_rect(0.5, 3.6, 2.7, 5.1, 0.25, color="ink", width=1.0, fill=tint(LIGHT, 0.9))
     c.arrow((1.0, 6.1), (1.0, 5.2), color="ink", width=1.0)

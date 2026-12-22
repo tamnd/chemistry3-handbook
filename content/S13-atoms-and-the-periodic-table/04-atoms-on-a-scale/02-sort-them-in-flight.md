@@ -64,9 +64,9 @@ In 1912 J. J. Thomson in Cambridge sent ions of several gases onto a photographi
 A drawing of such a plate, and not a photograph. Each curve belongs to one mass.
 :::
 
-What could have the mass 22? There were ideas. Carbon dioxide has 44, and with a double charge it bends like a particle of 22. So the gas was cooled until all carbon dioxide froze out. The line at 44 disappeared, and the line at 22 stayed. Somebody else thought of a molecule of neon with two hydrogen atoms. But the purest neon gave the same two lines in the same strength.
+What could have the mass 22? There were ideas. Carbon dioxide has 44, and with a double charge it bends like a particle of 22. So the gas was cooled until all carbon dioxide froze out. The line at 44 disappeared, and the line at 22 stayed. Perhaps some other gas was mixed in? But the purest neon gave the same two lines in the same strength. Thomson also thought of a molecule of neon with two hydrogen atoms. But neon joins with nothing, and nobody had ever found such a molecule.
 
-One idea was left. There are two sorts of neon atoms, with the same chemistry and with different masses. In 1919 F. W. Aston built a better machine in the same laboratory, and it gave him the two masses, 20.00 and 22.00. The number for neon in the tables was 20.2 at that time. Aston wrote that it lies between the masses of the two sorts, "but corresponded with neither of them" [@aston1922].
+One idea was left. There are two sorts of neon atoms, with the same chemistry and with different masses. In 1919 F. W. Aston built a better machine in the same laboratory, and it gave him the two masses, 20.00 and 22.00. The number for neon in the tables was 20.2 at that time. This was the proof that he had looked for: the accepted number lies between the masses of the two sorts, "but corresponded with neither of them" [@aston1922].
 
 There was a third line at 21, and Aston found it extremely faint. He was not sure what it was. Today we know that it is neon too. 27 of 10,000 neon atoms have this mass.
 

@@ -57,7 +57,7 @@ First write the mass of one atom in grams:
 $$ 63.546 \times 1.6605 \times 10^{-24}\ \text{g} = 1.055 \times 10^{-22}\ \text{g}. $$
 Then see how often it fits into 5 g:
 $$ \frac{\qty{5}{g}}{1.055 \times 10^{-22}\ \text{g}} = 4.7 \times 10^{22}. $$
-That is 47 thousand million million million atoms. Suppose that you count one atom each second and never sleep. You need 1.5 thousand million million years. The whole universe is not that old.
+That is 47 thousand million million million atoms. Suppose that you count one atom each second and never sleep. You need 1.5 thousand million million years. The whole universe is a hundred thousand times younger.
 :::
 
 @fig:iso-coin-count shows the same way as a picture. Go along it from left to right when you do such a problem.

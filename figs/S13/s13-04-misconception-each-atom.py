@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
 def boxes(c):
     page(c, FULL, 2.4)
     heavy = places_of(20, 5)
-    for x0, words, right in ((0.5, "wrong: twenty atoms of 35.45", False), (7.0, "right: two kinds, and the mean is 35.45", True)):
+    for x0, words, right in ((0.5, "wrong: twenty atoms of 35.45", False), (7.0, "right: two kinds, and the mean is near 35.45", True)):
         c.rounded_rect(x0, 1.0, x0 + 5.95, 5.8, 0.12, color="muted", width=1.0)
         for k in range(20):
             x, y = x0 + 0.62 + 1.18 * (k % 5), 1.6 + 1.2 * (k // 5)
