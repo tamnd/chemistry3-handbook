@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="190.51pt" viewBox="0 0 374.02 190.51">
-<!-- figure p2-06-ruled-out from figs/P2/p2-06-ruled-out.py, function ruled_out; no label -->
-<metadata id="m3-figure">{"name": "p2-06-ruled-out", "source": "figs/P2/p2-06-ruled-out.py", "function": "ruled_out", "labels": [], "sha256": "1f482ad352bd539368793e90b4ec5a8eb19438d1a32e504502c5ad52595d5e1f", "kind": "graph", "sidecar": "66cf4d4d7cd3bd7da61044f4daa1cb6d16f61fd832d8996bad0c1d155b0fd4f6", "alt": "Two graphs with the same points of run 26. Left, the curve for a molecule that breaks alone goes through all points. Right, the curve for two molecules that must meet starts the same way, then stays far above the points."}</metadata>
+<!-- figure p2-06-ruled-out from figs/P2/p2-06-ruled-out.py, function ruled_out; fig:fas-ruled-out -->
+<metadata id="m3-figure">{"name": "p2-06-ruled-out", "source": "figs/P2/p2-06-ruled-out.py", "function": "ruled_out", "labels": ["fig:fas-ruled-out"], "sha256": "1f482ad352bd539368793e90b4ec5a8eb19438d1a32e504502c5ad52595d5e1f", "kind": "graph", "sidecar": "66cf4d4d7cd3bd7da61044f4daa1cb6d16f61fd832d8996bad0c1d155b0fd4f6", "alt": "Two graphs with the same points of run 26. Left, the curve for a molecule that breaks alone goes through all points. Right, the curve for two molecules that must meet starts the same way, then stays far above the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

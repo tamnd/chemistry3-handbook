@@ -1,0 +1,1 @@
+- Added: Section 7 of "How Fast?", What a mechanism is: elementary steps, the mechanism of dinitrogen pentoxide and its test, two mechanisms with one law, and orders against coefficients.

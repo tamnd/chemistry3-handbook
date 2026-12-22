@@ -45,3 +45,10 @@ title: Solutions
 3. The points no longer lie on a line, and at 0 °C the value $1/T$ does not exist. The law needs the absolute temperature, which is zero when no energy of motion can be taken out any more.
 4. Nothing. The heat is the difference between the start and the end. The rate depends on the hill between them.
 :::
+
+::: answer chk:what-a-mechanism-is
+1. $\ce{NO3}$ and $\ce{NO}$. In step 2 the $\ce{NO2}$ stands on both sides: it goes in and comes out. It is there because the $\ce{NO3}$ needs a partner that hits it, and because its amount is in the rate of the step.
+2. No. An intermediate is made first and used later. Iodide is there from the start, the slow step uses it, and the fast step gives it back. A substance that takes part and comes back is a catalyst, and Chapter 7 is about them. The iodine is the intermediate.
+3. No. In one elementary step A and B would have to meet, and the rate would have the order one in B as well. There must be a step in which A acts without B.
+4. Not with the rate law. They must find something in which the mechanisms differ: an intermediate that only one of them has, or a substance that takes an intermediate away, like the $\ce{NO}$ in the gas of 1921.
+:::
