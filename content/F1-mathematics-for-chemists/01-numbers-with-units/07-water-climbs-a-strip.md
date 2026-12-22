@@ -19,7 +19,8 @@ Take half an hour. Two people are better than one: one looks at the water and th
 ::: safety
 
 - **Water:** use cold water from the tap, not more than a cup of it. Nobody drinks it after the lab. Wipe up each spill at once, because a wet floor is slippery. Keep the water away from sockets and from the phone.
-- **The cup:** take one of clear plastic and not of glass, because wet hands drop things.
+- **Eyes:** you need no safety glasses here, because there is only cold water in the cup. They are for every lab in which something else can splash or break.
+- **The cup:** take one of clear plastic and not of glass, because wet hands drop things. Take one that held no cleaning product before.
 - **Scissors:** sit down while you cut, and cut away from your hand. A younger child cuts with an adult beside it. Put the scissors away when the strips are ready.
 - **Only water.** No alcohol, no nail polish remover and no cleaning product comes into the cup. The people who measured with alcohol worked in a laboratory.
 - **Throw away:** the water goes into the sink and the strips into the waste bin.
@@ -82,6 +83,8 @@ Can we trust this? Three sorts of filter paper were tested with ethanol, and the
 What is the length? Not the width of a hole. In one of the three papers the holes are 2.5 µm wide on average, and its length is 0.08 µm, thirty times less. The way between the fibres winds, it has narrow places, and the number in front is hidden too. The units found a length that belongs to the paper. They did not say which.
 
 ## Change one thing
+
+The safety rules of the lab hold here too.
 
 - **Water from the fridge.** At 5 °C the viscosity is 1.52 mPa s [@iapws2011]. If you take the surface tension as unchanged, by which factor should the slope fall? Run the second strip and see. The paper and the air warm the thin water, so expect a smaller change than you computed.
 - **Turn the paper.** Cut one strip along the filter and one across it. Is the length of the paper the same in both directions? The ink on the Japanese paper made ellipses and not circles.
