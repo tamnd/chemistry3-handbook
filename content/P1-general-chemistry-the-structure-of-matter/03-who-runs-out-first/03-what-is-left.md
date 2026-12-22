@@ -41,6 +41,27 @@ The sum of the last row is $1.475 + 1.048 + 0.429 + 2.048 = 5.000$ g. At the sta
 
 The sum of the masses costs you one line, and it finds almost every mistake. Do it each time. The water in the table is only the water that the reaction makes. The water that was in the glass before is not counted.
 
+A computer can fill the table too, and the work is short. Here it is in the language Go. A coefficient has the sign of the middle row, minus for what is used and plus for what is made.
+
+```go file=examples/P1/who-runs-out/main.go region=table
+// table lets the reaction run as often as it can.
+func table(start, coef []float64) (change, end []float64) {
+    runs := math.Inf(1)
+    for i, c := range coef {
+        if c < 0 { // used, not made
+            runs = min(runs, start[i]/-c)
+        }
+    }
+    for i, c := range coef {
+        change = append(change, c*runs)
+        end = append(end, start[i]+c*runs)
+    }
+    return change, end
+}
+```
+
+The first loop looks for the smallest quotient. The second one writes the middle row and adds it to the first row. The whole program is in the folder `examples/P1/who-runs-out` of the repository of this book. Give it the amounts of glass 5, and it prints the first three rows of the table in @ex:lim-glass-five.
+
 ## A flame that gets too little air
 
 Methane is the main part of natural gas. It burns by $\ce{CH4 + 2O2 -> CO2 + 2H2O}$. What if there is too little oxygen? On paper we can let 16.0 g of methane meet 48.0 g of oxygen.
