@@ -1,0 +1,1 @@
+- Changed: `docs/figures.md` says what to do when you change a record that many figures share: draw the figures of all volumes again after a rebase, and look at the open pull requests that use it.
