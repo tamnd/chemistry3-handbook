@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.11pt" height="127.82pt" viewBox="0 0 299.11 127.82">
 <!-- figure f3-11-method-against-laboratory from figs/F3/f3-11-method-against-laboratory.py, function method_against_laboratory; fig:man-method-against-laboratory -->
-<metadata id="m3-figure">{"name": "f3-11-method-against-laboratory", "source": "figs/F3/f3-11-method-against-laboratory.py", "function": "method_against_laboratory", "labels": ["fig:man-method-against-laboratory"], "sha256": "b34ed651b3e13106575935a13de1ba88ce037ac7248951d19931cd33d3f0a2f9", "kind": "graph", "alt": "Two columns of six dots, joined by six thin lines. Under method A the dots spread from 94 to 105 around the known value 100. Under method B they lie close together near 89, all below the line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-method-against-laboratory", "source": "figs/F3/f3-11-method-against-laboratory.py", "function": "method_against_laboratory", "labels": ["fig:man-method-against-laboratory"], "sha256": "3a96181f0e80299c9a408de82b7eab74befc4402c9b80e4f5a1946ff25ac362c", "kind": "graph", "alt": "Two columns of six dots, joined by six thin lines. Under method A the dots spread from 94 to 105 around the known value 100. Under method B they lie close together near 89, all below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

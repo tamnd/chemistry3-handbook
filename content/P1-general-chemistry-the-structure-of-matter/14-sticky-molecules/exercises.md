@@ -98,7 +98,7 @@ The two strands of DNA are held together by hydrogen bonds between pairs of flat
 A gecko has a mass of 50 g. One hair of its toe can hold 40 µN (@sec:clouds-that-lean).
 
 1. How many hairs must hold at the same time to carry the animal?
-2. There are about 14 400 hairs on one square millimetre of a toe [@autumn2002]. How large is the area that these hairs need? How far is one hair from the next, if they stand in rows and lines?
+2. There are about 14,400 hairs on one square millimetre of a toe [@autumn2002]. How large is the area that these hairs need? How far is one hair from the next, if they stand in rows and lines?
 3. Do the same for a person of 70 kg. Compare the area with that of your hand. So why do people not walk up walls with a pad of such hairs? Name one reason that the sum has left out.
 :::
 

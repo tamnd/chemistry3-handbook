@@ -74,7 +74,7 @@ Far out the pull rules, close in the cost of the small room. The sum has its low
 There is a lowest point. *The electron does not fall in, because the small room near the nucleus would cost more than the pull can pay.* No wall is needed for this, and no running in circles. This is why an atom has a size at all.
 
 ::: remark
-**How much of this is luck?** The lowest point lies at the radius $a_0$ of Bohr's first circle, and its energy is that of the hydrogen atom. This good fit comes from our choice of $2\pi r$. With $4r$ the lowest point would lie at 131 pm and $-5.5$ eV. What does not depend on the choice is the form of the curve. The cost goes with one over $r^2$ and the pull with one over $r$. So close to the nucleus the cost always wins. The full theory is Schrödinger's equation of 1926. It gives $-13.6$ eV without any choice, and Volume Q1 solves it.
+**How much of this is luck?** The lowest point lies at the radius $a_0$ of Bohr's first circle, and its energy is that of the hydrogen atom. This good fit comes from our choice of $2\pi r$. With $4r$ the lowest point would lie at 131 pm and $-5.5$ eV. What does not depend on the choice is the form of the curve. The cost goes with one over $r^2$ and the pull with one over $r$. So close to the nucleus the cost always wins. The full theory is Schrödinger's equation of 1926. It gives $-13.6$ eV without any choice, and volume Q1 solves it.
 :::
 
 ## It cannot lie still {#sec:orb-cannot-lie-still}

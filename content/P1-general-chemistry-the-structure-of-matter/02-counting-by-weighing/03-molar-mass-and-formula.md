@@ -118,7 +118,7 @@ A better balance would help. A different measurement helps more.
 
 ## From the ratio to the molecule
 
-Look at @fig:mol-same-empirical-formula. Formaldehyde, a poisonous gas, has the formula $\ce{CH2O}$. Acetic acid, the sour part of vinegar, is $\ce{C2H4O2}$. Glucose is $\ce{C6H12O6}$. All three have one oxygen and two hydrogens for every carbon, so an analysis gives the same percentages for all of them. To tell them apart you need to know how heavy a molecule is.
+Look at @fig:mol-same-empirical-formula. Formaldehyde, a poisonous gas, has the formula $\ce{CH2O}$. Acetic acid, the sour part of vinegar, also called ethanoic acid, is $\ce{C2H4O2}$. Glucose is $\ce{C6H12O6}$. All three have one oxygen and two hydrogens for every carbon, so an analysis gives the same percentages for all of them. To tell them apart you need to know how heavy a molecule is.
 
 ::: figure fig:mol-same-empirical-formula {fig=p1-02-same-empirical-formula width=1}
 Three substances with one empirical formula, $\ce{CH2O}$. Their molecules have one, two and six of these units. Grey is carbon, red is oxygen, small and white is hydrogen.

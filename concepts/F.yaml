@@ -1187,3 +1187,17 @@
     en: [peroxide former, peroxide formers]
   home: F2/13-waste-and-storage/04-who-stands-beside-whom
   prerequisites: [hazard]
+- id: near-miss
+  term:
+    en: near miss
+  forms:
+    en: [near miss, near misses]
+  home: F2/14-when-something-happens/04-tell-the-next-person
+  prerequisites: [hazard]
+- id: incident-report
+  term:
+    en: incident report
+  forms:
+    en: [incident report, incident reports]
+  home: F2/14-when-something-happens/04-tell-the-next-person
+  prerequisites: [near-miss]

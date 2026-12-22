@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hai nồi canh, mỗi nồi được một thìa muối. Nồi nhỏ thì mặn, nồi lớn thì nhạt. Lưỡi của bạn không biết bạn đã dùng bao nhiêu muối. Mỗi lần nó chỉ gặp một ngụm, và điều đáng kể là lượng muối trong ngụm ấy.
+Hai nồi canh, mỗi nồi được một thìa muối. Nồi nhỏ thì mặn, nồi lớn thì nhạt. Lưỡi của bạn không biết bạn đã dùng bao nhiêu muối. Mỗi lần nó chỉ gặp một ngụm, và điều quan trọng là lượng muối trong ngụm ấy.
 
 Phản ứng trong một cái cốc cũng giống như lưỡi. Hai phân tử có thể phản ứng khi chúng gặp nhau, và chúng gặp nhau thường xuyên đến đâu thì tuỳ thuộc vào việc chúng chen nhau sát đến mức nào. Vì vậy ta muốn có một con số nói rằng một chất lỏng đông đúc ra sao, dù bạn có một giọt hay cả một xô.
 

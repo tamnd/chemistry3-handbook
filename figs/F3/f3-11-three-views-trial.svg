@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.36pt" height="127.27pt" viewBox="0 0 379.36 127.27">
 <!-- figure f3-11-three-views-trial from figs/F3/f3-11-three-views-trial.py, function three_views_trial; fig:man-three-views -->
-<metadata id="m3-figure">{"name": "f3-11-three-views-trial", "source": "figs/F3/f3-11-three-views-trial.py", "function": "three_views_trial", "labels": ["fig:man-three-views"], "sha256": "b6f9c39cec429cd5988364a72d2905e138d5c59ae917ac5f7c61eb0fcfbbca6c", "kind": "three-views", "alt": "Three pictures. What you can see: a heap of powder at the top and three bottles filled from it. What the crowd does: three heaps of dots side by side, each with its own middle, and the middles are far from each other. What the symbols say: the square of s R is the square of s L plus the square of s r."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-three-views-trial", "source": "figs/F3/f3-11-three-views-trial.py", "function": "three_views_trial", "labels": ["fig:man-three-views"], "sha256": "088618ae99d5da52a1d77df6efdb3fd2628e8411271e2b3f8da22a6c260c4ed0", "kind": "three-views", "alt": "Three pictures. What you can see: a heap of powder at the top and three bottles filled from it. What the crowd does: three heaps of dots side by side, each with its own middle, and the middles are far from each other. What the symbols say: the square of s R is the square of s L plus the square of s r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,7 +32,7 @@ The eye gets one colour from the whole flame. The prism gets the parts. Kirchhof
 
 ## The chemistry of the sun {#sec:lin-chemistry-of-the-sun}
 
-Sunlight shows a band with thousands of thin dark lines in it. In Section 5.4 you met the reason. The gas around the sun takes out of the white light exactly what the same gas would give out. So the dark lines can be read like bright ones, and @fig:lin-sun-dark-lines reads eight of them.
+Sunlight shows a band with thousands of thin dark lines in it. In @sec:from-lines-to-levels you met the reason. The gas around the sun takes out of the white light exactly what the same gas would give out. So the dark lines can be read like bright ones, and @fig:lin-sun-dark-lines reads eight of them.
 
 ::: figure fig:lin-sun-dark-lines {fig=p1-05-sun-dark-lines width=1}
 Eight dark lines of the sun over the bright lines of three elements. The true spectrum has many more. The two lines at 393 and 397 nm belong to the ion $\ce{Ca+}$, and the one at 423 nm belongs to the calcium atom.

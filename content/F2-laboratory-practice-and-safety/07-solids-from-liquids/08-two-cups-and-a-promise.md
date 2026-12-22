@@ -20,13 +20,13 @@ Write down your guess before you start: after a week I find ______ g of sugar an
 | Where does it go when I am finished? | into the sink with a lot of water |
 | What would make me stop? | a small child at the table, or water that is too hot for the hand |
 
-::: lab lab:cry-sugar-and-epsom (Two cups and a promise) {kind=home kit=kitchen,pharmacy,measuring materials="water, warm-water 500 mL, sugar 100 g, epsom-salt 100 g, measuring-jug 1 piece, thermometer 1 piece, pocket-scale 1 piece, coffee-filter 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:cry-sugar-and-epsom (Two cups and a promise) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 500 mL, sugar 100 g, epsom-salt 100 g, measuring-jug 1 piece, thermometer 1 piece, pocket-scale 1 piece, coffee-filter 2 pieces, safety-glasses 2 pieces"}
 
 You make two solutions that hold more than they can keep, wait, and weigh what falls out. The start takes an hour. The Epsom salt needs a day and the sugar a week, and both need some days more to dry. @fig:cry-lab-cups has the four pictures.
 
 ::: safety
 
-- **The water:** it comes from the warm tap and is never hotter than 50 °C, because hotter water burns the skin. Look at the thermometer before you pour, and add cold water if you have to. No stove, no kettle and no microwave: hot syrup sticks to the skin and goes on burning.
+- **The water:** it comes from the warm tap, and an adult takes it. It is never hotter than 50 °C, because hotter water burns the skin. The adult looks at the thermometer before anybody pours, and adds cold water if it is too hot. No stove, no kettle and no microwave: hot syrup sticks to the skin and goes on burning.
 - **Wear:** safety glasses, each person at the table, because drops jump when you stir. In an eye: rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **Not for food:** the crystals look like sweets, and Epsom salt is a medicine. Nobody tastes either of them. Write "lab, not food" on both cups. Until the end they stand on a high shelf where no child and no pet gets to them.
 - **The thermometer:** take a thermometer without mercury. If it has a display, there can be a button battery in it too.
@@ -53,7 +53,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 **The start.**
 
 1. Mark the cups "sugar" and "Epsom", weigh each one with its spoon, and write the masses down. Weigh 100 g of sugar into the first and 100 g of Epsom salt into the second. Take a few grains of each away on two pieces of paper. They are the seeds for later.
-2. Fill the jug with 500 mL of warm water, 50 °C at most.
+2. An adult fills the jug with 500 mL of warm water, 50 °C at most.
 3. Put the cup with the sugar on the scale and add 40 g of the water. Give the Epsom salt 50 g. Pour the rest into the bowl and set both cups in it.
 4. Stir both for ten minutes, by turns. Some grains may stay at the bottom. Leave them. They count as crystals from the start, and the law does not ask when a crystal was made.
 5. Take the cups out and dry them on the outside. Weigh each cup with all that is in it, and with its spoon. What is missing against the sum of steps 1 and 3 has gone into the air already. Write it down too, and lay the saucers on.

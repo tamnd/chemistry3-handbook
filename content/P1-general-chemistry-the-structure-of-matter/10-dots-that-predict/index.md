@@ -12,7 +12,7 @@ The two formulas are $\ce{CO2}$ and $\ce{SiO2}$. In the periodic table silicon s
 
 In 1902 Gilbert Lewis sketched atoms as cubes in a private note, with one outer electron at each corner. He published them in 1916, in a paper on how atoms hold together [@lewis1916]. Two cubes that touch along an edge have two electrons in common. Two cubes that touch with a face have four. @fig:lew-opening shows both. A few pages later in the same paper he puts the cubes aside and writes two dots between two letters. The cubes are gone from chemistry. The dots are still here, and every chemist uses them, mostly with a line in the place of two dots.
 
-It looks like a toy. You need a pencil, the periodic table and the ability to count to about thirty. With that you will foretell which atoms hold each other, how long the bonds are compared with each other, and where a molecule can be attacked. You will also find molecules in front of which the pencil fails. Whether it can tell the gas from the stone is a question for section 4, and the answer is not the one that you may hope for.
+It looks like a toy. You need a pencil, the periodic table and the ability to count to about thirty. With that you will foretell which atoms hold each other, how long the bonds are compared with each other, and where a molecule can be attacked. You will also find molecules in front of which the pencil fails. Whether it can tell the gas from the stone is a question for @sec:lew-gas-or-stone, and the answer is not the one that you may hope for.
 
 ## Goals
 

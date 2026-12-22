@@ -12,7 +12,7 @@ So in the same paper Lewis let the cube go. He drew the electrons together into 
 
 How should $\ce{SF6}$ be drawn? With twelve electrons round sulfur and no charges, or with eight and a set of ions? Both drawings are in use. In 1995 Suidan and co-authors asked teachers to put the full count before the small charges, because computed electron distributions fit that better [@suidan1995]. Many textbooks still do the opposite. The quarrel is about the language more than about the molecule, for both sides agree on its shape, its lengths and its energy. But a language forms what people think. If you draw twelve, somebody will ask where sulfur keeps them. If you draw ions, somebody will look for free fluoride.
 
-A model with no such trouble exists. It gives up the idea that each pair belongs to two atoms from the start. You meet it in Chapter 12, and there you pay with more work.
+A model with no such trouble exists. It gives up the idea that each pair belongs to two atoms from the start. You meet it in Chapter 12 for molecules of two atoms, and even there you pay with more work.
 
 ## Where it goes
 

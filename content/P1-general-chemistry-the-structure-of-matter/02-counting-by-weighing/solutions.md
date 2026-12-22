@@ -188,9 +188,9 @@ In warmer gas the molecules stand farther apart, and more of them are water. Eac
 :::
 
 ::: solution exr:mol-room-of-one
-One mole has the mass $M$ and so the volume $M/\varrho$. Share this volume among $N_\mathrm{A}$ particles: each gets $a^3 = M/(\varrho\,N_\mathrm{A})$. For water, $18.015/(0.997 \times 6.022\times10^{23}) = 3.00\times10^{-23}$ cm³, and the third root is $3.11\times10^{-8}$ cm. For iron, 55.845 and 7.87 give $2.28\times10^{-8}$ cm.
+One mole has the mass $M$ and so the volume $M/\rho$. Share this volume among $N_\mathrm{A}$ particles: each gets $a^3 = M/(\rho\,N_\mathrm{A})$. For water, $18.015/(0.997 \times 6.022\times10^{23}) = 3.00\times10^{-23}$ cm³, and the third root is $3.11\times10^{-8}$ cm. For iron, 55.845 and 7.87 give $2.28\times10^{-8}$ cm.
 
-For a gas $M/\varrho$ is the molar volume, so $a = (V_\mathrm{m}/N_\mathrm{A})^{1/3}$ and nothing in it depends on the gas. With 24,790 cm³ this is $3.45\times10^{-7}$ cm. In water and iron the cube is about as large as the molecule itself, so the molecules touch. In a gas the edge is about ten times as long. A check from another side: @sec:counting-a-gas gave 3.5 nm for nitrogen.
+For a gas $M/\rho$ is the molar volume, so $a = (V_\mathrm{m}/N_\mathrm{A})^{1/3}$ and nothing in it depends on the gas. With 24,790 cm³ this is $3.45\times10^{-7}$ cm. In water and iron the cube is about as large as the molecule itself, so the molecules touch. In a gas the edge is about ten times as long. A check from another side: @sec:counting-a-gas gave 3.5 nm for nitrogen.
 :::
 
 ## For a long evening

@@ -44,4 +44,4 @@ Write down your answers before you read on, each with a reason.
 
 You close a syringe with 10 mL of air and push the plunger in to 5 mL. Now you push twice as hard. Where does the plunger stop: at 0 mL, at 2.5 mL, or somewhere else? The next section has the answer.
 
-One box holds a litre of helium, and another a litre of carbon dioxide. Both have the same temperature and the same pressure. In which box do the molecules fly faster? In which box do they push harder on the wall? This answer has to wait for section 4.
+One box holds a litre of helium, and another a litre of carbon dioxide. Both have the same temperature and the same pressure. In which box do the molecules fly faster? In which box do they push harder on the wall? This answer has to wait for @sec:what-temperature-counts.

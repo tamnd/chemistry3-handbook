@@ -68,7 +68,7 @@ The minus sign says that $\ce{N2O5}$ goes away. It says nothing about the reacti
 
 There is a problem. Ask the same question about $\ce{NO2}$ and you get another number. Each time two $\ce{N2O5}$ vanish, four $\ce{NO2}$ appear. So $\ce{NO2}$ rises twice as fast as $\ce{N2O5}$ falls, and $\ce{O2}$ rises half as fast. One reaction has three slopes. Which one is the rate?
 
-The equation settles it. Give each substance J its [stoichiometric number]{.idx} $\nu_\mathrm{J}$. This is its coefficient, with a minus sign if J is used up. In @rxn:fas-n2o5 the numbers are $-2$ for $\ce{N2O5}$, $+4$ for $\ce{NO2}$ and $+1$ for $\ce{O2}$. Divide each slope by its number, and the three agree, as in @fig:fas-one-rate-three-slopes. We write $[\mathrm{J}]$ for the concentration of J.
+The equation settles it. Give each substance J its [stoichiometric number]{.idx} $\nu_\mathrm{J}$, as in Chapter 1. This is its coefficient, with a minus sign if J is used up. In @rxn:fas-n2o5 the numbers are $-2$ for $\ce{N2O5}$, $+4$ for $\ce{NO2}$ and $+1$ for $\ce{O2}$. Divide each slope by its number, and the three agree, as in @fig:fas-one-rate-three-slopes. We write $[\mathrm{J}]$ for the concentration of J.
 
 ::: figure fig:fas-one-rate-three-slopes {fig=p2-06-one-rate-three-slopes width=1}
 Three slopes, one rate. Calculated for 10 mmol/L of $\ce{N2O5}$ at the start, with the speed of run 26. (a) At 5 min the three slopes differ. (b) Divide each by its stoichiometric number, and they are the same.
@@ -83,7 +83,7 @@ Its unit is \unit{mol/(L s)}.
 Why must all substances give the same $r$? Count how often the reaction has happened.
 
 ::: derivation der:fas-rate-from-equation (One rate for all substances) {lean="none: one step, the derivative of a sum with one term that changes"}
-Let $\xi$ be the [extent of reaction]{.idx}: the amount, in moles, by which the reaction as written has gone forward. When it goes forward by $\xi$, the amount of J changes by $\nu_\mathrm{J}\,\xi$. Let $[\mathrm{J}]_0$ be the concentration of J at the start and $V$ the volume. Then
+Let $\xi$ be the [extent of reaction]{.idx} of @def:eqp-extent: the amount, in moles, by which the reaction as written has gone forward. When it goes forward by $\xi$, the amount of J changes by $\nu_\mathrm{J}\,\xi$. Let $[\mathrm{J}]_0$ be the concentration of J at the start and $V$ the volume. Then
 $$ [\mathrm{J}] = [\mathrm{J}]_0 + \frac{\nu_\mathrm{J}\,\xi}{V}. $$
 The volume is constant, so only $\xi$ depends on the time. Take the derivative and divide by $\nu_\mathrm{J}$:
 $$ \frac{1}{\nu_\mathrm{J}}\,\frac{\mathrm{d}[\mathrm{J}]}{\mathrm{d}t} = \frac{1}{V}\,\frac{\mathrm{d}\xi}{\mathrm{d}t}. $$

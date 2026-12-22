@@ -125,7 +125,7 @@ $$ N_\text{new} = \frac{\qty{2.50}{g}}{\qty{65.33}{g/mol}}\times\qty{6.022e23}{m
 The two molar masses are the means of each mixture. Both coins are 19.05 mm wide and 1.52 mm thick [@wikipediapennyus2026]. So where the old coin has 100 atoms, the new one has 78. In zinc the atoms take more room (@fig:odd-lab-same-size).
 
 ::: figure fig:odd-lab-same-size {fig=f3-10-lab-same-size width=0.8}
-An old and a new cent, and a square of the same size from each, drawn flat. It has 81 atoms in copper and 64 in zinc. Not to scale: a real coin has about $10^{22}$ atoms.
+An old and a new cent, and a square of the same size from each, drawn flat. It has 81 atoms in copper and 64 in zinc, and the dots have the ratio of the whole coins. Not to scale: a real coin has about $10^{22}$ atoms.
 :::
 
 **The magnet:** in the steel of some coins, the iron atoms are small magnets that line up when a large one comes near. In copper and zinc nothing lines up, and you feel no pull.

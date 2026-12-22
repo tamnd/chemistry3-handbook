@@ -184,7 +184,7 @@ Nam's question is the one of the ladder: does it have to be this solvent, and do
 :::
 
 ::: answer exr:eha-winter-month
-About 6000 kWh, and by a factor of 1.5 it can be wrong on either side. With this one could bring some 60 000 litres of water to the boil. A shut sash at night saves nothing in a simple hood, and more than half in one with a controller.
+About 6000 kWh, and by a factor of 1.5 it can be wrong on either side. With this one could bring some 60,000 litres of water to the boil. A shut sash at night saves nothing in a simple hood, and more than half in one with a controller.
 :::
 ::: hint exr:eha-winter-month
 @ex:eha-hood-flow has the power. A month has about 720 hours. For the water you need 4.18 kJ for each litre and each kelvin, and a kilowatt-hour is 3600 kJ.
@@ -192,9 +192,9 @@ About 6000 kWh, and by a factor of 1.5 it can be wrong on either side. With this
 ::: solution exr:eha-winter-month
 The hood takes 8.3 kW, all day and all night:
 $$ 8.3 \times 720 \approx 6000 \text{ kilowatt-hours.} $$
-A litre of water from 20 to 100 °C takes $4.18 \times 80 = 334$ kJ, or 0.093 kWh. So the heat would do for $6000/0.093 \approx 65\,000$ litres. That is a cup of tea for each person in a city of a quarter of a million.
+A litre of water from 20 to 100 °C takes $4.18 \times 80 = 334$ kJ, or 0.093 kWh. So the heat would do for $6000/0.093 \approx 65{,}000$ litres. That is a cup of tea for each person in a city of a quarter of a million.
 
-The weakest number is the 20 K. In a mild winter it is 12 or 15 on the mean, and in a hard one 30. The speed and the opening are good to a tenth. So 4000 or 9000 kWh are possible, and 600 or 60 000 are not.
+The weakest number is the 20 K. In a mild winter it is 12 or 15 on the mean, and in a hard one 30. The speed and the opening are good to a tenth. So 4000 or 9000 kWh are possible, and 600 or 60,000 are not.
 
 The simple hood always moves the same air. If the sash is shut, the air finds its way through the gaps, and the heat goes as before. In the hood with a controller the air goes down with the opening. If people work for eight hours and the sash is shut for sixteen, two thirds of the time cost little. A hood never goes down to zero, because it has to keep its own vapours in, so the saving is a little less than two thirds. One movement of a hand in the evening is worth more than 3000 kWh in a month.
 :::

@@ -1,0 +1,2 @@
+- Fixed: P2 Chapters 5 to 7 name methanoic, ethanoic and sulfuric acid as the other chapters do, and Chapter 6 says that Chapter 1 has met the stoichiometric number and the extent of reaction.
+- Fixed: the pointer to dilution in P2 Chapter 6 goes to Chapter 2 of the same volume.

@@ -36,8 +36,8 @@ After this chapter you can:
 3. You throw a die 600 times. About how often does the five come? What will the next throw be?
 4. What is the square of 0.3, and what is the square of −0.3?
 
-The answers are: 10.2 eV; nothing, because hill meets valley; about 100 times, and nobody can say; 0.09 for both. If the second one was hard, read Section 5.1 again. We need it on the next page.
+The answers are: 10.2 eV; nothing, because hill meets valley; about 100 times, and nobody can say; 0.09 for both. If the second one was hard, read @sec:light-with-a-ruler again. We need it on the next page.
 
 ## Predict
 
-Bohr put the electron of hydrogen on a circle with a radius of 53 pm. Suppose that you could measure the place of the electron in a thousand hydrogen atoms, all in their lowest state. In how many of them would you find it more than twice as far out, beyond 106 pm? In none, in about 5, in about 50, or in more than 200? Write down a number, and how sure you are. Section 6.4 has the answer.
+Bohr put the electron of hydrogen on a circle with a radius of 53 pm. Suppose that you could measure the place of the electron in a thousand hydrogen atoms, all in their lowest state. In how many of them would you find it more than twice as far out, beyond 106 pm? In none, in about 5, in about 50, or in more than 200? Write down a number, and how sure you are. @sec:near-the-nucleus-or-at-a-distance has the answer.

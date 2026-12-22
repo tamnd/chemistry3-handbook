@@ -28,7 +28,7 @@ People who look for a new medicine ask first which shape fits into a place in th
 
 ## Where it goes
 
-Chapter 12 starts from the clouds of the electrons and asks how four equal bonds can come out of them. It also has the second look at a lone pair beside a double bond, from @exr:sha-aspirin. Chapter 14 takes the two charges of @exr:sha-two-waters and builds the pull between molecules, and from it the strange behaviour of water. In volume P2 the two sides of water explain why salt goes into it and oil does not. The two forms of @exr:sha-mirror wait for you in the volumes on organic chemistry.
+Chapter 12 starts from the clouds of the electrons and asks how four equal bonds can come out of them. Chapter 14 takes the two charges of @exr:sha-two-waters and builds the pull between molecules, and from it the strange behaviour of water. There you also see why salt goes into water and oil does not. The two forms of @exr:sha-mirror wait for you in the volumes on organic chemistry.
 
 ## Other books
 

@@ -13,6 +13,151 @@
     en: [surfactants]
   home: E1/01-soap
   prerequisites: [intermolecular-force]
+- id: hard-water
+  term:
+    en: hard water
+    vi: nước cứng
+  home: E1/01-soap
+  prerequisites: [ion, solution]
+- id: demineralization
+  term:
+    en: demineralization
+    vi: sự khử khoáng
+  home: E1/03-teeth
+  prerequisites: [acid, solubility-product]
+- id: ultraviolet-filter
+  term:
+    en: ultraviolet filter
+    vi: chất lọc tia tử ngoại
+  forms:
+    en: [ultraviolet filters, UV filter, UV filters]
+  home: E1/04-sun-and-skin
+  prerequisites: [photon]
+- id: sun-protection-factor
+  term:
+    en: sun protection factor
+    vi: chỉ số chống nắng
+  forms:
+    en: [sun protection factors, SPF]
+  home: E1/04-sun-and-skin
+  prerequisites: [ultraviolet-filter]
+- id: extraction-yield
+  term:
+    en: extraction yield
+    vi: hiệu suất chiết
+  forms:
+    en: [extraction yields]
+  home: E1/05-coffee-tea-and-a-cup-of-water
+  prerequisites: [extraction]
+- id: passive-layer
+  term:
+    en: passive layer
+    vi: lớp thụ động
+  forms:
+    en: [passive layers]
+  home: E1/06-pots-and-pans
+  prerequisites: [metallic-bond, corrosion]
+- id: contact-angle
+  term:
+    en: contact angle
+    vi: góc tiếp xúc
+  forms:
+    en: [contact angles]
+  home: E1/06-pots-and-pans
+  prerequisites: [surface-tension]
+- id: leavening
+  term:
+    en: leavening
+    vi: sự làm nở bột
+  home: E1/07-baking-powder-bread-and-bubbles
+  prerequisites: [chemical-reaction]
+- id: detergent-builder
+  term:
+    en: detergent builder
+  forms:
+    en: [detergent builders, builder, builders]
+  home: E1/08-the-laundry
+  prerequisites: [hard-water, surfactant]
+- id: fluorescence
+  term:
+    en: fluorescence
+    vi: sự huỳnh quang
+  home: E1/08-the-laundry
+  prerequisites: [photon, energy-level]
+- id: optical-brightener
+  term:
+    en: optical brightener
+    vi: chất tăng trắng quang học
+  forms:
+    en: [optical brighteners]
+  home: E1/08-the-laundry
+  prerequisites: [fluorescence]
+- id: film-formation
+  term:
+    en: film formation
+    vi: sự tạo màng
+  home: E1/10-paint-glue-and-plastic
+  prerequisites: [polymer, evaporation]
+- id: adhesion
+  term:
+    en: adhesion
+    vi: sự bám dính
+  home: E1/10-paint-glue-and-plastic
+  prerequisites: [intermolecular-force]
+- id: phosphor
+  term:
+    en: phosphor
+  forms:
+    en: [phosphors]
+  home: E1/11-batteries-lamps-and-screens
+  prerequisites: [photon, energy-level]
+- id: lithium-ion-cell
+  term:
+    en: lithium-ion cell
+    vi: pin lithium-ion
+  forms:
+    en: [lithium-ion cells, lithium-ion battery, lithium-ion batteries]
+  home: E1/11-batteries-lamps-and-screens
+  prerequisites: [galvanic-cell]
+- id: active-ingredient
+  term:
+    en: active ingredient
+    vi: hoạt chất
+  forms:
+    en: [active ingredients]
+  home: E1/12-the-medicine-cabinet
+  prerequisites: []
+- id: excipient
+  term:
+    en: excipient
+    vi: tá dược
+  forms:
+    en: [excipients]
+  home: E1/12-the-medicine-cabinet
+  prerequisites: [active-ingredient]
+- id: dosage-form
+  term:
+    en: dosage form
+    vi: dạng bào chế
+  forms:
+    en: [dosage forms]
+  home: E1/12-the-medicine-cabinet
+  prerequisites: [active-ingredient]
+- id: ingredient-list
+  term:
+    en: ingredient list
+    vi: danh sách thành phần
+  forms:
+    en: [ingredient lists, list of ingredients]
+  home: E1/13-reading-a-label
+  prerequisites: [trivial-name]
+- id: product-claim
+  term:
+    en: product claim
+  forms:
+    en: [product claims, claim, claims]
+  home: E1/13-reading-a-label
+  prerequisites: [ingredient-list]
 
 # E2 Environmental Chemistry
 - id: partition-coefficient

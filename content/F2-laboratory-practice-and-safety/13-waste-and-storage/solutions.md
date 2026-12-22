@@ -245,7 +245,7 @@ Go from the people to the students, from these to the ones with a chemistry cour
 :::
 
 ::: answer exr:was-acetone-of-a-country
-With the numbers of the solution, about 40 000 L in a year. Your own result may well be ten times smaller or larger.
+With the numbers of the solution, about 40,000 L in a year. Your own result may well be ten times smaller or larger.
 :::
 
 ::: solution exr:was-acetone-of-a-country
@@ -253,9 +253,9 @@ With the numbers of the solution, about 40 000 L in a year. Your own result may 
 
 (b) The product is
 $$ 10^{5} \times 20 \times \qty{0.020}{L} = \qty{40000}{L} . $$
-That is about one large road tanker. It is also 10 000 bottles of 5 L, each filled to its line.
+That is about one large road tanker. It is also 10,000 bottles of 5 L, each filled to its line.
 
-(c) Two rinses of 5 mL need 10 mL in place of 20 mL. That is half: 20 000 L in a year would not be bought, not be fetched and not be burned. In no single beaker would you see the difference.
+(c) Two rinses of 5 mL need 10 mL in place of 20 mL. That is half: 20,000 L in a year would not be bought, not be fetched and not be burned. In no single beaker would you see the difference.
 :::
 
 ::: hint exr:was-no-label
