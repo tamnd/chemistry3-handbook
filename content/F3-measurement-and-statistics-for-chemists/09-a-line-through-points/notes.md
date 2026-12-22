@@ -22,7 +22,7 @@ Chapter 6 shows how an uncertainty goes through any formula, and @der:fit-read-b
 
 ## Other books
 
-The handbook of statistical methods by NIST is free on the web. It has the four sets of Anscombe [@nisteda2012], and its data sets for testing software include the 36 pairs of ozone [@nistnorris]. If you want to know if your own program can fit a line, that is the place to test it. Example E18 of NIST's guide does the gas standards with full rigour, in five pages [@possolo2015]. It is harder than this chapter, and after the data lab you can follow the most of it.
+The handbook of statistical methods by NIST is free on the web. It has the four sets of Anscombe [@nisteda2012], and its data sets for testing software include the 36 pairs of ozone [@nistnorris]. If you want to know if your own program can fit a line, that is the place to test it. Example E18 of NIST's guide does the gas standards with full rigour, in five pages [@possolo2015]. It is harder than this chapter, and after the data lab you can follow most of it.
 
 ## Talk about it
 
