@@ -115,6 +115,12 @@
   dim: N L^-3 T^-1
   unit: mol/(m^3 s)
   home: P2/06-how-fast
+  chapters: [P2/08-give-a-proton-take-a-proton]
+- symbol: n
+  name: order in one substance
+  dim: 1
+  unit: 1
+  home: P2/06-how-fast
 - symbol: k
   name: rate constant of a first-order reaction
   dim: T^-1
@@ -125,6 +131,7 @@
   dim: L^3 N^-1 T^-1
   unit: m^3/(mol s)
   home: P2/06-how-fast
+  chapters: [P2/08-give-a-proton-take-a-proton]
 - symbol: t_{1/2}
   name: half-life
   dim: T
@@ -137,6 +144,11 @@
   home: P2/06-how-fast
 - symbol: E_\mathrm{a}
   name: activation energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2/06-how-fast
+- symbol: E
+  name: molar energy of a meeting of two particles
   dim: M L^2 T^-2 N^-1
   unit: J/mol
   home: P2/06-how-fast
@@ -192,6 +204,16 @@
   home: P2/08-give-a-proton-take-a-proton
 - symbol: \mathrm{pOH}
   name: pOH
+  dim: 1
+  unit: 1
+  home: P2/08-give-a-proton-take-a-proton
+- symbol: x
+  name: concentration of hydroxide ions divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/08-give-a-proton-take-a-proton
+- symbol: \varepsilon
+  name: small number that bounds the error of the short formula for a weak acid
   dim: 1
   unit: 1
   home: P2/08-give-a-proton-take-a-proton

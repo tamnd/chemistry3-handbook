@@ -6,7 +6,9 @@ The handbook has no figure yet. The names of volume P2 on this page are examples
 
 ## What the library has
 
-`docs/figures.md` of chemistry3-agent has the arguments of each helper. `ph` is `chb.figlib.physics`, `ch` is `chb.figlib.chem`, and `school`, `molecules`, `models` and `glass` are modules of `chb.figlib`.
+`docs/figures.md` of chemistry3-agent has the arguments of each helper. `ph` is `chb.figlib.physics`, `ch` is `chb.figlib.chem`, and `school`, `molecules`, `models`, `glass`, `domains`, `boxes`, `levels` and `photo` are modules of `chb.figlib`. `domains` draws the groups of electrons round an atom, with lone pairs and dipole arrows, `boxes` draws orbital boxes from a configuration that it counts, and `levels` draws energy levels with jumps whose numbers it computes.
+
+A photograph is `photos/<name>.jpg` or `.png` with its record `photos/<name>.yaml` beside it. The record has what the picture shows, the source, the author, the licence, the changes, the date when the source was read, and the scale. A figure program puts the photograph in with `photo.show`, and `chb check` gives F009 when the record is missing or has a fault. A program cannot see whether the author, the licence and the scale are true, so read the page of the file.
 
 | You want to draw | Helper |
 | --- | --- |
