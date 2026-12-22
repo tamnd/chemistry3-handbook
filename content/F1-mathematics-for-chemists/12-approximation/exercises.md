@@ -26,7 +26,7 @@ For @exr:apx-which-tangent. A concentration that falls, and three lines through 
 :::
 
 ::: exercise exr:apx-one-percent {level=1 kind=estimation}
-Molybdenum-99 has a half-life of 2.75 days. A hospital gets some and wants to compute with a straight line. @fig:apx-prob-one-percent shows the first three days. First guess from the figure: until when is the line wrong by less than 1 percent of the value? Then estimate it with the bound of @eq:apx-gap. Why is the eye such a bad judge here?
+Molybdenum-99 has a half-life of 2.75 days. A hospital gets some and plans to compute with a straight line. @fig:apx-prob-one-percent shows the first three days. First guess from the figure: until when is the line wrong by less than 1 percent of the value? Then estimate it with the bound of @eq:apx-gap. Why is the eye such a bad judge here?
 :::
 
 ::: figure fig:apx-prob-one-percent {fig=f1-12-prob-one-percent width=0.85}
@@ -41,7 +41,7 @@ Start with 100 radioactive atoms. Each term of $1 - kt + \tfrac{1}{2}(kt)^2 - \t
 3. Do the bars once more for $kt = 1.5$. What does the line say about the square of circles now?
 :::
 
-::: exercise exr:apx-i-got-a-ph {level=1 kind=explain}
+::: exercise exr:apx-i-got-a-ph {level=1 kind=context}
 A student computes the pH of hydrofluoric acid with 0.0010 mol/L by the short formula and writes 3.08. "The formula was fine," says the student. "I got a sensible pH, and there was no error message." Explain in three sentences what is missing. Which one division would have shown it?
 :::
 
@@ -87,7 +87,7 @@ For @exr:apx-four-acids. Four solutions, A to D, of four weak acids.
 For @exr:apx-spring-from-curve. The energy of a made-up bond on squared paper, against the stretch.
 :::
 
-::: exercise exr:apx-ten-digits {level=2 kind=find-the-error}
+::: exercise exr:apx-ten-digits {level=2 kind=data}
 A student adds a drop of acid to a solution, and the pH goes from 4.32 to 4.30. The report says: "The oxonium rose from $4.786300923\times10^{-5}$ to $5.011872336\times10^{-5}$ mol/L. So the drop added $2.255714130\times10^{-6}$ mol/L." Each pH was read from a display with two digits after the point. How much of the last number is true? Find the two mistakes, and write the sentence as it should be.
 :::
 
@@ -127,7 +127,7 @@ A slope from the points $x$ and $x + s$ leaves an error of about $s/2$ as a shar
 3. Read the best step and the number of good digits from your drawing. Then find both by a short calculation.
 :::
 
-::: figure fig:apx-prob-best-step {fig=f1-12-prob-best-step width=0.95}
+::: figure fig:apx-prob-best-step {fig=f1-12-prob-best-step width=1}
 For @exr:apx-best-step. The error for two points $x$ and $x + s$, computed with 16 digits. The room below is for your drawing.
 :::
 

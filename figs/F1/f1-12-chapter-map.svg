@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.68pt" height="148.59pt" viewBox="0 0 361.68 148.59">
-<!-- figure f1-12-chapter-map from figs/F1/f1-12-chapter-map.py, function chapter_map; no label -->
-<metadata id="m3-figure">{"name": "f1-12-chapter-map", "source": "figs/F1/f1-12-chapter-map.py", "function": "chapter_map", "labels": [], "sha256": "02320e2f31564913a6d6d6a65c1443225ddfc467f5251eff96e78a7e58af76a5", "kind": "drawing", "alt": "Four small pictures. A curve with its tangent: the gap is a square, how far from the point? A curve with a parabola: the miss is the next term, how large is it? A long bar and a short bar in one sum: small beside what? Two long numbers that differ only in the last digits: is a difference in it?"}</metadata>
+<!-- figure f1-12-chapter-map from figs/F1/f1-12-chapter-map.py, function chapter_map; fig:apx-chapter-map -->
+<metadata id="m3-figure">{"name": "f1-12-chapter-map", "source": "figs/F1/f1-12-chapter-map.py", "function": "chapter_map", "labels": ["fig:apx-chapter-map"], "sha256": "02320e2f31564913a6d6d6a65c1443225ddfc467f5251eff96e78a7e58af76a5", "kind": "drawing", "alt": "Four small pictures. A curve with its tangent: the gap is a square, how far from the point? A curve with a parabola: the miss is the next term, how large is it? A long bar and a short bar in one sum: small beside what? Two long numbers that differ only in the last digits: is a difference in it?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

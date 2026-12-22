@@ -46,6 +46,7 @@ Write @eq:apx-quadratic as $h^2 = K_\mathrm{a}(c - h)$. With $h = fc$ the bracke
 $$ h = \sqrt{K_\mathrm{a}c\,(1 - f)} = \sqrt{K_\mathrm{a}c}\;\sqrt{1 - f}. $$
 <!-- chb:allow U003 pure numbers of mol/L and shares, and not the quantities with these letters elsewhere -->
 The short formula is $s = \sqrt{K_\mathrm{a}c}$. It leaves the second root out. Since this root is less than 1, $s$ is always too high, and
+<!-- chb:allow U003 pure numbers, shares and mol/L, and not the quantities with these letters elsewhere -->
 $$ \frac{s}{h} = \frac{1}{\sqrt{1 - f}} \approx 1 + \frac{f}{2}. $$ {#eq:apx-half}
 The last step is the tangent at $f = 0$.
 :::

@@ -74,13 +74,13 @@ $k = \ln 2/2.75 = 0.252$ per day. The bound $(kt)^2/2 = 0.01$ gives $kt = 0.141$
 1. 100, −50, +12.5, −2.1. The sums are 100, 50, 62.5 and 60.4, and the true number is 60.7. 2. The line crosses out 50 circles, nature about 39. 3. The line crosses out 150 of 100 circles.
 :::
 
+:::: solution exr:apx-draw-terms
+@fig:apx-ans-draw-terms has the bars. For $kt = 0.5$ each bar is much shorter than the one before, and the sum settles near 60.7. For $kt = 1.5$ the terms are 100, −150, +112.5 and −56.3 atoms, with the sums 100, −50, 62.5 and 6.3. The true number is 22.3. The second bar is longer than the first, and nothing has settled after four terms. A square with −50 atoms cannot be drawn. The drawing says at once what the formula does not: you are too far from the start.
+
 ::: figure fig:apx-ans-draw-terms {fig=f1-12-ans-draw-terms width=1}
 The bars of @exr:apx-draw-terms for $kt = 0.5$ and for $kt = 1.5$. The dashed line is the true number.
 :::
-
-::: solution exr:apx-draw-terms
-@fig:apx-ans-draw-terms has the bars. For $kt = 0.5$ each bar is much shorter than the one before, and the sum settles near 60.7. For $kt = 1.5$ the terms are 100, −150, +112.5 and −56.3 atoms, with the sums 100, −50, 62.5 and 6.3. The true number is 22.3. The second bar is longer than the first, and nothing has settled after four terms. A square with −50 atoms cannot be drawn. The drawing says at once what the formula does not: you are too far from the start.
-:::
+::::
 
 ::: answer exr:apx-i-got-a-ph
 The test is missing: $s/c = 0.83$. The true pH is 3.26.
@@ -168,7 +168,7 @@ Not even one digit is safe. The drop added about $2\times10^{-6}$ mol/L, somewhe
 
 ::: solution exr:apx-one-degree
 1. The slope of $\ln k$ is $E_\mathrm{a}/(RT^2)$ (@eq:slo-arrhenius). So a cooling by $\Delta T$ changes $\ln k$ by about $-u$ with $u = E_\mathrm{a}\,\Delta T/(RT^2)$. The rate is multiplied by $\mathrm{e}^{-u} \approx 1 - u$.
-2. $u = 50{,}000/(8.314 \times 298.15^2) = 0.0676$ for one kelvin. The tangent says 6.8 percent slower, and the exact ratio says 6.6.
+2. $u = 50{,}000/(R \times 298.15^2) = 0.0676$ for one kelvin. The tangent says 6.8 percent slower, and the exact ratio says 6.6.
 3. For 20 kelvin $u = 1.35$. The line gives $1 - 1.35 = -0.35$, and no rate is negative. There were two tangents in question 1, one for $\ln k$ and one for $\mathrm{e}^{-u}$. The second one is broken here, since 1.35 is not small beside 1. The first one is still useful: $\mathrm{e}^{-1.35} = 0.26$. The exact ratio is 0.23. When you drop something, drop it in the place where it does the least harm.
 :::
 
@@ -198,17 +198,17 @@ All the quantities here are zero at $x = 0$. So the one with the larger slope st
 Write the series for the two heights, one with $+s$ and one with $-s$, and subtract. In the drawing each power of $s$ is a straight line. You need one point and the climb for each side of the valley.
 :::
 
-::: figure fig:apx-ans-best-step {fig=f1-12-ans-best-step width=0.95}
-The two valleys of @exr:apx-best-step. The green dots were computed with 16 digits. The lines are $s^2/6$ and $10^{-16}/s$.
-:::
-
-::: solution exr:apx-best-step
+:::: solution exr:apx-best-step
 1. A tenth of the step gives a hundredth of the error, so it falls with $s^2$. By @eq:apx-second the two heights are $f + f's + \tfrac{1}{2}f''s^2$ and $f - f's + \tfrac{1}{2}f''s^2$, where the marks stand for the slope and the bend. In the difference the bend cancels. What remains comes from the cube, and for $\mathrm{e}^x$ it is the share $s^2/6$. With $s = 0.1$ this is 0.00167.
 2. The right side is a line that climbs two steps up for one step to the right. It passes through 0.00167 at $s = 0.1$. The left side falls one step for each step to the right, and it passes through $10^{-6}$ at $s = 10^{-10}$. @fig:apx-ans-best-step shows both.
 3. The lines meet where $s^2/6 = 10^{-16}/s$, so $s^3 = 6\times10^{-16}$ and $s = 8\times10^{-6}$. The lowest point of the sum lies near it, at $s = \sqrt[3]{3\times10^{-16}} = 7\times10^{-6}$. The error there is $2\times10^{-11}$, between 10 and 11 good digits.
 
 One more point on the other side has bought you more than two digits, with the same computer. The best step got *larger*, because the bend no longer disturbs.
+
+::: figure fig:apx-ans-best-step {fig=f1-12-ans-best-step width=1}
+The two valleys of @exr:apx-best-step. The green dots were computed with 16 digits. The lines are $s^2/6$ and $10^{-16}/s$.
 :::
+::::
 
 ::: answer exr:apx-one-partner-in-excess
 1. Between 0.500 and 0.536. 3. $n$ = 20 is enough.
