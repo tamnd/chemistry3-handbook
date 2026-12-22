@@ -158,7 +158,7 @@ The dashed lines give $r_\mathrm{max}$. $K_\mathrm{M}$ is the concentration at h
 :::
 
 ::: answer exr:cat-jelly
-2: 13 percent. 3: no. 4: cold is not known to spoil this enzyme from what you have read here, so test it.
+2: 13 percent. 3: no. 4: nothing in this chapter says what the freezer does to this enzyme, so test it.
 :::
 
 ::: solution exr:cat-jelly

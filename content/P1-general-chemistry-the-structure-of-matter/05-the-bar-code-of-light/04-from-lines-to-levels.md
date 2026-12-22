@@ -94,6 +94,38 @@ An absorption spectrum has fewer lines than the lamp. A photon can only lift an 
 
 A photon with the wrong energy passes through the gas. There is one exception, and @fig:lin-ladder-to-zero has it in the shaded field. With more than 13.598 eV every photon can free the electron from the level 1, because above zero all energies are allowed. What is left over becomes the motion of the electron.
 
+## Which end is up? {#sec:lin-which-end-is-up}
+
+For hydrogen we had a formula. Can you find the levels without one, when you have only the list of lines? Try it with the three energies at the start of this section. Put the first level at 0. Put the next one so far away from it that one line fits between them, and go on until each line is the difference of two levels. If you get stuck, go back and try the other side. A computer is patient at such work, and these lines in Go do it:
+
+```go file=examples/P1/levels-from-lines/main.go region=ladder
+// ladder adds at most more levels, until each line is a difference.
+func ladder(levels, lines []float64, more int) []float64 {
+    open := unexplained(levels, lines)
+    if len(open) == 0 {
+        return levels
+    }
+    if more == 0 {
+        return nil
+    }
+    for _, line := range open {
+        for _, e := range levels {
+            for _, next := range []float64{e + line, e - line} {
+                try := append(slices.Clone(levels), next)
+                if found := ladder(try, lines, more-1); found != nil {
+                    return found
+                }
+            }
+        }
+    }
+    return nil
+}
+```
+
+`levels` has the levels that are found so far. The short function `unexplained` gives the lines that are no difference of two of them. The whole program is in the folder `examples/P1/levels-from-lines` of the repository of this book.
+
+For the three lines there are two answers. One ladder has its levels at 0, 1.89 and 12.09 eV, and the other at 0, 10.20 and 12.09 eV. The second one is hydrogen. The first one is the same ladder upside down, and it gives the same lines, because it has the same differences. So the lines of a lamp cannot tell you which end is up. Dark lines can. Cold hydrogen takes up 10.20 and 12.09 eV and lets 1.89 eV pass. Its atoms stand on the level where the two large steps begin, and that is the lowest one.
+
 ::: check chk:from-lines-to-levels
 1. A photon takes hydrogen from level 1 to level 4. What energy must it have? How many different lines can such atoms give on the way down?
 2. An atom of an invented element has levels at $-9.0$, $-5.0$ and $-3.0$ eV. Which energies do its photons have?

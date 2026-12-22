@@ -41,7 +41,7 @@ So why is a volumetric flask fat below and thin above? The belly holds the volum
 
 A careful eye is no help if the line itself is in the wrong place. No maker can put it exactly right. So the maker promises that it is not wrong by more than a certain amount, which is called the [tolerance]{.idx} of the glass. For 25 mL a list from 1959 allowed a cylinder 0.14 mL [@hughes1959]. A flask, a pipette or a burette got 0.03 mL. @fig:wei-tool-and-share has the other sizes. The number is often printed on the glass, after the sign ±. What you should do with it, F3, Chapter 5, will tell you.
 
-::: figure fig:wei-tool-and-share {fig=f2-04-tool-and-share width=0.8}
+::: figure fig:wei-tool-and-share {fig=f2-04-tool-and-share width=0.8 interactive=cylinder-too-large}
 What the list of 1959 allows, as a share of the volume [@hughes1959]. Each mark on an axis is ten times the one before. Dots are cylinders and flasks, and rings are pipettes. From 10 mL on, flask and pipette have the same limits.
 :::
 
