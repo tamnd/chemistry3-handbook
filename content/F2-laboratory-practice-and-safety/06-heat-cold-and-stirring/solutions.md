@@ -14,7 +14,7 @@ title: Answers and solutions
 ::: answer chk:stirring-is-seeing
 1. Any two of these: a dent in the surface, bubbles or crumbs that go round, the bar itself seen from the side with a lamp. The noise of the motor is not one of them, because the motor turns without the bar as well.
 2. The magnet under the plate gets faster, and the bar cannot follow it at all. Right is to turn the speed down to nothing, wait until the bar lies still over the magnet, and start again slowly.
-3. Take the heat away and wait until the liquid is well below its boiling point. The stones go in only then.
+3. The chemist takes the heat away and waits until the liquid is well below its boiling point. The stones go in only then.
 4. Four times. The time grows with the square of the way.
 :::
 
