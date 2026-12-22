@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.69pt" height="169.5pt" viewBox="0 0 373.69 169.5">
 <!-- figure p2-04-ways-of-sharing from figs/P2/p2-04-ways-of-sharing.py, function ways_of_sharing; fig:why-ways-of-sharing -->
-<metadata id="m3-figure">{"name": "p2-04-ways-of-sharing", "source": "figs/P2/p2-04-ways-of-sharing.py", "function": "ways_of_sharing", "labels": ["fig:why-ways-of-sharing"], "sha256": "df1a854767fc89860b983545147df7bb22ee3ec572d3a119d185fb738ada02fd", "kind": "graph", "alt": "Two bar charts of how often solid A holds a number of the 50 packets, with dots for the count of the ways; bars and dots agree. With 25 and 25 places the peak is at 25 packets. With 10 and 40 places it is near 10."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-ways-of-sharing", "source": "figs/P2/p2-04-ways-of-sharing.py", "function": "ways_of_sharing", "labels": ["fig:why-ways-of-sharing"], "sha256": "b5c7b6be79e26819311a65e0b7e2e1ac9ca76f631363e2124bd6a3d759ef0798", "kind": "graph", "alt": "Two bar charts of how often solid A holds a number of the 50 packets, with dots for the count of the ways; bars and dots agree. With 25 and 25 places the peak is at 25 packets. With 10 and 40 places it is near 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

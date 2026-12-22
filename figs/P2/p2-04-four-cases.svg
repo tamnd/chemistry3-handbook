@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.44pt" height="257.94pt" viewBox="0 0 367.44 257.94">
 <!-- figure p2-04-four-cases from figs/P2/p2-04-four-cases.py, function four_cases; fig:why-four-cases -->
-<metadata id="m3-figure">{"name": "p2-04-four-cases", "source": "figs/P2/p2-04-four-cases.py", "function": "four_cases", "labels": ["fig:why-four-cases"], "sha256": "b1c5573d7c898aed02c339abfc6bc95c44b84174d9e34e631330d817ea4c5f56", "kind": "graph", "alt": "Four small graphs of the Gibbs energy against the temperature from 0 to 1500 kelvin. Hydrogen peroxide: the line starts below zero and falls. Limestone: it starts above zero, falls and crosses at 1110 kelvin. Ammonia: it starts below zero, rises and crosses at 464 kelvin. Ozone: it starts above zero and rises."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-four-cases", "source": "figs/P2/p2-04-four-cases.py", "function": "four_cases", "labels": ["fig:why-four-cases"], "sha256": "696b225200179eb427f41d919a2e8dbc6309f863a5d0fd039e94fead8f1ed9a9", "kind": "graph", "alt": "Four small graphs of the Gibbs energy against the temperature from 0 to 1500 kelvin. Hydrogen peroxide: the line starts below zero and falls. Limestone: it starts above zero, falls and crosses at 1110 kelvin. Ammonia: it starts below zero, rises and crosses at 464 kelvin. Ozone: it starts above zero and rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

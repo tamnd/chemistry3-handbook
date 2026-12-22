@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.69pt" height="195.02pt" viewBox="0 0 376.69 195.02">
 <!-- figure p2-04-quanta-in-two-solids from figs/P2/p2-04-quanta-in-two-solids.py, function quanta; fig:why-quanta -->
-<metadata id="m3-figure">{"name": "p2-04-quanta-in-two-solids", "source": "figs/P2/p2-04-quanta-in-two-solids.py", "function": "quanta", "labels": ["fig:why-quanta"], "sha256": "da6a77add71cc7df1b260bc66645cf3bf2bbc379a49a228ba4fe1f5aa530a267", "kind": "graph", "alt": "Left, two solids drawn as grids of 25 places with dots for packets of energy: at the start 40 packets in solid A and 10 in solid B, after 1000 steps 27 and 23. Right, the packets in solid A against the steps for three runs: they fall from 40 and then go up and down around 25."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-quanta-in-two-solids", "source": "figs/P2/p2-04-quanta-in-two-solids.py", "function": "quanta", "labels": ["fig:why-quanta"], "sha256": "088a8788f999691ecb8446c512f0057dffb0781ac9326f45e1f6622cb7221f9b", "kind": "graph", "alt": "Left, two solids drawn as grids of 25 places with dots for packets of energy: at the start 40 packets in solid A and 10 in solid B, after 1000 steps 27 and 23. Right, the packets in solid A against the steps for three runs: they fall from 40 and then go up and down around 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.8pt" height="187pt" viewBox="0 0 374.8 187">
 <!-- figure p2-04-cp-over-t from figs/P2/p2-04-cp-over-t.py, function cp_over_t; fig:why-cp-over-t -->
-<metadata id="m3-figure">{"name": "p2-04-cp-over-t", "source": "figs/P2/p2-04-cp-over-t.py", "function": "cp_over_t", "labels": ["fig:why-cp-over-t"], "sha256": "c583dbc3a4ba11f905c2bab7bb656abcd0075037b357112bf7bb8047bbec5181", "kind": "graph", "alt": "The heat capacity of ice divided by the temperature, against the temperature. The curve rises from zero to a flat top of 0.16 near 70 kelvin and falls slowly to 0.14 at 273 kelvin. The area below is shaded and has 37.95 joules per mole and kelvin. One strip from 200 to 210 kelvin has 1.41, and the small corner below 15 kelvin has 0.30."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-cp-over-t", "source": "figs/P2/p2-04-cp-over-t.py", "function": "cp_over_t", "labels": ["fig:why-cp-over-t"], "sha256": "ae83f158d70651cc6d163cd5fd6ff79b85d7cc4d34ac91fe91c43dda206b0137", "kind": "graph", "alt": "The heat capacity of ice divided by the temperature, against the temperature. The curve rises from zero to a flat top of 0.16 near 70 kelvin and falls slowly to 0.14 at 273 kelvin. The area below is shaded and has 37.95 joules per mole and kelvin. One strip from 200 to 210 kelvin has 1.41, and the small corner below 15 kelvin has 0.30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

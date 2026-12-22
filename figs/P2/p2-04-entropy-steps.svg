@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.62pt" height="207.65pt" viewBox="0 0 301.62 207.65">
 <!-- figure p2-04-entropy-steps from figs/P2/p2-04-entropy-steps.py, function entropy_steps; fig:why-entropy-steps -->
-<metadata id="m3-figure">{"name": "p2-04-entropy-steps", "source": "figs/P2/p2-04-entropy-steps.py", "function": "entropy_steps", "labels": ["fig:why-entropy-steps"], "sha256": "f35e900fc3da42cff31a9cc05dc7675f776d29503e116668babf7a5bd7523fc6", "kind": "graph", "alt": "The entropy of one mole of water against the temperature. For ice it rises from 3.4 at 0 kelvin to 41 at 273 kelvin. There it jumps by 22 joules per mole and kelvin. The liquid rises to 87 at 373 kelvin, and there the entropy jumps by 110 to 196 for the vapour."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-entropy-steps", "source": "figs/P2/p2-04-entropy-steps.py", "function": "entropy_steps", "labels": ["fig:why-entropy-steps"], "sha256": "9563ba75d0d2571a005b99b8e0912492c0e2595b5f8900c66ad501fd3044cd39", "kind": "graph", "alt": "The entropy of one mole of water against the temperature. For ice it rises from 3.4 at 0 kelvin to 41 at 273 kelvin. There it jumps by 22 joules per mole and kelvin. The liquid rises to 87 at 373 kelvin, and there the entropy jumps by 110 to 196 for the vapour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
