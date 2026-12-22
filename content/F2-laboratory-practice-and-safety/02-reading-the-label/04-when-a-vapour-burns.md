@@ -40,7 +40,7 @@ A bottle of acetone stands in a room at 20 °C. By how many times is the air ove
 
 The vapour pressure is 24 kPa, so the share is
 $$ \frac{\qty{24}{kPa}}{\qty{101.3}{kPa}} = 0.24 = 24\,\%. $$
-The lower limit is 2.5 %, and $24 / 2.5$ is about 9.5. For ethanol the share is 5.7 % and the limit 3.3 %, which is 1.7 times.
+The lower limit is 2.5 %. With the share before rounding, 23.7 %, this is $23.7 / 2.5 = 9.5$ times. For ethanol the share is 5.7 % and the limit 3.3 %, which is 1.7 times.
 
 Now look at the upper limit. For acetone it is 12.8 %, and 24 % is more. So the air *inside* the closed bottle is too rich to burn. Is an open bottle safe, then? No. At the mouth the vapour meets fresh air. On its way from 24 % to nothing it has to pass through every percentage between 12.8 and 2.5, and there it can burn.
 :::
