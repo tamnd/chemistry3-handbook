@@ -109,7 +109,11 @@ The heat is −5.4 kJ. The ice gives away what it had taken in.
 
 ## The number that the slope does not know {#sec:are-constant}
 
-Two instruments count the charge in the same wire. One was set to zero this morning, and the other has been running since last week. They show different numbers. But they climb side by side, and their slopes are the same.
+Two instruments count the charge in the same wire. One was set to zero this morning, and the other has been running since last week. They show different numbers. But they climb side by side, and their slopes are the same (@fig:are-two-counters).
+
+::: figure fig:are-two-counters {fig=f1-05-two-counters width=0.85}
+Two counters in one wire, with the current of @ex:are-charge. At each moment both have the same slope, because the slope is the current. Only the height is different, here by 200 C.
+:::
 
 So from a slope you get back a curve, but not its height. $x^2$ and $x^2 + 5$ have the same slope $2x$. This is why tables of integrals write "+ C" behind each line. This C is what the counter showed when you came in. It has to come from somewhere else: a first reading, a full tank, a weighing before the start. In an area between two ends you do not need it, because it stands in both ends and cancels.
 

@@ -83,7 +83,11 @@ $$ x_0 - h\,\frac{y_+ - y_-}{2\,(y_+ - 2y_0 + y_-)}. $$ {#eq:slo-parabola}
 ::: example ex:slo-water (The top of water)
 With 3, 4 and 5 °C the step $h$ is 1 degree. The upper part of the fraction is $999.9666 - 999.9672 = -0.0006$. In the lower part, $999.9666 - 2 \times 999.9749 + 999.9672 = -0.0160$, and twice this is $-0.0320$. The top lies at
 $$ 4 - 1 \times \frac{-0.0006}{-0.0320} = 4 - 0.019 = 3.98 $$
-degrees Celsius, as before. With 2, 4 and 6 °C the same formula gives 4.00. The curve of water is not a parabola, and with a longer step you notice it.
+degrees Celsius, as before. @fig:slo-three-point-top shows the parabola and its slope. With 2, 4 and 6 °C the same formula gives 4.00. The curve of water is not a parabola, and with a longer step you notice it.
+:::
+
+::: figure fig:slo-three-point-top {fig=f1-04-three-point-top width=0.85}
+Above, the parabola through the densities of water at 3, 4 and 5 °C, in grams per cubic metre from the middle one. Below, its slope. The two mean slopes sit in the middle of their steps, and the line through them is zero at 3.98 °C.
 :::
 
 You know this from @sec:slopes-from-data. A long step has an error from the bend, and a short step has an error from the last digit. The density has four decimals here. With only two, the readings at 3, 4 and 5 °C would be 999.97 three times, and the formula would divide zero by zero.

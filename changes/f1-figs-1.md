@@ -1,0 +1,1 @@
+- Added: seven figures in Chapters 4 and 5 of F1, Slopes and Areas, among them the slope of a gas at three pressures, the steepest and the flattest line through two readings, and the error of one slanted strip.

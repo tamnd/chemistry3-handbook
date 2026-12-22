@@ -32,7 +32,11 @@ The mean of the squares is $2\sigma^2$, so a typical error of the difference is 
 $$ \frac{\sqrt{2}\,\sigma}{\Delta t}. $$ {#eq:slo-noise}
 :::
 
-There is no signal in this formula. The error is the same for a fast reaction and for a slow one. Only the time between the readings helps. Take them ten times closer together, and the error of the slope gets ten times larger.
+There is no signal in this formula. The error is the same for a fast reaction and for a slow one. Only the time between the readings helps. Take them ten times closer together, and the error of the slope gets ten times larger. In @fig:slo-two-readings you see it with a ruler.
+
+::: figure fig:slo-two-readings {fig=f1-04-two-readings width=1}
+Two readings, each with an error of 0.1 degrees, and the two lines from the ends of the bars. The bars are the same on both sides. With twice the time between the readings, the lines differ by half as much.
+:::
 
 Put in the sugar. Rounding to a quarter of a degree makes a typical error of 0.07 degrees by itself, so let us take $\sigma = 0.1$ degrees. For readings 15 minutes apart @eq:slo-noise gives 0.009 degrees per minute, and for 30 minutes 0.005. A bump of 0.008 between two such slopes is nothing to run to the window for.
 
