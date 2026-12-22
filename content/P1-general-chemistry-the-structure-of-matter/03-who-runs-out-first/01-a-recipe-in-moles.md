@@ -33,7 +33,7 @@ A scale does not count. It weighs. So a recipe for the scale needs the molar mas
 
 $$ \ce{N2 + 3H2 -> 2NH3} $$
 
-One mole of nitrogen weighs 28.014 g. Three moles of hydrogen weigh $3 \times 2.016 = 6.048$ g. Two moles of ammonia weigh $2 \times 17.031 = 34.062$ g. This is the recipe for the scale: 28.014 g and 6.048 g give 34.062 g. You may halve it, or make it a thousand times larger. The proportion stays.
+One mole of nitrogen weighs 28.014 g. Three moles of hydrogen weigh $3 \times 2.016 = 6.048$ g. Two moles of ammonia weigh $2 \times 17.031 = 34.062$ g. This is the recipe for the scale: 28.014 g and 6.048 g give 34.062 g. You may halve it, or make it a thousand times larger. The proportion stays. @fig:lim-equation-to-grams has the three ways to read the equation, one below the other.
 
 ::: figure fig:lim-equation-to-grams {fig=p1-03-equation-to-grams width=1}
 One equation in three rows. Four molecules become two, and four moles become two. The grams on both sides are equal. Blue with a white line is nitrogen.
@@ -62,10 +62,10 @@ First, the amount of soda. One mole of $\ce{NaHCO3}$ weighs 84.006 g, so
 $$ n(\ce{NaHCO3}) = \frac{\qty{2.00}{g}}{\qty{84.006}{g/mol}} = \qty{0.02381}{mol}. $$
 
 Second, the recipe. For three moles of soda it takes one mole of acid, so
-$$ n(\ce{C6H8O7}) = \frac{0.02381}{3}\ \unit{mol} = \qty{0.007936}{mol}. $$
+$$ n(\ce{C6H8O7}) = \frac{\qty{2.00}{g}}{3 \times \qty{84.006}{g/mol}} = \qty{0.007936}{mol}. $$
 
 Third, back to grams. One mole of citric acid weighs 192.123 g, so
-$$ m(\ce{C6H8O7}) = 0.007936 \times 192.123 = \qty{1.525}{g}. $$
+$$ m(\ce{C6H8O7}) = \qty{0.007936}{mol} \times \qty{192.123}{g/mol} = \qty{1.525}{g}. $$
 
 The gas comes from the same recipe. Three units of soda give three molecules of $\ce{CO2}$, so there is \qty{0.02381}{mol} of it, and it weighs $0.02381 \times 44.009 = 1.048$ g.
 :::
@@ -78,7 +78,7 @@ From 2.00 g of soda to the acid that it needs. The two outer steps change the un
 
 Is the answer sensible? The recipe takes three units of soda for one of acid, and still we need almost as many grams of acid as of soda. A molecule of citric acid is heavy, more than twice as heavy as a unit of baking soda. That makes up for most of the three. A look like this takes ten seconds, and it finds many errors.
 
-Now go back to @fig:lim-opening with the number 1.525 g. Which of the five glasses got less acid than the soda needs? Which got more? Keep your answer for the next section.
+Now go back to @fig:lim-opening with the number 1.525 g. Which of the five glasses got less acid than the soda needs? Which got more? Keep your answer for the next section. @fig:lim-three-views-foam puts the recipe beside the foam and the particles.
 
 ::: figure fig:lim-three-views-foam {fig=p1-03-three-views-foam width=1}
 The foam in three views. In the middle the ions that react are drawn: three hydrogencarbonate ions from the soda and three hydrogen ions, the single white balls, from one molecule of citric acid. The charges are not drawn. On the right are the masses for one glass.

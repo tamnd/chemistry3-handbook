@@ -31,7 +31,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. Balance $\ce{H2 + O2 -> H2O}$ and $\ce{CH4 + O2 -> CO2 + H2O}$. Volume S17 of the school books does this.
+1. Write two balanced equations: hydrogen and oxygen make water, and methane, $\ce{CH4}$, burns with oxygen to carbon dioxide and water. Volume S17 of the school books does this.
 2. How many atoms of oxygen are in three molecules of $\ce{CO2}$?
 3. What is the amount, in moles, in 36.0 g of water? Use the map of @fig:mol-map.
 4. What does \qty{0.250}{mol} of $\ce{CO2}$ weigh?

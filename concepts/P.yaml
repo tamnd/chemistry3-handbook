@@ -62,7 +62,7 @@
     en: limiting reagent
   forms:
     en: [limiting reagents, limiting reactant, limiting reactants]
-  home: P1/03-who-runs-out-first
+  home: P1/03-who-runs-out-first/02-the-smallest-quotient
   prerequisites: [mole, chemical-equation]
   first_met: S15
 - id: yield
@@ -71,7 +71,7 @@
     vi: hiệu suất
   forms:
     en: [yields]
-  home: P1/03-who-runs-out-first
+  home: P1/03-who-runs-out-first/04-yield
   prerequisites: [limiting-reagent]
   first_met: S15
 - id: isotope
