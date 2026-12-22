@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.49pt" height="159.28pt" viewBox="0 0 358.49 159.28">
 <!-- figure p1-08-slater-steps from figs/P1/p1-08-slater-steps.py, function slater_steps; fig:pul-slater-steps -->
-<metadata id="m3-figure">{"name": "p1-08-slater-steps", "source": "figs/P1/p1-08-slater-steps.py", "function": "slater_steps", "labels": ["fig:pul-slater-steps"], "sha256": "6be7d9d9b942b49d04c272fc52874871fb9232a2505ccf955c232c58653f2bbe", "kind": "graph", "alt": "Five bars below each other on one scale from 0 to 17. The first is the pull of 17 protons. The next three take parts away: 6 times 0.35 is 2.10, 8 times 0.85 is 6.80, 2 times 1.00 is 2.00. The last bar is the rest, 6.10."}</metadata>
+<metadata id="m3-figure">{"name": "p1-08-slater-steps", "source": "figs/P1/p1-08-slater-steps.py", "function": "slater_steps", "labels": ["fig:pul-slater-steps"], "sha256": "8c4230b45f95d1531af9d27d43907fb7fee383f778279b7d0a946e53358e32e9", "kind": "graph", "alt": "Five bars below each other on one scale from 0 to 17. The first is the pull of 17 protons. The next three take parts away: 6 times 0.35 is 2.10, 8 times 0.85 is 6.80, 2 times 1.00 is 2.00. The last bar is the rest, 6.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

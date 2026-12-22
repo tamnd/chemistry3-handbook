@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="193.93pt" viewBox="0 0 376.97 193.93">
 <!-- figure p1-08-two-roads-zeff from figs/P1/p1-08-two-roads-zeff.py, function two_roads; fig:pul-two-roads-zeff -->
-<metadata id="m3-figure">{"name": "p1-08-two-roads-zeff", "source": "figs/P1/p1-08-two-roads-zeff.py", "function": "two_roads", "labels": ["fig:pul-two-roads-zeff"], "sha256": "0d5d34f3702b7d2dde8d89be5540854be4ab4ef400b8b5adde58da97d07fb806", "kind": "graph", "alt": "The effective charge of the outer electron for the elements hydrogen to calcium, found in two ways. By the rules of Slater it climbs evenly in each row, to 5.85 at neon and 6.75 at argon, and drops back at lithium, sodium and potassium. From the price it climbs more slowly, to 2.5 at neon and 3.2 at argon, with small dips. At the start of each row the two are close."}</metadata>
+<metadata id="m3-figure">{"name": "p1-08-two-roads-zeff", "source": "figs/P1/p1-08-two-roads-zeff.py", "function": "two_roads", "labels": ["fig:pul-two-roads-zeff"], "sha256": "1c3cc8904956f39b0269cb55721875d780a9a4b221e295c1e814daf0ddb6f06a", "kind": "graph", "alt": "The effective charge of the outer electron for the elements hydrogen to calcium, found in two ways. By the rules of Slater it climbs evenly in each row, to 5.85 at neon and 6.75 at argon, and drops back at lithium, sodium and potassium. From the price it climbs more slowly, to 2.5 at neon and 3.2 at argon, with small dips. At the start of each row the two are close."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
