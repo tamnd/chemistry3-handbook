@@ -7,9 +7,7 @@ You will hear each of these sentences from people who know their work. Each one 
 ::: misconception mis:rep-overlap ("The ranges overlap, so there is no difference")
 One laboratory reports 11.0 ± 1.0 and another one 12.6 ± 1.0, both with ranges for 95 in 100. The first range ends at 12.0 and the second begins at 11.6. May the two samples be the same?
 
-Hardly. The difference is 1.6, and its own range is not 2.0 wide to each side but $\sqrt{1.0^2 + 1.0^2} = 1.4$. So it goes from 0.2 to 3.0 and does not hold zero. For the ranges to miss each other, both errors would have to be large at the same time and against each other. That is rarer than one large error, and this is what the sum of the squares knows (@der:rep-overlap).
-
-Two ranges of the same length can overlap by $2 - \sqrt{2} = 0.59$ of one arm before the difference stops being clear. For ten readings or more, the rules for error bars that we met in @sec:rep-bars put it at half an arm [@cumming2007, Figure 6]. The sentence has one true half: if ranges for 95 in 100 do *not* overlap, the difference is clear. With bars of one standard uncertainty not even that is so.
+Hardly. The difference is 1.6, and its own range is $\sqrt{1.0^2 + 1.0^2} = 1.4$ wide to each side. So it goes from 0.2 to 3.0 and does not hold zero (@der:rep-overlap in @sec:rep-overlap). For ten readings or more there is a rule of thumb for a graph: the difference is clear as long as the bars overlap by no more than half of one arm [@cumming2007, Figure 6]. The sentence has one true half: if ranges for 95 in 100 do *not* overlap, the difference is clear.
 :::
 
 ::: misconception mis:rep-chance-of-this-one ("The true value lies in this range with a chance of 95 percent")
@@ -38,13 +36,7 @@ A range for single results needs $s$ and not $s/\sqrt{N}$. By the way of @sec:re
 The hundred results of the rod, one dot for each, and two ranges for 95 in 100. The narrow one is for the mean, and the wide one is for one more result. Data: [@youden1984, Table 6].
 :::
 
-::: misconception mis:rep-calculator-digits ("The calculator gives eight digits, so they are the result")
-Vinegar A of @fig:rep-good-table needed 20.87 mL of sodium hydroxide solution with 0.1000 mol/L for 2.00 mL of vinegar. The calculator says 62.662175 g/L. Which of the eight digits come from the vinegar?
-
-There is a test that needs no theory at all. Change one input by one in its last digit, compute again, and see which digits stay. With 20.88 mL you get 62.6922. With 0.1001 mol/L it is 62.7248, and with 2.01 mL for the pipette it is 62.3504. @fig:rep-shake-the-inputs has the four results below each other. Only the 62 stays every time. The next digit already depends on whether the last drop came out of the pipette.
-
-So the calculator has divided well, and its digits are the digits of a division. Where a result ends is the subject of @sec:rep-where-the-value-ends, and a calculator has never read it. The shaking also tells which input decides. In our case it is the pipette, and a better burette would have been a waste of money. It does not replace a real uncertainty, because an input can be wrong by less or by more than one in its last digit. The standard uncertainty in the table is 0.33 g/L, and the pipette has most of it.
-:::
+The fourth sentence is an old friend: "The calculator gave me these digits" (@mis:val-calculator). There, one reading was moved by one tenth to see which digits stay. When a result has several inputs, move them one after the other. Vinegar A of @fig:rep-good-table needed 20.87 mL of a solution with 0.1000 mol/L for 2.00 mL of vinegar, and the calculator says 62.662175 g/L. @fig:rep-shake-the-inputs changes each input by one in its last digit. Only the 62 stays every time. You also see which input moves the result most. It is the pipette, and a better burette would have been a waste of money. This is a first look and not an uncertainty, because an input can be wrong by less or by more than one in its last digit. The standard uncertainty in the table is 0.33 g/L, and the pipette has most of it.
 
 ::: figure fig:rep-shake-the-inputs {fig=f3-07-shake-the-inputs width=0.85}
 The same computation five times. In each line below the first, one input has been changed by one in its last digit. The digits that agree with the first line, up to the first difference, are dark.

@@ -36,10 +36,6 @@ An app on a phone says: "Speed of sound in this room: 343.2174 m/s." It has comp
 
 ## Two ideas at once
 
-::: exercise exr:rep-three-and-five {level=2 kind=computation}
-Three titrations of the same water need 24.15, 24.30 and 24.20 mL. Give the mean with its range for 95 in 100. Then two more come in, 24.25 and 24.20 mL. Give the new range. How much of the gain comes from the factor, how much from the root of $N$, and what did the rest?
-:::
-
 ::: exercise exr:rep-one-side {level=2 kind=derivation}
 Readings that do not depend on each other are as likely too high as too low. How many do you need so that the smallest and the largest have the true middle between them in more than 99 of 100 cases? Now throw away the smallest and the largest. Show that the two that are now the outermost hold the true middle with the chance $1 - 2(1+N)/2^N$, and compute it for eight readings.
 :::

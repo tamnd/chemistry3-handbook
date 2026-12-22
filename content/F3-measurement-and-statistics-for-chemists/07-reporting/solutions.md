@@ -88,14 +88,6 @@ Two or three. A room that is 5 K warmer than the app believes changes the speed 
 The speed goes with the root of the temperature. One kelvin is 1/293 of the temperature, and half of that, 0.17 percent, is the change of the speed: 0.6 m/s. A weather report gives the air outside, and a room can easily be 5 K away from it. That makes $5 \times 0.6 = 3$ m/s. Even with a thermometer in the room that is good to 0.5 K, the doubt is 0.3 m/s, and the digits after the first decimal have no meaning. Your estimate of the temperature may be another one. The way from it to the number of digits is the same.
 :::
 
-::: answer exr:rep-three-and-five
-24.22 ± 0.19 mL from three readings and 24.22 ± 0.07 mL from five. The range is 2.7 times narrower.
-:::
-
-::: solution exr:rep-three-and-five
-Three readings have the mean 24.217 mL, $s = 0.076$ mL and $u = 0.044$ mL, and $4.30 \times 0.044 = 0.19$. Five have 24.220 mL, $s = 0.057$ mL and $u = 0.0255$ mL, and $2.78 \times 0.0255 = 0.071$. The factor went from 4.30 to 2.78, which is 1.55 times better. The root of $N$ gives $\sqrt{5/3} = 1.29$. The rest is the smaller $s$, $0.0764/0.0570 = 1.34$, and this part was luck. The three together make $1.55 \times 1.29 \times 1.34 = 2.7$. In another run $s$ could have grown.
-:::
-
 ::: answer exr:rep-one-side
 Eight readings. Without the two outermost ones the chance for eight readings is $1 - 18/256 = 0.93$.
 :::
