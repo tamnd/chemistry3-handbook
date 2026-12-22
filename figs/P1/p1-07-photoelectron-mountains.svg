@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.18pt" height="255.67pt" viewBox="0 0 321.18 255.67">
 <!-- figure p1-07-photoelectron-mountains from figs/P1/p1-07-photoelectron-mountains.py, function mountains; fig:per-photoelectron-mountains -->
-<metadata id="m3-figure">{"name": "p1-07-photoelectron-mountains", "source": "figs/P1/p1-07-photoelectron-mountains.py", "function": "mountains", "labels": ["fig:per-photoelectron-mountains"], "sha256": "37421283cd69cf08fe072a400a88025519f712c5a6bc0cd74d63dd62af3c37a6", "kind": "spectrum", "alt": "Eighteen spectra behind each other, hydrogen in front and argon at the back, with the depth on a log axis and the deep levels at the left. The peaks of one name form a ridge that runs to the left. The ridge 1s starts at hydrogen, 2s at lithium, 2p at boron, 3s at sodium and 3p at aluminium."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-photoelectron-mountains", "source": "figs/P1/p1-07-photoelectron-mountains.py", "function": "mountains", "labels": ["fig:per-photoelectron-mountains"], "sha256": "d030a4f07835d6da14c2f234073b0ee884ab986d958d64e502b96a255dda6e1d", "kind": "spectrum", "alt": "Eighteen spectra behind each other, hydrogen in front and argon at the back, with the depth on a log axis and the deep levels at the left. The peaks of one name form a ridge that runs to the left. The ridge 1s starts at hydrogen, 2s at lithium, 2p at boron, 3s at sodium and 3p at aluminium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

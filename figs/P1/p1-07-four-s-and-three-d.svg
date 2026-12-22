@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.66pt" height="205.27pt" viewBox="0 0 355.66 205.27">
 <!-- figure p1-07-four-s-and-three-d from figs/P1/p1-07-four-s-and-three-d.py, function four_s; fig:per-four-s-and-three-d -->
-<metadata id="m3-figure">{"name": "p1-07-four-s-and-three-d", "source": "figs/P1/p1-07-four-s-and-three-d.py", "function": "four_s", "labels": ["fig:per-four-s-and-three-d"], "sha256": "148aba40292fa2e6c37f2e0aa2e97d060be4100551e9544f51ea57cb738a4504", "kind": "graph", "alt": "Five columns, K, Ca+, Sc2+, Ti3+ and V4+, each with 19 electrons. The level of 4s is drawn at the same height in all. The level of 3d lies 2.7 eV above it in K, 1.7 eV above it in Ca+, 3.2 eV below in Sc2+, 10.0 below in Ti3+ and 18.4 below in V4+."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-four-s-and-three-d", "source": "figs/P1/p1-07-four-s-and-three-d.py", "function": "four_s", "labels": ["fig:per-four-s-and-three-d"], "sha256": "c6f507cb555d0e9f41c9690f74ab9a33c0978557b6103c1d0b8465d856814e42", "kind": "graph", "alt": "Five columns, K, Ca+, Sc2+, Ti3+ and V4+, each with 19 electrons. The level of 4s is drawn at the same height in all. The level of 3d lies 2.7 eV above it in K, 1.7 eV above it in Ca+, 3.2 eV below in Sc2+, 10.0 below in Ti3+ and 18.4 below in V4+."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

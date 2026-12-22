@@ -1,0 +1,62 @@
+# P1, chapter 7. The reader changes the rule of filling and sees which table comes out: by n + l or by n only, with one, two or
+# three electrons in an orbital. The still picture is figs/P1/p1-07-table-builder.py.
+inputs:
+  - key: rule
+    label: {en: "Order of filling: 0 by n + ℓ, 1 by n only", vi: "Thứ tự điền: 0 theo n + ℓ, 1 chỉ theo n"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: held
+    label: {en: "Electrons in one orbital", vi: "Số electron trong một orbital"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: count
+    label: {en: "Number of elements", vi: "Số nguyên tố"}
+    min: 1
+    max: 118
+    step: 1
+    start: 118
+readout:
+  - key: rows
+    label: {en: "Rows", vi: "Số hàng"}
+    digits: 0
+  - key: last
+    label: {en: "Elements in the last row", vi: "Số nguyên tố ở hàng cuối"}
+    digits: 0
+say:
+  ours:
+    en: "This is the table of our world. The rows have 2, 8, 8, 18, 18, 32 and 32 places."
+    vi: "Đây là bảng tuần hoàn của thế giới chúng ta. Các hàng có 2, 8, 8, 18, 18, 32 và 32 chỗ."
+  wide:
+    en: "By n only, each row is longer than the one before. Potassium, element 19, would stand in row 3 beside argon."
+    vi: "Nếu chỉ theo n, hàng sau luôn dài hơn hàng trước. Kali, nguyên tố 19, sẽ đứng ở hàng 3, cạnh argon."
+  one:
+    en: "One electron in each orbital. The rows are half as long, and the shape stays."
+    vi: "Mỗi orbital chỉ có một electron. Các hàng ngắn đi một nửa, còn hình dạng vẫn vậy."
+  three:
+    en: "Three electrons in each orbital. The rows are one and a half times as long, and the shape stays."
+    vi: "Mỗi orbital có ba electron. Các hàng dài gấp rưỡi, còn hình dạng vẫn vậy."
+  both:
+    en: "Two things are changed at once: the order and the size of the rooms. This is far from our world."
+    vi: "Hai điều cùng thay đổi: thứ tự điền và sức chứa của mỗi ô. Thế giới này khác xa thế giới của chúng ta."
+# By hand, from the lengths of the rows.
+checks:
+  - in: {rule: 0, held: 2, count: 118}
+    out: {rows: 7, last: 32, say: ours}
+  - in: {rule: 0, held: 2, count: 19}
+    out: {rows: 4, last: 1, say: ours}
+  - in: {rule: 1, held: 2, count: 118}
+    out: {rows: 6, last: 8, say: wide}
+  - in: {rule: 1, held: 2, count: 19}
+    out: {rows: 3, last: 9, say: wide}
+  - in: {rule: 0, held: 3, count: 118}
+    out: {rows: 6, last: 37, say: three}
+  - in: {rule: 0, held: 1, count: 118}
+    out: {rows: 10, last: 9, say: one}
+  - in: {rule: 1, held: 3, count: 118}
+    out: {rows: 5, last: 28, say: both}
+  - in: {rule: 1, held: 1, count: 118}
+    out: {rows: 7, last: 27, say: both}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.24pt" height="234.07pt" viewBox="0 0 289.24 234.07">
 <!-- figure p1-07-diagonal-is-a-memory-aid from figs/P1/p1-07-diagonal-is-a-memory-aid.py, function diagonal; fig:per-diagonal -->
-<metadata id="m3-figure">{"name": "p1-07-diagonal-is-a-memory-aid", "source": "figs/P1/p1-07-diagonal-is-a-memory-aid.py", "function": "diagonal", "labels": ["fig:per-diagonal"], "sha256": "106855ebebb67c114845d393f4232ebac658bd017489ead6f9857f08e46de239", "kind": "drawing", "alt": "A grid with a row for each shell from 1 to 7 and columns s, p, d and f. Slanted arrows run through the names from the upper right to the lower left: 1s; 2s; 2p, 3s; 3p, 4s; 3d, 4p, 5s; 4d, 5p, 6s; 4f, 5d, 6p, 7s; 5f, 6d, 7p."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-diagonal-is-a-memory-aid", "source": "figs/P1/p1-07-diagonal-is-a-memory-aid.py", "function": "diagonal", "labels": ["fig:per-diagonal"], "sha256": "616d1d531325b91b9f4d78be30d1cccc10b8e97856886d0f075e141adbf0de10", "kind": "drawing", "alt": "A grid with a row for each shell from 1 to 7 and columns s, p, d and f. Slanted arrows run through the names from the upper right to the lower left: 1s; 2s; 2p, 3s; 3p, 4s; 3d, 4p, 5s; 4d, 5p, 6s; 4f, 5d, 6p, 7s; 5f, 6d, 7p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.22pt" height="176.47pt" viewBox="0 0 235.22 176.47">
 <!-- figure p1-07-pes-hydrogen-helium from figs/P1/p1-07-pes-hydrogen-helium.py, function pes_hydrogen_helium; fig:per-pes-hydrogen-helium -->
-<metadata id="m3-figure">{"name": "p1-07-pes-hydrogen-helium", "source": "figs/P1/p1-07-pes-hydrogen-helium.py", "function": "pes_hydrogen_helium", "labels": ["fig:per-pes-hydrogen-helium"], "sha256": "5307db0faadf59015a8dcab9e4a45ff16d99a45422a10d35978f1bf369060de1", "kind": "spectrum", "alt": "Two spectra under one axis. Hydrogen has one peak at 13.6 eV. Helium has one peak at 24.6 eV with twice the area."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-pes-hydrogen-helium", "source": "figs/P1/p1-07-pes-hydrogen-helium.py", "function": "pes_hydrogen_helium", "labels": ["fig:per-pes-hydrogen-helium"], "sha256": "d34d2bf9351fdc01e37f53487633d59a321a75a548a5b1afdb7efbc2cd8144a3", "kind": "spectrum", "alt": "Two spectra under one axis. Hydrogen has one peak at 13.6 eV. Helium has one peak at 24.6 eV with twice the area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

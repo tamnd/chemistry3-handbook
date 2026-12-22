@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="138.35pt" viewBox="0 0 302.5 138.35">
 <!-- figure p1-07-deeper-and-deeper from figs/P1/p1-07-deeper-and-deeper.py, function deeper; fig:per-deeper-and-deeper -->
-<metadata id="m3-figure">{"name": "p1-07-deeper-and-deeper", "source": "figs/P1/p1-07-deeper-and-deeper.py", "function": "deeper", "labels": ["fig:per-deeper-and-deeper"], "sha256": "52815a248227fbfd9a8ab7bc6c1368a83b5966c936cdf972b149f538102b5555", "kind": "energy-profile", "alt": "The 1s level of eight elements as lines under a common edge, drawn to scale. Hydrogen at 13.6 eV is not to be told from the edge. Neon is at 870 eV and argon at 3206 eV."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-deeper-and-deeper", "source": "figs/P1/p1-07-deeper-and-deeper.py", "function": "deeper", "labels": ["fig:per-deeper-and-deeper"], "sha256": "d9795ba44aff75b392c599bf94ee50d7ac541689bd51d7b94e99f068694739e0", "kind": "energy-profile", "alt": "The 1s level of eight elements as lines under a common edge, drawn to scale. Hydrogen at 13.6 eV is not to be told from the edge. Neon is at 870 eV and argon at 3206 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

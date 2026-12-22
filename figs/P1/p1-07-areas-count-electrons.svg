@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.24pt" height="55.24pt" viewBox="0 0 371.24 55.24">
 <!-- figure p1-07-areas-count-electrons from figs/P1/p1-07-areas-count-electrons.py, function areas; fig:per-areas-count-electrons -->
-<metadata id="m3-figure">{"name": "p1-07-areas-count-electrons", "source": "figs/P1/p1-07-areas-count-electrons.py", "function": "areas", "labels": ["fig:per-areas-count-electrons"], "sha256": "785bb85bff0c7007bfbbe8cb506795b2f250e7ec66c13b0560dd12afba56e69a", "kind": "graph", "alt": "A strip with the first nineteen elements in a row. Under it stand bars, one for each subshell: 1s takes in the electrons 1 and 2, 2s the electrons 3 and 4, 2p the electrons 5 to 10, 3s 11 and 12, 3p 13 to 18, and at 19 a new bar begins. The lengths are 2, 2, 6, 2 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-areas-count-electrons", "source": "figs/P1/p1-07-areas-count-electrons.py", "function": "areas", "labels": ["fig:per-areas-count-electrons"], "sha256": "fbc3432b837c5af5b91fc66596880a644136f82c2a6aa8d0d7778a14bc96a77c", "kind": "graph", "alt": "A strip with the first nineteen elements in a row. Under it stand bars, one for each subshell: 1s takes in the electrons 1 and 2, 2s the electrons 3 and 4, 2p the electrons 5 to 10, 3s 11 and 12, 3p 13 to 18, and at 19 a new bar begins. The lengths are 2, 2, 6, 2 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
