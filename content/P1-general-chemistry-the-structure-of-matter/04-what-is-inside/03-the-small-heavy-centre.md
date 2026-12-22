@@ -2,7 +2,7 @@
 title: The small, heavy centre
 ---
 
-Sit in a dark room and look through a microscope at one square millimetre of zinc sulfide. Each faint flash is one alpha particle. In 1909 Hans Geiger and Ernest Marsden put such a screen behind a block of lead, where no particle could reach it on a straight path. Then they laid a plate of metal in the beam. Flashes came at once: about 67 in a minute from gold, 27 from silver and 3 from aluminium [@geiger1909].
+A person sits in a dark room and looks through a microscope at one square millimetre of zinc sulfide. Each faint flash is one alpha particle. In 1909 Hans Geiger and Ernest Marsden put such a screen behind a block of lead, where no particle could reach it on a straight path. Then they laid a plate of metal in the beam. Flashes came at once: about 67 in a minute from gold, 27 from silver and 3 from aluminium [@geiger1909].
 
 @fig:nuc-foil-setup shows the box of their next and better experiment. The microscope goes around the foil with its screen, so that one can count the flashes at each angle $\theta$.
 

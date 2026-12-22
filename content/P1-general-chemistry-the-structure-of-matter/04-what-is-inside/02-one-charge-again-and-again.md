@@ -27,7 +27,7 @@ so the weight is $m g_\mathrm{n} = m \times \const{g_n} = \qty{3.78e-14}{N}$.
 
 *The field.* The push $Q\mathcal{E}$ must be as large as the weight, and $Q$ is three elementary charges. So
 $$ \mathcal{E} = \frac{m \times \const{g_n}}{3 \times \const{e}} = \qty{7.86e4}{V/m}. $$
-The plates are $d = \qty{0.016}{m}$ apart, so the voltage is $\mathcal{E}d = \qty{1260}{V}$. A torch battery has 1.5 V, so it takes a tower of 840 of them.
+The plates are $d = \qty{0.016}{m}$ apart, so the voltage is $\mathcal{E}d = \qty{1260}{V}$. A torch battery has 1.5 V, so 840 of them in a row would give it. Such a row can kill, and so this is a sum on paper.
 :::
 
 So a handful of charges is enough to carry a drop. That is why the method works. One charge more or less changes the push by a third here, and you can see that with your eyes.

@@ -8,7 +8,7 @@ Henry Moseley, who worked in Rutherford's laboratory in Manchester, looked for a
 
 ## Two lines for each metal {#sec:nuc-two-lines-for-each-metal}
 
-Shoot fast electrons at a piece of metal in an empty tube, and the metal sends out X-rays. X-rays are light, but their waves are some thousand times shorter than those of the light that you see. Moseley let them fall on a crystal and put a photographic plate where the crystal sent them. A crystal does for X-rays what a prism does for sunlight. It sends each wavelength away at an angle of its own.
+When fast electrons hit a piece of metal in an empty tube, the metal sends out X-rays. X-rays are light, but their waves are some thousand times shorter than those of the light that you see. Moseley let them fall on a crystal and put a photographic plate where the crystal sent them. A crystal does for X-rays what a prism does for sunlight. It sends each wavelength away at an angle of its own.
 
 ::: experiment xp:nuc-moseley-plates (Ten metals, one after the other)
 Moseley put the metals into the tube one by one, and he exposed a plate for about five minutes each time [@moseley1913]. Each plate had two sharp dark lines, a strong one and a weak one. From the angle of a line he computed its wavelength.

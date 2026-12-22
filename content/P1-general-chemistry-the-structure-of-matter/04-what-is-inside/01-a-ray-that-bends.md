@@ -2,12 +2,12 @@
 title: A ray that bends
 ---
 
-Pump nearly all the air out of a glass tube. Put two metal plates into it, and connect them to a source of high voltage. The glass at the far end begins to glow green. Nothing that you can see has crossed the tube, and yet something has arrived.
+In a laboratory of the nineteenth century stands a glass tube with nearly all the air pumped out. It has two metal plates inside, and they are connected to a source of high voltage. The glass at the far end glows green. Nothing that you can see has crossed the tube, and yet something has arrived.
 
-Put a cross of mica in the way, as in @fig:nuc-cathode-tube, and the glow has a dark cross in it. So the thing that makes the glass glow comes from the negative plate, the [cathode]{.idx}, and it travels in straight lines. People called it the [cathode ray]{.idx}.
+William Crookes put a cross of mica in the way, as in @fig:nuc-cathode-tube, and the glow had a dark cross in it. So the thing that makes the glass glow comes from the negative plate, the [cathode]{.idx}, and it travels in straight lines. People called it the [cathode ray]{.idx}.
 
 ::: figure fig:nuc-cathode-tube {fig=p1-04-cathode-tube width=0.85}
-A cross of mica stops the ray, and its shadow stands on the glowing glass. The experiment is by William Crookes, and the drawing follows the words of [@thomson1906]. The blue lines show the path. The ray itself cannot be seen.
+A cross of mica stops the ray, and its shadow stands on the glowing glass. The experiment is by Crookes, and the drawing follows the words of [@thomson1906]. The blue lines show the path. The ray itself cannot be seen.
 :::
 
 Light travels in straight lines too, and it throws shadows. Around 1890 many physicists in Germany took the ray for some kind of wave. Many in England took it for a stream of particles with a negative charge [@thomson1906]. Both sides knew the shadow, so the shadow could not decide. What could?
