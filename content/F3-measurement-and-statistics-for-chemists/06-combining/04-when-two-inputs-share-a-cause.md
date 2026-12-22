@@ -38,7 +38,6 @@ If both inputs have the same cause, two of the boxes can never happen. If $e_x$ 
 1. Let the errors have one cause, so that $e_y = e_x$ each time.
 2. Then the error of the sum is $2e_x$, and that of the difference is $e_x - e_x = 0$.
 3. The uncertainties are therefore
-<!-- chb:allow U003 the zero stands for zero grams or zero millilitres -->
 $$ u(x + y) = 2u(x) \qquad\text{and}\qquad u(x - y) = 0. $$ {#eq:prp-shared}
 4. In between, the mean of $e_x e_y$ is neither zero nor as large as it can be. Then the corner in @fig:prp-right-angle is neither square nor straight.
 :::

@@ -51,7 +51,7 @@ Six folds of one sheet. The square gets smaller, and the number of layers double
 
 ## What you see, what the particles do, what the symbols say
 
-**You see** (@fig:prp-lab-three-views): a sheet that floats when you let it fall, and that has a mass of less than 4 grams. The small square from the same sheet feels like a piece of metal.
+**You see:** a sheet that floats when you let it fall, and that has a mass of less than 4 grams (@fig:prp-lab-three-views). The small square from the same sheet feels like a piece of metal.
 
 **The particles:** in aluminium each atom has the room of a cube with an edge of 0.255 nm. So a foil of 15 thousandths of a millimetre is about 59 000 atoms thick. One such thousandth is a micrometre, 1 µm.
 
