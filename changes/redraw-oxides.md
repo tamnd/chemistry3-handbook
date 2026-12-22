@@ -1,1 +1,0 @@
-- Fixed: The picture of the five oxides of nitrogen in F4 Chapter 3 has the record of the structure files as they are now.
