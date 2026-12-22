@@ -68,7 +68,7 @@ So never write a $\Delta H^\circ$ without its equation. And when a table or a pa
 
 ::: check chk:sounds-right
 1. A friend says: "ATP gives energy when its bond breaks. My biology book says so." Which part of the book's story is right, and what would you add?
-2. You put a glass of water into the freezer. It gets colder, then it turns to ice. What is the sign of $q$ for the water in both parts? Why is this no contradiction to the cold pack?
+2. You put a plastic cup of water into the freezer. It gets colder, then it turns to ice. What is the sign of $q$ for the water in both parts? Why is this no contradiction to the cold pack?
 3. Cup C holds 100 g of water and gets 13 K warmer. Where does it stand between A and B?
 4. For $\ce{H2O(l) -> H2(g) + 1/2 O2(g)}$ someone writes $\Delta H^\circ = -285.83$ kJ/mol. Name the mistake.
 :::

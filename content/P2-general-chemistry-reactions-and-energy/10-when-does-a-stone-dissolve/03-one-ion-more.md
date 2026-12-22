@@ -2,9 +2,9 @@
 title: One ion more
 ---
 
-Shake silver chloride with water and let it settle. The water over the white solid is clear. Pour some of it into a clean glass. Now let a pinch of table salt fall into it, and the clear water turns cloudy.
+In a laboratory a chemist shakes silver chloride with water and lets it settle. The water over the white solid is clear. Some of it goes into a clean glass. Now a pinch of table salt falls into it, and the clear water turns cloudy.
 
-Table salt dissolves well, so the cloud is not salt. The only other thing in the glass was silver chloride, and you added no silver. You put in something that dissolves, and something else fell out.
+Table salt dissolves well, so the cloud is not salt. The only other thing in the glass was silver chloride, and nobody added silver. Something that dissolves went in, and something else fell out.
 
 ## The product must stay {#sec:sto-common}
 

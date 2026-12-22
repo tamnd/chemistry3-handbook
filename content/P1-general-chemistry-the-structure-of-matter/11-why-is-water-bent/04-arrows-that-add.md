@@ -110,7 +110,7 @@ The ends are right, and the middle is too high: 1.60 D and 1.01 D in place of 2.
 
 ## What a polar molecule feels
 
-Put a gas between two metal plates and connect a battery, as in @fig:sha-in-an-electric-field. A polar molecule feels a force on each end, and the two forces turn it. Its positive end turns toward the negative plate. This is also how you can measure a dipole moment: the turned molecules change the charge that the plates take up [@nelson1967, section 5].
+In a laboratory a gas stands between two metal plates that are joined to a battery, as in @fig:sha-in-an-electric-field. A polar molecule feels a force on each end, and the two forces turn it. Its positive end turns toward the negative plate. This is also how you can measure a dipole moment: the turned molecules change the charge that the plates take up [@nelson1967, section 5].
 
 ::: figure fig:sha-in-an-electric-field {fig=p1-11-in-an-electric-field width=0.85}
 Water molecules between two plates. The angles come from a computer with random numbers. The picture on the right is far too neat: in a real gas you would not see any order.

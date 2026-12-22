@@ -6,7 +6,7 @@ title: The Crowd in the Box
 You sit on air. The round look into the tyre is to scale: 28 molecules in a slice of air 2 nm thick, at a pressure five times that of the air outside. Nitrogen is filled, oxygen is open. The places are drawn at random.
 :::
 
-You sit on a bicycle. The steel stands on the wheels, the wheels stand on the tyres, and the tyres are full of air. Let the air out, and you roll on the metal rims. So the air carries you.
+You sit on a bicycle. The steel stands on the wheels, the wheels stand on the tyres, and the tyres are full of air. Without the air you would roll on the metal rims. So the air carries you.
 
 How much air is that? In both tyres together there are about 20 g, the mass of four sheets of paper. And @fig:gas-opening shows how few molecules there are. From one to the next it is about 2 nm, six times the size of a molecule. Most of the tyre is empty.
 

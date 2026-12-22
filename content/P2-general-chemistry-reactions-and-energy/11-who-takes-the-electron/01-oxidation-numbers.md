@@ -34,7 +34,7 @@ Is that much charge? Each electron carries \const[4]{e}, so together they carry 
 
 ## When nobody has a charge {#sec:ele-shared-pairs}
 
-With ions the counting was easy. Now burn hydrogen in air. Water forms, and the flame is hot.
+With ions the counting was easy. Now a case without ions. When hydrogen burns in air, water forms, and the flame is hot. (Hydrogen mixed with air can explode, so this is not for home.)
 
 $$ \ce{2H2(g) + O2(g) -> 2H2O(l)} $$
 
