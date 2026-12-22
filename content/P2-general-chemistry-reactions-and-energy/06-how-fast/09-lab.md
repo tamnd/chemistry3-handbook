@@ -44,6 +44,12 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 
 You also need small clear cups, two jars with lids, a tray, white paper, a thermometer and a phone with a stopwatch.
 
+@fig:fas-lab-setup shows all of it.
+
+::: figure fig:fas-lab-setup {fig=p2-06-lab-setup width=1}
+Everything for the 14 glasses, on one scale. Upper row: what you buy. Middle row: the stocks V and I, the starch water and the two bowls. Lower row: the cups A and B, with 7.5 mL each, the four syringes and the stopwatch.
+:::
+
 The amounts follow three published kitchen versions [@wright2002a; @kerr2019; @libretexts2026]. We made each glass smaller, so that 4.5 mL of tincture is enough for all 14 glasses. The starch is raw, as in the third version, so you boil nothing.
 
 **The three stocks.**
@@ -114,6 +120,16 @@ Before the switch almost all the iodine is iodide, so $[\mathrm{I^-}] \approx m_
 | Your readings | | | |
 
 The program had $E_\mathrm{a} = 56$ kJ/mol, and this set missed it by 1.6 standard errors. One set in ten does so by chance.
+
+@fig:fas-lab-first-plots and @fig:fas-lab-warm-and-cold show this set. Write your own readings into the empty boxes and draw your points beside ours.
+
+::: figure fig:fas-lab-first-plots {fig=p2-06-lab-first-plots width=1}
+The first two graphs, with simulated times and error bars of 10 percent. Left: times under the law of 2019; the line meets the axis of $c_0$ at 1.5 mmol/L, near $b_0$. Right: the rate on two logarithmic axes under both laws. The grey points were measured in 2019 with water of 40 °C, so they are faster [@kerr2019]. Their $c_0$ is all the vitamin C, with nothing taken off for the iodine molecules at the start.
+:::
+
+::: figure fig:fas-lab-warm-and-cold {fig=p2-06-lab-warm-and-cold width=1}
+The rate at 10, 22 and 35 °C, with simulated times and $r$ in mol/(L s). The two laws give lines at different heights with the same slope, so both give 63 ± 4 kJ/mol.
+:::
 
 **What your data rule out.** Two papers disagree about this clock. In 2019 the wait was fitted with $n = 2$, and the peroxide, in large excess, did not appear in the law [@kerr2019]. In 2025 the wait was fitted with $n = 1$ and $p = 1$ over a wide range of peroxide [@alsaleh2025]. Which of the two is more than two standard errors away from your $n$ and your $p$? That one is ruled out for your glasses. The other one is not proved: it has passed one test.
 
