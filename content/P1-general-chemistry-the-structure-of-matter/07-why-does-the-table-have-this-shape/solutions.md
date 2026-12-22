@@ -79,7 +79,11 @@ Three peaks, near 700, 38 and 17 eV. Their areas are as 2 to 2 to 5.
 :::
 
 ::: solution exr:per-draw-fluorine
-Each subshell gives one peak. The measured depths are 696.7, 37.9 and 17.4 eV. The peak of 1s stands far to the left of the two others. On a log axis the way from 696.7 to 37.9 is a factor of 18, and from 37.9 to 17.4 a factor of 2.2. The last peak is 2.5 times as large as each of the others. If you made it three times as large, you drew neon.
+Each subshell gives one peak. The measured depths are 696.7, 37.9 and 17.4 eV, and @fig:per-answer-fluorine is the drawing. The peak of 1s stands far to the left of the two others. On a log axis the way from 696.7 to 37.9 is a factor of 18, and from 37.9 to 17.4 a factor of 2.2. The last peak is 2.5 times as large as each of the others. If you made it three times as large, you drew neon.
+
+::: figure fig:per-answer-fluorine {fig=p1-07-answer-fluorine width=0.85}
+The spectrum of fluorine. The depths are measured [@kramida2024], and the areas are drawn from the number of electrons.
+:::
 :::
 
 ::: answer exr:per-three-drawings
@@ -161,7 +165,11 @@ You were asked for an element where this fails, and among the ions with the char
 :::
 
 ::: solution exr:per-world-of-three
-The rooms are the same as here, 1, 3 and 5 for s, p and d. Only the number of guests in a room changes. So s takes 3, p takes 9 and d takes 15, and the length of row $k$ is $3(L+1)^2$ where @eq:per-lengths has $2(L+1)^2$: $3 \times 1$, $3 \times 4$, $3 \times 4$, $3 \times 9$, $3 \times 9$. Add them up for the noble gases. The first column has the next number each time.
+The rooms are the same as here, 1, 3 and 5 for s, p and d. Only the number of guests in a room changes. So s takes 3, p takes 9 and d takes 15, and the length of row $k$ is $3(L+1)^2$ where @eq:per-lengths has $2(L+1)^2$: $3 \times 1$, $3 \times 4$, $3 \times 4$, $3 \times 9$, $3 \times 9$. Add them up for the noble gases. The first column has the next number each time. @fig:per-world-of-three is the table.
+
+::: figure fig:per-world-of-three {fig=p1-07-world-of-three width=1}
+Five rows of a table in a world where each orbital takes three electrons. The numbers at the sides are the first and the last element of each row.
+:::
 
 Element 11 has 3 electrons in 1s, 3 in 2s and 5 in 2p, where there are 9 places. It stands in the p block, four places from the end of row 2. It would not be a soft metal that burns on water. The number of protons does not make an element an alkali metal. The number together with the rooms does.
 :::
@@ -181,7 +189,13 @@ $[\ce{Xe}]\,4\mathrm{f}^7\,6\mathrm{s}^2$. The new electrons go into 4f, inside 
 :::
 
 ::: solution exr:per-fourteen-twins
-Xenon has 54 electrons, and nine are left. 6s takes two, and 4f comes next with seven. From sulfur to chlorine the new electron goes into 3p, the last shell, where the other atoms meet it. From one of the elements 57 to 70 to the next, it goes into the *fourth* shell, by the rule, while the outer electrons sit in the sixth. The nucleus gets one proton more, and an inner electron hides most of it. So the outside changes little. In the long table europium stands in row 6, in the ninth place, in the middle of the f block. A few of the fourteen break the rule and have one electron in 5d, as @fig:per-exceptions-map shows. That changes nothing in the argument.
+Xenon has 54 electrons, and nine are left. 6s takes two, and 4f comes next with seven. From sulfur to chlorine the new electron goes into 3p, the last shell, where the other atoms meet it. From one of the elements 57 to 70 to the next, it goes into the *fourth* shell, by the rule, while the outer electrons sit in the sixth. The nucleus gets one proton more, and an inner electron hides most of it. So the outside changes little. Compare the two atoms in @fig:per-new-electron-inside.
+
+::: figure fig:per-new-electron-inside {fig=p1-07-new-electron-inside width=0.85}
+The electrons in each shell of chlorine and of europium. The shell in colour has one electron more than in the element before. In chlorine it is the outermost shell, and in europium two shells lie over it. The rings show the order of the shells and not their sizes.
+:::
+
+In the long table europium stands in row 6, in the ninth place, in the middle of the f block. A few of the fourteen break the rule and have one electron in 5d, as @fig:per-exceptions-map shows. That changes nothing in the argument.
 :::
 
 ::: answer exr:per-moving-peak
@@ -220,6 +234,12 @@ Let the rows have the lengths $a_1, a_2, \dots$, and let row $k$ end at the elem
 *The p block.* The last element of row $k$ is $e_k$, and the last of the next row is $e_{k+1}$. The step is $a_{k+1}$, the row that you enter. An element that stands 5 places before the end, as aluminium does, has below it the element 5 places before the next end. Nothing new comes between p and the end of a row, so the count from the end stays the same.
 
 *The d and f blocks.* After d come always the six p places and nothing else. After f come always the ten d places and the six p places. So here too you count from the end, and the step is the row that you enter. New kinds of rooms come in right after the s block, and that is why the two sides of the table differ.
+
+@fig:per-stairs-down has the steps for one column of each kind.
+
+::: figure fig:per-stairs-down {fig=p1-07-stairs-down width=1}
+The long table with one walk down in each block. In the s block the numbers are 8, 8, 18, 18, 32, and in the p block 8, 18, 18, 32, 32: the same lengths, one row later.
+:::
 
 Titanium: $22 + 18 = 40$, zirconium. Iodine: $53 + 32 = 85$, astatine. Europium: $63 + 32 = 95$, americium. The walk over a break in the table is the same as a walk in the long table.
 

@@ -52,13 +52,17 @@ Look at the prices, and the riddle becomes smaller. To take one 4s electron from
 *"4s fills before 3d, so in an ion the 3d electrons go first."* The list of filling is not a history. It compares different atoms: potassium, calcium, scandium, each with its own nucleus. An ion keeps its nucleus and has fewer electrons, and that is another question. The numbers in @sec:per-iron-ions settle it for iron, and in all the metals from titanium to copper the ion with the charge 2+ has no electron in 4s. Teachers have argued about this in print for decades [@pilar1978; @vanquickenborne1994].
 :::
 
-There is a way to see that nothing is filled "first". Build one atom from its own ion. Take the nucleus of scandium, 21 protons, with the 18 electrons of argon around it, and add the last three one by one. All steps are measured [@kramida2024]:
+There is a way to see that nothing is filled "first". Build one atom from its own ion. Take the nucleus of scandium, 21 protons, with the 18 electrons of argon around it, and add the last three one by one. All steps are measured [@kramida2024], and @fig:per-scandium-steps has the other arrangements too:
 
 | | The outer electrons in the lowest state |
 |---|---|
 | $\ce{Sc^2+}$ | $3\mathrm{d}^1$ |
 | $\ce{Sc^+}$ | $3\mathrm{d}^1\,4\mathrm{s}^1$ |
 | $\ce{Sc}$ | $3\mathrm{d}^1\,4\mathrm{s}^2$ |
+
+::: figure fig:per-scandium-steps {fig=p1-07-scandium-steps width=0.85}
+The scandium nucleus with 19, 20 and 21 electrons. Each ladder counts from its own lowest state, in colour. With one outer electron 3d is far below 4s. With three, the arrangement with two electrons in 4s is the lowest [@kramida2024].
+:::
 
 The first of the three goes into 3d, as @fig:per-four-s-and-three-d told you. The second and the third go into 4s, though there are nine free places in 3d. Why? The clouds of 3d are small, and electrons in them are close together and push each other hard. The cloud of 4s is wide, and there is more space in it. For the first electron only the nucleus and the core count, and 3d is lower. For the next ones the push of the others counts too, and 4s costs less. So "which is lower, 4s or 3d?" has no answer until you say how many electrons are there.
 
