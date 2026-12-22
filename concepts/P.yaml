@@ -657,7 +657,7 @@
     vi: acid
   forms:
     en: [acids]
-  home: P2/08-give-a-proton-take-a-proton
+  home: P2/08-give-a-proton-take-a-proton/01-one-proton-moves
   prerequisites: [ion]
   first_met: S10
 - id: base
@@ -666,14 +666,14 @@
     vi: base
   forms:
     en: [bases]
-  home: P2/08-give-a-proton-take-a-proton
+  home: P2/08-give-a-proton-take-a-proton/01-one-proton-moves
   prerequisites: [ion]
   first_met: S10
 - id: ph
   term:
     en: pH
     vi: pH
-  home: P2/08-give-a-proton-take-a-proton
+  home: P2/08-give-a-proton-take-a-proton/03-ph
   prerequisites: [acid, base]
   first_met: S10
 - id: buffer-solution

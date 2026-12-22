@@ -1,0 +1,8 @@
+id: ammonia
+name: ammonia
+vi: ammonia
+formula: H3N
+charge: 0
+smiles: "N"
+pairs: [1]
+layout: {by: hand, xy: [[0, 0]]}

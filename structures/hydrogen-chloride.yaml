@@ -1,0 +1,8 @@
+id: hydrogen-chloride
+name: hydrogen chloride
+vi: hydrogen chloride
+formula: ClH
+charge: 0
+smiles: "Cl"
+pairs: [3]
+layout: {by: hand, xy: [[0, 0]]}

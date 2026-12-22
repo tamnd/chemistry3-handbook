@@ -1,0 +1,8 @@
+id: hydroxide
+name: hydroxide ion
+vi: ion hydroxide
+formula: HO
+charge: -1
+smiles: "[OH-]"
+pairs: [3]
+layout: {by: hand, xy: [[0, 0]]}

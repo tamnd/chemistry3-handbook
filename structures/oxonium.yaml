@@ -1,0 +1,8 @@
+id: oxonium
+name: oxonium ion
+vi: ion oxonium
+formula: H3O
+charge: 1
+smiles: "[OH3+]"
+pairs: [1]
+layout: {by: hand, xy: [[0, 0]]}

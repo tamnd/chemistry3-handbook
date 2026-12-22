@@ -1,0 +1,8 @@
+id: ammonium
+name: ammonium ion
+vi: ion ammonium
+formula: H4N
+charge: 1
+smiles: "[NH4+]"
+pairs: [0]
+layout: {by: hand, xy: [[0, 0]]}
