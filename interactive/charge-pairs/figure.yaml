@@ -1,0 +1,51 @@
+# S13, chapter 1. Two charges at a distance of 1 to 4 steps. The push or the pull is 1 at one step and gets weaker with the
+# square of the distance: law:ray-two-charges and the lines after it. The still picture is figs/S13/s13-01-charge-pairs.py.
+inputs:
+  - key: a
+    label: {en: "Charge on the left", vi: "Điện tích bên trái"}
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+  - key: b
+    label: {en: "Charge on the right", vi: "Điện tích bên phải"}
+    min: -1
+    max: 1
+    step: 2
+    start: -1
+  - key: d
+    label: {en: "Distance (steps)", vi: "Khoảng cách (bước)"}
+    min: 1
+    max: 4
+    step: 0.5
+    start: 1
+readout:
+  - key: force
+    label: {en: "Strength, 1 at one step", vi: "Độ mạnh, bằng 1 ở khoảng cách một bước"}
+    unit: ""
+    digits: 2
+say:
+  pull:
+    en: "The signs are different, so the two pull each other. Now double the distance and look at the strength."
+    vi: "Hai dấu khác nhau, nên hai điện tích hút nhau. Bây giờ hãy tăng khoảng cách gấp đôi và xem độ mạnh."
+  push:
+    en: "The signs are equal, so the two push each other away. Now double the distance and look at the strength."
+    vi: "Hai dấu giống nhau, nên hai điện tích đẩy nhau. Bây giờ hãy tăng khoảng cách gấp đôi và xem độ mạnh."
+  farpull:
+    en: "They still pull each other, but only one part in {times} of the pull at one step is left."
+    vi: "Chúng vẫn hút nhau, nhưng lực chỉ còn một phần {times} so với ở khoảng cách một bước."
+  farpush:
+    en: "They still push each other, but only one part in {times} of the push at one step is left."
+    vi: "Chúng vẫn đẩy nhau, nhưng lực chỉ còn một phần {times} so với ở khoảng cách một bước."
+# By hand: 1/2^2 = 0.25, 1/3^2 = 0.1111, 1/4^2 = 0.0625.
+checks:
+  - in: {a: 1, b: -1, d: 1}
+    out: {force: 1, times: 1, say: pull}
+  - in: {a: -1, b: -1, d: 1}
+    out: {force: 1, times: 1, say: push}
+  - in: {a: 1, b: -1, d: 2}
+    out: {force: 0.25, times: 4, say: farpull}
+  - in: {a: 1, b: 1, d: 3}
+    out: {force: 0.1111111111111111, times: 9, say: farpush}
+  - in: {a: -1, b: 1, d: 4}
+    out: {force: 0.0625, times: 16, say: farpull}

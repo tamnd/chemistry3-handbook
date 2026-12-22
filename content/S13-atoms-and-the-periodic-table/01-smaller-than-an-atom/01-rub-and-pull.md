@@ -7,7 +7,7 @@ A balloon that was rubbed on hair pulls bits of paper. Two such balloons hang on
 We call it [electric charge]{.idx}. There are two kinds of it, and we write them with the signs + and −. We say plus and minus. When a balloon is rubbed on hair, minus charge goes from the hair to the balloon [@learninghub2019]. @fig:ray-three-views shows it in three ways.
 
 ::: figure fig:ray-three-views {fig=s13-01-three-views-balloon width=1}
-A rubbed balloon in three views. You see hair that stands up toward the balloon. The particles say why: three small things with a minus went over. The signs say it in the shortest way. The three stand for a very large number, and the balls are drawn far too large.
+A rubbed balloon in three views. You see hair that stands up toward the balloon. The particles say why: three small things with a minus went over. The signs say it in the shortest way. The three stand for billions, and the balls are drawn far too large.
 :::
 
 Compare the two sides of the middle picture. The balloon has three minus more than before. The hair has three minus less. Nothing was made, and nothing was lost. Rubbing does not make charge. It moves charge from one thing to another.
@@ -56,7 +56,7 @@ So a charged balloon can pull any neutral thing: paper, dust, a wall, a thin str
 
 The smallest charge that goes over is the same each time, and we count in it. A thing with one minus too many has the charge −1. A balloon has many more than one, as the example shows.
 
-Instruments count in a much larger unit, the [coulomb]{.idx}, with the sign C. In one second about one coulomb goes through the lamp of a bicycle. The small charge has the letter $e$, and it is $\const{e}$ [@codata2022].
+Instruments count in a much larger unit, the [coulomb]{.idx}, with the sign C. In one second about half a coulomb goes through the lamp of a bicycle. The small charge has the letter $e$, and it is $\const{e}$ [@codata2022].
 
 ::: example ex:ray-balloon (How many minus are on the balloon?)
 A balloon has a minus charge of ten billionths of a coulomb. We chose this number for the sum, and a balloon can have it. How many extra minus is that?
@@ -70,7 +70,7 @@ $$ \qty{6.24e10}{} \times \const{m_e} = \qty{5.68e-20}{kg}. $$
 In grams this is 0.000 000 000 000 000 06, with sixteen zeros after the point. A kitchen scale shows one gram. This is why no scale finds the difference.
 :::
 
-This picture of rubbing is wrong about one thing. It looks as if the balloon were minus everywhere and the hair plus everywhere. In 2011 a group looked at rubbed and pressed surfaces with a very fine tool. Each surface had tiny places with plus and tiny places with minus, side by side. Only the sum has one sign [@baytekin2011].
+This picture of rubbing is wrong about one thing. It looks as if the balloon were minus everywhere and the hair plus everywhere. In 2011 a group looked closely at surfaces that had touched and parted. Each surface had tiny places with plus and tiny places with minus, side by side. Only the sum has one sign [@baytekin2011].
 
 ::: check chk:rub-and-pull
 1. @fig:ray-three-balls has three pairs of balls on threads. The sign of one ball in each pair is covered. Find it, or say why you cannot.

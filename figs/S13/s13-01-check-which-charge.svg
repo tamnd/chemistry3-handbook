@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.16pt" height="111.67pt" viewBox="0 0 288.16 111.67">
 <!-- figure s13-01-check-which-charge from figs/S13/s13-01-check-which-charge.py, function which; fig:ray-three-balls -->
-<metadata id="m3-figure">{"name": "s13-01-check-which-charge", "source": "figs/S13/s13-01-check-which-charge.py", "function": "which", "labels": ["fig:ray-three-balls"], "sha256": "f92499ee616a79d418ec939030b852db3307ad75bd028ac5b190d0a7e35d12b2", "kind": "drawing", "alt": "Three pairs of balls on threads. Pair A: a minus ball and a ball with a question mark hang apart. Pair B: a plus ball and a ball with a question mark hang apart. Pair C: a minus ball and a ball with a question mark hang toward each other."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-check-which-charge", "source": "figs/S13/s13-01-check-which-charge.py", "function": "which", "labels": ["fig:ray-three-balls"], "sha256": "873b2c0c93a05859094a56dc69d567025636386a2bd0e9a21b63959a1e68d24d", "kind": "drawing", "alt": "Three pairs of balls on threads. Pair A: a minus ball and a ball with a question mark hang apart. Pair B: a plus ball and a ball with a question mark hang apart. Pair C: a minus ball and a ball with a question mark hang toward each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

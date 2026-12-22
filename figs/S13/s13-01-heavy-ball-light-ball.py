@@ -13,7 +13,7 @@ def balls(c):
         for y in (0.55, 2.75):
             c.arrow((x, y), (x, y + 0.75), color="muted", width=0.8)
     c.text((9.4, 0.85), "wind", pos="center", color="mutedtext")
-    for y, k, fill, name in ((3.1, 0.032, "white", "table tennis ball"), (0.95, 0.004, tint(IRON, 0.25), "steel ball")):
+    for y, k, fill, name in ((2.95, 0.022, "white", "table tennis ball"), (0.95, 0.004, tint(IRON, 0.25), "steel ball")):
         x0, x1 = 1.0, 8.4
         c.segment((x0, y), (x1, y), color="muted", width=0.7, dash="dashed")
         pts = [(x0 + (x1 - x0) * i / 40, y + k * ((x1 - x0) * i / 40) ** 2) for i in range(41)]

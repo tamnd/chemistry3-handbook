@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure s13-01-plate-pulls from figs/S13/s13-01-plate-pulls.py, function pulls; fig:ray-plate-pulls -->
-<metadata id="m3-figure">{"name": "s13-01-plate-pulls", "source": "figs/S13/s13-01-plate-pulls.py", "function": "pulls", "labels": ["fig:ray-plate-pulls"], "sha256": "35141f90e2778f9143bea2552cfced8d08badbb7d9641b9af6f74329c8dc3cc8", "kind": "apparatus", "alt": "Three tubes with a blue ray between two plates. Left, plates without charge: the ray goes straight. Middle, upper plate plus: the ray bends up. Right, lower plate plus: the ray bends down by the same amount."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-plate-pulls", "source": "figs/S13/s13-01-plate-pulls.py", "function": "pulls", "labels": ["fig:ray-plate-pulls"], "sha256": "9d5142ceeb8b4a3957b7a7f18dfbed6526e7dd019960997b1c0f14eef75418b4", "kind": "apparatus", "alt": "Three tubes with a blue ray between two plates. Left, plates without charge: the ray goes straight. Middle, upper plate plus: the ray bends up. Right, lower plate plus: the ray bends down by the same amount."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

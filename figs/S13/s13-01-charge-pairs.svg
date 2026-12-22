@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.66pt" height="147.67pt" viewBox="0 0 293.66 147.67">
 <!-- figure s13-01-charge-pairs from figs/S13/s13-01-charge-pairs.py, function distances; fig:ray-charge-pairs -->
-<metadata id="m3-figure">{"name": "s13-01-charge-pairs", "source": "figs/S13/s13-01-charge-pairs.py", "function": "distances", "labels": ["fig:ray-charge-pairs"], "sha256": "af524cfb4170f7cc602cba3eb4f10f7c3c795650987b4a603f31044d248fdedb", "kind": "drawing", "alt": "Three rows. In each a plus stands at the left and a minus at one, two or three steps to the right. An arrow over the minus points to the plus. Its length is 1 in the first row, one quarter in the second and one ninth in the third."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-charge-pairs", "source": "figs/S13/s13-01-charge-pairs.py", "function": "distances", "labels": ["fig:ray-charge-pairs"], "sha256": "1defb146f6a2794e856e388439ac45b56234dd888bfc71b07dee70ea2c43eb5f", "kind": "drawing", "alt": "Three rows. In each a plus stands at the left and a minus at one, two or three steps to the right. An arrow over the minus points to the plus. Its length is 1 in the first row, one quarter in the second and one ninth in the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

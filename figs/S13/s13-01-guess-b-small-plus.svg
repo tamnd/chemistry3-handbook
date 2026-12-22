@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.7pt" height="122.47pt" viewBox="0 0 219.7 122.47">
 <!-- figure s13-01-guess-b-small-plus from figs/S13/s13-01-guess-b-small-plus.py, function small; fig:ray-guess-b -->
-<metadata id="m3-figure">{"name": "s13-01-guess-b-small-plus", "source": "figs/S13/s13-01-guess-b-small-plus.py", "function": "small", "labels": ["fig:ray-guess-b"], "sha256": "67b30433b9aa197672d4f76ec49861ee2823be228275fc7fac6aa9ba1cb22497", "kind": "particles", "alt": "A circle with a dashed line for the size of the atom. In its middle is a small red spot with plus 6. Six electrons stand far from it, near the dashed line. The space between is empty."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-guess-b-small-plus", "source": "figs/S13/s13-01-guess-b-small-plus.py", "function": "small", "labels": ["fig:ray-guess-b"], "sha256": "8e31d5c843493c32989976d6ca8e81ccfc9c46d6106603669a72599a722b1d0a", "kind": "particles", "alt": "A circle with a dashed line for the size of the atom. In its middle is a small red spot with plus 6. Six electrons stand far from it, near the dashed line. The space between is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

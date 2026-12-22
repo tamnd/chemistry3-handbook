@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s13-01-what-would-decide from figs/S13/s13-01-what-would-decide.py, function decide; fig:ray-decide -->
-<metadata id="m3-figure">{"name": "s13-01-what-would-decide", "source": "figs/S13/s13-01-what-would-decide.py", "function": "decide", "labels": ["fig:ray-decide"], "sha256": "395969dbc80e3dd157eca9da058431c9731b3738944f7dd71a2347a92d7bfdd9", "kind": "drawing", "alt": "Two atoms with five arrows from the left. Guess A, a ball with an even red ground: all five paths go through and turn only a little. Guess B, a circle with a small red spot in its middle: the outer paths go nearly straight, those near the middle turn strongly, and one that meets the spot comes back."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-what-would-decide", "source": "figs/S13/s13-01-what-would-decide.py", "function": "decide", "labels": ["fig:ray-decide"], "sha256": "982e1a7a899bd4a61651a31edb691f97c49c0f6c47fa233324e917f4fa035c77", "kind": "drawing", "alt": "Two atoms with five arrows from the left. Guess A, a ball with an even red ground: all five paths go through and turn only a little. Guess B, a circle with a small red spot in its middle: the outer paths go nearly straight, those near the middle turn strongly, and one that meets the spot comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

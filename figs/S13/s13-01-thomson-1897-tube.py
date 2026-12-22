@@ -3,7 +3,19 @@ B, plates D and E, scale at the round end."""
 
 import math
 
-from _s13_01 import ELECTRON, FULL, GLOW, IRON, bend, cathode, figure, page, plate, tint, tube
+from _s13_01 import (
+    ELECTRON,
+    FULL,
+    GLOW,
+    IRON,
+    bend,
+    cathode,
+    figure,
+    page,
+    plate,
+    tint,
+    tube,
+)
 
 
 @figure("s13-01-thomson-1897-tube", size=(FULL, 1.95), kind="apparatus",

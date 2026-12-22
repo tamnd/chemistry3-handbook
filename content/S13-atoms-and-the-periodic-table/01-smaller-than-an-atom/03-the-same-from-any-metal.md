@@ -2,13 +2,13 @@
 title: The same from any metal
 ---
 
-A wind blows from the side. A table tennis ball and a steel ball of the same size fly through it, equally fast. The light one is carried far away. The heavy one hardly leaves its line. If you see only the two paths, you can still tell which ball is light.
+A wind blows from the side. A table tennis ball and a steel ball of the same size fly through it, equally fast, as in @fig:ray-heavy-light. The light one is carried far away. The heavy one hardly leaves its line. If you see only the two paths, you can still tell which ball is light.
 
 ::: figure fig:ray-heavy-light {fig=s13-01-heavy-ball-light-ball width=0.85}
 Two balls with the same size and the same speed in the same wind. The push is the same, and the light ball leaves its line much more.
 :::
 
-Thomson had no balance for his ray. But he had its path. The charged plates are the wind of @fig:ray-heavy-light. A thing with little mass bends much, and a thing with much mass bends little.
+Thomson had no balance for his ray. But he had its path. The charged plates are the wind of @fig:ray-heavy-light. A thing with little mass bends much, and a thing with much mass bends little, as @fig:ray-other-mass shows.
 
 ::: figure fig:ray-other-mass {fig=s13-01-same-push-other-mass width=0.85 interactive=same-push-other-mass}
 Three things with the charge −1 and the same speed fly between the same two plates. The masses are 1, 2 and 4 steps. Twice the mass gives half the bend. On the web you choose the mass and the charge.
@@ -20,14 +20,14 @@ There is a difficulty. In @fig:ray-other-mass all three have the same charge. Th
 
 It tells one number, and that is the mass for each unit of charge. You know such a number from the shop. The price of one kilogram is the same for a small bag and for a large one. You can find it when you know neither the bag nor the bill, if somebody tells you only how the two go together.
 
-The bend also depends on the speed, because a fast thing is between the plates for a shorter time. Thomson needed a second test to find the speed. He took a magnet that bends the ray by the same angle as the plates. From both he got the speed, and then the mass for each unit of charge.
+The bend also depends on the speed, because a fast thing is between the plates for a shorter time. Thomson needed a second test to find the speed. He took a magnet that bends the ray by the same angle as the plates. From both he got the speed, and then the mass for each unit of charge. @fig:ray-tube-1897 is his tube.
 
 ::: figure fig:ray-tube-1897 {fig=s13-01-thomson-1897-tube width=1}
-The tube of 1897, drawn after the sketch in the paper. The ray starts at the cathode C. Two slits make it narrow. Then it goes between the plates D and E, and it hits the scale at the end. The coils of the magnet stand outside and are not drawn.
+The tube of 1897, drawn after the sketch in the paper. The ray starts at the cathode C. Two slits, A and B, make it narrow. Then it goes between the plates D and E, and it hits the scale at the end. The coils of the magnet stand outside and are not drawn.
 :::
 
 ::: experiment xp:ray-seven-values (Mass for each unit of charge, 1897)
-Thomson bent the ray with plates 5 cm long, and then with a magnet. He did this seven times: with air, hydrogen and carbon dioxide in the tube, and with a cathode of aluminium or of platinum. A quite different method used the heat that the ray gives to a small thermometer. It gave 26 more values, and there he also took iron [@thomson1897].
+Thomson bent the ray with plates 5 cm long, and then with a magnet. He did this seven times: with air, hydrogen and carbon dioxide in the tube, and with a cathode of aluminium or of platinum. A second method used the heat that the ray gives to a small thermometer. It gave 26 more values, and there he also took iron [@thomson1897]. @fig:ray-seven has the first seven.
 :::
 
 ::: figure fig:ray-seven {fig=s13-01-seven-measurements width=0.9}
@@ -47,18 +47,18 @@ So the ray needs about 800 times less mass for the same charge.
 
 The value of today for the ray is $\qty{0.00569}{\micro g}$, and it gives
 $$ \frac{\qty{10.4}{\micro g}}{\qty{0.00569}{\micro g}} = \qty{1830}{}. $$
-With more digits it is 1836 [@codata2022]. The number for hydrogen was right in 1897. The number for the ray was 2.3 times too large, because the magnet also bent the ray outside the plates. Thomson knew of this error, and he wrote it down [@thomson1897]. His conclusion stands with both numbers.
+With more digits it is 1836 [@codata2022]. The number for hydrogen was right in 1897. The number for the ray was 2.3 times too large. Thomson himself named one reason: the magnet also bent the ray outside the plates [@thomson1897]. His conclusion stands with both numbers.
 :::
 
-There are still two ways to read the 800. The thing in the ray can be much lighter than a hydrogen atom, or it can have a much larger charge. In 1897 Thomson thought that both could be true. In the years after it, he and others measured the charge itself with small drops of water in a cloud. It was the same as that of a hydrogen atom in water [@thomson1906]. So only one way is left. The thing is light.
+There are still two ways to read the 800. The thing in the ray can be much lighter than a hydrogen atom, or it can have a much larger charge. In 1897 Thomson thought that both could be true. In the years after it, he and others measured the charge itself with small drops of water in a cloud. It was the same as that of a hydrogen atom in water [@thomson1906]. So only one way is left. The thing is light. @fig:ray-lighter puts it on a balance.
 
 ::: figure fig:ray-lighter {fig=s13-01-lighter-than-the-lightest width=0.9}
-How many electrons are as heavy as one atom of hydrogen? The balance is an idea and not a real one: 1836 electrons on the left hold one hydrogen atom on the right. Each dot on the left is one electron.
+How many electrons are as heavy as one atom of hydrogen? The balance is an idea and not a real one: about 1840 electrons on the left hold one hydrogen atom on the right. Each dot on the left is one electron.
 :::
 
 ## Why it is in all atoms {#sec:ray-in-all-atoms}
 
-Think back to your first guess before this chapter: three metals, and one or three kinds of ray?
+Think back to your first guess before this chapter: three metals, and one or three kinds of ray? @fig:ray-any-metal has the answer of 1897.
 
 ::: figure fig:ray-any-metal {fig=s13-01-same-from-any-metal width=1}
 Three metals, three gases, and one result. If the ray were a splinter of the metal, iron and platinum would give two numbers. An atom of platinum is 3.5 times as heavy as an atom of iron.
@@ -80,6 +80,8 @@ An **electron** is a particle with the charge −1. It is the same in all atoms.
 Three metals are not all metals, and no metal is a gas. So the step to "all atoms" was a bold one in 1897. It has been tested ever since, and nobody has found a neutral atom that has no electron.
 
 ## How light is light? {#sec:ray-how-light}
+
+One electron is too light for any picture of a scale. Two sums help. The first is about one atom, and the second, in @fig:ray-one-gram, is about one gram.
 
 ::: example ex:ray-share (What an electron adds to an atom)
 Chemists give the mass of atoms in a small unit with the sign u. An atom of hydrogen has $\qty{1.00783}{u}$, and its one electron has $\qty{0.000549}{u}$. The share of the electron is

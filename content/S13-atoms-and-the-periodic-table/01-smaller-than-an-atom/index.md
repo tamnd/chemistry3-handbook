@@ -31,7 +31,7 @@ After this chapter you can:
 3. A bag with 3 kg of rice costs 6 coins. A bag with 5 kg costs 10 coins. Which number is the same for both bags?
 4. How do you write 1000 and 0.001 as powers of ten? What is $10^3 \times 10^3$?
 
-The answers are: one atom of gold; plus and minus; the price of one kilogram, 2 coins; $10^3$, $10^{-3}$ and $10^6$. Question 3 is the most useful one. Thomson could not weigh one piece of his ray. He found a number of this kind, and it told him enough.
+The answers are: one atom of gold; plus and minus; the price of one kilogram, 2 coins; $10^3$, $10^{-3}$ and $10^6$. Question 3 is the most useful one. Thomson could not weigh one piece of his ray. He found a price of this kind, and it told him enough.
 
 ## Predict
 

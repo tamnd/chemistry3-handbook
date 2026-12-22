@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.38pt" height="136.87pt" viewBox="0 0 363.38 136.87">
 <!-- figure s13-01-thomson-1897-tube from figs/S13/s13-01-thomson-1897-tube.py, function tube97; fig:ray-tube-1897 -->
-<metadata id="m3-figure">{"name": "s13-01-thomson-1897-tube", "source": "figs/S13/s13-01-thomson-1897-tube.py", "function": "tube97", "labels": ["fig:ray-tube-1897"], "sha256": "4c2ddfb071df8ce3a8292ff0c9e22a7359b5176596b7aacdeb1f6b81e6a22e9c", "kind": "apparatus", "alt": "A long glass tube. From left to right: the cathode C, two metal blocks A and B with narrow slits, two long plates D and E one above the other, and a round end with a scale on it. A blue ray goes through the slits, bends up between the plates and makes a green spot on the scale."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-thomson-1897-tube", "source": "figs/S13/s13-01-thomson-1897-tube.py", "function": "tube97", "labels": ["fig:ray-tube-1897"], "sha256": "9ede4c9c528a6a3e46a2d1b425beaa4c9901f9a03285ae4126d17db1d791d24c", "kind": "apparatus", "alt": "A long glass tube. From left to right: the cathode C, two metal blocks A and B with narrow slits, two long plates D and E one above the other, and a round end with a scale on it. A blue ray goes through the slits, bends up between the plates and makes a green spot on the scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

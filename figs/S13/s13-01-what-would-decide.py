@@ -1,6 +1,6 @@
 """S13, Chapter 1, fig:ray-decide. Small fast heavy plus particles go through each of the two guesses: a sketch of the paths."""
 
-from _s13_01 import ELECTRON, FULL, PROTON, figure, page, tint
+from _s13_01 import FULL, PROTON, figure, page, tint
 
 
 def path(c, pts, colour="ink"):
@@ -27,6 +27,5 @@ def decide(c):
     for u, k in ((-1.2, 0.05), (-0.6, 0.12), (0.6, 0.12), (1.2, 0.05)):
         s = 1 if u > 0 else -1
         path(c, [(x - 2.9 + 5.8 * i / 40, y + u + s * k * max(0.0, 5.8 * i / 40 - 2.9) ** 1.0) for i in range(41)])
-    path(c, [(x - 2.9, y + 0.12), (x - 2.0, y + 0.12), (x - 1.0, y + 0.13), (x - 0.5, y + 0.16), (x - 0.32, y + 0.24)] +
-         [(x - 0.32 - 0.35 * 0.13 * i - 0.0, y + 0.24 + 0.09 * i) for i in range(1, 14)][:0] +
-         [(x - 0.27, y + 0.34), (x - 0.36, y + 0.5), (x - 0.8, y + 0.95), (x - 1.7, y + 1.8)], ELECTRON if False else PROTON)
+    path(c, [(x - 2.9, y + 0.12), (x - 2.0, y + 0.12), (x - 1.0, y + 0.13), (x - 0.5, y + 0.16), (x - 0.32, y + 0.24),
+             (x - 0.27, y + 0.34), (x - 0.36, y + 0.5), (x - 0.8, y + 0.95), (x - 1.7, y + 1.8)], PROTON)

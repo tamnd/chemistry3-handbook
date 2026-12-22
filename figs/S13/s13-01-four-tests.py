@@ -1,6 +1,18 @@
 """S13, Chapter 1, fig:ray-four-tests. A table of the four tests and what light and a minus charge would do in each."""
 
-from _s13_01 import ELECTRON, FULL, GLOW, IRON, bend, electron, figure, page, plate, proton, tint
+from _s13_01 import (
+    ELECTRON,
+    FULL,
+    GLOW,
+    IRON,
+    bend,
+    electron,
+    figure,
+    page,
+    plate,
+    proton,
+    tint,
+)
 
 ROWS = (("shadow", "a cross gives a sharp shadow", True, True), ("plates", "the ray goes to the plus plate", False, True),
         ("magnet", "the ray bends", False, True), ("cup", "a metal cup gets a minus charge", False, True))

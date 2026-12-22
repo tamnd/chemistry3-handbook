@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure s13-01-light-or-particle from figs/S13/s13-01-light-or-particle.py, function ideas; fig:ray-light-or-particle -->
-<metadata id="m3-figure">{"name": "s13-01-light-or-particle", "source": "figs/S13/s13-01-light-or-particle.py", "function": "ideas", "labels": ["fig:ray-light-or-particle"], "sha256": "6787f624a3801f7dde1e6e012a8408070fa41b2251c4b4d9071f6db1b807cf8b", "kind": "drawing", "alt": "Two rows of boxes. The ray is a wave like light, so a charged plate does nothing, and this is crossed out. The ray is small bodies with a minus charge, so the spot goes to the plus plate, and this has a check mark: it is what was seen."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-light-or-particle", "source": "figs/S13/s13-01-light-or-particle.py", "function": "ideas", "labels": ["fig:ray-light-or-particle"], "sha256": "a3ca4c44ed22b9d49254d4e6868ebbec0a79c0905c2fa79d278c2aec8aa31df5", "kind": "drawing", "alt": "Two rows of boxes. The ray is a wave like light, so a charged plate does nothing, and this is crossed out. The ray is small bodies with a minus charge, so the spot goes to the plus plate, and this has a check mark: it is what was seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

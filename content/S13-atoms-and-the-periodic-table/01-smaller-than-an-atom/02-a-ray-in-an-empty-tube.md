@@ -10,10 +10,10 @@ The parts of the tube. The ray itself cannot be seen, and it is drawn here as a 
 
 @fig:ray-tube-parts names the parts. The voltage between the plates is large. Thomson measured 1800 volts with aluminium and 2900 volts with iron [@thomson1897]. A battery for a torch has 1.5 volts. Such a voltage can kill, so this tube is a thing for a laboratory.
 
-Why does the pump matter? @fig:ray-less-air shows one tube with less and less air. With much air there is no glow at all. With less air the air itself glows, and it can show bright and dark stripes. With almost no air the stripes fade, and the glass at the end begins to glow green. Something now gets through from one end to the other, because hardly any air is in its way.
+Why does the pump matter? @fig:ray-less-air shows one tube with less and less air. With much air there is no light at all. With less air thin ribbons of light go from plate to plate. With less again the whole tube glows, and then it can show bright and dark stripes [@ucsbglow2026]. With almost no air the inside gets dark, and the glass at the end begins to glow green [@thomson1906]. Something now gets through from one end to the other, because hardly any air is in its way.
 
 ::: figure fig:ray-less-air {fig=s13-01-less-air width=0.85}
-The same tube with less and less air, from the top down. The glow of the air is a sketch: its colour and its stripes depend on the gas and on the tube.
+The same tube with less and less air, from the top down. The light in the air is a sketch: its colour and its stripes depend on the gas and on the tube.
 :::
 
 ## It throws a shadow {#sec:ray-shadow}
@@ -33,14 +33,14 @@ But what is it? Light goes in straight lines and throws shadows too. Most physic
 The rule of the last section helps. A plus plate pulls a minus charge, and it does nothing to light. So the ray must pass between two charged plates. Will the green spot move?
 
 ::: experiment xp:ray-plates (The ray between two plates, 1897)
-Thomson sent a narrow ray between two aluminium plates. They were 5 cm long and 1.5 cm apart. A row of batteries made one plate plus and the other minus. The spot on the glass moved toward the plus plate. When he changed the plates over, it moved to the other side. With twice the voltage it moved twice as far. He could still see the shift with two volts [@thomson1897].
+Thomson sent a narrow ray between two aluminium plates. They were 5 cm long and 1.5 cm apart. A row of batteries made one plate plus and the other minus. The spot on the glass moved toward the plus plate. When he changed the plates over, it moved to the other side. With twice the voltage it moved twice as far. He could still see the shift with two volts [@thomson1897]. @fig:ray-plate-pulls shows the paths.
 :::
 
 ::: figure fig:ray-plate-pulls {fig=s13-01-plate-pulls width=1}
 Left: no voltage, and the ray goes straight. Middle and right: the ray bends toward the plus plate and away from the minus plate. So its own charge is minus. The bend is drawn too large.
 :::
 
-Look at @fig:ray-plate-pulls, and use the rule yourself. The spot goes to plus. Different charges pull each other. So the ray has a minus charge. This is the first fact about the thing in the ray.
+Look at @fig:ray-plate-pulls, and use the rule yourself. The spot goes to plus. Different charges pull each other. So the ray has a minus charge. This is the first fact about the thing in the ray. How far the spot goes is in @fig:ray-steer.
 
 ::: figure fig:ray-steer {fig=s13-01-steer-the-spot width=0.85 interactive=steer-the-spot}
 The place of the spot for three voltages. We computed it from the first line in the table of Thomson. For 225 volts the ray leaves its way by 8 mm on each 110 mm. On the web you set the voltage and watch the spot.
@@ -50,17 +50,17 @@ Heinrich Hertz had made this test years before, and the spot did not move. Thoms
 
 ## Four tests {#sec:ray-four-tests}
 
-Two more tests belong to the story. A magnet beside the tube bends the ray as well. A magnet does not bend a beam of light in empty space. And a metal cup that catches the ray gets a minus charge. Jean Perrin showed this first. Thomson made it sure: he used a magnet to turn the ray into the cup and out of it, and the charge came and went with the ray [@thomson1897].
+Two more tests belong to the story, and @fig:ray-four-tests has all four. A magnet beside the tube bends the ray as well. A magnet does not bend a beam of light in empty space. And a metal cup that catches the ray gets a minus charge. Jean Perrin showed this first. Thomson made it sure: he used a magnet to turn the ray into the cup and out of it, and the charge came and went with the ray [@thomson1897].
 
 ::: figure fig:ray-four-tests {fig=s13-01-four-tests width=1}
 Four tests and what each one says. Only the shadow fits both ideas.
 :::
 
+Put the four tests of @fig:ray-four-tests together, and look at the two roads in @fig:ray-light-or-particle. The ray is not light. It is a stream of small things with a minus charge. How small they are, no test has said yet.
+
 ::: figure fig:ray-light-or-particle {fig=s13-01-light-or-particle width=0.85}
 Two ideas, and what each one says before the test is made. The test with the plates can choose between them, because the two answers differ.
 :::
-
-Put the four tests of @fig:ray-four-tests together, and look at the two roads in @fig:ray-light-or-particle. The ray is not light. It is a stream of small things with a minus charge. How small they are, no test has said yet.
 
 This picture is wrong about the ray in one way. We draw a line, as if it were one thing. It is a great crowd of single bodies, one behind the other and side by side.
 

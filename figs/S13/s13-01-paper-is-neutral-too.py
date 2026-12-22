@@ -7,7 +7,7 @@ from _s13_01 import ELECTRON, PROTON, RUBBER, WIDE, electron, figure, page, prot
 
 
 @figure("s13-01-paper-is-neutral-too", size=(WIDE, 2.2), kind="particles",
-        alt="Two pictures. Left: a bit of paper alone, with four plus and four minus at the same height. Right: the lower edge of a "
+        alt="Two pictures. Left: a bit of paper with nothing near it, with four plus and four minus at the same height. Right: the lower edge of a "
             "balloon with minus charge over the paper. In the paper the plus have moved up and the minus have moved down. A long "
             "arrow up is named pull, and a shorter arrow down is named push.")
 def paper(c):
@@ -22,7 +22,7 @@ def paper(c):
             else:
                 proton(c, x - 0.21, 1.75, 0.2)
                 electron(c, x + 0.21, 1.75, 0.2)
-    c.text((2.2, 0.85), "paper alone", pos="below", gap=2)
+    c.text((2.2, 0.85), "no balloon near", pos="below", gap=2)
     c.text((6.7, 0.85), "paper under the balloon", pos="below", gap=2)
     c.path([(6.7 + 2.2 * math.cos(math.radians(a)), 5.9 + 2.0 * math.sin(math.radians(a))) for a in range(196, 345, 4)], color=RUBBER, width=1.1,
            fill=tint(RUBBER, 0.8), closed=False)

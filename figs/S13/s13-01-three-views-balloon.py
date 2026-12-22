@@ -1,7 +1,16 @@
 """S13, Chapter 1, fig:ray-three-views. A balloon that was rubbed on hair: what you see, what the particles do, the signs."""
 
-from _s13_01 import ELECTRON, FULL, PROTON, RUBBER, balloon, electron, figure, proton, tint
-
+from _s13_01 import (
+    ELECTRON,
+    FULL,
+    PROTON,
+    RUBBER,
+    balloon,
+    electron,
+    figure,
+    proton,
+    tint,
+)
 from chb.figlib import chem as ch
 
 H = 9.0

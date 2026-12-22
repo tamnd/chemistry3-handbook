@@ -218,7 +218,7 @@
     vi: electron
   forms:
     en: [electrons]
-  home: S13/01-smaller-than-an-atom
+  home: S13/01-smaller-than-an-atom/03-the-same-from-any-metal
   prerequisites: [atom]
 - id: alpha-particle
   term:

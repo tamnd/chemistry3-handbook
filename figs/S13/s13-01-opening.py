@@ -1,5 +1,7 @@
 """S13, Chapter 1, fig:ray-opening. Bits of paper jump to a rubbed balloon, and an old glass tube glows green at its end."""
 
+import math
+
 from _s13_01 import FULL, GLOW, IRON, anode, balloon, cathode, figure, page, tint, tube
 
 BITS = [(-1.25, 0.12, 20), (-0.8, 0.5, 60), (-0.45, 1.0, 10), (-0.1, 0.3, 40), (0.2, 0.85, 75), (0.55, 0.42, 25), (0.95, 0.75, 50),
@@ -15,7 +17,6 @@ def opening(c):
     x, y = 2.55, 4.15
     balloon(c, x, y, 1.15, [(-0.45, -0.55), (0.0, -0.72), (0.42, -0.5), (-0.2, -0.2), (0.25, -0.15)], string=0)
     c.path([(0.45, 0.75), (4.65, 0.75), (4.45, 0.5), (0.65, 0.5)], closed=True, color="ink", width=0.8, fill=tint(IRON, 0.7))
-    import math
     for u, v, a in BITS:
         s, t = 0.11, math.radians(a)
         q = [(x + u + s * math.cos(t + math.pi * k / 2), 0.9 + v + s * math.sin(t + math.pi * k / 2)) for k in range(4)]
