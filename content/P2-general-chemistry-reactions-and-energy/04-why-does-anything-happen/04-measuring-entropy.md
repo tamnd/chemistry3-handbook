@@ -97,7 +97,7 @@ For a reaction you take the entropies of the products and subtract those of the 
 Burning lime means heating limestone until it falls apart. The mineral of limestone is calcite, and cr stands for a crystal:
 $$ \ce{CaCO3(cr, \text{calcite}) -> CaO(cr) + CO2(g)}. $$
 With the values of @fig:why-standard-entropies the entropy changes by
-$$ \Delta S^\circ = (39.75 + 213.74 - 92.9)\ \unit{J/(mol K)} = \qty{160.6}{J/(mol K)}. $$
+$$ \Delta S^\circ = (\qty{39.75}{} + \qty{213.74}{} - \qty{92.9}{})\ \unit{J/(mol K)} = \qty{160.6}{J/(mol K)}. $$
 Most of it belongs to the gas. When you see more moles of gas on the right side than on the left, you can expect $\Delta S^\circ > 0$ before you open a table.
 :::
 

@@ -33,7 +33,7 @@ You know one such temperature. For ice it is $6007/21.99 = 273.2$ K, the melting
 The reaction is
 $$ \ce{CaCO3(cr, \text{calcite}) -> CaO(cr) + CO2(g)}. $$
 With the table of 25 °C [@wagman1968],
-$$ \Delta H^\circ = (-635.09 - 393.51 + 1206.92)\ \unit{kJ/mol} = \qty{178.32}{kJ/mol}, $$
+$$ \Delta H^\circ = (\qty{-635.09}{} - \qty{393.51}{} + \qty{1206.92}{})\ \unit{kJ/mol} = \qty{178.32}{kJ/mol}, $$
 and @sec:why-standard-entropies found $\Delta S^\circ = \qty{160.6}{J/(mol K)}$. For the limestone on its hill, at 25 °C,
 $$ \Delta G^\circ = \qty{178.32}{kJ/mol} - \qty{298.15}{K} \times \qty{0.1606}{kJ/(mol K)} = \qty{130.4}{kJ/mol}. $$
 The limestone stays. The answer turns at
@@ -71,7 +71,7 @@ But something here does not fit. At 25 °C $\Delta G^\circ$ is +4.78 kJ/mol. Tha
 Diamond and graphite are both carbon:
 $$ \ce{C(cr, \text{diamond}) -> C(cr, \text{graphite})}. $$
 The table gives [@wagman1968]
-$$ \Delta H^\circ = \qty{-1.90}{kJ/mol}, \qquad \Delta S^\circ = (5.74 - 2.38)\ \unit{J/(mol K)} = \qty{3.36}{J/(mol K)}. $$
+$$ \Delta H^\circ = \qty{-1.90}{kJ/mol}, \qquad \Delta S^\circ = (\qty{5.74}{} - \qty{2.38}{})\ \unit{J/(mol K)} = \qty{3.36}{J/(mol K)}. $$
 At 25 °C the product $T\,\Delta S^\circ$ is \qty{1.00}{kJ/mol}, and
 $$ \Delta G^\circ = \qty{-1.90}{kJ/mol} - \qty{1.00}{kJ/mol} = \qty{-2.90}{kJ/mol}. $$
 Heat and entropy ask for the same direction. At a pressure of 1 bar diamond can turn into graphite by itself, at each temperature.
