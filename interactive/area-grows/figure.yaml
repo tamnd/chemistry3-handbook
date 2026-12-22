@@ -1,0 +1,43 @@
+# F1, chapter 5. Left: the heat capacity of one mole of ice, with the area from 20 K up to an end that moves. Right: this area as a
+# curve of its own, with the tangent at the end. The slope of the tangent is the height at the left. The heat capacity is that of
+# data/P2/iapws-ice-water, straight between two lines of the table. The still picture is figs/F1/f1-05-area-function.py.
+inputs:
+  - key: end
+    label: {en: "End of the area (K)", vi: "Điểm cuối của diện tích (K)"}
+    min: 20
+    max: 270
+    step: 5
+    start: 170
+readout:
+  - key: height
+    label: {en: "Height at the end, on the left", vi: "Chiều cao tại điểm cuối, hình trái"}
+    unit: "J/K"
+    digits: 1
+  - key: area
+    label: {en: "Area up to the end", vi: "Diện tích đến điểm cuối"}
+    unit: "J"
+    digits: 0
+  - key: slope
+    label: {en: "Slope of the curve on the right", vi: "Độ dốc của đường cong hình phải"}
+    unit: "J/K"
+    digits: 1
+say:
+  start:
+    en: "The curve on the left is low here. A step to the right adds a low strip, and the area grows slowly."
+    vi: "Ở đây đường cong bên trái còn thấp. Một bước sang phải thêm một dải thấp, và diện tích tăng chậm."
+  middle:
+    en: "Move the end and look at the two numbers in J/K. The height on the left is the slope on the right."
+    vi: "Hãy dời điểm cuối và xem hai số có đơn vị J/K. Chiều cao ở hình trái là độ dốc ở hình phải."
+  end:
+    en: "The curve on the left is high now. The same step adds a high strip, and the area grows fast."
+    vi: "Bây giờ đường cong bên trái đã cao. Cùng một bước ấy thêm một dải cao, và diện tích tăng nhanh."
+# By hand: from 20 K to 45 K the strips have 30.81, 51.21 and 32.68 J, together 114.7 J.
+checks:
+  - in: {end: 20}
+    out: {height: 2.0070000000, area: 0.0000000000, slope: 2.0070000000, say: start}
+  - in: {end: 45}
+    out: {height: 6.9845000000, area: 114.6987500000, slope: 6.9845000000, say: start}
+  - in: {end: 170}
+    out: {height: 24.5230000000, area: 2165.3100000000, slope: 24.5230000000, say: middle}
+  - in: {end: 270}
+    out: {height: 37.3540000000, area: 5250.4750000000, slope: 37.3540000000, say: end}

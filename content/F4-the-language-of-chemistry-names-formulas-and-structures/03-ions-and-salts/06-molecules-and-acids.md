@@ -2,7 +2,7 @@
 title: Molecules and Acids
 ---
 
-A dentist can give you a gas through a mask, and the fear goes. Another gas is brown and poisonous, and it rises when nitric acid meets copper. Both hold nitrogen and oxygen and nothing else. On a steel bottle, "nitrogen oxide" would fit the one as well as the other.
+A dentist mixes a gas with oxygen and gives it to you through a mask, and the fear goes. Without that oxygen the same gas can stop the breath of a person, and it harms the nerves of people who breathe it often [@pubchem2026]. Another gas is brown and poisonous, and it rises when nitric acid meets copper. Both hold nitrogen and oxygen and nothing else. On a steel bottle, "nitrogen oxide" would fit the one as well as the other.
 
 For a salt, two names were enough, because the charges gave you the count. Here there are no ions, and nothing has to cancel. Nitrogen and oxygen form several molecules, and @fig:sal-nitrogen-oxides shows five of them.
 
@@ -18,13 +18,13 @@ When the charges are silent, the name must count. It does so with the words that
 The name of a molecule of two non-metals has the first element of the formula, then the second one with the ending -ide. Each has a counting word in front: mono, di, tri, tetra, penta, hexa, hepta, octa, nona, deca for one to ten. A *mono* at the first element is left out.
 :::
 
-So $\ce{CO2}$ is carbon dioxide and $\ce{CO}$ is carbon monoxide. Before *oxide* the counting word loses its last vowel, because it is easier to say: monoxide, pentoxide. @fig:sal-prefix-row has one molecule for each count from one to six.
+So $\ce{CO2}$ is carbon dioxide and $\ce{CO}$ is carbon monoxide. Before *oxide*, a counting word that ends in a or o loses this letter, because it is easier to say: monoxide, tetroxide, pentoxide. Di and tri stay whole. @fig:sal-prefix-row has one molecule for each count from one to six.
 
 ::: figure fig:sal-prefix-row {fig=f4-03-prefix-row width=1}
 From one to six. The counting word stands directly before the element that it counts.
 :::
 
-Which element comes first? The one that pulls less at the shared electrons. Fluorine pulls the most, then oxygen, then chlorine and nitrogen, so an oxide has its oxygen last, and $\ce{OF2}$ is oxygen difluoride. Two old friends are free from all this: nobody calls water dihydrogen monoxide, except as a joke, and ammonia is ammonia.
+Which element comes first? The one that pulls less at the shared electrons. Fluorine pulls the most, then oxygen, then chlorine and nitrogen, so an oxide has its oxygen last, and $\ce{OF2}$ is oxygen difluoride. Two old friends are free from all this: nobody calls water dihydrogen monoxide, except as a joke, and ammonia is ammonia. And a formula that begins with hydrogen has no counting word either. Hydrogen has only one charge to give, so hydrogen chloride can be only $\ce{HCl}$, and hydrogen sulfide only $\ce{H2S}$.
 
 ::: example ex:sal-count-names (There and back)
 *From formula to name.* $\ce{N2O}$ has two nitrogens and one oxygen: dinitrogen monoxide. $\ce{PCl3}$ is phosphorus trichloride. $\ce{S2Cl2}$ is disulfur dichloride.
@@ -73,7 +73,7 @@ Bleach has the hypochlorite ion, $\ce{ClO-}$. Which acid belongs to it?
 
 *The formula.* The ion has one charge, so one hydrogen: $\ce{HClO}$.
 
-The front of the word stays as it is. In the same way perchlorate gives perchloric acid, $\ce{HClO4}$.
+The front of the word stays as it is. In the same way perchlorate gives perchloric acid, $\ce{HClO4}$. Only two elements get their full stem back: sulfate gives sulfuric acid and phosphate gives phosphoric acid.
 :::
 
 You meet these acids more often than you may think. Your stomach makes hydrochloric acid, a car battery holds sulfuric acid, and cola has a little phosphoric acid. The name is the same for all strengths. It does not tell you that the liquid in the battery burns skin and eyes, and the one in the glass does not.

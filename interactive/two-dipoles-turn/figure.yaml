@@ -1,0 +1,41 @@
+# P1, chapter 14. Two dipoles of 1.85 D (water) side by side. The left one points to the right; the reader turns the right one.
+# No program of sims/ runs here. The rule is the energy of two small dipoles, E = -2 k mu^2 cos(turn) / r^3, with 1389.35 kJ/mol
+# for two whole charges at 100 pm and 4.803 D for one whole charge over 100 pm. The still picture is
+# figs/P1/p1-14-two-dipoles-turn.py.
+inputs:
+  - key: turn
+    label: {en: "Turn of the right molecule (°)", vi: "Góc quay của phân tử phải (°)"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: r
+    label: {en: "Distance (pm)", vi: "Khoảng cách (pm)"}
+    min: 300
+    max: 600
+    step: 25
+    start: 300
+readout:
+  - key: e
+    label: {en: "Energy (kJ/mol)", vi: "Năng lượng (kJ/mol)"}
+    digits: 1
+say:
+  pull:
+    en: "The unlike ends are nearer to each other. The molecules pull."
+    vi: "Hai đầu trái dấu ở gần nhau hơn. Các phân tử hút nhau."
+  none:
+    en: "Plus and minus of the right molecule are equally far from the left one. Pull and push cancel."
+    vi: "Đầu dương và đầu âm của phân tử phải cách phân tử trái như nhau. Lực hút và lực đẩy triệt tiêu."
+  push:
+    en: "The like ends are nearer to each other. The molecules push."
+    vi: "Hai đầu cùng dấu ở gần nhau hơn. Các phân tử đẩy nhau."
+# By hand: 2 x 1389.35 x (1.85/4.803)^2 / 27 = 15.268, and an eighth of it at 600 pm is 1.909. The cosine of 60 degrees is 0.5.
+checks:
+  - in: {turn: 0, r: 300}
+    out: {e: -15.268493215, say: pull}
+  - in: {turn: 180, r: 600}
+    out: {e: 1.908561652, say: push}
+  - in: {turn: 90, r: 300}
+    out: {e: 0, say: none}
+  - in: {turn: 300, r: 300}
+    out: {e: -7.634246608, say: pull}

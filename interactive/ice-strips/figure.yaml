@@ -1,0 +1,44 @@
+# F1, chapter 5. The heat that one mole of ice takes from 20 K to 270 K, as a sum of strips under its heat capacity. The low sum
+# has the height at the left end of each strip, the high sum the height at the right end. The boxes between the two stand once more
+# in one column at the right. The heat capacity is that of data/P2/iapws-ice-water, straight between two lines of the table.
+# The still picture is figs/F1/f1-05-more-strips.py.
+inputs:
+  - key: strips
+    label: {en: "Number of strips", vi: "Số dải"}
+    min: 5
+    max: 50
+    step: 1
+    start: 5
+readout:
+  - key: low
+    label: {en: "Low sum", vi: "Tổng dưới"}
+    unit: "J"
+    digits: 0
+  - key: high
+    label: {en: "High sum", vi: "Tổng trên"}
+    unit: "J"
+    digits: 0
+  - key: gap
+    label: {en: "Gap", vi: "Khoảng cách"}
+    unit: "J"
+    digits: 0
+say:
+  few:
+    en: "The column at the right is wide. The heat is somewhere between the two sums, and they are far apart."
+    vi: "Cột bên phải còn rộng. Nhiệt lượng nằm giữa hai tổng, và hai tổng còn cách xa nhau."
+  some:
+    en: "The column keeps its height and gets thinner. Twice as many strips, half the gap."
+    vi: "Cột giữ nguyên chiều cao và hẹp dần. Số dải gấp đôi thì khoảng cách còn một nửa."
+  many:
+    en: "The two sums nearly meet. Only one number lies between them for every number of strips: that is the area."
+    vi: "Hai tổng gần gặp nhau. Chỉ có một số nằm giữa hai tổng với mọi số dải: đó là diện tích."
+# By hand for five strips: the heights at 20, 70, 120, 170 and 220 K add up to 86.976 J/K, and 50 K times that is 4348.8 J.
+checks:
+  - in: {strips: 5}
+    out: {low: 4348.8000000000, high: 6116.1500000000, gap: 1767.3500000000, say: few}
+  - in: {strips: 10}
+    out: {low: 4804.0125000000, high: 5687.6875000000, gap: 883.6750000000, say: some}
+  - in: {strips: 25}
+    out: {low: 5073.7400000000, high: 5427.2100000000, gap: 353.4700000000, say: some}
+  - in: {strips: 50}
+    out: {low: 5162.1075000000, high: 5338.8425000000, gap: 176.7350000000, say: many}

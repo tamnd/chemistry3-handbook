@@ -96,7 +96,7 @@ Now the label from the start of the chapter can be read to the end. It has 65 mg
 So "dried" does not mean "without water". The powder in the tablet still has about one water molecule for each iron ion, and six have gone. @fig:sal-tablet-solved shows where the 123 mg are that lie between 202 and 325: this water left the salt when it was dried.
 
 ::: figure fig:sal-tablet-solved {fig=f4-03-tablet-solved width=1}
-The same iron, weighed with more water and with less. Iron and sulfate have the same mass in both bars.
+The same iron, weighed with more water and with less. Iron and sulfate have the same mass in both bars. The masses are rounded, so a sum can miss the total by one.
 :::
 
 All three masses are right, and each counts another thing. Only the smallest one tells you how much iron a person gets, so this is the number that you can check against the paper of your doctor. Whether a person needs iron at all, and how much, is for a doctor or a pharmacist to say. More is not better: too much iron is a poison.

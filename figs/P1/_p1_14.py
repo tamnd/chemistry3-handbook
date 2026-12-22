@@ -12,6 +12,7 @@ import random
 import numpy as np
 
 from chb.figlib import chem as ch
+from chb.figlib import models
 
 PULL = "#0F6868"         # a pull between two molecules, always dashed
 COLD, HOT = "#1D4ED8", "#B45309"
@@ -130,3 +131,80 @@ HALOGENS = [(18, kelvin("fluorine")), (34, kelvin("chlorine")), (70, BR2), (106,
 CHAIN = ["methane", "ethane", "propane", "butane", "pentane", "hexane", "heptane", "octane", "nonane"]
 STEPS = [round(celsius(b) - celsius(a), 1) for a, b in zip(CHAIN, CHAIN[1:], strict=False)]
 assert STEPS == [72.9, 46.6, 41.6, 36.6, 32.7, 29.7, 27.2, 25.1]
+
+# The numbers of Section 14.3. Dipole moments in debye (Nelson, Lide and Maryott 1967).
+UNIT = 1389.35                                     # kJ/mol, two whole charges at 100 pm, as in Chapter 9
+DEBYE = 4.803                                      # debye, one whole charge over 100 pm
+
+
+def dipoles(mu, r):
+    """k mu^2 / r^3 in kJ/mol for two dipoles in debye at r pm. In one line they have -2 times this energy."""
+    return UNIT * (mu / DEBYE) ** 2 / (r / 100) ** 3
+
+
+assert (round(2 * dipoles(1.85, 300), 1), round(2 * dipoles(1.08, 400), 1)) == (15.3, 2.2)
+PAIRS = (("N_2", kelvin("nitrogen"), "CO", kelvin("carbon monoxide"), 0.112),
+         ("SiH_4", kelvin("silane"), "PH_3", kelvin("phosphane"), 0.58),
+         ("F_2", kelvin("fluorine"), "HCl", kelvin("hydrogen chloride"), 1.08),
+         ("GeH_4", kelvin("germane"), "AsH_3", kelvin("arsane"), 0.20),
+         ("C_2H_6", kelvin("ethane"), "CH_2O", kelvin("formaldehyde"), 2.33),
+         ("C_3H_8", kelvin("propane"), "(CH_3)_2O", kelvin("dimethyl ether"), 1.30),
+         ("C_4H_{10}", kelvin("butane"), "(CH_3)_2CO", 329.3, 2.88))      # acetone: WebBook
+GAINS = [round(b - a) for _, a, _, b, _ in PAIRS]
+assert GAINS == [4, 24, 103, 26, 69, 17, 57]
+
+
+def mean_pair(a, t, n=60):
+    """The mean energy in kJ/mol of two dipoles that turn freely, with a = k mu^2 / r^3, at t kelvin."""
+    x = (np.arange(n) + 0.5) / n * 2 - 1
+    u, v, p = np.meshgrid(x, x, (np.arange(24) + 0.5) / 24 * 2 * np.pi, indexing="ij")
+    e = a * (np.sqrt(1 - u * u) * np.sqrt(1 - v * v) * np.cos(p) - 2 * u * v)
+    w = np.exp(-e / (R * t))
+    return float((e * w).sum() / w.sum())
+
+
+HCL = dipoles(1.08, 400)
+assert [round(-mean_pair(HCL, t), 1) for t in (20, 188.11, 298.15)] == [1.8, 0.5, 0.3]
+assert abs(mean_pair(HCL, 2000) / (-2 * HCL ** 2 / (3 * R * 2000)) - 1) < 0.01      # the known law for high temperature
+assert round(heat("hydrogen chloride"), 1) == 16.2 and round(kelvin("tetrachloromethane") - kelvin("chloromethane")) == 101
+
+# The numbers of Section 14.4. The hydrides of groups 14 to 17, from period 2 to period 5.
+GROUPS = (("14", ("methane", "silane", "germane", "stannane")), ("15", ("ammonia", "phosphane", "arsane", "stibane")),
+          ("16", ("water", "hydrogen sulfide", "hydrogen selenide", "hydrogen telluride")),
+          ("17", ("hydrogen fluoride", "hydrogen chloride", "hydrogen bromide", "hydrogen iodide")))
+
+
+def ruler(names):
+    """The line through the periods 3, 4 and 5 by least squares: its height at period 4, and its rise for one period."""
+    a, b, c = (celsius(n) for n in names[1:])
+    return (a + b + c) / 3, (c - a) / 2
+
+
+GUESS = [round(m - 2 * s, 1) for m, s in (ruler(names) for _, names in GROUPS)]
+assert GUESS == [-143.5, -126.5, -92.7, -112.1]
+assert [round(celsius(names[0]) - g) for (_, names), g in zip(GROUPS, GUESS, strict=True)] == [-18, 93, 193, 132]
+ICE, COLD_WATER = 0.916721, 0.99984                # g/cm3 at 0 degrees Celsius and normal pressure (IAPWS 2009, WebBook)
+ICE_MOLE, WATER_MOLE = 18.0153 / ICE, 18.0153 / COLD_WATER
+assert (round(ICE_MOLE, 2), round(WATER_MOLE, 2), round(ICE / COLD_WATER, 3)) == (19.65, 18.02, 0.917)
+OO = (ICE_MOLE / NA * 3 * 3 ** 0.5 / 8) ** (1 / 3) * 1e10    # pm: a tetrahedral net has 8 r^3 / (3 sqrt 3) for each atom
+assert round(OO) == 277 and round(NA * (OO * 1e-10) ** 3 / 2 ** 0.5, 1) == 9.0
+CORNERS = np.array([(1, 1, 1), (-1, -1, 1), (1, -1, -1), (-1, 1, -1)]) / 3 ** 0.5
+
+
+def ice(oo=OO / 100, oh=0.96):
+    """Five molecules of ice in angstroms, each as the places of O, H and H. The first is in the middle. It gives its
+    hydrogens to the next two and takes one from each of the last two."""
+    out = [np.array([(0, 0, 0), oh * CORNERS[0], oh * CORNERS[1]])]
+    for k, d in enumerate(CORNERS):
+        others = [-CORNERS[j] for j in range(4) if j != k]
+        u, v = others[:2] if k < 2 else (-d, others[0])
+        out.append(np.array([oo * d, oo * d + oh * u, oo * d + oh * v]))
+    return out
+
+
+def held(c, h, o, view):
+    """The hydrogen bond from the hydrogen at h to the oxygen at o, as a piece for a picture in space."""
+    h, o = np.asarray(h, float), np.asarray(o, float)
+    d = float(np.linalg.norm(o - h))
+    (p, z, _), (q, w, _) = (models._place(h + s * (o - h), **view) for s in (0.27 / d, 1 - 0.40 / d))
+    return (z + w) / 2, lambda: pull(c, p, q, width=1.6)

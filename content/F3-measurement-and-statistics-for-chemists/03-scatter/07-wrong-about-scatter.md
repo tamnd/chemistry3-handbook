@@ -7,7 +7,7 @@ Learning to compute $s$ is one thing, and learning what it is good for is anothe
 ::: misconception mis:sca-twice-the-same (Twice the same does not mean true)
 You titrate and get 10.12, 10.17, 10.09 and 10.17 mL. The 10.17 came twice. Do you stop and write down 10.17?
 
-The rod lets us test this rule. Read its results one after the other until a value has come twice, write this value down, and start again. The table is long enough for 23 rounds, with four or five results in each on the average. The values that came twice scatter by 0.0021 percent. The means of the same results scatter by 0.0014 (@fig:sca-twice-or-mean). The rule threw away all results that came once, and with them a third of what the work had paid for. Two equal results are chance, as @sec:sca-two-that-agree shows.
+The rod lets us test this rule. Read its results one after the other until a value has come twice, write this value down, and start again. The table is long enough for 23 rounds, with four or five results in each on the average. The values that came twice scatter by 0.0021 percent. The means of the same results scatter by 0.0014 (@fig:sca-twice-or-mean). The rule threw away all results that came once, and with them more than half of the work: $(0.0014/0.0021)^2 = 0.44$ is all that was left. Two equal results are chance, as @sec:sca-two-that-agree shows.
 :::
 
 ::: figure fig:sca-twice-or-mean {fig=f3-03-twice-or-mean width=0.9}
@@ -27,7 +27,7 @@ You cannot tell. In A all tablets may have between 495 and 505 mg, and in B ever
 :::
 
 ::: misconception mis:sca-small-sample (A small sample does not look like the whole)
-Three readings lie within 0.6 thousandths of a percent of each other. Is this a careful chemist?
+Three readings have a standard deviation of only 0.6 thousandths of a percent. Is this a careful chemist?
 
 Look at the ten groups of three at the start of @sec:how-well-do-you-know-s. Two of them have such a small $s$, and two have one of 4.5, and all ten come from the same chemist and the same rod. We expect a few readings to be a small copy of the whole crowd, with the same middle and the same width. They are not. With three readings the $s$ comes out below half of the true value more than one time in five.
 :::

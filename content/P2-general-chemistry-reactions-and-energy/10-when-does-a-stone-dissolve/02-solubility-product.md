@@ -4,7 +4,11 @@ title: The product that stays
 
 An ion of calcium leaves the stone when the water pulls it out. This does not depend on how many ions are in the water already. The way back is different. To come back, a calcium ion and a carbonate ion must be at the same spot of the stone at about the same time.
 
-How often does this happen? Double the calcium in the water, and twice as many of these meetings happen. Double the carbonate, and it is twice as many again. So the way back goes as the *product* of the two concentrations, $[\ce{Ca^2+}] \times [\ce{CO3^2-}]$. At equilibrium the way back has to match the way out, and the way out never changes. So the product is fixed. The two concentrations are not.
+How often does this happen? Count the pairs that could meet, as in @fig:sto-meetings. Double the calcium in the water, and twice as many of these meetings happen. Double the carbonate, and it is twice as many again. So the way back goes as the *product* of the two concentrations, $[\ce{Ca^2+}] \times [\ce{CO3^2-}]$. At equilibrium the way back has to match the way out, and the way out never changes. So the product is fixed. The two concentrations are not.
+
+::: figure fig:sto-meetings {fig=p2-10-meetings width=1}
+Every line joins two ions that could come to the same spot of the stone. From left to right the calcium doubles, and then the carbonate. The count of the lines is the product of the two numbers.
+:::
 
 ## One number for each stone {#sec:sto-one-number}
 

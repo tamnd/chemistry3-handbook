@@ -1,0 +1,47 @@
+# P1, chapter 14. A molecule of water in ice and its neighbours, which the reader adds one by one and turns. No program of sims/
+# runs here. The places are those of _p1_14.ice: the corners of a tetrahedron, 276.7 pm from oxygen to oxygen. The still picture
+# is figs/P1/p1-14-ice-lattice.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Neighbours", vi: "Số phân tử láng giềng"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: given
+    label: {en: "Hydrogens that the middle molecule gives", vi: "Số nguyên tử hydrogen mà phân tử ở giữa cho"}
+    digits: 0
+  - key: taken
+    label: {en: "Hydrogens that it takes", vi: "Số nguyên tử hydrogen mà nó nhận"}
+    digits: 0
+say:
+  none:
+    en: "Two hydrogens to give and two lone pairs to take: four places are free."
+    vi: "Hai nguyên tử hydrogen để cho và hai cặp electron không liên kết để nhận: còn bốn chỗ trống."
+  some:
+    en: "The first two neighbours take a hydrogen from the middle. The next two give it one."
+    vi: "Hai láng giềng đầu nhận hydrogen của phân tử ở giữa. Hai láng giềng sau cho nó hydrogen."
+  full:
+    en: "Four neighbours at the corners of a tetrahedron. No place is free for a fifth."
+    vi: "Bốn láng giềng ở bốn đỉnh của một tứ diện. Không còn chỗ cho láng giềng thứ năm."
+checks:
+  - in: {n: 0, turn: 0, tilt: 0}
+    out: {given: 0, taken: 0, say: none}
+  - in: {n: 3, turn: 0, tilt: 0}
+    out: {given: 2, taken: 1, say: some}
+  - in: {n: 4, turn: 0, tilt: 0}
+    out: {given: 2, taken: 2, say: full}

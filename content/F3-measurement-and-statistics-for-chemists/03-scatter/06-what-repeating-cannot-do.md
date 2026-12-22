@@ -30,7 +30,7 @@ Look how short the bars are. Packages 4 and 5 are too heavy and package 3 is too
 
 The law was derived in four lines, so we can go back and look for the line that broke. It is step 4 of @der:sca-sum. There the product $e_1 e_2$ had the mean zero, because one reading does not know of the other. Two coins from package 4 do know of each other, in this sense: both come from a heavy package. If the first is above the mean of all coins, the second is more likely above it too. The product is positive more often than negative, and it stays in the sum.
 
-Why do the packages differ? The numbers do not say. The coins of one package may come from the same strip of metal or from the same hour of one machine. But they were also weighed one after the other, on the same day perhaps, and a balance can drift. The coins and the balance would leave the same trace in the list. To separate them, the assistants would have had to weigh in a mixed order, and that is a thing to plan before the first weighing.
+Why do the packages differ? The numbers do not say, and the paper names no cause. The coins of one package may come from the same strip of metal or from the same hour of one machine. But they were also weighed one after the other, within one hour, and a balance can drift. The assistants made sure that the scale showed 0.000 g before each coin, so its zero did not move. Its reading at 7.5 g can still have moved, by three parts in a thousand between packages 3 and 5. This would be much for a good balance, and the list cannot exclude it, because the coins and the balance leave the same trace there. To separate them, the assistants would have had to weigh in a mixed order, and that is a thing to plan before the first weighing.
 
 We can still say how large the shared part is. Give each package a push $g$ of its own, which is the same for all its coins. Then the error of a package mean is $g$ plus the mean of 250 single errors. These two do not know of each other, so their squares add:
 $$ s_\mathrm{means}^2 = s_g^2 + \frac{s^2}{N}. $$ {#eq:sca-shared-part}
@@ -42,7 +42,7 @@ And now let $N$ grow in @eq:sca-shared-part. The second term goes to zero, and t
 
 ## Where the gap opens {#sec:sca-where-the-gap-opens}
 
-Could you have seen this in a small sample? @fig:sca-foretold-and-found looks at groups of all sizes, taken in the order of the list. The means of two coins scatter nearly as foretold. At 25 the scatter is already 1.8 times too large, and at 250 it is 3.5 times. When the readings are few, their own scatter hides the push that they share. It comes out only when you average, and then you are sure of your mean and wrong.
+Could you have seen this in a small sample? @fig:sca-foretold-and-found looks at groups of all sizes, taken in the order of the list. The means of two coins scatter nearly as foretold. At 25 the scatter is already 1.8 times too large with this cut, and at 250 it is 3.5 times. When the readings are few, their own scatter hides the push that they share. It comes out only when you average, and then you are sure of your mean and wrong. (The packages explain only a part of the 1.8. Something else is in the list too, and @lab:sca-euro goes after it.)
 
 ::: figure fig:sca-foretold-and-found {fig=f3-03-foretold-and-found width=0.85}
 The scatter of the mean of $N$ coins. The line is $s/\sqrt{N}$. Full dots: groups of neighbours in the list. Open dots: the same 2000 masses after a computer has shuffled them, with a fixed start of the random numbers. Both axes are logarithmic. Data: [@shkedy2006].
@@ -66,9 +66,11 @@ This is the second half of the law of @sec:the-mean-of-many: repeating does noth
 
 Even without knowing the cause you can plan for it. You may weigh 80 coins and want the mean of all 2000. If the 80 come from one package, the mean is uncertain by
 $$ \sqrt{(\qty{0.0073}{g})^2 + \frac{(\qty{0.0344}{g})^2}{80}} = \qty{0.0083}{g}. $$
-Take ten from each of the eight packages instead. Then the push is averaged over the eight packages too:
+Take ten from each of the eight packages instead. Then all eight pushes are in your mean, each with the same share as in the mean of all 2000, so they cannot move one away from the other. Only the single coins still scatter:
+$$ \frac{\qty{0.0344}{g}}{\sqrt{80}} = \qty{0.0038}{g}. $$
+The work is the same, and the mean is more than twice as good. Ask a wider question, and part of the push is back. For all the coins that the mint makes, your eight packages are only a sample of many, and the mean of their pushes is uncertain too:
 $$ \sqrt{\frac{(\qty{0.0073}{g})^2}{8} + \frac{(\qty{0.0344}{g})^2}{80}} = \qty{0.0046}{g}. $$
-The work is the same, and the mean is nearly twice as good. A chemist who takes soil from a field or water from a lake has the same choice, and Chapter 11 is about it.
+A chemist who takes soil from a field or water from a lake has the same choice, and Chapter 11 is about it.
 
 ::: check chk:what-repeating-cannot-do
 1. A thermometer reads 0.4 °C too high. You read it 100 times, and $s = 0.2$ °C. How far is the mean from the true temperature, roughly?

@@ -26,6 +26,7 @@ The pictogram is the exclamation mark. It stands for washing soda and citric aci
 - **Work:** all cups stay open. Never pull two liquids into one syringe: washing soda and citric acid make gas, and a closed syringe can burst. No lamp with a plug stands near the water.
 - **Never mix with a cleaning product.** You need the materials of the list and nothing else.
 - **Not for food.** The cups, the plate and the syringes do not go back to the kitchen. Nobody drinks from them.
+- **The pocket scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth.
 - **Throw away:** all of it goes down the sink with water.
 - **In an eye:** rinse for several minutes with plenty of water, and take out contact lenses if that is easy. Then see a doctor [@pubchem2026].

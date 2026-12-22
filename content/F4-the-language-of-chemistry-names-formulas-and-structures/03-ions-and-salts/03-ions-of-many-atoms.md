@@ -49,12 +49,12 @@ Two pairs of ions. From -ate to -ite one oxygen goes and the charge stays. The d
 What the ending does not tell you is the number of oxygens. Sulfate has four and nitrate has three. Nobody planned this. The common ion of an element got the ending -ate, whatever its formula was. So for each element you have to know one formula, the one of the -ate ion, and the ending gives you the other.
 
 ::: pitfall
-One letter separates sulf*i*te from sulf*i*de, and the ions have little in common. Sulfide is $\ce{S^2-}$, with no oxygen at all. Sulfite is $\ce{SO3^2-}$. The same trap waits at nitride, $\ce{N^3-}$, and nitrite, $\ce{NO2-}$. Read the last three letters twice: -ide has no oxygen, -ite has some, and -ate has one more.
+One letter separates sulf*i*te from sulf*i*de, and the ions have little in common. Sulfide is $\ce{S^2-}$, with no oxygen at all. Sulfite is $\ce{SO3^2-}$. The same trap waits at nitride, $\ce{N^3-}$, and nitrite, $\ce{NO2-}$. Read the last three letters twice: -ide has no oxygen, -ite has some, and -ate has one more. Hydroxide, $\ce{OH-}$, is the old exception with an oxygen and the ending -ide.
 :::
 
 ## Under and over {#sec:sal-hypo-per}
 
-Chlorine forms four ions with oxygen, and two endings are not enough for four. So the names use two more pieces in front. *Hypo-* is the Greek word for under, as in hypodermic, under the skin. *Per-* is a short form of *hyper*, over. @fig:sal-oxygen-ladder puts the four ions on a ladder.
+Chlorine forms four ions with oxygen, and two endings are not enough for four. So the names use two more pieces in front. *Hypo-* is the Greek word for under, as in hypodermic, under the skin. *Per-* marks the ion with the most oxygen. @fig:sal-oxygen-ladder puts the four ions on a ladder.
 
 ::: figure fig:sal-oxygen-ladder {fig=f4-03-oxygen-ladder width=1}
 Four ions of chlorine and oxygen. Each step up adds one oxygen. All four have one negative charge.

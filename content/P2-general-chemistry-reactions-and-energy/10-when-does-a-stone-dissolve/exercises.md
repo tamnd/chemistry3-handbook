@@ -53,7 +53,7 @@ Barium ions are a poison. Yet before an X-ray of the stomach a patient drinks a 
 :::
 
 ::: exercise exr:sto-sea-magnesium {level=2 kind=computation}
-A litre of sea water has 0.053 mol of magnesium ions [@ioc2010, Table D.3]. Somebody makes it more and more basic. At which pH does magnesium hydroxide begin to fall? What share of the magnesium is left in the water at pH 11? The sea is full of other ions. What does that do to your numbers?
+A kilogram of sea water, a little less than a litre, has 0.053 mol of magnesium ions [@ioc2010, Table D.3]. Take it as a litre. Somebody makes it more and more basic. At which pH does magnesium hydroxide begin to fall? What share of the magnesium is left in the water at pH 11? The sea is full of other ions. What does that do to your numbers?
 :::
 
 ::: exercise exr:sto-two-lines {level=2 kind=data}

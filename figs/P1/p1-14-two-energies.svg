@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.13pt" height="170.7pt" viewBox="0 0 366.13 170.7">
 <!-- figure p1-14-two-energies from figs/P1/p1-14-two-energies.py, function two_energies; fig:sti-two-energies -->
-<metadata id="m3-figure">{"name": "p1-14-two-energies", "source": "figs/P1/p1-14-two-energies.py", "function": "two_energies", "labels": ["fig:sti-two-energies"], "sha256": "d618e026e06ce2b0c582db16b0788416e45e3666cf03e8c40f4c4040ae7d52e8", "kind": "graph", "alt": "Bars on a scale where each step is ten times the last. Pulls between molecules: two argon atoms 1.2, boiling argon 6.5, one hydrogen bond in ice 25.5, boiling water 40.7 kilojoules per mole. Bonds inside molecules: C-C 331, O-H 464. A dashed line marks RT at 25 degrees Celsius, 2.48."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-two-energies", "source": "figs/P1/p1-14-two-energies.py", "function": "two_energies", "labels": ["fig:sti-two-energies"], "sha256": "311f5ac550a733954c8b2ac4afefe25f66435fb49dc6cc1789f68de1862f28ce", "kind": "graph", "alt": "Bars on a scale where each step is ten times the last. Pulls between molecules: two argon atoms 1.2, boiling argon 6.5, one hydrogen bond in ice 25.5, boiling water 40.7 kilojoules per mole. Bonds inside molecules: C-C 331, O-H 464. A dashed line marks RT at 25 degrees Celsius, 2.48."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

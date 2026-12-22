@@ -75,6 +75,14 @@ Bohr's orbit and the cloud, on one scale. **Simulated** on the right. The dashed
 
 Both have the energy of $-13.6$ eV, and both know the length 53 pm. In the orbit it is the only distance. In the cloud it is the most common one, and the mean is one and a half times as long, 79 pm. The orbit is flat, and the cloud is round on all sides. Bohr's number was good, and his picture was not.
 
+::: simulation sim:orb-hydrogen-orbitals (An atom of your own) {sim=hydrogen-orbitals}
+The program computes the clouds of one electron around one nucleus. For the lowest level it writes the radial graph, the share of the dots within each distance, and the places of a thousand dots.
+
+- Throw another thousand dots with `-seed 7`. Count those that are farther out than 106 pm. How near do you come to 238, and what does `-seed 8` give?
+- Give the nucleus the charge 2 with `-charge 2`. Guess first: where is the most common distance now?
+- Take a nucleus that is not a point, but soft and wide, with `-soft 30`. Real nuclei are not like that. Does the cloud move in or out, and does the level go up or down?
+:::
+
 ::: check chk:near-the-nucleus-or-at-a-distance
 1. A friend says: "The radial graph is zero at the nucleus, so the electron is never there." What did he mix up?
 2. How much more room has a shell at 150 pm than a shell of the same thickness at 50 pm?

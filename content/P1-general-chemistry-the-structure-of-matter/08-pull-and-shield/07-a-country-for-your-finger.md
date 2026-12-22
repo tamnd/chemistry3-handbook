@@ -47,12 +47,16 @@ You need an adult who cuts, 20 toothpicks, 200 g of modelling clay, strong sciss
 
 1. Measure one toothpick. Helium needs 59 mm, so yours must be longer than that. If they are shorter, use 1.5 mm for each eV and compute the heights again.
 2. Press the clay on the plate into a slab 13 cm long, 7 cm wide and 10 mm thick. Check the thickness at the corners and in the middle.
-3. For each element add 10 mm to the height, for the part inside the clay. Mark this length on a toothpick, *measured from the sharp end*, as in @fig:pul-lab-relief. The adult cuts at the mark.
+3. For each element add 10 mm to the height, for the part inside the clay. Mark this length on a toothpick, *measured from the sharp end*, as in @fig:pul-lab-relief. The adult cuts at the mark, with the toothpick inside the bowl as in @fig:pul-cut-in-the-bowl.
 4. Push the toothpick straight down, with the sharp end first, until it stands on the plate. The plate decides where the top is, and small hills in the clay do no harm. Leave 16 mm from one element to the next and 20 mm from row to row. Scratch the symbol into the clay.
 5. Read each height with the ruler, to half a millimetre, and write it down. Read what is there and not what should be there.
 
 ::: figure fig:pul-lab-relief {fig=p1-08-lab-relief width=1}
 The second row from the side, to scale. All toothpicks stand on the plate. The numbers are the heights above the clay in millimetres, and the dashed lines show the two steps down.
+:::
+
+::: figure fig:pul-cut-in-the-bowl {fig=p1-08-cut-in-the-bowl width=0.85}
+The bowl, cut open. The cut is made below the rim, so that the bowl catches the piece. A piece can still jump out, and so both of you wear safety glasses. The drawing is not to scale.
 :::
 
 **Walk through it.**
@@ -73,7 +77,11 @@ The second row from the side, to scale. All toothpicks stand on the plate. The n
 
 1. **How well did you cut?** Take the difference of each reading and the height that you wanted. In the simulated set helium misses by 1 mm, and all others by half a millimetre or by nothing.
 2. **What is a step worth?** A step is the difference of two readings, and each of them can be wrong. If each one misses by about 0.4 mm, their difference misses by about $\sqrt{0.4^2 + 0.4^2} \approx 0.6$ mm.
-3. **Compare each step with this 0.6 mm.** By the table of energies the four steps down are 2.0 mm from Be to B, 1.8 mm from N to O, 3.3 mm from Mg to Al, and 0.3 mm from P to S.
+3. **Compare each step with this 0.6 mm.** By the table of energies the four steps down are 2.0 mm from Be to B, 1.8 mm from N to O, 3.3 mm from Mg to Al, and 0.3 mm from P to S. @fig:pul-steps-against-error has them with their errors.
+
+::: figure fig:pul-steps-against-error {fig=p1-08-steps-against-error width=0.85}
+The four steps down. Points: from the table of energies, with a bar of 0.6 mm up and down. Crosses: the readings of the **simulated** country. A bar that crosses zero means that your country cannot tell whether there is a step.
+:::
 
 The first three are at least three times as large as the error, and you can trust them. In our simulated set they came out as 2, 2.5 and 3.5 mm. The last one is smaller than the error. In our set phosphorus and sulfur are equally high. Suppose that many people built this country and cut as well as our program. In about half of the countries sulfur would be read as high as phosphorus, or higher.
 

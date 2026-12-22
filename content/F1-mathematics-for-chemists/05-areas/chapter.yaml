@@ -1,0 +1,6 @@
+title: Areas
+budget: 44
+concepts: [integral]
+figures: [f1-05-ice-question, f1-05-heat-capacity, f1-05-ice-three-views, f1-05-one-strip, f1-05-rectangle-too-big, f1-05-left-and-right, f1-05-more-strips, f1-05-units-of-areas, f1-05-area-function, f1-05-last-strip, f1-05-current-and-charge, f1-05-below-the-axis]
+data: [iapws-ice-water]
+sources: [iapws2009, feistel2006]
