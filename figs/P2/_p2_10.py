@@ -124,4 +124,28 @@ def bar(c, f, x0, y0, x1, y1, fill, width=0.5):
     c.path([a, (b[0], a[1]), b, (a[0], b[1])], closed=True, color="ink", width=width, fill=fill)
 
 
+def proton(c, p, r, turn):
+    """A small white hydrogen at the edge of a disc with radius r, in the direction `turn` in degrees."""
+    a = math.radians(turn)
+    c.circle((p[0] + 1.15 * r * math.cos(a), p[1] + 1.15 * r * math.sin(a)), 0.2, color="ink", width=0.5, fill="white")
+
+
+def carbonate(c, p, protons=(), scale=1.0):
+    """A carbonate ion with the protons that it has taken, at the angles in `protons`."""
+    r, q = KIND["CO3^2-"][0] * scale, 2 - len(protons)
+    for turn in protons:
+        proton(c, p, r, turn)
+    c.circle(p, r, color="ink", width=0.5, fill=tint(CARBONATE, 0.22 * len(protons)))
+    for k in range(q):
+        sign(c, (p[0] + (k - (q - 1) / 2) * 0.82 * r, p[1]), "-", 0.24 * r)
+
+
+def dioxide(c, p, r=0.26, turn=0.0):
+    """A molecule of carbon dioxide, straight."""
+    a = math.radians(turn)
+    for d in (-1, 1):
+        c.circle((p[0] + d * 1.5 * r * math.cos(a), p[1] + d * 1.5 * r * math.sin(a)), r, color="ink", width=0.5, fill=el.colour("O"))
+    c.circle(p, 0.95 * r, color="ink", width=0.5, fill=el.colour("C"))
+
+
 __all__ = ["CLEAR", "MARK", "places", "tint", "sign"]

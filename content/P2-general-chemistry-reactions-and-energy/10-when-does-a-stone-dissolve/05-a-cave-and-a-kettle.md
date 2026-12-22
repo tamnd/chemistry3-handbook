@@ -2,7 +2,7 @@
 title: A cave and a kettle
 ---
 
-Clean rain has a pH of 5.6, and Chapter 8 told you why: it holds a little carbon dioxide from the air. This is a very thin acid. It would take only a few milligrams of limestone with its own protons. Yet water has made holes in mountains in which a church would fit. Where does so much acid come from?
+Clean rain has a pH of 5.6, and Chapter 8 told you why: it holds a little carbon dioxide from the air. This is a thin acid. With the protons that it has, a litre of it could take about a tenth of a milligram of limestone. Yet water has made holes in mountains in which a church would fit. Where does so much acid come from?
 
 It comes from the soil. Roots breathe, and so do the small living things that eat dead leaves. Their carbon dioxide cannot get out quickly between the grains. So the air in soil can hold 1 percent of it, more than twenty times as much as the air over the grass. Rain that goes down through this air takes the gas up, and meets the limestone below.
 
@@ -17,7 +17,7 @@ Read it to the right, and you have the birth of a cave. The proton that the carb
 Read it to the left, and you have a stalactite. The drop comes out of its crack into a hall where the air has less carbon dioxide. Gas goes out of the drop. The reaction turns round, and stone comes back. No water has to dry up for this. @fig:sto-cave-map follows one drop on its way.
 
 ::: figure fig:sto-cave-map {fig=p2-10-cave-map width=1}
-A drop on its way through a hill, with the pressure of carbon dioxide around it, its pH, and the limestone that a litre of such water holds. The values are computed below for 25 °C, and the air in this cave is as fresh as the air outside.
+A drop on its way through a hill, with the pressure of carbon dioxide around it, its pH, and the limestone that a litre of such water holds. The values are computed below for 25 °C, and the air in this cave is as fresh as the air outside. The pH of 4.9 in the soil comes only from the gas, like that of clean rain in Chapter 8.
 :::
 
 ## Six facts for six unknowns {#sec:sto-six}
@@ -41,7 +41,7 @@ Put the first five into the sixth. When $h$ grows, the left side grows and the r
 The factors 2 in the last line are the charges. A calcium ion counts twice, because it carries two. Chapter 2 has checked the water of a river in the same way.
 
 ::: example ex:sto-cave (The water under the soil)
-Take $p = 0.010$, soil air with 1 percent of carbon dioxide. The first fact gives $[\ce{CO2}] = 10^{-1.47} \times 0.010 = 3.39 \times 10^{-4}$. Now try values of the pH, as in Chapter 8. If there is too much plus, the pH must be higher.
+Take $p = 0.010$, soil air with 1 percent of carbon dioxide. The first fact gives $[\ce{CO2}] = 10^{-1.47} \times 0.010 = 3.39 \times 10^{-4}$. Now test values of the pH, as in Chapter 8. If there is too much plus, the pH must be higher.
 
 | Try pH | plus, mol/L | minus, mol/L | so the pH is |
 | --- | --- | --- | --- |
@@ -64,11 +64,13 @@ The difference is what the hill loses and the cave wins: $139 - 49 = 90$ mg from
 The charge of the plus ions falls with the pH, and that of the minus ions rises. They are equal at one place only. Left the water under the soil, right the water in outside air.
 :::
 
-Is that true for real water? We left out the crowd of ions and the pairs, as for gypsum. The U.S. Geological Survey has a program that counts them. In one example of its manual, calcite sits in water under a carbon dioxide pressure of $10^{-2}$ atm at 25 °C. That is our drop. The program finds pH 7.29 and 1.657 mmol of calcite in a litre, or 166 mg [@parkhurst2013, Table 16]. We have 7.26 and 139 mg. So our stone is a sixth too small, and the pH is good.
+Is that true for real water? We left out the crowd of ions and the pairs, as for gypsum. The U.S. Geological Survey has a program that counts them. In one example of its manual, calcite sits in water under a carbon dioxide pressure of $10^{-2}$ atm at 25 °C. That is our drop. The program finds pH 7.29 and 1.657 mmol of calcite in a litre, or 166 mg [@parkhurst2013, Table 16]. We have 7.26 and 139 mg. So the pH is good, and our stone is a sixth too small.
+
+The error always goes that way. The simple model lets each ion feel no other, and so it gives *too little* stone. It is about 10 percent too low for outside air, and about 18 percent for a soil with 3 percent of carbon dioxide. We found this with the formulas for the crowd and the pairs of the same report as our constants [@ball1991]. With them the drop leaves about 110 mg from each litre, and not 90. All numbers for limestone in the rest of this section come from the simple model. Read them as a little too low.
 
 ## Eight times the gas, twice the stone {#sec:sto-cube}
 
-A table of tries gives a number and hides the pattern. Look at the drop at pH 7.26 again. Nearly all of the plus is calcium, and nearly all of the minus is hydrogencarbonate. So $[\ce{HCO3-}] = 2[\ce{Ca^2+}]$, as @rxn:sto-cave says. Its constant is
+A table of guesses gives a number and hides the pattern. Look at the drop at pH 7.26 again. Nearly all of the plus is calcium, and nearly all of the minus is hydrogencarbonate. So $[\ce{HCO3-}] = 2[\ce{Ca^2+}]$, as @rxn:sto-cave says. Its constant is
 $$ K = \frac{[\ce{Ca^2+}]\,[\ce{HCO3-}]^2}{p} = \frac{K_\mathrm{sp}\,K_\mathrm{a1}\,K_\mathrm{H}}{K_\mathrm{a2}} = 10^{-5.97} = 1.07 \times 10^{-6}. $$
 One ion and twice another, squared: this is the count of calcium fluoride once more. It gives
 $$ [\ce{Ca^2+}] = \sqrt[3]{\frac{K p}{4}}. $$ {#eq:sto-cube}
@@ -92,7 +94,7 @@ You might say: full and full is full. Look at the curve of @fig:sto-mixing. The 
 Calcite against the carbon dioxide that is dissolved in the water. Two full waters lie on the curve. Their mixture lies on the straight line between them, below the curve. It dissolves stone and uses up carbon dioxide on the way, until it reaches the curve again.
 :::
 
-It does not get 238, because the new stone costs carbon dioxide. When you follow all six facts in a closed mixture, each litre dissolves 37 mg more. So two streams that have done their work can start again where they meet, deep in the rock, far from any soil. Water that hides in a crack for a long time has become harmless. A second crack that crosses the first wakes it up. The manual with our drop has such a case too. Ground water that is full of calcite and sea water that is more than full become hungry when they mix [@parkhurst2013, Table 16].
+It does not get 238, because the new stone costs carbon dioxide. When you follow all six facts in a closed mixture, each litre dissolves 37 mg more. So two streams that have done their work can start again where they meet, inside the rock and far from any soil. Water that hides in a crack for a long time has become harmless. A second crack that crosses the first wakes it up. The manual with our drop has such a case too. Ground water that is full of calcite and sea water that is more than full become hungry when they mix [@parkhurst2013, Table 16].
 
 This is the lesson of each bent curve: the mean of two points on it is not on it.
 
@@ -104,7 +106,7 @@ The second prediction was about cold and warm water. Sugar dissolves better in h
 Left, the solubility product of calcite from 0 to 90 °C. Right, the limestone in a litre of water, with the carbon dioxide of soil and with that of outside air. The constants at each temperature come from the formulas in the report of the U.S. Geological Survey [@ball1991, Table 2]. The ions ignore each other.
 :::
 
-Now you can read a kettle (@fig:sto-kettle). Cold tap water from a limestone country comes in with, say, 139 mg in a litre. It heats up, and boiling carries the gas away with the steam. At 90 °C, with no more carbon dioxide than outside air has, a litre can hold 20 mg. The other 119 mg have to go somewhere, and most of them go where the water is hottest, to the heater. That is the crust. It is the same stone as the stalactite. The cave does by loss of gas alone what the kettle does by loss of gas and by heat.
+Now you can read a kettle (@fig:sto-kettle). Cold tap water from a limestone country comes in with, say, 139 mg in a litre. It heats up, and boiling carries the gas away with the steam. At 90 °C, with no more carbon dioxide than outside air has, a litre can hold 20 mg. The other 119 mg have to go somewhere, and most of them go where the water is hottest, to the heater. That is the crust. It is the same stone as the stalactite. The cave loses gas. The kettle loses gas and gets hot.
 
 ::: figure fig:sto-kettle {fig=p2-10-kettle width=1}
 A kettle as a cave. Gas leaves with the steam, the water gets hot at the heater, and limestone settles there. The two bars have the limestone that a litre can hold before and after.
@@ -114,7 +116,7 @@ A spoon of vinegar or citric acid takes the crust away again, by the leak of Sec
 
 ## One layer in ten seconds {#sec:sto-years}
 
-A stalactite of one metre hangs in many show caves. How old is it? The theory of its shape has the numbers of a typical one: it gets about 1 cm longer in a century, near a radius of 5 cm, while some \qty{40}{cm^3} of water run over it in each hour [@short2004].
+A stalactite of one metre hangs in many show caves. How old is it? The theory of its shape has the numbers of a typical one [@short2004]. It gets about 1 cm longer in a century, and its radius is near 5 cm. Some \qty{40}{cm^3} of water run over it in each hour.
 
 ::: example ex:sto-stalactite (What stays of the drop)
 *The new stone.* A disc of 5 cm radius and 1 cm height has $3.14 \times 5^2 \times 1 = \qty{79}{cm^3}$. Calcite has \qty{2.71}{g/cm^3}, so this is 0.21 kg in a century.

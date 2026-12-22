@@ -8,7 +8,7 @@ Vinegar has no calcium in it and no carbonate. The solubility product of calcite
 
 ## A leak on one side {#sec:sto-leak}
 
-Follow a carbonate ion that has just left the shell. In water it swims about and sooner or later comes back to the stone. In vinegar it meets an oxonium ion first. Carbonate is a base, and Chapter 8 has told you what a base does with a proton: it takes it. Now it is hydrogencarbonate, $\ce{HCO3-}$. It takes a second proton and falls apart into carbon dioxide and water. The gas leaves the glass.
+Follow a carbonate ion that has left the shell a moment ago. In water it swims about and sooner or later comes back to the stone. In vinegar it meets an oxonium ion first. Carbonate is a base, and Chapter 8 has told you what a base does with a proton: it takes it. Now it is hydrogencarbonate, $\ce{HCO3-}$. It takes a second proton and falls apart into carbon dioxide and water. The gas leaves the glass.
 
 That carbonate ion never comes back. The calcium ion that left with it stands at the stone and waits for a partner, and there is none. Look at the product: the calcium is there, and the carbonate is nearly gone. $\Omega$ is far below 1, so the stone sends out more. The acid takes these too. @fig:sto-carbonate-taken shows the leak.
 
@@ -38,7 +38,7 @@ From $s$ moles of stone come $s$ moles of calcium. The other $s$ moles are share
 $$ s = \sqrt{\frac{K_\mathrm{sp}}{\alpha}}. $$ {#eq:sto-share}
 At pH 12 nearly all of it is carbonate, $\alpha$ is close to 1, and you have the old formula back. At pH 7 only one in 2,600 is carbonate, the root of 2,600 is 51, and the stone dissolves 51 times better.
 
-You get $\alpha$ from the two steps of Chapter 8. Each form is the one before, times $K_\mathrm{a}/h$ (@eq:pro-share). So the three stand to each other as $1$ to $K_\mathrm{a1}/h$ to $K_\mathrm{a1} K_\mathrm{a2}/h^2$. The table has the result. In this chapter we take $\mathrm{p}K_\mathrm{a1} = 6.35$ and $\mathrm{p}K_\mathrm{a2} = 10.33$, from the same list as the solubility products [@ball1991]. Chapter 8 had 6.37 for the first, from another list. The difference moves the stone by less than 3 percent.
+You get $\alpha$ from the two steps of Chapter 8. By @eq:pro-share, each form is the one before, times $K_\mathrm{a}/h$. So the three stand to each other as $1$ to $K_\mathrm{a1}/h$ to $K_\mathrm{a1} K_\mathrm{a2}/h^2$. The table has the result. In this chapter we take $\mathrm{p}K_\mathrm{a1} = 6.35$ and $\mathrm{p}K_\mathrm{a2} = 10.33$, from the same list as the solubility products [@ball1991]. Chapter 8 had 6.37 for the first, from another list. The difference moves the stone by less than 3 percent.
 
 | pH | share of $\ce{CO3^2-}$ | calcite, in mg for each litre |
 | --- | --- | --- |

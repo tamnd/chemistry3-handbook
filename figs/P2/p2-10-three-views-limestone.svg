@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.12pt" height="162.64pt" viewBox="0 0 374.12 162.64">
 <!-- figure p2-10-three-views-limestone from figs/P2/p2-10-three-views-limestone.py, function three_views; fig:sto-three-views -->
-<metadata id="m3-figure">{"name": "p2-10-three-views-limestone", "source": "figs/P2/p2-10-three-views-limestone.py", "function": "three_views", "labels": ["fig:sto-three-views"], "sha256": "70784576725ad3a73051d8dc7bfb30d5ef621b674cb3594032df2b78c8bab9ac", "kind": "three-views", "alt": "What you see: a grey stone in a glass of clear water. What the particles do: a crystal edge of calcium and carbonate ions, two pairs of ions in the water, one arrow out of the crystal and one back. What the symbols say: solid calcium carbonate, two arrows, one calcium ion and one carbonate ion in water."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-three-views-limestone", "source": "figs/P2/p2-10-three-views-limestone.py", "function": "three_views", "labels": ["fig:sto-three-views"], "sha256": "234cc7255b56d689d478afff7af3b55d3dc32c2a94348c8ba470de02d5382393", "kind": "three-views", "alt": "What you see: a grey stone in a glass of clear water. What the particles do: a crystal edge of calcium and carbonate ions, two pairs of ions in the water, one arrow out of the crystal and one back. What the symbols say: solid calcium carbonate, two arrows, one calcium ion and one carbonate ion in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

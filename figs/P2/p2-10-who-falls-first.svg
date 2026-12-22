@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.71pt" height="122.73pt" viewBox="0 0 360.71 122.73">
 <!-- figure p2-10-who-falls-first from figs/P2/p2-10-who-falls-first.py, function who_first; fig:sto-who-falls-first -->
-<metadata id="m3-figure">{"name": "p2-10-who-falls-first", "source": "figs/P2/p2-10-who-falls-first.py", "function": "who_first", "labels": ["fig:sto-who-falls-first"], "sha256": "001dd587dd9b016a720103978cd68c58fb2ff4cdbb729c7b297b878f0db85e2d", "kind": "graph", "alt": "Log axes. Free silver from 10 to the minus 16 to 10 to the minus 6, the two halides from 10 to the minus 10 to 10 to the minus 1. Both start flat at 0.01. The iodide begins to fall at 10 to the minus 14. The chloride stays flat until 10 to the minus 7.75. There the iodide is down at 5 times 10 to the minus 9."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-who-falls-first", "source": "figs/P2/p2-10-who-falls-first.py", "function": "who_first", "labels": ["fig:sto-who-falls-first"], "sha256": "22cdd2a582ee4f0fa2c54554c728ff8fd6ce316b1503b7eb3055688221c8345f", "kind": "graph", "alt": "Log axes. Free silver from 10 to the minus 16 to 10 to the minus 6, the two halides from 10 to the minus 10 to 10 to the minus 1. Both start flat at 0.01. The iodide begins to fall at 10 to the minus 14. The chloride stays flat until 10 to the minus 7.75. There the iodide is down at 5 times 10 to the minus 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
