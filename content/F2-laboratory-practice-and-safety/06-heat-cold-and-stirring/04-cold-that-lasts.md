@@ -22,7 +22,7 @@ So 100 g of ice can bring 250 g of water from 32 °C down to 0 °C.
 What if the water is at 40 °C at the start? To get it down to 0 °C would take $250 \times 4.18 \times 40 = \qty{41800}{J}$, and the ice takes only 33 300 J. All the ice melts, and 8500 J are left. They warm all 350 g of water by $8500/(350 \times 4.18) = \qty{5.8}{K}$. The end is at 5.8 °C, and no ice is left.
 :::
 
-You can check this one in the kitchen, with warm water from the tap, a scale and a thermometer. It will come out a few degrees higher, because the glass and the air bring heat too.
+You can check this one in the kitchen, with warm water from the tap at 40 °C and no hotter, a scale and a thermometer without mercury. It will come out a few degrees higher, because the glass and the air bring heat too. Many scales run on a button cell. Keep the scale and its cell away from small children: a child who swallows a button cell needs a hospital at once [@poisoncontrolbattery2026].
 
 How long does such a bath last? Divide what it can take by what comes in.
 

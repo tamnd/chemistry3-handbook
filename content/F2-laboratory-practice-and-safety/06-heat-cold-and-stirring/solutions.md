@@ -33,7 +33,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:heat-that-comes-late
-1. The reaction gives heat and the bath carries it away, or the reaction has not begun and the reagent is waiting. Stop the addition. Then a chemist can test the mixture for the reagent, or look how the thermometer moves when the bath is taken a little lower. While nothing is known, nothing more goes in.
+1. The reaction gives heat and the bath carries it away, or the reaction has not begun and the reagent is waiting. Stop the addition. Then a chemist can test the mixture for the reagent, or look how the thermometer moves when the bath is taken a little lower, with the bath ready to come back at the first rise. While nothing is known, nothing more goes in.
 2. After 1 minute half of the rest is used up, after 5 minutes 97 percent, after 7 minutes 99 percent. The flask forgives a stop quickly. With a half-life of an hour it would take the whole night.
 3. The heat is 8 times as large, the surface 4 times, and the surface for each litre is half of what it was.
 4. The heat came out at least 2.3 times as fast. Most of the extra did not go into the slow addition but into the first charge, so 45 percent more of the reacting substance was there at the start, and stronger as well. More substance in less solvent gives more heat in each second, and the warmer mixture reacts faster again.
