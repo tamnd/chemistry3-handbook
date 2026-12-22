@@ -36,6 +36,10 @@ $$ \Delta H^\circ = \text{(price of all reactants)} - \text{(price of all produc
 Nothing in these lines is special to a flame, or to a gas.
 :::
 
+::: lean der:hea-atoms-route
+**A computer checked this.** Lean took any balanced equation, with any number of substances and elements, and checked that the heights of the atoms drop out. So @eq:hea-atoms-route needs no value for a free atom. It took as given that the enthalpy of a reaction is the sum over the table, and that is the law of Hess. No proof can give us that law. Measurements did.
+:::
+
 Where are the bonds in this? In a gas the molecules are far from each other. All that holds an atom of the substance is then the bonds of its own molecule, and the price of the substance is the price of its bonds. In a liquid or in a crystal the neighbours hold too, and @eq:hea-atomization counts that with the rest.
 
 ::: example ex:hea-bonds (The flame of methane, over the atoms)
