@@ -168,6 +168,16 @@ steel-wool:
   buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "It cuts the skin, so wear gloves. It burns, so keep it away from flames and from the poles of a battery. Wool with soap is not for a lab."
+wool-yarn:
+  name: {en: "wool yarn", vi: "sợi len lông cừu"}
+  words: {en: ["wool yarn"], vi: ["sợi len lông cừu"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 pieces}
+  adult: true
+  buy: {en: "a shop for sewing and knitting", vi: "cửa hàng đồ may và len sợi"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Plain sheep wool, spun, with no loose fibre and no needle. A piece is at most 20 cm long. Long thread can close round a neck or a finger, so an adult cuts the pieces, counts them before and after, and puts the rest of the ball away. Somebody whose skin itches from wool does not touch it. No flame, no iron, no dryer: it dries in the air."
 coffee-filter:
   name: {en: "coffee filter", vi: "giấy lọc cà phê"}
   words: {en: ["coffee filter", "coffee filters", "filter paper"], vi: ["giấy lọc cà phê", "giấy lọc"]}
