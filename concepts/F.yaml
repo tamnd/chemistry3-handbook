@@ -928,21 +928,21 @@
 - id: ortho-meta-para
   term:
     en: ortho, meta and para
-  home: F4/10-rings-and-trivial-names
+  home: F4/10-rings-and-trivial-names/01-one-ring-two-groups
   prerequisites: [locant]
 - id: heterocycle
   term:
     en: heterocycle
   forms:
     en: [heterocycles]
-  home: F4/10-rings-and-trivial-names
+  home: F4/10-rings-and-trivial-names/03-rings-with-other-atoms
   prerequisites: [skeletal-formula]
 - id: bicyclic-name
   term:
     en: bicyclic name
   forms:
     en: [bicyclic names]
-  home: F4/10-rings-and-trivial-names
+  home: F4/10-rings-and-trivial-names/04-two-rings-share-atoms
   prerequisites: [parent-chain]
 - id: stereodescriptor
   term:
