@@ -1,8 +1,15 @@
 # Releasing the handbook
 
-A release of chemistry3-handbook is a tag `vX.Y.Z` on main with the PDF and the EPUB of each volume that has a written chapter, in English, and in Vietnamese when the volume is whole in that language. `chb release` builds the books and uploads them to GitHub.
+A release of chemistry3-handbook is a tag `vX.Y.Z` on main with the PDF and the EPUB of each volume that has a written chapter, in English, and in Vietnamese when the volume is whole in that language. The workflow [books.yml](../.github/workflows/books.yml) builds the books and makes the release when the tag is pushed.
 
-**Today:** the release v0.1.0 has the plan, the registries, the first simulations and the data. It has no book, because no chapter is written yet, so it was made by hand with `gh release create`. The website https://chemistry3.tamnd.com has the home page, the map and the about page. `chb site deploy` updates it from a workstation, and no step on this page does that. The books will come from the releases on GitHub.
+**Two places have the books:**
+
+- The [releases](https://github.com/tamnd/chemistry3-handbook/releases) have a version and do not change.
+- The prerelease [draft](https://github.com/tamnd/chemistry3-handbook/releases/tag/draft) has the books of the newest text on main, in English. The same workflow replaces its files after each change of the text, and nobody has to do anything for it.
+
+The release v0.1.0 has no book, because no chapter was on main. A chapter now comes to main a section at a time: in a draft volume a missing part of a chapter is a warning (S002). So the text reaches the readers when it is ready, and not when the whole chapter is.
+
+The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com from a workstation.
 
 ## When to release
 
@@ -22,14 +29,6 @@ The Vietnamese files come only when every file of the volume is translated, no t
 
 The plan also asks for a second copy of each file with the version in its name (D4). `chb release` does not write that copy yet. The version is on the title page.
 
-## Before the first release
-
-These parts are not there yet. Make them once:
-
-1. The folder `~/chemistry3/release/` on server3, with a file `env.sh` that puts pandoc, Tectonic and uv on PATH.
-2. A release of chemistry3-agent whose tag is `agent_version` in `EDITION`.
-3. A volume with at least one written chapter that passes `chb check`.
-
 ## Steps
 
 1. Pick the version. Read the last tag with `git tag --sort=-v:refname | head -1`.
@@ -41,22 +40,23 @@ These parts are not there yet. Make them once:
 
    The script writes the section `## [X.Y.Z] - YYYY-MM-DD` at the top of the releases in `CHANGELOG.md`, with one heading for each kind of change, and removes the files of `changes/`. Give another day with `--date YYYY-MM-DD`. Read the section as a reader would, and correct its words in the pull request. A note that is merged to main while the pull request is open stays in `changes/`, and CI asks for it: reset the branch to main and join again, or leave the merge for after the release. Merge the pull request.
 3. When the release needs a new chb, release chemistry3-agent first. Then open a pull request that changes `agent_version` in `EDITION`, with the result of `chb check` against the new pin. Merge it.
-4. On your computer, in a checkout of chemistry3-agent at the tag that `EDITION` pins, run:
+4. Open the books of the prerelease `draft` and look at them: the title page, a page with a figure, a page with a table. The date in its notes shows whether they have the newest text.
+5. Push the tag:
 
    ```sh
-   uv run chb release vX.Y.Z --remote server3 --volume all --dry-run
+   git fetch && git tag -a vX.Y.Z -m "Chemistry 3.0 vX.Y.Z" origin/main && git push origin vX.Y.Z
    ```
 
-   The command runs `chb check` and the builds on server3, in a clean clone of the handbook at main (or at the tag, if it exists), and takes back the files. With `--dry-run` it uploads nothing, and it prints where the files are.
-5. Open two or three of the books and look at them: the title page, a page with a figure, a page with a table, and the Vietnamese book if there is one.
-6. Run the same command without `--dry-run`. It uploads the files with `gh release create`. The notes come from the section of `CHANGELOG.md`, the table of the volumes (pages, figures and problems), the written chapters and the open issues with the label `doubt`.
-7. Look at the release page. Check that each file is there and opens.
+   The workflow runs `chb release vX.Y.Z`: the checks, the books in English and in each whole translation, and the notes. The notes come from the section of `CHANGELOG.md`, the table of the volumes (pages, figures and problems), the written chapters and the open issues with the label `doubt`.
+6. Look at the release page. Check that each file is there and opens. When the workflow failed for a reason outside the text, run it again: a release on the same commit gets its files and notes replaced.
+
+**By hand.** When GitHub Actions does not work, `uv run chb release vX.Y.Z --remote server3` from a checkout of chemistry3-agent does the same work on server3 and uploads from your computer. It needs the folder `~/chemistry3/release/` there, with a file `env.sh` that puts pandoc, Tectonic, poppler and uv on PATH. That folder does not exist yet.
 
 **Change notes.** Each pull request adds a small file `changes/<number or branch>.md` with one line for each change, and nobody edits `CHANGELOG.md` by hand, so that many writers can work at the same time (D22). [changes/README.md](../changes/README.md) has the form. `tools/changes.py check` runs in CI and fails on a pull request with no note. `chb release` reads only `CHANGELOG.md`, so the notes are joined in step 2, before it runs.
 
 ## Rules
 
-- Release only from server3. The three projects share it, so their jobs take turns: look at the load first. Other builds of chemistry books run on server4, in the folder `~/chemistry3/`, with few jobs. Never build a book on a laptop, and rent no hosts.
+- The workflow makes the releases. Never build a book on a laptop, and rent no hosts. A build by hand runs on server3 or server4 with few jobs, because other projects share them.
 - The server needs no GitHub login and no secret. Only your computer runs `gh`.
 - On a loaded server, set `CHB_JOBS=2` in `~/chemistry3/release/env.sh`, and the builds run one or two at a time.
 - A tag that is on another commit stops the release. Pick the next version.
