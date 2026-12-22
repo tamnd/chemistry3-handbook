@@ -32,7 +32,7 @@ Each interval holds the samples that one meets in nature and in shops. We take e
 **Part two, two more molecules.**
 
 4. **Water.** Do the same for $\ce{H2O}$. Which element rules now?
-5. **Lead oxide.** Do the same for $\ce{PbO}$, a yellow powder. Do not compute the line for oxygen before you have looked at the size of both.
+5. **Lead oxide.** Do the same for $\ce{PbO}$, a yellow and poisonous powder. Do not compute the line for oxygen before you have looked at the size of both.
 6. **In percent.** Give all three uncertainties in percent of the weight. Put the molecules in order.
 
 **Part three, a crowd.**

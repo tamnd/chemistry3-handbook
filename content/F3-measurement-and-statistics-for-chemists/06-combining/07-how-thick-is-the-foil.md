@@ -18,13 +18,16 @@ You cut four sheets of aluminium foil, weigh them, and fold them. It takes about
 
 Read this first. Nothing here is wet or hot. The trouble can come from the edges of the foil and from the battery of the scale.
 
-- **Wear:** safety glasses, and gloves, one pair for each person, as long as you have foil in your hands. A sheet is stiff enough at its corners to hurt an eye. The edge of a sheet can cut the skin like the edge of paper. Nobody runs a finger along it, and nobody presses a fold flat with a finger. The cover of a book does this.
+- **Small children:** no child under six years is in the room, because a strip of foil or the battery of the scale can be swallowed.
+- **Wear:** everybody at the table wears safety glasses, from the first cut until the foil is in the bin. A corner of a sheet can hurt an eye. Whoever holds foil wears gloves too, a pair for each person. The edge of a sheet can cut the skin like the edge of paper. Nobody runs a finger along it, and nobody presses a fold flat with a finger. The cover of a book does this.
 - **Cutting:** only the adult cuts, with scissors, and nobody else has a hand on the sheet. The foil does not come off the roll over the teeth of the package.
 - **Where the foil never goes:** into a microwave oven, near a socket or a cable, near a battery, into a liquid, into a mouth. It lets a current through.
 - **The scale:** use one that runs on a battery and not on a cable. Do not put more on the scale than the largest load that is printed on it.
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
-- **Throw away:** all foil goes to the metal recycling or into the waste bin, with the small strips from the cutting. Look on the floor too, because a pet or a small child can swallow a strip. The gloves go into the waste bin.
-- **If something goes wrong:** a cut goes under running water and gets a plaster, and if it does not stop bleeding, a doctor looks at it. When somebody may have swallowed a battery or a piece of foil, call the emergency number of your country or the poison centre at once. Write the number here before you start: ______
+- **Throw away:** all foil goes to the metal recycling or into the waste bin, with the small strips from the cutting. Look on the floor too, because a pet or a small child can swallow a strip. The gloves go into the waste bin. Wash your hands at the end.
+- **If something goes wrong:** a cut goes under running water and gets a plaster, and if it does not stop bleeding, a doctor looks at it.
+- **If something hurts an eye:** do not rub it, and see a doctor on the same day. If something has gone into the eye, do not pull it out, and call the emergency number.
+- **If something is swallowed:** when somebody may have swallowed a battery, or cannot breathe, call the emergency number of your country at once. For a piece of foil call the poison centre. Do not make the person vomit. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
 
@@ -122,6 +125,8 @@ These are the causes that we expect, because nobody has sent us a result yet.
 - **The sixth fold does not go.** Stop at five folds, 32 layers in each square and 128 in the pile. What does this do to the percent of the second road?
 
 ## Change one thing
+
+The safety rules of the lab hold here too.
 
 - Weigh all four sheets together. Which line of the budget gets smaller? Is it worth it?
 - Compare your thickness with the number on the package, if there is one. First decide how far away it may be, and write this down.
