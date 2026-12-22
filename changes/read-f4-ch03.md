@@ -1,1 +1,0 @@
-- Fixed: F4 Chapter 3: the game table has two iron rows, not four, and the largest share of tablet C is 20.2 percent.

@@ -1,0 +1,41 @@
+# F4, chapter 10. A benzene ring with two methyl groups, turned on the page in steps of 60 degrees. The numbers go with the
+# groups, so the name does not change. The still picture is figs/F4/f4-10-turn-the-ring.py.
+inputs:
+  - key: t
+    label: {en: "Turn, in steps of 60°", vi: "Số bước xoay, mỗi bước 60°"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+  - key: p
+    label: {en: "Place of the second group", vi: "Vị trí của nhóm thứ hai"}
+    min: 2
+    max: 4
+    step: 1
+    start: 3
+readout:
+  - key: angle
+    label: {en: "Turned by", vi: "Đã xoay"}
+    unit: "°"
+    digits: 0
+  - key: steps
+    label: {en: "Steps from one group to the other", vi: "Số bước từ nhóm này đến nhóm kia"}
+    digits: 0
+say:
+  two:
+    en: "Neighbours, one step apart: ortho. The name is 1,2-dimethylbenzene in each position of the ring."
+    vi: "Hai nhóm kề nhau, cách một bước: ortho. Tên vẫn là 1,2-dimethylbenzene dù vòng nằm thế nào."
+  three:
+    en: "Two steps apart: meta. The name is 1,3-dimethylbenzene in each position of the ring."
+    vi: "Cách nhau hai bước: meta. Tên vẫn là 1,3-dimethylbenzene dù vòng nằm thế nào."
+  four:
+    en: "Three steps apart, opposite: para. The name is 1,4-dimethylbenzene in each position of the ring."
+    vi: "Cách nhau ba bước, đối diện nhau: para. Tên vẫn là 1,4-dimethylbenzene dù vòng nằm thế nào."
+# By hand: 2 turns of 60 degrees are 120; from corner 1 to corner 3 there are two steps.
+checks:
+  - in: {t: 0, p: 3}
+    out: {angle: 0, steps: 2, say: three}
+  - in: {t: 2, p: 2}
+    out: {angle: 120, steps: 1, say: two}
+  - in: {t: 5, p: 4}
+    out: {angle: 300, steps: 3, say: four}

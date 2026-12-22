@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.84pt" height="75.67pt" viewBox="0 0 374.84 75.67">
 <!-- figure f4-12-when-square-brackets from figs/F4/f4-12-when-square-brackets.py, function when_square_brackets; fig:smi-square -->
-<metadata id="m3-figure">{"name": "f4-12-when-square-brackets", "source": "figs/F4/f4-12-when-square-brackets.py", "function": "when_square_brackets", "labels": ["fig:smi-square"], "sha256": "e3ce9242f37ee28e649a6b188bacff78085185f7c5415a5469724d6a195e4def", "kind": "drawing", "alt": "Five cards. Na with a plus in square brackets: the sodium ion, a charge. O H minus: the hydroxide ion, a hydrogen and a charge. Fe plus 3: the iron(III) ion. 2 H: deuterium, the mass number 2. Co: an atom of cobalt, a metal with no hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-when-square-brackets", "source": "figs/F4/f4-12-when-square-brackets.py", "function": "when_square_brackets", "labels": ["fig:smi-square"], "sha256": "aa31e4d5e8a2a1a0465d02fec019bfa53ce4719af573a462355e21a9c2aa9781", "kind": "drawing", "alt": "Five cards. Na with a plus in square brackets: the sodium ion, a charge. O H minus: the hydroxide ion, a hydrogen and a charge. Fe plus 3: the iron(III) ion. 2 H: deuterium, the mass number 2. Co: an atom of cobalt, a metal with no hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

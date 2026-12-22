@@ -1,0 +1,12 @@
+key: henze1931
+type: article
+authors: [Henry R. Henze, Charles M. Blair]
+title: The number of isomeric hydrocarbons of the methane series
+journal: Journal of the American Chemical Society
+volume: 53
+number: 8
+year: 1931
+pages: 3077-3085
+doi: 10.1021/ja01359a034
+open: false
+note: Read in the scan of the On-Line Encyclopedia of Integer Sequences, https://oeis.org/A000601/a000601_1.pdf. Table II has the number of alkanes with 1 to 20, 25, 30 and 40 carbons. The value for 19 carbons is a misprint, 147,284 for 148,284, and the value for 40 carbons is wrong. The paper also names the earlier counts and their mistakes.

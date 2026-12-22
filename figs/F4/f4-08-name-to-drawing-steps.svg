@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-08-name-to-drawing-steps from figs/F4/f4-08-name-to-drawing-steps.py, function name_to_drawing_steps; fig:chn-name-to-drawing -->
-<metadata id="m3-figure">{"name": "f4-08-name-to-drawing-steps", "source": "figs/F4/f4-08-name-to-drawing-steps.py", "function": "name_to_drawing_steps", "labels": ["fig:chn-name-to-drawing"], "sha256": "25288c12e4a159f21dacc87ff9e88223d36291a4e90ae01703aa760fede1a70f", "kind": "structure", "alt": "Four frames. First a zigzag of five carbons. Then the numbers 1 to 5 at its carbons. Then an ethyl group is added at carbon 3 and a methyl group at carbon 2, in another colour. In the last frame the finished skeleton has eight carbons with a dot on each."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-name-to-drawing-steps", "source": "figs/F4/f4-08-name-to-drawing-steps.py", "function": "name_to_drawing_steps", "labels": ["fig:chn-name-to-drawing"], "sha256": "1f17d7a28537c99b7160c3cdd4bf3df1e527f2cbd104e0796b035ef0869c6575", "kind": "structure", "alt": "Four frames. First a zigzag of five carbons. Then the numbers 1 to 5 at its carbons. Then an ethyl group is added at carbon 3 and a methyl group at carbon 2, in another colour. In the last frame the finished skeleton has eight carbons with a dot on each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -179,6 +179,20 @@ def part(name, colour):
     return rf"\textcolor{{{colour}}}{{{name}}}"
 
 
+def hang(mol, root, deg=30, side=1):
+    """One branch: the atom root stands for the chain, and the rest of the molecule hangs on it and goes to the right."""
+    first, = near(mol, root)
+    xy = {root: np.zeros(2)}
+    grow(mol, xy, first, root, deg, side)
+    for m in near(mol, first):                       # a branch on two arms goes to the right on both of them
+        for n in near(mol, m):
+            if root not in (m, n) and n != first and len(near(mol, first)) == 3:
+                xy[n] = xy[m] + [1.0, 0.0]
+    out = [xy[n] for n in range(1, len(mol.atoms) + 1)]
+    apart(out)
+    return replace(mol, xy=[tuple(map(float, p)) for p in out])
+
+
 __all__ = ["BOND", "CHAIN", "COUNT", "MARK", "MINUS", "PLUS", "SIDE", "STEM", "WHERE", "along", "bent", "best_chain", "branch_name", "branches",
-           "cross", "dots", "hook", "longest", "name_of", "near", "numbers", "page", "path", "prefixes", "skeleton", "tint",
+           "cross", "dots", "hang", "hook", "letter", "longest", "name_of", "near", "numbers", "page", "path", "prefixes", "skeleton", "tint",
            "whole_branch"]

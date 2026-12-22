@@ -189,6 +189,27 @@ def graph(c, mol, p, bond=1.0, r=0.24, turn=0.0, at=None, numbers=False, colours
     return Graph(list(xy), r)
 
 
+def strokes(mol, tokens, doubles):
+    """The line with a stroke on each side of the double bonds (pairs of atom numbers), read off the drawing of the record. At
+    a stroke / the later of the two atoms is the higher one, and at \\ the lower one."""
+    out, xy = list(tokens), np.asarray(mol.xy, float)
+    place = {t.atom: t.step for t in tokens if t.kind == "atom"}
+    for a, b in doubles:
+        axis, side = xy[b - 1] - xy[a - 1], {}
+        for u, other in ((a, b), (b, a)):
+            v = next(n for n in mol.neighbours(u) if n != other)
+            d = xy[v - 1] - xy[u - 1]
+            side[u, v] = np.sign(axis[0] * d[1] - axis[1] * d[0])
+        first = None
+        for (u, v), s in sorted(side.items(), key=lambda e: max(place[e[0][0]], place[e[0][1]])):
+            high = s if place[v] > place[u] else -s              # +1 when the later atom is the higher one
+            first = first or high
+            late = max(u, v, key=place.get)
+            k = next(i for i, t in enumerate(out) if t.kind == "atom" and t.atom == late)
+            out.insert(k, Token("/" if high == first else "\\", "bond", min(u, v, key=place.get)))
+    return out
+
+
 def outside(mol, xy, r, off=0.2):
     """A place for a number beside each atom, where there is the most room between its bonds."""
     out = []
@@ -233,4 +254,4 @@ def trail(c, g, tokens, upto=99, colour=MARK, width=1.8, numbers=True, off=0.17,
 
 
 __all__ = ["COUNT", "MARK", "MINUS", "PITCH", "PLUS", "SHADE", "Token", "centred", "cross", "graph", "hook", "line", "molecules",
-           "mono", "outside", "page", "parity", "skeleton", "steps", "tag", "text", "tint", "trail", "write"]
+           "mono", "outside", "page", "parity", "skeleton", "steps", "strokes", "tag", "text", "tint", "trail", "write"]
