@@ -2,7 +2,7 @@
 title: Numbers on the axes
 ---
 
-A drawing cannot hold a square metre per second. The dots on a graph sit at places on paper, and a place is a number of centimetres from the corner. So a graph is in the same trouble as a table, and it has the same way out. The axis carries pure numbers, and the name of the axis says what was divided by what.
+A drawing cannot hold a square metre per second. The dots on a graph sit at places on paper, and a place is so many centimetres from the corner. So a graph is in the same trouble as a table, and it has the same way out. The axis carries pure numbers, and the name of the axis says what was divided by what.
 
 @fig:uni-axis-as-numbers has the diffusion coefficient of water as a graph. Read the point at 40 °C. Its height is 3.24, and the axis says $D/(10^{-9}\,\mathrm{m^2/s})$. So $D/(10^{-9}\,\mathrm{m^2/s}) = 3.24$, and $D = 3.24 \times 10^{-9}$ m²/s. An axis is the head of a table, put beside a drawing.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.94pt" height="192.14pt" viewBox="0 0 349.94 192.14">
 <!-- figure f1-01-lost-thousand from figs/F1/f1-01-lost-thousand.py, function lost_thousand; fig:uni-lost-thousand -->
-<metadata id="m3-figure">{"name": "f1-01-lost-thousand", "source": "figs/F1/f1-01-lost-thousand.py", "function": "lost_thousand", "labels": ["fig:uni-lost-thousand"], "sha256": "ec58330c459a4329bd06f161bc0afb3799e766962b1b1458f1e56802c2cac5b8", "kind": "graph", "alt": "A graph of the logarithm of D over ten to the minus 9 square metres per second against 1000 kelvin over T from 2.6 to 3.7. Twelve points fall from the upper left, 100 degrees Celsius, to the lower right, 0 degrees. A straight line goes through the points of 20 and 40 degrees. The points at both ends lie below it. The slope of the line is marked as minus 2.16."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-lost-thousand", "source": "figs/F1/f1-01-lost-thousand.py", "function": "lost_thousand", "labels": ["fig:uni-lost-thousand"], "sha256": "70feae31a5a070d91aef6a481a57eba0b00dc78d1e355b13d7e6b6c88d9f293d", "kind": "graph", "alt": "A graph of the logarithm of D over ten to the minus 9 square metres per second against 1000 kelvin over T from 2.6 to 3.7. Twelve points fall from the upper left, 100 degrees Celsius, to the lower right, 0 degrees. A straight line goes through the points of 20 and 40 degrees. The points at both ends lie below it. The slope of the line is marked as minus 2.16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -284,11 +284,11 @@
 <use xlink:href="#glyph-3-8" x="162.623" y="114.674"/>
 </g>
 <g fill="#2f6690">
-<use xlink:href="#glyph-3-6" x="276.222" y="181.275"/>
+<use xlink:href="#glyph-3-6" x="275.064" y="173.785"/>
 </g>
 <g fill="#2f6690">
-<use xlink:href="#glyph-3-7" x="282.604" y="181.275"/>
-<use xlink:href="#glyph-3-8" x="284.987" y="181.275"/>
+<use xlink:href="#glyph-3-7" x="281.447" y="173.785"/>
+<use xlink:href="#glyph-3-8" x="283.83" y="173.785"/>
 </g>
 <g fill="#2f6690">
 <use xlink:href="#glyph-3-10" x="27.095" y="53.972"/>
