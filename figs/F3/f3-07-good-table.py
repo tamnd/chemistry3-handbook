@@ -1,4 +1,4 @@
-"""F3, Chapter 7, fig:rep-good-table. The same table after the repair: caption, units, digits, number of titrations, a dash."""
+"""F3, Chapter 7, fig:rep-good-table. The same table after the repair: caption, units, digits, number of titrations, and what was not measured."""
 
 import math
 
@@ -16,14 +16,14 @@ def content(v):
     return b, b * math.sqrt(0.005 ** 2 + 0.001 ** 2 + (0.025 / v) ** 2)
 
 
-ROWS = [(n, str(k), f"{v:.2f}", f"{content(v)[0]:.2f}", f"{content(v)[1]:.2f}") for n, k, v in MEANS] + [("D", "0", "–", "–", "–")]
+ROWS = [(n, str(k), f"{v:.2f}", f"{content(v)[0]:.2f}", f"{content(v)[1]:.2f}") for n, k, v in MEANS] + [("D", "0", "n. m.", "n. m.", "n. m.")]
 assert [r[3:] for r in ROWS[:3]] == [("62.66", "0.33"), ("55.01", "0.29"), ("74.64", "0.39")]
 
 
 @figure("f3-07-good-table", size=(FULL, 2.75), aspect="auto", kind="drawing",
         alt="A table with a caption that tells the method. The heads are vinegar, N, V in millilitres, beta in grams per litre and u of "
             "beta in grams per litre. A has 5, 20.87, 62.66 and 0.33. B has 5, 18.32, 55.01 and 0.29. C has 5, 24.86, 74.64 and 0.39. D has "
-            "0 and three dashes, with the note that the flask broke and nothing was measured.")
+            "0 and three times n. m., with the note that the flask broke and nothing was measured.")
 def good_table(c):
     f = ph.Frame(c, (0, 10), (0, 9.4))
     lines = ("Mass concentration β of acetic acid in four vinegars, by titration of 2.00 mL",
@@ -42,4 +42,4 @@ def good_table(c):
         c.text(f(0.4, y), row[0], pos="right", gap=0)
         for x, cell in zip(ends, row[1:]):
             c.text(f(x, y), cell, pos="left", gap=0)
-    c.text(f(0.1, 0.35), "–  not measured: the flask broke.", pos="right", gap=0, size="footnotesize", color=GOOD)
+    c.text(f(0.1, 0.35), "n. m.: not measured, the flask broke.", pos="right", gap=0, size="footnotesize", color=GOOD)

@@ -20,7 +20,7 @@ The last one can do real harm. The author wrote 0 because there was no result. T
 The same four vinegars. Every question from above has its answer in the picture. The standard uncertainty contains the pipette, the sodium hydroxide solution and the scatter of the titrations.
 :::
 
-Compare it with @fig:rep-good-table, line by line. The caption tells the method. The number of titrations has a column of its own. The broken flask is a dash with a note. Each column has one number of decimals, so the points stand below each other and the eye finds the larger number by its length. The rule of Chapter 1 would give the vinegars A and C one digit of uncertainty and vinegar B two. In a column you use two for all of them.
+Compare it with @fig:rep-good-table, line by line. The caption tells the method. The number of titrations has a column of its own. For the broken flask it says "n. m.", and a note tells what that means. Each column has one number of decimals, so the points stand below each other and the eye finds the larger number by its length. The rule of Chapter 1 would give the vinegars A and C one digit of uncertainty and vinegar B two. In a column you use two for all of them.
 
 The units are in the head, behind a slash: "$V$ / mL". Read it as a division. The volume is 20.87 mL. Divide it by one millilitre, and the pure number 20.87 is left. That number stands in the column. So the head says exactly what was done, and the same writing works at the axis of a graph.
 
