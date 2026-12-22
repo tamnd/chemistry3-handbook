@@ -19,7 +19,7 @@ You need 16 coins of one kind, a large sheet of paper and a pen. The lab takes a
 - **A coin can stick in the throat of a small child.** So do the lab where no child under six years is in the room, and nobody puts a coin into the mouth. If somebody has swallowed a coin, call the emergency number of your country at once. Write the number here before you start: ______
 - **Hands:** many people have touched the coins. Wash your hands at the end, and do not eat at the table.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
-- **Throw away:** nothing goes into the bin or the sink. Count the coins at the end. All 16 must be there again, because a small child finds the one on the floor.
+- **Throw away:** nothing goes into the bin or the sink. Count the coins at the end. All 16 must be there again, because a small child finds the one on the floor. Then they go back to the purse.
 
 :::
 
@@ -61,6 +61,6 @@ You can take a coin in your hand, turn it over and follow it with your eyes. No 
 
 ## Change one thing
 
-- Use the same 16 coins for a hydroxide ion and a molecule of HCl. Where is the minus sign at the start, and where is it at the end?
+- Use the same 16 coins for a hydroxide ion and a molecule of HCl, again as letters on paper. Where is the minus sign at the start, and where is it at the end?
 - Work with a partner. One of you draws a step with a hidden mistake, and the other one has to find it with coins only.
 - Lay a chlorine molecule with 14 coins, and part it with two hooks. How does an order with a hook differ for your fingers?
