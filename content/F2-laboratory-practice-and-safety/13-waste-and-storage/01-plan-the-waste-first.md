@@ -100,7 +100,7 @@ Would it not be simplest to make half as much? Often it is the best idea of all,
 But not everything shrinks. The same film of liquid stays on the wall of a flask, and the same paper soaks up a few drops. If 0.10 g of product is lost in this way, it is 4 percent of 2.61 g and 8 percent of 1.30 g. A smaller batch needs smaller glass, and there is a size below which you lose more than you save.
 :::
 
-One more way to have less waste is to keep things apart. Pour 10 mL of a solvent into a bucket with 5 L of water, and you do not have 10 mL of waste any more. You have 5 L of it, because hazardous waste makes everything hazardous that it is mixed with [@mitprevention2026].
+One more way to have less waste is to keep things apart. When somebody pours 10 mL of a solvent into a bucket with 5 L of water, there are not 10 mL of waste any more. There are 5 L of it, because hazardous waste makes everything hazardous that it is mixed with [@mitprevention2026].
 
 ## The same line at home {#sec:was-at-home}
 
