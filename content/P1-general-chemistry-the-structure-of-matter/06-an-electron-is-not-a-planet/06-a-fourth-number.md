@@ -20,7 +20,7 @@ Silver evaporates in a hot oven. Its atoms fly through two fine openings and the
 Silver on the plate, **simulated** with the sizes of 1922. The heights are drawn twice as large as the widths. The lines meet at the ends because the field gets weaker away from the edge.
 :::
 
-Two lines and nothing in between. The atom has *two* ways to stand in the field, and no third one. Gerlach sent a postcard with a picture of the plate to Bohr, who had foretold two beams. It looked like a triumph for the circles. We know today that it was not. The number two was right, and the reason was wrong.
+Two lines and nothing in between. The atom has *two* ways to stand in the field, and no third one. Bohr had foretold two beams. It looked like a triumph for the circles. We know today that it was not. The number two was right, and the reason was wrong.
 
 ## The spin of the electron {#sec:orb-the-spin}
 
@@ -63,7 +63,7 @@ All places for electrons in the first four levels: 2, 8, 18 and 32.
 :::
 
 ::: example ex:orb-four-numbers (An address for each electron)
-Which sets of four numbers does the subshell 2p allow? Here $n = 2$ and $\ell = 1$. For $m_\ell$ there are three values, $-1$, 0 and 1, and for $m_s$ two. That makes six addresses: $(2, 1, -1, +\tfrac12)$, $(2, 1, -1, -\tfrac12)$, $(2, 1, 0, +\tfrac12)$, $(2, 1, 0, -\tfrac12)$, $(2, 1, 1, +\tfrac12)$ and $(2, 1, 1, -\tfrac12)$. The set $(2, 2, 0, +\tfrac12)$ is not allowed, because $\ell$ stops at $n - 1$. The set $(2, 1, 0, 0)$ is not allowed either. The spin has no zero.
+Which sets of four numbers do the three 2p orbitals allow? Here $n = 2$ and $\ell = 1$. For $m_\ell$ there are three values, $-1$, 0 and 1, and for $m_s$ two. That makes six addresses: $(2, 1, -1, +\tfrac12)$, $(2, 1, -1, -\tfrac12)$, $(2, 1, 0, +\tfrac12)$, $(2, 1, 0, -\tfrac12)$, $(2, 1, 1, +\tfrac12)$ and $(2, 1, 1, -\tfrac12)$. The set $(2, 2, 0, +\tfrac12)$ is not allowed, because $\ell$ stops at $n - 1$. The set $(2, 1, 0, 0)$ is not allowed either. The spin has no zero.
 :::
 
 You may know the numbers 2, 8, 18 and 32 from another place. They are the lengths of rows in the periodic table. But the table has two rows of 8 and two rows of 18, and the third row has 8 elements and not 18. So counting places is not enough. You also have to know in which order they are filled, and for this one needs the prices. That is Chapter 7.

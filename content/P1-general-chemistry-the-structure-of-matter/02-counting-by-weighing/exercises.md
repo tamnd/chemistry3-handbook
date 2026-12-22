@@ -102,8 +102,8 @@ Show with @eq:mol-battery what a mistake does to the result.
 
 ::: exercise exr:mol-room-of-one {level=2 kind=derivation}
 Imagine a solid or a liquid cut into equal small cubes, one for each molecule. Show that the edge of such a cube is
-$$ a = \left(\frac{M}{\varrho\,N_\mathrm{A}}\right)^{1/3}, $$
-where $\varrho$ is the density. Compute it for water, with $\varrho = 0.997$ g/cm³, and for iron, with 7.87 g/cm³. What does the formula become for a gas, and what do you get at 25 °C and \qty{1}{bar}? What do the three numbers tell you about the two kinds of matter?
+$$ a = \left(\frac{M}{\rho\,N_\mathrm{A}}\right)^{1/3}, $$
+where $\rho$ is the density. Compute it for water, with $\rho = 0.997$ g/cm³, and for iron, with 7.87 g/cm³. What does the formula become for a gas, and what do you get at 25 °C and \qty{1}{bar}? What do the three numbers tell you about the two kinds of matter?
 :::
 
 ## For a long evening
