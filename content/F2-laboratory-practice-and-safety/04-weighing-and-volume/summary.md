@@ -21,7 +21,7 @@ Three questions lead to a tool. The numbers under the tools are the limits of th
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
 | $\Delta V = \frac{\pi D^2}{4}\,\Delta h$ | @eq:wei-one-millimetre | the tube is round, and equally wide where the liquid stands |
-| $V = V_\text{end} - V_\text{start}$ | @eq:wei-two-readings | no bubble left the tip in between, and the eye was in the same place both times |
+| $V = V_\text{end} - V_\text{start}$ | @eq:wei-two-readings | no bubble left the tip in between, and the eye was at the same height above the water both times |
 | $m = m_\text{shown}\,\frac{1 - \rho_\text{air}/\rho_\text{st}}{1 - \rho_\text{air}/\rho}$ | @eq:wei-buoyancy | the balance was set with steel weights, in air like the air of the day |
 
 ## Symbols
