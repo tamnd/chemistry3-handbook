@@ -38,15 +38,15 @@ Câu thứ hai trộn lẫn hai thời điểm. Ở @sec:system-and-heat ta đã
 *"Nhiệt kế tụt xuống, vậy hệ mất năng lượng, và $\Delta H < 0$."* Trong lúc muối tan, hầu như không có gì đi qua ranh giới. Năng lượng chỉ đổi dạng, từ chuyển động sang vị trí. Sau đó túi nhận nhiệt vào cho đến khi nó ấm bằng căn phòng. Nhiệt ấy là $\Delta H$, và nó dương (@sec:system-and-heat). Phần đúng: một tách trà thì quả thật mất năng lượng khi nguội đi. Nhưng trong tách trà không có phản ứng nào.
 :::
 
-Vậy hãy hỏi hai câu, theo đúng thứ tự này. Phản ứng làm nhiệt kế đi về phía nào? Nhiệt phải chảy theo chiều nào để xoá sự thay đổi ấy? Câu trả lời thứ hai mang dấu của $\Delta H$.
+Vậy hãy hỏi hai câu, theo đúng thứ tự này. Phản ứng làm nhiệt kế đi về phía nào? Nhiệt phải chảy theo chiều nào để xoá sự thay đổi ấy? Câu trả lời thứ hai cho bạn dấu của $\Delta H$.
 
 ## Lên dốc mà không cần lửa {#sec:hea-uphill-runs}
 
 ::: misconception mis:hea-needs-a-flame (Thu nhiệt nghĩa là phải đun nóng)
-*"Phản ứng thu nhiệt không tự chạy. Bạn phải cấp nhiệt cho nó."* Túi lạnh chạy ở nhiệt độ phòng, trong vài giây, và không ai đun nó cả. Nó lấy năng lượng từ chuyển động của chính các hạt trong nó (@sec:hea-packs-again). Phần đúng: có những phản ứng thu nhiệt cần đến lò nóng. Đá vôi trong lò nung là một phản ứng như vậy. Nhưng lí do không nằm ở cái dấu, và Chương 4 sẽ cho thấy nhiệt của lò nung dùng để làm gì.
+*"Phản ứng thu nhiệt không tự xảy ra. Bạn phải cấp nhiệt cho nó."* Túi lạnh hoạt động ở nhiệt độ phòng, trong vài giây, và không ai đun nó cả. Nó lấy năng lượng từ chuyển động của chính các hạt trong nó (@sec:hea-packs-again). Phần đúng: có những phản ứng thu nhiệt cần đến lò nóng. Đá vôi trong lò nung là một phản ứng như vậy. Nhưng lí do không nằm ở cái dấu, và Chương 4 sẽ cho thấy nhiệt của lò nung dùng để làm gì.
 :::
 
-Ý nghĩ này có một người anh em sinh đôi: "phản ứng toả nhiệt thì tự chạy". Hydrogen và oxygen có thể nằm chung trong một bình nhiều năm, rồi chỉ cần một tia lửa là bình nổ. Kim cương trên nhẫn vẫn là kim cương. Bảng các nhiệt không cho bạn biết chiều, cũng không cho bạn biết tốc độ.
+Ý nghĩ này có một người anh em sinh đôi: "phản ứng toả nhiệt thì tự xảy ra". Hydrogen và oxygen có thể nằm chung trong một bình nhiều năm, rồi chỉ cần một tia lửa là bình nổ. Bảng số liệu về nhiệt không cho bạn biết chiều, cũng không cho bạn biết tốc độ.
 
 ## Nóng hơn không phải là nhiều hơn {#sec:hea-hotter-is-not-more}
 
@@ -57,12 +57,12 @@ Nhiệt của hai cốc, vẽ thành diện tích: khối lượng là chiều r
 :::
 
 ::: misconception mis:hea-hotter-is-more (Cốc nóng hơn đã cho nhiều nhiệt hơn)
-*"20 lớn hơn 8, vậy là cốc A."* Hãy đếm các ô vuông trong @fig:hea-two-cups. A có 50 ô, B có 80 ô. Hai nhiệt là $50 \times 4{,}18 \times 20 = 4180$ J và $200 \times 4{,}18 \times 8 = 6690$ J. Phần đúng: với cùng một khối lượng nước, tăng nhiều hơn thì đúng là nhiều nhiệt hơn. Nhiệt kế chỉ là một nhân chứng tốt khi bạn hỏi thêm nó đã phải làm ấm bao nhiêu thứ (@sec:the-cup).
+*"20 lớn hơn 8, vậy là cốc A."* Hãy đếm các ô vuông trong @fig:hea-two-cups. A có 50 ô, B có 80 ô. Hai lượng nhiệt là $50 \times 4{,}18 \times 20 = 4180$ J và $200 \times 4{,}18 \times 8 = 6690$ J. Phần đúng: với cùng một khối lượng nước, tăng nhiều hơn thì đúng là nhiều nhiệt hơn. Nhiệt kế chỉ là một nhân chứng tốt khi bạn hỏi thêm nó đã phải làm ấm bao nhiêu thứ (@sec:the-cup).
 :::
 
 ## Mỗi mol của cái gì? {#sec:hea-per-mole-of-what}
 
-Câu cuối sai vì một chữ mà ta dễ lướt qua. Đơn vị của $\Delta H^\circ$ là kJ/mol, và chữ "mol" ở đây là một mol của phương trình đúng như đã viết. Phương trình dài tạo ra hai mol nước mỗi lần nó chạy, phương trình ngắn tạo ra một.
+Câu cuối sai vì một chữ mà ta dễ lướt qua. Đơn vị của $\Delta H^\circ$ là kJ/mol, và chữ "mol" ở đây là một mol của phương trình đúng như đã viết. Phương trình dài tạo ra hai mol nước mỗi lần phản ứng xảy ra, phương trình ngắn tạo ra một.
 
 ::: misconception mis:hea-per-mole (Nhân đôi phương trình mà con số vẫn thế)
 *"Tỉ lệ như nhau, vậy $\Delta H^\circ$ như nhau."* Nó là $-571{,}66$ kJ/mol với $\ce{2H2 + O2 -> 2H2O(l)}$ và $-285{,}83$ kJ/mol với một nửa phương trình ấy. Phần đúng: với một lượng hydrogen cho trước thì nhiệt chỉ có một. Với 2,00 mol $\ce{H2}$, độ tiến triển là 1,00 mol theo phương trình thứ nhất và 2,00 mol theo phương trình thứ hai, và cả hai đều cho 572 kJ. Độ tiến triển đã bù lại chỗ khác nhau (@sec:one-number-runs-it).

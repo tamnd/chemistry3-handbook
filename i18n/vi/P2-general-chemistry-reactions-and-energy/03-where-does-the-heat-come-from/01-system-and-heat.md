@@ -6,19 +6,19 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy giữ túi lạnh trong tay vài phút. Tay bạn lạnh đi, còn túi thì từ từ trở về nhiệt độ phòng. Ở đây có hai việc xảy ra, việc này sau việc kia, và tách chúng ra thì rất đáng công.
+Hãy giữ túi lạnh trong tay vài phút. Tay bạn lạnh đi, còn túi thì từ từ trở về nhiệt độ phòng. Ở đây có hai việc xảy ra, việc này sau việc kia, và rất nên xét riêng từng việc.
 
 **Trước hết muối tan.** Việc này mất vài giây. Nhiệt kế tụt từ 20,0 °C xuống 12,3 °C. Trong một khoảng ngắn như thế, hầu như không có nhiệt nào kịp đi qua lớp nhựa. Đặt trong một chiếc phích hoàn hảo, túi cũng sẽ lạnh đúng như vậy.
 
 **Sau đó túi ấm trở lại.** Việc này mất nhiều phút. Bây giờ năng lượng mới đi vào, từ tay bạn và từ không khí, cho đến khi túi ấm bằng căn phòng.
 
-Vậy túi không lạnh đi vì mất nhiệt. Chẳng có chút nhiệt nào rời khỏi nó. Thế thì năng lượng đã làm gì? Hãy nhìn các hạt trong @fig:hea-three-views-cooling. Trong tinh thể, mỗi ion nằm giữa các ion mang điện tích trái dấu, và chúng hút nhau. Muốn tháo rời tinh thể thì phải tốn năng lượng. Các phân tử nước quay về phía các ion và cũng hút chúng, nhờ thế trả được một phần lớn cái giá này, nhưng không phải tất cả. Phần còn lại lấy từ chuyển động của các hạt. Chúng chuyển động chậm lại, và hạt chậm hơn chính là điều mà nhiệt kế báo là lạnh.
+Vậy túi không lạnh đi vì mất nhiệt. Chẳng có chút nhiệt nào rời khỏi nó. Thế thì năng lượng đã làm gì? Hãy nhìn các hạt trong @fig:hea-three-views-cooling. Trong tinh thể, mỗi ion nằm giữa các ion mang điện tích trái dấu, và chúng hút nhau. Muốn tháo rời tinh thể thì phải tốn năng lượng. Các phân tử nước quay về phía các ion và cũng hút chúng, nhờ thế trả được một phần lớn cái giá này, nhưng không phải tất cả. Phần còn lại lấy từ chuyển động của các hạt. Chúng chuyển động chậm lại, và khi các hạt chậm lại thì nhiệt kế báo lạnh.
 
 ::: figure fig:hea-three-views-cooling {fig=p2-03-three-views-cooling width=1}
 Ammonium nitrate tan, nhìn theo ba cách. (b) có cùng những hạt ấy ở hình trên và hình dưới: bốn ion mang dấu +, bốn ion mang dấu − và chín phân tử nước. Các mũi tên chỉ tốc độ, và sự thay đổi của chúng được vẽ quá lên rất nhiều. Từ 20,0 °C xuống 12,3 °C, tốc độ trung bình chỉ giảm 1,3 phần trăm. (c) cho biết phải đưa vào bao nhiêu năng lượng để có dung dịch ở đúng nhiệt độ ban đầu, tính cho mỗi mol muối [@wagman1968]. Không theo tỉ lệ.
 :::
 
-Trong phích, tổng năng lượng của túi giữ nguyên. Một phần của nó đổi dạng, từ chuyển động sang vị trí của các hạt. Ở túi nóng thì sự đổi dạng đi theo chiều ngược lại. Ở đó nước hút các ion mạnh đến mức còn dư năng lượng, và các hạt chuyển động nhanh hơn. Mục 6 của chương này sẽ đếm những khoản tốn và khoản được như thế, từng liên kết một.
+Trong phích, tổng năng lượng của túi giữ nguyên. Một phần của nó đổi dạng, từ chuyển động sang vị trí của các hạt. Ở túi nóng thì sự đổi dạng đi theo chiều ngược lại. Ở đó nước hút các ion mạnh đến mức còn dư năng lượng, và các hạt chuyển động nhanh hơn. @sec:hea-atoms-as-station sẽ đếm những khoản tốn và khoản được như thế, từng liên kết một.
 
 ## Vẽ ranh giới trước đã {#sec:hea-border}
 
@@ -38,7 +38,7 @@ Dung dịch phần lớn là nước, nên ta lấy giá trị của nước: m�
 $$ q = \qty{100}{g} \times \qty{4.18}{J/(g K)} \times \Delta T = \qty{3.2e3}{J}. $$
 Túi được làm với $n = \qty{10.0}{g} / \qty{80.04}{g/mol} = \qty{0.125}{mol}$ ammonium nitrate. Tính cho mỗi mol thì được
 $$ \frac{q}{n} = \qty{26}{kJ/mol}. $$
-Bảng số liệu cho 25,7 với một dung dịch có rất nhiều nước. Điều đó không có gì lạ, vì chính 12,3 °C được tính từ bảng này. Trong một túi thật, dung dịch không loãng, và một phần mười của nó không phải là nước. Vậy bạn hãy chờ đợi một túi thật cho kết quả khác.
+Bảng số liệu cho 25,7 với một dung dịch có rất nhiều nước. Điều đó không có gì lạ, vì chính 12,3 °C được tính từ bảng này. Trong một túi thật, dung dịch không loãng, và một phần mười của nó không phải là nước. Vậy đừng ngạc nhiên nếu một túi thật cho kết quả khác.
 :::
 
 \qty{3.2}{kJ} ấy không phải là một tính chất của túi. Nó thuộc về một ranh giới. @fig:hea-system-borders vẽ cùng mấy phút ấy ba lần.
@@ -65,7 +65,7 @@ Trong lời nói hằng ngày còn một cái bẫy nữa. Ta nói túi chườm
 
 ## Nóng không có nghĩa là nhiều nhiệt {#sec:hea-heat-and-temperature}
 
-Từ một máy mài, tia lửa bắn ra. Mỗi tia là một hạt sắt nhỏ nóng sáng, và nhiều hạt đập vào tay áo bạn mà chẳng hề gì. Một bồn tắm 40 °C lại làm ấm được cả người bạn. Sao một hạt ở 1000 °C lại làm được ít đến thế?
+Từ một máy mài, tia lửa bắn ra. Mỗi tia là một hạt sắt nhỏ nóng sáng, và nhiều hạt đập vào tay áo bạn mà chẳng hề gì. Một bồn nước tắm 40 °C lại làm ấm được cả người bạn. Sao một hạt ở 1000 °C lại làm được ít đến thế?
 
 ::: estimate est:hea-spark (Một tia lửa và một bồn tắm)
 Lấy một hạt sắt có đường kính $d = \qty{0.10}{mm}$. Một xentimét khối sắt có khối lượng khoảng 8 g, nên hạt có khối lượng
@@ -76,7 +76,7 @@ Một bồn tắm chứa \qty{100}{kg} nước. Khi nguội từ 40 °C xuống 
 $$ \qty{100}{kg} \times \qty{4.18}{J/(g K)} \times \qty{20}{K} = \qty{8e6}{J}. $$
 :::
 
-Bồn tắm có thể cho nhiều năng lượng gấp bốn tỉ lần tia lửa. @fig:hea-heat-is-not-temperature vẽ hai năng lượng thành hai hình vuông. Ta đã bỏ qua việc sắt nóng cần nhiều năng lượng cho mỗi kelvin hơn sắt nguội, và việc tia lửa cháy trong lúc bay. Cả hai làm năng lượng của tia lửa lớn hơn, nhiều nhất là khoảng hai mươi lần chứ không phải một triệu lần. Đừng thử điều này bằng mắt mình: một tia lửa vẫn có thể làm bỏng mắt, nên người đứng máy mài phải đeo kính.
+Bồn tắm có thể cho nhiều năng lượng gấp bốn tỉ lần tia lửa. @fig:hea-heat-is-not-temperature vẽ hai năng lượng thành hai hình vuông. Ta đã bỏ qua việc sắt nóng cần nhiều năng lượng cho mỗi kelvin hơn sắt nguội, và việc tia lửa cháy trong lúc bay. Cả hai làm năng lượng của tia lửa lớn hơn, nhiều nhất là khoảng hai mươi lần chứ không phải một triệu lần. Nhưng đừng coi thường tia lửa: nó vẫn có thể làm bỏng mắt, nên người đứng máy mài phải đeo kính.
 
 ::: figure fig:hea-heat-is-not-temperature {fig=p2-03-heat-is-not-temperature width=0.8}
 Nhiệt độ vẽ thành một sợi chỉ, năng lượng tính từ 20 °C trở lên vẽ thành diện tích. Theo tỉ lệ của hình vuông xanh, hình vuông của tia lửa có cạnh nửa micrômét. Tính cho hạt sắt và bồn tắm của @est:hea-spark.
@@ -84,7 +84,7 @@ Nhiệt độ vẽ thành một sợi chỉ, năng lượng tính từ 20 °C tr
 
 Nhiệt độ cho bạn biết nhiệt sẽ đi về phía nào khi hai vật chạm nhau. Nó không cho biết bao nhiêu. Muốn biết điều đó, bạn cần thêm lượng vật chất, và vật chất ấy là gì.
 
-Nhiệt có thể đi vào mà nhiệt độ vẫn nằm yên không? Hãy nghĩ đến \qty{100}{g} nước đá lấy từ tủ đông, trong một cái nồi đặt trên bếp điện. Bếp cho nó \qty{500}{W} đều đều, tức là \qty{500}{J} mỗi giây. @fig:hea-heating-curve cho thấy nhiệt kế chỉ gì.
+Nhiệt có thể đi vào mà nhiệt độ vẫn đứng yên không? Hãy nghĩ đến \qty{100}{g} nước đá lấy từ tủ đông, trong một cái nồi đặt trên bếp điện. Bếp cho nó \qty{500}{W} đều đều, tức là \qty{500}{J} mỗi giây. @fig:hea-heating-curve cho thấy nhiệt kế chỉ gì.
 
 ::: figure fig:hea-heating-curve {fig=p2-03-heating-curve width=0.8}
 Từ nước đá đến hơi nước, với 500 W cho 100 g. Tính cho một cái nồi không mất nhiệt và giữ hơi nước ở áp suất thường. Các giá trị lấy từ ba bảng: nước lỏng và hơi nước [@wagman1968], sự nóng chảy [@feistel2006, table 19] và nước đá [@iapws2009, table 6]. Nhiệt dung của mỗi thể được coi là không đổi.

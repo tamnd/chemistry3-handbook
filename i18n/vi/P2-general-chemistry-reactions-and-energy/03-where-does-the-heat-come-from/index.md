@@ -14,7 +14,7 @@ Có người bị trẹo cổ chân, và từ túi đồ thể thao người ta 
 
 Trong túi không có pin, cũng không có lửa. Ở đây ta chỉ nhìn các túi, không ai cắt túi nào ra cả. Các muối này kích ứng mắt rất mạnh, nuốt phải thì có thể gây hại, và ammonium nitrate (amoni nitrat) làm cho đám cháy bốc mạnh hơn [@pubchem2026]. Một túi loại này có hai ngăn, giữa hai ngăn là một đường hàn yếu. Một ngăn chứa nước, ngăn kia chứa muối. Cú bóp làm vỡ đường hàn, và muối tan ra. Một bằng sáng chế năm 1984 mô tả một túi như vậy. Các tác giả chọn ammonium nitrate để làm lạnh và calcium chloride để làm nóng [@dunshee1984].
 
-@fig:hea-opening cho thấy hai túi, mỗi túi cắm một nhiệt kế. Cùng loại nhựa, cùng thứ nước, cùng khối lượng một thứ muối trắng. Túi này xuống 7,7 độ, túi kia lên 17,5 độ.
+@fig:hea-opening cho thấy hai túi, mỗi túi cắm một nhiệt kế. Cùng loại nhựa, cùng thứ nước, cùng khối lượng muối trắng. Túi này xuống 7,7 độ, túi kia lên 17,5 độ.
 
 Không ai bỏ cái lạnh vào túi thứ nhất hay bỏ nhiệt vào túi thứ hai. Vậy nhiệt của túi nóng từ đâu ra? Hãy bỏ phiếu trước khi đọc tiếp:
 
@@ -24,7 +24,7 @@ Không ai bỏ cái lạnh vào túi thứ nhất hay bỏ nhiệt vào túi th�
 
 Còn một câu hỏi khó hơn. Nếu ở túi nóng nhiệt từ đâu đó đi ra, thì ở túi lạnh nó đi đâu mất?
 
-Chương này đi theo dấu năng lượng. Bạn sẽ vẽ một ranh giới quanh phần mà mình nghiên cứu, rồi đếm những gì đi qua ranh giới ấy. Khi đó bạn đo được nhiệt của một phản ứng bằng một chiếc cốc và một nhiệt kế. Bạn cũng tính được nó cho một phản ứng chưa ai từng cho chạy. Cuối cùng, câu hỏi ở tên chương có lời đáp ngay ở chỗ các liên kết.
+Chương này đi theo dấu năng lượng. Bạn sẽ vẽ một ranh giới quanh phần mà mình nghiên cứu, rồi đếm những gì đi qua ranh giới ấy. Khi đó bạn đo được nhiệt của một phản ứng bằng một chiếc cốc và một nhiệt kế. Bạn cũng tính được nó cho một phản ứng mà chưa ai từng thực hiện. Cuối cùng, chính các liên kết trả lời câu hỏi ở tên chương.
 
 ## Mục tiêu
 
@@ -46,4 +46,4 @@ Sau chương này bạn có thể:
 
 ## Dự đoán
 
-Hãy nghĩ đến một cốc không đậy có \qty{100}{mL} dung dịch hydrogen peroxide (nước oxy già) 3 phần trăm mua ở hiệu thuốc, như trong @lab:hea-two-cups. Cho vào đó một ít men nở. Men làm phản ứng ở câu 3 chạy nhanh lên, và toàn bộ peroxide phân huỷ. Chất lỏng ấm lên khoảng 2 °C, 20 °C hay 200 °C? Hãy viết ra điều bạn đoán và một lí do. Mục thứ ba sẽ tính ra con số.
+Hãy nghĩ đến một cốc không đậy có \qty{100}{mL} dung dịch hydrogen peroxide (nước oxy già) 3 phần trăm mua ở hiệu thuốc, như trong @lab:hea-two-cups. Cho vào đó một ít men nở. Men làm phản ứng ở câu 3 nhanh lên, và toàn bộ peroxide phân huỷ. Chất lỏng ấm lên khoảng 2 °C, 20 °C hay 200 °C? Hãy viết ra điều bạn đoán và một lí do. Mục thứ ba sẽ tính ra con số.

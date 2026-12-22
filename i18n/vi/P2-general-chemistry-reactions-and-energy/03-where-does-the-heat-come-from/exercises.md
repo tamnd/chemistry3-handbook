@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Số sao đếm số ý chứ không đếm số trang. Với một sao, một ý của chương là đủ. Với hai sao, bạn phải nối hai ý với nhau, hoặc đọc kĩ một đồ thị. Bốn bài ba sao đi xa hơn phần chữ của chương, và mỗi bài có một gợi ý trong phần lời giải. Trước khi tính, hãy viết ra dấu mà bạn chờ đợi. Đoán sai là điều tốt nhất có thể xảy đến với bạn ở đây, vì khi ấy bạn biết phải tìm cái gì.
+Số sao đếm số ý chứ không đếm số trang. Với một sao, một ý của chương là đủ. Với hai sao, bạn phải nối hai ý với nhau, hoặc đọc kĩ một đồ thị. Bốn bài ba sao đi xa hơn phần chữ của chương, và mỗi bài có một gợi ý trong phần lời giải. Trước khi tính, hãy viết ra dấu mà bạn dự đoán. Đoán sai là điều tốt nhất có thể xảy đến với bạn ở đây, vì khi ấy bạn biết phải tìm cái gì.
 
 Nếu một bài không cho giá trị của một chất, hãy lấy nó từ phần chữ hoặc từ @fig:hea-formation-bars. Mọi giá trị đều ở 25 °C.
 
@@ -102,7 +102,7 @@ Hãy nhìn cột cuối của bảng trong @xp:hea-hess-1840.
 1. Tìm trung bình của bốn tổng và độ lệch chuẩn của chúng.
 2. Trong lần cuối, nhiệt kế lên 1,7 độ. Nó được đọc đến một chữ số sau dấu phẩy, nên có thể sai nửa đơn vị của chữ số ấy. Vậy sai số của con số 446,2 lớn bao nhiêu?
 3. Giả sử định luật là sai, và tổng cuối cùng thật ra lớn hơn tổng đầu tiên 1 phần trăm. Hess có thể thấy điều đó không? Còn nếu lớn hơn 10 phần trăm?
-4. Viết một câu trung thực về điều mà bốn lần chạy này cho thấy.
+4. Viết một câu trung thực về điều mà bốn lần đo này cho thấy.
 :::
 
 ::: exercise exr:hea-car {level=2 kind=context}
@@ -212,12 +212,12 @@ Một ngọn lửa có thể nóng đến đâu? Giả sử toàn bộ nhiệt c
 :::
 
 ::: exercise exr:hea-rossini-joule {level=3 kind=data}
-Những sai lầm nào thì lặp lại một trăm lần cũng không tìm ra? Trong @lab:hea-rossini, ngọn lửa thì trung thực còn đơn vị jun thì không. Rossini làm ấm cùng một thùng nước, một lần bằng dây đốt điện và một lần bằng ngọn lửa. Trong một lần chạy với dây đốt điện, dòng điện là 0,969952 A, hiệu điện thế 57,6717 V và thời gian 780,000 s, và nhiệt độ tăng 2,77626 K.
+Những sai lầm nào thì lặp lại một trăm lần cũng không tìm ra? Trong @lab:hea-rossini, ngọn lửa thì trung thực còn đơn vị jun thì không. Rossini làm ấm cùng một thùng nước, một lần bằng dây đốt điện và một lần bằng ngọn lửa. Trong một lần đo với dây đốt điện, dòng điện là 0,969952 A, hiệu điện thế 57,6717 V và thời gian 780,000 s, và nhiệt độ tăng 2,77626 K.
 
 1. Lần chạy này cho nhiệt dung bao nhiêu?
 2. Hãy viết nhiệt của ngọn lửa theo năng lượng $E$ của dây đốt điện và hai độ tăng $\Delta T_1$ (dây đốt điện) và $\Delta T_2$ (ngọn lửa). Nhiệt kế chỉ 1,001 kelvin cho mỗi kelvin thật. Sai số của nhiệt của ngọn lửa lớn bao nhiêu? Ông còn không cần biết đại lượng nào khác nữa?
 3. Vôn lấy từ một pin chuẩn, còn ampe là vôn chia cho một điện trở chuẩn. Vậy $E$ đi theo (vôn)² chia ôm. Các vật chuẩn của cơ quan ấy có 1,00033 vôn của chúng ta và 1,000495 ôm của chúng ta [@nbs1947]. Đơn vị jun của năm 1931 bằng bao nhiêu jun của chúng ta?
 4. Rossini lấy 1,0004 cho con số này. Với 285 775 J/mol, phần chênh ấy làm lệch bao nhiêu jun trong một mol nước? Nếu một mình pin chuẩn phải giải thích tất cả, nó phải sai bao nhiêu?
-5. Độ tản mát của Loạt I là $s = 55$ J/mol. Bao nhiêu lần chạy sẽ đưa sai số chuẩn xuống 5 J/mol? Chúng có cho thấy sai lầm ở phần 4 không?
-6. Đây là ba sai lầm nữa. Chiếc cân chỉ thừa 0,01 phần trăm. Tia lửa điện lần nào cũng cho nhiều hơn ông nghĩ 1 J. Que khuấy có ngày chạy nhanh hơn một chút. Hai sai lầm đầu lớn bao nhiêu, tính bằng J/mol, nếu một lần chạy tạo ra 0,1587 mol nước? Phép lặp cho thấy sai lầm nào trong ba?
+5. Độ tản mát của Loạt I là $s = 55$ J/mol. Bao nhiêu lần đo sẽ đưa sai số chuẩn xuống 5 J/mol? Chúng có cho thấy sai lầm ở phần 4 không?
+6. Đây là ba sai lầm nữa. Chiếc cân chỉ thừa 0,01 phần trăm. Tia lửa điện lần nào cũng cho nhiều hơn ông nghĩ 1 J. Que khuấy có ngày chạy nhanh hơn một chút. Hai sai lầm đầu lớn bao nhiêu, tính bằng J/mol, nếu một lần đo tạo ra 0,1587 mol nước? Phép lặp cho thấy sai lầm nào trong ba?
 :::

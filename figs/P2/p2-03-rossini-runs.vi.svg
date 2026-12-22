@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.15pt" height="251.61pt" viewBox="0 0 384.15 251.61">
 <!-- figure p2-03-rossini-runs from figs/P2/p2-03-rossini-runs.py, function rossini_runs; fig:hea-rossini-runs -->
-<metadata id="m3-figure">{"name": "p2-03-rossini-runs", "source": "figs/P2/p2-03-rossini-runs.py", "function": "rossini_runs", "labels": ["fig:hea-rossini-runs"], "sha256": "47d351447bcfd2a2d861b5931aec81521321e320437f2e1ec73817c06f1fef9d", "kind": "graph", "sidecar": "6a0f11d36ffa64a5b568ed59a62794d29afb80fdb60b096af846943e50ba08c7", "alt": "A dot plot of 18 heats between 285,640 and 285,860 joules for each mole. The nine runs of the first set spread from 285,652 to 285,812 around 285,756. The nine runs of the second set spread from 285,743 to 285,827 around 285,788. A cross beside most of the dots shows the value with the pressure correction, and the crosses spread more than the dots."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-rossini-runs", "source": "figs/P2/p2-03-rossini-runs.py", "function": "rossini_runs", "labels": ["fig:hea-rossini-runs"], "sha256": "47d351447bcfd2a2d861b5931aec81521321e320437f2e1ec73817c06f1fef9d", "kind": "graph", "sidecar": "2da65d8e17eea665346db5fc6cf95d45e8d9dd4d97f064ea1c2493ac25c0a2c8", "alt": "A dot plot of 18 heats between 285,640 and 285,860 joules for each mole. The nine runs of the first set spread from 285,652 to 285,812 around 285,756. The nine runs of the second set spread from 285,743 to 285,827 around 285,788. A cross beside most of the dots shows the value with the pressure correction, and the crosses spread more than the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

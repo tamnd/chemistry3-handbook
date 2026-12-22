@@ -13,10 +13,10 @@ Tập P1 đã làm việc này cho một ngọn lửa ở @sec:breaking-costs-ma
 Hãy bắt đầu với một chất khí có sổ sách đơn giản nhất. Hai phân tử hydrogen và một phân tử oxygen biến thành hai phân tử nước. @fig:hea-make-and-break đi từ trái sang phải, qua các nguyên tử rời.
 
 ::: figure fig:hea-make-and-break {fig=p2-03-make-and-break-particles width=1}
-Hydrogen cháy, trên giấy, trong hai bước. Ba phân tử bị tháo thành sáu nguyên tử, rồi sáu nguyên tử nối lại theo cách mới. Các con số là cho \ce{2H2 + O2 -> 2H2O}, mọi chất đều là khí ở 25 °C, từ [@wagman1968]. Phần ở giữa là một bước của sổ sách. Ngọn lửa không đi qua đó.
+Hydrogen cháy, trên giấy, trong hai bước. Ba phân tử bị tháo thành sáu nguyên tử, rồi sáu nguyên tử nối lại theo cách mới. Các con số là cho \ce{2H2 + O2 -> 2H2O}, mọi chất đều là khí ở 25 °C, từ [@wagman1968]. Phần ở giữa chỉ có trên giấy. Ngọn lửa không đi qua đó.
 :::
 
-Đường đi lên tốn $2 \times 435{,}94$ kJ cho hydrogen và 498,34 kJ cho oxygen, tổng cộng 1370,22 kJ. Đường đi xuống trả lại 926,93 kJ cho mỗi mol nước, tức là 1853,86 kJ. Các liên kết mới trả lại nhiều hơn số mà các liên kết cũ đòi 483,64 kJ. Vậy đó là phần thoát ra thành nhiệt.
+Đường đi lên tốn $2 \times 435{,}94$ kJ cho hydrogen và 498,34 kJ cho oxygen, tổng cộng 1370,22 kJ. Đường đi xuống trả lại 926,93 kJ cho mỗi mol nước, tức là 1853,86 kJ. Các liên kết mới trả lại nhiều hơn phần mà các liên kết cũ đòi, và chênh lệch là 483,64 kJ. Đó là phần thoát ra thành nhiệt.
 
 Hãy so với bảng ở mục trước. Bảng cho $-241{,}82$ kJ/mol với hơi nước, và hai lần số ấy là $-483{,}64$. Hai con đường khớp nhau đến chữ số cuối cùng. Chúng buộc phải khớp, và bước tiếp theo cho thấy vì sao.
 
@@ -31,9 +31,9 @@ $$ \Delta_\mathrm{at}H^\circ_\mathrm{J} = \sum_\mathrm{E} a_{\mathrm{EJ}}\,\Delt
 Ở đây $a_{\mathrm{EJ}}$ là số nguyên tử của nguyên tố E trong một hạt J, như ở @sec:balancing-is-linear.
 
 ::: derivation der:hea-atoms-route (Liên kết cũ thì tốn, liên kết mới thì trả)
-Giải @eq:hea-atomization để tìm $\Delta_\mathrm{f}H^\circ_\mathrm{J}$ rồi đưa vào @eq:hea-formation, tức là tổng lấy từ bảng:
+Giải @eq:hea-atomization để tìm $\Delta_\mathrm{f}H^\circ_\mathrm{J}$ rồi thay vào @eq:hea-formation, tức là tổng lấy từ bảng:
 $$ \Delta H^\circ = \sum_\mathrm{J} \nu_\mathrm{J}\,\Delta_\mathrm{f}H^\circ_\mathrm{J} = \sum_\mathrm{J} \nu_\mathrm{J} \sum_\mathrm{E} a_{\mathrm{EJ}}\,\Delta_\mathrm{f}H^\circ_\mathrm{E(g)} - \sum_\mathrm{J} \nu_\mathrm{J}\,\Delta_\mathrm{at}H^\circ_\mathrm{J}. $$
-Hãy nhìn tổng kép, và cộng theo các chất trước. Với nguyên tố E, ta được $\Delta_\mathrm{f}H^\circ_\mathrm{E(g)}$ nhân với $\sum_\mathrm{J} a_{\mathrm{EJ}}\,\nu_\mathrm{J}$. Trong một phương trình đã cân bằng, tổng sau này bằng không, theo @eq:eqp-kernel, vì nguyên tử nào đi vào thì cũng đi ra. Vậy độ cao của các nguyên tử bị triệt tiêu, dù chúng là bao nhiêu:
+Hãy nhìn tổng kép, và cộng theo các chất trước. Với nguyên tố E, ta được $\Delta_\mathrm{f}H^\circ_\mathrm{E(g)}$ nhân với $\sum_\mathrm{J} a_{\mathrm{EJ}}\,\nu_\mathrm{J}$. Trong một phương trình đã cân bằng, tổng thứ hai này bằng không, theo @eq:eqp-kernel, vì nguyên tử nào đi vào thì cũng đi ra. Vậy độ cao của các nguyên tử bị triệt tiêu, dù chúng là bao nhiêu:
 $$ \Delta H^\circ = -\sum_\mathrm{J} \nu_\mathrm{J}\,\Delta_\mathrm{at}H^\circ_\mathrm{J}. $$ {#eq:hea-atoms-route}
 Hệ số tỉ lượng của các chất phản ứng là số âm. Với dấu trừ ở phía trước, chúng được tính là khoản phải trả, còn các sản phẩm là khoản được trả lại:
 $$ \Delta H^\circ = \text{(giá của mọi chất phản ứng)} - \text{(giá của mọi sản phẩm)}. $$
@@ -82,7 +82,7 @@ Nếu đúng như vậy, thì nhiệt của một đám cháy phải đi theo l�
 Nhiệt của sự cháy theo lượng oxygen đã dùng, cả hai đều tính cho một mol nhiên liệu, với nước ở thể hơi. Tính từ [@wagman1968]. Đường thẳng có độ dốc 418 kJ cho mỗi mol oxygen, một quy tắc cho các chất hữu cơ [@schmidtrohr2020]. Nó không được khớp với các điểm này. Các điểm tô đặc là sáu hợp chất carbon thông thường nói trong bài.
 :::
 
-Sáu trong số các nhiên liệu là hợp chất carbon thông thường: methane, ethane (etan), ethene (etilen), methanol, ethanol và acetic acid. Chúng cho từ 393 đến 441 kJ với mỗi mol \ce{O2}, dù nhiệt tính cho một mol nhiên liệu trải từ 638 đến 1428 kJ. Graphite nằm ở 394. Một nhà hoá học tính điều này từ các năng lượng liên kết và được $418 \pm 12$ kJ cho mỗi mol \ce{O2} khi đốt các phân tử hữu cơ. Nhan đề bài báo của ông nói rằng oxygen mới là phân tử giàu năng lượng [@schmidtrohr2020].
+Sáu trong số các nhiên liệu là hợp chất carbon thông thường: methane, ethane (etan), ethene (etilen), methanol, ethanol và ethanoic acid. Chúng cho từ 393 đến 441 kJ với mỗi mol \ce{O2}, dù nhiệt tính cho một mol nhiên liệu trải từ 638 đến 1428 kJ. Graphite nằm ở 394. Một nhà hoá học tính điều này từ các năng lượng liên kết và được $418 \pm 12$ kJ cho mỗi mol \ce{O2} khi đốt các phân tử hữu cơ. Nhan đề bài báo của ông nói rằng oxygen mới là phân tử giàu năng lượng [@schmidtrohr2020].
 
 Ba điểm nằm hẳn phía trên đường thẳng, và các liên kết cho biết vì sao. Ethyne có một liên kết ba, và ba cặp trong đó chỉ giá 270 kJ/mol mỗi cặp, nên nhiên liệu này tự mang theo những cặp rẻ của mình. Carbon monoxide cũng có một liên kết ba, với 359 kJ/mol cho mỗi cặp. Hydrogen thì khác. Cặp của nó không rẻ, nhưng mọi cặp mà nó nhận được đều nằm trong liên kết O-H, và đó là loại trả lại nhiều nhất.
 
@@ -94,7 +94,7 @@ Giờ đến câu hỏi đã mở đầu chương này. Túi nóng cho 81,35 kJ 
 
 Không phân tử nào thay đổi. Tinh thể là một khối ion, và trong dung dịch vẫn là những ion ấy. Nhưng quy tắc của mục này không cần đến chữ "liên kết". Nó chỉ cần một điều: những thứ hút nhau thì khi tách ra phải tốn năng lượng, và khi lại gần nhau thì trả năng lượng lại. Trong tinh thể, các ion trái dấu giữ lấy nhau. Trong nước, mỗi ion được giữ bởi các phân tử nước quay một đầu về phía nó (@sec:sol-salt-comes-apart). Vậy lại có hai khoản: phải trả cho tinh thể, và được nhận từ sự níu giữ của nước.
 
-Bạn có thể thấy riêng sự níu giữ của nước, không bị tinh thể che mất. Có những muối nhận được nước vào trong tinh thể. Muối Epsom ở hiệu thuốc là $\ce{MgSO4.7H2O}$, với bảy phân tử nước xây sẵn vào trong cho mỗi ion magnesium. Nhiệt đuổi nước ấy đi, và còn lại một thứ bột khô, magnesium sulfate (magie sunfat) $\ce{MgSO4}$. Bảng có cả hai, và @fig:hea-dry-and-wet cho thấy mỗi thứ làm gì khi gặp nước.
+Bạn có thể thấy riêng sự níu giữ của nước, không bị tinh thể che mất. Có những muối nhận được nước vào trong tinh thể. Muối Epsom ở hiệu thuốc là $\ce{MgSO4.7H2O}$, với bảy phân tử nước xây sẵn vào trong cho mỗi ion magnesium. Khi bị nung nóng, muối mất phần nước ấy, và còn lại một thứ bột khô, magnesium sulfate (magie sunfat) $\ce{MgSO4}$. Bảng có cả hai, và @fig:hea-dry-and-wet cho thấy mỗi thứ làm gì khi gặp nước.
 
 ::: figure fig:hea-dry-and-wet {fig=p2-03-dry-and-wet width=1}
 Ba muối, mỗi muối ở ba dạng: khô, tinh thể có nước bên trong, và tan trong nhiều nước. Muối khô cùng với phần nước của nó đứng ở số không. Trên đường thành dung dịch, muối khô đi xuống, còn tinh thể có nước đi lên. Tính từ [@wagman1968].

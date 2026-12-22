@@ -73,7 +73,7 @@ Mọi thứ cho hai cốc, vẽ cùng một tỉ lệ. Hàng dưới: những g�
 | 330 | 16,0 | | 37,0 | |
 | 360 | 16,0 | | 36,9 | |
 
-Bảng ghi lại cứ ba số đọc thì một. Chương trình đã dùng các enthalpy mà bạn sẽ thấy bên dưới, ở phần "So sánh". Nó thêm vào độ tản mát 0,1 K, và một chỗ rò mỗi giây 0,25 J cho mỗi kelvin. Chỗ rò và tốc độ của hai phản ứng là do chúng tôi đoán, nên đồ thị của bạn có thể trông khác.
+Bảng ghi lại cứ ba số đọc thì một. Chương trình đã dùng các enthalpy mà bạn sẽ thấy bên dưới, ở phần "So sánh". Nó thêm vào độ tản mát 0,1 K, và một chỗ rò 0,25 J mỗi giây cho mỗi kelvin. Chỗ rò và tốc độ của hai phản ứng là do chúng tôi đoán, nên đồ thị của bạn có thể trông khác.
 
 :::
 
@@ -84,7 +84,7 @@ Bảng ghi lại cứ ba số đọc thì một. Chương trình đã dùng các
 **Các hạt:** trong cốc soda, tinh thể tách ra thành ion. Rồi một ion hydrogen của acid gặp một ion hydrogencarbonate, và cùng lúc nước và carbon dioxide rời đi. Trong cốc peroxide, hai phân tử peroxide biến thành hai phân tử nước và một phân tử oxygen. Men nở có một enzyme làm cho việc này nhanh. Enzyme ấy không bị dùng hết.
 
 **Kí hiệu:** soda và peroxide là những chất phản ứng hết, nên chúng quyết định độ tiến triển. Với một mol soda và một mol peroxide, các phương trình là
-$$ \ce{NaHCO3(cr) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)}, $$
+$$ \ce{NaHCO3(s) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)}, $$
 $$ \ce{H2O2(aq) -> H2O(l) + 1/2 O2(g)}. $$
 Cả hai cốc theo @eq:hea-cup, $\Delta H = -C_p\,\Delta T/\xi$.
 
@@ -120,7 +120,7 @@ $$ C_p(\text{soda}) = \qty{100}{} \times \qty{4.18}{} + \qty{15}{} = \qty{433}{J
 | Soda, của bạn, cốc thứ hai | | | |
 | Peroxide, của bạn | | | |
 
-**Số liệu của bạn loại bỏ được điều gì.** Có ba câu mà có thể bạn đã nghe, và bây giờ chúng có thể đổ.
+**Số liệu của bạn loại bỏ được điều gì.** Có ba câu mà có thể bạn đã nghe, và bây giờ có thể bị số liệu bác bỏ.
 
 - "Phản ứng nào cũng toả nhiệt." Ở cốc soda, cái dấu nói là không. Và hãy nhìn phần sau của đường cong: suốt thời gian ấy căn phòng gửi nhiệt *vào* cốc này, vậy mà nó vẫn lạnh hơn lúc đầu.
 - "Cốc soda lạnh đi chỉ vì có một muối tan ra." Bảng cho $+18{,}70$ kJ/mol với soda chỉ tan trong nước và không làm gì khác. Nếu chỉ có thế thì cốc giảm 4,1 K. Nếu bạn được $34 \pm 2$ thì việc tan chiếm hơn một nửa, và bước tạo ra khí cũng leo lên.
@@ -136,7 +136,7 @@ Hãy tự làm phần của mình trước đã.
 
 **Soda.** Theo bảng, soda với các ion hydrogen tự do cho $+31{,}35$ kJ/mol. Nhưng các ion hydrogen của bạn đang ở trên citric acid, và lấy chúng ra cũng tốn một chút. Một bài tổng quan các phép đo cho 4,07; 2,23 và $-3{,}38$ kJ/mol với ion thứ nhất, thứ hai và thứ ba [@goldberg2002, Table 7.22]. Soda của bạn cần 0,0952 mol từ 0,0521 mol acid. Vậy mỗi phân tử acid cho đi ion thứ nhất, và 83 trong 100 phân tử cho thêm ion thứ hai:
 $$ \frac{\qty{4.07}{} + \qty{0.83}{} \times \qty{2.23}{}}{\qty{1.83}{}} = \qty{3.2}{kJ/mol}. $$
-Còn một điều nữa đi theo chiều ngược lại. Khoảng 0,15 g khí ở lại trong nước, như bạn có thể tìm ra bằng một cái cân (@lab:eqp-lost-mass). Đó là 3,6 phần trăm lượng khí, và việc tan trả lại 20,29 kJ/mol, tức là bớt đi 0,7 kJ/mol. Gộp lại, ta chờ đợi
+Còn một điều nữa đi theo chiều ngược lại. Khoảng 0,15 g khí ở lại trong nước, như bạn có thể tìm ra bằng một cái cân (@lab:eqp-lost-mass). Đó là 3,6 phần trăm lượng khí, và việc tan trả lại 20,29 kJ/mol, tức là bớt đi 0,7 kJ/mol. Gộp lại, ta dự đoán
 $$ \qty{31.35}{} + \qty{3.2}{} - \qty{0.7}{} = \qty{33.9}{kJ/mol}. $$
 Các con số này là cho nhiều nước. Trong cốc của bạn, các ion chen chúc, và chúng tôi không biết điều đó làm thay đổi bao nhiêu. Chúng tôi không tìm thấy phép đo trực tiếp nào của hỗn hợp này.
 
@@ -146,7 +146,7 @@ Các con số này là cho nhiều nước. Trong cốc của bạn, các ion ch
 
 - **Cốc peroxide hầu như không ấm lên.** Chai để lâu quá, hoặc men đã chết. Hãy thêm một gam men nữa. Nếu nó lại sủi bọt thì lỗi là ở men.
 - **Sau 2 phút cốc soda vẫn còn lạnh thêm.** Soda nằm dưới đáy. Hãy khuấy, và chỉ dùng các số đọc sau số thấp nhất.
-- **Các số đọc về sau không nằm trên một đường thẳng.** Phản ứng còn đang chạy, hoặc nhiệt kế chạm vào thành cốc. Hãy đợi lâu hơn.
+- **Các số đọc về sau không nằm trên một đường thẳng.** Phản ứng còn chưa xong, hoặc nhiệt kế chạm vào thành cốc. Hãy đợi lâu hơn.
 - **Giá trị peroxide của bạn thấp đi 20 phần trăm.** Nhãn có thể sai, xem bên dưới.
 
 ## Thay đổi một điều

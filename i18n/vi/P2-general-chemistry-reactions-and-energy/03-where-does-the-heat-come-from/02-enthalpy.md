@@ -36,7 +36,7 @@ Lúc đầu hệ có thể tích $V_1$ và nội năng $U_1$, lúc cuối là $V
 
 Công là bao nhiêu? Công bằng lực nhân với quãng đường. Không khí đẩy pit-tông bằng một lực, và lực này bằng áp suất nhân với diện tích của pit-tông. Diện tích nhân với quãng đường pit-tông đi được chính là phần thể tích mà hệ có thêm, $V_2 - V_1$. Vậy hệ sinh công $p\,(V_2 - V_1)$ lên không khí. Năng lượng này rời khỏi hệ, nên nó mang dấu trừ:
 $$ w = -p\,(V_2 - V_1). $$
-Đưa vào @eq:hea-first-law rồi giải ra nhiệt:
+Thay vào @eq:hea-first-law rồi rút nhiệt ra:
 $$ q = U_2 - U_1 + p\,(V_2 - V_1). $$
 Bây giờ xếp lại các số hạng, lúc cuối trước, lúc đầu sau:
 $$ q = (U_2 + pV_2) - (U_1 + pV_1). $$
@@ -55,7 +55,7 @@ $$ q = \Delta H_\mathrm{sys}. $$ {#eq:hea-q-is-dh}
 Hãy nghĩ đến một ngọn núi. Hai con đường mòn đi từ một trạm nghỉ đến một trạm cao hơn, như trong @fig:hea-state-not-route. Một con đường lên đều đều, con đường kia vượt qua một đỉnh rồi lại đi xuống trạm. Mỗi đường làm bạn đổ mồ hôi một khác. Nhưng độ chênh cao giữa hai trạm thì như nhau, và bạn tra được trên bản đồ trước khi đi. Enthalpy giống như độ cao, còn nhiệt của một thí nghiệm làm ẩu thì giống như mồ hôi. Ở áp suất không đổi, bạn đọc được độ cao từ mồ hôi.
 
 ::: figure fig:hea-state-not-route {fig=p2-03-state-not-route width=0.8}
-Hai con đường, một độ chênh cao. Với một đại lượng như độ cao hay enthalpy, chỉ điểm đầu và điểm cuối là đáng kể. Đây là hình vẽ, không theo tỉ lệ.
+Hai con đường, một độ chênh cao. Với một đại lượng như độ cao hay enthalpy, chỉ điểm đầu và điểm cuối là quan trọng. Đây là hình vẽ, không theo tỉ lệ.
 :::
 
 Một đại lượng chỉ phụ thuộc vào trạng thái, chứ không phụ thuộc vào việc hệ đã đến đó bằng cách nào, gọi là một [hàm trạng thái]{.idx}. Thể tích là một hàm như thế, $U$ và $H_\mathrm{sys}$ cũng vậy. Nhiệt và công thì không.
@@ -63,7 +63,7 @@ Một đại lượng chỉ phụ thuộc vào trạng thái, chứ không phụ
 Công của thể tích đáng giá bao nhiêu? Ta hãy trở lại với soda.
 
 ::: example ex:hea-soda (Nâng không khí lên)
-Với \ce{NaHCO3(cr) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)}, bảng số liệu cho $\Delta H^\circ = \qty{31.35}{kJ/mol}$. Bạn lấy $n = \qty{0.200}{mol}$ soda, khoảng 17 g, ở $T = \qty{298.15}{K}$. Bao nhiêu phần của nhiệt đi vào việc nâng không khí?
+Với \ce{NaHCO3(s) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)}, bảng số liệu cho $\Delta H^\circ = \qty{31.35}{kJ/mol}$. Bạn lấy $n = \qty{0.200}{mol}$ soda, khoảng 17 g, ở $T = \qty{298.15}{K}$. Bao nhiêu phần của nhiệt đi vào việc nâng không khí?
 
 Nhiệt ở áp suất không đổi là
 $$ q = n \times \qty{31.35}{kJ/mol} = \qty{6.27}{kJ}. $$
@@ -80,7 +80,7 @@ Tám phần trăm của nhiệt đã đi vào không khí. Cũng 496 J ấy có 
 
 Gấp đôi soda thì nhận gấp đôi nhiệt. Muốn có một con số thuộc về phản ứng chứ không thuộc về cái thìa của bạn, hãy chia cho độ tiến triển $\xi$ của Chương 1:
 $$ \Delta H = \frac{\Delta H_\mathrm{sys}}{\xi}. $$ {#eq:hea-per-mole}
-Đây là [biến thiên enthalpy của phản ứng]{.idx}. Đơn vị của nó là kJ/mol, và "mol" ở đây nghĩa là một mol của phương trình đúng như bạn đã viết. Một vòng tròn nhỏ, như trong $\Delta H^\circ$, nói rằng mỗi chất ở [trạng thái chuẩn]{.idx} của nó. Với chất khí, chất lỏng hay chất rắn, đó là chất tinh khiết ở áp suất 1 bar, và chất khí được coi là khí lí tưởng. Với chất tan, đó là 1 mol/L, với các hạt không cảm thấy nhau. Các giá trị trong tập này là ở 25 °C.
+Đây là [biến thiên enthalpy của phản ứng]{.idx}. Đơn vị của nó là kJ/mol, và "mol" ở đây nghĩa là một mol của phương trình đúng như bạn đã viết. Một vòng tròn nhỏ, như trong $\Delta H^\circ$, nói rằng mỗi chất ở [trạng thái chuẩn]{.idx} của nó. Với chất khí, chất lỏng hay chất rắn, đó là chất tinh khiết ở áp suất 1 bar, và chất khí được coi là khí lí tưởng. Với chất tan, đó là 1 mol/L, và các hạt được coi như không tác dụng lên nhau. Các giá trị trong tập này là ở 25 °C.
 
 Dấu thì theo cách của nhiệt. Phản ứng thu nhiệt có $\Delta H > 0$, phản ứng toả nhiệt có $\Delta H < 0$.
 
@@ -92,11 +92,11 @@ Một mol $\ce{H2}$ và nửa mol $\ce{O2}$ nằm trên thứ nước mà chúng
 
 Từ hình này bạn đọc được ba điều.
 
-**Thể của các chất là đáng kể.** Nếu sản phẩm là hơi nước, có 241,82 kJ đi ra. Nếu là nước lỏng, có 285,83 kJ. \qty{44.01}{kJ} nằm giữa hai số ấy đi ra khi hơi nước ngưng tụ. Vậy hãy viết (g) hay (l) trong phương trình, nếu không thì con số chẳng có nghĩa gì.
+**Phải để ý đến thể của các chất.** Nếu sản phẩm là hơi nước, có 241,82 kJ đi ra. Nếu là nước lỏng, có 285,83 kJ. \qty{44.01}{kJ} nằm giữa hai số ấy đi ra khi hơi nước ngưng tụ. Vậy hãy viết (g) hay (l) trong phương trình, nếu không thì con số chẳng có nghĩa gì.
 
 **Đường về mang dấu ngược lại.** Muốn tách một mol nước lỏng, bạn phải leo đúng bậc ấy, với $+285{,}83$ kJ.
 
-**Phương trình là đáng kể.** Không có gì trong thang bảo bạn phải đốt một mol. Với $\ce{2H2 + O2 -> 2H2O}$, mọi bậc cao gấp đôi, và $\Delta H^\circ$ là $-571{,}66$ kJ/mol. Ngọn lửa thì vẫn thế.
+**Phải để ý đến phương trình.** Không có gì trong thang bảo bạn phải đốt một mol. Với $\ce{2H2 + O2 -> 2H2O}$, mọi bậc cao gấp đôi, và $\Delta H^\circ$ là $-571{,}66$ kJ/mol. Ngọn lửa thì vẫn thế.
 
 ::: pitfall pit:hea-per-mole-of-what (Mỗi mol của cái gì?)
 Một câu như "nước có $-571{,}66$ kJ/mol" thì không dùng được. Hãy ghi phương trình bên cạnh con số, kèm theo thể của các chất. Nếu bạn muốn nhiệt cho mỗi mol nước, hãy chia cho hệ số của nước.
@@ -104,12 +104,12 @@ Một câu như "nước có $-571{,}66$ kJ/mol" thì không dùng được. Hã
 
 ## Quy tắc dừng lại ở đâu {#sec:hea-where-it-stops}
 
-Quy tắc $q = \Delta H_\mathrm{sys}$ có hai điều kiện, và cả hai đều có thể không được giữ.
+Quy tắc $q = \Delta H_\mathrm{sys}$ có hai điều kiện, và điều kiện nào cũng có khi không được thoả mãn.
 
 - **Áp suất thay đổi.** Trong một bình thép đóng kín, thể tích mới là thứ không đổi. Ở đó nhiệt bằng $\Delta U$, như ở phần (a) của @fig:hea-piston-work, và bạn phải tự cộng thêm phần $pV$.
 - **Có công khác.** Trong một pin nhiên liệu, hydrogen và oxygen cũng biến thành nước, và dòng điện của chúng làm quay một động cơ. Bậc trên thang vẫn là $-285{,}83$ kJ. Nhưng một phần của nó đi ra dưới dạng công điện, nên nhiệt đi ra ít hơn.
 
-Trong cả hai trường hợp, $\Delta H^\circ$ trong bảng vẫn là nó. Chỉ có nhiệt là khác đi.
+Trong cả hai trường hợp, $\Delta H^\circ$ trong bảng vẫn như cũ. Chỉ có nhiệt là khác đi.
 
 Nhiệt độ là mối lo nhỏ hơn. Lúc đầu và lúc cuối phải có cùng một nhiệt độ, và bảng lấy 25 °C. Với nước lỏng tạo thành từ các đơn chất, $\Delta H^\circ$ ở 100 °C khác đi khoảng 2,4 kJ/mol, tính với các nhiệt dung không đổi lấy từ bảng. Như thế là chưa đến một phần trăm.
 

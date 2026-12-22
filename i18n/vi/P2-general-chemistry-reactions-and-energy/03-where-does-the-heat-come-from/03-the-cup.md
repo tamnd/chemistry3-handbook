@@ -14,9 +14,9 @@ Một nhiệt lượng kế lấy từ căn bếp, vẽ mặt cắt. Lớp khôn
 
 Mẹo ở đây là để cho hầu như không có nhiệt nào đi qua ranh giới. Hãy vẽ ranh giới quanh chất lỏng và cốc trong. Trong khoảng một phút, ta coi nhiệt đi qua ranh giới là bằng không, như với chiếc phích ở mục đầu tiên. Áp suất không đổi, nên @eq:hea-q-is-dh nói rằng enthalpy của tất cả những gì bên trong giữ nguyên.
 
-Nhưng bên trong có hai việc xảy ra. Phản ứng làm các chất thay đổi, và nhiệt độ thay đổi. Hãy nghĩ về chúng lần lượt. Đầu tiên phản ứng chạy ở nhiệt độ ban đầu, và enthalpy thay đổi $\Delta H_\mathrm{sys} = \xi\,\Delta H$. Rồi hỗn hợp đã phản ứng xong ấm lên $\Delta T$, và việc này cần $C_p\,\Delta T$. Hai khoản cộng lại bằng không:
+Nhưng bên trong có hai việc xảy ra. Phản ứng làm các chất thay đổi, và nhiệt độ thay đổi. Hãy xét lần lượt từng việc. Đầu tiên, phản ứng xảy ra ở nhiệt độ ban đầu, và enthalpy thay đổi $\Delta H_\mathrm{sys} = \xi\,\Delta H$. Rồi hỗn hợp đã phản ứng xong ấm lên $\Delta T$, và việc này cần $C_p\,\Delta T$. Hai khoản cộng lại bằng không:
 $$ \xi\,\Delta H + C_p\,\Delta T = 0. $$
-Từ đó giải ra cái duy nhất bạn muốn biết:
+Từ đó rút ra đại lượng duy nhất bạn muốn biết:
 $$ \Delta H = -\frac{C_p\,\Delta T}{\xi}. $$ {#eq:hea-cup}
 
 Dấu trừ là đúng. Khi cốc ấm lên thì $\Delta T$ dương, và phản ứng toả nhiệt. Phương pháp này có tên là **phép đo nhiệt lượng**, và chiếc bình dùng cho nó là [nhiệt lượng kế]{.idx}.
@@ -34,11 +34,11 @@ Khi toàn bộ peroxide đã phản ứng, độ tiến triển là
 $$ \xi = \frac{\qty{3.00}{g}}{\qty{34.01}{g/mol}} = \qty{0.0882}{mol}. $$
 Chất lỏng nhận nhiệt gần giống như nước, và nhiệt dung của nó là
 $$ C_p = \qty{100}{g} \times \qty{4.18}{J/(g K)} = \qty{418}{J/K}. $$
-Xoay @eq:hea-cup lại để tìm độ tăng nhiệt độ:
+Biến đổi @eq:hea-cup để tìm độ tăng nhiệt độ:
 $$ \Delta T = \frac{\xi \times \qty{94.66}{kJ/mol}}{C_p} = \qty{20.0}{K}. $$
 :::
 
-Đúng là hai mươi. Ta đã dùng bảng số liệu khi chưa nói một bảng như thế từ đâu ra. Đó là chuyện của Mục 5.
+Đúng là hai mươi. Ta đã dùng bảng số liệu khi chưa nói một bảng như thế từ đâu ra. Đó là chuyện của @sec:hea-where-numbers-come-from.
 
 Hai trăm thì không thể được, và lí do ở đây chẳng cần đến bảng nào. Còn lâu mới đến đó thì nước đã sôi, và một lọ thuốc nằm yên trong hiệu thuốc sẽ là một cái nồi hơi. Hai thì đúng cho một dung dịch 0,3 phần trăm.
 
@@ -48,7 +48,7 @@ Nhiệt của 3 g peroxide làm ấm cả 100 g chất lỏng. Vậy 100 g thu�
 
 ## Chiếc cốc bị rò {#sec:hea-leak}
 
-Bây giờ hãy nhìn đời thật, hay một thứ gần giống như thế. Ta đưa cho chương trình `coffee-cup` một chiếc cốc tự nó cũng nhận một ít nhiệt và để mất một ít ra phòng.
+Bây giờ hãy nhìn một chiếc cốc thật, hay một thứ gần giống như thế. Ta đưa cho chương trình `coffee-cup` một chiếc cốc tự nó cũng nhận một ít nhiệt và để mất một ít ra phòng.
 
 ::: simulation sim:hea-coffee-cup (Một chiếc cốc bị rò nhiệt) {sim=coffee-cup}
 Cốc chứa 100 g dung dịch của @ex:hea-peroxide, và chương trình biết $\Delta H = -94{,}66$ kJ/mol. Mỗi giây, 3 phần trăm lượng peroxide còn lại phân huỷ. Cốc và nhiệt kế cần \qty{15}{J/K}, nên $C_p$ là \qty{433}{J/K}. Cứ mỗi kelvin cao hơn nhiệt độ phòng, cốc mất 0,15 J trong một giây. Ba con số sau cùng này là do chúng tôi chọn, cho một chiếc cốc nhẹ có nắp. Sau đó chương trình đọc nhiệt kế của nó 10 s một lần, với độ tản mát 0,1 K.
@@ -60,7 +60,7 @@ Cốc chứa 100 g dung dịch của @ex:hea-peroxide, và chương trình biế
 Nhiệt độ trong cốc peroxide. **Mô phỏng** bằng `coffee-cup`: chưa có ai pha cốc này cho quyển sách. Đường đứt nét ở 39,3 °C là chỗ một chiếc cốc không rò sẽ dừng lại.
 :::
 
-Số đọc cao nhất là 38,4 °C. Độ tăng 18,4 K cho $\Delta H = -90{,}3$ kJ/mol, trong khi chương trình xuất phát từ $-94{,}66$. Sai số 5 phần trăm này chỉ nghiêng về một phía. Phản ứng còn đang chạy thì nhiệt đã bắt đầu đi ra ngoài rồi. Trong số 8,35 kJ, cuối cùng chỉ một phần còn nằm trong chất lỏng, như @fig:hea-cup-balance cho thấy.
+Số đọc cao nhất là 38,4 °C. Độ tăng 18,4 K cho $\Delta H = -90{,}3$ kJ/mol, trong khi chương trình xuất phát từ $-94{,}66$. Sai số 5 phần trăm này chỉ nghiêng về một phía. Phản ứng còn chưa xong thì nhiệt đã bắt đầu đi ra ngoài rồi. Trong số 8,35 kJ, cuối cùng chỉ một phần còn nằm trong chất lỏng, như @fig:hea-cup-balance cho thấy.
 
 ::: figure fig:hea-cup-balance {fig=p2-03-cup-balance width=0.8}
 Sau sáu phút nhiệt nằm ở đâu, lấy từ cùng lần mô phỏng ấy. Bề rộng của mỗi dòng là năng lượng của nó.
@@ -92,7 +92,7 @@ Phần trên của @fig:hea-cup-curve, và đường thẳng qua các số đọ
 - **Bản thân chiếc cốc.** 15 J/K của nó là một phần của $C_p$. Thiếu phần này thì kết quả nhỏ hơn 3,5 phần trăm. Bạn có thể đo nó. Rót \qty{100}{g} nước ở 40,0 °C vào chiếc cốc rỗng ở 20,0 °C. Nếu nước còn 39,3 °C thì nó đã cho \qty{293}{J} vào một chiếc cốc ấm lên 19,3 K, và như thế là khoảng 15 J/K.
 - **Khí ẩm.** Oxygen ra đi mang theo hơi nước, và tạo ra hơi nước ấy thì tốn nhiệt. Với 1,1 L oxygen từ cốc của ta, chúng tôi ước lượng khoảng 0,1 kJ, tức một phần trăm. Mô phỏng không có phần này, và các số đọc về sau cũng không để lộ nó.
 
-Với một nhiệt kế và một chiếc cân nhà bếp, bạn có thể trông đợi sai số từ 5 đến 15 phần trăm. Đây là ước lượng của chúng tôi từ các phần kể trên. Bài thực hành ở nhà của chương này (@lab:hea-two-cups) đem nó ra thử.
+Với một nhiệt kế và một chiếc cân nhà bếp, bạn có thể gặp sai số từ 5 đến 15 phần trăm. Đây là ước lượng của chúng tôi từ các phần kể trên. Bài thực hành ở nhà của chương này (@lab:hea-two-cups) đem nó ra thử.
 
 ## Lạnh, ấm và đóng kín {#sec:hea-three-uses}
 
@@ -101,7 +101,7 @@ Cũng phương trình ấy dùng được cho một chiếc cốc lạnh đi. B�
 ::: example ex:hea-cold-pack (Trong một túi lạnh có bao nhiêu muối?)
 Một túi có khối lượng tổng cộng 200 g và đi từ 20 °C xuống 5 °C. Trong đó phải có bao nhiêu ammonium nitrate? Đây là một bài tính trên giấy, không phải một thứ để làm. Các túi do nhà máy sản xuất, và chúng luôn được để kín.
 
-Với \ce{NH4NO3(cr) -> NH4+(aq) + NO3-(aq)}, bảng cho $\Delta H^\circ = \qty{25.69}{kJ/mol}$. Năng lượng mà muối phải lấy từ chuyển động của các hạt là
+Với \ce{NH4NO3(s) -> NH4+(aq) + NO3-(aq)}, bảng cho $\Delta H^\circ = \qty{25.69}{kJ/mol}$. Năng lượng mà muối phải lấy từ chuyển động của các hạt là
 $$ \qty{200}{g} \times \qty{4.18}{J/(g K)} \times \qty{15}{K} = \qty{12.5}{kJ}. $$
 Muốn thế cần độ tiến triển $\xi = \qty{12.5}{kJ} / \qty{25.69}{kJ/mol} = \qty{0.487}{mol}$. Với \qty{80.04}{g/mol}, khối lượng là
 $$ m = \xi \times \qty{80.04}{g/mol} = \qty{39}{g}. $$
@@ -137,4 +137,4 @@ Còn lại một khác biệt. Bom có thể tích cố định, nên nhiệt c�
 5. Trong @ex:hea-neutral, bạn dùng 100 mL mỗi dung dịch. Hỗn hợp có ấm hơn lúc nãy không?
 :::
 
-Chiếc cốc làm được việc khi phản ứng nhanh, chạy ở gần nhiệt độ phòng, và bên cạnh nó không có gì khác xảy ra. Nhiều phản ứng không qua được cuộc thử này. Carbon cháy trong quá ít không khí sinh ra hai khí cùng một lúc, carbon monoxide và carbon dioxide, và không nhiệt kế nào tách được hai phần nhiệt ấy ra. Làm sao đo một phản ứng mà bạn không thể cho chạy?
+Chiếc cốc làm được việc khi phản ứng nhanh, xảy ra ở gần nhiệt độ phòng, và bên cạnh nó không có gì khác xảy ra. Nhiều phản ứng không qua được cuộc thử này. Carbon cháy trong quá ít không khí sinh ra hai khí cùng một lúc, carbon monoxide và carbon dioxide, và không nhiệt kế nào tách được hai phần nhiệt ấy ra. Làm sao đo một phản ứng mà bạn không thể thực hiện?

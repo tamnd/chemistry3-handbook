@@ -37,15 +37,15 @@ reviewed_by: ""
 2. Nước ở chỗ này là chất lỏng, ở chỗ kia là chất khí. Đó là hai bậc, cách nhau 44,01 kJ, nên không có gì bỏ đi được. Trước hết hãy lật ngược phương trình thứ hai. Khi ấy nước lỏng đứng ở cả hai vế, và tổng là $\ce{H2(g) + 1/2 O2(g) -> H2O(g)}$ với $-285{,}83 + 44{,}01 = -241{,}82$ kJ/mol.
 3. Chúng đã đi ra từ trước, dưới dạng nhiệt, khi Hess trộn acid với nước. Acid đến với ammonia từ một bậc thấp hơn.
 4. Lấy phương trình thứ nhất, và phương trình thứ hai lật ngược rồi nhân hai: $\Delta H^\circ = -393{,}51 + 2 \times 282{,}99 = +172{,}47$ kJ/mol. Dấu là dấu cộng, nên phản ứng làm lửa nguội đi. Nó cho ra một khí có thể cháy về sau.
-5. Đường đi lên đến các nguyên tử tốn nhiều hơn, và đường đi xuống từ đó trả lại nhiều hơn, đúng bằng nhau. Cái đáng kể là tổng của hai đường, và tổng ấy không đổi.
+5. Đường đi lên đến các nguyên tử tốn nhiều hơn, và đường đi xuống từ đó trả lại nhiều hơn, đúng bằng nhau. Điều quan trọng là tổng của hai đường, và tổng ấy không đổi.
 :::
 
 ::: answer chk:formation
 1. $\ce{N2(g)}$, $\ce{Fe(s)}$ và $\ce{Br2(l)}$. Ozone, nguyên tử hydrogen rời và kim cương không phải là dạng bền của nguyên tố mình ở 25 °C, nên chúng đứng cao hơn số không.
 2. $\ce{2C(\text{graphite}) + 3H2(g) + 1/2 O2(g) -> C2H5OH(l)}$. Bên phải có một mol ethanol, và bên trái chỉ có các đơn chất.
 3. $\Delta H^\circ = -635{,}09 - 393{,}51 + 1206{,}92 = +178{,}32$ kJ/mol. Dấu là dấu cộng, nên phản ứng nhận nhiệt, và lửa phải nuôi nó suốt từ đầu đến cuối.
-4. So với khối lượng của mình, nó có nhiều oxygen hơn ethanol, nên hãy chờ ít nhiệt hơn. $\Delta H^\circ = -393{,}51 - 2 \times 285{,}83 + 238{,}66 = -726{,}51$ kJ/mol, và với 32,04 g/mol đó là 22,7 kJ/g, nằm giữa ethanol và gỗ.
-5. Bạn học sinh đã lấy chất phản ứng trừ đi sản phẩm. Dấu tố cáo điều đó: ngọn lửa toả nhiệt, nên $\Delta H^\circ$ phải âm.
+4. So với khối lượng của mình, nó có nhiều oxygen hơn ethanol, nên ta đoán nó cho ít nhiệt hơn. $\Delta H^\circ = -393{,}51 - 2 \times 285{,}83 + 238{,}66 = -726{,}51$ kJ/mol, và với 32,04 g/mol đó là 22,7 kJ/g, nằm giữa ethanol và gỗ.
+5. Bạn học sinh đã lấy chất phản ứng trừ đi sản phẩm. Chính cái dấu cho thấy điều đó: ngọn lửa toả nhiệt, nên $\Delta H^\circ$ phải âm.
 :::
 
 ::: answer chk:bonds
@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:sounds-right
 1. Điều đúng là phản ứng của ATP với nước cho ra nhiệt, và trong đó có một liên kết bị phá. Hãy nói thêm rằng phá liên kết thì tốn năng lượng. Nhiệt là phần còn lại sau khi các liên kết mới và nước quanh các ion mới đã trả cho khoản ấy.
-2. Ở cả hai phần, nhiệt đi ra khỏi nước vào ngăn đá, nên $q < 0$. Ở đây nhiệt đi qua ranh giới vì không khí lạnh hơn. Trong túi lạnh, khi nhiệt kế tụt xuống thì chưa có nhiệt nào đi ra.
+2. Ở cả hai giai đoạn, nhiệt đi ra khỏi nước vào ngăn đá, nên $q < 0$. Ở đây nhiệt đi qua ranh giới vì không khí lạnh hơn. Trong túi lạnh, khi nhiệt kế tụt xuống thì chưa có nhiệt nào đi ra.
 3. $100 \times 4{,}18 \times 13 = 5430$ J. Đó là 65 ô vuông nhỏ: nhiều nhiệt hơn A và ít hơn B.
 4. Phương trình là phản ứng tạo thành nước viết ngược lại, nên dấu đổi: $+285{,}83$ kJ/mol. Một phép thử nhanh: nếu tách nước mà ra nhiệt, thì nước đã là một thứ nhiên liệu.
 :::
@@ -215,7 +215,7 @@ Bạn đã đoán mười que, hay năm mươi? Phần lớn chênh lệch đế
 :::
 
 ::: answer exr:hea-strong-and-burns
-1. $\ce{2CO(g) + O2(g) -> 2CO2(g)}$. 2. Lên 2651,08, xuống 3217,06, nên $\Delta H^\circ = -565{,}98$ kJ/mol. 3. 113 kJ. 4. Cái đáng kể là các liên kết mới trả bao nhiêu, chứ không chỉ các liên kết cũ tốn bao nhiêu.
+1. $\ce{2CO(g) + O2(g) -> 2CO2(g)}$. 2. Lên 2651,08, xuống 3217,06, nên $\Delta H^\circ = -565{,}98$ kJ/mol. 3. 113 kJ. 4. Điều quan trọng là các liên kết mới trả bao nhiêu, chứ không chỉ các liên kết cũ tốn bao nhiêu.
 :::
 
 ::: solution exr:hea-strong-and-burns
@@ -233,7 +233,7 @@ Bạn đã đoán mười que, hay năm mươi? Phần lớn chênh lệch đế
 1. Trong một dung dịch đặc, mỗi ion có ít nước hơn, và quanh nó có nhiều ion trái dấu hơn. Các ion không bị tách ra xa nhau như trong nhiều nước. Vậy việc tách tốn ít hơn, và nước quay về phía chúng cũng trả ít hơn. Tổng của hai phần có thể nghiêng về bên nào cũng được, và chỉ phép đo mới cho biết là nó nhận ít nhiệt hơn.
 2. Có 90,0 g nước, tức 4,996 mol, và 0,1249 mol muối. Mỗi đơn vị muối có 40,0 phân tử nước. Đồ thị cho 24,0 kJ/mol. Vậy muối nhận $0{,}1249 \times 24{,}0 = 3{,}00$ kJ, và độ giảm là $3000/418 = 7{,}2$ K. Chúng tôi vẫn giữ 4,18 J/(g K) cho dung dịch. Đó là một điều nữa mà nhà sản xuất sẽ phải đo.
 3. Ở đây 161 g nước là 8,94 mol và 39 g muối là 0,487 mol, tức 18,3 cho mỗi đơn vị. Giữa hai điểm ở 15 và 20, bạn đọc được khoảng 22,4 kJ/mol. Đó là 87 phần trăm của 25,69, nên túi giảm khoảng 13 K chứ không phải 15 K. Nhà sản xuất cần nhiều muối hơn, khoảng 46 g. (Thêm muối thì mỗi đơn vị lại có ít nước hơn, nhưng nhiệt chỉ giảm xuống khoảng 22 kJ/mol.)
-4. Điểm ở 15. Nó có 22,1 kJ/mol. Các điểm ở 12 và 20 cùng những điểm bên cạnh khiến bạn chờ đợi khoảng 21,8. Chúng tôi đã xem trang ấy hai lần. Ở đó ghi $-82{,}080$ kcal/mol, còn $-82{,}180$ thì rất khớp, nên có thể một chữ số đã bị in sai. Đó là một phỏng đoán. Đừng dời điểm ấy đi. Hãy báo cáo nó đúng như nó có, nói rằng nó không khớp, và đừng xây gì trên nó.
+4. Điểm ở 15. Nó có 22,1 kJ/mol. Các điểm ở 12 và 20 cùng những điểm bên cạnh cho thấy giá trị ở đó phải vào khoảng 21,8. Chúng tôi đã xem trang ấy hai lần. Ở đó ghi $-82{,}080$ kcal/mol, còn $-82{,}180$ thì rất khớp, nên có thể một chữ số đã bị in sai. Đó là một phỏng đoán. Đừng dời điểm ấy đi. Hãy báo cáo nó đúng như nó có, nói rằng nó không khớp, và đừng xây gì trên nó.
 :::
 
 ::: answer exr:hea-new-row
@@ -246,7 +246,7 @@ Bạn đã đoán mười que, hay năm mươi? Phần lớn chênh lệch đế
 3. Giải @eq:hea-formation cho dòng còn thiếu:
 $$ \Delta_\mathrm{f}H^\circ = 7 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{3226.92}{} = \qty{-385.14}{kJ/mol}. $$
 Sai số của tổng là sai số của nhiệt, 0,32 kJ/mol. Đó là một phần vạn của nhiệt đốt cháy, nhưng đã là tám phần vạn của dòng mới.
-4. $26{,}4284 \times 1{,}000165 \times 122{,}12 = 3227{,}97$, nên $\Delta U = -3227{,}97$ kJ/mol. Khí đi từ 7,5 mol xuống 7 mol, nên $p\,\Delta V = -0{,}5\,RT = -1{,}24$ kJ/mol, và $\Delta H = -3229{,}21$ kJ/mol. Như thế là lệch 2,29 kJ/mol hay 0,07 phần trăm, gấp bảy lần sai số của ông. Chiếc bom chứa oxygen ở khoảng 30 atmosphere và một ít nước, chứ không phải mỗi khí ở 1 atmosphere. Ở áp suất này các khí cảm thấy nhau, và một ít carbon dioxide tan vào nước. Jessup đã hiệu chỉnh tất cả những điều đó.
+4. $26{,}4284 \times 1{,}000165 \times 122{,}12 = 3227{,}97$, nên $\Delta U = -3227{,}97$ kJ/mol. Khí đi từ 7,5 mol xuống 7 mol, nên $p\,\Delta V = -0{,}5\,RT = -1{,}24$ kJ/mol, và $\Delta H = -3229{,}21$ kJ/mol. Như thế là lệch 2,29 kJ/mol hay 0,07 phần trăm, gấp bảy lần sai số của ông. Chiếc bom chứa oxygen ở khoảng 30 atmosphere và một ít nước, chứ không phải mỗi khí ở 1 atmosphere. Ở áp suất này các phân tử khí tác dụng lên nhau, và một ít carbon dioxide tan vào nước. Jessup đã hiệu chỉnh tất cả những điều đó.
 :::
 
 ::: answer exr:hea-slow-reaction
@@ -266,11 +266,11 @@ $$ t = \frac{1}{\lambda} \ln\frac{k}{k - \lambda} = -\frac{1}{\lambda} \ln\left(
 Đừng đọc đường cong về sau ở lúc trộn. Hãy đọc nó ở thời điểm $1/k$, khi 63 phần trăm lượng chất đã phản ứng. Với cốc peroxide, đó là 33 s, và công thức đầy đủ cho 33,5 s. Bạn thấy được lí do: tính trung bình, nhiệt đã đi vào cốc ở thời điểm này.
 5. Cộng dồn phần 1 từ 0 đến $t$: $C_p\,\theta(t) = C_p\,\theta_0\,(1 - e^{-kt}) - K \int_0^t \theta\,\mathrm{d}t'$. Sau phản ứng, $e^{-kt}$ đã tắt, và
 $$ \theta_0 = \theta(t) + \lambda \int_0^t \theta\,\mathrm{d}t'. $$
-Vậy hãy lấy một số đọc về sau, và cộng thêm $\lambda$ lần diện tích. Bạn tìm $\lambda$ từ độ dốc của các số đọc về sau, tức độ dốc của $\ln\theta$. Cách này không hỏi phản ứng chạy theo thời gian ra sao, chỉ cần nó đã xong.
+Vậy hãy lấy một số đọc về sau, và cộng thêm $\lambda$ lần diện tích. Bạn tìm $\lambda$ từ độ dốc của các số đọc về sau, tức độ dốc của $\ln\theta$. Cách này không cần biết phản ứng diễn ra theo thời gian ra sao, chỉ cần nó đã xong.
 :::
 
 ::: answer exr:hea-how-good-a-lid
-1. Sau 150 s, với 0,949 của $\theta_0$. 2. $x$ nhiều nhất là 0,00155. 3. Tốt hơn khoảng 7,4 lần. Hoặc cho phản ứng chạy nhanh hơn đúng chừng ấy lần.
+1. Sau 150 s, với 0,949 của $\theta_0$. 2. $x$ nhiều nhất là 0,00155. 3. Tốt hơn khoảng 7,4 lần. Hoặc cho phản ứng xảy ra nhanh hơn đúng chừng ấy lần.
 :::
 
 ::: hint exr:hea-how-good-a-lid
@@ -306,16 +306,16 @@ Hãy viết $\Delta H^\circ + C_p\,\Delta T = 0$, trong đó $C_p$ thuộc về 
 :::
 
 ::: hint exr:hea-rossini-joule
-Với mỗi sai lầm, hãy hỏi nó đi vào chỗ nào: vào lần chạy với dây đốt điện, vào lần chạy với ngọn lửa, hay vào cả hai. Nếu nó đi vào cả hai theo cùng một cách, hãy nhìn thương số. Với phần 4, hãy nhớ rằng một sai số nhỏ của vôn đi vào hai lần.
+Với mỗi sai lầm, hãy hỏi nó đi vào chỗ nào: vào lần đo với dây đốt điện, vào lần đo với ngọn lửa, hay vào cả hai. Nếu nó đi vào cả hai theo cùng một cách, hãy nhìn thương số. Với phần 4, hãy nhớ rằng một sai số nhỏ của vôn đi vào hai lần.
 :::
 
 ::: solution exr:hea-rossini-joule
 1. $E = 0{,}969952 \times 57{,}6717 \times 780{,}000 = 43\,632$ J. Chia cho 2,77626 K, đó là 15 716 J/K.
 2. Nhiệt dung là $E/\Delta T_1$, nên ngọn lửa đã cho
 $$ q = E\,\frac{\Delta T_2}{\Delta T_1}. $$
-Hệ số 1,001 có mặt cả trên lẫn dưới vạch phân số, và nó mất đi. Sai số bằng không. Ông cũng không cần biết nhiệt dung của nước hay của thùng. Điều còn lại là thùng phải giống nhau ở cả hai lần chạy. (Các phép hiệu chỉnh của ông cho vài gam nước nhiều hơn hay ít hơn thì có cần nhiệt dung của nước. Nhưng chúng nhỏ, và một sai số nhỏ của một số nhỏ thì vô hại.)
+Hệ số 1,001 có mặt cả trên lẫn dưới vạch phân số, và nó mất đi. Sai số bằng không. Ông cũng không cần biết nhiệt dung của nước hay của thùng. Điều còn lại là thùng phải giống nhau ở cả hai lần đo. (Các phép hiệu chỉnh của ông cho vài gam nước nhiều hơn hay ít hơn thì có cần nhiệt dung của nước. Nhưng chúng nhỏ, và một sai số nhỏ của một số nhỏ thì vô hại.)
 3. $1{,}00033^2/1{,}000495 = 1{,}000660/1{,}000495 = 1{,}000165$.
 4. $285\,775 \times (1{,}0004 - 1{,}000165) = 285\,775 \times 0{,}000235 = 67$ J/mol. Vôn đi vào ở dạng bình phương, nên chỉ cần một nửa của 0,0235 phần trăm, tức 0,012 phần trăm. Đó là một pin 1,0183 V bị sai 0,12 mV.
-5. $n = (55/5)^2 = 121$. Không. Lần chạy nào cũng có cùng hệ số ấy bên trong, nên tất cả cùng dịch đi, và độ tản mát không thấy được. Bạn chỉ tìm ra một sai số như thế bằng một phương pháp khác, ở đây là bằng phép đo ampe và ôm tốt hơn.
-6. Lượng chất lấy từ nước đã cân. Nếu cân thừa 0,01 phần trăm nước, nhiệt cho một mol sẽ nhỏ đi 0,01 phần trăm, tức 29 J/mol. Tia lửa điện làm nó lớn thêm $1/0{,}1587 = 6{,}3$ J/mol. Cả hai giống nhau ở mọi lần chạy, và không phép lặp nào cho thấy chúng. Que khuấy thay đổi từ ngày này sang ngày khác, nên nó là một phần của độ tản mát, và trung bình của nhiều lần chạy làm nó nhỏ đi. (Nước trong thùng cũng được cân, trong các lần chạy với dây đốt điện và với ngọn lửa. Ở đó một chiếc cân sai tác động như nhau lên cả hai, giống như nhiệt kế.)
+5. $n = (55/5)^2 = 121$. Không. Lần đo nào cũng có cùng hệ số ấy bên trong, nên tất cả cùng dịch đi, và độ tản mát không thấy được. Bạn chỉ tìm ra một sai số như thế bằng một phương pháp khác, ở đây là bằng phép đo ampe và ôm tốt hơn.
+6. Lượng chất lấy từ nước đã cân. Nếu cân thừa 0,01 phần trăm nước, nhiệt cho một mol sẽ nhỏ đi 0,01 phần trăm, tức 29 J/mol. Tia lửa điện làm nó lớn thêm $1/0{,}1587 = 6{,}3$ J/mol. Cả hai giống nhau ở mọi lần đo, và không phép lặp nào cho thấy chúng. Que khuấy thay đổi từ ngày này sang ngày khác, nên nó là một phần của độ tản mát, và trung bình của nhiều lần đo làm nó nhỏ đi. (Nước trong thùng cũng được cân, trong các lần đo với dây đốt điện và với ngọn lửa. Ở đó một chiếc cân sai tác động như nhau lên cả hai, giống như nhiệt kế.)
 :::

@@ -11,7 +11,7 @@ Hãy nhìn lại một phương trình, phương trình của ngọn lửa bếp
 Vậy trên con đường giữa hai vế bất kì có một trạm không bao giờ sai. Hãy tháo rời mọi thứ thành đơn chất: carbon ở dạng graphite, hydrogen và oxygen ở thể khí. Rồi lắp các chất mới từ chúng. @fig:hea-formation-route làm việc này cho ngọn lửa. Ở giữa đường không thừa thứ gì và cũng không thiếu thứ gì, vì phương trình đã cân bằng.
 
 ::: figure fig:hea-formation-route {fig=p2-03-formation-route width=1}
-Hai con đường từ methane đến những gì bay ra khỏi ngọn lửa của nó. Đường phía trên đi qua các đơn chất. Một nguyên tử carbon ở đây thay cho graphite, vốn là một chất rắn trải dài không có điểm dừng. Đây là con đường của sổ sách: không ngọn lửa nào chạy như vậy.
+Hai con đường từ methane đến những gì bay ra khỏi ngọn lửa của nó. Đường phía trên đi qua các đơn chất. Một nguyên tử carbon ở đây thay cho graphite, vốn là một chất rắn trải dài không có điểm dừng. Đây chỉ là con đường trên giấy: không ngọn lửa nào cháy theo lối ấy.
 :::
 
 Đường phía trên cần hai con số, mỗi mũi tên một số. Và cái lợi nằm ở đây. Tháo methane thành các đơn chất là việc ngược lại của việc tạo ra nó từ các đơn chất. Vậy với mỗi chất bạn chỉ cần một con số: biến thiên enthalpy khi nó hình thành từ các đơn chất. Đo một lần, ghi vào bảng, và mọi phản ứng có chất ấy đều dùng được.
@@ -31,7 +31,7 @@ Một đơn chất tạo ra từ chính nó thì chẳng có gì xảy ra. Vì v
 Bây giờ ta biến con đường ấy thành một công thức. Chương 1 đã gán cho mỗi chất J một số $\nu_\mathrm{J}$ trong phương trình: dương với chất hình thành, âm với chất bị dùng hết.
 
 ::: derivation der:hea-formation (Tính một phản ứng từ các giá trị trong bảng) {lean="none: một tổng gồm hai phần, còn phần vật lí nằm trong định luật Hess"}
-Cho phương trình chạy một lần, với một mol.
+Cho phản ứng xảy ra với độ tiến triển một mol.
 
 *Bước thứ nhất, đi xuống các đơn chất.* Một chất phản ứng J có $\nu_\mathrm{J}$ âm, và có $-\nu_\mathrm{J}$ mol của nó bị tháo rời. Tạo ra một mol thì cần $\Delta_\mathrm{f}H^\circ_\mathrm{J}$. Tháo nó ra thì dấu ngược lại. Vậy bước này có
 $$ \Delta H^\circ_1 = \sum_\text{chất phản ứng} (-\nu_\mathrm{J})\,(-\Delta_\mathrm{f}H^\circ_\mathrm{J}) = \sum_\text{chất phản ứng} \nu_\mathrm{J}\,\Delta_\mathrm{f}H^\circ_\mathrm{J}. $$
@@ -66,16 +66,16 @@ Hai mươi enthalpy tạo thành ở 25 °C [@wagman1968]. Vài chất quen thu�
 Ethyne là khí của đèn hàn. Khi nó cháy, carbon và hydrogen của nó cho đúng những gì chúng sẽ cho nếu là đơn chất, và 227 kJ mà ai đó đã bỏ vào lúc điều chế nó cũng ra theo, cộng thêm lên trên. Đó là một lí do khiến ngọn lửa của nó nóng đến thế.
 
 ::: pitfall pit:hea-above-zero (Nằm trên số không không có nghĩa là tự phân huỷ)
-Kim cương nằm trên graphite, vậy mà chưa chiếc nhẫn nào xám đi. Cái bảng cho biết các đơn chất nằm thấp hơn bao xa. Nó không cho biết một chất đi đến đó nhanh thế nào, hay có đi đến đó không. Cũng vậy, nằm thấp không làm cho một chất trở nên trơ: ethanol nằm ở $-278$ kJ/mol mà vẫn cháy tốt, vì carbon dioxide và nước còn nằm thấp hơn nữa.
+Kim cương nằm trên graphite, vậy mà nó vẫn là kim cương. Cái bảng cho biết các đơn chất nằm thấp hơn bao xa. Nó không cho biết một chất đi đến đó nhanh thế nào, hay có đi đến đó không. Cũng vậy, nằm thấp không làm cho một chất trở nên trơ: ethanol nằm ở $-278$ kJ/mol mà vẫn cháy tốt, vì carbon dioxide và nước còn nằm thấp hơn nữa.
 :::
 
 ## Các con số đến từ đâu {#sec:hea-where-numbers-come-from}
 
 Trong một nhiệt lượng kế ở 25 °C, graphite và hydrogen không biến thành methane. Vậy phải tìm con số $-74{,}81$ theo chiều ngược lại. Bạn đốt methane, đo nhiệt, rồi giải @eq:hea-formation để tìm con số duy nhất chưa biết. Thế thì ví dụ ngọn lửa bếp ga của ta đã đi một vòng tròn: ta lấy ra đúng cái mà ai đó đã bỏ vào.
 
-Cái lợi đến với những phản ứng chưa ai đo. Một bảng có 100 chất thì có 100 con số, và với các chất ấy ta viết được hàng nghìn phương trình đã cân bằng. Bao nhiêu nhiệt đo được từ thời Hess đến nay đã mua về cho ta điều này. Đằng sau mỗi hàng là một chuỗi phép đo. Những người làm ra bảng của ta đã quay về các bài báo gốc và dùng cùng những giá trị phụ trợ trong mọi chuỗi [@wagman1968, Introduction]. Nhờ vậy một tổng không phụ thuộc vào con đường bạn đi trong bảng.
+Cái lợi đến với những phản ứng chưa ai đo. Một bảng có 100 chất thì có 100 con số, và với các chất ấy ta viết được hàng nghìn phương trình đã cân bằng. Mọi phép đo nhiệt từ thời Hess đến nay đã đem lại cho ta điều đó. Đằng sau mỗi hàng là một chuỗi phép đo. Những người làm ra bảng của ta đã quay về các bài báo gốc và dùng cùng những giá trị phụ trợ trong mọi chuỗi [@wagman1968, Introduction]. Nhờ vậy một tổng không phụ thuộc vào con đường bạn đi trong bảng.
 
-Nhưng họ đã cố ý làm cho nó như thế, nên đây không phải là một phép thử. Muốn thử, bạn cần một con số đến từ một loại dụng cụ khác. @sec:ele-two-tables so các nhiệt với một vôn kế, và chúng khớp nhau.
+Nhưng họ đã cố ý làm cho nó như thế, nên đây không phải là một phép thử. Muốn thử, bạn cần một con số đến từ một loại dụng cụ khác. @sec:ele-two-tables đem các giá trị nhiệt so với một vôn kế, và chúng khớp nhau.
 
 Một chuỗi phép đo cũng truyền cả sai số của nó đi. Bảng không cho độ không đảm bảo của từng giá trị. Nó nói rằng độ không đảm bảo tổng cộng thường nằm giữa 2 và 20 đơn vị của chữ số cuối. Bảng in theo kilôcalo, với $-17{,}88$ kcal/mol cho methane, và ở đó một đơn vị là 0,01 kcal, tức 0,042 kJ. Vậy con số $-74{,}81$ của ta có độ không đảm bảo vào khoảng 0,08 đến 0,8 kJ/mol. Và nếu bạn cần chữ số cuối, đừng trộn hàng của hai bảng khác nhau trong một tổng.
 
