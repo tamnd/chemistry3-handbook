@@ -62,7 +62,7 @@ The program puts a few molecules of vitamin C and the iodide that belongs to the
 The clock with 20 molecules of vitamin C, one run with random events. After 60 s seven are left. This box switches at 97.5 s, the glass at 122 s.
 :::
 
-Over 2,000 runs, the boxes with 20 molecules need 125 s on the average, and the standard deviation is 28 s. Now make the box larger. With 1,280 molecules the standard deviation is 3.4 s, as in @fig:fas-spread-of-the-switch. Four times as many molecules make the spread half as large.
+Over 2,000 runs, the boxes with 20 molecules need 125 s on the average, and the standard deviation is 28 s. The mean is a little longer than the 122 s of the glass, because an ion cannot meet itself: the 42 iodide ions of the box have $42 \times 41$ partners to meet and not $42 \times 42$. Now make the box larger. With 1,280 molecules the standard deviation is 3.4 s, as in @fig:fas-spread-of-the-switch. Four times as many molecules make the spread half as large.
 
 ::: figure fig:fas-spread-of-the-switch {fig=p2-06-spread-of-the-switch width=0.8}
 The larger the box, the sharper its clock. The points show the spread (one standard deviation) of 2,000 simulated runs: 53 s with 5 molecules of vitamin C, 3.4 s with 1,280.
@@ -89,7 +89,11 @@ At the beginning you voted on what goes on during two silent minutes. Now you ca
 3. Give a range and not only a time. The scatter of your glasses says how wide it is.
 4. Stay inside the amounts that you have tried.
 
-One question is still open, and you can work on it. The law of 2019 and the law of 2025 are two ideas about the slow step. @fig:fas-two-clock-models shows a test that keeps them apart: take half the peroxide. One law says that the wait stays. The other says that it doubles. Two cups and a stopwatch can rule out one of them for your glass.
+One question is still open, and you can work on it. In 2019 the order in iodide was two, and in 2025 it was one. One mechanism can give both [@alsaleh2025]. The $\ce{HOI}$ from the first meeting has two ways out. It can meet an iodide ion and become iodine, or it can meet another peroxide molecule and go back to iodide. Let $k_2$ belong to the meeting that makes $\ce{HOI}$, $k_3$ to the way forward and $k_4$ to the way back. Of all the $\ce{HOI}$, the part that goes forward is $k_3[\ce{I-}]/(k_3[\ce{I-}] + k_4[\ce{H2O2}])$, so
+$$ r = k_2\,[\ce{I-}]\,[\ce{H2O2}] \times \frac{k_3\,[\ce{I-}]}{k_3\,[\ce{I-}] + k_4\,[\ce{H2O2}]}. $$
+If the way back is rare, the fraction is 1, and the law has the order one in iodide and one in peroxide. If there is so much peroxide that nearly everything goes back, the lower line is $k_4[\ce{H2O2}]$. The peroxide cancels, and $r = (k_2k_3/k_4)\,[\ce{I-}]^2$ is left. That is the form of the law of 2019.
+
+The form fits, and the numbers still do not: some mixtures of the two papers are alike, and the laws give them different times. So on which side does your glass stand? @fig:fas-two-clock-models shows a test that keeps the two laws apart: take half the peroxide. One law says that the wait stays. The other says that it doubles. Two cups and a stopwatch can rule out one of them for your glass.
 
 ::: figure fig:fas-two-clock-models {fig=p2-06-two-clock-models width=0.8}
 Two models of the clock and one test. With half the peroxide, the model of 2019 keeps its 480 s [@kerr2019]; that of 2025 goes from 149 s to 300 s [@alsaleh2025]. Computed for glass 1 of the home lab at 22 °C, with an assumed activation energy of 56 kJ/mol for the slow step.

@@ -115,7 +115,7 @@ About 1.2 days.
 :::
 
 ::: solution exr:fas-factor-for-ten
-Put $E_\mathrm{a} = 60{,}000$ J/mol into @eq:fas-arrhenius-two-point, once with 298.15 and 308.15 K and once with 363.15 and 373.15 K. The logarithms are 0.785 and 0.533. In the warm case the same ten degrees change $1/T$ less. In the picture of the meetings: at 90 °C more of them are strong enough already, so there is less to gain.
+Put $E_\mathrm{a} = 60{,}000$ J/mol into @eq:fas-arrhenius-two-point, once with 298.15 and 308.15 K and once with 363.15 and 373.15 K. The logarithms are 0.785 and 0.533. In the warm case the same ten degrees change $1/T$ less. In the picture of the meetings: at 25 °C the barrier is 24 times $RT$, and at 90 °C it is 20 times. It stands less far out in the tail, and there ten degrees change less. Even at 90 °C only two meetings in a billion have 60 kJ/mol.
 :::
 
 ::: answer exr:fas-order-in-vitamin-c
@@ -223,7 +223,7 @@ Write $\ln t_\mathrm{s} = \ln(c_0 - b_0) - \ln r$. The slope against $\ln c_0$ i
 ::: solution exr:fas-log-graph-trap
 1. The rate $r$ does not depend on $c_0$, so the slope is $c_0/(c_0 - b_0)$. For $b_0/c_0 = 0.1$ it is 1.11. You would conclude that $c_0/t_\mathrm{s}$ falls when there is more vitamin C, an order of $-0.11$. No such order exists here. A graph on normal axes does not have this trap: it is a line, and it meets the axis at $b_0$.
 2. Now $\ln t_\mathrm{s} = \ln(c_0 - \beta m_0) - 2 \ln m_0 - \ln k_\mathrm{s}$. The derivative against $\ln m_0$ is $-\beta m_0/(c_0 - \beta m_0) - 2$. So the line is steeper than the order two would make it.
-3. We need $b_0/(c_0 - b_0) = 0.30$, so $b_0 = 0.30\,c_0/1.30 = 0.75$ mmol/L with $c_0 = 3.26$. The line in @fig:fas-time-against-vitamin-c gives $0.2 \pm 0.2$, almost three errors away. With $b_0 = 0.2$ the slope is $-2.07$. This explains a part of the 0.3, and the rest stays open.
+3. We need $b_0/(c_0 - b_0) = 0.30$, so $b_0 = 0.30\,c_0/1.30 = 0.75$ mmol/L with $c_0 = 3.26$. The line in @fig:fas-time-against-vitamin-c gives $0.2 \pm 0.2$, almost three errors away. With $b_0 = 0.2$ the slope is $-2.07$. This explains a part of the 0.3. The notes of the chapter have two other values, 1.1 and 1.4 mmol/L, from the paper of 2025 and from the recipe of the bottle. They would give $-2.5$ and $-2.7$, more than was measured. So the question stays open.
 :::
 
 ::: answer exr:fas-euler

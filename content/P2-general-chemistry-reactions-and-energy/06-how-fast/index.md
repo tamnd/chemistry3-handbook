@@ -10,7 +10,7 @@ Two glasses stand on a table. One holds vitamin C and a little iodine in water. 
 
 Nothing happens. After a minute there is still nothing, and you begin to think that you made a mistake. Then the whole glass turns dark blue, from one second to the next.
 
-In 2019 three authors at a school of mathematics mixed the same amounts twice. The stopwatch stopped at 117 s and at 122 s [@kerr2019, Table 1]. So the wait is not an accident. Something in the glass keeps the time, and it keeps it to a few percent.
+In 2019 three authors at a school of mathematics mixed the same amounts twice. The stopwatch stopped at 117 s and at 122 s [@kerr2019, Table 1]. So the wait is not an accident. Something in the glass keeps the time, and in this pair it kept it to a few percent.
 
 What goes on in the glass during these two minutes? Take a vote, with yourself if you must:
 

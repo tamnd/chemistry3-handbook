@@ -10,7 +10,7 @@ $$
 $$
 :::
 
-Two molecules of gas become five, so the pressure in the closed vessel rises. A gauge follows it. From each reading the authors computed how much $\ce{N2O5}$ was left. They gave it as a pressure, the pressure that this gas has when it fills the vessel with nothing else in it. Here are six of the 16 readings of their run 26. The unit is the millimetre of mercury: \qty{1}{mmHg} is 133.322 Pa.
+Two molecules of gas become five, so the pressure in the closed vessel rises. A gauge follows it. From each reading the authors computed how much $\ce{N2O5}$ was left (Section 6.4 shows why this takes some care). They gave it as a pressure, the pressure that this gas has when it fills the vessel with nothing else in it. Here are six of the 16 readings of their run 26. The unit is the millimetre of mercury: \qty{1}{mmHg} is 133.322 Pa.
 
 | Time, min | 3 | 6 | 9 | 12 | 22 | 30 |
 | --- | --- | --- | --- | --- | --- | --- |
