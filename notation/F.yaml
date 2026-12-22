@@ -678,6 +678,12 @@ symbols:
     concept: ""
     volume: F3/13-the-constants
     local: true
+  - latex: R
+    macro: ""
+    meaning: number of heavy atoms for each light atom
+    concept: ""
+    volume: F3/12-atomic-weights
+    local: true
   - latex: \delta
     macro: ""
     meaning: isotope delta

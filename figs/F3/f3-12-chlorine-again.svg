@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="153.09pt" viewBox="0 0 377.76 153.09">
 <!-- figure f3-12-chlorine-again from figs/F3/f3-12-chlorine-again.py, function chlorine_again; fig:awt-chlorine-again -->
-<metadata id="m3-figure">{"name": "f3-12-chlorine-again", "source": "figs/F3/f3-12-chlorine-again.py", "function": "chlorine_again", "labels": ["fig:awt-chlorine-again"], "sha256": "5dd46d0019c654981907049496fe9956bf995cd3f96a8ef7693d30f667045455", "kind": "graph", "alt": "An axis of mass from 34.6 to 37.4 u. A tall bar with 76 atoms stands at 34.97 and a short one with 24 atoms at 36.97. A broken line marks the middle between them, 35.97. A full line marks the mean of all 100 atoms, 35.45, which is much nearer to the tall bar."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-chlorine-again", "source": "figs/F3/f3-12-chlorine-again.py", "function": "chlorine_again", "labels": ["fig:awt-chlorine-again"], "sha256": "fbd3eab7d685c3c912aa944e504a77e51b5031a8ad7b3f3347cb2867fc17cd9f", "kind": "graph", "alt": "An axis of mass from 34.6 to 37.4 u. A tall bar with 76 atoms stands at 34.97 and a short one with 24 atoms at 36.97. A broken line marks the middle between them, 35.97. A full line marks the mean of all 100 atoms, 35.45, which is much nearer to the tall bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

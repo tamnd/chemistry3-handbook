@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.28pt" height="167.77pt" viewBox="0 0 375.28 167.77">
 <!-- figure f3-12-one-in-6400 from figs/F3/f3-12-one-in-6400.py, function one_in_6400; fig:awt-one-in-6400 -->
-<metadata id="m3-figure">{"name": "f3-12-one-in-6400", "source": "figs/F3/f3-12-one-in-6400.py", "function": "one_in_6400", "labels": ["fig:awt-one-in-6400"], "sha256": "c4f1c30028a0c47e50ebbab732ac2ae01a095b3363e4860c0aa9e5956edeb3cf", "kind": "particles", "alt": "A field of 128 by 50 tiny squares, 6400 in all. Each stands for one hydrogen atom of the sea. A single square is coloured, with an arrow and the words one heavy atom."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-one-in-6400", "source": "figs/F3/f3-12-one-in-6400.py", "function": "one_in_6400", "labels": ["fig:awt-one-in-6400"], "sha256": "f8e000bf2a8477291afabaa0f33c09ec145a3b4f4b908bcf5c79ea19b4bc82cc", "kind": "particles", "alt": "A field of 128 by 50 tiny squares, 6400 in all. Each stands for one hydrogen atom of the sea. A single square is coloured, with an arrow and the words one heavy atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
