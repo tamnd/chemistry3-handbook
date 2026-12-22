@@ -6,6 +6,8 @@ from _p2_11 import COPPER, ZINC, plate
 
 from chb.figlib import BACK, FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 CARD = "#CDB98F"
 RED = "#C8102E"
 CELLS = 4                                  # the lamp needs about 1.7 V, and each cell gives a little more than 0.6 V

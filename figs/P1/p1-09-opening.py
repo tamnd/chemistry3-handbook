@@ -6,6 +6,8 @@ from _p1_09 import COPPER, SALT, tint
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 CANDLE = "#EBD9A6"
 DEEP = 0.42                                            # the board is seen a little from above
 

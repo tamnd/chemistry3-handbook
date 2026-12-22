@@ -6,6 +6,8 @@ from _p1_02 import ATOM, FACE
 from chb.figlib import FULL, figure
 from chb.figlib import elements as el
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 COUNT = {"C": 6, "H": 12, "O": 6}
 BRINGS = {e: n * ATOM[e] for e, n in COUNT.items()}
 assert f"{sum(BRINGS.values()):.3f}" == "180.156"

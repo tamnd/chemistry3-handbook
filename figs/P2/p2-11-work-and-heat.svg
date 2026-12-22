@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.31pt" height="136.08pt" viewBox="0 0 379.31 136.08">
 <!-- figure p2-11-work-and-heat from figs/P2/p2-11-work-and-heat.py, function work_and_heat; fig:ele-work-and-heat -->
-<metadata id="m3-figure">{"name": "p2-11-work-and-heat", "source": "figs/P2/p2-11-work-and-heat.py", "function": "work_and_heat", "labels": ["fig:ele-work-and-heat"], "sha256": "72ce28f6ccd086be8656201d74ba9f0b6cb51e39d9b30bf1372251aa4895fbc4", "kind": "drawing", "alt": "Left: a beaker of blue copper sulfate with grey zinc powder at the bottom and three wavy arrows of heat. Below it a bar for 218.7 kilojoules, all of it heat. Right: a cell of zinc and copper that drives a motor, and the motor lifts a weight. Below it a bar of the same length: 212.5 kilojoules of work and 6.1 kilojoules of heat."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-work-and-heat", "source": "figs/P2/p2-11-work-and-heat.py", "function": "work_and_heat", "labels": ["fig:ele-work-and-heat"], "sha256": "2d3b2626dcb840215a1226fbec83a2b2b63745559f53f31184bfb904a3658911", "kind": "drawing", "alt": "Left: a beaker of blue copper sulfate with grey zinc powder at the bottom and three wavy arrows of heat. Below it a bar for 218.7 kilojoules, all of it heat. Right: a cell of zinc and copper that drives a motor, and the motor lifts a weight. Below it a bar of the same length: 212.5 kilojoules of work and 6.1 kilojoules of heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

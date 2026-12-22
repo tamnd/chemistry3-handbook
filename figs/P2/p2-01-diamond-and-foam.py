@@ -7,6 +7,8 @@ from _p2_01 import CO2, MARK, tumbler
 from chb.figlib import BACK, FULL, figure, tint
 from chb.figlib import chem as ch
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 ch.conserved({"NaHCO3": 3, "C6H8O7": 1}, {"CO2": 3, "H2O": 3, "Na3C6H5O7": 1})
 ch.conserved({"C": 1, "O2": 1}, {"CO2": 1})
 ALT = ("Four pictures in two pairs. A glass that foams, and two minutes later the same glass, clear and calm. A ring "

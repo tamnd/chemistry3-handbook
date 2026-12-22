@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.03pt" height="129.21pt" viewBox="0 0 375.03 129.21">
 <!-- figure p2-08-cabbage-spectrum from figs/P2/p2-08-cabbage-spectrum.py, function cabbage_spectrum; fig:pro-cabbage-spectrum -->
-<metadata id="m3-figure">{"name": "p2-08-cabbage-spectrum", "source": "figs/P2/p2-08-cabbage-spectrum.py", "function": "cabbage_spectrum", "labels": ["fig:pro-cabbage-spectrum"], "sha256": "bd1b9f04add4f4bb5c7afbd3b29d3ffd6d217f3236584e0358aef25ab925538c", "kind": "graph", "alt": "Three strips above one scale of pH from 2 to 12. Red cabbage is red up to 3, pink up to 5, purple to 7.5, blue around 8, green around 9 to 10, and yellow above. Bromothymol blue goes from yellow over green to blue between 5.8 and 7.6. Phenolphthalein has no colour up to 8.2 and is pink from 9.8 on."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-cabbage-spectrum", "source": "figs/P2/p2-08-cabbage-spectrum.py", "function": "cabbage_spectrum", "labels": ["fig:pro-cabbage-spectrum"], "sha256": "c54de96df5eedb51c2693e8211ed9627736984cd8927d6596c4fe2f2f431f199", "kind": "graph", "alt": "Three strips above one scale of pH from 2 to 12. Red cabbage is red up to 3, pink up to 5, purple to 7.5, blue around 8, green around 9 to 10, and yellow above. Bromothymol blue goes from yellow over green to blue between 5.8 and 7.6. Phenolphthalein has no colour up to 8.2 and is pink from 9.8 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

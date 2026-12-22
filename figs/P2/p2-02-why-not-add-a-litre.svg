@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.73pt" viewBox="0 0 378.1 146.73">
 <!-- figure p2-02-why-not-add-a-litre from figs/P2/p2-02-why-not-add-a-litre.py, function why_not_add_a_litre; fig:sol-why-not-add-a-litre -->
-<metadata id="m3-figure">{"name": "p2-02-why-not-add-a-litre", "source": "figs/P2/p2-02-why-not-add-a-litre.py", "function": "why_not_add_a_litre", "labels": ["fig:sol-why-not-add-a-litre"], "sha256": "09b47d1b336e0367817d6d342dad9a8c576e20a62a6e5ef0f93d7ee6b6946c32", "kind": "drawing", "alt": "Two measuring jugs with lines at 0.5 and 1.0 litre. In the left jug the solution stands at 1.21 litres, over the line of one litre. In the right jug it stands at the line of one litre."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-why-not-add-a-litre", "source": "figs/P2/p2-02-why-not-add-a-litre.py", "function": "why_not_add_a_litre", "labels": ["fig:sol-why-not-add-a-litre"], "sha256": "b4cec81d3b83e3efeb8a90e51d8ac4f77dc2fbfe55566f2d7f5a8642cfc4e0cc", "kind": "drawing", "alt": "Two measuring jugs with lines at 0.5 and 1.0 litre. In the left jug the solution stands at 1.21 litres, over the line of one litre. In the right jug it stands at the line of one litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

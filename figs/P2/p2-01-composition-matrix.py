@@ -7,6 +7,8 @@ from chb.figlib import chem as ch
 from chb.figlib import models, molecules
 from chb.figlib import elements as el
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 ETHANOL = molecules.structure(os.path.join(ROOT, "structures", "ethanol.yaml"))
 ALT = ("A table. The columns are ethanol, oxygen, carbon dioxide and water, each with its molecule on top. The rows are "

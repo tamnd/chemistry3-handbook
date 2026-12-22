@@ -7,6 +7,8 @@ from _p2_02 import DYE, MARK, tint
 
 from chb.figlib import BACK, FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 RED = "#C62828"
 W, GAP, H = 2.0, 1.7, 3.6
 LEFT = [0.5 ** k for k in range(5)]

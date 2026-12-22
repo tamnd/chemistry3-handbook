@@ -4,6 +4,8 @@ from _p1_02 import PACK, TWENTY, bag, scale, stack
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p1-02-opening", size=(FULL, 2.2), kind="drawing",
         alt="Two kitchen scales. On the left one stand four stacks of five coins, and it shows 150.6 g. On the right one "

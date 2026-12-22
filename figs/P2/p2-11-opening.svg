@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.78pt" height="145.82pt" viewBox="0 0 369.78 145.82">
 <!-- figure p2-11-opening from figs/P2/p2-11-opening.py, function opening; fig:ele-opening -->
-<metadata id="m3-figure">{"name": "p2-11-opening", "source": "figs/P2/p2-11-opening.py", "function": "opening", "labels": ["fig:ele-opening"], "sha256": "062e02dad9028b8811253dc7491ef665160c153cce1317335697fe32ad2911e6", "kind": "drawing", "alt": "On the left a stack of five coins with four wet cards between them. The long wire of a red lamp touches the top coin and the short wire the bottom coin, and the lamp is lit. On the right one layer of the stack is large: a zinc face, a wet card and a copper face."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-opening", "source": "figs/P2/p2-11-opening.py", "function": "opening", "labels": ["fig:ele-opening"], "sha256": "ef154378742c05bac651e02d3b5283de90730423336ee6aae05fc32a3bb27598", "kind": "drawing", "alt": "On the left a stack of five coins with four wet cards between them. The long wire of a red lamp touches the top coin and the short wire the bottom coin, and the lamp is lit. On the right one layer of the stack is large: a zinc face, a wet card and a copper face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

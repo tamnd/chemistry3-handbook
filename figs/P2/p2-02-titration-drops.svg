@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.27pt" height="215.98pt" viewBox="0 0 360.27 215.98">
 <!-- figure p2-02-titration-drops from figs/P2/p2-02-titration-drops.py, function titration_drops; fig:sol-titration-drops -->
-<metadata id="m3-figure">{"name": "p2-02-titration-drops", "source": "figs/P2/p2-02-titration-drops.py", "function": "titration_drops", "labels": ["fig:sol-titration-drops"], "sha256": "27bf2816b73be1a39935d0fae2d7be72646abac16e10dab334a80f97dca54e1e", "kind": "drawing", "alt": "Five flasks at the burette readings 41.50, 41.55, 41.60, 41.65 and 41.70 millilitres. The first two are clear, the third is faintly pink, the last two are pink. Below, on a log axis, the free hydroxide jumps by a factor of more than one hundred between the second and the fourth."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-titration-drops", "source": "figs/P2/p2-02-titration-drops.py", "function": "titration_drops", "labels": ["fig:sol-titration-drops"], "sha256": "df1facd89de2762cc0d616de3d944937522593c3e16764d0e4a37a42904fa07f", "kind": "drawing", "alt": "Five flasks at the burette readings 41.50, 41.55, 41.60, 41.65 and 41.70 millilitres. The first two are clear, the third is faintly pink, the last two are pink. Below, on a log axis, the free hydroxide jumps by a factor of more than one hundred between the second and the fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

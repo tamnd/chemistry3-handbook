@@ -4,6 +4,8 @@ from _p2_06 import KERR, STARCH
 
 from chb.figlib import BACK, FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 RUN = KERR["t1_s"][2]                                  # s, the first of the two runs of the third mixture of 2019
 assert round(RUN) == 117 and round(KERR["t2_s"][2]) == 122
 W, H = 2.35, 3.0                                       # cm, one glass

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="143.13pt" viewBox="0 0 377.76 143.13">
 <!-- figure p1-02-opening from figs/P1/p1-02-opening.py, function opening; fig:mol-opening -->
-<metadata id="m3-figure">{"name": "p1-02-opening", "source": "figs/P1/p1-02-opening.py", "function": "opening", "labels": ["fig:mol-opening"], "sha256": "371ad3ecdd19a29a5b4991e2551692fd9c6e29832a307c8d3ae415042d2236c7", "kind": "drawing", "alt": "Two kitchen scales. On the left one stand four stacks of five coins, and it shows 150.6 g. On the right one stands a closed bag, and it shows 1879.9 g. Under the bag stands the question: how many coins?"}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-opening", "source": "figs/P1/p1-02-opening.py", "function": "opening", "labels": ["fig:mol-opening"], "sha256": "5e699e6ba0f4382891dbf839f756a2e9bca6331f3efe14fed58e5b4ed0d50b91", "kind": "drawing", "alt": "Two kitchen scales. On the left one stand four stacks of five coins, and it shows 150.6 g. On the right one stands a closed bag, and it shows 1879.9 g. Under the bag stands the question: how many coins?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.04pt" height="191.01pt" viewBox="0 0 299.04 191.01">
 <!-- figure p2-11-metal-displaces from figs/P2/p2-11-metal-displaces.py, function grid; fig:ele-metal-displaces -->
-<metadata id="m3-figure">{"name": "p2-11-metal-displaces", "source": "figs/P2/p2-11-metal-displaces.py", "function": "grid", "labels": ["fig:ele-metal-displaces"], "sha256": "933da891374a9a711060cae0d1f9dfcc240cee738599a403904f40453cf19973", "kind": "drawing", "alt": "A grid of sixteen small glasses. The rows are strips of zinc, iron, copper and silver, and the columns are solutions of the ions of the same four metals. A strip gets a coat of the other metal in six glasses: zinc in the ions of iron, copper and silver, iron in the ions of copper and silver, and copper in silver ions. The other ten stay clean."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-metal-displaces", "source": "figs/P2/p2-11-metal-displaces.py", "function": "grid", "labels": ["fig:ele-metal-displaces"], "sha256": "1463bf5cbde36670674a6cde500c8002391f4c7b3bebfef3439465a35a207bcb", "kind": "drawing", "alt": "A grid of sixteen small glasses. The rows are strips of zinc, iron, copper and silver, and the columns are solutions of the ions of the same four metals. A strip gets a coat of the other metal in six glasses: zinc in the ions of iron, copper and silver, iron in the ions of copper and silver, and copper in silver ions. The other ten stay clean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
