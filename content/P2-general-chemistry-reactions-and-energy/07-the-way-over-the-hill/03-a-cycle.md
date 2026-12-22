@@ -96,7 +96,7 @@ How fast does a cycle turn? In this glass each iodide ion goes round 15 times in
 
 ::: check chk:a-cycle
 1. High in the air a chlorine atom meets ozone: Cl + O₃ → ClO + O₂. Then ClO + O → Cl + ?. Complete the second step, add the two, and name the catalyst and the intermediate.
-2. In the glass of @ex:cat-turns you use 1.00 g of the salt and not 0.50 g. How many times does each ion go round? How does the time change?
+2. Suppose the teacher of @ex:cat-turns had taken 1.00 g of the salt and not 0.50 g. How many times does each ion go round? How does the time change?
 3. A student stops a reaction in the middle and finds only 60 percent of the catalyst. "It is used up", she says. Which experiment tells whether she is right?
 4. In step 1, count the electrons in the outer shells of $\ce{I-}$ and $\ce{H2O2}$ together, and then of $\ce{H2O}$ and $\ce{IO-}$.
 :::

@@ -2,7 +2,9 @@
 title: Surfaces
 ---
 
-Start a car on a cold morning. For the first minutes the gas from its pipe is dirty. It has carbon monoxide in it, nitrogen monoxide, and petrol that did not burn. Then the air behind the car gets better, and nobody has changed anything. In tests, from 60 to 80 percent of all the unburnt petrol came out of the car in this short time at the start [@lee2025]. What has to get warm?
+A car starts in the street on a cold morning. For the first minutes the gas from its pipe is dirty. It has carbon monoxide in it, nitrogen monoxide, and petrol that did not burn. Then the air behind the car gets better, and nobody has changed anything. In tests, from 60 to 80 percent of all the unburnt petrol came out of the car in this short time at the start [@lee2025]. What has to get warm?
+
+First a warning, because one of these gases kills. Carbon monoxide has no colour and no smell, so you cannot notice it, and it can kill you before you know that it is there [@epaco2026]. No engine may run in a closed room or in a garage, not even with the door open. This holds for a car with the device of this section too. As long as the device is cold, it does nothing against the gas.
 
 In the pipe under the car sits a block of ceramic with a little metal on it: platinum, palladium or rhodium. It has no moving part and uses no power. It is a catalyst for three things at once. We follow one of them:
 
@@ -26,7 +28,7 @@ There are 600 channels on a square inch, which is $(\qty{25.4}{mm})^2$. So from 
 Take a cube of 1 litre, which is 100 mm long. Its front has $(100/1.04)^2$ or about 9200 channels. Each has four walls, 0.93 mm wide and 100 mm long, together 372 mm². All of them have $9200 \times 372$ mm², which is 3.4 m². That is a bed sheet in a box of milk, and the gas still passes easily.
 :::
 
-And this is only the smooth wall. The oxide on it is rough and full of holes. The metal comes last, in grains so small that you need an electron microscope to see them. In a new converter that was measured in 2024 they were 26 nm wide [@aoyama2024]. Even there, only one palladium atom in 22 lies at the surface. The other 21 hold it up.
+And this is only the smooth wall. The oxide on it is rough and full of holes. The metal comes last, in grains so small that you need an electron microscope to see them. For a new converter layer, a paper of 2024 gives a width of 26 nm [@aoyama2024]. Even there, only one palladium atom in 22 lies at the surface. The other 21 hold it up.
 
 ## Land, split, meet, leave {#sec:cat-land-split}
 
@@ -70,13 +72,15 @@ Rate against the amount of CO, from @eq:cat-two-guests with $o = 1$. Beside it 6
 
 The enzyme could only be full. This surface can be full of the wrong thing. For the real metal it is even worse, because an $\ce{O2}$ needs two empty places side by side to split, and we counted them one by one.
 
+The model is also too fair. It treats the two guests alike, so in it too much oxygen blocks the metal as well. On real metals the CO molecules pack closely and shut the oxygen out, while the oxygen atoms lie in an open pattern with room for CO between them [@ertl2007]. So it is the CO that blocks. And an oxygen atom hardly ever leaves as it came. It waits for a CO and leaves as $\ce{CO2}$.
+
 So this is what happens on the cold morning. The CO holds on to the metal and covers it. No oxygen gets in. The converter is not too slow. It is blocked. At about 180 °C and above, CO molecules begin to leave all the time and make room, and oxygen can land [@ertl2007]. @fig:cat-light-off shows what follows.
 
 ::: figure fig:cat-light-off {fig=p2-07-light-off width=0.8}
-The share of the CO that burns in one channel. It is computed from the crowded law with numbers that we chose: 80 kJ/mol to pull CO off the metal, and 50 kJ/mol for the meeting. It shows the idea and no measurement.
+The share of the CO that burns in one channel, for two amounts of CO in the gas. It is computed from the crowded law with little oxygen on the metal. We chose the numbers, among them 80 kJ/mol to pull CO off the metal and 50 kJ/mol for the meeting. Trust the shape and the order of the two curves. Their places on the axis come from our choice, so do not compare them with the 180 °C of the text.
 :::
 
-Look at the shape. The curve does not climb slowly, as the law of Arrhenius would have it. It turns up, and from half to the top it needs only five degrees or so. Once some CO has burnt, there is less of it to block the rest, so the rest burns faster. This is called the [light-off]{.idx} of the catalyst. And with less CO in the gas it comes earlier.
+Look at the shape. At the left end the curve already climbs fast, because warmth does two things there: it frees places, and it makes the meetings succeed. Then the curve turns up, and from half to the top it needs only five degrees or so. A rate that follows the law of Arrhenius does not do this. Once some CO has burnt, there is less of it to block the rest, so the rest burns faster. This is called the [light-off]{.idx} of the catalyst. And with less CO in the gas it comes earlier.
 
 In a real pipe the heat of the reaction helps as well. When 1 percent of CO in the gas burns, one mole of gas gets 2.83 kJ. Hot nitrogen needs about 30 J to warm one mole by one kelvin. So the gas gets nearly 100 K hotter on its way through the block.
 
@@ -90,7 +94,7 @@ You can see it in measured numbers. In 1960 Rootsaert and Sachtler looked at the
 Formic acid on twelve metals. The best are at the top. The dashed lines go through the metals at the two sides. The numbers of 1960 were read from the old graph by others [@suvarna2025], to about 1 K.
 :::
 
-The graph has two slopes and a top, and it is called a [volcano plot]{.idx}. Gold holds the acid too weakly and needs 521 K. Tungsten holds it too strongly and needs 526 K. The two are bad for opposite reasons. At the top is platinum with 351 K, which is 77 °C.
+The graph has two slopes and a top, and it is called a [volcano plot]{.idx}. Gold holds the acid too weakly and needs 521 K. Tungsten holds it too strongly and needs 526 K. The two are bad for opposite reasons. At the top is platinum with 351 K, which is 78 °C.
 
 Is this a law? Palladium and rhodium have the right hold and lie 40 to 60 K below the top. So the hold is not the whole story, and the authors of the old graph used the heat of a solid salt, not of a molecule on a surface. But the plot does what a good idea should do. It tells you where to look for the next catalyst, and that you should not look among gold and tungsten.
 
@@ -98,21 +102,21 @@ Is this a law? Palladium and rhodium have the right hold and lie 40 to 60 K belo
 
 A catalyst is there again at the end of each turn. Then why does a car need a new converter some day?
 
-One reason is heat. The grains of metal move, meet and grow together. The team of 2024 kept some of their layers at 900 °C and at 1000 °C, as an old car would, and then let CO settle on them and measured how much stayed. A gram of palladium held 9.42 mL of CO when new, 2.65 mL after 900 °C and 1.29 mL after 1000 °C. The grains had grown from 26 to 93 and 191 nm [@aoyama2024]. No palladium was lost. It had only gone where no gas can reach it (@fig:cat-grains-grow).
+One reason is heat. The grains of metal move, meet and grow together. The team of 2024 kept some of their layers at 900 °C and at 1000 °C, as an old car would, and then let CO settle on them and measured how much stayed. A gram of palladium held 9.42 mL of CO when new, 2.65 mL after 900 °C and 1.29 mL after 1000 °C. So the surface had shrunk, and the grains had grown: from 26 to 93 and 191 nm, by the numbers of the paper [@aoyama2024]. No palladium was lost. It had only gone where no gas can reach it (@fig:cat-grains-grow).
 
 ::: figure fig:cat-grains-grow {fig=p2-07-grains-grow width=1}
-The same mass of palladium in grains of the three measured widths. The surfaces go as 7.3 to 2.1 to 1.
+The same mass of palladium in grains of the three widths of the paper. The surfaces go as 7.3 to 2.1 to 1, like the measured amounts of CO.
 :::
 
-::: example ex:cat-grains (Why larger grains are worse)
-The mass of a round grain goes with the cube of its width, so one grain of 190.7 nm holds as much metal as
-$$ (\qty{190.7}{nm} / \qty{26.1}{nm})^3 = \qty{390}{} $$
-of the small ones. Its surface goes with the square of the width. So the 390 small grains together have
-$$ \qty{390}{} \times (\qty{26.1}{nm} / \qty{190.7}{nm})^2 = \qty{7.31}{} $$
-times the surface of the large one. The CO says the same: $9.42/1.29 = 7.30$.
+::: example ex:cat-grains (From the CO to the width of the grains)
+The amount of CO that settles measures the surface of the metal. From new to 1000 °C this surface fell by the factor
+$$ \qty{9.42}{mL} / \qty{1.29}{mL} = \qty{7.30}{}. $$
+Let $x$ be how many times wider the round grains have become. One wide grain holds as much metal as $x^3$ small ones, and it has the surface of $x^2$ small ones. So for the same mass the surface falls by $x^3/x^2 = x$. The grains are 7.30 times as wide as before, and in each of them is the metal of
+$$ \qty{7.30}{}^3 = \qty{389}{} $$
+small ones. The widths in the paper, 26.1 and 190.7 nm, have the same ratio. This is no second proof, for they were probably computed from the CO in this way.
 :::
 
-The other reason is a guest that never leaves. Until the 1970s petrol had a lead compound in it. Lead ruins a converter, and so petrol without lead came to the pumps in the United States in 1975, together with the first converters [@epacars2026]. Two years before, a study had confirmed that this lead was a danger to people as well. The last of it was banned in 1996.
+The other reason is a guest that never leaves. Until the 1970s petrol had a lead compound in it. Lead ruins a converter, and so petrol without lead came to the pumps in the United States in 1975, together with the first converters [@epacars2026]. Two years before, a study had confirmed that this lead was a danger to people as well. In 1996 it was banned from the petrol of cars.
 
 Was it worth it? In the 1950s a typical new car in the United States gave out 87 g of carbon monoxide on each mile. New cars are now about 99 percent cleaner than those of 1970 [@epacars2026]. The converter did not do this without help: engines and fuels changed as well.
 
