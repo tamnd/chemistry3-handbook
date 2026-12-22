@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.15pt" height="74.35pt" viewBox="0 0 378.15 74.35">
 <!-- figure p1-02-problem-bags from figs/P1/p1-02-problem-bags.py, function bags; fig:mol-problem-bags -->
-<metadata id="m3-figure">{"name": "p1-02-problem-bags", "source": "figs/P1/p1-02-problem-bags.py", "function": "bags", "labels": ["fig:mol-problem-bags"], "sha256": "39af0435c9bf25d2bfdf717a84bf1e64a8328c65eff8528253ba542a5106558e", "kind": "drawing", "alt": "Four closed bags, each on a scale and each with a label. A, one euro, 376.0 g. B, one euro, 1128.0 g. C, two euro, 425.0 g. D, two euro, 225.6 g."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-problem-bags", "source": "figs/P1/p1-02-problem-bags.py", "function": "bags", "labels": ["fig:mol-problem-bags"], "sha256": "b45c0e540f397fc5d61186a4da88dd7b818e55f06536d1aa159e000e9bd1a730", "kind": "drawing", "alt": "Four closed bags, each on a scale and each with a label. A, one euro, 376.0 g. B, one euro, 1128.0 g. C, two euro, 425.0 g. D, two euro, 225.6 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

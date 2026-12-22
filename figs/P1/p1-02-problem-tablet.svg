@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="128.16pt" viewBox="0 0 378.1 128.16">
 <!-- figure p1-02-problem-tablet from figs/P1/p1-02-problem-tablet.py, function tablet; fig:mol-problem-tablet -->
-<metadata id="m3-figure">{"name": "p1-02-problem-tablet", "source": "figs/P1/p1-02-problem-tablet.py", "function": "tablet", "labels": ["fig:mol-problem-tablet"], "sha256": "34b9377fa3dd7c98b8d0355bda0bab422360449bd5329102f67e6e6afa2f5eff", "kind": "drawing", "alt": "Two pictures of a kitchen scale. Before: a glass of water and a white tablet beside it, both on the scale, 254.35 g. After: the glass, in which the tablet has dissolved, and no tablet, 253.91 g."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-problem-tablet", "source": "figs/P1/p1-02-problem-tablet.py", "function": "tablet", "labels": ["fig:mol-problem-tablet"], "sha256": "95a1f1b3cca2a939dc0c610a82540367d213f257da0d5252bfa897bd09caefec", "kind": "drawing", "alt": "Two pictures of a kitchen scale. Before: a glass of water and a white tablet beside it, both on the scale, 254.35 g. After: the glass, in which the tablet has dissolved, and no tablet, 253.91 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

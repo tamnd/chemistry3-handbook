@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="118.56pt" viewBox="0 0 375.78 118.56">
 <!-- figure p1-02-problem-which-mole from figs/P1/p1-02-problem-which-mole.py, function which_mole; fig:mol-problem-which-mole -->
-<metadata id="m3-figure">{"name": "p1-02-problem-which-mole", "source": "figs/P1/p1-02-problem-which-mole.py", "function": "which_mole", "labels": ["fig:mol-problem-which-mole"], "sha256": "dfa442c09a64f4a333d2ce6a3f2114b60af946587b32c3c0753e46a8c35900e0", "kind": "drawing", "alt": "Four things in a row. A: a block of ice, 18.0 g. B: a balloon with 24.8 L of helium at 25 degrees and 1 bar. C: an iron nail, 5.6 g. D: a bag of sugar, 342 g. The drawings are not to one scale."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-problem-which-mole", "source": "figs/P1/p1-02-problem-which-mole.py", "function": "which_mole", "labels": ["fig:mol-problem-which-mole"], "sha256": "321b07428d69f891ec0c764dfdc6ba386222c1a388c4c3cdbd2e69aebe5f5c94", "kind": "drawing", "alt": "Four things in a row. A: a block of ice, 18.0 g. B: a balloon with 24.8 L of helium at 25 degrees and 1 bar. C: an iron nail, 5.6 g. D: a bag of sugar, 342 g. The drawings are not to one scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
