@@ -1,0 +1,8 @@
+# One of the drawings of this molecule: the unpaired electron is on the nitrogen atom, which has 7 electrons round it.
+id: nitrogen-monoxide
+name: nitrogen monoxide
+vi: nitrogen monoxide
+formula: "NO"
+smiles: "[N]=O"
+open: [1]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}

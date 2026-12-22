@@ -1,0 +1,8 @@
+id: chlorite
+name: chlorite ion
+vi: ion chlorite
+formula: ClO2
+charge: -1
+smiles: "O=[Cl][O-]"
+pairs: [2, 2, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}

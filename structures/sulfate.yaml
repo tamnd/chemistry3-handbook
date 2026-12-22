@@ -1,0 +1,8 @@
+id: sulfate
+name: sulfate ion
+vi: ion sulfate
+formula: O4S
+charge: -2
+smiles: "[O-]S(=O)(=O)[O-]"
+pairs: [3, 0, 2, 2, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [0, 1], [0, -1], [1, 0]]}
