@@ -1,0 +1,40 @@
+# P1, chapter 6. The 100 simulated drops of a pen of figs/P1/_p1_06_lab.py, counted in rings whose width the reader sets. Each
+# drop misses the centre with a spread of 2.5 cm to the side and up or down.
+inputs:
+  - key: w
+    label: {en: "Width of a ring in cm, <var>w</var>", vi: "Bề rộng mỗi vành tính bằng cm, <var>w</var>"}
+    min: 0.5
+    max: 2.5
+    step: 0.5
+    start: 1
+readout:
+  - key: most
+    label: {en: "Dots in the fullest ring", vi: "Số chấm trong vành nhiều chấm nhất"}
+    digits: 0
+  - key: place
+    label: {en: "Middle of this ring", vi: "Điểm giữa của vành này"}
+    unit: "cm"
+    digits: 2
+  - key: dense
+    label: {en: "First ring, dots for each cm²", vi: "Vành thứ nhất, số chấm trên mỗi cm²"}
+    digits: 2
+say:
+  narrow:
+    en: "Narrow rings hold few dots, and chance makes the columns jump. The first ring has only five dots."
+    vi: "Vành hẹp chứa ít chấm nên các cột nhảy lên xuống do may rủi. Vành thứ nhất chỉ có năm chấm."
+  fair:
+    en: "Two true graphs of the same dots. The left one is highest away from the centre, the right one at the centre."
+    vi: "Hai đồ thị cùng đúng của cùng những chấm ấy. Đồ thị trái cao nhất ở xa tâm, đồ thị phải cao nhất ở tâm."
+  wide:
+    en: "Rings as wide as the usual miss. Now the first ring is the fullest, and the left graph hides that its top lies away from the centre."
+    vi: "Vành rộng bằng độ lệch thường gặp. Bây giờ vành thứ nhất nhiều chấm nhất, và đồ thị trái giấu mất rằng đỉnh của nó nằm xa tâm."
+# From the separate count of the program of the figure: width 1 gives 10, 21, 23, 18, 16, 9, 2, 1. The densities are n / (pi w^2).
+checks:
+  - in: {w: 0.5}
+    out: {most: 14, place: 2.25, dense: 6.366197723675814, say: narrow}
+  - in: {w: 1}
+    out: {most: 23, place: 2.5, dense: 3.183098861837907, say: fair}
+  - in: {w: 2}
+    out: {most: 41, place: 3, dense: 2.466901617924378, say: fair}
+  - in: {w: 2.5}
+    out: {most: 45, place: 1.25, dense: 2.291831180523293, say: wide}
