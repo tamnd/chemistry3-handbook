@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure f4-01-summary-three-failures from figs/F4/f4-01-summary-three-failures.py, function summary_three_failures; fig:nam-three-failures -->
-<metadata id="m3-figure">{"name": "f4-01-summary-three-failures", "source": "figs/F4/f4-01-summary-three-failures.py", "function": "summary_three_failures", "labels": ["fig:nam-three-failures"], "sha256": "e14e6f8fb5bb127134a2c0b73c99c7dde913a1179c0d1c250947bdea610d442d", "kind": "map", "alt": "A table with three rows. One thing, many names, as baking soda and E 500(ii): costs time; look for a formula or a number. One name, many things, as soda: somebody takes the wrong one; ask which one, then weigh. A name that misleads, as sugar of lead: somebody trusts a poison; ask what is inside."}</metadata>
+<metadata id="m3-figure">{"name": "f4-01-summary-three-failures", "source": "figs/F4/f4-01-summary-three-failures.py", "function": "summary_three_failures", "labels": ["fig:nam-three-failures"], "sha256": "59d3fb9a4135f5bc9d61d4c02eafe9ee990edd31935b7e38c02aea9edf7b0a90", "kind": "map", "alt": "A table with three rows. One thing, many names, as baking soda and E 500(ii): costs time; look for a formula or a number. One name, many things, as soda: somebody takes the wrong one; ask which one, and find the formula. A name that misleads, as sugar of lead: somebody trusts a poison; ask what is inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,6 +90,9 @@
 </g>
 <g id="glyph-0-28">
 <path d="M 1.02 -5.11 C 1.02 -5.38 1.38 -5.59 1.89 -5.59 C 2.39 -5.59 2.73 -5.08 2.73 -4.5 C 2.73 -4.08 2.59 -3.83 2.25 -3.5 C 1.66 -2.97 1.62 -2.44 1.62 -2.06 L 1.62 -1.64 C 1.62 -1.58 1.69 -1.56 1.77 -1.56 C 1.83 -1.56 1.91 -1.58 1.91 -1.64 L 1.91 -2.03 C 1.91 -2.25 1.92 -2.47 2.03 -2.69 C 2.12 -2.84 2.3 -2.98 2.5 -3.14 C 2.92 -3.44 3.48 -3.83 3.48 -4.55 C 3.48 -5.36 2.89 -5.89 1.97 -5.89 C 1.5 -5.89 1.12 -5.77 0.86 -5.55 C 0.59 -5.33 0.41 -5.08 0.41 -4.73 C 0.41 -4.42 0.64 -4.36 0.78 -4.36 C 0.95 -4.36 1.12 -4.45 1.12 -4.67 C 1.12 -4.78 1.11 -4.83 1.08 -4.88 C 1.03 -4.92 1.02 -4.98 1.02 -5.11 Z M 1.28 -0.39 C 1.28 -0.12 1.5 0.09 1.77 0.09 C 2.02 0.09 2.23 -0.12 2.23 -0.39 C 2.23 -0.64 2.02 -0.86 1.77 -0.86 C 1.5 -0.86 1.28 -0.64 1.28 -0.39 Z M 1.28 -0.39 "/>
+</g>
+<g id="glyph-0-29">
+<path d="M 4.2 -1.09 L 4.2 -2.97 C 4.2 -3.33 4.23 -3.89 4.23 -3.89 C 4.23 -3.94 4.19 -3.95 4.14 -3.95 C 3.88 -3.84 3.62 -3.83 3.31 -3.83 L 1.55 -3.83 L 1.55 -4.34 C 1.55 -5.19 1.84 -5.94 2.45 -5.94 C 2.84 -5.94 3.14 -5.84 3.22 -5.47 C 3.31 -5.02 3.5 -4.89 3.77 -4.89 C 3.97 -4.89 4.16 -5.06 4.16 -5.25 C 4.16 -5.81 3.39 -6.23 2.56 -6.23 C 2.16 -6.23 1.66 -6.08 1.3 -5.66 C 0.92 -5.2 0.84 -4.67 0.84 -3.97 L 0.84 -3.83 L 0.41 -3.83 C 0.23 -3.83 0.2 -3.73 0.2 -3.66 L 0.2 -3.55 C 0.2 -3.5 0.2 -3.48 0.23 -3.48 L 0.84 -3.48 L 0.84 -1.09 C 0.84 -0.34 0.73 -0.31 0.27 -0.28 C 0.2 -0.22 0.2 -0.03 0.27 0.02 C 0.56 0.02 0.89 0 1.2 0 C 1.52 0 1.91 0.02 2.2 0.02 C 2.27 -0.03 2.27 -0.22 2.2 -0.28 C 1.64 -0.31 1.55 -0.34 1.55 -1.09 L 1.55 -3.48 L 3.14 -3.48 C 3.42 -3.48 3.5 -3.31 3.5 -2.84 L 3.5 -1.09 C 3.5 -0.34 3.39 -0.31 2.89 -0.28 C 2.84 -0.22 2.84 -0.03 2.89 0.02 C 3.2 0.02 3.53 0 3.86 0 C 4.17 0 4.52 0.02 4.84 0.02 C 4.89 -0.03 4.89 -0.22 4.84 -0.28 C 4.3 -0.31 4.2 -0.34 4.2 -1.09 Z M 4.2 -1.09 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -392,19 +395,23 @@
 <use xlink:href="#glyph-0-28" x="348.838" y="91.639"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-4" x="302.596" y="106.42"/>
-<use xlink:href="#glyph-0-0" x="305.42" y="106.42"/>
-<use xlink:href="#glyph-0-10" x="310.23" y="106.42"/>
-<use xlink:href="#glyph-0-12" x="314.226" y="106.42"/>
+<use xlink:href="#glyph-0-29" x="293.437" y="106.42"/>
+<use xlink:href="#glyph-0-12" x="298.443" y="106.42"/>
+<use xlink:href="#glyph-0-9" x="303.288" y="106.42"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-2" x="321.306" y="106.42"/>
+<use xlink:href="#glyph-0-4" x="310.047" y="106.42"/>
+<use xlink:href="#glyph-0-0" x="312.871" y="106.42"/>
+<use xlink:href="#glyph-0-10" x="317.681" y="106.42"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-10" x="327.921" y="106.42"/>
-<use xlink:href="#glyph-0-3" x="331.917" y="106.42"/>
-<use xlink:href="#glyph-0-13" x="334.34" y="106.42"/>
-<use xlink:href="#glyph-0-0" x="338.81" y="106.42"/>
+<use xlink:href="#glyph-0-5" x="323.912" y="106.42"/>
+<use xlink:href="#glyph-0-1" x="326.683" y="106.42"/>
+<use xlink:href="#glyph-0-25" x="331.188" y="106.42"/>
+<use xlink:href="#glyph-0-15" x="334.514" y="106.42"/>
+<use xlink:href="#glyph-0-26" x="341.576" y="106.42"/>
+<use xlink:href="#glyph-0-7" x="346.323" y="106.42"/>
+<use xlink:href="#glyph-0-6" x="348.683" y="106.42"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-6" x="26.444" y="137.367"/>
