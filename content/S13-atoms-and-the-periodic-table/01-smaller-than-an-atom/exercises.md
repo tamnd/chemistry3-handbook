@@ -63,7 +63,7 @@ The mean voltage between the two plates of the tube for five metals, at one pres
 :::
 
 ::: exercise exr:ray-odd-one-out {level=2 kind=context views=true}
-@fig:ray-problem-odd has three drawings of a balloon and hair, before and after the rubbing. Both were neutral before. Only one drawing can be right. Which one? Say what is wrong with the other two.
+@fig:ray-problem-odd has three drawings of a balloon and hair after the rubbing. Both were neutral before. Only one drawing can be right. Which one? Say what is wrong with the other two.
 
 ::: figure fig:ray-problem-odd {fig=s13-01-problem-odd-one-out width=1}
 Three drawings of a rubbed balloon and of the hair. Count the signs.
