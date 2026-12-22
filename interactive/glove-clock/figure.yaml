@@ -1,0 +1,57 @@
+# F2, chapter 3. The clock of a thin nitrile glove. Times at rest: the chart of Kimberly-Clark, 2015. Thickness: the square law of ex:eha-twice-as-thick.
+# Movement leaves the share 7.8/11.3, which was measured for ethanol and is used for all five liquids. The still picture is figs/F2/f2-03-glove-clock.py.
+inputs:
+  - key: liquid
+    label: {en: "Liquid: 1 acetone, 2 acetic acid, 3 ethanol, 4 hexane, 5 isopropyl alcohol", vi: "Chất lỏng: 1 axeton, 2 axit axetic, 3 etanol, 4 hexan, 5 cồn isopropyl"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: thick
+    label: {en: "Thickness, one glove = 1", vi: "Độ dày, một lớp găng = 1"}
+    min: 0.6
+    max: 3
+    step: 0.2
+    start: 1
+  - key: moves
+    label: {en: "Hand: 1 at rest, 2 it works", vi: "Bàn tay: 1 để yên, 2 đang làm việc"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: minutes
+    label: {en: "Minutes since the first contact", vi: "Số phút kể từ lúc chạm chất lỏng"}
+    min: 0
+    max: 60
+    step: 1
+    start: 3
+readout:
+  - key: time
+    label: {en: "The first molecules arrive after", vi: "Những phân tử đầu tiên tới nơi sau"}
+    unit: "min"
+    digits: 1
+  - key: left
+    label: {en: "Time that is left", vi: "Thời gian còn lại"}
+    unit: "min"
+    digits: 1
+say:
+  dry:
+    en: "Nothing has come through yet. From outside you would not see a difference later either."
+    vi: "Chưa có gì lọt qua. Nhưng lát nữa nhìn từ ngoài vào, bạn cũng sẽ không thấy gì khác."
+  soon:
+    en: "More than half of the time is gone. A glove that has caught a drop should be off by now."
+    vi: "Đã quá nửa thời gian. Găng dính một giọt thì lẽ ra giờ này đã phải cởi ra rồi."
+  through:
+    en: "The first molecules are inside, and more follow each minute. The glove looks as it did before."
+    vi: "Những phân tử đầu tiên đã vào trong, và mỗi phút lại thêm nhiều nữa. Chiếc găng trông vẫn như cũ."
+checks:
+  - in: {liquid: 3, thick: 1, moves: 1, minutes: 3}
+    out: {time: 7, left: 4, say: dry}
+  - in: {liquid: 3, thick: 1, moves: 2, minutes: 3}
+    out: {time: 4.83185840707965, left: 1.83185840707965, say: soon}
+  - in: {liquid: 3, thick: 2, moves: 1, minutes: 30}
+    out: {time: 28, left: 0, say: through}
+  - in: {liquid: 1, thick: 2, moves: 1, minutes: 1}
+    out: {time: 4, left: 3, say: dry}
+  - in: {liquid: 5, thick: 3, moves: 2, minutes: 60}
+    out: {time: 180.159292035398, left: 120.159292035398, say: dry}
