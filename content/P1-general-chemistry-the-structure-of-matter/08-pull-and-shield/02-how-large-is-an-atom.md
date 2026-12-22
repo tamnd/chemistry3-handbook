@@ -2,7 +2,7 @@
 title: How large is an atom?
 ---
 
-Put one mole of sodium on the table and one mole of potassium beside it. The number of atoms is the same. The block of sodium has 24 cm³ and the block of potassium has 44 cm³, nearly twice as much [@pubchem2026]. @fig:pul-three-views-size shows both. The atom with eight protons and eight electrons more takes much more room, although the pull on its outer electron is about the same. You know why: this electron is one level farther out.
+Think of two blocks of metal behind glass, one mole of sodium and one mole of potassium. (In a laboratory they lie under oil, because both can catch fire when they meet water.) The number of atoms is the same. The block of sodium has 24 cm³ and the block of potassium has 45 cm³, nearly twice as much [@pubchem2026]. @fig:pul-three-views-size shows both. The atom with eight protons and eight electrons more takes much more room, although the pull on its outer electron is about the same. You know why: this electron is one level farther out.
 
 ::: figure fig:pul-three-views-size {fig=p1-08-three-views-size width=1}
 One mole of sodium and one mole of potassium. The cubes are to one scale, and so are the atoms in the middle. The effective charges come from the rules of Slater.

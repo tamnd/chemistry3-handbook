@@ -86,7 +86,7 @@ $$ \ce{K4Fe(CN)6 + 6H2SO4 + 6H2O -> 2K2SO4 + FeSO4 + 3(NH4)2SO4 + 6CO} $$
 
 The free number decides everything. In the ethanol flame there was one. Can there be none? Forget the water, and ask the program for ethanol, oxygen and carbon dioxide only. The row of hydrogen now says $6\nu_1 = 0$, so there is no ethanol, and then nothing else either. The only solution is that nothing happens. Take this as a message: a substance is missing in your list, or a formula is wrong.
 
-And can there be two? Burn charcoal with too little air. Carbon monoxide forms, the poisonous gas of a bad stove, and carbon dioxide as well. There are four substances and only two elements, so there are two rows for four unknown numbers. Two of the numbers are free, and in @fig:eqp-two-free-numbers they are the two directions of the page.
+And can there be two? When charcoal burns with too little air, two gases form: carbon dioxide, and carbon monoxide, the poisonous gas of a bad stove. (It has no smell and it kills, so charcoal never burns inside a house or a tent.) There are four substances and only two elements, so there are two rows for four unknown numbers. Two of the numbers are free, and in @fig:eqp-two-free-numbers they are the two directions of the page.
 
 So here is the rule. Count the substances, and take away the rows that say something new. What is left is how many numbers are free. Why "something new"? In a lime kiln $\ce{CaCO3}$ gives $\ce{CaO}$ and $\ce{CO2}$. There are three substances and three rows, and still one number is free. Each oxygen atom sits beside a calcium atom or, in twos, beside a carbon atom. So the row of oxygen is the row of calcium plus twice the row of carbon, and it tells you nothing that the other two have not said.
 

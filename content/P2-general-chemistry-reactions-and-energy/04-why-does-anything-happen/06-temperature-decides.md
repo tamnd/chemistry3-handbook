@@ -2,7 +2,7 @@
 title: When the temperature decides
 ---
 
-A piece of limestone lies on a hill. It has been limestone for millions of years, through hot summers and cold winters. Throw it into a kiln at 1000 °C, and the next day a lighter white lump is left. The lump is quicklime, and carbon dioxide has gone up the chimney. The equation has not changed between the hill and the kiln. The temperature has.
+A piece of limestone lies on a hill. It has been limestone for millions of years, through hot summers and cold winters. Then it goes into a kiln at 1000 °C, and the next day a lighter white lump is left. The lump is quicklime, and carbon dioxide has gone up the chimney. The equation has not changed between the hill and the kiln. The temperature has.
 
 ## Four cases {#sec:why-four-cases}
 
