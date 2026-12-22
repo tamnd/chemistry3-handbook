@@ -1,0 +1,25 @@
+id: acetone
+name: acetone
+formula: C3H6O
+charge: 0
+smiles: "CC(C)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, -0.5]
+    - [0, 1]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-1.281, -0.702, 0]
+    - [0, 0.087, 0]
+    - [1.281, -0.702, 0]
+    - [0, 1.317, 0]
+    - [-2.135, -0.019, 0]
+    - [-1.327, -1.326, 0.896]
+    - [-1.327, -1.326, -0.896]
+    - [1.327, -1.326, 0.896]
+    - [2.135, -0.019, 0]
+    - [1.327, -1.326, -0.896]
