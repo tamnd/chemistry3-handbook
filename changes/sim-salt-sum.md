@@ -1,1 +1,0 @@
-- Added: the simulation `salt-sum`, the pull on one ion of a crystal added up in cubes and in balls, in P1, Section 9.3.
