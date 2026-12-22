@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.88pt" height="191.4pt" viewBox="0 0 378.88 191.4">
 <!-- figure p1-09-three-parts-of-the-curve from figs/P1/p1-09-three-parts-of-the-curve.py, function three_parts; fig:bon-three-parts-of-the-curve -->
-<metadata id="m3-figure">{"name": "p1-09-three-parts-of-the-curve", "source": "figs/P1/p1-09-three-parts-of-the-curve.py", "function": "three_parts", "labels": ["fig:bon-three-parts-of-the-curve"], "sha256": "ee289e70664c75a182edfda9bddb934837b0e9b1b3e9350fd4c5cb5e0dc903d7", "kind": "graph", "alt": "The curve of two hydrogen atoms in three coloured strips. Left of 74 pm, the wall: arrows on the atoms point away from each other. From 74 to about 230 pm, the slope: the arrows point to each other. Beyond, the flat end: the atoms have no arrows."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-three-parts-of-the-curve", "source": "figs/P1/p1-09-three-parts-of-the-curve.py", "function": "three_parts", "labels": ["fig:bon-three-parts-of-the-curve"], "sha256": "f4207034cb422749e70ca2f7c61d4b9fb65dee32f5cdffda38ca474454beaa58", "kind": "graph", "alt": "The curve of two hydrogen atoms in three coloured strips. Left of 74 pm, the wall: arrows on the atoms point away from each other. From 74 to about 230 pm, the slope: the arrows point to each other. Beyond, the flat end: the atoms have no arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
