@@ -57,13 +57,13 @@ A medicine is seldom made in one step. The product of the first reaction is the 
 
 It is not 80 percent. Each step takes its share from what the step before has left:
 $$ 0.80 \times 0.80 \times 0.80 \times 0.80 \times 0.80 = 0.80^5 = 0.33. $$ {#eq:lim-chain}
-Two thirds of the work is gone, and no step was bad.
+Two thirds of the work is gone, and no step was bad. @fig:lim-yield-chain has the same count for two other yields.
 
 ::: figure fig:lim-yield-chain {fig=p1-03-yield-chain width=0.86}
 What is left after each step, for three yields. After ten steps the chain with 95 percent still has 60 percent, and the chain with 60 percent has less than 1 percent.
 :::
 
-Read @fig:lim-yield-chain at step 5. Ninety-five percent looks a little better than eighty. In a chain of five it is 77 against 33 percent. This is why chemists fight for the last few percent, and why they look for a road with fewer steps.
+Read the three curves at step 5. Ninety-five percent looks a little better than eighty. In a chain of five it is 77 against 33 percent. This is why chemists fight for the last few percent, and why they look for a road with fewer steps.
 
 ## More than everything
 
@@ -77,7 +77,7 @@ The same crystals, wet and dry. The line is the promise of 2.61 g. A bar above t
 
 How do you know that a solid is dry? You weigh it, wait, and weigh it again. When two readings agree, the water is gone. That is a habit worth having.
 
-There is a quieter case. A wet product with a yield of 85 percent raises no alarm, though it is just as wrong. A number below 100 is not yet a true number. Only a dry and pure product has a yield.
+There is a quieter case. A wet product with a yield of 85 percent raises no alarm, though it is as wrong as the other. A number below 100 is not yet a true number. Only a dry and pure product has a yield.
 
 ::: check chk:yield
 1. A reaction can give 5.00 g of a product, and 4.10 g are found. What is the yield?

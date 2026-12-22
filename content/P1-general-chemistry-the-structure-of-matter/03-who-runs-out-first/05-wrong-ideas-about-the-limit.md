@@ -35,7 +35,7 @@ You can find the limiting reactant with two divisions. Many people try to do it 
 The way that never fails is in @sec:the-smallest-quotient: divide the amount by the coefficient, for each reactant.
 :::
 
-Each of these ways is right in some cases, and this is why they live so long. Somebody who tries them on three problems may get three right answers. One case where a rule fails is enough to put it away. The quotient has no such case, because it is not a rule to learn. It is the answer to a question: how often can the reaction run?
+Each of these ways is right in some cases, and this is why they live so long. Somebody who uses them on three problems may get three right answers. One case where a rule fails is enough to put it away. The quotient has no such case, because it is not a rule to learn. It is the answer to a question: how often can the reaction run?
 
 ## More of the other one
 
