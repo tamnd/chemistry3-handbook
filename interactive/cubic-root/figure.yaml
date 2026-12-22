@@ -1,0 +1,45 @@
+# P2, chapter 8. The balance of the charges of a weak acid: the plus charge falls with the pH, the minus charge rises, and
+# they are equal at one pH. The reader sets the pKa and the concentration. The still picture is figs/P2/p2-08-cubic-root.py.
+inputs:
+  - key: pk
+    label: {en: "pKa of the acid", vi: "pKa của axit"}
+    min: 0
+    max: 12
+    step: 0.01
+    start: 4.76
+  - key: x
+    label: {en: "Power of ten of the concentration", vi: "Số mũ của mười trong nồng độ"}
+    min: -8
+    max: 0
+    step: 0.1
+    start: -1
+readout:
+  - key: ph
+    label: {en: "pH where the two are equal", vi: "pH tại điểm hai bên bằng nhau"}
+    unit: ""
+    digits: 2
+  - key: split
+    label: {en: "Part split", vi: "Phần đã phân li"}
+    unit: "%"
+    digits: 1
+  - key: short
+    label: {en: "pH of the short formula", vi: "pH theo công thức ngắn"}
+    unit: ""
+    digits: 2
+say:
+  short:
+    en: "Few molecules are split. The short formula and the exact answer agree in the first decimal."
+    vi: "Ít phân tử phân li. Công thức ngắn và kết quả chính xác khớp nhau ở chữ số thập phân thứ nhất."
+  part:
+    en: "A good part of the acid is split now, and the short formula is off. The crossing is still one point."
+    vi: "Bây giờ một phần đáng kể của axit đã phân li, và công thức ngắn bị sai. Giao điểm vẫn chỉ có một."
+  water:
+    en: "Most of the charge comes from the water itself. The acid hardly moves the pH."
+    vi: "Phần lớn điện tích đến từ chính nước. Axit hầu như không làm thay đổi pH."
+checks:
+  - in: {pk: 4.76, x: -1}
+    out: {ph: 2.882862536135044, split: 1.3095963661544991, short: 2.88, say: short}
+  - in: {pk: 4.76, x: -5}
+    out: {ph: 5.148701561171153, split: 70.99247116869513, short: 4.88, say: part}
+  - in: {pk: 9.25, x: -8}
+    out: {ph: 6.9998786, say: water}

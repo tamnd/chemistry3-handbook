@@ -31,3 +31,10 @@ title: Solutions
 3. $\mathrm{p}K_\mathrm{b} = 14.00 - 9.25 = 4.75$, so $K_\mathrm{b} = 10^{-4.75} = 1.8\times10^{-5}$.
 4. Basic. The ethanoate ion is the base of a weak acid. It takes a few protons from water and leaves $\ce{OH-}$. The sodium ion does nothing.
 :::
+
+::: answer chk:the-weak-acid
+1. $h = 10^{-3.0} = 0.0010$, so 1 percent is split. $K_\mathrm{a} = 0.0010^2/0.099$, about $1.0\times10^{-5}$.
+2. By about one step, half a step for each factor of ten. Hydrochloric acid goes up by two steps.
+3. $1.31\times10^{-3}$. The other two are negative, and there is no negative concentration. This is ethanoic acid with 0.10 mol/L.
+4. For the ammonium ion. There $c$ is many million times $K_\mathrm{a}$. For hydrogen fluoride $K_\mathrm{a} = 6.9\times10^{-4}$, so $c$ is only 14 times $K_\mathrm{a}$. Then $\varepsilon = 0.13$, and the short formula is 14 percent too high.
+:::
