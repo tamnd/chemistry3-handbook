@@ -10,13 +10,13 @@ At the start of this chapter you made a prediction. You take twice as much soda 
 
 Write it down once more before you start: with 5 g of acid, the loss stops growing at ______ g of soda, because ______.
 
-::: lab lab:eqp-lost-mass (The lost mass) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="baking-soda 36 g, citric-acid 30 g 5 %, water, safety-glasses 1 piece"}
+::: lab lab:eqp-lost-mass (The lost mass) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="baking-soda 36 g, citric-acid 30 g 5 %, water, safety-glasses 2 pieces"}
 
 You fill six cups, one after the other. Each has the same acid, and each gets another amount of soda. For each one you write down the mass before and the mass after.
 
 ::: safety {ghs=GHS07}
 
-- **Wear:** safety glasses from the first bag to the last rinse. The powder of citric acid and the drops from the foam sting in the eye. That is what the exclamation mark (GHS07) on the acid says.
+- **Wear:** safety glasses for everybody at the table, from the first bag to the last rinse. The powder of citric acid and the drops from the foam sting in the eye. That is what the exclamation mark (GHS07) on the acid says.
 - **Keep every cup open.** Never do this in a bottle, a jar with a lid or a bag. One cup makes up to 2 litres of gas, and a closed vessel can burst.
 - **Do not put your face over the cup.** The gas stings in the nose. Open a window.
 - **Not for food.** Nobody drinks what is in the cups. Wash the spoon and the cups before they go back to the kitchen.
