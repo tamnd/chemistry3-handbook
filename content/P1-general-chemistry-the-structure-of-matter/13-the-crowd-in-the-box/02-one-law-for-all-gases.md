@@ -144,7 +144,11 @@ Each term is the pressure that this gas would have if it had the whole box for i
 One box of dry air, and its three main gases, each by itself in the same box. Of 100 particles, 78 are nitrogen, 21 are oxygen and one is argon [@noaa1976, Table 3]. Carbon dioxide is too rare for this picture. All boxes have the same temperature.
 :::
 
-Your blood takes up oxygen by its partial pressure. On a mountain 5500 m high, the air still has 21 percent of oxygen. But its whole pressure is only 50.5 kPa in the mean [@noaa1976, Table I], half of that at the sea. So the partial pressure of the oxygen falls from 21.2 kPa to 10.6 kPa. You gasp, though the air has the same mixture. Each breath brings half as many oxygen molecules, if your lungs are as warm as before.
+Your blood takes up oxygen by its partial pressure. On a mountain 5500 m high, the air still has 21 percent of oxygen. But its whole pressure is only 50.5 kPa in the mean [@noaa1976, Table I], half of that at the sea. So the partial pressure of the oxygen falls from 21.2 kPa to 10.6 kPa. You gasp, though the air has the same mixture. Each breath brings half as many oxygen molecules, if your lungs are as warm as before. In @fig:gas-air-on-a-mountain you can count them.
+
+::: figure fig:gas-air-on-a-mountain {fig=p1-13-air-on-a-mountain width=0.8}
+Two equal boxes of dry air at one temperature. The mixture is the same, and on the mountain there is half as much of it. Argon is left out. The pressures are from [@noaa1976, Tables 3 and I].
+:::
 
 So we have a law with four quantities, and it holds for all gases alike. That is a success, and it should bother you. Why does a gas not care which molecules it has? What does a molecule *do*, so that a hotter gas presses harder? The law is silent about it. For an answer you have to look at one molecule and one wall.
 
