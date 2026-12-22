@@ -185,6 +185,20 @@
     en: [subshells]
   home: P1/07-why-does-the-table-have-this-shape/02-the-mountains
   prerequisites: [orbital, quantum-number]
+- id: block
+  term:
+    en: block
+  forms:
+    en: [blocks]
+  home: P1/07-why-does-the-table-have-this-shape/04-the-shape-of-the-table
+  prerequisites: [subshell, electron-configuration]
+- id: valence-electrons
+  term:
+    en: valence electrons
+  forms:
+    en: [valence electron]
+  home: P1/07-why-does-the-table-have-this-shape/04-the-shape-of-the-table
+  prerequisites: [electron-configuration]
 - id: effective-nuclear-charge
   term:
     en: effective nuclear charge

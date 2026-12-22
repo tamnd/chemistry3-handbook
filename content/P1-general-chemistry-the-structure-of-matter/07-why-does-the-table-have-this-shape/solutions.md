@@ -27,3 +27,11 @@ title: Answers
 4. After argon the next room is 4s, and it takes two electrons. Vanadium is $[\ce{Ar}]\,3\mathrm{d}^3\,4\mathrm{s}^2$.
 5. It has ten electrons, so it is neon, but not in the ground state. One electron sits too high. It falls back to 2p and the atom sends out a photon.
 :::
+
+::: answer chk:the-shape-of-the-table
+1. 5s, 4d and 5p. The row runs from rubidium, element 37, to xenon, element 54.
+2. $4\mathrm{p}^5$, so $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2\,4\mathrm{p}^5$. It is element 35, bromine.
+3. It stands in column 2, under calcium and barium, and has two electrons in 7s. So it should react with water and give hydrogen, faster than calcium does. The column does not tell you that it is also radioactive.
+4. Shell 3 has 18 places. Row 3 has 8 elements, because 4s fills before 3d and opens a new row.
+5. By $n$ only. The lengths are 2, 8, 18 and 32, the full sizes of the shells 1 to 4.
+:::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="130.69pt" viewBox="0 0 378.1 130.69">
 <!-- figure p1-07-fill-the-boxes from figs/P1/p1-07-fill-the-boxes.py, function fill_the_boxes; fig:per-fill-the-boxes -->
-<metadata id="m3-figure">{"name": "p1-07-fill-the-boxes", "source": "figs/P1/p1-07-fill-the-boxes.py", "function": "fill_the_boxes", "labels": ["fig:per-fill-the-boxes"], "sha256": "656d60fe434b765838adcf846cd6f17b442baa657f36c95df9a0ccad3c554489", "kind": "drawing", "alt": "Boxes in the order 1s, 2s, 2p, 3s, 3p, 4s, 3d. Carbon has 2, 2 and two single electrons in 2p. Oxygen has 2, 2 and four in 2p, one pair and two single. Iron has 2, 2, 6, 2, 6, 2 and six in 3d, one pair and four single."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-fill-the-boxes", "source": "figs/P1/p1-07-fill-the-boxes.py", "function": "fill_the_boxes", "labels": ["fig:per-fill-the-boxes"], "sha256": "edbf6b013e93412e7089a3dc561df6015611e6a582a7bf68fa511191e585c2e7", "kind": "drawing", "alt": "Boxes in the order 1s, 2s, 2p, 3s, 3p, 4s, 3d. Carbon has 2, 2 and two single electrons in 2p. Oxygen has 2, 2 and four in 2p, one pair and two single. Iron has 2, 2, 6, 2, 6, 2 and six in 3d, one pair and four single."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

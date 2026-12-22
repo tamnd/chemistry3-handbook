@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.15pt" height="241.27pt" viewBox="0 0 343.15 241.27">
 <!-- figure p1-07-rooms-and-floors from figs/P1/p1-07-rooms-and-floors.py, function rooms_and_floors; fig:per-rooms-and-floors -->
-<metadata id="m3-figure">{"name": "p1-07-rooms-and-floors", "source": "figs/P1/p1-07-rooms-and-floors.py", "function": "rooms_and_floors", "labels": ["fig:per-rooms-and-floors"], "sha256": "8b8a6f8e6b4075a60183715f9a8829f36b5d86b72c9d3c2330f3be5f9f20ba20", "kind": "drawing", "alt": "Rows of boxes at rising heights. From the bottom: 1s one box, 2s one, 2p three, 3s one, 3p three, 4s one, 3d five, 4p three. The 3d boxes stand a little above the 4s box, and there is a wide gap between 1s and 2s."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-rooms-and-floors", "source": "figs/P1/p1-07-rooms-and-floors.py", "function": "rooms_and_floors", "labels": ["fig:per-rooms-and-floors"], "sha256": "724f0bd1607596cf2bda0ec6dade54b45c3d254fa772f80fc70e81d37a64737d", "kind": "drawing", "alt": "Rows of boxes at rising heights. From the bottom: 1s one box, 2s one, 2p three, 3s one, 3p three, 4s one, 3d five, 4p three. The 3d boxes stand a little above the 4s box, and there is a wide gap between 1s and 2s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

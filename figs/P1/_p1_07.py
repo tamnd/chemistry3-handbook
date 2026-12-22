@@ -19,9 +19,9 @@ from chb.figlib import tint
 ACC = "#0F6868"
 WARM = "#B45309"
 BLOCK = {"s": "#1D4ED8", "p": "#B45309", "d": "#0D9488", "f": "#86198F"}      # the four blocks, in this order
-LETTER = "spdf"
+LETTER = "spdfg"
 RIDGE = {"1s": "#1D4ED8", "2s": "#B45309", "2p": "#0D9488", "3s": "#86198F", "3p": "#BE123C"}      # one colour for one ridge
-ROOMS = {"s": 1, "p": 3, "d": 5, "f": 7}
+ROOMS = {"s": 1, "p": 3, "d": 5, "f": 7, "g": 9}
 _ROWS = yaml.safe_load((Path(__file__).resolve().parents[2] / "elements.yaml").read_text(encoding="utf-8"))
 _ROWS = _ROWS if isinstance(_ROWS, list) else _ROWS["elements"]
 CONFIG = {row["symbol"]: row["configuration"] for row in _ROWS if "configuration" in row}
@@ -72,6 +72,26 @@ def fill(z, names=None, rooms=2):
     return out
 
 
+def block(z):
+    """The block of element z by the rule: the kind of the subshell that takes the last electron."""
+    return list(fill(z))[-1][1]
+
+
+def rows_of(names=None, rooms=2, top=118):
+    """The rows of a table in which a new row begins with each s subshell: a list of rows of [name, places]."""
+    out = []
+    for name in names or ORDER:
+        if name[1] == "s":
+            out.append([])
+        n = min(rooms * ROOMS[name[1]], top)
+        if n:
+            out[-1].append((name, n))
+        top -= n
+        if not top:
+            break
+    return [r for r in out if r]
+
+
 def measured(symbol):
     """The measured ground configuration, from elements.yaml."""
     text, out = CONFIG[symbol], {}
@@ -90,6 +110,7 @@ def hund(name, held):
 
 
 NOBLE = (0, 2, 10, 18, 36, 54, 86, 118)
+assert [sum(n for _, n in r) for r in rows_of()] == [b - a for a, b in zip(NOBLE, NOBLE[1:], strict=False)] == [2, 8, 8, 18, 18, 32, 32]
 assert ORDER[:9] == ["1s", "2s", "2p", "3s", "3p", "4s", "3d", "4p", "5s"]
 for _s, _row in LEVELS.items():                   # each element has a peak for each subshell that the rule fills
     assert list(_row) == list(fill(el.element(_s).number)) and measured(_s) == fill(el.element(_s).number)
