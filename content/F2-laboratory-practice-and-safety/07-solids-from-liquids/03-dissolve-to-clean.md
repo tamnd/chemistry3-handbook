@@ -121,7 +121,7 @@ The curve is the first question, and there are three more. Does the liquid leave
 ::: check chk:cry-clean
 1. Why does recrystallization help against dirt inside the crystals, and rinsing does not?
 2. 1.50 g of benzoic acid are dissolved in 60 g of boiling water. How much can come back at 0 °C, and how much at 20 °C?
-3. A student wants to save time and puts the boiling flask into ice. The mass of the product is as good as that of the neighbour. What is worse?
+3. To save time, a student puts the boiling flask into ice. The mass of the product is as good as that of the neighbour. What is worse?
 4. In which of the two filtrations is the product in the filtrate? What happens to it if the funnel is cold?
 5. In 50 g of hot water there are 2.00 g of the product and 0.05 g of a dirt. At 0 °C each of the two dissolves up to 0.170 g in 100 g of water. Does the dirt come out? And if there are 0.20 g of it?
 :::
