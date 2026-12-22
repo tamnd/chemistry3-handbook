@@ -31,7 +31,7 @@ This is work with numbers only. Thorium, its gas and the deposit are radioactive
 3. **Three guesses.** Subtract the values from the readings, square the six differences and add them. Call the sum $Q$. Do the same for 57 min and for 64 min. In a group, each person takes one guess.
 4. **The lowest point.** Near its lowest point $Q$ is nearly a parabola. Find that point with @eq:req-lab-lowest. This is your fast half-life.
 5. **The exchange.** Take 57 min for the first step and the slow half-life for the second. Calculate the curve at 60 min and at the top. What has changed? Calculate also $[\mathrm{B}]/[\mathrm{A}]_0$ at the top for both orders.
-6. **The clock.** The deposit formed during ten minutes. The table does not say when the clock started. Suppose it started when the rod came out. Then the deposit was already about 5 minutes old on average, so put $t + 5$ min for $t$ in the curve, and do steps 2 to 4 again. Suppose next that it started when the rod went in, and take $t - 5$ min.
+6. **The clock.** The deposit formed during ten minutes. The table does not say when the clock started. So try both ends. Suppose it started when the rod came out. Then the deposit was already about 5 minutes old on average, so put $t + 5$ min for $t$ in the curve, and do steps 2 to 4 again. Suppose next that it started when the rod went in, and take $t - 5$ min.
 7. **Your judgement.** What is the fast half-life, and how sure are you? Which step is first?
 
 :::
@@ -66,9 +66,13 @@ Do your own work first. We found these numbers.
 Left: the logarithms of the first table and the best line. Right: the sum $Q$ for each guess of the fast half-life. The three curves belong to three beginnings of the clock. The vertical line is the half-life of today.
 :::
 
-**How sure is it?** The scatter of the six readings leaves some room. For all values from 54 to 59 min the misfit stays below 1.5 percent. But the clock does more. Five minutes in the time move the half-life by about eight minutes. The fit cannot warn you, because it does not know that the clock is a question.
+**How sure is it?** The scatter of the six readings leaves some room. For all values from 54 to 59 min the misfit stays below 1.5 percent. But the clock does more. Five minutes in the time move the half-life by about eight minutes.
 
-So does the rod of 1905 agree with 60.5 min? With the clock as it stands in the formula, the best value is three to four minutes too low. Now add 2 minutes to each time. Then the curve for 60.5 min misses the readings by 1.2 percent, as little as the best one did. We cannot prove that this is what happened. But a small shift that nobody wrote down is enough to explain the difference, and so there is no reason to doubt the half-life of today.
+Does the fit notice? A little. With its best half-life the misfit is 1.1 percent for the clock as it stands, 1.9 percent for $t + 5$ min and 2.9 percent for $t - 5$ min. In @fig:req-lab-parabola the three curves have their floors at three heights. So the plain clock fits best and the early start fits worst. But a shift of one or two minutes does not show in six readings with two decimals.
+
+So does the rod of 1905 agree with 60.5 min? With the clock as it stands in the formula, the best value is three to four minutes too low. Now add 2 minutes to each time. Then the curve for 60.5 min misses the readings by 1.2 percent, as little as the best one did. So a small shift *could* explain the difference, and it is tempting to stop here.
+
+But the book hints at the other direction. In its figure the time axis begins with the exposure. The text says that the activity rose to five times its initial value after the rod had come out [@rutherford1905, pages 304 and 305], and a fifth is not far from the first reading, 0.23. So perhaps this reading was taken only five minutes after the removal. That is the clock with $t - 5$ min. It takes the half-life further away from 60.5 min, and it fits worst. The two hints do not agree, and we do not know the reason for the difference. What the six readings give you is this: about one hour, and the clock leaves an uncertainty of nearly ten minutes.
 
 **Which step is first?** The two tables cannot tell you, however long you fit. The heated wire of @sec:req-decide can. What was left on it fell by half in about one hour, so the fast half-life belongs to B, and the slow step comes first.
 
