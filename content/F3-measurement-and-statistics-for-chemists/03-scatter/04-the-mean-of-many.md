@@ -69,7 +69,7 @@ Do not mix up the two numbers. The standard deviation $s$ says how far the next 
 One analysis of the rod scatters by \qty{0.003}{%}. How many do you need for a mean that is good to \qty{0.001}{%}?
 
 Solve @eq:sca-mean-of-many for $N$:
-$$ N = \left(\frac{\qty{0.003}{%}}{\qty{0.001}{%}}\right)^2 = \qty{9.0}{}. $$
+$$ N = \left(\frac{\qty{0.003}{%}}{\qty{0.001}{%}}\right)^2 = \qty{9}{}. $$
 Nine analyses. For a mean good to 0.0003 percent, ten times better than one analysis, you need a hundred. Read both from the line in @fig:sca-root-of-n.
 :::
 
@@ -95,7 +95,7 @@ How did the mean get rid of the high first result? You might think that low resu
 
 The lone 0.082 comes as number 74. It lifts the mean by 0.0002 percent and pushes the line out of the band for one step. A far result does less harm to a mean of 74 than to a mean of four.
 
-The line is outside the band eight times in all, most of them at the start. That is as it should be. The band is one standard deviation wide on each side, and a bell leaves one case in three outside.
+The line is outside the band eight times in all, most of them at the start. For a single mean the chance to lie outside is about one in three. But the dots of this line are not 100 separate means. Each one carries all the results before it, and the last one is the centre of the band. So the line can stay outside for a while at the start, and at the end it has to come in.
 
 ::: check chk:the-mean-of-many
 1. A pipette scatters by 0.12 mL for one filling. By how much does the mean of 16 fillings scatter?
