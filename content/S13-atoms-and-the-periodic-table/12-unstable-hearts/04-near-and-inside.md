@@ -34,7 +34,7 @@ People had to learn this in a hard way. About a hundred years ago young women pa
 
 In 1987, in Goiânia in Brazil, a hospital machine was left behind in an empty building. Two people took out a part, because the metal could be sold. A capsule in it held caesium-137, as a powder that glowed blue in the dark. Friends and relatives came to see it, and some put the powder on their skin. Nobody knew what it was. Later 112 000 people were examined. On 249 of them, or in them, there was caesium. Four died [@iaeagoiania1988].
 
-So remember one rule for finds. A strange metal part with a sign of three black blades on yellow stays where it is. Go away from it, and call the fire brigade or the police. An old watch that once glowed stays closed, and nobody scrapes its paint. While it is closed it is usually no danger [@epaantiques2026].
+So remember one rule for finds. A strange metal part with a sign of three black blades on yellow stays where it is. Do not touch it and do not open it. Go away from it, keep other people away, and call the fire brigade or the police. If somebody has touched it, say so in the call. An old watch that once glowed stays closed, and nobody scrapes its paint. While it is whole and closed it is usually no danger [@epaantiques2026]. If its glass is broken, do not touch it, and ask the same people what to do.
 
 ## What doctors do with it {#sec:dec-doctors}
 

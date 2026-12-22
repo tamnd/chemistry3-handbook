@@ -24,7 +24,7 @@ Take twenty minutes. You need 20 coins of one kind and a cup of plastic or paper
 - **Eyes:** the coins fall from a low cup onto a soft towel. They do not break and they do not fly, so you need no safety glasses.
 - **Afterwards:** wash your hands with soap. Many people have touched the coins.
 - **Throw away:** nothing. The coins go back into the purse, and the paper cup into the waste bin.
-- **If something goes wrong:** somebody has swallowed a coin, or you think so. Call the emergency number of your country at once if the person cannot breathe well. In all other cases call a doctor or the poison centre without delay. Write the number here before you start: ______.
+- **If something goes wrong:** if somebody has swallowed a coin, or perhaps has, call the emergency number of your country at once. Do not wait for a sign that something is wrong, and do not make the person vomit. Write the number here before you start: ______.
 
 :::
 

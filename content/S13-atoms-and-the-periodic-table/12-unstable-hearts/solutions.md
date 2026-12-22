@@ -25,7 +25,7 @@ title: Solutions
 
 ::: answer chk:near-and-inside
 1. No. The radiation went through her, and now it has stopped. She carries no source. The dose of that minute stays in her count.
-2. It is contamination. The shoes stay outside in a closed bag, so that the dust does not get into the home.
+2. It is contamination. The shoes stay outside in a closed bag, and the person washes the hands, so that the dust does not get into the home.
 3. The outer layer of the skin stops alpha particles. In the lung no such layer is in the way, and all the energy goes into living cells.
 :::
 
