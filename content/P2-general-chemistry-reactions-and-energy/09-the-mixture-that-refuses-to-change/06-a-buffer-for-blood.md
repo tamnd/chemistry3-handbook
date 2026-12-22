@@ -68,7 +68,7 @@ The $\mathrm{p}K_\mathrm{a}$ that eight mixtures seem to have at 25 °C, compute
 
 | | 25 °C | 38 °C |
 | --- | --- | --- |
-| the simple equation | 7.742 | 7.727 |
+| the simple equation | 7.742 | 7.728 |
 | with the crowd of ions | 7.396 | 7.374 |
 | measured in 1961 | 7.413 | 7.382 |
 
