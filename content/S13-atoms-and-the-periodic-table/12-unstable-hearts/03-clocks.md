@@ -23,17 +23,17 @@ The share of carbon-14 that is left. The curve starts at 1 on the day of death. 
 ::: example ex:dec-bone (How old is the bone?)
 A bone has a quarter of the carbon-14 that a living animal has. A quarter is a half of a half, so two half-lives have passed:
 <!-- chb:allow U003 years are words here -->
-$$ t = 2 \times 5700 \text{ years} = 11\,400 \text{ years} $$
-Now look at a bone that is 50 000 years old:
+$$ t = 2 \times 5700 \text{ years} = 11{,}400 \text{ years} $$
+Now look at a bone that is 50,000 years old:
 <!-- chb:allow U003, U002, N001 n is a count of half-lives here, and years are words -->
-$$ n = \frac{50\,000 \text{ years}}{5700 \text{ years}} = 8.8, \qquad \left(\tfrac{1}{2}\right)^{8.8} = 0.0023 $$
+$$ n = \frac{50{,}000 \text{ years}}{5700 \text{ years}} = 8.8, \qquad \left(\tfrac{1}{2}\right)^{8.8} = 0.0023 $$
 Only 0.23 percent of the carbon-14 is left. That is hard to measure. And there is something worse.
 :::
 
-Suppose that this old bone lies in the soil, and a little carbon of today gets into it. Only one part in a hundred is new. How old does the bone look? @fig:dec-where-a-clock-stops has the answer: about 36 000 years. The little bit of new carbon has more than four times as much carbon-14 as all the rest. So the clock is good for up to about 50 000 years. And it needs a sample without any new carbon.
+Suppose that this old bone lies in the soil, and a little carbon of today gets into it. Only one part in a hundred is new. How old does the bone look? @fig:dec-where-a-clock-stops has the answer: about 36,000 years. The little bit of new carbon has more than four times as much carbon-14 as all the rest. So the clock is good for up to about 50,000 years. And it needs a sample without any new carbon.
 
 ::: figure fig:dec-where-a-clock-stops {fig=s13-12-where-a-clock-stops width=1}
-How old a bone looks when one part in a hundred of its carbon is new. Young bones hardly change. For old bones the clock stops near 38 000 years.
+How old a bone looks when one part in a hundred of its carbon is new. Young bones hardly change. For old bones the clock stops near 38,000 years.
 :::
 
 ::: note {for=history}

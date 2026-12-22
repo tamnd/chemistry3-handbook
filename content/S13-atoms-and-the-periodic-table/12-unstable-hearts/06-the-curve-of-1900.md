@@ -37,7 +37,7 @@ Do your own work first. This is what we found.
 - One curve near all the points gives 61 s.
 - Tables of today have 55.6 s [@iaealivechart2026].
 
-So his first value was a good one, and it was not exact. Why do the points not lie on the curve? A small current is hard to read, so each reading has an error.
+Rutherford wrote that the radiation falls to one half in about one minute [@rutherford1900]. So his first value was a good one, and it was not exact. Why do the points not lie on the curve? A small current is hard to read, so each reading has an error.
 
 The chance in a decay can be seen too. Ten years later Rutherford and Hans Geiger counted single alpha particles, one flash for each. For one minute they wrote down the flashes in each eighth of a minute: 3, 7, 4, 4, 2, 3, 2, 0 [@rutherford1910]. The source was the same all the time.
 

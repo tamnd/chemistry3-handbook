@@ -11,7 +11,7 @@ SHOW = "Og-294", "Cn-282", "Fl-286", "Rn-220", "F-18", "Rn-222", "I-131", "H-3",
 NAME = {"Og": "oganesson", "Cn": "copernicium", "Fl": "flerovium", "Rn": "radon", "F": "fluorine", "I": "iodine", "H": "hydrogen", "Ra": "radium", "C": "carbon", "U": "uranium"}
 AT = {"Og-294": 1, "Cn-282": -1, "Fl-286": 1, "Rn-220": 1, "F-18": 1, "Rn-222": -1, "I-131": 1, "H-3": -1, "Ra-226": 1, "C-14": -1, "U-235": 1, "U-238": -1}
 LO, HI = -4, 18
-MARKS = {-4: "0.1 ms", -2: "10 ms", 0: "1 s", 2: "100 s", 4: "3 h", 6: "12 d", 8: "3 y", 10: "300 y", 12: "30 000 y", 14: "", 16: "300 million y", 18: ""}
+MARKS = {-4: "0.1 ms", -2: "10 ms", 0: "1 s", 2: "100 s", 4: "3 h", 6: "12 d", 8: "3 y", 10: "300 y", 12: "30,000 y", 14: "", 16: "300 million y", 18: ""}
 assert abs(1e4 / 3600 - 2.8) < 0.05 and abs(1e6 / 86400 - 11.6) < 0.05 and abs(1e8 / YEAR - 3.2) < 0.05 and abs(1e16 / YEAR / 1e6 - 317) < 1
 
 

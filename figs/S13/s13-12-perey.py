@@ -5,17 +5,18 @@ from _s13_12 import LIVE
 
 from chb.figlib import FULL, figure, photo
 
-DATES = ((1909, "born near Paris"), (1929, "assistant of Marie Curie, at 19"), (1939, "finds element 87"),
+DATES = ((1909, "born near Paris"), (1929, "assistant of Marie Curie, at 19"), (1939, "element 87 is announced"),
          (1946, "doctor of science"), (1949, "professor in Strasbourg"), (1962, "first woman in the Academy"), (1975, "dies of a cancer"))
 
 
 @figure("s13-12-perey", size=(FULL, 2.7), kind="photograph",
         alt="On the left a drawn portrait of a woman with short dark hair. On the right a line of time from the top to the bottom: "
-            "1909 born near Paris, 1929 assistant of Marie Curie at 19, 1939 finds element 87, 1946 doctor of science, 1949 "
+            "1909 born near Paris, 1929 assistant of Marie Curie at 19, 1939 element 87 is announced, 1946 doctor of science, 1949 "
             "professor in Strasbourg, 1962 first woman in the Academy, 1975 dies of a cancer.")
 def perey(c):
     page(c, 5.28, 2.7)
-    photo.show(c, photo.read("photos/perey-portrait"), width=4.6, at=(0.3, 6.7))
+    photo.show(c, photo.read("photos/perey-portrait"), width=4.6, at=(0.3, 6.7), credit=False)
+    c.text((0.3, 0.35), "Drawing: Waltercolor, CC BY-SA 4.0", pos="right", size="footnotesize")
     x, top, low = 6.2, 6.4, 1.2
 
     def y(year):

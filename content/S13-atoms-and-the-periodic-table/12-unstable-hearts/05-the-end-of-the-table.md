@@ -8,7 +8,7 @@ We go back to Paris, and to the woman of the opening. @fig:dec-perey shows her.
 Marguerite Perey (1909 to 1975), drawn by Waltercolor in 2022. Beside it are some dates of her life.
 :::
 
-The two sums say 87. But a sum is only an idea. Perey had only a few atoms, and in two hours nearly all of them were gone. How can one show that they belong in this box of the table and in no other? She let them do chemistry.
+The two sums say 87. But a sum is only an idea. Perey had far too few atoms to see or to weigh, and in two hours nearly all of them were gone. How can one show that they belong in this box of the table and in no other? She let them do chemistry.
 
 @fig:dec-cell-87 shows the box. In 1938 it was empty. It lies under caesium, in the first column. So the unknown element should go where caesium goes.
 
@@ -22,9 +22,9 @@ Perey let the new substance collect in the actinium. Then she brought the actini
 
 So the substance is a relative of caesium. And it comes from element 89 by the loss of an alpha particle. Both ways lead to the box 87. At first she called it actinium K. Later she named it *francium*, after her country. It was the last element that was found in nature before anybody had made it [@wikipediafrancium2026].
 
-She was a laboratory assistant, so a professor read her note to the Academy for her. In 1946 she became a doctor. In 1962 the same Academy elected her, as the first woman in its history. Even Marie Curie had not been let in. Perey died of a cancer. The work of those years was done with little protection, and she herself fought for better rules [@wikipediaperey2026].
+She was a laboratory assistant, so a professor read her note to the Academy for her. In 1946 she became a doctor. In 1962 the same Academy elected her as a corresponding member. She was the first woman in its history. Even Marie Curie had not been let in. Perey died of a cancer. The work of those years was done with little protection, and she herself fought for better rules [@wikipediaperey2026].
 
-Nobody has ever seen a piece of francium. The most that was ever held together was a cloud of about 300 000 atoms [@wikipediafrancium2026]. A grain of salt has more than a million million times as many.
+Nobody has ever seen a piece of francium. The most that was ever held together was a cloud of about 300,000 atoms [@wikipediafrancium2026]. A grain of salt has more than a million million times as many.
 
 ## Shorter and shorter {#sec:dec-heaviest}
 

@@ -36,7 +36,7 @@ Beta decay of hydrogen-3. One neutron has become a proton, and an electron leave
 Gamma radiation of radon-222, drawn as steps of energy. The numbers are thousands of electronvolts. In about 6 of 100 cases radium-226 takes the way over the upper step [@iaealivechart2026].
 :::
 
-**Gamma.** After a decay some nuclei have too much energy. They send it away as a packet of light with a certain energy. One packet of yellow light has 2 eV. This one has 186 000 eV. No ball leaves the nucleus, so radon stays radon.
+**Gamma.** After a decay some nuclei have too much energy. They send it away as a packet of light with a certain energy. One packet of yellow light has 2 electronvolts (eV). This one has 186,000 eV. No ball leaves the nucleus, so radon stays radon.
 
 This picture is wrong about the size of the nuclei, and about their look. A nucleus is no pile of hard balls. Its protons and neutrons move all the time, and nobody can say where each one is. Only the counts are true.
 

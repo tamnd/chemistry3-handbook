@@ -18,6 +18,7 @@ One decay in each second is called one *becquerel*, with the sign Bq. So the pot
 
 - *The nucleus as a heap of balls.* It is good for the two sums. It does not tell you which nuclei last and which do not.
 - *Nothing changes a half-life.* This is true for nearly everything that a chemist can do. When a nucleus catches an electron of its own atom, the electrons around it do count a little. For the clocks of this chapter the change is too small to matter.
+- *From element 84 on.* Bismuth-209, element 83, decays too, but so slowly that nobody notices it in a lifetime of the Earth [@iaealivechart2026].
 - *Carbon-14 as a simple clock.* In truth the air did not always have the same share, as the note in @sec:dec-carbon says. So an age from the simple rule is a first answer.
 
 ## For teachers

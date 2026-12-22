@@ -18,14 +18,14 @@ title: Solutions
 :::
 
 ::: answer chk:clocks
-1. One eighth is half of half of half. Three half-lives are $3 \times 5700 = 17\,100$ years.
-2. 70 million years are more than 12 000 half-lives. Not one atom of the old carbon-14 is left. Any carbon-14 in the bone would have come from outside.
+1. One eighth is half of half of half. Three half-lives are $3 \times 5700 = 17{,}100$ years.
+2. 70 million years are more than 12,000 half-lives. Not one atom of the old carbon-14 is left. Any carbon-14 in the bone would have come from outside.
 3. Too young. The clock counts the argon that is there, and some of it is gone.
 :::
 
 ::: answer chk:near-and-inside
 1. No. The radiation went through her, and now it has stopped. She carries no source. The dose of that minute stays in her count.
-2. It is contamination. The shoes stay outside in a closed bag, and the person washes the hands, so that the dust does not get into the home.
+2. It is contamination. The person tells the one who is responsible for the place, before going anywhere. The shoes stay outside in a closed bag, and the person washes the hands, so that the dust does not get into the home.
 3. The outer layer of the skin stops alpha particles. In the lung no such layer is in the way, and all the energy goes into living cells.
 :::
 
@@ -89,7 +89,7 @@ Irradiation: 1 and 4. Contamination: 2, 3 and 5. The persons 2, 3 and 5 still ge
 ::: solution exr:dec-five-cases
 1. The rays went through the body, and the machine is off. It is irradiation, and it is over.
 2. Dust is material. It goes along with the shoes, so it is contamination. Once the shoes are off and packed away, most of it is over.
-3. The sugar is in the body, so it is contamination, and it was done on purpose. After one day about 1 atom of 10 000 is left.
+3. The sugar is in the body, so it is contamination, and it was done on purpose. After one day about 1 atom of 10,000 is left.
 4. The radium stays in the closed case. A little gamma radiation comes through the glass, and it ends when the person goes away.
 5. Radon is a gas, and the person breathes it in. Most of it goes out with the next breath. Some of it decays in the lung, and what it becomes is solid and stays there. So it is contamination.
 

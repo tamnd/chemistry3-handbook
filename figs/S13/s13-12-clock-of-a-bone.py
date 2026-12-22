@@ -22,7 +22,7 @@ assert abs(T - 5.7) < 1e-9 and [round(age(s), 2) for s, _ in FINDS] == [2.04, 6.
 @figure("s13-12-clock-of-a-bone", size=(FULL, 2.75), kind="graph",
         alt="A falling curve: the share of carbon-14 that is left against the time since death, from 0 to 30 thousand years. Three "
             "finds are marked on it: a cloth with 0.78 at 2040 years, grains of wheat with 0.45 at 6570 years, and a bone with 0.25 "
-            "at 11 400 years.")
+            "at 11,400 years.")
 def curve(c):
     page(c, FULL, 2.75)
     f = ph.Frame(c, (0, 30), (0, 1.1), box=(1.3, 1.3, 12.6, 5.9))
@@ -34,4 +34,4 @@ def curve(c):
         c.segment(f(0, s), f(t, s), color=ALPHA, width=0.9, dash="dashed")
         c.arrow(f(t, s), f(t, 0), color=ALPHA, width=0.9)
         c.point(f(t, s), color=ALPHA, r=2.4)
-        c.text(f(t + 0.5, s + 0.045), f"{words}, {100 * t:.0f}0 years" if t < 10 else f"{words}, 11 400 years", pos="right", color=ALPHA)
+        c.text(f(t + 0.5, s + 0.045), f"{words}, {100 * t:.0f}0 years" if t < 10 else f"{words}, 11,400 years", pos="right", color=ALPHA)

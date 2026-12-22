@@ -8,7 +8,7 @@ Now we open the box of the prediction. @fig:dec-sixteen-atoms-four-runs has four
 Four runs with 16 atoms each. A ring with a dot is an atom that has decayed. A computer program chose the decays by chance.
 :::
 
-After two hours 2, 2, 3 and 5 atoms are left. Not one of the four boxes has exactly four. So the last answer was right: exactly four atoms are left in less than one box of four. But the number is always somewhere near four. In 86 of 100 boxes it lies between 2 and 6.
+After two hours 2, 2, 3 and 5 atoms are left. Not one of the four boxes has exactly four. So the last answer was right: exactly four atoms are left in less than one box of four. But the number is mostly somewhere near four. In 86 of 100 boxes it lies between 2 and 6.
 
 This picture is wrong about the atoms of a real sample. They do not sit in rows, and there are far more of them. It is right about the chance.
 
@@ -36,7 +36,7 @@ If one atom is pure chance, how could Perey measure 21 minutes? She had many ato
 The share that is left, for 20 atoms and for 2000 atoms. A computer program chose the decays by chance. The thin line is the rule: half is left after each half-life.
 :::
 
-Twenty atoms make rough steps. They are a bad clock. Two thousand atoms already follow the smooth line. With a million atoms, about 500 000 are left after one half-life. Chance seldom changes this number by more than 1000. The grain of radium in a watch has far more atoms than that. Chance has not gone away. It has only become too small to see.
+Twenty atoms make rough steps. They are a bad clock. Two thousand atoms already follow the smooth line. With a million atoms, about 500,000 are left after one half-life. Chance seldom changes this number by more than 1000. The grain of radium in a watch has far more atoms than that. Chance has not gone away. It has only become too small to see.
 
 ::: informal (In this book we say)
 The *half-life* is the time after which half of the atoms are left, in the mean of many cases. (Mean is another word for average.) Its sign is $T_{1/2}$. Each isotope has its own.

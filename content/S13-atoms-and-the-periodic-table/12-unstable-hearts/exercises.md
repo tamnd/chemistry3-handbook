@@ -75,7 +75,7 @@ For @exr:dec-judge-curves. The radiation of three samples against time. We made 
 ## Longer ones
 
 ::: exercise exr:dec-radium-of-1901 {level=3 kind=computation}
-A museum has a sample of radium-226 that was made in 1901. The half-life is 1600 years. What share of the radium is still there in 2026? Guess first: more than 90 percent, or less? Then find out how long the museum must wait until one tenth is gone.
+A museum has a sample of radium-226 that was made in 1901. The half-life is 1600 years. What share of the radium is still there in 2026? Guess first: more than 90 percent, or less? Then find out how many years after 1901 one tenth is gone.
 :::
 
 ::: exercise exr:dec-how-many-at-once {level=3 kind=estimation}

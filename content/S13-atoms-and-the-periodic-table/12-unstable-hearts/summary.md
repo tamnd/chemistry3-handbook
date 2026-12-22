@@ -9,7 +9,7 @@ A clean sample did not stay clean, and Marguerite Perey asked why. Her answer wa
 - *Two sums.* The mass numbers agree on both sides, and so do the proton numbers. They name the new element (@law:dec-two-sums).
 - *One atom* is pure chance. It has no age, and nobody can say when it will decay (@sec:dec-no-age).
 - *Many atoms* are a clock. After each half-life half of what was there is left (@law:dec-half).
-- *Clocks.* Carbon-14 is good for bones up to about 50 000 years. Potassium-40 and uranium are good for old rocks. Each clock needs a known start (@sec:clocks).
+- *Clocks.* Carbon-14 is good for bones up to about 50,000 years. Potassium-40 and uranium are good for old rocks. Each clock needs a known start (@sec:clocks).
 - *Near is not inside.* Irradiation ends when the source is gone. Contamination goes with you (@def:dec-contamination).
 - *The end of the table.* From element 84 on nothing lasts for ever. The last elements are known from a few atoms (@sec:dec-heaviest).
 

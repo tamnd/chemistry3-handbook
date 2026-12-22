@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s13-12-clock-of-a-bone from figs/S13/s13-12-clock-of-a-bone.py, function curve; fig:dec-clock-of-a-bone -->
-<metadata id="m3-figure">{"name": "s13-12-clock-of-a-bone", "source": "figs/S13/s13-12-clock-of-a-bone.py", "function": "curve", "labels": ["fig:dec-clock-of-a-bone"], "sha256": "3190d60aec4a2dc77ed5c5cdcc5997b41d09fc569f7214847e991379bb9ba885", "kind": "graph", "alt": "A falling curve: the share of carbon-14 that is left against the time since death, from 0 to 30 thousand years. Three finds are marked on it: a cloth with 0.78 at 2040 years, grains of wheat with 0.45 at 6570 years, and a bone with 0.25 at 11 400 years."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-clock-of-a-bone", "source": "figs/S13/s13-12-clock-of-a-bone.py", "function": "curve", "labels": ["fig:dec-clock-of-a-bone"], "sha256": "bb913407a336eb4c0967ce49d12ee8786dccab0787fd4eef980c17e647d6d9c9", "kind": "graph", "alt": "A falling curve: the share of carbon-14 that is left against the time since death, from 0 to 30 thousand years. Three finds are marked on it: a cloth with 0.78 at 2040 years, grains of wheat with 0.45 at 6570 years, and a bone with 0.25 at 11,400 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -371,19 +371,18 @@
 <g fill="#b45309">
 <use xlink:href="#glyph-1-11" x="191.063" y="124.977"/>
 <use xlink:href="#glyph-1-11" x="195.221" y="124.977"/>
+<use xlink:href="#glyph-1-25" x="199.379" y="124.977"/>
+<use xlink:href="#glyph-1-12" x="201.346" y="124.977"/>
+<use xlink:href="#glyph-1-27" x="205.504" y="124.977"/>
+<use xlink:href="#glyph-1-27" x="209.662" y="124.977"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-12" x="201.615" y="124.977"/>
-<use xlink:href="#glyph-1-27" x="205.773" y="124.977"/>
-<use xlink:href="#glyph-1-27" x="209.931" y="124.977"/>
+<use xlink:href="#glyph-1-23" x="216.056" y="124.977"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-23" x="216.324" y="124.977"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-1-4" x="220.867" y="124.977"/>
-<use xlink:href="#glyph-1-2" x="224.864" y="124.977"/>
-<use xlink:href="#glyph-1-3" x="228.95" y="124.977"/>
-<use xlink:href="#glyph-1-18" x="232.277" y="124.977"/>
+<use xlink:href="#glyph-1-4" x="220.598" y="124.977"/>
+<use xlink:href="#glyph-1-2" x="224.595" y="124.977"/>
+<use xlink:href="#glyph-1-3" x="228.682" y="124.977"/>
+<use xlink:href="#glyph-1-18" x="232.008" y="124.977"/>
 </g>
 </svg>
