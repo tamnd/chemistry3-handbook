@@ -68,7 +68,11 @@ If you read the curve with care, you find a riddle. The floor lies at $-458$ kJ/
 
 The molecule never rests on the floor. Its nuclei are light, and like the electron in a box of Chapter 6 they cannot lie still in a narrow place. Even in the coldest gas they tremble along the bond, and the least motion that nature allows keeps them 26 kJ/mol above the floor. From there it is 432 kJ/mol to the edge, and this height is known to one part in a hundred million [@liu2009]. The last 4 kJ/mol belong to the temperature. At 25 °C one mole of molecules turns into two moles of flying atoms. These carry a little more energy of motion, and they need more room.
 
-So "the depth" has three values: 458 for the curve, 432 for a cold molecule and 436 for the gas in your room. In this book $D$ is the third one, because it fits the tables. Look at the temperature and at the wording when you compare two books.
+So "the depth" has three values: 458 for the curve, 432 for a cold molecule and 436 for the gas in your room. In this book $D$ is the third one, because it fits the tables. @fig:bon-three-depths draws them side by side. Look at the temperature and at the wording when you compare two books.
+
+::: figure fig:bon-three-depths {fig=p1-09-three-depths width=1}
+One valley and three depths, in kJ/mol. The graph shows the curve of hydrogen, and the arrows stand to the right of it. The coloured line is the lowest state that the nuclei may have. The arrow for the gas ends 4 kJ/mol above the edge.
+:::
 
 <!-- chb:allow W006 the depth of a valley is a number in kJ/mol -->
 ## Short and deep {#sec:bon-short-and-deep}

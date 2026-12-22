@@ -105,7 +105,11 @@ Look again at the three open points among the metals. Silicon conducts a little,
 
 The third one is. Caesium gold, CsAu, is made from two metals, and it lies well inside the corner. Yet it is transparent, and its electrons are not free [@jansen2005]. Gold holds on to one more electron so strongly that it takes it from caesium, as chlorine does. The table with its one number for gold does not know this.
 
-There is one more thing that the map cannot know. Diamond and graphite are both carbon, so they have the same point. Diamond is hard, clear and does not conduct. Graphite is soft, black, and does. The map knows *which* atoms you have. It does not know how they are *arranged*.
+There is one more thing that the map cannot know. Diamond and graphite are both carbon, so they have the same point. Diamond is hard, clear and does not conduct. Graphite is soft, black, and does. The map knows *which* atoms you have. It does not know how they are *arranged*. @fig:bon-one-point-two-nets shows the two nets.
+
+::: figure fig:bon-one-point-two-nets {fig=p1-09-one-point-two-nets width=1}
+Two crystals of carbon, not to one scale. In diamond each atom has four neighbours at equal distances, on all sides. In graphite it has three near ones in a flat sheet, and the next sheet is far away. The atoms at the rim have more neighbours than the picture shows. Distances in graphite from [@handbookgraphite].
+:::
 
 ## One row of the table, one walk {#sec:bon-row-of-oxides}
 

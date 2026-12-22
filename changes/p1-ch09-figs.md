@@ -1,0 +1,1 @@
+- Added: P1, chapter 9: six figures. They show the three depths of one valley, the prices of the bonds in ethanol, the outer ions of a cube of salt cut in halves and quarters, a fault that runs through copper, diamond beside graphite, and why the lamp of the lab is red.
