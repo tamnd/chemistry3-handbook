@@ -19,7 +19,7 @@ The *ionization energy* is the energy that takes one electron out of a single at
 For sodium we write it like this. The (g) says that the atoms are in a gas, each one by itself.
 $$ \ce{Na(g) -> Na+(g) + e-}, \qquad E_1 = \qty{5.139}{eV} $$
 
-How much is 5.139 eV? A small battery has 1.5 volts. Put four of them in a row, and they give an electron 6 eV. That is enough for the first electron of sodium. Three of them are too few.
+How much is 5.139 eV? A small battery has 1.5 volts. Four of them in a row would give an electron 6 eV. That is enough for the first electron of sodium, and three of them are too few. This compares numbers, and it is nothing to build.
 
 @fig:tea-price-tag shows what the tag hangs on. It is not on the electron, and it is not on the atom. It hangs on the way from here to far away.
 
@@ -49,7 +49,7 @@ You may have seen that sodium reacts with water and becomes hot. That is true. B
 
 Light comes in packets, as Chapter 5 shows. One packet meets one atom. It gives all its energy or nothing. So a packet must bring at least the price of the electron. Two packets that are too small do not help each other, at least not in the light of a lamp.
 
-@fig:tea-how-it-is-measured shows the idea of the measurement. You send in light of a shorter and shorter wavelength, and you watch the meter.
+@fig:tea-how-it-is-measured shows the idea of the measurement. The people who measure send in light of a shorter and shorter wavelength, and they watch a meter.
 
 ::: figure fig:tea-how-it-is-measured {fig=s13-06-how-it-is-measured width=1}
 Three tubes with the same vapour. Only the packets of the third light are large enough. The drawing shows an idea and not a real apparatus, and the atoms are drawn far too large.
@@ -66,7 +66,7 @@ The most exact prices come by another road. An atom has many lines of light, and
 ::: example ex:tea-light (Can yellow light do it?)
 The energy of one packet in eV is 1240 divided by the wavelength in nm. Which light brings the price of sodium?
 $$ E_1 = \qty{5.139}{eV}, \qquad \lambda_1 = \frac{\qty{1240}{eV nm}}{E_1} = \qty{241}{nm} $$
-No eye sees this light. It lies beyond violet.
+No eye sees this light. It lies beyond violet. It harms eyes and skin although nobody sees it, so it stays inside a closed apparatus.
 
 A sodium lamp is yellow. Its wavelength is $\lambda_2 = \qty{589}{nm}$, so one packet has
 $$ E = \frac{\qty{1240}{eV nm}}{\lambda_2} = \qty{2.1}{eV}. $$

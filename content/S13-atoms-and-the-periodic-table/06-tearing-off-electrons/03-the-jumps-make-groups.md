@@ -37,8 +37,10 @@ Inside the group of eight there is no leap. So these eight have about the same d
 You have now found out something about a thing that no eye can see. The electrons of an atom are not all alike. They come in groups, one group outside the other.
 
 ::: definition def:tea-electron-shell (Electron shell) {lean="none: a word for a group that is found in measured prices"}
-An **electron shell** is a group of electrons in an atom that have nearly the same energy and nearly the same distance from the nucleus. A leap in the list of prices shows where one shell ends and the next one begins.
+An **electron shell** is a group of electrons in an atom that have nearly the same distance from the nucleus and similar energies. A leap in the list of prices shows where one shell ends and the next one begins.
 :::
+
+The prices inside a shell still climb, because the charge that stays behind grows with each electron that is taken.
 
 We count the shells from the inside. Sodium has 2 electrons in the first shell, 8 in the second and 1 in the third. We write this as 2, 8, 1. The prices come in the other order, because the outer electron is taken first. @fig:tea-shells-of-sodium puts the two side by side.
 

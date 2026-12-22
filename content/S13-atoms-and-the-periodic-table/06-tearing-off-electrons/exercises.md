@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-The first problems need one idea of the chapter, and those after them join two. The last four take longer. Each of these has a hint in the solutions. You may use the figures of the chapter at any time.
+The first problems need one idea of the chapter, and those after them join two. The last four take longer. Each of these has a hint and an answer in the solutions. You may use the figures of the chapter at any time.
 
 ## First steps
 

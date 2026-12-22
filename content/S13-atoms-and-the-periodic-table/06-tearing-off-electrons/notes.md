@@ -21,7 +21,7 @@ in kJ/mol. It is the same price, only for many atoms. If you meet a table with n
 ## For teachers
 
 ::: note {for=teachers}
-Three ideas stand in the way here, and each one has a box. The first says that energy comes out when sodium loses its electron (@mis:tea-gives-it-away). In the second the nucleus shares out its pull (@mis:tea-pull-is-shared). In the third a full shell is the reason (@mis:tea-full-shell). A study in 17 colleges in the United Kingdom, with more than 300 students, found the second and the third idea to be common [@taber2003]. Future teachers have them too [@tan2009]. We read only the summaries of these two papers.
+Three ideas stand in the way here, and each one has a box. The first says that energy comes out when sodium loses its electron (@mis:tea-gives-it-away). In the second the nucleus shares out its pull (@mis:tea-pull-is-shared). In the third a full shell is the reason (@mis:tea-full-shell). A study in 17 institutions in the United Kingdom, with more than 300 students, found the second and the third idea to be common [@taber2003]. Future teachers have them too [@tan2009]. We read only the summaries of these two papers.
 
 The idea of the shared pull is hard to move, because it foretells the right direction. So let the class compute what it foretells for the second electron of sodium, 5.7 eV, *before* they see the 47.3 eV.
 

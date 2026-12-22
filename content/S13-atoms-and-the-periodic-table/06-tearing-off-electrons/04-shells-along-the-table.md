@@ -57,7 +57,7 @@ Shells of the elements 1 to 20. The number over each symbol is the proton number
 :::
 
 ::: pitfall pit:tea-stop-at-calcium (Do not go on with this pattern)
-After calcium the simple pattern ends. Scandium is 2, 8, 9, 2 and not 2, 8, 8, 3. The third shell has room for more than 8 electrons, and it takes ten more from scandium to zinc. This is why it is 18 steps from argon to krypton. In @fig:tea-saw-of-36 these ten elements have nearly the same price. Chapter 7 gives the reason.
+After calcium the simple pattern ends. Scandium is 2, 8, 9, 2 and not 2, 8, 8, 3. The third shell has room for more than 8 electrons, and it takes ten more from scandium to zinc. This is why it is 18 steps from argon to krypton. In @fig:tea-saw-of-36 the price climbs slowly along these ten elements, from 6.5 to 9.4 eV. Chapter 7 gives the reason.
 :::
 
 ## Is a full shell a reason? {#sec:tea-full-shell}
@@ -71,7 +71,7 @@ Two particles with the same shells. The prices of the next electron differ, beca
 Both have the shells 2, 8. The next electron costs 21.6 eV from neon and 47.3 eV from $\ce{Na+}$. The count is the same, and the price is more than twice as high. So the count does not make the price. The 11 plus in the sodium ion hold the ten electrons better than the 10 plus of neon.
 
 ::: misconception mis:tea-full-shell (An atom gives electrons away to get a full shell)
-*"Sodium loses its electron because it wants a full shell."* In several studies many students gave full shells as the reason, and so did future teachers [@taber2003; @tan2009].
+*"Sodium loses its electron because it wants a full shell."* In two studies many students gave full shells as the reason, and so did future teachers [@taber2003; @tan2009].
 
 Look at the bill in @fig:tea-misconception-wants-eight. After the loss the shell is full, and still 5.139 eV had to be paid. Magnesium is a harder test. From $\ce{Mg+}$ to $\ce{Mg^2+}$ the last outer electron goes, and a full shell is left. If a full shell were a reward, this step should be cheap. It costs 15.0 eV, twice as much as the first step.
 

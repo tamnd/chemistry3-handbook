@@ -87,7 +87,7 @@ A is right. In B the counts of the second and the third shell are exchanged. C i
 :::
 
 ::: solution exr:tea-three-drawings
-Count the electrons first. A and B have 16 and C has 18. In B the second shell has 6 and the outer one 8. But a new shell begins only when the one before it has 8, at least in the first 20 elements. The prices of sulfur say the same, for their leap comes after the sixth electron and not after the eighth. C has 16 plus and 18 minus, so it has the charge −2. In all three the rings are only a count.
+Count the electrons first. A and B have 16 and C has 18. In B the second shell has 6 and the outer one 8. But in the first 20 elements a new shell begins only when the one before it is full, with 2 in the first and 8 in the second. The prices of sulfur say the same, for their leap comes after the sixth electron and not after the eighth. C has 16 plus and 18 minus, so it has the charge −2. In all three the rings are only a count.
 :::
 
 ::: answer exr:tea-potassium-light
@@ -133,7 +133,7 @@ The differences are 3.0, 5.8, 1.8 and 1.9 eV. Which of them would you trust for 
 :::
 
 ::: answer exr:tea-one-gram
-About 18 million J. The kettle could run for about two and a half hours.
+About 18 million J. This brings about 55 litres of water from 20 to 100 °C: many cups, but not a full bath tub. The kettle could run for about two and a half hours.
 :::
 
 ::: hint exr:tea-one-gram
@@ -141,7 +141,7 @@ All eleven electrons of one atom cost 4420 eV, as @ex:tea-share-of-the-bill foun
 :::
 
 ::: answer exr:tea-144
-4.00, 36.0 and 144: these are 2 × 2, 6 × 6 and 12 × 12. For sodium the rule gives 121 × 13.6 = 1646 eV, and measured are 1649 eV.
+4.00, 36.0 and 144: these are 2 × 2, 6 × 6 and 12 × 12. For sodium the rule gives 121 × 13.6 = 1646 eV, and measured are 1649 eV. The two questions are the plus and the distance. The larger plus pulls harder, and it also draws the electron closer.
 :::
 
 ::: hint exr:tea-144

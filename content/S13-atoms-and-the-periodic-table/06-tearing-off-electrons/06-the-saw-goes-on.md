@@ -39,12 +39,12 @@ title: The saw goes on
 
 - **Steps.** From top to top there are 8, 8, 18 and 18 steps. The tops are at 2, 10, 18, 36 and 54.
 - **The place.** Element 54 is a top. So a new shell begins at 55, and the element is a valley.
-- **The falls.** They are 0.25, 0.80 and 0.16 eV. If the next fall lies between the smallest and the largest of them, the price lies between 3.38 and 4.02 eV. The mean fall is 0.40 eV, and this gives 3.77 eV as the best guess.
-- **The answer.** The table of 1958 has 3.89 eV for caesium [@moore1958]. The guess misses by 0.12 eV, or 3 percent.
+- **The falls.** They are 0.25, 0.80 and 0.16 eV. If the next fall lies between the smallest and the largest of them, the price lies between 3.38 and 4.02 eV. The mean fall is 0.40 eV, and this gives 3.78 eV as the best guess.
+- **The answer.** The table of 1958 has 3.89 eV for caesium [@moore1958]. The guess misses by 0.11 eV, or 3 percent.
 
 You have foretold a number that you could not see. But look at what carried you. The *place* of the valley comes from the shells, and there you could be sure. The *depth* comes from three falls that are not even alike. So the forecast is good to a few tenths of an eV and not better.
 
-The two rows with 18 steps have a long flat part in the middle. In both of them ten elements in a row have nearly the same price. Remember this picture for Chapter 7.
+The two rows with 18 steps have a long flat part in the middle. In both of them the price climbs only slowly along ten elements in a row. Remember this picture for Chapter 7.
 
 ## Change one thing
 

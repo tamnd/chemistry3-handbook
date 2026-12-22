@@ -6,7 +6,7 @@ Eleven bars without words have told you how the electrons of sodium are arranged
 
 - *The price.* The ionization energy is what it costs to take one electron out of a single atom in a gas. It always costs something (@sec:tea-where-it-goes). A packet of light can pay it, if the packet is large enough.
 - *One after another.* Each next electron costs more than the one before, because the charge that stays behind gets larger (@sec:tea-why-more).
-- *Three questions.* How large is the plus of the nucleus? How far away is the electron? How many electrons stand between? With these three you can compare any two prices (@mod:tea-three-questions).
+- *Three questions.* How large is the plus of the nucleus? How far away is the electron? How many electrons stand between? With these three you can explain each leap (@mod:tea-three-questions). Inside a shell the charge that stays behind decides.
 - *A leap.* In some places the price grows many times at once. There the next electron comes from a place much closer to the nucleus. The groups between the leaps are the electron shells (@def:tea-electron-shell).
 - *Outer electrons.* Count the prices before the first leap. For sodium it is 1, and the shells are 2, 8, 1.
 - *Along the table.* The first price climbs in a row and falls when a new shell begins. The falls come after 2, 10 and 18 electrons.

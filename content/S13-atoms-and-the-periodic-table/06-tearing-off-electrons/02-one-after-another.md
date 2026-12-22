@@ -66,10 +66,12 @@ The pull between two small charges. At three times the distance only a ninth is 
 
 The third question is about the push of the other electrons. An electron that stands between the nucleus and you hides a part of the plus. It takes nothing away from the nucleus. But its outward push nearly cancels the pull of one proton. Electrons at the same distance as yours push too. They stand beside you and not between, so they hide much less.
 
+Two electrons of one shell can give the same three answers. Then look at the charge that stays behind (@sec:tea-why-more). It is larger for the one that is taken later, so that one costs more.
+
 This picture is wrong about one thing. It treats the electrons as if each had a fixed place. They are clouds, and the clouds overlap. So the three questions tell you which price is higher, but they do not give you a number.
 
 ::: misconception mis:tea-pull-is-shared (The nucleus shares its pull among the electrons)
-*"The nucleus has a fixed amount of pull. With fewer electrons, each one gets a larger piece."* Many students at colleges in the United Kingdom agreed with sentences like this one [@taber2003]. It even foretells something true, that each next electron costs more. Does it get the size right?
+*"The nucleus has a fixed amount of pull. With fewer electrons, each one gets a larger piece."* Many college students in the United Kingdom agreed with sentences like this one [@taber2003]. It even foretells something true, that each next electron costs more. Does it get the size right?
 
 Test it with sodium. Eleven electrons share the pull, then only ten. So each one should get a tenth in place of an eleventh. That is ten percent more, and the price should go from 5.1 to about 5.7 eV. The measured price is 47.3 eV.
 
