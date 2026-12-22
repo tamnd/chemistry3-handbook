@@ -743,14 +743,14 @@
     vi: hệ số phủ
   forms:
     en: [coverage factors]
-  home: F3/07-reporting
+  home: F3/07-reporting/02-four-meanings-of-plus-minus
   prerequisites: [standard-uncertainty]
 - id: confidence-interval
   term:
     en: confidence interval
   forms:
     en: [confidence intervals]
-  home: F3/07-reporting
+  home: F3/07-reporting/03-how-sure-with-few-readings
   prerequisites: [coverage-factor]
 - id: significant-digits
   term:
@@ -758,7 +758,7 @@
     vi: chữ số có nghĩa
   forms:
     en: [significant digit]
-  home: F3/07-reporting
+  home: F3/07-reporting/01-digits-follow-the-doubt
   prerequisites: []
 - id: t-test
   term:

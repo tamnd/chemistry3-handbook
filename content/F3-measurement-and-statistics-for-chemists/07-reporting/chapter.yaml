@@ -1,0 +1,7 @@
+title: Reporting
+budget: 31
+concepts: [significant-digits]
+figures: [f3-07-opening, f3-07-one-digit-or-two, f3-07-cost-of-rounding, f3-07-digits-in-grey, f3-07-school-rule-fails]
+sims: []
+data: [rayleigh-1894]
+sources: [rayleigh1894, rayleighramsay1895, jcgm2008]
