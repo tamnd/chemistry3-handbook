@@ -31,7 +31,7 @@ GOOD = [("date", "Tue 14 April 2026"), ("aim", "Aim: part sand, salt, clips; get
         ("did", "16:18  clips out, dry, with a magnet"), ("did", "16:25  50 mL tap water, 40 °C, stirred"), ("saw", "16:31  cloudy, sand below, no salt seen"),
         ("did", "16:34  coffee filter leaks; new one, 16:38"), ("did", "16:44  into a dish; two rinses, 15 mL each"), ("did", "16:52  dish and filter stand to dry"),
         ("saw", "Fri 17: dry, same numbers as Thu 16"), ("numbers", "sand  21.0 - 1.2 (filter) = 19.8 g"), ("numbers", "salt  12.6 - 3.0 (dish) = 9.6 g"),
-        ("numbers", "clips 2.0 g.  All: 31.4 of 32.0 g"), ("think", "0.6 g gone. Salt in the wet sand?"), ("think", "Next time a third rinse.")]
+        ("numbers", "clips 2.0 g.  All: 31.4 of 32.0 g"), ("think", "0.6 g gone. In the first filter?"), ("think", "Next time weigh that too.")]
 # line of the poor page (from 0), the question, the field of the good page that answers it
 QUESTIONS = [(0, "Which Tuesday?", "date"), (1, "How much of each was in it?", "numbers"), (2, "Out with what?", "did"), (3, "How much water?", "did"),
              (3, "Filtered through what?", "did"), (4, "The rest of what?", "did"), (4, "Warmed to what?", "did"), (5, "What does “well” look like?", "saw"),
@@ -94,3 +94,20 @@ def head(c, x, y, r=0.34, hair="#3D2B1F", skin="#C98F62", cloth="#4C7391"):
     c.circle((x, y + 0.85 * r), r, fill=tint(skin, 0.35), color=skin, width=0.7)
     c.path([(x + 1.03 * r * math.cos(math.radians(a)), y + 0.85 * r + 1.03 * r * math.sin(math.radians(a))) for a in range(5, 180, 7)]
            + [(x - 0.45 * r, y + 1.45 * r), (x + 0.45 * r, y + 1.4 * r)], closed=True, fill=hair, color=hair, width=0.5)
+
+
+def display(c, x, y, value, w=2.1, h=0.78, size="normalsize"):
+    """The display of a scale with its middle at (x, y)."""
+    c.rounded_rect(x - w / 2 - 0.16, y - h / 2 - 0.16, x + w / 2 + 0.16, y + h / 2 + 0.16, 0.1, fill=tint(STEEL, 0.25), color="ink", width=0.9)
+    c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.05, fill="#DDE8D8", color="ink", width=0.6)
+    c.text((x, y), r"\strut\texttt{" + value + "}", gap=0, size=size)
+
+
+def smudge(c, x0, x1, y, h=0.3, color="#DDD5BF"):
+    """The place of a number that was rubbed out."""
+    c.path([(x0 + (x1 - x0) * i / 20, y + h / 2 * (1 + 0.18 * math.sin(2.3 * i))) for i in range(21)]
+           + [(x1 - (x1 - x0) * i / 20, y - h / 2 * (1 + 0.18 * math.sin(1.7 * i))) for i in range(21)], closed=True, fill=color, color=None)
+
+
+def title(c, x, y, s, color="ink", pos="center", size="footnotesize"):
+    c.text((x, y), r"\strut\textbf{" + s + "}", pos=pos, gap=0, size=size, color=color)

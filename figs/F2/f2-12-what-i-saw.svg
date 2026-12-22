@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.44pt" height="105.61pt" viewBox="0 0 356.44 105.61">
 <!-- figure f2-12-what-i-saw from figs/F2/f2-12-what-i-saw.py, function what_i_saw; fig:nbk-what-i-saw -->
-<metadata id="m3-figure">{"name": "f2-12-what-i-saw", "source": "figs/F2/f2-12-what-i-saw.py", "function": "what_i_saw", "labels": ["fig:nbk-what-i-saw"], "sha256": "e341485e6302a4385fb263593748adc9527889eba0dba17e6f4e599ef1234ee1", "kind": "graph", "alt": "A table with two columns. Seen: a white solid is left in the dish. Thought: it is the salt. Seen: a clip has a brown spot. Thought: it is rust. Seen: small bubbles on the wall of the glass. Thought: the water gives off air. Seen: the display stays at 12.6 g for a day. Thought: it is dry. Seen: the liquid is clear. Thought: all the sand is out."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-what-i-saw", "source": "figs/F2/f2-12-what-i-saw.py", "function": "what_i_saw", "labels": ["fig:nbk-what-i-saw"], "sha256": "ba82c6493af7b467f042aba1592702f6d34111af2889e6a6e67e32032b35186c", "kind": "graph", "alt": "A table with two columns. Seen: a white solid is left in the dish. Thought: it is the salt. Seen: a clip has a brown spot. Thought: it is rust. Seen: small bubbles on the wall of the glass. Thought: the water gives off air. Seen: the display stays at 12.6 g for a day. Thought: it is dry. Seen: the liquid is clear. Thought: all the sand is out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

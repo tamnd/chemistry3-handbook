@@ -9,7 +9,7 @@ chbFigure("page-builder", (function () {
     ["What I did", "Đã làm", "50 mL, 40 °C, stirred ...", "50 mL, 40 °C, khuấy ..."],
     ["What I saw", "Đã thấy", "cloudy, no salt seen", "đục, không thấy muối"],
     ["Numbers", "Số đo", "12.6 - 3.0 = 9.6 g", "12,6 - 3,0 = 9,6 g"],
-    ["What I think", "Nghĩ gì", "a third rinse next time", "lần sau tráng ba lần"]
+    ["What I think", "Nghĩ gì", "next time weigh filter 1", "lần sau cân giấy lọc 1"]
   ];
   // the question, and the number of the field that answers it (from 1); the last one comes with field 5
   var Q = [
