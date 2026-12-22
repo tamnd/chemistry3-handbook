@@ -2,7 +2,7 @@
 title: Sugar That Is No Sugar
 ---
 
-On page 140 of the book of 1787 stands *sel ou sucre de saturne*: salt or sugar of Saturn. It sounds like something from a sweet shop on another planet. It is white, it looks like sugar, and people who once tasted it said that it is sweet. It is a compound of lead, and it is a poison. @fig:nam-sweet shows what is really in the dish.
+On page 140 of the book of 1787 stands *sel ou sucre de saturne*: salt or sugar of Saturn. It sounds like something from a sweet shop on another planet. It is white, it looks like sugar, and people who once tasted it said that it is sweet. It is a compound of lead, and it is a poison. @fig:nam-sweet shows what is in the dish.
 
 ::: figure fig:nam-sweet {fig=f4-01-sweet-is-not-sugar width=1}
 Sugar of lead in three views. The middle panel is a flat sketch. There is no sugar in any of the panels, and the dish on the left does not warn you.
@@ -12,21 +12,21 @@ Sugar of lead in three views. The middle panel is a flat sketch. There is no sug
 
 Lead harms the body slowly. The hazard statements for this salt say that it may harm an unborn child, and that it may harm organs when a person takes it in again and again [@pubchem2026]. The sweet taste is no protection. It makes things worse, because nothing tells you to stop. So nobody tastes a chemical to find out what it is. Today every laboratory has this rule. The people who gave this name did not have it.
 
-They were not the first to like the taste. In the first century the Roman writer Pliny tells how grape juice was boiled down until one third was left. The thick syrup was called *sapa*, and it went into wine. For the boiling he gives a piece of advice: take vessels of lead, and not of copper [@pliny1855].
+They were not the first to like the taste. In the first century the Roman writer Pliny tells how grape juice was boiled down until one third was left. The thick syrup was called *sapa*, and it went into wine. For the boiling he gives a piece of advice: take vessels of lead, and not of copper [@pliny1855]. @fig:nam-sapa puts his words into pictures.
 
 ::: figure fig:nam-sapa {fig=f4-01-sapa-story width=1}
 How lead could get into the wine. Pliny tells of the boiling and of the pans. That the acids of the juice take some lead out of the wall is what we know today.
 :::
 
-@fig:nam-sapa puts his words into pictures. The juice is sour, and an acid can take lead from the wall of the pan into the syrup. How much lead a Roman drank in this way we do not know, and Pliny does not say that anything was wrong.
+The juice is sour, and an acid can take lead from the wall of the pan into the syrup. How much lead a Roman drank in this way we do not know, and Pliny does not say that anything was wrong.
 
-What does the name "sugar" hide here? Put the atoms of the two substances side by side.
+What does the name "sugar" hide here? Put the atoms of the two substances side by side, as in @fig:nam-two-sugars.
 
 ::: figure fig:nam-two-sugars {fig=f4-01-sugar-of-lead width=1}
 The atoms in one unit of each substance, counted out. The size of the balls is not to scale.
 :::
 
-In @fig:nam-two-sugars both have carbon, hydrogen and oxygen. Only one has lead, and one lead atom has a mass of about 207 while a carbon atom has 12. So let us weigh.
+Both have carbon, hydrogen and oxygen. Only one has lead, and one lead atom has a mass of about 207 while a carbon atom has 12. So let us weigh.
 
 ::: example ex:nam-saturn (How much of the sugar of lead is lead?)
 Take the old name apart first. *Sucre* says how it tastes. *De saturne* is a riddle: in the old language of chemists, Saturn stands for lead. So the name does say "lead", to those who know the secret. It does not say what else is inside, and it does not say "poison".
@@ -40,25 +40,25 @@ Take the old name apart first. *Sucre* says how it tastes. *De saturne* is a rid
 
 ## Five drawers {#sec:nam-drawers}
 
-Sugar of lead is no lonely accident. The list of 1787 has hundreds of old names, and most of them come from a few sources. Imagine a chest with five drawers.
+Sugar of lead is no lonely accident. The list of 1787 has hundreds of old names, and most of them come from a few sources. Imagine a chest with five drawers, like the one in @fig:nam-drawers.
 
 ::: figure fig:nam-drawers {fig=f4-01-where-names-come-from width=1}
 Fifteen old names from the list of 1787, in the drawer that they came from. Many of these substances are harmful, and some are strong poisons.
 :::
 
-The first drawer of @fig:nam-drawers holds what people tasted and smelled. *Air puant du soufre* is the stinking air of sulfur. We call it hydrogen sulfide, and it is a very poisonous gas.
+The first drawer holds what people tasted and smelled. *Air puant du soufre* is the stinking air of sulfur. We call it hydrogen sulfide, and it is a gas that can kill.
 
 The second holds what they saw. The word vitriol comes from the Latin word for glass [@wiktionaryvitriol2026], because the crystals look glassy. *Vitriol bleu* is blue and glassy. *Beurre d'antimoine* made people think of butter, and *lait de chaux* is white like milk. The authors of 1787 call such names ridiculous. They say that there is no butter and no oil among the metals, that such names make false ideas, and that most of the substances behind them are violent poisons [@guyton1787].
 
 The third drawer has places. Epsom is a town in England with a spring whose water has this salt in it. *Chypre* is Cyprus, and *Prusse* is Prussia. The last drawer has people. Glauber and Libavius worked with these substances long before 1787, and their names stayed on the bottles.
 
-The fourth drawer needs a dictionary, and it is a short one. For a long time people knew seven metals, and they saw seven bodies that move between the stars. They gave one to each.
+The fourth drawer needs a dictionary, and it is a short one. For a long time people knew seven metals, and they saw seven bodies that move between the stars. They gave one to each, as @fig:nam-planets shows.
 
 ::: figure fig:nam-planets {fig=f4-01-planet-metals width=1}
 The old pairs of planets and metals [@giunta2026], with a name from the list of 1787 for five of them. The Sun and the Moon counted as planets.
 :::
 
-With @fig:nam-planets you can read the riddles. *Cristaux de lune*, crystals of the Moon, hold silver. *Safran de mars*, saffron of Mars, holds iron and has the colour of a spice. And one of the seven has kept its planet to this day: the metal mercury.
+Now you can read the riddles. *Cristaux de lune*, crystals of the Moon, hold silver. *Safran de mars*, saffron of Mars, holds iron and has the colour of a spice. And one of the seven has kept its planet to this day: the metal mercury.
 
 ## What can you still read? {#sec:nam-read}
 

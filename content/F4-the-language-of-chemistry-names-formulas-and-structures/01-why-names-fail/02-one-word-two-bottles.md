@@ -82,13 +82,13 @@ A story in four pictures. A flat cake is a small harm. With caustic soda the sam
 
 We made up the cook. The people in Bradford, in the north of England, were real. In October 1858 a maker of sweets there ran out of "daft". This was a local word for a cheap white powder that went into sweets in place of some of the sugar, and the buyers were not told. It was powdered gypsum. The sweet maker sent a man to a druggist in the next town, to buy more [@wikipediabradford2026].
 
-The druggist was ill in bed. His assistant was new, and somebody had told him that the daft was in a barrel in the attic. In the attic stood two barrels that looked the same.
+The druggist was ill in bed. His assistant was new, and somebody had told him that the daft was in a barrel in the attic. In the attic stood two barrels that looked the same. @fig:nam-barrels shows what he could see, and what he could not.
 
 ::: figure fig:nam-barrels {fig=f4-01-label-on-the-base width=1}
 The attic in October 1858. The word on the assistant's mind was on neither barrel, and the word that he needed was where nobody looks.
 :::
 
-@fig:nam-barrels shows what he could see, and what he could not. The other powder was white arsenic, $\ce{As2O3}$, a strong poison. About twenty people died of the sweets, and more than two hundred fell ill. The court found that it was an accident, and nobody was punished.
+The powder that he took was white arsenic, $\ce{As2O3}$, a strong poison. About twenty people died of the sweets, and more than two hundred fell ill. The court found that it was an accident, and nobody was punished.
 
 Listen to the word once more. "Daft" did not say what the powder was, and the sweet makers liked it for that. So the man who came to buy had no word that the assistant could check, and the assistant had no reason to ask.
 
