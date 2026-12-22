@@ -54,10 +54,10 @@ Nhiều iodide hơn, chờ ngắn hơn hẳn. Hai lần chạy của mỗi hỗn
 
 Bốn lần là hai lần hai. Vậy tốc độ có thể tăng theo bình phương của lượng iodide. Các nhà hoá học viết một phỏng đoán như thế thành một định luật có số mũ.
 
-::: law law:fas-rate-law (Định luật tốc độ) {evidence=lab:fas-clock lean="none: định luật thực nghiệm"}
+::: law law:fas-rate-law (Phương trình tốc độ phản ứng) {evidence=lab:fas-clock lean="none: định luật thực nghiệm"}
 Ở nhiệt độ không đổi, và trong một khoảng nồng độ, tốc độ của nhiều phản ứng giữa A và B là
 $$ r = k\,[\mathrm{A}]^a\,[\mathrm{B}]^b. $$ {#eq:fas-rate-law}
-Một phương trình như vậy là một **định luật tốc độ**. Số $k$ là **hằng số tốc độ phản ứng**. Nó không phụ thuộc vào nồng độ. Nó phụ thuộc vào nhiệt độ.
+Một phương trình như vậy là một **phương trình tốc độ phản ứng**. Số $k$ là **hằng số tốc độ phản ứng**. Nó không phụ thuộc vào nồng độ. Nó phụ thuộc vào nhiệt độ.
 :::
 
 ::: definition def:fas-order (Bậc)
@@ -174,7 +174,7 @@ Có một thứ không được thay đổi khi bạn so sánh các cốc: nhi�
 1. Bạn lấy lượng A gấp ba, và phản ứng nhanh gấp chín. Bậc theo A là mấy? Còn khi không có gì thay đổi thì bậc là mấy?
 2. Những cốc nhiều iodide hơn lại cũng ấm hơn. Độ dốc mà bạn tìm được sai ở chỗ nào?
 3. Đường nào trong ba đường của @fig:fas-orders-overlaid ít dốc hơn các điểm, và nó ứng với bậc nào? Đường nào dốc hơn?
-4. Một định luật tốc độ là $r = k\,[\mathrm{A}]\,[\mathrm{B}]^2$. Bậc toàn phần là mấy, và đơn vị của $k$ là gì?
+4. Một phương trình tốc độ phản ứng là $r = k\,[\mathrm{A}]\,[\mathrm{B}]^2$. Bậc toàn phần là mấy, và đơn vị của $k$ là gì?
 :::
 
 Đồng hồ iodine cho bạn một thời gian với mỗi cốc, nên bạn cần nhiều cốc để có một bậc. Áp kế năm 1921 cho cả một đường cong trong một lần chạy. Một đường cong duy nhất có cho thấy được bậc không?

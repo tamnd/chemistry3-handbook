@@ -228,7 +228,7 @@ A moving figure is a folder `interactive/<name>/` with two files. `figure.yaml` 
 ```yaml
 inputs:
   - key: n
-    label: {en: "Half-lives, <var>n</var>", vi: "Số chu kỳ bán huỷ, <var>n</var>"}
+    label: {en: "Half-lives, <var>n</var>", vi: "Số chu kì bán huỷ, <var>n</var>"}
     min: 0
     max: 5
     step: 1
@@ -241,7 +241,7 @@ readout:
 say:
   half:
     en: "Each half-life takes half of what is left, not half of the start."
-    vi: "Mỗi chu kỳ bán huỷ lấy đi một nửa phần còn lại, không phải một nửa lượng ban đầu."
+    vi: "Mỗi chu kì bán huỷ lấy đi một nửa phần còn lại, không phải một nửa lượng ban đầu."
 checks:
   - in: {n: 2}
     out: {left: 25, say: half}

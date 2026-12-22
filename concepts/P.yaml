@@ -46,6 +46,7 @@
 - id: molar-volume
   term:
     en: molar volume
+    vi: thể tích mol
   forms:
     en: [molar volumes]
   home: P1/02-counting-by-weighing/04-counting-a-gas
@@ -86,6 +87,7 @@
 - id: mass-number
   term:
     en: mass number
+    vi: số khối
   forms:
     en: [mass numbers]
   home: P1/04-what-is-inside/05-atoms-of-one-element
@@ -93,6 +95,7 @@
 - id: mass-spectrum
   term:
     en: mass spectrum
+    vi: phổ khối lượng
   forms:
     en: [mass spectra]
   home: P1/04-what-is-inside/05-atoms-of-one-element
@@ -108,12 +111,14 @@
 - id: photon
   term:
     en: photon
+    vi: photon
   forms:
     en: [photons]
   home: P1/05-the-bar-code-of-light/02-light-comes-in-packets
 - id: emission-spectrum
   term:
     en: emission spectrum
+    vi: quang phổ phát xạ
   forms:
     en: [emission spectra]
   home: P1/05-the-bar-code-of-light/01-light-with-a-ruler
@@ -137,6 +142,7 @@
 - id: wave-function
   term:
     en: wave function
+    vi: hàm sóng
   forms:
     en: [wave functions]
   home: P1/06-an-electron-is-not-a-planet/03-the-cloud
@@ -151,6 +157,7 @@
 - id: node
   term:
     en: node
+    vi: nút
   forms:
     en: [nodes]
   home: P1/06-an-electron-is-not-a-planet/05-names-and-shapes
@@ -181,6 +188,7 @@
 - id: subshell
   term:
     en: subshell
+    vi: phân lớp electron
   forms:
     en: [subshells]
   home: P1/07-why-does-the-table-have-this-shape/02-the-mountains
@@ -233,6 +241,7 @@
 - id: atomic-radius
   term:
     en: atomic radius
+    vi: bán kính nguyên tử
   forms:
     en: [atomic radii]
   home: P1/08-pull-and-shield/02-how-large-is-an-atom
@@ -240,6 +249,7 @@
 - id: electron-affinity
   term:
     en: electron affinity
+    vi: ái lực electron
   forms:
     en: [electron affinities]
   home: P1/08-pull-and-shield/04-taking-one-more
@@ -274,6 +284,7 @@
 - id: bond-energy
   term:
     en: bond energy
+    vi: năng lượng liên kết
   forms:
     en: [bond energies]
   home: P1/09-give-share-or-pool/01-a-valley-for-two
@@ -281,6 +292,7 @@
 - id: bond-length
   term:
     en: bond length
+    vi: độ dài liên kết
   forms:
     en: [bond lengths]
   home: P1/09-give-share-or-pool/01-a-valley-for-two
@@ -289,6 +301,7 @@
 - id: polar-bond
   term:
     en: polar bond
+    vi: liên kết cộng hoá trị phân cực
   forms:
     en: [polar bonds]
   home: P1/09-give-share-or-pool/05-between-the-corners
@@ -320,6 +333,7 @@
 - id: octet-rule
   term:
     en: octet rule
+    vi: quy tắc octet
   home: P1/10-dots-that-predict/01-count-first
   prerequisites: [lewis-structure]
   first_met: S14
@@ -352,6 +366,7 @@
 - id: polar-molecule
   term:
     en: polar molecule
+    vi: phân tử phân cực
   forms:
     en: [polar molecules]
   home: P1/11-why-is-water-bent/04-arrows-that-add
@@ -406,6 +421,7 @@
 - id: paramagnetism
   term:
     en: paramagnetism
+    vi: tính thuận từ
   forms:
     en: [paramagnetic]
   home: P1/12-the-magnet-and-the-liquid-oxygen/01-oxygen-stays
@@ -422,11 +438,13 @@
 - id: gas-pressure
   term:
     en: gas pressure
+    vi: áp suất khí
   home: P1/13-the-crowd-in-the-box/01-the-spring-of-the-air
   prerequisites: [particle-model]
 - id: thermodynamic-temperature
   term:
     en: thermodynamic temperature
+    vi: nhiệt độ nhiệt động lực học
   forms:
     en: [thermodynamic temperatures, absolute temperature]
   home: P1/13-the-crowd-in-the-box/02-one-law-for-all-gases
@@ -612,7 +630,7 @@
 - id: rate-law
   term:
     en: rate law
-    vi: định luật tốc độ
+    vi: phương trình tốc độ phản ứng
   forms:
     en: [rate laws]
   home: P2/06-how-fast/03-how-an-order-is-found
@@ -637,7 +655,7 @@
 - id: half-life
   term:
     en: half-life
-    vi: chu kỳ bán huỷ
+    vi: chu kì bán huỷ
   forms:
     en: [half-lives]
   home: P2/06-how-fast/04-the-shape-of-the-curve
@@ -786,7 +804,7 @@
 - id: cell-voltage
   term:
     en: cell voltage
-    vi: suất điện động của pin
+    vi: sức điện động của pin
   forms:
     en: [cell voltages]
   home: P2/11-who-takes-the-electron/03-the-cell

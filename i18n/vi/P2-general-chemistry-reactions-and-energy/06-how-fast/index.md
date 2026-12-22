@@ -33,7 +33,7 @@ Sau chương này bạn có thể:
 - nói trước thời gian của một đồng hồ iodine mà chưa ai pha;
 - giải thích vì sao mười độ làm tốc độ thay đổi nhiều đến thế, và năng lượng hoạt hoá có vai trò gì;
 - tìm năng lượng hoạt hoá từ các hằng số tốc độ, và nói trước tốc độ ở một nhiệt độ mà chưa ai đo;
-- kiểm tra một cơ chế bằng một định luật tốc độ đo được, và nói giai đoạn nào quyết định nhịp chung.
+- kiểm tra một cơ chế bằng một phương trình tốc độ phản ứng đo được, và nói giai đoạn nào quyết định nhịp chung.
 
 ## Bạn đã sẵn sàng chưa?
 
