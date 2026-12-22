@@ -28,7 +28,7 @@ The two surfaces, atom by atom. The zinc strip loses atoms and gets thinner. The
 
 These two halves are the ones that you know from the beaker of @fig:ele-zinc-in-copper. No atom has a new job. What changed is the road between them, and on this road the electrons can do work for you.
 
-Each metal has a name. The place where electrons are given, by oxidation, is the [anode]{.idx}. The place where they are taken, by reduction, is the [cathode]{.idx}. Here zinc is the anode and copper is the cathode. The names tell you what happens there, and not which sign is printed beside it. Zinc is the minus pole of this cell, because it is the metal that has electrons to spare. In Chapter 12 you will force a cell to run backwards, and the signs and the names will part ways. Then the names will still be right.
+Each metal has a name. The place where electrons are given, by oxidation, is the [anode]{.idx}. The place where they are taken, by reduction, is the [cathode]{.idx}. Here zinc is the anode and copper is the cathode. The names tell you what happens there, and not which sign is printed beside it. Zinc is the minus pole of this cell, because zinc gives its electrons more easily than copper does. In Chapter 12 you will force a cell to run backwards, and the signs and the names will part ways. Then the names will still be right.
 
 ## What the bridge is for {#sec:ele-the-bridge}
 

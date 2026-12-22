@@ -156,7 +156,7 @@ Two electrons, and the metal is iron. The slope is 29.5 mV with an uncertainty o
 :::
 
 ::: solution exr:ele-which-metal
-By the Nernst equation $E = E^\circ + (59.16 \text{ mV}/z)\log c$. The line rises from −0.497 V at −3 to about −0.409 V at 0, so 88 mV for three factors of ten, or 29 mV for one. That is $59.16/2$. One electron would give 59 mV and three would give 20 mV, and an uncertainty of 1 mV cannot mix these up. At $\log c = 0$ the line gives $E^\circ$. The rung at −0.409 V is iron. Its neighbours on our ladder, lead at −0.127 V and zinc at −0.762 V, are hundreds of times the uncertainty away. But the ladder of the figure has only twenty rungs. A metal that is not on it could sit close to iron. So $z$ is sure, and "iron" is sure only among the metals that we compared.
+By the Nernst equation $E = E^\circ + (59.16 \text{ mV}/z)\log c$. The line rises from −0.497 V at −3 to about −0.409 V at 0, so 88 mV for three factors of ten, or 29 mV for one. That is $59.16/2$. One electron would give 59 mV and three would give 20 mV, and an uncertainty of 1 mV cannot mix these up. At $\log c = 0$ the line gives $E^\circ$. The rung at −0.409 V is iron. Its neighbours on our ladder, lead at −0.127 V and zinc at −0.762 V, are more than a hundred times the uncertainty away. But the ladder of the figure has only twenty rungs. A metal that is not on it could sit close to iron. So $z$ is sure, and "iron" is sure only among the metals that we compared.
 :::
 
 ::: answer exr:ele-foil-on-a-filling
@@ -222,7 +222,7 @@ Let the amount $n$ of ions have crossed. Write the voltage with the two concentr
 :::
 
 ::: answer exr:ele-entropy-from-volts
-The slope near 25 °C is −0.65 mV/K. This gives $\Delta S^\circ \approx -63$ J/(mol K) and $\Delta H^\circ \approx -40.2$ kJ/mol, both close to the calorimeters.
+The slope near 25 °C is −0.65 mV/K. This gives $\Delta S^\circ \approx -63$ J/(mol K) and $\Delta H^\circ \approx -40.2$ kJ/mol, both close to the calorimeters. The hot points lie below the line, so the slope does change: between 80 and 90 °C it is −0.92 mV/K, and the entropy there is −89 J/(mol K). Near 25 °C you may take both as constant, but not over a hundred degrees.
 :::
 
 ::: hint exr:ele-entropy-from-volts

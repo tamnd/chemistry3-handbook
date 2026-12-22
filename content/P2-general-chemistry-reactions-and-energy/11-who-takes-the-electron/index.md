@@ -39,4 +39,4 @@ If the last one gave you trouble, here is all the electricity that you need. Cha
 
 ## Predict
 
-In the stack there is wet card between the zinc and the copper. A current runs through the lamp, and it must run through the card too, or charge would pile up. What carries it through the wet card: electrons, ions, or both? Write your answer down with a reason. Take your time. Researchers found a wrong answer to this question in students at the end of school [@garnett1992], after they had passed the lessons on cells. Section 11.3 has the right one.
+In the stack there is wet card between the zinc and the copper. A current runs through the lamp, and it must run through the card too, or charge would pile up. What carries it through the wet card: electrons, ions, or both? Write your answer down with a reason. Take your time. Researchers found a wrong answer to this question in students at the end of school [@garnett1992], after they had passed the lessons on cells. @sec:the-cell has the right one.

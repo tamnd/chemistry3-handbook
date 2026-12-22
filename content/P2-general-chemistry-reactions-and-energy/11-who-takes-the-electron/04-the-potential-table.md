@@ -26,7 +26,7 @@ The zero of the scale, on the left, with copper on the right. The meter shows ho
 The **electrode potential** of a half is the voltage of the cell that has the hydrogen electrode on the left and this half on the right. When each ion has 1 mol/L and each gas 1 bar, it is the standard potential $E^\circ$.
 :::
 
-Copper has $E^\circ = +0.339$ V. Zinc has $-0.762$ V, with a minus, because in that cell the electrons go from zinc to hydrogen. "1 mol/L" is a small lie of ours. Ions at this concentration feel each other, and the exact definition corrects for it. The data lab at the end of the chapter shows how.
+Copper has $E^\circ = +0.339$ V. Zinc has $-0.762$ V, with a minus, because in that cell the electrons go from zinc to hydrogen. "1 mol/L" is a small lie of ours. Ions at this concentration feel each other, and the exact definition corrects for it. @lab:ele-bates-bower shows how.
 
 @fig:ele-potential-ladder has twenty halves. The rungs near the top have electrons to give, and the ones near the bottom pull hard. Sodium metal is a violent giver, and fluorine takes electrons from nearly everything. We did not copy the numbers from a table of voltages. We computed them from the Gibbs energies of the National Bureau of Standards [@wagman1968], and the next section shows how that works.
 
@@ -77,7 +77,7 @@ The voltage is positive. One molecule of peroxide can take the electrons of the 
 
 So every bottle of peroxide in every pharmacy is on its way to become water. Yet you can buy one and use it a year later. The ladder tells you which way is down. It does not tell you how fast anything falls. Speed is the matter of Chapter 6, and Chapter 7 shows what a drop of blood does to the same bottle.
 
-Now we can judge the coins at the start. If the $\ce{H+}$ of the vinegar takes the electrons of the zinc, the distance is from $-0.76$ V to 0, and a layer gives at most about 0.76 V. The museum found a little more than 0.6 V. If oxygen took them, the fall would be almost 2 V. So the ladder points at $\ce{H+}$, but it cannot settle the case, since vinegar is far from 1 mol/L of $\ce{H+}$ and oxygen is slow. Section 11.6 comes back to this.
+Now we can judge the coins at the start. If the $\ce{H+}$ of the vinegar takes the electrons of the zinc, the distance is from $-0.76$ V to 0, and a layer gives at most about 0.76 V. The museum found a little more than 0.6 V. If oxygen took them, the fall would be almost 2 V. So the ladder points at $\ce{H+}$, but it cannot settle the case, since vinegar is far from 1 mol/L of $\ce{H+}$ and oxygen is slow. @sec:while-it-runs comes back to this.
 
 ::: check chk:the-potential-table
 1. A cell has magnesium on the left and silver on the right, both under standard conditions. What is $E^\circ$, and which metal gets thinner?
