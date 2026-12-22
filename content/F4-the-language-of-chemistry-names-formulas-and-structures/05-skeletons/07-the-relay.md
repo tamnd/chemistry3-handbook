@@ -54,7 +54,7 @@ Play first. The table has the formulas, and in the last column the number of dif
 | 9 | menthol | $\ce{C10H20O}$ | not counted |
 | 10 | limonene | $\ce{C10H16}$ | not counted |
 
-Our program made the numbers. It joined the atoms in every way that gives four bonds to carbon and two to oxygen, and it counted each molecule once, however it is turned. It asks nothing else. Most of the 122 are molecules that you will never meet in a bottle, and some would not last. For the last three cards the list is so long that we did not let it run.
+Our program made the numbers. It joined the atoms in every way that gives four bonds to carbon and two to oxygen, and it counted each molecule once, however it is turned. It asks nothing else. Most of the 122 are molecules that you will never meet in a bottle, and some would not last. For the last three cards the list would be so long that we did not start it.
 
 - **Yes, yes, no.** Look at the rows with these three answers. The reader made no mistake, and neither did the drawer. The molecule was lost all the same, because a formula does not say who is bonded to whom. Nobody could have saved it. @fig:ske-relay-lost has such a round.
 - **Yes, yes, yes.** Was it the formula that told the drawer, or did the drawer know the substance? Few people draw $\ce{C2H6O}$ as anything but ethanol. The other skeleton has the oxygen in the middle.

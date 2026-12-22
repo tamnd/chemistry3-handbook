@@ -6,7 +6,7 @@ title: Thirty-Six Molecules under One Line
 
 ## The question
 
-A carbon chain without a ring and without a double line holds $2C + 2$ hydrogens, and @sec:ske-ledger says that nothing holds more. That was an argument on paper. Do 36 real substances keep to it? And can you see from a cloud of points which molecules have rings in them, before you have drawn one?
+A carbon chain without a ring and without a double line holds $2C + 2$ hydrogens, and @sec:ske-ledger says that oxygen cannot add one. That was an argument on paper. Do 36 real substances keep to it? And can you see from a cloud of points which molecules have rings in them, before you have drawn one?
 
 ::: lab lab:ske-hidden (Who lies far below the line?) {kind=data data=f4-names}
 
@@ -53,12 +53,12 @@ Draw your own graph first, and then look at @fig:ske-under-the-line.
 The 36 substances on 28 points. Eight of the points hold two substances each.
 :::
 
-- **On the line.** There are seven: butane, 2-methylpropane, 2,2,4-trimethylpentane, ethanol, propan-2-ol, glycerol and urea. No substance lies above it.
+- **On the line.** There are seven: butane, 2-methylpropane, 2,2,4-trimethylpentane, ethanol, propan-2-ol, glycerol and urea. No substance of the table lies above it. One with nitrogen could: methylamine, $\ce{CH5N}$, has one carbon and five hydrogens.
 - **Far below.** Eight substances have a gap of ten or more.
 
 | Substance | Gap | Rings and extra bonds | Benzene rings |
 | -------------------- | ------ | ------- | ------- |
-| naphthalene | 14 | 7 | two that share a side |
+| naphthalene | 14 | 7 | two, joined |
 | cinnamaldehyde | 12 | 6 | one |
 | aspirin | 12 | 6 | one |
 | vitamin A | 12 | 6 | none |
@@ -73,7 +73,7 @@ The 36 substances on 28 points. Eight of the points hold two substances each.
 - **The impostor** is urea. With two nitrogens its number is $(2 + 2 + 2 - 4)/2 = 1$, and that is the C=O in its middle. Caffeine and theobromine hide more: the gap says 4, and the number is 6.
 - **Two on one point.** Butane and 2-methylpropane have one formula, and so have the two carvones. The other six pairs differ in their O or N: ethene and acetic acid, propan-2-ol and glycerol, acetone and lactic acid, citric acid and vitamin C, toluene and theobromine, cinnamaldehyde and aspirin.
 
-What did the graph give you that the equation did not? With one look you see that no point crosses the line, and that is a test of the rule on 36 substances, not a proof. You also see whom to ask first when you look for rings. And it warned you: a graph of two numbers is blind for the third, and here the third is nitrogen.
+What did the graph give you that the equation did not? With one look you see that no point crosses the line. That is a test on 36 substances and not a proof. You also see whom to ask first when you look for rings. And it warned you: a graph of two numbers is blind for the third, and here the third is nitrogen.
 
 ## Change one thing
 
