@@ -1,1 +1,1 @@
-- Added: P1 Chapter 4: three figures, for the two pushes on the ray, for the fast and the slow way to meet an atom, and for the lines of Moseley against the values of today.
+- Added: P1 Chapter 4: three figures, for the two pushes on the ray, for the fast and the slow way to meet an atom, and for the lines of Moseley against the values of today. Two problems each of Chapters 4 and 6 have the mark `views=true`.

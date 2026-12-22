@@ -26,7 +26,7 @@ List the subshells of the level $n = 4$ with the number of orbitals in each. How
 Guess first: which part of the dots of 1s lies within 26.5 pm, half of the Bohr radius? Then compute it. How many times more dots lie within the whole Bohr radius, and how many times more room is there?
 :::
 
-::: exercise exr:orb-name-them {level=1 kind=data}
+::: exercise exr:orb-name-them {level=1 kind=data views=true}
 Name the four orbitals in @fig:orb-problem-name-them, as in 3s or 2p. Count the round nodes, then the flat ones. A direction such as $x$ or $z$ is not needed.
 
 ::: figure fig:orb-problem-name-them {fig=p1-06-problem-name-them width=1}
@@ -50,7 +50,7 @@ Dots in shells of 50 pm. **Simulated.** Beyond 600 pm there are 22 more.
 :::
 :::
 
-::: exercise exr:orb-match-views {level=2 kind=data}
+::: exercise exr:orb-match-views {level=2 kind=data views=true}
 In @fig:orb-problem-match-views each graph belongs to one of the slices. Find the pairs and name the orbitals. Two of the graphs look alike. What tells them apart? Then say one thing about the orbital that the slice shows and the graph does not, and one for the other way round.
 
 ::: figure fig:orb-problem-match-views {fig=p1-06-problem-match-views width=1}
