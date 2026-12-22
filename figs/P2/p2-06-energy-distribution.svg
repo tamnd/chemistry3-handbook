@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.38pt" height="182.87pt" viewBox="0 0 372.38 182.87">
-<!-- figure p2-06-energy-distribution from figs/P2/p2-06-energy-distribution.py, function energy_distribution; no label -->
-<metadata id="m3-figure">{"name": "p2-06-energy-distribution", "source": "figs/P2/p2-06-energy-distribution.py", "function": "energy_distribution", "labels": [], "sha256": "82006967017b8d0c04706ba3b19426965549ada495e8582231b5879f339f372b", "kind": "graph", "alt": "Two graphs of the share of the meetings against their energy, each at 25 and 35 degrees Celsius. Left, from 0 to 15 kJ/mol, the two curves nearly cover each other. Right, from 46 to 60 kJ/mol and much enlarged, the curve for 35 degrees is twice as high, and the areas beyond 50 kJ/mol are shaded."}</metadata>
+<!-- figure p2-06-energy-distribution from figs/P2/p2-06-energy-distribution.py, function energy_distribution; fig:fas-energy-distribution -->
+<metadata id="m3-figure">{"name": "p2-06-energy-distribution", "source": "figs/P2/p2-06-energy-distribution.py", "function": "energy_distribution", "labels": ["fig:fas-energy-distribution"], "sha256": "82006967017b8d0c04706ba3b19426965549ada495e8582231b5879f339f372b", "kind": "graph", "alt": "Two graphs of the share of the meetings against their energy, each at 25 and 35 degrees Celsius. Left, from 0 to 15 kJ/mol, the two curves nearly cover each other. Right, from 46 to 60 kJ/mol and much enlarged, the curve for 35 degrees is twice as high, and the areas beyond 50 kJ/mol are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

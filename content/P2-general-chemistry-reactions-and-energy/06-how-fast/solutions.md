@@ -31,3 +31,10 @@ title: Solutions
 3. Order two. The third half takes 20 minutes.
 4. More than one. Late in the run more is left than the line says, so the reaction slows down more strongly than with order one.
 :::
+
+::: answer chk:why-warm-is-faster
+1. No. In both gases most meetings are weak and a few are strong. The warm gas has more of the strong ones.
+2. The part that counts. From 25 to 35 °C the number of meetings grows by 1.7 percent, and at 50 kJ/mol the part that counts grows by 92 percent.
+3. The rate is four times as large: each B meets an A twice as often, and there are twice as many B. The factor $e^{-E_\mathrm{a}/RT}$ stays as it is, because it depends on the temperature and not on the concentrations.
+4. The one with 80 kJ/mol. Its meetings that count are further out in the tail, where the warmth changes more. From 25 to 35 °C the factors are 1.7 and 2.9.
+:::
