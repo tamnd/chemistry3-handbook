@@ -236,7 +236,7 @@
     vi: liên kết ion
   forms:
     en: [ionic bonds]
-  home: P1/09-give-share-or-pool
+  home: P1/09-give-share-or-pool/03-give
   prerequisites: [ion]
   first_met: S14
 - id: covalent-bond
@@ -245,7 +245,7 @@
     vi: liên kết cộng hoá trị
   forms:
     en: [covalent bonds]
-  home: P1/09-give-share-or-pool
+  home: P1/09-give-share-or-pool/01-a-valley-for-two
   prerequisites: [orbital]
   first_met: S14
 - id: metallic-bond
@@ -254,7 +254,7 @@
     vi: liên kết kim loại
   forms:
     en: [metallic bonds]
-  home: P1/09-give-share-or-pool
+  home: P1/09-give-share-or-pool/04-pool
   prerequisites: [orbital]
   first_met: S14
 - id: bond-energy
@@ -262,14 +262,14 @@
     en: bond energy
   forms:
     en: [bond energies]
-  home: P1/09-give-share-or-pool
+  home: P1/09-give-share-or-pool/01-a-valley-for-two
   prerequisites: [covalent-bond]
 - id: bond-length
   term:
     en: bond length
   forms:
     en: [bond lengths]
-  home: P1/09-give-share-or-pool
+  home: P1/09-give-share-or-pool/01-a-valley-for-two
   prerequisites: [covalent-bond]
   first_met: S14
 - id: polar-bond
@@ -277,7 +277,7 @@
     en: polar bond
   forms:
     en: [polar bonds]
-  home: P1/09-give-share-or-pool
+  home: P1/09-give-share-or-pool/05-between-the-corners
   prerequisites: [covalent-bond, electronegativity]
   first_met: S14
 - id: lewis-structure
