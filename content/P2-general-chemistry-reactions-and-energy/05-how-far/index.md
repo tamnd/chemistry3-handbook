@@ -14,7 +14,7 @@ You met this gas in Chapter 4. The brown part is $\ce{NO2}$. Two of its molecule
 
 Look at the pale tube. Its $\ce{N2O4}$ falls apart by itself and makes brown gas. Then why does it stop at light brown, with most of the pairs still whole? And look at the dark tube. Its molecules join by themselves. Why do they not all join? Chapter 4 gave one direction for each temperature: up to 52 °C the pairs win. This tube takes neither side. It goes part of the way from both ends, and stops at the same place.
 
-This chapter finds that place. In the first half you learn to compute it from one number. In the second half the number comes out of a table, and you see what moves it. The last section uses both for the gas that feeds about half of the people on Earth.
+This chapter finds that place. In the first half you learn to compute it from one number. In the second half the number comes out of a table, and you see what moves it. Section 5.6 uses both for the gas that feeds about half of the people on Earth.
 
 ## Goals
 

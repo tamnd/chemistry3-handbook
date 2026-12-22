@@ -8,7 +8,7 @@ A sealed tube of brown gas comes to the same colour from the ice and from the ho
 The brown gas at 25 °C and 1 bar in three views. Two tubes come from two sides to one brown. Splitting and joining go on at the same rate. The Gibbs energy has its lowest point where the mixture settles.
 :::
 
-Six sentences to keep:
+Six things to keep:
 
 - At equilibrium the forward and the backward reaction go on at the same rate, so the amounts stay constant. They need not be equal.
 - All mixtures of one reaction at one temperature have the same $K$ at equilibrium, however they began.

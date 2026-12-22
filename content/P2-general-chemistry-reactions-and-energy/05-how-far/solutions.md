@@ -158,7 +158,7 @@ which is 0.184 or −0.96. There cannot be −0.96 mol of iodine, so $y = 0.184$
 ::: solution exr:far-sulfur
 1. $\Delta G^\circ = 2 \times (-371.06) - 2 \times (-300.19) = -141.74$ kJ/mol, and $K = \mathrm{e}^{141.74/2.479} = 6.8\times10^{24}$. The constant does not say how fast. At 25 °C the two gases do not react in any time that a works can wait.
 2. $\ln\dfrac{K_2}{6.8\times10^{24}} = \dfrac{197780}{8.314}\left(\dfrac{1}{723.15} - \dfrac{1}{298.15}\right) = -46.9$, so $K_2 = 2.9\times10^{4}$. Over so many degrees this is an estimate.
-3. Ammonia has $4.3\times10^{-5}$ at this temperature. Divide: $2.9\times10^{4}/(4.3\times10^{-5}) = 7\times10^{8}$. Both reactions give out heat, and both lose by heating. But this one starts so high that at 450 °C there is still enough left. Pressure would help, because three molecules become two, but nearly all of the $\ce{SO2}$ reacts at 1 bar already.
+3. Ammonia has $4.2\times10^{-5}$ at this temperature, by the measurement of 1923. Divide: $2.9\times10^{4}/(4.2\times10^{-5}) = 7\times10^{8}$. Both reactions give out heat, and both lose by heating. But this one starts so high that at 450 °C there is still enough left. Pressure would help, because three molecules become two, but nearly all of the $\ce{SO2}$ reacts at 1 bar already.
 :::
 
 ::: answer exr:far-opened-bottle

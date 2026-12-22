@@ -6,7 +6,7 @@ title: Notes
 
 In 1775 the Swede Torbern Bergman gave each pair of substances a number for the strength of its bond. If B holds A more strongly than C does, he said, then B drives C out of its compound with A, and it does so completely [@nernst1904, p. 432]. The rule leaves no room for a half-way house. It also leaves no room for the question *how much B?*
 
-Claude Louis Berthollet put that question in 1801. For him the amounts count as well as the strengths. He had an answer for the reactions that do go to the end. There a product leaves the mixture, as crystals or as a gas, so the way back is closed [@nernst1904, p. 432]. This is the lime kiln with the open door in Section 5.5. He had no equation for the amounts.
+Claude Louis Berthollet put that question in 1801. For him the amounts count as well as the strengths. He had an answer for the reactions that do go to the end. There a product leaves the mixture, as crystals or as a gas, so the way back is closed [@nernst1904, p. 432]. This is the lime kiln with its chimney in Section 5.5. He had no equation for the amounts.
 
 The equation came from two Norwegians, Cato Guldberg and Peter Waage. Their book appeared in 1867 in Christiania, the Oslo of today, with a French title. Hardly anybody noticed it. Jellet in 1873 and van 't Hoff in 1877 found the same law again without knowing of them [@nernst1904, p. 433]. Then Gibbs, Horstmann and van 't Hoff tied it to heat and entropy, and that is the road that Section 5.4 takes.
 

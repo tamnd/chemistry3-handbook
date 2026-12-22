@@ -66,7 +66,7 @@ The halving method for @eq:far-odd-bulb. Each bar is what is left after the last
 For the brown gas one asks another question: what part of the $\ce{N2O4}$ is split? This part is called the [degree of dissociation]{.idx} $\alpha$. It is 0 when all pairs are whole and 1 when none is left. A gauge on the tube shows the total pressure $p$, so let us find $\alpha$ from $K$ and $p$.
 
 ::: derivation der:far-alpha (The split part and the pressure)
-Start with one mole of $\ce{N2O4}$. The part $\alpha$ splits, so there are $1 - \alpha$ moles of $\ce{N2O4}$ and $2\alpha$ moles of $\ce{NO2}$, together $1 + \alpha$. Each gas has its share of the total pressure. We count $p$ in bar:
+Before the splitting there is one mole of $\ce{N2O4}$. The part $\alpha$ splits, so there are now $1 - \alpha$ moles of $\ce{N2O4}$ and $2\alpha$ moles of $\ce{NO2}$, together $1 + \alpha$. Each gas has its share of the total pressure. We count $p$ in bar:
 $$ p(\ce{N2O4}) = \frac{1 - \alpha}{1 + \alpha}\,p, \qquad p(\ce{NO2}) = \frac{2\alpha}{1 + \alpha}\,p. $$
 Put them into $K = p(\ce{NO2})^2/p(\ce{N2O4})$. One factor $1 + \alpha$ cancels, and $(1 + \alpha)(1 - \alpha) = 1 - \alpha^2$:
 $$ K = \frac{4\alpha^2}{1 - \alpha^2}\,p, \qquad\text{so}\qquad \alpha = \sqrt{\frac{K}{K + 4p}}. $$ {#eq:far-alpha}

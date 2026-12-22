@@ -29,7 +29,7 @@ For the brown gas at 25 °C $K = 0.148$. Three tubes hold these mixtures, in bar
 2. A and B both have equal pressures of the two gases. Why do they not do the same?
 :::
 
-::: exercise exr:far-read-k {level=1 kind=data}
+::: exercise exr:far-read-k {level=1 kind=data views=true}
 @fig:far-problem-read-k shows the concentrations of A and B in a flask, for $\ce{A <=> 2B}$ in water.
 
 1. Read the four numbers that you need, at the start and at the end. Do the changes fit the equation?
@@ -73,7 +73,7 @@ The pressures of the two gases. Computed, with a reaction that is much slower th
 
 ## On your own
 
-::: exercise exr:far-boxes {level=2 kind=computation}
+::: exercise exr:far-boxes {level=2 kind=computation views=true}
 The three boxes of @fig:far-problem-boxes hold hydrogen, iodine and hydrogen iodide at the same temperature. Box (a) is at equilibrium. The equation is $\ce{H2(g) + I2(g) <=> 2HI(g)}$.
 
 1. Count the molecules in (a) and compute $K$. Why do you not need the size of the box?
@@ -150,7 +150,7 @@ In the evening the air has 25 °C and a humidity of 50 percent, so $p(\ce{H2O})$
 ## Further
 
 ::: exercise exr:far-sealed-bulb {level=3 kind=derivation}
-Seal pure $\ce{N2O4}$ into a bulb. Its volume stays the same now, and not the pressure. Let $p_0$ be the pressure that the gas would have if none of it were split, in bar.
+This is a sum on paper. A laboratory has sealed pure $\ce{N2O4}$ into a bulb. Now the volume stays the same, and not the pressure. Let $p_0$ be the pressure that the gas would have if none of it were split, in bar.
 
 1. Show that the split part $\alpha$ follows from $4\alpha^2 p_0 = K(1 - \alpha)$.
 2. Compute $\alpha$ for $p_0 = 1$ at 25 °C. Under a piston at 1 bar it was 0.189. Why is it less in the bulb?

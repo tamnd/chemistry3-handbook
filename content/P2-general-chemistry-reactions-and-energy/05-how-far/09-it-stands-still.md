@@ -19,7 +19,7 @@ A near relative of this mistake uses the equation. For $\ce{N2O4 <=> 2NO2}$ it e
 ## What the rates do {#sec:far-wrong-rates}
 
 ::: misconception mis:far-stops (At equilibrium the reaction has stopped)
-*"Nothing changes any more, so nothing happens any more."* The amounts stand still, and the molecules do not. The marked lead atoms of Hevesy went on changing their places (@sec:far-runs-on), and a pair $\ce{N2O4}$ opens after about ten microseconds. If the reaction had stopped, how could the tube get darker as soon as you warm it?
+*"Nothing changes any more, so nothing happens any more."* The amounts stand still, and the molecules do not. The marked lead atoms of Hevesy went on changing their places (@sec:far-runs-on), and a pair $\ce{N2O4}$ opens after about ten microseconds. If the reaction had stopped, how could the tube get darker as soon as it gets warmer?
 :::
 
 ::: misconception mis:far-rate-rises (The forward reaction gets faster and faster until equilibrium)
@@ -41,7 +41,7 @@ Both rates of a reaction $\ce{A <=> B}$ that takes in heat. At the dashed line t
 ## What the constant does {#sec:far-wrong-constant}
 
 ::: misconception mis:far-k-shifts (More reactant makes K larger)
-*"You add iodine, more $\ce{HI}$ forms, so $K$ goes up."* The mixture changes, and $K$ stays. The third bulb of @sec:far-one-unknown ends with other amounts than the first two, and it gives 55 as well. You add iodine, $Q_\mathrm{r}$ falls below $K$, and the reaction runs until $Q_\mathrm{r}$ has come back to the *old* $K$. Of all that you can do to a mixture, only another temperature gives another $K$.
+*"With more iodine more $\ce{HI}$ forms, so $K$ goes up."* The mixture changes, and $K$ stays. The third bulb of @sec:far-one-unknown ends with other amounts than the first two, and it gives 55 as well. When iodine is added, $Q_\mathrm{r}$ falls below $K$, and the reaction runs until $Q_\mathrm{r}$ has come back to the *old* $K$. Of all that you can do to a mixture, only another temperature gives another $K$.
 :::
 
 ::: misconception mis:far-undone (The mixture undoes what you did to it)

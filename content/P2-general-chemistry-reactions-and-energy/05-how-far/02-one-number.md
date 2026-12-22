@@ -28,7 +28,7 @@ Is 3.3 the same as 4.5? The numbers of 1862 are not that good. For $n_0 = 0.33$ 
 Ester at the end, for one mole of acid and different amounts of alcohol. The points were measured in 1862, and the curve is computed with $K = 4$.
 :::
 
-Why this quotient? The last section has the reason. The forward rate goes with acid times alcohol, and the backward rate with ester times water. Where the rates are equal, one product is a fixed number of times the other. The ester falls apart four times as slowly, so its product must be four times as large.
+Why this quotient? Look back at the two rates of @sec:far-rates-meet. The forward rate goes with acid times alcohol, and the backward rate with ester times water. Where the rates are equal, one product is a fixed number of times the other. The ester falls apart four times as slowly, so its product must be four times as large.
 
 ## What the 2 in the equation does {#sec:far-power}
 
