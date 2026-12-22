@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.61pt" height="186.05pt" viewBox="0 0 302.61 186.05">
-<!-- figure p2-06-two-clock-models from figs/P2/p2-06-two-clock-models.py, function two_clock_models; no label -->
-<metadata id="m3-figure">{"name": "p2-06-two-clock-models", "source": "figs/P2/p2-06-two-clock-models.py", "function": "two_clock_models", "labels": [], "sha256": "cbdb72c48d483e457c786b4cb63db36ac6d912cf75417d4560a74e1fe373abc1", "kind": "graph", "alt": "A graph, computed. Time of the switch against the peroxide. In the model of 2019 the line is level at 480 seconds. In the model of 2025 the curve falls: 300 seconds with 88 millimoles per litre and 150 seconds with 176."}</metadata>
+<!-- figure p2-06-two-clock-models from figs/P2/p2-06-two-clock-models.py, function two_clock_models; fig:fas-two-clock-models -->
+<metadata id="m3-figure">{"name": "p2-06-two-clock-models", "source": "figs/P2/p2-06-two-clock-models.py", "function": "two_clock_models", "labels": ["fig:fas-two-clock-models"], "sha256": "cbdb72c48d483e457c786b4cb63db36ac6d912cf75417d4560a74e1fe373abc1", "kind": "graph", "alt": "A graph, computed. Time of the switch against the peroxide. In the model of 2019 the line is level at 480 seconds. In the model of 2025 the curve falls: 300 seconds with 88 millimoles per litre and 150 seconds with 176."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

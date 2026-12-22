@@ -31,7 +31,8 @@ After this chapter you can:
 - tell the order from the shape of one curve, and compute what is left after a time from the half-life;
 - say why ten degrees change a rate so much, and what the activation energy has to do with it;
 - find an activation energy from rate constants, and foretell a rate at a temperature where nobody measured it;
-- add up the steps of a mechanism, find its intermediates, and test it with a measured rate law.
+- add up the steps of a mechanism, find its intermediates, and test it with a measured rate law;
+- say which step sets the pace, and why a glass keeps the time while a box with a few molecules does not.
 
 ## Are you ready?
 

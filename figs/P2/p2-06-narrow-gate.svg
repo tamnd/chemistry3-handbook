@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="108.02pt" viewBox="0 0 377.86 108.02">
-<!-- figure p2-06-narrow-gate from figs/P2/p2-06-narrow-gate.py, function narrow_gate; no label -->
-<metadata id="m3-figure">{"name": "p2-06-narrow-gate", "source": "figs/P2/p2-06-narrow-gate.py", "function": "narrow_gate", "labels": [], "sha256": "0864de8a7acb8e0aa4554fcaf9ac8e8e69c635deee55e9253d59cece7eee7009", "kind": "drawing", "alt": "A road seen from above. It is wide, but at one place a wall leaves only a narrow gate. Many walkers stand close together before the gate, one is in it, and few walk on the wide road behind it."}</metadata>
+<!-- figure p2-06-narrow-gate from figs/P2/p2-06-narrow-gate.py, function narrow_gate; fig:fas-narrow-gate -->
+<metadata id="m3-figure">{"name": "p2-06-narrow-gate", "source": "figs/P2/p2-06-narrow-gate.py", "function": "narrow_gate", "labels": ["fig:fas-narrow-gate"], "sha256": "0864de8a7acb8e0aa4554fcaf9ac8e8e69c635deee55e9253d59cece7eee7009", "kind": "drawing", "alt": "A road seen from above. It is wide, but at one place a wall leaves only a narrow gate. Many walkers stand close together before the gate, one is in it, and few walk on the wide road behind it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
