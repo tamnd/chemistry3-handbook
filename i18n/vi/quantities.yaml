@@ -1,0 +1,57 @@
+# The Vietnamese names of the quantities of quantities.yaml (docs/languages.md, section 4).
+# The table of the quantities in the back matter (::: quantities, docs/content-format.md, section 6) takes the name
+# of a quantity from here: the key is the English name in quantities.yaml, the value is the Vietnamese name.
+# The names use the terms of the glossary (i18n/vi/glossary.yaml) and of the Vietnamese text of the volumes, so that
+# the table and the text agree. A name that is not here comes from the glossary, else it stays in English in italics.
+# Keep the order of quantities.yaml, and change a key here in the same pull request as the name in quantities.yaml.
+
+# P1 General Chemistry: The Structure of Matter
+
+mass: khối lượng
+amount of substance: lượng chất
+number of particles: số hạt
+molar mass: khối lượng mol
+volume: thể tích
+molar volume: thể tích mol
+density: khối lượng riêng
+pressure: áp suất
+thermodynamic temperature: nhiệt độ nhiệt động lực học
+time: thời gian
+frequency of light: tần số ánh sáng
+wavelength: bước sóng
+energy: năng lượng
+atomic number: số hiệu nguyên tử
+effective nuclear charge: điện tích hạt nhân hiệu dụng
+electric current: cường độ dòng điện
+electric charge: điện tích
+orbital quantum number: số lượng tử phụ
+distance from the nucleus: khoảng cách tới hạt nhân
+dipole moment: moment lưỡng cực
+speed of a particle: tốc độ của một hạt
+
+# P2 General Chemistry: Reactions and Energy
+
+amount concentration: nồng độ mol
+amount concentration at the start: nồng độ mol ban đầu
+extent of reaction: độ tiến triển của phản ứng
+heat: nhiệt lượng
+heat capacity at constant pressure: nhiệt dung đẳng áp
+molar enthalpy: enthalpy mol
+molar entropy: entropy mol
+molar Gibbs energy: năng lượng Gibbs mol
+equilibrium constant: hằng số cân bằng
+reaction quotient: thương số phản ứng
+rate of reaction: tốc độ phản ứng
+rate constant of a first-order reaction: hằng số tốc độ của phản ứng bậc một
+rate constant of a second-order reaction: hằng số tốc độ của phản ứng bậc hai
+half-life: chu kì bán rã; thời gian giảm một nửa
+switching time of the clock: thời điểm đổi màu của đồng hồ
+activation energy: năng lượng hoạt hoá
+pre-exponential factor of a first-order reaction: thừa số trước hàm mũ của phản ứng bậc một
+pH: pH
+acid constant: hằng số acid
+base constant: hằng số base
+ion product of water: tích số ion của nước
+solubility product: tích số tan
+electrode potential: thế điện cực
+number of electrons in a half-reaction: số electron trong một bán phản ứng

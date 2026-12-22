@@ -1,0 +1,104 @@
+# The concept registry of shelf F, Foundations and tools (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# F1 Mathematics for Chemists
+- id: logarithmic-scale
+  term:
+    en: logarithmic scale
+  forms:
+    en: [logarithmic scales]
+  home: F1/02-powers-and-logarithms
+  prerequisites: []
+- id: atom-matrix
+  term:
+    en: atom matrix
+  forms:
+    en: [atom matrices]
+  home: F1/03-balancing-as-algebra
+  prerequisites: [chemical-equation]
+
+# F2 Laboratory Practice and Safety
+- id: hazard
+  term:
+    en: hazard
+    vi: mối nguy hiểm
+  forms:
+    en: [hazards]
+  home: F2/01-what-could-go-wrong
+  prerequisites: []
+- id: ghs-pictogram
+  term:
+    en: GHS pictogram
+    vi: hình đồ cảnh báo GHS
+  forms:
+    en: [GHS pictograms]
+  home: F2/02-reading-the-label
+  prerequisites: [hazard]
+- id: standard-solution
+  term:
+    en: standard solution
+    vi: dung dịch chuẩn
+  forms:
+    en: [standard solutions]
+  home: F2/05-making-a-solution
+  prerequisites: [solution]
+- id: reflux
+  term:
+    en: reflux
+  home: F2/06-heat-cold-and-stirring
+  prerequisites: []
+- id: recrystallization
+  term:
+    en: recrystallization
+    vi: kết tinh lại
+  home: F2/07-solids-from-liquids
+  prerequisites: []
+- id: laboratory-notebook
+  term:
+    en: laboratory notebook
+  forms:
+    en: [laboratory notebooks]
+  home: F2/12-the-notebook
+  prerequisites: []
+
+# F3 Measurement and Statistics for Chemists
+- id: uncertainty-budget
+  term:
+    en: uncertainty budget
+  forms:
+    en: [uncertainty budgets]
+  home: F3/05-the-budget
+  prerequisites: []
+- id: propagation-of-uncertainty
+  term:
+    en: propagation of uncertainty
+  home: F3/06-combining
+  prerequisites: [uncertainty-budget]
+- id: standard-atomic-weight
+  term:
+    en: standard atomic weight
+  forms:
+    en: [standard atomic weights]
+  home: F3/12-atomic-weights
+  prerequisites: [isotope]
+
+# F4 The Language of Chemistry: Names, Formulas and Structures
+- id: skeletal-formula
+  term:
+    en: skeletal formula
+    vi: công thức khung phân tử
+  forms:
+    en: [skeletal formulas]
+  home: F4/05-skeletons
+  prerequisites: [chemical-formula]
+- id: systematic-name
+  term:
+    en: systematic name
+    vi: tên hệ thống
+  forms:
+    en: [systematic names]
+  home: F4/08-chains-and-branches
+  prerequisites: [chemical-formula]

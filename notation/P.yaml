@@ -1,0 +1,299 @@
+# The notation of shelf P, Physical chemistry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities.yaml gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. P1 and P2 fix the symbols of the shelf; later volumes add their own below. The symbols follow the Green Book of IUPAC (Quantities, Units and Symbols in Physical Chemistry).
+
+conventions:
+  - "The symbols of elements and the formulas of substances are upright, as in the Periodic Table. A quantity is in italics, so n is an amount and N is nitrogen in a formula."
+  - "The state of a substance stands in brackets after the formula: (s) solid, (l) liquid, (g) gas, (aq) in water."
+  - "The arrow \\rightarrow is a reaction that runs one way, and \\rightleftharpoons is a reaction at equilibrium. The arrow \\leftrightarrow joins two resonance structures and nothing else. A curved arrow is the move of an electron pair, from its place to its new place."
+  - "Square brackets are the amount concentration of a substance, as [\\mathrm{I_2}], in mol/L."
+  - "\\Delta X = X_\\text{final} - X_\\text{initial} for every quantity X. For a reaction the final state is the products."
+  - "The circle in \\Delta G^\\circ is the standard state: a pressure of 100000 Pa for a gas, and 1 mol/L for a solute. The temperature is stated each time; it is 298.15 K in the tables."
+  - "Energy that enters the system is positive: a reaction that takes in heat has \\Delta H > 0. Work done on the system is positive."
+  - "An equilibrium constant is a pure number. Each concentration in it is divided by the standard concentration 1 mol/L."
+  - "The rate of a reaction is the change of concentration divided by the coefficient of the substance in the equation, so that all substances give the same rate."
+  - "An electrode potential is a reduction potential, against the standard hydrogen electrode."
+  - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants.yaml."
+
+symbols:
+  # P1 General Chemistry: The Structure of Matter
+  - latex: m
+    macro: ""
+    meaning: mass
+    concept: ""
+    volume: P1
+    local: false
+  - latex: n
+    macro: ""
+    meaning: amount of substance
+    concept: amount-of-substance
+    volume: P1/02-counting-by-weighing
+    local: false
+  - latex: N
+    macro: ""
+    meaning: number of particles
+    concept: ""
+    volume: P1
+    local: false
+  - latex: M
+    macro: ""
+    meaning: molar mass
+    concept: molar-mass
+    volume: P1/02-counting-by-weighing
+    local: false
+  - latex: V
+    macro: ""
+    meaning: volume
+    concept: ""
+    volume: P1
+    local: false
+  - latex: V_\mathrm{m}
+    macro: ""
+    meaning: molar volume
+    concept: ""
+    volume: P1
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: P1
+    local: false
+  - latex: p
+    macro: ""
+    meaning: pressure
+    concept: ""
+    volume: P1
+    local: false
+  - latex: T
+    macro: ""
+    meaning: thermodynamic temperature
+    concept: ""
+    volume: P1
+    local: false
+  - latex: t
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: P1
+    local: false
+  - latex: \nu
+    macro: ""
+    meaning: frequency of light
+    concept: ""
+    volume: P1
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: P1
+    local: false
+  - latex: E
+    macro: ""
+    meaning: energy
+    concept: ""
+    volume: P1
+    local: false
+  - latex: Z
+    macro: ""
+    meaning: atomic number
+    concept: proton-number
+    volume: P1
+    local: false
+  - latex: Z_\mathrm{eff}
+    macro: ""
+    meaning: effective nuclear charge
+    concept: effective-nuclear-charge
+    volume: P1/08-pull-and-shield
+    local: false
+  - latex: I
+    macro: ""
+    meaning: electric current
+    concept: ""
+    volume: P1
+    local: false
+  - latex: Q
+    macro: ""
+    meaning: electric charge
+    concept: ""
+    volume: P1
+    local: false
+  - latex: \ell
+    macro: ""
+    meaning: orbital quantum number
+    concept: quantum-number
+    volume: P1/06-an-electron-is-not-a-planet
+    local: false
+  - latex: r
+    macro: ""
+    meaning: distance from the nucleus
+    concept: ""
+    volume: P1
+    local: false
+  - latex: \mu
+    macro: ""
+    meaning: dipole moment
+    concept: dipole-moment
+    volume: P1/11-why-is-water-bent
+    local: true
+  - latex: v
+    macro: ""
+    meaning: speed of a particle
+    concept: ""
+    volume: P1/13-the-crowd-in-the-box
+    local: true
+  # P2 General Chemistry: Reactions and Energy
+  - latex: c
+    macro: ""
+    meaning: amount concentration
+    concept: amount-concentration
+    volume: P2/02-a-kitchen-of-solutions
+    local: false
+  - latex: c_0
+    macro: ""
+    meaning: amount concentration at the start
+    concept: amount-concentration
+    volume: P2/02-a-kitchen-of-solutions
+    local: false
+  - latex: \xi
+    macro: ""
+    meaning: extent of reaction
+    concept: ""
+    volume: P2
+    local: false
+  - latex: q
+    macro: ""
+    meaning: heat
+    concept: ""
+    volume: P2/03-where-does-the-heat-come-from
+    local: false
+  - latex: C_p
+    macro: ""
+    meaning: heat capacity at constant pressure
+    concept: ""
+    volume: P2/03-where-does-the-heat-come-from
+    local: false
+  - latex: H
+    macro: ""
+    meaning: molar enthalpy
+    concept: enthalpy
+    volume: P2/03-where-does-the-heat-come-from
+    local: false
+  - latex: S
+    macro: ""
+    meaning: molar entropy
+    concept: entropy
+    volume: P2/04-why-does-anything-happen
+    local: false
+  - latex: G
+    macro: ""
+    meaning: molar Gibbs energy
+    concept: gibbs-energy
+    volume: P2/04-why-does-anything-happen
+    local: false
+  - latex: K
+    macro: ""
+    meaning: equilibrium constant
+    concept: equilibrium-constant
+    volume: P2/05-how-far
+    local: false
+  - latex: Q_\mathrm{r}
+    macro: ""
+    meaning: reaction quotient
+    concept: equilibrium-constant
+    volume: P2/05-how-far
+    local: false
+  - latex: r
+    macro: ""
+    meaning: rate of reaction
+    concept: rate-of-reaction
+    volume: P2/06-how-fast
+    local: true
+  - latex: k
+    macro: ""
+    meaning: rate constant of a first-order reaction
+    concept: rate-constant
+    volume: P2/06-how-fast
+    local: false
+  - latex: k_2
+    macro: ""
+    meaning: rate constant of a second-order reaction
+    concept: rate-constant
+    volume: P2/06-how-fast
+    local: false
+  - latex: t_{1/2}
+    macro: ""
+    meaning: half-life
+    concept: ""
+    volume: P2/06-how-fast
+    local: false
+  - latex: t_\mathrm{s}
+    macro: ""
+    meaning: switching time of the clock
+    concept: ""
+    volume: P2/06-how-fast
+    local: false
+  - latex: E_\mathrm{a}
+    macro: ""
+    meaning: activation energy
+    concept: activation-energy
+    volume: P2/06-how-fast
+    local: false
+  - latex: A
+    macro: ""
+    meaning: pre-exponential factor of a first-order reaction
+    concept: ""
+    volume: P2/06-how-fast
+    local: false
+  - latex: \mathrm{pH}
+    macro: ""
+    meaning: pH
+    concept: ph
+    volume: P2/08-give-a-proton-take-a-proton
+    local: false
+  - latex: K_\mathrm{a}
+    macro: ""
+    meaning: acid constant
+    concept: equilibrium-constant
+    volume: P2/05-how-far
+    local: false
+  - latex: K_\mathrm{b}
+    macro: ""
+    meaning: base constant
+    concept: equilibrium-constant
+    volume: P2/05-how-far
+    local: false
+  - latex: K_\mathrm{w}
+    macro: ""
+    meaning: ion product of water
+    concept: equilibrium-constant
+    volume: P2/05-how-far
+    local: false
+  - latex: K_\mathrm{sp}
+    macro: ""
+    meaning: solubility product
+    concept: solubility-product
+    volume: P2/10-when-does-a-stone-dissolve
+    local: false
+  - latex: E
+    macro: ""
+    meaning: electrode potential
+    concept: galvanic-cell
+    volume: P2/11-who-takes-the-electron
+    local: true
+  - latex: z
+    macro: ""
+    meaning: number of electrons in a half-reaction
+    concept: ""
+    volume: P2/11-who-takes-the-electron
+    local: false

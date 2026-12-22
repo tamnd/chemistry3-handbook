@@ -1,0 +1,55 @@
+# The concept registry of shelf T, Chemical technology (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# T1 Chemical Engineering Principles
+- id: mass-balance
+  term:
+    en: mass balance
+    vi: cân bằng vật chất
+  forms:
+    en: [mass balances]
+  home: T1/03-the-balance
+  prerequisites: [conservation-of-mass]
+- id: conversion
+  term:
+    en: conversion
+    vi: độ chuyển hoá
+  forms:
+    en: [conversions]
+  home: T1/04-balances-with-reactions
+  prerequisites: [mass-balance, limiting-reagent]
+- id: selectivity
+  term:
+    en: selectivity
+    vi: độ chọn lọc
+  forms:
+    en: [selectivities]
+  home: T1/04-balances-with-reactions
+  prerequisites: [conversion]
+
+# T2 Transport Phenomena and Unit Operations
+- id: equilibrium-stage
+  term:
+    en: equilibrium stage
+  forms:
+    en: [equilibrium stages]
+  home: T2/08-equilibrium-stages
+  prerequisites: [chemical-equilibrium]
+
+# T3 Green Chemistry
+- id: atom-economy
+  term:
+    en: atom economy
+  home: T3/03-counting-atoms
+  prerequisites: [chemical-equation, molar-mass]
+- id: life-cycle-assessment
+  term:
+    en: life cycle assessment
+    vi: đánh giá vòng đời
+  forms:
+    en: [life cycle assessments]
+  home: T3/10-life-cycle-assessment
+  prerequisites: []

@@ -1,0 +1,12 @@
+key: kerr2019
+type: article
+authors: [R. Kerr, W. M. Thomson, D. J. Smith]
+title: Mathematical modelling of the vitamin C clock reaction
+journal: Royal Society Open Science
+volume: 6
+number: 4
+year: 2019
+pages: 181367
+doi: 10.1098/rsos.181367
+open: true
+note: A model with one slow and one fast step, its formula for the switching time, and measured times. The home lab of P2, chapter 6, uses its model and its data.

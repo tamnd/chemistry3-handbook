@@ -1,0 +1,65 @@
+# The concept registry of shelf M, Chemistry of materials (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# M1 Polymer Chemistry
+- id: polymer
+  term:
+    en: polymer
+    vi: polymer
+  forms:
+    en: [polymers]
+  home: M1/02-the-fight-over-giant-molecules
+  prerequisites: [molecule, covalent-bond]
+- id: monomer
+  term:
+    en: monomer
+    vi: monomer
+  forms:
+    en: [monomers]
+  home: M1/02-the-fight-over-giant-molecules
+  prerequisites: [molecule]
+- id: dispersity
+  term:
+    en: dispersity
+  forms:
+    en: [dispersities]
+  home: M1/03-counting-chains
+  prerequisites: [polymer, molar-mass]
+- id: step-growth-polymerization
+  term:
+    en: step-growth polymerization
+  home: M1/04-joining-by-steps
+  prerequisites: [polymer, monomer]
+- id: chain-growth-polymerization
+  term:
+    en: chain-growth polymerization
+  home: M1/07-joining-by-chains
+  prerequisites: [polymer, monomer]
+
+# M2 Solid State Chemistry
+- id: unit-cell
+  term:
+    en: unit cell
+    vi: ô mạng cơ sở
+  forms:
+    en: [unit cells]
+  home: M2/01-cubes-from-a-salt-shaker
+  prerequisites: [ionic-bond]
+  first_met: S14
+- id: close-packing
+  term:
+    en: close packing
+  home: M2/03-stacking-oranges
+  prerequisites: [unit-cell]
+- id: lattice-enthalpy
+  term:
+    en: lattice enthalpy
+    vi: năng lượng mạng lưới
+  forms:
+    en: [lattice enthalpies]
+  home: M2/06-what-holds-salt-together
+  prerequisites: [ionic-bond, enthalpy]
+  first_met: S14

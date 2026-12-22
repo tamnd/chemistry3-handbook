@@ -1,0 +1,383 @@
+# The banned list of the writing standard (docs/writing.md, section 2).
+# `chb check` reports each entry in content/ as a fault (W002): case-insensitive, whole words, outside math, code and URLs.
+# An entry with `context` is banned only in that sense; the check cannot see the sense, so it reports such an entry as a warning, and the second reading decides.
+# The list of Math 3.0, with the groups chemistry-hype and chemistry-sense added for Chemistry 3.0.
+# The list grows by a pull request that changes this file and the table of docs/writing.md together.
+#
+# Fields of an entry:
+#   phrase   the word or phrase, or a character for the group marks
+#   group    hype, false-ease, ai-style, filler, vague-time, audience, chemistry-hype, chemistry-sense or marks
+#   reason   why the entry is banned
+#   use      what to write instead
+#   context  optional: the sense in which the entry is banned
+
+entries:
+  - phrase: beautiful
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say what the result does
+  - phrase: elegant
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say why the proof is short
+  - phrase: powerful
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say what the method can do
+  - phrase: remarkable
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say what is unexpected
+  - phrase: striking
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say what is unexpected
+  - phrase: stunning
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: delete
+  - phrase: profound
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say what follows from it
+  - phrase: deep
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say what it needs or what follows
+    context: as praise; the depth of a tree or a graph is allowed
+  - phrase: magic
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say how it works
+  - phrase: magical
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: say how it works
+  - phrase: amazing
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: delete
+  - phrase: crucial
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: needed, main
+  - phrase: vital
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: needed, main
+  - phrase: pivotal
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main
+  - phrase: key
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: main
+    context: as praise, as in a key idea; a key of a dictionary or a cipher is allowed
+  - phrase: robust
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: stable, reliable
+    context: outside its technical sense, as in robust statistics
+  - phrase: seamless
+    group: hype
+    reason: Praise tells the reader how to feel; show the property instead.
+    use: delete
+  - phrase: clearly
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: show the step
+  - phrase: obviously
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: show the step
+  - phrase: trivially
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: show the step
+  - phrase: simply
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: delete
+    context: "as false ease; 'simply connected' in topology is allowed"
+  - phrase: just
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: only, or delete
+    context: "as only easy; 'just' in the sense of exactly is allowed"
+  - phrase: of course
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: delete
+  - phrase: it is easy to see
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: show the step
+  - phrase: it is straightforward
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: show the step
+  - phrase: the reader can easily verify
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: you can check that
+  - phrase: needless to say
+    group: false-ease
+    reason: It tells the reader that a step is easy; a reader who finds it hard feels lost.
+    use: delete
+  - phrase: delve
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: study, look at
+  - phrase: dive into
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: study, look at
+  - phrase: deep dive
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: study
+  - phrase: unpack
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: explain
+  - phrase: unlock
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: give, let you
+  - phrase: leverage
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: use
+  - phrase: harness
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: use
+  - phrase: journey
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: path, course
+  - phrase: landscape
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: field, area
+  - phrase: realm
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: field, area
+  - phrase: tapestry
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: delete
+  - phrase: navigate
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: find your way, go through
+    context: outside graphs and maps
+  - phrase: embark
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: start
+  - phrase: foster
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: help
+  - phrase: underscore
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: show
+  - phrase: showcase
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: show
+  - phrase: intricate
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: complex, with many parts
+  - phrase: nuanced
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: say the difference
+  - phrase: multifaceted
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: with many parts
+  - phrase: holistic
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: whole
+  - phrase: synergy
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: delete
+  - phrase: testament
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: proof, sign
+  - phrase: "in today's world"
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: give a year
+  - phrase: it is worth noting
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: delete
+  - phrase: it is important to note
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: delete
+  - phrase: let us explore
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: we study
+  - phrase: in this section we will explore
+    group: ai-style
+    reason: Words of machine-written text; plain English has a simpler word.
+    use: this section shows
+  - phrase: basically
+    group: filler
+    reason: A word that adds no meaning.
+    use: delete
+  - phrase: essentially
+    group: filler
+    reason: A word that adds no meaning.
+    use: delete, or say what is left out
+  - phrase: actually
+    group: filler
+    reason: A word that adds no meaning.
+    use: delete
+  - phrase: really
+    group: filler
+    reason: A word that adds no meaning.
+    use: delete
+  - phrase: very
+    group: filler
+    reason: A word that adds no meaning.
+    use: delete, or give a number
+  - phrase: quite
+    group: filler
+    reason: A word that adds no meaning.
+    use: delete
+  - phrase: in order to
+    group: filler
+    reason: A long form of a short word.
+    use: to
+  - phrase: due to the fact that
+    group: filler
+    reason: A long form of a short word.
+    use: because
+  - phrase: at this point in time
+    group: filler
+    reason: A long form of a short word.
+    use: now
+  - phrase: a number of
+    group: filler
+    reason: A long form of a short word.
+    use: some, or the number
+  - phrase: currently
+    group: vague-time
+    reason: The text is read years after it is written.
+    use: give a year, as in 2024
+  - phrase: recently
+    group: vague-time
+    reason: The text is read years after it is written.
+    use: give a year, as in 2024
+  - phrase: nowadays
+    group: vague-time
+    reason: The text is read years after it is written.
+    use: give a year, as in 2024
+  - phrase: alone
+    group: audience
+    reason: The reader learns with others; the book does not picture the reader alone.
+    use: "by itself or only for a thing; for the reader, say what they do"
+  - phrase: without a teacher
+    group: audience
+    reason: The book works with a teacher, a parent or a study group; it does not set itself against them.
+    use: say what the reader can do with the book
+  - phrase: no teacher
+    group: audience
+    reason: The book works with a teacher, a parent or a study group; it does not set itself against them.
+    use: say what the reader can do with the book
+  - phrase: revolutionary
+    group: chemistry-hype
+    reason: Praise tells the reader how to feel; the chemistry carries the wonder.
+    use: say what changed, and when
+  - phrase: mysterious
+    group: chemistry-hype
+    reason: Praise tells the reader how to feel; an open question is stated, not dressed up.
+    use: say what is not known, and what would settle it
+    context: as praise or as a mood; a mystery that the text states as an open question is allowed
+  - phrase: spooky
+    group: chemistry-hype
+    reason: The word describes a feeling, not the chemistry.
+    use: say what is measured, as the correlations of entangled particles
+    context: outside a quotation with its source
+  - phrase: mind-blowing
+    group: chemistry-hype
+    reason: Praise tells the reader how to feel; the chemistry carries the wonder.
+    use: delete, or say what is unexpected
+  - phrase: weird
+    group: chemistry-hype
+    reason: Nature is not weird; a result can be unexpected from everyday experience.
+    use: say what differs from everyday experience
+    context: of nature or of a result of chemistry
+  - phrase: heat content
+    group: chemistry-sense
+    reason: Heat is energy in transfer; a body has no heat in it.
+    use: internal energy, or enthalpy
+  - phrase: proves
+    group: chemistry-sense
+    reason: Data support, test or rule out a model; only mathematics proves.
+    use: supports, tests, rules out, agrees with
+    context: of an experiment, a measurement or data
+  - phrase: wants
+    group: chemistry-sense
+    reason: An atom has no wishes; the words hide the energy or the charge that decides.
+    use: say which energy falls, or which force acts
+    context: of an atom, a molecule or an ion
+  - phrase: happy
+    group: chemistry-sense
+    reason: An atom has no feelings; the word hides the energy.
+    use: lower in energy
+    context: of an atom, a molecule or an ion
+  - phrase: likes
+    group: chemistry-sense
+    reason: An atom has no wishes; the words hide the energy or the charge that decides.
+    use: say which energy falls, or which force acts
+    context: of an atom, a molecule or an ion
+  - phrase: tries
+    group: chemistry-sense
+    reason: An atom has no wishes; the words hide the energy or the charge that decides.
+    use: say which energy falls, or which force acts
+    context: of an atom, a molecule or an ion
+  - phrase: energy stored in the bonds
+    group: chemistry-sense
+    reason: To break a bond costs energy; the energy comes out when new, stronger bonds form.
+    use: the difference between the bonds broken and the bonds made
+  - phrase: chemical-free
+    group: chemistry-sense
+    reason: Everything that has mass is made of chemicals, and so is water.
+    use: name the substance that is absent
+    context: outside a quotation with its source
+  - phrase: toxic
+    group: chemistry-sense
+    reason: The dose decides; the word by itself says nothing.
+    use: say which dose does what, and to whom
+    context: with no dose and no route of exposure
+  - phrase: magic
+    group: chemistry-hype
+    reason: Praise tells the reader how to feel; a colour change has a cause.
+    use: say what changes, and why
+    context: outside the names magic angle and magic number
+  - phrase: "\u2014"   # em dash
+    group: marks
+    reason: "The writing standard uses no em dash."
+    use: "a comma, a colon, a full stop or brackets"
+  - phrase: "\u2013"   # en dash
+    group: marks
+    reason: "The writing standard uses no en dash."
+    use: "'to' for a range, as pages 3 to 7"
+  - phrase: "\u2026"   # ellipsis character
+    group: marks
+    reason: "The writing standard uses no ellipsis character."
+    use: "\\dots in math, or three full stops in a quotation"

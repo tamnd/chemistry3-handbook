@@ -1,0 +1,47 @@
+# The languages of Chemistry 3.0 (docs/plan/47-languages.md, docs/languages.md).
+# English is the only source. Translations follow the English text and never change its content.
+# No other language is planned before v2.0.0.
+#
+# Fields of a language:
+#   tag          the BCP 47 tag, with the region where the region matters (data keeps this case)
+#   full_tag     the tag with the script, for tools that want it
+#   folder       the folder of the translated files; English stays in content/
+#   url          the path of the language on https://chemistry3.tamnd.com
+#   name         the name of the language in the language itself
+#   script       the writing system
+#   order        the order in which the languages start
+#   state        source, planned, active or released
+#   terminology  the standard that the terms of the glossary and the concept registry follow
+#   fonts        the fonts of the PDF and the EPUB; the math font is the same in all languages
+#   reviewer     the person who reads chemistry in the language and approves translations; empty until found
+
+languages:
+  - tag: en
+    full_tag: en-Latn
+    folder: content
+    url: /
+    name: English
+    script: Latin
+    order: 0
+    state: source
+    terminology: the English literature, the recommendations of IUPAC and ISO 80000
+    fonts:
+      text: pending
+      sans: pending
+      mono: pending
+    reviewer: Duc-Tam Nguyen
+
+  - tag: vi
+    full_tag: vi-Latn
+    folder: i18n/vi
+    url: /vi/
+    name: Tiếng Việt
+    script: Latin with stacked diacritics
+    order: 1
+    state: active
+    terminology: the textbooks of GDPT 2018, the standard Vietnamese university textbooks of chemistry, and TCVN
+    fonts:
+      text: Libertinus Serif
+      sans: pending
+      mono: pending
+    reviewer: ""

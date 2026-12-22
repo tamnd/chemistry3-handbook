@@ -1,0 +1,605 @@
+# The Vietnamese glossary of Chemistry 3.0 (docs/languages.md, section 4).
+# One Vietnamese term for each chemistry term, so that a term has the same name in every volume.
+# The term.vi of a concept in concepts/<shelf>.yaml is its term here.
+# A term that is not sure stays out until a source fixes it. Terms of mathematics and physics are in the glossaries of Math 3.0 and Physics 3.0.
+#
+# The names follow the school programme of 2018 (GDPT 2018). Thirteen elements keep their Vietnamese names, all other elements and all compounds have their IUPAC names, and the older name stands beside the new one at first use.
+#
+# Fields of an entry:
+#   en      the English term
+#   vi      the Vietnamese term
+#   home    the volume that defines the term
+#   source  the source of the Vietnamese term, in this order: GDPT 2018 (the chemistry and science textbooks
+#           of the 2018 school programme), university textbooks (the standard Vietnamese university
+#           textbooks of chemistry), TCVN (the Vietnamese standards, for units and hazard statements)
+#   note    optional: the sense of the term, or other terms in use and why this one was chosen
+#   kept    optional: true when the English word is kept
+
+entries:
+  # The thirteen elements that keep a Vietnamese name
+  - en: gold
+    vi: vàng
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: silver
+    vi: bạc
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: copper
+    vi: đồng
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: lead
+    vi: chì
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: iron
+    vi: sắt
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: aluminium
+    vi: nhôm
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: zinc
+    vi: kẽm
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: sulfur
+    vi: lưu huỳnh
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: tin
+    vi: thiếc
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: nitrogen
+    vi: nitơ
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: sodium
+    vi: natri
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: potassium
+    vi: kali
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  - en: mercury
+    vi: thuỷ ngân
+    home: S8
+    source: GDPT 2018
+    note: the element; its compounds have their IUPAC names
+  # S1 What Things Are Made Of
+  - en: material
+    vi: vật liệu
+    home: S1
+    source: GDPT 2018
+  # S2 Water, Ice and Steam
+  - en: evaporation
+    vi: sự bay hơi
+    home: S2
+    source: GDPT 2018
+  - en: melting
+    vi: sự nóng chảy
+    home: S2
+    source: GDPT 2018
+  - en: freezing
+    vi: sự đông đặc
+    home: S2
+    source: GDPT 2018
+  - en: condensation
+    vi: sự ngưng tụ
+    home: S2
+    source: GDPT 2018
+  # S3 Mixing and Separating
+  - en: mixture
+    vi: hỗn hợp
+    home: S3
+    source: GDPT 2018
+  # S7 Particles and States of Matter
+  - en: diffusion
+    vi: sự khuếch tán
+    home: S7
+    source: GDPT 2018
+  # S8 Elements, Compounds and Mixtures
+  - en: element
+    vi: nguyên tố hoá học
+    home: S8
+    source: GDPT 2018
+  - en: atom
+    vi: nguyên tử
+    home: S8
+    source: GDPT 2018
+  - en: molecule
+    vi: phân tử
+    home: S8
+    source: GDPT 2018
+  - en: compound
+    vi: hợp chất
+    home: S8
+    source: GDPT 2018
+  - en: chemical formula
+    vi: công thức hoá học
+    home: S8
+    source: GDPT 2018
+  - en: ion
+    vi: ion
+    home: S8
+    source: GDPT 2018
+    kept: true
+  # S9 Chemical Reactions
+  - en: chemical reaction
+    vi: phản ứng hoá học
+    home: S9
+    source: GDPT 2018
+  - en: conservation of mass
+    vi: bảo toàn khối lượng
+    home: S9
+    source: GDPT 2018
+  - en: chemical equation
+    vi: phương trình hoá học
+    home: S9
+    source: GDPT 2018
+  # S10 Acids, Bases and Salts
+  - en: indicator
+    vi: chất chỉ thị
+    home: S10
+    source: GDPT 2018
+  - en: neutralization
+    vi: phản ứng trung hoà
+    home: S10
+    source: GDPT 2018
+  - en: salt
+    vi: muối
+    home: S10
+    source: GDPT 2018
+  # S13 Atoms and the Periodic Table
+  - en: atomic nucleus
+    vi: hạt nhân nguyên tử
+    home: S13
+    source: GDPT 2018
+  - en: atomic number
+    vi: số hiệu nguyên tử
+    home: S13
+    source: GDPT 2018
+  - en: electron shell
+    vi: lớp electron
+    home: S13
+    source: GDPT 2018
+  - en: periodic table
+    vi: bảng tuần hoàn
+    home: S13
+    source: GDPT 2018
+  # F2 Laboratory Practice and Safety
+  - en: hazard
+    vi: mối nguy hiểm
+    home: F2
+    source: university textbooks
+  - en: GHS pictogram
+    vi: hình đồ cảnh báo GHS
+    home: F2
+    source: university textbooks
+  - en: standard solution
+    vi: dung dịch chuẩn
+    home: F2
+    source: university textbooks
+  - en: recrystallization
+    vi: kết tinh lại
+    home: F2
+    source: university textbooks
+  # F4 The Language of Chemistry: Names, Formulas and Structures
+  - en: skeletal formula
+    vi: công thức khung phân tử
+    home: F4
+    source: university textbooks
+  - en: systematic name
+    vi: tên hệ thống
+    home: F4
+    source: university textbooks
+  # P1 General Chemistry: The Structure of Matter
+  - en: amount of substance
+    vi: lượng chất
+    home: P1
+    source: GDPT 2018
+  - en: mole
+    vi: mol
+    home: P1
+    source: GDPT 2018
+  - en: molar mass
+    vi: khối lượng mol
+    home: P1
+    source: GDPT 2018
+  - en: yield
+    vi: hiệu suất
+    home: P1
+    source: GDPT 2018
+  - en: isotope
+    vi: đồng vị
+    home: P1
+    source: GDPT 2018
+  - en: energy level
+    vi: mức năng lượng
+    home: P1
+    source: university textbooks
+  - en: orbital
+    vi: orbital
+    home: P1
+    source: university textbooks
+    kept: true
+  - en: quantum number
+    vi: số lượng tử
+    home: P1
+    source: university textbooks
+  - en: electron configuration
+    vi: cấu hình electron
+    home: P1
+    source: GDPT 2018
+  - en: effective nuclear charge
+    vi: điện tích hạt nhân hiệu dụng
+    home: P1
+    source: university textbooks
+  - en: ionization energy
+    vi: năng lượng ion hoá
+    home: P1
+    source: GDPT 2018
+  - en: electronegativity
+    vi: độ âm điện
+    home: P1
+    source: GDPT 2018
+  - en: ionic bond
+    vi: liên kết ion
+    home: P1
+    source: GDPT 2018
+  - en: covalent bond
+    vi: liên kết cộng hoá trị
+    home: P1
+    source: GDPT 2018
+  - en: metallic bond
+    vi: liên kết kim loại
+    home: P1
+    source: GDPT 2018
+  - en: Lewis structure
+    vi: công thức Lewis
+    home: P1
+    source: GDPT 2018
+  - en: formal charge
+    vi: điện tích hình thức
+    home: P1
+    source: university textbooks
+  - en: resonance
+    vi: cộng hưởng
+    home: P1
+    source: university textbooks
+  - en: dipole moment
+    vi: moment lưỡng cực
+    home: P1
+    source: university textbooks
+  - en: hybrid orbital
+    vi: orbital lai hoá
+    home: P1
+    source: university textbooks
+  - en: molecular orbital
+    vi: orbital phân tử
+    home: P1
+    source: university textbooks
+  - en: ideal gas
+    vi: khí lí tưởng
+    home: P1
+    source: GDPT 2018
+  - en: intermolecular force
+    vi: lực liên phân tử
+    home: P1
+    source: GDPT 2018
+  - en: hydrogen bond
+    vi: liên kết hydrogen
+    home: P1
+    source: GDPT 2018
+  # P2 General Chemistry: Reactions and Energy
+  - en: solution
+    vi: dung dịch
+    home: P2
+    source: GDPT 2018
+  - en: amount concentration
+    vi: nồng độ mol
+    home: P2
+    source: GDPT 2018
+  - en: precipitate
+    vi: chất kết tủa
+    home: P2
+    source: GDPT 2018
+  - en: enthalpy
+    vi: enthalpy
+    home: P2
+    source: GDPT 2018
+    kept: true
+  - en: Hess's law
+    vi: định luật Hess
+    home: P2
+    source: GDPT 2018
+  - en: entropy
+    vi: entropy
+    home: P2
+    source: GDPT 2018
+    kept: true
+  - en: Gibbs energy
+    vi: năng lượng Gibbs
+    home: P2
+    source: GDPT 2018
+  - en: chemical equilibrium
+    vi: cân bằng hoá học
+    home: P2
+    source: GDPT 2018
+  - en: equilibrium constant
+    vi: hằng số cân bằng
+    home: P2
+    source: GDPT 2018
+  - en: rate of reaction
+    vi: tốc độ phản ứng
+    home: P2
+    source: GDPT 2018
+  - en: rate constant
+    vi: hằng số tốc độ phản ứng
+    home: P2
+    source: GDPT 2018
+  - en: order of reaction
+    vi: bậc phản ứng
+    home: P2
+    source: university textbooks
+  - en: activation energy
+    vi: năng lượng hoạt hoá
+    home: P2
+    source: GDPT 2018
+  - en: reaction mechanism
+    vi: cơ chế phản ứng
+    home: P2
+    source: university textbooks
+  - en: catalyst
+    vi: chất xúc tác
+    home: P2
+    source: GDPT 2018
+  - en: acid
+    vi: acid
+    home: P2
+    source: GDPT 2018
+    kept: true
+  - en: base
+    vi: base
+    home: P2
+    source: GDPT 2018
+    kept: true
+  - en: pH
+    vi: pH
+    home: P2
+    source: GDPT 2018
+    kept: true
+  - en: buffer solution
+    vi: dung dịch đệm
+    home: P2
+    source: GDPT 2018
+  - en: solubility product
+    vi: tích số tan
+    home: P2
+    source: GDPT 2018
+  - en: oxidation number
+    vi: số oxi hoá
+    home: P2
+    source: GDPT 2018
+  - en: galvanic cell
+    vi: pin điện hoá
+    home: P2
+    source: GDPT 2018
+  - en: electrolysis
+    vi: điện phân
+    home: P2
+    source: GDPT 2018
+  # P3 Chemical Thermodynamics
+  - en: chemical potential
+    vi: thế hoá học
+    home: P3
+    source: university textbooks
+  # P4 Chemical Kinetics
+  - en: transition state
+    vi: trạng thái chuyển tiếp
+    home: P4
+    source: university textbooks
+  # P7 Electrochemistry
+  - en: Nernst equation
+    vi: phương trình Nernst
+    home: P7
+    source: university textbooks
+  # Q1 Quantum Chemistry
+  - en: Pauli principle
+    vi: nguyên lí Pauli
+    home: Q1
+    source: GDPT 2018
+  - en: variational principle
+    vi: nguyên lí biến phân
+    home: Q1
+    source: university textbooks
+  - en: perturbation theory
+    vi: lí thuyết nhiễu loạn
+    home: Q1
+    source: university textbooks
+  - en: Hückel method
+    vi: phương pháp Hückel
+    home: Q1
+    source: university textbooks
+  - en: Hartree-Fock method
+    vi: phương pháp Hartree-Fock
+    home: Q1
+    source: university textbooks
+  # A1 Quantitative Analysis
+  - en: primary standard
+    vi: chất chuẩn gốc
+    home: A1
+    source: university textbooks
+  - en: titration
+    vi: chuẩn độ
+    home: A1
+    source: GDPT 2018
+  - en: ionic strength
+    vi: lực ion
+    home: A1
+    source: university textbooks
+  - en: Beer-Lambert law
+    vi: định luật Beer-Lambert
+    home: A1
+    source: university textbooks
+  - en: calibration line
+    vi: đường chuẩn
+    home: A1
+    source: university textbooks
+  # I2 Coordination Chemistry
+  - en: coordination complex
+    vi: phức chất
+    home: I2
+    source: university textbooks
+  - en: ligand
+    vi: phối tử
+    home: I2
+    source: university textbooks
+  - en: spectrochemical series
+    vi: dãy quang phổ hoá học
+    home: I2
+    source: university textbooks
+  - en: stability constant
+    vi: hằng số bền
+    home: I2
+    source: university textbooks
+  - en: chelate effect
+    vi: hiệu ứng chelate
+    home: I2
+    source: university textbooks
+  # I3 Organometallic Chemistry
+  - en: 18-electron rule
+    vi: quy tắc 18 electron
+    home: I3
+    source: university textbooks
+  # O1 Organic Chemistry I
+  - en: functional group
+    vi: nhóm chức
+    home: O1
+    source: GDPT 2018
+  - en: curved arrow
+    vi: mũi tên cong
+    home: O1
+    source: university textbooks
+  - en: conformation
+    vi: cấu dạng
+    home: O1
+    source: university textbooks
+  - en: nucleophile
+    vi: tác nhân nucleophile
+    home: O1
+    source: university textbooks
+  - en: electrophile
+    vi: tác nhân electrophile
+    home: O1
+    source: university textbooks
+  # O2 Organic Chemistry II
+  - en: aromaticity
+    vi: tính thơm
+    home: O2
+    source: university textbooks
+  # B1 Biochemistry
+  - en: amino acid
+    vi: amino acid
+    home: B1
+    source: university textbooks
+    kept: true
+  - en: peptide bond
+    vi: liên kết peptide
+    home: B1
+    source: university textbooks
+  - en: protein
+    vi: protein
+    home: B1
+    source: university textbooks
+    kept: true
+  - en: enzyme
+    vi: enzyme
+    home: B1
+    source: university textbooks
+    kept: true
+  - en: Michaelis constant
+    vi: hằng số Michaelis
+    home: B1
+    source: university textbooks
+  - en: nucleic acid
+    vi: nucleic acid
+    home: B1
+    source: university textbooks
+    kept: true
+  # M1 Polymer Chemistry
+  - en: polymer
+    vi: polymer
+    home: M1
+    source: university textbooks
+    kept: true
+  - en: monomer
+    vi: monomer
+    home: M1
+    source: university textbooks
+    kept: true
+  # M2 Solid State Chemistry
+  - en: unit cell
+    vi: ô mạng cơ sở
+    home: M2
+    source: GDPT 2018
+  - en: lattice enthalpy
+    vi: năng lượng mạng lưới
+    home: M2
+    source: GDPT 2018
+  # E1 Chemistry of Everyday Things
+  - en: surfactant
+    vi: chất hoạt động bề mặt
+    home: E1
+    source: university textbooks
+  # E2 Environmental Chemistry
+  - en: partition coefficient
+    vi: hệ số phân bố
+    home: E2
+    source: university textbooks
+  - en: ozone layer
+    vi: tầng ozone
+    home: E2
+    source: GDPT 2018
+  - en: greenhouse effect
+    vi: hiệu ứng nhà kính
+    home: E2
+    source: GDPT 2018
+  - en: risk
+    vi: rủi ro
+    home: E2
+    source: university textbooks
+  # T1 Chemical Engineering Principles
+  - en: mass balance
+    vi: cân bằng vật chất
+    home: T1
+    source: university textbooks
+  - en: conversion
+    vi: độ chuyển hoá
+    home: T1
+    source: university textbooks
+  - en: selectivity
+    vi: độ chọn lọc
+    home: T1
+    source: university textbooks
+  # T3 Green Chemistry
+  - en: life cycle assessment
+    vi: đánh giá vòng đời
+    home: T3
+    source: university textbooks

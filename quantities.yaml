@@ -1,0 +1,255 @@
+# The quantities of Chemistry 3.0 (docs/content-format.md, section 6, and docs/plan/44-numbers-and-data.md).
+#
+# The units check of `chb check` reads this file. It finds the dimension of each symbol of a labelled display, and of each display of a law, a model, a definition, a derivation, an example and an estimate. Then it checks that both sides of each equation have the same dimension.
+#
+# Each entry has these fields:
+#
+#   symbol: the symbol as the text writes it in math, as c, E_\mathrm{a} or \xi
+#   name:   the name of the quantity, in plain words with no formula; i18n/vi/quantities.yaml gives it in Vietnamese
+#   dim:    the dimension in the seven base dimensions of ISO 80000, as M L^2 T^-2; 1 for a pure number
+#           L length, M mass, T time, I electric current, Θ temperature, N amount of substance, J luminous intensity
+#   unit:   the SI unit in the form of \qty{}{}, as mol/m^3 or J/(mol K); 1 or rad for a pure number
+#   home:   the volume that defines the quantity, as P1, or a chapter folder of it, as P2/06-how-fast
+#
+# How chb finds a symbol:
+#
+# - A symbol with a mark (a dot, a bar, a hat, a tilde or a prime) takes its own entry first, as \dot{m} for a mass rate in kg/s. Give it an entry with the mark: \dot m, \bar v, \hat x, \tilde x or v'. With no entry of its own, it takes the entry of its letter, and a dot is a time derivative: \dot{x} is a speed.
+# - Bold and an arrow do not change the dimension: \mathbf{F} and \vec{F} are F.
+# - A subscript that is not in this file takes the entry of its letter: c_1 and c_\mathrm{max} are concentrations. Give a subscript its own entry when its dimension differs, as K_\mathrm{a} beside K.
+# - A constant of constants.yaml needs no entry here: \varepsilon_0 and k_\mathrm{B} come from there.
+# - One symbol can have more than one entry with different homes, as r for the distance from the nucleus (P1) and for the rate of reaction (P2). A file takes the entry of its own chapter first, then of its volume, then of a prerequisite volume.
+#
+# Add the quantities of a chapter in the pull request of the chapter. Keep the order of the volumes and, in a volume, the order of the chapters.
+#
+# A molar quantity has "per mole" in its dimension (N^-1): in this handbook \Delta H, \Delta S and \Delta G of a reaction are molar. An equilibrium constant is a pure number, because each concentration in it is divided by the standard concentration 1 mol/L.
+
+# P1 General Chemistry: The Structure of Matter
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: P1
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: P1
+- symbol: N
+  name: number of particles
+  dim: 1
+  unit: 1
+  home: P1
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: P1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: P1
+- symbol: V_\mathrm{m}
+  name: molar volume
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P1
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: P1
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P1
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: P1
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: P1
+- symbol: \nu
+  name: frequency of light
+  dim: T^-1
+  unit: Hz
+  home: P1
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: P1
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: P1
+- symbol: Z
+  name: atomic number
+  dim: 1
+  unit: 1
+  home: P1
+- symbol: Z_\mathrm{eff}
+  name: effective nuclear charge
+  dim: 1
+  unit: 1
+  home: P1
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: P1
+- symbol: Q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: P1
+- symbol: \ell
+  name: orbital quantum number
+  dim: 1
+  unit: 1
+  home: P1/06-an-electron-is-not-a-planet
+- symbol: r
+  name: distance from the nucleus
+  dim: L
+  unit: m
+  home: P1
+- symbol: \mu
+  name: dipole moment
+  dim: I T L
+  unit: C m
+  home: P1/11-why-is-water-bent
+- symbol: v
+  name: speed of a particle
+  dim: L T^-1
+  unit: m/s
+  home: P1/13-the-crowd-in-the-box
+
+# P2 General Chemistry: Reactions and Energy
+
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2
+- symbol: c_0
+  name: amount concentration at the start
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2
+- symbol: \xi
+  name: extent of reaction
+  dim: N
+  unit: mol
+  home: P2
+- symbol: q
+  name: heat
+  dim: M L^2 T^-2
+  unit: J
+  home: P2/03-where-does-the-heat-come-from
+- symbol: C_p
+  name: heat capacity at constant pressure
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: P2/03-where-does-the-heat-come-from
+- symbol: H
+  name: molar enthalpy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2
+- symbol: S
+  name: molar entropy
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: P2
+- symbol: G
+  name: molar Gibbs energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2
+- symbol: K
+  name: equilibrium constant
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: Q_\mathrm{r}
+  name: reaction quotient
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: r
+  name: rate of reaction
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P2/06-how-fast
+- symbol: k
+  name: rate constant of a first-order reaction
+  dim: T^-1
+  unit: s^-1
+  home: P2/06-how-fast
+- symbol: k_2
+  name: rate constant of a second-order reaction
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P2/06-how-fast
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: P2/06-how-fast
+- symbol: t_\mathrm{s}
+  name: switching time of the clock
+  dim: T
+  unit: s
+  home: P2/06-how-fast
+- symbol: E_\mathrm{a}
+  name: activation energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2/06-how-fast
+- symbol: A
+  name: pre-exponential factor of a first-order reaction
+  dim: T^-1
+  unit: s^-1
+  home: P2/06-how-fast
+- symbol: \mathrm{pH}
+  name: pH
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{a}
+  name: acid constant
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{b}
+  name: base constant
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{w}
+  name: ion product of water
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{sp}
+  name: solubility product
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: E
+  name: electrode potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: P2/11-who-takes-the-electron
+- symbol: z
+  name: number of electrons in a half-reaction
+  dim: 1
+  unit: 1
+  home: P2/11-who-takes-the-electron
