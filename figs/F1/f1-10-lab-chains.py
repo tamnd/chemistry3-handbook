@@ -1,5 +1,7 @@
 """F1, Chapter 10, fig:wav-lab-chains. The eight arrows of the lab, turned for two runners and laid tip to tail."""
 
+from itertools import pairwise
+
 import numpy as np
 
 from _f1_10 import FIRST, SECOND
@@ -17,7 +19,7 @@ assert round(abs(GOOD.sum()), 1) == 16.1 and round(abs(BAD.sum()), 1) == 0.2
 def lab_chains(c):
     for x0, chain, words, colour in ((0, GOOD, "(a) the runner at −424 Hz", FIRST), (20.5, BAD, "(b) the runner at +141 Hz", SECOND)):
         z = np.concatenate([[0], np.cumsum(chain)])
-        for a, b in zip(z[:-1], z[1:], strict=True):
+        for a, b in pairwise(z):
             c.arrow((x0 + a.real, a.imag), (x0 + b.real, b.imag), color=colour, width=1.2)
         c.point((x0, 0), color="ink", r=3)
         c.text((x0 + (8 if x0 == 0 else 2.5), 9.2), words, pos="center", gap=0)
