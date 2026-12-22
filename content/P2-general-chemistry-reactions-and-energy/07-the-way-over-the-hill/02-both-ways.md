@@ -33,7 +33,7 @@ Suppose it could. @fig:cat-k-unchanged-table does the sum. If only $k_\mathrm{f}
 Three cases at 700 K. The rate constants are in L/(mol s). Only the first two can be.
 :::
 
-What is wrong with that? Think of any reaction of gases in which two small molecules join into a big one. Put the mixture in a cylinder under a piston that carries a weight, and wait for equilibrium. Now suppose we own a catalyst that moves the equilibrium toward the big molecules. Push it in. Small molecules join, there are fewer molecules, and the piston sinks. Pull it out. The mixture goes back to its old equilibrium, there are more molecules, and the piston rises with its weight. Push, pull, push, pull: @fig:cat-perpetual-machine is an engine. It lifts weights for ever, it burns nothing, and it takes its heat from the air of one room.
+What is wrong with that? Think of any reaction of gases in which two small molecules join into a big one. Imagine the mixture in a cylinder under a piston that carries a weight, at equilibrium. Now suppose we own a catalyst that moves the equilibrium toward the big molecules. Push it in. Small molecules join, there are fewer molecules, and the piston sinks. Pull it out. The mixture goes back to its old equilibrium, there are more molecules, and the piston rises with its weight. Push, pull, push, pull: @fig:cat-perpetual-machine is an engine. It lifts weights for ever, it burns nothing, and it takes its heat from the air of one room.
 
 ::: figure fig:cat-perpetual-machine {fig=p2-07-perpetual-machine width=1}
 The engine that cannot be. The plate at the side is the imagined catalyst. Count the atoms: there are nine in each cylinder.
