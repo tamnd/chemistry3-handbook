@@ -2,7 +2,7 @@
    those of the chapter (figs/S13/_s13_04.py), mixed with the ink of the page so that they are light on a dark page. */
 chbFigure("ions-in-flight", (function () {
   var W = 400, H = 232, X0 = 78, Y0 = 34, R = 150, SLIT = 6, RIGHT = 312, FLOOR = Y0 + R;
-  var IONS = [[12, "#0F6868", "light"], [20, "#1D4ED8", "middle"], [28, "#B45309", "heavy"]];
+  var IONS = [[12, "#0F6868", "light", 0.62], [20, "#1D4ED8", "middle", 0.82], [28, "#B45309", "heavy", 0.6]];
 
   function ink(kind, hex) { return kind + ":color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function text(c, x, y, s, anchor) {
@@ -25,7 +25,7 @@ chbFigure("ions-in-flight", (function () {
       out.push('<rect x="' + X0 + '" y="12" width="' + (RIGHT - X0) + '" height="' + (FLOOR - 12) + '" style="fill:var(--ink, #1a1a1a);fill-opacity:0.07"/>');
       out.push('<line x1="10" y1="' + Y0 + '" x2="' + X0 + '" y2="' + Y0 + '" style="stroke:var(--ink, #1a1a1a);stroke-width:2"/>');
       IONS.forEach(function (p) {
-        var r = radius(p[0], v.b), end = turn(r), through = m.say === p[2], d = "M" + X0 + "," + Y0, k, a, at = 0.62 * end;
+        var r = radius(p[0], v.b), end = turn(r), through = m.say === p[2], d = "M" + X0 + "," + Y0, k, a, at = p[3] * end;
         for (k = 1; k <= 40; k++) {
           a = end * k / 40;
           d += " L" + (X0 + r * Math.sin(a)).toFixed(2) + "," + (Y0 + r * (1 - Math.cos(a))).toFixed(2);
