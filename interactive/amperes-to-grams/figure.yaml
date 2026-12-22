@@ -1,0 +1,66 @@
+# P2, chapter 12. Faraday's law as a machine that counts: charge = current times time, one electron for each 1.602e-19 C, and
+# z electrons for each atom. m = M I t/(z F) with F = 96485.33212 C/mol and M = 107.8682, 63.546 and 26.9815 g/mol. The law
+# is exact; a real bath can give less metal when something else takes electrons too.
+# The still picture is figs/P2/p2-12-mass-against-charge.py. The start is the worked example of the text.
+inputs:
+  - key: metal
+    label: {en: "Metal: 1 silver, 2 copper, 3 aluminium", vi: "Kim loại: 1 bạc, 2 đồng, 3 nhôm"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: amps
+    label: {en: "Current", vi: "Dòng điện"}
+    unit: "A"
+    min: 0.05
+    max: 0.5
+    step: 0.05
+    start: 0.1
+  - key: minutes
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "min"
+    min: 0
+    max: 60
+    step: 5
+    start: 60
+readout:
+  - key: charge
+    label: {en: "Charge", vi: "Điện lượng"}
+    unit: "C"
+    digits: 0
+  - key: electrons
+    label: {en: "Electrons", vi: "Số mol electron"}
+    unit: "mmol"
+    digits: 2
+  - key: atoms
+    label: {en: "Atoms of the metal", vi: "Số mol nguyên tử kim loại"}
+    unit: "mmol"
+    digits: 2
+  - key: mass
+    label: {en: "Mass of the metal", vi: "Khối lượng kim loại"}
+    unit: "g"
+    digits: 3
+say:
+  nothing:
+    en: "No time, no charge, no metal."
+    vi: "Không có thời gian thì không có điện lượng, cũng không có kim loại."
+  silver:
+    en: "One electron for each silver atom. Double the current and halve the time: the mass stays the same."
+    vi: "Mỗi nguyên tử bạc cần một electron. Tăng dòng điện gấp đôi và giảm thời gian một nửa thì khối lượng không đổi."
+  copper:
+    en: "Two electrons for each copper atom, so the same charge brings half as many atoms as with silver."
+    vi: "Mỗi nguyên tử đồng cần hai electron, nên cùng một điện lượng chỉ cho số nguyên tử bằng một nửa so với bạc."
+  aluminium:
+    en: "Three electrons for each aluminium atom, and the atoms are light. This bath is a hot melt and not water."
+    vi: "Mỗi nguyên tử nhôm cần ba electron, mà nguyên tử lại nhẹ. Bể này là muối nóng chảy chứ không phải nước."
+checks:
+  - in: {metal: 1, amps: 0.1, minutes: 60}
+    out: {charge: 360, electrons: 3.73113707625, atoms: 3.73113707625, mass: 0.402471040369, say: silver}
+  - in: {metal: 2, amps: 0.1, minutes: 60}
+    out: {charge: 360, electrons: 3.73113707625, atoms: 1.86556853813, mass: 0.118549418324, say: copper}
+  - in: {metal: 3, amps: 0.5, minutes: 60}
+    out: {charge: 1800, electrons: 18.6556853813, atoms: 6.21856179376, mass: 0.167786125038, say: aluminium}
+  - in: {metal: 1, amps: 0.2, minutes: 30}
+    out: {charge: 360, electrons: 3.73113707625, atoms: 3.73113707625, mass: 0.402471040369, say: silver}
+  - in: {metal: 2, amps: 0.3, minutes: 0}
+    out: {charge: 0, electrons: 0, atoms: 0, mass: 0, say: nothing}

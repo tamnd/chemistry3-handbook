@@ -18,9 +18,9 @@ Davy's zinc failed on ships of copper and works on ships of steel. It is the sam
 
 ## One loose end
 
-Why is the ring exactly where it is? We said that ions from both ends meet there. But the model of @mod:cor-drop-cell gives no number for the place, and the two problems about the size of a drop only say how the place should move with the width. A sum would need how fast each ion moves, how fast iron gives in the middle, how much oxygen the rim takes, and how fast the first solid falls. We have not done this sum. So the ring in our drawings is where people saw it, and not where we computed it.
+Why is the ring exactly where it is? We said that ions from both ends meet there. But the model of @mod:cor-drop-cell gives no number for the place, and the two problems about the size of a drop only say how the place should move with the width. The program of @sim:cor-rust-drop does such a sum. In a drop with a radius of 4 mm most rust falls 1.5 mm from the middle. On the iron in France it lay about a millimetre inside the rim. So the program finds a ring between the middle and the rim, but not at the right place. One of its numbers is a choice: how much the film in basic water slows the giving. It also leaves out that the drop dries and flows, and that the rust takes oxygen itself. The ring in our drawings is where people saw it, and not where the program puts it.
 
-Two smaller things are open as well. We set up none of the four jars, so @fig:cor-four-nails is an expectation. And no statement of this chapter has been checked by a computer proof. Its laws are counts and balances, which @der:cor-faraday and @der:cor-least-energy write out step by step.
+Two smaller things are open as well. We set up none of the four jars and none of the six glasses of @lab:cor-wool, so @fig:cor-four-nails is an expectation and the readings in the lab are simulated. And no statement of this chapter has been checked by a computer proof. Its laws are counts and balances, which @der:cor-faraday and @der:cor-least-energy write out step by step.
 
 ## Where it goes
 

@@ -1,0 +1,63 @@
+# P2, chapter 12. A long drop of still water on iron, seen from the side. The reader moves a place on the iron, the width of
+# the drop and the share of oxygen in the air. The model is the exact solution of figs/P2/_p2_12.py: the drop has a round
+# surface with 45 degrees at the rim, the surface is full of oxygen, and the iron uses all that arrives. The oxygen at the
+# place x is then as much as through a flat layer h = theta (a^2 - x^2)/(2 a). Air with 21 percent gives 0.28 mmol/L, and
+# D is 2.0e-9 m2/s (han1996). The form of the drop is chosen: a real wide drop is flatter, because its weight presses it. Where the iron goes is not computed here; that is the work of the simulation rust-drop.
+# The still picture is figs/P2/p2-12-oxygen-in-drop.py.
+inputs:
+  - key: place
+    label: {en: "Place on the iron, from the middle (0) to the rim (100)", vi: "Vị trí trên sắt, từ giữa (0) đến mép (100)"}
+    unit: "%"
+    min: 0
+    max: 95
+    step: 5
+    start: 90
+  - key: half
+    label: {en: "Half the width of the drop", vi: "Nửa bề rộng giọt nước"}
+    unit: "mm"
+    min: 2
+    max: 8
+    step: 0.5
+    start: 4
+  - key: air
+    label: {en: "Oxygen in the air", vi: "Oxygen trong không khí"}
+    unit: "%"
+    min: 0
+    max: 42
+    step: 3
+    start: 21
+readout:
+  - key: layer
+    label: {en: "A flat layer of water that lets as much through", vi: "Lớp nước phẳng cho lượng oxygen đi qua bằng thế"}
+    unit: "mm"
+    digits: 2
+  - key: flow
+    label: {en: "Oxygen that arrives, in 10<sup>−7</sup> mol/(m² s)", vi: "Oxygen đến nơi, tính bằng 10<sup>−7</sup> mol/(m² s)"}
+    unit: ""
+    digits: 1
+  - key: times
+    label: {en: "Compared with the middle", vi: "So với ở giữa"}
+    unit: "times"
+    digits: 1
+say:
+  rim:
+    en: "Near the rim the way through the water is short. Much oxygen arrives here and takes electrons, and the iron of the middle gives them."
+    vi: "Gần mép, đường đi qua nước ngắn. Nhiều oxygen đến đây và lấy electron, còn sắt ở giữa cho electron."
+  between:
+    en: "Between the rim and the middle. More oxygen arrives here than in the middle, and less than at the rim."
+    vi: "Ở khoảng từ giữa đến mép. Oxygen đến đây nhiều hơn ở giữa và ít hơn ở mép."
+  middle:
+    en: "In the middle the way is longest and little oxygen arrives. The iron here gives electrons to the oxygen at the rim."
+    vi: "Ở giữa, đường đi dài nhất và ít oxygen đến được. Sắt ở đây cho electron để oxygen ở mép lấy."
+  none:
+    en: "There is no oxygen in the air, so there is almost nothing that takes electrons. The iron hardly changes."
+    vi: "Không khí không có oxygen nên hầu như không có gì lấy electron. Sắt gần như không đổi."
+checks:
+  - in: {place: 0, half: 4, air: 21}
+    out: {layer: 1.57079632679, flow: 3.56507072526, times: 1, say: middle}
+  - in: {place: 90, half: 4, air: 21}
+    out: {layer: 0.298451302091, flow: 18.7635301329, times: 5.26315789474, say: rim}
+  - in: {place: 90, half: 8, air: 21}
+    out: {layer: 0.596902604182, flow: 9.38176506647, times: 5.26315789474, say: rim}
+  - in: {place: 50, half: 4, air: 0}
+    out: {layer: 1.1780972451, flow: 0, times: 0, say: none}
