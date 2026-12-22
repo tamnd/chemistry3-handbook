@@ -37,4 +37,4 @@ The answers are two lone pairs, and the hydrogen end; \qty{0.0010}{mol/L}; 3, $-
 
 ## Predict
 
-Vinegar holds about 0.83 moles of acid in each litre. Hydrochloric acid is a strong acid: each of its molecules hands its proton to the water. Somebody dilutes hydrochloric acid until it has the same pH as the vinegar, and the same colour in cabbage juice. How much acid does a litre of it hold: the same 0.83 moles, about a tenth of that, or less than a hundredth? Write down your answer and a reason. Section 4 of this chapter settles it.
+Vinegar holds about 0.83 moles of acid in each litre. Hydrochloric acid is a strong acid: each of its molecules hands its proton to the water. Somebody dilutes hydrochloric acid until it has the same pH as the vinegar, and the same colour in cabbage juice. How much acid does a litre of it hold: the same 0.83 moles, about a tenth of that, or less than a hundredth? Write down your answer and a reason. @sec:pro-settled settles it.

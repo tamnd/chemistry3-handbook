@@ -2,7 +2,7 @@
 title: The weak acid
 ---
 
-Take a cup of vinegar and pour it into nine cups of water. Hydrochloric acid would go up by one step of the scale, as Section 3 says. Vinegar starts at pH 2.42. Where does it end?
+Take a cup of vinegar and pour it into nine cups of water. Hydrochloric acid would go up by one step of the scale, as @sec:pro-factor says. Vinegar starts at pH 2.42. Where does it end?
 
 It ends at 2.92, only half a step up. The water took nine tenths of the acid out of each cup, and still the oxonium did not fall to a tenth. New ions must have come from somewhere. This section computes how many. Two numbers go in, 0.83 for the concentration and 4.76 for the $\mathrm{p}K_\mathrm{a}$, and the pH has to come out.
 
@@ -65,13 +65,17 @@ Take $c = 0.83$ and $K_\mathrm{a} = 1.74\times10^{-5}$. The positive solution of
 $$ h = \frac{-K_\mathrm{a} + \sqrt{K_\mathrm{a}^2 + 4K_\mathrm{a}c}}{2} = \frac{-1.74\times10^{-5} + \sqrt{5.78\times10^{-5}}}{2} = 3.79\times10^{-3}. $$
 The pH is 2.42, and this is what the strip says. The part that is split is $3.79\times10^{-3}/0.83 = 0.0046$, or 0.46 percent. Was it right to drop the hydroxide? It is $K_\mathrm{w}/h = 2.6\times10^{-12}$, a billion times less than $h$. Yes.
 
-The same steps for other concentrations give this table.
+The same steps for other concentrations give this table, and @fig:pro-split-in-a-thousand draws its last column.
 
 | $c$ in mol/L | $h$ in mol/L | pH | split |
 | --- | --- | --- | --- |
 | 0.83 | 0.00379 | 2.42 | 0.46 % |
 | 0.10 | 0.00131 | 2.88 | 1.3 % |
 | 0.0010 | 0.000123 | 3.91 | 12 % |
+:::
+
+::: figure fig:pro-split-in-a-thousand {fig=p2-08-split-in-a-thousand width=1}
+A thousand molecules of ethanoic acid at each of three concentrations. The coloured ones are split. Which molecules they are is left to chance, with a fixed seed, and it changes all the time in a real solution.
 :::
 
 ## The short formula, and when it lies {#sec:pro-short}
@@ -130,9 +134,13 @@ Ethanoic acid from undiluted vinegar to clean water. The curve follows three lin
 A weak base needs no new work. Turn the mirror: the unknown is the hydroxide, and $K_\mathrm{b}$ stands where $K_\mathrm{a}$ stood.
 
 ::: example ex:pro-ammonia (Ammonia in water)
-What is the pH of ammonia with \qty{0.10}{mol/L}? From Section 4 we have $\mathrm{p}K_\mathrm{b} = 14.00 - 9.25 = 4.75$ and $K_\mathrm{b} = 1.78\times10^{-5}$. With $x = [\ce{OH-}]$ the balance is $x^2 + K_\mathrm{b}x - K_\mathrm{b}c = 0$, and
+What is the pH of ammonia with \qty{0.10}{mol/L}? From @sec:pro-bases we have $\mathrm{p}K_\mathrm{b} = 14.00 - 9.25 = 4.75$ and $K_\mathrm{b} = 1.78\times10^{-5}$. With $x = [\ce{OH-}]$ the balance is $x^2 + K_\mathrm{b}x - K_\mathrm{b}c = 0$, and
 $$ x = \frac{-1.78\times10^{-5} + \sqrt{(1.78\times10^{-5})^2 + 4 \times 1.78\times10^{-5} \times 0.10}}{2} = 1.33\times10^{-3}. $$
-The pOH is 2.88 and the pH is $14.00 - 2.88 = 11.12$. Did you see 2.88 before? It is the pH of ethanoic acid with the same concentration. The two constants are nearly the same number. This is an accident, and a handy one in the next chapter.
+The pOH is 2.88 and the pH is $14.00 - 2.88 = 11.12$. Did you see 2.88 before? It is the pH of ethanoic acid with the same concentration (@fig:pro-ammonia-mirror). The two constants are nearly the same number. This is an accident, and a handy one in the next chapter.
+:::
+
+::: figure fig:pro-ammonia-mirror {fig=p2-08-ammonia-mirror width=1}
+Ethanoic acid and ammonia, both with 0.10 mol/L. They stand at the same distance from 7, one on each side.
 :::
 
 ::: simulation sim:pro-ph-solver (Any mixture of acids and bases) {sim=ph-solver}

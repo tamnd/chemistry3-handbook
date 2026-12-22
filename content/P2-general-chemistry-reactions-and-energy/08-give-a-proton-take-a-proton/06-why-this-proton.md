@@ -2,7 +2,11 @@
 title: Why this proton
 ---
 
-Ethanoic acid has four hydrogen atoms. Three sit on a carbon atom and one sits on an oxygen atom, and only the one on oxygen leaves. Ethanol, the alcohol in wine, has a hydrogen atom on oxygen too. Its $\ce{O-H}$ group looks the same on paper. Yet a drop of alcohol in water does nothing to a strip of pH paper. So it is not enough to ask where the proton sits. What else should you ask?
+Ethanoic acid has four hydrogen atoms. Three sit on a carbon atom and one sits on an oxygen atom, and only the one on oxygen leaves. Ethanol, the alcohol in wine, has a hydrogen atom on oxygen too. Its $\ce{O-H}$ group looks the same on paper. Yet a drop of alcohol in water does nothing to a strip of pH paper. So it is not enough to ask where the proton sits (@fig:pro-which-hydrogen). What else should you ask?
+
+::: figure fig:pro-which-hydrogen {fig=p2-08-which-hydrogen width=1}
+Ethanoic acid and ethanol, drawn flat. The marked hydrogen atom sits on an oxygen atom in both of them.
+:::
 
 ## Look at what stays behind {#sec:pro-stays-behind}
 

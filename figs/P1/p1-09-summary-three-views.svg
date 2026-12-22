@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="153.69pt" viewBox="0 0 378.07 153.69">
 <!-- figure p1-09-summary-three-views from figs/P1/p1-09-summary-three-views.py, function summary_three_views; fig:bon-summary-three-views -->
-<metadata id="m3-figure">{"name": "p1-09-summary-three-views", "source": "figs/P1/p1-09-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:bon-summary-three-views"], "sha256": "43340e3c75830e5f0f61f04e036bfee7f78446585eb8d813c33ba5730969d43a", "kind": "three-views", "alt": "Three solids after one blow, in three views. Salt lies in blocks with flat sides; its particles are ions with signs in turn; its symbols are NaCl, one to one. Copper is flat and in one piece; its particles are cores in rows with loose electrons; its symbol is Cu. Wax has a dent; its particles are long molecules side by side; its symbols are C25H52, one molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-summary-three-views", "source": "figs/P1/p1-09-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:bon-summary-three-views"], "sha256": "17f62fc3a73fe029d772342f1ad3a6a8671b60f1775e3d8a656e8deefb0965a4", "kind": "three-views", "alt": "Three solids after one blow, in three views. Salt lies in blocks with flat sides; its particles are ions with signs in turn; its symbols are NaCl, one to one. Copper is flat and in one piece; its particles are cores in rows with loose electrons; its symbol is Cu. Wax has a dent; its particles are long molecules side by side; its symbols are C25H52, one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
