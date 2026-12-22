@@ -1,0 +1,9 @@
+{
+  "command": "go run ./P1/isotope-pattern -formula 'Br2' -least 0.01 -out DIR",
+  "formula": "Br2",
+  "highest": 160,
+  "mean_mass_u": 159.80865,
+  "peaks": 3,
+  "peaks_shown": 3,
+  "percent_not_shown": 0
+}

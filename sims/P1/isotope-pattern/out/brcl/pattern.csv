@@ -1,0 +1,5 @@
+# go run ./P1/isotope-pattern -formula 'BrCl' -least 0.01 -out DIR
+mass_number,mean_mass_u,percent_of_all,percent_of_highest
+114,113.88719,38.3927,77.304
+116,115.88492,49.6646,100
+118,117.88219,11.9427,24.0467

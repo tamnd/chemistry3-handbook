@@ -1,0 +1,9 @@
+{
+  "command": "go run ./P1/isotope-pattern -formula 'CHCl3' -least 0.01 -out DIR",
+  "formula": "CHCl3",
+  "highest": 118,
+  "mean_mass_u": 119.37502,
+  "peaks": 9,
+  "peaks_shown": 8,
+  "percent_not_shown": 0
+}
