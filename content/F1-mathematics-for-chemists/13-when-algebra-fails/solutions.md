@@ -19,3 +19,11 @@ title: Solutions
 4. At 5 bar the gas is thin, and the simple law is wrong only by a few percent. The first error is small, and a small error is what the squaring needs.
 5. It has found the other root of the equation, the negative one. The arithmetic is right. Give it a start on the high side, or an interval with only positive numbers in it.
 :::
+
+::: answer chk:step-through-time
+1. Each step multiplies by 0.8: 80, 64, 51.2. The formula says 54.9, so the walk is too low by 3.7.
+2. The first slope is $-20$ per second and the trial lands at 80. The slope there is $-16$. The mean is $-18$, and the step lands at 82. The formula says 81.9.
+3. About 0.008, the difference of the two. A better answer is $0.490 + 0.008 = 0.498$.
+4. Below. The curve gets steeper all the time, and each piece keeps the slope of its start, which is too small by the end.
+5. The sum is 1.060 and should be 1. The 0.060 that went to C was not taken out of B. The right line is 0.640, 0.300, 0.060.
+:::

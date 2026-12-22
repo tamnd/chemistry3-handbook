@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="117.37pt" viewBox="0 0 378.1 117.37">
 <!-- figure f1-13-digits-double from figs/F1/f1-13-digits-double.py, function digits_double; fig:num-digits-double -->
-<metadata id="m3-figure">{"name": "f1-13-digits-double", "source": "figs/F1/f1-13-digits-double.py", "function": "digits_double", "labels": ["fig:num-digits-double"], "sha256": "fa120e76d42073a3d133b7f18170854827245f5f7c44037084e8be6c615761b7", "kind": "drawing", "alt": "A table with five rows, the start and four steps. Halving: the guess is wrong by at most 1.5, 0.75, 0.38, 0.19 and 0.09, and its bars grow by the same small piece each time. Tangents: wrong by 1.7, 0.47, 0.063, 0.0014 and 0.0000008, and its bars double."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-digits-double", "source": "figs/F1/f1-13-digits-double.py", "function": "digits_double", "labels": ["fig:num-digits-double"], "sha256": "c5fa854176e3c02abffc151fb56099bbe6592f7459fd141f0d5df34444b9a03e", "kind": "drawing", "alt": "A table with five rows, the start and four steps. Halving: the guess is wrong by at most 1.5, 0.75, 0.38, 0.19 and 0.09, and its bars grow by the same small piece each time. Tangents: wrong by 1.7, 0.47, 0.063, 0.0014 and 0.0000008, and its bars double."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

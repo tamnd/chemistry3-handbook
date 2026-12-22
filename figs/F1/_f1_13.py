@@ -126,3 +126,75 @@ def pressure_slope(v):
 
 GAS = newton(lambda v: pressure(v) - 50, pressure_slope, RT / 50, 4)
 assert [f"{v:.4f}" for v in GAS] == ["0.4989", "0.3346", "0.3632", "0.3644", "0.3644"]
+
+
+# ------------------------------------------------------------------------------- steps in time: y' = f(t, y), y a number
+RATE = 0.0900                                          # per minute, N2O5 at 55 C (data/P2/daniels-johnston-1921)
+
+
+def euler(f, y, t, dt, n):
+    """n steps along the slope at the start of each step. Gives all n + 1 values."""
+    out = [y]
+    for i in range(n):
+        y = y + dt * f(t + i * dt, y)
+        out.append(y)
+    return out
+
+
+def heun(f, y, t, dt, n):
+    """n steps along the mean of the slope at the start and the slope at the first landing."""
+    out = [y]
+    for i in range(n):
+        a = f(t + i * dt, y)
+        b = f(t + (i + 1) * dt, y + dt * a)
+        y = y + dt * (a + b) / 2
+        out.append(y)
+    return out
+
+
+def order_four(f, y, t, dt, n):
+    """n steps of the method of Runge and Kutta with four slopes in each step."""
+    out = [y]
+    for i in range(n):
+        s = t + i * dt
+        a = f(s, y)
+        b = f(s + dt / 2, y + dt * a / 2)
+        d = f(s + dt / 2, y + dt * b / 2)
+        e = f(s + dt, y + dt * d)
+        y = y + dt * (a + 2 * b + 2 * d + e) / 6
+        out.append(y)
+    return out
+
+
+def decay(_t, y):
+    return -RATE * y
+
+
+def end(method, n, total=10.0):
+    return method(decay, 1.0, 0.0, total / n, n)[-1]
+
+
+EXACT = math.exp(-0.9)
+assert f"{EXACT:.4f}" == "0.4066"
+assert [f"{end(euler, n):.4f}" for n in (1, 2, 5, 10, 20, 40, 100)] == ["0.1000", "0.3025", "0.3707", "0.3894", "0.3982", "0.4024", "0.4049"]
+assert [f"{end(heun, n) - EXACT:.5f}" for n in (5, 10, 20)] == ["0.00227", "0.00053", "0.00013"]
+assert f"{end(order_four, 5) - EXACT:.1e}" == "3.7e-06"
+
+
+# ------------------------------------------------------------------------------- A to B to C in steps, the numbers of Section 7.4
+K1, K2 = 0.10, 0.15                                    # per minute
+
+
+def chain(dt, n, a=1.0, b=0.0, c=0.0):
+    out = [(a, b, c)]
+    for _ in range(n):
+        go, on = K1 * a * dt, K2 * b * dt
+        a, b, c = a - go, b + go - on, c + on
+        out.append((a, b, c))
+    return out
+
+
+def chain_exact(t):
+    a = math.exp(-K1 * t)
+    b = K1 / (K2 - K1) * (math.exp(-K1 * t) - math.exp(-K2 * t))
+    return a, b, 1 - a - b
