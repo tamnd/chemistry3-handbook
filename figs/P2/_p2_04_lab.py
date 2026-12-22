@@ -80,5 +80,6 @@ assert [f"{OWN[k]:.1f} {U_OWN[k]:.1f}" for k in ORDER] == ["3.6 0.2", "17.3 1.0"
 assert [f"{DH[k]:.1f}" for k in ORDER] == ["3.3", "17.0", "18.5", "-28.3", "66.7"]
 assert [f"{OWN[k] * 1000 / T0:.0f}" for k in ORDER] == ["12", "58", "61", "-92", "213"]
 assert f"{DH_FAR['Epsom']:.1f} {DS['Dry']:.1f} {of('dfG', *POWDERS['Epsom'].terms):+.0f}" == "11.8 -73.9 +12"
+assert f"{CP['Baking']:.0f}" == "237"
 assert f"{CP['NaCl']:.0f} {U_MEAN:.2f} {1000 / CP['NaCl']:.0f}" == "245 0.08 4"
 assert round(DH_FAR["Epsom"] - T0 * DS["Epsom"] / 1000) == 12                   # the other way through the table: 12.0, not 12.3

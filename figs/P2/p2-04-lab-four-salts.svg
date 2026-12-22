@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.63pt" height="162.13pt" viewBox="0 0 376.63 162.13">
 <!-- figure p2-04-lab-four-salts from figs/P2/p2-04-lab-four-salts.py, function lab_four_salts; fig:why-lab-four-salts -->
-<metadata id="m3-figure">{"name": "p2-04-lab-four-salts", "source": "figs/P2/p2-04-lab-four-salts.py", "function": "lab_four_salts", "labels": ["fig:why-lab-four-salts"], "sha256": "0934f59348b6df4f6ef01db147bd217fe6b83a5c07762ba522e85524d877850f", "kind": "graph", "alt": "Five rows of three dots each on a scale of the change of the temperature from minus 5 to plus 6 kelvin, simulated. Dry washing soda is near plus 5.3. Table salt is near minus 1.3, Epsom salt near minus 1.4, baking soda near minus 2.8 and crystals of washing soda near minus 4.5."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-lab-four-salts", "source": "figs/P2/p2-04-lab-four-salts.py", "function": "lab_four_salts", "labels": ["fig:why-lab-four-salts"], "sha256": "3ce23f084e9cf808093000bc97bd8140a04b05ee90f5219c40fb2b7ef0a4541b", "kind": "graph", "alt": "Five rows of three dots each on a scale of the change of the temperature from minus 5 to plus 6 kelvin, simulated. Dry washing soda is near plus 5.3. Table salt is near minus 1.3, Epsom salt near minus 1.4, baking soda near minus 2.8 and crystals of washing soda near minus 4.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

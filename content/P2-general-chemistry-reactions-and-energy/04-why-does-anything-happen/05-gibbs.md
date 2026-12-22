@@ -26,7 +26,7 @@ The quantity $G$ is the **Gibbs energy**. The multiplication by $-T$ changes not
 
 Try it on the ice. It takes in \qty{6007}{J/mol} and gains \qty{21.99}{J/(mol K)}. At 25 °C the product $T\,\Delta S$ is 6556 J/mol. This is more than 6007, and $\Delta G$ is −550 J/mol. At −10 °C it is 5787 J/mol, which is less, and $\Delta G$ is +220 J/mol. In @fig:why-gibbs-lines you see both cases as the gap between two lines.
 
-::: figure fig:why-gibbs-lines {fig=p2-04-gibbs-lines width=1}
+::: figure fig:why-gibbs-lines {fig=p2-04-gibbs-lines width=1 interactive=gibbs-lines}
 One mole of ice that melts. The enthalpy change is a level line, and $T\,\Delta S$ rises with the temperature. The gap between them is $\Delta G$. Left of the crossing at 0 °C it is positive, and right of it negative. Both $\Delta H$ and $\Delta S$ are taken as constant.
 :::
 
