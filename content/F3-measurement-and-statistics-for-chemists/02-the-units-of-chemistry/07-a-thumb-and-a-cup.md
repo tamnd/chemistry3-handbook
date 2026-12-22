@@ -16,7 +16,7 @@ Two people need about 40 minutes. Each of you works with your own thumb and your
 
 ::: safety
 
-Read this first. The lab needs nothing but a table, tap water and a scale, but three things still need care.
+Read this first. The lab needs nothing but a table, tap water and a scale, but a few things still need care.
 
 - **Wear:** nothing special. There is nothing here that can splash into an eye, so safety glasses can stay in the box. If you have long sleeves, turn them up.
 - **The water:** only cold water from the tap. Wipe up drops on the floor at once, because a wet floor is slippery.
@@ -106,6 +106,6 @@ These are the causes that we expect, because nobody has sent us a result yet.
 
 ## Change one thing
 
-- Fix the thumb with 5 or with 14 widths, as many as the ruler allows. From which number on does it stop to pay?
+- Fix the thumb with 5 or with 14 widths, as many as the ruler allows. From which number on is one more thumb no longer worth the trouble?
 - Let person A measure the table in the thumb of *B*, by asking B to lay the thumbs. Does the count of B come out again?
 - Measure the table in a unit that is long, a rolled newspaper for example. Is the result better or worse than with the thumb? What has become better, and what worse?

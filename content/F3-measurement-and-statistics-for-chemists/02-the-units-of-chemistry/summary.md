@@ -5,7 +5,7 @@ title: Summary
 Three numbers and one division are enough to empty the tanks of an aircraft. What was missing was not mathematics. It was the answer to one question, asked five times in this chapter: *of what?* @fig:usi-summary-map shows it for the nitrate of the Mississippi.
 
 ::: figure fig:usi-summary-map {fig=f3-02-summary-map width=1}
-One litre of the river, and its nitrate in six units. A step with a lock is exact and works for each substance. A step without a lock needs to know something about this ion or this water. Data: [@hem1985, Table 3].
+One litre of the river, and its nitrate written in seven ways. A step with a lock is exact and works for each substance. A step without a lock needs to know something about this ion or this water. Data: [@hem1985, Table 3].
 :::
 
 - *A factor with units.* A conversion factor has the same thing on top and below, so it is one, and it may stand in any line (@der:usi-factor-one). Take it the way round that lets the old unit leave. A density or a molar mass goes from one quantity to another. It is measured, and it needs a name beside its unit (@sec:usi-two-sorts).

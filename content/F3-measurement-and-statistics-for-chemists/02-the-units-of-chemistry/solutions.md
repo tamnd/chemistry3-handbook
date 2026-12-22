@@ -85,7 +85,7 @@ They found 20,345. The true mass was 9230 kg. The division is 20,345 by 11,430, 
 :::
 
 ::: solution exr:usi-ottawa
-$\qty{11430}{L}\times1.78\ \mathrm{lb/L} = 20{,}345\ \mathrm{lb}$. In kilograms this is $20{,}345\ \mathrm{lb}\times\qty{0.45359}{kg}/1\ \mathrm{lb} = \qty{9229}{kg}$. Everybody read 20,345 as kilograms, and that looked right, since 22,300 kg had been planned and the way from Montreal had cost a little.
+$\qty{11430}{L}\times1.78\ \mathrm{lb/L} = 20{,}345\ \mathrm{lb}$. In kilograms this is $20{,}345\ \mathrm{lb}\times\qty{0.45359}{kg}/1\ \mathrm{lb} = \qty{9228}{kg}$. Everybody read 20,345 as kilograms, and that looked right, since 22,300 kg had been planned and the way from Montreal had cost a little.
 
 Now the division: 20,345 "kilograms" over 11,430 litres are 1.78 kg in each litre. A litre of water has 1 kg, and fuel is lighter than water. So the number on the paper cannot be kilograms. The mechanic needs no density and no pound for this. He needs only the habit of dividing.
 :::
