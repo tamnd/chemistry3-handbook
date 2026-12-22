@@ -34,6 +34,8 @@ Three reasons, and the front matter of each volume says them to the reader in pl
 
 The Lean statement follows in a fold, with a link to the source. From the graduate level the statement is in the open.
 
+The text does not wait for Lean. A section gives each step of a derivation with its reason, so it stands without the box. The box comes later in a pull request of its own.
+
 ## The libraries
 
 **Mathlib** gives analysis, linear algebra, group representations, combinatorics and probability. chemistry3-lean pins the version that physics3-lean pins, so that a name means the same in the three projects, and the projects change it together. **Physlib** gives units, statistical mechanics and quantum mechanics. It is a Lake package at a fixed commit. A statement that Physlib has is cited, not proved again. Its thermodynamics is still a start, with no laws and no potentials, and it has no amount of substance ready to use, so the mole is the first thing that `Core` adds.

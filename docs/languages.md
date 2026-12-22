@@ -1,6 +1,6 @@
 # Languages
 
-This file gives how Chemistry 3.0 is written in English and Vietnamese. English is the source text. Each chapter is written in both languages in the same pull request (D19). The system is that of Math 3.0 and Physics 3.0. What is special in chemistry is the names of elements and compounds (section 5). The reasons are in [plan/47-languages.md](plan/47-languages.md).
+This file gives how Chemistry 3.0 is written in English and Vietnamese. English is the source text. The Vietnamese text of a chapter follows its English text in a pull request of its own (D19). The system is that of Math 3.0 and Physics 3.0. What is special in chemistry is the names of elements and compounds (section 5). The reasons are in [plan/47-languages.md](plan/47-languages.md).
 
 ## 1. Principles
 
@@ -23,7 +23,7 @@ This file gives how Chemistry 3.0 is written in English and Vietnamese. English 
 ## 3. The order of work
 
 1. **Write the chapter in English** in `content/<volume>/<chapter>/`.
-2. **In the same pull request, write the Vietnamese text** in `i18n/vi/<volume>/<chapter>/`, with the same file names.
+2. **When the English text of the chapter is complete and read, write the Vietnamese text** in `i18n/vi/<volume>/<chapter>/`, with the same file names.
 3. **Name the English file** in the front matter field `source` and its hash in `source_hash`. Fill `translator`, and leave `reviewed_by` empty until a review.
 4. **Run `chb check --lang vi`.** It fails when the two texts differ in blocks, labels, equations, figures or problems, or in their order.
 5. **A fix of the meaning changes both texts** in the same pull request. A fix of style only may leave the Vietnamese text one release behind, with a warning.

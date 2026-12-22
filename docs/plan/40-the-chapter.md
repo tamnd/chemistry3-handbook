@@ -16,7 +16,7 @@ A chapter of an undergraduate volume has these parts, in this order. Lower level
 4. **Predict.** The reader writes what they think will happen. The chapter comes back to it.
 5. **The sections.** Each section has one idea and goes from the thing to the symbols: what we see, what the particles do, the word for it, the formula or equation, a worked example with numbers, the test against data, and where the idea fails. Two or three check questions follow.
 6. **The lab.** One home lab or one data lab (41-experiments.md).
-7. **The simulation.** One Go program (42-figures-and-code.md): what it computes, what to change, and what shows that it is right.
+7. **The simulation.** One Go program (42-figures-and-code.md): what it computes, what to change, and what shows that it is right. It joins the chapter after the text. The chapter is complete without it: a reader of the paper book loses no idea.
 8. **Wrong ideas.** The misconceptions that learners bring to this subject, each with what settles it. They come from chemistry education research (01-research-2026.md) and from reports of readers. The `misconception` box itself stands earlier, at the place where the wrong idea arises, because a plain warning at that place works best. The sentence "breaking a bond costs energy" is in S17, in P2 and in B1, where "the high-energy bonds of ATP" would undo it.
 9. **Summary on one page.** The main ideas as one picture with the three views, the equations with their limits, the reactions of the chapter, the table of symbols.
 10. **Problems.** At least 15 on a ladder of ★ to ★★★. Answers to all, full solutions to ★ and ★★, hints to ★★★. One in three has a picture.

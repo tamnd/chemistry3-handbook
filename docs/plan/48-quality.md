@@ -90,7 +90,7 @@ Both readers look for these. Each fault found in a release is added with its exa
 2. each figure was looked at, in both languages, at print size and on a phone;
 3. both readings are done and each mark is fixed or answered;
 4. each home lab has its mark, "tested" or "not yet tested by a person" (41-experiments.md), and each data lab runs from the extract on a clean checkout on a server;
-5. the Vietnamese text is in the same pull request and passes the checks;
+5. the Vietnamese text is on main and passes the checks;
 6. no `doubt` or `safety` issue on the chapter is open.
 
 **A volume is done when:**

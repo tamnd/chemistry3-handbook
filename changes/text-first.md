@@ -1,0 +1,1 @@
+- Changed: The text of a chapter does not wait for its simulation or for Lean. They follow in pull requests of their own, and a second reader computes the numbers of the text again.

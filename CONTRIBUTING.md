@@ -61,7 +61,7 @@ Each concept has one home: the section that defines it, with the term in bold. O
 
 1. Open an issue first for a new chapter that needs discussion, for a doubt about the chemistry, or for a question about safety. A doubt (a sign, an assumption, a value that differs between sources) gets an issue with the label `doubt` on the day you find it.
 2. Make a branch from `main`, named `<kind>/<code>-<slug>`, as `chapter/P2-how-fast` or `fix/P2-enthalpy-sign`.
-3. Write one chapter for each pull request, in English and in Vietnamese. When a chapter has Lean boxes, its Lean part goes into a pull request of tamnd/chemistry3-lean with the same chapter in its title. The Lean pull request merges first, and the handbook pull request moves the pin in `EDITION`.
+3. Write one or two sections for each pull request. The text comes first and waits for nothing: it teaches all of its ideas without the simulation and without Lean. The simulation, the Lean box and the Vietnamese text follow, each in a pull request of its own. A Lean statement merges first in tamnd/chemistry3-lean, and then the handbook gets the box and the new pin in `EDITION`.
 4. Add a change note, a small file `changes/<number or branch>.md` with one line for each change ([changes/README.md](changes/README.md)). Do not edit `CHANGELOG.md`.
 5. Run the checks (below) and fill in the pull request template: the changes, the checks with the host and the commit, the measures and the doubts.
 6. Give the pull request a short, plain title, as "P2 Chapter 6: How Fast?", the labels that fit (`kind/...`, `vol/...`, `shelf/...`, `lang/vi`) and the milestone of the volume.
