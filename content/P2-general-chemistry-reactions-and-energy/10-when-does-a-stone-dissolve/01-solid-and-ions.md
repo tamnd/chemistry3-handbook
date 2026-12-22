@@ -53,7 +53,7 @@ The edge of a crystal in three kinds of water. In thin water more ions leave tha
 Paneth got something for free. The exchange stopped at the uppermost layer of the crystal, and so the lost marks count the ions that lie at the surface. From this he had a method to measure the surface of a powder [@hevesy1944]. You would not get that number with a ruler.
 
 ::: pitfall pit:sto-equal-rates (Equal rates are not equal amounts)
-"At equilibrium there is as much salt in the water as in the crystal." No. In @fig:sto-tagged-crystal there are 100 ions in the water and 300 in the layer, and below that layer there are millions. What is equal is the number that goes and the number that comes, in each minute.
+"At equilibrium there is as much salt in the water as in the crystal." No. In @fig:sto-tagged-crystal there are 100 ions in the water and 300 in the layer. Below that layer there are millions. What is equal is the number that goes and the number that comes, in each minute.
 :::
 
 ## Three ways to see one crust {#sec:sto-crust}

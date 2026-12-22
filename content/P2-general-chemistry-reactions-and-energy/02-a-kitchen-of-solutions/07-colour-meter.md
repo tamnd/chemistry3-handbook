@@ -10,7 +10,7 @@ How well can a phone measure a concentration? You make seven glasses that you kn
 
 Write your guess before you start: my answer will be right within ______ percent of the true value, because ______.
 
-::: lab lab:sol-colour-meter (The colour meter, and sixteen drops) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, epsom-salt 2.5 g, washing-soda 2.5 g 5 %, baking-soda 2.5 g, citric-acid 2.5 g 5 %, water, syringe 4 pieces, gloves 2 pieces, safety-glasses 1 piece"}
+::: lab lab:sol-colour-meter (The colour meter, and sixteen drops) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, epsom-salt 2.5 g, washing-soda 2.5 g 5 %, baking-soda 2.5 g, citric-acid 2.5 g 5 %, water, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
 
 The lab has two parts. The colours take about an hour, and the drops take half an hour. @fig:sol-lab-setup shows what stands on the table.
 
@@ -22,7 +22,7 @@ Upper row: the food colour, the stock, and the tools. Middle row: the seven know
 
 The pictogram is the exclamation mark. It stands for washing soda and citric acid, which irritate the eyes.
 
-- **Wear:** safety glasses the whole time, and gloves for the drops. The food colour stains cloth.
+- **Wear:** everybody at the table wears safety glasses while the powders and the drops are out, the second person too. Both of you wear gloves for the drops. The food colour stains cloth.
 - **Work:** all cups stay open. Never pull two liquids into one syringe: washing soda and citric acid make gas, and a closed syringe can burst. No lamp with a plug stands near the water.
 - **Never mix with a cleaning product.** You need the materials of the list and nothing else.
 - **Not for food.** The cups, the plate and the syringes do not go back to the kitchen. Nobody drinks from them.
