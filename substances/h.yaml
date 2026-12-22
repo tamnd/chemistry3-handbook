@@ -206,6 +206,24 @@
   kit: none
   home: P2
   sources: [pubchem:769, chebi:17544, wikidata:Q409202]
+- id: hydron
+  names:
+    en: hydrogen ion
+    iupac: hydron
+    common: [proton]
+    vi: ion hydrogen
+    vi_old: [ion hiđro]
+  formula: H^+
+  kind: ion
+  smiles: "[H+]"
+  inchikey: GPRLSGONYQIRFK-UHFFFAOYSA-N
+  cas: 12408-02-5
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1038, chebi:15378, wikidata:Q506710]
 - id: hydroxide
   names:
     en: hydroxide

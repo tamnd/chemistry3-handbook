@@ -1,0 +1,8 @@
+# One of the drawings of this molecule: the unpaired electron is on the nitrogen atom, which has 7 electrons round it.
+id: nitrogen-dioxide
+name: nitrogen dioxide
+vi: nitrogen dioxide
+formula: NO2
+smiles: "[N+](=O)[O-]"
+open: [1]
+layout: {by: hand, xy: [[-0.866, -0.5], [-1.732, 0], [-0.866, -1.5]]}

@@ -15,6 +15,11 @@
   dim: N
   unit: mol
   home: P2
+- symbol: \nu_\mathrm{J}
+  name: stoichiometric number of a substance J
+  dim: 1
+  unit: 1
+  home: P2
 - symbol: q
   name: heat
   dim: M L^2 T^-2
@@ -84,6 +89,36 @@
   name: pre-exponential factor of a first-order reaction
   dim: T^-1
   unit: s^-1
+  home: P2/06-how-fast
+- symbol: k'
+  name: rate constant with the substances in excess inside it, for order one in the rest
+  dim: T^-1
+  unit: s^-1
+  home: P2/06-how-fast
+- symbol: k_\mathrm{s}
+  name: rate constant of the slow step of the clock
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P2/06-how-fast
+- symbol: k_1
+  name: rate constant of the fast step of the clock
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P2/06-how-fast
+- symbol: m_0
+  name: amount concentration of all iodine atoms
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2/06-how-fast
+- symbol: b_0
+  name: amount concentration of iodine molecules at the start
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2/06-how-fast
+- symbol: b
+  name: amount concentration of iodine molecules
+  dim: N L^-3
+  unit: mol/m^3
   home: P2/06-how-fast
 - symbol: \mathrm{pH}
   name: pH

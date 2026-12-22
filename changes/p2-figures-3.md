@@ -1,0 +1,2 @@
+- Added: Nine figures for chapter 6 of P2: the Arrhenius line and its prediction, the hill of nitrogen pentoxide, orders and coefficients, and mechanisms.
+- Added: The structures of N2O5, NO2 and NO3.

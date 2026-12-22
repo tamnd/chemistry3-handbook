@@ -316,17 +316,24 @@
     vi: tốc độ phản ứng
   forms:
     en: [rates of reaction]
-  home: P2/06-how-fast
+  home: P2/06-how-fast/01-what-a-rate-is
   prerequisites: [chemical-equation, amount-concentration]
   first_met: S17
+- id: rate-law
+  term:
+    en: rate law
+  forms:
+    en: [rate laws]
+  home: P2/06-how-fast/03-how-an-order-is-found
+  prerequisites: [rate-of-reaction]
 - id: rate-constant
   term:
     en: rate constant
     vi: hằng số tốc độ phản ứng
   forms:
     en: [rate constants]
-  home: P2/06-how-fast
-  prerequisites: [rate-of-reaction]
+  home: P2/06-how-fast/03-how-an-order-is-found
+  prerequisites: [rate-law]
   first_met: S17
 - id: order-of-reaction
   term:
@@ -334,7 +341,15 @@
     vi: bậc phản ứng
   forms:
     en: [orders of reaction]
-  home: P2/06-how-fast
+  home: P2/06-how-fast/03-how-an-order-is-found
+  prerequisites: [rate-of-reaction]
+- id: half-life
+  term:
+    en: half-life
+    vi: chu kỳ bán huỷ
+  forms:
+    en: [half-lives]
+  home: P2/06-how-fast/04-the-shape-of-the-curve
   prerequisites: [rate-of-reaction]
 - id: activation-energy
   term:
@@ -342,17 +357,45 @@
     vi: năng lượng hoạt hoá
   forms:
     en: [activation energies]
-  home: P2/06-how-fast
+  home: P2/06-how-fast/05-why-warm-is-faster
   prerequisites: [rate-constant]
   first_met: S17
+- id: pre-exponential-factor
+  term:
+    en: pre-exponential factor
+  forms:
+    en: [pre-exponential factors]
+  home: P2/06-how-fast/06-the-line-of-arrhenius
+  prerequisites: [activation-energy]
 - id: reaction-mechanism
   term:
     en: reaction mechanism
     vi: cơ chế phản ứng
   forms:
     en: [reaction mechanisms]
-  home: P2/06-how-fast
+  home: P2/06-how-fast/07-what-a-mechanism-is
   prerequisites: [order-of-reaction]
+- id: elementary-step
+  term:
+    en: elementary step
+  forms:
+    en: [elementary steps]
+  home: P2/06-how-fast/07-what-a-mechanism-is
+  prerequisites: [rate-law]
+- id: reaction-intermediate
+  term:
+    en: reaction intermediate
+  forms:
+    en: [reaction intermediates, intermediate, intermediates]
+  home: P2/06-how-fast/07-what-a-mechanism-is
+  prerequisites: [elementary-step]
+- id: rate-determining-step
+  term:
+    en: rate-determining step
+  forms:
+    en: [rate-determining steps]
+  home: P2/06-how-fast/08-the-slowest-step
+  prerequisites: [elementary-step]
 - id: catalyst
   term:
     en: catalyst

@@ -1,0 +1,1 @@
+- Added: Ten more figures for chapter 6 of P2: the gauge of 1921, the two papers on the clock, how the rate depends on temperature, and meetings with enough energy.

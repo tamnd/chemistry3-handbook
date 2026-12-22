@@ -1,0 +1,2 @@
+- Added: The opening of chapter 6 of P2, "How Fast?", and its first two sections: what a rate is, and what the iodine clock measures. The other sections follow one by one.
+- Added: The hydrogen ion in `substances/`, and two structures, ascorbic acid and dehydroascorbic acid.

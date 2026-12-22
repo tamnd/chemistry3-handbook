@@ -171,6 +171,12 @@ symbols:
     concept: ""
     volume: P2
     local: false
+  - latex: \nu_\mathrm{J}
+    macro: ""
+    meaning: stoichiometric number of a substance J, negative for a reactant
+    concept: ""
+    volume: P2/01-what-does-an-equation-promise
+    local: false
   - latex: q
     macro: ""
     meaning: heat
@@ -255,6 +261,36 @@ symbols:
     concept: ""
     volume: P2/06-how-fast
     local: false
+  - latex: k'
+    macro: ""
+    meaning: rate constant with the substances in excess inside it
+    concept: rate-constant
+    volume: P2/06-how-fast
+    local: false
+  - latex: k_\mathrm{s}
+    macro: ""
+    meaning: rate constant of the slow step of the clock
+    concept: rate-constant
+    volume: P2/06-how-fast
+    local: true
+  - latex: k_1
+    macro: ""
+    meaning: rate constant of the fast step of the clock
+    concept: rate-constant
+    volume: P2/06-how-fast
+    local: true
+  - latex: m_0
+    macro: ""
+    meaning: total iodine of the clock, the amount concentration of all iodine atoms
+    concept: ""
+    volume: P2/06-how-fast
+    local: true
+  - latex: b_0
+    macro: ""
+    meaning: amount concentration of iodine molecules at the start of the clock
+    concept: ""
+    volume: P2/06-how-fast
+    local: true
   - latex: \mathrm{pH}
     macro: ""
     meaning: pH

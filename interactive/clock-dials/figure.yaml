@@ -1,0 +1,75 @@
+# P2, chapter 6. The vitamin C clock with three things to turn: vitamin C, iodide and the temperature. The mixture at 100
+# percent is the third row of Table 1 of Kerr, Thomson and Smith (2019), 3.263 mmol/L of vitamin C and 6.8718 mmol/L of
+# iodine atoms, with their constant 0.57 L/(mol s) for the slow step. The paper does not give the temperature of the
+# runs; it put water of 40 °C in the glass, so the constant is taken here to belong to 40 °C. An activation energy of 56
+# kJ/mol is assumed for the slow step; the paper does not measure one. The fast step is 10000 times faster than the
+# slow one, which is a choice of the simulation. The peroxide is not in this model, because its order is zero there.
+# The curves come from the Go simulation sims/P2/one-by-one in the WebAssembly bundle of P2 (sims/web/P2); the glasses
+# are drawn from the same curves. The still picture is figs/P2/p2-06-clock-dials.py.
+sim: P2
+inputs:
+  - key: c
+    label: {en: "Vitamin C (percent of the recipe)", vi: "Vitamin C (phần trăm so với công thức)"}
+    min: 50
+    max: 150
+    step: 10
+    start: 100
+  - key: m
+    label: {en: "Iodide (percent of the recipe)", vi: "Iodide (phần trăm so với công thức)"}
+    min: 50
+    max: 150
+    step: 10
+    start: 100
+  - key: temp
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 20
+    max: 60
+    step: 5
+    start: 40
+readout:
+  - key: at
+    label: {en: "The blue comes at", vi: "Màu xanh xuất hiện lúc"}
+    unit: "s"
+    digits: 0
+  - key: c0
+    label: {en: "Vitamin C at the start", vi: "Vitamin C lúc đầu"}
+    unit: "mmol/L"
+    digits: 2
+  - key: m0
+    label: {en: "Iodide at the start", vi: "Iodide lúc đầu"}
+    unit: "mmol/L"
+    digits: 2
+say:
+  start:
+    en: "The recipe turns blue after two minutes. Turn one slider at a time: half the vitamin C, then half the iodide."
+    vi: "Hỗn hợp theo công thức chuyển xanh sau hai phút. Hãy đổi từng thanh trượt một: giảm một nửa vitamin C, rồi giảm một nửa iodide."
+  vitc:
+    en: "Only vitamin C is changed. The slope of its line stays; the line starts at another height. The time goes in step with the vitamin C."
+    vi: "Chỉ lượng vitamin C thay đổi. Độ dốc của đường thẳng giữ nguyên, chỉ điểm đầu cao hơn hoặc thấp hơn. Thời gian tỉ lệ thuận với vitamin C."
+  iodide:
+    en: "Only iodide is changed. The slope of the line changes with the square of the iodide: with half of it, the time is four times as long."
+    vi: "Chỉ lượng iodide thay đổi. Độ dốc của đường thẳng thay đổi theo bình phương nồng độ iodide: còn một nửa thì thời gian dài gấp bốn lần."
+  warm:
+    en: "Only the temperature is changed. A warm mixture makes iodine faster, so the same vitamin C is used up sooner."
+    vi: "Chỉ nhiệt độ thay đổi. Hỗn hợp càng ấm thì iodine sinh ra càng nhanh, nên cùng lượng vitamin C đó hết sớm hơn."
+  many:
+    en: "More than one thing is changed, so you cannot tell which one moved the time. Go back to the start and change one."
+    vi: "Bạn đã thay đổi nhiều hơn một yếu tố, nên không biết yếu tố nào làm thời gian thay đổi. Hãy trở về giá trị ban đầu và chỉ đổi một yếu tố."
+  late:
+    en: "In these five minutes all the glasses stay clear. The blue comes only after {at} s."
+    vi: "Trong năm phút này mọi cốc vẫn trong. Phải sau {at} s màu xanh mới xuất hiện."
+# The formula c0/(k0 m0^2) gives 121.23 s at the start; the smooth clock is 0.4 s later there, because some iodine must
+# be there at the switch. Half the vitamin C gives half the time, half the iodide four times.
+checks:
+  - in: {c: 100, m: 100, temp: 40}
+    out: {c0: 3.263, m0: 6.8718, at: 121.64509281098468, say: start}
+  - in: {c: 50, m: 100, temp: 40}
+    out: {c0: 1.6315, m0: 6.8718, at: 60.96057295038956, say: vitc}
+  - in: {c: 100, m: 50, temp: 40}
+    out: {c0: 3.263, m0: 3.4359, at: 485.88675990223277, say: iodide}
+  - in: {c: 100, m: 100, temp: 30}
+    out: {c0: 3.263, m0: 6.8718, at: 247.29792101337557, say: warm}
+  - in: {c: 150, m: 50, temp: 20}
+    out: {c0: 4.8945, m0: 3.4359, at: 3159.7888517172696, say: late}
+  - in: {c: 100, m: 150, temp: 60}
+    out: {c0: 3.263, m0: 10.3077, at: 14.882535518255372, say: many}
