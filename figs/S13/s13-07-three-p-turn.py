@@ -1,7 +1,6 @@
 """S13, Chapter 7, fig:roo-three-p-turn. The three p clouds of hydrogen, one along each axis. On the web they turn."""
 
-from _s13 import page
-from _s13_07 import field, looks, spot, turned
+from _s13_07 import field, looks, page, spot, turned
 
 from chb.figlib import FULL, figure
 

@@ -10,6 +10,7 @@ import random
 
 import numpy as np
 from _s13 import ELECTRON, PROTON
+from _s13 import page as canvas
 
 from chb import orbitals
 from chb.figlib import boxes, tint
@@ -62,13 +63,25 @@ def cut(n, l, m, count, half, seed=7, plane="yz"):
     return np.array(out[:count])
 
 
+def page(c, width, height):
+    """The page of `_s13`, at exactly 1 cm for 1 cm: the dots of `speckle` are raw TikZ, which no scale moves."""
+    canvas(c, width, height)
+    c.fixed = 1.0
+
+
 def speckle(c, points, colour=ELECTRON, size=0.9, layer=2):
-    """Many small round dots, as a few long paths, so that the file stays small. Only after `page`."""
+    """Many small round dots, as a few long paths, so that the file stays small. Only after the `page` of this file."""
     points = list(points)
     red, green, blue = (int(colour[k:k + 2], 16) for k in (1, 3, 5))
     for i in range(0, len(points), 400):
         body = " ".join(f"({x:.3f},{y:.3f})--+(0.002,0)" for x, y in points[i:i + 400])
         c.raw(f"\\draw[draw={{rgb,255:red,{red};green,{green};blue,{blue}}},line cap=round,line width={size}pt] {body};", layer=layer)
+
+
+def few(c, points, r, colour=ELECTRON):
+    """Some hundred dots as balls, for a panel that has a scale of its own."""
+    for p in points:
+        c.circle(p, r, n=6, fill=colour, color=None)
 
 
 def field(c, x, y, w, h):
@@ -156,5 +169,5 @@ def lithium(count, seed=3):
     return [one(3, 2.70) for _ in range(2 * count // 3)], [one(5, 1.30 / 2) for _ in range(count - 2 * count // 3)]
 
 
-__all__ = ["A0", "ROOMS", "SUB", "cross", "cut", "field", "flat", "holds", "inside", "lithium", "looks", "room", "ruler", "sign", "speckle",
+__all__ = ["A0", "ROOMS", "SUB", "cross", "cut", "few", "field", "flat", "holds", "inside", "lithium", "looks", "page", "room", "ruler", "sign", "speckle",
            "spot", "turned"]

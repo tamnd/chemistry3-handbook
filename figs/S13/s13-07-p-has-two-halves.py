@@ -1,7 +1,7 @@
 """S13, Chapter 7, fig:roo-p-has-two-halves. One p cloud of hydrogen, whole and cut open, with the plane where it is never found."""
 
-from _s13 import PROTON, page
-from _s13_07 import cut, field, looks, ruler, speckle, spot, turned
+from _s13 import PROTON
+from _s13_07 import cut, field, looks, page, ruler, speckle, spot, turned
 
 from chb.figlib import FULL, figure
 

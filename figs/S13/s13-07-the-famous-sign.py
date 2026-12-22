@@ -1,8 +1,7 @@
 """S13, Chapter 7, fig:roo-the-famous-sign. The sign that everybody knows, and 3000 looks at hydrogen beside it. The text of the
 chapter corrects the sign."""
 
-from _s13 import page
-from _s13_07 import field, looks, ruler, sign, speckle
+from _s13_07 import field, looks, page, ruler, sign, speckle
 
 from chb.figlib import FULL, figure
 

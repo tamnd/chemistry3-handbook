@@ -1,7 +1,7 @@
 """S13, Chapter 7, fig:roo-rings-count-cloud-shows. Lithium twice: the rings of Chapter 6, and a cloud from a rough model."""
 
-from _s13 import page, shells
-from _s13_07 import field, lithium, ruler, speckle, spot
+from _s13 import shells
+from _s13_07 import field, lithium, page, ruler, speckle, spot
 
 from chb.figlib import FULL, figure
 

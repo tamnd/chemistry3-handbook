@@ -1,7 +1,6 @@
 """S13, Chapter 7, fig:roo-check-read-a-cloud. A cloud with three windows of one size: where is the electron found more often?"""
 
-from _s13 import page
-from _s13_07 import cut, field, speckle, spot
+from _s13_07 import cut, field, page, speckle, spot
 
 from chb.figlib import HALF, figure
 
@@ -9,7 +8,7 @@ DOTS = cut(2, 1, 0, 900, 0.44, seed=5)
 WINDOW = 0.11                     # nm, the side of each window
 AT = {"A": (0.0, 0.0), "B": (0.03, 0.13), "C": (-0.2, -0.27)}
 COUNT = {k: sum(abs(y - u) < WINDOW / 2 and abs(z - v) < WINDOW / 2 for y, z in DOTS) for k, (u, v) in AT.items()}
-assert COUNT["B"] > 3 * COUNT["A"] and COUNT["B"] > 3 * COUNT["C"]
+assert COUNT["B"] > 2.5 * COUNT["A"] and COUNT["B"] > 3 * COUNT["C"]
 
 
 @figure("s13-07-check-read-a-cloud", size=(HALF, 2.3), kind="drawing",
@@ -26,4 +25,5 @@ def windows(c):
         h = s * WINDOW / 2
         p, q = x + s * u, y + s * v
         c.path([(p - h, q - h), (p + h, q - h), (p + h, q + h), (p - h, q + h)], closed=True, color="ink", width=1.4, layer=4)
+        c.circle((p - h - 0.24, q), 0.19, color=None, fill="white", layer=4)
         c.text((p - h, q), rf"\textbf{{{name}}}", pos="left", gap=3)

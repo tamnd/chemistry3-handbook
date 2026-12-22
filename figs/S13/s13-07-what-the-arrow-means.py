@@ -2,8 +2,8 @@
 
 import math
 
-from _s13 import ELECTRON, page
-from _s13_07 import cross, room
+from _s13 import ELECTRON
+from _s13_07 import cross, page, room
 
 from chb.figlib import FULL, figure
 

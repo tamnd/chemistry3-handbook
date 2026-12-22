@@ -1,8 +1,7 @@
 """S13, Chapter 7, fig:roo-dot-by-dot. Two runs of looks at hydrogen, each stopped after 100 and after 3000 looks. On the web the
 reader adds the looks (interactive/dot-by-dot)."""
 
-from _s13 import page
-from _s13_07 import field, looks, speckle, spot
+from _s13_07 import field, looks, page, speckle, spot
 
 from chb.figlib import FULL, figure
 

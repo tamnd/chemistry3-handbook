@@ -1,12 +1,14 @@
 """S13, Chapter 7, fig:roo-looks-at-one-electron. 1, 10 and 100 looks at hydrogen."""
 
-from _s13 import page
-from _s13_07 import field, looks, speckle, spot
+import math
+
+from _s13_07 import field, looks, page, speckle, spot
 
 from chb.figlib import FULL, figure
 
-DOTS = [(y, z) for _, y, z in looks(140, 4) if max(abs(y), abs(z)) < 0.24][:100]
-assert len(DOTS) == 100
+SEED = 977014655                # a small seed puts the first dot on the nucleus
+DOTS = [(y, z) for _, y, z in looks(140, SEED) if max(abs(y), abs(z)) < 0.24][:100]
+assert len(DOTS) == 100 and math.hypot(*DOTS[0]) > 0.03, "the first dot must not lie under the nucleus"
 
 
 @figure("s13-07-looks-at-one-electron", size=(FULL, 1.9), kind="drawing",

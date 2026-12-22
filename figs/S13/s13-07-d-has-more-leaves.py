@@ -1,7 +1,6 @@
 """S13, Chapter 7, fig:roo-d-has-more-leaves. Two of the five d clouds of hydrogen. On the web all five turn."""
 
-from _s13 import page
-from _s13_07 import field, looks, spot, turned
+from _s13_07 import field, looks, page, spot, turned
 
 from chb.figlib import FULL, figure
 

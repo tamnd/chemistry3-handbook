@@ -1,11 +1,11 @@
 """S13, Chapter 7, fig:roo-three-views-hydrogen-atom. Hydrogen in three views: the glow, the cloud, the signs."""
 
-from _s13_07 import looks, ruler, speckle, spot
+from _s13_07 import few, looks, ruler, spot
 
 from chb.figlib import FULL, figure, tint
 from chb.figlib import chem as ch
 
-DOTS = looks(1500, 77)
+DOTS = looks(700, 77)
 GLOW = "#E11D48"
 
 
@@ -19,10 +19,10 @@ def views(see, do, symbols):
     see.rounded_rect(4.55, 1.9, 5.45, 8.3, 0.3, color="ink", width=1.0)
     for y in (1.9, 8.3):
         see.segment((5, y), (5, y + (0.7 if y > 5 else -0.7)), color="ink", width=2.0)
-    see.text((6.3, 6.7), "thin", pos="right", size="footnotesize")
-    see.text((6.3, 6.0), "hydrogen", pos="right", size="footnotesize")
+    see.text((6.15, 6.9), "thin", pos="right", size="footnotesize")
+    see.text((6.15, 5.9), "hydrogen", pos="right", size="footnotesize")
     s = 17.0
-    speckle(do, ((5 + s * y, 5.3 + s * z) for _, y, z in DOTS if y * y + z * z < 0.072), size=0.8)
+    few(do, ((5 + s * y, 5.3 + s * z) for _, y, z in DOTS if y * y + z * z < 0.06), 0.06)
     spot(do, 5, 5.3, 0.16)
     ruler(do, 5, 0.95, s, 0.2)
     symbols.label((5, 7.2), r"\mathrm{H}", pos="center", size="Large")

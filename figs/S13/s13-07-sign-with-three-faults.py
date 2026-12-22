@@ -15,7 +15,7 @@ def faults(c):
     page(c, FULL, 2.3)
     x, y = 3.1, 2.95
     sign(c, x, y, a=2.55, nucleus=0.4, ball=0.2)
-    marks = ((x + 0.55, y + 2.05, 0.4), (x, y, 0.62), (x + 1.75, y, 0.5))
+    marks = ((x + 0.55, y + 2.05, 0.4), (x, y, 0.62), (x + 1.42, y - 2.25, 0.5))
     for k, ((u, v, r), (word, why)) in enumerate(zip(marks, FAULTS, strict=True)):
         h = 4.75 - 1.75 * k
         c.circle((u, v), r, color=PROTON, width=1.8, layer=4)

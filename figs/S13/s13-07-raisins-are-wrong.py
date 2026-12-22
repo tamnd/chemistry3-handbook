@@ -2,8 +2,8 @@
 
 import math
 
-from _s13 import ELECTRON, electron, page
-from _s13_07 import cross, field, looks, speckle, spot
+from _s13 import ELECTRON, electron
+from _s13_07 import cross, field, looks, page, speckle, spot
 
 from chb.figlib import FULL, figure, tint
 

@@ -27,6 +27,6 @@ def bars(c):
                 k += 1
             c.label((x, y0 + (start + k) / 2 * u), rf"{n}\mathrm{{{kind}}}", pos="left", size="footnotesize", gap=4)
         assert k == n * n
-        c.text((x + u + 0.15, y0 + k * u - 0.22), "1 room" if k == 1 else f"{k} rooms", pos="right")
-        c.text((x + u + 0.15, y0 + k * u - 0.7), rf"\textbf{{{2 * k} places}}", pos="right")
+        c.text((x + u + 0.15, y0 + k * u - 0.22 + (0.42 if k == 1 else 0)), "1 room" if k == 1 else f"{k} rooms", pos="right")
+        c.text((x + u + 0.15, y0 + k * u - 0.7 + (0.42 if k == 1 else 0)), rf"\textbf{{{2 * k} places}}", pos="right")
         c.text((x + u / 2, y0 - 0.38), f"shell {n}", pos="center")

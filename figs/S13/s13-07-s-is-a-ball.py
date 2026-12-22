@@ -1,7 +1,6 @@
 """S13, Chapter 7, fig:roo-s-is-a-ball. The clouds 1s and 2s of hydrogen, cut open, in one scale."""
 
-from _s13 import page
-from _s13_07 import A0, cut, field, ruler, speckle, spot
+from _s13_07 import A0, cut, field, page, ruler, speckle, spot
 
 from chb.figlib import FULL, figure
 
@@ -27,6 +26,7 @@ def balls(c):
     p = 7.5 + w / 2 + s * GAP * 0.71, 0.62 + w / 2 + s * GAP * 0.71
     q = p[0] + 0.95, 5.85
     c.segment(p, q, color="ink", width=0.6, layer=4)
+    c.path([(q[0] - 1.05, q[1]), (q[0] + 1.05, q[1]), (q[0] + 1.05, 6.36), (q[0] - 1.05, 6.36)], closed=True, color=None, fill="#F8FAFC", layer=3)
     c.text(q, "no dots here", pos="above", gap=2, size="footnotesize")
     c.text((0.1 + w / 2, 0.25), "energy step 1", pos="center")
     c.text((7.5 + w / 2, 0.25), "energy step 2", pos="center")

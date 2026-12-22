@@ -2,8 +2,7 @@
 
 import math
 
-from _s13 import page
-from _s13_07 import field, holds, looks, ruler, speckle, spot
+from _s13_07 import field, holds, looks, page, ruler, speckle, spot
 
 from chb.figlib import FULL, figure
 
