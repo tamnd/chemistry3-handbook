@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.17pt" height="145.23pt" viewBox="0 0 301.17 145.23">
 <!-- figure p2-06-order-is-not-coefficient from figs/P2/p2-06-order-is-not-coefficient.py, function order_is_not_coefficient; no label -->
-<metadata id="m3-figure">{"name": "p2-06-order-is-not-coefficient", "source": "figs/P2/p2-06-order-is-not-coefficient.py", "function": "order_is_not_coefficient", "labels": [], "sha256": "1db353039f9aa818869269d0260173270e227a0e777da7df6e32847477718ae1", "kind": "drawing", "sidecar": "c84ea40d4189ed206be6498a767feb19a58a8a3d0c4fa8bd7c343dc0b54829e7", "alt": "A table of five reactions with the coefficients of the reactants and their measured orders. For N2O5 and for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with NO3 and NO with O2 they are the same."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-order-is-not-coefficient", "source": "figs/P2/p2-06-order-is-not-coefficient.py", "function": "order_is_not_coefficient", "labels": [], "sha256": "a215ad9159bf8a9dc78199369879aec441244b0ebdc9329e8656d31bc5fac113", "kind": "drawing", "sidecar": "c84ea40d4189ed206be6498a767feb19a58a8a3d0c4fa8bd7c343dc0b54829e7", "alt": "A table of five reactions with the coefficients of the reactants and their measured orders. For N2O5 and for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with NO3 and NO with O2 they are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
