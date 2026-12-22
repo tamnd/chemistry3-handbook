@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.44pt" height="147.15pt" viewBox="0 0 300.44 147.15">
 <!-- figure p1-05-balmer-straight from figs/P1/p1-05-balmer-straight.py, function balmer_straight; fig:lin-balmer-straight -->
-<metadata id="m3-figure">{"name": "p1-05-balmer-straight", "source": "figs/P1/p1-05-balmer-straight.py", "function": "balmer_straight", "labels": ["fig:lin-balmer-straight"], "sha256": "a07ebdb40e5905b279a0186a1e7f6ef24eb96a3062d5181c4a376775b80e1d82", "kind": "graph", "alt": "A graph of one over the wavelength in units of one over a micrometre against one over the square of the whole number n. Seven points for n from 3 to 9 lie on a falling straight line. It meets the axis at 2.742, and it would reach zero at one quarter."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-balmer-straight", "source": "figs/P1/p1-05-balmer-straight.py", "function": "balmer_straight", "labels": ["fig:lin-balmer-straight"], "sha256": "f80679ff22bfb0cd813b7c5bda372a65619a31e928b8de77a8ddd2ee6c5f4547", "kind": "graph", "alt": "A graph of one over the wavelength in units of one over a micrometre against one over the square of the whole number n. Seven points for n from 3 to 9 lie on a falling straight line. It meets the axis at 2.742, and it would reach zero at one quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

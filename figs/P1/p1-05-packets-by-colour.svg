@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.12pt" height="190.77pt" viewBox="0 0 372.12 190.77">
 <!-- figure p1-05-packets-by-colour from figs/P1/p1-05-packets-by-colour.py, function packets_by_colour; fig:lin-packets-by-colour -->
-<metadata id="m3-figure">{"name": "p1-05-packets-by-colour", "source": "figs/P1/p1-05-packets-by-colour.py", "function": "packets_by_colour", "labels": ["fig:lin-packets-by-colour"], "sha256": "d0ebb04d6a01cf09f3b21b93628190edb065ae780dda7dae6d0c1fe45530f075", "kind": "graph", "alt": "Seven bars for photons of 1000, 700, 600, 500, 400, 300 and 200 nanometres, with energies of 1.24, 1.77, 2.07, 2.48, 3.10, 4.13 and 6.20 electronvolts. The scale on the right is in kilojoules per mole. A dashed line at 243 marks the bond of chlorine, reached from 493 nanometres down, and one at 498 marks the bond of oxygen, reached from 240 nanometres down."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-packets-by-colour", "source": "figs/P1/p1-05-packets-by-colour.py", "function": "packets_by_colour", "labels": ["fig:lin-packets-by-colour"], "sha256": "efbef3fead47d3d96b6db13710641ccf9553e3251a16dab275b8bd39fba60bd5", "kind": "graph", "alt": "Seven bars for photons of 1000, 700, 600, 500, 400, 300 and 200 nanometres, with energies of 1.24, 1.77, 2.07, 2.48, 3.10, 4.13 and 6.20 electronvolts. The scale on the right is in kilojoules per mole. A dashed line at 243 marks the bond of chlorine, reached from 493 nanometres down, and one at 498 marks the bond of oxygen, reached from 240 nanometres down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

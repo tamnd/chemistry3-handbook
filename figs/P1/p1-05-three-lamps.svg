@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.74pt" height="178.1pt" viewBox="0 0 371.74 178.1">
 <!-- figure p1-05-three-lamps from figs/P1/p1-05-three-lamps.py, function three_lamps; fig:lin-three-lamps -->
-<metadata id="m3-figure">{"name": "p1-05-three-lamps", "source": "figs/P1/p1-05-three-lamps.py", "function": "three_lamps", "labels": ["fig:lin-three-lamps"], "sha256": "72ef22e9adf912a3fd323e8f9c830443b6b8b7c6d50f9f6ba219545c249c40e9", "kind": "spectrum", "alt": "Three strips over one scale from 380 to 750 nanometres. The candle has a band without a gap, strong in the red and weak in the violet. The white LED has a bright narrow blue part near 450 nanometres, a darker place beside it, and a wide band from green to red. The tube with hydrogen has four thin lines in the dark."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-three-lamps", "source": "figs/P1/p1-05-three-lamps.py", "function": "three_lamps", "labels": ["fig:lin-three-lamps"], "sha256": "34a7056a1858c8059f456c9396058a6a55874f748337b477db1adb398526eeda", "kind": "spectrum", "alt": "Three strips over one scale from 380 to 750 nanometres. The candle has a band without a gap, strong in the red and weak in the violet. The white LED has a bright narrow blue part near 450 nanometres, a darker place beside it, and a wide band from green to red. The tube with hydrogen has four thin lines in the dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.53pt" height="183.14pt" viewBox="0 0 303.53 183.14">
 <!-- figure p1-05-grating-paths from figs/P1/p1-05-grating-paths.py, function grating_paths; fig:lin-grating-paths -->
-<metadata id="m3-figure">{"name": "p1-05-grating-paths", "source": "figs/P1/p1-05-grating-paths.py", "function": "grating_paths", "labels": ["fig:lin-grating-paths"], "sha256": "8fbfe2200b4e6ee1d40443c14d944c124aaf45f6939d87261ea64d713476ce4c", "kind": "apparatus", "alt": "A plane wave comes from the left to a plate with narrow slits at equal distances d. Two neighbouring slits send a ray to the upper right, at the angle theta to the straight direction. A line at a right angle to both rays cuts off a short piece of the lower ray. This piece is the extra way, one wavelength long."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-grating-paths", "source": "figs/P1/p1-05-grating-paths.py", "function": "grating_paths", "labels": ["fig:lin-grating-paths"], "sha256": "e0bcb92b42970a64842c672a5aef190fa74a0f52f55c40f0b486820b396c4031", "kind": "apparatus", "alt": "A plane wave comes from the left to a plate with narrow slits at equal distances d. Two neighbouring slits send a ray to the upper right, at the angle theta to the straight direction. A line at a right angle to both rays cuts off a short piece of the lower ray. This piece is the extra way, one wavelength long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

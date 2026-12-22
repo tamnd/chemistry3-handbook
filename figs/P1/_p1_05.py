@@ -132,3 +132,11 @@ def wave(c, x0, x1, y, amp, length, phase=0.0, color="ink", width=1.0, n=160, **
 
 def glass(k=0.93):
     return tint(SHADE, k)
+
+
+def level(n, z=1):
+    """The energy in eV of the level n of hydrogen (z = 1), or of an ion with one electron and the charge number z."""
+    return -E1 * z * z / n ** 2
+
+
+assert [round(level(n), 3) for n in range(1, 7)] == [-13.598, -3.400, -1.511, -0.850, -0.544, -0.378]
