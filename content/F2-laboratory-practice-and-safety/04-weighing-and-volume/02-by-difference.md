@@ -61,7 +61,7 @@ For 5 g that is $0.408/5 = 8.2$ percent. For 50 g it is 0.82 percent, and for 25
 
 @fig:wei-share-of-the-step draws this for all masses. Every line falls in the same way: ten times the mass has a tenth of the share. Each of them crosses the dashed line at 41 of its own steps. That is worth keeping. *A mass by difference needs at least 41 steps, if the display is to hide no more than one percent of it.* Any other fault of the scale comes on top.
 
-::: figure fig:wei-share-of-the-step {fig=f2-04-share-of-the-step width=0.8}
+::: figure fig:wei-share-of-the-step {fig=f2-04-share-of-the-step width=0.8 interactive=step-and-mass}
 How much of a mass the step hides, as one standard uncertainty in percent, for three scales. The mass is weighed by difference. Each mark on an axis is ten times the one before. The dot is the 5 g on a kitchen scale.
 :::
 
