@@ -39,11 +39,15 @@ Little solid and much solid in saturated water. The two boxes of water hold the 
 ::: misconception mis:sto-acid-changes-the-constant (Acid does not touch the constant)
 A shell dissolves in vinegar and not in water. So is the solubility product of calcite larger in vinegar?
 
-No, it is the same number. The acid takes carbonate ions out of the water, and the product of the free ions falls below the constant. So fewer ions come back than leave, and the stone goes on dissolving (@sec:sto-leak). At one temperature you can move the ions, and you cannot move $K_\mathrm{sp}$. The one move that changes it is warmth or cold.
+No, it is the same number. The acid takes carbonate ions out of the water, and the product of the free ions falls below the constant. So fewer ions come back than leave, and the stone goes on dissolving (@sec:sto-leak). At one temperature you can move the ions, and you cannot move $K_\mathrm{sp}$. To change it, you must change the temperature. @fig:sto-point-or-curve has both moves on the map of @fig:sto-hyperbola.
 :::
 
 ::: misconception mis:sto-hot-is-better (Hot water is not better for every solid)
 You want the crust out of a kettle. Does hot water help?
 
 It makes it worse. Sugar and most salts of the kitchen dissolve better in hot water, because they take up heat when they dissolve. Limestone gives off heat, and hot water also loses its carbon dioxide (@sec:sto-kettle). With the gas of outside air, water at 90 °C holds less than half of the limestone that it holds at 25 °C. The crust is there *because* the water was hot.
+:::
+
+::: figure fig:sto-point-or-curve {fig=p2-10-point-or-curve width=1}
+Water that is full of limestone in outside air at 25 °C (open dot). Left, an acid takes nine tenths of the free carbonate. The point falls below the curve, and the curve stays. Right, the same ions at 90 °C. The point stays, and the curve sinks below it. Computed with the constant of calcite of the U.S. Geological Survey [@ball1991]. In a real kettle the hydrogencarbonate also makes new carbonate, which lifts the point.
 :::

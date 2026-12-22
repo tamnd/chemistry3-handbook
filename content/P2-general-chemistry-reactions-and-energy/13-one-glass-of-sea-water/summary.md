@@ -20,7 +20,7 @@ This holds for surface water of the open sea. Near a river other bases may count
 $$ \Omega = \frac{[\ce{Ca^2+}]\,[\ce{CO3^2-}]}{K_\mathrm{sp}}. $$
 Near Hawaii $\Omega$ of aragonite is 3.4, under the air of 1800 it was 4.2 at 25 °C, and at 460 metres down it is 1. It speaks of a clean crystal and not of an animal.
 
-**What the ships found.** In 35 years the pH fell by $0.0019 \pm 0.0002$ a year, and the carbonate by a tenth. The error of a slope gets smaller with the length of the record, as $L^{-3/2}$. A short record says nothing.
+**What the ships found.** In 35 years the pH fell by $0.0019 \pm 0.0002$ a year, and the carbonate by a tenth. The error of a slope gets smaller with the length of the record, as $L^{-3/2}$. A record of two or five years cannot show the fall, and at Hawaii it took about eight.
 
 **How far, and how fast.** The sea takes most of the gas within centuries, lime on its floor takes more in thousands of years, and rock takes the rest in hundreds of thousands.
 
@@ -29,9 +29,11 @@ Near Hawaii $\Omega$ of aragonite is 3.4, under the air of 1800 it was 4.2 at 25
 | $S$ | salinity, close to the grams of salt in a kilogram | none |
 | $C_\mathrm{T}$ | total carbon | µmol/kg |
 | $A_\mathrm{T}$ | alkalinity | µmol/kg |
+| $B_\mathrm{T}$ | total boron, fixed by the salinity | µmol/kg |
 | $h$ | $[\ce{H+}]$, as a number in mol/kg | none |
 | $K_0$ | $[\ce{CO2}]$ for one atmosphere of the gas | mol/(kg atm) |
 | $K_1$, $K_2$, $K_\mathrm{B}$, $K_\mathrm{W}$ | constants of the two steps of carbon, of boric acid and of water, in sea water | none |
+| $K_\mathrm{sp}$ | solubility product of aragonite in sea water | none |
 | $\Omega$ | saturation of aragonite | none |
 
 The reactions of the chapter:

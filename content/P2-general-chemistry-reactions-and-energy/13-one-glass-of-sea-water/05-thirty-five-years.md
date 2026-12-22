@@ -8,7 +8,7 @@ Our curves of the last section come from a pencil and a table of constants. Did 
 
 In @sec:fas-order-is-a-slope we drew the line for which the squares of the distances add up to the least. The same recipe works here, with the year across and the pH up. @fig:sea-hot-ph has the line, and below it what the line leaves over.
 
-::: figure fig:sea-hot-ph {fig=p2-13-hot-ph width=1}
+::: figure fig:sea-hot-ph {fig=p2-13-hot-ph width=1 interactive=piece-of-the-record}
 Above: the pH of 339 trips and the best line. Below: how far each dot lies from the line. The band is one standard deviation wide on each side, 0.014. Data of [@dore2025].
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.65pt" height="207.6pt" viewBox="0 0 376.65 207.6">
 <!-- figure p1-14-heat-and-boiling from figs/P1/p1-14-heat-and-boiling.py, function heat_and_boiling; fig:sti-heat-and-boiling -->
-<metadata id="m3-figure">{"name": "p1-14-heat-and-boiling", "source": "figs/P1/p1-14-heat-and-boiling.py", "function": "heat_and_boiling", "labels": ["fig:sti-heat-and-boiling"], "sha256": "692ca12d4dc3bbe0b41677ba565c6cbd162766137f70f8ed322982ade75292ae", "kind": "graph", "alt": "A graph of the heat of boiling against the boiling point in kelvin. Most points lie close to a line through zero, from helium at 4 kelvin to nonane at 424 kelvin and 38 kilojoules per mole. Ammonia, methanol, ethanol and water lie above it. Hydrogen fluoride lies far below it."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-heat-and-boiling", "source": "figs/P1/p1-14-heat-and-boiling.py", "function": "heat_and_boiling", "labels": ["fig:sti-heat-and-boiling"], "sha256": "e55979188eee41b482ab55502a337195877285f1fe5660ec21fe3e022a596b3e", "kind": "graph", "alt": "A graph of the heat of boiling against the boiling point in kelvin. Most points lie close to a line through zero, from helium at 4 kelvin to nonane at 424 kelvin and 38 kilojoules per mole. Ammonia, methanol, ethanol and water lie above it. Hydrogen fluoride lies far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,55 @@
+# P2, chapter 13. The shares of the three forms of the carbon in sea water at the pH of the slider, as curves and as a hundred
+# particles. 25.75 °C and salinity 35.00, the mean water of the last ten trips to Station ALOHA, constants of dickson2007.
+# The still picture is figs/P2/p2-13-three-species-graph.py.
+inputs:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 4.0
+    max: 12.0
+    step: 0.01
+    start: 8.04
+readout:
+  - key: gas
+    label: {en: "Carbon dioxide", vi: "Cacbon đioxit"}
+    unit: "%"
+    digits: 1
+  - key: bi
+    label: {en: "Hydrogencarbonate", vi: "Hiđrocacbonat"}
+    unit: "%"
+    digits: 1
+  - key: carb
+    label: {en: "Carbonate", vi: "Cacbonat"}
+    unit: "%"
+    digits: 1
+  - key: charge
+    label: {en: "Minus charges for one carbon", vi: "Số điện tích âm trên một nguyên tử cacbon"}
+    unit: ""
+    digits: 2
+say:
+  gas:
+    en: "More than half of the carbon is dissolved gas. An acid would do this to the sea, but the air cannot."
+    vi: "Hơn một nửa lượng cacbon là khí hoà tan. Một axit có thể làm nước biển thành như thế, còn không khí thì không."
+  left:
+    en: "There are more protons than in the sea of today. They take the carbonate first, and only then does the gas appear."
+    vi: "Có nhiều proton hơn trong nước biển ngày nay. Chúng lấy cacbonat trước, sau đó khí mới xuất hiện."
+  today:
+    en: "The sea of the last 35 years. Nearly nine in ten are hydrogencarbonate, and the carbonate for the shells is about one in ten."
+    vi: "Nước biển trong 35 năm qua. Gần chín phần mười là hiđrocacbonat, và cacbonat để làm vỏ chỉ khoảng một phần mười."
+  right:
+    en: "There are fewer protons than in the sea of today, and more of the carbon is carbonate."
+    vi: "Có ít proton hơn trong nước biển ngày nay, và phần cacbonat lớn hơn."
+  base:
+    en: "More than half of the carbon that carries a charge is carbonate now."
+    vi: "Giờ đây hơn một nửa số ion chứa cacbon là cacbonat."
+# By another way: the ratios HCO3-/CO2 = 10^(pH - 5.841) and CO3^2-/HCO3- = 10^(pH - 8.954), and one share from the sum.
+checks:
+  - in: {ph: 5.0}
+    out: {gas: 87.39229492, bi: 12.60630363, carb: 0.001401447648, charge: 0.1260910653, say: gas}
+  - in: {ph: 7.0}
+    out: {gas: 6.416293117, bi: 92.55477191, carb: 1.028934977, charge: 0.9461264186, say: left}
+  - in: {ph: 8.04}
+    out: {gas: 0.5603923783, bi: 88.63532453, carb: 10.80428309, charge: 1.102438907, say: today}
+  - in: {ph: 8.5}
+    out: {gas: 0.1619380414, bi: 73.86921798, carb: 25.96884398, charge: 1.258069059, say: right}
+  - in: {ph: 10.0}
+    out: {gas: 0.000572119042, bi: 8.252794327, carb: 91.74663355, charge: 1.917460614, say: base}

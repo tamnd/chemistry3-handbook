@@ -20,7 +20,7 @@ How can one be sure? You cannot weigh a bottle of sea water and read its carbon 
 Why a certificate matters. Simulated: a sea that does not change, measured by a machine that drifts by 1.1 µmol/kg a year. Left without the shared water, right with it. The scatter is 3 µmol/kg, with a fixed seed.
 :::
 
-The ships of Hawaii use the shared water to check both of their counts [@dore2025]. Their file has a column for things that went wrong, and it is good reading. "Used temp and sal data from downcast before cable broke", it says on one trip. And on another: "Rosette lost; samples collected with Go-flo bottle on Kevlar line." The rosette is the ring that carries the bottles. It went to the bottom, and the crew took their sample anyway.
+The ships of Hawaii use the shared water to check both of their counts [@dore2025]. Their file has a column for things that went wrong, and it is good reading. "Used temp and sal data from downcast before cable broke", it says on one trip. And on another: "Rosette lost; samples collected with Go-flo bottle on Kevlar line." The rosette is the ring that carries the bottles. It was lost, and the crew took their sample anyway.
 
 They also tell what they did *not* do. The dye of the pH may be off, somebody had found, and one should add 0.0047 to each value. The authors name this correction, and say that they did not apply it. Now everybody who reads the file can decide. An error that is written down is half as bad.
 
@@ -30,7 +30,7 @@ Here is a question without an answer yet. On the map of @fig:sea-two-knobs the g
 
 The chemistry is that of this chapter, and nobody doubts it. The numbers are the first trouble. To bind 44 tonnes of $\ce{CO2}$ with lime you need at least 100 tonnes of $\ce{CaCO3}$, by the reaction of the lime in @sec:sea-three-reactions. In the sunlit sea it does not even dissolve. Rocks that do dissolve there do it slowly, unless one grinds them to dust, and this takes energy.
 
-The second trouble is life. The report of the IPCC of 2013 says that more alkalinity "could potentially counteract the effects of ocean acidification". It goes on that it could also change the living world of the sea, and it gives a low confidence to what is known about the effects [@ciais2013]. We have not looked up what people have learned since then. If you want to know, this is a good search for an evening. When you find a claim, ask it the questions of this chapter: how much rock, how far, how fast, and who measured it?
+The second trouble is life. The report of the IPCC of 2013 says that more alkalinity "could potentially counteract the effects of ocean acidification". It goes on that it could also change the living world of the sea. And how much carbon would the sea take up in this way? For the numbers on that the report has only low confidence [@ciais2013]. We have not looked up what people have learned since then. If you want to know, this is a good search for an evening. When you find a claim, ask it the questions of this chapter: how much rock, how far, how fast, and who measured it?
 
 ## Read on
 

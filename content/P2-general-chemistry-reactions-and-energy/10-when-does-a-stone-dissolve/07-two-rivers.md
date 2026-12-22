@@ -50,11 +50,11 @@ The saturation of calcite against the pH, for the calcium and the hydrogencarbon
 
 The two lines have the same slope and never meet. The pH moves a river along its line. Calcium and hydrogencarbonate choose the line. Where do these come from? From the rock under the rain. Water that has met limestone in its valley carries both. Water that ran over other rock and through old, washed-out soil has little of either.
 
-So the block lasts longer in the Mississippi. A water that is full of stone does not harm a stone.
+The Mississippi is nearly full, so each litre can take little more stone. The Amazon is nearly empty of it, and each litre can take far more. If the flow and the block are alike, we expect the block to last longer in the Mississippi. A water that is full of stone does not harm a stone.
 
 **What this lab tells.** The size of $\Omega$ is safe for the Amazon. No error that we can think of makes 0.0015 into 1.
 
-**What it does not tell.** For the Mississippi, 0.62 is close to 1, and there the small things count. We let the ions ignore each other. With the formula for the crowd the ratio falls to about 0.4. The river was not at 25 °C all year. The pH is a mean, and the mean of a year is not the water of any day. The table does not say either how long the bottle stood open before somebody read the pH, and you have seen what an open bucket does. So "a little below full" is as much as the numbers carry. And $\Omega$ says nothing about speed. How many years the block lasts, no line of this table tells you.
+**What it does not tell.** For the Mississippi, 0.62 is close to 1, and there the small things count. We let the ions ignore each other. With the formula for the crowd the ratio falls to about 0.4. The river was not at 25 °C all year. The pH is a mean, and the mean of a year is not the water of any day. The table does not say either how long the bottle stood open before somebody read the pH, and you have seen what an open bucket does. So "a little below full" is as much as the numbers carry. And $\Omega$ says how much room the water has, and nothing about speed. How many years the block lasts, no line of this table tells you.
 
 ## Change one thing
 

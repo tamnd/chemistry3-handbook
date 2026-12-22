@@ -1,0 +1,52 @@
+# P2, chapter 13. The line of least squares through one piece of the record of Station ALOHA, in yearly means of the pH. The dashed
+# line is that of all 35 years. The still picture is figs/P2/p2-13-hot-ph.py, with all 339 trips. A piece that would go past
+# 2023 is moved back until it fits.
+inputs:
+  - key: years
+    label: {en: "Length of the piece (years)", vi: "Độ dài của đoạn (năm)"}
+    min: 3
+    max: 35
+    step: 1
+    start: 35
+  - key: start
+    label: {en: "First year", vi: "Năm đầu"}
+    min: 1989
+    max: 2021
+    step: 1
+    start: 1989
+readout:
+  - key: slope
+    label: {en: "Slope of the pH", vi: "Độ dốc của pH"}
+    unit: "10⁻³ / year"
+    digits: 1
+  - key: error
+    label: {en: "Its standard error", vi: "Sai số chuẩn của độ dốc"}
+    unit: "10⁻³ / year"
+    digits: 1
+say:
+  all:
+    en: "All 35 years. Now make the piece short, move it along, and see what the line says."
+    vi: "Cả 35 năm. Bây giờ hãy chọn một đoạn ngắn, dời nó đi và xem đường thẳng nói gì."
+  rises:
+    en: "Somebody who knows only these years would say that the pH rises."
+    vi: "Ai chỉ biết những năm này sẽ nói rằng pH đang tăng."
+  unsure:
+    en: "The line falls, but by less than two of its errors. These years cannot decide."
+    vi: "Đường thẳng đi xuống, nhưng chưa bằng hai lần sai số của nó. Những năm này chưa đủ để kết luận."
+  falls:
+    en: "The line falls by more than two of its errors. Is it as steep as the dashed line?"
+    vi: "Đường thẳng đi xuống hơn hai lần sai số của nó. Nó có dốc bằng đường nét đứt không?"
+# By another way: linear_regression of the Python library, and the error from what is left over.
+checks:
+  - in: {start: 1989, years: 35}
+    out: {slope: -1.94352941176, error: 0.0783111159266, say: all}
+  - in: {start: 2001, years: 4}
+    out: {slope: 1.4, error: 0.991967741411, say: rises}
+  - in: {start: 1989, years: 8}
+    out: {slope: -1.95714285714, error: 0.709901225923, say: falls}
+  - in: {start: 2015, years: 9}
+    out: {slope: -3.81333333333, error: 0.564234744199, say: falls}
+  - in: {start: 1989, years: 6}
+    out: {slope: -0.92, error: 1.07863229094, say: unsure}
+  - in: {start: 2021, years: 3}
+    out: {slope: -9.45, error: 2.74241377865, say: falls}

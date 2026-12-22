@@ -6,17 +6,23 @@ title: A shell against the clock
 
 ## The question
 
-Section 4 says how much shell an acid can take. It does not say how fast. Nor does it say in what way the shell goes: quick at first and then slower, or at an even speed until it is gone?
+Section 4 says how much shell an acid can take. It does not say how fast. Nor does it say in what way the shell goes: quick at first and then slower, or at an even speed until it is gone? @fig:sto-two-guesses has both.
+
+::: figure fig:sto-two-guesses {fig=p2-10-two-guesses width=1}
+Two guesses for one piece of shell in much vinegar. The place at which half is gone tells them apart. These are shapes, not measurements.
+:::
 
 Write your guess before you start: a piece of shell in vinegar is half gone after ______ hours, because ______. And the shell in sparkling water loses ______ g.
 
-::: lab lab:sto-shell (Seven cups and a shell) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="egg 2 pieces, vinegar 100 mL 5 %, sparkling-water 100 mL, water, safety-glasses 2 pieces"}
-
-Start in the morning. You come back after 1, 2, 4, 8 and 24 hours, for a few minutes each time. @fig:sto-lab-setup shows what stands on the table.
+@fig:sto-lab-setup shows what stands on the table.
 
 ::: figure fig:sto-lab-setup {fig=p2-10-lab-setup width=1}
 Upper row: the eggs, the shell, the tools, and the two large cups. Lower row: five small cups with vinegar, one for each time, and the paper on which the pieces dry. No cup has a lid. Not to one scale.
 :::
+
+::: lab lab:sto-shell (Seven cups and a shell) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="egg 2 pieces, vinegar 100 mL 5 %, sparkling-water 100 mL, water, safety-glasses 2 pieces"}
+
+Start in the morning. You come back after 1, 2, 4, 8 and 24 hours, for a few minutes each time.
 
 ::: safety {ghs=none}
 
@@ -26,6 +32,7 @@ Upper row: the eggs, the shell, the tools, and the two large cups. Lower row: fi
 - **Work:** all cups stay open from the start to the end, because a gas comes out. Never close a cup or a bottle with shell and vinegar in it.
 - **Never mix with a cleaning product.** Vinegar with bleach makes a poisonous gas. You need the materials of the list and nothing else.
 - **Not for food.** The cups look like drinks and stand for a day and a night. So write "not for drinking" on each cup, and keep them where no small child and no pet can reach them, also at night. Nobody drinks from them. The peeled eggs can be eaten if they were cooled and stood in the fridge.
+- **The pocket scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after each weighing the scale goes where no small child can reach it. It does not stay on the table overnight. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth.
 - **Throw away:** the liquids go down the sink with water, one after the other. The shell goes into the bin.
 - **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
@@ -93,6 +100,6 @@ These are the causes that we expect, because no reader has sent a result yet.
 
 ## Change one thing
 
-- Pour the water off B each hour, five times, and take fresh sparkling water from the bottle. How much shell is gone now? The table of Section 5 gives you the most that you can expect.
+- Pour the water off B each hour, five times, and take fresh sparkling water from the bottle. How much shell is gone now? The table of Section 5 gives you the most that you can expect. You need 500 mL more of sparkling water for it.
 - Crush the shell of one vinegar cup to a powder. The end is the same. What happens to the time, and to the straight line?
-- Mix 10 mL of vinegar with 10 mL of water in a sixth cup. There is still enough acid. Does the shell need twice the time?
+- Mix 10 mL of vinegar with 10 mL of water in a sixth cup. There is still enough acid. Does the shell need twice the time? For this cup you need 10 mL more vinegar than the list has.

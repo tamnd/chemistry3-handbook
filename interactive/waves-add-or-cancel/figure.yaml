@@ -1,0 +1,54 @@
+# P1, chapter 12. One electron and two protons, d apart. The two waves are 1s waves of hydrogen, exp(-r/a0), and the molecular
+# orbital is their sum (sign +1) or their difference (sign -1), made smaller or larger so that it holds one electron. With
+# R = d/a0: overlap S = exp(-R)(1 + R + R^2/3). The cloud in the middle against that of two half clouds is
+# (1 + sign)^2 / (2 (1 + sign S)). The energy against H and H+ far apart is 1/R - (J + sign K)/(1 + sign S) hartree, with
+# J = 1/R - exp(-2R)(1 + 1/R) and K = exp(-R)(1 + R).
+inputs:
+  - key: d
+    label: {en: "Distance of the two nuclei (pm)", vi: "Khoảng cách hai hạt nhân (pm)"}
+    min: 60
+    max: 400
+    step: 2
+    start: 300
+  - key: sign
+    label: {en: "Second wave: +1 the same way up, −1 turned over", vi: "Sóng thứ hai: +1 cùng chiều, −1 lật ngược"}
+    min: -1
+    max: 1
+    step: 2
+    start: 1
+readout:
+  - key: middle
+    label: {en: "Cloud in the middle, against two half clouds", vi: "Đám mây ở chính giữa, so với hai nửa đám mây"}
+    unit: ""
+    digits: 2
+  - key: energy
+    label: {en: "Energy against atom and proton far apart", vi: "Năng lượng so với nguyên tử và proton ở xa nhau"}
+    unit: "eV"
+    digits: 2
+say:
+  far:
+    en: "Far apart, the sum and the difference cost the same. Bring the nuclei nearer."
+    vi: "Khi ở xa, tổng và hiệu có năng lượng như nhau. Hãy đưa hai hạt nhân lại gần."
+  bind:
+    en: "The waves add. The cloud fills the place between the nuclei, and the energy is below zero. Look for the lowest place."
+    vi: "Hai sóng cộng nhau. Đám mây lấp đầy khoảng giữa hai hạt nhân và năng lượng dưới không. Hãy tìm chỗ thấp nhất."
+  steep:
+    en: "Too near. The two protons push each other, and now even the sum costs energy."
+    vi: "Quá gần. Hai proton đẩy nhau, và bây giờ cả tổng cũng tốn năng lượng."
+  apart:
+    en: "The waves cancel in the middle. The energy is above zero at each distance, and there is no valley to find."
+    vi: "Hai sóng triệt tiêu ở chính giữa. Năng lượng trên không ở mọi khoảng cách, không có thung lũng nào."
+# The checks come from the secular form with the diagonal and the coupling energy, a second way to the same numbers.
+checks:
+  - in: {d: 300, sign: 1}
+    out: {middle: 1.88682566568, energy: -0.318816990276, say: far}
+  - in: {d: 200, sign: 1}
+    out: {middle: 1.64221452808, energy: -1.13583029716, say: bind}
+  - in: {d: 132, sign: 1}
+    out: {middle: 1.37020032835, energy: -1.76413895001, say: bind}
+  - in: {d: 70, sign: 1}
+    out: {middle: 1.1273066977, energy: 1.39676569753, say: steep}
+  - in: {d: 106, sign: -1}
+    out: {middle: 0, energy: 9.20002953846, say: apart}
+  - in: {d: 106, sign: 1}
+    out: {middle: 1.26134309324, energy: -1.46772701595, say: bind}

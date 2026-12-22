@@ -61,7 +61,7 @@ $$ \ce{B(OH)4- + H+ <=> B(OH)3 + H2O} $$
 
 Who has the carbon, all in all? @fig:sea-three-species-graph is the graph of @fig:pro-carbonate-fractions again, but this time for sea water.
 
-::: figure fig:sea-three-species-graph {fig=p2-13-three-species-graph width=1}
+::: figure fig:sea-three-species-graph {fig=p2-13-three-species-graph width=1 interactive=carbon-at-a-ph}
 The three forms of the carbon in sea water of 25.8 °C and salinity 35. The band is the pH that the surface near Hawaii had from 1988 to 2023. The thin dashed curves are for pure water at 25 °C.
 :::
 

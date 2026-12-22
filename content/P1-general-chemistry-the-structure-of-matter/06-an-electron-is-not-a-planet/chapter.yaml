@@ -2,6 +2,6 @@ title: An Electron Is Not a Planet
 budget: 34
 concepts: [electron-density, orbital, wave-function]
 figures: [p1-06-opening, p1-06-three-views-hydrogen, p1-06-one-dot-at-a-time, p1-06-nickel-beam, p1-06-wave-of-a-thing, p1-06-string-modes, p1-06-box-levels, p1-06-smaller-room-costs-more, p1-06-dye-colour-from-a-box, p1-06-why-no-collapse, p1-06-dots-make-a-cloud, p1-06-density-as-shade, p1-06-shells-of-an-onion, p1-06-density-times-shell, p1-06-chance-inside, p1-06-boundary-surface, p1-06-cloud-not-orbit]
-sims: []
+sims: [hydrogen-orbitals]
 data: []
 sources: [bach2013, born1954, broglie1929, davisson1927, lakehead2013, venugopalan2012]

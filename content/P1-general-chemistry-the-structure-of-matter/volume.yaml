@@ -12,6 +12,7 @@ phys3: []
 cas: [65, 78]
 units: SI
 lean_lib: P1
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
 chapters:
   - 01-who-has-seen-an-atom
   - 02-counting-by-weighing

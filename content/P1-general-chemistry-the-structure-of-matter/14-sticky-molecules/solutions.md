@@ -19,3 +19,19 @@ title: Solutions
 4. Lower. The molecule is rounder than the chain, so it touches its neighbours over a smaller surface.
 5. The pull acts only over a few tenths of a nanometre. A thick pad touches a rough wall at a few points. Thin hairs bend and bring many tips close to it.
 :::
+
+::: answer chk:poles-that-turn
+1. An eighth, because $2^3 = 8$. Two ions would keep half.
+2. There is no dipole-dipole force. The molecule is straight and its two polar bonds cancel. But there is a pull: the clouds lean, as between any two molecules.
+3. Between the boiling points of $\ce{Cl2}$ and $\ce{Br2}$, that is between $-34$ and $59$ °C. The number of electrons, 52, lies between 34 and 70, and size comes first. The small dipole adds little.
+4. Hotter molecules turn more freely. They spend less of their time in the good directions, so pushes cancel more of the pulls.
+5. The size. $\ce{CCl4}$ has 74 electrons and $\ce{CHCl3}$ has 58. The measured values are 76.7 and 61.2 °C, so $\ce{CCl4}$ boils higher.
+:::
+
+::: answer chk:the-hydrogen-bond
+1. In $\ce{CH3OH}$ and $\ce{N2H4}$. In $\ce{CH3F}$ all hydrogens sit on carbon. In $\ce{(CH3)3N}$ too, so the lone pair of the nitrogen has nothing to take. $\ce{H2S}$ has no N, O or F.
+2. Yes. The water gives a hydrogen to a lone pair on the oxygen of the ether. In the drawing O, H and the oxygen of the ether stand in one line.
+3. Methanol has two lone pairs but only one hydrogen on oxygen. So a crowd of it makes one hydrogen bond for each molecule, and water makes two. This is worth more than the larger cloud of methanol.
+4. Melting costs 6.01 kJ/mol, and to take the molecules apart costs 51.06 kJ/mol in all. So only about 12 percent of the pull is gone when the ice has melted.
+5. Methane and the three heavier hydrides have the same kind of pull, only the clouds that lean, so one line fits all four. Ammonia has hydrogen bonds as well, and the three heavier hydrides of its group do not have them in this strength.
+:::

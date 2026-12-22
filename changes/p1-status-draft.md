@@ -1,0 +1,1 @@
+- Changed: `volume.yaml` of P1 says `status: draft`. Each chapter of the volume has its folder now, and not every chapter is complete.
