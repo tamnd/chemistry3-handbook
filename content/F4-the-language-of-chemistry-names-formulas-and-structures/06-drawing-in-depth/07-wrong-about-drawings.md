@@ -23,7 +23,7 @@ You must turn a drawing with wedges into a cross, and a box with clay stands on 
 
 Most people leave the box closed. They think that a model is for those who cannot do it without. Two papers looked at this. In the first, students of organic chemistry went from one kind of drawing to another, some with a model at hand and some without one. Those who used the model did better [@stull2012]. In the second, most students did not take the model by themselves. When they were asked to lay their drawing next to the model and to compare the two, their drawings improved [@padalkar2015]. (Of both we read the abstract only.)
 
-So build the first ones. Four toothpicks in a ball of clay are enough for this whole chapter, and in @sec:dep-sheet you see how to lay the sheet of paper through them. And use the model at the right moment: first draw, and then let the model test your drawing.
+So build the first ones. Four toothpicks in a ball of clay are enough for this whole chapter, and in @sec:dep-sheet you see how to lay the sheet of paper through them. Toothpicks are sharp: wear safety glasses, put a ball of clay on each point before you look along it, and build when no small child is in the room. And use the model at the right moment: first draw, and then let the model test your drawing.
 :::
 
 ::: misconception mis:dep-turn (Turning the paper is free for some drawings only)

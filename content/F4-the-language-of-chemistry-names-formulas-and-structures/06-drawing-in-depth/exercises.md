@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. Take 1.53 Å for a bond between two carbons and 109.47° for the angle, as in the text. A ball of clay with four toothpicks helps with the first six problems.
+One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. Take 1.53 Å for a bond between two carbons and 109.47° for the angle, as in the text. A ball of clay with four toothpicks helps with the first six problems. Wear safety glasses when you build it, put a ball on each point, and keep it away from small children.
 
 ## First steps
 

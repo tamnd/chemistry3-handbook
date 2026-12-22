@@ -255,7 +255,7 @@ Call the groups A, B, C and D and do the steps of @ex:dep-quarter-turn with them
 1. The groups A, B, C and D stand at the top, right, bottom and left. After a quarter turn with the clock the order is D, A, B, C. Exchange D and A, then D and B, then D and C, and you have A, B, C, D again. The letters can stand for any four groups, so a quarter turn always takes three exchanges in this way. Three is odd, and by @der:dep-exchange the turned cross is the mirror image.
 
    Suppose that somebody finds a way with an even number. Then by the same derivation the turned cross would stand for the molecule itself. It would be the molecule and its mirror image at once. With four different groups these two are different, as the clay models have shown. So there is no even way.
-2. Turning over exchanges left and right, one exchange. Together with the quarter turn that makes four, an even number. The cross shows the same molecule as at the start. Two wrong moves can make a right one, and you can test it with a cross of toothpicks.
+2. Turning over exchanges left and right, one exchange. Together with the quarter turn that makes four, an even number. The cross shows the same molecule as at the start. Two wrong moves can make a right one, and you can test it with a cross of paper strips.
 3. Three quarters with the clock is one quarter against the clock. The result is the mirror image. The count says the same: a half turn and a quarter turn are $2 + 3 = 5$ exchanges.
 :::
 
