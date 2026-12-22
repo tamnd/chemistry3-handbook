@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="200.38pt" viewBox="0 0 357.18 200.38">
 <!-- figure p2-13-hawaii-windows from figs/P2/p2-13-hawaii-windows.py, function hawaii_windows; fig:sea-hawaii-windows -->
-<metadata id="m3-figure">{"name": "p2-13-hawaii-windows", "source": "figs/P2/p2-13-hawaii-windows.py", "function": "hawaii_windows", "labels": ["fig:sea-hawaii-windows"], "sha256": "99e7b512a083c415865c2d4389e8d997919d14c34561e8d075ac43c1390f406a", "kind": "graph", "alt": "A graph with the length of a piece of the record across, from 2 to 20 years, and the slope of the pH up. For 2 years the dots spread from minus 0.014 to plus 0.011. They close in like a funnel, and from 8 years on all lie below zero, near minus 0.002."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-hawaii-windows", "source": "figs/P2/p2-13-hawaii-windows.py", "function": "hawaii_windows", "labels": ["fig:sea-hawaii-windows"], "sha256": "97011e861222c9de86b21845e3aeb983b1e4a249ad2548540d32764846fc2d89", "kind": "graph", "alt": "A graph with the length of a piece of the record across, from 2 to 20 years, and the slope of the pH up. For 2 years the dots spread from minus 0.014 to plus 0.011. They close in like a funnel. From 6 years on all lie below zero, and at 20 years all lie near minus 0.002."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -46,4 +46,4 @@ Acid rain is real, and it does harm to lakes. So how do we know that it is not t
 Two ways to lower the pH of the water of the first ten trips by 0.073, at a fixed temperature and salinity 35. The orange dot is the water that the ships found on the last ten trips.
 :::
 
-An acid would have to take away 49 µmol of alkalinity from each kilogram. The ships found that the alkalinity stayed within 1, and that the total carbon went up by 39. So it was the gas, with a little help from the warmer water. This is the good thing about two numbers. With the pH as the only number nobody could rule out the answer of the 61.
+An acid would have to take away 49 µmol of alkalinity from each kilogram. The ships found that the alkalinity stayed within 1, and that the total carbon went up by 39. In the open sea an acid would even drive gas out into the air, and the total carbon would go down. So it was the gas, with a little help from the warmer water. This is the good thing about two numbers. With the pH as the only number nobody could rule out the answer of the 61.

@@ -29,10 +29,10 @@ The second table sorts all 339 trips by the month. The third column says how far
 | --- | --- | --- | --- | --- | --- |
 | January | 24.0 | +13 | July | 25.8 | −10 |
 | February | 23.5 | +14 | August | 26.2 | −13 |
-| March | 23.6 | +14 | September | 26.6 | −17 |
+| March | 23.6 | +14 | September | 26.7 | −17 |
 | April | 23.7 | +12 | October | 26.3 | −10 |
-| May | 24.4 | +1 | November | 25.6 | −1 |
-| June | 25.4 | −5 | December | 24.7 | +4 |
+| May | 24.4 | +1 | November | 25.7 | −1 |
+| June | 25.4 | −5 | December | 24.8 | +4 |
 
 **Your work.**
 
@@ -58,13 +58,13 @@ Do your own work first. The program of the figure and a second one found the num
 
 **The columns.** The gas grew by the factor $401.8/331.6 = 1.21$. This is no small step, so take the percentage many times: the carbonate shrinks by the factor $1.21^{-0.62} = 0.89$. From 3.77 you get 3.35. The table says 3.44. The difference has the right sign. The water of 2022 was 0.35 °C warmer than that of 1989, and at the same gas pressure warm water holds more carbonate, because it holds less gas. This gives 0.04, half of what is missing. The rest is within the ups and downs of a single year, as you see in the column.
 
-**Short records.** From 2016 to 2022 the pH fell by 0.028. From 1989 to 1995 it fell by 0.003. That is nine times less, in the same sea. @fig:sea-hawaii-windows does this step with every piece that one can cut out of the record.
+**Short records.** From 2016 to 2022 the pH fell by 0.028. From 1989 to 1995 it fell by 0.003, and from 1998 to 2004 by the same. That is nine times less, in the same sea. The second of these two pieces ends with the three years of our first speaker. @fig:sea-hawaii-windows does this step with every piece that one can cut out of the record.
 
 ::: figure fig:sea-hawaii-windows {fig=p2-13-hawaii-windows width=1}
 Each dot is the slope of the pH in one piece of the record, computed from yearly means. On the left the pieces are two years long, on the right twenty. Dots above the thick line would say that the pH rises.
 :::
 
-Look at it from the left to the right. Pieces of two years are worth nothing: 16 of 34 say that the pH rises. With five years 3 of 31 still do. From eight years on, no piece does. This is what @ex:sea-ph promised, when it asked how soon the first crew could know. The sea did not change its mind in between. The short records could not see.
+Look at it from the left to the right. Pieces of two years are worth nothing: 16 of 34 say that the pH rises. With five years 3 of 31 still do. From six years on, no piece does. But the flattest piece of six years hardly falls at all, and nobody would build on it. @ex:sea-ph asked for more, a fall that is three times its error, and for that it wanted about eight years. The sea did not change its mind in between. The short records could not see.
 
 **The seasons.** The slope is $-0.010$ for one degree. A closed bottle of this water would lose 0.015. The sea is no closed bottle, and @sec:sea-seasons told you what goes in and out.
 
