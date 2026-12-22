@@ -32,7 +32,11 @@ The **electronegativity** $\chi$ of an element is a number that says how strongl
 The two recipes share nothing, and for sodium they still come out close to each other.
 :::
 
-Try HI with the same recipe and it does badly. The surplus of 4.7 kJ/mol gives a difference of 0.22, and the table has 0.46. For small surpluses the method is weak, because it takes a small difference of large numbers, and "the mean of two pure bonds" was a guess from the start.
+@fig:pul-surplus-to-scale does the first recipe for all four bonds. For HI it does badly. The surplus of 4.7 kJ/mol gives a difference of 0.22, and the table has 0.46. For small surpluses the method is weak, because it takes a small difference of large numbers, and "the mean of two pure bonds" was a guess from the start.
+
+::: figure fig:pul-surplus-to-scale {fig=p1-08-surplus-to-scale width=1}
+From hydrogen at 2.20, each arrow goes as far as the root of the surplus of one bond. The brown marks are the values of the table [@pubchem2026], which come from many bonds.
+:::
 
 ## The table and its two scales {#sec:pul-two-scales}
 
