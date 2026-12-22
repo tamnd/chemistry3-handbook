@@ -1,0 +1,6 @@
+title: Vectors
+budget: 44
+concepts: [scalar-product]
+figures: [f1-08-crystal-file, f1-08-ice-cell, f1-08-coordinates, f1-08-same-arrow, f1-08-tip-to-tail, f1-08-components, f1-08-dipoles-co2-water, f1-08-dichlorobenzenes, f1-08-water-three-views, f1-08-pythagoras-twice, f1-08-law-of-cosines, f1-08-dot-as-shadow, f1-08-sign-of-dot, f1-08-tail-to-tail, f1-08-tetrahedron-in-cube, f1-08-four-arrows-zero]
+data: [cod-1538173-ice]
+sources: [goto1990, cccbdb2022, nistgeometry2022, nelson1967]
