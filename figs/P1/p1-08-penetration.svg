@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.65pt" height="166.05pt" viewBox="0 0 377.65 166.05">
 <!-- figure p1-08-penetration from figs/P1/p1-08-penetration.py, function penetration; fig:pul-penetration -->
-<metadata id="m3-figure">{"name": "p1-08-penetration", "source": "figs/P1/p1-08-penetration.py", "function": "penetration", "labels": ["fig:pul-penetration"], "sha256": "3cbfa89a8907d40b34524c4ab76ca0ead589823168fdf8b8f33dc39c84b51dcc", "kind": "graph", "alt": "Two curves of the chance to find an electron against its distance from the nucleus, from 0 to 700 pm. The 2p curve has one hill at 210 pm. The 2s curve has its large hill farther out, at 277 pm, and a small hill at 40 pm, inside the shaded inner shell that ends at 52 pm."}</metadata>
+<metadata id="m3-figure">{"name": "p1-08-penetration", "source": "figs/P1/p1-08-penetration.py", "function": "penetration", "labels": ["fig:pul-penetration"], "sha256": "2e9222760496955c1125ef87c2f8da5f5d41cf71b0b3db07d138eb96e7eaad14", "kind": "graph", "alt": "Two curves of the chance to find an electron against its distance from the nucleus, from 0 to 700 pm. The 2p curve has one hill at 210 pm. The 2s curve has its large hill farther out, at 277 pm, and a small hill at 40 pm, inside the shaded inner shell that ends at 52 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

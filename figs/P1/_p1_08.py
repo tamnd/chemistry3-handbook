@@ -64,3 +64,19 @@ def nucleus(c, x, y, z, r=0.42):
 def electron(c, x, y, r=0.16):
     c.circle((x, y), r, fill=PULL, color="none", width=0)
     c.segment((x - 0.55 * r, y), (x + 0.55 * r, y), color="white", width=0.7)
+
+
+# pm: covalent radii of Cordero and co-authors 2008 (10.1039/B801115J), read in the element pages of PubChem on 2026-12-22.
+RADIUS = {"H": 31, "He": 28, "Li": 128, "Be": 96, "B": 84, "C": 76, "N": 71, "O": 66, "F": 57, "Ne": 58, "Na": 166, "Mg": 141,
+          "Al": 121, "Si": 111, "P": 107, "S": 105, "Cl": 102, "Ar": 106, "K": 203, "Ca": 176, "Ga": 122, "Ge": 120, "As": 119,
+          "Se": 120, "Br": 120, "Kr": 116, "Rb": 220, "In": 142}
+# pm: ions, from the edges of crystals (NBS Circular 539, volumes I and II) with one agreement, 133 pm for F- (140 pm for O2-).
+EDGE = {"NaF": 463.44, "KF": 534.7, "KCl": 629.31, "NaCl": 564.02, "MgO": 421.3}
+ION = {"F": 133.0, "O": 140.0}
+ION["Na"] = EDGE["NaF"] / 2 - ION["F"]
+ION["K"] = EDGE["KF"] / 2 - ION["F"]
+ION["Cl"] = EDGE["KCl"] / 2 - ION["K"]
+ION["Mg"] = EDGE["MgO"] / 2 - ION["O"]
+assert {s: round(r) for s, r in ION.items()} == {"F": 133, "O": 140, "Na": 99, "K": 134, "Cl": 180, "Mg": 71}
+assert round(ION["Na"] + ION["Cl"]) == 279 and round(EDGE["NaCl"] / 2) == 282
+METAL = {"Na": 186, "K": 227}          # pm: half the distance of neighbours in the metal, element pages of PubChem

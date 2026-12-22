@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.18pt" height="135.73pt" viewBox="0 0 365.18 135.73">
 <!-- figure p1-08-pull-minus-shield from figs/P1/p1-08-pull-minus-shield.py, function pull_minus_shield; fig:pul-pull-minus-shield -->
-<metadata id="m3-figure">{"name": "p1-08-pull-minus-shield", "source": "figs/P1/p1-08-pull-minus-shield.py", "function": "pull_minus_shield", "labels": ["fig:pul-pull-minus-shield"], "sha256": "68882ae86c498b0122b0a2f7b0d3d16834fe37783660c3d85d2500e738ecb4d6", "kind": "drawing", "alt": "A sodium atom. A nucleus with 11 plus stands in a small cloud of ten electrons. One electron sits far outside. Three arrows to scale start at it: a long one to the nucleus, the pull of 11 protons, a slightly shorter one away from the nucleus, the push of the ten electrons, and a short one to the nucleus, the rest, 1.8."}</metadata>
+<metadata id="m3-figure">{"name": "p1-08-pull-minus-shield", "source": "figs/P1/p1-08-pull-minus-shield.py", "function": "pull_minus_shield", "labels": ["fig:pul-pull-minus-shield"], "sha256": "599e17782d699806891eef8b798eee3135b922b635d192e67719e7146daa76fe", "kind": "drawing", "alt": "A sodium atom. A nucleus with 11 plus stands in a small cloud of ten electrons. One electron sits far outside. Three arrows to scale start at it: a long one to the nucleus, the pull of 11 protons, a slightly shorter one away from the nucleus, the push of the ten electrons, and a short one to the nucleus, the rest, 1.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.28pt" height="176.42pt" viewBox="0 0 373.28 176.42">
 <!-- figure p1-08-shield-slider from figs/P1/p1-08-shield-slider.py, function shield_slider; fig:pul-shield-slider -->
-<metadata id="m3-figure">{"name": "p1-08-shield-slider", "source": "figs/P1/p1-08-shield-slider.py", "function": "shield_slider", "labels": ["fig:pul-shield-slider"], "sha256": "a94a8e079977696852ce5ff497d5523e8d647885d69552c6b826779d1a58aab6", "kind": "drawing", "alt": "Sodium and magnesium as shells around a nucleus, with the numbers of electrons 2, 8, 1 and 2, 8, 2. An arrow from the outer electron to the nucleus shows what is left of the pull: 2.20 for sodium and 2.85 for magnesium. Below each atom a row of 11 or 12 boxes, one for each proton, is coloured as hidden or left."}</metadata>
+<metadata id="m3-figure">{"name": "p1-08-shield-slider", "source": "figs/P1/p1-08-shield-slider.py", "function": "shield_slider", "labels": ["fig:pul-shield-slider"], "sha256": "fb14b2cc5bdd7ec95a1f4220d2143a62eb4025e7f9287cdb187083067d8ffd77", "kind": "drawing", "alt": "Sodium and magnesium as shells around a nucleus, with the numbers of electrons 2, 8, 1 and 2, 8, 2. An arrow from the outer electron to the nucleus shows what is left of the pull: 2.20 for sodium and 2.85 for magnesium. Below each atom a row of 11 or 12 boxes, one for each proton, is coloured as hidden or left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
