@@ -43,3 +43,18 @@ title: Solutions
 4. It has more oxygen for its weight than ethanol, so expect less heat. $\Delta H^\circ = -393.51 - 2 \times 285.83 + 238.66 = -726.51$ kJ/mol, and with 32.04 g/mol this is 22.7 kJ/g, between ethanol and wood.
 5. The student took reactants minus products. The sign gives it away: a flame is exothermic, so $\Delta H^\circ$ must be negative.
 :::
+
+::: answer chk:bonds
+1. The atoms of one $\ce{HCl}$ stand at $217.97 + 121.68$, and the molecule at $-92.31$, so its bond costs 431.96 kJ/mol. The bonds of $\ce{H2}$ and $\ce{Cl2}$ cost 435.94 and 243.36 kJ/mol. Then $\Delta H^\circ = 435.94 + 243.36 - 2 \times 431.96 = -184.62$ kJ/mol, which is twice $-92.31$.
+2. Strong bonds mean that much was paid out when they formed. So $\ce{CO2}$ stands low, and you must put much energy in to get it up again. That is why it does not burn.
+3. $\ce{C8H18(l) + 12.5 O2(g) -> 8CO2(g) + 9H2O(g)}$ uses 12.5 mol of oxygen, and the rule gives $12.5 \times 418 = 5225$ kJ. The sum over the elements gives $-8 \times 393.51 - 9 \times 241.82 + 250.0 = -5074.5$ kJ. The rule is 3 percent too high.
+4. Colder. The way from the crystal with water to the solution goes up by 65.6 kJ/mol. Dry soda goes down by 26.7 kJ/mol, so it makes the water warmer.
+5. Two hydrogen atoms and one oxygen atom would then go in and not come out. The sum for H would be $-2$ and not zero, and the heights of these atoms would stay in the result. The number would depend on the zero that you choose, so it would mean nothing.
+:::
+
+::: answer chk:sounds-right
+1. It is right that a reaction of ATP with water gives heat, and that a bond breaks in it. Add that the break costs energy. The heat is what is left when the new bonds and the water around the new ions have paid for it.
+2. In both parts heat goes out of the water into the freezer, so $q < 0$. Here heat crosses the border because the air is colder. In the cold pack no heat had left when the thermometer fell.
+3. $100 \times 4.18 \times 13 = 5430$ J. That is 65 small squares: more heat than A and less than B.
+4. The equation is the reverse of the formation of water, so the sign turns: $+285.83$ kJ/mol. A quick test: if splitting water gave heat, water would be a fuel.
+:::

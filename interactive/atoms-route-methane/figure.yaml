@@ -1,0 +1,58 @@
+# P2, chapter 3. One mole of a gas burns, over single atoms, step by step. The heights are the values of formation of NBS
+# Technical Note 270 (thermo/nbs270.yaml), in kJ/mol: C(g) 716.68, H(g) 217.97, O(g) 249.17. The still picture is
+# figs/P2/p2-03-atoms-route-methane.py.
+inputs:
+  - key: fuel
+    label: {en: "Gas: 1 methane, 2 ethane, 3 ethene, 4 ethyne, 5 hydrogen, 6 carbon monoxide", vi: "Khí: 1 methane, 2 ethane, 3 ethene, 4 ethyne, 5 hydrogen, 6 carbon monoxide"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "Steps done", vi: "Số bước đã đi"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+readout:
+  - key: up
+    label: {en: "Cost of the old bonds so far", vi: "Chi phí cho liên kết cũ đến lúc này"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: down
+    label: {en: "Pay of the new bonds so far", vi: "Phần thu từ liên kết mới đến lúc này"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: here
+    label: {en: "Height above the start", vi: "Độ cao so với điểm đầu"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  start:
+    en: "The fuel and the oxygen, whole. Go one step on, and the fuel comes apart."
+    vi: "Nhiên liệu và oxygen còn nguyên. Đi tiếp một bước, nhiên liệu sẽ bị tách ra."
+  up:
+    en: "You only pay here. No bond gives energy when it breaks."
+    vi: "Ở đây chỉ có trả. Không liên kết nào cho năng lượng khi bị phá vỡ."
+  top:
+    en: "All single atoms. This is the most that you ever pay."
+    vi: "Tất cả là nguyên tử rời. Đây là mức chi phí cao nhất."
+  down:
+    en: "The first new bonds. Each of them pays."
+    vi: "Những liên kết mới đầu tiên. Mỗi liên kết đều trả lại năng lượng."
+  end:
+    en: "The end lies below the start. The difference is the heat of the flame, with water as vapour."
+    vi: "Điểm cuối nằm dưới điểm đầu. Hiệu số là nhiệt của ngọn lửa, với nước ở thể hơi."
+checks:
+  - in: {fuel: 1, step: 4}
+    out: {up: 2660.05, down: 3462.39, here: -802.34, say: end}
+  - in: {fuel: 1, step: 2}
+    out: {up: 2660.05, down: 0, here: 2660.05, say: top}
+  - in: {fuel: 5, step: 4}
+    out: {up: 685.11, down: 926.93, here: -241.82, say: end}
+  - in: {fuel: 6, step: 3}
+    out: {up: 1325.54, down: 1608.53, here: -282.99, say: end}
+  - in: {fuel: 4, step: 1}
+    out: {up: 1642.57, down: 0, here: 1642.57, say: up}
+  - in: {fuel: 3, step: 0}
+    out: {up: 0, down: 0, here: 0, say: start}
