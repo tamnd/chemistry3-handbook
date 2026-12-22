@@ -396,7 +396,7 @@ One or two sentences on the substance.
 
 ### Values from a thermodynamic table
 
-A table is a file `thermo/<name>.yaml` from one source, with the enthalpy of formation, the Gibbs energy of formation, the entropy and the heat capacity of each species. In an `example` or an `estimate` block, `chb` reads the last balanced equation, computes the values of the reaction from the table, and compares them with the printed ones (N006). The circle is the mark of such a value.
+A table is a file `thermo/<name>.yaml` from one source, with the enthalpy of formation, the Gibbs energy of formation, the entropy and the heat capacity of each species. In an `example` or an `estimate` block, `chb` reads the last balanced equation, computes the values of the reaction from the table, and compares them with the printed ones (N006). A value that it cannot compute is N007. The circle is the mark of such a value.
 
 ```markdown
 ::: example ex:lime (The burning of lime) {assume="constant-H-S"}
@@ -407,7 +407,7 @@ $\Delta_\mathrm{r} G^\circ = \Delta_\mathrm{r} H^\circ - T \Delta_\mathrm{r} S^\
 
 - **Each species has its state,** because the values of water and of steam are not the same.
 - **Another temperature needs an assumption,** `constant-H-S` or `constant-Cp`, and the book prints it at the end of the block.
-- **A volume uses one table,** so that no sum mixes two sources.
+- **A volume uses one table,** so that no sum mixes two sources. When `thermo/` has more than one, `thermo: codata` in `volume.yaml` names the table. A fault in a table is N008.
 - **`chb` does not see** a value in the prose, in a table or in a figure, and it does not know of a change of phase between the two temperatures.
 
 The handbook has no table yet: the first one comes with the first volume that needs it. `docs/thermo.md` of tamnd/chemistry3-agent has the form of the file and all the symbols.
