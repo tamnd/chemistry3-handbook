@@ -109,6 +109,14 @@ The five glasses of @ex:fas-order-iodine: $x$ is the logarithm of the amount of 
 
 Look at the first number of the table. With three points $t_{95}$ is 12.7. A line through three points nearly always looks good, and it tells you nearly nothing about its own quality.
 
+::: simulation sim:fit-fitline (The clock on a thousand days) {sim=fitline}
+The program plays the days of @fig:fit-many-lines and gives you the choice of the points. Without any change it takes the five amounts of the clock. On each day it finds the slope and its $u_B$ from the residuals, as you would, and it counts how often the true slope lies inside.
+
+- A day with five points: how often does $\pm u_B$ hold the true slope? For a bell it would be 68 times in 100. Where do the missing ones go?
+- Now you may keep only three of the five amounts. Leave out two in the middle with `-x 42,83,167`, or the two ends with `-x 56,83,111`. Look at the arrows in @fig:fit-votes-of-the-points and guess how much each choice costs you. Then run both.
+- You have ten points for a line from 1 to 10. Find places for them that make the scatter of the slopes as small as you can, for example with `-x 1,2,3,4,5,6,7,8,9,10` as a start. Would you also trust these places in a laboratory?
+:::
+
 ## The sheet knows it too {#sec:fit-linest}
 
 `SLOPE` gives the slope and keeps silent about its uncertainty. Ask `LINEST(B1:B5, A1:A5, TRUE, TRUE)`, and you get a block of ten numbers without any names. @fig:fit-sheet-linest gives the names. (In some programs you have to mark two columns and five rows first and finish with Ctrl, Shift and Enter.)
