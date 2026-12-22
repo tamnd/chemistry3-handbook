@@ -38,7 +38,7 @@ The next picture looks nearly the same, and it is easy to mix the two. Look for 
 
 The gas cylinder stands for pressure. The gas inside may be nitrogen, which is most of the air you breathe, and the bottle can still burst when it gets hot: "Contains gas under pressure; may explode if heated".
 
-A spray can is under pressure too, and here is a small trap. Its label has no gas cylinder. The rules put spray cans into a group of their own, and they get the flame and a sentence: "Pressurised container: May burst if heated" [@clp2026, Annex I, 2.3]. @fig:lbl-bottle-under-pressure shows why heat matters. In many cans the gas that pushes is partly a liquid. When the can gets warmer, more of this liquid evaporates, and the pressure grows much faster than it would with gas alone. So the label says that the can must not get hotter than 50 °C. A closed car in the sun and a shelf over a stove are bad places for it.
+A spray can is under pressure too, and here is a small trap. Its label has no gas cylinder. The rules put spray cans into a group of their own, and they get the flame and a sentence: "Pressurised container: May burst if heated" [@clp2026, Annex I, 2.3]. @fig:lbl-bottle-under-pressure shows why heat matters. In many cans the gas that pushes is partly a liquid. When the can gets warmer, more of this liquid evaporates, and the pressure grows much faster than it would with only gas inside. So the label says that the can must not get hotter than 50 °C. A closed car in the sun and a shelf over a stove are bad places for it.
 
 ::: figure fig:lbl-bottle-under-pressure {fig=f2-02-bottle-under-pressure width=1}
 (a) The sign for gas under pressure. (b) and (c) A spray can, cut open in the drawing, at two temperatures. The dots are the vapour, and the arrows are the push on the wall. The numbers of dots are chosen and not computed.
@@ -48,7 +48,7 @@ One picture of the upper row is left, the exploding bomb. It stands for things t
 
 ## The body {#sec:lbl-the-body}
 
-Look closely at the sign for corrosion, which means that something is eaten away. There are two small scenes in it, as @fig:lbl-metal-and-skin shows. So the picture alone leaves a question open. Does this liquid eat metal, or does it eat you? The sentence on the label has the answer, and it can be both.
+Look closely at the sign for corrosion, which means that something is eaten away. There are two small scenes in it, as @fig:lbl-metal-and-skin shows. So the picture leaves a question open. Does this liquid eat metal, or does it eat you? The sentence on the label has the answer, and it can be both.
 
 ::: figure fig:lbl-metal-and-skin {fig=f2-02-metal-and-skin width=1}
 The corrosion sign has a bar of metal on the left and a hand on the right. The sentences are those of the labels. The eye is not in the picture, although the sign stands for damage to the eye too.

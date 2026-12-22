@@ -14,7 +14,7 @@ A **signal word** is the one word on a label for how severe the hazard is. There
 
 Liquids that burn show how the line is drawn. If the flash point lies below 23 °C, the word is Danger, because the vapour can catch fire in an ordinary room. From 23 °C to 60 °C the word is Warning [@clp2026, Annex I, 2.6].
 
-What if a bottle has two hazards, and one asks for Warning and the other for Danger? Then the stronger word wins and stands alone. Undiluted acetic acid is such a case. Its flash point is 39 °C, so the fire alone would give Warning. It says Danger because of your skin.
+What if a bottle has two hazards, and one asks for Warning and the other for Danger? Then the stronger word wins, and the other one is left out. Undiluted acetic acid is such a case. Its flash point is 39 °C, so the fire by itself would give Warning. It says Danger because of your skin.
 
 Now look at the two bottles from the beginning, in @fig:lbl-danger-or-warning. Is dichloromethane the milder one?
 
@@ -55,7 +55,7 @@ These sentences turn up again and again:
 
 Read them once more, slowly, and listen to the verbs. "Causes" is not "may cause". "Irritation" is about something that hurts and heals, and "damage" to an eye can be for life. Somebody chose these words with care.
 
-A sentence that begins with EUH belongs to the European Union alone. One of them is worth meeting early, because it stands on bleach of a certain strength: "Contact with acids liberates toxic gas". That gas is chlorine. It is the reason for a rule in every home: bleach never meets another cleaner, above all not an acid or ammonia.
+A sentence that begins with EUH is used only in the European Union. One of them is worth meeting early, because it stands on bleach of a certain strength: "Contact with acids liberates toxic gas". That gas is chlorine. It is the reason for a rule in every home: bleach never meets another cleaner, above all not an acid or ammonia.
 
 ## What you do about it {#sec:lbl-what-you-do}
 
@@ -84,14 +84,15 @@ Now take the codes by their family. H272 is a 2: "May intensify fire; oxidiser".
 
 H314 is a 3: "Causes severe skin burns and eye damage". That is goggles and gloves, before the lid comes off, and also while cleaning up.
 
+<!-- chb:allow W002, W006 the fixed wording of the law -->
 H410 is a 4: "Very toxic to aquatic life with long lasting effects". Nothing goes into the sink, not even the water from the first rinse of the glass.
 
-Three codes gave three places to think of: the shelf, your hands and eyes, and the end of the work. The pictures alone would have told you the kinds, but not one of the actions.
+Three codes gave three places to think of: the shelf, your hands and eyes, and the end of the work. From the pictures you would know the kinds, but not one of the actions.
 :::
 
 ## The strength belongs to the name {#sec:lbl-strength}
 
-Back to the two bottles of the beginning. If you add water to acetic acid, where does the Danger go? Does it fade slowly?
+Back to the two bottles of the beginning. Between the acid in the one and the vinegar in the other there is only water. Where does the Danger go? Does it fade slowly, with each bit of water?
 
 A label cannot fade. It has classes, and a class has a border. For acetic acid the borders stand in the list as mass fractions [@clp2026, Annex VI, 607-002-00-6]:
 

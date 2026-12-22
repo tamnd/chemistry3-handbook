@@ -8,7 +8,7 @@ title: Answers and solutions
 1. A: the flame. B: the skull. C: the flame over a circle. D: the exclamation mark.
 2. The label does not say so. It says that the thing makes other things burn, or burn faster. If it burned itself, the flame would be there.
 3. The one with the skull. The skull has the smaller doses in @fig:lbl-skull-against-mark. The first bottle has three kinds of harm, and that says nothing about the amount.
-4. Any two of these: some hazards have a sentence and no picture; the common list has gaps, and "not in the list" is not "harmless"; some harm is not chemical, for example hot water or a gas that takes the place of air. Also, a bottle without a label may have lost it.
+4. Any two of these. Some hazards have a sentence and no picture. The common list has gaps, and "not in the list" is not "harmless". Some harm is not chemical, for example hot water or a gas that takes the place of air. And the label may have been lost.
 :::
 
 ::: answer chk:words-and-numbers
