@@ -81,6 +81,15 @@ baking-soda:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
   note: "With an acid it gives off carbon dioxide, so the vessel is always open."
+sparkling-water:
+  name: {en: "sparkling water", vi: "nước có ga"}
+  words: {en: ["sparkling water", "soda water"], vi: ["nước có ga", "nước khoáng có ga"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 250 mL}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "It gives off carbon dioxide, so only in an open cup. Never shaken, and never in a closed vessel."
 vegetable-oil:
   name: {en: "vegetable oil", vi: "dầu ăn"}
   words: {en: ["oil", "vegetable oil", "cooking oil"], vi: ["dầu ăn", "dầu thực vật"]}

@@ -6,11 +6,11 @@ title: Give a Proton, Take a Proton
 Twelve cups of the same juice, from red cabbage. The second cup got a spoon of vinegar, the eighth baking soda. A drawing, not a photograph. The colours are those that a paper reports for red cabbage from pH 2 to pH 12 [@wu2022].
 :::
 
-Cut up a red cabbage and pour hot water over it. After ten minutes the water is purple. Share this juice among twelve cups and put a little of something else into each one: lemon juice, vinegar, tap water, baking soda, washing soda. A second later you have the row of @fig:pro-opening.
+Somebody cut up a red cabbage and poured warm water over it, and after half an hour the water was purple. Twelve cups got the same juice, and then each got a little of something else: lemon juice, vinegar, tap water, baking soda, washing soda. A second later the row of @fig:pro-opening stood on the table. (Do you want one of your own? The home lab in @sec:the-cabbage-ladder has the amounts and the safety rules. Read them before you mix anything.)
 
-Lemon juice is pale yellow, and it makes the juice red. Vinegar is as clear as water, and it does the same. Washing soda is a white powder, and its cup goes from purple to blue, then to green, then to yellow. So the colours do not come out of the lemon or out of the powder. The juice makes them itself.
+Lemon juice is pale yellow, and it made the juice red. Vinegar is as clear as water, and it did the same. Washing soda is a white powder, and its cup went from purple to blue, then to green, then to yellow. So the colours do not come out of the lemon or out of the powder. The juice makes them itself.
 
-Now take the vinegar cup and add baking soda, a pinch at a time. The cup fizzes. It turns purple, and at last blue. Add vinegar, and the red comes back. You can go to and fro as often as you like. Nothing in the dye was destroyed. Something was put on it and taken off again.
+Then baking soda went into the vinegar cup, a pinch at a time. The cup fizzed. It turned purple, and at last blue. More vinegar, and the red came back. This works again and again, to and fro. Nothing in the dye was destroyed. Something was put on it and taken off again.
 
 That something is the lightest ion there is: the nucleus of a hydrogen atom, one proton. Lemon juice hands protons out, washing soda takes them in, and the cabbage dye shows who has the upper hand.
 
