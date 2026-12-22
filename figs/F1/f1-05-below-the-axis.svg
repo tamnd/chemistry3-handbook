@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.19pt" height="201.75pt" viewBox="0 0 374.19 201.75">
 <!-- figure f1-05-below-the-axis from figs/F1/f1-05-below-the-axis.py, function below_the_axis; fig:are-below -->
-<metadata id="m3-figure">{"name": "f1-05-below-the-axis", "source": "figs/F1/f1-05-below-the-axis.py", "function": "below_the_axis", "labels": ["fig:are-below"], "sha256": "5df9608d9c2689b195dd7ff7af103638f3b8531bd8d6a847bce6c35e22fcbc6c", "kind": "graph", "alt": "The current out of a cell over 60 minutes. For 30 minutes it is 0.40 ampere, a green box of 720 coulombs above the axis. For ten minutes it is zero. For 20 minutes it is minus 0.30 ampere, a red box of 360 coulombs below the axis. Above the graph stand three circuits: cell and lamp, an open switch, cell and charger with the current turned round."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-below-the-axis", "source": "figs/F1/f1-05-below-the-axis.py", "function": "below_the_axis", "labels": ["fig:are-below"], "sha256": "4a6612a301dcd71ebf9142f0015c98c1b824ec66038310b3fbdc25e208c2ce70", "kind": "graph", "alt": "The current out of a cell over 60 minutes. For 30 minutes it is 0.40 ampere, a green box of 720 coulombs above the axis. For ten minutes it is zero. For 20 minutes it is minus 0.30 ampere, a red box of 360 coulombs below the axis. Above the graph stand three circuits: cell and lamp, an open switch, cell and charger with the current turned round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

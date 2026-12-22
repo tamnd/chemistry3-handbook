@@ -72,7 +72,7 @@ The height of the column does not depend on the strips. Its width does. Thin str
 The same way with 5, 10 and 25 strips. The dark boxes are the gap between the low sum and the high sum. On the right of each picture they stand in one column. It keeps its height and gets thinner.
 :::
 
-Test it. The curve rises by 37.35 − 2.01 = 35.35 J/K. Times 50 K this is 1767 J, and times 10 K it is 353 J, as we found. Do you want to know the heat to 1 J? Then the strips must be about 1/35 of a kelvin wide. That is much work, but nothing in it is new, and you know beforehand that it will be enough. For a curve that falls the same holds, with the two sums exchanged. A curve that goes up and down is cut at its tops first.
+Test it. The curve rises by 37.35 − 2.01 = 35.35 J/K. Times 50 K this is 1767 J, and times 10 K it is 353 J, as we found. Do you want to know the heat to 1 J? Then the strips must be about 1/35 of a kelvin wide. That is much work, but nothing in it is new, and you know beforehand that it will be enough. For a curve that falls the same holds, with the two sums exchanged. A curve that goes up and down is cut at its tops and its valleys first, so that each piece only climbs or only falls.
 
 ## A sign for the sum {#sec:are-integral}
 
@@ -98,7 +98,7 @@ The true value for this curve lies between 5191 and 5546 J, and close to the mid
 So the answer is 5.4 kJ. The rectangle of the first friend was 78 percent too large. And here is a surprise. To *melt* the same block at 0 °C takes 6.0 kJ [@feistel2006, table 19]. The step from ice to water, at one temperature, costs more heat than the whole way up from 20 K.
 
 ::: remark rem:are-new (If this is new to you)
-Perhaps you have learned that $\int$ is an order to look for a formula. Forget that for one section. There is no formula in @ex:are-ice. There is a table with 27 lines, a multiplication for each line, and a sum. An instrument that measures heat does the same. The formulas come in Section 5.3. They save work, and the meaning does not change.
+Perhaps you have learned that $\int$ is an order to look for a formula. Forget that for one section. There is no formula in @ex:are-ice. There is a table with 27 lines, a multiplication for each line, and a sum. An instrument that measures heat does the same. The formulas come in @sec:a-small-table. They save work, and the meaning does not change.
 :::
 
 ## What an area is {#sec:are-units}
@@ -109,7 +109,7 @@ An area on a page has square centimetres. The area under the curve of the ice ha
 Six graphs of chemistry and what the area under each one is.
 :::
 
-Read the third line. A rate has the unit mol/(L s). Times seconds, the seconds cancel, and mol/L is left: the concentration that has reacted. You can often guess in this way what an area means before you have understood the graph. And if the product of the units makes no sense, the area makes none. The area under a graph of temperature against time has the unit K s, and the ice does not care about it.
+Read the third line. A rate has the unit mol/(L s). Times seconds, the seconds cancel, and mol/L is left: the concentration that has reacted. You can often guess in this way what an area means before you have understood the graph. And if the product of the units makes no sense, the area makes none. The area under a graph of pH against time has the unit of a time, and nothing in the solution corresponds to it.
 
 ::: check chk:strips
 1. The heat capacity of the block is 28.25 J/K at 200 K and 29.52 J/K at 210 K. Between which two numbers lies the heat for this step?

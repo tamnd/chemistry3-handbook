@@ -14,7 +14,7 @@ END = 170
 @figure("f1-05-area-function", size=(FULL, 2.6), kind="graph",
         alt="Two graphs against the temperature from 20 to 273 kelvin. On the left the heat capacity of ice, with the area from 20 "
             "to 170 kelvin in green and the height 24.5 joules per kelvin at 170. On the right the area for each end temperature. "
-            "It starts at zero, gets steeper all the way and reaches 5.4 kilojoules. The point at 170 kelvin is 2.16 kilojoules.")
+            "It starts at zero, gets steeper all the way and reaches 5.4 kilojoules. The point at 170 kelvin is 2.17 kilojoules.")
 def area_function(c):
     ticks = (20, 70, 120, 170, 220, 270)
     f = ph.Frame(c, (0, 280), (0, 42), box=(0, 0, 7.0, 5.6))
@@ -24,7 +24,7 @@ def area_function(c):
     c.segment(f(END, 0), f(END, cp(END)), color=GAP, width=1.6)
     c.point(f(END, cp(END)), color=GAP, r=2.6)
     c.text(f(END, 11), "24.5 J/K", pos="right", color=GAP, gap=4)
-    c.text(f(118, 5), "2.16 kJ", pos="center", color=AREA)
+    c.text(f(118, 5), "2.17 kJ", pos="center", color=AREA)
     c.text((0.1, 6.2), "heat capacity (J/K)", pos="right", gap=0)
     g = ph.Frame(c, (0, 280), (0, 6), box=(8.4, 0, 15.4, 5.6))
     g.axes("", "", "", "", xticks=ticks, yticks=(0, 1, 2, 3, 4, 5, 6), over=0.3)

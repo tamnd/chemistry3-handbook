@@ -75,3 +75,60 @@ def charge(t):
 
 assert round(current(600), 2) == 0.18 and round(charge(600)) == 190 and abs(charge(1e6) - 300) < 1e-9
 assert round(charge(600) / 96485.33212 / 2 * 63.546 * 1000) == 62 and round(300 / 96485.33212 / 2 * 63.546 * 1000) == 99
+
+
+# ------------------------------------------------------------------- one mole of gas from 10 L to 20 L at 25 °C (ex:are-work)
+RT = 8.314462618 * 298.15 / 100                        # L bar, for one mole; 1 L bar is 100 J
+
+
+def isotherm(v):
+    """The pressure in bar of one mole of ideal gas in v litres at 25 °C."""
+    return RT / v
+
+
+def steps_of_work(n, a=10.0, b=20.0):
+    """The work in J that the gas gives in n steps of the same volume, each against the pressure at its end."""
+    w = (b - a) / n
+    return sum(isotherm(a + (i + 1) * w) * w * 100 for i in range(n))
+
+
+assert [round(steps_of_work(n)) for n in (1, 2, 10)] == [1239, 1446, 1658]
+assert round(RT * 100 * math.log(2)) == 1718 and round(isotherm(10) * 10 * 100) == 2479
+
+
+# ------------------------------------------------------------------- tops of strips, tested on the work of the gas (J)
+def trapezoids(f, n, a, b):
+    """The area of n strips with slanted tops."""
+    w = (b - a) / n
+    return w * ((f(a) + f(b)) / 2 + sum(f(a + i * w) for i in range(1, n)))
+
+
+def simpson(f, n, a, b):
+    """The area with parabolas over pairs of strips; n is even."""
+    return (4 * trapezoids(f, n, a, b) - trapezoids(f, n // 2, a, b)) / 3
+
+
+def push(v):
+    """The pressure of the gas in J per litre."""
+    return isotherm(v) * 100
+
+
+GAS = RT * 100 * math.log(2)                           # J, the exact work of ex:are-work
+assert [round(trapezoids(push, n, 10, 20), 1) for n in (1, 2, 4, 10)] == [1859.2, 1755.9, 1727.9, 1719.8]
+assert [round(simpson(push, n, 10, 20), 1) for n in (2, 4, 10)] == [1721.5, 1718.5, 1718.3]
+
+
+# ------------------------------------------------------------------- peaks of a chromatogram (invented numbers): mV, s
+def peak(t, h, s, at=0.0):
+    """A bell curve of the height h and the width s about the time `at`."""
+    return h * math.exp(-(((t - at) / s) ** 2) / 2)
+
+
+def peak_area(h, s):
+    return h * s * math.sqrt(2 * math.pi)
+
+
+A_PEAK, B_PEAK = (100.0, 2.0), (50.0, 5.0)             # (mV, s)
+assert round(peak_area(*A_PEAK)) == 501 and round(peak_area(*B_PEAK)) == 627
+HALF_WIDTH = 2 * math.sqrt(2 * math.log(2))            # the width at half height, in units of s
+assert round(HALF_WIDTH, 3) == 2.355 and round(math.sqrt(2 * math.pi) / HALF_WIDTH, 3) == 1.064

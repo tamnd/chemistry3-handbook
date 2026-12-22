@@ -1,0 +1,43 @@
+# F1, chapter 5. Two peaks of a chromatogram. Peak A is 100 mV high with sigma 2 s. Peak B is 50 mV high, and its sigma can be
+# changed. The area of each is height times sigma times the square root of 2 pi. The still picture is
+# figs/F1/f1-05-height-and-area.py.
+inputs:
+  - key: width
+    label: {en: "Width σ of peak B (s)", vi: "Độ rộng σ của đỉnh B (s)"}
+    min: 1
+    max: 8
+    step: 0.5
+    start: 5
+readout:
+  - key: a
+    label: {en: "Area of A", vi: "Diện tích của A"}
+    unit: "mV s"
+    digits: 0
+  - key: b
+    label: {en: "Area of B", vi: "Diện tích của B"}
+    unit: "mV s"
+    digits: 0
+  - key: ratio
+    label: {en: "Area of B over area of A", vi: "Diện tích B chia cho diện tích A"}
+    unit: ""
+    digits: 2
+say:
+  less:
+    en: "B is too narrow. It is half as high as A and less than twice as wide, so its area is smaller."
+    vi: "B còn hẹp quá. Nó cao bằng nửa A và rộng chưa tới hai lần A, nên diện tích của nó nhỏ hơn."
+  same:
+    en: "Half as high and twice as wide: the two areas are the same."
+    vi: "Cao bằng nửa và rộng gấp đôi: hai diện tích bằng nhau."
+  more:
+    en: "B is half as high as A but more than twice as wide, so its area is larger."
+    vi: "B cao bằng nửa A nhưng rộng hơn hai lần A, nên diện tích của nó lớn hơn."
+# By hand: the square root of 2 pi is 2.50663, times 100 mV times 2 s is 501.33 mV s.
+checks:
+  - in: {width: 1}
+    out: {a: 501.3256549262, b: 125.3314137316, ratio: 0.2500000000, say: less}
+  - in: {width: 4}
+    out: {a: 501.3256549262, b: 501.3256549262, ratio: 1.0000000000, say: same}
+  - in: {width: 5}
+    out: {a: 501.3256549262, b: 626.6570686578, ratio: 1.2500000000, say: more}
+  - in: {width: 8}
+    out: {a: 501.3256549262, b: 1002.6513098524, ratio: 2.0000000000, say: more}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.28pt" height="188.76pt" viewBox="0 0 282.28 188.76">
 <!-- figure f1-05-heat-capacity from figs/F1/f1-05-heat-capacity.py, function heat_capacity; fig:are-heat-capacity -->
-<metadata id="m3-figure">{"name": "f1-05-heat-capacity", "source": "figs/F1/f1-05-heat-capacity.py", "function": "heat_capacity", "labels": ["fig:are-heat-capacity"], "sha256": "82366d08e0ca9683f4c70ee144e1be72e1c17a1ec5caf8ea242fbeee6c784c22", "kind": "graph", "alt": "The heat capacity of one mole of ice in joules per kelvin against the temperature from 0 to 273 kelvin. It starts at zero, is 2.0 at 20 kelvin, bends a little, and rises to 37.8 at the melting point. Two points are marked: 20 and 273 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-heat-capacity", "source": "figs/F1/f1-05-heat-capacity.py", "function": "heat_capacity", "labels": ["fig:are-heat-capacity"], "sha256": "a74a5e25ee86bfe7f84d5528f215cd1e74d53fa1b4a6401ba412bcd7d27555a5", "kind": "graph", "alt": "The heat capacity of one mole of ice in joules per kelvin against the temperature from 0 to 273 kelvin. It starts at zero, is 2.0 at 20 kelvin, bends a little, and rises to 37.8 at the melting point. Two points are marked: 20 and 273 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
