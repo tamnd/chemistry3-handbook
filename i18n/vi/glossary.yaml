@@ -1006,6 +1006,90 @@ entries:
     vi: chất hoạt động bề mặt
     home: E1
     source: university textbooks
+  - en: hard water
+    vi: nước cứng
+    home: E1
+    source: GDPT 2018
+  - en: demineralization
+    vi: sự khử khoáng
+    home: E1
+    source: choice of this project
+    note: 'of a tooth: minerals leave it into the acid water of the mouth. no textbook was opened for this term yet'
+  - en: ultraviolet filter
+    vi: chất lọc tia tử ngoại
+    home: E1
+    source: choice of this project
+    note: 'a label may have the short form "chất lọc tia UV". no textbook was opened for this term yet'
+  - en: sun protection factor
+    vi: chỉ số chống nắng
+    home: E1
+    source: choice of this project
+    note: 'the letters SPF stay. no textbook was opened for this term yet'
+  - en: extraction yield
+    vi: hiệu suất chiết
+    home: E1
+    source: choice of this project
+    note: 'the share of the dry coffee or tea that goes into the cup. no textbook was opened for this term yet'
+  - en: passive layer
+    vi: lớp thụ động
+    home: E1
+    source: choice of this project
+    note: 'the thin oxide that keeps a metal from more corrosion. no textbook was opened for this term yet'
+  - en: contact angle
+    vi: góc tiếp xúc
+    home: E1
+    source: choice of this project
+    note: 'measured through the liquid. no textbook was opened for this term yet'
+  - en: leavening
+    vi: sự làm nở bột
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: fluorescence
+    vi: sự huỳnh quang
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: optical brightener
+    vi: chất tăng trắng quang học
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: film formation
+    vi: sự tạo màng
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: adhesion
+    vi: sự bám dính
+    home: E1
+    source: choice of this project
+    note: 'between two different materials. no textbook was opened for this term yet'
+  - en: lithium-ion cell
+    vi: pin lithium-ion
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: active ingredient
+    vi: hoạt chất
+    home: E1
+    source: choice of this project
+    note: 'of a medicine. no textbook was opened for this term yet'
+  - en: excipient
+    vi: tá dược
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: dosage form
+    vi: dạng bào chế
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: ingredient list
+    vi: danh sách thành phần
+    home: E1
+    source: choice of this project
+    note: 'on a pack also "thành phần". no textbook was opened for this term yet'
   # E2 Environmental Chemistry
   - en: partition coefficient
     vi: hệ số phân bố
