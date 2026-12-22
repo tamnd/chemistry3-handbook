@@ -32,6 +32,24 @@
   kit: pharmacy
   home: P1
   sources: [pubchem:807, chebi:17606, wikidata:Q2064483]
+- id: iodine-heptafluoride
+  names:
+    en: iodine heptafluoride
+    iupac: iodine heptafluoride
+    vi: iodine heptafluoride
+    vi_old: [iốt heptafluorua]
+  formula: IF7
+  kind: molecular
+  smiles: "FI(F)(F)(F)(F)(F)F"
+  inchikey: XRURPHMPXJDCOO-UHFFFAOYSA-N
+  cas: 16921-96-3
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:85645, wikidata:Q417165]
+  note: "The state is from the Wikipedia article, which cites Ruff and Keim (1930). Wikidata has no melting or boiling point."
 - id: iodine-monochloride
   names:
     en: iodine monochloride

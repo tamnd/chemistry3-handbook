@@ -33,6 +33,23 @@
   kit: none
   home: P1
   sources: [pubchem:5943, chebi:27385, wikidata:Q225045]
+- id: thiocyanate
+  names:
+    en: thiocyanate
+    iupac: thiocyanate
+    vi: ion thiocyanate
+  formula: SCN^-
+  kind: ion
+  smiles: "C(#N)[S-]"
+  inchikey: ZMZDMBWJUHKJPS-UHFFFAOYSA-M
+  cas: 302-04-5
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:9322, chebi:18022]
+  note: "Annex VI has no entry for the ion. Its salts have group entries, as 615-004-00-3."
 - id: tin
   names:
     en: tin
@@ -50,6 +67,40 @@
   kit: none
   home: P2
   sources: [pubchem:5352426, chebi:32990, wikidata:Q1096]
+- id: tin-ii-oxide
+  names:
+    en: tin(II) oxide
+    iupac: tin(II) oxide
+    vi: tin(II) oxide
+    vi_old: [thiếc(II) oxit, thiếc(II) oxide]
+  formula: SnO
+  kind: ionic
+  smiles: "O=[Sn]"
+  inchikey: QHGNHLZPVBIIPX-UHFFFAOYSA-N
+  cas: 21651-19-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:88989, wikidata:Q204980]
+- id: tin-iv-oxide
+  names:
+    en: tin(IV) oxide
+    iupac: tin(IV) oxide
+    vi: tin(IV) oxide
+    vi_old: [thiếc(IV) oxide, thiếc điôxít]
+  formula: SnO2
+  kind: ionic
+  smiles: "O=[Sn]=O"
+  inchikey: XOLBLPGZBRYERU-UHFFFAOYSA-N
+  cas: 18282-10-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:29011, chebi:52991, wikidata:Q129163]
 - id: titanium-dioxide
   names:
     en: titanium dioxide

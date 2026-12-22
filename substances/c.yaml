@@ -1,3 +1,40 @@
+- id: caesium
+  names:
+    en: caesium
+    iupac: caesium
+    common: [cesium]
+    vi: caesium
+    vi_old: [xêsi, caesi]
+  formula: Cs
+  kind: metal
+  smiles: "[Cs]"
+  inchikey: TVFDJXOCXUVLDH-UHFFFAOYSA-N
+  cod: 9011010
+  cas: 7440-46-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5354618, chebi:30514, wikidata:Q1108]
+  note: "Caesium melts at 28.5 °C, so it is solid at 25 °C and liquid on a warm day."
+- id: caesium-auride
+  names:
+    en: caesium auride
+    iupac: caesium auride
+    vi: caesium auride
+  formula: CsAu
+  kind: ionic
+  smiles: "[Cs+].[Au-]"
+  inchikey: LBAHWWQQDQULFE-UHFFFAOYSA-N
+  cas: 12256-37-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:71308168, wikidata:Q368965]
+  differs: {pubchem: "PubChem has the InChIKey of the two atoms without a charge, and the record has the ions. The substance is the same.", wikidata: "Wikidata has the InChIKey of the two atoms without a charge, and the record has the ions. The substance is the same."}
 - id: caesium-chloride
   names:
     en: caesium chloride
@@ -15,6 +52,23 @@
   kit: none
   home: P1
   sources: [pubchem:24293, chebi:63039, wikidata:Q296694]
+- id: caesium-fluoride
+  names:
+    en: caesium fluoride
+    iupac: caesium fluoride
+    vi: caesium fluoride
+    vi_old: [xesi florua]
+  formula: CsF
+  kind: ionic
+  smiles: "[F-].[Cs+]"
+  inchikey: XJHCXCQVJFPJIK-UHFFFAOYSA-M
+  cas: 13400-13-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:25953, wikidata:Q50694]
 - id: calcium
   names:
     en: calcium
@@ -314,6 +368,24 @@
   home: P2
   sources: [pubchem:767, chebi:28976, wikidata:Q104334]
   note: "It exists only in water, in equilibrium with dissolved carbon dioxide."
+- id: carbonyl-sulfide
+  names:
+    en: carbonyl sulfide
+    iupac: carbonyl sulfide
+    common: [carbon oxysulfide]
+    vi: carbonyl sulfide
+    vi_old: [carbon oxysulfide]
+  formula: COS
+  kind: molecular
+  smiles: "C(=O)=S"
+  inchikey: JJWKPURADFRFRB-UHFFFAOYSA-N
+  cas: 463-58-1
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:10039, chebi:16573, wikidata:Q412371]
 - id: chloride
   names:
     en: chloride
@@ -348,6 +420,41 @@
   kit: none
   home: P1
   sources: [pubchem:24526, chebi:29310, wikidata:Q1904422]
+- id: chlorine-trifluoride
+  names:
+    en: chlorine trifluoride
+    iupac: chlorine trifluoride
+    vi: chlorine trifluoride
+    vi_old: [clo triflorua]
+  formula: ClF3
+  kind: molecular
+  smiles: "FCl(F)F"
+  inchikey: JOHWNGGYGAVMGU-UHFFFAOYSA-N
+  cas: 7790-91-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24637, chebi:30123, wikidata:Q411305]
+- id: chloromethane
+  names:
+    en: chloromethane
+    iupac: chloromethane
+    common: [methyl chloride]
+    vi: chloromethane
+    vi_old: [clorometan]
+  formula: CH3Cl
+  kind: molecular
+  smiles: "CCl"
+  inchikey: NEHMKBQYUWJMIP-UHFFFAOYSA-N
+  cas: 74-87-3
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 602-001-00-7, signal: danger, pictograms: [GHS02, GHS04, GHS08], statements: [H220, H351, H373], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6327, chebi:36014, wikidata:Q422709]
 - id: citric-acid
   names:
     en: citric acid
@@ -589,3 +696,21 @@
   home: P2
   sources: [pubchem:165914, chebi:51110, wikidata:Q416688]
   differs: {opsin: "OPSIN draws a bond, and the record has the ions that PubChem and ChEBI draw. The substance is the same."}
+- id: cyanide
+  names:
+    en: cyanide
+    iupac: cyanide
+    vi: ion cyanide
+    vi_old: [xyanua]
+  formula: CN^-
+  kind: ion
+  smiles: "[C-]#N"
+  inchikey: XFXPMWWXUTWYJX-UHFFFAOYSA-N
+  cas: 57-12-5
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5975, chebi:17514]
+  note: "Annex VI has no entry for the ion. Most of its salts are in the group entry 006-007-00-5, with H300, H310 and H330."

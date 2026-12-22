@@ -1,3 +1,20 @@
+- id: pentane
+  names:
+    en: pentane
+    iupac: pentane
+    vi: pentane
+    vi_old: [pentan]
+  formula: C5H12
+  kind: molecular
+  smiles: "CCCCC"
+  inchikey: OFBQJSOFQDEBGM-UHFFFAOYSA-N
+  cas: 109-66-0
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 601-006-00-1, signal: danger, pictograms: [GHS02, GHS07, GHS08, GHS09], statements: [H225, H304, H336, H411, EUH066], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:8003, chebi:37830, wikidata:Q150429]
 - id: phosphane
   names:
     en: phosphane

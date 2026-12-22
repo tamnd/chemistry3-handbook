@@ -1,0 +1,1 @@
+- Added: 22 substance records that P1 names: boron, caesium, rubidium, gallium, deuterium, chlorine trifluoride, iodine heptafluoride, hydrogen cyanide, carbonyl sulfide, chloromethane, the three pentanes, the two oxides of tin, caesium fluoride, caesium auride, gallium arsenide, magnesium silicide, and the cyanide, nitrite and thiocyanate ions.

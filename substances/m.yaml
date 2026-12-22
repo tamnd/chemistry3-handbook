@@ -119,6 +119,25 @@
   home: P1
   sources: [pubchem:14792, chebi:31794, wikidata:Q214769]
   differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+- id: magnesium-silicide
+  names:
+    en: magnesium silicide
+    iupac: dimagnesium silicide
+    vi: magnesium silicide
+    vi_old: [magie silixua]
+  formula: Mg2Si
+  kind: network
+  smiles: "[Mg]=[Si]=[Mg]"
+  inchikey: YTHCQFKNFVSQBC-UHFFFAOYSA-N
+  cod: 9009039
+  cas: 22831-39-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:89858, wikidata:Q421028]
+  note: "Its bonds are between ionic, covalent and metallic. The kind says only that the solid has no molecules."
 - id: magnesium-sulfate
   names:
     en: magnesium sulfate
@@ -262,3 +281,22 @@
   kit: none
   home: P2
   sources: [pubchem:6329, chebi:16830, wikidata:Q409304]
+- id: methylbutane
+  names:
+    en: "2-methylbutane"
+    iupac: "2-methylbutane"
+    common: [isopentane]
+    vi: "2-methylbutane"
+    vi_old: [isopentan]
+  formula: C5H12
+  kind: molecular
+  smiles: "CCC(C)C"
+  inchikey: QWTDNUCVQCZILF-UHFFFAOYSA-N
+  cas: 78-78-4
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 601-085-00-2, signal: danger, pictograms: [GHS02, GHS07, GHS08, GHS09], statements: [H224, H304, H336, H411, EUH066], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6556, chebi:30362, wikidata:Q422703]
+  note: "It boils at 27.9 °C."

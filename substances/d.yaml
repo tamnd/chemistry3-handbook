@@ -14,6 +14,26 @@
   kit: none
   home: P2
   sources: [pubchem:440667, chebi:27956, wikidata:Q3116723]
+- id: deuterium
+  names:
+    en: deuterium
+    iupac: dideuterium
+    common: [heavy hydrogen]
+    vi: deuterium
+    vi_old: [đơteri]
+  formula: D2
+  kind: molecular
+  smiles: "[2H][2H]"
+  inchikey: UFHFLCQGNIYNRP-VVKOMZTBSA-N
+  cas: 7782-39-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24523, chebi:29294]
+  differs: {chebi: "ChEBI counts D as an element of its own, and chb counts it as hydrogen. The atoms are the same."}
+  note: "Annex VI has an entry for hydrogen, 001-001-00-9, but none for deuterium. The gas burns as hydrogen does."
 - id: diamond
   names:
     en: diamond
@@ -80,6 +100,25 @@
   kit: none
   home: P1
   sources: [pubchem:8254, chebi:28887, wikidata:Q408050]
+- id: dimethylpropane
+  names:
+    en: "2,2-dimethylpropane"
+    iupac: "2,2-dimethylpropane"
+    common: [neopentane]
+    vi: "2,2-dimethylpropane"
+    vi_old: [neopentan]
+  formula: C5H12
+  kind: molecular
+  smiles: "CC(C)(C)C"
+  inchikey: CRSOQBOWXPBRES-UHFFFAOYSA-N
+  cas: 463-82-1
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-005-00-6, signal: danger, pictograms: [GHS02, GHS04, GHS09], statements: [H220, H411], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:10041, chebi:30358, wikidata:Q422723]
+  note: "It boils at 9.5 °C."
 - id: dinitrogen-monoxide
   names:
     en: dinitrogen monoxide
