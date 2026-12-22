@@ -110,7 +110,7 @@ Eight readings cannot show what a group looks like inside. @fig:wav-lab-groups i
 The two groups of the whole record. The fine lines are 2 Hz and 0.05 units apart. As usual in this kind of spectrum, the frequency falls from left to right.
 :::
 
-On the left the outer lines are near $-411.5$ and $-432.5$ Hz. Three steps make 21 Hz, so one step is about 7.0 Hz. The program used 7.1. The heights are about 0.13, 0.38, 0.38 and 0.13 on the left, which is 1:3:3:1. On the right they are 0.38, 0.75 and 0.38, or 1:2:1. The sums are 1.02 and 1.51, again 2:3. The middles lie at $-422$ and $-1410.5$ Hz, and this gives $4.700 - 1.055 = 3.645$ ppm and $4.700 - 3.525 = 1.175$ ppm.
+On the left the outer lines are near $-411.5$ and $-432.7$ Hz. Three steps make 21.2 Hz, so one step is about 7.1 Hz, the number that went into the program. The heights are about 0.13, 0.38, 0.38 and 0.13 on the left, which is 1:3:3:1. On the right they are 0.38, 0.75 and 0.38, or 1:2:1. The sums are 1.02 and 1.51, again 2:3. The middles lie at $-422$ and $-1410.5$ Hz, and this gives $4.700 - 1.055 = 3.645$ ppm and $4.700 - 3.525 = 1.175$ ppm.
 
 These are the two shifts of the database [@bmse000297], and it is no wonder, because the program began with them. So you have learned nothing new about ethanol. You have tested a method. It gave back what had been put in, and it also showed how it can mislead you. A chemist does this too, before trusting a new program with an unknown substance.
 

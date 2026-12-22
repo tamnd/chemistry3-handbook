@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.3pt" height="160.63pt" viewBox="0 0 335.3 160.63">
 <!-- figure f1-10-lab-chains from figs/F1/f1-10-lab-chains.py, function lab_chains; fig:wav-lab-chains -->
-<metadata id="m3-figure">{"name": "f1-10-lab-chains", "source": "figs/F1/f1-10-lab-chains.py", "function": "lab_chains", "labels": ["fig:wav-lab-chains"], "sha256": "bbd0749d5085dfc8fe7af331497703a0c8956fd70d23e5300b8bf00024dbfdb2", "kind": "graph", "alt": "Two chains of eight arrows. Left: the arrows form a flat arch, and its end is 16.1 to the right of its start. Right: the arrows go to and fro, and the chain ends where it began."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-lab-chains", "source": "figs/F1/f1-10-lab-chains.py", "function": "lab_chains", "labels": ["fig:wav-lab-chains"], "sha256": "a1095f0744a8aef2a8b66c36563ad5093cc50291d4799b1ab22dac38cb5b2d03", "kind": "graph", "alt": "Two chains of eight arrows. Left: the arrows climb to a narrow loop and come down again, and the end is 16.1 to the right of the start. Right: the arrows go to and fro, and the chain ends where it began."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

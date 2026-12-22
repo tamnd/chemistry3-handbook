@@ -119,13 +119,13 @@ In step the amplitudes add to 5, and against each other they leave 1. So they ar
 :::
 
 ::: answer exr:wav-outside
-1. At −1808 Hz. The chemist reads 0.18 ppm, and right is 12.20 ppm. 2. It turned 225° against the clock, and it looks like 135° with the clock. 3. At most 167 µs.
+1. At −1808 Hz. The chemist reads 0.18 ppm, and right is 12.20 ppm. 2. It turned 225° against the clock, and it looks like 135° with the clock. 3. At most 166 µs.
 :::
 
 ::: solution exr:wav-outside
 1. One round of the ring is 4808 Hz. The tone lies outside the window, which ends at 2404 Hz, and it appears one round lower, at $3000 - 4808 = \qty{-1808}{Hz}$. In ppm this is $4.700 - 1808/400.13 = 0.18$. The true place is $4.700 + 3000/400.13 = 12.20$.
-2. In 208.0 µs the arrow makes $3000 \times 0.0002080 = 0.624$ of a turn, or 225°. The first three readings lie at 0°, 225° and 450°, which is 90°. The nucleus has gone more than half way round between two readings. The table shows only the ends. The shorter way to the same ends is 135° with the clock each time, and the calculation takes this one: $-135/360$ of a turn in 208.0 µs is −1808 Hz.
-3. The window must reach 3000 Hz, so $1/(2\,\Delta t) \geq \qty{3000}{Hz}$ and $\Delta t \leq \qty{167}{µs}$. Another way is to choose a fixed frequency closer to the line.
+2. In 208.0 µs the arrow makes $3000 \times 0.0002080 = 0.624$ of a turn, or 225°. The first three readings lie at 0°, 225° and 450°, which is 90°. The nucleus has gone more than half way round between two readings. The table shows only the ends. The shorter way to the same ends is 135° with the clock each time, and the calculation takes this one: $0.624 - 1 = -0.376$ of a turn in 208.0 µs is −1808 Hz.
+3. The window must reach 3000 Hz, so $1/(2\,\Delta t) \geq \qty{3000}{Hz}$ and $\Delta t \leq \qty{166.7}{µs}$. A longest time is rounded down: at most 166 µs. Another way is to choose a fixed frequency closer to the line.
 :::
 
 ::: answer exr:wav-upside-down
@@ -199,7 +199,7 @@ The formula whose slope is $\mathrm{e}^{-qt}$ is $-\mathrm{e}^{-qt}/q$. Take it 
 1. The integral from 0 to $t_\mathrm{r}$ of $s_0\,\mathrm{e}^{-qt}$ is $s_0(1 - \mathrm{e}^{-qt_\mathrm{r}})/q$. The first part is the line of the whole hum. The second part is what the missing end would have brought.
 2. At $\nu = \nu_0$ is $q = 1/\tau$, and the height is $s_0\tau(1 - \mathrm{e}^{-t_\mathrm{r}/\tau})$. For $t_\mathrm{r} = \tau$ this is 63 percent of $s_0\tau$, as in the figure. The factor $\mathrm{e}^{-qt_\mathrm{r}}$ holds a turning arrow, $\mathrm{e}^{-\mathrm{i}2\pi(\nu - \nu_0)t_\mathrm{r}}$. It turns once for each step of $1/t_\mathrm{r}$ on the axis, and that makes the ripples.
 3. Without fading $q$ is $\mathrm{i}2\pi(\nu - \nu_0)$, and $S = s_0(1 - \mathrm{e}^{-\mathrm{i}2\pi(\nu - \nu_0)t_\mathrm{r}})/(\mathrm{i}2\pi(\nu - \nu_0))$. This is @eq:wav-mean once more, times $t_\mathrm{r}$. It is zero when the arrow has made a full turn, at $\nu - \nu_0 = 1/t_\mathrm{r}$.
-4. The two exponentials make one with $\tau' = 0.25$ s. The edge has the height $\mathrm{e}^{-2} = 0.14$, and the ripples nearly go. The deepest one falls from 5 percent of the height of the line to 0.3 percent. The price: the line of the whole hum gets the width $1/(\pi\tau') = \qty{1.27}{Hz}$, twice as much as before, and it is lower. You cannot have both, narrow lines and no ripples, from a record that is too short.
+4. The two exponentials make one with $\tau' = 0.25$ s. The edge has the height $\mathrm{e}^{-2} = 0.14$, and the ripples nearly go. The deepest one falls from 5 percent of the height of the line to 0.5 percent. The price: the line of the whole hum gets the width $1/(\pi\tau') = \qty{1.27}{Hz}$, twice as much as before, and it is lower. You cannot have both, narrow lines and no ripples, from a record that is too short.
 :::
 
 ::: answer exr:wav-pulse

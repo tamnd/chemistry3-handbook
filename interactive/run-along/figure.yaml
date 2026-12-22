@@ -30,8 +30,8 @@ say:
     en: "Both arrows make whole turns for this runner, and nothing is left. There is no tone at this pace."
     vi: "Với người chạy này cả hai mũi tên quay trọn số vòng, nên không còn lại gì. Không có âm nào ở nhịp này."
   rest:
-    en: "A rest of {size} is left, though no tone has this pace. The arrows have not made whole turns. A longer record makes the rest smaller."
-    vi: "Còn dư {size}, dù không âm nào có nhịp này. Các mũi tên chưa quay trọn số vòng. Bản ghi dài hơn làm phần dư nhỏ đi."
+    en: "A rest of {size} is left, though no tone has this pace. The arrows have not made whole turns. In a much longer record the rest is small."
+    vi: "Còn dư {size}, dù không âm nào có nhịp này. Các mũi tên chưa quay trọn số vòng. Với một bản ghi dài hơn nhiều thì phần dư nhỏ."
 # By hand: over whole seconds only the arrow that stands still is left, 2 or 1. At k = 4 and 0.5 s both arrows make half a turn, one with and
 # one against the clock. Half a turn has the mean 2/pi, upright: (1 - 2) 2/pi = -0.6366. At k = 2.5 and 1 s the arrows make 1/2 and 5/2 turns:
 # 2/pi (2 + 1/5) = 1.4006.

@@ -10,7 +10,7 @@ The ripple at the corner of @fig:wav-corner-overshoot has a longer story. It bea
 
 ## One open question
 
-How fast does the hum of real ethanol fade? The 0.5 s in our figures are a choice, and we have no measured number for it. The database offers the measured record for download, 16,384 pairs of numbers [@bmse000297]. The widths of its lines would tell, with $\tau = 1/(\pi\,\Delta\nu_{1/2})$, if the magnet was perfectly even. Do the two groups fade equally fast? The line heights have the ratio 1.45 in place of 1.50, and that may be a hint or an accident. We have not worked it out.
+How fast does the hum of real ethanol fade? The 0.5 s in our figures are a choice, and we have no measured number for it. The database offers the measured record for download, 16,384 pairs of numbers [@bmse000297]. The widths of its lines would tell, with $\tau = 1/(\pi\,\Delta\nu_{1/2})$, if the magnet was perfectly even. Do the two groups fade equally fast? The summed line heights of the two groups have the ratio 1.45 in place of 1.50, and that may be a hint or an accident. We have not worked it out.
 
 ## Where it goes
 

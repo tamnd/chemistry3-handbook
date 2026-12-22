@@ -14,8 +14,8 @@ assert round(abs(GOOD.sum()), 1) == 16.1 and round(abs(BAD.sum()), 1) == 0.2
 
 
 @figure("f1-10-lab-chains", size=(FULL, 2.3), kind="graph",
-        alt="Two chains of eight arrows. Left: the arrows form a flat arch, and its end is 16.1 to the right of its start. Right: the arrows go to and "
-            "fro, and the chain ends where it began.")
+        alt="Two chains of eight arrows. Left: the arrows climb to a narrow loop and come down again, and the end is 16.1 to the right "
+            "of the start. Right: the arrows go to and fro, and the chain ends where it began.")
 def lab_chains(c):
     for x0, chain, words, colour in ((0, GOOD, "(a) the runner at −424 Hz", FIRST), (20.5, BAD, "(b) the runner at +141 Hz", SECOND)):
         z = np.concatenate([[0], np.cumsum(chain)])
