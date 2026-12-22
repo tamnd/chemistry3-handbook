@@ -1,0 +1,12 @@
+# Two drawings of one molecule, and not two states in time: the sign between them is <->. The arrows only say which pairs the pencil moves.
+id: ozone-two-drawings
+name: the two drawings of ozone
+states:
+  - smiles: "[O-:1][O+:2]=[O:3]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5]}
+    arrows:
+      - {from: 1, to: 1-2}
+      - {from: 2-3, to: 3}
+    then: "<->"
+  - smiles: "[O:1]=[O+:2][O-:3]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5]}
