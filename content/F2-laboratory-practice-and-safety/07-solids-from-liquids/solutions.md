@@ -38,7 +38,7 @@ title: Solutions
 ::: answer chk:cry-dry
 1. Yes: 5.08 g and 5.07 g differ by 0.01 g, less than the limit, and a night lies between them. After ten minutes the same two numbers would say nothing, because even a wet solid loses little in ten minutes.
 2. The water leaves at the surface, and a thin layer has much more surface for the same mass. In a cup the upper layer is dry first and covers the wet rest.
-3. The oven may have taken water out of the crystals themselves. Each of the seven molecules of water in 42 g of Epsom salt weighs 3.1 g, so 4 g are only a little more than one of the seven.
+3. The oven may have taken water out of the crystals themselves. Epsom salt holds seven molecules of water for each unit. In 42 g each of these seven shares weighs 3.1 g, so 4 g are only a little more than one share.
 4. The sum is 29.8 g of 30.0 g, and that is 99.3 percent. It looks fine, and both lines are wrong: the sand has 0.9 g too much and the salt 1.1 g too little. Nobody rinsed the sand, and salt dried in it.
 5. Dry the parts again and weigh them again. If the mass falls, it was water.
 :::
@@ -187,7 +187,7 @@ To the friend: the solids have the same curve, but there is much of one and litt
 How much of the sand is space between the grains? All of it is full of sea water. For the rinsing, compare one large portion with many small ones, as in @exr:cry-n-rinses.
 :::
 ::: answer exr:cry-wet-beach
-Between 1 and 2 kg. With many small portions about 200 L of water, and in one go 4000 L.
+About 1 kg, between 0.7 and 1.4 kg. With many small portions about 200 L of water, and in one go 4000 L.
 :::
 ::: solution exr:cry-wet-beach
 One square metre, 10 cm deep, is 0.1 m³ or 100 L. Between the grains is perhaps 40 percent of space, so 40 L of sea water, with 35 g of salt in each litre. That is 1.4 kg. The space is the worst guess, because much of the water may have run down already. If only half is still there, it is 0.7 kg.

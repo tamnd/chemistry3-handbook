@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 Most numbers of this chapter come from one man who read. Atherton Seidell worked in Washington, in a laboratory of the public health service, and he collected how much of everything dissolves in everything. The first edition came out in 1907. For the second one he did not look at the titles of papers. He took the journals from 1900 to 1918 and turned them over page by page, since many a good value hides in a work about something else [@seidell1919].
 
-In the preface he admits that there must be mistakes. The chances for them are "innumerable", he writes, and he thanks all who had found one in the first edition. One of them was B. N. Menschutkin in Petrograd, who had seen an error in the numbers of his own work. He sent Seidell all his papers on the subject, and he corrected the new tables himself.
+In the preface he admits that there must be mistakes. The chances for them are "innumerable", he writes, and he thanks all who had found one in the first edition. One of them was B. N. Menschutkin in Petrograd, who had seen that a table of the first edition gave some of his numbers wrongly. He sent Seidell all his papers on the subject, and he corrected the new tables himself.
 
 When you type his rows into a spreadsheet, you are the next in this line. And you will see that the book gives two rows for table salt, from two laboratories, which differ by up to 2 percent. Seidell did not choose for you.
 :::

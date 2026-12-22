@@ -13,7 +13,7 @@ Blue salt water, and perhaps a little cloudy. The paper stops what is larger tha
 ::: misconception mis:cry-wash-until-pure (The more washing, the better)
 Crystals of benzoic acid were washed with ice water three times. A friend says, "Six times is safer." What do three more washes change?
 
-They take another 0.05 g of the product, and of the dirt a few millionths of a gram (@sec:cry-price). The third wash had already nothing more to do. If the crystals are still not clean, the dirt sits inside them, and no wash gets there. Then the cure is to dissolve them once more.
+They take another 0.05 g of the product, and of the dirt a few millionths of a gram (@sec:cry-price). The third wash already had nothing more to do. If the crystals are still not clean, the dirt sits inside them, and no wash gets there. Then the cure is to dissolve them once more.
 :::
 
 ::: misconception mis:cry-time-makes-crystals (A longer wait gives more and more)

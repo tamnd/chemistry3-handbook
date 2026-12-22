@@ -51,7 +51,7 @@ Four solids, each one as a share of what water of 80 °C can hold. What lies bet
 | Benzoic acid | 368 | 8.9 | 89 % |
 | Salicylic acid | 443 | 9.1 | 91 % |
 
-- **Epsom salt.** With $x$ grams of crystals, $38.6 - 0.488x = 0.262\,(100 - x)$. So $x = 12.4/0.226 = \qty{55}{g}$, and they hold 26.8 of the 38.6 g, 69 percent. Without the water in the crystals the share would be only 43 percent. The crystals take the water along, and so the cooling and the loss of water happen in one step.
+- **Epsom salt.** With $x$ grams of crystals, $38.6 - 0.488x = 0.262\,(100 - x)$. So $x = 12.4/0.226 = \qty{55}{g}$, and they hold 26.8 of the 38.6 g, 69 percent. Without the water in the crystals the share would be only 44 percent. The crystals take the water along, and so the cooling and the loss of water happen in one step.
 - **Sorted.** Cool it: both acids and Epsom salt. Take the water away: table salt. Neither is easy: sugar. More than half of it stays in the cold syrup, and if you take the water away, the syrup gets thicker and slower and keeps the dirt. You can cool, collect, take off some water, and cool again. @exr:cry-second-crop does this.
 - **Old numbers.** With a tenth less in the cold, the share climbs from 91 to 92 percent. The answer does not change. A yield like this is 1 minus a small number, and an error in a small number does little harm. For salt it is different: there the yield is a difference of two numbers that are nearly equal. The two rows of salt in the book, from two laboratories, give 5.7 and 6.3 percent.
 
