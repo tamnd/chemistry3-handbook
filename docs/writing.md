@@ -192,7 +192,7 @@ When you are not sure, the detail stays out, and the author decides. Do not keep
 
 ## 10. Figures
 
-Most of chemistry happens where no eye can see it, so the pictures come first (D8). The bar below is a minimum, from [plan/roadmap/levels.md](plan/roadmap/levels.md). `chb figs --count` prints the count of each chapter, and `chb check` gives F004 for a chapter under the bar: a warning in a draft, a fault in a complete volume. The second reader counts what a program cannot see: a figure for each main idea, each main result and each experiment. When in doubt, add a figure.
+Most of chemistry happens where no eye can see it, so the pictures come first (D8). The bar below is a minimum, from [plan/roadmap/levels.md](plan/roadmap/levels.md). `chb figs --count` prints the count of each chapter, and `chb check` gives F004 for a chapter under the bar: a warning in a draft, a fault in a complete volume. The program takes the mean over the pages of the opening, the sections and the labs. The pages of the notes, the summary, the problems and the answers do not count. The second reader counts what a program cannot see: a figure for each main idea, each main result and each experiment. When in doubt, add a figure.
 
 | Level | Figures |
 | --- | --- |
