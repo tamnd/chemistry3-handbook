@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="127.58pt" viewBox="0 0 378.1 127.58">
 <!-- figure p1-14-gecko-foot from figs/P1/p1-14-gecko-foot.py, function gecko_foot; fig:sti-gecko-foot -->
-<metadata id="m3-figure">{"name": "p1-14-gecko-foot", "source": "figs/P1/p1-14-gecko-foot.py", "function": "gecko_foot", "labels": ["fig:sti-gecko-foot"], "sha256": "c698d814766c6b7221f07196c768566f8436a93304b16c585e2f2aeb37946f32", "kind": "drawing", "alt": "Three round looks at the foot of a gecko, each enlarging a part of the last. First a toe with rows of hairs on a wall. Then one hair that splits into many fine tips, each tip on the wall. Then the end of a tip: its molecules touch those of the wall, with short dashed lines between them."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-gecko-foot", "source": "figs/P1/p1-14-gecko-foot.py", "function": "gecko_foot", "labels": ["fig:sti-gecko-foot"], "sha256": "6e921de75c8ed0635d56d0918798020ed3f08f69a601572b7f56fe9914eda94e", "kind": "drawing", "alt": "Three round looks at the foot of a gecko, each enlarging a part of the last. First a toe with rows of hairs on a wall. Then one hair that splits into many fine tips, each tip on the wall. Then the end of a tip: its molecules touch those of the wall, with short dashed lines between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

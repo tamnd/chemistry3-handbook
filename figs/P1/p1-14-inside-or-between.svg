@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="107.62pt" viewBox="0 0 378.1 107.62">
 <!-- figure p1-14-inside-or-between from figs/P1/p1-14-inside-or-between.py, function inside_or_between; fig:sti-inside-or-between -->
-<metadata id="m3-figure">{"name": "p1-14-inside-or-between", "source": "figs/P1/p1-14-inside-or-between.py", "function": "inside_or_between", "labels": ["fig:sti-inside-or-between"], "sha256": "0fd0ca03e1a33aeca6f3ced11c1512b45f8d47b0a5a6562523fd77ba8986a57d", "kind": "drawing", "alt": "Three water molecules side by side. Short thick sticks join each oxygen to its two hydrogens; they are labelled bond inside a molecule. Long dashed lines go from a hydrogen of one molecule to the oxygen of the next; they are labelled pull between two molecules."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-inside-or-between", "source": "figs/P1/p1-14-inside-or-between.py", "function": "inside_or_between", "labels": ["fig:sti-inside-or-between"], "sha256": "12d5eadc9f9e97bb36805811b51f97e1ef5df79da4a4b15a84f3cd3720bb5626", "kind": "drawing", "alt": "Three water molecules side by side. Short thick sticks join each oxygen to its two hydrogens; they are labelled bond inside a molecule. Long dashed lines go from a hydrogen of one molecule to the oxygen of the next; they are labelled pull between two molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

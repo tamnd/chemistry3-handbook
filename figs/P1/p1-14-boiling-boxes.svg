@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.16pt" viewBox="0 0 378.1 194.16">
 <!-- figure p1-14-boiling-boxes from figs/P1/p1-14-boiling-boxes.py, function boiling_boxes; fig:sti-boiling-boxes -->
-<metadata id="m3-figure">{"name": "p1-14-boiling-boxes", "source": "figs/P1/p1-14-boiling-boxes.py", "function": "boiling_boxes", "labels": ["fig:sti-boiling-boxes"], "sha256": "ace48e09404b32d273a5a8ef0bf9ea80506dc8523cef38700f9c0fe2e270f670", "kind": "particles", "alt": "On the left a box with six water molecules that touch, the liquid. An arrow with the word heat leads to four boxes. A has 12 loose hydrogen and 6 loose oxygen atoms. B has 6 hydrogen molecules and 3 oxygen molecules. C has 3 water molecules. D has 6 water molecules far apart."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-boiling-boxes", "source": "figs/P1/p1-14-boiling-boxes.py", "function": "boiling_boxes", "labels": ["fig:sti-boiling-boxes"], "sha256": "6e6779794c9f9d8e9cebc81b749c4a9b72c9c0933c3a67253b622d0ebb9ad6e9", "kind": "particles", "alt": "On the left a box with six water molecules that touch, the liquid. An arrow with the word heat leads to four boxes. A has 12 loose hydrogen and 6 loose oxygen atoms. B has 6 hydrogen molecules and 3 oxygen molecules. C has 3 water molecules. D has 6 water molecules far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

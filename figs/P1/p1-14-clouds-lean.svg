@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="83.23pt" viewBox="0 0 378.07 83.23">
 <!-- figure p1-14-clouds-lean from figs/P1/p1-14-clouds-lean.py, function clouds_lean; fig:sti-clouds-lean -->
-<metadata id="m3-figure">{"name": "p1-14-clouds-lean", "source": "figs/P1/p1-14-clouds-lean.py", "function": "clouds_lean", "labels": ["fig:sti-clouds-lean"], "sha256": "09d99bd64189daa030c95018d674c7c70acc961032eec65dc3c177d905925bcd", "kind": "drawing", "alt": "Three moments of two atoms side by side. First both clouds lie even around their nuclei. Then the cloud of the left atom has moved to the left, so its right side is slightly positive, and the cloud of the right atom has moved to the left too. Then both clouds lean to the right. In both cases arrows show that the atoms pull each other."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-clouds-lean", "source": "figs/P1/p1-14-clouds-lean.py", "function": "clouds_lean", "labels": ["fig:sti-clouds-lean"], "sha256": "daca2ab12e72ff6ae78995cf09fe91735c36d436bdf6183e3f679330418325a9", "kind": "drawing", "alt": "Three moments of two atoms side by side. First both clouds lie even around their nuclei. Then the cloud of the left atom has moved to the left, so its right side is slightly positive, and the cloud of the right atom has moved to the left too. Then both clouds lean to the right. In both cases arrows show that the atoms pull each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
