@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.06pt" height="168.05pt" viewBox="0 0 340.06 168.05">
 <!-- figure p2-04-problem-read-lines from figs/P2/p2-04-problem-read-lines.py, function problem_read_lines; fig:why-problem-read-lines -->
-<metadata id="m3-figure">{"name": "p2-04-problem-read-lines", "source": "figs/P2/p2-04-problem-read-lines.py", "function": "problem_read_lines", "labels": ["fig:why-problem-read-lines"], "sha256": "707a90fd644d2f3d33f47d182bfc513626a9e38da25eb8c24fd8d17fa75ed346", "kind": "graph", "alt": "Three straight lines of the Gibbs energy change against the temperature from 0 to 800 kelvin. A starts at plus 60 and crosses zero at 400. B starts at minus 80 and crosses zero at 500. C starts at minus 20 and falls slowly."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-problem-read-lines", "source": "figs/P2/p2-04-problem-read-lines.py", "function": "problem_read_lines", "labels": ["fig:why-problem-read-lines"], "sha256": "824e7161e5c9bb18f0b771a3cbe471572205c676e25e809539212506d6f74d47", "kind": "graph", "alt": "Three straight lines of the Gibbs energy change against the temperature from 0 to 800 kelvin. A starts at plus 60 and crosses zero at 400. B starts at minus 80 and crosses zero at 500. C starts at minus 20 and falls slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

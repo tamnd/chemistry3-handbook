@@ -4,7 +4,9 @@ The system is always teal (the accent), its surroundings are always orange, and 
 Each number that the text of the chapter gives is checked here with an `assert`.
 """
 
+import csv
 import importlib.util
+import itertools
 import math
 import random
 from pathlib import Path
@@ -308,3 +310,31 @@ def sheet_of_ice(n):
 
 assert (sheet_of_ice(2), sheet_of_ice(4)) == (18, 2970)
 assert f"{18 ** 0.25:.2f} {2970 ** (1 / 16):.3f} {(4 / 3) ** 1.5:.3f} {R * 1.5 * math.log(4 / 3):.2f}" == "2.06 1.648 1.540 3.59"
+
+# ------------------------------------------------------------------------------ the data lab: the sum that a reader makes
+with (ROOT / "data/P2/iapws-ice-water/extract/ice-heat-capacity.csv").open() as sheet:
+    ICE_ROWS = [(float(r["T_K"]), round(float(r["Cp_J_per_mol_K"]), 2)) for r in csv.DictReader(sheet)]    # as printed
+ICE_HEIGHTS = [(t, round(cp / t, 4) if t else 0.0) for t, cp in ICE_ROWS]
+WIDE_ROWS = [p for p in ICE_HEIGHTS if p[0] % 50 == 0 or p[0] == ZERO_C]
+
+
+def strips(points, low=0.0, high=ZERO_C):
+    """The area under straight lines from point to point, between two of the points."""
+    return sum((b - a) * (u + v) / 2 for (a, u), (b, v) in itertools.pairwise(points) if low <= a and b <= high)
+
+
+SUM_ICE = strips(ICE_HEIGHTS)
+assert len(ICE_ROWS) == 29 and len(WIDE_ROWS) == 7
+assert f"{strips(WIDE_ROWS):.2f} {SUM_ICE:.2f} {strips(ICE_ROWS):.0f}" == "36.86 37.95 5381"
+assert f"{strips([p for p in ICE_HEIGHTS if p[0] % 20 == 0 or p[0] > 260]):.2f}" == "38.04"
+assert abs(strips(ICE_HEIGHTS, high=10) - 0.135) < 1e-9 and f"{ICE_ROWS[1][1] / 3:.2f}" == "0.09"
+assert f"{SUM_ICE + 6.85 * ICE_HEIGHTS[-1][1]:.1f}" == "38.9"                       # with a last strip of 10 K
+LEGS = ((0, 100), (100, 200), (200, ZERO_C))
+LEG_HEAT = [strips(ICE_ROWS, *leg) for leg in LEGS]
+LEG_ENTROPY = [strips(ICE_HEIGHTS, *leg) for leg in LEGS]
+assert [f"{100 * x / sum(LEG_HEAT):.0f}" for x in LEG_HEAT] == ["14", "41", "45"]
+assert [f"{100 * x / SUM_ICE:.0f}" for x in LEG_ENTROPY] == ["34", "39", "27"]
+GAP = 69.90 - (37.95 + 21.99 + 6.59)
+assert f"{GAP:.2f} {100 * GAP / 37.95:.0f} {100 * GAP * ZERO_C / DH_FUS:.0f}" == "3.37 9 15"
+assert f"{3.170 * math.exp(GAP / R):.2f} {math.exp(GAP / R):.2f} {1.5 ** 100:.0e}" == "4.75 1.50 4e+17"
+assert f"{R * math.log(6):.1f} {0.02 * 37.95:.2f}" == "14.9 0.76" and 12 * MOL < 0.22 < GAP / 15

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="104.47pt" viewBox="0 0 371.18 104.47">
 <!-- figure p2-04-problem-more-ways from figs/P2/p2-04-problem-more-ways.py, function problem_more_ways; fig:why-problem-more-ways -->
-<metadata id="m3-figure">{"name": "p2-04-problem-more-ways", "source": "figs/P2/p2-04-problem-more-ways.py", "function": "problem_more_ways", "labels": ["fig:why-problem-more-ways"], "sha256": "8371c5459ba319c5dbc92ba7569c9d11eee9bafd933e8bd9e550dcb9092d879e", "kind": "drawing", "alt": "Three solids as squares with dots. A has four squares with 1, 0, 2 and 1 dots. B has six squares with 0, 1, 0, 1, 1 and 0 dots. C has three squares with 2, 0 and 3 dots."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-problem-more-ways", "source": "figs/P2/p2-04-problem-more-ways.py", "function": "problem_more_ways", "labels": ["fig:why-problem-more-ways"], "sha256": "ca617374d3267d625ce0f9ef2f6df6382ba4b52dc31564614f6f5738fdccc14a", "kind": "drawing", "alt": "Three solids as squares with dots. A has four squares with 1, 0, 2 and 1 dots. B has six squares with 0, 1, 0, 1, 1 and 0 dots. C has three squares with 2, 0 and 3 dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

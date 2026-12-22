@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.08pt" height="171.65pt" viewBox="0 0 303.08 171.65">
 <!-- figure p2-04-n2o4-turn from figs/P2/p2-04-n2o4-turn.py, function n2o4_turn; fig:why-n2o4-turn -->
-<metadata id="m3-figure">{"name": "p2-04-n2o4-turn", "source": "figs/P2/p2-04-n2o4-turn.py", "function": "n2o4_turn", "labels": ["fig:why-n2o4-turn"], "sha256": "870793bf7147b3e05dd93f2905fe5dd58b0e07c7e45f90aa73264f0ddd043248", "kind": "graph", "alt": "The Gibbs energy of N2O4 that splits into two NO2, against the temperature from 250 to 400 kelvin. The line falls from plus 13 to minus 13 kilojoules and crosses zero at 325 kelvin. At 298 kelvin it is plus 4.78. The left side is pale and has the name N2O4, the right side is brown and has the name 2 NO2."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-n2o4-turn", "source": "figs/P2/p2-04-n2o4-turn.py", "function": "n2o4_turn", "labels": ["fig:why-n2o4-turn"], "sha256": "9960ac806805f2de1a6aa7dcfca44d242c52f50202e214df060c89c0cd757c9c", "kind": "graph", "alt": "The Gibbs energy of N2O4 that splits into two NO2, against the temperature from 250 to 400 kelvin. The line falls from plus 13 to minus 13 kilojoules and crosses zero at 325 kelvin. At 298 kelvin it is plus 4.78. The left side is pale and has the name N2O4, the right side is brown and has the name 2 NO2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="176.47pt" viewBox="0 0 302.5 176.47">
 <!-- figure p2-04-solution-hand-warmer from figs/P2/p2-04-solution-hand-warmer.py, function solution_hand_warmer; fig:why-solution-hand-warmer -->
-<metadata id="m3-figure">{"name": "p2-04-solution-hand-warmer", "source": "figs/P2/p2-04-solution-hand-warmer.py", "function": "solution_hand_warmer", "labels": ["fig:why-solution-hand-warmer"], "sha256": "4eee2873f38cde53039f37ad876b43d8e836c390af535d4f3ba052beee061783", "kind": "graph", "alt": "Three bars in kilojoules. The enthalpy change goes from 0 down to minus 1648.4. The entropy term starts there and goes up by only 163.9. The Gibbs energy change goes from 0 down to minus 1484.5."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-solution-hand-warmer", "source": "figs/P2/p2-04-solution-hand-warmer.py", "function": "solution_hand_warmer", "labels": ["fig:why-solution-hand-warmer"], "sha256": "f7717891c50a52c94c5b826324115889b5598f48296bfee5afd266e0d4d458b2", "kind": "graph", "alt": "Three bars in kilojoules. The enthalpy change goes from 0 down to minus 1648.4. The entropy term starts there and goes up by only 163.9. The Gibbs energy change goes from 0 down to minus 1484.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

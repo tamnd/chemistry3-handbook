@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="183.67pt" viewBox="0 0 302.5 183.67">
 <!-- figure p2-04-cold-pack-ledger from figs/P2/p2-04-cold-pack-ledger.py, function cold_pack_ledger; fig:why-cold-pack-ledger -->
-<metadata id="m3-figure">{"name": "p2-04-cold-pack-ledger", "source": "figs/P2/p2-04-cold-pack-ledger.py", "function": "cold_pack_ledger", "labels": ["fig:why-cold-pack-ledger"], "sha256": "e348133b02ab5ff9147942e5a754612f3cdf5fba09947a20e787e63d601e7a21", "kind": "graph", "alt": "Three bars in kilojoules for each mole. The first goes from 0 up to 25.69, the enthalpy change. The second starts at that height and goes down by 32.41, T times the entropy change. It ends below zero. The third bar goes from 0 down to minus 6.72, the change of the Gibbs energy."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-cold-pack-ledger", "source": "figs/P2/p2-04-cold-pack-ledger.py", "function": "cold_pack_ledger", "labels": ["fig:why-cold-pack-ledger"], "sha256": "cdd31af1feb84977b7e8edf7a1a879e13ed71f322c8108fba41a7915bfd94ce0", "kind": "graph", "alt": "Three bars in kilojoules for each mole. The first goes from 0 up to 25.69, the enthalpy change. The second starts at that height and goes down by 32.41, T times the entropy change. It ends below zero. The third bar goes from 0 down to minus 6.72, the change of the Gibbs energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

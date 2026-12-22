@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="148.89pt" viewBox="0 0 339.92 148.89">
 <!-- figure p2-04-lime-loop from figs/P2/p2-04-lime-loop.py, function lime_loop; fig:why-lime-loop -->
-<metadata id="m3-figure">{"name": "p2-04-lime-loop", "source": "figs/P2/p2-04-lime-loop.py", "function": "lime_loop", "labels": ["fig:why-lime-loop"], "sha256": "45ff31c473a7138ef6ab9f779b6085a80bf61d568393994c597e36a5c2c86422", "kind": "apparatus", "alt": "Two vessels side by side. The left one, at 580 to 700 degrees, takes in smoke and gives off smoke without most of its carbon dioxide. Calcium carbonate goes to the right vessel, above 900 degrees, which gives off carbon dioxide. Calcium oxide goes back to the left."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-lime-loop", "source": "figs/P2/p2-04-lime-loop.py", "function": "lime_loop", "labels": ["fig:why-lime-loop"], "sha256": "2d13788dd31124427f972517a0ff28183c8fa2b5d2751868704cc0b731d95da4", "kind": "apparatus", "alt": "Two vessels side by side. The left one, at 580 to 700 degrees, takes in smoke and gives off smoke without most of its carbon dioxide. Calcium carbonate goes to the right vessel, above 900 degrees, which gives off carbon dioxide. Calcium oxide goes back to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

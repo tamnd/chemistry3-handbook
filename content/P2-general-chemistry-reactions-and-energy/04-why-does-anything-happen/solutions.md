@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:counting
 1. There are eight arrangements: LLL, LLR, LRL, RLL, LRR, RLR, RRL and RRR. The four splits have 1, 3, 3 and 1 ways.
 2. 184 756 times. Ten heads can come in 184 756 ways and twenty heads in one way.
-3. Each particle has two halves in place of one, so the factor is $2^{40}$, about $1.1\times10^{12}$.
+3. Now each particle can be in one of two halves, so the factor is $2^{40}$, about $1.1\times10^{12}$.
 4. It ends near 10 packets, so it loses about 30. Solid B gets them and gets warmer. It has four times as many places, so the packets for each place rise only from 0.25 to 1.
 :::
 
@@ -78,13 +78,13 @@ C looks like the winner if you count packets, or if you find that a crowded pict
 ::: answer exr:why-read-the-box
 1. $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$.
 2. It goes down.
-3. The third case, and it needs a low temperature.
+3. Both are below zero, and it needs a low temperature.
 :::
 
 ::: solution exr:why-read-the-box
 1. Before, there are two molecules with two N and six with two H. After, there are four molecules with one N and three H. So $\ce{2 N2 + 6 H2 -> 4 NH3}$, and divided by two it is $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$. The atoms agree: 4 N and 12 H on each side of the picture.
 2. It goes down. Eight particles of gas have become four, and fewer particles have fewer ways to share the room and the energy.
-3. $\Delta H < 0$ and $\Delta S < 0$. The heat pulls toward ammonia and the entropy pulls back. At a low temperature $T\,\Delta S$ is small, and the reaction can run.
+3. $\Delta H < 0$ and $\Delta S < 0$, the third case of @fig:why-four-cases. The heat pulls toward ammonia and the entropy pulls back. At a low temperature $T\,\Delta S$ is small, and the reaction can run.
 :::
 
 ::: answer exr:why-ammonia
@@ -140,7 +140,7 @@ For a room of 40 m³ about 1 in $10^{3\times10^{26}}$. The small box has an edge
 
 ::: solution exr:why-air-in-half
 1. A room of 5 m by 3.2 m and 2.5 m high has 40 m³, which is 40 000 L. That is $40\,000/24.8 = 1.6\times10^3$ mol, or $9.7\times10^{26}$ molecules.
-2. Each molecule is in the other half with a chance of one half, so all of them are there with a chance of $(1/2)^{9.7\times10^{26}}$. The logarithm of 2 to the base 10 is 0.301, so this is 1 in $10^{2.9\times10^{26}}$. Another room changes the number in the exponent and not the answer: you can breathe on.
+2. Each molecule is in the left half with a chance of one half, so all of them are there with a chance of $(1/2)^{9.7\times10^{26}}$. The logarithm of 2 to the base 10 is 0.301, so this is 1 in $10^{2.9\times10^{26}}$. Another room changes the number in the exponent and not the answer: you can breathe on.
 3. $2^{10} = 1024$, so the box may hold ten molecules. One mole has \qty{0.0248}{m^3}. Divided by the number of molecules in a mole this is \qty{4.1e-26}{m^3} for each molecule, and \qty{4.1e-25}{m^3} for ten. The edge is the cube root, \qty{7.4e-9}{m}, or 7.4 nm. The box is about 25 water molecules wide.
 :::
 
@@ -166,7 +166,7 @@ $$ \Delta S = 118.91 - 41.71 \times \ln\frac{373.15}{298.15} = \qty{109.55}{J/(m
 
 ::: solution exr:why-boudouard
 1. $\Delta H^\circ = 2 \times (-110.52) + 393.51 = \qty{172.47}{kJ/mol}$. $\Delta S^\circ = 2 \times 197.67 - 5.74 - 213.74 = \qty{175.86}{J/(mol K)}$. $\Delta G^\circ = 172.47 - 298.15 \times 0.17586 = \qty{120.04}{kJ/mol}$. Cold coal is safe from this reaction.
-2. $T = 172\,470/175.86 = \qty{981}{K}$, or about 710 °C. Red heat is about the place where the answer turns. No outside energy and no second principle is needed. One mole of gas becomes two, and at red heat this pays for the entropy that the surroundings lose with the heat.
+2. $T = 172\,470/175.86 = \qty{981}{K}$, or about 710 °C. Red heat is about the place where the answer turns. The reaction takes its heat from the glowing surroundings, and it needs no extra principle. One mole of gas becomes two, and at red heat this pays for the entropy that the surroundings lose with the heat.
 3. Hot coal turns the carbon dioxide of the fire into carbon monoxide, and with little air it does not burn on to carbon dioxide. The gas has no colour and no smell, and in a closed room it kills. A stove needs its draught until the glow is out, and a room with a stove needs an alarm for carbon monoxide.
 :::
 
@@ -206,7 +206,7 @@ The ledger of the hand warmer, in kJ/mol for four moles of iron. The heat goes f
 1. The two have the same mass, so the end lies in the middle, at 50 °C or 323.15 K. With @eq:why-warming and 4180 J/K for each kilogram:
 $$ 4180 \times \ln\frac{323.15}{353.15} = \qty{-371}{J/K}, \qquad 4180 \times \ln\frac{323.15}{293.15} = \qty{407}{J/K}. $$
 2. The sum is +36 J/K. To go back it would have to fall by the same amount, and nothing in the surroundings pays for it.
-3. The molecules of the two litres are alike, so their places do not matter here. The packets of energy were crowded in one litre, and now both share them, as in @fig:why-quanta.
+3. The molecules of the two kilograms are alike, so their places do not matter here. The packets of energy were crowded in one of them, and now both share them, as in @fig:why-quanta.
 :::
 
 ::: answer exr:why-vapour

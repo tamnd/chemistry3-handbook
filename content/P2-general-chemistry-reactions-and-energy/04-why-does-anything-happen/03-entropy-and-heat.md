@@ -118,7 +118,7 @@ At 0 °C the two sides cancel, and ice and water stay together for as long as yo
 
 One number in the example is not exact. Ice and water have different heat capacities, so 6007 J and 21.99 J/K change a little with the temperature. If you take this into account, with the heat capacities of [@feistel2006, table 13] and [@wagman1968], the total at −10 °C is −0.81 in place of −0.84. The signs stay the same.
 
-The three guesses of the opening have their answer now. The third was right: something besides the energy counts, and the temperature sets how much. The energy does not disappear from the story. It comes in as the heat that the surroundings lose, divided by their temperature.
+The three guesses of the opening have their answer now. The first is wrong: the water has 6007 J more for each mole than the ice, and in the room the ice melts all the same. The second compares 0 °C with the spark of a match. But a spark starts a change that then goes on without it, and no spark makes ice melt at −10 °C. 0 °C is not a starting signal. It is the place where the total changes its sign. The third guess is right: something besides the energy counts, and the temperature sets how much. The energy does not disappear from the story. It comes in as the heat that the surroundings lose, divided by their temperature.
 
 ::: check chk:entropy-and-heat
 1. A split has 184 756 ways. What is $\ln W$, and what is $S$ in J/K?

@@ -26,6 +26,7 @@ A program typed the coefficients from the page images. For the ice, a second pro
 ## Uncertainty
 
 - The first release states a standard uncertainty of 2 percent for the heat capacity, and of 2 J/(kg K) for the entropy, at normal pressure. For a mole the second one is 0.04 J/(mol K).
+- The small uncertainty of the entropy is not the uncertainty of the sum of heat over temperature. It comes from the count at 0 K and from the tabulated entropy of liquid water at 25 °C, and that entropy is one of the data of the fit (Feistel and Wagner 2006, table 5 and section 4.2). For the way from below, use 12 J/(kg K), or 0.2 J/(mol K), which Giauque and Stout gave from their heat capacities (same section).
 - A formula has no scatter. The points of the table lie on a smooth curve because they come from one equation, and this says nothing about the error.
 - The release says that the measurements between 60 K and 100 K scatter more than the laboratories expected.
 - Two values of the entropy at 0 K are in the release. `s0_absolute` is computed from the places of the hydrogen atoms (189.13 J/(kg K)). `s0_iapws95` sets the entropy of liquid water at the triple point to zero.

@@ -32,7 +32,7 @@ The difficulty is not in $\Delta G$. The hot vessel makes the grains denser and 
 2. Somebody says: "Evolution makes complicated living things out of simple ones, so it breaks the second law." What do you answer in two sentences? And which question of the other person is still a good one?
 3. If the entropy of everything goes up, how could there be so much less of it in the past? The chapter does not answer this. Nobody has an answer that all physicists accept.
 
-Something to show a friend: throw ten coins, note the number of heads, and do it thirty times. Let your friend guess first how often there will be exactly five. Then make a row of crosses above each number, and look for the peak of Section 4.2. Five heads should come in about 7 of the 30 throws. All ten will not come, and you can say how long to wait for it.
+Something to show a friend: throw ten coins, note the number of heads, and do it thirty times. Let your friend guess first how often there will be exactly five. Then make a row of crosses above each number, and look for the peak of @sec:why-narrow-peak. Five heads should come in about 7 of the 30 throws. All ten will hardly ever come, about once in 1024 throws.
 
 ## Where to read more
 
