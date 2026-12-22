@@ -21,7 +21,7 @@ You weigh ten pairs. Each pair has twenty slow drops and twenty fast drops. Two 
 Read this first. The lab uses only water, but water, a scale and a syringe can each cause trouble.
 
 - **Wear:** safety glasses, you and everyone at the table, whenever the syringe is in use. A syringe that is pushed hard squirts.
-- **The syringe:** use a new one from the pharmacy that never had a needle. Keep its small cap away from small children, because they can choke on it. After the lab write "lab" on the syringe, and never give medicine or food with it.
+- **The syringe:** use a new one from the pharmacy that never had a needle. Keep the small cap and the coin away from small children, because they can choke on them. After the lab write "lab" on the syringe, and never give medicine or food with it.
 - **The scale:** use one that runs on a battery. Water and the socket stay apart, so a scale with a cable does not take part. Wipe up drops on the scale and on the floor at once, because a wet floor is slippery.
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
 - **Throw away:** the water goes into the sink. Nobody drinks it, because it has been through the lab syringe. Wash the cup with soap.
