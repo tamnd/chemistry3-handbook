@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.88pt" height="203.78pt" viewBox="0 0 299.88 203.78">
 <!-- figure f1-04-three-intervals from figs/F1/f1-04-three-intervals.py, function three_intervals; fig:slo-three-intervals -->
-<metadata id="m3-figure">{"name": "f1-04-three-intervals", "source": "figs/F1/f1-04-three-intervals.py", "function": "three_intervals", "labels": ["fig:slo-three-intervals"], "sha256": "d61129a7081b0665830d585a6f6cd93f27853dca63198bf062be7861c4380729", "kind": "graph", "alt": "The angle of the light against the time for all readings of one day, from 47 degrees down to minus 10 degrees. Three straight lines join two readings each: from 15 to 60 minutes the slope is minus 0.178 degrees per minute, from 60 to 240 minutes minus 0.135, and from 15 to 630 minutes minus 0.087."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-three-intervals", "source": "figs/F1/f1-04-three-intervals.py", "function": "three_intervals", "labels": ["fig:slo-three-intervals"], "sha256": "c545af3fa970ac83160114e506f8768f069d4e582d1f484790257653a38a73cf", "kind": "graph", "alt": "The angle of the light against the time for all readings of one day, from 47 degrees down to minus 10 degrees. Three straight lines join two readings each: from 15 to 60 minutes the slope is minus 0.178 degrees per minute, from 60 to 240 minutes minus 0.135, and from 15 to 630 minutes minus 0.087."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

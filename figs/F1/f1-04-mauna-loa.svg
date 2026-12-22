@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="141.42pt" viewBox="0 0 376.1 141.42">
 <!-- figure f1-04-mauna-loa from figs/F1/f1-04-mauna-loa.py, function mauna_loa; fig:slo-mauna-loa -->
-<metadata id="m3-figure">{"name": "f1-04-mauna-loa", "source": "figs/F1/f1-04-mauna-loa.py", "function": "mauna_loa", "labels": ["fig:slo-mauna-loa"], "sha256": "edb2b61b7068f35e647791ccdc4641bce253b18cde1bc5f2572669afc714fe05", "kind": "graph", "alt": "Two graphs of the carbon dioxide in the air of Mauna Loa. (a) From 1995 to 2026 a line with one tooth for each year climbs from about 361 to 430 ppm. (b) From January 2024 to April 2026 the months stand as points: they rise to May 2024, fall to September 2024, rise to 429.66 in May 2025, fall to 424.11 in September 2025 and rise again."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-mauna-loa", "source": "figs/F1/f1-04-mauna-loa.py", "function": "mauna_loa", "labels": ["fig:slo-mauna-loa"], "sha256": "05e7b1cbf79c6345b59d422078b85f3026a50c044c85a88e4397ca04d909779b", "kind": "graph", "alt": "Two graphs of the carbon dioxide in the air of Mauna Loa. (a) From 1995 to 2026 a line with one tooth for each year climbs from about 361 to 430 ppm. (b) From January 2024 to April 2026 the months stand as points: they rise to May 2024, fall to September 2024, rise to 429.66 in May 2025, fall to 424.11 in September 2025 and rise again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

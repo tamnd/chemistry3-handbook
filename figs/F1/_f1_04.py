@@ -81,3 +81,22 @@ assert round((NRT / 1.1 - NRT) / 0.1, 2) == -22.54 and round((NRT / 1.01 - NRT) 
 MELTED = 100 / 18.015 * 6007 / 100 / 60                # min, until the last ice is gone (feistel2006, table 19)
 WARMING = 100 / (200 * 4.18) * 60                      # K/min, the slope after that
 assert round(MELTED, 1) == 5.6 and round(WARMING, 1) == 7.2
+
+
+# ------------------------------------------------------------------------------- one nanogram of technetium-99m (lnhb)
+HALF = 6.0067                                          # h
+K_TC = math.log(2) / HALF                              # 1/h
+N_TC = 1e-9 / 98.906 * N_A                             # nuclei at the start
+PER_S = K_TC / 3600 * N_TC                             # decays in a second at the start
+assert round(K_TC / 3600 * 1e5, 3) == 3.205 and round(N_TC / 1e12, 2) == 6.09 and round(PER_S / 1e8, 2) == 1.95
+
+
+# ------------------------------------------------------------------------------- the law of Arrhenius for 50 kJ/mol
+def rise(celsius, energy=50000.0):
+    """ln of the rate constant over its value at 25 °C."""
+    return energy / 8.31446261815324 * (1 / 298.15 - 1 / (celsius + 273.15))
+
+
+PER_K = 50000.0 / 8.31446261815324 / 298.15 ** 2       # 1/K, the slope of ln k at 25 °C
+assert round(PER_K, 4) == 0.0676 and round(rise(35), 2) == 0.65 and round(math.exp(rise(35)), 2) == 1.92
+assert round(math.exp(10 * PER_K), 2) == 1.97
