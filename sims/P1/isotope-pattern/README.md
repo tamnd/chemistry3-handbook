@@ -1,6 +1,6 @@
 # isotope-pattern
 
-The mass spectrum of a whole molecule, from its formula and the isotopes of its elements (P1, Chapter 4). It is computed, not measured.
+The mass spectrum of a whole molecule, from its formula and the isotopes of its elements (P1, Chapter 4, Section 4.5). It is computed, not measured.
 
 Each atom of a molecule is one isotope of its element, taken at random, and the atoms do not know of each other. So the chances multiply and the masses add. The program starts with a molecule of no atoms and adds the elements one after the other. When it joins two parts, each peak of the first meets each peak of the second. This is a convolution. It is exact, and no chance is thrown.
 
