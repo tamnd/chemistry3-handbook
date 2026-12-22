@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="176.75pt" viewBox="0 0 370.05 176.75">
 <!-- figure s13-11-sodium-water-balls from figs/S13/s13-11-sodium-water-balls.py, function balls; fig:fam-sodium-water-balls -->
-<metadata id="m3-figure">{"name": "s13-11-sodium-water-balls", "source": "figs/S13/s13-11-sodium-water-balls.py", "function": "balls", "labels": ["fig:fam-sodium-water-balls"], "sha256": "4639a81be3dbf2bc53c2c0c9ede055805ca8028ed9459fcf175ccb8dc099c08b", "kind": "particles", "alt": "Two boxes. Before: two sodium atoms and two water particles, each with one oxygen and two hydrogen atoms. After: two sodium ions with the charge plus, two hydroxide ions with the charge minus, and one pair of hydrogen atoms. Under both boxes the count is the same: two sodium, four hydrogen, two oxygen, and the total charge zero."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-sodium-water-balls", "source": "figs/S13/s13-11-sodium-water-balls.py", "function": "balls", "labels": ["fig:fam-sodium-water-balls"], "sha256": "66f2322886506bee5fe5b04d4669655b7f6e242a3b9709fc259ff35ed50fa583", "kind": "particles", "alt": "Two boxes. Before: two sodium atoms and two water particles, each with one oxygen and two hydrogen atoms. After: two sodium ions with the charge plus, two hydroxide ions with the charge minus, and one pair of hydrogen atoms. Under both boxes the count is the same: two sodium, four hydrogen, two oxygen, and the total charge zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

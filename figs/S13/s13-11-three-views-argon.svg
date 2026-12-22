@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.52pt" viewBox="0 0 378.07 127.52">
 <!-- figure s13-11-three-views-argon from figs/S13/s13-11-three-views-argon.py, function argon; fig:fam-three-views-argon -->
-<metadata id="m3-figure">{"name": "s13-11-three-views-argon", "source": "figs/S13/s13-11-three-views-argon.py", "function": "argon", "labels": ["fig:fam-three-views-argon"], "sha256": "499a543d48584989f581424716c0976a4f25009cafedce574987dacec5d542da", "kind": "three-views", "alt": "Argon in three views. What you see: a closed glass tube with a thin gas glows red-violet when a current flows. What the particles do: nine argon atoms fly about, and each one is by itself. What the symbols say: Ar, with 2, 8 and 8 electrons in its shells, and 15.8 electronvolts for the first electron."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-three-views-argon", "source": "figs/S13/s13-11-three-views-argon.py", "function": "argon", "labels": ["fig:fam-three-views-argon"], "sha256": "53055d4e76e00dfabd019f9409685948939fb2a9c5646e0864a8dd35eede713f", "kind": "three-views", "alt": "Argon in three views. What you see: a closed glass tube with a thin gas glows red-violet when a current flows. What the particles do: nine argon atoms fly about, and each one is by itself. What the symbols say: Ar, with 2, 8 and 8 electrons in its shells, and 15.8 electronvolts for the first electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

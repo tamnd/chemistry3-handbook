@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.63pt" height="153.68pt" viewBox="0 0 362.63 153.68">
 <!-- figure s13-11-summary-three-families from figs/S13/s13-11-summary-three-families.py, function three; fig:fam-summary-three-families -->
-<metadata id="m3-figure">{"name": "s13-11-summary-three-families", "source": "figs/S13/s13-11-summary-three-families.py", "function": "three", "labels": ["fig:fam-summary-three-families"], "sha256": "a3b49d2f5329158c0941981d5075b8824a4f245ad2d5ab2a7b8b4eed3db593e6", "kind": "periodic-table", "alt": "Three columns of cards. Alkali metals, group 1: Li, Na, K, Rb, Cs; one outer electron, and it is cheap; faster with water down the column. Halogens, group 17: F, Cl, Br, I; one short of eight, so they take one; up the column they take from those below. Noble gases, group 18: He, Ne, Ar, Kr, Xe, Rn; eight outer electrons, helium two, single atoms; heavier and boiling hotter down the column."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-summary-three-families", "source": "figs/S13/s13-11-summary-three-families.py", "function": "three", "labels": ["fig:fam-summary-three-families"], "sha256": "3131238c89cfe3f42581acd345a6ead50892cd636b49f88a7b01d3f59630a8be", "kind": "periodic-table", "alt": "Three columns of cards. Alkali metals, group 1: Li, Na, K, Rb, Cs; one outer electron, and it is cheap; faster with water down the column. Halogens, group 17: F, Cl, Br, I; one short of eight, so they take one; up the column they take from those below. Noble gases, group 18: He, Ne, Ar, Kr, Xe, Rn; eight outer electrons, helium two, single atoms; heavier and boiling hotter down the column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

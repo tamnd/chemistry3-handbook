@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-11-near-and-far-electron from figs/S13/s13-11-near-and-far-electron.py, function four; fig:fam-near-and-far-electron -->
-<metadata id="m3-figure">{"name": "s13-11-near-and-far-electron", "source": "figs/S13/s13-11-near-and-far-electron.py", "function": "four", "labels": ["fig:fam-near-and-far-electron"], "sha256": "86b19c5953fb9eabf4e1f79ee7db41366137ceaf946d3276c4aedd511c09f76e", "kind": "drawing", "alt": "Four shell pictures in a row. Lithium has two rings with 2 and 1 electrons, and potassium four rings with 2, 8, 8 and 1. Fluorine has two rings with 2 and 7, and bromine four rings with 2, 8, 18 and 7. Under them stands: near, held well; far, lost easily; near, pulls one in well; far, pulls less."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-near-and-far-electron", "source": "figs/S13/s13-11-near-and-far-electron.py", "function": "four", "labels": ["fig:fam-near-and-far-electron"], "sha256": "d2245f5972d4225e966dd394c80962546f1e0c317eaa053047a134c81a06f77c", "kind": "drawing", "alt": "Four shell pictures in a row. Lithium has two rings with 2 and 1 electrons, and potassium four rings with 2, 8, 8 and 1. Fluorine has two rings with 2 and 7, and bromine four rings with 2, 8, 18 and 7. Under them stands: near, held well; far, lost easily; near, pulls one in well; far, pulls less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

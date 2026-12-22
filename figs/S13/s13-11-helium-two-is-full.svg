@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s13-11-helium-two-is-full from figs/S13/s13-11-helium-two-is-full.py, function two; fig:fam-helium-two-is-full -->
-<metadata id="m3-figure">{"name": "s13-11-helium-two-is-full", "source": "figs/S13/s13-11-helium-two-is-full.py", "function": "two", "labels": ["fig:fam-helium-two-is-full"], "sha256": "bebf079cab8c4f5efb4f40e164e796b7c6f43357823f95364a461b9ae4db778b", "kind": "particles", "alt": "Three shell pictures. Helium has one ring with 2 electrons: the first shell is full. Beryllium has rings with 2 and 2: two of eight places. Neon has rings with 2 and 8: the second shell is full."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-helium-two-is-full", "source": "figs/S13/s13-11-helium-two-is-full.py", "function": "two", "labels": ["fig:fam-helium-two-is-full"], "sha256": "8b6a25b47cea562f908f3317c5ffa21d73e7dd1e1f1512bff62df853c4df695e", "kind": "particles", "alt": "Three shell pictures. Helium has one ring with 2 electrons: the first shell is full. Beryllium has rings with 2 and 2: two of eight places. Neon has rings with 2 and 8: the second shell is full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

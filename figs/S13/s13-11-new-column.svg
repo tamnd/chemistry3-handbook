@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.14pt" height="192.4pt" viewBox="0 0 375.14 192.4">
 <!-- figure s13-11-new-column from figs/S13/s13-11-new-column.py, function column; fig:fam-new-column -->
-<metadata id="m3-figure">{"name": "s13-11-new-column", "source": "figs/S13/s13-11-new-column.py", "function": "column", "labels": ["fig:fam-new-column"], "sha256": "324c0cf5afb97c8dd548519fe76e32733417f9fb27f0393de73c55c29b9491a9", "kind": "periodic-table", "alt": "The periodic table with its last column in blue: helium, neon, argon, krypton, xenon and radon. Beside each of them stands a year: 1895, 1898, 1894, 1898, 1898 and 1900. A line over the table says that the table of 1869 had no such column."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-new-column", "source": "figs/S13/s13-11-new-column.py", "function": "column", "labels": ["fig:fam-new-column"], "sha256": "630ad757237fa6063713b99d5428e57e46e9d444b343ae25252553009ee2a81f", "kind": "periodic-table", "alt": "The periodic table with its last column in blue: helium, neon, argon, krypton, xenon and radon. Beside each of them stands a year: 1895, 1898, 1894, 1898, 1898 and 1900. A line over the table says that the table of 1869 had no such column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.3pt" height="176.47pt" viewBox="0 0 375.3 176.47">
 <!-- figure s13-11-two-rows-of-dots from figs/S13/s13-11-two-rows-of-dots.py, function rows; fig:fam-two-rows-of-dots -->
-<metadata id="m3-figure">{"name": "s13-11-two-rows-of-dots", "source": "figs/S13/s13-11-two-rows-of-dots.py", "function": "rows", "labels": ["fig:fam-two-rows-of-dots"], "sha256": "4a1bfeed84d795ece18b1156c213a1081734b592f1bd79784894558589989e23", "kind": "graph", "alt": "A line of mass from 2.296 to 2.313 grams with two rows of dots. The twelve dots of nitrogen from the air stand close together near 2.310 grams. The eight dots of nitrogen from chemicals stand farther to the left, near 2.2995 grams. Between the two rows there is a gap of 8 milligrams with no dot in it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-two-rows-of-dots", "source": "figs/S13/s13-11-two-rows-of-dots.py", "function": "rows", "labels": ["fig:fam-two-rows-of-dots"], "sha256": "3a49d0d72873abcee9a3d65f256b1e3c7c8b7fea36c77787814fe38f2da78435", "kind": "graph", "alt": "A line of mass from 2.296 to 2.313 grams with two rows of dots. The twelve dots of nitrogen from the air stand close together near 2.310 grams. The eight dots of nitrogen from chemicals stand farther to the left, near 2.2995 grams. Between the two rows there is a gap of 8 milligrams with no dot in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

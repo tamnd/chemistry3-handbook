@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s13-11-temperature-and-state from figs/S13/s13-11-temperature-and-state.py, function jars; fig:fam-temperature-and-state -->
-<metadata id="m3-figure">{"name": "s13-11-temperature-and-state", "source": "figs/S13/s13-11-temperature-and-state.py", "function": "jars", "labels": ["fig:fam-temperature-and-state"], "sha256": "7baa42857dec58c5ee7e99fe8c45ebfa74b6d54fa7f1dfb0322abeb712e1eb68", "kind": "drawing", "alt": "Four closed jars at minus 20 degrees Celsius. Fluorine and chlorine are gases, and bromine and iodine lie as solid pieces on the floor of their jars. A thermometer beside them stands at minus 20."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-temperature-and-state", "source": "figs/S13/s13-11-temperature-and-state.py", "function": "jars", "labels": ["fig:fam-temperature-and-state"], "sha256": "49588b434255453c7435c85ec9cec969b4eb0488237ac59e675f1a66efc17c43", "kind": "drawing", "alt": "Four closed jars at minus 20 degrees Celsius. Fluorine and chlorine are gases, and bromine and iodine lie as solid pieces on the floor of their jars. A thermometer beside them stands at minus 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

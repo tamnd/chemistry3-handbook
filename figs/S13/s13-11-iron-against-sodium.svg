@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s13-11-iron-against-sodium from figs/S13/s13-11-iron-against-sodium.py, function two; fig:fam-iron-against-sodium -->
-<metadata id="m3-figure">{"name": "s13-11-iron-against-sodium", "source": "figs/S13/s13-11-iron-against-sodium.py", "function": "two", "labels": ["fig:fam-iron-against-sodium"], "sha256": "8bd6c524f27cb8ab4ddcb139e505c000dbc8dd195931d5945ffdbcbdaad26092", "kind": "graph", "alt": "Two bar charts and a box. The density of sodium is 0.97 and that of iron 7.88 grams for each cubic centimetre. Sodium melts at 98 and iron at 1536 degrees Celsius. The box says: with water, sodium takes seconds and iron takes days."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-iron-against-sodium", "source": "figs/S13/s13-11-iron-against-sodium.py", "function": "two", "labels": ["fig:fam-iron-against-sodium"], "sha256": "d580ba41ee385f4145d8eebaa9964123abddd41ca643ba78d870ef3e47dc9928", "kind": "graph", "alt": "Two bar charts and a box. The density of sodium is 0.97 and that of iron 7.88 grams for each cubic centimetre. Sodium melts at 98 and iron at 1536 degrees Celsius. The box says: with water, sodium takes seconds and iron takes days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

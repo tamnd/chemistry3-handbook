@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s13-11-salts-of-the-halogens from figs/S13/s13-11-salts-of-the-halogens.py, function salts; fig:fam-salts-of-the-halogens -->
-<metadata id="m3-figure">{"name": "s13-11-salts-of-the-halogens", "source": "figs/S13/s13-11-salts-of-the-halogens.py", "function": "salts", "labels": ["fig:fam-salts-of-the-halogens"], "sha256": "fa766c9eeb9bf1deeeef3a4b1cf100f21c06846e0a3d74dbfa1c843d8d4876c8", "kind": "particles", "alt": "Four squares of sixteen balls, four in each row. In each square sodium ions with the charge plus and the ions of one halogen with the charge minus take turns, so that each ion has only ions of the other kind beside it. The halogens are fluorine, chlorine, bromine and iodine."}</metadata>
+<metadata id="m3-figure">{"name": "s13-11-salts-of-the-halogens", "source": "figs/S13/s13-11-salts-of-the-halogens.py", "function": "salts", "labels": ["fig:fam-salts-of-the-halogens"], "sha256": "7c494cb73085def96f42c4063b1f3c49b2cef81cb7be1e900a35d06bd46d336d", "kind": "particles", "alt": "Four squares of sixteen balls, four in each row. In each square sodium ions with the charge plus and the ions of one halogen with the charge minus take turns, so that each ion has only ions of the other kind beside it. The halogens are fluorine, chlorine, bromine and iodine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
