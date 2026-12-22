@@ -1,6 +1,6 @@
 /* P2, chapter 4: the number of ways of each split of N particles between two halves of a box. The bars are the counts
    relative to the largest one. With more than 120 particles the bars are finer than the lines of a screen, and one
-   shape stands for them. The faint curve is the peak for 20 particles, on the same axis. */
+   shape stands for them. With more than 20 particles, a faint curve shows the peak for 20 on the same axis. */
 chbFigure("ways-against-split", (function () {
   var W = 400, H = 216, X0 = 40, X1 = 372, Y0 = 170, Y1 = 48;
   var kept = {};
@@ -28,7 +28,7 @@ chbFigure("ways-against-split", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var c = count(v.n);
-      return { n: v.n, off: 50 / Math.sqrt(v.n), middle: c.middle, ten: c.ten, say: v.n <= 8 ? "few" : v.n < 100 ? "some" : "many" };
+      return { n: v.n, away: 50 / Math.sqrt(v.n), middle: c.middle, ten: c.ten, say: v.n <= 8 ? "few" : v.n < 100 ? "some" : "many" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", rel = count(v.n).rel, i, w = (X1 - X0) / v.n, a = Math.min(w * 0.4, 14);
@@ -40,7 +40,7 @@ chbFigure("ways-against-split", (function () {
       } else {
         out.push('<polygon class="fill-a" fill-opacity="0.75" points="' + X0 + "," + Y0 + " " + hill(v.n, t) + " " + X1 + "," + Y0 + '"/>');
       }
-      if (v.n !== 20) out.push('<polyline class="ref" fill="none" points="' + hill(20, t) + '"/>', text("num", X(0.7), Y(0.36), vi ? "20 hạt" : "20 particles", "start"));
+      if (v.n > 20) out.push('<polyline class="ref" fill="none" points="' + hill(20, t) + '"/>', text("num", X(0.7), Y(0.36), vi ? "20 hạt" : "20 particles", "start"));
       out.push('<line class="axis" x1="' + (X0 - 14) + '" y1="' + Y0 + '" x2="' + (X1 + 14) + '" y2="' + Y0 + '"/>');
       [0, 0.25, 0.5, 0.75, 1].forEach(function (p) {
         out.push('<line class="tick" x1="' + X(p) + '" y1="' + Y0 + '" x2="' + X(p) + '" y2="' + (Y0 + 4) + '"/>', text("num", X(p), Y0 + 16, p * v.n));
@@ -50,7 +50,7 @@ chbFigure("ways-against-split", (function () {
       // the largest number of ways, in full up to a million and as a power of ten above
       var p10 = Math.floor(m.ten + 1e-9), lead = Math.pow(10, m.ten - p10), s;
       s = m.ten < 6 ? String(Math.round(Math.pow(10, m.ten))) + (vi ? " cách" : " ways")
-        : t.num(lead, 1) + ' × 10<tspan dy="-4" font-size="8">' + p10 + '</tspan><tspan dy="4">' + (vi ? " cách" : " ways") + "</tspan>";
+        : t.num(lead, 1) + ' × 10<tspan dy="-4" font-size="8">' + p10 + '</tspan><tspan dx="4" dy="4">' + (vi ? "cách" : "ways") + "</tspan>";
       out.push(text("lab", X(0.5), Y1 - 22, (vi ? "chia đều: " : "even split: ") + s));
       out.push(text("num", X0 - 6, Y1 - 6, vi ? "tất cả bên phải: 1 cách" : "none on the left: 1 way", "start"));
       out.push(text("num", X1 + 6, Y1 - 6, vi ? "tất cả bên trái: 1 cách" : "all on the left: 1 way", "end"));

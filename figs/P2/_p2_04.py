@@ -5,6 +5,9 @@ Each number that the text of the chapter gives is checked here with an `assert`.
 """
 
 import math
+from pathlib import Path
+
+import yaml
 
 from chb.figlib import BACK, tint
 
@@ -17,11 +20,20 @@ ZERO_C = 273.15          # K
 M_WATER = 18.015                                       # g/mol
 DH_FUS = 333.427 * M_WATER                             # J/mol, ice to water at 0 °C (feistel2006, table 19)
 assert round(DH_FUS) == 6007
-HF = {"H2O(l)": -285.830, "H2O(g)": -241.826, "NH4+(aq)": -133.26, "NO3-(aq)": -206.85}     # cox1989
-HF_NH4NO3 = -365.56                                    # flowers2019, Appendix G
-DH_VAP = HF["H2O(g)"] - HF["H2O(l)"]
-DH_PACK = HF["NH4+(aq)"] + HF["NO3-(aq)"] - HF_NH4NO3
-assert round(DH_VAP) == 44 and round(DH_PACK) == 25
+T0 = 298.15                                            # K, the temperature of the table
+TABLE = yaml.safe_load((Path(__file__).resolve().parents[2] / "thermo" / "nbs270.yaml").read_text())["species"]    # wagman1968
+
+
+def of(key, *terms):
+    """The sum of a value of the table over (coefficient, species); the products count plus and the reactants minus."""
+    return sum(n * TABLE[name][key] for n, name in terms)
+
+
+VAPORIZE = ((1, "H2O(g)"), (-1, "H2O(l)"))
+PACK = ((1, "NH4+(aq)"), (1, "NO3-(aq)"), (-1, "NH4NO3(cr)"))
+DH_VAP, DH_PACK = of("dfH", *VAPORIZE), of("dfH", *PACK)                                  # kJ/mol
+assert round(DH_VAP) == 44 and round(DH_PACK, 2) == 25.69
+assert round(TABLE["H2O(l)"]["Cp"] / M_WATER, 2) == 4.18                               # J/(g K), the coffee
 
 
 # ------------------------------------------------------------------------------------------------- things that you can see

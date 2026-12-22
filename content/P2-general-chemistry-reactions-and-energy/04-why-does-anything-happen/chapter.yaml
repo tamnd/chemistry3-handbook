@@ -1,7 +1,7 @@
 title: Why Does Anything Happen?
 budget: 32
 concepts: []
-figures: [p2-04-opening, p2-04-film-backward, p2-04-direction-table, p2-04-three-views-melting]
-sims: []
+figures: [p2-04-opening, p2-04-film-backward, p2-04-direction-table, p2-04-three-views-melting, p2-04-four-particles-two-halves, p2-04-ways-against-split, p2-04-gas-expands, p2-04-mixing-dye, p2-04-quanta-in-two-solids, p2-04-ways-of-sharing]
+sims: [two-blocks]
 data: []
-sources: [flowers2019, cox1989, feistel2006]
+sources: [wagman1968, feistel2006]

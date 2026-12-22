@@ -9,7 +9,7 @@ inputs:
     step: 4
     start: 20
 readout:
-  - key: off
+  - key: away
     label: {en: "Usual distance from one half", vi: "Độ lệch thường gặp so với một nửa"}
     unit: "%"
     digits: 1
@@ -29,10 +29,10 @@ say:
     vi: "Đỉnh đã hẹp: {middle} % số cách sắp xếp có từ 40 đến 60 % số hạt ở bên trái. Tất cả ở bên trái vẫn chỉ là một cách duy nhất."
 checks:
   - in: {n: 4}
-    out: {off: 25, middle: 37.5, say: few}
+    out: {away: 25, middle: 37.5, say: few}
   - in: {n: 20}
-    out: {off: 11.180339887498949, middle: 73.68240356445312, say: some}
+    out: {away: 11.180339887498949, middle: 73.68240356445312, say: some}
   - in: {n: 100}
-    out: {off: 5, middle: 96.47997997822951, say: many}
+    out: {away: 5, middle: 96.47997997822951, say: many}
   - in: {n: 1000}
-    out: {off: 1.5811388300841898, middle: 99.99999998198318, say: many}
+    out: {away: 1.5811388300841898, middle: 99.99999998198318, say: many}

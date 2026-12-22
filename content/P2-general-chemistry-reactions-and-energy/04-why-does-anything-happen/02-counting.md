@@ -6,7 +6,7 @@ Which row of ten coins is less likely, HHHHHHHHHH or HTTHTHHTTH? Neither. The fi
 
 If you chose the first row, there was a good thought behind the wrong answer. You saw that the second row is one of a crowd. It has five heads, and 252 of the 1024 rows have five heads. Only one row has ten. The *row* is as rare as the other. The *kind of row* is not. We need two words to keep the two apart.
 
-::: definition def:why-ways (Arrangement, split and ways)
+::: definition def:why-ways (Arrangement, split and ways) {lean="none: words for a count; the count itself comes with the rule for ways"}
 An [arrangement]{.idx} says for each coin which side it shows, or for each particle where it is. A split says only how many there are of each sort. The number of ways $W$ of a split is the number of its arrangements.
 :::
 
@@ -21,7 +21,7 @@ All 16 arrangements of four numbered particles in the two halves of a box. A col
 Nothing draws the particles to the middle column. They do not know about each other. Look into the box at many moments, and you find the even split in 6 cases of 16, because there are six boxes in its column. All four are on the left in 1 case of 16. This count rests on one assumption.
 
 ::: model mod:why-equal-arrangements (Each arrangement counts the same) {lean="none: an assumption about nature, not a theorem"}
-A system is left alone, and its particles and its energy can move about inside. After some time each arrangement that has the same total energy is as likely as any other.
+Nothing enters or leaves a system, and its particles and its energy can move about inside. After some time each arrangement that has the same total energy is as likely as any other.
 :::
 
 The assumption is a guess about nature. It does not hold at once: a gas that has not yet crossed the box is still on one side. And nobody can look at each arrangement of a real gas to test it. We test what follows from it, and there it has passed for more than a century.
@@ -56,21 +56,21 @@ Forty particles after the wall is taken away. The number below each half says ho
 
 No force pulled them to the right. The place where they were is one arrangement of halves, and $2^{40}$ are open to them now, about a million million. As they fly, they come from one arrangement to the next, and nearly all of those have about 20 on each side.
 
-What about the film that runs backward? It breaks no rule of motion. Turn around the velocity of each particle in the last picture, and all 40 fly back to the left. But you must turn all of them, and exactly. Left alone, the gas has a chance of 1 in $2^{40}$ to be found on the left at a given moment. With four particles the chance is 1 in 16, and you soon see the false film. With 40 particles you can look a million times a second and wait about 13 days. With $10^{22}$ there is no point in waiting.
+What about the film that runs backward? It breaks no rule of motion. Turn around the velocity of each particle in the last picture, and all 40 fly back to the left. But you must turn all of them, and exactly. If nobody helps, the gas has a chance of 1 in $2^{40}$ to be on the left at a given moment. With four particles the chance is 1 in 16, and you soon see the false film. With 40 particles you can look a million times a second and wait about 13 days. With $10^{22}$ there is no point in waiting.
 
-The dye in the glass of film A is the same story, with places in the water as the thing to count.
+The dye in the glass of film A is the same story, with places in the water as the thing to count. @fig:why-mixing-dye shows a glass and a crowd of ten molecules at three times.
 
 ::: figure fig:why-mixing-dye {fig=p2-04-mixing-dye width=1}
 A drop of dye in water, and ten dye molecules among 200 places. At each step a dye molecule changes places with a neighbour, in a direction chosen by chance. Computed; the glasses are drawings.
 :::
 
-In @fig:why-mixing-dye the ten dye molecules of the drop sit side by side in ten places, and for this there is one way. If they may sit anywhere in the 200 places, there are $2.2\times10^{16}$ ways. The steps go left as often as right. The dye spreads because there is so much more to find outside the drop than inside.
+At the start the ten dye molecules of the drop sit side by side in ten places, and for this there is one way. If they may sit anywhere in the 200 places, there are $2.2\times10^{16}$ ways. The steps go left as often as right. The dye spreads because there is so much more to find outside the drop than inside.
 
 ## Energy has arrangements too {#sec:why-packets}
 
 Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and Volume P3 shows where it comes from.
 
-Think of a solid as a number of places, each of which can hold 0, 1, 2 or more packets. Two packets on three places can lie in six ways: 200, 020, 002, 110, 101 and 011.
+Think of a solid as a row of places, each of which can hold 0, 1, 2 or more packets. Two packets on three places can lie in six ways: 200, 020, 002, 110, 101 and 011.
 
 ::: example ex:why-packets (Four packets in two small solids)
 Solid A has three places and solid B has three. Together they hold four packets. Three places hold 0, 1, 2, 3 or 4 packets in 1, 3, 6, 10 or 15 ways. Each way of A goes with each way of B, so the numbers of ways multiply:
@@ -92,11 +92,13 @@ Again the even split has the most ways, and again its lead is small in a small s
 Solid A has 25 places and 40 packets. Solid B has 25 places and 10 packets. At each step the program takes two of the 50 places at random and moves one packet from the first to the second, if the first has one. It does not look which solid a place belongs to, or which one has more.
 :::
 
+Which way do the packets go? @fig:why-quanta has the answer of the program.
+
 ::: figure fig:why-quanta {fig=p2-04-quanta-in-two-solids width=1 interactive=quanta-in-two-solids}
 Two solids share 50 packets of energy. Left: the start, and the same places after 1000 steps. Right: the packets in solid A in three runs. Computed with `two-blocks`.
 :::
 
-In @fig:why-quanta the packets go from A to B, though no step has a preference. At the start 21 places of A have a packet to give, and only 9 places of B. So more steps begin in A. When both solids have about the same number for each place, as many packets go one way as the other. The numbers still jump up and down, but they stay near 25.
+The packets go from A to B, though no step has a preference. At the start 21 places of A have a packet to give, and only 9 places of B. So more steps begin in A. When both solids have about the same number for each place, as many packets go one way as the other. The numbers still jump up and down, but they stay near 25.
 
 ## What equal temperature is {#sec:why-equal-temperature}
 

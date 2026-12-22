@@ -17,7 +17,7 @@ So most changes around you have a direction. A change that goes on with no work 
 What is wrong with a film that runs backward? The first thought is energy. Let us test it with numbers, on a cup of coffee that cools down on a table.
 
 ::: example ex:why-coffee (The coffee that heats itself)
-A cup holds \qty{200}{g} of coffee, which is nearly all water. To warm one gram of water by one kelvin takes \qty{4.18}{J}, so the coffee has the heat capacity
+A cup holds \qty{200}{g} of coffee, which is nearly all water. To warm one gram of water by one kelvin takes \qty{4.18}{J} [@wagman1968], so the coffee has the heat capacity
 $$ C_p = \qty{200}{g} \times \qty{4.18}{J/(g K)} = \qty{836}{J/K}. $$
 It cools by $\Delta T = \qty{1.0}{K}$. How much heat goes to the table and to the air?
 $$ q = C_p\,\Delta T = \qty{836}{J}. $$
@@ -33,10 +33,10 @@ Here is a better try. Look only at the system, which is the part that changes, a
 The rule is often right. Fuels burn, metals rust, plaster sets and gets warm. But one exception is enough to break a rule, and @fig:why-direction-table has five.
 
 ::: figure fig:why-direction-table {fig=p2-04-direction-table width=1}
-Seven changes that run by themselves, and the energy of the system in kJ for each mole. Two go down, two stay level and three go up. The gas is thin and the dye is dilute, so their zeros are nearly exact. Values from [@cox1989], [@feistel2006, table 19], and for the solid salt of the cold pack [@flowers2019, Appendix G].
+Seven changes that run by themselves, and the energy of the system in kJ for each mole. Two go down, two stay level and three go up. The gas is thin and the dye is dilute, so their zeros are nearly exact. Values for ice from [@feistel2006, table 19] and the others from [@wagman1968].
 :::
 
-Read the figure from the bottom. A wet towel dries in the wind, and each mole of water takes in 44 kJ on the way. The salt of the cold pack is ammonium nitrate, and it takes in 25 kJ. Ice at 25 °C takes in 6.
+Read the figure from the bottom. A wet towel dries in the wind, and each mole of water takes in 44 kJ on the way. The salt of the cold pack is ammonium nitrate, and it takes in 26 kJ. Ice at 25 °C takes in 6.
 
 In the middle nothing goes up or down. Open a valve between a flask with a thin gas and an empty flask. The gas fills both. No heat flows, and the energy does not change. The dye in film A is a second case of this kind.
 
