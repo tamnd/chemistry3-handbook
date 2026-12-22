@@ -19,7 +19,7 @@ def problem_element_names(c):
     for i, (symbol, name, source) in enumerate(CARDS):
         x, y = 0.1 + (w + 0.12) * (i % 5), 4.95 - 1.62 * (i // 5)
         c.rounded_rect(x, y, x + w, y + h, 0.1, width=0.8, fill="white", color="muted")
-        c.text((x + 0.45, y + 1.12), STRUT + rf"\textbf{{{symbol}}}", color=COUNT)
-        c.text((x + 0.85, y + 1.12), STRUT + name, pos="right", gap=0, size="footnotesize")
+        c.text((x + 0.4, y + 1.12), STRUT + rf"\textbf{{{symbol}}}", color=COUNT)
+        c.text((x + 0.76, y + 1.12), STRUT + name, pos="right", gap=0, size="footnotesize")
         c.rounded_rect(x + 0.1, y + 0.12, x + w - 0.1, y + 0.72, 0.08, fill=tint(COUNT, 0.9), color=None)
         c.text((x + w / 2, y + 0.42), STRUT + source)

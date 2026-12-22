@@ -16,7 +16,7 @@ You need paper, a pencil and something to cover the answers with. No computer is
 
 1. Rule four columns: *name*, *formula*, *drawing*, *line*. Take the given field from one of the lists, and fill the other three.
 2. For a salt, draw the ions beside each other with their charges. For a metal complex, draw the metal with its partners round it. For a molecule with a centre, draw the wedges.
-3. A name is right when it leads to the drawing, so *acetone* and *propan-2-one* both count. For the five largest molecules (54, 55, 56, 58 and 59) the everyday name is enough, and for the rings 51 and 52 as well.
+3. A name is right when it leads to the drawing, so *acetone* and *propan-2-one* both count. In the rows 54, 55, 56, 58 and 59 the systematic name is long, so the everyday name is enough. The same holds for the rings 51 and 52.
 4. In the rows 7, 11, 21, 22, 23 and 24 you leave the line out. Row 21 needs the CAS number in its place, and you may look that up.
 5. After fifteen rows, stop and compare. A row counts when all its fields are right. Write the number of each lost row on a list, together with the field that was wrong.
 

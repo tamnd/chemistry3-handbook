@@ -51,7 +51,7 @@ This is what the records say [@wikidatalabels2026]. In the third column stand a 
 - **Two words in one country.** You need no trip to another country for this. A powder for cakes says "sodium bicarbonate" in one brand and "E 500" in the next.
 - **Close, and not the same.** Did a key differ? On some labels the word is *sodium ascorbate*, *sodium citrate* or "citric acid monohydrate". The first two are salts, and the last one has water in its crystal. The record is right, and your label is right too. They are neighbours of your substance.
 - **A word for a mixture.** Baking powder is not baking soda. It has the soda in it, together with an acid and some starch. So "baking powder" has no key.
-- **Where the word stands.** On a medicine the public name is mostly beside the milligrams. On food it is in the list of ingredients, and nobody prints it in front.
+- **Where the word stands.** On a medicine the public name is mostly beside the milligrams. On food it is in the list of ingredients, and only a few, such as vitamin C, are printed in front as well.
 
 What does this lab not show? Three products are no count of the market. You looked for the substance, so you were sure to find it. If you want to know how common it is, take the first twenty packets of one shelf, whatever they are, and count.
 

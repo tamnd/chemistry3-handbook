@@ -179,7 +179,7 @@ Some rows need a word.
 3. $\ce{Fe2(SO4)3}$ and $\ce{MgCl2*6H2O}$. In the first, $2 \times 3 = 6$ plus charges and $3 \times 2 = 6$ minus charges.
 4. Tetraamminedichloridocobalt(III) chloride. One, the chloride outside the bracket. There are two forms, *cis* and *trans*.
 5. $\ce{C8H10O}$. Eight corners are eight carbons. The hydrogens are 5 on the ring, 2 and 2 on the chain, and 1 on oxygen. Together there are 4: one ring and three double bonds.
-6. It is the mirror image, another molecule. After the half turn on the table it is still the first one, because the wedges stay in front.
+6. It is the mirror image, another molecule. The first drawing on the table is still the first molecule after its half turn, because the wedges stay in front.
 7. $\rightleftharpoons$ for the acid, and $\leftrightarrow$ for ozone. The first curved arrow starts at a lone pair of the oxygen in $\ce{H2O}$ and goes to the hydrogen of HCl. The second starts at the bond H-Cl and goes to the chlorine.
 8. 2,5-dimethylheptane. The longest chain has seven carbons. From the right end the numbers are 2 and 5, and from the left 3 and 6.
 9. 3-hydroxypropanoic acid, because COOH has the highest rank and its carbon is number 1. The ester is methyl butanoate.
@@ -217,7 +217,7 @@ Metopr-olol, enala-pril, val-sartan, ator-vastatin, panto-prazole, ampi-cillin, 
 | oseltamivir | -vir | acts against a virus |
 | lidocaine | -caine | makes one place numb |
 
-In metoprolol the last two letters are *-ol*, as in menthol and in paracetamol. Only the four letters *-olol* say beta blocker. The word is no help either when you cut too early: *-in* stands at the end of many names, such as ampicillin and atorvastatin, and these two have nothing in common.
+In metoprolol the last two letters are *-ol*, as in menthol and in paracetamol. Only the four letters *-olol* say beta blocker. The word is no help either when you cut too close to the end: *-in* stands at the end of many names, such as ampicillin and atorvastatin, and these two have nothing in common.
 :::
 
 ::: answer exr:wor-which-soda
@@ -304,7 +304,7 @@ The three substances of the Polish packet, each with its drawing and its key.
 ::: solution exr:wor-easy-to-mix
 1. *Losartan* to *valsartan*: replace l by v, replace o by a, add an l. That makes 3. *Captopril* to *enalapril*: the end *-pril* stays, and all five letters in front change. That makes 5. *Atenolol* to *metoprolol*: put an m in front and replace a by e, leave the t, and turn *en* into *opr* with two changes and one more letter. That makes 5.
 2. Losartan and valsartan, with 3 steps in words of 8 and 9 letters.
-3. Between the families the number is much larger, because the endings are different too. The stem does two things. It tells the family, and it makes all the names in the family more alike. A mix-up is likely inside a family, where the two medicines at least do similar work.
+3. Losartan and captopril are 9 steps apart, because the endings are different too. It is not always so many: captopril and metoprolol are only 6 steps apart. The stem does two things. It tells the family, and it makes all the names in the family more alike. A mix-up is likely inside a family, where the two medicines at least do similar work.
 4. For example the sound, when somebody says the name on the telephone. The number of milligrams, if both have a tablet of the same strength. The shelf, where names stand in the order of the alphabet. Or handwriting.
 :::
 

@@ -38,7 +38,7 @@ Our sorting by ear, in five families. White boxes have a word of their own. The 
 - **The families.** We hear *plumb-* in 6 countries, *blei* in 6, *olovo* in 9, *svin-* in 6 and *lead* in 3. Four words have no family here: the Greek, the Finnish, the Estonian and the Turkish one.
 - **The borders.** 27 of 61 lines have one colour at both ends, which is 44 %. If you have 24 or 30, you sorted one or two words in another way.
 - **By luck.** The pairs in the families are $15 + 15 + 36 + 15 + 3 = 84$. Of 561 pairs this is 15 %, so shuffled words would give about 9 borders. We count three times as many. Neighbours do share words.
-- **The walls.** One runs along the whole east side of France and Italy, where *plomb* and *piombo* meet *Blei* and *svinec*. The second cuts the Slavic languages in two. Poland, Czechia and Bulgaria say *olovo*, while Russia and Ukraine say *svinets*. Slovenia, far away from Russia, has *svinec*.
+- **The walls.** One runs along the whole east side of France and Italy, where *plomb* and *piombo* meet *Blei* and *svinec*. The second cuts the Slavic languages in two. Poland says *ołów*, Czechia and Bulgaria say *olovo*, while Russia and Ukraine say *svinets*. Slovenia, far away from Russia, has *svinec*.
 
 Now the doubt. An ear hears sounds and not history. We looked up the words [@wiktionaryelements2026]. The Finnish *lyijy* comes from an old Swedish form of *bly*, and the Estonian *plii* from the *blī* of the German merchants on the Baltic coast. So both belong to the family of *Blei*. That gives two more borders, 29. The Hungarian *ólom* sounds like a brother of *olovo*, but its origin is disputed. Without it three borders go away again, and 26 are left.
 
