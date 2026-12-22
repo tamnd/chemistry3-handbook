@@ -12,7 +12,7 @@ title: One acid, four groups
 
 ::: safety {ghs=GHS05,GHS07,GHS08}
 
-- **Danger: benzoic acid.** It causes skin irritation (H315) and serious eye damage (H318). It causes damage to organs through prolonged or repeated exposure (H372). About four of five reports to the agency for chemicals in Europe have the first two lines, and one of five has the third [@pubchemsolubility2026]. Nobody touches it, and nobody raises its dust.
+- **Danger: benzoic acid.** It causes skin irritation (H315) and serious eye damage (H318). It is harmful if swallowed (H302). It causes damage to organs through prolonged or repeated exposure (H372). About four of five reports to the agency for chemicals in Europe have the first two lines, three of ten have the third, and one of five has the last [@pubchemsolubility2026]. Nobody touches it, and nobody raises its dust.
 - **Hazard: boiling water and steam.** They scald, and the steam carries a little of the acid with it. The flask stands in the fume hood, and its mouth points away from people. Hot glass looks like cold glass. A burn goes under cool running water for 20 minutes, and the trained person is told at once. A large burn, or a burn in the face, needs a doctor at once [@nhsburns2026].
 - **Hazard: glass under suction.** The trained person looks at the flask for cracks before the pump runs (@sec:cry-suction).
 - **Wear:** everybody in the room wears goggles that close all round, the whole time and also while washing up, with a coat and the gloves that the laboratory names.
@@ -43,7 +43,7 @@ title: One acid, four groups
 
 **Your work.**
 
-1. The cold water of A can hold 7 percent of the raw solid, by the curve. How much can the water of B hold? In ice the water of C holds 4 percent. What is the most *pure* benzoic acid that each of the three can have on the plate?
+1. The cold water of A can hold 7.25 percent of the raw solid, by the curve. How much can the water of B hold? In ice the water of C holds 4 percent. What is the most *pure* benzoic acid that each of the three can have on the plate?
 2. How far is each group below its best? Name places where the rest can be.
 3. One group has more on its plate than pure acid can give. What must be in it? Does the melting point agree?
 4. What was the mistake of B? What should it have done with the dark grains?
@@ -56,7 +56,7 @@ title: One acid, four groups
 
 Do your own work first.
 
-- **The best.** B has four times the water, so 29 percent stay in it. The raw solid has 90 percent of the acid. So the most is $90 - 7 = 83$ percent for A, $90 - 29 = 61$ for B, and $90 - 4 = 86$ for C.
+- **The best.** B has four times the water, so $4 \times 7.25 = 29$ percent stay in it. The raw solid has 90 percent of the acid. So the most is $90 - 7.25 = 83$ percent for A, rounded, $90 - 29 = 61$ for B, and $90 - 4 = 86$ for C.
 - **Below the best.** In @fig:cry-lab-benzoic A and B both lack 3 percent. They are in the washing water, on the papers, on the glass, and a little went off with the steam. So the two groups were equally careful. All of the difference between them is in the water that B added.
 - **C has too much.** 88 percent is more than the 86 that pure acid can give. At least 2 of the 88 percent are dirt or water. If C has lost as much on its way as A, it is 5. The melting point agrees: it begins 7 degrees too low. The powder grew so fast that it closed the dirt in, as in @fig:cry-dirt-inside, and washing cannot reach it.
 - **B fought with sand.** The grains were not the acid, and no water dissolves them. A hot filtration would have taken them away. The plate of B is as clean as that of A, and it holds a quarter less.
@@ -72,5 +72,5 @@ What we advise: C dissolves its powder once more and lets it cool on the bench. 
 
 ## Change one thing
 
-- C has 88 percent on its plate, with 5 of dirt in it, and goes through the whole work again, this time like A. How much clean acid will it have? We get about 74 percent. The haste has cost more than it saved.
+- C has 88 percent on its plate, with 5 of dirt in it, and goes through the whole work again, this time like A. It takes 88 percent of the water of A, for 88 percent of the solid, and it loses less in the same measure. How much clean acid will it have? We get about 74 percent. The haste has cost more than it saved.
 - Suppose that the dirt dissolves as badly as the acid itself. Would the way of A still work? Compare with @exr:cry-equal-twins.
