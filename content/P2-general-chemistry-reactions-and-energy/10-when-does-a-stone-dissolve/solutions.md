@@ -24,3 +24,24 @@ title: Solutions
 3. At 0.2 the grain dissolves, or a part of it, until $\Omega$ is 1. At 5 without a grain perhaps nothing happens for a long time. With a grain the calcite would grow on it at once.
 4. All three ions of the product are halved, so $\Omega$ falls to an eighth.
 :::
+
+::: answer chk:acid-and-limestone
+1. Barium carbonate, calcium fluoride and iron hydroxide. Carbonate, fluoride and hydroxide are bases of weak acids or of water, and they take protons. Bromide does not, so silver bromide stays as it is.
+2. No. It has 9.5 g of calcite, or 95 mmol, and this needs 190 mmol of protons. The vinegar has $0.83 \times 0.100 = \qty{0.083}{mol}$, or 83 mmol. At most 42 mmol of calcite dissolve, which is 4.2 g.
+3. $s = \sqrt{3.3 \times 10^{-9}/(4.5 \times 10^{-3})} = 8.6 \times 10^{-4}$, and with \qty{100.09}{g/mol} this is 86 mg in a litre. The table has 85, because it was computed with more digits.
+4. The carbonate takes protons, and each one becomes a part of a water molecule. Acetic acid replaces them for a time, but there is less and less of it, and more acetate.
+:::
+
+::: answer chk:a-cave-and-a-kettle
+1. Eight times the gas gives the cube root of eight, so about twice the stone.
+2. The stone does not come from drying. It comes when carbon dioxide leaves the drop, and water vapour in the air does not stop that.
+3. Clean rain has no calcium in it. It has met no limestone, so there is nothing that could fall.
+4. The oxonium, $5.5 \times 10^{-8}$, and the hydroxide, $1.8 \times 10^{-7}$. The two big terms are $2.8 \times 10^{-3}$. Twice the carbonate is $4.8 \times 10^{-6}$, and that already moves the third digit a little.
+:::
+
+::: answer chk:hold-the-metal
+1. The acid catches the ammonia, and not one of the ions of the salt. $\ce{NH3}$ becomes $\ce{NH4+}$, and its lone pair is taken. The silver is free again, the product with the chloride is far too large, and silver chloride falls.
+2. $1.8 \times 10^{-10}/0.55 = 3.3 \times 10^{-10}$, so \qty{3.3e-10}{mol/L}. All the other dissolved silver is bound to chloride.
+3. The leak needs something that holds the metal ion. Ammonia holds silver well, and it does not hold barium.
+4. The third: something takes the metal ion away.
+:::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="152.48pt" viewBox="0 0 378.1 152.48">
 <!-- figure p2-10-count-ions from figs/P2/p2-10-count-ions.py, function count_ions; fig:sto-count-ions -->
-<metadata id="m3-figure">{"name": "p2-10-count-ions", "source": "figs/P2/p2-10-count-ions.py", "function": "count_ions", "labels": ["fig:sto-count-ions"], "sha256": "75ad5d2ebdc4374d2e1446c8b9ff7ac4c1a195dbeab006066ac973650a928f19", "kind": "particles", "alt": "Two boxes of the same size. Left, silver chloride: 4 silver ions and 4 chloride ions, product s times s. Right, calcium fluoride: 4 calcium ions and 8 fluoride ions, product s times 2 s times 2 s."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-count-ions", "source": "figs/P2/p2-10-count-ions.py", "function": "count_ions", "labels": ["fig:sto-count-ions"], "sha256": "e176b9d84635b7d019cc2c37a2c11e8cb19099acabf3713066e4dfb3f8b62e31", "kind": "particles", "alt": "Two boxes of the same size. Left, silver chloride: 4 silver ions and 4 chloride ions, product s times s. Right, calcium fluoride: 4 calcium ions and 8 fluoride ions, product s times 2 s times 2 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

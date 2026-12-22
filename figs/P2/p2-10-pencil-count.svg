@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.69pt" height="89.21pt" viewBox="0 0 373.69 89.21">
 <!-- figure p2-10-pencil-count from figs/P2/p2-10-pencil-count.py, function pencil_count; fig:sto-pencil-count -->
-<metadata id="m3-figure">{"name": "p2-10-pencil-count", "source": "figs/P2/p2-10-pencil-count.py", "function": "pencil_count", "labels": ["fig:sto-pencil-count"], "sha256": "40d0b356fd8f9cee4f9a9c1395c10910b8b5bcdd07b905f2b2469c1b16b138cb", "kind": "graph", "alt": "Two graphs against the time in minutes, from 0 to 50. Left: the ions in the water rise from 0, fast at first, and come near to a dashed line at 100. Right: the ions that leave are a flat line at 10 in a minute; those that come back rise from 0 to nearly 10."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-pencil-count", "source": "figs/P2/p2-10-pencil-count.py", "function": "pencil_count", "labels": ["fig:sto-pencil-count"], "sha256": "2d1ce0792723049d4ebdab3a27a0f9f80bd8c560d85e2782da53d46b0c6ad54b", "kind": "graph", "alt": "Two graphs against the time in minutes, from 0 to 50. Left: the ions in the water rise from 0, fast at first, and come near to a dashed line at 100. Right: the ions that leave are a flat line at 10 in a minute; those that come back rise from 0 to nearly 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
