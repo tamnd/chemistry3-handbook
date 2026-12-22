@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="148.16pt" viewBox="0 0 378.1 148.16">
 <!-- figure f1-07-predict-frame from figs/F1/f1-07-predict-frame.py, function predict_frame; fig:req-predict-frame -->
-<metadata id="m3-figure">{"name": "f1-07-predict-frame", "source": "figs/F1/f1-07-predict-frame.py", "function": "predict_frame", "labels": ["fig:req-predict-frame"], "sha256": "4a87660d8de62de3656d4c95881a83fe5e7de6fc0c7af4d53caa3f1109286725", "kind": "graph", "alt": "Empty axes with a grid, time to the right and amount upward. A point for A stands at the top of the left axis, and the points for B and C stand together at zero."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-predict-frame", "source": "figs/F1/f1-07-predict-frame.py", "function": "predict_frame", "labels": ["fig:req-predict-frame"], "sha256": "f9447412b44ea2d0b5f61fa0e0fd2d15dd051f2d904d2422f7ae4b7fe859147b", "kind": "graph", "alt": "Empty axes with a grid, time to the right and amount upward. A point for A stands at the top of the left axis, and the points for B and C stand together at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

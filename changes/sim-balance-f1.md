@@ -1,0 +1,1 @@
+- Changed: the program `balance` of P2 also does the tables of F1 Chapter 3: it reads square brackets, and its tests hold the long equation with 1,399 in it and 505 flames.

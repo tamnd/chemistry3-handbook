@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.21pt" height="101.41pt" viewBox="0 0 302.21 101.41">
 <!-- figure f3-10-shifted-point from figs/F3/f3-10-shifted-point.py, function shifted_point; fig:odd-shifted-point -->
-<metadata id="m3-figure">{"name": "f3-10-shifted-point", "source": "figs/F3/f3-10-shifted-point.py", "function": "shifted_point", "labels": ["fig:odd-shifted-point"], "sha256": "0f7a123d396d146822d71fbfb8b7a69ebfa8ac946ec750d87fd410713cbc0cf5", "kind": "drawing", "alt": "Left: an instrument with the display 2.895. Right: a page of a notebook with the results 3.03, 3.03, 28.95 and 3.77 under each other. The 28.95 is red-brown. An arrow goes from the display to it, with the words: the point has moved."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-shifted-point", "source": "figs/F3/f3-10-shifted-point.py", "function": "shifted_point", "labels": ["fig:odd-shifted-point"], "sha256": "3939a66e90740507c6fb3ff32fb90a8b8e6d3eb2f97966069b1bfd1bd6fe7b7f", "kind": "drawing", "alt": "Left: an instrument with the display 2.895. Right: a page of a notebook with the results 3.03, 3.03, 28.95 and 3.77 under each other. The 28.95 is red-brown. An arrow goes from the display to it, with the words: the point has moved."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

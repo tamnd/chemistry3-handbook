@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="146.92pt" viewBox="0 0 301.97 146.92">
 <!-- figure f3-10-magnesium-pairs from figs/F3/f3-10-magnesium-pairs.py, function magnesium_pairs; fig:odd-magnesium-pairs -->
-<metadata id="m3-figure">{"name": "f3-10-magnesium-pairs", "source": "figs/F3/f3-10-magnesium-pairs.py", "function": "magnesium_pairs", "labels": ["fig:odd-magnesium-pairs"], "sha256": "a9c6fa16b999bae40608e1e423035798fb7d382d6c9650dca5a1477d3b2db564", "kind": "graph", "alt": "Fifty dots in piles on a line from minus 10 to 10, first round minus second round in thousandths of a percent. Most lie between minus 3 and 6. One red-brown dot stands alone at minus 10, with the words 0.072 and then 0.082. An arrow marks the mean at 2.2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-magnesium-pairs", "source": "figs/F3/f3-10-magnesium-pairs.py", "function": "magnesium_pairs", "labels": ["fig:odd-magnesium-pairs"], "sha256": "ee5752a269be01c23a406cede18a43a37bf46e2f15ac66e338c92d0a28654d88", "kind": "graph", "alt": "Fifty dots in piles on a line from minus 10 to 10, first round minus second round in thousandths of a percent. Most lie between minus 3 and 6. One red-brown dot stands alone at minus 10, with the words 0.072 and then 0.082. An arrow marks the mean at 2.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

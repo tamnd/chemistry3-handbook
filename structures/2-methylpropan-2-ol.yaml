@@ -1,0 +1,13 @@
+id: 2-methylpropan-2-ol
+name: 2-methylpropan-2-ol
+formula: C4H10O
+charge: 0
+smiles: "CC(C)(C)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, 0.5]
+    - [0.5, -0.866]
+    - [-0.5, 0.866]
