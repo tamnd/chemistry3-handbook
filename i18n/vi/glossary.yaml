@@ -184,6 +184,12 @@ entries:
     vi: bảng tuần hoàn
     home: S13
     source: GDPT 2018
+  # F1 Mathematics for Chemists
+  - en: slope
+    vi: độ dốc
+    home: F1
+    source: choice of this project
+    note: "the slope of a line in a graph, and of a curve at a point. School mathematics also has hệ số góc for a straight line; the handbook has one word for both. No textbook was opened for this term yet"
   # F2 Laboratory Practice and Safety
   - en: hazard
     vi: mối nguy hiểm
@@ -372,6 +378,16 @@ entries:
     vi: cơ chế phản ứng
     home: P2
     source: university textbooks
+  - en: elementary step
+    vi: giai đoạn sơ cấp
+    home: P2
+    source: choice of this project
+    note: "one step of a reaction mechanism is giai đoạn, as in giai đoạn chậm for the slow step. Bước is only for the steps of a procedure or a calculation. No school or university textbook was opened for this term yet"
+  - en: rate-determining step
+    vi: giai đoạn quyết định tốc độ
+    home: P2
+    source: choice of this project
+    note: "giai đoạn, as for an elementary step. No school or university textbook was opened for this term yet"
   - en: catalyst
     vi: chất xúc tác
     home: P2
