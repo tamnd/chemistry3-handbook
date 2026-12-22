@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure s13-01-two-kinds-of-charge from figs/S13/s13-01-two-kinds-of-charge.py, function pairs; fig:ray-two-kinds -->
-<metadata id="m3-figure">{"name": "s13-01-two-kinds-of-charge", "source": "figs/S13/s13-01-two-kinds-of-charge.py", "function": "pairs", "labels": ["fig:ray-two-kinds"], "sha256": "43dae175231601b54426e9128820a3b8fbb39d5b22925febe7076e2d154c667e", "kind": "drawing", "alt": "Four pairs of balls. Plus and plus: arrows point away from each other. Minus and minus: arrows point away from each other. Plus and minus: arrows point toward each other. Minus and plus: arrows point toward each other."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-two-kinds-of-charge", "source": "figs/S13/s13-01-two-kinds-of-charge.py", "function": "pairs", "labels": ["fig:ray-two-kinds"], "sha256": "c0cd61512e8593c671c3c8fea0cdd719284c2f68896973b76226c6cd906153e5", "kind": "drawing", "alt": "Four pairs of balls. Plus and plus: arrows point away from each other. Minus and minus: arrows point away from each other. Plus and minus: arrows point toward each other. Minus and plus: arrows point toward each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

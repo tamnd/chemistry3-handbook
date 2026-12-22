@@ -32,19 +32,19 @@ assert f"{N_BALLOON:.2e}" == "6.24e+10" and f"{6.24e10 * ME:.2e}" == "5.68e-20" 
 assert round(195.084 / 55.845, 1) == 3.5
 
 
-def balloon(c, x, y, r, minus=(), string=1.0):
-    """A blown balloon with its knot below. minus is a list of places in units of r where a minus stands."""
+def balloon(c, x, y, r, minus=(), string=1.0, up=1):
+    """A blown balloon with its knot below, or with its knot above for up=-1. minus is a list of places in units of r where a minus stands."""
     pts = []
     for i in range(72):
         a = math.radians(5 * i)
         k = 1.0 + 0.16 * max(0.0, -math.sin(a)) ** 3
-        pts.append((x + r * math.cos(a) * (1 - 0.10 * max(0.0, -math.sin(a))), y + 1.12 * r * k * math.sin(a)))
-    low = y - 1.12 * 1.16 * r
+        pts.append((x + r * math.cos(a) * (1 - 0.10 * max(0.0, -math.sin(a))), y + up * 1.12 * r * k * math.sin(a)))
+    low, tail = y - up * 1.12 * 1.16 * r, up * r
     c.path(pts, closed=True, color=RUBBER, width=1.0, fill=tint(RUBBER, 0.78))
-    c.path([(x - 0.09 * r, low), (x + 0.09 * r, low), (x + 0.14 * r, low - 0.13 * r), (x - 0.14 * r, low - 0.13 * r)], closed=True,
+    c.path([(x - 0.09 * r, low), (x + 0.09 * r, low), (x + 0.14 * r, low - 0.13 * tail), (x - 0.14 * r, low - 0.13 * tail)], closed=True,
            color=RUBBER, width=0.8, fill=tint(RUBBER, 0.5))
     if string:
-        c.curve([(x, low - 0.13 * r), (x + 0.08 * r, low - 0.13 * r - 0.4 * string * r), (x - 0.05 * r, low - 0.13 * r - string * r)],
+        c.curve([(x, low - 0.13 * tail), (x + 0.08 * r, low - (0.13 + 0.4 * string) * tail), (x - 0.05 * r, low - (0.13 + string) * tail)],
                 color="muted", width=0.7)
     for u, v in minus:
         electron(c, x + u * r, y + v * r, 0.13)
@@ -64,7 +64,7 @@ def tube(c, x, y, long=8.6, neck=0.42, belly=1.05, glow=True, fill=None):
     end = x + long - r
     a0 = math.degrees(math.asin(neck / r))
     arc = [(end + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))) for a in range(int(180 - a0), int(a0) - 181, -4)]
-    pts = [(x, y + neck), *arc, (x, y - neck)]
+    pts = [(x, y + neck), (end - r * math.cos(math.radians(a0)), y + neck), *arc[1:], (end - r * math.cos(math.radians(a0)), y - neck), (x, y - neck)]
     c.path(pts, closed=True, color="muted", width=1.0, fill=fill or tint(IRON, 0.94), layer=BACK)
     if glow:
         cap = [(end + (r - 0.07) * math.cos(math.radians(a)), y + (r - 0.07) * math.sin(math.radians(a))) for a in range(52, -53, -4)]
