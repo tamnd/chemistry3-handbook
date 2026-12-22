@@ -22,9 +22,9 @@ Read this first. The lab uses water and table salt, and nothing else. The troubl
 - **The vessels:** all are of plastic, because wet hands drop things and broken glass cuts. The water has the temperature of the room, never hot.
 - **The scale:** use one that runs on a battery. Water and the socket stay apart, so a scale with a cable does not take part. Pour slowly, and wipe the pan at once if a drop falls on it. Do not put more on the scale than the largest load that is printed on it.
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
-- **The salt water:** nobody drinks it or tastes it. It is saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026]. A bottle looks like something to drink. So write "salt water, do not drink" on it before you fill it, and keep it away from children who do not take part, and from pets. It does not stay in the kitchen overnight.
+- **The salt water:** nobody drinks it or tastes it. It is saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026]. A bottle looks like something to drink. So write "salt water, do not drink" on it and on the small bottle of way 3 before you fill them, and keep both away from children who do not take part, and from pets. The salt water does not stay in the kitchen overnight.
 - **The floor:** a towel lies in front of the table. Wipe up water on the floor at once.
-- **Throw away:** the salt water goes into the sink with plenty of water, and not on plants. Take the label off the bottle only when it is empty and rinsed. Wash all vessels with soap before they are used for food again. The bottle and the small bottle of way 3 are not used for drinks any more.
+- **Throw away:** the salt water goes into the sink with plenty of water, and not on plants. Take the label off a bottle only when it is empty and rinsed. Wash all vessels with soap before they are used for food again. The bottle and the small bottle of way 3 are not used for drinks any more. The cup of way 5 comes from a medicine that is finished, and it does not go back to a medicine.
 - **In an eye:** rinse at once with plenty of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **If something goes wrong:** when a child has swallowed salt water, or when somebody may have swallowed a battery, call the emergency number of your country or the poison centre at once. Do not make the person vomit, and never give salt water to anybody. Write the number here before you start: ______
 
@@ -38,7 +38,7 @@ Read this first. The lab uses water and table salt, and nothing else. The troubl
 | 2 | tablespoon of a measuring set, 15 mL, filled level | six spoons |
 | 3 | small plastic bottle, at most 300 mL, filled to the brim, first with tap water and then with salt water | one filling |
 | 4 | plastic box with straight walls: length, width and height of the water with a ruler | about 200 mL |
-| 5 | cup from a bottle of medicine, to the line for 20 mL | four cups |
+| 5 | cup from a bottle of medicine that is finished, to the line for 20 mL | four cups |
 
 ::: figure fig:man-lab-family-table {fig=f3-11-lab-family-table width=1}
 One labelled bottle, five ways to find a volume, and one scale for all. The vessels are not drawn to the same scale.
