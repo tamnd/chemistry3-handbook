@@ -29,7 +29,7 @@ There are $\qty{0.0500}{L} \times \qty{0.100}{mol/L} = \qty{5.00e-3}{mol}$ of co
 
 The strip loses $\qty{5.00e-3}{mol} \times \qty{65.38}{g/mol} = \qty{0.327}{g}$ of zinc and gets $\qty{5.00e-3}{mol} \times \qty{63.546}{g/mol} = \qty{0.318}{g}$ of copper. If no crumb falls off, a kitchen scale shows no change at all: the difference is 9 mg.
 
-Is that much charge? Each electron carries \const[4]{e}, so together they carry \qty{965}{C}. A lamp that needs \qty{10}{mA} would run on it for 27 hours. In the beaker all this charge crosses at the face of the zinc, and nobody gets any light from it. Keep that thought for Section 11.3.
+Is that much charge? Each electron carries \const[4]{e}, so together they carry \qty{965}{C}. A lamp that needs \qty{10}{mA} would run on it for 27 hours. In the beaker all this charge crosses at the face of the zinc, and nobody gets any light from it. Keep that thought for @sec:the-cell.
 :::
 
 ## When nobody has a charge {#sec:ele-shared-pairs}

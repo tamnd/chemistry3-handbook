@@ -36,9 +36,9 @@ At 25 °C you can write $\frac{\qty{0.05916}{V}}{z}\log$ in the place of $\frac{
 | ------------ | -------------------------------------------- | ------------ |
 | $E$ | cell voltage, right minus left, or the potential of one half, V | @sec:ele-the-push |
 | $E^\circ$ | the same with 1 mol/L of each ion and 1 bar of each gas, V | @sec:ele-zero |
-| $z$ | number of electrons in the equation as written, no unit | @sec:ele-from-e-to-k |
+| $z$ | number of electrons in the equation as written, no unit | @sec:ele-why-the-same |
 | $F$ | charge of one mole of electrons, C/mol | @sec:ele-an-hour |
-| $\Delta G$, $\Delta G^\circ$ | Gibbs energy of the reaction, now and under standard conditions, kJ/mol | @sec:ele-from-e-to-k |
+| $\Delta G$, $\Delta G^\circ$ | Gibbs energy of the reaction, now and under standard conditions, kJ/mol | @sec:ele-why-the-same |
 | $K$, $Q_\mathrm{r}$ | equilibrium constant, and the quotient of the mixture now, no unit | @sec:ele-flat |
 
 ## The ladder in numbers {#sec:ele-ladder-in-numbers}

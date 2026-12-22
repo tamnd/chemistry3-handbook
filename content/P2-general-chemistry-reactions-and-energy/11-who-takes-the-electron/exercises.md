@@ -107,7 +107,7 @@ For @exr:ele-third-half. Two steps of iron and two steps of oxygen. Minus is at 
 :::
 
 ::: exercise exr:ele-until-0-9 {level=3 kind=computation}
-Take the cell of Section 11.6 again, with 50 mL and 1.0 mol/L on each side, and $E^\circ = 1.1015$ V. Let $x$ be the part of the copper ions that has become metal. Find $E$ as a function of $x$, and turn it around to $x$ as a function of $E$. How much charge has passed when the meter shows 1.09 V, 1.05 V, 1.00 V and 0.90 V? Draw $E$ against the charge from these points. Why would "0.9 V left of 1.1 V" be a poor way to tell how full this battery is?
+Take the cell of @sec:while-it-runs again, with 50 mL and 1.0 mol/L on each side, and $E^\circ = 1.1015$ V. Let $x$ be the part of the copper ions that has become metal. Find $E$ as a function of $x$, and turn it around to $x$ as a function of $E$. How much charge has passed when the meter shows 1.09 V, 1.05 V, 1.00 V and 0.90 V? Draw $E$ against the charge from these points. Why would "0.9 V left of 1.1 V" be a poor way to tell how full this battery is?
 :::
 
 ::: exercise exr:ele-work-of-mixing {level=3 kind=derivation}
@@ -124,4 +124,11 @@ Bates and Bower did not stay at 25 °C [@bates1954, Table 1]. Their cell $\ce{1/
 | $E^\circ$, V | 0.22857 | 0.22557 | 0.22234 | 0.21904 | 0.21565 |
 
 Start from $\Delta G = \Delta H - T\Delta S$ and show that the slope of $E^\circ$ against $T$ is $\Delta S^\circ/zF$, when the enthalpy and the entropy do not change much. Find $\Delta S^\circ$ and $\Delta H^\circ$ at 25 °C from the table. The calorimeters of @ex:ele-two-tables gave −62.44 J/(mol K) and −40.07 kJ/mol. Is a voltmeter with a thermometer as good as a calorimeter?
+
+@fig:ele-problem-slope has all seventeen temperatures of the paper. What do the hot ones say about "do not change much"?
+
+::: figure fig:ele-problem-slope {fig=p2-11-problem-slope width=0.8}
+The standard voltage of the cell from 0 to 95 °C [@bates1954, Table 1]. The line belongs to the five black points and to no other.
+:::
+
 :::
