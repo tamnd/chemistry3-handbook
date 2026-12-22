@@ -30,7 +30,7 @@ You do this with an adult. The adult blows up the balloons, ties them and lets t
 - **Only air, from an adult or from a pump.** No other gas goes into a balloon. A pump is better, because no balloon touches a mouth.
 - **Not larger than 15 cm across.** A balloon that is not full is soft and seldom bursts. It is also a better model.
 - **Wear:** safety glasses, both of you, from the first balloon until the last one is empty. A balloon can burst near your face, and a piece of rubber is fast.
-- **Nothing hot and nothing sharp** near the balloons: no flame, no hot lamp, no pin. Hold no balloon at an ear, because the bang is loud.
+- **No flame and no pin.** Hot lamps and sharp things stay away from the balloons too. Hold no balloon at an ear, because the bang is loud.
 - **If something goes wrong:** when a person cannot breathe, call for help at once. When a piece of rubber hits an eye, get medical help. Write the emergency number of your country here before you start: ______
 - **Throw away:** all balloons and all pieces, by the adult, into a bin with a lid. Keep no balloon for later and let none fly away.
 
