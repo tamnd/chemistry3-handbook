@@ -1,0 +1,44 @@
+# F4, chapter 2. A string of letters is read from the left, one symbol for each step, by the rule that a capital letter begins a
+# new symbol. The still picture is figs/F4/f4-02-symbol-reader.py.
+inputs:
+  - key: f
+    label: {en: "Formula: 1 NaHCO3, 2 CoCO3, 3 SnO2, 4 C9H8O4, 5 MgSO4, 6 SiO2", vi: "Công thức: 1 NaHCO3, 2 CoCO3, 3 SnO2, 4 C9H8O4, 5 MgSO4, 6 SiO2"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: n
+    label: {en: "Symbols that you have read", vi: "Số kí hiệu đã đọc"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+readout:
+  - key: elements
+    label: {en: "Elements so far", vi: "Số nguyên tố đã gặp"}
+    unit: ""
+    digits: 0
+  - key: atoms
+    label: {en: "Atoms so far", vi: "Số nguyên tử đã đếm"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "Look at the first letter. It is a capital, so a symbol begins. Is there a small letter behind it?"
+    vi: "Nhìn chữ cái đầu tiên. Đó là chữ in hoa, nên một kí hiệu bắt đầu. Sau nó có chữ thường không?"
+  going:
+    en: "The next capital letter begins a new symbol. Say the element before you take the step."
+    vi: "Chữ in hoa tiếp theo bắt đầu một kí hiệu mới. Hãy gọi tên nguyên tố trước khi bước tiếp."
+  done:
+    en: "Nothing is left over. One rule was enough for the whole formula."
+    vi: "Không còn gì sót lại. Một quy tắc là đủ cho cả công thức."
+# By hand: NaHCO3 has 4 elements and 6 atoms; CoCO3 has 3 and 5; after two symbols of C9H8O4 there are 17 atoms.
+checks:
+  - in: {f: 1, n: 4}
+    out: {elements: 4, atoms: 6, say: done}
+  - in: {f: 2, n: 4}
+    out: {elements: 3, atoms: 5, say: done}
+  - in: {f: 4, n: 2}
+    out: {elements: 2, atoms: 17, say: going}
+  - in: {f: 6, n: 0}
+    out: {elements: 0, atoms: 0, say: start}

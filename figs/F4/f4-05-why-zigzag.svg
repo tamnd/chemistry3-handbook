@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-05-why-zigzag from figs/F4/f4-05-why-zigzag.py, function why_zigzag; fig:ske-why-zigzag -->
-<metadata id="m3-figure">{"name": "f4-05-why-zigzag", "source": "figs/F4/f4-05-why-zigzag.py", "function": "why_zigzag", "labels": ["fig:ske-why-zigzag"], "sha256": "86ce85cb6b6244ddcc1401ded8769c1bce17349b167b70eee95271355da7f422", "kind": "molecule-3d", "alt": "A model of hexane from the side. The six carbon atoms make a zigzag, and a mark shows the angle of 113 degrees at one carbon. The hydrogens stand above, below, in front and behind. On the right the same zigzag as a line."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-why-zigzag", "source": "figs/F4/f4-05-why-zigzag.py", "function": "why_zigzag", "labels": ["fig:ske-why-zigzag"], "sha256": "03d53cf0d8ac9f948b36387947d5b186de099a9a59811e46817673080d5b5fed", "kind": "molecule-3d", "alt": "A model of hexane from the side. The six carbon atoms make a zigzag, and a mark at one carbon shows the angle of 111 degrees between its two bonds to carbon. The hydrogens stand above, below, in front and behind. On the right the same zigzag as a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,13 +17,14 @@ def angle(i, j, k):
 
 
 ANGLES = [angle(k - 1, k, k + 1) for k in range(1, 5)]
-assert all(111 < a < 114 for a in ANGLES) and np.ptp(XYZ[:6, 2]) < 0.01
+assert all(round(a) in (111, 112) for a in ANGLES) and round(ANGLES[1]) == 111 and np.ptp(XYZ[:6, 2]) < 0.01
 S = 0.95
 
 
 @figure("f4-05-why-zigzag", size=(FULL, 2.0), aspect="auto", kind="molecule-3d",
-        alt="A model of hexane from the side. The six carbon atoms make a zigzag, and a mark shows the angle of 113 degrees at "
-            "one carbon. The hydrogens stand above, below, in front and behind. On the right the same zigzag as a line.")
+        alt="A model of hexane from the side. The six carbon atoms make a zigzag, and a mark at one carbon shows the angle of "
+            f"{ANGLES[1]:.0f} degrees between its two bonds to carbon. The hydrogens stand above, below, "
+            "in front and behind. On the right the same zigzag as a line.")
 def why_zigzag(c):
     page(c, FULL, 2.0)
     q = models.view(XYZ, 0, 0)[:, :2]

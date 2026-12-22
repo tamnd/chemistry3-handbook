@@ -683,14 +683,14 @@
     vi: công thức phân tử
   forms:
     en: [molecular formulas]
-  home: F4/02-symbols-and-formulas
+  home: F4/02-symbols-and-formulas/03-what-a-formula-counts
   prerequisites: [chemical-formula, molecule]
 - id: formula-unit
   term:
     en: formula unit
   forms:
     en: [formula units]
-  home: F4/02-symbols-and-formulas
+  home: F4/02-symbols-and-formulas/03-what-a-formula-counts
   prerequisites: [chemical-formula, salt]
 - id: condensed-formula
   term:
@@ -698,7 +698,7 @@
     vi: công thức cấu tạo thu gọn
   forms:
     en: [condensed formulas]
-  home: F4/02-symbols-and-formulas
+  home: F4/02-symbols-and-formulas/04-groups-and-order
   prerequisites: [molecular-formula]
 - id: hydrate
   term:
