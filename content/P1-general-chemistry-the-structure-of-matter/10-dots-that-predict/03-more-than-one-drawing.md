@@ -81,7 +81,9 @@ So 150 kJ/mol are missing. Benzene lies 150 kJ/mol lower than a ring with three 
 In ozone and benzene the drawings are mirror images, so each has the same share. Often they are not. You met the case of $\ce{SCN-}$ in @sec:lew-choosing. There two good drawings with different charges were in the race, and the crystal said that both have a share.
 
 ::: example ex:lew-dinitrogen-monoxide (Laughing gas)
-Dinitrogen monoxide, $\ce{N2O}$, has the order N, N, O. Which drawings are good? What do they say about the lengths?
+**Breathing this gas is dangerous.** It takes the place of the oxygen in the air, so a person who breathes it can suffocate, and people have died in this way [@kronenberg2024]. One of the deaths on record came from the gas of a whipped cream dispenser [@huang2016]. A person who breathes it often can lose the use of vitamin B12, and that damages the nerves [@kronenberg2024]. Doctors give it only as a mixture with at least 30 % oxygen, so that the blood does not run short of it [@huang2016]. Here we only draw it.
+
+The atoms of dinitrogen monoxide, $\ce{N2O}$, stand in the order N, N, O. Which drawings are good? What do they say about the lengths?
 
 *Count.* $2 \times 5 + 6 = 16$ electrons, 24 places and 4 shared pairs. They can lie as $3 + 1$, as $2 + 2$ or as $1 + 3$, as in @fig:lew-dinitrogen-monoxide.
 
