@@ -1,8 +1,8 @@
 # Citation
 
-- J. E. Dore, A. White and D. Karl, *Hawaii Ocean Time-series (HOT) Carbon Dioxide*, Zenodo, 2025. DOI 10.5281/zenodo.15060931. The file `HOT_surface_CO2.txt`, last updated on 1 December 2024.
-- The authors ask that a user cites the file as adapted from J. E. Dore, R. Lukas, D. W. Sadler, M. J. Church and D. M. Karl, "Physical and biogeochemical modulation of ocean acidification in the central North Pacific", *Proceedings of the National Academy of Sciences* 106, 12235-12240 (2009). DOI 10.1073/pnas.0906044106.
-- A. E. White, D. M. Karl and others, *Niskin bottle water samples and associated CTD measurements from the Hawaii Ocean Time-Series cruises*, BCO-DMO, version 3. DOI 10.26008/1912/bco-dmo.3773.3. The bottles of cruise 348.
+- J. E. Dore, A. White and D. Karl, *Hawaii Ocean Time-series (HOT) Carbon Dioxide*, Zenodo, 2025. doi:[10.5281/zenodo.15060931](https://doi.org/10.5281/zenodo.15060931). The file `HOT_surface_CO2.txt`, last updated on 1 December 2024.
+- The authors ask that a user cites the file as adapted from J. E. Dore, R. Lukas, D. W. Sadler, M. J. Church and D. M. Karl, "Physical and biogeochemical modulation of ocean acidification in the central North Pacific", *Proceedings of the National Academy of Sciences* 106, 12235-12240 (2009). doi:[10.1073/pnas.0906044106](https://doi.org/10.1073/pnas.0906044106).
+- A. E. White, D. M. Karl and others, *Niskin bottle water samples and associated CTD measurements from the Hawaii Ocean Time-Series cruises*, BCO-DMO, version 3. doi:[10.26008/1912/bco-dmo.3773.3](https://doi.org/10.26008/1912/bco-dmo.3773.3). The bottles of cruise 348.
 
 The book references are `dore2025`, `dore2009` and `hotbottles2025` in `refs/`.
 
