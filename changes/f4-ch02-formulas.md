@@ -1,0 +1,1 @@
+- Added: Volume F4, Chapter 2 "Symbols and Formulas", Sections 2.3 to 2.5: what a formula counts, groups and order, and what a formula hides, with 20 figures and two molecules that you turn.
