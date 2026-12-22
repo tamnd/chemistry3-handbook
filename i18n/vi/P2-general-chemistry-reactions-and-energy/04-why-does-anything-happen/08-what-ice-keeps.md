@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Bài thực hành trên giấy.** Ở Mục 4.4, một phép cộng bị thiếu \qty{3.37}{J/(mol K)}, và bạn đành phải tin phép cộng của chúng tôi. Ở đây bạn tự làm lấy, từ 29 con số. Với các dải rộng, một máy tính bỏ túi là đủ. Với các dải hẹp, một bảng tính đỡ cho bạn nửa giờ.
+**Bài thực hành trên giấy.** Ở @sec:why-ice-keeps, một phép cộng bị thiếu \qty{3.37}{J/(mol K)}, và bạn đành phải tin phép cộng của chúng tôi. Ở đây bạn tự làm lấy, từ 29 con số. Với các dải rộng, một máy tính bỏ túi là đủ. Với các dải hẹp, một bảng tính đỡ cho bạn nửa giờ.
 
 ## Dự đoán {#sec:why-guess-the-heat}
 
@@ -47,7 +47,7 @@ Hãy dừng ở đây cho đến khi trang giấy của bạn đã kín.
 
 ## So sánh {#sec:why-lab-compare}
 
-**Các dải.** Sáu dải rộng cho \qty{36.86}{J/(mol K)}, còn 28 dải hẹp cho \qty{37.95}{J/(mol K)}. @fig:why-wide-strips cho thấy các dải rộng hụt ở đâu. Gần như toàn bộ phần hụt nằm ở dải đầu tiên, nơi đường cong uốn đi còn cạnh trên thẳng thì chạy bên dưới nó. Bạn ra khoảng 38,9? Vậy dải cuối của bạn đã rộng 10 K. Một tổng gần 5380 là nhiệt, tính bằng J/mol: bạn quên chia cho $T$.
+**Các dải.** Sáu dải rộng cho \qty{36.86}{J/(mol K)}, còn 28 dải hẹp cho \qty{37.95}{J/(mol K)}. @fig:why-wide-strips cho thấy các dải rộng hụt ở đâu. Gần như toàn bộ phần hụt nằm ở dải đầu tiên, nơi đường cong uốn đi còn cạnh trên thẳng thì nằm bên dưới nó. Bạn ra khoảng 38,9? Vậy dải cuối của bạn đã rộng 10 K. Một tổng gần 5380 là nhiệt, tính bằng J/mol: bạn quên chia cho $T$.
 
 ::: figure fig:why-wide-strips {fig=p2-04-wide-strips width=1}
 Diện tích dưới đường $C_{p,\mathrm{m}}/T$ của nước đá, cắt thành sáu dải và thành 28 dải. Cạnh trên thẳng của dải rộng đầu tiên bỏ sót mảnh sẫm màu. Các dải hẹp hầu như không bỏ sót gì.
@@ -55,7 +55,7 @@ Diện tích dưới đường $C_{p,\mathrm{m}}/T$ của nước đá, cắt th
 
 Dải phải hẹp đến đâu? Các bước 20 K cho khoảng 38,0, nên từ đó xuống bước 10 K tổng thay đổi chưa đến 0,1. So với 3,37 thì rất nhỏ. Mười kelvin đầu tiên là chỗ yếu nhất của bảng. Ở đó một cạnh trên thẳng cho 0,135, còn định luật $T^3$ cho 0,09. Chuyện này cũng không lấp được khoảng thiếu.
 
-**Ba chặng.** @fig:why-shares-of-heat có câu trả lời cho các dự đoán của bạn. Chặng lạnh nhất nhận 14 phần trăm nhiệt mà mang về 34 phần trăm entropy. Mục 4.3 nói rằng trong cái lạnh, nhiệt đáng giá hơn, và ở đây bạn thấy hơn bao nhiêu: một jun ở 50 K thêm vào lượng entropy gấp năm lần một jun ở 250 K.
+**Ba chặng.** @fig:why-shares-of-heat có câu trả lời cho các dự đoán của bạn. Chặng lạnh nhất nhận 14 phần trăm nhiệt mà mang về 34 phần trăm entropy. @sec:why-cold-counts-more nói rằng trong cái lạnh, nhiệt đáng giá hơn, và ở đây bạn thấy hơn bao nhiêu: một jun ở 50 K thêm vào lượng entropy gấp năm lần một jun ở 250 K.
 
 ::: figure fig:why-shares-of-heat {fig=p2-04-shares-of-heat width=1}
 Một mol nước đá trên đường từ 0 K đến 273,15 K. Thanh trên: nhiệt của từng chặng, tất cả là 5,38 kJ. Thanh dưới: entropy của từng chặng, tất cả là 37,95 J/K.
@@ -73,6 +73,6 @@ Nếu mỗi phân tử được chọn giữa hai tư thế thì $w$ bằng 2, v
 
 ## Điều mà phép cộng này không nói được {#sec:why-lab-limits}
 
-Một cột số trơn tru giấu đi lai lịch của nó. Tài liệu gốc nói rằng các giá trị đo được từ 60 K đến 100 K tản mát nhiều hơn mức mà các phòng thí nghiệm đã chờ đợi. Những dải cao nhất trong bảng của bạn nằm đúng ở khoảng này, nên một thí nghiệm mới nên bắt đầu từ đó. Công thức cũng đã biết trước một giá trị của bảng cho entropy của nước khi nó được làm cho khớp, như Mục 4.4 đã nói. Muốn một phép thử trong sạch, bạn cần các số đọc của một phòng thí nghiệm duy nhất. Bảng số năm 1936 nằm trong một bài báo không mở, và chúng tôi chưa nhìn thấy nó.
+Một cột số trơn tru giấu đi lai lịch của nó. Tài liệu gốc nói rằng các giá trị đo được từ 60 K đến 100 K tản mát nhiều hơn mức mà các phòng thí nghiệm đã dự đoán. Những dải cao nhất trong bảng của bạn nằm đúng ở khoảng này, nên một thí nghiệm mới nên bắt đầu từ đó. Công thức cũng đã biết trước một giá trị của bảng cho entropy của nước khi nó được làm cho khớp, như @sec:why-ice-keeps đã nói. Muốn một phép thử thật sự độc lập, bạn cần các số đọc của một phòng thí nghiệm duy nhất. Bảng số năm 1936 nằm trong một bài báo không mở, và chúng tôi chưa nhìn thấy nó.
 
 Và dải màu thì rộng. Phép đếm đơn giản cho 3,37, phép đếm kĩ hơn cho 3,41, và cả hai đều nằm trong đó. Thí nghiệm này phân biệt được 3/2 với 2. Nó không phân biệt được 1,500 với 1,507.

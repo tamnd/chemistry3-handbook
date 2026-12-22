@@ -22,7 +22,7 @@ Bây giờ thay các đồng xu bằng các hạt. Bốn hạt chuyển động 
 Cả 16 cách sắp xếp của bốn hạt có đánh số trong hai nửa của một chiếc hộp. Mỗi cột là một cách chia. Sáu cách sắp xếp có hai hạt ở mỗi bên, và một cách có cả bốn hạt ở bên trái.
 :::
 
-Không có gì kéo các hạt về cột giữa. Chúng không biết gì về nhau. Hãy nhìn vào hộp ở nhiều thời điểm, và bạn thấy cách chia đều ở 6 trong 16 trường hợp, vì trong cột của nó có sáu chiếc hộp. Cả bốn hạt ở bên trái thì 1 trong 16 trường hợp. Phép đếm này dựa trên một giả thiết.
+Không có gì kéo các hạt về cột giữa. Chúng không biết gì về nhau. Nếu nhìn vào hộp ở nhiều thời điểm, bạn thấy cách chia đều ở 6 trong 16 trường hợp, vì trong cột của nó có sáu chiếc hộp. Cả bốn hạt ở bên trái thì 1 trong 16 trường hợp. Phép đếm này dựa trên một giả thiết.
 
 ::: model mod:why-equal-arrangements (Mỗi cách sắp xếp được tính như nhau) {lean="none: một giả thiết về thiên nhiên, không phải một định lí"}
 Không có gì đi vào hay đi ra khỏi một hệ, còn bên trong thì các hạt và năng lượng của nó di chuyển được. Sau một thời gian, mọi cách sắp xếp có cùng tổng năng lượng đều có khả năng xảy ra như nhau.
@@ -32,7 +32,7 @@ Giả thiết này là một phỏng đoán về thiên nhiên. Nó không đún
 
 ## Đỉnh hẹp lại {#sec:why-narrow-peak}
 
-Với bốn hạt, chẳng chóng thì chầy bạn cũng thấy mọi cách chia. Với nhiều hạt hơn thì khác, như @fig:why-ways-against-split cho thấy.
+Với bốn hạt, không sớm thì muộn bạn cũng thấy mọi cách chia. Với nhiều hạt hơn thì khác, như @fig:why-ways-against-split cho thấy.
 
 ::: figure fig:why-ways-against-split {fig=p2-04-ways-against-split width=1 interactive=ways-against-split}
 Số cách của mỗi cách chia, với 4, 20 và 100 hạt. Mỗi đồ thị được vẽ cao bằng số lớn nhất của nó, ghi ở phía trên. Đỉnh trở nên hẹp.
@@ -43,12 +43,12 @@ Một trăm đồng xu có $2^{100} = 1{,}268\times10^{30}$ cách sắp xếp. T
 $$ W = \frac{100!}{50!\;50!} = \qty{1.009e29}{} $$
 cách, tức là 8 trong mỗi 100 lần tung. Nếu cộng các cách chia từ 40 đến 60 mặt ngửa, bạn được 96 trong mỗi 100 lần tung.
 
-Phải đợi bao lâu để có 100 mặt ngửa? Mỗi lần tung mất mười giây. Bạn cần khoảng $1{,}268\times10^{30}$ lần tung, tức là $1{,}268\times10^{31}$ giây. Một năm có $3{,}156\times10^{7}$ giây, nên đó là khoảng $4\times10^{23}$ năm. Hãy nhờ một tỉ người giúp, mỗi người tung một lần mỗi giây. Vẫn phải mất $4\times10^{13}$ năm, tức là 40 triệu triệu năm.
+Phải đợi bao lâu để có 100 mặt ngửa? Mỗi lần tung mất mười giây. Bạn cần khoảng $1{,}268\times10^{30}$ lần tung, tức là $1{,}268\times10^{31}$ giây. Một năm có $3{,}156\times10^{7}$ giây, nên đó là khoảng $4\times10^{23}$ năm. Hãy nhờ một tỉ người giúp, mỗi người tung một lần mỗi giây. Vẫn phải mất $4\times10^{13}$ năm, tức là 40 nghìn tỉ năm.
 :::
 
 Hãy so với điều bạn đoán ở đầu chương. Có thể bạn đã viết vài năm. Không định luật nào cấm 100 mặt ngửa. Nó chỉ là một dãy giữa nhiều dãy đến mức sẽ không ai nhìn thấy nó.
 
-Độ rộng của đỉnh có một quy tắc. Môn thống kê cho ta quy tắc ấy, còn ở đây ta chỉ dùng nó. Với $N$ hạt, số hạt ở bên trái lệch khỏi một nửa của $N$ chừng $\tfrac{1}{2}\sqrt{N}$. Với 100 hạt thì đó là 5. Với $10^{22}$ hạt, tức là không khí trong một cái chai nhỏ, thì đó là $5\times10^{10}$. Con số ấy lớn, nhưng so với toàn bộ thì chỉ là 5 phần trong một triệu triệu phần. Không dụng cụ nào đo được một chênh lệch nhỏ như thế. Vì vậy với một chất khí thật bạn không thấy đỉnh nào cả. Bạn thấy một kết quả, lần nào cũng thế.
+Độ rộng của đỉnh có một quy tắc. Môn thống kê cho ta quy tắc ấy, còn ở đây ta chỉ dùng nó. Với $N$ hạt, số hạt ở bên trái lệch khỏi một nửa của $N$ chừng $\tfrac{1}{2}\sqrt{N}$. Với 100 hạt thì đó là 5. Với $10^{22}$ hạt, tức là không khí trong một cái chai nhỏ, thì đó là $5\times10^{10}$. Con số ấy lớn, nhưng so với toàn bộ thì chỉ là 5 phần trong một nghìn tỉ phần. Không dụng cụ nào đo được một chênh lệch nhỏ như thế. Vì vậy với một chất khí thật bạn không thấy đỉnh nào cả. Bạn thấy một kết quả, lần nào cũng thế.
 
 ## Vì sao khí tràn ra cả hai bình {#sec:why-gas-expands}
 
@@ -58,7 +58,7 @@ Hãy so với điều bạn đoán ở đầu chương. Có thể bạn đã vi�
 Bốn mươi hạt sau khi vách ngăn bị bỏ đi. Con số dưới mỗi nửa cho biết ở đó có bao nhiêu hạt. Tính bằng máy: mỗi hạt giữ nguyên tốc độ và không gặp các hạt khác.
 :::
 
-Không có lực nào kéo chúng sang phải. Chỗ của chúng lúc đầu là một cách sắp xếp vào hai nửa, còn bây giờ có $2^{40}$ cách mở ra cho chúng, khoảng một triệu triệu. Trong khi bay, chúng đi từ cách sắp xếp này sang cách sắp xếp khác, và gần như mọi cách đều có chừng 20 hạt ở mỗi bên.
+Không có lực nào kéo chúng sang phải. Chỗ của chúng lúc đầu là một cách sắp xếp vào hai nửa, còn bây giờ có $2^{40}$ cách mở ra cho chúng, khoảng một nghìn tỉ. Trong khi bay, chúng đi từ cách sắp xếp này sang cách sắp xếp khác, và gần như mọi cách đều có chừng 20 hạt ở mỗi bên.
 
 Còn đoạn phim chạy ngược thì sao? Nó không phá quy tắc chuyển động nào. Hãy quay ngược vận tốc của từng hạt ở hình cuối, và cả 40 hạt bay về bên trái. Nhưng bạn phải quay tất cả, và quay thật chính xác. Nếu không ai giúp, khí có xác suất 1 trên $2^{40}$ để ở bên trái tại một thời điểm đã cho. Với bốn hạt thì xác suất là 1 trên 16, và bạn sớm được thấy đoạn phim giả. Với 40 hạt, bạn có thể nhìn một triệu lần mỗi giây và đợi chừng 13 ngày. Với $10^{22}$ hạt thì đợi cũng vô ích.
 
@@ -68,7 +68,7 @@ Phẩm màu trong cốc nước của phim A cũng là câu chuyện ấy, chỉ
 Một giọt phẩm màu trong nước, và mười phân tử phẩm màu giữa 200 chỗ. Ở mỗi bước, một phân tử phẩm màu đổi chỗ với một phân tử bên cạnh, theo một hướng do ngẫu nhiên chọn. Tính bằng máy; các chiếc cốc là hình vẽ.
 :::
 
-Lúc đầu, mười phân tử phẩm màu của giọt nằm sát nhau trong mười chỗ, và chỉ có một cách như thế. Nếu chúng được nằm ở bất cứ đâu trong 200 chỗ, thì có $2{,}2\times10^{16}$ cách. Các bước đi sang trái cũng thường như sang phải. Phẩm màu loang ra vì bên ngoài giọt có nhiều chỗ để đến hơn bên trong rất nhiều.
+Lúc đầu, mười phân tử phẩm màu của giọt nằm sát nhau trong mười chỗ, và chỉ có một cách như thế. Nếu chúng được nằm ở bất cứ đâu trong 200 chỗ, thì có $2{,}2\times10^{16}$ cách. Các bước sang trái cũng nhiều như các bước sang phải. Phẩm màu loang ra vì bên ngoài giọt có nhiều chỗ để đến hơn bên trong rất nhiều.
 
 ## Năng lượng cũng có cách sắp xếp {#sec:why-packets}
 
@@ -99,7 +99,7 @@ Vật rắn A có 25 chỗ và 40 gói. Vật rắn B có 25 chỗ và 10 gói. 
 Các gói đi về phía nào? @fig:why-quanta có câu trả lời của chương trình.
 
 ::: figure fig:why-quanta {fig=p2-04-quanta-in-two-solids width=1 interactive=quanta-in-two-solids}
-Hai vật rắn chia nhau 50 gói năng lượng. Bên trái: lúc đầu, và chính những chỗ ấy sau 1000 bước. Bên phải: số gói trong vật rắn A ở ba lần chạy. Tính bằng `two-blocks`.
+Hai vật rắn chia nhau 50 gói năng lượng. Bên trái: lúc đầu, và chính những chỗ ấy sau 1000 bước. Bên phải: số gói trong vật rắn A ở ba lần chạy chương trình. Tính bằng `two-blocks`.
 :::
 
 Các gói đi từ A sang B, dù không bước nào thiên vị bên nào. Lúc đầu 21 chỗ của A có gói để cho, còn ở B chỉ có 9 chỗ. Vì thế nhiều bước hơn xuất phát từ A. Khi hai vật có số gói trên mỗi chỗ gần như nhau, thì số gói đi chiều này bằng số gói đi chiều kia. Các con số vẫn nhảy lên nhảy xuống, nhưng chúng ở quanh 25.
@@ -109,14 +109,14 @@ Các gói đi từ A sang B, dù không bước nào thiên vị bên nào. Lúc
 Hãy để chương trình chạy thật lâu và ghi lại mỗi cách chia xuất hiện bao nhiêu lần. @fig:why-ways-of-sharing so điều đó với phép đếm số cách. Hai bên khớp nhau, và đây là một phép kiểm tra chương trình, vì chương trình đi từ các bước còn phép đếm đi từ các cách sắp xếp.
 
 ::: figure fig:why-ways-of-sharing {fig=p2-04-ways-of-sharing width=1}
-Vật rắn A giữ một số cho trước trong 50 gói thường xuyên đến đâu. Các thanh: 100 lần chạy của `two-blocks`, mỗi lần 20 000 bước. Các chấm: số cách của cách chia ấy, chia cho tổng số cách. Bên trái: 25 và 25 chỗ. Bên phải: 10 và 40 chỗ.
+Xác suất để vật rắn A giữ một số gói cho trước trong 50 gói. Các thanh: 100 lần chạy của `two-blocks`, mỗi lần 20 000 bước. Các chấm: số cách của cách chia ấy, chia cho tổng số cách. Bên trái: 25 và 25 chỗ. Bên phải: 10 và 40 chỗ.
 :::
 
 Ở bên phải, vật rắn A có 10 chỗ và B có 40. Bây giờ đỉnh không nằm ở một nửa năng lượng. Nó nằm gần 10 gói cho A và 40 gói cho B, tức là ở cả hai vật mỗi chỗ một gói. Vật nhỏ có ít năng lượng hơn vật lớn, vậy mà không còn nhiệt chảy giữa chúng nữa.
 
-Bạn biết trạng thái này từ đời thường. Một chiếc thìa để trong nồi canh có nhiệt độ của canh, dù nó có ít năng lượng hơn nhiều. Khi hai vật chạm nhau, năng lượng đi sang cho đến khi đạt tới cách chia có nhiều cách nhất. Khi ấy ta nói chúng có cùng [nhiệt độ]{.idx}. Với hai vật rắn cùng loại, điều đó nghĩa là số gói trên mỗi chỗ bằng nhau. Với hai chất khác nhau thì các gói có cỡ khác nhau, và ta cần một thước đo tốt hơn. Mục 4.3 làm ra thước đo ấy.
+Bạn biết trạng thái này từ đời thường. Một chiếc thìa để trong nồi canh có nhiệt độ của canh, dù nó có ít năng lượng hơn nhiều. Khi hai vật chạm nhau, năng lượng đi từ vật này sang vật kia cho đến khi đạt tới cách chia có nhiều cách nhất. Khi ấy ta nói chúng có cùng [nhiệt độ]{.idx}. Với hai vật rắn cùng loại, điều đó nghĩa là số gói trên mỗi chỗ bằng nhau. Với hai chất khác nhau thì các gói có cỡ khác nhau, và ta cần một thước đo tốt hơn. @sec:why-cold-counts-more dựng nên thước đo ấy.
 
-Mục 4.1 nói rằng "chưa từng" có tách cà phê nào tự trở nên nóng hơn căn phòng. Phép đếm cho câu này nghĩa chính xác của nó. Các vật rắn nhỏ của chúng ta có lúc quay trở lại thật. Khoảng 860 lần nhìn thì có 1 lần vật rắn A lại có từ 40 gói trở lên, như lúc đầu. Với 250 và 250 chỗ cùng 500 gói, khoảng lệch thường gặp so với điểm giữa là 3 phần trăm năng lượng. Với một chiếc thìa có $10^{22}$ chỗ, nó chưa đến 1 phần trong một trăm nghìn triệu phần. Một chiếc tách tự nóng hơn căn phòng thì không bị cấm. Nó là một lần tung $10^{22}$ đồng xu mà tất cả đều ngửa.
+@sec:why-shared nói rằng "chưa từng" có tách cà phê nào tự trở nên nóng hơn căn phòng. Phép đếm cho câu này nghĩa chính xác của nó. Các vật rắn nhỏ của chúng ta có lúc quay trở lại thật. Cứ khoảng 860 lần nhìn thì có 1 lần vật rắn A lại có từ 40 gói trở lên, như lúc đầu. Với 250 và 250 chỗ cùng 500 gói, khoảng lệch thường gặp so với điểm giữa là 3 phần trăm năng lượng. Với một chiếc thìa có $10^{22}$ chỗ, nó chưa đến 1 phần trong một trăm tỉ phần. Một chiếc tách tự nóng hơn căn phòng thì không bị cấm. Nó là một lần tung $10^{22}$ đồng xu mà tất cả đều ngửa.
 
 ::: check chk:counting
 1. Hãy vẽ hoặc kể ra các cách sắp xếp của ba hạt trong hai nửa. Có bao nhiêu cách chia, và mỗi cách chia có bao nhiêu cách?

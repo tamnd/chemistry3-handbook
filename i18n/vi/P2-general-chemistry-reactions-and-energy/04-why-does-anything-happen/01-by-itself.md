@@ -65,9 +65,9 @@ Hãy đi qua các biến đổi một lần nữa, và hỏi xem cái gì đư�
 
 Lần nào cũng có một thứ lúc đầu ở một chỗ và về sau ở nhiều chỗ hơn. Các đoạn phim giả thì gom nó lại. Chưa ai thấy 836 J đi từ cái bàn vào một chiếc tách nóng hơn cái bàn.
 
-Với nước đá thì hai nửa này không đồng ý với nhau. Khi nó tan, các phân tử có thêm chỗ và thêm cách quay. Nhưng năng lượng vốn trải khắp căn phòng lại bị gom vào trong nước. Khi nước đông lại, năng lượng đi ra tủ đông, còn các phân tử mất tự do. Vậy có hai thứ được tính, và chúng kéo về hai phía ngược nhau. Ở các mục sau ta đo cả hai bằng cùng một đơn vị, và khi ấy ta nói được bên nào thắng.
+Với nước đá thì các hạt và năng lượng không đi cùng một chiều. Khi nó tan, các phân tử có thêm chỗ và thêm cách quay. Nhưng năng lượng vốn trải khắp căn phòng lại bị gom vào trong nước. Khi nước đông lại, năng lượng đi ra tủ đông, còn các phân tử mất tự do. Vậy có hai thứ góp phần quyết định, và chúng kéo về hai phía ngược nhau. Ở các mục sau ta đo cả hai bằng cùng một đơn vị, và khi ấy ta nói được bên nào thắng.
 
-Nhưng trước đó còn một câu hỏi khó hơn. Vì sao lại có cái gì trải ra? Một phân tử phẩm màu không biết những phân tử khác ở đâu. Các phân tử nước va vào nó từ mọi phía, và nó đi sang trái cũng thường như sang phải. Không phân tử nào có chiều, vậy mà cả đám đông thì có. Cái chiều ấy từ đâu ra?
+Nhưng trước đó còn một câu hỏi khó hơn. Vì sao lại có cái gì trải ra? Một phân tử phẩm màu không biết những phân tử khác ở đâu. Các phân tử nước va vào nó từ mọi phía, và nó sang trái cũng nhiều lần như sang phải. Không phân tử nào có chiều, vậy mà cả đám đông thì có. Cái chiều ấy từ đâu ra?
 
 ::: check chk:by-itself
 1. Lốp xe đạp bị thủng một lỗ, và không khí tự xì ra. Hãy kể đoạn phim giả. Nó có vi phạm định luật bảo toàn năng lượng không?

@@ -28,7 +28,7 @@ Nhiệt dung của nước đá, theo công thức của [@iapws2009]. Các ch�
 
 Gần 0 K, nước đá hầu như không nhận nhiệt. Các nguyên tử của nó nhận năng lượng thành từng gói có cỡ cố định, và trong cái lạnh thì một gói quá lớn, không kiếm đâu ra. Kim cương cứng đến mức các gói của nó lớn ngay cả ở nhiệt độ phòng.
 
-Bây giờ hãy cộng dồn. Lấy bước từ 200 K đến 210 K. Ở giữa bước này $C_{p,\mathrm{m}}$ là \qty{28.89}{J/(mol K)}, nên nước đá nhận \qty{288.9}{J/mol}. Theo @eq:why-heat-over-t, entropy của nó tăng $\qty{288.9}{J/mol}/\qty{205}{K} = \qty{1.41}{J/(mol K)}$. Đó là dải sẫm màu trong @fig:why-cp-over-t. Chiều rộng của dải là bước nhiệt độ, còn chiều cao là $C_{p,\mathrm{m}}/T$. Hãy đặt mọi dải cạnh nhau, làm chúng mỏng bao nhiêu tuỳ thích, và tổng của chúng là diện tích dưới đường cong:
+Bây giờ hãy cộng dồn. Lấy bước từ 200 K đến 210 K. Ở giữa bước này $C_{p,\mathrm{m}}$ là \qty{28.89}{J/(mol K)}, nên nước đá nhận \qty{288.9}{J/mol}. Theo @eq:why-heat-over-t, entropy của nó tăng $\qty{288.9}{J/mol}/\qty{205}{K} = \qty{1.41}{J/(mol K)}$. Đó là dải sẫm màu trong @fig:why-cp-over-t. Chiều rộng của dải là bước nhiệt độ, còn chiều cao là $C_{p,\mathrm{m}}/T$. Nếu đặt mọi dải cạnh nhau và làm chúng mỏng bao nhiêu tuỳ thích, thì tổng của chúng là diện tích dưới đường cong:
 
 $$ S(T) - S(0) = \int_0^{T} \frac{C_{p,\mathrm{m}}}{T}\,\mathrm{d}T. $$ {#eq:why-area}
 
@@ -83,7 +83,7 @@ $$ S = R \ln\tfrac{3}{2} = \qty{3.37}{J/(mol K)}. $$ {#eq:why-residual}
 
 Đây chính là phần entropy còn thiếu. Phép đếm này coi các nguyên tử oxygen như thể chúng không phụ thuộc vào nhau. Một phép đếm kĩ hơn cho 3,41 [@iapws2009]. Vậy nước đá của phòng thí nghiệm không phải là tinh thể hoàn hảo của định luật thứ ba. Khi nước đông lại, các nguyên tử hydrogen kẹt ở một trong rất nhiều hoạ tiết, và trong cái lạnh chúng không di chuyển được để đổi sang hoạ tiết khác. Entropy như thế được gọi là [entropy dư]{.idx}.
 
-Đây có phải là một phép thử công bằng cho $S = k_\mathrm{B}\ln W$ không? Phép cộng của riêng chúng ta thì không hẳn trong sạch. Những người làm ra công thức cho nước đá cũng đưa cho nó entropy của nước lỏng lấy từ một bảng, nên công thức đã biết trước một phần câu trả lời [@feistel2006, table 5]. Nhưng năm 1974, một phòng thí nghiệm khác đo lại nhiệt, và giữa tổng từ dưới lên của họ với phép đếm từ trên xuống thì thiếu $3{,}4 \pm 0{,}2$ [@feistel2006, section 3]. Phép đếm của Pauling không cần dây đốt nào. Bạn vẽ các chấm lên các đường nối, đếm đến sáu, và được 3,37. Đó là một lí do mạnh để tin vào việc đếm số cách.
+Đây có phải là một phép thử công bằng cho $S = k_\mathrm{B}\ln W$ không? Phép cộng của riêng chúng ta thì chưa hẳn độc lập. Những người làm ra công thức cho nước đá cũng đưa cho nó entropy của nước lỏng lấy từ một bảng, nên công thức đã biết trước một phần câu trả lời [@feistel2006, table 5]. Nhưng năm 1974, một phòng thí nghiệm khác đo lại nhiệt, và giữa tổng từ dưới lên của họ với phép đếm từ trên xuống thì thiếu $3{,}4 \pm 0{,}2$ [@feistel2006, section 3]. Phép đếm của Pauling không cần dây đốt nào. Bạn vẽ các chấm lên các đường nối, đếm đến sáu, và được 3,37. Đó là một lí do mạnh để tin vào việc đếm số cách.
 
 ## Đọc bảng số liệu {#sec:why-standard-entropies}
 

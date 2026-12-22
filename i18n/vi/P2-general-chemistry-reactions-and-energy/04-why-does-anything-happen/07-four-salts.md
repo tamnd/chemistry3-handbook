@@ -94,13 +94,13 @@ Bạn đọc một nhiệt kế, và bạn biết entropy đã phải tăng ít 
 | Soda giặt khan | −27,5 ± 0,4 | −28,3 | −92 | |
 | hoặc tinh thể của nó | 63,5 ± 1,1 | 66,7 | 213 | |
 
-Cột thứ ba ứng với độ đặc của dung dịch *của bạn* [@wagman1968, parts 6 and 8]. Với nhiều nước hơn hẳn, muối Epsom có 11,8 kJ/mol, còn trong cốc của bạn nó có 17,0. Trong một dung dịch đặc, các ion vẫn còn cảm thấy nhau, và những ion có hai điện tích cảm thấy nhau nhiều nhất. Một chiếc cốc tốt có thể thấy được chỗ khác nhau này, như @fig:why-lab-enthalpy-compare cho thấy.
+Cột thứ ba ứng với nồng độ của dung dịch *của bạn* [@wagman1968, parts 6 and 8]. Với nhiều nước hơn hẳn, muối Epsom có 11,8 kJ/mol, còn trong cốc của bạn nó có 17,0. Trong một dung dịch đặc, các ion vẫn còn tác dụng lên nhau, mạnh nhất là những ion có hai điện tích. Một chiếc cốc tốt có thể thấy được chỗ khác nhau này, như @fig:why-lab-enthalpy-compare cho thấy.
 
 ::: figure fig:why-lab-enthalpy-compare {fig=p2-04-lab-enthalpy-compare width=0.8}
-Enthalpy từ chiếc cốc so với enthalpy từ bảng. Trên đường thẳng, hai giá trị bằng nhau. Các điểm tô đặc lấy giá trị của bảng ở đúng độ đặc của dung dịch trong cốc. Vòng tròn rỗng là muối Epsom với giá trị khi có nhiều nước, và nó lệch khỏi đường thẳng. **Mô phỏng**; các thanh chỉ một sai số chuẩn hầu như không lớn hơn các điểm.
+Enthalpy từ chiếc cốc so với enthalpy từ bảng. Trên đường thẳng, hai giá trị bằng nhau. Các điểm tô đặc lấy giá trị của bảng ở đúng nồng độ của dung dịch trong cốc. Vòng tròn rỗng là muối Epsom với giá trị khi có nhiều nước, và nó lệch khỏi đường thẳng. **Mô phỏng**; các thanh chỉ một sai số chuẩn hầu như không lớn hơn các điểm.
 :::
 
-**Số liệu của bạn loại bỏ được điều gì.** Những chiếc cốc lạnh loại bỏ ý nghĩ rằng các chất tan vì chúng toả nhiệt. Chúng không nói lí do là gì. Chúng chỉ nói rằng còn một thứ khác phải được tính, và nó phải được tính ít nhất bao nhiêu.
+**Số liệu của bạn loại bỏ được điều gì.** Những chiếc cốc lạnh loại bỏ ý nghĩ rằng các chất tan vì chúng toả nhiệt. Chúng không nói lí do là gì. Chúng chỉ nói rằng còn một thứ khác góp phần, và phần ấy ít nhất phải là bao nhiêu.
 
 **Những sai số mà làm lại cũng không thấy.** Lần nào nhiệt cũng rò về cùng một phía, nên mọi giá trị mô phỏng của những thay đổi lớn đều quá gần số không. Một chiếc cốc nhận 25 J/K chứ không phải 15 làm mỗi kết quả lệch đi 4 phần trăm. Bột còn lại dưới đáy làm độ thay đổi nhỏ quá.
 
@@ -108,7 +108,7 @@ Enthalpy từ chiếc cốc so với enthalpy từ bảng. Trên đường thẳ
 
 **Soda khan.** Bảng cho $\Delta S^\circ = 2 \times 59{,}0 - 56{,}9 - 134{,}98 = -73{,}9$ J/(mol K). Một tinh thể tan rã, các ion của nó bơi đi mọi hướng, vậy mà entropy *giảm*. Những ion nhỏ mang nhiều điện tích giữ yên phần nước quanh chúng, và việc này làm mất nhiều cách hơn số cách mà các ion có thêm. Soda tan được là vì nhiệt của nó đem lại cho căn phòng nhiều entropy hơn phần dung dịch mất đi. Ai nghĩ entropy là sự bừa bộn thì ở đây sẽ đoán sai dấu.
 
-**Muối Epsom.** Với các giá trị của bảng, $\Delta G^\circ$ vào khoảng $+12$ kJ/mol. Nó lớn hơn không, vậy mà muối vẫn tan ngay trước mắt bạn. Hãy nhớ đến vòng tròn nhỏ. Nó chỉ một dung dịch có 1 mol/L mỗi loại ion, tính như thể các ion không cảm thấy nhau. Trong cốc của bạn có ít muối hơn thế, và các ion thì có cảm thấy nhau. Cả hai điều làm $\Delta G$ nhỏ hơn $\Delta G^\circ$. Chương 5 cho thấy cách tính điều thứ nhất.
+**Muối Epsom.** Với các giá trị của bảng, $\Delta G^\circ$ vào khoảng $+12$ kJ/mol. Nó lớn hơn không, vậy mà muối vẫn tan ngay trước mắt bạn. Hãy nhớ đến vòng tròn nhỏ. Nó chỉ một dung dịch có 1 mol/L mỗi loại ion, tính như thể các ion không tác dụng lên nhau. Trong cốc của bạn có ít muối hơn thế, và các ion thì có tác dụng lên nhau. Cả hai điều làm $\Delta G$ nhỏ hơn $\Delta G^\circ$. Chương 5 cho thấy cách tính điều thứ nhất.
 
 ## Không thành công?
 

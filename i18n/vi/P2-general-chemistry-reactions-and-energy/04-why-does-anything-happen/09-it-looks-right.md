@@ -20,10 +20,10 @@ Hầu hết mọi người chọn B, vì trông nó kém ngăn nắp nhất. Câ
 
 Điều gì làm entropy của khối khí này lớn hơn? Một chiếc hộp lớn hơn, vì có nhiều chỗ hơn. Hoặc nhiều nhiệt hơn, vì khi đó có nhiều cách chia năng lượng hơn. Chụp một bức ảnh mới thì chẳng thay đổi gì. Frank Lambert đã gom mười trường hợp mà từ "hỗn loạn" dẫn người học đi sai đường, và ông gọi nó là một cái nạng nứt [@lambert2002]. Cuốn sách này chỉ dùng từ ấy để nhắc bạn đề phòng.
 
-## Năng lượng đi xuống thì chạy? {#sec:why-not-downhill}
+## Cứ đi xuống là tự xảy ra? {#sec:why-not-downhill}
 
-::: misconception mis:why-heat-decides (Cái gì toả nhiệt thì chạy, cái gì thu nhiệt thì không)
-*"Túi lạnh không thể tự chạy, vì nó cần nhiệt."* Nó chạy ngay trong tay bạn. Nhiệt $\Delta H$ chỉ là một phần của cán cân, và khi đủ ấm thì phần kia, $T\,\Delta S$, lớn hơn. Với thứ muối này, 25 °C là đủ (@sec:why-cold-pack).
+::: misconception mis:why-heat-decides (Cái gì toả nhiệt thì tự xảy ra, cái gì thu nhiệt thì không)
+*"Muối trong túi lạnh không thể tự tan, vì nó cần nhiệt."* Nó tan ngay trong tay bạn. Nhiệt $\Delta H$ chỉ là một phần của cán cân, và khi đủ ấm thì phần kia, $T\,\Delta S$, lớn hơn. Với thứ muối này, 25 °C là đủ (@sec:why-cold-pack).
 :::
 
 Quy tắc trong chỗ nhầm này không phải là vô dụng. Ở nhiệt độ phòng, $T\,\Delta S$ thường là vài chục kilôjun cho mỗi mol còn $\Delta H$ thường là vài trăm, nên dấu của $\Delta H$ thường cũng là dấu của $\Delta G$. Một quy tắc đúng trong phần lớn trường hợp thì khó bỏ. Nhà hoá học Berthelot đã viết hai tập sách dựa trên nó, và phần ghi chú của chương này kể kết cục ra sao.

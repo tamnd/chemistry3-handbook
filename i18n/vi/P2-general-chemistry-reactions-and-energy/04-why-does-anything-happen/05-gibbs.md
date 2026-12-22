@@ -6,14 +6,14 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy cầm một túi lạnh trong tay. Muốn biết muối trong túi có tan được không, bạn cần hai entropy. Entropy thứ nhất là của muối và nước, và bảng của Mục 4.4 có nó. Entropy thứ hai là của mọi thứ quanh cái túi: bàn tay bạn, không khí, mặt bàn ở dưới. Không bảng nào có entropy của bàn tay bạn. Trong mục này bạn sẽ thấy rằng bạn không cần đến nó.
+Hãy cầm một túi lạnh trong tay. Muốn biết muối trong túi có tan được không, bạn cần hai entropy. Entropy thứ nhất là của muối và nước, và bảng của @sec:why-standard-entropies có nó. Entropy thứ hai là của mọi thứ quanh cái túi: bàn tay bạn, không khí, mặt bàn ở dưới. Không bảng nào có entropy của bàn tay bạn. Trong mục này bạn sẽ thấy rằng bạn không cần đến nó.
 
 ## Môi trường nhận ra điều gì {#sec:why-gibbs-energy}
 
 Môi trường không biết trong túi có chuyện gì. Nó chỉ nhận ra một điều, là nhiệt mà nó mất hay được. Theo @eq:why-surroundings nhiệt này là $-\Delta H$, mà $\Delta H$ là đại lượng của cái túi. Vậy cả hai phần của tổng đều viết được bằng các đại lượng của hệ.
 
 ::: derivation der:why-gibbs (Entropy tổng cộng, nhìn từ phía hệ) {lean="none: phép biến đổi đại số trên một dòng"}
-Trước và sau biến đổi, hệ có cùng nhiệt độ $T$ và cùng áp suất, và môi trường của nó cũng vậy. Hệ trao đổi nhiệt với môi trường và đẩy không khí ra, và nó không kéo động cơ nào. Đưa @eq:why-surroundings vào @eq:why-total:
+Trước và sau biến đổi, hệ có cùng nhiệt độ $T$ và cùng áp suất, và môi trường của nó cũng vậy. Hệ trao đổi nhiệt với môi trường và đẩy không khí ra, và nó không kéo động cơ nào. Thay @eq:why-surroundings vào @eq:why-total:
 $$ \Delta S_\mathrm{total} = \Delta S - \frac{\Delta H}{T}. $$
 Từ đây trở đi, $\Delta S$ không có chỉ số là độ biến thiên entropy của hệ. Nhân với $-T$:
 $$ -T\,\Delta S_\mathrm{total} = \Delta H - T\,\Delta S. $$
@@ -34,17 +34,17 @@ Hãy thử với nước đá. Nó nhận vào \qty{6007}{J/mol} và được th
 Một mol nước đá tan. Độ biến thiên enthalpy là một đường nằm ngang, còn $T\,\Delta S$ tăng theo nhiệt độ. Khoảng cách giữa hai đường là $\Delta G$. Ở bên trái chỗ cắt nhau tại 0 °C nó dương, ở bên phải nó âm. Cả $\Delta H$ và $\Delta S$ đều được coi là không đổi.
 :::
 
-Đây là kết quả của Mục 4.3 viết bằng một đơn vị khác. Ở đó, tổng tại 25 °C là +1,84 J/(mol K). Nhân nó với $-T$, bạn lại có −550 J/mol. Nếu có lúc nào bạn ngờ một dấu của $\Delta G$, hãy quay về với hai entropy.
+Đây là kết quả của @sec:why-surroundings viết bằng một đơn vị khác. Ở đó, tổng tại 25 °C là +1,84 J/(mol K). Nhân nó với $-T$, bạn lại có −550 J/mol. Nếu có lúc nào bạn ngờ một dấu của $\Delta G$, hãy quay về với hai entropy.
 
 Cái tên này có thể dẫn bạn đến một hình dung sai. $\Delta G$ không phải là một thứ nhiệt thứ hai mà bạn đo được bằng một nhiệt kế trong túi. Nhiệt ấy là $\Delta H$. Năng lượng Gibbs là entropy của tất cả mọi thứ, viết bằng jun và đổi dấu.
 
-## Vì sao túi lạnh chạy {#sec:why-cold-pack}
+## Vì sao muối trong túi lạnh tự tan {#sec:why-cold-pack}
 
 Vòng tròn nhỏ trên $\Delta G^\circ$ có nghĩa như trên $\Delta H^\circ$. Chất khí có áp suất 1 bar, chất lỏng và chất rắn thì tinh khiết, và hạt tan có 1 mol trong một lít.
 
 ::: example ex:why-cold-pack (Một thứ muối tan ra và làm lạnh)
 Ammonium nitrate tan trong nước:
-$$ \ce{NH4NO3(cr) -> NH4+(aq) + NO3-(aq)}. $$
+$$ \ce{NH4NO3(s) -> NH4+(aq) + NO3-(aq)}. $$
 Các enthalpy tạo thành trong [@wagman1968] cho
 $$ \Delta H^\circ = (\qty{-132.51}{} - \qty{207.36}{} + \qty{365.56}{})\ \unit{kJ/mol} = \qty{25.69}{kJ/mol}, $$
 và các entropy cho
@@ -84,7 +84,7 @@ Bây giờ đến một câu hỏi mới. Phản ứng cho 285,83 kJ. Một đ�
 Số phận của 285,83 kJ khi một mol nước được tạo thành ở 25 °C. Trong ngọn lửa, tất cả thành nhiệt. Trong chiếc máy tốt nhất có thể có, 237,13 kJ thành công, và 48,70 kJ vẫn đi sang môi trường dưới dạng nhiệt. Không máy nào lấy được nhiều hơn.
 :::
 
-Một ngọn lửa không sinh công chút nào. Một pin nhiên liệu cho chính phản ứng ấy chạy với một sợi dây dẫn ở giữa, và lấy được một phần của 237,13 kJ dưới dạng công điện. Chương 11 dựng một pin và đo $\Delta G$ bằng một vôn kế.
+Một ngọn lửa không sinh công chút nào. Một pin nhiên liệu cho chính phản ứng ấy diễn ra với một sợi dây dẫn ở giữa, và lấy được một phần của 237,13 kJ dưới dạng công điện. Chương 11 dựng một pin và đo $\Delta G$ bằng một vôn kế.
 
 ## Cơ thể giữ được hình hài nhờ đâu {#sec:why-living}
 
@@ -96,7 +96,7 @@ $$ \Delta S_\mathrm{surr} = \frac{\qty{8.40e6}{J}}{\qty{293.15}{K}} = \qty{28.7}
 
 Như thế có nhiều không? Hãy so nó với một biến đổi dữ dội. Một cơ thể có khoảng 40 kg nước, tức là 2220 mol. Nếu toàn bộ số nước ấy đông thành nước đá, nó sẽ mất $2220 \times \qty{21.99}{J/K} = \qty{48.8}{kJ/K}$. Cứ hai ngày, căn phòng của bạn được thêm nhiều hơn thế. @fig:why-living-balance có hai con số ấy.
 
-Một sinh vật không phải là một chiếc hộp kín. Nó lấy thức ăn vào và toả nhiệt ra, và entropy tổng cộng lúc nào cũng tăng. Khi thức ăn ngừng, biến đổi chạy theo chiều kia: các phân tử lớn vỡ thành những phân tử nhỏ, vốn có nhiều cách hơn.
+Một sinh vật không phải là một chiếc hộp kín. Nó lấy thức ăn vào và toả nhiệt ra, và entropy tổng cộng lúc nào cũng tăng. Khi không còn thức ăn, biến đổi đi theo chiều kia: các phân tử lớn vỡ thành những phân tử nhỏ, vốn có nhiều cách hơn.
 
 ::: figure fig:why-living-balance {fig=p2-04-living-balance width=1}
 Một người ăn 8400 kJ mỗi ngày và giữ nguyên khối lượng. Nhiệt đem lại cho căn phòng 28,7 kJ/K mỗi ngày. Thanh thứ hai là entropy mà 40 kg nước sẽ mất nếu nó đông lại, 48,8 kJ/K.

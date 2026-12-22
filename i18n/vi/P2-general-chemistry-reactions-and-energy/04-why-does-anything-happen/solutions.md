@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:by-itself
 1. Không khí ngoài đường chui vào qua lỗ thủng và làm lốp căng cứng. Muốn thế thì không cần năng lượng nào tự sinh ra hay mất đi. Đoạn phim giả hỏng vì một lí do khác.
 2. Viên đường tự tan. Không khí chỉ đi vào lốp khi tay bạn thực hiện công lên cái bơm. Nhiệt của tủ lạnh chỉ đi từ chỗ lạnh sang chỗ ấm khi động cơ thực hiện công. Rút phích cắm ra là nó dừng.
-3. Tự diễn biến có nghĩa là không ai phải thực hiện công lên nó. Túi lấy nhiệt từ môi trường, và nó làm việc đó không cần ai giúp. Một biến đổi thu nhiệt vẫn có thể tự chạy, như nước đá tan.
+3. Tự diễn biến có nghĩa là không ai phải thực hiện công lên nó. Túi lấy nhiệt từ môi trường, và nó làm việc đó không cần ai giúp. Một biến đổi thu nhiệt vẫn có thể tự xảy ra, như nước đá tan.
 4. Ở nhiệt độ này, hai bên kéo mạnh như nhau. Trên 0 °C bên này thắng, dưới 0 °C bên kia thắng.
 :::
 
@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:measuring-entropy
 1. $\qty{75.29}{J/(mol K)} \times \ln(373{,}15/298{,}15) = \qty{16.89}{J/(mol K)}$.
 2. Số không của enthalpy là do ta chọn: ta trao nó cho các đơn chất ở 25 °C. Số không của entropy là một tinh thể hoàn hảo ở 0 K. Từ đó đến 25 °C, sắt đã nhận nhiệt.
-3. Bốn mol khí thành hai mol, nên hãy chờ một dấu trừ. $2 \times 192{,}45 - 191{,}61 - 3 \times 130{,}68 = \qty{-198.75}{J/(mol K)}$.
+3. Bốn mol khí thành hai mol, nên ta đoán dấu trừ. $2 \times 192{,}45 - 191{,}61 - 3 \times 130{,}68 = \qty{-198.75}{J/(mol K)}$.
 4. $W = 2^N$, nên $S = R\ln 2 = \qty{5.76}{J/(mol K)}$.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:temperature-decides
 1. Dưới $50\,000/100 = \qty{500}{K}$. Cả hai dấu đều âm, nên phía lạnh là phía mà phản ứng tự xảy ra.
 2. Không có nhiệt độ nào làm câu trả lời đổi, vì thang kelvin không có số âm. Với $\Delta H < 0$ và $\Delta S > 0$, phản ứng có thể tự xảy ra ở mọi nhiệt độ.
-3. Ở $92\,220/198{,}75 = \qty{464}{K}$, tức là 191 °C, với các khí ở 1 bar. Dưới nhiệt độ này, phía ammonia được lợi. Thiết bị phản ứng nóng thì chạy nhanh hơn, nên nhà máy phải chọn giữa đi xa và đi nhanh. Chương 5 làm phép tính này.
+3. Ở $92\,220/198{,}75 = \qty{464}{K}$, tức là 191 °C, với các khí ở 1 bar. Dưới nhiệt độ này, phía ammonia được lợi. Trong thiết bị nóng, phản ứng nhanh hơn, nên nhà máy phải chọn giữa đi xa và đi nhanh. Chương 5 làm phép tính này.
 4. Ở dưới. Carbon dioxide loãng ra trong nhiều không khí thì có chỗ rộng hơn, nên có nhiều cách hơn carbon dioxide ở 1 bar.
 :::
 
@@ -228,7 +228,7 @@ $$ 4180 \times \ln\frac{\qty{323.15}{}}{\qty{353.15}{}} = \qty{-371}{J/K}, \qqua
 ## Bài tập: cho một buổi tối dài
 
 ::: hint exr:why-mixing
-Mọi nguyên tử có thể được xếp theo $N!$ thứ tự. Nếu hai nguyên tử màu xanh đổi chỗ cho nhau, bạn không thấy gì khác. Đặt công thức của $\ln n!$ vào $\ln W$, và xem các số hạng không có logarit khử nhau ra sao. Với một mol chỗ, $N k_\mathrm{B} = R$.
+Mọi nguyên tử có thể được xếp theo $N!$ thứ tự. Nếu hai nguyên tử màu xanh đổi chỗ cho nhau, bạn không thấy gì khác. Thay công thức của $\ln n!$ vào $\ln W$, và xem các số hạng không có logarit khử nhau ra sao. Với một mol chỗ, $N k_\mathrm{B} = R$.
 :::
 
 ::: answer exr:why-mixing
@@ -249,7 +249,7 @@ Với 4 đồng xu, xác suất là 6 trên 16. Với câu 2, hãy nghĩ về đ
 :::
 
 ::: hint exr:why-ice-sheet
-Mỗi đường nối cần một trong hai giá trị: đầu nào của nó có nguyên tử hydrogen. Chương trình chạy qua mọi hoạ tiết và giữ lại những hoạ tiết có tổng bằng 2 ở từng phân tử. Với tấm bốn nhân bốn có $2^{32}$ hoạ tiết, quá nhiều cho một vòng lặp chậm, nên hãy dựng tấm từng hàng một và bỏ một hoạ tiết ngay khi có một phân tử phá quy tắc.
+Mỗi đường nối cần một trong hai giá trị: đầu nào của nó có nguyên tử hydrogen. Chương trình duyệt qua mọi hoạ tiết và giữ lại những hoạ tiết có tổng bằng 2 ở từng phân tử. Với tấm bốn nhân bốn có $2^{32}$ hoạ tiết, quá nhiều cho một vòng lặp chậm, nên hãy dựng tấm từng hàng một và bỏ một hoạ tiết ngay khi có một phân tử phá quy tắc.
 :::
 
 ::: answer exr:why-ice-sheet

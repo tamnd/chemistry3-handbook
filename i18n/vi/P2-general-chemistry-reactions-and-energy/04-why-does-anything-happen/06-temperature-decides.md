@@ -16,12 +16,12 @@ Trong $\Delta G = \Delta H - T\,\Delta S$, nhiệt độ chỉ nhân vào một 
 Bốn phản ứng, và $\Delta G^\circ$ của mỗi phản ứng theo nhiệt độ, tính từ bảng [@wagman1968] với $\Delta H^\circ$ và $\Delta S^\circ$ không đổi. Chỗ nào đường thẳng nằm trong phần tô bóng, dưới số không, thì phản ứng có thể tự xảy ra. Bốn đồ thị có thang khác nhau.
 :::
 
-- Hydrogen peroxide phân huỷ thành nước và oxygen. Nó toả nhiệt và sinh ra khí. Phản ứng có thể chạy ở mọi nhiệt độ.
+- Hydrogen peroxide phân huỷ thành nước và oxygen. Nó toả nhiệt và sinh ra khí. Phản ứng có thể tự xảy ra ở mọi nhiệt độ.
 - Đá vôi thu nhiệt và sinh ra khí. Nó cần nhiệt độ cao.
 - Nitrogen và hydrogen tạo thành ammonia. Phản ứng toả nhiệt, và bốn mol khí còn lại hai. Nó cần nhiệt độ thấp.
 - Oxygen biến thành ozone. Nó thu nhiệt, và ba mol khí còn lại hai. Việc này không tự xảy ra ở nhiệt độ nào cả. Ozone tạo thành ở chỗ có thứ khác thúc đẩy biến đổi, như tia lửa điện hay ánh sáng tử ngoại.
 
-Nhiều người nghĩ rằng đun nóng thì phản ứng nào cũng đi xa hơn. Trường hợp thứ ba cho thấy điều đó sai. Ammonia nóng phân huỷ thành các đơn chất. Nhiệt làm phản ứng chạy nhanh hơn, nhưng đó là chuyện khác, và Chương 6 nói về nó.
+Nhiều người nghĩ rằng đun nóng thì phản ứng nào cũng đi xa hơn. Trường hợp thứ ba cho thấy điều đó sai. Ammonia nóng phân huỷ thành các đơn chất. Đun nóng làm phản ứng nhanh hơn, nhưng đó là chuyện khác, và Chương 6 nói về nó.
 
 ## Câu trả lời đổi ở đâu {#sec:why-turning-point}
 
@@ -38,7 +38,7 @@ Phản ứng là
 $$ \ce{CaCO3(cr, \text{calcite}) -> CaO(cr) + CO2(g)}. $$
 Với bảng ở 25 °C [@wagman1968],
 $$ \Delta H^\circ = (\qty{-635.09}{} - \qty{393.51}{} + \qty{1206.92}{})\ \unit{kJ/mol} = \qty{178.32}{kJ/mol}, $$
-và Mục 4.4 đã tìm được $\Delta S^\circ = \qty{160.6}{J/(mol K)}$. Trên đồi, ở 25 °C,
+và @sec:why-standard-entropies đã tìm được $\Delta S^\circ = \qty{160.6}{J/(mol K)}$. Với đá vôi trên đồi, ở 25 °C,
 $$ \Delta G^\circ = \qty{178.32}{kJ/mol} - \qty{298.15}{K} \times \qty{0.1606}{kJ/(mol K)} = \qty{130.4}{kJ/mol}. $$
 Đá vôi vẫn là đá vôi. Câu trả lời đổi ở
 $$ T = \frac{\qty{178.32}{kJ/mol}}{\qty{0.1606}{kJ/(mol K)}} = \qty{1110}{K}, $$
@@ -53,9 +53,9 @@ Vậy ước lượng từ hai con số ở nhiệt độ phòng thấp hơn 5 p
 Nung vôi. Đường thẳng có $\Delta H^\circ$ và $\Delta S^\circ$ không đổi và đi qua số không ở 1110 K. Các chấm đến từ nhiệt dung đo được [@stern1969]. Vạch ở 1171 K là phép đo trực tiếp. Dải màu cho biết các lò trong một báo cáo năm 1913 nóng đến đâu ở bên trong [@emley1913].
 :::
 
-Cũng báo cáo ấy đã đến thăm các lò vôi ở Hoa Kỳ và ghi nhiệt độ bên trong nhiều lò: từ khoảng 1000 °C đến khoảng 1425 °C. Tất cả đều cao hơn nhiệt độ đổi chiều. Lò phải nóng hơn giới hạn ấy, vì nhiệt còn phải vào được đến giữa mỗi viên đá trong một thời gian chấp nhận được.
+Người viết báo cáo ấy cũng đã đến thăm các lò vôi ở Hoa Kỳ và ghi nhiệt độ bên trong nhiều lò: từ khoảng 1000 °C đến khoảng 1425 °C. Tất cả đều cao hơn nhiệt độ đổi chiều. Lò phải nóng hơn giới hạn ấy, vì nhiệt còn phải vào được đến giữa mỗi viên đá trong một thời gian chấp nhận được.
 
-Hãy dùng giới hạn này cho cẩn thận. Nó dành cho carbon dioxide ở 1 bar. Nếu luồng gió của ống khói cuốn khí đi, áp suất của khí thấp hơn, mỗi phân tử có chỗ rộng hơn, và đá vôi phân huỷ được cả ở nhiệt độ thấp hơn. Vậy ngoài chuyện khói, lò còn một lí do thứ hai để có ống khói.
+Hãy dùng giới hạn này cho cẩn thận. Nó dành cho carbon dioxide ở 1 bar. Nếu luồng gió của ống khói cuốn khí đi, áp suất của khí thấp hơn, mỗi phân tử có chỗ rộng hơn, và đá vôi phân huỷ được cả ở nhiệt độ thấp hơn. Vậy ống khói không chỉ để dẫn khói đi. Nó còn giúp đá vôi phân huỷ.
 
 ## Một chất khí ở lưng chừng {#sec:why-half-way}
 
@@ -90,6 +90,6 @@ Kim cương nằm cao hơn graphite 2,90 kJ/mol ở 25 °C và 1 bar. Bảng bi�
 ::: check chk:temperature-decides
 1. Một phản ứng có $\Delta H = \qty{-50}{kJ/mol}$ và $\Delta S = \qty{-100}{J/(mol K)}$. Nó có thể tự xảy ra ở những nhiệt độ nào?
 2. Với hydrogen peroxide, một bạn tính được nhiệt độ đổi chiều là −1559 K. Con số này nói gì về phản ứng?
-3. Ammonia tạo thành với $\Delta H^\circ = \qty{-92.22}{kJ/mol}$ và $\Delta S^\circ = \qty{-198.75}{J/(mol K)}$ cho hai mol. Câu trả lời đổi ở đâu? Vì sao một nhà máy vẫn thích thiết bị phản ứng nóng?
+3. Ammonia tạo thành với $\Delta H^\circ = \qty{-92.22}{kJ/mol}$ và $\Delta S^\circ = \qty{-198.75}{J/(mol K)}$ cho hai mol. Câu trả lời đổi ở đâu? Vì sao một nhà máy vẫn muốn thiết bị phản ứng nóng?
 4. Một lò nung đá vôi ngoài trời, nơi không khí có ít carbon dioxide. Đá bắt đầu phân huỷ ở dưới hay trên 1171 K?
 :::
