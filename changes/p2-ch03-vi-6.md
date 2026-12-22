@@ -1,0 +1,2 @@
+- Added: the problems, solutions, summary and notes of P2 Chapter 3 in Vietnamese.
+- Changed: displayed equations of the solutions write their numbers with the unit command, so that each language prints its own decimal sign.
