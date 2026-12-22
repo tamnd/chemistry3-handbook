@@ -33,7 +33,7 @@ You work with an adult. One of you lets the drops fall, and the other one counts
 
 ::: safety {ghs=GHS02,GHS07}
 
-- **No small children.** Do the lab where no child under six years is in the room, and nobody leaves the cups alone while you work.
+- **No small children.** Do the lab where no child under six years is in the room, and nobody goes away from the cups while you work.
 - **No flame and no spark in the room, and the window open.** The vapour of rubbing alcohol burns, and the liquid too. That is what the flame (GHS02) on the bottle says. No candle, no gas stove, no cigarette, and nothing is heated.
 - **The adult pours the rubbing alcohol,** at most 10 mL in all, and closes the bottle at once. Keep a lid on the cup between the runs. The vapour can make you sleepy, so do not put your face over the cup.
 - **Wear:** safety glasses for everybody at the table, the adult too, from the first pouring to the last rinse. Rubbing alcohol stings in the eye (GHS07).
@@ -41,7 +41,7 @@ You work with an adult. One of you lets the drops fall, and the other one counts
 - **No needle.** Take new plastic syringes that never had one.
 - **Coins:** a small child can choke on a coin. Count them before and after, and nobody puts one into the mouth.
 - **Mix nothing.** Each liquid has its own cup, its own syringe and its own coin. No cleaning product goes into the rubbing alcohol.
-- **After the lab** the adult puts the closed bottle where no child can reach it, away from heat and flames.
+- **After the lab:** the adult puts the closed bottle where no child can reach it, away from heat and flames.
 - **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Oil on the floor is slippery.** Wipe it up at once.
 - **Throw away:** the rubbing alcohol and the water go down the sink with much water. Wipe up the oil with paper, and put it into the waste bin, not into the sink. Rinse paper that is wet with rubbing alcohol under the tap before it goes into the bin.
