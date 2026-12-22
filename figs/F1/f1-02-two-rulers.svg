@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.54pt" height="127.87pt" viewBox="0 0 373.54 127.87">
 <!-- figure f1-02-two-rulers from figs/F1/f1-02-two-rulers.py, function two_rulers; fig:lgs-two-rulers -->
-<metadata id="m3-figure">{"name": "f1-02-two-rulers", "source": "figs/F1/f1-02-two-rulers.py", "function": "two_rulers", "labels": ["fig:lgs-two-rulers"], "sha256": "893d4a0f038c035edaa9fec3f057648755238d0f6a7ff12ac4f4771a8d53b29c", "kind": "graph", "alt": "Two rulers for the hydrogen ions of seven solutions with pH 1 to 7. On the first, from 0 to 0.10 mol per litre, pH 1 stands at the end, pH 2 at a tenth of the way, and pH 3 to 7 lie at the zero. On the second, from ten to the minus 7 to ten to the minus 1, the seven marks have equal distances."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-two-rulers", "source": "figs/F1/f1-02-two-rulers.py", "function": "two_rulers", "labels": ["fig:lgs-two-rulers"], "sha256": "bbfd27a2a66e0cb9e73481936d90878b59ee228e398b06665ba17c3664cc32c6", "kind": "graph", "alt": "Two rulers for the hydrogen ions of seven solutions with pH 1 to 7. On the first, from 0 to 0.10 mol per litre, pH 1 stands at the end, pH 2 at a tenth of the way, and pH 3 to 7 lie at the zero. On the second, from ten to the minus 7 to ten to the minus 1, the seven marks have equal distances."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

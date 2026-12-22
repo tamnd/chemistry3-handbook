@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.97pt" height="179.37pt" viewBox="0 0 370.97 179.37">
 <!-- figure f1-02-log-curve from figs/F1/f1-02-log-curve.py, function log_curve; fig:lgs-log-curve -->
-<metadata id="m3-figure">{"name": "f1-02-log-curve", "source": "figs/F1/f1-02-log-curve.py", "function": "log_curve", "labels": ["fig:lgs-log-curve"], "sha256": "916f9f62d73d41884d3910a7ef9bd262a6c837f5bc2ceea83f256a1f789e18bd", "kind": "graph", "alt": "The curve of the decimal logarithm of x for x up to 10. It passes minus 1 at 0.1, 0 at 1 and 1 at 10. Two steps are drawn at the curve, from 1 to 2 and from 5 to 10. Both have the height 0.30, but the second is five times as wide."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-log-curve", "source": "figs/F1/f1-02-log-curve.py", "function": "log_curve", "labels": ["fig:lgs-log-curve"], "sha256": "c412b22e773d1fcbb9ac06a11216e15e615b5b88171af14c9e8009733a575e4f", "kind": "graph", "alt": "The curve of the decimal logarithm of x for x up to 10. It passes minus 1 at 0.1, 0 at 1 and 1 at 10. Two steps are drawn at the curve, from 1 to 2 and from 5 to 10. Both have the height 0.30, but the second is five times as wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
