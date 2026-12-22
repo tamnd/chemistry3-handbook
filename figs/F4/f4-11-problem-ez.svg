@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
-<!-- figure f4-11-problem-ez from figs/F4/f4-11-problem-ez.py, function problem_ez; no label -->
-<metadata id="m3-figure">{"name": "f4-11-problem-ez", "source": "figs/F4/f4-11-problem-ez.py", "function": "problem_ez", "labels": [], "sha256": "0f401e0704f968ffb056b1af3dbf54bfeb1839220b2c23e1c6004c50da76351f", "kind": "structure", "alt": "Six double bonds with the names A to F. Left end above and below, then right end above and below: A CH3, H, CH2CH3, H; B Cl, CH3, H, CHO; C CH3, CH3, H, COOH; D CH2OH, CHO, CH2CH3, CH(CH3)2; E CH2Cl, OCH3, F, CH2Cl; F CH2SH, COOH, H, CH3."}</metadata>
+<!-- figure f4-11-problem-ez from figs/F4/f4-11-problem-ez.py, function problem_ez; fig:han-problem-ez -->
+<metadata id="m3-figure">{"name": "f4-11-problem-ez", "source": "figs/F4/f4-11-problem-ez.py", "function": "problem_ez", "labels": ["fig:han-problem-ez"], "sha256": "0f401e0704f968ffb056b1af3dbf54bfeb1839220b2c23e1c6004c50da76351f", "kind": "structure", "alt": "Six double bonds with the names A to F. Left end above and below, then right end above and below: A CH3, H, CH2CH3, H; B Cl, CH3, H, CHO; C CH3, CH3, H, COOH; D CH2OH, CHO, CH2CH3, CH(CH3)2; E CH2Cl, OCH3, F, CH2Cl; F CH2SH, COOH, H, CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

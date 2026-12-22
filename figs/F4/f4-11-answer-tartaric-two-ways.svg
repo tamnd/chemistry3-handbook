@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="149.12pt" viewBox="0 0 311.12 149.12">
-<!-- figure f4-11-answer-tartaric-two-ways from figs/F4/f4-11-answer-tartaric-two-ways.py, function tartaric_two_ways; no label -->
-<metadata id="m3-figure">{"name": "f4-11-answer-tartaric-two-ways", "source": "figs/F4/f4-11-answer-tartaric-two-ways.py", "function": "tartaric_two_ways", "labels": [], "sha256": "9bab6e54b23b1338f94a4127a709e74f0aa99d4c9efe41ce0095fe05d71bad29", "kind": "structure", "alt": "Left, a cross with COOH above and below, the upper OH at the right and the lower OH at the left. Right, a zigzag of four carbon atoms with an OH on each of the two in the middle, one on a full and one on a broken wedge. Both show (2R,3R)-tartaric acid."}</metadata>
+<!-- figure f4-11-answer-tartaric-two-ways from figs/F4/f4-11-answer-tartaric-two-ways.py, function tartaric_two_ways; fig:han-answer-tartaric -->
+<metadata id="m3-figure">{"name": "f4-11-answer-tartaric-two-ways", "source": "figs/F4/f4-11-answer-tartaric-two-ways.py", "function": "tartaric_two_ways", "labels": ["fig:han-answer-tartaric"], "sha256": "9bab6e54b23b1338f94a4127a709e74f0aa99d4c9efe41ce0095fe05d71bad29", "kind": "structure", "alt": "Left, a cross with COOH above and below, the upper OH at the right and the lower OH at the left. Right, a zigzag of four carbon atoms with an OH on each of the two in the middle, one on a full and one on a broken wedge. Both show (2R,3R)-tartaric acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

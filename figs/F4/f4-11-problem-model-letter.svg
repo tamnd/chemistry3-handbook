@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
-<!-- figure f4-11-problem-model-letter from figs/F4/f4-11-problem-model-letter.py, function problem_model_letter; no label -->
-<metadata id="m3-figure">{"name": "f4-11-problem-model-letter", "source": "figs/F4/f4-11-problem-model-letter.py", "function": "problem_model_letter", "labels": [], "sha256": "d12d1588794c71419948f2da948e7f04a35401ba77ac5cc47811e99b538a659c", "kind": "molecule-3d", "alt": "Four clay models with a grey ball in the middle. The balls above, at the left in front, at the right in front and behind are: A red, blue, black, white; B black, blue, red, white; C red, black, white, blue; D red, blue, black, white."}</metadata>
+<!-- figure f4-11-problem-model-letter from figs/F4/f4-11-problem-model-letter.py, function problem_model_letter; fig:han-problem-models -->
+<metadata id="m3-figure">{"name": "f4-11-problem-model-letter", "source": "figs/F4/f4-11-problem-model-letter.py", "function": "problem_model_letter", "labels": ["fig:han-problem-models"], "sha256": "d12d1588794c71419948f2da948e7f04a35401ba77ac5cc47811e99b538a659c", "kind": "molecule-3d", "alt": "Four clay models with a grey ball in the middle. The balls above, at the left in front, at the right in front and behind are: A red, blue, black, white; B black, blue, red, white; C red, black, white, blue; D red, blue, black, white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

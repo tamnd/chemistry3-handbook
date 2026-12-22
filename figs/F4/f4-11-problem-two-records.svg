@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="145.52pt" viewBox="0 0 311.12 145.52">
-<!-- figure f4-11-problem-two-records from figs/F4/f4-11-problem-two-records.py, function problem_two_records; no label -->
-<metadata id="m3-figure">{"name": "f4-11-problem-two-records", "source": "figs/F4/f4-11-problem-two-records.py", "function": "problem_two_records", "labels": [], "sha256": "b8c932bbbcd68d4dbb4d8652eb01471c1b20c50bc02d66e06a5fcb375b77a2bd", "kind": "structure", "alt": "Wedge drawings of the menthol of peppermint and of vitamin C. In menthol the numbers 1, 2 and 5 stand at the centres. In ascorbic acid the centre in the ring has the letter p and the centre in the side chain the letter q."}</metadata>
+<!-- figure f4-11-problem-two-records from figs/F4/f4-11-problem-two-records.py, function problem_two_records; fig:han-problem-records -->
+<metadata id="m3-figure">{"name": "f4-11-problem-two-records", "source": "figs/F4/f4-11-problem-two-records.py", "function": "problem_two_records", "labels": ["fig:han-problem-records"], "sha256": "b8c932bbbcd68d4dbb4d8652eb01471c1b20c50bc02d66e06a5fcb375b77a2bd", "kind": "structure", "alt": "Wedge drawings of the menthol of peppermint and of vitamin C. In menthol the numbers 1, 2 and 5 stand at the centres. In ascorbic acid the centre in the ring has the letter p and the centre in the side chain the letter q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

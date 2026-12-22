@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
-<!-- figure f4-11-summary-four-questions from figs/F4/f4-11-summary-four-questions.py, function summary_four_questions; no label -->
-<metadata id="m3-figure">{"name": "f4-11-summary-four-questions", "source": "figs/F4/f4-11-summary-four-questions.py", "function": "summary_four_questions", "labels": [], "sha256": "1ba3a871527b5c2d5e7b4ca86c4117c57727ba4a12b4c6295896d088d19659aa", "kind": "map", "alt": "Four fields with L-cysteine. 1, which atom: the carbon with four different groups. 2, who ranks higher: NH2 1, CH2SH 2, COOH 3, H 4. 3, where is the lowest: H is on the broken wedge, behind the page. 4, which way round: from 1 over 2 to 3 with the clock, R."}</metadata>
+<!-- figure f4-11-summary-four-questions from figs/F4/f4-11-summary-four-questions.py, function summary_four_questions; fig:han-summary -->
+<metadata id="m3-figure">{"name": "f4-11-summary-four-questions", "source": "figs/F4/f4-11-summary-four-questions.py", "function": "summary_four_questions", "labels": ["fig:han-summary"], "sha256": "1ba3a871527b5c2d5e7b4ca86c4117c57727ba4a12b4c6295896d088d19659aa", "kind": "map", "alt": "Four fields with L-cysteine. 1, which atom: the carbon with four different groups. 2, who ranks higher: NH2 1, CH2SH 2, COOH 3, H 4. 3, where is the lowest: H is on the broken wedge, behind the page. 4, which way round: from 1 over 2 to 3 with the clock, R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

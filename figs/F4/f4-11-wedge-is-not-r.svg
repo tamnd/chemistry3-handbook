@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="109.52pt" viewBox="0 0 311.12 109.52">
-<!-- figure f4-11-wedge-is-not-r from figs/F4/f4-11-wedge-is-not-r.py, function wedge_is_not_r; no label -->
-<metadata id="m3-figure">{"name": "f4-11-wedge-is-not-r", "source": "figs/F4/f4-11-wedge-is-not-r.py", "function": "wedge_is_not_r", "labels": [], "sha256": "b3e24ee2e1561d0c34caf2376876d57930da2560aeb26c09f09cf4339e29c24a", "kind": "structure", "alt": "Three wedge drawings of lactic acid. A has CH3 at the left, COOH at the right, OH on a full wedge and H on a broken one. B has COOH at the left, CH3 at the right, OH on a broken wedge and H on a full one. C has COOH at the left, CH3 at the right, OH on a full wedge and H on a broken one."}</metadata>
+<!-- figure f4-11-wedge-is-not-r from figs/F4/f4-11-wedge-is-not-r.py, function wedge_is_not_r; fig:han-wedges-abc -->
+<metadata id="m3-figure">{"name": "f4-11-wedge-is-not-r", "source": "figs/F4/f4-11-wedge-is-not-r.py", "function": "wedge_is_not_r", "labels": ["fig:han-wedges-abc"], "sha256": "b3e24ee2e1561d0c34caf2376876d57930da2560aeb26c09f09cf4339e29c24a", "kind": "structure", "alt": "Three wedge drawings of lactic acid. A has CH3 at the left, COOH at the right, OH on a full wedge and H on a broken one. B has COOH at the left, CH3 at the right, OH on a broken wedge and H on a full one. C has COOH at the left, CH3 at the right, OH on a full wedge and H on a broken one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

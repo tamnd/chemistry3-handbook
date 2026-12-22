@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.29pt" height="217.52pt" viewBox="0 0 387.29 217.52">
-<!-- figure f4-11-problem-eight-centres from figs/F4/f4-11-problem-eight-centres.py, function problem_eight_centres; no label -->
-<metadata id="m3-figure">{"name": "f4-11-problem-eight-centres", "source": "figs/F4/f4-11-problem-eight-centres.py", "function": "problem_eight_centres", "labels": [], "sha256": "342ab8801c7fcc723d49509498dc93f2755171e34cbfef4be95b9f827024840c", "kind": "structure", "alt": "Six skeletal formulas without wedges: propane-1,2-diol, thymol, camphor, ascorbic acid, naproxen and aspartame."}</metadata>
+<!-- figure f4-11-problem-eight-centres from figs/F4/f4-11-problem-eight-centres.py, function problem_eight_centres; fig:han-problem-centres -->
+<metadata id="m3-figure">{"name": "f4-11-problem-eight-centres", "source": "figs/F4/f4-11-problem-eight-centres.py", "function": "problem_eight_centres", "labels": ["fig:han-problem-centres"], "sha256": "342ab8801c7fcc723d49509498dc93f2755171e34cbfef4be95b9f827024840c", "kind": "structure", "alt": "Six skeletal formulas without wedges: propane-1,2-diol, thymol, camphor, ascorbic acid, naproxen and aspartame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

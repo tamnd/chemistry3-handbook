@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
-<!-- figure f4-11-answer-ranks from figs/F4/f4-11-answer-ranks.py, function answer_ranks; no label -->
-<metadata id="m3-figure">{"name": "f4-11-answer-ranks", "source": "figs/F4/f4-11-answer-ranks.py", "function": "answer_ranks", "labels": [], "sha256": "ba7ca30bf088623b94198ead084bb6c4656dac048125ebf7f354238fedd2c810", "kind": "structure", "alt": "Five skeletal formulas with a dot on each of their eight centres and the ranks of the neighbours beside the bonds. The list of the ranks is in the text of the answer."}</metadata>
+<!-- figure f4-11-answer-ranks from figs/F4/f4-11-answer-ranks.py, function answer_ranks; fig:han-answer-ranks -->
+<metadata id="m3-figure">{"name": "f4-11-answer-ranks", "source": "figs/F4/f4-11-answer-ranks.py", "function": "answer_ranks", "labels": ["fig:han-answer-ranks"], "sha256": "ba7ca30bf088623b94198ead084bb6c4656dac048125ebf7f354238fedd2c810", "kind": "structure", "alt": "Five skeletal formulas with a dot on each of their eight centres and the ranks of the neighbours beside the bonds. The list of the ranks is in the text of the answer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
