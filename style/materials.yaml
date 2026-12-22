@@ -328,17 +328,19 @@ gloves:
   words: {en: ["gloves"], vi: ["găng tay"]}
   kit: pharmacy
   limits:
-    middle: {amount: 2 pieces}
+    middle: {amount: any}
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Protection has no upper limit. The materials of a lab name enough for each person who takes part, the adult and the helper too: 2 pieces for each."
 safety-glasses:
   name: {en: "safety glasses", vi: "kính bảo hộ"}
   words: {en: ["safety glasses"], vi: ["kính bảo hộ"]}
   kit: pharmacy
   limits:
-    middle: {amount: 1 piece}
+    middle: {amount: any}
   buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Protection has no upper limit. The materials of a lab name enough for each person who takes part, the adult and the helper too: 1 piece for each."
 
 # The measuring kit: middle and up
 
