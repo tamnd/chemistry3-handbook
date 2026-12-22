@@ -300,7 +300,7 @@
     vi: công thức Lewis
   forms:
     en: [Lewis structures]
-  home: P1/10-dots-that-predict
+  home: P1/10-dots-that-predict/01-count-first
   prerequisites: [covalent-bond]
   first_met: S14
 - id: formal-charge
@@ -309,24 +309,24 @@
     vi: điện tích hình thức
   forms:
     en: [formal charges]
-  home: P1/10-dots-that-predict
+  home: P1/10-dots-that-predict/02-formal-charge
   prerequisites: [lewis-structure]
 - id: resonance
   term:
     en: resonance
     vi: cộng hưởng
-  home: P1/10-dots-that-predict
+  home: P1/10-dots-that-predict/03-more-than-one-drawing
   prerequisites: [lewis-structure]
 - id: octet-rule
   term:
     en: octet rule
-  home: P1/10-dots-that-predict
+  home: P1/10-dots-that-predict/01-count-first
   prerequisites: [lewis-structure]
   first_met: S14
 - id: delocalization
   term:
     en: delocalization
-  home: P1/10-dots-that-predict
+  home: P1/10-dots-that-predict/03-more-than-one-drawing
   prerequisites: [resonance]
 - id: electron-pair-repulsion
   term:
