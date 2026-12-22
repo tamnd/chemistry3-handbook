@@ -321,7 +321,7 @@ A statement that has no Lean tie on purpose carries the reason, as the rate law 
 
 ## 7. Data, simulations and code
 
-- **A data set** lives in `data/<code>/<name>/` with `fetch.py`, `SHA256SUMS`, `LICENSE.md`, `CITATION.md` and `extract/` (under 2 MB). A figure or a lab names it by `<name>`. Data that a program made are marked "simulated" wherever the reader meets them (D14).
+- **A data set** lives in `data/<code>/<name>/` with `fetch.py`, `SHA256SUMS`, `LICENSE.md`, `CITATION.md` and `extract/` (under 2 MB). `tools/data_check.py` checks each folder, and the text at its top says what each file needs. After a change of the numbers run `python tools/data_check.py --sums data/<code>/<name>`. `CITATION.md` has a section "Uncertainty". A table that is typed from a page image has a second typing in `typed-again/`, by somebody who did not see the first. An empty place in a table is `nan`, so that `ph.read_table` can read it. A figure or a lab names it by `<name>`. Data that a program made are marked "simulated" wherever the reader meets them (D14).
 - **A simulation** lives in `sims/<code>/<name>/` with `main.go`, a `_test.go` file and a short README. The Go module is `github.com/tamnd/chemistry3-handbook/sims`.
 - **A Go listing** names a file of `examples/` and a region: ```` ```go file=examples/P2/first-order/step.go region=step ````. `chb` checks that the listing is a copy of the region (X001).
 - **Lean appears only through `::: lean` boxes** and the appendix "How to read Lean" ([lean.md](lean.md)).

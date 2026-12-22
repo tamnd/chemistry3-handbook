@@ -18,8 +18,9 @@
 #   GO              the go command (default: go on PATH)
 #   CHANGES_BASE    the commit that the pull request starts from, as origin/main; then the check asks for a change note
 #
-# Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the change notes, check elements.yaml, check the roadmap (roadmap.yaml is
-# current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, run
+# Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the change notes, the data folders and
+# elements.yaml, check the roadmap (roadmap.yaml is current, catalogue.py check and coverage, regen.py --check), check the text for
+# em and en dashes, run
 # gofmt, go vet and go test in sims/ and examples/, run `chb check`, and on request `chb build --all --draft`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -114,6 +115,10 @@ py python tools/changes.py check ${CHANGES_BASE:+--base "$CHANGES_BASE"}
 
 step "elements.yaml"
 py --with pyyaml python tools/elements.py check
+
+step "data folders"
+py python tools/test_data_check.py
+py python tools/data_check.py
 
 step "roadmap.yaml is current"
 py --with pyyaml python tools/roadmap_export.py check

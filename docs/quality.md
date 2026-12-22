@@ -32,7 +32,7 @@ Some rules in these groups are only planned, as E001 (15 problems in each chapte
 
 ### The checks that chemistry adds
 
-None of these is in `chb` yet. The last column names the milestone of [plan/49-milestones.md](plan/49-milestones.md) that brings it. Until then the second reader does the check by hand.
+None of these is in `chb` yet. The check of the data folders is a script of this repository, `tools/data_check.py`, and CI runs it. For the others, the last column names the milestone of [plan/49-milestones.md](plan/49-milestones.md) that brings it. Until then the second reader does the check by hand.
 
 | Check | What fails | Milestone |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ None of these is in `chb` yet. The last column names the milestone of [plan/49-m
 | Materials and restricted subjects | A home lab with a material that `style/materials.yaml` does not allow; a text that touches `style/restricted.yaml` without the safety review | v0.2.0 |
 | Atoms in figures | A figure of a reaction that loses atoms | v0.3.0 |
 | The figure bar | A chapter or a page under the bar of its level ([writing.md](writing.md), section 10): a warning until the volume is released, then a fault | v0.3.0 |
-| Data | A data folder without its script, checksums, licence or citation; an extract over 2 MB | v0.3.0 |
+| Data | A data folder without its script, checksums, licence or citation; an extract over 2 MB; two typings that differ; a `fetch.py --check` that fails | in CI |
 
 `scripts/ci.sh` is the script that CI runs: the roadmap checks, the dash check, the Go tests and `chb check` with the version that `EDITION` pins. The figures and the books build on a server (D21).
 
