@@ -1,1 +1,0 @@
-- Added: Section 8 of "How Fast?", The slowest step sets the pace: the rate-determining step, how far a product is behind, the clock with single molecules, and one test of its two laws.

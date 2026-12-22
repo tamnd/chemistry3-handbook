@@ -1,1 +1,0 @@
-- Added: The structure records of 33 molecules of P1, chapter 11, with their measured geometry. The records of ammonia, formaldehyde, carbon dioxide, hydrogen peroxide and nitrogen dioxide have theirs now too.

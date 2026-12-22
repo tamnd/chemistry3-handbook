@@ -1,1 +1,0 @@
-- Fixed: The pictures of chapter 2 of P1 no longer go out of date when a new molecule comes into `structures/`.
