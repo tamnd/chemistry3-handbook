@@ -103,7 +103,7 @@ Why does the tip touch the wall? In the air a last drop clings to the tip, somet
 
 And the bit that stays in the tip at the end? Leave it there. The maker has let it stay when he set the ring. The one exception is a pipette with a special band near its top, which is made to be blown out with the bulb [@hughes1959].
 
-Done like this, a pipette is a wonder of repetition. When one trained person fills and empties a pipette of 25 mL again and again, the volumes spread by only 0.005 mL [@lembeck1974]. That is about a tenth of a drop.
+Done like this, a pipette is a wonder of repetition. When trained people test a pipette of 25 mL twice, the two volumes differ by 0.005 mL at most [@lembeck1974]. That is a tenth of a drop.
 
 ## A millilitre at home {#sec:wei-syringe}
 
