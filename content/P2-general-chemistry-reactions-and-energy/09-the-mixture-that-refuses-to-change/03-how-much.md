@@ -4,7 +4,7 @@ title: How much it takes
 
 Two buffers can have the same pH, and one of them gives up after a few drops. @fig:buf-duel-curves follows three beakers of 100 mL while strong acid goes in, millimole by millimole.
 
-::: figure fig:buf-duel-curves {fig=p2-09-duel-curves width=1}
+::: figure fig:buf-duel-curves {fig=p2-09-duel-curves width=1 interactive=buffer-duel-curves}
 Computed curves for 100 mL of water, of a buffer with 1 mmol of each partner, and of one with 10 mmol of each. The dots mark the place where the acid that came in is as much as the base that was there.
 :::
 
@@ -52,7 +52,7 @@ $$ \beta \approx \frac{\ln 10}{4}\,c = 0.576\,c. $$ {#eq:buf-best}
 
 Why is a crowd of base not better? A small portion of acid does move less base, compared to the base that is there. But it finds so little of the acid partner that this one grows by a large factor. The pH hears both. @fig:buf-capacity-curve shows the hill.
 
-::: figure fig:buf-capacity-curve {fig=p2-09-capacity-curve width=1}
+::: figure fig:buf-capacity-curve {fig=p2-09-capacity-curve width=1 interactive=capacity-curve}
 The capacity of two ethanoate buffers against the pH, from @eq:buf-capacity. The labels give both partners together. The dashed line is water.
 :::
 

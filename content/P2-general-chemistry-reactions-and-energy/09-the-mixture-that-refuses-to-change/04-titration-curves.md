@@ -8,7 +8,7 @@ In Chapter 2 sodium hydroxide fell into vinegar, and the flask turned pink from 
 
 A flask holds 25.0 mL of ethanoic acid with \qty{0.10}{mol/L}, so \qty{2.5}{mmol}. A burette lets sodium hydroxide of the same concentration in. Try to sketch the pH before you look at @fig:buf-titration-weak.
 
-::: figure fig:buf-titration-weak {fig=p2-09-titration-weak width=1}
+::: figure fig:buf-titration-weak {fig=p2-09-titration-weak width=1 interactive=titration-weak}
 Ethanoic acid and sodium hydroxide, computed. The boxes show the flask at the four dots. A grey ball with a small one is a molecule of the acid, a ball with a minus sign is an ethanoate ion, and a small dark ball is $\ce{OH-}$. Water and the sodium ions are left out.
 :::
 
