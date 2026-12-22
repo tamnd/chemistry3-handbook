@@ -24,6 +24,6 @@ def bare_numbers(*panels):
         c.segment((0, 0), tuple(end), color=SECOND, width=1.5)
         c.point((0, 0), r=1.6)
         atom(c, end, "O", 0.12 if edge == 1 else 0.24)
-        c.text(tuple(end) if edge == 1 else tuple(end / 2), far + " Å", pos="right", gap=8 if edge == 1 else 7, color=SECOND)
+        c.text(tuple(end) if edge == 1 else tuple(end / 2), far + " Å", pos="right", gap=14 if edge == 1 else 7, color=SECOND)
         c.view(*((-1.0, 2.6) if edge < 2 else (-0.3, 3.3) if edge > 5 else (-1.4, 2.7)), -0.25, 3.25)
         c.caption = words
