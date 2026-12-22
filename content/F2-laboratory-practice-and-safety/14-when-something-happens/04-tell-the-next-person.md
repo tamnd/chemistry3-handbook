@@ -44,7 +44,7 @@ It is not a wrong one. Somebody who knows what is in the room should stand outsi
 Two near misses, and what was made of them. The accident came about three years later.
 :::
 
-The other event is the one with the wrong unit and the 30 grams. This time the leader saw the danger at once and acted. The person who was hurt three years later was in the group already and saw it happen. So why did it not help? It stayed a scene in a meeting. It did not become a rule on paper, and nobody outside the groups heard of it. The Board makes one of its key lessons of this: near misses teach "only if they are documented, tracked, and communicated" [@csb2011, p. 18]. Somebody writes it down, somebody looks whether anything was done, and somebody tells the others.
+The other event is the one with the wrong unit and the 30 grams. This time the leader saw the danger at once and acted. The person who was hurt three years later was in the group already and saw it happen. So why did it not help? It stayed a scene in a meeting. It did not become a rule on paper, and nobody outside the groups heard of it. The Board makes one of its six lessons of this: near misses teach "only if they are documented, tracked, and communicated" [@csb2011, p. 18]. Somebody writes it down, somebody looks whether anything was done, and somebody tells the others.
 
 ## A page with five fields {#sec:emg-report}
 
@@ -62,7 +62,7 @@ A full report on half a page. In the moving figure you open one field after the 
 
 *What happened* has facts and no opinion, and it needs no name. *What could have happened* is the field that is missing on most pages, and for a near miss it is the main one. The bottle broke two metres from a hot plate that was switched on.
 
-*Why had it looked normal?* This is the hardest field. Nobody had put the bottle at the edge in order to break it. It stood there because the shelf was full, and the shelf was full of empty boxes. This had been so since October, and on every single day it had gone well.
+*Why had it looked normal?* This is the hardest field. Nobody had put the bottle at the edge to break it. It stood there because the shelf was full, and the shelf was full of empty boxes. This had been so since October, and on every single day it had gone well.
 
 *What is repaired* is one thing, with a day on it. "We will take more care" is no repair, for the reason that you saw in @fig:rsk-careful. The boxes go to the cellar, and then the shelf is free on the days when nobody thinks of it too.
 
@@ -84,10 +84,10 @@ Read the left side again as the one who has to change something. There is nothin
 
 A guide for laboratories in the United States asks workers to report not only injuries and accidents but near misses too [@cfrlabstandard2026, Appendix A]. That is quickly written. Why is it so seldom done?
 
-Imagine two departments, each with a few reports in a month. In the first one, a student reports a bottle that nearly fell, and has to hear in front of the whole group how stupid this was. In the second one, the student hears "thank you", and on Friday the shelf is empty. What does each department look like half a year later? @fig:emg-mouths is our sketch of it. No study is behind these two lines, but ask yourself in which of the two you would open your mouth.
+Imagine two departments, each with a few reports in a month. In the first one, a student reports a bottle that nearly fell, and has to hear in front of the whole group how stupid this was. In the second one, the student hears "thank you", and on Friday the shelf is empty. What does each department look like half a year later? @fig:emg-mouths is our sketch of it. No study is behind these bars, but ask yourself in which of the two you would open your mouth.
 
 ::: figure fig:emg-mouths {fig=f2-14-blame-closes-mouths width=1}
-Reports in a month, in two departments that we have made up. In which of them do more bottles fall? The lines do not tell.
+Reports in a month, in two departments that we have made up. In which of them do more bottles fall? The bars do not tell.
 :::
 
 The person who punishes gets a quiet department. It is quiet because nobody says anything any more, and the bottles stand where they stood.
