@@ -1048,3 +1048,10 @@
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]
+- id: hazardous-waste
+  term:
+    en: hazardous waste
+  forms:
+    en: [hazardous wastes]
+  home: F2/13-waste-and-storage/01-plan-the-waste-first
+  prerequisites: [hazard]
