@@ -54,26 +54,26 @@
     en: atom matrix
   forms:
     en: [atom matrices]
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/01-the-atom-table
   prerequisites: [chemical-equation]
 - id: kernel-of-a-matrix
   term:
     en: kernel
   forms:
     en: [kernels]
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/02-row-by-row
   prerequisites: [atom-matrix]
 - id: independent-reactions
   term:
     en: independent reactions
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/03-how-many-answers
   prerequisites: [kernel-of-a-matrix]
 - id: conserved-quantity
   term:
     en: conserved quantity
   forms:
     en: [conserved quantities]
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/05-what-never-changes
   prerequisites: [atom-matrix]
 - id: derivative
   term:
