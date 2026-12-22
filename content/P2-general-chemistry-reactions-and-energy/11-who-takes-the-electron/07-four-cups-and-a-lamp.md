@@ -95,7 +95,7 @@ The things for the lab. Below, the row of four cups with the lamp. Zinc of one c
 
 ## The analysis
 
-**Part 1.** Draw the voltage against the pH, as on the right of @fig:ele-lab-lines. With the guesses of @est:ele-coins, $10^{-4}$ mol/L of zinc ions and hydrogen of 1 bar, @eq:ele-nernst gives the values below. Vinegar with 5 g of acetic acid in 100 mL has pH 2.4 by the method of Chapter 8, and the water is taken as neutral. The salt moves these values a little, so trust your paper more.
+**Part 1.** Draw the voltage against the pH, as on the right of @fig:ele-lab-lines. With the guesses of @est:ele-coins, $10^{-4}$ mol/L of zinc ions and hydrogen of 1 bar, @eq:ele-nernst gives the values below. Vinegar with 5 g of ethanoic acid in 100 mL has pH 2.4 by the method of Chapter 8, and the water is taken as neutral. The salt moves these values a little, so trust your paper more.
 
 | Cup | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |

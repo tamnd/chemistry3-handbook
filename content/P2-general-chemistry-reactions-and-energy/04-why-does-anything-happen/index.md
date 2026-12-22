@@ -42,4 +42,4 @@ The answers are: negative, because the energy leaves the system; 13.82, and $\ln
 
 You throw 100 coins onto a table, look, collect them and throw again. One throw takes ten seconds. How long will it take until all 100 show heads: an evening, a year, a life, or longer? Write down your guess.
 
-Then a second question. You throw ten coins one after another. Which row is less likely, HHHHHHHHHH or HTTHTHHTTH? Write down a reason too. Section 4.2 answers both, and this answer is also the reason why ice melts in your hand.
+Then a second question. You throw ten coins one after another. Which row is less likely, HHHHHHHHHH or HTTHTHHTTH? Write down a reason too. @sec:why-narrow-peak answers both, and this answer is also the reason why ice melts in your hand.
