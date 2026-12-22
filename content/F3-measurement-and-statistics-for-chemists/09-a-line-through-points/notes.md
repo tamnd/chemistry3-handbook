@@ -18,7 +18,7 @@ Does the clock of vitamin C keep a straight line? The residuals of the five mixt
 
 ## Where it goes
 
-Chapter 6 shows how an uncertainty goes through any formula, and @der:fit-read-back is one case of it. Chapter 7 explains the table of Student. Chapter 10 decides what to do with a rogue. In Chapter 13 a mean has unequal votes, as the line has in our last section. Many laws of chemistry are read from the slope of a line, often after a logarithm has made the line straight. Volume P2 did it with the order of a reaction (@sec:fas-how-sure).
+Chapter 6 shows how an uncertainty goes through any formula, and @der:fit-read-back is one case of it. Chapter 7 explains the table of Student. Chapter 10 decides what to do with a rogue. In Chapter 13 a mean has unequal votes, as the line has in @sec:fit-unequal-votes. Many laws of chemistry are read from the slope of a line, often after a logarithm has made the line straight. Volume P2 did it with the order of a reaction (@sec:fas-how-sure).
 
 ## Other books
 
