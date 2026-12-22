@@ -2,12 +2,12 @@
 title: One number runs it
 ---
 
-Stop the film of the glass in the middle. It still foams, and the scale shows \qty{297.0}{g}. So 3.0 g of carbon dioxide have left. How much baking soda is still in the water? How much acid? How much citrate has formed? You cannot weigh them, because all three are dissolved in the same water. Still you can know them all, from the 3.0 g.
+Stop the film of the glass in the middle. It still foams, and the scale shows \qty{297.0}{g}. So 3.0 g of carbon dioxide have left. A little more, about 0.15 g, is still dissolved in the water. We leave it out here; it would change the soda by 0.3 g. How much baking soda is still in the water? How much acid? How much citrate has formed? You cannot weigh them, because all three are dissolved in the same water. Still you can know them all, from the 3.0 g.
 
 Begin with the gas. With 44.009 g/mol, 3.0 g of it are \qty{0.068}{mol}. The equation makes three $\ce{CO2}$ each time it happens. So the number of times is one third of this, \qty{22.7}{mmol}. Can a thing happen 22.7 mmol times? Why not. A mole is a count, like a dozen but far larger, and you can count happenings with it as well as molecules. Each time the reaction took three units of soda and one of acid, and it left one of citrate. Now you can write the whole list, and you needed one reading for it. @fig:eqp-stopped-film has it in grams.
 
 ::: figure fig:eqp-stopped-film {fig=p2-01-stopped-film width=1}
-The film stands still at 297.0 g. The dashed bars are the powders at the start. Everything on the right comes from the number on the scale.
+The film stands still at 297.0 g. The dashed bars are the powders at the start. Everything on the right comes from the number on the scale. The 0.15 g of gas that can stay in the water are left out.
 :::
 
 ::: definition def:eqp-extent (Extent of reaction) {lean="none: a definition, with nothing to prove"}
@@ -31,7 +31,7 @@ $$ \xi_\text{max} = \text{the smallest } \frac{n_{\mathrm{J},0}}{|\nu_\mathrm{J}
 In @eq:eqp-amounts each amount is a straight line against $\xi$, and @fig:eqp-extent-lines draws them for the glass. Put your finger on the axis below and move it to the right. All lines move together. The slope of each one is its stoichiometric number.
 
 ::: figure fig:eqp-extent-lines {fig=p2-01-extent-lines width=1}
-The glass with 10.0 g of soda and 7.62 g of acid. The unit is a thousandth of a mole. The dashed line is the moment at which 3.0 g of gas have left. Water has the same line as $\ce{CO2}$, without the water of the glass.
+The glass with 10.0 g of soda and 7.62 g of acid. The unit is a thousandth of a mole. The dashed line is the moment at which 3.0 g of gas have left, if none stays in the water. Water has the same line as $\ce{CO2}$, without the water of the glass.
 :::
 
 On the dashed line you can read the answers: 51 mmol of soda and 17 mmol of acid are left, and there are 23 mmol of citrate. In grams, this is 4.3 g of soda.

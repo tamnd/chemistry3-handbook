@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.57pt" height="178.94pt" viewBox="0 0 297.57 178.94">
 <!-- figure p2-01-solution-unknown-gas from figs/P2/p2-01-solution-unknown-gas.py, function solution_unknown_gas; fig:eqp-solution-unknown-gas -->
-<metadata id="m3-figure">{"name": "p2-01-solution-unknown-gas", "source": "figs/P2/p2-01-solution-unknown-gas.py", "function": "solution_unknown_gas", "labels": ["fig:eqp-solution-unknown-gas"], "sha256": "ec46a38dfa50f41533b6f28093e9789287bea7142f769e889c1bb90f593dea5b", "kind": "graph", "alt": "The five points with three straight lines that start together below zero: calcium carbonate rises too fast, potassium carbonate too slowly, and sodium carbonate goes through the points."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-solution-unknown-gas", "source": "figs/P2/p2-01-solution-unknown-gas.py", "function": "solution_unknown_gas", "labels": ["fig:eqp-solution-unknown-gas"], "sha256": "a568610dfcc24c3d3beee160d703548428ff0aadb5436f7d8578c0ad97d47dd2", "kind": "graph", "alt": "The five points with three straight lines that start together below zero: calcium carbonate rises too fast, potassium carbonate too slowly, and sodium carbonate goes through the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

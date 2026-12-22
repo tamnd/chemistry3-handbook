@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="165.3pt" viewBox="0 0 377.96 165.3">
 <!-- figure p2-01-diamonds-1807 from figs/P2/p2-01-diamonds-1807.py, function diamonds_1807; fig:eqp-diamonds-1807 -->
-<metadata id="m3-figure">{"name": "p2-01-diamonds-1807", "source": "figs/P2/p2-01-diamonds-1807.py", "function": "diamonds_1807", "labels": ["fig:eqp-diamonds-1807"], "sha256": "9f27b01f7feb4331035e559ee88ad925a1346ff4645f54c6a60ac6bd3ba053ab", "kind": "apparatus", "alt": "A sketch of an apparatus. Two glass receivers full of gas stand over mercury on the left and on the right. A platinum tube joins them. A tray with eleven small diamonds lies in the tube, and a furnace with a fire is under it. Arrows show that the gas goes to and fro."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-diamonds-1807", "source": "figs/P2/p2-01-diamonds-1807.py", "function": "diamonds_1807", "labels": ["fig:eqp-diamonds-1807"], "sha256": "cd57baaad57c5cd3500088e750f23ddfce4db3500aefeead92fb70b07cf4657f", "kind": "apparatus", "alt": "A sketch of an apparatus. Two glass receivers full of gas stand over mercury on the left and on the right. A platinum tube joins them. A tray with eleven small diamonds lies in the tube, and a furnace with a fire is under it. Arrows show that the gas goes to and fro."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

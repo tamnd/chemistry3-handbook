@@ -36,6 +36,8 @@ Masses in the experiment of [@manley1913, p. 260]. Each step of the line is ten 
 In a chemical reaction no atom appears, vanishes or turns into an atom of another element. The total electric charge does not change either. So the mass of everything that goes in equals the mass of everything that comes out.
 :::
 
+Manley weighed, so his vessel supports only the last sentence of the law, the one about the mass. That each atom stays what it is, and that the charge does not change, rests on other experiments.
+
 Is a law of nature ever exact? This one has a small print. A reaction that gives off heat also loses the mass that belongs to this heat, by Einstein's $E = mc^2$. When 12 g of carbon burn, this is about 4 billionths of a gram. That is far too little for a balance, so in chemistry we leave it out. In a nuclear reactor atoms do turn into other atoms, and there the law of atoms fails. That is physics, and not a glass of soda.
 
 ## The same atoms, in new groups {#sec:eqp-same-atoms}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.51pt" height="221.9pt" viewBox="0 0 377.51 221.9">
 <!-- figure p2-01-extent-lines from figs/P2/p2-01-extent-lines.py, function extent_lines; fig:eqp-extent-lines -->
-<metadata id="m3-figure">{"name": "p2-01-extent-lines", "source": "figs/P2/p2-01-extent-lines.py", "function": "extent_lines", "labels": ["fig:eqp-extent-lines"], "sha256": "504f1b99355dfee095da3f8495e389bf91b389849298c69ecd91b4c6d497a465", "kind": "graph", "alt": "A graph of the amounts in mmol against the extent from 0 to 40 mmol. Baking soda falls from 119 to 0 and citric acid from 40 to 0. Carbon dioxide and water rise together from 0 to 119, and sodium citrate from 0 to 40. A dashed line at 23 mmol cuts them at 51, 17, 68 and 23."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-extent-lines", "source": "figs/P2/p2-01-extent-lines.py", "function": "extent_lines", "labels": ["fig:eqp-extent-lines"], "sha256": "fa53f3b294e2a1ff1df6dc69a99370c146052d357a6fffe9cba02174937f410d", "kind": "graph", "alt": "A graph of the amounts in mmol against the extent from 0 to 40 mmol. Baking soda falls from 119 to 0 and citric acid from 40 to 0. Carbon dioxide and water rise together from 0 to 119, and sodium citrate from 0 to 40. A dashed line at 23 mmol cuts them at 51, 17, 68 and 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

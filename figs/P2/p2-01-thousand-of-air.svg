@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.79pt" height="119.6pt" viewBox="0 0 368.79 119.6">
 <!-- figure p2-01-thousand-of-air from figs/P2/p2-01-thousand-of-air.py, function thousand_of_air; fig:eqp-thousand-of-air -->
-<metadata id="m3-figure">{"name": "p2-01-thousand-of-air", "source": "figs/P2/p2-01-thousand-of-air.py", "function": "thousand_of_air", "labels": ["fig:eqp-thousand-of-air"], "sha256": "a93a74f2939db6a5c20c1bfb0b30236a243ebb11b735fef925c69cff47a78b3d", "kind": "particles", "alt": "A thousand dots in 20 rows of 50, mixed: 781 pale ones for nitrogen, 209 red ones for oxygen, 9 dark ones for argon. One dot is blue in less than half of its area: that is the carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-thousand-of-air", "source": "figs/P2/p2-01-thousand-of-air.py", "function": "thousand_of_air", "labels": ["fig:eqp-thousand-of-air"], "sha256": "7e2d483fec3c2881b6be8b44c00955ebe032c7800c3b4cbcc082af091b27bb3e", "kind": "particles", "alt": "A thousand dots in 20 rows of 50, mixed: 781 pale ones for nitrogen, 209 red ones for oxygen, 9 dark ones for argon. One dot is blue in less than half of its area: that is the carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

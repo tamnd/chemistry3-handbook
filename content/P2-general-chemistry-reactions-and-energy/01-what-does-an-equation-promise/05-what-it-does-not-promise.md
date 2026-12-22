@@ -13,7 +13,7 @@ That does not happen. Rings go from a grandmother to a grandchild, and the stone
 Two balanced equations, each with the time that it had. After two minutes the glass has done what its line says. After a hundred years the diamond has not visibly begun.
 :::
 
-Is the equation of the diamond wrong, then? In 1807 William Allen and William Pepys put eleven small diamonds into a tube of platinum, with a vessel of oxygen at each end, as in @fig:eqp-diamonds-1807. They kept the tube red-hot for a quarter of an hour and pushed the gas to and fro. When they opened it, "all the diamonds were entirely consumed, and not a vestige left" [@allen1808, p. 316]. From \qty{0.260}{g} of diamond they had \qty{0.901}{g} of carbon dioxide. The equation says \qty{0.952}{g}, so they were 5 percent short, with the tools of their day.
+Is the equation of the diamond wrong, then? In 1807 William Allen and William Pepys put eleven small diamonds into a tube of platinum, with a vessel of oxygen at each end, as in @fig:eqp-diamonds-1807. They kept the tube red-hot for a quarter of an hour and pushed the gas to and fro. When they opened it, "all the diamonds were entirely consumed, and not a vestige left" [@allen1808, p. 316]. From \qty{0.2598}{g} of diamond they had \qty{0.901}{g} of carbon dioxide. The equation says \qty{0.952}{g}, so they were 5 percent short, with the tools of their day.
 
 ::: figure fig:eqp-diamonds-1807 {fig=p2-01-diamonds-1807 width=1}
 The experiment of 1807, drawn after the description in the paper and not after its plate [@allen1807, pp. 217, 218]. By pressing on one glass receiver and then on the other, the two men drove the oxygen over the hot stones again and again.
@@ -57,7 +57,7 @@ What the equation of the petrol has on its left side: 2 octane and 25 oxygen. Th
 
 What happens in the engine is a long chain of small events, with two or three particles in each. The equation is the sum. Compare it with the balance of your bank account on the first and on the last day of a month. The difference is right to the cent, and it does not tell you what you bought.
 
-You can see how the middle gets lost in a short case. Carbon can burn by way of [carbon monoxide]{.idx}, $\ce{CO}$, the poisonous gas of a bad stove:
+You can see how the middle gets lost in a short case. Carbon can burn by way of [carbon monoxide]{.idx}, $\ce{CO}$, which you met in the charcoal with too little air:
 $$ \ce{2C + O2 -> 2CO} $$
 $$ \ce{2CO + O2 -> 2CO2} $$
 Add the two lines. The $\ce{2CO}$ stand once on the right and once on the left, so they cancel, as in @fig:eqp-two-steps. Divide by two and you have the equation at the top of this section, with no trace of the poison.

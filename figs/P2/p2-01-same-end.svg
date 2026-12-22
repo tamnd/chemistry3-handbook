@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.47pt" height="171.74pt" viewBox="0 0 372.47 171.74">
 <!-- figure p2-01-same-end from figs/P2/p2-01-same-end.py, function same_end; fig:eqp-same-end -->
-<metadata id="m3-figure">{"name": "p2-01-same-end", "source": "figs/P2/p2-01-same-end.py", "function": "same_end", "labels": ["fig:eqp-same-end"], "sha256": "5c75f3fde98f068d99f70f8ee1e1a35f374a446f4684e83a0fdc1cc9f9a7fbfd", "kind": "graph", "alt": "A graph of the reading of the scale against time, from 0 to 300 seconds, with three curves. All start at 300 g and all end at the same level, 294.9 g. One gets there in one minute, one in two, and one is not quite there after five."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-same-end", "source": "figs/P2/p2-01-same-end.py", "function": "same_end", "labels": ["fig:eqp-same-end"], "sha256": "a55082b206e6bcad0e850dc09318a6612b231ac26c6dafacf3053b096ba0a951", "kind": "graph", "alt": "A graph of the reading of the scale against time, from 0 to 300 seconds, with three curves. All start at 300 g and all end at the same level, 294.9 g. One gets there in one minute, one in two, and one is not quite there after five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

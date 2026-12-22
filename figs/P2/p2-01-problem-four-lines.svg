@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.34pt" height="185.91pt" viewBox="0 0 300.34 185.91">
 <!-- figure p2-01-problem-four-lines from figs/P2/p2-01-problem-four-lines.py, function problem_four_lines; fig:eqp-problem-four-lines -->
-<metadata id="m3-figure">{"name": "p2-01-problem-four-lines", "source": "figs/P2/p2-01-problem-four-lines.py", "function": "problem_four_lines", "labels": ["fig:eqp-problem-four-lines"], "sha256": "e2e52851ce182006a85da3d00f38c6ba33095cef9ad0162b4e6fe691227610cc", "kind": "graph", "alt": "Graph of four amounts against the extent, from 0 to 1.5 mol. Line A falls from 2.0 to 0.5 mol, line B falls from 4.5 mol to zero, line C rises from zero to 3.0 mol, and line D rises from zero to 4.5 mol."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-problem-four-lines", "source": "figs/P2/p2-01-problem-four-lines.py", "function": "problem_four_lines", "labels": ["fig:eqp-problem-four-lines"], "sha256": "dc1344127524913e40aeac34afd86b6a2c04e4dd7765fcdd62469a92da5a8289", "kind": "graph", "alt": "Graph of four amounts against the extent, from 0 to 1.5 mol. Line A falls from 2.0 to 0.5 mol, line B falls from 4.5 mol to zero, line C rises from zero to 3.0 mol, and line D rises from zero to 4.5 mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

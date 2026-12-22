@@ -60,7 +60,7 @@ Do your own work first. The programs of the figures do the same steps, and they 
 
 - **The equations.** $\ce{C + O2 -> CO2}$ takes 1 mol. $\ce{2C8H18 + 25O2 -> 16CO2 + 18H2O}$ takes $25/16 = 1.56$ mol. $\ce{CH4 + 2O2 -> CO2 + 2H2O}$ takes 2 mol. The more hydrogen a fuel has, the more oxygen goes into water. The laboratory uses 1.17 for solid fuel, 1.44 for liquid fuel and 1.95 for gas [@scripps2026]. So any mixture of fires gives a ratio between 1 and 2.
 - **Two years.** Carbon dioxide went up by 54.7 ppm and oxygen went down by 118 ppm. The ratio is 2.16.
-- **All years.** The slope of the 13 points is −2.18, with a standard error of 0.01. The points lie below all three lines of @fig:eqp-scripps-ratio. No mixture of the three does this.
+- **All years.** The slope of the 13 points is −2.18, with a standard error of 0.014. The points lie below all three lines of @fig:eqp-scripps-ratio. No mixture of the three does this.
 - **The odd year.** It is 2018, 1.7 ppm below the line. The file `extract/monthly.csv` shows why. December 2018 has −776 per meg, and the months around it lead you to expect about −680. One bad month pulls the whole year down. Without 2018 the slope is −2.17.
 
 ::: figure fig:eqp-scripps-ratio {fig=p2-01-scripps-ratio width=1}
@@ -77,7 +77,7 @@ Even if every fire had burned pure methane, 59.1 ppm were made, and only 54.7 st
 
 **Is the gap safe?** Two things that we left out make it larger. A plant that grows gives oxygen back to the air, and a sea that gets warmer lets some of its oxygen go. So the fires took more than 118 ppm, and they made more carbon dioxide than our bars show. The other way round, cement gives off $\ce{CO2}$ without taking oxygen, and this too makes the gap larger.
 
-**Which uncertainty is honest?** The standard error of 0.01 holds the scatter about one line. Fit the years 2000 to 2012 and then 2012 to 2024. You get −2.22 and −2.13, and they differ by nine times that error. The air need not follow one straight line, because the mixture of fuels changes and so does the sea. So give the slope as −2.2, with an uncertainty of 0.05 or so.
+**Which uncertainty is honest?** The standard error of 0.014 holds the scatter about one line. Fit the years 2000 to 2012 and then 2012 to 2024. You get −2.22 and −2.13, and they differ by six times that error. The air need not follow one straight line, because the mixture of fuels changes and so does the sea. So give the slope as −2.2, with an uncertainty of 0.05 or so.
 
 **Do we run out of breath?** No. The 118 ppm come out of 209,500. That is one molecule in 1800 in 24 years. Your lungs do not feel it. A good instrument does.
 

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-The stars say how far a problem is from the text. With one star you need one idea. With two stars you put two or three together. Three stars mean that you should take a walk in the middle. The atomic weights are H 1.008, C 12.011, O 15.999, Na 22.990 and Ca 40.078, and a mole of gas at 25 °C and 1 bar fills 24.8 L.
+The stars say how far a problem is from the text. With one star you need one idea. With two stars you put two or three together. Three stars mean that you should take a walk in the middle. The atomic weights are H 1.008, C 12.011, O 15.999, Na 22.990, K 39.098 and Ca 40.078, and a mole of gas at 25 °C and 1 bar fills 24.8 L.
 
 ::: exercise exr:eqp-two-pans {level=1 kind=context}
 Somebody wrote $\ce{CH4 + O2}$ on the left of an arrow and $\ce{CO2 + H2O}$ on the right, for the flame of a gas stove. @fig:eqp-problem-two-pans puts the two sides on a balance. Which atoms make the right pan heavier, and which atoms are missing there? Repair the equation.
@@ -120,9 +120,9 @@ Suppose that the equations for the coefficients leave one number free, so that a
 :::
 
 ::: exercise exr:eqp-how-many-gauges {level=3 kind=context}
-A real flame of ethanol gives $\ce{CO2}$, $\ce{CO}$, $\ce{H2O}$ and also soot, which is carbon. You know how much ethanol burned. How many of the other amounts must you measure, so that you can compute the rest? Choose two that you could measure in a kitchen, and write the formulas for the others.
+A real flame of ethanol gives $\ce{CO2}$, $\ce{CO}$, $\ce{H2O}$ and also soot, which is carbon. You know how much ethanol burned. How many of the other amounts must you measure, so that you can compute the rest? Choose two that a laboratory could measure, and write the formulas for the others. (Use paper and pencil only. Ethanol that burns with too little air makes a poisonous gas.)
 :::
 
 ::: exercise exr:eqp-windows {level=3 kind=data}
-In the data lab (@lab:eqp-air) the slope of the oxygen against the carbon dioxide had an uncertainty of 0.01. Test it with the file `yearly.csv`. Cut the years from 1994 to 2025 into four windows of eight years, and fit a line to each window. How far apart are the four slopes? Compute their mean and its standard error. Why is this error several times larger than 0.01?
+In the data lab (@lab:eqp-air) the slope of the oxygen against the carbon dioxide had a standard error of 0.014. Test it with the file `yearly.csv`. Cut the years from 1994 to 2025 into four windows of eight years, and fit a line to each window. How far apart are the four slopes? Compute their mean and its standard error. Why is this error more than three times larger than 0.014?
 :::

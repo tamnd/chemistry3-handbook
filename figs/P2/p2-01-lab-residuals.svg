@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.53pt" height="142.94pt" viewBox="0 0 372.53 142.94">
 <!-- figure p2-01-lab-residuals from figs/P2/p2-01-lab-residuals.py, function lab_residuals; fig:eqp-lab-residuals -->
-<metadata id="m3-figure">{"name": "p2-01-lab-residuals", "source": "figs/P2/p2-01-lab-residuals.py", "function": "lab_residuals", "labels": ["fig:eqp-lab-residuals"], "sha256": "70e648a6bd27e07f95e3b4ecb05bd552b0f04aaf071f9fe6bb3a548ce7980826", "kind": "graph", "alt": "A graph of the measured loss less the promised loss against the mass of soda, for six simulated cups with error bars of 0.04 g. All six points lie below zero, between minus 0.09 and minus 0.20 g. A dashed line at minus 0.15 g is the gas that stays in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-lab-residuals", "source": "figs/P2/p2-01-lab-residuals.py", "function": "lab_residuals", "labels": ["fig:eqp-lab-residuals"], "sha256": "5727d7a60e6391f9c2f0d193d11c7a2a57ae9896eca1ea8d713f9694ab143cea", "kind": "graph", "alt": "A graph of the measured loss less the promised loss against the mass of soda, for six simulated cups with error bars of 0.04 g. All six points lie below zero, between minus 0.09 and minus 0.20 g. A dashed line at minus 0.15 g is the gas that stays in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
