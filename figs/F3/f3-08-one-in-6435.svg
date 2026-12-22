@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.37pt" height="205.27pt" viewBox="0 0 308.37 205.27">
 <!-- figure f3-08-one-in-6435 from figs/F3/f3-08-one-in-6435.py, function one_in_6435; fig:two-one-in-6435 -->
-<metadata id="m3-figure">{"name": "f3-08-one-in-6435", "source": "figs/F3/f3-08-one-in-6435.py", "function": "one_in_6435", "labels": ["fig:two-one-in-6435"], "sha256": "99f3c3e4f1368745d2015214280180dd3a06319dcceb9fbdc2fb05090a37f4c1", "kind": "drawing", "alt": "A field of 6435 small grey squares in 65 rows of 99. One square in it is violet, and an arrow points to it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-one-in-6435", "source": "figs/F3/f3-08-one-in-6435.py", "function": "one_in_6435", "labels": ["fig:two-one-in-6435"], "sha256": "73634ca768694142c1d6b5443010ea23092e69fdfeb48b699d1761bdc830203f", "kind": "drawing", "alt": "A field of 6435 small grey squares in 65 rows of 99. One square in it is violet, and an arrow points to it."}</metadata>
 <path fill="#9095a0" stroke-width="0.1" stroke="#9095a0" stroke-miterlimit="10" d="M 40.68 -198.65 L 340.93 -198.65 L 340.93 -1.5 L 40.68 -1.5 Z M 40.68 -198.65 " transform="matrix(0.996, 0, 0, -0.996, -36.253, 2.547)"/>
 <path fill="#5b3e8c" stroke-width="0.1" stroke="#5b3e8c" stroke-miterlimit="10" d="M 252.97 -74.3 L 256 -74.3 L 256 -71.26 L 252.97 -71.26 Z M 252.97 -74.3 " transform="matrix(0.996, 0, 0, -0.996, -36.253, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#ffffff" stroke-miterlimit="10" d="M 40.68 -198.65 L 40.68 -1.5 " transform="matrix(0.996, 0, 0, -0.996, -36.253, 2.547)"/>
