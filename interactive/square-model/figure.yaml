@@ -1,0 +1,57 @@
+# F4, chapter 4. A model of [PtCl2(NH3)2], to turn. The two chlorines take two of the four corners in one of six ways. The small
+# squares at the right are the sheet of paper from above, and one of them is what the model looks like after the turn. The
+# places are those of figs/F4/f4-04-square-model.py: 90 degrees at platinum by drawing, 2.33 A to Cl and 2.05 A to N.
+uses: space
+inputs:
+  - key: way
+    label: {en: "Way to place the chlorines", vi: "Cách đặt hai chlorine"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: angle
+    label: {en: "Angle at the platinum between the two chlorines", vi: "Góc tại platinum giữa hai chlorine"}
+    unit: "°"
+    digits: 0
+  - key: now
+    label: {en: "From above it looks like square", vi: "Nhìn từ trên xuống, nó giống hình vuông số"}
+    digits: 0
+say:
+  cis:
+    en: "Turn the model. It goes through squares 1 to 4 and comes to no other one. These four ways are one form."
+    vi: "Hãy xoay mô hình. Nó đi qua các hình vuông 1 đến 4 và không đến hình nào khác. Bốn cách này là một dạng."
+  trans:
+    en: "Turn the model. It goes from square 5 to square 6 and back. These two ways are the other form."
+    vi: "Hãy xoay mô hình. Nó đi từ hình vuông 5 sang hình vuông 6 rồi trở lại. Hai cách này là dạng còn lại."
+  below:
+    en: "You look from below now, as if you had turned the sheet over. No new square comes from that."
+    vi: "Lúc này bạn nhìn từ dưới lên, như khi lật tờ giấy lại. Cách đó cũng không cho hình vuông mới nào."
+  edge:
+    en: "You look at the edge. The platinum and its four neighbours lie flat like a coin."
+    vi: "Bạn đang nhìn vào cạnh. Platinum và bốn nguyên tử bên cạnh nằm phẳng như một đồng xu."
+checks:
+  - in: {way: 1, turn: 0, tilt: 35}
+    out: {angle: 90, now: 1, say: cis}
+  - in: {way: 1, turn: 90, tilt: 35}
+    out: {angle: 90, now: 2, say: cis}
+  - in: {way: 3, turn: 180, tilt: 35}
+    out: {angle: 90, now: 1, say: cis}
+  - in: {way: 5, turn: 90, tilt: 90}
+    out: {angle: 180, now: 6, say: trans}
+  - in: {way: 5, turn: 0, tilt: -60}
+    out: {angle: 180, now: 6, say: below}
+  - in: {way: 2, turn: 0, tilt: 0}
+    out: {angle: 90, now: 2, say: edge}

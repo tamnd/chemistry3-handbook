@@ -86,7 +86,7 @@ Did you say a half? Many people think of the chain as something that can fold ba
 
 @fig:dep-distance has the distance for every angle. The curve is flat at 180° and at 0°. Near these places a small turn changes the distance by almost nothing, and in between, near 80°, the same small turn changes it most.
 
-::: figure fig:dep-distance {fig=f4-06-butane-distance width=1}
+::: figure fig:dep-distance {fig=f4-06-butane-distance width=1 interactive=butane-turner}
 The distance of the end carbons while the back carbon goes round once. The two points with 2.93 Å are the two *gauche* forms, at 60° and at 300°.
 :::
 

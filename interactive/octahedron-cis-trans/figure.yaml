@@ -1,0 +1,61 @@
+# F4, chapter 4. The ion [CoCl2(NH3)4]+ as a model to turn. The first chlorine is at the top, and the reader picks the place of the
+# second one. Beside it stand the two forms of the still picture, figs/F4/f4-04-octahedron-cis-trans.py. All angles at the
+# cobalt are 90 or 180 degrees by drawing, as in the still picture, and the balls are not to scale.
+uses: space
+inputs:
+  - key: spot
+    label: {en: "Place of the second chlorine", vi: "Vị trí của chlorine thứ hai"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle at the cobalt between the two chlorines", vi: "Góc tại cobalt giữa hai chlorine"}
+    unit: "°"
+    digits: 0
+say:
+  cis:
+    en: "The two chlorines are neighbours. Turn your model until it stands like the violet one."
+    vi: "Hai chlorine đứng cạnh nhau. Hãy xoay mô hình của bạn cho đến khi nó giống mô hình tím."
+  likecis:
+    en: "Your model stands like the violet one now. Places 1 to 4 have four numbers, and they are one form."
+    vi: "Bây giờ mô hình của bạn đứng giống mô hình tím. Các vị trí 1 đến 4 mang bốn số, nhưng chỉ là một dạng."
+  trick:
+    en: "In this picture the two chlorines seem to be across from each other. At the cobalt the angle is still 90°. Turn a little, and you see it."
+    vi: "Trong hình này hai chlorine có vẻ đối diện nhau. Góc tại cobalt vẫn là 90°. Xoay thêm một chút là bạn thấy ngay."
+  trans:
+    en: "The cobalt is between the two chlorines. No turn makes this model stand like the violet one."
+    vi: "Cobalt nằm giữa hai chlorine. Không cách xoay nào làm mô hình này giống mô hình tím."
+  hidden:
+    en: "One chlorine is behind the cobalt now, and you look along the line through all three."
+    vi: "Lúc này một chlorine nằm sau cobalt, và bạn đang nhìn dọc theo đường thẳng đi qua cả ba."
+checks:
+  - in: {spot: 2, turn: 10, tilt: 15}
+    out: {angle: 90, say: cis}
+  - in: {spot: 1, turn: 35, tilt: 20}
+    out: {angle: 90, say: likecis}
+  - in: {spot: 2, turn: 125, tilt: 20}
+    out: {angle: 90, say: likecis}
+  - in: {spot: 3, turn: -145, tilt: 20}
+    out: {angle: 90, say: likecis}
+  - in: {spot: 4, turn: -55, tilt: 20}
+    out: {angle: 90, say: likecis}
+  - in: {spot: 1, turn: 0, tilt: 45}
+    out: {angle: 90, say: trick}
+  - in: {spot: 5, turn: 35, tilt: 20}
+    out: {angle: 180, say: trans}
+  - in: {spot: 5, turn: 0, tilt: 90}
+    out: {angle: 180, say: hidden}

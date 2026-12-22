@@ -8,7 +8,11 @@ We have the ladder of hydrogen, measured to five digits. Nothing in it says *why
 
 Chapter 4 left us with a heavy nucleus and light electrons around it. Unlike charges attract. So the first idea is a small sun with planets: the electron runs round the nucleus, and the attraction holds it on its circle.
 
-This picture has a hole. A charge that runs in a circle ought to send out light all the time, as the charges in the aerial of a radio station send out waves. The light takes energy away. So the circle must shrink, and in the end the electron falls into the nucleus [@bohr1922, p. 12]. On the way down it would give all colours, and no lines. By this reasoning no atom could exist, and yet you are made of them.
+This picture has a hole. A charge that runs in a circle ought to send out light all the time, as the charges in the aerial of a radio station send out waves. The light takes energy away. So the circle must shrink, and in the end the electron falls into the nucleus [@bohr1922, p. 12]. On the way down it would give all colours, and no lines (@fig:lin-falling-electron). By this reasoning no atom could exist, and yet you are made of them.
+
+::: figure fig:lin-falling-electron {fig=p1-05-falling-electron width=1}
+A small sun with one planet, and its light. The path on the left is drawn with few turns, so that you can see them. The strip at the top right is what this path would give, and the strip below is what a lamp gives.
+:::
 
 Bohr did not mend the hole. He put up a sign: here it is forbidden.
 
@@ -51,6 +55,12 @@ and the wavelength is 1239.84/2.6453 = 468.7 nm in empty space, or 468.6 nm in a
 :::
 
 Such lines had made trouble before. Some stars show a row of lines that looks so much like Balmer's that Rydberg gave them to hydrogen. But nobody could make them in pure hydrogen. They came when a strong current went through hydrogen mixed with helium. With $Z = 2$ in Bohr's formula the owner had a name: it was the ion of helium [@bohr1922, p. 20].
+
+@fig:lin-two-rows has the two rows. Every second line of the ion stands almost on a line of hydrogen, and between two of them the ion has one line more. Why is that so, and why only *almost*? You can find both reasons yourself in @exr:lin-ion-beside-hydrogen.
+
+::: figure fig:lin-two-rows {fig=p1-05-two-rows width=1}
+One row of lines of $\ce{He+}$, computed, over the four lines of hydrogen. A dashed line joins two lines that lie less than 0.3 nm apart.
+:::
 
 ## Two electrons are too many {#sec:lin-two-electrons-are-too-many}
 

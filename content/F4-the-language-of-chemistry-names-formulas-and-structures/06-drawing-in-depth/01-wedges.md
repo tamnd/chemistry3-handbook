@@ -37,7 +37,7 @@ Does it help to remember which wedge is which? Think of a road that comes toward
 
 Four bonds in space, and one flat page: which bonds get the plain lines? You may choose. The centre and any two of its neighbours are three points, and a flat sheet can always go through three points. @fig:dep-plane shows such a sheet for a clay model. It goes through the grey ball, the black one and the red one.
 
-::: figure fig:dep-plane {fig=f4-06-page-through-two-bonds width=0.85}
+::: figure fig:dep-plane {fig=f4-06-page-through-two-bonds width=0.85 interactive=wedge-from-model}
 A sheet of paper through the centre and two of its neighbours. From the edge you see that one of the others is in front of the sheet and one is behind it.
 :::
 

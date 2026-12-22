@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ iodine trên bàn bếp
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/09-lab.md
-source_hash: 53a1a77d
+source_hash: d4c5e770
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,9 +25,9 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 - **Mặc và đeo:** mọi người ngồi ở bàn, kể cả người lớn, đeo kính bảo hộ và găng tay trong suốt buổi làm, và mặc áo cũ. Người dị ứng với iodine không làm bài này và không ngồi ở bàn làm bài, kể cả khi đó là người lớn đi cùng.
 - **Chỗ làm:** trên một cái khay, gần cửa sổ mở. Khoảng một nửa cồn iodine là ethanol, nên trong phòng không có lửa và không ai hút thuốc. Đậy chai lại sau mỗi lần dùng. Mọi cốc đều để hở.
 - **Không bao giờ trộn.** Cồn iodine và nước oxy già không bao giờ gặp ammonia (amoniac), thuốc tẩy hay bất cứ chất tẩy rửa nào khác. Chỉ dùng nước oxy già 3 phần trăm, không dùng loại đặc hơn.
-- **Không dùng cho đồ ăn.** Cốc, thìa và ống tiêm của bài này không quay lại bếp. Không ai uống hỗn hợp. Không ai ăn viên vitamin.
+- **Không dùng cho đồ ăn.** Cốc, lọ, thìa, ống tiêm và nhiệt kế của bài này không được đem dùng lại trong bếp. Không ai uống hỗn hợp. Không ai ăn viên vitamin.
 - **Khi đổ ra ngoài:** rót dung dịch vitamin C lên chỗ đổ đến khi mất màu, rồi lau bằng khăn ướt. Dung dịch này cũng tẩy vết màu trên da.
-- **Đổ bỏ:** dồn chất lỏng của tất cả các cốc vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già.
+- **Đổ bỏ:** dồn chất lỏng của tất cả các cốc và phần dung dịch I còn thừa vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già. Đậy kín chai cồn iodine và chai nước oxy già, rồi cất ở nơi trẻ em không với tới.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** gọi ngay, và không gây nôn [@kasilo1991].
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______

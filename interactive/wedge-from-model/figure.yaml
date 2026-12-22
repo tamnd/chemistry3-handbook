@@ -1,0 +1,45 @@
+# F4, chapter 6. The reader turns the clay model of L-alanine and sees the wedge drawing of each view. The still picture is
+# figs/F4/f4-06-page-through-two-bonds.py. A bond that makes less than 15 degrees with the page gets a plain line.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: to
+    label: {en: "Bonds toward you", vi: "Liên kết hướng về phía bạn"}
+    digits: 0
+  - key: away
+    label: {en: "Bonds away from you", vi: "Liên kết hướng ra xa bạn"}
+    digits: 0
+  - key: flat
+    label: {en: "Bonds within 15° of the page", vi: "Liên kết lệch dưới 15° so với trang giấy"}
+    digits: 0
+say:
+  chosen:
+    en: "Two bonds are close to the page, one comes toward you and one goes away. This is the view that chemists like to draw."
+    vi: "Hai liên kết gần như nằm trên trang giấy, một liên kết hướng về phía bạn và một liên kết hướng ra xa. Đây là góc nhìn mà các nhà hoá học hay vẽ."
+  other:
+    en: "The drawing is right for this view, but it is harder to read. Turn the model until two bonds lie close to the page."
+    vi: "Hình vẽ đúng với góc nhìn này, nhưng khó đọc hơn. Hãy xoay mô hình cho đến khi hai liên kết gần như nằm trên trang giấy."
+  hidden:
+    en: "A ball hides another one, or a bond points at your eye. Nobody could read this drawing. Turn the model a little."
+    vi: "Một quả cầu che quả khác, hoặc một liên kết chỉ thẳng vào mắt bạn. Không ai đọc được hình vẽ này. Hãy xoay mô hình một chút."
+# By hand, turn 15, tilt 0: red has z = 0.8165 sin 15 = 0.211, 12.2 degrees, and black the opposite; blue has z = 0.8165 cos 15
+# = 0.789, 52 degrees. Turn 35, tilt 0: red has z = 0.468, 27.9 degrees. Turn 0, tilt 0: white is behind blue.
+checks:
+  - in: {turn: 15, tilt: 0}
+    out: {to: 1, away: 1, flat: 2, say: chosen}
+  - in: {turn: 35, tilt: 0}
+    out: {to: 2, away: 2, flat: 0, say: other}
+  - in: {turn: 0, tilt: 0}
+    out: {to: 1, away: 1, flat: 2, say: hidden}

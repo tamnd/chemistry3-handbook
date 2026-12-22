@@ -1,0 +1,43 @@
+# F4, chapter 6. The back carbon of butane goes round, and the distance of the two end carbons goes along its curve. The still
+# picture is figs/F4/f4-06-butane-distance.py. The letters of the back carbon stand farther out than those of the front one.
+inputs:
+  - key: angle
+    label: {en: "Turn angle, degrees", vi: "Góc xoay, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 60
+readout:
+  - key: across
+    label: {en: "Distance of the ends, across the bond", vi: "Khoảng cách hai đầu theo phương vuông góc với liên kết"}
+    unit: "Å"
+    digits: 2
+  - key: ends
+    label: {en: "Distance of the ends, in space", vi: "Khoảng cách hai đầu trong không gian"}
+    unit: "Å"
+    digits: 2
+say:
+  syn:
+    en: "One CH₃ stands behind the other. The ends are as near as this bond can bring them."
+    vi: "Nhóm CH₃ này nằm ngay sau nhóm CH₃ kia. Hai đầu gần nhau nhất mà liên kết này cho phép."
+  gauche:
+    en: "A gauche form: staggered, with the two CH₃ side by side."
+    vi: "Một dạng gauche: xen kẽ, hai nhóm CH₃ ở cạnh nhau."
+  anti:
+    en: "The anti form: staggered, with the ends as far apart as they can be."
+    vi: "Dạng anti: xen kẽ, hai đầu xa nhau nhất có thể."
+  eclipsed:
+    en: "Eclipsed again, but now each CH₃ has an H behind it or in front of it."
+    vi: "Lại là dạng che khuất, nhưng lần này mỗi nhóm CH₃ có một H ở ngay sau hoặc ngay trước nó."
+  between:
+    en: "Between two named positions. Watch how fast the distance changes here, and how slowly near 0° and 180°."
+    vi: "Ở giữa hai vị trí có tên. Hãy xem khoảng cách thay đổi nhanh thế nào ở đây, và chậm thế nào ở gần 0° và 180°."
+# By hand, as in the text: along the bond 1.53 + 2 x 0.51 = 2.55; at 60 degrees 1.4425 across, and the root of 2.55^2 + 1.4425^2
+# is 2.9297; at 180 degrees 2.8850 across and 3.8504 in space.
+checks:
+  - in: {angle: 0}
+    out: {across: 0, ends: 2.55, say: syn}
+  - in: {angle: 60}
+    out: {across: 1.4424978336205567, ends: 2.9297269497343943, say: gauche}
+  - in: {angle: 180}
+    out: {across: 2.884995667241114, ends: 3.850415561988082, say: anti}

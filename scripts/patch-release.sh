@@ -16,8 +16,8 @@ say() {
   if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then echo "$*" >>"$GITHUB_STEP_SUMMARY"; fi
 }
 
-# Start a workflow at a branch or a tag, and wait until its run ends. The exit code is the one of the run, and run_id is its number.
-run_and_wait() { # workflow, ref, commit
+# Start a workflow at a branch or a tag. run_id is the number of its run.
+start_run() { # workflow, ref, commit
   local id=""
   gh workflow run "$1" --ref "$2"
   for _ in $(seq 30); do
@@ -30,7 +30,11 @@ run_and_wait() { # workflow, ref, commit
     return 1
   fi
   run_id="$id"
-  gh run watch "$id" --exit-status --interval 15 >/dev/null
+}
+
+# Wait until a run ends. The exit code is the one of the run.
+wait_run() { # number of the run
+  gh run watch "$1" --exit-status --interval 15 >/dev/null
 }
 
 # A sentence that can hurt a reader does not go into a book. An issue with the label safety names such a place, and it closes with its repair.
@@ -67,15 +71,24 @@ for attempt in 1 2 3; do
     commit --quiet --message "Release $version"
   commit="$(git rev-parse HEAD)"
   git push --quiet --force origin "$branch"
-  if ! run_and_wait ci.yml "$branch" "$commit"; then
-    say "CI is red for v$version at $commit, so there is no release. Repair main, then run this workflow again."
+  # CI and the full build of the website run side by side, and both must be green. The build of the website finds faults that `chb check` does not see.
+  start_run ci.yml "$branch" "$commit"
+  ci_run="$run_id"
+  start_run site.yml "$branch" "$commit"
+  site_run="$run_id"
+  if ! wait_run "$ci_run"; then
+    say "CI is red for v$version at $commit, so there is no release: https://github.com/$GH_REPO/actions/runs/$ci_run. Repair main, then run this workflow again."
+    exit 1
+  fi
+  if ! wait_run "$site_run"; then
+    say "The website does not build for v$version at $commit, so there is no release: https://github.com/$GH_REPO/actions/runs/$site_run. Repair main, then run this workflow again."
     exit 1
   fi
 
   # CI was green on this commit, or the script has stopped above. GitHub does not count a run that was started by hand for the check of a pull
   # request, so the result of that run goes on the commit as a status with the same name and a link to the run.
   gh api "repos/$GH_REPO/statuses/$commit" -f state=success -f context=check -f description="CI passed on this commit" \
-    -f target_url="https://github.com/$GH_REPO/actions/runs/$run_id" --silent
+    -f target_url="https://github.com/$GH_REPO/actions/runs/$ci_run" --silent
 
   # The commit goes to main through a pull request. The rules of main ask for a green check on the head of the branch, and it has one, so the
   # merge works also when other pull requests came to main during CI. The tag goes on the commit that main gets.
@@ -92,7 +105,8 @@ for attempt in 1 2 3; do
     git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
       tag --annotate "v$version" --message "Chemistry 3.0 v$version" "$merged"
     git push --quiet origin "v$version"
-    run_and_wait books.yml "v$version" "$merged"
+    start_run books.yml "v$version" "$merged"
+    wait_run "$run_id"
     gh release view "v$version" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | while read -r line; do say "$line"; done
     exit 0
   fi

@@ -1,0 +1,11 @@
+key: snyder1929
+type: report
+title: Weights per United States Gallon and Weights per Cubic Foot of Sugar Solutions
+authors: [Carl F. Snyder, Lester D. Hammond]
+publisher: Bureau of Standards, U.S. Department of Commerce
+year: 1929
+number: Circular of the Bureau of Standards No. 375
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular375.pdf
+accessed: 2026-12-23
+open: true
+note: Table 1 has the mass of a gallon of sugar solution at 20 °C for each percent of sugar. It is computed from the densities of Plato, so it tests the typing of our data set and not the measurements.

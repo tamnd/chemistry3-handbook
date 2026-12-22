@@ -15,7 +15,7 @@ Bạn không thể biết. Người ta thường nói rằng phản ứng đi xa
 :::
 
 ::: figure fig:fas-far-is-not-fast {fig=p2-06-far-is-not-fast width=1}
-Xa đến đâu và nhanh đến mức nào là hai câu hỏi. Độ cao là logarit của hằng số cân bằng $K$ trong Chương 5: điểm nằm cao là phản ứng đi gần đến cùng. Vị trí theo chiều ngang là chu kỳ bán huỷ ở 25 °C của chiều thuận. Đường chấm nối nước với $\ce{N2O5}$. Với $\ce{N2O4}$ chúng tôi lấy khí nitơ ở 1 bar. Chu kỳ bán huỷ: [@natzle1985], [@johnson1982], [@atkinson2004], [@hudson1917], [@daniels1921], [@wolfenden2008]. Hằng số $K$: [@wagman1968], [@soli2002], [@harris1967], [@hudson1917a], [@goldberg1989].
+Xa đến đâu và nhanh đến mức nào là hai câu hỏi. Độ cao là logarit của hằng số cân bằng $K$ trong Chương 5: điểm nằm cao là phản ứng đi gần đến cùng. Vị trí theo chiều ngang là chu kì bán huỷ ở 25 °C của chiều thuận. Đường chấm nối nước với $\ce{N2O5}$. Với $\ce{N2O4}$ chúng tôi lấy khí nitơ ở 1 bar. Chu kì bán huỷ: [@natzle1985], [@johnson1982], [@atkinson2004], [@hudson1917], [@daniels1921], [@wolfenden2008]. Hằng số $K$: [@wagman1968], [@soli2002], [@harris1967], [@hudson1917a], [@goldberg1989].
 :::
 
 ::: misconception mis:fas-barrier-and-heat (Rào năng lượng không phải là nhiệt của phản ứng)
@@ -33,7 +33,7 @@ Không, ít hơn: khoảng 62, đọc giữa các điểm của bảng trong @la
 ::: misconception mis:fas-orders-from-the-equation (Bậc đến từ thí nghiệm)
 Phương trình viết $\ce{2N2O5 -> 4NO2 + O2}$. Bậc theo $\ce{N2O5}$ là mấy?
 
-Số 2 mời bạn nói là hai. Áp kế nói là một: với lượng khí lúc đầu gấp đôi, chu kỳ bán huỷ vẫn thế (@sec:fas-fingerprints). Hệ số đếm những gì đi vào và đi ra. Nó chỉ là bậc khi phương trình là một giai đoạn sơ cấp duy nhất (@sec:fas-one-event).
+Số 2 mời bạn nói là hai. Áp kế nói là một: với lượng khí lúc đầu gấp đôi, chu kì bán huỷ vẫn thế (@sec:fas-fingerprints). Hệ số đếm những gì đi vào và đi ra. Nó chỉ là bậc khi phương trình là một giai đoạn sơ cấp duy nhất (@sec:fas-one-event).
 :::
 
 ::: misconception mis:fas-warm-means-stronger (Ấm hơn thì có thêm những lần gặp mạnh, chứ số lần gặp không tăng nhiều)
@@ -43,7 +43,7 @@ Khoảng 1,7 phần trăm ở cùng khối lượng riêng, và không ai nhận
 :::
 
 ::: misconception mis:fas-half-life-stays (Với bậc một, lần còn một nửa nào cũng mất thời gian như nhau)
-Một chất phản ứng theo bậc một có chu kỳ bán huỷ 8 phút. Sau một giờ còn chưa đến một phần trăm. Một nửa của phần còn lại này cần bao lâu để mất đi?
+Một chất phản ứng theo bậc một có chu kì bán huỷ 8 phút. Sau một giờ còn chưa đến một phần trăm. Một nửa của phần còn lại này cần bao lâu để mất đi?
 
 Nó lại cần 8 phút. Khi còn ít như thế, ta dễ muốn nói là ít hơn. Nhưng trong phút tiếp theo, mỗi phân tử có cùng khả năng vỡ ra như lúc đầu, dù có bao nhiêu phân tử khác ở đó (@sec:fas-halves). Với bậc không thì phỏng đoán ấy đúng, còn với bậc hai thì thời gian dài ra (@sec:fas-second-order). (Với ý cuối cùng này, chúng tôi không tìm một nghiên cứu nào.)
 :::

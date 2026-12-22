@@ -70,7 +70,7 @@ The names stand in the long list of the book, on the pages 114 to 142 [@guyton17
 
 ## Compare
 
-Finish your own list first. @fig:nam-forty-sorted has our sorting. Yours can be different by a few names and still be right. We took crystals, powder and stone as looks, and you may not.
+Finish your own list first. @fig:nam-forty-sorted has our sorting. Yours can be different by a few names and still be right. We took crystals, powder and stone as looks, and you may not. *Vinaigre de saturne* lies with the tastes in @fig:nam-drawers. Here it stands under content, because the salt was made with vinegar.
 
 ::: figure fig:nam-forty-sorted {fig=f4-01-forty-names-sorted width=1}
 Forty old names in six drawers, each square with the number of its name. A name that stands in two drawers is pale in both.
