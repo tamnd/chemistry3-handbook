@@ -8,7 +8,7 @@ How many arrangements has a mole of water, a sip of 18 grams? The number has abo
 
 @sec:why-packets left a hint. When two solids stand side by side, each way of A goes with each way of B, and the numbers of ways multiply: $W = W_\mathrm{A} W_\mathrm{B}$. A logarithm turns the product into a sum, $\ln W = \ln W_\mathrm{A} + \ln W_\mathrm{B}$. So $\ln W$ behaves like mass or energy: two bodies together have the sum of what each has. This quantity, in the units of heat and temperature, is the **entropy** $S$.
 
-::: model mod:why-boltzmann (Entropy counts the ways) {lean="none: a definition that ties a count to a unit of measurement"}
+::: model mod:why-boltzmann (Entropy counts the ways)
 A system with $W$ arrangements, all equally likely, has the entropy
 <!-- chb:allow U003 the entropy of a whole body is in J/K, and the registry has S for one mole -->
 $$ S = k_\mathrm{B} \ln W, \qquad k_\mathrm{B} = \const[4]{k_B}. $$ {#eq:why-boltzmann}
@@ -20,6 +20,12 @@ The Boltzmann constant $k_\mathrm{B}$ is the gas constant for one particle: $R =
 One mole of a thin gas fills one flask. You open the valve to an empty flask of the same size. Each particle now has two flasks where it had one, so each particle doubles the number of ways. For $N$ particles the factor is $2^N$, and the entropy goes up by $k_\mathrm{B} \ln 2^N = N k_\mathrm{B} \ln 2$. In one mole $N$ is the Avogadro number, so with the gas constant $R = \const[4]{R}$ the entropy goes up by
 $$ \Delta S = R \ln 2 = \qty{5.76}{J/(mol K)}. $$
 The factor is a number with $1.8\times10^{23}$ digits. The entropy is a number that fits on a label.
+:::
+
+The number $2^N$ counts every arrangement, also those with nearly all of the gas in one flask. Is this still the entropy of a gas that fills both flasks evenly? Count only the even split. There are $N + 1$ splits, from no particle in the left flask to all $N$, and none of them has more ways than the even one. So the even split has at least one part in $N + 1$ of all arrangements. The logarithm turns this division into a subtraction, and $\ln W$ gets smaller by at most $\ln (N + 1)$. For one mole this is 55, and $\ln 2^N$ is $4.2\times10^{23}$. No measurement can see the difference. The split with the most ways gives the entropy, and all the others together add nothing that counts.
+
+::: lean mod:why-boltzmann
+**A computer checked this.** Lean counted the arrangements of an even number $N$ of particles in two equal halves. It checked that no split has more ways than the even one, and that the entropy of the even split by itself is below the entropy of all arrangements by at most $k_\mathrm{B}\ln(N + 1)$. The rule $S = k_\mathrm{B}\ln W$ went in as it is. That it gives the entropy which a thermometer finds is not a part of the proof.
 :::
 
 In @sec:why-narrow-peak a system goes from few ways to many, and with a large number of particles it does not come back. In the new words this is a law.

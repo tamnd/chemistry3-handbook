@@ -22,7 +22,7 @@ What does an arrow that stays do here? Suppose that the matrix turns a mixture i
 
 ## Three directions {#sec:eig-chain}
 
-::: derivation der:eig-chain (The chain without an integral) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:eig-chain (The chain without an integral)
 We look for three arrows that stay. The matrix has many zeros, so we can ask the chemistry.
 
 *Step 1. Only C.* The third column is zero. So (0, 0, 1) stays with the eigenvalue 0. A flask full of C is at rest.
@@ -46,6 +46,10 @@ $$ [\mathrm{B}] = [\mathrm{A}]_0\,\frac{k_1}{k_1 - k_2}\left(\mathrm{e}^{-k_2t} 
 
 Compare this with @eq:req-chain. There the bracket and the fraction are both turned round, so it is the same formula. The time of the top is the same too. And we get C with no more work, from the last line:
 $$ [\mathrm{C}] = [\mathrm{A}]_0\left(1 - \frac{k_1}{k_1 - k_2}\,\mathrm{e}^{-k_2t} + \frac{k_2}{k_1 - k_2}\,\mathrm{e}^{-k_1t}\right). $$ {#eq:eig-chain-c}
+
+::: lean der:eig-chain
+**A computer checked this.** Lean checked that this matrix has no eigenvalue except 0, $-k_1$ and $-k_2$. It also checked that the amounts of A, B and C can follow no other curves than the three parts give, which are @eq:eig-chain-b and @eq:eig-chain-c for B and C. These things went in as they are: only A is there at the start, both steps are of first order, neither of them runs back, and the two constants are different.
+:::
 
 The eigenvalues are the rate constants with a minus sign, and a zero for the end. You can see them in the table before you calculate: they are the three numbers on the diagonal. This is so because nothing in this chain comes back, and all numbers above the diagonal are zero.
 

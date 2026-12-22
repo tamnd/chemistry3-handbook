@@ -4,8 +4,8 @@
 # The formal source: the commit of chemistry3-lean that lean/book.json comes from.
 # lean/book.json is the asset book.json of the release lean_tag of chemistry3-lean.
 lean_repo: tamnd/chemistry3-lean
-lean_commit: 5d0ebd83d92a1fe4335f1800ef2b9a444111af40   # main of chemistry3-lean at the tag below
-lean_tag: v0.3.2                 # the tag of chemistry3-lean at that commit
+lean_commit: 037dc2a5162ba1202b46758c780c36d999b15164   # main of chemistry3-lean at the tag below
+lean_tag: v0.3.3                 # the tag of chemistry3-lean at that commit
 mathlib_tag: v4.36.0             # commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the lake-manifest of chemistry3-lean
 physlib_commit: 7d983883c51c3b2519026b9fff4a1d9d6bc44ad2   # Physlib tag v4.36.0, from the lake-manifest of chemistry3-lean
 lean_toolchain: leanprover/lean4:v4.36.0

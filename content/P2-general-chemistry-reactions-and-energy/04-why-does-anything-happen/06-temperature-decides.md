@@ -21,10 +21,14 @@ Many people think that heating helps each reaction to go further. The third case
 
 ## Where the answer turns {#sec:why-turning-point}
 
-::: derivation der:why-turning-temperature (The turning temperature) {lean="none: solves a linear equation"}
+::: derivation der:why-turning-temperature (The turning temperature)
 Assume that $\Delta H$ and $\Delta S$ do not change with the temperature. The answer turns where $\Delta G$ is zero, so
 $$ 0 = \Delta H - T\,\Delta S, \qquad T = \frac{\Delta H}{\Delta S}. $$ {#eq:why-turning-temperature}
 If $\Delta H$ and $\Delta S$ have the same sign, this temperature is positive, and the line crosses zero there. If the signs differ, the formula gives a negative number. No such temperature exists in kelvin, and the answer never turns.
+:::
+
+::: lean der:why-turning-temperature
+**A computer checked this.** Lean checked that $\Delta G$ is zero at $\Delta H/\Delta S$ and at no other temperature. If the entropy goes up, $\Delta G$ is negative above this temperature and nowhere else. If the entropy goes down, $\Delta G$ is negative below it and nowhere else. If the signs of $\Delta H$ and $\Delta S$ differ, $\Delta G$ keeps its sign at every temperature above 0 K. That $\Delta H$ and $\Delta S$ stay the same when the temperature changes went in as it is.
 :::
 
 You know one such temperature. For ice it is $6007/21.99 = 273.2$ K, the melting point. Now take the limestone.

@@ -18,7 +18,7 @@ Now the string. When both pendulums are out by the same amount, it does nothing.
 $$ \frac{\mathrm{d}^2 x_1}{\mathrm{d}t^2} = -\omega_0^2\,x_1 - \kappa\,(x_1 - x_2), \qquad \frac{\mathrm{d}^2 x_2}{\mathrm{d}t^2} = -\omega_0^2\,x_2 - \kappa\,(x_2 - x_1). $$ {#eq:eig-pendulums}
 Neither equation can be solved by itself, because each contains the other pendulum. The number $\kappa$ (kappa) says how strongly the string couples them.
 
-::: derivation der:eig-pendulums (The sum and the difference do not mix) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:eig-pendulums (The sum and the difference do not mix)
 *Add* the two equations. The parts with $\kappa$ cancel:
 $$ \frac{\mathrm{d}^2 (x_1 + x_2)}{\mathrm{d}t^2} = -\omega_0^2\,(x_1 + x_2). $$
 *Subtract* the second from the first. Now the parts with $\kappa$ add up:
@@ -56,7 +56,7 @@ No pendulum decides anything here. Two steady swings with nearly equal times dri
 
 Now put the string away and take a molecule. In carbon dioxide each C-O bond is a spring with the same stiffness $k$. Let $s_1$ and $s_2$ say how much longer than normal the two bonds are. A stretched first bond pulls its oxygen inwards. It pulls the carbon too, and the carbon is an end of the *other* bond. This is the string between the two pendulums, and @fig:eig-co2-table will show it as a number.
 
-::: derivation der:eig-co2 (The two stretches of a chain of three atoms) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:eig-co2 (The two stretches of a chain of three atoms)
 Let the atoms sit on a line and count to the right as plus. An acceleration is a force divided by a mass.
 
 *Step 1. The atoms.* The left oxygen feels only the first bond: $+k s_1/m_\mathrm{O}$. The right oxygen feels only the second: $-k s_2/m_\mathrm{O}$. The carbon feels both: $(k s_2 - k s_1)/m_\mathrm{C}$.
@@ -76,6 +76,10 @@ $$ \omega_\mathrm{s}^2 = \frac{k}{m_\mathrm{O}}, \qquad \omega_\mathrm{a}^2 = k\
 
 ::: figure fig:eig-co2-table {fig=f1-09-co2-table width=1}
 Where the four numbers of the matrix come from. The number beside the diagonal has only the mass of the carbon in it, because the carbon is what the two bonds share.
+:::
+
+::: lean der:eig-co2
+**A computer checked this.** Lean checked that the sum and the difference of $s_1$ and $s_2$ are two steady swings, with the squares in @eq:eig-co2-modes. For the two pendulums it checked the same. It also checked the whole curve of each pendulum after the first one was pulled out and both started from rest. The model went in as it is: each pull is proportional to a stretch, the three atoms stay on one line, and nothing slows them down. A real bond is only nearly such a spring.
 :::
 
 Read the result in @fig:eig-co2-modes. When both bonds get longer together, the carbon is pulled to both sides alike and stays where it is. Only the oxygens move, so only their mass is in the formula. This is the *symmetric* stretch. When one bond gets longer and the other shorter, the carbon goes to and fro between the oxygens. It feels two springs at the same time, and the motion is faster. This is the *antisymmetric* stretch.
