@@ -38,4 +38,4 @@ The guide for schools of the National Institute for Occupational Safety and Heal
 2. Your class makes 5 g of a substance that nobody needs, to learn how it is made. Is that a waste? How could the class learn the same with less?
 3. Who should pay for the waste of a product: the one who makes it, the one who buys it, or the town?
 
-And one thing to show, with a glass of water and a drop of food colour. Let the drop fall and stir, and ask a friend: "Is it still there?" Then ask: "How much of it?" Listen for the answer that is about the colour, and for the one that is about the amount.
+And one thing to show, with a glass of water and a drop of food colour. Let the drop fall, stir, and ask a friend whether it is still there. Then ask how much of it is there. Which answer was about the colour, and which was about the amount? Pour the water away afterwards, and do not drink it.
