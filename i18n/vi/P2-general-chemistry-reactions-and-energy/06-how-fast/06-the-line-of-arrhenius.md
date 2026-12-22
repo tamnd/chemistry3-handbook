@@ -118,4 +118,4 @@ Một phản ứng nhanh lên bao nhiêu lần từ 25 đến 35 °C, theo phư�
 4. Một phản ứng toả nhiều nhiệt. Điều này cho bạn biết gì về tốc độ của nó?
 :::
 
-Có một điều trong mục này hẳn làm bạn thấy vướng. Ta vẽ một ngọn đồi cho $\ce{N2O5}$ và nói rằng một phân tử phải leo qua nó. Nhưng phương trình phản ứng có hai phân tử ở vế trái, còn định luật tốc độ thì nói là một. Ai đúng?
+Có một điều trong mục này hẳn làm bạn thấy vướng. Ta vẽ một ngọn đồi cho $\ce{N2O5}$ và nói rằng một phân tử phải leo qua nó. Nhưng phương trình hoá học có hai phân tử ở vế trái, còn phương trình tốc độ phản ứng thì nói là một. Ai đúng?

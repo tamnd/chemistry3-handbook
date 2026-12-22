@@ -21,9 +21,9 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 - **Wear:** everybody at the table, the adult too, wears safety glasses and gloves the whole time, and an old shirt. A person with an allergy to iodine does not do this lab and does not sit at its table, and this holds for the adult too.
 - **Work:** on a tray near an open window. The tincture is about half alcohol, so no flame and no smoking in the room. Close its bottle after each use. All glasses stay open.
 - **Never mix.** The tincture and the peroxide never meet ammonia, bleach or any other cleaning product. Use peroxide of 3 percent and no stronger.
-- **Not for food.** Cups, spoons and syringes of this lab do not go back to the kitchen. Nobody drinks a mixture. Nobody eats the tablet.
+- **Not for food.** Cups, jars, spoons, syringes and the thermometer of this lab do not go back to the kitchen. Nobody drinks a mixture. Nobody eats the tablet.
 - **A spill:** pour vitamin C stock on it until the colour is gone, then wipe it with a wet cloth. The same liquid takes a stain off the skin.
-- **Throw away:** pour the liquid of all glasses into one open jar. Add vitamin C stock until the liquid has no blue or brown. Pour it into the sink at once, with much water. It can turn blue again if it stands, because peroxide is left.
+- **Throw away:** pour the liquid of all glasses and the rest of the I stock into one open jar. Add vitamin C stock until the liquid has no blue or brown. Pour it into the sink at once, with much water. It can turn blue again if it stands, because peroxide is left. Put the closed bottles of tincture and peroxide away where no child can reach them.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______

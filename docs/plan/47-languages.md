@@ -48,6 +48,25 @@ Terms that need care from the first day, because everyday Vietnamese or an older
 
    The reason is Decision 1166/QĐ-TTg of 29 June 2026, which joins 113, 114 and 115 into the one number 113 in two stages, up to 2027 and from 2027 to 2028. The text of the decision was not read. Two government pages that report it were read on 23 December 2026. [Nghệ An province](https://www.nghean.gov.vn/thong-tin-chi-dao-dieu-hanh/trien-khai-de-an-cua-chinh-phu-ve-tich-hop-cac-so-dich-vu-khan-cap-113-114-115-va-to-chuc-he-tho-1031920) (9 July 2026) says that until the law is changed, a call to 113, 114 or 115 is passed on to 113. [The government's page for Ho Chi Minh City](https://tphcm.chinhphu.vn/trien-khai-tich-hop-cac-so-khan-cap-113-114-115-thanh-tong-dai-dung-chung-113-101261104144918941.htm) (4 November 2026) says that people may still use all three numbers during the change. Neither page gives a day on which 115 stops. The number is looked at again before each release of a Vietnamese book, and when 115 stops, 113 takes its place in all safety boxes in one PR.
 
+## What was hard in the first Vietnamese chapter
+
+"How Fast?" (P2, Chapter 6) was the first chapter to get its whole Vietnamese text. The writer of the next one can save time with this list.
+
+| Where | What went wrong | What to do |
+| --- | --- | --- |
+| "slope" and "step" | The labels of the figures and the text had two words for each | độ dốc for a slope; giai đoạn for a step of a mechanism, bước for a step of a recipe |
+| "half-life" | chu kì bán rã belongs to radioactive decay | chu kì bán huỷ for a reaction |
+| "rate law" | định luật tốc độ is a word for word translation, and "chu kỳ" is not the spelling of the school programme | phương trình tốc độ phản ứng and chu kì, as in GDPT 2018 |
+| "a constant part", "the same part" | cùng một phần can mean the same piece | cùng một tỉ lệ |
+| "order zero" in a yes or no question | "có hợp với bậc không?" asks if it fits the order | "có phù hợp với bậc 0 không?" |
+| "meetings that count", "expect", "on the way" | Word for word, chờ đợi and dọc đường sound translated | có tác dụng; "theo bạn, ..."; trong lúc phản ứng chạy |
+| Numbers in display equations | `chb` compares them with the English, so a bare 2.30 keeps its point | Write the number with `\qty{2.30}{}` in both languages |
+| Labels of figures | A Vietnamese label is often longer and runs out of its panel, and no check sees it | Look at each figure as an image, and shorten the label |
+| Older names | They were missing at first use, also in a safety box, where the bottle at home has the old name | Go through the first use of each substance at the end |
+| Emergency numbers | 113, 114 and 115 are being joined into 113 since 2026, and 115 is still in use | Copy the line of rule 7 above: 115 first, then 113 |
+
+It helped to translate the labels and the two labs first, and to read each section a second time beside the English on another day or by another reader. That reading found no wrong number. It found nearly fifty sentences that were right and still sounded translated.
+
 ## Later languages
 
 The structure allows more languages. A new one needs a glossary, a person who knows chemistry in that language, and the author's decision. None is planned before v2.0.0.
