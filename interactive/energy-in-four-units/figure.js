@@ -23,7 +23,7 @@ chbFigure("energy-in-four-units", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", x = X0 + K * LENGTH / v.lam, b = X0 + K * BOND, k, d = "";
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
-      out += line(b, 26, b, 176, "#8A9299", 1.2, true) + word(b, 18, vi ? "đứt Cl–Cl" : "Cl–Cl breaks");
+      out += line(b, 26, b, 176, "#8A9299", 1.2, true) + word(b, 18, vi ? "đứt Cl-Cl" : "Cl-Cl breaks");
       out += line(x, 30, x, 172, WHOLE, 2.5);
       out += scale(50, "kJ/mol", NUMBER, [0, 100, 200, 300, 400, 500].map(function (n) { return [n, n]; }));
       out += scale(102, "eV", NUMBER, [0, 1, 2, 3, 4, 5].map(function (n) { return [n * EV, n]; }));
