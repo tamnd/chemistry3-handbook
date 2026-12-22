@@ -454,6 +454,13 @@
   prerequisites: [intermolecular-force]
 
 # P2 General Chemistry: Reactions and Energy
+- id: extent-of-reaction
+  term:
+    en: extent of reaction
+  forms:
+    en: [extent, extents]
+  home: P2/01-what-does-an-equation-promise/04-one-number-runs-it
+  prerequisites: [chemical-equation, amount-of-substance]
 - id: solution
   term:
     en: solution
