@@ -1,0 +1,1 @@
+- Fixed: The number of a report in the works cited of F4 has a hyphen and no dash.
