@@ -203,7 +203,7 @@ The name says that the solid has two kinds of iron, iron(II) and iron(III). It d
 :::
 
 ::: answer exr:sal-balance-error
-Between 6.75 and 7.16 for the large sample, and between 4.9 and 8.9 for the small one. Only the large one decides.
+Between 6.75 and 7.16 for the large sample, and between 5.1 and 9.3 for the small one. Only the large one decides.
 :::
 
 ::: solution exr:sal-balance-error
@@ -213,7 +213,7 @@ For magnesium sulfate the last factor is $120.361/18.015 = 6.681$.
 
 At worst one mass is read too high and the other too low. The count is largest for 2.01 g and 0.97 g: $1.04/0.97 \times 6.681 = 7.16$. It is smallest for 1.99 g and 0.99 g: $1.00/0.99 \times 6.681 = 6.75$. The only whole number between them is 7.
 
-For the small sample the ends are 0.21 g with 0.09 g, which gives 8.9, and 0.19 g with 0.11 g, which gives 4.9. Now 5, 6, 7 and 8 all fit. The error of the balance is the same, but the mass is ten times smaller. Take more salt or a better balance.
+For the small sample the ends are 0.210 g with 0.088 g, which gives 9.3, and 0.190 g with 0.108 g, which gives 5.1. Now 6, 7, 8 and 9 all fit. The error of the balance is the same, but the mass is ten times smaller. Take more salt or a better balance.
 :::
 
 ## Longer ones

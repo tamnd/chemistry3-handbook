@@ -75,7 +75,7 @@ Real numbers are less smooth. In one study, samples of about 40 mg lost 51.4 per
 The share of water for four counts, and the measured loss of Epsom salt as a band. One count lies in the band. In the moving figure you choose a count and drive the molecules out one by one.
 :::
 
-The water did not leave all at once in that study. Six of the seven molecules went first, and the last one needed more than 200 °C. The data lab of this chapter gives you the curve.
+The water did not leave all at once in that study. Six of the seven molecules went first, and the last one needed more than 200 °C. In @lab:sal-epsom you get the curve.
 
 ::: pitfall
 A loss of mass is a loss of water only if nothing else leaves. Baking soda gets lighter in the heat too. It is no hydrate: it loses water *and* carbon dioxide, and a new salt stays behind.
