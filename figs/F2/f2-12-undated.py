@@ -5,7 +5,7 @@ from _f2_12 import ASK, OK, said, title
 from chb.figlib import FULL, figure, tint
 
 ROWS = [("no dates", "a date", "puts the batches in order"), ("the amount not always there", "a mass with its unit", "can be laid beside the limit"),
-        ("nobody read them regularly", "a second name below", "makes somebody ask")]
+        ("leaders did not always read", "a second name below", "makes somebody ask")]
 HIGH = 0.85 + 0.72 * len(ROWS)
 
 
