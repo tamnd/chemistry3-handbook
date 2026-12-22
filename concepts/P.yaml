@@ -8,7 +8,7 @@
 - id: law-of-multiple-proportions
   term:
     en: law of multiple proportions
-  home: P1/01-who-has-seen-an-atom
+  home: P1/01-who-has-seen-an-atom/01-whole-numbers-of-something
   prerequisites: [element, compound]
 - id: amount-of-substance
   term:
