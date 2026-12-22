@@ -83,11 +83,11 @@ Read the shifts at the scale: P 2 mm, R 4 mm, Q 8 mm. With the same charge and t
 :::
 
 ::: answer exr:ray-bits-fall
-Some electrons go from the balloon to the paper. Then the paper has a minus charge too, and the balloon pushes it away.
+Some of the minus goes from the balloon to the paper. Then the paper has a minus charge too, and the balloon pushes it away.
 :::
 
 ::: solution exr:ray-bits-fall
-At first the paper is neutral, and the balloon pulls it, because the near plus counts more than the far minus. While the two touch, some electrons go over. After that the bit is no longer neutral. It has a minus, the balloon has a minus, and equal charges push each other away. A bit that only fell would drop straight down. A bit that flies off was pushed.
+At first the paper is neutral, and the balloon pulls it, because the near plus counts more than the far minus. While the two touch, some of the minus goes over. After that the bit is no longer neutral. It has a minus, the balloon has a minus, and equal charges push each other away. A bit that only fell would drop straight down. A bit that flies off was pushed.
 :::
 
 ::: answer exr:ray-iron-share
@@ -103,7 +103,7 @@ The sentence fits the fact that the ray comes out of the metal. It is hard to fi
 :::
 
 ::: solution exr:ray-metal-changed
-If a metal could turn into electrons, one atom of iron would give about 102,000 of them, all with a minus. But iron is neutral. Where would the large plus go? Also, iron, platinum and aluminium would all have to turn into the same thing. It is easier to say that the electrons were there before. Experiments that can decide: weigh the cathode before and after, and look whether electrons come out of a metal with no strong voltage. They do. A red-hot metal sends them out, and radium does it with no help [@thomson1906].
+If a metal could turn into electrons, one atom of iron would give about 102,000 of them, all with a minus. But iron is neutral. Where would the large plus go? Also, iron, platinum and aluminium would all have to turn into the same thing. It is easier to say that the electrons were there before. An experiment that can decide: look whether electrons come out of a metal with no strong voltage. They do. A red-hot metal sends them out, and radium does it with no help [@thomson1906].
 :::
 
 ::: answer exr:ray-five-voltages
@@ -131,7 +131,7 @@ In A the ray starts at the plus plate. But the shadow lies on the side away from
 :::
 
 ::: answer exr:ray-your-electrons
-About 18 g, less than a slice of bread.
+About 18 g. That is nearest to a slice of bread, about half of one.
 :::
 
 ::: solution exr:ray-your-electrons

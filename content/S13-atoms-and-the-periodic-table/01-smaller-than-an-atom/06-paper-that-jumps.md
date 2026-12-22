@@ -12,7 +12,7 @@ Write your prediction before you start. With 40 rubs the balloon lifts twice as 
 
 ::: lab lab:ray-paper-jumps (Does more rubbing pull more paper?) {kind=home kit=kitchen,models,pharmacy adult=true materials="balloon 3 pieces, safety-glasses 2 pieces, water"}
 
-You do this with an adult. The adult blows up the balloon, ties it, and lets the air out at the end. It takes about 40 minutes. A dry day in winter is best. Read the safety box to its end first.
+You do this with an adult. The adult blows up the balloon, ties it, and lets the air out at the end. It takes about one hour. A dry day in winter is best. Read the safety box to its end first.
 
 ::: safety
 
@@ -35,11 +35,11 @@ You do this with an adult. The adult blows up the balloon, ties it, and lets the
 - Two piles of books, 15 cm apart, as a gate for the size.
 - One sheet of thin dry paper, a flat tray and a ruler.
 - A dry cloth of wool, or dry hair. A damp cloth and a dry towel.
-- A soft felt pen. The scissors for the end stay with the adult.
+- A strip of card with a mark at 3 cm. A soft felt pen. The scissors for the end stay with the adult.
 - Safety glasses for everybody at the table.
 
 ::: figure fig:ray-lab-paper {fig=s13-01-lab-paper-jumps width=0.85}
-The balloon stays 3 cm over the tray for five seconds. A strip of card with a mark at 3 cm helps you to keep the height. You count the bits that hang on the balloon.
+The balloon stays 3 cm over the tray for five seconds. The strip of card helps you to keep the height. You count the bits that hang on the balloon.
 :::
 
 **Get ready.**
@@ -51,7 +51,7 @@ The balloon stays 3 cm over the tray for five seconds. A strip of card with a ma
 
 **Measure.**
 
-1. **Zero rubs.** Wipe the balloon with the damp cloth, and pat it dry. Wait two minutes. Hold the marked side 3 cm over the bits for five seconds. It should lift none. If it lifts some, wipe it again.
+1. **Zero rubs.** Wipe the balloon with the damp cloth, and pat it dry. Wait two minutes. Hold the marked side 3 cm over the bits for five seconds, and count. Do this three times. It should lift none. If it lifts some, wipe it again.
 2. **Five rubs.** Rub the marked side five times on the wool, or on the hair on top of your head. Never rub beside an ear or in front of the face, because the balloon can burst there. Always rub in one direction, and always with the same light push.
 3. Hold it 3 cm over the bits for five seconds. Count the bits that hang on it, and write down the number.
 4. Take the bits off, and spread all 40 again. Wipe the balloon as in step 1.
