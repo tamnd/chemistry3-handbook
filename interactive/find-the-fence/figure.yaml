@@ -21,8 +21,8 @@ readout:
     digits: 1
 say:
   small:
-    en: "The price grows only a little here. Look for a larger step."
-    vi: "Ở đây giá chỉ tăng ít. Hãy tìm một bước lớn hơn."
+    en: "This is an ordinary step. Look for a larger one."
+    vi: "Đây là một bước tăng bình thường. Hãy tìm một bước lớn hơn."
   other:
     en: "This is a step, but the list has a larger one. Go on."
     vi: "Đây là một bước tăng, nhưng trong dãy còn bước lớn hơn. Hãy tìm tiếp."
