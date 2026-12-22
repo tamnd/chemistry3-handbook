@@ -73,6 +73,12 @@ Where to read. The edge of the seal that touches the water counts, here at 10 mL
 
 $$ s^2 = s_\mathrm{h}^2 + s_\mathrm{b}^2. $$ {#eq:sca-hand-and-scale}
 
+@fig:sca-lab-three-views has the three together.
+
+::: figure fig:sca-lab-three-views {fig=f3-03-lab-three-views width=1}
+Three views of the scatter of the fills. A drop of 0.05 g has about $1.7\times10^{21}$ molecules. With a hand that scatters by 0.10 g and a scale that scatters by 0.03 g, the display scatters by 0.104 g, so nearly all of it comes from the hand. The numbers are examples and not results.
+:::
+
 ## The analysis
 
 We foretell a mean near 10.0 g and an $s$ between 0.05 and 0.15 g. The second number is a guess from marks that are 0.2 mL apart. If you find 0.3 g, your number counts and our guess was wrong.

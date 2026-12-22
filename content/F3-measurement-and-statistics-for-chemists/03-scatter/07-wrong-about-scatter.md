@@ -23,7 +23,11 @@ It may be. The 1000 results do not say. They say that 1000 more, taken in the sa
 ::: misconception mis:sca-mean-is-enough (A mean without its scatter is half a result)
 Brand A of a tablet has 500 mg of the active substance on the average, and so has brand B. Are they equally good?
 
-You cannot tell. In A all tablets may have between 495 and 505 mg, and in B every second one may have 300 mg and the others 700. The mean says where the crowd stands. How wide it is needs a second number, and how well the mean is known needs the number of tablets (@sec:a-typical-distance and @sec:the-mean-of-many).
+You cannot tell. In A all tablets may have between 495 and 505 mg, and in B every second one may have 300 mg and the others 700. The mean says where the crowd stands. How wide it is needs a second number, and how well the mean is known needs the number of tablets (@sec:a-typical-distance and @sec:the-mean-of-many). @fig:sca-two-brands has ten tablets of each.
+:::
+
+::: figure fig:sca-two-brands {fig=f3-03-two-brands width=0.85}
+Ten tablets of brand A and ten of brand B. The mean of both is 500 mg. The numbers are made up for this drawing.
 :::
 
 ::: misconception mis:sca-small-sample (A small sample does not look like the whole)

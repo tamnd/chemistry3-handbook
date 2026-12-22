@@ -24,7 +24,11 @@ $$ s_\mathrm{sum}^2 = s_1^2 + s_2^2. $$ {#eq:sca-squares-add}
 Why the product drops out. Each reading is a little too high or a little too low, so there are four cases. In two of them the product of the errors is positive, and in two it is negative. When the readings do not depend on each other, all four are equally likely.
 :::
 
-This is the reason for the squares in the standard deviation. Two scatters of 3 g and 4 g give a sum with a scatter of $\sqrt{3^2 + 4^2} = 5$ g, and not of 7 g. Errors that do not know of each other often cancel in part. Chapter 6 makes a whole method out of this line.
+This is the reason for the squares in the standard deviation. Two scatters of 3 g and 4 g give a sum with a scatter of $\sqrt{3^2 + 4^2} = 5$ g, and not of 7 g. Errors that do not know of each other often cancel in part, and @fig:sca-square-corner draws them as two sides of a square corner. Chapter 6 makes a whole method out of this line.
+
+::: figure fig:sca-square-corner {fig=f3-03-square-corner width=0.85}
+Two ways to put scatters of 3 g and 4 g together. End to end they give 7 g, and this is right only if the two errors always go the same way. At a right angle they give 5 g, by the law of Pythagoras, and this is right if neither error knows of the other.
+:::
 
 Look at step 4 again, because the result depends on it. If a high first reading makes a high second reading more likely, the product does not average to zero, and the rule is wrong.
 

@@ -1,0 +1,1 @@
+- Added: F3 Chapter 3, seven more figures: ten groups of three, pairs that agree, the square corner of two scatters, eighty coins taken in two ways, how rare a far result is, two brands of a tablet, and the three views of the syringe lab.
