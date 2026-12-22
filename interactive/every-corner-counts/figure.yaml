@@ -1,0 +1,48 @@
+# F4, chapter 5. Caffeine, 24 atoms. The reader leaves out the letters in two steps and can bring the hidden atoms back in
+# a pale colour. The still picture is figs/F4/f4-05-six-ways.py.
+inputs:
+  - key: s
+    label: {en: "Steps done", vi: "Số bước đã làm"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: g
+    label: {en: "Show the hidden atoms (0 no, 1 yes)", vi: "Hiện các nguyên tử bị ẩn (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: atoms
+    label: {en: "Atoms in the molecule", vi: "Số nguyên tử trong phân tử"}
+    digits: 0
+  - key: letters
+    label: {en: "Atoms with a letter", vi: "Số nguyên tử có chữ"}
+    digits: 0
+  - key: hidden
+    label: {en: "Atoms without a letter", vi: "Số nguyên tử không có chữ"}
+    digits: 0
+say:
+  all:
+    en: "Each of the {atoms} atoms has its letter. Do the first step: leave out the hydrogens on carbon."
+    vi: "Mỗi nguyên tử trong {atoms} nguyên tử đều có chữ. Hãy làm bước một: bỏ các hydro gắn với carbon."
+  carbons:
+    en: "Now {letters} letters are left, and {hidden} hydrogens are hidden. Do the second step: leave out the letters C."
+    vi: "Còn lại {letters} chữ, và {hidden} hydro bị ẩn. Hãy làm bước hai: bỏ các chữ C."
+  bare:
+    en: "This is the skeleton, with {letters} letters. The other {hidden} atoms are still in the molecule."
+    vi: "Đây là khung phân tử, với {letters} chữ. {hidden} nguyên tử kia vẫn ở trong phân tử."
+  ghost:
+    en: "The {hidden} pale atoms have no letter in the drawing, and you can put back every one of them."
+    vi: "{hidden} nguyên tử mờ không có chữ trong hình vẽ, và bạn có thể điền lại từng nguyên tử."
+# By hand: caffeine is C8H10N4O2, so 24 atoms; 24 - 10 = 14 letters; 14 - 8 = 6.
+checks:
+  - in: {s: 0, g: 0}
+    out: {atoms: 24, letters: 24, hidden: 0, say: all}
+  - in: {s: 1, g: 0}
+    out: {atoms: 24, letters: 14, hidden: 10, say: carbons}
+  - in: {s: 2, g: 0}
+    out: {atoms: 24, letters: 6, hidden: 18, say: bare}
+  - in: {s: 2, g: 1}
+    out: {atoms: 24, letters: 6, hidden: 18, say: ghost}

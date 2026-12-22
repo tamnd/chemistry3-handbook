@@ -1,0 +1,16 @@
+id: methyl-anion
+name: methyl anion
+formula: CH3
+charge: -1
+smiles: "[CH3-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0, 0]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [0, 0, 0]
+    - [-0.115, -0.196, -1.059]
+    - [0.199, -0.816, 0.683]
+    - [-0.084, 1.012, 0.376]
