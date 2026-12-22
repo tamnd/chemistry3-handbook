@@ -18,7 +18,7 @@ What goes on in the glass during these two minutes? Take a vote, with yourself i
 2. The blue forms from the first second. It is too weak to see at the start.
 3. A reaction runs from the first second, and something undoes its work.
 
-Your eyes cannot decide. The glass looks the same in all three cases. To decide, you have to ask how fast a reaction goes, and answer with a number. This chapter shows how to get this number, how it depends on what you pour in, and what it says about the molecules. At the end you can say in which second a new glass turns blue, before you mix it.
+Your eyes cannot decide. The glass looks the same in all three cases. To decide, you have to ask how fast a reaction goes, and answer with a number. This chapter shows how to get this number, how it depends on what you pour in, and what it says about the molecules. At the end you can say when a new glass will turn blue, before you mix it, and how far you may be off.
 
 ## Goals
 
@@ -26,7 +26,8 @@ After this chapter you can:
 
 - read the rate of a reaction from a table and from a graph, with its unit;
 - say what the wait of the clock measures, and compute a rate from one time;
-- find the order of a reaction from measured times, and say how sure you are.
+- find the order of a reaction from measured times, and say how sure you are;
+- foretell the time of a clock that nobody has mixed yet.
 
 ## Are you ready?
 
@@ -39,4 +40,4 @@ The answers are \qty{0.0080}{mol/L}; $-1.5$; $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}
 
 ## Predict
 
-Write down your answers to these two questions before you read on, each with a reason. You mix the glass again with twice the vitamin C. Is the wait half as long, the same, or twice as long? Then you go back to the first recipe and take twice the iodine. Is the wait the same, half as long, or a quarter? Keep the paper. This chapter answers both with measured times.
+Write down your answers to these two questions before you read on, each with a reason. You mix the glass again with twice the vitamin C. Is the wait half as long, the same, or twice as long? Then you go back to the first recipe and take twice the iodine. Is the wait the same, half as long, or a quarter? @sec:how-an-order-is-found answers both with measured times.
