@@ -50,7 +50,7 @@ Gas: $3 \times \qty{0.01984}{mol} \times \qty{44.009}{g/mol} = \qty{2.62}{g}$.
 Acid that is left: $(\qty{0.02602}{mol} - \qty{0.01984}{mol}) \times \qty{192.123}{g/mol} = \qty{1.19}{g}$.
 :::
 
-Look at what decided. The masses were equal. The soda even had more than twice as many moles as the acid, and it ran out all the same, because the reaction takes three of it at a time. The [[limiting reagent>]] is the one with the smallest $n_{\mathrm{J},0}/|\nu_\mathrm{J}|$, and not the one with the smallest mass or the smallest amount. @fig:eqp-xi-max shows it as two lines that go down.
+Look at what decided. The masses were equal. The soda even had more than twice as many moles as the acid, and it ran out all the same, because the reaction takes three of it at a time. The [[limiting-reagent>|limiting reagent]] is the one with the smallest $n_{\mathrm{J},0}/|\nu_\mathrm{J}|$, and not the one with the smallest mass or the smallest amount. @fig:eqp-xi-max shows it as two lines that go down.
 
 ::: figure fig:eqp-xi-max {fig=p2-01-xi-max width=1}
 Five grams of each powder. The soda starts higher and falls three times as steeply. It meets zero first and stops the reaction. The dotted parts would need amounts below zero.
