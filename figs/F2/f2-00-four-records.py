@@ -25,7 +25,7 @@ def records(c):
     left(c, 0.3, 7.15, "Acetone", size="normalsize")
     pictures(c, 0.3, 6.15, 0.55, ["GHS02", "GHS07"])
     left(c, 2.95, 7.15, "Danger", size="normalsize")
-    left(c, 2.95, 6.6, ["Highly flammable", "liquid and vapour.", "Causes serious", "eye irritation. ..."], step=0.42)
+    left(c, 2.95, 6.6, ["Highly flammable", "liquid and vapour.", "Causes serious", "eye irritation."], step=0.42)
     left(c, 7.1, 7.15, ["1   name, maker, date, number to call", "8   gloves: material, and time", r"9   flash point: $-18\,^\circ$C, closed cup", "16  what was changed, and when"], step=0.62)
     left(c, 0.3, 2.8, ["606-001-00-8   acetone   67-64-1", "GHS02, GHS07, Dgr", "H225, H319, H336", "EUH066"], step=0.62)
     left(c, 7.1, 2.8, [r"flash point $-18\,^\circ$C", "distant ignition possible", "attacks plastics", "gloves, safety glasses"], step=0.62)

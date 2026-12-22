@@ -41,7 +41,7 @@ A second milestone is on paper: the whole plan for making aspirin in a teaching 
 ## What you need
 
 - **School chemistry,** or the volumes P1 and P2 of this series: what a mole is, what a solution is, what an acid does. You do not need the whole of them, and each chapter names what it borrows.
-- **No calculus.** You multiply, you divide, and you work with percent.
+- **No calculus.** You multiply, you divide, and you work with percent. Now and then there is a square root. Here and there a derivation needs a logarithm, and there you can take its result as given.
 - **A kitchen table, a small scale and some things from the pharmacy.** @sec:f2-kit has the list, and the safety page that goes with it.
 - **An adult,** for the labs that say so. In this volume an adult is part of the equipment, and not a sign that you are small.
 
@@ -52,7 +52,7 @@ Not sure if you are ready? @sec:f2-are-you-ready has twelve short questions, and
 You should know who made what you read, above all in a book about safety. One author plans and leads this book. AI agents wrote most of the text, the figures and the programs, and other agents read each chapter and repaired it. Machines make mistakes with great calm, so nothing here rests on their word:
 
 - The hazard lines come from a list that was compared with the common list of the European Union in December 2026 (@sec:f2-records tells how to do that yourself).
-- The accidents are told from the reports of public offices. We leave out the names of the people who were hurt, and also how the dangerous thing was made.
+- The accidents are told from the reports of public offices and, in one case, from the papers of doctors. We leave out the names of the people who were hurt, and also how the dangerous thing was made.
 - A program draws each figure, and short programs checked the numbers that the text calculates.
 - The data come from papers and tables with their names. The files are in the repository of the book.
 - Each safety box, and each sentence on an emergency, was read once more by a reader who does only that.

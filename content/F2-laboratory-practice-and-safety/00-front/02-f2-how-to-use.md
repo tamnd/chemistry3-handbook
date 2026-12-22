@@ -12,24 +12,24 @@ The fourteen chapters stand in four parts: what you do before you start, amounts
 The fourteen chapters. An arc on the left joins a chapter to a later one that uses it. The columns on the right are three ways through the volume. A full dot is a chapter to read, and a ring means that its first two sections are enough.
 :::
 
-- **At home:** Chapters 1 and 2, the first two sections of Chapter 3, then 4, 5 and 7, the first two sections of Chapter 9, and 12, 13 and 14. That is about 350 pages. The home labs of Chapters 3, 6, 8 and 9 fit in where you like.
+- **At home:** Chapters 1 and 2, the first two sections of Chapter 3, then 4, 5 and 7, the first two sections of Chapter 9, and 12, 13 and 14. That is planned as about 350 pages. The home labs of Chapters 3, 6, 8 and 9 fit in where you like.
 - **The week before your first course:** Chapters 1 to 4, 12 and 14, and then the one technique of your first day. Chapter 12 speaks about a lab of Chapter 7, so look at its last pages too (@lab:cry-three-parts).
 - **You plan to supervise others:** Chapters 1, 3, 6, 11, 13 and 14. They tell most of the accidents in this book. They use a few words from the label, and @sec:nine-pictures and @sec:words-and-numbers have them.
 
-If you read the whole book, read it in its order. Chapter 1 comes first, and Chapters 2 and 3 come before any lab. After that the chain is looser: 4 before 5, 6 before 8, 7 before 10, and 12 before the milestone. Chapter 11, on work without air, can wait for a second reading.
+If you read the whole book, read it in its order. Chapter 1 comes first, and Chapters 2 and 3 come before the first lab with a cup on the table. After that the chain is looser: 4 before 5, 6 before 8, 7 before 10, and 12 before the milestone. Chapter 11, on work without air, can wait for a second reading.
 
 ## How a chapter goes
 
 1. **The opening.** A bench, a bottle or a page, and a question about it. Then a short test, "Are you ready?", and a prediction for you to write down. The chapter comes back to it.
 2. **The sections.** Each one has one new idea. It starts with something that happens, looks at the particles, and only then gives the rule. An example works the idea out. Then a few questions let you check yourself, with the answers at the end of the chapter.
-3. **The labs.** Most chapters have two or three, of different kinds.
+3. **The labs.** Most chapters have two to four, of different kinds.
 4. **The wrong ideas.** Ideas that feel right and lead you astray, with what speaks against each. If you find your own idea there, you are in good company.
 5. **The summary:** the sentences to keep, the rules with their reasons, and the signs.
 6. **The problems**, and then **the notes**: who found it, what is still argued about, and what to read next.
 
 ## Three views
 
-Much of chemistry is hard for one reason. The same event has three descriptions: what you see, what the particles do, and what the symbols say. A teacher jumps between them without a word, and this book says which one it is in. In a laboratory a fourth question comes on top: what could it do to me? A drop of acetone is a wet spot that gets smaller, it is molecules that leave for the air, and it is a vapour pressure of 24 kPa. It is also a vapour that creeps along the table to the hot plate. Whoever sees only the wet spot misses the fire.
+Much of chemistry is hard for one reason. The same event has three descriptions: what you see, what the particles do, and what the symbols say. A teacher jumps between them without a word, and this book says which one it is in. In a laboratory a fourth question comes on top: what could it do to me? A drop of acetone is a wet spot that gets smaller, it is molecules that leave for the air, and it is a vapour pressure of 24 kPa at 20 °C. It is also a vapour that creeps along the table to the hot plate. Whoever sees only the wet spot misses the fire.
 
 ## Three kinds of lab
 
@@ -60,14 +60,14 @@ The voice of the text tells you the same. "Weigh 10 g of salt" is an instruction
 
 ## Problems
 
-Each chapter has at least fifteen problems, on a ladder:
+Each chapter has about fifteen problems, on a ladder:
 
 - The check questions inside the sections take a minute each.
 - ★ uses one section.
 - ★★ needs a choice of method, or two sections together.
 - ★★★ needs an idea of your own.
 
-All of them have answers. The problems with one and two stars have a full solution at the end of the volume, and those with three stars have a hint. Some questions about safety have more than one good answer. If yours differs from ours, ask which of the two leaves less to luck.
+All of them have answers at the end of the volume. Those with one and two stars have a full solution. A problem with three stars has a hint first, and in most chapters the solution after it. So read only the hint, close the book and try again. Some questions about safety have more than one good answer. If yours differs from ours, ask which of the two leaves less to luck.
 
 ## Moving figures
 

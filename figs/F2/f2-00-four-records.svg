@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.75pt" height="237.67pt" viewBox="0 0 371.75 237.67">
 <!-- figure f2-00-four-records from figs/F2/f2-00-four-records.py, function records; fig:f2-four-records -->
-<metadata id="m3-figure">{"name": "f2-00-four-records", "source": "figs/F2/f2-00-four-records.py", "function": "records", "labels": ["fig:f2-four-records"], "sha256": "93a91549995468223d63a734b65223086a4d6c4f11951a3b21b4fabd542fb9e4", "kind": "drawing", "alt": "Four pieces of paper about acetone. A label with two pictures, the word Danger and three sentences: it speaks about this bottle. A data sheet with sections 1, 8 and 9: about this product. A line of the common list of the European Union with codes: about the pure substance. A card of ILO and WHO with short lines: about the pure substance, for people who work with it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-00-four-records", "source": "figs/F2/f2-00-four-records.py", "function": "records", "labels": ["fig:f2-four-records"], "sha256": "5fceed71cedbd0188f01fede4f487ad22dfe23e4568db81c450ab424692138cd", "kind": "drawing", "alt": "Four pieces of paper about acetone. A label with two pictures, the word Danger and three sentences: it speaks about this bottle. A data sheet with sections 1, 8 and 9: about this product. A line of the common list of the European Union with codes: about the pure substance. A card of ILO and WHO with short lines: about the pure substance, for people who work with it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -600,11 +600,6 @@
 <use xlink:href="#glyph-0-10" x="123.384" y="90.748"/>
 <use xlink:href="#glyph-0-19" x="127.897" y="90.748"/>
 <use xlink:href="#glyph-0-33" x="132.75" y="90.748"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-33" x="137.701" y="90.748"/>
-<use xlink:href="#glyph-0-33" x="139.671" y="90.748"/>
-<use xlink:href="#glyph-0-33" x="141.641" y="90.748"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="198.372" y="41.967"/>

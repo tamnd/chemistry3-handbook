@@ -3,19 +3,33 @@
 The amounts are the sums over the lab blocks of the chapters (_f2_00.py), rounded up, for one run of each lab. A thing that is used again
 counts once, with the largest number that one lab needs."""
 
+import glob
 import math
+import os
 
-from _f2_00 import materials
+from _f2_00 import CONTENT, materials
 
 from chb.figlib import FULL, figure, tint
 
 ROWS = [("salt", "table salt"), ("sugar", "sugar"), ("epsom-salt", "Epsom salt"), ("sand", "clean sand"), ("vegetable-oil", "vegetable oil"),
         ("food-colour", "food colour"), ("ice", "ice"), ("coffee-filter", "coffee filters, white"), ("gloves", "nitrile gloves"),
         ("paper-clips", "steel paper clips"), ("magnet", "large weak magnet"), ("coin", "coin"), ("syringe", "syringe, no needle"),
-        ("measuring-jug", "measuring jug"), ("pocket-scale", "pocket scale"), ("thermometer", "thermometer")]
-AGAIN = {"paper-clips", "magnet", "coin", "syringe", "measuring-jug", "pocket-scale", "thermometer"}
+        ("measuring-jug", "measuring jug"), ("pocket-scale", "pocket scale, 0.01 g"), ("kitchen-scale", "kitchen scale, 1 g"), ("thermometer", "thermometer")]
+AGAIN = {"paper-clips", "magnet", "coin", "syringe", "measuring-jug", "pocket-scale", "kitchen-scale", "thermometer"}
 REST = {"warm-water", "safety-glasses"}
 STUFF = materials()
+# Things that a lab lists under "You need" and not in the head of its block: {name: {chapter: a phrase of the chapter that shows it}}.
+MORE = {"kitchen-scale": {5: "| Kitchen scale | steps of 1 g", 6: "| Measuring jug, or a kitchen scale |", 8: "A kitchen scale or a jug with marks",
+                          13: "| Kitchen scale | steps of 1 g"},
+        "thermometer": {6: "| Kitchen thermometer with a display |"}, "measuring-jug": {5: "| Plastic jug for 500 mL or more |"}}
+for key, where in MORE.items():
+    for chapter, words in where.items():
+        text = ""
+        for path in glob.glob(os.path.join(CONTENT, f"{chapter:02d}-*", "*.md")):
+            with open(path, encoding="utf-8") as file:
+                text += file.read()
+        assert words in text, (key, chapter)
+        STUFF.setdefault(key, {}).setdefault(chapter, [(1.0, "piece")])
 assert set(STUFF) == REST | {key for key, _ in ROWS}, set(STUFF) ^ (REST | {key for key, _ in ROWS})
 
 
@@ -32,8 +46,8 @@ def total(key: str) -> str:
 TABLE = [(name, sorted(STUFF[key]), total(key)) for key, name in ROWS]
 assert dict((n, t) for n, _, t in TABLE)["clean sand"] == "60 g"
 
-ALT = ("A table of dots with sixteen things of the kit against the fourteen chapters, and the amount for all labs. Food colour, the measuring "
-       "jug and the pocket scale serve in the most chapters. Most dots stand under Chapter 7. Chapters 1, 2, 10, 11, 13 and 14 have few or none.")
+ALT = ("A table of dots with seventeen things of the kit against the fourteen chapters, and the amount for all labs. Food colour and the "
+       "measuring jug serve in the most chapters. Most dots stand under Chapter 7. Chapters 1, 2, 10, 11, 13 and 14 have few or none.")
 
 DX, DY = 0.5, 0.44
 

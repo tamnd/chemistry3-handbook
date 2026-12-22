@@ -10,7 +10,7 @@ Four places that speak about acetone, each with a part of what it says. Look at 
 
 | Where | Who writes it | Good for | What it can lack |
 | :------ | :---------- | :------------- | :---------------- |
-| the label | the supplier of this bottle | the first look, and the strength in the bottle | numbers, gloves, reasons |
+| the label | the supplier of this bottle | the first look, and the strength in the bottle | numbers, the kind of glove, reasons |
 | the safety data sheet | the same supplier | gloves, spills, storage, flash point | your room, your amount, and sometimes a value |
 | the common list | the European Union, for all suppliers | the least that a label there has to say | most substances, and hazards nobody has put in |
 | the safety card | the International Labour Organization and the World Health Organization | a short text for the person at the bench | the strength of your bottle, and many substances |
@@ -21,7 +21,7 @@ There is a fifth place, and it is a collection of the others. PubChem [@pubchem2
 
 ## When they do not agree
 
-**The bottle in your hand comes first.** Its label and its sheet speak about this product, from this maker, at this strength. A list speaks about the pure substance. Undiluted acetic acid burns the skin. With 10 to 25 percent in water it irritates, and with less it carries no sentence from the acid (@sec:lbl-strength). So a hazard line without a strength is only half a line.
+**The bottle in your hand comes first.** Its label and its sheet speak about this product, from this maker, at this strength. A list speaks about the substance, and only for some, such as acetic acid, does it say what holds at which strength. With 25 percent and more this acid burns the skin. From 10 percent up to there it irritates, and with less the label carries no sentence from the acid (@sec:lbl-strength). So a hazard line without a strength is only half a line.
 
 **Then look at the date.** Classes change when somebody learns more. A sheet has its date on the first page, and Section 16 says what was changed. A copy in a drawer does not change with it.
 
@@ -31,7 +31,7 @@ There is a fifth place, and it is a collection of the others. PubChem [@pubchem2
 
 ## When nothing is there
 
-An empty place can mean three things. Somebody has looked and found nothing. Nobody has looked. Or the list has no room for this kind of thing. In our own count of 262 substances, 154 had no entry in the common list, and ozone was one of them (@lab:lbl-registry-count). Nearly all suppliers who reported on ozone write "Fatal if inhaled". So "I found no warning" is a sentence about your search. It is not a sentence about the substance.
+An empty place can mean three things. Somebody has looked and found nothing. Nobody has written it down. Or there is no bottle of this thing, as for a single ion (@lab:lbl-registry-count). In our own count of 262 substances, 154 had no entry in the common list, and ozone was one of them. Nearly all suppliers who reported on ozone write "Fatal if inhaled". So "I found no warning" is a sentence about your search. It is not a sentence about the substance.
 
 ## Four steps
 
