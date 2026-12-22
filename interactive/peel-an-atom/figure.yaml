@@ -1,0 +1,54 @@
+# P1, chapter 8. Sodium, magnesium, aluminium or silicon loses its electrons one by one, and each one has its price. The
+# prices are measured ionization energies in eV, LADDER in figs/P1/_p1_08_price.py (NIST Atomic Spectra Database). The
+# still picture is figs/P1/p1-08-peel-an-atom.py. The shells are drawn as discs that are not to scale.
+inputs:
+  - key: z
+    label: {en: "Protons (11 Na, 12 Mg, 13 Al, 14 Si)", vi: "Số proton (11 Na, 12 Mg, 13 Al, 14 Si)"}
+    min: 11
+    max: 14
+    step: 1
+    start: 12
+  - key: n
+    label: {en: "Electrons taken away", vi: "Số electron đã lấy đi"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: price
+    label: {en: "Price of the last one", vi: "Giá của electron vừa lấy"}
+    unit: "eV"
+    digits: 1
+  - key: paid
+    label: {en: "Paid for all of them", vi: "Tổng giá đã trả"}
+    unit: "eV"
+    digits: 1
+say:
+  none:
+    en: "The whole atom has {outer} electrons in its outer shell. Guess first: after which electron does the price jump?"
+    vi: "Nguyên tử còn nguyên có {outer} electron ở lớp ngoài. Hãy đoán trước: giá nhảy vọt sau electron thứ mấy?"
+  outer:
+    en: "This electron came from the outer shell. Each one costs more than the last, because the ion that it leaves has a larger charge."
+    vi: "Electron này đến từ lớp ngoài. Mỗi electron đắt hơn electron trước, vì ion mà nó rời khỏi có điện tích lớn hơn."
+  jump:
+    en: "The outer shell was empty. This electron came from the shell below, and it cost {times} times as much as the one before."
+    vi: "Lớp ngoài đã trống. Electron này đến từ lớp bên dưới, và nó đắt gấp {times} lần electron trước."
+  inner:
+    en: "Another electron from the shell below. The price climbs, but it does not jump again."
+    vi: "Thêm một electron từ lớp bên dưới. Giá vẫn tăng nhưng không nhảy vọt nữa."
+# By hand: Mg 7.6462 + 15.0353 = 22.6815; 80.1436 / 15.0353 = 5.33; Na 47.2864 / 5.1391 = 9.20; Si 166.767 / 45.1418 = 3.69.
+checks:
+  - in: {z: 12, n: 0}
+    out: {price: 0, paid: 0, outer: 2, say: none}
+  - in: {z: 12, n: 2}
+    out: {price: 15.0353, paid: 22.6815, say: outer}
+  - in: {z: 12, n: 3}
+    out: {price: 80.1436, times: 5, say: jump}
+  - in: {z: 11, n: 2}
+    out: {price: 47.2864, times: 9, say: jump}
+  - in: {z: 13, n: 4}
+    out: {price: 119.9924, paid: 173.2543, times: 4, say: jump}
+  - in: {z: 14, n: 4}
+    out: {price: 45.1418, paid: 103.1323, say: outer}
+  - in: {z: 14, n: 6}
+    out: {price: 205.279, say: inner}
