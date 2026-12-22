@@ -133,7 +133,7 @@ Hydrogen in the tube, simulated. The dashed line has all the gas that forms. How
 
 With the wait the program still loses 3 percent, and with no wait 9 percent. Lost gas makes $V$ too small, so the number in one mole comes out too large. If you ever find 7 instead of 6, look for bubbles before you doubt the atoms.
 
-And if 3 percent is not good enough? A better tube would win you one digit. For eight digits people left the gas altogether and counted the atoms in a ball of silicon. That story comes later in this chapter.
+And if 3 percent is not good enough? A better tube would win you one digit. For eight digits people left the gas altogether and counted the atoms in a ball of silicon. That story is @sec:eight-atoms-in-a-cube.
 
 ::: check chk:electrons-that-count-for-us
 1. A current of \qty{100}{mA} runs for one minute. How many electrons pass, and how many molecules of hydrogen can they make?

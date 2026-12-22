@@ -16,6 +16,7 @@ Three ways to count what you cannot see. Top: salt, by its mass. Middle: a gas a
 - *From percent to formula.* An analysis gives masses. Divide each by its molar mass, and the ratio of the atoms appears. This is the empirical formula. For the molecule you need its molar mass as well.
 - *Gases.* Equal volumes at the same temperature and pressure have equal numbers of molecules. One mole fills 24.79 L at 25 °C and \qty{1}{bar}.
 - *Electrons.* Current times time is charge, and charge divided by $e$ counts the electrons. Two electrons make one molecule of hydrogen. So a battery and a tube measure the number in one mole, to about 3 percent.
+- *Crystals.* A cell of silicon has eight atoms. Its edge and the density give the number in one mole, in the best work to eight digits.
 - *Errors.* Give each reading an error, find how far it moves the result, and add the squares. The largest one tells you where to work.
 - *2019.* The number in a mole is fixed by an agreement now. What is measured is the mass of an atom in grams.
 
@@ -28,6 +29,7 @@ Three ways to count what you cannot see. Top: salt, by its mass. Middle: a gas a
 | $V_\mathrm{m} = \frac{V}{n}$ | @eq:mol-molar-volume | 24.79 L/mol: a gas at 25 °C and \qty{1}{bar}, to about 1 percent |
 | $Q = I\,t$ | @eq:mol-charge | the current is steady, or $I$ is its mean |
 | $N_\mathrm{A} = \frac{Q/2e}{V_\mathrm{dry}/V_\mathrm{m}}$ | @eq:mol-battery | all electrons make hydrogen, and no gas is lost |
+| $N_\mathrm{A} = \frac{8\,M}{\rho\,a^3}$ | @eq:mol-silicon | a crystal with eight atoms in each cell, and no faults |
 
 The first three are definitions, so no experiment can show them wrong. That one mole of *any* gas has nearly the same volume is a law of experience (@law:mol-avogadro). A real gas misses it by a little.
 
@@ -51,6 +53,7 @@ The first three are definitions, so no experiment can show them wrong. That one 
 | $m$ | mass, g | @sec:a-count-made-by-a-scale |
 | $M$ | molar mass, g/mol | @sec:molar-mass-and-formula |
 | $V$, $V_\mathrm{m}$ | volume, L; molar volume, L/mol | @sec:counting-a-gas |
+| $\rho$, $a$ | density, g/cm³; edge of a cell, cm | @sec:eight-atoms-in-a-cube |
 | $I$, $t$, $Q$ | current, A; time, s; charge, C | @sec:electrons-that-count-for-us |
 | $e$ | elementary charge, C | @sec:electrons-that-count-for-us |
 | $p$, $p_\mathrm{w}$ | pressure of the air; of the water vapour, kPa | @sec:electrons-that-count-for-us |
