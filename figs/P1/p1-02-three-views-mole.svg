@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure p1-02-three-views-mole from figs/P1/p1-02-three-views-mole.py, function three_views_mole; fig:mol-three-views-mole -->
-<metadata id="m3-figure">{"name": "p1-02-three-views-mole", "source": "figs/P1/p1-02-three-views-mole.py", "function": "three_views_mole", "labels": ["fig:mol-three-views-mole"], "sha256": "0f48eb1f4f9d17566be83096f39943e5b6393a196b7b985c23cb475837078f6d", "kind": "three-views", "alt": "Three pictures of 5.00 g of salt. A heap of salt on a scale that shows 5.00 g. A block of sodium ions and chloride ions that alternate, 5.15 times ten to the 22 pairs in the heap. The formula NaCl, solid, with the mass 5.00 g, the mass of one mole 58.44 g, and the amount 0.0856 mol."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-three-views-mole", "source": "figs/P1/p1-02-three-views-mole.py", "function": "three_views_mole", "labels": ["fig:mol-three-views-mole"], "sha256": "6016dd423fbde9d98750f892c8c97d343a690db0300bca5fc62be2e81dbacea4", "kind": "three-views", "alt": "Three pictures of 5.00 g of salt. A heap of salt on a scale that shows 5.00 g. A block of sodium ions and chloride ions that alternate, 5.15 times ten to the 22 pairs in the heap. The formula NaCl, solid, with the mass 5.00 g, the mass of one mole 58.44 g, and the amount 0.0856 mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

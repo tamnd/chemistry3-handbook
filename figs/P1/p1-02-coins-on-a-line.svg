@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.64pt" height="178.94pt" viewBox="0 0 302.64 178.94">
 <!-- figure p1-02-coins-on-a-line from figs/P1/p1-02-coins-on-a-line.py, function coins_on_a_line; fig:mol-coins-on-a-line -->
-<metadata id="m3-figure">{"name": "p1-02-coins-on-a-line", "source": "figs/P1/p1-02-coins-on-a-line.py", "function": "coins_on_a_line", "labels": ["fig:mol-coins-on-a-line"], "sha256": "a231f27afe78f668b9290f6333a842a063843d90528e2a5d3087712c397109a2", "kind": "graph", "alt": "A graph of the mass in grams against the number of coins, from 0 to 260. Nine measured points, from 1 to 200 coins, lie on one straight line through zero. A dashed line goes from 1879.9 g on the axis of mass to the line, and down to 250 coins."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-coins-on-a-line", "source": "figs/P1/p1-02-coins-on-a-line.py", "function": "coins_on_a_line", "labels": ["fig:mol-coins-on-a-line"], "sha256": "19d84e99539d2f80e393979d7251af95c9998945d999c1fbf7f983a454ad3599", "kind": "graph", "alt": "A graph of the mass in grams against the number of coins, from 0 to 260. Nine measured points, from 1 to 200 coins, lie on one straight line through zero. A dashed line goes from 1879.9 g on the axis of mass to the line, and down to 250 coins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

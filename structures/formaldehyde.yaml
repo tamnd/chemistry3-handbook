@@ -1,0 +1,17 @@
+id: formaldehyde
+name: formaldehyde
+formula: CH2O
+charge: 0
+smiles: "C=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.5, 0]
+    - [0.5, 0]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-0.612, 0, 0]
+    - [0.612, 0, 0]
+    - [-1.2, 0.872, 0.329]
+    - [-1.2, -0.872, -0.329]

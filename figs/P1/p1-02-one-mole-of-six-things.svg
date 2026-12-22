@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="116.14pt" viewBox="0 0 377.57 116.14">
 <!-- figure p1-02-one-mole-of-six-things from figs/P1/p1-02-one-mole-of-six-things.py, function six_things; fig:mol-one-mole-of-six-things -->
-<metadata id="m3-figure">{"name": "p1-02-one-mole-of-six-things", "source": "figs/P1/p1-02-one-mole-of-six-things.py", "function": "six_things", "labels": ["fig:mol-one-mole-of-six-things"], "sha256": "75f3526ae2b2d950017f9c1a207ab811a1f6a1565a278aca10b6f3e56a1902e7", "kind": "drawing", "alt": "Six cubes on a table, drawn to one scale beside a coin. Water 18.0 g and 2.6 cm, salt 58.4 g and 3.0 cm, sugar 342.3 g and 6.0 cm, baking soda 84.0 g and 3.4 cm, iron 55.8 g and 1.9 cm, copper 63.5 g and 1.9 cm. Each cube has the same number of units."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-one-mole-of-six-things", "source": "figs/P1/p1-02-one-mole-of-six-things.py", "function": "six_things", "labels": ["fig:mol-one-mole-of-six-things"], "sha256": "0c04041583613e715f590aa6d4d0d24a7321ab3cba7531ca0c046ecf74ad035b", "kind": "drawing", "alt": "Six cubes on a table, drawn to one scale beside a coin. Water 18.0 g and 2.6 cm, salt 58.4 g and 3.0 cm, sugar 342.3 g and 6.0 cm, baking soda 84.0 g and 3.4 cm, iron 55.8 g and 1.9 cm, copper 63.5 g and 1.9 cm. Each cube has the same number of units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

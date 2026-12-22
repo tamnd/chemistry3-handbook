@@ -6,11 +6,14 @@ sum of the 250 coins of their first package. Each number that the text gives for
 
 NA is the exact number of the SI since 2019, and U the atomic mass constant of CODATA 2022. MOLE has the mass of one mole
 in g, and DENSITY a density in g/cm3 of the solid or the liquid at room temperature (PubChem; water at 25 degrees).
+JUICE has the shares of the mass, in percent, that an analysis of the crystals from orange juice gave (Szent-Györgyi,
+Biochemical Journal 22, 1387, 1928, page 1400), and BURNED the masses in mg of the analysis on page 1397.
 """
 
 import math
+import os
 
-from chb.figlib import tint
+from chb.figlib import molecules, tint
 
 EURO1 = "#B45309"        # the coin of one euro, orange
 EURO2 = "#1D4ED8"        # the coin of two euro, blue
@@ -27,6 +30,9 @@ MOLE = {name: sum(k * ATOM[e] for e, k in parts.items()) for name, parts in {
     "water": {"H": 2, "O": 1}, "salt": {"Na": 1, "Cl": 1}, "sugar": {"C": 12, "H": 22, "O": 11},
     "baking soda": {"Na": 1, "H": 1, "C": 1, "O": 3}, "iron": {"Fe": 1}, "copper": {"Cu": 1}}.items()}
 DENSITY = {"water": 0.995, "salt": 2.17, "sugar": 1.59, "baking soda": 2.20, "iron": 7.87, "copper": 8.96}
+FACE = {"C": tint("ink", 0.4), "H": "white", "O": tint("#C30503", 0.45)}     # a bar that stands for an element
+JUICE = {"C": 40.9, "H": 4.5, "O": 54.6}
+BURNED = {"sample": 4.600, "CO2": 6.865, "H2O": 1.97}
 TWENTY, PACK = RUNNING[20], RUNNING[250]
 assert round(PACK / (TWENTY / 20)) == 250         # the count from 20 weighed coins is right
 assert round(PACK / COIN) == 251                  # the count from the official mass is wrong by one
@@ -34,6 +40,12 @@ assert round(PACK / COIN) == 251                  # the count from the official 
 BARS = {7.20: 1, 7.38: 1, 7.40: 4, 7.42: 5, 7.44: 41, 7.46: 141, 7.48: 333, 7.50: 459, 7.52: 433, 7.54: 311, 7.56: 191,
         7.58: 63, 7.60: 13, 7.62: 2, 7.64: 1, 7.74: 1}
 assert sum(BARS.values()) == 2000
+
+
+def structure(name):
+    """The record structures/<name>.yaml of the handbook."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    return molecules.structure(os.path.join(here, "..", "..", "structures", name + ".yaml"))
 
 
 def scale(c, x, y, words, w=3.4):

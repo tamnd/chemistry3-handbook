@@ -1,0 +1,23 @@
+id: acetic-acid
+name: acetic acid
+formula: C2H4O2
+charge: 0
+smiles: "CC(=O)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-1.414, 0.217, 0]
+    - [0.07, 0.059, 0]
+    - [0.895, 0.956, 0]
+    - [0.449, -1.232, 0]
+    - [-1.665, 1.281, 0]
+    - [-1.836, -0.241, -0.898]
+    - [-1.836, -0.241, 0.898]
+    - [1.429, -1.193, 0]
