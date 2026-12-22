@@ -22,12 +22,13 @@ An adult does this lab with you, from the first bottle to the last rinse. The pi
 - **No flame.** The tincture is about half alcohol, so there is no flame and no smoking in the room. Open a window, and close the bottle after the last drop.
 - **Never with a cleaning product.** The tincture and the iodine water do not meet ammonia, bleach or anything else from the cleaning cupboard. Poisonous gases can form.
 - **One bowl and no second one.** The adult counts 15 drops into the bowl, never more than 20. When the bowl is empty, the lab is over. Do not add drops and do not fill a new bowl.
-- **Open cups and syringes with no needle.** Nothing in this lab is closed or shaken. The small caps of the syringes can choke a small child, so the adult puts them away first.
+- **Open cups and syringes with no needle.** Nothing in this lab is closed or shaken.
+- **Small children:** no child under six and no pet is in the room. The small caps of the syringes can choke a child, and a tablet looks like a sweet, so the adult puts the caps and the other tablets away first.
 - **Not for food.** Nobody drinks from the cups or the bowl, and nobody eats the tablet. Write "not a drink" and the name on the bowl and on the jar. The cups, bowl, jar, spoons and syringes do not go back to the kitchen.
 - **A spill:** pour vitamin water on it until the colour is gone, then wipe it with a wet cloth. The same water takes a stain off the skin.
 - **Throw away:** add vitamin water to the cups and to the bowl until no colour is left. Then all of it goes down the sink with water. The closed bottle of tincture goes back where no child can reach it.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
-- **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
+- **Swallowed:** call the poison centre at once, and do not make the person throw up [@kasilo1991].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -40,7 +41,7 @@ One bowl of iodine water and four cups of vitamin water. All of them stay open.
 
 **The two waters.**
 
-1. Read on the package how many milligrams of vitamin C one tablet has. Crush the tablet between the two spoons and stir it into as many millilitres of water. A tablet of 500 mg needs 500 mL. Now 1 mL holds about 1 mg. This is the vitamin water. A little white powder may stay at the bottom, and it does no harm.
+1. Read on the package how many milligrams of vitamin C one tablet has. Crush the tablet between the two spoons and stir it into as many millilitres of water. A tablet of 500 mg needs 500 mL. Now 1 mL holds about 1 mg. This is the vitamin water. A little white powder may stay at the bottom, and it does not disturb the lab.
 2. Put 30 mL of water into the bowl. The adult adds 15 drops of the tincture and stirs. This is the iodine water. It is yellow-brown.
 
 **The cups.**
@@ -56,7 +57,7 @@ One bowl of iodine water and four cups of vitamin water. All of them stay open.
 | Iodine water, mL, first time | | | | |
 | Iodine water, mL, second time | | | | |
 
-One round uses 14 or 15 mL, so the bowl has enough for two rounds and little more. Before the second round, add a few drops of vitamin water to each cup until it is colourless. Then pour it into the sink and rinse the cup. If the bowl gets empty before the end, stop there. Three cups and the zero still show whether the points lie on a line.
+One round uses 14 or 15 mL, so the bowl has enough for two rounds and little more. Before the second round, add a few drops of vitamin water to each cup until it is colourless. First look that no cleaning product is in the sink. Then pour the cup out there and rinse it. If the bowl gets empty before the end, stop there. Three cups and the zero still show whether the points lie on a line.
 
 :::
 
@@ -84,4 +85,4 @@ Use the second round for another question. In a fifth clean cup, mix 5 mL of the
 
 - *The colour stays at the first drop.* The vitamin water is old. It loses its strength in the open air. Make it on the same day.
 - *You cannot see the end.* Put a cup of plain water beside it on the same white paper.
-- *The points jump.* An air bubble in the syringe counts as iodine water. Push it out first.
+- *The points jump.* An air bubble in the syringe counts as iodine water. Push it out first, into the bowl.

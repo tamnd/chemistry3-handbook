@@ -70,7 +70,7 @@ In water, a halogen takes the electron from the ion of a halogen that stands bel
 
 The rule leaves one member out. Fluorine stands at the top, and it would win against all. But it does not wait for the other ions. It attacks the water itself. So nobody tests it in this way.
 
-This is not a contest that you can hold at home. But you can make a halogen lose its colour yourself, with a vitamin, in the lab of @sec:the-colour-that-goes.
+This is not a contest that you can hold at home, because chlorine and bromine are poisonous. But you can make a halogen lose its colour yourself, with a vitamin, in the lab of @sec:the-colour-that-goes.
 
 ::: check chk:salt-makers
 1. Name the state of each halogen at 100 °C. Use @fig:fam-states-at-room.

@@ -80,7 +80,7 @@ The members are not copies of each other. @fig:fam-boiling-of-noble-gases shows 
 Boiling points of the noble gases. Helium boils only 4 °C above the lowest temperature that there is.
 :::
 
-A thing that does nothing can be useful. @fig:fam-where-you-meet-them has four examples. A welder blows argon over the hot seam. It keeps the oxygen of the air away, and it takes no part itself.
+A thing that does nothing can be useful. @fig:fam-where-you-meet-them has four examples. A welder blows argon over the hot seam. It keeps the oxygen of the air away, and it takes no part itself. Doing nothing is not the same as harmless. Nobody breathes in helium from a balloon or a bottle: it takes the place of the oxygen, and a person can faint without a warning and die [@pubchem2026].
 
 ::: figure fig:fam-where-you-meet-them {fig=s13-11-where-you-meet-them width=1}
 Four jobs for gases that do nothing: lifting, glowing, keeping air away from hot metal, and flashing.

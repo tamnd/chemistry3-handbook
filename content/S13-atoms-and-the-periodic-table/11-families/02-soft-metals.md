@@ -2,7 +2,7 @@
 title: Soft metals
 ---
 
-At the other edge of the table, one step after each noble gas, stands a metal that you can cut with a knife. @fig:fam-cut-sodium shows sodium. The fresh cut shines like silver. In damp air it goes dull again, so sodium is kept under oil.
+At the other edge of the table, one step after each noble gas, stands a metal so soft that a knife goes through it. @fig:fam-cut-sodium shows sodium. The fresh cut shines like silver. In damp air it goes dull again, so sodium is kept under oil.
 
 ::: figure fig:fam-cut-sodium {fig=s13-11-cut-sodium width=1}
 On the left sodium, on the right a piece of lithium that floats on oil. Among the metals lithium has the lowest density.
