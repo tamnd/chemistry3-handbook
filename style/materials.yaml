@@ -320,7 +320,7 @@ syringe:
     middle: {amount: 4 pieces}
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
-  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas."
+  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas. An open barrel with no plunger may collect at most 5 mL of hydrogen over water, as in lab:mol-battery of P1."
 
 # The light kit: high and up
 
