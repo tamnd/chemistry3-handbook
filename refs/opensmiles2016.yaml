@@ -1,0 +1,10 @@
+key: opensmiles2016
+type: web
+authors: [Craig A. James]
+title: OpenSMILES specification, version 1.0
+publisher: opensmiles.org
+year: 2016
+url: http://opensmiles.org/opensmiles.html
+accessed: 2026-12-23
+open: true
+note: The parts on atoms, brackets, hydrogen, bonds, branches, rings, disconnected structures, chirality and canonical SMILES were read. The licence is the GNU Free Documentation License 1.2. The book has its own words and examples.
