@@ -30,5 +30,5 @@ def tail_to_tail(c):
             c.arrow(o, h2, color=SECOND, width=HEAVY)
             c.angle(o, h1, h2, r=20)
             c.text((o[0], o[1] - 0.95), f"{between(OH1, OH2):.2f}°", pos="below", gap=0)
-        c.text((x, 0.45), "one tail in, one tail out" if wrong else "both tails at the O", pos="center", color="muted")
+        c.text((x, 0.45), "one arrow in, one arrow out" if wrong else "both tails at the O", pos="center", color="muted")
     c.view(0, 10.6, 0.2, 4.6)
