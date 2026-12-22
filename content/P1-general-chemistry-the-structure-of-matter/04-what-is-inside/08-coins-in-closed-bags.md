@@ -10,7 +10,7 @@ Millikan never saw an electron. He had a list of charges, and he found that one 
 
 Write your prediction before you start. I will miss the mass of one coin by about ______ percent, because ______.
 
-::: lab lab:nuc-bags (Find the unit) {kind=home kit=kitchen,measuring materials="coin 20 pieces, paper-bag 5 pieces"}
+::: lab lab:nuc-bags (Find the unit) {kind=home kit=kitchen,measuring materials="coin 20 pieces, paper-bag 5 pieces, pocket-scale 1 piece"}
 
 You need a friend, 20 coins of one kind, five small paper bags, a pocket scale that shows 0.01 g, and a pencil. The lab takes about 30 minutes.
 

@@ -186,6 +186,15 @@ candle:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "The only flame of a home lab, with an adult in the room and a cup of water beside it. No rubbing alcohol, oil or paper on the same table."
+measuring-jug:
+  name: {en: "measuring jug", vi: "ca đong"}
+  words: {en: ["measuring jug"], vi: ["ca đong"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 2 pieces}
+  buy: {en: "a shop for kitchen things", vi: "cửa hàng đồ dùng nhà bếp"}
+  disposal: {en: "wash it with soap and keep it", vi: "rửa bằng xà phòng rồi giữ lại"}
+  note: "One of plastic where there is a choice, because wet hands drop things and broken glass cuts. A jug that held anything other than water or food does not go back into the kitchen."
 coin:
   name: {en: "coin", vi: "đồng xu"}
   words: {en: ["coin", "coins"], vi: ["đồng xu", "xu"]}
@@ -361,6 +370,15 @@ syringe:
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas. An open barrel with no plunger may collect at most 5 mL of hydrogen over water, as in lab:mol-battery of P1."
+pocket-scale:
+  name: {en: "pocket scale", vi: "cân bỏ túi"}
+  words: {en: ["pocket scale", "pocket scales"], vi: ["cân bỏ túi"]}
+  kit: measuring
+  limits:
+    middle: {amount: 1 piece}
+  buy: {en: "a shop for electronic or kitchen things", vi: "cửa hàng đồ điện tử hoặc đồ nhà bếp"}
+  disposal: {en: "keep it for the next lab; its batteries go to the collection of old batteries", vi: "giữ lại cho lần sau; pin cũ đem đến điểm thu gom pin"}
+  note: "It can have a button battery, which does severe damage within two hours when it sticks in the throat of a child. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. Each lab with a pocket scale says both, with the reason. It runs on a battery and never on a cable, because water is near."
 
 # The light kit: high and up
 
