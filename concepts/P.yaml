@@ -526,6 +526,14 @@
   home: P2/03-where-does-the-heat-come-from/04-hess
   prerequisites: [enthalpy]
   first_met: S17
+- id: enthalpy-of-formation
+  term:
+    en: enthalpy of formation
+    vi: enthalpy tạo thành
+  forms:
+    en: [enthalpies of formation]
+  home: P2/03-where-does-the-heat-come-from/05-formation
+  prerequisites: [hess-law]
 - id: entropy
   term:
     en: entropy

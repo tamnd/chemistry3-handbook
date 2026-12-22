@@ -1,7 +1,7 @@
 title: Where Does the Heat Come From?
 budget: 34
-concepts: [enthalpy, calorimetry, hess-law]
-figures: [p2-03-opening, p2-03-three-views-cooling, p2-03-system-borders, p2-03-heat-into-out, p2-03-heat-is-not-temperature, p2-03-heating-curve, p2-03-piston-work, p2-03-enthalpy-ladder-water, p2-03-state-not-route, p2-03-cup-setup, p2-03-cup-curve, p2-03-cup-balance, p2-03-drawn-back-line, p2-03-calorimeter-bomb, p2-03-hess-triangle, p2-03-hess-1840, p2-03-hess-n2o5, p2-03-hess-loop]
+concepts: [enthalpy, calorimetry, hess-law, enthalpy-of-formation]
+figures: [p2-03-opening, p2-03-three-views-cooling, p2-03-system-borders, p2-03-heat-into-out, p2-03-heat-is-not-temperature, p2-03-heating-curve, p2-03-piston-work, p2-03-enthalpy-ladder-water, p2-03-state-not-route, p2-03-cup-setup, p2-03-cup-curve, p2-03-cup-balance, p2-03-drawn-back-line, p2-03-calorimeter-bomb, p2-03-hess-triangle, p2-03-hess-1840, p2-03-hess-n2o5, p2-03-hess-loop, p2-03-formation-route, p2-03-methane-ladder, p2-03-formation-table-bars, p2-03-fuels-per-gram]
 sims: [coffee-cup]
 data: []
-sources: [wagman1968, feistel2006, iapws2009, dunshee1984, jessup1942, hess1840]
+sources: [wagman1968, feistel2006, iapws2009, dunshee1984, jessup1942, hess1840, nistoctane2026, xu2022]
