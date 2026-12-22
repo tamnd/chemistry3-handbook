@@ -35,3 +35,11 @@ title: Solutions
 4. By 1.69, since $\frac{\qty{40000}{J/mol}}{R}\left(\frac{1}{\qty{298.15}{K}} - \frac{1}{\qty{308.15}{K}}\right) = 0.524$ and $\mathrm{e}^{0.524} = 1.69$. For 80 kJ/mol the exponent is twice as large, and the factor is the square of the first one, 2.85.
 5. A magnet of twice the field, 18.8 T, doubles the distance of the levels. Half the temperature, 149 K, does the same for the ratio $E/(k_\mathrm{B}T)$.
 :::
+
+::: answer chk:many-small-steps
+1. $\sigma = 10$. For 200 heads the chance is $1/(10\sqrt{2\pi}) = 4.0\,\%$. For 220 the factor is $\mathrm{e}^{-20^2/200} = \mathrm{e}^{-2} = 0.135$, which gives 0.54 %.
+2. Twice the width needs four times the time, 4 days. Ten times the width needs 100 days.
+3. The distance is $0.1\,N$ and $\sigma$ is $0.5\sqrt N$. From $0.1\,N = 6 \times 0.5\sqrt N$ follows $\sqrt N = 30$ and $N = 900$.
+4. No click: exactly $\mathrm{e}^{-2} = 13.5\,\%$, and by the bell $\mathrm{e}^{-1}/\sqrt{4\pi} = 10.4\,\%$. Eight clicks: exactly 0.086 %, and by the bell 0.0035 %. Far out the bell is wrong by a factor of 25.
+5. The start is more likely than any other *single* place. But there are many other places. After 100 steps 92 % of the walkers are somewhere else.
+:::

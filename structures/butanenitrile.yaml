@@ -1,0 +1,13 @@
+id: butanenitrile
+name: butanenitrile
+formula: C4H7N
+charge: 0
+smiles: "CCCC#N"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.4]
+    - [-0.866, 0.1]
+    - [0, -0.4]
+    - [0.866, 0.1]
+    - [1.732, 0.6]

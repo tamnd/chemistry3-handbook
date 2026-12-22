@@ -1,0 +1,12 @@
+id: propan-1-ol
+name: propan-1-ol
+formula: C3H8O
+charge: 0
+smiles: "CCCO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.299, -0.25]
+    - [-0.433, 0.25]
+    - [0.433, -0.25]
+    - [1.299, 0.25]
