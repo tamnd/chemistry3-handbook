@@ -1,0 +1,46 @@
+# F2, chapter 2. The temperature of the room moves, and the air over each of five liquids goes over its lower limit or stays
+# below it. The still picture is figs/F2/f2-02-flash-and-room.py.
+inputs:
+  - key: t
+    label: {en: "Temperature of the room, °C", vi: "Nhiệt độ phòng, °C"}
+    min: -40
+    max: 60
+    step: 1
+    start: 20
+readout:
+  - key: n
+    label: {en: "Liquids over their limit", vi: "Số chất lỏng vượt giới hạn"}
+    unit: ""
+    digits: 0
+  - key: ethanol
+    label: {en: "Ethanol in the air over it", vi: "Ethanol trong không khí phía trên"}
+    unit: "%"
+    digits: 1
+  - key: times
+    label: {en: "Ethanol, times its limit", vi: "Ethanol, số lần giới hạn"}
+    unit: ""
+    digits: 1
+say:
+  none:
+    en: "It is so cold that no liquid gives enough vapour. This holds only while the liquid is as cold as the air."
+    vi: "Trời lạnh đến mức không chất lỏng nào cho đủ hơi. Điều này chỉ đúng khi chất lỏng cũng lạnh như không khí."
+  some:
+    en: "Over {n} of the five liquids the air holds enough vapour to catch fire. The rings are the measured flash points, and the curves pass close to them."
+    vi: "Phía trên {n} trong năm chất lỏng, không khí có đủ hơi để bắt cháy. Các vòng là điểm chớp cháy đo được, và các đường đi qua gần đó."
+  all:
+    en: "Now all five give enough vapour, acetic acid too."
+    vi: "Bây giờ cả năm chất đều cho đủ hơi, kể cả acetic acid."
+# From a separate program in Python with the same data.
+checks:
+  - in: {t: -40}
+    out: {n: 0, ethanol: 0.0663999152, times: 0.0201211864, say: none}
+  - in: {t: -30}
+    out: {n: 1, ethanol: 0.1625900238, times: 0.0492697042, say: some}
+  - in: {t: 5}
+    out: {n: 3, ethanol: 2.2496245448, times: 0.6817044075, say: some}
+  - in: {t: 20}
+    out: {n: 4, ethanol: 5.7241549470, times: 1.7345924082, say: some}
+  - in: {t: 45}
+    out: {n: 5, ethanol: 22.3214280828, times: 6.7640691160, say: all}
+  - in: {t: 60}
+    out: {n: 5, ethanol: 45.7880505848, times: 13.8751668439, say: all}

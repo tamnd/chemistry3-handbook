@@ -67,7 +67,7 @@ Do not read the flash point as a promise, either. A cloth, a wick or a fine spra
 
 @fig:lbl-flash-and-room puts the liquid and the day into one picture.
 
-::: figure fig:lbl-flash-and-room {fig=f2-02-flash-and-room width=1}
+::: figure fig:lbl-flash-and-room {fig=f2-02-flash-and-room width=1 interactive=flash-and-room}
 How many times the air over five liquids is above its lower limit, for each temperature. At the height 1 the air is just rich enough. The lines were computed from the vapour pressure at 20 °C and the boiling point. The rings are the measured flash points, and the vertical line is the room.
 :::
 
