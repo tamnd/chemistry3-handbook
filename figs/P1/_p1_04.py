@@ -81,3 +81,28 @@ def glass(c, pts, **kw):
 def arc_pts(x, y, r, a0, a1, n=40, k=1.0):
     return [(x + r * math.cos(math.radians(a0 + (a1 - a0) * i / n)),
              y + k * r * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
+
+# ------------------------------------------------------------- the oil drops of Millikan
+# millikan1917, Table VII: thirteen charges that one drop had in about four hours, in a unit of that experiment
+DROP = (19.66, 24.60, 29.62, 34.47, 39.38, 44.42, 49.41, 53.91, 59.12, 63.68, 68.65, 78.34, 83.22)
+UNIT = 4.917
+DROP_N = [round(q / UNIT) for q in DROP]
+assert DROP_N == [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17] and max(abs(q - UNIT * n) for q, n in zip(DROP, DROP_N, strict=True)) < 0.38
+# millikan1913, Table VI, drop 14: the mean time of the fall, and the times of the rise in their order (seconds)
+FALL14 = 18.730
+RISE14 = (46.172, 17.896, 17.818, 46.328, 46.258, 46.266, 67.473, 67.148, 67.148, 17.896, 15.868, 15.854, 730.0, 23.376,
+          23.504, 65.416, 118.970, 622.8)
+STEP14 = 0.006844                       # 1/s, the mean of the last column of the table
+CHARGE14 = [(1 / FALL14 + 1 / t) / STEP14 for t in RISE14]
+assert [round(q) for q in CHARGE14] == [11, 16, 16, 11, 11, 11, 10, 10, 10, 16, 17, 17, 8, 14, 14, 10, 9, 8]
+assert max(abs(q - round(q)) for q in CHARGE14) < 0.07
+
+
+def misfit(u):
+    """How far the thirteen charges are from whole numbers of the unit u: the root of the mean square, in units."""
+    return math.sqrt(sum((q / u - round(q / u)) ** 2 for q in DROP) / len(DROP))
+
+
+BEST = min((misfit(k / 1000), k / 1000) for k in range(2200, 12001))
+assert round(BEST[1], 2) == 4.91 and round(BEST[0], 2) == 0.04
+assert min(misfit(k / 100) for k in range(520, 1201)) > 0.24

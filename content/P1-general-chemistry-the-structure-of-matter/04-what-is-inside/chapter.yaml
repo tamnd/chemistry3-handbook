@@ -1,7 +1,8 @@
 title: What Is Inside?
 budget: 30
 concepts: []
-figures: [p1-04-opening, p1-04-cathode-tube, p1-04-ray-bends, p1-04-charge-to-mass, p1-04-plum-pudding-question]
+figures: [p1-04-opening, p1-04-cathode-tube, p1-04-ray-bends, p1-04-charge-to-mass, p1-04-plum-pudding-question, p1-04-oil-drop-setup, p1-04-drop-forces,
+  p1-04-charge-in-steps, p1-04-charges-on-a-comb, p1-04-find-the-unit]
 sims: []
 data: []
-sources: [atkins2016, thomson1897, rutherford1911, geiger1913]
+sources: [atkins2016, thomson1897, rutherford1911, geiger1913, millikan1913, millikan1917]
