@@ -18,7 +18,7 @@ You can divide amounts instead of masses, and you get the same number, because i
 
 Look at aspirin, a medicine that you know. It is made from salicylic acid, as in @fig:lim-aspirin. The equation is
 $$ \ce{C7H6O3 + C4H6O3 -> C9H8O4 + C2H4O2} $$
-The first substance is salicylic acid. The second one gives it a small group of atoms, and that group is all that changes. The products are aspirin and acetic acid, the acid of vinegar.
+The first substance is salicylic acid. The second one is acetic anhydride. It gives the first a small group of atoms, and that group is all that changes. Acetic anhydride burns the skin and the eyes, so this is work for a laboratory, and for us it is a count on paper. The products are aspirin and acetic acid, the acid of vinegar.
 
 ::: figure fig:lim-aspirin {fig=p1-03-aspirin-3d width=1 interactive=aspirin-turn}
 Salicylic acid, on the left, and aspirin. The hydrogen atom on the yellow patch goes away, and the part on the other patch comes in: two atoms of carbon, one of oxygen and three of hydrogen. The shapes are calculated.
@@ -37,7 +37,7 @@ And do not ask the wrong reactant for the promise. The one in excess promises mo
 
 ## The gap has names
 
-In @fig:lim-yield-bar 0.51 g is missing. Atoms do not get lost. So the 0.51 g has a name, or more than one.
+The gap in @fig:lim-yield-bar is 0.51 g. Atoms do not get lost. So the gap has a name, or more than one.
 
 ::: figure fig:lim-yield-bar {fig=p1-03-yield-bar width=1}
 What the salicylic acid promised, and what lay on the scale. The gap is 0.51 g. The scale does not tell how it is divided among the reasons.

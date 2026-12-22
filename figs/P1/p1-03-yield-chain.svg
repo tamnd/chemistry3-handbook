@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.82pt" height="171.51pt" viewBox="0 0 320.82 171.51">
 <!-- figure p1-03-yield-chain from figs/P1/p1-03-yield-chain.py, function yield_chain; fig:lim-yield-chain -->
-<metadata id="m3-figure">{"name": "p1-03-yield-chain", "source": "figs/P1/p1-03-yield-chain.py", "function": "yield_chain", "labels": ["fig:lim-yield-chain"], "sha256": "1c75218f2d66fc02a4412d18b1e7f5578693e8e52cd9461998414bb1ef64da8a", "kind": "graph", "alt": "A graph of what is left, in percent, after 0 to 10 steps. With 95 percent in each step 77 percent are left after five steps and 60 after ten. With 80 percent it is 33 and 11, and with 60 percent it is 8 and less than 1."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-yield-chain", "source": "figs/P1/p1-03-yield-chain.py", "function": "yield_chain", "labels": ["fig:lim-yield-chain"], "sha256": "77a35e413e85858110b863b2b1c543578d961b86c3dfd98ca704abc00eb0665c", "kind": "graph", "alt": "A graph of what is left, in percent, after 0 to 10 steps. With 95 percent in each step 77 percent are left after five steps and 60 after ten. With 80 percent it is 33 and 11, and with 60 percent it is 8 and less than 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,26 +257,26 @@
 <use xlink:href="#glyph-1-3" x="207.361" y="106.4"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-1-16" x="106.16" y="151.202"/>
-<use xlink:href="#glyph-1-15" x="110.317" y="151.202"/>
+<use xlink:href="#glyph-1-16" x="26.76" y="148.573"/>
+<use xlink:href="#glyph-1-15" x="30.918" y="148.573"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-1-8" x="116.71" y="151.202"/>
+<use xlink:href="#glyph-1-8" x="37.31" y="148.573"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-1-9" x="124.64" y="151.202"/>
-<use xlink:href="#glyph-1-10" x="127.063" y="151.202"/>
+<use xlink:href="#glyph-1-9" x="45.241" y="148.573"/>
+<use xlink:href="#glyph-1-10" x="47.664" y="148.573"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-1-2" x="134.145" y="151.202"/>
-<use xlink:href="#glyph-1-11" x="138.141" y="151.202"/>
-<use xlink:href="#glyph-1-12" x="142.227" y="151.202"/>
-<use xlink:href="#glyph-1-13" x="146.054" y="151.202"/>
+<use xlink:href="#glyph-1-2" x="54.745" y="148.573"/>
+<use xlink:href="#glyph-1-11" x="58.742" y="148.573"/>
+<use xlink:href="#glyph-1-12" x="62.828" y="148.573"/>
+<use xlink:href="#glyph-1-13" x="66.654" y="148.573"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-1-0" x="153.099" y="151.202"/>
-<use xlink:href="#glyph-1-1" x="156.586" y="151.202"/>
-<use xlink:href="#glyph-1-2" x="159.411" y="151.202"/>
-<use xlink:href="#glyph-1-3" x="163.408" y="151.202"/>
+<use xlink:href="#glyph-1-0" x="73.7" y="148.573"/>
+<use xlink:href="#glyph-1-1" x="77.187" y="148.573"/>
+<use xlink:href="#glyph-1-2" x="80.012" y="148.573"/>
+<use xlink:href="#glyph-1-3" x="84.008" y="148.573"/>
 </g>
 </svg>

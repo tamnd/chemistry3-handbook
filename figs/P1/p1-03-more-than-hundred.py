@@ -21,7 +21,7 @@ def more_than_hundred(c):
         c.text((x0 + k * DRY / 2, y + 0.45), "aspirin")
         if water:
             bar(c, x0 + k * DRY, y, x0 + k * WET, y + 0.9, width=0.9, color=WATER, fill=tint(WATER, 0.55))
-            c.text((x0 + k * DRY + 0.42, y + 0.45), "water", size="scriptsize")
+            c.text((x0 + k * WET + 0.25, y + 0.05), "0.55 g is water", color=WATER, pos="right", gap=0)
         c.text((x0 + k * WET + 0.25, y + 0.45), words, pos="right", gap=0)
     c.segment((x0 + k * PROMISED, -0.25), (x0 + k * PROMISED, 2.6), width=1.2, dash="dashed")
     c.text((x0 + k * PROMISED, 2.8), "the promise, 2.61 g")
