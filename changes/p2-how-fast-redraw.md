@@ -1,1 +1,0 @@
-- Fixed: The figure of orders and coefficients in Chapter 6 of P2 is drawn from the newest version of its program.
