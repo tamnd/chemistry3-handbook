@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-06-ends-from-two-views from figs/F4/f4-06-ends-from-two-views.py, function ends_from_two_views; fig:dep-ends -->
-<metadata id="m3-figure">{"name": "f4-06-ends-from-two-views", "source": "figs/F4/f4-06-ends-from-two-views.py", "function": "ends_from_two_views", "labels": ["fig:dep-ends"], "sha256": "917e23e2e3d50e9ec78a357f7f32c9cbb583d9444be2f170d4f82a93b5fa21b6", "kind": "drawing", "alt": "At the left the four carbons of butane from the side at 0 degrees, with the lengths 0.51, 1.53 and 0.51 along the bond. In the middle and at the right the same chain from the end, at 60 and at 180 degrees: two spokes of 1.44, and the distance across between their tips, 1.44 and 2.88 angstroms."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-ends-from-two-views", "source": "figs/F4/f4-06-ends-from-two-views.py", "function": "ends_from_two_views", "labels": ["fig:dep-ends"], "sha256": "1968a9b164ed67de4e7e4675bf1f26d479e333eb4de4bf12766735a897c962dc", "kind": "drawing", "alt": "At the left the four carbons of butane from the side at 0 degrees, with the lengths 0.51, 1.53 and 0.51 along the bond. In the middle and at the right the same chain from the end, at 60 and at 180 degrees: two spokes of 1.44, and the distance across between their tips, 1.44 and 2.88 angstroms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

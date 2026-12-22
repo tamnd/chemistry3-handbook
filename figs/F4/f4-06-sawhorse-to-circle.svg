@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure f4-06-sawhorse-to-circle from figs/F4/f4-06-sawhorse-to-circle.py, function sawhorse_to_circle; fig:dep-saw -->
-<metadata id="m3-figure">{"name": "f4-06-sawhorse-to-circle", "source": "figs/F4/f4-06-sawhorse-to-circle.py", "function": "sawhorse_to_circle", "labels": ["fig:dep-saw"], "sha256": "56fb77977a061f102031c6d8924750227edd09874374131766b18c6b7d4bd0b9", "kind": "drawing", "alt": "Three drawings of butane with the turn angle 60 degrees. First the middle bond is a long slanted line, with three bonds at each end. Then the eye has moved: the front carbon is near the back one, which is drawn as a circle. Last the two are on one axis: a dot in a circle."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-sawhorse-to-circle", "source": "figs/F4/f4-06-sawhorse-to-circle.py", "function": "sawhorse_to_circle", "labels": ["fig:dep-saw"], "sha256": "9edfcef70f6b6bb6d3ee8fdb0c3b4d4324c445316b546498860c62c5957805a2", "kind": "drawing", "alt": "Three drawings of butane with the turn angle 60 degrees. First the middle bond is a long slanted line, with three bonds at each end. Then the eye has moved: the front carbon is near the back one, which is drawn as a circle. Last the two are on one axis: a dot in a circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

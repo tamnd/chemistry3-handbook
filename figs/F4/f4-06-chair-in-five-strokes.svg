@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f4-06-chair-in-five-strokes from figs/F4/f4-06-chair-in-five-strokes.py, function chair_in_five_strokes; fig:dep-strokes -->
-<metadata id="m3-figure">{"name": "f4-06-chair-in-five-strokes", "source": "figs/F4/f4-06-chair-in-five-strokes.py", "function": "chair_in_five_strokes", "labels": ["fig:dep-strokes"], "sha256": "cb932aca696a26f549e386ac001601bbd812d51bea621f3f4f4517895a539489", "kind": "drawing", "alt": "Five drawings. Two parallel slanted lines, shifted. A point at the left that closes them. A point at the right. Then six upright lines, up at the high corners and down at the low ones. Then six lines outward, each parallel to the ring bonds next but one."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-chair-in-five-strokes", "source": "figs/F4/f4-06-chair-in-five-strokes.py", "function": "chair_in_five_strokes", "labels": ["fig:dep-strokes"], "sha256": "c020674701c6d73ca850d33958af7770d8688b0bace371f7ba72fc58f81cb5b2", "kind": "drawing", "alt": "Five drawings. Two parallel slanted lines, shifted. A point at the left that closes them. A point at the right. Then six upright lines, up at the high corners and down at the low ones. Then six lines outward, each parallel to the ring bonds next but one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

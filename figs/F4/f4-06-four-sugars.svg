@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f4-06-four-sugars from figs/F4/f4-06-four-sugars.py, function four_sugars; fig:dep-four-sugars -->
-<metadata id="m3-figure">{"name": "f4-06-four-sugars", "source": "figs/F4/f4-06-four-sugars.py", "function": "four_sugars", "labels": ["fig:dep-four-sugars"], "sha256": "0856a29552d088a3a3b78cab07955066ad226e784e537cb89a849c63a239ede4", "kind": "structure", "alt": "Four crosses with four rungs, all C6H12O6. D-glucose: right, left, right, right. D-mannose differs at rung 2. D-galactose differs at rung 4. L-glucose differs at every rung."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-four-sugars", "source": "figs/F4/f4-06-four-sugars.py", "function": "four_sugars", "labels": ["fig:dep-four-sugars"], "sha256": "b1d42d21a2efc3e84f1bc414dd1b751f63908778d72eca1601493632475b6dbd", "kind": "structure", "alt": "Four crosses with four rungs, all C6H12O6. D-glucose: right, left, right, right. D-mannose differs at rung 2. D-galactose differs at rung 4. L-glucose differs at every rung."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

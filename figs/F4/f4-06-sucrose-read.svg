@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure f4-06-sucrose-read from figs/F4/f4-06-sucrose-read.py, function sucrose_read; fig:dep-sucrose -->
-<metadata id="m3-figure">{"name": "f4-06-sucrose-read", "source": "figs/F4/f4-06-sucrose-read.py", "function": "sucrose_read", "labels": ["fig:dep-sucrose"], "sha256": "7deca3e8137cd9cfd15add16ebc62f2563d77cdeca6ba9d3eaa527ebd46787da", "kind": "structure", "alt": "Sucrose, C12H22O11. At the left a ring of six, from glucose. At the right a ring of five, from fructose. An oxygen atom joins carbon 1 of the glucose ring to carbon 2 of the fructose ring, and it stands below both."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-sucrose-read", "source": "figs/F4/f4-06-sucrose-read.py", "function": "sucrose_read", "labels": ["fig:dep-sucrose"], "sha256": "7b701b63ce06f582530b7bf66eb0535c426fcfaa61b4e53a442a771631a9c932", "kind": "structure", "alt": "Sucrose, C12H22O11. At the left a ring of six, from glucose. At the right a ring of five, from fructose. An oxygen atom joins carbon 1 of the glucose ring to carbon 2 of the fructose ring, and it stands below both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

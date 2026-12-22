@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-06-alanine-as-cross from figs/F4/f4-06-alanine-as-cross.py, function alanine_as_cross; fig:dep-ala-cross -->
-<metadata id="m3-figure">{"name": "f4-06-alanine-as-cross", "source": "figs/F4/f4-06-alanine-as-cross.py", "function": "alanine_as_cross", "labels": ["fig:dep-ala-cross"], "sha256": "524417c2d3b54575104a86d4407a763a58b293bef79c269530511a7131d6b189", "kind": "structure", "alt": "L-alanine, C3H7NO2, three times. First with COOH and CH3 on plain lines, NH2 on a full wedge and H on a broken one. Then turned so that COOH is above and CH3 below, both away from the reader. Then as a cross with NH2 at the left."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-alanine-as-cross", "source": "figs/F4/f4-06-alanine-as-cross.py", "function": "alanine_as_cross", "labels": ["fig:dep-ala-cross"], "sha256": "37dc49961355b6fd23a412734f9f014ab7d44efc96a8e92c895ce3262de3cc66", "kind": "structure", "alt": "L-alanine, C3H7NO2, three times. First with COOH and CH3 on plain lines, NH2 on a full wedge and H on a broken one. Then turned so that COOH is above and CH3 below, both away from the reader. Then as a cross with NH2 at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-06-quarter-turn-changes-hand from figs/F4/f4-06-quarter-turn-changes-hand.py, function quarter_turn_changes_hand; fig:dep-quarter -->
-<metadata id="m3-figure">{"name": "f4-06-quarter-turn-changes-hand", "source": "figs/F4/f4-06-quarter-turn-changes-hand.py", "function": "quarter_turn_changes_hand", "labels": ["fig:dep-quarter"], "sha256": "b2144514cdacf6627dbb4d307398279b24ba5dfab68498f1ef5b90e10ae26c6e", "kind": "drawing", "alt": "Three crosses. In the middle L-alanine with COOH above and NH2 at the left. At the left the same after a half turn: CH3 above and NH2 at the right, still L-alanine. At the right after a quarter turn: NH2 above and COOH at the right, which now means D-alanine."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-quarter-turn-changes-hand", "source": "figs/F4/f4-06-quarter-turn-changes-hand.py", "function": "quarter_turn_changes_hand", "labels": ["fig:dep-quarter"], "sha256": "ae84aa3c67518b5b9104e1ffed934ec858ee4307a0afb413ecb93da414e82646", "kind": "drawing", "alt": "Three crosses. In the middle L-alanine with COOH above and NH2 at the left. At the left the same after a half turn: CH3 above and NH2 at the right, still L-alanine. At the right after a quarter turn: NH2 above and COOH at the right, which now means D-alanine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

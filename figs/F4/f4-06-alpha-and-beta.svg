@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-06-alpha-and-beta from figs/F4/f4-06-alpha-and-beta.py, function alpha_and_beta; fig:dep-alpha-beta -->
-<metadata id="m3-figure">{"name": "f4-06-alpha-and-beta", "source": "figs/F4/f4-06-alpha-and-beta.py", "function": "alpha_and_beta", "labels": ["fig:dep-alpha-beta"], "sha256": "a331f36e2c862b09a0d79bd02d78f188af72e78eeb842c49c6088f1afdbeec57", "kind": "structure", "alt": "Two rings of D-glucose, C6H12O6. They are the same at carbons 2 to 5. At carbon 1 the OH group is down in the alpha form and up in the beta form."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-alpha-and-beta", "source": "figs/F4/f4-06-alpha-and-beta.py", "function": "alpha_and_beta", "labels": ["fig:dep-alpha-beta"], "sha256": "3d9eaf3a6f9ddad183862c3e6070e4fd5b07932f8fc5570f8523592db7a85b8f", "kind": "structure", "alt": "Two rings of D-glucose, C6H12O6. They are the same at carbons 2 to 5. At carbon 1 the OH group is down in the alpha form and up in the beta form."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

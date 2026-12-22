@@ -20,6 +20,13 @@ def ring():
     return np.array(places + hs)
 
 
+def turn_angle(a, b, c, d):
+    """The turn angle about the bond from b to c. It is positive with the clock, seen with b in front."""
+    u, v, w = b - a, c - b, d - c
+    m, n = np.cross(u, v), np.cross(v, w)
+    return np.degrees(np.arctan2(np.cross(m, n) @ v / np.linalg.norm(v), m @ n))
+
+
 @figure("f4-06-chair-is-six-butanes", size=(FULL, 1.75), aspect="auto", kind="molecule-3d",
         alt="At the left a model of cyclohexane, C6H12, as a chair. In the middle the chair as lines, with four corners in a row "
             "in colour. At the right the view along the bond in the middle of these four: the two others stand at 60 degrees.")
@@ -27,16 +34,17 @@ def chair_is_six_butanes(c):
     page(c, FULL, 1.75, low=0.0)
     xyz = ring()
     assert abs(np.linalg.norm(xyz[0] - xyz[3]) - ends(60)) < 1e-9 and abs(np.linalg.norm(xyz[0] - xyz[1]) - B) < 1e-9
+    assert [round(turn_angle(*(xyz[(k + j) % 6] for j in range(4)))) for k in range(6)] == [60, -60] * 3
     models.molecule(c, molecules.structure("structures/cyclohexane.yaml"), scale=0.72, at=(2.4, 2.5), xyz=xyz, turn=-13, tilt=14)
     o, size = np.array([7.3, 2.5]), 1.35
     p = [o + size * q[0] for q in chair()]
     for k in range(6):
         c.segment(p[k], p[(k + 1) % 6], color="muted", width=1.0)
-    for k in (1, 2, 3):
+    for k in (0, 1, 2):
         c.segment(p[k], p[k + 1], color="accent", width=2.6)
-    for n, k in enumerate((1, 2, 3, 4), 1):
+    for n, k in enumerate((0, 1, 2, 3), 1):
         d = p[k] - o
-        c.text(p[k] + (0.32 * np.sign(d[0]), 0) if k in (1, 4) else p[k] - (0, 0.32), str(n), color="accent")
+        c.text(p[k] + 0.32 * np.array([d[0] > 1, np.sign(d[1]) * (k != 1)]), str(n), color="accent")
     x, y = 11.6, 2.45
     c.circle((x, y), 0.5, width=1.0)
     spokes(c, (x, y), ("CH2", "H", "H"), 60, 1.1, inner=0.5)

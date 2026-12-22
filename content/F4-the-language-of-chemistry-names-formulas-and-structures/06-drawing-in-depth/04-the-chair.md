@@ -18,7 +18,7 @@ The ring has a way out. It bends.
 The **chair form** is the shape of a ring of six atoms in which every second atom stands higher and the ones between them stand lower. Each bond of the ring is staggered.
 :::
 
-With some goodwill you can see a seat in it, with one end bent up for the back and the other bent down for the legs. If all angles are 109.47°, each bond of the ring has a turn angle of 60°. So any four corners in a row are a piece of butane in its *gauche* position, as @fig:dep-six-butanes shows. The ring is six such pieces, and each one shares its atoms with the next.
+With some goodwill you can see a seat in it, with one end bent up for the back and the other bent down for the legs. If all angles are 109.47°, each bond of the ring has a turn angle of 60°. So any four corners in a row are a piece of butane in its *gauche* position, as @fig:dep-six-butanes shows. The ring is six such pieces, and each one shares its atoms with the next. From one bond to the next the turn changes its direction, with the clock and then against it.
 
 ::: figure fig:dep-six-butanes {fig=f4-06-chair-is-six-butanes width=1}
 Cyclohexane, $\ce{C6H12}$. Four corners in a row make a turn angle of 60°, and this is so wherever you start.

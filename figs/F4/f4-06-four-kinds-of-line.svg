@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-06-four-kinds-of-line from figs/F4/f4-06-four-kinds-of-line.py, function four_kinds_of_line; fig:dep-lines -->
-<metadata id="m3-figure">{"name": "f4-06-four-kinds-of-line", "source": "figs/F4/f4-06-four-kinds-of-line.py", "function": "four_kinds_of_line", "labels": ["fig:dep-lines"], "sha256": "1864d37554a6595117edb391f22974f30e425c64d02c8bc6d6813c834b4c8e7d", "kind": "drawing", "alt": "Four columns: plain line, full wedge, broken wedge and wavy line. Under each stands a side view, with your eye at the left of the page and the page as an upright line. The plain bond lies in the page, the full wedge comes to the eye, the broken wedge goes away from it, and for the wavy line both are possible."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-four-kinds-of-line", "source": "figs/F4/f4-06-four-kinds-of-line.py", "function": "four_kinds_of_line", "labels": ["fig:dep-lines"], "sha256": "cc17eb84936c0b69cec683f948df2951c2eca56c89141fcb3f3d1511b4ad69b0", "kind": "drawing", "alt": "Four columns: plain line, full wedge, broken wedge and wavy line. Under each stands a side view, with your eye at the left of the page and the page as an upright line. The plain bond lies in the page, the full wedge comes to the eye, the broken wedge goes away from it, and for the wavy line both are possible."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
