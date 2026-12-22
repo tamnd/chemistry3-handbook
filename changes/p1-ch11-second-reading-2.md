@@ -1,0 +1,1 @@
+- Fixed: P1 Chapter 11, the game with forecasts: the rule for the judge now says that near is right for sulfur trioxide and benzene, whose angles are exactly 120 degrees.
