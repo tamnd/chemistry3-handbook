@@ -45,7 +45,7 @@ Stop here until your page is full.
 
 **The strips.** Six wide strips give \qty{36.86}{J/(mol K)}, and the 28 narrow ones give \qty{37.95}{J/(mol K)}. @fig:why-wide-strips shows where the wide ones lose. Nearly all of the loss is in the first strip, where the curve bends and a straight top runs below it. Did you get about 38.9? Then your last strip was 10 K wide. A sum near 5380 is the heat in J/mol: the division by $T$ is missing.
 
-How narrow must a strip be? Steps of 20 K give 38.04, so from there to 10 K the sum moves by only 0.09. That is small beside 3.37. The first ten kelvin are the weakest place of the table. A straight top gives 0.135 there, and the law $T^3$ gives 0.09. This cannot close the gap either.
+How narrow must a strip be? Steps of 20 K give about 38.0, so from there to 10 K the sum moves by less than 0.1. That is small beside 3.37. The first ten kelvin are the weakest place of the table. A straight top gives 0.135 there, and the law $T^3$ gives 0.09. This cannot close the gap either.
 
 ::: figure fig:why-wide-strips {fig=p2-04-wide-strips width=1}
 The area under $C_{p,\mathrm{m}}/T$ of ice, cut into six strips and into 28. The straight top of the first wide strip misses the dark piece. The narrow strips miss almost nothing.
