@@ -21,6 +21,7 @@ The map has 248 volumes and about 99,200 pages of budget on 12 shelves: 25 schoo
 | [roadmap/coverage.md](roadmap/coverage.md) | The 80 sections of Chemical Abstracts and the volumes that cover each |
 | [roadmap/graph.md](roadmap/graph.md) | The graph of prerequisites, the concept homes, the edges to Math 3.0 and Physics 3.0 |
 | [roadmap/phases.md](roadmap/phases.md) | The order of writing, phase by phase |
+| [volumes/P1.md](volumes/P1.md) | The detailed plan of P1, the first undergraduate volume: 14 chapters that several writers can write at the same time, with the battery lab in full |
 | [volumes/P2.md](volumes/P2.md) | The detailed plan of a volume before its first chapter is written: notation, budgets, sections, figures, labs, data, simulations and Lean. P2 is the first, with the sample chapter in full |
 | [40-the-chapter.md](40-the-chapter.md) | The chapter standard: the parts of a chapter, the voice, the three views, the forms of the text |
 | [41-experiments.md](41-experiments.md) | Kitchen labs, phone labs, supervised labs, real data labs, the kits |
