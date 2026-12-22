@@ -24,6 +24,7 @@ The map has 248 volumes and about 99,600 pages of budget on 12 shelves: 25 schoo
 | [volumes/P1.md](volumes/P1.md) | The detailed plan of P1, the first undergraduate volume: 14 chapters that several writers can write at the same time, with the battery lab in full |
 | [volumes/P2.md](volumes/P2.md) | The detailed plan of a volume before its first chapter is written: notation, budgets, sections, figures, labs, data, simulations and Lean. P2 is the first, with the sample chapter in full |
 | [volumes/F1.md](volumes/F1.md) | The detailed plan of F1, the mathematics for the first two years of chemistry: 13 chapters, eight of which can start at once, with the simulations and the Lean statements after the text |
+| [volumes/F2.md](volumes/F2.md) | The detailed plan of F2, the hands and the habits of the laboratory: 14 chapters, twelve of which can start at once, with one table of hazards for all of them, the two tasks of the milestone, and fifteen decisions for a safety reviewer |
 | [volumes/F3.md](volumes/F3.md) | The detailed plan of F3, the volume on uncertainty: 13 chapters that do not wait for each other, eight shared statements, and the points where P1, P2 and F3 agree |
 | [volumes/F4.md](volumes/F4.md) | The detailed plan of F4, names, formulas and structures: 13 chapters, eleven of which can start at once, with the 60 substances of the milestone and the simulations and the Lean statements after the text |
 | [40-the-chapter.md](40-the-chapter.md) | The chapter standard: the parts of a chapter, the voice, the three views, the forms of the text |
