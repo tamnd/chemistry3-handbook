@@ -1,0 +1,13 @@
+key: lowe2011
+type: article
+authors: [Daniel M. Lowe, Peter T. Corbett, Peter Murray-Rust, Robert C. Glen]
+title: "Chemical Name to Structure: OPSIN, an Open Source Solution"
+journal: Journal of Chemical Information and Modeling
+volume: 51
+pages: 739-753
+year: 2011
+doi: 10.1021/ci100384d
+url: https://doi.org/10.1021/ci100384d
+accessed: 2026-12-23
+open: false
+note: Abstract only, read on Europe PMC. It gives a precision of 99.8 percent and more, and a recall of 98.7 to 99.2 percent for general organic names.
