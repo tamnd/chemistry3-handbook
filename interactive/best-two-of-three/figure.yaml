@@ -1,0 +1,31 @@
+# F3, chapter 10. Twenty simulated sets of three readings, drawn once from a bell with the scatter 1 around the truth, 0, and rounded to
+# one decimal. The slider shows the first n of them. The still picture is figs/F3/f3-10-best-two-of-three.py; it compares its sets with
+# the list in figure.js. For a million sets the two numbers are 0.80 and 0.58.
+inputs:
+  - key: n
+    label: {en: "Sets of three", vi: "Số bộ ba số đọc"}
+    min: 1
+    max: 20
+    step: 1
+    start: 20
+readout:
+  - key: pair
+    label: {en: "scatter of the closest two", vi: "độ tản của hai số gần nhau nhất"}
+    digits: 2
+  - key: all
+    label: {en: "scatter of all three", vi: "độ tản của cả ba số"}
+    digits: 2
+say:
+  all:
+    en: "In {wins} of these {sets} sets the mean of all three (triangle) lies closer to the truth than the mean of the closest two (bar)."
+    vi: "Trong {wins} trên {sets} bộ này, trung bình cả ba số (tam giác) gần giá trị thật hơn trung bình hai số gần nhau nhất (vạch)."
+# By hand: the first set is -1.6, 0.4 and 1.6. The closest two are 0.4 and 1.6 with the mean 1.0, and all three have the mean 0.4/3 = 0.133.
+# The second set is -1.0, -0.6 and 1.0. The closest two have the mean -0.8, all three -0.2. So for two sets the scatters are
+# sqrt((1 + 0.64)/2) = 0.906 and sqrt((0.0178 + 0.04)/2) = 0.170. The numbers for 20 sets are those of the Python program.
+checks:
+  - in: {n: 1}
+    out: {pair: 1, all: 0.13, wins: 1, say: all}
+  - in: {n: 2}
+    out: {pair: 0.91, all: 0.17, wins: 2, say: all}
+  - in: {n: 20}
+    out: {pair: 0.85, all: 0.62, wins: 14, say: all}
