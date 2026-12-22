@@ -1,0 +1,12 @@
+# F2 Laboratory Practice and Safety (quantities/README.md)
+
+- symbol: h
+  name: height of a liquid
+  dim: L
+  unit: m
+  home: F2
+- symbol: D
+  name: inner width of a tube
+  dim: L
+  unit: m
+  home: F2

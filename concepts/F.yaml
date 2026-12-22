@@ -246,6 +246,25 @@
     en: weighing by difference
   home: F2/04-weighing-and-volume/02-by-difference
   prerequisites: [tare]
+- id: meniscus
+  term:
+    en: meniscus
+  forms:
+    en: [menisci]
+  home: F2/04-weighing-and-volume/03-the-curve-of-the-water
+  prerequisites: []
+- id: parallax
+  term:
+    en: parallax
+  home: F2/04-weighing-and-volume/03-the-curve-of-the-water
+  prerequisites: [meniscus]
+- id: to-contain-to-deliver
+  term:
+    en: to contain
+  forms:
+    en: [to deliver]
+  home: F2/04-weighing-and-volume/04-the-tool-for-the-job
+  prerequisites: [meniscus]
 - id: standard-solution
   term:
     en: standard solution
