@@ -49,4 +49,4 @@ The answers are 1/36; 158, 160 and 162; 100 and $10^{12}$; $\ln 24$; $6.0\times1
 
 ## Predict
 
-You throw 100 coins and count the heads. You do this ten times. In how many of the ten throws do you see *exactly* 50 heads? Write down a number from 0 to 10, and keep the paper. Section 11.2 comes back to it.
+You throw 100 coins and count the heads. You do this ten times. In how many of the ten throws do you see *exactly* 50 heads? Write down a number from 0 to 10, and keep the paper. @sec:mean-and-spread comes back to it.
