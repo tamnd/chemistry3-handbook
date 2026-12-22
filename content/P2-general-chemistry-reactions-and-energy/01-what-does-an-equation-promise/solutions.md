@@ -9,7 +9,7 @@ title: Solutions
 2. More. The iron takes oxygen and water from the air into the rust, and nothing leaves.
 3. 60 atoms: 10 C, 30 O and 20 H.
 4. 5.0 g of soda is 0.0595 mol. The same amount of $\ce{CO2}$ forms, which is 2.6 g, half of the 5.24 g of the example.
-5. 20.0 g, because nothing leaves the bag. A good balance shows a little less. The larger bag pushes more air aside, and the air carries a part of its weight. The mass is the same.
+5. The mass is still 20.0 g, because nothing leaves the bag. But the scale shows about 19.9 g. The larger bag pushes 0.10 L more air aside, and this air weighs about 0.12 g. The air carries just that much of the bag, as water carries a swimmer. With 10 g of soda the gas would need 3 L, and the scale would go down by about 3.4 g although nothing is lost. So a bag is a bad test of the law, and it is also a dangerous one: it can burst. Keep this question on paper. A steel vessel does not swell, so its reading stays.
 :::
 
 ::: answer chk:atoms-and-charge

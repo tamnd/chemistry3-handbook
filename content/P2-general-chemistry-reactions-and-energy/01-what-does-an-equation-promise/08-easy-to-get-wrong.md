@@ -25,7 +25,7 @@ You can use the boxes on a friend. Do not ask which one is right. Ask why A is w
 ## The gas has gone, and its mass with it? {#sec:eqp-gas-has-mass}
 
 ::: misconception mis:eqp-mass-lost (A gas weighs nothing, so mass is lost)
-*"The glass got lighter. So the reaction used up some mass."* The scale is right, and the glass did lose five grams. But they are not used up. They went into the room as carbon dioxide. Close the reaction in a bag, and the reading stays (@sec:eqp-weigh-the-gas).
+*"The glass got lighter. So the reaction used up some mass."* The scale is right, and the glass did lose five grams. But they are not used up. They went into the room as carbon dioxide. In the strong steel vessel of @sec:eqp-weigh-the-gas the gas cannot leave, and the reading stays.
 :::
 
 The thought is hard to shake off, because the air around you seems to weigh nothing. How much is it, in fact? Take a small room, 4 m by 3 m and 2.5 m high. A mole of gas at 25 °C and 1 bar fills 24.8 L. So \qty{30}{m^3} hold about 1200 moles of air, with 29 g in each. @fig:eqp-room-of-air shows what that is in flour.
