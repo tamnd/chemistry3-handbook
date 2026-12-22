@@ -13,7 +13,7 @@ title: Solutions
 
 ::: answer chk:slope-and-area
 1. The rate at the time $t$. The slope of an area is the height at its end.
-2. The charge goes up in a straight line to \qty{50}{C} at 100 s and stays level after that. At 100 s it has a corner, and there it has no slope. The current jumps from 0.50 A to zero at this moment, and the theorem holds only where the height makes no jump.
+2. The charge goes up in a straight line to \qty{50}{C} at 100 s and stays level after that. At 100 s it has a corner, and there you cannot say what its slope is. (After 100 s the slope is zero, and that is a slope.) The current jumps from 0.50 A to zero at this moment, and the theorem holds only where the height makes no jump.
 3. $4^2 - 1^2 = 15$. The figure is a trapezoid, 3 wide, with the heights 2 and 8. Its area is $3 \times 5 = 15$.
 4. The height and the area. The current says how much copper comes in this second. The copper on the net is the area under the current since the start, and it does not go away when the current stops.
 :::
