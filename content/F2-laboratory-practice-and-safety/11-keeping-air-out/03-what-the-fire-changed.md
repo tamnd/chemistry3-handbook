@@ -4,7 +4,7 @@ title: What the fire changed
 
 On 29 December 2008, in a university laboratory in California, a liquid that burns in air got out while it was being moved from one vessel to another. It fell on the hands and the chest of the person who did the work, and it burned at once. It took a second. Eighteen days later the person died of the burns. When did this accident begin?
 
-We leave out the name of the person, and also which liquid it was and how it was moved. Nobody needs them to learn from that day. What we read is public: a report of 95 pages by the office of the state that watches over safety at work [@calosha2009], and an agreement that ended the case against the university in 2012 [@ucagreement2012].
+We leave out the name of the person, and also which liquid it was and how it was moved. Nobody needs them to learn from that day. What we read is public. The first paper is a report of 95 pages by the office of the state that watches over safety at work [@calosha2009]. The second is an agreement that ended the case against the university in 2012 [@ucagreement2012].
 
 ## Before the fire {#sec:air-before-fire}
 
@@ -14,7 +14,7 @@ We leave out the name of the person, and also which liquid it was and how it was
 Thirteen months before the fire and eight years after it. The orange point is the same day on both lines.
 :::
 
-In November 2007, in the same department, burning alcohol got on the shirt of a researcher. There was no coat over the shirt. On 30 October 2008 an officer for safety walked through the rooms in which the fire would be. He wrote in his report that the people there wore no coats, no gloves and no eye protection, and that they had to. It was the custom to give a group thirty days to put such things right. This group asked for more time and got it. A week before the fire a flask burst in front of another researcher of the university, who had burns and deep cuts. Again there was no coat.
+In November 2007, in the same department, burning alcohol got on the shirt of a researcher. There was no coat over the shirt. On 30 October 2008 an officer for safety walked through the rooms in which the fire would be. He wrote in his report that the people there wore no coats, no gloves and no eye protection, and that they had to. It was the custom to give a group thirty days to put such things right. This group asked for more time and got it. A week before the fire a flask burst in front of another researcher of the university, who had burns and cuts. Again there was no coat.
 
 From the visit to the fire it was 60 days. So here is one answer to the question. The fire took a second, but the accident began at least two months earlier, on a day when somebody saw what was missing and the work went on as before.
 
@@ -84,4 +84,4 @@ But look at the last line. The report has two dates for the flask that burst, on
 5. A newspaper says that the agreement is from 2013. How do you find out whether this is right?
 :::
 
-The liquid was as dangerous on the day of the visit as on the day of the fire. What made the difference had been known for years, and none of it was chemistry. If you ever join a group that works behind such a row of taps, it is a good thing to ask about on the first day: who will show me, who will stand beside me, and where is my coat?
+The hazard of the liquid was the same on the day of the visit as on the day of the fire. What made the difference had been known for years, and none of it was chemistry. If you ever join a group that works behind such a row of taps, there are three good questions for the first day. Who will show me? Who will stand beside me? Where is my coat?
