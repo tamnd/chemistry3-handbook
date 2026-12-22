@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.68pt" height="231.73pt" viewBox="0 0 371.68 231.73">
 <!-- figure f1-11-boltzmann-levels from figs/F1/f1-11-boltzmann-levels.py, function boltzmann_levels; fig:cha-boltzmann-levels -->
-<metadata id="m3-figure">{"name": "f1-11-boltzmann-levels", "source": "figs/F1/f1-11-boltzmann-levels.py", "function": "boltzmann_levels", "labels": ["fig:cha-boltzmann-levels"], "sha256": "3d58440d0e5ec9bf9ce18e63241e74d67006bd869e8bca45a36c2eb242f3daf5", "kind": "energy-profile", "alt": "Three ladders with one energy axis from 0 to 30 kJ/mol and 100 dots on each. Iodine at 25 degrees has 64, 23, 8, 3 and 1 dots on its lowest rungs, 2.55 kJ/mol apart. At 600 K the dots reach higher, with 40 on the lowest. Nitrogen has its next rung only at 27.9 kJ/mol, and all 100 dots stand on the lowest one."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-boltzmann-levels", "source": "figs/F1/f1-11-boltzmann-levels.py", "function": "boltzmann_levels", "labels": ["fig:cha-boltzmann-levels"], "sha256": "b059779006d09df96dbc4c4c2eb2ed681ffb3fbf46ee1ff85848229fabd1cb07", "kind": "energy-profile", "alt": "Three ladders with one energy axis from 0 to 30 kJ/mol and 100 dots on each. Iodine at 25 degrees has 64, 23, 8, 3, 1 and 1 dots on its six lowest rungs, 2.55 kJ/mol apart. At 600 K the dots reach higher, with 40 on the lowest. Nitrogen has its next rung only at 27.9 kJ/mol, and all 100 dots stand on the lowest one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

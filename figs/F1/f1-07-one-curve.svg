@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.06pt" height="139.2pt" viewBox="0 0 375.06 139.2">
 <!-- figure f1-07-one-curve from figs/F1/f1-07-one-curve.py, function one_curve; fig:req-one-curve -->
-<metadata id="m3-figure">{"name": "f1-07-one-curve", "source": "figs/F1/f1-07-one-curve.py", "function": "one_curve", "labels": ["fig:req-one-curve"], "sha256": "9725650093dd61634bc13bb72e933c70ed1a248470f42076d5d1453f0437c614", "kind": "graph", "alt": "Left: three falling curves from 100, 60 and 25 over 24 hours that come close to each other and never meet. Right, crossed out: two curves that cross. At the crossing point two short lines with different slopes stand at one height."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-one-curve", "source": "figs/F1/f1-07-one-curve.py", "function": "one_curve", "labels": ["fig:req-one-curve"], "sha256": "ed14055dd94194b132e60786031f008c68c95ad01a5882fdcbb17bf2344f61cd", "kind": "graph", "alt": "Left: three falling curves from 100, 60 and 25 over 24 hours that come close to each other and never meet. Right, crossed out: two curves that cross. At the crossing point two short lines with different slopes stand at one height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

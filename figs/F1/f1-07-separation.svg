@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="188.89pt" viewBox="0 0 378.1 188.89">
 <!-- figure f1-07-separation from figs/F1/f1-07-separation.py, function separation; fig:req-separation -->
-<metadata id="m3-figure">{"name": "f1-07-separation", "source": "figs/F1/f1-07-separation.py", "function": "separation", "labels": ["fig:req-separation"], "sha256": "f725bc92aaf9c3a7ee589d5ef9a21b349f4462a239c83ae889971aa701018b11", "kind": "drawing", "alt": "Five lines of a derivation. A red-brown column on the left holds what belongs to the concentration, a green one on the right what belongs to the time. The rule, separated, added up, the two areas, and the logarithm undone."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-separation", "source": "figs/F1/f1-07-separation.py", "function": "separation", "labels": ["fig:req-separation"], "sha256": "a71c9d89b098cb882a6157cea64f3a990c11da5045c6a62d2341a38a9bfebc5c", "kind": "drawing", "alt": "Five lines of a derivation. A red-brown column on the left holds what belongs to the concentration, a green one on the right what belongs to the time. The rule, separated, added up, the two areas, and the logarithm undone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

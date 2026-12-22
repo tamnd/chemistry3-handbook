@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.61pt" height="186.04pt" viewBox="0 0 290.61 186.04">
 <!-- figure f3-12-lead-of-1914 from figs/F3/f3-12-lead-of-1914.py, function lead_of_1914; fig:awt-lead-of-1914 -->
-<metadata id="m3-figure">{"name": "f3-12-lead-of-1914", "source": "figs/F3/f3-12-lead-of-1914.py", "function": "lead_of_1914", "labels": ["fig:awt-lead-of-1914"], "sha256": "89ce8f3c8a05546e7d247d043ea50206da1f03e6ee6da07e2ee52547e2e1536a", "kind": "graph", "alt": "Six atomic weights of lead on an axis from 205.9 to 208.1. Lead from uranium ores has 206.046, 206.08, 206.40 and 206.736, ordinary lead 207.190, and lead from a thorium ore 207.74. A band shows the interval of the table, 206.14 to 207.94. The two lowest values lie to the left of it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-lead-of-1914", "source": "figs/F3/f3-12-lead-of-1914.py", "function": "lead_of_1914", "labels": ["fig:awt-lead-of-1914"], "sha256": "0a1c08d482e1035c0544e406f9f3e172c8411eaa4e1e3a00831ef83849c38bc6", "kind": "graph", "alt": "Six atomic weights of lead on an axis from 205.9 to 208.2. Lead from uranium ores has 206.046, 206.08, 206.40 and 206.736, ordinary lead 207.190, and lead from a thorium ore 207.74. A band shows the interval of the table, 206.14 to 207.94. The two lowest values lie to the left of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
