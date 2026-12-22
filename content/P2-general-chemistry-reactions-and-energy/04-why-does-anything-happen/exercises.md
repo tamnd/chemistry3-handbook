@@ -64,11 +64,13 @@ $\Delta G$ of three changes against the temperature. The lines are made up for t
 ## On your own
 
 ::: exercise exr:why-rubber-band {level=2 kind=context}
-Leave this experiment out if latex gives you a rash or trouble with breathing, and put on safety glasses. Take a wide rubber band without cracks and hold it far from your face, close above your bare knee. Stretch it fast to about three times its length, and not more. Lay it on your knee at once: it feels a little warm. Keep it stretched for a minute in the air. Then let it get short, with the ends in your hands, and lay it on your knee again. It feels cool.
+You need two people, one wide rubber band without cracks, and safety glasses for both. Leave the experiment out if latex gives one of you a rash or trouble with breathing. Hold the band low in front of you, away from both faces. Stretch it slowly to about twice its length, and not more. The other person touches it with the inside of the wrist. Wait a minute with the band still stretched, let it get short slowly, and touch it again. Never let an end go while the band is stretched.
 
-1. Now let the band get short slowly, so that it keeps the temperature of the room. It takes in heat from the air and from your skin. Is its entropy larger when it is long or when it is short? Use @eq:why-heat-over-t.
+Rubber gets warm when you stretch it, and cool when it gets short. At twice the length the change is small, and you may feel nothing. A wide band helps, because more rubber holds more heat. A faster or longer stretch would show more, but a band can snap, so do not do that. The questions need only the first sentence of this paragraph.
+
+1. Now let the band get short slowly, so that it keeps the temperature of the room. It takes in heat from the air. Is its entropy larger when it is long or when it is short? Use @eq:why-heat-over-t.
 2. @fig:why-problem-rubber-band shows a model: a chain of ten links, and each link points to the left or to the right. In how many ways can the chain be ten links long to the right? In how many ways can its ends meet? Where have you seen this count before?
-3. A weight hangs from a rubber band. You warm the band with a hair dryer. The model says that something unexpected happens. What?
+3. A weight hangs from a rubber band. Suppose that you warm the band with a hair dryer. The model says that something unexpected happens. What?
 
 ::: figure fig:why-problem-rubber-band {fig=p2-04-problem-rubber-band width=1}
 A rubber band, and a chain of ten links as a model of one of its molecules. The links of the short chain are drawn a little above each other so that you can see them.

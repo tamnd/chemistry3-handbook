@@ -129,7 +129,7 @@ The word to change is "ordered". You see the order of a crystal, and the count i
 :::
 
 ::: solution exr:why-rubber-band
-1. The change is slow, and the band stays at the temperature of the room. So it is near balance at each moment, and $\Delta S = q/T$ holds for the band as it does for ice that melts slowly. It takes in heat, $q > 0$, so its entropy goes up when it gets short. The heat does not stay in the band as energy. The band pulls your hands together, and this is work.
+1. The change is slow, and the band stays at the temperature of the room. So it is near balance at each moment, and $\Delta S = q/T$ holds for the band as it does for ice that melts slowly. A band that gets short fast becomes cool, so one that gets short slowly takes in heat from the air: $q > 0$. Its entropy goes up when it gets short. The heat does not stay in the band as energy. The band pulls your hands together, and this is work.
 2. If all ten links point to the right, there is one way. If the ends meet, five links point to the right and five to the left, and $10!/(5!\,5!) = 252$. A link is a coin, "to the right" is heads, and the stretched chain is the row HHHHHHHHHH.
 3. The pull of the band comes from the entropy and not from energy, and entropy counts more at a high temperature, because it stands beside $T$. The warm band pulls harder and gets shorter. Most things get longer when you warm them. A metal spring sinks a little.
 :::
