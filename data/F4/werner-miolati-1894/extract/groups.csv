@@ -1,0 +1,33 @@
+page,ions_outside,name_in_the_paper,formula,mu
+507,1,Platinimonodiamminchlorid,[PtCl3(NH3)3]Cl,96.75
+507,1,Platomonodiamminchlorid,[PtCl(NH3)3]Cl,115.8
+507,1,Zweites Salz von Cossa,K[PtCl5(NH3)],108.5
+507,1,Erstes Salz von Cossa,K[PtCl3(NH3)],106.8
+507,1,Diamminkobaltkaliumnitrit,K[Co(NO2)4(NH3)2],99.29
+507,1,Tetraminkarbonatokobaltbromid,[Co(CO3)(NH3)4]Br,106.0
+507,1,Croceokobaltchlorid,[Co(NO2)2(NH3)4]Cl,98.3
+507,1,Flavokobaltchlorid,[Co(NO2)2(NH3)4]Cl,100.7
+507,2,Platodiamminchlorid,[Pt(NH3)4]Cl2,260.8
+507,2,Platinidiamminchlorid,[PtCl2(NH3)4]Cl2,228.9
+507,2,Platinidiamminnitrat,[Pt(NO3)2(NH3)4](NO3)2,234.4
+507,2,Kaliumplatochlorid,K2[PtCl4],267.6
+507,2,Kaliumplatinchlorid,K2[PtCl6],256.8
+507,2,Xanthokobaltnitrit,[Co(NO2)(NH3)5](NO2)2,234.4
+507,2,Bromopurpureokobaltbromid,[CoBr(NH3)5]Br2,257.6
+507,2,Chloropurpureokobaltchlorid,[CoCl(NH3)5]Cl2,261.3
+508,2,Nitratopurpureokobaltchlorid,[Co(NO3)(NH3)5]Cl2,261.4
+508,2,Xanthokobaltchlorid,[Co(NO2)(NH3)5]Cl2,246.4
+508,2,Isomeres Xanthokobaltchlorid,[Co(NO2)(NH3)5]Cl2,258.4
+508,2,Chloropurpureochromchlorid,[CrCl(NH3)5]Cl2,260.2
+508,2,Chlorotetraminpurpureochromchlorid,[CrCl(H2O)(NH3)4]Cl2,261.2
+508,2,Chlorotetraminpurpureochrombromid,[CrCl(H2O)(NH3)4]Br2,264.8
+508,2,Chlorotetraminpurpureochromnitrat,[CrCl(H2O)(NH3)4](NO3)2,260.3
+508,2,Xanthochromchlorid,[Cr(NO2)(NH3)5]Cl2,261.6
+508,3,Luteokobaltbromid,[Co(NH3)6]Br3,426.9
+508,3,Roseokobaltbromid,[Co(H2O)(NH3)5]Br3,412.9
+508,3,Roseotetraminkobaltbromid,[Co(H2O)2(NH3)4]Br3,399.5
+508,3,Roseotriaminkobaltchlorid,[Co(H2O)3(NH3)3]Cl3,383.8
+508,3,Luteokobaltchlorid,[Co(NH3)6]Cl3,431.6
+508,3,Luteokobaltnitrit,[Co(NH3)6](NO2)3,421.9
+508,3,Luteochromnitrat,[Cr(NH3)6](NO3)3,425.3
+508,4,Chlorid der Base von Drechsel,,522.9
