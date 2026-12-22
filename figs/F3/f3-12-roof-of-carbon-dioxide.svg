@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="148.99pt" viewBox="0 0 302.16 148.99">
-<!-- figure f3-12-roof-of-carbon-dioxide from figs/F3/f3-12-roof-of-carbon-dioxide.py, function roof; no label -->
-<metadata id="m3-figure">{"name": "f3-12-roof-of-carbon-dioxide", "source": "figs/F3/f3-12-roof-of-carbon-dioxide.py", "function": "roof", "labels": [], "sha256": "bafcd03113ae8428df49b09ba0c9a9ad3b079cc9444f88bdca779524371389ef", "kind": "graph", "alt": "A shape like a roof with a flat top over the axis of the molar mass of carbon dioxide. It rises from 44.0077, is flat between 44.0091 and 44.0097, and falls to 44.0111. The part between 44.0080 and 44.0108 is shaded."}</metadata>
+<!-- figure f3-12-roof-of-carbon-dioxide from figs/F3/f3-12-roof-of-carbon-dioxide.py, function roof; fig:awt-roof-of-carbon-dioxide -->
+<metadata id="m3-figure">{"name": "f3-12-roof-of-carbon-dioxide", "source": "figs/F3/f3-12-roof-of-carbon-dioxide.py", "function": "roof", "labels": ["fig:awt-roof-of-carbon-dioxide"], "sha256": "f08a45d180d0ee1bb334e6335070f5edef92fa39d8d50b847c28469a9fbfe836", "kind": "graph", "alt": "A shape like a roof with a flat top over the axis of the molar mass of carbon dioxide. It rises from 44.0077, is flat between 44.0091 and 44.0097, and falls to 44.0111. The part between 44.0080 and 44.0108 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

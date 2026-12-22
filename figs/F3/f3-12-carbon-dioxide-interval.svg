@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.62pt" height="125.44pt" viewBox="0 0 288.62 125.44">
-<!-- figure f3-12-carbon-dioxide-interval from figs/F3/f3-12-carbon-dioxide-interval.py, function carbon_dioxide_interval; no label -->
-<metadata id="m3-figure">{"name": "f3-12-carbon-dioxide-interval", "source": "figs/F3/f3-12-carbon-dioxide-interval.py", "function": "carbon_dioxide_interval", "labels": [], "sha256": "da010a22796ca7d3b4bc5d4cb3a7d0be8a109a7554f79d0084a5f85e6f30f20e", "kind": "graph", "alt": "Three bars to the same scale. The interval of carbon is 0.0020 wide, that of two oxygen atoms 0.0015, and that of carbon dioxide 0.0035, from 44.0077 to 44.0111. Its bar is as long as the two others together."}</metadata>
+<!-- figure f3-12-carbon-dioxide-interval from figs/F3/f3-12-carbon-dioxide-interval.py, function carbon_dioxide_interval; fig:awt-carbon-dioxide-interval -->
+<metadata id="m3-figure">{"name": "f3-12-carbon-dioxide-interval", "source": "figs/F3/f3-12-carbon-dioxide-interval.py", "function": "carbon_dioxide_interval", "labels": ["fig:awt-carbon-dioxide-interval"], "sha256": "1c4900a22aa69e5152350794671cd4e2b48f3c9c6e929e2780924f081925bf27", "kind": "graph", "alt": "Three bars to the same scale. The interval of carbon is 0.0020 wide, that of two oxygen atoms 0.0015, and that of carbon dioxide 0.0035, from 44.0077 to 44.0111. Its bar is as long as the two others together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

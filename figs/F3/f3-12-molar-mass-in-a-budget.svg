@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.65pt" height="125.74pt" viewBox="0 0 288.65 125.74">
-<!-- figure f3-12-molar-mass-in-a-budget from figs/F3/f3-12-molar-mass-in-a-budget.py, function molar_mass_in_a_budget; no label -->
-<metadata id="m3-figure">{"name": "f3-12-molar-mass-in-a-budget", "source": "figs/F3/f3-12-molar-mass-in-a-budget.py", "function": "molar_mass_in_a_budget", "labels": [], "sha256": "959e734853aac8b508edee63a6b8918cb8c0bf5f02f7bbe7e75c8a0fd10e1f35", "kind": "graph", "alt": "Four horizontal bars, the shares of the sum of squares. Burette 67 percent, purity 17 percent, weighing 16 percent. The bar of the molar mass has 0.04 percent and is too thin to be seen."}</metadata>
+<!-- figure f3-12-molar-mass-in-a-budget from figs/F3/f3-12-molar-mass-in-a-budget.py, function molar_mass_in_a_budget; fig:awt-molar-mass-in-a-budget -->
+<metadata id="m3-figure">{"name": "f3-12-molar-mass-in-a-budget", "source": "figs/F3/f3-12-molar-mass-in-a-budget.py", "function": "molar_mass_in_a_budget", "labels": ["fig:awt-molar-mass-in-a-budget"], "sha256": "7b29b63c175d33d4282a615ff5c48ec2fd05bf41adffb5453321227e250fcf35", "kind": "graph", "alt": "Four horizontal bars, the shares of the sum of squares. Burette 67 percent, purity 17 percent, weighing 16 percent. The bar of the molar mass has 0.04 percent and is too thin to be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

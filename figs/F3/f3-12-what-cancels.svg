@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.24pt" height="92.56pt" viewBox="0 0 297.24 92.56">
-<!-- figure f3-12-what-cancels from figs/F3/f3-12-what-cancels.py, function what_cancels; no label -->
-<metadata id="m3-figure">{"name": "f3-12-what-cancels", "source": "figs/F3/f3-12-what-cancels.py", "function": "what_cancels", "labels": [], "sha256": "e2caef2ff2d9ef3e20fc869ff83160c283bd47f2b650d60565da25a11ade8183", "kind": "drawing", "alt": "Two bars, cut into lead and oxygen: one with the lightest lead of the interval and one with the heaviest. The molar masses are 222.14 and 223.94 grams, a change of 0.8 percent. The shares of lead are 92.80 and 92.86 percent, a change of 0.06 percent."}</metadata>
+<!-- figure f3-12-what-cancels from figs/F3/f3-12-what-cancels.py, function what_cancels; fig:awt-what-cancels -->
+<metadata id="m3-figure">{"name": "f3-12-what-cancels", "source": "figs/F3/f3-12-what-cancels.py", "function": "what_cancels", "labels": ["fig:awt-what-cancels"], "sha256": "6735a6e6cf2d6e6cedcdf4aab8b406a7b8cbc4f4b640143c57a646cd544ce766", "kind": "drawing", "alt": "Two bars, cut into lead and oxygen: one with the lightest lead of the interval and one with the heaviest. The molar masses are 222.14 and 223.94 grams, a change of 0.8 percent. The shares of lead are 92.80 and 92.86 percent, a change of 0.06 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

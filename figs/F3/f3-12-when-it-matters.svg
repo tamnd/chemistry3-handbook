@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.16pt" height="223.67pt" viewBox="0 0 298.16 223.67">
-<!-- figure f3-12-when-it-matters from figs/F3/f3-12-when-it-matters.py, function when_it_matters; no label -->
-<metadata id="m3-figure">{"name": "f3-12-when-it-matters", "source": "figs/F3/f3-12-when-it-matters.py", "function": "when_it_matters", "labels": [], "sha256": "e76a7cddea490a73e0c913f1830d36b17f7ff669f7296e0b2a640f1b643d88e5", "kind": "graph", "alt": "Eleven formulas over a logarithmic axis of the uncertainty divided by the value. Lead oxide, 2.3 parts in a thousand, and argon lie above the line of a burette at one in a thousand. Lithium carbonate and zinc oxide lie above the line of a good weighing, one in ten thousand. Boric acid, sodium chloride, calcium carbonate, glucose, water, sodium carbonate and aluminium oxide lie below both, down to six in a million."}</metadata>
+<!-- figure f3-12-when-it-matters from figs/F3/f3-12-when-it-matters.py, function when_it_matters; fig:awt-when-it-matters -->
+<metadata id="m3-figure">{"name": "f3-12-when-it-matters", "source": "figs/F3/f3-12-when-it-matters.py", "function": "when_it_matters", "labels": ["fig:awt-when-it-matters"], "sha256": "9bdc6cee3b97778484141d67a6c3cea7d1889744ed67f341704b5daf08019651", "kind": "graph", "alt": "Eleven formulas over a logarithmic axis of the uncertainty divided by the value. Lead oxide, 2.3 parts in a thousand, and argon lie above the line of a burette at one in a thousand. Lithium carbonate and zinc oxide lie above the line of a good weighing, one in ten thousand. Boric acid, sodium chloride, calcium carbonate, glucose, water, sodium carbonate and aluminium oxide lie below both, down to six in a million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

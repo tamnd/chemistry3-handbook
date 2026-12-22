@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.95pt" height="134.6pt" viewBox="0 0 296.95 134.6">
-<!-- figure f3-12-flat-shape-of-carbon from figs/F3/f3-12-flat-shape-of-carbon.py, function flat_shape_of_carbon; no label -->
-<metadata id="m3-figure">{"name": "f3-12-flat-shape-of-carbon", "source": "figs/F3/f3-12-flat-shape-of-carbon.py", "function": "flat_shape_of_carbon", "labels": [], "sha256": "0d51497b40a16b2e65b422ada1f96d9fca0fbd937d5761123ed57ac3b68cad66", "kind": "graph", "alt": "A flat box over the axis of the atomic weight of carbon from 12.0096 to 12.0116. A line stands in the middle, at 12.0106. A darker band reaches 0.00058 to each side of it and covers 58 percent of the box."}</metadata>
+<!-- figure f3-12-flat-shape-of-carbon from figs/F3/f3-12-flat-shape-of-carbon.py, function flat_shape_of_carbon; fig:awt-flat-shape-of-carbon -->
+<metadata id="m3-figure">{"name": "f3-12-flat-shape-of-carbon", "source": "figs/F3/f3-12-flat-shape-of-carbon.py", "function": "flat_shape_of_carbon", "labels": ["fig:awt-flat-shape-of-carbon"], "sha256": "b17985ea8b80a2f3c4127f3696c027a89c5815248818130562626097b3123087", "kind": "graph", "alt": "A flat box over the axis of the atomic weight of carbon from 12.0096 to 12.0116. A line stands in the middle, at 12.0106. A darker band reaches 0.00058 to each side of it and covers 58 percent of the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
