@@ -1,0 +1,47 @@
+# F1, chapter 11. One hundred molecules on a ladder of equal steps, shared out by the law of Boltzmann.
+# The still picture is figs/F1/f1-11-boltzmann-levels.py. The step of iodine is 2.55 kJ/mol, that of nitrogen 27.9 kJ/mol.
+inputs:
+  - key: warm
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    min: 100
+    max: 800
+    step: 10
+    start: 300
+  - key: gap
+    label: {en: "One step of the ladder", vi: "Một bậc của thang"}
+    unit: "kJ/mol"
+    min: 1.5
+    max: 30
+    step: 0.05
+    start: 2.55
+readout:
+  - key: ratio
+    label: {en: "Factor for one step", vi: "Hệ số cho một bậc"}
+    digits: 3
+  - key: lowest
+    label: {en: "On the lowest rung", vi: "Ở bậc thấp nhất"}
+    unit: "%"
+    digits: 1
+  - key: mean
+    label: {en: "Packets for each molecule", vi: "Số gói năng lượng cho mỗi phân tử"}
+    digits: 2
+say:
+  closed:
+    en: "The step is large beside RT. Nearly all molecules stand on the lowest rung, and the ladder might as well not exist."
+    vi: "Bậc thang lớn so với RT. Hầu như mọi phân tử đứng ở bậc thấp nhất, và thang coi như không có."
+  some:
+    en: "The step is of the size of RT. Each rung has a good part of the molecules of the rung below it."
+    vi: "Bậc thang cỡ bằng RT. Mỗi bậc có một phần đáng kể số phân tử của bậc ngay dưới nó."
+  open:
+    en: "The step is small beside RT. The molecules spread over many rungs. The lowest one is still the fullest."
+    vi: "Bậc thang nhỏ so với RT. Các phân tử trải ra trên nhiều bậc. Bậc thấp nhất vẫn đông nhất."
+checks:
+  - in: {warm: 300, gap: 2.55}
+    out: {ratio: 0.35976112205130811, lowest: 64.02388779486918, mean: 0.56191701947868755, say: some}
+  - in: {warm: 600, gap: 2.55}
+    out: {ratio: 0.59980090200941516, lowest: 40.01990979905848, mean: 1.49875625662586121, say: open}
+  - in: {warm: 300, gap: 27.9}
+    out: {ratio: 0.00001387628879542, lowest: 99.99861237112046, mean: 0.00001387648134948, say: closed}
+  - in: {warm: 800, gap: 1.5}
+    out: {ratio: 0.79810854805205211, lowest: 20.18914519479479, mean: 3.95315671045756956, say: open}
