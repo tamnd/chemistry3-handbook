@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
-<!-- figure s13-07-d-has-more-leaves from figs/S13/s13-07-d-has-more-leaves.py, function leaves; no label -->
-<metadata id="m3-figure">{"name": "s13-07-d-has-more-leaves", "source": "figs/S13/s13-07-d-has-more-leaves.py", "function": "leaves", "labels": [], "sha256": "08f5e2569e00073f5f351cbc7aea618bd5abb4bb4a4229037945af1129c7d47a", "kind": "orbital", "alt": "Two d clouds in space, each with three axes. The left one has four leaves in the shape of a cross. The right one has two leaves along the upright axis and a ring around the middle."}</metadata>
+<!-- figure s13-07-d-has-more-leaves from figs/S13/s13-07-d-has-more-leaves.py, function leaves; fig:roo-d-has-more-leaves -->
+<metadata id="m3-figure">{"name": "s13-07-d-has-more-leaves", "source": "figs/S13/s13-07-d-has-more-leaves.py", "function": "leaves", "labels": ["fig:roo-d-has-more-leaves"], "sha256": "08f5e2569e00073f5f351cbc7aea618bd5abb4bb4a4229037945af1129c7d47a", "kind": "orbital", "alt": "Two d clouds in space, each with three axes. The left one has four leaves in the shape of a cross. The right one has two leaves along the upright axis and a ring around the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

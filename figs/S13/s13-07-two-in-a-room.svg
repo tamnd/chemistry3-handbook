@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.12pt" height="72.07pt" viewBox="0 0 343.12 72.07">
-<!-- figure s13-07-two-in-a-room from figs/S13/s13-07-two-in-a-room.py, function rooms; no label -->
-<metadata id="m3-figure">{"name": "s13-07-two-in-a-room", "source": "figs/S13/s13-07-two-in-a-room.py", "function": "rooms", "labels": [], "sha256": "1c375a923a3fe212c869d242a1e97a061dcfaa009955cb3b70cc96ee37583e44", "kind": "orbital", "alt": "Four boxes. The first is empty. The second has one arrow up. The third has two arrows, one up and one down. The fourth has three arrows and a red cross through it."}</metadata>
+<!-- figure s13-07-two-in-a-room from figs/S13/s13-07-two-in-a-room.py, function rooms; fig:roo-two-in-a-room -->
+<metadata id="m3-figure">{"name": "s13-07-two-in-a-room", "source": "figs/S13/s13-07-two-in-a-room.py", "function": "rooms", "labels": ["fig:roo-two-in-a-room"], "sha256": "1c375a923a3fe212c869d242a1e97a061dcfaa009955cb3b70cc96ee37583e44", "kind": "orbital", "alt": "Four boxes. The first is empty. The second has one arrow up. The third has two arrows, one up and one down. The fourth has three arrows and a red cross through it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

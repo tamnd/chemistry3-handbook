@@ -66,7 +66,7 @@ In a drawing we use a box for the room and an arrow for each electron (@fig:roo-
 A room can be empty, or it holds one electron or two. Three never happen.
 :::
 
-Why does one arrow go up and the other one down? An electron is also a tiny magnet, and this magnet has two states. In a full room one electron is in the one state and one is in the other. The arrows are the names of the two states, no more. We could also write A and B.
+Why does one arrow go up and the other one down? An electron is also a tiny magnet, and this magnet has two states. In a full room one electron is in the one state and one is in the other. The arrows are the names of the two states, no more (@fig:roo-what-the-arrow-means). We could also write A and B.
 
 ::: figure fig:roo-what-the-arrow-means {fig=s13-07-what-the-arrow-means width=1}
 An arrow is a name for one of two states.
@@ -75,7 +75,7 @@ An arrow is a name for one of two states.
 ::: misconception mis:roo-turning (The arrow shows which way the electron turns)
 The property behind the arrows is called *spin*. The word comes from an early picture, in which the electron was a ball that turned like a top. A review of 74 studies names three that found this picture among learners [@krijtenburg2017].
 
-It does not work. Nobody has found a size of the electron, so there is no ball that could turn. An arrow up does not mean "to the right", and an electron with the arrow up is not in the upper part of the room.
+It does not work. An arrow is a name for a state (@sec:roo-two-electrons). Nobody has found a size of the electron, so there is no ball that could turn. An arrow up does not mean "to the right", and an electron with the arrow up is not in the upper part of the room.
 :::
 
 ::: check chk:the-shape-of-a-room

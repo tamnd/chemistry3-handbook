@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure s13-07-house-with-floors from figs/S13/s13-07-house-with-floors.py, function house; no label -->
-<metadata id="m3-figure">{"name": "s13-07-house-with-floors", "source": "figs/S13/s13-07-house-with-floors.py", "function": "house", "labels": [], "sha256": "4594e7211c70925a6e2034a1496127eacbde2cc16ef9cc0c820877b01080e83e", "kind": "drawing", "alt": "A house with three floors. Floor 1 has one flat with one room, 1s. Floor 2 has the flats 2s with one room and 2p with three rooms. Floor 3 has 3s with one room, 3p with three and 3d with five. Words at the side: a floor is a shell, a flat is a subshell, a room is an orbital, and two electrons fit into a room."}</metadata>
+<!-- figure s13-07-house-with-floors from figs/S13/s13-07-house-with-floors.py, function house; fig:roo-house-with-floors -->
+<metadata id="m3-figure">{"name": "s13-07-house-with-floors", "source": "figs/S13/s13-07-house-with-floors.py", "function": "house", "labels": ["fig:roo-house-with-floors"], "sha256": "4594e7211c70925a6e2034a1496127eacbde2cc16ef9cc0c820877b01080e83e", "kind": "drawing", "alt": "A house with three floors. Floor 1 has one flat with one room, 1s. Floor 2 has the flats 2s with one room and 2p with three rooms. Floor 3 has 3s with one room, 3p with three and 3d with five. Words at the side: a floor is a shell, a flat is a subshell, a room is an orbital, and two electrons fit into a room."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

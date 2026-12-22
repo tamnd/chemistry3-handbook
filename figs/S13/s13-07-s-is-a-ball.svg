@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
-<!-- figure s13-07-s-is-a-ball from figs/S13/s13-07-s-is-a-ball.py, function balls; no label -->
-<metadata id="m3-figure">{"name": "s13-07-s-is-a-ball", "source": "figs/S13/s13-07-s-is-a-ball.py", "function": "balls", "labels": [], "sha256": "7ae61166def27b401172bfed54ccfb0f5ec481f94c4030eb150908c6738212bb", "kind": "orbital", "alt": "Two round clouds of dots, cut open through the nucleus, in one scale. 1s is small and thick in the middle. 2s has a small thick middle, then a thin ring with no dots, and around it a wide thin cloud."}</metadata>
+<!-- figure s13-07-s-is-a-ball from figs/S13/s13-07-s-is-a-ball.py, function balls; fig:roo-s-is-a-ball -->
+<metadata id="m3-figure">{"name": "s13-07-s-is-a-ball", "source": "figs/S13/s13-07-s-is-a-ball.py", "function": "balls", "labels": ["fig:roo-s-is-a-ball"], "sha256": "7ae61166def27b401172bfed54ccfb0f5ec481f94c4030eb150908c6738212bb", "kind": "orbital", "alt": "Two round clouds of dots, cut open through the nucleus, in one scale. 1s is small and thick in the middle. 2s has a small thick middle, then a thin ring with no dots, and around it a wide thin cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

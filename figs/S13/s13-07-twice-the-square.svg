@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
-<!-- figure s13-07-twice-the-square from figs/S13/s13-07-twice-the-square.py, function squares; no label -->
-<metadata id="m3-figure">{"name": "s13-07-twice-the-square", "source": "figs/S13/s13-07-twice-the-square.py", "function": "squares", "labels": [], "sha256": "fe7ca22d46301682a8684da0e7ab2383da9986d8202b4b34ed5ca2acd1240693", "kind": "drawing", "alt": "Three squares of tiles with two electrons on each tile. The first has 1 tile. The second has 2 times 2 tiles: one s tile and three p tiles around its corner. The third has 3 times 3 tiles, with five more d tiles around the corner. Below: 2 times 1, 2 times 4, 2 times 9."}</metadata>
+<!-- figure s13-07-twice-the-square from figs/S13/s13-07-twice-the-square.py, function squares; fig:roo-twice-the-square -->
+<metadata id="m3-figure">{"name": "s13-07-twice-the-square", "source": "figs/S13/s13-07-twice-the-square.py", "function": "squares", "labels": ["fig:roo-twice-the-square"], "sha256": "fe7ca22d46301682a8684da0e7ab2383da9986d8202b4b34ed5ca2acd1240693", "kind": "drawing", "alt": "Three squares of tiles with two electrons on each tile. The first has 1 tile. The second has 2 times 2 tiles: one s tile and three p tiles around its corner. The third has 3 times 3 tiles, with five more d tiles around the corner. Below: 2 times 1, 2 times 4, 2 times 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

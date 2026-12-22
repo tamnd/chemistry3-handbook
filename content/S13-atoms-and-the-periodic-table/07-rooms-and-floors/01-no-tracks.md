@@ -24,7 +24,7 @@ Now take a new hydrogen atom, in the same state as the first one. Look again, an
 One, ten and a hundred looks at hydrogen, simulated. Each dot comes from a new atom. The nucleus is the red spot, drawn far too large.
 :::
 
-Do not try to join the dots with a line. They do not belong to one journey. The first dot and the second one come from two different atoms.
+Do not try to join the dots with a line. They are not the steps of one electron. The first dot and the second one come from two different atoms.
 
 Nobody has made this experiment in exactly this simple way. A program throws the dots for us. The theory of the atom tells it how often the electron is found at each place. The theory gives the energies of hydrogen correctly to many digits, so we can trust its dots.
 
@@ -44,20 +44,20 @@ Hydrogen in three views. The glow is the red light of Chapter 5. The cloud is on
 
 ## A cloud has no edge {#sec:roo-no-edge}
 
-How large is the atom in the cloud? You may want to draw a line round it. Try it, and some dots will lie outside. Draw a larger line, and there will still be a few.
+How large is the atom in the cloud? You may want to draw a line round it, as in @fig:roo-cloud-is-not-a-skin. Some dots lie outside. With a larger line there are still a few.
 
 ::: figure fig:roo-cloud-is-not-a-skin {fig=s13-07-cloud-is-not-a-skin width=1}
-A cloud of hydrogen with two lines that we drew. The inner one has a radius of 0.14 nm and the outer one of 0.22 nm.
+A cloud of hydrogen with two lines that we drew. The inner one has a radius of 0.14 nm and the outer one of 0.22 nm. The looks are counted in space, before they are laid flat on the page.
 :::
 
-In @fig:roo-cloud-is-not-a-skin the inner line holds 90 of 100 looks and the outer one holds 99 of 100. When a book draws an atom with an edge, somebody has chosen such a line. The atom has no skin there. The cloud gets thinner and thinner, and it never stops at a wall.
+The inner line holds 90 of 100 looks and the outer one holds 99 of 100. When a book draws an atom with an edge, somebody has chosen such a line. The atom has no skin there. The cloud gets thinner and thinner, and it never stops at a wall.
 
 ## What the cloud is not {#sec:roo-what-it-is-not}
 
 ::: misconception mis:roo-raisins (The electrons sit in the cloud like raisins in a cake)
 Many people replace the tracks by a cloud, and then they put the little balls back into it. They think of a real fog, with five electrons in it like raisins in a cake. Students in an interview study described it like that [@harrison1996].
 
-Test the idea on hydrogen. It has *one* electron, and its cloud has thousands of dots. So a dot cannot be an electron. One dot is one look, and the electron is not something in the cloud. The cloud is the map of the places where you find it (@fig:roo-raisins-are-wrong).
+Test the idea on hydrogen. It has *one* electron, and its cloud has thousands of dots. So a dot cannot be an electron. One dot is one look (@sec:roo-one-look), and the electron is not something in the cloud. The cloud is the map of the places where you find it (@fig:roo-raisins-are-wrong).
 :::
 
 ::: figure fig:roo-raisins-are-wrong {fig=s13-07-raisins-are-wrong width=1}
@@ -73,7 +73,7 @@ But we found the shells in a list of prices (@sec:the-jumps-make-groups). A shel
 ::: misconception mis:roo-tracks (The tracks are there, only too small to see)
 Perhaps the cloud is what a fast electron on a track looks like, as the wings of a fly look like a grey patch? Then a better camera would show the track.
 
-The experiments say no. A tube of hydrogen that rests in the dark sends out nothing. An electron that ran in a circle would send out light all the time and fall into the nucleus. Atoms do not do that. And our theory of the atom, which gives the right energies, has no track in it. It has only the cloud.
+The experiments say no. A tube of hydrogen that rests in the dark sends out nothing. By the laws of electricity, an electron that ran in a circle would send out light all the time and fall into the nucleus. Atoms do not do that. What we have are single looks (@sec:roo-one-look), and they join to no line. And our theory of the atom, which gives the right energies, has no track in it. It has only the cloud.
 :::
 
 ## Two pictures for two jobs {#sec:roo-two-jobs}

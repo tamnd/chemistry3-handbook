@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="95.12pt" viewBox="0 0 386.72 95.12">
-<!-- figure s13-07-what-the-arrow-means from figs/S13/s13-07-what-the-arrow-means.py, function arrows; no label -->
-<metadata id="m3-figure">{"name": "s13-07-what-the-arrow-means", "source": "figs/S13/s13-07-what-the-arrow-means.py", "function": "arrows", "labels": [], "sha256": "ec7c1bd07bd452750a60a5990069deeb9e11e5a62c8b188cf30424a228ae03be", "kind": "drawing", "alt": "Left: a box with an arrow up, named one state, and a box with an arrow down, named the other state. Right, with a red cross: a blue ball with an axis and a bent arrow around it, as if it turned."}</metadata>
+<!-- figure s13-07-what-the-arrow-means from figs/S13/s13-07-what-the-arrow-means.py, function arrows; fig:roo-what-the-arrow-means -->
+<metadata id="m3-figure">{"name": "s13-07-what-the-arrow-means", "source": "figs/S13/s13-07-what-the-arrow-means.py", "function": "arrows", "labels": ["fig:roo-what-the-arrow-means"], "sha256": "ec7c1bd07bd452750a60a5990069deeb9e11e5a62c8b188cf30424a228ae03be", "kind": "drawing", "alt": "Left: a box with an arrow up, named one state, and a box with an arrow down, named the other state. Right, with a red cross: a blue ball with an axis and a bent arrow around it, as if it turned."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

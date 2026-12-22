@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
-<!-- figure s13-07-p-has-two-halves from figs/S13/s13-07-p-has-two-halves.py, function halves; no label -->
-<metadata id="m3-figure">{"name": "s13-07-p-has-two-halves", "source": "figs/S13/s13-07-p-has-two-halves.py", "function": "halves", "labels": [], "sha256": "822dbca7b5733136ef77aace1c57cf5670d63226097f9a869a39df3c53a5cd2f", "kind": "orbital", "alt": "One p cloud in two pictures. Left: the whole cloud in space with three axes, one half above and one half below the nucleus. Right: a cut through it. A dashed red line lies between the two halves, and no dot lies on it."}</metadata>
+<!-- figure s13-07-p-has-two-halves from figs/S13/s13-07-p-has-two-halves.py, function halves; fig:roo-p-has-two-halves -->
+<metadata id="m3-figure">{"name": "s13-07-p-has-two-halves", "source": "figs/S13/s13-07-p-has-two-halves.py", "function": "halves", "labels": ["fig:roo-p-has-two-halves"], "sha256": "822dbca7b5733136ef77aace1c57cf5670d63226097f9a869a39df3c53a5cd2f", "kind": "orbital", "alt": "One p cloud in two pictures. Left: the whole cloud in space with three axes, one half above and one half below the nucleus. Right: a cut through it. A dashed red line lies between the two halves, and no dot lies on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -61,7 +61,7 @@ And it can mislead you about the floors. In a house the third floor lies above t
 ::: misconception mis:roo-full-with-eight (Each shell is full with eight)
 Potassium has the shells 2, 8, 8, 1. So the third shell seems to be full with eight, and "eight is full" becomes a law in the head. The idea has a strong helper. In a study with over 300 college students, many agreed that a full shell makes any particle stable [@taber2003].
 
-Count the rooms. Only the second shell is full with eight. The first one is full with 2, and the third has 18 places. In argon the third shell holds 8 electrons, and its ten places in 3d are empty. The numbers of zinc are 2, 8, 18, 2.
+Count the rooms, as in @sec:roo-count-the-places. Only the second shell is full with eight. The first one is full with 2, and the third has 18 places. In argon the third shell holds 8 electrons, and its ten places in 3d are empty. The numbers of zinc are 2, 8, 18, 2.
 :::
 
 Now go back to your prediction at the beginning of the chapter. The third shell can hold more than eight, and the list 2, 8, 8, 1 is right all the same. So the last electron of potassium had ten free places in the third shell, and it went to the fourth. The house does not say why.

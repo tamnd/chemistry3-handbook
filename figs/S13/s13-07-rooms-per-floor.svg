@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure s13-07-rooms-per-floor from figs/S13/s13-07-rooms-per-floor.py, function bars; no label -->
-<metadata id="m3-figure">{"name": "s13-07-rooms-per-floor", "source": "figs/S13/s13-07-rooms-per-floor.py", "function": "bars", "labels": [], "sha256": "4a38bc222980f02491080843bfa10bc2609f4aa6385193d509f43a0592b012d3", "kind": "graph", "alt": "Three bars that are built from boxes, one box for each room. Shell 1 has 1 room, s. Shell 2 has 4 rooms, 1 s and 3 p. Shell 3 has 9 rooms, 1 s, 3 p and 5 d. The places are 2, 8 and 18."}</metadata>
+<!-- figure s13-07-rooms-per-floor from figs/S13/s13-07-rooms-per-floor.py, function bars; fig:roo-rooms-per-floor -->
+<metadata id="m3-figure">{"name": "s13-07-rooms-per-floor", "source": "figs/S13/s13-07-rooms-per-floor.py", "function": "bars", "labels": ["fig:roo-rooms-per-floor"], "sha256": "4a38bc222980f02491080843bfa10bc2609f4aa6385193d509f43a0592b012d3", "kind": "graph", "alt": "Three bars that are built from boxes, one box for each room. Shell 1 has 1 room, s. Shell 2 has 4 rooms, 1 s and 3 p. Shell 3 has 9 rooms, 1 s, 3 p and 5 d. The places are 2, 8 and 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
