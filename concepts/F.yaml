@@ -694,7 +694,7 @@
     vi: bảng thành phần độ không đảm bảo đo
   forms:
     en: [uncertainty budgets]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/04-the-largest-line-rules
   prerequisites: []
 - id: type-a-evaluation
   term:
@@ -702,7 +702,7 @@
     vi: đánh giá loại A của độ không đảm bảo đo
   forms:
     en: [type A evaluations]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/02-two-ways-to-know
   prerequisites: [standard-uncertainty, standard-deviation-of-the-mean]
 - id: type-b-evaluation
   term:
@@ -710,7 +710,7 @@
     vi: đánh giá loại B của độ không đảm bảo đo
   forms:
     en: [type B evaluations]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/02-two-ways-to-know
   prerequisites: [standard-uncertainty]
 - id: propagation-of-uncertainty
   term:

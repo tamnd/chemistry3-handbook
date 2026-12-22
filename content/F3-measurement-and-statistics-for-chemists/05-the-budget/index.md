@@ -4,7 +4,7 @@ title: The Budget
 
 An empty cup stands on the kitchen scale, and the display shows 0.0 g. You push five fills of a syringe into the cup, 10 mL each. The display shows 50.7 g. This is the second part of the lab in Chapter 4. If you have not done it, take our simulated run, whose numbers we use here.
 
-Now divide. Fifty millilitres have a mass of 50.7 g, so one millilitre has 1.014 g. The air held the water up a little (@eq:tru-air), and with this correction it is 1.015 g/mL. Then you open a table. At 20 °C pure water has 0.998 g/mL [@nistfluid2026]. Your water is 1.7 percent too heavy.
+Now divide. Fifty millilitres have a mass of 50.7 g, so one millilitre has 1.014 g. The air held the water up a little. With the correction of @eq:tru-air it is 1.015 g/mL. Then you open a table. At 20 °C pure water has 0.998 g/mL [@nistfluid2026]. Your water is 1.7 percent too heavy.
 
 ::: figure fig:bud-opening {fig=f3-05-opening width=0.95}
 Five fills of 10 mL on a kitchen scale, and what a table says about the same volume of pure water. The display is simulated.
@@ -46,4 +46,4 @@ The answers: 0.92 g/mL; 0.4 percent; $0.1/\sqrt{12} = 0.03$ g; $\sqrt{3^2 + 4^2}
 
 ## Predict
 
-The budget of this measurement will have five lines. The largest one belongs to the marks of the syringe, with 2.3 percent. The scale has the second one, with 1.2 percent. Now somebody lends you a laboratory balance that is ten times better than the kitchen scale. Does the doubt of the density become ten times smaller, half as large, or hardly smaller at all? Write your answer down. @sec:where-to-spend-an-afternoon has ours.
+The budget of this measurement will have five lines. The largest one belongs to the marks of the syringe, with 2.3 percent. The scale has the second one, with 1.2 percent. Now somebody lends you a laboratory balance that is ten times better than the kitchen scale. Does the doubt of the density become ten times smaller, half as large, or hardly smaller at all? Write your answer down. You can test it yourself with @fig:bud-drag-a-line.

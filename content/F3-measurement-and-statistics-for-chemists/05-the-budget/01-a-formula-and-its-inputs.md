@@ -33,7 +33,7 @@ Some twigs have a number that you can use. The air holds the water up, and we kn
 
 What about the scale? It may show too much or too little, and you do not know which. You have no better value than its display. But if you leave it out of the formula, you will forget it. So put it in, with the factor 1. This looks like a joke, since multiplying by 1 changes nothing. It is meant in earnest: the *best value* of the factor is 1, and its doubt is not zero.
 
-::: model mod:bud-inputs (A result and its inputs)
+::: model mod:bud-inputs (A result and its inputs) {lean="none: a way to describe a measurement, with nothing to prove"}
 Assume three things:
 
 - The result is a formula of its inputs. Each effect that can change the result has a place in it.
@@ -44,6 +44,7 @@ Then the best values give the result, and the uncertainties of the inputs give t
 :::
 
 For the water in the cup, with the display $D$ and the volume $V$ by the marks, the formula becomes
+<!-- chb:allow U003 the factors k have no unit -->
 $$ \rho = \frac{D}{V}\; k_\mathrm{air}\, k_\mathrm{scale}\, k_\mathrm{step}\, k_\mathrm{marks}\, k_\mathrm{hand}\, k_\mathrm{temp}. $$ {#eq:bud-density}
 
 The factor for the air is 1.00105, and the five others are 1:

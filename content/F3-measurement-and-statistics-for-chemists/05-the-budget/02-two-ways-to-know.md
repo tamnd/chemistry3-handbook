@@ -34,7 +34,7 @@ So your own readings are silent here. Somebody else has to tell you, and that is
 An uncertainty that you compute from the scatter of repeated readings comes from a **type A evaluation**. An uncertainty that you find in any other way comes from a **type B evaluation**.
 :::
 
-"Any other way" is a wide door. The guide to uncertainty lists what may come through it: older measurements, experience with such materials and tools, the data of the maker, the certificate of a calibration, the uncertainty that stands beside a number in a handbook [@jcgm2008, 4.3.1]. @fig:bud-type-b shows three of them.
+"Any other way" is a wide door. The guide to uncertainty lists what may come through it [@jcgm2008, 4.3.1]. There are older measurements, and experience with such materials and tools. There are the data of the maker, the certificate of a calibration, and the uncertainty that stands beside a number in a handbook. @fig:bud-type-b shows three of them.
 
 ::: figure fig:bud-type-b {fig=f3-05-type-b width=1}
 Three places where an uncertainty of type B can come from: a tolerance printed on glass, a certificate, and a line in a table. All numbers in the picture are examples.
@@ -48,7 +48,7 @@ Type A sounds like science and type B like hearsay. Look at an example before yo
 
 Two people need the uncertainty of the same pipette. Ann fills it twice, weighs the water and computes $s$. Bo reads the certificate, where the maker has tested it a hundred times. Whose number do you trust? By @eq:sca-s-of-s an $s$ from two readings is uncertain by about 70 percent of itself. It is nearly worthless, although Ann measured it with her own hands.
 
-The guide says it without mercy: a type B evaluation "can be as reliable as a Type A evaluation, especially in a measurement situation where a Type A evaluation is based on a comparatively small number of statistically independent observations" [@jcgm2008, 4.3.2]. And the two types do not name two sorts of doubt. Both give a typical distance, and once it is found, nobody can see where it came from (@fig:bud-one-line-two-sources).
+The guide says it without mercy: a type B evaluation "can be as reliable as a Type A evaluation" [@jcgm2008, 4.3.2]. It adds that this holds above all when type A rests on few readings. And the two types do not name two sorts of doubt. Both give a typical distance, and once it is found, nobody can see where it came from (@fig:bud-one-line-two-sources).
 
 ::: figure fig:bud-one-line-two-sources {fig=f3-05-one-line-two-sources width=0.8}
 One uncertainty, found in two ways. The left range comes from ten weighings and the right one from a certificate. In the budget they count the same. The numbers are made up.

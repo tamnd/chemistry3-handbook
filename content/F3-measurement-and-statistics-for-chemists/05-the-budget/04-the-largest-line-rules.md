@@ -38,12 +38,13 @@ Draw each line as a square with the side $u_i$, as in @fig:bud-squares-that-add.
 The five lines as squares. Their sides are the uncertainties in percent. Their areas together are the area of the large square, whose side is the total.
 :::
 
-::: derivation der:bud-share (The share of a line)
+::: derivation der:bud-share (The share of a line) {lean="none: rests on the rule that the squares of independent errors add"}
 1. The squares add: $u^2 = u_1^2 + u_2^2 + \dots$
 2. Divide by $u^2$:
 $$ 1 = \frac{u_1^2}{u^2} + \frac{u_2^2}{u^2} + \dots $$ {#eq:bud-shares}
 Each term is the [share]{.idx} of one line. All shares together make 1.
 3. Take a line that is $q$ times smaller than the largest one. Its square is $q^2$ times smaller, and so is its share.
+<!-- chb:allow U003 q is a factor without a unit -->
 4. For $q = 3$ its share is a ninth of the largest share. The total of two lines 3 and 1 is $\sqrt{9 + 1} = 3.16$, and this is only 5 percent more than 3.
 :::
 
@@ -81,6 +82,7 @@ What a shorter line does to the total. (a) The hand is perfect, and the total fa
 A laboratory weighs \qty{100.28}{mg} of cadmium metal, dissolves it and fills up to 100 mL. The purity on the certificate is 0.9999. What is the concentration, and how good is it? The case is example A1 of [@ellison2012].
 
 The formula has three inputs:
+<!-- chb:allow U003 the concentration in this example is a mass per volume -->
 $$ c = \frac{m P}{V} = \frac{\qty{100.28}{mg} \times 0.9999}{\qty{0.1000}{L}} = \qty{1002.7}{mg/L}. $$
 
 The guide gives an uncertainty of 0.05 mg for the mass. The purity is good to ±0.0001, flat. For the volume the guide has three twigs, the maker of the flask, the filling to the line and the temperature of the room, and together they give 0.07 mL.

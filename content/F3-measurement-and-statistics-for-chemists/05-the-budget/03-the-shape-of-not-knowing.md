@@ -29,22 +29,22 @@ One die is flat: each number from 1 to 6 is equally likely. Now throw two and ad
 The 36 ways in which two dice can fall, sorted by their sum. Two flat things, added, make a triangle.
 :::
 
-::: derivation der:bud-triangle (The typical distance of a triangle)
+::: derivation der:bud-triangle (The typical distance of a triangle) {lean="none: rests on the rule that the squares of independent errors add"}
 1. Take two doubts that do not know of each other. Each is flat, from $-a/2$ to $+a/2$.
 2. Their sum lies between $-a$ and $+a$. As with the dice, it is mostly near the middle, and its shape is a triangle with the half width $a$.
 3. By @eq:bud-flat the square of each flat one is $\frac{1}{3}\left(\frac{a}{2}\right)^2 = \frac{a^2}{12}$.
-4. The two do not know of each other, so their squares add (@eq:sca-squares-add): $\frac{a^2}{12} + \frac{a^2}{12} = \frac{a^2}{6}$.
+4. The two do not know of each other, so their squares add, as in @eq:sca-squares-add: $\frac{a^2}{12} + \frac{a^2}{12} = \frac{a^2}{6}$.
 5. The root is the standard uncertainty of the triangle:
 $$ u = \frac{a}{\sqrt{6}} = 0.41\,a. $$ {#eq:bud-triangle}
 :::
 
-Test it with the dice. One die has the mean square distance $\frac{35}{12} = 2.92$ from its mean 3.5. For two dice you can count all 36 cases, and you find 5.83. That is two times as much, as step 4 says.
+Test it with the dice. One die has the mean square distance $\frac{35}{12} = 2.92$ from its mean 3.5. For two dice you can count all 36 cases, and you find 5.83. That is two times as much, as step 4 says. @fig:bud-flat-and-triangle puts the two shapes side by side, with a third one that we need in a moment.
 
 ::: figure fig:bud-flat-and-triangle {fig=f3-05-flat-and-triangle width=0.95}
 Three pictures of "within ±a". Flat: all places are equally likely. Triangle: the middle is more likely. Two spikes: it is one edge or the other. The dark piece on the axis is one standard uncertainty.
 :::
 
-Which of the two do you take? @fig:bud-flat-and-triangle shows what is at stake: 0.58 against 0.41. A guide for chemical laboratories works out a flask whose maker says "100 mL ± 0.1 mL". It takes the triangle, "because in an effective production process, the nominal value is more likely than extremes" [@ellison2012, example A1]. For our syringe we keep the flat shape. We know a limit from a standard and nothing about the factory. There is no proof for either choice. Say which one you took, and your reader can follow.
+Which of the two do you take? At stake is 0.58 against 0.41. A guide for chemical laboratories works out a flask whose maker says "100 mL ± 0.1 mL". It takes the triangle, "because in an effective production process, the nominal value is more likely than extremes" [@ellison2012, example A1]. For our syringe we keep the flat shape. We know a limit from a standard and nothing about the factory. There is no proof for either choice. Say which one you took, and your reader can follow.
 
 ## Two spikes {#sec:bud-two-spikes}
 
@@ -75,7 +75,7 @@ A flask of 100 mL has been made for 20 °C, and the maker allows an error of 0.0
 The room counts as much as the maker (@fig:bud-flask-between-two-temperatures). A better flask would help little. A thermometer would help more, and it costs less.
 
 ::: figure fig:bud-flask-between-two-temperatures {fig=f3-05-flask-between-two-temperatures width=0.85}
-The volume that 100 mL of water at 20 °C take at other temperatures. The band is what the maker of the flask allows. In the room of the example (between the thin lines) the water moves nearly as far as the band is wide. Data: [@nistfluid2026].
+The volume that 100 mL of water at 20 °C take at other temperatures. The band is what the maker of the flask allows. In the room of the example (between the thin lines) the water moves by three quarters of the width of the band. Data: [@nistfluid2026].
 :::
 
 ## Do not pay twice {#sec:bud-pay-twice}
