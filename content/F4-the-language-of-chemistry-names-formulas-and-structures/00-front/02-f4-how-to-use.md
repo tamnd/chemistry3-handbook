@@ -66,3 +66,7 @@ When your name for a molecule differs from ours, do not cross it out at once. Dr
 A **home lab** needs a table and the things of @sec:f4-kit. Most need paper only, and several are games for two or three people. A **data lab** needs paper or a computer, and uses real lists: the names of 1787, the words for lead in Europe, the small print on a pot of cream. No lab of this volume needs a school laboratory.
 
 Read the safety box of a lab from its first to its last line before you put anything on the table. Read the common rules once as well. They stand in @sec:f4-kit.
+
+## Moving figures
+
+Some of the figures move on the website: you can flip a chair, turn a ring, or choose two ends of a molecule and count the chain between them. In the PDF and in the EPUB they stand still, and you do the same with paper and pencil.
