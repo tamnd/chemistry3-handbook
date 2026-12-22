@@ -1,0 +1,58 @@
+# F3, chapter 3. Samples of N readings from a bell curve whose true standard deviation is 1, the s of each sample, and the exact
+# law of s. The readings are simulated: the Go model sims/F3/spread-of-s in the bundle of F3 (sims/web/F3) draws them from the
+# number in the last slider. The still picture is figs/F3/f3-03-s-from-three.py.
+sim: F3
+inputs:
+  - key: n
+    label: {en: "Readings in each sample, <var>N</var>", vi: "Số lần đo trong mỗi mẫu, <var>N</var>"}
+    min: 2
+    max: 50
+    step: 1
+    start: 3
+  - key: m
+    label: {en: "Samples so far", vi: "Số mẫu đã lấy"}
+    min: 1
+    max: 400
+    step: 1
+    start: 30
+  - key: seed
+    label: {en: "Another set of samples", vi: "Một loạt mẫu khác"}
+    min: 1
+    max: 40
+    step: 1
+    start: 1
+readout:
+  - key: s
+    label: {en: "<var>s</var> of the last sample, in σ", vi: "<var>s</var> của mẫu cuối, theo σ"}
+    digits: 2
+  - key: low
+    label: {en: "Samples below σ", vi: "Số mẫu dưới σ"}
+    unit: "%"
+    digits: 0
+  - key: law
+    label: {en: "Expected", vi: "Dự kiến"}
+    unit: "%"
+    digits: 0
+say:
+  few:
+    en: "Each dot is the s of one sample. Take more samples, and the bars grow towards the curve."
+    vi: "Mỗi chấm là s của một mẫu. Lấy thêm mẫu thì các cột tiến dần đến đường cong."
+  low:
+    en: "In the long run {law} of 100 samples give an s that is too small. One sample does not tell you on which side it lies."
+    vi: "Về lâu dài, cứ 100 mẫu thì {law} mẫu cho s quá nhỏ. Chỉ nhìn một mẫu thì không biết nó nằm ở phía nào."
+  many:
+    en: "With {n} readings the uncertainty of s is about {rule} percent of s."
+    vi: "Với {n} lần đo, độ không đảm bảo của s vào khoảng {rule} phần trăm của s."
+# The share of the law by another way: its height summed with the rule of Simpson, in Python. The s of the last sample again from
+# its readings, and the samples below σ counted one by one.
+checks:
+  - in: {n: 3, m: 30, seed: 1}
+    out: {s: 0.7360715518, low: 66.6666666667, law: 63.2120558829, rule: 50, say: low}
+  - in: {n: 3, m: 10, seed: 1}
+    out: {s: 1.7791074864, low: 70, law: 63.2120558829, say: few}
+  - in: {n: 5, m: 100, seed: 7}
+    out: {s: 1.3672786323, low: 59, law: 59.3994150290, rule: 35.3553390593, say: low}
+  - in: {n: 10, m: 200, seed: 4}
+    out: {s: 1.1076167206, low: 61, law: 56.2725811086, say: low}
+  - in: {n: 30, m: 400, seed: 2}
+    out: {s: 0.9878889686, low: 56.5, law: 53.4933758762, rule: 13.1306432860, say: many}

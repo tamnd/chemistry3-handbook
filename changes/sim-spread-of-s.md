@@ -1,0 +1,1 @@
+- Added: the simulation `spread-of-s` in F3, Section 3.5, with its block and a moving figure, and the first bundle of the simulations of F3.

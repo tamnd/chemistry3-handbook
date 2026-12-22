@@ -16,7 +16,7 @@ If ten students had handed in these numbers, you might praise number 7 for caref
 
 A standard deviation from a few readings is a result with an uncertainty of its own. How large is it? For the rod we do not know the true answer, so take a bell whose true standard deviation is known. Call it $\sigma$. @fig:sca-s-from-three draws samples from it, 30 of three readings and 30 of thirty readings, and marks the $s$ of each.
 
-::: figure fig:sca-s-from-three {fig=f3-03-s-from-three width=1}
+::: figure fig:sca-s-from-three {fig=f3-03-s-from-three width=1 interactive=spread-of-s}
 Thirty values of $s$, each from three readings (left) and each from thirty readings (right). All readings come from one bell curve, whose true standard deviation $\sigma$ is the line. The readings are simulated, with a fixed start of the random numbers.
 :::
 
@@ -47,6 +47,14 @@ How uncertain is an $s$ from 3, 5, 10 and 50 readings?
 Put them into @eq:sca-s-of-s:
 $$ \frac{1}{\sqrt{2 \times 2}} = 0.50, \qquad \frac{1}{\sqrt{2 \times 4}} = 0.35, \qquad \frac{1}{\sqrt{2 \times 9}} = 0.24, \qquad \frac{1}{\sqrt{2 \times 49}} = 0.10. $$
 From three readings $s$ is uncertain by half. Even fifty readings leave it uncertain by a tenth.
+:::
+
+::: simulation sim:sca-spread-of-s (A thousand hurried chemists) {sim=spread-of-s}
+The program draws the samples for you, as many as you like, and puts the share that it finds beside the exact one. Without any change a thousand chemists take three readings each.
+
+- Give each chemist five readings with `-n 5`, and then ten with `-n 10`. How many of 100 still find less than half of $\sigma$? Guess before you run it.
+- The share below $\sigma$ was 63 of 100. Try `-n 100`. Does the flattery ever stop?
+- The last line compares @eq:sca-s-of-s with the exact value for the bell. For which $N$ is the rule of thumb good to one part in a hundred?
 :::
 
 Two things follow at once. The first is about digits. A spreadsheet gives $s = 0.003036$ percent for the 100 results. With $N = 100$ the formula says that this is uncertain by 7 percent, or 0.0002. So write 0.0030 and stop. One or two digits are enough for a standard deviation, and most of the time the second one is already soft.
