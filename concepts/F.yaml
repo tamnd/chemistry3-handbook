@@ -1100,3 +1100,15 @@
     en: [hazardous wastes]
   home: F2/13-waste-and-storage/01-plan-the-waste-first
   prerequisites: [hazard]
+- id: incompatible-substances
+  term:
+    en: incompatible substances
+  forms:
+    en: [incompatible, incompatible liquids]
+  home: F2/13-waste-and-storage/03-the-right-bottle
+  prerequisites: [hazard]
+- id: secondary-containment
+  term:
+    en: secondary containment
+  home: F2/13-waste-and-storage/03-the-right-bottle
+  prerequisites: [hazardous-waste]
