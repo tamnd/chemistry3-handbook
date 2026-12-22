@@ -57,7 +57,11 @@ Do the two samples differ? If the bars are standard deviations from 9 readings, 
 
 Three authors wrote a list of rules for such bars, for readers of a journal of cell biology. The first one asks you to say in the legend what they show, since without it they are "meaningless, or misleading" [@cumming2007]. Another one is about small numbers. If you have only three readings, do not draw a bar at all. Draw the three points. This is what we did with Rayleigh's four weighings at the beginning of the chapter, and nobody could misread the dots.
 
-Some other habits help the reader of a graph. The axis carries the name and the unit, as the head of a column does. Measured values are points, and a line through them is a statement that needs a reason, for example a law that was fitted. When you use columns instead of points, their axis has to start at zero, because the eye takes the length of a column as the number.
+Some other habits help the reader of a graph. The axis carries the name and the unit, as the head of a column does. Measured values are points, and a line through them is a statement that needs a reason, for example a law that was fitted. When you use columns instead of points, their axis has to start at zero, because the eye takes the length of a column as the number (@fig:rep-columns-from-zero).
+
+::: figure fig:rep-columns-from-zero {fig=f3-07-columns-from-zero width=1}
+The same two yields, 71 and 74 percent, drawn three times. (a) The axis begins at 70, and the second column is four times as high. (b) The axis begins at zero. (c) Points with bars may use a short axis, because nobody reads them by their length. The bars are one standard uncertainty, 1 percent.
+:::
 
 ## When the bars overlap {#sec:rep-overlap}
 
