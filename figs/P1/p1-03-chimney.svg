@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.05pt" height="171.51pt" viewBox="0 0 313.05 171.51">
 <!-- figure p1-03-chimney from figs/P1/p1-03-chimney.py, function chimney; fig:lim-chimney -->
-<metadata id="m3-figure">{"name": "p1-03-chimney", "source": "figs/P1/p1-03-chimney.py", "function": "chimney", "labels": ["fig:lim-chimney"], "sha256": "d7e26dea65eb2b17a26ce195d1fcb84c59e2923813e48ffbd1e07fba23dc8c7c", "kind": "graph", "alt": "A graph of the percentage in the dry gas of a chimney against the air, from 1 to 2 times what methane needs. Carbon dioxide falls from 11.7 to 5.5 percent. Oxygen rises from zero to 11.1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-chimney", "source": "figs/P1/p1-03-chimney.py", "function": "chimney", "labels": ["fig:lim-chimney"], "sha256": "380bcd1595147fb28c9dadd441fcc8cb3d26160ad45f147276a527559c4e147f", "kind": "graph", "alt": "A graph of the percentage in the dry gas of a chimney against the air, from 1 to 2 times what methane needs. Carbon dioxide falls from 11.7 to 5.5 percent. Oxygen rises from zero to 11.1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

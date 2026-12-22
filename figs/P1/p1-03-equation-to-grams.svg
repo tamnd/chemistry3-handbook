@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="116.49pt" viewBox="0 0 377.17 116.49">
 <!-- figure p1-03-equation-to-grams from figs/P1/p1-03-equation-to-grams.py, function equation_to_grams; fig:lim-equation-to-grams -->
-<metadata id="m3-figure">{"name": "p1-03-equation-to-grams", "source": "figs/P1/p1-03-equation-to-grams.py", "function": "equation_to_grams", "labels": ["fig:lim-equation-to-grams"], "sha256": "bd1a3cc8b62f0577c730b93ecf66d2f1a20bdce0d54bbf84dd7e79e1fffd525e", "kind": "graph", "alt": "Three rows for N2 + 3 H2 to 2 NH3. Molecules: one of nitrogen and three of hydrogen, then two of ammonia. Moles: bars of 1 and 3 on the left, and a bar of 2 on the right, half as long together. Grams: bars of 28.01 and 6.05 on the left, and one of 34.06 on the right, together just as long."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-equation-to-grams", "source": "figs/P1/p1-03-equation-to-grams.py", "function": "equation_to_grams", "labels": ["fig:lim-equation-to-grams"], "sha256": "8b34e3180cab7a7fcbe19b527b0cb68107678bcb68ddb3fdd8be78bde8eb73bc", "kind": "graph", "alt": "Three rows for N2 + 3 H2 to 2 NH3. Molecules: one of nitrogen and three of hydrogen, then two of ammonia. Moles: bars of 1 and 3 on the left, and a bar of 2 on the right, half as long together. Grams: bars of 28.01 and 6.05 on the left, and one of 34.06 on the right, together just as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

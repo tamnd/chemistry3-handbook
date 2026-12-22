@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.58pt" height="210.92pt" viewBox="0 0 342.58 210.92">
 <!-- figure p1-03-start-change-end from figs/P1/p1-03-start-change-end.py, function start_change_end; fig:lim-start-change-end -->
-<metadata id="m3-figure">{"name": "p1-03-start-change-end", "source": "figs/P1/p1-03-start-change-end.py", "function": "start_change_end", "labels": ["fig:lim-start-change-end"], "sha256": "1e739492f995a703614150465b95462c83db4ff5dd232c748e0641fca6100f47", "kind": "graph", "alt": "Three rows of bars in mmol for soda, acid, carbon dioxide, water and citrate. Start: 23.808, 15.615, 0, 0, 0. Change: minus 23.808, minus 7.936, plus 23.808, plus 23.808, plus 7.936. End: 0, 7.679, 23.808, 23.808, 7.936."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-start-change-end", "source": "figs/P1/p1-03-start-change-end.py", "function": "start_change_end", "labels": ["fig:lim-start-change-end"], "sha256": "e4ccc8c5ef0f58c4bd05a4e2f56235668f79f310f794fc2a704cbb854d3d166f", "kind": "graph", "alt": "Three rows of bars in mmol for soda, acid, carbon dioxide, water and citrate. Start: 23.808, 15.615, 0, 0, 0. Change: minus 23.808, minus 7.936, plus 23.808, plus 23.808, plus 7.936. End: 0, 7.679, 23.808, 23.808, 7.936."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

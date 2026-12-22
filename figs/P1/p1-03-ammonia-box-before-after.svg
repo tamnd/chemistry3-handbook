@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="117.08pt" viewBox="0 0 377.76 117.08">
 <!-- figure p1-03-ammonia-box-before-after from figs/P1/p1-03-ammonia-box-before-after.py, function ammonia_box; fig:lim-ammonia-box -->
-<metadata id="m3-figure">{"name": "p1-03-ammonia-box-before-after", "source": "figs/P1/p1-03-ammonia-box-before-after.py", "function": "ammonia_box", "labels": ["fig:lim-ammonia-box"], "sha256": "2320e8d0891ef24a9100dc741129f679b67e368a434a1a235b0cf9067e6f1d10", "kind": "particles", "alt": "Two boxes. Before: four molecules of nitrogen and six of hydrogen. After: two molecules of nitrogen and four of ammonia, and no hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-ammonia-box-before-after", "source": "figs/P1/p1-03-ammonia-box-before-after.py", "function": "ammonia_box", "labels": ["fig:lim-ammonia-box"], "sha256": "5dea3281f5c8fc6f8e038fb2d0234e8ed942b80b1d180509e4a094cec8aa127a", "kind": "particles", "alt": "Two boxes. Before: four molecules of nitrogen and six of hydrogen. After: two molecules of nitrogen and four of ammonia, and no hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

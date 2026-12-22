@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.47pt" height="127.22pt" viewBox="0 0 379.47 127.22">
 <!-- figure p1-03-furnace-count from figs/P1/p1-03-furnace-count.py, function furnace_count; fig:lim-furnace-count -->
-<metadata id="m3-figure">{"name": "p1-03-furnace-count", "source": "figs/P1/p1-03-furnace-count.py", "function": "furnace_count", "labels": ["fig:lim-furnace-count"], "sha256": "673d9e7beece31656611a59b4d084b94eb737a14a4afa1d5a55d59d6e712acf7", "kind": "graph", "alt": "Three pairs of bars for Fe2O3 and CO. Mass: 10.0 g and 10.0 g, equal. Amount: 0.0626 mol and 0.357 mol. Amount divided by the coefficient: 0.0626 mol and 0.119 mol. The iron oxide has the shorter bar in the last pair."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-furnace-count", "source": "figs/P1/p1-03-furnace-count.py", "function": "furnace_count", "labels": ["fig:lim-furnace-count"], "sha256": "7b738dc30d90f8c53f9718bbe6c67e132b87b8ed70b76e8c2c1add5fff4d1e36", "kind": "graph", "alt": "Three pairs of bars for Fe2O3 and CO. Mass: 10.0 g and 10.0 g, equal. Amount: 0.0626 mol and 0.357 mol. Amount divided by the coefficient: 0.0626 mol and 0.119 mol. The iron oxide has the shorter bar in the last pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
