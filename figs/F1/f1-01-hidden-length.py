@@ -1,6 +1,7 @@
 """F1, Chapter 1, fig:uni-hidden-length. The length k_B T/(viscosity D) of water between -19 and 100 °C, from two groups."""
 
-from _f1_01 import COLD, DIFFUSION, NUMBER, UNIT, hidden_length
+from _f1_01 import DIFFUSION, NUMBER, UNIT
+from _f1_01b import COLD, hidden_length
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.11pt" height="174.89pt" viewBox="0 0 348.11 174.89">
 <!-- figure f1-01-hidden-length from figs/F1/f1-01-hidden-length.py, function hidden; fig:uni-hidden-length -->
-<metadata id="m3-figure">{"name": "f1-01-hidden-length", "source": "figs/F1/f1-01-hidden-length.py", "function": "hidden", "labels": ["fig:uni-hidden-length"], "sha256": "d4973b59df87d36ed246cb22582d4e70fc9739f34395640bed2921042b71307b", "kind": "graph", "alt": "A graph of a length in nanometres, from 0 to 2.5, against the temperature from minus 20 to 100 degrees Celsius. Twelve points of one group rise slowly from 1.86 at 0 degrees to 2.12 at 100 degrees. Eight points of another group with error bars lie between 1.92 and 2.08, five of them below 0 degrees. All points are near 2."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-hidden-length", "source": "figs/F1/f1-01-hidden-length.py", "function": "hidden", "labels": ["fig:uni-hidden-length"], "sha256": "10b793c537bb480a218e90bc8fb820e8d7d95ed7b1843a8ac6f7496175c2400c", "kind": "graph", "alt": "A graph of a length in nanometres, from 0 to 2.5, against the temperature from minus 20 to 100 degrees Celsius. Twelve points of one group rise slowly from 1.86 at 0 degrees to 2.12 at 100 degrees. Eight points of another group with error bars lie between 1.92 and 2.08, five of them below 0 degrees. All points are near 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

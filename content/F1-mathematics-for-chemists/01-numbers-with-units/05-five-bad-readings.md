@@ -1,5 +1,5 @@
 ---
-title: Five readings that go wrong
+title: Five bad readings
 ---
 
 In a study at an American university 198 students of calculus computed areas and volumes on paper [@dorko2015]. The numbers were easy. But 73 percent of the students wrote a wrong unit at least once, and most often it was a unit of length for an area or a volume. So the units are not the easy part of a problem. Here are five readings that go wrong. The boxes are ours and not from the study. Answer the question in each box before you read on.

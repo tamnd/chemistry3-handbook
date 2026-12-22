@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.09pt" height="108.2pt" viewBox="0 0 367.09 108.2">
 <!-- figure f1-01-ball-sizes from figs/F1/f1-01-ball-sizes.py, function ball_sizes; fig:uni-ball-sizes -->
-<metadata id="m3-figure">{"name": "f1-01-ball-sizes", "source": "figs/F1/f1-01-ball-sizes.py", "function": "ball_sizes", "labels": ["fig:uni-ball-sizes"], "sha256": "966bd0415a6f9cadca6f13616476155f665ad4e0afc97227b7803adb35eebb04", "kind": "drawing", "alt": "On the left two circles that touch, two neighbours in ice with their centres 2.76 ångströms apart. In the middle a smaller ball with the radius 1.07 ångströms, from six pi. On the right a larger ball with the radius 1.60 ångströms, from four pi."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-ball-sizes", "source": "figs/F1/f1-01-ball-sizes.py", "function": "ball_sizes", "labels": ["fig:uni-ball-sizes"], "sha256": "343317be6c2e49b9dab651c305eeee69ba3f08779fdbb136c95fa8118a4acb2a", "kind": "drawing", "alt": "On the left two circles that touch, two neighbours in ice with their centres 2.76 ångströms apart. In the middle a smaller ball with the radius 1.07 ångströms, from six pi. On the right a larger ball with the radius 1.60 ångströms, from four pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

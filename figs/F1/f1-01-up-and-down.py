@@ -2,7 +2,8 @@
 
 import math
 
-from _f1_01 import DIFFUSION, NUMBER, UNIT, WHOLE, hidden_length, viscosity
+from _f1_01 import DIFFUSION, NUMBER, UNIT, WHOLE, viscosity
+from _f1_01b import hidden_length
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph

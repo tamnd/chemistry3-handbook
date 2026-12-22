@@ -27,7 +27,7 @@ In warm water two things change. The molecules get away faster, so $D$ grows. An
 3. **The length.** Compute it at 25 °C. Take care of the kelvins and of the powers of ten in the heads.
 4. **All seven columns.** Compute the length for the others. Plot it against $t$, with an axis that begins at zero.
 5. **The number in front.** Einstein's theory for a small ball in a liquid says $D = k_\mathrm{B}T/(6\pi\eta r)$ when the liquid sticks to the ball. When it slips along the ball, $4\pi$ stands in place of $6\pi$ [@aitken2021]. Which two radii do you get at 25 °C? Compare them with ice, where the centres of two neighbours are 2.76 Å apart (@sec:axes-that-lean).
-6. **A test in the cold.** Very clean water can stay liquid far below 0 °C. At −19.15 °C its viscosity is 4.18 mPa s. Use your length, and predict $D$. Do it before you read on.
+6. **A test in the cold.** Clean water can stay liquid far below 0 °C. At −19.15 °C its viscosity is 4.18 mPa s. Use your length, and predict $D$. Do it before you read on.
 
 :::
 
