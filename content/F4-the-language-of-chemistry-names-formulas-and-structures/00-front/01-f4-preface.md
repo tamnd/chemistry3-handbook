@@ -44,7 +44,7 @@ Not sure if you are ready? @sec:f4-are-you-ready has twelve short questions, and
 You should know who made what you read. One author plans and leads this book. AI agents wrote most of the text, the figures and the programs, and other agents read each chapter and repaired it. Machines make mistakes with great calm, so nothing here rests on their word:
 
 - A program draws each molecule from its record, and it counts the hidden hydrogens in two ways. They must agree.
-- The names, the lines and the keys of the sixty substances were compared with an open database, and other programs made names and keys again from our drawings.
+- The names, the lines and the keys of the sixty substances were compared with an open database. One program made each key again from the line. Another one drew a structure from each name, and in 53 of the 60 cases its key was the same. The other seven are two solids, laughing gas and the four complexes, which it cannot read or draws in another way.
 - A program counts the atoms and the charges on both sides of each marked equation.
 - The data and the history come from papers and tables with their names. The files are in the repository of the book.
 - A sentence on safety or on first aid was read once more by a reader who does only that.

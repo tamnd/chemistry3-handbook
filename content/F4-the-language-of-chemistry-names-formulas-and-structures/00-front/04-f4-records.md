@@ -35,4 +35,4 @@ Do the four steps now with one word from a packet in your kitchen. Chapter 1 has
 
 ## What a record is not
 
-A record has also a part on hazards. It speaks of the pure substance in a laboratory or a factory, and not of the pinch in your soup. On the other hand, a record with no warning is no promise that a substance is harmless. It can also mean that nobody has looked. So a record does not tell you what you may eat, take or mix. If you ask yourself that question, ask a pharmacist, a doctor or the poison centre.
+A record has also a part on hazards. It speaks of the pure substance in a laboratory or a factory, and not of the pinch in your soup. On the other hand, a record with no warning is no promise that a substance is harmless. It can also mean that nobody has looked. So a record does not tell you what you may eat, take or mix. If you ask yourself that question, ask a pharmacist, a doctor or the poison centre. If somebody has already swallowed something, do not search for a record. Call.

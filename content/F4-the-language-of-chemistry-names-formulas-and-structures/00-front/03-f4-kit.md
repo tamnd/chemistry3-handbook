@@ -35,13 +35,13 @@ Each lab has its own safety box. The rules on this page hold in all of them, so 
 Eight rules for the table. The text gives the reason for each one. A rule with a reason is easier to keep.
 :::
 
-1. **Glasses on, for points and for drops.** Everybody at the table wears safety glasses when toothpicks are out and when vinegar foams, also the one who only looks. A toothpick can jump out of the clay, and an eye has no second try. Glasses for reading do not close the sides. For labs with paper you need none.
+1. **Glasses on, for points and for powders.** Everybody at the table wears safety glasses when toothpicks are out, also the one who only looks. A toothpick can jump out of the clay, and an eye has no second try. In the lab with the two white powders, glasses **and gloves** are on from the first packet to the last rinse, because washing soda irritates the eyes and the foam throws drops. Glasses for reading do not close the sides. For labs with paper you need neither.
 2. **The ball lies on the table, not in the palm.** A toothpick that goes through a soft ball goes on into the hand behind it. So push it in from above, with the ball on the table.
 3. **Count the points at the end.** Each model lab says how many toothpicks it uses. Take the models apart on the same day, count, and wrap the toothpicks in paper before they go into the bin. The one that you miss will be found by a bare foot.
 4. **No small child and no pet.** Clay, toothpicks, coins and seeds can block the breath. No child under six years is in the room, and no animal. Clay is not food for anybody. Wash your hands when you have finished.
 5. **Read the whole name on the packet.** The word "soda" is on several packets, and one of them burns skin and eyes. Only the packet with $\ce{Na2CO3}$ comes to the table for this lab, beside the baking soda. A powder with no label is not for any lab.
 6. **No cup with a lid.** Vinegar and soda make more than half a litre of gas in one cup. A closed bottle, jar or bag can burst. So all cups are open, and your face stays away from the foam.
-7. **No cleaning product, ever.** Some of them give off a poisonous gas with vinegar [@poisoncontrolvinegar2026]. Do not mix them with anything, and do not use one to clean up after a lab. If you read the label of one for a lab about names, the bottle stays closed. The same holds for medicines: read the package, keep it closed, and put it back out of the reach of children.
+7. **No cleaning product, ever.** Some of them give off a poisonous gas with vinegar [@poisoncontrolvinegar2026]. Do not mix them with anything, and do not use one to clean up after a lab. For the lab of Chapter 13 you read the label of a closed package where it stands. Do not collect the packages in one place. Medicines and cleaning products stay where small children cannot reach them, also while you read.
 8. **The number on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 
 Nothing from a lab is eaten or drunk, even when it came from the kitchen. Write "not for drinking" on the cups. Cups, spoons and bags of a lab do not go back to the kitchen.
@@ -65,8 +65,9 @@ Nothing from a lab is eaten or drunk, even when it came from the kitchen. Write 
 
 ## If something goes wrong
 
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026]. If a point has hurt the eye, do not rub it, and see a doctor at once.
-- **Somebody cannot breathe, or a child has swallowed a coin:** call the emergency number at once.
-- **Something from a lab was swallowed:** call the poison centre at once, and do what they say.
-- **A prick or a cut:** wash it with clean water and cover it.
+- **Call the emergency number at once** if somebody does not wake up, has trouble breathing or has a fit. Do the same if somebody has swallowed a button battery, or a child has swallowed a coin.
+- **Vinegar or a powder in an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Let somebody call the poison centre while you rinse [@poisoncontrol2026].
+- **A point in an eye:** if it has gone in, do not rub, do not pull anything out, and call the emergency number at once [@nhseye2026]. If it only touched the eye, do not rub it, and see a doctor on the same day.
+- **Something from a lab was swallowed:** call the poison centre at once, and do not make the person throw up [@poisoncontrolfirstaid2026].
+- **A prick or a cut:** wash it with clean water and cover it. If a piece of wood stays in the skin and does not come out easily, see a doctor.
 - **If you are not sure, call.** The people at the other end of the line would rather have ten calls for nothing than miss one.

@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure, tint
 
 COLOURS = "real"
 RED, WATER, GLASS, CLAY = "#B3261E", tint("#5B8DB8", 0.7), "#5A6470", "#C98A5B"
-WORDS = [("glasses on: points", "and drops"), ("the ball on the table,", "not in the palm"), ("count the points", "at the end"),
+WORDS = [("glasses on: points,", "powders, drops"), ("the ball on the table,", "not in the palm"), ("count the points", "at the end"),
          ("no small child,", "no pet"), ("washing soda,", "never caustic soda"), ("no cup", "with a lid"), ("no cleaning", "product, ever"),
          ("the number", "on the wall")]
 
