@@ -99,7 +99,7 @@ So "dried" does not mean "without water". The powder in the tablet still has abo
 The same iron, weighed with more water and with less. Iron and sulfate have the same mass in both bars.
 :::
 
-All three masses are right, and each counts another thing. Only the smallest one tells you how much iron a person gets, so this is the number that you can check against the paper of your doctor. How much a person needs is for the doctor or the pharmacist to say, and more is not better: too much iron is a poison.
+All three masses are right, and each counts another thing. Only the smallest one tells you how much iron a person gets, so this is the number that you can check against the paper of your doctor. Whether a person needs iron at all, and how much, is for a doctor or a pharmacist to say. More is not better: too much iron is a poison.
 
 ::: check chk:water-in-the-crystal
 1. Name $\ce{CoCl2*6H2O}$. Write the formula of sodium carbonate decahydrate, where *deca* is ten.

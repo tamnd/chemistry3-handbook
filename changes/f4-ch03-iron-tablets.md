@@ -1,0 +1,1 @@
+- Safety: The opening of F4, Chapter 3 now says at once that tablets with iron can poison a small child, that the bottle stays closed and out of reach, and whom to call. Nobody needs a tablet for the chapter.
