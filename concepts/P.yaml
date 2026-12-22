@@ -662,7 +662,7 @@
     vi: chất xúc tác
   forms:
     en: [catalysts]
-  home: P2/07-the-way-over-the-hill
+  home: P2/07-the-way-over-the-hill/01-another-path
   prerequisites: [activation-energy]
   first_met: S17
 - id: acid

@@ -1,0 +1,91 @@
+"""Shared by the figures of P2, Chapter 7: the colours of the chapter, its glass with foam, and the numbers of the text.
+
+The same substance or path has the same colour in each figure. Each number that the text of the chapter gives and that
+more than one figure uses is checked here with an `assert`.
+"""
+
+import math
+import random
+
+from chb.figlib import BACK, tint
+
+# The colours of the chapter. Lines with these colours have a contrast of 3:1 or more on white.
+PEROXIDE = "#4C7391"     # hydrogen peroxide, and the path without a catalyst, grey-blue
+O2 = "#6D1A4D"           # oxygen, dark red
+IODIDE = "#9A6FC4"       # iodide, violet (as in Chapter 6)
+YEAST = "#A8651E"        # yeast and enzymes, brown
+MARK = "#0F6868"         # the path with a catalyst, a fit, a limit
+RED = "#B3471B"          # a second temperature, or something that does not work
+
+# The peroxide molecule for the boxes of particles: two oxygen atoms and a hydrogen atom at each end.
+SHAPES = {"H2O2": [("O", -0.52, 0), ("O", 0.52, 0), ("H", -0.82, 0.62), ("H", 0.82, -0.62)]}
+
+R = 8.31446261815324e-3  # kJ/(mol K)
+ZERO_C = 273.15
+ROOM = ZERO_C + 25       # K
+
+# The falling apart of hydrogen peroxide, for 1 mol of it: activation energies in kJ/mol, one for each path.
+WATER_EA = 210           # the O-O bond breaks in pure water (petersson2026)
+STEEL_EA = 14.8 * 4.184  # on the wall of a steel tube, from 14,800 cal/mol (lin1991)
+IODIDE_EA = 56           # with iodide (sweeney2014)
+CATALASE_EA = 12.9       # in the catalase of a mould (milek2018)
+HEAT = -285.83 + 191.17  # kJ/mol, the enthalpy change, H2O2(aq) -> H2O(l) + 1/2 O2(g) (wagman1968)
+assert round(STEEL_EA, 1) == 61.9 and round(HEAT, 2) == -94.66
+
+# Hydrogen iodide, H2 + I2 <-> 2 HI, all gases (hinshelwood1929, pages 47, 57 and 243 to 245, from Bodenstein 1899).
+CAL = 4.184e-3                                         # kJ in one thermochemical calorie
+HI_BACK, HI_FORTH, HI_GOLD = 44000 * CAL, 40000 * CAL, 25000 * CAL    # kJ/mol: 2 HI falls apart, forms, falls apart on gold
+assert [round(e) for e in (HI_BACK, HI_FORTH, HI_GOLD)] == [184, 167, 105]
+# At 700 K he gives 0.172 and 0.00310 for time in minutes and concentrations in mol per 22.4 L, and he counts the HI.
+# Two HI are one turn of the reaction, so each constant is halved. L/(mol s).
+KF, KB = (0.172 * 22.4 / 60 / 2, 0.00310 * 22.4 / 60 / 2)
+K_HI = KF / KB
+assert round(KF, 4) == 0.0321 and round(KB, 6) == 0.000579 and round(K_HI, 1) == 55.5
+
+
+def fraction(ea, kelvin=ROOM):
+    """The part exp(-Ea/RT) of the meetings that have the activation energy ea (kJ/mol)."""
+    return math.exp(-ea / (R * kelvin))
+
+
+def blob(x, y, w, h, seed=1, n=72):
+    """The outline of an enzyme as a lumpy closed curve around (x, y), w wide and h high. It is a sign, not a shape."""
+    rnd = random.Random(seed)
+    waves = [(k, 0.10 / k ** 0.5 * rnd.uniform(0.6, 1.0), rnd.uniform(0, 2 * math.pi)) for k in (2, 3, 5)]
+    out = []
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        q = 1 + sum(s * math.cos(k * a + p) for k, s, p in waves)
+        out.append((x + w / 2 * q * math.cos(a), y + h / 2 * q * math.sin(a)))
+    return out
+
+
+def glass(c, x, y, w, h, level, foam=0.0, over=False, bubbles=0, seed=1, yeast=False):
+    """An open glass with its lower left corner at (x, y): liquid up to `level`, foam of the height `foam` on it, all in
+    parts of h. With `over` the foam runs down the outer side."""
+    rnd = random.Random(seed)
+    top = y + level * h
+    c.path([(x, y), (x + w, y), (x + w, top), (x, top)], color=None, closed=True, layer=BACK, fill=tint(PEROXIDE, 0.88))
+    c.segment((x, top), (x + w, top), color="muted", width=0.5)
+    if yeast:
+        c.path([(x, y), (x + w, y), (x + w, y + 0.05 * h), (x, y + 0.05 * h)], color=None, closed=True, fill=YEAST)
+    for _ in range(bubbles):
+        c.circle((x + w * rnd.uniform(0.08, 0.92), y + h * rnd.uniform(0.08, max(level - 0.05, 0.1))), 0.05 * w,
+                 color="muted", width=0.4, fill="white")
+    r = 0.075 * w
+    rows = int(foam * h / (1.6 * r))
+    for j in range(rows):
+        wide = x + w * (1.10 if over and top + j * 1.6 * r > y + h else 1.0)
+        left = x - w * (0.10 if over and top + j * 1.6 * r > y + h else 0.0)
+        n = int((wide - left) / (1.75 * r)) - j % 2
+        for i in range(n):
+            q = r * rnd.uniform(0.7, 1.1)
+            edge = r + 0.9 * r * (j % 2)
+            c.circle((left + edge + (wide - left - 2 * edge) * i / max(n - 1, 1), top + r + (j + rnd.uniform(-0.12, 0.12))
+                      * 1.6 * r), q, color="muted", width=0.4, fill="white")
+    if over:
+        for i in range(9):
+            for side in (x - r, x + w + r):
+                c.circle((side + rnd.uniform(-0.4, 0.4) * r, y + h * (1.0 - 0.09 * i)), r * rnd.uniform(0.7, 1.0),
+                         color="muted", width=0.4, fill="white")
+    c.path([(x, y + h), (x, y), (x + w, y), (x + w, y + h)], width=1.1)

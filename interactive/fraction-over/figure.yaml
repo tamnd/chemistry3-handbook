@@ -1,0 +1,50 @@
+# P2, chapter 7. Two barriers and one temperature: the part f = exp(-Ea/RT) of the meetings that have at least the
+# activation energy, for the old path and for the path with a catalyst. The factor is the ratio of the two parts, which is
+# the ratio of the rate constants when both paths have the same A. Computed from the formula, not measured; the start of 80
+# and 50 kJ/mol is chosen. The still picture is figs/P2/p2-07-fraction-over.py.
+inputs:
+  - key: old
+    label: {en: "Barrier without the catalyst (kJ/mol)", vi: "Hàng rào khi không có chất xúc tác (kJ/mol)"}
+    min: 50
+    max: 100
+    step: 5
+    start: 80
+  - key: low
+    label: {en: "Barrier with the catalyst (kJ/mol)", vi: "Hàng rào khi có chất xúc tác (kJ/mol)"}
+    min: 10
+    max: 50
+    step: 5
+    start: 50
+  - key: temp
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 0
+    max: 500
+    step: 25
+    start: 25
+readout:
+  - key: power
+    label: {en: "Faster by this power of ten", vi: "Nhanh hơn theo luỹ thừa của mười"}
+    unit: ""
+    digits: 2
+say:
+  start:
+    en: "At {temp} °C the path of 50 kJ/mol is 180,000 times as fast as the path of 80. Now make it hotter and watch the two dots."
+    vi: "Ở {temp} °C, con đường 50 kJ/mol nhanh gấp 180 000 lần con đường 80. Hãy tăng nhiệt độ và quan sát hai chấm."
+  same:
+    en: "Two equal barriers: with the same <i>A</i> the second path is as fast as the first."
+    vi: "Hai hàng rào bằng nhau: với cùng <i>A</i>, con đường thứ hai nhanh bằng con đường thứ nhất."
+  hot:
+    en: "At {temp} °C the line is flat. The low barrier still helps, but much less than in the cold."
+    vi: "Ở {temp} °C, đường thẳng thoải. Hàng rào thấp vẫn có ích, nhưng ít hơn nhiều so với khi lạnh."
+  middle:
+    en: "The barrier falls from {old} to {low} kJ/mol, and the rate grows by a factor of ten to the power {power}."
+    vi: "Hàng rào giảm từ {old} xuống {low} kJ/mol, và tốc độ tăng gấp mười mũ {power} lần."
+checks:
+  - in: {old: 80, low: 50, temp: 25}
+    out: {power: 5.255772609817004, say: start}
+  - in: {old: 50, low: 50, temp: 100}
+    out: {power: 0, say: same}
+  - in: {old: 80, low: 50, temp: 500}
+    out: {power: 2.026784716571092, say: hot}
+  - in: {old: 100, low: 10, temp: 0}
+    out: {power: 17.210418491125097, say: middle}
