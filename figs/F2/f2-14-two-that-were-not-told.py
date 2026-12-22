@@ -4,9 +4,9 @@ from _f2_14 import BAD, GOOD, SPILL, STEEL, tint, words
 
 from chb.figlib import FULL, figure
 
-COLUMNS = [(0.15, 3.6, "What happened", STEEL), (4.15, 7.6, "What the group took from it", SPILL), (8.15, 13.25, "What the investigators saw", GOOD)]
+COLUMNS = [(0.15, 3.6, "What happened", STEEL), (4.15, 7.6, "What the group did", SPILL), (8.15, 13.25, "What the investigators saw", GOOD)]
 CELLS = [
-    [["Loud bangs. A student", "is frightened and runs.", "Nobody is hurt."], ["``Do not run away: the", "helpers may have", "questions.''"],
+    [["Loud bangs. A student", "is frightened and runs.", "Nobody is hurt."], ["It says: do not run", "away, the helpers may", "have questions."],
      ["no look at the hazard on paper", "advice from another student", "no rule when to ask the leader"]],
     [["30 g by a wrong unit.", "The leader sees it", "in a meeting.", "Nobody is hurt."], ["The 30 g are divided", "at once."], ["no rule on paper", "nobody outside was told"]],
 ]

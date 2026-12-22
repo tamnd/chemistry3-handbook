@@ -20,4 +20,4 @@ The names of the places, their towns and the day of the month. The book needs no
 - The list does not say what happened. An incident with nobody hurt may still have destroyed a room.
 - The title ends with July 2018, but the last incident is of August 2018.
 - The kind of place comes from the words of a name. A school whose name has none of our words counts as `other` or as `university`.
-- One incident of 2007, at a company, has 4 of the 10 dead and 14 of the injured. A single line can weigh as much as many others.
+- One incident of December 2007, at a chemical factory with the word Laboratories in its name, has 4 of the 10 dead and 14 of the injured. It was no laboratory, and the report of the Board on it (`csbreactor2009`) counts 32 injured. A single line can weigh as much as many others.
