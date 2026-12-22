@@ -20,7 +20,7 @@ Each volume lists its kit in the front matter, with an approximate price. A lab 
 
 | Kit | Level | Contents | Approximate cost |
 | --- | --- | --- | --- |
-| Kitchen | elementary and up | Water, ice, salt, sugar, vinegar, baking soda, oil, starch, red cabbage, yeast, milk, eggs, steel wool, coffee filters, clear cups, a kitchen scale, spoons | what the kitchen has |
+| Kitchen | elementary and up | Water, sparkling water, ice, salt, sugar, vinegar, baking soda, oil, starch, red cabbage, yeast, milk, eggs, steel wool, coffee filters, clear cups, a kitchen scale, spoons | what the kitchen has |
 | Pharmacy | middle and up | Vitamin C tablets, 3 percent hydrogen peroxide, iodine tincture (drops only), citric acid, washing soda, Epsom salt, rubbing alcohol (small amounts, no flame near), food colours, gloves, safety glasses | about 15 US dollars |
 | Measuring | middle and up | A pocket scale to 0.01 g, a thermometer, plastic syringes of 1 and 10 mL without needles, pH paper, a stopwatch, a phone with a camera | about 25 US dollars |
 | Light | high and up | A phone colorimeter from card, white LEDs, food colours for calibration, a piece of diffraction grating film | about 10 US dollars |

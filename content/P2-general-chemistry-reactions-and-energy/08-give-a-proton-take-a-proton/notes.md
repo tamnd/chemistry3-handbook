@@ -30,4 +30,4 @@ For a second voice, take *Chemical Principles* by Atkins, Jones and Laverman [@a
 2. A company prints "pH neutral" on a bottle of soap. What does it promise, and what does it not say?
 3. We call an acid strong when water takes all of its protons. Would the same acids be strong in a liquid that takes protons less readily than water?
 
-And one thing to show: two cups with the same red, one with vinegar and one with lemon juice in much water. Add baking soda by the pinch, and let somebody guess which cup stops fizzing first.
+And one thing to show: the two reds at the end of the home lab (@sec:the-cabbage-ladder). One cup has 10 mL of vinegar and the other 1 mL, and in cabbage juice they look almost the same. Let somebody guess which one turns blue first when you add baking soda. Use the cups, the amounts and the safety box of that section. Everybody at the table wears safety glasses. Say first that nothing here is for drinking or eating, because the cups look like juice. At the end it all goes down the sink with water.
