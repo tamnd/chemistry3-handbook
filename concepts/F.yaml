@@ -448,6 +448,20 @@
     en: [laboratory notebooks]
   home: F2/12-the-notebook
   prerequisites: []
+- id: distillation
+  term:
+    en: distillation
+  forms:
+    en: [distillations]
+  home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
+  prerequisites: []
+- id: distillate
+  term:
+    en: distillate
+  forms:
+    en: [distillates]
+  home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
+  prerequisites: [distillation]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
