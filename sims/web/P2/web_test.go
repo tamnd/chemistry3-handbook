@@ -89,6 +89,17 @@ func gate(t *testing.T) ([]call, [][]float64) {
 	add("twoBlocks", "places", []float64{25, 25, 40, 5001, 1877, 1, 100}, nil)
 	add("twoBlocks", "places", []float64{25, 25, 40, 10, 1877, 1, 100001}, nil)
 	add("twoBlocks", "shares", []float64{25, 0, 50}, nil)
+	for which := range 2 {
+		for _, acid := range []float64{0, 10, 23.9, 30} {
+			add("blood", "state", []float64{24, 5.33, acid, float64(which)}, many(bloodState(24, 5.33, acid, which)))
+		}
+	}
+	add("blood", "curve", []float64{8, 1.77, 30, 121}, many(bloodCurve(8, 1.77, 30, 121)))
+	// Null: no base, acid below 0, a third vessel, one amount of acid.
+	add("blood", "state", []float64{0, 5.33, 10, 0}, nil)
+	add("blood", "state", []float64{24, 5.33, -1, 0}, nil)
+	add("blood", "state", []float64{24, 5.33, 10, 2}, nil)
+	add("blood", "curve", []float64{24, 5.33, 30, 1}, nil)
 	return calls, want
 }
 

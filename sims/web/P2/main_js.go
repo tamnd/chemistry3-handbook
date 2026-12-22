@@ -94,6 +94,10 @@ func main() {
 		"places": seven(blocksPlaces),
 		"shares": fn(3, func(a []float64) any { return result(blocksShares(whole(a[0]), whole(a[1]), whole(a[2]))) }),
 	}
+	blood := map[string]any{
+		"state": fn(4, func(a []float64) any { return result(bloodState(a[0], a[1], a[2], whole(a[3]))) }),
+		"curve": fn(4, func(a []float64) any { return result(bloodCurve(a[0], a[1], a[2], whole(a[3]))) }),
+	}
 	g := js.Global()
 	if g.Get("chbSim").IsUndefined() {
 		g.Set("chbSim", map[string]any{})
@@ -101,6 +105,7 @@ func main() {
 	g.Get("chbSim").Set("oneByOne", oneByOne)
 	g.Get("chbSim").Set("collide", crowd)
 	g.Get("chbSim").Set("twoBlocks", twoBlocks)
+	g.Get("chbSim").Set("blood", blood)
 	if ready := g.Get("chbSimReady"); ready.Type() == js.TypeFunction {
 		ready.Invoke("P2")
 	}

@@ -13,6 +13,8 @@
 //	chbSim.twoBlocks.trace(a, b, qa, qb, seed, run, steps)       the packets in solid A at each step, from 0 to steps
 //	chbSim.twoBlocks.places(a, b, qa, qb, seed, run, steps)      the packets at each of the a + b places after the steps
 //	chbSim.twoBlocks.shares(a, b, q)                             the part of the arrangements for each split of q packets
+//	chbSim.blood.state(base, kpa, acid, open)                    the buffer of the blood after the acid; open is 0 or 1
+//	chbSim.blood.curve(base, kpa, end, count)                    the pH closed and open for count amounts of acid
 //
 // For oneByOne the concentrations are in mmol/L, the constants in L/(mmol s) and the times in s. curve and box give a Float64Array
 // with three numbers (iodide, iodine, vitamin C) for each of count times from 0 to end: concentrations from curve,
@@ -23,9 +25,12 @@
 // the discs of A that are left, and then x, y and the kind of each disc (0 A, 1 B, 2 C, 3 D). left gives one number for
 // each time.
 //
-// The others give a number. A call with bad arguments gives null. The functions run the models of
-// sims/P2/one-by-one/model, sims/P2/collide/model and sims/P2/two-blocks/model, the code that the tests of those packages check, and web_test.go
-// checks the bundle in Node against the same models run natively.
+// For blood the concentrations are in mmol/L and the pressure in kPa. state gives pH, HCO3-, CO2, H3O+, the buffer
+// capacity and the CO2 that has left the water.
+//
+// The others give a number. A call with bad arguments gives null. The functions run the models in
+// the model folder of each simulation (sims/P2/one-by-one, collide, two-blocks, blood), the code that the tests of those
+// packages check, and web_test.go checks the bundle in Node against the same models run natively.
 //
 // The bundle uses no fmt and no encoding/json, so that it stays small.
 package main
