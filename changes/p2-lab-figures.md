@@ -1,1 +1,0 @@
-- Added: Five figures of the two labs of chapter 6 of P2, in the English and the Vietnamese pages: the things on the table, the first graphs, the graph of warm and cold, how to read the table of 1921, and the 14 runs.

@@ -1,1 +1,0 @@
-- Fixed: The daily release no longer fails when other changes come to main during its check.
