@@ -1,0 +1,46 @@
+# P2, chapter 2. A small part of the flask in a titration. Each hydroxide takes one hydrogen from one acid molecule, as
+# long as one is left. The still picture is figs/P2/p2-02-titration-particles.py.
+inputs:
+  - key: b
+    label: {en: "Hydroxide ions added", vi: "Số ion hydroxide thêm vào"}
+    min: 0
+    max: 12
+    step: 1
+    start: 5
+  - key: n
+    label: {en: "Acid molecules at the start", vi: "Số phân tử axit lúc đầu"}
+    min: 2
+    max: 10
+    step: 1
+    start: 8
+readout:
+  - key: acid
+    label: {en: "Acid molecules left", vi: "Số phân tử axit còn lại"}
+    unit: ""
+    digits: 0
+  - key: base
+    label: {en: "Hydroxide ions left", vi: "Số ion hydroxide còn lại"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "No base yet. The few acid molecules that split by themselves are not drawn."
+    vi: "Chưa có bazơ. Hình không vẽ số ít phân tử axit tự phân li."
+  acid:
+    en: "Acid is left. Each hydroxide found a partner, so the indicator has nothing to show."
+    vi: "Axit vẫn còn. Mỗi ion hydroxide đều gặp một phân tử axit, nên chất chỉ thị chưa đổi màu."
+  equal:
+    en: "Equal. The number added is the number of acid molecules at the start."
+    vi: "Bằng nhau. Số ion đã thêm đúng bằng số phân tử axit lúc đầu."
+  base:
+    en: "Hydroxide is left over. The liquid is pink, and you have gone too far."
+    vi: "Hydroxide còn dư. Dung dịch có màu hồng, và bạn đã thêm quá tay."
+checks:
+  - in: {b: 0, n: 8}
+    out: {acid: 8, base: 0, say: start}
+  - in: {b: 5, n: 8}
+    out: {acid: 3, base: 0, say: acid}
+  - in: {b: 8, n: 8}
+    out: {acid: 0, base: 0, say: equal}
+  - in: {b: 12, n: 2}
+    out: {acid: 0, base: 10, say: base}
