@@ -21,7 +21,11 @@ Now look it up. The angle is 84.8° [@nistgeometry2022, bromine pentafluoride], 
 
 *Dinitrogen monoxide,* $\ce{N2O}$. The atoms stand in the order N, N, O, and the middle one is a nitrogen. In each good Lewis structure it has two neighbours and no lone pair, with four shared pairs in all: two double bonds, or a triple and a single one. That makes two groups, so the molecule is straight, like $\ce{CO2}$. Is it polar? $\ce{CO2}$ has two equal ends, but here one end is N and the other one is O. The two arrows are not equal, so they do not cancel. The molecule is polar.
 
-The measured angle is 180°. The dipole moment is 0.167 D [@nelson1967]. That is tiny, but it is not zero, so you get the point. The question was *if*, and not *how much*.
+The measured angle is 180°. The dipole moment is 0.167 D [@nelson1967]. That is tiny, but it is not zero, so you get the point. The question was *if*, and not *how much*. @fig:sha-two-of-forty has both molecules.
+:::
+
+::: figure fig:sha-two-of-forty {fig=p1-11-two-of-forty width=0.8}
+The two molecules of the example. In (a) the four arrows of the base nearly cancel, and opposite the fifth F there is only the lone pair. In (b) the line is straight, but its two ends are different atoms.
 :::
 
 Before you start, train your eye. @fig:sha-turn-and-guess has a molecule without a name. In the digital book you can turn eight of them, and the program tells you the answer only when you ask for it.

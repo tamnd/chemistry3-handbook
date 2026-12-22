@@ -8,7 +8,11 @@ title: Notes
 In September 1874 Jacobus Henricus van 't Hoff, a Dutch chemist, published the idea that the four bonds of a carbon atom point to the corners of a tetrahedron. In November J. A. Le Bel published nearly the same thing in a French journal. The two had worked in one laboratory shortly before. "We never exchanged a word about the tetrahedron there", van 't Hoff wrote later, "though perhaps both of us already cherished the idea in secret" [@vanthoff1898, page 2]. He added others who had thought of it before them. Nobody had seen a molecule, and nobody could measure an angle. They had counted bottles.
 :::
 
-A drawing on paper is not enough for this idea. In van 't Hoff's book the reader is told to cut two tetrahedra out of cardboard, and the four groups are the colours of the corners: black, red, blue and white [@vanthoff1891, page 24]. With four colours the two do not match, however you turn them. Make the black corner white, and they do. That is @exr:sha-mirror, and you can do it with a pair of scissors and two sheets of paper.
+A drawing on paper is not enough for this idea. In van 't Hoff's book the reader is told to cut two tetrahedra out of cardboard, and the four groups are the colours of the corners: black, red, blue and white [@vanthoff1891, page 24]. @fig:sha-two-cardboard-shapes is our drawing of them. With four colours the two do not match, however you turn them. Make the black corner white, and they do. That is @exr:sha-mirror, and you can do it with a pair of scissors and two sheets of paper.
+
+::: figure fig:sha-two-cardboard-shapes {fig=p1-11-two-cardboard-shapes width=0.8}
+Two tetrahedra with the same four colours at the corners. Each one is the mirror image of the other. Turn one in your head until two of its colours lie on the same two of the other: the last two are then the wrong way round.
+:::
 
 One sentence in the same place is easy to miss. A regular tetrahedron, he says, puts the four groups at equal distances, and that is "scarcely probable when the groups are different". So the man who gave us the corners did not believe that they are exact. The 112.2° between the two Cl of dichloromethane is such a difference, measured long after him.
 
