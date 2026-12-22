@@ -69,7 +69,7 @@ The ball Si28kg01a has $V = \qty{431.0694336}{cm^3}$, $a_\mathrm{Si} = \qty{543.
 *The atoms.* With @eq:con-atoms
 $$ N = \frac{8\times 431.0694336}{1.6019114\times10^{-22}} = 2.1527754\times10^{25}. $$
 
-*The amount.* $n = 1000.110721/27.976942674 = \qty{35.747677}{mol}$.
+*The amount.* $n = \qty{1000.110721}{g}/\qty{27.976942674}{g/mol} = \qty{35.747677}{mol}$.
 
 *The constant.* $N_\mathrm{A} = 2.1527754\times10^{25}/\qty{35.747677}{mol} = 6.0221405\times10^{23}\ \mathrm{mol^{-1}}$.
 
@@ -79,7 +79,7 @@ $$ N = \frac{8\times 431.0694336}{1.6019114\times10^{-22}} = 2.1527754\times10^{
 @fig:con-number-by-number shows the way as two roads. One road counts atoms and needs only lengths. The other counts moles and needs a scale. They meet at the end.
 
 ::: figure fig:con-number-by-number {fig=f3-13-number-by-number width=1}
-From the ball to the constant. Above: lengths lead to a number of atoms. Below: a mass leads to a number of moles.
+From the ball to the constant. Above: lengths lead to the atoms. Below: a mass leads to the moles.
 :::
 
 ## Which number needs the most care? {#sec:con-most-care}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.44pt" height="118.99pt" viewBox="0 0 374.44 118.99">
-<!-- figure f3-13-three-views-ball from figs/F3/f3-13-three-views-ball.py, function three_views_ball; no label -->
-<metadata id="m3-figure">{"name": "f3-13-three-views-ball", "source": "figs/F3/f3-13-three-views-ball.py", "function": "three_views_ball", "labels": [], "sha256": "28e60cdf1d518f0699fe965987723d531f14f9026db888115fdc82de35c6f2eb", "kind": "three-views", "alt": "Three pictures of one ball. What you see: a shining ball, 93.7 millimetres wide, that rests on three small feet. What the atoms do: a block of cubes with atoms, one cube marked, with its edge of 0.543 nanometres. What the symbols say: N is 8 V over a cubed, which is 2.15 times 10 to the 25."}</metadata>
+<!-- figure f3-13-three-views-ball from figs/F3/f3-13-three-views-ball.py, function three_views_ball; fig:con-three-views-ball -->
+<metadata id="m3-figure">{"name": "f3-13-three-views-ball", "source": "figs/F3/f3-13-three-views-ball.py", "function": "three_views_ball", "labels": ["fig:con-three-views-ball"], "sha256": "28e60cdf1d518f0699fe965987723d531f14f9026db888115fdc82de35c6f2eb", "kind": "three-views", "alt": "Three pictures of one ball. What you see: a shining ball, 93.7 millimetres wide, that rests on three small feet. What the atoms do: a block of cubes with atoms, one cube marked, with its edge of 0.543 nanometres. What the symbols say: N is 8 V over a cubed, which is 2.15 times 10 to the 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

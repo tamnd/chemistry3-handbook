@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.99pt" height="207.88pt" viewBox="0 0 373.99 207.88">
-<!-- figure f3-13-opening from figs/F3/f3-13-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "f3-13-opening", "source": "figs/F3/f3-13-opening.py", "function": "opening", "labels": [], "sha256": "c89388e87a5483d3da3b4c5efe525e336d22ed9a445059911e3186655c909017", "kind": "graph", "alt": "Fifteen points in the order of their years, from 1895 to 1961, each with a bar for its limits. They go up and down between 92.8 and 93.3 million miles. No point lies inside the bar before it. A horizontal line marks the length that is fixed today, 92.956. Only the bars of number 8, of 1950, and number 14, of 1961, touch the line."}</metadata>
+<!-- figure f3-13-opening from figs/F3/f3-13-opening.py, function opening; fig:con-opening -->
+<metadata id="m3-figure">{"name": "f3-13-opening", "source": "figs/F3/f3-13-opening.py", "function": "opening", "labels": ["fig:con-opening"], "sha256": "c89388e87a5483d3da3b4c5efe525e336d22ed9a445059911e3186655c909017", "kind": "graph", "alt": "Fifteen points in the order of their years, from 1895 to 1961, each with a bar for its limits. They go up and down between 92.8 and 93.3 million miles. No point lies inside the bar before it. A horizontal line marks the length that is fixed today, 92.956. Only the bars of number 8, of 1950, and number 14, of 1961, touch the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

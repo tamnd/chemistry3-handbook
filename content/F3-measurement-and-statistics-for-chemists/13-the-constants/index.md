@@ -25,9 +25,9 @@ For once we can say who was right. The length that they all looked for is called
 
 Choose one before you read on. The fourth section comes back to it. The question is about us as well. In this volume you have put an uncertainty beside each number. What is it worth if fifteen experts can miss like that?
 
-Chemistry has such numbers too. One of them is behind every weighing in this book, because it leads from grams to a number of atoms: $N_\mathrm{A}$ = \const{N_A}. A table gives it with nine digits and *no* uncertainty at all. Did somebody measure it without any error?
+Chemistry has such numbers too. One of them is behind every weighing in this book, because it leads from grams to atoms: $N_\mathrm{A}$ = \const{N_A}. A table gives it with nine digits and *no* uncertainty at all. Did somebody measure it without any error?
 
-No. Many people measured it on many roads, their results did not agree at first, and in the end a conference fixed it by a vote. This chapter follows the number all the way. It starts with a ball that you could hold in your hand.
+No. Many people measured it on many roads, and their results did not agree at first. A small group weighed them all against each other and joined them. This work is called the **adjustment of constants**. In the end a conference fixed the number by a vote. Since then it is a **defining constant**: it is no longer a result, and a unit rests on it. This chapter follows the number all the way. It starts with a ball that you could hold in your hand.
 
 ## Goals
 
