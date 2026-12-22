@@ -1,0 +1,1 @@
+- Changed: F4 Chapter 5: the law of the hidden hydrogens names the data lab with 36 formulas as its test, and the text says what the lab can test and what not.
