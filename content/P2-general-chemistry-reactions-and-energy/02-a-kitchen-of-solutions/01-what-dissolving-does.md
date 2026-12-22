@@ -10,7 +10,7 @@ You can also get it back. Leave the glass on the window sill for some days, and 
 
 One answer is that the crystals broke into dust, too fine for the eye. Dust in water has two habits. It scatters light, so the water looks cloudy, and in the end it sinks. Flour does both. Salt water does neither: it stays clear, and after a year the top is as salty as the bottom.
 
-So the pieces must be smaller than any dust. They are the smallest pieces that there are. A **solution** is a [[mixture>]] that is uniform down to its single particles: molecules, atoms or ions. The part that does the dissolving, here water, is the [solvent]{.idx}. What is dissolved in it is the [solute]{.idx} [@flowers2019, Section 11.1]. The sign (aq), from the Latin word for water, marks a particle that is dissolved in water.
+So the pieces must be smaller than any dust. They are the smallest pieces that there are. A **solution** is a [[mixture>]] that is uniform down to its single particles: molecules, atoms or ions. The part that does the dissolving, here water, is the [solvent]{.idx}. What is dissolved in it is the [solute]{.idx}. The sign (aq), from the Latin word for water, marks a particle that is dissolved in water.
 
 Milk is not a solution. It has drops of fat of about a thousandth of a millimetre in it, and each of them holds a huge number of molecules. That is why milk is white. Air is a solution, and so is the gold of a ring, because solvents can be gases and solids too. In this chapter the solvent is water.
 
@@ -70,7 +70,7 @@ $$
 $$
 :::
 
-No bond inside the molecule breaks. Its many OH groups hold on to water through hydrogen bonds (volume P1, Chapter 11). In @fig:sol-sugar-against-salt the two boxes got the same number of units, and salt gave twice as many particles.
+No bond inside the molecule breaks. Its many OH groups hold on to water through hydrogen bonds (volume P1, Chapter 14). In @fig:sol-sugar-against-salt the two boxes got the same number of units, and salt gave twice as many particles.
 
 ::: figure fig:sol-sugar-against-salt {fig=p2-02-sugar-against-salt width=1}
 Six units in, and then? Each unit of salt gives two ions. Each molecule of sugar stays one molecule. The pair of rings is a sign for the sugar molecule and not its real shape.
@@ -100,7 +100,7 @@ $$
 
 The double arrow says that the ions also meet and join again. In a solution with \qty{0.10}{mol} in a litre, about one molecule in 75 is split at any moment. Chapter 8 of this volume computes this number.
 
-A substance that comes apart into ions completely is a [strong electrolyte]{.idx key="electrolyte!strong"}. One that splits in part is a [weak electrolyte]{.idx key="electrolyte!weak"}, and one that gives no ions is a [nonelectrolyte]{.idx} [@flowers2019, Section 11.2]. "Weak" says how much of it splits. It says nothing about how much you poured in.
+A substance that comes apart into ions completely is a [strong electrolyte]{.idx key="electrolyte!strong"}. One that splits in part is a [weak electrolyte]{.idx key="electrolyte!weak"}, and one that gives no ions is a [nonelectrolyte]{.idx}. "Weak" says how much of it splits. It says nothing about how much you poured in.
 
 ## Where the picture fails {#sec:sol-picture-fails}
 

@@ -1,27 +1,26 @@
-"""P2, Chapter 6, fig:fas-order-is-not-coefficient. Six reactions: in three the measured orders are not the coefficients."""
+"""P2, Chapter 6, fig:fas-order-is-not-coefficient. In two of five reactions the orders are not the coefficients."""
 
 from _p2_06 import MARK
 
 from chb.figlib import BACK, WIDE, figure, tint
 from chb.figlib import chem as ch
 
-# The reaction and the measured order of each reactant. The first is from daniels1921, the others from flowers2019,
-# sections 12.3 and 12.4. The second holds at 100 °C; the book gives another law above 225 °C.
+# The reaction and the measured order of each reactant: daniels1921, perrine1953, and for the last three atkinson2004
+# (pages 1573, 1574 and 1580).
 ROWS = (({"N2O5": 2}, {"NO2": 4, "O2": 1}, (1,)),
-        ({"NO2": 1, "CO": 1}, {"NO": 1, "CO2": 1}, (2, 0)),
         ({"NO2": 2, "F2": 1}, {"NO2F": 2}, (1, 1)),
         ({"NO": 1, "O3": 1}, {"NO2": 1, "O2": 1}, (1, 1)),
-        ({"NO": 2, "Cl2": 1}, {"NOCl": 2}, (2, 1)),
-        ({"C4H6": 2}, {"C8H12": 1}, (2,)))
+        ({"NO": 1, "NO3": 1}, {"NO2": 2}, (1, 1)),
+        ({"NO": 2, "O2": 1}, {"NO2": 2}, (2, 1)))
 SAME = [tuple(left.values()) == orders for left, _, orders in ROWS]
-assert SAME == [False] * 3 + [True] * 3
+assert SAME == [False] * 2 + [True] * 3
 WRONG = "#8E2430"
 
 
-@figure("p2-06-order-is-not-coefficient", size=(WIDE, 2.9), kind="drawing",
-        alt="A table of six reactions with the coefficients of the reactants and their measured orders. For N2O5, for "
-            "NO2 with CO and for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with chlorine and "
-            "C4H6 they are the same.")
+@figure("p2-06-order-is-not-coefficient", size=(WIDE, 2.4), kind="drawing",
+        alt="A table of five reactions with the coefficients of the reactants and their measured orders. For N2O5 and "
+            "for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with NO3 and NO with O2 they are "
+            "the same.")
 def order_is_not_coefficient(c):
     c.text((7.9, 0.95), "coefficients", pos="center")
     c.text((11.3, 0.95), "orders", pos="center")

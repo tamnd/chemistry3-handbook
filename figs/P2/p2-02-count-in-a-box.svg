@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.76pt" height="122.18pt" viewBox="0 0 368.76 122.18">
 <!-- figure p2-02-count-in-a-box from figs/P2/p2-02-count-in-a-box.py, function count_in_a_box; fig:sol-count-in-a-box -->
-<metadata id="m3-figure">{"name": "p2-02-count-in-a-box", "source": "figs/P2/p2-02-count-in-a-box.py", "function": "count_in_a_box", "labels": ["fig:sol-count-in-a-box"], "sha256": "ece1bcab1d47709a107420d2234ac29328940474f1aa1f19eeb37a44348a9f24", "kind": "particles", "alt": "Two boxes with twelve molecules each. The right box is twice as large. A dashed square of the same size in each box holds six molecules at the left and three at the right."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-count-in-a-box", "source": "figs/P2/p2-02-count-in-a-box.py", "function": "count_in_a_box", "labels": ["fig:sol-count-in-a-box"], "sha256": "f8cccc8467d2af53d7752bc01d0a84f8f831b68286d3174e309208a8c5235c0b", "kind": "particles", "alt": "Two boxes with twelve molecules each. The right box is twice as large. A dashed square of the same size in each box holds six molecules at the left and three at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

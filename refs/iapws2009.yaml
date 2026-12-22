@@ -1,0 +1,10 @@
+key: iapws2009
+type: report
+authors: [IAPWS]
+title: "Revised Release on the Equation of State 2006 for H2O Ice Ih"
+publisher: International Association for the Properties of Water and Steam
+number: R10-06(2009)
+year: 2009
+url: https://iapws.org/technical-guidance/release/Ice-2009
+open: true
+note: The formula of Feistel and Wagner for ice with corrected coefficients. Table 6 gives the heat capacity and other properties at the melting point, Table 5 their uncertainties.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.59pt" height="165.86pt" viewBox="0 0 374.59 165.86">
 <!-- figure p2-02-sugar-against-salt from figs/P2/p2-02-sugar-against-salt.py, function sugar_against_salt; fig:sol-sugar-against-salt -->
-<metadata id="m3-figure">{"name": "p2-02-sugar-against-salt", "source": "figs/P2/p2-02-sugar-against-salt.py", "function": "sugar_against_salt", "labels": ["fig:sol-sugar-against-salt"], "sha256": "b696dd573310c8cf5822a37a2ae5904b34c0f71b4a596b85db6d389ce5e1561d", "kind": "particles", "alt": "Two boxes of water. Left: six sodium ions and six chloride ions, all apart. Right: six sugar molecules, each whole. The left box has twelve dissolved particles and the right box has six."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-sugar-against-salt", "source": "figs/P2/p2-02-sugar-against-salt.py", "function": "sugar_against_salt", "labels": ["fig:sol-sugar-against-salt"], "sha256": "54c216b8d293a2115253f5f67ee44464e7e66279debd3ca777fd555420d3b758", "kind": "particles", "alt": "Two boxes of water. Left: six sodium ions and six chloride ions, all apart. Right: six sugar molecules, each whole. The left box has twelve dissolved particles and the right box has six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

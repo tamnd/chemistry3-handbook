@@ -481,20 +481,28 @@
   home: P2/02-a-kitchen-of-solutions/04-what-falls-out
   prerequisites: [solution, ion]
   first_met: S10
+- id: net-ionic-equation
+  term:
+    en: net ionic equation
+    vi: phương trình ion rút gọn
+  forms:
+    en: [net ionic equations]
+  home: P2/02-a-kitchen-of-solutions/04-what-falls-out
+  prerequisites: [precipitate, chemical-equation]
 - id: enthalpy
   term:
     en: enthalpy
     vi: enthalpy
   forms:
     en: [enthalpies]
-  home: P2/03-where-does-the-heat-come-from
+  home: P2/03-where-does-the-heat-come-from/02-enthalpy
   prerequisites: [chemical-reaction]
   first_met: S17
 - id: hess-law
   term:
     en: "Hess's law"
     vi: định luật Hess
-  home: P2/03-where-does-the-heat-come-from
+  home: P2/03-where-does-the-heat-come-from/04-hess
   prerequisites: [enthalpy]
   first_met: S17
 - id: entropy

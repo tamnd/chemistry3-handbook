@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="97.34pt" viewBox="0 0 377.57 97.34">
 <!-- figure p2-02-dilution-boxes from figs/P2/p2-02-dilution-boxes.py, function dilution_boxes; fig:sol-dilution-boxes -->
-<metadata id="m3-figure">{"name": "p2-02-dilution-boxes", "source": "figs/P2/p2-02-dilution-boxes.py", "function": "dilution_boxes", "labels": ["fig:sol-dilution-boxes"], "sha256": "d5bf76c0eb0dc424d2b409536cac5fa10ff5a6010f84ce927cf3318f4bc6d7bd", "kind": "particles", "alt": "Two boxes with an arrow between them, marked water. The left box holds eight molecules close together. The right box is three times as large and holds the same eight, far apart."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-dilution-boxes", "source": "figs/P2/p2-02-dilution-boxes.py", "function": "dilution_boxes", "labels": ["fig:sol-dilution-boxes"], "sha256": "ace74509718c36295cbc86811f8946688f7131bd8883e3328a157c12ccf75c5b", "kind": "particles", "alt": "Two boxes with an arrow between them, marked water. The left box holds eight molecules close together. The right box is three times as large and holds the same eight, far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
