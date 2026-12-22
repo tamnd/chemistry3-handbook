@@ -1,0 +1,2 @@
+- Added: sections 7 and 8 of P2 Chapter 3 in Vietnamese, with the home lab of the two cups.
+- Changed: three displayed equations of the home lab write their numbers with the unit command, so that each language prints its own decimal sign.
