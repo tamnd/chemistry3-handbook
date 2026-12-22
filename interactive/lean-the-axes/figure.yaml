@@ -1,0 +1,48 @@
+# F1, chapter 8. The floor of a crystal box with two edges of 4.506 angstrom, as in ice. The reader changes the angle between the
+# edges, and the shares of the atom stay as they are. The readout has the true distance and the one of Pythagoras. The still
+# picture is figs/F1/f1-08-leaning-axes.py.
+inputs:
+  - key: gamma
+    label: {en: "Angle between the edges, degrees", vi: "Góc giữa hai cạnh, độ"}
+    min: 60
+    max: 120
+    step: 5
+    start: 90
+  - key: x
+    label: {en: "Share of the edge a, in sixths", vi: "Phần của cạnh a, tính theo phần sáu"}
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+  - key: y
+    label: {en: "Share of the edge b, in sixths", vi: "Phần của cạnh b, tính theo phần sáu"}
+    min: 0
+    max: 6
+    step: 1
+    start: 4
+readout:
+  - key: far
+    label: {en: "Distance from the corner", vi: "Khoảng cách tới góc"}
+    unit: "Å"
+    digits: 2
+  - key: square
+    label: {en: "Pythagoras without the angle", vi: "Pythagoras không tính góc"}
+    unit: "Å"
+    digits: 2
+say:
+  same:
+    en: "Here Pythagoras is right: the edges meet at a right angle, or one share is zero."
+    vi: "Ở đây Pythagoras đúng: hai cạnh vuông góc, hoặc một phần bằng không."
+  shorter:
+    en: "The shares are the same, but the second step goes back a little. The atom is nearer than Pythagoras says."
+    vi: "Các phần vẫn như cũ, nhưng bước thứ hai đi lùi một chút. Nguyên tử gần hơn kết quả của Pythagoras."
+  longer:
+    en: "The shares are the same, but both steps go forward. The atom is farther away than Pythagoras says."
+    vi: "Các phần vẫn như cũ, nhưng cả hai bước đều đi tới. Nguyên tử xa hơn kết quả của Pythagoras."
+checks:
+  - in: {gamma: 90, x: 2, y: 4}
+    out: {far: 3.3586, square: 3.3586, say: same}
+  - in: {gamma: 120, x: 2, y: 4}
+    out: {far: 2.6015, square: 3.3586, say: shorter}
+  - in: {gamma: 60, x: 6, y: 6}
+    out: {far: 7.8046, square: 6.3724, say: longer}

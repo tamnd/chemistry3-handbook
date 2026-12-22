@@ -80,3 +80,94 @@ def drop(c, at, r):
         t = 2 * math.pi * k / 120
         pts.append((at[0] + r * math.sin(t) * math.sin(t / 2) ** 1.6, at[1] + 1.35 * r * math.cos(t)))
     c.polygon(pts, fill="#D6E6F2", color="ink", width=0.9)
+
+
+# ------------------------------------------------------------------------------- things in space
+class Stage:
+    """A drawing in space without perspective. Each part has a depth, and `show` paints from back to front."""
+
+    def __init__(self, c, turn=25, tilt=20, at=(0, 0), scale=1.0):
+        c.fixed = 1.0
+        self.c, self.parts = c, []
+        self.how = {"turn": turn, "tilt": tilt, "at": at, "scale": scale, "flat": True}
+
+    def at(self, p):
+        """The point of the page."""
+        return tuple(float(v) for v in models._place(np.asarray(p, float), **self.how)[0])
+
+    def depth(self, p):
+        return models._place(np.asarray(p, float), **self.how)[1]
+
+    def line(self, p, q, n=8, lift=0.0, **kw):
+        p, q = np.asarray(p, float), np.asarray(q, float)
+        if kw.get("dash", "solid") != "solid":
+            n = 1
+        for k in range(n):
+            u, v = p + (q - p) * k / n, p + (q - p) * min(k + 1.12, n) / n      # a small overlap closes the seams
+            self.parts.append((self.depth((u + v) / 2) + lift, lambda u=u, v=v: self.c.segment(self.at(u), self.at(v), **kw)))
+
+    def arrow(self, p, q, start=0.0, end=0.0, lift=0.0, **kw):
+        """An arrow from p to q. start and end cut a length of the page off its two ends."""
+        kw.setdefault("width", HEAVY)
+        u, v = np.array(self.at(p)), np.array(self.at(q))
+        way = (v - u) / np.linalg.norm(v - u)
+        z = (self.depth(p) + self.depth(q)) / 2 + lift
+        self.parts.append((z, lambda: self.c.arrow(tuple(u + start * way), tuple(v - end * way), **kw)))
+
+    def face(self, points, fill, color="none", width=0, lift=0.0):
+        z = sum(self.depth(p) for p in points) / len(points) + lift
+        self.parts.append((z, lambda: self.c.polygon([self.at(p) for p in points], fill=fill, color=color, width=width)))
+
+    def ball(self, p, symbol, r=0.27, letter=True, lift=0.0):
+        self.parts.append((self.depth(p) + lift, lambda: elements.atom(self.c, self.at(p), symbol, r, "symbol" if letter else "none")))
+
+    def ring(self, middle, u, v, r, a0=0.0, a1=360.0, n=60, lift=0.0, **kw):
+        """An arc in the plane of the two directions u and v."""
+        m, u, v = (np.asarray(w, float) for w in (middle, u, v))
+        points = [m + r * (math.cos(t) * u + math.sin(t) * v) for t in np.radians(np.linspace(a0, a1, n + 1))]
+        z = sum(self.depth(p) for p in points) / len(points) + lift
+        self.parts.append((z, lambda: self.c.path([self.at(p) for p in points], **kw)))
+
+    def show(self):
+        for _, draw in sorted(self.parts, key=lambda t: t[0]):
+            draw()
+
+
+# ------------------------------------------------------------------------------- hydrogen peroxide (herberth2021)
+_oa, _ob, _ha, _hb = (np.array(p) for p in models.mo.solid(molecules.structure("structures/hydrogen-peroxide.yaml"))[1])
+CHAIN = [_ha, _oa, _ob, _hb]
+
+
+def twist(p):
+    """The dihedral angle of a chain of four places, in degrees, with its sign."""
+    a, b, c = (np.asarray(p[k + 1], float) - np.asarray(p[k], float) for k in range(3))
+    m, n = np.cross(a, b), np.cross(b, c)
+    return math.copysign(between(m, n), float(a @ n))
+
+
+assert round(twist(CHAIN), 1) == 113.7 and round(float(np.linalg.norm(_ha - _hb)), 2) == 2.39
+
+
+def chain(angle):
+    """Hydrogen peroxide with another twist, and the same lengths and bond angles."""
+    r, x = math.hypot(CHAIN[0][1], CHAIN[0][2]), CHAIN[0][0]
+    half = math.radians(angle / 2)
+    return [np.array(p) for p in ((x, r * math.cos(half), r * math.sin(half)), (0.7259, 0, 0), (-0.7259, 0, 0),
+                                  (-x, r * math.cos(half), -r * math.sin(half)))]
+
+
+assert np.allclose(chain(113.697), CHAIN, atol=1e-3)
+for _t in (60, 113.7, -113.7):
+    assert abs(twist(chain(_t)) - _t) < 1e-6
+
+
+# ------------------------------------------------------------------------------- the floor of the box of ice, from above
+TURNED = np.array([-0.5, math.sqrt(3) / 2])             # the direction of the edge b
+
+
+def floor(x, y, a=EDGE_A):
+    """The place of two shares on the floor of the box of ice, in angstrom, with a to the right."""
+    return np.array([a * x, 0.0]) + a * y * TURNED
+
+
+assert abs(float(floor(1 / 3, 2 / 3)[0])) < 1e-9 and round(float(floor(1 / 3, 2 / 3)[1]), 2) == 2.60
