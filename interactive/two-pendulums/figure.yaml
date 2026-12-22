@@ -1,0 +1,46 @@
+# F1, chapter 9. Two equal pendulums on a slack string, with the squares of the frequencies 19.6 and 20.46 per square second for the two
+# modes. The reader chooses the start and moves the time. The still picture is figs/F1/f1-09-beats.py.
+inputs:
+  - key: time
+    label: {en: "Time, seconds", vi: "Thời gian, giây"}
+    min: 0
+    max: 70
+    step: 0.1
+    start: 0
+  - key: start
+    label: {en: "Start: 1 only the first, 2 side by side, 3 against each other", vi: "Lúc đầu: 1 chỉ con lắc thứ nhất, 2 cùng phía, 3 ngược phía"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: first
+    label: {en: "Size of the swing, first pendulum", vi: "Biên độ của con lắc thứ nhất"}
+    unit: "cm"
+    digits: 1
+  - key: second
+    label: {en: "Size of the swing, second pendulum", vi: "Biên độ của con lắc thứ hai"}
+    unit: "cm"
+    digits: 1
+say:
+  first:
+    en: "Nearly all of the motion is in the first pendulum."
+    vi: "Gần như toàn bộ chuyển động nằm ở con lắc thứ nhất."
+  second:
+    en: "Nearly all of the motion is in the second pendulum. The two modes are half a swing apart."
+    vi: "Gần như toàn bộ chuyển động nằm ở con lắc thứ hai. Hai mode lệch nhau nửa dao động."
+  both:
+    en: "Both pendulums swing. The motion is on its way from one to the other."
+    vi: "Cả hai con lắc đều dao động. Chuyển động đang đi từ con lắc này sang con lắc kia."
+  mode:
+    en: "This start is one mode by itself. The two swings keep their size, and nothing is exchanged."
+    vi: "Cách bắt đầu này chỉ là một mode. Hai dao động giữ nguyên biên độ và không có gì được trao đổi."
+checks:
+  - in: {time: 0, start: 1}
+    out: {first: 6, second: 0, say: first}
+  - in: {time: 32.7, start: 1}
+    out: {first: 0.0011, second: 6, say: second}
+  - in: {time: 16.3, start: 1}
+    out: {first: 4.2524, second: 4.2328, say: both}
+  - in: {time: 40, start: 3}
+    out: {first: 6, second: 6, say: mode}

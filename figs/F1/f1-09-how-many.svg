@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.63pt" height="107.96pt" viewBox="0 0 385.63 107.96">
 <!-- figure f1-09-how-many from figs/F1/f1-09-how-many.py, function how_many; fig:eig-how-many -->
-<metadata id="m3-figure">{"name": "f1-09-how-many", "source": "figs/F1/f1-09-how-many.py", "function": "how_many", "labels": ["fig:eig-how-many"], "sha256": "e5562c4be3f3f565ed382d7400bf9bfde7f97d8e0e3729d5193ed842cf3e00e9", "kind": "drawing", "alt": "Three fans of arrows with their images. In the turn every arrow has moved by 30 degrees. In the slant only the level arrow stays. In the mirror with a squeeze the level arrow stays, and the upright one points down and is shorter."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-how-many", "source": "figs/F1/f1-09-how-many.py", "function": "how_many", "labels": ["fig:eig-how-many"], "sha256": "8f6cebeed95866d0ae22de3cbb390d866c06f9dee869f8a9e5c7b30869884061", "kind": "drawing", "alt": "Three fans of arrows with their images. In the turn every arrow has moved by 30 degrees. In the slant only the level arrow stays. In the mirror with a squeeze the level arrow stays, and the upright one points down and is shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

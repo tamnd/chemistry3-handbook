@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.15pt" height="140pt" viewBox="0 0 376.15 140">
 <!-- figure f3-11-two-sliders from figs/F3/f3-11-two-sliders.py, function two_sliders; fig:man-two-sliders -->
-<metadata id="m3-figure">{"name": "f3-11-two-sliders", "source": "figs/F3/f3-11-two-sliders.py", "function": "two_sliders", "labels": ["fig:man-two-sliders"], "sha256": "614ee7930711d43072f235323ef75b2674988d1f6ebc331fee46c67d5b0dd4da", "kind": "graph", "alt": "Three graphs side by side with six columns of three dots, on axes from 75 to 125. On the left the dots of each column lie far apart and the marks of the means are nearly level. In the middle both scatters are equal. On the right the three dots of a column nearly touch, and the columns stand at very different heights."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-two-sliders", "source": "figs/F3/f3-11-two-sliders.py", "function": "two_sliders", "labels": ["fig:man-two-sliders"], "sha256": "b58c8f8f3e323563846003498880d4fe4db96fcf0eee79d2eb2bd23183f66da5", "kind": "graph", "alt": "Three graphs side by side with six columns of three dots, on axes from 75 to 125. On the left the dots of each column lie far apart and the marks of the means are nearly level. In the middle both scatters are equal. On the right the three dots of a column nearly touch, and the columns stand at very different heights."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

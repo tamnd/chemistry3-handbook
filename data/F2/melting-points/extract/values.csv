@@ -1,0 +1,76 @@
+substance,low_c,high_c,words,source,through,row,address
+aspirin,135,135,,PHYSPROP,bradley2014,22166,http://www.srcinc.com/what-we-do/product.aspx?id=133
+aspirin,135,135,,EPISuite-ChemSpider,bradley2014,27755,http://chemspider.com/2157
+aspirin,135,135,,Sepassi and Yalkowsky 2006,bradley2014,27756,http://www.aapspharmscitech.org/view.asp?art=pt070126
+aspirin,135,135,,Raevsky and others 2007,bradley2014,27757,http://dx.doi.org/10.1080/10629360701430124
+aspirin,135,135,,CRC Handbook of Chemistry and Physics,bradley2014,27758,http://www.amazon.com/gp/product/0849304865/
+aspirin,135,135,,Merck Index,bradley2014,27759,http://books.google.com/books?id=kEYfRAAACAAJ
+aspirin,135,135,,Sigma-Aldrich,bradley2014,27760,http://www.sigmaaldrich.com/united-states.html
+aspirin,135,135,,Abraham and Acree 2013,bradley2014,27761,http://dx.doi.org/10.1016/j.chemosphere.2013.10.095
+aspirin,138,138,,Alfa Aesar,bradley2014,8174,http://www.alfa.com/en/GP100W.pgm?DSSTK=A12488
+aspirin,138.5,138.5,,Hughes and others 2008,bradley2014,17267,http://dx.doi.org/10.1021/ci700307p
+aspirin,139,139,,Oxford safety pages,bradley2014,15219,http://msds.chem.ox.ac.uk/
+aspirin,142,142,,Bergström and others 2003,bradley2014,8751,http://dx.doi.org/10.1021/ci020280x
+aspirin,142,142,,Karthikeyan and others 2005,bradley2014,13074,http://dx.doi.org/10.1021/ci0500132
+aspirin,135.0,135.0,275 °F,"CAMEO, National Toxicology Program 1992",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/2244#section=Melting-Point
+aspirin,135,135,rapid heating,"Hazardous Substances Data Bank, Merck Index 2006",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/2244#section=Melting-Point
+aspirin,135,135,,International Chemical Safety Card,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/2244#section=Melting-Point
+aspirin,135.0,135.0,275 °F,OSHA,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/2244#section=Melting-Point
+aspirin,135.0,135.0,275 °F,NIOSH,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/2244#section=Melting-Point
+benzoic acid,122,122,,Bergström and others 2003,bradley2014,8777,http://dx.doi.org/10.1021/ci020280x
+benzoic acid,122,122,,Karthikeyan and others 2005,bradley2014,13096,http://dx.doi.org/10.1021/ci0500132
+benzoic acid,122,122,,Oxford safety pages,bradley2014,15610,http://msds.chem.ox.ac.uk/
+benzoic acid,122,122,,Sepassi and Yalkowsky 2006,bradley2014,27844,http://www.aapspharmscitech.org/view.asp?art=pt070126
+benzoic acid,122,122,,Abraham and Acree 2013,bradley2014,27849,http://dx.doi.org/10.1016/j.chemosphere.2013.10.095
+benzoic acid,122.35,122.35,,CRC Handbook of Chemistry and Physics,bradley2014,27846,http://www.amazon.com/gp/product/0849304865/
+benzoic acid,122.4,122.4,,Hughes and others 2008,bradley2014,17109,http://dx.doi.org/10.1021/ci700307p
+benzoic acid,122.4,122.4,,PHYSPROP,bradley2014,22482,http://www.srcinc.com/what-we-do/product.aspx?id=133
+benzoic acid,122.4,122.4,,EPISuite-ChemSpider,bradley2014,27843,http://chemspider.com/238
+benzoic acid,122.4,122.4,,Merck Index,bradley2014,27847,http://books.google.com/books?id=kEYfRAAACAAJ
+benzoic acid,122.5,122.5,,Raevsky and others 2007,bradley2014,27845,http://dx.doi.org/10.1080/10629360701430124
+benzoic acid,123,123,,Alfa Aesar,bradley2014,6452,http://www.alfa.com/en/GP100W.pgm?DSSTK=36230
+benzoic acid,123,123,,Aldrich catalogue 1984,bradley2014,13576,http://www.amazon.com/dp/B003XEQTLE
+benzoic acid,123,123,,Sigma-Aldrich,bradley2014,27848,http://www.sigmaaldrich.com/united-states.html
+benzoic acid,121.5,123.5,a range,EU rules for food additives,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/243#section=Melting-Point
+benzoic acid,122,122,,International Chemical Safety Card,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/243#section=Melting-Point
+benzoic acid,122,122,,US Department of Energy,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/243#section=Melting-Point
+benzoic acid,122.35,122.35,,"Hazardous Substances Data Bank, CRC Handbook 2010",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/243#section=Melting-Point
+benzoic acid,122.4,122.4,252.3 °F,"CAMEO, National Toxicology Program 1992",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/243#section=Melting-Point
+cinnamic acid,133,133,,Aldrich catalogue 1984,bradley2014,13921,http://www.amazon.com/dp/B003XEQTLE
+cinnamic acid,133,133,,Oxford safety pages,bradley2014,14784,http://msds.chem.ox.ac.uk/
+cinnamic acid,133,133,,PHYSPROP,bradley2014,25062,http://www.srcinc.com/what-we-do/product.aspx?id=133
+cinnamic acid,133,133,,"PHYSPROP, a second row",bradley2014,25063,http://www.srcinc.com/what-we-do/product.aspx?id=133
+cinnamic acid,133,133,,EPISuite-ChemSpider,bradley2014,27933,http://chemspider.com/392447
+cinnamic acid,135,135,,Alfa Aesar,bradley2014,8587,http://www.alfa.com/en/GP100W.pgm?DSSTK=A13538
+salicylic acid,157,157,,Bergström and others 2003,bradley2014,8897,http://dx.doi.org/10.1021/ci020280x
+salicylic acid,157,157,,Karthikeyan and others 2005,bradley2014,13094,http://dx.doi.org/10.1021/ci0500132
+salicylic acid,158,158,,Hughes and others 2008,bradley2014,17199,http://dx.doi.org/10.1021/ci700307p
+salicylic acid,158,158,,EPISuite-ChemSpider,bradley2014,28516,http://chemspider.com/331
+salicylic acid,158,158,,Sepassi and Yalkowsky 2006,bradley2014,28517,http://www.aapspharmscitech.org/view.asp?art=pt070126
+salicylic acid,158,158,,ChemIDplus,bradley2014,28520,http://sis.nlm.nih.gov/chemical.html
+salicylic acid,159,159,,Alfa Aesar,bradley2014,8406,http://www.alfa.com/en/GP100W.pgm?DSSTK=30782
+salicylic acid,159,159,,PHYSPROP,bradley2014,22461,http://www.srcinc.com/what-we-do/product.aspx?id=133
+salicylic acid,159,159,,Raevsky and others 2007,bradley2014,28518,http://dx.doi.org/10.1080/10629360701430124
+salicylic acid,159,159,,Chemical Land,bradley2014,28519,http://www.chemicalland21.com/specialtychem/finechem/SALICYLIC%20ACID.htm
+salicylic acid,159,159,,Abraham and Acree 2013,bradley2014,28523,http://dx.doi.org/10.1016/j.chemosphere.2013.10.095
+salicylic acid,159.5,159.5,,Wolfram Alpha,bradley2014,28522,http://www.wolframalpha.com/input/?i=salicylic+acid
+salicylic acid,160,160,,Aldrich catalogue 1984,bradley2014,13811,http://www.amazon.com/dp/B003XEQTLE
+salicylic acid,161,161,,Oxford safety pages,bradley2014,16114,http://msds.chem.ox.ac.uk/
+salicylic acid,161,161,,"Oxford safety pages, a second row",bradley2014,28521,http://msds.chem.ox.ac.uk/SA/salicylic_acid.html
+salicylic acid,157.2,157.2,315 °F,"CAMEO, US Coast Guard 1999",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/338#section=Melting-Point
+salicylic acid,159,159,,"Hazardous Substances Data Bank, Merck Index 2006",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/338#section=Melting-Point
+salicylic acid,159,159,,International Chemical Safety Card,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/338#section=Melting-Point
+sucrose,188,188,,Alfa Aesar,bradley2014,8434,http://www.alfa.com/en/GP100W.pgm?DSSTK=A15583
+sucrose,160.0,186.1,"320 to 367 °F, decomposes","CAMEO, National Toxicology Program 1992",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/5988#section=Melting-Point
+sucrose,160.0,186.1,"320 to 367 °F, decomposes",OSHA,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/5988#section=Melting-Point
+sucrose,160.0,186.1,"320 to 367 °F, decomposes",NIOSH,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/5988#section=Melting-Point
+sucrose,185.5,185.5,,"Hazardous Substances Data Bank, CRC Handbook 1998",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/5988#section=Melting-Point
+urea,132.7,132.7,,PHYSPROP,bradley2014,22275,http://www.srcinc.com/what-we-do/product.aspx?id=133
+urea,132.7,132.7,,EPISuite-ChemSpider,bradley2014,28633,http://chemspider.com/1143
+urea,134,134,,Alfa Aesar,bradley2014,8712,http://www.alfa.com/en/GP100W.pgm?DSSTK=36428
+urea,136,136,,Oxford safety pages,bradley2014,16204,http://msds.chem.ox.ac.uk/
+urea,132,135,a range,EU rules for food additives,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/1176#section=Melting-Point
+urea,132.7,132.7,,"Hazardous Substances Data Bank, Hawley 1997",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/1176#section=Melting-Point
+urea,132.7,135,a range,International Chemical Safety Card,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/1176#section=Melting-Point
+urea,132.7,132.7,,US Department of Energy,pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/1176#section=Melting-Point
+urea,135.0,135.0,275 °F,"CAMEO, National Toxicology Program 1992",pubchem2026,,https://pubchem.ncbi.nlm.nih.gov/compound/1176#section=Melting-Point

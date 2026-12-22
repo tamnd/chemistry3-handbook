@@ -26,7 +26,7 @@ chbFigure("count-six-neighbours", (function () {
       return { n: n, r: NEAR * Math.sqrt(v.shell), sum: sum, say: ["none", "six", "twelve", "eight"][v.shell] };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 76 }, parts = [];
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 63 }, parts = [];
       PLACES.forEach(function (p, i) {
         PLACES.forEach(function (q, j) {
           if (j > i && far([p[0] - q[0], p[1] - q[1], p[2] - q[2]]) === 1) {

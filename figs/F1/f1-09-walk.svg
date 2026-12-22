@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.79pt" height="164.27pt" viewBox="0 0 347.79 164.27">
 <!-- figure f1-09-walk from figs/F1/f1-09-walk.py, function the_walk; fig:eig-walk -->
-<metadata id="m3-figure">{"name": "f1-09-walk", "source": "figs/F1/f1-09-walk.py", "function": "the_walk", "labels": ["fig:eig-walk"], "sha256": "b570e9ba229aeb21838272fff555ef13e2b732a9e56414fc310b4e8329adf7ad", "kind": "graph", "alt": "Left: a square graph with alpha to the right and beta up. Points from 100, 0 climb to the left along a line: 80, 20, then 66, 34, then 57, 43, with smaller and smaller steps. Points from 0, 100 come down the same line. Both stop near 35.5, 64.5, where a green arrow from zero ends. Right: the share of alpha against the time for both glasses, meeting at 35.5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-walk", "source": "figs/F1/f1-09-walk.py", "function": "the_walk", "labels": ["fig:eig-walk"], "sha256": "bb14f958bcc31472cfc249fa2d923e82f2ad9ddafa04d4282969c7f3183aeaef", "kind": "graph", "alt": "Left: a square graph with alpha to the right and beta up. Points from 100, 0 climb to the left along a line: 80, 20, then 66, 34, then 57, 43, with smaller and smaller steps. Points from 0, 100 come down the same line. Both stop near 35.5, 64.5, where a green arrow from zero ends. Right: the share of alpha against the time for both glasses, meeting at 35.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

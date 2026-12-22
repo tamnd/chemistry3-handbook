@@ -3,7 +3,7 @@
    Each molecule starts from a side where no atom hides another one, and the two angles are added to that. The still twin is
    figs/F4/f4-09-three-medicines-model.py. */
 chbFigure("three-medicines", (function () {
-  var S = chbSpace, W = 440, H = 290, SCALE = 24;
+  var S = chbSpace, W = 440, H = 290, SCALE = 21;
   var ALL = [
     { say: "aspirin", turn: 0, tilt: -20,
       parts: [["acid", "#BE123C", [10, 11, 12]], ["ester", "#B45309", [1, 2, 3]]],
