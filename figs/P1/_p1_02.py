@@ -11,9 +11,8 @@ Biochemical Journal 22, 1387, 1928, page 1400), and BURNED the masses in mg of t
 """
 
 import math
-import os
 
-from chb.figlib import molecules, tint
+from chb.figlib import tint
 
 EURO1 = "#B45309"        # the coin of one euro, orange
 EURO2 = "#1D4ED8"        # the coin of two euro, blue
@@ -40,12 +39,6 @@ assert round(PACK / COIN) == 251                  # the count from the official 
 BARS = {7.20: 1, 7.38: 1, 7.40: 4, 7.42: 5, 7.44: 41, 7.46: 141, 7.48: 333, 7.50: 459, 7.52: 433, 7.54: 311, 7.56: 191,
         7.58: 63, 7.60: 13, 7.62: 2, 7.64: 1, 7.74: 1}
 assert sum(BARS.values()) == 2000
-
-
-def structure(name):
-    """The record structures/<name>.yaml of the handbook."""
-    here = os.path.dirname(os.path.abspath(__file__))
-    return molecules.structure(os.path.join(here, "..", "..", "structures", name + ".yaml"))
 
 
 def scale(c, x, y, words, w=3.4):

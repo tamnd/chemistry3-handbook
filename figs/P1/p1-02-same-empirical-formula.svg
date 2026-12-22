@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.7pt" height="168.22pt" viewBox="0 0 374.7 168.22">
 <!-- figure p1-02-same-empirical-formula from figs/P1/p1-02-same-empirical-formula.py, function same_formula; fig:mol-same-empirical-formula -->
-<metadata id="m3-figure">{"name": "p1-02-same-empirical-formula", "source": "figs/P1/p1-02-same-empirical-formula.py", "function": "same_formula", "labels": ["fig:mol-same-empirical-formula"], "sha256": "15d4515471f986522521517154fcd6790b7ad908c6a4fd363b93fa3dc7eb1e0d", "kind": "molecule-3d", "alt": "Three molecules as balls and sticks. Formaldehyde, CH2O, one unit, 30.03 g/mol. Acetic acid, C2H4O2, two units, 60.05 g/mol. Glucose, C6H12O6, six units, 180.16 g/mol."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-same-empirical-formula", "source": "figs/P1/p1-02-same-empirical-formula.py", "function": "same_formula", "labels": ["fig:mol-same-empirical-formula"], "sha256": "b9f8949a43ce7a9dad8acd6a12ef8525d6d26a8cfc15c2a4a5c0b462bf4e2e6f", "kind": "molecule-3d", "alt": "Three molecules as balls and sticks. Formaldehyde, CH2O, one unit, 30.03 g/mol. Acetic acid, C2H4O2, two units, 60.05 g/mol. Glucose, C6H12O6, six units, 180.16 g/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
