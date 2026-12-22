@@ -93,3 +93,101 @@ def co2(c, x, y, moves, gap=1.5, scale=1.0, arrows=True):
     for p, s in zip(px, "OCO", strict=True):
         elements.atom(c, (p, y), s, 0.3 * scale, "symbol")
     return px
+
+# ------------------------------------------------------------------- the directions that the glucose matrix keeps
+REST = np.array([11.0, 20.0]) / 31                     # the shares at rest from the rounded matrix
+SWAP = np.array([1.0, -1.0])
+assert np.allclose(M @ (11, 20), (11, 20)) and np.allclose(M @ SWAP, 0.69 * SWAP) and np.allclose(M @ (10, -10), (6.9, -6.9))
+assert np.array_equal(np.round(100 * REST, 1), (35.5, 64.5)) and round(100 * (1 - BETA), 1) == 35.2
+assert np.allclose(np.roots([1, -1.69, 0.69]), (1, 0.69)) and round(float(np.linalg.det(M)), 9) == 0.69
+
+
+def walk(start, n):
+    """The mixture after 0, 1, ..., n quarters of an hour."""
+    out = [np.array(start, float)]
+    for _ in range(n):
+        out.append(M @ out[-1])
+    return out
+
+
+assert [tuple(np.round(p, 1)) for p in walk((100, 0), 4)[1:]] == [(80, 20), (66.2, 33.8), (56.7, 43.3), (50.1, 49.9)]
+assert [tuple(np.round(p, 1)) for p in walk((0, 100), 2)[1:]] == [(11, 89), (18.6, 81.4)]
+assert all(np.allclose(p, 100 * REST + 100 * REST[1] * 0.69**k * SWAP) for k, p in enumerate(walk((100, 0), 16)))
+assert round(100 * REST[1] * 0.69**16, 2) == 0.17 and round(100 * REST[1] * 0.69**4, 1) == 14.6
+assert round(15 * math.log(2) / -math.log(0.69)) == 28 and round(math.log(2) / SUM_K) == 29
+
+# ------------------------------------------------------------------- two pendulums on a string (the numbers are a choice for 0.50 m)
+W0SQ, KAPPA = 19.6, 0.43                               # 1/s²
+W_SUM, W_DIFF = math.sqrt(W0SQ), math.sqrt(W0SQ + 2 * KAPPA)   # 1/s, side by side and against each other
+MEET = 2 * math.pi / (W_DIFF - W_SUM)                  # s, from the first pendulum to the second and back
+K2 = np.array([[W0SQ + KAPPA, -KAPPA], [-KAPPA, W0SQ + KAPPA]])
+assert np.allclose(K2 @ (1, 1), (W0SQ, W0SQ)) and np.allclose(K2 @ (1, -1), (W0SQ + 2 * KAPPA) * np.array([1, -1]))
+assert (round(2 * math.pi / W_SUM, 3), round(2 * math.pi / W_DIFF, 3)) == (1.419, 1.389)
+assert (round(MEET), round(MEET / 2, 1)) == (65, 32.7) and abs(9.81 / 0.50 - W0SQ) < 0.03
+assert (round(MEET / 2 * W_SUM / 2 / math.pi, 1), round(MEET / 2 * W_DIFF / 2 / math.pi, 1)) == (23.0, 23.5)
+
+
+def swing(t, start=(6, 0)):
+    """The places of both pendulums at the time t, let go at rest from `start`."""
+    s, d = (start[0] + start[1]) / 2, (start[0] - start[1]) / 2
+    a, b = s * np.cos(W_SUM * t), d * np.cos(W_DIFF * t)
+    return a + b, a - b
+
+
+# ------------------------------------------------------------------- two bonds with a shared carbon
+U, LIGHT = 1.66053907e-27, 2.99792458e10               # kg, cm/s
+M_O, M_C = 15.9949 * U, 12 * U
+STIFF = M_O * (2 * math.pi * LIGHT * SYM) ** 2         # N/m
+RATIO = math.sqrt(1 + 2 * M_O / M_C)
+assert (round(STIFF), round(RATIO, 3), round(RATIO * SYM), round(100 * (RATIO * SYM / ANTI - 1))) == (1675, 1.915, 2552, 9)
+K_SUM, K_DIFF = STIFF, (2 * math.pi * LIGHT * ANTI) ** 2 / (1 / M_O + 2 / M_C)
+assert (round((K_SUM + K_DIFF) / 2), round((K_SUM - K_DIFF) / 2)) == (1547, 128)
+CO2 = STIFF * np.array([[1 / M_O + 1 / M_C, -1 / M_C], [-1 / M_C, 1 / M_O + 1 / M_C]])
+assert np.allclose(sorted(np.sqrt(np.linalg.eigvalsh(CO2)) / (2 * math.pi * LIGHT)), (SYM, RATIO * SYM))
+PLACES = STIFF * np.array([[1 / M_O, -1 / M_O, 0], [-1 / M_C, 2 / M_C, -1 / M_C], [0, -1 / M_O, 1 / M_O]])
+assert np.allclose(np.sort(np.sqrt(np.abs(np.linalg.eigvals(PLACES).real)) / (2 * math.pi * LIGHT))[1:], (SYM, RATIO * SYM))
+CARBON = -2 * M_O / M_C                                # the step of the carbon for a step 1 of both oxygens
+assert np.allclose(PLACES @ (1, CARBON, 1), STIFF * (1 / M_O + 2 / M_C) * np.array([1, CARBON, 1])) and round(CARBON, 2) == -2.67
+
+# ------------------------------------------------------------------- the chain A to B to C (the constants are a choice)
+THIRD, FAST = "#5C6670", "#8A6100"                     # the third substance, grey; the fast part, brown-gold
+K1, K2B, KBACK = 0.20, 0.050, 0.10                     # 1/min: A to B, B to C, and later B back to A
+CHAIN = np.array([[-K1, 0, 0], [K1, -K2B, 0], [0, K2B, 0]])
+V_FAST, V_SLOW, V_REST = np.array([3.0, -4, 1]), np.array([0.0, 1, -1]), np.array([0.0, 0, 1])
+assert np.allclose(CHAIN @ V_FAST, -K1 * V_FAST) and np.allclose(CHAIN @ V_SLOW, -K2B * V_SLOW) and not (CHAIN @ V_REST).any()
+
+CHAIN_WORDS = [["−0.20", "0", "0"], ["0.20", "−0.050", "0"], ["0", "0.050", "0"]]
+assert np.allclose(CHAIN, [[float(w.replace("−", "-")) for w in r] for r in CHAIN_WORDS])
+
+
+def parts(t, start=(100, 0, 0)):
+    """The fast part, the slow part and the part at rest of a flask, each as (A, B, C) at the time t."""
+    x = np.linalg.solve(np.column_stack([V_FAST, V_SLOW, V_REST]), np.array(start, float))
+    return x[0] * V_FAST * math.exp(-K1 * t), x[1] * V_SLOW * math.exp(-K2B * t), x[2] * V_REST
+
+
+def flask(t, start=(100, 0, 0)):
+    """The mixture (A, B, C) at the time t."""
+    return sum(parts(t, start))
+
+
+assert np.array_equal(np.round(np.array(parts(0)), 1), [[100, -133.3, 33.3], [0, 133.3, -133.3], [0, 0, 100]])
+assert [round(v, 1) for v in flask(10)] == [13.5, 62.8, 23.6] and [round(abs(p[1]), 1) for p in parts(10)[:2]] == [18.0, 80.9]
+TOP = math.log(K1 / K2B) / (K1 - K2B)
+assert round(TOP, 1) == 9.2 and round(flask(TOP)[1], 1) == 63.0 and round(math.exp(-5), 3) == 0.007 and round(math.exp(-3), 2) == 0.05
+FIVE = np.column_stack([flask(5, v) / 100 for v in ((100, 0, 0), (0, 100, 0), (0, 0, 100))])
+assert np.array_equal(np.round(FIVE, 3), [[0.368, 0, 0], [0.548, 0.779, 0], [0.084, 0.221, 1]])
+assert np.allclose(sorted(np.linalg.eigvals(FIVE)), sorted((1, math.exp(-0.25), math.exp(-1)))) and round(-math.log(0.69) / 15, 3) == 0.025
+BACK = np.array([[-K1, KBACK], [K1, -K2B - KBACK]])
+SLOW2, FAST2 = 0.175 - math.sqrt(0.175**2 - 0.010), 0.175 + math.sqrt(0.175**2 - 0.010)
+assert np.allclose(sorted(-np.linalg.eigvals(BACK)), (SLOW2, FAST2)) and (round(SLOW2, 3), round(FAST2, 3)) == (0.031, 0.319)
+assert round(math.log(2) / SLOW2) == 22 and round(math.log(2) / K2B) == 14
+
+
+def way_back(t):
+    """A and B at the time t of the chain with a way back, and the slow part of B, from 100 A."""
+    w, v = (np.real(q) for q in np.linalg.eig(BACK))   # both eigenvalues are real
+    x = np.linalg.solve(v, (100, 0))
+    both = v @ (x * np.exp(w * t))
+    j = int(np.argmax(w))
+    return both[0], both[1], v[1, j] * x[j] * math.exp(w[j] * t)

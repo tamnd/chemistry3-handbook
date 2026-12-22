@@ -1,0 +1,7 @@
+title: Many Laboratories
+budget: 35
+concepts: [interlaboratory-trial, reproducibility, weighted-mean, reference-material]
+figures: [f3-11-opening, f3-11-iodine-by-laboratory, f3-11-way-of-a-sample, f3-11-three-views-trial, f3-11-inside-and-between, f3-11-two-sliders, f3-11-squares-of-a-trial, f3-11-without-one-laboratory, f3-11-limit-of-two-results, f3-11-trumpet, f3-11-trumpet-on-logs, f3-11-examples-on-the-trumpet, f3-11-why-less-is-harder, f3-11-twenty-laboratories-cadmium, f3-11-ways-to-a-common-value, f3-11-pcb-institutes, f3-11-votes, f3-11-birge-by-eye, f3-11-extra-scatter, f3-11-reference-material, f3-11-known-bottle-test, f3-11-score, f3-11-method-against-laboratory, f3-11-chain-to-the-kilogram]
+sims: []
+data: [nist-iodine-2016, nist-cadmium-2020]
+sources: [phillips2016, horwitz2006, barber2020, possolo2015, oimlr1112004]

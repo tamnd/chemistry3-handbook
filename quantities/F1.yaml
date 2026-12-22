@@ -292,10 +292,30 @@
   dim: 1
   unit: 1
   home: F1/09-matrices-and-eigenvalues
+- symbol: \kappa
+  name: strength of the coupling of two pendulums
+  dim: T^-2
+  unit: 1/s^2
+  home: F1/09-matrices-and-eigenvalues
 - symbol: \varphi
   name: phase angle
   dim: 1
   unit: rad
+  home: F1/10-waves-and-complex-numbers
+- symbol: s
+  name: signal
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F1/10-waves-and-complex-numbers
+- symbol: s_0
+  name: amplitude of a tone
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F1/10-waves-and-complex-numbers
+- symbol: z
+  name: complex number
+  dim: 1
+  unit: 1
   home: F1/10-waves-and-complex-numbers
 - symbol: W
   name: number of ways

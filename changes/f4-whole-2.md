@@ -1,0 +1,3 @@
+- Fixed: F4 Chapters 8, 10, 11 and 13: words that an earlier chapter explains, such as systematic name, trivial name, chiral and stem, now say where you met them.
+- Fixed: F4 Chapter 13: the page of the sixty compounds no longer says that you did ten such rows before, and a test question calls the two wedges by their names.
+- Changed: F4: other volumes are named in one way everywhere, for example Volume O1, Chapter 6.

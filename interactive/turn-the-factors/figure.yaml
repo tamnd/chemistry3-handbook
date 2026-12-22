@@ -1,0 +1,45 @@
+# F1, chapter 1. The rate constant of NO + O3, 1.8e-14 cm³/(molecule s) at 298 K [atkinson2004], times two factors that are equal
+# to one. The reader puts each factor one way up or the other, and sees which units are left. The still picture is
+# figs/F1/f1-01-chain.py, with both factors the right way up.
+inputs:
+  - key: a
+    label: {en: "First factor: 1 one way up, 2 the other", vi: "Thừa số thứ nhất: 1 chiều này, 2 chiều kia"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Second factor: 1 one way up, 2 the other", vi: "Thừa số thứ hai: 1 chiều này, 2 chiều kia"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: front
+    label: {en: "Number in front of the power of ten", vi: "Số đứng trước lũy thừa của 10"}
+    digits: 1
+  - key: power
+    label: {en: "Power of ten", vi: "Số mũ của 10"}
+    digits: 0
+say:
+  both:
+    en: "Both unwanted units have left. The unit is litres per mole and second, and you can stop."
+    vi: "Cả hai đơn vị thừa đã mất. Đơn vị là lít trên mol và giây, và bạn có thể dừng."
+  first:
+    en: "The molecules have left. The cubic centimetres have not: they stand on top twice."
+    vi: "Phân tử đã mất. Xentimet khối thì chưa: nó đứng hai lần ở trên."
+  second:
+    en: "The cubic centimetres have left. The molecules have not: they stand below twice."
+    vi: "Xentimet khối đã mất. Phân tử thì chưa: nó đứng hai lần ở dưới."
+  none:
+    en: "Nothing has left. The result is still the same quantity, but nobody can use this unit."
+    vi: "Chưa đơn vị nào mất. Kết quả vẫn là đại lượng ấy, nhưng không ai dùng được đơn vị này."
+checks:
+  - in: {a: 1, b: 1}
+    out: {front: 1.1, power: 7, say: both}
+  - in: {a: 1, b: 2}
+    out: {front: 1.1, power: 13, say: first}
+  - in: {a: 2, b: 1}
+    out: {front: 3, power: -41, say: second}
+  - in: {a: 2, b: 2}
+    out: {front: 3, power: -35, say: none}

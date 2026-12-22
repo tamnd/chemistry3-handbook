@@ -6,7 +6,7 @@
 
 `extract/iodine.csv` has the mass fraction of iodine in mg/kg in two materials: tablets with vitamins and minerals (SRM 3280) and dry cat food (SRM 3290). A row is one laboratory, known by a number only. `a`, `b` and `c` are its results, then come the mean and the standard deviation that the report prints. `nan` is an empty cell.
 
-NIST gives 131 ± 13 mg/kg for the tablets and 3.23 ± 1.03 mg/kg for the cat food. The number after ± is an interval of 95 percent.
+NIST certifies 130.9 ± 6.5 mg/kg for the tablets. For the cat food it gives 3.23 ± 0.52 mg/kg as a reference value, which is one step below a certified value (page 6). The number after ± is an interval of 95 percent. Table 2 prints 131 ± 13 and 3.23 ± 1.03. These are the target ranges of the exercise, and they are twice as wide as the interval (page 5).
 
 ## Two typings
 

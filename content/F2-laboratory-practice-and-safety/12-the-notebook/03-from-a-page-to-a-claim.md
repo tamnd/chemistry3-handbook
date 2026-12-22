@@ -56,7 +56,7 @@ A full circle is a person who can repeat the work from this page. Who lacks what
 
 Go through it slowly. Between 5 and 7 details nothing seems to happen, and it is easy to stop there: you have written so much already. Then the eighth line comes, "sand onto the paper last", and you yourself are able to do it in a year. One line decides, and while you write you cannot see which one it will be. It is the one that everybody in *your* room knows.
 
-How often does this go wrong with people who try hard? There is a journal that finds out. *Organic Syntheses* prints methods for making substances, and before it prints one, another chemist has to do the work from the text. The authors know this. They are experts, and they write for it. Even so, from 1982 to 2005 about 12 percent of the articles were turned down because the results could not be reproduced [@danheiser2013]. That is about one in eight.
+How often does this go wrong with people who try hard? There is a journal that finds out. *Organic Syntheses* prints methods for making substances, and before it prints one, another chemist has to do the work from the text. The authors know this. They are experts, and they write for it. Even so, from 1982 to 2005 about 12 percent of the articles were turned down because the results could not be reproduced [@danheiser2013]. That is about one in eight. Between 2005 and 2007 the journal gave its authors new instructions and a checklist for the text, and after that more than 95 percent could be reproduced. This is not a proof, because other things can change in those years too. But it is what you would expect if a clearer page helps.
 
 ## When a page becomes a procedure {#sec:nbk-procedure}
 

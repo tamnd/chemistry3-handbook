@@ -1,0 +1,50 @@
+# F4, chapter 9. Three medicines that turn, with a patch of colour under each group. The places of the atoms are those of the
+# structure records. The still picture is figs/F4/f4-09-three-medicines-model.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 1 aspirin, 2 paracetamol, 3 ibuprofen", vi: "Hiện: 1 aspirin, 2 paracetamol, 3 ibuprofen"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: n
+    label: {en: "Atoms", vi: "Số nguyên tử"}
+    unit: ""
+    digits: 0
+  - key: g
+    label: {en: "Molar mass", vi: "Khối lượng mol"}
+    unit: "g/mol"
+    digits: 3
+say:
+  aspirin:
+    en: "Aspirin, 2-(acetyloxy)benzoic acid. The acid makes the ending. The ester stands in front, in brackets."
+    vi: "Aspirin, 2-(acetyloxy)benzoic acid. Nhóm acid tạo đuôi của tên. Nhóm ester đứng ở phía trước, trong ngoặc."
+  paracetamol:
+    en: "Paracetamol, N-(4-hydroxyphenyl)acetamide. The amide makes the ending. The OH is the hydroxy in the brackets."
+    vi: "Paracetamol, N-(4-hydroxyphenyl)acetamide. Nhóm amide tạo đuôi của tên. Nhóm OH là hydroxy ở trong ngoặc."
+  ibuprofen:
+    en: "Ibuprofen, 2-[4-(2-methylpropyl)phenyl]propanoic acid. It has one group, the acid. All the rest is frame."
+    vi: "Ibuprofen, 2-[4-(2-methylpropyl)phenyl]propanoic acid. Phân tử có một nhóm, là nhóm acid. Phần còn lại là khung."
+# By hand: C9H8O4 is 108.099 + 8.064 + 63.996 = 180.159, C8H9NO2 is 96.088 + 9.072 + 14.007 + 31.998 = 151.165, and
+# C13H18O2 is 156.143 + 18.144 + 31.998 = 206.285.
+checks:
+  - in: {pick: 1}
+    out: {n: 21, g: 180.159, say: aspirin}
+  - in: {pick: 2}
+    out: {n: 20, g: 151.165, say: paracetamol}
+  - in: {pick: 3}
+    out: {n: 33, g: 206.285, say: ibuprofen}

@@ -84,6 +84,15 @@ So this is the verdict. The eye and the hand made the spread, and the jug made t
 
 And should the jug go into the bin? No. You know now what it does, so write it on the jug: "100 is 97.6". A fault that you know is only a number in a sum. The faults that hurt are the ones that nobody has looked for.
 
+::: simulation sim:wei-pour (A thousand people with one jug) {sim=pour}
+In the program a thousand people test the same jug with ten pours each. Its line is 2.4 mL too low, and one pour scatters by 2.7 mL. Each person takes the mean, and accuses the jug if the mean is three or more of its own errors $s/\sqrt{N}$ away from 100 mL.
+
+- How many of the thousand accuse the jug? Guess first. Then run it with a level eye, `-slip 1.6`, and compare.
+- Which numbers change with `-n 100`, and which one stays?
+- Now the jug is right: `-line 0`. Does anybody accuse it all the same?
+- A syringe of 10 mL needs ten strokes. Each one slips by 0.1 mL, and its line is 0.1 mL too high: `-strokes 10 -slip 0.1 -line 0.1`. How large are the two faults of a whole pour, and why did one of them grow so much more than the other?
+:::
+
 ::: check chk:water-is-the-judge
 1. A pipette of 10 mL gives 9.94 g of water at 25 °C. Its density is 0.9970 g/mL. Which volume is that, with the push of the air?
 2. You weigh 5 g of a salt on a scale with steps of 0.01 g. Its density is 2.0 g/mL. Do you have to think about the push of the air?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.31pt" height="209.27pt" viewBox="0 0 298.31 209.27">
 <!-- figure f3-12-digits-of-the-table from figs/F3/f3-12-digits-of-the-table.py, function digits_of_the_table; fig:awt-digits-of-the-table -->
-<metadata id="m3-figure">{"name": "f3-12-digits-of-the-table", "source": "figs/F3/f3-12-digits-of-the-table.py", "function": "digits_of_the_table", "labels": ["fig:awt-digits-of-the-table"], "sha256": "7fd629bc89c4ba85b7fa8eb98973b99833099d8ed4889d427191fcf2db0dbbb0", "kind": "graph", "alt": "A dot for each of 84 elements over its atomic number, with the relative uncertainty of its atomic weight on a logarithmic axis. The 21 elements with one isotope lie lowest, from phosphorus with two parts in ten thousand million to iodine with two in ten million. Most others lie between a millionth and a ten thousandth. Lead, lithium and argon lie highest, at some parts in a thousand."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-digits-of-the-table", "source": "figs/F3/f3-12-digits-of-the-table.py", "function": "digits_of_the_table", "labels": ["fig:awt-digits-of-the-table"], "sha256": "5ae59893f2380363a36f18f751601e6b33e6a7cddae3be27e22033578432e397", "kind": "graph", "alt": "A dot for each of 84 elements over its atomic number, with the relative uncertainty of its atomic weight on a logarithmic axis. The 21 elements with one isotope lie lowest, from phosphorus with two parts in ten thousand million to iodine with two in ten million. Most others lie between a millionth and a ten thousandth. Lead, lithium and argon lie highest, at some parts in a thousand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

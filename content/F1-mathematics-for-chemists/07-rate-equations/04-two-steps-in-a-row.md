@@ -156,7 +156,7 @@ In 24 hours the molybdenum falls to $\mathrm{e}^{-0.25225} = 0.777$. Each day st
 | Mo-99 | 78 | 60 | 47 | 36 | 28 | 22 | 17 |
 | Tc-99m | 69 | 53 | 42 | 32 | 25 | 20 | 15 |
 
-After a week the column gives 22 percent of the first wash. Nothing is broken. The molybdenum has gone, and a new column has to come.
+On the next Monday the column gives 22 percent of what it gave on Tuesday. Nothing is broken. The molybdenum has gone, and a new column has to come.
 :::
 
 ::: figure fig:req-generator-week {fig=f1-07-generator-week width=1}

@@ -58,7 +58,7 @@ $$ (\nu_1, \nu_2, \nu_3, \nu_4) = t\,(-1, -3, 2, 3). $$
 Equations of this kind, where the unknowns are only multiplied by numbers and added, are called linear. All their solutions together are the [kernel]{.idx} of the table $A$.
 
 ::: lean der:eqp-kernel
-**A computer checked this.** Lean is a program that checks a proof, step by step. It checked two things here. Four whole numbers balance the ethanol flame exactly when they are a whole multiple of $(-1, -3, 2, 3)$. And for any set of substances, an equation keeps its atoms and its charge exactly when its numbers solve $A\nu = 0$. The table $A$ goes in as it is. Lean did not check that ethanol burns to carbon dioxide and water, and not to soot.
+**A computer checked this.** Lean is a program that checks a proof, step by step. It checked three things here. Four whole numbers balance the ethanol flame exactly when they are a whole multiple of $(-1, -3, 2, 3)$. And for any set of substances, an equation keeps its atoms and its charge exactly when its numbers solve $A\nu = 0$. The third is @prop:eqp-smallest, which comes next. The table $A$ goes in as it is. Lean did not check that ethanol burns to carbon dioxide and water, and not to soot.
 :::
 
 ## A line in space {#sec:eqp-kernel-line}
@@ -69,7 +69,15 @@ You can see the kernel. Let water always take all the hydrogen, so that $d = 3a$
 Each point is an attempt to balance the ethanol flame, written as (ethanol, oxygen, carbon dioxide). Only the points on the line are balanced. The cross at (2, 3, 1) has the right oxygen, 8 atoms in and 8 out. But 4 carbon atoms go in and one comes out.
 :::
 
-The balanced points stand on one straight line through the corner. The first point with whole numbers on it is the equation that chemists write. The next ones are the same reaction two times and three times. The points between them mean something too. At (½, 1½, 1) half a mole of ethanol burns, and nobody minds half a mole. Half a molecule would be nonsense, and this is why we choose whole numbers.
+The balanced points stand on one straight line through the corner. The first point with whole numbers on it is the equation that chemists write. The next ones are the same reaction two times and three times. Is that all, or can another equation in whole numbers hide between them?
+
+::: proposition prop:eqp-smallest (The smallest whole numbers)
+Suppose that one number is free, so that the solutions of $A\nu = 0$ form a line. Let $\nu$ be the first point after the corner at which all numbers are whole. Then each solution in whole numbers is $\nu$, taken a whole number of times.
+
+To see it, go along the line to any other solution in whole numbers. Take $\nu$ away from it as often as you can without passing the corner. What is left still lies on the line, its numbers are still whole, and it is nearer to the corner than $\nu$. But $\nu$ is the first such point. So what is left is the corner itself, and nothing remains. On the other side of the corner stands $-\nu$, the same equation read from right to left. No other point has this property.
+:::
+
+So nothing hides there. The points between the whole ones mean something too. At (½, 1½, 1) half a mole of ethanol burns, and nobody minds half a mole. Half a molecule would be nonsense, and this is why we choose whole numbers.
 
 ## How a program does it {#sec:eqp-row-reduction}
 

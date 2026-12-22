@@ -1,7 +1,7 @@
 title: The Budget
 budget: 42
 concepts: [uncertainty-budget, type-a-evaluation, type-b-evaluation]
-figures: [f3-05-opening, f3-05-input-tree, f3-05-three-views-density, f3-05-human-error-opened, f3-05-type-a, f3-05-five-fills-one-mark, f3-05-type-b, f3-05-one-line-two-sources, f3-05-two-dice, f3-05-flat-and-triangle, f3-05-rod-two-spikes, f3-05-flask-between-two-temperatures, f3-05-budget-syringe, f3-05-squares-that-add, f3-05-shares, f3-05-drag-a-line]
+figures: [f3-05-opening, f3-05-input-tree, f3-05-three-views-density, f3-05-human-error-opened, f3-05-type-a, f3-05-five-fills-one-mark, f3-05-type-b, f3-05-one-line-two-sources, f3-05-two-dice, f3-05-flat-and-triangle, f3-05-rod-two-spikes, f3-05-flask-between-two-temperatures, f3-05-budget-syringe, f3-05-squares-that-add, f3-05-shares, f3-05-drag-a-line, f3-05-cost-and-gain, f3-05-ten-coins, f3-05-salt-over-water, f3-05-before-and-after, f3-05-vinegar-budget, f3-05-millikan-drop, f3-05-millikan-budget, f3-05-five-viscosities, f3-05-known-value-inside, f3-05-scatter-against-budget, f3-05-better-scale-nothing, f3-05-lab-parallax-jug, f3-05-lab-setup, f3-05-lab-three-views, f3-05-lab-temperature, f3-05-lab-ten-fills, f3-05-lab-result, f3-05-lab-decision, f3-05-lab-wrong-line, f3-05-problem-put-the-finger, f3-05-problem-report, f3-05-problem-narrow-glass, f3-05-problem-ten-in-order, f3-05-problem-two-budgets, f3-05-summary-map]
 sims: []
 data: [nist-water-density, youden-sp672]
-sources: [jcgm2008, nistfluid2026, campino2018, ellison2012, hughes1959, youden1984]
+sources: [jcgm2008, nistfluid2026, campino2018, ellison2012, hughes1959, youden1984, codata2022, millikan1913, nistcharge2026, pitzer1984, poisoncontrolbattery2026, poisoncontrolsalt2026]

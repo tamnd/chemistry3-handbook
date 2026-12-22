@@ -11,7 +11,7 @@
     vi: giá trị đại lượng
   forms:
     en: [quantity values]
-  home: F1/01-numbers-with-units
+  home: F1/01-numbers-with-units/01-read-the-head
   prerequisites: []
 - id: dimension-of-a-quantity
   term:
@@ -19,7 +19,7 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/01-numbers-with-units
+  home: F1/01-numbers-with-units/03-the-units-check-the-equation
   prerequisites: [quantity-value]
 - id: logarithmic-scale
   term:
@@ -186,14 +186,14 @@
     en: complex number
   forms:
     en: [complex numbers]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/02-a-number-that-turns
   prerequisites: []
 - id: superposition
   term:
     en: superposition
   forms:
     en: [superpositions]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/01-a-tone
   prerequisites: []
 - id: fourier-transform
   term:
@@ -201,7 +201,7 @@
     vi: biến đổi Fourier
   forms:
     en: [Fourier transforms]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/04-from-hum-to-spectrum
   prerequisites: [complex-number, superposition, integral]
 - id: binomial-distribution
   term:
@@ -214,9 +214,10 @@
 - id: linear-approximation
   term:
     en: linear approximation
+    vi: xấp xỉ tuyến tính
   forms:
     en: [linear approximations]
-  home: F1/12-approximation
+  home: F1/12-approximation/01-the-tangent-stands-in
   prerequisites: [derivative]
 - id: numerical-solution
   term:
@@ -516,6 +517,14 @@
     vi: sự hạ nhiệt độ nóng chảy
   home: F2/10-is-it-pure/02-a-stranger-lowers-it
   prerequisites: [melting-range]
+- id: mixed-melting-point
+  term:
+    en: mixed melting point
+    vi: nhiệt độ nóng chảy hỗn hợp
+  forms:
+    en: [mixed melting points]
+  home: F2/10-is-it-pure/03-mix-and-melt-again
+  prerequisites: [melting-point-depression]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
@@ -739,12 +748,12 @@
 - id: propagation-of-uncertainty
   term:
     en: propagation of uncertainty
-  home: F3/06-combining
+  home: F3/06-combining/03-any-formula-by-one-step
   prerequisites: [uncertainty-budget]
 - id: correlated-uncertainties
   term:
     en: correlated uncertainties
-  home: F3/06-combining
+  home: F3/06-combining/04-when-two-inputs-share-a-cause
   prerequisites: [propagation-of-uncertainty]
 - id: coverage-factor
   term:
@@ -774,21 +783,21 @@
     en: t-test
   forms:
     en: [t-tests]
-  home: F3/08-comparing-two-means
+  home: F3/08-comparing-two-means/04-two-groups
   prerequisites: [standard-deviation-of-the-mean]
 - id: p-value
   term:
     en: p-value
   forms:
     en: [p-values]
-  home: F3/08-comparing-two-means
-  prerequisites: [t-test]
+  home: F3/08-comparing-two-means/02-shuffle-the-labels
+  prerequisites: []
 - id: paired-comparison
   term:
     en: paired comparison
   forms:
     en: [paired comparisons]
-  home: F3/08-comparing-two-means
+  home: F3/08-comparing-two-means/05-pairs
   prerequisites: [t-test]
 - id: least-squares
   term:
@@ -837,7 +846,7 @@
   term:
     en: reproducibility
     vi: độ tái lập
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/03-two-numbers-for-a-method
   prerequisites: [repeatability]
 - id: interlaboratory-trial
   term:
@@ -845,7 +854,7 @@
     vi: thí nghiệm liên phòng
   forms:
     en: [interlaboratory trials]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/01-one-tablet-many-answers
   prerequisites: [reproducibility]
 - id: reference-material
   term:
@@ -853,14 +862,14 @@
     vi: mẫu chuẩn
   forms:
     en: [reference materials]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/06-a-sample-that-knows-itself
   prerequisites: [bias]
 - id: weighted-mean
   term:
     en: weighted mean
   forms:
     en: [weighted means]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/05-one-value-from-many
   prerequisites: [standard-uncertainty]
 - id: standard-atomic-weight
   term:
@@ -1037,12 +1046,12 @@
     en: suffix
   forms:
     en: [suffixes]
-  home: F4/09-groups
+  home: F4/09-groups/01-a-group-is-a-place
   prerequisites: [systematic-name]
 - id: order-of-groups
   term:
     en: order of groups
-  home: F4/09-groups
+  home: F4/09-groups/04-who-gets-the-ending
   prerequisites: [suffix-of-a-name]
 - id: ortho-meta-para
   term:

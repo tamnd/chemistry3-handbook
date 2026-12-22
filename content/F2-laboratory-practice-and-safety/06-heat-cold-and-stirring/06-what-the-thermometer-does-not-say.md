@@ -25,7 +25,7 @@ But the stove is on, and its heat has to go somewhere. It goes into the vapour (
 
 It settles one half. A student at McMaster University in Canada was badly hurt when ether caught fire from a hot plate [@mcmaster2001]. There was no need for a flame, because ether vapour catches fire by itself at 160 to 180 °C, and a plate gets hotter than this (@sec:bat-no-flame). For the other half, think of sparks. A switch, a thermostat and an old motor can each make one.
 
-The question that helps is a different one: is there anything in this room that is hotter than the vapour can stand? With a water bath the answer is no.
+The question that helps is a different one: is there anything in this room that is hotter than the vapour can stand? With a bath of warm water that was heated somewhere else, and with no hot plate near it, the answer is no. The sparks are still a question of their own.
 :::
 
 ::: misconception mis:bat-nothing-happens (Quiet is not finished)

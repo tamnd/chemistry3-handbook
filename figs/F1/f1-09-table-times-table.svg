@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.47pt" viewBox="0 0 378.1 133.47">
 <!-- figure f1-09-table-times-table from figs/F1/f1-09-table-times-table.py, function table_times_table; fig:eig-table-times-table -->
-<metadata id="m3-figure">{"name": "f1-09-table-times-table", "source": "figs/F1/f1-09-table-times-table.py", "function": "table_times_table", "labels": ["fig:eig-table-times-table"], "sha256": "2d71e647cb4cd550ec566f91a72f2e62a204f3c44d87d883528a09b9edef2997", "kind": "drawing", "alt": "The matrix with the rows 0.80, 0.11 and 0.20, 0.89 stands twice, and the result has the rows 0.662, 0.186 and 0.338, 0.814. In the upper line the first column is marked, with 0.80 times 0.80 plus 0.11 times 0.20 is 0.662. In the lower line the second column is marked, with 0.80 times 0.11 plus 0.11 times 0.89 is 0.186."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-table-times-table", "source": "figs/F1/f1-09-table-times-table.py", "function": "table_times_table", "labels": ["fig:eig-table-times-table"], "sha256": "a3a13dd298472256d6bd1ada4c797b9547c9f08a7489579f3f7853b0f72c4175", "kind": "drawing", "alt": "The matrix with the rows 0.80, 0.11 and 0.20, 0.89 stands twice, and the result has the rows 0.662, 0.186 and 0.338, 0.814. In the upper line the first column is marked, with 0.80 times 0.80 plus 0.11 times 0.20 is 0.662. In the lower line the second column is marked, with 0.80 times 0.11 plus 0.11 times 0.89 is 0.186."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

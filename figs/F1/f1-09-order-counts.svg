@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.94pt" height="122.79pt" viewBox="0 0 351.94 122.79">
 <!-- figure f1-09-order-counts from figs/F1/f1-09-order-counts.py, function order_counts; fig:eig-order-counts -->
-<metadata id="m3-figure">{"name": "f1-09-order-counts", "source": "figs/F1/f1-09-order-counts.py", "function": "order_counts", "labels": ["fig:eig-order-counts"], "sha256": "9fba76a87057f25a38c2d19bae89335b3bda741e325191f4bc96ed54a4d85df0", "kind": "drawing", "alt": "Two graphs with alpha to the right and beta up. Left: from 100, 0 the wait leads to 80, 20 and then the enzyme leads down to 80, 10. Right: from 100, 0 the enzyme changes nothing, and the wait leads to 80, 20."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-order-counts", "source": "figs/F1/f1-09-order-counts.py", "function": "order_counts", "labels": ["fig:eig-order-counts"], "sha256": "8b5e74a3b205720ea9e1c705786719278412885fa89cb069cf8e6a2d4f44872d", "kind": "drawing", "alt": "Two graphs with alpha to the right and beta up. Left: from 100, 0 the wait leads to 80, 20 and then the enzyme leads down to 80, 10. Right: from 100, 0 the enzyme changes nothing, and the wait leads to 80, 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

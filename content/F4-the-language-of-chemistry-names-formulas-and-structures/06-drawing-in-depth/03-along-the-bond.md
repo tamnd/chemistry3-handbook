@@ -54,14 +54,14 @@ For butane the hands are not equal, because one hand at each end is a $\ce{CH3}$
 Four positions of butane, seen along the middle bond. The two ends are in colour. From 180° on, the same pictures come back with left and right exchanged.
 :::
 
-All these are one substance. The bond turns by itself all the time, and no bottle holds only the *anti* form. Chemists call each of the shapes a conformation. Which one the molecules prefer, and what it costs to turn, is the matter of Chapter 5 of O1. Here you learn to draw them and to measure them.
+All these are one substance. The bond turns by itself all the time, and no bottle holds only the *anti* form. Chemists call each of the shapes a conformation. Which one the molecules prefer, and what it costs to turn, is the matter of Volume O1, Chapter 5. Here you learn to draw them and to measure them.
 
 ## How far apart are the ends? {#sec:dep-ends}
 
 You wrote down a guess in the opening. How much nearer do the ends of butane come when the bond turns? Now you can compute it, and the drawing along the bond does half of the work.
 
 ::: example ex:dep-butane-ends (The ends of butane)
-Each bond between two carbons is 1.53 Å long, and we take the angle of 109.47° at each carbon. An angstrom, 1 Å, is $10^{-10}$ m. We split the way from one end to the other into a part along the middle bond and a part across it, as in @fig:dep-ends.
+Each bond between two carbons is 1.53 Å long, and we take the angle of 109.47° at each carbon. An ångström, 1 Å, is $10^{-10}$ m. We split the way from one end to the other into a part along the middle bond and a part across it, as in @fig:dep-ends.
 
 *Along the bond.* The outer bonds lean away from the middle one. Each reaches $1.53 \times \cos(180° - 109.47°) = 0.51$ Å farther out. So the ends are $0.51 + 1.53 + 0.51 = 2.55$ Å apart along the bond, and turning does not change that.
 
@@ -79,7 +79,7 @@ The three distances are 2.55 Å, 2.93 Å and 3.85 Å. The shortest is 1.30 Å sh
 :::
 
 ::: figure fig:dep-ends {fig=f4-06-ends-from-two-views width=1}
-The two parts of the distance. The part along the bond is always 2.55 Å. The part across it depends on the turn angle. Lengths are in angstroms.
+The two parts of the distance. The part along the bond is always 2.55 Å. The part across it depends on the turn angle. Lengths are in ångströms.
 :::
 
 Did you say a half? Many people think of the chain as something that can fold back on itself. With one bond that turns, it cannot. The two angles of 109.47° hold the ends apart.

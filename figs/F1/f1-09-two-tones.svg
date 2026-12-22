@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="130.44pt" viewBox="0 0 378.1 130.44">
 <!-- figure f1-09-two-tones from figs/F1/f1-09-two-tones.py, function two_tones; fig:eig-two-tones -->
-<metadata id="m3-figure">{"name": "f1-09-two-tones", "source": "figs/F1/f1-09-two-tones.py", "function": "two_tones", "labels": ["fig:eig-two-tones"], "sha256": "8e3662ca69015a9f2ca7dc4c047541eb34596c294cda2141b7f90df11d1fb542", "kind": "drawing", "alt": "A carbon dioxide molecule as three balls in a line with two equal springs, each marked 1.16 angstrom. Below it is an axis of wavenumbers from 1000 to 2600 per centimetre with two marks for the stretching of the bonds, at 1333 and at 2349."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-two-tones", "source": "figs/F1/f1-09-two-tones.py", "function": "two_tones", "labels": ["fig:eig-two-tones"], "sha256": "9be243f7fc7c92a606de8a00e08f5d22a0e3825be80629419cb99fbcffd05954", "kind": "drawing", "alt": "A carbon dioxide molecule as three balls in a line with two equal springs, each marked 1.16 angstrom. Below it is an axis of wavenumbers from 1000 to 2600 per centimetre with two marks for the stretching of the bonds, at 1333 and at 2349."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

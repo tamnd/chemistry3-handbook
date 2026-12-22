@@ -44,4 +44,4 @@ The answers: the mean is 4, the squares of the distances add to 22, and $s = \sq
 
 ## Predict
 
-You take three readings of the same thing. Two of them lie close together, and the third stands apart. You may report the mean of all three, or the mean of the two that agree. Which one is closer to the truth, if you do this again and again? Write down your answer and your reason. The fifth section counts it.
+You take three readings of the same thing. Two of them lie close together, and the third stands apart. You may report the mean of all three, or the mean of the two that agree. Which one is closer to the truth, if you do this again and again? Write down your answer and your reason. We count it in @sec:odd-count-it.

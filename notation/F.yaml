@@ -386,6 +386,18 @@ symbols:
     concept: ""
     volume: F1/08-vectors
     local: true
+  - latex: \mathsf{M}
+    macro: ""
+    meaning: matrix that works on an arrow
+    concept: ""
+    volume: F1/09-matrices-and-eigenvalues
+    local: true
+  - latex: \kappa
+    macro: ""
+    meaning: strength of the coupling of two pendulums
+    concept: ""
+    volume: F1/09-matrices-and-eigenvalues
+    local: true
   - latex: \lambda
     macro: ""
     meaning: eigenvalue of a matrix of pure numbers
@@ -396,6 +408,24 @@ symbols:
     macro: ""
     meaning: phase angle
     concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: s
+    macro: ""
+    meaning: signal at a time
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: s_0
+    macro: ""
+    meaning: amplitude of a tone
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: z
+    macro: ""
+    meaning: complex number
+    concept: complex-number
     volume: F1/10-waves-and-complex-numbers
     local: true
   - latex: W

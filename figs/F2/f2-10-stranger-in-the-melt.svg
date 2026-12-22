@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="156.08pt" viewBox="0 0 378.1 156.08">
 <!-- figure f2-10-stranger-in-the-melt from figs/F2/f2-10-stranger-in-the-melt.py, function stranger; fig:mel-stranger -->
-<metadata id="m3-figure">{"name": "f2-10-stranger-in-the-melt", "source": "figs/F2/f2-10-stranger-in-the-melt.py", "function": "stranger", "labels": ["fig:mel-stranger"], "sha256": "1749e4e7ee83fec7e915507a8c5b2f06c8a0ef867ae1ca90cb1d0b7fb793b6e8", "kind": "particles", "alt": "Two pictures of the edge of a crystal, whose molecules stand in rows, under its melt. In the first the melt holds only molecules of the same kind; a thick arrow leads out of the crystal and an arrow of the same thickness leads back. In the second one molecule in five of the melt is a stranger. The arrow out is as thick as before, the arrow back is thinner, and a stranger turns round at the edge."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-stranger-in-the-melt", "source": "figs/F2/f2-10-stranger-in-the-melt.py", "function": "stranger", "labels": ["fig:mel-stranger"], "sha256": "c80a9d04f49523f5fba535f823fa183c3ec63ebfa11b2f2402ac6469a7419315", "kind": "particles", "alt": "Two pictures of the edge of a crystal, whose molecules stand in rows, under its melt. In the first the melt holds only molecules of the same kind; a thick arrow leads out of the crystal and an arrow of the same thickness leads back. In the second one molecule in five of the melt is a stranger. The arrow out is as thick as before, the arrow back is thinner, and a stranger turns round at the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

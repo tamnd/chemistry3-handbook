@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="168.31pt" viewBox="0 0 302.5 168.31">
 <!-- figure f2-10-more-ways-in-the-melt from figs/F2/f2-10-more-ways-in-the-melt.py, function more_ways; fig:mel-more-ways -->
-<metadata id="m3-figure">{"name": "f2-10-more-ways-in-the-melt", "source": "figs/F2/f2-10-more-ways-in-the-melt.py", "function": "more_ways", "labels": ["fig:mel-more-ways"], "sha256": "4ad5e8a1d8a7b62957b14a4d89b1ee44fe2baa362535f155919c40a191a5714e", "kind": "graph", "alt": "Bars for the number of ways to place strangers on ten places. No stranger: 1 way. One stranger: 10 ways. Two: 45. Three: 120. Four: 210. Under each bar stands a row of ten circles with that number of them in another colour."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-more-ways-in-the-melt", "source": "figs/F2/f2-10-more-ways-in-the-melt.py", "function": "more_ways", "labels": ["fig:mel-more-ways"], "sha256": "2c033957650089ac4707406333c5ffc7ae47205ccca4c47bb9d8d8c02ca62157", "kind": "graph", "alt": "Bars for the number of ways to place strangers on ten places. No stranger: 1 way. One stranger: 10 ways. Two: 45. Three: 120. Four: 210. Under each bar stands a row of ten circles with that number of them in another colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

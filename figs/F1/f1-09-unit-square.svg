@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.93pt" height="152pt" viewBox="0 0 359.93 152">
 <!-- figure f1-09-unit-square from figs/F1/f1-09-unit-square.py, function unit_square; fig:eig-unit-square -->
-<metadata id="m3-figure">{"name": "f1-09-unit-square", "source": "figs/F1/f1-09-unit-square.py", "function": "unit_square", "labels": ["fig:eig-unit-square"], "sha256": "982a8eda895e848b0c01e8ef59e460d37abb219229b7397c30b2c96036b0efac", "kind": "drawing", "alt": "Left: squared paper with a shaded unit square and the two unit arrows. Right: the same paper after the matrix. All squares are now equal narrow four-sided shapes. The first unit arrow ends at 0.80, 0.20 and the second one at 0.11, 0.89."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-unit-square", "source": "figs/F1/f1-09-unit-square.py", "function": "unit_square", "labels": ["fig:eig-unit-square"], "sha256": "b5f115ef163848863b35f400287e66a248626e9eb6529e954d2d1cb77d8a0944", "kind": "drawing", "alt": "Left: squared paper with a shaded unit square and the two unit arrows. Right: the same paper after the matrix. All squares are now equal narrow four-sided shapes. The first unit arrow ends at 0.80, 0.20 and the second one at 0.11, 0.89."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
