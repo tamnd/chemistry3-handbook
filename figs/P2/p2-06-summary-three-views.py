@@ -30,7 +30,7 @@ def glass(c, x, y, colour, k, words):
 @figure("p2-06-summary-three-views", size=(FULL, 3.0), kind="three-views",
         alt="Three columns. The switch: a clear glass before 120 seconds and a blue glass after it. The steps: a slow "
             "step makes iodine from two iodide ions, and a fast step gives the iodine to vitamin C and makes two iodide "
-            "ions again. The law: the rate is k times the square of the iodide concentration, the time of the switch is "
+            "ions again. The law of 2019: the rate is k times the square of the iodide concentration, the time of the switch is "
             "c0 divided by k m0 squared, and k follows the equation of Arrhenius.")
 def summary_three_views(c):
     for x, (view, topic) in zip((3.7, 13.0, 22.6), HEADS, strict=True):
@@ -55,7 +55,7 @@ def summary_three_views(c):
     c.text((13.0, 3.0), "fast", pos="below", gap=2)
     vitamin(c, (11.6, 1.1), r=0.45)
     c.text((12.3, 1.1), "vitamin C", pos="right", gap=0, color=VITC)
-    for y, law, words in ((10.4, r"r = k\,[\mathrm{I^-}]^2", "the slow step"),
+    for y, law, words in ((10.4, r"r = k\,[\mathrm{I^-}]^2", "the slow step, law of 2019"),
                           (6.6, r"t_\mathrm{s} = \frac{c_0}{k\,m_0^2}", "the time of the switch"),
                           (2.8, r"k = A\,e^{-E_\mathrm{a}/RT}", "warm is faster")):
         c.label((22.6, y), law, pos="center")

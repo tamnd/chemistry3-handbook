@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ iodine trên bàn bếp
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/09-lab.md
-source_hash: c2e7dd21
+source_hash: 28c17d21
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Các lượng này theo ba phiên bản nhà bếp đã công bố [@wright2002a
 | 11 | 2,4 | 3,0 | 2,1 | 3,0 | phòng | 480 | 150 | |
 | 12 đến 14 | 2,0 | 2,8 | 2,7 | 3,0 | phòng | 431 | 125 | |
 
-Hai cột mô phỏng do chương trình `P2/vitamin-c-clock` tính, cho phòng ở 22 °C. Mỗi cột lấy định luật và hằng số của một bài báo, cùng năng lượng hoạt hoá 56 kJ/mol mà chúng tôi giả định [@sweeney2014]. Hai cột khác nhau ba lần, nên cốc đầu tiên của bạn định ra thang thời gian.
+Hai cột mô phỏng do chương trình `P2/vitamin-c-clock` tính, cho phòng ở 22 °C. Mỗi cột lấy định luật và hằng số của một bài báo, cùng năng lượng hoạt hoá 56 kJ/mol mà chúng tôi giả định [@sweeney2014]. Chúng tôi coi cả hai hằng số như thể các cốc trong hai bài báo ở 40 °C, bằng nhiệt độ nước máy mà họ dùng. Hai bài báo không cho biết các cốc ấm đến mức nào. Hai cột khác nhau ba lần, nên cốc đầu tiên của bạn định ra thang thời gian.
 
 :::
 
@@ -135,7 +135,7 @@ Hai đồ thị đầu tiên, với các thời gian mô phỏng và thanh sai s
 Tốc độ ở 10, 22 và 35 °C, với các thời gian mô phỏng và $r$ tính bằng mol/(L s). Hai định luật cho hai đường thẳng ở độ cao khác nhau nhưng cùng độ dốc, nên cả hai cho 63 ± 4 kJ/mol.
 :::
 
-**Dữ liệu của bạn loại bỏ điều gì.** Hai bài báo không thống nhất về chiếc đồng hồ này. Năm 2019, thời gian chờ được khớp với $n = 2$, còn hydrogen peroxide dư rất nhiều và không có mặt trong định luật [@kerr2019]. Năm 2025, thời gian chờ được khớp với $n = 1$ và $p = 1$ trong một khoảng rộng của hydrogen peroxide [@alsaleh2025]. Định luật nào cách $n$ và $p$ của bạn hơn hai lần sai số chuẩn? Định luật đó bị loại bỏ cho các cốc của bạn. Định luật còn lại chưa được chứng minh: nó đã qua một phép thử.
+**Dữ liệu của bạn loại bỏ điều gì.** Hai bài báo khớp chiếc đồng hồ này với hai định luật khác nhau. Năm 2019, thời gian chờ được khớp với $n = 2$, còn hydrogen peroxide dư rất nhiều và không có mặt trong định luật [@kerr2019]. Năm 2025, thời gian chờ được khớp với $n = 1$ và $p = 1$ trong một khoảng rộng của hydrogen peroxide [@alsaleh2025]. Cùng một cơ chế có thể cho cả hai định luật: định luật thứ hai khi hydrogen peroxide vừa phải, định luật thứ nhất khi có rất nhiều hydrogen peroxide (@sec:fas-back-to-the-glass). Định luật nào cách $n$ và $p$ của bạn hơn hai lần sai số chuẩn? Định luật đó bị loại bỏ cho các cốc của bạn. Định luật còn lại chưa được chứng minh: nó đã qua một phép thử.
 
 **Những sai số mà lần làm lại không cho thấy.** Cồn iodine và viên vitamin có thể khác với nhãn. Nước oxy già yếu dần theo thời gian. Cốc ấm nguội đi trong khi chờ. Một ống tiêm có thể lần nào cũng đọc thừa. Điều nào làm thay đổi $n$, và điều nào chỉ làm thay đổi $k$?
 

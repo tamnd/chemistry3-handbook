@@ -112,7 +112,7 @@ Starch needs only a trace of iodine to turn blue. We take \qty{2e-5}{mol/L} as a
 The last seconds, calculated with the model of [@kerr2019]. The vertical axis is logarithmic. The iodine passes the line 0.7 s after the vitamin C ends. The line, 20 µmol/L, is a round number for what the eye sees with starch.
 :::
 
-This also settles the second answer of the vote. If the blue had been forming from the first second, you would have seen it in the first second or soon after, and not after two minutes.
+What about the second answer of the vote, that the blue forms slowly from the first second and we see it late? Mix the glass without vitamin C, and it is blue at once. So the blue itself does not need two minutes, and a slowly growing blue would show long before the end.
 
 And the first answer, that the liquids need time before they start? A liquid that is only slow to start has no reason to wait longer when you add vitamin C. The model has one: @eq:fas-switching-time says that twice the vitamin C needs twice the time. That is a prediction, and somebody has done the experiment.
 
