@@ -123,7 +123,7 @@ After $1/A$ hours $1/\mathrm{e}$ is left, about 37 percent. After $4.6/A$ hours 
 ::: example ex:eha-after-a-spill (Ten millilitres of acetone)
 Suppose that 10 mL of acetone have evaporated in a room of 60 m³. How much of the air is acetone, and how long until 1 percent of it is left?
 
-The mass is $\qty{10}{mL} \times \qty{0.784}{g/mL} = \qty{7.84}{g}$, and with 58.08 g/mol this is 0.135 mol. A mole of a gas takes about 24.5 L at 25 °C, so the vapour without any air would fill 3.3 L. In 60 000 L that is
+The mass is $\qty{10}{mL} \times \qty{0.784}{g/mL} = \qty{7.84}{g}$, and with 58.08 g/mol this is 0.135 mol. A mole of a gas takes about 24.5 L at 25 °C, so the vapour without any air would fill 3.3 L. In 60,000 L that is
 $$ \frac{\qty{3.3}{L}}{\qty{60000}{L}} = 5.5 \times 10^{-5}, $$
 and that is 55 parts in a million, or 55 ppm.
 
@@ -144,7 +144,7 @@ Twice the air makes half the time. But even with 12 air changes 23 minutes are a
 The share of the vapour that is left in the room of the example, for 6, 8 and 12 air changes in an hour. The rings show where 37 percent is left.
 :::
 
-This is the best case. It says "well mixed", and nobody stands in a well mixed room while a puddle is still wet. Remember from F2, Chapter 2, that the air right over acetone at 20 °C is 24 percent acetone. That is 240 000 parts in a million, and more than four thousand times the 55 of our example. @fig:eha-near-and-far puts the two side by side.
+This is the best case. It says "well mixed", and nobody stands in a well mixed room while a puddle is still wet. Remember from F2, Chapter 2, that the air right over acetone at 20 °C is 24 percent acetone. That is 240,000 parts in a million, and more than four thousand times the 55 of our example. @fig:eha-near-and-far puts the two side by side.
 
 ::: figure fig:eha-near-and-far {fig=f2-03-near-and-far width=1}
 The same ten millilitres. Over the puddle the air is nearly a quarter acetone. The mean of the room is 55 parts in a million, and it is true only later, when everything has mixed.

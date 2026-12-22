@@ -31,7 +31,7 @@ The pages of Lisa Nichols on the techniques of organic chemistry are free, and t
 ## Talk about it
 
 1. The probe in New York was beside the oil, and the plate obeyed. Who should prevent such a fire: the person, the maker of the plate, or the head of the laboratory? What could each of them do?
-2. A condenser that runs with tap water needs about 50 000 L in a year. What would you ask before you replace all of them in a school or a laboratory?
+2. A condenser that runs with tap water needs about 50,000 L in a year. What would you ask before you replace all of them in a school or a laboratory?
 3. The person at the dry ice had nobody near, because it was a holiday. Which work in your own life would you not do without a second person near you?
 
 And one thing to do, on paper. Take a recipe for soup and cross out every number. Which sentences still tell you how to keep it from burning? Rewrite the others so that they say what to look at, and not for how long.

@@ -10,7 +10,7 @@ A pan with oil gets hot on the stove. The bell rings, and the cook goes to the d
 
 Look at the drawing for as long as you like, and answer three questions before you read on. What could happen in the next five minutes? How bad would it be? And if you stood in this kitchen, what would you change first?
 
-Most evenings a pan like this one does no harm. The soup gets its onions, and everybody sits down to eat. But in 2021 the fire services of the United States counted about 170 000 fires that began with cooking at home, and 135 people died in them. In the larger ones the most frequent cause was a pan that nobody was watching [@usfacooking2026].
+Most evenings a pan like this one does no harm. The soup gets its onions, and everybody sits down to eat. But in 2021 the fire services of the United States counted about 170,000 fires that began with cooking at home, and 135 people died in them. In the larger ones the most frequent cause was a pan that nobody was watching [@usfacooking2026].
 
 A book about laboratories could start in a laboratory. This one starts at a stove, because you know a stove. You have seen hot oil, and you know what a child of four does with a handle. At a bench you will meet liquids that you do not know, with names that tell you nothing yet. The way of looking is the same, and here you can learn it on things that are easy to judge.
 

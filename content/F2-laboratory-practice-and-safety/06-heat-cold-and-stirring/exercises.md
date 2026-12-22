@@ -169,7 +169,7 @@ The flask of @exr:bat-last-drop. All of the heat has to go through the small rou
 A mixture of 1.0 kg gives off 200 kJ while a reagent goes in. It has the heat capacity of water, 4180 J for each kelvin. The bath takes away 5.0 W for each kelvin that the mixture is warmer than the bath. The reagent reacts at once when it comes in.
 
 1. How warm would the mixture get if everything came in at one moment?
-2. The addition takes the time $T$. After a long time the heat that comes in is as large as the heat that goes out. Show that the mixture is then $\dfrac{200\,000}{5.0\,T}$ kelvins warmer than the bath, with $T$ in seconds, and find the $T$ for 10 K.
+2. The addition takes the time $T$. After a long time the heat that comes in is as large as the heat that goes out. Show that the mixture is then $\dfrac{200{,}000}{5.0\,T}$ kelvins warmer than the bath, with $T$ in seconds, and find the $T$ for 10 K.
 3. Is the time from question 2 on the safe side? Think of the minutes before the balance is reached.
 4. The batch gets ten times larger, in a vessel of the same shape. How long does the addition take now?
 5. Which word in the text of this problem would you check first in a real reaction?

@@ -97,7 +97,7 @@ Remember a moment when something nearly went wrong, on the road, in sport or in 
 
 (b) Draw it as slices, at least four, with a word on each. Draw the holes that were open on that day in one line, and stop the arrow at the slice that held.
 
-(c) Guess for each slice on how many days out of ten its hole is open. Multiply the parts. On how many days out of 10 000 do all of them stand open?
+(c) Guess for each slice on how many days out of ten its hole is open. Multiply the parts. On how many days out of 10,000 do all of them stand open?
 
 (d) Which of the three pictures, the words, the drawing or the number, tells you best what to repair?
 :::
@@ -113,7 +113,7 @@ For @exr:rsk-two-sheets.
 ## An evening's work
 
 ::: exercise exr:rsk-one-in-100000 {level=3 kind=estimation}
-How many times do you light a stove or switch one on in ten years? Say that something goes wrong once in 100 000 times. How often does it happen to you in ten years? How often does it happen in a town with 50 000 people who cook as you do? What does "it has never happened to me" tell you about the stove?
+How many times do you light a stove or switch one on in ten years? Say that something goes wrong once in 100,000 times. How often does it happen to you in ten years? How often does it happen in a town with 50,000 people who cook as you do? What does "it has never happened to me" tell you about the stove?
 :::
 
 ::: exercise exr:rsk-the-grid-ranks-wrongly {level=3 kind=derivation}

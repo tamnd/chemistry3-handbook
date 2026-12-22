@@ -168,7 +168,7 @@ Without the line you would have two pages that differ by 0.9 percent, and no rea
 0.5, 3 and 100 times the limit. Good entries are the date, the mass of the batch, and the limit in writing.
 :::
 ::: solution exr:nbk-three-numbers
-$50/100 = 0.5$, $300/100 = 3$, and 10 g are 10 000 mg, so $10\,000/100 = 100$.
+$50/100 = 0.5$, $300/100 = 3$, and 10 g are 10,000 mg, so $10{,}000/100 = 100$.
 
 With a *date* on each line the reader can put the lines in order and see that the batches grow. With the *mass* she sees by how much. But "300 mg" says nothing to a person who does not know the substance. So the third entry is the *limit*, copied to the head of each page: "not more than 100 mg". Now anybody who can divide sees 3 and then 100.
 
@@ -178,13 +178,13 @@ Could three entries have prevented the accident? We cannot know, and the text of
 :::
 
 ::: answer exr:nbk-shelf
-About 10 000 pages, or 70 books, on about a metre of shelf. It can easily be wrong by a factor of three.
+About 10,000 pages, or 70 books, on about a metre of shelf. It can easily be wrong by a factor of three.
 :::
 ::: hint exr:nbk-shelf
 Take it apart: days at the bench in a year, pages on such a day, years. Then pages in a book, and the thickness of a book.
 :::
 ::: solution exr:nbk-shelf
-We assume 200 days a year at the bench, one and a half pages a day and 35 years. This gives $200 \times 1.5 \times 35 = 10\,500$ pages. A book of 150 pages is about 1.5 cm thick. So there are $10\,500/150 = 70$ books, and they take $70 \times 1.5 = 105$ cm.
+We assume 200 days a year at the bench, one and a half pages a day and 35 years. This gives $200 \times 1.5 \times 35 = 10{,}500$ pages. A book of 150 pages is about 1.5 cm thick. So there are $10{,}500/150 = 70$ books, and they take $70 \times 1.5 = 105$ cm.
 
 The worst guess is the number of pages on a day. Somebody who sets up many reactions fills five, and somebody who sits at an instrument with a file fills half a page. A factor of three up or down is easily possible, and the 35 years at the bench are generous.
 

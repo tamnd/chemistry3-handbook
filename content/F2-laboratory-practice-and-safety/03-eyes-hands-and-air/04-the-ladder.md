@@ -42,8 +42,8 @@ Why is a rule so low on the ladder? A rule is cheap, and one can write it today.
 
 ::: example ex:eha-twenty-thousand (A rule and a decision)
 Twenty people work in a laboratory. Suppose that each of them goes to the bench five times a day, on 200 days in a year. How often does somebody have to think of the goggles?
-$$ 20 \times 5 \times 200 = 20\,000 \text{ times.} $$
-Let us say that they are good people and forget it only once in 1000 times. Then there are 20 times in a year when somebody stands there without goggles. The decision to clean the flasks with soap and water was made once, and it worked for all 20 000 times.
+$$ 20 \times 5 \times 200 = 20{,}000 \text{ times.} $$
+Let us say that they are good people and forget it only once in 1000 times. Then there are 20 times in a year when somebody stands there without goggles. The decision to clean the flasks with soap and water was made once, and it worked for all 20,000 times.
 :::
 
 One in 1000 was invented, but is it far off? Researchers let volunteers move small amounts of a liquid that glows under a lamp, again and again, and then looked for drops where there should be none. People with much laboratory experience made about 4 errors in 1000 steps, and people with little experience made about 8. And they were asked each time whether something had gone wrong. They had noticed at most 52 percent of it [@kim2025errors].
