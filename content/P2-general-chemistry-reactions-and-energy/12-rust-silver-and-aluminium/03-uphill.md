@@ -85,7 +85,7 @@ In that water there are also sodium ions. Why do they not take the electrons and
 Salt water between two strips. The two rungs of water are drawn for pH 7, the two others for 1 mol/L. Each arrow is one pair, with the least voltage that it needs.
 :::
 
-A source must lift electrons from one of the lower rungs to one of the upper ones. When the voltage goes up slowly, the shortest way opens first. It goes from oxygen to hydrogen and needs 1.23 V. Chlorine and hydrogen need 1.77 V. Chlorine and sodium need 4.07 V, and long before that the water has taken all the electrons. That is why nobody gets sodium metal out of salt water. If you want sodium, there must be no water: you melt the salt.
+A source must lift electrons from one of the lower rungs to one of the upper ones. When the voltage goes up slowly, the shortest way opens first. It goes from oxygen to hydrogen and needs 1.23 V. Chlorine and hydrogen need 1.77 V. Chlorine and sodium need 4.07 V, and long before that the water has taken all the electrons. That is why nobody gets sodium metal out of salt water. Sodium is made without water, from melted salt.
 
 ::: pitfall pit:cor-ions-present (The products are the ions of the salt)
 "Sodium chloride is in the beaker, so electrolysis gives sodium and chlorine." Water is in the beaker too, and there is far more of it. Before you name a product, write down *everything* that can take electrons and everything that can give them. Then ask for the shortest climb.
