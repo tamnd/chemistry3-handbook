@@ -55,9 +55,15 @@ That is the answer to the riddle of the chapter. The two substances have the sam
 
 The riddle from the end of @sec:poles-that-turn falls at the same time. Formaldehyde has a larger dipole moment than water, but both of its hydrogens sit on carbon.
 
+Now put a third molecule beside ethanol and dimethyl ether. Propane has nearly the same mass, but no hydrogen bond and hardly a dipole. @fig:sti-which-pulls-act counts the pulls. The hydrogen bond does not take the place of the others. It comes on top.
+
+::: figure fig:sti-which-pulls-act {fig=p1-14-which-pulls-act width=1}
+Three molecules with 26 electrons each, and the pulls that act between two of a kind. The blocks count the kinds of pull. Their height does not show how strong a pull is. Boiling points from [@rossini1952; @rossini1947].
+:::
+
 ## Two hands and two hooks
 
-Why is water the champion, and not hydrogen fluoride? Fluorine pulls harder than oxygen. Its hydrogen bond should be the stronger one, and it is so strong that many molecules leave the liquid still joined, as you saw in @sec:between-and-not-inside. But strength is not the only number that counts. Count hands and hooks in @fig:sti-hands-and-hooks.
+Why is water the champion, and not hydrogen fluoride? Fluorine pulls harder than oxygen. Its hydrogen bond should be the stronger one, and it is so strong that many molecules leave the liquid still joined, as you saw in @sec:between-and-not-inside. But strength is not the only number that counts. Call each hydrogen to give a hand, and each lone pair a hook. Now count both in @fig:sti-hands-and-hooks.
 
 ::: figure fig:sti-hands-and-hooks {fig=p1-14-hands-and-hooks width=1}
 Hydrogens to give (solid lines) and lone pairs to take one (bumps). Each bond needs one of each. The number below is what a crowd of such molecules can make for one molecule.

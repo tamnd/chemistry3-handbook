@@ -28,7 +28,11 @@ The second form of the unit says the same in another way. The surface pulls at e
 
 Table: Three liquids and the price of their surface [@webbook2026]. The molecule of water is the smallest, and its surface costs the most.
 
-Methanol costs hardly more than hexane, in spite of its hydrogen bond. Its molecules can turn at the surface, so that the $\ce{CH3}$ end looks out and the $\ce{OH}$ end stays in touch with the others. A molecule of water has no such end. Whichever way it turns, it loses something.
+Methanol costs hardly more than hexane, in spite of its hydrogen bond. Its molecules can turn at the surface, so that the $\ce{CH3}$ end looks out and the $\ce{OH}$ end stays in touch with the others. You see it in @fig:sti-lawn-of-chains on the left. A molecule of water has no such end. Whichever way it turns, it loses something.
+
+::: figure fig:sti-lawn-of-chains {fig=p1-14-lawn-of-chains width=1}
+Two surfaces, with air above. (a) Methanol turns its $\ce{CH3}$ ends (grey) to the air. (b) Soap on water. The heads with the minus charge stay in the water, and the chains stand in the air. The places were chosen by hand and are too neat: real chains are longer, and they lean and bend.
+:::
 
 ::: example ex:sti-surface-molecule (The price for one molecule)
 How much does it cost to bring one molecule of water to the surface?
@@ -44,7 +48,7 @@ A cube of this volume has the edge 0.311 nm, and one face of it has $\qty{9.66e-
 
 Now the shapes follow. A liquid that is left to itself goes to the state with the least surface, and for a given volume that is a ball. So a small drop of rain is round. A large drop on a table is flat, because there its weight counts more. And the dome on the glass can stand because it would need more surface to run down over the rim.
 
-One drop of soap ends all this. A molecule of soap has two ends. One carries a charge, and water holds it well. The other one is a chain like that of hexane, and water holds it badly. These molecules gather at the surface with their chains in the air. The top is then no longer water but a lawn of chains, and it costs much less.
+One drop of soap ends all this. A molecule of soap has two ends. One carries a charge, and water holds it well. The other one is a chain like that of hexane, and water holds it badly. These molecules gather at the surface with their chains in the air. The top is then no longer water but a lawn of chains, as in @fig:sti-lawn-of-chains on the right, and it costs much less.
 
 ## Like with like
 
@@ -70,7 +74,11 @@ $$ E = -\qty{1389}{kJ/mol} \times \frac{1.85/4.80}{3.00^2} = \qty{-59}{kJ/mol}. 
 Two dipoles of water at this distance have $-15.3$ kJ/mol. The ion pulls four times as hard. A small ion lets the water come nearer than 300 pm, and then it is even more.
 :::
 
-Several molecules of water find room around one ion, each with the right side toward it. Together they can pay for the bonds of the crystal. Whether they pay enough differs from salt to salt. Table salt dissolves well. Chalk is made of ions too, and hardly any of it goes into the water. Our rule cannot say why. Volume P2 measures how much dissolves.
+Several molecules of water find room around one ion, each with the right side toward it. @fig:sti-ion-in-water shows this for the two ions of table salt. Together they can pay for the bonds of the crystal. Whether they pay enough differs from salt to salt. Table salt dissolves well. Chalk is made of ions too, and hardly any of it goes into the water. Our rule cannot say why. Volume P2 measures how much dissolves.
+
+::: figure fig:sti-ion-in-water {fig=p1-14-ion-in-water width=1}
+A flat cut through salt water, with places chosen by hand. (a) A sodium ion: the oxygen atoms, which carry the minus side, turn to it. (b) A chloride ion: each neighbour turns a hydrogen to it. More molecules sit in front of the cut and behind it.
+:::
 
 ## Four solids, four kinds of glue
 
@@ -93,7 +101,11 @@ Table: Four solids. Melting points of copper and quartz from [@rossini1952, pp. 
 
 Look at the row of the melting points, and ask what has to give way. In ice, only the pulls *between* molecules. In the other three there are no molecules, so the strong bonds have to let go themselves. A solid of molecules is called a molecular solid, and it is the soft one of the four. If its molecules cannot make hydrogen bonds, it often melts far below 0 °C.
 
-This settles a question from Chapter 9. Carbon dioxide and quartz, $\ce{CO2}$ and $\ce{SiO2}$, stand close together on the map of bonds, and both have strong polar bonds. One is a gas, the other a stone. In quartz the strong bonds go on from atom to atom through the whole grain (@fig:bon-network-solids). In $\ce{CO2}$ they end after three atoms. The next molecule is held by weak pulls only. Solid $\ce{CO2}$ turns into gas at $-78.5$ °C, for 25.2 kJ/mol [@rossini1952, p. 585], and not one bond between C and O breaks on the way. How strong a bond is *inside* the molecule says nothing about the melting point. Ask how far the bonds reach.
+This settles a question from Chapter 9. Carbon dioxide and quartz, $\ce{CO2}$ and $\ce{SiO2}$, stand close together on the map of bonds, and both have strong polar bonds. One is a gas, the other a stone. In quartz the strong bonds go on from atom to atom through the whole grain (@fig:bon-network-solids). In $\ce{CO2}$ they end after three atoms, as you see in @fig:sti-carbon-dioxide-against-quartz. The next molecule is held by weak pulls only. Solid $\ce{CO2}$ turns into gas at $-78.5$ °C, for 25.2 kJ/mol [@rossini1952, p. 585], and not one bond between C and O breaks on the way. How strong a bond is *inside* the molecule says nothing about the melting point. Ask how far the bonds reach.
+
+::: figure fig:sti-carbon-dioxide-against-quartz {fig=p1-14-carbon-dioxide-against-quartz width=1}
+Flat cuts, not to scale. (a) In solid carbon dioxide each molecule ends after three atoms, and only weak pulls act over the free room between them. (b) In quartz you can walk from any atom to any other one along strong bonds.
+:::
 
 ## Which one is it?
 

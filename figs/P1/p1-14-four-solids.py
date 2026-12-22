@@ -3,11 +3,13 @@
 import math
 import random
 
-from _p1_14b import AWAY, S, ice_cut, inside, sixes, step
+from _p1_14b import S, ice_cut, inside, quartz_cut
 
 from chb.figlib import BACK, FULL, elements, figure, tint
 
 COLOURS = "real"
+
+
 @figure("p1-14-four-solids", size=(FULL, 2.0), panels=4, kind="structure",
         alt="Four square cuts. Ice: water molecules in rings of six with dashed lines between them. Salt: large minus ions "
             "and small plus ions in turn, like a chessboard. Copper: rows of plus cores in a shaded pool with small dots. "
@@ -38,18 +40,7 @@ def four_solids(ice, salt, copper, quartz):
             dots.append(q)
     for q in dots:
         copper.circle(q, 0.08, fill="ink", color=None)
-    b = 1.5
-    knots = [q for q in sixes(b) if inside(q, 0.3)]
-    for x, y, kind in knots:
-        for e in AWAY[kind]:
-            quartz.segment((x, y), step((x, y), e, b / 2 if inside(step((x, y), e, b / 2), 0.1) else 0.55), color="muted", width=2.0)
-    for x, y, kind in knots:
-        for e in AWAY[kind]:
-            q = step((x, y), e, b / 2)
-            if inside(q, 0.1) and (kind == 0 or not inside(step((x, y), e, b), 0.3)):
-                elements.atom(quartz, q, "O", r=0.25, show="none")
-    for x, y, _ in knots:
-        elements.atom(quartz, (x, y), "Si", r=0.34, show="none")
+    quartz_cut(quartz)
     for c, words in ((ice, "ice: molecules"), (salt, "salt: ions"), (copper, "copper: cores in a pool"), (quartz, "quartz: a net")):
         c.caption = words
         c.view(-0.15, S + 0.15, -0.15, S + 0.15)

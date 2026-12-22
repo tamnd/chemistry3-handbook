@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.62pt" viewBox="0 0 378.1 98.62">
 <!-- figure p1-14-problem-melting-boxes from figs/P1/p1-14-problem-melting-boxes.py, function melting_boxes; fig:sti-problem-melting-boxes -->
-<metadata id="m3-figure">{"name": "p1-14-problem-melting-boxes", "source": "figs/P1/p1-14-problem-melting-boxes.py", "function": "melting_boxes", "labels": ["fig:sti-problem-melting-boxes"], "sha256": "568478e1be9105711b36a2b7a07b5fc7ab2128ec0d6f2d6824233a95d4ccec10", "kind": "particles", "alt": "Four boxes. (a) Ice: fifteen molecules of water in rings of six. (b) Twice as many loose hydrogen atoms as oxygen atoms, all apart. (c) Fifteen molecules of the same size as in the ice, close together without order, and they fill the box a less high. (d) Fifteen molecules, all larger than in the ice."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-problem-melting-boxes", "source": "figs/P1/p1-14-problem-melting-boxes.py", "function": "melting_boxes", "labels": ["fig:sti-problem-melting-boxes"], "sha256": "ecce4b22db3325310d1244fe261fc13414825a8aadb59846f57c872119fc2174", "kind": "particles", "alt": "Four boxes. (a) Ice: fifteen molecules of water in rings of six. (b) Twice as many loose hydrogen atoms as oxygen atoms, all apart. (c) Fifteen molecules of the same size as in the ice, close together without order, and they fill the box a less high. (d) Fifteen molecules, all larger than in the ice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

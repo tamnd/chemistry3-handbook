@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.77pt" height="154.72pt" viewBox="0 0 376.77 154.72">
 <!-- figure p1-14-like-with-like from figs/P1/p1-14-like-with-like.py, function like_with_like; fig:sti-like-with-like -->
-<metadata id="m3-figure">{"name": "p1-14-like-with-like", "source": "figs/P1/p1-14-like-with-like.py", "function": "like_with_like", "labels": ["fig:sti-like-with-like"], "sha256": "40a5aae5da05364deada7dff72f8877ca673ed4a47d7c341d9b888204208f933", "kind": "particles", "alt": "Two boxes. Left: long chains of grey balls fill the upper half and water molecules the lower half, and no molecule is on the other side. Right: water molecules fill the box, and four short molecules with an oxygen and two grey balls stand among them. Dashed lines join the oxygen and the hydrogen of each to water."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-like-with-like", "source": "figs/P1/p1-14-like-with-like.py", "function": "like_with_like", "labels": ["fig:sti-like-with-like"], "sha256": "71fb25e9216632f2506c371ac2cf47130c17fb7a6e4f3f762841e0f76b6567da", "kind": "particles", "alt": "Two boxes. Left: long chains of grey balls fill the upper half and water molecules the lower half, and no molecule is on the other side. Right: water molecules fill the box, and four short molecules with an oxygen and two grey balls stand among them. Dashed lines join the oxygen and the hydrogen of each to water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

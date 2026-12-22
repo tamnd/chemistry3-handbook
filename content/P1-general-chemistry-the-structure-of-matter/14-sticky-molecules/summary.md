@@ -9,7 +9,7 @@ Three pulls between molecules. Left: the boiling points on one scale, with the r
 :::
 
 - *Inside and between.* A covalent bond holds atoms in a molecule. An intermolecular force holds one molecule to the next, and it is far weaker. Melting and boiling break only the second kind.
-- *A first guess from the kettle.* The heat of vaporization measures the pull. Divided by the boiling point in kelvin it is about 85 J/(mol K) for many liquids, and more for water and ethanol.
+- *A first guess from the kettle.* The heat of boiling measures the pull. Divided by the boiling point in kelvin it is about 85 J/(mol K) for many liquids, and more for water and ethanol.
 - *Clouds that lean.* The electron clouds of two neighbours shift together, so each molecule pulls each other one. The pull grows with the number of electrons and with the surface that touches.
 - *Poles that turn.* A polar molecule has a plus side and a minus side. Neighbours turn so that unlike sides meet, and the heat keeps shaking this order.
 - *Hydrogen bond.* A hydrogen on N, O or F goes to a lone pair on N, O or F of another molecule. It is the strongest of the three.
@@ -48,6 +48,7 @@ The first one is a model. Its part with $r^6$ has a reason, and its part with $r
 | $E$ | energy of two molecules, zero when they are far apart, kJ/mol | @sec:clouds-that-lean |
 | $\mu$, $q$, $d$ | dipole moment, D; its charge; the distance of its two charges, pm | @sec:poles-that-turn |
 | $k$ | constant of Coulomb, 1389 kJ/mol for two charges $e$ at 100 pm | @sec:poles-that-turn |
+| $\gamma$ | surface tension, N/m or J/m² | @sec:drops-on-a-coin |
 
 ## Six questions for tomorrow
 
