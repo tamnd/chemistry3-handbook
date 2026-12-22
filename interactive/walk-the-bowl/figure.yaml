@@ -1,0 +1,61 @@
+# F1, chapter 6. The sum of squares of the five points of F3, Chapter 9, over the height C of the line at the mean of x and its slope
+# B. The reader walks to the lowest point with the two slopes as the only guide. The still picture is figs/F1/f1-06-bowl.py.
+uses: space
+inputs:
+  - key: c
+    label: {en: "Height C of the line at the mean", vi: "Độ cao C của đường thẳng tại điểm trung bình"}
+    unit: "s"
+    min: 110
+    max: 140
+    step: 0.5
+    start: 114
+  - key: b
+    label: {en: "Slope B of the line", vi: "Độ dốc B của đường thẳng"}
+    unit: "s/mg"
+    min: 1.1
+    max: 1.8
+    step: 0.01
+    start: 1.7
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 38
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 32
+readout:
+  - key: one
+    label: {en: "Slope of the sum with C, B held", vi: "Độ dốc của tổng theo C, giữ B"}
+    unit: "s"
+    digits: 0
+  - key: two
+    label: {en: "Slope of the sum with B, C held", vi: "Độ dốc của tổng theo B, giữ C"}
+    unit: "mg s"
+    digits: 0
+  - key: sum
+    label: {en: "Sum of the squares", vi: "Tổng các bình phương"}
+    unit: "s²"
+    digits: 0
+say:
+  slope:
+    en: "Both slopes tell you where to go: against the sign."
+    vi: "Cả hai độ dốc đều chỉ hướng đi cho bạn: đi ngược dấu của nó."
+  half:
+    en: "One slope is almost zero. You stand at the lowest place of one cut, but not yet of the bowl."
+    vi: "Một độ dốc gần bằng không. Bạn đứng ở chỗ thấp nhất của một mặt cắt, nhưng chưa phải của cả cái bát."
+  bottom:
+    en: "Both slopes are almost zero. This is the best line through the five points."
+    vi: "Cả hai độ dốc gần bằng không. Đây là đường thẳng tốt nhất qua năm điểm."
+# By hand: the slope with C is 10 (C - 125.2), and the slope with B is 2 x (9862.8 B - 14237.2).
+checks:
+  - in: {c: 114, b: 1.7, turn: 38, tilt: 32}
+    out: {one: -112, two: 5059.12, sum: 1499.012, say: slope}
+  - in: {c: 125, b: 1.7, turn: 38, tilt: 32}
+    out: {one: -2, two: 5059.12, sum: 872.012, say: half}
+  - in: {c: 125, b: 1.44, turn: 38, tilt: 32}
+    out: {one: -2, two: -69.536, sum: 223.36608, say: bottom}
