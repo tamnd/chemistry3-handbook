@@ -4,7 +4,7 @@ title: A balance that tests an ammeter
 
 **For a school or university laboratory only.** The bath holds copper sulfate and sulfuric acid, and both can destroy an eye. This page tells you what the experiment shows, how it works, and how to treat its numbers. The working instructions and the safety plan come from your laboratory. The readings below are simulated: a program made them, and nobody weighed these plates.
 
-::: lab lab:cor-copper-plates (Two plates of copper) {kind=supervised}
+::: lab lab:cor-copper-plates (Two plates of copper) {kind=supervised data=copper-plates}
 
 **What it shows.** One plate gets heavier and the other gets lighter by the same mass, and this mass belongs to the charge. So a balance and a clock can test an ammeter.
 
@@ -50,11 +50,11 @@ $$ \text{at the cathode: } \ce{Cu^2+(aq) + 2e- -> Cu(s)}, \qquad \text{at the an
 Do your own work first.
 
 - **Charge.** The five runs have 120, 240, 360, 480 and 360 C. The law promises 40, 79, 119, 158 and 119 mg.
-- **Runs 3 and 5** have the same charge and the same copper within 2 mg. The law knows only the product $It$.
+- **Same charge.** Runs 3 and 5 have the same charge and the same copper within 2 mg. The law knows only the product $It$.
 - **Run 4.** The anode lost 162 mg and the cathode gained 146 mg. Atoms do not vanish, so 16 mg of copper must be somewhere, and the note says where to look. Leave out the gain of the cathode. The loss of the anode in the same run is still good.
 - **Nine masses.** The slope is 0.3368 ± 0.0011 mg/C, and $F$ comes out as 94,300 ± 300 C/mol.
 - **All ten.** Now $F$ is 96,200 ± 1,300 C/mol. This is close to the right number, and it is luck. The lost flake hides the other mistake, and only the larger error gives a sign of it.
-- **What is wrong.** Your $F$ is 2 percent too low, seven standard errors away from the fixed value. Look at @fig:cor-lab-copper-line: the more charge, the more copper too much. A mistake of the balance would not grow with the charge. The time is right to a second. What is left is the ammeter, which shows too little. The program had made the true current 2 percent larger than the reading.
+- **What is wrong.** Your $F$ is 2 percent too low, seven standard errors away from the fixed value. Look at @fig:cor-lab-copper-line: the more charge, the more copper too much. A mistake of the balance would not grow with the charge. The time is right to a second. What is left is the ammeter, which shows too little. The program had made the true current 2 percent larger than the reading. We also chose a run of the program that shows this clearly. In 19 others the gap was between two and seven standard errors, so your own five runs may leave you in doubt.
 
 ::: figure fig:cor-lab-copper-line {fig=p2-12-lab-copper-line width=1}
 The five simulated runs. Left: the copper against the charge that the ammeter gives. On this scale all is well. Right: the same masses less the promise of the law, with a scale that is ten times finer. The line is the fit to nine masses.

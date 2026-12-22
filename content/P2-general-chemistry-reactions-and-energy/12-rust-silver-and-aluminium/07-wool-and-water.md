@@ -14,7 +14,7 @@ Write your prediction before you start. With a zinc strip in the wool, the water
 
 ::: lab lab:cor-wool (Six glasses upside down) {kind=home kit=kitchen,pharmacy,electric,models adult=true materials="steel-wool 5 g, vinegar 100 mL 5 %, salt 6 g, vegetable-oil 20 mL, water, zinc-strip 1 piece, copper-strip 1 piece, toothpicks 12 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
 
-You prepare five pieces of wool, put them into five glasses and leave the sixth glass empty. Then you read six heights for two hours, and once more the next morning.
+You prepare five pieces of wool, put them into five glasses and leave the sixth glass empty. @fig:cor-lab-setup shows the dish. Then you read six heights for two hours, and once more the next morning.
 
 ::: safety
 
@@ -26,7 +26,7 @@ Do this first: an adult stays at the table until the glasses stand in the dish, 
 - **Nothing is closed.** Vinegar on iron or zinc makes a little hydrogen, so the bowl stays open. Rinse the vinegar off before the wool goes into a glass. The upturned glasses are open at the bottom, and nobody closes them with a lid or a plug.
 - **Glass breaks.** Hold a wet glass with two hands. An adult picks up broken glass with a brush. Clear straight cups of hard plastic work as well.
 - **Not for food.** Nobody drinks from the bowls or the dish. The glasses, the bowls and the dish do not go back to the kitchen.
-- **Throw away:** put the wool into the waste bin while it is still wet, in a bag. Wipe the oil up with paper, and put the paper into the bin. Pour the water, the salt water and the vinegar into the sink, one after the other, with much water. Rinse the strips and keep them for the next lab.
+- **Throw away:** put the wool into the waste bin while it is still wet, in a bag. Wipe the oil up with paper, and put the paper into the bin. Pour the water, the salt water and the vinegar into the sink, one after the other, with much water. Rinse the strips and keep them for another lab.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026]. With a splinter of steel in the eye, do not rub, and see a doctor.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
