@@ -1,0 +1,472 @@
+# The concept registry of shelf P, Physical chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# P1 General Chemistry: The Structure of Matter
+- id: law-of-multiple-proportions
+  term:
+    en: law of multiple proportions
+  home: P1/01-who-has-seen-an-atom
+  prerequisites: [element, compound]
+- id: amount-of-substance
+  term:
+    en: amount of substance
+    vi: lượng chất
+  forms:
+    en: [amounts of substance]
+  home: P1/02-counting-by-weighing
+  prerequisites: [atom, molecule]
+  first_met: S15
+- id: mole
+  term:
+    en: mole
+    vi: mol
+  forms:
+    en: [moles]
+  home: P1/02-counting-by-weighing
+  prerequisites: [amount-of-substance]
+  first_met: S15
+- id: molar-mass
+  term:
+    en: molar mass
+    vi: khối lượng mol
+  forms:
+    en: [molar masses]
+  home: P1/02-counting-by-weighing
+  prerequisites: [mole]
+  first_met: S15
+- id: limiting-reagent
+  term:
+    en: limiting reagent
+  forms:
+    en: [limiting reagents]
+  home: P1/03-who-runs-out-first
+  prerequisites: [mole, chemical-equation]
+  first_met: S15
+- id: yield
+  term:
+    en: yield
+    vi: hiệu suất
+  forms:
+    en: [yields]
+  home: P1/03-who-runs-out-first
+  prerequisites: [limiting-reagent]
+  first_met: S15
+- id: isotope
+  term:
+    en: isotope
+    vi: đồng vị
+  forms:
+    en: [isotopes]
+  home: P1/04-what-is-inside
+  prerequisites: [atomic-nucleus]
+  first_met: S13
+- id: energy-level
+  term:
+    en: energy level
+    vi: mức năng lượng
+  forms:
+    en: [energy levels]
+  home: P1/05-the-bar-code-of-light
+  prerequisites: [atom]
+- id: orbital
+  term:
+    en: orbital
+    vi: orbital
+  forms:
+    en: [orbitals]
+  home: P1/06-an-electron-is-not-a-planet
+  prerequisites: [energy-level]
+- id: quantum-number
+  term:
+    en: quantum number
+    vi: số lượng tử
+  forms:
+    en: [quantum numbers]
+  home: P1/06-an-electron-is-not-a-planet
+  prerequisites: [orbital]
+- id: electron-configuration
+  term:
+    en: electron configuration
+    vi: cấu hình electron
+  forms:
+    en: [electron configurations]
+  home: P1/07-why-does-the-table-have-this-shape
+  prerequisites: [orbital, quantum-number]
+  first_met: S13
+- id: effective-nuclear-charge
+  term:
+    en: effective nuclear charge
+    vi: điện tích hạt nhân hiệu dụng
+  forms:
+    en: [effective nuclear charges]
+  home: P1/08-pull-and-shield
+  prerequisites: [electron-configuration]
+- id: ionization-energy
+  term:
+    en: ionization energy
+    vi: năng lượng ion hoá
+  forms:
+    en: [ionization energies]
+  home: P1/08-pull-and-shield
+  prerequisites: [electron-configuration, ion]
+  first_met: S13
+- id: electronegativity
+  term:
+    en: electronegativity
+    vi: độ âm điện
+  forms:
+    en: [electronegativities]
+  home: P1/08-pull-and-shield
+  prerequisites: [effective-nuclear-charge]
+  first_met: S14
+- id: ionic-bond
+  term:
+    en: ionic bond
+    vi: liên kết ion
+  forms:
+    en: [ionic bonds]
+  home: P1/09-give-share-or-pool
+  prerequisites: [ion]
+  first_met: S14
+- id: covalent-bond
+  term:
+    en: covalent bond
+    vi: liên kết cộng hoá trị
+  forms:
+    en: [covalent bonds]
+  home: P1/09-give-share-or-pool
+  prerequisites: [orbital]
+  first_met: S14
+- id: metallic-bond
+  term:
+    en: metallic bond
+    vi: liên kết kim loại
+  forms:
+    en: [metallic bonds]
+  home: P1/09-give-share-or-pool
+  prerequisites: [orbital]
+  first_met: S14
+- id: lewis-structure
+  term:
+    en: Lewis structure
+    vi: công thức Lewis
+  forms:
+    en: [Lewis structures]
+  home: P1/10-dots-that-predict
+  prerequisites: [covalent-bond]
+  first_met: S14
+- id: formal-charge
+  term:
+    en: formal charge
+    vi: điện tích hình thức
+  forms:
+    en: [formal charges]
+  home: P1/10-dots-that-predict
+  prerequisites: [lewis-structure]
+- id: resonance
+  term:
+    en: resonance
+    vi: cộng hưởng
+  home: P1/10-dots-that-predict
+  prerequisites: [lewis-structure]
+- id: electron-pair-repulsion
+  term:
+    en: electron-pair repulsion
+  home: P1/11-why-is-water-bent
+  prerequisites: [lewis-structure]
+  first_met: S14
+- id: dipole-moment
+  term:
+    en: dipole moment
+    vi: moment lưỡng cực
+  forms:
+    en: [dipole moments]
+  home: P1/11-why-is-water-bent
+  prerequisites: [electronegativity]
+- id: hybrid-orbital
+  term:
+    en: hybrid orbital
+    vi: orbital lai hoá
+  forms:
+    en: [hybrid orbitals]
+  home: P1/12-the-magnet-and-the-liquid-oxygen
+  prerequisites: [orbital, covalent-bond]
+- id: molecular-orbital
+  term:
+    en: molecular orbital
+    vi: orbital phân tử
+  forms:
+    en: [molecular orbitals]
+  home: P1/12-the-magnet-and-the-liquid-oxygen
+  prerequisites: [orbital, covalent-bond]
+- id: ideal-gas
+  term:
+    en: ideal gas
+    vi: khí lí tưởng
+  forms:
+    en: [ideal gases]
+  home: P1/13-the-crowd-in-the-box
+  prerequisites: [amount-of-substance]
+  first_met: S16
+- id: intermolecular-force
+  term:
+    en: intermolecular force
+    vi: lực liên phân tử
+  forms:
+    en: [intermolecular forces]
+  home: P1/14-sticky-molecules
+  prerequisites: [dipole-moment]
+  first_met: S14
+- id: hydrogen-bond
+  term:
+    en: hydrogen bond
+    vi: liên kết hydrogen
+  forms:
+    en: [hydrogen bonds]
+  home: P1/14-sticky-molecules
+  prerequisites: [intermolecular-force]
+  first_met: S14
+
+# P2 General Chemistry: Reactions and Energy
+- id: solution
+  term:
+    en: solution
+    vi: dung dịch
+  forms:
+    en: [solutions]
+  home: P2/02-a-kitchen-of-solutions
+  prerequisites: [mixture]
+  first_met: S15
+- id: amount-concentration
+  term:
+    en: amount concentration
+    vi: nồng độ mol
+  forms:
+    en: [amount concentrations]
+  home: P2/02-a-kitchen-of-solutions
+  prerequisites: [solution, mole]
+  first_met: S15
+- id: precipitate
+  term:
+    en: precipitate
+    vi: chất kết tủa
+  forms:
+    en: [precipitates]
+  home: P2/02-a-kitchen-of-solutions
+  prerequisites: [solution, ion]
+  first_met: S10
+- id: enthalpy
+  term:
+    en: enthalpy
+    vi: enthalpy
+  forms:
+    en: [enthalpies]
+  home: P2/03-where-does-the-heat-come-from
+  prerequisites: [chemical-reaction]
+  first_met: S17
+- id: hess-law
+  term:
+    en: "Hess's law"
+    vi: định luật Hess
+  home: P2/03-where-does-the-heat-come-from
+  prerequisites: [enthalpy]
+  first_met: S17
+- id: entropy
+  term:
+    en: entropy
+    vi: entropy
+  forms:
+    en: [entropies]
+  home: P2/04-why-does-anything-happen
+  prerequisites: [energy-level]
+  first_met: S17
+- id: gibbs-energy
+  term:
+    en: Gibbs energy
+    vi: năng lượng Gibbs
+  forms:
+    en: [Gibbs energies]
+  home: P2/04-why-does-anything-happen
+  prerequisites: [enthalpy, entropy]
+  first_met: S17
+- id: chemical-equilibrium
+  term:
+    en: chemical equilibrium
+    vi: cân bằng hoá học
+  forms:
+    en: [chemical equilibria]
+  home: P2/05-how-far
+  prerequisites: [chemical-reaction]
+  first_met: S18
+- id: equilibrium-constant
+  term:
+    en: equilibrium constant
+    vi: hằng số cân bằng
+  forms:
+    en: [equilibrium constants]
+  home: P2/05-how-far
+  prerequisites: [chemical-equilibrium, amount-concentration]
+  first_met: S18
+- id: rate-of-reaction
+  term:
+    en: rate of reaction
+    vi: tốc độ phản ứng
+  forms:
+    en: [rates of reaction]
+  home: P2/06-how-fast
+  prerequisites: [chemical-equation, amount-concentration]
+  first_met: S17
+- id: rate-constant
+  term:
+    en: rate constant
+    vi: hằng số tốc độ phản ứng
+  forms:
+    en: [rate constants]
+  home: P2/06-how-fast
+  prerequisites: [rate-of-reaction]
+  first_met: S17
+- id: order-of-reaction
+  term:
+    en: order of reaction
+    vi: bậc phản ứng
+  forms:
+    en: [orders of reaction]
+  home: P2/06-how-fast
+  prerequisites: [rate-of-reaction]
+- id: activation-energy
+  term:
+    en: activation energy
+    vi: năng lượng hoạt hoá
+  forms:
+    en: [activation energies]
+  home: P2/06-how-fast
+  prerequisites: [rate-constant]
+  first_met: S17
+- id: reaction-mechanism
+  term:
+    en: reaction mechanism
+    vi: cơ chế phản ứng
+  forms:
+    en: [reaction mechanisms]
+  home: P2/06-how-fast
+  prerequisites: [order-of-reaction]
+- id: catalyst
+  term:
+    en: catalyst
+    vi: chất xúc tác
+  forms:
+    en: [catalysts]
+  home: P2/07-the-way-over-the-hill
+  prerequisites: [activation-energy]
+  first_met: S17
+- id: acid
+  term:
+    en: acid
+    vi: acid
+  forms:
+    en: [acids]
+  home: P2/08-give-a-proton-take-a-proton
+  prerequisites: [ion]
+  first_met: S10
+- id: base
+  term:
+    en: base
+    vi: base
+  forms:
+    en: [bases]
+  home: P2/08-give-a-proton-take-a-proton
+  prerequisites: [ion]
+  first_met: S10
+- id: ph
+  term:
+    en: pH
+    vi: pH
+  home: P2/08-give-a-proton-take-a-proton
+  prerequisites: [acid, base]
+  first_met: S10
+- id: buffer-solution
+  term:
+    en: buffer solution
+    vi: dung dịch đệm
+  forms:
+    en: [buffer solutions]
+  home: P2/09-the-mixture-that-refuses-to-change
+  prerequisites: [ph, chemical-equilibrium]
+  first_met: S18
+- id: solubility-product
+  term:
+    en: solubility product
+    vi: tích số tan
+  forms:
+    en: [solubility products]
+  home: P2/10-when-does-a-stone-dissolve
+  prerequisites: [precipitate, equilibrium-constant]
+  first_met: S18
+- id: oxidation-number
+  term:
+    en: oxidation number
+    vi: số oxi hoá
+  forms:
+    en: [oxidation numbers]
+  home: P2/11-who-takes-the-electron
+  prerequisites: [electronegativity]
+  first_met: S19
+- id: galvanic-cell
+  term:
+    en: galvanic cell
+    vi: pin điện hoá
+  forms:
+    en: [galvanic cells]
+  home: P2/11-who-takes-the-electron
+  prerequisites: [oxidation-number]
+  first_met: S19
+- id: electrolysis
+  term:
+    en: electrolysis
+    vi: điện phân
+  home: P2/12-rust-silver-and-aluminium
+  prerequisites: [galvanic-cell]
+  first_met: S19
+
+# P3 Chemical Thermodynamics
+- id: chemical-potential
+  term:
+    en: chemical potential
+    vi: thế hoá học
+  forms:
+    en: [chemical potentials]
+  home: P3/07-what-pushes-matter
+  prerequisites: [gibbs-energy]
+
+# P4 Chemical Kinetics
+- id: integrated-rate-law
+  term:
+    en: integrated rate law
+  forms:
+    en: [integrated rate laws]
+  home: P4/02-the-shape-of-a-fading-line
+  prerequisites: [order-of-reaction]
+- id: steady-state-approximation
+  term:
+    en: steady-state approximation
+  home: P4/06-the-ingredient-that-you-never-see
+  prerequisites: [reaction-mechanism]
+- id: transition-state
+  term:
+    en: transition state
+    vi: trạng thái chuyển tiếp
+  forms:
+    en: [transition states]
+  home: P4/08-over-the-pass
+  prerequisites: [activation-energy]
+
+# P7 Electrochemistry
+- id: nernst-equation
+  term:
+    en: Nernst equation
+    vi: phương trình Nernst
+  home: P7/05-the-nernst-equation
+  prerequisites: [galvanic-cell, chemical-potential]

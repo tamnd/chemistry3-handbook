@@ -1,0 +1,214 @@
+# The concept registry of shelf S, School chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# S1 What Things Are Made Of
+- id: material
+  term:
+    en: material
+    vi: vật liệu
+  forms:
+    en: [materials]
+  home: S1/02-what-is-it-made-of
+  prerequisites: []
+- id: fair-test
+  term:
+    en: fair test
+  home: S1/04-wet-and-dry
+  prerequisites: []
+
+# S2 Water, Ice and Steam
+- id: evaporation
+  term:
+    en: evaporation
+    vi: sự bay hơi
+  home: S2/01-the-lost-puddle
+  prerequisites: []
+- id: melting
+  term:
+    en: melting
+    vi: sự nóng chảy
+  home: S2/02-ice-in-your-hand
+  prerequisites: []
+- id: freezing
+  term:
+    en: freezing
+    vi: sự đông đặc
+  home: S2/03-back-to-ice
+  prerequisites: [melting]
+- id: condensation
+  term:
+    en: condensation
+    vi: sự ngưng tụ
+  home: S2/06-the-crying-can
+  prerequisites: [evaporation]
+
+# S3 Mixing and Separating
+- id: mixture
+  term:
+    en: mixture
+    vi: hỗn hợp
+  forms:
+    en: [mixtures]
+  home: S3/01-the-great-muddle
+  prerequisites: [material]
+
+# S4 Cooking, Rusting and Burning
+- id: reversible-change
+  term:
+    en: reversible change
+  forms:
+    en: [reversible changes]
+  home: S4/01-can-you-go-back
+  prerequisites: []
+
+# S7 Particles and States of Matter
+- id: particle-model
+  term:
+    en: particle model of matter
+  forms:
+    en: [particle models]
+  home: S7/02-could-it-be-smooth
+  prerequisites: [material]
+- id: diffusion
+  term:
+    en: diffusion
+    vi: sự khuếch tán
+  home: S7/08-mixing-by-itself
+  prerequisites: [particle-model]
+
+# S8 Elements, Compounds and Mixtures
+- id: element
+  term:
+    en: element
+    vi: nguyên tố hoá học
+  forms:
+    en: [elements]
+  home: S8/01-what-cannot-be-taken-apart
+  prerequisites: [particle-model]
+- id: atom
+  term:
+    en: atom
+    vi: nguyên tử
+  forms:
+    en: [atoms]
+  home: S8/02-one-hundred-kinds-of-atom
+  prerequisites: [element]
+- id: molecule
+  term:
+    en: molecule
+    vi: phân tử
+  forms:
+    en: [molecules]
+  home: S8/03-alone-in-pairs-in-crowds
+  prerequisites: [atom]
+- id: compound
+  term:
+    en: compound
+    vi: hợp chất
+  forms:
+    en: [compounds]
+  home: S8/05-new-stuff-new-nature
+  prerequisites: [element, molecule]
+- id: chemical-formula
+  term:
+    en: chemical formula
+    vi: công thức hoá học
+  forms:
+    en: [chemical formulas]
+  home: S8/06-reading-formulas
+  prerequisites: [compound]
+- id: ion
+  term:
+    en: ion
+    vi: ion
+  forms:
+    en: [ions]
+  home: S8/07-ions-a-first-look
+  prerequisites: [atom]
+
+# S9 Chemical Reactions
+- id: chemical-reaction
+  term:
+    en: chemical reaction
+    vi: phản ứng hoá học
+  forms:
+    en: [chemical reactions]
+  home: S9/02-atoms-change-partners
+  prerequisites: [molecule]
+- id: conservation-of-mass
+  term:
+    en: conservation of mass
+    vi: bảo toàn khối lượng
+  home: S9/05-lavoisiers-balance
+  prerequisites: [chemical-reaction]
+- id: chemical-equation
+  term:
+    en: chemical equation
+    vi: phương trình hoá học
+  forms:
+    en: [chemical equations]
+  home: S9/06-the-shorthand
+  prerequisites: [chemical-reaction, chemical-formula]
+
+# S10 Acids, Bases and Salts
+- id: indicator
+  term:
+    en: indicator
+    vi: chất chỉ thị
+  forms:
+    en: [indicators]
+  home: S10/02-colours-that-tell
+  prerequisites: []
+- id: neutralization
+  term:
+    en: neutralization
+    vi: phản ứng trung hoà
+  forms:
+    en: [neutralizations]
+  home: S10/07-neutral
+  prerequisites: [chemical-reaction]
+- id: salt
+  term:
+    en: salt
+    vi: muối
+  forms:
+    en: [salts]
+  home: S10/10-salts-are-not-only-salt
+  prerequisites: [neutralization]
+
+# S13 Atoms and the Periodic Table
+- id: atomic-nucleus
+  term:
+    en: atomic nucleus
+    vi: hạt nhân nguyên tử
+  forms:
+    en: [atomic nuclei]
+  home: S13/02-the-shell-that-came-back
+  prerequisites: [atom]
+- id: proton-number
+  term:
+    en: atomic number
+    vi: số hiệu nguyên tử
+  forms:
+    en: [atomic numbers]
+  home: S13/03-the-number-that-names
+  prerequisites: [atomic-nucleus]
+- id: electron-shell
+  term:
+    en: electron shell
+    vi: lớp electron
+  forms:
+    en: [electron shells]
+  home: S13/07-rooms-and-floors
+  prerequisites: [atom]
+- id: periodic-table
+  term:
+    en: periodic table
+    vi: bảng tuần hoàn
+  forms:
+    en: [periodic tables]
+  home: S13/08-mendeleevs-cards
+  prerequisites: [proton-number]

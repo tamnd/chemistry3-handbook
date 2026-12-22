@@ -1,0 +1,55 @@
+# The concept registry of shelf B, Biological chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# B1 Biochemistry
+- id: amino-acid
+  term:
+    en: amino acid
+    vi: amino acid
+  forms:
+    en: [amino acids]
+  home: B1/03-amino-acids
+  prerequisites: [functional-group]
+- id: peptide-bond
+  term:
+    en: peptide bond
+    vi: liên kết peptide
+  forms:
+    en: [peptide bonds]
+  home: B1/04-the-peptide-chain
+  prerequisites: [amino-acid]
+- id: protein
+  term:
+    en: protein
+    vi: protein
+  forms:
+    en: [proteins]
+  home: B1/05-folding
+  prerequisites: [peptide-bond]
+- id: enzyme
+  term:
+    en: enzyme
+    vi: enzyme
+  forms:
+    en: [enzymes]
+  home: B1/07-what-an-enzyme-does
+  prerequisites: [protein, catalyst]
+- id: michaelis-constant
+  term:
+    en: Michaelis constant
+    vi: hằng số Michaelis
+  forms:
+    en: [Michaelis constants]
+  home: B1/08-michaelis-menten-kinetics
+  prerequisites: [enzyme, rate-constant]
+- id: nucleic-acid
+  term:
+    en: nucleic acid
+    vi: nucleic acid
+  forms:
+    en: [nucleic acids]
+  home: B1/12-nucleic-acids
+  prerequisites: [molecule]

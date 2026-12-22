@@ -1,0 +1,47 @@
+# The concept registry of shelf E, Chemistry of the environment, food and daily life (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# E1 Chemistry of Everyday Things
+- id: surfactant
+  term:
+    en: surfactant
+    vi: chất hoạt động bề mặt
+  forms:
+    en: [surfactants]
+  home: E1/01-soap
+  prerequisites: [intermolecular-force]
+
+# E2 Environmental Chemistry
+- id: partition-coefficient
+  term:
+    en: partition coefficient
+    vi: hệ số phân bố
+  forms:
+    en: [partition coefficients]
+  home: E2/02-will-it-move-will-it-last
+  prerequisites: [chemical-equilibrium, solution]
+- id: ozone-layer
+  term:
+    en: ozone layer
+    vi: tầng ozone
+  home: E2/04-the-ozone-layer
+  prerequisites: [molecule]
+  first_met: S12
+- id: greenhouse-effect
+  term:
+    en: greenhouse effect
+    vi: hiệu ứng nhà kính
+  home: E2/06-greenhouse-gases
+  prerequisites: [molecule]
+  first_met: S12
+- id: risk
+  term:
+    en: risk
+    vi: rủi ro
+  forms:
+    en: [risks]
+  home: E2/14-risk-and-decision
+  prerequisites: [hazard]

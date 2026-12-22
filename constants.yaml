@@ -1,0 +1,285 @@
+# The constants of Chemistry 3.0 (docs/content-format.md, section 6, and docs/plan/44-numbers-and-data.md).
+#
+# The text never types a constant by hand. It writes \const{R}, and chb prints the value, the unit and the uncertainty that the level of the volume asks for. A number typed by hand that matches a constant of this file is a fault of `chb check`.
+#
+# Each entry has a key, the name that \const{} takes (ASCII letters, digits and _), and these fields:
+#
+#   symbol:      the symbol in math, as R or m_\mathrm{e}
+#   name:        the name of the constant, as in the source
+#   value:       the value as a string, as "9.1093837139e-31"; "..." marks an exact value with more digits, as "1.054571817...e-34"
+#   uncertainty: the standard uncertainty as a string in the same form, as "0.0000000028e-31", or exact
+#   unit:        the SI unit in the form of \qty{}{}, as J mol^-1 K^-1 or C/mol; 1 for a pure number
+#   source:      SI (the SI Brochure), CODATA or IUPAC
+#   version:     the version of the source, as "2022" for CODATA 2022
+#
+# Two fields are optional:
+#
+#   digits:      the significant digits that \const{key} prints at every level, as 3 for g
+#   note:        a note on the value, as for g, a rounded value and not a measured one
+#
+# The values of CODATA are those of the NIST table of the 2022 adjustment (https://physics.nist.gov/cuu/Constants/Table/allascii.txt), copied with their digits. A new adjustment changes the values here, in one pull request, with a note in the CHANGELOG.
+#
+# To add a constant: copy an entry, keep the digits of the source, and give the source and the version.
+
+# SI defining constants
+
+Delta_nu_Cs:
+  symbol: '\Delta\nu_\mathrm{Cs}'
+  name: hyperfine transition frequency of Cs-133
+  value: "9192631770"
+  uncertainty: exact
+  unit: Hz
+  source: SI
+  version: "9th edition, 2019"
+c:
+  symbol: 'c'
+  name: speed of light in vacuum
+  value: "299792458"
+  uncertainty: exact
+  unit: m/s
+  source: SI
+  version: "9th edition, 2019"
+h:
+  symbol: 'h'
+  name: Planck constant
+  value: "6.62607015e-34"
+  uncertainty: exact
+  unit: J s
+  source: SI
+  version: "9th edition, 2019"
+e:
+  symbol: 'e'
+  name: elementary charge
+  value: "1.602176634e-19"
+  uncertainty: exact
+  unit: C
+  source: SI
+  version: "9th edition, 2019"
+k_B:
+  symbol: 'k_\mathrm{B}'
+  name: Boltzmann constant
+  value: "1.380649e-23"
+  uncertainty: exact
+  unit: J/K
+  source: SI
+  version: "9th edition, 2019"
+N_A:
+  symbol: 'N_\mathrm{A}'
+  name: Avogadro constant
+  value: "6.02214076e23"
+  uncertainty: exact
+  unit: mol^-1
+  source: SI
+  version: "9th edition, 2019"
+K_cd:
+  symbol: 'K_\mathrm{cd}'
+  name: luminous efficacy
+  value: "683"
+  uncertainty: exact
+  unit: lm/W
+  source: SI
+  version: "9th edition, 2019"
+
+# Exact values that follow from the defining constants
+
+hbar:
+  symbol: '\hbar'
+  name: reduced Planck constant
+  value: "1.054571817...e-34"
+  uncertainty: exact
+  unit: J s
+  source: CODATA
+  version: "2022"
+R:
+  symbol: 'R'
+  name: molar gas constant
+  value: "8.314462618..."
+  uncertainty: exact
+  unit: J mol^-1 K^-1
+  source: CODATA
+  version: "2022"
+F:
+  symbol: 'F'
+  name: Faraday constant
+  value: "96485.33212..."
+  uncertainty: exact
+  unit: C/mol
+  source: CODATA
+  version: "2022"
+sigma:
+  symbol: '\sigma'
+  name: Stefan-Boltzmann constant
+  value: "5.670374419...e-8"
+  uncertainty: exact
+  unit: W m^-2 K^-4
+  source: CODATA
+  version: "2022"
+V_m_bar:
+  symbol: 'V_\mathrm{m}(273.15\,\mathrm{K}, 100\,\mathrm{kPa})'
+  name: molar volume of an ideal gas at 273.15 K and 100 kPa
+  value: "22.71095464...e-3"
+  uncertainty: exact
+  unit: m^3/mol
+  source: CODATA
+  version: "2022"
+V_m_atm:
+  symbol: 'V_\mathrm{m}(273.15\,\mathrm{K}, 101.325\,\mathrm{kPa})'
+  name: molar volume of an ideal gas at 273.15 K and 101.325 kPa
+  value: "22.41396954...e-3"
+  uncertainty: exact
+  unit: m^3/mol
+  source: CODATA
+  version: "2022"
+
+# Measured constants
+
+m_e:
+  symbol: 'm_\mathrm{e}'
+  name: electron mass
+  value: "9.1093837139e-31"
+  uncertainty: "0.0000000028e-31"
+  unit: kg
+  source: CODATA
+  version: "2022"
+m_p:
+  symbol: 'm_\mathrm{p}'
+  name: proton mass
+  value: "1.67262192595e-27"
+  uncertainty: "0.00000000052e-27"
+  unit: kg
+  source: CODATA
+  version: "2022"
+m_n:
+  symbol: 'm_\mathrm{n}'
+  name: neutron mass
+  value: "1.67492750056e-27"
+  uncertainty: "0.00000000085e-27"
+  unit: kg
+  source: CODATA
+  version: "2022"
+m_u:
+  symbol: 'm_\mathrm{u}'
+  name: atomic mass constant
+  value: "1.66053906892e-27"
+  uncertainty: "0.00000000052e-27"
+  unit: kg
+  source: CODATA
+  version: "2022"
+alpha:
+  symbol: '\alpha'
+  name: fine-structure constant
+  value: "7.2973525643e-3"
+  uncertainty: "0.0000000011e-3"
+  unit: 1
+  source: CODATA
+  version: "2022"
+R_inf:
+  symbol: 'R_\infty'
+  name: Rydberg constant
+  value: "10973731.568157"
+  uncertainty: "0.000012"
+  unit: m^-1
+  source: CODATA
+  version: "2022"
+a_0:
+  symbol: 'a_0'
+  name: Bohr radius
+  value: "5.29177210544e-11"
+  uncertainty: "0.00000000082e-11"
+  unit: m
+  source: CODATA
+  version: "2022"
+epsilon_0:
+  symbol: '\varepsilon_0'
+  name: vacuum electric permittivity
+  value: "8.8541878188e-12"
+  uncertainty: "0.0000000014e-12"
+  unit: F/m
+  source: CODATA
+  version: "2022"
+mu_0:
+  symbol: '\mu_0'
+  name: vacuum magnetic permeability
+  value: "1.25663706127e-6"
+  uncertainty: "0.00000000020e-6"
+  unit: N A^-2
+  source: CODATA
+  version: "2022"
+mu_B:
+  symbol: '\mu_\mathrm{B}'
+  name: Bohr magneton
+  value: "9.2740100657e-24"
+  uncertainty: "0.0000000029e-24"
+  unit: J/T
+  source: CODATA
+  version: "2022"
+E_h:
+  symbol: 'E_\mathrm{h}'
+  name: Hartree energy
+  value: "4.3597447222060e-18"
+  uncertainty: "0.0000000000048e-18"
+  unit: J
+  source: CODATA
+  version: "2022"
+mu_N:
+  symbol: '\mu_\mathrm{N}'
+  name: nuclear magneton
+  value: "5.0507837393e-27"
+  uncertainty: "0.0000000016e-27"
+  unit: J/T
+  source: CODATA
+  version: "2022"
+gamma_p:
+  symbol: '\gamma_\mathrm{p}'
+  name: proton gyromagnetic ratio
+  value: "2.6752218708e8"
+  uncertainty: "0.0000000011e8"
+  unit: s^-1 T^-1
+  source: CODATA
+  version: "2022"
+M_u:
+  symbol: 'M_\mathrm{u}'
+  name: molar mass constant
+  value: "1.00000000105e-3"
+  uncertainty: "0.00000000031e-3"
+  unit: kg/mol
+  source: CODATA
+  version: "2022"
+
+# Adopted values
+
+g_n:
+  symbol: 'g_\mathrm{n}'
+  name: standard acceleration of gravity
+  value: "9.80665"
+  uncertainty: exact
+  unit: m/s^2
+  source: CODATA
+  version: "2022"
+g:
+  symbol: 'g'
+  name: acceleration of free fall, a typical value at the surface of the Earth
+  value: "9.81"
+  uncertainty: exact
+  unit: m/s^2
+  source: CODATA
+  version: "2022"
+  digits: 3
+  note: the rounding of g_n = 9.80665 m/s^2 to 3 digits. The local value of g is from 9.78 m/s^2 at the equator to 9.83 m/s^2 at the poles. \const{g} prints 9.81 at every level; \const{g_n} is the standard value.
+atm:
+  symbol: 'p_\mathrm{atm}'
+  name: standard atmosphere
+  value: "101325"
+  uncertainty: exact
+  unit: Pa
+  source: CODATA
+  version: "2022"
+p_std:
+  symbol: 'p^\circ'
+  name: standard pressure
+  value: "100000"
+  uncertainty: exact
+  unit: Pa
+  source: IUPAC
+  version: "1982"
+  note: the standard pressure of thermodynamic tables since 1982. Tables from before 1982 use 101325 Pa, the standard atmosphere.

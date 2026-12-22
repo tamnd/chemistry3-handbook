@@ -1,0 +1,61 @@
+# The concept registry of shelf O, Organic chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# O1 Organic Chemistry I
+- id: functional-group
+  term:
+    en: functional group
+    vi: nhóm chức
+  forms:
+    en: [functional groups]
+  home: O1/02-drawing-without-fear
+  prerequisites: [covalent-bond]
+  first_met: S21
+- id: curved-arrow
+  term:
+    en: curved arrow
+    vi: mũi tên cong
+  forms:
+    en: [curved arrows]
+  home: O1/04-the-curved-arrow
+  prerequisites: [lewis-structure]
+- id: conformation
+  term:
+    en: conformation
+    vi: cấu dạng
+  forms:
+    en: [conformations]
+  home: O1/05-molecules-that-turn
+  prerequisites: [covalent-bond]
+- id: chirality
+  term:
+    en: chirality
+  home: O1/06-left-and-right
+  prerequisites: [electron-pair-repulsion]
+- id: nucleophile
+  term:
+    en: nucleophile
+    vi: tác nhân nucleophile
+  forms:
+    en: [nucleophiles]
+  home: O1/08-sn2-and-sn1
+  prerequisites: [curved-arrow]
+- id: electrophile
+  term:
+    en: electrophile
+    vi: tác nhân electrophile
+  forms:
+    en: [electrophiles]
+  home: O1/08-sn2-and-sn1
+  prerequisites: [curved-arrow]
+
+# O2 Organic Chemistry II
+- id: aromaticity
+  term:
+    en: aromaticity
+    vi: tính thơm
+  home: O2/09-benzene
+  prerequisites: [resonance, molecular-orbital]

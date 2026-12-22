@@ -1,0 +1,45 @@
+# The concept registry of shelf Q, Quantum and computational chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# Q1 Quantum Chemistry
+- id: zero-point-energy
+  term:
+    en: zero-point energy
+  forms:
+    en: [zero-point energies]
+  home: Q1/04-molecules-that-vibrate-and-turn
+  prerequisites: [energy-level]
+- id: pauli-principle
+  term:
+    en: Pauli principle
+    vi: nguyên lí Pauli
+  home: Q1/06-spin-and-pauli
+  prerequisites: [quantum-number]
+  first_met: S13
+- id: variational-principle
+  term:
+    en: variational principle
+    vi: nguyên lí biến phân
+  home: Q1/07-the-variational-principle
+  prerequisites: [orbital]
+- id: perturbation-theory
+  term:
+    en: perturbation theory
+    vi: lí thuyết nhiễu loạn
+  home: Q1/09-small-disturbances
+  prerequisites: [energy-level]
+- id: huckel-method
+  term:
+    en: Hückel method
+    vi: phương pháp Hückel
+  home: Q1/12-huckel-theory
+  prerequisites: [molecular-orbital]
+- id: hartree-fock-method
+  term:
+    en: Hartree-Fock method
+    vi: phương pháp Hartree-Fock
+  home: Q1/13-the-hartree-fock-method
+  prerequisites: [pauli-principle, variational-principle]

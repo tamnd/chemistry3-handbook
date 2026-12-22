@@ -1,0 +1,5 @@
+# The notation registry that chb reads (notation/registry.yaml): each symbol of the tables of symbols of the
+# chapters, once. The fields are latex, macro, args, meaning, concept, volume and local. A macro equal to the symbol
+# as the text writes it only names the symbol. The symbols and conventions of each shelf are in notation/<shelf>.yaml;
+# an entry joins this file when a chapter that is written lists it in its table.
+symbols: []

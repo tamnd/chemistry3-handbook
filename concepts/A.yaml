@@ -1,0 +1,51 @@
+# The concept registry of shelf A, Analytical chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# A1 Quantitative Analysis
+- id: primary-standard
+  term:
+    en: primary standard
+    vi: chất chuẩn gốc
+  forms:
+    en: [primary standards]
+  home: A1/03-standards
+  prerequisites: [standard-solution]
+- id: speciation
+  term:
+    en: speciation
+  home: A1/04-speciation
+  prerequisites: [chemical-equilibrium]
+- id: titration
+  term:
+    en: titration
+    vi: chuẩn độ
+  forms:
+    en: [titrations]
+  home: A1/05-acid-base-titration
+  prerequisites: [neutralization, standard-solution]
+  first_met: S15
+- id: ionic-strength
+  term:
+    en: ionic strength
+    vi: lực ion
+  forms:
+    en: [ionic strengths]
+  home: A1/06-activity
+  prerequisites: [ion, amount-concentration]
+- id: beer-lambert-law
+  term:
+    en: Beer-Lambert law
+    vi: định luật Beer-Lambert
+  home: A1/10-colour-and-concentration
+  prerequisites: [amount-concentration]
+- id: calibration-line
+  term:
+    en: calibration line
+    vi: đường chuẩn
+  forms:
+    en: [calibration lines]
+  home: A1/11-calibration
+  prerequisites: [standard-solution]

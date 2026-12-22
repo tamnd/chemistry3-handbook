@@ -1,0 +1,58 @@
+# The concept registry of shelf I, Inorganic chemistry (concepts/README.md, docs/content-format.md).
+# Each concept has one home: the section that defines it, with the term in bold.
+# A home with only a chapter folder is a promise; the writers move it to the section when they write the chapter.
+# A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
+# These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
+
+# I2 Coordination Chemistry
+- id: coordination-complex
+  term:
+    en: coordination complex
+    vi: phức chất
+  forms:
+    en: [coordination complexes]
+  home: I2/01-werner-against-jorgensen
+  prerequisites: [ligand]
+- id: ligand
+  term:
+    en: ligand
+    vi: phối tử
+  forms:
+    en: [ligands]
+  home: I2/02-ligands-and-names
+  prerequisites: [lewis-structure]
+- id: crystal-field-splitting
+  term:
+    en: crystal field splitting
+  home: I2/04-the-crystal-field
+  prerequisites: [coordination-complex, orbital]
+- id: spectrochemical-series
+  term:
+    en: spectrochemical series
+    vi: dãy quang phổ hoá học
+  home: I2/05-colour
+  prerequisites: [crystal-field-splitting]
+- id: stability-constant
+  term:
+    en: stability constant
+    vi: hằng số bền
+  forms:
+    en: [stability constants]
+  home: I2/10-stability-constants
+  prerequisites: [coordination-complex, equilibrium-constant]
+- id: chelate-effect
+  term:
+    en: chelate effect
+    vi: hiệu ứng chelate
+  forms:
+    en: [chelate effects]
+  home: I2/11-the-chelate-effect
+  prerequisites: [stability-constant]
+
+# I3 Organometallic Chemistry
+- id: eighteen-electron-rule
+  term:
+    en: 18-electron rule
+    vi: quy tắc 18 electron
+  home: I3/02-counting-to-18
+  prerequisites: [ligand, electron-configuration]
