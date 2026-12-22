@@ -27,7 +27,7 @@ ROOM = ZERO_C + 25       # K
 # The falling apart of hydrogen peroxide, for 1 mol of it: activation energies in kJ/mol, one for each path.
 WATER_EA = 210           # the O-O bond breaks in pure water (petersson2026)
 STEEL_EA = 14.8 * 4.184  # on the wall of a steel tube, from 14,800 cal/mol (lin1991)
-IODIDE_EA = 56           # with iodide (sweeney2014)
+IODIDE_EA = 56           # with iodide (dolhun2012, second-hand)
 CATALASE_EA = 12.9       # in the catalase of a mould (milek2018)
 HEAT = -285.83 + 191.17  # kJ/mol, the enthalpy change, H2O2(aq) -> H2O(l) + 1/2 O2(g) (wagman1968)
 assert round(STEEL_EA, 1) == 61.9 and round(HEAT, 2) == -94.66
@@ -123,3 +123,19 @@ def start_rate(ts, ps, whole):
     a, b = (y1 * t4 - y2 * t3) / det, (t2 * y2 - t3 * y1) / det
     left = sum((p - a * t - b * t * t) ** 2 for t, p in pairs) / (len(pairs) - 2)
     return a, math.sqrt(left * t4 / det)
+
+
+# A metal with places for two kinds of guests: b and o say how strongly carbon monoxide and oxygen hold on, times how much
+# of each is there. The share of the places that hold each, and the rate, which goes as the product of the two shares.
+def shares(b, o):
+    """(places with carbon monoxide, places with oxygen, empty places), as parts of all."""
+    whole = 1 + b + o
+    return b / whole, o / whole, 1 / whole
+
+
+def meet(b, o):
+    s = shares(b, o)
+    return s[0] * s[1]
+
+
+assert max((meet(b / 100, 1), b) for b in range(1, 2001))[1] == 200     # with o = 1 the best is b = 1 + o = 2

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.84pt" height="219.1pt" viewBox="0 0 381.84 219.1">
 <!-- figure p2-07-profile-peroxide from figs/P2/p2-07-profile-peroxide.py, function profile_peroxide; fig:cat-profile-peroxide -->
-<metadata id="m3-figure">{"name": "p2-07-profile-peroxide", "source": "figs/P2/p2-07-profile-peroxide.py", "function": "profile_peroxide", "labels": ["fig:cat-profile-peroxide"], "sha256": "9b2f1cb05f88e84c14b12f0db4410720bb7c0799881a5d9c5813aaa560cb1c0c", "kind": "energy-profile", "alt": "An energy profile with three hills between one start and one end. The end lies 95 kilojoule per mole below the start. The hill without a catalyst is 210 kilojoule per mole high, the one with iodide 56, and the one with catalase only 13."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-profile-peroxide", "source": "figs/P2/p2-07-profile-peroxide.py", "function": "profile_peroxide", "labels": ["fig:cat-profile-peroxide"], "sha256": "b2ac7fa17f9c880d32c1008edfaba58e1efe15b5385e155a93aab01da1433422", "kind": "energy-profile", "alt": "An energy profile with three hills between one start and one end. The end lies 95 kilojoule per mole below the start. The hill without a catalyst is 210 kilojoule per mole high, the one with iodide 56, and the one with catalase only 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

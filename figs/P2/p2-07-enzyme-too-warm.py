@@ -43,9 +43,9 @@ assert round(faster(50) / faster(35), 1) == 1.3 and round(LOSS[50] / LOSS[35]) =
             "and 20 minutes: each curve rises, has a peak, at 48, 39 and 32 degrees, and falls.")
 def enzyme_too_warm(a, b):
     pl.plot_frame(a, 34, 51, 0, 17, x="t", y="", xunit="°C", xticks=(35, 40, 45, 50), yticks=(1, 5, 10, 15))
-    a.curve([(x / 10, loss(x / 10) / loss(35)) for x in range(350, 501)], color=RED, width=1.4)
+    a.curve([(x / 10, loss(x / 10) / LOSS[35]) for x in range(350, 501)], color=RED, width=1.4)
     for t, k in LOSS.items():
-        a.point((t, k / loss(35)), color=RED, r=2.2)
+        a.point((t, k / LOSS[35]), color=RED, r=2.2)
     a.curve([(x, faster(x) / faster(35)) for x in (35, 38, 41, 44, 47, 50)], color=YEAST, width=1.6)
     a.text((45.2, 9.5), "loss of enzyme", pos="left", color=RED)
     a.text((47.2, 1.3), "reaction", pos="above", color=YEAST, gap=3)

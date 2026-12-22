@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.52pt" viewBox="0 0 378.07 127.52">
 <!-- figure p2-07-three-views-peroxide from figs/P2/p2-07-three-views-peroxide.py, function three_views_peroxide; fig:cat-three-views-peroxide -->
-<metadata id="m3-figure">{"name": "p2-07-three-views-peroxide", "source": "figs/P2/p2-07-three-views-peroxide.py", "function": "three_views_peroxide", "labels": ["fig:cat-three-views-peroxide"], "sha256": "61d859255ccdcdab03bb25829a5382369c015f32a56006dad51c47b4e32e36f9", "kind": "three-views", "alt": "Three panels. What you see: a glass with foam above a clear liquid, and yeast on the floor. What the particles do: two molecules of hydrogen peroxide come to a large brown body, the catalyst, and two water molecules and one oxygen molecule leave it. What the symbols say: 2 H2O2 give 2 H2O and O2, with the word catalase over the arrow."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-three-views-peroxide", "source": "figs/P2/p2-07-three-views-peroxide.py", "function": "three_views_peroxide", "labels": ["fig:cat-three-views-peroxide"], "sha256": "ed8006e543076b9c92f098b1e3253e1cfda303003ac41b1294ff0221ca157660", "kind": "three-views", "alt": "Three panels. What you see: a glass with foam above a clear liquid, and yeast on the floor. What the particles do: two molecules of hydrogen peroxide come to a large brown body, the catalyst, and two water molecules and one oxygen molecule leave it. What the symbols say: 2 H2O2 give 2 H2O and O2, with the word catalase over the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

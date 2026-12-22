@@ -4,7 +4,7 @@ title: Enzymes
 
 Dissolve cane sugar in clean water, keep out all living things, and wait. Each sugar molecule can react with water and split into two smaller sugars. At 25 °C half of them do so within 440 years [@wolfenden2008].
 
-In 1913 Leonor Michaelis and Maud Menten added an enzyme from yeast to such a solution, in a laboratory in Berlin. With [invertase]{.idx} in the water, half of the sugar in their thinnest solution was split after half an hour [@johnson2011].
+In 1913 Leonor Michaelis and Maud Menten added an enzyme from yeast to such a solution, in a laboratory in Berlin. With [invertase]{.idx} in the water, half of the sugar in a thin solution was split after half an hour, also at 25 °C [@johnson2011]. That is about eight million times as fast.
 
 ::: reaction rxn:cat-sugar (Cane sugar splits)
 $$ \ce{C12H22O11 + H2O -> C6H12O6 + C6H12O6} $$
@@ -17,7 +17,7 @@ The two products have the same formula and different shapes: glucose and fructos
 Look at an enzyme from close by. @fig:cat-enzyme-pocket shows human catalase, which does the same work as the catalase of yeast. It is a protein: one long chain of small links, the amino acids, folded many times. Four such chains with more than 500 links each make one molecule of the enzyme. In this picture everything is there to hold one small place.
 
 ::: figure fig:cat-enzyme-pocket {fig=p2-07-enzyme-pocket width=1}
-Human catalase, entry 1DGB of the Protein Data Bank [@putnam2000]. (a) One of the four chains, light at the back and dark in front, with the flat heme in red. (b) The place where the work is done. Carbon is black, nitrogen blue, oxygen red. The dashed outline shows where peroxide has room; the crystal had none.
+Human catalase, entry 1DGB of the Protein Data Bank [@putnam2000]. (a) One of the four chains, light at the back and dark in front, with the flat heme in red. (b) The place where the work is done. Carbon is black, nitrogen blue, oxygen red. The dashed outline shows where peroxide has room; the crystal had none. The picture has 498 links, because the two ends of the chain could not be seen in the crystal.
 :::
 
 Inside the folded chain lies a flat group of atoms, the [heme]{.idx}, with one iron atom in the middle. The heme of your blood is the same. A tyrosine, one link of the chain, holds the iron from below. Above it is a gap, and a histidine and an asparagine reach into it. A molecule of peroxide gets there through a narrow channel, 25 Å long. That is the length of 17 $\ce{O-O}$ bonds. This place is the [active site]{.idx}. A substance that an enzyme works on is its [substrate]{.idx}.
@@ -30,7 +30,9 @@ The pocket also chooses. Invertase does nothing with peroxide, and catalase leav
 
 ## Five glasses of sugar {#sec:cat-five-runs}
 
-Now to the second question. Michaelis and Menten made five solutions with the same amount of enzyme and different amounts of sugar. They followed each one for hours. Cane sugar turns the plane of polarised light one way, and the mixture of the products turns it the other way. So they could read from the light how much had reacted, and did not have to touch the liquid. @fig:cat-invertase-time has their numbers.
+Now to the second question. Michaelis and Menten made solutions with the same amount of enzyme and different amounts of sugar, and followed each one for hours. Cane sugar turns the plane of polarised light one way, and the mixture of the products turns it the other way. So the light tells how much has reacted.
+
+But there is a trap. Fresh glucose changes its shape for some time after it is made, and with it the angle of the light. Who reads the angle in the running mixture gets a false rate. So they took a small sample at each time and put it into soda, which stopped the enzyme at once. They read the angle half an hour later, when the glucose had come to rest. @fig:cat-invertase-time has five of their runs.
 
 Each run begins steep and gets flatter, because the sugar is used up and the products are in the way. That tells us little about the enzyme. So look at the start only, where nearly all the sugar is still there. How steep is each curve at the time zero?
 
@@ -77,7 +79,7 @@ $$ r = r_\mathrm{max}\,\frac{[\ce{S}]}{K_\mathrm{M} + [\ce{S}]}. $$ {#eq:cat-sat
 In $K_\mathrm{M}$ the unit is s⁻¹ divided by L/(mol s), which is mol/L. So the fraction has no unit, and $r$ has that of $r_\mathrm{max}$.
 :::
 
-This is the [Michaelis-Menten equation]{.idx}. Read it as a sentence: the rate is the highest rate times the part of the enzymes that are busy. Its two numbers say two different things.
+This is the [Michaelis-Menten equation]{.idx}. The way through three constants came later, from Briggs and Haldane in 1925. Michaelis and Menten themselves took $K_\mathrm{M}$ for the constant of the bond between sugar and enzyme, and left $k_\mathrm{cat}$ out of it [@johnson2011]. Read the law as a sentence: the rate is the highest rate times the part of the enzymes that are busy. Its two numbers say two different things.
 
 - $r_\mathrm{max}$ is the rate when all pockets are full. Take twice the enzyme, and it is twice as large.
 - $K_\mathrm{M}$ is a concentration. When $[\ce{S}] = K_\mathrm{M}$, the fraction is one half: half of the enzymes are busy (@fig:cat-half-at-km). It does not depend on how much enzyme you took. An enzyme with a small $K_\mathrm{M}$ is busy even when there is little substrate.
@@ -89,7 +91,7 @@ The law on axes without units. One $K_\mathrm{M}$ of substrate gives half of the
 You know both ends of @fig:cat-half-at-km from Chapter 6. When $[\ce{S}]$ is much smaller than $K_\mathrm{M}$, you may drop it in the sum under the line. Then $r = (r_\mathrm{max}/K_\mathrm{M})\,[\ce{S}]$, a rate of order one. When $[\ce{S}]$ is much larger, the fraction is nearly 1, and $r$ no longer depends on $[\ce{S}]$: order zero. In between the reaction has no order at all.
 
 ::: example ex:cat-invertase (Sixteen times the sugar)
-For their invertase Michaelis and Menten found $K_\mathrm{M}$ = 16.7 mmol/L and $r_\mathrm{max}$ = 0.76 mmol/(L min) [@johnson2011]. In the thinnest solution, with 20.8 mmol/L of sugar, the start has the rate
+For their invertase Michaelis and Menten found $K_\mathrm{M}$ = 16.7 mmol/L and $r_\mathrm{max}$ = 0.76 mmol/(L min) [@johnson2011]. In the thinnest of the five solutions, with 20.8 mmol/L of sugar, the start has the rate
 $$ \qty{0.76}{mmol/(L min)} \times \frac{\qty{20.8}{mmol/L}}{\qty{16.7}{mmol/L} + \qty{20.8}{mmol/L}} = \qty{0.42}{mmol/(L min)}. $$
 In the same way 83 mmol/L gives 0.63, and 333 mmol/L gives 0.72 mmol/(L min). The last solution has 16 times the sugar of the first. Its rate is only
 $$ \qty{0.724}{} / \qty{0.422}{} = \qty{1.72}{} $$
@@ -98,7 +100,7 @@ times as large.
 
 Now be hard on the law, as in Chapter 6. The curve of @fig:cat-invertase-rate was not fitted to our five points. It has the two numbers of 1913. The authors took $K_\mathrm{M}$ from rates at the start that they read themselves, and $r_\mathrm{max}$ from all points of the five runs, with the products counted. No point is further away than 0.06. But the misses have a pattern: the three at the left are above the curve and the two at the right are below it. And some misses are three times their bar. Chance seldom does that.
 
-The law may be a little wrong here, or our slopes may be. The first point of a run comes after 7 minutes or later, up to 50 minutes, and we need the slope at zero. @fig:cat-invertase-time has a hint too: in the run with 333 mmol/L the last points lie 10 percent below the curve. We leave it open here. In the data lab you take the numbers into your own hands.
+The law may be a little wrong here, or our slopes may be. The first point of a run comes after 7 minutes or later, up to 50 minutes, and we need the slope at zero. @fig:cat-invertase-time has a hint too: in the run with 333 mmol/L the last points lie 10 percent below the curve. The authors saw that above about 400 mmol/L the rate falls again, and they had a guess: so much sugar makes the water a different solvent. Perhaps this begins at 333 already. We leave it open here. In the data lab you take the numbers into your own hands.
 
 ::: pitfall pit:cat-km-is-not-speed (A small K is not a slow enzyme)
 $K_\mathrm{M}$ does not say how fast an enzyme is. It says how much substrate it needs to be half busy. The speed of a full pocket is $k_\mathrm{cat}$. An enzyme can have a small $K_\mathrm{M}$ and be slow, or a large one and be fast.

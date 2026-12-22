@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="191.11pt" viewBox="0 0 374.02 191.11">
 <!-- figure p2-07-both-sides from figs/P2/p2-07-both-sides.py, function both_sides; fig:cat-both-sides -->
-<metadata id="m3-figure">{"name": "p2-07-both-sides", "source": "figs/P2/p2-07-both-sides.py", "function": "both_sides", "labels": ["fig:cat-both-sides"], "sha256": "9082ef8b617e9faca6079c1fc23a2a2cdd8cb01642d2e075cba9223379b61d47", "kind": "graph", "alt": "Two graphs of the part of the iodine that is in hydrogen iodide against time in minutes. In each, one curve starts at 0 percent, from hydrogen and iodine, and one at 100 percent, from hydrogen iodide. Both end at 79 percent. Without a catalyst the curves have nearly met after four hours, with it after half an hour."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-both-sides", "source": "figs/P2/p2-07-both-sides.py", "function": "both_sides", "labels": ["fig:cat-both-sides"], "sha256": "f4bdddbd4c415358d13676afb2eb7a59bb70baedc6f5999a5055dacd8f0975b3", "kind": "graph", "alt": "Two graphs of the part of the iodine that is in hydrogen iodide against time in minutes. In each, one curve starts at 0 percent, from hydrogen and iodine, and one at 100 percent, from hydrogen iodide. Both end at 79 percent. Without a catalyst the curves have nearly met after four hours, with it after half an hour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

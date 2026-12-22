@@ -31,3 +31,10 @@ title: Solutions
 3. It keeps pockets busy without any work, so with little sugar the reaction is slower. With a hundred times $K_\mathrm{M}$ of sugar it hardly matters, because sugar takes nearly every pocket that becomes free. Glucose and fructose do this to invertase.
 4. At 60 °C a fresh enzyme may work faster for a moment, but it may also be spoiled long before the washing is done. A wash takes an hour, so the enzyme has to last. How well it does depends on the enzyme, and the packet tells for which temperature it was made.
 :::
+
+::: answer chk:surfaces
+1. The atoms of the top row with an empty place are the catalyst. CO on the metal and O on the metal are intermediates. The steps are $\ce{CO} + * \to \ce{CO}*$ twice, then $\ce{O2} + 2* \to 2\,\ce{O}*$, and $\ce{CO}* + \ce{O}* \to \ce{CO2} + 2*$ twice. In the sum all stars and all intermediates cancel, and $\ce{2 CO + O2 -> 2 CO2}$ is left.
+2. With $b = 1$ the rate goes as $o/(2 + o)^2$. This is 0.080, 0.111, 0.125 and 0.111. The best of the four is $o = 2$, which is $1 + b$. The law treats the two guests alike.
+3. Nothing gets lost, and nearly nothing works. In a sheet almost all atoms are inside, where no gas comes. The converter needs the same metal in small grains.
+4. Give each metal more of the gas. A metal that holds too weakly is nearly empty, so twice the gas gives about twice the rate. A metal that holds too strongly is already full, and more gas changes hardly anything.
+:::
