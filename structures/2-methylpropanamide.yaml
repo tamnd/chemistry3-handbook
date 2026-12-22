@@ -1,0 +1,14 @@
+id: 2-methylpropanamide
+name: 2-methylpropanamide
+formula: C4H9NO
+charge: 0
+smiles: "CC(C)C(N)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.433, 1.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [0.433, -0.25]
+    - [0.433, -1.25]
+    - [1.299, 0.25]

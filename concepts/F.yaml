@@ -11,7 +11,7 @@
     vi: giá trị đại lượng
   forms:
     en: [quantity values]
-  home: F1/01-numbers-with-units
+  home: F1/01-numbers-with-units/01-read-the-head
   prerequisites: []
 - id: dimension-of-a-quantity
   term:
@@ -19,7 +19,7 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/01-numbers-with-units
+  home: F1/01-numbers-with-units/03-the-units-check-the-equation
   prerequisites: [quantity-value]
 - id: logarithmic-scale
   term:
@@ -1037,12 +1037,12 @@
     en: suffix
   forms:
     en: [suffixes]
-  home: F4/09-groups
+  home: F4/09-groups/01-a-group-is-a-place
   prerequisites: [systematic-name]
 - id: order-of-groups
   term:
     en: order of groups
-  home: F4/09-groups
+  home: F4/09-groups/04-who-gets-the-ending
   prerequisites: [suffix-of-a-name]
 - id: ortho-meta-para
   term:

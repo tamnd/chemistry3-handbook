@@ -89,7 +89,7 @@ Many of these 24 are one molecule in different positions. How many positions are
 Both models with the black ball toward your eye. The grey ball is hidden behind it.
 :::
 
-A thing that does not match its mirror image is called chiral, after the Greek word for hand. Chapter 6 of O1 tells what this means for substances, for smells and for medicines. Here you need only the drawing.
+A thing that does not match its mirror image is called chiral, after the Greek word for hand. Here you need only the drawing. Chapter 11 gives each of the two hands a letter, and Volume O1, Chapter 6, tells what the hands mean for substances, for smells and for medicines.
 
 When two of the four neighbours are equal, the picture changes. In dichloromethane, $\ce{CH2Cl2}$, exchange the two hydrogen atoms. You get the mirror image, says the rule. You also get what you had before, because the two atoms are alike. So this molecule is its own mirror image, and there is only one dichloromethane. For such a centre the wedges show the shape, but they do not have to tell two substances apart.
 

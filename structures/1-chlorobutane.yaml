@@ -1,0 +1,13 @@
+id: 1-chlorobutane
+name: 1-chlorobutane
+formula: C4H9Cl
+charge: 0
+smiles: "CCCCCl"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.2]
+    - [-0.866, 0.3]
+    - [0, -0.2]
+    - [0.866, 0.3]
+    - [1.732, -0.2]
