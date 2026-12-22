@@ -10,7 +10,7 @@ SHORT = {"NaCl": "table salt", "Epsom": "Epsom salt", "Baking": "baking soda", "
 assert abs(OWN["Epsom"] - DH["Epsom"]) < 2 * U_OWN["Epsom"] < DH["Epsom"] - DH_FAR["Epsom"]
 
 
-@figure("p2-04-lab-enthalpy-compare", size=(WIDE, 2.9), aspect="auto", kind="graph",
+@figure("p2-04-lab-enthalpy-compare", size=(WIDE, 2.5), aspect="auto", kind="graph",
         alt="The enthalpy of dissolving from the simulated cup against the value from the table, in kilojoules for each mole. Five "
             "filled points with error bars lie on or near the line of equal values: dry soda at minus 28, table salt at 3, Epsom "
             "salt at 17, baking soda at 18 and soda crystals at 67. An open circle for Epsom salt with much water lies at 12, "

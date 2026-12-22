@@ -10,12 +10,6 @@ Do substances dissolve because they give out heat? You take four white powders f
 
 Write your prediction before you start. The cup with ______ gets warmer, and the cup with ______ gets colder, because ______.
 
-**On the table.** @fig:why-lab-setup has everything. Two light paper cups, one inside the other, hold the water. The scale shows 0.01 g and the thermometer 0.1 °C.
-
-::: figure fig:why-lab-setup {fig=p2-04-lab-setup width=1}
-Everything for the lab, on one scale. The powders and the jug of water stand on the table for an hour before you start, so that all of them have the temperature of the room.
-:::
-
 ::: lab lab:why-four-salts (Four salts in water) {kind=home kit=kitchen,pharmacy,measuring materials="salt 15 g, baking-soda 9 g, washing-soda 15 g 10 %, epsom-salt 15 g, water, gloves 2 pieces, safety-glasses 1 piece"}
 
 You dissolve one powder at a time in 50 g of water and read the thermometer. Each powder gets three runs, so there are twelve in all.
@@ -33,6 +27,8 @@ You dissolve one powder at a time in 50 g of water and read the thermometer. Eac
 
 :::
 
+**On the table.** @fig:why-lab-setup has everything. Two light paper cups, one inside the other, hold the water. The scale shows 0.01 g and the thermometer 0.1 °C.
+
 **One run.**
 
 1. Weigh 50.0 g of water from the jug into the inner cup.
@@ -43,8 +39,12 @@ You dissolve one powder at a time in 50 g of water and read the thermometer. Eac
 6. Look at the bottom. If powder is left, write that down too.
 7. Rinse the cup and the spoon and dry them.
 
+::: figure fig:why-lab-setup {fig=p2-04-lab-setup width=1}
+Everything for the lab, on one scale. The powders and the jug of water stand on the table for an hour before you start, so that all of them have the temperature of the room.
+:::
+
 | Powder | Mass, g | Start and farthest, °C, simulated | Mean change, K | Your mean change, K |
-| --- | --- | --- | --- | --- |
+| ------- | --- | ------------ | ---- | ---- |
 | Table salt, $\ce{NaCl}$ | 5.00 | 21.8 to 20.6; 21.7 to 20.5; 22.6 to 21.2 | −1.3 | |
 | Epsom salt, $\ce{MgSO4.7H2O}$ | 5.00 | 21.6 to 20.3; 21.7 to 20.3; 22.6 to 21.0 | −1.4 | |
 | Baking soda, $\ce{NaHCO3}$ | 3.00 | 22.4 to 19.7; 22.1 to 19.3; 22.6 to 19.8 | −2.8 | |
@@ -80,7 +80,7 @@ The change of the temperature in three runs for each powder. **Simulated.** Put 
 3. **The least entropy.** Divide each $\Delta H$ by 298 K. By @eq:why-lab-bound, $\Delta S$ is larger than the result.
 
 | Powder | $\Delta H$ of the simulated set, kJ/mol | $\Delta H$ from the table, kJ/mol | $\Delta S$ is more than, J/(mol K) | Your $\Delta H$, kJ/mol |
-| --- | --- | --- | --- | --- |
+| ----- | --- | --- | --- | --- |
 | Table salt | 3.6 ± 0.2 | 3.3 | 12 | |
 | Epsom salt | 17.3 ± 1.0 | 17.0 | 58 | |
 | Baking soda | 18.3 ± 0.5 | 18.5 | 61 | |
@@ -101,7 +101,7 @@ The enthalpy from the cup against the one from the table. On the line the two ag
 
 **The dry soda.** The table gives $\Delta S^\circ = 2 \times 59.0 - 56.9 - 134.98 = -73.9$ J/(mol K). A crystal goes to pieces, its ions swim in all directions, and the entropy goes *down*. Small ions with much charge hold the water around them in place, and this costs more ways than the ions win. The soda dissolves because its heat gives the room more entropy than the solution loses. A person who thinks of entropy as a mess gets the sign wrong here.
 
-**The Epsom salt.** With the values of the table, $\Delta G^\circ$ is $+12.3$ kJ/mol. That is above zero, and still the salt dissolves in front of you. Remember the small circle. It stands for a solution with 1 mol/L of each ion, computed as if the ions did not feel each other. In your cup there is less salt than that, and the ions do feel each other. Both make $\Delta G$ smaller than $\Delta G^\circ$. Chapter 5 shows how to count the first of the two.
+**The Epsom salt.** With the values of the table, $\Delta G^\circ$ is about $+12$ kJ/mol. That is above zero, and still the salt dissolves in front of you. Remember the small circle. It stands for a solution with 1 mol/L of each ion, computed as if the ions did not feel each other. In your cup there is less salt than that, and the ions do feel each other. Both make $\Delta G$ smaller than $\Delta G^\circ$. Chapter 5 shows how to count the first of the two.
 
 ## It did not work?
 
