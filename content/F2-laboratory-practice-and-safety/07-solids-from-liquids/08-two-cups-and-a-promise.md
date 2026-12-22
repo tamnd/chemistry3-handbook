@@ -20,17 +20,17 @@ Write down your guess before you start: after a week I find ______ g of sugar an
 | Where does it go when I am finished? | into the sink with a lot of water |
 | What would make me stop? | a small child at the table, or water that is too hot for the hand |
 
-::: lab lab:cry-sugar-and-epsom (Two cups and a promise) {kind=home kit=kitchen,pharmacy,measuring materials="warm-water 500 mL, sugar 100 g, epsom-salt 100 g, measuring-jug 1 piece, thermometer 1 piece, pocket-scale 1 piece, coffee-filter 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:cry-sugar-and-epsom (Two cups and a promise) {kind=home kit=kitchen,pharmacy,measuring materials="water, warm-water 500 mL, sugar 100 g, epsom-salt 100 g, measuring-jug 1 piece, thermometer 1 piece, pocket-scale 1 piece, coffee-filter 2 pieces, safety-glasses 2 pieces"}
 
 You make two solutions that hold more than they can keep, wait, and weigh what falls out. The start takes an hour. The Epsom salt needs a day and the sugar a week, and both need some days more to dry. @fig:cry-lab-cups has the four pictures.
 
 ::: safety
 
-- **The water:** it comes from the warm tap and is never hotter than 50 °C, because hotter water burns the skin. Look at the thermometer before you pour, and add cold water if you have to. No stove, no kettle and no microwave: hot syrup sticks to the skin and burns deep.
-- **Wear:** safety glasses, each person at the table, because drops jump when you stir. If a drop gets into an eye, rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **The water:** it comes from the warm tap and is never hotter than 50 °C, because hotter water burns the skin. Look at the thermometer before you pour, and add cold water if you have to. No stove, no kettle and no microwave: hot syrup sticks to the skin and goes on burning.
+- **Wear:** safety glasses, each person at the table, because drops jump when you stir. In an eye: rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **Not for food:** the crystals look like sweets, and Epsom salt is a medicine. Nobody tastes either of them. Write "lab, not food" on both cups. For a week they stand on a high shelf where no child and no pet gets to them.
-- **The thermometer:** take one without mercury.
-- **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once and go to a hospital, and do not make the child vomit. A scale with a plug does not stand near the water.
+- **The thermometer:** take a thermometer without mercury. If it has a display, there can be a button battery in it too.
+- **The battery:** a pocket scale can have a button battery in it. A battery that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale and the thermometer go where no small child can reach them. If a child has swallowed one, call the emergency number at once and go to a hospital, and do not make the child vomit. A scale with a plug does not stand near the water.
 - **The table:** cups and bowl of plastic and no glass. Wipe up each spill with a wet cloth at once, because syrup on the floor is slippery.
 - **Never close a cup.** A saucer lies loose on it.
 - **Throw away:** crystals and solutions go into the sink with a lot of water, the cups and the filters into the bin.
@@ -46,7 +46,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 | Two clear plastic cups, two spoons | the cups are equal and hold 200 mL |
 | Two saucers of plastic | they cover the cups and lie loose |
 | Sugar, and Epsom salt from the pharmacy | white and dry; on the packet stands magnesium sulfate with seven waters, or heptahydrate |
-| Measuring jug, thermometer without mercury | |
+| Measuring jug, thermometer | the thermometer shows 0 °C to 60 °C and is of the kind that the safety box names |
 | Plastic bowl | both cups stand in it side by side |
 | Two coffee filters, pen | |
 
@@ -82,7 +82,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 
 ## The analysis
 
-1. **What the room promises.** The law wants the temperature at the end, and that is the temperature of your room.
+1. **What the room promises.** The temperature of the law is the one at the end, and here this is the temperature of your room.
 
 | Room, °C | 18 | 20 | 22 | 25 |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 
 2. **The water that left.** Add two masses: what the cup lost while it stood (step 6), and what the wet crystals lost while they dried (step 8). The film on the wet crystals was solution too, and its solid dried onto them.
 3. **The corrected promise.** For each gram of this water add 2.0 g of sugar or 1.2 g of Epsom salt.
-4. **Compare** it with your dry crystals, and find your two points in @fig:cry-lab-promise.
+4. Compare it with your dry crystals, and find your two points in @fig:cry-lab-promise.
 
 | Example, 20 °C | Sugar | Epsom salt | Yours, sugar | Yours, Epsom salt |
 | --- | --- | --- | --- | --- |

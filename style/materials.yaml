@@ -406,6 +406,15 @@ pocket-scale:
   buy: {en: "a shop for electronic or kitchen things", vi: "cửa hàng đồ điện tử hoặc đồ nhà bếp"}
   disposal: {en: "keep it for the next lab; its batteries go to the collection of old batteries", vi: "giữ lại cho lần sau; pin cũ đem đến điểm thu gom pin"}
   note: "It can have a button battery, which does severe damage within two hours when it sticks in the throat of a child. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. Each lab with a pocket scale says both, with the reason. It runs on a battery and never on a cable, because water is near."
+thermometer:
+  name: {en: "thermometer without mercury", vi: "nhiệt kế không có thủy ngân"}
+  words: {en: ["thermometer without mercury"], vi: ["nhiệt kế không có thủy ngân"]}
+  kit: measuring
+  limits:
+    high: {amount: 1 piece}
+  buy: {en: "a shop for kitchen things", vi: "cửa hàng đồ dùng nhà bếp"}
+  disposal: {en: "wash it with soap and keep it; an old battery goes to the collection of old batteries", vi: "rửa bằng xà phòng rồi giữ lại; pin cũ đem đến điểm thu gom pin"}
+  note: "One with a display or with a coloured liquid, and never one with mercury, because its vapour is a poison and a broken one needs help from outside. It shows 0 °C to 60 °C or more. With a display it can have a button battery: the lid of the battery stays closed and it lies where no small child can reach it, as with the pocket scale."
 
 # The light kit: high and up
 
