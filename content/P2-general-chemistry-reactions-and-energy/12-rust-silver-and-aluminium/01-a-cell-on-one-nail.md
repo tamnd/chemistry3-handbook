@@ -44,7 +44,7 @@ How long does the way take? A molecule that wanders needs a time of about $h^2/2
 
 A drop is thin at the rim and thick in the middle. @fig:cor-oxygen-in-drop shows what follows. We computed it for a drop 8 mm wide, and we supposed that the iron uses all the oxygen that arrives. The lines of equal oxygen come together at the rim. A place at nine tenths of the way out gets 5.3 times as much oxygen as the middle.
 
-::: figure fig:cor-oxygen-in-drop {fig=p2-12-oxygen-in-drop width=1}
+::: figure fig:cor-oxygen-in-drop {fig=p2-12-oxygen-in-drop width=1 interactive=oxygen-under-drop}
 Above: oxygen in a drop on iron, as a part of the oxygen at its surface. Below: the oxygen that reaches each place on the metal. Computed for a long drop with a round section, 8 mm wide and 1.7 mm high, with water at rest. The height and the width have the same scale.
 :::
 

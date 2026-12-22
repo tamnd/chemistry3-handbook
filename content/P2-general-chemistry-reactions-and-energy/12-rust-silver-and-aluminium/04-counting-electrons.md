@@ -54,7 +54,7 @@ Silver needs one, so there are twice as many atoms, and each of them is heavier.
 
 @fig:cor-mass-against-charge shows the same count for any charge up to 1000 C, and for a third metal.
 
-::: figure fig:cor-mass-against-charge {fig=p2-12-mass-against-charge width=0.85}
+::: figure fig:cor-mass-against-charge {fig=p2-12-mass-against-charge width=0.85 interactive=amperes-to-grams}
 The mass of three metals against the charge. The two points are those of @ex:cor-copper. The slope is $M/(zF)$.
 :::
 
