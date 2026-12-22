@@ -8,7 +8,9 @@ title: Drops on a coin
 
 How many drops of water fit on a coin before it runs over? Most people guess too few. Then somebody takes another liquid, counts more drops, and says that this liquid holds itself together better. Is that right? In this lab you find out why the number of drops is a bad judge, and how a scale makes a good one of it.
 
-You have three liquids: water, vegetable oil and rubbing alcohol. Write your prediction before you start. The liquid with the highest dome will be ______, because its molecules ______. The liquid with the smallest drops will be ______.
+You have three liquids: water, vegetable oil and rubbing alcohol. Rubbing alcohol is a poison when it is swallowed, and its vapour burns. So the bottle stays closed until you have read the safety box, and then an adult opens it.
+
+Write your prediction before you start. The liquid with the highest dome will be ______, because its molecules ______. The liquid with the smallest drops will be ______.
 
 ::: example ex:sti-heaviest-drop (How heavy can a drop be?)
 A drop that hangs from a tip has a neck. All around the neck the surface pulls at the drop, and by @def:sti-surface-tension each metre of the edge pulls with the force $\gamma$, the surface tension. For a tip with the radius $r$ the edge is $2\pi r$ long. The drop hangs as long as its weight is not larger than this pull:
@@ -31,6 +33,7 @@ You work with an adult. One of you lets the drops fall, and the other one counts
 
 ::: safety {ghs=GHS02,GHS07}
 
+- **No small children.** Do the lab where no child under six years is in the room, and nobody leaves the cups alone while you work.
 - **No flame and no spark in the room, and the window open.** The vapour of rubbing alcohol burns, and the liquid too. That is what the flame (GHS02) on the bottle says. No candle, no gas stove, no cigarette, and nothing is heated.
 - **The adult pours the rubbing alcohol,** at most 10 mL in all, and closes the bottle at once. Keep a lid on the cup between the runs. The vapour can make you sleepy, so do not put your face over the cup.
 - **Wear:** safety glasses for everybody at the table, the adult too, from the first pouring to the last rinse. Rubbing alcohol stings in the eye (GHS07).
@@ -38,6 +41,7 @@ You work with an adult. One of you lets the drops fall, and the other one counts
 - **No needle.** Take new plastic syringes that never had one.
 - **Coins:** a small child can choke on a coin. Count them before and after, and nobody puts one into the mouth.
 - **Mix nothing.** Each liquid has its own cup, its own syringe and its own coin. No cleaning product goes into the rubbing alcohol.
+- **After the lab** the adult puts the closed bottle where no child can reach it, away from heat and flames.
 - **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Oil on the floor is slippery.** Wipe it up at once.
 - **Throw away:** the rubbing alcohol and the water go down the sink with much water. Wipe up the oil with paper, and put it into the waste bin, not into the sink. Rinse paper that is wet with rubbing alcohol under the tap before it goes into the bin.
@@ -55,19 +59,19 @@ You work with an adult. One of you lets the drops fall, and the other one counts
 - Paper to wipe with.
 
 ::: figure fig:sti-drops-on-a-coin {fig=p1-14-drops-on-a-coin width=1}
-(a) The coin lies in a lid, so that nothing runs onto the table. The syringe stands upright, one centimetre above the coin. (b) Two domes on a coin 24 mm wide, to scale and seen from the side. Both curves are computed, one for water with an upright edge, and one for a liquid that creeps.
+(a) The coin lies in a lid, so that nothing runs onto the table. The syringe stands upright with the tip down, one centimetre above the coin. (b) Two domes on a coin 24 mm wide, to scale and seen from the side. Both curves are computed, one for water with an upright edge, and one for a liquid that creeps.
 :::
 
 **The mass of a drop.**
 
 1. Put the empty lid on the scale and set it to zero.
-2. Fill the syringe with water. Hold it upright, and let 20 drops fall into the lid, slowly, about one in a second. Each drop must fall by its own weight. Do not shake it off.
+2. Fill the syringe with water. Hold it upright with the tip down, and let 20 drops fall into the lid, slowly, about one in a second. Each drop must fall by its own weight. Do not shake it off.
 3. Write down the mass of the 20 drops, and divide by 20.
 4. Do the same with the oil and with the rubbing alcohol. Here be quick, for the rubbing alcohol dries up while you count.
 
 **The coin.**
 
-1. Lay the coin flat into a dry lid. Hold the syringe upright, one centimetre above the middle of the coin.
+1. Lay the coin flat into a dry lid. Hold the syringe upright with the tip down, one centimetre above the middle of the coin.
 2. Let the drops fall one by one and count. Look from the side. Stop when the liquid runs over the edge for the first time. The drop that did it does not count.
 3. Write down the number. Dry the coin and the lid.
 4. Do this five times with each liquid, first water, then rubbing alcohol, and the oil at the end. Always use the coin and the syringe that belong to the liquid.
