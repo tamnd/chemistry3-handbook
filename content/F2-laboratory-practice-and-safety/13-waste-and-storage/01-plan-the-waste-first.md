@@ -83,7 +83,7 @@ Three flasks were emptied, and in each 0.5 mL of a dirty solution stay on the wa
 
 **Two rinses of 5 mL.** The waste is $3 \times 2 \times \qty{5}{mL} = \qty{30}{mL}$. The share that stays is $(0.5/5.5)^2 = 0.0083$, so 0.8 percent. Half the waste, and the flask is three times cleaner.
 
-**The second rinse goes on.** The second rinse of a flask is almost clean. It can be the first rinse of the next one. Now the first flask needs 10 mL and each of the other two only 5 mL of fresh acetone: 20 mL. In the third flask 0.9 percent of the dirt stay, hardly more than before.
+**The second rinse goes on.** The second rinse of a flask is almost clean. It can be the first rinse of the next one. Now the first flask needs 10 mL and each of the other two only 5 mL of fresh acetone: 20 mL. In the third flask 0.9 percent of the dirt stays, hardly more than before.
 :::
 
 The rule behind it is that of F2, Chapter 5: several small rinses clean better than one large one. There it saved salt. Here it saves two thirds of the acetone. @fig:was-less puts a fourth way beside the three.

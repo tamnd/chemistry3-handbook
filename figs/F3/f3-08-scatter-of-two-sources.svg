@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.67pt" height="111.34pt" viewBox="0 0 179.67 111.34">
 <!-- figure f3-08-scatter-of-two-sources from figs/F3/f3-08-scatter-of-two-sources.py, function scatter_of_two_sources; fig:two-scatter-of-two-sources -->
-<metadata id="m3-figure">{"name": "f3-08-scatter-of-two-sources", "source": "figs/F3/f3-08-scatter-of-two-sources.py", "function": "scatter_of_two_sources", "labels": ["fig:two-scatter-of-two-sources"], "sha256": "cda89defeef8b7642bf7e9b2e4a560b4589dcc562ec0aa4340f993c53d5e7ee5", "kind": "graph", "alt": "Three bars. The standard deviation of the four fillings from nitric oxide is 1.8 milligrams, that of the four fillings from two other compounds is 0.4 milligrams, and that of the seven fillings from air is 0.14 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-scatter-of-two-sources", "source": "figs/F3/f3-08-scatter-of-two-sources.py", "function": "scatter_of_two_sources", "labels": ["fig:two-scatter-of-two-sources"], "sha256": "f62917b4dffdbc2aab841f735c0329eb51e06e2eb5579e6ab0beb6f09f7cde28", "kind": "graph", "alt": "Three bars. The standard deviation of the four fillings from nitric oxide is 1.8 milligrams, that of the four fillings from two other compounds is 0.4 milligrams, and that of the seven fillings from air is 0.14 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

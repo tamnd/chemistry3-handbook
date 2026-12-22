@@ -15,7 +15,7 @@ LARGE = [sum(_RNG.random() < 0.5 for _ in range(100)) for _ in range(10)]
 
 @figure("f1-11-small-samples", size=(FULL, 2.3), aspect="auto", panels=2, share=False, kind="graph",
         alt=f"Two graphs with one dot for each of ten groups. Left, 10 coins each: the heads are {', '.join(map(str, SMALL))} of 10, far above and far below one half. "
-            f"Right, 100 coins each: {', '.join(map(str, LARGE))} of 100, all close to one half.")
+            f"Right, 100 coins each: {', '.join(map(str, LARGE))} of 100, all but one within 0.09 of one half.")
 def small_samples(a, b):
     assert sum(abs(k - 5) >= 2 for k in SMALL) >= 2 and all(35 <= k <= 65 for k in LARGE)
     for c, n, counts, color in ((a, 10, SMALL, HEAVY), (b, 100, LARGE, LIGHT)):

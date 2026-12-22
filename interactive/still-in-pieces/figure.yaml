@@ -1,0 +1,54 @@
+# F2, chapter 8. A still goes up from below in six steps, and the table under the bath can go down at each of them. The sizes are
+# centimetres of a flask of 250 mL, as in the still picture figs/F2/f2-08-still-in-pieces.py. The bath is 3.1 cm deep at the flask.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: down
+    label: {en: "The table goes down (cm)", vi: "Hạ bàn nâng xuống (cm)"}
+    min: 0
+    max: 6
+    step: 0.5
+    start: 0
+readout:
+  - key: gap
+    label: {en: "Air between the flask and the liquid of the bath", vi: "Khoảng không giữa bình cầu và chất lỏng trong bể"}
+    unit: "cm"
+    digits: 1
+say:
+  s1:
+    en: "1. The flask hangs in the first clamp at the height that it is going to keep. Nothing stands under it yet."
+    vi: "1. Bình cầu được kẹp chặt ở đúng độ cao sẽ dùng. Bên dưới chưa có gì."
+  s2:
+    en: "2. The bath comes up from below on a small table. So it can go down again at any moment."
+    vi: "2. Bể đun được nâng từ dưới lên bằng bàn nâng. Nhờ vậy lúc nào cũng hạ xuống được."
+  s3:
+    en: "3. The still head sits on the flask. The bulb of the thermometer is at the height of the side arm."
+    vi: "3. Lắp đầu nối lên bình cầu. Bầu nhiệt kế nằm ngang với nhánh bên."
+  s4:
+    en: "4. The condenser joins the head. The second clamp only stops it from sliding."
+    vi: "4. Nối ống sinh hàn vào đầu nối. Kẹp thứ hai chỉ giữ cho ống khỏi trượt."
+  s5:
+    en: "5. The receiver stands under the open end. Look along the whole way of the vapour: it ends in the open air."
+    vi: "5. Đặt bình hứng dưới đầu hở. Nhìn dọc cả đường hơi đi: cuối đường thông với không khí."
+  s6:
+    en: "6. First the cooling water runs, in at the low end and out at the high end. The heat comes last."
+    vi: "6. Cho nước làm lạnh chảy trước, vào ở đầu thấp và ra ở đầu cao. Sau cùng mới đun."
+  touch:
+    en: "The table is on its way down, but the flask still stands in the liquid of the bath. This is not low enough."
+    vi: "Bàn nâng đang hạ, nhưng bình cầu vẫn còn ngập trong bể đun. Chưa đủ thấp."
+  free:
+    en: "The flask hangs in the air, and everything above it stays where it was. A hand can do this in seconds when the water stops."
+    vi: "Bình cầu treo giữa không khí, mọi thứ phía trên vẫn ở nguyên chỗ. Khi mất nước làm lạnh, chỉ vài giây là hạ xong."
+checks:
+  - in: {step: 1, down: 0}
+    out: {gap: 0, say: s1}
+  - in: {step: 6, down: 0}
+    out: {gap: 0, say: s6}
+  - in: {step: 5, down: 2}
+    out: {gap: 0, say: touch}
+  - in: {step: 6, down: 5}
+    out: {gap: 1.9, say: free}

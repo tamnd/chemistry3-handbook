@@ -13,7 +13,7 @@ The page itself is `photos/student-page-1886.jpg`, cut and made smaller. So ther
 
 ## Uncertainty
 
-- The hand is quick, in pencil. The reading is that of this book, and no second person has compared it with the page yet. "Obs." and "Infer" are short for observe and for draw a conclusion.
+- The hand is quick, in pencil. The reading is that of this book. In the review of the chapter the page was read a second time from the photograph, without the list, and the ten lines agreed. "Obs." and "Infer" are short for observe and for draw a conclusion.
 - The points between the sentences are ours in some places, and so is the cut into ten lines.
 - We saw the pages 68, 85, 88 and 95 and not the whole book. The page before this one has the start of the first and of the fifth line, and we did not see it.
 - Another reader can sort line 7 or line 10 in another way. The lab says so.

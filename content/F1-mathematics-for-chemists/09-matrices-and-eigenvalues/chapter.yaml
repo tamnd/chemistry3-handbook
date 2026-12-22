@@ -1,6 +1,6 @@
 title: Matrices and Eigenvalues
 budget: 50
-concepts: []
-figures: [f1-09-two-tones, f1-09-two-flasks, f1-09-machine, f1-09-unit-square, f1-09-table-times-table, f1-09-order-counts]
+concepts: [eigenvalue, eigenvector]
+figures: [f1-09-two-tones, f1-09-two-flasks, f1-09-machine, f1-09-unit-square, f1-09-table-times-table, f1-09-order-counts, f1-09-walk, f1-09-check-by-hand, f1-09-arrows-that-stay, f1-09-split, f1-09-determinant-zero, f1-09-quadratic, f1-09-how-many]
 data: []
 sources: [nistco2vib2026, nistgeometry2022, hudson1917, hudson1917a]

@@ -110,14 +110,14 @@
     en: partial derivative
   forms:
     en: [partial derivatives]
-  home: F1/06-many-variables
+  home: F1/06-many-variables/01-a-surface-and-its-cuts
   prerequisites: [derivative]
 - id: exact-differential
   term:
     en: exact differential
   forms:
     en: [exact differentials]
-  home: F1/06-many-variables
+  home: F1/06-many-variables/03-state-or-path
   prerequisites: [partial-derivative]
 - id: differential-equation
   term:
@@ -186,14 +186,14 @@
     en: complex number
   forms:
     en: [complex numbers]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/02-a-number-that-turns
   prerequisites: []
 - id: superposition
   term:
     en: superposition
   forms:
     en: [superpositions]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/01-a-tone
   prerequisites: []
 - id: fourier-transform
   term:
@@ -201,7 +201,7 @@
     vi: biến đổi Fourier
   forms:
     en: [Fourier transforms]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/04-from-hum-to-spectrum
   prerequisites: [complex-number, superposition, integral]
 - id: binomial-distribution
   term:
@@ -733,12 +733,12 @@
 - id: propagation-of-uncertainty
   term:
     en: propagation of uncertainty
-  home: F3/06-combining
+  home: F3/06-combining/03-any-formula-by-one-step
   prerequisites: [uncertainty-budget]
 - id: correlated-uncertainties
   term:
     en: correlated uncertainties
-  home: F3/06-combining
+  home: F3/06-combining/04-when-two-inputs-share-a-cause
   prerequisites: [propagation-of-uncertainty]
 - id: coverage-factor
   term:
@@ -831,7 +831,7 @@
   term:
     en: reproducibility
     vi: độ tái lập
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/03-two-numbers-for-a-method
   prerequisites: [repeatability]
 - id: interlaboratory-trial
   term:
@@ -839,7 +839,7 @@
     vi: thí nghiệm liên phòng
   forms:
     en: [interlaboratory trials]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/01-one-tablet-many-answers
   prerequisites: [reproducibility]
 - id: reference-material
   term:
@@ -847,14 +847,14 @@
     vi: mẫu chuẩn
   forms:
     en: [reference materials]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/06-a-sample-that-knows-itself
   prerequisites: [bias]
 - id: weighted-mean
   term:
     en: weighted mean
   forms:
     en: [weighted means]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/05-one-value-from-many
   prerequisites: [standard-uncertainty]
 - id: standard-atomic-weight
   term:
