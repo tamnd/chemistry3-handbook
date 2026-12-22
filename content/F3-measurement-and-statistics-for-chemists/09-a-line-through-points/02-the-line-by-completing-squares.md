@@ -76,7 +76,7 @@ The picture shows who has a say. The last point is 75 units out and brings more 
 
 Put $x = \bar{x}$ into @eq:fit-slope, and $y = \bar{y}$ comes out. So the best line goes through the point $(\bar{x}, \bar{y})$ for every set of points. This point works like the pin of a balance. @fig:fit-through-the-mean-point shows two experiments with it.
 
-::: figure fig:fit-through-the-mean-point {fig=f3-09-through-the-mean-point width=1}
+::: figure fig:fit-through-the-mean-point {fig=f3-09-through-the-mean-point width=1 interactive=far-point-pulls}
 One point goes up by 40 s. Left: it is the point near the middle, and the line goes up by 8 s with nearly the old slope. Right: it is the last point, and the line goes up by 8 s in its middle and also turns, from the slope 1.44 to 1.75. The cross is the mean point of the new set. Dashed: the old line.
 :::
 
@@ -90,7 +90,7 @@ For five points a pencil is enough. For fifty it is not, and a spreadsheet does 
 
 Give it the numbers of the table as they are, 41.667 mg and 45.84 s and so on, and the machine finds
 $$ B = 1.448\ \mathrm{s/mg}, \qquad A = -7.7\ \mathrm{s}. $$
-By hand, with rounded numbers, we had 1.444 and $-7.3$. The two differ by 0.3 percent in the slope. Was it wrong to round? That depends on how well the points know the slope in the first place. If it is known to 5 percent, then 0.3 percent is nothing.
+By hand, with rounded numbers, we had 1.444 and $-7.3$. The two differ by 0.3 percent in the slope. Was it wrong to round? That depends on how well five points know a slope. If they know it to 5 percent, then 0.3 percent is nothing.
 
 ::: check chk:the-line-by-completing-squares
 1. Find the best line through (0, 1), (1, 2), (2, 6) and (3, 7) by hand.

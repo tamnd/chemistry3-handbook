@@ -1,0 +1,38 @@
+# F3, chapter 9. The line of the silver electrode is laid flat, and what is left is enlarged. Seventeen standard potentials
+# of the silver/silver chloride electrode from 0 to 95 degrees Celsius (Bates and Bower 1954, Table 1, data/P2/bates-bower-1954).
+# The still picture is figs/F3/f3-09-line-to-residual.py.
+inputs:
+  - key: step
+    label: {en: "From the points to what the line leaves", vi: "Từ các điểm đến phần đường thẳng để lại"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: tall
+    label: {en: "Height of the picture", vi: "Chiều cao của hình"}
+    unit: "mV"
+    digits: 0
+say:
+  line:
+    en: "Seventeen voltages and their best line. It looks perfect."
+    vi: "Mười bảy điện thế và đường thẳng tốt nhất. Trông thật hoàn hảo."
+  flat:
+    en: "The line is being laid flat. The points come with it."
+    vi: "Đường thẳng đang được đặt nằm ngang. Các điểm đi theo nó."
+  zoom:
+    en: "The line lies flat, and the picture is enlarged. A bow appears."
+    vi: "Đường thẳng đã nằm ngang và hình được phóng to. Một vòng cung hiện ra."
+  bow:
+    en: "The largest residual is 3.8 mV. The voltages are known a hundred times better than that."
+    vi: "Phần dư lớn nhất là 3,8 mV. Các điện thế được biết chính xác hơn thế khoảng một trăm lần."
+# By hand: the picture is 90 mV tall until the line is flat at step 4, and then 90, 60, 40, 27, 18, 12 and 10 mV.
+checks:
+  - in: {step: 0}
+    out: {tall: 90, say: line}
+  - in: {step: 4}
+    out: {tall: 90, say: flat}
+  - in: {step: 7}
+    out: {tall: 27, say: zoom}
+  - in: {step: 10}
+    out: {tall: 10, say: bow}
