@@ -24,13 +24,13 @@ $$ V = \qty{24.81}{mL} - \qty{1.36}{mL} = \qty{23.45}{mL}. $$
 Say that each reading is typically wrong by 0.02 mL, a fifth of a division. The two errors know nothing of each other, so their squares add: $\sqrt{0.02^2 + 0.02^2} = 0.028$, about 0.03 mL. That is 0.12 percent of 23.45 mL. If only 2 mL had run out, the same error would be 1.4 percent. So chemists plan a titration in such a way that a good part of the burette is used.
 :::
 
-And what if your eye is too high? In a burette the reading is then off by a certain amount, as you saw in @sec:the-curve-of-the-water. But it is off by the same amount at the start and at the end, if you stand in the same way both times. In the difference the error drops out, as @fig:wei-two-readings shows. The same is true for a scale that is printed a little too high or too low. Two readings by the same eye are better than one.
+And what if your eye is too high? In a burette the reading is then off by a certain amount, as you saw in @sec:the-curve-of-the-water. But it is off by the same amount at the start and at the end, if your eye is the same distance above the water both times. In the difference the error drops out, as @fig:wei-two-readings shows. The same is true for a scale that is printed a little too high or too low. Two readings by the same eye are better than one.
 
 ::: figure fig:wei-two-readings {fig=f2-04-two-readings width=1}
 The scale of the burette, laid on its side. An eye that is too high reads 0.12 mL too little, twice. The difference is the same.
 :::
 
-This works for errors that stay the same. If you stand at the start and kneel at the end, it does not work at all.
+This works for errors that stay the same. Your eye has to go down with the water. If you stand still while the water falls by 20 cm, the second error is much larger than the first, and the two do not cancel.
 
 ## Getting it ready {#sec:wei-burette-ready}
 
