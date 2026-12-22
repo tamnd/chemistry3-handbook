@@ -71,7 +71,7 @@
     en: derivative
   forms:
     en: [derivatives]
-  home: F1/04-slopes
+  home: F1/04-slopes/02-the-slope-at-a-point
   prerequisites: []
 - id: integral
   term:

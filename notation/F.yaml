@@ -352,6 +352,12 @@ symbols:
     local: true
   - latex: \alpha
     macro: ""
+    meaning: angle through which a solution turns polarized light
+    concept: ""
+    volume: F1/04-slopes
+    local: true
+  - latex: \alpha
+    macro: ""
     meaning: angle of a cell
     concept: ""
     volume: F1/08-vectors
