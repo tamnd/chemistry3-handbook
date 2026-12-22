@@ -1,1 +1,0 @@
-- Changed: The first aid rule of the clock lab, not to make a person throw up who swallowed iodine, now rests on the poisons monograph of the World Health Organization. The rule is the same.

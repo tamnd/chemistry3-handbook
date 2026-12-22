@@ -1,1 +1,0 @@
-- Removed: Eight working copies of Chapter 8 of P2 that came into the folder `tmp/` by mistake. The real files stay in their places.
