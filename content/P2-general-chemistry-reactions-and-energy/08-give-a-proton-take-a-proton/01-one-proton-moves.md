@@ -66,7 +66,7 @@ In water the same acid gives protons in every cup. So the proton does not drop o
 
 ## The arrows show electrons {#sec:pro-arrows}
 
-Water is a modest base. The hydroxide ion, $\ce{OH-}$, is a much better one: it has three lone pairs and a negative charge. Pour vinegar into a solution of washing soda or of drain cleaner, and you bring the two together. (Do not do this one at home. Drain cleaner blinds.)
+Water is a modest base. The hydroxide ion, $\ce{OH-}$, is a much better one: it has three lone pairs and a negative charge. There are a few of them in each solution of washing soda, and an ethanoic acid molecule that comes into this solution soon meets one.
 
 ::: reaction rxn:pro-ethanoic-hydroxide (Ethanoic acid and hydroxide)
 $$
