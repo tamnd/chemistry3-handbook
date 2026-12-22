@@ -18,7 +18,7 @@ You need two people, a kitchen scale with a step of 1 g, and about 30 minutes.
 
 ::: safety
 
-Read this first. The coins are the only danger here, and small children are in danger more than you.
+Read this first. The coins and the battery of the scale are the dangers here, and small children are in danger more than you.
 
 - **The coins:** a coin can stick in the throat of a small child. So do the lab where no child under six years is in the room, and nobody puts a coin into the mouth. Count the coins before and after the lab. All 20 must be there again, because a small child finds the one on the floor.
 - **The scale:** use one that runs on a battery. Small scales often have a button battery, and one that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
@@ -63,7 +63,7 @@ How good can the answer be? The scale rounds to 1 g, so each display has the unc
 
 In @eq:awt-lab-count the light mass counts with the part $1 - x$, and the heavy one with the part $x$, for these are their votes in the mean. The three displays were rounded separately, so the parts add as squares:
 $$ u(N_\text{h}) = \frac{10}{m_2 - m_1}\sqrt{u(\overline{m})^2 + (1-x)^2\,u(m_1)^2 + x^2\,u(m_2)^2}. $$ {#eq:awt-lab-uncertainty}
-With our coins this is 0.2 coins, for each of the three bags. So the nearest whole number is nearly always right.
+With our coins this is 0.2 coins, for each of the three bags. So the nearest whole number is nearly always right. With two kinds that are only a little more than 1 g apart, you will be one coin off in about one bag of nine.
 
 @fig:awt-lab-share-from-mean is a drawing of @eq:awt-lab-count, and you can use it in place of a calculator. Make one for your own coins.
 
