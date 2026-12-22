@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="136.25pt" viewBox="0 0 378.07 136.25">
 <!-- figure p1-09-three-views-flame from figs/P1/p1-09-three-views-flame.py, function three_views_flame; fig:bon-three-views-flame -->
-<metadata id="m3-figure">{"name": "p1-09-three-views-flame", "source": "figs/P1/p1-09-three-views-flame.py", "function": "three_views_flame", "labels": ["fig:bon-three-views-flame"], "sha256": "5dafbeb66f2dc7c3ecd7a9efa5689094e5fa03ac623797ccabf20f201efde0e7", "kind": "three-views", "alt": "Three views of a gas flame. What you see: a pot over a ring of blue flames. What the particles do: one methane and two oxygen molecules at the top, nine loose atoms in the middle, one carbon dioxide and two water molecules at the bottom. What the symbols say: the equation, the cost of 2660 kJ and the pay of 3463 kJ."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-three-views-flame", "source": "figs/P1/p1-09-three-views-flame.py", "function": "three_views_flame", "labels": ["fig:bon-three-views-flame"], "sha256": "12d466e4efa25ca5e5070b1de574ed0bf71811d102af4891dc2a2f1bcc8d5220", "kind": "three-views", "alt": "Three views of a gas flame. What you see: a pot over a ring of blue flames. What the particles do: one methane and two oxygen molecules at the top, nine loose atoms in the middle, one carbon dioxide and two water molecules at the bottom. What the symbols say: the equation, the cost of 2660 kJ and the pay of 3462 kJ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -347,7 +347,7 @@
 <use xlink:href="#glyph-0-26" x="316.48" y="79.938"/>
 <use xlink:href="#glyph-0-27" x="320.627" y="79.938"/>
 <use xlink:href="#glyph-0-22" x="324.773" y="79.938"/>
-<use xlink:href="#glyph-0-26" x="328.92" y="79.938"/>
+<use xlink:href="#glyph-0-21" x="328.92" y="79.938"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-24" x="335.296" y="79.938"/>

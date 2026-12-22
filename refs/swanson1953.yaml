@@ -1,0 +1,11 @@
+key: swanson1953
+type: report
+authors: [Howard E. Swanson, Ruth K. Fuyat]
+title: "Standard X-ray Diffraction Powder Patterns, Volume II"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Circular 539, volume II
+year: 1953
+doi: 10.6028/NBS.CIRC.539v2
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v2.pdf
+open: true
+note: Pages 41 to 43 have sodium chloride. The edge of the cell is 5.6402 angstroms at 26 degrees Celsius, so two neighbours are 282.0 pm apart.

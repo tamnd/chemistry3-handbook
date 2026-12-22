@@ -21,7 +21,7 @@ def flame(c, x, y, h):
 @figure("p1-09-three-views-flame", size=(FULL, 2.5), panels=3, kind="three-views",
         alt="Three views of a gas flame. What you see: a pot over a ring of blue flames. What the particles do: one methane "
             "and two oxygen molecules at the top, nine loose atoms in the middle, one carbon dioxide and two water "
-            "molecules at the bottom. What the symbols say: the equation, the cost of 2660 kJ and the pay of 3463 kJ.")
+            "molecules at the bottom. What the symbols say: the equation, the cost of 2660 kJ and the pay of 3462 kJ.")
 def three_views_flame(see, do, symbols):
     ch.three_views(see, do, symbols, height=10.4)
     ch.conserved(LEFT, RIGHT)

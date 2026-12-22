@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.82pt" height="200.41pt" viewBox="0 0 301.82 200.41">
 <!-- figure p1-09-length-and-depth from figs/P1/p1-09-length-and-depth.py, function length_and_depth; fig:bon-length-and-depth -->
-<metadata id="m3-figure">{"name": "p1-09-length-and-depth", "source": "figs/P1/p1-09-length-and-depth.py", "function": "length_and_depth", "labels": ["fig:bon-length-and-depth"], "sha256": "241da336b02873801ec9a7ef9797af570e8671f992b87d2039fddea2e7c02708", "kind": "graph", "alt": "A graph of the bond energy against the bond length for eleven molecules. From HF to HBr and HI the energy falls from 571 to 298 kJ/mol while the length grows from 92 to 161 pm. Chlorine, bromine and iodine fall in the same way, but fluorine lies far below the line of its family. Nitrogen is the highest, at 945."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-length-and-depth", "source": "figs/P1/p1-09-length-and-depth.py", "function": "length_and_depth", "labels": ["fig:bon-length-and-depth"], "sha256": "ed5bbb2d06c4b0d448d884038601f8628b0b2b9967f4f5fcd4ea70763ab127de", "kind": "graph", "alt": "A graph of the bond energy against the bond length for eleven molecules. From HF to HBr and HI the energy falls from 571 to 298 kJ/mol while the length grows from 92 to 161 pm. Chlorine, bromine and iodine fall in the same way, but fluorine lies far below the line of its family. Nitrogen is the highest, at 945."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

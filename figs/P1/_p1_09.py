@@ -10,7 +10,9 @@ import csv
 from pathlib import Path
 
 import numpy as np
+import yaml
 
+from chb.figlib import elements as el
 from chb.figlib import tint
 
 PULL, PUSH = "#1D4ED8", "#B3471B"      # a force to the other atom, a force away from it
@@ -80,13 +82,85 @@ def two_atoms(c, x, y, d, scale=0.012, force=0.0, r=53.0):
 
 
 # ------------------------------------------------------------------------------- the account of the bonds, section 9.2
-METHANE = -74.81                                       # kJ/mol, NBS Technical Note 270-3, page 107
-COST = {"4 C-H": 716.68 + 4 * ATOMS["H"] - METHANE, "2 O2": 4 * ATOMS["O"]}
-PAY = {"CO2": 716.68 + 2 * ATOMS["O"] + 393.51, "2 H2O": 2 * (2 * ATOMS["H"] + ATOMS["O"] + 241.826)}
-assert [round(v + 1e-9, 1) for v in (*COST.values(), *PAY.values())] == [1663.5, 996.7, 1608.6, 1854.0]
+# All heats of formation of the flame are from NBS Technical Note 270, so that P1 and P2 (Chapter 3) keep one ledger.
+_nbs = {k: v["dfH"] for k, v in yaml.safe_load((DATA.parents[1] / "thermo" / "nbs270.yaml").read_text(encoding="utf-8"))["species"].items()}
+COST = {"4 C-H": _nbs["C(g)"] + 4 * _nbs["H(g)"] - _nbs["CH4(g)"], "2 O2": 4 * _nbs["O(g)"]}
+PAY = {"CO2": _nbs["C(g)"] + 2 * _nbs["O(g)"] - _nbs["CO2(g)"],
+       "2 H2O": 2 * (2 * _nbs["H(g)"] + _nbs["O(g)"] - _nbs["H2O(g)"])}
 UP, DOWN = sum(COST.values()), sum(PAY.values())
-assert (round(UP, 1), round(DOWN, 1), round(DOWN - UP, 1)) == (2660.2, 3462.6, 802.4)
 
 
-__all__ = ["COPPER", "COST", "DOWN", "ENERGY", "LENGTH", "MARK", "PAY", "PULL", "PUSH", "SALT", "UP", "energy_at", "table",
-           "tint", "two_atoms"]
+def one(v):
+    """A number with one decimal, a half rounded up."""
+    return f"{v + 1e-6:.1f}"
+
+
+assert [one(v) for v in (*COST.values(), *PAY.values())] == ["1663.4", "996.7", "1608.5", "1853.9"]
+assert [one(v) for v in (UP, DOWN, DOWN - UP)] == ["2660.1", "3462.4", "802.3"]
+
+# ------------------------------------------------------------------------------------------ the crystal of salt, section 9.3
+EV = 96.485332                                         # kJ/mol for one electronvolt for each atom
+IONIZE_NA, GIVE_CL = 5.13907696, 3.6127                # eV: NIST Atomic Spectra Database, NIST Chemistry WebBook
+JUMP = (IONIZE_NA - GIVE_CL) * EV                      # kJ/mol, the price of the jump from Na to Cl
+COULOMB = 138935.46                                    # kJ/mol pm: two unit charges at a distance in pm, from CODATA 2022
+CELL = 564.02                                          # pm at 26 degrees: NBS Circular 539, volume II, page 43
+NEAR = CELL / 2                                        # from an ion of the crystal to its neighbour
+GAS_PAIR = 236.08                                      # pm, NaCl in the gas: NIST Chemistry WebBook
+assert one(JUMP) == "147.3" and round(COULOMB / JUMP) == 943 and one(COULOMB / GAS_PAIR) == "588.5"
+
+
+def shares(n):
+    """Pulls less pushes on the ion in the middle of a cube with 2n + 1 ions on each edge, in units of one pull of the
+    nearest neighbour. An ion on a face counts one half, on an edge one quarter, at a corner one eighth."""
+    k = np.arange(-n, n + 1)
+    x, y, z = np.meshgrid(k, k, k)
+    r = np.sqrt(x ** 2 + y ** 2 + z ** 2)
+    r[n, n, n] = np.inf
+    part = np.where(abs(k) == n, 0.5, 1.0)
+    weight = part[:, None, None] * part[None, :, None] * part[None, None, :]
+    return float(np.sum(np.where((x + y + z) % 2, 1, -1) * weight / r))
+
+
+def shells(reach):
+    """The same sum over whole ions, ball by ball: (radius in units of the nearest distance, the sum so far)."""
+    k = np.arange(-reach, reach + 1)
+    x, y, z = np.meshgrid(k, k, k)
+    r2, sign = (x ** 2 + y ** 2 + z ** 2).ravel(), np.where((x + y + z) % 2, 1, -1).ravel()
+    out, total = [], 0.0
+    for q in range(1, reach ** 2 + 1):
+        here = sign[r2 == q].sum()
+        if (r2 == q).any():
+            total += here / q ** 0.5
+            out.append((q ** 0.5, float(total)))
+    return out
+
+
+CUBES = {n: shares(n) for n in range(1, 11)}
+assert [round(CUBES[n], 4) for n in (1, 2, 3, 4, 10)] == [1.4560, 1.7518, 1.7470, 1.7477, 1.7476]
+assert round(1.7476 * COULOMB / NEAR) == 861
+# From the elements to the crystal, kJ for one mole of NaCl. Atoms: CODATA key values. NaCl(cr): NBS Technical Note 270.
+STEPS = {"free the Na": 107.5, "split the Cl2": ATOMS["Cl"], "ionize Na": IONIZE_NA * EV, "Cl takes it": -GIVE_CL * EV}
+STEPS["the ions meet"] = _nbs["NaCl(cr)"] - sum(STEPS.values())
+assert [one(abs(v)) for v in STEPS.values()] == ["107.5", "121.3", "495.8", "348.6", "787.2"]
+
+
+def cation(c, x, y, r=0.34, show="symbol", size="footnotesize"):
+    el.atom(c, (x, y), "Na", r=r, show=show, charge=1, size=size)
+
+
+def anion(c, x, y, r=0.52, show="symbol", size="footnotesize"):
+    el.atom(c, (x, y), "Cl", r=r, show=show, charge=-1, size=size)
+
+
+def block(c, x, y, w, h=None, turn=0.35):
+    """A block of salt with square corners that stands at (x, y), with its top and one side."""
+    h = w if h is None else h
+    dx, dy = turn * w, 0.25 * w
+    c.polygon([(x, y + h), (x + w, y + h), (x + w + dx, y + h + dy), (x + dx, y + h + dy)], fill=tint(SALT, 0.88), width=0.7)
+    c.polygon([(x + w, y), (x + w + dx, y + dy), (x + w + dx, y + h + dy), (x + w, y + h)], fill=tint(SALT, 0.45), width=0.7)
+    c.polygon([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], fill=tint(SALT, 0.7), width=0.7)
+
+
+__all__ = ["CELL", "COPPER", "COST", "COULOMB", "CUBES", "DOWN", "ENERGY", "GAS_PAIR", "GIVE_CL", "IONIZE_NA", "JUMP", "LENGTH",
+           "MARK", "NEAR", "PAY", "PULL", "PUSH", "SALT", "STEPS", "UP", "anion", "block", "cation", "energy_at", "one", "shells",
+           "table", "tint", "two_atoms"]
