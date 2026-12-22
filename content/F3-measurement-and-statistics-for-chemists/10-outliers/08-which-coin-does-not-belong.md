@@ -20,7 +20,7 @@ You weigh twenty coins of one kind, find the far ones and look for the cause. It
 
 Read this first. Nothing here is hot or poisonous, but three things on your table are dangerous for a child who swallows them.
 
-- **Who is there:** no small child and no pet is in the room. Clear the table before you let them in.
+- **Who is there:** no small child, none under six years, and no pet is in the room. A child under twelve works with an adult beside it. Clear the table before you let the small ones in.
 - **Wear:** nothing special. Nothing here can splash or jump into an eye, so the safety glasses can stay in the box.
 - **The coins:** a coin never goes into the mouth, because it can block the throat. Count the coins before the lab and after it, and write both numbers down. Nobody cuts, heats or scratches a coin.
 - **The magnet:** some coins have steel in them. A magnet and a piece of steel can pull at each other through the walls of the gut and hurt it badly [@poisoncontrolmagnets2026]. So take one large, weak magnet from the door of a fridge, never a small strong one, and never two. Count it with the coins.
