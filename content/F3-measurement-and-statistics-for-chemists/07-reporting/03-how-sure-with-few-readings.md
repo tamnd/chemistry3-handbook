@@ -6,7 +6,7 @@ At the beginning of the chapter a hundred chemists took two readings each, and e
 
 We let a computer play the hundred chemists. @fig:rep-hundred-intervals has their ranges side by side, all for the same true value. Count the coloured ones: 30 of the 100 miss it. Other games end with 25 or 36, and over thousands of them the average is 30. So 70 ranges hold the true value. The 95 is not even close.
 
-::: figure fig:rep-hundred-intervals {fig=f3-07-hundred-intervals width=1}
+::: figure fig:rep-hundred-intervals {fig=f3-07-hundred-intervals interactive=hundred-intervals width=1}
 A hundred chemists with two readings each. A bar is the range from two standard uncertainties below the mean to two above it. The line is the true value. The bars that miss it are coloured. The longest bars run out of the picture. The readings are simulated, from one bell, and we show a game with the average number of misses.
 :::
 
