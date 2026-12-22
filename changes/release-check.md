@@ -1,0 +1,1 @@
+- Fixed: The daily release can merge its own pull request, and the draft books are uploaded also when a workflow file changed during the build.

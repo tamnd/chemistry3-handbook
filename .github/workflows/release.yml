@@ -23,6 +23,7 @@ jobs:
     permissions:
       contents: write # the commit of the release and its tag
       pull-requests: write # the pull request that brings the commit to main
+      statuses: write # the result of CI on that commit
       actions: write # starts CI and Books: an event made with this token starts no workflow by itself
     env:
       GH_TOKEN: ${{ github.token }}
