@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.67pt" height="104.47pt" viewBox="0 0 223.67 104.47">
 <!-- figure f2-12-worked-well from figs/F2/f2-12-worked-well.py, function worked_well; fig:nbk-worked-well -->
-<metadata id="m3-figure">{"name": "f2-12-worked-well", "source": "figs/F2/f2-12-worked-well.py", "function": "worked_well", "labels": ["fig:nbk-worked-well"], "sha256": "1eff73d4b3d8ae1d2f879f745d5badf887540e78a5e7090acb13bf98b653b4f6", "kind": "drawing", "alt": "A page with seven lines by hand: Tuesday. Separated the mixture. Got the clips out. Added water, filtered it. Added the rest, warmed, worked well. Salt: 12.6."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-worked-well", "source": "figs/F2/f2-12-worked-well.py", "function": "worked_well", "labels": ["fig:nbk-worked-well"], "sha256": "d5ba3ba0b2192fee85caef8867adc66adabe0780d4c71a90d862a4afc2d8dbb0", "kind": "drawing", "alt": "A page with seven lines by hand: Tuesday. Separated the mixture. Got the clips out. Added water, filtered it. Added the rest, warmed, worked well. Salt: 12.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,7 +5,7 @@ chbFigure("page-builder", (function () {
     ["Date", "Ngày", "Tue 14 April 2026", "Thứ Ba 14/4/2026"],
     ["Aim", "Mục tiêu", "part sand, salt, clips", "tách cát, muối, kẹp"],
     ["Plan", "Dự định", "magnet, water, filter", "nam châm, nước, lọc"],
-    ["Risk", "Rủi ro", "glass; button battery", "thủy tinh; pin cúc áo"],
+    ["Risk", "Rủi ro", "magnet; button battery", "nam châm; pin cúc áo"],
     ["What I did", "Đã làm", "50 mL, 40 °C, stirred ...", "50 mL, 40 °C, khuấy ..."],
     ["What I saw", "Đã thấy", "cloudy, no salt seen", "đục, không thấy muối"],
     ["Numbers", "Số đo", "12.6 - 3.0 = 9.6 g", "12,6 - 3,0 = 9,6 g"],

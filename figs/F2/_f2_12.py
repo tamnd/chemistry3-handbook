@@ -27,7 +27,7 @@ assert (TOTAL, FOUND, round(TOTAL - FOUND, 1), round(100 * FOUND / TOTAL, 1)) ==
 
 POOR = ["Tuesday", "Separated the mixture.", "Got the clips out.", "Added water, filtered it.", "Added the rest, warmed,", "worked well.", "Salt: 12.6"]
 GOOD = [("date", "Tue 14 April 2026"), ("aim", "Aim: part sand, salt, clips; get all back"), ("plan", "Plan: magnet, water, filter, then dry"),
-        ("risk", "Risk: glass; button battery in the scale"), ("numbers", "In: sand 20.0, salt 10.0, clips 2.0 g"),
+        ("risk", "Risk: magnet, clips and button battery"), ("numbers", "In: sand 20.0, salt 10.0, clips 2.0 g"),
         ("did", "16:18  clips out, dry, with a magnet"), ("did", "16:25  50 mL tap water, 40 °C, stirred"), ("saw", "16:31  cloudy, sand below, no salt seen"),
         ("did", "16:34  coffee filter leaks; new one, 16:38"), ("did", "16:44  into a dish; two rinses, 15 mL each"), ("did", "16:52  dish and filter stand to dry"),
         ("saw", "Fri 17: dry, same numbers as Thu 16"), ("numbers", "sand  21.0 - 1.2 (filter) = 19.8 g"), ("numbers", "salt  12.6 - 3.0 (dish) = 9.6 g"),
