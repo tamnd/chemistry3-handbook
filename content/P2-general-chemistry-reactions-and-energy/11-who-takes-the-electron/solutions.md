@@ -228,3 +228,21 @@ The slope near 25 °C is −0.65 mV/K. This gives $\Delta S^\circ \approx -63$ J
 ::: hint exr:ele-entropy-from-volts
 Put $-zFE^\circ$ in the place of $\Delta G^\circ$ and divide by $-zF$. Take the slope from the two neighbours of 25 °C, and then from the outer pair. You get −0.653 and −0.646 mV/K. The difference between the two tells you how well you know the entropy, and it is about one percent. For the enthalpy use $\Delta H^\circ = \Delta G^\circ + T\Delta S^\circ$ with the voltage at 25 °C. For the last question compare your one percent with the uncertainty of 0.15 kJ/mol in @ex:ele-two-tables.
 :::
+
+## Questions of the two labs
+
+**@lab:ele-four-cups, two copper strips in one cup.** The meter should show zero. The two sides are the same, so the electrons have no reason to go one way. A real meter can show some millivolts, because no two surfaces are quite equal. The other questions of that lab are open, and no person has answered them at a table yet.
+
+**@lab:ele-bates-bower, three temperatures.** A line through the four thinnest acids gives these values.
+
+| | 0 °C | 25 °C | 60 °C |
+| --- | --- | --- | --- |
+| $\sqrt{m}$ on the axis, V | 0.23678 | 0.22263 | 0.19687 |
+| $\sqrt{m}/(1+\sqrt{m})$ on the axis, V | 0.23662 | 0.22245 | 0.19666 |
+| Bates and Bower, V | 0.23655 | 0.22234 | 0.19649 |
+
+The best value is the one at 0 °C, by a little. With the first axis you end 0.2, 0.3 and 0.4 mV too high, and with the second one 0.1, 0.1 and 0.2 mV. The curve is steeper in warm water, so the last step to the axis is larger there.
+
+**The misprint at 10 °C.** It is 0.42853 V at 0.02 mol/kg, and 0.42863 V fits. The voltage at 25 °C less the one at 10 °C is 3.21 mV at 0.01 mol/kg and −0.57 mV at 0.05. On a smooth way between them it should be close to 1.56 mV, and the printed value gives 1.66.
+
+**Without the thinnest acid.** A line through the next three, from 0.002 to 0.01 mol/kg, gives 0.2227 V with $\sqrt{m}$ and 0.2225 V with the bent axis. The value moves up by 0.1 mV or less. So the result does not hang on the one acid that is hardest to measure.

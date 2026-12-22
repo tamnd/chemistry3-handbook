@@ -71,6 +71,8 @@ Their theory also says how the line bends: put $\sqrt{m}/(1+\sqrt{m})$ on the ax
 
 ## Change one thing
 
+Our own answers stand at the end of the solutions of this chapter. Do your work first.
+
 - Do steps 3 and 5 at 0 °C, where the factor is 0.10840 V in place of 0.11832 V. The authors have 0.23655 V.
 - At 60 °C the factor is 0.13221 V, and the authors have 0.19649 V. Which of the three temperatures gives you the best value?
 - At 10 °C the factor is 0.11237 V, and one voltage of the paper is a misprint. In the order of our table the paper has 0.57019, 0.53701, 0.49351, 0.46091, 0.42853, 0.38636, 0.37089 and 0.35444 V. Which one is wrong, and what should it be? A hint: subtract each from the value at 25 °C. The difference should change evenly with $\log m$.
