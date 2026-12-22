@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.09pt" height="194.01pt" viewBox="0 0 298.09 194.01">
 <!-- figure f1-04-wilhelmy-relative from figs/F1/f1-04-wilhelmy-relative.py, function wilhelmy_relative; fig:slo-wilhelmy-relative -->
-<metadata id="m3-figure">{"name": "f1-04-wilhelmy-relative", "source": "figs/F1/f1-04-wilhelmy-relative.py", "function": "wilhelmy_relative", "labels": ["fig:slo-wilhelmy-relative"], "sha256": "4dec2b0c2efbfd6e08bcd5432b24a49509ebc209ea6c2906d8ec996998c3395f", "kind": "graph", "alt": "The size of the slope against the distance of the angle from its end, for the nineteen pairs of neighbours. The points lie around a straight line through zero with the slope 0.0032 per minute."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-wilhelmy-relative", "source": "figs/F1/f1-04-wilhelmy-relative.py", "function": "wilhelmy_relative", "labels": ["fig:slo-wilhelmy-relative"], "sha256": "06d5fecf26b2e103e94dea4cab5c55588e503b186b5667df3ad7b65e40ff3baf", "kind": "graph", "alt": "The size of the slope against the distance of the angle from its end, for the nineteen pairs of neighbours. The points lie around a straight line through zero with the slope 0.0032 per minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

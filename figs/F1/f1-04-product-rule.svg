@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.76pt" height="134.35pt" viewBox="0 0 298.76 134.35">
 <!-- figure f1-04-product-rule from figs/F1/f1-04-product-rule.py, function product_rule; fig:slo-product-rule -->
-<metadata id="m3-figure">{"name": "f1-04-product-rule", "source": "figs/F1/f1-04-product-rule.py", "function": "product_rule", "labels": ["fig:slo-product-rule"], "sha256": "755e20895d93348ba794c306955f0ea816a6684691796a64a73f31e7eb80c284", "kind": "drawing", "alt": "A rectangle with the volume V as its base and the concentration c as its height. Its area is the amount n. On the right lies a strip with the width delta V and the height c, on top a strip with the length V and the height delta c, and in the corner a small rectangle."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-product-rule", "source": "figs/F1/f1-04-product-rule.py", "function": "product_rule", "labels": ["fig:slo-product-rule"], "sha256": "a2622cf1ed5502f3d1945d5a6dc1c37b538b57312c1621b2857aa16e61102d75", "kind": "drawing", "alt": "A rectangle with the volume V as its base and the concentration c as its height. Its area is the amount n. On the right lies a strip with the width delta V and the height c, on top a strip with the length V and the height delta c, and in the corner a small rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
