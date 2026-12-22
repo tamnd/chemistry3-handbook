@@ -5,6 +5,8 @@ from _p1_05 import C, SHADE, colour, glass, wave
 
 from chb.figlib import BACK, FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 EDGE = C / 43.9e13 * 1e9
 assert round(EDGE) == 683
 NEG = "#1D4ED8"

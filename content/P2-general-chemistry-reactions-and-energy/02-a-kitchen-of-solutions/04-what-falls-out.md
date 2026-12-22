@@ -2,7 +2,7 @@
 title: What falls out
 ---
 
-Two glasses stand on the table, and both look like water. In one there is Epsom salt, in the other washing soda. Pour the one into the other. In the moment when they meet, the liquid turns as white as milk. Leave it for an hour, and a white layer lies on the floor with clear water above it.
+Two glasses stand on the table, and both look like water. In one there is Epsom salt, in the other washing soda. Somebody with safety glasses on pours the one into the other. In the moment when they meet, the liquid turns as white as milk. An hour later a white layer lies on the floor with clear water above it.
 
 Nobody put a white powder in. Where did it come from?
 

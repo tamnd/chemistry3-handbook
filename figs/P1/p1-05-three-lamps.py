@@ -7,6 +7,8 @@ from _p1_05 import CODES, Strip
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 def candle(w):
     """Soot at 1900 K, by the formula of a glowing black body, made flatter for the eye."""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.05pt" height="171.73pt" viewBox="0 0 294.05 171.73">
 <!-- figure p2-04-lab-enthalpy-compare from figs/P2/p2-04-lab-enthalpy-compare.py, function lab_enthalpy_compare; fig:why-lab-enthalpy-compare -->
-<metadata id="m3-figure">{"name": "p2-04-lab-enthalpy-compare", "source": "figs/P2/p2-04-lab-enthalpy-compare.py", "function": "lab_enthalpy_compare", "labels": ["fig:why-lab-enthalpy-compare"], "sha256": "f430d77bc05f76b0440afe967d222543d9fb1225ae03fa16ad00fa2c21922303", "kind": "graph", "alt": "The enthalpy of dissolving from the simulated cup against the value from the table, in kilojoules for each mole. Five filled points with error bars lie on or near the line of equal values: dry soda at minus 28, table salt at 3, Epsom salt at 17, baking soda at 18 and soda crystals at 67. An open circle for Epsom salt with much water lies at 12, beside the line."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-lab-enthalpy-compare", "source": "figs/P2/p2-04-lab-enthalpy-compare.py", "function": "lab_enthalpy_compare", "labels": ["fig:why-lab-enthalpy-compare"], "sha256": "9c41efd29cbe60cb6b4ab6bd41d96189e5759ce88abe66167a41f2f450b0d18b", "kind": "graph", "alt": "The enthalpy of dissolving from the simulated cup against the value from the table, in kilojoules for each mole. Five filled points with error bars lie on or near the line of equal values: dry soda at minus 28, table salt at 3, Epsom salt at 17, baking soda at 18 and soda crystals at 67. An open circle for Epsom salt with much water lies at 12, beside the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,6 +124,8 @@
 <path fill="none" stroke-width="1.196" stroke="#2b6cb0" stroke-miterlimit="10" d="M 120.13 -88.72 L 120.13 -87.42 " transform="matrix(0.997, 0, 0, -0.997, -1.965, 1.742)"/>
 <path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 41.9 -143.07 L 41.9 -142.08 " transform="matrix(0.997, 0, 0, -0.997, -1.965, 1.742)"/>
 <path fill="none" stroke-width="1.196" stroke="#2b6cb0" stroke-miterlimit="10" d="M 200.81 -35.69 L 200.81 -32.97 " transform="matrix(0.997, 0, 0, -0.997, -1.965, 1.742)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 95.9 -73.84 L 107.6 -85.72 " transform="matrix(0.997, 0, 0, -0.997, -1.965, 1.742)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 95.9 -73.84 L 116.31 -85.72 " transform="matrix(0.997, 0, 0, -0.997, -1.965, 1.742)"/>
 <path fill="#2b6cb0" d="M 94.48 106.94 C 94.48 105.84 93.59 104.95 92.49 104.95 C 91.39 104.95 90.51 105.84 90.51 106.94 C 90.51 108.04 91.39 108.92 92.49 108.92 C 93.59 108.92 94.48 108.04 94.48 106.94 Z M 94.48 106.94 "/>
 <path fill="#2b6cb0" d="M 117.28 90.75 C 117.28 89.65 116.39 88.76 115.29 88.76 C 114.2 88.76 113.31 89.65 113.31 90.75 C 113.31 91.84 114.2 92.73 115.29 92.73 C 116.39 92.73 117.28 91.84 117.28 90.75 Z M 117.28 90.75 "/>
 <path fill="#2b6cb0" d="M 119.77 89.53 C 119.77 88.43 118.88 87.55 117.78 87.55 C 116.68 87.55 115.8 88.43 115.8 89.53 C 115.8 90.63 116.68 91.52 117.78 91.52 C 118.88 91.52 119.77 90.63 119.77 89.53 Z M 119.77 89.53 "/>
@@ -242,17 +244,17 @@
 <use xlink:href="#glyph-1-0" x="131.191" y="111.189"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="56.772" y="91.633"/>
-<use xlink:href="#glyph-1-11" x="61.75" y="91.633"/>
-<use xlink:href="#glyph-1-12" x="66.388" y="91.633"/>
-<use xlink:href="#glyph-1-8" x="69.874" y="91.633"/>
-<use xlink:href="#glyph-1-7" x="74.378" y="91.633"/>
+<use xlink:href="#glyph-1-13" x="48.436" y="76.234"/>
+<use xlink:href="#glyph-1-11" x="53.414" y="76.234"/>
+<use xlink:href="#glyph-1-12" x="58.053" y="76.234"/>
+<use xlink:href="#glyph-1-8" x="61.538" y="76.234"/>
+<use xlink:href="#glyph-1-7" x="66.043" y="76.234"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="83.673" y="91.633"/>
-<use xlink:href="#glyph-1-1" x="87.159" y="91.633"/>
-<use xlink:href="#glyph-1-3" x="91.243" y="91.633"/>
-<use xlink:href="#glyph-1-0" x="93.603" y="91.633"/>
+<use xlink:href="#glyph-1-12" x="75.338" y="76.234"/>
+<use xlink:href="#glyph-1-1" x="78.823" y="76.234"/>
+<use xlink:href="#glyph-1-3" x="82.908" y="76.234"/>
+<use xlink:href="#glyph-1-0" x="85.267" y="76.234"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="126.647" y="92.774"/>

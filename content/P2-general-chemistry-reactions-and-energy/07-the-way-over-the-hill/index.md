@@ -3,17 +3,17 @@ title: The Way Over the Hill
 ---
 
 ::: figure fig:cat-opening {fig=p2-07-opening width=1}
-The same hydrogen peroxide in four glasses, each with a drop of dish soap that catches the gas as foam. A drawing, not a photograph, and the times are not measured. The home lab at the end of this chapter measures them.
+The same hydrogen peroxide in four glasses, each with a drop of dish soap that catches the gas as foam. A drawing, not a photograph, and the times are not measured.
 :::
 
-A brown bottle from the pharmacy holds water with 3 percent of hydrogen peroxide. The bottle can stand in the cupboard for months, and it still works. Pour a little into a tall glass and drop in a pinch of baker's yeast. The liquid begins to hiss. Foam climbs up the glass, as in @fig:cat-opening, and in a minute or so it is over.
+A brown bottle from the pharmacy holds water with 3 percent of hydrogen peroxide. The bottle can stand in the cupboard for months, and it still works. Somebody with safety glasses on pours a little into a tall open glass and drops in a pinch of baker's yeast. The liquid begins to hiss. Foam climbs up the glass, as in @fig:cat-opening, and in a minute or so it is over.
 
 The equation is the same in the bottle and in the glass:
 $$ \ce{2H2O2 -> 2H2O + O2}. $$
 
-Chapter 4 showed that this reaction goes downhill, so nothing forbids it in the bottle. It is only slow there. With yeast it is fast. And here is the strange part. When the foam has gone, the yeast still lies at the bottom of the glass. Pour in fresh peroxide, and it foams again.
+Chapter 4 showed that this reaction goes downhill, so nothing forbids it in the bottle. It is only slow there. With yeast it is fast. And here is the strange part. When the foam has gone, the yeast still lies at the bottom of the glass. Fresh peroxide goes in, and it foams again.
 
-So what did the yeast do? It is not in the equation. It is not used up. It cannot give its own energy to the glass, because you can do it again and again. Yet something in a pinch of brown grains turns months into a minute.
+So what did the yeast do? It is not in the equation. It is not used up. It cannot give its own energy to the glass, because the same thing happens again and again. Yet something in a pinch of brown grains turns months into a minute.
 
 In 1836 Jöns Jacob Berzelius collected cases of this kind. Yeast in sugar water was one, and hydrogen peroxide with silver, platinum or gold was another. He did not know how it worked. He said so, and he gave the unknown power a name, so that people could ask about it: the catalytic power of bodies [@berzelius1836, pages 225 to 228]. This chapter gives the answer that he did not have.
 
@@ -40,4 +40,4 @@ The answers are 160 kJ/mol; $e^{10/2.48} = 56$; B + D → E, and C is the interm
 
 ## Predict
 
-You do it twice, with the same amount of peroxide. The second time you take twice the yeast. What do you get: twice the oxygen, the same oxygen in half the time, or both? Write down your answer and a reason. @sec:both-ways answers it, and the home lab lets you test it.
+Think of two open glasses with the same amount of peroxide. The second one gets twice the yeast. What do you get: twice the oxygen, the same oxygen in half the time, or both? Write down your answer and a reason. @sec:both-ways answers it.

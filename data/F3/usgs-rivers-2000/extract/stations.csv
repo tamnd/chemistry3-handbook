@@ -1,0 +1,392 @@
+station,name,state,latitude,longitude,altitude_ft
+01015000,St. John River At Van Buren,ME,47.1597,67.9319,408
+01021050,St. Croix River At Milltown,ME,45.1697,67.2972,0
+01022500,Narraguagus River At Cherryfield,ME,44.6080,67.9361,44
+01054200,Wild River At Gilead,ME,44.3905,70.9794,683
+01059400,Androscoggin River At Brunswick,ME,43.9175,69.9736,nan
+01103500,Charles River At Dover,MA,42.2561,71.2605,90
+01118500,Pawcatuck River At Westerly,RI,41.3836,71.8336,-2
+01122610,Shetucket River At South Windham,CT,41.6822,72.1664,nan
+01127000,Quinebaug River At Jewett City,CT,41.5978,71.9847,63
+01154500,Connecticut River At North Walpole,NH,43.1261,72.4372,219
+01184000,Connecticut River At Thompsonville,CT,41.9872,72.6058,38
+01205500,Housatonic River At Stevenson,CT,41.3839,73.1680,25
+01304000,Nissequogue River Near Smithtown,NY,40.8494,73.2247,10
+01305000,Carmans River At Yaphank,NY,40.8303,72.9066,18
+01358000,Hudson River At Green Island,NY,42.7522,73.6894,-0
+01362198,Esopus Creek At Shandaken,NY,42.1164,74.3889,1017
+01389500,Passaic River At Little Falls,NJ,40.8847,74.2264,120
+01403300,Raritan River At Queens Bridge At Bound Brook,NJ,40.5594,74.5280,nan
+01411500,Maurice River At Norma,NJ,39.4950,75.0772,47
+01463500,Delaware River At Trenton,NJ,40.2217,74.7783,0
+01466500,McDonalds B In Lebanon State Forest,NJ,39.8847,74.5056,118
+01474500,Schuylkill River At Philadelphia,PA,39.9950,75.1944,6
+01491000,Choptank River Near Greensboro,MD,38.9972,75.7861,4
+01540500,Susquehanna River At Danville,PA,40.9581,76.6194,431
+01545600,Young Womans Creek Near Renovo,PA,41.3894,77.6911,780
+01553500,West Branch Susquehanna River At Lewisburg,PA,40.9672,76.8769,428
+01567000,Juniata River At Newport,PA,40.4783,77.1294,364
+01570500,Susquehanna River At Harrisburg,PA,40.2547,76.8861,290
+01578310,Susquehanna River At Conowingo,MD,39.6572,76.1753,5
+01594440,Patuxent River Near Bowie,MD,38.9558,76.6933,13
+01618000,Potomac River At Shepherdstown,WV,39.4344,77.8019,281
+01636500,Shenandoah River At Millville,WV,39.2819,77.7894,293
+01646580,Potomac River At Chain Bridge At Washington,VA,38.9294,77.1172,nan
+02038850,Holiday Creek Near Andersonville,VA,37.4153,78.6361,473
+02049500,Blackwater River Near Franklin,VA,36.7625,76.8986,2
+02075500,Dan River At Paces,VA,36.6422,79.0897,322
+02083500,Tar River At Tarboro,NC,35.8939,77.5333,10
+02091500,Contentnea Creek At Hookerton,NC,35.4278,77.5861,16
+02116500,Yadkin River At Yadkin College,NC,35.8567,80.3861,639
+02126000,Rock Creek Near Norwood,NC,35.1483,80.1758,213
+02129000,Pee Dee River Near Rockingham,NC,34.9461,79.8697,121
+02131000,Pee Dee River At Peedee,SC,34.2042,79.5486,25
+02132000,Lynches River At Effingham,SC,34.0514,79.7542,58
+02135300,Scape Ore Swamp Near Bishopville,SC,34.1505,80.3050,165
+02136000,Black River At Kingstree,SC,33.6611,79.8361,26
+02170500,Lakes M-M Div Canal Near Pineville,SC,33.3875,80.1403,nan
+02175000,Edisto River Near Givhans,SC,33.0278,80.3917,20
+02176500,Coosawhatchie River Near Hampton,SC,32.8361,81.1319,50
+02197300,Upper Three Runs Near New Ellenton,SC,33.3847,81.6167,120
+02198500,Savannah River Near Clyo,GA,32.5250,81.2625,13
+02202500,Ogeechee River Near Eden,GA,32.1914,81.4161,20
+02212600,Falling Creek Near Juliette,GA,33.0997,83.7236,370
+02226160,Altamaha River At Everett City,GA,31.4269,81.6055,-0
+02228000,Satilla River At Atkinson,GA,31.2211,81.8675,15
+02236000,St. Johns River Near Deland,FL,29.0081,81.3828,0
+02256500,Fisheating Creek At Palmdale,FL,26.9322,81.3150,27
+02301500,Alafia River At Lithia,FL,27.8719,82.2114,7
+02327100,Sopchoppy River Near Sopchoppy,FL,30.1292,84.4944,0
+02343801,Chattahoochee River At Andrews L&D Near Columbia,GA,31.2592,85.1103,nan
+02353000,Flint River At Newton,GA,31.3094,84.3350,110
+02366500,Choctawhatchee River Near Bruce,FL,30.4508,85.8983,4
+02369800,Blackwater River Near Bradley,AL,31.0275,86.7100,122
+02376500,Perdido River At Barrineau Park,AL,30.6903,87.4403,26
+02420000,Alabama River Near Montgomery,AL,32.4114,86.4083,98
+02429500,Alabama River At Claiborne,AL,31.5467,87.5125,0
+02449000,Tombigbee River At Gainesville,AL,32.8250,88.1566,63
+02450250,Sipsey Fork Near Grayson,AL,34.2853,87.3989,540
+02466031,Black Warrior River Below Warrior Dam Near Eutaw,AL,32.7789,87.8441,50
+02469762,Tombigbee River Below Coffeeville Lock And Dam,AL,31.7583,88.1264,14
+02479155,Cypress Creek Near Janice,MS,31.0250,89.0167,110
+02479560,Escatawpa River Near Agricola,MS,30.8089,88.4614,50
+02481510,Wolf River Near Landon,MS,30.4833,89.2744,21
+03049625,Allegheny River At New Kensington,PA,40.5644,79.7728,nan
+03085000,Monongahela River At Braddock,PA,40.4053,79.8814,707
+03107500,Beaver River At Beaver Falls,PA,40.7633,80.3153,727
+03112510,Ohio River At Benwood Near Wheeling,WV,40.0150,80.7389,nan
+03155000,Little Kanawha River At Palestine,WV,39.0597,81.3903,586
+03159510,Hocking River Below Athens,OH,39.3275,82.0050,nan
+03176500,New River At Glen Lyn,VA,37.3728,80.8608,1490
+03201300,Kanawha River At Winfield,WV,38.5256,81.9111,nan
+03204000,Guyandotte River At Branchland,WV,38.2208,82.2028,548
+03215000,Big Sandy River At Louisa,KY,38.1711,82.6347,513
+03237280,Upper Twin Creek At McGaw,OH,38.6436,83.2158,543
+03254000,Licking River At Butler,KY,38.7894,84.3514,477
+03274600,G Miami River At New Baltimore,OH,39.2630,84.6678,nan
+03275000,Whitewater River Near Alpine,IN,39.5794,85.1581,750
+03276500,Whitewater River At Brookville,IN,39.4066,85.0128,596
+03276700,South Hogan Creek Near Dillsboro,IN,39.0297,85.0380,571
+03277200,Ohio River At Markland Dam Near Warsaw,KY,38.7747,84.9644,nan
+03298500,Salt River At Shepherdsville,KY,37.9850,85.7175,407
+03301630,Rolling Fork Near Lebanon Junction,KY,37.8228,85.7478,nan
+03378500,Wabash River At New Harmony,IN,38.1319,87.9403,nan
+03453500,French Broad River At Marshall,NC,35.7861,82.6608,1647
+03460000,Cataloochee Creek Near Cataloochee,NC,35.6672,83.0728,2457
+03470500,French Broad River Near Knoxville,TN,35.9583,83.7739,0
+03535912,Clinch River At Melton Hill Dam (tailwater),TN,35.8853,84.3008,0
+03543005,Tennessee River At Watts Bar Dam (tailwater),TN,35.6203,84.7833,0
+03604000,Buffalo River Near Flat Woods,TN,35.4958,87.8328,514
+04001000,Washington Creek At Windigo,MI,47.9231,89.1450,605
+04014500,Baptism River Near Beaver Bay,MN,47.3353,91.2017,614
+04024430,Nemadji River Near South Superior,WI,46.6333,92.0939,nan
+04027595,Bad River Near Odanah,WI,46.4875,90.6958,668
+04045500,Tahquamenon River Near Tahquamenon Paradise,MI,46.5750,85.2694,697
+04045580,St Marys River Above Sault Ste Marie,MI,46.4914,84.4214,nan
+04063700,Popple River Near Fence,WI,45.7636,88.4630,1406
+04067500,Menominee River Near McAllister,WI,45.3222,87.6611,630
+04087000,Milwaukee River At Milwaukee,WI,43.1000,87.9089,607
+04101500,St. Joseph River At Niles,MI,41.8292,86.2597,633
+04126520,Manistee River At Manistee,MI,44.2505,86.3192,nan
+04142000,Rifle River Near Sterling,MI,44.0725,84.0200,649
+04159010,Pigeon River Near Caseville,MI,43.9394,83.2417,nan
+04198000,Sandusky River Near Fremont,OH,41.3078,83.1589,626
+04212200,Grand River At Painesville,OH,41.7358,81.2664,nan
+04213500,Cattaraugus Creek At Gowanda,NY,42.4639,78.9353,739
+04217000,Tonawanda Creek At Batavia,NY,42.9975,78.1889,876
+04219640,Niagara River (Lake Ontario) At Fort Niagara,NY,43.2611,79.0630,nan
+04232006,Genesee River (Charlotte Docks) At Rochester,NY,43.2239,77.6164,nan
+04249000,Oswego River At Lock 7 At Oswego,NY,43.4517,76.5056,246
+04250750,Sandy Creek Near Adams,NY,43.8133,76.0750,524
+04260500,Black River At Watertown,NY,43.9856,75.9250,374
+04263000,Oswegatchie River Near Heuvelton,NY,44.5994,75.3792,289
+04264331,"St Lawrence River At Cornwall, Ontario, Near Massena",NY,45.0061,74.7953,nan
+04268000,Raquette River At Raymondville,NY,44.8389,74.9792,183
+04269000,St Regis River At Brasher Center,NY,44.8636,74.7792,217
+04295000,Richelieu River (L Champlain) At Rouses Point,NY,44.9961,73.3603,nan
+04296000,Black River At Coventry,VT,44.8689,72.2705,725
+05020500,St Mary River At International Boundary,MT,49.0033,113.3133,4120
+05059000,Sheyenne River Near Kindred,ND,46.6264,97.0014,926
+05064500,Red River Of The North At Halstad,ND,47.3500,96.8500,827
+05064900,Beaver Creek Near Finley,ND,47.5944,97.7050,1170
+05079000,Red Lake River At Crookston,MN,47.7756,96.6091,833
+05102500,"Red River At Emerson, Manitoba",MN,49.0083,97.2111,700
+05112000,Roseau River Below State Ditch 51 Near Caribou,MN,48.9817,96.4628,1002
+05124000,Souris River Near Westhope,ND,48.9964,100.9580,1403
+05124480,Kawishiwi River Near Ely,MN,47.9228,91.5350,1450
+05267000,Mississippi River Near Royalton,MN,45.8611,94.3583,nan
+05330000,Minnesota River Near Jordan,MN,44.6930,93.6417,690
+05376000,North Fork Whitewater River Near Elba,MN,44.0917,92.0658,770
+05378500,Mississippi River At Winona,MN,44.0555,91.6375,640
+05382000,Black River Near Galesville,WI,44.0728,91.2947,658
+05474000,Skunk River At Augusta,IA,40.7536,91.2778,521
+05508000,Salt River Near New London,MO,39.6122,91.4083,477
+05543500,Illinois River At Marseilles,IL,41.3278,88.7194,463
+05599500,Big Muddy River At Murphysboro,IL,37.7486,89.3458,336
+06054500,Missouri River At Toston,MT,46.1461,111.4197,3906
+06130500,Musselshell River At Mosby,MT,46.9947,107.8883,2493
+06169500,"Rock Creek Below Horse Creek, Near Int Boundary",MT,48.9694,106.8389,2530
+06174500,Milk River At Nashua,MT,48.1297,106.3639,2028
+06185500,Missouri River Near Culbertson,MT,48.1222,104.4753,1883
+06192500,Yellowstone River Near Livingston,MT,45.5972,110.5653,4542
+06228000,Wind River At Riverton,WY,43.0106,108.3756,4902
+06259000,Wind River Below Boysen Reservoir,WY,43.4250,108.1783,4609
+06294700,Bighorn River At Bighorn,MT,46.1472,107.4667,2690
+06308500,Tongue River At Miles City,MT,46.3455,105.8028,2375
+06329500,Yellowstone River Near Sidney,MT,47.6783,104.1561,1881
+06332515,Bear Den Creek Near Mandaree,ND,47.7872,102.7681,1948
+06337000,Little Missouri River Near Watford City,ND,47.5903,103.2514,1929
+06338490,Missouri River At Garrison Dam,ND,47.5022,101.4305,nan
+06340500,Knife River At Hazen,ND,47.2850,101.6239,1712
+06349000,Heart River Near Mandan,ND,46.8366,100.9742,1639
+06354000,Cannonball River At Breien,ND,46.3758,100.9341,1677
+06357800,Grand River At Little Eagle,SD,45.5078,100.8178,1629
+06360500,Moreau River Near Whitehorse,SD,45.2558,100.8425,1661
+06409000,Castle Creek Above Deerfield Reservoir Near Hill City,SD,44.0136,103.8300,5910
+06438000,Belle Fourche River Near Elm Springs,SD,44.3697,102.5655,2172
+06439300,Cheyenne River At Cherry Creek,SD,44.6028,101.4900,1699
+06440000,Missouri River At Pierre,SD,44.3736,100.3722,1414
+06452000,White River Near Oacoma,SD,43.7483,99.5561,1377
+06453000,Missouri River At Fort Randall,SD,43.0650,98.5530,nan
+06465500,Niobrara River Near Verdel,NE,42.7403,98.2125,1308
+06471000,James River At Columbia,SD,45.6036,98.3100,1275
+06478500,James River Near Scotland,SD,43.1858,97.6353,1169
+06485500,Big Sioux River At Akron,IA,42.8283,96.5625,1119
+06486000,Missouri River At Sioux City,NE,42.4861,96.4130,1057
+06623800,Encampment Riv Above Hog Park Creek Near Encampment,WY,41.0236,106.8242,8270
+06630000,North Platte River Above Seminole Reservoir Near Sinclair,WY,41.8722,107.0569,6401
+06642000,North Platte River At Alcova,WY,42.5742,106.6919,5299
+06686000,North Platte River At Lisco,NE,41.5000,102.6333,3474
+06710000,South Platte River At Littleton,CO,39.6189,105.0186,5304
+06764000,South Platte River At Julesburg,CO,40.9794,102.2542,3447
+06775900,Dismal River Near Thedford,NE,41.7792,100.5250,2800
+06800500,Elkhorn River At Waterloo,NE,41.2903,96.2847,1105
+06805500,Platte River At Louisville,NE,41.0153,96.1578,1007
+06810000,Nishnabotna River Above Hamburg,IA,40.6325,95.6255,894
+06818000,Missouri River At St. Joseph,MO,39.7533,94.8578,788
+06821190,Platte River At Sharps Station,MO,39.4008,94.7267,754
+06856600,Republican River At Clay Center,KS,39.3556,97.1261,1159
+06879650,Kings Creek Near Manhattan,KS,39.1019,96.5950,nan
+06897950,Elk Creek Near Decatur City,IA,40.7217,93.9386,935
+06902000,Grand River Near Sumner,MO,39.6403,93.2736,631
+06905500,Chariton River Near Prairie Hill,MO,39.5403,92.7897,632
+06908800,Lamine River Near Blackwater,MO,38.9464,92.9480,nan
+06918080,Osage River Near Schell City,MO,38.0489,94.1216,700
+06926510,Osage River Below St. Thomas,MO,38.4217,92.2086,nan
+06930800,Gasconade River Above Jerome,MO,37.9200,91.9758,nan
+07022000,Mississippi River At Thebes,IL,37.2167,89.4639,0
+07026000,Obion River At Obion,TN,36.2511,89.1925,246
+07047800,St. Francis River At Parkin,AR,35.2730,90.5591,175
+07060710,North Sylamore Creek Near Fifty Six,AR,35.9917,92.2139,435
+07074500,White River At Newport,AR,35.6050,91.2886,194
+07083000,Halfmoon Creek Near Malta,CO,39.1722,106.3886,9830
+07097000,Arkansas River At Portland,CO,38.3883,105.0155,5022
+07137500,Arkansas River Near Coolidge,KS,38.0261,102.0114,3331
+07157950,Cimarron River Near Buffalo,OK,36.8519,99.3150,1600
+07161000,Cimarron River At Perkins,OK,35.9589,97.0303,820
+07183500,Neosho River Near Parsons,KS,37.3108,95.1103,810
+07221500,Canadian River Near Sanchez,NM,35.6522,104.3775,4495
+07227140,Canadian River Above NM-TX State Line,NM,35.3900,103.0433,nan
+07228000,Canadian River Near Canadian,TX,35.9350,100.3703,2302
+07243500,Deep Fork Near Beggs,OK,35.6708,96.0689,633
+07250550,"Arkansas River At Dam No. 13, Near Van Buren",AR,35.3489,94.2983,0
+07265450,Mississippi Riv Near Arkansas City,AR,33.5575,91.2375,97
+07287120,Yazoo River Near Shell Bluff,MS,33.3967,90.2719,92
+07290000,Big Black River Nr Bovina,MS,33.5214,90.1841,92
+07292500,Homochitto River At Rosetta,MS,31.3250,91.1066,94
+07297910,Pdtf Red River Near Wayside,TX,34.8375,101.4136,2464
+07311200,Blue Beaver Creek Near Cache,OK,34.6233,98.5633,1215
+07331000,Washita River Near Dickson,OK,34.2342,96.9755,651
+07335700,Kiamichi River Near Big Cedar,OK,34.6383,94.6125,887
+07337000,Red River At Index,AR,33.5519,94.0411,247
+07341301,Little River At Millwood Dam Near Ashdown,AR,33.6911,93.9647,0
+07344275,Sulphur River South Of Texarkana,AR,33.2422,93.9994,nan
+07348000,Twelvemile Bayou Near Dixie,LA,32.6458,93.8778,136
+07355500,Red River At Alexandria,LA,31.3128,92.4427,44
+07362000,Ouachita River At Camden,AR,33.5964,92.8181,72
+07369500,Tensas River At Tendal,LA,32.4319,91.3667,50
+07373000,Big Creek At Pollock,LA,31.5361,92.4083,77
+07375050,Tchefuncta River Near Covington,LA,30.4944,90.1694,9
+08015500,Calcasieu River Near Kinder,LA,30.5028,92.9153,12
+08041000,Neches River At Evadale,TX,30.3556,94.0930,8
+08062700,Trinity River At Trinidad,TX,32.1347,96.1055,239
+08068000,West Fork San Jacinto River Near Conroe,TX,30.2444,95.4569,95
+08082000,Salt Fork Brazos River Near Aspermont,TX,33.3339,100.2378,1589
+08088000,Brazos River Near South Bend,TX,33.0242,98.6436,1003
+08103900,South Fork Rocky Creek Near Briggs,TX,30.9114,98.0367,956
+08117500,San Bernard River Near Boling,TX,29.3131,95.8933,31
+08123850,Colorado River Above Silver,TX,32.0519,100.7655,1908
+08210000,Nueces River Near Three Rivers,TX,28.4361,98.1850,101
+08251500,Rio Grande Near Lobatos,CO,37.0783,105.7561,7428
+08313000,Rio Grande At Otowi Bridge,NM,35.8747,106.1417,5488
+08358300,Rio Grande Conveyance Channel At San Marcial,NM,33.6853,106.9944,4454
+08358400,Rio Grande Floodway At San Marcial,NM,33.6805,106.9917,4455
+08364000,Rio Grande At El Paso,TX,31.8028,106.5403,3722
+08370500,Rio Grande At Fort Quitman,TX,31.0847,105.6069,3451
+08377900,Rio Mora Near Terrero,NM,35.7772,105.6575,7890
+08382650,Pecos River Above Santa Rosa Lake,NM,35.0597,104.7614,4760
+08407500,Pecos River At Red Bluff,NM,32.0750,104.0392,2850
+08431700,Limpia Creek Above Ft. Davis,TX,30.6133,104.0011,5175
+08447410,Pecos River Near Langtry,TX,29.8028,101.4458,1133
+08449400,Devils River At Pafford Crossing Near Comstock,TX,29.6764,101.0000,1132
+08475000,Rio Grande Near Brownsville,TX,25.8764,97.4542,nan
+08477110,Mimbres River At Mimbres,NM,32.8547,107.9730,nan
+08481500,Rio Tularosa Near Bent,NM,33.1447,105.8972,5450
+09152500,Gunnison River Near Grand Junction,CO,38.9833,108.4500,4628
+09163500,Colorado River Near Colorado-Utah State Line,CO,39.1292,109.0267,4325
+09180000,Dolores River Near Cisco,UT,38.7972,109.1944,4165
+09180500,Colorado River Near Cisco,UT,38.8105,109.2928,4090
+09209400,Green River Near La Barge,WY,42.1928,110.1625,6520
+09217000,Green River Near Green River,WY,41.5164,109.4483,6060
+09234500,Green River Near Greendale,UT,40.9083,109.4222,5594
+09251000,Yampa River Near Maybell,CO,40.5028,108.0292,5900
+09260000,Little Snake River Near Lily,CO,40.5472,108.4236,5685
+09306900,White River At Mouth Near Ouray,UT,40.0650,109.6350,4655
+09315000,Green River At Green River,UT,38.9861,110.1505,4040
+09352900,Vallecito Creek Near Bayfield,CO,37.4775,107.5430,7906
+09364500,Animas River At Farmington,NM,36.7200,108.2022,5280
+09368000,San Juan River At Shiprock,NM,36.7922,108.7317,4849
+09379500,San Juan River Near Bluff,UT,37.1469,109.8642,4048
+09380000,Colorado River At Lees Ferry,AZ,36.8647,111.5875,3106
+09401200,Little Colorado River At Cameron,AZ,35.8778,111.4111,nan
+09415000,Virgin River At Littlefield,AZ,36.8917,113.9236,1221
+09415230,Virgin River Above Halfway Wash Near Riverside,NV,36.6744,114.2983,1320
+09419515,Muddy River Above Lake Mead Near Overton,NV,36.5225,114.4136,1200
+09426600,Bill Williams River Near Planet,AZ,34.2619,114.0278,nan
+09430600,Mogollon Creek Near Cliff,NM,33.1667,108.6492,5440
+09431500,Gila River Near Redrock,NM,32.7269,108.6750,4090
+09466500,Gila River At Calva,AZ,33.1855,110.2194,2517
+09473100,San Pedro River Below Aravaipa Creek Near Mammoth,AZ,32.8508,110.7242,2125
+09498500,Salt River Near Roosevelt,AZ,33.6194,110.9208,2177
+09502000,Salt River Below Stewart Mountain Dam,AZ,33.5528,111.5758,1370
+09508300,Wet Bottom Creek Near Childs,AZ,34.1608,111.6922,2320
+09508500,Verde River Below Tangle Creek Above Horseshoe Dam,AZ,34.0731,111.7156,2029
+09510000,Verde River Below Bartlett Dam,AZ,33.8083,111.6525,1572
+09520500,Gila River Near Dome,AZ,32.7608,114.4197,139
+09535300,Vamori Wash At Kom Vo,AZ,31.9511,112.3472,1770
+10039500,Bear River At Border,ID,42.2111,111.0530,6052
+10126000,Bear River Near Corinne,UT,41.5764,112.1000,4205
+10141000,Weber River Near Plain City,UT,41.2783,112.0911,4207
+10171000,Jordan River At 1700 S At Salt Lake City,UT,40.7336,111.9225,4221
+10172200,Red Butte Creek At Ft. Douglas Near Salt Lake City,UT,40.7800,111.8053,5400
+10224000,Sevier River Near Lynndyl,UT,39.4819,112.3931,4660
+10237000,Beaver Riv At Adamsville,UT,38.2536,112.7655,5550
+10244950,Steptoe Creek Near Ely,NV,39.2014,114.6875,7440
+10249300,South Twin River Near Round Mountain,NV,38.8875,117.2444,6400
+10254670,Alamo River At Drop 3 Near Calipatria,CA,33.1044,115.5439,1
+10254970,New River At Internat Bdy Calexico,CA,32.6658,115.5022,nan
+10277400,Owens River Below Tinemaha Re Near Big Pine,CA,37.0542,118.2258,3860
+10301500,Walker River Near Wabuska,NV,39.1528,119.0972,4280
+10312000,Carson River Near Fort Churchill,NV,39.2917,119.3111,4215
+10321000,Humboldt River Near Carlin,NV,40.7278,116.0083,4932
+10335000,Humboldt River Near Rye Patch,NV,40.4667,118.3055,4069
+10343500,Sagehen Creek Near Truckee,CA,39.4317,120.2369,6320
+10351700,Truckee River Near Nixon,NV,39.7778,119.3361,3940
+10353500,Quinn River Near Mc Dermitt,NV,41.7750,117.8042,4240
+10356500,Susan River At Susanville,CA,40.4175,120.6708,4226
+11042000,San Luis Rey River At Oceanside,CA,33.2133,117.3758,20
+11074000,Santa Ana River Below Prado Dam,CA,33.8833,117.6444,449
+11103000,Los Angeles River At Long Beach,CA,33.8172,118.2056,12
+11108500,Santa Clara River At Los Angeles-Ventura Co Line,CA,34.3997,118.7039,795
+11152300,Salinas River Near Chualar,CA,36.5539,121.5480,68
+11159000,Pajaro River At Chittenden,CA,36.9003,121.5966,82
+11187000,Kern River At Kernville,CA,35.7544,118.4225,2622
+11218500,Kings River Below Nf Near Trimmer,CA,36.8747,119.1408,942
+11264500,Merced River At Happy Isles Bridge Near Yosemite,CA,37.7317,119.5578,4017
+11303500,San Joaquin River Near Vernalis,CA,37.6761,121.2642,0
+11325500,Mokelumne River At Woodbridge,CA,38.1586,121.3025,15
+11370500,Sacramento River At Keswick,CA,40.6011,122.4433,480
+11447650,Sacramento River At Freeport,CA,38.4542,121.4983,nan
+11458000,Napa River Near Napa,CA,38.3683,122.3022,25
+11467000,Russian River Near Guerneville,CA,38.5086,122.9267,20
+11475560,Elder Creek Near Branscomb,CA,39.7297,123.6428,1391
+11477000,Eel River At Scotia,CA,40.4917,124.0986,36
+11492200,Crater Lake Near Crater Lake,OR,42.9792,122.0792,0
+11530500,Klamath River Near Klamath,CA,41.5144,123.9991,nan
+11532500,Smith River Near Crescent City,CA,41.7894,124.0539,90
+12013500,Willapa River Near Willapa,WA,46.6500,123.6528,4
+12031000,Chehalis River At Porter,WA,46.9380,123.3125,24
+12039300,North Fork Quinault River Near Amanda Park,WA,47.5961,123.6230,620
+12040500,Queets River Near Clearwater,WA,47.5389,124.3139,14
+12045500,Elwha River At McDonald Br Near Prt Angeles,WA,48.0550,123.5819,200
+12101500,Puyallup River At Puyallup,WA,47.2144,122.3403,nan
+12150800,Snohomish River Near Monroe,WA,47.8311,122.0472,13
+12200500,Skagit River Near Mount Vernon,WA,48.5125,122.3403,0
+12322000,Kootenai River At Porthill,ID,49.0000,116.5028,1700
+12353000,Clark Fork Below Missoula,MT,46.8692,114.1258,3084
+12355000,"Flathead River At Flathead, British Columbia",BC,49.0011,114.4764,3968
+12363000,Flathead River At Columbia Falls,MT,48.3619,114.1839,2978
+12398600,Pend Oreille River At International Boundary,WA,48.9989,117.3525,1700
+12400520,Columbia River At Northport,WA,48.9225,117.7755,nan
+12413500,Couer D'alene River At Cataldo,ID,47.5547,116.3231,2100
+12416000,"Hayden Creek Below North Fork, Near Hayden Lake",ID,47.8228,116.6528,2370
+12433000,Spokane River At Long Lake,WA,47.8383,117.8514,1299
+12447200,Okanogan River At Malott,WA,48.2805,119.7030,790
+12447390,Andrews Creek Near Mazama,WA,48.8244,120.1472,4300
+12472900,Columbia River At Vernita Br Near Priest Rapids Dam,WA,46.6400,119.7317,nan
+12473520,Columbia River At Richland,WA,46.3128,119.2578,nan
+12500450,Yakima River Above Ahtanum Creek At Union Gap,WA,46.5344,120.4661,900
+12510500,Yakima River At Kiona,WA,46.2536,119.4769,454
+13018300,Cache Creek Near Jackson,WY,43.4522,110.7033,6750
+13037500,Snake River Near Heise,ID,43.6125,111.6591,5015
+13154500,Snake River At King Hill,ID,43.0022,115.2017,2492
+13169500,Below Jacks Creek Near Bruneau,ID,42.7850,115.9833,2810
+13213000,Boise River Near Parma,ID,43.7817,116.9714,2196
+13269000,Snake River At Weiser,ID,44.2455,116.9800,2087
+13317000,Salmon River At Whitebird,ID,45.7503,116.3230,1413
+13331500,Minam River At Minam,OR,45.6200,117.7255,2540
+13342500,Clearwater River At Spalding,ID,46.4486,116.8264,770
+13353200,Snake River At Burbank,WA,46.2164,119.0228,nan
+14048000,John Day River At McDonald Ferry,OR,45.5878,120.4083,392
+14103000,"Deschutes River At Moody, Near Biggs",OR,45.6222,120.9014,168
+14113000,Klickitat River Near Pitt,WA,45.7567,121.2089,289
+14128910,Columbia River At Warrendale,OR,45.6125,122.0264,0
+14207500,Tualatin River At West Linn,OR,45.3508,122.6750,86
+14211720,Willamette River At Portland,OR,45.5175,122.6675,2
+14220500,Lewis River At Ariel,WA,45.9519,122.5628,44
+14244200,Cowlitz River At Kelso,WA,46.1456,122.9130,nan
+14301000,Nehalem River Near Foss,OR,45.7042,123.7542,33
+14306500,Alsea River Near Tidewater,OR,44.3861,123.8306,48
+14307620,Siuslaw River Near Mapleton,OR,44.0625,123.8819,41
+14312260,South Umpqua River Near Roseburg,OR,43.2222,123.4125,nan
+14321000,Umpqua River Near Elkton,OR,43.5861,123.5542,90
+14372300,Rogue River Near Agness,OR,42.5806,124.0583,114
+15024800,Stikine River Near Wrangell,AK,56.7019,132.1411,25
+15056100,Skagway River At Skagway,AK,59.4669,135.3008,20
+15212000,Copper River Near Chitina,AK,61.4656,144.4558,400
+15292700,Talkeetna River Near Talkeetna,AK,62.3469,150.0169,400
+15294350,Susitna River At Susitna Station,AK,61.5447,150.5125,nan
+15302500,Nushagak River At Ekwok,AK,59.3492,157.4730,nan
+15304000,Kuskokwim River At Crooked Creek,AK,61.8711,158.1008,200
+15515500,Tanana River At Nenana,AK,64.5653,149.0916,338
+15565447,Yukon River At Pilot Station,AK,61.9344,162.8805,nan
+15896000,Kuparuk River Near Deadhorse,AK,70.2817,148.9597,nan
+16031000,"Waimea River Near Waimea, Kauai",HI,21.9839,159.6630,20
+16213000,"Waikele Stream At Waipahu, Oahu",HI,21.3864,158.0136,1
+16229300,"Kalihi Stream At Kalihi, Oahu",HI,21.3414,157.8766,70
+16400000,"Halawa Stream Near Halawa, Molokai",HI,21.1586,156.7647,210
+16618000,"Kahakuloa Stream Near Honokohau, Maui",HI,20.9817,156.5572,330
+16713000,"Wailuku River At Hilo, Hawaii",HI,19.7286,155.0944,80
+16717000,"Honolii Stream Near Papaikou, Hawaii",HI,19.7667,155.1544,1540
+50092000,Rio Grande De Patillas Near Patillas,PR,18.0344,66.0328,nan
+50144000,Rio Grande De Anasco Near San Sebastian,PR,18.2847,67.0514,nan

@@ -607,6 +607,12 @@ symbols:
     concept: solubility-product
     volume: P2/10-when-does-a-stone-dissolve
     local: false
+  - latex: \Omega
+    macro: ""
+    meaning: saturation ratio
+    concept: solubility-product
+    volume: P2/10-when-does-a-stone-dissolve
+    local: false
   - latex: E
     macro: ""
     meaning: electrode potential

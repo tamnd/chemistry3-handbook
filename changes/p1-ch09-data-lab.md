@@ -1,0 +1,1 @@
+- Added: The data lab of P1 Chapter 9: thirty substances on two scales of electronegativity, their band gaps, and a border that the reader draws.

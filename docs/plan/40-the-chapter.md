@@ -82,7 +82,7 @@ The source format of the sister series (fenced blocks with a kind and a label) g
 ## Equations, formulas and structures
 
 - Formulas and reactions are typed with `\ce{...}`, so that the PDF, the web and the check read the same text. State symbols are given up to year 1 and where they matter later.
-- A structure in a figure comes from its record. Skeletal formulas are taught in O1; before it, the school volumes show all atoms or balls and sticks, and a figure in S21 shows the step.
+- A structure in a figure comes from its record. Skeletal formulas are taught in F4, Chapter 5, and O1 gives the practice; before F4, the school volumes show all atoms or balls and sticks, and a figure in S21 shows the step.
 - Curved arrows start at electrons (a bond or a lone pair) and end where the electrons go. The check compares the arrows with the bonds that change.
 - Energies of reaction are given with their basis: ΔH° or ΔG°, the temperature, and "per mole of reaction as written". Standard pressure is 1 bar.
 - Names follow the IUPAC recommendations. A common name (acetic acid, acetone) is given beside the systematic one at first use, and the volume then uses one of them.

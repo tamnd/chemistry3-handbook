@@ -1,0 +1,11 @@
+key: ball1991
+type: report
+authors: [James W. Ball, D. Kirk Nordstrom]
+title: "User's Manual for WATEQ4F, with Revised Thermodynamic Data Base and Test Cases for Calculating Speciation of Major, Trace, and Redox Elements in Natural Waters"
+publisher: U.S. Geological Survey
+number: Open-File Report 91-183
+year: 1991
+url: https://pubs.usgs.gov/of/1991/0183/report.pdf
+accessed: 2026-12-22
+open: true
+note: Table 2 has log K and the reaction enthalpy at 25 °C for the solids, ion pairs and complexes, and the coefficients of log K against the temperature for calcite and for carbon dioxide in water. The text has the formula for the activity coefficients.

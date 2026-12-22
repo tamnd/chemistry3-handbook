@@ -2,9 +2,9 @@
 title: Every element has its code
 ---
 
-In 1860 Gustav Kirchhoff and Robert Bunsen blew up 3 mg of a sodium salt with a little sugar in the corner of a large room. At the other end of the room stood a gas flame in front of a prism. After a few minutes the yellow line of sodium came up in the spectrum. It stayed for ten minutes, until the air was clean again. From the volume of the room they computed how much salt had been in the flame at one moment. The eye had seen less than a third of a *millionth* of a milligram [@kirchhoff1860].
+In 1860 Gustav Kirchhoff and Robert Bunsen sent 3 mg of a sodium salt into the air as a fine smoke, in the corner of a large room. At the other end of the room stood a gas flame in front of a prism. After a few minutes the yellow line of sodium came up in the spectrum. It stayed for ten minutes, until the air was clean again. From the volume of the room they computed how much salt had been in the flame at one moment. The eye had seen less than a third of a *millionth* of a milligram [@kirchhoff1860].
 
-No balance in the world could do that. (And do not repeat it. That mixture explodes in the hand.) How can light be so sure of an element?
+No balance in the world could do that. How can light be so sure of an element?
 
 ## A code that nothing can change {#sec:lin-a-code-that-nothing-can-change}
 
@@ -18,7 +18,7 @@ Kirchhoff and Bunsen tested this in long and careful work. They put chlorides, b
 Strong visible lines of six elements, at their measured places [@sansonetti2005]. The line of sodium is a pair, at 589.00 and 589.59 nm. Which of these gases makes a red sign?
 :::
 
-An electric current is one way to lift the electrons. A hot flame is another. If you bring a grain of a salt into a flame, some of it turns into free atoms, and the flame takes on a colour. @fig:lin-flame-colours has four metals. In a school laboratory you may see the first three with a teacher, behind goggles.
+An electric current is one way to lift the electrons. A hot flame is another. When a grain of a salt gets into a gas flame, some of it turns into free atoms, and the flame takes on a colour. @fig:lin-flame-colours has four metals. This is work for a school laboratory, where a teacher may show you the first three behind goggles, and not for the kitchen: the salts can harm you, and the hot grains spit.
 
 ::: figure fig:lin-flame-colours {fig=p1-05-flame-colours width=1}
 A drawing of four flames, and the lines behind their colours. The colours of the flames are only close to the true ones. The places of the lines are measured.
@@ -73,5 +73,5 @@ At the start of the chapter we asked where the other colours of hydrogen went. T
 2. Your grating film gives you a yellow line, somewhere between 583 and 593 nm. Sodium or helium? What do you look for next?
 3. Table salt and baking soda give the same yellow flame. Why?
 4. The line at 656.28 nm is bright in a tube with hydrogen and dark in the light of the sun. What is different?
-5. You heat a grain of iron until it is white, and you look through a prism. Then you do the same with iron vapour in a spark. What do you see in each case?
+5. In a workshop a grain of iron glows white. In a laboratory a spark lights up iron vapour. What does a prism show in each case?
 :::

@@ -6,11 +6,11 @@ title: Who Takes the Electron?
 Five coins, four pieces of wet card and a red lamp that shines. Each coin is zinc with a coat of copper, and sandpaper took the coat off one face of the lower four. A drawing, not a photograph, after [@exploratorium2026].
 :::
 
-Here is a trick from a science museum in San Francisco [@exploratorium2026]. Take five American coins of one cent. They are zinc inside and copper outside. Sand the copper off one face of four of them. Soak four small squares of card in salt water with a splash of vinegar. Stack coin, card, coin, card, as in @fig:ele-opening. Then touch the top and the bottom of the stack with the two wires of a small red lamp. The lamp lights up.
+Here is a trick from a science museum in San Francisco [@exploratorium2026]. A guide takes five American coins of one cent. They are zinc inside and copper outside. She has sanded the copper off one face of four of them. Four small squares of card come out of salt water with a splash of vinegar. She stacks coin, card, coin, card, as in @fig:ele-opening. Then the two wires of a small red lamp touch the top and the bottom of the stack. The lamp lights up.
 
-Look for the battery in this pile. The coins sat in a purse for years and never lit anything. Salt and vinegar were in the kitchen, and the card is card. You put together things that do nothing, and now something pushes a current through a lamp.
+Look for the battery in this pile. The coins sat in a purse for years and never lit anything. Salt and vinegar were in the kitchen, and the card is card. She put together things that do nothing, and now something pushes a current through a lamp.
 
-The museum gives some clues. Each layer of zinc, wet card and copper gives a little more than 0.6 volt. The red lamp needs about 1.7 volts, so one layer or two leave it dark. The stack can shine for a day, and it grows faint while the card dries. Wet the card again, and it recovers.
+The museum gives some clues. Each layer of zinc, wet card and copper gives a little more than 0.6 volt. The red lamp needs about 1.7 volts, so one layer or two leave it dark. The stack can shine for a day, and it grows faint while the card dries. When the card is wet again, it recovers.
 
 So the water matters, and the two metals matter. But what does each of them do? What leaves the zinc, and where does it go? And why 0.6 volt? You will not find a zinc cell of 600 volts anywhere, however large you build it. Something sets this number, and it is not the size of the coin.
 

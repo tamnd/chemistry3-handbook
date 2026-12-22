@@ -27,3 +27,19 @@ title: Answers
 4. In group 14. The jump comes after four electrons, so the outer shell had four. The element is carbon.
 5. The formula is made for one electron and one nucleus. The first electron of sodium has ten others beside it that hide most of the nucleus. The last one has nobody else in the atom.
 :::
+
+::: answer chk:taking-one-more
+1. Yes. This table counts with the other sign. Chlorine would stand in it with −349. In our sign the value of bromine is +325 kJ/mol, or 3.36 eV.
+2. Carbon, with 1.26 eV. Its two 2p electrons leave one room empty, and the guest gets it. In nitrogen all three rooms have one electron, so the guest must share, and the push uses up the whole gain.
+3. Two, both in 3s. It is possible. A sodium atom gives out 0.55 eV when it takes one electron.
+4. Sodium has 11 protons and fluorine 9, and in both the same nine companions do the hiding. In $\ce{Na+}$ much more pull is left, and the electrons are closer in.
+5. The opposite. The first electron brings 141 kJ/mol. For the second one you pay 700 or 800 kJ/mol, full shell or not, because the ion is already negative.
+:::
+
+::: answer chk:one-number-for-pull
+1. The mean is 339.3 kJ/mol and the surplus is 92.3 kJ/mol, which is 0.957 eV for one bond. The root is 0.98. The table gives $3.16 - 2.20 = 0.96$.
+2. Fluorine in HF, 3.98 against 2.20. Hydrogen in NaH, 2.20 against 0.93. Carbon in $\ce{CH4}$, 2.55 against 2.20, but the difference is small and the charge is too.
+3. Pauling's numbers are made from bond energies, and nobody has a bond of neon to measure. Allen's are made from the prices of electrons in a single atom, and neon has those.
+4. No. The first is on Pauling's scale and the second on Allen's. Compare chlorine only with elements from the same table.
+5. The effective charge by Slater's rules, and the electronegativity up to chlorine. The rules of Slater cannot show a step, because every new outer electron counts the same in them.
+:::

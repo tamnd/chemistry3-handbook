@@ -27,9 +27,9 @@ Left: a ball goes to and fro in a box, and up and down on the way. Each hit on t
 :::: derivation der:gas-hits (From one ball to a gas)
 The box has the volume $V$ and the length $l$, so each end wall has the area $V/l$. A ball of the mass $m$ flies in it. Split its velocity into $v_x$ toward the right wall, and $v_y$ and $v_z$ along that wall.
 
-1. *One hit.* At the wall $v_x$ becomes $-v_x$. The ball had the momentum $mv_x$ and now has $-mv_x$. The wall takes up the difference, $2mv_x$.
+1. *One hit.* At the wall $v_x$ becomes $-v_x$. Momentum is mass times velocity. The ball had the momentum $mv_x$ toward the wall, and now it has $-mv_x$. The wall takes up the difference, $2mv_x$.
 2. *How often?* The ball must go to the left wall and back, a way of $2l$. That takes the time $2l/v_x$. What the ball does up and down on this trip changes nothing.
-3. *The force.* A force is the push for each second. In the mean it is
+3. *The force.* A force is the momentum handed over in each second. In the mean it is
 $$ \frac{2mv_x}{2l/v_x} = \frac{mv_x^2}{l}. $$
 4. *All balls.* For $N$ balls you add $N$ such terms. Write $\overline{v_x^2}$ for the mean of $v_x^2$ over all balls. The force is $Nm\,\overline{v_x^2}/l$. The pressure is the force on each unit of area. Divide by the area $V/l$, and the length drops out:
 $$ pV = Nm\,\overline{v_x^2}. $$

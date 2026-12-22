@@ -54,7 +54,7 @@ The table gives each part as the pot saw it. A part with a minus is missing from
 
 With one letter, hydrogen burned in oxygen. With two letters, oxygen burned in hydrogen. Set I is from January to March 1930, near 25 °C, and Set II from April and May, near 30 °C.
 
-**The heater.** The heat capacity of the pot, with all of its corrections, was 15,725.9 J/K in Set I and 15,720.9 J/K in Set II. The first is the mean of 11 runs, with the standard error 1.0 J/K. The second is the mean of 5 runs, with 0.8 J/K.
+**The heater.** The heat capacity of the pot, with all of its corrections, was 15,725.9 J/K in Set I and 15,720.9 J/K in Set II. The first is the mean of 11 runs, with the standard error 1.0 J/K. The second is the mean of 5 runs, with 0.8 J/K. Rossini gave the first of these five a weight of one third.
 
 **Your work.**
 
@@ -107,5 +107,6 @@ The result of 1931 in three units, each with its ± 40 J, and the value of the t
 
 - Hydrogen in oxygen, or oxygen in hydrogen: does it matter which gas burns in which? Compare the full dots with the rings.
 - Leave out run D. How far does the mean of Set I move, and how far does its standard error? Is there a good reason to leave it out?
+- The five runs with the heater in Set II are 15,716.2, 15,721.6, 15,722.2, 15,720.4 and 15,720.9 J/K. The first has the weight of one third. Take the plain mean instead. What does this do to the heat of Set II? How would you decide on such a weight, and when: before you see the result, or after?
 - The printed tables have misprints. In `data/P2/rossini-1931/extract/` you find all the columns. In one run of `combustion.csv` the rise times the heat capacity does not give the total. Find it, and find the digit. In `calibration.csv` one energy is off by exactly 1000 J.
 - @exr:hea-rossini-joule asks why the heater helps against one kind of error and not against the other.

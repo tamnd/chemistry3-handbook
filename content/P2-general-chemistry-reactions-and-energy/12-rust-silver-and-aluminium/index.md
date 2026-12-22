@@ -36,4 +36,4 @@ The answers are: the anode, and the electrons go away from it to the cathode; 1.
 
 ## Predict
 
-Take four jars and four bright iron nails. Put tap water into the first jar and salt water into the second. The third gets vinegar. The fourth gets water that has boiled for some minutes and cooled under a lid, and a layer of cooking oil on top of it. Leave them for a week. Which nail has the most rust, and which the least? Write down the order, and a reason for each place in it. One of the four will do something that has no place in your order. Section 12.1 comes back to the jars, and at the end of the chapter you can set them up.
+Think of four open jars with a bright iron nail in each. The first jar has tap water, and the second has salt water. The third has vinegar. The fourth has water that has boiled for some minutes and cooled, with a layer of cooking oil on top of it. They stand for a week. Which nail has the most rust, and which the least? Write down the order, and a reason for each place in it. One of the four will do something that has no place in your order. Section 12.1 comes back to the jars. This is a question for paper, so do not set them up.

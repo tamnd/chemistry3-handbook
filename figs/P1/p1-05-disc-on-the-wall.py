@@ -8,6 +8,8 @@ from _p1_05 import SHADE, colour, glass
 from chb.figlib import BACK, FULL, figure
 from chb.figlib import physics as ph
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 FAR = 500.0                                                             # mm from the card to the disc
 SPOTS = {w: FAR * math.tan(math.asin(w / 1600)) for w in (656.28, 486.13)}
 assert [round(math.degrees(math.asin(w / 1600)), 1) for w in SPOTS] == [24.2, 17.7]

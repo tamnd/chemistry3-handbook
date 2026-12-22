@@ -96,7 +96,7 @@ If the way back is rare, the fraction is 1, and the law has the order one in iod
 The form fits, and the numbers still do not: some mixtures of the two papers are alike, and the laws give them different times. So on which side does your glass stand? @fig:fas-two-clock-models shows a test that keeps the two laws apart: take half the peroxide. One law says that the wait stays. The other says that it doubles. Two cups and a stopwatch can rule out one of them for your glass.
 
 ::: figure fig:fas-two-clock-models {fig=p2-06-two-clock-models width=0.8}
-Two models of the clock and one test. With half the peroxide, the model of 2019 keeps its 480 s [@kerr2019]; that of 2025 goes from 149 s to 300 s [@alsaleh2025]. Computed for glass 1 of the home lab at 22 °C, with an assumed activation energy of 56 kJ/mol for the slow step.
+Two models of the clock and one test. With half the peroxide, the model of 2019 keeps its 480 s [@kerr2019]; that of 2025 goes from 149 s to 300 s [@alsaleh2025]. Computed for glass 1 of the home lab at 22 °C, with an activation energy of 56 kJ/mol for the slow step. Neither paper measured it. We took it from a teaching text on peroxide with iodide [@dolhun2012].
 :::
 
 ::: check chk:the-slowest-step

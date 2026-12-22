@@ -12,7 +12,7 @@ Here c0, b0, m0 and p0 are the vitamin C, the iodine molecules, all the iodine a
 ## What is chosen and what is measured
 
 - ks = 0.57 L/(mol s) and k2 = 0.0663 L/(mol s) are the fitted constants of the two papers. Both papers put water at 40 °C in the glass, so the program takes both constants for 40 °C. The papers do not give the temperature of the mixture itself.
-- The activation energy of the slow step is an assumption, 56 kJ/mol. It is the value for hydrogen peroxide with iodide in teaching texts (Sweeney and others 2014, doi 10.1021/ed500116g, abstract). The primary paper (Liebhafsky and Mohammad 1933, doi 10.1021/ja01337a010) was not read. Neither paper on the clock has a second temperature.
+- The activation energy of the slow step is an assumption, 56 kJ/mol. It is the value for hydrogen peroxide with iodide in a teaching text of MIT OpenCourseWare (Dolhun and Shakhashiri 2012), which takes it from a book of Moelwyn-Hughes of 1947 that was not read. The primary paper (Liebhafsky and Mohammad 1933, doi 10.1021/ja01337a010) was not read. Neither paper on the clock has a second temperature.
 - The papers say that the other steps are much faster and give no value. k1/ks = 10^4 in the first law, and k3/k2 = 10^5, k4 = k2 and k1 = 100 k3 in the second, are choices of this program.
 - The scatter of a time is 10 percent. The nine pairs of the paper of 2019 have 9.8 percent.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.37pt" height="186.91pt" viewBox="0 0 289.37 186.91">
 <!-- figure p1-05-disc-on-the-wall from figs/P1/p1-05-disc-on-the-wall.py, function disc_on_the_wall; fig:lin-disc-on-the-wall -->
-<metadata id="m3-figure">{"name": "p1-05-disc-on-the-wall", "source": "figs/P1/p1-05-disc-on-the-wall.py", "function": "disc_on_the_wall", "labels": ["fig:lin-disc-on-the-wall"], "sha256": "ffecdb21c419a933e10f6af599df00b7efb5162737927749ff265ff2b3815751", "kind": "apparatus", "alt": "Seen from above. A lamp sends light through a slit in the middle of a card. The light meets a whole disc 500 millimetres behind the card at a right angle. Beside the slit, on the card, a blue green spot appears 159 millimetres and a red spot 225 millimetres away. The angle of the red ray at the disc is 24.2 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-disc-on-the-wall", "source": "figs/P1/p1-05-disc-on-the-wall.py", "function": "disc_on_the_wall", "labels": ["fig:lin-disc-on-the-wall"], "sha256": "2f904115beab4be525fef86e624617cd8510548ac3eb587b6c2d546e86741ea5", "kind": "apparatus", "alt": "Seen from above. A lamp sends light through a slit in the middle of a card. The light meets a whole disc 500 millimetres behind the card at a right angle. Beside the slit, on the card, a blue green spot appears 159 millimetres and a red spot 225 millimetres away. The angle of the red ray at the disc is 24.2 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

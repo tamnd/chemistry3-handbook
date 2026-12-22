@@ -24,6 +24,8 @@ def lab_enthalpy_compare(c):
         c.segment((x, OWN[k] - U_OWN[k]), (x, OWN[k] + U_OWN[k]), color=colour, width=1.2)
         c.point((x, OWN[k]), r=2.0, color=colour)
     c.point((DH_FAR["Epsom"], OWN["Epsom"]), hollow=True, r=2.0, color=WATER)
-    for k, dx, dy, pos in (("NaCl", 3, -1, "right"), ("Epsom", -9, 1, "left"), ("Baking", 3, -1, "right"), ("Dry", 3, -1, "right"),
+    for k, dx, dy, pos in (("NaCl", 3, -1, "right"), ("Epsom", -14, 14, "left"), ("Baking", 3, -1, "right"), ("Dry", 3, -1, "right"),
                            ("Crystals", -3, 1, "left")):
         c.text((DH[k] + dx, OWN[k] + dy), SHORT[k], pos=pos)
+    for x in (DH_FAR["Epsom"], DH["Epsom"]):
+        c.segment((DH["Epsom"] - 13, OWN["Epsom"] + 13), (x - 0.8, OWN["Epsom"] + 3), color="muted", width=0.5)

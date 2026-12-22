@@ -6,6 +6,8 @@ from _p1_05 import HC, MOLAR, colour
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 WAVES = (1000, 700, 600, 500, 400, 300, 200)
 CL2, O2 = 2 * 121.301, 2 * 249.18
 assert round(HC * MOLAR / CL2) == 493 and round(HC * MOLAR / O2) == 240

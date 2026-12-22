@@ -87,7 +87,7 @@ Các lượng này theo ba phiên bản nhà bếp đã công bố [@wright2002a
 | 11 | 2,4 | 3,0 | 2,1 | 3,0 | phòng | 480 | 150 | |
 | 12 đến 14 | 2,0 | 2,8 | 2,7 | 3,0 | phòng | 431 | 125 | |
 
-Hai cột mô phỏng do chương trình `P2/vitamin-c-clock` tính, cho phòng ở 22 °C. Mỗi cột lấy định luật và hằng số của một bài báo, cùng năng lượng hoạt hoá 56 kJ/mol mà chúng tôi giả định [@sweeney2014]. Chúng tôi coi cả hai hằng số như thể các cốc trong hai bài báo ở 40 °C, bằng nhiệt độ nước máy mà họ dùng. Hai bài báo không cho biết các cốc ấm đến mức nào. Hai cột khác nhau ba lần, nên cốc đầu tiên của bạn định ra thang thời gian.
+Hai cột mô phỏng do chương trình `P2/vitamin-c-clock` tính, cho phòng ở 22 °C. Mỗi cột lấy định luật và hằng số của một bài báo, cùng năng lượng hoạt hoá 56 kJ/mol. Con số này là giả định của chúng tôi, vì không bài báo nào đo ở nhiệt độ thứ hai (xem @fig:fas-two-clock-models). Chúng tôi coi cả hai hằng số như thể các cốc trong hai bài báo ở 40 °C, bằng nhiệt độ nước máy mà họ dùng. Hai bài báo không cho biết các cốc ấm đến mức nào. Hai cột khác nhau ba lần, nên cốc đầu tiên của bạn định ra thang thời gian.
 
 :::
 

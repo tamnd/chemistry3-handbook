@@ -727,7 +727,7 @@
     vi: tích số tan
   forms:
     en: [solubility products]
-  home: P2/10-when-does-a-stone-dissolve
+  home: P2/10-when-does-a-stone-dissolve/02-solubility-product
   prerequisites: [precipitate, equilibrium-constant]
   first_met: S18
 - id: oxidation-number

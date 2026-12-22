@@ -1,0 +1,19 @@
+{
+  "alone_per_s": 0.002,
+  "back_per_s": 0.00055556,
+  "cat_per_s": 1,
+  "command": "go run ./P2/busy-enzymes -enzymes 10 -substrate 1000 -on 0.01 -off 9 -cat 1 -end 300 -k 2 -alone 0.002 -runs 200 -seed 1913 -out DIR",
+  "end_ratio_with": 2.006,
+  "end_ratio_with_error": 0.0095,
+  "end_ratio_without": 2.0023,
+  "end_ratio_without_error": 0.0086,
+  "enzymes": 10,
+  "k": 2,
+  "largest_rate_per_s": 10,
+  "michaelis_molecules": 1000,
+  "off_per_s": 9,
+  "on_per_s": 0.01,
+  "runs": 200,
+  "seed": 1913,
+  "substrate": 1000
+}

@@ -6,9 +6,9 @@ title: What Does an Equation Promise?
 One glass at four moments. Water, baking soda, citric acid, the glass and two papers weigh 300.0 g together. Two minutes later the scale shows 5 g less. A drawing. The readings come from a small model, and not from a measurement.
 :::
 
-Put a kitchen scale on the table, and a wide glass with some water on the scale. Beside the glass lie two papers. One holds two teaspoons of baking soda, the other one and a half of citric acid. The scale shows \qty{300.0}{g} for everything.
+A kitchen scale stands on the table, and a wide open glass with some water stands on the scale. (Watch first. When you do it yourself, take the small amounts of @lab:eqp-lost-mass and put on safety glasses.) Beside the glass lie two papers. One holds two teaspoons of baking soda, the other one and a half of citric acid. The scale shows \qty{300.0}{g} for everything.
 
-Now tip both powders into the water and lay the papers back. You hear a hiss. White foam climbs up the glass, and falls again. And while you watch the foam, the number on the scale goes down, as in @fig:eqp-opening.
+Now somebody tips both powders into the water and lays the papers back. You hear a hiss. White foam climbs up the glass, and falls again. And while you watch the foam, the number on the scale goes down, as in @fig:eqp-opening.
 
 Nobody took anything away. You did not spill a drop. After two minutes the glass is calm, the number stands still, and \qty{5}{g} are missing. That is the mass of a sheet of printer paper.
 
@@ -43,4 +43,4 @@ The answers are \qty{18.015}{g}; \qty{0.119}{mol}; three sandwiches, with four s
 
 ## Predict
 
-You do it again with a new glass. This time you take twice as much baking soda and the same citric acid. Does the scale go down by the same 5 grams, by twice as much, or by something in between? Write your answer and a reason on a piece of paper. Later in this chapter you compute it, and the lab lets you ask the glass.
+Think of a new glass, as wide and as open as the first. This time there is twice as much baking soda and the same citric acid. Does the scale go down by the same 5 grams, by twice as much, or by something in between? Write your answer and a reason on a piece of paper. Later in this chapter you compute it, and the lab lets you ask a cup with smaller amounts.

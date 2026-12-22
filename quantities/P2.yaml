@@ -262,3 +262,18 @@
   dim: N L^-3
   unit: mol/m^3
   home: P2/07-the-way-over-the-hill
+- symbol: s
+  name: solubility, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/10-when-does-a-stone-dissolve
+- symbol: x
+  name: concentration of an ion that is in the water already, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/10-when-does-a-stone-dissolve
+- symbol: \Omega
+  name: saturation ratio
+  dim: 1
+  unit: 1
+  home: P2/10-when-does-a-stone-dissolve

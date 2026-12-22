@@ -149,4 +149,4 @@ These are the causes that we expect. No reader has sent a result yet.
 
 - **Weigh the oxygen.** Put the tall cup and the small cup on the scale before you mix and after 6 minutes. If the scale carries only 150 g, use half of each amount. For each mole of peroxide 16.00 g of oxygen leave, so 100 g of a good solution lose 1.41 g. A little water goes too. How much peroxide does your bottle hold? And what is your $\Delta H$ with this extent?
 - **Use Hess's law.** Stir 8.00 g of soda into 100 g of water with no acid, and find $\Delta T$. The table says a fall of 4.1 K. Take the $\Delta H$ of this cup from the one of the soda cup. Which reaction does the difference belong to?
-- **On another day, take half of the soda** and the same acid. Which of the three stays the same: $\Delta T$, the heat, $\Delta H$? Decide before you mix.
+- **On another day, take half of the soda** and the same acid. (You need 4 g of soda and 10 g of acid more than the list has.) Which of the three stays the same: $\Delta T$, the heat, $\Delta H$? Decide before you mix.

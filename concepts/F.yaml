@@ -262,6 +262,103 @@
   prerequisites: []
 
 # F3 Measurement and Statistics for Chemists
+- id: measurand
+  term:
+    en: measurand
+  forms:
+    en: [measurands]
+  home: F3/01-what-is-a-measurement
+  prerequisites: []
+- id: resolution
+  term:
+    en: resolution
+  home: F3/01-what-is-a-measurement
+  prerequisites: []
+- id: standard-uncertainty
+  term:
+    en: standard uncertainty
+  forms:
+    en: [standard uncertainties]
+  home: F3/01-what-is-a-measurement
+  prerequisites: [measurand]
+- id: measurement-error
+  term:
+    en: measurement error
+  forms:
+    en: [measurement errors]
+  home: F3/01-what-is-a-measurement
+  prerequisites: [measurand]
+- id: base-unit
+  term:
+    en: base unit
+  forms:
+    en: [base units]
+  home: F3/02-the-units-of-chemistry
+  prerequisites: []
+- id: mass-fraction
+  term:
+    en: mass fraction
+  forms:
+    en: [mass fractions]
+  home: F3/02-the-units-of-chemistry
+  prerequisites: []
+- id: histogram
+  term:
+    en: histogram
+  forms:
+    en: [histograms]
+  home: F3/03-scatter
+  prerequisites: []
+- id: standard-deviation
+  term:
+    en: standard deviation
+  forms:
+    en: [standard deviations]
+  home: F3/03-scatter
+  prerequisites: []
+- id: standard-deviation-of-the-mean
+  term:
+    en: standard deviation of the mean
+  forms:
+    en: [standard deviations of the mean]
+  home: F3/03-scatter
+  prerequisites: [standard-deviation]
+- id: normal-distribution
+  term:
+    en: normal distribution
+  forms:
+    en: [normal distributions]
+  home: F3/03-scatter
+  prerequisites: [histogram, standard-deviation]
+- id: trueness
+  term:
+    en: trueness
+  home: F3/04-trueness-and-precision
+  prerequisites: [measurement-error]
+- id: precision
+  term:
+    en: precision
+  home: F3/04-trueness-and-precision
+  prerequisites: [standard-deviation]
+- id: bias
+  term:
+    en: bias
+  forms:
+    en: [biases]
+  home: F3/04-trueness-and-precision
+  prerequisites: [trueness]
+- id: blank
+  term:
+    en: blank
+  forms:
+    en: [blanks]
+  home: F3/04-trueness-and-precision
+  prerequisites: [bias]
+- id: repeatability
+  term:
+    en: repeatability
+  home: F3/04-trueness-and-precision
+  prerequisites: [precision]
 - id: uncertainty-budget
   term:
     en: uncertainty budget
@@ -269,11 +366,138 @@
     en: [uncertainty budgets]
   home: F3/05-the-budget
   prerequisites: []
+- id: type-a-evaluation
+  term:
+    en: type A evaluation
+  forms:
+    en: [type A evaluations]
+  home: F3/05-the-budget
+  prerequisites: [standard-uncertainty, standard-deviation-of-the-mean]
+- id: type-b-evaluation
+  term:
+    en: type B evaluation
+  forms:
+    en: [type B evaluations]
+  home: F3/05-the-budget
+  prerequisites: [standard-uncertainty]
 - id: propagation-of-uncertainty
   term:
     en: propagation of uncertainty
   home: F3/06-combining
   prerequisites: [uncertainty-budget]
+- id: correlated-uncertainties
+  term:
+    en: correlated uncertainties
+  home: F3/06-combining
+  prerequisites: [propagation-of-uncertainty]
+- id: coverage-factor
+  term:
+    en: coverage factor
+  forms:
+    en: [coverage factors]
+  home: F3/07-reporting
+  prerequisites: [standard-uncertainty]
+- id: confidence-interval
+  term:
+    en: confidence interval
+  forms:
+    en: [confidence intervals]
+  home: F3/07-reporting
+  prerequisites: [coverage-factor]
+- id: significant-digits
+  term:
+    en: significant digits
+  forms:
+    en: [significant digit]
+  home: F3/07-reporting
+  prerequisites: []
+- id: t-test
+  term:
+    en: t-test
+  forms:
+    en: [t-tests]
+  home: F3/08-comparing-two-means
+  prerequisites: [standard-deviation-of-the-mean]
+- id: p-value
+  term:
+    en: p-value
+  forms:
+    en: [p-values]
+  home: F3/08-comparing-two-means
+  prerequisites: [t-test]
+- id: paired-comparison
+  term:
+    en: paired comparison
+  forms:
+    en: [paired comparisons]
+  home: F3/08-comparing-two-means
+  prerequisites: [t-test]
+- id: least-squares
+  term:
+    en: least squares
+  home: F3/09-a-line-through-points
+  prerequisites: []
+- id: residual
+  term:
+    en: residual
+  forms:
+    en: [residuals]
+  home: F3/09-a-line-through-points
+  prerequisites: [least-squares]
+- id: coefficient-of-determination
+  term:
+    en: coefficient of determination
+  forms:
+    en: [coefficients of determination]
+  home: F3/09-a-line-through-points
+  prerequisites: [residual]
+- id: outlier
+  term:
+    en: outlier
+  forms:
+    en: [outliers]
+  home: F3/10-outliers
+  prerequisites: [standard-deviation]
+- id: median
+  term:
+    en: median
+  forms:
+    en: [medians]
+  home: F3/10-outliers
+  prerequisites: []
+- id: median-absolute-deviation
+  term:
+    en: median absolute deviation
+  forms:
+    en: [median absolute deviations]
+  home: F3/10-outliers
+  prerequisites: [median]
+- id: reproducibility
+  term:
+    en: reproducibility
+  home: F3/11-many-laboratories
+  prerequisites: [repeatability]
+- id: interlaboratory-trial
+  term:
+    en: interlaboratory trial
+  forms:
+    en: [interlaboratory trials]
+  home: F3/11-many-laboratories
+  prerequisites: [reproducibility]
+- id: reference-material
+  term:
+    en: reference material
+  forms:
+    en: [reference materials]
+  home: F3/11-many-laboratories
+  prerequisites: [bias]
+- id: weighted-mean
+  term:
+    en: weighted mean
+  forms:
+    en: [weighted means]
+  home: F3/11-many-laboratories
+  prerequisites: [standard-uncertainty]
 - id: standard-atomic-weight
   term:
     en: standard atomic weight
@@ -281,8 +505,81 @@
     en: [standard atomic weights]
   home: F3/12-atomic-weights
   prerequisites: [isotope]
+- id: isotope-delta
+  term:
+    en: isotope delta
+  forms:
+    en: [isotope deltas]
+  home: F3/12-atomic-weights
+  prerequisites: [isotope]
+- id: isotopic-abundance
+  term:
+    en: isotopic abundance
+  forms:
+    en: [isotopic abundances]
+  home: F3/12-atomic-weights
+  prerequisites: [isotope]
+- id: defining-constant
+  term:
+    en: defining constant
+  forms:
+    en: [defining constants]
+  home: F3/13-the-constants
+  prerequisites: [base-unit]
+- id: adjustment-of-constants
+  term:
+    en: adjustment of constants
+  home: F3/13-the-constants
+  prerequisites: [weighted-mean]
 
 # F4 The Language of Chemistry: Names, Formulas and Structures
+- id: trivial-name
+  term:
+    en: trivial name
+  forms:
+    en: [trivial names]
+  home: F4/01-why-names-fail
+  prerequisites: [chemical-formula]
+- id: molecular-formula
+  term:
+    en: molecular formula
+  forms:
+    en: [molecular formulas]
+  home: F4/02-symbols-and-formulas
+  prerequisites: [chemical-formula, molecule]
+- id: formula-unit
+  term:
+    en: formula unit
+  forms:
+    en: [formula units]
+  home: F4/02-symbols-and-formulas
+  prerequisites: [chemical-formula, salt]
+- id: condensed-formula
+  term:
+    en: condensed formula
+  forms:
+    en: [condensed formulas]
+  home: F4/02-symbols-and-formulas
+  prerequisites: [molecular-formula]
+- id: hydrate
+  term:
+    en: hydrate
+  forms:
+    en: [hydrates]
+  home: F4/03-ions-and-salts
+  prerequisites: [formula-unit]
+- id: stock-name
+  term:
+    en: Stock name
+  forms:
+    en: [Stock names]
+  home: F4/03-ions-and-salts
+  prerequisites: [ion, chemical-formula]
+- id: cis-trans-isomers
+  term:
+    en: cis-trans isomers
+  home: F4/04-complexes
+  prerequisites: [coordination-complex]
 - id: skeletal-formula
   term:
     en: skeletal formula
@@ -291,6 +588,55 @@
     en: [skeletal formulas]
   home: F4/05-skeletons
   prerequisites: [chemical-formula]
+- id: degree-of-unsaturation
+  term:
+    en: degree of unsaturation
+  forms:
+    en: [degrees of unsaturation]
+  home: F4/05-skeletons
+  prerequisites: [molecular-formula]
+- id: wedge-drawing
+  term:
+    en: wedge drawing
+  forms:
+    en: [wedge drawings]
+  home: F4/06-drawing-in-depth
+  prerequisites: [skeletal-formula]
+- id: newman-projection
+  term:
+    en: Newman projection
+  forms:
+    en: [Newman projections]
+  home: F4/06-drawing-in-depth
+  prerequisites: [wedge-drawing]
+- id: chair-form
+  term:
+    en: chair form
+  forms:
+    en: [chair forms]
+  home: F4/06-drawing-in-depth
+  prerequisites: [wedge-drawing]
+- id: fischer-projection
+  term:
+    en: Fischer projection
+  forms:
+    en: [Fischer projections]
+  home: F4/06-drawing-in-depth
+  prerequisites: [wedge-drawing]
+- id: haworth-projection
+  term:
+    en: Haworth projection
+  forms:
+    en: [Haworth projections]
+  home: F4/06-drawing-in-depth
+  prerequisites: [fischer-projection]
+- id: fishhook-arrow
+  term:
+    en: fishhook arrow
+  forms:
+    en: [fishhook arrows]
+  home: F4/07-arrows
+  prerequisites: [covalent-bond]
 - id: systematic-name
   term:
     en: systematic name
@@ -299,3 +645,114 @@
     en: [systematic names]
   home: F4/08-chains-and-branches
   prerequisites: [chemical-formula]
+- id: parent-chain
+  term:
+    en: parent chain
+  forms:
+    en: [parent chains]
+  home: F4/08-chains-and-branches
+  prerequisites: [systematic-name]
+- id: locant
+  term:
+    en: locant
+  forms:
+    en: [locants]
+  home: F4/08-chains-and-branches
+  prerequisites: [parent-chain]
+- id: constitutional-isomers
+  term:
+    en: constitutional isomers
+  home: F4/08-chains-and-branches
+  prerequisites: [molecular-formula]
+- id: suffix-of-a-name
+  term:
+    en: suffix
+  forms:
+    en: [suffixes]
+  home: F4/09-groups
+  prerequisites: [systematic-name]
+- id: order-of-groups
+  term:
+    en: order of groups
+  home: F4/09-groups
+  prerequisites: [suffix-of-a-name]
+- id: ortho-meta-para
+  term:
+    en: ortho, meta and para
+  home: F4/10-rings-and-trivial-names
+  prerequisites: [locant]
+- id: heterocycle
+  term:
+    en: heterocycle
+  forms:
+    en: [heterocycles]
+  home: F4/10-rings-and-trivial-names
+  prerequisites: [skeletal-formula]
+- id: bicyclic-name
+  term:
+    en: bicyclic name
+  forms:
+    en: [bicyclic names]
+  home: F4/10-rings-and-trivial-names
+  prerequisites: [parent-chain]
+- id: stereodescriptor
+  term:
+    en: stereodescriptor
+  forms:
+    en: [stereodescriptors]
+  home: F4/11-left-and-right
+  prerequisites: [wedge-drawing, systematic-name]
+- id: e-z-isomers
+  term:
+    en: E and Z isomers
+  home: F4/11-left-and-right
+  prerequisites: [stereodescriptor]
+- id: meso-form
+  term:
+    en: meso form
+  forms:
+    en: [meso forms]
+  home: F4/11-left-and-right
+  prerequisites: [stereodescriptor]
+- id: line-notation
+  term:
+    en: line notation
+  forms:
+    en: [line notations]
+  home: F4/12-lines-for-computers
+  prerequisites: [skeletal-formula]
+- id: inchi
+  term:
+    en: InChI
+  forms:
+    en: [InChIs]
+  home: F4/12-lines-for-computers
+  prerequisites: [line-notation]
+- id: inchikey
+  term:
+    en: InChIKey
+  forms:
+    en: [InChIKeys]
+  home: F4/12-lines-for-computers
+  prerequisites: [inchi]
+- id: cas-number
+  term:
+    en: CAS number
+  forms:
+    en: [CAS numbers]
+  home: F4/12-lines-for-computers
+  prerequisites: [chemical-formula]
+- id: nonproprietary-name
+  term:
+    en: nonproprietary name
+  forms:
+    en: [nonproprietary names]
+  home: F4/13-names-in-the-world
+  prerequisites: [trivial-name]
+- id: systematic-element-name
+  term:
+    en: systematic element name
+  forms:
+    en: [systematic element names]
+  home: F4/13-names-in-the-world
+  prerequisites: [proton-number]

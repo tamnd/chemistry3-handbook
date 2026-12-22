@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.21pt" height="144.9pt" viewBox="0 0 376.21 144.9">
 <!-- figure p1-05-opening from figs/P1/p1-05-opening.py, function opening; fig:lin-opening -->
-<metadata id="m3-figure">{"name": "p1-05-opening", "source": "figs/P1/p1-05-opening.py", "function": "opening", "labels": ["fig:lin-opening"], "sha256": "123f41c6545df5cae893016f3eab20376004ee8dff140d3f43e82d98ba0887e8", "kind": "spectrum", "alt": "Two strips over one scale of wavelength from 380 to 750 nanometres. The upper strip runs without a gap from violet over blue, green, yellow and orange to red. The lower strip is dark and has four thin lines: violet at 410.2, blue violet at 434.0, blue green at 486.1 and red at 656.3 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-opening", "source": "figs/P1/p1-05-opening.py", "function": "opening", "labels": ["fig:lin-opening"], "sha256": "8b0649b5384dda9ad31ab0eb4961f01b85bada6b6ff65d4b2ecffd90e86f4676", "kind": "spectrum", "alt": "Two strips over one scale of wavelength from 380 to 750 nanometres. The upper strip runs without a gap from violet over blue, green, yellow and orange to red. The lower strip is dark and has four thin lines: violet at 410.2, blue violet at 434.0, blue green at 486.1 and red at 656.3 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,56 @@
+# P1, chapter 8. One of five properties along a row or down a column of the main groups. The values are those of the figures
+# of the chapter: covalent radii of Cordero and co-authors 2008, effective charges by the rules of Slater, ionization energies
+# from the NIST Atomic Spectra Database, electron affinities from the NIST WebBook and PubChem (0: no lasting ion),
+# electronegativities on the scale of Pauling. The still picture is figs/P1/p1-08-trend-explorer.py.
+inputs:
+  - key: p
+    label: {en: "Property (1 radius, 2 effective charge, 3 ionization energy, 4 electron affinity, 5 electronegativity)", vi: "Tính chất (1 bán kính, 2 điện tích hiệu dụng, 3 năng lượng ion hóa, 4 ái lực electron, 5 độ âm điện)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: w
+    label: {en: "Where to walk (1 to 3: rows 2 to 4; 4 to 11: the eight columns)", vi: "Đi theo đường nào (1 đến 3: chu kì 2 đến 4; 4 đến 11: tám nhóm)"}
+    min: 1
+    max: 11
+    step: 1
+    start: 2
+readout:
+  - key: against
+    label: {en: "Steps against the trend", vi: "Số bước ngược xu hướng"}
+    digits: 0
+say:
+  fits:
+    en: "Every step follows the trend. Choose another line, or another property."
+    vi: "Bước nào cũng theo đúng xu hướng. Hãy chọn đường khác hoặc tính chất khác."
+  breaks:
+    en: "The brown elements go against the trend: {who}. Can you say why?"
+    vi: "Các nguyên tố màu nâu đi ngược xu hướng: {who}. Bạn giải thích được không?"
+  shield:
+    en: "Down a column this charge grows slowly or not at all. The shells grow, and that decides."
+    vi: "Đi xuống một nhóm, điện tích này tăng chậm hoặc không tăng. Lớp electron rộng ra, và điều đó quyết định."
+  few:
+    en: "Helium, neon and argon have no value on this scale, because it is made from bonds."
+    vi: "Heli, neon và argon không có giá trị trên thang này, vì thang được lập từ các liên kết."
+# By hand: Al 5.986 < Mg 7.646 and S 10.360 < P 10.487; O 13.618 < N; Cl 3.613 > F 3.401; Ga 1.81 > Al 1.61.
+checks:
+  - in: {p: 3, w: 2}
+    out: {against: 2, who: "Al, S", say: breaks}
+  - in: {p: 3, w: 1}
+    out: {against: 2, who: "B, O", say: breaks}
+  - in: {p: 1, w: 3}
+    out: {against: 1, who: "Se", say: breaks}
+  - in: {p: 1, w: 4}
+    out: {against: 0, say: fits}
+  - in: {p: 2, w: 10}
+    out: {against: 0, say: shield}
+  - in: {p: 4, w: 10}
+    out: {against: 1, who: "Cl", say: breaks}
+  - in: {p: 4, w: 1}
+    out: {against: 3, who: "Be, N, Ne", say: breaks}
+  - in: {p: 5, w: 2}
+    out: {against: 0, say: fits}
+  - in: {p: 5, w: 6}
+    out: {against: 1, who: "Ga", say: breaks}
+  - in: {p: 5, w: 11}
+    out: {against: 0, say: few}

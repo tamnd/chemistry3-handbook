@@ -5,6 +5,8 @@ from _p1_05 import CODES, Strip, colour
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 COLS = [colour(w, 0.95) for w, _ in CODES["H"]]
 
 

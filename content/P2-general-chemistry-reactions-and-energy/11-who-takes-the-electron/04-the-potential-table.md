@@ -2,7 +2,7 @@
 title: One ladder for every pair
 ---
 
-Build three cells from zinc, copper and silver, each metal with 1 mol/L of its own ions. Zinc with copper shows 1.10 V. Copper with silver shows 0.46 V. Zinc with silver shows 1.56 V. Add the first two numbers, and you have the third. You could have saved the work of the third cell.
+Think of three cells from zinc, copper and silver, each metal with 1 mol/L of its own ions. Zinc with copper shows 1.10 V. Copper with silver shows 0.46 V. Zinc with silver shows 1.56 V. Add the first two numbers, and you have the third. You could have saved the work of the third cell.
 
 This is no accident. A voltage tells how far an electron falls. An electron that falls from zinc to copper, and then from copper to silver, has fallen the whole way from zinc to silver, and it does not matter that it stopped on the way. So each half has its own height, and a cell shows the difference between two heights, as @fig:ele-ladder-to-voltage draws it. Twenty halves need twenty heights, and not 190 cells.
 
@@ -52,7 +52,7 @@ The sign is the answer to the question in the title of this chapter, and @fig:el
 Three pairs, with the electron on the left at the start. It falls to a lower step by itself. Between equal steps nothing happens. To a higher step it goes only when something pushes it, and Chapter 12 does that.
 :::
 
-You can use the ladder without any cell. Put a strip of one metal into a solution of the ions of another. If the ions stand lower on the ladder than the strip, they take its electrons and settle on it as a coat. Of the sixteen glasses in @fig:ele-metal-displaces six get one. Dip an iron nail into copper sulfate, and it comes out brown.
+You can use the ladder without any cell. Think of a strip of one metal in a solution of the ions of another. If the ions stand lower on the ladder than the strip, they take its electrons and settle on it as a coat. Of the sixteen glasses in @fig:ele-metal-displaces six get one. An iron nail that a teacher dips into copper sulfate comes out brown.
 
 ::: figure fig:ele-metal-displaces {fig=p2-11-metal-displaces width=0.8}
 Four metals, each in four solutions. A coat grows where the ions stand lower on the ladder than the strip. The grid has coats only on one side of its diagonal. A drawing, made from the potentials.

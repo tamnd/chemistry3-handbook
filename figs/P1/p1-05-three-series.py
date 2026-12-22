@@ -6,6 +6,8 @@ from _p1_05 import NIGHT, R_H, Strip, colour, line_h
 
 from chb.figlib import BACK, FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 SERIES = ((1, "Lyman"), (2, "Balmer"), (3, "Paschen"))
 ENDS = {n: n * n * 1e9 / R_H for n, _ in SERIES}
 assert [round(ENDS[n], 1) for n in ENDS] == [91.2, 364.7, 820.6]

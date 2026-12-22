@@ -42,4 +42,4 @@ The answers are: the water at 40 °C; three bonds, two between O and H and one b
 
 ## Predict
 
-You pour \qty{100}{mL} of 3 percent hydrogen peroxide from the pharmacy into a cup and add a little yeast. The yeast speeds up the reaction of question 3, and all the peroxide falls apart. Does the liquid get warmer by about 2 °C, 20 °C or 200 °C? Write down your guess and a reason. The third section works it out.
+Think of an open cup with \qty{100}{mL} of 3 percent hydrogen peroxide from the pharmacy, as in @lab:hea-two-cups. A little yeast goes in. The yeast speeds up the reaction of question 3, and all the peroxide falls apart. Does the liquid get warmer by about 2 °C, 20 °C or 200 °C? Write down your guess and a reason. The third section works it out.

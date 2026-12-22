@@ -1,0 +1,1 @@
+- Fixed: P2 Chapter 6 cites an open text that prints the activation energy of peroxide with iodide, 56 kJ/mol. The paper of 2014 that it cited has no number in its abstract, and the home lab now says that the number is our assumption.
