@@ -26,7 +26,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:when-a-vapour-burns
-1. The vapour of ethyl acetate can, because the room is 9 degrees warmer than the flash point. Over ethanol there is not enough vapour at 5 °C, as long as nothing in the room warms the liquid.
+1. The vapour of ethyl acetate can, because the room is 9 degrees warmer than the flash point. Over ethanol there is not enough vapour at 5 °C, as long as nothing warms the liquid. A flame held to a wet cloth does warm it.
 2. He forgets the mouth of the bottle. There the vapour mixes with fresh air. Its share falls from 17 % to nothing, and between 7.5 % and 1.1 % the mixture can burn.
 3. Acetic acid. Its line crosses the height 1 at about 38 °C, and the measured flash point is 39 °C.
 4. Many vapours are denser than air. They run along the floor and through a door, and the fire comes back on the same way. The question is where the vapour can go, and not how far the bottle stands from the flame.

@@ -8,7 +8,7 @@ It is the same with every liquid that has a flame on its label. The liquid does 
 
 ## Too thin, too rich {#sec:lbl-too-thin-too-rich}
 
-Close a bottle that is half full of ethanol and wait. Molecules leave the liquid and others come back, until the air in the bottle holds as many as it can at this temperature. The part of the pressure that they make is the vapour pressure. At 20 °C it is 5.8 kPa for ethanol [@pubchem2026, compound 702]. Normal air has a pressure of 101.3 kPa. So of 100 molecules over the liquid, about 6 are ethanol.
+Think of a closed bottle, half full of ethanol. Molecules leave the liquid and others come back, until the air in the bottle holds as many as it can at this temperature. The part of the pressure that they make is the vapour pressure. At 20 °C it is 5.8 kPa for ethanol [@pubchem2026, compound 702]. Normal air has a pressure of 101.3 kPa. So of 100 molecules over the liquid, about 6 are ethanol.
 
 ::: figure fig:lbl-air-over-a-liquid {fig=f2-02-air-over-a-liquid width=1}
 One hundred molecules from the air over ethanol, at two temperatures. Blue: ethanol. Grey: nitrogen, oxygen and the rest of the air. The molecules are drawn much too large, and only the count is right.
@@ -61,7 +61,11 @@ Eight flash points, closed cup, from the safety cards in the database [@pubchem2
 
 Now you can answer the question from the beginning of this chapter. Acetone has a flash point of −18 °C. The room is 38 degrees warmer, so the vapour can catch fire from the flame. Undiluted acetic acid has 39 °C, and at 20 °C there is too little vapour over it. The answer was: only the acetone.
 
-But watch the word "at 20 °C". On a hot plate, or on a dark table in the sun of a hot summer, the acid can get over its 39 °C, and then the answer is different. The flash point is a property of the liquid. Whether it burns is a property of the day. @fig:lbl-flash-and-room puts both into one picture.
+But watch the word "at 20 °C". On a hot plate, or on a dark table in the sun of a hot summer, the acid can get over its 39 °C, and then the answer is different. The flash point is a property of the liquid. Whether it burns is a property of the day.
+
+Do not read the flash point as a promise, either. A cloth, a wick or a fine spray with the same liquid can burn in a room that is colder than the flash point. There is so little liquid in one place that the flame itself warms it up.
+
+@fig:lbl-flash-and-room puts the liquid and the day into one picture.
 
 ::: figure fig:lbl-flash-and-room {fig=f2-02-flash-and-room width=1}
 How many times the air over five liquids is above its lower limit, for each temperature. At the height 1 the air is just rich enough. The lines were computed from the vapour pressure at 20 °C and the boiling point. The rings are the measured flash points, and the vertical line is the room.
