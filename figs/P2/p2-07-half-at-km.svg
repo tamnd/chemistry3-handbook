@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.44pt" height="186.08pt" viewBox="0 0 298.44 186.08">
 <!-- figure p2-07-half-at-km from figs/P2/p2-07-half-at-km.py, function half_at_km; fig:cat-half-at-km -->
-<metadata id="m3-figure">{"name": "p2-07-half-at-km", "source": "figs/P2/p2-07-half-at-km.py", "function": "half_at_km", "labels": ["fig:cat-half-at-km"], "sha256": "656a4c0e5572dea86db0532c03b1a9bbec7ed2a93221413ddbf21afa6019007e", "kind": "graph", "alt": "The curve of the rate as a part of its highest value, against the concentration of the substrate as a multiple of K_M. It starts along a straight line, passes one half at 1 K_M, reaches 0.9 at 9 K_M, and comes near the level 1."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-half-at-km", "source": "figs/P2/p2-07-half-at-km.py", "function": "half_at_km", "labels": ["fig:cat-half-at-km"], "sha256": "b7716c45c357da8182f9ecc71906047c12536b20d4f35ae4a2e68b2ffb920162", "kind": "graph", "alt": "The curve of the rate as a part of its highest value, against the concentration of the substrate as a multiple of K_M. It starts along a straight line, passes one half at 1 K_M, reaches 0.9 at 9 K_M, and comes near the level 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

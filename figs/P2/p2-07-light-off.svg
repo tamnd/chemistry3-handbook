@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.91pt" height="178.53pt" viewBox="0 0 296.91 178.53">
 <!-- figure p2-07-light-off from figs/P2/p2-07-light-off.py, function light_off; fig:cat-light-off -->
-<metadata id="m3-figure">{"name": "p2-07-light-off", "source": "figs/P2/p2-07-light-off.py", "function": "light_off", "labels": ["fig:cat-light-off"], "sha256": "a2fd26a587ba0b0c0a5aef85a9f6462723e840c9eea4166e92959603a8e90347", "kind": "graph", "alt": "The burnt share of the carbon monoxide against the temperature from 100 to 260 degrees Celsius, for two amounts in the gas. Both curves stay near zero, turn up and reach 100 percent within a few degrees. The curve for 0.25 percent goes up first, and the one for 1 percent some 30 degrees later."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-light-off", "source": "figs/P2/p2-07-light-off.py", "function": "light_off", "labels": ["fig:cat-light-off"], "sha256": "87c4e4cc7de223cd7e71c8921da187f8412f27ac757986e45f174bbb23285839", "kind": "graph", "alt": "The burnt share of the carbon monoxide against the temperature from 100 to 260 degrees Celsius, for two amounts in the gas. Both curves stay near zero, turn up and reach 100 percent within a few degrees. The curve for 0.25 percent goes up first, and the one for 1 percent some 30 degrees later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

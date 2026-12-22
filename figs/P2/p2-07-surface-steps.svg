@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="84.44pt" viewBox="0 0 376.97 84.44">
 <!-- figure p2-07-surface-steps from figs/P2/p2-07-surface-steps.py, function surface_steps; fig:cat-surface-steps -->
-<metadata id="m3-figure">{"name": "p2-07-surface-steps", "source": "figs/P2/p2-07-surface-steps.py", "function": "surface_steps", "labels": ["fig:cat-surface-steps"], "sha256": "414d0360b2ee580be248b926508c250ed8b1006130c9189886c91fb9f5d19541", "kind": "particles", "alt": "Four pictures of a row of metal atoms from the side. 1: two molecules of carbon monoxide and one of oxygen come down. 2: the two CO stand on the metal with the carbon down, and the oxygen has split into two atoms on neighbouring places. 3: each CO has moved beside an oxygen atom. 4: two molecules of carbon dioxide go up, and the metal is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-surface-steps", "source": "figs/P2/p2-07-surface-steps.py", "function": "surface_steps", "labels": ["fig:cat-surface-steps"], "sha256": "9fe3237a33aaa59117eac0f768a25d9fb3014f88c7f50727dd38f50eac150e49", "kind": "particles", "alt": "Four pictures of a row of metal atoms from the side. 1: two molecules of carbon monoxide and one of oxygen come down. 2: the two CO stand on the metal with the carbon down, and the oxygen has split into two atoms on neighbouring places. 3: each CO has moved beside an oxygen atom. 4: two molecules of carbon dioxide go up, and the metal is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

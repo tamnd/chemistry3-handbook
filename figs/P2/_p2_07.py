@@ -139,3 +139,16 @@ def meet(b, o):
 
 
 assert max((meet(b / 100, 1), b) for b in range(1, 2001))[1] == 200     # with o = 1 the best is b = 1 + o = 2
+
+
+def smooth(stations, n=30):
+    """A curve through (x, energy) stations with a level tangent at each of them: the shape of a drawn profile."""
+    out = [stations[0]]
+    for (x0, e0), (x1, e1) in zip(stations, stations[1:], strict=False):
+        out += [(x0 + (x1 - x0) * i / n, e0 + (e1 - e0) * (1 - math.cos(math.pi * i / n)) / 2) for i in range(1, n + 1)]
+    return out
+
+
+# Dinitrogen monoxide, N2O -> N2 + 1/2 O2 (hinshelwood1929, page 244, and wagman1968), kJ/mol: for two problems.
+N2O_GAS, N2O_GOLD, N2O_END = round(58500 * CAL), round(29000 * CAL), -82
+assert (N2O_GAS, N2O_GOLD) == (245, 121)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.46pt" height="207.74pt" viewBox="0 0 374.46 207.74">
 <!-- figure p2-07-invertase-time from figs/P2/p2-07-invertase-time.py, function invertase_time; fig:cat-invertase-time -->
-<metadata id="m3-figure">{"name": "p2-07-invertase-time", "source": "figs/P2/p2-07-invertase-time.py", "function": "invertase_time", "labels": ["fig:cat-invertase-time"], "sha256": "f56c721925ee72caa4d7edc728c0044ff32f0c4cdd6a11c996a0038fcd83fab8", "kind": "graph", "alt": "Graph of the cane sugar split, in mmol/L, against time in minutes for five concentrations of sugar at the start: 20.8, 41.6, 83, 166.7 and 333 mmol/L. The two highest runs start nearly together and stay nearly straight. The two lowest bend early, because their sugar runs out. A curve goes through the points of each run."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-invertase-time", "source": "figs/P2/p2-07-invertase-time.py", "function": "invertase_time", "labels": ["fig:cat-invertase-time"], "sha256": "b5f796c0ecdea43aa7e8796bcf507c1167a847d294cb146b90b942852133c71f", "kind": "graph", "alt": "Graph of the cane sugar split, in mmol/L, against time in minutes for five concentrations of sugar at the start: 20.8, 41.6, 83, 166.7 and 333 mmol/L. The two highest runs start nearly together and stay nearly straight. The two lowest bend early, because their sugar runs out. A curve goes through the points of each run."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

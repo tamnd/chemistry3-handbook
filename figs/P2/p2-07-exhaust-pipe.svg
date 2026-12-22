@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.95pt" height="140.34pt" viewBox="0 0 378.95 140.34">
 <!-- figure p2-07-exhaust-pipe from figs/P2/p2-07-exhaust-pipe.py, function exhaust_pipe; fig:cat-exhaust-pipe -->
-<metadata id="m3-figure">{"name": "p2-07-exhaust-pipe", "source": "figs/P2/p2-07-exhaust-pipe.py", "function": "exhaust_pipe", "labels": ["fig:cat-exhaust-pipe"], "sha256": "9996066515e9c57cbe1c8869d42ec52dbfc1cbdcf54783788132e7f6f1901753", "kind": "apparatus", "alt": "Three pictures, each a part of the one before. Left: a pipe that gets wide in the middle and holds a block with many fine channels; gas goes in at the left and comes out at the right. Middle: nine square channels, each about one millimetre wide, with a thin layer on the walls. Right: the layer near by, lumps of oxide with small round grains of metal on them."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-exhaust-pipe", "source": "figs/P2/p2-07-exhaust-pipe.py", "function": "exhaust_pipe", "labels": ["fig:cat-exhaust-pipe"], "sha256": "3428d10c44927cf7137b29e1e753881cfa134a8f118c1c7fa1d60071c2905626", "kind": "apparatus", "alt": "Three pictures, each a part of the one before. Left: a pipe that gets wide in the middle and holds a block with many fine channels; gas goes in at the left and comes out at the right. Middle: nine square channels, each about one millimetre wide, with a thin layer on the walls. Right: the layer near by, lumps of oxide with small round grains of metal on them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

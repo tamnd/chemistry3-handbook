@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.93pt" height="205.75pt" viewBox="0 0 374.93 205.75">
 <!-- figure p2-07-enzyme-pocket from figs/P2/p2-07-enzyme-pocket.py, function enzyme_pocket; fig:cat-enzyme-pocket -->
-<metadata id="m3-figure">{"name": "p2-07-enzyme-pocket", "source": "figs/P2/p2-07-enzyme-pocket.py", "function": "enzyme_pocket", "labels": ["fig:cat-enzyme-pocket"], "sha256": "1b52a64fb8743a481e57dc673519da65998e59ae64d141d2a0d78f2abe44cae8", "kind": "molecule-3d", "alt": "Left: one chain of human catalase as a thick thread that is folded many times into a lump, with the flat heme deep inside. Right: the pocket. The heme is seen nearly from its edge, with an iron atom in its middle. A tyrosine holds the iron from below. Above the iron is room for a molecule of peroxide, with a histidine and an asparagine over it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-enzyme-pocket", "source": "figs/P2/p2-07-enzyme-pocket.py", "function": "enzyme_pocket", "labels": ["fig:cat-enzyme-pocket"], "sha256": "a73c73eb842238ca91b0c381b5f17f5b7be22e82034d9e2f92ad1123a74727ea", "kind": "molecule-3d", "alt": "Left: one chain of human catalase as a thick thread that is folded many times into a lump, with the flat heme deep inside. Right: the pocket. The heme is seen nearly from its edge, with an iron atom in its middle. A tyrosine holds the iron from below. Above the iron is room for a molecule of peroxide, with a histidine and an asparagine over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

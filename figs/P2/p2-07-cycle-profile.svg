@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="203.18pt" viewBox="0 0 378.71 203.18">
 <!-- figure p2-07-cycle-profile from figs/P2/p2-07-cycle-profile.py, function cycle_profile; fig:cat-cycle-profile -->
-<metadata id="m3-figure">{"name": "p2-07-cycle-profile", "source": "figs/P2/p2-07-cycle-profile.py", "function": "cycle_profile", "labels": ["fig:cat-cycle-profile"], "sha256": "5dd327832196c07ef44e5e222b9bdae279723044d0af0bd120bc87527f4b6dfb", "kind": "energy-profile", "alt": "An energy profile with two hills. It starts at two hydrogen peroxide molecules and iodide, climbs a hill of 56 kilojoule per mole, falls into a shallow valley with the hypoiodite ion, climbs a second and lower hill, and falls to the products, 189 kilojoule below the start."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-cycle-profile", "source": "figs/P2/p2-07-cycle-profile.py", "function": "cycle_profile", "labels": ["fig:cat-cycle-profile"], "sha256": "5cf599e9ed2390a3ff29629587b458f147b67a4f4cce504f2013a12e2c84bf25", "kind": "energy-profile", "alt": "An energy profile with two hills. It starts at two hydrogen peroxide molecules and iodide, climbs a hill of 56 kilojoule per mole, falls into a shallow valley with the hypoiodite ion, climbs a second and lower hill, and falls to the products, 189 kilojoule below the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
