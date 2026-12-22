@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="126.07pt" viewBox="0 0 377.02 126.07">
 <!-- figure f4-12-same-graph from figs/F4/f4-12-same-graph.py, function same_graph; fig:smi-same-graph -->
-<metadata id="m3-figure">{"name": "f4-12-same-graph", "source": "figs/F4/f4-12-same-graph.py", "function": "same_graph", "labels": ["fig:smi-same-graph"], "sha256": "b0a3a882454d13d7d4b7d2c5769a24922237c1196bfffeb891ef4cea85d74c53", "kind": "structure", "alt": "Two drawings of ibuprofen as numbered discs and lines, 15 atoms each. The ring in the middle is the same. In the second drawing the whole picture is turned, the short chain at one side points the other way and the acid group at the other side too. Each number has the same neighbours in both."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-same-graph", "source": "figs/F4/f4-12-same-graph.py", "function": "same_graph", "labels": ["fig:smi-same-graph"], "sha256": "34fa17aa15a8714746e05be0e46f34b6997c0d8ef5ed8425eda32d7cb0ba1dda", "kind": "structure", "alt": "Two drawings of ibuprofen as numbered discs and lines, 15 atoms each. The ring in the middle is the same. In the second drawing the whole picture is turned, the short chain at one side points the other way and the acid group at the other side too. Each number has the same neighbours in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

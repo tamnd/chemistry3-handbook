@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure f4-12-small-letters from figs/F4/f4-12-small-letters.py, function small_letters; fig:smi-small -->
-<metadata id="m3-figure">{"name": "f4-12-small-letters", "source": "figs/F4/f4-12-small-letters.py", "function": "small_letters", "labels": ["fig:smi-small"], "sha256": "2520fd0a1078fcbf81eb3caa085a9b1094cb0bf5baa19302cc66177425f4b991", "kind": "structure", "alt": "Left cyclohexane with all its atoms: six carbons in a ring and two hydrogens on each. Its line has large letters, C 1 C C C C C 1, and its formula is C6H12. Right benzene: six carbons and one hydrogen on each. Its line has small letters, c 1 c c c c c 1, and its formula is C6H6."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-small-letters", "source": "figs/F4/f4-12-small-letters.py", "function": "small_letters", "labels": ["fig:smi-small"], "sha256": "91169772a23fc93e4b5c259b7654038fa16e05d4f81474203d8f924b207692e3", "kind": "structure", "alt": "Left cyclohexane with all its atoms: six carbons in a ring and two hydrogens on each. Its line has large letters, C 1 C C C C C 1, and its formula is C6H12. Right benzene: six carbons and one hydrogen on each. Its line has small letters, c 1 c c c c c 1, and its formula is C6H6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
