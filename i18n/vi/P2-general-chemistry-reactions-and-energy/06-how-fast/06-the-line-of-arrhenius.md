@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng Arrhenius
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/06-the-line-of-arrhenius.md
-source_hash: 82fbdadb
+source_hash: 6fa74b83
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,10 +24,15 @@ $$ k = A\,e^{-E_\mathrm{a}/RT}. $$ {#eq:fas-arrhenius}
 Ở đây $R$ là hằng số khí và $T$ là nhiệt độ tính bằng kelvin. $A$ là **thừa số trước hàm mũ**. Nó có đơn vị của $k$.
 :::
 
-Mô hình cho ta ý tưởng chứ không chứng minh định luật. Với $\ce{N2O5}$, vốn có bậc một, mô hình thậm chí không áp dụng được. Chỉ các điểm đo mới nói được định luật có đúng hay không. Vì vậy ta biến nó thành một đường thẳng. Lấy logarit hai vế, sau khi chia $k$ và $A$ cho đơn vị của chúng:
-$$ \ln k = \ln A - \frac{E_\mathrm{a}}{R}\,\frac{1}{T}. $$ {#eq:fas-arrhenius-line}
+Mô hình cho ta ý tưởng chứ không chứng minh định luật. Với $\ce{N2O5}$, vốn có bậc một, mô hình thậm chí không áp dụng được. Chỉ các điểm đo mới nói được định luật có đúng hay không. Vì vậy ta biến nó thành một đường thẳng.
 
-Trục ngang là $1/T$, trục đứng là $\ln k$. Độ dốc là $-E_\mathrm{a}/R$. Đường dốc nhiều ứng với năng lượng hoạt hoá cao. @fig:fas-arrhenius-1921 là phép thử.
+::: derivation der:fas-arrhenius-line (Đường thẳng Arrhenius)
+Lấy logarit hai vế của @eq:fas-arrhenius, sau khi chia $k$ và $A$ cho đơn vị của chúng:
+$$ \ln k = \ln A - \frac{E_\mathrm{a}}{R}\,\frac{1}{T}. $$ {#eq:fas-arrhenius-line}
+Vẽ $\ln k$ theo $1/T$. Đó là một đường thẳng có độ dốc $-E_\mathrm{a}/R$. Và nếu các điểm của $\ln k$ nằm trên một đường như thế thì hàm mũ đưa ta trở lại @eq:fas-arrhenius. Khi $E_\mathrm{a}$ lớn hơn không, $T$ cao hơn làm $1/T$ nhỏ đi, nên $k$ lớn lên: ấm hơn thì nhanh hơn.
+:::
+
+Đường dốc nhiều ứng với năng lượng hoạt hoá cao. @fig:fas-arrhenius-1921 là phép thử.
 
 ::: figure fig:fas-arrhenius-1921 {fig=p2-06-arrhenius-1921 width=0.8}
 Sáu hằng số tốc độ phản ứng, trải trên một khoảng 6000 lần, nằm trên một đường thẳng, và đường này cho năng lượng hoạt hoá 103,1 ± 0,5 kJ/mol. Trục đứng là trục logarit. Điểm ở 0 °C đến từ một lần chạy với $\ce{N2O5}$ rắn [@daniels1921, Table VI].
@@ -52,7 +57,7 @@ Vế trái là logarit của một tỉ số, nên đơn vị của $k$ không q
 :::
 
 ::: lean der:fas-arrhenius-two-point
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:fas-arrhenius-two-point rồi lật ngược nó lại: hai hằng số tốc độ phản ứng ở hai nhiệt độ khác nhau cho đúng một $E_\mathrm{a}$. Nó coi @eq:fas-arrhenius là đúng ở cả hai nhiệt độ, với $A$ lớn hơn không. Hai điểm thì lúc nào cũng nằm trên một đường thẳng, nên chúng không cho bạn biết định luật có đúng hay không. Phải có thêm điểm mới biết được.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra đường thẳng của @der:fas-arrhenius-line theo cả hai chiều. Nó đã kiểm tra @eq:fas-arrhenius-two-point rồi lật ngược nó lại: hai hằng số tốc độ phản ứng ở hai nhiệt độ khác nhau cho đúng một $E_\mathrm{a}$. Nó coi @eq:fas-arrhenius là đúng ở cả hai nhiệt độ, với $A$ lớn hơn không. Hai điểm thì lúc nào cũng nằm trên một đường thẳng, nên chúng không cho bạn biết định luật có đúng hay không. Phải có thêm điểm mới biết được.
 :::
 
 ::: example ex:fas-ea-two-points (Rào năng lượng từ hai hằng số)

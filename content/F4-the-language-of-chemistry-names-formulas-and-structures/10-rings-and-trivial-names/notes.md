@@ -24,11 +24,11 @@ Programs read systematic names, and they do it faster than we do. One of them, O
 
 ## Where it goes
 
-A group can stand above or below a ring, and carbons can have a hand. Chapter 11 adds this to the names, and there the full name of menthol gets three more letters. Chapter 12 makes one line of text and the InChIKey out of a drawing. In volume O2 you learn why benzene is so stable, and at which places a new group arrives first. The bases of DNA, two of them purines, come back in volume B1.
+A group can stand above or below a ring, and carbons can have a hand. Chapter 11 adds this to the names, and there the full name of menthol gets three more letters. Chapter 12 makes one line of text and the InChIKey out of a drawing. In Volume O2 you learn why benzene is so stable, and at which places a new group arrives first. The bases of DNA, two of them purines, come back in Volume B1.
 
 ## Other books
 
-The rules of 2013 for organic names fill a thick book of their own. We have read about them in the encyclopedia and not in the book itself [@wikipediapin2026]. For this chapter you do not need it. If two sources ever give you two systematic names for one molecule, that book has the last word, or at least a preferred one.
+The rules of 2013 for organic names fill a thick book of their own. We have read about them in the encyclopedia and not in the book itself [@wikipediapin2026]. For this chapter you do not need it. The notes of Chapter 8 say where it is free to read. If two sources ever give you two systematic names for one molecule, that book has the last word, or at least a preferred one.
 
 ## Talk about it
 

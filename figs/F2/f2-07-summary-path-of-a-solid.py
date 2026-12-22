@@ -18,7 +18,7 @@ def layer(c, y):
         plate_crystal(c, (-2.2 + 0.55 * k, y + 1.82 + 0.22 * (k % 2)), 0.45, 25 * (-1) ** k)
 
 
-@figure("f2-07-summary-path-of-a-solid", size=(FULL, 3.5), panels=6, cols=3, kind="map",
+@figure("f2-07-summary-path-of-a-solid", size=(FULL, 3.1), panels=6, cols=3, kind="map",
         alt="Six small pictures with a word over each. Dissolve: a flask with a clear liquid and a few dark dots. Filter hot: a cone funnel holds dark grains. Cool: crystals on the ground of a flask. "
             "Filter: crystals on a suction funnel. Wash: drops fall on the crystals. Dry and weigh: a heap on a scale. Red arrows to the side of four of them say what leaves the way: a film on the paper, "
             "what the cold liquor holds, a little with each wash, and at last only water.")

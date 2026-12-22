@@ -16,6 +16,8 @@ Read it from the back. *-ane* says that all bonds between carbons are single. *P
 
 So the name counts eight carbons after all. Five are in the chain and three are beside it. The word "octane" on the pump counts all of them, and the word "pentane" on the bottle counts the chain. Both are right, because they answer two different questions.
 
+Chapter 1 had this kind of name already. Here is the definition once more, because the whole chapter works with it.
+
 ::: definition def:chn-systematic-name (Systematic name) {lean="none: a convention for names, with nothing to prove"}
 A **systematic name** is built by agreed rules from the structure of a molecule, so that another person can draw the structure from the name.
 :::

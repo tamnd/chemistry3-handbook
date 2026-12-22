@@ -510,6 +510,14 @@
   prerequisites: [intermolecular-force]
 
 # P2 General Chemistry: Reactions and Energy
+- id: balanced-equation
+  term:
+    en: balanced equation
+    vi: phương trình cân bằng
+  forms:
+    en: [balanced equations]
+  home: P2/01-what-does-an-equation-promise/02-atoms-and-charge
+  prerequisites: [chemical-equation]
 - id: extent-of-reaction
   term:
     en: extent of reaction

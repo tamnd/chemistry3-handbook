@@ -1,0 +1,48 @@
+# F3, chapter 12. A cloud rises from the sea and rains on its way inland. Each rain takes a fifth of the water that is left.
+# The vapour is lighter than the water beside it by 100 permil in hydrogen (U.S. Geological Survey, Water-Resources
+# Investigations Report 01-4222, page 5, for 5 degrees Celsius). The model has one temperature for the whole way and no new
+# water from the land. The still picture is figs/F3/f3-12-rain-on-its-way.py, and the model is derived in the text.
+inputs:
+  - key: n
+    label: {en: "Rains so far", vi: "Số trận mưa đã qua"}
+    min: 0
+    max: 12
+    step: 1
+    start: 4
+readout:
+  - key: left
+    label: {en: "Water left in the cloud", vi: "Nước còn trong mây"}
+    unit: "%"
+    digits: 0
+  - key: cloud
+    label: {en: "Delta of the cloud", vi: "Delta của mây"}
+    unit: "‰"
+    digits: 0
+  - key: rain
+    label: {en: "Delta of the last rain", vi: "Delta của trận mưa cuối"}
+    unit: "‰"
+    digits: 0
+say:
+  sea:
+    en: "The cloud has just left the sea. It is lighter than the sea water by 100 ‰, and no rain has fallen yet."
+    vi: "Mây vừa rời biển. Nó nhẹ hơn nước biển 100 ‰, và chưa có trận mưa nào."
+  coast:
+    en: "The first rains are heavier than the cloud, so what stays in the cloud becomes lighter."
+    vi: "Những trận mưa đầu nặng hơn mây, nên phần còn lại trong mây nhẹ dần."
+  inland:
+    en: "Each rain is lighter than the one before it. The bars below the ground show all of them."
+    vi: "Mỗi trận mưa nhẹ hơn trận trước. Các cột dưới mặt đất cho thấy tất cả."
+  far:
+    en: "Little water is left. This rain is as light as a river in the high mountains or in Alaska."
+    vi: "Nước còn rất ít. Mưa này nhẹ như nước sông trên núi cao hoặc ở Alaska."
+# By hand: one rain leaves 0.8 of the water and changes the ratio by 1 / (0.8 + 0.2 / 0.9) = 45 / 46. Four rains:
+# (45 / 46)^4 = 0.915838, so the rain has -84.162 and the cloud 0.9 * 0.915838 - 1 = -175.746 permil; 0.8^4 = 0.4096.
+checks:
+  - in: {n: 0}
+    out: {left: 100, cloud: -100, rain: 0, say: sea}
+  - in: {n: 1}
+    out: {left: 80, cloud: -119.565217391, rain: -21.739130435, say: coast}
+  - in: {n: 4}
+    out: {left: 40.96, cloud: -175.745668969, rain: -84.16185441, say: inland}
+  - in: {n: 9}
+    out: {left: 13.4217728, rain: -179.47439345, say: far}

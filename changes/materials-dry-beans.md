@@ -1,0 +1,1 @@
+- Safety: The list of materials for home labs has dry beans now, at most 100 pieces or 100 g, from high school up. They are never eaten and never near a child under six, and kidney beans are not allowed.

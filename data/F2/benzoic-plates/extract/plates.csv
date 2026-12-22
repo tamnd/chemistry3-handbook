@@ -1,0 +1,7 @@
+# INVENTED masses, in percent of the raw solid, and melting ranges, made by fetch.py. Nobody measured them.
+group,first_day_percent,third_day_percent,melting_begins_c,melting_ends_c
+raw,,,110,117
+A,86,80,121,122
+B,64,58,121,122
+C,98,88,115,119
+D,112,,104,118

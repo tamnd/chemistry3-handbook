@@ -44,7 +44,7 @@ A thin stream is enough, and more does not help. Even so, a tap that runs all da
 
 A condenser has two short arms for the hoses. The cold water goes in at the *lower* arm and out at the upper one. Beginners often do it the other way round, and there is a good reason for their choice: water falls by itself, and it is easier to let it in at the top.
 
-Think it through. Water that comes in at the top runs down along one side and out at the bottom, faster than it comes in. The space round the inner tube never gets full. A part of the wall has air behind it, and air takes hardly any heat. If the water comes in below, it can only leave by filling the whole space first. Then there is water behind each part of the wall. @fig:bat-water-in-below shows the two cases.
+Think it through. Water that comes in at the top runs down along one side and leaves at the bottom as fast as it comes in. So the space round the inner tube never gets full. A part of the wall has air behind it, and air takes hardly any heat. If the water comes in below, it can only leave by filling the whole space first. Then there is water behind each part of the wall. @fig:bat-water-in-below shows the two cases.
 
 ::: figure fig:bat-water-in-below {fig=f2-06-water-in-below width=1}
 The same vapour, twice. In (b) most of the jacket holds air, so the vapour has to go higher before all of it has become liquid. The height of the two rings is drawn and not measured.
@@ -79,7 +79,7 @@ Now the best part. Look at a thermometer in the flask while the bath gets warm. 
 Where does the extra heat go? Into vapour. In the last example, 94 W made 25 mL of vapour from liquid in ten minutes. Twice the power makes twice the vapour, and not one degree. It is the same with your potatoes: they are not done earlier when the water boils wildly. @fig:bat-boiling-holds-the-temperature shows it for a bath in two steps.
 
 ::: figure fig:bat-boiling-holds-the-temperature {fig=f2-06-boiling-holds-the-temperature width=1}
-A computed example, not a measurement: 250 g of water in a flask, in an oil bath that goes to 120 °C and later to 140 °C. For each kelvin of difference 5 W get through the glass. The flask stays at 100 °C, and twice the difference makes twice the vapour.
+A computed example, not a measurement: 250 g of water in a flask, in an oil bath that goes to 120 °C and later to 140 °C. For each kelvin of difference 5 W get through the glass. A condenser brings the vapour back. The flask stays at 100 °C, and twice the difference makes twice the vapour.
 :::
 
 For a chemist this is a gift. To keep a bath at 78 °C for six hours needs a sensor and a controller, and you know from @sec:bat-sensor how they can fail. Ethanol that boils is at 78 °C by itself, as long as there is ethanol in the flask, and the condenser takes care of that. So the temperature is often chosen by choosing the solvent.
