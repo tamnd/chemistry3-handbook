@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure f4-06-same-or-mirror from figs/F4/f4-06-same-or-mirror.py, function same_or_mirror; fig:dep-same-or-mirror -->
-<metadata id="m3-figure">{"name": "f4-06-same-or-mirror", "source": "figs/F4/f4-06-same-or-mirror.py", "function": "same_or_mirror", "labels": ["fig:dep-same-or-mirror"], "sha256": "0cad7af2454d4e91dee9f5ba47da74426c424994cd367c7bf3ecb4226dcdff85", "kind": "structure", "alt": "Six drawings of a carbon with CH3, COOH, NH2 and H. The first is L-alanine, in a frame. The five others have the letters A to E and the same groups at other places: A has NH2 and H exchanged with their wedges; B has NH2 and COOH on the plain lines; C has NH2 and CH3; D has COOH and CH3 with H toward you; E has H and CH3, with COOH toward you."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-same-or-mirror", "source": "figs/F4/f4-06-same-or-mirror.py", "function": "same_or_mirror", "labels": ["fig:dep-same-or-mirror"], "sha256": "5be25a6f6654194b139326f1a241e439c5dd4fd8be61490dbb41b0ddc4458fb7", "kind": "structure", "alt": "Six drawings of a carbon with CH3, COOH, NH2 and H. The first is L-alanine, in a frame. The five others have the letters A to E and the same groups at other places: A has NH2 and H exchanged with their wedges; B has NH2 and COOH on the plain lines; C has NH2 and CH3; D has COOH and CH3 with H toward you; E has H and CH3, with COOH toward you."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

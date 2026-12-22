@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-06-butane-to-skeleton from figs/F4/f4-06-butane-to-skeleton.py, function butane_to_skeleton; fig:dep-recall -->
-<metadata id="m3-figure">{"name": "f4-06-butane-to-skeleton", "source": "figs/F4/f4-06-butane-to-skeleton.py", "function": "butane_to_skeleton", "labels": ["fig:dep-recall"], "sha256": "9f014571a02440a79f772d508e4f31ed01d724b529f3246347244b766409b90d", "kind": "structure", "alt": "Butane in three drawings. First with a letter for each of its 4 carbon and 10 hydrogen atoms. Then a zigzag of three lines with the letters CH3, CH2, CH2 and CH3. Then the zigzag without letters: two ends and two corners."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-butane-to-skeleton", "source": "figs/F4/f4-06-butane-to-skeleton.py", "function": "butane_to_skeleton", "labels": ["fig:dep-recall"], "sha256": "a31e787a93c64f52e0752afbcc9bae8aa975fffe60d0d726ac005858ab3286c9", "kind": "structure", "alt": "Butane in three drawings. First with a letter for each of its 4 carbon and 10 hydrogen atoms. Then a zigzag of three lines with the letters CH3, CH2, CH2 and CH3. Then the zigzag without letters: two ends and two corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

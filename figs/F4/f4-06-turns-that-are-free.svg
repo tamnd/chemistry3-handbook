@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-06-turns-that-are-free from figs/F4/f4-06-turns-that-are-free.py, function turns_that_are_free; fig:dep-free -->
-<metadata id="m3-figure">{"name": "f4-06-turns-that-are-free", "source": "figs/F4/f4-06-turns-that-are-free.py", "function": "turns_that_are_free", "labels": ["fig:dep-free"], "sha256": "de4b19418dc514302e46cbb799c54ddc8058c6b7ac5ee16304471c203d2528a5", "kind": "structure", "alt": "Four drawings of L-alanine with wedges. The start. The same turned by a quarter turn with the page. The same from behind, where left and right are exchanged and each wedge has the other kind. The same with H and NH2 on the plain lines and COOH on the full wedge. All four are one molecule."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-turns-that-are-free", "source": "figs/F4/f4-06-turns-that-are-free.py", "function": "turns_that_are_free", "labels": ["fig:dep-free"], "sha256": "47186a43803fc2177c6440de11eb2fd8fd497349013716d9d0be6451a99c2926", "kind": "structure", "alt": "Four drawings of L-alanine with wedges. The start. The same turned by a quarter turn with the page. The same from behind, where left and right are exchanged and each wedge has the other kind. The same with H and NH2 on the plain lines and COOH on the full wedge. All four are one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
