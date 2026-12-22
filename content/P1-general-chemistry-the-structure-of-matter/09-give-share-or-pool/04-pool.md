@@ -35,7 +35,7 @@ They could also weigh it. The heavier the loose things are for their charge, the
 ::: misconception mis:bon-metals-no-bond (There is no true bond in a metal)
 *"Metals have no real bonds. The atoms lie side by side, and the electrons swim around."* The pool is easy to picture, and learners like it. In one study they used it well to explain why metals conduct. The same learners, from school to university, could not explain why a metal bends [@coll2003a]. A pool with nothing to hold is half of a picture.
 
-Ask how much it costs to take a metal apart. To turn one mole of copper metal into single atoms takes 338 kJ [@wagman1968]. That is more than it costs to split a mole of chlorine molecules, 243 kJ. So copper is held together, and firmly. The answer to the *why* is in @sec:bon-pool: the electrons between the cores are what holds them.
+Ask how much it costs to take a metal apart. To turn one mole of copper metal into single atoms takes 338 kJ [@wagman1968]. To turn one mole of chlorine molecules into single atoms takes 243 kJ, and that gives two moles of atoms, so 121 kJ for each. So copper is held together, and firmly. The answer to the *why* is in @sec:bon-pool: the electrons between the cores are what holds them.
 
 Metals differ in this. For sodium the same step costs 107 kJ. Its pool holds more weakly, and you can cut the metal with a knife.
 :::

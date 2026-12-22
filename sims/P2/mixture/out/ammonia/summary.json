@@ -1,0 +1,33 @@
+{
+  "command": "go run ./P2/mixture -r 'N2 + 3 H2 = 2 NH3' -k 0.18 -start 'N2=1,H2=3' -p 1 -v 0 -t 226.85 -out DIR",
+  "extent_mol": 0.1970746,
+  "p_bar": 1,
+  "reactions": [
+    {
+      "K": 0.18,
+      "equation": "N2 + 3 H2 = 2 NH3"
+    }
+  ],
+  "substances": [
+    {
+      "end_mol": 0.8029254,
+      "name": "N2",
+      "pressure_bar": 0.2226729,
+      "start_mol": 1
+    },
+    {
+      "end_mol": 2.408776,
+      "name": "H2",
+      "pressure_bar": 0.6680188,
+      "start_mol": 3
+    },
+    {
+      "end_mol": 0.3941493,
+      "name": "NH3",
+      "pressure_bar": 0.1093083,
+      "start_mol": 0
+    }
+  ],
+  "t_C": 226.85,
+  "v_L": 0
+}

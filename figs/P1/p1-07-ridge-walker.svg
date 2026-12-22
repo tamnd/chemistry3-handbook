@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.1pt" height="248.47pt" viewBox="0 0 348.1 248.47">
 <!-- figure p1-07-ridge-walker from figs/P1/p1-07-ridge-walker.py, function ridge_walker; fig:per-ridge-walker -->
-<metadata id="m3-figure">{"name": "p1-07-ridge-walker", "source": "figs/P1/p1-07-ridge-walker.py", "function": "ridge_walker", "labels": ["fig:per-ridge-walker"], "sha256": "77febf8f56cbce364702c16711d771c774572b63778bf407f1eb119d6c28d71f", "kind": "spectrum", "alt": "Three spectra with boxes beside them. Carbon has peaks at 284.2, 16.6 and 11.3 eV and the boxes 2, 2, 2. Neon has peaks at 870.2, 48.5 and 21.6 eV and the boxes 2, 2, 6. Sodium has peaks at 1071, 71.0, 38.0 and 5.1 eV and the boxes 2, 2, 6, 1."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-ridge-walker", "source": "figs/P1/p1-07-ridge-walker.py", "function": "ridge_walker", "labels": ["fig:per-ridge-walker"], "sha256": "34caa0b4dfec3c4b9c2e86f580ae5de27b8f6fdc3a1768a2dc82e4f3a85f5243", "kind": "spectrum", "alt": "Three spectra with boxes beside them. Carbon has peaks at 284.2, 16.6 and 11.3 eV and the boxes 2, 2, 2. Neon has peaks at 870.2, 48.5 and 21.6 eV and the boxes 2, 2, 6. Sodium has peaks at 1071, 71.0, 38.0 and 5.1 eV and the boxes 2, 2, 6, 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,3 +27,19 @@ title: Answers
 4. After argon the next room is 4s, and it takes two electrons. Vanadium is $[\ce{Ar}]\,3\mathrm{d}^3\,4\mathrm{s}^2$.
 5. It has ten electrons, so it is neon, but not in the ground state. One electron sits too high. It falls back to 2p and the atom sends out a photon.
 :::
+
+::: answer chk:the-shape-of-the-table
+1. 5s, 4d and 5p. The row runs from rubidium, element 37, to xenon, element 54.
+2. $4\mathrm{p}^5$, so $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2\,4\mathrm{p}^5$. It is element 35, bromine.
+3. It stands in column 2, under calcium and barium, and has two electrons in 7s. So it should react with water and give hydrogen, faster than calcium does. The column does not tell you that it is also radioactive.
+4. Shell 3 has 18 places. Row 3 has 8 elements, because 4s fills before 3d and opens a new row.
+5. By $n$ only. The lengths are 2, 8, 18 and 32, the full sizes of the shells 1 to 4.
+:::
+
+::: answer chk:what-the-rule-does-not-give
+1. Copper is $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^1$. Take the 4s electron and then one from 3d: $[\ce{Ar}]\,3\mathrm{d}^9$.
+2. Five. The atom is $[\ce{Ar}]\,3\mathrm{d}^5\,4\mathrm{s}^2$, and the ion has lost the two in 4s.
+3. The electron moves from 4s to 3d. Both subshells belong to row 4, and at krypton both are full.
+4. Yes, $[\ce{Ar}]\,3\mathrm{d}^{10}$ with 28 electrons. The levels are not at the same depth, because the nuclei have 30 and 29 protons.
+5. Each electron costs energy, and the third costs more than the first. No atom gives anything gladly. The arrangement $3\mathrm{d}^5$ is right.
+:::

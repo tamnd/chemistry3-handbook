@@ -5,6 +5,20 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # F1 Mathematics for Chemists
+- id: quantity-value
+  term:
+    en: quantity value
+  forms:
+    en: [quantity values]
+  home: F1/01-numbers-with-units
+  prerequisites: []
+- id: dimension-of-a-quantity
+  term:
+    en: dimension
+  forms:
+    en: [dimensions]
+  home: F1/01-numbers-with-units
+  prerequisites: [quantity-value]
 - id: logarithmic-scale
   term:
     en: logarithmic scale
@@ -12,6 +26,20 @@
     en: [logarithmic scales]
   home: F1/02-powers-and-logarithms
   prerequisites: []
+- id: natural-logarithm
+  term:
+    en: natural logarithm
+  forms:
+    en: [natural logarithms]
+  home: F1/02-powers-and-logarithms
+  prerequisites: []
+- id: semi-log-plot
+  term:
+    en: semi-logarithmic plot
+  forms:
+    en: [semi-logarithmic plots]
+  home: F1/02-powers-and-logarithms
+  prerequisites: [logarithmic-scale, natural-logarithm]
 - id: atom-matrix
   term:
     en: atom matrix
@@ -19,6 +47,175 @@
     en: [atom matrices]
   home: F1/03-balancing-as-algebra
   prerequisites: [chemical-equation]
+- id: kernel-of-a-matrix
+  term:
+    en: kernel
+  forms:
+    en: [kernels]
+  home: F1/03-balancing-as-algebra
+  prerequisites: [atom-matrix]
+- id: independent-reactions
+  term:
+    en: independent reactions
+  home: F1/03-balancing-as-algebra
+  prerequisites: [kernel-of-a-matrix]
+- id: conserved-quantity
+  term:
+    en: conserved quantity
+  forms:
+    en: [conserved quantities]
+  home: F1/03-balancing-as-algebra
+  prerequisites: [atom-matrix]
+- id: derivative
+  term:
+    en: derivative
+  forms:
+    en: [derivatives]
+  home: F1/04-slopes
+  prerequisites: []
+- id: integral
+  term:
+    en: integral
+  forms:
+    en: [integrals]
+  home: F1/05-areas
+  prerequisites: [derivative]
+- id: peak-area
+  term:
+    en: peak area
+  forms:
+    en: [peak areas]
+  home: F1/05-areas
+  prerequisites: [integral]
+- id: mean-life
+  term:
+    en: mean life
+  forms:
+    en: [mean lives]
+  home: F1/05-areas
+  prerequisites: [integral, half-life]
+- id: partial-derivative
+  term:
+    en: partial derivative
+  forms:
+    en: [partial derivatives]
+  home: F1/06-many-variables
+  prerequisites: [derivative]
+- id: exact-differential
+  term:
+    en: exact differential
+  forms:
+    en: [exact differentials]
+  home: F1/06-many-variables
+  prerequisites: [partial-derivative]
+- id: differential-equation
+  term:
+    en: differential equation
+  forms:
+    en: [differential equations]
+  home: F1/07-rate-equations
+  prerequisites: [derivative]
+- id: consecutive-reactions
+  term:
+    en: consecutive reactions
+  home: F1/07-rate-equations
+  prerequisites: [differential-equation, rate-constant]
+- id: scalar-product
+  term:
+    en: scalar product
+  forms:
+    en: [scalar products]
+  home: F1/08-vectors
+  prerequisites: []
+- id: vector-product
+  term:
+    en: vector product
+  forms:
+    en: [vector products]
+  home: F1/08-vectors
+  prerequisites: [scalar-product]
+- id: dihedral-angle
+  term:
+    en: dihedral angle
+  forms:
+    en: [dihedral angles]
+  home: F1/08-vectors
+  prerequisites: [vector-product]
+- id: fractional-coordinates
+  term:
+    en: fractional coordinates
+  home: F1/08-vectors
+  prerequisites: [scalar-product]
+- id: eigenvalue
+  term:
+    en: eigenvalue
+  forms:
+    en: [eigenvalues]
+  home: F1/09-matrices-and-eigenvalues
+  prerequisites: [atom-matrix]
+- id: eigenvector
+  term:
+    en: eigenvector
+  forms:
+    en: [eigenvectors]
+  home: F1/09-matrices-and-eigenvalues
+  prerequisites: [eigenvalue]
+- id: normal-mode
+  term:
+    en: normal mode
+  forms:
+    en: [normal modes]
+  home: F1/09-matrices-and-eigenvalues
+  prerequisites: [eigenvector]
+- id: complex-number
+  term:
+    en: complex number
+  forms:
+    en: [complex numbers]
+  home: F1/10-waves-and-complex-numbers
+  prerequisites: []
+- id: superposition
+  term:
+    en: superposition
+  forms:
+    en: [superpositions]
+  home: F1/10-waves-and-complex-numbers
+  prerequisites: []
+- id: fourier-transform
+  term:
+    en: Fourier transform
+  forms:
+    en: [Fourier transforms]
+  home: F1/10-waves-and-complex-numbers
+  prerequisites: [complex-number, superposition, integral]
+- id: binomial-distribution
+  term:
+    en: binomial distribution
+  forms:
+    en: [binomial distributions]
+  home: F1/11-counting-and-chance
+  prerequisites: []
+- id: linear-approximation
+  term:
+    en: linear approximation
+  forms:
+    en: [linear approximations]
+  home: F1/12-approximation
+  prerequisites: [derivative]
+- id: numerical-solution
+  term:
+    en: numerical solution
+  forms:
+    en: [numerical solutions]
+  home: F1/13-when-algebra-fails
+  prerequisites: []
+- id: stiff-equation
+  term:
+    en: stiff equation
+  forms:
+    en: [stiff equations]
+  home: F1/13-when-algebra-fails
+  prerequisites: [numerical-solution, differential-equation]
 
 # F2 Laboratory Practice and Safety
 - id: hazard

@@ -1,0 +1,27 @@
+{
+  "command": "go run ./P2/mixture -r 'N2O4 = 2 NO2' -k 0.148 -start 'N2O4=1' -p 1 -v 0 -t 25 -out DIR",
+  "extent_mol": 0.1888911,
+  "p_bar": 1,
+  "reactions": [
+    {
+      "K": 0.148,
+      "equation": "N2O4 = 2 NO2"
+    }
+  ],
+  "substances": [
+    {
+      "end_mol": 0.8111089,
+      "name": "N2O4",
+      "pressure_bar": 0.6822399,
+      "start_mol": 1
+    },
+    {
+      "end_mol": 0.3777822,
+      "name": "NO2",
+      "pressure_bar": 0.3177601,
+      "start_mol": 0
+    }
+  ],
+  "t_C": 25,
+  "v_L": 0
+}

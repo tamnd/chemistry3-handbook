@@ -16,6 +16,8 @@ You need two numbers for the upper route, one for each arrow. And here comes the
 The **enthalpy of formation** $\Delta_\mathrm{f}H^\circ$ of a substance is $\Delta H^\circ$ of the reaction that makes one mole of it, and nothing else, from the elements. Each substance is in its standard state, and each element is in the form that is stable at 25 °C. The unit is kJ/mol.
 :::
 
+The tables make one exception. Phosphorus gets its zero in the white form, although this is not the most stable one [@wagman1968, Introduction].
+
 You know two of these already. Hydrogen that burns to liquid water has $-285.83$ kJ/mol, and carbon that burns to carbon dioxide has $-393.51$ kJ/mol. They are heats of burning and enthalpies of formation at the same time.
 
 An element makes itself from itself, and nothing happens. So $\Delta_\mathrm{f}H^\circ$ of oxygen gas is zero, and so is that of graphite. This does not mean that oxygen has no energy. The elements are our sea level. We count each height from there, and as the elements drop out of every balanced equation, no result depends on this choice. Only the stable form gets the zero. Ozone is an element too, but its value is $+142.7$ kJ/mol.
@@ -67,11 +69,11 @@ Diamond stands above graphite, and no ring has ever turned grey. The table says 
 
 Graphite and hydrogen do not turn into methane in a calorimeter at 25 °C. So the $-74.81$ has to be found the other way round. You burn the methane, measure the heat, and solve @eq:hea-formation for the one number that you do not know. So our example of the gas flame went in a circle: we took out what somebody had put in.
 
-The gain comes with the reactions that nobody has measured. A table with 100 substances has 100 numbers, and thousands of balanced equations can be written with them. This is what the many heats since Hess have bought. Behind each row stands a chain of measurements, and the makers of our table went back to the first papers and used the same helping values in all chains [@wagman1968, Introduction]. A sum then does not depend on the path that you take through the table.
+The gain comes with the reactions that nobody has measured. A table with 100 substances has 100 numbers, and thousands of balanced equations can be written with them. This is what the many heats since Hess have bought. Behind each row stands a chain of measurements. The makers of our table went back to the first papers and used the same helping values in all chains [@wagman1968, Introduction]. A sum then does not depend on the path that you take through the table.
 
 But this is by their design, so it is not a test. For a test you need a number that comes from another kind of instrument. @sec:ele-two-tables compares heats with a voltmeter, and they agree.
 
-A chain also hands on its errors. The table gives no uncertainty for a single value. It says that the total uncertainty lies in general between 2 and 20 units of the last figure. So read $-74.81$ as something between $\pm 0.02$ and $\pm 0.20$ kJ/mol, and do not mix rows of two tables in one sum if you need the last figure.
+A chain also hands on its errors. The table gives no uncertainty for a single value. It says that the total uncertainty lies in general between 2 and 20 units of the last figure. The table is printed in kilocalories, with $-17.88$ kcal/mol for methane, and one unit there is 0.01 kcal, or 0.042 kJ. So our $-74.81$ is uncertain by something between 0.08 and 0.8 kJ/mol. And do not mix rows of two tables in one sum if you need the last figure.
 
 ## Which fuel gives most? {#sec:hea-fuels}
 
@@ -84,7 +86,7 @@ One mole weighs \qty{46.069}{g}. For each gram of ethanol there come out
 $$ \frac{\qty{1366.82}{kJ/mol}}{\qty{46.069}{g/mol}} = \qty{29.67}{kJ/g}. $$
 :::
 
-@fig:hea-fuels puts it beside five others. Hydrogen is far ahead, because its atoms are so light. (It is also a gas that needs a large and heavy tank, and the bar does not know this.) Among the others there is a rule. Compare octane with ethanol. Ethanol has an oxygen atom in the molecule already. That atom adds to the weight, and it does the work of an oxygen atom from the air that could still have been paid for. You can say that ethanol is a fuel that is partly burned. Wood has still more oxygen in it, and still less heat.
+@fig:hea-fuels puts it beside five others. Hydrogen is far ahead, because its atoms are so light. (It is also a gas that needs a large and heavy tank, and the bar does not know this.) Among the others there is a rule. Compare octane with ethanol. Ethanol has an oxygen atom in the molecule already. That atom adds to the weight. And it is bonded to carbon and hydrogen already, so its part of the heat was given out before you bought the fuel. You can say that ethanol is a fuel that is partly burned. Wood has still more oxygen in it, and still less heat.
 
 ::: figure fig:hea-fuels {fig=p2-03-fuels-per-gram width=0.8}
 Heat for each gram of fuel, with liquid water as the product. Octane stands for petrol, which is a mixture of many such liquids. The first five are computed, from [@wagman1968] and for octane from [@nistoctane2026]. Spruce wood was burned in a closed calorimeter: 18.7 ± 0.4 kJ/g [@xu2022, table 1].

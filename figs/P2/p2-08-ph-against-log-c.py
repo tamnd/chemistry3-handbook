@@ -1,4 +1,4 @@
-"""P2, Chapter 8, fig:pro-ph-against-log-c. The pH of ethanoic acid on its way from strong vinegar to clean water."""
+"""P2, Chapter 8, fig:pro-ph-against-log-c. The pH of ethanoic acid on its way from undiluted vinegar to clean water."""
 
 import math
 

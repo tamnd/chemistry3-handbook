@@ -3,7 +3,7 @@ title: Why Does the Table Have This Shape?
 ---
 
 ::: figure fig:per-opening {fig=p1-07-opening width=1}
-The periodic table with the names taken out. The number at the right counts the places in the row. In the last two rows, 14 of the 32 places stand below the table, only to save paper.
+The periodic table with the names taken out. The number at the right counts the places in the row. In the last two rows, 15 of the 32 places stand below the table, only to save paper.
 :::
 
 Take the names out of the periodic table and look at what is left. @fig:per-opening shows an odd building. The ground row has two places, far apart. Then come two rows of eight with a gap in the middle, then two of eighteen, then two of thirty-two.

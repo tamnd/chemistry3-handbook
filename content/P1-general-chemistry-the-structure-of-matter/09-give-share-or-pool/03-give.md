@@ -98,7 +98,7 @@ Then what does the formula NaCl say? It says one to one. For each sodium ion the
 How strongly does the whole crystal hold? You may add up as in the row: six neighbours pull, twelve push from $\sqrt2\,d$, eight pull from $\sqrt3\,d$, and so on:
 $$ \mathcal{M} = 6 - \frac{12}{\sqrt2} + \frac{8}{\sqrt3} - \dots $$
 
-The first terms are $6$, $-2.49$ and $2.13$. This does not calm down. After more steps the sum still jumps, and the right side of @fig:bon-cubes-that-close shows that it gets worse. Is something wrong with the crystal?
+After one, two and three terms the sum is $6$, $-2.49$ and $2.13$. This does not calm down. After more steps the sum still jumps, and the right side of @fig:bon-cubes-that-close shows that it gets worse. Is something wrong with the crystal?
 
 The crystal is fine. The way of counting is at fault. When you add ions in balls of growing size, the ball has a different number of positive and negative ions at each step. You add up the energy in a charged lump, and no real grain of salt is charged like that.
 
@@ -154,7 +154,7 @@ Look at two layers of the crystal, one on the other, in @fig:bon-why-salt-breaks
 Why salt breaks along flat faces. A blow moves the upper half by one ion. Now equal charges face each other, and the halves part. The picture leaves out that a real crack starts at a small fault in the crystal and runs from there.
 :::
 
-So a crystal of ions is hard and brittle for one and the same reason. The charges stand in a strict pattern. As long as the pattern holds, it holds firmly, and a small shift turns the pull into a push.
+So a crystal of ions is firm and brittle for one and the same reason. The charges stand in a strict pattern. As long as the pattern holds, it holds firmly, and a small shift turns the pull into a push.
 
 The same picture foretells what a lamp in a circuit does. An electric current needs charges that can move. In solid salt there are many charges, and each one is locked in its place. Melt the salt, or dissolve it, and the ions can walk. @fig:bon-ions-that-can-walk shows the three cases. Notice what moves in the last two. In a wire it is electrons, and here it is whole ions, in both directions.
 

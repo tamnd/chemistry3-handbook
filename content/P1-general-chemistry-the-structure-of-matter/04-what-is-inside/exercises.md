@@ -27,7 +27,7 @@ In Thomson's tube the spot of the electrons moved by 8 cm. Suppose that hydrogen
 :::
 
 ::: exercise exr:nuc-comb {level=1 kind=computation}
-You pull a comb through dry hair, and the comb has the charge $-1.0\times10^{-9}$ C. How many electrons too many does it have? One more electron jumps over. By which part does the charge change? Why could Millikan see steps when you see none?
+You pull a comb through dry hair, and the comb has the charge $-1.0\times10^{-9}$ C. How many extra electrons does it have? One more electron jumps over. By which part does the charge change? Why could Millikan see steps when you see none?
 :::
 
 ::: exercise exr:nuc-coin {level=2 kind=data}
@@ -79,9 +79,9 @@ and find $r$ for ³⁵Cl⁺ and ³⁷Cl⁺ with 3000 V and 0.5 T. How far apart 
 ::: exercise exr:nuc-double-energy {level=3 kind=derivation}
 (a) Show that a head-on particle with twice the energy comes twice as near. (b) The target that turns a particle by more than some angle is a small disc, and its width goes like this distance. So how does the count of flashes change with the energy, and how with the speed? (c) Geiger and Marsden slowed the particles down with sheets of mica and counted at one angle [@geiger1913, Table VII]. Test your rule:
 
-| $1/v^4$, in units of the first | 1 | 1.50 | 2.84 | 9.22 |
-| --- | --- | --- | --- | --- |
-| flashes in a minute | 24.7 | 33.4 | 81 | 255 |
+| $1/v^4$, in units of the first | 1 | 1.21 | 1.50 | 1.91 | 2.84 | 4.32 | 9.22 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| flashes in a minute | 24.7 | 29.0 | 33.4 | 44 | 81 | 101 | 255 |
 
 (d) At which energy would the particle touch a gold nucleus? Take 7.0 fm and 2.2 fm for the two radii.
 :::

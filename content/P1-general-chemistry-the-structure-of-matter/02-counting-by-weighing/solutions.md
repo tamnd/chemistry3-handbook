@@ -82,7 +82,7 @@ C, the nail, is one tenth of a mole. The sugar has the most atoms, 45 mol of the
 :::
 
 ::: solution exr:mol-which-mole
-The ice is $18.0/18.015 = 1.00$ mol, the helium $24.8/24.79 = 1.00$ mol, and the sugar $342/342.30 = 1.00$ mol. The nail is only $5.6/55.845 = 0.10$ mol. For atoms, multiply by the atoms in each unit: 3 for water, 1 for helium, 1 for iron, 45 for $\ce{C12H22O11}$. The sugar is the one to carry least. It is no heavier because of *more* molecules. It has as many as the ice and the balloon, and each one is heavier.
+The ice is $18.0/18.015 = 1.00$ mol, the helium $24.8/24.79 = 1.00$ mol, and the sugar $342/342.30 = 1.00$ mol. The nail is only $5.6/55.845 = 0.10$ mol. For atoms, multiply by the atoms in each unit: 3 for water, 1 for helium, 1 for iron, 45 for $\ce{C12H22O11}$. The sugar is the one to carry least. Yet it does not have more molecules. It has as many as the ice and the balloon, and each one is heavier.
 :::
 
 ::: answer exr:mol-bags
@@ -94,11 +94,11 @@ $376.0/7.52 = 50.0$, $1128.0/7.52 = 150.0$ and $425.0/8.50 = 50.0$. But $225.6/8
 :::
 
 ::: answer exr:mol-washing-soda
-286.14 g/mol. 63 percent is water. The bag weighs about 0.37 kg.
+286.14 g/mol. 63 percent is water. About 0.37 kg of powder is left.
 :::
 
 ::: solution exr:mol-washing-soda
-$\ce{Na2CO3}$ has $2 \times 22.990 + 12.011 + 3 \times 15.999 = 105.99$ g/mol. The ten waters bring 180.15 g/mol, and the sum is 286.14 g/mol. The share of the water is $180.15/286.14 = 63.0$ percent. What stays in the bag is the rest, 37.0 percent of 1.0 kg. If you compute $105.99 \times 10$, you have read the dot as "times". It means "together with".
+$\ce{Na2CO3}$ has $2 \times 22.990 + 12.011 + 3 \times 15.999 = 105.99$ g/mol. The ten waters bring 180.15 g/mol, and the sum is 286.14 g/mol. The share of the water is $180.15/286.14 = 63.0$ percent. What stays is the rest, 37.0 percent of 1.0 kg. If you compute $105.99 \times 10$, you have read the dot as "times". It means "together with".
 :::
 
 ::: answer exr:mol-tablet-vitamin-c
@@ -146,7 +146,7 @@ Take grams in the place of pounds; the ratios stay. Copper: $100/63.546 = 1.574$
 
 The gas is $180 - 125 - 10 = 45$, or $45/44.009 = 1.023$ mol. The water is $10/18.015 = 0.555$ mol. For two copper atoms this makes $2 \times 1.023/1.574 = 1.30$ and $2 \times 0.555/1.574 = 0.71$. With the formula of today both are 1. One mole of $\ce{Cu2CO3(OH)2}$ weighs 221.11 g and has 127.09 g of copper, so 100 pounds of copper give $100 \times 221.11/127.09 = 174$ pounds, with 34.6 of $\ce{CO2}$ and 14.2 of water.
 
-So his oxide fits, his water is too low, and his gas is too high. We do not know why. The gas was never weighed: it is what was left over, so it carries every other mistake. Ask him how he dried the green powder, and if some water went away with the gas and was not caught. A whole number must come out in the end, and that was the thing he saw before anyone had a formula: the proportions are always the same.
+So his oxide fits, his water is too low, and his gas is too high. We do not know why. The gas was never weighed: it is what was left over, so it carries every other mistake. His own list even has 46 pounds of gas, and then its sum is 181 and not 180. Ask him how he dried the green powder, and if some water went away with the gas and was not caught. A whole number must come out in the end, and that was the thing he saw before anyone had a formula: the proportions are always the same.
 :::
 
 ::: answer exr:mol-soup
@@ -188,7 +188,7 @@ In warmer gas the molecules stand farther apart, and more of them are water. Eac
 :::
 
 ::: solution exr:mol-room-of-one
-One mole has the mass $M$ and so the volume $M/\varrho$. Share this volume among $N_\mathrm{A}$ molecules: each gets $a^3 = M/(\varrho\,N_\mathrm{A})$. For water, $18.015/(0.997 \times 6.022\times10^{23}) = 3.00\times10^{-23}$ cm³, and the third root is $3.11\times10^{-8}$ cm. For iron, 55.845 and 7.87 give $2.28\times10^{-8}$ cm.
+One mole has the mass $M$ and so the volume $M/\varrho$. Share this volume among $N_\mathrm{A}$ particles: each gets $a^3 = M/(\varrho\,N_\mathrm{A})$. For water, $18.015/(0.997 \times 6.022\times10^{23}) = 3.00\times10^{-23}$ cm³, and the third root is $3.11\times10^{-8}$ cm. For iron, 55.845 and 7.87 give $2.28\times10^{-8}$ cm.
 
 For a gas $M/\varrho$ is the molar volume, so $a = (V_\mathrm{m}/N_\mathrm{A})^{1/3}$ and nothing in it depends on the gas. With 24,790 cm³ this is $3.45\times10^{-7}$ cm. In water and iron the cube is about as large as the molecule itself, so the molecules touch. In a gas the edge is about ten times as long. A check from another side: @sec:counting-a-gas gave 3.5 nm for nitrogen.
 :::

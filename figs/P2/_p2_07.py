@@ -89,3 +89,37 @@ def glass(c, x, y, w, h, level, foam=0.0, over=False, bubbles=0, seed=1, yeast=F
                 c.circle((side + rnd.uniform(-0.4, 0.4) * r, y + h * (1.0 - 0.09 * i)), r * rnd.uniform(0.7, 1.0),
                          color="muted", width=0.4, fill="white")
     c.path([(x, y + h), (x, y), (x + w, y), (x + w, y + h)], width=1.1)
+
+# Invertase, Michaelis and Menten 1913 (johnson2011): mmol/L of sucrose, fructose and glucose, and mmol/(L min).
+KM, K_FRU, K_GLU, RMAX = 16.7, 58.8, 91.0, 0.76
+SUGARS = ("20.8", "41.6", "83", "166.7", "333")         # mmol/L at the start of the five runs
+
+
+def busy(s):
+    """The part of the enzymes that hold a sugar molecule, at s mmol/L of sugar and no product."""
+    return s / (KM + s)
+
+
+assert [round(RMAX * busy(s), 2) for s in (20.8, 83, 333)] == [0.42, 0.63, 0.72]
+
+
+def runs(table):
+    """The five runs of 1913 as {sugar: ([min], [mmol/L of sugar split])}, up to 210 min, from a table of read_table()."""
+    out = {}
+    for name in SUGARS:
+        s = float(name)
+        rows = [(t, s * p) for c, t, p in zip(table["sucrose_mmol_per_L"], table["t_min"], table["part_reacted"], strict=True)
+                if c == s and t <= 210]
+        out[name] = ([t for t, _ in rows], [p for _, p in rows])
+    return out
+
+
+def start_rate(ts, ps, whole):
+    """The slope at the start and its standard error, from a t + b t^2 through the points up to 80 percent of `whole`."""
+    pairs = [(t, p) for t, p in zip(ts, ps, strict=True) if p < 0.8 * whole]
+    t2, t3, t4 = (sum(t ** n for t, _ in pairs) for n in (2, 3, 4))
+    y1, y2 = (sum(p * t ** n for t, p in pairs) for n in (1, 2))
+    det = t2 * t4 - t3 ** 2
+    a, b = (y1 * t4 - y2 * t3) / det, (t2 * y2 - t3 * y1) / det
+    left = sum((p - a * t - b * t * t) ** 2 for t, p in pairs) / (len(pairs) - 2)
+    return a, math.sqrt(left * t4 / det)

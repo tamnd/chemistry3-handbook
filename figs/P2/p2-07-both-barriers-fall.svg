@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="212.53pt" viewBox="0 0 377.17 212.53">
 <!-- figure p2-07-both-barriers-fall from figs/P2/p2-07-both-barriers-fall.py, function both_barriers_fall; fig:cat-both-barriers-fall -->
-<metadata id="m3-figure">{"name": "p2-07-both-barriers-fall", "source": "figs/P2/p2-07-both-barriers-fall.py", "function": "both_barriers_fall", "labels": ["fig:cat-both-barriers-fall"], "sha256": "ce7958f696f21fd6c357390433eb90ef1732bcc87f1d303fb5c23c69aa3742ff", "kind": "energy-profile", "alt": "An energy profile. Hydrogen and iodine lie at zero, hydrogen iodide 17 kilojoule per mole lower. The hill without a catalyst is 167 high from the left and 184 from the right. The hill on gold is 88 from the left and 105 from the right. From both sides it is 79 lower."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-both-barriers-fall", "source": "figs/P2/p2-07-both-barriers-fall.py", "function": "both_barriers_fall", "labels": ["fig:cat-both-barriers-fall"], "sha256": "95c08303ba7409814cd4dffbe15ff49e41614101a88466b2aba7ac02b788faa3", "kind": "energy-profile", "alt": "An energy profile. Hydrogen and iodine lie at zero, hydrogen iodide 17 kilojoule per mole lower. The hill without a catalyst is 167 high from the left and 184 from the right. The hill on gold is 88 from the left and 105 from the right. From both sides it is 79 lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

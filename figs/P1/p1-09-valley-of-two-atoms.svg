@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.88pt" height="222.55pt" viewBox="0 0 378.88 222.55">
 <!-- figure p1-09-valley-of-two-atoms from figs/P1/p1-09-valley-of-two-atoms.py, function valley; fig:bon-valley-of-two-atoms -->
-<metadata id="m3-figure">{"name": "p1-09-valley-of-two-atoms", "source": "figs/P1/p1-09-valley-of-two-atoms.py", "function": "valley", "labels": ["fig:bon-valley-of-two-atoms"], "sha256": "a6b23ab33bc9064b4a18dcced17bb35a785e172a593d70c53aeea96c27b5f213", "kind": "graph", "alt": "A curve of energy against the distance of two hydrogen nuclei, from 0 to 340 pm. It comes down a steep wall on the left, has its lowest point, minus 458 kJ/mol, at 74 pm, and rises to zero on the right. Dots mark 50, 74 and 200 pm, each with a picture of the two atoms. An arrow from each dot up to zero gives the energy that parts the pair from there: 274, 458 and 58 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-valley-of-two-atoms", "source": "figs/P1/p1-09-valley-of-two-atoms.py", "function": "valley", "labels": ["fig:bon-valley-of-two-atoms"], "sha256": "d96fccc70d7e18f52c97ebae4a13731d1b83c20bd2b5828159eb3f6c31370b39", "kind": "graph", "alt": "A curve of energy against the distance of two hydrogen nuclei, from 0 to 340 pm. It comes down a steep wall on the left, has its lowest point, minus 458 kJ/mol, at 74 pm, and rises to zero on the right. Dots mark 50, 74 and 200 pm, each with a picture of the two atoms. An arrow from each dot up to zero gives the energy that parts the pair from there: 274, 458 and 58 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,7 +133,7 @@
 <path fill="none" stroke-width="0.598" stroke="#0f6868" stroke-miterlimit="10" d="M 209.48 -189.38 C 209.48 -179.85 201.75 -172.12 192.22 -172.12 C 182.68 -172.12 174.96 -179.85 174.96 -189.38 C 174.96 -198.92 182.68 -206.65 192.22 -206.65 C 201.75 -206.65 209.48 -198.92 209.48 -189.38 Z M 209.48 -189.38 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 95.1 -196.13 L 95.1 -65.74 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
 <path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.998, -0.998, 0, 92.806, 69.178)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 211.61 -59.07 L 241.23 -29.91 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 211.61 -59.07 L 208.69 -47 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
 <path fill="#cfe1e1" stroke-width="0.598" stroke="#0f6868" stroke-miterlimit="10" d="M 225.95 -29.91 C 225.95 -20.37 218.22 -12.64 208.69 -12.64 C 199.16 -12.64 191.43 -20.37 191.43 -29.91 C 191.43 -39.44 199.16 -47.17 208.69 -47.17 C 218.22 -47.17 225.95 -39.44 225.95 -29.91 Z M 225.95 -29.91 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
 <path fill="#cfe1e1" stroke-width="0.598" stroke="#0f6868" stroke-miterlimit="10" d="M 291.06 -29.91 C 291.06 -20.37 283.34 -12.64 273.8 -12.64 C 264.27 -12.64 256.54 -20.37 256.54 -29.91 C 256.54 -39.44 264.27 -47.17 273.8 -47.17 C 283.34 -47.17 291.06 -39.44 291.06 -29.91 Z M 291.06 -29.91 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
 <path fill="none" stroke-width="0.598" stroke="#0f6868" stroke-miterlimit="10" d="M 225.95 -29.91 C 225.95 -20.37 218.22 -12.64 208.69 -12.64 C 199.16 -12.64 191.43 -20.37 191.43 -29.91 C 191.43 -39.44 199.16 -47.17 208.69 -47.17 C 218.22 -47.17 225.95 -39.44 225.95 -29.91 Z M 225.95 -29.91 " transform="matrix(0.998, 0, 0, -0.998, -2.105, 1.483)"/>
@@ -293,24 +293,24 @@
 <use xlink:href="#glyph-2-1" x="312.142" y="33.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="265.934" y="73.976"/>
-<use xlink:href="#glyph-2-13" x="268.708" y="73.976"/>
-<use xlink:href="#glyph-2-14" x="272.797" y="73.976"/>
+<use xlink:href="#glyph-2-12" x="280.701" y="58.012"/>
+<use xlink:href="#glyph-2-13" x="283.475" y="58.012"/>
+<use xlink:href="#glyph-2-14" x="287.565" y="58.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="278.363" y="73.976"/>
-<use xlink:href="#glyph-2-0" x="282.452" y="73.976"/>
-<use xlink:href="#glyph-2-13" x="287.097" y="73.976"/>
-<use xlink:href="#glyph-2-14" x="291.186" y="73.976"/>
-<use xlink:href="#glyph-2-15" x="294.515" y="73.976"/>
-<use xlink:href="#glyph-2-16" x="297.342" y="73.976"/>
+<use xlink:href="#glyph-2-13" x="293.13" y="58.012"/>
+<use xlink:href="#glyph-2-0" x="297.22" y="58.012"/>
+<use xlink:href="#glyph-2-13" x="301.864" y="58.012"/>
+<use xlink:href="#glyph-2-14" x="305.953" y="58.012"/>
+<use xlink:href="#glyph-2-15" x="309.282" y="58.012"/>
+<use xlink:href="#glyph-2-16" x="312.11" y="58.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="302.434" y="73.976"/>
-<use xlink:href="#glyph-2-18" x="306.228" y="73.976"/>
-<use xlink:href="#glyph-2-14" x="310.228" y="73.976"/>
+<use xlink:href="#glyph-2-17" x="317.201" y="58.012"/>
+<use xlink:href="#glyph-2-18" x="320.995" y="58.012"/>
+<use xlink:href="#glyph-2-14" x="324.995" y="58.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="313.494" y="73.976"/>
+<use xlink:href="#glyph-2-4" x="328.261" y="58.012"/>
 </g>
 </svg>

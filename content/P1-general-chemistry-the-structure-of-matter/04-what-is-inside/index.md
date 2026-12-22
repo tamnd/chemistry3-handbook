@@ -6,7 +6,7 @@ title: What Is Inside?
 A shell that comes back from tissue paper, and the count behind this picture. The three screens are equally large, equally far from a gold foil, and watched for equal times. The angle is measured from the straight path. For one flash at 150° there were 14 at 60° and 825 at 22.5° (computed from the counts for gold in [@geiger1913, Table II]). The places of the dots on a screen are drawn at random.
 :::
 
-You fire a heavy shell at a sheet of tissue paper, and it comes back and hits you. What must be in the paper?
+A heavy shell flies at a sheet of tissue paper, and it comes back. What must be in the paper?
 
 Ernest Rutherford chose this picture when he looked back on his work in a lecture at Cambridge. His shells were alpha particles: small, fast, positive particles that radium and some other elements throw out. Those that he had in mind fly 20,900 kilometres in one second [@rutherford1911]. His paper was a thin foil of metal. In Manchester, around 1909, his co-worker Hans Geiger and the student Ernest Marsden shot the particles at such foils and looked where they went. Rutherford suggested that Marsden should look for particles that turn through a large angle, and he did not believe that there were any. Two or three days later Geiger came to him in great excitement. Some came back. The printed lecture goes on [@rutherford1938, p. 68]:
 
@@ -40,6 +40,6 @@ The answers are: they push each other, and with one negative ball they pull; it 
 
 ## Predict
 
-Alpha particles hit a gold foil that is 0.0004 mm thick. You count all the particles that turn through about a right angle or more. Is it one in 20, one in 1000, or one in 20,000? Write down your guess, and one sentence about why you believe it. Section 4.3 gives the answer that was measured.
+Alpha particles hit a gold foil that is 0.0004 mm thick. Somebody counts all the particles that turn through about a right angle or more. Is it one in 20, one in 1000, or one in 20,000? Write down your guess, and one sentence about why you believe it. Section 4.3 gives the answer that was measured.
 
-Then a second one, for the next page. A thin ray crosses a glass tube from which nearly all the air is gone. You hold a charged metal plate above it. What does the ray do if it is light? What does it do if it is a stream of charged particles?
+Then a second one, for the next page. A thin ray crosses a glass tube from which nearly all the air is gone. A charged metal plate is above it. What does the ray do if it is light? What does it do if it is a stream of charged particles?

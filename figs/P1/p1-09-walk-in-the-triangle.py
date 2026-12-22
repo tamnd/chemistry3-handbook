@@ -20,7 +20,7 @@ def walk_in_the_triangle(c):
     at = triangle(c, high=HIGH)
     for a, b, name, colour in CASES:
         p = at(*in_triangle(a, b))
-        for s in {a, b}:
+        for s in dict.fromkeys((a, b)):
             if a != b:
                 c.path([at(CHI[s], 0), p], color=colour, width=1.3)
                 c.point(at(CHI[s], 0), r=2.0, color=colour)

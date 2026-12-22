@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.14pt" height="165.67pt" viewBox="0 0 276.14 165.67">
 <!-- figure p1-07-pes-neon from figs/P1/p1-07-pes-neon.py, function pes_neon; fig:per-pes-neon -->
-<metadata id="m3-figure">{"name": "p1-07-pes-neon", "source": "figs/P1/p1-07-pes-neon.py", "function": "pes_neon", "labels": ["fig:per-pes-neon"], "sha256": "dcdcd97e0b25c8f25d67cf8ca5b7be028e14d88ddb771e99751ceb1c3fb75695", "kind": "spectrum", "alt": "The spectrum of neon. Peaks at 870.2 eV and 48.5 eV with an area for two electrons each, and a peak three times as large at 21.6 eV."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-pes-neon", "source": "figs/P1/p1-07-pes-neon.py", "function": "pes_neon", "labels": ["fig:per-pes-neon"], "sha256": "fb90d2c31643c0d2df26ab3274e12124f7b3886611820b5a96f6fc18b327b5c8", "kind": "spectrum", "alt": "The spectrum of neon. Peaks at 870.2 eV and 48.5 eV with an area for two electrons each, and a peak three times as large at 21.6 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

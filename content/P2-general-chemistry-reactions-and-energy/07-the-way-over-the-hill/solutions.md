@@ -24,3 +24,10 @@ title: Solutions
 3. Let the reaction run to its end and measure again. A catalyst is back at 100 percent. She can also add fresh reactants: a catalyst works again as fast as before.
 4. $\ce{I-}$ has 8 and $\ce{H2O2}$ has $2 \times 1 + 2 \times 6 = 14$, which gives 22. On the other side $\ce{H2O}$ has 8 and $\ce{IO-}$ has $7 + 6 + 1 = 14$, which gives 22 too.
 :::
+
+::: answer chk:enzymes
+1. One half, three quarters, and nine tenths: $2/(2 + 2)$, $6/(2 + 6)$ and $18/(2 + 18)$.
+2. $r_\mathrm{max}$ is twice as large. $K_\mathrm{M}$ stays the same, for it does not depend on the amount of enzyme. The final amount stays the same too, because a catalyst does not move the equilibrium. You get there in half the time.
+3. It keeps pockets busy without any work, so with little sugar the reaction is slower. With a hundred times $K_\mathrm{M}$ of sugar it hardly matters, because sugar takes nearly every pocket that becomes free. Glucose and fructose do this to invertase.
+4. At 60 °C a fresh enzyme may work faster for a moment, but it may also be spoiled long before the washing is done. A wash takes an hour, so the enzyme has to last. How well it does depends on the enzyme, and the packet tells for which temperature it was made.
+:::

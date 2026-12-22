@@ -47,7 +47,7 @@ say:
     vi: "Kẽm cho electron và ion đồng nhận chúng. Hãy kéo số phút, rồi bỏ cầu muối ra."
   out:
     en: "Without the bridge both beakers have a charge in less than a nanosecond, and no electron can follow. The lamp is dark."
-    vi: "Không có cầu muối, hai cốc tích điện trong chưa đến một nano giây, và không electron nào đi tiếp được. Đèn tắt."
+    vi: "Không có cầu muối, hai cốc tích điện trong chưa đến một nanô giây, và không electron nào đi tiếp được. Đèn tắt."
   same:
     en: "The same metal on both sides, with the same ions: both pull equally, and nothing moves."
     vi: "Hai bên cùng kim loại và cùng loại ion: hai bên kéo như nhau, và không có gì chuyển động."

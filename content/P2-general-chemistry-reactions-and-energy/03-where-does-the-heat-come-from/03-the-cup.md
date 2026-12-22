@@ -2,7 +2,7 @@
 title: The cup
 ---
 
-Take two paper cups, one inside the other. Fill the inner one half full, put a lid on it, and push a thermometer through a hole in the lid, as in @fig:hea-cup-setup. This is a machine that measures enthalpy. How can so cheap a thing measure energy?
+Two paper cups, one inside the other. The inner one is half full, and a thermometer goes through a hole in the lid, as in @fig:hea-cup-setup. This is a machine that measures enthalpy. How can so cheap a thing measure energy? (You can build one like it in @lab:hea-two-cups. Read its safety box first.)
 
 ::: figure fig:hea-cup-setup {fig=p2-03-cup-setup width=1}
 A calorimeter from the kitchen, in section. The air between the cups holds the heat back. The second hole lets a gas out, so the pressure inside is that of the room.
@@ -88,14 +88,14 @@ This does not test the table. The program put $-94.66$ in, and we got it out aga
 - **The cup itself.** Its 15 J/K are part of $C_p$. Without them the result is 3.5 percent too small. You can measure them. Pour \qty{100}{g} of water of 40.0 °C into the empty cup at 20.0 °C. If the water comes to 39.3 °C, it has given \qty{293}{J} to a cup that warmed by 19.3 K, and this is about 15 J/K.
 - **The wet gas.** The oxygen leaves with water vapour in it, and to make this vapour took heat. For the 1.1 L of oxygen from our cup we estimate about 0.1 kJ, or one percent. The simulation has no such term, and the late readings do not show it.
 
-With a kitchen thermometer and scale you can hope for an error of 5 to 15 percent. This is our estimate from the parts above. The home lab of this chapter puts it to the test.
+With a kitchen thermometer and scale you can hope for an error of 5 to 15 percent. This is our estimate from the parts above. The home lab of this chapter (@lab:hea-two-cups) puts it to the test.
 
 ## Cold, warm and closed {#sec:hea-three-uses}
 
 The same equation works for a cup that gets cold. You can also use it to plan.
 
-::: example ex:hea-cold-pack (Design a cold pack)
-A pack should hold 200 g in all and go from 20 °C to 5 °C. How much ammonium nitrate must be in it?
+::: example ex:hea-cold-pack (How much salt is in a cold pack?)
+A pack holds 200 g in all and goes from 20 °C to 5 °C. How much ammonium nitrate must be in it? This is a sum on paper and not a thing to build. The packs come from a factory, and they stay closed.
 
 For \ce{NH4NO3(cr) -> NH4+(aq) + NO3-(aq)} the table gives $\Delta H^\circ = \qty{25.69}{kJ/mol}$. The energy that the salt must take from the motion of the particles is
 $$ \qty{200}{g} \times \qty{4.18}{J/(g K)} \times \qty{15}{K} = \qty{12.5}{kJ}. $$
@@ -104,16 +104,16 @@ $$ m = \xi \times \qty{80.04}{g/mol} = \qty{39}{g}. $$
 That is a fifth of the pack. The table value is for a solution with much water, and so is the 4.18. For so strong a solution the answer is a first guess, and a maker would test it.
 :::
 
-The next one holds a surprise. It belongs into a school laboratory, with glasses on.
+The next one holds a surprise. It belongs into a school laboratory, with glasses on, because both liquids harm the eyes.
 
 ::: example ex:hea-neutral (One reaction in many bottles)
-You mix \qty{50.0}{mL} of hydrochloric acid with \qty{50.0}{mL} of sodium hydroxide, both \qty{0.500}{mol/L}. What reacts is \ce{H+(aq) + OH-(aq) -> H2O(l)}, with $\Delta H^\circ = \qty{-55.84}{kJ/mol}$. The extent is
+A teacher mixes \qty{50.0}{mL} of hydrochloric acid with \qty{50.0}{mL} of sodium hydroxide, both \qty{0.500}{mol/L}. How much warmer does it get? What reacts is \ce{H+(aq) + OH-(aq) -> H2O(l)}, with $\Delta H^\circ = \qty{-55.84}{kJ/mol}$. The extent is
 $$ \xi = \qty{50.0}{mL} \times \qty{0.500}{mol/L} = \qty{0.0250}{mol}. $$
 All 100 g warm up, with $C_p = \qty{418}{J/K}$:
 $$ \Delta T = \frac{\xi \times \qty{55.84}{kJ/mol}}{C_p} = \qty{3.3}{K}. $$
 :::
 
-Take nitric acid instead, or potassium hydroxide. The table predicts the same 3.3 K each time, because the other ions only watch. That different acids and bases give the same heat is a strong sign that one and the same reaction runs in all these bottles.
+What about nitric acid, or potassium hydroxide? The table predicts the same 3.3 K for all strong acids and strong bases in much water. But it has no choice. It gives each ion one value of its own, so the ions that only watch drop out of the sum. This is no evidence. A measurement would be: if the thermometer shows the same rise in all these cups, that is a strong sign that one and the same reaction runs in them.
 
 And a candle, or a slice of bread? They need oxygen and a flame, so no paper cup will do. For them there is a vessel of thick steel, filled with oxygen under pressure, that stands in water. It is called a [bomb calorimeter]{.idx}, and the point of the thick steel is that it does not burst. @fig:hea-calorimeter-bomb has its parts.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="161.65pt" viewBox="0 0 378.1 161.65">
 <!-- figure p1-07-one-each-first from figs/P1/p1-07-one-each-first.py, function one_each; fig:per-one-each-first -->
-<metadata id="m3-figure">{"name": "p1-07-one-each-first", "source": "figs/P1/p1-07-one-each-first.py", "function": "one_each", "labels": ["fig:per-one-each-first"], "sha256": "75bb1a8f0f4da593fae9c60b143471a48f1d0e4b23c11cb82528f3233be6be1b", "kind": "drawing", "alt": "Left: carbon, nitrogen and oxygen in boxes. In 2p carbon has two single arrows up, nitrogen three, and oxygen one pair and two single arrows. Right: three arrangements of the two 2p electrons of carbon. Two arrows up in two boxes is the lowest. The states with opposite spins lie 1.26 eV and 2.68 eV higher."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-one-each-first", "source": "figs/P1/p1-07-one-each-first.py", "function": "one_each", "labels": ["fig:per-one-each-first"], "sha256": "e10d9f49aa23213e828e39314d63133ccf2243f688f7b2bf34eaaa38c035d795", "kind": "drawing", "alt": "Left: carbon, nitrogen and oxygen in boxes. In 2p carbon has two single arrows up, nitrogen three, and oxygen one pair and two single arrows. Right: three arrangements of the two 2p electrons of carbon. Two arrows up in two boxes is the lowest. The states with opposite spins lie 1.26 eV and 2.68 eV higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

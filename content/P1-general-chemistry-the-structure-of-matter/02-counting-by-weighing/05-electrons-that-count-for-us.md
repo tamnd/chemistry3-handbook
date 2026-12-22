@@ -116,7 +116,7 @@ You cannot do the run ten thousand times. A program can, and @fig:mol-ten-thousa
 ::: simulation sim:mol-battery-mole (Ten thousand kitchens) {sim=battery-mole}
 The program knows the true number. In each virtual kitchen it makes the gas of our run and gives every reading an error by chance, as large as in the budget. Then it computes the number in one mole, as you did. No person has done these runs.
 
-The mean is $6.03\times10^{23}$ and the spread is 3.3 percent, as in @eq:mol-budget. About two thirds of the kitchens lie within one spread of the true value.
+The mean is $6.03\times10^{23}$ and the spread is 3.3 percent, as in @eq:mol-budget. About two thirds of the kitchens lie within one spread of the true value. In these careful kitchens no gas is lost.
 :::
 
 ::: figure fig:mol-ten-thousand-tables {fig=p1-02-ten-thousand-tables width=1}
@@ -131,7 +131,7 @@ The other mistake is harder to see. Water takes up a little hydrogen, at most \q
 Hydrogen in the tube, simulated. The dashed line has all the gas that forms. How much water drinks from it, and how fast, is a guess of ours: 25 mL, and most of it in the first five minutes. Only a real run can say if the guess is good.
 :::
 
-With the wait the program still loses 3 percent, and with no wait 9 percent. Lost gas makes $V$ too small, so the number in one mole comes out too large. If you ever find 7 instead of 6, look for bubbles before you doubt the atoms.
+With the wait the program still loses 3 percent, and with no wait 9 percent. Lost gas makes $V$ too small, so the number in one mole comes out too large. This is not in the budget of 3.3 percent. It is no chance: it always goes to the same side, so a careful run may well end near 6.2. If you ever find 7 instead of 6, look for bubbles before you doubt the atoms.
 
 And if 3 percent is not good enough? A better tube would win you one digit. For eight digits people left the gas altogether and counted the atoms in a ball of silicon. That story is @sec:eight-atoms-in-a-cube.
 

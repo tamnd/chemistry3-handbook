@@ -4,7 +4,7 @@ This file lists the risks to Chemistry 3.0, the sign that shows each one, and th
 
 | # | Risk | Likely | Harm | The sign | The response |
 | --- | --- | --- | --- | --- | --- |
-| R1 | The size: 248 volumes and about 99,200 pages | High | High | The pilot takes more than twice its planned time | The most used volumes come first, so the handbook is useful long before it is complete. The plan is cut by paths and by merging research volumes, never by quality |
+| R1 | The size: 248 volumes and about 99,400 pages | High | High | The pilot takes more than twice its planned time | The most used volumes come first, so the handbook is useful long before it is complete. The plan is cut by paths and by merging research volumes, never by quality |
 | R2 | The books read as made by a machine: correct, flat, all alike | High | High | Readers stop; every chapter opens in the same way; three examples where one good one would do | The test of a chapter (40-the-chapter.md), the reading by five people of the sample chapter, one named editor for the voice of each volume, a different story for each chapter, and the right of the second reader to send a correct chapter back because it is dull |
 | R3 | A picture that is wrong | High | High | A structure with a lost charge or a wrong wedge is found after release | Structures from records; atoms counted; mechanisms checked; each figure looked at by an eye |
 | R4 | Too few pictures because each takes hours | Medium | High | Chapters wait for figures; the bar is missed | The figure library before the first chapter; figure writers beside text writers; figures from data |

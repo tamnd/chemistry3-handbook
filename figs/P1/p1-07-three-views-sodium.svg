@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.4pt" height="130.22pt" viewBox="0 0 376.4 130.22">
 <!-- figure p1-07-three-views-sodium from figs/P1/p1-07-three-views-sodium.py, function three_views_sodium; fig:per-three-views-sodium -->
-<metadata id="m3-figure">{"name": "p1-07-three-views-sodium", "source": "figs/P1/p1-07-three-views-sodium.py", "function": "three_views_sodium", "labels": ["fig:per-three-views-sodium"], "sha256": "2cbf860a3a7a0f0d786bcd824bb465b0f9a1b6e74b83ab5a1ad02e98f5b659dc", "kind": "three-views", "alt": "Three views of sodium on water. What you see: a ball of metal that runs over the water and leaves bubbles. What the particles do: a sodium atom with ten electrons close to the nucleus and one far out, and an arrow that takes this one away. What the symbols say: the equation, and the atom as neon with one electron in 3s."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-three-views-sodium", "source": "figs/P1/p1-07-three-views-sodium.py", "function": "three_views_sodium", "labels": ["fig:per-three-views-sodium"], "sha256": "90cc0918decf10bcf60fca25f8adf48674d3976674a7507f20487f3dba58f59f", "kind": "three-views", "alt": "Three views of sodium on water. What you see: a ball of metal that runs over the water and leaves bubbles. What the particles do: a sodium atom with ten electrons close to the nucleus and one far out, and an arrow that takes this one away. What the symbols say: the equation, and the atom as neon with one electron in 3s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

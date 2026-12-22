@@ -171,7 +171,7 @@ An ion Cl₂⁺ has twice the mass. The product $mU$ must stay the same if the f
 :::
 
 ::: answer exr:nuc-double-energy
-(b) The count goes like $1/E_\mathrm{k}^2$, so like $1/v^4$. (c) The quotients are 24.7, 22.3, 28.5 and 27.7. (d) About 25 MeV.
+(b) The count goes like $1/E_\mathrm{k}^2$, so like $1/v^4$. (c) The quotients are 24.7, 24.0, 22.3, 23.0, 28.5, 23.4 and 27.7. (d) About 25 MeV.
 :::
 
 ::: hint exr:nuc-double-energy
@@ -183,7 +183,7 @@ In @eq:nuc-closest-approach look for the energy. For (b) remember that a disc of
 
 (b) A disc that is half as wide has a quarter of the area, and it is hit a quarter as often. So the count goes like $1/E_\mathrm{k}^2$. The energy goes like $v^2$, so this is $1/v^4$.
 
-(c) If the rule is right, the count divided by $1/v^4$ is the same in each column. You get 24.7, 22.3, 28.5 and 27.7. The count itself grows more than ten times from the first column to the last, while the quotient stays within 15 percent of its mean, 25.8. Slow particles turn more often, and by as much as the rule says. In the last column the energy is only a third of the first one, since $\sqrt{9.22} = 3.04$.
+(c) If the rule is right, the count divided by $1/v^4$ is the same in each column. You get 24.7, 24.0, 22.3, 23.0, 28.5, 23.4 and 27.7. The count itself grows more than ten times from the first column to the last, while the quotient stays within about 15 percent of its mean, 24.8. Slow particles turn more often, and by as much as the rule says. In the last column the energy is only a third of the first one, since $\sqrt{9.22} = 3.04$.
 
 (d) They touch when the distance is $7.0 + 2.2 = 9.2$ fm. That is 3.2 times less than 29.6 fm, so it takes 3.2 times the energy: $7.69 \times 29.6/9.2 = 24.7$ MeV. No alpha particle from radium has so much. And at the touch something else than the electric push has a say.
 :::

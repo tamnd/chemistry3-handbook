@@ -27,7 +27,7 @@ so the weight is $m g_\mathrm{n} = m \times \const{g_n} = \qty{3.78e-14}{N}$.
 
 *The field.* The push $Q\mathcal{E}$ must be as large as the weight, and $Q$ is three elementary charges. So
 $$ \mathcal{E} = \frac{m \times \const{g_n}}{3 \times \const{e}} = \qty{7.86e4}{V/m}. $$
-The plates are $d = \qty{0.016}{m}$ apart, so the voltage is $\mathcal{E}d = \qty{1260}{V}$. A torch battery has 1.5 V, so it takes a tower of 840 of them.
+The plates are $d = \qty{0.016}{m}$ apart, so the voltage is $\mathcal{E}d = \qty{1260}{V}$. A torch battery has 1.5 V, so 840 of them in a row would give it. Such a row can kill, and so this is a sum on paper.
 :::
 
 So a handful of charges is enough to carry a drop. That is why the method works. One charge more or less changes the push by a third here, and you can see that with your eyes.
@@ -65,7 +65,7 @@ How good is a unit? Measure for each charge how far it is from the nearest tooth
 The misfit of the thirteen charges. The lowest point is at 4.91. The second hole is at half of this, 2.45.
 :::
 
-The second hole is not an error. A comb with half the distance has all the old teeth and new ones between them, so every charge still sits near a tooth. A third or a tenth of the unit would do it too. So you take the largest unit that fits. This is also the limit of the method. If every charge in nature came in pairs, a drop could show you only the pair, and you would not know it.
+The second hole is not an error. A comb with half the distance has all the old teeth and new ones between them, so every charge still sits near a tooth. A third of the unit would do it too. And when the teeth stand as close together as the errors of the charges are large, each number is near some tooth, and the test says nothing. So you take the largest unit that fits. This is also the limit of the method. If every charge in nature came in pairs, a drop could show you only the pair, and you would not know it.
 
 Yet Millikan did this for thousands of drops, of oil, of glycerin and of mercury. In every drop the charge from the friction in the spray was a whole number of the smallest charge that a drop ever caught from the air [@millikan1917, p. 71]. No half of it turned up.
 

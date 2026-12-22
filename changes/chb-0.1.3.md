@@ -1,0 +1,5 @@
+- Changed: The handbook uses chb 0.1.3. It draws orbital boxes, energy levels, lone pairs and dipole arrows, and photographs with a checked record.
+- Changed: `chb` reads `[\mathrm{J}]` as a concentration, `\log_{10}` as the logarithm to base 10, and pH and p*K* as pure numbers.
+- Fixed: The quantities of P2 chapters 6 and 8 have the entries that the units check needs.
+- Fixed: The picture `p1-09-walk-in-the-triangle` is the same file each time that it is drawn.
+- Fixed: The Vietnamese text of the figure `cell-in-pieces` writes "nanô giây".

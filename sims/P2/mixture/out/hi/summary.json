@@ -1,0 +1,33 @@
+{
+  "command": "go run ./P2/mixture -r 'H2 + I2 = 2 HI' -k 618 -start 'H2=1,I2=1' -p 1 -v 0 -t 25 -out DIR",
+  "extent_mol": 0.9255387,
+  "p_bar": 1,
+  "reactions": [
+    {
+      "K": 618,
+      "equation": "H2 + I2 = 2 HI"
+    }
+  ],
+  "substances": [
+    {
+      "end_mol": 0.07446126,
+      "name": "H2",
+      "pressure_bar": 0.03723063,
+      "start_mol": 1
+    },
+    {
+      "end_mol": 0.07446126,
+      "name": "I2",
+      "pressure_bar": 0.03723063,
+      "start_mol": 1
+    },
+    {
+      "end_mol": 1.851077,
+      "name": "HI",
+      "pressure_bar": 0.9255387,
+      "start_mol": 0
+    }
+  ],
+  "t_C": 25,
+  "v_L": 0
+}

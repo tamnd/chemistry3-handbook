@@ -1,0 +1,28 @@
+code: F4
+title: "The Language of Chemistry: Names, Formulas and Structures"
+description: >-
+  One white powder has a dozen names, and one name can hide two different substances. This volume teaches the language that chemists use so that nobody takes the wrong bottle: symbols, formulas, drawings, systematic names, and the short lines of text that a computer reads. You start with the labels in your own kitchen. At the end you take any one of four things, the name, the formula, the drawing or the line, and write the other three, for sixty substances from baking soda to caffeine and cisplatin.
+slug: the-language-of-chemistry-names-formulas-and-structures
+level: undergraduate
+year: 1
+budget: 300
+prerequisites: [S21]
+math3: []
+phys3: []
+cas: [20, 21, 78]
+units: SI
+lean_lib: F4
+chapters:
+  - 01-why-names-fail
+  - 02-symbols-and-formulas
+  - 03-ions-and-salts
+  - 04-complexes
+  - 05-skeletons
+  - 06-drawing-in-depth
+  - 07-arrows
+  - 08-chains-and-branches
+  - 09-groups
+  - 10-rings-and-trivial-names
+  - 11-left-and-right
+  - 12-lines-for-computers
+  - 13-names-in-the-world

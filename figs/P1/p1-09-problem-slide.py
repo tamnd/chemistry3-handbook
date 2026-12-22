@@ -20,4 +20,5 @@ def problem_slide(c):
     for n, (a, b, colour) in enumerate((((0, 4), (1, 4), PUSH), ((1, 1), (2, 2), MARK), ((3, 1), (3.5, 1.5), PULL)), 1):
         a, b = [(p[0], p[1] + 0.26) for p in (a, b)]
         c.arrow(a, b, color=colour, width=1.8)
-        c.label(((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 0.06), str(n), color=colour, pos="above left" if n > 1 else "above", gap=1)
+        c.circle(a, 0.17, fill="white", color=colour, width=1.0)
+        c.label(a, str(n), color=colour, pos="center", size="scriptsize")

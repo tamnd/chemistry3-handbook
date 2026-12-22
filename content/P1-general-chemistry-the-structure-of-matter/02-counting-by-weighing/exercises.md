@@ -35,7 +35,7 @@ For @exr:mol-bags. Four closed bags on four scales. The masses are made up.
 :::
 
 ::: exercise exr:mol-washing-soda {level=1 kind=computation}
-Crystals of washing soda have the formula $\ce{Na2CO3 * 10H2O}$. Find the molar mass. What percentage of the mass is water? A bag of 1.0 kg of the crystals stands open in a warm, dry room until all the water has gone. What does the bag weigh then?
+Crystals of washing soda have the formula $\ce{Na2CO3 * 10H2O}$. Find the molar mass. What percentage of the mass is water? You heat 1.0 kg of the crystals until all the water has gone. What is the mass of the powder that is left?
 :::
 
 ::: exercise exr:mol-tablet-vitamin-c {level=1 kind=context}

@@ -19,3 +19,11 @@ title: Answers
 4. $\ce{S^2-} > \ce{Cl-} > \ce{K+}$. All three have 18 electrons in the same shells, and the nucleus with the most protons draws them in most.
 5. $\ce{Na+}$ becomes $231.7 - 140 = 92$ pm. $\ce{K+}$ becomes 127 pm, and $\ce{Cl-}$ becomes $314.7 - 127.4 = 187$ pm. The foretold distance stays 279 pm, because one radius grows by the 7 pm that the other loses.
 :::
+
+::: answer chk:the-price-of-an-electron
+1. $\ce{K} < \ce{Na} < \ce{Cl} < \ce{Ne}$, with 4.3, 5.1, 13.0 and 21.6 eV. Potassium is below sodium in the column, and the other two follow along the row. Neon stands a row higher than chlorine and at the end of it.
+2. Its fifth electron has no place in 2s and sits in 2p, which lies higher. The pull did grow: the 2s pair of boron is held better than that of beryllium.
+3. Oxygen does not give it away. It costs 13.6 eV, more than carbon asks. It is only cheaper than the line of boron, carbon and nitrogen lets you expect, and so are fluorine and neon, which get no half-filled shell. The reason is the push between two electrons in one room.
+4. In group 14. The jump comes after four electrons, so the outer shell had four. The element is carbon.
+5. The formula is made for one electron and one nucleus. The first electron of sodium has ten others beside it that hide most of the nucleus. The last one has nobody else in the atom.
+:::

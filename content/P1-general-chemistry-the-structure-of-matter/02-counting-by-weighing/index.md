@@ -15,8 +15,8 @@ A bank does the same with a sack of coins. To count thousands of coins by hand t
 Now take a teaspoon of salt. It weighs about 5 g, and it is made of ions, the charged atoms of sodium and chlorine. Nobody can see one of them in the spoon, and nobody can count them by hand. How many are there? Take a vote, with yourself if you must:
 
 1. About as many as there are people on the Earth, eight thousand million.
-2. About a million times as many as that.
-3. More than a million million times as many as that.
+2. About a million for each person on the Earth.
+3. More than a million million for each person on the Earth.
 
 You will compute the answer in @sec:the-mole. The way there is the way of the bank: weigh many, know the mass of one, divide. The word *mole* belongs to that last step. It has frightened many people, and it is a counting word, like *dozen*. This chapter comes to it slowly, first with coins, then with atoms, and only then with symbols.
 
