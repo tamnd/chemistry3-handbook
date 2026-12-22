@@ -17,7 +17,7 @@ These are ours. What was measured at all, and by which method? In which unit are
 The last one can do real harm. The author wrote 0 because there was no result. The flask had broken. But a machine that reads the table will take the 0 as a number like any other, and the mean of the four vinegars will be too low by a quarter.
 
 ::: figure fig:rep-good-table {fig=f3-07-good-table width=1}
-The same four vinegars. Every question from above has its answer in the picture. The standard uncertainty contains the pipette, the sodium hydroxide solution and the scatter of the titrations.
+The same four vinegars. Every question from above has its answer in the table or in the lines around it, and one of them here: the standard uncertainty contains the pipette, the sodium hydroxide solution and the scatter of the titrations.
 :::
 
 Compare it with @fig:rep-good-table, line by line. The caption tells the method. The number of titrations has a column of its own. For the broken flask it says "n. m.", and a note tells what that means. Each column has one number of decimals, so the points stand below each other and the eye finds the larger number by its length. The rule of Chapter 1 would give the vinegars A and C one digit of uncertainty and vinegar B two. In a column you use two for all of them.

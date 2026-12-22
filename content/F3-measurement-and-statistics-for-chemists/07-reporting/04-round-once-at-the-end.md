@@ -18,7 +18,7 @@ The edge is 1.24 cm and the mass is 5.15 g, with standard uncertainties of 0.01 
 The result is 2.70 ± 0.07 g/cm³, with the standard uncertainty behind the ±. The tidy way ended six of these uncertainties away.
 :::
 
-Look at the first step of the second way. It took 0.04 cm from the edge, and that is 3 percent. The volume has the edge three times, so it lost 9 percent before anybody had divided by anything. The three roundings that came after it all pushed the density the same way, further up. In another chain they might have cancelled. This is the bad thing about it: you never know which kind of chain you have. @fig:rep-round-early has both roads.
+Look at the first step of the second way. It took 0.04 cm from the edge, and that is 3 percent. The volume has the edge three times, so it lost 9 percent before anybody had divided by anything. Four more roundings came after it. Three of them pushed the density further up, and one, from 1.68 to 1.7, pulled it back by 1 percent. In the end it is 15 percent too high. In another chain more of the errors might have cancelled. This is the bad thing about it: you never know which kind of chain you have. @fig:rep-round-early has both roads.
 
 ::: figure fig:rep-round-early {fig=f3-07-round-early width=1}
 The same cube on two roads. The upper road keeps all digits and rounds once. The lower one rounds each number to two digits. The red-brown numbers have lost something.

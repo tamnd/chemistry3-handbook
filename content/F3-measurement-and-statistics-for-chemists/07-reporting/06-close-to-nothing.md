@@ -24,7 +24,7 @@ People have found several ways around the odd-looking number. Each throws someth
 
 *"0 mg/L".* The 0.3 is lost, and so is the 0.4. What is left claims more than anybody knows, since a zero looks like a result without doubt.
 
-*"< 1 mg/L".* This is better, because it gives a limit. But a reader who adds up the iron of ten samples now has to invent a number. Some take 1, some take 0, and some take the half.
+*"< 1 mg/L".* Many laboratories have one fixed limit for a method, and here we took 1 mg/L. This is better, because the reader learns how well the test can see. But a reader who adds up the iron of ten samples now has to invent a number. Some take 1, some take 0, and some take the half.
 
 *"Not found".* Now even the limit is gone. The same words fit a test that sees a microgram and one that sees nothing below a gram.
 
