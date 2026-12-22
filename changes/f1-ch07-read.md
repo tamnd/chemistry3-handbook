@@ -1,0 +1,1 @@
+- Fixed: F1 Chapter 7 says why a walk with rounded numbers ends at 42.8 and the table at 42.7, and the names in the empty frame stand free of the grid.
