@@ -12,7 +12,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:water-does-not-take-away
-1. Salt in water (1) and blue food colour in water (5): sink. Copper sulfate (2): the bottle for metals. Acetone (3): the bottle for solvents. Cold frying oil (4): the bin, or the place where the town collects it. The sixth has no name, and nobody can decide by looking. It stays where it is, gets a note with "unknown" and the date, and the person in charge is told. Look at (2) and (5) once more: without their names nobody could tell them apart either.
+1. Salt in water (1) and blue food colour in water (5): at home the sink, and in a laboratory the sink only if its list says so. Copper sulfate (2): the bottle for metals. Acetone (3): the bottle for solvents. Cold frying oil (4): the bin, or the place where the town collects it. The sixth has no name, and nobody can decide by looking. It stays where it is, gets a note with "unknown" and the date, and the person in charge is told. Look at (2) and (5) once more: without their names nobody could tell them apart either.
 2. One step of pH is a factor of ten, so 2.0 L. Before: $\qty{0.20}{L} \times \qty{0.010}{mol/L} = \qty{0.0020}{mol}$. After: $\qty{2.0}{L} \times \qty{0.0010}{mol/L} = \qty{0.0020}{mol}$.
 3. The last two. The ninth bowl got $(1/2)^8$ and kept half of it, $(1/2)^9$. The other half, $(1/2)^9$, went into the tenth, and it stayed there.
 4. Microorganisms eat the sugar, and it becomes mostly carbon dioxide and water. Copper is an element and stays copper. It goes through to the river, or it ends in the sludge.
@@ -110,7 +110,7 @@ The total was $\qty{150}{mL} + \qty{60}{mL} + \qty{100}{mL} = \qty{310}{mL}$, an
 
 (b) The volume is $\qty{10.0}{L} + \qty{0.250}{L} = \qty{10.25}{L}$, and $\qty{0.125}{mol}/(\qty{10.25}{L}) = \qty{0.0122}{mol/L}$. That is about a fortieth of the concentration in the beaker. The number of grams did not change.
 
-(c) Acetic acid is made of carbon, hydrogen and oxygen. The microorganisms of the plant can eat it, and it ends as carbon dioxide and water. The other beaker held 0.125 mol of copper, 7.9 g. Copper has no parts that could be eaten, so it goes to the river or into the sludge. This does not make the sink right for the first beaker. The list of the laboratory decides that.
+(c) Acetic acid is made of carbon, hydrogen and oxygen. The microorganisms of the plant can eat it, and it ends mostly as carbon dioxide and water. The other beaker held 0.125 mol of copper, 7.9 g. Copper has no parts that could be eaten, so it goes to the river or into the sludge. This does not make the sink right for the first beaker. The list of the laboratory decides that.
 :::
 
 ::: answer exr:was-draw-the-dots
