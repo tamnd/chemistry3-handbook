@@ -1,1 +1,0 @@
-- Changed: The figure bar is a mean over the pages of a chapter. A page of problems, answers, summary or notes may have no figure.

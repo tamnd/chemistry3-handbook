@@ -1,3 +1,0 @@
-- Fixed: "How Fast?" now says why the paper of 2025 has another order in iodide than the paper of 2019: one mechanism with hypoiodous acid gives both, and the numbers still differ where the mixtures overlap.
-- Fixed: After four throws of the dice a little more than half are gone, and the solution on ten degrees gives the right reason.
-- Changed: Small repairs after a second reading of "How Fast?".
