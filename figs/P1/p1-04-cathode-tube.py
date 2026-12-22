@@ -33,7 +33,7 @@ def cathode_tube(c):
     # cathode, anode and cross
     c.rounded_rect(x0 - 0.12, 1.5 - half, x0, 1.5 + half, 0.03, color="ink", width=0.7, fill=tint(METAL, 0.4))
     c.segment((x0 - 0.12, 1.5), (-0.1, 1.5), color="ink", width=1.0)
-    c.text((-0.1, 1.5), "–", pos="left", color=NEG, gap=2)
+    c.label((-0.1, 1.5), "-", pos="left", color=NEG, gap=2)
     c.rounded_rect(2.2, 0.55, 2.9, 0.67, 0.03, color="ink", width=0.7, fill=tint(METAL, 0.4))
     c.segment((2.55, 0.55), (2.55, 0.1), color="ink", width=1.0)
     c.text((2.55, 0.1), "+", pos="below", color=POS, gap=2)
