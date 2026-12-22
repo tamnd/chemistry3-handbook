@@ -2,7 +2,7 @@
 
 This file fixes the source format of chemistry3-handbook. It covers the folders, the YAML files, the Markdown forms, the math and the blocks. It also covers the links to Lean, the concepts, the quantities and the references. The toolchain `chb` of tamnd/chemistry3-agent parses this format and nothing else. A form that is not in this file is a fault. The format is that of the sister projects Math 3.0 and Physics 3.0. The reasons are in [plan/40-the-chapter.md](plan/40-the-chapter.md), [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md) and [plan/45-architecture.md](plan/45-architecture.md).
 
-**Today and planned.** `chb` is a copy of the toolchain of Physics 3.0. It knows every form of sections 1 to 11, and `\ce{}` for formulas and equations. Other forms of chemistry (`\sub{}`, the blocks for reactions, mechanisms and substances) are planned for v0.2.0. Section 12 has both lists. Do not use a planned form: `chb` faults on it. The examples on this page come from volume P2, chapter 6 "How Fast?", which is not written yet.
+**Today and planned.** `chb` is a copy of the toolchain of Physics 3.0. It knows every form of sections 1 to 11, and `\ce{}` for formulas and equations. It also knows the blocks for reactions, mechanisms and substances, and the thermodynamic tables. The command `\sub{}` is planned. Section 12 has all of them. Do not use a planned form: `chb` faults on it. The examples on this page come from volume P2, chapter 6 "How Fast?", which is not written yet.
 
 ## 1. The repository
 
@@ -370,17 +370,7 @@ $$ \ce{2N2O5 -> 4NO2 + O2} $$ {#eq:fas-n2o5}
 
 A structure is a record in `structures/` and a mechanism is a record in `mechanisms/`. The figures draw them ([figures.md](figures.md)). `chb check` counts the electrons of each record (M001, M002). It does not know whether a reaction happens, so a mechanism needs a source.
 
-### Planned for v0.2.0
-
-`chb` does not read these forms today. An unknown block is S004 and an unknown command is S013. Use them when `EDITION` pins the release that has them. The section says what comes, so that a writer can plan a chapter. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
-
-| Form | What it will do | Until then |
-| --- | --- | --- |
-| `\sub{...}` | The name or the formula of a substance, with a link to its record. Not made yet | The name in words |
-| Block `reaction`, label `rxn:` | An equation with a number, its conditions and its data | A display with a label |
-| Block `mechanism`, label `mech:` | Steps with arrows, checked against the equation of the reaction | A figure that draws the record of the mechanism |
-| Block `substance`, label `sub:` | A card made from the record of a substance | A short paragraph |
-| A check of each thermodynamic value | Compares the text with the tables | A citation for each value |
+### Reactions, mechanisms and substances
 
 The three blocks have a number from the counter of the statements, as Reaction 6.4:
 
@@ -403,3 +393,25 @@ One or two sentences on the substance.
 - **A reaction** has an equation with an arrow (K010). Each species has a record in `substances/` with the same atoms and charge (K011). A species that nobody can keep in a bottle has no record: name it with `intermediates="Cl, H"`.
 - **A mechanism** names its reaction with `reaction=`. Its steps are the record that `record=` names in `mechanisms/`, or the equations in its text, or both. The steps, each one taken as often as needed, add up to the equation of the reaction (K012). The check counts atoms and charge, so it does not see that a step gives the wrong isomer. The text cites the evidence for the mechanism, or refers to an experiment or a lab (K013).
 - **A substance** takes its record from the name in its label, or from `record=` (K014). The card shows the name, the formula, the molar mass, the CAS number, the state and the hazards of the record. Do not write these again in the text.
+
+### Values from a thermodynamic table
+
+A table is a file `thermo/<name>.yaml` from one source, with the enthalpy of formation, the Gibbs energy of formation, the entropy and the heat capacity of each species. In an `example` or an `estimate` block, `chb` reads the last balanced equation, computes the values of the reaction from the table, and compares them with the printed ones (N006). The circle is the mark of such a value.
+
+```markdown
+::: example ex:lime (The burning of lime) {assume="constant-H-S"}
+For \ce{CaCO3(cr, \text{calcite}) -> CaO(cr) + CO2(g)} at $T = \qty{1200}{K}$,
+$\Delta_\mathrm{r} G^\circ = \Delta_\mathrm{r} H^\circ - T \Delta_\mathrm{r} S^\circ = \qty{-13.4}{kJ/mol}$.
+:::
+```
+
+- **Each species has its state,** because the values of water and of steam are not the same.
+- **Another temperature needs an assumption,** `constant-H-S` or `constant-Cp`, and the book prints it at the end of the block.
+- **A volume uses one table,** so that no sum mixes two sources.
+- **`chb` does not see** a value in the prose, in a table or in a figure, and it does not know of a change of phase between the two temperatures.
+
+The handbook has no table yet: the first one comes with the first volume that needs it. `docs/thermo.md` of tamnd/chemistry3-agent has the form of the file and all the symbols.
+
+### Still planned
+
+`\sub{...}`, the name or the formula of a substance with a link to its record, is not made. Write the name in words. An unknown block is S004 and an unknown command is S013.

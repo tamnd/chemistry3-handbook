@@ -77,7 +77,7 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 - **Every law has its evidence (D9).** Each `law` block links to the experiment or the data that tests it. In a volume of theory the evidence is a data lab.
 - **A model lists its assumptions first.** Then its equations, then where it fails. "The reaction is first order" never appears without its condition, such as "at 65 °C, in the gas, at these pressures".
 - **A derivation shows every step that a reader at the level needs.** Each step that is not a direct computation names what it uses. A step that you can skip is marked, not removed.
-- **Each reaction equation balances in atoms and in charge (D10),** and has its state symbols up to the first year of university. Write it in `\ce{}`: `chb` counts the atoms and the charge. The command `\sub{}` and the blocks `reaction`, `mechanism` and `substance` are planned (v0.2.0).
+- **Each reaction equation balances in atoms and in charge (D10),** and has its state symbols up to the first year of university. Write it in `\ce{}`: `chb` counts the atoms and the charge. A reaction that the text uses again gets a block `reaction` with a number, its steps get a block `mechanism`, and an important substance gets a card with the block `substance` ([content-format.md](content-format.md), section 12). The command `\sub{}` is planned.
 - **A curved arrow starts at electrons:** at a lone pair or a bond, never at a proton. Each step of a mechanism keeps atoms, charge and electrons.
 - **An energy has its basis.** Write ΔH° or ΔG° with the temperature, the standard pressure of 1 bar and "per mole of reaction as written". Never use ΔG° for a mixture that is not at standard conditions: there, ΔG and the reaction quotient decide.
 - **Names follow IUPAC,** with the common name at first use: ethanoic acid (acetic acid).
@@ -90,7 +90,7 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md) gives the reasons and the sources.
 
 - **No constant typed by hand.** Write `\const{N_A}`, `\const{R}` or `\const{F}`. `chb` puts in the value, the unit and the uncertainty from `constants/`.
-- **No atomic weight and no thermodynamic value typed by hand** when a record has them. An atomic weight is in `elements.yaml` and a molar mass is in the record of the substance in `substances/`. The registries of reactions and of thermodynamic tables are planned (v0.2.0). Until then, give each of these values its source and year in the text.
+- **No atomic weight and no thermodynamic value typed by hand** when a record has them. An atomic weight is in `elements.yaml` and a molar mass is in the record of the substance in `substances/`. The thermodynamic tables are files in `thermo/`, each from one source, and `chb` compares each printed ΔH°, ΔS°, ΔG° and K of an example with them ([content-format.md](content-format.md), section 12). The handbook has no table yet. Until it has one, give each of these values its source and year in the text.
 - **Every number has a unit or is marked as a pure number.** Write a number with its unit as `\qty{0.10}{mol/L}`. Never type the space by hand.
 - **SI units, and the units that chemists use beside them:** litre, mol/L, bar, ångström, electronvolt, cm⁻¹ and dalton. Give the conversion at first use. Energies are in kJ/mol; give kcal/mol once, with the factor, where the field uses it. Say what a ppm counts: mass, volume or amount.
 - **A logarithm takes a pure number.** Divide by the unit first: $\ln(k / \mathrm{s^{-1}})$, and pH from an activity, or from a concentration divided by 1 mol/L.
@@ -192,7 +192,7 @@ When you are not sure, the detail stays out, and the author decides. Do not keep
 
 ## 10. Figures
 
-Most of chemistry happens where no eye can see it, so the pictures come first (D8). The bar below is a minimum, from [plan/roadmap/levels.md](plan/roadmap/levels.md). A count of the bar by `chb` is planned (v0.3.0); until then the second reader counts. When in doubt, add a figure.
+Most of chemistry happens where no eye can see it, so the pictures come first (D8). The bar below is a minimum, from [plan/roadmap/levels.md](plan/roadmap/levels.md). `chb figs --count` prints the count of each chapter, and `chb check` gives F004 for a chapter under the bar: a warning in a draft, a fault in a complete volume. The second reader counts what a program cannot see: a figure for each main idea, each main result and each experiment. When in doubt, add a figure.
 
 | Level | Figures |
 | --- | --- |
