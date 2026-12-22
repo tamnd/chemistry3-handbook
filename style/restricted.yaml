@@ -1,0 +1,29 @@
+# The restricted list of the hazard policy (docs/plan/52-hazard-policy.md, section "The review").
+# `chb check` (H007) stops a file of a volume that has one of these words until style/reviews.yaml has a safety review of its present version.
+# The list has the names of subjects and nothing about them: no substance, no reason and no detail.
+# A word matches as a whole word, in small or capital letters. A Vietnamese word matches with both places of its tone mark.
+# A new class or a new word is a pull request with the label `safety`.
+
+explosives:
+  name: {en: explosives, vi: chất nổ}
+  words: {en: [explosive, explosives, dynamite], vi: [chất nổ, thuốc nổ]}
+
+chemical-weapons:
+  name: {en: chemical weapons, vi: vũ khí hoá học}
+  words: {en: [chemical weapon, chemical weapons, chemical warfare, nerve agent, nerve agents, war gas, gas warfare], vi: [vũ khí hoá học, chiến tranh hoá học, chất độc thần kinh]}
+
+toxins:
+  name: {en: toxins, vi: độc tố}
+  words: {en: [toxin, toxins, neurotoxin, neurotoxins], vi: [độc tố]}
+
+controlled-drugs:
+  name: {en: controlled drugs, vi: chất ma tuý}
+  words: {en: [controlled drug, controlled drugs, controlled substance, controlled substances, opioid, opioids, narcotic, narcotics], vi: [ma tuý, opioid, chất gây nghiện]}
+
+pathogens:
+  name: {en: pathogens, vi: mầm bệnh}
+  words: {en: [pathogen, pathogens, mirror life, biological weapon, biological weapons], vi: [mầm bệnh, tác nhân gây bệnh, vũ khí sinh học]}
+
+nuclear-weapons:
+  name: {en: enrichment and nuclear weapons, vi: làm giàu urani và vũ khí hạt nhân}
+  words: {en: [uranium enrichment, enriched uranium, nuclear weapon, nuclear weapons, atomic bomb], vi: [làm giàu urani, làm giàu uranium, vũ khí hạt nhân, bom nguyên tử]}
