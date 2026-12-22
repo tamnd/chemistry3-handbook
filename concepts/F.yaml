@@ -137,14 +137,14 @@
     vi: tích vô hướng
   forms:
     en: [scalar products]
-  home: F1/08-vectors
+  home: F1/08-vectors/02-length-and-angle
   prerequisites: []
 - id: vector-product
   term:
     en: vector product
   forms:
     en: [vector products]
-  home: F1/08-vectors
+  home: F1/08-vectors/03-planes-and-twists
   prerequisites: [scalar-product]
 - id: dihedral-angle
   term:
@@ -152,12 +152,12 @@
     vi: góc nhị diện
   forms:
     en: [dihedral angles]
-  home: F1/08-vectors
+  home: F1/08-vectors/03-planes-and-twists
   prerequisites: [vector-product]
 - id: fractional-coordinates
   term:
     en: fractional coordinates
-  home: F1/08-vectors
+  home: F1/08-vectors/04-axes-that-lean
   prerequisites: [scalar-product]
 - id: eigenvalue
   term:
@@ -492,6 +492,20 @@
     en: [laboratory notebooks]
   home: F2/12-the-notebook
   prerequisites: []
+- id: distillation
+  term:
+    en: distillation
+  forms:
+    en: [distillations]
+  home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
+  prerequisites: []
+- id: distillate
+  term:
+    en: distillate
+  forms:
+    en: [distillates]
+  home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
+  prerequisites: [distillation]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
@@ -957,47 +971,54 @@
     en: stereodescriptor
   forms:
     en: [stereodescriptors]
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/03-r-and-s
   prerequisites: [wedge-drawing, systematic-name]
 - id: e-z-isomers
   term:
     en: E and Z isomers
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/04-e-and-z
   prerequisites: [stereodescriptor]
 - id: meso-form
   term:
     en: meso form
   forms:
     en: [meso forms]
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/05-many-centres
   prerequisites: [stereodescriptor]
+- id: molecular-graph
+  term:
+    en: molecular graph
+  forms:
+    en: [molecular graphs]
+  home: F4/12-lines-for-computers/01-a-molecule-as-a-list
+  prerequisites: [skeletal-formula]
 - id: line-notation
   term:
     en: line notation
   forms:
     en: [line notations]
-  home: F4/12-lines-for-computers
-  prerequisites: [skeletal-formula]
+  home: F4/12-lines-for-computers/02-walk-and-write
+  prerequisites: [molecular-graph]
 - id: inchi
   term:
     en: InChI
   forms:
     en: [InChIs]
-  home: F4/12-lines-for-computers
+  home: F4/12-lines-for-computers/05-inchi-in-layers
   prerequisites: [line-notation]
 - id: inchikey
   term:
     en: InChIKey
   forms:
     en: [InChIKeys]
-  home: F4/12-lines-for-computers
+  home: F4/12-lines-for-computers/06-numbers-that-find-a-bottle
   prerequisites: [inchi]
 - id: cas-number
   term:
     en: CAS number
   forms:
     en: [CAS numbers]
-  home: F4/12-lines-for-computers
+  home: F4/12-lines-for-computers/06-numbers-that-find-a-bottle
   prerequisites: [chemical-formula]
 - id: nonproprietary-name
   term:

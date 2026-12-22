@@ -16,7 +16,7 @@ GHS is short for Globally Harmonized System, a set of rules of the United Nation
 
 The nine are in @fig:lbl-nine-pictures. Cover the words with your hand and say what you think each one means. The skull and the flame are easy. What about the person with the star?
 
-::: figure fig:lbl-nine-pictures {fig=f2-02-nine-pictures width=1}
+::: figure fig:lbl-nine-pictures {fig=f2-02-nine-pictures width=1 interactive=pictogram-finder}
 The nine pictograms, each with its code and a few short words of this book. The upper row is about fire and pressure. In the lower row the first four are about the body and the last one is about water life.
 :::
 

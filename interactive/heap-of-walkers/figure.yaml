@@ -1,0 +1,40 @@
+# P1, chapter 1. The places of many walkers with a coin after 1 to 64 throws, as exact shares and not as a simulation. The coloured line is
+# the typical distance to each side. The still picture is figs/P1/p1-01-coin-walk.py.
+inputs:
+  - key: n
+    label: {en: "Throws of the coin, <var>n</var>", vi: "Số lần tung đồng xu, <var>n</var>"}
+    min: 1
+    max: 64
+    step: 1
+    start: 4
+readout:
+  - key: square
+    label: {en: "Mean square of the place", vi: "Trung bình của bình phương vị trí"}
+    digits: 0
+  - key: typical
+    label: {en: "Typical distance (steps)", vi: "Khoảng cách điển hình (bước)"}
+    digits: 2
+  - key: inside
+    label: {en: "Walkers not further than this", vi: "Số người không đi xa hơn thế"}
+    unit: "%"
+    digits: 0
+say:
+  narrow:
+    en: "The heap is narrow. Take four times as many throws: how much wider will it be?"
+    vi: "Đống còn hẹp. Hãy tung gấp bốn lần: đống sẽ rộng ra bao nhiêu?"
+  wide:
+    en: "The heap gets wider, but more and more slowly. Its middle stays at the start."
+    vi: "Đống rộng ra, nhưng càng lúc càng chậm. Chỗ giữa vẫn ở điểm xuất phát."
+  end:
+    en: "64 throws, and the typical walker is only 8 steps away. After 16 throws it was 4, after 4 throws 2."
+    vi: "64 lần tung, mà người đi điển hình chỉ cách 8 bước. Sau 16 lần là 4 bước, sau 4 lần là 2 bước."
+# By hand from Pascal's triangle: after 4 throws 1, 4, 6, 4, 1 of 16 stand at 4, 2, 0, -2, -4, so 14 of 16 are not further than 2.
+checks:
+  - in: {n: 1}
+    out: {square: 1, typical: 1, inside: 100, say: narrow}
+  - in: {n: 4}
+    out: {square: 4, typical: 2, inside: 87.5, say: narrow}
+  - in: {n: 16}
+    out: {square: 16, typical: 4, inside: 78.9886474609375, say: wide}
+  - in: {n: 64}
+    out: {square: 64, typical: 8, inside: 73.95645234233464, say: end}

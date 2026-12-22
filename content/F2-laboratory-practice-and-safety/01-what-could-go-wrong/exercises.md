@@ -123,7 +123,7 @@ Suppose that a step on the grid always means ten times: a thing with the mark $L
 
 (b) Find two fields where the product $L \times B$ puts the smaller total harm first.
 
-(c) Show that among all fields with the same sum the product is smallest at the ends, where one mark is 1. What does this do to things that are rare and deadly?
+(c) Take a sum from 3 to 6. Show that among all fields with this sum the product is smallest at the ends, where one mark is 1. What does this do to things that are rare and deadly?
 :::
 
 ::: exercise exr:rsk-one-more-check {level=3 kind=derivation}

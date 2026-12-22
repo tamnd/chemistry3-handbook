@@ -44,7 +44,7 @@ Từ đó ta có một mô hình đơn giản cho phản ứng giữa A và B.
 Năng lượng nhỏ nhất đủ cho phản ứng, $E_\mathrm{a}$, là **năng lượng hoạt hoá**. Ta tính nó cho một mol lần gặp, theo kJ/mol.
 :::
 
-Mô hình này không chứa định luật tốc độ nào. Nó chỉ nói về từng quả cầu. Cả một đám đông quả cầu thì làm gì?
+Mô hình này không chứa phương trình tốc độ phản ứng nào. Nó chỉ nói về từng quả cầu. Cả một đám đông quả cầu thì làm gì?
 
 ::: simulation sim:fas-collide (Một đám đông đĩa tròn) {sim=collide}
 Chương trình đặt 1000 đĩa A và 1000 đĩa B vào một cái hộp phẳng rồi để chúng bay. Nó chỉ có các định luật chuyển động và quy tắc của @mod:fas-collision. Nó đếm số phản ứng trong mỗi picogiây, với những số lượng A và B khác nhau.
@@ -52,7 +52,7 @@ Chương trình đặt 1000 đĩa A và 1000 đĩa B vào một cái hộp phẳ
 Các số đếm tuân theo định luật $r = k\,[\mathrm{A}]^a\,[\mathrm{B}]^b$ với $a = 1{,}006 \pm 0{,}019$ và $b = 0{,}992 \pm 0{,}019$. Các bậc là một và một. Không ai bảo chương trình như vậy.
 :::
 
-Bạn thấy lí do trong @fig:fas-collide. Cho vào lượng A gấp đôi thì mỗi B gặp A thường xuyên gấp đôi. Tốc độ tăng gấp đôi. Cho cả hai gấp đôi thì số lần gặp tăng bốn lần. Một định luật tốc độ chính là số lần gặp nhau, nhìn từ rất xa.
+Bạn thấy lí do trong @fig:fas-collide. Cho vào lượng A gấp đôi thì mỗi B gặp A thường xuyên gấp đôi. Tốc độ tăng gấp đôi. Cho cả hai gấp đôi thì số lần gặp tăng bốn lần. Phương trình tốc độ phản ứng chính là số lần gặp nhau, nhìn từ rất xa.
 
 ::: figure fig:fas-collide {fig=p2-06-collide width=1 interactive=collide-crowd}
 Một chất khí được dựng riêng cho hình này: 25 A và 25 B trong một hộp 8 nm ở 400 K, với năng lượng hoạt hoá 10 kJ/mol. Sau 40 ps còn 18 A, sau 200 ps còn 10. Quả cầu nào ra khỏi một cạnh thì đi vào ở cạnh đối diện.

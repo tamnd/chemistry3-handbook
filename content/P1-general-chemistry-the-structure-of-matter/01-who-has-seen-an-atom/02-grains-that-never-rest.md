@@ -16,7 +16,11 @@ About eighty years later Jean Perrin and his helpers followed single grains of a
 Three grains in water, from page 165 of Perrin's book [@perrin1913]. A dot marks the grain every 30 s. Sixteen squares of the grid are 50 µm. The page is in the public domain.
 :::
 
-Many people read @fig:ato-brownian-track in a wrong way. The lines are not the path of the grain. Perrin warns that they give only a feeble idea of it: had he looked a hundred times more often, each short line would have become a drawing as tangled as the whole [@perrin1913]. We know the dots, and nothing between them.
+Many people read @fig:ato-brownian-track in a wrong way. The lines are not the path of the grain. Perrin warns that they give only a feeble idea of it: had he looked a hundred times more often, each short line would have become a drawing as tangled as the whole [@perrin1913]. We know the dots, and nothing between them. @fig:ato-track-look-closer shows with a simulated grain what he meant.
+
+::: figure fig:ato-track-look-closer {fig=p1-01-track-look-closer width=1 interactive=look-closer}
+One simulated walk, marked seldom and marked a hundred times as often. The nine dots are the same. The line on the left is 45 µm long and the one on the right 426 µm, so the track does not even have a length of its own. On the web page you can look more often, step by step.
+:::
 
 What moves the grain? One could think of currents, like those that carry the dust in a sunbeam. But dust in a sunbeam drifts together, and all specks near each other go the same way. Two grains in still water pass close by, and neither cares about the other. The motion is the same on a quiet night in the country and beside a busy street, and it is the same after the water had a long time to settle. The physicist Louis-Georges Gouy tested all this, and Perrin used it in his argument [@perrin1910].
 
@@ -40,8 +44,8 @@ Kicks from all sides push the grain here and there. Does it get anywhere? You ca
 
 After many throws you are as likely to be on the right as on the left, so your *mean* place is where you began. But you are seldom exactly there. @fig:ato-coin-walk shows where a thousand walkers stand.
 
-::: figure fig:ato-coin-walk {fig=p1-01-coin-walk width=1}
-Simulated places of 1000 walkers after 4, 16 and 64 throws of a coin, counted in steps from the start. Four times as many throws make the heap twice as wide, and sixteen times as many make it four times as wide.
+::: figure fig:ato-coin-walk {fig=p1-01-coin-walk width=1 interactive=heap-of-walkers}
+Simulated places of 1000 walkers after 4, 16 and 64 throws of a coin, counted in steps from the start. Four times as many throws make the heap twice as wide, and sixteen times as many make it four times as wide. On the web page you can choose any number of throws up to 64 and see the exact shares.
 :::
 
 The heap gets wider, and it does so in a special way. To see the rule, we need a number that says how far a walker is from the start, whether to the left or to the right. The mean place is no good, because left and right cancel in it. The *square* of the place is better, because $(-3)^2$ and $3^2$ are both 9. So we ask for the mean of the square.
@@ -56,8 +60,12 @@ Look at the three terms on the right, and take the mean over a great many walker
 2. In the second term $s$ is $+1$ for half of the walkers and $-1$ for the other half, and the coin does not know where a walker stands. So for each place $x$ the values $+2x$ and $-2x$ come equally often. The mean is zero.
 3. The third term is $(+1)^2$ or $(-1)^2$. Both are 1.
 
-So one more step adds exactly 1 to the mean square. All walkers begin at $x = 0$. After 4 steps the mean square is 4, after 16 steps it is 16, and after any number of steps
+So one more step adds exactly 1 to the mean square, and @fig:ato-square-two-ways shows it for the place 3. All walkers begin at $x = 0$. After 4 steps the mean square is 4, after 16 steps it is 16, and after any number of steps
 $$ \text{mean of } x^2 = \text{number of steps}. $$ {#eq:ato-mean-square}
+:::
+
+::: figure fig:ato-square-two-ways {fig=p1-01-square-two-ways width=1}
+One more step from the place 3. The step back loses 5 small squares and the step forward wins 7. Half of the walkers do the one and half the other, so the mean goes from 9 to 10. Try the place 5: the loss is 9 and the gain is 11.
 :::
 
 The square root of the mean square is a distance again. We call it the *typical distance*. After 16 steps it is $\sqrt{16} = 4$ steps, and that is the bar in @fig:ato-coin-walk. After 100 steps it is 10. The walker makes a hundred steps and gets ten steps away.
@@ -66,7 +74,11 @@ A grain on a plane surface can go left and right, and also forward and back. Eac
 
 > The mean square of the distance grows as the time. The typical distance grows as the square root of the time.
 
-Compare it with a car. In four times the time a car gets four times as far. A grain gets only twice as far.
+Compare it with a car. In four times the time a car gets four times as far. A grain gets only twice as far, as @fig:ato-car-and-grain shows.
+
+::: figure fig:ato-car-and-grain {fig=p1-01-car-and-grain width=0.8}
+A car and a grain that are both 6 µm away after 30 s. After 120 s the car is at 24 µm and the grain typically at 12 µm. The curve of the grain is steep at the start and gets flatter all the time.
+:::
 
 ::: example ex:ato-grain-time (How far, and how long?)
 A grain gets typically 6.0 µm away in 30 s. How far does it get in 120 s? How long does it need for 1 mm?

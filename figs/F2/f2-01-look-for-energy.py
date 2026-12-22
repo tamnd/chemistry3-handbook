@@ -6,11 +6,11 @@ from chb.figlib import FULL, figure
 
 
 @figure("f2-01-look-for-energy", size=(FULL, 3.3), panels=6, cols=3, kind="drawing",
-        alt="Six drawings. Height: a heavy pot at the edge of a high shelf. Spring: a stretched rubber band between two fingers of wood. Pressure: a bottle "
+        alt="Six drawings. Height: a heavy pot at the edge of a high shelf. A stretched band: a rubber band between two fingers of wood. Pressure: a bottle "
             "of sparkling water with its cap on. Heat: a kettle on a flame with steam. Charge: a socket in the wall with a plug. Fuel: a bottle of lamp "
             "oil beside a candle.")
 def look_for_energy(*cs):
-    for c, cap in zip(cs, ("height", "a stretched spring", "pressure", "heat", "charge", "fuel"), strict=True):
+    for c, cap in zip(cs, ("height", "a stretched band", "pressure", "heat", "charge", "fuel"), strict=True):
         c.view(-2.2, 2.2, 0, 3.4)
         c.caption = cap
     a, b, d, e, f, g = cs

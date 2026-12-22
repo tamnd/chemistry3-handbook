@@ -16,7 +16,7 @@ It is not the colour, and it is not what things are made of. Paper is a tangle o
 From an ion to a paper clip. Each step of the scale is ten times as large as the one before. The band is the size of the holes in paper filters.
 :::
 
-And a molecule of sugar? You can work out its size. One mole of sugar weighs 342 g, and 1.59 g of the crystal fill 1 cm³ [@pubchem2026]. So one molecule has a room of 0.36 nm³, and a cube of this size is 0.7 nm wide. The hole is 10,000 nm wide. If the molecule were a marble of 1.6 cm, it would stand before a gate more than 200 m wide.
+And a molecule of sugar? You can work out its size. One mole of sugar weighs 342 g, and 1.59 g of the crystal fill 1 cm³ [@pubchemsolubility2026]. So one molecule has a room of 0.36 nm³, and a cube of this size is 0.7 nm wide. The hole is 10,000 nm wide. If the molecule were a marble of 1.6 cm, it would stand before a gate more than 200 m wide.
 
 ::: definition def:cry-filtrate (Filtration and filtrate) {lean="none: a definition, with nothing to prove"}
 **Filtration** parts a solid from a liquid with a layer full of holes, which stops the grains and lets the liquid through. What runs through is the **filtrate**.

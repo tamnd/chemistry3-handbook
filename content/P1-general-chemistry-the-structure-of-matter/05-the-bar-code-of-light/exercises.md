@@ -14,7 +14,7 @@ One photon has a wavelength of 700 nm and another one of 450 nm. Find the energy
 Three photons have 2.1 eV, 1.5 eV and 4.0 eV. Which of them can you see, and what colour is it? What are the other two called?
 :::
 
-::: exercise exr:lin-read-a-ladder {level=1 kind=data}
+::: exercise exr:lin-read-a-ladder {level=1 kind=data views=true}
 @fig:lin-problem-ladder has the levels of an invented atom.
 
 1. How much energy frees the electron from the level 1? Give it in eV and in kJ/mol.
@@ -31,7 +31,7 @@ For @exr:lin-read-a-ladder. The levels of an atom that does not exist, in eV.
 An atom has six levels. How many lines can it give at most? Now turn it around: a lamp shows ten lines. What is the smallest number of levels that can make them? Why do we say "at most" and "the smallest number"?
 :::
 
-::: exercise exr:lin-three-drawings {level=1 kind=data}
+::: exercise exr:lin-three-drawings {level=1 kind=data views=true}
 A glowing gas gives the strip at the top of @fig:lin-problem-three-drawings. Below are three drawings of its levels. Judge them. Which one fits the strip? What is wrong with each of the other two, and what would you see if a were right? The right drawing allows a third line. Where is it, and why does the strip not show it?
 :::
 
@@ -99,7 +99,7 @@ Find the mistake. A student looks for the red line of hydrogen. She writes: "It 
 Your eye sees from 380 to 750 nm. Show that every line of hydrogen in this range ends on the level 2. (Look at the longest line of one series and at the shortest line of another.) How many lines of hydrogen lie in the range? Why do we speak of four?
 :::
 
-::: exercise exr:lin-draw-three-strips {level=2 kind=derivation}
+::: exercise exr:lin-draw-three-strips {level=2 kind=derivation views=true}
 Draw it. Draw the levels 1 to 4 of hydrogen. Under them draw three strips from 90 to 2000 nm, not to scale, and mark the lines in each.
 
 1. A hot thin gas in which atoms stand on all four levels.
