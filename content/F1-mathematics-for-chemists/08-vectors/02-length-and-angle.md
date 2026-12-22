@@ -153,7 +153,7 @@ $$ 4 + 2\,(\cos\theta_{12} + \cos\theta_{13} + \cos\theta_{14} + \cos\theta_{23}
 So in every arrangement at least one angle is 109.47° or smaller. In the cube all six are exactly 109.47°. No arrangement does better.
 :::
 
-The answer to the question of the opening is 109.5°. And in step 3 you see when the best case comes: the sum of the arrows must be zero. With six equal angles the line reads $4 + 12\cos\theta = 0$, and this gives $-\frac13$ for the third time.
+So the answer to the question about the four sticks is 109.5°. And in step 3 you see when the best case comes: the sum of the arrows must be zero. With six equal angles the line reads $4 + 12\cos\theta = 0$, and this gives $-\frac13$ for the third time.
 
 What about 120°? Three sticks can have it, in one plane. For four sticks it is too much.
 
@@ -163,7 +163,7 @@ In real methane the C-H bond is 1.087 Å long, by measurement [@nistgeometry2022
 How far apart are two hydrogen atoms? The arrow from the first H to the second one is $(0, -2, -2)$ in units of the cube. Its length is $\sqrt8 \times 0.6276 = 1.775$, in Å. In water the two H are 1.514 Å apart.
 :::
 
-The angle came from the shape alone. The length had to be measured. In chemistry most lists of coordinates have both in them.
+The angle came from the shape, without any measurement. The length had to be measured. In chemistry most lists of coordinates have both in them.
 
 ::: check chk:length-and-angle
 1. How long is the arrow (1, −2, 2)?

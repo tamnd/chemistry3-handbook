@@ -27,5 +27,5 @@ def coordinates(c):
         atom(c, h, "H", 0.27)
     c.point((0, 0), r=1.6, color=SECOND)
     c.text((0.45, 1.15), "(0, 0.1173)", pos="right", gap=0, color=FIRST)
-    c.text((h1[0] - 0.1, h1[1] - 0.35), "(−0.7572, −0.4692)", pos="below", gap=0, color=FIRST)
-    c.text((h2[0] + 0.1, h2[1] - 0.35), "(0.7572, −0.4692)", pos="below", gap=0, color=FIRST)
+    c.text((h1[0] - 0.1, -2.47), "(−0.7572, −0.4692)", pos="below", gap=0, color=FIRST)
+    c.text((h2[0] + 0.1, -2.47), "(0.7572, −0.4692)", pos="below", gap=0, color=FIRST)

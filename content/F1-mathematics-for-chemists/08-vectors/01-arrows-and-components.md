@@ -85,7 +85,7 @@ both in Å. The first H has the same $y$ and the opposite $x$. Then move everyth
 
 ## A dipole without an angle {#sec:vec-dipole}
 
-In @sec:arrows-that-add of P1 you added the dipoles of two bonds. There you needed the cosine of half the angle. With a list you do not need any angle.
+In @sec:arrows-that-add you added the dipoles of two bonds. There you needed the cosine of half the angle. With a list you do not need any angle.
 
 Say that each O-H bond of water has a small dipole along the bond, from the negative O to the positive H. The two bonds are alike, so each dipole is the arrow of the bond times the same number. Its unit is debye per angstrom.
 

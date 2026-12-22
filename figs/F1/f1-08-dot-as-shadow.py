@@ -25,6 +25,6 @@ def dot_as_shadow(c):
     c.arrow((0, 0), b, color=SECOND, width=HEAVY)
     c.segment((0, -0.22), (b[0], -0.22), color=SUM, width=3.4)
     c.label((b[0] / 2, -0.3), r"b\cos\theta = 3", pos="below", gap=3, color=SUM)
-    c.label((4.2 * s, 0), r"\mathbf{a} = (5, 0)", pos="above", gap=4, color=FIRST)
-    c.label(b, r"\mathbf{b} = (3, 2)", pos="right", gap=6, color=SECOND)
+    c.label((4.1 * s, -0.3), r"\mathbf{a} = (5, 0)", pos="below", gap=3, color=FIRST)
+    c.label((3.52 * s, 2.12 * s), r"\mathbf{b} = (3, 2)", pos="above", gap=0, color=SECOND)
     c.angle((0, 0), (1, 0), b, r"\theta", r=26)
