@@ -1,0 +1,42 @@
+# F3, chapter 2. From 7682 L of fuel to its mass, one factor after the other. The last factor can stand on its head. Numbers from
+# lockwood1985, page 41, and NIST SP 811, Appendix B.8. The still picture is figs/F3/f3-02-units-cancel.py.
+inputs:
+  - key: s
+    label: {en: "Factors in the line", vi: "Số thừa số trong dòng tính"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+  - key: h
+    label: {en: "Last fraction on its head (0 no, 1 yes)", vi: "Lật ngược phân số cuối (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: value
+    label: {en: "The number at the end", vi: "Con số ở cuối dòng"}
+    digits: 0
+say:
+  start:
+    en: "7682 litres, as the sticks gave them. The unit is the litre."
+    vi: "7682 lít, đúng như thước đo cho thấy. Đơn vị là lít."
+  pounds:
+    en: "The litres leave in a pair. The pound is left, so this is a mass in pounds."
+    vi: "Hai đơn vị lít triệt tiêu nhau. Còn lại pound, nên đây là khối lượng tính bằng pound."
+  kilos:
+    en: "The pounds leave in a pair too. Only the kilogram is left, and that is the unit that we wanted."
+    vi: "Hai đơn vị pound cũng triệt tiêu nhau. Chỉ còn kilôgam, đúng là đơn vị ta cần."
+  head:
+    en: "The pounds stand on top twice and do not leave. The unit is a pound times a pound for each kilogram, so the fraction must be turned over."
+    vi: "Pound nằm ở tử số hai lần nên không triệt tiêu được. Đơn vị là pound nhân pound chia kilôgam, vậy phải lật ngược phân số."
+# By hand: 7682 x 1.77 = 13597.14; times 0.45359237 = 6167.56; divided by 0.45359237 = 29976.56.
+checks:
+  - in: {s: 0, h: 0}
+    out: {value: 7682, say: start}
+  - in: {s: 1, h: 1}
+    out: {value: 13597.14, say: pounds}
+  - in: {s: 2, h: 0}
+    out: {value: 6167.558957821817, say: kilos}
+  - in: {s: 2, h: 1}
+    out: {value: 29976.562436448865, say: head}
