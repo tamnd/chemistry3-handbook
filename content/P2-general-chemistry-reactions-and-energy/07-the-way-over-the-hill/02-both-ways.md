@@ -2,7 +2,7 @@
 title: Both ways
 ---
 
-Twice the yeast: twice the oxygen, or the same oxygen in half the time? The oxygen comes out of the peroxide, and the amount of peroxide has not changed. In 20 mL of the 3 percent solution are 17.6 mmol of it, and they can give 8.8 mmol of oxygen, about 210 mL of gas at 20 °C. No yeast can get out more. Twice the yeast has twice the catalase, so the foam comes twice as fast (@fig:cat-same-end-faster). If you wrote "the same oxygen in half the time", you were right.
+Twice the yeast: twice the oxygen, or the same oxygen in half the time? The oxygen comes out of the peroxide, and the amount of peroxide has not changed. In 20 mL of the 3 percent solution are 17.6 mmol of it, and they can give 8.8 mmol of oxygen, about 210 mL of gas at 20 °C. No yeast can get out more. Twice the yeast has twice the catalase, so the foam comes twice as fast (@fig:cat-same-end-faster). If you wrote "the same oxygen in half the time", you were right. In @lab:cat-yeast you weigh the oxygen of four cups, with safety glasses on and the cups open.
 
 ::: figure fig:cat-same-end-faster {fig=p2-07-same-end-faster width=0.8}
 Oxygen from 20 mL of 3 percent peroxide. The curves are computed, and the half-lives of 20 s and 10 s are chosen. The dots mark one half of the peroxide. A foam also holds air and loses gas, so its height is only a rough measure of these curves.

@@ -40,4 +40,4 @@ The answers are 160 kJ/mol; $e^{10/2.48} = 56$; B + D → E, and C is the interm
 
 ## Predict
 
-Think of two open glasses with the same amount of peroxide. The second one gets twice the yeast. What do you get: twice the oxygen, the same oxygen in half the time, or both? Write down your answer and a reason. @sec:both-ways answers it.
+Think of two open glasses with the same amount of peroxide. The second one gets twice the yeast. What do you get: twice the oxygen, the same oxygen in half the time, or both? Write down your answer and a reason. @sec:both-ways answers it, and @lab:cat-yeast measures it. Its safety box says what you must have on the table first.
