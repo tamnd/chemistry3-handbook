@@ -1,0 +1,1 @@
+- Added: Section 6 of "How Fast?", The line of Arrhenius: the activation energy from six rate constants, a prediction for 0 °C, the energy profile, and the rule of ten degrees.

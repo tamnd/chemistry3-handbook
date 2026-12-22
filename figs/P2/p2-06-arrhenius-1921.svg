@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.44pt" height="207.78pt" viewBox="0 0 299.44 207.78">
-<!-- figure p2-06-arrhenius-1921 from figs/P2/p2-06-arrhenius-1921.py, function arrhenius_1921; no label -->
-<metadata id="m3-figure">{"name": "p2-06-arrhenius-1921", "source": "figs/P2/p2-06-arrhenius-1921.py", "function": "arrhenius_1921", "labels": [], "sha256": "cf7ec5598989c8916f8556c5580143f0da28afa5d3802c01b01d452f88bc8843", "kind": "graph", "alt": "A graph of the rate constant of N2O5 on a log axis against 1000 divided by the temperature in kelvin. The six points, from 65 degrees Celsius at the upper left to 0 degrees at the lower right, lie on a straight line. From the last to the first the rate constant grows 6000 times. The slope gives an activation energy of 103.1 plus or minus 0.5 kilojoules per mole."}</metadata>
+<!-- figure p2-06-arrhenius-1921 from figs/P2/p2-06-arrhenius-1921.py, function arrhenius_1921; fig:fas-arrhenius-1921 -->
+<metadata id="m3-figure">{"name": "p2-06-arrhenius-1921", "source": "figs/P2/p2-06-arrhenius-1921.py", "function": "arrhenius_1921", "labels": ["fig:fas-arrhenius-1921"], "sha256": "cf7ec5598989c8916f8556c5580143f0da28afa5d3802c01b01d452f88bc8843", "kind": "graph", "alt": "A graph of the rate constant of N2O5 on a log axis against 1000 divided by the temperature in kelvin. The six points, from 65 degrees Celsius at the upper left to 0 degrees at the lower right, lie on a straight line. From the last to the first the rate constant grows 6000 times. The slope gives an activation energy of 103.1 plus or minus 0.5 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
