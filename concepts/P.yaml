@@ -454,7 +454,7 @@
     vi: số oxi hoá
   forms:
     en: [oxidation numbers]
-  home: P2/11-who-takes-the-electron
+  home: P2/11-who-takes-the-electron/01-oxidation-numbers
   prerequisites: [electronegativity]
   first_met: S19
 - id: galvanic-cell
@@ -463,7 +463,7 @@
     vi: pin điện hoá
   forms:
     en: [galvanic cells]
-  home: P2/11-who-takes-the-electron
+  home: P2/11-who-takes-the-electron/03-the-cell
   prerequisites: [oxidation-number]
   first_met: S19
 - id: electrolysis

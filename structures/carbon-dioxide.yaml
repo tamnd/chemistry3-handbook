@@ -1,0 +1,6 @@
+id: carbon-dioxide
+name: carbon dioxide
+vi: carbon dioxide
+formula: CO2
+smiles: "O=C=O"
+layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}
