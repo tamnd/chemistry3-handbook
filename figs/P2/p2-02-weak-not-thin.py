@@ -33,4 +33,4 @@ def weak_not_thin(a, b):
         x = 1.4 + (k % 4) * 2.8 + rnd.uniform(-0.35, 0.35)
         y = 0.8 + (k // 4) * 1.55 + rnd.uniform(-0.25, 0.25)
         anion(b, (x - 0.55, y), 0.23, colour=tint(ACID, 0.35))
-        cation(b, (x + 0.75, y + rnd.uniform(-0.4, 0.4)), 0.17, colour=free)
+        cation(b, (x + 0.75, y + rnd.uniform(-0.3, 0.3)), 0.17, colour=free)

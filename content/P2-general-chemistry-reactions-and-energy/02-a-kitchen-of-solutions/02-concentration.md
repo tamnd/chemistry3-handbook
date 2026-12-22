@@ -28,7 +28,7 @@ Its usual unit is \unit{mol/L}. We say "concentration" for short. The concentrat
 The same twelve molecules in one litre and in two. The dashed net has the same size in both boxes. It holds six molecules at the left and three at the right, so the concentration at the right is one half.
 :::
 
-How crowded is one mole in a litre? A litre is $10^{24}$ cubic nanometres, so \qty{1}{mol/L} means 0.60 particles in each cubic nanometre. A water molecule is about 0.3 nm wide. A solution of \qty{0.001}{mol/L} has one particle in a cube with a side of 12 nm, some 40 water molecules long. You can feel from this why weak solutions react slowly.
+How crowded is one mole in a litre? A litre is $10^{24}$ cubic nanometres, so \qty{1}{mol/L} means 0.60 particles in each cubic nanometre. A water molecule is about 0.3 nm wide. A solution of \qty{0.001}{mol/L} has one particle in a cube with a side of 12 nm, some 40 water molecules long. You can feel from this why thin solutions react slowly.
 
 The solutions of this chapter lie far apart on this scale, and @fig:sol-concentration-ruler has some of them. Water itself is at the right end: a litre of it holds 55 mol of water molecules. The dye of the opening ends at the left, 14 powers of ten below.
 

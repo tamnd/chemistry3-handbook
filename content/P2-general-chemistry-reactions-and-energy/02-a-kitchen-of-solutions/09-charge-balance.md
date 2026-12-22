@@ -59,7 +59,7 @@ Six ions of 1 kg of sea water, (a) by mass and (b) by charge [@ioc2010]. The sul
 :::
 
 ::: figure fig:sol-sea-water-balance {fig=p2-02-sea-water-balance width=1}
-The charge in 1 kg of sea water, from the Reference Composition [@ioc2010]. The dark end of the lower bar is seven small ions together, 3.2 mmol. Strontium is too small to see.
+The charge in 1 kg of sea water, from the Reference Composition [@ioc2010]. The dark end of the lower bar is six small ions together, 3.2 mmol. Strontium is too small to see.
 :::
 
 ::: figure fig:sol-river-balance {fig=p2-02-river-balance width=1}

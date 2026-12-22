@@ -1,5 +1,5 @@
 ---
-title: How strong is the vinegar?
+title: How much acid is in the vinegar?
 ---
 
 **For a school or university laboratory only.** Sodium hydroxide destroys skin and eyes. This page tells you what the experiment shows, how it works, and how to treat its numbers. The working instructions and the safety plan come from your laboratory. The readings below are simulated: a program made them, and nobody measured them.
@@ -11,12 +11,12 @@ title: How strong is the vinegar?
 **The idea.** 10.00 mL of vinegar go into a volumetric flask and are made up to 100.0 mL. For each titration a pipette takes 25.00 mL of this into a conical flask, with a few drops of phenolphthalein. Sodium hydroxide with 0.100 mol/L comes from the burette, until one drop leaves a pale pink that stays for half a minute. @fig:sol-dilute-first follows the acid through the glasses.
 
 ::: figure fig:sol-dilute-first {fig=p2-02-dilute-first width=1}
-The acid on its way. The flask makes the vinegar ten times thinner, and one filling is enough for three titres. The colours are drawn stronger than those of vinegar.
+The acid on its way. The flask makes the vinegar ten times thinner, and one filling is enough for three titres. The colours are drawn darker than those of vinegar.
 :::
 
-::: safety {ghs=GHS05}
+::: safety {ghs=GHS05,GHS08}
 
-- **Hazard:** sodium hydroxide, solid or in water. It is worst for the eyes. The pictogram, corrosion, is that of the solid and of strong solutions.
+- **Hazard:** sodium hydroxide, solid or in water. It is worst for the eyes. The pictogram, corrosion, is that of the solid and of concentrated solutions.
 - **Hazard:** phenolphthalein. Most companies that report it in the EU label the pure substance H350 (may cause cancer), H341 (suspected of causing genetic defects) and H361 (suspected of damaging fertility or the unborn child) [@pubchem2026]. Its pictogram is health hazard (GHS08). You use a few drops of a thin solution. Keep it off your skin, and do not taste it. The solution contains alcohol, which burns, so keep the bottle away from flames.
 - **Wear:** safety glasses or goggles the whole time, and the gloves that your laboratory names. Fill the burette below the height of your eyes, through a funnel.
 - **Use a pipette filler.** Nobody sucks at a pipette.

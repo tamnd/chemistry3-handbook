@@ -24,7 +24,7 @@ COLOURS = {"Na+": el.colour("Na"), "Mg^2+": el.colour("Mg"), "Ca^2+": el.colour(
 
 @figure("p2-02-sea-water-balance", size=(FULL, 1.75), kind="graph",
         alt="Two level bars of equal length, 605.6 millimoles of charge. The upper bar is sodium 469, magnesium 106, calcium "
-            "20.6 and potassium 10.2. The lower bar is chloride 546, sulfate 56.5, and a thin end for seven small ions.")
+            "20.6 and potassium 10.2. The lower bar is chloride 546, sulfate 56.5, and a thin end for six small ions.")
 def sea_water_balance(c):
     f = pl.Frame(c, (0, 640), (0, 2.3), box=(0, 0, 12.4, 2.7))
     f.axes("\\text{charge in 1 kg}", "", xunit="mmol", xticks=[0, 100, 200, 300, 400, 500, 600], yticks=[])

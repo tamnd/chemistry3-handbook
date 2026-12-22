@@ -35,8 +35,8 @@ This is the [[beer-lambert-law>|law of Beer and Lambert]]. We have derived it fr
 
 ::: example ex:sol-ink (Why the first glass looks like ink)
 The first glass of the opening has $c = \qty{6.31e-6}{mol/L}$ of the blue dye. For red light of 630 nm its coefficient is $\varepsilon = \qty{1.30e5}{L/(mol cm)}$ [@vernier2025], and the glass is $l = \qty{6.0}{cm}$ wide. Then
-$$ A = \varepsilon c l = 4.9, \qquad \frac{I}{I_0} = 10^{-4.9} = 1.2 \times 10^{-5}. $$
-Of 83,000 parts of red light one comes through. The third glass has a hundredth of the dye and a hundredth of the absorbance, 0.049, and 89 percent of the light passes. In the fourth glass 1.1 percent is missing, and no eye sees that. This is the line in the section on dilution where the colour ends.
+$$ A = \varepsilon c l = 4.92, \qquad \frac{I}{I_0} = 10^{-4.92} = 1.2 \times 10^{-5}. $$
+Of 83,000 parts of red light one comes through. The third glass has a hundredth of the dye and a hundredth of the absorbance, 0.049, and 89 percent of the light passes. In the fourth glass 1.1 percent is missing, and no eye sees that. This is the line in @sec:sol-two-ends where the colour ends.
 :::
 
 ## A phone counts red light {#sec:sol-phone}

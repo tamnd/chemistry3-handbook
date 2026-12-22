@@ -16,7 +16,7 @@ $$
 $$
 :::
 
-The hydroxide comes from a solution of sodium hydroxide, $\ce{NaOH}$, whose concentration is known. The sodium ions are spectators. But in water most of the acid molecules are whole, as Section 2.1 showed. How can this count all of them? The hydroxide takes the hydrogen from whole molecules too. "Weak" says how the acid sits in water by itself, and here it is not by itself.
+The hydroxide comes from a solution of sodium hydroxide, $\ce{NaOH}$, whose concentration is known. The sodium ions are spectators. But in water most of the acid molecules are whole, as @sec:sol-ask-a-lamp showed. How can this count all of them? The hydroxide takes the hydrogen from whole molecules too. "Weak" says how the acid sits in water by itself, and here it is not by itself.
 
 To count an unknown solution with a known one that reacts with it is a [[titration>|titration]]. @fig:sol-titration-setup shows the tools. The [burette]{.idx} is a long glass tube with a scale and a tap. You read the volume that has left it, and this volume is the [titre]{.idx}. All of this needs a school laboratory, because sodium hydroxide destroys skin and eyes. For the kitchen, the next section has a way to count with light.
 
@@ -68,12 +68,12 @@ From a reading of the burette to the label of the bottle. In violet, what the hy
 And the 50 mL of water that went into the flask with the vinegar? It is not in the calculation, and that looks like a mistake. It is none. The water makes the acid thinner, but it brings no acid molecule and takes none away. The burette counts molecules, not concentrations. You may rinse the flask in the middle of the work with as much pure water as you like.
 
 ::: pitfall pit:sol-rinse-the-burette (Which glass may be wet?)
-The flask may be wet with water. The burette may not. Water in the burette makes the known solution weaker, you need more of it, and the vinegar looks stronger than it is. Rinse the burette with the sodium hydroxide itself.
+The flask may be wet with water. The burette may not. Water in the burette makes the known solution thinner, you need more of it, and the vinegar seems to have more acid than it has. Rinse the burette with the sodium hydroxide itself.
 :::
 
 ## Do it five times {#sec:sol-five-times}
 
-One titre is one number, and you do not know how good it is. @fig:sol-titration-error has five, made by a computer. We chose their spread, 0.07 mL, a little more than one drop. Their mean is 41.62 mL. Single titres are about 0.06 mL away from it. The mean of five is better than one of them by a factor of $\sqrt{5}$, so its standard error is $0.057/\sqrt{5} = 0.025$ mL.
+One titre is one number, and you do not know how good it is. @fig:sol-titration-error has five, made by a computer. We chose a spread of 0.07 mL, a little more than one drop, and the five that came out have 0.057 mL. Their mean is 41.62 mL. The mean of five is better than one of them by a factor of $\sqrt{5}$, so its standard error is $0.057/\sqrt{5} = 0.025$ mL.
 
 ::: figure fig:sol-titration-error {fig=p2-02-titration-error width=1}
 (a) Five simulated titres, their mean, and one standard error on each side. (b) The same error of 0.05 mL, as a part of each of the two volumes.
