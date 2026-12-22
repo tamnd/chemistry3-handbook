@@ -19,7 +19,7 @@ Four papers lie on your desk. Find the standard uncertainty from each. (a) A pip
 :::
 
 ::: figure fig:rep-problem-name-the-bar {fig=f3-07-problem-name-the-bar width=0.85}
-For @exr:rep-name-the-bar. Nine readings and three bars without a name. The numbers are made up.
+For @exr:rep-name-the-bar. Nine readings in milligrams and three bars without a name. The numbers are made up.
 :::
 
 ::: exercise exr:rep-repair-table {level=1 kind=context}
@@ -75,7 +75,7 @@ The law allows 50 mg/L of nitrate in drinking water, in this story. Your analysi
 :::
 
 ::: figure fig:rep-problem-letter {fig=f3-07-problem-letter width=0.85}
-For @exr:rep-letter. What the analysis knows about the well, as a bell with its middle at 51 and the width 2 mg/L. The line is the limit.
+For @exr:rep-letter. What the analysis knows about the well, if nothing was known before, as a bell with its middle at 51 and the width 2 mg/L. The line is the limit.
 :::
 
 ::: exercise exr:rep-below-one {level=3 kind=computation}

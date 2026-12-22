@@ -111,7 +111,7 @@ Three readings fit best. Four fit too, and five cannot be excluded. Two can.
 :::
 
 ::: solution exr:rep-eighty-two
-In the figure 82 of 100 belongs to $N = 3$. The count has a scatter of $\sqrt{100 \times 0.82 \times 0.18} = 3.8$. For four readings one expects 86, one scatter away. For five it is 88, and that is 1.6 scatters. For two it is 70, three scatters away, and this hardly happens by chance. So the visitor can say "three to five". A hundred reports are few for such a question. But one thing is certain enough: the ranges were not worth 95 in 100.
+In the figure 82 of 100 belongs to $N = 3$. The count has a scatter of $\sqrt{100 \times 0.82 \times 0.18} = 3.8$. For four readings one expects 86, one scatter away. For five it is 88.4, and that is 1.7 scatters. For two it is 70, three scatters away, and this hardly happens by chance. So the visitor can say "three to five". A hundred reports are few for such a question. But one thing is certain enough: the ranges were not worth 95 in 100.
 :::
 
 ::: answer exr:rep-rounded-burette
@@ -119,7 +119,7 @@ First person: 18.340 ± 0.007 mL from the fine readings, 18.34 ± 0.02 mL from t
 :::
 
 ::: solution exr:rep-rounded-burette
-The first person writes 18.3, 18.4, 18.3, 18.3 and 18.4. The mean is 18.34 mL, $s = 0.055$ mL and $u = 0.024$ mL. The mean has survived, because the readings fell on both sides of a step, but the doubt has become three times larger. The second person writes 18.3 five times. The spread is zero, and nothing in the notebook tells that the readings were ever different. The honest doubt is that of the step, $0.1/\sqrt{12} = 0.029$ mL, and no number of readings makes it smaller. The finer mean, 18.326 mL, lies within it. Both people should read the burette to 0.01 or 0.02 mL and round at the end.
+The first person writes 18.3, 18.4, 18.3, 18.3 and 18.4. The mean is 18.34 mL, $s = 0.055$ mL and $u = 0.024$ mL. The mean has survived, because the readings fell on both sides of a step, but the doubt has become 3.5 times larger. The second person writes 18.3 five times. The spread is zero, and nothing in the notebook tells that the readings were ever different. The honest doubt is that of the step, $0.1/\sqrt{12} = 0.029$ mL, and no number of readings makes it smaller. The finer mean, 18.326 mL, lies within it. Both people should read the burette to 0.01 or 0.02 mL and round at the end.
 :::
 
 ::: answer exr:rep-draw-the-crowd
@@ -139,7 +139,7 @@ The word "exactly" is the opposite of what the laboratory wrote. The comparison 
 :::
 
 ::: answer exr:rep-letter
-A good letter says that the result is 51 ± 2 mg/L, that this is more likely above the limit than below it, and that it does not decide the question. For a mean of 51 to lie two standard uncertainties above 50 you need 16 analyses, 15 more than now, if the 2 mg/L is all scatter.
+A good letter says that the result is 51 ± 2 mg/L, that by the analysis the water is more likely above the limit than below it, if nothing else is known about the well beforehand, and that this does not decide the question. For a mean of 51 to lie two standard uncertainties above 50 you need 16 analyses, 15 more than now, if the 2 mg/L is all scatter. What they can never find out is an error that all of them share, such as a wrong standard, and what the well has in another month.
 :::
 
 ::: hint exr:rep-letter

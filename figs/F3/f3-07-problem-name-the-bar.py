@@ -17,6 +17,7 @@ assert BARS[2][1] < BARS[0][1] < BARS[1][1]
 def name_the_bar(c):
     f = ph.Frame(c, (22, 26.4), (0, 5))
     ruler(c, f, [22, 23, 24, 25, 26])
+    c.text(f(26.4, -0.95), "reading in mg", pos="left", gap=0, size="footnotesize")
     for x in V:
         c.point(f(x, 4.4), color=READ, r=2.4)
     for y, (name, w) in zip((3.2, 2.1, 1.0), BARS):

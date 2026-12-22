@@ -20,11 +20,12 @@ assert sum(abs(x - M) <= A for x in ROD) == 15 and sum(abs(x - M) <= B for x in 
 
 
 @figure("f3-07-two-ranges", size=(WIDE, 2.7), aspect="auto", kind="graph",
-        alt="A hill of a hundred dots over an axis from 0.060 to 0.084 percent. Above it are two horizontal bars around the mean 0.0678. The "
+        alt="A hill of a hundred dots over an axis of magnesium in percent, from 0.060 to 0.080. Above it are two horizontal bars around the mean 0.0678. The "
             "short one, for the mean, covers one column of 15 dots. The long one, for one more result, covers nearly the whole hill.")
 def two_ranges(c):
     f = ph.Frame(c, (0.0575, 0.0845), (0, 25))
     ruler(c, f, [0.06, 0.065, 0.07, 0.075, 0.08], ["0.060", "0.065", "0.070", "0.075", "0.080"])
+    c.text(f(0.0845, -4.6), "magnesium in percent", pos="left", gap=0, size="footnotesize")
     for x, n in Counter(ROD).items():
         for i in range(n):
             c.point(f(x, 0.9 + i * 1.05), color=MEAN if abs(x - M) <= A else READ, r=1.7)
