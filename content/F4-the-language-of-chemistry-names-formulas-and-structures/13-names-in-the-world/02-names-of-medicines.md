@@ -95,7 +95,7 @@ A company may not put a stem into a brand when it does not belong there. A brand
 Endings that rhyme have a price. Look at @fig:wor-look-alike, quickly, and then look away. Which of the two words was on the left?
 
 ::: figure fig:wor-look-alike {fig=f4-13-look-alike width=0.8}
-Two medicines, and the only difference in their names is two letters. In the lower line the part that differs is in capitals, as some lists print it to prevent a mix-up.
+Two medicines, and the only difference in their names is two letters. In the lower line the end of each name is in capitals, a way of printing that helps to prevent a mix-up [@wikipediatallman2026].
 :::
 
 This is more than a puzzle. In the United States one of every four medication errors that were reported was a mix-up of two names. So wrote Bruce Lambert and his co-authors in 1999. They took 1,127 pairs of names that people had confused, and 1,127 other pairs. A computer measured in 22 ways how alike the two names of each pair were. By every one of the 22 measures the confused pairs were more alike [@lambert1999]. (We read the abstract only.)
