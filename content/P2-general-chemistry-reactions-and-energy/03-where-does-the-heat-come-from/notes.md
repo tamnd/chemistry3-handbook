@@ -34,4 +34,4 @@ The cold pack runs uphill in energy, and nobody pushes it. Chapter 4 starts from
 2. A fire needs wood and air. We pay for the wood and say that the heat is in it. Would we speak in another way if we had to buy the oxygen?
 3. Hess changed his numbers a little, because he trusted an idea. When is it right to correct a measurement, as we did with the line drawn back, and when is it not?
 
-And one thing to show to somebody: a rubber band that you hold against your lip. Pull it fast, and feel. Then wait, let it go, and feel again. Is there a reaction? What is the system, and what is $w$?
+And one thing for two people: can something get warm with no reaction in it? @exr:why-rubber-band in Chapter 4 has a small experiment with a rubber band. Read its rules first, because a band can snap. What is the system there, and what is $w$?

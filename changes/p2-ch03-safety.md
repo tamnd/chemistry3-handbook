@@ -1,0 +1,1 @@
+- Safety: volume P2, Chapter 3: the rubber band at the lip is out, the vinegar has its name, and the page says why nobody opens a cold pack.

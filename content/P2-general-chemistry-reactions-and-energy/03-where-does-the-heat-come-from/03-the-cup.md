@@ -94,8 +94,8 @@ With a kitchen thermometer and scale you can hope for an error of 5 to 15 percen
 
 The same equation works for a cup that gets cold. You can also use it to plan.
 
-::: example ex:hea-cold-pack (Design a cold pack)
-A pack should hold 200 g in all and go from 20 °C to 5 °C. How much ammonium nitrate must be in it?
+::: example ex:hea-cold-pack (How much salt is in a cold pack?)
+A pack holds 200 g in all and goes from 20 °C to 5 °C. How much ammonium nitrate must be in it? This is a sum on paper and not a thing to build. The packs come from a factory, and they stay closed.
 
 For \ce{NH4NO3(cr) -> NH4+(aq) + NO3-(aq)} the table gives $\Delta H^\circ = \qty{25.69}{kJ/mol}$. The energy that the salt must take from the motion of the particles is
 $$ \qty{200}{g} \times \qty{4.18}{J/(g K)} \times \qty{15}{K} = \qty{12.5}{kJ}. $$

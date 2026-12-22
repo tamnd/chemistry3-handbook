@@ -8,7 +8,7 @@ Two packs a moment after the squeeze. Each holds 10.0 g of a salt in water, 100 
 
 Somebody twists an ankle, and out of the sports bag come two flat plastic bags. Both feel like the room. You squeeze the first one until something inside breaks. It gets cold in your hand. You squeeze the second one in the same way, and it gets hot.
 
-There is no battery in them and no flame. We only look at the packs here, so do not cut one open. A pack of this kind has two rooms with a weak seam between them. One room holds water and the other holds a salt. The squeeze breaks the seam, and the salt dissolves. A patent of 1984 describes such a pack. Its authors prefer ammonium nitrate for the cold and calcium chloride for the heat [@dunshee1984].
+There is no battery in them and no flame. We only look at the packs here, and nobody cuts one open. The salts irritate the eyes badly and can harm you if you swallow them, and ammonium nitrate makes a fire burn stronger [@pubchem2026]. A pack of this kind has two rooms with a weak seam between them. One room holds water and the other holds a salt. The squeeze breaks the seam, and the salt dissolves. A patent of 1984 describes such a pack. Its authors prefer ammonium nitrate for the cold and calcium chloride for the heat [@dunshee1984].
 
 @fig:hea-opening shows both packs with a thermometer. The same plastic, the same water, the same weight of a white salt. One goes down by 7.7 degrees and the other goes up by 17.5.
 
