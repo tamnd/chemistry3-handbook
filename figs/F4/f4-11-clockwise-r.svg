@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-11-clockwise-r from figs/F4/f4-11-clockwise-r.py, function clockwise_r; fig:han-read -->
-<metadata id="m3-figure">{"name": "f4-11-clockwise-r", "source": "figs/F4/f4-11-clockwise-r.py", "function": "clockwise_r", "labels": ["fig:han-read"], "sha256": "59d5fecb6c99796ac4f513e9e9224d16321af7fb17a4cb30bb6e9a9465748c3a", "kind": "structure", "alt": "Two wedge drawings with NH2 on a full wedge, H on a broken wedge and COOH on a plain line to the right. The group on the plain line to the left is CH3 in alanine and CH2SH in cysteine. In alanine the way from 1 over 2 to 3 goes against the clock and the letter is S. In cysteine it goes with the clock and the letter is R."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-clockwise-r", "source": "figs/F4/f4-11-clockwise-r.py", "function": "clockwise_r", "labels": ["fig:han-read"], "sha256": "412b8b9993220dad625559110a49ce46d0ea8fa33b51b8b196dc60c5a8ff8ea6", "kind": "structure", "alt": "Two wedge drawings with NH2 on a full wedge, H on a broken wedge and COOH on a plain line to the right. The group on the plain line to the left is CH3 in alanine and CH2SH in cysteine. In alanine the way from 1 over 2 to 3 goes against the clock and the letter is S. In cysteine it goes with the clock and the letter is R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

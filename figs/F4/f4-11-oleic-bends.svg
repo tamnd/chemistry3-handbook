@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-11-oleic-bends from figs/F4/f4-11-oleic-bends.py, function oleic; fig:han-oleic -->
-<metadata id="m3-figure">{"name": "f4-11-oleic-bends", "source": "figs/F4/f4-11-oleic-bends.py", "function": "oleic", "labels": ["fig:han-oleic"], "sha256": "25ee88039c4e82dd8131014c201922815ef44db54d0dd3296de4f81b7322e2a7", "kind": "structure", "alt": "Above: stearic acid, a straight chain of 18 carbon atoms with COOH at its end. Below: oleic acid, with the same number of carbon atoms and a double bond in the middle. The chain has a bend there."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-oleic-bends", "source": "figs/F4/f4-11-oleic-bends.py", "function": "oleic", "labels": ["fig:han-oleic"], "sha256": "ffea3b13ce3967dc0f13d85cd12582dbccd500bca267dd6555b3434e58232f67", "kind": "structure", "alt": "Above: stearic acid, a straight chain of 18 carbon atoms with COOH at its end. Below: oleic acid, with the same number of carbon atoms and a double bond in the middle. The chain has a bend there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -485,12 +485,26 @@
     en: [seed crystals]
   home: F2/07-solids-from-liquids/02-more-than-it-can-hold
   prerequisites: [supersaturation]
+- id: mother-liquor
+  term:
+    en: mother liquor
+    vi: nước cái
+  forms:
+    en: [mother liquors]
+  home: F2/07-solids-from-liquids/03-dissolve-to-clean
+  prerequisites: [recrystallization]
+- id: constant-mass
+  term:
+    en: constant mass
+    vi: khối lượng không đổi
+  home: F2/07-solids-from-liquids/05-dry-is-a-number
+  prerequisites: []
 - id: laboratory-notebook
   term:
     en: laboratory notebook
   forms:
     en: [laboratory notebooks]
-  home: F2/12-the-notebook
+  home: F2/12-the-notebook/01-a-page-for-a-stranger
   prerequisites: []
 - id: distillation
   term:
@@ -1074,3 +1088,10 @@
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]
+- id: hazardous-waste
+  term:
+    en: hazardous waste
+  forms:
+    en: [hazardous wastes]
+  home: F2/13-waste-and-storage/01-plan-the-waste-first
+  prerequisites: [hazard]

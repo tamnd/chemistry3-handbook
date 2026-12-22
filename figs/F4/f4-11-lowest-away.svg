@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure f4-11-lowest-away from figs/F4/f4-11-lowest-away.py, function lowest_away; fig:han-wheel -->
-<metadata id="m3-figure">{"name": "f4-11-lowest-away", "source": "figs/F4/f4-11-lowest-away.py", "function": "lowest_away", "labels": ["fig:han-wheel"], "sha256": "14613ee01c02c6ffdd003011902db2025b40379a4073b30023828f8d87ca0933", "kind": "drawing", "alt": "Left: a steering wheel from the side, with the group of rank 4 at the far end of its column and an eye in front. Middle and right: two wheels from the front with 1, 2 and 3 on the rim. In the first the way from 1 over 2 to 3 goes with the clock and the letter is R. In the second it goes against the clock and the letter is S."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-lowest-away", "source": "figs/F4/f4-11-lowest-away.py", "function": "lowest_away", "labels": ["fig:han-wheel"], "sha256": "eb02d1bf7b9346c3baf74704be14f311f5adc809769b1a5188b6ccbdf3a3c9ee", "kind": "drawing", "alt": "Left: a steering wheel from the side, with the group of rank 4 at the far end of its column and an eye in front. Middle and right: two wheels from the front with 1, 2 and 3 on the rim. In the first the way from 1 over 2 to 3 goes with the clock and the letter is R. In the second it goes against the clock and the letter is S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
