@@ -1,1 +1,0 @@
-- Added: the simulation `painted-ions` in P2, Section 10.1, with its block and a moving figure.

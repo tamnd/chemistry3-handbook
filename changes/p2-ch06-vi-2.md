@@ -1,1 +1,0 @@
-- Added: the Vietnamese text of P2 Chapter 6, "How Fast?": sections 4 to 6.

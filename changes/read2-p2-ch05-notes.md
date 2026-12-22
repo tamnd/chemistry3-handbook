@@ -1,1 +1,0 @@
-- Fixed: the notes of P2 Chapter 5 give the reason for the two numbers for ammonia as Haber gives it.
