@@ -100,7 +100,7 @@ A full bottle needs hours to take on the temperature of a room. Until then the s
 
 ::: answer exr:lbl-room-of-vapour
 1. About 4.6 L.
-2. No. The layer is about 6.5 cm thick over the whole floor.
+2. No. The layer is about 6.6 cm thick over the whole floor.
 3. A flame at this height stands inside the layer, while the air at your nose is still far below the limit.
 :::
 
