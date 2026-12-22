@@ -104,6 +104,12 @@ $$ \frac{\mathrm{d}}{\mathrm{d}t}\bigl(-t\,\mathrm{e}^{-kt}\bigr) = -\mathrm{e}^
 6. The other part is @eq:are-endless, and $\tau = 1/k$.
 :::
 
+Step 5 is the trick. @fig:are-there-and-back shows it for $t\,\mathrm{e}^{-kt}$: what the curve climbs, it falls again, so its slope has as much area above the axis as below.
+
+::: figure fig:are-there-and-back {fig=f1-05-there-and-back width=0.85}
+A curve that starts at zero and comes back to zero, and its slope. The green and the red area have the same size, and their sum is zero.
+:::
+
 This trick is called [integration by parts]{.idx}. It is the product rule, read backwards.
 
 ## All of it, in the end {#sec:are-exposure}

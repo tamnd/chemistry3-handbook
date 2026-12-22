@@ -108,7 +108,11 @@ Look at the last factor. There is no $x$ in it. It is one number for the whole c
 | 0.01 | 0.6956 | 1.0050 | 1.1047 |
 | 0.001 | 0.6934 | 1.0005 | 1.0992 |
 
-With 2 the slope is about 0.69 times the height, and with 3 it is about 1.10 times. Somewhere between 2 and 3 there must be a base for which it is exactly 1 times. This base is $\mathrm{e} = 2.71828\ldots$, and this is the reason why science uses such an odd number.
+With 2 the slope is about 0.69 times the height, and with 3 it is about 1.10 times. @fig:slo-three-bases shows it at $x = 0$, where all three curves have the height 1. Somewhere between 2 and 3 there must be a base for which it is exactly 1 times. This base is $\mathrm{e} = 2.71828\ldots$, and this is the reason why science uses such an odd number.
+
+::: figure fig:slo-three-bases {fig=f1-04-three-bases width=1}
+Three powers with their tangents at the height 1. The dashed line has the slope 1. The curve of $2^x$ is flatter there, the curve of $3^x$ is steeper, and for $\mathrm{e}^x$ the dashed line is the tangent.
+:::
 
 ::: derivation der:slo-exp (The slope of $\mathrm{e}^x$)
 Write the mean slope and take the common factor out:
