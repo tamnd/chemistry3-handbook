@@ -91,7 +91,7 @@ The atoms of dinitrogen monoxide, $\ce{N2O}$, stand in the order N, N, O. Which 
 
 *Choose.* The first two are both good. The first has its minus on oxygen, the stronger puller, so it should have the larger share. Then the bond between the nitrogen atoms has between two and three pairs, and nearer to three. The bond to oxygen has between one and two, and nearer to one.
 
-*Measure.* N to N is 112.8 pm. In $\ce{N2}$ the triple bond has 109.8 pm, so 112.8 pm is a little more than a triple bond, as foretold. N to O is 118.4 pm. This is shorter than the double bond of 120.9 pm in HNO. Here the prediction fails [@nistgeometry2022].
+*Measure.* N to N is 112.8 pm. In $\ce{N2}$ the triple bond has 109.8 pm, so this bond is a little longer than a triple bond, as foretold. N to O is 118.4 pm. This is shorter than the double bond of 120.9 pm in HNO. Here the prediction fails [@nistgeometry2022].
 :::
 
 ::: figure fig:lew-dinitrogen-monoxide {fig=p1-10-dinitrogen-monoxide width=1}
