@@ -17,7 +17,7 @@ After some minutes all five glasses are calm. Now one more spoon of powder goes 
 3. Either of the two will do.
 4. None. A glass that has stopped is finished.
 
-Most people have an answer for glass 1 at once. Glass 5 takes longer. By the end of the second section you can answer for every glass, and for a rocket and a steel works too, with two divisions and one look.
+Most people have an answer for glass 1 at once. Glass 5 takes longer. By the end of @sec:the-smallest-quotient you can answer for every glass, and for a rocket and a steel works too, with two divisions and one look.
 
 ## Goals
 
@@ -41,4 +41,4 @@ The answers are $\ce{2H2 + O2 -> 2H2O}$ and $\ce{CH4 + 2O2 -> CO2 + 2H2O}$; six;
 
 ## Predict
 
-In a blast furnace carbon monoxide takes the oxygen away from iron ore, and iron is left. The equation is $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$. Suppose that 10 g of the iron oxide meet 10 g of carbon monoxide, and that they react as far as they can. Which one is left over at the end? Write down your answer and your reason. The second section comes back to it.
+In a blast furnace carbon monoxide takes the oxygen away from iron ore, and iron is left. The equation is $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$. Suppose that 10 g of the iron oxide meet 10 g of carbon monoxide, and that they react as far as they can. Which one is left over at the end? Write down your answer and your reason. @sec:the-smallest-quotient comes back to it.

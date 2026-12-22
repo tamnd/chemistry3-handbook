@@ -1,0 +1,45 @@
+# P1, chapter 3. The reader weighs baking soda and citric acid. The upper bars are amount divided by coefficient in mmol,
+# and the shorter one ends the reaction. The line below is the mass of the gas against the mass of the acid.
+# The still picture is figs/P1/p1-03-bend-in-the-line.py.
+inputs:
+  - key: acid
+    label: {en: "Citric acid, g", vi: "Citric acid, g"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 1
+  - key: soda
+    label: {en: "Baking soda, g", vi: "Baking soda, g"}
+    min: 0.5
+    max: 4
+    step: 0.5
+    start: 2
+readout:
+  - key: gas
+    label: {en: "CO₂, g", vi: "CO₂, g"}
+    digits: 2
+  - key: left
+    label: {en: "Powder left over, g", vi: "Bột còn dư, g"}
+    digits: 2
+say:
+  none:
+    en: "There is no acid yet, so no gas comes. All the soda is left."
+    vi: "Chưa có acid nên không có khí. Toàn bộ soda còn lại."
+  acid:
+    en: "The bar of the acid is shorter. The acid runs out, and soda is left."
+    vi: "Cột của acid ngắn hơn. Acid hết trước, soda còn dư."
+  soda:
+    en: "The bar of the soda is shorter. The soda runs out, and acid is left. More acid gives no more gas."
+    vi: "Cột của soda ngắn hơn. Soda hết trước, acid còn dư. Thêm acid cũng không có thêm khí."
+# By hand: 2 g / 84.006 / 3 = 7.9359 mmol, 1 g / 192.123 = 5.2050 mmol. Gas 3 * 5.2050 * 44.009 / 1000 = 0.68720 g.
+# Soda used 3 * 5.2050 * 84.006 / 1000 = 1.31175 g, so 0.68825 g are left. With 3 g of acid: gas 1.04776 g, acid used
+# 7.9359 * 192.123 / 1000 = 1.52468 g, so 1.47532 g are left.
+checks:
+  - in: {acid: 0, soda: 2}
+    out: {gas: 0, left: 2, say: none}
+  - in: {acid: 1, soda: 2}
+    out: {gas: 0.6872003872519168, left: 0.6882465920269829, say: acid}
+  - in: {acid: 3, soda: 2}
+    out: {gas: 1.0477584934409447, left: 1.4753231912006286, say: soda}
+  - in: {acid: 4, soda: 4}
+    out: {gas: 2.0955169868818894, left: 0.9506463824012572, say: soda}
