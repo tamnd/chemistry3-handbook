@@ -8,6 +8,8 @@ NA is the exact number of the SI since 2019, and U the atomic mass constant of C
 in g, and DENSITY a density in g/cm3 of the solid or the liquid at room temperature (PubChem; water at 25 degrees).
 JUICE has the shares of the mass, in percent, that an analysis of the crystals from orange juice gave (Szent-Györgyi,
 Biochemical Journal 22, 1387, 1928, page 1400), and BURNED the masses in mg of the analysis on page 1397.
+GAS has the volume of one mole of six gases in L at 25 degrees and 1 bar, and LIQUID_N2 the density of nitrogen in g/cm3
+where it boils at 1 atm, both from the NIST Chemistry WebBook. VM is that of a perfect gas, R times 298.15 K for 1 bar.
 """
 
 import math
@@ -32,6 +34,10 @@ DENSITY = {"water": 0.995, "salt": 2.17, "sugar": 1.59, "baking soda": 2.20, "ir
 FACE = {"C": tint("ink", 0.4), "H": "white", "O": tint("#C30503", 0.45)}     # a bar that stands for an element
 JUICE = {"C": 40.9, "H": 4.5, "O": 54.6}
 BURNED = {"sample": 4.600, "CO2": 6.865, "H2O": 1.97}
+GAS = {"H2": 24.8041, "He": 24.8014, "CH4": 24.7468, "N2": 24.7849, "O2": 24.7734, "CO2": 24.6663}
+GAS_MASS = {"H2": 2.016, "He": 4.0026, "CH4": 16.043, "N2": 28.014, "O2": 31.998, "CO2": 44.009}         # g/mol
+VM, LIQUID_N2 = 24.79, 0.8061
+assert abs(8.314462618 * 298.15 / 100 - VM) < 0.001
 TWENTY, PACK = RUNNING[20], RUNNING[250]
 assert round(PACK / (TWENTY / 20)) == 250         # the count from 20 weighed coins is right
 assert round(PACK / COIN) == 251                  # the count from the official mass is wrong by one

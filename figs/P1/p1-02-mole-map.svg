@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="116.95pt" viewBox="0 0 377.96 116.95">
 <!-- figure p1-02-mole-map from figs/P1/p1-02-mole-map.py, function mole_map; fig:mol-map -->
-<metadata id="m3-figure">{"name": "p1-02-mole-map", "source": "figs/P1/p1-02-mole-map.py", "function": "mole_map", "labels": ["fig:mol-map"], "sha256": "6b04ca4a139ce5fb688697a6ee1c07d7fa65872eaf16ee29c7a24796784e2440", "kind": "map", "alt": "A map of four towns. The amount n in moles is in the middle. To the left the mass m in grams: divide by the molar mass M to come from it, multiply by M to go back. To the right the number of particles N: multiply by the Avogadro constant to go there, divide to come back. Below, with a dashed road, the volume of a gas."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-mole-map", "source": "figs/P1/p1-02-mole-map.py", "function": "mole_map", "labels": ["fig:mol-map"], "sha256": "d94c04bf795cce146ec40e46f10f6bea0860d5446753ca11b1e22dd3f823bd09", "kind": "map", "alt": "A map of four towns. The amount n in moles is in the middle. To the left the mass m in grams: divide by the molar mass M to come from it, multiply by M to go back. To the right the number of particles N: multiply by the Avogadro constant to go there, divide to come back. Below, with a dashed road, the volume of a gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
