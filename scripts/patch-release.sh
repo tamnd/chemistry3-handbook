@@ -91,7 +91,9 @@ for attempt in 1 2 3; do
     -f target_url="https://github.com/$GH_REPO/actions/runs/$ci_run" --silent
 
   # The commit goes to main through a pull request. The rules of main ask for a green check on the head of the branch, and it has one, so the
-  # merge works also when other pull requests came to main during CI. The tag goes on the commit that main gets.
+  # merge works also when other pull requests came to main during CI. The tag goes on the commit of the branch, because CI and the website build
+  # tested that commit. The commit that main gets has the other pull requests too, and nothing tested them together: v0.1.10 had no books for this
+  # reason. What came to main during CI is in the next release.
   gh pr create --base main --head "$branch" --title "Release $version" --label kind/release \
     --body "The change notes since $last, joined by the workflow Release. CI ran on this commit: https://github.com/$GH_REPO/commit/$commit" >/dev/null
   for _ in 1 2 3 4 5 6; do
@@ -103,9 +105,9 @@ for attempt in 1 2 3; do
     git fetch --quiet origin main
     git push --quiet origin --delete "$branch" || true # GitHub deletes it too
     git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-      tag --annotate "v$version" --message "Chemistry 3.0 v$version" "$merged"
+      tag --annotate "v$version" --message "Chemistry 3.0 v$version" "$commit"
     git push --quiet origin "v$version"
-    start_run books.yml "v$version" "$merged"
+    start_run books.yml "v$version" "$commit"
     wait_run "$run_id"
     gh release view "v$version" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | while read -r line; do say "$line"; done
     exit 0
