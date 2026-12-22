@@ -84,7 +84,7 @@ or about 220. The hydrochloric acid holds less than a hundredth of what the vine
 
 The masses of baking soda at the top come from here. Its molar mass is \qty{84.0}{g/mol}. The first bottle needs $\qty{0.0038}{mol} \times \qty{84.0}{g/mol} = \qty{0.32}{g}$, and the second one $\qty{0.83}{mol} \times \qty{84.0}{g/mol} = \qty{70}{g}$.
 
-Which of the two would you rather drop on your skin? They have the same pH, and neither does much harm in a moment. What makes the bottle from the chemist dangerous is a third thing. It is strong *and* concentrated, with a few thousand times more acid in each litre than our bottle has. A label that says "acid" tells you nothing about that. Read the concentration.
+Which of the two would harm your skin more? They have the same pH, and neither does much harm in a moment. What makes the bottle from the chemist dangerous is a third thing. It is strong *and* concentrated, with a few thousand times more acid in each litre than our bottle has. And *weak* is no promise either. Hydrofluoric acid is weak, and it can kill through the skin (@sec:pro-halogens). A label that says "acid" tells you nothing about all this. Read which acid it is, the warnings, and the concentration.
 
 ## Bases have the same two questions {#sec:pro-bases}
 

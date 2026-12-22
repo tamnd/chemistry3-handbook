@@ -23,7 +23,7 @@ The word acid sounds like the danger. @fig:pro-misconception-stomach has the aci
 Inside you, on the table, and under the sink. The stomach is the median of healthy adults [@dressman1990]. The foods are from a list of the American food agency [@fda2007]. Sodium hydroxide is computed for 1 mol/L.
 :::
 
-Drain cleaner is a base, often sodium hydroxide, and its warning is "causes severe skin burns and eye damage" [@pubchem2026]. Pure ethanoic acid carries the same sentence, although it is a weak acid. Hydrogen fluoride is weak as well, with $\mathrm{p}K_\mathrm{a}$ 3.16, and its record adds "fatal if inhaled" [@pubchem2026]. So neither *acid* nor *base*, and neither *weak* nor *strong*, tells you what is safe. Read the label, and ask how much is in a litre.
+Drain cleaner is a base, often sodium hydroxide, and its warning is "causes severe skin burns and eye damage" [@pubchem2026]. Pure ethanoic acid carries the same sentence, although it is a weak acid. Hydrogen fluoride is weak as well, with $\mathrm{p}K_\mathrm{a}$ 3.16, and its warnings are "fatal if swallowed", "fatal in contact with skin" and "fatal if inhaled" [@ukhsa2024]. @sec:pro-halogens says why. So neither *acid* nor *base*, and neither *weak* nor *strong*, tells you what is safe. Read the label, all its warnings, and how much is in a litre.
 :::
 
 ::: misconception mis:pro-count-the-h (More H in the formula is not more acid)

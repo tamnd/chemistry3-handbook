@@ -40,7 +40,11 @@ The pull fades fast with distance. Take propanoic acid, $\ce{CH3CH2COOH}$, with 
 
 So far one rule did all the work: the better the charge sits, the stronger the acid. Try it on the four acids $\ce{HF}$, $\ce{HCl}$, $\ce{HBr}$ and $\ce{HI}$. Fluorine is the most electronegative element of all. It should hold the charge best, and $\ce{HF}$ should be the strongest of the four.
 
-It is the weakest. Hydrofluoric acid has $\mathrm{p}K_\mathrm{a}$ 3.16, a weak acid like the one in vinegar, and the other three are strong. @fig:pro-down-the-halogens has the numbers.
+It is the weakest. Hydrofluoric acid has $\mathrm{p}K_\mathrm{a}$ 3.16, so it is a weak acid, and the other three are strong.
+
+**Weak does not mean harmless.** The word says only that a part of the molecules gives its proton. Hydrofluoric acid goes through the skin and takes calcium out of the blood, and the pain can come hours late [@ukhsa2024]. The burn can be small and still kill: one person died after pure hydrogen fluoride had touched 2.5 percent of the skin [@pubchem2026]. Only trained people work with it. In some countries a rust remover for the home may contain it [@ukhsa2024]. Such a bottle stays in the shop.
+
+@fig:pro-down-the-halogens has the numbers of the four acids.
 
 ::: figure fig:pro-down-the-halogens {fig=p2-08-down-the-halogens width=1}
 Four acids. (a) The energy that breaks the bond into two atoms. (b) The Gibbs energy that is released when the acid, as a gas, goes into water and gives its proton there. Computed from a table of CODATA [@cox1989], at 25 °C and 1 bar.

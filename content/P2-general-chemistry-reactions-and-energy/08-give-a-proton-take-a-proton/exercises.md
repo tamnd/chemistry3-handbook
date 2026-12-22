@@ -82,7 +82,7 @@ At which concentration is exactly half of a weak acid split? Show that it is $c 
 :::
 
 ::: exercise exr:pro-same-ph-three-acids {level=2 kind=computation}
-You want a solution with pH 3.00. How much acid must be in a litre, if you take hydrochloric acid, hydrogen fluoride, or ethanoic acid? Now try it with ammonium chloride. What does the answer tell you?
+This is a sum on paper. A solution has pH 3.00. How much acid is in a litre, if the acid is hydrochloric acid, methanoic acid ($\mathrm{p}K_\mathrm{a}$ 3.74), or ethanoic acid? Now try it with ammonium chloride. What does the answer tell you?
 :::
 
 ::: exercise exr:pro-aspirin {level=2 kind=context}

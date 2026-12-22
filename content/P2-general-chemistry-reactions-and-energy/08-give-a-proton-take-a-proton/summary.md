@@ -11,7 +11,7 @@ Vinegar in three views. The box is not to scale: in vinegar there are 218 whole 
 - *Acid and base.* An acid gives a proton and a base takes it. What is left of the acid is its conjugate base. No proton leaves without a partner that takes it (@mod:pro-bronsted).
 - *Water.* It plays both parts. In each solution the product of oxonium and hydroxide has one value, $1.0\times10^{-14}$ at 25 °C. Neither of the two is ever zero.
 - *pH.* It counts powers of ten. One step down is ten times as much oxonium, and 0.3 of a step is twice as much. Neutral means that the two ions are equal, and this is at pH 7 only at 25 °C.
-- *Strong and concentrated.* Strong says which part of the acid is split. Concentrated says how much acid there is. The pH depends on both, so it tells you neither.
+- *Strong and concentrated.* Strong says which part of the acid is split. Concentrated says how much acid there is. The pH depends on both, so it tells you neither. None of this says whether an acid is safe to touch (@sec:pro-halogens).
 - *The weak acid.* The plus charge equals the minus charge. This one balance has one positive solution, and you can find it by halving.
 - *The short formula.* It is always too high in $h$, and its error is about $\frac{1}{2}\sqrt{K_\mathrm{a}/c}$. With $c$ over a hundred times $K_\mathrm{a}$ it is good to 5 percent, as long as the water adds nothing.
 - *Dilution.* More water splits more of a weak acid. So its pH climbs only half a step for each factor of ten.
