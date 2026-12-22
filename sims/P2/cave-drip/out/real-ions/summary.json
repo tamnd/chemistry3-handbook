@@ -1,0 +1,12 @@
+{
+  "above_bar": 0.00042,
+  "below_bar": 0.01,
+  "celsius": 25,
+  "command": "go run ./P2/cave-drip -activity -out DIR",
+  "pK1": 6.352,
+  "pK2": 10.329,
+  "pKH_bar": 1.474,
+  "pKsp": 8.48,
+  "pKw": 14,
+  "stone_mg_per_L": 108.19
+}
