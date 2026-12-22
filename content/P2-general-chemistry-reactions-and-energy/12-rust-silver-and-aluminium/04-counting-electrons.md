@@ -2,7 +2,7 @@
 title: Counting electrons
 ---
 
-Hang a spoon and a sheet of silver into a solution with silver ions and join them to a battery, the spoon to the minus side. After an hour the spoon has a coat of silver, as in @fig:cor-plating-section. How much? You could take it out and weigh it. We want to know it before.
+In a workshop a spoon and a sheet of silver hang in a solution with silver ions. They are joined to a battery, the spoon to the minus side. After an hour the spoon has a coat of silver, as in @fig:cor-plating-section. How much? The silversmith could take it out and weigh it. We want to know it before.
 
 ::: figure fig:cor-plating-section {fig=p2-12-plating-section width=0.85}
 A spoon gets its coat. Silver leaves the sheet at the anode and lands on the spoon at the cathode, so the solution keeps its silver. The coat is drawn far too thick.

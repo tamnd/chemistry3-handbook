@@ -2,7 +2,7 @@
 title: Uphill
 ---
 
-Take the cell of zinc and copper from Chapter 11. It gives 1.10 V, and the electrons run from the zinc to the copper. Now take the lamp out of the wire and put a battery in its place, the wrong way round: the minus side of the battery looks at the zinc. The battery pushes electrons toward the zinc, and the cell pushes them away from it. Who wins?
+Think of the cell of zinc and copper from Chapter 11. It gives 1.10 V, and the electrons run from the zinc to the copper. Now a teacher takes the lamp out of the wire and puts another source in its place, the wrong way round. (Never do this with batteries at home. They can leak or burst.) The minus side of this battery looks at the zinc. The battery pushes electrons toward the zinc, and the cell pushes them away from it. Who wins?
 
 The one with the higher voltage. If the battery has 0.8 V, the electrons still go to the copper, only slower. At 1.10 V nothing moves. Above 1.10 V everything in @fig:cor-cell-and-reverse turns round.
 

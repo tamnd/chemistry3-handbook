@@ -6,7 +6,7 @@ A gas flame on the stove heats a pot of water in a few minutes. Where does the h
 
 In the last section you walked out of a valley with two atoms in your hands. You know what the way out does. It goes up, all of it, and somebody has to pay. A thing that costs energy cannot heat a pot. So where does the heat come from?
 
-@fig:bon-stick-in-the-mud lets you check the first half with your own hands. Take two magnets that hold each other and pull them apart. Your arms do the work, and the magnets give you nothing. Now let them go. They fly together with a click, and the click is the energy that comes out.
+@fig:bon-stick-in-the-mud lets you check the first half with your own hands. Take two magnets from the door of a fridge that hold each other, and pull them apart. Your arms do the work, and the magnets give you nothing. Now let them go. They fly together with a click, and the click is the energy that comes out.
 
 ::: figure fig:bon-stick-in-the-mud {fig=p1-09-stick-in-the-mud width=1}
 Two magnets as a model of a bond. To part them, the hands do work. When they come together, energy comes out as motion, sound and heat. The model shows who pays. It does not show why atoms hold each other.

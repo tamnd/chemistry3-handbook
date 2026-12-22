@@ -6,7 +6,7 @@ title: How Fast?
 Two clear liquids and a stopwatch. The glass is still clear after 116 seconds, and two seconds later it is dark blue. A drawing, not a photograph. The time is that of one run in 2019, where the stopwatch stopped at 117 s [@kerr2019, Table 1].
 :::
 
-Two glasses stand on a table. One holds vitamin C and a little iodine in water. The other holds starch in water and hydrogen peroxide from the pharmacy. Neither has a colour. You pour one into the other, as in @fig:fas-opening, and you start a stopwatch.
+Two glasses stand on a table. One holds vitamin C and a little iodine in water. The other holds starch in water and hydrogen peroxide from the pharmacy. Neither has a colour. Somebody pours one into the other, as in @fig:fas-opening, and starts a stopwatch.
 
 Nothing happens. After a minute there is still nothing, and you begin to think that you made a mistake. Then the whole glass turns dark blue, from one second to the next.
 

@@ -28,7 +28,7 @@ Add the first one to two of the second, and all the $\ce{OH-}$ disappears from t
 
 ## One loose end
 
-In @sec:ele-coins we said that $\ce{H+}$ takes the electrons at the copper face of the wet coins. The size of the voltage fits, but we guessed two concentrations to get it. One fit with two guesses is weak evidence. A better test changes the acid. If $\ce{H+}$ sets the voltage, each unit of pH must move it by 59 mV, and salt water without vinegar must give about 0.2 V less. If oxygen or a trace of dissolved copper has a part in it, the numbers will not follow this rule. You can find out in your kitchen.
+In @sec:ele-coins we said that $\ce{H+}$ takes the electrons at the copper face of the wet coins. The size of the voltage fits, but we guessed two concentrations to get it. One fit with two guesses is weak evidence. A better test changes the acid. If $\ce{H+}$ sets the voltage, each unit of pH must move it by 59 mV, and salt water without vinegar must give about 0.2 V less. If oxygen or a trace of dissolved copper has a part in it, the numbers will not follow this rule. That test would decide it.
 
 ## Where it goes
 
@@ -44,4 +44,4 @@ Chapter 12 turns this chapter around twice. First it finds a cell that nobody bu
 2. An electric car has no exhaust. Follow one electron from the charger at home back to where it got its energy. When is the car clean?
 3. A shop sells batteries that cost twice as much and last "up to 50 percent longer". Which measurement would you ask for, and at which current?
 
-And one thing to show a friend: put a coin of copper and a piece of zinc into half a lemon, with a voltmeter between them. Ask which of the three things is the battery. Do not eat the lemon after it.
+And one thing to ask a friend. A coin of copper and a piece of zinc stand in half a lemon, with a voltmeter between them. Which of the three things is the battery?

@@ -2,7 +2,7 @@
 title: The fall, counted in joules
 ---
 
-Stir zinc powder into blue copper sulfate, and the beaker gets hot. Each mole of zinc gives out 218.7 kJ, and all of it ends as warmth in the room. Now let the same zinc react in a cell that drives a small motor, as on the right of @fig:ele-work-and-heat. Zinc goes into the water and copper comes out, as before. But the beakers stay almost at room temperature, and a weight goes up. How high can a mole of zinc lift it?
+When a teacher stirs zinc powder into blue copper sulfate, the beaker gets hot. Each mole of zinc gives out 218.7 kJ, and all of it ends as warmth in the room. Now let the same zinc react in a cell that drives a small motor, as on the right of @fig:ele-work-and-heat. Zinc goes into the water and copper comes out, as before. But the beakers stay almost at room temperature, and a weight goes up. How high can a mole of zinc lift it?
 
 ::: figure fig:ele-work-and-heat {fig=p2-11-work-and-heat width=1}
 One mole of zinc, two ways. In the beaker all 218.7 kJ become heat. A perfect cell would turn 212.5 kJ into work, and only the small dark part of the bar would warm the room.

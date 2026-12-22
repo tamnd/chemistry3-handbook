@@ -25,7 +25,7 @@ It is easy to do so, because the arrow looks like a thing that moves. Three ques
 
 ## How fast? {#sec:eqp-how-fast}
 
-There is no clock in an equation. Do the glass of the opening again, with the same masses, and change what the equation does not mention. Take warm water, or water with ice in it. Use fine powder, or one hard lump. You would see something like @fig:eqp-same-end: one glass is calm after a minute, and another still hisses after five.
+There is no clock in an equation. Think of the open glass of the first page again, with the same masses, and change what the equation does not mention. The water could be warm, or have ice in it. The powder could be fine, or one hard lump. You would see something like @fig:eqp-same-end: one glass is calm after a minute, and another still hisses after five.
 
 ::: figure fig:eqp-same-end {fig=p2-01-same-end width=1}
 The same masses in three glasses with three speeds. The curves come from the small model of this chapter with three chosen speeds, and not from a measurement.

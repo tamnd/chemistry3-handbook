@@ -10,7 +10,7 @@ Nobody has the last word on these. Say what you think, then try to defend the ot
 2. A lime kiln makes $\ce{CaO}$, and it makes $\ce{CO2}$. The equation gives both the same rank. Who decides which of the two is the product and which one is the waste?
 3. Suppose that the mass always stayed the same, but iron could turn into copper now and then. Which parts of this chapter would survive?
 
-And show a friend the glass on the kitchen scale. Read out the three answers from the first page of the chapter, and let your friend choose one before the powders fall in. Keep your own answer to yourself. Then ask: "What would you do to find out?" Use a wide open glass and safety glasses, as in @lab:eqp-lost-mass.
+And show a friend the glass on the kitchen scale. Do it as in @lab:eqp-lost-mass, with its amounts and a wide open cup, and both of you wear safety glasses. Nobody drinks it, and it goes down the sink with water. Read out the three answers from the first page of the chapter, and let your friend choose one before the powders fall in. Keep your own answer to yourself. Then ask: "What would you do to find out?"
 
 ## The man who kept the books {#sec:eqp-lavoisier}
 

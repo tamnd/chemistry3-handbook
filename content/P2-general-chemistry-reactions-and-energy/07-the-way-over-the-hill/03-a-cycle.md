@@ -2,12 +2,12 @@
 title: A cycle
 ---
 
-Take potassium iodide in place of yeast. It is a white salt, and it dissolves in peroxide without a colour. The liquid starts to fizz, and it goes on for an hour. Often it turns pale yellow. When the gas has stopped, all the iodide is still in the glass, apart from that trace of yellow.
+In a school laboratory a teacher takes potassium iodide in place of yeast. It is a white salt, and it dissolves in peroxide without a colour. The liquid starts to fizz, and it goes on for an hour. Often it turns pale yellow. When the gas has stopped, all the iodide is still in the glass, apart from that trace of yellow.
 
 This looks like a riddle. If the iodide touches nothing, how can it change anything? If it does react, why is it still there? Before we solve it, let us count.
 
 ::: example ex:cat-turns (How often is each ion needed?)
-Put 0.50 g of potassium iodide (166.0 g in 1 mol) into 100 g of 3 percent peroxide. The iodide is
+The teacher puts 0.50 g of potassium iodide (166.0 g in 1 mol) into 100 g of 3 percent peroxide. The iodide is
 $$ \qty{0.50}{g} / \qty{166.0}{g/mol} = \qty{3.0e-3}{mol}, $$
 and the peroxide is 0.0882 mol (@ex:cat-heat-same). For each iodide ion there are
 $$ \qty{0.0882}{mol} / \qty{3.0e-3}{mol} = \qty{29}{} $$

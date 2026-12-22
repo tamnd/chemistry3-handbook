@@ -2,7 +2,7 @@
 title: What is in the glass
 ---
 
-You cannot see what is in sea water, but you can taste it. How much salt do you taste? A glass of 250 mL holds 256 g of sea water, because a litre weighs 1.025 kg. In one kilogram there are 35.2 g of salt [@ioc2010], so
+You cannot see what is in sea water. Everybody who has swum in the sea knows that it is salty. How much salt is that? A glass of 250 mL holds 256 g of sea water, because a litre weighs 1.025 kg. In one kilogram there are 35.2 g of salt [@ioc2010], so
 $$ m = 0.256 \times 35.2 = 9.0\ \text{g}. $$
 That is a teaspoon and a half. Let the glass stand in the sun until it is dry, and this is what lies on the bottom. @fig:sea-salt-in-a-glass sorts it.
 
