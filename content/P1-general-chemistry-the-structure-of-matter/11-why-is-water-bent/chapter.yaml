@@ -2,4 +2,5 @@ title: Why Is Water Bent?
 budget: 32
 concepts: [electron-domain, electron-pair-repulsion]
 figures: [p1-11-opening, p1-11-flat-paper-lies, p1-11-not-two-forms, p1-11-what-counts-as-a-group, p1-11-points-on-a-sphere, p1-11-five-arrangements, p1-11-tetrahedron-in-a-cube, p1-11-tetrahedron-four-ways, p1-11-two-kinds-of-places, p1-11-one-centre-at-a-time]
+sims: [electron-pairs]
 sources: [nistgeometry2022, vanthoff1891]
