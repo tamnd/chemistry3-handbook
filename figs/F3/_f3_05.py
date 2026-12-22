@@ -9,6 +9,7 @@ import csv
 import math
 from math import sqrt
 from pathlib import Path
+from random import Random
 
 from chb.figlib import tint
 
@@ -105,3 +106,74 @@ def between(c, f, ys, x0, x1, width=0.6):
     """Light helper lines at the given heights of the frame f."""
     for y in ys:
         c.segment(f(x0, y), f(x1, y), color="light", width=width)
+
+
+# The second half of the chapter: an afternoon with the budget. The displays are simulated with fixed starts.
+COINS, COINS_SHOWN = 75.21, 76.3                       # ten coins of one euro (Section 3.6), and the display of a scale with the factor 1.015
+FACTOR = COINS_SHOWN / COINS
+assert f"{FACTOR:.4f} {round(1.015 * COINS, 1)}" == "1.0145 76.3"
+COIN_LINE = 100 * sqrt(10 * 0.033 ** 2 + 2 * 0.1 ** 2 / 12) / COINS
+AFTER = {**BUDGET, "scale": COIN_LINE}
+assert f"{COIN_LINE:.2f} {total(AFTER.values()):.2f} {DENSITY / FACTOR:.3f}" == "0.15 2.36 1.001"
+assert f"{total(AFTER.values()) * DENSITY / FACTOR / 100:.3f}" == "0.024"
+_TEN = 2 * DISPLAY                                     # ten fills in one cup, one of each syringe
+CHANGES = (("temperature to 0.3 °C", 5, {**BUDGET, "temperature": 0.003}, "2.62"),
+           ("20 fills", 15, {**BUDGET, "hand": BUDGET["hand"] / 2, "steps": BUDGET["steps"] / 4}, "2.59"),
+           ("ten coins", 10, AFTER, "2.36"),
+           ("better balance", 60, {**BUDGET, "scale": BUDGET["scale"] / 10}, "2.35"),
+           ("ten syringes", 60, {**BUDGET, "marks": BUDGET["marks"] / sqrt(10), "hand": 100 * 0.097 * sqrt(10) / _TEN,
+                                 "steps": BUDGET["steps"] / 2}, "1.40"))
+for _n, _, _b, _t in CHANGES:
+    assert f"{total(_b.values()):.2f}" == _t, _n
+
+_g = Random(1)
+SALT_TRUE = 1.02827 + (50 / 58.44 / 0.95 - 0.75) / 0.25 * (1.03783 - 1.02827)      # Pitzer 1984, Table A-15, 20 °C
+SALT_SHOWN = round(1.015 * sum(9.97 * SALT_TRUE / WATER[20] + _g.gauss(0, 0.10) for _ in range(5)), 1)
+ONE_CUP = total((BUDGET["hand"], BUDGET["steps"]))
+RATIO_LINE = sqrt(2) * ONE_CUP
+SALT = SALT_SHOWN / DISPLAY * WATER[20]
+assert f"{SALT_TRUE:.4f} {SALT_SHOWN} {ONE_CUP:.2f} {RATIO_LINE:.2f} {SALT:.3f} {SALT * RATIO_LINE / 100:.3f}" == "1.0340 52.5 0.44 0.62 1.034 0.006"
+
+# The jug of the home lab: ±10 mL and ±1 mm in a width of 10 cm, 500 mL.
+MILLIMETRE = math.pi * 25 * 0.1
+JUG = {"mark": 2 / sqrt(3), "eye": 100 * MILLIMETRE / 500 / sqrt(3), "scale": 2 / sqrt(3), "steps": 100 * sqrt(2 / 12) / 497,
+       "temperature": BUDGET["temperature"]}
+assert [f"{u:.2f}" for u in JUG.values()] == ["1.15", "0.91", "1.15", "0.08", "0.04"] and f"{MILLIMETRE:.1f}" == "7.9"
+CHANGING = total((JUG["eye"], JUG["steps"]))
+STAYING = total((JUG["mark"], JUG["scale"], JUG["temperature"]))
+JUG_TEN = total((CHANGING / sqrt(10), STAYING))
+assert f"{total(JUG.values()):.2f} {JUG_TEN:.2f} {CHANGING:.2f} {5 * CHANGING:.1f}" == "1.87 1.66 0.91 4.6"
+_g = Random(1)
+JUG_WATER = [round(1.015 * (496 + _g.gauss(0, 4.2)) * 0.9982 / 1.00105) for _ in range(10)]
+JUG_SALT = [round(1.015 * (496 + _g.gauss(0, 4.2)) * 1.0340 / 1.00105) for _ in range(5)]
+assert JUG_WATER == [507, 508, 502, 499, 497, 502, 498, 496, 503, 503] and JUG_SALT == [522, 516, 520, 520, 513]
+MEAN_WATER, MEAN_SALT = sum(JUG_WATER) / 10, sum(JUG_SALT) / 5
+RHO_WATER, RHO_SALT = MEAN_WATER / 500 * AIR, MEAN_SALT / 500 * AIR
+RHO_RATIO = MEAN_SALT / MEAN_WATER * WATER[20]
+U_RATIO = CHANGING * sqrt(1 / 10 + 1 / 5)
+assert f"{MEAN_WATER:.1f} {MEAN_SALT:.1f} {RHO_WATER:.3f} {RHO_SALT:.3f} {RHO_RATIO:.3f} {U_RATIO:.2f}" == "501.5 518.2 1.004 1.037 1.031 0.50"
+JUG_SALT_ALONE = total((CHANGING / sqrt(5), STAYING))
+assert f"{JUG_TEN * RHO_WATER / 100:.3f} {JUG_SALT_ALONE * RHO_SALT / 100:.3f} {U_RATIO * RHO_RATIO / 100:.3f}" == "0.017 0.017 0.005"
+
+
+def bar(c, x, y, long, h, colour, full=False):
+    """A horizontal bar from x to x + long around the height y."""
+    c.polygon([(x, y - h / 2), (x + long, y - h / 2), (x + long, y + h / 2), (x, y + h / 2)], color=colour, width=0.8,
+              fill=colour if full else tint(colour, 0.65))
+
+
+def across(c, f, lo, hi, ticks, form, name, y=0.0, dy=0.12, down=0.45, below=1.05):
+    """A horizontal axis at the height y of the frame f, with ticks and a name, drawn by hand."""
+    c.segment(f(lo, y), f(hi, y), width=0.7)
+    for t in ticks:
+        c.segment(f(t, y), f(t, y - dy), width=0.6)
+        c.text(f(t, y - down), form.format(t).replace("-", "−"), size="footnotesize", pos="center")
+    c.text(f((lo + hi) / 2, y - below), name, pos="center")
+
+
+def held(c, f, x, u, y, colour, cap=0.1, r=2.8, width=1.5):
+    """A result x with the range ±u at the height y of the frame f."""
+    c.segment(f(x - u, y), f(x + u, y), color=colour, width=width)
+    for s in (-1, 1):
+        c.segment(f(x + s * u, y - cap), f(x + s * u, y + cap), color=colour, width=width)
+    c.point(f(x, y), color=colour, r=r)
