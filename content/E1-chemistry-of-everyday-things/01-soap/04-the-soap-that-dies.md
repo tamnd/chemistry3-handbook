@@ -32,7 +32,7 @@ A calcium ion has two plus charges, and a soap ion has one minus. So one calcium
 One calcium ion and two soap ions. Before: three ions, each held by water. After: a piece with no charge, and water has little left to hold.
 :::
 
-::: law law:soa-two-for-one (Two for one) {evidence=lab:soa-my-water lean="none: a count from the formula of the solid; the evidence is the ring in the bath and the lab"}
+::: law law:soa-two-for-one (Two for one) {evidence=lab:soa-shakes lean="none: a count from the formula of the solid; the evidence is the ring in the bath and the lab"}
 In hard water each calcium ion takes two soap ions with it into a solid that does not dissolve:
 $$ \ce{Ca^2+(aq) + 2 C17H35COO-(aq) -> Ca(C17H35COO)2(s)}. $$ {#eq:soa-scum}
 Magnesium ions do the same.

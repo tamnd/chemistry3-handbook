@@ -27,7 +27,7 @@ One molecule in four places: at the surface of water, in a ball, round a drop of
 | $\ce{Ca^2+ + CO3^2- -> CaCO3(s)}$ | @eq:soa-soda | the washing soda comes before the soap |
 | $\ce{C57H110O6 + 3 NaOH -> C3H8O3 + 3 C17H35COONa}$ | @eq:soa-saponification | a fat with three tails of 18 carbon atoms, in a factory |
 
-The first line is a law of counting, and you can test it with your own water. The second is this law in grams. The picture of the ball is a model, and @exr:soa-no-hole shows how far a round ball can go.
+The first line is a law of counting, and you can test it with your own water (@lab:soa-shakes). The second is this law in grams. The picture of the ball is a model, and @exr:soa-no-hole shows how far a round ball can go.
 
 ## Symbols
 

@@ -39,4 +39,4 @@ The answers are half a gram; 80,000 nanometres; the first one, nearly ten times.
 
 On a table stand three closed jars, each half full. One holds rain water, one holds tap water from a town with hard water, and one holds the same tap water with a spoon of washing soda in it. Each jar gets the same small portion of soap, and then ten shakes. Then the next portion, and ten more shakes, until a foam stays.
 
-Which jar needs the most soap? Which needs the least? And where does the third jar stand: near the first, near the second, or between them? Write down an order and a reason. @sec:the-soap-that-dies settles it.
+Which jar needs the most soap? Which needs the least? And where does the third jar stand: near the first, near the second, or between them? Write down an order and a reason. @sec:the-soap-that-dies settles it, and in @lab:soa-shakes you can do it yourself.
