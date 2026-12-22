@@ -17,7 +17,7 @@ $$ \ce{H2 + I2 <=> 2HI}. $$
 Max Bodenstein measured both directions in the 1890s. At 700 K his rate constants are, in our units, $k_\mathrm{f} = 0.0321$ L/(mol s) for the way to $\ce{HI}$ and $k_\mathrm{r} = 0.000579$ L/(mol s) for the way back [@hinshelwood1929]. At equilibrium the two rates are equal, so
 $$ k_\mathrm{f}[\ce{H2}][\ce{I2}] = k_\mathrm{r}[\ce{HI}]^2, \qquad K = \frac{[\ce{HI}]^2}{[\ce{H2}][\ce{I2}]} = \frac{k_\mathrm{f}}{k_\mathrm{r}} = \frac{0.0321}{0.000579} = 55. $$ {#eq:cat-k-ratio}
 
-With equal amounts of hydrogen and iodine at the start this means that 79 percent of the iodine ends up in $\ce{HI}$. It does not matter from which side you come. Fill the bulb with nothing but $\ce{HI}$, and it falls apart until the same 79 percent are left. @fig:cat-both-sides shows both roads to the one end. In (b) both rate constants are ten times as large. The curves are steeper, and they meet at the same height.
+With equal amounts of hydrogen and iodine at the start this means that 79 percent of the iodine ends up in $\ce{HI}$. It does not matter from which side you come. If the bulb holds nothing but $\ce{HI}$ at the start, the $\ce{HI}$ falls apart until the same 79 percent are left. @fig:cat-both-sides shows both roads to the one end. In (b) both rate constants are ten times as large. The curves are steeper, and they meet at the same height.
 
 ::: figure fig:cat-both-sides {fig=p2-07-both-sides width=1}
 The bulb at 700 K, filled from either side: 0.0100 mol/L each of hydrogen and iodine, or 0.0200 mol/L of $\ce{HI}$. Computed from the rate constants of Bodenstein. From hydrogen and iodine, nine tenths of the way take 152 min in (a) and 15 min in (b).
