@@ -35,3 +35,11 @@ title: Solutions
 4. She has one octane in each happening, so her $\xi$ is 8.754 mol, twice ours. Each happening gives 8 $\ce{CO2}$ and not 16. The mass is the same 3.08 kg.
 5. Yes. Then the reaction has run from right to left, and each such happening counts $-1$. Products are used up and reactants form. Whether a reaction does this is a question for Chapter 5.
 :::
+
+::: answer chk:what-it-does-not-promise
+1. How fast. The match in the box can burn, and it does so too slowly to see. The rub on the box makes a small spot hot, and there the reaction is fast. Chapter 6 says why heat does this.
+2. Only (b) and (d). Statement (a) is about how far and how fast, and a mixture of the two gases can stay as it is. Statement (c) is about the way.
+3. The equation gives the loss at the end, and she looked after one minute. Wait until the reading stands still, then stir and wait again. If it stops well below 5.2 g, look for another reason: powder at the bottom, gas that stays in the water, a wrong mass at the start.
+4. $0.1 - 0.0013 = 0.0987$ mol of whole acid, and 0.0013 mol of $\ce{H+}$. There are also 0.0013 mol of $\ce{CH3COO-}$.
+5. $\ce{2H2O2 -> 2H2O + O2}$. The iodide ion goes in and comes back, and $\ce{IO-}$ forms and is used up. Neither of them shows. A particle that helps and comes back is the subject of Chapter 7.
+:::
