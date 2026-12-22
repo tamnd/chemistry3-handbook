@@ -37,7 +37,7 @@ jobs:
           cat > /tmp/parts.py <<'EOF'
           # wall time of each function that run_checks calls, by name
           import sys, time, types, collections
-          from chb import check, model, __main__
+          from chb import check, __main__
           T, N, stack = collections.Counter(), collections.Counter(), []
           def timed(name, f):
               def g(*a, **k):
@@ -63,6 +63,14 @@ jobs:
           B.collect = timed("Book.collect", B.collect)
           B.markdown = timed("Book.markdown", B.markdown)
           t = time.perf_counter()
+          b = B("."); print(f"load {time.perf_counter() - t:.1f} s", file=sys.stderr); t = time.perf_counter()
+          b.collect(); print(f"collect {time.perf_counter() - t:.1f} s", file=sys.stderr); t = time.perf_counter()
+          for v in b.volumes:
+              u = time.perf_counter(); b.markdown(v); print(f"markdown {v.code} {time.perf_counter() - u:.1f} s", file=sys.stderr)
+          t = time.perf_counter()
+          b = B(".", "vi"); print(f"load vi {time.perf_counter() - t:.1f} s", file=sys.stderr); t = time.perf_counter()
+          b.collect(); print(f"collect vi {time.perf_counter() - t:.1f} s", file=sys.stderr)
+          T.clear(); N.clear(); t = time.perf_counter()
           sys.argv = ["chb", "check"]
           try:
               rc = __main__.main(["check"])
