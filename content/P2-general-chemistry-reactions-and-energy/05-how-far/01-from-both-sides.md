@@ -58,7 +58,7 @@ This is the state that the chapter is about.
 A closed mixture at one temperature is in **chemical equilibrium** when the forward and the backward reaction run at the same rate. The amounts then stay constant, and one reaches the same mixture from both sides.
 :::
 
-The word [equilibrium]{.idx} means a balance. Do not think of a pair of scales that hangs still. Think of a town where each day as many people move in as move out.
+The word [equilibrium]{.idx} means a balance, and because both reactions go on, one also says [dynamic equilibrium]{.idx}. Do not think of a pair of scales that hangs still. Think of a town where each day as many people move in as move out.
 
 ## Where the two rates meet {#sec:far-rates-meet}
 

@@ -163,3 +163,136 @@ def bath(c, x0, y0, x1, y1, level, colour=WATER, k=0.85):
     c.path([(x0, level), (x0, y0), (x1, y0), (x1, level)], closed=True, color=None, fill=tint(colour, k), layer=BACK)
     c.path([(x0 - 0.12, y1), (x0, y1 - 0.12), (x0, y0), (x1, y0), (x1, y1 - 0.12), (x1 + 0.12, y1)], width=1.0)
     c.segment((x0, level), (x1, level), color=colour, width=0.7)
+
+# ----------------------------------------------------------------- hydrogen iodide at 700 K, K = 55 of Chapter 7 (hinshelwood1929)
+K_HI = 55
+ch.conserved({"H2": 1, "I2": 1}, {"HI": 2})
+
+
+def q_hi(x, h=1.0, i=1.0, hi=0.0):
+    """The quotient of H2 + I2 <=> 2 HI at the extent x, from h, i and hi moles."""
+    return (hi + 2 * x) ** 2 / ((h - x) * (i - x))
+
+
+def halve(q, k, low, high, steps):
+    """The middles and the quotients of the halving method, for a quotient that grows from low to high."""
+    out = []
+    for _ in range(steps):
+        x = (low + high) / 2
+        out.append((x, q(x)))
+        low, high = (x, high) if q(x) < k else (low, x)
+    return out
+
+
+X_EVEN = math.sqrt(K_HI) / (2 + math.sqrt(K_HI))       # 1 mol H2 and 1 mol I2
+assert abs(q_hi(X_EVEN) - K_HI) < 1e-9 and f"{X_EVEN:.3f} {2 * X_EVEN:.2f}" == "0.788 1.58"
+X_BACK = halve(lambda x: q_hi(x, 0, 0, 2), K_HI, -1, 0, 60)[-1][0]               # 2 mol HI and nothing else
+assert abs(2 + 2 * X_BACK - 2 * X_EVEN) < 1e-9 and f"{X_BACK:.3f}" == "-0.212"
+_d = math.sqrt(165 ** 2 - 4 * 51 * 110)                # 4 x^2 = 55 (1 - x)(2 - x), that is 51 x^2 - 165 x + 110 = 0
+X_ODD = (165 - _d) / 102                               # 1 mol H2 and 2 mol I2
+assert f"{_d:.2f} {X_ODD:.3f} {(165 + _d) / 102:.2f}" == "69.17 0.939 2.30" and abs(q_hi(X_ODD, 1, 2) - K_HI) < 1e-9
+STEPS = halve(lambda x: q_hi(x, 1, 2), K_HI, 0, 1, 12)
+assert [f"{x:.4f} {q:.1f}" for x, q in STEPS[:6]] == ["0.5000 1.3", "0.7500 7.2", "0.8750 21.8", "0.9375 52.9", "0.9688 116.5", "0.9531 74.0"]
+assert abs(STEPS[-1][0] - X_ODD) < 2 ** -12
+
+# --------------------------------------------------------------------------------------------- the part that is split
+assert [f"{alpha(K_SPLIT, p):.3f}" for p in (0.1, 0.5, 1, 5, 10)] == ["0.520", "0.262", "0.189", "0.086", "0.061"]
+assert all(abs(alpha(0.88, p) - a) < 0.012 for p, a in NATANSON)
+ACID = ((1, "CH3COO-(aq)"), (1, "H+(aq)"), (-1, "CH3COOH(aq)"))
+
+# --------------------------------------------------------------------------------- the constant from the Gibbs energies
+RT = R * T0 / 1000                                     # kJ/mol at 25 °C
+assert f"{RT:.3f} {RT * math.log(10):.1f} {math.exp(1 / RT):.1f}" == "2.479 5.7 1.5"
+IODIDE = ((2, "HI(g)"), (-1, "I2(g)"), (-1, "H2(g)"))
+SHIFT = ((1, "CO2(g)"), (1, "H2(g)"), (-1, "CO(g)"), (-1, "H2O(g)"))
+AMMONIA = ((2, "NH3(g)"), (-1, "N2(g)"), (-3, "H2(g)"))
+MORE_O = ((2, "NO2(g)"), (-2, "NO(g)"), (-1, "O2(g)"))
+VAPOUR = ((1, "H2O(g)"), (-1, "H2O(l)"))
+OZONE = ((2, "O3(g)"), (-3, "O2(g)"))
+IONS = ((1, "H+(aq)"), (1, "OH-(aq)"), (-1, "H2O(l)"))
+LIME = ((1, "CaO(cr)"), (1, "CO2(g)"), (-1, "CaCO3(cr, \\text{calcite})"))
+FLAME = ((2, "H2O(l)"), (-2, "H2(g)"), (-1, "O2(g)"))
+ch.conserved({"H2": 1, "CO2": 1}, {"CO": 1, "H2O": 1})
+ch.conserved({"NO": 2, "O2": 1}, {"NO2": 2})
+ch.conserved({"N2": 1, "H2": 3}, {"NH3": 2})
+ch.conserved({"O2": 3}, {"O3": 2})
+assert [f"{of('dfG', x):.2f}" for x in (IODIDE, SHIFT, MORE_O, VAPOUR)] == ["-15.93", "-28.62", "-70.52", "8.56"]
+assert [f"{constant(x):.1e}" for x in (IODIDE, SHIFT, MORE_O, OZONE, FLAME, ACID)] == [
+    "6.2e+02", "1.0e+05", "2.3e+12", "6.6e-58", "1.2e+83", "1.8e-05"]
+assert f"{constant(IODIDE):.0f} {constant(VAPOUR):.3f} {of('dfG', VAPOUR) + RT * math.log(0.016):.1f}" == "618 0.032 -1.7"
+assert f"{1 / (1 + math.sqrt(constant(SHIFT))):.3f}" == "0.003" and f"{math.sqrt(618) / (2 + math.sqrt(618)):.4f}" == "0.9255"
+
+
+def share(n):
+    """The sum of n ln(n / all) for amounts of gases: what the mixing at 1 bar does to G/RT."""
+    s = sum(n)
+    return sum(v * math.log(v / s) for v in n if v > 0)
+
+
+def valley(dg, start, change, x, p=1.0):
+    """G in kJ of the mixture at the extent x and the pressure p, compared with the unmixed start with each gas at 1 bar."""
+    n = [a + b * x for a, b in zip(start, change, strict=True)]
+    return dg * x + RT * (share(n) + sum(n) * math.log(p))
+
+
+BOTTOM = alpha(K_SPLIT, 1)
+assert f"{valley(4.73, (1, 0), (-1, 2), BOTTOM):.2f} {BOTTOM:.2f}" == "-0.95 0.19"
+assert min(range(1, 1000), key=lambda i: valley(4.73, (1, 0), (-1, 2), i / 1000)) == 189
+
+# ------------------------------------------------------------------------------------------ half the room for the brown gas
+def halved():
+    """The pressures of NO2 and N2O4 (bar) at rest, just after the volume is halved, and at rest again; K and T stay."""
+    a = alpha(K_SPLIT, 1)
+    one, two = 2 * a / (1 + a), (1 - a) / (1 + a)
+    all_pairs = 2 * (two + one / 2)
+    end = (-K_SPLIT / 2 + math.sqrt(K_SPLIT ** 2 / 4 + 4 * K_SPLIT * all_pairs)) / 2
+    return (one, two), (2 * one, 2 * two), (end, all_pairs - end / 2)
+
+
+REST, JUMP, AGAIN = halved()
+assert [f"{a:.3f} {b:.3f}" for a, b in (REST, JUMP, AGAIN)] == ["0.318 0.682", "0.636 1.364", "0.463 1.451"]
+assert f"{sum(AGAIN):.2f} {JUMP[0] ** 2 / JUMP[1]:.2f}" == "1.91 0.30" and abs(AGAIN[0] ** 2 / AGAIN[1] - K_SPLIT) < 1e-9
+# of 16 units N2O4: 3 split at rest (13 pairs, 6 single), 2 split again (14 pairs, 4 single)
+assert [round(16 * p / 2 / (p / 2 + q)) for p, q in (REST, AGAIN)] == [3, 2]
+
+# --------------------------------------------------------------------------------------------- the constant and the heat
+assert f"{constant(SPLIT, 323.15):.2f} {constant(SPLIT, 273.15):.3f} {constant(SPLIT, 373.15):.1f}" == "0.88 0.018 15.3"
+DEVILLE = ((26.7, 0.1996), (111.3, 0.9267))            # Deville and Troost, in vanthoff1896, pages 153 and 154: °C, part split at 1 atm
+POINTS = [(ZERO_C + t, 4 * a * a / (1 - a * a) * ATM) for t, a in DEVILLE] + [(ZERO_C + 49.7, 0.88)]
+assert [f"{k:.3g}" for _t, k in POINTS] == ["0.168", "24.6", "0.88"]
+_a, _b = POINTS[:2]
+assert f"{R * math.log(_b[1] / _a[1]) / (1 / _a[0] - 1 / _b[0]) / 1000:.1f}" == "56.5"
+assert f"{of('dfH', AMMONIA):.1f} {of('dfH', SHIFT):.1f}" == "-92.2 -41.2"
+
+# -------------------------------------------------------------------------------------------- ammonia (larson1923, 10 atm)
+LARSON = ((325, 0.0401), (350, 0.0266), (375, 0.0181), (400, 0.0129), (425, 0.00919), (450, 0.00659), (475, 0.00516), (500, 0.00381))
+_x = [1000 / (ZERO_C + t) for t, _k in LARSON]         # Table II: the root of K, for 1/2 N2 + 3/2 H2 <=> NH3, in 1/atm
+_y = [math.log(k) for _t, k in LARSON]
+_mx, _my = sum(_x) / 8, sum(_y) / 8
+SLOPE = sum((a - _mx) * (b - _my) for a, b in zip(_x, _y, strict=True)) / sum((a - _mx) ** 2 for a in _x)
+CUT = _my - SLOPE * _mx
+
+
+def root_k(t):
+    """The root of K of N2 + 3 H2 <=> 2 NH3 at t °C, from the straight line through the eight measured points."""
+    return math.exp(CUT + SLOPE * 1000 / (ZERO_C + t))
+
+
+assert max(abs(root_k(t) / k - 1) for t, k in LARSON) < 0.03
+assert f"{SLOPE:.3f} {CUT:.2f}" == "6.199 -13.57"
+SHAPE = math.sqrt(27 / 256)
+assert f"{SHAPE:.3f}" == "0.325"
+
+
+def part_ammonia(root, p):
+    """The part y of ammonia at rest, from one N2 to three H2 at the pressure p: y / (1 - y)^2 = 0.325 p root."""
+    c = SHAPE * p * root
+    return (2 * c + 1 - math.sqrt(4 * c + 1)) / (2 * c)
+
+
+for _p, _r in ((1, 0.0066), (200, 0.0066), (1, 762.0)):
+    _v = part_ammonia(_r, _p)
+    assert abs((_v * _p) ** 2 / ((1 - _v) * _p / 4 * (3 * (1 - _v) * _p / 4) ** 3) - _r ** 2) < 1e-6 * _r ** 2
+assert [f"{100 * part_ammonia(0.00659, p):.2g}" for p in (1, 100, 200)] == ["0.21", "15", "24"]
+assert [f"{constant(AMMONIA, t):.2g}" for t in (298.15, 400, 500, 723.15)] == ["5.8e+05", "45", "0.17", "0.00019"]
+assert f"{part_ammonia(math.sqrt(constant(AMMONIA)), 1):.2f}" == "0.94"

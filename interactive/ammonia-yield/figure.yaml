@@ -1,0 +1,52 @@
+# P2, chapter 5. The percent of ammonia at the end, for one part of nitrogen to three of hydrogen, as lines on a map. The constant
+# is the straight line through the eight values that Larson and Dodge measured at 10 atm from 325 to 500 °C: the logarithm of
+# its root is -13.57 + 6199/T. The gases are taken as ideal. The still picture is figs/P2/p2-05-ammonia-yield.py.
+inputs:
+  - key: t
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 300
+    max: 600
+    step: 5
+    start: 450
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: bar
+    min: 1
+    max: 300
+    step: 1
+    start: 1
+readout:
+  - key: y
+    label: {en: "Ammonia at the end", vi: "Amoniac lúc cuối"}
+    unit: "%"
+    digits: 1
+  - key: left
+    label: {en: "Nitrogen and hydrogen left", vi: "Nitơ và hiđro còn lại"}
+    unit: "%"
+    digits: 1
+say:
+  trace:
+    en: "Almost nothing. Press harder, or go to a lower temperature and wait longer."
+    vi: "Hầu như không có gì. Hãy tăng áp suất, hoặc hạ nhiệt độ và chờ lâu hơn."
+  some:
+    en: "A small part. A works takes it out and sends the other {left} percent round again."
+    vi: "Một phần nhỏ. Nhà máy lấy phần này ra và cho {left} phần trăm còn lại chạy thêm vòng nữa."
+  good:
+    en: "Between 30 and 50 percent of the gas. The next question is how fast a catalyst gets there."
+    vi: "Từ 30 đến 50 phần trăm lượng khí. Câu hỏi tiếp theo là chất xúc tác đạt tới đó nhanh đến đâu."
+  most:
+    en: "More than half of the gas. The first catalysts were too slow at such a low temperature."
+    vi: "Hơn một nửa lượng khí. Các chất xúc tác đầu tiên quá chậm ở nhiệt độ thấp như vậy."
+# From a second program, by bisection on the extent.
+checks:
+  - in: {t: 450, p: 1}
+    out: {y: 0.2183506275, left: 99.7816493725, say: trace}
+  - in: {t: 450, p: 200}
+    out: {y: 24.8023083150, left: 75.1976916850, say: some}
+  - in: {t: 500, p: 200}
+    out: {y: 17.2519703064, left: 82.7480296936, say: some}
+  - in: {t: 300, p: 300}
+    out: {y: 67.1049020416, left: 32.8950979584, say: most}
+  - in: {t: 350, p: 100}
+    out: {y: 35.7870338412, left: 64.2129661588, say: good}
