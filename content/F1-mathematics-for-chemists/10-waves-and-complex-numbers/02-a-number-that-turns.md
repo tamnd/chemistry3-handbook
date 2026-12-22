@@ -10,7 +10,7 @@ An arrow that turns, and its two shadows against the angle. The shadow on the le
 
 One shadow leaves you with two possible arrows. The second shadow, on the upright axis, decides. So a full account of a tone at one moment needs two numbers, the two shadows, or the arrow itself.
 
-The nuclei in the magnet turn in this way, and the instrument writes down both shadows. Each reading of the hum is a pair, and @sec:a-tone has shown you the first number of it. You know arrows as pairs of numbers from Chapter 8. But a turning arrow has a calculation of its own, which is much shorter than sines and cosines. It starts with a strange question.
+The nuclei in the magnet turn in this way, and the instrument writes down both shadows. How can one coil give two? The instrument compares the voltage with two steady tones of its own that are a quarter of a swing apart, and each comparison gives one shadow [@wikipediaiq2026]. Each reading of the hum is a pair, and @sec:a-tone has shown you the first number of it. You know arrows as pairs of numbers from Chapter 8. But a turning arrow has a calculation of its own, which is much shorter than sines and cosines. It starts with a strange question.
 
 ## Half of a half turn {#sec:wav-quarter-turn}
 

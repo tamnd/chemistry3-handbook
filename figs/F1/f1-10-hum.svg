@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.59pt" height="204.54pt" viewBox="0 0 376.59 204.54">
 <!-- figure f1-10-hum from figs/F1/f1-10-hum.py, function hum_figure; fig:wav-hum -->
-<metadata id="m3-figure">{"name": "f1-10-hum", "source": "figs/F1/f1-10-hum.py", "function": "hum_figure", "labels": ["fig:wav-hum"], "sha256": "24961fc0d02bcc765f893d13df8a776f7145b0fc30ede8e79f1b5729a5f39e47", "kind": "graph", "alt": "Two graphs of the signal against the time. The upper one is a dark band that starts at 5, gets thinner in even steps and has nearly vanished after three seconds. The lower one shows the first 20 ms as a fast curve that swells and shrinks about once in each millisecond."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-hum", "source": "figs/F1/f1-10-hum.py", "function": "hum_figure", "labels": ["fig:wav-hum"], "sha256": "c2bf3a68cd7fb39b12c12704d8b070e0050623e70a7bcc1321e1deb4653bd45b", "kind": "graph", "alt": "Two graphs of the signal against the time. The upper one looks like a string of dark beads. The first is 5 high, each one is lower than the one before, and nothing is left after three seconds. The lower one shows the first 20 ms: a fast wave with 28 crests rides on a slower wave with 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

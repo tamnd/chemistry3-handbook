@@ -9,9 +9,9 @@ from chb.figlib import physics as ph
 
 
 @figure("f1-10-hum", size=(FULL, 3.2), kind="graph",
-        alt="Two graphs of the signal against the time. The upper one is a dark band that starts at 5, gets thinner in even steps and has "
-            "nearly vanished after three seconds. The lower one shows the first 20 ms as a fast curve that swells and shrinks about once in each "
-            "millisecond.")
+        alt="Two graphs of the signal against the time. The upper one looks like a string of dark beads. The first is 5 high, each "
+            "one is lower than the one before, and nothing is left after three seconds. The lower one shows the first 20 ms: a fast wave with 28 "
+            "crests rides on a slower wave with 8.")
 def hum_figure(c):
     f = ph.Frame(c, (0, 3.408), (-5, 5), box=(0, 4.4, 13.6, 7.4))
     f.axes("t", "s", "s", "", xticks=(0, 0.5, 1, 1.5, 2, 2.5, 3), yticks=(-5, 0, 5))

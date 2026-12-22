@@ -49,8 +49,8 @@ Chemistry is full of things that swing, and they differ mostly in the frequency.
 ::: example ex:wav-co2 (One swing of carbon dioxide)
 In one of its vibrations the carbon atom of $\ce{CO2}$ swings against the two oxygen atoms. Tables list this vibration at \qty{2349}{cm^{-1}} [@nistco2vib2026]. This is a [wavenumber]{.idx}, the number of light waves of the same frequency that fit into one centimetre. How long does one swing take?
 
-Light goes $\const[3]{c}$ in a second. So the number of waves that pass in a second is the number in a metre times the way in a second. One metre has 100 cm, and
-$$ \nu = \const[3]{c} \times \qty{2.349e5}{1/m} = \qty{7.04e13}{Hz} = \qty{70.4}{THz}. $$
+Light goes $\const[4]{c}$ in a second. So the number of waves that pass in a second is the number in a metre times the way in a second. One metre has 100 cm, and
+$$ \nu = \const[4]{c} \times \qty{2.349e5}{1/m} = \qty{7.04e13}{Hz} = \qty{70.4}{THz}. $$
 One swing takes $1/\nu = \qty{1.42e-14}{s}$, or 14.2 fs. A femtosecond, fs, is \qty{1e-15}{s}.
 :::
 
@@ -69,7 +69,7 @@ The **superposition** of two signals is their sum at each moment:
 $$ s(t) = s_1(t) + s_2(t). $$ {#eq:wav-superposition}
 :::
 
-That signals add in this simple way is a statement about nature, and somebody has to test it. It holds when neither signal changes the other one. Sound that is not too loud does it, voltages in a coil do it, and so does light in empty space. The hum of ethanol is the sum of what all its hydrogen nuclei give to the coil [@wikipedianmr2026].
+That signals add in this simple way is a statement about nature, and somebody has to test it. It holds when neither signal changes the other one. Sound that is not too loud does it, voltages in a coil do it, and so does light in empty space. The hum of ethanol is the sum of what the hydrogen nuclei at its two carbon atoms give to the coil [@wikipedianmr2026].
 
 Now add two tones of the same frequency, with the amplitudes 3 and 2. You may expect 5. @fig:wav-add-and-cancel shows that this happens only if both are on a crest at the same time. When one is at the bottom while the other is on its crest, the sum has the amplitude 1.
 
@@ -99,16 +99,19 @@ Add the two. The terms with the sines cancel, and what is left is $\cos\theta_1 
 $$ s_0\cos(2\pi\nu_1 t) + s_0\cos(2\pi\nu_2 t) = 2s_0\cos\!\left(2\pi\,\frac{\nu_1-\nu_2}{2}\,t\right)\cos\!\left(2\pi\,\frac{\nu_1+\nu_2}{2}\,t\right). $$ {#eq:wav-beats}
 :::
 
-On the right stands a fast tone with the mean of the two frequencies. In front of it stands a slow factor, and it acts as an amplitude that comes and goes. It has *half* of the difference as its frequency. But the sum is loud when the slow factor is $+1$ and also when it is $-1$. That happens twice in each of its swings, so the beat has the full difference $\nu_1 - \nu_2$. Counting swings gave the same.
+On the right stands a tone with the mean of the two frequencies. In front of it stands a slow factor, and it acts as an amplitude that comes and goes. It has *half* of the difference as its frequency. But the sum is loud when the slow factor is $+1$ and also when it is $-1$. That happens twice in each of its swings, so the beat has the full difference $\nu_1 - \nu_2$. Counting swings gave the same.
 
-::: example ex:wav-beat (Two beats in one hum)
-The two tones of ethanol are 422 and 1,410 Hz. Their difference is 988 Hz, so the hum gets loud and soft 988 times in a second, once in 1.01 ms. In @fig:wav-hum (b) you can count about 20 of these beats in 20 ms.
+The formula holds for any two tones, but you do not always see a beat. The sum must have time for many swings between one loud moment and the next. So the difference of the two frequencies must be small against both of them.
 
-Each tone is itself a small group of lines, and inside a group the neighbours are 7.1 Hz apart. This gives a slow beat. It comes once in
+::: example ex:wav-beat (Which tones of the hum beat?)
+Each of the two tones of ethanol is itself a small group of lines. From the lines in the database, the neighbours inside a group are 7.1 Hz apart [@bmse000297]. Their beat comes once in
 $$ \frac{1}{\qty{7.1}{Hz}} = \qty{0.141}{s}. $$
+In this time a tone of 1,410 Hz makes 199 swings, so there is plenty that can swell and shrink.
+
+Do the two groups beat with each other too? They lie at 422 and 1,410 Hz, 988 Hz apart, and are in step once in 1.01 ms. In this time the slower tone makes less than half a swing. Nothing can swell in so short a time. Look at @fig:wav-hum (b). In 20 ms you count 28 crests, which belong to the fast tone. They ride on a slower wave that goes up and down about 8 times. You see two tones there, and no beat.
 :::
 
-Can you see this slow beat? @fig:wav-beads shows the first 0.8 s of the hum. It looks like beads on a string, and the thin places are 0.141 s apart. A ruler on this picture gives you the distance of two lines in the spectrum, before anybody has computed a spectrum.
+Can you see the beat of the neighbours? @fig:wav-beads shows the first 0.8 s of the hum. It looks like beads on a string, and the thin places are 0.141 s apart. A ruler on this picture gives you the distance of two lines in the spectrum, before anybody has computed a spectrum.
 
 ::: figure fig:wav-beads {fig=f1-10-beads width=1}
 The beginning of the computed hum. After 0.070 s the tones inside each group cancel, and after 0.141 s they are back in step. The single swings are too close to be seen here.
