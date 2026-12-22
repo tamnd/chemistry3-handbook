@@ -6,4 +6,4 @@ year: 2026
 url: https://webbook.nist.gov/chemistry/fluid/
 accessed: 2026-12-22
 open: true
-note: The density of water at 1 bar, 997.04 kg/m3 at 25 °C, and at 1.01325 bar from 1 to 10 °C (data/F1/nist-water). The year is the year of reading.
+note: The density of water at 1 bar, 997.04 kg/m3 at 25 °C, and at 1.01325 bar from 1 to 10 °C (data/F1/nist-water) and from 1 to 40 °C (data/F3/nist-water-density). The year is the year of reading.
