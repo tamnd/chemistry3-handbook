@@ -40,7 +40,7 @@ S24|Olympiad Chemistry: Physical and Inorganic|high|11,12|400|S20|S24||
 S25|Olympiad Chemistry: Organic, Analytical and Biological|high|12|400|S22,S23,S24|||
 F1|Mathematics for Chemists|undergraduate|1|604|S17|N1,A1||65
 F2|Laboratory Practice and Safety|undergraduate|1|320|S23|||47
-F3|Measurement and Statistics for Chemists|undergraduate|1|320|S23|P1|F2|79,80
+F3|Measurement and Statistics for Chemists|undergraduate|1|504|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
 F5|Programming and Data for Chemists|undergraduate|2|380|F1,F3|C1||65
 F6|History of Chemistry to 1945|undergraduate|2|400|S20,S21||F7|20
@@ -351,6 +351,7 @@ PAGES = {"elementary":(120,200),"middle":(200,280),"high":(250,400),"undergradua
 # A volume whose budget comes from built drafts and leaves the range of its level (D17), with the reason
 PAGES_FROM_DRAFTS = {
  "F1": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F1.md, section 2.3).",
+ "F3": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F3.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [

@@ -1,0 +1,10 @@
+name,laboratory,way,value_1e23_per_mol,standard_uncertainty_1e23_per_mol,relative_uncertainty_ppb
+AVO28 (2011),IAC,silicon spheres,6.02214099,0.00000018,30
+AVO28 (2015),IAC,silicon spheres,6.02214076,0.00000012,20
+AVO28-S5c (2017),NMIJ,silicon spheres,6.02214084,0.00000015,24
+Si28-23Pr11,IAC,silicon spheres,6.022140526,0.000000070,12
+NIST-3 KB,NIST,Kibble balance,6.02214148,0.00000034,56
+NIST-4 KB,NIST,Kibble balance,6.022140953,0.000000081,13
+NRC (2017) KB,NRC,Kibble balance,6.022140772,0.000000055,9
+LNE (2017) KB,LNE,Kibble balance,6.02214052,0.00000035,57
+CODATA 2014,nan,adjustment,6.022140857,0.000000074,12

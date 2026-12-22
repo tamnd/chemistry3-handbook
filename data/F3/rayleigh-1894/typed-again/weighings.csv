@@ -1,0 +1,25 @@
+date,from,way,electrified,hydrogen_added,mass_g
+1892-08-08,air,hot copper,no,no,2.31035
+1892-08-10,air,hot copper,no,no,2.31026
+1892-08-15,air,hot copper,no,no,2.31024
+1892-09-17,air,hot copper,no,yes,2.31012
+1892-09-20,air,hot copper,no,yes,2.31027
+1893-11-29,nitric oxide,hot iron,no,no,2.30143
+1893-12-02,nitric oxide,hot iron,no,no,2.29890
+1893-12-05,nitric oxide,hot iron,no,no,2.29816
+1893-12-06,nitric oxide,hot iron,no,no,2.30182
+1893-12-26,nitrous oxide,hot iron,no,no,2.29869
+1893-12-28,nitrous oxide,hot iron,no,no,2.29940
+1894-01-09,ammonium nitrite,hot iron,no,no,2.29849
+1894-01-13,ammonium nitrite,hot iron,no,no,2.29889
+1893-12-12,air,hot iron,no,no,2.31017
+1893-12-14,air,hot iron,no,yes,2.30986
+1893-12-19,air,hot iron,no,yes,2.31010
+1893-12-22,air,hot iron,no,no,2.31001
+1894-01-27,air,ferrous hydrate,no,no,2.31024
+1894-01-30,air,ferrous hydrate,no,no,2.31010
+1894-02-01,air,ferrous hydrate,no,no,2.31028
+1894-01-01,air,hot iron,yes,no,2.31163
+1894-01-04,air,hot iron,yes,no,2.30956
+1894-01-02,nitrous oxide,hot iron,yes,no,2.30074
+1894-01-05,nitrous oxide,hot iron,yes,no,2.30054
