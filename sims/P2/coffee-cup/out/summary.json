@@ -1,0 +1,36 @@
+{
+  "C_J_per_K": 433,
+  "C_cup_J_per_K": 15,
+  "balance_at_the_end_J": {
+    "cup": 258.3,
+    "reaction": 8348.8,
+    "room": 892.8,
+    "water": 7197.7
+  },
+  "command": "simulated by: go run ./P2/coffee-cup -n 0.0882 -dh -94.66 -k 0.03 -water 100 -cup 15 -loss 0.15 -t0 20 -room 20 -end 360 -every 10 -from 180 -step 0.5 -scatter 0.1 -seed 3 -out DIR",
+  "dH_kJ_per_mol": -94.66,
+  "k_per_s": 0.03,
+  "line": {
+    "dH_kJ_per_mol": -94.81,
+    "from_s": 180,
+    "rise_K": 19.313,
+    "slope_K_per_min": -0.3472
+  },
+  "loss_W_per_K": 0.15,
+  "n_mol": 0.0882,
+  "note": "simulated: no cup was mixed",
+  "peak": {
+    "dH_kJ_per_mol": -89.85,
+    "rise_K": 18.303,
+    "t_s": 150
+  },
+  "readings": {
+    "dH_from_highest_kJ_per_mol": -90.33,
+    "dH_from_line_kJ_per_mol": -95.54,
+    "highest_rise_K": 18.4,
+    "line_rise_K": 19.461,
+    "line_rise_error_K": 0.105,
+    "slope_K_per_min": -0.3832
+  },
+  "rise_with_no_loss_K": 19.282
+}
