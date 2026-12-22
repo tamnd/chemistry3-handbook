@@ -1,0 +1,49 @@
+# P2, chapter 2. Six water molecules around a sodium ion or a chloride ion. The reader turns the ion. The distances are
+# the first peaks of Mancinelli and others 2007, Table 4 (dilute NaCl): Na to O 2.34, Cl to O 3.16, Cl to H 2.19
+# angstroms. Six directions of an octahedron are a choice for the drawing; the measured mean numbers are 5.3 oxygen atoms
+# at Na+ and 6.0 hydrogen atoms at Cl-. The still picture is figs/P2/p2-02-hydrated-ion-3d.py.
+inputs:
+  - key: ion
+    label: {en: "Ion: 1 is sodium, 2 is chloride", vi: "Ion: 1 là sodium, 2 là chloride"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn (°)", vi: "Góc quay (°)"}
+    min: 0
+    max: 360
+    step: 4
+    start: 28
+  - key: far
+    label: {en: "Pull the water away (Å)", vi: "Kéo nước ra xa (Å)"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 0
+readout:
+  - key: o
+    label: {en: "Centre of the ion to O", vi: "Từ tâm ion đến O"}
+    unit: "Å"
+    digits: 2
+  - key: h
+    label: {en: "Centre of the ion to the nearest H", vi: "Từ tâm ion đến H gần nhất"}
+    unit: "Å"
+    digits: 2
+say:
+  sodium:
+    en: "Each molecule turns its oxygen atom to the positive ion. The oxygen end of water is the negative end."
+    vi: "Mỗi phân tử quay nguyên tử oxygen về phía ion dương. Đầu oxygen của nước là đầu âm."
+  chloride:
+    en: "Each molecule points one hydrogen atom to the negative ion. The hydrogen end of water is the positive end."
+    vi: "Mỗi phân tử hướng một nguyên tử hydrogen về phía ion âm. Đầu hydrogen của nước là đầu dương."
+  apart:
+    en: "The shell is pulled apart. In the solution other molecules take these places at once, so an ion is never bare."
+    vi: "Lớp vỏ nước bị kéo ra. Trong dung dịch, các phân tử khác lập tức vào thay, nên ion không bao giờ trần."
+checks:
+  - in: {ion: 1, turn: 28, far: 0}
+    out: {o: 2.34, h: 3.0324448163889786, say: sodium}
+  - in: {ion: 2, turn: 200, far: 0}
+    out: {o: 3.16, h: 2.19, say: chloride}
+  - in: {ion: 2, turn: 0, far: 2}
+    out: {o: 5.16, h: 4.19, say: apart}
