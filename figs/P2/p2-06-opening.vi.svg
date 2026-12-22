@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.77pt" height="161.05pt" viewBox="0 0 335.77 161.05">
 <!-- figure p2-06-opening from figs/P2/p2-06-opening.py, function opening; fig:fas-opening -->
-<metadata id="m3-figure">{"name": "p2-06-opening", "source": "figs/P2/p2-06-opening.py", "function": "opening", "labels": ["fig:fas-opening"], "sha256": "76e1da7ba1398ad1ac4baa3db5d80c701f95e5009e7fa5993bc7a32104684cdb", "kind": "drawing", "sidecar": "24cf35dab2b3130993906bc66547f4a1667bcb02295535227a354c7fba1e7cdc", "alt": "Four glasses in a row. At 0 seconds a clear liquid runs from a small glass into a glass with another clear liquid. At 60 seconds the glass is clear. At 116 seconds it is clear. At 118 seconds it is dark blue."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-opening", "source": "figs/P2/p2-06-opening.py", "function": "opening", "labels": ["fig:fas-opening"], "sha256": "76e1da7ba1398ad1ac4baa3db5d80c701f95e5009e7fa5993bc7a32104684cdb", "kind": "drawing", "sidecar": "e06b5d09ea59d35eb279ed8899767f6fc534cee8a8c535526bd0797df3064db7", "alt": "Four glasses in a row. At 0 seconds a clear liquid runs from a small glass into a glass with another clear liquid. At 60 seconds the glass is clear. At 116 seconds it is clear. At 118 seconds it is dark blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,3 +4,4 @@
 "fast": "nhanh"
 "slow": "chậm"
 "is $\\mathrm{N_2O_2}$ there?": "có $\\mathrm{N_2O_2}$ hay không?"
+"Two boxes with steps side by side. Left, one step: 2 NO and O2 meet and give 2 NO2. Right, two steps: 2 NO give N2O2 and back, fast; then N2O2 and O2 give 2 NO2, slowly. An arrow from each box leads to the same law, k times the square of NO times O2. Under the right box stands the question whether N2O2 is there.": "Hai khung cạnh nhau có ghi các giai đoạn. Bên trái, một giai đoạn: 2 NO và O2 gặp nhau và cho 2 NO2. Bên phải, hai giai đoạn: 2 NO cho N2O2 và ngược lại, nhanh; sau đó N2O2 và O2 cho 2 NO2, chậm. Một mũi tên từ mỗi khung dẫn đến cùng một định luật, k nhân bình phương của NO nhân O2. Dưới khung bên phải là câu hỏi có N2O2 hay không."

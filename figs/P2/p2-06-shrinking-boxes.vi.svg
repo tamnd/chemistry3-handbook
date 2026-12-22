@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="153.82pt" viewBox="0 0 378.07 153.82">
 <!-- figure p2-06-shrinking-boxes from figs/P2/p2-06-shrinking-boxes.py, function shrinking_boxes; fig:fas-shrinking-boxes -->
-<metadata id="m3-figure">{"name": "p2-06-shrinking-boxes", "source": "figs/P2/p2-06-shrinking-boxes.py", "function": "shrinking_boxes", "labels": ["fig:fas-shrinking-boxes"], "sha256": "22db66938a0430b52a2032e6d1ad2f3b5f93a97433604f58d63b4fddcc9a666d", "kind": "particles", "sidecar": "f624d2a82544241d9c4dd30a3e50ac740a025ab158823b1eb31bb60483acee71", "alt": "Three boxes of the same size. At the start: sixteen N2O5 molecules. After 7.8 minutes: eight N2O5, sixteen NO2 and four O2. After 15.5 minutes: four N2O5, twenty-four NO2 and six O2."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-shrinking-boxes", "source": "figs/P2/p2-06-shrinking-boxes.py", "function": "shrinking_boxes", "labels": ["fig:fas-shrinking-boxes"], "sha256": "22db66938a0430b52a2032e6d1ad2f3b5f93a97433604f58d63b4fddcc9a666d", "kind": "particles", "sidecar": "bd81a6c3cc09cd9edd6190453ddb2b5fe61df4b59fa3346e654cafb98b7691e4", "alt": "Three boxes of the same size. At the start: sixteen N2O5 molecules. After 7.8 minutes: eight N2O5, sixteen NO2 and four O2. After 15.5 minutes: four N2O5, twenty-four NO2 and six O2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

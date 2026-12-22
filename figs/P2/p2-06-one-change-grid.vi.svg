@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.37pt" height="181.31pt" viewBox="0 0 374.37 181.31">
 <!-- figure p2-06-one-change-grid from figs/P2/p2-06-one-change-grid.py, function one_change_grid; fig:fas-one-change-grid -->
-<metadata id="m3-figure">{"name": "p2-06-one-change-grid", "source": "figs/P2/p2-06-one-change-grid.py", "function": "one_change_grid", "labels": ["fig:fas-one-change-grid"], "sha256": "c1abe6cf32b16be40a4f982f0cefd61db546033bc208f9874aac6e2c14b0d8fe", "kind": "drawing", "sidecar": "63a9abdd225b84fd58496cea1345562ab18511cf0a8e3492d24d7e73e1467d7e", "alt": "Two rows of five glasses, each with two bars and the time of the switch. In the first row the bar of vitamin C grows and the bar of iodide stays: the times grow from 46 to 227 seconds. In the second row the bar of iodide grows and the bar of vitamin C stays nearly the same: the times fall from 461 to 21 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-one-change-grid", "source": "figs/P2/p2-06-one-change-grid.py", "function": "one_change_grid", "labels": ["fig:fas-one-change-grid"], "sha256": "c1abe6cf32b16be40a4f982f0cefd61db546033bc208f9874aac6e2c14b0d8fe", "kind": "drawing", "sidecar": "d0b9eecbad3f46464434cdacbc46cfc93f5035d74926e06f0917d35001006c83", "alt": "Two rows of five glasses, each with two bars and the time of the switch. In the first row the bar of vitamin C grows and the bar of iodide stays: the times grow from 46 to 227 seconds. In the second row the bar of iodide grows and the bar of vitamin C stays nearly the same: the times fall from 461 to 21 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
