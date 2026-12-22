@@ -25,7 +25,7 @@ ROWS = (((("N2O5", 0, 0),), "<=>", (("NO2", 0, 1), ("NO3", 1, 1))),
 STEP, LINE, RIGHT = 2.0, 1.15, 5.4
 
 
-@figure("p2-06-steps-and-sum", size=(WIDE, 2.3),
+@figure("p2-06-steps-and-sum", size=(WIDE, 2.3), kind="drawing",
         alt="Three reaction steps, one under the other. N2O5 breaks into NO2 and NO3. NO2 and NO3 give NO2, NO and "
             "O2. NO and N2O5 give three NO2. NO3, NO and one NO2 are struck out on both sides. Under a line stands "
             "the sum: 2 N2O5 give 4 NO2 and O2.")

@@ -36,7 +36,7 @@ def sponge(c, x, y, w, h, wet):
     c.rounded_rect(x, y, x + w, y + h, 0.35, color=VITC, width=1.0)
 
 
-@figure("p2-06-tap-and-sponge", size=(FULL, 3.0),
+@figure("p2-06-tap-and-sponge", size=(FULL, 3.0), kind="drawing",
         alt="Two drawings. Left: a tap lets drops of iodine fall on a sponge, which is vitamin C, and the table under "
             "it stays dry. Right: the sponge is full and a dark blue puddle spreads. Below, the three places where "
             "the picture differs from the glass.")

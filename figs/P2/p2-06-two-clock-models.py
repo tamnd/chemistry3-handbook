@@ -26,7 +26,7 @@ assert abs(K2 * 1000 / (0.0663 * math.exp(-56 / 8.31446e-3 * (1 / 295.15 - 1 / 3
 assert round(LEVEL, -1) == 480 and round(falling(P0)) == 149 and round(falling(P0 / 2), -1) == 300
 
 
-@figure("p2-06-two-clock-models", size=(WIDE, 2.7), aspect="auto",
+@figure("p2-06-two-clock-models", size=(WIDE, 2.7), aspect="auto", kind="graph",
         alt="A graph, computed. Time of the switch against the peroxide. In the model of 2019 the line is level at 480 "
             "seconds. In the model of 2025 the curve falls: 300 seconds with 88 millimoles per litre and 150 seconds "
             "with 176.")

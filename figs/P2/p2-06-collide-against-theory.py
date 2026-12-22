@@ -24,7 +24,7 @@ assert all(abs(theory(t) / k - 1) < 1e-3 for t, k in zip(T, EXACT, strict=True))
 assert max(abs(K / EXACT - 1) / (U / EXACT)) < 2
 
 
-@figure("p2-06-collide-against-theory", size=(FULL, 2.6), panels=2, ratios=(3, 2), aspect="auto", share=False,
+@figure("p2-06-collide-against-theory", size=(FULL, 2.6), panels=2, ratios=(3, 2), aspect="auto", share=False, kind="graph",
         alt="Left, the logarithm of the rate constant against one over the temperature: six points of the simulation "
             "on the line of the theory. Right, how far each point is from the line in percent: all within 3 percent, "
             "with error bars of 1.8 percent.")

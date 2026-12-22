@@ -35,7 +35,7 @@ assert round(WATER[0] / 3600, 1) == 9.4 and round(CO2[0]) == 19 and round(PENT[0
 assert round(SUGAR[0] / 60) == 44 and round(N2O4[1], 1) == -0.8 and round(PENT[1], 1) == 2.2
 
 
-@figure("p2-06-far-is-not-fast", size=(FULL, 3.3), aspect="auto",
+@figure("p2-06-far-is-not-fast", size=(FULL, 3.3), aspect="auto", kind="graph",
         alt="A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, "
             "from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same "
             "half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes "

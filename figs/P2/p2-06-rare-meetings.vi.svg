@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.63pt" height="157.47pt" viewBox="0 0 299.63 157.47">
 <!-- figure p2-06-rare-meetings from figs/P2/p2-06-rare-meetings.py, function rare_meetings; no label -->
-<metadata id="m3-figure">{"name": "p2-06-rare-meetings", "source": "figs/P2/p2-06-rare-meetings.py", "function": "rare_meetings", "labels": [], "sha256": "8d92297866040100a21b427a4dfd8e3d5bc5c7c41cc8c23cad5e80f78b4974e6", "sidecar": "ffb166d04b291c5743cbf3d8f0d071aa9984d4fa458534f1ce884015bb4b2d03", "alt": "Three points on a log axis from 1 to ten billion, where each mark is 1000 times the one before. All meetings of one molecule in one second: 5 billion. Those with 50 kJ/mol or more: 9 at 25 degrees Celsius and 17 at 35 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-rare-meetings", "source": "figs/P2/p2-06-rare-meetings.py", "function": "rare_meetings", "labels": [], "sha256": "6908dd1bd047de5a243ff16f31d3a1978ba3b7ef4adc44442a2797b26d39202d", "kind": "graph", "sidecar": "ffb166d04b291c5743cbf3d8f0d071aa9984d4fa458534f1ce884015bb4b2d03", "alt": "Three points on a log axis from 1 to ten billion, where each mark is 1000 times the one before. All meetings of one molecule in one second: 5 billion. Those with 50 kJ/mol or more: 9 at 25 degrees Celsius and 17 at 35 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

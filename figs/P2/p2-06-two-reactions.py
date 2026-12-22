@@ -9,7 +9,7 @@ VITAMIN = molecules.structure("structures/ascorbic-acid.yaml")
 USED = molecules.structure("structures/dehydroascorbic-acid.yaml")
 
 
-@figure("p2-06-two-reactions", size=(FULL, 2.75),
+@figure("p2-06-two-reactions", size=(FULL, 2.75), kind="structure",
         alt="Above, the slow step: hydrogen peroxide with two hydrogen ions and two iodide ions gives an iodine molecule "
             "and two water molecules. Below, the fast step: the iodine molecule and the skeletal formula of vitamin C, "
             "with two OH groups marked, give two iodide ions, two hydrogen ions and dehydroascorbic acid, where C=O "

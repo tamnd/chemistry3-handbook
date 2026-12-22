@@ -28,7 +28,7 @@ def tube(c, pts, w, fill="white", ends=(True, True)):
     return left, right
 
 
-@figure("p2-06-gauge-1921", size=(FULL, 3.0),
+@figure("p2-06-gauge-1921", size=(FULL, 3.0), kind="apparatus",
         alt="A drawing of the apparatus of 1921. A closed glass tube with the gas stands in a tank of water. At its "
             "top a thin glass wall with platinum faces a knob in a space with air. Wires join the wall and the knob "
             "to a cell and a galvanometer. A tube leads from the air to a mercury manometer with a levelling bulb.")

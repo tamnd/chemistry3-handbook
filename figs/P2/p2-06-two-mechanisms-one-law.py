@@ -15,7 +15,7 @@ def frame(c, x0, y0, x1, y1, colour="muted", k=0.92):
            layer=BACK)
 
 
-@figure("p2-06-two-mechanisms-one-law", size=(FULL, 2.8),
+@figure("p2-06-two-mechanisms-one-law", size=(FULL, 2.8), kind="drawing",
         alt="Two boxes with steps side by side. Left, one step: 2 NO and Cl2 meet and give 2 NOCl. Right, two steps: "
             "NO and Cl2 give NOCl2 and back, fast; then NOCl2 and NO give 2 NOCl, slowly. An arrow from each box "
             "leads to the same law, k times the square of NO times Cl2. Under the right box stands the question "

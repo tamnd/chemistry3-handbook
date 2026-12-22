@@ -25,7 +25,7 @@ def enough(celsius):
 assert abs(meetings(298.15) / Z - 1) < 0.1 and round(enough(25)) == 9 and round(enough(35)) == 17
 
 
-@figure("p2-06-rare-meetings", size=(WIDE, 2.2), aspect="auto",
+@figure("p2-06-rare-meetings", size=(WIDE, 2.2), aspect="auto", kind="graph",
         alt="Three points on a log axis from 1 to ten billion, where each mark is 1000 times the one before. All meetings of one molecule in one second: 5 billion. "
             "Those with 50 kJ/mol or more: 9 at 25 degrees Celsius and 17 at 35 degrees.")
 def rare_meetings(c):

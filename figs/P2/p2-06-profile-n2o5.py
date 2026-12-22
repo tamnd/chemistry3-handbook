@@ -11,7 +11,7 @@ UP = 2 * FORMATION["NO2"] - FORMATION["N2O5"]
 assert round(EA) == 103 and round(UP) == 55
 
 
-@figure("p2-06-profile-n2o5", size=(WIDE, 2.7),
+@figure("p2-06-profile-n2o5", size=(WIDE, 2.7), kind="energy-profile",
         alt="An energy profile. N2O5 lies at zero. The curve climbs to a hill of 103 kilojoule per mole and falls to "
             "the products, 2 NO2 and half an O2, which lie 55 kilojoule per mole above the start.")
 def profile_n2o5(c):

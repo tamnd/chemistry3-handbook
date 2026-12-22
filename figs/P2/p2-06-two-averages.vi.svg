@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.42pt" height="186.13pt" viewBox="0 0 298.42 186.13">
 <!-- figure p2-06-two-averages from figs/P2/p2-06-two-averages.py, function two_averages; fig:fas-two-averages -->
-<metadata id="m3-figure">{"name": "p2-06-two-averages", "source": "figs/P2/p2-06-two-averages.py", "function": "two_averages", "labels": ["fig:fas-two-averages"], "sha256": "5161d4df0e9e6c528424ed0d1d81effa0216fadeb47b70f5a9365937204bb9d2", "sidecar": "3b360f247c4d8a23e1de61101beba805abf80b06972fd2ca447d4495ccd29fa4", "alt": "A graph of the pressure of N2O5 against time. The points fall fast at first and then slowly. A straight line joins the readings at 3 and 9 minutes, with the slope 18.3 mmHg per minute. A second line joins the readings at 22 and 30 minutes, with the slope 2.9 mmHg per minute."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-two-averages", "source": "figs/P2/p2-06-two-averages.py", "function": "two_averages", "labels": ["fig:fas-two-averages"], "sha256": "2b0f43de99acef94741af6058510f867b2b471837383249df5a1fdc6365e9481", "kind": "graph", "sidecar": "3b360f247c4d8a23e1de61101beba805abf80b06972fd2ca447d4495ccd29fa4", "alt": "A graph of the pressure of N2O5 against time. The points fall fast at first and then slowly. A straight line joins the readings at 3 and 9 minutes, with the slope 18.3 mmHg per minute. A second line joins the readings at 22 and 30 minutes, with the slope 2.9 mmHg per minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

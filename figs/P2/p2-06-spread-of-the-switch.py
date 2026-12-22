@@ -20,7 +20,7 @@ def log(n, s):
     return math.log10(n), math.log10(s)
 
 
-@figure("p2-06-spread-of-the-switch", size=(WIDE, 2.7), aspect="auto",
+@figure("p2-06-spread-of-the-switch", size=(WIDE, 2.7), aspect="auto", kind="graph",
         alt="A graph with two log axes. The spread of the time of the switch falls from 53 seconds in a box with 5 "
             "molecules of vitamin C to 3.4 seconds in a box with 1280. The five points lie on a straight line: four "
             "times as many molecules, one half of the spread.")

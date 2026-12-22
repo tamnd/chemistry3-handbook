@@ -17,7 +17,7 @@ def iodide(t):
 assert round(HALF) == 128 and abs(iodide(TS3 + HALF) - M3 / 2) < 1e-12
 
 
-@figure("p2-06-iodine-after-the-switch", size=(FULL, 2.5), panels=2, aspect="auto", share=False,
+@figure("p2-06-iodine-after-the-switch", size=(FULL, 2.5), panels=2, aspect="auto", share=False, kind="graph",
         alt="Left, the iodide against time: level at 6.9 mmol/L until the switch at 121 seconds, then a falling curve, "
             "half gone 128 seconds after the switch. Right, one over the iodide: level until the switch, then a "
             "straight line that rises.")

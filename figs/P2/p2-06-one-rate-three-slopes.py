@@ -11,7 +11,7 @@ C0 = 10.0          # mmol/L, a chosen start; k is the constant of run 26
 AT = 5.0           # min, the place of the three slopes
 
 
-@figure("p2-06-one-rate-three-slopes", size=(FULL, 2.6), panels=2, ratios=(3, 2), aspect="auto", share=False,
+@figure("p2-06-one-rate-three-slopes", size=(FULL, 2.6), panels=2, ratios=(3, 2), aspect="auto", share=False, kind="graph",
         alt="Left, a graph of three concentrations against time: N2O5 falls, NO2 rises twice as fast and O2 rises half "
             "as fast, with a short tangent on each curve at 5 minutes. Right, bars with the three slopes and, after "
             "division by minus 2, 4 and 1, three bars of the same length. The bar of N2O5 goes to the left "

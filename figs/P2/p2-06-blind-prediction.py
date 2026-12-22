@@ -21,7 +21,7 @@ assert WARM.sum() == 5 and round(FORETOLD, 1) == 7.5 and round(MEASURED, 1) == 7
 assert round(math.exp(ERR), 2) == 1.08 and round(MEASURED / FORETOLD, 2) == 1.05
 
 
-@figure("p2-06-blind-prediction", size=(FULL, 2.7), panels=2, ratios=(5, 2), aspect="auto", share=False,
+@figure("p2-06-blind-prediction", size=(FULL, 2.7), panels=2, ratios=(5, 2), aspect="auto", share=False, kind="graph",
         alt="Two graphs. Left: five points between 25 and 65 degrees on a falling line, which goes on as a dashed line "
             "to 0 degrees, where a sixth point lies on it. Right: the rate constant at 0 degrees, 7.5 foretold with "
             "its error bar and 7.9 measured, inside the bar.")

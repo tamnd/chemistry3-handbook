@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.77pt" height="159.96pt" viewBox="0 0 335.77 159.96">
 <!-- figure p2-06-opening from figs/P2/p2-06-opening.py, function opening; fig:fas-opening -->
-<metadata id="m3-figure">{"name": "p2-06-opening", "source": "figs/P2/p2-06-opening.py", "function": "opening", "labels": ["fig:fas-opening"], "sha256": "b47f18a8ac8252608235ba5a095002c062eb1b82b13b98549345fa5b86bb6af7", "alt": "Four glasses in a row. At 0 seconds a clear liquid runs from a small glass into a glass with another clear liquid. At 60 seconds the glass is clear. At 116 seconds it is clear. At 118 seconds it is dark blue."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-opening", "source": "figs/P2/p2-06-opening.py", "function": "opening", "labels": ["fig:fas-opening"], "sha256": "092f923e06af0b749cf073f4ae10c906308728b654eae9738f2ed7144f5f2d68", "kind": "drawing", "alt": "Four glasses in a row. At 0 seconds a clear liquid runs from a small glass into a glass with another clear liquid. At 60 seconds the glass is clear. At 116 seconds it is clear. At 118 seconds it is dark blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

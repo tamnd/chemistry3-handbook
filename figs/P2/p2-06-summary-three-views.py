@@ -27,7 +27,7 @@ def glass(c, x, y, colour, k, words):
     c.text((x + 3.7, y + 1.8), words, pos="right", gap=0)
 
 
-@figure("p2-06-summary-three-views", size=(FULL, 3.0),
+@figure("p2-06-summary-three-views", size=(FULL, 3.0), kind="three-views",
         alt="Three columns. The switch: a clear glass before 120 seconds and a blue glass after it. The steps: a slow "
             "step makes iodine from two iodide ions, and a fast step gives the iodine to vitamin C and makes two iodide "
             "ions again. The law: the rate is k times the square of the iodide concentration, the time of the switch is "

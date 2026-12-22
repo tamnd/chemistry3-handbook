@@ -22,7 +22,7 @@ def fraction(celsius):
 assert [round(1e9 * fraction(t), 1) for t in (25, 35)] == [1.7, 3.3]
 
 
-@figure("p2-06-fraction-above", size=(FULL, 2.7), panels=2, ratios=(4, 3), aspect="auto", share=False,
+@figure("p2-06-fraction-above", size=(FULL, 2.7), panels=2, ratios=(4, 3), aspect="auto", share=False, kind="graph",
         alt="Left, the share of the meetings against their energy at 25 and 35 degrees Celsius. The curves fall to "
             "nothing before 20 kJ/mol; beyond 50 kJ/mol the tails are drawn a hundred million times enlarged, and the one "
             "for 35 degrees is twice as high. Right, the part of the meetings beyond 50 kJ/mol on a log axis against one "
