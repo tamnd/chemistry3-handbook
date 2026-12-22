@@ -47,8 +47,8 @@ def station(c, x, state, low, high, at, flask=None, inside=None, r=0.62, liquid=
     tap(c, (x, at), state)
 
 
-def bulb(c, p, r=0.62, inside="gas", liquid=True):
-    """A round flask with a short neck: the gas in it has the colour of what it is."""
+def bulb(c, p, r=0.62, inside="gas", liquid=True, stopper=True):
+    """A round flask with a short neck: the gas in it has the colour of what it is. Without a stopper the neck is open."""
     x, y = p
     colour = {"gas": FILL["gas"], "vacuum": FILL["vacuum"], "off": "white", "air": tint("#C0392B", 0.78)}[inside]
     c.circle(p, r, fill=colour, color=None)
@@ -56,6 +56,11 @@ def bulb(c, p, r=0.62, inside="gas", liquid=True):
         a = math.asin(0.3)
         c.polygon([(x + r * math.cos(t), y + r * math.sin(t)) for t in [math.pi + a + (math.pi - 2 * a) * i / 24 for i in range(25)]], fill=tint("#3E7D4F", 0.45), color=None)
     c.circle(p, r, color=GLASS, width=1.5)
+    if not stopper:
+        c.polygon([(x - 0.13, y + r - 0.08), (x + 0.13, y + r - 0.08), (x + 0.13, y + r + 0.3), (x - 0.13, y + r + 0.3)], fill=colour, color=None)
+        for u in (-0.13, 0.13):
+            c.segment((x + u, y + r - 0.03), (x + u, y + r + 0.3), color=GLASS, width=1.4)
+        return
     c.rounded_rect(x - 0.24, y + r - 0.06, x + 0.24, y + r + 0.26, 0.04, fill=tint(GLASS, 0.5), color=GLASS, width=0.9)
 
 

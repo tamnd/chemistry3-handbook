@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.34pt" height="162.07pt" viewBox="0 0 222.34 162.07">
 <!-- figure f2-11-gas-bottle from figs/F2/f2-11-gas-bottle.py, function bottle; fig:air-gas-bottle -->
-<metadata id="m3-figure">{"name": "f2-11-gas-bottle", "source": "figs/F2/f2-11-gas-bottle.py", "function": "bottle", "labels": ["fig:air-gas-bottle"], "sha256": "e3915d321798a9fe659fc1f040b2e924c934f1d2ca36e95de1960de6e93bd36d", "kind": "drawing", "alt": "(a) A steel gas bottle stands at a wall. A chain in the upper half holds it, and a regulator with two gauges sits on its valve. (b) A gas bottle without a regulator leans on a cart with two wheels. A cap covers its valve, and a strap holds it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-gas-bottle", "source": "figs/F2/f2-11-gas-bottle.py", "function": "bottle", "labels": ["fig:air-gas-bottle"], "sha256": "a4f28738239337977117e2fd896090d256e037954e56cb8c33a6ee6f518cfc57", "kind": "drawing", "alt": "(a) A steel gas bottle stands at a wall. A chain in the upper half holds it, and a regulator with two gauges sits on its valve. (b) A gas bottle without a regulator leans on a cart with two wheels. A cap covers its valve, and a strap holds it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
