@@ -28,7 +28,7 @@ Chapter 8 takes two means and asks if they differ, and there $t_{95}$ comes back
 
 ## Other books
 
-The guide to uncertainty has a short clause on reporting, with four ways to write one and the same result [@jcgm2008, clause 7]. The rules for error bars in biology fit on a few pages, and they have good pictures [@cumming2007]. If you want to know in how many ways a range can be misread, read the list with 25 entries [@greenland2016]. For results below zero, look into the manual of the laboratories that measure weak radioactivity. They meet such results often, and they say plainly that these should be reported as they are [@marlap2004, 19.3.8].
+The guide to uncertainty has a short clause on reporting, with four ways to write one and the same result [@jcgm2008, clause 7]. The rules for error bars in biology fit on a few pages, and they have good pictures [@cumming2007]. There is a list of 25 misreadings of tests and ranges, each with a short answer [@greenland2016]. Most of them are about tests, which Chapter 8 treats, and one part is about ranges. For results below zero, look into the manual of the laboratories that measure weak radioactivity. They meet such results often, and they say plainly that these should be reported as they are [@marlap2004, 19.3.8].
 
 ## Talk about it
 
