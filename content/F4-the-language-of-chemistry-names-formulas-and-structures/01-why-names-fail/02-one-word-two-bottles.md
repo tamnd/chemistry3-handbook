@@ -5,7 +5,7 @@ title: One Word, Two Bottles
 Vinegar runs over a white powder, and the glass fills with foam. Vinegar runs over a second white powder, and that glass foams too. People call both powders soda. In @fig:nam-two-cups you see them side by side. Which one belongs in a cake?
 
 ::: figure fig:nam-two-cups {fig=f4-01-two-cups-of-soda width=0.8}
-Two powders, two open glasses, one kind of foam. The home lab of this chapter does this with small amounts and with safety glasses.
+Two powders, two open glasses, one kind of foam. The home lab of this chapter (@lab:nam-two-powders) does this with small amounts and with safety glasses.
 :::
 
 You cannot tell by looking, and the word does not help. This is the second way in which a name fails, and it is the worse one.

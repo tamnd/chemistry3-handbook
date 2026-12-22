@@ -36,7 +36,7 @@ The authors think that no constant from this table is wrong by more than 3 perce
 3. **Find the reason.** Their gas was 76.2 percent hydrogen, 23.5 percent nitrogen and 0.3 percent argon. How does it differ from the gas of @eq:far-ammonia-part? Which difference matters more?
 4. **The pressure.** Divide $\sqrt{K}$ at 100 atm by $\sqrt{K}$ at 10 atm, for each temperature from 375 °C on. Compare with the 3 percent, and with the number that you wrote down.
 5. **The heat.** Plot $\ln K = 2\ln\sqrt{K}$ against $1/T$ for 10 atm, with $T$ in kelvin. The slope is $-\Delta H^\circ/R$. Give $\Delta H^\circ$ with its standard error.
-6. **A forecast.** Fit the line again without the row of 325 °C. Which percentage does it give there? Then follow your line to 25 °C. The table of @sec:far-cold-far has $K = 5.8\times10^5$.
+6. **A forecast.** Fit the line again without the row of 325 °C. Which percentage does it give there? Then follow the line of all eight rows to 25 °C. The table of @sec:far-cold-far has $K = 5.8\times10^5$.
 
 :::
 
@@ -50,7 +50,7 @@ Your constants are all too small, by half a percent to one percent. @fig:far-lar
 Constants from the percentages, divided by the constants that the authors print. Above: computed for one part of nitrogen and three of hydrogen. Below: for the gas that they had.
 :::
 
-The cause is in the gas. It has a little too much hydrogen, and this makes only 0.1 percent. The argon does the rest. Three parts in a thousand take part in nothing, but they carry their share of the pressure. In $\sqrt{K}$ the pressures of nitrogen and hydrogen stand with the powers 1/2 and 3/2, so 0.3 percent becomes twice as much, 0.6 percent. The two together explain the shift, and what is left is the rounding of the last figure.
+The cause is in the gas. It has a little too much hydrogen, and this makes only 0.1 percent. The argon does the rest. Three parts in a thousand take part in nothing, but they carry their share of the pressure. In $\sqrt{K}$ the pressures of nitrogen and hydrogen stand with the powers 1/2 and 3/2, so 0.3 percent becomes twice as much, 0.6 percent. The two together explain most of the shift. Then 0.2 percent is left on average, again nearly all on one side. The article gives the parts of the gas to a tenth of a percent, and that is rough enough to hide it: with 0.25 percent of argon in place of 0.3 the average is nearly zero.
 
 You could have been content with "it agrees to one percent", and then you would not have seen the argon. The gas itself was found in this way. Lord Rayleigh weighed nitrogen from the air and nitrogen made from ammonia, and the second was always lighter, in the end by one part in 200. That was far more than his errors. He looked for the cause together with William Ramsay, and it was a gas that nobody knew [@rayleigh1904, page 91].
 
@@ -78,7 +78,7 @@ The table for 25 °C says −92.2 kJ/mol. The difference is 15 times the standar
 $$ \Delta C_p = 2 \times 35.06 - 29.12 - 3 \times 28.82 = -45.5\ \text{J/(mol K)}. $$ {#eq:far-lab-capacity}
 Over 385 K this makes 17.5 kJ/mol. That is even more than the 10.8 that we need, because the heat capacity of ammonia grows when it gets hot. The sign and the size fit.
 
-**The forecast.** Without its first row the line gives 10.47 percent at 325 °C, and 10.38 were measured. One step beyond the points works well. The long way to 25 °C does not: the line arrives at $K = 1.8\times10^6$, three times too high. This is the other side of what happened in @sec:far-cold-far, where the way went from the cold to the hot. A straight line knows nothing about the bend outside its own points.
+**The forecast.** Without its first row the line gives 10.47 percent at 325 °C, and 10.38 were measured. One step beyond the points works well. The long way to 25 °C does not: the line of all eight rows arrives at $K = 1.8\times10^6$, three times too high. This is the other side of what happened in @sec:far-cold-far, where the way went from the cold to the hot. A straight line knows nothing about the bend outside its own points.
 
 ## What this table cannot tell you
 

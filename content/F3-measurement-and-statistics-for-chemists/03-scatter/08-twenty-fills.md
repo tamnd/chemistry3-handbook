@@ -10,7 +10,7 @@ A syringe has a mark at 10 mL. You fill it to the mark, empty it, and fill it ag
 
 Write down your guess before you start: my fills will lie typically ______ g from their mean, because ______.
 
-::: lab lab:sca-twenty-fills (Twenty fills of a syringe) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 1 piece, safety-glasses 2 pieces"}
+::: lab lab:sca-twenty-fills (Twenty fills of a syringe) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 1 piece, safety-glasses 2 pieces, measuring-jug 1 piece"}
 
 You weigh 20 fills one by one. A second person then does ten fills with the same syringe. It takes less than an hour.
 

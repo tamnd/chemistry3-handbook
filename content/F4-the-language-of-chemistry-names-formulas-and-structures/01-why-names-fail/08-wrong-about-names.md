@@ -15,7 +15,7 @@ A teacher writes four words on the board: baking soda, bicarbonate of soda, sodi
 
 Many people choose the third. It is the longest, it comes from the laboratory, and it is the one that counts in a test. But look again at the ions in @fig:nam-three-views. No name is written on them. People gave all four names, each for a purpose (@sec:nam-who). The third one has a special purpose, because it tells what is inside. This makes it more useful for a chemist, and not more true. In a kitchen it is the worst of the four.
 
-Even chemists do not have one single name here. "Sodium bicarbonate" and "sodium hydrogencarbonate" stand on bottles from different companies, and both lead to one formula. So do not ask "is this its real name?" Ask "does this name lead me to one substance?"
+Even chemists do not have one single name here. "Sodium bicarbonate" and "sodium hydrogencarbonate" stand on bottles from different companies, and both lead to one formula. So do not ask "is this its real name?" Ask whether this name leads you to one substance. When you hunt for names in @lab:nam-label-hunt, count how many a single word from a packet brings up.
 
 (Teachers know this slip from their classes. We looked for a study that counts how often it happens and found none.)
 :::
@@ -37,7 +37,7 @@ Vinegar runs over a white powder, and it foams. "So it is baking soda." Is it?
 
 It can be. Washing soda foams as well (@sec:nam-scale), and so does chalk, which is calcium carbonate. The foam comes from the carbon dioxide, so it says that a carbonate or a hydrogencarbonate is there. It does not say which metal stands beside it, and not how much water is in the crystal. You have found the family, as you did with "E 500".
 
-This slip is more than a wrong word, because a mixture made as a test can hurt. Some white powders give off a poisonous gas with an acid. So foam is no way to find out what is in a jar without a label. In the home lab you know both powders before you start, and only the scale has to find the difference.
+This slip is more than a wrong word, because a mixture made as a test can hurt. Some white powders give off a poisonous gas with an acid. So foam is no way to find out what is in a jar without a label. In @lab:nam-two-powders you know both powders before you start, and only the scale has to find the difference.
 
 (We have no study for this one either. It is what the lab invites you to think.)
 :::
