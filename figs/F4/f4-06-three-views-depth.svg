@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="132.88pt" viewBox="0 0 378.07 132.88">
 <!-- figure f4-06-three-views-depth from figs/F4/f4-06-three-views-depth.py, function three_views_depth; fig:dep-three-views -->
-<metadata id="m3-figure">{"name": "f4-06-three-views-depth", "source": "figs/F4/f4-06-three-views-depth.py", "function": "three_views_depth", "labels": ["fig:dep-three-views"], "sha256": "fb419650c7337e5dd9df0ed61893ff02c3460444bd1669be1cfdd918297e042d", "kind": "three-views", "alt": "Three views of L-alanine. What you see: white crystals in a dish. What the particles do: a model of one molecule with 3 carbon, 1 nitrogen, 2 oxygen and 7 hydrogen atoms. What the symbols say: a carbon with plain lines to CH3 and COOH, a full wedge to NH2 and a broken wedge to H."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-three-views-depth", "source": "figs/F4/f4-06-three-views-depth.py", "function": "three_views_depth", "labels": ["fig:dep-three-views"], "sha256": "78d52bc2f8de36e5c61b1d8e01281597bc8468ab694402d191ee24b3d48cccfd", "kind": "three-views", "alt": "Three views of L-alanine. What you see: white crystals in a dish. What the particles do: a model of one molecule with 3 carbon, 1 nitrogen, 2 oxygen and 7 hydrogen atoms. What the symbols say: a carbon with plain lines to CH3 and COOH, a full wedge to NH2 and a broken wedge to H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="213.92pt" viewBox="0 0 311.12 213.92">
 <!-- figure f4-06-clay-pair from figs/F4/f4-06-clay-pair.py, function clay_pair; fig:dep-clay-pair -->
-<metadata id="m3-figure">{"name": "f4-06-clay-pair", "source": "figs/F4/f4-06-clay-pair.py", "function": "clay_pair", "labels": ["fig:dep-clay-pair"], "sha256": "b06967666f7bf1e9f1d24437a0e25f80c2d7bf6b204b2d5887e15e446290ff80", "kind": "drawing", "alt": "Two clay models. Each has a grey ball in the middle and a black ball on top, a white ball at the left, a blue ball at the right and a red ball. In the first model the red ball is behind, in the second it is in front. The shadows of the two models on the wall are equal."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-clay-pair", "source": "figs/F4/f4-06-clay-pair.py", "function": "clay_pair", "labels": ["fig:dep-clay-pair"], "sha256": "4e256dbe27d0e252c740037703def97f3aa3bd85f66751ef0d2f2bf2beb43c10", "kind": "drawing", "alt": "Two clay models. Each has a grey ball in the middle and a black ball on top, a white ball at the left, a blue ball at the right and a red ball. In the first model the red ball is behind, in the second it is in front. The shadows of the two models on the wall are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

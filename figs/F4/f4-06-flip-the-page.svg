@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-06-flip-the-page from figs/F4/f4-06-flip-the-page.py, function flip_the_page; fig:dep-flip -->
-<metadata id="m3-figure">{"name": "f4-06-flip-the-page", "source": "figs/F4/f4-06-flip-the-page.py", "function": "flip_the_page", "labels": ["fig:dep-flip"], "sha256": "d034917719a6334ab33435a0e499b80f21e8b6cf2e07d77c552db495233daa9e", "kind": "structure", "alt": "Four drawings of alanine. The start, with CH3 at the left and a full wedge to NH2. With the sides exchanged and a broken wedge: the same molecule from behind. With only the sides exchanged: the mirror image. With only the wedge changed: the mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-flip-the-page", "source": "figs/F4/f4-06-flip-the-page.py", "function": "flip_the_page", "labels": ["fig:dep-flip"], "sha256": "ac531dfdb1ee2accef24ee0bfd318b1a05118276dcbf4d5de38a2dfff5048b4b", "kind": "structure", "alt": "Four drawings of alanine. The start, with CH3 at the left and a full wedge to NH2. With the sides exchanged and a broken wedge: the same molecule from behind. With only the sides exchanged: the mirror image. With only the wedge changed: the mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

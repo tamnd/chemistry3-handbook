@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure f4-06-hidden-hydrogen-depth from figs/F4/f4-06-hidden-hydrogen-depth.py, function hidden_hydrogen_depth; fig:dep-hidden -->
-<metadata id="m3-figure">{"name": "f4-06-hidden-hydrogen-depth", "source": "figs/F4/f4-06-hidden-hydrogen-depth.py", "function": "hidden_hydrogen_depth", "labels": ["fig:dep-hidden"], "sha256": "eb5c020ad6250cd0ea794947230aa687a54bff88120928cf44daa1d6452903b4", "kind": "structure", "alt": "L-Alanine three times. A skeleton with one full wedge to NH2. The same carbon with its groups in letters, where the hydrogen is still missing. The same with a broken wedge to the hydrogen, on the side away from you."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-hidden-hydrogen-depth", "source": "figs/F4/f4-06-hidden-hydrogen-depth.py", "function": "hidden_hydrogen_depth", "labels": ["fig:dep-hidden"], "sha256": "2bee9e51b944915dd9e9cbe7a4ad0baf97e190495c60723f97408d5b3800a12d", "kind": "structure", "alt": "L-Alanine three times. A skeleton with one full wedge to NH2. The same carbon with its groups in letters, where the hydrogen is still missing. The same with a broken wedge to the hydrogen, on the side away from you."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
