@@ -85,7 +85,11 @@ For our coins the median is 2.495 g, the MAD is 0.030 g and the width is 0.044 g
 Twenty simulated coins. The bar goes one width to each side of the median. The mean stands to the right of the heap, where there is no coin.
 :::
 
-And the test of Grubbs? The mean is 2.58 g, $s = 0.22$ g, and so $G = (3.10 - 2.58)/0.22 = 2.40$. This is below 2.71. The test finds nothing, although a child would point at the three dots. They hide each other (@sec:odd-masking). With one old coin among nineteen new ones, $G$ would be about 4, and with two about 2.9. The third one makes the test blind.
+And the test of Grubbs? The mean is 2.58 g, $s = 0.22$ g, and so $G = (3.10 - 2.58)/0.22 = 2.40$. This is below 2.71. The test finds nothing, although a child would point at the three dots. They hide each other (@sec:odd-masking). With one old coin among nineteen new ones, $G$ would be about 4, and with two about 2.9. The third one makes the test blind (@fig:odd-lab-goes-blind).
+
+::: figure fig:odd-lab-goes-blind {fig=f3-10-lab-goes-blind width=0.8}
+How far a heavy coin lies from the mean of twenty, in units of $s$, when one to five of them are heavy. Computed for two kinds of coins without any scatter. The more heavy coins there are, the less the test sees.
+:::
 
 ## Now the years
 
@@ -114,7 +118,9 @@ So what do you report? One mean of 2.58 g describes no coin at all. There are tw
 
 **The particles:** a zinc atom is a little heavier than a copper atom. It has 65.4 against 63.5 atomic mass units. So if the new coin had as many atoms as the old one, it would be the heavier one. It must have fewer, and you can count them:
 
-$$ N_\text{old} = \frac{\qty{3.11}{g}}{\qty{63.64}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = 2.94\times10^{22}, \qquad N_\text{new} = \frac{\qty{2.50}{g}}{\qty{65.33}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = 2.30\times10^{22}. $$
+$$ N_\text{old} = \frac{\qty{3.11}{g}}{\qty{63.64}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = 2.94\times10^{22}, $$
+
+$$ N_\text{new} = \frac{\qty{2.50}{g}}{\qty{65.33}{g/mol}}\times\qty{6.022e23}{mol^{-1}} = 2.30\times10^{22}. $$
 
 The two molar masses are the means of each mixture. Both coins are 19.05 mm wide and 1.52 mm thick [@wikipediapennyus2026]. So where the old coin has 100 atoms, the new one has 78. In zinc the atoms take more room (@fig:odd-lab-same-size).
 
@@ -131,7 +137,7 @@ An old and a new cent, and a square of the same size from each, drawn flat. It h
 A scale does not see everything. The British penny changed in 1992 from bronze to steel under a skin of copper, and its mass stayed at 3.56 g [@wikipediapennyuk2026]. Weigh twenty of them, and you find one heap and no far coin. Then the magnet comes, and some hang on it and some do not (@fig:odd-lab-magnet).
 
 ::: figure fig:odd-lab-magnet {fig=f3-10-lab-magnet width=1}
-Four coins at the scale and at the magnet, with the masses that the mint gives them. The scale tells the two cents apart, and the magnet does not. For the two pennies it is the other way round.
+Four coins at the scale and at the magnet, with the masses from their descriptions [@wikipediapennyus2026; @wikipediapennyuk2026]. The scale tells the two cents apart, and the magnet does not. For the two pennies it is the other way round.
 :::
 
 So "no outlier" means no outlier in this one property. A coin that does not belong can sit in the middle of the heap.

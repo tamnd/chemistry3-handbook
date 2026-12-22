@@ -8,7 +8,11 @@ title: The flour, with a limited vote
 
 In @sec:odd-four-ways a value had all of its vote or none. The mean lets 28.95 vote like every other result, and if you strike it out, the vote is gone. The median lets each result say only "above" or "below". Is there something between these?
 
-There is. The chemists who first printed the flour recommend it, and NIST uses it for this set [@possolo2015, example E22]. Each result may pull at the middle, but only up to a limit. A result that lies farther out pulls as hard as one at the limit, and no harder. We call this the limited vote. Its name in the books is the estimator of Huber, after the statistician who proposed it.
+There is. The chemists who first printed the flour recommend it, and NIST uses it for this set [@possolo2015, example E22]. Each result may pull at the middle, but only up to a limit. A result that lies farther out pulls as hard as one at the limit, and no harder. We call this the limited vote (@fig:odd-lab-three-pulls). Its name in the books is the estimator of Huber, after the statistician who proposed it.
+
+::: figure fig:odd-lab-three-pulls {fig=f3-10-lab-three-pulls width=1}
+The pull of one result at the middle, against its distance from the middle. For the mean it grows without end. For the median only the side counts. The limited vote grows at first and then stays level.
+:::
 
 And there is a second question. For the mean you have a formula for the uncertainty. For such a new rule you have none. How do you find its uncertainty?
 
