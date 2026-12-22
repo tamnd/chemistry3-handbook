@@ -16,13 +16,14 @@ Five tubes and what each of them is there for. Tube 5 has to melt too early. If 
 
 ::: safety {ghs=GHS05,GHS07,GHS08}
 
-- **Hazard:** salicylic acid. Signal word Danger. H302 harmful if swallowed, H318 causes serious eye damage, H361d suspected of damaging the unborn child [@pubchem2026]. Whoever is pregnant or may be does not work with it, and tells the teacher.
-- **Hazard:** aspirin. The registry of the EU has no classification for it that all companies must use. Most of those that report it write "Warning" and H302, harmful if swallowed, and about a fifth of them add H315, H319 and H335: it irritates skin, eyes and airways [@pubchem2026]. Whoever does not tolerate aspirin as a medicine keeps away from the powder and says so.
+- **Hazard:** salicylic acid. Signal word Danger. H302 harmful if swallowed, H318 causes serious eye damage, H361d suspected of damaging the unborn child [@pubchem2026]. Whoever is pregnant or may be does not work with it. Nobody has to give a reason for not taking part.
+- **Hazard:** aspirin. The registry of the EU has no classification for it that all companies must use. Most of those that report it write "Warning" and H302, harmful if swallowed, and about a fifth of them add H315, H319 and H335: it irritates skin, eyes and airways [@pubchem2026]. Whoever does not tolerate aspirin as a medicine keeps away from the powder.
 - **Hazard:** the block. It looks the same hot and cold, and it stays hot for a long time after it is switched off. Nobody touches it or the tubes in it.
-- **Hazard:** the glass tubes. They are as thin as a straw of grass and cut like a needle when they break.
-- **Wear:** safety glasses with side shields, for each person at the bench and for each person who looks on, from the first powder to the last tube. A laboratory coat, and gloves of nitrile while powders are ground.
+- **A burn:** tell the trained person at once and hold it under cool running water for 20 minutes. A large burn, or a burn in the face, needs a doctor at once [@nhsburns2026].
+- **Hazard:** the glass tubes. They are as thin as a straw of grass and cut like a needle when they break. Tell the trained person at once of a cut.
+- **Wear:** safety goggles that close around the eyes, for each person at the bench and for each person who looks on, from the first powder to the last tube. A laboratory coat, and gloves of nitrile while powders are ground.
 - **The air:** grind under a hood, because the dust of both powders irritates the airways.
-- **In an eye:** rinse at once with plenty of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **In an eye:** rinse at once with plenty of running water, and tell the trained person at once, who calls the emergency number or the poison centre while you rinse. Do not stop until they tell you to.
 - **On the skin:** wash the powder off with water and soap.
 - **Throw away:** the laboratory collects the tubes in the box for sharp glass and the powders in the bottle for solid waste.
 - **Never a medicine.** Nobody swallows anything that was made in a laboratory, however white it is.

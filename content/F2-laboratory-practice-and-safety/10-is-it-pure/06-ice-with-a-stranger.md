@@ -17,7 +17,7 @@ Before the first ice cube, fill in the sheet of Chapter 1. For this lab it looks
 | Task, date, who, who is near | Ice with a stranger; ______ ; ______ ; an adult is there the whole time |
 | Recognize: what can do harm? | ice with salt, which is colder than 0 °C; splashes; water on the floor; the batteries in the scale and in the thermometer |
 | Assess: how bad, how likely? | cold that is held against the skin can injure it, so nobody does it; a splash or a wet floor is likely |
-| Minimize: what makes it safer? | open plastic cups, a dry cloth around the cup, a long spoon, glasses, towels under everything |
+| Minimize: what makes it safer? | open plastic cups, a dry cloth around the cup, a long spoon, glasses for everybody, towels under everything |
 | Prepare: what if it goes wrong? | a tap is near, and the numbers for help are written down |
 | Where does it go when I am finished? | into the sink with much water |
 | What would make me stop? | a splash in an eye, skin that hurts or goes numb, or a small child at the table |
@@ -30,15 +30,15 @@ Three cups hold the same ice and the same water, and two of them get salt. A the
 
 - **Who:** an adult is there the whole time. Children help from six years on, and none under six years is at the table.
 - **The cold:** ice with salt is colder than 0 °C, and it can freeze the skin. So nobody touches it, holds it in a hand or puts it on the skin, not even for a moment and not as a dare. Hold the cup at the rim with a dry cloth, and stir with a long spoon.
-- **Wear:** safety glasses, you and the adult, because cold salt water splashes when it is stirred.
+- **Wear:** safety glasses, everybody at the table, because cold salt water splashes when it is stirred.
 - **Cups:** three open cups of plastic. No glass, because wet hands drop it, and no lid on any cup.
 - **Ice:** take small cubes as they are. Nobody breaks ice with a hammer, because its splinters fly.
-- **Not for food.** Nobody eats the ice or the salt, or drinks from the cups. The spoon and the cups do not go back to the kitchen.
+- **Not for food.** Nobody eats the ice or the salt, or drinks from the cups. The spoon, the sieve and the cups do not go back to the kitchen.
 - **The batteries:** the scale and the thermometer can have a button battery in them. A child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. The lids stay closed, and after the lab both things go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **The floor:** put towels under the cups and wipe up each spill at once, because a wet floor is slippery.
 - **In an eye:** rinse at once with plenty of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **Throw away:** ice, salt and water go into the sink, with much water after them, and not on a plant.
-- **If skin hurts, turns white or goes numb,** stop and call a doctor or the emergency number of your country. Write this number and the number of the poison centre here before you start: ______
+- **If skin hurts, turns white or goes numb,** stop, and call a doctor or the emergency number of your country at once. Until help comes, hold the place in warm, not hot, water, and do not rub it [@nhsfrostbite2026]. Write this number and the number of the poison centre here before you start: ______
 
 :::
 
@@ -120,11 +120,13 @@ These are the causes that we expect, because nobody has sent us a result yet.
 
 - **Cup 0 does not come to 0 °C.** Within a degree it is the thermometer. If it shows 3 °C, you did not stir, or there is too little ice.
 - **Cup 0 shows less than 0 °C.** The ice came straight from the freezer and is colder than its melting point. Wait until its surface is wet, and stir again.
-- **The salt lies on the ground.** Large grains take minutes. Take fine salt, and stir from the bottom.
+- **The salt lies at the bottom.** Large grains take minutes. Take fine salt, and stir from the bottom.
 - **It is not as cold as in the table.** Large cubes melt slowly, because they have little surface, and the room is faster than they are. Smaller cubes help.
 - **The two cups end at the same temperature.** Is there still ice in both? Without ice the law has nothing to say.
 
 ## Change one thing
+
+The safety box of the lab holds for each of these as well: the adult, the glasses, the open cups, and nobody touches the ice.
 
 - Take 10 g of sugar in place of the salt, with new ice and new water. A molecule of sugar weighs 342 g/mol and does not fall apart. We foretell only −1 °C. Which of the two reasons does more, the weight or the falling apart?
 - Take 200 g of ice and 50 g of water with 5 g of salt. Is the first reading lower? The law speaks about the liquid and not about the ice. Say what you expect before you try it.

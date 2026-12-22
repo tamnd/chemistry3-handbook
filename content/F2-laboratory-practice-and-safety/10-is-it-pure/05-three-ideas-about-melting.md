@@ -5,7 +5,7 @@ title: Three ideas about melting
 Each of these ideas sounds like good sense, and most people who have worked in a laboratory once believed one of them. Read the question and answer it before you go on.
 
 ::: misconception mis:mel-in-the-middle (A mix does not melt in the middle)
-Solid A melts at 100 °C and solid B at 140 °C. You grind equal parts of both. Where does the mix melt?
+Solid A melts at 100 °C and solid B at 140 °C. Somebody grinds equal parts of both. Where does the mix melt?
 
 "At 120 °C" is what the mean of two numbers would say. It works for the temperature of cold and hot water that you pour together, because there one liquid gives heat to the other. A melting point is nothing that can be given. Each solid is a stranger to the other, and a stranger pulls the end of the melting down (@sec:mel-how-far). The mix is wet long before 100 °C, and its last crystal goes somewhere below 140 °C. In @fig:mel-sharp-mixed the full line runs below the straight line that would join the two pure solids, everywhere. We have found no study that asked learners this question.
 :::
