@@ -25,14 +25,11 @@ Your eyes cannot decide. The glass looks the same in all three cases. To decide,
 After this chapter you can:
 
 - read the rate of a reaction from a table and from a graph, with its unit;
-- say what the wait of the clock measures, and compute a rate from one time;
-- find the order of a reaction from measured times, and say how sure you are;
+- find the order of a reaction from measured times or from the shape of one curve, and say how sure you are;
 - foretell the time of a clock that nobody has mixed yet;
-- tell the order from the shape of one curve, and compute what is left after a time from the half-life;
 - say why ten degrees change a rate so much, and what the activation energy has to do with it;
 - find an activation energy from rate constants, and foretell a rate at a temperature where nobody measured it;
-- add up the steps of a mechanism, find its intermediates, and test it with a measured rate law;
-- say which step sets the pace, and why a glass keeps the time while a box with a few molecules does not.
+- test a mechanism with a measured rate law, and say which step sets the pace.
 
 ## Are you ready?
 
@@ -40,7 +37,7 @@ After this chapter you can:
 2. A straight line goes through the points $(2, 10)$ and $(6, 4)$. What is its slope? Volume S14 of the school books has the slope of a graph.
 3. Hydrogen peroxide, $\ce{H2O2}$, turns iodide ions, $\ce{I-}$, into iodine, $\ce{I2}$. Hydrogen ions, $\ce{H+}$, take part, and water forms. Write the equation so that atoms and charge balance. Chapter 1 of this volume shows how.
 4. What is the derivative of $f(t) = 10 - 3t$, and what does it say about the graph? Read math3:N1, Chapter 7, if you need to.
-5. For which $x$ is $e^x = \frac{1}{2}$? Use the $\ln$ key of a calculator. The logarithm is in math3:N1, Chapter 16.
+5. For which $x$ is $e^x = \frac{1}{2}$? Use the button $\ln$ of a calculator. The logarithm is in math3:N1, Chapter 16.
 
 The answers are \qty{0.0080}{mol/L}; $-1.5$; $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}$; $-3$, the slope of the line at each point; $x = -\ln 2 = -0.693$.
 
