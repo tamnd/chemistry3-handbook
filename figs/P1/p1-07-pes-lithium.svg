@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.69pt" height="133.27pt" viewBox="0 0 292.69 133.27">
 <!-- figure p1-07-pes-lithium from figs/P1/p1-07-pes-lithium.py, function pes_lithium; fig:per-pes-lithium -->
-<metadata id="m3-figure">{"name": "p1-07-pes-lithium", "source": "figs/P1/p1-07-pes-lithium.py", "function": "pes_lithium", "labels": ["fig:per-pes-lithium"], "sha256": "c207945edbaafea952ce75a3a9ab68ce8b45d78aaa51f75b12a70b04f1704538", "kind": "spectrum", "alt": "The spectrum of lithium. A peak for two electrons stands at 64.4 eV and a peak for one electron at 5.4 eV. A bracket says: twelve times deeper."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-pes-lithium", "source": "figs/P1/p1-07-pes-lithium.py", "function": "pes_lithium", "labels": ["fig:per-pes-lithium"], "sha256": "2cbc3c58e39b88d3c6f2bb4688b6c6b55de9b7c54c5d1dc0414a75d416481217", "kind": "spectrum", "alt": "The spectrum of lithium. A peak for two electrons stands at 64.4 eV and a peak for one electron at 5.4 eV. A bracket says: twelve times deeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

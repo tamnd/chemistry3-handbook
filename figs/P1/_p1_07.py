@@ -20,6 +20,7 @@ ACC = "#0F6868"
 WARM = "#B45309"
 BLOCK = {"s": "#1D4ED8", "p": "#B45309", "d": "#0D9488", "f": "#86198F"}      # the four blocks, in this order
 LETTER = "spdf"
+RIDGE = {"1s": "#1D4ED8", "2s": "#B45309", "2p": "#0D9488", "3s": "#86198F", "3p": "#BE123C"}      # one colour for one ridge
 ROOMS = {"s": 1, "p": 3, "d": 5, "f": 7}
 _ROWS = yaml.safe_load((Path(__file__).resolve().parents[2] / "elements.yaml").read_text(encoding="utf-8"))
 _ROWS = _ROWS if isinstance(_ROWS, list) else _ROWS["elements"]
@@ -118,7 +119,7 @@ def log_axis(f, ticks, name="depth of the level", unit="eV", words=True):
 
 
 def spectrum(c, symbol, box, lo=3, hi=5000, top=6.6, ticks=(1000, 100, 10), axis=True, names=True, s=0.022,
-             levels=None, colour=ACC, numbers=True):
+             levels=None, colour=ACC, numbers=True, push=None):
     """The spectrum of one element: a peak for each subshell, with its name and its electrons."""
     f = ph.Frame(c, (math.log10(hi), math.log10(lo)), (0, top), box=box)
     rows, held = levels or LEVELS[symbol], fill(el.element(symbol).number) if levels is None else None
@@ -128,7 +129,7 @@ def spectrum(c, symbol, box, lo=3, hi=5000, top=6.6, ticks=(1000, 100, 10), axis
         if names:
             c.label(f(math.log10(e), n), rf"\mathrm{{{name}}}", pos="above", gap=3)
         if numbers:
-            c.label(f(math.log10(e), n), f"{e:.4g}" if e >= 1000 else f"{e:.1f}", pos="above", gap=13 if names else 3,
+            c.label(f(math.log10(e) + (push or {}).get(name, 0), n), f"{e:.4g}" if e >= 1000 else f"{e:.1f}", pos="above", gap=13 if names else 3,
                     size="footnotesize")
     log_axis(f, ticks, words=axis)
     return f

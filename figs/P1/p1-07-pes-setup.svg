@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.36pt" height="165.67pt" viewBox="0 0 280.36 165.67">
 <!-- figure p1-07-pes-setup from figs/P1/p1-07-pes-setup.py, function pes_setup; fig:per-pes-setup -->
-<metadata id="m3-figure">{"name": "p1-07-pes-setup", "source": "figs/P1/p1-07-pes-setup.py", "function": "pes_setup", "labels": ["fig:per-pes-setup"], "sha256": "d838bf728bc0092e40586bb0eb123b74dc846498d345fbb5e2e1be80d4eed093", "kind": "apparatus", "alt": "A photoelectron spectrometer in section. A lamp at the left sends light into a box with a gas at low pressure. An electron leaves an atom upwards, enters the gap between two curved plates, and only an electron with the right speed reaches the counter at the other end. A pump keeps the inside empty."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-pes-setup", "source": "figs/P1/p1-07-pes-setup.py", "function": "pes_setup", "labels": ["fig:per-pes-setup"], "sha256": "754b431d77b7d0738c94aecf38e9517a9e7196129d96806b2443ab4038837b0d", "kind": "apparatus", "alt": "A photoelectron spectrometer in section. A lamp at the left sends light into a box with a gas at low pressure. An electron leaves an atom upwards, enters the gap between two curved plates, and only an electron with the right speed reaches the counter at the other end. A pump keeps the inside empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
