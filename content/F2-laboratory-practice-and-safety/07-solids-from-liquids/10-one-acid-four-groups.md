@@ -4,7 +4,7 @@ title: One acid, four groups
 
 **For a school or university laboratory only.** Benzoic acid can damage an eye for good, and here it stands in boiling water. This page tells you what the experiment shows, what a chemist sees at each step, and how to judge the crystals afterwards. It leaves out amounts, settings and times. The working instructions and the safety plan come from your laboratory. We invented the four groups and their numbers, and no person has tested this page yet.
 
-::: lab lab:cry-benzoic (Four groups clean one acid) {kind=supervised}
+::: lab lab:cry-benzoic (Four groups clean one acid) {kind=supervised data=benzoic-plates}
 
 **What it shows.** Four groups recrystallize the same raw benzoic acid from water. All of them end with a white solid on a plate. Two numbers tell which plate is good: how much there is, and how it melts.
 
@@ -24,23 +24,22 @@ title: One acid, four groups
 **What the chemist sees.**
 
 | Step | In the glass | What it means |
-| --- | --- | --- |
+| --------- | ------------------------------------ | ------------------------------------ |
 | Dissolve | The white solid gets less with each portion of hot water. A few dark grains stay. | These grains are not the acid. More water will not help them. |
 | Filter hot | A clear liquid runs through. The dark grains lie on the paper. | If white needles grow in the funnel, it was too cold. |
 | Cool | For minutes nothing happens. Then there are shining flakes, and in the end the flask is full of them. | The solution came to its limit, went over it, and then the first crystal grew. |
-| Ice | Some more flakes | The curve still falls a little. |
 | Filter and wash | A white cake. The filtrate is clear. | The filtrate is full of acid, though it looks like water. |
 | Dry | The cake falls apart into light flakes. | Only two equal masses say that it is dry. |
 
 **The invented notebook.** All masses are in percent of the raw solid. The raw solid is 90 percent benzoic acid. The other 10 percent are dirt that dissolves well in water, and the few dark grains weigh hardly anything.
 
-| Group | Note in the book | First day | Third day | Melts at, °C |
-| --- | --- | --- | --- | --- |
+| Group | Note in the book | First day | Third day | Melts, °C |
+| ----- | -------------------------------------------- | ------- | ------- | --------- |
 | raw | | | | 110 to 117 |
 | A | cooled on the bench to 20 °C | 86 | 80 | 121 to 122 |
-| B | dark grains would not dissolve, so we took four times the water of A; then as A | 64 | 58 | 121 to 122 |
-| C | from the hot plate straight into ice; a fine powder | 98 | 88 | 115 to 119 |
-| D | as A; weighed after an hour, then we had to go | 112 | not weighed | 104 to 118 |
+| B | dark grains did not dissolve, so we took four times the water of A | 64 | 58 | 121 to 122 |
+| C | straight into ice; a fine powder | 98 | 88 | 115 to 119 |
+| D | as A; weighed after an hour, then we had to go | 112 | none | 104 to 118 |
 
 **Your work.**
 
