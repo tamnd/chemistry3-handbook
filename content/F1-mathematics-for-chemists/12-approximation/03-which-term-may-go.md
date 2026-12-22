@@ -153,7 +153,7 @@ The loop. It ends when two values in a row agree in the digits that you need.
 
 Take all weak acids and all concentrations at once. @fig:apx-where-it-holds has the $\mathrm{p}K_\mathrm{a}$ on one axis and the concentration on the other. Each point is a solution, and the colour says how wrong the short formula is there.
 
-::: figure fig:apx-where-it-holds {fig=f1-12-where-it-holds width=1}
+::: figure fig:apx-where-it-holds {fig=f1-12-where-it-holds width=1 interactive=short-formula-map}
 Where the short formula is right within 1 and within 5 percent of $h$, computed against the full equation @eq:pro-cubic with the water. The dots are ethanoic acid (4.76), hydrofluoric acid (3.16) and the ammonium ion (9.25), each with 0.001 mol/L [@iupac2026].
 :::
 

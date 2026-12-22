@@ -30,7 +30,7 @@ Four ways to make a calculation shorter or safer, how the error of each one beha
 | steps for a weak acid | @eq:apx-factor | each step multiplies the error by $-f/(2(1 - f))$ |
 | $a - b$ for nearly equal numbers | @eq:apx-lost | the shares of the errors grow by $a/(a - b)$ |
 
-The first three lines and the last one are mathematics. In the line of the spring, $a$ says how narrow the well of the bond is, and the curve itself comes from a simple model of a bond (@eq:apx-well). The lines about the acid leave out the water and the forces between the ions.
+The first three lines and the last one are mathematics. In the line of the spring, $a$ says how narrow the well of the bond is, and the curve itself comes from the simple model behind @eq:apx-well. The lines about the acid leave out the water and the forces between the ions.
 
 ## Symbols
 
