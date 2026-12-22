@@ -184,7 +184,7 @@ Stop at an end $b$ first and use @eq:are-power with the power $-n$. Ask what $b^
 ::: solution exr:are-endless-powers
 1. For every $n$ but 1 the area up to $b$ is $(1 - b^{1-n})/(n - 1)$. If $n$ is larger than 1, then $b^{1-n}$ goes to zero, and $1/(n - 1)$ is left. If $n$ is smaller than 1, it grows without a limit. For $n = 1$ the area is $\ln b$, and that grows without a limit too. So $n = 1$ is the border, and it belongs to the endless side.
 2. The work is the area under $B/r^2$ from $r_0$ on, which is $B/r_0 = 1.3894 \times 10^5/282 = 492.7$ kJ/mol.
-3. Up to $10\,r_0$ the work is $B/r_0 - B/(10\,r_0)$, so 90 percent, 443 kJ/mol. The first few hundred picometres cost nearly everything.
+3. Up to $10\,r_0$ the work is $B/r_0 - B/(10\,r_0)$, so 90 percent, 443 kJ/mol. Half of the work is done when the distance has doubled, after the first 282 pm.
 4. The work up to the distance $r$ would be a constant times $\ln(r/r_0)$. Each further factor of ten in the distance would cost the same again, and no pair of ions could ever be parted for good.
 :::
 
@@ -207,7 +207,7 @@ The term $bx$ gives nothing in a strip that is even on both sides of zero. For t
 :::
 
 ::: answer exr:are-tail
-1. 598.5 mV s. 2. By 0.67 each time, an exponential with $\tau$ = 5 s. 3. 7.5 mV s. 4. He finds 495, about a sixth too little. 5. About 6 percent.
+1. 598.5 mV s. 2. By 0.67 each time, an exponential with $\tau$ = 5 s. 3. 7.5 mV s. 4. He finds 494, about a sixth too little. 5. About 6 percent.
 :::
 
 ::: hint exr:are-tail
