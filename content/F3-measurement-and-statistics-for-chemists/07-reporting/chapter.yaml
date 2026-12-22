@@ -1,7 +1,7 @@
 title: Reporting
 budget: 31
-concepts: [significant-digits]
-figures: [f3-07-opening, f3-07-one-digit-or-two, f3-07-cost-of-rounding, f3-07-digits-in-grey, f3-07-school-rule-fails]
+concepts: [significant-digits, coverage-factor, confidence-interval]
+figures: [f3-07-opening, f3-07-one-digit-or-two, f3-07-cost-of-rounding, f3-07-digits-in-grey, f3-07-school-rule-fails, f3-07-four-meanings, f3-07-back-to-u, f3-07-same-number, f3-07-hundred-intervals, f3-07-two-readings, f3-07-chance-to-bracket, f3-07-fat-tails, f3-07-factor-of-student, f3-07-width-of-the-range, f3-07-three-views-interval]
 sims: []
-data: [rayleigh-1894]
-sources: [rayleigh1894, rayleighramsay1895, jcgm2008]
+data: [rayleigh-1894, youden-sp672]
+sources: [rayleigh1894, rayleighramsay1895, jcgm2008, student1908, oconnorgosset, youden1984, greenland2016]
