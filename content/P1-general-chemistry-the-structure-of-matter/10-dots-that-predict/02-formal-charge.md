@@ -66,8 +66,8 @@ The thiocyanate ion $\ce{SCN-}$ has carbon in the middle. Which drawing is the b
 *Choose.* Each sum is $-1$, as it must be. The third drawing has a charge of 2 and two charges more than needed, so it is out. Between the first two, the third rule decides. Nitrogen has the electronegativity 3.04 and sulfur 2.58, so the minus belongs to nitrogen, and the first drawing wins.
 :::
 
-::: figure fig:lew-thiocyanate-three {fig=p1-10-thiocyanate-three width=1}
-Three drawings of the thiocyanate ion. All have 16 electrons and full counts, and the charges of each add up to $-1$.
+::: figure fig:lew-thiocyanate-three {fig=p1-10-thiocyanate-three width=1 interactive=charge-chooser}
+Three drawings of the thiocyanate ion. All have 16 electrons and full counts, and the charges of each add up to $-1$. On the web page you move a pair from one bond to the other in four particles.
 :::
 
 Is that so? A crystal can answer, because X-rays measure the distances in it. In one crystal with free $\ce{SCN-}$ ions, the bond from C to S is 162.8 pm long and the bond from C to N is 115.3 pm long [@stephens1970]. @fig:lew-thiocyanate-ruler compares them with bonds about which there is no doubt.

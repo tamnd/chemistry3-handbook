@@ -1,0 +1,46 @@
+# P1, chapter 10. The ring of benzene as a mean of its two drawings. The reader chooses the share of the first drawing and turns
+# the ring by up to a sixth of a circle. The length of a side goes on a straight line from the single bond of ethane (153.6 pm)
+# to the double bond of ethene (133.9 pm), CCCBDB. This line is a rule of thumb; the measured sides are 139.7 pm. The still
+# picture is figs/P1/p1-10-benzene-equal-sides.py.
+inputs:
+  - key: share
+    label: {en: "Share of the first drawing, %", vi: "Phần của cách vẽ thứ nhất, %"}
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+  - key: turn
+    label: {en: "Turn the ring, degrees", vi: "Xoay vòng, độ"}
+    min: 0
+    max: 60
+    step: 5
+    start: 0
+readout:
+  - key: one
+    label: {en: "Three sides, estimate", vi: "Ba cạnh, ước tính"}
+    unit: "pm"
+    digits: 1
+  - key: two
+    label: {en: "The other three, estimate", vi: "Ba cạnh còn lại, ước tính"}
+    unit: "pm"
+    digits: 1
+say:
+  single:
+    en: "One drawing and nothing of the other: three sides as in ethene and three as in ethane. The measured ring is not like this: its six sides are equal."
+    vi: "Chỉ một cách vẽ, không có cách kia: ba cạnh như ở etilen và ba cạnh như ở etan. Vòng đo được không như vậy: sáu cạnh của nó bằng nhau."
+  mixed:
+    en: "The sides are still not equal. Turn the ring by 60°: it does not cover its outline."
+    vi: "Các cạnh vẫn chưa bằng nhau. Hãy xoay vòng 60°: nó không trùng với đường viền."
+  equal:
+    en: "Equal shares give equal sides, and a turn by 60° changes nothing. The measured sides are equal too: 139.7 pm, a little shorter than this mean."
+    vi: "Hai phần bằng nhau cho các cạnh bằng nhau, và xoay 60° không làm gì thay đổi. Các cạnh đo được cũng bằng nhau: 139,7 pm, ngắn hơn giá trị trung bình này một chút."
+# By hand: 153.6 - 19.7 times the share, and the same with the rest.
+checks:
+  - in: {share: 50, turn: 0}
+    out: {one: 143.75, two: 143.75, say: equal}
+  - in: {share: 100, turn: 60}
+    out: {one: 133.9, two: 153.6, say: single}
+  - in: {share: 0, turn: 0}
+    out: {one: 153.6, two: 133.9, say: single}
+  - in: {share: 70, turn: 30}
+    out: {one: 139.81, two: 147.69, say: mixed}

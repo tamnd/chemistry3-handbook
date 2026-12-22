@@ -1,0 +1,57 @@
+# P1, chapter 10. The number of outer electrons is fixed, and the reader moves pairs from one atom into the space between two.
+# The outer atoms get their lone pairs first, then the middle one, as in the five steps of the section. The still picture is
+# figs/P1/p1-10-five-steps.py.
+inputs:
+  - key: molecule
+    label: {en: "Molecule: 1 N₂, 2 O₂, 3 H₂CO, 4 HCN, 5 CO₂", vi: "Phân tử: 1 N₂, 2 O₂, 3 H₂CO, 4 HCN, 5 CO₂"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: extra
+    label: {en: "Pairs moved into the space between two atoms", vi: "Số cặp được chuyển vào giữa hai nguyên tử"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: electrons
+    label: {en: "Electrons on the table", vi: "Số electron trên bàn"}
+    digits: 0
+  - key: shared
+    label: {en: "Shared pairs", vi: "Số cặp dùng chung"}
+    digits: 0
+  - key: counts
+    label: {en: "Sum of the counts of all atoms", vi: "Tổng số electron mà các nguyên tử đếm được"}
+    digits: 0
+  - key: places
+    label: {en: "Places", vi: "Số chỗ"}
+    digits: 0
+say:
+  few:
+    en: "An atom counts too few electrons. No new electron may come, so move a lone pair into the space between two atoms. It then counts twice."
+    vi: "Có nguyên tử đếm được quá ít electron. Không được thêm electron mới, vì vậy hãy chuyển một cặp riêng vào giữa hai nguyên tử. Khi đó cặp này được đếm hai lần."
+  full:
+    en: "Each atom has its full count: {counts} in all, for {places} places. The {electrons} electrons are the same as at the start."
+    vi: "Mỗi nguyên tử đều đủ số electron: tổng cộng {counts}, cho {places} chỗ. Vẫn là {electrons} electron như lúc đầu."
+  many:
+    en: "Too many pairs are shared. The counts add up to {counts}, and there are only {places} places."
+    vi: "Có quá nhiều cặp dùng chung. Tổng số đếm được là {counts}, mà chỉ có {places} chỗ."
+# By hand: the sum of the counts is the number of electrons plus two for each shared pair (eq. lew-bond-count).
+checks:
+  - in: {molecule: 3, extra: 0}
+    out: {electrons: 12, shared: 3, counts: 18, places: 20, say: few}
+  - in: {molecule: 3, extra: 1}
+    out: {electrons: 12, shared: 4, counts: 20, places: 20, say: full}
+  - in: {molecule: 1, extra: 2}
+    out: {electrons: 10, shared: 3, counts: 16, places: 16, say: full}
+  - in: {molecule: 2, extra: 1}
+    out: {electrons: 12, shared: 2, counts: 16, places: 16, say: full}
+  - in: {molecule: 4, extra: 1}
+    out: {electrons: 10, shared: 3, counts: 16, places: 18, say: few}
+  - in: {molecule: 4, extra: 2}
+    out: {electrons: 10, shared: 4, counts: 18, places: 18, say: full}
+  - in: {molecule: 5, extra: 2}
+    out: {electrons: 16, shared: 4, counts: 24, places: 24, say: full}
+  - in: {molecule: 5, extra: 3}
+    out: {electrons: 16, shared: 5, counts: 26, places: 24, say: many}

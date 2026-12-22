@@ -87,11 +87,13 @@ With one single bond, eleven electrons are left. If chlorine has five of them an
 :::
 
 ::: answer exr:lew-unknown-ion
-The charge is $1-$. Each oxygen has $-1$ and chlorine has $+1$. It is the ion $\ce{ClO2-}$.
+The charge is $1-$. Each oxygen has $-1$ and chlorine has $+1$. It is the ion $\ce{ClO2-}$. The model shows three balls in a bent row, and no lone pair and no charge.
 :::
 
 ::: solution exr:lew-unknown-ion
 The drawing has 8 pairs outside the bonds and 2 in them, so 20 electrons. The atoms bring $7 + 2 \times 6 = 19$. One electron is extra. By atoms: Cl $7 - 4 - 2 = +1$ and each O $6 - 6 - 1 = -1$, together $-1$.
+
+The model is one ball for chlorine in the middle with a ball for oxygen on each side. It shows which atoms are neighbours. It does not show the electrons, so nobody can count them in it, and the charge of the ion is lost too. The bend is not in the count of the dots. It comes from a measurement, or from the rules of the next chapter.
 :::
 
 ::: answer exr:lew-three-models

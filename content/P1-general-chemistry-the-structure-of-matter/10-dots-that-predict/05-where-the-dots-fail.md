@@ -92,6 +92,6 @@ Hydrogen stops at two. $\ce{BF3}$ has six round boron, and factories buy it in s
 1. Which of these need no drawing before you know that a single electron is left: $\ce{NO2-}$, $\ce{NO2}$, $\ce{HO2}$, $\ce{H2O2}$?
 2. The ion $\ce{BF4-}$ has four bonds at boron. Is it a case of too few?
 3. In $\ce{PF5}$ phosphorus has five lines. How many electrons does it count, and how many shared pairs does the rule of eight give?
-4. A friend says that the magnet proves the double bond of $\ce{O2}$ wrong. What does the length say?
+4. A friend says that the double bond of $\ce{O2}$ must be wrong, because of the magnet. What does the length say?
 5. Name one question about ammonia that the dots answer well and one that they do not.
 :::
