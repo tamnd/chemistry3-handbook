@@ -29,6 +29,14 @@ The formula carries the name of John Lennard-Jones. Test it at one point. At $r 
 
 This makes a bold test possible. In solid argon each atom touches 12 others, like an orange in a tight pile. That makes 12 valleys for each atom. But each valley belongs to two atoms, so we may count only six for one. To take a mole of atoms apart should cost about $6 \times \qty{1.19}{kJ/mol} = \qty{7.1}{kJ/mol}$. Boiling the liquid costs 6.5 kJ/mol [@rossini1952, p. 544]. In a liquid the pile is a little loose, and some neighbours are missing. The valley of two atoms explains the boiling of a whole pot.
 
+::: simulation sim:sti-sticky-balls (One valley and a whole gas) {sim=sticky-balls}
+The program gives argon atoms the valley of @eq:sti-well and lets them share a box. At each temperature it writes $pV/(RT)$, the number of @sec:real-gases that is 1 when the simple law is right. Beside it stands what the pushes add and what the pulls take away.
+
+- Run it without any change. Near which temperature do pushes and pulls cancel? Then give the gas more room with `-room 2`, and less with `-room 0.1`. Does the temperature move?
+- At 200 K the pulls take much more away than at 700 K, and yet the valley is the same. What has changed?
+- In a thin gas the program lets them cancel at 489 K. Measured argon does it near 406 K [@webbook2026, argon, isobar at 1 bar]. Try a valley of another shape, `-depth 0.990 -bottom 381.5`. What can a formula have right at the bottom of the valley and still have wrong?
+:::
+
 ## How can a neutral atom pull?
 
 We know now how strong the pull is. We do not know where it comes from. An argon atom has 18 electrons and 18 protons, and seen from afar they cancel.

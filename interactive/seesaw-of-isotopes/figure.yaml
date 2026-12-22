@@ -1,0 +1,49 @@
+# F3, chapter 12. One hundred atoms of copper on a light ruler, each pile at the mass of its isotope, and a knife edge at the
+# mean. The slider changes how many of the hundred are heavy. The masses are 62.92960 and 64.92779 u (NIST, Atomic Weights and
+# Isotopic Compositions with Relative Atomic Masses). The still picture is figs/F3/f3-12-seesaw-of-isotopes.py.
+inputs:
+  - key: n
+    label: {en: "Heavy atoms among the 100", vi: "Số nguyên tử nặng trong 100"}
+    min: 0
+    max: 100
+    step: 1
+    start: 31
+readout:
+  - key: mean
+    label: {en: "Balance point", vi: "Điểm cân bằng"}
+    unit: "u"
+    digits: 2
+  - key: left
+    label: {en: "Arm to the light atoms", vi: "Cánh tay đòn tới nguyên tử nhẹ"}
+    unit: "u"
+    digits: 2
+  - key: right
+    label: {en: "Arm to the heavy atoms", vi: "Cánh tay đòn tới nguyên tử nặng"}
+    unit: "u"
+    digits: 2
+say:
+  start:
+    en: "About the copper of a wire. The balance point is at 63.55 u. Change the number of heavy atoms."
+    vi: "Gần như đồng trong dây điện. Điểm cân bằng ở 63,55 u. Hãy đổi số nguyên tử nặng."
+  light:
+    en: "{light} light atoms against {n} heavy ones. The balance point is nearer to the light pile."
+    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm cân bằng gần chồng nhẹ hơn."
+  heavy:
+    en: "{light} light atoms against {n} heavy ones. The balance point is nearer to the heavy pile."
+    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm cân bằng gần chồng nặng hơn."
+  even:
+    en: "Fifty against fifty. Only now is the balance point halfway between the two masses."
+    vi: "Năm mươi và năm mươi. Chỉ lúc này điểm cân bằng mới nằm giữa hai khối lượng."
+  one:
+    en: "One kind of atom is left, and the balance point is its mass."
+    vi: "Chỉ còn một loại nguyên tử, và điểm cân bằng là khối lượng của nó."
+# By hand: 0.69 * 62.92960 + 0.31 * 64.92779 = 63.54904, and 63.54904 - 62.92960 = 0.61944. With 50 the mean is 63.92869.
+checks:
+  - in: {n: 31}
+    out: {mean: 63.5490389, left: 0.6194389, right: 1.3787511, light: 69, say: start}
+  - in: {n: 50}
+    out: {mean: 63.928695, light: 50, say: even}
+  - in: {n: 0}
+    out: {mean: 62.9296, say: one}
+  - in: {n: 80}
+    out: {mean: 64.528152, light: 20, say: heavy}

@@ -1,0 +1,1 @@
+- Added: `data/F2/solvent-table`: ten solvents with boiling point, flash point, vapour pressure, density and heat of vaporization, for Chapters 6 and 8 of F2.

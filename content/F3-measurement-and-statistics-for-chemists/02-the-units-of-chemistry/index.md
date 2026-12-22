@@ -53,4 +53,4 @@ The answers: 1.5 percent; 5.0 mol; $1\times10^{-6}$; 1.24 cm, where the unit bec
 
 ## Predict
 
-A meter shows the sugar in a drop of blood: 100. In another country a second meter gets a drop from the same finger, and it shows 5.6. Both meters are good. Is one of the two drops sweeter? What would you ask before you answer? Write it down. We come back to it when we change one unit into another inside the same liquid.
+A meter shows the sugar in a drop of blood: 100. In another country a second meter gets a drop from the same finger, and it shows 5.6. Both meters are good. Is one of the two drops sweeter? What would you ask before you answer? Write it down. We come back to it in @sec:usi-grams-or-moles.

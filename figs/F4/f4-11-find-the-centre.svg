@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-find-the-centre from figs/F4/f4-11-find-the-centre.py, function find_the_centre; fig:han-find -->
-<metadata id="m3-figure">{"name": "f4-11-find-the-centre", "source": "figs/F4/f4-11-find-the-centre.py", "function": "find_the_centre", "labels": ["fig:han-find"], "sha256": "0b5e72cd3f14439e9dccecb22af4e58d1f0b5154132640c912d394d947b028f8", "kind": "structure", "alt": "Skeletal formulas of limonene with one centre, menthol with three, lactic acid with one and ibuprofen with one. A dot marks each centre."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-find-the-centre", "source": "figs/F4/f4-11-find-the-centre.py", "function": "find_the_centre", "labels": ["fig:han-find"], "sha256": "4c48b5486e951bcd75b7786e8f58d283adc8818bff7447e1e9566674b99393c2", "kind": "structure", "alt": "Skeletal formulas of limonene with one centre, menthol with three, lactic acid with one and ibuprofen with one. A dot marks each centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

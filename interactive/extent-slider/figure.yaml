@@ -3,7 +3,7 @@
 # The still picture is figs/P2/p2-01-extent-slider.py.
 inputs:
   - key: xi
-    label: {en: "Extent, mmol", vi: "Mức độ phản ứng, mmol"}
+    label: {en: "Extent, mmol", vi: "Độ tiến triển, mmol"}
     min: 0
     max: 40
     step: 1
@@ -22,7 +22,7 @@ inputs:
     start: 5
 readout:
   - key: max
-    label: {en: "Largest extent, mmol", vi: "Mức độ lớn nhất, mmol"}
+    label: {en: "Largest extent, mmol", vi: "Độ tiến triển lớn nhất, mmol"}
     digits: 1
   - key: gas
     label: {en: "CO₂ now, g", vi: "CO₂ lúc này, g"}
@@ -30,19 +30,19 @@ readout:
 say:
   start:
     en: "Nothing has happened yet. Only the two powders are there."
-    vi: "Chưa có gì xảy ra. Chỉ có hai loại bột."
+    vi: "Chưa có gì xảy ra. Trên bàn chỉ có hai thứ bột."
   runs:
     en: "Each step takes three of soda for one of acid, and both reactants are still there."
-    vi: "Mỗi bước dùng ba soda cho một acid, và cả hai chất phản ứng vẫn còn."
+    vi: "Mỗi bước lấy ba baking soda cho một acid, và cả hai chất phản ứng vẫn còn."
   soda:
     en: "The next step is impossible: there is too little soda left. The soda decides."
-    vi: "Không thể có bước tiếp theo: soda còn lại quá ít. Soda quyết định."
+    vi: "Không thể có bước tiếp theo: baking soda còn quá ít. Baking soda quyết định."
   acid:
     en: "The next step is impossible: there is too little acid left. The acid decides."
-    vi: "Không thể có bước tiếp theo: acid còn lại quá ít. Acid quyết định."
+    vi: "Không thể có bước tiếp theo: acid còn quá ít. Acid quyết định."
   beyond:
     en: "This cannot be. An amount would be less than zero. Go back until all bars stand above the line."
-    vi: "Điều này không thể xảy ra. Một lượng chất sẽ nhỏ hơn không. Hãy lùi lại đến khi mọi cột nằm trên đường."
+    vi: "Không thể như thế này: có một lượng chất nhỏ hơn không. Hãy lùi lại cho đến khi mọi cột đều nằm phía trên đường ngang."
 # By hand: 5 g / 84.006 g/mol = 59.52 mmol of soda, 5 g / 192.123 g/mol = 26.02 mmol of acid, 59.52 / 3 = 19.84.
 # CO2 at 10 mmol: 30 mmol * 44.009 g/mol = 1.320 g. At 19 mmol: 57 mmol = 2.509 g. The next step, 20, is past 19.84.
 # 10 g of soda allow 39.68 mmol, and 2 g of acid allow 10.41 mmol. At 40 mmol: 120 mmol = 5.281 g.

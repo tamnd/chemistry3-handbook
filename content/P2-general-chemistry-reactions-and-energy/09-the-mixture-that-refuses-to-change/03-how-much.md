@@ -59,14 +59,24 @@ The capacity of two ethanoate buffers against the pH, from @eq:buf-capacity. The
 One step away from the top of the hill a third is left, and two steps away 4 percent. That is the reason for the rule of the last section that a buffer works about one step to each side. And look at the walls. At pH 1 a solution already holds \qty{0.1}{mol/L} of $\ce{H3O+}$, and a little more changes nothing. So strong acids and strong bases resist too, in their own way. In the middle water has no resistance at all. At pH 7 its $\beta$ is \qty{0.0000005}{mol/L}, and this is why the pH of pure water is so hard to measure. A trace of anything moves it.
 
 ::: example ex:buf-capacity (How much buffer do I need?)
-*Known case first.* The mixture of Section 1 has $c = \qty{0.20}{mol/L}$, half and half. So $\beta = 0.576 \times 0.20 = \qty{0.115}{mol/L}$. The added \qty{1.0}{mmol} in 100 mL is \qty{0.010}{mol/L}, and the pH moves by $0.010/0.115 = 0.087$. The ratio gave 0.09.
+*Known case first.* The mixture of @sec:both-partners has $c = \qty{0.20}{mol/L}$, half and half. So $\beta = 0.576 \times 0.20 = \qty{0.115}{mol/L}$. The added \qty{1.0}{mmol} in 100 mL is \qty{0.010}{mol/L}, and the pH moves by $0.010/0.115 = 0.087$. The ratio gave 0.09.
 
 *Now a plan.* A reaction in 250 mL sets \qty{2.0}{mmol} of acid free, and the pH may move by 0.10 at most. How strong must the buffer be? The acid is $2.0/250 = \qty{0.0080}{mol/L}$. So $\beta$ must be $0.0080/0.10 = \qty{0.080}{mol/L}$, and at the best place $c = 0.080/0.576 = \qty{0.14}{mol/L}$. That is \qty{35}{mmol} in the 250 mL, or 17.5 of each.
 
 *Test with the ratio.* $\log_{10}\frac{17.5 - 2.0}{17.5 + 2.0} = \log_{10}\frac{15.5}{19.5} = -0.10$.
 :::
 
-The capacity is a slope, so use it for small changes only. For large ones go back to the millimoles and the ratio. How much acid takes an equal mixture down one whole step? Then the ratio must be 1 to 10. Of 22 parts, half and half is 11 and 11, and in the end it is 2 and 20. So 9 of the 11 parts of the base are gone. When the pH has moved by one step, four fifths of the buffer are used up, and the break is near.
+What would another strength have done? @fig:buf-plan-strength answers with the ratio. A third of the strength lets the pH fall three times as far. And more than \qty{0.14}{mol/L} buys less and less.
+
+::: figure fig:buf-plan-strength {fig=p2-09-plan-strength width=0.95}
+How far 2.0 mmol of strong acid takes the pH of 250 mL down, for a buffer with equal parts and $c$ mol/L of both partners together. Computed from the ratio.
+:::
+
+The capacity is a slope, so use it for small changes only. For large ones go back to the millimoles and the ratio. How much acid takes an equal mixture down one whole step? Then the ratio must be 1 to 10. Of 22 parts, half and half is 11 and 11, and in the end it is 2 and 20. So 9 of the 11 parts of the base are gone. When the pH has moved by one step, four fifths of the buffer are used up, and the break is near (@fig:buf-one-step-down).
+
+::: figure fig:buf-one-step-down {fig=p2-09-one-step-down width=1}
+One step of pH in 22 particles. The first third of the step turns four ions of the base into the acid, and the other two thirds turn only five. The particles that have changed have a coloured edge.
+:::
 
 ::: simulation sim:buf-titrate (The break in your own beaker) {sim=titrate}
 The program lets an acid or a base run into a beaker, and it writes the pH and the capacity on the way. The solid line of @fig:buf-duel-curves is `-acid ethanoic:0.20:0:4.76 -strong 0.10 -volume 100 -base -1 -to 12`. Here `-strong` is the sodium that came with the salt, and each millilitre from the burette brings one millimole of strong acid.

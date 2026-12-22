@@ -209,7 +209,7 @@
     vi: phân bố nhị thức
   forms:
     en: [binomial distributions]
-  home: F1/11-counting-and-chance
+  home: F1/11-counting-and-chance/01-count-the-ways
   prerequisites: []
 - id: linear-approximation
   term:
@@ -504,8 +504,15 @@
     en: laboratory notebook
   forms:
     en: [laboratory notebooks]
-  home: F2/12-the-notebook
+  home: F2/12-the-notebook/01-a-page-for-a-stranger
   prerequisites: []
+- id: raw-data
+  term:
+    en: raw data
+  forms:
+    en: []
+  home: F2/12-the-notebook/02-write-it-when-it-happens
+  prerequisites: [laboratory-notebook]
 - id: distillation
   term:
     en: distillation
@@ -534,6 +541,37 @@
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
   prerequisites: [separating-funnel]
+- id: stationary-phase
+  term:
+    en: stationary phase
+  forms:
+    en: [stationary phases]
+  home: F2/09-following-a-reaction/01-spots-that-walk
+  prerequisites: [intermolecular-force]
+- id: mobile-phase
+  term:
+    en: mobile phase
+  forms:
+    en: [mobile phases]
+  home: F2/09-following-a-reaction/01-spots-that-walk
+  prerequisites: [stationary-phase]
+- id: chromatography
+  term:
+    en: chromatography
+  home: F2/09-following-a-reaction/01-spots-that-walk
+  prerequisites: [stationary-phase, mobile-phase]
+- id: retention-factor
+  term:
+    en: retention factor
+  forms:
+    en: [retention factors]
+  home: F2/09-following-a-reaction/02-a-number-for-a-spot
+  prerequisites: [chromatography]
+- id: thin-layer-chromatography
+  term:
+    en: thin-layer chromatography
+  home: F2/09-following-a-reaction/03-a-plate-of-silica
+  prerequisites: [chromatography, retention-factor]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
@@ -798,21 +836,21 @@
     en: standard atomic weight
   forms:
     en: [standard atomic weights]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/03-why-an-interval
   prerequisites: [isotope]
 - id: isotope-delta
   term:
     en: isotope delta
   forms:
     en: [isotope deltas]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/02-the-delta
   prerequisites: [isotope]
 - id: isotopic-abundance
   term:
     en: isotopic abundance
   forms:
     en: [isotopic abundances]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/01-a-mean-with-weights
   prerequisites: [isotope]
 - id: defining-constant
   term:
@@ -1062,3 +1100,24 @@
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]
+- id: pyrophoric-substance
+  term:
+    en: pyrophoric substance
+  forms:
+    en: [pyrophoric substances]
+  home: F2/11-keeping-air-out/01-air-is-a-reagent
+  prerequisites: [hazard]
+- id: inert-atmosphere
+  term:
+    en: inert atmosphere
+  forms:
+    en: [inert atmospheres]
+  home: F2/11-keeping-air-out/01-air-is-a-reagent
+  prerequisites: [hazard]
+- id: hazardous-waste
+  term:
+    en: hazardous waste
+  forms:
+    en: [hazardous wastes]
+  home: F2/13-waste-and-storage/01-plan-the-waste-first
+  prerequisites: [hazard]

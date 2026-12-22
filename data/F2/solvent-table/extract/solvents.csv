@@ -1,0 +1,11 @@
+name,cid,formula,molar_mass_g_mol,boiling_C,flash_C,ignition_card_C,ignition_hsdb_C,vapour_pressure_kPa,vapour_pressure_at_C,density_g_mL,density_at_C,heat_of_vaporization_kJ_mol,heat_of_vaporization_at_C
+diethyl ether,3283,C4H10O,74.12,35,-45,160-180,180,58.6,20,0.7138,20,27.85,30
+dichloromethane,6344,CH2Cl2,84.93,40,,605,556,47.4,20,1.3266,20,28.82,25
+acetone,180,C3H6O,58.08,56,-18,465,465,24,20,0.791,20,30.99,25
+methanol,887,CH4O,32.04,65,9,440,464,12.9,20,0.7914,20,37.34,25
+hexane,8058,C6H14,86.18,69,-22,225,225,17,20,0.6606,25,31.56,25
+ethyl acetate,8857,C4H8O2,88.11,77,-4,427,,10,20,0.9003,20,35.60,25
+ethanol,702,C2H6O,46.07,78,12.0,400,363,5.8,20,0.7893,20,42.32,25
+cyclohexane,8078,C6H12,84.16,81,-18,260,245,10.3,20,0.7739,25,33.059,25
+2-propanol,3776,C3H8O,60.10,83,11.7,456,399,4.4,20,0.7809,25,45.39,25
+toluene,1140,C7H8,92.14,111,4,480,480,3.8,25,0.8623,25,38.01,25

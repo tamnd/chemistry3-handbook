@@ -10,8 +10,15 @@
 //	                                                      places from 0 to end pm
 //	chbSim.shells.cloud(z, electrons, room, end, places)  the chance per pm to find the electron there
 //
+//	chbSim.stickyBalls.box(kelvin, room, seed)            argon atoms that push and pull in a cube, with room litres for a
+//	                                                      mole: what the pushes add to pV/RT and what the pulls take away
+//	                                                      in one short game, the edge of the cube in pm, and then x, y and
+//	                                                      z of each atom in pm at the end of the game
+//	chbSim.stickyBalls.pairs(room, from, to, places)      pV/RT from pairs alone, exact, at places from one temperature to
+//	                                                      the other
+//
 // An orbital has its number in the list of rooms, from 0. The functions give a Float64Array, and a call with bad
-// arguments gives null. They run sims/P1/shells/model, the code that the tests of that package check, and web_test.go
+// arguments gives null. They run the packages model of sims/P1/shells and sims/P1/sticky-balls, the code that the tests there check, and web_test.go
 // checks the bundle in Node against the same model run natively. An atom that was computed once is kept.
 //
 // The bundle uses no fmt and no encoding/json, so that it stays small.

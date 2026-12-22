@@ -25,8 +25,9 @@ type call struct {
 func gate(t *testing.T) ([]call, [][]float64) {
 	var calls []call
 	var want [][]float64
+	sim := "shells"
 	add := func(fn string, args []float64, w []float64) {
-		calls, want = append(calls, call{"shells", fn, args}), append(want, w)
+		calls, want = append(calls, call{sim, fn, args}), append(want, w)
 	}
 	many := func(x []float64, err error) []float64 {
 		t.Helper()
@@ -53,6 +54,19 @@ func gate(t *testing.T) ([]call, [][]float64) {
 	add("left", []float64{11, 10, 2, 500, 1}, nil)
 	add("cloud", []float64{11, 10, 2, 500, 2001}, nil)
 	add("cloud", []float64{11, 10, 2, 0, 101}, nil)
+
+	sim = "stickyBalls"
+	for _, x := range [][3]float64{{300, 0.5, 1}, {150, 0.3, 2}, {800, 1, 3}} {
+		add("box", x[:], many(stickyBox(x[0], x[1], int(x[2]))))
+		add("pairs", []float64{x[1], 150, 800, 14}, many(stickyPairs(x[1], 150, 800, 14)))
+	}
+	// Null: too cold, no room, half a seed, one place, too many places, and a range that runs backward.
+	add("box", []float64{10, 0.5, 1}, nil)
+	add("box", []float64{300, 0.001, 1}, nil)
+	add("box", []float64{300, 0.5, 1.5}, nil)
+	add("pairs", []float64{0.5, 150, 800, 1}, nil)
+	add("pairs", []float64{0.5, 150, 800, 201}, nil)
+	add("pairs", []float64{0.5, 800, 150, 14}, nil)
 	return calls, want
 }
 
@@ -71,6 +85,27 @@ func TestSodium(t *testing.T) {
 	}
 	if math.Abs(q[0]-11) > 1e-9 || math.Abs(q[2]-1) > 1e-6 {
 		t.Errorf("the charge that is left goes from %g to %g, want 11 to 1", q[0], q[2])
+	}
+}
+
+// The numbers of argon in the page: at 300 K the pulls win, at 700 K the pushes, and the short game agrees with the sum
+// over pairs in a wide box.
+func TestArgon(t *testing.T) {
+	for _, x := range []struct{ kelvin, sign float64 }{{300, -1}, {700, 1}} {
+		b, err := stickyBox(x.kelvin, 1, 1)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if len(b) != 3+3*stickyAtoms {
+			t.Fatalf("%d numbers", len(b))
+		}
+		p, err := stickyPairs(1, x.kelvin, 1000, 2)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if z := 1 + b[0] - b[1]; (z-1)*x.sign <= 0 || math.Abs(z-p[0]) > 0.02 {
+			t.Errorf("at %g K the box has %g and the pairs give %g", x.kelvin, z, p[0])
+		}
 	}
 }
 

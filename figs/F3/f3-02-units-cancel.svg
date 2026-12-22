@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.62pt" height="53.95pt" viewBox="0 0 375.62 53.95">
 <!-- figure f3-02-units-cancel from figs/F3/f3-02-units-cancel.py, function units_cancel; fig:usi-units-cancel -->
-<metadata id="m3-figure">{"name": "f3-02-units-cancel", "source": "figs/F3/f3-02-units-cancel.py", "function": "units_cancel", "labels": ["fig:usi-units-cancel"], "sha256": "a3d470a351d78c2181a483cb3f9022d156ed4f0126555f225f385e40cf18984a", "kind": "drawing", "alt": "A line of three factors: 7682 litres, times 1.77 pounds over 1 litre, times 0.4536 kilograms over 1 pound. The two tiles with litre are crossed out, and the two tiles with pound. Only the tile with kilogram is left, and the result is 6168 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-units-cancel", "source": "figs/F3/f3-02-units-cancel.py", "function": "units_cancel", "labels": ["fig:usi-units-cancel"], "sha256": "057c950091e6662543893c14c5814dfd41c8422d008b3cdeee395c1de9ea6154", "kind": "drawing", "alt": "A line of three factors: 7682 litres, times 1.77 pounds over 1 litre, times 0.4536 kilograms over 1 pound. The two tiles with litre are crossed out, and the two tiles with pound. Only the tile with kilogram is left, and the result is 6168 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

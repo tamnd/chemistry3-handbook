@@ -41,7 +41,7 @@ A beaker keeps 0.5 mL of a solution on its wall. You rinse it three times, each 
 :::
 
 ::: exercise exr:mak-two-boxes {level=2 kind=context views=true}
-Draw two boxes of the same size. In the first one is a stock of sodium chloride with 0.150 mol/L, and in the second one the solution with 0.0150 mol/L that was made from it. Draw ten sodium ions in the first box, and then everything that has to go with them. Say in words how much water belongs into each box. A friend has drawn the second box ten times as large, with ten sodium ions in it. Is his picture wrong?
+Draw two boxes of the same size. In the first one is a stock of sodium chloride with 0.150 mol/L, and in the second one the solution with 0.0150 mol/L that was made from it. Draw ten sodium ions in the first box, and then everything that has to go with them. Say in words how much water belongs in each box. A friend has drawn the second box ten times as large, with ten sodium ions in it. Is his picture wrong?
 :::
 
 ::: exercise exr:mak-five-blues {level=2 kind=data}

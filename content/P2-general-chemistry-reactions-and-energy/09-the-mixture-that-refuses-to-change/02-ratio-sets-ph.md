@@ -4,7 +4,11 @@ title: The ratio sets the pH
 
 Here are three beakers. In the first are \qty{10}{mmol} of ethanoic acid and \qty{10}{mmol} of ethanoate in 100 mL. In the second is the same in 200 mL. In the third are \qty{3}{mmol} of each in 100 mL. Which one has the lowest pH?
 
-None. All three have 4.76. You may not like this. There is more acid in the first beaker than in the third, so why is it not more acidic? The answer has been in front of you since the last chapter. You only have to turn one equation round.
+None. All three have 4.76 (@fig:buf-three-beakers). You may not like this. There is more acid in the first beaker than in the third, so why is it not more acidic? The answer has been in front of you since the last chapter. You only have to turn one equation round.
+
+::: figure fig:buf-three-beakers {fig=p2-09-three-beakers width=1}
+Three beakers with one ratio. A ball with a small one is \qty{1}{mmol} of the acid, and a ball with a minus sign is \qty{1}{mmol} of the base. Water and the sodium ions are left out.
+:::
 
 ## Turn the acid constant round {#sec:buf-turn-round}
 
@@ -23,7 +27,7 @@ This is the acid constant with a logarithm on it, and nothing more. Books call i
 
 Read it aloud. The pH is the $\mathrm{p}K_\mathrm{a}$, plus a correction that depends only on how the partners are shared. Equal parts have the ratio 1, the logarithm is zero, and the pH is the $\mathrm{p}K_\mathrm{a}$. That was our three beakers.
 
-::: example ex:buf-add-acid (The two numbers of Section 1)
+::: example ex:buf-add-acid (4.67 and 4.85 with a pencil)
 The beaker has \qty{10.0}{mmol} of each partner, and \qty{1.0}{mmol} of strong acid goes in.
 
 *First the reaction, in millimoles.* The base falls to $10.0 - 1.0 = 9.0$. The acid grows to $10.0 + 1.0 = 11.0$.
@@ -89,4 +93,8 @@ What survives all this? If you add a little acid, the *change* of the pH comes o
 4. A friend adds \qty{2.0}{mmol} of $\ce{HCl}$ to \qty{8.0}{mmol} $\ce{HA}$ and \qty{8.0}{mmol} $\ce{A-}$ and writes $\log_{10}\frac{8.0}{8.0 + 2.0}$. What did he forget?
 :::
 
-Now go back to the three beakers. They have one pH, and nothing in this section tells them apart. But put \qty{5}{mmol} of acid into each. The first two go to 4.28. The third, which had only \qty{3}{mmol} of base, falls to 1.7. So the ratio cannot be the whole story.
+Now go back to the three beakers. They have one pH, and nothing in this section tells them apart. But put \qty{5}{mmol} of acid into each. The first two go to 4.28. The third, which had only \qty{3}{mmol} of base, falls to 1.7 (@fig:buf-five-millimoles). So the ratio cannot be the whole story.
+
+::: figure fig:buf-five-millimoles {fig=p2-09-five-millimoles width=1}
+The same three beakers after \qty{5}{mmol} of strong acid, in millimoles. The third beaker had base for three of the five.
+:::

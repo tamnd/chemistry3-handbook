@@ -1,0 +1,51 @@
+# F4, chapter 13. The reader sees a drawing and chooses one of four lines. The key of the line and the key of the record are compared.
+# The still picture is figs/F4/f4-13-milestone-cards.py, which has the first card with all four lines.
+inputs:
+  - key: card
+    label: {en: "The card"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: line
+    label: {en: "The line"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: atoms
+    label: {en: "Atoms that the line writes, hydrogens left out"}
+    digits: 0
+say:
+  same:
+    en: "The two keys are equal. The line is right, wherever it begins."
+  isomer:
+    en: "The formula is the same and the key is not. This is another molecule."
+  formula:
+    en: "Another key, and another formula too. Count the letters of the line."
+  hand:
+    en: "The first block is the same and the second is not. The atoms are joined in the same way, but this is the other hand."
+checks:
+  - in: {card: 1, line: 1}
+    out: {atoms: 6, say: same}
+  - in: {card: 1, line: 2}
+    out: {atoms: 6, say: isomer}
+  - in: {card: 1, line: 4}
+    out: {atoms: 5, say: formula}
+  - in: {card: 2, line: 3}
+    out: {atoms: 4, say: formula}
+  - in: {card: 3, line: 3}
+    out: {atoms: 10, say: same}
+  - in: {card: 4, line: 2}
+    out: {atoms: 9, say: formula}
+  - in: {card: 4, line: 3}
+    out: {atoms: 11, say: isomer}
+  - in: {card: 5, line: 2}
+    out: {atoms: 6, say: same}
+  - in: {card: 5, line: 3}
+    out: {atoms: 6, say: hand}
+  - in: {card: 6, line: 1}
+    out: {atoms: 6, say: formula}
+  - in: {card: 6, line: 4}
+    out: {atoms: 5, say: same}
