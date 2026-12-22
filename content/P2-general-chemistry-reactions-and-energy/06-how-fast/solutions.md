@@ -52,3 +52,10 @@ title: Solutions
 3. No. In one elementary step A and B would have to meet, and the rate would have the order one in B as well. There must be a step in which A acts without B.
 4. Not with the rate law. They must find something in which the mechanisms differ: an intermediate that only one of them has, or a substance that takes an intermediate away, like the $\ce{NO}$ in the gas of 1921.
 :::
+
+::: answer chk:the-slowest-step
+1. The second step. B piles up, because it is made quickly and goes away slowly. Nearly all of A is B after a short time, and then C forms with the constant $k_2$.
+2. Nothing that you could measure. Oxygen forms in step 2, and step 3 comes after it. The $\ce{NO}$ only waits half as long for its $\ce{NO3}$.
+3. No. In a glass, chance spreads the switch by less than a millionth of a second. The volumes in the syringes, the temperature, and the moment when you press the button differ from glass to glass.
+4. Ten thousand of vitamin C, because $1/\sqrt{N} = 0.01$ gives $N = 10^4$.
+:::
