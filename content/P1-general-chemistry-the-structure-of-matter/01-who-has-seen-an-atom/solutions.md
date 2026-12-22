@@ -149,7 +149,7 @@ The shares are $170/200 = 0.85$, $146/170 = 0.86$, $116/146 = 0.79$ and $100/116
 If only the volume counts, the half height is $29.3 \times (0.212/0.14)^3 = 29.3 \times 3.47 = 102$ µm. The two agree within 4 percent. The half height goes with the third power of the radius, as it must if the weight of a grain counts. Such a test needs no value of $N_\mathrm{A}$ at all.
 
 For $N_\mathrm{A}$ take $V = \frac43\pi (0.14\ \text{µm})^3 = 1.149\times10^{-20}$ m³. The mass less the water is $V\Delta\rho = 2.376\times10^{-18}$ kg, and
-$$ N_\mathrm{A} = \frac{7070 \times 8.314 \times 293}{2.376\times10^{-18} \times 9.81} = 7.4\times10^{23}. $$
+$$ N_\mathrm{A} = \frac{7070 \times \qty{8.314}{} \times 293}{\qty{2.376e-18}{} \times \qty{9.81}{}} = \qty{7.4e23}{}. $$
 The radius has only two digits. Between 0.135 and 0.145 µm the result moves by 11 percent to each side, so the second digit here is not worth much.
 :::
 
@@ -239,7 +239,7 @@ This is the program in words. Do it 10,000 times, once for each walker.
 :::
 
 *Why equal shares?* Let $N_3$ and $N_4$ be the numbers on two neighbouring steps. In one turn $0.45\,N_3$ walkers go up between them, and $0.55\,N_4$ come down. In a steady state the two are equal, or one side would fill up. So
-$$ \frac{N_4}{N_3} = \frac{0.45}{0.55} = \frac{9}{11} = 0.818. $$
+$$ \frac{N_4}{N_3} = \frac{\qty{0.45}{}}{\qty{0.55}{}} = \frac{9}{11} = \qty{0.818}{}. $$
 The numbers 3 and 4 play no part, so the share is the same everywhere. This is the law of the air and of Perrin's grains, and it came from a coin that is a little bent. Nobody told the walkers to stand like that.
 
 *The half height.* We need $(9/11)^k = \frac12$, so $k = \ln 2/\ln(11/9) = 3.45$ steps. A heavier grain sinks more between two hits. For it the chance to go up is smaller, say 0.40, and then the share is $0.40/0.60 = 0.67$ and the number halves in 1.7 steps. In warmer water the kicks are stronger, and the chance is nearer to 0.5. With exactly 0.5 there is no weight, and the heap spreads upwards without end.
@@ -255,7 +255,7 @@ From the middle track we found a mean square of 37 µm² and $N_\mathrm{A} = 7.6
 
 ::: solution exr:ato-perrin-track
 Our reading of the middle track has 32 dots and so 31 distances. The mean of their squares is 36.6 µm². In 30 s
-$$ N_\mathrm{A} = \frac{8.314 \times 291}{6\pi \times 0.00105 \times 0.53\times10^{-6}} \cdot \frac{4 \times 30}{36.6\times10^{-12}} = 7.6\times10^{23}. $$
+$$ N_\mathrm{A} = \frac{\qty{8.314}{} \times 291}{6\pi \times \qty{0.00105}{} \times \qty{0.53e-6}{}} \cdot \frac{4 \times 30}{\qty{36.6e-12}{}} = \qty{7.6e23}{}. $$
 Your number will be different, also for the same track. Between 5 and 10 is a fair result for one evening.
 
 If one squared distance strays by its whole mean, the mean of $n$ of them strays by $1/\sqrt n$ of it. For 31 this is 18 percent, or $1.4\times10^{23}$. So the value of today is inside. For 3 percent you need $1/0.03^2 = 1100$ distances. That is why Perrin did not stop at one grain.
