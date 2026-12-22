@@ -74,6 +74,12 @@ Do you doubt that nature is so strict about it? Suppose the first line of the fi
 
 The two sides of an equation must have the *same* charge. It does not have to be zero. In the third line of the figure each side has three minus charges. Where are the plus charges? They are the sodium ions of the soda. They are in the water before and after, and nothing happens to them. An ion like that is called a [spectator ion]{.idx}. By the rule of the last subsection it stays out. When you put three $\ce{Na+}$ on both sides, you get back the long equation of the first section, in which everything is neutral.
 
+Now we can say what the word "balanced" means, and it has two halves:
+
+::: definition def:eqp-balanced (A balanced equation)
+In a **balanced equation** each element has the same number of atoms on both sides, and the charge is the same on both sides.
+:::
+
 You now have a full test for any equation, and it asks three things:
 
 1. Are the formulas right for the substances that are there?

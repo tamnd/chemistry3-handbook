@@ -1,0 +1,54 @@
+# F3, chapter 5. Ten fillings of a jug against one budget: a true scatter and a push that all ten share.
+# The still picture is figs/F3/f3-05-scatter-against-budget.py.
+inputs:
+  - key: scatter
+    label: {en: "Scatter of one filling", vi: "Độ phân tán của một lần đổ"}
+    unit: "%"
+    min: 0.2
+    max: 3
+    step: 0.1
+    start: 0.9
+  - key: push
+    label: {en: "Push that all ten share", vi: "Độ lệch chung của cả mười lần"}
+    unit: "%"
+    min: -6
+    max: 6
+    step: 0.1
+    start: 0.8
+readout:
+  - key: s
+    label: {en: "Standard deviation of the ten", vi: "Độ lệch chuẩn của mười lần"}
+    unit: "%"
+    digits: 1
+  - key: gap
+    label: {en: "Mean minus known value", vi: "Trung bình trừ giá trị đã biết"}
+    unit: "%"
+    digits: 1
+say:
+  fits:
+    en: "The scatter is as foretold, and the known value is near enough. No sign of a missing line."
+    vi: "Độ phân tán đúng như dự đoán, và giá trị đã biết đủ gần. Không có dấu hiệu thiếu dòng nào."
+  wide:
+    en: "The ten scatter by much more than 0.9 percent. A line is missing that changes each time."
+    vi: "Mười kết quả phân tán nhiều hơn hẳn 0,9 phần trăm. Thiếu một dòng thay đổi theo từng lần."
+  narrow:
+    en: "The ten scatter by much less than 0.9 percent. Is the hand so good, or does it aim at the last number?"
+    vi: "Mười kết quả phân tán ít hơn hẳn 0,9 phần trăm. Tay giỏi thế, hay tay đang ngắm theo số trước?"
+  far:
+    en: "All ten are far from the known value, and their scatter does not show it. A line is missing that stays."
+    vi: "Cả mười kết quả đều xa giá trị đã biết, mà độ phân tán không cho thấy điều đó. Thiếu một dòng không đổi."
+  both:
+    en: "Too much scatter, and too far away. At least two lines are missing or too small."
+    vi: "Phân tán quá nhiều, lại lệch quá xa. Ít nhất hai dòng bị thiếu hoặc quá nhỏ."
+# From a second program in Python.
+checks:
+  - in: {scatter: 0.9, push: 0.8}
+    out: {s: 0.911417577184026, gap: 0.899, say: fits}
+  - in: {scatter: 2.2, push: 0.8}
+    out: {s: 2.2279096331165085, gap: 1.042, say: wide}
+  - in: {scatter: 0.9, push: 5}
+    out: {s: 0.911417577184026, gap: 5.099, say: far}
+  - in: {scatter: 0.3, push: 0}
+    out: {s: 0.303805859061342, gap: 0.032999999999999995, say: narrow}
+  - in: {scatter: 2.5, push: -5}
+    out: {s: 2.53171549217785, gap: -4.725, say: both}

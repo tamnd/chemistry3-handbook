@@ -186,14 +186,14 @@
     en: complex number
   forms:
     en: [complex numbers]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/02-a-number-that-turns
   prerequisites: []
 - id: superposition
   term:
     en: superposition
   forms:
     en: [superpositions]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/01-a-tone
   prerequisites: []
 - id: fourier-transform
   term:
@@ -201,7 +201,7 @@
     vi: biến đổi Fourier
   forms:
     en: [Fourier transforms]
-  home: F1/10-waves-and-complex-numbers
+  home: F1/10-waves-and-complex-numbers/04-from-hum-to-spectrum
   prerequisites: [complex-number, superposition, integral]
 - id: binomial-distribution
   term:
@@ -214,9 +214,10 @@
 - id: linear-approximation
   term:
     en: linear approximation
+    vi: xấp xỉ tuyến tính
   forms:
     en: [linear approximations]
-  home: F1/12-approximation
+  home: F1/12-approximation/01-the-tangent-stands-in
   prerequisites: [derivative]
 - id: numerical-solution
   term:

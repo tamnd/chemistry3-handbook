@@ -1,0 +1,11 @@
+name,cid,density_g_mL,density_at_C,mixes_with_water,source_line
+acetone,180,0.7845,20,yes,0.7845 g/cu cm at 20 °C
+anisole,7519,0.9956,18,no,0.9956 AT 18 °C/4 °C
+chlorobenzene,7964,1.1058,20,no,1.1058 g/cu cm at 20 °C
+dichloromethane,6344,1.3255,20,no,1.3255 20 °C/4 °C
+diethyl ether,3283,0.7134,20,no,0.7134 at 20 °C/4 °C
+ethanol,702,0.7893,20,yes,0.7893 g/cu cm at 20 °C
+ethyl acetate,8857,0.9003,20,no,0.9003 g/cu cm at 20 °C
+hexane,8058,0.659,20,no,"0.659 at 68 °F (USCG, 1999) - Less dense than water; will float"
+methanol,887,0.7914,20,yes,0.7914 @ 20°C
+toluene,1140,0.867,20,no,"0.867 at 68 °F (USCG, 1999) - Less dense than water; will float"

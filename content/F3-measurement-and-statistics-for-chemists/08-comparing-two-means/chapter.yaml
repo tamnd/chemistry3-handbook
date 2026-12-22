@@ -1,7 +1,7 @@
 title: Comparing Two Means
 budget: 42
-concepts: []
-figures: [f3-08-opening, f3-08-all-fillings, f3-08-gap-in-two-lights, f3-08-squares-of-two-means, f3-08-ten-empty-gaps, f3-08-scatter-of-two-sources, f3-08-three-views-gap, f3-08-argon-from-the-gap]
+concepts: [p-value]
+figures: [f3-08-opening, f3-08-all-fillings, f3-08-gap-in-two-lights, f3-08-squares-of-two-means, f3-08-ten-empty-gaps, f3-08-scatter-of-two-sources, f3-08-three-views-gap, f3-08-argon-from-the-gap, f3-08-cards-with-weights, f3-08-six-ways, f3-08-smallest-chance, f3-08-all-6435-ways, f3-08-one-in-6435, f3-08-fillings-by-date]
 sims: []
 data: [rayleigh-1894, youden-sp672]
 sources: [rayleigh1894, youden1984, noaa1976]

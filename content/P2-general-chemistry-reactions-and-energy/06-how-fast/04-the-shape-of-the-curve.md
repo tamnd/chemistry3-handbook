@@ -68,7 +68,7 @@ We did not guess a solution and test it. We started from any $c$ that obeys the 
 Many books find the same curve in another way. They write $\mathrm{d}c/c = -k\,\mathrm{d}t$ and integrate both sides, which gives $\ln c - \ln c_0 = -kt$. This is quick, and it needs $c$ to stay above zero.
 
 ::: lean der:fas-first-order
-**A computer checked this.** If $c$ changes at the rate $-k\,c$ at each time, and $c = c_0$ at the start, then $c = c_0\,e^{-kt}$. Lean checked that this curve obeys the law, and that no other curve does. It also checked @der:fas-half-life, for $k$ above zero, and the curve of @der:fas-second-order. Lean did not check that your reaction has the order one. Only your data can say that.
+**A computer checked this.** If $c$ changes at the rate $-k\,c$ at each time, and $c = c_0$ at the start, then $c = c_0\,e^{-kt}$. Lean checked that this curve obeys the law, and that no other curve does. It also checked @der:fas-half-life, for $k$ above zero, and the curves of @der:fas-second-order and @der:fas-zero-order. The straight line of @der:fas-first-order-line is checked in both directions. Lean did not check that your reaction has the order one. Only your data can say that.
 :::
 
 The equal halves are now no accident.
@@ -94,8 +94,13 @@ or 7.7 minutes, as in run 26. The others follow in the same way.
 
 ## Make it straight {#sec:fas-make-it-straight}
 
-Your eye judges a straight line well and a curve badly. Many curves fall and flatten out, and they look alike. So we turn the curve of order one into a line. Take the logarithm of @eq:fas-first-order:
+Your eye judges a straight line well and a curve badly. Many curves fall and flatten out, and they look alike. So we turn the curve of order one into a line.
+
+::: derivation der:fas-first-order-line (The straight line of order one)
+Let $c$ stay above zero. Take the logarithm of @eq:fas-first-order. The logarithm of a product is a sum, and $\ln e^{-kt} = -kt$:
 $$ \ln c = \ln c_0 - k\,t. $$ {#eq:fas-first-order-line}
+It works in the other direction too. If the logarithm of $c$ falls on this line, then $c = e^{\ln c_0 - kt} = c_0\,e^{-kt}$. By @der:fas-first-order this is the course of order one and of no other order.
+:::
 
 Divide each $c$ by its unit first, and plot the logarithm against the time. If the order is one, the points lie on a straight line, and its slope is $-k$. If they do not, the order is not one. In a closed vessel at one temperature the pressure $p$ of the $\ce{N2O5}$ is proportional to $c$, so $\ln p$ has the same slope.
 
@@ -143,7 +148,17 @@ Calculated with the model of [@kerr2019] for the third mixture. After the switch
 
 ## Three fingerprints {#sec:fas-fingerprints}
 
-There is one more order that you have already seen. Before the switch the vitamin C falls on a straight line. Its rate does not depend on how much is left, so the order in vitamin C is zero: $c = c_0 - kt$, until it is used up. Half of it is gone at $t_{1/2} = c_0/(2k)$. The next halving, down to a quarter, takes only half of this time, because the amount is half as large and the rate is the same.
+There is one more order that you have already seen. Before the switch the vitamin C falls on a straight line. Its rate does not depend on how much is left, so the order in vitamin C is zero.
+
+::: derivation der:fas-zero-order (How a zero-order reaction runs down)
+The slope is the same at each moment, $\mathrm{d}c/\mathrm{d}t = -k$, as long as something is left. A curve with one slope everywhere is a straight line, and it starts at $c_0$:
+$$ c = c_0 - k\,t. $$ {#eq:fas-zero-order}
+It reaches zero at $t = c_0/k$, and there the law ends. Half is gone when $kt = c_0/2$, so
+$$ t_{1/2} = \frac{c_0}{2k}. $$ {#eq:fas-zero-half-life}
+That is half of the whole time.
+:::
+
+The next halving, down to a quarter, takes only half of this time, because the amount is half as large and the rate is the same.
 
 | Order | Rate | Straight graph | First half-life | The next half-life is |
 | --- | --- | --- | --- | --- |

@@ -26,7 +26,7 @@ A drawing with wedges is also what a chemist sends to a journal or to a supplier
 
 ## Where it goes
 
-Chapter 11 gives each hand a letter, *R* or *S*, by a rule for which group counts first. You can then say on the phone what you draw here. Chapter 12 puts wedges into a line of text for a computer. In O1, Chapter 5 asks what a turn about a bond costs and why menthol prefers one chair, and Chapter 6 is about mirror images, how to tell them apart and what they do. The volumes on the chemistry of life take up the sugars again.
+Chapter 11 gives each hand a letter, *R* or *S*, by a rule for which group counts first. You can then say on the phone what you draw here. Chapter 12 puts wedges into a line of text for a computer. In Volume O1, Chapter 5 asks what a turn about a bond costs and why menthol prefers one chair, and Chapter 6 is about mirror images, how to tell them apart and what they do. The volumes on the chemistry of life take up the sugars again.
 
 ## Other books
 

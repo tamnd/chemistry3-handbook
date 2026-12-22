@@ -36,6 +36,10 @@ Is 8.4 mmol much? It depends on what stands beside it. Think of a chemist who ha
 What one litre of air brings, beside a batch of 1 mmol. The oxygen would be enough for more than eight such batches.
 :::
 
+::: misconception mis:air-nothing (A flask with nothing in it is empty)
+We say "empty" when we see nothing, and in a kitchen that is good enough. But in @sec:air-one-litre the empty litre held 41 mmol of molecules, and a good fifth of them can react. Air also has a mass: this litre has 1.18 g of it. An empty flask in a laboratory is a flask full of air, and with water on its walls.
+:::
+
 One litre of air can destroy the batch more than eight times over. Turn the question round: how much air is enough for all of it? $1/8.4$ of a litre, 120 mL, not even a cup. And 1 percent of the batch goes with 1.2 mL, a bubble as large as a small grape. So "I opened it only for a moment" is no answer.
 
 A factory that makes a thousand moles of the same compound has another view. For it a litre of air is less than one part in a hundred thousand, and nobody would notice. The small batch is the difficult one.

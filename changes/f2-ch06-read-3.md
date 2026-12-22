@@ -1,0 +1,1 @@
+- Fixed: F2 Chapter 6: marks of the second reading, among them two sentences on water baths and fire, the water in a condenser that is connected the wrong way, and two details of the accident reports.
