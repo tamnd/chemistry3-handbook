@@ -17,11 +17,11 @@ inputs:
     start: 12
 readout:
   - key: chord
-    label: {en: "Slope of the line through two points", vi: "Hệ số góc của đường qua hai điểm"}
+    label: {en: "Slope of the line through two points", vi: "Độ dốc của đường qua hai điểm"}
     unit: "mmHg/min"
     digits: 2
   - key: tangent
-    label: {en: "Slope of the curve at <var>t</var>", vi: "Hệ số góc của đường cong tại <var>t</var>"}
+    label: {en: "Slope of the curve at <var>t</var>", vi: "Độ dốc của đường cong tại <var>t</var>"}
     unit: "mmHg/min"
     digits: 2
 say:
@@ -33,7 +33,7 @@ say:
     vi: "Đường thẳng gần trùng với tiếp tuyến: dốc hơn đường cong tại {t} min chỉ {off} phần trăm."
   touch:
     en: "Over 1 min the line and the curve agree to {off} percent. This slope is the rate at {t} min, with a minus."
-    vi: "Trong 1 min, đường thẳng và đường cong khớp nhau, chỉ lệch {off} phần trăm. Đổi dấu hệ số góc này, ta có tốc độ tại {t} min."
+    vi: "Trong 1 min, đường thẳng và đường cong khớp nhau, chỉ lệch {off} phần trăm. Đổi dấu độ dốc này, ta có tốc độ tại {t} min."
 # By hand at t = 9: the curve has 149.149 mmHg there, and 149.149 x 0.0900240 = 13.427. For w = 12 the line has the slope
 # (86.898 - 255.972)/12 = -14.09. The part off is sinh(x)/x - 1 with x = k w/2, so it does not depend on t.
 checks:
