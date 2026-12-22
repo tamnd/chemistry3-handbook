@@ -296,7 +296,7 @@ Turning a bond changes the shape of the chain only if there is a carbon to follo
 
 ::: solution exr:dep-decane
 1. The chain has nine bonds between carbons. The first and the last only turn a $\ce{CH3}$ group, which looks the same after each 120°. Seven bonds matter, with three angles each: $3^7 = 2187$ lists.
-2. Read from the other end, a list comes out backward, and the shape is the same. (The turn angle of a bond is the same from both ends, as you found in @chk:along.) A list that reads the same both ways is fixed by its first four angles, so there are $3^4 = 81$ of them. The other $2187 - 81 = 2106$ go in pairs. That leaves $1053 + 81 = 1134$ shapes.
+2. Read from the other end, a list comes out backward, and the shape is the same. (The turn angle of a bond is the same from both ends, as you found in @chk:along.) A list that reads the same both ways is fixed by its first four angles. There are $3^4 = 81$ of these. The other $2187 - 81 = 2106$ go in pairs. That leaves $1053 + 81 = 1134$ shapes.
 3. $1134 / 60 = 18.9$, so 19 hours without sleep. A chain of 100 carbons has 97 bonds that matter, and $3^{97} \approx 1.9 \times 10^{46}$.
 
 The estimate is too high in one point. In some of these shapes two parts of the chain would be in the same place. And if you count mirror images as one shape, 574 are left for decane. A drawing of a long chain shows one shape out of a crowd, and the molecule goes from one to the next all the time.

@@ -73,7 +73,7 @@ The upright hydrogens are 2.50 Å apart. If a larger group takes the place of on
 
 The bonds of the ring can turn a little, all together. The high corners go down and the low ones come up, and out comes a second chair. Follow corner 1 in @fig:dep-ring-flip. Its $\ce{CH3}$ group stood upright, and now it points outward. But it was the upper one of the two lines at that corner, and it still is.
 
-::: figure fig:dep-ring-flip {fig=f4-06-ring-flip width=1}
+::: figure fig:dep-ring-flip {fig=f4-06-ring-flip width=1 interactive=chair-model}
 A flip of the ring. Upright becomes outward, and outward becomes upright. Up stays up, and down stays down.
 :::
 
