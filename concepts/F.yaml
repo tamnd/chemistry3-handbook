@@ -778,7 +778,7 @@
     vi: giá trị bất thường
   forms:
     en: [outliers]
-  home: F3/10-outliers
+  home: F3/10-outliers/01-look-for-the-cause
   prerequisites: [standard-deviation]
 - id: median
   term:
@@ -786,14 +786,14 @@
     vi: trung vị
   forms:
     en: [medians]
-  home: F3/10-outliers
+  home: F3/10-outliers/02-the-value-in-the-middle
   prerequisites: []
 - id: median-absolute-deviation
   term:
     en: median absolute deviation
   forms:
     en: [median absolute deviations]
-  home: F3/10-outliers
+  home: F3/10-outliers/02-the-value-in-the-middle
   prerequisites: [median]
 - id: reproducibility
   term:
