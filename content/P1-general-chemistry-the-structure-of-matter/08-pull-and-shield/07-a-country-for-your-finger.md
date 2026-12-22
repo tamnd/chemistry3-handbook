@@ -21,7 +21,7 @@ You need an adult who cuts, 20 toothpicks, 200 g of modelling clay, strong sciss
 - **Wear:** safety glasses, both of you, from the first cut until the toothpicks are out of the clay. A piece of wood that is cut off can fly into an eye, and the finished country has points at the height of a bent face.
 - **An adult cuts.** The adult holds the toothpick low inside a bowl, with the part to be cut off pointing down into it, so that the bowl catches the piece.
 - **The sharp end goes into the clay, and the cut end is up.** A cut end can still leave a splinter. So touch it from above with a light finger and lift the finger before you go on. Do not slide the finger along.
-- **No child under three years in the room.** A small child can choke on a piece of wood or clay, and can fall onto the points.
+- **No small child is in the room, and none under six years.** A small child can choke on a piece of wood or clay, and can fall onto the points. At the end put the toothpicks and the clay where a child cannot reach them.
 - **Nothing here is for eating.** The clay is not food, and a toothpick that was in it does not go into a mouth. Wash your hands at the end, and wash the plate before food touches it.
 - **Never leave it standing.** Take the country apart when you have finished. Pull out each toothpick with your fingers low, near the clay. Count them: all 18 must be there again.
 - **Throw away:** the toothpicks and the cut pieces go into the waste bin, wrapped in paper, so that nobody gets stung. Press the clay flat and look for bits of wood. Then keep it for the next lab.
