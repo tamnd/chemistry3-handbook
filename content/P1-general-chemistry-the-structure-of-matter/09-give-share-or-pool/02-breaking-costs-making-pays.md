@@ -53,7 +53,7 @@ So 92.3 kJ come out for each mole of HCl. Notice that the new bond is a little *
 :::
 
 ::: misconception mis:bon-stored-energy (Breaking a bond gives energy)
-*"Food and fuel have energy in their bonds, and it comes out when the bonds break."* If you wrote this at the start of the chapter, you are in large company. After their lessons about half of the students still believe it, and many doctoral students do too, says a review of such studies [@cooper2013]. The authors blame the language of school: the packet says how many kilojoules a food "has", and so it seems that the energy must sit in the food.
+*"Food and fuel have energy in their bonds, and it comes out when the bonds break."* If you wrote this at the start of the chapter, you are in large company. After their lessons about half of the students still believe it, and so do some doctoral students and even some researchers, says a review of such studies [@cooper2013]. The authors blame the language of school: the packet says how many kilojoules a food "has", and so it seems that the energy must sit in the food.
 
 @fig:bon-broken-bond-pays-not puts the wrong account beside the right one for the simplest case, $\ce{H2}$. If the break gave 436 kJ, then the forming would have to cost 436 kJ. Two hydrogen atoms would not hold each other, and there would be no hydrogen gas. @sec:bon-two-numbers has the curve on which you can check this.
 :::

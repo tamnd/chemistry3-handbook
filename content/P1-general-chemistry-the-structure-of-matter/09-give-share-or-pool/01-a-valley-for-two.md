@@ -15,10 +15,10 @@ The energy of two hydrogen atoms against the distance $d$ of their nuclei, for o
 The curve has the shape of a valley. On its right side the land is flat. The floor of the valley is at 74 pm, and on the left a steep wall goes up. If you let the two atoms go, and something takes their energy of motion away, they come to rest near the floor. That is a molecule of hydrogen.
 
 ::: model mod:bon-curve (Two atoms and one curve)
-The energy of two atoms depends only on the distance $d$ of their nuclei. Far apart it is zero. It falls when the atoms come together, has one lowest point, and rises steeply when they come too close. The slope is the force: where the curve goes up to the right, the atoms pull on each other, and where it goes down to the right, they push.
+The energy of two atoms that can share a pair of electrons depends only on the distance $d$ of their nuclei. Far apart it is zero. It falls when the atoms come together, has one lowest point, and rises steeply when they come too close. The slope is the force: where the curve goes up to the right, the atoms pull on each other, and where it goes down to the right, they push.
 :::
 
-@fig:bon-three-parts-of-the-curve reads the model from left to right. Put a finger on the curve at 120 pm. Which way does the ground slope there? It goes down to the left, so the atoms move closer. Do the same at 60 pm, and they move apart. At the floor there is no slope and no force.
+@fig:bon-three-parts-of-the-curve reads the model from left to right. Put a finger on the curve at 120 pm. Which way does the ground slope there? It goes down to the left, so the atoms move closer. Do the same at 60 pm, and they move apart. At the floor there is no slope and no force. For two hydrogen atoms the model asks that the two electrons have opposite spins, as in a full box of Chapter 7. With equal spins there is no such valley, and the atoms push.
 
 ::: figure fig:bon-three-parts-of-the-curve {fig=p1-09-three-parts-of-the-curve width=1}
 Three parts of one curve. On the wall the atoms push each other apart. On the slope they pull each other together. On the flat end they hardly know of each other. The arrows on the atoms show the directions of the forces.

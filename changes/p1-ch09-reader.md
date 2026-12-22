@@ -1,0 +1,1 @@
+- Fixed: P1 Chapter 9 after its second reading: the sums of the first three shells of salt are called sums, a sentence on who still holds the wrong idea about bonds follows its source, the change of the electronegativity scale has a warning, and the two borders of the triangle are not called equally good.

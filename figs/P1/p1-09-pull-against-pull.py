@@ -28,12 +28,12 @@ def pull_against_pull(c):
     for (a, b, share), x in zip(LINE, PLACE, strict=True):
         ra, rb = RADIUS[a], RADIUS[b]
         left, right = np.array([x - 0.12 - ra, 1.6]), np.array([x + 0.12 + rb, 1.6])
-        c.segment((share / 10, 0.0), (x, 0.8), color="muted", width=0.6)
-        c.point((share / 10, 0), r=2.2, color=MARK)
-        for at, name, r in ((left, a, ra), (right, b, rb)):
-            el.atom(c, at, name, r=r, show="none")
-            c.label((at[0], 1.17), f"\\mathrm{{{name}}}", pos="below", gap=0, size="footnotesize")
         at = x + (0.12 + rb) * share / 100
+        c.segment((share / 10, 0.0), (at, 0.8), color="muted", width=0.6)
+        c.point((share / 10, 0), r=2.2, color=MARK)
+        for place, name, r in ((left, a, ra), (right, b, rb)):
+            el.atom(c, place, name, r=r, show="none")
+            c.label((place[0], 1.17), f"\\mathrm{{{name}}}", pos="below", gap=0, size="footnotesize")
         for s in (-1, 1):
             c.point((at, 1.6 + 0.07 * s), r=1.5)
         c.text((x, 2.35), f"{round(share)} \\%", pos="center", size="small")

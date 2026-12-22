@@ -31,7 +31,7 @@ title: Answers
 ::: answer chk:pool
 1. In copper the outer electrons are free to go through the whole piece. In solid salt each charge is an ion that is locked in its place.
 2. Nothing. All charges would have stopped together with the wheel, so no current could run.
-3. It takes 338 kJ to turn one mole of copper into single atoms, more than it takes to split a mole of $\ce{Cl2}$. Copper bends because a shift leaves its pattern as it was.
+3. It takes 338 kJ to turn copper metal into one mole of single atoms. From $\ce{Cl2}$ one mole of atoms costs only 121 kJ. Copper bends because a shift leaves its pattern as it was.
 4. Less easily. The layers of copper slide because they are even. Atoms of another size make bumps, and a layer catches on them. Brass is in fact harder than copper.
 :::
 
@@ -133,7 +133,7 @@ About 5.4 times: 4610 kJ/mol against 861 kJ/mol.
 ::: solution exr:bon-magnesium-oxide
 Two charges of 2 give the factor $2 \times 2 = 4$. The shorter distance gives $282.0/210.7 = 1.34$. Together this is 5.35. The number 1.7476 is the same, because the pattern is the same. With numbers: $1.7476 \times 4 \times 1389.4 \times 100/210.7 = 4610$ kJ/mol.
 
-Both values leave out the push between the clouds, so take the ratio more seriously than the 4610. To melt a crystal, the ions must leave their places, and here each of them is held more than five times as strongly. That is what you want from a brick that must stay solid in a fire.
+Both values leave out the push between the clouds, so take the ratio more seriously than the 4610. To melt a crystal, the ions must leave their places. Here each of them is held more than five times as strongly, so we expect a much higher melting point. Melting does not take the ions fully apart, so the factor of five is not a forecast in degrees. A brick must stay solid in a fire, and MgO fits.
 :::
 
 ::: answer exr:bon-same-atoms
