@@ -18,7 +18,7 @@ assert SAME == [False] * 3 + [True] * 3
 WRONG = "#8E2430"
 
 
-@figure("p2-06-order-is-not-coefficient", size=(WIDE, 2.9),
+@figure("p2-06-order-is-not-coefficient", size=(WIDE, 2.9), kind="drawing",
         alt="A table of six reactions with the coefficients of the reactants and their measured orders. For N2O5, for "
             "NO2 with CO and for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with chlorine and "
             "C4H6 they are the same.")

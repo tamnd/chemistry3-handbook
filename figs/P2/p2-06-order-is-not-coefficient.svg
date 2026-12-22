@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.17pt" height="168.06pt" viewBox="0 0 301.17 168.06">
 <!-- figure p2-06-order-is-not-coefficient from figs/P2/p2-06-order-is-not-coefficient.py, function order_is_not_coefficient; no label -->
-<metadata id="m3-figure">{"name": "p2-06-order-is-not-coefficient", "source": "figs/P2/p2-06-order-is-not-coefficient.py", "function": "order_is_not_coefficient", "labels": [], "sha256": "57a42f6487f90e38f383f86a9a27eb56f4723d25f04f9f5416449f4666d8d43c", "alt": "A table of six reactions with the coefficients of the reactants and their measured orders. For N2O5, for NO2 with CO and for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with chlorine and C4H6 they are the same."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-order-is-not-coefficient", "source": "figs/P2/p2-06-order-is-not-coefficient.py", "function": "order_is_not_coefficient", "labels": [], "sha256": "833f31115656684818fab94f8932552b3a036f81499774f021238de4dcc76cab", "kind": "drawing", "alt": "A table of six reactions with the coefficients of the reactants and their measured orders. For N2O5, for NO2 with CO and for NO2 with F2 the two sets of numbers differ. For NO with ozone, NO with chlorine and C4H6 they are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

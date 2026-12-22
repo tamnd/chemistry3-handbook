@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.61pt" height="200.45pt" viewBox="0 0 303.61 200.45">
 <!-- figure p2-06-orders-overlaid from figs/P2/p2-06-orders-overlaid.py, function orders_overlaid; no label -->
-<metadata id="m3-figure">{"name": "p2-06-orders-overlaid", "source": "figs/P2/p2-06-orders-overlaid.py", "function": "orders_overlaid", "labels": [], "sha256": "ae0043d2a7db67448f82d86e857aa627cd26c7413138e947248f7e28f47a9694", "sidecar": "b03ad439ecc6d46e5132d1ee3fb0740f91e3c09972c69728e8f7d24b9d3ff6db", "alt": "A graph with two log axes: the switch time against the iodide in the glass. Five points fall steeply. Of three lines with the slopes for order 1, 2 and 3, the line of order 2 passes nearest, but the points fall more steeply than it: a line through them has a slope of minus 2.3."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-orders-overlaid", "source": "figs/P2/p2-06-orders-overlaid.py", "function": "orders_overlaid", "labels": [], "sha256": "d3311de4a80df7271688631bedc96fd2c332acdd0d1bd152e1d173a8387e0ee3", "kind": "graph", "sidecar": "b03ad439ecc6d46e5132d1ee3fb0740f91e3c09972c69728e8f7d24b9d3ff6db", "alt": "A graph with two log axes: the switch time against the iodide in the glass. Five points fall steeply. Of three lines with the slopes for order 1, 2 and 3, the line of order 2 passes nearest, but the points fall more steeply than it: a line through them has a slope of minus 2.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

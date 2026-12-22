@@ -19,7 +19,7 @@ def iodine(t):
     return (d + math.sqrt(d * d + 4 * RATE3 / FAST)) / 2
 
 
-@figure("p2-06-why-so-sudden", size=(WIDE, 2.8), aspect="auto",
+@figure("p2-06-why-so-sudden", size=(WIDE, 2.8), aspect="auto", kind="graph",
         alt="A graph with a log axis: the concentration of iodine against the time from the end of the vitamin C, from "
             "3 seconds before to 3 seconds after. The iodine is far below the line that the eye can see, then it jumps "
             "up through this line 0.7 seconds after the vitamin C ends.")

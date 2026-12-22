@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="160.37pt" viewBox="0 0 377.67 160.37">
 <!-- figure p2-06-two-mechanisms-one-law from figs/P2/p2-06-two-mechanisms-one-law.py, function two_mechanisms_one_law; no label -->
-<metadata id="m3-figure">{"name": "p2-06-two-mechanisms-one-law", "source": "figs/P2/p2-06-two-mechanisms-one-law.py", "function": "two_mechanisms_one_law", "labels": [], "sha256": "2fd07ca7eaa89b0e6b773b5960bee84809cfd557a874ee5814d5223484b1741f", "alt": "Two boxes with steps side by side. Left, one step: 2 NO and Cl2 meet and give 2 NOCl. Right, two steps: NO and Cl2 give NOCl2 and back, fast; then NOCl2 and NO give 2 NOCl, slowly. An arrow from each box leads to the same law, k times the square of NO times Cl2. Under the right box stands the question whether NOCl2 is there."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-two-mechanisms-one-law", "source": "figs/P2/p2-06-two-mechanisms-one-law.py", "function": "two_mechanisms_one_law", "labels": [], "sha256": "7dc2a89bedf0494e11e7f8bbee367bb8bf591af8c6baba8dd879b2bd81210db5", "kind": "drawing", "alt": "Two boxes with steps side by side. Left, one step: 2 NO and Cl2 meet and give 2 NOCl. Right, two steps: NO and Cl2 give NOCl2 and back, fast; then NOCl2 and NO give 2 NOCl, slowly. An arrow from each box leads to the same law, k times the square of NO times Cl2. Under the right box stands the question whether NOCl2 is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

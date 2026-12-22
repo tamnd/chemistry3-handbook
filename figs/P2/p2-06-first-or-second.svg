@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.46pt" height="183.18pt" viewBox="0 0 374.46 183.18">
 <!-- figure p2-06-first-or-second from figs/P2/p2-06-first-or-second.py, function first_or_second; no label -->
-<metadata id="m3-figure">{"name": "p2-06-first-or-second", "source": "figs/P2/p2-06-first-or-second.py", "function": "first_or_second", "labels": [], "sha256": "c643b0b530e9a442aedb3d5d218b46e0b1d3898e97b2d36e5fb7f37c1a1625d3", "alt": "Two graphs of a reaction of order 1 and one of order 2 with the same start and the same first half-life of 7.7 minutes. Left, the concentration: both curves go through the same half, then order 1 falls faster. Right, the same on a log axis: only order 1 is a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-first-or-second", "source": "figs/P2/p2-06-first-or-second.py", "function": "first_or_second", "labels": [], "sha256": "e036e9c026392978502847f7881a3cec3ff6e620d1649a9e73ab4a55594581cc", "kind": "graph", "alt": "Two graphs of a reaction of order 1 and one of order 2 with the same start and the same first half-life of 7.7 minutes. Left, the concentration: both curves go through the same half, then order 1 falls faster. Right, the same on a log axis: only order 1 is a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

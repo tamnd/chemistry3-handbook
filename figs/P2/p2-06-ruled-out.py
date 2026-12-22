@@ -23,7 +23,7 @@ def pairs(t):
 assert pairs(T26[-1]) > 4 * LEFT26[-1] and max(abs(alone(T26) - LEFT26)) < 0.02 * C0
 
 
-@figure("p2-06-ruled-out", size=(FULL, 2.7), panels=2, aspect="auto",
+@figure("p2-06-ruled-out", size=(FULL, 2.7), panels=2, aspect="auto", kind="graph",
         alt="Two graphs with the same points of run 26. Left, the curve for a molecule that breaks alone goes through "
             "all points. Right, the curve for two molecules that must meet starts the same way, then stays far above "
             "the points.")

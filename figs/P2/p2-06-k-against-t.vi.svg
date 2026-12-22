@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.15pt" height="186.18pt" viewBox="0 0 299.15 186.18">
 <!-- figure p2-06-k-against-t from figs/P2/p2-06-k-against-t.py, function k_against_t; no label -->
-<metadata id="m3-figure">{"name": "p2-06-k-against-t", "source": "figs/P2/p2-06-k-against-t.py", "function": "k_against_t", "labels": [], "sha256": "e2e9e0211e06ad6963671c078d89451d0765eafe81b752523d860a3935e57eb7", "sidecar": "bddc7084c55de4843b73a47cce9cbdac1c40e0cd3f55093b0f95e1efa58affe7", "alt": "A graph of the rate constant of N2O5 against the temperature from 0 to 65 degrees Celsius. The points at 0, 25 and 35 degrees lie on the axis, then the points climb steeply to 45, 55 and 65 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-k-against-t", "source": "figs/P2/p2-06-k-against-t.py", "function": "k_against_t", "labels": [], "sha256": "1192fa5cd2b3783f4a5ba87409f9a659bdbda1b1c0766b93aa0ebf85ff3830ba", "kind": "graph", "sidecar": "bddc7084c55de4843b73a47cce9cbdac1c40e0cd3f55093b0f95e1efa58affe7", "alt": "A graph of the rate constant of N2O5 against the temperature from 0 to 65 degrees Celsius. The points at 0, 25 and 35 degrees lie on the axis, then the points climb steeply to 45, 55 and 65 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

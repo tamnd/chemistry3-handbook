@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.4pt" height="190.4pt" viewBox="0 0 375.4 190.4">
 <!-- figure p2-06-fraction-above from figs/P2/p2-06-fraction-above.py, function fraction_above; no label -->
-<metadata id="m3-figure">{"name": "p2-06-fraction-above", "source": "figs/P2/p2-06-fraction-above.py", "function": "fraction_above", "labels": [], "sha256": "f393a3396516b46462c829bcce27ec11bab12eca4f8a703bb2bc91940dc0fe7a", "alt": "Left, the share of the meetings against their energy at 25 and 35 degrees Celsius. The curves fall to nothing before 20 kJ/mol; beyond 50 kJ/mol the tails are drawn a hundred million times enlarged, and the one for 35 degrees is twice as high. Right, the part of the meetings beyond 50 kJ/mol on a log axis against one over the temperature: a straight line with two points, 1.7 and 3.3 in a billion."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-fraction-above", "source": "figs/P2/p2-06-fraction-above.py", "function": "fraction_above", "labels": [], "sha256": "88a45a7ad56fc75755175292e16981b0a570a73db5409e368b091cf497880626", "kind": "graph", "alt": "Left, the share of the meetings against their energy at 25 and 35 degrees Celsius. The curves fall to nothing before 20 kJ/mol; beyond 50 kJ/mol the tails are drawn a hundred million times enlarged, and the one for 35 degrees is twice as high. Right, the part of the meetings beyond 50 kJ/mol on a log axis against one over the temperature: a straight line with two points, 1.7 and 3.3 in a billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

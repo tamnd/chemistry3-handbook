@@ -9,7 +9,7 @@ T, A, B, C = clock(C3, M3)                             # mol/L, one row for each
 STEP = 250                                             # one point of a curve for each 2.5 s
 
 
-@figure("p2-06-curves-of-the-clock", size=(WIDE, 2.9), aspect="auto",
+@figure("p2-06-curves-of-the-clock", size=(WIDE, 2.9), aspect="auto", kind="graph",
         alt="A graph of three concentrations against time from 0 to 300 seconds. Iodide stays at 6.9 millimoles per "
             "litre, vitamin C falls on a straight line from 3.3 to zero, and iodine stays at zero. At 121 seconds "
             "everything changes: the vitamin C is gone, iodine rises and iodide falls.")

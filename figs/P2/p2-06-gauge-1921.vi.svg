@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.48pt" height="174.73pt" viewBox="0 0 342.48 174.73">
 <!-- figure p2-06-gauge-1921 from figs/P2/p2-06-gauge-1921.py, function gauge; no label -->
-<metadata id="m3-figure">{"name": "p2-06-gauge-1921", "source": "figs/P2/p2-06-gauge-1921.py", "function": "gauge", "labels": [], "sha256": "f54f69217b7ba0fb6a4c6fba3553cd7e70b6458c226122564312cf94da66d5bd", "sidecar": "620d9b7588f55ed26fb18706648b3f54878c661fc78dd5252ebff0ef8e5df743", "alt": "A drawing of the apparatus of 1921. A closed glass tube with the gas stands in a tank of water. At its top a thin glass wall with platinum faces a knob in a space with air. Wires join the wall and the knob to a cell and a galvanometer. A tube leads from the air to a mercury manometer with a levelling bulb."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-gauge-1921", "source": "figs/P2/p2-06-gauge-1921.py", "function": "gauge", "labels": [], "sha256": "9800c1a43a0af15e31da0d38d5701afb085aebb8284274fca0efc25c14346745", "kind": "apparatus", "sidecar": "620d9b7588f55ed26fb18706648b3f54878c661fc78dd5252ebff0ef8e5df743", "alt": "A drawing of the apparatus of 1921. A closed glass tube with the gas stands in a tank of water. At its top a thin glass wall with platinum faces a knob in a space with air. Wires join the wall and the knob to a cell and a galvanometer. A tube leads from the air to a mercury manometer with a levelling bulb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

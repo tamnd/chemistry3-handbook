@@ -22,7 +22,7 @@ def log(x, y):
     return math.log10(1000 * x), math.log10(1000 * y)
 
 
-@figure("p2-06-two-papers", size=(WIDE, 3.0), aspect="auto",
+@figure("p2-06-two-papers", size=(WIDE, 3.0), aspect="auto", kind="graph",
         alt="A map with two log axes: peroxide against iodide at the start. The recipes of 2019, where order 2 fits, "
             "lie in the same part of the map as one half of the recipes of 2025, where order 1 fits. The other half of "
             "2025 has as much peroxide as iodide. The home lab is just above the recipes of 2019.")

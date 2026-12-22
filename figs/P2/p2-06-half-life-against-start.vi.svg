@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="182.51pt" viewBox="0 0 301.37 182.51">
 <!-- figure p2-06-half-life-against-start from figs/P2/p2-06-half-life-against-start.py, function half_life; no label -->
-<metadata id="m3-figure">{"name": "p2-06-half-life-against-start", "source": "figs/P2/p2-06-half-life-against-start.py", "function": "half_life", "labels": [], "sha256": "aecc05bc56336c5f75c2d2b426708f67d9e430c35152aa56b633a7513ee61857", "sidecar": "e286539abc96417f8ac00c12af6c356666fd6daa48eabe3da381674c095e4649", "alt": "A graph of the half-life against the concentration at the start, both relative to one mixture. For order 0 the line rises, for order 1 it is level, for order 2 it falls. The three meet at the point one, one."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-half-life-against-start", "source": "figs/P2/p2-06-half-life-against-start.py", "function": "half_life", "labels": [], "sha256": "07cf096c8ae2a8d70cb9e7d94a6408468f9cd56bb554900a020ad721e686416f", "kind": "graph", "sidecar": "e286539abc96417f8ac00c12af6c356666fd6daa48eabe3da381674c095e4649", "alt": "A graph of the half-life against the concentration at the start, both relative to one mixture. For order 0 the line rises, for order 1 it is level, for order 2 it falls. The three meet at the point one, one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

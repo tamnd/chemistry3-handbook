@@ -15,7 +15,7 @@ def parts(t):
     return total, PI_26 - gone, gone / 2, total - (PI_26 - gone) - gone / 2     # 2 N2O5 -> 4 NO2 + O2
 
 
-@figure("p2-06-what-the-gauge-shows", size=(WIDE, 2.9), aspect="auto",
+@figure("p2-06-what-the-gauge-shows", size=(WIDE, 2.9), aspect="auto", kind="graph",
         alt="Four stacked bars for run 26: at the start 331 mmHg, all of it N2O5; at 8 minutes 525; at 18 minutes 616; "
             "at the end 674, with no N2O5. In each bar the part of N2O5 shrinks, and the parts of oxygen and of NO2 "
             "with N2O4 grow.")

@@ -35,7 +35,7 @@ def two_lines(c, x, y, equation, colour="ink"):
     c.label((x + 0.9, y - 0.6), "\\longrightarrow" + right, pos="right", gap=0, color=colour)
 
 
-@figure("p2-06-three-views-clock", size=(FULL, 3.55),
+@figure("p2-06-three-views-clock", size=(FULL, 3.55), kind="three-views",
         alt="Two rows of three pictures. Before the switch: a clear glass; a box with iodide ions and two molecules of "
             "vitamin C that are left; the equation that makes iodine and the equation that takes it away. After the "
             "switch: a dark blue glass; the vitamin C is used and one iodine molecule stays; the second equation is "

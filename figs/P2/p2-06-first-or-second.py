@@ -26,7 +26,7 @@ def second(t):
 assert round(HALF, 1) == 7.7 and abs(second(3 * HALF) - C0 / 4) < 1e-9
 
 
-@figure("p2-06-first-or-second", size=(FULL, 2.6), panels=2, aspect="auto", share=False,
+@figure("p2-06-first-or-second", size=(FULL, 2.6), panels=2, aspect="auto", share=False, kind="graph",
         alt="Two graphs of a reaction of order 1 and one of order 2 with the same start and the same first half-life of "
             "7.7 minutes. Left, the concentration: both curves go through the same half, then order 1 falls faster. "
             "Right, the same on a log axis: only order 1 is a straight line.")

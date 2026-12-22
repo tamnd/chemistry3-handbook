@@ -11,7 +11,7 @@ RATES = {name: a * b for name, a, b, _ in BOXES}
 assert RATES == {"a": 24, "b": 36, "c": 18}
 
 
-@figure("p2-06-problem-three-boxes", size=(FULL, 1.8), panels=3,
+@figure("p2-06-problem-three-boxes", size=(FULL, 1.8), panels=3, kind="particles",
         alt="Three boxes of the same size. Box a has 12 green discs A and 2 grey squares B. Box b has 6 A and 6 B. Box c "
             "has 3 A and 6 B.")
 def problem_three_boxes(*panels):
