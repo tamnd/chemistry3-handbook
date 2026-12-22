@@ -44,6 +44,10 @@ $$ A_\mathrm{T} = C_\mathrm{T}\,\frac{K_1 h + 2K_1K_2}{h^2 + K_1 h + K_1K_2} + \
 4. *There is one answer and not two.* Let $h$ grow at fixed $C_\mathrm{T}$. More protons in the water means that each base holds more of them and can take fewer. So the right side falls, all the way from a huge number to below zero. It passes the measured value once.
 :::
 
+::: lean der:sea-carbonate-system
+**A computer checked this.** Lean took the four equilibria, the two sums and the alkalinity, and checked @eq:sea-balance. Then it checked step 4: for each total carbon and each alkalinity there is exactly one $h$ above zero, and not two. It took the constants as given, and it knows nothing of phosphate and silicate, which we left out.
+:::
+
 It is the same plan as for a weak acid in @sec:pro-one-root: nothing is lost, the charges add up, the equilibria hold. The equation is longer. But step 4 says that you do not need a formula for its answer. You can *hunt* it.
 
 ## The hunt {#sec:sea-hunt}

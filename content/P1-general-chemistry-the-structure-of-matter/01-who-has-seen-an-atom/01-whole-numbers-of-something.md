@@ -54,6 +54,10 @@ $$ \frac{x_1}{x_2} = \frac{b\,m_2}{a\,m_1} \times \frac{c\,m_1}{d\,m_2} = \frac{
 Both masses cancel. What is left are numbers that somebody could count.
 :::
 
+::: lean der:ato-whole-atoms
+**A computer checked this.** Lean is a program that checks a proof, step by step. It took any two masses above zero and any whole numbers of atoms, and it checked @eq:ato-whole-atoms. So whole atoms always give whole numbers. The other way round is not proved: whole numbers do not show that there are atoms. Lean cannot help with that. Experiments have to.
+:::
+
 That is the strength of the argument. Dalton did not know the mass of one atom, and he did not need it. Try it on two solids whose formulas you do not know.
 
 ::: example ex:ato-tin-oxides (Two oxides of tin)
