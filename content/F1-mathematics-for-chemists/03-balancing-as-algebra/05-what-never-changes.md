@@ -60,7 +60,11 @@ Four concentrations that change, computed with speeds that we have made up. The 
 ::: example ex:bal-enzyme-check (Which number is wrong?)
 At the start the glass holds \qty{1.00}{\micro mol/L} of enzyme and \qty{5.00}{\micro mol/L} of substrate, and nothing else. Later the friend reports, in the same unit, E = 0.40, S = 2.10, ES = 0.60 and P = 2.90.
 
-The enzyme: $0.40 + 0.60 = 1.00$. That fits. The molecule: $2.10 + 0.60 + 2.90 = 5.60$. That is more than the 5.00 that went in. One of the three is wrong, or the glass had something in it at the start. If S and ES are right, the product is $5.00 - 2.10 - 0.60 = \qty{2.30}{\micro mol/L}$. We needed no speed and no model, only the table.
+The enzyme: $0.40 + 0.60 = 1.00$. That fits. The molecule: $2.10 + 0.60 + 2.90 = 5.60$. That is more than the 5.00 that went in. One of the three is wrong, or the glass had something in it at the start. If S and ES are right, the product is $5.00 - 2.10 - 0.60 = \qty{2.30}{\micro mol/L}$. We needed no speed and no model, only the table (@fig:bal-friends-column).
+:::
+
+::: figure fig:bal-friends-column {fig=f1-03-friends-column width=1}
+The four numbers of the friend, put end to end. The enzyme ends at what was there at the start. The molecule ends past it.
 :::
 
 There is also a use on the good days. Four concentrations and two sums: so you need to measure only two of the four, and the other two follow. In volume P2 you did the same with a weak acid, when you wrote that the acid and its base together are what you weighed in.
@@ -77,7 +81,11 @@ The substance in the middle is often the one that is hard to catch. The total gi
 A chain of two steps. The three layers always fill the same height. At the marked time A and B are equal, and C is what is missing to the total.
 :::
 
-What if the three layers do not fill the height? Then the list of reactions is not complete. Something escapes as a gas, sticks to the glass, or turns into a substance D that nobody has thought of. A total that sinks is one of the best alarms that a chemist has. It does not say where the leak is. It says that there is one.
+What if the three layers do not fill the height? Then the list of reactions is not complete. Something escapes as a gas, sticks to the glass, or turns into a substance D that nobody has thought of. A total that sinks is one of the best alarms that a chemist has. It does not say where the leak is. It says that there is one (@fig:bal-leak).
+
+::: figure fig:bal-leak {fig=f1-03-leak width=1}
+The same chain with a leak, computed with a speed that we have made up. A part of B turns into something that nobody measures. A, B and C do not fill the height any more.
+:::
 
 ::: pitfall pit:bal-totals (When a total is not constant)
 The sum is constant for *amounts*, in moles. If you add water during the experiment, or if a gas takes more room, then all concentrations fall and the sum of concentrations falls with them. No molecule has vanished. Multiply by the volume before you look for a leak.
@@ -91,13 +99,21 @@ The atoms are conserved quantities too. For the propane flame the row of carbon 
 
 $$ \text{substances} = \text{independent reactions} + \text{independent conserved sums}. $$ {#eq:bal-count}
 
-It is the count of @eq:bal-free, read from the other side. A sum that is conserved is a row that says something new.
+It is the count of @eq:bal-free, read from the other side (@fig:bal-count-rule). A sum that is conserved is a row that says something new.
+
+::: figure fig:bal-count-rule {fig=f1-03-count-rule width=1}
+One box for each substance. Blue boxes are independent reactions, green boxes are sums that stay. The last two rows are the same flask, and the paragraphs below say what the red box is.
+:::
 
 Now count the violet flask. There are seven substances and five sums, K, Mn, S, H and O. So the atoms allow two reactions. But in the flask only one happens. By @eq:bal-count there must be a sixth sum that does not change. Can you see it in the numbers $(-2, -5, -3, 1, 2, 5, 8)$? Five $\ce{H2O2}$ go and five $\ce{O2}$ come:
 
 $$ n(\ce{H2O2}) + n(\ce{O2}) = \text{constant}. $$ {#eq:bal-sixth}
 
-There it is. It says that the two oxygen atoms of a peroxide stay together, as peroxide or as gas. No atom table can hold this row, because it is not about atoms. It is about a pair of atoms and the bond between them. That is what the four colleagues did not write down, and it is what the experiment has to tell. So the third vote of the opening was right. All four equations are balanced, and paper cannot choose. One more sum, from the laboratory, does it.
+There it is. It says that the two oxygen atoms of a peroxide stay together, as peroxide or as gas. No atom table can hold this row, because it is not about atoms. It is about a pair of atoms and the bond between them (@fig:bal-pairs-stay). That is what the four colleagues did not write down, and it is what the experiment has to tell. So the third vote of the opening was right. All four equations are balanced, and paper cannot choose. One more sum, from the laboratory, does it.
+
+::: figure fig:bal-pairs-stay {fig=f1-03-pairs-stay width=1}
+The violet flask while the third equation runs. Each pair of oxygen atoms from the peroxide stays a pair, first with two hydrogens and then without them. There are ten pairs at each moment. The water, the acid and the permanganate are not drawn.
+:::
 
 ::: check chk:bal-carbonate
 Carbon dioxide in water takes part in three steps: $\ce{CO2 + H2O -> H2CO3}$, then $\ce{H2CO3 -> HCO3- + H+}$, then $\ce{HCO3- -> CO3^2- + H+}$. Which sum of four concentrations do these steps leave as it is? A glass of soda stands open for a day, and the sum has become smaller. Is the table wrong?

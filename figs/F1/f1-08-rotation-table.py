@@ -24,7 +24,7 @@ def rotation_table(left, right):
     left.arrow((0, 0), (-k * S, k * C), color=SECOND, width=2.2)
     left.angle((0, 0), (1, 0), (C, S), "30°", r=30)
     left.text((k * C, k * S), "(0.866, 0.5)", pos="above", gap=5, color=FIRST)
-    left.text((-k * S, k * C), "(−0.5, 0.866)", pos="above", gap=5, color=SECOND)
+    left.text((-k * S, k * C), "(−0.5, 0.866)", pos="above", gap=13, color=SECOND)
     left.view(-2.9, 3.3, -0.3, 3.0)
     left.caption = "where the unit arrows go"
     for x, colour, head, numbers in ((0.0, FIRST, "first", ("0.866", "0.5")), (1.75, SECOND, "second", ("−0.5", "0.866"))):

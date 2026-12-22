@@ -249,6 +249,21 @@ entries:
     vi: kết tinh lại
     home: F2
     source: university textbooks
+  - en: volumetric flask
+    vi: bình định mức
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: stock solution
+    vi: dung dịch gốc
+    home: F2
+    source: choice of this project
+    note: "the strong solution from which the others are made. No textbook was opened for this term yet"
+  - en: dilution
+    vi: pha loãng
+    home: F2
+    source: choice of this project
+    note: "a series of dilutions is dãy pha loãng. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -777,6 +792,51 @@ entries:
     home: P2
     source: choice of this project
     note: "says what the ion does. No textbook was opened for this term yet"
+  - en: solvent
+    vi: dung môi
+    home: P2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: solute
+    vi: chất tan
+    home: P2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: strong electrolyte
+    vi: chất điện li mạnh
+    home: P2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: weak electrolyte
+    vi: chất điện li yếu
+    home: P2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: equivalence point
+    vi: điểm tương đương
+    home: P2
+    source: choice of this project
+    note: "of a titration, where the amounts fit the equation. The point where the indicator changes is điểm cuối. No textbook was opened for this term yet"
+  - en: titre
+    vi: thể tích chuẩn độ
+    home: P2
+    source: choice of this project
+    note: "the volume that the burette gave. No textbook was opened for this term yet"
+  - en: molar absorption coefficient
+    vi: hệ số hấp thụ mol
+    home: P2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: stray light
+    vi: ánh sáng lạc
+    home: P2
+    source: choice of this project
+    note: "light that reaches the detector and did not go through the solution. No textbook was opened for this term yet"
+  - en: charge balance
+    vi: cân bằng điện tích
+    home: P2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học

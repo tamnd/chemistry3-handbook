@@ -1,6 +1,6 @@
 /* F1, chapter 8: the same shares of two edges, while the angle between the edges changes. */
 chbFigure("lean-the-axes", (function () {
-  var W = 420, H = 270, EDGE = 4.506, K = 44, FIRST = "#2F6690", SECOND = "#B3471B", SUM = "#0F6868";
+  var W = 420, H = 270, EDGE = 4.506, K = 42, FIRST = "#2F6690", SECOND = "#B3471B", SUM = "#0F6868";
   function arrow(p, q, colour, t) {
     var dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy);
     if (l < 3) return "";

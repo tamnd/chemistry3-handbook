@@ -12,7 +12,7 @@ ENDS = [delta_of(a) for a in INTERVAL]
 
 @figure("f3-12-delta-ruler", size=(FULL, 2.7), kind="graph",
         alt="Three rulers of the hydrogen delta, one below the other. The upper one runs from minus 1000 to plus 1000 per mill "
-            "and holds the interval of the table, from minus 905 to plus 819. The middle one runs from minus 250 to plus 50 and "
+            "and holds the interval of the table, from about minus 900 to plus 820. The middle one runs from minus 250 to plus 50 and "
             "holds the rivers of the United States, from minus 198 to plus 12. The lower one runs from minus 30 to plus 30, with "
             "tap water at minus 16.8, the standard at 0 and juice at plus 16.2.")
 def delta_ruler(c):

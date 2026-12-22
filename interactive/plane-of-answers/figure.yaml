@@ -1,0 +1,52 @@
+# F1, chapter 3. The equations of the violet flask have two free numbers: s, the number of K2SO4, and h, the number of H2O2.
+# Each pair is a point, and each point is balanced. The burette is the sum of the example: 10.0 mL of peroxide with 0.100 mol/L,
+# that is 1.00 mmol, and permanganate with 0.0200 mol/L, so 2 s/h mmol are 100 s/h mL. Computed, not measured. The still picture
+# is figs/F1/f1-03-plane-of-answers.py.
+inputs:
+  - key: s
+    label: {en: "K₂SO₄, <var>s</var> (it takes 2<var>s</var> KMnO₄)", vi: "K₂SO₄, <var>s</var> (cần 2<var>s</var> KMnO₄)"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: h
+    label: {en: "H₂O₂, <var>h</var>", vi: "H₂O₂, <var>h</var>"}
+    min: 1
+    max: 16
+    step: 1
+    start: 3
+readout:
+  - key: gas
+    label: {en: "O₂ that come out", vi: "Số O₂ thoát ra"}
+    digits: 1
+  - key: burette
+    label: {en: "The burette would show", vi: "Buret sẽ chỉ"}
+    unit: "mL"
+    digits: 1
+say:
+  none:
+    en: "Balanced, and no permanganate takes part. The peroxide falls apart on its own."
+    vi: "Đã cân bằng, và không có permanganat tham gia. Peroxide tự phân huỷ."
+  below:
+    en: "Balanced, but there is more O₂ than H₂O₂. The rest of the gas would have to come from the permanganate."
+    vi: "Đã cân bằng, nhưng số O₂ nhiều hơn số H₂O₂. Phần khí còn lại sẽ phải đến từ permanganat."
+  "on":
+    en: "Balanced, with one O₂ for each H₂O₂. The burette would show {burette} mL, and this is what laboratories count with."
+    vi: "Đã cân bằng, với một O₂ cho mỗi H₂O₂. Buret sẽ chỉ {burette} mL, và đây là tỉ lệ các phòng thí nghiệm dùng để tính."
+  above:
+    en: "Balanced, with less O₂ than H₂O₂. A part of the peroxide has fallen apart on its own, and the burette shows less than 20.0 mL."
+    vi: "Đã cân bằng, với số O₂ ít hơn số H₂O₂. Một phần peroxide đã tự phân huỷ, và buret chỉ ít hơn 20,0 mL."
+# By hand: s = 1, h = 5 is 2 KMnO4 + 5 H2O2 + 3 H2SO4 -> K2SO4 + 2 MnSO4 + 5 O2 + 8 H2O.
+checks:
+  - in: {s: 1, h: 5}
+    out: {gas: 5, water: 8, burette: 20, say: "on"}
+  - in: {s: 1, h: 1}
+    out: {gas: 3, water: 4, burette: 100, say: below}
+  - in: {s: 1, h: 7}
+    out: {gas: 6, water: 10, burette: 14.285714285714286, say: above}
+  - in: {s: 2, h: 10}
+    out: {gas: 10, water: 16, burette: 20, say: "on"}
+  - in: {s: 0, h: 2}
+    out: {gas: 1, water: 2, burette: 0, say: none}
+  - in: {s: 1, h: 2}
+    out: {gas: 3.5, water: 5, burette: 50, say: below}

@@ -26,7 +26,11 @@ We want to change the table until we can read the answer from it. But we must no
 - Multiply a row by a number that is not zero. If $3\nu_1 + \nu_3$ is zero, then a third of it is zero, and the other way round.
 - Add to a row a multiple of another row. You add zero to zero.
 
-Why does no false answer come in? Because each move has a way back. A swap goes back with the same swap. A row that was divided by 3 is multiplied by 3. If you took away 8 times the first row, you add 8 times the first row again. So the old table has the same answers as the new one: from each of them you can walk to the other.
+Why does no false answer come in? Because each move has a way back. A swap goes back with the same swap. A row that was divided by 3 is multiplied by 3. If you took away 8 times the first row, you add 8 times the first row again. So the old table has the same answers as the new one: from each of them you can walk to the other (@fig:bal-way-back).
+
+::: figure fig:bal-way-back {fig=f1-03-way-back width=1}
+The three moves on the rows of carbon and hydrogen of the propane flame. Red: the move, and the rows that it changes. Green: the move that brings the old rows back.
+:::
 
 The aim is a table where the first columns have a single 1 and zeros elsewhere. Then each row says what one of the numbers is.
 
@@ -52,7 +56,7 @@ $$ (\nu_1, \nu_2, \nu_3, \nu_4) = t \left(-\tfrac14,\ -\tfrac54,\ \tfrac34,\ 1\r
 The smallest $t$ that makes all four whole is 4, and it gives $(-1, -5, 3, 4)$.
 :::
 
-::: figure fig:bal-row-steps {fig=f1-03-row-steps width=1}
+::: figure fig:bal-row-steps {fig=f1-03-row-steps width=1 interactive=row-by-row}
 From the atom table to the answer. The red rows are the ones that the step has changed. In (f) each of the first three columns has a single 1, and the green column holds the answer with all signs turned.
 :::
 
@@ -72,7 +76,11 @@ To make nitric acid, a factory first burns ammonia on a hot net of platinum. The
 
 $$ \nu_1\,\ce{NH3},\quad \nu_2\,\ce{O2},\quad \nu_3\,\ce{NO},\quad \nu_4\,\ce{H2O}. $$
 
-Oxygen is in three of the four substances. If you try numbers, you will need some patience. With the table it is the same few steps as before.
+Oxygen is in three of the four substances. If you try numbers, you will need some patience. Two and two and two and three looks good at first (@fig:bal-leftover-atoms). Nitrogen fits and hydrogen fits, and one oxygen atom has no partner. If you repair that one, something else gets out of step. With the table it is the same few steps as before.
+
+::: figure fig:bal-leftover-atoms {fig=f1-03-leftover-atoms width=1 interactive=leftover-atoms}
+What goes in and what comes out, atom by atom. (a) A guess that is nearly right. (b) The numbers that the example below finds.
+:::
 
 ::: example ex:bal-ammonia-flame (Ammonia on hot platinum)
 The rows are nitrogen, hydrogen and oxygen:

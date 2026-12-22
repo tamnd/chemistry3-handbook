@@ -1,0 +1,47 @@
+# F3, chapter 5. The tree of inputs, one twig after the other. The still picture is figs/F3/f3-05-input-tree.py.
+inputs:
+  - key: twig
+    label: {en: "Number of twigs", vi: "Số nhánh con"}
+    min: 1
+    max: 8
+    step: 1
+    start: 3
+readout:
+  - key: size
+    label: {en: "Standard uncertainty that the last twig gives to the density", vi: "Độ không đảm bảo chuẩn mà nhánh cuối đưa vào khối lượng riêng"}
+    unit: "%"
+    digits: 2
+say:
+  zero:
+    en: "Zero of the scale: the display was read once at zero, and it has steps of 0.1 g."
+    vi: "Điểm không của cân: số hiện được đọc một lần ở điểm không, với bước 0,1 g."
+  factor:
+    en: "Factor of the scale: a guess of the chapter, ±2 percent."
+    vi: "Hệ số của cân: một phỏng đoán của chương này, ±2 phần trăm."
+  steps:
+    en: "Steps of the display: it was read a second time after the last fill."
+    vi: "Bước của số hiện: đọc lần thứ hai sau lần bơm cuối."
+  air:
+    en: "Push of the air: we correct for it. What is left of its doubt is 0.002 percent."
+    vi: "Sức đẩy của không khí: ta đã hiệu chính. Phần còn ngờ là 0,002 phần trăm."
+  marks:
+    en: "Place of the marks: a standard for syringes allows ±4 percent."
+    vi: "Vị trí các vạch: một tiêu chuẩn cho ống tiêm cho phép ±4 phần trăm."
+  hand:
+    en: "Hand at the line: found from the scatter of 20 fills."
+    vi: "Tay dừng ở vạch: tìm từ độ phân tán của 20 lần bơm."
+  bubble:
+    en: "Bubble at the plunger: it always gives too little. Push it out before you read, and it needs no line."
+    vi: "Bọt khí ở pit tông: luôn làm thiếu nước. Đẩy nó ra trước khi đọc thì không cần dòng riêng."
+  temperature:
+    en: "Temperature: nobody measured it. The water had between 17 and 23 °C."
+    vi: "Nhiệt độ: không ai đo. Nước ở trong khoảng 17 đến 23 °C."
+checks:
+  - in: {twig: 1}
+    out: {size: 0.06, say: zero}
+  - in: {twig: 2}
+    out: {size: 1.15, say: factor}
+  - in: {twig: 5}
+    out: {size: 2.31, say: marks}
+  - in: {twig: 8}
+    out: {size: 0.04, say: temperature}

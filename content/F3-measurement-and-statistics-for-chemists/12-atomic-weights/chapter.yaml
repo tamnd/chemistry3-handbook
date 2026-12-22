@@ -2,7 +2,10 @@ title: Atomic Weights
 budget: 36
 concepts: [isotopic-abundance, isotope-delta, standard-atomic-weight]
 figures: [f3-12-opening, f3-12-chlorine-again, f3-12-seesaw-of-isotopes, f3-12-one-in-6400, f3-12-three-views-two-hydrogens, f3-12-ratio-against-a-standard, f3-12-delta-ruler, f3-12-delta-to-weight,
-  f3-12-interval-of-hydrogen, f3-12-measure-or-nature, f3-12-interval-elements, f3-12-table-changes]
+  f3-12-interval-of-hydrogen, f3-12-measure-or-nature, f3-12-interval-elements, f3-12-table-changes,
+  f3-12-digits-of-the-table, f3-12-one-isotope, f3-12-lead-has-parents, f3-12-lead-of-1914, f3-12-lead-from-two-mines,
+  f3-12-flat-shape-of-carbon, f3-12-carbon-dioxide-interval, f3-12-roof-of-carbon-dioxide, f3-12-molar-mass-in-a-budget, f3-12-when-it-matters, f3-12-what-cancels]
 sims: []
 data: []
-sources: [possolo2015, nistisotopes2015, usgsranges2002, usgsrivers2000]
+sources: [possolo2015, nistisotopes2015, usgsranges2002, usgsrivers2000,
+  usgsclocks2001, usgsage2007, raynercanham2000, usgsbelt1984, usgslead1995]

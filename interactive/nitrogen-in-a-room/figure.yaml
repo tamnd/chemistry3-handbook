@@ -1,0 +1,54 @@
+# F2, chapter 11. ex:air-nitrogen-in-a-room: 692 L of gas from one litre of liquid nitrogen (806.1 g/L, 20 degrees C, 101 325 Pa). Careful way: fresh air is pushed out first, then the rest mixes.
+# The limits 19.5, 14 and 10 percent are from the table of the U.S. Chemical Safety Board, Safety Bulletin 2003-10-B. The still picture is figs/F2/f2-11-nitrogen-in-a-room.py.
+inputs:
+  - key: room
+    label: {en: "Closed room: 1 a lift, 2 to 5 bigger ones, 6 a classroom", vi: "Phòng kín: 1 thang máy, 2 đến 5 lớn dần, 6 lớp học"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+  - key: litres
+    label: {en: "Liquid nitrogen that becomes a gas, in litres", vi: "Lượng nitơ lỏng hóa thành khí, tính bằng lít"}
+    min: 0
+    max: 20
+    step: 1
+    start: 5
+readout:
+  - key: size
+    label: {en: "Size of the room", vi: "Thể tích phòng"}
+    unit: "m³"
+    digits: 0
+  - key: gas
+    label: {en: "Gas from the liquid", vi: "Lượng khí sinh ra"}
+    unit: "m³"
+    digits: 1
+  - key: oxygen
+    label: {en: "Oxygen in the air", vi: "Oxy trong không khí"}
+    unit: "%"
+    digits: 1
+say:
+  usual:
+    en: "At least 19.5 percent. This is what a place of work in the United States must have."
+    vi: "Ít nhất 19,5 phần trăm. Đó là mức mà nơi làm việc ở Hoa Kỳ phải giữ được."
+  low:
+    en: "Less than 19.5 percent, too little for a place of work. From about 16 percent people think and move less well, and they do not notice it."
+    vi: "Dưới 19,5 phần trăm, quá ít cho một nơi làm việc. Từ khoảng 16 phần trăm trở xuống, người ta nghĩ và cử động kém đi mà không tự biết."
+  tired:
+    en: "Less than 14 percent. A person tires quickly and judges badly, and does not smell anything."
+    vi: "Dưới 14 phần trăm. Người trong phòng mau mệt, phán đoán kém và không ngửi thấy mùi gì."
+  faint:
+    en: "Less than 10 percent. People faint and die. Nobody goes in to help without air of their own."
+    vi: "Dưới 10 phần trăm. Người ta ngất đi rồi chết. Không ai vào cứu nếu không mang theo khí thở riêng."
+checks:
+  - in: {room: 3, litres: 0}
+    out: {size: 20, gas: 0, oxygen: 20.9, say: usual}
+  - in: {room: 3, litres: 10}
+    out: {size: 20, gas: 6.921983659904098, oxygen: 13.666527075400216, say: tired}
+  - in: {room: 1, litres: 2}
+    out: {size: 4, gas: 1.3843967319808195, oxygen: 13.666527075400216, say: tired}
+  - in: {room: 1, litres: 6}
+    out: {size: 4, gas: 4.153190195942458, oxygen: 0, say: faint}
+  - in: {room: 4, litres: 5}
+    out: {size: 40, gas: 3.460991829952049, oxygen: 19.091631768850053, say: low}
+  - in: {room: 6, litres: 20}
+    out: {size: 100, gas: 13.843967319808195, oxygen: 18.006610830160085, say: low}

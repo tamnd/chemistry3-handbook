@@ -40,6 +40,14 @@ For one coin this is small, a fifth of its scatter. For the mean of 250 coins it
 
 And now let $N$ grow in @eq:sca-shared-part. The second term goes to zero, and the first does not move. A package with a million coins would still be off by 0.007 g, typically. Repeating has a floor, and the floor is what the readings share.
 
+::: simulation sim:sca-scatter (Packages by the thousand) {sim=scatter}
+The program makes a thousand packages, and it calls each one a person with $N$ readings. One reading scatters by 1, and the true value is 0. So here you know what each mean should be, and the program counts how often the bar of $s/\sqrt{N}$ round the mean reaches it.
+
+- Start with `-n 250`, where the packages share nothing. How many of 100 bars reach the true value? Now give each package a push as large as that of the euro coins. It is 0.0073/0.0344, or 0.21 of the scatter of one coin, so add `-push 0.21`. How many bars are left? Guess before you run it.
+- Take four times as many coins with `-n 1000 -push 0.21`. Do the bars reach the true value more often now, or less often?
+- Go down to `-n 4` and keep the push. Could you find it from the scatter of eight means?
+:::
+
 ## Where the gap opens {#sec:sca-where-the-gap-opens}
 
 Could you have seen this in a small sample? @fig:sca-foretold-and-found looks at groups of all sizes, taken in the order of the list. The means of two coins scatter nearly as foretold. At 25 the scatter is already 1.8 times too large with this cut, and at 250 it is 3.5 times. When the readings are few, their own scatter hides the push that they share. It comes out only when you average, and then you are sure of your mean and wrong. (The packages explain only a part of the 1.8. Something else is in the list too, and @lab:sca-euro goes after it.)

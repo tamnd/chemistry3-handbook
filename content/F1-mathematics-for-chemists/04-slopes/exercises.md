@@ -25,8 +25,10 @@ You plot the first quantity upward and the second one to the right. Give the uni
 6. the slope of a concentration, in mol/L per second, against the time in seconds.
 :::
 
-::: exercise exr:slo-sketch {level=1 kind=data}
+::: exercise exr:slo-sketch {level=1 kind=data views=true}
 @fig:slo-prob-sketch shows a concentration over six hours. Draw a second pair of axes below it, with the same time axis. Draw the slope there, with numbers. At which times is there no slope? What does the slope do there?
+
+The two graphs are one view. Now give another one. The dissolved substance is blue. What does somebody see in the beaker during the six hours, who has no instrument and no graph?
 :::
 
 ::: figure fig:slo-prob-sketch {fig=f1-04-prob-sketch width=0.85}
@@ -83,8 +85,8 @@ A substance reacts by $c = c_0\,\mathrm{e}^{-kt}$ with $k = 0.050$ per minute.
 A friend computes the rate at 20 minutes as $36.8/20 = 1.84$ mmol/L per minute. Compute the true rate from the formula. Is your friend right? Try the same at 10 and at 30 minutes. Then say why it worked at 20 minutes, and only there.
 :::
 
-::: exercise exr:slo-match {level=2 kind=data}
-In @fig:slo-prob-match the upper row has three concentrations, and the lower row has their slopes in another order. Which slope belongs to which curve? Give one reason for each pair.
+::: exercise exr:slo-match {level=2 kind=data views=true}
+In @fig:slo-prob-match the upper row has three concentrations, and the lower row has their slopes in another order. Which slope belongs to which curve? Give one reason for each pair. Then leave the graphs, and write one sentence for each pair about the dissolved particles: do they become more or fewer in a drop of the solution, and when does this go fastest?
 :::
 
 ::: figure fig:slo-prob-match {fig=f1-04-prob-match width=1}

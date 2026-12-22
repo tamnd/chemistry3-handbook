@@ -33,7 +33,7 @@ A centre has the groups $\ce{C(CH3)3}$, $\ce{CH2OH}$, $\ce{CH3}$ and H. Which on
 
 $\ce{C(CH3)3}$ looks like the winner. It has four carbon atoms and it is almost twice as heavy as $\ce{CH2OH}$. But the tournament never weighs a group. It goes outward one sphere at a time and stops at the first difference. In the second sphere O meets C, and $\ce{CH2OH}$ wins (@sec:han-first).
 
-The slip has a reason. For small groups the heavier one often does win, because a heavy atom has a high atomic number. So the wrong rule gives the right answer many times, and nobody warns you. Test yourself with pairs in which the two rules disagree: $\ce{CH2F}$ against $\ce{C(CH3)3}$, or $\ce{CH2SH}$ against $\ce{COOH}$. For this slip too we found no study.
+The slip has a reason. For small groups the heavier one often does win, because a heavy atom has a high atomic number. So the wrong rule gives the right answer many times, and nobody warns you. Test yourself with pairs in which the two rules disagree: $\ce{CH2F}$ against $\ce{C(CH3)3}$, or $\ce{CH2SH}$ against $\ce{CF3}$. For this slip too we found no study.
 :::
 
 ::: misconception mis:han-cis-z (Cis is not another word for Z)

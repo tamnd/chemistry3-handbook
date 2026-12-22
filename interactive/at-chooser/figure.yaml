@@ -1,0 +1,50 @@
+# F4, chapter 12. The reader chooses the order of the four neighbours and the sign, and sees whether the line is L- or D-alanine. The
+# still picture is figs/F4/f4-12-look-from-the-first.py: the eye at the first neighbour, for the two signs.
+inputs:
+  - key: first
+    label: {en: "Begin with (1 CH3, 2 H, 3 COOH, 4 NH2)", vi: "Bắt đầu từ (1 CH3, 2 H, 3 COOH, 4 NH2)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: order
+    label: {en: "The last two (1 one way, 2 exchanged)", vi: "Hai nhóm cuối (1 một thứ tự, 2 đổi chỗ)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: sign
+    label: {en: "At signs", vi: "Số dấu @"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: exchanges
+    label: {en: "Exchanges that lead back to the order CH3, H, COOH, NH2", vi: "Số lần đổi để trở về thứ tự CH3, H, COOH, NH2"}
+    digits: 0
+  - key: signs
+    label: {en: "At signs in the line", vi: "Số dấu @ trong dòng"}
+    digits: 0
+say:
+  l:
+    en: "This line is L-alanine. Change one thing, and it is D-alanine. Which second change brings L back?"
+    vi: "Dòng này là L-alanine. Thay đổi một thứ thì nó thành D-alanine. Thay đổi thứ hai nào đưa nó về lại L?"
+  d:
+    en: "This line is D-alanine, the mirror image. Change the sign or exchange the last two, but not both."
+    vi: "Dòng này là D-alanine, ảnh gương. Hãy đổi dấu hoặc đổi chỗ hai nhóm cuối, nhưng không làm cả hai."
+# The four lines of L-alanine in the text, by hand. C[C@@H](C(=O)O)N has the order itself, no exchange. C[C@H](N)C(=O)O: one exchange.
+# N[C@@H](C)C(=O)O: NH2, H, CH3, COOH, two exchanges. OC(=O)[C@H](C)N: COOH, H, CH3, NH2, one exchange.
+checks:
+  - in: {first: 1, order: 1, sign: 2}
+    out: {exchanges: 0, signs: 2, say: l}
+  - in: {first: 1, order: 1, sign: 1}
+    out: {exchanges: 0, signs: 1, say: d}
+  - in: {first: 1, order: 2, sign: 1}
+    out: {exchanges: 1, signs: 1, say: l}
+  - in: {first: 4, order: 1, sign: 2}
+    out: {exchanges: 2, signs: 2, say: l}
+  - in: {first: 3, order: 1, sign: 1}
+    out: {exchanges: 1, signs: 1, say: l}
+  - in: {first: 2, order: 2, sign: 1}
+    out: {exchanges: 2, signs: 1, say: d}

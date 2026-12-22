@@ -10,8 +10,8 @@ ASK = [["Do I know what is in my beaker,", "and what is in the bottle?"], ["Do t
 
 @figure("f2-13-ask-before-you-join", size=(0.95 * FULL, 2.5), kind="map",
         alt="Three questions from top to bottom. Do I know what is in my beaker and what is in the bottle? Do the two bear each other, by section 10 of their data sheets? Is it quiet, "
-            "and is there room up to the line? Three times yes leads to: pour, close, write it on the list. Each no leads to one box at the right: it stays where it is, and you ask "
-            "the person in charge.")
+            "and is there room up to the line? Three times yes leads to: pour, close, write it on the list. Each no leads to one box at the right: it stays in the fume hood, with its name on it, "
+            "and you tell the person in charge at once, who decides.")
 def ask(c):
     c.view(0, 12.73, 0, 6.7)
     for i, lines in enumerate(ASK):
@@ -24,5 +24,5 @@ def ask(c):
         words(c, 7.35, y + 0.3 if i != 2 else y - 0.12, "no", color=HOT)
     c.rounded_rect(0.2, 0.1, 6.6, 0.8, 0.15, fill=tint(GOOD, 0.85), color=GOOD, width=1.0)
     words(c, 3.4, 0.45, "pour, close, write it on the list")
-    c.rounded_rect(8.4, 3.1, 12.6, 5.3, 0.15, fill=tint(HOT, 0.88), color=HOT, width=1.0)
-    words(c, 10.5, 4.62, ["It stays where it is,", "with its name on it.", "The person in charge", "decides."], step=0.42)
+    c.rounded_rect(8.4, 2.95, 12.65, 5.45, 0.15, fill=tint(HOT, 0.88), color=HOT, width=1.0)
+    words(c, 10.52, 5.04, ["It stays in the fume hood,", "with its name on it.", "Tell the person in charge", "at once: that person", "decides."], step=0.42)

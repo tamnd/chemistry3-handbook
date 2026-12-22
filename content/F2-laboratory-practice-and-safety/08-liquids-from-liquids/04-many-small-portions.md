@@ -19,7 +19,7 @@ It did not. In all three cases 10 mL of water held 6.0 times as much acid as 10 
 So the two layers do not share the *amount* in a fixed way. They share the *concentration*. @fig:dis-partage shows their numbers: each point is one pair of layers, and the points lie on a line through zero.
 
 ::: figure fig:dis-partage {fig=f2-08-partage-1872 width=1}
-The numbers of Berthelot and Jungfleisch, each for 10 mL of the layer. (a) The acid, as millilitres of the base that it used up. (b) Iodine. The lines have a slope of 1 to 5.9 and of 413 to 1.
+The numbers of Berthelot and Jungfleisch, each for 10 mL of the layer. (a) Succinic acid, computed from the base that it used up. (b) Iodine. The lines have a slope of 1 to 5.9 and of 413 to 1.
 :::
 
 Why should it be the concentration? At the border the substance goes both ways all the time. The more crowded it is in the water, the more particles leave the water in each second, and the same holds for the solvent. After enough shaking the two streams are equal. Then nothing changes any more, although nothing stands still. How large the layers are does not come into it, because at the border nobody knows how much liquid there is behind it.

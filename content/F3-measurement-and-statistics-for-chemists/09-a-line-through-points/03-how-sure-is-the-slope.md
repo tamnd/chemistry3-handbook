@@ -93,7 +93,7 @@ Does it matter? If you need the ozone to 5 percent, it does not. The statistics 
 Three questions to two slopes. The axis counts how many uncertainties the slope lies from the asked value. The grey zone goes to 2. Data: [@nistnorris] for ozone, and @ex:fas-order-iodine for iodide.
 :::
 
-With few points there is one more thing to mind. Volume P2 found the order of a reaction in iodide from five glasses, as the slope 2.30 with $u_B = 0.17$. The authors of the measurement write 2. The distance is $0.30/0.17 = 1.8$ uncertainties. For a bell, a distance of 1.8 or more has a chance of 8 percent. But the 0.17 was itself found from five residuals, and with only three degrees of freedom it can easily be too small. Student's table takes care of that. You will use it for means in Chapter 6, and it works for slopes too, with $N - 2$ in place of $N - 1$. A range that holds the true slope in 95 of 100 cases is
+With few points there is one more thing to mind. Volume P2 found the order of a reaction in iodide from five glasses, as the slope 2.30 with $u_B = 0.17$. The authors of the measurement write 2. The distance is $0.30/0.17 = 1.8$ uncertainties. For a bell, a distance of 1.8 or more has a chance of 8 percent. But the 0.17 was itself found from five residuals, and with only three degrees of freedom it can easily be too small. Student's table takes care of that. You will use it for means in Chapter 7, and it works for slopes too, with $N - 2$ in place of $N - 1$. A range that holds the true slope in 95 of 100 cases is
 $$ B \pm t_{95}\,u_B, $$ {#eq:fit-interval}
 and $t_{95}$ depends on the degrees of freedom:
 
@@ -108,6 +108,14 @@ The five glasses of @ex:fas-order-iodine: $x$ is the logarithm of the amount of 
 :::
 
 Look at the first number of the table. With three points $t_{95}$ is 12.7. A line through three points nearly always looks good, and it tells you nearly nothing about its own quality.
+
+::: simulation sim:fit-fitline (The clock on a thousand days) {sim=fitline}
+The program plays the days of @fig:fit-many-lines and gives you the choice of the points. Without any change it takes the five amounts of the clock. On each day it finds the slope and its $u_B$ from the residuals, as you would, and it counts how often the true slope lies inside.
+
+- A day with five points: how often does $\pm u_B$ hold the true slope? For a bell it would be 68 times in 100. Where do the missing ones go?
+- Now you may keep only three of the five amounts. Leave out two in the middle with `-x 42,83,167`, or the two ends with `-x 56,83,111`. Look at the arrows in @fig:fit-votes-of-the-points and guess how much each choice costs you. Then run both.
+- You have ten points for a line from 1 to 10. Find places for them that make the scatter of the slopes as small as you can, for example with `-x 1,2,3,4,5,6,7,8,9,10` as a start. Would you also trust these places in a laboratory?
+:::
 
 ## The sheet knows it too {#sec:fit-linest}
 

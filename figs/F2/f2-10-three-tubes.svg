@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.62pt" viewBox="0 0 378.07 131.62">
 <!-- figure f2-10-three-tubes from figs/F2/f2-10-three-tubes.py, function three_tubes; fig:mel-three-tubes -->
-<metadata id="m3-figure">{"name": "f2-10-three-tubes", "source": "figs/F2/f2-10-three-tubes.py", "function": "three_tubes", "labels": ["fig:mel-three-tubes"], "sha256": "a8b68f0d28c2a3cf531be51fbdd970d9211c37bf24711968a78ecf3a5f976a84", "kind": "drawing", "alt": "Three thin tubes side by side at three temperatures. The first holds the solid of the first bottle, the second that of the second bottle, the third both ground together. At 70 degrees Celsius all three hold a dry powder. At 125 degrees the first two are still dry and the third is a clear liquid. At 136 degrees all three are clear liquids."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-three-tubes", "source": "figs/F2/f2-10-three-tubes.py", "function": "three_tubes", "labels": ["fig:mel-three-tubes"], "sha256": "d03d921d4805db1bf8688720a5e43c5d56c165272679130260ab6c518261db09", "kind": "drawing", "alt": "Three thin tubes side by side at three temperatures. The first holds the solid of the first bottle, the second that of the second bottle, the third both ground together. At 70 degrees Celsius all three hold a dry powder. At 125 degrees the first two are still dry and the third is a clear liquid. At 136 degrees all three are clear liquids."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
