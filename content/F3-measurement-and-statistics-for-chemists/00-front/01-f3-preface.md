@@ -55,7 +55,7 @@ A book about doubt should show its own. One author plans and leads this book. AI
 - Where somebody has printed a result for the same data, we compared. The tables at the end of the book are computed too, and @sec:f3-tables says with which printed tables they agree.
 - The measured data come from papers and reports with their names, and the files are in the repository of the book.
 - A picture of chance that was made with random numbers has the word "simulated" beside it. It shows what a rule does. It is no evidence about water, coins or people.
-- A sentence on safety or on first aid was read once more by a reader who does only that.
+- Another AI agent, which does only this, read the sentences on safety and on first aid once more. No person with training in safety has read them yet.
 
 Some things are not done yet. No person has read this volume from its first page to its last. No person has done its home labs: each one says "Not yet tested by a person". So the budgets of the home labs hold our guesses, for example that the mark of a jug may be off by 10 mL. If you do one of the labs, you may be the first. Your numbers are worth more than our guesses, so send them.
 
