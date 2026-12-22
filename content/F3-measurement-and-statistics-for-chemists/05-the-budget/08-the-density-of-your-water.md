@@ -12,18 +12,19 @@ Write down your guess before you start: my density will differ from the table by
 
 ::: lab lab:bud-density (The density of your water) {kind=home kit=kitchen,pharmacy,measuring materials="water, salt 50 g, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
-You fill a jug ten times with water and five times with salt water. It takes about an hour. A child can take part with an adult.
+You fill a jug ten times with water and five times with salt water. It takes about an hour. A child of six years or more can take part with an adult.
 
 ::: safety
 
 Read this first. The lab uses water and table salt, and the trouble comes from wet floors, from the scale and from its battery.
 
-- **Wear:** old clothes, and shoes that do not slip. In part three each person wears safety glasses, because salt water that splashes stings in the eye. A towel lies in front of the sink. Wipe up water on the floor at once, before the next filling.
+- **Wear:** old clothes, and shoes that do not slip. In part three each person wears safety glasses, because salt water that splashes stings in the eye. The glasses stay on until the salt water is in the sink. A towel lies in front of the sink. Wipe up water on the floor at once, before the next filling.
 - **The jug:** use one of plastic. The water has the temperature of the room, never hot.
-- **The scale:** use one that runs on a battery. Water and the socket stay apart, so a scale with a cable does not take part. The jug is filled at the sink, never on the scale, and it is dried on the outside before it goes on the pan. Do not put more on the scale than the largest load that is printed on it.
+- **The scale:** use one that runs on a battery. Water and the socket stay apart, so a scale with a cable does not take part. The jug is filled at the sink, never on the scale, and it is dried on the outside before it goes on the pan. In part three a bowl stands on the scale and water goes in: pour slowly from the jug, and wipe the pan at once if a drop falls on it. Do not put more on the scale than the largest load that is printed on it.
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
 - **The salt water:** nobody drinks it or tastes it. It is saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026]. Label its bowl "salt water, do not drink", and keep it away from children and pets.
-- **Throw away:** the plain water goes on the plants or into the sink. The salt water goes into the sink with plenty of water, and not on plants. Wash the jug with soap before it is used for food again.
+- **Throw away:** the plain water goes on the plants or into the sink. The salt water goes into the sink with plenty of water, and not on plants. Wash the jug, the bowls and the spoon with soap before they are used for food again.
+- **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **If something goes wrong:** when a child has swallowed salt water, or when somebody may have swallowed a battery, call the emergency number of your country or the poison centre at once. Do not make the person vomit, and never give salt water to anybody. Write the number here before you start: ______
 
 :::
@@ -145,7 +146,7 @@ These are the causes that we expect, because nobody has sent us a result yet. Mo
 - **It is far too large, and you used the right line.** You forgot to subtract the jug, or the scale was set to zero before the last filling was poured out.
 - **All numbers are strange.** Look at the unit in the display. Many scales can show ounces or "mL", and one touch changes it. A weak battery can also make a scale walk.
 - **The masses fall from the first filling to the tenth.** Look at the empty scale. Water on the pan, or a zero that walks, does this.
-- **The salt water is not heavier.** The salt lies at the bottom of the bowl. Stir again, and look with a lamp from the side.
+- **The salt water is not heavier.** The salt lies at the bottom of the bowl. Stir again, and look from the side with a torch that runs on a battery.
 
 ::: figure fig:bud-lab-wrong-line {fig=f3-05-lab-wrong-line width=0.8}
 Three lines with the number 500 on one jug. Only the line for millilitres fits the formula. The heights for sugar and flour are drawn by us as examples.
@@ -154,5 +155,5 @@ Three lines with the number 500 on one jug. Only the line for millilitres fits t
 ## Change one thing
 
 - Draw a new line on the jug with a pencil and paper tape, where 500.0 g of water stand on your scale. What have you now taken out of the budget, and what have you put in?
-- Weigh ten coins or a full package of known mass first, and use the factor as in @sec:bud-ten-coins. Foretell the new total.
+- Weigh ten coins or a full package of known mass first, and use the factor as in @sec:bud-ten-coins. Foretell the new total. A small child can choke on a coin, so no child under six years is in the room, and no coin goes into the mouth. Count the coins before and after.
 - Fill to the mark with your eye 10 cm too high, five times. Is this a change in the scatter or in the mean?
