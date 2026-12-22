@@ -27,7 +27,7 @@ The drawings leave out the bubbles and the colour inside the flask, because thes
 1. Make a table with four columns: the letter, the way of the gas, bubbles yes or no, and the flask.
 2. For each state, start at the small tap on the left and follow the nitrogen with the pencil. Where does it end?
 3. Now start in the flask. Is there a way from it to the pump? Is there one to the room?
-4. Write one of these words in the last column: *fed* (joined to the nitrogen), *closed* (joined to nothing), *emptied* (joined to the pump), *open* (joined to the room).
+4. Write one or two of these words in the last column: *fed* (joined to the gas tube), *closed* (joined to nothing), *emptied* (joined to the pump), *open* (joined to the room).
 5. In two of the eight states the *people* are in danger, and not only what is in the flask. Which two, and why?
 6. Do not look at the next heading until your table is full.
 
