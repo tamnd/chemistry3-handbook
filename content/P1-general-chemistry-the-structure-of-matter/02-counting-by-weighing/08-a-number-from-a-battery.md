@@ -24,7 +24,7 @@ A young reader does this lab with an adult beside them, from the first step to t
 - **Only the negative pencil stands under the tube.** The other pencil makes oxygen. Hydrogen and oxygen in one tube can explode. The positive pencil stays at least 5 cm from the mouth of the tube, and its gas goes into the air (@fig:mol-lab-one-pencil).
 - **The tube is open at the bottom, always.** The plunger stays out of the barrel for the whole lab. The wide end of the barrel stays open and under water. So the gas can push the water out, and no pressure builds up.
 - **Only washing soda. Never table salt.** Salt water with a current makes chlorine, which hurts the lungs. If salt got into the bowl, or if you smell a swimming pool, take the battery off, leave the room and let the air change. Then pour the water away.
-- **The battery.** Its poles never touch each other, a coin or another piece of metal. If a wire or a pencil gets warm, take the battery off.
+- **The battery.** Its poles never touch each other, a coin or another piece of metal. If a wire or a pencil gets warm, take the battery off. No child under six is at the table. The battery, the clay and the sharp pencils stay out of the reach of small children and pets.
 - **A spill:** take the battery off, then wipe the table with a wet cloth.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, drink one or two glasses of water, and call the poison centre at once [@pubchem2026].

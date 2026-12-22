@@ -3,3 +3,4 @@
 - Changed: two sentences in the solutions of P1 Chapter 2, in both languages. In the self-test of Section 2.3, the numbers for carbon and oxygen are about 1 percent above whole ones, and the one for hydrogen is a little below; the text said that all three are above. In the rice problem, the mass of a litre of rice changes little with the size of the grain; the text said the volume.
 - Changed: the Vietnamese words of the moving figure `mole-map-builder` say "hydrogen", as the rest of the book does.
 - Changed: decimals in the displayed equations of P1 Chapter 2 are written so that each language prints its own decimal sign.
+- Added: a line in the safety box of the battery lab of P1 Chapter 2, in both languages: no child under six is at the table, and the battery, the clay and the sharp pencils stay out of the reach of small children and pets.

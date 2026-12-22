@@ -1,7 +1,7 @@
 ---
 title: Một con số từ viên pin
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/08-a-number-from-a-battery.md
-source_hash: e8444920
+source_hash: 2a790d17
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 - **Chỉ cây bút chì âm đứng dưới ống.** Cây kia sinh ra oxygen. Hydrogen và oxygen trong cùng một ống có thể nổ. Cây bút chì dương luôn cách miệng ống ít nhất 5 cm, và khí của nó bay ra không khí (@fig:mol-lab-one-pencil).
 - **Đầu dưới của ống luôn luôn hở.** Trong suốt bài, pít tông nằm ngoài vỏ ống tiêm. Miệng rộng của ống luôn để hở và chìm dưới nước. Như vậy khí đẩy được nước ra, và áp suất không tăng lên.
 - **Chỉ dùng soda giặt. Không bao giờ dùng muối ăn.** Nước muối có dòng điện chạy qua sinh ra chlorine (clo), thứ khí làm hại phổi. Nếu có muối rơi vào bát, hoặc nếu bạn ngửi thấy mùi bể bơi, hãy tháo pin, ra khỏi phòng và để không khí trong phòng thay hết. Sau đó mới đổ nước đi.
-- **Viên pin.** Hai cực của nó không bao giờ chạm vào nhau, vào đồng xu hay vào một mảnh kim loại khác. Nếu dây hoặc bút chì ấm lên, hãy tháo pin.
+- **Viên pin.** Hai cực của nó không bao giờ chạm vào nhau, vào đồng xu hay vào một mảnh kim loại khác. Nếu dây hoặc bút chì ấm lên, hãy tháo pin. Không cho trẻ dưới sáu tuổi ngồi ở bàn này. Để viên pin, đất nặn và bút chì nhọn ngoài tầm với của trẻ nhỏ và vật nuôi.
 - **Khi đổ ra ngoài:** tháo pin trước, rồi lau bàn bằng khăn ướt.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** súc miệng, uống một đến hai cốc nước, và gọi trung tâm chống độc ngay [@pubchem2026].
