@@ -4,7 +4,7 @@ from _f2_14 import BAD, GOOD, SPILL, STEEL, tint, words
 
 from chb.figlib import FULL, figure
 
-COLUMNS = [(0.15, 3.75, "What happened", STEEL), (4.55, 8.05, "What the group took from it", SPILL), (8.85, 13.25, "What the investigators saw", GOOD)]
+COLUMNS = [(0.15, 3.6, "What happened", STEEL), (4.15, 7.6, "What the group took from it", SPILL), (8.15, 13.25, "What the investigators saw", GOOD)]
 CELLS = [
     [["Loud bangs. A student", "is frightened and runs.", "Nobody is hurt."], ["``Do not run away: the", "helpers may have", "questions.''"],
      ["no look at the hazard on paper", "advice from another student", "no rule when to ask the leader"]],
@@ -29,8 +29,8 @@ def two(c):
                     words(c, x0 + 0.45, y - 0.4 * i, line, pos="right")
                 else:
                     words(c, (x0 + x1) / 2, y - 0.4 * i, line)
-        for a in (3.85, 8.15):
-            c.path([(a, y0 + 1.02), (a + 0.6, y0 + 1.02)], width=1.2, arrow="->", color="muted")
+        for a in (3.65, 7.65):
+            c.path([(a, y0 + 1.02), (a + 0.45, y0 + 1.02)], width=1.2, arrow="->", color="muted")
     c.path([(0.2, 0.75), (13.2, 0.75)], width=1.6, arrow="->")
     for x, name, colour in ((1.95, "about 2007", STEEL), (12.1, "January 2010: the accident", BAD)):
         c.circle((x, 0.75), 0.13, fill=colour, color=None)

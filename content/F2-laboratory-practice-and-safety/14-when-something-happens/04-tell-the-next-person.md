@@ -36,7 +36,7 @@ Each square is one incident of the list. Below the line is what no list has.
 
 You read in @sec:rsk-january-2010 that two things had gone wrong in the same research groups about three years before the accident of 2010. One of the two we did not tell you yet. The report gives it half a page [@csb2011, pp. 13 to 14].
 
-In a flask it began to bang, loudly and again and again. The student was frightened and ran. Nobody was hurt. Afterwards the group talked about it, and it took a lesson from it: do not run away, because the people who come to help may have questions. Stop here for a moment. Is this a good lesson?
+During the work of a student there were loud bangs, one after the other. The student was frightened and ran. Nobody was hurt. Afterwards the group talked about it, and it took a lesson from it: do not run away, because the people who come to help may have questions. Stop here for a moment. Is this a good lesson?
 
 It is not a wrong one. Somebody who knows what is in the room should stand outside and talk to the fire service, as in @sec:emg-outside. But it is a lesson about the last minute. The investigators found three others in the same event. Nobody had looked at the hazard on paper before the work began. The student had asked another student for advice. And no rule said when one has to ask the leader of the group. @fig:emg-two-not-told has the group's answer and theirs. All three were there again in January 2010.
 
@@ -66,7 +66,7 @@ A full report on half a page. In the moving figure you open one field after the 
 
 *What is repaired* is one thing, with a day on it. "We will take more care" is no repair, for the reason that you saw in @fig:rsk-careful. The boxes go to the cellar, and then the shelf is free on the days when nobody thinks of it too.
 
-*Who is told?* The group, the people of the rooms next door, who have the same shelves, and the safety office. That is the field that Texas did not have.
+*Who is told?* The group, the people of the rooms next door, who have the same shelves, and the safety office. This is the field that was missing before the accident of 2010.
 
 ::: example ex:emg-three-sentences (Three sentences, and three better ones)
 Three sentences from a bad report are on the left. What can be done with each of them?
