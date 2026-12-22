@@ -427,6 +427,24 @@ symbols:
     concept: ""
     volume: P2/03-where-does-the-heat-come-from
     local: false
+  - latex: U
+    macro: ""
+    meaning: internal energy of a system, the sum of all its energy
+    concept: ""
+    volume: P2/03-where-does-the-heat-come-from
+    local: false
+  - latex: w
+    macro: ""
+    meaning: work that the surroundings do on the system
+    concept: ""
+    volume: P2/03-where-does-the-heat-come-from
+    local: false
+  - latex: H_\mathrm{sys}
+    macro: ""
+    meaning: enthalpy of a system
+    concept: enthalpy
+    volume: P2/03-where-does-the-heat-come-from
+    local: false
   - latex: H
     macro: ""
     meaning: molar enthalpy

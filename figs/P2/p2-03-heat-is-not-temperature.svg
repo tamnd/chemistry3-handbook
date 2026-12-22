@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.08pt" height="145.72pt" viewBox="0 0 262.08 145.72">
 <!-- figure p2-03-heat-is-not-temperature from figs/P2/p2-03-heat-is-not-temperature.py, function heat_is_not_temperature; fig:hea-heat-is-not-temperature -->
-<metadata id="m3-figure">{"name": "p2-03-heat-is-not-temperature", "source": "figs/P2/p2-03-heat-is-not-temperature.py", "function": "heat_is_not_temperature", "labels": ["fig:hea-heat-is-not-temperature"], "sha256": "eaf40306e502467dbab431410bc859b2834c2e4bd6eaf7d99f752d2b515519e2", "kind": "drawing", "alt": "Two thermometers and two squares. The spark is at 1000 degrees Celsius and the bath at 40 degrees. The square for the energy of the bath, 8.4 megajoules, is large. The square for the energy of the spark, 1.8 millijoules, is a place with nothing to see, because it is too small to print."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-heat-is-not-temperature", "source": "figs/P2/p2-03-heat-is-not-temperature.py", "function": "heat_is_not_temperature", "labels": ["fig:hea-heat-is-not-temperature"], "sha256": "cb1c8c5211efb762f07d03b0ff38c5f7e1d715995f190b6d7ebfcc9e2cc86fcd", "kind": "drawing", "alt": "Two thermometers and two squares. The spark is at 1000 degrees Celsius and the bath at 40 degrees. The square for the energy of the bath, 8.4 megajoules, is large. The square for the energy of the spark, 1.8 millijoules, is a place with nothing to see, because it is too small to print."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

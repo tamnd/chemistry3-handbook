@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.88pt" height="171.73pt" viewBox="0 0 299.88 171.73">
 <!-- figure p2-03-heating-curve from figs/P2/p2-03-heating-curve.py, function heating_curve; fig:hea-heating-curve -->
-<metadata id="m3-figure">{"name": "p2-03-heating-curve", "source": "figs/P2/p2-03-heating-curve.py", "function": "heating_curve", "labels": ["fig:hea-heating-curve"], "sha256": "ff6d5fde7de31ac39dabef4a1e412e00befe7759fcf0ed56e3da3253b19c5c13", "kind": "graph", "alt": "Temperature against time for 100 grams of ice that gets 500 watts. The line climbs from minus 20 to 0 degrees, stays level for 1.1 minutes while the ice melts, climbs to 100 degrees, stays level for 7.6 minutes while the water boils, and climbs again."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-heating-curve", "source": "figs/P2/p2-03-heating-curve.py", "function": "heating_curve", "labels": ["fig:hea-heating-curve"], "sha256": "49f338c67ce4aaa650a1b46e530abef847485e42a7876bbbe6dc6b183652c04a", "kind": "graph", "alt": "Temperature against time for 100 grams of ice that gets 500 watts. The line climbs from minus 20 to 0 degrees, stays level for 1.1 minutes while the ice melts, climbs to 100 degrees, stays level for 7.6 minutes while the water boils, and climbs again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,7 +4,6 @@ The system is always teal, heat that enters it is blue and heat that leaves it i
 thermo/nbs270.yaml, and each number that the text of the chapter gives is checked here with an `assert`.
 """
 
-import math
 import os
 
 import yaml
@@ -99,5 +98,23 @@ def thermometer(c, x, y, h, low, high, value, w=0.28, ticks=(), side=-1, words=T
     return at
 
 
-def cloud(cx, cy, rx, ry, n=60):
-    return [(cx + rx * math.cos(2 * math.pi * k / n), cy + ry * math.sin(2 * math.pi * k / n)) for k in range(n)]
+# ------------------------------------------------------------------------------------------ Section 3.2: the enthalpy
+R = 8.314462618                                        # J/(mol K)
+T25 = 298.15                                           # K
+DH_SODA = dh({"NaHCO3(cr)": 1, "H+(aq)": 1}, {"Na+(aq)": 1, "CO2(g)": 1, "H2O(l)": 1})
+N_SODA = 0.200                                         # mol
+Q_OPEN = N_SODA * DH_SODA                              # kJ, the heat that goes in at constant pressure
+W_OPEN = -N_SODA * R * T25 / 1000                      # kJ, the work of the air on the system
+DU_SODA = Q_OPEN + W_OPEN
+assert (round(Q_OPEN, 2), round(W_OPEN, 2), round(DU_SODA, 2)) == (6.27, -0.50, 5.77)
+DH_LIQUID, DH_VAPOUR = hf("H2O(l)"), hf("H2O(g)")
+assert (DH_LIQUID, DH_VAPOUR, round(DH_VAPOUR - DH_LIQUID, 2)) == (-285.83, -241.82, 44.01)
+DCP_WATER = cp("H2O(l)") - cp("H2(g)") - cp("O2(g)") / 2
+assert round(DCP_WATER * 75 / 1000, 1) == 2.4
+
+
+def step(c, x0, x1, y, words=None, pos="above", **kw):
+    """A level of an energy ladder, with its words above or below the middle of the line."""
+    c.segment((x0, y), (x1, y), color=SYSTEM, width=1.6)
+    if words:
+        c.label(((x0 + x1) / 2, y), words, pos=pos, gap=3, **kw)
