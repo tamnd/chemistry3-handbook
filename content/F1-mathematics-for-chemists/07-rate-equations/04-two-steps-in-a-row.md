@@ -142,11 +142,15 @@ We compared the technetium with its highest amount after this wash. You can also
 
 ## The daughter follows the mother {#sec:req-follows}
 
-What happens if nobody washes the column for days? The term $\mathrm{e}^{-k_2t}$ dies away quickly, and after two days it is 0.4 percent. What remains is $\mathrm{e}^{-k_1t}$, the exponential of the *molybdenum*. So the technetium, with its half-life of 6 hours, now falls with a half-life of 66 hours. It has not become more stable. Each nucleus still goes with the same chance per hour. But new ones come, and the supply sets the pace.
+What happens if nobody washes the column for days? The term $\mathrm{e}^{-k_2t}$ dies away quickly, and after two days it is 0.4 percent. What remains is $\mathrm{e}^{-k_1t}$, the exponential of the *molybdenum*. So the technetium, with its half-life of 6 hours, now falls with a half-life of 66 hours. It has not become more stable. Each nucleus still goes with the same chance per hour. But new ones come, and the supply sets the pace (@fig:req-daughter-follows).
 
 People in a hospital do not count nuclei. They measure the *activity*, the number of nuclei that change per second. It is $k$ times the number of nuclei, so $k_1N_1$ for the molybdenum and $k_2N_2$ for the technetium. With the factor 0.876, the quotient of the two is
 $$ \frac{k_2N_2}{k_1N_1} = 0.876\,\frac{k_2}{k_2 - k_1}\left(1 - \mathrm{e}^{-(k_2 - k_1)t}\right). $$ {#eq:req-activity}
 After a long time the bracket is 1, and the quotient rests at $0.876 \times 0.115396/0.104886 = 0.964$. Both activities go down, and they go down together, like a mother who walks away with a child at her hand.
+
+::: figure fig:req-daughter-follows {fig=f1-07-daughter-follows width=1}
+The two activities on a column that nobody washes after the start. The axis has powers of ten, so an exponential is a straight line. After two days the two lines run side by side. The dashed line is technetium that is taken off the column after three days. It gets no supply, and it falls with its own half-life.
+:::
 
 At the top the technetium gets as much as it loses, as in @eq:req-top. With the factor the gain is $0.876\,k_1N_1$ and the loss is $k_2N_2$, so the quotient is there exactly 0.876. By that time 78.7 percent of the molybdenum is left. So the best wash gives $0.876 \times 0.787 = 0.69$ of the activity that the molybdenum had at the start.
 

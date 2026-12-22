@@ -43,7 +43,11 @@ That is too early. Go on:
 | --- | --- | --- | --- | --- |
 | Top after, min | 201 | 215 | 220 | 228 |
 
-So it is about 57 minutes. Rutherford found 55 in this way.
+So it is about 57 minutes (@fig:req-trial). Rutherford found 55 in this way.
+:::
+
+::: figure fig:req-trial {fig=f1-07-trial width=0.85}
+The time of the top for each guess of the fast half-life. The points are the four guesses of the table. The band shows what an error of 10 minutes at the top does to the half-life.
 :::
 
 How sure is this? Look at the readings around the top. The curve is so flat there that nobody can say within ten minutes when it was highest. And ten minutes at the top are nearly four minutes in the half-life. We used one point of six, and a bad one. The others know something too.
@@ -72,7 +76,11 @@ Now try other half-lives. With 11 hours for the slow one, the misfit is
 | --- | --- | --- | --- | --- | --- | --- |
 | Misfit, % of the top | 7.3 | 2.6 | 1.1 | 1.1 | 1.9 | 4.8 |
 
-The best value is 56 minutes, and 54 or 58 would do nearly as well. This is the whole idea of a fit: change the constants until the misfit is as small as it can be.
+The best value is 56 minutes, and 54 or 58 would do nearly as well. This is the whole idea of a fit: change the constants until the misfit is as small as it can be. @fig:req-misfit shows the six differences for three of the guesses.
+
+::: figure fig:req-misfit {fig=f1-07-misfit width=1}
+Reading minus curve at the six times, in percent of the top, for three guesses of the fast half-life. The band is the misfit, up and down from zero. A poor guess gives differences with a shape: first all on one side, then on the other.
+:::
 
 We held the slow half-life. If you let both of them move, each pair is a point on a map, and the misfit is the height of the land. @fig:req-fit-valley shows this map. A good pair lies in a valley. And look what the map has: *two* lowest places.
 
