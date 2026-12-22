@@ -65,6 +65,9 @@ func run(args []string, w io.Writer) error {
 	if err != nil {
 		return err
 	}
+	if err := small(d, w, mix, *seed); err != nil {
+		return err
+	}
 	a, b, err := orders(d, w, mix, float64(*events), *seed)
 	if err != nil {
 		return err
@@ -134,6 +137,25 @@ func decay(d *out.Dir, w io.Writer, m model.Mix, seed uint64) (float64, error) {
 	fmt.Fprintf(w, "%g K: %d hits, %d of them A with B, %d with enough energy\n", m.T, c.Hits, c.Meetings, c.Reactions)
 	fmt.Fprintf(w, "the crowd shows k = %.5f +- %.5f nm^2/ps, and the theory of a gas at equilibrium gives %.5f\n", k, e, m.Theory())
 	return k, d.CSV("decay.csv", []string{"t_ps", "A_crowd", "A_law", "A_theory"}, rows, 8)
+}
+
+// small writes the box of the moving figure collide-crowd at three times: 25 discs of A and 25 of B in a square of 8 nm.
+func small(d *out.Dir, w io.Writer, m model.Mix, seed uint64) error {
+	const n, side, run = 25, 8, 6
+	c, err := model.NewCrowd(n, n, 0, side, m.Radius, m.Mass, m.T, m.Barrier, seed, run)
+	if err != nil {
+		return err
+	}
+	var rows [][]float64
+	for _, t := range []float64{0, 40, 200} {
+		c.Run(t)
+		for i, kind := range c.Kind {
+			x, y := c.Place(i)
+			rows = append(rows, []float64{t, float64(i + 1), float64(kind), round(x, 4), round(y, 4)})
+		}
+		fmt.Fprintf(w, "the small box after %g ps: %d hits of A with B, %d reactions\n", t, c.Meetings, c.Reactions)
+	}
+	return d.CSV("small-box.csv", []string{"t_ps", "disc", "kind", "x_nm", "y_nm"}, rows, 6)
 }
 
 // job is a crowd to run, and its result. each runs them at the same time; a job has its own random numbers, so the order

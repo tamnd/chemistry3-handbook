@@ -1,0 +1,45 @@
+# P2, chapter 6. A straight line through two points of the curve turns into the tangent when the points come together.
+# The curve is the fit of run 26 of Daniels and Johnston (1921) at 55 °C, p = p0 exp(-k t) with p0 = 335.346 mmHg and
+# k = 0.0900240 per minute, from the sixteen readings in data/P2/daniels-johnston-1921/extract/run-26.csv (the same fit
+# as in figs/P2/_p2_06.py). The dots are the readings. The still picture is figs/P2/p2-06-tangent-on-curve.py.
+inputs:
+  - key: t
+    label: {en: "Time, <var>t</var> (min)", vi: "Thời điểm, <var>t</var> (min)"}
+    min: 6
+    max: 24
+    step: 1
+    start: 9
+  - key: w
+    label: {en: "Time between the two points (min)", vi: "Khoảng thời gian giữa hai điểm (min)"}
+    min: 1
+    max: 12
+    step: 1
+    start: 12
+readout:
+  - key: chord
+    label: {en: "Slope of the line through two points", vi: "Hệ số góc của đường qua hai điểm"}
+    unit: "mmHg/min"
+    digits: 2
+  - key: tangent
+    label: {en: "Slope of the curve at <var>t</var>", vi: "Hệ số góc của đường cong tại <var>t</var>"}
+    unit: "mmHg/min"
+    digits: 2
+say:
+  wide:
+    en: "The two points are {w} min apart. Their line is {off} percent steeper than the curve at {t} min. Make the time shorter."
+    vi: "Hai điểm cách nhau {w} min. Đường thẳng qua chúng dốc hơn đường cong tại {t} min là {off} phần trăm. Hãy rút ngắn khoảng thời gian."
+  near:
+    en: "The line is nearly the tangent: {off} percent steeper than the curve at {t} min."
+    vi: "Đường thẳng gần trùng với tiếp tuyến: dốc hơn đường cong tại {t} min chỉ {off} phần trăm."
+  touch:
+    en: "Over 1 min the line and the curve agree to {off} percent. This slope is the rate at {t} min, with a minus."
+    vi: "Trong 1 min, đường thẳng và đường cong khớp nhau, chỉ lệch {off} phần trăm. Đổi dấu hệ số góc này, ta có tốc độ tại {t} min."
+# By hand at t = 9: the curve has 149.149 mmHg there, and 149.149 x 0.0900240 = 13.427. For w = 12 the line has the slope
+# (86.898 - 255.972)/12 = -14.09. The part off is sinh(x)/x - 1 with x = k w/2, so it does not depend on t.
+checks:
+  - in: {t: 9, w: 12}
+    out: {chord: -14.089493000393913, tangent: -13.427001684048175, say: wide}
+  - in: {t: 9, w: 1}
+    out: {chord: -13.431536174749965, tangent: -13.427001684048175, say: touch}
+  - in: {t: 24, w: 6}
+    out: {chord: -3.5220197889376013, tangent: -3.4795659700705044, say: wide}

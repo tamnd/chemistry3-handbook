@@ -1,0 +1,6 @@
+id: dinitrogen-pentoxide
+name: dinitrogen pentoxide
+vi: dinitrogen pentoxide
+formula: N2O5
+smiles: "[N+](=O)([O-])O[N+](=O)[O-]"
+layout: {by: hand, xy: [[-0.866, -0.5], [-1.732, 0], [-0.866, -1.5], [0, 0], [0.866, -0.5], [1.732, 0], [0.866, -1.5]]}

@@ -1,0 +1,1 @@
+- Added: Five figures for chapter 6 of P2 that a reader can move, each with a still picture: the slope of a curve, the vitamin C clock, order 1 against order 2, energy and angle of a meeting, and the part of the meetings beyond the activation energy.

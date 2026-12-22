@@ -29,6 +29,7 @@ Flags: `-n` (discs of A, and as many of B, 1000), `-ea` (10 kJ/mol), `-t` (tempe
 - `decay.csv`: the time in ps, the discs of A in one crowd, the law of the second order with the constant that this crowd shows, and the same law with the constant of the theory.
 - `orders.csv`: the reactions in 1 ps at 600 K for other numbers of A and of B. S is a gas that does not react and keeps the total number the same.
 - `arrhenius.csv`: k at six temperatures from 250 to 600 K, with its counting error, in two ways, and k of the theory. In the first way each pair that reacts is replaced at once, so A and B stay as they are. In the second way A and B are used up to one half.
+- `small-box.csv`: the box of the moving figure (25 discs of A and 25 of B in a square of 8 nm) at 0, 40 and 200 ps, with the place of each disc. The kind is 0 for A, 1 for B, and 2 or 3 for a product.
 - `summary.json`: the parameters, the orders and the values of Ea from the slopes.
 
 The first line of each CSV file is a comment with the command that wrote it. `out/` has the output of the first command above.
