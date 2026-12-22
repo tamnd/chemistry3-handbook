@@ -59,7 +59,7 @@ A rule with so many "but"s, is it worth anything? Yes. Without the rule you must
 
 Chlorine is a good partner for a question. Oxygen is a second one, and it is the one that Mendeleev trusted most. A substance made of an element and oxygen is an *oxide*. Iron makes an oxide when it rusts, and carbon makes one when it burns.
 
-Many elements have several oxides too. So Mendeleev always took the one with the most oxygen. @fig:men-oxides-of-the-groups shows what comes out. R stands for any element of the column.
+Many elements have several oxides too. So Mendeleev always took the one with the most oxygen. (Peroxides, such as $\ce{H2O2}$, are a sort of their own, and nobody counts them here.) @fig:men-oxides-of-the-groups shows what comes out. R stands for any element of the column.
 
 ::: figure fig:men-oxides-of-the-groups {fig=s13-08-oxides-of-the-groups width=1}
 The highest oxide in each column, as Mendeleev lists them [@mendeleev1897]. The last line has the oxygen atoms for *two* atoms of the element, so that all formulas can be compared. Oxygen and fluorine have no entry.
