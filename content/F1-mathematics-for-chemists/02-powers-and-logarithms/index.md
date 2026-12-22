@@ -46,4 +46,4 @@ The answers are four; 32; 0.001; the one of pH 3; $-1.5$. If the fourth one surp
 
 ## Predict
 
-Two solutions are mixed in equal volumes. One has pH 3, and the other has pH 5. Both are nothing but water with a little strong acid. What is the pH of the mixture? Draw a line of 4 cm, write 3 at its left end and 5 at its right end, and put a cross where you expect the mixture. Section 3 of this chapter comes back to your cross.
+Two solutions are mixed in equal volumes. One has pH 3, and the other has pH 5. Both are nothing but water with a little strong acid. What is the pH of the mixture? Draw a line of 4 cm, write 3 at its left end and 5 at its right end, and put a cross where you expect the mixture. @sec:the-logarithm-of-a-quantity comes back to your cross.
