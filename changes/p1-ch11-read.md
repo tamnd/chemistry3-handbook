@@ -1,0 +1,1 @@
+- Fixed: P1, Chapter 11: the middle atom of dinitrogen monoxide has two double bonds, or a triple and a single one.
