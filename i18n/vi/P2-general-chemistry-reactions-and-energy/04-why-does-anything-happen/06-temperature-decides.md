@@ -18,7 +18,7 @@ Bốn phản ứng, và $\Delta G^\circ$ của mỗi phản ứng theo nhiệt �
 
 - Hydrogen peroxide phân huỷ thành nước và oxygen. Nó toả nhiệt và sinh ra khí. Phản ứng có thể tự xảy ra ở mọi nhiệt độ.
 - Đá vôi thu nhiệt và sinh ra khí. Nó cần nhiệt độ cao.
-- Nitrogen và hydrogen tạo thành ammonia. Phản ứng toả nhiệt, và bốn mol khí còn lại hai. Nó cần nhiệt độ thấp.
+- Nitơ và hydrogen tạo thành ammonia. Phản ứng toả nhiệt, và bốn mol khí còn lại hai. Nó cần nhiệt độ thấp.
 - Oxygen biến thành ozone. Nó thu nhiệt, và ba mol khí còn lại hai. Việc này không tự xảy ra ở nhiệt độ nào cả. Ozone tạo thành ở chỗ có thứ khác thúc đẩy biến đổi, như tia lửa điện hay ánh sáng tử ngoại.
 
 Nhiều người nghĩ rằng đun nóng thì phản ứng nào cũng đi xa hơn. Trường hợp thứ ba cho thấy điều đó sai. Ammonia nóng phân huỷ thành các đơn chất. Đun nóng làm phản ứng nhanh hơn, nhưng đó là chuyện khác, và Chương 6 nói về nó.

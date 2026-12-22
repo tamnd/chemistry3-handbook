@@ -30,7 +30,7 @@ Ba vật rắn với các gói năng lượng của chúng. A có bốn gói tr�
 :::
 
 ::: exercise exr:why-read-the-box {level=1 kind=context}
-@fig:why-problem-read-the-box vẽ một hộp khí trước và sau một phản ứng. Các quả cầu sẫm có vạch là nitrogen, các quả cầu trắng là hydrogen. Trong hộp không có gì khác.
+@fig:why-problem-read-the-box vẽ một hộp khí trước và sau một phản ứng. Các quả cầu sẫm có vạch là nitơ, các quả cầu trắng là hydrogen. Trong hộp không có gì khác.
 
 1. Viết phương trình với các số nguyên nhỏ nhất.
 2. Entropy của hệ tăng hay giảm? Điều gì trong hình cho bạn biết?
@@ -42,7 +42,7 @@ Cùng một chiếc hộp trước và sau một phản ứng. Đây là hình v
 :::
 
 ::: exercise exr:why-ammonia {level=1 kind=computation}
-Với $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$, bảng cho $\Delta H^\circ = \qty{-92.22}{kJ/mol}$ và các entropy 191,61; 130,68 và 192,45 J/(mol K) cho nitrogen, hydrogen và ammonia.
+Với $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$, bảng cho $\Delta H^\circ = \qty{-92.22}{kJ/mol}$ và các entropy 191,61; 130,68 và 192,45 J/(mol K) cho nitơ, hydrogen và ammonia.
 
 1. Tính $\Delta S^\circ$ và $\Delta G^\circ$.
 2. Bảng cũng có $\Delta_\mathrm{f}G^\circ(\ce{NH3(g)}) = \qty{-16.45}{kJ/mol}$. Hãy so sánh hai kết quả. Các giá trị của bảng lúc đầu được làm tròn đến 0,01 kcal, và 1 kcal là 4,184 kJ. Chỗ lệch mà bạn thấy có phải là một lỗi tính không?
@@ -152,7 +152,7 @@ Một tinh thể có $N$ chỗ. Một phần $x$ trong số đó có nguyên t�
 2. Với một số $n$ lớn, bạn được dùng $\ln n! \approx n \ln n - n$. Hãy dẫn ra entropy trộn lẫn cho một mol chỗ:
 $$ \Delta S_\mathrm{mix} = -R\,[\,x\ln x + (1-x)\ln(1-x)\,]. $$
 3. Nó lớn nhất với $x$ nào? So giá trị ở đó với @ex:why-two-flasks, và giải thích vì sao hai kết quả khớp nhau.
-4. Không khí khô gần như là hỗn hợp của 21 phần oxygen và 79 phần nitrogen, và công thức cũng đúng cho chất khí. Để tách một mol không khí ở 25 °C, bạn cần ít nhất bao nhiêu công?
+4. Không khí khô gần như là hỗn hợp của 21 phần oxygen và 79 phần nitơ, và công thức cũng đúng cho chất khí. Để tách một mol không khí ở 25 °C, bạn cần ít nhất bao nhiêu công?
 :::
 
 ::: exercise exr:why-narrow-peak {level=3 kind=computation}
