@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.55pt" height="162.07pt" viewBox="0 0 375.55 162.07">
-<!-- figure f4-02-problem-label-formula from figs/F4/f4-02-problem-label-formula.py, function problem_label_formula; no label -->
-<metadata id="m3-figure">{"name": "f4-02-problem-label-formula", "source": "figs/F4/f4-02-problem-label-formula.py", "function": "problem_label_formula", "labels": [], "sha256": "aa787be3188421e07b68eaaf3b1f1e2a6be4ab7ecd90279b7fd04fb87726f302", "kind": "drawing", "alt": "On the left six labels with the numbers 1 to 6: sodium hydrogencarbonate, iron(III) oxide, glucose, propan-2-ol, calcium hydroxide, carbon dioxide. On the right an index with the lines A to G: CHNaO3, CO2, C3H8O, C6H12O6, C9H8O4, CaH2O2, Fe2O3."}</metadata>
+<!-- figure f4-02-problem-label-formula from figs/F4/f4-02-problem-label-formula.py, function problem_label_formula; fig:sym-problem-labels -->
+<metadata id="m3-figure">{"name": "f4-02-problem-label-formula", "source": "figs/F4/f4-02-problem-label-formula.py", "function": "problem_label_formula", "labels": ["fig:sym-problem-labels"], "sha256": "aa787be3188421e07b68eaaf3b1f1e2a6be4ab7ecd90279b7fd04fb87726f302", "kind": "drawing", "alt": "On the left six labels with the numbers 1 to 6: sodium hydrogencarbonate, iron(III) oxide, glucose, propan-2-ol, calcium hydroxide, carbon dioxide. On the right an index with the lines A to G: CHNaO3, CO2, C3H8O, C6H12O6, C9H8O4, CaH2O2, Fe2O3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

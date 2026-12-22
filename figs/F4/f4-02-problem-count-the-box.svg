@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure f4-02-problem-count-the-box from figs/F4/f4-02-problem-count-the-box.py, function problem_count_the_box; no label -->
-<metadata id="m3-figure">{"name": "f4-02-problem-count-the-box", "source": "figs/F4/f4-02-problem-count-the-box.py", "function": "problem_count_the_box", "labels": [], "sha256": "0da323a61257c71604fec6060de16133d73f082a5b078d6c46f874d6a971b719", "kind": "particles", "alt": "Four boxes. A: three molecules, each with one nitrogen and three hydrogens. B: four pairs of hydrogen atoms and two pairs of oxygen atoms. C: five single atoms of neon. D: rows of potassium and bromide ions that take turns, and the rows go on on all sides."}</metadata>
+<!-- figure f4-02-problem-count-the-box from figs/F4/f4-02-problem-count-the-box.py, function problem_count_the_box; fig:sym-problem-boxes -->
+<metadata id="m3-figure">{"name": "f4-02-problem-count-the-box", "source": "figs/F4/f4-02-problem-count-the-box.py", "function": "problem_count_the_box", "labels": ["fig:sym-problem-boxes"], "sha256": "0da323a61257c71604fec6060de16133d73f082a5b078d6c46f874d6a971b719", "kind": "particles", "alt": "Four boxes. A: three molecules, each with one nitrogen and three hydrogens. B: four pairs of hydrogen atoms and two pairs of oxygen atoms. C: five single atoms of neon. D: rows of potassium and bromide ions that take turns, and the rows go on on all sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

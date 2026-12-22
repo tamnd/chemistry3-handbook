@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.27pt" height="165.67pt" viewBox="0 0 374.27 165.67">
-<!-- figure f4-02-summary-what-tells-what from figs/F4/f4-02-summary-what-tells-what.py, function summary_what_tells_what; no label -->
-<metadata id="m3-figure">{"name": "f4-02-summary-what-tells-what", "source": "figs/F4/f4-02-summary-what-tells-what.py", "function": "summary_what_tells_what", "labels": [], "sha256": "3b2738f5cd1c8a40683c3e4ad458b4bbfabb642f825e4bc5ca0aac5426d669c2", "kind": "map", "alt": "A table with five rows. The ratio CH2O and the formula unit CaCl2 tell the elements and their ratio. The molecular formula C2H4O2 tells also how many atoms are in a molecule. The condensed formula CH3COOH and a drawing with bonds tell also which atom holds which. No row has a mark in the last column, shape and state."}</metadata>
+<!-- figure f4-02-summary-what-tells-what from figs/F4/f4-02-summary-what-tells-what.py, function summary_what_tells_what; fig:sym-summary -->
+<metadata id="m3-figure">{"name": "f4-02-summary-what-tells-what", "source": "figs/F4/f4-02-summary-what-tells-what.py", "function": "summary_what_tells_what", "labels": ["fig:sym-summary"], "sha256": "3b2738f5cd1c8a40683c3e4ad458b4bbfabb642f825e4bc5ca0aac5426d669c2", "kind": "map", "alt": "A table with five rows. The ratio CH2O and the formula unit CaCl2 tell the elements and their ratio. The molecular formula C2H4O2 tells also how many atoms are in a molecule. The condensed formula CH3COOH and a drawing with bonds tell also which atom holds which. No row has a mark in the last column, shape and state."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

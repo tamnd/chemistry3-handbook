@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure f4-02-problem-old-signs from figs/F4/f4-02-problem-old-signs.py, function problem_old_signs; no label -->
-<metadata id="m3-figure">{"name": "f4-02-problem-old-signs", "source": "figs/F4/f4-02-problem-old-signs.py", "function": "problem_old_signs", "labels": [], "sha256": "2b3bbf354e05d2f8ed21440234a2ad465605e54b4ae2e2ee44d5b37d96921af5", "kind": "drawing", "alt": "A key with four circles: with a dot hydrogen, with an upright line nitrogen, black carbon, empty oxygen. Below, seven compounds. Water: hydrogen and oxygen. Ammonia: nitrogen and hydrogen. Nitrous gas: nitrogen and oxygen. Olefiant gas: carbon and hydrogen. Carbonic oxide: carbon and oxygen. Nitrous oxide: two nitrogens and an oxygen. Carbonic acid: a carbon and two oxygens."}</metadata>
+<!-- figure f4-02-problem-old-signs from figs/F4/f4-02-problem-old-signs.py, function problem_old_signs; fig:sym-problem-old-signs -->
+<metadata id="m3-figure">{"name": "f4-02-problem-old-signs", "source": "figs/F4/f4-02-problem-old-signs.py", "function": "problem_old_signs", "labels": ["fig:sym-problem-old-signs"], "sha256": "2b3bbf354e05d2f8ed21440234a2ad465605e54b4ae2e2ee44d5b37d96921af5", "kind": "drawing", "alt": "A key with four circles: with a dot hydrogen, with an upright line nitrogen, black carbon, empty oxygen. Below, seven compounds. Water: hydrogen and oxygen. Ammonia: nitrogen and hydrogen. Nitrous gas: nitrogen and oxygen. Olefiant gas: carbon and hydrogen. Carbonic oxide: carbon and oxygen. Nitrous oxide: two nitrogens and an oxygen. Carbonic acid: a carbon and two oxygens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
