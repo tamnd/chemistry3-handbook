@@ -829,21 +829,21 @@
     en: standard atomic weight
   forms:
     en: [standard atomic weights]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/03-why-an-interval
   prerequisites: [isotope]
 - id: isotope-delta
   term:
     en: isotope delta
   forms:
     en: [isotope deltas]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/02-the-delta
   prerequisites: [isotope]
 - id: isotopic-abundance
   term:
     en: isotopic abundance
   forms:
     en: [isotopic abundances]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/01-a-mean-with-weights
   prerequisites: [isotope]
 - id: defining-constant
   term:
