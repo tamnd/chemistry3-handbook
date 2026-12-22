@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/03-where-does-the-heat-come-from/solutions.md
-source_hash: ecf1e99f
+source_hash: 7c212c80
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -282,7 +282,7 @@ Vậy hãy lấy một số đọc về sau, và cộng thêm $\lambda$ lần di
 $$ \theta_\mathrm{max} = \theta_0\,\frac{1}{1 - x}\,(1 - x)\,e^{-\lambda t_\mathrm{max}} = \theta_0\,e^{-\lambda t_\mathrm{max}}. $$
 Và $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, nên $\theta_\mathrm{max} = \theta_0\,x^{x/(1-x)}$. Với cốc peroxide, $x = 3{,}464 \times 10^{-4}/0{,}030 = 0{,}01155$. Đỉnh đến sau 150 s, và ở đó có 0,949 của $\theta_0$. Mô phỏng trong @sec:hea-leak cho thấy đúng như vậy, trong phạm vi độ tản mát của nó: 18,4 K trên 19,3 K, tức 0,953.
 2. Ta cần $\frac{x}{1 - x} \ln x = \ln 0{,}99 = -0{,}01005$. Với $x = 0{,}002$, vế trái là $-0{,}0125$; với $x = 0{,}001$ nó là $-0{,}0069$; và với $x = 0{,}00155$ nó là $-0{,}0100$. Vậy $x$ nhiều nhất chỉ được là 0,00155.
-3. $0{,}01155/0{,}00155 = 7{,}45$. Chỗ rò phải nhỏ đi khoảng 7,4 lần, 0,020 J/(K s) thay vì 0,15. Với giấy thì khó làm được. Nhưng $x$ là một thương số. Một phản ứng nhanh hơn 7,4 lần cũng cho cùng $x$ ấy, và thêm men thì làm được việc đó với vài nghìn đồng. (Khi ấy men và nước của nó phải tính vào $C_p$.) Một phản ứng nhanh thắng một cái nắp tốt.
+3. $0{,}01155/0{,}00155 = 7{,}45$. Chỗ rò phải nhỏ đi khoảng 7,4 lần, 0,020 J/(K s) thay vì 0,15. Với giấy thì khó làm được. Nhưng $x$ là một thương số. Một phản ứng nhanh hơn 7,4 lần cũng cho cùng $x$ ấy, và thêm men thì làm được việc đó với vài nghìn đồng. (Khi ấy men và nước của nó phải tính vào $C_p$.) Một phản ứng nhanh thắng một cái nắp tốt. Đây là phép tính trên giấy. Trong bài thực hành hãy giữ 3 g men, vì nhiều men hơn thì bọt dâng nhanh hơn.
 :::
 
 ::: answer exr:hea-hot-flame

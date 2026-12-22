@@ -278,7 +278,7 @@ At the top of the curve $\mathrm{d}\theta/\mathrm{d}t = 0$. This gives you $k\,e
 $$ \theta_\mathrm{max} = \theta_0\,\frac{1}{1 - x}\,(1 - x)\,e^{-\lambda t_\mathrm{max}} = \theta_0\,e^{-\lambda t_\mathrm{max}}. $$
 And $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, so $\theta_\mathrm{max} = \theta_0\,x^{x/(1-x)}$. For the cup of peroxide $x = 3.464 \times 10^{-4}/0.030 = 0.01155$. The top comes after 150 s, and it has 0.949 of $\theta_0$. The simulation in @sec:hea-leak showed the same, up to its scatter: 18.4 K of 19.3 K, or 0.953.
 2. We need $\frac{x}{1 - x} \ln x = \ln 0.99 = -0.01005$. For $x = 0.002$ the left side is $-0.0125$, for $x = 0.001$ it is $-0.0069$, and for $x = 0.00155$ it is $-0.0100$. So $x$ may be 0.00155 at most.
-3. $0.01155/0.00155 = 7.45$. The leak must be about 7.4 times smaller, 0.020 J/(K s) in place of 0.15. That is hard with paper. But $x$ is a quotient. The same $x$ comes from a reaction that is 7.4 times faster, and more yeast does that for a few cents. (The yeast and its water then belong into $C_p$.) A quick reaction beats a good lid.
+3. $0.01155/0.00155 = 7.45$. The leak must be about 7.4 times smaller, 0.020 J/(K s) in place of 0.15. That is hard with paper. But $x$ is a quotient. The same $x$ comes from a reaction that is 7.4 times faster, and more yeast does that for a few cents. (The yeast and its water then belong into $C_p$.) A quick reaction beats a good lid. This is a sum on paper. In the lab keep to 3 g of yeast, because more yeast lets the foam rise faster.
 :::
 
 ::: answer exr:hea-hot-flame

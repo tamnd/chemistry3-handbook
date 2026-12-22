@@ -71,7 +71,7 @@ Kim cương nằm trên graphite, vậy mà nó vẫn là kim cương. Cái bả
 
 ## Các con số đến từ đâu {#sec:hea-where-numbers-come-from}
 
-Trong một nhiệt lượng kế ở 25 °C, graphite và hydrogen không biến thành methane. Vậy phải tìm con số $-74{,}81$ theo chiều ngược lại. Bạn đốt methane, đo nhiệt, rồi giải @eq:hea-formation để tìm con số duy nhất chưa biết. Thế thì ví dụ ngọn lửa bếp ga của ta đã đi một vòng tròn: ta lấy ra đúng cái mà ai đó đã bỏ vào.
+Trong một nhiệt lượng kế ở 25 °C, graphite và hydrogen không biến thành methane. Vậy phải tìm con số $-74{,}81$ theo chiều ngược lại. Một phòng thí nghiệm đốt methane và đo nhiệt, rồi bạn giải @eq:hea-formation để tìm con số duy nhất chưa biết. Thế thì ví dụ ngọn lửa bếp ga của ta đã đi một vòng tròn: ta lấy ra đúng cái mà ai đó đã bỏ vào.
 
 Cái lợi đến với những phản ứng chưa ai đo. Một bảng có 100 chất thì có 100 con số, và với các chất ấy ta viết được hàng nghìn phương trình đã cân bằng. Mọi phép đo nhiệt từ thời Hess đến nay đã đem lại cho ta điều đó. Đằng sau mỗi hàng là một chuỗi phép đo. Những người làm ra bảng của ta đã quay về các bài báo gốc và dùng cùng những giá trị phụ trợ trong mọi chuỗi [@wagman1968, Introduction]. Nhờ vậy một tổng không phụ thuộc vào con đường bạn đi trong bảng.
 

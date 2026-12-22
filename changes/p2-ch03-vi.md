@@ -2,4 +2,5 @@
 - Added: Vietnamese words for fourteen terms of heat and enthalpy in the glossary.
 - Changed: displayed equations of P2 Chapter 3 write their decimal numbers with the unit command, so that each language prints its own decimal sign.
 - Safety: the home lab of the two cups in P2 Chapter 3 now warns, in both languages, of an old thermometer with mercury and of the button battery in a scale or a thermometer.
+- Safety: a solution of P2 Chapter 3 says that more yeast is a sum on paper, and that the lab keeps to 3 g.
 - Fixed: the source list of P2 Chapter 2 names the page of the poison centre that its home lab cites.
