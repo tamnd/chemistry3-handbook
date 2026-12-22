@@ -44,7 +44,7 @@ The limit for 24 readings is 2.80. The value lies far beyond it.
 $$ G = \frac{5.28 - 3.208}{0.687} = 3.02. $$
 The limit for 23 readings is 2.78. So 5.28 is too far as well, but by less. With the limit for 1 percent, 3.09, it would stay.
 
-**And then?** Without both, the farthest one is 2.2, and it lies only 1.72 standard deviations from the mean. The limit for 22 is 2.76. The heap holds together.
+**And then?** Without both, the farthest one is 2.2, and it lies only 1.72 standard deviations from the mean. The limit for 22 is 2.76. The heap holds together. We went on after the first value here because the picture shows one after the other, far apart. As a routine it is not a good habit, and the end of this section shows why.
 :::
 
 ::: figure fig:odd-grubbs-line {fig=f3-10-grubbs-line width=0.95}
@@ -60,7 +60,7 @@ The limit is made so that 5 of 100 honest sets pass it. Those sets lose a good r
 The test also assumes a bell. A crowd that leans to one side, like the waits for a click in @fig:sca-not-every-heap-is-a-bell, has a long tail of honest high values. There the test marks good readings all the time. Draw the dots, and ask if the heap without its far value looks like a bell.
 
 ::: pitfall pit:odd-again-and-again (Test, drop, test again)
-Take a value out and $s$ becomes smaller. Now the next one looks far, and so on. With the fixed rule of $2s$, repeated until nothing is outside, our simulated sets of 24 honest readings lost 1.7 readings on the average. One set in 13 lost five or more. The $s$ of what was left was 16 percent too small. With the limit of Grubbs the same game costs little, since it stops at the first step in 95 of 100 sets. But go through it with a reason for each value, and say how many you have dropped.
+Take a value out and $s$ becomes smaller. Now the next one looks far, and so on. With the fixed rule of $2s$, repeated until nothing is outside, our simulated sets of 24 honest readings lost 1.7 readings on the average. One set in 13 lost five or more. The $s$ of what was left was 16 percent too small. With the limit of Grubbs the same game costs little, since it stops at the first step in 95 of 100 sets. But NIST advises against such a chain [@nistoutliers]. If there are two far values, the first test may stay silent, and the chain ends before it begins. For more than one far value there are other tests, and the page of NIST names two [@nistgrubbs].
 :::
 
 ## One hides another {#sec:odd-masking}

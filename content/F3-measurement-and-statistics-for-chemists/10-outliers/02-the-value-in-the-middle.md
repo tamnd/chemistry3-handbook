@@ -27,7 +27,7 @@ Take five readings in order, $x_1 \le x_2 \le x_3 \le x_4 \le x_5$. The median i
 2. Move $x_1$ instead, from the lower end to a place far above all others. Now the order is $x_2, x_3, x_4, x_5, x_1$, and the middle is $x_4$.
 3. So whatever happens to one reading, the median stays or goes to a neighbour. The three readings in the middle hold it.
 4. The mean moves by one fifth of the distance that the one reading has moved, and there is no end to that.
-5. Let three of the five go far out. Then the middle one is among them, and the median is lost too.
+5. Let three of the five go far out on the same side. Then the middle one is among them, and the median is lost too.
 :::
 
 Step 5 is the limit of the method. The median holds as long as less than half of the readings are bad. For the 24 results of the flour that would be 11.

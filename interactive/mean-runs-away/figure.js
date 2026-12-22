@@ -15,7 +15,7 @@ chbFigure("mean-runs-away", (function () {
     model: function (v) {
       var all = FOUR.concat([v.x]).sort(function (a, b) { return a - b; }), sum = 0;
       all.forEach(function (r) { sum += r; });
-      return { mean: Math.round(20 * sum) / 100, median: all[2], say: v.x < 3.4 ? "low" : v.x <= 4 ? "near" : v.x < 13.8 ? "out" : "past" };
+      return { mean: Math.round(20 * sum) / 100, median: all[2], say: v.x < 3.4 ? "low" : v.x <= 4 ? "near" : v.x < 14.2 ? "out" : "past" };
     },
     draw: function (v, m, t) {
       var out = [], k, x = X(m.mean), vi = t.lang === "vi", done = [];
