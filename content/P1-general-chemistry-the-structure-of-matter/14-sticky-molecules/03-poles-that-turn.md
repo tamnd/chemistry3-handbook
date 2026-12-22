@@ -62,6 +62,29 @@ Two dipoles of 1.85 D at 300 pm. Each arrow points to the positive end, as in Ch
 
 In line they pull with 15.3 kJ/mol. Turn one by 90°, and nothing is left. Turn it all the way, and they push with the same 15.3. If the molecules of a liquid pointed in all directions by pure chance, pushes and pulls would cancel, and the dipoles would add nothing to the boiling point.
 
+The formula for small dipoles is a shortcut. A computer can do without it and add up the four pairs of charges, plus and minus of the one with plus and minus of the other. In the language Go:
+
+```go file=examples/P1/two-dipoles/main.go region=energy
+// energy adds up the four pairs of charges of two dipoles, in kJ/mol.
+// Each has the moment mu (D) and a plus and a minus the length d (pm)
+// apart. The middles are at the distance r (pm). The first points along
+// the line to the second, and the second is turned by an angle.
+func energy(mu, d, r, angle float64) float64 {
+    q := mu / debye / d // in whole charges
+    sum := 0.0
+    for _, a := range []float64{-1, 1} { // minus and plus of the first
+        for _, b := range []float64{-1, 1} { // and of the second
+            along := r + b*d/2*math.Cos(angle) - a*d/2
+            across := b * d / 2 * math.Sin(angle)
+            sum += whole * (a * q) * (b * q) / math.Hypot(along, across)
+        }
+    }
+    return sum
+}
+```
+
+The whole program is in the folder `examples/P1/two-dipoles` of the repository of this book. With charges that are only 1 pm apart it gives the $-15.3$ kJ/mol of the example, and nothing at 90°. The charges of a real molecule are not that close together. With the same dipole moment and 100 pm between plus and minus, the pull in line is 17.2 kJ/mol. So at 300 pm the shortcut is about a tenth too low, and it gets better with the distance.
+
 ## Heat shakes the order
 
 They do not point by pure chance. A molecule that is turned to the good side has less energy, so it stays there a little longer. How much longer depends on the temperature. @fig:sti-heat-shakes-the-order shows the same molecules of hydrogen chloride in a cold box and in a warm one.
