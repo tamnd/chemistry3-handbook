@@ -27,7 +27,8 @@ After this chapter you can:
 - read the rate of a reaction from a table and from a graph, with its unit;
 - say what the wait of the clock measures, and compute a rate from one time;
 - find the order of a reaction from measured times, and say how sure you are;
-- foretell the time of a clock that nobody has mixed yet.
+- foretell the time of a clock that nobody has mixed yet;
+- tell the order from the shape of one curve, and compute what is left after a time from the half-life.
 
 ## Are you ready?
 
@@ -35,8 +36,9 @@ After this chapter you can:
 2. A straight line goes through the points $(2, 10)$ and $(6, 4)$. What is its slope? Volume S14 of the school books has the slope of a graph.
 3. Hydrogen peroxide, $\ce{H2O2}$, turns iodide ions, $\ce{I-}$, into iodine, $\ce{I2}$. Hydrogen ions, $\ce{H+}$, take part, and water forms. Write the equation so that atoms and charge balance. Chapter 1 of this volume shows how.
 4. What is the derivative of $f(t) = 10 - 3t$, and what does it say about the graph? Read math3:N1, Chapter 7, if you need to.
+5. For which $x$ is $e^x = \frac{1}{2}$? Use the $\ln$ key of a calculator. The logarithm is in math3:N1, Chapter 16.
 
-The answers are \qty{0.0080}{mol/L}; $-1.5$; $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}$; $-3$, the slope of the line at each point.
+The answers are \qty{0.0080}{mol/L}; $-1.5$; $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}$; $-3$, the slope of the line at each point; $x = -\ln 2 = -0.693$.
 
 ## Predict
 

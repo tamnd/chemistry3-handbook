@@ -1,0 +1,1 @@
+- Added: Section 4 of "How Fast?", The shape of the curve: the half-life, the curves of order zero, one and two, and the test with a straight line, all with run 26 of 1921.

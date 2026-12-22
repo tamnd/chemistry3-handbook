@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.04pt" height="215.47pt" viewBox="0 0 297.04 215.47">
-<!-- figure p2-06-ln-line from figs/P2/p2-06-ln-line.py, function ln_line; no label -->
-<metadata id="m3-figure">{"name": "p2-06-ln-line", "source": "figs/P2/p2-06-ln-line.py", "function": "ln_line", "labels": [], "sha256": "5a6ffa5f7a68f585a6c1046ea9342b53eeb3717c4d6ea02d8155f1762686cbb4", "kind": "graph", "sidecar": "d14b5e804f0e1c9c3a892d1b2cfd0201215fafa76ab5f3faa3898f6ee15ff778", "alt": "Two graphs with the same time axis from 0 to 40 minutes. Above, the natural logarithm of the pressure of N2O5 in mmHg falls from 5.6 to 2.4, and all 16 points lie on a straight line with the slope minus 0.0900 per minute. Below, the residuals: 15 of them are smaller than 0.015, and the last one is 0.031."}</metadata>
+<!-- figure p2-06-ln-line from figs/P2/p2-06-ln-line.py, function ln_line; fig:fas-ln-line -->
+<metadata id="m3-figure">{"name": "p2-06-ln-line", "source": "figs/P2/p2-06-ln-line.py", "function": "ln_line", "labels": ["fig:fas-ln-line"], "sha256": "5a6ffa5f7a68f585a6c1046ea9342b53eeb3717c4d6ea02d8155f1762686cbb4", "kind": "graph", "sidecar": "d14b5e804f0e1c9c3a892d1b2cfd0201215fafa76ab5f3faa3898f6ee15ff778", "alt": "Two graphs with the same time axis from 0 to 40 minutes. Above, the natural logarithm of the pressure of N2O5 in mmHg falls from 5.6 to 2.4, and all 16 points lie on a straight line with the slope minus 0.0900 per minute. Below, the residuals: 15 of them are smaller than 0.015, and the last one is 0.031."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

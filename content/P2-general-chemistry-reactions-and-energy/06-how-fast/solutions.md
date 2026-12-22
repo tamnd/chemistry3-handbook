@@ -24,3 +24,10 @@ title: Solutions
 3. The line of order one is less steep than the points. The line of order three is steeper than they are.
 4. The overall order is three. For $r$ in mol/(L s) the constant has the unit $\mathrm{L^2/(mol^2\,s)}$.
 :::
+
+::: answer chk:the-shape-of-the-curve
+1. One eighth. Less than one percent is left after seven half-lives, because $2^7 = 128$. After six it is still 1.6 percent.
+2. The vessel with twice the gas loses twice as much in the first minute, because its rate is twice as large. Both have the same half-life.
+3. Order two. The third half takes 20 minutes.
+4. More than one. Late in the run more is left than the line says, so the reaction slows down more strongly than with order one.
+:::

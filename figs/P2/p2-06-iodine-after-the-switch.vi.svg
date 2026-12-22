@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.34pt" height="175.98pt" viewBox="0 0 373.34 175.98">
-<!-- figure p2-06-iodine-after-the-switch from figs/P2/p2-06-iodine-after-the-switch.py, function after_the_switch; no label -->
-<metadata id="m3-figure">{"name": "p2-06-iodine-after-the-switch", "source": "figs/P2/p2-06-iodine-after-the-switch.py", "function": "after_the_switch", "labels": [], "sha256": "083aff27d18f55be36e24cebe59d9471c302001e0228bf0ebccc23ea2ba7aca9", "kind": "graph", "sidecar": "97bd04c85555fc39337b559e5e93a966037638ffc9288cd258111f92838c0891", "alt": "Left, the iodide against time: level at 6.9 mmol/L until the switch at 121 seconds, then a falling curve, half gone 128 seconds after the switch. Right, one over the iodide: level until the switch, then a straight line that rises."}</metadata>
+<!-- figure p2-06-iodine-after-the-switch from figs/P2/p2-06-iodine-after-the-switch.py, function after_the_switch; fig:fas-iodine-after-the-switch -->
+<metadata id="m3-figure">{"name": "p2-06-iodine-after-the-switch", "source": "figs/P2/p2-06-iodine-after-the-switch.py", "function": "after_the_switch", "labels": ["fig:fas-iodine-after-the-switch"], "sha256": "083aff27d18f55be36e24cebe59d9471c302001e0228bf0ebccc23ea2ba7aca9", "kind": "graph", "sidecar": "97bd04c85555fc39337b559e5e93a966037638ffc9288cd258111f92838c0891", "alt": "Left, the iodide against time: level at 6.9 mmol/L until the switch at 121 seconds, then a falling curve, half gone 128 seconds after the switch. Right, one over the iodide: level until the switch, then a straight line that rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
