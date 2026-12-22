@@ -1,0 +1,9 @@
+key: nistwebbook2026a
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Ethanol, gas phase ion energetics data"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Units=SI&Mask=20
+accessed: 2026-12-22
+open: true
+note: The enthalpy to take a proton from ethanol in the gas phase, 1587 ± 4.2 kJ/mol, from Ramond and others 2000. Three older values lie between 1579 and 1586. The year is the year of reading.

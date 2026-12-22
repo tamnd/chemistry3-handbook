@@ -1,0 +1,8 @@
+id: ethoxide
+name: ethoxide ion
+vi: ion ethoxide
+formula: C2H5O
+charge: -1
+smiles: "CC[O-]"
+pairs: [0, 0, 3]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0.866, -0.5]]}

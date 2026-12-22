@@ -38,3 +38,10 @@ title: Solutions
 3. $1.31\times10^{-3}$. The other two are negative, and there is no negative concentration. This is ethanoic acid with 0.10 mol/L.
 4. For the ammonium ion. There $c$ is many million times $K_\mathrm{a}$. For hydrogen fluoride $K_\mathrm{a} = 6.9\times10^{-4}$, so $c$ is only 14 times $K_\mathrm{a}$. Then $\varepsilon = 0.13$, and the short formula is 14 percent too high.
 :::
+
+::: answer chk:why-this-proton
+1. The one of the $\ce{COOH}$ group. Its charge spreads over two oxygen atoms. The other $\ce{O-H}$ group would leave the charge on one oxygen atom, as in ethoxide.
+2. Hydrogen sulfide. The two stand in one column, and down a column the bond decides. The bond of sulfur to hydrogen is the weaker one.
+3. The ratio is $10^{5.60 - 6.37} = 10^{-0.77}$. It is $0.17$, so the share is $0.17/1.17$, about 15 percent.
+4. $10^{5.6 - 4.3} = 10^{1.3} = 20$ times.
+:::
