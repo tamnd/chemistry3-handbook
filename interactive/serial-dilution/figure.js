@@ -22,7 +22,7 @@ chbFigure("serial-dilution", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], g, x, p;
       for (p = 0; p <= 18; p += 6) {
         out.push('<path class="ref" d="M' + X0 + " " + t.f2(yOf(p)) + "H" + (W - 6) + '"/>');
-        out.push('<text class="tick" x="' + (X0 - 4) + '" y="' + t.f2(yOf(p) + 4) + '" text-anchor="end">' + (p ? "10<tspan dy=\"-4\" font-size=\"70%\">" + p + "</tspan>" : "1") + "</text>");
+        out.push('<text class="num" x="' + (X0 - 4) + '" y="' + t.f2(yOf(p) + 4) + '" text-anchor="end">' + (p ? "10<tspan dy=\"-4\" font-size=\"70%\">" + p + "</tspan>" : "1") + "</text>");
       }
       var eye = Math.log10(N1 * LIMIT);
       out.push('<path class="path" stroke-dasharray="5 4" d="M' + X0 + " " + t.f2(yOf(eye)) + "H" + (W - 6) + '"/>');
@@ -33,7 +33,7 @@ chbFigure("serial-dilution", (function () {
         out.push('<path class="glass" d="M' + t.f2(x) + " 14V50H" + t.f2(x + 10.4) + 'V14"/>');
         p = lg(v.f, g);
         if (p >= PMIN) out.push('<circle cx="' + t.f2(x + 5.2) + '" cy="' + t.f2(yOf(p)) + '" r="3.6" fill="' + (p >= 0 ? "#1557B0" : "#ffffff") + '" stroke="#1a1a1a" stroke-width="0.8"/>');
-        if (g === 1 || g % 4 === 0 || g === v.g && g % 4 !== 1) out.push('<text class="tick" x="' + t.f2(x + 5.2) + '" y="64" text-anchor="middle">' + g + "</text>");
+        if (g === 1 || g % 4 === 0 || g === v.g && g % 4 !== 1) out.push('<text class="num" x="' + t.f2(x + 5.2) + '" y="64" text-anchor="middle">' + g + "</text>");
       }
       out.push('<text class="lab" x="' + X0 + '" y="' + (TOP - 8) + '">' + (vi ? "số phân tử trong mỗi ly" : "molecules in each glass") + "</text>");
       if (lg(v.f, v.g) < PMIN) out.push('<text class="lab" x="' + (W - 8) + '" y="' + (LOW + 14) + '" text-anchor="end">' + (vi ? "các ly sau nằm ngoài hình" : "the later glasses lie below the picture") + "</text>");

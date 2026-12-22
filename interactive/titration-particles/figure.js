@@ -53,7 +53,7 @@ chbFigure("titration-particles", (function () {
       row.forEach(function (r) {
         out.push('<g transform="translate(' + r[0] + ' 226)">' + r[1] + '</g><text class="lab" x="' + (r[0] + 19) + '" y="230">' + r[2] + "</text>");
       });
-      out.push('<text class="tick" x="' + X0 + '" y="258">' + (vi ? "không vẽ các phân tử nước" : "the water molecules are left out") + "</text>");
+      out.push('<text class="num" x="' + X0 + '" y="258">' + (vi ? "không vẽ các phân tử nước" : "the water molecules are left out") + "</text>");
       return out.join("");
     },
   };
