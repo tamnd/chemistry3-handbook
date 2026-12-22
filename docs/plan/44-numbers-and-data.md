@@ -20,17 +20,21 @@ Each registry is a folder with small files, one for each shelf or each letter, s
 
 ```yaml
 id: ascorbic-acid
-names: {iupac: "(5R)-5-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxyfuran-2(5H)-one", common: "vitamin C, ascorbic acid", vi: "ascorbic acid", vi_old: "axit ascorbic"}
+names: {en: ascorbic acid, iupac: "(5R)-5-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxyfuran-2(5H)-one", common: [vitamin C], vi: ascorbic acid, vi_old: [axit ascorbic]}
 formula: C6H8O6
-smiles: "OC[C@H](O)[C@H]1OC(=O)C(O)=C1O"
+kind: molecular
+smiles: "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O"
 inchikey: CIWBSHSKHKDKBQ-JLAZNSOCSA-N
+cas: 50-81-7
 molar_mass: computed          # chb computes it from the formula and the atomic weights
 state: solid
-ghs: []                       # hazard statements, with their source and date
+ghs: {clp: none, looked: 2026-12-22}   # the entry in Annex VI of the CLP Regulation, with its statements and the date
 kit: pharmacy                 # the kit that allows it at home, or none
 home: P2
-sources: [pubchem:54670067]
+sources: [pubchem:54670067, chebi:29073, wikidata:Q199678]
 ```
+
+substances/README.md has all fields.
 
 `chb` checks each record:
 

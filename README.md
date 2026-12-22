@@ -107,7 +107,8 @@ The PDF needs Tectonic and the web pages need pandoc. `scripts/ci.sh` runs the s
 | `data/<code>/` | The fetch script, checksums, licence, citation and extract of each data set |
 | `examples/<code>/` | Code that the text prints as listings, with tests |
 | `concepts/` | The concept registry: one home for each concept |
-| `constants.yaml`, `quantities.yaml` | The constants with their source, and the quantities with their symbols and dimensions |
+| `constants/`, `quantities/` | The constants with their source, and the quantities with their symbols and dimensions |
+| `elements.yaml`, `substances/` | The 118 elements, and one record for each substance, with names in two languages and sources |
 | `refs/` | One file for each work cited |
 | `style/` | The banned list of the writing standard |
 | `roadmap.yaml` | The catalogue of all volumes |

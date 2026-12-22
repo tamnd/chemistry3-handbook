@@ -1,0 +1,37 @@
+# Adopted values (constants/README.md)
+
+g_n:
+  symbol: 'g_\mathrm{n}'
+  name: standard acceleration of gravity
+  value: "9.80665"
+  uncertainty: exact
+  unit: m/s^2
+  source: CODATA
+  version: "2022"
+g:
+  symbol: 'g'
+  name: acceleration of free fall, a typical value at the surface of the Earth
+  value: "9.81"
+  uncertainty: exact
+  unit: m/s^2
+  source: CODATA
+  version: "2022"
+  digits: 3
+  note: the rounding of g_n = 9.80665 m/s^2 to 3 digits. The local value of g is from 9.78 m/s^2 at the equator to 9.83 m/s^2 at the poles. \const{g} prints 9.81 at every level; \const{g_n} is the standard value.
+atm:
+  symbol: 'p_\mathrm{atm}'
+  name: standard atmosphere
+  value: "101325"
+  uncertainty: exact
+  unit: Pa
+  source: CODATA
+  version: "2022"
+p_std:
+  symbol: 'p^\circ'
+  name: standard pressure
+  value: "100000"
+  uncertainty: exact
+  unit: Pa
+  source: IUPAC
+  version: "1982"
+  note: the standard pressure of thermodynamic tables since 1982. Tables from before 1982 use 101325 Pa, the standard atmosphere.

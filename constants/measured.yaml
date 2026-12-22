@@ -1,0 +1,114 @@
+# Measured constants (constants/README.md)
+
+m_e:
+  symbol: 'm_\mathrm{e}'
+  name: electron mass
+  value: "9.1093837139e-31"
+  uncertainty: "0.0000000028e-31"
+  unit: kg
+  source: CODATA
+  version: "2022"
+m_p:
+  symbol: 'm_\mathrm{p}'
+  name: proton mass
+  value: "1.67262192595e-27"
+  uncertainty: "0.00000000052e-27"
+  unit: kg
+  source: CODATA
+  version: "2022"
+m_n:
+  symbol: 'm_\mathrm{n}'
+  name: neutron mass
+  value: "1.67492750056e-27"
+  uncertainty: "0.00000000085e-27"
+  unit: kg
+  source: CODATA
+  version: "2022"
+m_u:
+  symbol: 'm_\mathrm{u}'
+  name: atomic mass constant
+  value: "1.66053906892e-27"
+  uncertainty: "0.00000000052e-27"
+  unit: kg
+  source: CODATA
+  version: "2022"
+alpha:
+  symbol: '\alpha'
+  name: fine-structure constant
+  value: "7.2973525643e-3"
+  uncertainty: "0.0000000011e-3"
+  unit: 1
+  source: CODATA
+  version: "2022"
+R_inf:
+  symbol: 'R_\infty'
+  name: Rydberg constant
+  value: "10973731.568157"
+  uncertainty: "0.000012"
+  unit: m^-1
+  source: CODATA
+  version: "2022"
+a_0:
+  symbol: 'a_0'
+  name: Bohr radius
+  value: "5.29177210544e-11"
+  uncertainty: "0.00000000082e-11"
+  unit: m
+  source: CODATA
+  version: "2022"
+epsilon_0:
+  symbol: '\varepsilon_0'
+  name: vacuum electric permittivity
+  value: "8.8541878188e-12"
+  uncertainty: "0.0000000014e-12"
+  unit: F/m
+  source: CODATA
+  version: "2022"
+mu_0:
+  symbol: '\mu_0'
+  name: vacuum magnetic permeability
+  value: "1.25663706127e-6"
+  uncertainty: "0.00000000020e-6"
+  unit: N A^-2
+  source: CODATA
+  version: "2022"
+mu_B:
+  symbol: '\mu_\mathrm{B}'
+  name: Bohr magneton
+  value: "9.2740100657e-24"
+  uncertainty: "0.0000000029e-24"
+  unit: J/T
+  source: CODATA
+  version: "2022"
+E_h:
+  symbol: 'E_\mathrm{h}'
+  name: Hartree energy
+  value: "4.3597447222060e-18"
+  uncertainty: "0.0000000000048e-18"
+  unit: J
+  source: CODATA
+  version: "2022"
+mu_N:
+  symbol: '\mu_\mathrm{N}'
+  name: nuclear magneton
+  value: "5.0507837393e-27"
+  uncertainty: "0.0000000016e-27"
+  unit: J/T
+  source: CODATA
+  version: "2022"
+gamma_p:
+  symbol: '\gamma_\mathrm{p}'
+  name: proton gyromagnetic ratio
+  value: "2.6752218708e8"
+  uncertainty: "0.0000000011e8"
+  unit: s^-1 T^-1
+  source: CODATA
+  version: "2022"
+M_u:
+  symbol: 'M_\mathrm{u}'
+  name: molar mass constant
+  value: "1.00000000105e-3"
+  uncertainty: "0.00000000031e-3"
+  unit: kg/mol
+  source: CODATA
+  version: "2022"

@@ -144,7 +144,7 @@ A command that prints these measures for each chapter and volume is planned. `ch
 | Data labs that run from the extract | 100 percent |
 | Simulations with a passing test | 100 percent |
 | Problems of each of the five kinds | at least one each, in each chapter |
-| Constants from `constants.yaml` | 100 percent |
+| Constants from `constants/` | 100 percent |
 
 ## 6. The yearly review and errata
 

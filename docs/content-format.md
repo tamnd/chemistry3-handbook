@@ -27,11 +27,14 @@ chemistry3-handbook/            content only; the tooling is in chemistry3-agent
       99-back/                appendices written by hand
   roadmap.yaml                the catalogue of volumes, generated from docs/plan/roadmap/ (docs/roadmap.md)
   concepts/<shelf>.yaml       the concept registry (D6)
-  quantities.yaml             each quantity with its symbol, dimension, SI unit and home
-  constants.yaml              the constants with value, uncertainty, unit, source and version
+  quantities/<code>.yaml      each quantity with its symbol, dimension, SI unit and home, by the volume of its home
+  constants/<group>.yaml      the constants with value, uncertainty, unit, source and version
+  elements.yaml               the 118 elements: names, atomic weight, electron configuration
+  substances/<letter>.yaml    one record for each substance, by the first letter of its id
   notation/<shelf>.yaml       the symbols and conventions of each shelf
   refs/<key>.yaml             one file for each work cited
   style/banned.yaml           the banned list (docs/writing.md, section 2)
+  style/materials.yaml        the materials of home labs, with the most that each level may use
   i18n/<lang>/                translations, with the same paths as content/ (docs/languages.md)
   figs/<code>/                one program for each figure
   interactive/<name>/         one folder for each moving figure (docs/figures.md)
@@ -47,7 +50,7 @@ chemistry3-handbook/            content only; the tooling is in chemistry3-agent
   scripts/ci.sh               the checks, with the pinned chb
 ```
 
-Several of these folders are empty or not there yet. The first chapter that needs one makes it. `elements.yaml` and the folder `substances/` join the root with the substance records (section 12).
+Several of these folders are empty or not there yet. The first chapter that needs one makes it.
 
 File and folder names use lower case ASCII, digits and hyphens, after the code of a volume. The number prefix fixes the order. The slug of a chapter folder is one to three words.
 
@@ -107,6 +110,32 @@ sources: [daniels1921, ...]
 
 `concepts` lists the concepts whose home is in this chapter. The check compares it with the registry and with the bold terms in the text.
 
+### elements.yaml
+
+One record for each of the 118 elements, in the order of the atomic number:
+
+```yaml
+- number: 11
+  symbol: Na
+  name_en: sodium
+  name_vi_element: natri
+  name_vi_compound: sodium
+  period: 3
+  group: 1
+  weight: {value: "22.98976928", uncertainty: "0.00000002", abridged: "22.990", abridged_uncertainty: "0.001"}
+  configuration: "[Ne] 3s1"
+```
+
+The head of the file explains each field and names the sources. `python tools/elements.py check` reads the file with no network, and `python tools/elements.py compare` compares it with the sources.
+
+### substances/
+
+One record for each substance, in one file for each first letter of the id. [substances/README.md](../substances/README.md) has the fields and an example. The fields `id`, `names`, `formula`, `kind`, `molar_mass`, `state`, `ghs`, `kit`, `home` and `sources` are in every record.
+
+### style/materials.yaml
+
+The materials that a home lab may use, by a slug, with the kit, the largest amount and the strongest concentration for each level, the pictograms, where to buy it and how to throw it away. The head of the file explains each field. A lab names a material by its slug.
+
 ## 3. Markdown files
 
 Each `.md` file starts with a front matter block with `title`. Then CommonMark with these limits:
@@ -141,7 +170,7 @@ The rate of the reaction is proportional to the concentration $c$ of what reacts
 | --- | --- | --- | --- | --- |
 | `law` | `law:` | yes | yes, or a reason | Units of each side; `evidence` names an experiment or a lab that exists (K001; a law with no evidence is a warning) |
 | `model` | `mod:` | yes | yes, or a reason | Units. That it lists its assumptions and that a section tests it is planned (K007) |
-| `definition` | `def:` | yes | yes, or a reason | Symbols and units against `quantities.yaml` |
+| `definition` | `def:` | yes | yes, or a reason | Symbols and units against `quantities/` |
 | `derivation` | `der:` | yes | yes, or a reason | Dimensions of each displayed step |
 | `theorem`, `proposition`, `lemma`, `corollary` | `thm:`, `prop:`, `lem:`, `cor:` | yes | yes, or a reason | The tie |
 | `algorithm` | `alg:` | yes | no | |
@@ -201,7 +230,7 @@ a little over two minutes. After $t = \qty{600}{s}$ the fraction that is left is
 ```
 
 - **An input** is a relation whose left side is one symbol and whose right side is a `\qty{value}{unit}`, a `\const{key}` or a bare number: $m = \qty{2.5}{g}$, or $\Delta T = \qty{10}{K}$ for a change. The value holds to the end of the block, or to the next input of the same symbol. The text can give the formula first and its inputs after it: a result before the first input of a symbol uses that input.
-- **A result** is a relation with a formula and a printed value as its last side: $t_{1/2} = \ln 2 / k = \qty{1.4e2}{s}$. `chb` computes it from the inputs of the block, the results before it and the constants of `constants.yaml`. A result whose left side is one symbol keeps its value in full precision for the next results. So round only at the end.
+- **A result** is a relation with a formula and a printed value as its last side: $t_{1/2} = \ln 2 / k = \qty{1.4e2}{s}$. `chb` computes it from the inputs of the block, the results before it and the constants of `constants/`. A result whose left side is one symbol keeps its value in full precision for the next results. So round only at the end.
 - **A temperature in a formula is in kelvin.** A rate constant or an equilibrium constant uses $T = \qty{338}{K}$. Give the value in °C in the words around it when it helps the reader.
 - **One symbol for one species.** Two concentrations in one block need two symbols, as $c_1$ and $c_2$, or $c_\mathrm{A}$ and $c_\mathrm{B}$. Use the same symbol for the same species in the whole section.
 - **A symbol with a mark** is an input of its own: $\dot{n} = \qty{2.0}{mol/s}$ gives a value to $\dot{n}$, not to $n$, and $\bar{v}$ is not $v$.
@@ -270,12 +299,12 @@ A statement that has no Lean tie on purpose carries the reason, as the rate law 
   - A vector in components: `\qty{(3, -2)}{m}` writes $(3, -2)\ \mathrm{m}$, with a semicolon between the components in Vietnamese. Chemistry seldom needs it. A vector has the dimension of its unit and no one value.
   - Write a number with its unit in a `\qty`, not as `$V = 250$ mL`. The dimension check (U003, U004) does not read a unit word after the dollar.
 - **`\unit{unit}`** writes a unit with no number, in the LaTeX of the unit of `\qty`: `$\unit{1/s}$` or `$\unit{L/(mol s)}$`. The unit has the same form as the unit of `\qty`. It works in the prose and in the mathematics, and the units check reads it as one of the unit.
-- **`\const{key}`** writes a constant of `constants.yaml` by its key, with the value and the unit, in the prose and in the mathematics. The level of the volume gives the significant digits: 2 in an elementary volume, 3 in a middle volume, 4 in a high school volume, and all the digits with the uncertainty above. `\const[4]{R}` asks for 4 digits of the gas constant, and `\const[full]{R}` for all of them. The keys that chemistry uses most are `R`, `N_A`, `F`, `k_B`, `h`, `c`, `e` and `m_u`. A constant with `digits` in `constants.yaml` prints these digits at every level.
+- **`\const{key}`** writes a constant of `constants/` by its key, with the value and the unit, in the prose and in the mathematics. The level of the volume gives the significant digits: 2 in an elementary volume, 3 in a middle volume, 4 in a high school volume, and all the digits with the uncertainty above. `\const[4]{R}` asks for 4 digits of the gas constant, and `\const[full]{R}` for all of them. The keys that chemistry uses most are `R`, `N_A`, `F`, `k_B`, `h`, `c`, `e` and `m_u`. A constant with `digits` in `constants/` prints these digits at every level.
 - **A number typed by hand that is the value of a known constant** is U008: write `\const{key}`. A number with a unit (in a `\qty`, before `\ \mathrm{unit}`, or before a unit word in the prose) is the value of a constant only when the constant has the dimension of that unit, and `chb` compares it in SI units: `\qty{8.314}{J/(mol K)}` is the gas constant, and `\qty{101.325}{kPa}` is the standard atmosphere. A number with no unit can be the value of any constant.
-- **`quantities.yaml`** gives each symbol its name, in plain words with no formula, and its dimension in the seven base dimensions of ISO 80000. The units check uses it on each labelled display, each display and each inline relation. Amount of substance is a base dimension, so a molar energy and an energy are different: $E_\mathrm{a} = R T$ passes and $E_\mathrm{a} = k_\mathrm{B} T$ does not when $E_\mathrm{a}$ is in kJ/mol.
-- **Which meaning a symbol has.** The shelf notation file (`notation/P.yaml` for P2) comes first: it gives the meaning of a symbol, and `quantities.yaml` gives the dimension of that meaning. The order is a meaning local to the chapter (`local: true`), then an entry of `quantities.yaml` whose home is the chapter, then a meaning of the whole shelf. The letter $k$ is a rate constant in P2 and can be something else on another shelf. A clash is a clash only inside one shelf.
+- **`quantities/`** gives each symbol its name, in plain words with no formula, and its dimension in the seven base dimensions of ISO 80000. The units check uses it on each labelled display, each display and each inline relation. Amount of substance is a base dimension, so a molar energy and an energy are different: $E_\mathrm{a} = R T$ passes and $E_\mathrm{a} = k_\mathrm{B} T$ does not when $E_\mathrm{a}$ is in kJ/mol.
+- **Which meaning a symbol has.** The shelf notation file (`notation/P.yaml` for P2) comes first: it gives the meaning of a symbol, and `quantities/` gives the dimension of that meaning. The order is a meaning local to the chapter (`local: true`), then an entry of `quantities/` whose home is the chapter, then a meaning of the whole shelf. The letter $k$ is a rate constant in P2 and can be something else on another shelf. A clash is a clash only inside one shelf.
 - **Symbols with an index or a mark.** A letter with a number as index, as $c_0$, is a value of the quantity of the letter. A symbol with a mark, as $\dot{n}$, $\bar{v}$, $\hat{x}$, $\tilde{\nu}$ or $v'$, takes its own entry first: give `\tilde{\nu}` the entry "wavenumber", 1/m. With no entry of its own, it takes the entry of its letter, and a dot is a time derivative. $U'(x)$ is the derivative of $U$ by $x$, so its dimension is that of $U/x$. $\mathrm{d}V$ and $\mathrm{d}\tau$ can be an element of volume, and $\mathrm{d}A$ and $\mathrm{d}S$ an element of area, whatever the letter stands for.
-- **The rate constant.** The unit of $k$ depends on the order of the reaction. Give the rate constant of each order its own symbol, as $k_1$ and $k_2$, when one chapter has two orders, with an entry for each in `quantities.yaml`.
+- **The rate constant.** The unit of $k$ depends on the order of the reaction. Give the rate constant of each order its own symbol, as $k_1$ and $k_2$, when one chapter has two orders, with an entry for each in `quantities/`.
 - **The table of the quantities.** A back matter file (`99-back/`) can hold the table of the quantities of the volume. Write the block with nothing in it:
 
   ```markdown
@@ -283,9 +312,9 @@ A statement that has no Lean tie on purpose carries the reason, as the rate law 
   :::
   ```
 
-  `chb` fills it from `quantities.yaml`, so that the table does not drift from the data. It gives one heading for each chapter ("Chapter 3: Title") and a table with the columns symbol, name, SI unit and dimension. An entry whose home is a chapter is in that chapter. An entry whose home is the volume or a prerequisite volume is in the first chapter whose formulas use it, when the symbol has only that entry there. In a chapter the entries keep the order of `quantities.yaml`. A block outside `99-back/`, with a title or attributes, or with text in it is S004. The translated file has the same block. Its names come from `i18n/<lang>/quantities.yaml`, a map from the English name to the translated name (`rate constant: hằng số tốc độ`), else from the glossary, for the whole name or for each part between semicolons, else they stay in English in italics.
+  `chb` fills it from `quantities/`, so that the table does not drift from the data. It gives one heading for each chapter ("Chapter 3: Title") and a table with the columns symbol, name, SI unit and dimension. An entry whose home is a chapter is in that chapter. An entry whose home is the volume or a prerequisite volume is in the first chapter whose formulas use it, when the symbol has only that entry there. In a chapter the entries keep the order of `quantities/`. A block outside `99-back/`, with a title or attributes, or with text in it is S004. The translated file has the same block. Its names come from `i18n/<lang>/quantities.yaml`, a map from the English name to the translated name (`rate constant: hằng số tốc độ`), else from the glossary, for the whole name or for each part between semicolons, else they stay in English in italics.
 - **The symbols follow the IUPAC Green Book** (D6), which agrees with ISO 80000. $c_\mathrm{A}$ or $[\mathrm{A}]$ is a concentration, $n$ an amount of substance, $\xi$ the extent of a reaction, $E_\mathrm{a}$ an activation energy, $\Delta_\mathrm{r}H^\circ$ a standard enthalpy of reaction and $K$ an equilibrium constant. The logarithm of a quantity with a unit takes the number in it: $\ln(k/\mathrm{s}^{-1})$.
-- **The codes.** U001: an entry of `quantities.yaml` is not right. U002: a symbol is in neither `quantities.yaml` nor `constants.yaml` (add it, with its meaning in the notation of the shelf). U003: two sides or two terms have different dimensions. U004: the argument of a function, or an exponent, is not a pure number (the limits of an evaluation bracket, as $\left[-1/r\right]_{a}^{b}$, are not an exponent). U005: a `\qty` or a `\unit` does not parse, or has no braces. U006: an entry of `constants.yaml` is not right. U007: a `\const` names no constant, or its option is not a number of digits or `full`. U008: a number typed by hand is the value of a constant.
+- **The codes.** U001: an entry of `quantities/` is not right. U002: a symbol is in neither `quantities/` nor `constants/` (add it, with its meaning in the notation of the shelf). U003: two sides or two terms have different dimensions. U004: the argument of a function, or an exponent, is not a pure number (the limits of an evaluation bracket, as $\left[-1/r\right]_{a}^{b}$, are not an exponent). U005: a `\qty` or a `\unit` does not parse, or has no braces. U006: an entry of `constants/` is not right. U007: a `\const` names no constant, or its option is not a number of digits or `full`. U008: a number typed by hand is the value of a constant.
 - **Warnings today.** U001 to U004, U006, U008 and N001 to N003 are warnings in the `chb` of today and become faults in chb v0.2.0. U005 and U007 are faults already. Treat all of them as faults in a new chapter.
 - **An allowance.** When a check is wrong for a line, put `<!-- chb:allow U003 reason -->` on the line before it. The reason is required. It allows that code on the next line only, not in a whole block; for a display on several lines, put it before the line with the `$$`. Give more codes with commas: `<!-- chb:allow U003, U004 reason -->`. Use it, for example, for a fitted formula whose coefficients have units that the sentence states. An allowance that allows nothing is an S004 warning. `chb check --allowed` lists the allowances.
 - **A volume in natural units** has `units: natural` in `volume.yaml` and a table in its front matter to put the units back. It has no units check.
@@ -331,10 +360,10 @@ A translated file under `i18n/<lang>/` uses this format, with the extra front ma
 | Block `reaction` | An equation with a number, its conditions and its data | A display with a label |
 | Block `mechanism` | Steps with arrows, checked against the bonds that change | No mechanism with drawn arrows; name the steps in words |
 | Block `substance` | A card made from the record of a substance | A short paragraph |
-| `substances/`, `elements.yaml` | One record for each substance and each element: name, formula, structure, mass, sources | A citation for each value |
+| Checks of `substances/` and `elements.yaml` | The structure of a substance against its formula, its name and its key; the mass from the atomic weights | `python tools/elements.py check`, and the format of section 2 |
 | A check of each equation | Atoms and charge on both sides; oxidation numbers | Two people count |
 | A check of each thermodynamic value | Compares the text with the tables | A citation for each value |
-| The materials list for home labs and the restricted list | Faults on a lab with another material, and starts the safety review | The rules of [writing.md](writing.md), section 6 |
+| Checks with `style/materials.yaml`, and the restricted list | Faults on a lab with another material, and starts the safety review | The rules of [writing.md](writing.md), section 6 |
 
 An equation today is a display, with the arrow in LaTeX:
 

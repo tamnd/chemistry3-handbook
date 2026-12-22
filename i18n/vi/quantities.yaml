@@ -1,9 +1,9 @@
-# The Vietnamese names of the quantities of quantities.yaml (docs/languages.md, section 4).
+# The Vietnamese names of the quantities of quantities/ (docs/languages.md, section 4).
 # The table of the quantities in the back matter (::: quantities, docs/content-format.md, section 6) takes the name
-# of a quantity from here: the key is the English name in quantities.yaml, the value is the Vietnamese name.
+# of a quantity from here: the key is the English name in quantities/, the value is the Vietnamese name.
 # The names use the terms of the glossary (i18n/vi/glossary.yaml) and of the Vietnamese text of the volumes, so that
 # the table and the text agree. A name that is not here comes from the glossary, else it stays in English in italics.
-# Keep the order of quantities.yaml, and change a key here in the same pull request as the name in quantities.yaml.
+# Keep the order of quantities/, and change a key here in the same pull request as the name in quantities/.
 
 # P1 General Chemistry: The Structure of Matter
 
@@ -44,7 +44,7 @@ reaction quotient: thương số phản ứng
 rate of reaction: tốc độ phản ứng
 rate constant of a first-order reaction: hằng số tốc độ của phản ứng bậc một
 rate constant of a second-order reaction: hằng số tốc độ của phản ứng bậc hai
-half-life: chu kì bán rã; thời gian giảm một nửa
+half-life: chu kỳ bán huỷ; thời gian giảm một nửa
 switching time of the clock: thời điểm đổi màu của đồng hồ
 activation energy: năng lượng hoạt hoá
 pre-exponential factor of a first-order reaction: thừa số trước hàm mũ của phản ứng bậc một

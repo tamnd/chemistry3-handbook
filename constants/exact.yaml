@@ -1,0 +1,50 @@
+# Exact values that follow from the defining constants (constants/README.md)
+
+hbar:
+  symbol: '\hbar'
+  name: reduced Planck constant
+  value: "1.054571817...e-34"
+  uncertainty: exact
+  unit: J s
+  source: CODATA
+  version: "2022"
+R:
+  symbol: 'R'
+  name: molar gas constant
+  value: "8.314462618..."
+  uncertainty: exact
+  unit: J mol^-1 K^-1
+  source: CODATA
+  version: "2022"
+F:
+  symbol: 'F'
+  name: Faraday constant
+  value: "96485.33212..."
+  uncertainty: exact
+  unit: C/mol
+  source: CODATA
+  version: "2022"
+sigma:
+  symbol: '\sigma'
+  name: Stefan-Boltzmann constant
+  value: "5.670374419...e-8"
+  uncertainty: exact
+  unit: W m^-2 K^-4
+  source: CODATA
+  version: "2022"
+V_m_bar:
+  symbol: 'V_\mathrm{m}(273.15\,\mathrm{K}, 100\,\mathrm{kPa})'
+  name: molar volume of an ideal gas at 273.15 K and 100 kPa
+  value: "22.71095464...e-3"
+  uncertainty: exact
+  unit: m^3/mol
+  source: CODATA
+  version: "2022"
+V_m_atm:
+  symbol: 'V_\mathrm{m}(273.15\,\mathrm{K}, 101.325\,\mathrm{kPa})'
+  name: molar volume of an ideal gas at 273.15 K and 101.325 kPa
+  value: "22.41396954...e-3"
+  uncertainty: exact
+  unit: m^3/mol
+  source: CODATA
+  version: "2022"

@@ -67,7 +67,7 @@ reviewed_by: ""
 - **A term of mathematics or physics** (derivative, energy, wave function) comes from the glossary of the sister project.
 - **Fix the terms of a volume before its Vietnamese text starts,** in one pull request that the reviewer of the language approves.
 - **Translators use the glossary** and do not choose their own terms.
-- **The names of the quantities.** The table of the quantities in the back matter (`::: quantities`, [content-format.md](content-format.md) section 6) takes the Vietnamese name of a quantity from `i18n/vi/quantities.yaml`, a map from the English name in `quantities.yaml` to the Vietnamese name, else from the glossary. A name in neither stays in English in italics.
+- **The names of the quantities.** The table of the quantities in the back matter (`::: quantities`, [content-format.md](content-format.md) section 6) takes the Vietnamese name of a quantity from `i18n/vi/quantities.yaml`, a map from the English name in `quantities/` to the Vietnamese name, else from the glossary. A name in neither stays in English in italics.
 
 These terms need care from the first day, because everyday Vietnamese or an older book uses them in another sense:
 
@@ -104,7 +104,7 @@ Two styles live side by side in Vietnam. Older books, the pharmacy and the marke
 
 So the element is natri and its salt is sodium chloride. Where the textbooks differ from the programme, the glossary says which one the books follow.
 
-The registries of elements and substances are planned (v0.2.0). A record of an element will have the fields `name_en`, `name_vi_element`, `name_vi_compound` and `name_vi_old`, and a record of a substance `vi` and `vi_old`. Until then, write both names by hand by the rules above.
+The registries hold the names. An element in `elements.yaml` has the fields `name_en`, `name_vi_element`, `name_vi_compound` and `name_vi_old`. A substance in `substances/` has `vi` and `vi_old` in its `names` ([content-format.md](content-format.md), section 2). Take the name from there. Until `\sub{}` works (v0.2.0), write both names by hand in the text, as the record has them.
 
 ## 6. What is shared and what is translated
 

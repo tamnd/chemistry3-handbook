@@ -9,7 +9,7 @@
 #   volume:  the volume, and the chapter folder, where the symbol is first used
 #   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
 #
-# quantities.yaml gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. P1 and P2 fix the symbols of the shelf; later volumes add their own below. The symbols follow the Green Book of IUPAC (Quantities, Units and Symbols in Physical Chemistry).
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. P1 and P2 fix the symbols of the shelf; later volumes add their own below. The symbols follow the Green Book of IUPAC (Quantities, Units and Symbols in Physical Chemistry).
 
 conventions:
   - "The symbols of elements and the formulas of substances are upright, as in the Periodic Table. A quantity is in italics, so n is an amount and N is nitrogen in a formula."
@@ -22,7 +22,7 @@ conventions:
   - "An equilibrium constant is a pure number. Each concentration in it is divided by the standard concentration 1 mol/L."
   - "The rate of a reaction is the change of concentration divided by the coefficient of the substance in the equation, so that all substances give the same rate."
   - "An electrode potential is a reduction potential, against the standard hydrogen electrode."
-  - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants.yaml."
+  - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
   # P1 General Chemistry: The Structure of Matter

@@ -1,0 +1,107 @@
+# P1 General Chemistry: The Structure of Matter (quantities/README.md)
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: P1
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: P1
+- symbol: N
+  name: number of particles
+  dim: 1
+  unit: 1
+  home: P1
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: P1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: P1
+- symbol: V_\mathrm{m}
+  name: molar volume
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P1
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: P1
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P1
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: P1
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: P1
+- symbol: \nu
+  name: frequency of light
+  dim: T^-1
+  unit: Hz
+  home: P1
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: P1
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: P1
+- symbol: Z
+  name: atomic number
+  dim: 1
+  unit: 1
+  home: P1
+- symbol: Z_\mathrm{eff}
+  name: effective nuclear charge
+  dim: 1
+  unit: 1
+  home: P1
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: P1
+- symbol: Q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: P1
+- symbol: \ell
+  name: orbital quantum number
+  dim: 1
+  unit: 1
+  home: P1/06-an-electron-is-not-a-planet
+- symbol: r
+  name: distance from the nucleus
+  dim: L
+  unit: m
+  home: P1
+- symbol: \mu
+  name: dipole moment
+  dim: I T L
+  unit: C m
+  home: P1/11-why-is-water-bent
+- symbol: v
+  name: speed of a particle
+  dim: L T^-1
+  unit: m/s
+  home: P1/13-the-crowd-in-the-box

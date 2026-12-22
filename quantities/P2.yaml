@@ -1,0 +1,122 @@
+# P2 General Chemistry: Reactions and Energy (quantities/README.md)
+
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2
+- symbol: c_0
+  name: amount concentration at the start
+  dim: N L^-3
+  unit: mol/m^3
+  home: P2
+- symbol: \xi
+  name: extent of reaction
+  dim: N
+  unit: mol
+  home: P2
+- symbol: q
+  name: heat
+  dim: M L^2 T^-2
+  unit: J
+  home: P2/03-where-does-the-heat-come-from
+- symbol: C_p
+  name: heat capacity at constant pressure
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: P2/03-where-does-the-heat-come-from
+- symbol: H
+  name: molar enthalpy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2
+- symbol: S
+  name: molar entropy
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: P2
+- symbol: G
+  name: molar Gibbs energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2
+- symbol: K
+  name: equilibrium constant
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: Q_\mathrm{r}
+  name: reaction quotient
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: r
+  name: rate of reaction
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P2/06-how-fast
+- symbol: k
+  name: rate constant of a first-order reaction
+  dim: T^-1
+  unit: s^-1
+  home: P2/06-how-fast
+- symbol: k_2
+  name: rate constant of a second-order reaction
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P2/06-how-fast
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: P2/06-how-fast
+- symbol: t_\mathrm{s}
+  name: switching time of the clock
+  dim: T
+  unit: s
+  home: P2/06-how-fast
+- symbol: E_\mathrm{a}
+  name: activation energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P2/06-how-fast
+- symbol: A
+  name: pre-exponential factor of a first-order reaction
+  dim: T^-1
+  unit: s^-1
+  home: P2/06-how-fast
+- symbol: \mathrm{pH}
+  name: pH
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{a}
+  name: acid constant
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{b}
+  name: base constant
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{w}
+  name: ion product of water
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: K_\mathrm{sp}
+  name: solubility product
+  dim: 1
+  unit: 1
+  home: P2
+- symbol: E
+  name: electrode potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: P2/11-who-takes-the-electron
+- symbol: z
+  name: number of electrons in a half-reaction
+  dim: 1
+  unit: 1
+  home: P2/11-who-takes-the-electron
