@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.9pt" height="181.86pt" viewBox="0 0 374.9 181.86">
 <!-- figure p2-05-starch-iodine-setup from figs/P2/p2-05-starch-iodine-setup.py, function setup; fig:far-starch-iodine-setup -->
-<metadata id="m3-figure">{"name": "p2-05-starch-iodine-setup", "source": "figs/P2/p2-05-starch-iodine-setup.py", "function": "setup", "labels": ["fig:far-starch-iodine-setup"], "sha256": "36fa66753e35b1b6fdc38d4245d00a059e505ac0500187c7f50c1b12acf5de33", "kind": "apparatus", "alt": "A drawing of the things for the lab. Upper row: a vitamin C tablet of 1000 milligrams, a small bottle of iodine tincture, a little starch on a teaspoon, safety glasses and gloves, then the jars with vitamin C water, iodine water and starch water. Lower row: a jug of warm water of at most 50 degrees Celsius, ice, a bowl of water with the clear glass N, the blue glass B and a thermometer, a syringe, and a phone that looks down on white paper."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-starch-iodine-setup", "source": "figs/P2/p2-05-starch-iodine-setup.py", "function": "setup", "labels": ["fig:far-starch-iodine-setup"], "sha256": "8e7b62679d1b7ec0cce6d2bd36a81241728ab1a7a60b12087e3dff85aace217f", "kind": "apparatus", "alt": "A drawing of the things for the lab. Upper row: a vitamin C tablet of 1000 milligrams, a small bottle of iodine tincture, a little starch on a teaspoon, safety glasses and gloves, then the jars with vitamin C water, iodine water and starch water. Lower row: a jug of warm water of at most 50 degrees Celsius, ice, a bowl of water with the clear glass N, the blue glass B and a thermometer, a syringe, and a phone that looks down on white paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -237,23 +237,17 @@
 <use xlink:href="#glyph-0-16" x="91.862" y="68.759"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="53.372" y="78.279"/>
+<use xlink:href="#glyph-0-17" x="58.762" y="78.279"/>
+<use xlink:href="#glyph-0-5" x="63.277" y="78.279"/>
+<use xlink:href="#glyph-0-13" x="68.133" y="78.279"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="59.778" y="78.279"/>
-<use xlink:href="#glyph-0-12" x="64.294" y="78.279"/>
+<use xlink:href="#glyph-0-18" x="74.378" y="78.279"/>
+<use xlink:href="#glyph-0-12" x="78.911" y="78.279"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="69.867" y="78.279"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="76.273" y="78.279"/>
-<use xlink:href="#glyph-0-12" x="80.806" y="78.279"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="84.077" y="78.279"/>
-<use xlink:href="#glyph-0-19" x="88.592" y="78.279"/>
-<use xlink:href="#glyph-0-20" x="93.242" y="78.279"/>
+<use xlink:href="#glyph-0-17" x="82.182" y="78.279"/>
+<use xlink:href="#glyph-0-19" x="86.697" y="78.279"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="113.309" y="69.538"/>

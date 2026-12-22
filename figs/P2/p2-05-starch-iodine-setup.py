@@ -44,7 +44,7 @@ def setup(c):
     c.path([(x - r, UP), (x + r, UP), (x + r, UP + 0.68 * h), (x + 0.45 * r, UP + 0.82 * h), (x - 0.45 * r, UP + 0.82 * h),
             (x - r, UP + 0.68 * h)], closed=True, width=0.9, fill=tint(FREE, 0.35))
     c.path([(x - 0.9, UP + 0.82 * h), (x + 0.9, UP + 0.82 * h), (x + 0.9, UP + h), (x - 0.9, UP + h)], closed=True, width=0.7, fill="muted")
-    names(c, x, UP, "tincture, 2 \\%", "1 or 2 drops")
+    names(c, x, UP, "tincture, 2 \\%", "one drop")
     c.path([(21.5, UP + 0.9), (22.1, UP + 0.2), (23.6, UP + 0.2), (24.6, UP + 0.9), (29, UP + 1.8)], width=1.1, smooth=True)
     c.path([(21.7, UP + 0.9), (22.4, UP + 1.5), (23.2, UP + 1.4), (23.8, UP + 0.9)], closed=True, width=0.6, fill=tint(STARCH, 0.8))
     names(c, 24.4, UP, "starch", "under 1 g")

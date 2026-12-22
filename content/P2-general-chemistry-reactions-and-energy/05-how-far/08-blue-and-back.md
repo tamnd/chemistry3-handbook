@@ -18,12 +18,12 @@ You warm one blue glass in steps, cool it again, and photograph it at each step 
 
 An adult does this lab with you, from the first bottle to the last rinse. The pictograms are flame (GHS02), exclamation mark (GHS07) and environment (GHS09), all for the iodine tincture.
 
-- **Wear:** both of you wear safety glasses and gloves the whole time, and an old shirt, because iodine stains. A person with an allergy to iodine does not do this lab and does not sit at its table. This holds for the adult too.
+- **Wear:** everybody at the table, the adult too, wears safety glasses and gloves the whole time, one pair of each for each person. Wear an old shirt, because iodine stains. A person with an allergy to iodine does not do this lab and does not sit at its table. This holds for the adult too.
 - **No flame.** The tincture is about half alcohol, so there is no flame and no smoking in the room. Open a window, and close the bottle after each drop.
-- **Never with a cleaning product.** The tincture does not meet ammonia, bleach or anything else from the cleaning cupboard.
+- **Never with a cleaning product.** The tincture does not meet ammonia, bleach or anything else from the cleaning cupboard. After the lab the closed bottle of tincture goes back where no child can reach it.
 - **Warm water:** hotter water burns the skin, so the adult mixes it in a jug to 50 °C or less and reads the thermometer before it goes into the bowl. Nothing in this lab is heated on a stove or in a microwave oven.
 - **The thermometer:** take none with mercury, because its vapour is poisonous when the glass breaks. One with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it. If a child has swallowed a battery, call the emergency number at once, and do not make the child vomit.
-- **Not for food.** Nobody drinks from the glasses or eats the tablet. Glasses, bowl, spoons and syringe of this lab do not go back to the kitchen.
+- **Not for food.** Nobody drinks from the glasses or eats the tablet. Glasses, jars, saucers, bowl, spoons, syringe and thermometer of this lab do not go back to the kitchen.
 - **A spill:** pour vitamin C water on it until the colour is gone, then wipe it with a wet cloth. The same water takes a stain off the skin.
 - **Throw away:** pour the blue glass and the iodine water together and add vitamin C water until no colour is left. Then all of it goes down the sink with water.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
@@ -40,9 +40,9 @@ Everything for the lab. Upper row: what you buy, and the three waters that you m
 
 **Make the two glasses.**
 
-1. Crush the vitamin C tablet between two spoons and stir it into 100 mL of water. Put this jar aside. It is for spills and for the end.
+1. Take a vitamin C tablet, not a fizzy one. Crush it between two spoons and stir it into 100 mL of water. Put this jar aside. It is for spills and for the end.
 2. Stir a little starch, as much as lies on the tip of a teaspoon, into 100 mL of cool water. Pour half of it into glass N and half into glass B.
-3. Put 50 mL of water into a jar with a lid and add one drop of tincture. This is the iodine water. Keep the lid on.
+3. Write "iodine, not a drink" on a jar with a lid. Put 50 mL of water into it and add one drop of tincture of 2 percent, no stronger. This is the iodine water. Keep the lid on.
 4. Give glass B 2 mL of iodine water with the syringe, stir, and wait for a minute. Rinse the syringe and give glass N 2 mL of plain water.
 5. Compare the two in a photograph, as in @sec:sol-phone. You want a middle blue. If the red number is near 230 for N, it should be near 140 for B. Go on with 2 mL more for each glass until it is.
 
