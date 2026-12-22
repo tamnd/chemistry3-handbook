@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.46pt" viewBox="0 0 378.07 114.46">
 <!-- figure f2-01-three-views-hot-oil from figs/F2/f2-01-three-views-hot-oil.py, function three_views; fig:rsk-three-views-hot-oil -->
-<metadata id="m3-figure">{"name": "f2-01-three-views-hot-oil", "source": "figs/F2/f2-01-three-views-hot-oil.py", "function": "three_views", "labels": ["fig:rsk-three-views-hot-oil"], "sha256": "90440ba28e74aba349316ec5c6848356c9892e384a6c62d33c5c5f82c316fbd0", "kind": "three-views", "alt": "Three views. What you see: a pan with hot oil on a flame, and drops of oil that fly up. What the particles do: water molecules leave a drop and fly apart in a bubble under the oil. What the symbols say: liquid water becomes gaseous water, 1 millilitre becomes 1700 millilitres."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-three-views-hot-oil", "source": "figs/F2/f2-01-three-views-hot-oil.py", "function": "three_views", "labels": ["fig:rsk-three-views-hot-oil"], "sha256": "04c9e425dd7005f59d2b1d11f08c66c4615cf1dcc9051c2520e64e5da1385773", "kind": "three-views", "alt": "Three views. What you see: a pan with hot oil on a flame, and drops of oil that fly up. What the particles do: water molecules leave a drop and fly apart in a bubble under the oil. What the symbols say: liquid water becomes gaseous water, 1 millilitre becomes 1700 millilitres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

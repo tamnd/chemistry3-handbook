@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="181.41pt" viewBox="0 0 378.07 181.41">
 <!-- figure f2-01-problem-ladder from figs/F2/f2-01-problem-ladder.py, function problem_ladder; fig:rsk-problem-ladder -->
-<metadata id="m3-figure">{"name": "f2-01-problem-ladder", "source": "figs/F2/f2-01-problem-ladder.py", "function": "problem_ladder", "labels": ["fig:rsk-problem-ladder"], "sha256": "85acaad044ceda9702dc184981eff1584cdb9b655ccfc9ee9f9cd6604de2ef83", "kind": "drawing", "alt": "Three drawings of one bottle and a shelf. A: a person stands on a chair with wheels and reaches up with both hands. B: a person stands on a step with a wide foot and takes the bottle with one hand, and the other hand holds a rail. C: the bottle stands on a low shelf, and the person stands on the floor."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-problem-ladder", "source": "figs/F2/f2-01-problem-ladder.py", "function": "problem_ladder", "labels": ["fig:rsk-problem-ladder"], "sha256": "d422e9031a0e5d0e815aa36309883c6f0c5e2593e19fadac4b4882370b692e2b", "kind": "drawing", "alt": "Three drawings of one bottle and a shelf. A: a person stands on a chair with wheels and reaches up with both hands. B: a person stands on a step with a wide foot and takes the bottle with one hand, and the other hand holds a rail. C: the bottle stands on a low shelf, and the person stands on the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="135.5pt" viewBox="0 0 378.1 135.5">
 <!-- figure f2-01-one-deadly-five-small from figs/F2/f2-01-one-deadly-five-small.py, function one_deadly; fig:rsk-one-deadly -->
-<metadata id="m3-figure">{"name": "f2-01-one-deadly-five-small", "source": "figs/F2/f2-01-one-deadly-five-small.py", "function": "one_deadly", "labels": ["fig:rsk-one-deadly"], "sha256": "f8173ecdd08e0d531a5908e9217f14545c4ba9b3d18060c043543b19d9374470", "kind": "drawing", "alt": "Two grids. A: a thousand small squares, one for each year, and one of them is black: one death. B: fifty-two squares, one for each week of one year, and there is a plaster on each of them."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-one-deadly-five-small", "source": "figs/F2/f2-01-one-deadly-five-small.py", "function": "one_deadly", "labels": ["fig:rsk-one-deadly"], "sha256": "50426a32f0d57ff88a8e71b99858bf060c1fe1637c369c8d44085c1cec2a56f2", "kind": "drawing", "alt": "Two grids. A: a thousand small squares, one for each year, and one of them is black: one death. B: fifty-two squares, one for each week of one year, and there is a plaster on each of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
