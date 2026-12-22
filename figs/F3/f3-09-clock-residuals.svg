@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.44pt" height="146.03pt" viewBox="0 0 305.44 146.03">
 <!-- figure f3-09-clock-residuals from figs/F3/f3-09-clock-residuals.py, function clock_residuals; fig:fit-clock-residuals -->
-<metadata id="m3-figure">{"name": "f3-09-clock-residuals", "source": "figs/F3/f3-09-clock-residuals.py", "function": "clock_residuals", "labels": ["fig:fit-clock-residuals"], "sha256": "6740a52f8f90fdf9f70e9d59830a49f9d6a4600710bca9c072b6581afa8f5685", "kind": "graph", "alt": "The residuals of ten runs against the vitamin C. The two runs of each mixture are joined. The pairs are 5, 6, 5, 15 and 33 seconds apart, so they fan out to the right. The middles of the pairs form a bow: below zero at both ends and above zero at 83 and 111 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-clock-residuals", "source": "figs/F3/f3-09-clock-residuals.py", "function": "clock_residuals", "labels": ["fig:fit-clock-residuals"], "sha256": "3c830153f754edab5b705d8a22158709cfde676ec970a54b41d50c68ef539e2c", "kind": "graph", "alt": "The residuals of ten runs against the vitamin C. The two runs of each mixture are joined. The pairs are 5, 6, 5, 15 and 33 seconds apart, so they fan out to the right. The middles of the pairs form a bow: below zero at both ends and above zero at 83 and 111 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

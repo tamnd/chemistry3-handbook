@@ -74,7 +74,7 @@ Hydrogens in four molecules, and the empty places. Two empty places make one rin
 *The answer.* Aspirin has a benzene ring with two groups on it. One is $\ce{COOH}$ and the other $\ce{OCOCH3}$, and each has one C=O. Together there are one ring and five double bonds. The formula could not have told you that. It told you how many to look for.
 :::
 
-Four is a number to remember. When a formula gives 4 or more, and there are six carbons or more, a benzene ring is the first thing to think of. It is not the only one: a chain with four double bonds gives 4 as well.
+Four is a number to remember. When a formula gives 4 or more, and there are six carbons or more, a benzene ring is the first thing to think of. It is not the only one: a chain with four double bonds gives 4 as well. In @lab:ske-hidden you look for the benzene rings among 36 substances in this way, and @lab:ske-relay shows what a formula cannot pass on.
 
 ## Half a number {#sec:ske-half}
 

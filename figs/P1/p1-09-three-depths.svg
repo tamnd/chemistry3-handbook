@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.67pt" height="229.21pt" viewBox="0 0 371.67 229.21">
 <!-- figure p1-09-three-depths from figs/P1/p1-09-three-depths.py, function three_depths; fig:bon-three-depths -->
-<metadata id="m3-figure">{"name": "p1-09-three-depths", "source": "figs/P1/p1-09-three-depths.py", "function": "three_depths", "labels": ["fig:bon-three-depths"], "sha256": "93a1185a1f04e6fcb6c4b2ccd35c87d65be4a8a2b9d1d063693e353fbb60c670", "kind": "graph", "alt": "The curve of energy against the distance of two hydrogen nuclei, with the floor at minus 458 kJ/mol. A line in the valley, 26 above the floor, is the lowest state of the molecule. Three arrows to the right of the curve: 458 from the floor to the edge, 432 from the lowest state to the edge, and 436 from the lowest state to 4 above the edge."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-three-depths", "source": "figs/P1/p1-09-three-depths.py", "function": "three_depths", "labels": ["fig:bon-three-depths"], "sha256": "c86c973f5c54fbff456eb8be492eb1623ed94798018dee8f246952fa0a763f2c", "kind": "graph", "alt": "The curve of energy against the distance of two hydrogen nuclei, with the floor at minus 458 kJ/mol. A line in the valley, 26 above the floor, is the lowest state of the molecule. Three arrows to the right of the curve: 458 from the floor to the edge, 432 from the lowest state to the edge, and 436 from the lowest state to 4 above the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

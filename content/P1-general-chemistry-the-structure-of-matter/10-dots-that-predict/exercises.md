@@ -26,15 +26,15 @@ For @exr:lew-find-the-fault. Five drawings of nitric acid, and none of them is r
 One of these five has an odd number of electrons: $\ce{N2O4}$, $\ce{SO3}$, ClO, $\ce{CH3OH}$, $\ce{HNO2}$. Find it without a drawing. Then draw it with one single bond and say which atom you would give the single electron, and which charges you get for each choice.
 :::
 
-::: exercise exr:lew-unknown-ion {level=1 kind=data}
-@fig:lew-problem-unknown-ion shows a particle with all its outer electrons, but somebody forgot to write the charge. What is it? Which atoms carry it?
+::: exercise exr:lew-unknown-ion {level=1 kind=data views=true}
+@fig:lew-problem-unknown-ion shows a particle with all its outer electrons, but somebody forgot to write the charge. What is it? Which atoms carry it? Then sketch the ion as a model of three touching balls, as in @fig:lew-problem-three-models. What does the drawing say that your model no longer shows?
 :::
 
 ::: figure fig:lew-problem-unknown-ion {fig=p1-10-problem-unknown-ion width=0.6}
 For @exr:lew-unknown-ion. The question mark stands where the charge should be.
 :::
 
-::: exercise exr:lew-three-models {level=1 kind=data}
+::: exercise exr:lew-three-models {level=1 kind=data views=true}
 @fig:lew-problem-three-models shows models of three molecules. Write the formula of each, count, and draw the Lewis structure. In which of them is the bond between the two large atoms the shortest?
 :::
 

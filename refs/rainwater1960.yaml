@@ -1,0 +1,11 @@
+key: rainwater1960
+type: report
+authors: [F. H. Rainwater, L. L. Thatcher]
+title: Methods for Collection and Analysis of Water Samples
+publisher: U.S. Geological Survey
+year: 1960
+number: Water-Supply Paper 1454
+url: https://pubs.usgs.gov/wsp/1454/report.pdf
+accessed: 2026-12-23
+open: true
+note: Section C:3 says that borosilicate glass is not completely inert, particularly to alkalis. The standard base is stored in a tightly capped polyethylene bottle. The standard chloride solution is 1.6484 g of dried sodium chloride in 1000 mL. The method for drying it is not used in this book.

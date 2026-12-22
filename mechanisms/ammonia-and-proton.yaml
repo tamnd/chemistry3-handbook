@@ -1,0 +1,10 @@
+# One curved arrow: a lone pair becomes a bond. The proton is drawn by itself; in water it always sits on a molecule.
+id: ammonia-and-proton
+name: ammonia and a proton
+states:
+  - smiles: "[H:1][N:2]([H:3])[H:4].[H+:5]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-1, 0], 4: [-0.5, -0.866], 5: [1.9, 0]}
+    arrows:
+      - {from: 2, to: 2-5}
+  - smiles: "[H:1][N+:2]([H:3])([H:4])[H:5]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-1, 0], 4: [0, -1], 5: [1, 0]}

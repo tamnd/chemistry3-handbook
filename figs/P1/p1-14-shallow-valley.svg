@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.75pt" height="193.21pt" viewBox="0 0 377.75 193.21">
 <!-- figure p1-14-shallow-valley from figs/P1/p1-14-shallow-valley.py, function shallow_valley; fig:sti-shallow-valley -->
-<metadata id="m3-figure">{"name": "p1-14-shallow-valley", "source": "figs/P1/p1-14-shallow-valley.py", "function": "shallow_valley", "labels": ["fig:sti-shallow-valley"], "sha256": "4b22be6973ad0dcf2659bd42d0f3e6d36c13ea64ec8821684218e2ecffd14baf", "kind": "graph", "alt": "Two graphs of energy against distance from 0 to 800 picometres. On the left, on one scale, two hydrogen atoms have a valley 458 kilojoules per mole deep at 74 pm, and the curve of two argon atoms looks flat. On the right the argon curve enlarged 200 times: a valley 1.19 kilojoules per mole deep at 376 pm."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-shallow-valley", "source": "figs/P1/p1-14-shallow-valley.py", "function": "shallow_valley", "labels": ["fig:sti-shallow-valley"], "sha256": "8d8864b63b1c899fc60217070bccaf2fd8fc39ee93b114b493622352dacc5d66", "kind": "graph", "alt": "Two graphs of energy against distance from 0 to 800 picometres. On the left, on one scale, two hydrogen atoms have a valley 458 kilojoules per mole deep at 74 pm, and the curve of two argon atoms looks flat. On the right the argon curve enlarged 200 times: a valley 1.19 kilojoules per mole deep at 376 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

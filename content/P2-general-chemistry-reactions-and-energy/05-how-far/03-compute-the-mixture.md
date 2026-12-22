@@ -88,7 +88,11 @@ $K$ is small, so $x$ will be small. Then $0.1 - x$ is nearly 0.1. Leave the $x$ 
 
 You dropped something, so look if you were allowed to. The dropped $x$ is 0.0013, next to 0.1, and that is 1.3 percent. The exact equation gives 0.00131 and the shortcut 0.00132. Good enough.
 
-Now try the same with the brown gas. If $\alpha$ is small, $1 - \alpha^2$ is nearly 1, and @eq:far-alpha becomes $\alpha = \sqrt{K/4p}$. At 1 bar this gives 0.192 in place of 0.189. Fine. At 0.1 bar it gives 0.61 in place of 0.52. Not fine, and the result itself says so: 0.61 is not small. So the check costs nothing. Use the shortcut, look at the result, and if the part that you dropped is more than some percent, go back to the full equation.
+Now try the same with the brown gas. If $\alpha$ is small, $1 - \alpha^2$ is nearly 1, and @eq:far-alpha becomes $\alpha = \sqrt{K/4p}$. At 1 bar this gives 0.192 in place of 0.189. Fine. At 0.1 bar it gives 0.61 in place of 0.52. Not fine, and the result itself says so: 0.61 is not small. So the check costs nothing. Use the shortcut, look at the result, and if the part that you dropped is more than some percent, go back to the full equation. @fig:far-shortcut-error shows how the two part when the pressure falls.
+
+::: figure fig:far-shortcut-error {fig=p2-05-shortcut-error width=0.8}
+The split part of $\ce{N2O4}$ at 25 °C, with the full equation and with the shortcut. Above 1 bar the two lie on each other. Far to the left the shortcut asks for more pairs than there are.
+:::
 
 ::: simulation sim:far-mixture (Any mixture you like) {sim=mixture}
 The program does the halving for you. Give it a reaction, its $K$ and the amounts at the start, and it finds the end, where $Q_\mathrm{r} = K$. Without any change it takes one mole of $\ce{N2O4}$ at 25 °C and 1 bar. Each run also needs `-out` and the name of a folder, where it writes its curves.

@@ -1,5 +1,5 @@
-# P2, chapter 5. The molecule N2O4, to turn and to open. The places are those of structures/dinitrogen-tetroxide.yaml (NIST
-# CCCBDB, measured in the gas). The two halves move apart along the N-N line and keep their shape; free NO2 has almost the
+# P2, chapter 5. The molecule N₂O₄, to turn and to open. The places are those of structures/dinitrogen-tetroxide.yaml (NIST
+# CCCBDB, measured in the gas). The two halves move apart along the N-N line and keep their shape; free NO₂ has almost the
 # same shape (N-O 1.19 angstrom, angle 134 degrees). The bond is drawn up to 2.2 angstrom, which is a choice of the drawing.
 # The still picture is figs/P2/p2-05-n2o4-3d.py.
 uses: space
@@ -29,14 +29,14 @@ readout:
     digits: 0
 say:
   pair:
-    en: "One molecule N2O4. All six atoms lie in one plane: tilt to 0 degrees and turn to 90 degrees to check it."
-    vi: "Một phân tử N2O4. Cả sáu nguyên tử nằm trong một mặt phẳng: hãy để độ nghiêng 0 và xoay 90 độ để kiểm tra."
+    en: "One molecule N₂O₄. All six atoms lie in one plane: tilt to 0 degrees and turn to 90 degrees to check it."
+    vi: "Một phân tử N₂O₄. Cả sáu nguyên tử nằm trong một mặt phẳng: hãy để độ nghiêng 0 và xoay 90 độ để kiểm tra."
   stretched:
     en: "The bond between the nitrogen atoms is longer than in the resting molecule. A strong collision can do this."
     vi: "Liên kết giữa hai nguyên tử nitrogen dài hơn lúc bình thường. Một va chạm mạnh có thể làm được điều này."
   two:
-    en: "Two molecules NO2. Bring them together again: the way back is the same way."
-    vi: "Hai phân tử NO2. Hãy đưa chúng lại gần nhau: đường về cũng chính là đường đi."
+    en: "Two molecules NO₂. Bring them together again: the way back is the same way."
+    vi: "Hai phân tử NO₂. Hãy đưa chúng lại gần nhau: đường về cũng chính là đường đi."
 checks:
   - in: {turn: 15, tilt: 35, away: 0}
     out: {nn: 178.2, say: pair}

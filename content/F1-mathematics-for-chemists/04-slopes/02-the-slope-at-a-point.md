@@ -72,11 +72,15 @@ $$ \frac{1}{\Delta x}\left(\frac{1}{x + \Delta x} - \frac{1}{x}\right) = -\frac{
 When the step gets smaller, $x + \Delta x$ goes to $x$, and the right side goes to $-1/x^2$. So the slope of $1/x$ at the point $x$ is $-1/x^2$.
 :::
 
-The minus says that $1/x$ falls when $x$ grows. The square says that it falls steeply where $x$ is small and hardly at all where $x$ is large. You can see both in the curve of @fig:slo-chord-to-tangent.
+The minus says that $1/x$ falls when $x$ grows. The square says that it falls steeply where $x$ is small and hardly at all where $x$ is large. You can see both in @fig:slo-gas-tangents, where a gas stands for the $1/x$.
 
 In $V = nRT/p$ the factor $nRT$ is a fixed number, as long as nobody warms the gas. It stands in front of each step of the derivation and in front of the result:
 
 $$ \frac{\mathrm{d}V}{\mathrm{d}p} = -\frac{nRT}{p^2}. $$ {#eq:slo-gas}
+
+::: figure fig:slo-gas-tangents {fig=f1-04-gas-tangents width=0.85}
+One mole of an ideal gas at 25 °C, with the slope at three pressures. Twice the pressure makes the volume half as large, but the slope four times smaller.
+:::
 
 ::: example ex:slo-gas (One more bar)
 One mole of a gas, $n = \qty{1}{mol}$, is at $T = \qty{298.15}{K}$ and $p = \qty{1}{bar}$. Its volume is
@@ -86,10 +90,10 @@ $$ -\frac{n\,\const[4]{R}\,T}{p^2} = \qty{-24.79}{L/bar}. $$
 Test it with real steps. Add 0.01 bar, and the volume is 24.544 L. This is 0.245 L less for 0.01 bar, so the mean slope is $-24.5$ L/bar, close to the derivative. At 2 bar the volume is 12.39 L. That is 12.39 L less for one bar, only half of what the slope says.
 :::
 
-Did the slope lie? It told you how fast the gas shrinks *at* 1 bar. On the way to 2 bar the gas gets harder to press, and the slope changes all the time. A slope at a point is good for small steps. For large ones it is a first guess, and you can see in the figure on which side the guess lies.
+Did the slope lie? It told you how fast the gas shrinks *at* 1 bar. On the way to 2 bar the gas gets harder to press, and the slope changes all the time. A slope at a point is good for small steps. For large ones it is a first guess, and you can see in @fig:slo-chord-to-tangent on which side the guess lies.
 
 ::: figure fig:slo-chord-to-tangent {fig=f1-04-chord-to-tangent width=1 interactive=gas-chord}
-One mole of an ideal gas at 25 °C. The red line goes through the point at 1 bar and a second point. When the second point comes closer, the red line turns into the dashed one, the tangent. Its slope is $-24.8$ L/bar.
+One mole of an ideal gas at 25 °C. The solid straight line goes through the point at 1 bar and a second point. When the second point comes closer, the solid line turns into the dashed one, the tangent. Its slope is $-24.8$ L/bar.
 :::
 
 The dashed line has a name. The [tangent]{.idx} at a point goes through this point of the curve and has the slope of the curve there. To draw one by hand, lay a ruler on the curve so that near the point the curve leaves it in the same way on both sides.

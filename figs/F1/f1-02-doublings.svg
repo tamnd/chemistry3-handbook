@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.52pt" height="72.54pt" viewBox="0 0 376.52 72.54">
 <!-- figure f1-02-doublings from figs/F1/f1-02-doublings.py, function doublings; fig:lgs-doublings -->
-<metadata id="m3-figure">{"name": "f1-02-doublings", "source": "figs/F1/f1-02-doublings.py", "function": "doublings", "labels": ["fig:lgs-doublings"], "sha256": "810fdd1583e61cea3771603e966a056770c73993664f08469166f0c23401c710", "kind": "graph", "alt": "A ruler from ten to the 0 to ten to the 9 with thirty equal jumps above it. After 10 jumps the place is a little past ten to the 3, at 1,024. After 20 jumps it is at 1,048,576. After 30 jumps it is a little past ten to the 9, at 1,073,741,824."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-doublings", "source": "figs/F1/f1-02-doublings.py", "function": "doublings", "labels": ["fig:lgs-doublings"], "sha256": "695081bbe43baa952795854bc83c9ca1a1e960e3d7ddd4f9b9b6743842f0b702", "kind": "graph", "alt": "A ruler from ten to the 0 to ten to the 9 with thirty equal jumps above it. After 10 jumps the place is a little past ten to the 3, at 1,024. After 20 jumps it is at 1,048,576. After 30 jumps it is a little past ten to the 9, at 1,073,741,824."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+- Fixed: P2 Chapter 12, the silver runs of 1960: the authors corrected the 15 hydrogen runs and kept all 31. They did not leave them out.
+- Fixed: P2 Chapter 12, the copper plates: a balance with a wrong scale would look like the bad ammeter, so test it first with a known mass.
+- Fixed: P2 Chapter 12, the wool lab: no plastic cups, because they float.

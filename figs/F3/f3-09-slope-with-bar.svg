@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.45pt" height="119.5pt" viewBox="0 0 291.45 119.5">
 <!-- figure f3-09-slope-with-bar from figs/F3/f3-09-slope-with-bar.py, function slope_with_bar; fig:fit-slope-with-bar -->
-<metadata id="m3-figure">{"name": "f3-09-slope-with-bar", "source": "figs/F3/f3-09-slope-with-bar.py", "function": "slope_with_bar", "labels": ["fig:fit-slope-with-bar"], "sha256": "19750ec9bd10eb0d6f9f8d584b4ed3e566feb95f70f47eef668de019afb5455f", "kind": "graph", "alt": "An axis that counts uncertainties from the value asked for, with a shaded zone up to 2. The ozone slope lies 4.9 uncertainties from 1. The order in iodide lies 1.8 from 2, inside the zone, and 7.6 from 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-slope-with-bar", "source": "figs/F3/f3-09-slope-with-bar.py", "function": "slope_with_bar", "labels": ["fig:fit-slope-with-bar"], "sha256": "cdbe9f9e5c7754e5fb46afb2bdf9e89631b4e6500967deb598f079d20c570d63", "kind": "graph", "alt": "An axis that counts uncertainties from the value asked for, with a shaded zone up to 2. The ozone slope lies 4.9 uncertainties from 1. The order in iodide lies 1.8 from 2, inside the zone, and 7.6 from 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

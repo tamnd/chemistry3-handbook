@@ -66,7 +66,7 @@ and with a step of 1 g by 0.6 g. This is the best case, in which the scale does 
 
 1. **The coin.** Make a table with your three rounds: hidden mass, direct mass, difference. Are the differences as small as foretold? Do they have both signs?
 2. **The zero.** Now compute $R_1 + R_2 - R_{12}$ for your scale *without* a coin. This is the test of an unknown scale, and you need no known mass for it.
-3. **The factor.** In air, 10 mL of water at 20 °C give a display of 9.97 g on a good scale (@eq:tru-air). Draw your three displays against 9.97, 19.94 and 49.86 g. Is the deviation the same each time, or does it grow with the mass? Compare with @fig:tru-offset-or-factor and with our simulated run in @fig:tru-known-volume-check.
+3. **The factor.** In air, 10 mL of water at 20 °C give a display of 9.97 g on a good scale, as @eq:tru-air says. Draw your three displays against 9.97, 19.94 and 49.86 g. Is the deviation the same each time, or does it grow with the mass? Compare with @fig:tru-offset-or-factor and with our simulated run in @fig:tru-known-volume-check.
 4. **Who is wrong?** If the deviation grows, it can be the scale, and it can also be the marks of the syringe. Which second test would tell them apart?
 
 ::: figure fig:tru-known-volume-check {fig=f3-04-known-volume-check width=0.8}

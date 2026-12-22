@@ -1,0 +1,61 @@
+# P2, chapter 10. A full solution with 100 ions, all marked at the start, on a crystal. In each minute some ions leave the outer
+# layer and as many come. The Go model sims/P2/painted-ions in the bundle of P2 (sims/web/P2) plays the game with chance, and
+# gives the exact mean. The still picture is figs/P2/p2-10-tagged-crystal.py.
+sim: P2
+inputs:
+  - key: t
+    label: {en: "Minutes", vi: "Số phút"}
+    min: 0
+    max: 60
+    step: 1
+    start: 10
+  - key: layer
+    label: {en: "Ions in the outer layer", vi: "Số ion ở lớp ngoài"}
+    min: 100
+    max: 400
+    step: 100
+    start: 300
+  - key: swap
+    label: {en: "Ions that leave in each minute", vi: "Số ion rời đi mỗi phút"}
+    min: 5
+    max: 20
+    step: 5
+    start: 10
+  - key: seed
+    label: {en: "Another game", vi: "Một ván khác"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: wet
+    label: {en: "Marked ions in the water", vi: "Ion đánh dấu trong nước"}
+    digits: 0
+  - key: dry
+    label: {en: "Marked ions in the layer", vi: "Ion đánh dấu trong lớp ngoài"}
+    digits: 0
+  - key: mean
+    label: {en: "In the water, mean of many games", vi: "Trong nước, trung bình của nhiều ván"}
+    digits: 1
+say:
+  start:
+    en: "All ions of the water are marked, and none in the crystal. In each minute {swap} leave the layer and {swap} come."
+    vi: "Mọi ion trong nước đều được đánh dấu, trong tinh thể thì chưa có ion nào. Mỗi phút {swap} ion rời lớp ngoài và {swap} ion đến."
+  moving:
+    en: "Both numbers of ions stay the same, but the marks move. {never} of the first 100 ions have never been out of the water."
+    vi: "Số ion ở hai bên không đổi, nhưng các dấu thì di chuyển. {never} trong 100 ion ban đầu chưa hề rời khỏi nước."
+  even:
+    en: "The marks are spread evenly, about {end} in the water. The traffic goes on: {swap} ions leave in each minute and {swap} come."
+    vi: "Các dấu đã trải đều, khoảng {end} ở trong nước. Sự trao đổi vẫn tiếp tục: mỗi phút {swap} ion rời đi và {swap} ion đến."
+# The mean and the end are worked out in Python, as e + (100 - e)(1 - swap/100 - swap/layer)^t with e = 10000/(100 + layer). The counts are the result of the program for this seed, kept so that a change shows.
+checks:
+  - in: {t: 10, layer: 300, swap: 10, seed: 1}
+    out: {wet: 43, dry: 57, mean: 42.9300787041, never: 39, end: 25, say: moving}
+  - in: {t: 60, layer: 400, swap: 20, seed: 2}
+    out: {wet: 24, dry: 76, mean: 20.0000025513, never: 0, end: 20, say: even}
+  - in: {t: 45, layer: 100, swap: 5, seed: 7}
+    out: {wet: 52, dry: 48, mean: 50.4363981784, never: 11, end: 50, say: even}
+  - in: {t: 0, layer: 300, swap: 10, seed: 1}
+    out: {wet: 100, dry: 0, mean: 100, never: 100, say: start}
+  - in: {t: 3, layer: 200, swap: 15, seed: 4}
+    out: {wet: 66, dry: 34, mean: 64.365625, never: 62, end: 33.3333333333, say: moving}

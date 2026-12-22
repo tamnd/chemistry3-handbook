@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.48pt" height="175.77pt" viewBox="0 0 165.48 175.77">
 <!-- figure p1-09-problem-cube from figs/P1/p1-09-problem-cube.py, function problem_cube; fig:bon-problem-cube -->
-<metadata id="m3-figure">{"name": "p1-09-problem-cube", "source": "figs/P1/p1-09-problem-cube.py", "function": "problem_cube", "labels": ["fig:bon-problem-cube"], "sha256": "3f04de4e7c20d3d7bf4cc16d25cc3e306c33ca88c8784e0d36a7d42e0f2cc565", "kind": "crystal", "alt": "A cube of ions seen from a corner, with five ions along each edge. Small sodium ions with a plus and large chloride ions with a minus take turns. At each corner sits a chloride ion."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-problem-cube", "source": "figs/P1/p1-09-problem-cube.py", "function": "problem_cube", "labels": ["fig:bon-problem-cube"], "sha256": "cee74515b1d3ed342aa42514e8a8fa54ede01884f942151bd476745b35ccb41b", "kind": "crystal", "alt": "A cube of ions seen from a corner, with five ions along each edge. Small sodium ions with a plus and large chloride ions with a minus take turns. At each corner sits a chloride ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

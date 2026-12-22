@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.64pt" height="179.68pt" viewBox="0 0 300.64 179.68">
 <!-- figure f3-09-constant-far-away from figs/F3/f3-09-constant-far-away.py, function constant_far_away; fig:fit-constant-far-away -->
-<metadata id="m3-figure">{"name": "f3-09-constant-far-away", "source": "figs/F3/f3-09-constant-far-away.py", "function": "constant_far_away", "labels": ["fig:fit-constant-far-away"], "sha256": "799d3c45a6e128e61170c8ebbb578df98f48a21521b345fcb3aeb65f93a8c3fd", "kind": "graph", "alt": "The five points of the clock with their best line and a shaded band around it. The band is narrow at the mean of x, 3.9 to each side, and gets wider away from it. At x = 0 the line has the height minus 7.3, with a bar from minus 16 to plus 2. The point zero, zero lies inside the bar."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-constant-far-away", "source": "figs/F3/f3-09-constant-far-away.py", "function": "constant_far_away", "labels": ["fig:fit-constant-far-away"], "sha256": "f7b3760fc8e452990c5c760d5a45f66f93e9e72ea582f30f595ed62b9199b76c", "kind": "graph", "alt": "The five points of the clock with their best line and a shaded band around it. The band is narrow at the mean of x, 3.9 to each side, and gets wider away from it. At x = 0 the line has the height minus 7.3, with a bar from minus 16 to plus 2. The point zero, zero lies inside the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

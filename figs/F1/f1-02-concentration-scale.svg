@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="94.59pt" viewBox="0 0 374.36 94.59">
 <!-- figure f1-02-concentration-scale from figs/F1/f1-02-concentration-scale.py, function concentration_scale; fig:lgs-concentration-scale -->
-<metadata id="m3-figure">{"name": "f1-02-concentration-scale", "source": "figs/F1/f1-02-concentration-scale.py", "function": "concentration_scale", "labels": ["fig:lgs-concentration-scale"], "sha256": "0a6253f221f511bd9b8fa64a19dbeeb012d5c5e9155e08619f58d84174942823", "kind": "graph", "alt": "A ruler from ten to the minus 24 to ten to the 2 mol per litre. From left to right: one molecule in a litre, one molecule in a drop, hydrogen ions in lye at ten to the minus 14, a sugar cube in a pool at 3.5 times ten to the minus 9, hydrogen ions in clean water at ten to the minus 7, salt with 9 grams in a litre at 0.15, and water itself at 55."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-concentration-scale", "source": "figs/F1/f1-02-concentration-scale.py", "function": "concentration_scale", "labels": ["fig:lgs-concentration-scale"], "sha256": "1d8809cd375a449e05210264996a63323c57ee94371c669216f710b0807981a5", "kind": "graph", "alt": "A ruler from ten to the minus 24 to ten to the 2 mol per litre. From left to right: one molecule in a litre, one molecule in a drop, hydrogen ions in lye at ten to the minus 14, a sugar cube in a pool at 3.5 times ten to the minus 9, hydrogen ions in clean water at ten to the minus 7, salt with 9 grams in a litre at 0.15, and water itself at 55."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

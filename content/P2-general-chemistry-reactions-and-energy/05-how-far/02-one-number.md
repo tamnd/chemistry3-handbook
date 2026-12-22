@@ -42,7 +42,11 @@ For the brown gas there is one kind of molecule on each side, but the equation h
 | 0.0791 | 0.2694 | 3.4 | 0.92 |
 | 0.2254 | 0.4383 | 1.9 | 0.85 |
 
-The simple ratio falls from 27 to 2. The last column stays near 0.88, while the total pressure grows from 0.036 to 0.66 bar. In the fourth row it is $0.2694^2/0.0791 = 0.92$. So the 2 of the equation comes back as a power.
+The simple ratio falls from 27 to 2. The last column stays near 0.88, while the total pressure grows from 0.036 to 0.66 bar. In the fourth row it is $0.2694^2/0.0791 = 0.92$. So the 2 of the equation comes back as a power, and @fig:far-why-the-square shows what it does.
+
+::: figure fig:far-why-the-square {fig=p2-05-why-the-square width=0.8}
+The two last columns of the table. The scale goes in factors of ten. Without the square the points fall by a factor of fourteen. With it they stay on one level.
+:::
 
 You can see where the square comes from. A pair splits without help, so with twice as many pairs twice as many split. To join, two single molecules must meet. Put twice as many into the box. There are twice as many, and each meets twice as many others, so they join four times as often. The way back goes with the square.
 
@@ -72,7 +76,11 @@ and the liquid does not appear. A pure liquid has only one concentration at 25 �
 In a dilute solution the water is nearly pure, so it stays out as well. Chapter 8 does this for acids. But look back at the ester. There water is no background. It is made in the reaction, there is about as much of it as of the others, and its amount changes. So it stays in the quotient, and @eq:far-ester-quotient has it.
 
 ::: pitfall pit:far-k-has-an-equation (A K without its equation)
-"The $K$ of the brown gas is 0.148." For which equation? For $\ce{N2O4 <=> 2NO2}$ at 25 °C it is. Turn the equation round to $\ce{2NO2 <=> N2O4}$, and above becomes below: $K = 1/0.148 = 6.8$. Write it for half as much, $\ce{1/2 N2O4 <=> NO2}$, and each power is halved: $K = \sqrt{0.148} = 0.38$. All three describe the same tube. So write the equation next to each $K$, and when you add two equations, multiply their constants.
+"The $K$ of the brown gas is 0.148." For which equation? For $\ce{N2O4 <=> 2NO2}$ at 25 °C it is. Turn the equation round to $\ce{2NO2 <=> N2O4}$, and above becomes below: $K = 1/0.148 = 6.8$. Write it for half as much, $\ce{1/2 N2O4 <=> NO2}$, and each power is halved: $K = \sqrt{0.148} = 0.38$. All three describe the same tube, and @fig:far-three-constants has them on one line. So write the equation next to each $K$, and when you add two equations, multiply their constants.
+:::
+
+::: figure fig:far-three-constants {fig=p2-05-three-constants width=1}
+One tube at 25 °C and three ways to write its equation. The scale goes in factors of ten. The equation that is turned round lies as far to the right of 1 as the first one lies to the left.
 :::
 
 ## Which way will it go? {#sec:far-which-way}

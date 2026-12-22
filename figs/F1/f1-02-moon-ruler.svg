@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.82pt" height="179.7pt" viewBox="0 0 343.82 179.7">
 <!-- figure f1-02-moon-ruler from figs/F1/f1-02-moon-ruler.py, function moon_ruler; fig:lgs-moon-ruler -->
-<metadata id="m3-figure">{"name": "f1-02-moon-ruler", "source": "figs/F1/f1-02-moon-ruler.py", "function": "moon_ruler", "labels": ["fig:lgs-moon-ruler"], "sha256": "f91660c26f70f55638d9de8c7e0a817c16939572d9d771c5e68215a3156c14aa", "kind": "drawing", "alt": "Three windows of one ruler. The first is 10 centimetres long and has pH 14 at 1 millimetre, pH 13 at 1 centimetre and pH 12 at 10 centimetres. The second is 1,000 kilometres long and has pH 7 near its beginning, pH 6 at 100 kilometres and pH 5 at its end. The third is 10 million kilometres long. The Moon and pH 2 are near its beginning, and pH 1 is at its end."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-moon-ruler", "source": "figs/F1/f1-02-moon-ruler.py", "function": "moon_ruler", "labels": ["fig:lgs-moon-ruler"], "sha256": "b07788ba2c1757e7c71d8a50be267f270ddb44629e8fb0f3af185829961dadf3", "kind": "drawing", "alt": "Three windows of one ruler. The first is 10 centimetres long and has pH 14 at 1 millimetre, pH 13 at 1 centimetre and pH 12 at 10 centimetres. The second is 1,000 kilometres long and has pH 7 near its beginning, pH 6 at 100 kilometres and pH 5 at its end. The third is 10 million kilometres long. The Moon and pH 2 are near its beginning, and pH 1 is at its end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

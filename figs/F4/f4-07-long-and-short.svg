@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure f4-07-long-and-short from figs/F4/f4-07-long-and-short.py, function long_and_short; fig:arr-long-and-short -->
-<metadata id="m3-figure">{"name": "f4-07-long-and-short", "source": "figs/F4/f4-07-long-and-short.py", "function": "long_and_short", "labels": ["fig:arr-long-and-short"], "sha256": "d648cd4b19c5dd9b69598c45f07c76fa8bd6ddfa9b16c42debcdf186024705b4", "kind": "drawing", "alt": "Three rows with a bar at the right end. Acetic acid and water: the arrow to the left is much longer, and the bar is nearly empty, 0.5 percent. Acetic acid and ethanol: the arrow to the right is somewhat longer, 67 percent. Acetic acid and ammonia: the arrow to the right is much longer, 99.4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-long-and-short", "source": "figs/F4/f4-07-long-and-short.py", "function": "long_and_short", "labels": ["fig:arr-long-and-short"], "sha256": "cb20d32959e55d57751337788913d3aec5e2efc2a260e7af2f458c792eb06019", "kind": "drawing", "alt": "Three rows with a bar at the right end. Acetic acid and water: the arrow to the left is much longer, and the bar is nearly empty, 0.5 percent. Acetic acid and ethanol: the arrow to the right is somewhat longer, 67 percent. Acetic acid and ammonia: the arrow to the right is much longer, 99.4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

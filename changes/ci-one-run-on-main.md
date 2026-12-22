@@ -1,0 +1,1 @@
+- Changed: When many pull requests merge at the same time, CI checks the newest commit of main and not each one. The check of a pull request and of a release is the same as before.

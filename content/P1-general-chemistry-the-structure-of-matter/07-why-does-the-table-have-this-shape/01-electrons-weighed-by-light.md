@@ -3,7 +3,11 @@ title: Electrons Weighed by Light
 ---
 
 <!-- chb:allow W006 the depth of a level is an energy in eV -->
-A ball lies at the bottom of a well, and you cannot see how deep the well is. But you can shoot the ball out with a spring whose energy you know, and you can measure how fast it still is when it comes over the edge. A fast ball had a short way. A slow one came from far below. The difference between what the spring gave and what is left at the edge is the price of the way up.
+A ball lies at the bottom of a well, and you cannot see how deep the well is. But you can shoot the ball out with a spring whose energy you know, and you can measure how fast it still is when it comes over the edge. A fast ball had a short way. A slow one came from far below. The difference between what the spring gave and what is left at the edge is the price of the way up. @fig:per-ball-in-a-well has two such wells.
+
+::: figure fig:per-ball-in-a-well {fig=p1-07-ball-in-a-well width=1}
+The same spring in two wells. The two bars are equally tall, because the spring gives the same energy each time. The deep well takes most of it, and the ball comes out slowly. Only the bars are to scale.
+:::
 
 That is the whole idea of this section, and @fig:per-pes-setup has the parts of the instrument. The well is an atom, the ball is one of its electrons, and the spring is a photon.
 

@@ -23,7 +23,11 @@ Take an hour and a half. You need five sheets of paper, a pen, a pair of scissor
 
 :::
 
-**The cards.** Fold each sheet in half three times and cut along the folds. That makes eight cards of a sheet. Write one line of the table on each card, with its number in a corner. *Mass* is the mean mass of an atom [@ciaaw2026]. Then come the temperature at which the element melts [@pubchem2026] and the price of the electron that is the easiest to take [@kramida2024]. The last fact is a formula. E stands for the element, and the formula says how many oxygen atoms it holds in its highest oxide, or in the one that Mendeleev chose to place it [@mendeleev1897]. "None" means that his table of these oxides has no entry for it.
+**The cards.** Fold each sheet in half three times and cut along the folds. That makes eight cards of a sheet. Write one line of the table on each card, with its number in a corner, as in @fig:per-one-card. *Mass* is the mean mass of an atom [@ciaaw2026]. Then come the temperature at which the element melts [@pubchem2026] and the price of the electron that is the easiest to take [@kramida2024]. The last fact is a formula. E stands for the element, and the formula says how many oxygen atoms it holds in its highest oxide, or in the one that Mendeleev chose to place it [@mendeleev1897]. "None" means that his table of these oxides has no entry for it.
+
+::: figure fig:per-one-card {fig=p1-07-one-card width=1}
+Card 14 with its four facts. Can you already guess which element it is?
+:::
 
 | Card | Mass (u) | Melts at (K) | First electron (eV) | Oxide | Card | Mass (u) | Melts at (K) | First electron (eV) | Oxide |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -155,7 +155,7 @@ $250/18.015 = 13.9$ mol of water has 27.8 mol of hydrogen atoms. Divide by 6,420
 :::
 
 ::: answer exr:nuc-two-circles
-$r = 9.33$ cm and 9.59 cm. The streams arrive 5.2 mm apart. For Cl₂⁺ take half the voltage, or $\sqrt{2}$ times the field.
+$r = 9.33$ cm and 9.59 cm. The streams arrive 5.3 mm apart. For Cl₂⁺ take half the voltage, or $\sqrt{2}$ times the field.
 :::
 
 ::: hint exr:nuc-two-circles
@@ -165,7 +165,7 @@ First find the speed from the energy, $\tfrac{1}{2}mv^2 = eU$. Then set the forc
 ::: solution exr:nuc-two-circles
 From $\tfrac{1}{2}mv^2 = eU$ it is $v = \sqrt{2eU/m}$. On the circle the force is the mass times the acceleration, $evB = mv^2/r$, so $r = mv/(eB)$. Put the speed in:
 $$ r = \frac{m}{eB}\sqrt{\frac{2eU}{m}} = \frac{1}{B}\sqrt{\frac{2mU}{e}}. $$
-For ³⁵Cl⁺ the mass is 34.969 u, or $5.807\times10^{-26}$ kg. With 3000 V and 0.5 T the radius is 0.0933 m, and for ³⁷Cl⁺ it is 0.0959 m. After half a circle the ions are $2r$ from the slit, so the distance between the streams is twice 2.6 mm.
+For ³⁵Cl⁺ the mass is 34.969 u, or $5.807\times10^{-26}$ kg. With 3000 V and 0.5 T the radius is 0.0933 m, and for ³⁷Cl⁺ it is 0.0959 m. After half a circle the ions are $2r$ from the slit, so the distance between the streams is twice 2.63 mm.
 
 An ion Cl₂⁺ has twice the mass. The product $mU$ must stay the same if the field does, so take 1500 V. Or leave the voltage and make $B$ larger by $\sqrt{2}$, to 0.71 T. In this way one can keep the counter in one place and let one mass after the other come to it.
 :::

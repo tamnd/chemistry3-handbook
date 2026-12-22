@@ -264,6 +264,27 @@
     en: [hazard statements]
   home: F2/02-reading-the-label/02-words-and-numbers
   prerequisites: [ghs-pictogram]
+- id: safety-data-sheet
+  term:
+    en: safety data sheet
+  forms:
+    en: [safety data sheets]
+  home: F2/02-reading-the-label/03-sixteen-sections
+  prerequisites: [hazard-statement]
+- id: flammable-range
+  term:
+    en: flammable range
+  forms:
+    en: [flammable ranges]
+  home: F2/02-reading-the-label/04-when-a-vapour-burns
+  prerequisites: [safety-data-sheet]
+- id: flash-point
+  term:
+    en: flash point
+  forms:
+    en: [flash points]
+  home: F2/02-reading-the-label/04-when-a-vapour-burns
+  prerequisites: [flammable-range]
 - id: tare
   term:
     en: tare
@@ -300,13 +321,41 @@
     en: buoyancy correction
   home: F2/04-weighing-and-volume/06-water-is-the-judge
   prerequisites: []
+- id: quantitative-transfer
+  term:
+    en: quantitative transfer
+  forms:
+    en: [quantitative transfers]
+  home: F2/05-making-a-solution/01-weigh-dissolve-rinse-fill
+  prerequisites: [solution]
+- id: volumetric-flask
+  term:
+    en: volumetric flask
+  forms:
+    en: [volumetric flasks]
+  home: F2/05-making-a-solution/02-up-to-the-ring
+  prerequisites: [solution]
+- id: stock-solution
+  term:
+    en: stock solution
+  forms:
+    en: [stock solutions]
+  home: F2/05-making-a-solution/03-from-strong-to-weak
+  prerequisites: [solution]
+- id: dilution
+  term:
+    en: dilution
+  forms:
+    en: [dilutions]
+  home: F2/05-making-a-solution/03-from-strong-to-weak
+  prerequisites: [solution]
 - id: standard-solution
   term:
     en: standard solution
     vi: dung dịch chuẩn
   forms:
     en: [standard solutions]
-  home: F2/05-making-a-solution
+  home: F2/05-making-a-solution/04-a-bottle-that-can-be-trusted
   prerequisites: [solution]
 - id: reflux
   term:
@@ -334,13 +383,13 @@
     vi: đại lượng đo
   forms:
     en: [measurands]
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/02-what-exactly-do-you-mean
   prerequisites: []
 - id: resolution
   term:
     en: resolution
     vi: độ phân giải
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/03-reading-a-scale
   prerequisites: []
 - id: standard-uncertainty
   term:
@@ -348,14 +397,14 @@
     vi: độ không đảm bảo đo chuẩn
   forms:
     en: [standard uncertainties]
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/03-reading-a-scale
   prerequisites: [measurand]
 - id: measurement-error
   term:
     en: measurement error
   forms:
     en: [measurement errors]
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/05-a-result-is-a-range
   prerequisites: [measurand]
 - id: base-unit
   term:
@@ -691,35 +740,35 @@
     en: wedge drawing
   forms:
     en: [wedge drawings]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/01-wedges
   prerequisites: [skeletal-formula]
 - id: newman-projection
   term:
     en: Newman projection
   forms:
     en: [Newman projections]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/03-along-the-bond
   prerequisites: [wedge-drawing]
 - id: chair-form
   term:
     en: chair form
   forms:
     en: [chair forms]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/04-the-chair
   prerequisites: [wedge-drawing]
 - id: fischer-projection
   term:
     en: Fischer projection
   forms:
     en: [Fischer projections]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/05-fischer
   prerequisites: [wedge-drawing]
 - id: haworth-projection
   term:
     en: Haworth projection
   forms:
     en: [Haworth projections]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/06-rings-of-sugar
   prerequisites: [fischer-projection]
 - id: fishhook-arrow
   term:

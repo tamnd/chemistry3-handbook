@@ -55,7 +55,7 @@ These are the readings of $\ce{CO2}$ on Mauna Loa in five Mays [@scripps2026].
 Compute the four mean slopes. What do they do from one to the next? In September 2025 the reading was 424.11 ppm. A newspaper takes May 2020 and September 2025 and writes that the growth has slowed down to 1.4 ppm per year. Check the number. What is wrong with the sentence?
 :::
 
-::: exercise exr:slo-rate-falls {level=1 kind=context}
+::: exercise exr:slo-rate-falls {level=1 kind=context views=true}
 Three sentences from laboratory books. For each one give the sign of the slope and the sign of the second derivative, and sketch a piece of the curve.
 
 1. "The product still forms, but more and more slowly."

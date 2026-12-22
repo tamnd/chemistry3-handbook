@@ -1,0 +1,57 @@
+# F2, chapter 5. The eight steps as a check list that can go wrong. The reader leaves out one step and sees what that does to
+# the concentration of a solution of salt, 100 mL of 0.375 mol/L from 2.19 g. The sizes are those of the text of sections 5.1
+# and 5.2: a film of 0.5 mL of 50 mL, a flask that is filled at 30 degrees, 3 mm over the ring in a neck of 12 mm, and a flask
+# that nobody turned over, where the neck has almost no salt. The still picture is figs/F2/f2-05-solution-in-eight-steps.py.
+inputs:
+  - key: skip
+    label: {en: "Step that goes wrong (0: none)", vi: "Bước bị làm sai (0: không có)"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: wrong
+    label: {en: "The concentration is wrong by", vi: "Nồng độ sai lệch"}
+    unit: "%"
+    digits: 2
+  - key: conc
+    label: {en: "Concentration", vi: "Nồng độ"}
+    unit: "mol/L"
+    digits: 4
+say:
+  s0:
+    en: "All eight steps were done. What is left is the doubt of the flask and of the balance."
+    vi: "Cả tám bước đều đúng. Chỉ còn lại sai số của bình và của cân."
+  s1:
+    en: "Weigh: the balance showed 2.19 g, and one tenth of a gram stayed in the boat."
+    vi: "Cân: cân chỉ 2,19 g, nhưng một phần mười gam còn sót lại trong thuyền cân."
+  s2:
+    en: "Dissolve: a lump of 0.05 g did not dissolve and stayed in the beaker."
+    vi: "Hoà tan: một cục 0,05 g chưa tan và nằm lại trong cốc."
+  s3:
+    en: "Wait: the flask was filled to the ring at 30 °C. At 20 °C the water has shrunk."
+    vi: "Chờ: bình được đổ đến vạch khi còn 30 °C. Về 20 °C thì nước đã co lại."
+  s4:
+    en: "Pour: twenty drops, 1 mL of the 50 mL, ran down the outside of the beaker."
+    vi: "Rót: hai mươi giọt, tức 1 mL trong 50 mL, chảy dọc mặt ngoài của cốc."
+  s5:
+    en: "Rinse: nobody rinsed. The film of 0.5 mL keeps 1 percent of the salt."
+    vi: "Tráng: không ai tráng cốc. Lớp nước dính 0,5 mL giữ lại 1 phần trăm lượng muối."
+  s6:
+    en: "Fill: the wash bottle did not stop in time, and the water stands 10 mm above the ring."
+    vi: "Đổ nước: bình tia không dừng kịp, nước cao hơn vạch 10 mm."
+  s7:
+    en: "Drop by drop: the water stands 3 mm above the ring."
+    vi: "Nhỏ giọt: nước cao hơn vạch 3 mm."
+  s8:
+    en: "Turn: the right amount is in the flask, but not everywhere. A sample from the neck has almost no salt."
+    vi: "Lật bình: trong bình có đúng lượng muối, nhưng không đều. Mẫu lấy ở cổ bình hầu như không có muối."
+checks:
+  - in: {skip: 0}
+    out: {wrong: 0, conc: 0.37474332648870634, say: s0}
+  - in: {skip: 3}
+    out: {wrong: 0.2561140963189823, say: s3}
+  - in: {skip: 5}
+    out: {wrong: -1, say: s5}
+  - in: {skip: 7}
+    out: {wrong: -0.33814470862064683, say: s7}

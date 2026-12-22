@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="105.98pt" viewBox="0 0 378.07 105.98">
 <!-- figure p1-09-shared-pair from figs/P1/p1-09-shared-pair.py, function shared_pair; fig:bon-shared-pair -->
-<metadata id="m3-figure">{"name": "p1-09-shared-pair", "source": "figs/P1/p1-09-shared-pair.py", "function": "shared_pair", "labels": ["fig:bon-shared-pair"], "sha256": "0c6fff80dbf7cd32b28c3db3885ce251ce80b0cca3a4b792d69a4166c188da34", "kind": "orbital", "alt": "Three cuts through molecules with lines of equal density. H2 has the same rings around both nuclei, and the outer lines go round both. HCl has a large round cloud at chlorine with a small bulge at hydrogen. NaCl has two round parts with a waist between them: a small dense one at sodium and a large one at chlorine."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-shared-pair", "source": "figs/P1/p1-09-shared-pair.py", "function": "shared_pair", "labels": ["fig:bon-shared-pair"], "sha256": "34982a6e641ba48916efc0530b49a8fde15b845363b19bbe0e6acdb90c39d64d", "kind": "orbital", "alt": "Three cuts through molecules with lines of equal density. H2 has the same rings around both nuclei, and the outer lines go round both. HCl has a large round cloud at chlorine with a small bulge at hydrogen. NaCl has two round parts with a waist between them: a small dense one at sodium and a large one at chlorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

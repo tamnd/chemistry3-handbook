@@ -38,11 +38,15 @@ We need a case where we know the answer. The gas of @ex:are-work gives 1718.3 J.
 1. In a thin strip a smooth curve looks like a straight line with a small bend, $c\,x^2$. The straight part gives no error, because the top of the trapezoid is a straight line as well. So look at $c\,x^2$ from 0 to $\Delta x$.
 2. The two heights are 0 and $c\,\Delta x^2$. The trapezoid has the area $c\,\Delta x^3/2$.
 3. The true area is $c\,\Delta x^3/3$, by @eq:are-power. So the strip has too much, by $c\,\Delta x^3/6$.
-4. Make the strips half as wide. The error of one strip goes down to an eighth. But now there are twice as many strips, so all of them together keep $2 \times 1/8 = 1/4$ of the error.
+4. Make the strips half as wide. The error of one strip goes down to an eighth. But now there are twice as many strips, so all of them together keep $2 \times 1/8 = 1/4$ of the error (@fig:are-strip-error).
 
 We can even say how large the error is. In this strip the slope grows from 0 to $2c\,\Delta x$. So the error $c\,\Delta x^3/6$ is $\Delta x^2/12$ times the growth of the slope. Add up all strips from $a$ to $b$. The growths add up to the whole change of the slope:
 $$ \text{error} \approx \frac{\Delta x^2}{12}\,\bigl(f'(b) - f'(a)\bigr). $$ {#eq:are-rule-error}
 Here $f'$ is the slope of the curve.
+:::
+
+::: figure fig:are-strip-error {fig=f1-05-strip-error width=1}
+A strip under the bend $c\,x^2$. The red part is too much. With one strip it is 1/6 of the rectangle around the strip, and with two strips it is 1/24.
 :::
 
 Test it with the gas and two strips. The slope of $nRT/V$ is $-nRT/V^2$. In joules per litre and per litre, this is −24.79 at 10 L and −6.20 at 20 L. The slope grows by 18.59. Times $5^2/12$ this gives 38.7 J, and we found 37.6 J.

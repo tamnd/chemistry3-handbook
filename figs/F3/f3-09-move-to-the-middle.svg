@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.27pt" height="149.94pt" viewBox="0 0 369.27 149.94">
 <!-- figure f3-09-move-to-the-middle from figs/F3/f3-09-move-to-the-middle.py, function move_to_the_middle; fig:fit-move-to-the-middle -->
-<metadata id="m3-figure">{"name": "f3-09-move-to-the-middle", "source": "figs/F3/f3-09-move-to-the-middle.py", "function": "move_to_the_middle", "labels": ["fig:fit-move-to-the-middle"], "sha256": "db77c777a729b53169541b09be695cb21fe9e0f783adc976dca645c4cc63aa25", "kind": "graph", "alt": "Five points and a dashed line, two times. Left the axes meet at zero, and the line meets the vertical axis below zero, far from the points. Right the vertical axis stands at 91.8 milligrams, in the middle of the points, and the line meets it at the height 125.2 seconds. The horizontal axis there counts from minus 60 to 80."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-move-to-the-middle", "source": "figs/F3/f3-09-move-to-the-middle.py", "function": "move_to_the_middle", "labels": ["fig:fit-move-to-the-middle"], "sha256": "ca362e633a7bb7f75670e298495128e6379100e4467ead9733ede9ec9af74fa7", "kind": "graph", "alt": "Five points and a dashed line, two times. Left the axes meet at zero, and the line meets the vertical axis below zero, far from the points. Right the vertical axis stands at 91.8 milligrams, in the middle of the points, and the line meets it at the height 125.2 seconds. The horizontal axis there counts from minus 60 to 80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
