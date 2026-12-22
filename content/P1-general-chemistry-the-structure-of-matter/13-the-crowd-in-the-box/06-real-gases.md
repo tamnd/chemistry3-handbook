@@ -28,6 +28,14 @@ Not to scale: these balls are far too close for a gas. (a) A ball with a size ke
 
 Now you can read the two curves. In carbon dioxide at 300 K the pull wins. In nitrogen the two nearly cancel up to 100 bar. Under a higher pressure the molecules come so close that the size counts more and more, and in the end it wins in each gas.
 
+::: simulation sim:gas-box-of-balls (Size without pull) {sim=gas-box}
+The program lets balls fly in a box and counts their hits on the walls. They have a size, but they do not pull each other. It tries seven boxes, from 6 nm to 48 nm, and writes the pressure next to the pressure of the law.
+
+- Make the balls large with `-radius 0.5 -ps 2000`. Guess first: in which box is the law worst, and is the pressure too high or too low?
+- Make the balls lighter with `-mass 4`. Which of the three stays the same: the hits in a nanosecond, the push of one hit, or the pressure?
+- Look for a radius that brings the pressure well below the law. You will not find one. What do these balls lack that carbon dioxide has?
+:::
+
 ## One equation with two repairs
 
 In 1873 a school teacher in The Hague, Johannes Diderik van der Waals, put both repairs into the law, and he became a doctor with it [@nobel1910].
