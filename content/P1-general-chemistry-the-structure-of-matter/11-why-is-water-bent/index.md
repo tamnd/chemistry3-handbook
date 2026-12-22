@@ -18,7 +18,7 @@ So a good part of your world hangs on one angle. Where does it come from? You ha
 
 After this chapter you can:
 
-- foretell the shape of a molecule from its Lewis structure, with the angles to within a few degrees in most cases;
+- predict the shape of a molecule from its Lewis structure, with the angles to within a few degrees in most cases;
 - say on which side of the ideal value a real angle lies, and give the reason;
 - add the arrows of the bonds, and decide if a molecule has a positive and a negative side;
 - do all this for forty molecules, keep your own score, and name the molecules for which the method fails.

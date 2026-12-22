@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.3pt" height="108.38pt" viewBox="0 0 367.3 108.38">
 <!-- figure p1-11-points-on-a-sphere from figs/P1/p1-11-points-on-a-sphere.py, function points_on_a_sphere; fig:sha-points-on-a-sphere -->
-<metadata id="m3-figure">{"name": "p1-11-points-on-a-sphere", "source": "figs/P1/p1-11-points-on-a-sphere.py", "function": "points_on_a_sphere", "labels": ["fig:sha-points-on-a-sphere"], "sha256": "e5b5ac8cefeb73371ce6b8c6e7606c0550e524e04d9ad4579b9044ff106f263f", "kind": "molecule-3d", "alt": "A ball with four points, four times. At the start all four are close together on the front. After two and after six steps they are further apart. At the end they are the corners of a tetrahedron. The push of all pairs falls to 3.674."}</metadata>
+<metadata id="m3-figure">{"name": "p1-11-points-on-a-sphere", "source": "figs/P1/p1-11-points-on-a-sphere.py", "function": "points_on_a_sphere", "labels": ["fig:sha-points-on-a-sphere"], "sha256": "52f4cb0f2e4c819d4116c7c5528950dcbcd201ee2a35f397acd6ab05fade7548", "kind": "molecule-3d", "alt": "A ball with four points, four times. At the start all four are close together on the front. After two and after six steps they are further apart. At the end they are the corners of a tetrahedron. The push of all pairs falls to 3.674."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

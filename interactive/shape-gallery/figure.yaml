@@ -1,0 +1,98 @@
+# P1, chapter 11. Choose the groups round an atom and how many of them are lone pairs, and turn the shape. The still picture
+# with all 13 shapes is figs/P1/p1-11-shape-gallery.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Groups round the atom", vi: "Số nhóm quanh nguyên tử"}
+    min: 2
+    max: 6
+    step: 1
+    start: 4
+  - key: lone
+    label: {en: "Lone pairs among them", vi: "Trong đó số cặp electron tự do"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: atoms
+    label: {en: "Atoms X", vi: "Số nguyên tử X"}
+    unit: ""
+    digits: 0
+  - key: angle
+    label: {en: "Smallest angle between bonds, equal groups", vi: "Góc nhỏ nhất giữa các liên kết, các nhóm như nhau"}
+    unit: "°"
+    digits: 1
+say:
+  none:
+    en: "This leaves fewer than two atoms, so there is no angle and no shape to name. Take fewer lone pairs."
+    vi: "Còn chưa tới hai nguyên tử, nên không có góc và không có hình để gọi tên. Hãy bớt cặp electron tự do."
+  linear:
+    en: "Linear, as carbon dioxide."
+    vi: "Thẳng, như carbon dioxide."
+  triangle:
+    en: "Trigonal planar: a flat triangle, as boron trifluoride."
+    vi: "Tam giác phẳng, như boron trifluoride."
+  bent3:
+    en: "Bent, near 120°, as sulfur dioxide. The lone pair does not count in the name."
+    vi: "Gấp khúc, gần 120°, như sulfur dioxide. Tên hình không tính cặp electron tự do."
+  tetrahedron:
+    en: "A tetrahedron, as methane."
+    vi: "Tứ diện, như methane."
+  pyramid3:
+    en: "A low pyramid with three sides, as ammonia. The real angle is a little smaller than the one here."
+    vi: "Hình tháp thấp đáy tam giác, như ammonia. Góc thật nhỏ hơn góc ở đây một chút."
+  bent4:
+    en: "Bent, as water. Turn it until you see both lone pairs at the back."
+    vi: "Gấp khúc, như nước. Hãy xoay để thấy cả hai cặp electron tự do ở phía sau."
+  bipyramid:
+    en: "A trigonal bipyramid, as phosphorus pentafluoride."
+    vi: "Lưỡng tháp tam giác, như phosphorus pentafluoride."
+  seesaw:
+    en: "A seesaw, as sulfur tetrafluoride. The lone pair sits on the triangle."
+    vi: "Hình bập bênh, như sulfur tetrafluoride. Cặp electron tự do nằm trên tam giác."
+  tee:
+    en: "The letter T, as chlorine trifluoride."
+    vi: "Hình chữ T, như chlorine trifluoride."
+  line5:
+    en: "Linear again, as xenon difluoride. Three lone pairs lie round the middle."
+    vi: "Lại thẳng, như xenon difluoride. Ba cặp electron tự do nằm quanh giữa."
+  octahedron:
+    en: "An octahedron, as sulfur hexafluoride."
+    vi: "Bát diện, như sulfur hexafluoride."
+  pyramid4:
+    en: "A pyramid on a square, as bromine pentafluoride."
+    vi: "Hình tháp đáy vuông, như bromine pentafluoride."
+  square:
+    en: "A flat square, as xenon tetrafluoride. The two lone pairs are across from each other."
+    vi: "Hình vuông phẳng, như xenon tetrafluoride. Hai cặp electron tự do ở hai phía đối nhau."
+# By hand: the angles are 180, 120, 109.471 (its cosine is -1/3) and 90 degrees.
+checks:
+  - in: {n: 2, lone: 0}
+    out: {atoms: 2, angle: 180.0, say: linear}
+  - in: {n: 3, lone: 1}
+    out: {atoms: 2, angle: 120.0, say: bent3}
+  - in: {n: 4, lone: 1}
+    out: {atoms: 3, angle: 109.47122063449069, say: pyramid3}
+  - in: {n: 4, lone: 2}
+    out: {atoms: 2, angle: 109.47122063449069, say: bent4}
+  - in: {n: 5, lone: 1}
+    out: {atoms: 4, angle: 90.0, say: seesaw}
+  - in: {n: 5, lone: 3}
+    out: {atoms: 2, angle: 180.0, say: line5}
+  - in: {n: 6, lone: 2}
+    out: {atoms: 4, angle: 90.0, say: square}
+  - in: {n: 3, lone: 2}
+    out: {atoms: 1, angle: 0.0, say: none}
