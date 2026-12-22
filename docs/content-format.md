@@ -42,6 +42,7 @@ chemistry3-handbook/            content only; the tooling is in chemistry3-agent
   EDITION                     the pins: chemistry3-lean, Mathlib, Physlib, Lean, chb, Python, Math 3.0
   lean/book.json              the copy of book.json at the pinned commit of chemistry3-lean
   docs/                       the docs for writers and the plan
+  changes/                    one small file of change notes for each pull request (changes/README.md)
   tools/                      small scripts for the data of this repository
   scripts/ci.sh               the checks, with the pinned chb
 ```

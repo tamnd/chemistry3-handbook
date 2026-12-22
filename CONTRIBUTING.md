@@ -62,12 +62,13 @@ Each concept has one home: the section that defines it, with the term in bold. O
 1. Open an issue first for a new chapter that needs discussion, for a doubt about the chemistry, or for a question about safety. A doubt (a sign, an assumption, a value that differs between sources) gets an issue with the label `doubt` on the day you find it.
 2. Make a branch from `main`, named `<kind>/<code>-<slug>`, as `chapter/P2-how-fast` or `fix/P2-enthalpy-sign`.
 3. Write one chapter for each pull request, in English and in Vietnamese. When a chapter has Lean boxes, its Lean part goes into a pull request of tamnd/chemistry3-lean with the same chapter in its title. The Lean pull request merges first, and the handbook pull request moves the pin in `EDITION`.
-4. Run the checks (below) and fill in the pull request template: the changes, the checks with the host and the commit, the measures and the doubts.
-5. Give the pull request a short, plain title, as "P2 Chapter 6: How Fast?", the labels that fit (`kind/...`, `vol/...`, `shelf/...`, `lang/vi`) and the milestone of the volume.
-6. A second reader reviews the chapter against the checklist of `docs/quality.md`, and does at least one of its labs.
-7. The pull request is merged with a squash merge, and the branch is deleted.
+4. Add a change note, a small file `changes/<number or branch>.md` with one line for each change ([changes/README.md](changes/README.md)). Do not edit `CHANGELOG.md`.
+5. Run the checks (below) and fill in the pull request template: the changes, the checks with the host and the commit, the measures and the doubts.
+6. Give the pull request a short, plain title, as "P2 Chapter 6: How Fast?", the labels that fit (`kind/...`, `vol/...`, `shelf/...`, `lang/vi`) and the milestone of the volume.
+7. A second reader reviews the chapter against the checklist of `docs/quality.md`, and does at least one of its labs.
+8. The pull request is merged with a squash merge, and the branch is deleted.
 
-A pull request that changes a released label, a concept home, a quantity symbol or a volume code says "Breaking:" in its body and adds a line to `CHANGELOG.md`.
+A pull request that changes a released label, a concept home, a quantity symbol or a volume code says "Breaking:" in its body and in its change note.
 
 ## The checks
 
@@ -78,7 +79,7 @@ chb check
 chb build --all --draft
 ```
 
-`chb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `chb` at the tag in `EDITION` with `uv`, checks the roadmap and `roadmap.yaml`, checks that no em or en dash slipped in, runs gofmt, go vet and go test on the Go modules `sims/` (the simulations) and `examples/` (the code of the worked examples), with Go from `sims/go.mod`, and runs `chb check`; add `--build` for the draft build. To test against a local checkout of chemistry3-agent, run `CHB_SRC=../chemistry3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
+`chb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `chb` at the tag in `EDITION` with `uv`, checks the roadmap and `roadmap.yaml`, reads the change notes, checks that no em or en dash slipped in, runs gofmt, go vet and go test on the Go modules `sims/` (the simulations) and `examples/` (the code of the worked examples), with Go from `sims/go.mod`, and runs `chb check`; add `--build` for the draft build. To test against a local checkout of chemistry3-agent, run `CHB_SRC=../chemistry3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
 
 You do not need Lean to check the handbook: `chb check` reads the copy of the Lean export in `lean/book.json`.
 
