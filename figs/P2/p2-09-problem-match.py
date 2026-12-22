@@ -16,7 +16,7 @@ assert [[round(titrate(v, ks), 2) for v in (0, 12.5, 25, 37.5)] for _, ks, _ in 
         alt="Left, three titration curves without names, each 25 mL of 0.10 mol/L with sodium hydroxide of the same strength. "
             "Curve 1 starts at 5.1, is flat near 9.2 and has hardly a jump. Curve 2 starts at 2.9, is flat near 4.8 and "
             "jumps at 25 mL. Curve 3 starts at 1.0, stays low and jumps at 25 mL by the most. Right, three boxes with six "
-            "acid particles left. X: 6 molecules HA and 6 ions A-. Y: 6 oxonium ions and 6 ions that take no part. Z: 6 "
+            "acid particles left. X: 6 molecules HA and 6 ions A-. Y: 6 oxonium ions and 12 chloride ions. Z: 6 "
             "ions HB+ and 6 molecules B.")
 def problem_match(panels):
     c, d = panels
@@ -31,9 +31,11 @@ def problem_match(panels):
         y = 3.3 * (2 - j)
         d.path([(0, y), (6.6, y), (6.6, y + 2.7), (0, y + 2.7)], closed=True, width=0.8)
         d.text((-0.25, y + 1.35), name, pos="left", gap=2)
-        for n in range(12):
-            at = (0.6 + 1.08 * (n % 6), y + 0.75 + 1.2 * (n // 6))
-            kind = kinds[(n + n // 6) % 2]
+        rows = 3 if name == "Y" else 2                 # 6 H3O+ are left, and all of the 12 Cl- are still there
+        drawn = [kinds[(n + n // 6) % rows != 0] for n in range(6 * rows)]
+        assert [drawn.count(k) for k in kinds] == [6, 6 * rows - 6], drawn
+        for n, kind in enumerate(drawn):
+            at = (0.6 + 1.08 * (n % 6), y + (0.75 + 1.2 * (n // 6) if rows == 2 else 0.47 + 0.88 * (n // 6)))
             if kind in ("HA", "A-"):
                 partner(d, at, kind, r=0.36)
             else:

@@ -102,7 +102,7 @@ A concentration of the acid in its own 50 mL cannot be taken from a concentratio
 ::: solution exr:buf-naoh-phosphate
 The ratio must be $10^{7.40 - 7.21} = 1.55$. Of 2.55 parts 1.55 are base, so \qty{0.0608}{mol} of the \qty{0.100}{mol} must become $\ce{HPO4^2-}$. Each needs one $\ce{OH-}$, and $0.0608 \times 40.00 = \qty{2.43}{g}$.
 
-The solution is crowded with ions, and one of them has two charges. In @fig:buf-ratio-fails (b) such mixtures lie up to half a step below the line. So you add a little less than the sum says, measure, and go on in small portions.
+The solution is crowded with ions, and one of them has two charges. In @fig:buf-ratio-fails (b) such mixtures lie up to 0.56 below the line. So the pH in the real glass is lower than 7.40, and 2.43 g is too little. The laboratory puts in what the sum says, measures, and goes on in small portions. How much is it in the end? The line of @sec:a-buffer-for-blood, which counts the crowd, gives pH 6.9 for 2.43 g, and about 3.3 g for pH 7.40.
 :::
 
 ## Two ideas at once
@@ -175,7 +175,7 @@ pH 8.51 and 6.81. It takes 40 L of rain on limestone and 0.8 L on granite. The g
 
 ::: solution exr:buf-lakes
 1. $6.37 + \log_{10}(2.0/0.0145) = 8.51$, and $6.37 + \log_{10}(0.040/0.0145) = 6.81$.
-2. The rain has $10^{-4.3} = 5.0\times10^{-5}$ mol/L of $\ce{H3O+}$, or \qty{0.050}{mmol/L}. So $2.0/0.050 = 40$ L, and $0.040/0.050 = 0.8$ L.
+2. The rain has $10^{-4.3} = 5.0\times10^{-5}$ mol/L of $\ce{H3O+}$, or \qty{0.050}{mmol/L}. So $2.0/0.050 = 40$ L, and $0.040/0.050 = 0.8$ L. For the first lake 40 L is a lower limit. The rain also dissolves some of the limestone around it, and this brings new $\ce{HCO3-}$.
 3. At \qty{0.040}{mmol/L} the acid has used up the $\ce{HCO3-}$. The curve is steepest there. After that the acid stays free, and the lake follows the rain down.
 4. The concentration of $\ce{HCO3-}$. The two lakes are 1.7 steps apart in pH, but fifty times apart in the acid that they can take. By @eq:buf-open the capacities are 4.6 and \qty{0.092}{mmol/L}. The granite lake reads 6.5 when half of its stock is gone, so a pH that still looks fine is a late warning.
 :::
@@ -209,7 +209,7 @@ One pair with the total $c$ gives $\beta = \ln 10\; c\, \dfrac{r}{(1+r)^2}$, if 
 ::: solution exr:buf-wide
 1. From 2.96 to 9.25 the gaps are 1.42, 1.30, 1.53 and 2.04. The widest is between 7.21 and 9.25, so the guess is its middle, 8.23.
 2. Both neighbours are 1.02 steps away. Phosphate has $r = 10^{1.02} = 10.5$, ammonium has $r = 1/10.5$, and both give the same: $2.303 \times 10 \times 10.5/11.5^2 = \qty{1.83}{mmol/L}$. The last proton of citric acid adds 0.06. All together it is \qty{3.7}{mmol/L}. @fig:buf-solution-wide-buffer shows the whole range.
-3. Count the protons that each molecule has lost, on the average. At pH 3 citric acid has lost 0.55 and phosphoric acid 0.88, and ammonium none. At pH 9 it is 3.00, 1.98 and 0.36. The differences are 2.45, 1.11 and 0.36, together 3.91 for each set of three. With \qty{10}{mmol} of each this makes \qty{39.1}{mmol}. The free $\ce{H3O+}$ at pH 3 takes 1.0 more, so \qty{40.1}{mmol}. Over six steps the mean is \qty{6.7}{mmol/L}.
+3. Count the protons that each molecule has lost, on the average. At pH 3 citric acid has lost 0.55 and phosphoric acid 0.88, and ammonium none. At pH 9 it is 3.00, 1.98 and 0.36. The differences are 2.445, 1.108 and 0.360, together 3.91 for each set of three. With \qty{10}{mmol} of each this makes \qty{39.1}{mmol}. The free $\ce{H3O+}$ at pH 3 takes 1.0 more, so \qty{40.1}{mmol}. Over six steps the mean is \qty{6.7}{mmol/L}.
 
 ::: figure fig:buf-solution-wide-buffer {fig=p2-09-solution-wide-buffer width=1}
 For @exr:buf-wide. The capacity of the bottle from pH 3 to 9, one acid after the other added. The dot is the weakest point. Computed.

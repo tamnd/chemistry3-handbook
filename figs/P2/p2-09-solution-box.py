@@ -26,6 +26,7 @@ def solution_box(c):
             at = (x0 + 5.0 * (m % cols + 0.5) / cols, 3.9 * (m // cols + 0.5) / 3)
             if kinds[i] == "OH-":
                 c.circle(at, 0.26, n=36, fill="#2F5D9B", color="ink", width=0.7)
+                c.segment((at[0] - 0.13, at[1]), (at[0] + 0.13, at[1]), width=1.3, color="#FFFFFF")
             else:
                 partner(c, at, kinds[i], r=0.36)
     c.view(-0.2, 17.6, -0.2, 4.8)

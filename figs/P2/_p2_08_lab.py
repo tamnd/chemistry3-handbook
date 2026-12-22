@@ -9,6 +9,8 @@ import random
 
 from _p2_08 import CABBAGE, KA, KW, root
 
+from chb.figlib import FILL, glass, tint
+
 CITRIC = (10 ** -2.96, 10 ** -4.38, 10 ** -5.68)       # iupac2026, at 20 °C in 0.1 mol/L of salt
 CARBONIC = (10 ** -6.37, 10 ** -10.33)                 # from wagman1968, as in Section 6
 C = 2.5 / 192.12 / 0.050                               # the stocks in mol/L: 2.5 g of each powder in 50 mL of water
@@ -87,3 +89,69 @@ _rnd = random.Random(8)
 HUES = [round(model_hue(p) + _rnd.gauss(0, 4)) for _, p in CUPS]          # degrees, with a scatter of 4
 PAPER = [round(2 * (p + _rnd.gauss(0, 0.25))) / 2 for _, p in CUPS]       # read to half a step
 HUE_X = round(model_hue(UNKNOWN) + _rnd.gauss(0, 4))
+
+
+# ------------------------------------------------------------ the things on the table, in cm
+WATER, CLOUD = "#2F6DB5", "#6B7280"
+CUP = [(0, 0), (1.75, 0), (2.3, 6.0)]                  # a small clear cup, about 75 mL
+
+
+def vessel(c, x, y, outline, liquid=0.0, colour=WATER, strong=False):
+    """An open glass with the outline [(radius, height), ...] in cm and its liquid in mL, on the floor y."""
+    ring = [(x - r, y + z) for r, z in reversed(outline)] + [(x + r, y + z) for r, z in outline]
+    c.path(ring, closed=True, color=None, fill="white", layer=FILL)
+    if liquid and strong:                              # the true colour of the juice, not a tint
+        top = glass.level(outline, liquid)
+        (r0, _), (r1, h) = outline[1], outline[2]
+        r = r0 + (r1 - r0) * top / h
+        c.path([(x - r0, y), (x + r0, y), (x + r, y + top), (x - r, y + top)], closed=True, color=None, fill=colour)
+    elif liquid:
+        glass.pour(c, outline, (x, y), glass.level(outline, liquid), colour)
+    c.path(ring, width=0.9)
+
+
+def names(c, x, y, *lines):
+    for i, line in enumerate(lines):
+        c.text((x, y - 1.5 - 1.8 * i), line, pos="center")
+
+
+def syringe(c, x, y, r, length, name):
+    """A syringe with no needle that lies on the table, its tip on the left, with its letter."""
+    c.path([(x - 1.3, y - 0.22), (x, y - 0.22), (x, y + 0.22), (x - 1.3, y + 0.22)], closed=True, width=0.7, fill="white")
+    c.path([(x, y - r), (x + length, y - r), (x + length, y + r), (x, y + r)], closed=True, width=0.8, fill="white")
+    c.path([(x + 0.9, y - 0.8 * r), (x + 0.9, y + 0.8 * r)], width=2.4, color="muted")
+    c.path([(x + 0.9, y), (x + length + 2.4, y)], width=1.3, color="muted")
+    c.segment((x + length, y - r - 0.3), (x + length, y + r + 0.3), width=1.2)
+    c.segment((x + length + 2.4, y - r), (x + length + 2.4, y + r), width=1.6)
+    c.text((x - 1.4, y), name, pos="left", gap=2)
+
+
+def glasses_and_gloves(c, x0, y):
+    """Safety glasses above a pair of gloves, both open to the reader."""
+    for x in (x0 - 2.5, x0 + 2.5):
+        c.rounded_rect(x - 2.2, y + 7.2, x + 2.2, y + 10.4, 1.1, width=1.0, fill=tint(WATER, 0.9))
+    c.segment((x0 - 0.3, y + 9.2), (x0 + 0.3, y + 9.2), width=1.2)
+    for a, b in ((x0 - 4.7, x0 - 5.5), (x0 + 4.7, x0 + 5.5)):
+        c.segment((a, y + 9.4), (b, y + 9.0), width=1.2)
+    for x in (x0 - 2.5, x0 + 2.5):
+        s = 1 if x < x0 else -1
+        hand = [(-1.3, 0), (1.3, 0), (1.3, 2.2), (2.3, 3.4), (1.9, 3.9), (1.3, 3.5)]
+        for i in range(4):                             # the four fingers from the thumb to the other side
+            hand += [(1.3 - 0.65 * i, 5.6 + (0.3, 0.7, 0.5, 0)[i]), (0.75 - 0.65 * i, 5.6 + (0.3, 0.7, 0.5, 0)[i]),
+                     (0.7 - 0.65 * i, 3.9)]
+        c.path([(x + s * u, y + v) for u, v in hand], closed=True, width=0.7, fill=tint(WATER, 0.72))
+
+
+def scale(c, x, y):
+    """A kitchen scale. Its plate is 2.1 cm above the table."""
+    c.path([(x - 4.6, y), (x + 4.6, y), (x + 4.0, y + 1.6), (x - 4.0, y + 1.6)], closed=True, width=0.9, fill=tint(CLOUD, 0.7))
+    c.path([(x - 5.0, y + 1.6), (x + 5.0, y + 1.6), (x + 5.0, y + 2.1), (x - 5.0, y + 2.1)], closed=True, width=0.9,
+           fill="white")
+
+
+def strips(c, x0, y, values):
+    """Strips of pH paper that stand in a row, with the colour of the juice at each pH."""
+    for i, q in enumerate(values):
+        x = x0 + 1.7 * i
+        c.path([(x, y), (x + 0.7, y), (x + 0.7, y + 6), (x, y + 6)], closed=True, width=0.6, fill="white")
+        c.path([(x, y), (x + 0.7, y), (x + 0.7, y + 1.4), (x, y + 1.4)], closed=True, width=0.6, fill=shade(q))

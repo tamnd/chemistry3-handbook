@@ -8,7 +8,7 @@ title: Notes
 The equation of @sec:ratio-sets-ph carries two names. Lawrence Henderson wrote in 1908 on "the relationship between the strength of acids and their capacity to preserve neutrality", in a journal of physiology [@henderson1908]. The capacity as a number comes from physiology too. Donald Van Slyke gave a paper of 46 pages to "the measurement of buffer values" in 1922 [@vanslyke1922]. Of both papers we saw only the entry in a catalogue. For the second name, Hasselbalch, we found no source that we could open.
 :::
 
-It is no accident that both wrote for people who study the body. Nobody needed a word for "resists a change of pH" as long as chemists worked with strong acids in clean flasks. Blood asked the question.
+Both wrote for people who study the body. In @sec:blood you saw what they had to explain.
 
 ## One open question
 
@@ -20,7 +20,11 @@ In Chapter 10 a stone meets the hydrogencarbonate of this chapter, and in Chapte
 
 ## Other books
 
-For a second voice take *Chemical Principles* by Atkins, Jones and Laverman [@atkins2016], and look for buffer and for titration in its index. For numbers go to the dataset of IUPAC [@iupac2026]. If you have to mix a real buffer, read Tables 11 and 12 of Bates and Acree [@bates1943]: they give recipes in grams and the pH that was measured, from 0 to 60 °C.
+For a second voice take *Chemical Principles* by Atkins, Jones and Laverman [@atkins2016], and look for buffer and for titration in its index. For numbers go to the dataset of IUPAC [@iupac2026]. If you have to mix a real buffer, read page 153 of Bates and Acree [@bates1943]. It has a recipe in grams for a buffer with a pH near 7, and Table 11 there gives its pH from 0 to 60 °C.
+
+## One thing to show
+
+Make two cups with violet juice in front of a friend, one with tap water and one with 12 mL of the mixture M. All of it is in the home lab of @sec:the-duel, and its safety box holds for you and for your friend: you both wear safety glasses and gloves, an adult is there, and nothing on the table is for drinking or eating. Let the friend guess which cup turns pink first, and let ten drops of vinegar fall into each. Then ask what sits in the second cup. Do not answer at once. Afterwards both cups go into the sink with running water.
 
 ## Talk about it
 
