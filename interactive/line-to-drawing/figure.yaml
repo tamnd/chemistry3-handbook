@@ -1,0 +1,67 @@
+# F4, chapter 12. The reader reads a line sign by sign and sees the drawing grow. The still picture is
+# figs/F4/f4-12-caffeine-walk.py: the whole walk through caffeine with its two cuts.
+inputs:
+  - key: line
+    label: {en: "Line (1 acetic acid, 2 limonene, 3 caffeine)", vi: "Dòng (1 acetic acid, 2 limonene, 3 caffeine)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: read
+    label: {en: "Signs that you have read", vi: "Số ký hiệu bạn đã đọc"}
+    min: 1
+    max: 28
+    step: 1
+    start: 4
+readout:
+  - key: atoms
+    label: {en: "Atoms so far", vi: "Số nguyên tử đến đây"}
+    digits: 0
+  - key: cuts
+    label: {en: "Cuts still open", vi: "Số vết cắt còn mở"}
+    digits: 0
+  - key: trips
+    label: {en: "Side trips still open", vi: "Số nhánh rẽ còn mở"}
+    digits: 0
+say:
+  first:
+    en: "The walk begins at this atom."
+    vi: "Cuộc đi bộ bắt đầu từ nguyên tử này."
+  atom:
+    en: "A letter: a new atom, bonded to the one where you stood."
+    vi: "Một chữ cái: một nguyên tử mới, liên kết với nguyên tử bạn vừa đứng."
+  bond:
+    en: "The bond to the next atom will be double."
+    vi: "Liên kết với nguyên tử tiếp theo sẽ là liên kết đôi."
+  open:
+    en: "A digit for the first time: one end of a cut. Remember this atom."
+    vi: "Một chữ số xuất hiện lần đầu: một đầu của vết cắt. Hãy nhớ nguyên tử này."
+  close:
+    en: "The same digit again: bond this atom to the one that had it before. A ring is closed."
+    vi: "Chữ số đó xuất hiện lại: nối nguyên tử này với nguyên tử đã mang nó trước đó. Một vòng được khép lại."
+  leave:
+    en: "A side trip begins. Remember the atom where you leave the road."
+    vi: "Một nhánh rẽ bắt đầu. Hãy nhớ nguyên tử nơi bạn rời đường chính."
+  back:
+    en: "The side trip ends. Go back to the atom where it began."
+    vi: "Nhánh rẽ kết thúc. Hãy quay lại nguyên tử nơi nó bắt đầu."
+  done:
+    en: "The line is at its end, and nothing is open. Now fill up with hydrogens. How many go on each atom?"
+    vi: "Đã hết dòng, và không còn gì mở. Bây giờ hãy điền thêm hydro. Mỗi nguyên tử nhận bao nhiêu?"
+# By hand. CC(=O)O: after CC( two atoms and one side trip. CC1=CCC(CC1)C(=C)C: the first 1 stands third, the second eleventh, after
+# seven atoms and inside a side trip. CN1C=NC2=C1C(=O)N(C(=O)N2C)C: after CN1C=NC2 five atoms and two open cuts.
+checks:
+  - in: {line: 1, read: 1}
+    out: {atoms: 1, cuts: 0, trips: 0, say: first}
+  - in: {line: 1, read: 3}
+    out: {atoms: 2, cuts: 0, trips: 1, say: leave}
+  - in: {line: 1, read: 28}
+    out: {atoms: 4, cuts: 0, trips: 0, say: done}
+  - in: {line: 2, read: 3}
+    out: {atoms: 2, cuts: 1, trips: 0, say: open}
+  - in: {line: 2, read: 11}
+    out: {atoms: 7, cuts: 0, trips: 1, say: close}
+  - in: {line: 3, read: 8}
+    out: {atoms: 5, cuts: 2, trips: 0, say: open}
+  - in: {line: 3, read: 28}
+    out: {atoms: 14, cuts: 0, trips: 0, say: done}

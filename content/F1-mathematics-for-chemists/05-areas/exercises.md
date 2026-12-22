@@ -30,8 +30,10 @@ One block of metal is warmed from 100 K to 200 K by a heater that gives 5.0 W al
 For @exr:are-which-area. (a) The heat capacity against the temperature. (b) The power of the heater. (c) The temperature. All three belong to the same run, with made-up numbers.
 :::
 
-::: exercise exr:are-steps-current {level=1 kind=computation}
+::: exercise exr:are-steps-current {level=1 kind=computation views=true}
 @fig:are-prob-steps-current shows the current of a rechargeable cell during 50 minutes. Below the axis the cell is charged. How much charge has gone through it on balance? How much charge has moved in all, in one way or the other?
+
+The graph shows amperes. Tell the same 50 minutes once more for the electrons in the wire. How many pass a point of the wire in one second, in each of the four steps, and which way do they go? One electron has a charge of $1.602 \times 10^{-19}$ C.
 :::
 
 ::: figure fig:are-prob-steps-current {fig=f1-05-prob-steps-current width=0.85}
@@ -46,7 +48,7 @@ The left graph of @fig:are-prob-sketch-area shows a height $f$. Draw into the em
 For @exr:are-sketch-area. Left: a height that is level at first and then falls through zero. Right: room for your drawing.
 :::
 
-::: exercise exr:are-five-points {level=1 kind=data}
+::: exercise exr:are-five-points {level=1 kind=data views=true}
 A tablet fizzes in a glass, and somebody measures how fast the gas comes, once in each minute.
 
 | Time, min | 0 | 1 | 2 | 3 | 4 |
@@ -54,6 +56,8 @@ A tablet fizzes in a glass, and somebody measures how fast the gas comes, once i
 | Gas, mL/min | 12.0 | 7.3 | 4.4 | 2.7 | 1.6 |
 
 How much gas came in the four minutes? Is your number a little too large or a little too small? The readings are made up.
+
+Now go from the table to the glass. Draw the glass at the start and after 4 minutes, with the bubbles in about the right ratio. All bubbles have the same size. Where in your two drawings is the volume that you have computed?
 :::
 
 ::: exercise exr:are-unit-rate {level=1 kind=context}

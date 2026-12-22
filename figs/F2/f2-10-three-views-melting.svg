@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.46pt" viewBox="0 0 378.07 114.46">
 <!-- figure f2-10-three-views-melting from figs/F2/f2-10-three-views-melting.py, function three_views_melting; fig:mel-three-views -->
-<metadata id="m3-figure">{"name": "f2-10-three-views-melting", "source": "figs/F2/f2-10-three-views-melting.py", "function": "three_views_melting", "labels": ["fig:mel-three-views"], "sha256": "c15b44d610204ab763e3f0b1353ffa9f446d238186921bc38ea1d63aa9e84c7f", "kind": "three-views", "alt": "Three views of melting. What you see: a thin tube with powder and a tube with clear liquid, with an arrow between them. What the particles do: on the left the molecules stand in rows, on the right the same molecules are close together without order. What the symbols say: benzoic acid solid gives benzoic acid liquid at 122.4 degrees Celsius, and one mole takes 18.0 kilojoules. No bond breaks."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-three-views-melting", "source": "figs/F2/f2-10-three-views-melting.py", "function": "three_views_melting", "labels": ["fig:mel-three-views"], "sha256": "2e1afe558bb07b1986eebb81ab8ac47b31c9af0ca029679eda285034babc99cc", "kind": "three-views", "alt": "Three views of melting. What you see: a thin tube with powder and a tube with clear liquid, with an arrow between them. What the particles do: on the left the molecules stand in rows, on the right the same molecules are close together without order. What the symbols say: benzoic acid solid gives benzoic acid liquid at 122.4 degrees Celsius, and one mole takes 18.0 kilojoules. No bond breaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,4 +20,4 @@ All three are lines of the file, taken by `fetch.py`.
 
 - The file gives no uncertainty for the edges and the coordinates. We take the last digit as uncertain.
 - 0.3333 and 0.6667 stand for one third and two thirds, because the atom lies on an axis of the crystal. The check uses the thirds.
-- Each hydrogen place has the occupancy 0.5: it is filled in half of the cases. The O-H distances of the file are shorter than the true bonds, because X-rays see the electrons and not the nucleus. The abstract says so.
+- Each hydrogen place has the occupancy 0.5: it is filled in half of the cases. The abstract of the paper gives the O-H distances 0.85(2) Å in the slanting directions and 0.82(3) Å along c, both shorter than the true bonds, because X-rays see the electrons and not the nucleus. The file gives 0.846 Å for H2, which agrees, and 1.001 Å for H1, which does not agree with the abstract. The reason for the difference is not known to us. The data lab of the chapter shows it.

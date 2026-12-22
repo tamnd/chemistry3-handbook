@@ -23,7 +23,7 @@ for _mol, _t in zip(TWO, ("2.57", "-2.57"), strict=True):
         alt="The two forms of alanine as balls and sticks, mirror images of each other. Arrows go from the carbon in the middle to the "
             "nitrogen, to the carbon of COOH and to the carbon of CH3. The triple products are plus 2.57 and minus 2.57.")
 def mirror_molecules(left, right):
-    for c, mol, turn, words in ((left, TWO[0], 20, "L-alanine, +2.57"), (right, TWO[1], 20, "D-alanine, −2.57")):
+    for c, mol, turn, words in ((left, TWO[0], 20, "L-alanine, +2.57"), (right, TWO[1], 50, "D-alanine, −2.57")):
         places = np.array(ways(mol)[0])
         more = []
         for i, colour in ((2, FIRST), (3, SECOND), (0, SUM)):
@@ -32,5 +32,5 @@ def mirror_molecules(left, right):
             more.append(((z0 + z1) / 2 + 0.05, lambda u=u, v=v, way=way, colour=colour: c.arrow(
                 tuple(u + 0.27 * way), tuple(v - 0.27 * way), color=colour, width=2.6)))
         models.molecule(c, mol, turn=turn, tilt=12, scale=0.8, more=more)
-        c.view(-2.6, 2.6, -2.0, 2.0)
+        c.view(-2.6, 2.6, *((-2.0, 2.0) if c is left else (-2.15, 1.85)))
         c.caption = words

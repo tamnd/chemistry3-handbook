@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.72pt" height="110.83pt" viewBox="0 0 344.72 110.83">
 <!-- figure f1-08-ammonia-height from figs/F1/f1-08-ammonia-height.py, function ammonia_height; fig:vec-ammonia-height -->
-<metadata id="m3-figure">{"name": "f1-08-ammonia-height", "source": "figs/F1/f1-08-ammonia-height.py", "function": "ammonia_height", "labels": ["fig:vec-ammonia-height"], "sha256": "c7230400dd3d9c776e5f4ac790540b7b7ce7ae5e2f4ed8a75aca8e497633f1f5", "kind": "molecule-3d", "alt": "Left: the triangle of the three hydrogen atoms of ammonia with the arrows a and b along two of its sides, and an upright arrow a times b. Right: the nitrogen above the triangle, a bond to a hydrogen, and its shadow on the upright line, 0.382 angstrom long."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-ammonia-height", "source": "figs/F1/f1-08-ammonia-height.py", "function": "ammonia_height", "labels": ["fig:vec-ammonia-height"], "sha256": "480cd28b30a593f058c6dc105442c4ab60b0455df2f7ef8da4f3e76062e84b97", "kind": "molecule-3d", "alt": "Left: the triangle of the three hydrogen atoms of ammonia with the arrows a and b along two of its sides, and an upright arrow a times b. Right: the nitrogen above the triangle, a bond to a hydrogen, and its shadow on the upright line, 0.382 angstrom long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,14 +296,14 @@
 <use xlink:href="#glyph-0-0" x="263.544" y="81.451"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-17" x="286.17" y="65.067"/>
-<use xlink:href="#glyph-3-18" x="290.332" y="65.067"/>
-<use xlink:href="#glyph-3-19" x="292.302" y="65.067"/>
-<use xlink:href="#glyph-3-20" x="296.465" y="65.067"/>
-<use xlink:href="#glyph-3-21" x="300.628" y="65.067"/>
+<use xlink:href="#glyph-3-17" x="292.453" y="84.729"/>
+<use xlink:href="#glyph-3-18" x="296.616" y="84.729"/>
+<use xlink:href="#glyph-3-19" x="298.585" y="84.729"/>
+<use xlink:href="#glyph-3-20" x="302.748" y="84.729"/>
+<use xlink:href="#glyph-3-21" x="306.911" y="84.729"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-22" x="307.029" y="65.067"/>
+<use xlink:href="#glyph-3-22" x="313.313" y="84.729"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="230.718" y="103.226"/>

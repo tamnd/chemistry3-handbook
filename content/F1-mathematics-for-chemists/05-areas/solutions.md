@@ -76,6 +76,8 @@ In (a) the unit is J/K times K, which is J. The area is a trapezoid, 100 K wide,
 
 ::: solution exr:are-steps-current
 Turn the minutes into seconds. The steps are $0.6 \times 600 = 360$ C, $0.2 \times 1200 = 240$ C, nothing, and $-0.3 \times 600 = -180$ C. With the signs the sum is 420 C. Without them it is 780 C.
+
+An ampere is a coulomb per second. So $0.6/(1.602 \times 10^{-19}) = 3.7 \times 10^{18}$ electrons pass in each second of the first step, and $1.2 \times 10^{18}$ in the second one. In the third step none pass on balance. In the last step $1.9 \times 10^{18}$ pass in each second, and they go the other way. The balance of 420 C is $2.6 \times 10^{21}$ electrons.
 :::
 
 ::: answer exr:are-sketch-area
@@ -96,6 +98,8 @@ The answer to @exr:are-sketch-area. The height on the left is the slope of the c
 
 ::: solution exr:are-five-points
 The first and the last reading count by half: $6.0 + 7.3 + 4.4 + 2.7 + 0.8 = 21.2$, times 1 min. The readings hang like a chain, so the slanted tops lie above the curve and the sum is too large. The numbers were made with $12\,\mathrm{e}^{-t/2}$, and its area is 20.75 mL. The sum is 2 percent off.
+
+The rates are 12.0 and 1.6 mL per minute, so draw 15 bubbles for the start and 2 for the end. The 21 mL are in neither drawing. A drawing shows one moment, and the volume is what has come up in all the moments between. You would see it if you had caught the gas under a cup of water.
 :::
 
 ::: answer exr:are-unit-rate

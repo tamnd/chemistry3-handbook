@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.9pt" height="179.53pt" viewBox="0 0 328.9 179.53">
 <!-- figure f3-12-interval-elements from figs/F3/f3-12-interval-elements.py, function interval_elements; fig:awt-interval-elements -->
-<metadata id="m3-figure">{"name": "f3-12-interval-elements", "source": "figs/F3/f3-12-interval-elements.py", "function": "interval_elements", "labels": ["fig:awt-interval-elements"], "sha256": "09e5dd2eb485d195e79ee3f94b34a86dcd023a996cc7a9534074f1b59d9fce57", "kind": "periodic-table", "alt": "The periodic table. Fourteen elements are violet, and their atomic weight is an interval: hydrogen, lithium, boron, carbon, nitrogen, oxygen, magnesium, silicon, sulfur, chlorine, argon, bromine, thallium and lead. Seventy elements are pale blue, with one number. The others are white."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-interval-elements", "source": "figs/F3/f3-12-interval-elements.py", "function": "interval_elements", "labels": ["fig:awt-interval-elements"], "sha256": "99ab5ce1382a611dfb407f33d110ed93bb135c2d62e767df19024046803ed292", "kind": "periodic-table", "alt": "The periodic table. Fourteen elements are violet, and their atomic weight is an interval: hydrogen, lithium, boron, carbon, nitrogen, oxygen, magnesium, silicon, sulfur, chlorine, argon, bromine, thallium and lead. Seventy elements are pale blue, with one number. The others are white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -239,9 +239,12 @@
 <path d="M 0.62 -0.53 C 0.62 -0.28 0.84 -0.06 1.09 -0.06 C 1.36 -0.06 1.58 -0.28 1.58 -0.53 C 1.58 -0.8 1.36 -1.02 1.09 -1.02 C 0.84 -1.02 0.62 -0.8 0.62 -0.53 Z M 0.62 -3.2 C 0.62 -2.94 0.84 -2.72 1.09 -2.72 C 1.36 -2.72 1.58 -2.94 1.58 -3.2 C 1.58 -3.45 1.36 -3.67 1.09 -3.67 C 0.84 -3.67 0.62 -3.45 0.62 -3.2 Z M 0.62 -3.2 "/>
 </g>
 <g id="glyph-2-22">
-<path d="M 3.56 -0.81 C 3.52 -0.89 3.45 -0.92 3.38 -0.94 C 3.06 -0.55 2.69 -0.34 2.3 -0.34 C 1.64 -0.34 1.09 -1.02 1.09 -2.06 C 1.09 -3.03 1.53 -3.62 2.12 -3.62 C 2.64 -3.62 2.72 -3.31 2.75 -3 C 2.78 -2.77 2.91 -2.69 3.09 -2.69 C 3.28 -2.69 3.53 -2.8 3.53 -3.08 C 3.53 -3.56 3.02 -3.92 2.16 -3.92 C 1.28 -3.92 0.33 -3.12 0.33 -1.86 C 0.33 -0.7 0.97 0.09 2.09 0.09 C 2.64 0.09 3.11 -0.08 3.56 -0.81 Z M 3.56 -0.81 "/>
+<path d="M 2.98 -0.45 C 3.03 -0.48 3.11 -0.5 3.12 -0.44 C 3.14 -0.22 3.22 0.09 3.22 0.09 C 3.28 0.11 3.33 0.11 3.39 0.09 C 3.58 -0.08 3.89 -0.2 4.44 -0.27 C 4.5 -0.33 4.5 -0.45 4.44 -0.52 C 3.88 -0.55 3.8 -0.72 3.8 -1.16 L 3.8 -5.2 C 3.8 -5.8 3.83 -6.16 3.83 -6.16 C 3.83 -6.22 3.8 -6.23 3.7 -6.23 C 3.48 -6.16 2.81 -6.03 2.45 -6 C 2.44 -5.92 2.45 -5.78 2.52 -5.73 C 2.53 -5.73 2.56 -5.73 2.59 -5.73 C 2.98 -5.7 3.08 -5.7 3.08 -5 L 3.08 -3.86 C 3.08 -3.8 3.06 -3.77 3 -3.77 C 2.97 -3.77 2.59 -3.92 2.31 -3.92 C 1.72 -3.92 1.33 -3.73 0.97 -3.39 C 0.58 -3 0.34 -2.47 0.34 -1.81 C 0.34 -0.72 0.91 0.09 1.88 0.09 C 2.22 0.09 2.55 -0.09 2.98 -0.45 Z M 3.08 -1.11 C 3.08 -0.94 3.06 -0.86 2.94 -0.77 C 2.61 -0.47 2.33 -0.33 2.09 -0.33 C 1.62 -0.33 1.12 -0.86 1.12 -1.97 C 1.12 -2.62 1.25 -2.97 1.38 -3.16 C 1.66 -3.58 2.03 -3.61 2.2 -3.61 C 2.53 -3.61 2.75 -3.5 2.94 -3.28 C 3.06 -3.14 3.08 -3.08 3.08 -2.81 Z M 3.08 -1.11 "/>
 </g>
 <g id="glyph-2-23">
+<path d="M 3.56 -0.81 C 3.52 -0.89 3.45 -0.92 3.38 -0.94 C 3.06 -0.55 2.69 -0.34 2.3 -0.34 C 1.64 -0.34 1.09 -1.02 1.09 -2.06 C 1.09 -3.03 1.53 -3.62 2.12 -3.62 C 2.64 -3.62 2.72 -3.31 2.75 -3 C 2.78 -2.77 2.91 -2.69 3.09 -2.69 C 3.28 -2.69 3.53 -2.8 3.53 -3.08 C 3.53 -3.56 3.02 -3.92 2.16 -3.92 C 1.28 -3.92 0.33 -3.12 0.33 -1.86 C 0.33 -0.7 0.97 0.09 2.09 0.09 C 2.64 0.09 3.11 -0.08 3.56 -0.81 Z M 3.56 -0.81 "/>
+</g>
+<g id="glyph-2-24">
 <path d="M 3.97 -3.45 C 4.14 -3.45 4.3 -3.62 4.3 -3.8 C 4.3 -3.98 4.12 -4.12 3.89 -4.12 C 3.66 -4.12 3.22 -3.98 3 -3.67 C 2.89 -3.75 2.59 -3.92 2.06 -3.92 C 1.27 -3.92 0.53 -3.39 0.53 -2.56 C 0.53 -2.08 0.75 -1.81 1 -1.56 C 0.75 -1.34 0.61 -0.97 0.61 -0.66 C 0.61 -0.34 0.78 -0.09 1.02 0.03 C 0.53 0.31 0.28 0.72 0.28 1.11 C 0.28 1.89 1.02 2.12 1.7 2.12 C 2.91 2.12 4.22 1.55 4.22 0.58 C 4.22 0.3 4.08 0.08 3.83 -0.14 C 3.48 -0.42 2.84 -0.44 2.52 -0.44 C 2.36 -0.44 2.14 -0.42 1.92 -0.39 C 1.78 -0.39 1.7 -0.38 1.66 -0.38 C 1.39 -0.38 1.08 -0.5 1.08 -0.89 C 1.08 -1.06 1.14 -1.25 1.25 -1.41 C 1.45 -1.28 1.7 -1.22 2.06 -1.22 C 2.84 -1.22 3.56 -1.7 3.56 -2.58 C 3.56 -3 3.44 -3.25 3.19 -3.52 C 3.25 -3.61 3.42 -3.73 3.55 -3.73 C 3.61 -3.73 3.67 -3.7 3.72 -3.62 C 3.75 -3.55 3.88 -3.45 3.97 -3.45 Z M 1.19 0.09 C 1.28 0.11 1.42 0.14 1.53 0.14 C 1.81 0.14 2.06 0.11 2.19 0.11 C 2.64 0.11 3.02 0.11 3.27 0.27 C 3.62 0.45 3.73 0.58 3.73 0.81 C 3.73 1.45 2.78 1.8 1.97 1.8 C 1.66 1.8 0.91 1.53 0.91 0.92 C 0.91 0.62 0.92 0.41 1.19 0.09 Z M 2.84 -2.5 C 2.84 -1.66 2.44 -1.5 2.09 -1.5 C 1.34 -1.5 1.27 -2.12 1.27 -2.7 C 1.27 -3.33 1.5 -3.64 1.98 -3.64 C 2.55 -3.64 2.84 -3.23 2.84 -2.5 Z M 2.84 -2.5 "/>
 </g>
 </g>
@@ -996,21 +999,33 @@
 <use xlink:href="#glyph-2-14" x="90.999" y="43.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="97.742" y="43.394"/>
-<use xlink:href="#glyph-2-3" x="101.829" y="43.394"/>
-<use xlink:href="#glyph-2-14" x="104.655" y="43.394"/>
-<use xlink:href="#glyph-2-11" x="109.163" y="43.394"/>
-<use xlink:href="#glyph-2-2" x="116.228" y="43.394"/>
-<use xlink:href="#glyph-2-22" x="118.651" y="43.394"/>
+<use xlink:href="#glyph-2-12" x="97.742" y="43.394"/>
+<use xlink:href="#glyph-2-3" x="101.23" y="43.394"/>
+<use xlink:href="#glyph-2-0" x="104.056" y="43.394"/>
+<use xlink:href="#glyph-2-1" x="108.143" y="43.394"/>
+<use xlink:href="#glyph-2-22" x="112.99" y="43.394"/>
+<use xlink:href="#glyph-2-0" x="117.515" y="43.394"/>
+<use xlink:href="#glyph-2-5" x="121.602" y="43.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-19" x="124.714" y="43.394"/>
+<use xlink:href="#glyph-2-22" x="124.866" y="43.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="131.332" y="43.394"/>
-<use xlink:href="#glyph-2-2" x="135.33" y="43.394"/>
-<use xlink:href="#glyph-2-23" x="137.753" y="43.394"/>
-<use xlink:href="#glyph-2-20" x="142.225" y="43.394"/>
-<use xlink:href="#glyph-2-3" x="147.036" y="43.394"/>
+<use xlink:href="#glyph-2-0" x="131.618" y="43.394"/>
+<use xlink:href="#glyph-2-3" x="135.705" y="43.394"/>
+<use xlink:href="#glyph-2-14" x="138.531" y="43.394"/>
+<use xlink:href="#glyph-2-11" x="143.039" y="43.394"/>
+<use xlink:href="#glyph-2-2" x="150.103" y="43.394"/>
+<use xlink:href="#glyph-2-23" x="152.527" y="43.394"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-19" x="158.59" y="43.394"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-4" x="165.208" y="43.394"/>
+<use xlink:href="#glyph-2-2" x="169.206" y="43.394"/>
+<use xlink:href="#glyph-2-24" x="171.629" y="43.394"/>
+<use xlink:href="#glyph-2-20" x="176.101" y="43.394"/>
+<use xlink:href="#glyph-2-3" x="180.912" y="43.394"/>
 </g>
 </svg>

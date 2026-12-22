@@ -46,7 +46,7 @@ Caffeine has 14 atoms and 15 bonds. The walk takes 13 of them, so there are two 
 *Back at the second nitrogen* there is one atom left, its methyl group, `C`. Together: `CN1C=NC2=C1C(=O)N(C(=O)N2C)C`.
 :::
 
-::: figure fig:smi-caffeine {fig=f4-12-caffeine-walk width=1}
+::: figure fig:smi-caffeine {fig=f4-12-caffeine-walk width=1 interactive=line-to-drawing}
 The walk through caffeine with its two cuts. The numbers under the line count the atoms.
 :::
 

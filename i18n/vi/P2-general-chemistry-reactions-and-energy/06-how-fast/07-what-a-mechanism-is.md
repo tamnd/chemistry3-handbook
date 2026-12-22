@@ -1,7 +1,7 @@
 ---
 title: Cơ chế phản ứng là gì
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/07-what-a-mechanism-is.md
-source_hash: a221998d
+source_hash: 18381d3e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,10 @@ $$ k_\mathrm{f}\,a^2 = k_\mathrm{r}\,i + k_2\,i\,b. $$
 Nếu một cặp tách ra thường xuyên hơn nhiều so với gặp một $\ce{O2}$ thì $k_2 b$ nhỏ so với $k_\mathrm{r}$. Ta bỏ số hạng cuối và được $i = K a^2$ với $K = k_\mathrm{f}/k_\mathrm{r}$. Tốc độ là tốc độ của giai đoạn hai:
 $$ r = k_2\,i\,b = k_2\,K\,a^2\,b. $$ {#eq:fas-fast-equilibrium}
 Nếu giữ số hạng cuối, $r$ nhỏ đi theo thừa số $1 + k_2 b/k_\mathrm{r}$. Vậy nếu $k_2 b$ không quá một phần trăm của $k_\mathrm{r}$ thì định luật đúng trong phạm vi một phần trăm.
+:::
+
+::: lean der:fas-fast-equilibrium
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra xem phương trình rút gọn tốt đến mức nào. Nếu $k_2 b$ nhiều nhất bằng phần $\varepsilon$ của $k_\mathrm{r}$ thì tốc độ nằm giữa $k_2 K a^2 b/(1 + \varepsilon)$ và $k_2 K a^2 b$. Lean coi số cặp mất đi đúng bằng số cặp sinh ra, còn bài viết nói là "gần bằng". Nó không kiểm tra gần đến đâu, và nó cũng không biết các cặp ấy có thật hay không.
 :::
 
 Vẫn định luật ấy, mà không có giai đoạn nào với ba phân tử. @fig:fas-two-mechanisms-one-law đặt hai cơ chế cạnh nhau. Chừng nào các cặp còn tách ra nhanh như thế, không phép đo nồng độ và thời gian nào phân biệt được chúng, dù phép đo tốt đến đâu.

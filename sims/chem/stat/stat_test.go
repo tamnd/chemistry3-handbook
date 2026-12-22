@@ -1,7 +1,10 @@
 package stat
 
 import (
+	"fmt"
 	"math"
+	"os"
+	"strings"
 	"testing"
 )
 
@@ -89,5 +92,44 @@ func TestStudent(t *testing.T) {
 		if !math.IsNaN(bad) {
 			t.Errorf("got %g, want no number", bad)
 		}
+	}
+}
+
+// The 36 pairs of the reference set Norris against the line that NIST certifies. The pairs are under copyright and are not
+// in this repository, so the test needs the file Norris.dat from https://www.itl.nist.gov/div898/strd/lls/data/Norris.shtml
+// and its path in the variable NORRIS. Without it the test is skipped.
+func TestNorris(t *testing.T) {
+	path := os.Getenv("NORRIS")
+	if path == "" {
+		t.Skip("no file in NORRIS")
+	}
+	b, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var x, y []float64
+	for _, l := range strings.Split(string(b), "\n")[60:] {
+		var u, v float64
+		if n, _ := fmt.Sscan(l, &v, &u); n == 2 {
+			x, y = append(x, u), append(y, v)
+		}
+	}
+	if len(x) != 36 {
+		t.Fatalf("read %d pairs, want 36", len(x))
+	}
+	l, err := Fit(x, y, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, c := range []struct {
+		what      string
+		got, want float64
+	}{
+		{"A", l.A, -0.262323073774029}, {"B", l.B, 1.00211681802045},
+		{"ErrA", l.ErrA, 0.232818234301152}, {"ErrB", l.ErrB, 0.429796848199937e-3},
+		{"the scatter", math.Sqrt(l.Chi2 / 34), 0.884796396144373},
+	} {
+		near(t, c.what, c.got/c.want, 1, 1e-11)
+		t.Logf("%s: %.15g, certified %.15g", c.what, c.got, c.want)
 	}
 }

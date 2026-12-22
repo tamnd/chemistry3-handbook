@@ -88,7 +88,7 @@ So the atomic weight of hydrogen depends on the tree, the kettle and the weather
 
 ::: check chk:the-delta
 1. A water has 140.2 atoms of ²H for a million atoms of ¹H. What is its delta?
-2. Two laboratories report $\delta = -40$ ‰ for the same water. One of them used a standard that had stood open for a year, and part of it had evaporated. On which side of the true delta is this laboratory?
+2. A laboratory reports $\delta = -40$ ‰ for a water. Its bottle of standard water had stood open for a year, and part of the water had evaporated. Is the true delta of the sample higher or lower than $-40$ ‰?
 3. Someone sells "deuterium-free water" with $\delta = -900$ ‰. Is the name right? How many heavy atoms are left in a million?
 4. In the table with the three readings, what would you get for the juice if you used only the first reading of the standard? Is the difference larger than 1.7 ‰?
 :::

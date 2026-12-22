@@ -204,8 +204,8 @@ The number at the pump is the result of a comparison. A fuel of other molecules 
 ::: solution exr:chn-one-gram
 1. There are 366,319 alkanes with twenty carbons, so the store holds 366,319 g.
 2. $6.25 \times 10^{13}$ g is $6.25 \times 10^{10}$ kg. As water it would fill a cube with a side of nearly 400 m, since $397^3 = 6.26 \times 10^{7}$ cubic metres and each holds 1000 kg.
-3. The Earth has $6.0 \times 10^{27}$ g. From forty carbons on the number must grow by $6.0 \times 10^{27} / 6.25 \times 10^{13} = 9.6 \times 10^{13}$. With a factor of 2.64 for each carbon that takes
-$$ \frac{\ln (9.6 \times 10^{13})}{\ln 2.64} = \frac{32.2}{0.971} = 33.2 $$
+3. The Earth has $6.0 \times 10^{27}$ g. From forty carbons on the number must grow by $6.0 \times 10^{27} / 6.25 \times 10^{13} = 9.6 \times 10^{13}$. With a factor of 2.65 for each carbon that takes
+$$ \frac{\ln (9.6 \times 10^{13})}{\ln 2.65} = \frac{32.2}{0.975} = 33.0 $$
 steps, so about 73 carbons. The factor grows a little on the way. Our program gives $3.5 \times 10^{27}$ alkanes for 72 carbons and $9.5 \times 10^{27}$ for 73, so the estimate is right.
 
 A chain of 73 carbons is short beside the chains in a plastic bag. Nearly all molecules that names can describe have never been made, and the Earth has not enough matter to make them.

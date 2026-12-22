@@ -1,0 +1,1 @@
+- Added: the simulation `fitline` in F3, Section 9.3, with its block.

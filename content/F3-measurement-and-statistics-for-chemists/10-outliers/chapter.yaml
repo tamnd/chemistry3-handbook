@@ -1,0 +1,7 @@
+title: Outliers
+budget: 32
+concepts: [outlier]
+figures: [f3-10-opening, f3-10-three-views-outlier, f3-10-causes-of-a-far-value, f3-10-shifted-point, f3-10-two-decimals, f3-10-magnesium-pairs, f3-10-rule-before]
+sims: []
+data: [tn1900-flour]
+sources: [possolo2015, youden1984, anscombe1966, natrella1963]

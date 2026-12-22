@@ -107,7 +107,7 @@ Somebody dreams of a store with one gram of each alkane that has twenty carbons.
 
 1. What would the store weigh? Could you carry it? Could a lorry?
 2. Now take one gram of each alkane with forty carbons. There are $6.25 \times 10^{13}$ of them. Compare the mass with something that you know.
-3. At forty carbons, one carbon more makes the number about 2.64 times as large, and the factor grows slowly. At about how many carbons would the store be as heavy as the Earth, $6.0 \times 10^{24}$ kg? This is a sum about mass, and it does not ask where the carbon would come from.
+3. At forty carbons, one carbon more makes the number about 2.65 times as large, and the factor grows slowly. At about how many carbons would the store be as heavy as the Earth, $6.0 \times 10^{24}$ kg? This is a sum about mass, and it does not ask where the carbon would come from.
 :::
 
 ::: exercise exr:chn-ends {level=2 kind=derivation}
