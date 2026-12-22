@@ -32,5 +32,5 @@ def ending_o(c):
         y = 4.65 - 1.08 * k
         c.label((7.3, y + 0.31), rf"\mathrm{{{sym}}}", pos="right", gap=0)
         c.text((8.4, y + 0.31), r"\strut " + alone, pos="right", gap=0)
-        c.arrow((11.12, y + 0.31), (11.5, y + 0.31), width=0.9)
-        tag(c, 11.6, y, words, 1.55, COUNT if k < 4 else None)
+        c.arrow((11.28, y + 0.31), (11.66, y + 0.31), width=0.9)
+        tag(c, 11.75, y, words, 1.5, COUNT if k < 4 else None)

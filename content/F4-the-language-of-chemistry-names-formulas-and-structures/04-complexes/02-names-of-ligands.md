@@ -13,16 +13,16 @@ The long word looks like a wall of letters. It is a row of short pieces, and eac
 Many ions and molecules with a free pair of electrons can be a ligand. @fig:cpx-twelve has twelve that you will meet often. Seven are ions and five are molecules.
 
 ::: figure fig:cpx-twelve {fig=f4-04-twelve-ligands width=1}
-Twelve ligands. The atom in the coloured ring is the one that holds the metal. The word under each drawing is its name as a ligand. Carbonate, oxalate and ethane-1,2-diamine can hold with two atoms at once, and Section 4.5 is about those.
+Twelve ligands. The atom on the coloured disc is the one that holds the metal. The word under each drawing is its name as a ligand. Carbonate, oxalate and ethane-1,2-diamine can hold with two atoms at once, and Section 4.5 is about those.
 :::
 
-Look at the rings. In water the oxygen holds, in ammonia the nitrogen, and in cyanide and carbon monoxide it is the carbon. Carbon monoxide shows how serious this can be. It is a poisonous gas, because it takes the place of oxygen at the iron in the blood and holds on more firmly [@pubchem2026].
+Look at the discs. In water the oxygen holds, in ammonia the nitrogen, and in cyanide and carbon monoxide it is the carbon. Carbon monoxide shows how serious this can be. It is a poisonous gas, because it takes the place of oxygen at the iron in the blood and holds on more firmly [@pubchem2026].
 
 Nitrite is a special case. It can hold with its nitrogen or with one of its oxygens. The two make different substances, so the name may add a letter: nitrito-*N* or nitrito-*O*. You need the letter only when somebody asks which one it is.
 
 ## A new last letter {#sec:cpx-ending-o}
 
-You know the names of the ions from Chapter 3. To make the name of a ligand, change one letter. The *e* at the end becomes an *o*. @fig:cpx-ending-o has the rule and the names that do not follow it.
+You know the names of the ions from Chapter 3. To make the name of a ligand, change one letter. The *e* at the end becomes an *o*. @fig:cpx-ending-o has the rule and the names that do not follow it [@libretexts2026e].
 
 ::: figure fig:cpx-ending-o {fig=f4-04-ending-o width=1}
 From the name on its own to the name in a complex. An ion gives its last *e* for an *o*. A molecule keeps its name, and four small molecules have a name of their own.

@@ -14,7 +14,7 @@ The ion in the bracket comes first, because it is the positive one. A space foll
 
 ## Which ligand first? {#sec:cpx-letters}
 
-In the name of the green salt ammine stands before chlorido. The reason has nothing to do with size or charge. It is the alphabet.
+In the name of the green salt ammine stands before chlorido. The reason has nothing to do with size or charge. It is the alphabet [@libretexts2026e].
 
 ::: definition def:cpx-order-of-ligands (The name of a complex) {lean="none: a convention for names, with nothing to prove"}
 1. In a salt, the positive ion is named first and the negative one second.
@@ -29,7 +29,7 @@ The second rule asks for some care. In *tetraamminedichlorido* the eye sees a t 
 Cards for the ligands of two complexes. The counting words are folded down. The first letters of the names give the order, and then the counting words come back.
 :::
 
-If two names begin with the same letter, take the next one: am comes before aq, so *ammine* stands before *aqua*. If the counting words took part, then the same ligand would jump to another place each time its number changes. A long list would be hard to search.
+If two names begin with the same letter, take the next one: am comes before aq, so *ammine* stands before *aqua* [@libretexts2026f]. If the counting words took part, then the same ligand would jump to another place each time its number changes. A long list would be hard to search.
 
 ::: example ex:cpx-name-a-complex (From the formula to the name)
 One of the salts of platinum that Werner tested has the formula $\ce{[PtCl2(NH3)4]Cl2}$. What is its name?
@@ -118,7 +118,7 @@ You know the plan from ferrous and ferric in Chapter 3. The *o* marks the lower 
 Read from the back. The numeral and the ligands give the charge of the complex, and the charge gives the number of ions outside.
 
 ::: example ex:cpx-name-to-formula (From the name to the formula)
-Write the formula of tetraamminecopper(II) sulfate, a salt of a deep blue colour.
+Write the formula of tetraamminecopper(II) sulfate, a salt of a deep blue colour [@libretexts2026g].
 
 *The complex.* Copper, with four ammonia molecules: $\ce{Cu(NH3)4}$.
 
