@@ -6,7 +6,9 @@ title: Solids from Liquids
 Three things go into one bowl, and three things have to come out of it again. The masses on the right are what the scale should show at the end, if you lose nothing.
 :::
 
-Tip 20.0 g of sand into a bowl, then 10.0 g of table salt, then a few steel paper clips that weigh 2.0 g together. Stir. Now give back the three things of @fig:cry-three-in-a-bowl, each one by itself and dry, and prove that nothing is lost.
+Think of a bowl with 20.0 g of sand, 10.0 g of table salt and a few steel paper clips that weigh 2.0 g together, all stirred. How would you give back the three things of @fig:cry-three-in-a-bowl, each one by itself and dry, and prove that nothing is lost?
+
+This is a puzzle on paper for now. The home lab of this chapter does it with your hands, and its safety box comes first.
 
 The clips are easy to count. But how do you prove anything about sand? Nobody counts grains. You can only weigh: 32.0 g went in, so 32.0 g have to come out.
 
@@ -46,4 +48,4 @@ The answers are 60 g and one sixth, so 17 percent; 9.7 g, by difference; 80 perc
 
 ## Predict
 
-Take two glasses with 100 g of water at 50 °C. Stir sugar into the first until no more dissolves, and do the same with salt in the second. Pour off the clear solutions, and let both cool to 20 °C. In which glass do you find more crystals: with sugar, with salt, or is it about the same? Write down your guess and a reason. The second section has the answer.
+Think of two glasses with 100 g of water at 50 °C. The first holds as much sugar as it can dissolve, and the second as much salt. Both solutions are clear, and both cool to 20 °C. In which glass do you find more crystals: with sugar, with salt, or is it about the same? Write down your guess and a reason. The second section has the answer.
