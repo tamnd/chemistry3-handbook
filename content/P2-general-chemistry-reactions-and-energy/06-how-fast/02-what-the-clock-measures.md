@@ -75,6 +75,10 @@ $$ t_\mathrm{s} = \frac{c_0 - b_0}{r}. $$ {#eq:fas-switching-time}
 The unit is (mol/L) divided by mol/(L s), which is s.
 :::
 
+::: lean der:fas-switching-time
+**A computer checked this.** The derivation says that the iodine stays "close to zero". Lean took a number in its place: until the switch, $b$ is never above some value $\beta$. For the slow step it took the rate $k_0\,(m_0 - 2b)^2$, so $r = k_0 m_0^2$ when there is no iodine. The square is the order two of [@kerr2019], and @sec:how-an-order-is-found puts it to the test. Then the glass does not switch before the time of @eq:fas-switching-time, and not later than this time multiplied by $m_0^2/(m_0 - 2\beta)^2$. If $\beta$ is one percent of $m_0$, that is 4 percent. Lean did not check that the iodine stays so scarce. That is what the fast step has to do.
+:::
+
 Look at what the formula says. The wait is an amount divided by a rate. How fast the fast step is does not matter, as long as it is fast. And the vitamin C falls on a straight line, not on a curve like that of $\ce{N2O5}$. Its loss is set by the slow step, and the slow step does not notice how much vitamin C there is.
 
 @fig:fas-curves-of-the-clock shows the whole course from a computer. The program solves the equations for both steps, without the shortcut "$b$ is close to zero". It needs to know how $r$ depends on the iodide, which is the question of the next section. Before the switch the line is straight, and the iodide keeps its value. After it, the iodine stays and the iodide falls.

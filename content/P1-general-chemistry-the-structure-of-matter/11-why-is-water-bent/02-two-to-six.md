@@ -42,6 +42,10 @@ $$ \cos\theta = -\frac13, \qquad \theta = 109.47°. $$ {#eq:sha-tetrahedron}
 
 There is a second way, and it needs no cube. Four arrows of the length 1 point from the centre to the corners. They pull equally in all directions, so their sum is zero. Take the parts of all four along the first arrow. The first gives 1, and each of the other three gives $\cos\theta$. So $1 + 3\cos\theta = 0$, and here is $-\frac13$ again.
 
+::: lean der:sha-tetrahedron
+**A computer checked this.** Lean checked a little more than the text shows. Four bonds go out from one atom, and each two of them make the same angle, which is not zero. Then $\cos\theta = -\frac13$. The bonds may have different lengths, and the arrows need not add up to zero: in space, equal angles are enough. Lean did not check why four groups should make equal angles. That is the model, and the molecules test it.
+:::
+
 Chemists draw this one shape in several ways, and each way answers another question. @fig:sha-tetrahedron-four-ways has four of them. In (b) a plain line lies in the plane of the page. A solid wedge comes toward you, and a hashed wedge goes away behind the page. You will use this drawing in all of organic chemistry.
 
 ::: figure fig:sha-tetrahedron-four-ways {fig=p1-11-tetrahedron-four-ways width=1}

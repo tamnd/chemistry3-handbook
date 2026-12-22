@@ -111,6 +111,10 @@ Build a molecule from two atoms that you take without looking. The share of ³�
 The spectrometer cannot tell the two middle rows apart, because they have the same mass. So they make one line, and its share is $2x_1x_2$. The three lines have the shares $x_1^2$, $2x_1x_2$ and $x_2^2$. Their sum is $(x_1 + x_2)^2 = 1$, so no pair was forgotten. @fig:nuc-cl2-pattern shows the four rows as a square.
 :::
 
+::: lean der:nuc-chlorine-pattern
+**A computer checked this.** Lean is a program that checks a proof, step by step. Here it did the count for a molecule with any number $n$ of chlorine atoms. The line with $k$ heavy atoms has the share $x_1^{\,n-k}\,x_2^{\,k}$, multiplied by the number of ways to choose $k$ places out of $n$. For two atoms these are the three lines above. Lean also checked the way back in @der:nuc-mean-mass: the mean mass fixes the shares of two isotopes. It took as given that each atom of a molecule is picked by chance.
+:::
+
 ::: example ex:nuc-cl2 (The three lines of Cl₂)
 With $x_1 = 0.758$ and $x_2 = 0.242$ the shares are
 $$ x_1^2 = 0.575, \qquad 2x_1x_2 = 0.367, \qquad x_2^2 = 0.059. $$
