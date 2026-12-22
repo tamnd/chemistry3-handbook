@@ -10,3 +10,10 @@ title: Solutions
 3. Eight times. Each half doubles the pressure, and $2 \times 2 \times 2 = 8$.
 4. The volume of the *gas* gets smaller, and the molecules keep their size. Between them is empty space, and there is less of it after the push. The same molecules hit the walls more often.
 :::
+
+::: answer chk:one-law-for-all-gases
+1. To 327 °C. The start is 27 + 273 = 300 K. Twice that is 600 K, and 600 − 273 = 327.
+2. With a fixed volume and amount the pressure goes with $T$. From 293 K to 263 K it falls to $500 \times 263/293 = 449$ kPa.
+3. In the box with hydrogen, 16 times. The molecule of oxygen has 16 times the mass of the molecule of hydrogen, so 1 g of hydrogen has 16 times as many molecules. The law counts molecules.
+4. Its share is 78 percent, so it has about 78 kPa.
+:::
