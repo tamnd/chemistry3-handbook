@@ -3,7 +3,7 @@ title: When Something Happens
 ---
 
 ::: figure fig:emg-plan {fig=f2-14-plan-with-four-ways width=1}
-A room from above. One person works at the middle bench. The numbers count the steps to the nearest door, the second door, the phone and the tap.
+A room from above. One person works at the middle bench. The numbers count the steps to the door, the second door, the phone and the tap.
 :::
 
 Look at the room from above. It is a quiet afternoon, one person stands at the middle bench, and nothing is wrong. Only a bag lies on the floor, and nobody has noticed what it lies in front of.

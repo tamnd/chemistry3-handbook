@@ -17,7 +17,7 @@ def pad(c, x, y, a, w=1.0, h=0.5, colour=GOOD):
 
 
 @figure("f2-14-from-the-edge-in", size=(FULL, 2.05), kind="drawing",
-        alt="Two puddles from above. On the left, from the middle: a pad starts in the middle, four arrows point outwards, and the puddle has grown beyond its old edge, which is a dashed line. On the right, from the edge: eight pads lie in a ring around the puddle, and arrows point from the ring to the middle. The puddle has kept its size.")
+        alt="Two puddles from above. On the left, from the middle: a pad starts in the middle, four arrows point outwards, and the puddle has grown beyond its old edge, which is a dashed line. On the right, from the edge: ten pads lie in a closed ring around the puddle, and arrows point from the ring to the middle. The puddle has kept its size.")
 def edge(c):
     c.view(0, 13.4, 0, 5.18)
     y = 3.0
@@ -33,10 +33,14 @@ def edge(c):
     x = 10.0
     blob(c, x, y, 1.68, 1.1, k=0.55)
     n = 10
+    ring = [2 * math.pi * k / 3600 for k in range(3601)]
+    way = [0.0]
+    for s, t in zip(ring, ring[1:]):
+        way.append(way[-1] + math.hypot(2.1 * (math.cos(t) - math.cos(s)), 1.5 * (math.sin(t) - math.sin(s))))
     for i in range(n):
-        t = 2 * math.pi * i / n
+        t = next(a for a, w in zip(ring, way) if w >= way[-1] * i / n)
         u, v = 2.1 * math.cos(t), 1.5 * math.sin(t)
-        pad(c, x + u, y + v, math.degrees(math.atan2(1.5 * math.cos(t), -2.1 * math.sin(t))), 1.12, 0.46)
+        pad(c, x + u, y + v, math.degrees(math.atan2(1.5 * math.cos(t), -2.1 * math.sin(t))), 1.34, 0.46)
     for a in (35, 145, 215, 325):
         t = math.radians(a)
         c.path([(x + 1.6 * math.cos(t), y + 1.1 * math.sin(t)), (x + 0.55 * math.cos(t), y + 0.38 * math.sin(t))], color=GOOD, width=1.8, arrow="->")

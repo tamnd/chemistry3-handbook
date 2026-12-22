@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure f2-14-broken-glass from figs/F2/f2-14-broken-glass.py, function glass; fig:emg-glass -->
-<metadata id="m3-figure">{"name": "f2-14-broken-glass", "source": "figs/F2/f2-14-broken-glass.py", "function": "glass", "labels": ["fig:emg-glass"], "sha256": "fcc5c8a04cff244afb1b4c7a85d3c41a1a4d4291dca2fee044645f4d96cc4b6b", "kind": "drawing", "alt": "Three pictures. Left: pieces of glass on the floor are swept with a brush into a pan. Middle: a box with hard walls and a lid, with the word glass on it, and the pan above it. Right, crossed out: a soft bag, and a piece of glass has come through its side towards a hand that carries it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-14-broken-glass", "source": "figs/F2/f2-14-broken-glass.py", "function": "glass", "labels": ["fig:emg-glass"], "sha256": "578827046516d840a9f8c005d6e9a13b36aaa0d17ee61a759341a783f22addf8", "kind": "drawing", "alt": "Three pictures. Left: pieces of glass on the floor are swept with a brush into a pan. Middle: a box with hard walls and a lid, with the word glass on it. Right: a soft bag, a piece of glass has come through its side, and an arrow says the next hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

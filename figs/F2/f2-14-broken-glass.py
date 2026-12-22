@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f2-14-broken-glass", size=(FULL, 2.1), kind="drawing",
-        alt="Three pictures. Left: pieces of glass on the floor are swept with a brush into a pan. Middle: a box with hard walls and a lid, with the word glass on it, and the pan above it. Right, crossed out: a soft bag, and a piece of glass has come through its side towards a hand that carries it.")
+        alt="Three pictures. Left: pieces of glass on the floor are swept with a brush into a pan. Middle: a box with hard walls and a lid, with the word glass on it. Right: a soft bag, a piece of glass has come through its side, and an arrow says the next hand.")
 def glass(c):
     c.view(0, 13.4, 0, 5.31)
     f = 0.95

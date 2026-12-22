@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f2-14-clothes-on-fire", size=(FULL, 2.0), kind="drawing",
-        alt="Four pictures. The first is crossed out: a person runs, and the flames on the coat reach the face. Stop: the person stands still. Drop: the person lies on the floor with the hands over the face, and the flames go up beside the face. Roll: the person lies on the floor, a bent arrow shows the rolling, and only small flames are left.")
+        alt="Four pictures. The first is crossed out: a person runs, and the flames on the coat reach the face. Stop: the person stands still, with the arms down. Drop: the person lies on the floor with the hands over the face, and the flames go up beside the face. Roll: the person lies on the floor, a bent arrow shows the rolling, and only small flames are left.")
 def clothes(c):
     c.view(0, 13.4, 0, 5.06)
     f = 0.95
@@ -24,7 +24,7 @@ def clothes(c):
         c.segment((0.35, v), (0.85, v), color="muted", width=1.0)
     c.segment((0.35, 4.65), (2.5, 1.2), color=BAD, width=2.0)
     # stop
-    person(c, 4.15, f, 2.6, cloth=CLOTH[0], arms=[[(-0.12, 0.7), (-0.2, 0.86), (-0.05, 0.88)], [(0.12, 0.7), (0.2, 0.86), (0.05, 0.88)]])
+    person(c, 4.15, f, 2.6, cloth=CLOTH[0], arms=[[(-0.12, 0.7), (-0.19, 0.57), (-0.18, 0.44)], [(0.12, 0.7), (0.19, 0.57), (0.18, 0.44)]])
     flame(c, 4.0, f + 0.9, 0.8)
     flame(c, 4.35, f + 0.95, 0.7)
     # drop

@@ -6,7 +6,7 @@ A bottle slips off the edge of a bench and breaks. Eight people hear it, and in 
 
 ## Look up {#sec:emg-look-up}
 
-They should look at each other. Is somebody wet? Is somebody hurt? Who comes round the corner with a box in the arms and does not see the floor? And is the way to the door free? The liquid can wait for half a minute. These questions cannot.
+They should look at each other. Is somebody wet? Is somebody hurt? Who comes round the corner with a box in the arms and does not see the floor? And is the way to the door free? The wiping can wait. These questions cannot.
 
 ::: law law:emg-people-first (People first) {lean="none: a rule of conduct, with nothing to prove"}
 When something goes wrong, the people come first, then the way out, and the thing comes last.
@@ -18,11 +18,11 @@ When something goes wrong, the people come first, then the way out, and the thin
 The order after a spill. The floor is in the last picture.
 :::
 
-*Say it aloud.* The person who saw it is at first the only one who knows. A good call has three facts: what, how much and where. "Acetone, a full bottle, by the window!" tells everybody at once where not to go and which flame to think of.
+*Say it aloud.* The person who saw it is at first the only one who knows what was in the bottle. A good call has three facts: what, how much and where. "Acetone, a full bottle, by the window!" tells everybody at once where not to go and which flame to think of.
 
-*Step back.* A liquid runs on, and its vapour spreads without being seen. Over a puddle of acetone nearly a quarter of the air can be acetone, as you saw in @fig:eha-near-and-far.
+*Step back.* A liquid runs on, and its vapour spreads without being seen. Over a puddle of acetone nearly a quarter of the air can be acetone, as you saw in @fig:eha-near-and-far. If much of a liquid has run out that burns, or whose vapour does harm, a step back is not enough. Then everybody goes out of the room, the last one closes the door, and nobody presses a switch, because a switch can give a spark.
 
-*Look after people.* If somebody is hurt or wet, help is called now, and nobody wipes a floor while a person needs help. What is done for this person belongs to the part of the chapter that is still missing.
+*Look after people.* Somebody who is wet rinses at once with a lot of running water, as in @sec:eha-minutes. Another person calls the emergency number or the poison centre while the water runs, and the rinsing does not stop until they say so. Nobody wipes a floor while a person needs help. What else is done for this person belongs to the part of the chapter that is still missing.
 
 *Then the thing.* The person in charge of the room hears what has happened and decides who does something about the floor. Often that is nobody in the room.
 
@@ -34,7 +34,7 @@ At home this is a good rule. With milk it works, and it is fair. In a laboratory
 
 The safety office of the MIT gives a pail to its laboratories. In it are pads that drink a liquid, gloves and a bag for the waste. With the pail come conditions [@mitspillkit2026]. The substance, its amount and the place must all be those of a small spill. If one of them is not, the office is called. For mercury the pail is never the right one.
 
-And there is one more condition, which has nothing to do with chemistry. The person must feel sure that it can be done safely. If not, everybody leaves the laboratory and somebody calls, even when the spill is a small one. The page adds a sentence that should hang in each laboratory: "There is never any penalty for asking EHS to help with a spill." EHS is the name of the office. @fig:emg-may-wipe makes four questions of it.
+And there is one more condition, which has nothing to do with chemistry. The person must feel sure that it can be done safely. If not, everybody leaves the laboratory and somebody calls, even when the spill is a small one. The page adds a sentence that should hang in each laboratory: "There is never any penalty for asking EHS to help with a spill." EHS is the name of the office. @fig:emg-may-wipe makes four questions of it. They are asked when nobody needs help any more, because a hurt person comes before the floor.
 
 ::: figure fig:emg-may-wipe {fig=f2-14-may-one-person-wipe width=1}
 Four questions before anybody wipes. It takes four times yes, and one no is enough to leave.
@@ -76,7 +76,7 @@ One would begin in the middle, where most of the liquid is. But then the hand mo
 
 The pads are not clean when the floor is. What was on the floor is now in them, with the same hazard as before. So they go where this substance goes as waste, as in @sec:was-nothing-happened.
 
-The glass is a problem of its own. In places of work in the United States, broken glass that may have blood on it must not be picked up by hand. A brush and a pan or tongs are used [@cfrbroken2026, paragraph (d)(4)(ii)(D)]. This is a good rule for any broken glass, also for a jam jar at home. A thin glove stops a liquid and does not stop an edge. In @fig:emg-glass you can follow the pieces to the bin.
+The glass is a problem of its own. In places of work in the United States, broken glass that may have blood on it must not be picked up by hand. A brush and a pan or tongs are used [@cfrbroken2026, paragraph (d)(4)(ii)(D)]. This is a good rule for any broken glass, also for a jam jar at home. A thin glove stops a liquid and does not stop an edge. Pieces that are wet with a substance go as waste of this substance, also in something with hard walls. In @fig:emg-glass you can follow the pieces to the bin.
 
 ::: figure fig:emg-glass {fig=f2-14-broken-glass width=1}
 Broken glass goes from the floor to a brush and a pan, and then into a box of its own with hard walls. In a soft bag it waits for the next hand.
@@ -103,13 +103,13 @@ One no is enough, and then everybody leaves. If you are not sure, that is a no t
 Four rooms with a fire. In only one of them can a trained person even think of the fire extinguisher.
 :::
 
-Take question 6 to these rooms. In the first room the person has the door behind the back and can stop at any moment. In the third room the fire is as small as in the first one, but it burns between the person and the door. If it grows, there is no way out. The same fire and the same person give two answers, because the place is another one.
+Take question 6 to these rooms. In the first room the person has the door behind the back and can stop at any moment. In the third room the fire is as small as in the first one, but it burns between the person and the door. If it grows, the way to this door is closed. This is why you looked for a second way out. The same fire and the same person give two answers, because the place is another one.
 
-For a student, a visitor and a reader of this book all six questions become one sentence. You shout, you leave by the nearest free way, you close the door behind you, and you call from outside. It is the order that the fire brigade gives for a burning pan at home, and you know it from F2, Chapter 1 [@lfbpanfires2026]. You close the door because it holds back the smoke, and because a fire needs air. You take the stairs and not the lift. And you never go back in, not for a phone and not for a year of notes [@usfaescape2026].
+For a student, a visitor and a reader of this book all six questions become one sentence. You shout, you leave by the nearest free way, you press the alarm button on the way, the last one closes the door, and you call from outside. It is the order that the fire brigade gives for a burning pan at home, and you know it from F2, Chapter 1 [@lfbpanfires2026]. The door is closed because it holds back the smoke, and because a fire needs air. You take the stairs and not the lift. And you never go back in, not for a phone and not for a year of notes [@usfaescape2026].
 
 ## When clothes burn {#sec:emg-clothes}
 
-The one fire that nobody can walk away from is on the own clothes. The rule for it stands in @sec:air-coat-missing, and it has three words that children learn: stop, drop and roll [@usfastopdrop2026]. Why these three? @fig:emg-clothes shows it.
+The one fire that nobody can walk away from is on one's own clothes. The rule for it stands in @sec:air-coat-missing, and it has three words that children learn: stop, drop and roll [@usfastopdrop2026]. Why these three? @fig:emg-clothes shows it.
 
 ::: figure fig:emg-clothes {fig=f2-14-clothes-on-fire width=1}
 Running, and then the three steps of the rule: stop, drop with the hands over the face, and roll.
@@ -117,19 +117,19 @@ Running, and then the three steps of the rule: stop, drop with the hands over th
 
 Flames climb. On a person who stands or runs, they climb from the coat to the face, and running gives them more air. On a person who lies on the floor there is nothing above them to climb. The rolling presses the cloth against the floor, and the air is shut out.
 
-Many laboratories have a shower. The MIT names it as the better way, but only when it is no more than five feet away, about 1.5 m [@mitfire2026]. That is two steps. For everybody else in the room the floor is nearer. Then somebody calls the emergency number at once, because a burn needs help from others.
+Many laboratories have a shower. The MIT names it as the better way, but only when it is no more than five feet away, about 1.5 m [@mitfire2026]. That is two steps. For everybody else in the room the floor is nearer. When the flames are out, the burn is cooled at once with running water, as @sec:air-coat-missing says, and somebody else calls the emergency number while the water runs.
 
 ## Everybody is outside {#sec:emg-outside}
 
 Eight people were in the room. Now some of them stand under the tree in front of the house, and there are seven, as in @fig:emg-meeting. Where is the eighth?
 
 ::: figure fig:emg-meeting {fig=f2-14-meeting-point width=1}
-A house from above, with two ways out and one place to meet. Eight names are on the list at the door, and seven people have come.
+A house from above, with two ways out and one place to meet. Eight names are on the list, and seven people have come.
 :::
 
-The fire service asks the same question when it arrives. If nobody has an answer, somebody has to go into the smoke and look, perhaps for a person who went home an hour ago. So the count outside protects the people of the fire service too. In the United States the plan of a place of work for an emergency has to say how all the people are counted after they have left [@cfremergency2026, paragraph (c)(4)].
+The fire service asks the same question when it arrives. If nobody has an answer, somebody may have to go into the smoke and look, perhaps for a person who went home an hour ago. So the count outside protects the people of the fire service too. In the United States the plan of a place of work for an emergency has to say how all the people are counted after they have left [@cfremergency2026, paragraph (c)(4)].
 
-It takes three things, and each of them is done on a quiet day. There is one place where all meet, and everybody knows it. There is a list of those who are in the room. And there is one person who counts. The seven tell the fire service at once who is missing, and where this person was seen last. None of them goes back to look.
+It takes three things, and each of them is done on a quiet day. There is one place where all meet, and everybody knows it. There is a list of those who are in the room. And there is one person who counts and takes the list along. The seven tell the fire service at once who is missing, and where this person was seen last. None of them goes back to look.
 
 ::: check chk:emg-spill-fire
 1. A flask with 200 mL of ethanol has broken in front of the sink. Write the call, with three facts, in fewer than ten words.

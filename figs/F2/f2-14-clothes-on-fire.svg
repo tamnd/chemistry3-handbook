@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.59pt" height="140.47pt" viewBox="0 0 363.59 140.47">
 <!-- figure f2-14-clothes-on-fire from figs/F2/f2-14-clothes-on-fire.py, function clothes; fig:emg-clothes -->
-<metadata id="m3-figure">{"name": "f2-14-clothes-on-fire", "source": "figs/F2/f2-14-clothes-on-fire.py", "function": "clothes", "labels": ["fig:emg-clothes"], "sha256": "014d11eaa334f3d0f38ebfc3d603042165ae5caa328a380607a8da10016ce19a", "kind": "drawing", "alt": "Four pictures. The first is crossed out: a person runs, and the flames on the coat reach the face. Stop: the person stands still. Drop: the person lies on the floor with the hands over the face, and the flames go up beside the face. Roll: the person lies on the floor, a bent arrow shows the rolling, and only small flames are left."}</metadata>
+<metadata id="m3-figure">{"name": "f2-14-clothes-on-fire", "source": "figs/F2/f2-14-clothes-on-fire.py", "function": "clothes", "labels": ["fig:emg-clothes"], "sha256": "bb1199aeab8459e5bdd3ba27df251f1e4f6eedfeae8227abb23ce5affff3c7da", "kind": "drawing", "alt": "Four pictures. The first is crossed out: a person runs, and the flames on the coat reach the face. Stop: the person stands still, with the arms down. Drop: the person lies on the floor with the hands over the face, and the flames go up beside the face. Roll: the person lies on the floor, a bent arrow shows the rolling, and only small flames are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -138,10 +138,10 @@
 <path clip-rule="nonzero" d="M 2.46 1.98 L 240 1.98 L 240 137.96 L 2.46 137.96 Z M 2.46 1.98 "/>
 </clipPath>
 <clipPath id="clip-12">
-<path clip-rule="nonzero" d="M 20 1.98 L 190 1.98 L 190 137.96 L 20 137.96 Z M 20 1.98 "/>
+<path clip-rule="nonzero" d="M 21 1.98 L 185 1.98 L 185 137.96 L 21 137.96 Z M 21 1.98 "/>
 </clipPath>
 <clipPath id="clip-13">
-<path clip-rule="nonzero" d="M 37 1.98 L 207 1.98 L 207 137.96 L 37 137.96 Z M 37 1.98 "/>
+<path clip-rule="nonzero" d="M 42 1.98 L 206 1.98 L 206 137.96 L 42 137.96 Z M 42 1.98 "/>
 </clipPath>
 <clipPath id="clip-14">
 <path clip-rule="nonzero" d="M 40 1.98 L 360.72 1.98 L 360.72 137.96 L 40 137.96 Z M 40 1.98 "/>
@@ -230,17 +230,17 @@
 <path fill="#dcb699" stroke-width="0.697" stroke="#c98f62" stroke-miterlimit="10" d="M 129.91 -49.78 C 129.91 -45.74 126.64 -42.46 122.6 -42.46 C 118.56 -42.46 115.29 -45.74 115.29 -49.78 C 115.29 -53.82 118.56 -57.09 122.6 -57.09 C 126.64 -57.09 129.91 -53.82 129.91 -49.78 Z M 129.91 -49.78 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
 <path fill="#3d2b1f" stroke-width="0.498" stroke="#3d2b1f" stroke-miterlimit="10" d="M 130.08 -49.13 L 129.94 -48.22 L 129.69 -47.34 L 129.35 -46.49 L 128.89 -45.7 L 128.35 -44.93 L 127.73 -44.28 L 127.02 -43.68 L 126.23 -43.2 L 125.41 -42.8 L 124.53 -42.52 L 123.62 -42.32 L 122.71 -42.26 L 121.81 -42.29 L 120.9 -42.43 L 120.02 -42.72 L 119.17 -43.09 L 118.38 -43.54 L 117.64 -44.11 L 116.99 -44.73 L 116.42 -45.47 L 115.94 -46.23 L 115.57 -47.08 L 115.29 -47.96 L 115.12 -48.87 L 119.31 -46.12 L 125.86 -46.49 Z M 130.08 -49.13 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
 <path fill="#6c8ca5" d="M 107.86 63.57 C 107.86 62.17 106.72 61.03 105.32 61.03 C 103.91 61.03 102.77 62.17 102.77 63.57 C 102.77 64.98 103.91 66.12 105.32 66.12 C 106.72 66.12 107.86 64.98 107.86 63.57 Z M 107.86 63.57 "/>
-<path fill="#6c8ca5" d="M 102.32 52.48 C 102.32 51.07 101.18 49.93 99.78 49.93 C 98.38 49.93 97.24 51.07 97.24 52.48 C 97.24 53.88 98.38 55.02 99.78 55.02 C 101.18 55.02 102.32 53.88 102.32 52.48 Z M 102.32 52.48 "/>
+<path fill="#6c8ca5" d="M 103 72.58 C 103 71.18 101.86 70.04 100.46 70.04 C 99.05 70.04 97.92 71.18 97.92 72.58 C 97.92 73.98 99.05 75.12 100.46 75.12 C 101.86 75.12 103 73.98 103 72.58 Z M 103 72.58 "/>
 <g clip-path="url(#clip-12)">
-<path fill="none" stroke-width="5.599" stroke="#6c8ca5" stroke-miterlimit="10" d="M 114.24 -61.26 L 108.68 -50.12 L 119.11 -48.73 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
+<path fill="none" stroke-width="5.599" stroke="#6c8ca5" stroke-miterlimit="10" d="M 114.24 -61.26 L 109.36 -70.3 L 110.07 -79.34 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
 </g>
-<path fill="#d4a581" stroke-width="0.498" stroke="#c98f62" stroke-miterlimit="10" d="M 121.61 -48.73 C 121.61 -47.35 120.49 -46.23 119.11 -46.23 C 117.74 -46.23 116.62 -47.35 116.62 -48.73 C 116.62 -50.11 117.74 -51.22 119.11 -51.22 C 120.49 -51.22 121.61 -50.11 121.61 -48.73 Z M 121.61 -48.73 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
+<path fill="#d4a581" stroke-width="0.498" stroke="#c98f62" stroke-miterlimit="10" d="M 112.56 -79.34 C 112.56 -77.97 111.45 -76.85 110.07 -76.85 C 108.69 -76.85 107.58 -77.97 107.58 -79.34 C 107.58 -80.72 108.69 -81.84 110.07 -81.84 C 111.45 -81.84 112.56 -80.72 112.56 -79.34 Z M 112.56 -79.34 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
 <path fill="#6c8ca5" d="M 124.49 63.57 C 124.49 62.17 123.35 61.03 121.95 61.03 C 120.55 61.03 119.41 62.17 119.41 63.57 C 119.41 64.98 120.55 66.12 121.95 66.12 C 123.35 66.12 124.49 64.98 124.49 63.57 Z M 124.49 63.57 "/>
-<path fill="#6c8ca5" d="M 130.03 52.48 C 130.03 51.07 128.89 49.93 127.48 49.93 C 126.08 49.93 124.94 51.07 124.94 52.48 C 124.94 53.88 126.08 55.02 127.48 55.02 C 128.89 55.02 130.03 53.88 130.03 52.48 Z M 130.03 52.48 "/>
+<path fill="#6c8ca5" d="M 129.35 72.58 C 129.35 71.18 128.21 70.04 126.8 70.04 C 125.4 70.04 124.27 71.18 124.27 72.58 C 124.27 73.98 125.4 75.12 126.8 75.12 C 128.21 75.12 129.35 73.98 129.35 72.58 Z M 129.35 72.58 "/>
 <g clip-path="url(#clip-13)">
-<path fill="none" stroke-width="5.599" stroke="#6c8ca5" stroke-miterlimit="10" d="M 130.93 -61.26 L 136.49 -50.12 L 126.06 -48.73 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
+<path fill="none" stroke-width="5.599" stroke="#6c8ca5" stroke-miterlimit="10" d="M 130.93 -61.26 L 135.81 -70.3 L 135.1 -79.34 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
 </g>
-<path fill="#d4a581" stroke-width="0.498" stroke="#c98f62" stroke-miterlimit="10" d="M 128.55 -48.73 C 128.55 -47.35 127.44 -46.23 126.06 -46.23 C 124.68 -46.23 123.56 -47.35 123.56 -48.73 C 123.56 -50.11 124.68 -51.22 126.06 -51.22 C 127.44 -51.22 128.55 -50.11 128.55 -48.73 Z M 128.55 -48.73 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
+<path fill="#d4a581" stroke-width="0.498" stroke="#c98f62" stroke-miterlimit="10" d="M 137.6 -79.34 C 137.6 -77.97 136.48 -76.85 135.1 -76.85 C 133.72 -76.85 132.61 -77.97 132.61 -79.34 C 132.61 -80.72 133.72 -81.84 135.1 -81.84 C 136.48 -81.84 137.6 -80.72 137.6 -79.34 Z M 137.6 -79.34 " transform="matrix(0.996, 0, 0, -0.996, -8.493, 2.547)"/>
 <path fill="#c8481b" d="M 109.64 88.09 C 109.64 88.09 114 87.34 114.92 86.39 C 115.83 85.45 116.47 82.82 116.25 81.28 C 116.02 79.74 114.09 77.31 113.28 75.29 C 112.47 73.28 111.04 66.94 110.43 66.77 C 109.81 66.59 109.41 73.19 108.84 74.02 C 108.28 74.85 107.14 71.81 106.33 72.75 C 105.52 73.7 103.3 78.94 103.03 80.83 C 102.75 82.72 104.36 86.39 104.36 86.39 "/>
 <path fill="#e88a1f" d="M 109.64 88.09 C 109.64 88.09 112.34 87.63 112.91 87.04 C 113.48 86.45 113.87 84.8 113.73 83.85 C 113.59 82.89 112.4 81.4 111.89 80.15 C 111.39 78.91 110.5 74.98 110.12 74.87 C 109.73 74.76 109.51 78.85 109.16 79.36 C 108.8 79.88 108.07 77.98 107.57 78.57 C 107.07 79.16 105.71 82.42 105.54 83.6 C 105.37 84.77 106.36 87.04 106.36 87.04 "/>
 <path fill="#f6d55c" d="M 109.64 88.09 C 109.64 88.09 110.94 87.86 111.22 87.58 C 111.49 87.3 111.68 86.52 111.61 86.05 C 111.55 85.59 110.98 84.85 110.74 84.25 C 110.5 83.64 110.05 81.75 109.86 81.7 C 109.68 81.65 109.58 83.63 109.41 83.88 C 109.24 84.12 108.89 83.2 108.65 83.48 C 108.41 83.77 107.74 85.34 107.66 85.91 C 107.58 86.48 108.05 87.58 108.05 87.58 "/>

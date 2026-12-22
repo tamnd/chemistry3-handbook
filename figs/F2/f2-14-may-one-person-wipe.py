@@ -5,11 +5,11 @@ from _f2_14 import BAD, GOOD, door_side, tint, words
 from chb.figlib import FULL, figure
 
 ROWS = [("Is it known what it is, and how it harms?", "the label, the data sheet"), ("Is it a small amount for this room?", "a sole of a shoe, not a knee"),
-        ("Is there no flame, no strong smell, nobody hurt?", "the place"), ("Was the person trained for it, and sure?", "the only question about a person")]
+        ("Is the place free of flames and of a strong smell?", "the room around the puddle"), ("Was the person trained for it, and sure?", "the only question about a person")]
 
 
 @figure("f2-14-may-one-person-wipe", size=(FULL, 2.6), kind="map",
-        alt="Four questions in boxes, one under the other. Is it known what it is, and how it harms? Is it a small amount for this room? Is there no flame, no strong smell, nobody hurt? Was the person trained for it, and sure? A yes leads down to the next question and after the fourth yes to: this person may wipe, and a second one stays near. A no leads from each question to a door on the right: all leave, one calls.")
+        alt="Four questions in boxes, one under the other. Is it known what it is, and how it harms? Is it a small amount for this room? Is the place free of flames and of a strong smell? Was the person trained for it, and sure? A yes leads down to the next question and after the fourth yes to: this person may wipe, and a second one stays near. A no leads from each question to a door on the right: all leave, one calls.")
 def questions(c):
     c.view(0, 13.4, 0.38, 6.95)
     x0, x1, h, d = 0.1, 7.9, 0.98, 1.32
