@@ -28,6 +28,7 @@ When a simulation is merged, it gets a row in this table.
 | `P2/vitamin-c-clock` | P2, rates | the vitamin C clock with peroxide, temperature and two laws for the slow step, and the plan of the home lab on paper; its readings are simulated | the formulas of two papers, the constant of the paper of 2019 from its nine mixtures, conservation, the analysis of the plan, the limits of the materials |
 | `P2/arrhenius-1921` | P2, rates | fits of a line to the readings of Daniels and Johnston from 1921: the order, k at each temperature and Ea with its error | the values and the averages of the paper, k at 0 °C from the other five temperatures, made-up data with a known answer |
 | `P2/two-blocks` | P2, why | two solids that share packets of energy: at each step a packet moves between two places taken at random | the numbers of ways by listing every arrangement, the number of packets, the split of many runs against the exact shares (chi^2), each arrangement as often as any other |
+| `P2/coffee-cup` | P2, heat | the temperature in a cup with a reaction and a leak, by steps of the fourth order (Runge and Kutta), and the line drawn back to the time of mixing; its readings are simulated | the rise with no loss, energy in the cup and in the room to 1 in 10^6, the exact solution, the enthalpy from the line within 2 percent for a fast reaction |
 
 ## Shared packages
 

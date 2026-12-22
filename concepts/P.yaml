@@ -513,6 +513,12 @@
   home: P2/03-where-does-the-heat-come-from/02-enthalpy
   prerequisites: [chemical-reaction]
   first_met: S17
+- id: calorimetry
+  term:
+    en: calorimetry
+    vi: phép đo nhiệt lượng
+  home: P2/03-where-does-the-heat-come-from/03-the-cup
+  prerequisites: [enthalpy]
 - id: hess-law
   term:
     en: "Hess's law"

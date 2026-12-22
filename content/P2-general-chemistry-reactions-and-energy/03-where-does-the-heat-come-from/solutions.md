@@ -19,3 +19,11 @@ title: Solutions
 4. No. In the steel vessel the heat is $\Delta U$, in the cup it is $\Delta H_\mathrm{sys}$. When the reaction makes or uses gas, the two differ by the work on the air.
 5. Heat is energy that crosses a border, so no system has heat in it. And in the closed thermos of the last section, or in a vessel with fixed walls, the heat is not even the change of the enthalpy.
 :::
+
+::: answer chk:the-cup
+1. The cup gets cold, so the reaction takes energy from the motion of the particles: $\Delta H > 0$. The heat is $150 \times 4.18 \times 2.0 = 1.3 \times 10^3$ J, or 1.3 kJ.
+2. Again 20.0 K. Twice the peroxide gives twice the heat, and twice the water needs it.
+3. At 60 s the peroxide still falls apart: in the simulation one sixth of it is left. The readings between 60 s and 150 s rise, and a line through them points down to the left. It says nothing about the leak. Use the readings after the reaction is over.
+4. The slope gets steeper, because the leak is larger. $\Delta H$ belongs to the reaction and stays. The place where the line meets the axis should stay too, as long as the correction works. With a large leak the cooling is no longer a straight line, and the correction gets worse.
+5. No, 3.3 K again. There is twice the extent and twice the mass.
+:::
