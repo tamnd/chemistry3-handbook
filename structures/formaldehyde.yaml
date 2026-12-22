@@ -9,9 +9,9 @@ layout:
     - [-0.5, 0]
     - [0.5, 0]
 space:
-  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Gurvich, Veyts and Alcock, "Thermodynamic Properties of Individual Substances", 4th edition, 1989'
   xyz:
-    - [-0.612, 0, 0]
-    - [0.612, 0, 0]
-    - [-1.2, 0.872, 0.329]
-    - [-1.2, -0.872, -0.329]
+    - [0, 0, 0]
+    - [1.205, 0, 0]
+    - [-0.5876, -0.9429, 0]
+    - [-0.5876, 0.9429, 0]

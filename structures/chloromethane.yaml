@@ -1,0 +1,15 @@
+id: chloromethane
+name: chloromethane
+vi: chloromethane
+formula: CH3Cl
+smiles: "CCl"
+pairs: [0, 3]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Duncan and co-authors 1973"
+  xyz:
+    - [0, -1.1282, 0]
+    - [0, 0.6572, 0]
+    - [1.0357, -1.4679, 0]
+    - [-0.5179, -1.4679, 0.8969]
+    - [-0.5179, -1.4679, -0.8969]

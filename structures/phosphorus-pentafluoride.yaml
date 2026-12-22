@@ -1,0 +1,16 @@
+id: phosphorus-pentafluoride
+name: phosphorus pentafluoride
+vi: phosphorus pentafluoride
+formula: F5P
+smiles: "FP(F)(F)(F)F"
+pairs: [3, 0, 3, 3, 3, 3]
+layout: {by: hand, xy: [[0, 1], [0, 0], [0.951, 0.309], [0.588, -0.809], [-0.588, -0.809], [-0.951, 0.309]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Gurvich, Veyts and Alcock, "Thermodynamic Properties of Individual Substances", 4th edition, 1989'
+  xyz:
+    - [1.534, 0, 0]
+    - [0, 0, 0]
+    - [-0.767, 0, 1.3285]
+    - [-0.767, 0, -1.3285]
+    - [0, 1.577, 0]
+    - [0, -1.577, 0]

@@ -1,0 +1,18 @@
+id: ethane
+name: ethane
+vi: ethane
+formula: C2H6
+smiles: "CC"
+pairs: [0, 0]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0.768, 0, 0]
+    - [-0.768, 0, 0]
+    - [1.1573, -1.0192, 0]
+    - [1.1573, 0.5096, 0.8826]
+    - [1.1573, 0.5096, -0.8826]
+    - [-1.1573, 1.0192, 0]
+    - [-1.1573, -0.5096, -0.8826]
+    - [-1.1573, -0.5096, 0.8826]

@@ -1,0 +1,15 @@
+id: silane
+name: silane
+vi: silane
+formula: H4Si
+smiles: "[SiH4]"
+pairs: [0]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Boyd 1955, 10.1063/1.1742148"
+  xyz:
+    - [0, 0, 0]
+    - [0.8544, 0.8544, 0.8544]
+    - [-0.8544, 0.8544, -0.8544]
+    - [0.8544, -0.8544, -0.8544]
+    - [-0.8544, -0.8544, 0.8544]

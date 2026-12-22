@@ -1,0 +1,15 @@
+id: dichloromethane
+name: dichloromethane
+vi: dichloromethane
+formula: CH2Cl2
+smiles: "C(Cl)Cl"
+pairs: [0, 3, 3]
+layout: {by: hand, xy: [[0, 0], [1, 0], [0, -1]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Kuchitsu, "Structure of Free Polyatomic Molecules", 1998, 10.1007/978-3-642-45748-7'
+  xyz:
+    - [0, 0.769, 0]
+    - [1.4666, -0.2166, 0]
+    - [-1.4666, -0.2166, 0]
+    - [0, 1.3749, -0.9]
+    - [0, 1.3749, 0.9]

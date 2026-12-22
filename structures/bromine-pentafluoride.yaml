@@ -1,0 +1,16 @@
+id: bromine-pentafluoride
+name: bromine pentafluoride
+vi: bromine pentafluoride
+formula: BrF5
+smiles: "F[Br](F)(F)(F)F"
+pairs: [3, 1, 3, 3, 3, 3]
+layout: {by: hand, xy: [[0.866, 0.5], [0, 0], [0.866, -0.5], [0, -1], [-0.866, -0.5], [-0.866, 0.5]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Gurvich, Veyts and Alcock, "Thermodynamic Properties of Individual Substances", 4th edition, 1989'
+  xyz:
+    - [0, -1.4266, 0]
+    - [0, 0.2624, 0]
+    - [1.7667, 0.1016, 0]
+    - [0, 0.1016, -1.7667]
+    - [-1.7667, 0.1016, 0]
+    - [0, 0.1016, 1.7667]

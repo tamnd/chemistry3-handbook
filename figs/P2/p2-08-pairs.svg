@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.89pt" height="241.67pt" viewBox="0 0 379.89 241.67">
 <!-- figure p2-08-pairs from figs/P2/p2-08-pairs.py, function pairs; fig:pro-pairs -->
-<metadata id="m3-figure">{"name": "p2-08-pairs", "source": "figs/P2/p2-08-pairs.py", "function": "pairs", "labels": ["fig:pro-pairs"], "sha256": "e700c195bdb48b5487732557f6552a44d62a7977153057a4a46f5078570fd984", "kind": "structure", "alt": "Six pairs of Lewis structures. In each pair the acid is on the left and the base on the right, with one marked H atom less and one charge less: hydrogen chloride and chloride; oxonium and water; ethanoic acid and ethanoate; ammonium and ammonia; hydrogencarbonate and carbonate; water and hydroxide."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-pairs", "source": "figs/P2/p2-08-pairs.py", "function": "pairs", "labels": ["fig:pro-pairs"], "sha256": "417973cb732cd12d647c1bf476c583c32ce3018d481183243362f178b1505e49", "kind": "structure", "alt": "Six pairs of Lewis structures. In each pair the acid is on the left and the base on the right, with one marked H atom less and one charge less: hydrogen chloride and chloride; oxonium and water; ethanoic acid and ethanoate; ammonium and ammonia; hydrogencarbonate and carbonate; water and hydroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

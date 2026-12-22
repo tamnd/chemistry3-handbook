@@ -1,0 +1,15 @@
+id: methane
+name: methane
+vi: methane
+formula: CH4
+smiles: "C"
+pairs: [0]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Hirota 1979, 10.1016/0022-2852(79)90103-6"
+  xyz:
+    - [0, 0, 0]
+    - [0.6276, 0.6276, 0.6276]
+    - [-0.6276, -0.6276, 0.6276]
+    - [0.6276, -0.6276, -0.6276]
+    - [-0.6276, 0.6276, -0.6276]

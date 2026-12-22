@@ -6,3 +6,10 @@ charge: 0
 smiles: "N"
 pairs: [1]
 layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0, 0, 0]
+    - [-0.9377, -0.3816, 0]
+    - [0.4689, -0.3816, 0.8121]
+    - [0.4689, -0.3816, -0.8121]

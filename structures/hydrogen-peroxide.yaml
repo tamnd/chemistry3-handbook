@@ -4,3 +4,10 @@ vi: hydrogen peroxide
 formula: H2O2
 smiles: "OO"
 layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Redington, Olson and Cross 1962"
+  xyz:
+    - [0.7375, -0.0528, 0]
+    - [-0.7375, -0.0528, 0]
+    - [0.817, 0.422, 0.819]
+    - [-0.817, 0.422, -0.819]

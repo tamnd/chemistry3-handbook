@@ -1,0 +1,13 @@
+id: sulfur-dioxide
+name: sulfur dioxide
+vi: sulfur dioxide
+formula: O2S
+smiles: "O=S=O"
+pairs: [2, 1, 2]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0.866, -0.5]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [1.2371, 0.7215, 0]
+    - [0, 0, 0]
+    - [-1.2371, 0.7215, 0]

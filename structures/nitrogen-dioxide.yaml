@@ -6,3 +6,9 @@ formula: NO2
 smiles: "[N+](=O)[O-]"
 open: [1]
 layout: {by: hand, xy: [[-0.866, -0.5], [-1.732, 0], [-0.866, -1.5]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0, 0, 0]
+    - [1.0989, 0.4653, 0]
+    - [-1.0989, 0.4653, 0]
