@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.14pt" height="104.31pt" viewBox="0 0 373.14 104.31">
 <!-- figure f1-04-zoom from figs/F1/f1-04-zoom.py, function zoom; fig:slo-zoom -->
-<metadata id="m3-figure">{"name": "f1-04-zoom", "source": "figs/F1/f1-04-zoom.py", "function": "zoom", "labels": ["fig:slo-zoom"], "sha256": "9657d14c0bfedc19ddf4e709f302fe156b068c207d864acb44e1710e3047d8d1", "kind": "graph", "alt": "Three graphs of the volume of a gas against its pressure around 1 bar, with the line that touches the curve at 1 bar. In the first, from 0.5 to 1.5 bar, the curve bends away from the line. In the second, ten times enlarged, it nearly lies on it. In the third, a hundred times enlarged, one line covers the other."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-zoom", "source": "figs/F1/f1-04-zoom.py", "function": "zoom", "labels": ["fig:slo-zoom"], "sha256": "610c69c9da9fc32bbc43dbec97c299426abf6c224648fc236d5225ce234d8d59", "kind": "graph", "alt": "Three graphs of the volume of a gas against its pressure around 1 bar, with the line that touches the curve at 1 bar. In the first, from 0.5 to 1.5 bar, the curve bends away from the line. In the second, ten times enlarged, it nearly lies on it. In the third, a hundred times enlarged, one line covers the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

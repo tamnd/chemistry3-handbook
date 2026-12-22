@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.7pt" height="184.83pt" viewBox="0 0 254.7 184.83">
 <!-- figure f1-04-exp-slope from figs/F1/f1-04-exp-slope.py, function exp_slope; fig:slo-exp-slope -->
-<metadata id="m3-figure">{"name": "f1-04-exp-slope", "source": "figs/F1/f1-04-exp-slope.py", "function": "exp_slope", "labels": ["fig:slo-exp-slope"], "sha256": "2e22224796a1e8cf0544bd3ce582e42e1e735dca702b882b728d63ef9378ddc4", "kind": "graph", "alt": "The curve of e to the x. At x equal to 0 its height is 1 and the line that touches it has the slope 1. At x equal to 1 its height is 2.72 and the slope is 2.72. Each touching line meets the level axis one step to the left of its point."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-exp-slope", "source": "figs/F1/f1-04-exp-slope.py", "function": "exp_slope", "labels": ["fig:slo-exp-slope"], "sha256": "c2be11eb84894ef2be46d57dfd092c7b9adabb27d7f17735cb64aad57a66eaca", "kind": "graph", "alt": "The curve of e to the x. At x equal to 0 its height is 1 and the line that touches it has the slope 1. At x equal to 1 its height is 2.72 and the slope is 2.72. Each touching line meets the level axis one step to the left of its point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
