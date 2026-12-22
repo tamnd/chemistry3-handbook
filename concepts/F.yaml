@@ -110,14 +110,14 @@
     en: partial derivative
   forms:
     en: [partial derivatives]
-  home: F1/06-many-variables
+  home: F1/06-many-variables/01-a-surface-and-its-cuts
   prerequisites: [derivative]
 - id: exact-differential
   term:
     en: exact differential
   forms:
     en: [exact differentials]
-  home: F1/06-many-variables
+  home: F1/06-many-variables/03-state-or-path
   prerequisites: [partial-derivative]
 - id: differential-equation
   term:
