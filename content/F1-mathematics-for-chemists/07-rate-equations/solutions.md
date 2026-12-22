@@ -27,3 +27,11 @@ title: Solutions
 4. The slope of the curve is $-b\,(y_0 - y_\infty)\,\mathrm{e}^{-bt}$. On the other side, $a - b\,y = a - b\,y_\infty - b\,(y_0 - y_\infty)\,\mathrm{e}^{-bt}$. Since $a = b\,y_\infty$, the first two terms cancel, and the two sides are equal. At $t = 0$ the curve gives $y_0$.
 5. Nothing comes in and nothing goes out, so $1/\tau = 0$ and $\mathrm{d}c/\mathrm{d}t = -k\,c$. The new resting value is zero.
 :::
+
+::: answer chk:two-steps-in-a-row
+1. $\mathrm{d}[\mathrm{A}]/\mathrm{d}t = -k_1[\mathrm{A}]$, then $k_1[\mathrm{A}] - k_2[\mathrm{B}]$ for B, $k_2[\mathrm{B}] - k_3[\mathrm{C}]$ for C, and $k_3[\mathrm{C}]$ for D. Each rate stands there once with a plus and once with a minus, so the sum is zero.
+2. After $\ln(0.10/0.30)/(0.10 - 0.30) = \ln 3/0.20 = \qty{5.5}{h}$. When the constants change places, numerator and denominator both change their sign, so the time stays the same. The height does not: with the fast step first B gets three times as high, because the factor in front has $k_1$ in it.
+3. By @eq:req-top $[\mathrm{B}] = 0.30 \times 0.20/0.10 = \qty{0.60}{mol/L}$.
+4. That there is B from the first moment. The slope of C is $k_2[\mathrm{B}]$, and at the start there is none. His curve would be right for a reaction that goes from A to C in one step.
+5. Its slope is $k_1[\mathrm{A}]\,\mathrm{e}^{k_2t}$, and none of the factors is negative. The loss of B has been put into the factor, so only arrivals change $u$.
+:::
