@@ -47,7 +47,7 @@ def fetch(out):
         with urllib.request.urlopen(request, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     with open(path, encoding="utf-8") as f:
-        words = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", f.read()))).replace("–", "-").lower()
+        words = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", f.read()))).replace("\u2013", "-").lower()
     for r in table():
         low, high = r["from_mg_per_L"], r["to_mg_per_L"]
         limits = f"more than {low}" if not high else f"up to {high}" if low == "0" else f"{low} - {high}"
