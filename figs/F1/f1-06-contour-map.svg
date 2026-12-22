@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.85pt" height="187.3pt" viewBox="0 0 298.85 187.3">
 <!-- figure f1-06-contour-map from figs/F1/f1-06-contour-map.py, function contour_map; fig:var-contour-map -->
-<metadata id="m3-figure">{"name": "f1-06-contour-map", "source": "figs/F1/f1-06-contour-map.py", "function": "contour_map", "labels": ["fig:var-contour-map"], "sha256": "e63f1018c22a081ab39e87e05b3f3af4dcc532339fea4fe2c15075c7906e0d06", "kind": "graph", "alt": "A map with the temperature from 200 to 400 kelvin across and the volume from 10 to 30 litres upward. Straight lines of equal pressure from 0.75 to 3.00 bar cross it. They climb to the right and lie close together at the bottom right. Through the point 300 kelvin and 20 litres go three arrows: to the right with V held, upward with T held, and along the line of equal pressure, 1.25 bar, with p held."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-contour-map", "source": "figs/F1/f1-06-contour-map.py", "function": "contour_map", "labels": ["fig:var-contour-map"], "sha256": "a8c6bdbbfc74c6adb1bf6d9a537157722e461d032c044c6d80a64fd713922418", "kind": "graph", "alt": "A map with the temperature from 200 to 400 kelvin across and the volume from 10 to 30 litres upward. Straight lines of equal pressure from 0.75 to 3.00 bar cross it. They climb to the right and lie close together at the bottom right. Through the point 300 kelvin and 20 litres go three arrows: to the right with V held, upward with T held, and along the line of equal pressure, 1.25 bar, with p held."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

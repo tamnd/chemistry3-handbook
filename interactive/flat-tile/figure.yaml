@@ -1,0 +1,53 @@
+# F1, chapter 6. The sheet of the pressure and the flat tile that touches it at 300 K and 20 L. The picture always shows a piece as
+# large as the step, so a small step is a look through a lens. The still picture is figs/F1/f1-06-tile-error.py.
+uses: space
+inputs:
+  - key: s
+    label: {en: "Step: litres more, and ten times as many kelvin", vi: "Bước: thêm bao nhiêu lít, và gấp mười lần số kelvin"}
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 10
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 152
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 16
+readout:
+  - key: tile
+    label: {en: "Change on the flat tile", vi: "Biến thiên trên miếng phẳng"}
+    unit: "mbar"
+    digits: 1
+  - key: sheet
+    label: {en: "Change on the sheet", vi: "Biến thiên trên mặt cong"}
+    unit: "mbar"
+    digits: 1
+  - key: extra
+    label: {en: "The tile gives too much by", vi: "Miếng phẳng cho dư"}
+    unit: "%"
+    digits: 1
+say:
+  large:
+    en: "With a step like this the sheet bends away from the tile. Make the step smaller."
+    vi: "Với bước lớn như vậy, mặt cong uốn ra khỏi miếng phẳng. Hãy thu nhỏ bước."
+  medium:
+    en: "The gap closes. Half the step has half the error in percent, and a quarter of it in millibar."
+    vi: "Khe hở khép lại. Bước nhỏ đi một nửa thì sai số tính theo phần trăm còn một nửa, tính theo milibar còn một phần tư."
+  small:
+    en: "You can hardly see the gap. For small steps the two slopes are enough."
+    vi: "Bạn gần như không còn thấy khe hở. Với bước nhỏ, hai độ dốc là đủ."
+# By hand: the tile gives s x (10 x 4.15723 - 62.35847) mbar; the sheet gives this times 20/(20 + s), and so the tile is 5 s percent too much.
+checks:
+  - in: {s: 10, turn: 152, tilt: 16}
+    out: {tile: -207.8615654500, sheet: -138.5743769667, extra: 50, say: large}
+  - in: {s: 4, turn: 152, tilt: 16}
+    out: {tile: -83.1446261800, sheet: -69.2871884833, extra: 20, say: medium}
+  - in: {s: 1, turn: 0, tilt: 16}
+    out: {tile: -20.7861565450, sheet: -19.7963395667, extra: 5, say: small}
