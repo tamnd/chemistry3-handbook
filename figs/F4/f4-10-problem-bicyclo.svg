@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure f4-10-problem-bicyclo from figs/F4/f4-10-problem-bicyclo.py, function problem_bicyclo; fig:rin-problem-cages -->
-<metadata id="m3-figure">{"name": "f4-10-problem-bicyclo", "source": "figs/F4/f4-10-problem-bicyclo.py", "function": "problem_bicyclo", "labels": ["fig:rin-problem-cages"], "sha256": "212eb1b83e96d306829499fb63ede15bfe79623c8c60329e930dbcd9a69bad9f", "kind": "structure", "alt": "Four numbered skeletons. 1: a ring of five and a ring of four with a shared side. 2: a ring of six with a bridge of two corners across it. 3: a ring of six and a ring of three with a shared side. 4: a ring of six with one corner as a bridge across it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-problem-bicyclo", "source": "figs/F4/f4-10-problem-bicyclo.py", "function": "problem_bicyclo", "labels": ["fig:rin-problem-cages"], "sha256": "fb6f963d39dba41ef165c5858ba2b4bd6c3ab4d2663bcf3006cec623f003cd49", "kind": "structure", "alt": "Four numbered skeletons. 1: a ring of five and a ring of four with a shared side. 2: a ring of six with a bridge of two corners across it. 3: a ring of six and a ring of three with a shared side. 4: a ring of six with one corner as a bridge across it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
