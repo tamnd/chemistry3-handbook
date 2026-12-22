@@ -225,7 +225,7 @@ iodine-tincture:
   looked: 2026-12-22
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "add vitamin C until the colour is gone, then the sink with water", vi: "cho vitamin C đến khi mất màu, rồi đổ vào bồn rửa, xả nước"}
-  note: "The pictograms are those of iodine and ethanol, and a pack can have fewer. In drops, with gloves; it stains, and vitamin C takes the stain away. Not for a person with an allergy to iodine. Never with ammonia or a cleaning product."
+  note: "The pictograms are those of iodine and ethanol, and a pack can have fewer. At school in drops. An undergraduate lab can measure it once with a syringe without a needle, inside the limit. With gloves; it stains, and vitamin C takes the stain away. Not for a person with an allergy to iodine. Never with ammonia or a cleaning product."
 citric-acid:
   name: {en: "citric acid", vi: "citric acid"}
   words: {en: ["citric acid"], vi: ["citric acid", "axit chanh"]}
