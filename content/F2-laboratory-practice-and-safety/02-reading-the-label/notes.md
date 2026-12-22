@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-In June 1967 the six countries of the European Economic Community agreed on one label for dangerous substances. It had to carry the name, the maker, a symbol, and phrases about the risks from a fixed list. The symbols were black on orange-yellow, and each of them had to cover at least one tenth of the label [@eec1967]. If you find an old bottle with an orange square, this is where it comes from.
+In June 1967 the six countries of the European Economic Community agreed on one label for dangerous substances. It had to carry the name, the maker, a symbol, and phrases about the risks from a fixed list. The symbols were black on orange-yellow, and each of them had to cover at least one tenth of the label [@eec1967]. If you find an old bottle with an orange square, this is where it comes from. Such a bottle stays closed, and an adult takes it to the collection of hazardous waste.
 
 The text had borders for liquids that burn as well: a flash point below 21 °C for the stronger class, and up to 55 °C for the weaker one. Today they are 23 °C and 60 °C. No liquid has changed since then. People moved the border, and a liquid with a flash point of 22 °C went from one class to the other.
 
@@ -14,7 +14,7 @@ Other countries had rules of their own, which is a trouble for a drum that is sh
 
 ## Where it is used today
 
-Look for the letters "UFI:" on a cleaner that was sold in the European Union, with a short code of letters and digits after them. The maker has reported what is in the mixture, and the code leads to this report [@clp2026, Annex VIII, Part A, 5]. A label has no room for a recipe. But when somebody calls because a child has swallowed something, the code read out over the telephone says which mixture it was. So have the bottle in your hand when you call.
+Look for the letters "UFI:" on a cleaner that was sold in the European Union, with a short code of letters and digits after them. The maker has reported what is in the mixture, and the code leads to this report [@clp2026, Annex VIII, Part A, 5]. A label has no room for a recipe. But when a child has swallowed something, somebody calls the poison centre or the emergency number of the country, and the code read out over the telephone says which mixture it was. So have the bottle beside you when you call, with its lid closed.
 
 ## Where it goes
 
