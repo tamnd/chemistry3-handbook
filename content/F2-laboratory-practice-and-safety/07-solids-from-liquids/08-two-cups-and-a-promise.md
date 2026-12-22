@@ -64,7 +64,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 
 6. Measure the temperature of the room. Weigh the cup with all in it, without the saucer, and with the spoon once more. What is missing since step 5 is water that went into the air.
 7. Tip the cup over a second one and let the solution run out from between the crystals for an hour. Hold the crystals back with the spoon.
-8. Put the spoon back into the cup and weigh it with the wet crystals. Lay a coffee filter over it against the dust, and let it dry on its shelf. Weigh it once a day, always with the spoon, until two weighings agree within 0.2 g. If your scale has steps of 1 g, they show the same number. At the end subtract the mass of the empty cup with its spoon from step 1.
+8. Put the spoon back into the cup and weigh it with the wet crystals. Lay a coffee filter over it against the dust, and let it dry on its shelf. Weigh it once a day, always with the spoon, until two weighings agree within 0.2 g. On a scale with steps of 1 g they have to be equal. At the end subtract the mass of the empty cup with its spoon from step 1.
 
 ::: figure fig:cry-lab-cups {fig=f2-07-lab-two-cups width=1}
 (a) The cups stand in warm water and are stirred. (b) A few grains of the same solid fall into the clear, cool solution. (c) After the wait the solution runs off for an hour. (d) The wet crystals dry in open air.
