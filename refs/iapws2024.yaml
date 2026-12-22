@@ -1,0 +1,8 @@
+key: iapws2024
+type: report
+title: "Revised Release on the Ionization Constant of H2O, IAPWS R11-24"
+publisher: International Association for the Properties of Water and Steam
+year: 2024
+url: http://www.iapws.org/relguide/Ionization.pdf
+open: true
+note: The ion product of water from 0 to 1000 °C, an equation and a table. Table 3 has 13.99 at 25 °C and 0.1 MPa.

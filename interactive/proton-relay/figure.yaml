@@ -1,0 +1,41 @@
+# P2, chapter 8. A chain of five water molecules. The reader moves the charge from the left end to the right end, and
+# one proton is marked. The chain is flat and straight, with 2.8 angstroms from O to O and 1.0 from O to H: choices for
+# the drawing. The still picture is figs/P2/p2-08-proton-relay.py.
+inputs:
+  - key: step
+    label: {en: "Steps of the charge", vi: "Số bước của điện tích"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 0
+readout:
+  - key: charge
+    label: {en: "The charge has moved", vi: "Điện tích đã đi"}
+    unit: "Å"
+    digits: 1
+  - key: proton
+    label: {en: "The marked proton has moved", vi: "Proton được đánh dấu đã đi"}
+    unit: "Å"
+    digits: 1
+say:
+  start:
+    en: "The molecule at the left has one proton too many. Move the slider and follow the charge. Then go back and follow the marked proton."
+    vi: "Phân tử bên trái thừa một proton. Kéo thanh trượt và theo dõi điện tích. Sau đó quay lại và theo dõi proton được đánh dấu."
+  way:
+    en: "A proton is between two molecules. For a moment both of them hold it."
+    vi: "Một proton đang ở giữa hai phân tử. Trong khoảnh khắc đó cả hai cùng giữ nó."
+  held:
+    en: "One molecule has three hydrogen atoms, and it carries the charge. Each proton that moved went one place only."
+    vi: "Một phân tử có ba nguyên tử hydrogen và mang điện tích. Mỗi proton đã di chuyển chỉ đi một chỗ."
+  end:
+    en: "The charge is at the other end. No atom made that journey. All the molecules now point the other way, so they must turn before the chain can work from the left again."
+    vi: "Điện tích đã ở đầu kia. Không nguyên tử nào đi hết quãng đường đó. Các phân tử giờ quay ngược hướng, nên chúng phải xoay lại trước khi dây chuyền hoạt động từ bên trái lần nữa."
+checks:
+  - in: {step: 0}
+    out: {charge: 0, proton: 0, say: start}
+  - in: {step: 1}
+    out: {charge: 2.8, proton: 0, say: held}
+  - in: {step: 1.5}
+    out: {proton: 0.4, say: way}
+  - in: {step: 4}
+    out: {charge: 11.029846833736729, proton: 0.8, say: end}
