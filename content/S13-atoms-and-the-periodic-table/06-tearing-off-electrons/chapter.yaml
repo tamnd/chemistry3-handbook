@@ -1,0 +1,33 @@
+title: Tearing Off Electrons
+budget: 32
+concepts: [electron-shell]
+figures:
+  - s13-06-eleven-bars-no-words
+  - s13-06-three-views-ionised-sodium
+  - s13-06-price-tag
+  - s13-06-pull-costs-energy
+  - s13-06-how-it-is-measured
+  - s13-06-threshold-light
+  - s13-06-peel-sodium
+  - s13-06-sodium-prices-to-scale
+  - s13-06-sodium-prices-tens
+  - s13-06-why-the-next-costs-more
+  - s13-06-three-questions
+  - s13-06-near-is-strong
+  - s13-06-pull-is-not-shared
+  - s13-06-fences
+  - s13-06-jumps-as-ratios
+  - s13-06-shells-of-sodium
+  - s13-06-four-atoms-four-fences
+  - s13-06-find-the-fence
+  - s13-06-fence-check
+  - s13-06-saw-of-36
+  - s13-06-peaks-and-valleys
+  - s13-06-helium-to-lithium
+  - s13-06-neon-to-sodium
+  - s13-06-potassium-starts-a-new-one
+  - s13-06-shells-one-to-twenty
+  - s13-06-full-shell-is-a-count
+sims: []
+data: [P1/moore-1958]
+sources: [moore1958, kramida2024, taber2003, tan2009]
