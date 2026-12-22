@@ -184,6 +184,68 @@ entries:
     vi: bảng tuần hoàn
     home: S13
     source: GDPT 2018
+  - en: electron
+    vi: electron
+    home: S13
+    source: GDPT 2018
+  - en: alpha particle
+    vi: hạt alpha
+    home: S13
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: proton
+    vi: proton
+    home: S13
+    source: GDPT 2018
+  - en: neutron
+    vi: neutron
+    home: S13
+    source: GDPT 2018
+  - en: symbol of an atom
+    vi: kí hiệu nguyên tử
+    home: S13
+    source: GDPT 2018
+    note: "the symbol with the mass number and the atomic number"
+  - en: relative atomic mass
+    vi: nguyên tử khối
+    home: S13
+    source: GDPT 2018
+  - en: share of an isotope
+    vi: phần trăm số nguyên tử của đồng vị
+    home: S13
+    source: choice of this project
+    note: "the share of the atoms, and not of the mass. No school textbook was opened for this term yet"
+  - en: group
+    vi: nhóm
+    home: S13
+    source: GDPT 2018
+    note: "a column of the periodic table"
+  - en: period
+    vi: chu kì
+    home: S13
+    source: GDPT 2018
+    note: "a row of the periodic table"
+  - en: periodic law
+    vi: định luật tuần hoàn
+    home: S13
+    source: GDPT 2018
+  - en: noble gas
+    vi: khí hiếm
+    home: S13
+    source: GDPT 2018
+  - en: alkali metal
+    vi: kim loại kiềm
+    home: S13
+    source: GDPT 2018
+  - en: halogen
+    vi: halogen
+    home: S13
+    source: GDPT 2018
+  - en: radioactive decay
+    vi: phân rã phóng xạ
+    home: S13
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
