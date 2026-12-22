@@ -935,47 +935,54 @@
     en: stereodescriptor
   forms:
     en: [stereodescriptors]
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/03-r-and-s
   prerequisites: [wedge-drawing, systematic-name]
 - id: e-z-isomers
   term:
     en: E and Z isomers
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/04-e-and-z
   prerequisites: [stereodescriptor]
 - id: meso-form
   term:
     en: meso form
   forms:
     en: [meso forms]
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/05-many-centres
   prerequisites: [stereodescriptor]
+- id: molecular-graph
+  term:
+    en: molecular graph
+  forms:
+    en: [molecular graphs]
+  home: F4/12-lines-for-computers/01-a-molecule-as-a-list
+  prerequisites: [skeletal-formula]
 - id: line-notation
   term:
     en: line notation
   forms:
     en: [line notations]
-  home: F4/12-lines-for-computers
-  prerequisites: [skeletal-formula]
+  home: F4/12-lines-for-computers/02-walk-and-write
+  prerequisites: [molecular-graph]
 - id: inchi
   term:
     en: InChI
   forms:
     en: [InChIs]
-  home: F4/12-lines-for-computers
+  home: F4/12-lines-for-computers/05-inchi-in-layers
   prerequisites: [line-notation]
 - id: inchikey
   term:
     en: InChIKey
   forms:
     en: [InChIKeys]
-  home: F4/12-lines-for-computers
+  home: F4/12-lines-for-computers/06-numbers-that-find-a-bottle
   prerequisites: [inchi]
 - id: cas-number
   term:
     en: CAS number
   forms:
     en: [CAS numbers]
-  home: F4/12-lines-for-computers
+  home: F4/12-lines-for-computers/06-numbers-that-find-a-bottle
   prerequisites: [chemical-formula]
 - id: nonproprietary-name
   term:

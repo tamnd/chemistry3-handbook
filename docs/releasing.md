@@ -9,9 +9,9 @@ A release of chemistry3-handbook is a tag `vX.Y.Z` on main with the PDF and the 
 
 The release v0.1.0 has no book, because no chapter was on main. A chapter now comes to main a section at a time: in a draft volume a missing part of a chapter is a warning (S002). So the text reaches the readers when it is ready, and not when the whole chapter is.
 
-The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com from a workstation.
+The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com from a workstation. The workflow [site.yml](../.github/workflows/site.yml) builds the whole website with its checks each day on main and before the tag of a patch release, and it deploys nothing. It finds faults that `chb check` does not see, such as a sign that KaTeX does not take or a link to a place that is gone.
 
-**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes on a branch, runs CI on the branch, merges it with a pull request, tags the commit on main and waits for the books. Other pull requests can come to main at the same time. A change that comes in during the last minute is in the books of the release, and its note is in the next one. When CI is red, it stops, and main has a fault to repair. When an issue with the label `safety` is open, it stops as well and names the issue, because a sentence that can hurt a reader must not go into a book. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release. The setting "Allow GitHub Actions to create and approve pull requests" of the repository must be on.
+**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes on a branch, runs CI and the full build of the website on the branch, merges it with a pull request, tags the commit on main and waits for the books. Other pull requests can come to main at the same time. A change that comes in during the last minute is in the books of the release, and its note is in the next one. When CI or the build of the website is red, it stops, and main has a fault to repair. When an issue with the label `safety` is open, it stops as well and names the issue, because a sentence that can hurt a reader must not go into a book. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release. The setting "Allow GitHub Actions to create and approve pull requests" of the repository must be on.
 
 ## When to release
 
@@ -46,7 +46,7 @@ A minor release takes these steps. So does a patch whose notes need the hand of 
    The script writes the section `## [X.Y.Z] - YYYY-MM-DD` at the top of the releases in `CHANGELOG.md`, with one heading for each kind of change, and removes the files of `changes/`. Give another day with `--date YYYY-MM-DD`. Read the section as a reader would, and correct its words in the pull request. A note that is merged to main while the pull request is open stays in `changes/`, and CI asks for it: reset the branch to main and join again, or leave the merge for after the release. Merge the pull request.
 3. When the release needs a new chb, release chemistry3-agent first. Then open a pull request that changes `agent_version` in `EDITION`, with the result of `chb check` against the new pin. Merge it.
 4. Open the books of the prerelease `draft` and look at them: the title page, a page with a figure, a page with a table. The date in its notes shows whether they have the newest text.
-5. Push the tag:
+5. Build the website at main with `gh workflow run site.yml`, and wait until it is green. Then push the tag:
 
    ```sh
    git fetch && git tag -a vX.Y.Z -m "Chemistry 3.0 vX.Y.Z" origin/main && git push origin vX.Y.Z

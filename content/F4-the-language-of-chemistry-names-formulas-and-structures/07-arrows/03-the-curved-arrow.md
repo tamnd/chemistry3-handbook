@@ -94,7 +94,7 @@ Look at the signs. While the pair was shared, one electron of it counted for car
 
 ## Four mistakes {#sec:arr-mistakes}
 
-Nearly all wrong arrows are of four kinds. Three questions find them, in this order. Is there a pair at the tail? Is there room at the head? Do the electrons and the charge agree?
+Here are four kinds of wrong arrow. Three questions find them, in this order. Is there a pair at the tail? Is there room at the head? Do the electrons and the charge agree?
 
 *No pair at the tail.* This is the arrow that starts at the proton, on the left in @fig:arr-from-proton.
 
@@ -107,7 +107,7 @@ Nearly all wrong arrows are of four kinds. Three questions find them, in this or
 :::
 
 ::: figure fig:arr-from-proton {fig=f4-07-arrow-from-proton width=1}
-The most common wrong arrow, and what there is at each tail.
+An arrow that starts at the proton, and the good pair of arrows. Look at what there is at each tail.
 :::
 
 *Too much at the head.* In @fig:arr-five-bonds a hydroxide ion gives a pair to the carbon atom of $\ce{CH3Cl}$. That carbon atom has four bonds already. With one arrow it would have five, or 10 electrons, and there is no room for them. A second arrow has to take a pair away.

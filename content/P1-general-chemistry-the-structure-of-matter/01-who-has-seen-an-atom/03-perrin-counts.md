@@ -16,7 +16,11 @@ Perrin had a simple and bold thought. If a grain in water is kicked about like a
 Air and grains, drawn by the same rule. The step that leaves half is 5.9 km for the air [@williams2024] and 29 µm for one of Perrin's grains. The numbers on the right say what share of all lies between two lines. The colder air high up is left out.
 :::
 
-Why equal shares? Think of the air as a pile of thin layers. A layer is held up by the layer below it, which presses a little more than the layer above. That little more carries the weight of the molecules in the layer. Where there are half as many molecules, there is half the weight to carry, so the change from one layer to the next is half as large as well. The loss is always the same share of what is there.
+Why equal shares? Think of the air as a pile of thin layers. A layer is held up by the layer below it, which presses a little more than the layer above. That little more carries the weight of the molecules in the layer. Where there are half as many molecules, there is half the weight to carry, so the change from one layer to the next is half as large as well. The loss is always the same share of what is there. The arrows in @fig:ato-layers-of-air say the same.
+
+::: figure fig:ato-layers-of-air {fig=p1-01-layers-of-air width=1}
+Three layers of air, each as thick as one half height. The push from below carries two things: the push from above and the weight of the layer. With half the molecules all three arrows are half as long. The dots are only counters, for a real layer has far too many molecules to draw.
+:::
 
 How large a share? That depends on the weight of *one* particle. Make each particle twice as heavy, and each layer has twice as much to carry. The numbers then fall twice as fast, and the half height is half as large. This is the sentence that Perrin needed:
 

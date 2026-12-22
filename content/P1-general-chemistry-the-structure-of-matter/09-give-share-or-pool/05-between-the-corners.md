@@ -30,6 +30,12 @@ The measured value is 1.08 D [@nelson1967]. The share is $1.08/6.12 = 0.18$, so 
 *Sodium chloride in the gas.* The length is 236.1 pm, and one whole charge would give 11.34 D. Measured are 9.00 D. The share is $9.00/11.34 = 0.79$, so 79 percent has moved.
 :::
 
+The share is a part of a length, and you can draw it. @fig:bon-dipole-ruler does this for both molecules.
+
+::: figure fig:bon-dipole-ruler {fig=p1-09-dipole-ruler width=1}
+The share of a charge as a part of a bar. Each bar is as long as the bond above it and stands for one whole charge at each nucleus. The coloured part is the measured dipole moment.
+:::
+
 So even in $\ce{NaCl}$, the best-known ionic substance, the count does not come to 100. One reason is easy to see in a picture. The positive ion pulls on the cloud of its neighbour, and the cloud leans back a little. @fig:bon-pull-against-pull puts six molecules on one line.
 
 ::: figure fig:bon-pull-against-pull {fig=p1-09-pull-against-pull width=1}
@@ -131,7 +137,11 @@ Shared pairs in three solids. (a) In diamond each carbon atom has four neighbour
 
 Diamond and silica have no molecules at all. The shared pairs go from atom to atom through the whole piece. To break such a solid you have to break strong bonds, so it is hard, and it splits when it gives way. We call it a [network solid]{.idx}.
 
-Candle wax has shared pairs too, and they are no weaker. The C-H and C-C bonds in it are like those in petrol. But they end at the end of each molecule. From one molecule to the next there is only a weak pull. When your nail goes into the wax, the molecules slide past each other, and no shared pair breaks. When wax melts, the molecules come loose and stay whole.
+Candle wax has shared pairs too, and they are no weaker. The C-H and C-C bonds in it are like those in petrol. But they end at the end of each molecule. From one molecule to the next there is only a weak pull. When your nail goes into the wax, the molecules slide past each other, and no shared pair breaks (@fig:bon-nail-in-wax). When wax melts, the molecules come loose and stay whole.
+
+::: figure fig:bon-nail-in-wax {fig=p1-09-nail-in-wax width=1}
+A nail in wax, as a drawing. Each zigzag is one molecule, much shorter here than in a candle, and the nail is far too sharp. The molecules move out of the way. Count the corners before and after: every molecule is still whole.
+:::
 
 That is the answer to the third question of the opening. The wax gives way because the weak places are *between* its molecules. How strong this weak pull is, and where it comes from, is a question for Chapter 14.
 

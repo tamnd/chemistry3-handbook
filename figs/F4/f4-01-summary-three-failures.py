@@ -5,13 +5,13 @@ from _f4_names import COUNT, MARK, MINUS, STRUT, card, page, tint
 from chb.figlib import FULL, figure
 
 ROWS = (("one thing, many names", ("baking soda", "E 500(ii)"), "costs time", "look for a formula", "or a number", COUNT),
-        ("one name, many things", ("soda",), "somebody takes the wrong one", "ask: which one?", "then weigh", MINUS),
+        ("one name, many things", ("soda",), "somebody takes the wrong one", "ask: which one?", "find the formula", MINUS),
         ("a name that misleads", ("sugar of lead",), "somebody trusts a poison", "ask what is inside,", "not how it sounds", MINUS))
 
 
 @figure("f4-01-summary-three-failures", size=(FULL, 2.5), aspect="auto", kind="map",
         alt="A table with three rows. One thing, many names, as baking soda and E 500(ii): costs time; look for a formula or a "
-            "number. One name, many things, as soda: somebody takes the wrong one; ask which one, then weigh. A name that misleads, "
+            "number. One name, many things, as soda: somebody takes the wrong one; ask which one, and find the formula. A name that misleads, "
             "as sugar of lead: somebody trusts a poison; ask what is inside.")
 def summary_three_failures(c):
     page(c, FULL, 2.5)

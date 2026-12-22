@@ -6,8 +6,8 @@ The green salt from the first page has a violet twin. The formula is the same, $
 
 Werner knew such pairs for years before he had this one. In his Nobel lecture of 1913 he spoke of more than twenty series of cobalt salts that come as twins [@nobel1913]. So what can still be different, when all the pieces are the same? @fig:cpx-green-violet has the answer.
 
-::: figure fig:cpx-green-violet {fig=f4-04-octahedron-cis-trans width=1}
-The ion $\ce{[CoCl2(NH3)4]+}$ in its two forms. In the violet one the two chlorines are neighbours. In the green one the cobalt is between them.
+::: figure fig:cpx-green-violet {fig=f4-04-octahedron-cis-trans width=1 interactive=octahedron-cis-trans}
+The ion $\ce{[CoCl2(NH3)4]+}$ in its two forms. In the violet one the two chlorines are neighbours. In the green one the cobalt is between them. On the web page you choose the place of the second chlorine and turn the model.
 :::
 
 The place is different. A formula says who is there, and it does not say where. This section gives you two short words for the place, and a way to count how many places there are.
@@ -30,8 +30,8 @@ The words are Latin. *Cis* means on this side and *trans* means across, as in tr
 
 A chemist takes such a complex into the hand as a model of balls and sticks. @fig:cpx-models shows both from the side. The platinum and its four neighbours lie flat like a coin.
 
-::: figure fig:cpx-models {fig=f4-04-square-model width=1}
-Models of the two platinum complexes, seen from a little above the plane. The balls are not to scale. In the cis form the two chlorines are on the same side.
+::: figure fig:cpx-models {fig=f4-04-square-model width=1 interactive=square-model}
+Models of the two platinum complexes, seen from a little above the plane. The balls are not to scale. In the cis form the two chlorines are on the same side. On the web page you turn a square with its two chlorines and see which forms it can become.
 :::
 
 ::: pitfall

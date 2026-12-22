@@ -1,0 +1,13 @@
+key: weininger1988
+type: article
+authors: [David Weininger]
+title: "SMILES, a chemical language and information system. 1. Introduction to methodology and encoding rules"
+journal: Journal of Chemical Information and Computer Sciences
+volume: 28
+number: 1
+pages: 31-36
+year: 1988
+doi: 10.1021/ci00057a005
+accessed: 2026-12-23
+open: false
+note: We read the title and the data of the paper in the record of Crossref, and not the paper. The rules in the book come from the OpenSMILES specification.

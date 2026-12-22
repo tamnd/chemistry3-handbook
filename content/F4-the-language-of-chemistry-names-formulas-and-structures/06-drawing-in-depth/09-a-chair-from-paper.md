@@ -49,6 +49,7 @@ The template and the two chairs that you fold from it. In the printed book the t
 | Chair | 7.7 cm | 2.93 Å |
 | Both flaps on the same side, the boat | 6.7 cm | 2.55 Å |
 
+- **The flat row.** Its two numbers do not belong to one shape. Your flat paper has 109.5° at corners 1 and 4 and more at the other four. The molecule in that row would be a hexagon with six equal angles, and on the scale of your paper it is 8.0 cm from 1 to 4. The other two rows fit each other.
 - **Three feet.** With corner 1 up, the ring rests on corners 2, 4 and 6. After the flip it rests on 1, 3 and 5. High and low go round the ring by turns, though you folded only two flaps.
 - **Red and blue.** In the first chair a red dot marks an upright place. On the upper face they are the high corners, where upright means up. On the lower face they are the low corners, where upright means down. After the flip the blue dots are the upright ones.
 - **The arrow.** It still points up. Before the flip it leaned outward, and after it the arrow stands upright. A dot on the upper face stays on the upper face, because your hands folded the paper and did not turn it over.

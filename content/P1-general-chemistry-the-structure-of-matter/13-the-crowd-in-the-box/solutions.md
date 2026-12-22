@@ -107,11 +107,15 @@ Without a calculator: 10 L at 10 bar would fill 100 L at 1 bar. One mole needs a
 1. 3.06 times the volume and 1.45 times the width. 2. From 10 m to the surface: 1.97 times, against 1.49 times. 3. The air in the lungs grows in the same way.
 :::
 
-::: solution exr:gas-diver
+:::: solution exr:gas-diver
 1. At 20 m the pressure is $101.3 + 20 \times 9.81 = 297.5$ kPa, nearly three times that of the surface. The volume grows by $\frac{297.5}{101.3} \times \frac{293.15}{281.15} = 2.937 \times 1.0427 = 3.06$. The width grows with the cube root, 1.45. The temperature does little here, and the pressure nearly all.
-2. At 10 m there are 199.4 kPa. From 20 m to 10 m the factor is $297.5/199.4 = 1.49$, and from 10 m up it is $199.4/101.3 = 1.97$. The same 98 kPa are a third of the pressure down there and half of it near the top.
+2. At 10 m there are 199.4 kPa. From 20 m to 10 m the factor is $297.5/199.4 = 1.49$, and from 10 m up it is $199.4/101.3 = 1.97$. The same 98 kPa are a third of the pressure down there and half of it near the top. @fig:gas-solution-bubble shows the steps.
 3. A lung is a bag of air. Whoever fills it at 10 m and holds the breath has air for two lungs at the surface, and the chest cannot stretch that far. The lung tears. So a diver breathes all the time, and goes up slowly, above all on the last metres. This can happen in a swimming pool too.
+
+::: figure fig:gas-solution-bubble {fig=p1-13-solution-bubble width=1}
+The same air at three depths, without the change of the temperature. The volume is 1 at 20 m. The circles are drawn with the right widths, and the bars show the volumes.
 :::
+::::
 
 ::: answer exr:gas-flask
 2. 40.0 g/mol, argon. 3. The mass of the empty flask, 154.20 g. 4. Nothing.
@@ -226,16 +230,20 @@ Between the bottom and the top of the layer the pressure differs by the weight o
 3. $k_\mathrm{B} = 1.11\times10^{-23}$ J/K and $N_\mathrm{A} = 7.5\times10^{23}$ per mole. 4. After 29 µm for the grains, and after 5.5 km for the air.
 :::
 
-::: solution exr:gas-perrin-grains
+:::: solution exr:gas-perrin-grains
 1. The steps leave $47/100 = 0.47$, $22.6/47 = 0.48$ and $12/22.6 = 0.53$. That is about one half each time. The last count is the smallest one, and chance moves it most.
-2. A layer with the area $S$ and the small height $h$ holds $nSh$ grains with the weight $nSh\,m'g$. The pressure below must be larger than the one above by this weight on each square metre, $n\,m'gh$. With $p = nk_\mathrm{B}T$ the pressure can only fall if $n$ falls. The share that is lost is
+2. A layer with the area $S$ and the small height $h$ holds $nSh$ grains with the weight $nSh\,m'g$. The pressure below must be larger than the one above by this weight on each square metre, $n\,m'gh$ (@fig:gas-solution-layer). With $p = nk_\mathrm{B}T$ the pressure can only fall if $n$ falls. The share that is lost is
 $$ \frac{\Delta n}{n} = \frac{m'gh}{k_\mathrm{B}T}, $$
 and $n$ has dropped out on the right. So equal steps take equal shares, wherever you start. That is what the letter $\mathrm{e}$ is for. The top of the exponent, $m'gh$, is the energy to lift one grain by $h$. This is the same rule as in @eq:gas-tail: an energy, divided by the energy that heat can give.
 3. A grain has the volume $\tfrac43\pi(0.212\times10^{-6})^3 = 3.99\times10^{-20}$ m³. In water it weighs as much as a mass of $3.99\times10^{-20} \times (1194 - 998) = 7.82\times10^{-18}$ kg. Over 90 µm $m'gh = 7.82\times10^{-18} \times 9.81 \times 90\times10^{-6} = 6.90\times10^{-21}$ J, and $\ln(100/12) = 2.12$. So $k_\mathrm{B}T = 3.26\times10^{-21}$ J and $k_\mathrm{B} = 1.11\times10^{-23}$ J/K. Then $N_\mathrm{A} = 8.314/(1.11\times10^{-23}) = 7.5\times10^{23}$. That is 24 percent more than the value of today.
 
    Perrin himself got $7.05\times10^{23}$ from this series. With larger grains, which were more alike, he got $6.82\times10^{23}$ (p. 154). We do not know the density and the temperature of this series, so do not expect his number. The radius counts three times: 1 percent more in the radius is 3 percent more in the volume. But look at what he did. With a microscope, a scale and a law of gases, he weighed a molecule.
 4. Half is left after $h = 90 \times \ln 2/2.12 = 29.4$ µm. For air take the mass of one mole: $h = \frac{RT\ln 2}{Mg} = \frac{8.314 \times 273.15 \times 0.6931}{0.02897 \times 9.81} = 5540$ m. One grain has the weight in water of about 160 million molecules of air, so its "atmosphere" is that much lower.
+
+::: figure fig:gas-solution-layer {fig=p1-13-solution-layer width=0.8}
+Part 2. The grains of one thin layer, and what pushes on it. The push from below carries the push from above and the weight of the grains in the layer.
 :::
+::::
 
 ::: hint exr:gas-twenty-discs
 Let $\Delta x$ and $\Delta y$ lead from one centre to the other, and let $u$ be the difference of the velocities along this line. If $u$ says that the discs come nearer, take $u$ off one velocity and add it to the other, each time in the direction of the line. Do this only while they come nearer, or two discs will stick together.

@@ -56,7 +56,11 @@ There is a limit to the rule. The brightness of the lines depends on how the ato
 
 The wire in the first lamp of this chapter contains tungsten. Why can you not read tungsten from its light?
 
-Because the atoms in a wire touch. Each one disturbs the levels of its neighbours, and the levels of so many atoms spread out into broad bands. Then almost every energy difference occurs, and you see all colours. A hot wire tells you its temperature, but not its name. The sharp code needs free atoms, far apart, and that means a thin gas.
+Because the atoms in a wire touch. Each one disturbs the levels of its neighbours, and the levels of so many atoms spread out into broad bands (@fig:lin-levels-spread). Then almost every energy difference occurs, and you see all colours. A hot wire tells you its temperature, but not its name. The sharp code needs free atoms, far apart, and that means a thin gas.
+
+::: figure fig:lin-levels-spread {fig=p1-05-levels-spread width=1}
+What happens to three levels when many atoms come close. This is a drawing of the idea, with invented levels. On the left the atoms are free, and three jumps give three lines. On the right the levels have spread into bands, and jumps of every length are possible.
+:::
 
 The lamp in your room is probably a white LED, and @fig:lin-white-led-two-parts has its spectrum. It has no lines either. It is made of two broad parts, and their mixture looks white to the eye.
 

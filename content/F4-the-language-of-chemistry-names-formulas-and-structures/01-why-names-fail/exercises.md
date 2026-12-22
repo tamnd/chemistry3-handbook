@@ -87,7 +87,7 @@ In the store room of a school stands a jar with a white powder. The label, writt
 
 1. Write the three coloured lines with names of today.
 2. How many grams of carbon dioxide can come from 4.0 g of saleratus? Give both answers. Does the difference spoil the bread?
-3. One unit of cream of tartar, 188.177 g/mol, gives up one $\ce{H+}$. Is 9.0 g enough in both cases? What would you guess about the powder that the writer of the recipe had?
+3. One unit of cream of tartar, 188.176 g/mol, gives up one $\ce{H+}$. Is 9.0 g enough in both cases? What would you guess about the powder that the writer of the recipe had?
 :::
 
 ::: figure fig:nam-problem-recipe {fig=f4-01-problem-old-recipe width=1}

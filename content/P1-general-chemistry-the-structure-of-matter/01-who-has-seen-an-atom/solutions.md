@@ -157,7 +157,13 @@ The radius has only two digits. Between 0.135 and 0.145 µm the result moves by 
 2. $n\,a^2$. 3. $a_1^2 + a_2^2 + \dots + a_n^2$. 4. Both have a typical distance of 10 m, so the track does not tell the steps.
 :::
 
-::: solution exr:ato-steps-in-a-plane
+:::: solution exr:ato-steps-in-a-plane
+@fig:ato-solution-two-arrows shows the two arrows.
+
+::: figure fig:ato-solution-two-arrows {fig=p1-01-solution-two-arrows width=0.8}
+The distance $d$ and one more step $a$ at the angle $\theta$. For each step there is the opposite one, which is as likely.
+:::
+
 Put the first arrow along the $x$ axis. The new place is $(d + a\cos\theta,\ a\sin\theta)$. By Pythagoras
 $$ (d + a\cos\theta)^2 + (a\sin\theta)^2 = d^2 + 2ad\cos\theta + a^2(\cos^2\theta + \sin^2\theta), $$
 and the bracket is 1. In the mean over many walkers each direction is equally likely. For every $\theta$ there is the opposite direction with $-\cos\theta$, equally often, so the last term gives zero. Each step adds $a^2$, whatever $d$ is. From zero, $n$ steps make $n\,a^2$. The coin on a line was the case where $\cos\theta$ is only $+1$ or $-1$.
@@ -165,7 +171,7 @@ and the bracket is 1. In the mean over many walkers each direction is equally li
 With different lengths each step adds its own square. Nothing in the argument needs equal steps.
 
 $100 \times 1^2 = 100$ and $1 \times 10^2 = 100$. The mean squares are equal. A hundred small steps and one large step look the same from far away. So the track of a grain cannot say how long the single kicks are, or how many there were. It gives only the product. This is why Perrin's straight lines are not the path.
-:::
+::::
 
 ::: answer exr:ato-fine-finger
 1. To 0.004 nm, which fits 60 times into 0.246 nm. 2. By 58 percent. 3. About 1900 spots and 3800 atoms.
