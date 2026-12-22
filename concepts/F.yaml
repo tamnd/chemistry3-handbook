@@ -316,14 +316,14 @@
     en: hydrate
   forms:
     en: [hydrates]
-  home: F4/03-ions-and-salts
+  home: F4/03-ions-and-salts/05-water-in-the-crystal
   prerequisites: [formula-unit]
 - id: stock-name
   term:
     en: Stock name
   forms:
     en: [Stock names]
-  home: F4/03-ions-and-salts
+  home: F4/03-ions-and-salts/04-the-roman-numeral
   prerequisites: [ion, chemical-formula]
 - id: cis-trans-isomers
   term:

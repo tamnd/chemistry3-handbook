@@ -1,0 +1,58 @@
+# F4, chapter 3. Ions as tiles as long as their charges. Each step lays one tile into the shorter row, and the first is a
+# positive one. The first place where both rows end together gives the formula, and more steps change nothing. The still
+# picture is figs/F4/f4-03-cross-rule-tiles.py.
+inputs:
+  - key: metal
+    label: {en: "Positive ion: 1 Na⁺, 2 Mg²⁺, 3 Al³⁺", vi: "Ion dương: 1 Na⁺, 2 Mg²⁺, 3 Al³⁺"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: other
+    label: {en: "Negative ion: 1 Cl⁻, 2 O²⁻, 3 N³⁻", vi: "Ion âm: 1 Cl⁻, 2 O²⁻, 3 N³⁻"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: tiles
+    label: {en: "Tiles on the table", vi: "Số thẻ trên bàn"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: plus
+    label: {en: "Positive charges", vi: "Số điện tích dương"}
+    unit: ""
+    digits: 0
+  - key: minus
+    label: {en: "Negative charges", vi: "Số điện tích âm"}
+    unit: ""
+    digits: 0
+say:
+  below:
+    en: "{plus} positive charges and {minus} negative. The lower row is short, so a negative ion comes next."
+    vi: "{plus} điện tích dương và {minus} điện tích âm. Hàng dưới ngắn hơn, nên tiếp theo là một ion âm."
+  above:
+    en: "{plus} positive charges and {minus} negative. The upper row is short, so a positive ion comes next."
+    vi: "{plus} điện tích dương và {minus} điện tích âm. Hàng trên ngắn hơn, nên tiếp theo là một ion dương."
+  done:
+    en: "Both rows end here: {plus} and {minus}. The numbers of tiles are the numbers in the formula. Try other ions."
+    vi: "Hai hàng kết thúc cùng chỗ: {plus} và {minus}. Số thẻ mỗi loại chính là chỉ số trong công thức. Hãy thử ion khác."
+  same:
+    en: "One tile each, and both rows have the length {plus}. Two equal charges need no small numbers in the formula."
+    vi: "Mỗi loại một thẻ, và hai hàng cùng dài {plus}. Hai điện tích bằng nhau thì công thức không cần chỉ số."
+# By hand: 2 x 3 = 3 x 2 for Al2O3, 1 x 3 = 3 x 1 for AlCl3, 3 x 2 = 2 x 3 for Mg3N2, 1 x 2 = 1 x 2 for MgO.
+checks:
+  - in: {metal: 3, other: 2, tiles: 1}
+    out: {plus: 3, minus: 0, p: 1, q: 0, say: below}
+  - in: {metal: 3, other: 2, tiles: 3}
+    out: {plus: 3, minus: 4, p: 1, q: 2, say: above}
+  - in: {metal: 3, other: 2, tiles: 5}
+    out: {plus: 6, minus: 6, p: 2, q: 3, say: done}
+  - in: {metal: 3, other: 1, tiles: 5}
+    out: {plus: 3, minus: 3, p: 1, q: 3, say: done}
+  - in: {metal: 2, other: 3, tiles: 5}
+    out: {plus: 6, minus: 6, p: 3, q: 2, say: done}
+  - in: {metal: 2, other: 2, tiles: 4}
+    out: {plus: 2, minus: 2, p: 1, q: 1, say: same}
