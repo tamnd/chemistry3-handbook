@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.62pt" height="118.36pt" viewBox="0 0 359.62 118.36">
 <!-- figure f2-12-words-that-measure from figs/F2/f2-12-words-that-measure.py, function words_that_measure; fig:nbk-words -->
-<metadata id="m3-figure">{"name": "f2-12-words-that-measure", "source": "figs/F2/f2-12-words-that-measure.py", "function": "words_that_measure", "labels": ["fig:nbk-words"], "sha256": "a41dc86ea1f74ecbc017334aeaea2dd73c797094b5aec5a1c93dd722a03c7620", "kind": "graph", "alt": "A table with three columns: the word, the entry in its place, and what it takes. warm: 40 °C, a thermometer in the water. some water: 50 mL, a measuring jug. a while: 16:25 to 16:34, the clock on the wall. until dry: 12.6 g on Thursday and on Friday, the scale, twice. washed well: two rinses, 15 mL each, the jug again. a white powder: grains of 1 mm, white, dry, the eye and a ruler."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-words-that-measure", "source": "figs/F2/f2-12-words-that-measure.py", "function": "words_that_measure", "labels": ["fig:nbk-words"], "sha256": "a3f342589612062e92380568ccbc77abac68e37bef01734c68c4180be10c0b3d", "kind": "graph", "alt": "A table with three columns: the word, the entry in its place, and what it takes. warm: 40 °C, a thermometer in the water. some water: 50 mL, a measuring jug. a while: 16:25 to 16:34, the clock on the wall. until dry: 12.6 g on Thursday and on Friday, the scale, twice. washed well: two rinses, 15 mL each, the jug again. a white powder: grains of 1 mm, white, dry, the eye and a ruler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -75,7 +75,7 @@ By this rule the good page is not finished. Few pages are. The rule tells you wh
 The same hour, written while it happened. Aim, plan and risk stand on the page before it. The notes in the margin are ours, and the numbers are made up.
 :::
 
-It is not a clean page. A number is struck out. In the middle stands something that nobody had planned, a filter that let sand through. On the last lines she has two ideas about the missing 0.6 g and cannot decide between them.
+It is not a clean page. A number is struck out. In the middle stands something that nobody had planned, a filter that let sand through. On the last lines she has an idea where the missing 0.6 g went, and a way to test it next time.
 
 ::: pitfall pit:nbk-clean-page (A good page is a clean page)
 Many people write notes on loose paper and copy them out in the evening, so that the book looks good. Then the book holds what they remember in the evening, and the paper with the numbers goes into the bin. A clean page can be a sign that the page was written later. Ask of a page whether it can be used, and not whether it is pretty.
@@ -101,7 +101,7 @@ Take the first pair. What lies in the dish is white and solid. That is safe, and
 
 This is no rule against thinking. The thought has a field of its own, and it should be a bold one. A student who makes aspirin and writes "aspirin, 2.1 g" has put a hope where an observation belongs. "White needles, 2.1 g" goes into *what I saw*. "I think it is aspirin, and the melting point will tell" goes into *what I think*.
 
-The test for the left column is short: *would a camera have caught it?* A camera sees a brown spot. It does not see rust.
+The test for the left column is short: *would a camera have caught it?* A camera sees a brown spot. It does not see rust. What a hand or an instrument notices counts as well: the glass feels cold, the display says 31.4 g.
 
 ## Words that measure {#sec:nbk-words-that-measure}
 

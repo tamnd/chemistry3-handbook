@@ -506,6 +506,13 @@
     en: [laboratory notebooks]
   home: F2/12-the-notebook/01-a-page-for-a-stranger
   prerequisites: []
+- id: raw-data
+  term:
+    en: raw data
+  forms:
+    en: []
+  home: F2/12-the-notebook/02-write-it-when-it-happens
+  prerequisites: [laboratory-notebook]
 - id: distillation
   term:
     en: distillation
