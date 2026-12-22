@@ -95,7 +95,7 @@ The number of protons is the number of electrons plus the charge: $10 - 1 = 9$, 
 ::: solution exr:zed-heavy-water
 (a) Common hydrogen has one proton and no neutron. Deuterium has one of each. The oxygen is the same as in common water. So the mass number of the molecule goes from $1 + 1 + 16 = 18$ to $2 + 2 + 16 = 20$.
 
-(b) "Isotope" says only which atom it is. Nobody has ever seen deuterium decay, and heavy water is not radioactive [@wikipediaheavywater2026]. The hydrogen isotope that decays is tritium.
+(b) "Isotope" says only which atom it is. Nobody has ever seen deuterium decay, and heavy water is not radioactive [@wikipediaheavywater2026]. That does not make it a drink. The hydrogen isotope that decays is tritium.
 
 (c) No. A litre has nearly the same number of molecules, but each one has more mass. $20 \div 18 = 1.11$, and this is the 11 percent of @sec:zed-same-chemistry.
 :::

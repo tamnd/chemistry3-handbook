@@ -14,9 +14,9 @@ The lab takes about an hour, with one player or with two. You need four sheets o
 
 ::: safety
 
-- **Scissors:** sit down while you cut, and keep the points away from you and from others. You can also tear the paper along the ruler, and then you need no scissors.
+- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child cuts with an adult beside it. You can also tear the paper along the ruler, and then you need no scissors.
 - **Throw away:** the snippets go into the waste paper.
-- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call an adult, or the emergency number of your country.
+- **If something goes wrong:** press a clean cloth on a cut and call an adult. If it does not stop bleeding, call the emergency number of your country.
 
 :::
 

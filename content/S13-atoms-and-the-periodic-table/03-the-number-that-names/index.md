@@ -26,7 +26,7 @@ After this chapter you can:
 
 - name an element when you know one number;
 - find the protons, the neutrons, the electrons and the charge of an atom from three of its numbers;
-- say what an isotope is, and why most isotopes in nature are harmless;
+- say what an isotope is, and why most isotopes in nature are not radioactive;
 - write the symbol of an ion, and tell an ion from an atom.
 
 ## Are you ready?
