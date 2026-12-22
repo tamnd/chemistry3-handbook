@@ -1,1 +1,1 @@
-- Added: The first Lean boxes, in P1 (chapters 1, 4, 7, 9 and 11) and in P2 (chapters 1, 6 to 11 and 13). Each box says what Lean checked and what it took as given.
+- Added: The first Lean boxes, in P1 (chapters 1, 3, 4, 7, 9 and 11) and in P2 (chapters 1, 6 to 11 and 13). Each box says what Lean checked and what it took as given.
