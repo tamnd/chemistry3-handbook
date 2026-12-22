@@ -1,0 +1,13 @@
+key: goodman2021
+type: article
+authors: [Jonathan M. Goodman, Igor Pletnev, Paul Thiessen, Evan Bolton, Stephen R. Heller]
+title: "InChI version 1.06: now more than 99.99% reliable"
+journal: Journal of Cheminformatics
+volume: 13
+pages: "40"
+year: 2021
+doi: 10.1186/s13321-021-00517-z
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8147039/
+accessed: 2026-12-23
+open: true
+note: Read in part, on the test with the compounds of PubChem and on the chance that two keys agree by accident.
