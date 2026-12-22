@@ -14,13 +14,13 @@ AIR = [float(r["mass_g"]) for r in ROWS if r["from"] == "air"]
 MADE = [float(r["mass_g"]) for r in ROWS if r["from"] != "air"]
 A, B = sum(AIR) / len(AIR), sum(MADE) / len(MADE)
 assert (len(AIR), len(MADE), f"{A:.4f}", f"{B:.4f}", f"{1000 * (A - B):.1f}") == (12, 8, "2.3102", "2.2995", "10.7")
-assert max(MADE) < min(AIR)
+assert round(1000 * (min(AIR) - max(MADE))) == 8
 
 
 @figure("s13-11-two-rows-of-dots", size=(FULL, 2.5), panels=1, kind="graph",
         alt="A line of mass from 2.296 to 2.313 grams with two rows of dots. The twelve dots of nitrogen from the air stand close together "
             "near 2.310 grams. The eight dots of nitrogen from chemicals stand farther to the left, near 2.2995 grams. Between the two rows "
-            "there is a gap of about 10 milligrams with no dot in it.")
+            "there is a gap of 8 milligrams with no dot in it.")
 def rows(c):
     page(c, FULL, 2.5)
     f = ph.Frame(c, (2.296, 2.313), (0, 3), box=(3.0, 1.1, 12.4, 4.9))

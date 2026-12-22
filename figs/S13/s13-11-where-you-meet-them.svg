@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure s13-11-where-you-meet-them from figs/S13/s13-11-where-you-meet-them.py, function meet; no label -->
-<metadata id="m3-figure">{"name": "s13-11-where-you-meet-them", "source": "figs/S13/s13-11-where-you-meet-them.py", "function": "meet", "labels": [], "sha256": "3297baa4da1209c04e3456f0326b71c966c9b4c72a6af9a10f1d26af07ad9a15", "kind": "drawing", "alt": "Four small drawings. A balloon with helium on a string. A sign made of a bent glass tube with neon that glows red. Two plates of metal and a hot spot between them with a cloud of argon over it. A camera flash with xenon and rays of light."}</metadata>
+<!-- figure s13-11-where-you-meet-them from figs/S13/s13-11-where-you-meet-them.py, function meet; fig:fam-where-you-meet-them -->
+<metadata id="m3-figure">{"name": "s13-11-where-you-meet-them", "source": "figs/S13/s13-11-where-you-meet-them.py", "function": "meet", "labels": ["fig:fam-where-you-meet-them"], "sha256": "3297baa4da1209c04e3456f0326b71c966c9b4c72a6af9a10f1d26af07ad9a15", "kind": "drawing", "alt": "Four small drawings. A balloon with helium on a string. A sign made of a bent glass tube with neon that glows red. Two plates of metal and a hot spot between them with a cloud of argon over it. A camera flash with xenon and rays of light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

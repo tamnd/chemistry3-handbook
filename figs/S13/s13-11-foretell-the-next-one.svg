@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="212.47pt" viewBox="0 0 298.87 212.47">
-<!-- figure s13-11-foretell-the-next-one from figs/S13/s13-11-foretell-the-next-one.py, function foretell; no label -->
-<metadata id="m3-figure">{"name": "s13-11-foretell-the-next-one", "source": "figs/S13/s13-11-foretell-the-next-one.py", "function": "foretell", "labels": [], "sha256": "6817454fd8a06e3a216a4c85774bb17c2f7e922ea366bea38fcc7a405f64e449", "kind": "graph", "alt": "The melting points of lithium, sodium, potassium, rubidium and caesium as five points that fall in steps of 82.7, 34.1, 24.4 and 10.8 degrees. At the sixth place, francium, there is no point but a bar from 18 to 29 degrees Celsius with a question mark."}</metadata>
+<!-- figure s13-11-foretell-the-next-one from figs/S13/s13-11-foretell-the-next-one.py, function foretell; fig:fam-foretell-the-next-one -->
+<metadata id="m3-figure">{"name": "s13-11-foretell-the-next-one", "source": "figs/S13/s13-11-foretell-the-next-one.py", "function": "foretell", "labels": ["fig:fam-foretell-the-next-one"], "sha256": "37c3ed9cd8dbc9d0d39740df8ad96d09acba3cbdabb8767009789280a4d8938e", "kind": "graph", "alt": "The melting points of lithium, sodium, potassium, rubidium and caesium as five points that fall in steps of 82.7, 34.1, 24.4 and 10.8 degrees. At the sixth place, francium, there is no point but a bar from 18 to 29 degrees Celsius with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

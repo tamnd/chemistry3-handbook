@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure s13-11-air-in-hundred-balls from figs/S13/s13-11-air-in-hundred-balls.py, function hundred; no label -->
-<metadata id="m3-figure">{"name": "s13-11-air-in-hundred-balls", "source": "figs/S13/s13-11-air-in-hundred-balls.py", "function": "hundred", "labels": [], "sha256": "0c031b8ea5657c544e844dc69dead14ac2cc57a8d18002a7a5044cf01934bd12", "kind": "particles", "alt": "A box with one hundred particles in ten columns and ten rows. Seventy-eight are pairs of nitrogen atoms, twenty-one are pairs of oxygen atoms, and one is a single argon atom. A key beside the box gives the same three counts."}</metadata>
+<!-- figure s13-11-air-in-hundred-balls from figs/S13/s13-11-air-in-hundred-balls.py, function hundred; fig:fam-air-in-hundred-balls -->
+<metadata id="m3-figure">{"name": "s13-11-air-in-hundred-balls", "source": "figs/S13/s13-11-air-in-hundred-balls.py", "function": "hundred", "labels": ["fig:fam-air-in-hundred-balls"], "sha256": "0ee95bd744a484724ae907af41a1ce6a626d31a8ffa93b4ae29a7d7aec444fc3", "kind": "particles", "alt": "A box with one hundred particles in ten columns and ten rows. Seventy-eight are pairs of nitrogen atoms, twenty-one are pairs of oxygen atoms, and one is a single argon atom. A key beside the box gives the same three counts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

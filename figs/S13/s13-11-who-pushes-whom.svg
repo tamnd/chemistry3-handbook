@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure s13-11-who-pushes-whom from figs/S13/s13-11-who-pushes-whom.py, function nine; no label -->
-<metadata id="m3-figure">{"name": "s13-11-who-pushes-whom", "source": "figs/S13/s13-11-who-pushes-whom.py", "function": "nine", "labels": [], "sha256": "0bcc2fbb0167b0b744b71cb235bd4f7daf064eda6b555787ff54d348f19dbaa4", "kind": "drawing", "alt": "A table of glasses. The first column has the three halogen waters before: chlorine almost colourless, bromine orange, iodine brown. The next three columns show the same waters after a salt solution came to them: sodium chloride, sodium bromide, sodium iodide. Three glasses have changed, and a ring marks them: chlorine with bromide turns orange, chlorine with iodide turns brown, and bromine with iodide turns brown."}</metadata>
+<!-- figure s13-11-who-pushes-whom from figs/S13/s13-11-who-pushes-whom.py, function nine; fig:fam-who-pushes-whom -->
+<metadata id="m3-figure">{"name": "s13-11-who-pushes-whom", "source": "figs/S13/s13-11-who-pushes-whom.py", "function": "nine", "labels": ["fig:fam-who-pushes-whom"], "sha256": "0bcc2fbb0167b0b744b71cb235bd4f7daf064eda6b555787ff54d348f19dbaa4", "kind": "drawing", "alt": "A table of glasses. The first column has the three halogen waters before: chlorine almost colourless, bromine orange, iodine brown. The next three columns show the same waters after a salt solution came to them: sodium chloride, sodium bromide, sodium iodide. Three glasses have changed, and a ring marks them: chlorine with bromide turns orange, chlorine with iodide turns brown, and bromine with iodide turns brown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

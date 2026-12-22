@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure s13-11-displacement-chooser from figs/S13/s13-11-displacement-chooser.py, function one; no label -->
-<metadata id="m3-figure">{"name": "s13-11-displacement-chooser", "source": "figs/S13/s13-11-displacement-chooser.py", "function": "one", "labels": [], "sha256": "0920b3101ca231da5a3a3d0da7b301a1c9062936d657b68c641585de11b494e5", "kind": "drawing", "alt": "Chlorine water, almost colourless, and a colourless solution of sodium iodide give a brown glass. Under the glasses stand the particles: one pair of chlorine atoms and two iodide ions become two chloride ions and one pair of iodine atoms."}</metadata>
+<!-- figure s13-11-displacement-chooser from figs/S13/s13-11-displacement-chooser.py, function one; fig:fam-displacement-chooser -->
+<metadata id="m3-figure">{"name": "s13-11-displacement-chooser", "source": "figs/S13/s13-11-displacement-chooser.py", "function": "one", "labels": ["fig:fam-displacement-chooser"], "sha256": "0920b3101ca231da5a3a3d0da7b301a1c9062936d657b68c641585de11b494e5", "kind": "drawing", "alt": "Chlorine water, almost colourless, and a colourless solution of sodium iodide give a brown glass. Under the glasses stand the particles: one pair of chlorine atoms and two iodide ions become two chloride ions and one pair of iodine atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

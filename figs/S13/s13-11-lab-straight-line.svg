@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure s13-11-lab-straight-line from figs/S13/s13-11-lab-straight-line.py, function line; no label -->
-<metadata id="m3-figure">{"name": "s13-11-lab-straight-line", "source": "figs/S13/s13-11-lab-straight-line.py", "function": "line", "labels": [], "sha256": "ca9b672b275a540ae4a270716279f6caf47ff0a3f12c4bf7d35f0d582c319330", "kind": "graph", "alt": "A graph with vitamin water from 0 to 2 millilitres across and iodine water from 0 to 7 millilitres up. A straight line goes through zero and rises 2.9 millilitres for each millilitre of vitamin water. Four points made by a program lie close to the line."}</metadata>
+<!-- figure s13-11-lab-straight-line from figs/S13/s13-11-lab-straight-line.py, function line; fig:fam-lab-straight-line -->
+<metadata id="m3-figure">{"name": "s13-11-lab-straight-line", "source": "figs/S13/s13-11-lab-straight-line.py", "function": "line", "labels": ["fig:fam-lab-straight-line"], "sha256": "ca9b672b275a540ae4a270716279f6caf47ff0a3f12c4bf7d35f0d582c319330", "kind": "graph", "alt": "A graph with vitamin water from 0 to 2 millilitres across and iodine water from 0 to 7 millilitres up. A straight line goes through zero and rises 2.9 millilitres for each millilitre of vitamin water. Four points made by a program lie close to the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

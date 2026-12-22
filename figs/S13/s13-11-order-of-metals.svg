@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure s13-11-order-of-metals from figs/S13/s13-11-order-of-metals.py, function stair; no label -->
-<metadata id="m3-figure">{"name": "s13-11-order-of-metals", "source": "figs/S13/s13-11-order-of-metals.py", "function": "stair", "labels": [], "sha256": "a9967295b9c31170aa882178dad930f3ef2fa7820d598ba3fe424a46611b6754", "kind": "drawing", "alt": "A stair with seven steps that goes down to the right. From the top: potassium burns on cold water, sodium fizzes and runs on it, magnesium is gas from weak acid; tarnishes in air, zinc steady, iron slow, and copper and gold give no gas. A dashed line stands between iron and copper, with the word hydrogen."}</metadata>
+<!-- figure s13-11-order-of-metals from figs/S13/s13-11-order-of-metals.py, function stair; fig:fam-order-of-metals -->
+<metadata id="m3-figure">{"name": "s13-11-order-of-metals", "source": "figs/S13/s13-11-order-of-metals.py", "function": "stair", "labels": ["fig:fam-order-of-metals"], "sha256": "a9967295b9c31170aa882178dad930f3ef2fa7820d598ba3fe424a46611b6754", "kind": "drawing", "alt": "A stair with seven steps that goes down to the right. From the top: potassium burns on cold water, sodium fizzes and runs on it, magnesium is gas from weak acid; tarnishes in air, zinc steady, iron slow, and copper and gold give no gas. A dashed line stands between iron and copper, with the word hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

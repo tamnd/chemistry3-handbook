@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.48pt" height="205.27pt" viewBox="0 0 298.48 205.27">
-<!-- figure s13-11-boiling-of-noble-gases from figs/S13/s13-11-boiling-of-noble-gases.py, function boiling; no label -->
-<metadata id="m3-figure">{"name": "s13-11-boiling-of-noble-gases", "source": "figs/S13/s13-11-boiling-of-noble-gases.py", "function": "boiling", "labels": [], "sha256": "5701991b838bc7f26edadcd31004b5d368f28ba1c348ee03b49706ffb231ae11", "kind": "graph", "alt": "Six points that climb from left to right. The boiling points are minus 269 degrees Celsius for helium, minus 246 for neon, minus 186 for argon, minus 153 for krypton, minus 108 for xenon and minus 62 for radon. A dashed line at minus 273 is the lowest temperature that there is."}</metadata>
+<!-- figure s13-11-boiling-of-noble-gases from figs/S13/s13-11-boiling-of-noble-gases.py, function boiling; fig:fam-boiling-of-noble-gases -->
+<metadata id="m3-figure">{"name": "s13-11-boiling-of-noble-gases", "source": "figs/S13/s13-11-boiling-of-noble-gases.py", "function": "boiling", "labels": ["fig:fam-boiling-of-noble-gases"], "sha256": "4a02d618c8ca8557c185ac7f740e6aec515b983c9899441aaf03f13154bb4004", "kind": "graph", "alt": "Six points that climb from left to right. The boiling points are minus 269 degrees Celsius for helium, minus 246 for neon, minus 186 for argon, minus 153 for krypton, minus 108 for xenon and minus 62 for radon. A dashed line at minus 273 is the lowest temperature that there is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

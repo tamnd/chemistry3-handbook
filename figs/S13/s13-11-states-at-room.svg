@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
-<!-- figure s13-11-states-at-room from figs/S13/s13-11-states-at-room.py, function states; no label -->
-<metadata id="m3-figure">{"name": "s13-11-states-at-room", "source": "figs/S13/s13-11-states-at-room.py", "function": "states", "labels": [], "sha256": "49ec03f0955799232c8a79e2cde60132c4b3fb6044f148794f1c648f0496d1bc", "kind": "graph", "alt": "Four columns on a scale from minus 250 to 250 degrees Celsius. Each is dark below its melting point, blue between melting and boiling point, and pale above. Fluorine is liquid from minus 220 to minus 188, chlorine from minus 101 to minus 34, bromine from minus 7 to 59, iodine from 114 to 185. A dashed line at 20 degrees crosses the pale part of fluorine and chlorine, the blue part of bromine and the dark part of iodine."}</metadata>
+<!-- figure s13-11-states-at-room from figs/S13/s13-11-states-at-room.py, function states; fig:fam-states-at-room -->
+<metadata id="m3-figure">{"name": "s13-11-states-at-room", "source": "figs/S13/s13-11-states-at-room.py", "function": "states", "labels": ["fig:fam-states-at-room"], "sha256": "49ec03f0955799232c8a79e2cde60132c4b3fb6044f148794f1c648f0496d1bc", "kind": "graph", "alt": "Four columns on a scale from minus 250 to 250 degrees Celsius. Each is dark below its melting point, blue between melting and boiling point, and pale above. Fluorine is liquid from minus 220 to minus 188, chlorine from minus 101 to minus 34, bromine from minus 7 to 59, iodine from 114 to 185. A dashed line at 20 degrees crosses the pale part of fluorine and chlorine, the blue part of bromine and the dark part of iodine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

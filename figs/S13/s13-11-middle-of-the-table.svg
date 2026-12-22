@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="388.08pt" height="98.95pt" viewBox="0 0 388.08 98.95">
-<!-- figure s13-11-middle-of-the-table from figs/S13/s13-11-middle-of-the-table.py, function salts; no label -->
-<metadata id="m3-figure">{"name": "s13-11-middle-of-the-table", "source": "figs/S13/s13-11-middle-of-the-table.py", "function": "salts", "labels": [], "sha256": "d10e8e5dc1f3ece39dd32bc6a532a4154abcd0ce4014f8533c6e9b3793448dfa", "kind": "photograph", "alt": "Four photographs of salts: white sodium chloride, dark red cobalt chloride, green nickel sulfate and blue copper sulfate."}</metadata>
+<!-- figure s13-11-middle-of-the-table from figs/S13/s13-11-middle-of-the-table.py, function salts; fig:fam-middle-of-the-table -->
+<metadata id="m3-figure">{"name": "s13-11-middle-of-the-table", "source": "figs/S13/s13-11-middle-of-the-table.py", "function": "salts", "labels": ["fig:fam-middle-of-the-table"], "sha256": "d10e8e5dc1f3ece39dd32bc6a532a4154abcd0ce4014f8533c6e9b3793448dfa", "kind": "photograph", "alt": "Four photographs of salts: white sodium chloride, dark red cobalt chloride, green nickel sulfate and blue copper sulfate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

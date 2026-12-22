@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.92pt" height="204.73pt" viewBox="0 0 376.92 204.73">
-<!-- figure s13-11-opposite-ways from figs/S13/s13-11-opposite-ways.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "s13-11-opposite-ways", "source": "figs/S13/s13-11-opposite-ways.py", "function": "ways", "labels": [], "sha256": "e4c22ea48ec6b16d5fe1f54c00f6d2906c3b90e48b74dae36c64fd052fdd0943", "kind": "periodic-table", "alt": "The periodic table with group 1 without hydrogen in green and group 17 in orange. An arrow beside group 1 points down, with the words: loses its electron more easily. An arrow beside group 17 points up, with the words: takes an electron from the ones below."}</metadata>
+<!-- figure s13-11-opposite-ways from figs/S13/s13-11-opposite-ways.py, function ways; fig:fam-opposite-ways -->
+<metadata id="m3-figure">{"name": "s13-11-opposite-ways", "source": "figs/S13/s13-11-opposite-ways.py", "function": "ways", "labels": ["fig:fam-opposite-ways"], "sha256": "e4c22ea48ec6b16d5fe1f54c00f6d2906c3b90e48b74dae36c64fd052fdd0943", "kind": "periodic-table", "alt": "The periodic table with group 1 without hydrogen in green and group 17 in orange. An arrow beside group 1 points down, with the words: loses its electron more easily. An arrow beside group 17 points up, with the words: takes an electron from the ones below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

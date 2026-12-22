@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.41pt" height="111.67pt" viewBox="0 0 365.41 111.67">
-<!-- figure s13-11-last-of-each-family from figs/S13/s13-11-last-of-each-family.py, function five; no label -->
-<metadata id="m3-figure">{"name": "s13-11-last-of-each-family", "source": "figs/S13/s13-11-last-of-each-family.py", "function": "five", "labels": [], "sha256": "29280f583c00042ad679732e8fe8408742790800df0a4367120fa821620b12e4", "kind": "periodic-table", "alt": "Five cards of the periodic table with a time under each. Francium, 87: 22 minutes. Astatine, 85: 8.1 hours. Radon, 86: 3.8 days. Oganesson, 118: a few atoms ever. Number 119 is empty: nobody has seen it."}</metadata>
+<!-- figure s13-11-last-of-each-family from figs/S13/s13-11-last-of-each-family.py, function five; fig:fam-last-of-each-family -->
+<metadata id="m3-figure">{"name": "s13-11-last-of-each-family", "source": "figs/S13/s13-11-last-of-each-family.py", "function": "five", "labels": ["fig:fam-last-of-each-family"], "sha256": "29280f583c00042ad679732e8fe8408742790800df0a4367120fa821620b12e4", "kind": "periodic-table", "alt": "Five cards of the periodic table with a time under each. Francium, 87: 22 minutes. Astatine, 85: 8.1 hours. Radon, 86: 3.8 days. Oganesson, 118: a few atoms ever. Number 119 is empty: nobody has seen it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

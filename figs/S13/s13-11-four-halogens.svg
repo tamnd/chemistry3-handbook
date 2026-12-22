@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
-<!-- figure s13-11-four-halogens from figs/S13/s13-11-four-halogens.py, function four; no label -->
-<metadata id="m3-figure">{"name": "s13-11-four-halogens", "source": "figs/S13/s13-11-four-halogens.py", "function": "four", "labels": [], "sha256": "a65918eef7d976a449cc9d1953b0d6078e9b68245184e85d4efd3bbf2572607b", "kind": "photograph", "alt": "Four halogens in a row. A drawing shows a closed box with a pale yellow gas for fluorine. A photograph shows a closed glass tube with a pale yellow-green gas, chlorine. In the next one a dark liquid stands under an orange gas in a closed tube, bromine. The last one shows shining grey flakes, iodine."}</metadata>
+<!-- figure s13-11-four-halogens from figs/S13/s13-11-four-halogens.py, function four; fig:fam-four-halogens -->
+<metadata id="m3-figure">{"name": "s13-11-four-halogens", "source": "figs/S13/s13-11-four-halogens.py", "function": "four", "labels": ["fig:fam-four-halogens"], "sha256": "a65918eef7d976a449cc9d1953b0d6078e9b68245184e85d4efd3bbf2572607b", "kind": "photograph", "alt": "Four halogens in a row. A drawing shows a closed box with a pale yellow gas for fluorine. A photograph shows a closed glass tube with a pale yellow-green gas, chlorine. In the next one a dark liquid stands under an orange gas in a closed tube, bromine. The last one shows shining grey flakes, iodine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

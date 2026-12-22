@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
-<!-- figure s13-11-problem-nine-glasses from figs/S13/s13-11-problem-nine-glasses.py, function six; no label -->
-<metadata id="m3-figure">{"name": "s13-11-problem-nine-glasses", "source": "figs/S13/s13-11-problem-nine-glasses.py", "function": "six", "labels": [], "sha256": "ea31abebe2c9752ab0ce9afd49237627396fcbfd407af839f8ed1959d05b68d3", "kind": "drawing", "alt": "Six glasses with labels. 1: chlorine and sodium chloride, almost colourless. 2: chlorine and sodium bromide, orange. 3: chlorine and sodium iodide, brown. 4: bromine and sodium iodide, orange. 5: bromine and sodium chloride, brown. 6: iodine and sodium bromide, brown."}</metadata>
+<!-- figure s13-11-problem-nine-glasses from figs/S13/s13-11-problem-nine-glasses.py, function six; fig:fam-problem-nine-glasses -->
+<metadata id="m3-figure">{"name": "s13-11-problem-nine-glasses", "source": "figs/S13/s13-11-problem-nine-glasses.py", "function": "six", "labels": ["fig:fam-problem-nine-glasses"], "sha256": "ea31abebe2c9752ab0ce9afd49237627396fcbfd407af839f8ed1959d05b68d3", "kind": "drawing", "alt": "Six glasses with labels. 1: chlorine and sodium chloride, almost colourless. 2: chlorine and sodium bromide, orange. 3: chlorine and sodium iodide, brown. 4: bromine and sodium iodide, orange. 5: bromine and sodium chloride, brown. 6: iodine and sodium bromide, brown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

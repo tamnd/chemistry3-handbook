@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.73pt" height="183.64pt" viewBox="0 0 373.73 183.64">
-<!-- figure s13-11-what-is-left-of-air from figs/S13/s13-11-what-is-left-of-air.py, function left; no label -->
-<metadata id="m3-figure">{"name": "s13-11-what-is-left-of-air", "source": "figs/S13/s13-11-what-is-left-of-air.py", "function": "left", "labels": [], "sha256": "a98ed8ed47a9de443f914b380760c33f9107792ef0628b73a6dbfa6bf8c150a7", "kind": "drawing", "alt": "Three tall glasses stand upside down over water. The first holds 100 millilitres of air. An arrow with the words hot copper takes the oxygen leads to the second with 79 millilitres. An arrow with the words hot magnesium takes the nitrogen leads to the third. Only a small bubble of 1 millilitre is left at the top."}</metadata>
+<!-- figure s13-11-what-is-left-of-air from figs/S13/s13-11-what-is-left-of-air.py, function left; fig:fam-what-is-left-of-air -->
+<metadata id="m3-figure">{"name": "s13-11-what-is-left-of-air", "source": "figs/S13/s13-11-what-is-left-of-air.py", "function": "left", "labels": ["fig:fam-what-is-left-of-air"], "sha256": "2b8903dcc2ccb0ded1e4637381ff38120d49bf1503c883deda737739f03270d9", "kind": "drawing", "alt": "Three tall glasses stand upside down over water. The first holds 100 millilitres of air. An arrow with the words hot copper takes the oxygen leads to the second with 79 millilitres. An arrow with the words hot magnesium takes the nitrogen leads to the third. Only a small bubble of 1 millilitre is left at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure s13-11-misconception-happy-gas from figs/S13/s13-11-misconception-happy-gas.py, function two; no label -->
-<metadata id="m3-figure">{"name": "s13-11-misconception-happy-gas", "source": "figs/S13/s13-11-misconception-happy-gas.py", "function": "two", "labels": [], "sha256": "8897f5c55075b337155713435f45b00dea8682df703a1dff66a8e7ebbb1aab45", "kind": "drawing", "alt": "On the left a ball with the letters Ar has a smiling face, and a cross stands beside it. On the right stands a shell picture of argon with 2, 8 and 8 electrons and a hook. An arrow pulls one electron away, with the price 15.76 electronvolts."}</metadata>
+<!-- figure s13-11-misconception-happy-gas from figs/S13/s13-11-misconception-happy-gas.py, function two; fig:fam-misconception-happy-gas -->
+<metadata id="m3-figure">{"name": "s13-11-misconception-happy-gas", "source": "figs/S13/s13-11-misconception-happy-gas.py", "function": "two", "labels": ["fig:fam-misconception-happy-gas"], "sha256": "8897f5c55075b337155713435f45b00dea8682df703a1dff66a8e7ebbb1aab45", "kind": "drawing", "alt": "On the left a ball with the letters Ar has a smiling face, and a cross stands beside it. On the right stands a shell picture of argon with 2, 8 and 8 electrons and a hook. An arrow pulls one electron away, with the price 15.76 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.54pt" height="183.95pt" viewBox="0 0 369.54 183.95">
-<!-- figure s13-11-alone-or-in-pairs from figs/S13/s13-11-alone-or-in-pairs.py, function alone; no label -->
-<metadata id="m3-figure">{"name": "s13-11-alone-or-in-pairs", "source": "figs/S13/s13-11-alone-or-in-pairs.py", "function": "alone", "labels": [], "sha256": "837e06553ce5fbb4cd719bd4ba50c07976f70ad6def2696f01b51921e0ce7570", "kind": "particles", "alt": "Two boxes with twelve atoms each. In the left one twelve argon atoms are all single. In the right one twelve chlorine atoms form six pairs."}</metadata>
+<!-- figure s13-11-alone-or-in-pairs from figs/S13/s13-11-alone-or-in-pairs.py, function alone; fig:fam-alone-or-in-pairs -->
+<metadata id="m3-figure">{"name": "s13-11-alone-or-in-pairs", "source": "figs/S13/s13-11-alone-or-in-pairs.py", "function": "alone", "labels": ["fig:fam-alone-or-in-pairs"], "sha256": "9af636fc5cc42be3aa4feeb7692407bf3141ea2148307bba1d6874d5bc3ece6c", "kind": "particles", "alt": "Two boxes with twelve atoms each. In the left one twelve argon atoms are all single. In the right one twelve chlorine atoms form six pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

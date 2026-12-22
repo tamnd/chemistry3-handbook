@@ -17,7 +17,7 @@ def person(c, x, y, h=2.6, glasses=False, coat=False, colour="ink"):
         c.rounded_rect(x - 0.02, y + h - 0.06, x + 0.38, y + h + 0.16, 0.05, color=colour, width=1.2, fill="#BAE6FD")
 
 
-@figure("s13-11-behind-the-screen", size=(FULL, 2.5), kind="drawing",
+@figure("s13-11-behind-the-screen", size=(FULL, 2.5), kind="apparatus",
         alt="A side view of a classroom. A teacher in a coat, with safety glasses, stands behind a table. On the table stands a wide dish with water, and a clear screen stands between the dish and "
             "the class. The students sit far back, and they wear safety glasses too.")
 def screen(c):

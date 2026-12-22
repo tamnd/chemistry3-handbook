@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure s13-11-hydrogen-three-places from figs/S13/s13-11-hydrogen-three-places.py, function three; no label -->
-<metadata id="m3-figure">{"name": "s13-11-hydrogen-three-places", "source": "figs/S13/s13-11-hydrogen-three-places.py", "function": "three", "labels": [], "sha256": "db6a4d4cd650602fe4d19e64759382061f2d86d6121225240229ea8fd9c021fb", "kind": "periodic-table", "alt": "Three small tables with only groups 1, 17 and 18 and three rows. In the first, hydrogen stands over lithium, because it has one outer electron. In the second it stands over fluorine, because it is one short of a full shell. In the third it stands by itself between the columns, because no family fits."}</metadata>
+<!-- figure s13-11-hydrogen-three-places from figs/S13/s13-11-hydrogen-three-places.py, function three; fig:fam-hydrogen-three-places -->
+<metadata id="m3-figure">{"name": "s13-11-hydrogen-three-places", "source": "figs/S13/s13-11-hydrogen-three-places.py", "function": "three", "labels": ["fig:fam-hydrogen-three-places"], "sha256": "db6a4d4cd650602fe4d19e64759382061f2d86d6121225240229ea8fd9c021fb", "kind": "periodic-table", "alt": "Three small tables with only groups 1, 17 and 18 and three rows. In the first, hydrogen stands over lithium, because it has one outer electron. In the second it stands over fluorine, because it is one short of a full shell. In the third it stands by itself between the columns, because no family fits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

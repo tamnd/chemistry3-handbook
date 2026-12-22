@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure s13-11-problem-unknown-family from figs/S13/s13-11-problem-unknown-family.py, function table; no label -->
-<metadata id="m3-figure">{"name": "s13-11-problem-unknown-family", "source": "figs/S13/s13-11-problem-unknown-family.py", "function": "table", "labels": [], "sha256": "93fe897f43acd4fe7b11811f136887d9140f96ec3dd491260ba4607444d66691", "kind": "drawing", "alt": "A table with four members of a family. A melts at minus 7 and boils at 59 degrees, costs 11.84 electronvolts and is red-brown. B: minus 220, minus 188, 17.42, pale yellow. C: 114, 185, 10.46, dark grey. D: minus 101, minus 34, 13.01, yellow-green."}</metadata>
+<!-- figure s13-11-problem-unknown-family from figs/S13/s13-11-problem-unknown-family.py, function table; fig:fam-problem-unknown-family -->
+<metadata id="m3-figure">{"name": "s13-11-problem-unknown-family", "source": "figs/S13/s13-11-problem-unknown-family.py", "function": "table", "labels": ["fig:fam-problem-unknown-family"], "sha256": "93fe897f43acd4fe7b11811f136887d9140f96ec3dd491260ba4607444d66691", "kind": "drawing", "alt": "A table with four members of a family. A melts at minus 7 and boils at 59 degrees, costs 11.84 electronvolts and is red-brown. B: minus 220, minus 188, 17.42, pale yellow. C: 114, 185, 10.46, dark grey. D: minus 101, minus 34, 13.01, yellow-green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

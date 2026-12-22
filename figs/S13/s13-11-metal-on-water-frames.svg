@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
-<!-- figure s13-11-metal-on-water-frames from figs/S13/s13-11-metal-on-water-frames.py, function frames; no label -->
-<metadata id="m3-figure">{"name": "s13-11-metal-on-water-frames", "source": "figs/S13/s13-11-metal-on-water-frames.py", "function": "frames", "labels": [], "sha256": "8ebff8536b9db432683f2d4354e1c4b6251be14aac7bfedc40541946c73271cc", "kind": "photograph", "alt": "Three metals on water in a row. In a drawing lithium keeps its corners and gives off small bubbles. In a second drawing sodium has melted to a round ball that runs about. In a photograph potassium burns with a lilac flame on water that an indicator has turned violet."}</metadata>
+<!-- figure s13-11-metal-on-water-frames from figs/S13/s13-11-metal-on-water-frames.py, function frames; fig:fam-metal-on-water-frames -->
+<metadata id="m3-figure">{"name": "s13-11-metal-on-water-frames", "source": "figs/S13/s13-11-metal-on-water-frames.py", "function": "frames", "labels": ["fig:fam-metal-on-water-frames"], "sha256": "63f6e111ee7767ef93d4cc32117eecd044e1bc633cd9e1c0624e43957c12a2e1", "kind": "photograph", "alt": "Three metals on water in a row. In a drawing lithium keeps its corners and gives off small bubbles. In a second drawing sodium has melted to a round ball that runs about. In a photograph potassium burns with a lilac flame on water that an indicator has turned violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
