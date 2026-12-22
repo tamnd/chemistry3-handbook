@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.51pt" height="170.07pt" viewBox="0 0 373.51 170.07">
 <!-- figure f2-13-lab-shelf-map from figs/F2/f2-13-lab-shelf-map.py, function shelf_map; fig:was-lab-shelf-map -->
-<metadata id="m3-figure">{"name": "f2-13-lab-shelf-map", "source": "figs/F2/f2-13-lab-shelf-map.py", "function": "shelf_map", "labels": ["fig:was-lab-shelf-map"], "sha256": "0ecfb404e1c1854821a50dc8726992f1dde6908a2c69d6e2478ed9789c3c847c", "kind": "map", "alt": "Two maps with numbered circles for products. Before: on the lower board stand 1, 2, 3 and 4, and number 2 has a red ring. Three lines join it to 1, 3 and 4. On the upper board stand 5, 6 and 7. After: number 2 stands without company in another cupboard with a lock, the others stand as before, and there is no line. Below is the list of names, for example 2 toilet cleaner."}</metadata>
+<metadata id="m3-figure">{"name": "f2-13-lab-shelf-map", "source": "figs/F2/f2-13-lab-shelf-map.py", "function": "shelf_map", "labels": ["fig:was-lab-shelf-map"], "sha256": "62e7eae63a4898b88555f04f4f71b55816b7c93aeb81ed63ea0573ed19212d81", "kind": "map", "alt": "Two maps with numbered circles for products. Before: on the lower board stand 1, 2, 3 and 4, and number 2 has a red ring. Three lines join it to 1, 3 and 4. On the upper board stand 5, 6 and 7. After: number 2 stands without company in another cupboard with a lock, the others stand as before, and there is no line. Below is the list of names, for example 2 toilet cleaner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -503,24 +503,13 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="200.043" y="156.489"/>
-<use xlink:href="#glyph-0-19" x="203.521" y="156.489"/>
-<use xlink:href="#glyph-0-5" x="206.339" y="156.489"/>
-<use xlink:href="#glyph-0-26" x="210.414" y="156.489"/>
-<use xlink:href="#glyph-0-24" x="212.831" y="156.489"/>
+<use xlink:href="#glyph-0-8" x="203.521" y="156.489"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="219.894" y="156.489"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="223.149" y="156.489"/>
-<use xlink:href="#glyph-0-21" x="227.135" y="156.489"/>
-<use xlink:href="#glyph-0-3" x="234.18" y="156.489"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="238.612" y="156.489"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="242.972" y="156.489"/>
-<use xlink:href="#glyph-0-4" x="246.959" y="156.489"/>
+<use xlink:href="#glyph-0-3" x="208.212" y="156.489"/>
+<use xlink:href="#glyph-0-24" x="212.706" y="156.489"/>
+<use xlink:href="#glyph-0-28" x="217.539" y="156.489"/>
+<use xlink:href="#glyph-0-1" x="221.998" y="156.489"/>
+<use xlink:href="#glyph-0-23" x="225.984" y="156.489"/>
 </g>
 </svg>

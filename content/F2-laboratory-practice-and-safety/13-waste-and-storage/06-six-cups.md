@@ -21,9 +21,9 @@ You carry a tenth of the colour from cup to cup, then another person looks for t
 - **Cups and bowls:** they are of plastic and not of glass, because wet hands drop things.
 - **The floor:** wipe up each spill at once, because a wet floor is slippery.
 - **Only water and food colour.** No cleaning product comes near the cups, and nothing else from the house is tried in this row.
-- **Not for food.** Nobody drinks from the cups or tastes the water. Cups, bowls and spoon of this lab do not go back to the kitchen.
+- **Not for food.** Nobody drinks from the cups or tastes the water. Cups, bowls and spoon of this lab do not go back to the kitchen. Rinse them and keep them for other labs, or put them into the bin.
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit. A scale with a plug does not stand near the water.
-- **The coin and the bottle:** a small child can choke on the coin, so it goes back into the purse. The bottle of food colour stands where no small child can reach it.
+- **Small children:** no child under six years is at the table, because of the coin and the scale. A small child can choke on the coin, so it goes back into the purse. The bottle of food colour stands where no small child can reach it.
 - **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **Throw away:** all of it goes into the sink. It is water with one or two drops of a colour that is made for food.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______

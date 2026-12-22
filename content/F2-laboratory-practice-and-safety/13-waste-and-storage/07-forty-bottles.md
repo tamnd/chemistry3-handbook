@@ -80,9 +80,11 @@ Forty substances in their groups. Each circle has the number of the table. Three
 
 **By code.** Nine have a code for a liquid that burns, and four have a code for an oxidizer. The other 27 do not say it in a code. So a program that reads only the codes stops at 13 of 40.
 
-**By name.** Eight are acids and nothing else, four are bases, and ten are salts or oxides. Benzoic acid (7) and salicylic acid (29) are powders. For them the hazard comes before the form, so they stand with the acids and not with the salts.
+**By name.** Eight are acids and nothing else, four are bases, and ten are salts or oxides. Benzoic acid (7) and salicylic acid (29) are powders. For them the hazard comes before the form, so they stand with the acids and not with the salts. Two names mislead. Sodium hydrogensulfate (33) gives off hydrogen ions in water and counts as an acid, and a solution of sodium carbonate (32) is basic.
 
 **Two groups.** There are three. Acetic acid (1) and formic acid (17) are acids that burn. The matrix says "ask" for the first, and the second is like it. Nitric acid (22) is an acid and an oxidizer, and it gets a place of its own. You did not need its codes for that, but they say the same: H272 and H314 stand side by side.
+
+The common list is the least that a label must show, and a maker can add codes. A label of propanoic acid (28) can also have H226. Then it is an acid that burns, and it is judged like acetic acid.
 
 **No group.** Dichloromethane (12) and trichloromethane (37) are liquids with chlorine in them. No code for fire stands on them, and they are neither acids nor bases. For their waste there was a bottle in @sec:was-five, and the store needs a place for them as well. Ethane-1,2-diol (14) is a liquid with no more than H302. Sodium (31) has the flame on its label, like acetone. But its code is H260, and it says that water is the danger, so it does not belong beside anything that is a solution. Sodium hypochlorite (35) is what bleach is made of. It stays apart from each acid, and @sec:was-kitchen said the same for the cupboard at home.
 
@@ -92,7 +94,7 @@ If you put the diol to the solvents or the hypochlorite to the bases, you have a
 
 **The alphabet once more.** Without the five, 35 bottles are left, with 34 gaps. In 22 gaps the table says "apart", in 3 "ask" and in 9 "together". What would closed eyes give? Among the 35 bottles there are $35 \times 34/2 = 595$ pairs, and 461 of them should part, which is 77 percent. So a shelf without any order has about 26 bad gaps of 34. The alphabet has 22. It does a little better because some names begin with the metal, and salts of one metal stand side by side.
 
-**What can you conclude?** For these 40 substances the label is not enough to find the group, and the name with Section 10 of the data sheet is. The number 13 of 40 belongs to our choice of substances. With more solvents in the table it would be larger. The reason does not depend on the choice. A code says what a substance can do to you or to a fire, and a store asks what it does to the bottle beside it.
+**What can you conclude?** For these 40 substances the codes of the common list are not enough to find the group, and the name with Section 10 of the data sheet is. The number 13 of 40 belongs to our choice of substances. With more solvents in the table it would be larger. The reason does not depend on the choice. A code says what a substance can do to you or to a fire, and a store asks what it does to the bottle beside it. And the group is only the first step. Two bottles of the same group may still have to part, as nitric acid and acetic acid do, and the data sheet says so.
 
 ## Change one thing
 

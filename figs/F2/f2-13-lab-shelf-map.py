@@ -6,7 +6,7 @@ from _f2_13_store import GOOD, STEEL, tint, words
 from chb.figlib import FULL, figure
 
 LOWER, UPPER = (1, 2, 3, 4), (5, 6, 7)
-NAMES = ("1 dish soap", "2 toilet cleaner", "3 limescale remover", "4 window cleaner", "5 washing powder", "6 floor wax", "7 stain remover")
+NAMES = ("1 dish soap", "2 toilet cleaner", "3 limescale remover", "4 window cleaner", "5 washing powder", "6 floor wax", "7 sponges")
 
 
 def board(c, x0, x1, y, name, items, ring=(), step=1.05):
