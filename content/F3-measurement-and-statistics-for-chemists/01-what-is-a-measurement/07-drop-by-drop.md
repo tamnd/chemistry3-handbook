@@ -10,7 +10,7 @@ What is the smallest thing that your kitchen scale can see? One drop of water la
 
 Write down your guess before you start: my display will move after ______ drops, because ______.
 
-::: lab lab:val-drop-by-drop (Drop by drop) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 1 piece, coin 1 piece, measuring-jug 1 piece, safety-glasses 2 pieces"}
+::: lab lab:val-drop-by-drop (Drop by drop) {kind=home kit=kitchen,pharmacy,measuring materials="water, syringe 1 piece, coin 1 piece, measuring-jug 1 piece, safety-glasses 3 pieces"}
 
 Two people do parts one and two in about half an hour. Part three needs three people and a quarter of an hour more.
 
@@ -18,9 +18,9 @@ Two people do parts one and two in about half an hour. Part three needs three pe
 
 Read this first. Nothing here is poisonous, but small parts and water need care.
 
-- **Wear:** safety glasses in part one, both of you, because a syringe that is pushed hard squirts.
-- **The syringe:** use a new one from the pharmacy that never had a needle. Keep its small cap away from small children, because they can choke on it. After the lab write "lab" on the syringe, and never give medicine or food with it.
-- **The coin:** a coin never goes into the mouth and stays away from small children, because they can choke on it. It is one coin, and it goes back into the purse at the end. Look that it is there. Wash your hands, since coins have been in many hands.
+- **Wear:** safety glasses whenever the syringe is in use, also under "Change one thing". Each person at the table wears them, not only the one who pushes, because a syringe that is pushed hard squirts.
+- **The syringe:** use a new one from the pharmacy that never had a needle. Keep its small cap away from small children, because they can choke on it. Take the cap off before you fill it, and never point the tip at a face. After the lab write "lab" on the syringe, and never give medicine or food with it.
+- **The coin:** a coin never goes into the mouth and stays away from small children, because they can choke on it. Do the lab where no child under six years is in the room. It is one coin, and it goes back into the purse at the end. Look that it is there. Wash your hands, since coins have been in many hands.
 - **The scale:** use one that runs on a battery. Water and the socket stay apart, so a scale with a cable does not take part. Wipe up drops on the scale and on the floor at once, because a wet floor is slippery.
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
 - **The jug:** a jug of plastic is the better one. A glass jug stands in the middle of the table, and nobody carries it with wet hands.
@@ -29,7 +29,7 @@ Read this first. Nothing here is poisonous, but small parts and water need care.
 
 :::
 
-**On the table.** A kitchen scale with steps of 1 g or 0.1 g. A cup and a glass of water. A syringe of 5 or 10 mL. One coin. For part three, a measuring jug that you can see through, with lines on its side. Paper and a pencil for each person. @fig:val-lab-setup has the two places where you work.
+**On the table.** A kitchen scale with steps of 1 g or 0.1 g. A cup, and a glass of water with the words "not for drinking" on it. A syringe of 5 or 10 mL. One coin. For part three, a measuring jug that you can see through, with lines on its side. Paper and a pencil for each person. @fig:val-lab-setup has the two places where you work.
 
 ::: figure fig:val-lab-setup {fig=f3-01-lab-setup width=1}
 (a) The cup stands on the scale with some water in it, and the drops fall in one by one. (b) The jug stands on the table, and the eye is at the height of the water. Here the water stands at 4.6 steps.
@@ -39,7 +39,7 @@ Read this first. Nothing here is poisonous, but small parts and water need care.
 
 1. Switch the scale on, wait until it shows zero, and leave it on for five minutes.
 2. Put the cup on the pan, with two fingers of water in it. Do *not* press "tare". Some scales pull a slow change near zero back to zero, and then your drops would not count.
-3. One person holds the filled syringe over the cup, tip down, and lets a drop fall about every two seconds. The tip touches neither the cup nor the water. The same person counts aloud.
+3. One person fills the syringe from the glass of water, holds it over the cup, tip down, and lets a drop fall about every two seconds. The tip touches neither the cup nor the water. The same person counts aloud.
 4. The other person writes down the display after each drop. Go on to drop 60.
 
 **Part two, the coin.** Take the cup away and press zero. Put the coin on the pan, read, write it down and take it off. Do this forty times. You may feel silly after the tenth time. That is a part of the lab.
