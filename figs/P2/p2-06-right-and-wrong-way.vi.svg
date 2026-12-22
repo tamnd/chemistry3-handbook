@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="138.23pt" viewBox="0 0 377.31 138.23">
-<!-- figure p2-06-right-and-wrong-way from figs/P2/p2-06-right-and-wrong-way.py, function right_and_wrong_way; no label -->
-<metadata id="m3-figure">{"name": "p2-06-right-and-wrong-way", "source": "figs/P2/p2-06-right-and-wrong-way.py", "function": "right_and_wrong_way", "labels": [], "sha256": "c2ba38b665aef75061fb9e1760900297d7ca8670f48dba4d39473265c450bdbc", "kind": "particles", "sidecar": "59be7eb6a6833c1fa6790d6b2a61af0e1af1b18b4f8807ecd41af79b2ee5ccde", "alt": "Two rows. Above, NO comes to ozone with its N atom in front: the N takes an O atom, and NO2 and O2 leave. Below, NO comes with its O atom in front: here the two molecules bounce apart as they were, and a new bond is rarer."}</metadata>
+<!-- figure p2-06-right-and-wrong-way from figs/P2/p2-06-right-and-wrong-way.py, function right_and_wrong_way; fig:fas-right-and-wrong-way -->
+<metadata id="m3-figure">{"name": "p2-06-right-and-wrong-way", "source": "figs/P2/p2-06-right-and-wrong-way.py", "function": "right_and_wrong_way", "labels": ["fig:fas-right-and-wrong-way"], "sha256": "c2ba38b665aef75061fb9e1760900297d7ca8670f48dba4d39473265c450bdbc", "kind": "particles", "sidecar": "59be7eb6a6833c1fa6790d6b2a61af0e1af1b18b4f8807ecd41af79b2ee5ccde", "alt": "Two rows. Above, NO comes to ozone with its N atom in front: the N takes an O atom, and NO2 and O2 leave. Below, NO comes with its O atom in front: here the two molecules bounce apart as they were, and a new bond is rarer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

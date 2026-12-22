@@ -28,7 +28,8 @@ After this chapter you can:
 - say what the wait of the clock measures, and compute a rate from one time;
 - find the order of a reaction from measured times, and say how sure you are;
 - foretell the time of a clock that nobody has mixed yet;
-- tell the order from the shape of one curve, and compute what is left after a time from the half-life.
+- tell the order from the shape of one curve, and compute what is left after a time from the half-life;
+- say why ten degrees change a rate so much, and what the activation energy has to do with it.
 
 ## Are you ready?
 
