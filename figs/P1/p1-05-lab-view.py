@@ -1,5 +1,5 @@
 """P1, Chapter 5, fig:lin-lab-view. What the camera sees in the box of the home lab: the band of a white LED, the band
-of a candle and the yellow line of sodium from an old street lamp, each at its place on the scale in millimetres. The places are
+of a candle and the yellow line of a street lamp with sodium of low pressure, each at its place on the scale in millimetres. The places are
 computed for 500 slits in a millimetre and 300 mm from the scale to the film. The brightness of the bands is a drawing."""
 
 import math
@@ -31,20 +31,20 @@ def led(w):
 
 
 assert [round(place(w), 1) for w in (589.3, 546.07)] == [92.5, 85.1]
-assert [round(place(w)) for w in (450, 485)] == [69, 75] and led(485) < led(450) and led(485) < led(540)
+assert [round(place(w)) for w in (450, 480)] == [69, 74] and 470 < min(range(455, 540), key=led) < 485
 
 
 @figure("p1-05-lab-view", size=(FULL, 2.7), kind="spectrum", aspect="auto",
         alt="Three strips under one scale from 50 to 130 millimetres. The LED lamp has a bright blue part at 69, a darker "
-            "place at 75 and a wide band from green to red. The candle has a band without a gap. "
-            "The old street lamp has one yellow line at 92.")
+            "place at 74 and a wide band from green to red. The candle has a band without a gap. "
+            "The street lamp with sodium of low pressure has one yellow line at 92.")
 def lab_view(c):
     x0, x1 = 3.3, 13.3
 
     def x(mm):
         return x0 + (x1 - x0) * (mm - 50) / 80
 
-    for y, name, f in ((3.4, "LED lamp", led), (2.1, "candle", candle), (0.8, "old street lamp", None)):
+    for y, name, f in ((3.4, "LED lamp", led), (2.1, "candle", candle), (0.8, "sodium, low pressure", None)):
         c.polygon([(x0, y), (x1, y), (x1, y + 1.0), (x0, y + 1.0)], color=None, fill=NIGHT, layer=BACK)
         c.text((x0 - 0.15, y + 0.5), name, pos="left", gap=0)
         if f is None:
