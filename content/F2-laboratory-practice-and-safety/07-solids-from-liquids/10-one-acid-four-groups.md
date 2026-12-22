@@ -13,9 +13,9 @@ title: One acid, four groups
 ::: safety {ghs=GHS05,GHS07,GHS08}
 
 - **Danger: benzoic acid.** It causes skin irritation (H315) and serious eye damage (H318). It causes damage to organs through prolonged or repeated exposure (H372). About four of five reports to the agency for chemicals in Europe have the first two lines, and one of five has the third [@pubchemsolubility2026]. Nobody touches it, and nobody raises its dust.
-- **Hazard: boiling water and steam.** They scald, and the steam carries a little of the acid with it. The flask stands in the fume hood, and its mouth points away from people. Hot glass looks like cold glass.
+- **Hazard: boiling water and steam.** They scald, and the steam carries a little of the acid with it. The flask stands in the fume hood, and its mouth points away from people. Hot glass looks like cold glass. A burn goes under cool running water for 20 minutes, and the trained person is told at once. A large burn, or a burn in the face, needs a doctor at once [@nhsburns2026].
 - **Hazard: glass under suction.** The trained person looks at the flask for cracks before the pump runs (@sec:cry-suction).
-- **Wear:** goggles that close all round, the whole time and also while washing up; a coat; and the gloves that your laboratory names.
+- **Wear:** everybody in the room wears goggles that close all round, the whole time and also while washing up, with a coat and the gloves that the laboratory names.
 - **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. On the skin: wash it off with water and soap, and tell the trained person.
 - **Throw away:** the mother liquor, the washing water, the papers and the crystals go into the containers that the laboratory names. Nothing goes down the sink, and nothing goes home.
 
@@ -60,7 +60,7 @@ Do your own work first.
 - **Below the best.** In @fig:cry-lab-benzoic A and B both lack 3 percent. They are in the washing water, on the papers, on the glass, and a little went off with the steam. So the two groups were equally careful. All of the difference between them is in the water that B added.
 - **C has too much.** 88 percent is more than the 86 that pure acid can give. At least 2 of the 88 percent are dirt or water. If C has lost as much on its way as A, it is 5. The melting point agrees: it begins 7 degrees too low. The powder grew so fast that it closed the dirt in, as in @fig:cry-dirt-inside, and washing cannot reach it.
 - **B fought with sand.** The grains were not the acid, and no water dissolves them. A hot filtration would have taken them away. The plate of B is as clean as that of A, and it holds a quarter less.
-- **D knows nothing yet.** 112 percent is a wet cake. The low and wide melting may come from the water or from dirt, and nobody can tell which. First dry it to constant mass, and then melt it again.
+- **D knows nothing yet.** 112 percent is a wet cake. The low and wide melting may come from the water or from dirt, and nobody can tell which. The group has to dry it to constant mass first, and then melt it again.
 
 ::: figure fig:cry-lab-benzoic {fig=f2-07-lab-four-groups width=1}
 The four invented plates. Left: the dry mass, and the most that pure acid can give (red line). The plate of D was wet. Right: the melting, from the first drop to the last crystal, and the line of the clean acid.
