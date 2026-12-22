@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365pt" height="175.79pt" viewBox="0 0 365 175.79">
 <!-- figure p2-04-four-particles-two-halves from figs/P2/p2-04-four-particles-two-halves.py, function four_particles; fig:why-four-particles -->
-<metadata id="m3-figure">{"name": "p2-04-four-particles-two-halves", "source": "figs/P2/p2-04-four-particles-two-halves.py", "function": "four_particles", "labels": ["fig:why-four-particles"], "sha256": "bfef1c761225c67d1f7f74e60bc95aa126773789cff24210cbd277498e17eb0c", "kind": "particles", "alt": "Five columns of boxes, each box cut into a left and a right half with four numbered particles. With 4, 3, 2, 1 and 0 particles on the left there are 1, 4, 6, 4 and 1 boxes."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-four-particles-two-halves", "source": "figs/P2/p2-04-four-particles-two-halves.py", "function": "four_particles", "labels": ["fig:why-four-particles"], "sha256": "14a28ac8aacd0fe0daa1ca9870b79ea2e291b3b455a57cb74ceb2f7a8b77bff7", "kind": "particles", "alt": "Five columns of boxes, each box cut into a left and a right half with four numbered particles. With 4, 3, 2, 1 and 0 particles on the left there are 1, 4, 6, 4 and 1 boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

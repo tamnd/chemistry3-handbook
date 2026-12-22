@@ -17,3 +17,10 @@ title: Solutions
 3. Each particle has two halves in place of one, so the factor is $2^{40}$, about $1.1\times10^{12}$.
 4. It ends near 10 packets, so it loses about 30. Solid B gets them and gets warmer. It has four times as many places, so the packets for each place rise only from 0.25 to 1.
 :::
+
+::: answer chk:entropy-and-heat
+1. $\ln 184\,756 = 12.13$, and $S = 12.13\,k_\mathrm{B} = \qty{1.67e-22}{J/K}$.
+2. The room gains $100/300 = 0.333$ and the plate loses $100/400 = 0.250$. The total goes up by \qty{0.083}{J/K}.
+3. The law speaks of the water and its surroundings together. The water loses entropy, and it gives out heat. In a cold freezer this heat gives the surroundings more than the water loses.
+4. Below. A colder freezer loses more entropy for the same heat, so the balance is further from zero. The total is $21.99 - 6007/253.15 = 21.99 - 23.73 = -1.74$ J/(mol K).
+:::
