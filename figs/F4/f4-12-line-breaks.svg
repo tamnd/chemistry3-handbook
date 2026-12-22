@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.93pt" height="115.27pt" viewBox="0 0 348.93 115.27">
 <!-- figure f4-12-line-breaks from figs/F4/f4-12-line-breaks.py, function line_breaks; fig:smi-breaks -->
-<metadata id="m3-figure">{"name": "f4-12-line-breaks", "source": "figs/F4/f4-12-line-breaks.py", "function": "line_breaks", "labels": ["fig:smi-breaks"], "sha256": "da2882538db93c49b38587e08b2ee6cea6e32aae45a8fa127e3645e7ea5fe38f", "kind": "drawing", "alt": "Six lines, each with a mark on its fault. C 1 C C C C C: the digit has no partner. C C, open, equals, O: the bracket is not closed. C C with three single carbons in brackets and one more: the second carbon has five bonds. C C, equals, O in brackets, O: the bond sign must stand inside the bracket. N, a, plus: an ion needs square brackets. Five small letters c in a ring: such a ring cannot be a benzene ring."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-line-breaks", "source": "figs/F4/f4-12-line-breaks.py", "function": "line_breaks", "labels": ["fig:smi-breaks"], "sha256": "cd93edc0b4ca4dfa1319b8276b62e2bd2cf5118178b1919985b5fbe6e9a6361e", "kind": "drawing", "alt": "Six lines, each with a mark on its fault. C 1 C C C C C: the digit has no partner. C C, open, equals, O: the bracket is not closed. C C with three single carbons in brackets and one more: the second carbon has five bonds. C C, equals, O in brackets, O: the bond sign must stand inside the bracket. N, a, plus: an ion needs square brackets. Five small letters c in a ring: such a ring cannot be a benzene ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
