@@ -1,0 +1,1 @@
+- Safety: Home labs may use dry aluminium foil and dry tea bags for weighing and measuring, each with its rules. A coin never goes into the mouth and stays away from small children.
