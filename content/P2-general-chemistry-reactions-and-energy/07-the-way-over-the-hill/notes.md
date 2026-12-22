@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-**A name first.** By 1836 several cases lay on the table of Jöns Jacob Berzelius. Starch turns into sugar with an acid or with malt. Peroxide falls apart on platinum. Alcohol becomes ether with sulphuric acid. He saw one thing in all of them. A body wakes up a reaction and is not used up in it. He called this the catalytic power, and he said that its real nature was not yet known [@berzelius1836, pages 225 to 228].
+**A name first.** By 1836 several cases lay on the table of Jöns Jacob Berzelius. Starch turns into sugar with an acid or with malt. Peroxide falls apart on platinum. Alcohol becomes ether with sulfuric acid. He saw one thing in all of them. A body wakes up a reaction and is not used up in it. He called this the catalytic power, and he said that its real nature was not yet known [@berzelius1836, pages 225 to 228].
 :::
 
 Justus Liebig did not like a name without a reason. He had one: a body that is itself falling apart shakes the molecules beside it. Most chemists followed him. Wilhelm Ostwald, who told this story when he got the Nobel Prize in 1909, thought that both men lacked the same thing, the idea of a rate [@ostwald1909]. That idea came in 1850 from Ludwig Wilhelmy, whom you met in the notes of Chapter 6. He followed cane sugar as it splits in water with an acid. So the first reaction with a measured law was a catalysed one, and Wilhelmy did not say a word about it.
@@ -24,7 +24,7 @@ For their law, Michaelis and Menten computed one constant from each row of their
 
 ## Where it goes
 
-Chapter 8 comes back to water, and to the protons that enzymes hand from one end of a molecule to the other. The iodide cycle returns in Volume P4, where a mechanism has to stand up to more than one kind of measurement. Enzymes have their full story in the volumes on the chemistry of life.
+Chapter 8 comes back to water, and to the protons that enzymes hand from one end of a molecule to the other. The iodide cycle returns in volume P4, where a mechanism has to stand up to more than one kind of measurement. Enzymes have their full story in the volumes on the chemistry of life.
 
 ## Other books
 

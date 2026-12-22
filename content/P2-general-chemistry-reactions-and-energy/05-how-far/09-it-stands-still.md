@@ -59,7 +59,7 @@ The pressure of the brown gas when the piston takes half of its room. The three 
 If you forget what a disturbance does, do not try to remember a sentence. Write down $Q_\mathrm{r}$, and see what has become larger in it.
 
 ::: misconception mis:far-large-k-fast (A large K means a fast reaction)
-*"For $\ce{2H2 + O2 <=> 2H2O}$ $K$ is $10^{83}$. So it must go in a flash."* The two gases can stand together for years until a spark comes. And the brown gas with its $K$ of 0.148 needs far less than a second. $K$ contains only the start and the end, and nothing of the way. For ammonia the two questions even pull in opposite directions (@sec:far-warm-fast). Chapter 6 has the way.
+*"For $\ce{2H2 + O2 <=> 2H2O}$ $K$ is $10^{83}$. So it must go in a flash."* This is the flask of @sec:why-gibbs-limits again: nothing happens until a spark comes. And the brown gas with its $K$ of 0.148 needs far less than a second. $K$ contains only the start and the end, and nothing of the way. For ammonia the two questions even pull in opposite directions (@sec:far-warm-fast). Chapter 6 has the way.
 :::
 
 ## Which tool for which question? {#sec:far-which-tool}

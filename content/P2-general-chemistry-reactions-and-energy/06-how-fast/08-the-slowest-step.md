@@ -48,7 +48,7 @@ The clock has other rate laws, but the same thing happens there. In the program 
 
 In @mech:fas-n2o5 the first step has to break a bond. Is it the slow one? Compare two constants at 25 °C. An $\ce{N2O5}$ molecule breaks with the constant 0.044 per second, in nitrogen at 1 bar, computed from [@atkinson2004, page 1591]. But the gas goes away with only $3.38 \times 10^{-5}$ per second [@daniels1921]. The ratio is 1,300.
 
-So for each molecule that is lost for good, 1,300 break. Nearly all of them are put together again. The first step runs all the time, forth and back, and the reaction waits for step 2. This step is slow for another reason than a high barrier: its partner $\ce{NO3}$ is rare.
+So for each molecule that is lost for good, 1,300 break. Nearly all of them are put together again. The first step runs all the time, back and forth, and the reaction waits for step 2. This step is slow for another reason than a high barrier: its partner $\ce{NO3}$ is rare.
 
 Now look at the law once more, $r = k_2 K\,[\ce{N2O5}]$. It has the constant of step 2 and the constants of step 1, which comes before it. Step 3 comes after it and is not there. This holds in general when one step is much slower than the others. The rate depends on the slow step and on what comes before it. A step after it does not count, however fast it is.
 
