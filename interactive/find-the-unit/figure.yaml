@@ -1,0 +1,42 @@
+# P1, chapter 4. The thirteen charges that one drop of oil had in about four hours (millikan1917, Table VII, page 74), on a
+# comb whose teeth are one unit apart. The misfit is the root of the mean square of the distance to the nearest whole
+# number of units, as a part of the unit. The still picture is figs/P1/p1-04-find-the-unit.py.
+inputs:
+  - key: u
+    label: {en: "Size of the unit", vi: "Độ lớn của đơn vị"}
+    min: 2
+    max: 12
+    step: 0.01
+    start: 6
+readout:
+  - key: misfit
+    label: {en: "Misfit", vi: "Độ lệch"}
+    digits: 3
+  - key: near
+    label: {en: "Charges near a tooth, of 13", vi: "Số điện tích gần một răng lược, trên 13"}
+    digits: 0
+say:
+  far:
+    en: "{near} of the 13 charges are near a tooth of the comb. Chance does that too. This unit does not fit."
+    vi: "{near} trong 13 điện tích nằm gần một răng lược. Ngẫu nhiên cũng cho kết quả như vậy. Đơn vị này không khớp."
+  close:
+    en: "The misfit goes down fast. Move the unit in small steps and look for the lowest point."
+    vi: "Độ lệch giảm nhanh. Hãy đổi đơn vị từng bước nhỏ và tìm điểm thấp nhất."
+  half:
+    en: "Every charge is near a tooth, but nearly every second tooth is empty. Half of a unit that fits also fits. Is there a larger one?"
+    vi: "Mọi điện tích đều gần một răng lược, nhưng cứ hai răng thì gần như có một răng trống. Một nửa của đơn vị khớp thì cũng khớp. Có đơn vị nào lớn hơn không?"
+  found:
+    en: "All 13 charges sit on teeth, from the 4th to the 17th. Only the 15th tooth is empty. No larger unit does this."
+    vi: "Cả 13 điện tích đều nằm trên răng lược, từ răng thứ 4 đến răng thứ 17. Chỉ răng thứ 15 trống. Không có đơn vị nào lớn hơn làm được như vậy."
+# The values of the checks are computed by a second program (Python) from the thirteen charges.
+checks:
+  - in: {u: 6}
+    out: {misfit: 0.27041120949809444, near: 6, say: far}
+  - in: {u: 4.91}
+    out: {misfit: 0.03523072921252884, near: 13, say: found}
+  - in: {u: 2.46}
+    out: {misfit: 0.08571506048847707, near: 13, say: half}
+  - in: {u: 4.86}
+    out: {misfit: 0.1152998002149946, near: 13, say: close}
+  - in: {u: 9.82}
+    out: {misfit: 0.3298508846421286, near: 7, say: far}

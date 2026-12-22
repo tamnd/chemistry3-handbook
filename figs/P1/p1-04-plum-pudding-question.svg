@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.49pt" height="117.93pt" viewBox="0 0 283.49 117.93">
 <!-- figure p1-04-plum-pudding-question from figs/P1/p1-04-plum-pudding-question.py, function plum_pudding_question; fig:nuc-plum-pudding-question -->
-<metadata id="m3-figure">{"name": "p1-04-plum-pudding-question", "source": "figs/P1/p1-04-plum-pudding-question.py", "function": "plum_pudding_question", "labels": ["fig:nuc-plum-pudding-question"], "sha256": "937585b67afff3c141a116dbe4fe857d5f2a2497a9072c3c3ffa33e12a4cd3e4", "kind": "drawing", "alt": "Two round atoms of the same size, each with six small electrons with minus signs. In atom A the positive charge fills the whole ball as a light brown colour. In atom B the ball is empty, and the positive charge is one small disc with a plus sign in the centre. A question mark stands between them."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-plum-pudding-question", "source": "figs/P1/p1-04-plum-pudding-question.py", "function": "plum_pudding_question", "labels": ["fig:nuc-plum-pudding-question"], "sha256": "b6750f41553016eeb13b8205fb3d0e8ee6d0a86e4282c9effedac13af8fe54ed", "kind": "drawing", "alt": "Two round atoms of the same size, each with six small electrons with minus signs. In atom A the positive charge fills the whole ball as a light brown colour. In atom B the ball is empty, and the positive charge is one small disc with a plus sign in the centre. A question mark stands between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
