@@ -23,7 +23,7 @@ A converter in three steps, each nearer than the one before. (a) The block sits 
 ::: estimate est:cat-wall (How much wall is in one litre?)
 There are 600 channels on a square inch, which is $(\qty{25.4}{mm})^2$. So from one channel to the next it is $25.4/\sqrt{600} = 1.04$ mm. The walls are 0.11 mm thick, and each channel is 0.93 mm wide.
 
-Take a cube of 1 litre, which is 100 mm long. Its front has $(100/1.04)^2$ or about 9300 channels. Each has four walls, 0.93 mm wide and 100 mm long, together 372 mm². All of them have $9300 \times 372$ mm², which is 3.5 m². That is a bed sheet in a box of milk, and the gas still passes easily.
+Take a cube of 1 litre, which is 100 mm long. Its front has $(100/1.04)^2$ or about 9200 channels. Each has four walls, 0.93 mm wide and 100 mm long, together 372 mm². All of them have $9200 \times 372$ mm², which is 3.4 m². That is a bed sheet in a box of milk, and the gas still passes easily.
 :::
 
 And this is only the smooth wall. The oxide on it is rough and full of holes. The metal comes last, in grains so small that you need an electron microscope to see them. In a new converter that was measured in 2024 they were 26 nm wide [@aoyama2024]. Even there, only one palladium atom in 22 lies at the surface. The other 21 hold it up.
@@ -68,15 +68,15 @@ Now add more and more CO and keep the rest. At first $b$ is small, and the rate 
 Rate against the amount of CO, from @eq:cat-two-guests with $o = 1$. Beside it 64 places from above, filled by chance as the law says: CO dark, oxygen red. At "few" and at "crowded" the rate is the same, for opposite reasons.
 :::
 
-The enzyme could only be full. This surface can be full of the wrong thing. For the real metal it is even worse, because an $\ce{O2}$ needs two empty places side by side in order to split, and we counted them one by one.
+The enzyme could only be full. This surface can be full of the wrong thing. For the real metal it is even worse, because an $\ce{O2}$ needs two empty places side by side to split, and we counted them one by one.
 
-So this is what happens on the cold morning. The CO holds on to the metal and covers it. No oxygen gets in. The converter is not too slow. It is blocked. At about 180 °C and above, CO molecules begin to leave all the time and make room, and oxygen can land [@ertl2007].
+So this is what happens on the cold morning. The CO holds on to the metal and covers it. No oxygen gets in. The converter is not too slow. It is blocked. At about 180 °C and above, CO molecules begin to leave all the time and make room, and oxygen can land [@ertl2007]. @fig:cat-light-off shows what follows.
 
 ::: figure fig:cat-light-off {fig=p2-07-light-off width=0.8}
-The share of the CO that burns in one channel, computed from the crowded law with numbers that we chose: 80 kJ/mol to pull CO off the metal and 50 kJ/mol for the meeting. It is a picture of the idea, not a measurement.
+The share of the CO that burns in one channel. It is computed from the crowded law with numbers that we chose: 80 kJ/mol to pull CO off the metal, and 50 kJ/mol for the meeting. It shows the idea and no measurement.
 :::
 
-Look at the shape in @fig:cat-light-off. The curve does not climb slowly, as the law of Arrhenius would have it. It turns up and is at the top within a few degrees. Once some CO has burnt, there is less of it to block the rest, so the rest burns faster. This is called the [light-off]{.idx} of the catalyst. And with less CO in the gas it comes earlier.
+Look at the shape. The curve does not climb slowly, as the law of Arrhenius would have it. It turns up, and from half to the top it needs only five degrees or so. Once some CO has burnt, there is less of it to block the rest, so the rest burns faster. This is called the [light-off]{.idx} of the catalyst. And with less CO in the gas it comes earlier.
 
 In a real pipe the heat of the reaction helps as well. When 1 percent of CO in the gas burns, one mole of gas gets 2.83 kJ. Hot nitrogen needs about 30 J to warm one mole by one kelvin. So the gas gets nearly 100 K hotter on its way through the block.
 
@@ -84,13 +84,13 @@ In a real pipe the heat of the reaction helps as well. When 1 percent of CO in t
 
 If a metal that holds CO too well blocks itself, should we take one that holds it badly? Then hardly any molecule stays long enough to react. Something in the middle must be best. This was the thought of Paul Sabatier a hundred years ago: a good catalyst holds its guest neither too weakly nor too strongly [@suvarna2025].
 
-You can see it in measured numbers. In 1960 Rootsaert and Sachtler looked at the vapour of formic acid, $\ce{HCOOH}$, which falls apart on a metal into $\ce{CO2}$ and $\ce{H2}$. They found for each of twelve metals the temperature at which the reaction has the same rate. The lower this temperature, the better the metal. As a measure of the hold they took the heat that is given out when the metal and the acid make a salt.
+You can see it in measured numbers. In 1960 Rootsaert and Sachtler looked at the vapour of formic acid, $\ce{HCOOH}$, which falls apart on a metal into $\ce{CO2}$ and $\ce{H2}$. For each of twelve metals they found the temperature at which the reaction has the same rate (@fig:cat-volcano). The lower this temperature, the better the metal. As a measure of the hold they took the heat that is given out when the metal and the acid make a salt.
 
 ::: figure fig:cat-volcano {fig=p2-07-volcano width=0.8}
 Formic acid on twelve metals. The best are at the top. The dashed lines go through the metals at the two sides. The numbers of 1960 were read from the old graph by others [@suvarna2025], to about 1 K.
 :::
 
-@fig:cat-volcano has two slopes and a top, and it is called a [volcano plot]{.idx}. Gold holds the acid too weakly and needs 521 K. Tungsten holds it too strongly and needs 526 K. The two are bad for opposite reasons. At the top is platinum with 351 K, which is 77 °C.
+The graph has two slopes and a top, and it is called a [volcano plot]{.idx}. Gold holds the acid too weakly and needs 521 K. Tungsten holds it too strongly and needs 526 K. The two are bad for opposite reasons. At the top is platinum with 351 K, which is 77 °C.
 
 Is this a law? Palladium and rhodium have the right hold and lie 40 to 60 K below the top. So the hold is not the whole story, and the authors of the old graph used the heat of a solid salt, not of a molecule on a surface. But the plot does what a good idea should do. It tells you where to look for the next catalyst, and that you should not look among gold and tungsten.
 
@@ -119,6 +119,6 @@ Was it worth it? In the 1950s a typical new car in the United States gave out 87
 ::: check chk:surfaces
 1. In @fig:cat-surface-steps, which atoms of the metal are the catalyst, and which things are intermediates? Write the steps as equations, with a star, $*$, for an empty place, and add them up.
 2. In @eq:cat-two-guests let $b = 1$. For which $o$ is the rate largest? Try $o$ = 0.5, 1, 2 and 4.
-3. A friend wants to make a converter better by melting its platinum into one shiny sheet, "so that nothing gets lost". What do you say?
+3. A friend has a plan to make a converter better, by melting its platinum into one shiny sheet, "so that nothing gets lost". What do you say?
 4. Two metals reach the same rate at the same high temperature. How could you find out which of them holds the molecule too weakly and which too strongly?
 :::
