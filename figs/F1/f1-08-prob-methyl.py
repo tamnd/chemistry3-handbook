@@ -28,7 +28,7 @@ assert (f"{nearest(0):.2f}", f"{nearest(60):.2f}") == ("2.26", "2.48")
             "A dashed line joins the nearest pair of hydrogens of the two groups.")
 def prob_methyl(left, right):
     for c, turn in ((left, 0), (right, 60)):
-        s = Stage(c, turn=24, tilt=14, scale=1.05)
+        s = Stage(c, turn=40, tilt=2, scale=1.05)
         p, q = np.array([-CC / 2, 0, 0]), np.array([CC / 2, 0, 0])
         s.line(p, q, color="ink", width=2.6)
         front, back = hydrogens(-1, 0), hydrogens(1, turn)
@@ -39,5 +39,5 @@ def prob_methyl(left, right):
                 s.ball(h, "H", 0.24, lift=0.2)
         s.line(front[0], back[0], color=SECOND, width=1.6, dash="dashed", lift=-1.0)
         s.show()
-        c.view(-2.0, 2.0, -1.25, 1.65)
+        c.view(-2.0, 2.0, -1.45, 1.45)
         c.caption = "in line" if turn == 0 else "turned by 60°"

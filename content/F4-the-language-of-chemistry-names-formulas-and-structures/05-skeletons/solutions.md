@@ -221,7 +221,7 @@ $3 + 2 = 5$, and @fig:ske-answer-c4h8 has them all.
 The five skeletons for @exr:ske-c4h8.
 :::
 
-The chain with the double line in the middle is the one that Chapter 6 divides: its two ends can lie on the same side of the double line or on opposite sides.
+The chain with the double line in the middle is the one that Chapter 11 divides: its two ends can lie on the same side of the double line or on opposite sides.
 :::
 
 ::: answer exr:ske-sun-cream

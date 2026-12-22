@@ -57,7 +57,7 @@ Write the names of this book, and the formulas.
 :::
 
 ::: figure fig:cpx-problem-same {fig=f4-04-problem-same-or-other width=1}
-For @exr:cpx-same-or-other. A wedge comes to the front, and a hashed line goes to the back.
+For @exr:cpx-same-or-other. A full wedge comes to the front, and a broken one goes to the back.
 :::
 
 ## Two ideas at once

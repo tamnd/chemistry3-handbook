@@ -26,11 +26,11 @@ But how do you measure the width of a ball to eight digits? A caliper would pres
 The width $D$ of a ball from three distances. The gaps are drawn larger than they need to be.
 :::
 
-Then somebody turns the ball a little and measures again. At the institute in Germany such a set has about a hundred thousand widths, in all directions [@azuma2015]. Their mean gives the volume.
+Then somebody turns the ball a little and measures again. The flat plates of the figure belong to the institute in Japan. The institute in Germany uses plates that are curved like the ball, and so it sees many widths at once. One set has about a hundred thousand of them, in all directions [@azuma2015]. Their mean gives the volume.
 
 ## A ruler of atoms {#sec:con-a-ruler-of-atoms}
 
-The small volume is harder. The edge of a cell is half a nanometre, and no light microscope can show it. But you do not have to see the cell. Turn a block of silicon until the atoms fall into rows, as in @fig:con-silicon-cell. The rows are layers of atoms, seen from their edge, and the layers are like the marks on a ruler.
+The small volume is harder. The edge of a cell is half a nanometre, and no light microscope can show it. But you do not have to see the cell. Suppose that you could turn a block of silicon until its atoms fall into rows, as in @fig:con-silicon-cell. The rows are layers of atoms, seen from their edge, and the layers are like the marks on a ruler.
 
 ::: figure fig:con-silicon-cell {fig=f3-13-silicon-cell width=1 interactive=silicon-layers}
 A block of 64 silicon atoms. The eight atoms of one cell are red. In (b) some of them hide behind others.

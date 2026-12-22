@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.82pt" height="125.21pt" viewBox="0 0 295.82 125.21">
 <!-- figure f3-08-smallest-chance from figs/F3/f3-08-smallest-chance.py, function smallest_chance; fig:two-smallest-chance -->
-<metadata id="m3-figure">{"name": "f3-08-smallest-chance", "source": "figs/F3/f3-08-smallest-chance.py", "function": "smallest_chance", "labels": ["fig:two-smallest-chance"], "sha256": "60e76a0f4c78de57522bd3ac7ab7be8b3ee9bce10a33a895f9eed3145b0dfcfa", "kind": "graph", "alt": "Five bars for groups of two, three, four, five and six readings. The smallest chance is 33, 10, 2.9, 0.8 and 0.2 percent. A dashed line at 5 percent lies above the last three bars."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-smallest-chance", "source": "figs/F3/f3-08-smallest-chance.py", "function": "smallest_chance", "labels": ["fig:two-smallest-chance"], "sha256": "26db2ca43a800ccc1d32e5c4db88fdcb122c8595fbdb0e6539faff8f779ebbf1", "kind": "graph", "alt": "Five bars for groups of two, three, four, five and six readings. The smallest chance is 33, 10, 2.9, 0.8 and 0.2 percent. A dashed line at 5 percent lies above the last three bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

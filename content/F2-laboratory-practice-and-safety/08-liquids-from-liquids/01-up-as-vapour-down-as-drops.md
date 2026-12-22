@@ -29,13 +29,13 @@ A still with ten numbers. The thermometer is a digital probe or a thermometer wi
 :::
 
 1. A small table that goes up and down. It is the emergency brake of the still, as you will see.
-2. The bath on its hot plate. It brings the heat, and it brings it from all sides.
+2. The bath on its hot plate (@def:bat-heating-bath). It brings the heat, and it brings it from all sides.
 3. The flask. It is never more than about half full, so that the foam has room.
 4. The clamp at the neck of the flask. It carries the weight.
 5. The still head. Here the vapour turns the corner.
 6. The thermometer. Its bulb sits at the corner, and nowhere else.
 7. The condenser: a tube for the vapour, and round it a jacket with cold water.
-8. The low joint, where the cold water goes in.
+8. The low joint, where the cold water goes in (@sec:bat-water-in-below says why it is the low one).
 9. The high joint, where it comes out again, a little warmer.
 10. The receiver, under an end that is open to the air.
 

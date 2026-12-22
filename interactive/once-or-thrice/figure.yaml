@@ -1,0 +1,60 @@
+# F2, chapter 8. law:dis-portions: what stays in 100 mL of water when a volume of solvent is used in equal parts, (1 + E/n)^-n with E = K V / W.
+# With endless parts exp(-E) is left. The still picture is figs/F2/f2-08-limit-of-portions.py.
+inputs:
+  - key: ratio
+    label: {en: "Partition ratio <var>K</var>", vi: "Tỉ số phân bố <var>K</var>"}
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 3
+  - key: volume
+    label: {en: "Solvent, all portions together (mL)", vi: "Tổng thể tích dung môi (mL)"}
+    min: 10
+    max: 150
+    step: 10
+    start: 90
+  - key: parts
+    label: {en: "Number of portions", vi: "Số phần"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: each
+    label: {en: "Each portion", vi: "Mỗi phần"}
+    unit: "mL"
+    digits: 1
+  - key: left
+    label: {en: "Left in the water", vi: "Còn lại trong nước"}
+    unit: "%"
+    digits: 2
+  - key: once
+    label: {en: "With one portion", vi: "Nếu chiết một lần"}
+    unit: "%"
+    digits: 2
+  - key: floor
+    label: {en: "With endless portions", vi: "Nếu chia vô số phần"}
+    unit: "%"
+    digits: 2
+say:
+  one:
+    en: "One large portion. Cut the same solvent into two parts and look at the point again."
+    vi: "Một phần lớn. Hãy chia cùng lượng dung môi đó thành hai phần rồi nhìn lại điểm này."
+  gain:
+    en: "One more cut would still take a full percent or more out of the water."
+    vi: "Chia thêm một phần nữa vẫn lấy ra được ít nhất một phần trăm."
+  enough:
+    en: "One more cut would bring less than one percent, and it costs one more shake and one more wait."
+    vi: "Chia thêm một phần nữa chỉ lợi chưa tới một phần trăm, mà phải lắc và chờ thêm một lần."
+  weak:
+    en: "No cutting helps much here, because the floor itself is high. More solvent or a better one is needed."
+    vi: "Ở đây chia nhỏ cũng không giúp được mấy, vì mức đáy đã cao. Cần thêm dung môi, hoặc một dung môi tốt hơn."
+checks:
+  - in: {ratio: 3, volume: 90, parts: 1}
+    out: {each: 90, left: 27.027027027, once: 27.027027027, floor: 6.7205512740, say: one}
+  - in: {ratio: 3, volume: 90, parts: 3}
+    out: {each: 30, left: 14.5793847498, say: gain}
+  - in: {ratio: 3, volume: 90, parts: 10}
+    out: {left: 9.1614199338, say: enough}
+  - in: {ratio: 0.5, volume: 50, parts: 3}
+    out: {say: weak}

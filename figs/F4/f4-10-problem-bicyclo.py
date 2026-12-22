@@ -3,7 +3,9 @@
 from _f4_ring import MARK, page, skeleton
 from chb.figlib import FULL, figure, molecules
 
-FOUR = [molecules.structure(f"structures/bicyclo-{n}.yaml") for n in ("3-2-0-heptane", "3-2-1-octane", "4-1-0-heptane", "3-1-1-heptane")]
+# Each path is one whole string, so that chb counts these four files only. A new structure record then does not make this picture old.
+FILES = ("structures/bicyclo-3-2-0-heptane.yaml", "structures/bicyclo-3-2-1-octane.yaml", "structures/bicyclo-4-1-0-heptane.yaml", "structures/bicyclo-3-1-1-heptane.yaml")
+FOUR = [molecules.structure(path) for path in FILES]
 
 
 def bridges(mol):

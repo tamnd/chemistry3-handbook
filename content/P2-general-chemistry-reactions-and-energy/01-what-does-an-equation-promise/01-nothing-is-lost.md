@@ -98,7 +98,7 @@ One event in three views. (a) The glass after 10 s, with a calculated reading. (
 :::
 
 ::: check chk:nothing-is-lost
-1. You burn a candle on a kitchen scale, and the number goes down. Is mass lost? What would you have to weigh to show it?
+1. A candle burns on a kitchen scale, and the number goes down. Is mass lost? What would you have to weigh to show it?
 2. You leave an iron nail in the damp air, and it rusts. Does the nail with its rust weigh more, less or the same as before? Why?
 3. In @fig:eqp-before-after-count, how many atoms are there on each side when ten $\ce{H+}$ and ten $\ce{HCO3-}$ react?
 4. Your friend takes 5.0 g of baking soda and enough citric acid. How much carbon dioxide forms?

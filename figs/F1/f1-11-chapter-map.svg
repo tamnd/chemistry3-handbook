@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="147.37pt" viewBox="0 0 377.02 147.37">
-<!-- figure f1-11-chapter-map from figs/F1/f1-11-chapter-map.py, function chapter_map; no label -->
-<metadata id="m3-figure">{"name": "f1-11-chapter-map", "source": "figs/F1/f1-11-chapter-map.py", "function": "chapter_map", "labels": [], "sha256": "b5376411a14344f720d9c657fbf67b20f92448ff9da5aca42e8cc585cddb11d9", "kind": "drawing", "alt": "Four small pictures. Count the ways: packets on five places, and the question whether all ways are equally likely. Mean and spread: a hill of bars with its middle and its spread, and the question what was counted. The share: a band that narrows with the number, and the question number or share. The shape: a bell over the bars, and the questions how many steps, and are they independent."}</metadata>
+<!-- figure f1-11-chapter-map from figs/F1/f1-11-chapter-map.py, function chapter_map; fig:cha-chapter-map -->
+<metadata id="m3-figure">{"name": "f1-11-chapter-map", "source": "figs/F1/f1-11-chapter-map.py", "function": "chapter_map", "labels": ["fig:cha-chapter-map"], "sha256": "b5376411a14344f720d9c657fbf67b20f92448ff9da5aca42e8cc585cddb11d9", "kind": "drawing", "alt": "Four small pictures. Count the ways: packets on five places, and the question whether all ways are equally likely. Mean and spread: a hill of bars with its middle and its spread, and the question what was counted. The share: a band that narrows with the number, and the question number or share. The shape: a bell over the bars, and the questions how many steps, and are they independent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

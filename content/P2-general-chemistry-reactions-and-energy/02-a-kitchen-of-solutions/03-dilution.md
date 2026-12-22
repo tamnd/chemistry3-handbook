@@ -46,7 +46,7 @@ For tenths, $f = 10$ and $c_s = c_0/10^s$.
 Why seven small steps, and not one large one? Seven steps of ten make the dye ten million times thinner. To do this at once with a full glass of 200 mL, you need two million litres of water. That is a swimming pool 50 m long, 25 m wide and 1.6 m deep. The row of glasses does it with less than two litres.
 
 Now we can count. A molecule of the dye is Brilliant Blue FCF, with \qty{792.8}{g/mol} [@pubchem2026]. We do not know how much of it is in one drop of your bottle, because the label does not say. Take 1 mg, a guess that makes a first glass with a strong colour. Then the first glass has
-$$ N = \frac{\qty{0.001}{g}}{\qty{792.8}{g/mol}} \times \const{N_A} = 7.6 \times 10^{17} $$
+$$ N = \frac{\qty{0.001}{g}}{\qty{792.8}{g/mol}} \times \const{N_A} = \qty{7.6}{} \times 10^{17} $$
 molecules. Each step to the right in @fig:sol-serial-dilution divides by ten. The eighth glass is seven steps away, and it holds $7.6 \times 10^{10}$ of them.
 
 ::: figure fig:sol-serial-dilution {fig=p2-02-serial-dilution width=1 interactive=serial-dilution}

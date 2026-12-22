@@ -20,7 +20,7 @@ Computers read and write skeletons too. For a computer a skeleton is a list of a
 
 ## Where it goes
 
-Chapter 6 adds the third direction, with thick and dashed lines. In Chapter 7 the lone pairs come back, and arrows show where electrons go. Chapters 8 to 10 give each skeleton a name, and Chapter 12 turns it into one line of text. Volume O1 is written in this language from its first page, and there you learn to see groups of atoms at a glance. The question why the six electrons of benzene belong to the whole ring stays with P1.
+Chapter 6 adds the third direction, with full and broken wedges. In Chapter 7 the lone pairs come back, and arrows show where electrons go. Chapters 8 to 10 give each skeleton a name, and Chapter 12 turns it into one line of text. Volume O1 is written in this language from its first page, and there you learn to see groups of atoms at a glance. The question why the six electrons of benzene belong to the whole ring stays with P1.
 
 ## Other books
 

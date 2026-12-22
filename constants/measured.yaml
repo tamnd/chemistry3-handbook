@@ -112,3 +112,11 @@ M_u:
   unit: kg/mol
   source: CODATA
   version: "2022"
+G:
+  symbol: 'G'
+  name: Newtonian constant of gravitation
+  value: "6.67430e-11"
+  uncertainty: "0.00015e-11"
+  unit: m^3 kg^-1 s^-2
+  source: CODATA
+  version: "2022"
