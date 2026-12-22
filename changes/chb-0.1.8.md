@@ -1,1 +1,0 @@
-- Safety: The handbook uses chb 0.1.8. `chb check` warns about a sentence outside a lab that tells the reader to do something with a substance that asks for care.

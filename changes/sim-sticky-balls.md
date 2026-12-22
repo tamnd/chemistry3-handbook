@@ -1,1 +1,0 @@
-- Added: the simulation `sticky-balls` in P1, Section 14.2, with its block, and a moving figure in Section 13.6.
