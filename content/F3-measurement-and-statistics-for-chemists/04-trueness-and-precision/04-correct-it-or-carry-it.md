@@ -81,7 +81,7 @@ Should he measure the pressure, the temperature and the dampness of the air each
 Two globes of the same outer volume on one balance. The air holds both up equally, on a day with a high barometer and on a day with a low one. What is left is the gas in the left globe.
 :::
 
-Now the air pushes on both sides, and it may change from day to day. No number for the density of the air appears in the result. He even wiped both globes before each weighing, so that both surfaces had the same treatment.
+Now the air pushes on both sides, and it may change from day to day. No number for the density of the air appears in the result. He even wiped both globes before each weighing, so that neither of them could get slowly heavier in the course of the weeks.
 
 You have met this idea several times now. The blank goes through the same work as the sample. Ball A is weighed before and after ball B. Each spot of the rod is in each round. The fault may stay unknown, as long as it is the same on both sides of a difference.
 

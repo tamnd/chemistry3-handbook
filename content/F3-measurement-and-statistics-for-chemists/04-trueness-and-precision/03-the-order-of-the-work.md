@@ -123,7 +123,7 @@ So he weighed the globe empty, full, empty, full, for three weeks [@rayleigh1893
 The weights that Rayleigh had to add to the globe in 1892, in milligrams above a fixed value: 2.9080 g for the empty globe and 0.5320 g for the full one. Between 4 and 7 October the tap of the globe got new grease. Data: [@rayleigh1893].
 :::
 
-If nothing changed, the brown dots would lie on one level line. They walk by half a milligram, and after 4 October they jump by more than one. In between, the tap of the globe got new grease. But look at the blue dots. They jump too. The change is in the empty weighings and in the full ones, so it goes out of the difference.
+If nothing changed, the brown dots would lie on one level line. They walk up and down by up to 0.7 mg, and after 4 October they jump by more than one. In between, the tap of the globe got new grease. But look at the blue dots. They jump too. The change is in the empty weighings and in the full ones, so it goes out of the difference.
 
 Rayleigh compared each full globe with the mean of the empty weighing before it and the one after it. That is A, B, A. How much did this help? With his table we can try cheaper ways. Someone in a hurry would have weighed the empty globe one time, at the start, and used that number for three weeks. @fig:tru-globe-three-ways has the result.
 
@@ -139,7 +139,7 @@ Two details are worth a look. After the last filling, on 15 October, he had no l
 
 A, B, A is good for two things. What if you have eight samples, four of the kind A and four of the kind B, and an apparatus that creeps up by 0.2 mg with each measurement? The convenient order is AAAABBBB. Then all B come late, and B looks heavier by 0.8 mg even if A and B are the same.
 
-Change the kinds, ABABABAB, and only 0.2 mg is left, since each B still comes one place after its A. Now turn every second pair round: ABBABAAB. The four A have the places 1, 4, 6 and 7, and the four B the places 2, 3, 5 and 8. Both sets of places add up to 18. So a steady drift gives both kinds the same, and nothing is left (@fig:tru-order-mixed).
+Change the kinds, ABABABAB, and only 0.2 mg is left, since each B still comes one place after its A. Now turn the second and the third pair round: ABBABAAB. The four A have the places 1, 4, 6 and 7, and the four B the places 2, 3, 5 and 8. Both sets of places add up to 18. So a steady drift gives both kinds the same, and nothing is left (@fig:tru-order-mixed).
 
 ::: figure fig:tru-order-mixed {fig=f3-04-order-mixed width=1}
 Eight measurements while the zero rises by the same step each time. The staircase is the error of each measurement. On the right is the false difference between the means of B and A.
