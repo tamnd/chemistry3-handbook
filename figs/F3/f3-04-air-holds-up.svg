@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="147.65pt" viewBox="0 0 302.36 147.65">
 <!-- figure f3-04-air-holds-up from figs/F3/f3-04-air-holds-up.py, function air_holds_up; fig:tru-air-holds-up -->
-<metadata id="m3-figure">{"name": "f3-04-air-holds-up", "source": "figs/F3/f3-04-air-holds-up.py", "function": "air_holds_up", "labels": ["fig:tru-air-holds-up"], "sha256": "3faf93edc4536e8ada313599692eeebf4f26c4348d81004c9fd1500804e60107", "kind": "drawing", "alt": "A large cube of water, 1 litre, and a small cube of steel, an eighth of a litre. An arrow points up from each: 1.2 grams of air for the water and 0.15 grams of air for the steel."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-air-holds-up", "source": "figs/F3/f3-04-air-holds-up.py", "function": "air_holds_up", "labels": ["fig:tru-air-holds-up"], "sha256": "5405fc14574c36b9893c45a127b547d1ce38709f05e70afe892e3c1e3df645c8", "kind": "drawing", "alt": "A large cube of water, 1 litre, and a small cube of steel, an eighth of a litre. An arrow points up from each: 1.2 grams of air for the water and 0.15 grams of air for the steel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

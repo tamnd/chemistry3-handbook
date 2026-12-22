@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.16pt" height="159.9pt" viewBox="0 0 295.16 159.9">
 <!-- figure f3-04-air-correction from figs/F3/f3-04-air-correction.py, function air_correction; fig:tru-air-correction -->
-<metadata id="m3-figure">{"name": "f3-04-air-correction", "source": "figs/F3/f3-04-air-correction.py", "function": "air_correction", "labels": ["fig:tru-air-correction"], "sha256": "f655a0d46c4a809e07de79df28a1a207ccc7f52e94cd8d141dcde7237e649531", "kind": "graph", "alt": "A falling curve: the correction in milligrams for 100 grams against the density. It is 117 for oil, 105 for water, 29 for aluminium, zero for steel and minus 9 for gold."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-air-correction", "source": "figs/F3/f3-04-air-correction.py", "function": "air_correction", "labels": ["fig:tru-air-correction"], "sha256": "2828d26c8ab5ec7043881eadfdc549347751a51f337cc80e081c85eeea01fa48", "kind": "graph", "alt": "A falling curve: the correction in milligrams for 100 grams against the density. It is 117 for oil, 105 for water, 29 for aluminium, zero for steel and minus 9 for gold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

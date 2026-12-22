@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="109.44pt" viewBox="0 0 377.34 109.44">
 <!-- figure f3-04-hidden-coin-sum from figs/F3/f3-04-hidden-coin-sum.py, function hidden_coin_sum; fig:tru-hidden-coin-sum -->
-<metadata id="m3-figure">{"name": "f3-04-hidden-coin-sum", "source": "figs/F3/f3-04-hidden-coin-sum.py", "function": "hidden_coin_sum", "labels": ["fig:tru-hidden-coin-sum"], "sha256": "3eecf13d8b00137e2e0eb717027804a1fd93e8c99520e51a9ab84b81c741184c", "kind": "drawing", "alt": "Two rows of bars to one scale. The upper row has the display of the apple, 157.5 grams, and the display of the cup, 103.8 grams, end to end, and each of them ends with a thin red piece, the coin. The lower row has the display of both together, 253.8 grams, with the coin only once. The lower row is shorter by one coin."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-hidden-coin-sum", "source": "figs/F3/f3-04-hidden-coin-sum.py", "function": "hidden_coin_sum", "labels": ["fig:tru-hidden-coin-sum"], "sha256": "5a64b93fb3570d1309b6b5d5e69fe371ad29041d797987d5c78b737f7085978b", "kind": "drawing", "alt": "Two rows of bars to one scale. The upper row has the display of the apple, 157.5 grams, and the display of the cup, 103.8 grams, end to end, and each of them ends with a thin red piece, the coin. The lower row has the display of both together, 253.8 grams, with the coin only once. The lower row is shorter by one coin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

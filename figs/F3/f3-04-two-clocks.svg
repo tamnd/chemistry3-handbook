@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.82pt" height="145.01pt" viewBox="0 0 301.82 145.01">
 <!-- figure f3-04-two-clocks from figs/F3/f3-04-two-clocks.py, function two_clocks; fig:tru-two-clocks -->
-<metadata id="m3-figure">{"name": "f3-04-two-clocks", "source": "figs/F3/f3-04-two-clocks.py", "function": "two_clocks", "labels": ["fig:tru-two-clocks"], "sha256": "a2a4bf7f9aa1c88beb30ec00054d8c3c70c4a90a645c6c46e4a64f55e664f4eb", "kind": "graph", "alt": "A graph of the error of two clocks from 7 to 18 hours. The dots of the late clock stand in a straight row at minus ten minutes. The dots of the jumping clock are thrown between minus five and plus five minutes round the line of the right time."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-two-clocks", "source": "figs/F3/f3-04-two-clocks.py", "function": "two_clocks", "labels": ["fig:tru-two-clocks"], "sha256": "34c822260a7f377ece370d45e4274768721f36161f4e1a10d077ac68b54c3db2", "kind": "graph", "alt": "A graph of the error of two clocks from 7 to 18 hours. The dots of the late clock stand in a straight row at minus ten minutes. The dots of the jumping clock are thrown between minus five and plus five minutes round the line of the right time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

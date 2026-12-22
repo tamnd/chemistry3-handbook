@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.58pt" height="142.69pt" viewBox="0 0 373.58 142.69">
 <!-- figure f3-04-two-plans from figs/F3/f3-04-two-plans.py, function two_plans; fig:tru-two-plans -->
-<metadata id="m3-figure">{"name": "f3-04-two-plans", "source": "figs/F3/f3-04-two-plans.py", "function": "two_plans", "labels": ["fig:tru-two-plans"], "sha256": "ccd7923feb4bdf9dc3f55713081b37616e2a5bc9d6bec6069d65e378d888d9d0", "kind": "drawing", "alt": "Two plans side by side. Left: both rounds hold the spots 1 to 10, each spot has one high and one low result, and all ten means are equal. Right: the first round holds spots 1 to 5 two times and the second spots 6 to 10 two times. The means of spots 1 to 5 are high and those of 6 to 10 are low."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-two-plans", "source": "figs/F3/f3-04-two-plans.py", "function": "two_plans", "labels": ["fig:tru-two-plans"], "sha256": "2514e463bfc071aab7b66810fa8e243fd5b199124a79f11450495e26dda2acdd", "kind": "drawing", "alt": "Two plans side by side. Left: both rounds hold the spots 1 to 10, each spot has one high and one low result, and all ten means are equal. Right: the first round holds spots 1 to 5 two times and the second spots 6 to 10 two times. The means of spots 1 to 5 are high and those of 6 to 10 are low."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

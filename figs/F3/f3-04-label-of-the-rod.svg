@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.63pt" height="115.47pt" viewBox="0 0 279.63 115.47">
 <!-- figure f3-04-label-of-the-rod from figs/F3/f3-04-label-of-the-rod.py, function label_of_the_rod; fig:tru-label-of-the-rod -->
-<metadata id="m3-figure">{"name": "f3-04-label-of-the-rod", "source": "figs/F3/f3-04-label-of-the-rod.py", "function": "label_of_the_rod", "labels": ["fig:tru-label-of-the-rod"], "sha256": "178d85bd89b304e85b854e4b96c80afb388100ac2785cfe08affbff093b894ad", "kind": "graph", "alt": "An axis from 0.066 to 0.070 percent. Two dots at 0.0667 and 0.0689 are the means of the rounds. The mean of all, 0.0678, with a short bar of 0.0003 reaches neither of them. The same mean with a bar of 0.0011 reaches from one to the other."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-label-of-the-rod", "source": "figs/F3/f3-04-label-of-the-rod.py", "function": "label_of_the_rod", "labels": ["fig:tru-label-of-the-rod"], "sha256": "822316704984577cc614e9c208ae589dcf4d2c8523334a4729fac0c4b21dab35", "kind": "graph", "alt": "An axis from 0.066 to 0.070 percent. Two dots at 0.0667 and 0.0689 are the means of the rounds. The mean of all, 0.0678, with a short bar of 0.0003 reaches neither of them. The same mean with a bar of 0.0011 reaches from one to the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

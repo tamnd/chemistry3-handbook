@@ -31,3 +31,10 @@ title: Solutions
 3. No. The glass takes the same place in both weighings, so the air holds it up equally, and that part cancels in the difference. The air for the oil itself does not cancel, unless the weather changes between the weighings; then the glass matters as well.
 4. She has one comparison only, and it scatters. The label may be rounded or may tell the mean of many cheeses, so it is not a known value for this piece. And if there is a bias, it could be a factor and not an offset. She should first test the method with a reference material, several times.
 :::
+
+::: answer chk:the-same-again-or-another
+1. The nurse sees the scatter of a few minutes, with the same cuff and the same hand. The seven mornings hold also what changes from day to day, and here that is mostly you: your pressure is not the same each morning. The doctor asks for that scatter.
+2. One pipette for both. You want a difference, and the error of the pipette is in both results. With two pipettes the difference of their errors would look like a difference between the vinegars.
+3. The squares of the differences, in units of $(0.01\ \mathrm{g/L})^2$, are 4, 1, 9, 4 and 0, together 18. So $s = \sqrt{18/(2 \cdot 5)} \times 0.01 = 0.013$ g/L.
+4. He does not say if the meter is true: it can repeat itself within 2 percent and be 15 percent too high. He does not say either how it does on another day, with a new pack of test strips or in another hand.
+:::

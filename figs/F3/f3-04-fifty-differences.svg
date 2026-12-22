@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.66pt" height="153.62pt" viewBox="0 0 297.66 153.62">
 <!-- figure f3-04-fifty-differences from figs/F3/f3-04-fifty-differences.py, function fifty_differences; fig:tru-fifty-differences -->
-<metadata id="m3-figure">{"name": "f3-04-fifty-differences", "source": "figs/F3/f3-04-fifty-differences.py", "function": "fifty_differences", "labels": ["fig:tru-fifty-differences"], "sha256": "89624d2d7fb45a092bf3b5d73ac84c63296b6bd2099b34a4126da5f0429a24e8", "kind": "graph", "alt": "Fifty dots in columns over an axis from minus 0.010 to plus 0.010 percent. Eight brown dots lie left of zero, four grey ones on it and 38 blue ones to the right. A short bar under the axis marks the mean, 0.0022, with its uncertainty of 0.0005; it does not reach zero."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-fifty-differences", "source": "figs/F3/f3-04-fifty-differences.py", "function": "fifty_differences", "labels": ["fig:tru-fifty-differences"], "sha256": "5ccaa0ebd60bad9595a1ae3fd61ea72ffab7047d59b682b2a3333f5fde6dd738", "kind": "graph", "alt": "Fifty dots in columns over an axis from minus 0.010 to plus 0.010 percent. Eight brown dots lie left of zero, four grey ones on it and 38 blue ones to the right. A short bar under the axis marks the mean, 0.0022, with its uncertainty of 0.0005; it does not reach zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

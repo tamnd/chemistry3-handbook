@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="159.38pt" viewBox="0 0 301.37 159.38">
 <!-- figure f3-04-offset-or-factor from figs/F3/f3-04-offset-or-factor.py, function offset_or_factor; fig:tru-offset-or-factor -->
-<metadata id="m3-figure">{"name": "f3-04-offset-or-factor", "source": "figs/F3/f3-04-offset-or-factor.py", "function": "offset_or_factor", "labels": ["fig:tru-offset-or-factor"], "sha256": "0725fb332eaa2998546ae9c970a9f6640ebdf92c10968211c0907fd020aa8a2a", "kind": "graph", "alt": "A graph of the display minus the true mass against the true mass from 0 to 200 grams. One line is level at 2 grams. The other rises from zero at 0 grams to 4 grams at 200 grams. The two cross at 100 grams, where a ring stands round the crossing."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-offset-or-factor", "source": "figs/F3/f3-04-offset-or-factor.py", "function": "offset_or_factor", "labels": ["fig:tru-offset-or-factor"], "sha256": "3c5d2300ce31a44a11ddbefd0c0cbd7c86acd6d12066429ab375c74f00b0f615", "kind": "graph", "alt": "A graph of the display minus the true mass against the true mass from 0 to 200 grams. One line is level at 2 grams. The other rises from zero at 0 grams to 4 grams at 200 grams. The two cross at 100 grams, where a ring stands round the crossing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

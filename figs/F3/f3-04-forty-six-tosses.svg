@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.09pt" height="143.47pt" viewBox="0 0 298.09 143.47">
 <!-- figure f3-04-forty-six-tosses from figs/F3/f3-04-forty-six-tosses.py, function forty_six_tosses; fig:tru-forty-six-tosses -->
-<metadata id="m3-figure">{"name": "f3-04-forty-six-tosses", "source": "figs/F3/f3-04-forty-six-tosses.py", "function": "forty_six_tosses", "labels": ["fig:tru-forty-six-tosses"], "sha256": "2dfa872a0dbf2a51958bd7bac99fb0f85e5db651b87d412a8804de99a3c42770", "kind": "graph", "alt": "Bars for the number of heads in 46 tosses. They are highest at 23, with a chance of 0.12, and can hardly be seen below 13 and above 33. An arrow points to 38, the number of falling pairs of the rod, where no bar can be seen."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-forty-six-tosses", "source": "figs/F3/f3-04-forty-six-tosses.py", "function": "forty_six_tosses", "labels": ["fig:tru-forty-six-tosses"], "sha256": "576ae1a97ab9f22a4eb0f09117d2b43a861c23a03e46f97b4e859848c1344426", "kind": "graph", "alt": "Bars for the number of heads in 46 tosses. They are highest at 23, with a chance of 0.12, and can hardly be seen below 13 and above 33. An arrow points to 38, the number of falling pairs of the rod, where no bar can be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

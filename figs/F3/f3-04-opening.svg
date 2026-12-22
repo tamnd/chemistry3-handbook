@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.26pt" height="187.69pt" viewBox="0 0 373.26 187.69">
 <!-- figure f3-04-opening from figs/F3/f3-04-opening.py, function opening; fig:tru-opening -->
-<metadata id="m3-figure">{"name": "f3-04-opening", "source": "figs/F3/f3-04-opening.py", "function": "opening", "labels": ["fig:tru-opening"], "sha256": "9477be69fd722b8c5945eb7f3ca84632958898c5d2e33d9a75f31fa5f66bdca9", "kind": "graph", "alt": "Fifty short vertical lines in five groups, one group for each bar of the rod. Each line leads from a full dot, the first result, to an open dot, the second. Blue lines go down and brown ones go up. Most lines are blue: 38 go down, 8 go up, and 4 spots have only one dot because both results are equal."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-opening", "source": "figs/F3/f3-04-opening.py", "function": "opening", "labels": ["fig:tru-opening"], "sha256": "f193060293cab53e26b41f8dca0e865ff8712afef07768500fa80672500fa4a4", "kind": "graph", "alt": "Fifty short vertical lines in five groups, one group for each bar of the rod. Each line leads from a full dot, the first result, to an open dot, the second. Blue lines go down and brown ones go up. Most lines are blue: 38 go down, 8 go up, and 4 spots have only one dot because both results are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

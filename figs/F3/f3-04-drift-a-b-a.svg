@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.66pt" height="152.7pt" viewBox="0 0 297.66 152.7">
 <!-- figure f3-04-drift-a-b-a from figs/F3/f3-04-drift-a-b-a.py, function drift_a_b_a; fig:tru-drift-a-b-a -->
-<metadata id="m3-figure">{"name": "f3-04-drift-a-b-a", "source": "figs/F3/f3-04-drift-a-b-a.py", "function": "drift_a_b_a", "labels": ["fig:tru-drift-a-b-a"], "sha256": "c39354d2d2ca095c56d46531f4c1c998c1fdf223e371e6de14ce6be6ecbc8e04", "kind": "graph", "alt": "Three points in the order of the weighings: ball A 20.04 grams, ball B 20.17, ball A again 20.10. A line through the two points of A passes 20.07 at the second weighing. From there to the point of B it is 0.10 grams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-drift-a-b-a", "source": "figs/F3/f3-04-drift-a-b-a.py", "function": "drift_a_b_a", "labels": ["fig:tru-drift-a-b-a"], "sha256": "becd1cd882b2d8d8b749ffd8037d6aced767a8e0a5c66c961e945881d0b95b7e", "kind": "graph", "alt": "Three points in the order of the weighings: ball A 20.04 grams, ball B 20.17, ball A again 20.10. A line through the two points of A passes 20.07 at the second weighing. From there to the point of B it is 0.10 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.69pt" height="87.71pt" viewBox="0 0 297.69 87.71">
 <!-- figure f3-04-known-addition from figs/F3/f3-04-known-addition.py, function known_addition; fig:tru-known-addition -->
-<metadata id="m3-figure">{"name": "f3-04-known-addition", "source": "figs/F3/f3-04-known-addition.py", "function": "known_addition", "labels": ["fig:tru-known-addition"], "sha256": "5d270379981344d0fecb68d0fa4e34261b77670f11636467c8e7275e6ea09bde", "kind": "drawing", "alt": "Three level bars to one scale. First the extract with 2.7 milligrams in a litre. Then what should be found after adding 5.0, which is 7.7. Then what is found, 7.2: the same 2.7 and only 4.5 of the 5.0. A dashed piece of 0.5 is missing."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-known-addition", "source": "figs/F3/f3-04-known-addition.py", "function": "known_addition", "labels": ["fig:tru-known-addition"], "sha256": "46f62dd46cb27201fff6d8ab5e44a0f1c447349cfbae1c9ab8a61790ee1e05be", "kind": "drawing", "alt": "Three level bars to one scale. First the extract with 2.7 milligrams in a litre. Then what should be found after adding 5.0, which is 7.7. Then what is found, 7.2: the same 2.7 and only 4.5 of the 5.0. A dashed piece of 0.5 is missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
