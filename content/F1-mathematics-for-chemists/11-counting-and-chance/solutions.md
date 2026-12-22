@@ -19,3 +19,11 @@ title: Solutions
 4. The root of 31 is 5.6, so 42 is two spreads above the mean. By @eq:cha-poisson a minute with 42 or more comes once in 29 minutes. On a long tape it would be strange if it never came.
 5. $4.4\times10^{-15} \times 10^{-7} \times \const[4]{N_A} = 265$ ions, and $\sigma = 16$. The share is 6 %, against 19 % in the small cell.
 :::
+
+::: answer chk:big-numbers
+1. $\sigma = \sqrt{10^6}/2 = 500$ heads. That is 0.05 % of the million throws.
+2. $1/\sqrt{\bar k} = 10^{-4}$ needs $\bar k = 10^8$, a hundred million ions.
+3. The volume is $100/(2.43\times10^{25}\ \mathrm{m^{-3}}) = 4.1\times10^{-24}\ \mathrm{m^3}$, and the edge is its cube root, 16 nm. The pressure strays by $1/\sqrt{100} = 10\,\%$.
+4. The new throws bring 500, so 1,020 of 2,000, or 51 %. He knows that the share goes to one half, and he thinks that the number must do so too.
+5. $50\ln 50 - 50 = 145.60$. The error is 2.88, a little less than the 3.22 at 100. As a share it is 1.9 %, twice as large as the 0.9 % at 100.
+:::

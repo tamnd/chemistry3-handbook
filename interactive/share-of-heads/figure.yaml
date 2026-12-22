@@ -1,0 +1,46 @@
+# F1, chapter 11. A row of throws of a fair coin, simulated: the number of heads minus half of the throws, and the share of heads.
+# The bands reach one standard deviation to each side, the root of N over 2 on the left and 1 over 2 roots of N on the right.
+# The still picture is figs/F1/f1-11-share-of-heads.py; figs/F1/_f1_11c.py has the same random rule.
+inputs:
+  - key: stage
+    label: {en: "Throws: 1 is 100, 2 is 1,000, 3 is 10,000", vi: "Số lần tung: 1 là 100, 2 là 1000, 3 là 10 000"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: run
+    label: {en: "Run number", vi: "Lần chạy số"}
+    min: 1
+    max: 30
+    step: 1
+    start: 1
+readout:
+  - key: heads
+    label: {en: "Heads", vi: "Mặt ngửa"}
+    digits: 0
+  - key: apart
+    label: {en: "Heads minus half", vi: "Mặt ngửa trừ một nửa"}
+    digits: 0
+  - key: share
+    label: {en: "Share of heads", vi: "Phần mặt ngửa"}
+    unit: "%"
+    digits: 2
+say:
+  few:
+    en: "After 100 throws the number of heads strays by about 5, and the share by 5 %."
+    vi: "Sau 100 lần tung, số mặt ngửa lệch khoảng 5, và phần mặt ngửa lệch khoảng 5 %."
+  some:
+    en: "After 1,000 throws the number strays by about 16. That is more, and yet the share strays by only 1.6 %."
+    vi: "Sau 1000 lần tung, số mặt ngửa lệch khoảng 16. Như vậy là nhiều hơn, nhưng phần mặt ngửa chỉ lệch 1,6 %."
+  many:
+    en: "After 10,000 throws the number strays by about 50, and the share by 0.5 %. Try other runs: some end above and some below."
+    vi: "Sau 10 000 lần tung, số mặt ngửa lệch khoảng 50, và phần mặt ngửa lệch 0,5 %. Hãy thử các lần chạy khác: có lần kết thúc ở trên, có lần ở dưới."
+checks:
+  - in: {stage: 1, run: 1}
+    out: {heads: 43, apart: -7, share: 43, say: few}
+  - in: {stage: 2, run: 1}
+    out: {heads: 515, apart: 15, share: 51.5, say: some}
+  - in: {stage: 3, run: 1}
+    out: {heads: 4943, apart: -57, share: 49.43, say: many}
+  - in: {stage: 3, run: 10}
+    out: {heads: 5141, apart: 141, share: 51.41, say: many}
