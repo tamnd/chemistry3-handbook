@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.48pt" height="182.77pt" viewBox="0 0 375.48 182.77">
 <!-- figure f1-07-slope-field from figs/F1/f1-07-slope-field.py, function slope_field; fig:req-slope-field -->
-<metadata id="m3-figure">{"name": "f1-07-slope-field", "source": "figs/F1/f1-07-slope-field.py", "function": "slope_field", "labels": ["fig:req-slope-field"], "sha256": "8aa7d2d08212235df7deb814fce2b8dde125e4eef27c6ba8aa56fe35e9a484e8", "kind": "graph", "alt": "A paper full of short lines, time from 0 to 18 hours and number from 0 to 110. High up the lines fall steeply, low down they are nearly level. Three falling curves that begin at 100, 70 and 30 follow the lines."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-slope-field", "source": "figs/F1/f1-07-slope-field.py", "function": "slope_field", "labels": ["fig:req-slope-field"], "sha256": "c662c29291cecdf4919e0eb9fcfd86a0f6872b8b2c7e825f50a40f0da0685f22", "kind": "graph", "alt": "A paper full of short lines, time from 0 to 18 hours and number from 0 to 110. High up the lines fall steeply, low down they are nearly level. Three falling curves that begin at 100, 70 and 30 follow the lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

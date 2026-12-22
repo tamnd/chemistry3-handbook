@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.13pt" height="133.99pt" viewBox="0 0 372.13 133.99">
 <!-- figure f3-10-two-decimals from figs/F3/f3-10-two-decimals.py, function two_decimals; fig:odd-two-decimals -->
-<metadata id="m3-figure">{"name": "f3-10-two-decimals", "source": "figs/F3/f3-10-two-decimals.py", "function": "two_decimals", "labels": ["fig:odd-two-decimals"], "sha256": "eb70b18993b1983172c054711f59cea53185d3ef61bc37963ea3c55eb64b5518", "kind": "graph", "alt": "The 24 results against their place in the table, on an axis with steps of a factor of 2. Eighteen dots are blue. Six are red-brown, side by side at the places 13 to 18: 5.28, 3.37, 3.03, 3.03, 28.95 and 3.77. All other dots lie between 2.2 and 3.8."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-two-decimals", "source": "figs/F3/f3-10-two-decimals.py", "function": "two_decimals", "labels": ["fig:odd-two-decimals"], "sha256": "69edce811978de1a6c43c0563ad0af81b14c33dc76b6a0c06811fa5ba0bcc8ee", "kind": "graph", "alt": "The 24 results against their place in the table, on an axis with steps of a factor of 2. Eighteen dots are blue. Six are red-brown, side by side at the places 13 to 18: 5.28, 3.37, 3.03, 3.03, 28.95 and 3.77. All other dots lie between 2.2 and 3.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

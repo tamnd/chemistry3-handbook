@@ -1,0 +1,1 @@
+- Changed: The rule for the words "Proved in Lean". They stand on a build of every file on a clean machine, the CI of GitHub or a server, at the commit of the release, with the look at the axioms, and never on a laptop.

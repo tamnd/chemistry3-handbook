@@ -13,7 +13,7 @@ Leucine, by far: 0.38 against 0.05 [@consden1944]. In the liquid each molecule g
 ::: misconception mis:tlc-one-spot-pure (One spot is not yet one substance)
 Your solid gives one round spot in the middle of the plate. Is it pure?
 
-It may be. It may also be two substances that climb alike in this liquid, as leucine and proline do in phenol (@sec:tlc-climb-alike). And a second substance may be there that the lamp does not show (@sec:tlc-seeing), or too little of it for your eye (@sec:tlc-does-not-say). Two spots mean a mixture. One spot is a test that was passed.
+It may be. It may also be two substances that climb alike in this liquid, as leucine and proline do in phenol (@sec:tlc-climb-alike). And a second substance may be there that the lamp does not show (@sec:tlc-seeing), or too little of it for your eye (@sec:tlc-does-not-say). Two spots nearly always mean a mixture. One spot is a test that was passed.
 :::
 
 ::: misconception mis:tlc-value-like-melting-point (The number does not belong to the substance)

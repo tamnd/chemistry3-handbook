@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.63pt" height="175.65pt" viewBox="0 0 375.63 175.65">
 <!-- figure f3-07-school-rule-fails from figs/F3/f3-07-school-rule-fails.py, function school_rule_fails; fig:rep-school-rule-fails -->
-<metadata id="m3-figure">{"name": "f3-07-school-rule-fails", "source": "figs/F3/f3-07-school-rule-fails.py", "function": "school_rule_fails", "labels": ["fig:rep-school-rule-fails"], "sha256": "9b2da92c04199f99307367fa40e3b403f5f91b141db07d7c50179eb5e5a92077", "kind": "graph", "alt": "Two pictures. In the first, the step of the last digit as a part of the number falls from 10 percent for 10 to 1 percent for 99. In the second, a line of areas from 85 to 115 square centimetres has a narrow bar from 98.6 to 101.4, and the marks of the rule from school stand at each whole number up to 100, and the next one stands at 110."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-school-rule-fails", "source": "figs/F3/f3-07-school-rule-fails.py", "function": "school_rule_fails", "labels": ["fig:rep-school-rule-fails"], "sha256": "d220b2e5aadc571137d9e7fad990ee2c7c72fad76486e42b4a1c538ee4bf16e8", "kind": "graph", "alt": "Two pictures. In the first, the step of the last digit as a part of the number falls from 10 percent for 10 to 1 percent for 99. In the second, a line of areas from 85 to 115 square centimetres has a narrow bar from 98.6 to 101.4, and the marks of the rule from school stand at each whole number up to 100, and the next one stands at 110."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

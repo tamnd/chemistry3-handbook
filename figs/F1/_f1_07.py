@@ -45,3 +45,27 @@ def field(c, f, rule, ts, ys, **kw):
 
 
 assert [round(walk(lambda t, y: -K2 * y, 100, 6, n)[-1][1], 1) for n in (1, 2, 6, 12, 60, 360)] == [30.8, 42.7, 47.9, 49.0, 49.8, 50.0]
+
+
+def middle(t, k1, k2):
+    """The share of A0 that is B at the time t, for A -> B -> C with two different constants."""
+    return k1 / (k2 - k1) * (math.exp(-k1 * t) - math.exp(-k2 * t))
+
+
+def top(k1, k2):
+    """The time at which there is most of B."""
+    return math.log(k2 / k1) / (k2 - k1)
+
+
+# The pair of the text for a chain of 64 molecules, 1/min, and the technetium after a wash.
+P1, P2, START = 0.10, 0.15, 64
+assert round(top(P1, P2), 1) == 8.1 and round(top(K1, K2), 1) == 22.8
+assert [round(START * middle(t, P1, P2), 1) for t in (5, 8, 15, 30)] == [17.2, 19.0, 15.1, 5.0]
+
+
+def filled(t):
+    """The technetium t hours after a wash, in percent of its highest amount after this wash."""
+    return 100 * middle(t, K1, K2) / middle(top(K1, K2), K1, K2)
+
+
+assert [round(filled(t), 1) for t in (3, 6, 12, 24, 48, 72)] == [36.6, 61.3, 88.3, 99.9, 83.9, 65.6]

@@ -6,4 +6,4 @@ year: 2026
 url: https://www.wikidata.org/wiki/Q658
 accessed: 2026-12-23
 open: true
-note: "The labels of the four records in all languages, through Special:EntityData. They are the data set element-names."
+note: "The labels of the four records in all languages, through Special:EntityData. They are the data set element-names. The labels of hafnium (Q1119) and flerovium (Q1302) were only counted: 156 rows with 72 different words, and 144 with 73."

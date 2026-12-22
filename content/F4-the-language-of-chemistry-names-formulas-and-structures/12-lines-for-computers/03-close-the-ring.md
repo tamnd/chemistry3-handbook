@@ -31,7 +31,7 @@ Naphthalene, `C1=CC=C2C=CC=CC2=C1`. The first cut closes the outer edge, and the
 Two habits make a line easier to read. Cut a single bond when you can, because then no bond sign is needed at the cut. And when a number has done its work, you may use it again. The line `C1CC1C1CC1` has two rings of three carbons, one after the other, and both use the number 1.
 
 ::: pitfall
-Two digits after one letter are two numbers. In `C12` the carbon has one end of cut 1 and one end of cut 2. For a ring number above 9 you write `%` first, as in `C%12`, but you need this only when ten cuts are open at once.
+Two digits after one letter are two numbers. In `C12` the carbon has one end of cut 1 and one end of cut 2. For a ring number above 9 you write `%` first, as in `C%12`, but you need this only when so many cuts are open at once that the digits run out.
 :::
 
 ::: example ex:smi-caffeine (The line of the phone call)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="167.92pt" viewBox="0 0 377.67 167.92">
 <!-- figure f3-07-opening from figs/F3/f3-07-opening.py, function opening; fig:rep-opening -->
-<metadata id="m3-figure">{"name": "f3-07-opening", "source": "figs/F3/f3-07-opening.py", "function": "opening", "labels": ["fig:rep-opening"], "sha256": "0d3b19dc71447af4983a2ae3c44fb9b1c2a29539f2f76312ae85c78897a65f2e", "kind": "graph", "alt": "A line of masses from 2.297 to 2.303 grams. Above it are four dots, at 2.29816, 2.29890, 2.30143 and 2.30182 grams. Under the dots are three bars with the same middle at 2.3001 grams. The first reaches 0.0018 to each side, the second 0.0009 and the third 0.0029."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-opening", "source": "figs/F3/f3-07-opening.py", "function": "opening", "labels": ["fig:rep-opening"], "sha256": "d7025732f49f2c98086813ca0d98994efbd0489eecab64aba5d9685b65a5ca8d", "kind": "graph", "alt": "A line of masses from 2.297 to 2.303 grams. Above it are four dots, at 2.29816, 2.29890, 2.30143 and 2.30182 grams. Under the dots are three bars with the same middle at 2.3001 grams. The first reaches 0.0018 to each side, the second 0.0009 and the third 0.0029."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

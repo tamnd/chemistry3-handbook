@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="142.06pt" viewBox="0 0 378.1 142.06">
 <!-- figure f1-07-there-and-back from figs/F1/f1-07-there-and-back.py, function there_and_back; fig:req-there-and-back -->
-<metadata id="m3-figure">{"name": "f1-07-there-and-back", "source": "figs/F1/f1-07-there-and-back.py", "function": "there_and_back", "labels": ["fig:req-there-and-back"], "sha256": "5976b3060129b6b0ec65457fda86deeeafc4b65c78aac461c25824d7b45e052e", "kind": "particles", "alt": "Two pictures of two boxes A and B. At the start all 50 molecules are in A, and one broad arrow leads to B, 1.0 per minute. At rest 30 are in A and 20 in B, and two arrows of the same width, 0.6 per minute each, lead forth and back."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-there-and-back", "source": "figs/F1/f1-07-there-and-back.py", "function": "there_and_back", "labels": ["fig:req-there-and-back"], "sha256": "1caf527f9262c235c4cc59e160a11268e2f9027686286bc3a38def8c1052baf8", "kind": "particles", "alt": "Two pictures of two boxes A and B. At the start all 50 molecules are in A, and one broad arrow leads to B, 1.0 per minute. At rest 30 are in A and 20 in B, and two arrows of the same width, 0.6 per minute each, lead forth and back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
