@@ -70,7 +70,7 @@
     en: yield
     vi: hiệu suất
   forms:
-    en: [yields]
+    en: [yields, yield of a product]
   home: P1/03-who-runs-out-first/04-yield
   prerequisites: [limiting-reagent]
   first_met: S15

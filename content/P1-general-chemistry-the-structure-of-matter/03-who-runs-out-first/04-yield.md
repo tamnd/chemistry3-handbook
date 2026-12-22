@@ -9,7 +9,7 @@ Most of the time it is not. It happens to good chemists every day. They write do
 ## Promised and made
 
 ::: definition def:lim-yield (Yield) {lean="none: a definition, with nothing to prove"}
-The **yield** of a product is the mass that you get, divided by the mass that the limiting reactant can give:
+The **yield of a product** is the mass that you get, divided by the mass that the limiting reactant can give:
 $$ \text{yield} = \frac{m_\text{made}}{m_\text{promised}}. $$ {#eq:lim-yield}
 It is mostly given in percent.
 :::
