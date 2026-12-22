@@ -19,7 +19,7 @@ $$ \text{at the cathode: } \ce{Cu^2+(aq) + 2e- -> Cu(s)}, \qquad \text{at the an
 - **Hazard:** the source of the current. It gives a few volts, and the laboratory chooses it. Nothing is built from a plug in the wall.
 - **Wear:** safety glasses or goggles the whole time, and the gloves and the coat that your laboratory names.
 - **The bath stays open**, and the current stays small. With too much current hydrogen comes off beside the copper, so there is no flame near the bath.
-- **In an eye:** rinse at once with plenty of water, take out contact lenses if that is easy, and get a doctor [@pubchem2026].
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Throw away:** the laboratory collects the bath and the first rinsing water. Nothing with copper goes down the sink.
 
 :::
