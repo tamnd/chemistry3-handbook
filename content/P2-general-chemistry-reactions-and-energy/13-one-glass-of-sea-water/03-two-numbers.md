@@ -8,11 +8,11 @@ You could put a pH meter into the bottle. But heat moves an equilibrium, and pre
 
 What stays the same is a *count*. Two counts are enough.
 
-**The total carbon.** Pour strong acid into the water. All carbonate and hydrogencarbonate turn into carbon dioxide. Blow it out with a gas that has none, catch it, and count it. The machine does the counting with an electric current, one electron for each molecule, and it can tell 2000 from 2002. What you get is
+**The total carbon.** A closed machine in the laboratory adds strong acid to the water. All carbonate and hydrogencarbonate turn into carbon dioxide. A stream of gas that has none carries it out, and the machine catches it and counts it. It counts with an electric current, one electron for each molecule, and it can tell 2000 from 2002. What you get is
 $$ C_\mathrm{T} = [\ce{CO2}] + [\ce{HCO3-}] + [\ce{CO3^2-}]. $$ {#eq:sea-total-carbon}
 Heat can turn one form into another. It cannot change the sum.
 
-**The alkalinity.** Now take a second portion and drop acid into it from a burette, slowly, until all the bases have what they can take. You count protons. Hydrogencarbonate takes one, carbonate takes two, borate one and hydroxide one:
+**The alkalinity.** A chemist takes a second portion, and acid drops into it slowly from a burette, until all the bases have what they can take. This time the count is of protons. Hydrogencarbonate takes one, carbonate takes two, borate one and hydroxide one:
 
 ::: definition def:sea-alkalinity (Alkalinity) {lean="none: a definition, with nothing to prove"}
 The **alkalinity** of a sea water is the amount of protons that its bases can take, for one kilogram, until all its carbon is $\ce{CO2}$ and all its boron is $\ce{B(OH)3}$. The free protons that are there already count against it:
