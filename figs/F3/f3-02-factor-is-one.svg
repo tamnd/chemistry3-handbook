@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.85pt" height="56.16pt" viewBox="0 0 301.85 56.16">
 <!-- figure f3-02-factor-is-one from figs/F3/f3-02-factor-is-one.py, function factor_is_one; fig:usi-factor-is-one -->
-<metadata id="m3-figure">{"name": "f3-02-factor-is-one", "source": "figs/F3/f3-02-factor-is-one.py", "function": "factor_is_one", "labels": ["fig:usi-factor-is-one"], "sha256": "e95c2463373ead73739b39e1492214c64a6e461377b56b1237d044d06ac937e1", "kind": "drawing", "alt": "A fraction made of two bars of the same length. On top 0.4536 kilograms, below 1 pound. Beside it stands: equals 1. A second fraction has the pound on top and the kilograms below, and it also equals 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-factor-is-one", "source": "figs/F3/f3-02-factor-is-one.py", "function": "factor_is_one", "labels": ["fig:usi-factor-is-one"], "sha256": "56acd0dc7eef88f5505a3bdf863d628cffcea48d75e0b7670e5b1b81ad73c149", "kind": "drawing", "alt": "A fraction made of two bars of the same length. On top 0.4536 kilograms, below 1 pound. Beside it stands: equals 1. A second fraction has the pound on top and the kilograms below, and it also equals 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

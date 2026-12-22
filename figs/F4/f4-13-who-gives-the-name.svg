@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="128.96pt" viewBox="0 0 386.72 128.96">
 <!-- figure f4-13-who-gives-the-name from figs/F4/f4-13-who-gives-the-name.py, function who_gives_the_name; fig:wor-givers -->
-<metadata id="m3-figure">{"name": "f4-13-who-gives-the-name", "source": "figs/F4/f4-13-who-gives-the-name.py", "function": "who_gives_the_name", "labels": ["fig:wor-givers"], "sha256": "46b9a508e52c4396d34e0603b49ec53e262e13f287a6fa4415a3fa5f5f7b1ca6", "kind": "drawing", "alt": "A table with five rows. Systematic name, N-(4-hydroxyphenyl)acetamide: given by the rules, used by chemists. International name, paracetamol: a world office, nearly everybody. National name, acetaminophen: one country, people there. Short form, APAP: habit, small labels. Brand, Zanzibrin: one company, shops."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-who-gives-the-name", "source": "figs/F4/f4-13-who-gives-the-name.py", "function": "who_gives_the_name", "labels": ["fig:wor-givers"], "sha256": "4d4e02a987f2a957fccf8b21127d42293515994ffaec8753dd5963969cc19fd4", "kind": "drawing", "alt": "A table with five rows. Systematic name, N-(4-hydroxyphenyl)acetamide: given by the rules, used by chemists. International name, paracetamol: a world office, nearly everybody. National name, acetaminophen: one country, people there. Short form, APAP: habit, small labels. Brand, Zanzibrin: one company, shops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
