@@ -1,7 +1,7 @@
 title: An Electron Is Not a Planet
-budget: 34
+budget: 46
 concepts: [electron-density, electron-spin, node, orbital, quantum-number, wave-function]
-figures: [p1-06-opening, p1-06-three-views-hydrogen, p1-06-one-dot-at-a-time, p1-06-nickel-beam, p1-06-wave-of-a-thing, p1-06-string-modes, p1-06-box-levels, p1-06-smaller-room-costs-more, p1-06-dye-colour-from-a-box, p1-06-why-no-collapse, p1-06-dots-make-a-cloud, p1-06-density-as-shade, p1-06-shells-of-an-onion, p1-06-density-times-shell, p1-06-chance-inside, p1-06-boundary-surface, p1-06-cloud-not-orbit, p1-06-one-and-two-s, p1-06-orbital-viewer, p1-06-p-orbitals, p1-06-sign-is-not-charge, p1-06-d-orbitals, p1-06-count-the-nodes, p1-06-numbers-to-names, p1-06-odd-numbers-square, p1-06-radial-graphs, p1-06-stern-gerlach-setup, p1-06-two-spots, p1-06-two-in-one-orbital, p1-06-level-table]
+figures: [p1-06-opening, p1-06-three-views-hydrogen, p1-06-one-dot-at-a-time, p1-06-nickel-beam, p1-06-wave-of-a-thing, p1-06-string-modes, p1-06-box-levels, p1-06-smaller-room-costs-more, p1-06-dye-colour-from-a-box, p1-06-why-no-collapse, p1-06-dots-make-a-cloud, p1-06-density-as-shade, p1-06-shells-of-an-onion, p1-06-density-times-shell, p1-06-chance-inside, p1-06-boundary-surface, p1-06-cloud-not-orbit, p1-06-one-and-two-s, p1-06-orbital-viewer, p1-06-p-orbitals, p1-06-sign-is-not-charge, p1-06-d-orbitals, p1-06-count-the-nodes, p1-06-numbers-to-names, p1-06-odd-numbers-square, p1-06-radial-graphs, p1-06-stern-gerlach-setup, p1-06-two-spots, p1-06-two-in-one-orbital, p1-06-level-table, p1-06-misconception-orbits, p1-06-summary-three-views, p1-06-problem-name-them, p1-06-problem-wrong-poster, p1-06-problem-unknown-shells, p1-06-problem-match-views, p1-06-problem-wave-on-a-ring]
 sims: [hydrogen-orbitals]
 data: []
-sources: [bach2013, born1954, broglie1929, davisson1927, lakehead2013, mostafaeipour2024, pauli1946, schmidtbocking2016, uhlenbeck1926, venugopalan2012]
+sources: [atkins2016, bach2013, born1954, broglie1929, davisson1927, krijtenburg2017, lakehead2013, mostafaeipour2024, mulder2011, pauli1946, schmidtbocking2016, uhlenbeck1926, venugopalan2012]
