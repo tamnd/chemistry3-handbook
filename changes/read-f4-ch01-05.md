@@ -1,3 +1,0 @@
-- Fixed: F4 Chapter 1: the summary figure now says "find the formula" for a name with many meanings, as the summary does.
-- Fixed: F4 Chapter 1: the lab on forty names says why *vinaigre de saturne* changes its drawer, and the mass of 1 mol of cream of tartar is 188.176 g.
-- Fixed: F4 Chapter 5: half the gap of caffeine and theobromine is 4, and the text now says so.

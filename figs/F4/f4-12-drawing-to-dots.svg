@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure f4-12-drawing-to-dots from figs/F4/f4-12-drawing-to-dots.py, function drawing_to_dots; fig:smi-dots -->
-<metadata id="m3-figure">{"name": "f4-12-drawing-to-dots", "source": "figs/F4/f4-12-drawing-to-dots.py", "function": "drawing_to_dots", "labels": ["fig:smi-dots"], "sha256": "954ad36a5c0dd49cda41f37b1a6e01e14365fd6aeb089089424380019cc17cb7", "kind": "structure", "alt": "Aspirin twice. Left: the skeletal formula, a ring of six with two groups that hold four oxygen atoms. Right: the same molecule as 13 discs with the letters C and O, joined by single and double lines, with a number from 1 to 13 beside each disc."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-drawing-to-dots", "source": "figs/F4/f4-12-drawing-to-dots.py", "function": "drawing_to_dots", "labels": ["fig:smi-dots"], "sha256": "800e491f592f93a486b14ca8e5401f78800bbd65e47ca35e9ad6dbc84cdf7ff5", "kind": "structure", "alt": "Aspirin twice. Left: the skeletal formula, a ring of six with two groups that hold four oxygen atoms. Right: the same molecule as 13 discs with the letters C and O, joined by single and double lines, with a number from 1 to 13 beside each disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

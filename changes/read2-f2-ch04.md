@@ -1,1 +1,0 @@
-- Fixed: F2 Chapter 4 says that the eye has to go down with the water between two readings of a burette.

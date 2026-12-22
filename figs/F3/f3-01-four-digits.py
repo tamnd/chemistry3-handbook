@@ -28,4 +28,4 @@ def four_digits(c):
     for k, words in enumerate(HEADS):
         c.text((w * k + w / 2, 0.75), words, pos="center")
     c.text((w, -3 * h - 0.8), "the same each time", pos="center", color=READ)
-    c.text((3 * w, -3 * h - 0.8), "a new digit each time", pos="center", color=MEAN)
+    c.text((3 * w, -3 * h - 0.8), "not the same each time", pos="center", color=MEAN)

@@ -69,7 +69,7 @@ You read a ruler to the nearest millimetre and guess no tenths. How many sheets 
 :::
 
 ::: exercise exr:val-without-the-low-one {level=2 kind=data}
-Student D has the four results 0.0655, 0.0683, 0.0714 and 0.0746 mm, and her mean is the lowest of the class. Without her four the mean of the class goes from 0.0771 to 0.0774 mm. A friend says: "Leave her out, she did it badly." Look at the four numbers in the order in which she got them. What could have happened? Is the class better without her?
+Student D has the four results 0.0655, 0.0683, 0.0714 and 0.0746 mm, and her mean is the lowest of the class. (The 0.0466 of student U is left out of all means here.) Without her four the mean of the class goes from 0.0771 to 0.0774 mm. A friend says: "Leave her out, she did it badly." Look at the four numbers in the order in which she got them. What could have happened? Is the class better without her?
 :::
 
 ## An evening's work

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.83pt" height="128.96pt" viewBox="0 0 383.83 128.96">
 <!-- figure f4-12-two-tables from figs/F4/f4-12-two-tables.py, function two_tables; fig:smi-tables -->
-<metadata id="m3-figure">{"name": "f4-12-two-tables", "source": "figs/F4/f4-12-two-tables.py", "function": "two_tables", "labels": ["fig:smi-tables"], "sha256": "d76b50f2312e57660de5a1cfbb45eb0b26e06739b7dcf2afa9e5ebbdcb99091b", "kind": "drawing", "alt": "Four pictures of ethanol. A graph of three discs, C, C and O, with the numbers 1, 2 and 3. A list of atoms: 1 C, 2 C, 3 O. A list of bonds: 1 and 2 single, 2 and 3 single. A square table with rows and columns 1 to 3 and the entries 0 1 0, 1 0 1, 0 1 0."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-two-tables", "source": "figs/F4/f4-12-two-tables.py", "function": "two_tables", "labels": ["fig:smi-tables"], "sha256": "8a83053372fde4124c68bd90209850f4dc35fb5929f54300dc404f59f29ab571", "kind": "drawing", "alt": "Four pictures of ethanol. A graph of three discs, C, C and O, with the numbers 1, 2 and 3. A list of atoms: 1 C, 2 C, 3 O. A list of bonds: 1 and 2 single, 2 and 3 single. A square table with rows and columns 1 to 3 and the entries 0 1 0, 1 0 1, 0 1 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

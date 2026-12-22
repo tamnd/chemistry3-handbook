@@ -25,7 +25,7 @@ If you know what the instrument shows with nothing in it, measure this and use i
 ::: misconception mis:fit-hit-the-points (A good line may miss every point)
 Two lines lie on the same five points. One hits two of them exactly, and the other hits none. Which one do you take?
 
-You know the answer for the clock: the best line hits none, and it wins (@sec:fit-three-candidates). So how close should a line pass? Each point has a bar, one uncertainty to each side. If the line is right and the bars are honest, the line crosses about two bars in three. In @fig:fit-sulfur-dioxide-residuals it crosses four of five and passes one at twice its bar. That is what a good line looks like. A line that crosses every bar near its middle should worry you more: then the bars are too long, or somebody has chosen the points.
+You know the answer for the clock: the best line hits none, and it wins (@sec:fit-three-candidates). So how close should a line pass? Each point has a bar, one uncertainty to each side. If the bars are honest, the true line crosses about two bars in three, and the best line a few more, because it was made to fit these points. In @fig:fit-sulfur-dioxide-residuals it crosses four of five and passes one at twice its bar. That is what a good line looks like. A line that crosses every bar near its middle should worry you more: then the bars are too long, or somebody has chosen the points.
 :::
 
 ::: figure fig:fit-sulfur-dioxide-residuals {fig=f3-09-sulfur-dioxide-residuals width=0.8}

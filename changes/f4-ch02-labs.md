@@ -1,0 +1,1 @@
+- Added: Volume F4, Chapter 2 "Symbols and Formulas", a paper lab in which formulas are read aloud and written down, and a data lab with the masses and formulas of sixty substances, with 2 figures.

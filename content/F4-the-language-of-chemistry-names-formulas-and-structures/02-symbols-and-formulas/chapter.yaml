@@ -1,7 +1,7 @@
 title: Symbols and Formulas
 budget: 42
-concepts: []
-figures: [f4-02-capital-or-small, f4-02-case-pairs, f4-02-charge-place, f4-02-corner-by-corner, f4-02-eleven-odd-symbols, f4-02-four-corners, f4-02-front-or-foot, f4-02-latin-to-symbol, f4-02-letters-berzelius, f4-02-opening-three-waters, f4-02-signs-alchemy, f4-02-signs-dalton, f4-02-symbol-reader, f4-02-three-water-nine-atoms, f4-02-two-powders-one-mass]
-sources: [baah2012, berzelius1814, dalton1808, giunta2026, pubchem2026, wikipediapotassium2026, wikipediasymbol2026]
+concepts: [molecular-formula, formula-unit, condensed-formula]
+figures: [f4-02-brackets-open-out, f4-02-capital-or-small, f4-02-case-pairs, f4-02-charge-place, f4-02-condensed-to-drawing, f4-02-condensed-traps, f4-02-corner-by-corner, f4-02-dalton-water-balance, f4-02-eleven-odd-symbols, f4-02-formula-unit-cut, f4-02-four-corners, f4-02-front-or-foot, f4-02-glucose-not-carbon-water, f4-02-hidden-list, f4-02-hill-index, f4-02-hill-sorter, f4-02-ladder-of-formulas, f4-02-latin-to-symbol, f4-02-letters-berzelius, f4-02-molecule-or-ratio, f4-02-one-formula-two-models, f4-02-one-formula-two-substances, f4-02-opening-three-waters, f4-02-order-in-salts, f4-02-percent-to-ratio, f4-02-same-ratio, f4-02-scale-cannot-tell, f4-02-signs-alchemy, f4-02-signs-dalton, f4-02-state-letters, f4-02-symbol-reader, f4-02-telephone-readings, f4-02-three-views-sand, f4-02-three-water-nine-atoms, f4-02-two-powders-one-mass, f4-02-two-volumes-one-volume, f4-02-which-kind-of-formula]
+sources: [avogadro1811, baah2012, berzelius1814, dalton1808, gaylussac1809, giunta2026, hill1900, pubchem2026, wikipediacarbohydrate2026, wikipediapotassium2026, wikipediasymbol2026]
 sims: []
-data: []
+data: [f4-names]
