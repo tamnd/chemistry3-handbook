@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.73pt" viewBox="0 0 378.1 172.73">
 <!-- figure f1-13-log-axis-helps from figs/F1/f1-13-log-axis-helps.py, function log_axis_helps; fig:num-log-axis-helps -->
-<metadata id="m3-figure">{"name": "f1-13-log-axis-helps", "source": "figs/F1/f1-13-log-axis-helps.py", "function": "log_axis_helps", "labels": ["fig:num-log-axis-helps"], "sha256": "18a3ac1251b160aa05790a3beb53a764fbcbe97b3aa181121916d07d3dcc89d5", "kind": "graph", "alt": "Guesses against their number, 1 to 12, as pH. Halving in mol per litre starts at 1.3 and climbs by 0.3 with each guess until it meets the answer at guess 6. Halving in pH starts at 4 and swings around the answer 2.88, closer each time."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-log-axis-helps", "source": "figs/F1/f1-13-log-axis-helps.py", "function": "log_axis_helps", "labels": ["fig:num-log-axis-helps"], "sha256": "3f2551159c50eab34651654199947f965bac63cd959acd3373f41ac3463691e3", "kind": "graph", "alt": "Guesses against their number, 1 to 12, as pH. Halving in mol per litre starts at 1.3 and climbs by 0.3 with each guess until it meets the answer at guess 6. Halving in pH starts at 4 and swings around the answer 2.88, closer each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

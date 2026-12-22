@@ -45,7 +45,7 @@ The plus side is 0.0001. There is far too much minus, so pH 4 is too high. The r
 :::
 
 ::: figure fig:num-halving-table {fig=f1-13-halving-table width=1}
-The first six guesses for ethanoic acid with 0.10 mol/L. The two charges are in mol/L, and the bars show them on one scale for each row. The longer bar tells you in which direction to go.
+The first six guesses for ethanoic acid with 0.10 mol/L. The two charges are in mol/L, and the longer bar tells you in which direction to go. The scale of the bars is logarithmic: a bar that is longer by the same piece means ten times as much charge.
 :::
 
 Look at the fourth guess, 2.875. The two charges are almost equal, and in fact this guess is only 0.008 away from the root. The fifth and the sixth are further off. Did the method go backwards? No. It was lucky once, and it cannot know that. What it promises is the interval, and the interval gets shorter each time.
@@ -62,7 +62,7 @@ Ten guesses divide the doubt by 1024, about a thousand. So ten guesses buy three
 
 ## On which scale? {#sec:num-scale}
 
-We halved the pH. Why not the concentration? The fences were $h = 0$ and $h = 0.10$ mol/L, so the first guess is 0.05 mol/L, then 0.025, then 0.0125. @fig:num-log-axis-helps follows both ways.
+We halved the pH. Why not the concentration? The fences for $h$ were almost 0 and 0.10 mol/L, so the first guess is 0.05 mol/L, then 0.025, then 0.0125. @fig:num-log-axis-helps follows both ways.
 
 ::: figure fig:num-log-axis-helps {fig=f1-13-log-axis-helps width=1}
 Twelve guesses, once with the concentration halved and once with the pH halved. All guesses are drawn as pH. The dashed line is the root.
@@ -127,18 +127,18 @@ Citric acid with $c = \qty{0.25}{mol/L}$ and $\mathrm{p}K_\mathrm{a}$ values of 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | pH | 1.79 | 2.92 | 3.67 | 4.37 | 5.03 | 5.73 | 9.54 |
 
-Test one of them by hand, the fifth. Two moles for each mole of acid are $[\ce{Na+}] = 0.50$. Guess pH 5, so $h = 10^{-5}$. With $K_1 = 1.10\times10^{-3}$, $K_2 = 4.17\times10^{-5}$ and $K_3 = 2.09\times10^{-6}$ the four weights are 0.1, 11.0, 45.7 and 9.6, all times $10^{-14}$. Their sum is 66.4. So $z = (11.0 + 2 \times 45.7 + 3 \times 9.6)/66.4 = 1.98$, and the minus side is $0.25 \times 1.98 = 0.494$. The plus side is 0.500. There is a little too much plus, so the pH is a little above 5.
+Test one of them by hand, the fifth. Two moles for each mole of acid are $[\ce{Na+}] = 0.50$. Guess pH 5, so $h = 10^{-5}$. With $K_1 = 1.10\times10^{-3}$, $K_2 = 4.17\times10^{-5}$ and $K_3 = 2.09\times10^{-6}$ the four weights are 0.1, 11.0, 45.7 and 9.6, all times $10^{-14}$. Their sum is 66.4. So $z = (11.0 + 2 \times 45.7 + 3 \times 9.6)/66.4 = 1.98$, and the minus side is $0.25 \times 1.98 = 0.495$. The plus side is 0.500. There is a little too much plus, so the pH is a little above 5.
 :::
 
 @fig:num-no-steps draws the curve. If you chose B, you were right. Up to 2.5 moles of soda each half mole lifts the pH by about 0.7, except the first, which does more. There is no jump after the first proton and none after the second. Only when the last protons are gone does the curve shoot up.
 
 ::: figure fig:num-no-steps {fig=f1-13-no-steps width=1}
-The computed pH of lemon juice with soda. The dashed curve is an acid that does not exist, with three $\mathrm{p}K_\mathrm{a}$ values that lie four units apart. Such an acid gives its protons one after the other, and you see a jump after each.
+The computed pH of lemon juice with soda. The dashed curve is an acid that does not exist, with three $\mathrm{p}K_\mathrm{a}$ values that lie four units apart. Such an acid gives its protons one after the other, and you see a jump after the first and after the second. The third is so weak an acid that its jump drowns in the hydroxide.
 :::
 
 Three acid groups do not make three steps. A step needs a gap: one kind of proton must be used up before the next kind begins to leave. In @fig:num-shares there is no such gap. The same curve stands in @sec:buf-many-protons, where a chemist titrates the acid with sodium hydroxide.
 
-Do you see something in the row of numbers? With one mole of soda the pH is 3.67, and this is the middle between 2.96 and 4.38. With two moles it is 5.03, the middle between 4.38 and 5.68. Here is why. In the middle between the first two values, there is as much $\mathrm{H_3Cit}$ as $\mathrm{HCit^{2-}}$. One of them has no charge and the other has two, and the rest has one. So the mean charge is 1, and one mole of sodium balances it. The equation of degree five has places where you can read off the root in your head. It has no formula for the places in between.
+Do you see something in the row of numbers? With one mole of soda the pH is 3.67, and this is the middle between 2.96 and 4.38. With two moles it is 5.03, the middle between 4.38 and 5.68. Here is why. In the middle between the first two values, there is as much $\mathrm{H_3Cit}$ as $\mathrm{HCit^{2-}}$. One of them has no charge and the other has two, and nearly all the rest has one. So the mean charge is almost exactly 1, and one mole of sodium balances it. The equation of degree five has places where you can read off the root in your head. For the places in between you cannot count on a formula.
 
 For the glass with two moles, @fig:num-lemon-three-views puts the strip, the ions and the balance side by side.
 

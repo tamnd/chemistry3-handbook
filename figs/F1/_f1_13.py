@@ -72,3 +72,57 @@ def lemon_ph(per_acid, c=C_LEMON, pk=CITRIC):
 SODA = (0, 0.5, 1, 1.5, 2, 2.5, 3)
 LEMON = [lemon_ph(n) for n in SODA]
 assert [f"{p:.2f}" for p in LEMON] == ["1.79", "2.92", "3.67", "4.37", "5.03", "5.73", "9.54"]
+
+
+# ------------------------------------------------------------------------------- tangents; here x is in mmol/L
+def newton(f, slope, x, n):
+    out = [x]
+    for _ in range(n):
+        x = x - f(x) / slope(x)
+        out.append(x)
+    return out
+
+
+K, KC = 1000 * KA, 1e6 * KA * C_ACETIC                 # mmol/L and (mmol/L)^2
+
+
+def quad(x):
+    """Ethanoic acid without the hydroxide, x in mmol/L."""
+    return x * x + K * x - KC
+
+
+def quad_slope(x):
+    return 2 * x + K
+
+
+def cubic(x):
+    """The whole balance, multiplied out."""
+    return x ** 3 + K * x * x - (1e-8 + KC) * x - 1e-8 * K
+
+
+def cubic_slope(x):
+    return 3 * x * x + 2 * K * x - (1e-8 + KC)
+
+
+ROOT_Q = (-K + math.sqrt(K * K + 4 * KC)) / 2
+assert f"{K:.5f} {KC:.3f} {ROOT_Q:.4f}" == "0.01738 1.738 1.3096"
+FROM_3 = newton(quad, quad_slope, 3.0, 5)
+assert [f"{x:.4f}" for x in FROM_3[1:5]] == ["1.7845", "1.3725", "1.3110", "1.3096"]
+for _a, _b in zip(FROM_3, FROM_3[1:]):                 # the error is squared, der:num-double
+    assert abs((_b - ROOT_Q) - (_a - ROOT_Q) ** 2 / quad_slope(_a)) < 1e-12
+
+
+# ------------------------------------------------------------------------------- one mole of carbon dioxide, van der Waals
+RT, GAS_A, GAS_B = 0.08314462618 * 300, 3.66, 0.0428   # L bar; L^2 bar/mol^2; L/mol
+
+
+def pressure(v):
+    return RT / (v - GAS_B) - GAS_A / v ** 2
+
+
+def pressure_slope(v):
+    return -RT / (v - GAS_B) ** 2 + 2 * GAS_A / v ** 3
+
+
+GAS = newton(lambda v: pressure(v) - 50, pressure_slope, RT / 50, 4)
+assert [f"{v:.4f}" for v in GAS] == ["0.4989", "0.3346", "0.3632", "0.3644", "0.3644"]

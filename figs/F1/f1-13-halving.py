@@ -13,7 +13,7 @@ assert C_ACETIC == 0.10 and KA > 0
 
 @figure("f1-13-halving", size=(FULL, 3.6), kind="graph",
         alt="Above, the plus charge less the minus charge against the pH from 1 to 7: it falls steeply and crosses zero once near pH 2.9. "
-            "Below, seven bars, one under the other. The first goes from 1 to 7, and each next one is half as long as the one before. All of "
+            "Below, six bars, one under the other. The first goes from 1 to 7, and each next one is half as long as the one before. All of "
             "them hold the answer 2.88.")
 def halving(c):
     f = ph.Frame(c, (1, 7), (-0.02, 0.03), box=(3.2, 5.2, 18.2, 9.6))

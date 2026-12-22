@@ -1,5 +1,5 @@
 title: When Algebra Fails
 budget: 44
 concepts: [numerical-solution]
-figures: [f1-13-lemon, f1-13-three-guesses, f1-13-halving, f1-13-halving-table, f1-13-log-axis-helps, f1-13-citric-acid, f1-13-shares, f1-13-two-curves-cross, f1-13-charge-scale, f1-13-no-steps, f1-13-lemon-three-views]
-sources: [iupac2026, penniston2008, fda2007, mactutorabel]
+figures: [f1-13-lemon, f1-13-three-guesses, f1-13-halving, f1-13-halving-table, f1-13-log-axis-helps, f1-13-citric-acid, f1-13-shares, f1-13-two-curves-cross, f1-13-charge-scale, f1-13-no-steps, f1-13-lemon-three-views, f1-13-tangent-jump, f1-13-digits-double, f1-13-tangent-fails, f1-13-both-together, f1-13-gas-jump]
+sources: [iupac2026, penniston2008, fda2007, mactutorabel, scipybrentq2026]

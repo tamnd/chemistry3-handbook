@@ -11,3 +11,11 @@ title: Solutions
 4. Here $h = K_2$, so the second and the third form are equal. The weights are $h^3 : K_1h^2 : K_1h^2 : K_1K_3h$. Divide them by $K_1h^2$, and they are $0.038 : 1 : 1 : 0.050$. The sum is 2.088, and the shares are 1.8, 47.9, 47.9 and 2.4 percent. The mean charge is $z = (1 + 2 + 3 \times 0.050)/2.088 = 1.51$.
 5. pH 4.0, the middle between the two values. There the form with no charge and the form with two charges are equal, so the mean charge is 1, and the sodium balances it.
 :::
+
+::: answer chk:follow-the-tangent
+1. The slope is $2x$. From 1.5 the height is 0.25 and the way is $0.25/3 = 0.08333$, so you land at 1.41667. There the height is 0.006944 and the way is $0.006944/2.8333 = 0.002451$, so you land at 1.414216. It is wrong by 0.000002.
+2. About six, and then about twelve. Each digit costs halving a little more than three guesses. For three more digits it needs ten guesses, and for nine more it needs thirty.
+3. Nowhere. The tangent is level there and never meets the line. In @eq:num-newton you would divide by zero.
+4. At 5 bar the gas is thin, and the simple law is wrong only by a few percent. The first error is small, and a small error is what the squaring needs.
+5. It has found the other root of the equation, the negative one. The arithmetic is right. Give it a start on the high side, or an interval with only positive numbers in it.
+:::

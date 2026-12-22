@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.8pt" height="125.53pt" viewBox="0 0 369.8 125.53">
 <!-- figure f1-13-halving-table from figs/F1/f1-13-halving-table.py, function halving_table; fig:num-halving-table -->
-<metadata id="m3-figure">{"name": "f1-13-halving-table", "source": "figs/F1/f1-13-halving-table.py", "function": "halving_table", "labels": ["fig:num-halving-table"], "sha256": "1bcfca3bc6eed6bb48eb576d1487f666418b929bb3bf033ba9b17001aef78dd7", "kind": "drawing", "alt": "A table with six guesses of the pH: 4, 2.5, 3.25, 2.875, 3.0625 and 2.9688. For each guess it gives the plus and the minus charge as numbers and as two bars, and the longer bar decides whether the guess is too high or too low."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-halving-table", "source": "figs/F1/f1-13-halving-table.py", "function": "halving_table", "labels": ["fig:num-halving-table"], "sha256": "43ab6b6b456950adb68a5c0161b263ef02fffa0af9d7c435409a6e4d5bee67b1", "kind": "drawing", "alt": "A table with six guesses of the pH: 4, 2.5, 3.25, 2.875, 3.0625 and 2.9688. For each guess it gives the plus and the minus charge as numbers and as two bars, and the longer bar decides whether the guess is too high or too low."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

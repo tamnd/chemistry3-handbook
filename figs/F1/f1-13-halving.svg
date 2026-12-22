@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="195.18pt" viewBox="0 0 378.1 195.18">
 <!-- figure f1-13-halving from figs/F1/f1-13-halving.py, function halving; fig:num-halving -->
-<metadata id="m3-figure">{"name": "f1-13-halving", "source": "figs/F1/f1-13-halving.py", "function": "halving", "labels": ["fig:num-halving"], "sha256": "6047dd504448ca35d2bad0c22daede96767f3ba0d0d5860c742c7b152f4d5b89", "kind": "graph", "alt": "Above, the plus charge less the minus charge against the pH from 1 to 7: it falls steeply and crosses zero once near pH 2.9. Below, seven bars, one under the other. The first goes from 1 to 7, and each next one is half as long as the one before. All of them hold the answer 2.88."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-halving", "source": "figs/F1/f1-13-halving.py", "function": "halving", "labels": ["fig:num-halving"], "sha256": "ba87cf676bb80f3b1d34b6d4ae025b2ad47f0a5c3e2bcf5f2401059e579a4bc6", "kind": "graph", "alt": "Above, the plus charge less the minus charge against the pH from 1 to 7: it falls steeply and crosses zero once near pH 2.9. Below, six bars, one under the other. The first goes from 1 to 7, and each next one is half as long as the one before. All of them hold the answer 2.88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
