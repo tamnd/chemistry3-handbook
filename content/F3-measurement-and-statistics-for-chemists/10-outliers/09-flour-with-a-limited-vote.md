@@ -51,7 +51,11 @@ Do your own work first.
 | --- | --- | --- | --- | --- | --- |
 | Limited vote | 3.25 | 3.21 | 3.21 | 3.26 | 4.28 |
 
-From 1 to 3 widths the result moves by 0.05. This is small against the uncertainty, as you will see now. So here the choice does little harm. It is good to know this and to write it down.
+From 1 to 3 widths the result moves by 0.05. This is small against the uncertainty, as you will see now. So here the choice does little harm. It is good to know this and to write it down. @fig:odd-lab-choice has the whole range. With a tiny limit you come close to the median, and with a limit that reaches the 28.95 you are back at the mean.
+
+::: figure fig:odd-lab-choice {fig=f3-10-lab-choice width=1}
+The limited vote of the flour for each limit. In the tinted range, from 1 to 3 widths, it hardly depends on the choice. Computed from [@possolo2015, example E22].
+:::
 
 - **Draw again.** Your numbers will differ a little from ours, because the lists come from chance. We drew 4000 lists. The means scatter by 1.05, and the formula for the mean promised 1.08. The limited votes scatter by 0.14 (@fig:odd-lab-again). This is the uncertainty that we were looking for, and NIST has 0.14 too, in another way.
 
