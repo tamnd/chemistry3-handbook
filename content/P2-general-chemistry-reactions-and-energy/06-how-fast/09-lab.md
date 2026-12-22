@@ -25,7 +25,7 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 - **A spill:** pour vitamin C stock on it until the colour is gone, then wipe it with a wet cloth. The same liquid takes a stain off the skin.
 - **Throw away:** collect all glasses in one open jar. Add vitamin C stock until the liquid has no blue or brown. Pour it into the sink at once, with much water. It can turn blue again if it stands, because peroxide is left.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
-- **Swallowed:** call at once, and do not make the person throw up [@medlineplus2025].
+- **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
