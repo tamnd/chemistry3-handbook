@@ -109,7 +109,7 @@ $$ \qty{-0.762}{V} + \frac{\qty{0.05916}{V}}{2} \times (-4) = \qty{-0.880}{V}. $
 The difference is \qty{0.70}{V}.
 :::
 
-Are guesses good enough here? A factor of ten in the zinc ions moves the answer by 30 mV, and a factor of ten in $\ce{H+}$ by 59 mV. A third guess is hidden: we took hydrogen of 1 bar at the copper, as if its bubbles had pushed the air away. Still, $\ce{H+}$ can explain a layer of 0.6 V, with a little lost on the way. Oxygen could give 1.93 V, as @fig:ele-coin-rungs shows, and the coins never come near it. That does not say that oxygen takes no electrons at all. It is slow at a copper surface, and a slow half cannot set the voltage by itself.
+Are guesses good enough here? A factor of ten in the zinc ions moves the answer by 30 mV, and a factor of ten in $\ce{H+}$ by 59 mV. A third guess is hidden: we took hydrogen of 1 bar at the copper, as if its bubbles had pushed the air away. Still, $\ce{H+}$ can explain a layer of 0.6 V, with a little lost on the way. Oxygen could give 1.93 V, as @fig:ele-coin-rungs shows, and the coins never come near it. That does not say that oxygen takes no electrons at all. It is slow at a copper surface, and a slow half cannot feed a lamp by itself. A meter takes far less current than a lamp, so @lab:ele-four-cups puts the claim of $\ce{H+}$ to a test.
 
 ::: figure fig:ele-coin-rungs {fig=p2-11-coin-rungs width=0.8}
 Three rungs of the ladder, for 1 mol/L and for the wet card with pH 3 and a guess of $10^{-4}$ mol/L of zinc ions. Minus is at the top.

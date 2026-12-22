@@ -89,7 +89,7 @@ The meter of @fig:ele-ph-meter shows +0.178 V in apple juice at 25 °C. What is 
 :::
 
 ::: exercise exr:ele-lead-battery {level=2 kind=computation}
-A car battery has a plate of lead and one of lead dioxide in sulfuric acid. When it gives current, both plates become covered with lead sulfate, $\ce{PbSO4}$. Write the two halves and the sum. The half with lead dioxide stands at 1.687 V and the one with lead at −0.356 V. What is $E^\circ$ of one cell, and how many cells give "12 volts"? The starter takes 200 A for two seconds. How much lead does this turn into lead sulfate in each cell?
+This is a problem for paper, because nobody opens a car battery: the acid in it burns skin and eyes. The battery has a plate of lead and one of lead dioxide in sulfuric acid. When it gives current, both plates become covered with lead sulfate, $\ce{PbSO4}$. Write the two halves and the sum. The half with lead dioxide stands at 1.687 V and the one with lead at −0.356 V. What is $E^\circ$ of one cell, and how many cells give "12 volts"? The starter takes 200 A for two seconds. How much lead does this turn into lead sulfate in each cell?
 :::
 
 ::: exercise exr:ele-zinc-in-a-coin {level=2 kind=estimation}
