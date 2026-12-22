@@ -1,0 +1,6 @@
+class,from_mg_per_L,to_mg_per_L
+soft,0,100
+slightly hard,100,150
+moderately hard,150,200
+hard,200,300
+very hard,300,

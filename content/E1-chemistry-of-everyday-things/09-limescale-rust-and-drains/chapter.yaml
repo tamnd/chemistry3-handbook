@@ -1,0 +1,7 @@
+title: Limescale, Rust and Drains
+budget: 40
+concepts: [limescale, chelator]
+figures: [e1-09-kettle-before-and-after, e1-09-ring-of-a-drop, e1-09-stone-falls-out, e1-09-limescale-in-three-views, e1-09-year-in-the-kettle, e1-09-where-stone-sits, e1-09-crust-costs-warmth, e1-09-acid-takes-carbonate, e1-09-marble-is-stone-too, e1-09-stains-of-iron, e1-09-iron-is-held, e1-09-bleach-fixes-rust, e1-09-rust-lifts-paint]
+sims: [stone-calculator]
+data: [hardness-classes]
+sources: [dwihardness2026, handbookcalcite, pezzin2013, naturalstone2026, poisoncontrolvinegar2026, strawn1963, clp2026, handbookiron, handbookgoethite]
