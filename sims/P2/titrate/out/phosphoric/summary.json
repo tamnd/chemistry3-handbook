@@ -1,0 +1,38 @@
+{
+  "command": "go run ./P2/titrate -acid phosphoric:0.10:0:2.15,7.21,12.34 -to 80 -points 801 -out DIR",
+  "indicator_mL": 39.3806,
+  "indicator_pH": 8.7,
+  "start_pH": 1.6326,
+  "steps": [
+    {
+      "pH": 2.286,
+      "protons_gone": 0.5,
+      "volume_mL": 10
+    },
+    {
+      "pH": 4.7089,
+      "protons_gone": 1,
+      "volume_mL": 20
+    },
+    {
+      "pH": 7.21,
+      "protons_gone": 1.5,
+      "volume_mL": 30
+    },
+    {
+      "pH": 9.6649,
+      "protons_gone": 2,
+      "volume_mL": 40
+    },
+    {
+      "pH": 11.8577,
+      "protons_gone": 2.5,
+      "volume_mL": 50
+    },
+    {
+      "pH": 12.1726,
+      "protons_gone": 3,
+      "volume_mL": 60
+    }
+  ]
+}

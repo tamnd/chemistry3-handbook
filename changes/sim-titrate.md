@@ -1,0 +1,1 @@
+- Added: the simulation `titrate` for P2, Chapter 9: the pH and the buffer capacity while a base runs into an acid or a mixture.
