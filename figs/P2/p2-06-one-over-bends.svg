@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.88pt" height="222.5pt" viewBox="0 0 299.88 222.5">
-<!-- figure p2-06-one-over-bends from figs/P2/p2-06-one-over-bends.py, function one_over_bends; no label -->
-<metadata id="m3-figure">{"name": "p2-06-one-over-bends", "source": "figs/P2/p2-06-one-over-bends.py", "function": "one_over_bends", "labels": [], "sha256": "2475a2beccac347db09051672fa8c86e49ffbfdf70c8a8ba3b70414daa885d37", "kind": "graph", "alt": "Two graphs with the same time axis from 0 to 40 minutes. Above, one over the pressure of N2O5: 16 points on a curve that turns upward, and the best straight line, which misses it. Below, the residuals in thousandths of one per mmHg: they fall from plus 9 to minus 11 and climb to plus 24, on a smooth curve."}</metadata>
+<!-- figure p2-06-one-over-bends from figs/P2/p2-06-one-over-bends.py, function one_over_bends; fig:fas-one-over-bends -->
+<metadata id="m3-figure">{"name": "p2-06-one-over-bends", "source": "figs/P2/p2-06-one-over-bends.py", "function": "one_over_bends", "labels": ["fig:fas-one-over-bends"], "sha256": "2475a2beccac347db09051672fa8c86e49ffbfdf70c8a8ba3b70414daa885d37", "kind": "graph", "alt": "Two graphs with the same time axis from 0 to 40 minutes. Above, one over the pressure of N2O5: 16 points on a curve that turns upward, and the best straight line, which misses it. Below, the residuals in thousandths of one per mmHg: they fall from plus 9 to minus 11 and climb to plus 24, on a smooth curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
