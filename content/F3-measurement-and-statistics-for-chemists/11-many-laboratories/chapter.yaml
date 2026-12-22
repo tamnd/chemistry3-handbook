@@ -1,0 +1,7 @@
+title: Many Laboratories
+budget: 35
+concepts: [interlaboratory-trial, reproducibility]
+figures: [f3-11-opening, f3-11-iodine-by-laboratory, f3-11-way-of-a-sample, f3-11-three-views-trial, f3-11-inside-and-between, f3-11-two-sliders, f3-11-squares-of-a-trial, f3-11-without-one-laboratory, f3-11-limit-of-two-results]
+sims: []
+data: [nist-iodine-2016]
+sources: [phillips2016, horwitz2006]

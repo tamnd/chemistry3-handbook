@@ -35,3 +35,11 @@ title: Solutions
 4. That there is B from the first moment. The slope of C is $k_2[\mathrm{B}]$, and at the start there is none. His curve would be right for a reaction that goes from A to C in one step.
 5. Its slope is $k_1[\mathrm{A}]\,\mathrm{e}^{k_2t}$, and none of the factors is negative. The loss of B has been put into the factor, so only arrivals change $u$.
 :::
+
+::: answer chk:the-limits
+1. The ratio is 3 in both, so the shape is the same, and B reaches the same share of the start. The times are different: $1/k_1$ is 50 seconds in the first chain and a third of a day, 8 hours, in the second.
+2. After $1/k = 5$ minutes. Then B is $1/\mathrm{e} = 36.8$ percent of the start, and A has the same share.
+3. $1/2 + 1/0.5 = 0.5 + 2 = 2.5$ hours. The slow step has 2 of them, 80 percent.
+4. The slope of B is small compared with the gain and the loss, but it is not zero. B falls together with A, because $[\mathrm{B}] \approx (k_1/k_2)[\mathrm{A}]$. Where the slope is exactly zero, B has its top, and that is one instant.
+5. No. The mean time is the sum $1/k_1 + 1/k_2$, and the sum does not know the order. Even the whole curve of C would not tell her. She has to look at B: with the slow step first there is little of it, and with the slow step last there is much.
+:::

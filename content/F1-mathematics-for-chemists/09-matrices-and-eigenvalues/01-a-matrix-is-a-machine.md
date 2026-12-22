@@ -65,7 +65,7 @@ With numbers it is again row on column. For the number in the first row and the 
 
 Look at one product in it, $0.11 \times 0.20 = 0.022$. It has a meaning. It is the share of α molecules that became β in the first quarter and came back in the second. The sum $0.80 \times 0.80 + 0.11 \times 0.20$ counts the two ways to be α after half an hour: to stay twice, or to go and return. The rule row on column adds up all the ways through the middle.
 
-Now the matrix of an hour costs one more multiplication, and that of two hours another one: 15 minutes, 30, 60, 120. After four hours the two columns are nearly the same, 0.36 and 0.64. Nobody can tell any more what you started with. We look at this in the next section.
+Now the matrix of an hour costs one more multiplication, and that of two hours another one: 15 minutes, 30, 60, 120. After four hours the two columns are (0.357, 0.643) and (0.354, 0.646), nearly the same. Hardly anybody can tell any more what you started with. We look at this in the next section.
 
 ## The order counts {#sec:eig-order}
 

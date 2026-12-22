@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.22pt" height="151.27pt" viewBox="0 0 294.22 151.27">
 <!-- figure f2-11-bubbler from figs/F2/f2-11-bubbler.py, function door; fig:air-bubbler -->
-<metadata id="m3-figure">{"name": "f2-11-bubbler", "source": "figs/F2/f2-11-bubbler.py", "function": "door", "labels": ["fig:air-bubbler"], "sha256": "b1077a29f0755d4458bdcc39a8e96329abb4a544bba3005a2dfed41f4b314c4e", "kind": "drawing", "alt": "Two small vessels with oil. (a) A tube from the line above ends under the oil. Bubbles come out of it, rise, and an arrow shows gas that leaves through the side arm to the room. (b) No bubbles. The oil has risen a little in the tube, and an arrow of air from the room ends at the surface of the oil."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-bubbler", "source": "figs/F2/f2-11-bubbler.py", "function": "door", "labels": ["fig:air-bubbler"], "sha256": "7eadec6f412c0ba89995f6c602d6d3dded6a8bdf65f886c76399083b50cda784", "kind": "drawing", "alt": "Two small vessels with oil. (a) A tube from the line above ends under the oil. Bubbles come out of it, rise, and an arrow shows gas that leaves through the side arm to the room. (b) No bubbles. The oil has risen a little in the tube, and an arrow of air from the room ends at the surface of the oil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

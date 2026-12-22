@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.76pt" height="91.34pt" viewBox="0 0 358.76 91.34">
 <!-- figure f3-05-squares-that-add from figs/F3/f3-05-squares-that-add.py, function squares_that_add; fig:bud-squares-that-add -->
-<metadata id="m3-figure">{"name": "f3-05-squares-that-add", "source": "figs/F3/f3-05-squares-that-add.py", "function": "squares_that_add", "labels": ["fig:bud-squares-that-add"], "sha256": "7863425858afa8c450fc2620bedacf80e8c63794aa22b0e7267acd0f375a7c94", "kind": "drawing", "alt": "Five squares stand on one line, joined by plus signs: marks with the side 2.31, scale 1.15, hand 0.43, steps 0.08 and temperature 0.04; the last two are dots. After an equals sign stands the square of the total, with the side 2.62."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-squares-that-add", "source": "figs/F3/f3-05-squares-that-add.py", "function": "squares_that_add", "labels": ["fig:bud-squares-that-add"], "sha256": "61348053fd89ee8fa837a7090f4d6356195f4433799d4c630ed02d320b5b7331", "kind": "drawing", "alt": "Five squares stand on one line, joined by plus signs: marks with the side 2.31, scale 1.15, hand 0.43, steps 0.08 and temperature 0.04; the last two are dots. After an equals sign stands the square of the total, with the side 2.62."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

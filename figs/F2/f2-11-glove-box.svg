@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.31pt" height="183.67pt" viewBox="0 0 369.31 183.67">
 <!-- figure f2-11-glove-box from figs/F2/f2-11-glove-box.py, function box; fig:air-glove-box -->
-<metadata id="m3-figure">{"name": "f2-11-glove-box", "source": "figs/F2/f2-11-glove-box.py", "function": "box", "labels": ["fig:air-glove-box"], "sha256": "4d224aaebaf6bd1d8e7c4d18c7419688f6e72f8d32a50d138ffaf248e2d671a4", "kind": "drawing", "alt": "A box on legs with a large window (1). Two long gloves (2) hang from round openings in the window into the box, one of them holds a small flask. On the right side is a tube with two doors, the lock (3). On the left a pipe goes from the box through a filter (4) and back. On the top stand three meters for oxygen, water and pressure (5)."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-glove-box", "source": "figs/F2/f2-11-glove-box.py", "function": "box", "labels": ["fig:air-glove-box"], "sha256": "f510e81e81926586fe7b715a091ae813d8acb9cb7890aae3d58a4e78783f7e16", "kind": "drawing", "alt": "A box on legs with a large window (1). Two long gloves (2) hang from round openings in the window into the box, one of them holds a small flask. On the right side is a tube with two doors, the lock (3). On the left a pipe goes from the box through a filter (4) and back. On the top stand three meters for oxygen, water and pressure (5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

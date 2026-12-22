@@ -398,6 +398,24 @@ symbols:
     concept: ""
     volume: F1/10-waves-and-complex-numbers
     local: true
+  - latex: s
+    macro: ""
+    meaning: signal at a time
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: s_0
+    macro: ""
+    meaning: amplitude of a tone
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: z
+    macro: ""
+    meaning: complex number
+    concept: complex-number
+    volume: F1/10-waves-and-complex-numbers
+    local: true
   - latex: W
     macro: ""
     meaning: number of ways
