@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.9pt" height="137.24pt" viewBox="0 0 376.9 137.24">
 <!-- figure f1-05-more-strips from figs/F1/f1-05-more-strips.py, function more_strips; fig:are-more-strips -->
-<metadata id="m3-figure">{"name": "f1-05-more-strips", "source": "figs/F1/f1-05-more-strips.py", "function": "more_strips", "labels": ["fig:are-more-strips"], "sha256": "4e1072ea0720c6af3e028d2df10303ab4b1a280c6ab7e1602777bde8b3b3d997", "kind": "graph", "alt": "Three times the heat capacity of ice from 20 to 270 kelvin, with 5, 10 and 25 strips. On top of each strip a box shows the gap between the low and the high sum. To the right of each picture the boxes stand on top of each other in one column. All three columns have the same height, and with more strips the column is thinner: 1767, 884 and 353 joules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-more-strips", "source": "figs/F1/f1-05-more-strips.py", "function": "more_strips", "labels": ["fig:are-more-strips"], "sha256": "0a99fbef0ee7f3cea55e0f6813edde6120962fd511a8c1a51a4084e1a62d3c2c", "kind": "graph", "alt": "Three times the heat capacity of ice from 20 to 270 kelvin, with 5, 10 and 25 strips. On top of each strip a box shows the gap between the low and the high sum. To the right of each picture the boxes stand on top of each other in one column. All three columns have the same height, and with more strips the column is thinner: 1767, 884 and 353 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -98,7 +98,7 @@ The true value for this curve lies between 5191 and 5546 J, and close to the mid
 So the answer is 5.4 kJ. The rectangle of the first friend was 78 percent too large. And here is a surprise. To *melt* the same block at 0 °C takes 6.0 kJ [@feistel2006, table 19]. The step from ice to water, at one temperature, costs more heat than the whole way up from 20 K.
 
 ::: remark rem:are-new (If this is new to you)
-Perhaps you have learned that $\int$ is an order to look for a formula. Forget that for one section. There is no formula in @ex:are-ice. There is a table with 27 lines, a multiplication for each line, and a sum. An instrument that measures heat does the same. The formulas come in Section 5.3. They save work, and the meaning does not change.
+Perhaps you have learned that $\int$ is an order to look for a formula. Forget that for one section. There is no formula in @ex:are-ice. There is a table with 27 lines, a multiplication for each line, and a sum. An instrument that measures heat does the same. The formulas come in @sec:a-small-table. They save work, and the meaning does not change.
 :::
 
 ## What an area is {#sec:are-units}

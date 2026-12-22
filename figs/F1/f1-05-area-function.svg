@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.58pt" height="181.56pt" viewBox="0 0 367.58 181.56">
 <!-- figure f1-05-area-function from figs/F1/f1-05-area-function.py, function area_function; fig:are-area-function -->
-<metadata id="m3-figure">{"name": "f1-05-area-function", "source": "figs/F1/f1-05-area-function.py", "function": "area_function", "labels": ["fig:are-area-function"], "sha256": "db0ad6c7f9783966402c61e5bcbd559ac510be9bb4f0d055a794fef07c2d14b9", "kind": "graph", "alt": "Two graphs against the temperature from 20 to 273 kelvin. On the left the heat capacity of ice, with the area from 20 to 170 kelvin in green and the height 24.5 joules per kelvin at 170. On the right the area for each end temperature. It starts at zero, gets steeper all the way and reaches 5.4 kilojoules. The point at 170 kelvin is 2.16 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-area-function", "source": "figs/F1/f1-05-area-function.py", "function": "area_function", "labels": ["fig:are-area-function"], "sha256": "4ec155c90fa579254e1593c9633c06c71673acee2919cb5f2cf397cef22a52fb", "kind": "graph", "alt": "Two graphs against the temperature from 20 to 273 kelvin. On the left the heat capacity of ice, with the area from 20 to 170 kelvin in green and the height 24.5 joules per kelvin at 170. On the right the area for each end temperature. It starts at zero, gets steeper all the way and reaches 5.4 kilojoules. The point at 170 kelvin is 2.16 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
