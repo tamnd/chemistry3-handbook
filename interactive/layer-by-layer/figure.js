@@ -6,7 +6,9 @@ chbFigure("layer-by-layer", (function () {
   var ETHANOL = [[["C", -0.87, -0.25], ["C", 0, 0.25], ["O", 0.87, -0.25]], [[0, 1, 1], [1, 2, 1]]];
   var ETHER = [[["C", -0.87, -0.25], ["O", 0, 0.25], ["C", 0.87, -0.25]], [[0, 1, 1], [1, 2, 1]]];
   var CHAIN = [["C", -1.3, -0.25], ["C", -0.43, 0.25], ["C", 0.43, -0.25], ["C", 1.3, 0.25]];
-  var TWO = [CHAIN, [[0, 1, 1], [1, 2, 2], [2, 3, 1]]], ONE = [CHAIN, [[0, 1, 2], [1, 2, 1], [2, 3, 1]]];
+  /* the straight chain says nothing about the side; only the last layer, /b, bends it into the zigzag of the E form */
+  var STRAIGHT = [["C", -1.29, 0], ["C", -0.43, 0], ["C", 0.43, 0], ["C", 1.29, 0]], BONDS = [[0, 1, 1], [1, 2, 2], [2, 3, 1]];
+  var TWO = [STRAIGHT, BONDS], BENT = [CHAIN, BONDS], ONE = [STRAIGHT, [[0, 1, 2], [1, 2, 1], [2, 3, 1]]];
   var FORK = [[["C", -0.87, -0.5], ["C", 0, 0], ["C", 0.87, -0.5], ["C", 0, 1]], [[0, 1, 1], [1, 2, 1], [1, 3, 2]]];
   var SQUARE = [[["C", -0.5, -0.5], ["C", 0.5, -0.5], ["C", 0.5, 0.5], ["C", -0.5, 0.5]], [[0, 1, 1], [1, 2, 1], [2, 3, 1], [3, 0, 1]]];
   var THREE = [[["C", -1, 0], ["C", 0, 0], ["C", 0.87, 0.5], ["C", 0.87, -0.5]], [[0, 1, 1], [1, 2, 1], [2, 3, 1], [3, 1, 1]]];
@@ -17,7 +19,7 @@ chbFigure("layer-by-layer", (function () {
   var KETO = alanine(1, 1, 2, 1), HAND = [KETO[0], KETO[1].map(function (b) { return b[1] === 5 ? [1, 5, "wedge"] : b; })];
   var M = [
     { name: "ethanol", layers: ["C2H6O", "/c1-2-3", "/h3H,2H2,1H3"], fit: [[ETHANOL, ETHER], [ETHANOL], [ETHANOL]], count: [2, 1, 1], left: [0, 1, 1] },
-    { name: "E-but-2-ene", layers: ["C4H8", "/c1-3-4-2", "/h3-4H,1-2H3", "/b4-3+"], fit: [[TWO, ONE, FORK, SQUARE, THREE], [TWO, ONE], [TWO], [TWO]], count: [5, 2, 1, 1], left: [0, 0, 2, 1] },
+    { name: "E-but-2-ene", layers: ["C4H8", "/c1-3-4-2", "/h3-4H,1-2H3", "/b4-3+"], fit: [[TWO, ONE, FORK, SQUARE, THREE], [TWO, ONE], [TWO], [BENT]], count: [5, 2, 1, 1], left: [0, 0, 2, 1] },
     { name: "L-alanine", layers: ["C3H7NO2", "/c1-2(4)3(5)6", "/h2H,4H2,1H3,(H,5,6)", "/t2-/m0/s1"],
       fit: [[], [KETO, alanine(1, 1, 1, 2), alanine(1, 2, 1, 1), alanine(2, 1, 1, 1)], [KETO], [HAND]], count: [391, 4, 1, 1], left: [0, 0, 2, 1] },
   ];
