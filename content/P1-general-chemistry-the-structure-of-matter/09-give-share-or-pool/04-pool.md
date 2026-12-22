@@ -53,7 +53,11 @@ Compare the last picture with the first. In salt, one step brought sodium over s
 So the answer to the second question of the opening is a comparison. Salt needs its pattern of plus and minus, and a shift destroys the pattern. Copper needs cores in a pool, and a shift leaves that as it was.
 
 ::: remark rem:bon-slip (One row at a time)
-In a real wire a whole layer does not slide at once. That would take a much larger force than your fingers have. The slip starts at a fault in the pattern and runs through the metal row by row, as a wrinkle runs through a carpet. The start and the end of each step are those of the figure.
+In a real wire a whole layer does not slide at once. That would take a much larger force than your fingers have. The slip starts at a fault in the pattern and runs through the metal row by row, as a wrinkle runs through a carpet. @fig:bon-one-row-at-a-time shows it on the way. The start and the end of each step are those of @fig:bon-why-copper-bends.
+:::
+
+::: figure fig:bon-one-row-at-a-time {fig=p1-09-one-row-at-a-time width=1}
+The slip of a real metal, as a drawing. The upper half moves to the right by one atom, but not everywhere at the same time. In the middle picture the left part has moved and the right part has not. Only the few marked atoms between them sit badly, so a small force is enough.
 :::
 
 ::: check chk:pool

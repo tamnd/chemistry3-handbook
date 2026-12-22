@@ -102,8 +102,12 @@ After one, two and three terms the sum is $6$, $-2.49$ and $2.13$. This does not
 
 The crystal is fine. The way of counting is at fault. When you add ions in balls of growing size, the ball has a different number of positive and negative ions at each step. You add up the energy in a charged lump, and no real grain of salt is charged like that.
 
-So count in cubes, and cut the outer ions. An ion on a face of the cube is half inside, so it counts one half. On an edge it counts one quarter, and on a corner one eighth. Each cube is then neutral. For the smallest one, with the ion in the middle and one step to each side,
+So count in cubes, and cut the outer ions. An ion on a face of the cube is half inside, so it counts one half. On an edge it counts one quarter, and on a corner one eighth. @fig:bon-cut-the-outer-ions shows the cut. Each cube is then neutral. For the smallest one, with the ion in the middle and one step to each side,
 $$ \mathcal{M} = \frac{6}{2} - \frac{12}{4\sqrt2} + \frac{8}{8\sqrt3} = 1.456. $$
+
+::: figure fig:bon-cut-the-outer-ions {fig=p1-09-cut-the-outer-ions width=0.8}
+The smallest cube around one ion, cut out of the crystal. The ions are drawn smaller than in salt, so that you can see between them. (a) The layer in the middle, with the whole ion that the sum starts from. (b) The layer on top. Its ions also lose their upper half. The layer at the bottom looks the same.
+:::
 
 The next cubes give 1.752, 1.747 and 1.748, and then the sum stands still at 1.7476. The left side of @fig:bon-cubes-that-close shows it. This number is called the [Madelung constant]{.idx} of the salt lattice. It is the same for every crystal with this pattern, for MgO as well as for KBr.
 

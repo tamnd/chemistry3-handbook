@@ -16,7 +16,11 @@ One lamp tester in three uses. The current must go through the gap between the t
 
 ## Why a red lamp?
 
-An LED makes one photon for each electron at best, and the energy comes from the voltage. A photon of red light with a wavelength of 630 nm has the energy $hc/\lambda = 1.97$ eV, so a red LED needs about 2 V. A white LED makes blue light first, near 450 nm, and this takes 2.76 eV. Two cells give 3 V. With a white LED, hardly anything would be left for the water. With a red one, about 1 V is left.
+An LED makes one photon for each electron at best, and the energy comes from the voltage. A photon of red light with a wavelength of 630 nm has the energy $hc/\lambda = 1.97$ eV, so a red LED needs about 2 V. A white LED makes blue light first, near 450 nm, and this takes 2.76 eV. Two cells give 3 V. With a white LED, hardly anything would be left for the water. With a red one, about 1 V is left. @fig:bon-why-a-red-lamp compares the two.
+
+::: figure fig:bon-why-a-red-lamp {fig=p1-09-why-a-red-lamp width=0.8}
+What two cells of 1.5 V give, and what each LED takes from it at the least, calculated from the colour of its light.
+:::
 
 The resistor of 100 Ω protects the LED, which can burn out when the current is not limited. The LED keeps about 2 V of the 3 V, so the resistor gets about 1 V. The current through a resistor is the voltage across it divided by its resistance in ohms ($\Omega$):
 

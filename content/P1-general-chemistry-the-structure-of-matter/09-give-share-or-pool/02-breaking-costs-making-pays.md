@@ -81,7 +81,11 @@ The mean is still useful, because a C-H bond costs nearly the same in each molec
 
 Table: Mean bond energies in gases at 25 °C, computed from the heats of formation in [@wagman1968].
 
-How good is a price list of this kind? Test it on a molecule that is not in it. Ethanol, the alcohol of a spirit burner, is $\ce{CH3CH2OH}$. It has one C-C bond, five C-H, one C-O and one O-H.
+How good is a price list of this kind? Test it on a molecule that is not in it. Ethanol, the alcohol of a spirit burner, is $\ce{CH3CH2OH}$. It has one C-C bond, five C-H, one C-O and one O-H. In @fig:bon-ethanol-prices each bond has its price.
+
+::: figure fig:bon-ethanol-prices {fig=p1-09-ethanol-prices width=0.8}
+The molecule of ethanol with the mean energy of each bond, in kJ/mol, from the table above. The drawing shows which atoms are joined, and not the true angles.
+:::
 
 ::: example ex:bon-ethanol (The price list against the measured value)
 The list gives for all the bonds of one mole of ethanol gas
