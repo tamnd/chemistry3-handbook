@@ -1,0 +1,16 @@
+{
+  "E_standard_V": 1.10146,
+  "charge_C": 9648.53,
+  "command": "simulated by: go run ./P2/run-down -left Zn -right Cu -cl 1 -cr 1 -vl 50 -vr 50 -r 110 -t 25 -cut 0.9 -out DIR",
+  "cut_V": 0.9,
+  "cut_after_h": 272.111,
+  "cut_right_M": 3e-7,
+  "end_left_M": 2,
+  "end_log_Q": 37.2371,
+  "end_right_M": 1.1585e-37,
+  "flat_after_h": 272.111,
+  "log_K": 37.2371,
+  "note": "simulated: no cell was built",
+  "start_V": 1.10146,
+  "z": 2
+}
