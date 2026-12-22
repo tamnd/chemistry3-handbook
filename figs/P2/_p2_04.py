@@ -172,3 +172,26 @@ assert f"{of('dfG', *FORM):.2f}" == "-237.13" and f"{of('dfG', *PACK):.2f}" == "
 S_DAY, S_FREEZE = 8.4e6 / 293.15 / 1000, 40000 / M_WATER * S_MELT / 1000               # kJ/K: a day of food, 40 kg of water
 assert (f"{S_DAY:.1f}", f"{S_FREEZE:.1f}", round(40000 / M_WATER, -1)) == ("28.7", "48.8", 2220) and 2 * S_DAY > S_FREEZE
 assert [f"{x:.2f}" for x in gibbs(VAPORIZE)] == ["44.01", "35.45", "8.56"] and f"{of('S', *VAPORIZE):.1f}" == "118.9"
+
+
+# ------------------------------------------------------------------------------------------- four cases, Section 4.6
+def turn(terms):
+    """The temperature in K where the Gibbs energy of a reaction is zero, with constant enthalpy and entropy changes."""
+    return 1000 * of("dfH", *terms) / of("S", *terms)
+
+
+SPLIT = ((2, "NO2(g)"), (-1, "N2O4(g)"))
+PEROXIDE = ((1, "H2O(l)"), (0.5, "O2(g)"), (-1, "H2O2(l)"))
+AMMONIA = ((2, "NH3(g)"), (-1, "N2(g)"), (-3, "H2(g)"))
+OZONE = ((2, "O3(g)"), (-3, "O2(g)"))
+STONE = ((1, r"C(cr, \text{graphite})"), (-1, r"C(cr, \text{diamond})"))
+assert [round(turn(r)) for r in (LIME, SPLIT, AMMONIA, PEROXIDE)] == [1110, 325, 464, -1559] and of("S", *OZONE) < 0 < of("dfH", *OZONE)
+assert [f"{x:.2f}" for x in (of("dfH", *LIME), of("dfH", *SPLIT), of("dfH", *AMMONIA), of("S", *AMMONIA))] == ["178.32", "57.20", "-92.22", "-198.75"]
+assert f"{gibbs(LIME)[2]:.1f}" == "130.4" and f"{gibbs(SPLIT)[2]:.2f}" == "4.78" and f"{of('S', *SPLIT):.1f}" == "175.8"
+assert [f"{x:.2f}" for x in gibbs(STONE)] == ["-1.90", "1.00", "-2.90"] and f"{of('dfG', *STONE):.2f}" == "-2.90"
+# Gibbs energy of the decomposition of calcite, kJ/mol, against the temperature in K (stern1969, page 15, table A)
+STERN = {298.15: 130.4, 400: 114.2, 500: 98.43, 600: 82.92, 700: 67.61, 800: 52.54, 900: 37.63, 1000: 22.90, 1100: 8.360, 1200: -6.063}
+T_STERN = 1100 + 100 * STERN[1100] / (STERN[1100] - STERN[1200])
+T_JOHNSTON = 898 + ZERO_C                                                              # K, at one atmosphere (emley1913, page 12)
+KILN = (1000 + ZERO_C, 1425 + ZERO_C)                                                   # K, inside the kilns (emley1913)
+assert (round(T_STERN), round(T_JOHNSTON), round(100 * (1 - turn(LIME) / T_JOHNSTON))) == (1158, 1171, 5)

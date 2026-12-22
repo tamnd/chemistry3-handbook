@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.08pt" height="168.18pt" viewBox="0 0 378.08 168.18">
 <!-- figure p2-04-gibbs-lines from figs/P2/p2-04-gibbs-lines.py, function gibbs_lines; fig:why-gibbs-lines -->
-<metadata id="m3-figure">{"name": "p2-04-gibbs-lines", "source": "figs/P2/p2-04-gibbs-lines.py", "function": "gibbs_lines", "labels": ["fig:why-gibbs-lines"], "sha256": "5ad526794d0fe34974c4323be93826fd3234d4730e484f87bd4a360855ac36fa", "kind": "graph", "alt": "Two lines against the temperature from 240 to 320 kelvin for one mole of ice that melts. The enthalpy change is level at 6.01 kilojoules. T times the entropy change rises from 5.3 to 7.0 and crosses it at 273 kelvin. The gap at minus 10 degrees is plus 0.22 kilojoules, and at 25 degrees it is minus 0.55."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-gibbs-lines", "source": "figs/P2/p2-04-gibbs-lines.py", "function": "gibbs_lines", "labels": ["fig:why-gibbs-lines"], "sha256": "d61acf1540d14ec137e5e80d86af312d9dd880c133d531f38c0a6a6e5c6202c5", "kind": "graph", "alt": "Two lines against the temperature from 240 to 320 kelvin for one mole of ice that melts. The enthalpy change is level at 6.01 kilojoules. T times the entropy change rises from 5.3 to 7.0 and crosses it at 273 kelvin. The gap at minus 10 degrees is plus 0.22 kilojoules, and at 25 degrees it is minus 0.55."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
