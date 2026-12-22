@@ -29,6 +29,7 @@ After this chapter you can:
 - find a formula from the percentages of an analysis;
 - say how many molecules are in a room, a bottle or a breath;
 - measure the number of particles in one mole with a battery, and say which of your readings limits you;
+- count the atoms in a crystal with a scale and a ruler;
 - explain what was fixed in 2019, and what was not.
 
 ## Are you ready?
