@@ -87,7 +87,7 @@ We took $C = 1$. The units did not say so, for a pure number has no unit. In vol
 There is a second limit, and it is in the first line of the derivation. We assumed that nothing else plays a part. If the glass is warm on one side, the water flows, and the molecule rides along. Then a speed comes in, and with a speed there is another way to make a time: $x$ divided by the speed. The units give you the formula only when you give them the right list.
 
 ::: remark rem:uni-one-unit-two-things (One unit, two things)
-The same unit does not always mean the same quantity. The gas constant, the entropy of a mole and the heat capacity of a mole all have J/(mol K). To add a heat capacity to an entropy passes the test, and it is still nonsense. A wrong unit proves a mistake. A right unit proves nothing.
+The same unit does not always mean the same quantity. The gas constant, the entropy of a mole and the heat capacity of a mole all have J/(mol K). To add a heat capacity to an entropy passes the test, and it is still nonsense. A wrong unit is always a mistake. A right unit is only a good sign.
 :::
 
 ## What is the unit of this constant? {#sec:uni-unit-of-a-constant}
@@ -97,7 +97,7 @@ Chemistry is full of constants that stand in one equation each. You do not have 
 ::: example ex:uni-absorption (What does the constant of a dye measure?)
 *The absorbance of a solution is* $A = \varepsilon\,c\,l$ *(@sec:light-as-a-meter), where* $A$ *is a pure number,* $c$ *is in mol/L and the way* $l$ *of the light is in cm. What is the unit of* $\varepsilon$*? For a blue food dye it is* $1.30 \times 10^{5}$ *in red light [@vernier2025]. What does that mean for one molecule?*
 
-Solve for $\varepsilon$:
+Solve for $\varepsilon$, as in @fig:uni-cell-as-area (a):
 $$ \varepsilon = \frac{A}{c\,l}, \qquad\text{with the unit}\qquad \frac{1}{\mathrm{(mol/L)\,cm}} = \frac{\mathrm{L}}{\mathrm{mol\,cm}}. $$
 
 This looks like nothing at all. But a litre is 1000 cm³, and one of the three centimetres cancels:
@@ -111,7 +111,7 @@ It is an *area* for each mole. Divide by Avogadro's constant, and you have the a
 The same constant, read twice. (a) As L/(mol cm) it belongs to a cell in an instrument. (b) As an area for one molecule it is a small target for the light.
 :::
 
-Some constants change their unit from case to case. The rate constant $k$ is one.
+Some constants change their unit from case to case. The rate constant $k$ is one, as @fig:uni-orders shows.
 
 ::: derivation der:uni-order (The unit of a rate constant) {lean="none: arithmetic with units"}
 A rate is a concentration per time, mol/(L s). A reaction of the order $m$ has the rate $r = k\,c^{m}$ (@sec:how-an-order-is-found). Solve for $k$:
@@ -124,7 +124,7 @@ So the unit tells you the order. Read "$3.38 \times 10^{-5}\,\mathrm{s^{-1}}$" i
 Four orders, four units. The rate has the same unit in each row. What $c^m$ has too much or too little, the constant must repair.
 :::
 
-The last case is a sum. Here each term must fit, and this gives you more than one unit.
+The last case is a sum. Here each term must fit, and this gives you more than one unit. @fig:uni-vdw-terms has the example.
 
 ::: derivation der:uni-vdw (The two constants of van der Waals) {lean="none: arithmetic with units"}
 In the equation for real gases (@sec:real-gases)

@@ -30,7 +30,7 @@ chbFigure("turn-the-factors", (function () {
       if (one) out += strike(142, y + 20, 34, WHOLE) + strike(278, y - 26, 34, WHOLE);
       if (two) out += strike(148, y - 9, 18, NUMBER) + strike(418, y + 20, 18, NUMBER);
       var top = (two ? "L" : "cm³ cm³") + (one ? "" : " mol"), low = (one ? "mol" : mol + " " + mol) + (two ? "" : " L") + " s";
-      out += word(72, r + 5, "=") + word(146, r + 5, (vi ? String(m.front).replace(".", ",") : m.front) + " × " + ten(m.power), NUMBER) + fraction(290, r, 86, top, low);
+      out += word(72, r + 5, "=") + word(146, r + 5, (vi ? m.front.toFixed(1).replace(".", ",") : m.front.toFixed(1)) + " × " + ten(m.power), NUMBER) + fraction(290, r, 86, top, low);
       return out;
     },
   };

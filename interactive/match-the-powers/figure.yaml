@@ -3,8 +3,8 @@
 inputs:
   - key: a
     label: {en: "Power of the way x", vi: "Số mũ của quãng đường x"}
-    min: -4
-    max: 4
+    min: -3
+    max: 3
     step: 1
     start: 1
   - key: b
@@ -42,5 +42,5 @@ checks:
     out: {metre: -1, second: 1, say: metre}
   - in: {a: -2, b: 1}
     out: {metre: 0, second: -1, say: second}
-  - in: {a: 4, b: -2}
-    out: {metre: 0, second: 2, say: second}
+  - in: {a: 3, b: 2}
+    out: {metre: 7, second: -2, say: both}

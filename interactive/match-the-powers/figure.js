@@ -1,7 +1,7 @@
 /* F1, chapter 1: blocks of metres and seconds for a product of powers of x and D; equal blocks above and below cancel. */
 chbFigure("match-the-powers", (function () {
-  var W = 440, H = 270, METRE = "#2F6690", SECOND = "#B3471B", WHOLE = "#0F6868", MID = 146, STEP = 20;
-  var UP = { "-": "⁻", 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴" };
+  var W = 440, H = 276, METRE = "#2F6690", SECOND = "#B3471B", WHOLE = "#0F6868", MID = 152, STEP = 16;
+  var UP = { "-": "⁻", 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷" };
   function word(x, y, s, colour, size) {
     return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="middle" style="' + (colour ? "fill:" + colour + ";" : "") + "font-size:" + (size || 15) + 'px">' + s + "</text>";
   }
@@ -9,7 +9,7 @@ chbFigure("match-the-powers", (function () {
   function block(x, up, k, letter, colour) {
     var y = up ? MID - 4 - STEP * (k + 1) : MID + 4 + STEP * k;
     return '<rect x="' + (x - 17) + '" y="' + y + '" width="34" height="' + (STEP - 2) + '" style="fill:' + colour + '"/>' +
-      '<text x="' + x + '" y="' + (y + 14) + '" text-anchor="middle" style="fill:#FFFFFF;font-size:13px">' + letter + "</text>";
+      '<text x="' + x + '" y="' + (y + 11.5) + '" text-anchor="middle" style="fill:#FFFFFF;font-size:12px">' + letter + "</text>";
   }
   function stack(x, n, letter, colour) {
     for (var k = 0, out = ""; k < Math.abs(n); k++) out += block(x, n > 0, k, letter, colour);
