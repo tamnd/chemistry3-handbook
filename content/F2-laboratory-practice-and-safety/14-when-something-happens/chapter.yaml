@@ -1,7 +1,7 @@
 title: When Something Happens
 budget: 40
 concepts: [near-miss, incident-report]
-figures: [f2-14-plan-with-four-ways, f2-14-spill-people-first, f2-14-may-one-person-wipe, f2-14-layer-on-the-floor, f2-14-from-the-edge-in, f2-14-broken-glass, f2-14-when-to-leave, f2-14-clothes-on-fire, f2-14-meeting-point, f2-14-near-miss-iceberg, f2-14-two-that-were-not-told, f2-14-report-and-repair, f2-14-blame-closes-mouths, f2-14-how-a-list-is-made, f2-14-slices-after, f2-14-back-to-work]
+figures: [f2-14-plan-with-four-ways, f2-14-spill-people-first, f2-14-may-one-person-wipe, f2-14-layer-on-the-floor, f2-14-from-the-edge-in, f2-14-broken-glass, f2-14-when-to-leave, f2-14-clothes-on-fire, f2-14-meeting-point, f2-14-near-miss-iceberg, f2-14-two-that-were-not-told, f2-14-report-and-repair, f2-14-blame-closes-mouths, f2-14-how-a-list-is-made, f2-14-slices-after, f2-14-back-to-work, f2-14-problem-room-plan, f2-14-problem-report]
 sims: []
 data: [F2/csb-lab-incidents]
 sources: [cfrbroken2026, cfremergency2026, cfrflammable2026, cfrlabstandard2026, csb2011, csblabincidents2018, csbreactor2009, lfbpanfires2026, mitfire2026, mitspillkit2026, nhsburns2026, redcrossburns2026, usfaescape2026, usfaextinguisher2026, usfastopdrop2026]
