@@ -38,7 +38,11 @@ Three equal boxes at one temperature and one pressure, with eight molecules in e
 
 This should surprise you. In @fig:mol-one-mole-of-six-things one mole of sugar was a large cube and one mole of iron a small one. The molecules of a solid touch, so large ones need more room.
 
-In a gas they do not touch. Take nitrogen, most of our air. In liquid nitrogen each molecule has a place of its own, a cube with an edge of 0.39 nm. In the gas of your room this place is a cube with an edge of 3.5 nm, nine times as long. Its volume is $9 \times 9 \times 9$ times as large, more than 700 times. The volume of a gas is almost all empty space, and the empty space is the same for a small molecule and for a large one.
+In a gas they do not touch. Take nitrogen, most of our air. In liquid nitrogen each molecule has a place of its own, a cube with an edge of 0.39 nm. In the gas of your room this place is a cube with an edge of 3.5 nm, nine times as long. Its volume is $9 \times 9 \times 9$ times as large, more than 700 times. The volume of a gas is almost all empty space, and the empty space is the same for a small molecule and for a large one. @fig:mol-room-for-one-molecule has both cubes.
+
+::: figure fig:mol-room-for-one-molecule {fig=p1-02-room-for-one-molecule width=0.8}
+The room of one molecule of nitrogen on the average, as a liquid and as a gas. The cubes and the molecule are drawn to one scale. In a real gas the molecules stand in no order, and some are much closer together than others.
+:::
 
 Why must it be exactly the same? The answer needs molecules that move, and Chapter 13 gives it. Here we take the law as it was found, from measurements.
 

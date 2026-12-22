@@ -18,7 +18,11 @@ In a gas the molecules fly about, and you can only say how many there are on the
 The cell of silicon. (a) 18 atoms touch the cube. They are drawn small, so that you can see between them. The grey sticks join neighbours. (b) What belongs to this cube, when each shared atom is divided among the cubes that share it.
 :::
 
-If you do not trust the eighths, slide the cube a little, up, to the right and to the back. Its corners now lie in empty space, and no atom sits on a border. Eight whole atoms are inside.
+If you do not trust the eighths, slide the cube a little, up, to the right and to the back. Its corners now lie in empty space, and no atom sits on a border. Eight whole atoms are inside. You can count them in @fig:mol-slide-the-cube.
+
+::: figure fig:mol-slide-the-cube {fig=p1-02-slide-the-cube width=1}
+The same crystal, cut in two ways. (a) The cube of @fig:mol-silicon-cell. (b) The cube has moved by an eighth of its edge in each of the three directions. Of the atoms outside, only those of the old cube are drawn.
+:::
 
 The edge of the cube is $a = 0.5431$ nm. X-rays measure it. Their waves are about as short as the distance between two layers of atoms, and so a crystal can serve them as a ruler whose marks are close enough.
 
