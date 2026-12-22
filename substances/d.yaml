@@ -34,6 +34,24 @@
   sources: [pubchem:24523, chebi:29294]
   differs: {chebi: "ChEBI counts D as an element of its own, and chb counts it as hydrogen. The atoms are the same."}
   note: "Annex VI has an entry for hydrogen, 001-001-00-9, but none for deuterium. The gas burns as hydrogen does."
+- id: diamminesilver-ion
+  names:
+    en: diamminesilver ion
+    iupac: diamminesilver(1+)
+    vi: ion diamminesilver
+  formula: Ag(NH3)2^+
+  kind: ion
+  smiles: "N.N.[Ag+]"
+  inchikey: IWIFJNQIJSKDJE-UHFFFAOYSA-N
+  cas: 16972-61-5
+  molar_mass: computed
+  state: aqueous
+  # chb:allow D001 nobody has looked for this ion in Annex VI of the CLP Regulation yet, see the note
+  ghs:
+  kit: none
+  home: P2
+  sources: [pubchem:3082113, chebi:33049, wikidata:Q19832299]
+  note: "Nobody has looked for this ion in Annex VI of the CLP Regulation, so the field ghs is empty. An empty field does not mean that Annex VI has no entry, and it does not mean that the ion is harmless."
 - id: diamond
   names:
     en: diamond
