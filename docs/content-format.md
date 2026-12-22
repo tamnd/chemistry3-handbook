@@ -1,0 +1,344 @@
+# The content format
+
+This file fixes the source format of chemistry3-handbook. It covers the folders, the YAML files, the Markdown forms, the math and the blocks. It also covers the links to Lean, the concepts, the quantities and the references. The toolchain `chb` of tamnd/chemistry3-agent parses this format and nothing else. A form that is not in this file is a fault. The format is that of the sister projects Math 3.0 and Physics 3.0. The reasons are in [plan/40-the-chapter.md](plan/40-the-chapter.md), [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md) and [plan/45-architecture.md](plan/45-architecture.md).
+
+**Today and planned.** `chb` is a copy of the toolchain of Physics 3.0. It knows every form of sections 1 to 11. The forms that chemistry adds (`\ce{}`, `\sub{}`, reactions, mechanisms, substance cards) are planned for v0.2.0 and are in section 12. Do not use them before: `chb` faults on them. The examples on this page come from volume P2, chapter 6 "How Fast?", which is not written yet.
+
+## 1. The repository
+
+```
+chemistry3-handbook/            content only; the tooling is in chemistry3-agent (D1)
+  content/
+    series.yaml               the series: title, author, licence, the list of volumes
+    <code>-<slug>/            one folder for each volume, as P2-general-chemistry-reactions-and-energy/
+      volume.yaml             code, title, level, budget, prerequisites, chapters
+      00-front/               preface, how to use the volume, the kit, the constants version
+      01-<slug>/              one folder for each chapter
+        chapter.yaml
+        index.md              opening, goals, "Are you ready?", "Predict"
+        01-<slug>.md          one file for each section
+        ...
+        08-lab.md             the lab of the chapter, a section file after the last section
+        09-misconceptions.md  the misconceptions, the last section file
+        summary.md
+        exercises.md          the problems
+        solutions.md          answers, solutions and hints
+        notes.md              history, uses today, other books, "Talk about it"
+      99-back/                appendices written by hand
+  roadmap.yaml                the catalogue of volumes, generated from docs/plan/roadmap/ (docs/roadmap.md)
+  concepts/<shelf>.yaml       the concept registry (D6)
+  quantities.yaml             each quantity with its symbol, dimension, SI unit and home
+  constants.yaml              the constants with value, uncertainty, unit, source and version
+  notation/<shelf>.yaml       the symbols and conventions of each shelf
+  refs/<key>.yaml             one file for each work cited
+  style/banned.yaml           the banned list (docs/writing.md, section 2)
+  i18n/<lang>/                translations, with the same paths as content/ (docs/languages.md)
+  figs/<code>/                one program for each figure
+  interactive/<name>/         one folder for each moving figure (docs/figures.md)
+  sims/<code>/<name>/         Go simulations, each with a test
+  examples/<code>/            Go code that the text prints, with tests
+  data/<code>/<name>/         fetch script, checksums, licence, citation, extract
+  labs/<code>/                files that a lab needs, as a data sheet to print
+  EDITION                     the pins: chemistry3-lean, Mathlib, Physlib, Lean, chb, Python, Math 3.0
+  lean/book.json              the copy of book.json at the pinned commit of chemistry3-lean
+  docs/                       the docs for writers and the plan
+  tools/                      small scripts for the data of this repository
+  scripts/ci.sh               the checks, with the pinned chb
+```
+
+Several of these folders are empty or not there yet. The first chapter that needs one makes it. `elements.yaml` and the folder `substances/` join the root with the substance records (section 12).
+
+File and folder names use lower case ASCII, digits and hyphens, after the code of a volume. The number prefix fixes the order. The slug of a chapter folder is one to three words.
+
+## 2. The YAML files
+
+### series.yaml
+
+```yaml
+title: Chemistry 3.0
+author: Duc-Tam Nguyen
+license: CC BY-NC-SA 4.0
+volumes: [S1, S2, ...]       # the codes, in the order of roadmap.yaml
+slugs:                       # the folder slug of each volume, as in roadmap.yaml
+  S1: what-things-are-made-of
+  ...
+```
+
+`volumes` is the list of codes that `chb` reads. `slugs` gives the slug of each code, so that the folder of a volume is `<code>-<slug>`. Both are generated from the roadmap ([roadmap.md](roadmap.md)).
+
+### volume.yaml
+
+```yaml
+code: P2
+title: "General Chemistry: Reactions and Energy"
+description: >-       # optional: one paragraph on why to read the volume
+  Why does milk keep for days in the fridge and turn sour in hours on the table? ...
+slug: general-chemistry-reactions-and-energy
+level: undergraduate  # one of the six levels of plan/roadmap/levels.md
+year: 1               # undergraduate only
+budget: 460           # pages
+prerequisites: [P1]   # chemistry volume codes, as in roadmap.yaml
+math3: [N1]           # Math 3.0 volume codes, as in roadmap.yaml
+phys3: []             # Physics 3.0 volume codes, as in roadmap.yaml
+cas: [65, 68, 69]     # sections of Chemical Abstracts, from the first university year on
+units: SI             # SI, or natural with the table of section 6
+lean_lib: P2          # the lean_lib in chemistry3-lean
+chapters:
+  - 01-describing-reactions
+  ...
+```
+
+A graduate or research volume also has `state: YYYY-MM`, the month in which the survey of the literature closed (D20). The names of the chapters above are examples. `chb roadmap check` checks `math3`, `phys3` and `cas` in the plan. `chb check` does not read these three fields in `volume.yaml` yet, so copy them from `roadmap.yaml` with care.
+
+Without `description`, the English page of the volume uses the paragraph "Why read it" of the volume in `docs/plan/roadmap/`.
+
+### chapter.yaml
+
+```yaml
+title: How Fast?
+budget: 36            # pages
+concepts: [reaction-rate, rate-law, half-life, activation-energy, ...]
+figures: [p2-06-opening, p2-06-half-life, ...]
+sims: [vitamin-c-clock]
+data: [daniels-johnston-1921]
+sources: [daniels1921, ...]
+```
+
+`concepts` lists the concepts whose home is in this chapter. The check compares it with the registry and with the bold terms in the text.
+
+## 3. Markdown files
+
+Each `.md` file starts with a front matter block with `title`. Then CommonMark with these limits:
+
+- **Headings.** The file title is the section heading. Inside a file, use only `##` and `###`.
+- **No raw HTML and no raw LaTeX outside math.**
+- **Emphasis.** `*italic*` for stress and titles of works. `**bold**` only for a term at its home (section 8).
+- **Lists, pipe tables with a header, block quotes with a source, and fenced code with a language** (`go`, `lean`, `text`).
+- **One paragraph is one line.** A line break inside a paragraph is a fault.
+- **No footnotes, no tabs, no trailing spaces, and a final newline.**
+
+## 4. Math
+
+- **Inline math is `$...$`.** Display math is `$$...$$` on lines of its own.
+- **A numbered display has a label** after it on the same line: `$$ v = k\,c^n $$ {#eq:fas-rate-law}`.
+- **Allowed environments inside math:** `aligned`, `cases`, `matrix`, `pmatrix`, `bmatrix`, `vmatrix`, `array`, `gathered`, `split`.
+- **Only the commands of the math table of `chb`,** so that the PDF and the EPUB agree. The macros of the notation registry are in the table.
+- **A formula in math is upright**, as `$\mathrm{H_2O}$` or `$\mathrm{N_2O_5}$`, until `\ce{}` works (section 12). A short formula with no index, as CO or NaCl, can stand in the prose.
+- **No `\text{}` with math inside.** No `\left` and `\right` pairs that span lines.
+
+## 5. Block forms
+
+Blocks use fenced divs with three colons. The first word is the kind, then an optional label, then an optional name in brackets, then optional attributes in braces.
+
+```markdown
+::: law law:fas-rate-law (The rate law of a first-order reaction) {evidence=lab:fas-n2o5 lean="none: an empirical law; the evidence is the data lab"}
+The rate of the reaction is proportional to the concentration $c$ of what reacts: $v = k c$. The rate constant $k$ depends on the temperature and not on $c$.
+:::
+```
+
+| Kind | Label prefix | Numbered | Lean tie expected | What `chb` checks |
+| --- | --- | --- | --- | --- |
+| `law` | `law:` | yes | yes, or a reason | Units of each side; `evidence` names an experiment or a lab that exists (K001; a law with no evidence is a warning) |
+| `model` | `mod:` | yes | yes, or a reason | Units. That it lists its assumptions and that a section tests it is planned (K007) |
+| `definition` | `def:` | yes | yes, or a reason | Symbols and units against `quantities.yaml` |
+| `derivation` | `der:` | yes | yes, or a reason | Dimensions of each displayed step |
+| `theorem`, `proposition`, `lemma`, `corollary` | `thm:`, `prop:`, `lem:`, `cor:` | yes | yes, or a reason | The tie |
+| `algorithm` | `alg:` | yes | no | |
+| `proof` | none | no | no | |
+| `example` | `ex:` | yes | no | Each result recomputed from its inputs at the printed precision |
+| `estimate` | `est:` | yes | no | Arithmetic and units; within a factor of 3 of the stated value |
+| `experiment` | `xp:` | yes | no | The source is cited (K002) |
+| `lab` | `lab:` | yes | no | Its kind and kit; a `safety` block in each home lab (H001); nothing from the never list (H003) |
+| `safety` | none | no | no | It has text; required in each home lab |
+| `simulation` | `sim:` | yes | no | The program, a test and a README exist in `sims/` (K003) |
+| `misconception` | `mis:` | no | no | It refers to the section or the lab that settles it (K004) |
+| `state` | `state:` | no | no | Research volumes only; has a date and cites its sources (K005) |
+| `remark` | `rem:` | yes | no | |
+| `pitfall` | `pit:` | no | no | |
+| `check` | `chk:` | no | no | |
+| `answer` | refers to `chk:` or `exr:` | no | no | The label exists |
+| `note` | none | no | no | Takes `for=parents`, `for=teachers` or `for=history` |
+| `informal` | none | no | no | |
+| `exercise` | `exr:` | yes | optional | Printed as "Problem" |
+| `solution`, `hint` | refer to `exr:` | no | no | |
+| `figure` | `fig:` | yes | no | The program exists (F001) and the picture is current (F003) |
+| `lean` | refers to a label | no | generated | The label has a tie (L006) |
+| `quantities` | none | no | no | In a file of `99-back/` only, with no title, no attributes and an empty body; `chb` fills it (section 6) |
+
+These are all the kinds. An unknown kind is S004.
+
+Statements, laws, models, derivations, algorithms, examples, remarks, estimates, experiments, labs and simulations share one counter for each chapter: Law 6.1, Example 6.2, Lab 6.3. Figures, tables, equations and problems have their own counters.
+
+**The three letters of a label.** After the prefix of the kind, a slug starts with three letters that belong to the chapter, as `fas` for "How Fast?": `der:fas-first-order`, `fig:fas-half-life`, `eq:fas-rate-law`. So two writers in two chapters never make the same label (D22). The author of the chapter picks the letters in its plan. `chb` checks that a label is unique (R001). It does not check the three letters yet.
+
+### Labs and safety
+
+```markdown
+::: lab lab:fas-vitamin-c (The vitamin C clock) {kind=home kit=kitchen adult=true}
+Goal, kit, method, analysis and comparison with the published formula.
+
+::: safety
+Wear safety glasses and work on a tray. Iodine stains skin and cloth. Use only the products of the kit list and mix nothing else with them. Pour the waste down the sink with much water and wash your hands. If a liquid gets into an eye, rinse it with water for 15 minutes and call the local poison centre or the emergency number.
+:::
+:::
+```
+
+`kind` is `activity`, `home`, `data` or `reproduction`. `kit` is one of the names that `chb` knows today: `kitchen`, `phone`, `maker`, `optics` or `extras`. The plan has other kits for chemistry, kitchen, pharmacy, measuring, light, electric and models, and one more kind of lab, supervised work ([plan/41-experiments.md](plan/41-experiments.md)). `chb` does not know them yet and faults on them (S004). Until it does, write `kit=kitchen` for a lab that also needs things from the pharmacy, and name them in the kit list of the lab.
+
+A data lab names its data set: `{kind=data data=daniels-johnston-1921}`. In a volume for children, an activity or a home lab with heat, sharp tools, small parts, or water near electricity has `adult=true` (H002). The rules for safety are in [writing.md](writing.md), section 6, and [plan/52-hazard-policy.md](plan/52-hazard-policy.md).
+
+### Examples and estimates
+
+An `example` or `estimate` block gives its inputs and its formula, so that `chb` can compute the result:
+
+```markdown
+::: example ex:fas-n2o5 (How long does half of it last?)
+At 65 °C the rate constant for the decay of dinitrogen pentoxide is $k = \qty{4.9e-3}{1/s}$. Half of it is gone after
+$$ t_{1/2} = \frac{\ln 2}{k} = \qty{1.4e2}{s}, $$
+a little over two minutes. After $t = \qty{600}{s}$ the fraction that is left is $x = e^{-k t} = \qty{0.053}{}$.
+:::
+```
+
+- **An input** is a relation whose left side is one symbol and whose right side is a `\qty{value}{unit}`, a `\const{key}` or a bare number: $m = \qty{2.5}{g}$, or $\Delta T = \qty{10}{K}$ for a change. The value holds to the end of the block, or to the next input of the same symbol. The text can give the formula first and its inputs after it: a result before the first input of a symbol uses that input.
+- **A result** is a relation with a formula and a printed value as its last side: $t_{1/2} = \ln 2 / k = \qty{1.4e2}{s}$. `chb` computes it from the inputs of the block, the results before it and the constants of `constants.yaml`. A result whose left side is one symbol keeps its value in full precision for the next results. So round only at the end.
+- **A temperature in a formula is in kelvin.** A rate constant or an equilibrium constant uses $T = \qty{338}{K}$. Give the value in °C in the words around it when it helps the reader.
+- **One symbol for one species.** Two concentrations in one block need two symbols, as $c_1$ and $c_2$, or $c_\mathrm{A}$ and $c_\mathrm{B}$. Use the same symbol for the same species in the whole section.
+- **A symbol with a mark** is an input of its own: $\dot{n} = \qty{2.0}{mol/s}$ gives a value to $\dot{n}$, not to $n$, and $\bar{v}$ is not $v$.
+- **g has a default.** The symbol $g$ with no input in the block is `\const{g}`, 9.81 m/s^2.
+- **A vector in components**, as $\qty{(3, 4)}{m/s}$, has no one value. A result that uses it is not checked.
+- **In an example,** a value after `=`, `\approx` or `\simeq` is the computed one at the printed precision: the two differ by at most half of the last printed digit. A value after `\sim` is within a factor of 3.
+- **In an estimate,** each printed value is within a factor of 3 of the computed one.
+- **Significant digits.** The printed digits give the precision. An integer that ends in zeros has its zeros as places: 300 is 3 hundreds, so it agrees with 251 to 349. Write `\qty{1.4e2}{s}` for two digits and `\qty{3.00e2}{mL}` for three.
+- **Not a result.** A relation with the value 0 whose left side is not one symbol is a condition, as $q_1 + q_2 = 0$. A relation whose left side is not one symbol and that has no `\qty`, as $x^2 + 0.5x = 0.1$, is an equation for an unknown. `chb` does not check them.
+- **The codes.** N001: `chb` cannot compute a printed result (a symbol has no value in the block, or the reader does not know the form). N002: a result of an example is not the computed one at the printed precision. N003: a result of an estimate is not within a factor of 3. N004 and N005 are warnings: a symbol gets a second value with no mark, or a result agrees with the full precision and not with the numbers on the page. A value in a unit of another dimension is a U003 of the units check, not an N code.
+
+`chb` does not check a chemical equation, a molar mass or an oxidation number yet. Until it does (section 12), the writer and the second reader count the atoms and the charge of each equation by hand.
+
+### Problems
+
+```markdown
+::: exercise exr:fas-fridge {level=1 kind=estimation}
+...
+:::
+```
+
+Attributes:
+
+- `level`: 1 to 3, printed as ★ to ★★★ (required);
+- `kind`: `estimation`, `derivation`, `computation`, `data` or `context` (required);
+- `lean`: true for a Lean problem;
+- `sim`: the simulation that the problem uses;
+- `source`: a reference key.
+
+Each problem has an `answer` in `solutions.md`. Levels 1 and 2 have a `solution`, level 3 has a `hint`:
+
+```markdown
+::: answer exr:fas-fridge
+About four times slower.
+:::
+
+::: solution exr:fas-fridge
+...
+:::
+```
+
+`chb check` gives S004 for a missing or wrong `level` or `kind`, E005 for a problem with no solution (levels 1 and 2) or no hint (level 3), E005 for a problem with no answer (a warning until chb v0.2.0, then a fault), E002 for a second answer, solution or hint, and E006 for a `sim=` with no folder `sims/<code>/<name>/`.
+
+### Figures
+
+```markdown
+::: figure fig:fas-half-life {fig=p2-06-half-life width=1}
+Each half-life takes half of what is left. The curve is computed for dinitrogen pentoxide at 65 °C.
+:::
+```
+
+`fig` names the figure program in `figs/<code>/`. The body is the caption. `width` is a fraction of the text block. `interactive=<name>` names a moving figure for the web ([figures.md](figures.md)).
+
+Each figure has alt text, for readers who cannot see the picture. `chb` takes it from `alt="..."` on the block when it is there, else from the figure program, `@figure(..., alt=ALT)`. Put `ALT` in each new figure program. In a translation, the file of labels of the program, `i18n/<lang>/figs/<code>/<name>.yaml`, translates `ALT` as it translates the other words of the figure: the English text is the key, the translation is the value. A translated page may also put its own `alt="..."` on the block; the structure check (I001) does not compare `alt=`. A figure with no alt text is F006, a warning today and a fault later.
+
+### A statement without Lean
+
+A statement that has no Lean tie on purpose carries the reason, as the rate law above does. More examples are in [lean.md](lean.md), section 5.
+
+## 6. Units, quantities and constants
+
+- **`\qty{value}{unit}`** writes a number with its unit: `\qty{0.10}{mol/L}`. It works in the prose and in the mathematics. `chb` sets the space and the decimal mark of the language (a comma in Vietnamese). Write the value with a point in all languages.
+  - The value: `9.81`, `-1.5e-3`, `6.02e23`, `6.02\times10^{23}`, `96\,485` (groups of digits), `8.314(2)` with the uncertainty in the last digits, or a bare power of ten, `10^4` or `10^{-3}`. A bare power of ten prints as $10^{4}$, with no $1\times$, and has one significant digit: write `\qty{10^4}{1/s}` for "about 10^4 per second", and `\qty{1.0e4}{1/s}` for two digits.
+  - The unit: SI symbols with SI prefixes. A space, `*`, `.` or `\cdot` multiplies; `/` divides by the unit or the bracket after it; an exponent is an integer or a fraction: `mol/L`, `L/(mol s)`, `kJ/mol`, `J/(mol K)`, `m^{1/2}`, `°C`, `%`. The litre, the bar, the atmosphere, the electronvolt, the ångström and the dalton also work. `M` and `ppm` do not: write `mol/L`, and say in words what the parts per million are parts of.
+  - A pure number has an empty unit: `\qty{0.25}{}`. A pH, an equilibrium constant in terms of activities and a mole fraction are pure numbers.
+  - A vector in components: `\qty{(3, -2)}{m}` writes $(3, -2)\ \mathrm{m}$, with a semicolon between the components in Vietnamese. Chemistry seldom needs it. A vector has the dimension of its unit and no one value.
+  - Write a number with its unit in a `\qty`, not as `$V = 250$ mL`. The dimension check (U003, U004) does not read a unit word after the dollar.
+- **`\unit{unit}`** writes a unit with no number, in the LaTeX of the unit of `\qty`: `$\unit{1/s}$` or `$\unit{L/(mol s)}$`. The unit has the same form as the unit of `\qty`. It works in the prose and in the mathematics, and the units check reads it as one of the unit.
+- **`\const{key}`** writes a constant of `constants.yaml` by its key, with the value and the unit, in the prose and in the mathematics. The level of the volume gives the significant digits: 2 in an elementary volume, 3 in a middle volume, 4 in a high school volume, and all the digits with the uncertainty above. `\const[4]{R}` asks for 4 digits of the gas constant, and `\const[full]{R}` for all of them. The keys that chemistry uses most are `R`, `N_A`, `F`, `k_B`, `h`, `c`, `e` and `m_u`. A constant with `digits` in `constants.yaml` prints these digits at every level.
+- **A number typed by hand that is the value of a known constant** is U008: write `\const{key}`. A number with a unit (in a `\qty`, before `\ \mathrm{unit}`, or before a unit word in the prose) is the value of a constant only when the constant has the dimension of that unit, and `chb` compares it in SI units: `\qty{8.314}{J/(mol K)}` is the gas constant, and `\qty{101.325}{kPa}` is the standard atmosphere. A number with no unit can be the value of any constant.
+- **`quantities.yaml`** gives each symbol its name, in plain words with no formula, and its dimension in the seven base dimensions of ISO 80000. The units check uses it on each labelled display, each display and each inline relation. Amount of substance is a base dimension, so a molar energy and an energy are different: $E_\mathrm{a} = R T$ passes and $E_\mathrm{a} = k_\mathrm{B} T$ does not when $E_\mathrm{a}$ is in kJ/mol.
+- **Which meaning a symbol has.** The shelf notation file (`notation/P.yaml` for P2) comes first: it gives the meaning of a symbol, and `quantities.yaml` gives the dimension of that meaning. The order is a meaning local to the chapter (`local: true`), then an entry of `quantities.yaml` whose home is the chapter, then a meaning of the whole shelf. The letter $k$ is a rate constant in P2 and can be something else on another shelf. A clash is a clash only inside one shelf.
+- **Symbols with an index or a mark.** A letter with a number as index, as $c_0$, is a value of the quantity of the letter. A symbol with a mark, as $\dot{n}$, $\bar{v}$, $\hat{x}$, $\tilde{\nu}$ or $v'$, takes its own entry first: give `\tilde{\nu}` the entry "wavenumber", 1/m. With no entry of its own, it takes the entry of its letter, and a dot is a time derivative. $U'(x)$ is the derivative of $U$ by $x$, so its dimension is that of $U/x$. $\mathrm{d}V$ and $\mathrm{d}\tau$ can be an element of volume, and $\mathrm{d}A$ and $\mathrm{d}S$ an element of area, whatever the letter stands for.
+- **The rate constant.** The unit of $k$ depends on the order of the reaction. Give the rate constant of each order its own symbol, as $k_1$ and $k_2$, when one chapter has two orders, with an entry for each in `quantities.yaml`.
+- **The table of the quantities.** A back matter file (`99-back/`) can hold the table of the quantities of the volume. Write the block with nothing in it:
+
+  ```markdown
+  ::: quantities
+  :::
+  ```
+
+  `chb` fills it from `quantities.yaml`, so that the table does not drift from the data. It gives one heading for each chapter ("Chapter 3: Title") and a table with the columns symbol, name, SI unit and dimension. An entry whose home is a chapter is in that chapter. An entry whose home is the volume or a prerequisite volume is in the first chapter whose formulas use it, when the symbol has only that entry there. In a chapter the entries keep the order of `quantities.yaml`. A block outside `99-back/`, with a title or attributes, or with text in it is S004. The translated file has the same block. Its names come from `i18n/<lang>/quantities.yaml`, a map from the English name to the translated name (`rate constant: hằng số tốc độ`), else from the glossary, for the whole name or for each part between semicolons, else they stay in English in italics.
+- **The symbols follow the IUPAC Green Book** (D6), which agrees with ISO 80000. $c_\mathrm{A}$ or $[\mathrm{A}]$ is a concentration, $n$ an amount of substance, $\xi$ the extent of a reaction, $E_\mathrm{a}$ an activation energy, $\Delta_\mathrm{r}H^\circ$ a standard enthalpy of reaction and $K$ an equilibrium constant. The logarithm of a quantity with a unit takes the number in it: $\ln(k/\mathrm{s}^{-1})$.
+- **The codes.** U001: an entry of `quantities.yaml` is not right. U002: a symbol is in neither `quantities.yaml` nor `constants.yaml` (add it, with its meaning in the notation of the shelf). U003: two sides or two terms have different dimensions. U004: the argument of a function, or an exponent, is not a pure number (the limits of an evaluation bracket, as $\left[-1/r\right]_{a}^{b}$, are not an exponent). U005: a `\qty` or a `\unit` does not parse, or has no braces. U006: an entry of `constants.yaml` is not right. U007: a `\const` names no constant, or its option is not a number of digits or `full`. U008: a number typed by hand is the value of a constant.
+- **Warnings today.** U001 to U004, U006, U008 and N001 to N003 are warnings in the `chb` of today and become faults in chb v0.2.0. U005 and U007 are faults already. Treat all of them as faults in a new chapter.
+- **An allowance.** When a check is wrong for a line, put `<!-- chb:allow U003 reason -->` on the line before it. The reason is required. It allows that code on the next line only, not in a whole block; for a display on several lines, put it before the line with the `$$`. Give more codes with commas: `<!-- chb:allow U003, U004 reason -->`. Use it, for example, for a fitted formula whose coefficients have units that the sentence states. An allowance that allows nothing is an S004 warning. `chb check --allowed` lists the allowances.
+- **A volume in natural units** has `units: natural` in `volume.yaml` and a table in its front matter to put the units back. It has no units check.
+
+## 7. Data, simulations and code
+
+- **A data set** lives in `data/<code>/<name>/` with `fetch.py`, `SHA256SUMS`, `LICENSE.md`, `CITATION.md` and `extract/` (under 2 MB). A figure or a lab names it by `<name>`. Data that a program made are marked "simulated" wherever the reader meets them (D14).
+- **A simulation** lives in `sims/<code>/<name>/` with `main.go`, a `_test.go` file and a short README. The Go module is `github.com/tamnd/chemistry3-handbook/sims`.
+- **A Go listing** names a file of `examples/` and a region: ```` ```go file=examples/P2/first-order/step.go region=step ````. `chb` checks that the listing is a copy of the region (X001).
+- **Lean appears only through `::: lean` boxes** and the appendix "How to read Lean" ([lean.md](lean.md)).
+
+## 8. Terms, concepts and the index
+
+- **`**term**` in bold marks the home of a concept.** The term must match a concept in `concepts/<shelf>.yaml` whose home is this section. A concept without its bold term at the home is a fault.
+- **Each bold term goes to the index and the glossary of the volume.**
+- **Other index entries use a span:** `[rate-determining step]{.idx}` or `[energy]{.idx sub="of activation"}`.
+- **A recall of a concept** uses `[[catalyst]]` or `[[catalyst|catalysts]]`. A forward reference is `[[transition state>]]`.
+- **A concept or theorem of a sister project** is named with its volume code, as `math3:N1` or `physics3:T1`, and linked to its home there (D5).
+
+## 9. Cross references and citations
+
+- **`@law:fas-rate-law`** prints "Law 6.1". `@eq:fas-rate-law` prints "(6.1)". `@fig:fas-half-life` prints "Figure 6.3". `@sec:order-of-a-reaction` prints "Section 6.2". Do not write the word before it: "Law @law:fas-rate-law" prints "Law" twice (R011).
+- **A section label comes from the file name.** A subsection gets one in braces: `## Reading the order from a graph {#sec:fas-order-graph}`.
+- **`[@daniels1921]`** prints "[Daniels and Johnston 1921]". `[@daniels1921, Table 2]` adds the place.
+- **Each key exists in `refs/`.** Each work in `refs/` is cited at least once, or the check warns.
+
+## 10. The link to Lean
+
+The label is the tie. In chemistry3-lean the declaration carries `@[book "der:fas-first-order"]`. In the handbook the writer writes the label and nothing else. `EDITION` pins the commit of chemistry3-lean, and `lean/book.json` is the copy of `book.json` at that commit. [lean.md](lean.md) gives the rules.
+
+## 11. Translations
+
+A translated file under `i18n/<lang>/` uses this format, with the extra front matter fields `source`, `source_hash`, `translator` and `reviewed_by`. It has the same blocks, labels, attributes, display math, references and citations as its English file, in the same order ([languages.md](languages.md)).
+
+## 12. What chemistry adds (planned for v0.2.0)
+
+`chb` does not read any form of this section today. An unknown block is S004 and an unknown command is S013. The section says what will come, so that a writer can plan a chapter. The names can still change. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
+
+| Form | What it will do | Until then |
+| --- | --- | --- |
+| `\ce{...}` | Formulas and equations with charges and states, one parser for the PDF, the EPUB, the web and the checks | `\mathrm`, as `$\mathrm{SO_4^{2-}}$` |
+| `\sub{...}` | The name or the formula of a substance, with a link to its record | The name in words |
+| Block `reaction` | An equation with a number, its conditions and its data | A display with a label |
+| Block `mechanism` | Steps with arrows, checked against the bonds that change | No mechanism with drawn arrows; name the steps in words |
+| Block `substance` | A card made from the record of a substance | A short paragraph |
+| `substances/`, `elements.yaml` | One record for each substance and each element: name, formula, structure, mass, sources | A citation for each value |
+| A check of each equation | Atoms and charge on both sides; oxidation numbers | Two people count |
+| A check of each thermodynamic value | Compares the text with the tables | A citation for each value |
+| The materials list for home labs and the restricted list | Faults on a lab with another material, and starts the safety review | The rules of [writing.md](writing.md), section 6 |
+
+An equation today is a display, with the arrow in LaTeX:
+
+```markdown
+$$ \mathrm{2\,N_2O_5 \rightarrow 4\,NO_2 + O_2} $$ {#eq:fas-n2o5}
+```
+
+When `\ce` works, one pull request for each chapter converts its formulas. So keep them simple: `\mathrm`, `_`, `^`, `+`, `\rightarrow` and `\rightleftharpoons`, and nothing else.

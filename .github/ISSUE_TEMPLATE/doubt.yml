@@ -1,0 +1,37 @@
+name: Doubt
+description: A question about the chemistry or the mathematics, such as a formula, a mechanism, an assumption, a value or a convention that differs between sources.
+title: "Doubt: <label or place>"
+labels: ["doubt"]
+body:
+  - type: markdown
+    attributes:
+      value: Open a doubt on the day you find it. A volume cannot reach its minor release with an open doubt in its chapters.
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the file and the label, as "P2, content/P2-general-chemistry-reactions-and-energy/06-how-fast/02-the-rate-law.md, law:fas-rate-law".
+    validations:
+      required: true
+  - type: textarea
+    id: doubt
+    attributes:
+      label: Doubt
+      description: What the text says, and why you think it may be wrong or unclear.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: What the sources say, with the work and the place, as "[Author 2014, Section 10.4]", and the measured values with their uncertainty.
+  - type: textarea
+    id: lean
+    attributes:
+      label: Lean
+      description: What Lean, Mathlib or Physlib says, if you checked it.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The change that you propose, if you have one.

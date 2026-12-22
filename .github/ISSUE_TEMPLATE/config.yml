@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The tools (chb, figures, templates)
+    url: https://github.com/tamnd/chemistry3-agent/issues
+    about: Report a problem in the builder or the templates in tamnd/chemistry3-agent.
+  - name: The Lean source
+    url: https://github.com/tamnd/chemistry3-lean/issues
+    about: Report a problem in a Lean declaration in tamnd/chemistry3-lean.
+  - name: The website
+    url: https://github.com/tamnd/chemistry3/issues
+    about: Report a problem in the website.

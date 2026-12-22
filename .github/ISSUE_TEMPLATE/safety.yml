@@ -1,0 +1,57 @@
+name: Safety
+description: Report a lab or an activity that can hurt someone, or a safety box that is wrong or missing.
+title: "Safety: <label or place>"
+labels: ["safety"]
+body:
+  - type: markdown
+    attributes:
+      value: If someone is hurt, get help first. This issue is for the text of the handbook. A lab with an open safety issue stays out of the next release until it is safe.
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the release or commit, and the lab, as "P2 v0.6.0, lab:fas-iodine-clock".
+    validations:
+      required: true
+  - type: textarea
+    id: hazard
+    attributes:
+      label: Hazard
+      description: What can go wrong, and how. Quote the steps of the lab and the safety box.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of hazard
+      options:
+        - Electricity or batteries
+        - Heat, fire or hot liquids
+        - Light, lasers or the Sun
+        - Sharp tools or small parts
+        - Chemicals: skin, eyes or breathing
+        - Gases or fumes, or products that must not be mixed
+        - Waste
+        - Radiation
+        - Pressure, falls or moving objects
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level of the volume
+      options:
+        - elementary
+        - middle
+        - high
+        - undergraduate
+        - graduate
+        - research
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: A safer method, the mark "with an adult", or the removal of the lab.
