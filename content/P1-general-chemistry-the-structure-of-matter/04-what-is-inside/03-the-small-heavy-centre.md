@@ -26,9 +26,9 @@ Now test the two atoms of Section 4.1. The first has its positive charge in a ba
 Alpha particles come from the left. The dots in (a) and (b) are electrons, drawn far too large and too few. The twelve paths in (c) are computed step by step, and the two brown ones turn back. One femtometre (fm) is $10^{-15}$ m.
 :::
 
-Take the ball first. With 79 charges in a ball as large as the atom, one atom turns the particle by 0.007° at the most. The particle crosses about 1,200 atoms, but their small pushes come from all sides and mostly cancel. After the whole foil it is off its path by about 0.2°. A turn of only 1° would be rarer than one in a million million, and no particle would ever come back.
+Take the ball first. With 79 charges in a ball as large as the atom, one atom turns the particle by 0.007° at the most. (Outside such a ball there is no push, because the charge of the electrons cancels that of the ball.) The particle crosses about 1,200 atoms, but their small pushes come from all sides and mostly cancel. After the whole foil it is off its path by about 0.2°. A turn of only 1° would be rarer than one in a million million, and no particle would ever come back.
 
-With the charge in a point the answer is another one. In 1911 Rutherford found a formula for it from the push between two charges, and it says that one particle in 61,600 turns by more than 90°. That is about a third of the count of 1909, which was a rough one, with 90° as an average. For a sharper test, compare the numbers at different angles, as in @fig:nuc-scatter-angles.
+With the charge in a point the answer is another one. In 1911 Rutherford found a formula for it from the push between two charges, and it says that one particle in 61,600 turns by more than 90°. That is about a third of the count of 1909, which was a rough one, with 90° as an average. So one rough count cannot test the law. The counts of 1913 can, because they compare many angles with each other, as in @fig:nuc-scatter-angles.
 
 ::: figure fig:nuc-scatter-angles {fig=p1-04-scatter-angles width=0.85}
 The part of the particles that goes to each angle, for equal small screens at equal distances (part of all particles for each unit of solid angle). Both lines are computed. The dots are the counts for gold in [@geiger1913, Table II], all multiplied by one number to bring them to the height of the line.
@@ -79,7 +79,7 @@ An atom of gold at the scale of a marble. The marble itself would be far too sma
 
 The atom is then about 180 m wide, and a football field fits in it. A book that draws the nucleus one centimetre wide would need a page as large as a park. That is why every picture of a whole atom in this book says that it is not to scale, or shows the nucleus as a dot that is far too large.
 
-The centre is also heavy. Throw a tennis ball at a football that lies on the grass, and the football rolls away. Throw it at a parked car, and the ball comes back. A particle that comes back from gold has hit something much heavier than itself. The electrons have almost no mass, so nearly all the mass of the atom is in the nucleus.
+The centre is also heavy. A football that hits a tennis ball on the grass goes on, and the tennis ball flies off. The same football comes back from a wall. A particle that comes back from gold has hit something much heavier than itself. The electrons have almost no mass, so nearly all the mass of the atom is in the nucleus.
 
 What had to go this time? The ball of spread charge, and with it the idea that an atom is filled with something. But be careful about what was measured. In 1911 Rutherford could not say if the centre is positive or negative, because a centre that pulls gives the same count at each angle [@rutherford1911, p. 688]. He also had only a rough number for the charge, about 100 for gold. And why do the electrons not fall into the centre that pulls them? His paper leaves this open, and it took a new kind of physics to answer it. Chapter 6 comes back to it.
 

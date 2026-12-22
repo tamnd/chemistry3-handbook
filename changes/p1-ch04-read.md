@@ -1,0 +1,1 @@
+- Fixed: Chapter 4 of P1 after a second reading: the middle of the atom is drawn 620 times larger (the picture said 430), a football comes back from a wall and not from a tennis ball, and the text says when the search for a unit of charge tells nothing. The problem on the energy of the alpha particles has all seven columns of the table of 1913. One sentence on $m/z$ is new.

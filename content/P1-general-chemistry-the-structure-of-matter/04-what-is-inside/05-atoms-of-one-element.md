@@ -26,6 +26,8 @@ Today the same lines are measured with many more digits, as in @fig:nuc-chlorine
 The mass spectrum of single chlorine ions, drawn from the measured masses [@ciaaw2026] and shares [@iaealivechart2026].
 :::
 
+On other mass spectra you find the letters $m/z$ under this axis: the mass number of the ion divided by the number of its charges. Our ions have one charge each, so here $m/z$ is the mass number. An ion of ³⁵Cl that has lost two electrons would stand at 17.5.
+
 So there are two kinds of chlorine atoms. Three of four have a mass near 35 u, and one of four has a mass near 37 u. They make the same green gas and the same salt, and they have the same place in the periodic table. That is where their name comes from. Frederick Soddy called such atoms **isotopes**, from the Greek words for "same place".
 
 ## What makes them different? {#sec:nuc-what-makes-them-different}
