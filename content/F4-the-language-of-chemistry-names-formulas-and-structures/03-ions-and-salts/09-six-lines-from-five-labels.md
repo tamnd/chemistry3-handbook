@@ -67,7 +67,7 @@ The share of iron on six lines of labels, with the room that the rounding leaves
 - **The word "dried".** From the share you get $n = 1.2$, and the rounding lets it run from 1.1 to 1.3. No crystal has 1.2 waters for each iron ion. A *mixture* can have it. The same rules say that dried ferrous sulfate is mostly the salt with one water, with varying amounts of a salt with four [@cfr2023, section 184.1315]. Seven parts with four waters among 93 parts with one give 1.2.
 - **Row F.** At its word, 325 mg of a dried salt with one water would hold 107 mg of iron, and the label says 65. With seven waters it fits. So the number is right for the crystals, and the word "dried" is in the wrong place, or the tablet holds about 200 mg of dried salt that *stands for* 325 mg of crystals. The label does not say which.
 
-What have you done here? You had two masses and a name, and you found a formula. In two rows you found water that the label keeps to itself, and in one a word that does not fit its number. The mass of iron is the number on which the labels A, B, C and F agree. This is why @sec:sal-tablet told you to look at the iron, and to leave the question of who needs it to a doctor or a pharmacist.
+What have you done here? You had two masses and a name, and you found a formula. In three rows you found water that the label keeps to itself, and in one a word that does not fit its number. The mass of iron is the number on which the labels A, B, C and F agree. This is why @sec:sal-tablet told you to look at the iron, and to leave the question of who needs it to a doctor or a pharmacist.
 
 ## Change one thing
 
