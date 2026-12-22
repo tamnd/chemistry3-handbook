@@ -1,5 +1,5 @@
 "theory": "lí thuyết"
 "simulation": "mô phỏng"
 "(a)~$k$ in nm$^2$/ps": "(a)~$k$ tính bằng nm$^2$/ps"
-"(b)~distance from the line, in percent": "(b)~độ lệch khỏi đường, tính bằng phần trăm"
+"(b)~distance from the line, in percent": "(b)~độ lệch khỏi đường, phần trăm"
 "Left, the logarithm of the rate constant against one over the temperature: six points of the simulation on the line of the theory. Right, how far each point is from the line in percent: all within 3 percent, with error bars of 1.8 percent.": "Bên trái là logarit của hằng số tốc độ theo một chia cho nhiệt độ: sáu điểm của mô phỏng nằm trên đường của lí thuyết. Bên phải là độ lệch của mỗi điểm khỏi đường, tính bằng phần trăm: tất cả lệch không quá 3 phần trăm, với thanh sai số 1,8 phần trăm."
