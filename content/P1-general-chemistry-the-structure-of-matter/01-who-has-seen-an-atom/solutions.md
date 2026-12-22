@@ -136,7 +136,7 @@ The lines cross near 0.6 µm. Below that the droplet moves mostly by chance. Per
 
 Read the hits at 10, 1 and 0.1 µm: about 3, 10 and 31 µm. For each factor of 10 in the width it is a factor of about 3.2, which is $\sqrt{10}$. The hits go as one over the root of the width.
 
-In a day the droplet falls $30\ \text{µm} \times 86{,}400 = 2.6$ m. The hits do not save it. They grow only with the root of the time, so in a day they give $10\ \text{µm} \times \sqrt{86{,}400} = 2.9$ mm. The friend left out the draught from doors, warm walls and people. It lifts the droplet again and again.
+In a day the droplet falls $30\ \text{µm} \times 86{,}400 = 2.6$ m. The hits do not save it. They grow only with the root of the time, so in a day they give $10\ \text{µm} \times \sqrt{86{,}400} = 2.9$ mm. The friend left out the draught from doors, warm walls and people. It lifts the droplet again and again. And in the air of a normal room so small a droplet of water dries up in much less than a second. A grain of dust does not, and that is why dust can float all day.
 :::
 
 ::: answer exr:ato-five-planes
