@@ -31,7 +31,7 @@ The sample chapter comes from P2 and not from P1, because "How Fast?" has a home
 3. **Two tracks in each phase from year 2.** One track holds shelves P, Q, A and T, with the numbers. The other holds O, I, B and M, with the molecules. They meet in O3, P5 and A2, and each week has something to draw and something to compute.
 4. **Research is written last and dated.** Each research volume closes its survey of the literature as late as possible before its release and records `state: YYYY-MM`. Its plan in the shelf file is renewed when the writing starts.
 5. **The school track runs beside.** High school comes first, because the university volumes assume it and because their first readers need a road in. S13 is the first of all, because it shares its pictures with P1. Middle and elementary school come later: they need the most design work, with pictures and an activity on every spread, and they gain from what the earlier volumes taught us. The olympiad volumes S24 and S25 come last, because they draw on the whole shelf.
-6. **Translation is not a phase.** The Vietnamese text of a chapter is part of the same pull request as the English text.
+6. **Translation is not a phase.** The Vietnamese text of a chapter follows its English text in a pull request of its own, before the volume is released as complete.
 7. **Shelf X is written last.** Each X volume needs the research volumes of two or more shelves.
 8. **No volume starts without a detailed plan.** O4 to O21, B11 to B27 and X1 to X9 have a line in the catalogue and no plan yet. Year 3 needs O4 and O5, so the plans of shelf O come first.
 
