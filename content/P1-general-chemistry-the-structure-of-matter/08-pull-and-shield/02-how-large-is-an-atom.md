@@ -8,7 +8,7 @@ Put one mole of sodium on the table and one mole of potassium beside it. The num
 One mole of sodium and one mole of potassium. The cubes are to one scale, and so are the atoms in the middle. The effective charges come from the rules of Slater.
 :::
 
-You can even find the room for a single atom. Divide 23.7 cm³ by the number of atoms in a mole, \const[4]{N_A}. Each sodium atom has a box of its own with a side of 340 pm. For potassium the side is 418 pm. But a box is not yet the size of the thing in it. Where does an atom end?
+You can even find the room for a single atom. Divide 23.7 cm³ by the number of atoms in a mole, \const[4]{N_A}. Each sodium atom has a box of its own with a side of 340 pm. For potassium the side is 423 pm. But a box is not yet the size of the thing in it. Where does an atom end?
 
 ## A cloud has no edge {#sec:pul-no-edge}
 
@@ -55,17 +55,17 @@ Pull and shield explain both parts.
 
 You can put numbers on this. For a cloud around the charge $Z_\mathrm{eff}$ the densest shell lies near
 $$ r \approx \qty{53}{pm} \times \frac{n^2}{Z_\mathrm{eff}}, $$ {#eq:pul-radius}
-as in the hydrogen atom, where Chapter 6 finds 53 pm. With the rules of Slater this gives 163 pm for lithium and 41 pm for fluorine. The table says 128 and 57. The estimate exaggerates, but the direction is right, and so is the size of the effect within about a third. For $n = 4$ it fails: it gives 385 pm for potassium, nearly twice too much. Use it for an order, never for a value. @fig:pul-sizes-to-scale shows the order in the whole table.
+as in the hydrogen atom, where Chapter 6 finds 53 pm. With the rules of Slater this gives 163 pm for lithium and 41 pm for fluorine. The table says 128 and 57. The estimate exaggerates, but the direction is right, and so is the size of the effect within about a third. For $n = 4$ it fails: it gives 385 pm for potassium, nearly twice too much. Use it for an order, never for a value. @fig:pul-sizes-to-scale shows the order in the main groups of the first four rows.
 
 ::: figure fig:pul-sizes-to-scale {fig=p1-08-sizes-to-scale width=1}
-The covalent radii of the main groups, in picometres, as discs to one scale.
+The covalent radii of the main groups in the first four rows, in picometres, as discs to one scale.
 :::
 
 ::: pitfall
 More electrons do not make a larger atom. Compare lithium, which has 3 electrons and 128 pm, with neon, which has 10 electrons and 58 pm. Look at the shell first and at the pull that is left second. Do not look at the number of electrons.
 :::
 
-Two warnings belong to these numbers. The rare gases hardly ever form bonds, so their covalent radii rest on little evidence, and the small rise from fluorine to neon means nothing. And look at gallium.
+Two warnings belong to these numbers. The rare gases hardly ever form bonds, so their covalent radii rest on little evidence, and the small rises from fluorine to neon and from chlorine to argon mean nothing. And look at gallium.
 
 ## A step that is missing {#sec:pul-gallium}
 
@@ -110,7 +110,7 @@ Now compare each ion with its atom, but like with like. @fig:pul-ion-against-ato
 Radii in picometres, to one scale. The dashed ring in the chlorine atom is its covalent radius, 102 pm.
 :::
 
-Sodium shrinks from 186 to 99 pm. The only electron of its third shell has gone, and the two shells that remain are held by nearly the whole nucleus. Chlorine hardly changes. The new electron finds room in a shell that was there before, and all eight push each other a little more. You may read elsewhere that chlorine doubles its size when it becomes an ion. That sentence compares 102 pm in a bond with 180 pm outside one. The change of the rule makes most of the difference.
+Sodium shrinks from 186 to 99 pm. The only electron of its third shell has gone, and the two shells that remain are held by a much larger part of the nucleus: by the rules of Slater 6.85 of 11 protons, where the lost electron had 2.20. Chlorine hardly changes. The new electron finds room in a shell that was there before, and all eight push each other a little more. You may read elsewhere that chlorine doubles its size when it becomes an ion. That sentence compares 102 pm in a bond with 180 pm outside one. The change of the rule makes most of the difference.
 
 ## Ten electrons, four nuclei {#sec:pul-same-electrons}
 

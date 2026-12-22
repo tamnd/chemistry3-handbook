@@ -8,7 +8,7 @@ You have used the number since the first page. The **ionization energy** $E_\mat
 $$ \ce{Na(g) -> Na+(g) + e-}, \qquad E_\mathrm{i} = \qty{5.139}{eV}. $$
 For a mole of atoms, multiply by Avogadro's number. One electronvolt for each atom is 96.485 kJ/mol, so sodium has 495.8 kJ/mol. The number is positive for every atom. No atom lets an electron go for nothing.
 
-@fig:pul-ionization-saw has the first twenty elements. This is the front part of the country, seen from the side.
+@fig:pul-ionization-saw has the first twenty elements. This is the back part of the country, seen from the side.
 
 ::: figure fig:pul-ionization-saw {fig=p1-08-ionization-saw width=1}
 The first ionization energies from hydrogen to calcium [@kramida2024]. In each long row the climb is broken twice.
@@ -36,7 +36,7 @@ A row farther down it happens again. From magnesium to aluminium the 3s pair sin
 
 ## Oxygen: a room with a guest {#sec:pul-oxygen}
 
-The second step needs another reason, since nitrogen and oxygen both lose an electron from 2p. Count the rooms. 2p has three, and @sec:per-one-each shows that three electrons take one each. The fourth electron of oxygen must move in with another. Two electrons in one room are close together, and their push makes it cheaper to take one of them away.
+The second step needs another reason, since nitrogen and oxygen both lose an electron from 2p. Count the rooms. 2p has three, and @sec:per-one-each shows that three electrons take one each. The fourth electron of oxygen must move in with another. Two electrons in one room are close together, and their push makes it cheaper to take one of them away. The fourth electron also has the opposite spin. So it does not get the help that @sec:per-one-each describes, where electrons with equal spins keep out of each other's way.
 
 Is this only a story told afterwards? If it is true, it says more than "oxygen is low". Fluorine and neon have pairs in 2p as well. So all three should be too low, and not oxygen by itself. @fig:pul-dip-oxygen puts it to the test. From boron to nitrogen the price climbs by 3.1 eV at each step. Draw this line on, and look where the next three fall.
 
@@ -49,7 +49,7 @@ Oxygen lies 4.0 eV below the line, fluorine 3.3 eV and neon 2.3 eV. The row has 
 ::: misconception mis:pul-half-full (A half-filled shell is specially stable)
 *"Nitrogen holds its electron so well because its 2p shell is half full, and half-full shells are stable."* About one in five of the 979 students in Singapore gave this reason for phosphorus and sulfur [@taber2007], and you may meet it in books too.
 
-Look at @fig:pul-dip-oxygen again. If nitrogen were a special case, it would stand above its neighbours on *both* sides. It does not stand above the line of boron and carbon. It lies on it. Nothing extra holds the third electron. The change comes one step later, when the fourth finds no empty room. "Half full" tells you *where* the step will be. The reason for it is the push in a shared room, and @sec:pul-oxygen has the numbers.
+Look at @fig:pul-dip-oxygen again. If nitrogen were a special case, it would stand above its neighbours on *both* sides. It hardly stands above the line on its left. Draw this line through boron and carbon, and it foretells 14.2 eV for nitrogen. The measured price is 14.5 eV, only 0.3 eV more. On the other side, oxygen lies 4.0 eV *below* its line. So the third electron gains almost nothing extra, and the fourth one loses a lot. The change comes one step later, when the fourth finds no empty room. "Half full" tells you *where* the step will be. The reason for it is the push in a shared room, and @sec:pul-oxygen has the numbers.
 :::
 
 ::: example ex:pul-dips (Two steps in one row, and two foretold)
