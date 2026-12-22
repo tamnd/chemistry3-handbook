@@ -631,14 +631,14 @@
     vi: công thức khung phân tử
   forms:
     en: [skeletal formulas]
-  home: F4/05-skeletons
+  home: F4/05-skeletons/01-from-all-atoms-to-lines
   prerequisites: [chemical-formula]
 - id: degree-of-unsaturation
   term:
     en: degree of unsaturation
   forms:
     en: [degrees of unsaturation]
-  home: F4/05-skeletons
+  home: F4/05-skeletons/05-count-before-you-draw
   prerequisites: [molecular-formula]
 - id: wedge-drawing
   term:

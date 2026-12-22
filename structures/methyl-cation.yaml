@@ -1,0 +1,17 @@
+id: methyl-cation
+name: methyl cation
+formula: CH3
+charge: 1
+smiles: "[CH3+]"
+open: [1]
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0, 0]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [0, 0, 0]
+    - [-0.008, -0.271, -1.048]
+    - [0.006, -0.772, 0.759]
+    - [0.003, 1.043, 0.289]

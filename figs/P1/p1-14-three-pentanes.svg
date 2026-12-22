@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="132.68pt" viewBox="0 0 373.62 132.68">
 <!-- figure p1-14-three-pentanes from figs/P1/p1-14-three-pentanes.py, function three_pentanes; fig:sti-three-pentanes -->
-<metadata id="m3-figure">{"name": "p1-14-three-pentanes", "source": "figs/P1/p1-14-three-pentanes.py", "function": "three_pentanes", "labels": ["fig:sti-three-pentanes"], "sha256": "5dcbc53fabd20b6cfdd8cd0b01112216243e45d975f430e0be0eb1785e363bac", "kind": "molecule-3d", "alt": "Three models of molecules with five carbon and twelve hydrogen atoms. Pentane is a long chain and boils at 36.1 degrees Celsius, 2-methylbutane has one branch and boils at 27.9, and 2,2-dimethylpropane is round like a ball and boils at 9.5."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-three-pentanes", "source": "figs/P1/p1-14-three-pentanes.py", "function": "three_pentanes", "labels": ["fig:sti-three-pentanes"], "sha256": "8ec6f614d97d76973210fa52470de508963be8817d8cd02ff3729c0678dc71ed", "kind": "molecule-3d", "alt": "Three models of molecules with five carbon and twelve hydrogen atoms. Pentane is a long chain and boils at 36.1 degrees Celsius, 2-methylbutane has one branch and boils at 27.9, and 2,2-dimethylpropane is round like a ball and boils at 9.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
