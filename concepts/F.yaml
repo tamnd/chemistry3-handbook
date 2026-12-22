@@ -124,12 +124,12 @@
     en: differential equation
   forms:
     en: [differential equations]
-  home: F1/07-rate-equations
+  home: F1/07-rate-equations/01-a-rule-for-the-slope
   prerequisites: [derivative]
 - id: consecutive-reactions
   term:
     en: consecutive reactions
-  home: F1/07-rate-equations
+  home: F1/07-rate-equations/04-two-steps-in-a-row
   prerequisites: [differential-equation, rate-constant]
 - id: scalar-product
   term:
