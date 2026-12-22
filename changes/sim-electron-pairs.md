@@ -1,0 +1,1 @@
+- Added: the simulation `electron-pairs`, points on a sphere that push each other apart, as a first guess for the shape of a molecule.
