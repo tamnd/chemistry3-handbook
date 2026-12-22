@@ -2,7 +2,7 @@
 title: The kit and the safety page
 ---
 
-Thirteen labs of this volume are for the home. Two of them need only your eyes, a cupboard and an adult. The other eleven use salt, sugar, Epsom salt, sand, ice, oil and food colour. Nothing comes from a dealer of chemicals. If a lab seems to need more, read it again: it does not.
+Fourteen labs of this volume are for the home. Two of them need only your eyes, a cupboard and an adult. The other twelve use salt, sugar, Epsom salt, sand, ice, oil and food colour. Nothing comes from a dealer of chemicals. If a lab seems to need more, read it again: it does not.
 
 ## What to buy
 
@@ -53,7 +53,7 @@ Eight rules for the table. The text gives the reason for each one. A rule with a
 
 **The sand.** It is poured slowly, close to the bowl, and nobody blows at it. Fine dust of sand is bad for the lungs.
 
-**The ice.** Ice from the freezer can stick to wet skin. Take it with a spoon or a dry cloth. Ice with salt gets much colder than ice, and it can freeze the skin. For this reason no home lab of this volume puts salt on ice.
+**The ice.** Ice from the freezer can stick to wet skin. Take it with a spoon or a dry cloth. Ice with salt gets much colder than ice, and it can freeze the skin. Only one home lab of this volume puts salt on ice, the one in Chapter 10. An adult is there the whole time, and nobody touches that ice.
 
 **The button battery.** A scale or a thermometer can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scales and the thermometer go where no small child can reach them.
 
