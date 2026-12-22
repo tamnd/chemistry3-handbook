@@ -1,0 +1,8 @@
+id: methylamine
+name: methylamine
+vi: methylamine
+formula: CH5N
+charge: 0
+smiles: "CN"
+pairs: [0, 1]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
