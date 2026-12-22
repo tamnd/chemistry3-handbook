@@ -15,7 +15,7 @@ assert 7 + 4 * -2 == -1
 def plus_seven_is_a_rule(c):
     page(c, WIDE, 1.45)
     x, y = 5.4, 1.85
-    oxo(c, x, y, "Mn", (2, 2, 2, 1), minus=(3,))
+    oxo(c, x, y, "Mn", (2, 2, 2, 1))
     brackets(c, x, y, "-")
     c.arrow((8.1, 3.12), (x + 1.8, 3.12), color=MARK, width=1.2)
     c.text((8.2, 3.12), "one charge,", pos="right", gap=0, color=MARK)

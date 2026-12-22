@@ -51,11 +51,11 @@ title: Answers
 ## First steps
 
 ::: answer exr:sal-grid
-@fig:sal-answer-grid has all 20 formulas. A bracket goes around an ion of several atoms that comes more than once.
+*Sodium*: $\ce{NaCl}$, $\ce{NaNO3}$, $\ce{Na2S}$, $\ce{Na2SO4}$, $\ce{Na3PO4}$. *Ammonium*: $\ce{NH4Cl}$, $\ce{NH4NO3}$, $\ce{(NH4)2S}$, $\ce{(NH4)2SO4}$, $\ce{(NH4)3PO4}$. *Calcium*: $\ce{CaCl2}$, $\ce{Ca(NO3)2}$, $\ce{CaS}$, $\ce{CaSO4}$, $\ce{Ca3(PO4)2}$. *Aluminium*: $\ce{AlCl3}$, $\ce{Al(NO3)3}$, $\ce{Al2S3}$, $\ce{Al2(SO4)3}$, $\ce{AlPO4}$. A bracket goes around an ion of several atoms that comes more than once.
 :::
 
 ::: solution exr:sal-grid
-For each field, find the smallest numbers with equal charges, $p\,a = q\,b$.
+For each field, find the smallest numbers with equal charges, $p\,a = q\,b$. @fig:sal-answer-grid has them all.
 
 ::: figure fig:sal-answer-grid {fig=f4-03-answer-grid-colours width=1}
 The answer to @exr:sal-grid. The words and the colours give the ratio of the positive to the negative ions. All fields in which $a$ and $b$ are equal have the ratio one to one.
@@ -157,7 +157,7 @@ Two waters in each step. At 60 °C it is $\ce{CuSO4*3H2O}$, and at 100 °C it is
 :::
 
 ::: solution exr:sal-two-steps
-One mole of the blue salt has $159.602 + 5 \times 18.015 = 249.677$ g. Of this, 14.0 percent are 35.0 g, and $35.0/18.015 = 1.94$. With the error of 0.5 percent the count lies between 1.87 and 2.01, so two waters leave. The full value for two waters is 14.43 percent, which is just inside the range.
+One mole of the blue salt has $159.602 + 5 \times 18.015 = 249.677$ g. Of this, 14.0 percent are 35.0 g, and $35.0/18.015 = 1.94$. With the error of 0.5 percent the count lies between 1.87 and 2.01, so two waters leave. The full value for two waters is 14.43 percent, which is still inside the range.
 
 The first step ends at 58 °C, and the second begins at 65 °C. So at 60 °C three waters are left: copper(II) sulfate trihydrate. After the second step one is left: at 100 °C it is $\ce{CuSO4*H2O}$, copper(II) sulfate monohydrate. The last water stays up to 150 °C, where the experiment ended. A salt does not have to lose all of its water at once, and one water is held more strongly than the other four.
 :::
@@ -189,7 +189,7 @@ About 6 kg for the mean, and between 4 and 10 kg for the ends of the range.
 ::: solution exr:sal-spinach
 For the mean, $65/1.05 = 62$ portions of 100 g, or 6.2 kg. For the ends, $65/1.62 = 40$ portions or 4.0 kg, and $65/0.63 = 103$ portions or 10 kg. With the older value it would be 2.4 kg.
 
-The older value lies above the highest of the eight newer samples. So one number for "spinach" hides a spread from plant to plant and from soil to soil, and two tables of one agency differ by more than a factor of two. We do not know the reason from the tables alone. The honest sentence is "about 1 mg, and up to 3". And a tablet is no vegetable: the 65 mg are a medicine, and too many tablets are a poison (@fig:sal-opening).
+The older value lies above the highest of the eight newer samples. So one number for "spinach" hides a spread from plant to plant and from soil to soil, and two tables of one agency differ by more than a factor of two. The tables do not give the reason. The honest sentence is "about 1 mg, and up to 3". And a tablet is no vegetable: the 65 mg are a medicine, and too many tablets are a poison (@fig:sal-opening).
 :::
 
 ::: answer exr:sal-what-the-name-says
@@ -265,5 +265,5 @@ The part of the iron that is $\ce{Fe^3+}$ is $t/y = 2(1 - y)/y$.
 2. The part is 0 for $y = 1$. This is the ideal $\ce{FeO}$. It is 1 when $2 - 2y = y$, so $y = \frac23$. Two irons for three oxygens are $\ce{Fe2O3}$, where all iron has three charges.
 3. $\ce{Fe3O4}$ has $y = \frac34$. The formula gives $2 \times \frac14 \div \frac34 = \frac23$. Two of three irons are $\ce{Fe^3+}$, as the account in @sec:sal-magnetite said.
 
-One formula covers all three oxides of @fig:sal-three-iron-oxides. The charges alone do not tell which values of $y$ a crystal can take, and for that you need the X-rays.
+One formula covers all three oxides of @fig:sal-three-iron-oxides. The charges do not tell which values of $y$ a crystal can take, and for that you need the X-rays.
 :::

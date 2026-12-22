@@ -32,6 +32,6 @@ Close the book and answer them a day from now. The section in brackets has the a
 
 1. Why does the name calcium chloride not say that there are two chlorides? (@sec:sal-count)
 2. Sulfate, sulfite, sulfide: which has no oxygen, and which has the most? (@sec:sal-ate-ite)
-3. What is the oxidation number of manganese in $\ce{KMnO4}$, and how many electrons has the atom really given away? (@sec:sal-not-a-charge)
+3. What is the oxidation number of manganese in $\ce{KMnO4}$, and how many electrons has the atom given away? (@sec:sal-not-a-charge)
 4. A blue salt loses 36 percent of its mass in the heat. What did it lose, and what must you know to find the count? (@sec:sal-count-water)
 5. Why is $\ce{N2O4}$ not written as $\ce{NO2}$, when $\ce{Mg2O2}$ is written as $\ce{MgO}$? (@sec:sal-prefixes)

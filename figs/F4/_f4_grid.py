@@ -4,8 +4,6 @@ from math import gcd
 
 from _f4_tags import COUNT, MARK, PLUS, tint
 
-from chb.figlib import elements as el
-
 ROWS = (("Na", "Na", 1, False), ("NH4", "NH_4", 1, True), ("Ca", "Ca", 2, False), ("Al", "Al", 3, False))
 COLS = (("Cl", "Cl", 1, False), ("NO3", "NO_3", 1, True), ("S", "S", 2, False), ("SO4", "SO_4", 2, True), ("PO4", "PO_4", 3, True))
 WORDS = {(1, 1): "one to one", (2, 1): "two to one", (1, 2): "one to two", (3, 1): "three to one", (1, 3): "one to three",
@@ -22,6 +20,11 @@ def counts(a, b):
     return p, q
 
 
+def head(tex, n, sign):
+    """An ion with its charge."""
+    return rf"\mathrm{{{tex}}}^{{{n if n > 1 else ''}{{{sign}}}}}"
+
+
 def part(tex, n, many):
     """An ion in the formula, with a bracket when a group comes more than once."""
     body = rf"({tex})" if many and n > 1 else tex
@@ -31,11 +34,11 @@ def part(tex, n, many):
 def grid(c, x0, top, w, h, answers=False):
     """The heads of the rows and columns and the fields. With answers each field has its formula and its ratio."""
     for j, (_, tex, b, _) in enumerate(COLS):
-        c.label((x0 + (j + 0.5) * w, top + 0.35), el.formula(COLS[j][0], -b), pos="center")
+        c.label((x0 + (j + 0.5) * w, top + 0.35), head(tex, b, "-"), pos="center")
         assert tex.replace("_", "") == COLS[j][0]
     for i, (name, tex, a, many) in enumerate(ROWS):
         y = top - (i + 1) * h
-        c.label((x0 - 0.75, y + h / 2), el.formula(name, a), pos="center")
+        c.label((x0 - 0.75, y + h / 2), head(tex, a, "+"), pos="center")
         for j, (_, other, b, group) in enumerate(COLS):
             p, q = counts(a, b)
             x = x0 + j * w

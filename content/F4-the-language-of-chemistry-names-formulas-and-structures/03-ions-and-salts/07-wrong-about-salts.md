@@ -5,7 +5,7 @@ title: Three Slips with Salts
 Five things in @fig:sal-wrong-names have the wrong name on them. We made these names up, but each mistake is one that a tired person makes. Cover the last column and find the five reasons yourself.
 
 ::: figure fig:sal-wrong-names {fig=f4-03-wrong-numeral-gallery width=1}
-Five formulas with a wrong name, the reason, and the right name. Each name tries to say how much, and each says it in the plan of another formula, or not at all.
+Five formulas with a wrong name, the reason, and the right name. Each name is meant to say how much, and each says it in the plan of another formula, or not at all.
 :::
 
 Two of the five have to do with the numeral, and so has the first of the three questions below. Write your answer to each question before you read on.
