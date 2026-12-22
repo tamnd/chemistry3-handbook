@@ -463,6 +463,28 @@
     en: [vacuum filtration]
   home: F2/07-solids-from-liquids/01-what-a-filter-stops
   prerequisites: [filtration]
+- id: solubility-curve
+  term:
+    en: solubility curve
+    vi: đường cong độ tan
+  forms:
+    en: [solubility curves]
+  home: F2/07-solids-from-liquids/02-more-than-it-can-hold
+  prerequisites: [solution]
+- id: supersaturation
+  term:
+    en: supersaturation
+    vi: sự quá bão hoà
+  home: F2/07-solids-from-liquids/02-more-than-it-can-hold
+  prerequisites: [solubility-curve]
+- id: seed-crystal
+  term:
+    en: seed crystal
+    vi: mầm tinh thể
+  forms:
+    en: [seed crystals]
+  home: F2/07-solids-from-liquids/02-more-than-it-can-hold
+  prerequisites: [supersaturation]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
