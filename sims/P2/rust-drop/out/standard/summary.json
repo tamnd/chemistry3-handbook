@@ -1,0 +1,19 @@
+{
+  "border_mm": 1.585,
+  "command": "go run ./P2/rust-drop -radius 4 -height 1.66 -shape drop -long=false -oxygen 0.28 -d 2e-09 -rate 0.00059 -salt 0.1 -film 0.01 -hours 6 -rings 80 -layers 16 -out DIR",
+  "conductivity_s_m": 1.2629,
+  "current_a_m2": 0.58749,
+  "d_m2_s": 2e-9,
+  "film": 0.01,
+  "height_mm": 1.66,
+  "hours": 6,
+  "iron_gone_inner_half_percent": 84.23,
+  "iron_gone_middle_um": 2.2287,
+  "long": false,
+  "most_rust_mm": 1.519,
+  "oxygen_mmol_l": 0.28,
+  "radius_mm": 4,
+  "rate_m_s": 0.00059,
+  "salt_mol_l": 0.1,
+  "shape": "drop"
+}
