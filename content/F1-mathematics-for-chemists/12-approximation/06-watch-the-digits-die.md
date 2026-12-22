@@ -2,7 +2,7 @@
 title: Watch the digits die
 ---
 
-**A lab on paper.** You need this page, a pencil, half an hour, and any calculator with a key for $\mathrm{e}^x$. A telephone or a spreadsheet will do as well. No person has tested the lab yet. The numbers under "Compare" come from a program that copies calculators with 10 and with 12 digits, and from a computer.
+**A lab on paper.** You need this page, a pencil, half an hour, and any calculator with a button for $\mathrm{e}^x$. A telephone or a spreadsheet will do as well. No person has tested the lab yet. The numbers under "Compare" come from a program that copies calculators with 10 and with 12 digits, and from a computer.
 
 How many digits does your calculator hold? The display shows some, and most calculators keep a few more that they do not show. You will find the number without the manual. You need a formula that kills one digit at each step, and you count how long it lives.
 
