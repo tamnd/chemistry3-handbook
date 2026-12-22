@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.31pt" height="105.28pt" viewBox="0 0 360.31 105.28">
 <!-- figure p1-12-n2-photoelectron from figs/P1/p1-12-n2-photoelectron.py, function spectrum; fig:mag-n2-photoelectron -->
-<metadata id="m3-figure">{"name": "p1-12-n2-photoelectron", "source": "figs/P1/p1-12-n2-photoelectron.py", "function": "spectrum", "labels": ["fig:mag-n2-photoelectron"], "sha256": "3f638dcf49643ad67cc714c1e37a2c8a7861cc3d0c0bcf373e233267e96ac9f8", "kind": "spectrum", "alt": "A spectrum of nitrogen against the energy that frees an electron, from 15 to 20 electronvolts. At 15.58 stands one tall line with a small one beside it, marked sigma. From 16.70 on follows a train of six lines with equal steps, marked pi. At 18.75 stands one tall line with a small one, marked sigma star of the 2s orbitals."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-n2-photoelectron", "source": "figs/P1/p1-12-n2-photoelectron.py", "function": "spectrum", "labels": ["fig:mag-n2-photoelectron"], "sha256": "edb6c4b98db8c859e691b903adbc7c29fad3e5ccf2fa7bf1d0f042b326d1cd0f", "kind": "spectrum", "alt": "A spectrum of nitrogen against the energy that frees an electron, from 15 to 20 electronvolts. At 15.58 stands one tall line with a small one beside it, marked sigma. From 16.70 on follows a train of six lines with equal steps, marked pi. At 18.75 stands one tall line with a small one, marked sigma star of the 2s orbitals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

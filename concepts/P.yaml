@@ -380,6 +380,13 @@
     en: [antibonding orbitals]
   home: P1/12-the-magnet-and-the-liquid-oxygen/02-waves-add-or-cancel
   prerequisites: [molecular-orbital]
+- id: nonbonding-orbital
+  term:
+    en: nonbonding orbital
+  forms:
+    en: [nonbonding orbitals]
+  home: P1/12-the-magnet-and-the-liquid-oxygen/05-which-model-for-which-question
+  prerequisites: [molecular-orbital]
 - id: bond-order
   term:
     en: bond order

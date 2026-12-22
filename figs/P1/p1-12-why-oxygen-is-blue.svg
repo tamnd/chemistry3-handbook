@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.71pt" height="100.56pt" viewBox="0 0 359.71 100.56">
 <!-- figure p1-12-why-oxygen-is-blue from figs/P1/p1-12-why-oxygen-is-blue.py, function blue; fig:mag-why-oxygen-is-blue -->
-<metadata id="m3-figure">{"name": "p1-12-why-oxygen-is-blue", "source": "figs/P1/p1-12-why-oxygen-is-blue.py", "function": "blue", "labels": ["fig:mag-why-oxygen-is-blue"], "sha256": "2ed3b0626e50d612b181843b026b80176896215aace492a84465b124dc4f8f36", "kind": "energy-profile", "alt": "On the left two oxygen molecules side by side, each on its lowest level with two arrows up. An orange packet of light with 1.98 electronvolts arrives. On the right both molecules are on a level 0.98 electronvolts higher, and in each of them the two arrows now point in opposite directions."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-why-oxygen-is-blue", "source": "figs/P1/p1-12-why-oxygen-is-blue.py", "function": "blue", "labels": ["fig:mag-why-oxygen-is-blue"], "sha256": "25a2e2a6defd17beff1d88d27fa3a04dd5aa97b020f72dc26a2cdd6b6ca738cc", "kind": "energy-profile", "alt": "On the left two oxygen molecules side by side, each on its lowest level with two arrows up. An orange packet of light with 1.98 electronvolts arrives. On the right both molecules are on a level 0.98 electronvolts higher, and in each of them the two arrows now point in opposite directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: grell2020
+type: article
+authors: [Gilbert Grell, Sergey I. Bokarev]
+title: "Multi-reference protocol for (auto)ionization spectra: application to molecules"
+journal: Journal of Chemical Physics
+year: 2020
+doi: 10.1063/1.5142251
+url: https://arxiv.org/abs/1912.04139
+accessed: 2026-12-23
+open: true
+note: We read the open copy on arXiv, 1912.04139. Table II lists 22.90 eV for the 2a1 electrons of methane, a measured value that the authors take from Chemical Physics 390, 25 (2011).

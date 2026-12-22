@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.9pt" height="164.8pt" viewBox="0 0 283.9 164.8">
 <!-- figure p1-12-h2-diagram from figs/P1/p1-12-h2-diagram.py, function h2_diagram; fig:mag-h2-diagram -->
-<metadata id="m3-figure">{"name": "p1-12-h2-diagram", "source": "figs/P1/p1-12-h2-diagram.py", "function": "h2_diagram", "labels": ["fig:mag-h2-diagram"], "sha256": "1d820ead0c32381349e487a7edc7745f6e3c9a3839944457e1c67972212c4e5b", "kind": "energy-profile", "alt": "A level diagram. Left and right stands the 1s level of a hydrogen atom at minus 13.60 eV with one electron. In the middle the level sigma at minus 15.43 eV holds two electrons with opposite arrows. The level sigma star is empty and lies above the atoms, farther up than sigma lies down."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-h2-diagram", "source": "figs/P1/p1-12-h2-diagram.py", "function": "h2_diagram", "labels": ["fig:mag-h2-diagram"], "sha256": "a624461fcf86241187e2e3913a72cfc2fe3e666824273c9da42b57277de7c07e", "kind": "energy-profile", "alt": "A level diagram. Left and right stands the 1s level of a hydrogen atom at minus 13.60 eV with one electron. In the middle the level sigma at minus 15.43 eV holds two electrons with opposite arrows. The level sigma star is empty and lies above the atoms, farther up than sigma lies down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

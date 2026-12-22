@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.63pt" height="190.41pt" viewBox="0 0 316.63 190.41">
 <!-- figure p1-12-sigma-pi-turn from figs/P1/p1-12-sigma-pi-turn.py, function sigma_pi_turn; fig:mag-sigma-pi-turn -->
-<metadata id="m3-figure">{"name": "p1-12-sigma-pi-turn", "source": "figs/P1/p1-12-sigma-pi-turn.py", "function": "sigma_pi_turn", "labels": ["fig:mag-sigma-pi-turn"], "sha256": "e1413491794404c3ccbb36ad8afb3996f2e17be82ab6967f1fb4670232a802ef", "kind": "orbital", "alt": "Two rows of three round pictures made of dots on a grid; a larger dot is a higher wave. The upper row is sigma: the same round patch for turns of 0, 45 and 90 degrees. The lower row is pi: a positive half and a negative half with a line of zero between them, and this line turns with the molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-sigma-pi-turn", "source": "figs/P1/p1-12-sigma-pi-turn.py", "function": "sigma_pi_turn", "labels": ["fig:mag-sigma-pi-turn"], "sha256": "693a325ea8d44cac711eaf4cd3f3ad8c9940a580305506f5d39450334423f4a1", "kind": "orbital", "alt": "Two rows of three round pictures made of dots on a grid; a larger dot is a higher wave. The upper row is sigma: the same round patch for turns of 0, 45 and 90 degrees. The lower row is pi: a positive half and a negative half with a line of zero between them, and this line turns with the molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

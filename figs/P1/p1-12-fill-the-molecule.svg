@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.49pt" height="139.62pt" viewBox="0 0 382.49 139.62">
 <!-- figure p1-12-fill-the-molecule from figs/P1/p1-12-fill-the-molecule.py, function fill_the_molecule; fig:mag-fill-the-molecule -->
-<metadata id="m3-figure">{"name": "p1-12-fill-the-molecule", "source": "figs/P1/p1-12-fill-the-molecule.py", "function": "fill_the_molecule", "labels": ["fig:mag-fill-the-molecule"], "sha256": "3aabf19681f2a781099ebef7bcc0225b7a09591c9d83adafc9ebcc042a63fb3d", "kind": "energy-profile", "alt": "Six small level diagrams for B2, C2, N2, O2, F2 and Ne2 with 2, 4, 6, 8, 10 and 12 electrons in the levels of the 2p orbitals. The orders are 1, 2, 3, 2, 1 and 0. Only B2 and O2 have two single electrons. From O2 on the sigma level lies below the pi levels."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-fill-the-molecule", "source": "figs/P1/p1-12-fill-the-molecule.py", "function": "fill_the_molecule", "labels": ["fig:mag-fill-the-molecule"], "sha256": "0b3859918e427027c571719bb07f5c428080f548ca69420034dba201e42d2af6", "kind": "energy-profile", "alt": "Six small level diagrams for B2, C2, N2, O2, F2 and Ne2 with 2, 4, 6, 8, 10 and 12 electrons in the levels of the 2p orbitals. The orders are 1, 2, 3, 2, 1 and 0. Only B2 and O2 have two single electrons. From O2 on the sigma level lies below the pi levels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

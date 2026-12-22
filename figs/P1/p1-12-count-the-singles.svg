@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.96pt" height="159.94pt" viewBox="0 0 353.96 159.94">
 <!-- figure p1-12-count-the-singles from figs/P1/p1-12-count-the-singles.py, function count_the_singles; fig:mag-count-the-singles -->
-<metadata id="m3-figure">{"name": "p1-12-count-the-singles", "source": "figs/P1/p1-12-count-the-singles.py", "function": "count_the_singles", "labels": ["fig:mag-count-the-singles"], "sha256": "3fd6cf36b3cd8daab7ecc1e88d35bf3d59ed76a3e789bc6f69a4836734cebffd", "kind": "graph", "alt": "A graph of the pull of a magnet against the number of single electrons in a molecule. Dots of the rule stand at 0, 16.1, 42.9, 80.4 for 0, 1, 2, 3 electrons. The line of the measured value for oxygen, 42.92, runs through the dot of two."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-count-the-singles", "source": "figs/P1/p1-12-count-the-singles.py", "function": "count_the_singles", "labels": ["fig:mag-count-the-singles"], "sha256": "3cbcb8362e6beb8edd45c0043694bf2309be3e6982feda3dba2a8b99d15d26b4", "kind": "graph", "alt": "A graph of the pull of a magnet against the number of single electrons in a molecule. Dots of the rule stand at 0, 16.1, 42.9, 80.4 for 0, 1, 2, 3 electrons. The line of the measured value for oxygen, 42.92, runs through the dot of two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,3 +26,19 @@ title: Solutions
 4. No bond order changes, because $\sigma$ and $\pi$ are both bonding and the count does not ask which of them is full. But $\ce{B2}$ would have both electrons as a pair in $\sigma$ and would not be magnetic. $\ce{C2}$ would have two electrons in $\sigma$ and one in each $\pi$, and it would be. The measurement says the opposite for both, and so it decides the order of the levels.
 5. The one with the train. When it leaves, the best distance changes, and the nuclei begin to swing.
 :::
+
+::: answer chk:mixing-for-directions
+1. Three sp² mixes, 120° apart. One p wave is left, across the plane.
+2. Less. A smaller angle means less s. The formula gives 22 percent.
+3. Three $\sigma$ bonds, two C-H and one C-C, and two $\pi$ bonds.
+4. $100 - 2 \times 20 = 60$ percent is left for two pairs, so 30 percent for each.
+5. The bonds are equal: their lengths and angles are the same. But they act on each other, and then the electrons no longer have one energy. Four equal bonds give one deeper level and three equal higher ones.
+:::
+
+::: answer chk:which-model-for-which-question
+1. The groups. Sulfur has three, one of them a lone pair, so the molecule is bent.
+2. Yes, this time they can. NO has 11 outer electrons, an odd number, so one is always single. The dots fail when the number is even and two electrons are single all the same.
+3. Nothing, to a first approximation. An electron in a nonbonding orbital does not count for the bond order.
+4. The filled one leans to fluorine, and the empty one to hydrogen.
+5. For example: who is bound to whom in vinegar's molecule, and how many bonds does each atom have? With orbitals you would need a computer to say the same.
+:::

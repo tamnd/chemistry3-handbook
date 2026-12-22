@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="233.12pt" viewBox="0 0 366.37 233.12">
 <!-- figure p1-12-p-end-on-and-side-on from figs/P1/p1-12-p-end-on-and-side-on.py, function p_orbitals; fig:mag-p-end-on-and-side-on -->
-<metadata id="m3-figure">{"name": "p1-12-p-end-on-and-side-on", "source": "figs/P1/p1-12-p-end-on-and-side-on.py", "function": "p_orbitals", "labels": ["fig:mag-p-end-on-and-side-on"], "sha256": "8439d48f04b8fa394bba831b43d5a445ecf12f711a37d98ce2c63935f8a2a172", "kind": "orbital", "alt": "Four clouds of dots round two nuclei, simulated. Top left, sigma: two p waves meet head on with equal signs, and a large lobe lies between the nuclei. Top right, sigma star: a free strip parts the two halves. Bottom left, pi: one lobe above the line of the nuclei and one below it with the other sign. Bottom right, pi star: four lobes, with free strips along the line and halfway between the nuclei."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-p-end-on-and-side-on", "source": "figs/P1/p1-12-p-end-on-and-side-on.py", "function": "p_orbitals", "labels": ["fig:mag-p-end-on-and-side-on"], "sha256": "d509fb2627ff86f534c846730d96613b9d8eada06e410ce06087471363969dfa", "kind": "orbital", "alt": "Four clouds of dots round two nuclei, simulated. Top left, sigma: two p waves meet head on with equal signs, and a large lobe lies between the nuclei. Top right, sigma star: a free strip parts the two halves. Bottom left, pi: one lobe above the line of the nuclei and one below it with the other sign. Bottom right, pi star: four lobes, with free strips along the line and halfway between the nuclei."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

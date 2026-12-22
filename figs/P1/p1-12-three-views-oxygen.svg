@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.43pt" height="136.34pt" viewBox="0 0 354.43 136.34">
 <!-- figure p1-12-three-views-oxygen from figs/P1/p1-12-three-views-oxygen.py, function three_views; fig:mag-three-views-oxygen -->
-<metadata id="m3-figure">{"name": "p1-12-three-views-oxygen", "source": "figs/P1/p1-12-three-views-oxygen.py", "function": "three_views", "labels": ["fig:mag-three-views-oxygen"], "sha256": "ebf6dbe19c9bd66a0ca4abbfd15756bc86d3b0087ccacb4907516e0b877ba35a", "kind": "three-views", "alt": "Three pictures. Pale blue liquid oxygen hangs between the two poles of a magnet. One molecule: four lobes of dots round two nuclei, the shape of a pi star orbital, and two arrows that point up. The symbols: the level diagram with six electrons below and two single ones above, and the bond order, six minus two over two, is two."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-three-views-oxygen", "source": "figs/P1/p1-12-three-views-oxygen.py", "function": "three_views", "labels": ["fig:mag-three-views-oxygen"], "sha256": "a37b24ccdcfa63b46c02e9708341badc237f2071044c52e226e12c04bf79d286", "kind": "three-views", "alt": "Three pictures. Pale blue liquid oxygen hangs between the two poles of a magnet. One molecule: four lobes of dots round two nuclei, the shape of a pi star orbital, and two arrows that point up. The symbols: the level diagram with six electrons below and two single ones above, and the bond order, six minus two over two, is two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
