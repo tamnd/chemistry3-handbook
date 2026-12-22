@@ -55,7 +55,7 @@ You should know who made what you read, above all in a book about safety. One au
 - The accidents are told from the reports of public offices and, in one case, from the papers of doctors. We leave out the names of the people who were hurt, and also how the dangerous thing was made.
 - A program draws each figure, and short programs checked the numbers that the text calculates.
 - The data come from papers and tables with their names. The files are in the repository of the book.
-- Each safety box, and each sentence on an emergency, was read once more by a reader who does only that.
+- Another AI agent, which does only this, read the sentences on safety and on first aid once more. No person with training in safety has read them yet.
 
 Some things are not done yet, and you should know them too:
 
