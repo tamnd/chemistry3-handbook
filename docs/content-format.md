@@ -88,11 +88,11 @@ cas: [65, 68, 69]     # sections of Chemical Abstracts, from the first universit
 units: SI             # SI, or natural with the table of section 6
 lean_lib: P2          # the lean_lib in chemistry3-lean
 chapters:
-  - 01-describing-reactions
+  - 01-what-does-an-equation-promise
   ...
 ```
 
-A graduate or research volume also has `state: YYYY-MM`, the month in which the survey of the literature closed (D20). The names of the chapters above are examples. `chb roadmap check` checks `math3`, `phys3` and `cas` in the plan. `chb check` does not read these three fields in `volume.yaml` yet, so copy them from `roadmap.yaml` with care.
+A graduate or research volume also has `state: YYYY-MM`, the month in which the survey of the literature closed (D20). `chb roadmap check` checks `math3`, `phys3` and `cas` in the plan. `chb check` does not read these three fields in `volume.yaml` yet, so copy them from `roadmap.yaml` with care.
 
 Without `description`, the English page of the volume uses the paragraph "Why read it" of the volume in `docs/plan/roadmap/`.
 
@@ -100,8 +100,8 @@ Without `description`, the English page of the volume uses the paragraph "Why re
 
 ```yaml
 title: How Fast?
-budget: 36            # pages
-concepts: [reaction-rate, rate-law, half-life, activation-energy, ...]
+budget: 52            # pages
+concepts: [rate-of-reaction, rate-law, half-life, activation-energy, ...]
 figures: [p2-06-opening, p2-06-half-life, ...]
 sims: [vitamin-c-clock]
 data: [daniels-johnston-1921]
@@ -150,7 +150,7 @@ Each `.md` file starts with a front matter block with `title`. Then CommonMark w
 ## 4. Math
 
 - **Inline math is `$...$`.** Display math is `$$...$$` on lines of its own.
-- **A numbered display has a label** after it on the same line: `$$ v = k\,c^n $$ {#eq:fas-rate-law}`.
+- **A numbered display has a label** after it on the same line: `$$ r = k\,c^n $$ {#eq:fas-rate-law}`.
 - **Allowed environments inside math:** `aligned`, `cases`, `matrix`, `pmatrix`, `bmatrix`, `vmatrix`, `array`, `gathered`, `split`.
 - **Only the commands of the math table of `chb`,** so that the PDF and the EPUB agree. The macros of the notation registry are in the table.
 - **A formula in math is upright**, as `$\mathrm{H_2O}$` or `$\mathrm{N_2O_5}$`, until `\ce{}` works (section 12). A short formula with no index, as CO or NaCl, can stand in the prose.
@@ -162,7 +162,7 @@ Blocks use fenced divs with three colons. The first word is the kind, then an op
 
 ```markdown
 ::: law law:fas-rate-law (The rate law of a first-order reaction) {evidence=lab:fas-n2o5 lean="none: an empirical law; the evidence is the data lab"}
-The rate of the reaction is proportional to the concentration $c$ of what reacts: $v = k c$. The rate constant $k$ depends on the temperature and not on $c$.
+The rate of the reaction is proportional to the concentration $c$ of what reacts: $r = k c$. The rate constant $k$ depends on the temperature and not on $c$.
 :::
 ```
 

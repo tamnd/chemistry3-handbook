@@ -1,0 +1,2 @@
+- Fixed: The plan of P names Pamela Garnett and David Treagust for the study of electrochemistry of 1992.
+- Fixed: The examples in `docs/content-format.md` agree with the plan of P2: 52 pages, the letter $r$ for the rate and the concept `rate-of-reaction`.
