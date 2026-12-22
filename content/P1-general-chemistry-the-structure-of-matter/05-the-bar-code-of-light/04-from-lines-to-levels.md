@@ -7,7 +7,7 @@ Take the packets of three lines of hydrogen, with wavelengths measured in empty 
 | wavelength, nm | $n_1$ and $n_2$ | energy of one packet, eV |
 |---|---|---|
 | 121.57 | 1 and 2 | 10.199 |
-| 656.47 | 2 and 3 | 1.889 |
+| 656.46 | 2 and 3 | 1.889 |
 | 102.57 | 1 and 3 | 12.088 |
 
 Add the first two energies. The sum is 12.088 eV, the third.

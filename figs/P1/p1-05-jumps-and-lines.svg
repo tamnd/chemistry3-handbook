@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.58pt" height="187.4pt" viewBox="0 0 372.58 187.4">
 <!-- figure p1-05-jumps-and-lines from figs/P1/p1-05-jumps-and-lines.py, function jumps_and_lines; fig:lin-jumps-and-lines -->
-<metadata id="m3-figure">{"name": "p1-05-jumps-and-lines", "source": "figs/P1/p1-05-jumps-and-lines.py", "function": "jumps_and_lines", "labels": ["fig:lin-jumps-and-lines"], "sha256": "1e404b7e4f009d1c53babb682f0236e53c462efa0f78903d72f6f7ae1f509e61", "kind": "spectrum", "alt": "Four levels of hydrogen, drawn with a gap between the first and the second. Six arrows join them: three end on level 1, two on level 2 and one on level 3. Below, a dark strip from 80 to 2500 nanometres has six lines, at 97, 103, 122, 486, 656 and 1876 nanometres, and each arrow has the number of its line."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-jumps-and-lines", "source": "figs/P1/p1-05-jumps-and-lines.py", "function": "jumps_and_lines", "labels": ["fig:lin-jumps-and-lines"], "sha256": "9255c0d00c8286fb96133d3d9b72e9a9cb9d0caee83e3fe92f55c73d7dd2d934", "kind": "spectrum", "alt": "Four levels of hydrogen, drawn with a gap between the first and the second. Six arrows join them: three end on level 1, two on level 2 and one on level 3. Below, a dark strip from 80 to 2500 nanometres has six lines, at 97, 103, 122, 486, 656 and 1876 nanometres, and each arrow has the number of its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

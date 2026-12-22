@@ -100,7 +100,7 @@ with the Boltzmann constant $k_\mathrm{B} = R/N_\mathrm{A} = \const[4]{k_B}$.
 
 A gas that would follow this law at each pressure and each temperature is an **ideal gas**. No gas does. But at room conditions the air is off by less than one part in a thousand, and carbon dioxide by about five. The law is a good servant, as long as the pressure is low and the gas is far from turning liquid.
 
-Four quantities, one equation: know three, and you have the fourth. @fig:gas-four-handles turns one handle at a time. Boyle's law is the first change, and the balloon in the freezer is the second one run backward. The last change is new. Heat a gas with the lid fixed, and the pressure must rise. This is why you do not throw a spray can into a fire.
+Four quantities, one equation: know three, and you have the fourth. @fig:gas-four-handles turns one handle at a time. Boyle's law is the first change, and the balloon in the freezer is the second one run backward. The last change is new. When a gas gets hot under a fixed lid, the pressure must rise. This is why a spray can must never go into a fire, and why nobody heats a closed vessel at home.
 
 ::: figure fig:gas-four-handles {fig=p1-13-four-handles width=1}
 One start and four changes. Under each cylinder stand the four quantities, with a colour on those that changed. In each state $pV/(nT)$ has the same value. The molecules are not to scale.

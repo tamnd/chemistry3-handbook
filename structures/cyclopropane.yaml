@@ -1,0 +1,18 @@
+id: cyclopropane
+name: cyclopropane
+vi: xiclopropan
+formula: C3H6
+smiles: C1CC1
+layout: {by: hand, xy: [[0, 0.866], [0.5, 0], [-0.5, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Kuchitsu (editor), "Structure of Free Polyatomic Molecules: Basic Data", 1998'
+  xyz:
+    - [0, 0.8666, 0]
+    - [0.7505, -0.4333, 0]
+    - [-0.7505, -0.4333, 0]
+    - [0, 1.4525, 0.9108]
+    - [0, 1.4525, -0.9108]
+    - [1.2579, -0.7262, 0.9108]
+    - [1.2579, -0.7262, -0.9108]
+    - [-1.2579, -0.7262, 0.9108]
+    - [-1.2579, -0.7262, -0.9108]

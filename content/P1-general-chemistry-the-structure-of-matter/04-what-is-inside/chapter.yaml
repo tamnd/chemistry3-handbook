@@ -8,9 +8,10 @@ figures: [p1-04-opening, p1-04-cathode-tube, p1-04-ray-bends, p1-04-charge-to-ma
   p1-04-mass-spectrometer, p1-04-chlorine-two-peaks, p1-04-three-particles, p1-04-isotope-row, p1-04-three-views-gold,
   p1-04-weighted-balance, p1-04-cl2-pattern, p1-04-pattern-builder,
   p1-04-three-drawings, p1-04-evidence-table, p1-04-summary-three-views,
-  p1-04-problem-unknown-spectrum, p1-04-problem-six-drops, p1-04-problem-draw-paths, p1-04-problem-mixed-spectrum]
+  p1-04-problem-unknown-spectrum, p1-04-problem-six-drops, p1-04-problem-draw-paths, p1-04-problem-mixed-spectrum,
+  p1-04-lab-two-rulers, p1-04-lab-second-line, p1-04-lab-number-the-steps, p1-04-lab-names-and-numbers]
 sims: [alpha-scatter, isotope-pattern]
-data: []
+data: [moseley-1914]
 sources: [atkins2016, thomson1897, rutherford1911, geiger1913, millikan1913, millikan1917, geiger1909, iaealivechart2026, cod9008463,
   moseley1913, moseley1914, ciaaw2026, nistxray2026, nobel1924, aston1922, chadwick1932, codata2022,
   harrison1996, papageorgiou2016, niaz2003, segre1959, usgsage2007, rutherford1938, thomson1906]

@@ -8,6 +8,8 @@ from _p1_05 import colour
 
 from chb.figlib import BACK, WIDE, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 FWHM = 2 * math.sqrt(2 * math.log(2))
 
 

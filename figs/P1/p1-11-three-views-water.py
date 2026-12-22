@@ -28,7 +28,7 @@ def three_views_water(see, do, symbols):
     see.polygon([(5 + x, y) for x, y in SIDE] + [(5 - x, y) for x, y in SIDE[::-1]], fill=tint(BLUE, 0.5), color="#4B8DB8", width=1.0)
     see.text((5, 1.2), "a drop on a tap", pos="center")
     for x, y, a in MOLECULES:
-        ch.molecule(do, (x, y), "H2O", r=0.75, turn=a, show="none")
+        ch.molecule(do, (x, y), "H2O", r=0.95, turn=a, show="none")
     # the symbols: the two bonds with their measured angle, an arrow beside each, and the sum
     half, top, long = math.radians(BENT / 2), (5.0, 8.0), 3.0
     for s in (-1, 1):

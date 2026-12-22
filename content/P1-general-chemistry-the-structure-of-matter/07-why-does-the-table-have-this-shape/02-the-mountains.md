@@ -53,7 +53,7 @@ The depth of the 1s electrons in eight elements, to scale. The line for hydrogen
 :::
 
 <!-- chb:allow W006 the depth of a level is an energy in eV -->
-That gives you a fingerprint. No two elements have the same depth of 1s, and neighbours differ by 10 percent or more. An instrument that sees one deep peak knows the nucleus. This is how people find out which elements sit on the surface of a steel sheet or a contact lens. They shine X-rays on it and read the depths.
+That gives you a fingerprint. No two elements have the same depth of 1s. Among these eighteen, neighbours differ by 10 percent or more. For heavier atoms it is less, 9 percent from manganese to iron [@williams2000], but the instrument still tells them apart. An instrument that sees one deep peak knows the nucleus. This is how people find out which elements sit on the surface of a steel sheet or a contact lens. They shine X-rays on it and read the depths.
 
 <!-- chb:allow W006 the depth of a level is an energy in eV -->
 Now compare the ridges with each other. @fig:per-ridges-against-z has the same numbers as a graph. Each ridge begins at a depth of a few electronvolts and sinks from there. The electrons in 3s sit 5 eV deep in sodium and 29 eV in argon. The chemistry of an atom happens at the right edge of its spectrum, at depths of a few electronvolts. A flame or a battery has no more to offer. So it is the last ridge, and at most the last two, that a chemist can touch.

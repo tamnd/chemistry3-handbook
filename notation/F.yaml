@@ -29,6 +29,12 @@ conventions:
   - "In F4 a line in a skeleton is a bond, and each corner and each free end is a carbon with its hydrogens. Benzene is drawn with alternate double lines."
   - "In F4 a full wedge comes to you, a broken wedge goes away from you, and the narrow end of each is at the centre. A wavy line means not known, or both."
   - "In F4 the systematic name is the first name, and the everyday name stands beside it at the first use."
+  - "In F3, a number after ± is one standard uncertainty, as 50.284 ± 0.007 g or 50.284(7) g. A page that uses 95 percent writes \"with 95 percent\" in words, and the caption of a figure says what its bars mean."
+  - "In F3, an error is the unknown distance of a value from the true value, with a sign. An uncertainty is the width of what is not known, with no sign."
+  - "In F3, an uncertainty has two digits when its first digit is 1 or 2, and one or two digits otherwise, and the value ends at the same decimal place. All computations keep full precision."
+  - "In F3, N counts readings, points or laboratories, and the word stands beside the number. The letter n stays the amount of substance."
+  - "In F3, the middle panel of the three views shows particles when the idea is about matter, and the crowd of readings when the idea is about scatter. The caption then says that each dot is a reading and not a particle."
+  - "A picture of chance has a fixed seed and the word \"simulated\" in its caption, and its program compares it with an exact or a printed result."
 
 symbols:
   # F1 Mathematics for Chemists
@@ -346,6 +352,12 @@ symbols:
     local: true
   - latex: \alpha
     macro: ""
+    meaning: angle through which a solution turns polarized light
+    concept: ""
+    volume: F1/04-slopes
+    local: true
+  - latex: \alpha
+    macro: ""
     meaning: angle of a cell
     concept: ""
     volume: F1/08-vectors
@@ -410,6 +422,242 @@ symbols:
     concept: ""
     volume: F1/13-when-algebra-fails
     local: true
+
+  # F3 Measurement and Statistics for Chemists
+  - latex: x
+    macro: ""
+    meaning: one reading
+    concept: ""
+    volume: F3
+    local: true
+  - latex: N
+    macro: ""
+    meaning: number of readings or points
+    concept: ""
+    volume: F3
+    local: true
+  - latex: \bar{x}
+    macro: ""
+    meaning: mean of the readings
+    concept: ""
+    volume: F3
+    local: true
+  - latex: s
+    macro: ""
+    meaning: standard deviation of the readings
+    concept: standard-deviation
+    volume: F3
+    local: true
+  - latex: u
+    macro: ""
+    meaning: standard uncertainty
+    concept: standard-uncertainty
+    volume: F3
+    local: true
+  - latex: k
+    macro: ""
+    meaning: coverage factor
+    concept: coverage-factor
+    volume: F3
+    local: true
+  - latex: U
+    macro: ""
+    meaning: expanded uncertainty
+    concept: coverage-factor
+    volume: F3
+    local: true
+  - latex: d
+    macro: ""
+    meaning: step of a scale
+    concept: resolution
+    volume: F3/01-what-is-a-measurement
+    local: true
+  - latex: d
+    macro: ""
+    meaning: step of a scale
+    concept: resolution
+    volume: F3/05-the-budget
+    local: true
+  - latex: a
+    macro: ""
+    meaning: half width of a flat distribution
+    concept: type-b-evaluation
+    volume: F3/05-the-budget
+    local: true
+  - latex: a
+    macro: ""
+    meaning: half width of a flat distribution
+    concept: type-b-evaluation
+    volume: F3/06-combining
+    local: true
+  - latex: a
+    macro: ""
+    meaning: half width of a flat distribution
+    concept: type-b-evaluation
+    volume: F3/12-atomic-weights
+    local: true
+  - latex: \nu
+    macro: ""
+    meaning: number of degrees of freedom
+    concept: ""
+    volume: F3/07-reporting
+    local: true
+  - latex: \nu
+    macro: ""
+    meaning: number of degrees of freedom
+    concept: ""
+    volume: F3/08-comparing-two-means
+    local: true
+  - latex: \nu
+    macro: ""
+    meaning: number of degrees of freedom
+    concept: ""
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: \nu
+    macro: ""
+    meaning: number of degrees of freedom
+    concept: ""
+    volume: F3/10-outliers
+    local: true
+  - latex: t_{95}
+    macro: ""
+    meaning: factor of Student for 95 percent
+    concept: coverage-factor
+    volume: F3
+    local: true
+  - latex: t
+    macro: ""
+    meaning: gap divided by its uncertainty
+    concept: t-test
+    volume: F3/08-comparing-two-means
+    local: true
+  - latex: P
+    macro: ""
+    meaning: chance of a gap this large or larger when there is no real difference
+    concept: p-value
+    volume: F3/08-comparing-two-means
+    local: true
+  - latex: y
+    macro: ""
+    meaning: one reading that depends on x
+    concept: ""
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: A
+    macro: ""
+    meaning: constant of a straight line
+    concept: ""
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: B
+    macro: ""
+    meaning: slope of a straight line
+    concept: ""
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: X
+    macro: ""
+    meaning: distance of x from its mean
+    concept: ""
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: S_{xx}
+    macro: ""
+    meaning: sum of the squared distances of x from its mean
+    concept: ""
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: d
+    macro: ""
+    meaning: residual of a point
+    concept: residual
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: r
+    macro: ""
+    meaning: square root of the coefficient of determination
+    concept: coefficient-of-determination
+    volume: F3/09-a-line-through-points
+    local: true
+  - latex: G
+    macro: ""
+    meaning: distance of the farthest reading from the mean, in standard deviations
+    concept: outlier
+    volume: F3/10-outliers
+    local: true
+  - latex: s_\mathrm{r}
+    macro: ""
+    meaning: standard deviation within one laboratory
+    concept: repeatability
+    volume: F3/11-many-laboratories
+    local: true
+  - latex: s_\mathrm{L}
+    macro: ""
+    meaning: standard deviation between laboratories
+    concept: ""
+    volume: F3/11-many-laboratories
+    local: true
+  - latex: s_\mathrm{R}
+    macro: ""
+    meaning: standard deviation of single results from different laboratories
+    concept: reproducibility
+    volume: F3/11-many-laboratories
+    local: true
+  - latex: z
+    macro: ""
+    meaning: score of a laboratory
+    concept: interlaboratory-trial
+    volume: F3/11-many-laboratories
+    local: true
+  - latex: \chi
+    macro: ""
+    meaning: root of the sum of the squared distances in units of their uncertainty
+    concept: ""
+    volume: F3/11-many-laboratories
+    local: true
+  - latex: \chi
+    macro: ""
+    meaning: root of the sum of the squared distances in units of their uncertainty
+    concept: ""
+    volume: F3/13-the-constants
+    local: true
+  - latex: R_\mathrm{B}
+    macro: ""
+    meaning: Birge ratio
+    concept: ""
+    volume: F3/11-many-laboratories
+    local: true
+  - latex: R_\mathrm{B}
+    macro: ""
+    meaning: Birge ratio
+    concept: ""
+    volume: F3/13-the-constants
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: isotope delta
+    concept: isotope-delta
+    volume: F3/12-atomic-weights
+    local: true
+  - latex: A_\mathrm{r}
+    macro: ""
+    meaning: atomic weight of an element in one sample
+    concept: ""
+    volume: F3/12-atomic-weights
+    local: true
+  - latex: A_\mathrm{r}^\circ
+    macro: ""
+    meaning: standard atomic weight
+    concept: standard-atomic-weight
+    volume: F3/12-atomic-weights
+    local: true
+  - latex: a_\mathrm{Si}
+    macro: ""
+    meaning: edge of the cell of silicon
+    concept: ""
+    volume: F3/13-the-constants
+
   # F4 The Language of Chemistry: Names, Formulas and Structures. m, M, n, N and T have the meaning of F1.
   - latex: x
     macro: ""

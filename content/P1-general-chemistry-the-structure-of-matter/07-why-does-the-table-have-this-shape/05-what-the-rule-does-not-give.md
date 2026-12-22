@@ -2,7 +2,7 @@
 title: What the Rule Does Not Give
 ---
 
-A rule that gives the whole table is a good rule. Is it always right? You can ask the atoms one by one. The lines in their light tell which arrangement has the lowest energy, and the answers are collected for the elements 1 to 108 [@kramida2024].
+A rule that gives the whole table is a good rule. Is it always right? You can ask the atoms one by one. The lines in their light tell which arrangement has the lowest energy, and the answers are collected in a list for the elements 1 to 108 [@kramida2024]. Only for the last few did nobody see such lines. People have made some atoms of them, and from element 104 on the list has the result of a calculation.
 
 Try element 24, chromium. By the rule it has 18 electrons as in argon, then two in 4s and four in 3d. The atom says something else. Its lowest state has one electron in 4s and five in 3d. The arrangement of the rule exists too, but it lies 0.96 eV higher. Copper, element 29, does the same near the end of the row. In @fig:per-chromium-copper one electron has moved from 4s to 3d, in both atoms.
 
@@ -20,10 +20,10 @@ You will read that "half-full and full subshells are stable", as if that were a 
 
 ## Where the rule fails {#sec:per-where-the-rule-fails}
 
-@fig:per-exceptions-map marks each element whose measured arrangement is not the one of the rule. There are 20 among the 108. Look where they stand.
+@fig:per-exceptions-map marks each element whose arrangement in the list is not the one of the rule. There are 20 among the 108. Look where they stand.
 
 ::: figure fig:per-exceptions-map {fig=p1-07-exceptions-map width=1}
-The 20 elements that do not follow the rule of $n + \ell$. The ground states are those of the NIST Atomic Spectra Database, which has them for the elements 1 to 108 [@kramida2024].
+The 20 elements that do not follow the rule of $n + \ell$. The ground states are those of the NIST Atomic Spectra Database, which has them for the elements 1 to 108 [@kramida2024]. For 104 to 108 they are calculated and not measured.
 :::
 
 None of them is in the s block or in the p block. All stand in the middle, where a d or an f subshell fills and has a neighbour of nearly the same energy. For the elements of the other two blocks, and these make up most of the chemistry of this volume, you can trust the rule.
@@ -70,9 +70,9 @@ You can now write the arrangement of an atom and name its valence electrons. One
 *"With one electron less, sodium has a full shell like neon, so it gives the electron away."* An atom has no wishes, and here the number speaks against it. To pull the electron off costs 5.14 eV, as @fig:per-outer-electrons shows. A sodium atom that is by itself in space keeps its electron for ever, with its last shell nearly empty. If sodium loses the electron in a reaction, then something else pays the 5.14 eV and more. @sec:bon-the-bill makes up the bill for table salt. You are in good company if you thought so. Ideas of this kind hang together and are common among students [@taber1998], and a test on the price of electrons gave future chemistry teachers the same trouble as their pupils [@tan2009].
 :::
 
-What a full shell does tell is a price. After $3\mathrm{s}^1$ the next electron of sodium sits in 2p, at 38 eV, and no reaction pays that. So sodium goes as far as $\ce{Na+}$ and stops there. The arrangement tells you where the cheap electrons end. It does not tell you that they leave.
+What a full shell does tell is a price. After $3\mathrm{s}^1$ the next electron of sodium sits in 2p. To take it out of $\ce{Na+}$ costs 47.3 eV [@kramida2024], and no reaction pays that. So sodium goes as far as $\ce{Na+}$ and stops there. The arrangement tells you where the cheap electrons end. It does not tell you that they leave.
 
-The same holds for the rest of this chapter. You have read where electrons sit from measured spectra, you have a rule that puts them there with 20 known failures, and the table came out of it. What pulls on the last electron, how strongly, and how large the atom is, are questions for Chapter 8.
+The same holds for the rest of this chapter. You have read from measured spectra where electrons sit, you have a rule that puts them there with 20 known failures, and the table came out of it. What pulls on the last electron, how strongly, and how large the atom is, are questions for Chapter 8.
 
 ::: check chk:what-the-rule-does-not-give
 1. Write the configuration of $\ce{Cu^2+}$.

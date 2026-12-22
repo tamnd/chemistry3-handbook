@@ -1,0 +1,18 @@
+{
+  "command": "go run ./P2/titrate -dilute 100 -out DIR",
+  "indicator_mL": 20.1991,
+  "indicator_pH": 8.7,
+  "start_pH": 3.9086,
+  "steps": [
+    {
+      "pH": 4.8012,
+      "protons_gone": 0.5,
+      "volume_mL": 10
+    },
+    {
+      "pH": 7.7367,
+      "protons_gone": 1,
+      "volume_mL": 20
+    }
+  ]
+}

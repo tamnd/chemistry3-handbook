@@ -5,6 +5,8 @@ from _p1_05 import CODES, NAMES, Strip
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p1-05-element-codes", size=(FULL, 3.6), kind="spectrum", aspect="auto",
         alt="Six dark strips over one scale from 380 to 780 nanometres. Hydrogen has 4 lines, helium 8, neon 16, most of "

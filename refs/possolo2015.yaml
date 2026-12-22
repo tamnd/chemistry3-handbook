@@ -1,0 +1,10 @@
+key: possolo2015
+type: report
+authors: [Antonio Possolo]
+title: Simple Guide for Evaluating and Expressing the Uncertainty of NIST Measurement Results
+publisher: National Institute of Standards and Technology
+number: Technical Note 1900
+year: 2015
+doi: 10.6028/NIST.TN.1900
+open: true
+note: A short guide and 35 worked examples from real work, many of them from chemistry. The data sets tn1900-flour, tn1900-milk and tn1900-so2 of F3 are typed from its examples E22, E31 and E18.

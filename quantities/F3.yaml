@@ -1,0 +1,256 @@
+# F3 Measurement and Statistics for Chemists (quantities/README.md)
+#
+# A reading can be a mass, a length, a volume, a density or a percentage, and its mean, its standard deviation and its uncertainty have the same dimension. So x, s, u and U have one entry for each of these dimensions, and each entry holds in all thirteen chapters. The homes of the entries differ because a symbol has only one entry in a home. The mean \bar{x} takes the entries of x. A chapter that needs a reading of another kind, as a time, adds it here.
+#
+# In Chapter 9 the letters x, y, A and B of a general line are pure numbers. An example with units gives its quantities their own letters.
+
+- symbol: x
+  name: one reading
+  dim: 1
+  unit: 1
+  home: F3/01-what-is-a-measurement
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: x
+  name: one reading
+  dim: M
+  unit: kg
+  home: F3/02-the-units-of-chemistry
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: x
+  name: one reading
+  dim: L
+  unit: m
+  home: F3/03-scatter
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: x
+  name: one reading
+  dim: L^3
+  unit: m^3
+  home: F3/04-trueness-and-precision
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: x
+  name: one reading
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/05-the-budget
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: N
+  name: number of readings or points
+  dim: 1
+  unit: 1
+  home: F3
+- symbol: s
+  name: standard deviation of the readings
+  dim: 1
+  unit: 1
+  home: F3/01-what-is-a-measurement
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: s
+  name: standard deviation of the readings
+  dim: M
+  unit: kg
+  home: F3/02-the-units-of-chemistry
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: s
+  name: standard deviation of the readings
+  dim: L
+  unit: m
+  home: F3/03-scatter
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: s
+  name: standard deviation of the readings
+  dim: L^3
+  unit: m^3
+  home: F3/04-trueness-and-precision
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: s
+  name: standard deviation of the readings
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/05-the-budget
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: u
+  name: standard uncertainty
+  dim: 1
+  unit: 1
+  home: F3/01-what-is-a-measurement
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: u
+  name: standard uncertainty
+  dim: M
+  unit: kg
+  home: F3/02-the-units-of-chemistry
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: u
+  name: standard uncertainty
+  dim: L
+  unit: m
+  home: F3/03-scatter
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: u
+  name: standard uncertainty
+  dim: L^3
+  unit: m^3
+  home: F3/04-trueness-and-precision
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: u
+  name: standard uncertainty
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/05-the-budget
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: k
+  name: coverage factor
+  dim: 1
+  unit: 1
+  home: F3
+- symbol: U
+  name: expanded uncertainty
+  dim: 1
+  unit: 1
+  home: F3/01-what-is-a-measurement
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: U
+  name: expanded uncertainty
+  dim: M
+  unit: kg
+  home: F3/02-the-units-of-chemistry
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: U
+  name: expanded uncertainty
+  dim: L
+  unit: m
+  home: F3/03-scatter
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: U
+  name: expanded uncertainty
+  dim: L^3
+  unit: m^3
+  home: F3/04-trueness-and-precision
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: U
+  name: expanded uncertainty
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/05-the-budget
+  chapters: [F3/01-what-is-a-measurement, F3/02-the-units-of-chemistry, F3/03-scatter, F3/04-trueness-and-precision, F3/05-the-budget, F3/06-combining, F3/07-reporting, F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers, F3/11-many-laboratories, F3/12-atomic-weights, F3/13-the-constants]
+- symbol: d
+  name: step of a scale
+  dim: M
+  unit: kg
+  home: F3/01-what-is-a-measurement
+  chapters: [F3/05-the-budget]
+- symbol: a
+  name: half width of a flat distribution
+  dim: 1
+  unit: 1
+  home: F3/05-the-budget
+  chapters: [F3/06-combining, F3/12-atomic-weights]
+- symbol: \nu
+  name: number of degrees of freedom
+  dim: 1
+  unit: 1
+  home: F3/07-reporting
+  chapters: [F3/08-comparing-two-means, F3/09-a-line-through-points, F3/10-outliers]
+- symbol: t_{95}
+  name: factor of Student for 95 percent
+  dim: 1
+  unit: 1
+  home: F3
+- symbol: t
+  name: gap divided by its uncertainty
+  dim: 1
+  unit: 1
+  home: F3/08-comparing-two-means
+- symbol: P
+  name: chance of a gap this large or larger when there is no real difference
+  dim: 1
+  unit: 1
+  home: F3/08-comparing-two-means
+- symbol: y
+  name: one reading that depends on x
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: A
+  name: constant of a straight line
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: B
+  name: slope of a straight line
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: X
+  name: distance of x from its mean
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: S_{xx}
+  name: sum of the squared distances of x from its mean
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: d
+  name: residual of a point
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: r
+  name: square root of the coefficient of determination
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: G
+  name: distance of the farthest reading from the mean, in standard deviations
+  dim: 1
+  unit: 1
+  home: F3/10-outliers
+- symbol: s_\mathrm{r}
+  name: standard deviation within one laboratory
+  dim: 1
+  unit: 1
+  home: F3/11-many-laboratories
+- symbol: s_\mathrm{L}
+  name: standard deviation between laboratories
+  dim: 1
+  unit: 1
+  home: F3/11-many-laboratories
+- symbol: s_\mathrm{R}
+  name: standard deviation of single results from different laboratories
+  dim: 1
+  unit: 1
+  home: F3/11-many-laboratories
+- symbol: z
+  name: score of a laboratory
+  dim: 1
+  unit: 1
+  home: F3/11-many-laboratories
+- symbol: \chi
+  name: root of the sum of the squared distances in units of their uncertainty
+  dim: 1
+  unit: 1
+  home: F3/11-many-laboratories
+  chapters: [F3/13-the-constants]
+- symbol: R_\mathrm{B}
+  name: Birge ratio
+  dim: 1
+  unit: 1
+  home: F3/11-many-laboratories
+  chapters: [F3/13-the-constants]
+- symbol: \delta
+  name: isotope delta
+  dim: 1
+  unit: 1
+  home: F3/12-atomic-weights
+- symbol: A_\mathrm{r}
+  name: atomic weight of an element in one sample
+  dim: 1
+  unit: 1
+  home: F3/12-atomic-weights
+- symbol: a_\mathrm{Si}
+  name: edge of the cell of silicon
+  dim: L
+  unit: m
+  home: F3/13-the-constants

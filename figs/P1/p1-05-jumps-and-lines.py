@@ -7,6 +7,8 @@ from _p1_05 import NIGHT, colour, level, line_h
 
 from chb.figlib import BACK, FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 JUMPS = [(n1, n2) for n1 in (1, 2, 3) for n2 in range(n1 + 1, 5)]
 assert len(JUMPS) == 6 and [round(line_h(*j)) for j in JUMPS] == [122, 103, 97, 656, 486, 1876]
 HUE = {656: colour(656), 486: colour(486)}

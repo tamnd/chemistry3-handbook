@@ -282,3 +282,18 @@
   dim: 1
   unit: 1
   home: P2/09-the-mixture-that-refuses-to-change
+- symbol: s
+  name: solubility, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/10-when-does-a-stone-dissolve
+- symbol: x
+  name: concentration of an ion that is in the water already, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/10-when-does-a-stone-dissolve
+- symbol: \Omega
+  name: saturation ratio
+  dim: 1
+  unit: 1
+  home: P2/10-when-does-a-stone-dissolve

@@ -6,13 +6,13 @@ title: Why Is Water Bent?
 Four balloons of one size, tied together at one point. A board presses them flat on a table, and they make a cross. Without the board they jump back into space. A drawing, and not a photograph.
 :::
 
-Blow up four balloons and tie them together at one point. Let go. Nobody arranges them, and still they always take the same shape: one points up, three point down and out, and no two of them lie side by side in one plane. Press them flat on a table with a board, and you can force them into a cross. Take the board away. They jump back at once, as @fig:sha-opening shows.
+An adult blows up four balloons, ties them together at one point and lets go. Nobody arranges them, and still they always take the same shape: one points up, three point down and out, and the four of them never lie in one plane. A board can press them flat on a table and force them into a cross. When the board goes away, they jump back at once, as @fig:sha-opening shows.
 
 Keep this picture, and look at two small molecules. Carbon dioxide has three atoms, O, C and O. They lie on a straight line. Water also has three atoms, H, O and H. They do not lie on a line. The two bonds of water make an angle of 104.5° [@nistgeometry2022, water], a little more than the corner of a page.
 
-Does this bend matter? It gives water a side with the two hydrogen atoms and a side without them. One side is a little positive and the other a little negative, so each molecule pulls on its neighbours. Carbon dioxide has no such sides. Its molecules hold each other weakly, and at room temperature it is a gas. A molecule of water is less than half as heavy. If it were straight, the sea would probably be a gas too.
+Does this bend matter? It gives water a side with the two hydrogen atoms and a side without them. One side is a little positive and the other a little negative, so each molecule pulls on its neighbours. Carbon dioxide has no such sides. Its molecules hold each other weakly, and at room temperature it is a gas. A molecule of water is less than half as heavy. If it were straight, its molecules would hold each other less, and the sea might be a gas too. Nobody can test this.
 
-So a good part of your world hangs on one angle. Where does it come from? You have already seen the answer. It is in the balloons.
+So a good part of your world may hang on one angle. Where does it come from? You have already seen the answer. It is in the balloons.
 
 ## Goals
 
@@ -34,4 +34,4 @@ The answers are two and none; oxygen; $3\sqrt2 = 4.2$ cm, and zero; 90°.
 
 ## Predict
 
-Hydrogen sulfide, $\ce{H2S}$, smells of rotten eggs. Sulfur stands below oxygen in the periodic table, so its Lewis structure is that of water with S in place of O. What is the angle between the two bonds: 180°, 120°, 104.5° or 92°? Write down your choice with one reason, and how sure you are in percent. You will need it in section 6.
+Hydrogen sulfide, $\ce{H2S}$, smells of rotten eggs. Sulfur stands below oxygen in the periodic table, so its Lewis structure is that of water with S in place of O. What is the angle between the two bonds: 180°, 120°, 104.5° or 92°? Write down your choice with one reason, and how sure you are in percent. You will need it in section 5.

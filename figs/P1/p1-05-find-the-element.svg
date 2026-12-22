@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.13pt" height="175.3pt" viewBox="0 0 374.13 175.3">
 <!-- figure p1-05-find-the-element from figs/P1/p1-05-find-the-element.py, function find_the_element; fig:lin-find-the-element -->
-<metadata id="m3-figure">{"name": "p1-05-find-the-element", "source": "figs/P1/p1-05-find-the-element.py", "function": "find_the_element", "labels": ["fig:lin-find-the-element"], "sha256": "bf17e437c16003d80a2fbcac5b4406dd98b2ced7948892bfc0c468a7964cfbbc", "kind": "spectrum", "alt": "Above, the spectrum of an unknown lamp with twelve lines. Below, the codes of hydrogen, neon and helium. All lines of hydrogen and all lines of helium stand under a line of the lamp. Of the sixteen lines of neon only one, near 588 nanometres, does."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-find-the-element", "source": "figs/P1/p1-05-find-the-element.py", "function": "find_the_element", "labels": ["fig:lin-find-the-element"], "sha256": "5df7b3706f0e14afb9e7948e64d68cfe42a25629c18de3af7e08e32a8c2e8dcb", "kind": "spectrum", "alt": "Above, the spectrum of an unknown lamp with twelve lines. Below, the codes of hydrogen, neon and helium. All lines of hydrogen and all lines of helium stand under a line of the lamp. Of the sixteen lines of neon only one, near 588 nanometres, does."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

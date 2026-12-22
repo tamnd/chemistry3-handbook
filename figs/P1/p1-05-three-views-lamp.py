@@ -5,6 +5,8 @@ from _p1_05 import HC, colour, level, line_h, wave
 
 from chb.figlib import FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 RED = colour(656)
 GAP = level(3) - level(2)
 assert f"{GAP:.3f}" == "1.889" and round(HC / GAP) == round(line_h(2, 3)) == 656

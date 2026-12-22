@@ -71,7 +71,7 @@
     en: derivative
   forms:
     en: [derivatives]
-  home: F1/04-slopes
+  home: F1/04-slopes/02-the-slope-at-a-point
   prerequisites: []
 - id: integral
   term:
@@ -262,6 +262,103 @@
   prerequisites: []
 
 # F3 Measurement and Statistics for Chemists
+- id: measurand
+  term:
+    en: measurand
+  forms:
+    en: [measurands]
+  home: F3/01-what-is-a-measurement
+  prerequisites: []
+- id: resolution
+  term:
+    en: resolution
+  home: F3/01-what-is-a-measurement
+  prerequisites: []
+- id: standard-uncertainty
+  term:
+    en: standard uncertainty
+  forms:
+    en: [standard uncertainties]
+  home: F3/01-what-is-a-measurement
+  prerequisites: [measurand]
+- id: measurement-error
+  term:
+    en: measurement error
+  forms:
+    en: [measurement errors]
+  home: F3/01-what-is-a-measurement
+  prerequisites: [measurand]
+- id: base-unit
+  term:
+    en: base unit
+  forms:
+    en: [base units]
+  home: F3/02-the-units-of-chemistry
+  prerequisites: []
+- id: mass-fraction
+  term:
+    en: mass fraction
+  forms:
+    en: [mass fractions]
+  home: F3/02-the-units-of-chemistry
+  prerequisites: []
+- id: histogram
+  term:
+    en: histogram
+  forms:
+    en: [histograms]
+  home: F3/03-scatter
+  prerequisites: []
+- id: standard-deviation
+  term:
+    en: standard deviation
+  forms:
+    en: [standard deviations]
+  home: F3/03-scatter
+  prerequisites: []
+- id: standard-deviation-of-the-mean
+  term:
+    en: standard deviation of the mean
+  forms:
+    en: [standard deviations of the mean]
+  home: F3/03-scatter
+  prerequisites: [standard-deviation]
+- id: normal-distribution
+  term:
+    en: normal distribution
+  forms:
+    en: [normal distributions]
+  home: F3/03-scatter
+  prerequisites: [histogram, standard-deviation]
+- id: trueness
+  term:
+    en: trueness
+  home: F3/04-trueness-and-precision
+  prerequisites: [measurement-error]
+- id: precision
+  term:
+    en: precision
+  home: F3/04-trueness-and-precision
+  prerequisites: [standard-deviation]
+- id: bias
+  term:
+    en: bias
+  forms:
+    en: [biases]
+  home: F3/04-trueness-and-precision
+  prerequisites: [trueness]
+- id: blank
+  term:
+    en: blank
+  forms:
+    en: [blanks]
+  home: F3/04-trueness-and-precision
+  prerequisites: [bias]
+- id: repeatability
+  term:
+    en: repeatability
+  home: F3/04-trueness-and-precision
+  prerequisites: [precision]
 - id: uncertainty-budget
   term:
     en: uncertainty budget
@@ -269,11 +366,138 @@
     en: [uncertainty budgets]
   home: F3/05-the-budget
   prerequisites: []
+- id: type-a-evaluation
+  term:
+    en: type A evaluation
+  forms:
+    en: [type A evaluations]
+  home: F3/05-the-budget
+  prerequisites: [standard-uncertainty, standard-deviation-of-the-mean]
+- id: type-b-evaluation
+  term:
+    en: type B evaluation
+  forms:
+    en: [type B evaluations]
+  home: F3/05-the-budget
+  prerequisites: [standard-uncertainty]
 - id: propagation-of-uncertainty
   term:
     en: propagation of uncertainty
   home: F3/06-combining
   prerequisites: [uncertainty-budget]
+- id: correlated-uncertainties
+  term:
+    en: correlated uncertainties
+  home: F3/06-combining
+  prerequisites: [propagation-of-uncertainty]
+- id: coverage-factor
+  term:
+    en: coverage factor
+  forms:
+    en: [coverage factors]
+  home: F3/07-reporting
+  prerequisites: [standard-uncertainty]
+- id: confidence-interval
+  term:
+    en: confidence interval
+  forms:
+    en: [confidence intervals]
+  home: F3/07-reporting
+  prerequisites: [coverage-factor]
+- id: significant-digits
+  term:
+    en: significant digits
+  forms:
+    en: [significant digit]
+  home: F3/07-reporting
+  prerequisites: []
+- id: t-test
+  term:
+    en: t-test
+  forms:
+    en: [t-tests]
+  home: F3/08-comparing-two-means
+  prerequisites: [standard-deviation-of-the-mean]
+- id: p-value
+  term:
+    en: p-value
+  forms:
+    en: [p-values]
+  home: F3/08-comparing-two-means
+  prerequisites: [t-test]
+- id: paired-comparison
+  term:
+    en: paired comparison
+  forms:
+    en: [paired comparisons]
+  home: F3/08-comparing-two-means
+  prerequisites: [t-test]
+- id: least-squares
+  term:
+    en: least squares
+  home: F3/09-a-line-through-points
+  prerequisites: []
+- id: residual
+  term:
+    en: residual
+  forms:
+    en: [residuals]
+  home: F3/09-a-line-through-points
+  prerequisites: [least-squares]
+- id: coefficient-of-determination
+  term:
+    en: coefficient of determination
+  forms:
+    en: [coefficients of determination]
+  home: F3/09-a-line-through-points
+  prerequisites: [residual]
+- id: outlier
+  term:
+    en: outlier
+  forms:
+    en: [outliers]
+  home: F3/10-outliers
+  prerequisites: [standard-deviation]
+- id: median
+  term:
+    en: median
+  forms:
+    en: [medians]
+  home: F3/10-outliers
+  prerequisites: []
+- id: median-absolute-deviation
+  term:
+    en: median absolute deviation
+  forms:
+    en: [median absolute deviations]
+  home: F3/10-outliers
+  prerequisites: [median]
+- id: reproducibility
+  term:
+    en: reproducibility
+  home: F3/11-many-laboratories
+  prerequisites: [repeatability]
+- id: interlaboratory-trial
+  term:
+    en: interlaboratory trial
+  forms:
+    en: [interlaboratory trials]
+  home: F3/11-many-laboratories
+  prerequisites: [reproducibility]
+- id: reference-material
+  term:
+    en: reference material
+  forms:
+    en: [reference materials]
+  home: F3/11-many-laboratories
+  prerequisites: [bias]
+- id: weighted-mean
+  term:
+    en: weighted mean
+  forms:
+    en: [weighted means]
+  home: F3/11-many-laboratories
+  prerequisites: [standard-uncertainty]
 - id: standard-atomic-weight
   term:
     en: standard atomic weight
@@ -281,6 +505,32 @@
     en: [standard atomic weights]
   home: F3/12-atomic-weights
   prerequisites: [isotope]
+- id: isotope-delta
+  term:
+    en: isotope delta
+  forms:
+    en: [isotope deltas]
+  home: F3/12-atomic-weights
+  prerequisites: [isotope]
+- id: isotopic-abundance
+  term:
+    en: isotopic abundance
+  forms:
+    en: [isotopic abundances]
+  home: F3/12-atomic-weights
+  prerequisites: [isotope]
+- id: defining-constant
+  term:
+    en: defining constant
+  forms:
+    en: [defining constants]
+  home: F3/13-the-constants
+  prerequisites: [base-unit]
+- id: adjustment-of-constants
+  term:
+    en: adjustment of constants
+  home: F3/13-the-constants
+  prerequisites: [weighted-mean]
 
 # F4 The Language of Chemistry: Names, Formulas and Structures
 - id: trivial-name

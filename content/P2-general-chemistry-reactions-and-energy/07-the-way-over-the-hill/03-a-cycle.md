@@ -51,7 +51,7 @@ Step 1 with its electrons. A pair of electrons of the iodide ion makes the new b
 The iodide ion has four pairs of electrons and holds them loosely, for it is a large ion. The $\ce{O-O}$ bond is the weak place of the molecule: 210 kJ/mol against 463.5 for an $\ce{O-H}$ bond of water. @fig:cat-peroxide-3d shows this bond as the spine of a bent shape, open on both sides.
 
 ::: figure fig:cat-peroxide-3d {fig=p2-07-peroxide-3d width=1 interactive=peroxide-3d}
-Hydrogen peroxide from the structure measured in the gas. The two $\ce{O-H}$ bonds stand 120° apart when you look along the $\ce{O-O}$ bond.
+Hydrogen peroxide, with the places of the atoms from spectra of the gas [@herberth2021]. The two $\ce{O-H}$ bonds stand 114° apart when you look along the $\ce{O-O}$ bond.
 :::
 
 We draw no arrows for step 2. Several ways have been proposed for how two oxygen atoms find each other there, and we have no measurement that decides between them.

@@ -7,6 +7,8 @@ from _p1_05 import CODES, NAMES, Strip
 
 from chb.figlib import FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 FLAMES = (("Li", "#E11D48"), ("Na", "#F59E0B"), ("K", "#A78BDA"), ("Cs", "#7C8FE6"))
 
 

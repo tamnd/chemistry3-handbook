@@ -1,0 +1,38 @@
+# F1, chapter 4. The volume of one mole of an ideal gas at 298.15 K against its pressure. A straight line goes through the
+# point at 1 bar and a second point, d bar further on. When d gets smaller, the line turns into the tangent at 1 bar. The
+# still picture is figs/F1/f1-04-chord-to-tangent.py.
+inputs:
+  - key: d
+    label: {en: "Step of the pressure (bar)", vi: "Bước tăng áp suất (bar)"}
+    min: 0.01
+    max: 1.0
+    step: 0.01
+    start: 1.0
+readout:
+  - key: chord
+    label: {en: "Slope of the line through two points", vi: "Hệ số góc của đường qua hai điểm"}
+    unit: "L/bar"
+    digits: 2
+  - key: tangent
+    label: {en: "Slope of the curve at 1 bar", vi: "Hệ số góc của đường cong tại 1 bar"}
+    unit: "L/bar"
+    digits: 2
+say:
+  wide:
+    en: "The second point is {d} bar further on. The slope of the line is still {off} L/bar away from the slope of the curve. Make the step smaller."
+    vi: "Điểm thứ hai cách {d} bar. Hệ số góc của đường thẳng còn lệch {off} L/bar so với đường cong. Hãy giảm bước."
+  near:
+    en: "The line nearly touches the curve. The slopes differ by {off} L/bar."
+    vi: "Đường thẳng gần như chạm đường cong. Hai hệ số góc lệch nhau {off} L/bar."
+  touch:
+    en: "With a step of 0.01 bar the two slopes differ by only {off} L/bar. The rest gets as small as you like when the step does."
+    vi: "Với bước 0.01 bar, hai hệ số góc chỉ lệch nhau {off} L/bar. Phần lệch nhỏ tùy ý khi bước đủ nhỏ."
+# By hand: nRT = 8.314462618 x 298.15 / 100 = 24.78957 L bar. The slope of the line is -nRT/(1 + d), and that of the curve
+# is -nRT, in L/bar. For d = 1 the line has -24.78957/2 = -12.39479.
+checks:
+  - in: {d: 1.0}
+    out: {chord: -12.3947851480, tangent: -24.789570296, say: wide}
+  - in: {d: 0.1}
+    out: {chord: -22.5359729964, tangent: -24.789570296, say: near}
+  - in: {d: 0.01}
+    out: {chord: -24.5441290059, tangent: -24.789570296, say: touch}

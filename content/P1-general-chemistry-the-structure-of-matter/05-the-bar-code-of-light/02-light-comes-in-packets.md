@@ -2,7 +2,7 @@
 title: Light comes in packets
 ---
 
-A piece of sodium lies in a glass bulb without air. You shine a strong lamp of dark red light on it, all day, and nothing happens. Then you take a lamp so weak that you can hardly read by it, and its light is violet. At once electrons leave the metal. How can a weak lamp do what a strong one cannot?
+In a laboratory a piece of sodium lies in a glass bulb without air. A strong lamp shines dark red light on it, all day, and nothing happens. Then comes a lamp so weak that you could hardly read by it, and its light is violet. At once electrons leave the metal. How can a weak lamp do what a strong one cannot?
 
 ## The weak lamp wins {#sec:lin-weak-lamp-wins}
 
@@ -12,7 +12,7 @@ A piece of sodium lies in a glass bulb without air. You shine a strong lamp of d
 One metal and two lamps. The strong lamp brings far more energy in each second. Only the light of the weak one frees electrons. The drawing leaves out the battery that helps the electrons to the net.
 :::
 
-Suppose for a moment that light pours its energy out evenly, as rain falls on a field. Then a strong lamp should work better than a weak one. A weak lamp should work too, after some time, when an electron has collected enough. Robert Millikan worked this time out for a lamp as weak as one candle, three metres away. An electron would have to wait about four hours [@millikan1917, p. 232]. In the experiment it does not wait at all.
+Suppose for a moment that light pours its energy out evenly, as rain falls on a field. Then a strong lamp should work better than a weak one. A weak lamp should work too, after some time, when an electron has collected enough. Robert Millikan worked this time out for a lamp as weak as one candle, three metres away. An electron would have to wait at least four hours [@millikan1917, p. 232]. In the experiment it does not wait at all.
 
 ::: experiment xp:lin-photoelectric (Sodium under one colour after another)
 Millikan put cylinders of sodium, potassium and lithium into a tube without air. A knife in the tube, moved by a magnet from outside, cut a fresh face on the metal. Then light of one colour fell on it. He measured the energy of the fastest electrons with a voltage that was large enough to turn them back.
@@ -34,7 +34,7 @@ The points lie on a straight line. It says that light hands its energy over in p
 
 Albert Einstein wrote this down in 1905, before anyone had such a line. The slope is the same for every metal, since it belongs to the light. In Millikan's graph the energy rises by 0.4124 eV when the frequency rises by $10^{14}$ Hz. So the slope is $4.124\times10^{-15}$ eV for each hertz, and in joules
 $$ 4.124\times10^{-15}\ \mathrm{V\,s} \times \const[4]{e} = 6.61\times10^{-34}\ \mathrm{J\,s}. $$
-The value in use today is $\const[4]{h}$. This number is the [constant of Planck]{.idx}, $h$. His value is lower by 0.3 percent.
+The value in use today is $\const[4]{h}$. This number is the [constant of Planck]{.idx}, $h$. His slope, with the charge of the electron that we use today, gives a value that is lower by 0.3 percent. He himself printed $6.56\times10^{-34}$ J s for sodium [@millikan1917, p. 210], because his value of $e$ was a little low too.
 
 ::: law law:lin-photon (The packet of light) {evidence=xp:lin-photoelectric lean="none: an empirical law"}
 Light of the frequency $\nu$ gives and takes energy in packets of one size,
@@ -50,6 +50,8 @@ For the next photon you need not repeat this. Work out $hc$ once, and you have a
 :::
 
 Now you can read the end of the line in @fig:lin-millikan-line. The price for leaving the sodium is the packet at 4.39 × 10¹⁴ Hz, which is 683 nm and 1.82 eV. The strong lamp has 720 nm, so its packets have 1240/720 = 1.72 eV. Each is a tenth of an electronvolt too small. A hundred thousand coins of one cent do not open a machine that takes only euros.
+
+This is the price in Millikan's tube. A recent measurement on clean sodium found 2.74 eV [@haridy2026]. Foreign atoms on the face of a metal change the price, but not the slope.
 
 ## A mole of packets {#sec:lin-a-mole-of-packets}
 
@@ -75,7 +77,7 @@ Is that much? It takes 243 kJ to split a mole of chlorine molecules into atoms. 
 The size of one packet, from infrared at 1000 nm to ultraviolet at 200 nm. The dashed lines are the energies that split $\ce{Cl2}$ and $\ce{O2}$ into atoms, from the heats of formation in [@linstrom2026].
 :::
 
-The packet at 493 nm is large enough by a hair for $\ce{Cl2}$. For $\ce{O2}$ you need 240 nm, far in the ultraviolet. That is why the oxygen in a room is safe from every lamp in it.
+The packet at 493 nm is large enough by a hair for $\ce{Cl2}$. For $\ce{O2}$ you need 240 nm, far in the ultraviolet. That is why the oxygen in a room stays whole under every lamp that is made to light a room.
 
 Two warnings belong to such a comparison. A packet that is large enough may still pass through, because a molecule must first absorb it, and it does not absorb every colour. And a packet may do harm without breaking a bond. It can also start a reaction that makes a new one.
 
@@ -105,7 +107,7 @@ For this chapter one sentence is enough: *a colour is an amount of energy*. So g
 
 ::: check chk:light-comes-in-packets
 1. Which has more energy, one photon at 450 nm or one at 900 nm? How many times more?
-2. You make the violet lamp in @fig:lin-photoelectric-setup twice as strong. What changes: the number of electrons, their energy, or both?
+2. The violet lamp in @fig:lin-photoelectric-setup becomes twice as strong. What changes: the number of electrons, their energy, or both?
 3. A bond needs 350 kJ for a mole. What is the longest wavelength whose packets can break it? Can you see this light?
 4. A friend says: "Red light has little energy, so a red lamp is always weak." What is wrong?
 5. Use @fig:lin-millikan-line. How fast, in eV, are the fastest electrons when light of 10 × 10¹⁴ Hz falls on sodium?
