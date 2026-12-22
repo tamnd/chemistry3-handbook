@@ -103,6 +103,16 @@ The ions of the example, before and after. Carbonate goes to zero and stops the 
 
 Is it zero? The map gives 0.001 g of calcium carbonate for 100 g of water, and that is more than nothing. So a trace of carbonate stays in the liquid. It is far too small to change the 0.250 g, and Chapter 10 shows how to compute it.
 
+::: simulation sim:sol-mix-ions (Every split of 75 mL) {sim=mix-ions}
+The program mixes the same two solutions and always makes 75 mL. Only the split between them changes, in steps of half a millilitre. For each split it first lets all the chalk fall, as you did in the example. Then it puts back as much as the thermodynamic tables ask for [@wagman1968]. For the split of the example it gives 0.250 g of chalk, and \qty{1.5e-7}{mol/L} of carbonate stays.
+:::
+
+Which split gives the most? Look at @fig:sol-split. On the left slope calcium runs out, on the right slope carbonate does. The top, 0.375 g, is where neither is left over: 37.5 mL of each. At the top the water holds the same trace of both ions, \qty{7e-5}{mol/L}. Half a millilitre more of calcium chloride makes the carbonate 19 times less. An excess of one ion drives out the other, and Chapter 10 says why.
+
+::: figure fig:sol-split {fig=p2-02-split width=1}
+Computed, not measured. Left: the chalk that falls for each split of 75 mL. Right: the two ions that stay in the water. The program lets ions ignore each other, so the traces show a size and no more.
+:::
+
 ## What the rules leave out {#sec:sol-rules-leave-out}
 
 Put one grain of Epsom salt into a bath and one grain of washing soda after it. Rule 4 says that magnesium carbonate does not dissolve. No cloud comes. In so thin a solution the ions are below even that small limit, and all of it stays in the water. The rules are for solutions of about \qty{0.1}{mol/L}, and between "thin" and "strong" you must compute.
