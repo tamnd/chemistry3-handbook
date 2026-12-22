@@ -566,6 +566,11 @@ entries:
     home: P1
     source: choice of this project
     note: the word of the table of the quantities. The programme says nhiệt độ tuyệt đối for the same scale. No school or university textbook was opened for this term yet
+  - en: limiting reagent
+    vi: chất phản ứng hết
+    home: P1
+    source: GDPT 2018
+    note: "the word of one science textbook of grade 8; another one says chất thiếu. University textbooks also say chất giới hạn"
   # P2 General Chemistry: Reactions and Energy
   - en: solution
     vi: dung dịch
@@ -742,6 +747,31 @@ entries:
     vi: ăn mòn
     home: P2
     source: GDPT 2018
+  - en: extent of reaction
+    vi: độ tiến triển của phản ứng
+    home: P2
+    source: choice of this project
+    note: "the amount of reaction in mol, not a fraction. A search found no fixed term. Độ chuyển hoá is the conversion and hiệu suất is the yield, so neither can stand here"
+  - en: coefficient
+    vi: hệ số
+    home: P2
+    source: GDPT 2018
+    note: "the number in front of a formula in an equation"
+  - en: subscript
+    vi: chỉ số
+    home: P2
+    source: GDPT 2018
+    note: "the small number inside a formula"
+  - en: stoichiometric number
+    vi: số tỉ lượng
+    home: P2
+    source: choice of this project
+    note: "the coefficient with its sign, negative for a reactant. No textbook was opened for this term yet"
+  - en: spectator ion
+    vi: ion không tham gia phản ứng
+    home: P2
+    source: choice of this project
+    note: "says what the ion does. No textbook was opened for this term yet"
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
