@@ -83,6 +83,10 @@ $$ \beta = -\frac{K_\mathrm{a}s}{h^2}\times(-h\ln 10) = \ln 10\,\frac{K_\mathrm{
 4. *Compare with the closed bottle.* There @eq:buf-capacity gives $\ln 10\,[\ce{HCO3-}]\,s/([\ce{HCO3-}] + s)$. So the open buffer is better by the factor $([\ce{HCO3-}] + s)/s$.
 :::
 
+::: lean der:buf-open
+**A computer checked this.** Lean checked the slope of step 3 at every pH, and the factor $([\ce{HCO3-}] + s)/s$ of step 4. It took as given that the lungs keep $s$ fixed and that $\ce{OH-}$ and $\ce{H3O+}$ do not count. How well a body holds $s$ is a question for doctors, and not for Lean.
+:::
+
 With our numbers the open buffer has $\beta = 2.303 \times 24 = \qty{55}{mmol/L}$, and the closed one has \qty{2.7}{mmol/L}. The factor is $25.23/1.23 = 20.5$. There is no hill any more. The weak side of the closed buffer was the scarce acid partner, which grew by a large factor with each small portion of acid. The open door takes that weakness away (@fig:buf-lid-and-door), and what counts is the store of base.
 
 ::: figure fig:buf-lid-and-door {fig=p2-09-lid-and-door width=1}

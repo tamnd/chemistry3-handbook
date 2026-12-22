@@ -77,7 +77,7 @@ If your cross was in the middle, at 4, you are in good company. The middle of tw
 
 Suppose a pH meter is right to 0.02, and it shows 4.26. Then the pH is somewhere from 4.24 to 4.28. How well do you know the concentration?
 
-::: derivation der:lgs-small (What a step of 0.01 means)
+::: derivation der:lgs-small (What a step of 0.01 means) {lean="none: a table of powers of ten"}
 Two solutions differ by 0.01 in pH. By @eq:lgs-difference the factor between their concentrations is
 $$ 10^{0.01} = 1.0233. $$
 The larger one is 2.33 % above the smaller one. For larger steps do the same:

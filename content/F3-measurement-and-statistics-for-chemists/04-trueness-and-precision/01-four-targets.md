@@ -89,6 +89,10 @@ So the mean of $e^2$ is $b^2 + \sigma^2$, and its root is the typical error of o
 $$ \text{typical error of the mean} = \sqrt{b^2 + \frac{\sigma^2}{N}}. $$ {#eq:tru-typical-error}
 :::
 
+::: lean der:tru-two-parts
+**A computer checked this.** Lean checked @eq:tru-typical-error for any number of readings. It took a bias that is the same for each reading, and readings of which no two depend on each other. How large the bias of your method is, no proof can tell you.
+:::
+
 ::: example ex:tru-which-method (A quick method and a rough one)
 Two methods find the acid in vinegar, in g per 100 mL. Method P scatters by 0.1 and has a bias of 0.3. Method Q scatters by 0.4 and has no bias. Which one is better?
 

@@ -67,6 +67,10 @@ We did not guess a solution and test it. We started from any $c$ that obeys the 
 
 Many books find the same curve in another way. They write $\mathrm{d}c/c = -k\,\mathrm{d}t$ and integrate both sides, which gives $\ln c - \ln c_0 = -kt$. This is quick, and it needs $c$ to stay above zero.
 
+::: lean der:fas-first-order
+**A computer checked this.** If $c$ changes at the rate $-k\,c$ at each time, and $c = c_0$ at the start, then $c = c_0\,e^{-kt}$. Lean checked that this curve obeys the law, and that no other curve does. It also checked @der:fas-half-life, for $k$ above zero, and the curve of @der:fas-second-order. Lean did not check that your reaction has the order one. Only your data can say that.
+:::
+
 The equal halves are now no accident.
 
 ::: derivation der:fas-half-life (The half-life of order one)

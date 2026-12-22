@@ -91,6 +91,10 @@ $$ r = k_2\,i\,b = k_2\,K\,a^2\,b. $$ {#eq:fas-fast-equilibrium}
 With the last term, $r$ is smaller by the factor $1 + k_2 b/k_\mathrm{r}$. So if $k_2 b$ is at most one percent of $k_\mathrm{r}$, the law is right within one percent.
 :::
 
+::: lean der:fas-fast-equilibrium
+**A computer checked this.** Lean checked how good the short law is. If $k_2 b$ is at most the part $\varepsilon$ of $k_\mathrm{r}$, then the rate lies between $k_2 K a^2 b/(1 + \varepsilon)$ and $k_2 K a^2 b$. Lean took the balance of the pairs as exact, where the text says "nearly". It did not check how near that is, and it does not know whether the pairs exist.
+:::
+
 The same law, and no step with three molecules. @fig:fas-two-mechanisms-one-law has the two side by side. As long as the pairs part so fast, no measurement of concentrations and times can tell them apart, however good it is.
 
 ::: figure fig:fas-two-mechanisms-one-law {fig=p2-06-two-mechanisms-one-law width=1}

@@ -14,7 +14,7 @@ The energy of two hydrogen atoms against the distance $d$ of their nuclei, for o
 
 The curve has the shape of a valley. On its right side the land is flat. The floor of the valley is at 74 pm, and on the left a steep wall goes up. If you let the two atoms go, and something takes their energy of motion away, they come to rest near the floor. That is a molecule of hydrogen.
 
-::: model mod:bon-curve (Two atoms and one curve)
+::: model mod:bon-curve (Two atoms and one curve) {lean="none: a model of measured and computed energies"}
 The energy of two atoms that can share a pair of electrons depends only on the distance $d$ of their nuclei. Far apart it is zero. It falls when the atoms come together, has one lowest point, and rises steeply when they come too close. The slope is the force: where the curve goes up to the right, the atoms pull on each other, and where it goes down to the right, they push.
 :::
 
@@ -43,13 +43,13 @@ The two electrons do not belong to one atom or the other any more. Each of them 
 <!-- chb:allow W006 the depth of a valley is a number in kJ/mol -->
 You can forget most of the curve and keep two numbers. One says where the valley is, and the other how deep it is.
 
-::: definition def:bon-bond-length (Bond length)
+::: definition def:bon-bond-length (Bond length) {lean="none: a definition, with nothing to prove"}
 The **bond length** $d$ is the distance between two bonded nuclei at the lowest point of their curve.
 :::
 
 For $\ce{H2}$ it is \qty{74.1}{pm} [@linstrom2026]. Where does such a number come from, if nobody can hold a ruler to a molecule? The molecule turns, and it can turn only at certain speeds. The light that a molecule takes up or gives off gives these speeds away. They depend on the masses of the two atoms and on $d$, so $d$ comes out to four digits or more.
 
-::: definition def:bon-bond-energy (Bond energy)
+::: definition def:bon-bond-energy (Bond energy) {lean="none: a definition, with nothing to prove"}
 The **bond energy** $D$ is the energy that you must put in to break the bond in one mole of molecules, when the molecules and the pieces are gases at 25 °C and 1 bar. It is always positive.
 :::
 

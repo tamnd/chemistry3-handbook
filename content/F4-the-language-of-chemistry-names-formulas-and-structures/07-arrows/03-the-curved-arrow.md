@@ -16,7 +16,7 @@ Now look at the hydrogen atom on oxygen. All that it has is the line to oxygen, 
 
 ## One arrow, one pair {#sec:arr-rule}
 
-::: law law:arr-pair-moves
+::: law law:arr-pair-moves {lean="none: a rule for drawing"}
 **A curved arrow moves one pair of electrons.** The tail stands where the pair is now, at a lone pair or at a line. The head stands where the pair will be afterwards: at an atom that keeps it, or at an atom to which it makes a bond.
 :::
 

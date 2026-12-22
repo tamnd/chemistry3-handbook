@@ -42,6 +42,10 @@ $$ 2[\ce{Ca^2+}] + h = [\ce{HCO3-}] + 2[\ce{CO3^2-}] + [\ce{OH-}]. $$ {#eq:sto-b
 Put the first five into the sixth. When $h$ grows, the left side grows and the right side falls. So the two are equal for one value of $h$ and no other.
 :::
 
+::: lean der:sto-calcite-co2
+**A computer checked this.** Lean took the six facts, with any constants above zero and any pressure above zero, and checked that exactly one $h$ above zero fits all of them. So the gas decides the pH, and with it how much stone dissolves. Lean did not check that a drop in a cave has the time to reach this point.
+:::
+
 The factors 2 in the last line are the charges. A calcium ion counts twice, because it carries two. Chapter 2 has checked the water of a river in the same way.
 
 ::: example ex:sto-cave (The water under the soil)

@@ -12,7 +12,7 @@ The apple and the cup are there once in each row. The coin is there two times ab
 
 Each display has the coin in it. Add two displays, and you have two coins. The display of both together has only one. What is left over is the coin.
 
-::: derivation der:tru-hidden-offset (Two weighings and their sum)
+::: derivation der:tru-hidden-offset (Two weighings and their sum) {lean="none: a sum and a difference of three displays"}
 The scale adds the same unknown mass $z$ to each display. The apple has the mass $m_1$ and the cup $m_2$.
 
 1. The apple shows $R_1 = m_1 + z$, and the cup shows $R_2 = m_2 + z$.

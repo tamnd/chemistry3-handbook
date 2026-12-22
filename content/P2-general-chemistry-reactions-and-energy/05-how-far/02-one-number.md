@@ -87,7 +87,7 @@ One tube at 25 °C and three ways to write its equation. The scale goes in facto
 
 You can put any mixture into the formula, also one that has not settled. Then the result is not $K$, and we give it another name.
 
-::: definition def:far-quotient (Reaction quotient)
+::: definition def:far-quotient (Reaction quotient) {lean="none: a definition, with nothing to prove"}
 The [reaction quotient]{.idx} $Q_\mathrm{r}$ is computed like $K$, with the concentrations or pressures that the mixture has now.
 :::
 

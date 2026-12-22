@@ -40,7 +40,7 @@ At the start of this chapter somebody wanted to multiply. Heat capacity times th
 
 There is. Think of the area under the curve as water in a narrow tank. Let it settle. The hills sink, the valleys fill, and the surface comes to rest at one height. The width is the same and the area is the same. This height is the mean.
 
-::: definition def:are-mean (The mean of a curve)
+::: definition def:are-mean (The mean of a curve) {lean="none: a definition, with nothing to prove"}
 The mean of a quantity $f$ from $a$ to $b$ is the height of the rectangle that is as wide as the way from $a$ to $b$ and has the same area as the curve:
 $$ \bar f = \frac{1}{b - a}\int_a^b f\,\mathrm{d}x. $$ {#eq:are-mean}
 :::
@@ -73,7 +73,7 @@ Twenty lives as bars, the longest at the bottom. The bars are drawn as the decay
 
 So the sum of all lives is the area under the curve $N = N_0\,\mathrm{e}^{-kt}$. By @eq:are-endless it is $N_0/k$, and for each nucleus this is $1/k$.
 
-::: definition def:are-mean-life (Mean life)
+::: definition def:are-mean-life (Mean life) {lean="none: a definition, with nothing to prove"}
 The **mean life** $\tau$ of something that decays with the rate constant $k$ is the mean of the times that its members last:
 $$ \tau = \frac{1}{k}. $$ {#eq:are-mean-life}
 :::
@@ -102,6 +102,10 @@ $$ \frac{\mathrm{d}}{\mathrm{d}t}\bigl(-t\,\mathrm{e}^{-kt}\bigr) = -\mathrm{e}^
 4. The last term is what we want. Solve for it. It is $\mathrm{e}^{-kt}$ plus the slope of $-t\,\mathrm{e}^{-kt}$.
 5. Take the area of both parts from 0 to $\infty$. The area under a slope is the difference of the two ends, by @eq:are-ends. At the start $t\,\mathrm{e}^{-kt}$ is zero because $t$ is zero. Far out it goes to zero as well, because the exponential falls faster than $t$ grows. So this part gives nothing.
 6. The other part is @eq:are-endless, and $\tau = 1/k$.
+:::
+
+::: lean der:are-mean-life
+**A computer checked this.** Lean checked that the integral of step 2 is exactly $1/k$, for each $k$ above zero. That the part $k\,\mathrm{e}^{-kt}\,\mathrm{d}t$ of the members goes in each step went in as it is. For nuclei this is the rate law, and the counts of real samples have to support it.
 :::
 
 Step 5 is the trick. @fig:are-there-and-back shows it for $t\,\mathrm{e}^{-kt}$: what the curve climbs, it falls again, so its slope has as much area above the axis as below.

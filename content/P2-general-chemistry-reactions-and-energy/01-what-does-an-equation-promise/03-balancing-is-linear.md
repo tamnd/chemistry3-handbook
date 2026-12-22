@@ -57,6 +57,10 @@ $$ (\nu_1, \nu_2, \nu_3, \nu_4) = t\,(-1, -3, 2, 3). $$
 
 Equations of this kind, where the unknowns are only multiplied by numbers and added, are called linear. All their solutions together are the [kernel]{.idx} of the table $A$.
 
+::: lean der:eqp-kernel
+**A computer checked this.** Lean is a program that checks a proof, step by step. It checked two things here. Four whole numbers balance the ethanol flame exactly when they are a whole multiple of $(-1, -3, 2, 3)$. And for any set of substances, an equation keeps its atoms and its charge exactly when its numbers solve $A\nu = 0$. The table $A$ goes in as it is. Lean did not check that ethanol burns to carbon dioxide and water, and not to soot.
+:::
+
 ## A line in space {#sec:eqp-kernel-line}
 
 You can see the kernel. Let water always take all the hydrogen, so that $d = 3a$. Three numbers are left, and three numbers are a point in space: so many steps along the ethanol axis, so many along the oxygen axis, and so many up for the $\ce{CO2}$. Each equation that somebody could write down is now a point. @fig:eqp-kernel-line shows some of them. Which are balanced?

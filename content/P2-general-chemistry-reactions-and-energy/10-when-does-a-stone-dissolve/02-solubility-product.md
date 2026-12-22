@@ -59,7 +59,7 @@ One point of the curve is special. If the ions come from the stone and from nowh
 
 How much of a salt dissolves in pure water? Call it the [solubility]{.idx} $s$, in moles of the salt for each litre. Count the ions that come out, put them into the law, and solve.
 
-::: derivation der:sto-solubility (The solubility in pure water)
+::: derivation der:sto-solubility (The solubility in pure water) {lean="none: one square root and one cube root"}
 *One to one.* From $s$ moles of $\ce{AgCl}$ come $s$ moles of $\ce{Ag+}$ and $s$ moles of $\ce{Cl-}$. So $K_\mathrm{sp} = s \times s$, and
 $$ s = \sqrt{K_\mathrm{sp}}. $$ {#eq:sto-s11}
 *One to two.* From $s$ moles of $\ce{CaF2}$ come $s$ moles of $\ce{Ca^2+}$ and $2s$ moles of $\ce{F-}$. The law has the fluoride squared, so $K_\mathrm{sp} = s\,(2s)^2 = 4s^3$, and

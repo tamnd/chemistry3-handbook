@@ -85,6 +85,10 @@ The level $n$ has the values $\ell = 0$ to $n - 1$, and each gives $2\ell + 1$ o
 $$ 1 + 3 + 5 + \dots + (2n - 1) = n^2. $$ {#eq:orb-count}
 :::
 
+::: lean der:orb-count
+**A computer checked this.** Lean took each whole number $\ell$ from 0 to $n - 1$, with each whole number $m_\ell$ from $-\ell$ to $\ell$, and counted the pairs. There are $n^2$ of them, for each $n$. That such a pair names one orbital went in as it is. It comes from the equation of Schrödinger, and Lean did not solve this equation.
+:::
+
 ::: figure fig:orb-odd-numbers-square {fig=p1-06-odd-numbers-square width=0.68}
 One dot for each orbital. Each angle of dots makes the next square.
 :::

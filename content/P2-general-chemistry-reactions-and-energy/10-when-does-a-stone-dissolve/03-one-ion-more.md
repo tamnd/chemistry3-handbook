@@ -26,6 +26,10 @@ $$ s \approx \frac{K_\mathrm{sp}}{x}. $$ {#eq:sto-excess}
 This short formula is a little too large always, because it leaves $s$ out of the bracket.
 :::
 
+::: lean der:sto-common-ion
+**A computer checked this.** Lean checked that the equation has one positive solution, the one that you see here. It also checked that more of the ion $x$ always means less of the salt, and that $K_\mathrm{sp}/x$ is always too large. It took as given that nothing else takes the ions away. The rest of this section shows where that goes wrong.
+:::
+
 ::: example ex:sto-agcl-salt (Silver chloride in salt water)
 Take $x = 1.0 \times 10^{-4}$, about 6 mg of table salt in a litre. Then
 $$ s = \frac{1.8 \times 10^{-10}}{1.0 \times 10^{-4}} = 1.8 \times 10^{-6}. $$

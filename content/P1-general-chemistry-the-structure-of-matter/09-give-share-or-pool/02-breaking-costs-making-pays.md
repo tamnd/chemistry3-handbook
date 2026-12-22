@@ -33,7 +33,7 @@ The account of one mole of methane in a flame. Up on the left: what the old bond
 
 The difference is $3462.4 - 2660.1 = 802.3$ kJ for each mole of methane. This is the heat of the flame. It is the small rest of two large numbers, and it is there because the bonds in $\ce{CO2}$ and $\ce{H2O}$ are stronger than the bonds in $\ce{CH4}$ and $\ce{O2}$.
 
-::: model mod:bon-ledger (The account of the bonds)
+::: model mod:bon-ledger (The account of the bonds) {lean="none: a rule of bookkeeping with measured energies"}
 Breaking a bond always costs energy. Making a bond always pays. A reaction between gases gives heat when the new bonds pay more than the old bonds cost:
 $$ \text{heat that comes out} = \text{sum of } D \text{ of the new bonds} - \text{sum of } D \text{ of the old bonds}. $$
 :::

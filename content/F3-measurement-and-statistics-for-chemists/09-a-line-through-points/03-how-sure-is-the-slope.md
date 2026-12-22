@@ -38,6 +38,10 @@ So
 $$ u_B = \frac{u}{\sqrt{S_{xx}}}. $$ {#eq:fit-slope-error}
 In words: the scatter of a point, divided by the width over which the points are spread. Volume P2 used this formula for the order of a reaction (@eq:fas-slope-error). To make $u_B$ smaller you can read better, take more points, or put them farther apart. The last way is often the cheapest.
 
+::: lean der:fit-slope-error
+**A computer checked this.** Lean checked @eq:fit-slope-error for any number of points whose $x_i$ are not all equal, and it checked @eq:fit-constant-error, further on, for the constant. Three things went in as they are: the $x_i$ have no error, each $y_i$ has the same uncertainty $u$, and no two errors depend on each other. The form of the scatter does not matter. Lean cannot see whether your points keep to this.
+:::
+
 ## The scatter from the residuals {#sec:fit-n-minus-two}
 
 And $u$, the scatter of a single point? If you have repeated the readings at one $x$, you know it from there. If not, the residuals give it. They show how far the points lie from the line:

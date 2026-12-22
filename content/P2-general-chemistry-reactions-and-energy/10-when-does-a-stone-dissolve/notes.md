@@ -24,7 +24,7 @@ A patient who drinks barium sulfate before an X-ray trusts a solubility product 
 
 For a second voice, take *Chemical Principles* by Atkins, Jones and Laverman [@atkins2016], and look for the solubility product in the index. This chapter takes no number from it. If you want to compute real water, the report of John Hem explains what each number of a water analysis means [@hem1985]. The manual of the program shows worked cases, our cave drop among them [@parkhurst2013]. Both reports are free.
 
-No statement of this chapter has a formal proof in Lean yet.
+Two derivations of this chapter have a formal proof in Lean, @der:sto-common-ion and @der:sto-calcite-co2. The boxes beside them say what went in.
 
 ## Talk about it
 

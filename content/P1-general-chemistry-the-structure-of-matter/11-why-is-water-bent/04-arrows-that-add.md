@@ -53,7 +53,7 @@ One molecule $\ce{AX2}$ with three bends. Each bond has an arrow of 1.51 D. Belo
 
 You can also go backwards, from the measured sum to the arrow of one bond.
 
-::: derivation der:sha-water-bond (The arrow of one O-H bond)
+::: derivation der:sha-water-bond (The arrow of one O-H bond) {lean="none: one cosine and one division, with measured numbers"}
 The measured dipole moment of water is 1.85 D [@nelson1967], and the angle between the bonds is 104.48°.
 
 1. *The middle.* The two bonds are alike, so their arrows have the same length $\mu_1$. The sum lies on the line that cuts the angle in half. Each bond makes $104.48°/2 = 52.24°$ with this line.

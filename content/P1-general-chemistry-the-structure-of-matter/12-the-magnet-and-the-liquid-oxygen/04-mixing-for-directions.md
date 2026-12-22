@@ -90,6 +90,10 @@ $$ (\alpha - \beta - E)\,c_i = -\beta s. $$
 There are two ways out. Either all four amounts are equal. Then $s = 4c_1$, and $E = \alpha + 3\beta$. That is one orbital. Or $s = 0$, and then $E = \alpha - \beta$. The amounts must only add up to zero, as in $(1, 1, -1, -1)$, $(1, -1, 1, -1)$ and $(1, -1, -1, 1)$. These are three orbitals with the same energy.
 :::
 
+::: lean der:mag-four-bonds
+**A computer checked this.** Lean checked that these two ways out are the only ones when $\beta$ is not zero. It also checked that any four amounts that add up to zero are made of the three orbitals of the text, and in one way only. So there are exactly three with the energy $\alpha - \beta$. The four equations went in as they are. They are a model of a molecule, and a spectrum has to test it.
+:::
+
 One and three, so two electrons and six. Put the measured numbers in: $\alpha$ is $-15.9$ eV and $\beta$ is $-2.3$ eV. The lower level is then at $-22.9$ eV and the three higher ones at $-13.6$ eV. Look at the three patterns of signs, too. They are the three directions of space, so these are the orbitals that the 2p waves of carbon make with the hydrogen atoms, and the pattern with four equal amounts is the one of the 2s wave.
 
 So both descriptions lead to the same two groups, if you do them to the end. The mistake was a silent step: from "four equal bonds" to "four electron pairs with one energy".
