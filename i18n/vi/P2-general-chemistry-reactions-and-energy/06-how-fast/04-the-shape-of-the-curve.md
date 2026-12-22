@@ -44,8 +44,8 @@ Ba khoảng thời gian gần như bằng nhau, như @fig:fas-halves cho thấy.
 Lần chạy 26 ở 55 °C [@daniels1921]. Mỗi bậc thang cao bằng một nửa bậc thang trước nó và rộng gần như nhau: 7,5, 7,6 và 7,8 phút, đọc giữa các điểm đo.
 :::
 
-::: definition def:fas-half-life (Chu kỳ bán huỷ) {lean="none: một định nghĩa, không có gì để chứng minh"}
-**Chu kỳ bán huỷ** $t_{1/2}$ là thời gian để nồng độ của một chất giảm còn một nửa.
+::: definition def:fas-half-life (Chu kì bán huỷ) {lean="none: một định nghĩa, không có gì để chứng minh"}
+**Chu kì bán huỷ** $t_{1/2}$ là thời gian để nồng độ của một chất giảm còn một nửa.
 :::
 
 Các phân tử làm gì? Hãy nghĩ đến 1000 con xúc xắc. Mỗi phút bạn gieo tất cả và lấy đi những con ra mặt sáu. Sau lần gieo thứ nhất còn khoảng 833 con, sau lần thứ hai còn khoảng 694. Mỗi lần gieo lấy đi ít con hơn, nhưng tỉ lệ mất đi lần nào cũng gần như nhau. Sau bốn lần gieo, hơn một nửa một chút đã mất, và sau bốn lần nữa, hơn một nửa một chút của phần còn lại.
@@ -54,7 +54,7 @@ Chất khí cư xử như những con xúc xắc. Trong mỗi phút, khoảng 9 
 
 ## Đường cong của bậc một {#sec:fas-first-order}
 
-"Mỗi phút mất đi cùng một tỉ lệ" là một định luật tốc độ. Nếu tốc độ luôn bằng một phần cố định của lượng còn lại thì nó tỉ lệ với lượng đó. Đó là bậc một: $r = kc$. Ở đây $c$ là nồng độ của $\ce{N2O5}$. Mỗi lần phản ứng xảy ra, một phân tử mất đi, nên
+"Mỗi phút mất đi cùng một tỉ lệ" là một phương trình tốc độ phản ứng viết bằng lời. Nếu tốc độ luôn bằng một phần cố định của lượng còn lại thì nó tỉ lệ với lượng đó. Đó là bậc một: $r = kc$. Ở đây $c$ là nồng độ của $\ce{N2O5}$. Mỗi lần phản ứng xảy ra, một phân tử mất đi, nên
 $$ \frac{\mathrm{d}c}{\mathrm{d}t} = -k\,c. $$ {#eq:fas-first-order-rate}
 
 Phương trình này cho độ dốc ở mỗi thời điểm. Đường cong nào có những độ dốc như thế?
@@ -73,23 +73,23 @@ Nhiều sách tìm ra cùng đường cong này theo cách khác. Họ viết $\
 
 Vậy những khoảng thời gian gần bằng nhau lúc nãy không phải là ngẫu nhiên.
 
-::: derivation der:fas-half-life (Chu kỳ bán huỷ của bậc một)
+::: derivation der:fas-half-life (Chu kì bán huỷ của bậc một)
 Hãy hỏi khi nào @eq:fas-first-order cho $c = c_0/2$. Số $c_0$ triệt tiêu, còn lại $e^{-kt} = \frac{1}{2}$. Lấy logarit hai vế được $-kt = -\ln 2$. Vậy
 $$ t_{1/2} = \frac{\ln 2}{k}. $$ {#eq:fas-half-life}
 Trong công thức không có $c_0$. Bạn có thể bắt đầu đếm từ bất kì thời điểm nào, và một nửa của lượng còn lại lúc đó sẽ mất đi sau cùng một thời gian.
 :::
 
-Sau hai chu kỳ bán huỷ còn một phần tư, sau ba còn một phần tám, và sau mười còn chưa đến một phần nghìn. Không có thời điểm nào mà đường cong chạm đến không. (Phân tử đếm bằng số nguyên, nên trong một bình thật sẽ có phân tử cuối cùng mất đi. Nhưng trong bình có nhiều phân tử đến mức bạn sẽ không chờ được tới lúc đó.)
+Sau hai chu kì bán huỷ còn một phần tư, sau ba còn một phần tám, và sau mười còn chưa đến một phần nghìn. Không có thời điểm nào mà đường cong chạm đến không. (Phân tử đếm bằng số nguyên, nên trong một bình thật sẽ có phân tử cuối cùng mất đi. Nhưng trong bình có nhiều phân tử đến mức bạn sẽ không chờ được tới lúc đó.)
 
 ::: example ex:fas-half-life-by-temperature (Từ vài phút đến nhiều ngày)
-Các tác giả đo $k$ ở sáu nhiệt độ [@daniels1921, Table VI]. Ở 55 °C nó là \qty{1.500e-3}{1/s}. Chu kỳ bán huỷ là
+Các tác giả đo $k$ ở sáu nhiệt độ [@daniels1921, Table VI]. Ở 55 °C nó là \qty{1.500e-3}{1/s}. Chu kì bán huỷ là
 $$ \frac{\ln 2}{\qty{1.500e-3}{1/s}} = \qty{462}{s}, $$
 hay 7,7 phút, như trong lần chạy 26. Các giá trị khác tính theo cùng cách đó.
 
 | Nhiệt độ, °C | 65 | 55 | 45 | 35 | 25 | 0 |
 | --- | --- | --- | --- | --- | --- | --- |
 | $k$, $10^{-5}$ 1/s | 486,7 | 150,0 | 49,83 | 13,47 | 3,383 | 0,07867 |
-| Chu kỳ bán huỷ | 2,4 phút | 7,7 phút | 23 phút | 86 phút | 5,7 giờ | 10 ngày |
+| Chu kì bán huỷ | 2,4 phút | 7,7 phút | 23 phút | 86 phút | 5,7 giờ | 10 ngày |
 :::
 
 ## Biến nó thành đường thẳng {#sec:fas-make-it-straight}
@@ -120,13 +120,13 @@ Vậy $1/c$ tăng thêm cùng một lượng trong mỗi giây:
 $$ \frac{1}{c} = \frac{1}{c_0} + k_2\,t. $$ {#eq:fas-second-order}
 Còn lại một nửa khi $1/c = 2/c_0$. Việc này cần thời gian
 $$ t_{1/2} = \frac{1}{k_2\,c_0}. $$ {#eq:fas-second-half-life}
-Với lần còn một nửa tiếp theo, $c_0/2$ đứng ở chỗ của $c_0$. Vì vậy chu kỳ bán huỷ tiếp theo dài gấp đôi, và chu kỳ sau nữa dài gấp bốn chu kỳ đầu.
+Với lần còn một nửa tiếp theo, $c_0/2$ đứng ở chỗ của $c_0$. Vì vậy chu kì bán huỷ tiếp theo dài gấp đôi, và chu kì sau nữa dài gấp bốn chu kì đầu.
 :::
 
-Ở đây các hạt phải gặp nhau. Khi một nửa số hạt đã mất, số lần mỗi hạt gặp hạt khác chỉ còn một nửa. Vì vậy mỗi lần còn một nửa lại lâu hơn. Trong @fig:fas-first-or-second, hai phản ứng có cùng điểm bắt đầu và cùng chu kỳ bán huỷ đầu tiên. Sau đó chúng tách nhau. Lúc đầu khác biệt còn nhỏ: một lần chạy dừng lại ở chu kỳ bán huỷ đầu tiên khó mà cho bạn biết bậc.
+Ở đây các hạt phải gặp nhau. Khi một nửa số hạt đã mất, số lần mỗi hạt gặp hạt khác chỉ còn một nửa. Vì vậy mỗi lần còn một nửa lại lâu hơn. Trong @fig:fas-first-or-second, hai phản ứng có cùng điểm bắt đầu và cùng chu kì bán huỷ đầu tiên. Sau đó chúng tách nhau. Lúc đầu khác biệt còn nhỏ: một lần chạy dừng lại ở chu kì bán huỷ đầu tiên khó mà cho bạn biết bậc.
 
 ::: figure fig:fas-first-or-second {fig=p2-06-first-or-second width=1 interactive=first-or-second}
-Hai phản ứng có cùng chu kỳ bán huỷ đầu tiên là 7,7 phút, theo tính toán. Lần còn một nửa thứ hai của phản ứng bậc 2 mất thời gian gấp đôi.
+Hai phản ứng có cùng chu kì bán huỷ đầu tiên là 7,7 phút, theo tính toán. Lần còn một nửa thứ hai của phản ứng bậc 2 mất thời gian gấp đôi.
 :::
 
 Với bậc hai, đồ thị thẳng là $1/c$ theo thời gian. @fig:fas-one-over-bends làm điều đó với lần chạy 26. Các điểm tạo thành một đường cong. Đường thẳng khớp nhất đi trên chúng ở giữa và dưới chúng ở hai đầu, và ở bên trái nó xuống dưới không, mà áp suất thì không bao giờ âm. Một lần chạy là đủ để nói rằng phản ứng này không có bậc hai.
@@ -135,7 +135,7 @@ Với bậc hai, đồ thị thẳng là $1/c$ theo thời gian. @fig:fas-one-ov
 Cũng những số đo ấy, vẽ thành một chia cho áp suất. Đường thẳng khớp nhất không đi qua chúng, và các phần dư tạo thành một đường cong, nên lần chạy này loại bỏ bậc hai [@daniels1921].
 :::
 
-Ta gặp bậc hai ở đâu? Ở đồng hồ iodine, theo định luật năm 2019. Sau lúc chuyển màu, không còn vitamin C để đưa iodide trở lại, nên iodide giảm. Mỗi lần @rxn:fas-slow-step xảy ra, nó lấy hai ion iodide, nên iodide $a$ tuân theo $\mathrm{d}a/\mathrm{d}t = -2k_\mathrm{s}\,a^2$. Đây là @eq:fas-second-order-rate với $k_2 = 2k_\mathrm{s}$. Với hỗn hợp thứ ba, chu kỳ bán huỷ là $1/(2k_\mathrm{s}\,m_0) = 128$ s, theo hằng số 0,57 của các tác giả. @fig:fas-iodine-after-the-switch cho thấy đường cong tính được. Chưa ai đo nó. Lúc đó cốc đã có màu xanh lam đậm, và màu ấy che đi những gì đang diễn ra.
+Ta gặp bậc hai ở đâu? Ở đồng hồ iodine, theo định luật năm 2019. Sau lúc chuyển màu, không còn vitamin C để đưa iodide trở lại, nên iodide giảm. Mỗi lần @rxn:fas-slow-step xảy ra, nó lấy hai ion iodide, nên iodide $a$ tuân theo $\mathrm{d}a/\mathrm{d}t = -2k_\mathrm{s}\,a^2$. Đây là @eq:fas-second-order-rate với $k_2 = 2k_\mathrm{s}$. Với hỗn hợp thứ ba, chu kì bán huỷ là $1/(2k_\mathrm{s}\,m_0) = 128$ s, theo hằng số 0,57 của các tác giả. @fig:fas-iodine-after-the-switch cho thấy đường cong tính được. Chưa ai đo nó. Lúc đó cốc đã có màu xanh lam đậm, và màu ấy che đi những gì đang diễn ra.
 
 ::: figure fig:fas-iodine-after-the-switch {fig=p2-06-iodine-after-the-switch width=1}
 Tính theo mô hình của [@kerr2019] cho hỗn hợp thứ ba. Sau lúc chuyển màu iodide giảm, và một nửa mất đi sau 128 s. Đồ thị của $1/a$ là một đường thẳng, dấu hiệu của bậc 2.
@@ -145,7 +145,7 @@ Tính theo mô hình của [@kerr2019] cho hỗn hợp thứ ba. Sau lúc chuy�
 
 Còn một bậc nữa mà bạn đã thấy. Trước lúc chuyển màu, vitamin C giảm theo một đường thẳng. Tốc độ của nó không phụ thuộc vào lượng còn lại, nên bậc theo vitamin C là không: $c = c_0 - kt$, cho đến khi hết. Một nửa mất đi lúc $t_{1/2} = c_0/(2k)$. Lần còn một nửa tiếp theo, xuống đến một phần tư, chỉ mất nửa thời gian này, vì lượng phải mất chỉ bằng một nửa còn tốc độ vẫn thế.
 
-| Bậc | Tốc độ | Đồ thị thẳng | Chu kỳ bán huỷ đầu tiên | Chu kỳ bán huỷ tiếp theo |
+| Bậc | Tốc độ | Đồ thị thẳng | Chu kì bán huỷ đầu tiên | Chu kì bán huỷ tiếp theo |
 | --- | --- | --- | --- | --- |
 | 0 | $k$ | $c$ theo $t$ | $c_0/(2k)$ | dài bằng một nửa |
 | 1 | $k\,c$ | $\ln c$ theo $t$ | $\ln 2/k$ | dài như trước |
@@ -153,21 +153,21 @@ Còn một bậc nữa mà bạn đã thấy. Trước lúc chuyển màu, vitam
 
 Trong bảng này $k$ là hằng số cho sự thay đổi của $c$. Nếu phương trình phản ứng dùng hai phân tử của chất đó thì $k$ bằng hai lần hằng số của phản ứng.
 
-Cột thứ tư cho một phép thử thứ hai, vẽ ở @fig:fas-half-life-against-start. Hãy bắt đầu lại một lần nữa với lượng gấp đôi. Với bậc không, chu kỳ bán huỷ tăng gấp đôi; với bậc một, nó giữ nguyên; với bậc hai, nó còn một nửa.
+Cột thứ tư cho một phép thử thứ hai, vẽ ở @fig:fas-half-life-against-start. Hãy bắt đầu lại một lần nữa với lượng gấp đôi. Với bậc không, chu kì bán huỷ tăng gấp đôi; với bậc một, nó giữ nguyên; với bậc hai, nó còn một nửa.
 
 ::: figure fig:fas-half-life-against-start {fig=p2-06-half-life-against-start width=0.8}
-Lượng đầu gấp đôi: chu kỳ bán huỷ gấp đôi với bậc 0, giữ nguyên với bậc 1, và còn một nửa với bậc 2. Tính từ các công thức.
+Lượng đầu gấp đôi: chu kì bán huỷ gấp đôi với bậc 0, giữ nguyên với bậc 1, và còn một nửa với bậc 2. Tính từ các công thức.
 :::
 
-Phép thử thứ hai này đáng công làm. Một đường cong cho thấy tốc độ giảm thế nào khi chất phản ứng mất đi. Nhưng cùng lúc đó các sản phẩm tích lại, và chúng có thể làm phản ứng chậm đi hoặc nhanh lên. Một lần bắt đầu mới với lượng khác tách hai ảnh hưởng ấy ra. Các tác giả đã làm việc này ở 65 °C. Một lần chạy với 319,5 mmHg lúc đầu cho 0,290 mỗi phút, và một lần với 696,0 mmHg cho 0,293 [@daniels1921, Table II]. Các chu kỳ bán huỷ tương ứng là 2,39 và 2,37 phút. Khí gấp đôi, chu kỳ bán huỷ như nhau: bậc là một.
+Phép thử thứ hai này đáng công làm. Một đường cong cho thấy tốc độ giảm thế nào khi chất phản ứng mất đi. Nhưng cùng lúc đó các sản phẩm tích lại, và chúng có thể làm phản ứng chậm đi hoặc nhanh lên. Một lần bắt đầu mới với lượng khác tách hai ảnh hưởng ấy ra. Các tác giả đã làm việc này ở 65 °C. Một lần chạy với 319,5 mmHg lúc đầu cho 0,290 mỗi phút, và một lần với 696,0 mmHg cho 0,293 [@daniels1921, Table II]. Các chu kì bán huỷ tương ứng là 2,39 và 2,37 phút. Khí gấp đôi, chu kì bán huỷ như nhau: bậc là một.
 
 Lần chạy thứ ba, chỉ với 32,6 mmHg, cho 0,345 mỗi phút. Con số này nhiều hơn lần thứ nhất 19 phần trăm. Với bậc hai thì nó phải nhỏ đi khoảng mười lần. Các tác giả không đưa lần chạy này vào giá trị trung bình của họ. Trong một lần chạy có ít khí như vậy, một sai sót nhỏ của áp suất ảnh hưởng gấp mười lần.
 
 ::: check chk:the-shape-of-the-curve
-1. Sau ba chu kỳ bán huỷ, một chất phản ứng theo bậc một còn lại bao nhiêu phần? Sau bao nhiêu chu kỳ bán huỷ thì còn chưa đến một phần trăm?
-2. Một bình chứa lượng $\ce{N2O5}$ gấp đôi một bình khác ở cùng nhiệt độ. Bình nào mất nhiều khí hơn trong phút đầu tiên? Bình nào có chu kỳ bán huỷ dài hơn?
+1. Sau ba chu kì bán huỷ, một chất phản ứng theo bậc một còn lại bao nhiêu phần? Sau bao nhiêu chu kì bán huỷ thì còn chưa đến một phần trăm?
+2. Một bình chứa lượng $\ce{N2O5}$ gấp đôi một bình khác ở cùng nhiệt độ. Bình nào mất nhiều khí hơn trong phút đầu tiên? Bình nào có chu kì bán huỷ dài hơn?
 3. Một đường cong cần 5 phút cho lần còn một nửa thứ nhất và 10 phút cho lần tiếp theo. Bậc nào phù hợp? Lần thứ ba sẽ mất bao lâu?
 4. Một người bạn vẽ $\ln c$ và được các điểm cong lên trên, rời khỏi đường thẳng. Bậc lớn hơn hay nhỏ hơn một?
 :::
 
-Ở 65 °C chu kỳ bán huỷ của khí này là 2,4 phút, còn ở 0 °C là 10 ngày. Các phân tử vẫn là những phân tử ấy. Nhiệt độ cao làm gì với chúng?
+Ở 65 °C chu kì bán huỷ của khí này là 2,4 phút, còn ở 0 °C là 10 ngày. Các phân tử vẫn là những phân tử ấy. Nhiệt độ cao làm gì với chúng?

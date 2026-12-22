@@ -16,7 +16,7 @@ Không bên nào sai. Phương trình đếm những gì đi vào và những g�
 Một **giai đoạn sơ cấp** là một biến đổi xảy ra trong một sự kiện duy nhất: một phân tử vỡ ra hoặc đổi hình dạng, hoặc hai phân tử gặp nhau và phản ứng ngay trong lần gặp đó. Phương trình của nó nêu tên các hạt tham gia sự kiện.
 :::
 
-Với một giai đoạn sơ cấp, bạn viết được định luật tốc độ từ phương trình. Nếu một phân tử A tự vỡ ra, số phân tử gấp đôi cho số lần vỡ gấp đôi, nên tốc độ là $k\,[\mathrm{A}]$. Nếu A phải gặp B, tốc độ đếm số lần gặp, như trong @sec:why-warm-is-faster, và nó là $k\,[\mathrm{A}]\,[\mathrm{B}]$. Nếu hai phân tử A phải gặp nhau, nó là $k\,[\mathrm{A}]^2$. Với một giai đoạn sơ cấp, các hệ số chính là các bậc. Với mọi phương trình khác thì không nhất thiết như vậy. (Khi một phân tử tự vỡ ra, $k$ còn phụ thuộc một chút vào áp suất của chất khí. Tập P4 cho thấy vì sao.)
+Với một giai đoạn sơ cấp, bạn viết được phương trình tốc độ phản ứng từ phương trình hoá học. Nếu một phân tử A tự vỡ ra, số phân tử gấp đôi cho số lần vỡ gấp đôi, nên tốc độ là $k\,[\mathrm{A}]$. Nếu A phải gặp B, tốc độ đếm số lần gặp, như trong @sec:why-warm-is-faster, và nó là $k\,[\mathrm{A}]\,[\mathrm{B}]$. Nếu hai phân tử A phải gặp nhau, nó là $k\,[\mathrm{A}]^2$. Với một giai đoạn sơ cấp, các hệ số chính là các bậc. Với mọi phương trình khác thì không nhất thiết như vậy. (Khi một phân tử tự vỡ ra, $k$ còn phụ thuộc một chút vào áp suất của chất khí. Tập P4 cho thấy vì sao.)
 
 Vậy đây là một ý tưởng mà ta kiểm tra được. Giả sử @rxn:fas-n2o5 là một giai đoạn sơ cấp duy nhất, trong đó hai $\ce{N2O5}$ gặp nhau. Khi đó bậc của nó là hai. @fig:fas-ruled-out đặt đường cong này lên các điểm đo, cạnh đường cong của một phân tử tự vỡ ra. Cả hai đường được cố định bằng lần còn một nửa đầu tiên. Sau đó các điểm quyết định, và ý tưởng hai phân tử gặp nhau bị loại.
 
@@ -62,7 +62,7 @@ Nhân tiện, "giai đoạn chậm" của đồng hồ iodine không phải là 
 
 ## Cơ chế có cho bậc một không? {#sec:fas-mechanism-gives-order}
 
-Các giai đoạn cộng lại đúng, nhưng như vậy chưa đủ. Chúng còn phải cho ra định luật tốc độ đã đo.
+Các giai đoạn cộng lại đúng, nhưng như vậy chưa đủ. Chúng còn phải cho ra phương trình tốc độ phản ứng đã đo.
 
 ::: derivation der:fas-n2o5-order (Bậc của một phản ứng có ba giai đoạn) {lean="none: cùng lập luận như trong der:fas-fast-equilibrium, cho một phân tử vỡ làm hai"}
 Giả sử giai đoạn 1 nhanh hơn các giai đoạn khác rất nhiều, cả chiều đi lẫn chiều về. Khi đó số phân tử vỡ ra bằng số phân tử được ghép lại. Với các hằng số $k_\mathrm{f}$ và $k_\mathrm{r}$ của hai chiều,
@@ -76,7 +76,7 @@ Vậy bậc một không nói rằng phản ứng là một phân tử vỡ ra. 
 
 Một cơ chế tốt còn cho biết điều gì đó mới. Điều gì xảy ra nếu bạn thêm $\ce{NO}$ ngay từ đầu? Hãy đoán trước: $\ce{N2O5}$ hết nhanh hơn, chậm hơn, hay sau cùng một thời gian?
 
-Theo giai đoạn 3, $\ce{NO}$ lấy đi từng $\ce{NO3}$ trước khi nó tìm thấy một $\ce{NO2}$. Khi đó không còn gì ghép các phân tử đã vỡ lại, và mỗi lần vỡ đều được tính. $\ce{N2O5}$ phải mất đi nhanh đúng bằng tốc độ giai đoạn 1 làm vỡ nó. Ở 25 °C, trong khí nitơ ở 1 bar, điều đó nghĩa là chu kỳ bán huỷ 16 giây, tính từ các hằng số đã được thẩm định của giai đoạn 1 [@atkinson2004, page 1591]. Không có $\ce{NO}$ thì nó là 5,7 giờ. Nhóm của Johnston đã thêm $\ce{NO}$, và tốc độ họ đo được là tốc độ của giai đoạn đầu [@johnston2001, pages 20 and 21].
+Theo giai đoạn 3, $\ce{NO}$ lấy đi từng $\ce{NO3}$ trước khi nó tìm thấy một $\ce{NO2}$. Khi đó không còn gì ghép các phân tử đã vỡ lại, và mỗi lần vỡ đều được tính. $\ce{N2O5}$ phải mất đi nhanh đúng bằng tốc độ giai đoạn 1 làm vỡ nó. Ở 25 °C, trong khí nitơ ở 1 bar, điều đó nghĩa là chu kì bán huỷ 16 giây, tính từ các hằng số đã được thẩm định của giai đoạn 1 [@atkinson2004, page 1591]. Không có $\ce{NO}$ thì nó là 5,7 giờ. Nhóm của Johnston đã thêm $\ce{NO}$, và tốc độ họ đo được là tốc độ của giai đoạn đầu [@johnston2001, pages 20 and 21].
 
 ## Hai cơ chế, một định luật {#sec:fas-two-mechanisms}
 
@@ -103,7 +103,7 @@ Hai cơ chế, một định luật. Định luật phù hợp với cả hai, n
 
 Nhiệt độ cho một gợi ý. Phản ứng này chậm đi khi ấm hơn, chậm 6 phần trăm từ 25 lên 35 °C [@atkinson2004, page 1573]. Một ngọn đồi duy nhất mà cả ba phân tử phải cùng leo sẽ làm nó nhanh lên. Các cặp giải thích được điều đó: trong khí ấm chúng tách ra sớm hơn, nên một $\ce{O2}$ tìm thấy ít cặp hơn. Nhưng gợi ý chưa phải là kết luận. Năm 1985, một bài báo về phản ứng này vẫn còn cụm từ "a still unsolved problem" (một vấn đề vẫn chưa giải được) trong tựa đề [@olbregts1985].
 
-Vậy định luật tốc độ có thể loại bỏ một cơ chế, và không bao giờ chứng minh được một cơ chế. Muốn đi xa hơn, bạn phải tìm ra chính chất trung gian. Johnston viết như sau (chúng tôi dịch): "Để có một cơ chế không mơ hồ, ta phải từ bỏ các phương pháp gián tiếp thông thường và đo trực tiếp nồng độ của các chất trung gian là gốc tự do." [@johnston2001, page 25]
+Vậy phương trình tốc độ phản ứng có thể loại bỏ một cơ chế, và không bao giờ chứng minh được một cơ chế. Muốn đi xa hơn, bạn phải tìm ra chính chất trung gian. Johnston viết như sau (chúng tôi dịch): "Để có một cơ chế không mơ hồ, ta phải từ bỏ các phương pháp gián tiếp thông thường và đo trực tiếp nồng độ của các chất trung gian là gốc tự do." [@johnston2001, page 25]
 
 ## Bậc và hệ số {#sec:fas-orders-and-coefficients}
 
