@@ -1,3 +1,21 @@
+- id: rubidium
+  names:
+    en: rubidium
+    iupac: rubidium
+    vi: rubidium
+    vi_old: [rubiđi, rubidi]
+  formula: Rb
+  kind: metal
+  smiles: "[Rb]"
+  inchikey: IGLNJRXAVVLDKE-UHFFFAOYSA-N
+  cod: 9012876
+  cas: 7440-17-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5357696, chebi:33322, wikidata:Q895]
 - id: rubidium-chloride
   names:
     en: rubidium chloride

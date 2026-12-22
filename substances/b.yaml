@@ -137,6 +137,25 @@
   kit: none
   home: P2
   sources: [pubchem:7628, chebi:33118, wikidata:Q187045]
+- id: boron
+  names:
+    en: boron
+    iupac: boron
+    vi: boron
+    vi_old: [bo]
+  formula: B
+  kind: network
+  smiles: "[B]"
+  inchikey: ZOXJGFHDIHLPTG-UHFFFAOYSA-N
+  cod: 9017507
+  cas: 7440-42-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5462311, chebi:27560, wikidata:Q618]
+  note: "Boron has more than one form. The crystal structure here is the beta-rhombohedral one."
 - id: boron-trifluoride
   names:
     en: boron trifluoride

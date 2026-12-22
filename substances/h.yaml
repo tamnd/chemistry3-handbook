@@ -84,6 +84,25 @@
   home: P1
   sources: [pubchem:313, chebi:17883, wikidata:Q211086]
   note: The solution in water is hydrochloric acid.
+- id: hydrogen-cyanide
+  names:
+    en: hydrogen cyanide
+    iupac: hydrogen cyanide
+    common: [hydrocyanic acid]
+    vi: hydrogen cyanide
+    vi_old: [hidro xyanua]
+  formula: HCN
+  kind: molecular
+  smiles: "C#N"
+  inchikey: LELOWRISYMNNSU-UHFFFAOYSA-N
+  cas: 74-90-8
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 006-006-00-X, signal: danger, pictograms: [GHS02, GHS06, GHS09], statements: [H224, H330, H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:768, chebi:18407, wikidata:Q26075]
+  note: "It boils at 26 °C, just above the temperature of the state. A solution in water has its own entry, 006-006-01-7."
 - id: hydrogen-fluoride
   names:
     en: hydrogen fluoride

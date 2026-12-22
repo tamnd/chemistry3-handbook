@@ -1,3 +1,40 @@
+- id: gallium
+  names:
+    en: gallium
+    iupac: gallium
+    vi: gallium
+    vi_old: [gali]
+  formula: Ga
+  kind: metal
+  smiles: "[Ga]"
+  inchikey: GYHNNYVSQQEPJS-UHFFFAOYSA-N
+  cod: 9008085
+  cas: 7440-55-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5360835, chebi:49631, wikidata:Q861]
+  note: "Gallium melts at 29.8 °C, so it is solid at 25 °C and melts in the hand."
+- id: gallium-arsenide
+  names:
+    en: gallium arsenide
+    iupac: gallium arsenide
+    vi: gallium arsenide
+    vi_old: [gali(III) arsenide]
+  formula: GaAs
+  kind: network
+  smiles: "[Ga]#[As]"
+  inchikey: JBRZTFJDHDCESZ-UHFFFAOYSA-N
+  cod: 9008845
+  cas: 1303-00-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 031-001-00-4, signal: danger, pictograms: [GHS08], statements: [H350, H360F, H372], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14770, wikidata:Q422819]
 - id: germane
   names:
     en: germane

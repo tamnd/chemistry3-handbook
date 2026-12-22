@@ -102,6 +102,23 @@
   home: P2
   sources: [pubchem:944, chebi:48107, wikidata:Q83320]
   note: The entry is for more than 70 percent. The weaker acid has 007-030-00-3.
+- id: nitrite
+  names:
+    en: nitrite
+    iupac: nitrite
+    vi: ion nitrite
+    vi_old: [nitrit]
+  formula: NO2^-
+  kind: ion
+  smiles: "N(=O)[O-]"
+  inchikey: IOVCWXUNBOPUCH-UHFFFAOYSA-M
+  cas: 14797-65-0
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:946, chebi:16301]
 - id: nitrogen
   names:
     en: nitrogen
