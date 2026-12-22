@@ -1,7 +1,7 @@
 title: Who Runs Out First?
 budget: 26
-concepts: []
-figures: [p1-03-opening, p1-03-two-recipes, p1-03-grams-are-not-the-recipe, p1-03-equation-to-grams, p1-03-gram-to-gram, p1-03-three-views-foam]
+concepts: [limiting-reagent]
+figures: [p1-03-opening, p1-03-two-recipes, p1-03-grams-are-not-the-recipe, p1-03-equation-to-grams, p1-03-gram-to-gram, p1-03-three-views-foam, p1-03-sandwich-boxes, p1-03-ammonia-box-before-after, p1-03-quotient-bars, p1-03-bend-in-the-line, p1-03-two-roads, p1-03-furnace-count, p1-03-start-change-end, p1-03-methane-box, p1-03-chimney, p1-03-rocket-tanks, p1-03-box-to-equation]
 sims: []
 data: []
-sources: [usgsnitrogen2025]
+sources: [usgsnitrogen2025, nasashuttle]

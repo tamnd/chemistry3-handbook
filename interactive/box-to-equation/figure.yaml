@@ -1,0 +1,54 @@
+# P1, chapter 3. The reader fills the box: molecules of carbon monoxide and of oxygen. The reaction runs as often as it
+# can, and the table shows before, after, the change and the change in the smallest whole numbers. The last row is the
+# same for each box in which something happens: the equation. The still picture is figs/P1/p1-03-box-to-equation.py.
+inputs:
+  - key: co
+    label: {en: "Molecules of CO", vi: "Số phân tử CO"}
+    min: 0
+    max: 8
+    step: 1
+    start: 5
+  - key: o2
+    label: {en: "Molecules of O₂", vi: "Số phân tử O₂"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: runs
+    label: {en: "The reaction runs, times", vi: "Số lần phản ứng xảy ra"}
+    digits: 0
+  - key: left
+    label: {en: "Molecules left over", vi: "Số phân tử còn dư"}
+    digits: 0
+say:
+  none:
+    en: "The reaction needs two CO and one O₂ for each run. Here it cannot run, so nothing changes."
+    vi: "Mỗi lần phản ứng cần hai CO và một O₂. Ở đây phản ứng không xảy ra, nên không có gì thay đổi."
+  even:
+    en: "Nothing is left over. The box has the proportion of the equation."
+    vi: "Không còn dư gì. Hộp có đúng tỉ lệ của phương trình."
+  co:
+    en: "The oxygen ran out, and CO is left over. The last row of the table is the same as in every other box."
+    vi: "O₂ hết trước, CO còn dư. Hàng cuối của bảng giống như ở mọi hộp khác."
+  o2:
+    en: "The CO ran out, and oxygen is left over. The last row of the table is the same as in every other box."
+    vi: "CO hết trước, O₂ còn dư. Hàng cuối của bảng giống như ở mọi hộp khác."
+  one:
+    en: "One CO has no second one, so it stays. The last row of the table is the same as in every other box."
+    vi: "Một phân tử CO không có phân tử thứ hai, nên còn lại. Hàng cuối của bảng giống như ở mọi hộp khác."
+# By hand. 5 CO and 2 O2: two runs, 1 CO is left. 8 CO and 1 O2: one run, 6 CO are left. 4 CO and 5 O2: two runs,
+# 3 O2 are left. 6 CO and 3 O2: three runs, nothing is left. 3 CO and 1 O2: one run, 1 CO is left.
+checks:
+  - in: {co: 5, o2: 2}
+    out: {runs: 2, left: 1, say: co}
+  - in: {co: 8, o2: 1}
+    out: {runs: 1, left: 6, say: co}
+  - in: {co: 4, o2: 5}
+    out: {runs: 2, left: 3, say: o2}
+  - in: {co: 6, o2: 3}
+    out: {runs: 3, left: 0, say: even}
+  - in: {co: 1, o2: 4}
+    out: {runs: 0, left: 5, say: none}
+  - in: {co: 7, o2: 5}
+    out: {runs: 3, left: 3, say: one}
