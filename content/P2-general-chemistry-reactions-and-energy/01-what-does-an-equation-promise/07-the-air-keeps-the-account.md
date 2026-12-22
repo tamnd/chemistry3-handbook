@@ -16,7 +16,11 @@ The air of Mauna Loa month by month, from flasks [@scripps2026]. Both graphs cou
 
 ## The unit "per meg" {#sec:eqp-per-meg}
 
-Of a million molecules of dry air, about 420 are $\ce{CO2}$. That is 420 [ppm]{.idx}, parts per million. One more molecule in the million is easy to see among 420. But 209,500 of the million are $\ce{O2}$, and one less among so many is hard to see. So the laboratory compares the oxygen with the nitrogen of the same flask, and it compares this ratio with the ratio in a tank of old air. The result is a small relative change, counted in millionths, and its name is [per meg]{.idx}. A value of $-400$ per meg says that 400 of each million oxygen molecules are gone.
+Of a million molecules of dry air, about 420 are $\ce{CO2}$. That is 420 [ppm]{.idx}, parts per million. One more molecule in the million is easy to see among 420. But 209,500 of the million are $\ce{O2}$, and one less among so many is hard to see. @fig:eqp-thousand-of-air shows a thousand, and you can look for the $\ce{CO2}$ in it. So the laboratory compares the oxygen with the nitrogen of the same flask, and it compares this ratio with the ratio in a tank of old air. The result is a small relative change, counted in millionths, and its name is [per meg]{.idx}. A value of $-400$ per meg says that 400 of each million oxygen molecules are gone.
+
+::: figure fig:eqp-thousand-of-air {fig=p2-01-thousand-of-air width=1}
+A thousand molecules of dry air [@noaa1976, Table 3], with the $\ce{CO2}$ of today. There is less than half a molecule of it, 0.42. In a real gas the molecules stand about ten times their own width apart.
+:::
 
 How many ppm of the air is that? Fires do not touch the nitrogen, so its amount stays the same, or nearly the same. Then the ratio changes only because the oxygen changes:
 

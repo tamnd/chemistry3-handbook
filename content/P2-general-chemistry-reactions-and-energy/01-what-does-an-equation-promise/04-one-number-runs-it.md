@@ -4,7 +4,11 @@ title: One number runs it
 
 Stop the film of the glass in the middle. It still foams, and the scale shows \qty{297.0}{g}. So 3.0 g of carbon dioxide have left. How much baking soda is still in the water? How much acid? How much citrate has formed? You cannot weigh them, because all three are dissolved in the same water. Still you can know them all, from the 3.0 g.
 
-Begin with the gas. With 44.009 g/mol, 3.0 g of it are \qty{0.068}{mol}. The equation makes three $\ce{CO2}$ each time it happens. So the number of times is one third of this, \qty{22.7}{mmol}. Can a thing happen 22.7 mmol times? Why not. A mole is a count, like a dozen but far larger, and you can count happenings with it as well as molecules. Each time the reaction took three units of soda and one of acid, and it left one of citrate. Now you can write the whole list, and you needed one reading for it.
+Begin with the gas. With 44.009 g/mol, 3.0 g of it are \qty{0.068}{mol}. The equation makes three $\ce{CO2}$ each time it happens. So the number of times is one third of this, \qty{22.7}{mmol}. Can a thing happen 22.7 mmol times? Why not. A mole is a count, like a dozen but far larger, and you can count happenings with it as well as molecules. Each time the reaction took three units of soda and one of acid, and it left one of citrate. Now you can write the whole list, and you needed one reading for it. @fig:eqp-stopped-film has it in grams.
+
+::: figure fig:eqp-stopped-film {fig=p2-01-stopped-film width=1}
+The film stands still at 297.0 g. The dashed bars are the powders at the start. Everything on the right comes from the number on the scale.
+:::
 
 ::: definition def:eqp-extent (Extent of reaction) {lean="none: a definition, with nothing to prove"}
 A substance J has the stoichiometric number $\nu_\mathrm{J}$ in an equation. The reaction changes its amount from $n_{\mathrm{J},0}$ to $n_\mathrm{J}$. The **extent of reaction** is
