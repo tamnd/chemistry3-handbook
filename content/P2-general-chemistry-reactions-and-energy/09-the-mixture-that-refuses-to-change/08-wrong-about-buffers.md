@@ -17,7 +17,7 @@ You add one millimole of strong acid after another to 100 mL with \qty{10}{mmol}
 What each millimole of strong acid does to 100 mL of an ethanoate buffer with 10 mmol of each partner. Computed.
 :::
 
-The books say "a buffer keeps the pH constant", and many people hear "exactly". @fig:buf-misconception-steps has no bar of height zero. It cannot have one: some base became acid, so the ratio changed, and the ratio is the pH. The bars also tell you when to stop trusting the buffer. The first eight together cost less than one step. The ninth and the tenth cost more than one, and nothing in the glass has warned you (@sec:how-much).
+The books say "a buffer keeps the pH constant", and many people hear "exactly". @fig:buf-misconception-steps has no bar of height zero. It cannot have one: some base became acid, so the ratio changed, and the ratio sets the pH. The bars also tell you when to stop trusting the buffer. The first eight together cost less than one step. The ninth and the tenth cost more than one, and nothing in the glass has warned you (@sec:how-much).
 :::
 
 ::: misconception mis:buf-any-pair (Not every acid with every base)

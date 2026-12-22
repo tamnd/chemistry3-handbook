@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.26pt" height="129.59pt" viewBox="0 0 379.26 129.59">
 <!-- figure p2-08-lab-hue from figs/P2/p2-08-lab-hue.py, function lab_hue; fig:pro-lab-hue -->
-<metadata id="m3-figure">{"name": "p2-08-lab-hue", "source": "figs/P2/p2-08-lab-hue.py", "function": "lab_hue", "labels": ["fig:pro-lab-hue"], "sha256": "ccd06eb5e2af4be577c64fa1f72b7181e812ef92ef332bd97b0081b02731acda", "kind": "graph", "alt": "Left: a ring of colours with the hue in degrees, red at 0, yellow at 60, green at 120, blue at 240, and an arrow from red at 350 back over purple and blue to yellow at 50, the way of the juice from acid to base. Right: a graph with twelve simulated cups. The hue stays near 355 up to pH 3 and then falls to 51 at pH 12.5. An unknown cup with the hue 161 is read at pH 9.0."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-lab-hue", "source": "figs/P2/p2-08-lab-hue.py", "function": "lab_hue", "labels": ["fig:pro-lab-hue"], "sha256": "55f3d0362d0f9248d71179a9f1ea3f8d07075db87c44732b640bd1733211aab0", "kind": "graph", "alt": "Left: a ring of colours with the hue in degrees, red at 0, yellow at 60, green at 120, blue at 240, and an arrow from red at 350 back over purple and blue to yellow at 50, the way of the juice from acid to base. Right: a graph with twelve simulated cups. The hue stays near 355 up to pH 3 and then falls to 51 at pH 12.5. An unknown cup with the hue 161 is read at pH 9.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
