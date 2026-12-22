@@ -32,3 +32,10 @@ title: Solutions
 4. For one hydrogen atom the first compound has the area $6.0/3 = 2.0$, and the second has 1.0. The tube holds two molecules of the first for each molecule of the second.
 5. In ppm nothing changes: $3.645 - 1.175 = 2.470$. One ppm is now 800 Hz, so the groups are $2.470 \times 800 = 1976$ Hz apart, twice as far as at 400 MHz.
 :::
+
+::: answer chk:points-in-time
+1. One round is 1,000 Hz, and the window goes from $-500$ to $+500$ Hz. The tone of 300 Hz appears at its place, the tone of 700 Hz at $700 - 1000 = \qty{-300}{Hz}$, and the tone of 1,200 Hz at 200 Hz.
+2. The first shadow does not show the sign, so the line stands for $+300$ or $-300$ Hz. The places are 300 Hz and $-300 + 1000 = \qty{700}{Hz}$. Above 1,000 Hz there are 1,300 Hz, 1,700 Hz and so on.
+3. About $1/\qty{0.5}{Hz} = \qty{2}{s}$. But with $\tau = \qty{0.3}{s}$ each line is $1/(\pi \times \qty{0.3}{s}) = \qty{1.1}{Hz}$ wide, and the two melt into one. After 2 s the hum is long dead, so a longer record does not help.
+4. Twice as many readings in the same time make the window twice as wide. The lines stay as sharp as they were. Twice the time with the same $\Delta t$ leaves the window as it is and puts the frequencies half as far apart. The lines get sharper as long as the hum still sounds.
+:::
