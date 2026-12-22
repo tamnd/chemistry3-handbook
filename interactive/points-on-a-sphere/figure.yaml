@@ -1,0 +1,75 @@
+# P1, chapter 11. Two to six points on a ball of radius 1 push each other apart. The reader takes the steps one by one and
+# turns the ball. The rule is that of figs/P1/_p1_11.py. The still picture is figs/P1/p1-11-points-on-a-sphere.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Number of points", vi: "Số điểm"}
+    min: 2
+    max: 6
+    step: 1
+    start: 4
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 200
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: sum
+    label: {en: "Sum of 1/<var>r</var> over all pairs", vi: "Tổng 1/<var>r</var> của mọi cặp"}
+    unit: ""
+    digits: 3
+  - key: angle
+    label: {en: "Smallest angle", vi: "Góc nhỏ nhất"}
+    unit: "°"
+    digits: 1
+say:
+  start:
+    en: "All points start on one side of the ball. Take a few steps, and watch the sum fall."
+    vi: "Mọi điểm bắt đầu ở cùng một phía của quả cầu. Hãy đi vài bước và xem tổng giảm."
+  way:
+    en: "The points still move apart. Go on to 200 steps."
+    vi: "Các điểm vẫn đang tách xa nhau. Hãy đi tiếp tới 200 bước."
+  two:
+    en: "Two points end across from each other: a straight line."
+    vi: "Hai điểm dừng ở hai phía đối diện: một đường thẳng."
+  three:
+    en: "Three points end in a flat triangle. Turn the ball until you see it from the side."
+    vi: "Ba điểm dừng ở một tam giác phẳng. Hãy xoay quả cầu để nhìn nó từ bên cạnh."
+  four:
+    en: "Four points end in a tetrahedron. All six angles are equal."
+    vi: "Bốn điểm dừng ở một tứ diện. Cả sáu góc bằng nhau."
+  five:
+    en: "Five points end in a double pyramid with three sides. Find the two places with three near neighbours."
+    vi: "Năm điểm dừng ở một lưỡng tháp tam giác. Hãy tìm hai vị trí có ba điểm ở gần."
+  six:
+    en: "Six points end in an octahedron. Each has four neighbours at 90°."
+    vi: "Sáu điểm dừng ở một bát diện. Mỗi điểm có bốn điểm lân cận ở 90°."
+# From a second program (plain Python, the same rule). The known best sums are 0.5, 1.7321, 3.6742, 6.4747 and 9.9853.
+checks:
+  - in: {n: 4, steps: 0}
+    out: {sum: 6.465345893047964, angle: 43.23801722709883, say: start}
+  - in: {n: 4, steps: 6}
+    out: {sum: 4.01349109940681, angle: 83.33700010737921, say: way}
+  - in: {n: 2, steps: 200}
+    out: {sum: 0.5000006143729939, angle: 179.82036189711968, say: two}
+  - in: {n: 3, steps: 200}
+    out: {sum: 1.7320508075689764, angle: 119.99999963970976, say: three}
+  - in: {n: 4, steps: 200}
+    out: {sum: 3.6742346141752216, angle: 109.47118772785448, say: four}
+  - in: {n: 5, steps: 200}
+    out: {sum: 6.474698835806834, angle: 89.90503477600839, say: five}
+  - in: {n: 6, steps: 200}
+    out: {sum: 9.985281374239054, angle: 89.99994914167335, say: six}

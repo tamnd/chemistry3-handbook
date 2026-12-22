@@ -317,7 +317,7 @@
 - id: electron-pair-repulsion
   term:
     en: electron-pair repulsion
-  home: P1/11-why-is-water-bent
+  home: P1/11-why-is-water-bent/01-groups-that-keep-away
   prerequisites: [lewis-structure]
   first_met: S14
 - id: dipole-moment
@@ -326,21 +326,21 @@
     vi: moment lưỡng cực
   forms:
     en: [dipole moments]
-  home: P1/11-why-is-water-bent
+  home: P1/11-why-is-water-bent/04-arrows-that-add
   prerequisites: [electronegativity]
 - id: electron-domain
   term:
     en: electron domain
   forms:
     en: [electron domains]
-  home: P1/11-why-is-water-bent
+  home: P1/11-why-is-water-bent/01-groups-that-keep-away
   prerequisites: [lewis-structure]
 - id: polar-molecule
   term:
     en: polar molecule
   forms:
     en: [polar molecules]
-  home: P1/11-why-is-water-bent
+  home: P1/11-why-is-water-bent/04-arrows-that-add
   prerequisites: [dipole-moment, polar-bond]
   first_met: S14
 - id: hybrid-orbital
