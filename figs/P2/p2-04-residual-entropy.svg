@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.51pt" height="152.79pt" viewBox="0 0 355.51 152.79">
 <!-- figure p2-04-residual-entropy from figs/P2/p2-04-residual-entropy.py, function residual; fig:why-residual-entropy -->
-<metadata id="m3-figure">{"name": "p2-04-residual-entropy", "source": "figs/P2/p2-04-residual-entropy.py", "function": "residual", "labels": ["fig:why-residual-entropy"], "sha256": "71258e156ce8eefec811335311283c2cd1aae06b52f832c74b9e59fd4a5f575f", "kind": "crystal", "alt": "Left: a flat net of 16 water molecules in ice. A line joins each oxygen atom to its four neighbours, and on each line sits one hydrogen atom, nearer to one end than to the other. Each oxygen atom has two near hydrogen atoms. Right: the six ways to choose the two near atoms for one oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-residual-entropy", "source": "figs/P2/p2-04-residual-entropy.py", "function": "residual", "labels": ["fig:why-residual-entropy"], "sha256": "761786f267169bb2904e54df0ef816723e9da390dcfd3f279006228cecefbaad", "kind": "crystal", "alt": "Left: a flat net of 16 water molecules in ice. A line joins each oxygen atom to its four neighbours, and on each line sits one hydrogen atom, nearer to one end than to the other. Each oxygen atom has two near hydrogen atoms. Right: the six ways to choose the two near atoms for one oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

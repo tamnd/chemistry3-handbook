@@ -155,3 +155,20 @@ assert f"{S_DOWN - S_UP:.2f}" == "3.37" and f"{R * math.log(1.5):.2f}" == "3.37"
 assert f"{10.6 * MOL:.1f}" == "0.2" and f"{189.3 * MOL:.1f}" == "3.4"                     # Haida and others 1974 in feistel2006
 LIME = ((1, "CaO(cr)"), (1, "CO2(g)"), (-1, r"CaCO3(cr, \text{calcite})"))
 assert f"{of('S', *LIME):.1f}" == "160.6"
+
+
+# ----------------------------------------------------------------------------------------------- Gibbs energy, Section 4.5
+def gibbs(terms, t=T0):
+    """Enthalpy, T times entropy and Gibbs energy of a reaction in kJ/mol, with both changes taken as constant."""
+    h, ts = of("dfH", *terms), t * of("S", *terms) / 1000
+    return h, ts, h - ts
+
+
+FORM = ((1, "H2O(l)"), (-1, "H2(g)"), (-0.5, "O2(g)"))
+assert [f"{ZERO_C + d:.2f}: {(ZERO_C + d) * S_MELT:.0f} {DH_FUS - (ZERO_C + d) * S_MELT:.0f}" for d in (25, -10)] == ["298.15: 6556 -550", "263.15: 5787 220"]
+assert [f"{x:.2f}" for x in gibbs(PACK)] == ["25.69", "32.41", "-6.72"] and f"{of('S', *PACK):.1f}" == "108.7"
+assert [f"{x:.2f}" for x in gibbs(FORM)] == ["-285.83", "-48.70", "-237.13"] and f"{of('S', *FORM):.2f}" == "-163.34"
+assert f"{of('dfG', *FORM):.2f}" == "-237.13" and f"{of('dfG', *PACK):.2f}" == "-6.69"
+S_DAY, S_FREEZE = 8.4e6 / 293.15 / 1000, 40000 / M_WATER * S_MELT / 1000               # kJ/K: a day of food, 40 kg of water
+assert (f"{S_DAY:.1f}", f"{S_FREEZE:.1f}", round(40000 / M_WATER, -1)) == ("28.7", "48.8", 2220) and 2 * S_DAY > S_FREEZE
+assert [f"{x:.2f}" for x in gibbs(VAPORIZE)] == ["44.01", "35.45", "8.56"] and f"{of('S', *VAPORIZE):.1f}" == "118.9"

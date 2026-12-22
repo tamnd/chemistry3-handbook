@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.81pt" height="115.06pt" viewBox="0 0 377.81 115.06">
 <!-- figure p2-04-mixing-dye from figs/P2/p2-04-mixing-dye.py, function mixing_dye; fig:why-mixing-dye -->
-<metadata id="m3-figure">{"name": "p2-04-mixing-dye", "source": "figs/P2/p2-04-mixing-dye.py", "function": "mixing_dye", "labels": ["fig:why-mixing-dye"], "sha256": "483f9fd7f15a404ec79d656b7132133014b4e41def60d50f6202966418f6b165", "kind": "particles", "alt": "Three moments. At the start a dark drop in a glass of clear water, and ten dye molecules side by side in a grid of 200 places. Later a cloud, and the ten have moved apart. At the end evenly coloured water, and the ten are spread over the whole grid."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-mixing-dye", "source": "figs/P2/p2-04-mixing-dye.py", "function": "mixing_dye", "labels": ["fig:why-mixing-dye"], "sha256": "17f0cf750a374359e9ca163a6edf833b6f6c8d2485bbcaf2ff43caf11a76b4bf", "kind": "particles", "alt": "Three moments. At the start a dark drop in a glass of clear water, and ten dye molecules side by side in a grid of 200 places. Later a cloud, and the ten have moved apart. At the end evenly coloured water, and the ten are spread over the whole grid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

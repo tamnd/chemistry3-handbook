@@ -31,3 +31,10 @@ title: Solutions
 3. Four moles of gas turn into two, so expect a minus sign. $2 \times 192.45 - 191.61 - 3 \times 130.68 = \qty{-198.75}{J/(mol K)}$.
 4. $W = 2^N$, so $S = R\ln 2 = \qty{5.76}{J/(mol K)}$.
 :::
+
+::: answer chk:gibbs
+1. At 100 K, $T\,\Delta S = \qty{5}{kJ/mol}$ and $\Delta G = \qty{5}{kJ/mol}$: it does not run. At 300 K, $T\,\Delta S = \qty{15}{kJ/mol}$ and $\Delta G = \qty{-5}{kJ/mol}$: it can. Watch the units. The entropy comes in joules and the enthalpy in kilojoules.
+2. $\Delta G^\circ = 44.01 - 298.15 \times 0.1189 = \qty{8.56}{kJ/mol}$. The small circle stands for vapour with a pressure of 1 bar, and at 25 °C water does not give that much vapour. The air around the towel has far less vapour in it. There a molecule of the vapour has more room and more ways, and $\Delta G$ is below zero.
+3. The heat. Water that freezes has $\Delta H < 0$, and in the freezer $\Delta H$ lies further below zero than $T\,\Delta S$. So $\Delta G = -6007 + 5787 = \qty{-220}{J/mol}$.
+4. The battery takes in heat from the room. Its entropy goes up, $T\,\Delta S = \Delta H - \Delta G = \qty{20}{kJ/mol}$, and this heat is the extra work.
+:::
