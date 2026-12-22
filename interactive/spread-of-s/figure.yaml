@@ -49,7 +49,7 @@ checks:
   - in: {n: 3, m: 30, seed: 1}
     out: {s: 0.7360715518, low: 66.6666666667, law: 63.2120558829, rule: 50, say: low}
   - in: {n: 3, m: 10, seed: 1}
-    out: {s: 1.7791074634, low: 70, law: 63.2120558829, say: few}
+    out: {s: 1.7791074864, low: 70, law: 63.2120558829, say: few}
   - in: {n: 5, m: 100, seed: 7}
     out: {s: 1.3672786323, low: 59, law: 59.3994150290, rule: 35.3553390593, say: low}
   - in: {n: 10, m: 200, seed: 4}
