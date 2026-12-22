@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.51pt" height="161.9pt" viewBox="0 0 293.51 161.9">
 <!-- figure f3-04-dummy-globe from figs/F3/f3-04-dummy-globe.py, function dummy_globe; fig:tru-dummy-globe -->
-<metadata id="m3-figure">{"name": "f3-04-dummy-globe", "source": "figs/F3/f3-04-dummy-globe.py", "function": "dummy_globe", "labels": ["fig:tru-dummy-globe"], "sha256": "29f0b1d3e60b6ed4079b04bda1ee25361913828241810a5f92b755fb0575cbbc", "kind": "apparatus", "alt": "A balance with a beam on a post. On the left hangs a glass globe with a tap and gas inside, on the right a closed, empty globe of the same size. Equal arrows point up beside both globes: the push of the air."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-dummy-globe", "source": "figs/F3/f3-04-dummy-globe.py", "function": "dummy_globe", "labels": ["fig:tru-dummy-globe"], "sha256": "bf51f6cb9edc212a56f57409580287264f657d1d778fd5a587bdd93b05601907", "kind": "apparatus", "alt": "A balance with a beam on a post. On the left hangs a glass globe with a tap and gas inside, on the right a closed, empty globe of the same size. Equal arrows point up beside both globes: the push of the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

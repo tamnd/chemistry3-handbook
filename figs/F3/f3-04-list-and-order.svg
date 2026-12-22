@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.29pt" height="182.17pt" viewBox="0 0 362.29 182.17">
 <!-- figure f3-04-list-and-order from figs/F3/f3-04-list-and-order.py, function list_and_order; fig:tru-list-and-order -->
-<metadata id="m3-figure">{"name": "f3-04-list-and-order", "source": "figs/F3/f3-04-list-and-order.py", "function": "list_and_order", "labels": ["fig:tru-list-and-order"], "sha256": "bd60a1712cb0e87dd59c2f4376efa28af899e2678f7edb52b774cc56f4b81f9f", "kind": "graph", "alt": "Left: one hundred small cards in one grey heap with a single hump between 0.062 and 0.082 percent, the mean at 0.0678. Right: the same cards in two heaps, one above the other. The heap of the first round has its mean at 0.0689, the heap of the second round at 0.0667, further to the left."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-list-and-order", "source": "figs/F3/f3-04-list-and-order.py", "function": "list_and_order", "labels": ["fig:tru-list-and-order"], "sha256": "f5af005d4d31acc1594592de0f5c252a458a99e1d1a32f61b2ab7358771285b4", "kind": "graph", "alt": "Left: one hundred small cards in one grey heap with a single hump between 0.062 and 0.082 percent, the mean at 0.0678. Right: the same cards in two heaps, one above the other. The heap of the first round has its mean at 0.0689, the heap of the second round at 0.0667, further to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

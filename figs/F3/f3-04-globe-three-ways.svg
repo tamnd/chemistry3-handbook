@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.43pt" height="131.11pt" viewBox="0 0 323.43 131.11">
 <!-- figure f3-04-globe-three-ways from figs/F3/f3-04-globe-three-ways.py, function globe_three_ways; fig:tru-globe-three-ways -->
-<metadata id="m3-figure">{"name": "f3-04-globe-three-ways", "source": "figs/F3/f3-04-globe-three-ways.py", "function": "globe_three_ways", "labels": ["fig:tru-globe-three-ways"], "sha256": "09b99fa3bb6884fd5e877ff0008cfc5c08545976de4b1cca5ad7389b2b201833", "kind": "graph", "alt": "Three rows of seven dots on an axis from 2.3750 to 2.3775 grams. With one empty weighing for all, the dots spread over 1.8 milligrams. With the last one before they spread over 1.0, and with the mean of both neighbours over 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-globe-three-ways", "source": "figs/F3/f3-04-globe-three-ways.py", "function": "globe_three_ways", "labels": ["fig:tru-globe-three-ways"], "sha256": "e80dcc3f0445a8921cfcf66cd49f4ac4a616e8645e39167ab1db419f6e3e484d", "kind": "graph", "alt": "Three rows of seven dots on an axis from 2.3750 to 2.3775 grams. With one empty weighing for all, the dots spread over 1.8 milligrams. With the last one before they spread over 1.0, and with the mean of both neighbours over 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

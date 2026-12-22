@@ -130,3 +130,10 @@ def air_in_globe(way):
 
 for _w, _s in (("one", 0.81), ("before", 0.33), ("both", 0.16)):
     assert abs(1000 * deviation(air_in_globe(_w)) - _s) < 0.005, _w
+
+
+# The acid of one apple juice in g/L, five results each (Section 4.5). The numbers are made up.
+JUICE = {"morning": [6.41, 6.43, 6.42, 6.40, 6.44], "days": [6.36, 6.47, 6.42, 6.31, 6.49],
+         "laboratories": [6.21, 6.48, 6.62, 6.35, 6.54]}
+for _k, (_m, _s) in {"morning": (6.42, 0.016), "days": (6.41, 0.075), "laboratories": (6.44, 0.16)}.items():
+    assert abs(mean(JUICE[_k]) - _m) < 1e-9 and abs(deviation(JUICE[_k]) - _s) < 0.0025, _k

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.18pt" height="121.32pt" viewBox="0 0 318.18 121.32">
 <!-- figure f3-04-correct-or-carry from figs/F3/f3-04-correct-or-carry.py, function correct_or_carry; fig:tru-correct-or-carry -->
-<metadata id="m3-figure">{"name": "f3-04-correct-or-carry", "source": "figs/F3/f3-04-correct-or-carry.py", "function": "correct_or_carry", "labels": ["fig:tru-correct-or-carry"], "sha256": "bc6ae0c28700660d19cf8283c9658bc6735be09cbabe39a408de8d1c6ac7c7f7", "kind": "graph", "alt": "Three reports on an axis from 49.92 to 50.08 grams with a dashed line at 50.059. The report as displayed is a short bar at 50.000, far from the line. The second has a long bar from 49.94 to 50.06 that just reaches the line. The third is a short bar on the line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-correct-or-carry", "source": "figs/F3/f3-04-correct-or-carry.py", "function": "correct_or_carry", "labels": ["fig:tru-correct-or-carry"], "sha256": "32618b92c37a076fecd0cfd6255efbe341009958290bb9f1775e4fdfdf23f100", "kind": "graph", "alt": "Three reports on an axis from 49.92 to 50.08 grams with a dashed line at 50.059. The report as displayed is a short bar at 50.000, far from the line. The second has a long bar from 49.94 to 50.06 that just reaches the line. The third is a short bar on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

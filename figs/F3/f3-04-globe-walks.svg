@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="166.91pt" viewBox="0 0 376.97 166.91">
 <!-- figure f3-04-globe-walks from figs/F3/f3-04-globe-walks.py, function globe_walks; fig:tru-globe-walks -->
-<metadata id="m3-figure">{"name": "f3-04-globe-walks", "source": "figs/F3/f3-04-globe-walks.py", "function": "globe_walks", "labels": ["fig:tru-globe-walks"], "sha256": "adaeda7e2c718dce7b989bc0a19195784623a15a03d75dfa9807ce4a89f79f97", "kind": "graph", "alt": "Weights in milligrams above a fixed value against the date, from 24 September to 15 October 1892. The eight empty weighings go up and down between 0.7 and 1.4 before 4 October and lie near 2.4 after 7 October. The seven full ones lie between 0.2 and 0.4 before and between 1.6 and 2.0 after. A band marks the days when the tap got new grease."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-globe-walks", "source": "figs/F3/f3-04-globe-walks.py", "function": "globe_walks", "labels": ["fig:tru-globe-walks"], "sha256": "008098584f99fe205f182ef393c4afd26be46a996d227da82501f721034fd89d", "kind": "graph", "alt": "Weights in milligrams above a fixed value against the date, from 24 September to 15 October 1892. The eight empty weighings go up and down between 0.7 and 1.4 before 4 October and lie near 2.4 after 7 October. The seven full ones lie between 0.2 and 0.4 before and between 1.6 and 2.0 after. A band marks the days when the tap got new grease."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

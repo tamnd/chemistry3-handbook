@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.12pt" height="83.58pt" viewBox="0 0 377.12 83.58">
 <!-- figure f3-04-blank-bar from figs/F3/f3-04-blank-bar.py, function blank_bar; fig:tru-blank-bar -->
-<metadata id="m3-figure">{"name": "f3-04-blank-bar", "source": "figs/F3/f3-04-blank-bar.py", "function": "blank_bar", "labels": ["fig:tru-blank-bar"], "sha256": "64be6b8f99e94f4460fd36c1c7275e4bb1ab1a4c8441a5dd1addfda52f08ed79", "kind": "drawing", "alt": "Two rows of boxes. The upper row, the analysis, has the boxes vinegar, water, indicator, the same flask and the same eye, and it needs 20.87 millilitres. The lower row, the blank, has a dashed empty box in the place of the vinegar and then the same boxes, and it needs 0.15 millilitres. The difference, 20.72 millilitres, belongs to the vinegar."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-blank-bar", "source": "figs/F3/f3-04-blank-bar.py", "function": "blank_bar", "labels": ["fig:tru-blank-bar"], "sha256": "a80f2b0b05f483d84df272c7f7299549daa2bc797b163b454fa12b071bf5ce71", "kind": "drawing", "alt": "Two rows of boxes. The upper row, the analysis, has the boxes vinegar, water, indicator, the same flask and the same eye, and it needs 20.87 millilitres. The lower row, the blank, has a dashed empty box in the place of the vinegar and then the same boxes, and it needs 0.15 millilitres. The difference, 20.72 millilitres, belongs to the vinegar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.56pt" height="128.2pt" viewBox="0 0 376.56 128.2">
 <!-- figure f3-04-four-targets from figs/F3/f3-04-four-targets.py, function four_targets; fig:tru-four-targets -->
-<metadata id="m3-figure">{"name": "f3-04-four-targets", "source": "figs/F3/f3-04-four-targets.py", "function": "four_targets", "labels": ["fig:tru-four-targets"], "sha256": "c71a530e1f16763a1a06971d065d65d7a5aede6dfc816a678a7516f2b248e066", "kind": "drawing", "alt": "Four targets with five holes each. A: the holes lie close together in the centre. B: close together, but two rings to the right of the centre. C: far apart, round the centre. D: far apart, round a point to the right of the centre. Under each target the five readings stand on a line from 98 to 104 grams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-four-targets", "source": "figs/F3/f3-04-four-targets.py", "function": "four_targets", "labels": ["fig:tru-four-targets"], "sha256": "9bfa116662ecaceb4909025cc8692c07b7cc9242d8045eea262e844006d787da", "kind": "drawing", "alt": "Four targets with five holes each. A: the holes lie close together in the centre. B: close together, but two rings to the right of the centre. C: far apart, round the centre. D: far apart, round a point to the right of the centre. Under each target the five readings stand on a line from 98 to 104 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
