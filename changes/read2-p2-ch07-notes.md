@@ -1,0 +1,1 @@
+- Fixed: the open question in the notes of P2 Chapter 7 names the late readings that do not fit its story, and one answer on frozen pineapple reads more simply.
