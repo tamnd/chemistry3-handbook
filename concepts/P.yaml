@@ -572,7 +572,7 @@
     vi: cân bằng hoá học
   forms:
     en: [chemical equilibria]
-  home: P2/05-how-far
+  home: P2/05-how-far/01-from-both-sides
   prerequisites: [chemical-reaction]
   first_met: S18
 - id: equilibrium-constant
@@ -581,7 +581,7 @@
     vi: hằng số cân bằng
   forms:
     en: [equilibrium constants]
-  home: P2/05-how-far
+  home: P2/05-how-far/02-one-number
   prerequisites: [chemical-equilibrium, amount-concentration]
   first_met: S18
 - id: rate-of-reaction

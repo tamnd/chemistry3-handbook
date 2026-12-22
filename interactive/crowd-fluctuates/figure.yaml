@@ -1,0 +1,54 @@
+# P2, chapter 5. Coins that turn with the roll of a die, simulated. All coins start with heads. In each round one throws a
+# die for each coin: heads turns when the die shows a number up to "forth", tails turns when it shows a number up to "back".
+# The part of tails goes to forth/(forth + back) from every start. The random numbers come from a fixed rule (Park and Miller),
+# so that the same choice gives the same picture. The still picture is figs/P2/p2-05-crowd-fluctuates.py.
+inputs:
+  - key: size
+    label: {en: "Coins: 1 is 24, 2 is 240, 3 is 2400", vi: "Số đồng xu: 1 là 24, 2 là 240, 3 là 2400"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: forth
+    label: {en: "Heads turns on a throw of 1 up to", vi: "Mặt ngửa lật khi xúc xắc ra từ 1 đến"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: back
+    label: {en: "Tails turns on a throw of 1 up to", vi: "Mặt sấp lật khi xúc xắc ra từ 1 đến"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: run
+    label: {en: "Run number", vi: "Lần chạy số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: want
+    label: {en: "Balance: part of tails", vi: "Cân bằng: phần mặt sấp"}
+    digits: 2
+  - key: mean
+    label: {en: "Mean of rounds 11 to 40", vi: "Trung bình vòng 11 đến 40"}
+    digits: 2
+  - key: turned
+    label: {en: "Coins that turned in the last round", vi: "Số đồng xu lật ở vòng cuối"}
+    digits: 0
+say:
+  few:
+    en: "With 24 coins the line jumps around the balance and never rests."
+    vi: "Với 24 đồng xu, đường này nhảy quanh vị trí cân bằng và không bao giờ đứng yên."
+  some:
+    en: "With 240 coins the jumps are smaller, about a third of those of 24 coins."
+    vi: "Với 240 đồng xu, các bước nhảy nhỏ hơn, chỉ còn khoảng một phần ba so với 24 đồng xu."
+  many:
+    en: "With 2400 coins the line looks still, and hundreds of coins turn in each round."
+    vi: "Với 2400 đồng xu, đường này trông như đứng yên, mà mỗi vòng vẫn có hàng trăm đồng xu lật."
+checks:
+  - in: {size: 1, forth: 2, back: 1, run: 1}
+    out: {want: 0.6667, mean: 0.6764, turned: 3, say: few}
+  - in: {size: 3, forth: 4, back: 1, run: 2}
+    out: {want: 0.8, mean: 0.7986, turned: 643, say: many}
