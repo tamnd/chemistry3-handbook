@@ -8,7 +8,7 @@ The idea is a school class. Suppose that 25 pupils stand in a hall of 50 m², an
 
 ## Divide the block
 
-::: derivation der:ato-room-of-an-atom (The room of one atom)
+::: derivation der:ato-room-of-an-atom (The room of one atom) {lean="none: one division, and the choice of a cube"}
 Take one mole of an element as a solid. Let $M$ be its mass for one mole and $\rho$ its density.
 
 1. The density is the mass for each cubic centimetre. So the volume of the mole is $M/\rho$.

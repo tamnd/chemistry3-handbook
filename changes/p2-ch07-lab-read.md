@@ -1,1 +1,0 @@
-- Fixed: two captions of the yeast lab in P2 Chapter 7. One line of a figure had no explanation, and cup A lies on the dashed line and not beside it.

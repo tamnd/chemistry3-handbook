@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-11-one-to-sixteen from figs/F4/f4-11-one-to-sixteen.py, function one_to_sixteen; fig:han-doubling -->
-<metadata id="m3-figure">{"name": "f4-11-one-to-sixteen", "source": "figs/F4/f4-11-one-to-sixteen.py", "function": "one_to_sixteen", "labels": ["fig:han-doubling"], "sha256": "40acb7d6ff5122fcf21f78051fa60c910d4511ad64bebaa845252ef5bb35ccc0", "kind": "graph", "alt": "A tree that grows from left to right. At each of four centres every branch splits into R and S, so there are 2, 4, 8 and at last 16 ends. Examples stand above: carvone with one centre, tartaric acid with two, menthol with three, glucose with four."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-one-to-sixteen", "source": "figs/F4/f4-11-one-to-sixteen.py", "function": "one_to_sixteen", "labels": ["fig:han-doubling"], "sha256": "59ab06cf8aae0beaa88cd29994f2001c6bb6ec08fa4644006048348b1122552c", "kind": "graph", "alt": "A tree that grows from left to right. At each of four centres every branch splits into R and S, so there are 2, 4, 8 and at last 16 ends. Examples stand above: carvone with one centre, tartaric acid with two, menthol with three, glucose with four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

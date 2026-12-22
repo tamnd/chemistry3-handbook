@@ -66,6 +66,10 @@ $$ (\alpha + \beta)(c_1 + c_2) = E\,(c_1 + c_2), \qquad (\alpha - \beta)(c_1 - c
 If $c_1 + c_2$ is not zero, you may divide the first equation by it, and $E = \alpha + \beta$. Then the second one demands $c_1 = c_2$, which is the sum of the waves. If $c_1 + c_2 = 0$, the wave is the difference, $c_2 = -c_1$, and the second equation gives $E = \alpha - \beta$. There is no third way. (If $\beta = 0$, both have the energy $\alpha$, as for two atoms far apart.)
 :::
 
+::: lean der:mag-two-levels
+**A computer checked this.** Lean took the two equations, a coupling $\beta$ that is not zero, and an orbital in which not both numbers are zero. It checked that there are exactly the two cases of the text. The two equations are a model of a molecule. That molecules follow them was not checked by a proof, but by measured energies.
+:::
+
 For two 1s waves $\beta$ is negative. So the sum, with $\alpha + \beta$, lies below the level of the atom, and the difference, with $\alpha - \beta$, lies above it. The nearer the atoms, the stronger the coupling, and the farther the two levels part.
 
 You can also let a computer find the two levels without any trick. Give the left wave the weight 1 and the right one the weight $x$. The first of the two equations then says $E = \alpha + \beta x$, and the second says $E = (\beta + \alpha x)/x$. For most $x$ these are two different energies, so such a mix is no orbital. This function, in the language Go, searches for the $x$ where they agree:

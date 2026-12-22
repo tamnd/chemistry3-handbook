@@ -28,7 +28,7 @@ On the left the values lie anywhere from nearly zero to more than twice $\sigma$
 
 How does it get better with more readings? We have the tool for this already. The square $s^2$ is a mean, a mean of squared distances, and we know how a mean scatters.
 
-::: derivation der:sca-s-of-s (The uncertainty of $s$)
+::: derivation der:sca-s-of-s (The uncertainty of $s$) {lean="none: an approximation, for a scatter that has nearly the shape of the bell"}
 Let $e$ be the distance of a reading from the true mean. The mean of $e^2$ is $\sigma^2$.
 
 1. How far does a single $e^2$ typically lie from $\sigma^2$? The mean square of this distance is the mean of $(e^2 - \sigma^2)^2$. Multiply out and average. It is the mean of $e^4$, minus $\sigma^4$.

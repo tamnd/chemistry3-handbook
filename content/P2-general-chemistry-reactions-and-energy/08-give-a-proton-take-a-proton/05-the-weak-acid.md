@@ -44,6 +44,10 @@ So there is one positive answer, for every weak acid and every concentration. Th
 The two sides of the balance, against the pH. The plus charge falls, the minus charge rises, and they cross once. (a) Vinegar. (b) An acid that is so dilute that most of it is split. The flat step in each blue curve is the acid when all of it is split. At the right end of (b) the hydroxide of the water takes over.
 :::
 
+::: lean der:pro-cubic
+**A computer checked this.** Take any $K_\mathrm{a}$ and $K_\mathrm{w}$ above zero, and any concentration $c$ of the acid. Lean checked that the cubic equation has exactly one positive solution, and that a positive $h$ solves it exactly when it fits all four facts. It also checked the two bounds of @der:pro-short-formula, further down. The four facts themselves went in as they are. That the constants hold for plain concentrations is right only in a dilute solution.
+:::
+
 The picture is also a way to compute. Guess a pH and compare the two sides. Too much minus? Then the pH is lower than your guess. Too much plus? Then it is higher. For vinegar, start with the whole range from 0 to 7 and halve it each time:
 
 | Try pH | plus, mol/L | minus, mol/L | so the pH is |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.41pt" height="152.55pt" viewBox="0 0 251.41 152.55">
 <!-- figure f1-08-components from figs/F1/f1-08-components.py, function components; fig:vec-components -->
-<metadata id="m3-figure">{"name": "f1-08-components", "source": "figs/F1/f1-08-components.py", "function": "components", "labels": ["fig:vec-components"], "sha256": "bb01f5ff4f30e2881d2f6c1154990547caa17f9e745a6b1a441b421101634b1c", "kind": "graph", "alt": "An arrow of 0.958 angstrom starts at the zero of two axes and points to the lower right, 37.76 degrees below the x axis. Dashed lines lead from its tip to the axes. The shadow on the x axis is r cosine alpha, 0.757 angstrom. The shadow on the y axis is r sine alpha, minus 0.587 angstrom."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-components", "source": "figs/F1/f1-08-components.py", "function": "components", "labels": ["fig:vec-components"], "sha256": "7436282df94284e6166202cd071158d50021621abd7690572ecbb37052b04bc8", "kind": "graph", "alt": "An arrow of 0.958 angstrom starts at the zero of two axes and points to the lower right, 37.76 degrees below the x axis. Dashed lines lead from its tip to the axes. The shadow on the x axis is r cosine alpha, 0.757 angstrom. The shadow on the y axis is r sine alpha, minus 0.587 angstrom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

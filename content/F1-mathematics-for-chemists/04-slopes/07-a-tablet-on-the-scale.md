@@ -116,7 +116,7 @@ A slope from the readings at 0 and 20 seconds belongs to the middle, to 10 secon
 
 Must the last column be constant? Not at all. A tablet is a solid, and perhaps only its surface fizzes. Then something else comes out.
 
-::: derivation der:slo-tablet-ball (A ball that dissolves at its surface)
+::: derivation der:slo-tablet-ball (A ball that dissolves at its surface) {lean="none: one division of two powers"}
 Think of a ball with the radius $r$. Its mass goes with $r^3$, and its surface with $r^2$. If the slope goes with the surface, and the part $x$ of the mass is left, then $r$ has shrunk by the factor $x^{1/3}$ and the surface by the factor $x^{2/3}$. The slope divided by what is left goes with
 $$ \frac{x^{2/3}}{x} = x^{-1/3}. $$ {#eq:slo-tablet-ball}
 :::

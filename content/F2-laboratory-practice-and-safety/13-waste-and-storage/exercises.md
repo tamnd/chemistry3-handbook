@@ -30,6 +30,30 @@ Half a litre of a strong acid has the pH 2. On paper, somebody adds pure water u
 (b) How many moles of acid were there at the start, and how many are there at the end?
 :::
 
+::: exercise exr:was-which-bottle {level=1 kind=context}
+Here are the five bottles of @fig:was-five and the bag for solids. Where does each leftover go?
+
+(a) Ethanol from a rinse.
+
+(b) Hexane with a little dichloromethane in it.
+
+(c) A filter paper with blue crystals of copper sulfate on it.
+
+(d) Water with a little acetic acid.
+
+(e) Water with acetic acid and copper sulfate.
+
+(f) A beaker with a liquid that still makes bubbles.
+:::
+
+::: exercise exr:was-three-gaps {level=1 kind=context}
+The label in @fig:was-problem-label hangs on a bottle that is half full. A colleague says that four things are wrong with it. In truth there are three, and the fourth is right as it is. Find the three gaps, say what should stand there, and say what is right.
+:::
+
+::: figure fig:was-problem-label {fig=f2-13-problem-label width=0.9}
+A waste label, for @exr:was-three-gaps. EtOAc is a short form of ethyl acetate.
+:::
+
 ## Two ideas at once
 
 ::: exercise exr:was-half-the-table {level=2 kind=data}
@@ -66,6 +90,32 @@ A beaker holds 1 L of a pale red solution. Somebody pours it into a bucket and a
 (d) A classmate draws 20 dots in both windows, "because the amount does not change". What went wrong?
 :::
 
+::: exercise exr:was-warm-day {level=2 kind=context views=true}
+A waste bottle holds 4.0 L of ethanol at 15 °C. In the afternoon it has 35 °C. Take one thousandth of the volume for each degree. Show the two moments in three views.
+
+(a) What you see: the bottle in the morning and in the afternoon, with the level.
+
+(b) What the particles do: two windows of the same size. Put 50 dots into the first. How many belong in the second, and why?
+
+(c) What the symbols say: write $V$, $\Delta T$ and $\Delta V$ with their numbers. What happened to the mass?
+
+(d) A bottle of 4.0 L was filled to the brim with the same 4.0 L. What is different in the afternoon?
+:::
+
+::: exercise exr:was-week-of-litres {level=2 kind=data}
+On Monday morning there are 1.2 L in a waste bottle of 5 L. @fig:was-problem-week shows what comes in on each day. The bottle may be filled to four fifths.
+
+(a) How much is in the bottle on each evening?
+
+(b) On which day must the bottle be exchanged, and for which reason not a day later?
+
+(c) What is the mean for one day? If each week is like this one, is it enough to fetch a bottle once a week?
+:::
+
+::: figure fig:was-problem-week {fig=f2-13-problem-week width=0.85}
+One week of solvent waste, for @exr:was-week-of-litres.
+:::
+
 ## An evening's work
 
 ::: exercise exr:was-class-plan {level=3 kind=context}
@@ -82,4 +132,14 @@ A row has $N$ bowls. Each bowl passes on the share $f$ of what it got, and the l
 (b) Show that the shares add up to 1 for each $f$ and each $N$.
 
 (c) Take $f = 0.1$ and a drop with $1.2 \times 10^{18}$ molecules. From which bowl on would you expect less than one molecule? Where are the molecules then?
+:::
+
+::: exercise exr:was-acetone-of-a-country {level=3 kind=estimation}
+How much acetone do the students of your country pour into waste bottles in one year, only from rinsing?
+
+(a) Write down which numbers you need, and estimate each of them. Say for each one how sure you are.
+
+(b) Calculate the volume, and compare it with something that you have seen.
+
+(c) What would two small rinses in place of one large one save in the whole country?
 :::

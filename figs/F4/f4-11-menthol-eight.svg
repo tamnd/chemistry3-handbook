@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure f4-11-menthol-eight from figs/F4/f4-11-menthol-eight.py, function menthol_eight; fig:han-menthol-eight -->
-<metadata id="m3-figure">{"name": "f4-11-menthol-eight", "source": "figs/F4/f4-11-menthol-eight.py", "function": "menthol_eight", "labels": ["fig:han-menthol-eight"], "sha256": "0ecbf4ab979feafa319e4e3da867bfe226ae635cb0aa900f44842e98e80f506f", "kind": "structure", "alt": "Eight wedge drawings of the menthol skeleton in two rows. Upper row: (1R,2S,5R), (1S,2S,5R), (1S,2R,5R) and (1R,2R,5R). Below each is its mirror image with every wedge and every letter changed. The first, (1R,2S,5R), is marked as the one from peppermint."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-menthol-eight", "source": "figs/F4/f4-11-menthol-eight.py", "function": "menthol_eight", "labels": ["fig:han-menthol-eight"], "sha256": "9db94b4e45298b36abc816fdeac62f4264ac79f56c5491fabcba8250f088279a", "kind": "structure", "alt": "Eight wedge drawings of the menthol skeleton in two rows. Upper row: (1R,2S,5R), (1S,2S,5R), (1S,2R,5R) and (1R,2R,5R). Below each is its mirror image with every wedge and every letter changed. The first, (1R,2S,5R), is marked as the one from peppermint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

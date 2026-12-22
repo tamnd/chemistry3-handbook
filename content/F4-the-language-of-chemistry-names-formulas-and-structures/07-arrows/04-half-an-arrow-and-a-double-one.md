@@ -8,7 +8,7 @@ Two more signs look like arrows that you know already, and a small detail makes 
 
 Bonds are pairs, and most of the time a pair stays together. But a bond can also break in the middle, and then each atom takes one electron. For this the full head will not do. The right side of @fig:arr-hook-and-full shows the sign that chemists use.
 
-::: definition def:arr-hook
+::: definition def:arr-hook {lean="none: a definition, with nothing to prove"}
 A **fishhook arrow** is a curved arrow with half a head. It moves *one* electron, from its tail to its head.
 :::
 

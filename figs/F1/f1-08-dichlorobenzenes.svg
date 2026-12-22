@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.5pt" height="189.9pt" viewBox="0 0 382.5 189.9">
 <!-- figure f1-08-dichlorobenzenes from figs/F1/f1-08-dichlorobenzenes.py, function dichlorobenzenes; fig:vec-dichlorobenzenes -->
-<metadata id="m3-figure">{"name": "f1-08-dichlorobenzenes", "source": "figs/F1/f1-08-dichlorobenzenes.py", "function": "dichlorobenzenes", "labels": ["fig:vec-dichlorobenzenes"], "sha256": "1e61e44c796562d0a8417bfb4443d2cce7e8e2db8bebf1d15ad344140238d3be", "kind": "drawing", "alt": "Three flat rings of six carbon atoms, each with two Cl: on neighbouring carbons, with one carbon between, and across the ring. Below each ring its two equal arrows stand tip to tail. The sums are 2.93, 1.69 and 0 debye. The measured values are 2.50, 1.72 and 0 debye."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-dichlorobenzenes", "source": "figs/F1/f1-08-dichlorobenzenes.py", "function": "dichlorobenzenes", "labels": ["fig:vec-dichlorobenzenes"], "sha256": "aba98b2c335f73a29edfd731682ff89fab345d5c94b9da02167dc7f9bb417ffe", "kind": "drawing", "alt": "Three flat rings of six carbon atoms, each with two Cl: on neighbouring carbons, with one carbon between, and across the ring. Below each ring its two equal arrows stand tip to tail. The sums are 2.93, 1.69 and 0 debye. The measured values are 2.50, 1.72 and 0 debye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

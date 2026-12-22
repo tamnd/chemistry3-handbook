@@ -1,1 +1,0 @@
-- Added: Volume F4, Chapter 2 "Symbols and Formulas", the wrong ideas about formulas, 18 problems with solutions, the summary and the notes, with 5 figures. The chapter is complete.

@@ -27,7 +27,7 @@ Call the side $x$. Let it grow by $\Delta x$ ("delta x", the change of $x$). @fi
 The new area of a square that grows on two sides. When $\Delta x$ is small, the corner is much smaller than the strips. The growth of a real sheet would be too small to see here.
 :::
 
-::: derivation der:slo-square (The slope of $x^2$)
+::: derivation der:slo-square (The slope of $x^2$) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 The area before is $x^2$ and the area after is $(x + \Delta x)^2$. Multiply it out:
 $$ (x + \Delta x)^2 = x^2 + 2x\,\Delta x + (\Delta x)^2. $$
 Take away the old area. What is left is the two strips and the corner:
@@ -45,7 +45,7 @@ The mean slope of the area for four steps from the side 3 cm. The unit is $\math
 
 None of them *is* 6. The slope at the point is the number to which they come as near as you like, if only the step is small enough. Do you want to be nearer than 0.000 001? Take a step of less than 0.000 001. This is the whole idea of the chapter, and it needs a name.
 
-::: definition def:slo-derivative (The slope at a point)
+::: definition def:slo-derivative (The slope at a point) {lean="none: a definition, with nothing to prove"}
 Let $f$ be a quantity that depends on $x$. The **derivative** of $f$ at the point $x$ is the number to which the mean slope
 $$ \frac{\Delta f}{\Delta x} = \frac{f(x + \Delta x) - f(x)}{\Delta x} $$ {#eq:slo-chord}
 comes as near as you like when the step $\Delta x$, forward or backward, is small enough. It is written
@@ -64,7 +64,7 @@ Mathematicians have a short sign for "the number to which it goes": they write $
 
 Now a formula from chemistry. One mole of a gas at 25 °C takes the volume $V = nRT/p$. If you press harder, it gets smaller. How much smaller, for a little more pressure? The pressure stands below the line, so first we need the slope of $1/x$.
 
-::: derivation der:slo-inverse (The slope of $1/x$)
+::: derivation der:slo-inverse (The slope of $1/x$) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 The change of $1/x$ is one fraction minus another. Bring them over one line:
 $$ \frac{1}{x + \Delta x} - \frac{1}{x} = \frac{x - (x + \Delta x)}{x\,(x + \Delta x)} = \frac{-\Delta x}{x\,(x + \Delta x)}. $$
 Divide by the step $\Delta x$. It cancels:

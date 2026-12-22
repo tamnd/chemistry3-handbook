@@ -28,6 +28,10 @@ How far can it go? No amount can fall below zero. For a substance that is used u
 $$ \xi_\text{max} = \text{the smallest } \frac{n_{\mathrm{J},0}}{|\nu_\mathrm{J}|} \text{ of the reactants.} $$ {#eq:eqp-xi-max}
 :::
 
+::: lean der:eqp-extent
+**A computer checked this.** The amounts at the start are not negative, and $\xi$ starts at zero. Lean checked that no amount falls below zero exactly when $\xi \le n_{\mathrm{J},0}/|\nu_\mathrm{J}|$ for each substance that is used up. For a balanced equation it also checked that the atoms of each element, and the charge, are the same at every $\xi$. Lean did not check that a reaction goes as far as $\xi_\text{max}$. Many stop earlier.
+:::
+
 In @eq:eqp-amounts each amount is a straight line against $\xi$, and @fig:eqp-extent-lines draws them for the glass. Put your finger on the axis below and move it to the right. All lines move together. The slope of each one is its stoichiometric number.
 
 ::: figure fig:eqp-extent-lines {fig=p2-01-extent-lines width=1}

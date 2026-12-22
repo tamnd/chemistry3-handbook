@@ -50,6 +50,10 @@ Now the best place. The first term is largest where $K_\mathrm{a}h/(K_\mathrm{a}
 
 $$ \beta \approx \frac{\ln 10}{4}\,c = 0.576\,c. $$ {#eq:buf-best}
 
+::: lean der:buf-capacity
+**A computer checked this.** Lean checked that the slope of @eq:buf-charge against the pH is @eq:buf-capacity, at every pH. It also checked that the buffer term has its highest point at $h = K_\mathrm{a}$ and only there. This is true for each weak acid. The balance of the charges and the two constants went in as they are, so the result is good for a dilute solution.
+:::
+
 Why is a crowd of base not better? A small portion of acid does move less base, compared to the base that is there. But it finds so little of the acid partner that this one grows by a large factor. The pH hears both. @fig:buf-capacity-curve shows the hill.
 
 ::: figure fig:buf-capacity-curve {fig=p2-09-capacity-curve width=1 interactive=capacity-curve}

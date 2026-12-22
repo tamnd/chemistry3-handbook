@@ -64,6 +64,10 @@ So one more step adds exactly 1 to the mean square, and @fig:ato-square-two-ways
 $$ \text{mean of } x^2 = \text{number of steps}. $$ {#eq:ato-mean-square}
 :::
 
+::: lean der:ato-square-root
+**A computer checked this.** After $n$ throws the coin can have fallen in $2^n$ ways. Lean took one walker for each way and checked that the mean of $x^2$ over all of them is exactly $n$, for every $n$. A thousand real walkers come only near to it. Lean did not check that a grain in water moves like a walker with a coin. That is what Perrin measured.
+:::
+
 ::: figure fig:ato-square-two-ways {fig=p1-01-square-two-ways width=1}
 One more step from the place 3. The step back loses 5 small squares and the step forward wins 7. Half of the walkers do the one and half the other, so the mean goes from 9 to 10. Try the place 5: the loss is 9 and the gain is 11.
 :::

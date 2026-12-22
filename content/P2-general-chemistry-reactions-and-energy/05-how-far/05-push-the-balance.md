@@ -51,6 +51,10 @@ Take $\Delta H^\circ$ and $\Delta S^\circ$ as constant, as in Section 4.6. Then 
 $$ \ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right). $$ {#eq:far-van-t-hoff}
 :::
 
+::: lean der:far-van-t-hoff
+**A computer checked this.** Lean checked @eq:far-van-t-hoff for any two temperatures above zero kelvin. It also checked which way the balance moves: $K$ is larger at the higher temperature exactly when $\Delta H^\circ$ is above zero. It took $\Delta H^\circ$ and $\Delta S^\circ$ as constant. How far this holds for a real reaction, only a measurement can tell.
+:::
+
 This is the equation of [van 't Hoff]{.idx}, who built the theory of moving equilibria in the 1880s [@vanthoff1896]. A reaction that takes in heat has a line that falls with $1/T$, so its $K$ grows when it gets warmer. A reaction that gives out heat does the opposite. In short, *warm favours the direction that takes in heat*. Chapter 4 has the reason. The surroundings pay or gain the entropy $\Delta H^\circ/T$, and the same heat counts for less when it is warmer.
 
 ::: example ex:far-warm-tube (The tube at 50 °C) {assume="constant-H-S"}

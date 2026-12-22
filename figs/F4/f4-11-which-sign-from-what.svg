@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f4-11-which-sign-from-what from figs/F4/f4-11-which-sign-from-what.py, function which_sign; fig:han-from-what -->
-<metadata id="m3-figure">{"name": "f4-11-which-sign-from-what", "source": "figs/F4/f4-11-which-sign-from-what.py", "function": "which_sign", "labels": ["fig:han-from-what"], "sha256": "431996ad502e0bf70ac1442f8ef0eb6cbd7757586e341a7fee7cb0c0d1dbe163", "kind": "drawing", "alt": "Left: a wedge drawing of a molecule on a sheet. Four arrows lead from it to R and S, E and Z, D and L, alpha and beta. Right: a tube with a solution between two films. One arrow leads from it to plus and minus. No arrow joins the two sides."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-which-sign-from-what", "source": "figs/F4/f4-11-which-sign-from-what.py", "function": "which_sign", "labels": ["fig:han-from-what"], "sha256": "882de205189006cb276dcd159ad3fe35810a580f7547221d33ae9a82efc61499", "kind": "drawing", "alt": "Left: a wedge drawing of a molecule on a sheet. Four arrows lead from it to R and S, E and Z, D and L, alpha and beta. Right: a tube with a solution between two films. One arrow leads from it to plus and minus. No arrow joins the two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

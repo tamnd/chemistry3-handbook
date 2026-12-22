@@ -6,6 +6,7 @@ title: Two rivers and one stone
 
 ## The question
 
+<!-- chb:allow H008 a thought experiment -->
 Put a block of limestone into the Mississippi, and another one into the Amazon. Which one lasts?
 
 Two numbers from a water analysis decide it, and the pH. You have all three. Write your guess before you start: the block in the ______ dissolves faster, because ______.

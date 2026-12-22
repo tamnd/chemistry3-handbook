@@ -61,6 +61,10 @@ $$ E = \frac{RT}{zF}\left(\ln K - \ln Q_\mathrm{r}\right). $$ {#eq:ele-distance}
 The factor in front is not zero. So $E = 0$ exactly when $\ln Q_\mathrm{r} = \ln K$, and since no two numbers have the same logarithm, exactly when $Q_\mathrm{r} = K$.
 :::
 
+::: lean der:ele-flat
+**A computer checked this.** Lean checked all three cases: $E$ is zero exactly when $Q_\mathrm{r} = K$, positive exactly when $Q_\mathrm{r}$ is smaller, and negative exactly when it is larger. It took @eq:ele-nernst and @eq:ele-k as given. A voltmeter tests those two, and it must hardly draw a current.
+:::
+
 Read the equation once more. The meter shows how far the mixture is from equilibrium, on a scale of logarithms. A new battery is a reaction that was kept from its equilibrium by the lack of a wire. A flat one has arrived. If $Q_\mathrm{r}$ is larger than $K$, the voltage is negative and the electrons go the other way.
 
 ::: pitfall pit:ele-no-electrons-lost (A flat battery has not lost its electrons)

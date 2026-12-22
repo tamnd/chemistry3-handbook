@@ -1,0 +1,58 @@
+# F2, chapter 6. The heat goes from a plate or a bath through 2.0 mm of glass into a liquid of 60 °C. The glass has 1.2 W/(m K)
+# as in the example of the section. A plate touches 50 cm2 of it and a bath 150 cm2. The layer of liquid at the wall passes
+# 1000 W/(m2 K) if it is stirred and 200 if it stands; these two numbers are chosen and not measured.
+# The still picture is figs/F2/f2-06-bath-or-bare.py.
+inputs:
+  - key: bath
+    label: {en: "The flask is: 0 on a plate, 1 in a bath", vi: "Bình đặt: 0 trên bếp, 1 trong bể"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: stir
+    label: {en: "The liquid is: 0 still, 1 stirred", vi: "Chất lỏng: 0 đứng yên, 1 được khuấy"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: p
+    label: {en: "Heat that goes in, W", vi: "Nhiệt đi vào, W"}
+    min: 10
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: outer
+    label: {en: "Outer face of the glass", vi: "Mặt ngoài của thủy tinh"}
+    unit: "°C"
+    digits: 0
+  - key: inner
+    label: {en: "Hottest place in the liquid", vi: "Chỗ nóng nhất trong chất lỏng"}
+    unit: "°C"
+    digits: 0
+say:
+  mild:
+    en: "The liquid at the wall is less than 15 degrees warmer than the rest. The thermometer in the middle tells you nearly the truth."
+    vi: "Chất lỏng sát thành ấm hơn phần còn lại chưa đến 15 độ. Nhiệt kế ở giữa cho biết gần đúng sự thật."
+  hidden:
+    en: "The thermometer in the middle shows 60 °C, and at the wall the liquid is much hotter. Nothing in the flask tells you so."
+    vi: "Nhiệt kế ở giữa chỉ 60 °C, còn sát thành chất lỏng nóng hơn nhiều. Không gì trong bình báo cho bạn biết."
+  boil:
+    en: "At the wall water would have to be above 100 °C. It boils there, and the middle is still at 60 °C."
+    vi: "Sát thành, nước lẽ ra phải trên 100 °C. Ở đó nước sôi, còn ở giữa vẫn là 60 °C."
+# From a separate program in Python: 60 + P/(hA), and P d/(lambda A) more for the outer face.
+checks:
+  - in: {bath: 0, stir: 1, p: 100}
+    out: {inner: 80, outer: 113.3333333, say: hidden}
+  - in: {bath: 1, stir: 1, p: 100}
+    out: {inner: 66.66666667, outer: 77.77777778, say: mild}
+  - in: {bath: 0, stir: 0, p: 100}
+    out: {inner: 160, outer: 193.3333333, say: boil}
+  - in: {bath: 1, stir: 0, p: 100}
+    out: {inner: 93.33333333, outer: 104.4444444, say: hidden}
+  - in: {bath: 0, stir: 1, p: 50}
+    out: {inner: 70, outer: 86.66666667, say: mild}
+  - in: {bath: 1, stir: 0, p: 40}
+    out: {inner: 73.33333333, outer: 77.77777778, say: mild}
+  - in: {bath: 0, stir: 0, p: 40}
+    out: {inner: 100, outer: 113.3333333, say: hidden}

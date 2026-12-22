@@ -36,6 +36,10 @@ $$ x_\text{max} = \text{the smaller of } \frac{n_\mathrm{A}}{a} \text{ and } \fr
 With this $x$ one of the two is at zero. That one is the limiting reactant. With three or more reactants there is one quotient for each, and the smallest one ends the reaction.
 :::
 
+::: lean der:lim-smallest-quotient
+**A computer checked this.** Lean is a program that checks a proof, step by step. It took any number of reactants, with any coefficients above zero. It checked that the largest $x$ that takes no amount below zero is the smallest quotient, and that at this $x$ at least one reactant is used up. Lean does not say that a real reaction goes that far.
+:::
+
 The quotient is the number of times that the reaction can run if only this reactant counted. Say it in these words, and you never need to learn a rule by heart.
 
 Two warnings belong to it. The rule says how far a reaction *can* go. Some reactions stop earlier, and volume P2 shows why. And the rule says nothing about how fast it goes.

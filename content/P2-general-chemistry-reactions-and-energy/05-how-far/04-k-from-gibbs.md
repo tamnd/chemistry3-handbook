@@ -34,6 +34,10 @@ While $\Delta G$ is negative, the reaction goes on to the right. When it is posi
 $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#eq:far-gibbs-constant}
 :::
 
+::: lean der:far-k-gibbs
+**A computer checked this.** Lean checked @eq:far-gibbs-quotient for any number of substances. It also checked the last step in both directions: $\Delta G$ is zero exactly when $Q_\mathrm{r} = K$, below zero exactly when $Q_\mathrm{r}$ is smaller, and above zero exactly when it is larger. That each substance brings the term $RT\ln p$ went in as it is. An ideal gas does this, and a real one does it nearly.
+:::
+
 @fig:far-downhill-line is the line @eq:far-gibbs-quotient for the brown gas. Find $K$ on it: it is the place where the line goes through zero.
 
 ::: figure fig:far-downhill-line {fig=p2-05-downhill-line width=0.8}

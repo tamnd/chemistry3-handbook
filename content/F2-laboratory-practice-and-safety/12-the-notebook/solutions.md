@@ -18,3 +18,11 @@ title: Solutions
 4. It is raw data, and a good kind, because no digit can be swapped on the way. But it does not say what stood on the scale, whether the scale was tared, or to which experiment it belongs. One line on the page with the name of the file repairs that.
 5. The time went into the three filtrations, 87 of 97 minutes. She should think about how the sand reached the paper, for example whether the sand can settle first and stay in the cup until the end. To save time while pouring in the rinse is not worth a thought, because those steps took 2 minutes each.
 :::
+
+::: answer chk:nbk-page-to-claim
+1. You can walk from the claim to the page, and there it ends. The 9.6 g is already the result of a sum, and the two displays, salt with dish and the empty dish, are not on the page. If the salt was weighed with something under it, nobody will ever find out.
+2. The scale can have made it up. Eight readings that are off by 0.05 g each can hide 0.4 g, and 0.2 g is less than that. The sentence is then "nothing was lost that this scale can see", and not "0.2 g was lost".
+3. It leaves out the fourth time, and the reader will think that there was none. The result can still be right. But whether three out of three agree or three out of four is a different claim, and the reader has a right to know which one it is.
+4. The column *why*. Salt water stays between the grains, and half as much sand holds about half as much water. So two rinses with half the water do the same work. The step says "15 mL", and the reason tells you what the 15 mL are for.
+5. The old number, the reason, the date and your initials, in words, for example "was 16.2 g, digits swapped, corrected on 24 April, L.". It is the line through the number, made by hand. And it is worth asking for a program that does this by itself.
+:::

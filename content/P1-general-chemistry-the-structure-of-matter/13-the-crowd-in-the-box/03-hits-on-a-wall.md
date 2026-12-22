@@ -24,7 +24,7 @@ Marks on a line are good for the eye. For a formula, follow one ball, as in @fig
 Left: a ball goes to and fro in a box, and up and down on the way. Each hit on the right wall gives a push. Right: at the hit the speed toward the wall turns round, and the speed along the wall stays.
 :::
 
-:::: derivation der:gas-hits (From one ball to a gas)
+:::: derivation der:gas-hits (From one ball to a gas) {lean="none: the physics is in the assumptions, and the rest is a product and a sum"}
 The box has the volume $V$ and the length $l$, so each end wall has the area $V/l$. A ball of the mass $m$ flies in it. Split its velocity into $v_x$ toward the right wall, and $v_y$ and $v_z$ along that wall.
 
 1. *One hit.* At the wall $v_x$ becomes $-v_x$. Momentum is mass times velocity. The ball had the momentum $mv_x$ toward the wall, and now it has $-mv_x$. The wall takes up the difference, $2mv_x$.

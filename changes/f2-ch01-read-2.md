@@ -1,1 +1,0 @@
-- Fixed: F2 Chapter 1 names the decision before the accident of January 2010 as the report does, gives the reasons for the two limits of 500 and 50 mg, and claims only a link and not a cause for the survey of 2012. One source that had two records has one again.

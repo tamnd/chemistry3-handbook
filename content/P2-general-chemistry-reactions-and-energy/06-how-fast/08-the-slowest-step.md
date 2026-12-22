@@ -36,6 +36,10 @@ $$ c = c_0\left(1 - e^{-k_1 t}\right) - b. $$ {#eq:fas-product-behind}
 The first term is the curve that you get if the second step takes no time. The product is behind this curve by $b$, and that is at most the part $k_1/k_2$ of $c_0$.
 :::
 
+::: lean der:fas-slow-step
+**A computer checked this.** Lean took the three lines of @mod:fas-two-steps and checked both results for every time after the start. B is never above the part $k_1/k_2$ of $c_0$. And the product is behind the curve of the first step by that much at most, and never ahead of it. A mechanism in which a step also goes back is another case, and Lean did not look at it here.
+:::
+
 If the second step is a hundred times faster, the product is never more than one percent of $c_0$ behind. You would hardly find this in a measurement, and you would see only $k_1$.
 
 The clock has other rate laws, but the same thing happens there. In the program behind @fig:fas-curves-of-the-clock the fast step has a constant 10,000 times as large as the slow one. The glass switches at 121.65 s, and the formula without $k_1$ gives 121.23 s. That is a difference of 0.4 percent. So here is the answer to the question: with a fast step that is ten times faster, the glass turns blue earlier by less than half a second. You would not see it.

@@ -100,6 +100,10 @@ The law on axes without units. One $K_\mathrm{M}$ of substrate gives half of the
 
 You know both ends of @fig:cat-half-at-km from Chapter 6. When $[\ce{S}]$ is much smaller than $K_\mathrm{M}$, you may drop it in the sum under the line. Then $r = (r_\mathrm{max}/K_\mathrm{M})\,[\ce{S}]$, a rate of order one. When $[\ce{S}]$ is much larger, the fraction is nearly 1, and $r$ no longer depends on $[\ce{S}]$: order zero. In between the reaction has no order at all.
 
+::: lean der:cat-saturation
+**A computer checked this.** Lean took the balance of the free and the busy enzymes and checked that @eq:cat-saturation follows. It also checked three things that you can see in @fig:cat-half-at-km. More substrate always gives a higher rate. The rate never reaches $r_\mathrm{max}$. And it is one half of $r_\mathrm{max}$ at $[\ce{S}] = K_\mathrm{M}$ and nowhere else. Lean took it as exact that as many pockets fill in a second as become empty. The text says this only for the time soon after the start.
+:::
+
 ::: example ex:cat-invertase (Sixteen times the sugar)
 For their invertase Michaelis and Menten found $K_\mathrm{M}$ = 16.7 mmol/L and $r_\mathrm{max}$ = 0.76 mmol/(L min) [@johnson2011]. In the thinnest of the five solutions, with 20.8 mmol/L of sugar, the start has the rate
 $$ \qty{0.76}{mmol/(L min)} \times \frac{\qty{20.8}{mmol/L}}{\qty{16.7}{mmol/L} + \qty{20.8}{mmol/L}} = \qty{0.42}{mmol/(L min)}. $$

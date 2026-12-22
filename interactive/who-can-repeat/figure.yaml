@@ -1,0 +1,42 @@
+# F2, chapter 12. Twelve details of the page on sand and salt, and five readers. Each reader brings some of the details along and
+# needs the page for the rest. A model of this book, not a measurement. The lists are those of figs/F2/_f2_12_readers.py, and the
+# still picture is figs/F2/f2-12-who-can-repeat.py.
+inputs:
+  - key: lines
+    label: {en: "Details on the page", vi: "Số chi tiết trên trang"}
+    min: 0
+    max: 12
+    step: 1
+    start: 3
+readout:
+  - key: people
+    label: {en: "People who can repeat the work", vi: "Số người làm lại được"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "With this page nobody can repeat the work, not even you tomorrow."
+    vi: "Với trang này không ai làm lại được, kể cả chính bạn vào ngày mai."
+  same:
+    en: "Somebody still lacks something. The first gap is written beside the name."
+    vi: "Có người vẫn còn thiếu chi tiết. Chỗ thiếu đầu tiên được ghi cạnh tên."
+  more:
+    en: "This detail was the last one that somebody lacked. One more person can do the work."
+    vi: "Đây là chi tiết cuối cùng mà một người còn thiếu. Thêm một người làm lại được."
+  all:
+    en: "All twelve details are there. Even a beginner can do it."
+    vi: "Đủ cả mười hai chi tiết. Ngay cả người mới học cũng làm được."
+checks:
+  - in: {lines: 0}
+    out: {people: 0, say: none}
+  - in: {lines: 3}
+    out: {people: 1, say: more}
+  - in: {lines: 4}
+    out: {people: 1, say: same}
+  - in: {lines: 8}
+    out: {people: 3, say: more}
+  - in: {lines: 10}
+    out: {people: 4, say: more}
+  - in: {lines: 12}
+    out: {people: 5, say: all}
+# By hand: a reader can do the work when the last detail that he lacks is on the page. These are the details 3, 5, 8, 10 and 12.

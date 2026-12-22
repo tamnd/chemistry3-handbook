@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.58pt" height="130.09pt" viewBox="0 0 232.58 130.09">
 <!-- figure f1-08-law-of-cosines from figs/F1/f1-08-law-of-cosines.py, function law_of_cosines; fig:vec-law-of-cosines -->
-<metadata id="m3-figure">{"name": "f1-08-law-of-cosines", "source": "figs/F1/f1-08-law-of-cosines.py", "function": "law_of_cosines", "labels": ["fig:vec-law-of-cosines"], "sha256": "d89b3f1406e169ddb302eda590be199c49cca553dd71ba5cecb8d04c1e488bd9", "kind": "drawing", "alt": "A triangle with the sides a at the bottom, b on the left and d on the right. The angle between a and b is theta. A dashed line falls from the top onto a and has the length b sine theta. It cuts a into b cosine theta and a minus b cosine theta."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-law-of-cosines", "source": "figs/F1/f1-08-law-of-cosines.py", "function": "law_of_cosines", "labels": ["fig:vec-law-of-cosines"], "sha256": "eade5cd30f790bb47fc0e8571e1a87447f16f7ab72de8ea203417c25e2720214", "kind": "drawing", "alt": "A triangle with the sides a at the bottom, b on the left and d on the right. The angle between a and b is theta. A dashed line falls from the top onto a and has the length b sine theta. It cuts a into b cosine theta and a minus b cosine theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

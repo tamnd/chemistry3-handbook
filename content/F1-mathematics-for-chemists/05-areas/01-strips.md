@@ -68,6 +68,10 @@ $$ \text{gap} = \Delta x\,\bigl(f(b) - f(a)\bigr). $$ {#eq:are-gap}
 The height of the column does not depend on the strips. Its width does. Thin strips make a thin column.
 :::
 
+::: lean der:are-bounds
+**A computer checked this.** Lean checked @eq:are-gap for any curve and any number of strips. For a curve that never falls between $a$ and $b$ it also checked that the area is at least the low sum and at most the high sum. The curve may be bent, and it may even jump.
+:::
+
 ::: figure fig:are-more-strips {fig=f1-05-more-strips width=1 interactive=ice-strips}
 The same way with 5, 10 and 25 strips. The dark boxes are the gap between the low sum and the high sum. On the right of each picture they stand in one column. It keeps its height and gets thinner.
 :::
@@ -78,7 +82,7 @@ Test it. The curve rises by 37.35 − 2.01 = 35.34 J/K. Times 50 K this is 1767 
 
 The low sums climb, the high sums come down, and the gap goes away. Only one number lies between them all. This number gets a name.
 
-::: definition def:are-integral (The area as a number)
+::: definition def:are-integral (The area as a number) {lean="none: a definition, with nothing to prove"}
 Let $f$ be a quantity that depends on $x$. Cut the way from $a$ to $b$ into strips of the width $\Delta x$ and add up height times width. The **integral** of $f$ from $a$ to $b$ is the number to which this sum comes as near as you like when the strips are thin enough. It is written
 $$ \int_a^b f\,\mathrm{d}x. $$ {#eq:are-integral}
 :::

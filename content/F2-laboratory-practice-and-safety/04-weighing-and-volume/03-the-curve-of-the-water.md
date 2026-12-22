@@ -14,6 +14,7 @@ Water molecules pull at each other, and that is why a drop holds together. They 
 Water at two walls. (a) The glass pulls at the water, and the edge climbs. (b) Wax hardly pulls at it, and the edge bends down. The molecules are drawn far too large: a real edge of 3 mm is about ten million molecules high.
 :::
 
+<!-- chb:allow H008 a candle that does not burn, an old glass and water: the safety reader found no danger -->
 Wax does not pull like this. Rub a stripe down the inside of an old glass with a candle, fill it, and look along the surface. At the stripe the edge does not climb.
 
 That little test tells you more than you asked for. A fingerprint is grease, and grease acts like wax. If the edge of the water in a tube is torn, or drops hang on the wall above it, the glass is not clean. On clean glass water runs off as one even film [@lembeck1974]. No reading from a greasy tube can be trusted, however good your eyes are.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure f1-08-water-three-views from figs/F1/f1-08-water-three-views.py, function water_three_views; fig:vec-water-three-views -->
-<metadata id="m3-figure">{"name": "f1-08-water-three-views", "source": "figs/F1/f1-08-water-three-views.py", "function": "water_three_views", "labels": ["fig:vec-water-three-views"], "sha256": "47dd3aa8a1f22c44b552fbafb9659dd9179b6e0582261b717b513cbb4a49409f", "kind": "three-views", "alt": "Three views of water. What you see: a drop that hangs. What the particles do: one bent molecule with an arrow from the oxygen to each hydrogen. What the symbols say: the first arrow is minus 0.757, minus 0.587, 0, and the second one is 0.757, minus 0.587, 0, in angstrom."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-water-three-views", "source": "figs/F1/f1-08-water-three-views.py", "function": "water_three_views", "labels": ["fig:vec-water-three-views"], "sha256": "f0b490815f4e0801b5e7396610cd6131877fd51562627271efc0b1276cd36eb2", "kind": "three-views", "alt": "Three views of water. What you see: a drop that hangs. What the particles do: one bent molecule with an arrow from the oxygen to each hydrogen. What the symbols say: the first arrow is minus 0.757, minus 0.587, 0, and the second one is 0.757, minus 0.587, 0, in angstrom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

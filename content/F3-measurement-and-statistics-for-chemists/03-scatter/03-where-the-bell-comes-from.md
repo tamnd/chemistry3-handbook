@@ -38,7 +38,7 @@ The heap of coins turns into the bell. All ways for 2, 10 and 50 coins, as share
 
 It does not have to be coins. Take dice, or pushes of different sizes, or causes that push up rarely but strongly. As long as there are many of them and none rules over the rest, the sum comes close to the same curve. This is a theorem of mathematics, the [central limit theorem]{.idx}, and we use it without its proof.
 
-::: model mod:sca-bell (The bell curve)
+::: model mod:sca-bell (The bell curve) {lean="none: a model of the scatter of real readings"}
 Assume three things about a reading:
 
 - Many causes push it, and their pushes add.

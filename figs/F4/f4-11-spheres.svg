@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="185.12pt" viewBox="0 0 311.12 185.12">
 <!-- figure f4-11-spheres from figs/F4/f4-11-spheres.py, function spheres; fig:han-spheres -->
-<metadata id="m3-figure">{"name": "f4-11-spheres", "source": "figs/F4/f4-11-spheres.py", "function": "spheres", "labels": ["fig:han-spheres"], "sha256": "db92f2831dacd14c86fe8b952010c73161cafe8fc33d1e1316b143ec8da4654f", "kind": "drawing", "alt": "A carbon atom in the middle of two circles. On the first circle are N above, C at the left, C at the right and H below. On the second circle are H and H behind the nitrogen, S, H and H behind the left carbon, and O, O and a copy of O behind the right one."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-spheres", "source": "figs/F4/f4-11-spheres.py", "function": "spheres", "labels": ["fig:han-spheres"], "sha256": "7ad91fbff49acd7dc863f289c3a53a03a9fae2c64a2eccef75122cad915c5510", "kind": "drawing", "alt": "A carbon atom in the middle of two circles. On the first circle are N above, C at the left, C at the right and H below. On the second circle are H and H behind the nitrogen, S, H and H behind the left carbon, and O, O and a copy of O behind the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

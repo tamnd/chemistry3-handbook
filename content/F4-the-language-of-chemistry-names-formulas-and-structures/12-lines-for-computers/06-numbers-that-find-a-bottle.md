@@ -155,6 +155,12 @@ A right number can also be on the wrong page. PubChem has a record of β-D-gluco
 The check digit is right and the substance is wrong. Only a look at a second source finds it.
 :::
 
+Codes are easy to confuse with the thing itself. @fig:smi-three-views puts them back in their place. The powder is in the jar. The molecule has 24 atoms. The drawing and the codes are marks on paper about it.
+
+::: figure fig:smi-three-views {fig=f4-12-three-views-line width=1}
+Caffeine as a powder, as a molecule and as codes.
+:::
+
 This is the habit that the whole section comes down to. Use one code to find the bottle and another kind of code to check it, as in @fig:smi-shelf. A code that points finds things fast. A code that describes tells you if you found the right thing.
 
 ::: figure fig:smi-shelf {fig=f4-12-from-line-to-shelf width=1}

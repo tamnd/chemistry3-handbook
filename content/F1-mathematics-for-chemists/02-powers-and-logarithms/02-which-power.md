@@ -20,7 +20,7 @@ You found the rounds by *dividing*, although the pieces of DNA multiply. The pla
 
 ## A question with a short name {#sec:lgs-question}
 
-::: definition def:lgs-logarithm (Logarithm)
+::: definition def:lgs-logarithm (Logarithm) {lean="none: a definition, with nothing to prove"}
 The **decimal logarithm** of a positive number $x$ is the exponent that turns 10 into $x$. It is written $\log_{10} x$:
 $$ y = \log_{10} x \qquad\text{means}\qquad 10^y = x. $$
 :::
@@ -54,7 +54,7 @@ Look at the lengths on the ruler once more. The way from 1 to 6 is the way from 
 The three rules as lengths. (a) Times 3: put the length of 3 behind the length of 2. (b) Divided by 2: take the length of 2 away from the length of 10. (c) Two to the power of 3: put the length of 2 three times.
 :::
 
-::: derivation der:lgs-rules (The three rules of logarithms)
+::: derivation der:lgs-rules (The three rules of logarithms) {lean="none: the library Mathlib has these three rules, and other proofs use them"}
 Take two positive numbers $a$ and $b$. Call their logarithms $p$ and $q$. This is the same as saying
 <!-- chb:allow U003, U004 the letters are pure numbers, and p and q are exponents -->
 $$ a = 10^p, \qquad b = 10^q. $$

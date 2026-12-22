@@ -69,6 +69,21 @@ Stand A. Stand B falls over to the back, and stand C cannot lose its heat.
 In stand B the weight hangs beyond the short side of the foot. It may stand for a while. When the flask is filled, or when somebody touches it, it tips. In stand C everything looks good until the liquid boils too hard. Then the plate has to go away, and it cannot, because the flask stands on it. The clamp must hold the flask, so that the plate can go. In stand A the lifting table goes down, and the flask stays where it is.
 :::
 
+::: answer exr:bat-find-the-faults
+1. A stopper on the condenser, the cooling water the wrong way round, no clamp at the condenser, a bath that is higher than the liquid, and the probe outside the bath.
+2. See the solution.
+3. All five are repaired before the heat goes on. The stopper and the probe are the two that can hurt somebody soonest.
+4. The cooling water.
+:::
+
+::: solution exr:bat-find-the-faults
+With the stopper the pressure rises when the liquid gets warm, until the glass gives way. The probe measures the air, so the plate heats the bath without an end, and an oil bath begins to smoke and burn. The condenser has no clamp of its own. It leans on the joint, the joint opens, and the vapour comes out right above the plate. The bath heats dry glass above the liquid, and what splashes there dries and burns on.
+
+The water comes in above and leaves below faster than it comes in, so the jacket is nearly empty. Only its lowest part takes heat away. The vapour climbs until it finds enough cold wall, and this is the high ring. The ring is not a sixth fault. It is the sign by which a person at the bench would notice one.
+
+The order of the repairs matters little while the heat is off. It matters that nobody switches it on after the first three have been found.
+:::
+
 ::: answer exr:bat-draw-the-parts
 1. In at the lower arm, out at the upper one.
 2. The liquid is in the flask, the vapour goes up to the ring, and the drops run down on the wall.
@@ -111,13 +126,17 @@ At its boiling point a liquid takes a little less heat to evaporate than at 25 �
 4. About 19 째C.
 :::
 
-::: solution exr:bat-two-curves
-At 30 minutes no more reagent comes in. In flask A the temperature falls at once, because the heat came with the drops. In flask B it hardly falls for five minutes and is still at 6 째C after an hour. Something in it goes on giving heat, and this can only be reagent that was waiting.
+:::: solution exr:bat-two-curves
+At 30 minutes no more reagent comes in. In flask A the temperature falls at once, because the heat came with the drops. In flask B it hardly falls for five minutes and is still at 6 째C after an hour (@fig:bat-two-additions). Something in it goes on giving heat, and this can only be reagent that was waiting.
 
 In the first ten minutes flask B is colder than flask A. That can have two reasons, less heat or a better bath, and the curve does not tell you which. So the chemist would stop at ten minutes and watch: does the curve fall at once?
 
 The 42 percent hold 4.2 kJ. If nothing takes the heat away, 100 g get $4200/418 = \qty{10}{K}$ warmer, from 9.3 째C to about 19 째C. In this small and weak example that is harmless. With a solution ten times as strong it would be 100 K.
+
+::: figure fig:bat-two-additions {fig=f2-06-problem-two-additions width=1}
+The two curves. The points are the values of the table.
 :::
+::::
 
 ::: answer exr:bat-twice-the-batch
 1. 2, 1.59 and 1.26.

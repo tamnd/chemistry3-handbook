@@ -27,7 +27,7 @@ $$ \frac{\qty{1.58}{kPa}}{\qty{101.3}{kPa}} = 0.0156, \qquad 0.0156 \times \qty{
 The rest, 40.2 mmol, is dry air, and 20.95 percent of it is oxygen:
 $$ 0.2095 \times \qty{40.2}{mmol} = \qty{8.4}{mmol}. $$
 
-A second way gives the same size. A litre of air has a mass of about 1.2 g, and 23 percent of it is oxygen. That is 0.27 g, and with 32 g/mol it is 8.5 mmol.
+A second way gives the same size. A litre of this air has a mass of 1.18 g, and 23 percent of it is oxygen. That is 0.27 g, and with 32 g/mol it is 8.5 mmol.
 :::
 
 Is 8.4 mmol much? It depends on what stands beside it. Think of a chemist who has made 1 mmol of a new compound, two tenths of a gram and the work of a week. Each of its molecules takes up one molecule of oxygen and is lost. @fig:air-flask puts the three amounts side by side.
@@ -36,7 +36,7 @@ Is 8.4 mmol much? It depends on what stands beside it. Think of a chemist who ha
 What one litre of air brings, beside a batch of 1 mmol. The oxygen would be enough for more than eight such batches.
 :::
 
-One litre of air can destroy the batch more than eight times over. Turn the question round: how much air is enough for all of it? $1/8.4$ of a litre, 120 mL, not even a cup. And 1 percent of the batch goes with 1.2 mL, a bubble as large as a grape. So "I opened it only for a moment" is no answer.
+One litre of air can destroy the batch more than eight times over. Turn the question round: how much air is enough for all of it? $1/8.4$ of a litre, 120 mL, not even a cup. And 1 percent of the batch goes with 1.2 mL, a bubble as large as a small grape. So "I opened it only for a moment" is no answer.
 
 A factory that makes a thousand moles of the same compound has another view. For it a litre of air is less than one part in a hundred thousand, and nobody would notice. The small batch is the difficult one.
 
@@ -72,9 +72,9 @@ The third bar of @fig:air-fast-and-slow is a strange one. It says that a *large 
 
 Heat is made in the whole heap, wherever oxygen gets in. It leaves only through the outside. Compare a cube of 25 mm with a cube of 100 mm. The side is four times as long, so the volume is $4^3 = 64$ times as large, but the surface only $4^2 = 16$ times. Each square centimetre of the large cube must let out $64/16 = 4$ times as much heat. If it cannot, the inside gets warmer, the reaction gets faster, and more heat comes.
 
-These two cubes are no invention. The law tests a powder in these two sizes, in an oven at 140 °C. A substance that heats itself in the small cube gets the word "Danger". One that does it only in the large cube gets "Warning", or no class at all if it needs still more [@clp2026].
+These two cubes are no invention. The law tests a powder in these two sizes, in an oven at 140 °C. A substance that heats itself in the small cube gets the word "Danger". One that does it only in the large cube gets "Warning". It gets no class at all if it is sold in small packages and stays quiet in a cooler oven [@clp2026].
 
-You can meet such a heap in a home. Linseed oil, which makes wood shine, dries because it takes up oxygen, and that gives off heat. On a table the heat is gone at once. In a heap of oily rags in a corner it stays, and such heaps start fires in homes and workshops. A safety office of a university gives the way out: the rags are spread flat, one by one, outdoors, until they are dry and hard [@woolington2018]. One layer has much surface and little inside.
+You can meet such a heap in a home. Linseed oil, which makes wood shine, dries because it takes up oxygen, and that gives off heat. On a table the heat is gone at once. In a heap of oily rags in a corner it stays, and such heaps start fires in homes and workshops. A safety office of a university gives the way out. The rags are spread flat, one by one, outdoors on concrete or on a metal rack. They lie out of the sun, with their corners held down against the wind, until they are dry and hard. After that they can be thrown away [@woolington2018]. While they are wet with oil, they never lie in a heap, and never in a bin with other waste. One layer has much surface and little inside.
 
 ## Four sentences under one flame {#sec:air-labels}
 
@@ -84,7 +84,7 @@ How does a chemist know that a bottle holds such a substance? Look at the four l
 A part of four labels. The pictogram and the signal word are the same each time, and only the sentence tells what air or water does. The sentence of (d) is shortened.
 :::
 
-The flame does not help here. It says that something can burn, and it says the same on a can of lamp oil. The sentence below it makes the difference, and each one asks for another kind of care. @fig:air-care sorts them.
+The flame does not help here. It says that something can burn, and it says the same on a bottle of nail polish remover. The sentence below it makes the difference, and each one asks for another kind of care. @fig:air-care sorts them.
 
 ::: figure fig:air-care {fig=f2-11-class-and-care width=1}
 Four classes, the codes of their sentences, and what the store does [@clp2026]. The colours are only to help the eye.

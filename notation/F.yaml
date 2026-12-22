@@ -428,6 +428,18 @@ symbols:
     concept: ""
     volume: F1/11-counting-and-chance
     local: true
+  - latex: \bar k
+    macro: ""
+    meaning: mean of a count
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: \sigma
+    macro: ""
+    meaning: spread of a count, its standard deviation when all chances are known
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
   - latex: f
     macro: ""
     meaning: share of an acid that has split
@@ -665,6 +677,12 @@ symbols:
     meaning: Birge ratio
     concept: ""
     volume: F3/13-the-constants
+    local: true
+  - latex: R
+    macro: ""
+    meaning: number of heavy atoms for each light atom
+    concept: ""
+    volume: F3/12-atomic-weights
     local: true
   - latex: \delta
     macro: ""

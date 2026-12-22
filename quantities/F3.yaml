@@ -254,6 +254,11 @@
   dim: 1
   unit: 1
   home: F3/12-atomic-weights
+- symbol: R
+  name: number of heavy atoms for each light atom
+  dim: 1
+  unit: 1
+  home: F3/12-atomic-weights
 - symbol: A_\mathrm{r}
   name: atomic weight of an element in one sample
   dim: 1

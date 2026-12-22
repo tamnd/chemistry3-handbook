@@ -16,7 +16,7 @@ So a litre of water on a scale should show 1.2 g too little? Nearly. The scale h
 One kilogram of water and one kilogram of steel. Each is held up by the weight of the air whose place it takes. The two cubes are drawn to the same scale, and the arrows are not.
 :::
 
-::: derivation der:tru-air (What the balance shows, and what is there)
+::: derivation der:tru-air (What the balance shows, and what is there) {lean="none: one equation solved for the mass"}
 A body has the mass $m$ and the density $\rho$. The balance shows $D$. The air has the density $\rho_\mathrm{air}$ and the steel of the weights $\rho_\mathrm{steel}$.
 
 1. The body takes the volume $m/\rho$. So it pushes away air of the mass $m\,\rho_\mathrm{air}/\rho$, and the pan feels only $m\,(1 - \rho_\mathrm{air}/\rho)$.

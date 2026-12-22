@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-11-d-and-l from figs/F4/f4-11-d-and-l.py, function d_and_l; fig:han-d-l -->
-<metadata id="m3-figure">{"name": "f4-11-d-and-l", "source": "figs/F4/f4-11-d-and-l.py", "function": "d_and_l", "labels": ["fig:han-d-l"], "sha256": "ede6c661df257c9a246b640a346ffa324712c000218c7d31b31f374345175bad", "kind": "structure", "alt": "Four crosses. D-glyceraldehyde with OH at the right. D-glucose, whose lowest rung has OH at the right too. L-glyceraldehyde with OH at the left. L-alanine with COOH above and NH2 at the left. A band marks the rung that is compared."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-d-and-l", "source": "figs/F4/f4-11-d-and-l.py", "function": "d_and_l", "labels": ["fig:han-d-l"], "sha256": "92abf855928646277f2958ca2b717867759fc8a8ba34527f2360ced6a39c372c", "kind": "structure", "alt": "Four crosses. D-glyceraldehyde with OH at the right. D-glucose, whose lowest rung has OH at the right too. L-glyceraldehyde with OH at the left. L-alanine with COOH above and NH2 at the left. A band marks the rung that is compared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

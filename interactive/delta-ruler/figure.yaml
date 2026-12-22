@@ -1,0 +1,40 @@
+# F3, chapter 12. The ruler of the hydrogen delta with a zoom. The slider halves the length of the ruler that is in view, step by
+# step. The ranges are those of the USGS report of 2002 (refs/usgsranges2002.yaml), the rivers those of usgs-rivers-2000, and the
+# glasses those of NIST TN 1900, example E33. The still picture is figs/F3/f3-12-delta-ruler.py.
+inputs:
+  - key: z
+    label: {en: "Zoom", vi: "Phóng to"}
+    min: 0
+    max: 5
+    step: 0.5
+    start: 0
+readout:
+  - key: span
+    label: {en: "Ruler in view", vi: "Đoạn thước đang thấy"}
+    unit: "‰"
+    digits: 0
+  - key: atoms
+    label: {en: "From end to end, heavy atoms for a million light ones", vi: "Từ đầu đến cuối, số nguyên tử nặng ứng với một triệu nguyên tử nhẹ"}
+    digits: 0
+say:
+  all:
+    en: "The whole ruler. At the left end there is no heavy atom at all. The two glasses cannot be told apart. Zoom in."
+    vi: "Cả cây thước. Ở đầu bên trái không có nguyên tử nặng nào. Chưa phân biệt được hai cốc. Hãy phóng to."
+  waters:
+    en: "The natural waters fill a part of the ruler, and the rivers of one country a smaller part."
+    vi: "Nước trong tự nhiên chiếm một phần của thước, còn các con sông của một nước chỉ chiếm một phần nhỏ hơn."
+  near:
+    en: "Near the standard. The tap water is to the left of it and the juice to the right."
+    vi: "Gần nước chuẩn. Nước máy nằm bên trái và nước cam nằm bên phải."
+  glasses:
+    en: "The two glasses stand far apart. The bars show one standard uncertainty."
+    vi: "Hai cốc nằm cách xa nhau. Vạch ngang cho biết một độ không đảm bảo chuẩn."
+# By hand: the ruler in view is 2000 / 2^z permil long, so 2000, 250 and 62.5 for z = 0, 3 and 5 around the middle, and one
+# permil is 0.15576 heavy atoms for a million light ones.
+checks:
+  - in: {z: 0}
+    out: {span: 2000, atoms: 311.52, say: all}
+  - in: {z: 3}
+    out: {span: 250, atoms: 38.94, say: near}
+  - in: {z: 5}
+    out: {span: 62.5, atoms: 9.735, say: glasses}
