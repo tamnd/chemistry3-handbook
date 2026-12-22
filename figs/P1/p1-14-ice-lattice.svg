@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="180.87pt" viewBox="0 0 373.62 180.87">
 <!-- figure p1-14-ice-lattice from figs/P1/p1-14-ice-lattice.py, function ice_lattice; fig:sti-ice-lattice -->
-<metadata id="m3-figure">{"name": "p1-14-ice-lattice", "source": "figs/P1/p1-14-ice-lattice.py", "function": "ice_lattice", "labels": ["fig:sti-ice-lattice"], "sha256": "4c1e02e216d34158d3ba07f915521c5f0280d4ab2e3f073f8d978fb7a64729a7", "kind": "molecule-3d", "text": "ticks", "alt": "Left: a water molecule in the middle of four others. Its two hydrogens point at the oxygen atoms of two neighbours, and the other two neighbours each point a hydrogen at its oxygen. Right: oxygen atoms seen from above, joined by dashed lines to rings of six with an empty middle."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-ice-lattice", "source": "figs/P1/p1-14-ice-lattice.py", "function": "ice_lattice", "labels": ["fig:sti-ice-lattice"], "sha256": "df214c97472b185087db0616d67e36865072a9b0bb830420554b807854a00956", "kind": "molecule-3d", "text": "ticks", "alt": "Left: a water molecule in the middle of four others. Its two hydrogens point at the oxygen atoms of two neighbours, and the other two neighbours each point a hydrogen at its oxygen. Right: oxygen atoms seen from above, joined by dashed lines to rings of six with an empty middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
