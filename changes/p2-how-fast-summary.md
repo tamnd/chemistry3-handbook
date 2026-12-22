@@ -1,0 +1,1 @@
+- Added: The summary and the notes of "How Fast?". The text of the chapter is complete.
