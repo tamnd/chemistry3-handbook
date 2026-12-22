@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="153.66pt" viewBox="0 0 374.15 153.66">
 <!-- figure f1-04-water-density from figs/F1/f1-04-water-density.py, function water_density; fig:slo-water-density -->
-<metadata id="m3-figure">{"name": "f1-04-water-density", "source": "figs/F1/f1-04-water-density.py", "function": "water_density", "labels": ["fig:slo-water-density"], "sha256": "3edcb4d5463ad5c3a4d5add3f0e56fc7964bee375568db9a17fe8a5d1ad5feb0", "kind": "graph", "alt": "(a) The density of water from 1 to 10 degrees Celsius: it rises, has a flat top near 4 degrees, and falls. (b) The slopes between neighbours lie nearly on a straight line that falls. They are positive below 4 degrees and negative above, and the line crosses zero at 3.98 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-water-density", "source": "figs/F1/f1-04-water-density.py", "function": "water_density", "labels": ["fig:slo-water-density"], "sha256": "8339d890aabc7238d9f3217218341a1d6f1843ca7eef6750ceb1a5388464ad7b", "kind": "graph", "alt": "(a) The density of water from 1 to 10 degrees Celsius: it rises, has a flat top near 4 degrees, and falls. (b) The slopes between neighbours lie nearly on a straight line that falls. They are positive below 4 degrees and negative above, and the line crosses zero at 3.98 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

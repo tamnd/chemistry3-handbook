@@ -6,6 +6,7 @@ that the text gives from them is checked here with an `assert`.
 
 import math
 import os
+import random
 
 import numpy as np
 
@@ -174,3 +175,42 @@ assert all(0.999 < grown(FULLEST + d) / grown(FULLEST) < 1 for d in (-1, 1))
 MAYS = [air(y, 5)[1] for y in (1995, 2005, 2015, 2025)]
 assert MAYS == [363.16, 382.05, 404.51, 429.66]
 assert [round((b - a) / 10, 3) for a, b in zip(MAYS, MAYS[1:], strict=False)] == [1.889, 2.246, 2.515]
+
+
+# ------------------------------------------------------------------------------- the home lab slo-tablet, simulated
+LOST, SHAKE = 0.5, 0.006                               # g, the loss at the end and the random error of a reading
+
+
+def tablet_k(celsius):
+    """The slope over what is left, in 1/s: an invented rule that doubles for each 12 degrees."""
+    return 0.025 * 2 ** ((celsius - 22) / 12)
+
+
+LAST = {10: 420, 22: 240, 34: 120}                     # s, the last reading of each run
+
+
+def _tablets():
+    """The loss in g at each 5 s for the three runs, as the scale shows it, with the fixed seed 1."""
+    rng, runs = random.Random(1), {}
+    for celsius, last in LAST.items():
+        k = tablet_k(celsius)
+        runs[celsius] = {0: 0.0} | {t: round(LOST * (1 - math.exp(-k * t)) + rng.gauss(0, SHAKE), 2)
+                                    for t in range(5, last + 1, 5)}
+    return runs
+
+
+TABLET = _tablets()
+TABLET_END = {c: round(sum(r[LAST[c] - d] for d in (0, 5, 10)) / 3, 2) for c, r in TABLET.items()}
+
+
+def tablet_slope(celsius, middle, run):
+    """(slope in g/s, what is left in g, the quotient in 1/s) from the readings run/2 before and after the middle."""
+    r = TABLET[celsius]
+    s, left = (r[middle + run // 2] - r[middle - run // 2]) / run, TABLET_END[celsius] - r[middle]
+    return s, left, s / left
+
+
+assert [tablet_k(c) for c in LAST] == [0.0125, 0.025, 0.05] and TABLET_END == {10: 0.49, 22: 0.50, 34: 0.51}
+assert [round(tablet_slope(10, m, 40)[2], 4) for m in (20, 60, 120)] == [0.0125, 0.0141, 0.0125]
+assert [round(tablet_slope(22, m, 20)[2], 3) for m in (10, 30, 50)] == [0.024, 0.028, 0.020]
+assert [round(tablet_slope(34, m, d)[2], 3) for m, d in ((5, 10), (15, 10), (30, 20))] == [0.050, 0.050, 0.046]

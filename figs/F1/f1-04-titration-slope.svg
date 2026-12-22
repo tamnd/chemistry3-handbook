@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.31pt" height="238.75pt" viewBox="0 0 239.31 238.75">
 <!-- figure f1-04-titration-slope from figs/F1/f1-04-titration-slope.py, function titration_slope; fig:slo-titration-slope -->
-<metadata id="m3-figure">{"name": "f1-04-titration-slope", "source": "figs/F1/f1-04-titration-slope.py", "function": "titration_slope", "labels": ["fig:slo-titration-slope"], "sha256": "249fb42dad48c3d49edb93419fb41c8ed1ebed2cafcf30845dcb9ef8f88211da", "kind": "graph", "alt": "Two graphs against the volume of base from 0 to 35 millilitres. Above, the pH rises slowly from 2.9, leaps from about 7 to 10 at 24.15 millilitres, and rises slowly again. Below, the slope is small, has one tall and thin peak at 24.15 millilitres that goes out of the picture, and is small again."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-titration-slope", "source": "figs/F1/f1-04-titration-slope.py", "function": "titration_slope", "labels": ["fig:slo-titration-slope"], "sha256": "2dcbae570bf54e883d264f8cc06c93a755379c7f79f59a6edda3b6b5cb4ee1c4", "kind": "graph", "alt": "Two graphs against the volume of base from 0 to 35 millilitres. Above, the pH rises slowly from 2.9, leaps from about 7 to 10 at 24.15 millilitres, and rises slowly again. Below, the slope is small, has one tall and thin peak at 24.15 millilitres that goes out of the picture, and is small again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

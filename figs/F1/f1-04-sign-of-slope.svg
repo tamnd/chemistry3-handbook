@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.9pt" height="236.41pt" viewBox="0 0 282.9 236.41">
 <!-- figure f1-04-sign-of-slope from figs/F1/f1-04-sign-of-slope.py, function sign_of_slope; fig:slo-sign-of-slope -->
-<metadata id="m3-figure">{"name": "f1-04-sign-of-slope", "source": "figs/F1/f1-04-sign-of-slope.py", "function": "sign_of_slope", "labels": ["fig:slo-sign-of-slope"], "sha256": "82a16f3b0fbb11c61626bd09eaaa00fff99839682e946bf9be41183485528e3b", "kind": "graph", "alt": "Two graphs over three days, one above the other. Above, the amount of technetium rises from zero, has a flat top after 22.8 hours and falls slowly. Below, its slope starts at 0.92 per hour, is zero at the same time, and is a little below zero after it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-sign-of-slope", "source": "figs/F1/f1-04-sign-of-slope.py", "function": "sign_of_slope", "labels": ["fig:slo-sign-of-slope"], "sha256": "d8500f5e1661b341988b557388ec88d93ed02705bad88f20cbbe095efdf4159f", "kind": "graph", "alt": "Two graphs over three days, one above the other. Above, the amount of technetium rises from zero, has a flat top after 22.8 hours and falls slowly. Below, its slope starts at 0.92 per hour, is zero at the same time, and is a little below zero after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

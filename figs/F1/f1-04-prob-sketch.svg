@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.25pt" height="135.61pt" viewBox="0 0 296.25 135.61">
 <!-- figure f1-04-prob-sketch from figs/F1/f1-04-prob-sketch.py, function prob_sketch; fig:slo-prob-sketch -->
-<metadata id="m3-figure">{"name": "f1-04-prob-sketch", "source": "figs/F1/f1-04-prob-sketch.py", "function": "prob_sketch", "labels": ["fig:slo-prob-sketch"], "sha256": "72ca0f4ac6f191c5b0a7852e9ace938e3e630eb0e1b11a9f5f70d732c9ebcfc5", "kind": "graph", "alt": "A concentration over six hours, of three straight pieces. It rises from 0 to 0.6 millimoles per litre in the first hour, falls to 0 at five hours, and stays at 0."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-prob-sketch", "source": "figs/F1/f1-04-prob-sketch.py", "function": "prob_sketch", "labels": ["fig:slo-prob-sketch"], "sha256": "76b4c0915f476edaaa56977e4e57cacd85648851813941c2862785310063c554", "kind": "graph", "alt": "A concentration over six hours, of three straight pieces. It rises from 0 to 0.6 millimoles per litre in the first hour, falls to 0 at five hours, and stays at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="185.48pt" viewBox="0 0 378.71 185.48">
 <!-- figure f1-04-prob-match from figs/F1/f1-04-prob-match.py, function prob_match; fig:slo-prob-match -->
-<metadata id="m3-figure">{"name": "f1-04-prob-match", "source": "figs/F1/f1-04-prob-match.py", "function": "prob_match", "labels": ["fig:slo-prob-match"], "sha256": "ae349e9c441eab144017b5a7102afde3d905559c63e4b5db1f01582ac4b9ee8e", "kind": "graph", "alt": "Two rows of three graphs. Above: A rises to a top and falls again, B rises like an S from zero to one, C falls and gets flatter. Below: 1 is a hump above zero, 2 starts below zero and rises toward zero, 3 starts high above zero, crosses it and stays a little below."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-prob-match", "source": "figs/F1/f1-04-prob-match.py", "function": "prob_match", "labels": ["fig:slo-prob-match"], "sha256": "dbf3f735b8313428e87f28966549772c4e3b4c93185993ae63a4bb19b2631d62", "kind": "graph", "alt": "Two rows of three graphs. Above: A rises to a top and falls again, B rises like an S from zero to one, C falls and gets flatter. Below: 1 is a hump above zero, 2 starts below zero and rises toward zero, 3 starts high above zero, crosses it and stays a little below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

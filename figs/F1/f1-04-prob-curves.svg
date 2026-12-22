@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="186.05pt" viewBox="0 0 299.29 186.05">
 <!-- figure f1-04-prob-curves from figs/F1/f1-04-prob-curves.py, function prob_curves; fig:slo-prob-curves -->
-<metadata id="m3-figure">{"name": "f1-04-prob-curves", "source": "figs/F1/f1-04-prob-curves.py", "function": "prob_curves", "labels": ["fig:slo-prob-curves"], "sha256": "615699bb50b29220cdfc5a85fabcb7205262ca65a2a8f11c1ccf918de5dedba3", "kind": "graph", "alt": "Four curves over ten minutes. A falls slowly from 8 to 4.9 millimoles per litre. B falls fast from 4 to nearly zero. C rises from zero and gets flatter, up to 4.3. D is a straight line that falls from 7 to 1."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-prob-curves", "source": "figs/F1/f1-04-prob-curves.py", "function": "prob_curves", "labels": ["fig:slo-prob-curves"], "sha256": "ef0c16db658ccd88519d45f4939082dd353c95cde6ea407ed0f57ab5ec684c3e", "kind": "graph", "alt": "Four curves over ten minutes. A falls slowly from 8 to 4.9 millimoles per litre. B falls fast from 4 to nearly zero. C rises from zero and gets flatter, up to 4.3. D is a straight line that falls from 7 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

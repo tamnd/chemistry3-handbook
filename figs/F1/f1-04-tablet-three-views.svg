@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure f1-04-tablet-three-views from figs/F1/f1-04-tablet-three-views.py, function tablet_three_views; fig:slo-tablet-three-views -->
-<metadata id="m3-figure">{"name": "f1-04-tablet-three-views", "source": "figs/F1/f1-04-tablet-three-views.py", "function": "tablet_three_views", "labels": ["fig:slo-tablet-three-views"], "sha256": "34a46f3aac1872c804010be231fe56cdfb873c137c6b92d082461137f7be755e", "kind": "three-views", "alt": "Three views of a fizzy tablet in water. What you see: a glass with a tablet and bubbles on a kitchen scale, and the display loses 0.1 grams in 10 seconds. What the particles do: hydrogen carbonate ions and hydrogen ions meet at the tablet, and carbon dioxide and water leave. What the symbols say: the equation, and the rate of 1.4 times ten to the 20 molecules of carbon dioxide in each second."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-tablet-three-views", "source": "figs/F1/f1-04-tablet-three-views.py", "function": "tablet_three_views", "labels": ["fig:slo-tablet-three-views"], "sha256": "4fe0b84d3210da9e037d94c7a7d3bf98246103f25cc72ee6867fe0d7681f58a7", "kind": "three-views", "alt": "Three views of a fizzy tablet in water. What you see: a glass with a tablet and bubbles on a kitchen scale, and the display loses 0.1 grams in 10 seconds. What the particles do: hydrogen carbonate ions and hydrogen ions meet at the tablet, and carbon dioxide and water leave. What the symbols say: the equation, and the rate of 1.4 times ten to the 20 molecules of carbon dioxide in each second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

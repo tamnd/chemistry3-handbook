@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.31pt" height="145.19pt" viewBox="0 0 374.31 145.19">
 <!-- figure f1-04-chord-to-tangent from figs/F1/f1-04-chord-to-tangent.py, function chord_to_tangent; fig:slo-chord-to-tangent -->
-<metadata id="m3-figure">{"name": "f1-04-chord-to-tangent", "source": "figs/F1/f1-04-chord-to-tangent.py", "function": "chord_to_tangent", "labels": ["fig:slo-chord-to-tangent"], "sha256": "ef0c2c217b8aa9d7d1ff7d8825ce699de440d54c643258f445fcd7511a38fdad", "kind": "graph", "alt": "Three graphs of the volume of one mole of gas against its pressure, a curve that falls and gets flatter. A straight line goes through the point at 1 bar and a second point, 1, 0.5 and 0.1 bar further on. Its slope is minus 12.4, minus 16.5 and minus 22.5 litres per bar, and it comes closer to the dashed line that touches the curve at 1 bar."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-chord-to-tangent", "source": "figs/F1/f1-04-chord-to-tangent.py", "function": "chord_to_tangent", "labels": ["fig:slo-chord-to-tangent"], "sha256": "3d25eaa2e6f759c62301db5a338c65f32ad2a9a6c13b6a3cef05570640fb12c6", "kind": "graph", "alt": "Three graphs of the volume of one mole of gas against its pressure, a curve that falls and gets flatter. A straight line goes through the point at 1 bar and a second point, 1, 0.5 and 0.1 bar further on. Its slope is minus 12.4, minus 16.5 and minus 22.5 litres per bar, and it comes closer to the dashed line that touches the curve at 1 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

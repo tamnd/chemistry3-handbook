@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.97pt" height="132.72pt" viewBox="0 0 302.97 132.72">
 <!-- figure f1-04-chain-rule from figs/F1/f1-04-chain-rule.py, function chain_rule; fig:slo-chain-rule -->
-<metadata id="m3-figure">{"name": "f1-04-chain-rule", "source": "figs/F1/f1-04-chain-rule.py", "function": "chain_rule", "labels": ["fig:slo-chain-rule"], "sha256": "89f871f1f6ba6b7cf9e8eb19fa84fda45f5fe824b0cebd0db0e4baf8d7bcea7a", "kind": "drawing", "alt": "Three upright scales side by side, joined by lines. The first is the time, and it goes on by 1 minute from 60 to 61. The second is the angle, which falls by 0.17 degrees. The third is the sugar that is left, which falls by 0.26 percent. Between the scales stand the two slopes, minus 0.17 degrees per minute and 1.53 percent per degree."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-chain-rule", "source": "figs/F1/f1-04-chain-rule.py", "function": "chain_rule", "labels": ["fig:slo-chain-rule"], "sha256": "6c118e39f7a8c57e5ef7bd19bb2cb4c96d62421fdb5dd3cea3335cc45638c420", "kind": "drawing", "alt": "Three upright scales side by side, joined by lines. The first is the time, and it goes on by 1 minute from 60 to 61. The second is the angle, which falls by 0.17 degrees. The third is the sugar that is left, which falls by 0.26 percent. Between the scales stand the two slopes, minus 0.17 degrees per minute and 1.53 percent per degree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
