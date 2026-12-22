@@ -11,7 +11,7 @@ from chb.figlib import BACK, FULL, figure, tint
 ROWS = ((1, "only the vitamin C changes"), (2, "only the iodide changes"))
 
 
-@figure("p2-06-one-change-grid", size=(FULL, 3.4),
+@figure("p2-06-one-change-grid", size=(FULL, 3.4), kind="drawing",
         alt="Two rows of five glasses, each with two bars and the time of the switch. In the first row the bar of "
             "vitamin C grows and the bar of iodide stays: the times grow from 46 to 227 seconds. In the second row the "
             "bar of iodide grows and the bar of vitamin C stays nearly the same: the times fall from 461 to 21 seconds.")

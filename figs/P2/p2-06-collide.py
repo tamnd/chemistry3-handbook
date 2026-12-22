@@ -13,7 +13,7 @@ BOX = pl.read_table(os.path.join(ROOT, "sims", "P2", "collide", "out", "small-bo
 LEFT = {0: 25, 40: 18, 200: 10}
 
 
-@figure("p2-06-collide", size=(FULL, 2.2), panels=3,
+@figure("p2-06-collide", size=(FULL, 2.2), panels=3, kind="particles",
         alt="Three pictures of one box with discs. At the start: 25 green discs A and 25 grey discs B. After 40 "
             "picoseconds: 18 of each are left, and 14 discs are hollow, because they have reacted. After 200 "
             "picoseconds: 10 of each are left.")

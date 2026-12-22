@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.61pt" height="171.18pt" viewBox="0 0 373.61 171.18">
 <!-- figure p2-06-two-molecules-meet from figs/P2/p2-06-two-molecules-meet.py, function two_molecules_meet; no label -->
-<metadata id="m3-figure">{"name": "p2-06-two-molecules-meet", "source": "figs/P2/p2-06-two-molecules-meet.py", "function": "two_molecules_meet", "labels": [], "sha256": "d3a5b0f0e0cd73dc4c565d3e4c346ee039af1287ee835b3b073e9f7af4ba62c6", "sidecar": "a42145cc7b337b5d76ce57eccc4e1eb5a3d43143a85f2cc0f8488ac888ab11f4", "alt": "Left, four meetings of two balls. With 80 kJ/mol and nearly head-on they react. With 80 kJ/mol and a glancing hit, or with 40 kJ/mol, they bounce. Right, a map of energy against angle: the shaded part, where they react, starts at 50 kJ/mol for a head-on hit and bends up for glancing hits; one of four dots lies in it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-two-molecules-meet", "source": "figs/P2/p2-06-two-molecules-meet.py", "function": "two_molecules_meet", "labels": [], "sha256": "268024732b79f4eeb06c9f7f2f23da991b119f2c14f69da1bf632cc607d16831", "kind": "particles", "sidecar": "a42145cc7b337b5d76ce57eccc4e1eb5a3d43143a85f2cc0f8488ac888ab11f4", "alt": "Left, four meetings of two balls. With 80 kJ/mol and nearly head-on they react. With 80 kJ/mol and a glancing hit, or with 40 kJ/mol, they bounce. Right, a map of energy against angle: the shaded part, where they react, starts at 50 kJ/mol for a head-on hit and bends up for glancing hits; one of four dots lies in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

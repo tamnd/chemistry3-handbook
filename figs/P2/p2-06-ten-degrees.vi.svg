@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.15pt" height="178.85pt" viewBox="0 0 299.15 178.85">
 <!-- figure p2-06-ten-degrees from figs/P2/p2-06-ten-degrees.py, function ten_degrees; no label -->
-<metadata id="m3-figure">{"name": "p2-06-ten-degrees", "source": "figs/P2/p2-06-ten-degrees.py", "function": "ten_degrees", "labels": [], "sha256": "a98ea21be4028dec83512dfe89c322268f6791033e2e53599eab0bd8ff576122", "sidecar": "cdbdaceac9984592a7a6f4af04857bfca14d6bb32d99f513a9ce963f65718506", "alt": "A graph of the factor by which a reaction gets faster from 25 to 35 degrees Celsius against its activation energy. The curve climbs from 1 at 0. It is 2 at 53 kilojoule per mole and 3.9 at 103, the value of N2O5."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-ten-degrees", "source": "figs/P2/p2-06-ten-degrees.py", "function": "ten_degrees", "labels": [], "sha256": "358241f74960552fd3ab3921587dab10113013b2ccc3432ade0c42c35cb1dbed", "kind": "graph", "sidecar": "cdbdaceac9984592a7a6f4af04857bfca14d6bb32d99f513a9ce963f65718506", "alt": "A graph of the factor by which a reaction gets faster from 25 to 35 degrees Celsius against its activation energy. The curve climbs from 1 at 0. It is 2 at 53 kilojoule per mole and 3.9 at 103, the value of N2O5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.25pt" height="196.04pt" viewBox="0 0 384.25 196.04">
 <!-- figure p2-06-two-reactions from figs/P2/p2-06-two-reactions.py, function two_reactions; no label -->
-<metadata id="m3-figure">{"name": "p2-06-two-reactions", "source": "figs/P2/p2-06-two-reactions.py", "function": "two_reactions", "labels": [], "sha256": "6859f05cf13af587c211c2d273c735531cdded2958f747036998471206f65d80", "alt": "Above, the slow step: hydrogen peroxide with two hydrogen ions and two iodide ions gives an iodine molecule and two water molecules. Below, the fast step: the iodine molecule and the skeletal formula of vitamin C, with two OH groups marked, give two iodide ions, two hydrogen ions and dehydroascorbic acid, where C=O groups stand at the two marked places."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-two-reactions", "source": "figs/P2/p2-06-two-reactions.py", "function": "two_reactions", "labels": [], "sha256": "6c84ed834213ec513925a592f73fb854996f0090be016f377401d80c440a9fb6", "kind": "structure", "alt": "Above, the slow step: hydrogen peroxide with two hydrogen ions and two iodide ions gives an iodine molecule and two water molecules. Below, the fast step: the iodine molecule and the skeletal formula of vitamin C, with two OH groups marked, give two iodide ions, two hydrogen ions and dehydroascorbic acid, where C=O groups stand at the two marked places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

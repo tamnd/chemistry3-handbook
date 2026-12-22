@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.4pt" height="193.2pt" viewBox="0 0 297.4 193.2">
 <!-- figure p2-06-why-so-sudden from figs/P2/p2-06-why-so-sudden.py, function why_so_sudden; no label -->
-<metadata id="m3-figure">{"name": "p2-06-why-so-sudden", "source": "figs/P2/p2-06-why-so-sudden.py", "function": "why_so_sudden", "labels": [], "sha256": "33695365071ea8d74e99b77f14b28c8c7a86cd9984f185c33753eeeb3e97b377", "sidecar": "22b77e34c03760632515b1077b79a9cd348faa34dda72badafa7239b2e87a5bf", "alt": "A graph with a log axis: the concentration of iodine against the time from the end of the vitamin C, from 3 seconds before to 3 seconds after. The iodine is far below the line that the eye can see, then it jumps up through this line 0.7 seconds after the vitamin C ends."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-why-so-sudden", "source": "figs/P2/p2-06-why-so-sudden.py", "function": "why_so_sudden", "labels": [], "sha256": "1a76d84fdd61ff6938fc58119f452a696f640649fe97bc3b19e722d6542e3dee", "kind": "graph", "sidecar": "22b77e34c03760632515b1077b79a9cd348faa34dda72badafa7239b2e87a5bf", "alt": "A graph with a log axis: the concentration of iodine against the time from the end of the vitamin C, from 3 seconds before to 3 seconds after. The iodine is far below the line that the eye can see, then it jumps up through this line 0.7 seconds after the vitamin C ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

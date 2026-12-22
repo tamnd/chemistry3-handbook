@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.18pt" height="155.09pt" viewBox="0 0 365.18 155.09">
 <!-- figure p2-06-collide from figs/P2/p2-06-collide.py, function collide; no label -->
-<metadata id="m3-figure">{"name": "p2-06-collide", "source": "figs/P2/p2-06-collide.py", "function": "collide", "labels": [], "sha256": "91d6596e4af3cf59fa54fd3fe4c08b7e89fb29ac1e82d50331bf57bb42819534", "alt": "Three pictures of one box with discs. At the start: 25 green discs A and 25 grey discs B. After 40 picoseconds: 18 of each are left, and 14 discs are hollow, because they have reacted. After 200 picoseconds: 10 of each are left."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-collide", "source": "figs/P2/p2-06-collide.py", "function": "collide", "labels": [], "sha256": "b28a2d39e1008ebc544bebb9347336bf995bb749146cfeabe217f8dee414f8d3", "kind": "particles", "alt": "Three pictures of one box with discs. At the start: 25 green discs A and 25 grey discs B. After 40 picoseconds: 18 of each are left, and 14 discs are hollow, because they have reacted. After 200 picoseconds: 10 of each are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

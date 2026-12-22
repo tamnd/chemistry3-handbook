@@ -12,7 +12,7 @@ T, _, IODINE_C, VITC_C = clock(C3, M3)
 STEP = 500                                             # one point of the curve for each 5 s
 
 
-@figure("p2-06-clock-dials", size=(FULL, 2.8),
+@figure("p2-06-clock-dials", size=(FULL, 2.8), kind="graph",
         alt="Above, six glasses, one for each minute from 0 to 300 seconds: the glasses at 0, 60 and 120 seconds are "
             "clear, those at 180, 240 and 300 are blue. Below, on the same time axis, vitamin C falls in a straight "
             "line to zero at 121 seconds, and from then on iodine rises.")

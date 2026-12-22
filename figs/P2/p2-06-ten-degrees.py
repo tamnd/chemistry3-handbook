@@ -19,7 +19,7 @@ EA_2 = math.log(2) / math.log(factor(1))
 assert round(EA_2) == 53 and round(factor(EA), 1) == 3.9
 
 
-@figure("p2-06-ten-degrees", size=(WIDE, 2.6), aspect="auto",
+@figure("p2-06-ten-degrees", size=(WIDE, 2.6), aspect="auto", kind="graph",
         alt="A graph of the factor by which a reaction gets faster from 25 to 35 degrees Celsius against its "
             "activation energy. The curve climbs from 1 at 0. It is 2 at 53 kilojoule per mole and 3.9 at 103, the "
             "value of N2O5.")

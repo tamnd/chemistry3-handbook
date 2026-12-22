@@ -20,7 +20,7 @@ LEFT, FREE = int(BOX["vitamin_c_1"][_row]), int(BOX["iodine_1"][_row])
 assert (LEFT, FREE) == (7, 0)
 
 
-@figure("p2-06-clock-one-by-one", size=(FULL, 2.75),
+@figure("p2-06-clock-one-by-one", size=(FULL, 2.75), kind="three-views",
         alt="Three views of the clock at 60 seconds. The glass is clear. A box holds 42 iodide ions and 20 molecules of "
             "vitamin C, of which 7 are left. A graph shows vitamin C in steps for the box and as a straight line for "
             "the glass; the box is lower than the line at 60 seconds. Iodine stays at zero until about 120 seconds.")

@@ -23,7 +23,7 @@ def pentoxide():
     return out
 
 
-@figure("p2-06-shrinking-boxes", size=(FULL, 2.35), panels=3,
+@figure("p2-06-shrinking-boxes", size=(FULL, 2.35), panels=3, kind="particles",
         alt="Three boxes of the same size. At the start: sixteen N2O5 molecules. After 7.8 minutes: eight N2O5, "
             "sixteen NO2 and four O2. After 15.5 minutes: four N2O5, twenty-four NO2 and six O2.")
 def shrinking_boxes(*panels):

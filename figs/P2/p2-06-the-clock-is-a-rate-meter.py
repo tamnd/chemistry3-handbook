@@ -9,7 +9,7 @@ C0 = 1000 * C3          # mmol/L
 WAIT = 119.60           # s, the mean of the two clocks with the third mixture of 2019
 
 
-@figure("p2-06-the-clock-is-a-rate-meter", size=(WIDE, 2.5), aspect="auto",
+@figure("p2-06-the-clock-is-a-rate-meter", size=(WIDE, 2.5), aspect="auto", kind="graph",
         alt="A graph of the concentration of vitamin C against time: a straight line falls from 3.263 mmol/L at the "
             "start to zero at 119.6 seconds. The height, the width and the slope of the triangle have their names.")
 def rate_meter(c):

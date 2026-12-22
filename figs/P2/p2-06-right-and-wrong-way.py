@@ -10,7 +10,7 @@ def balls(c, at, molecules, r=0.8):
         ch.molecule(c, (at + x, y), species, r=r, turn=turn, show="symbol")
 
 
-@figure("p2-06-right-and-wrong-way", size=(FULL, 2.0),
+@figure("p2-06-right-and-wrong-way", size=(FULL, 2.0), kind="particles",
         alt="Two rows. Above, NO comes to ozone with its N atom in front: the N takes an O atom, and NO2 and O2 leave. "
             "Below, NO comes with its O atom in front: here the two molecules bounce apart as they were, and a new bond is rarer.")
 def right_and_wrong_way(c):

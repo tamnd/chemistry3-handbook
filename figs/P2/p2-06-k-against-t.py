@@ -11,7 +11,7 @@ ORDER = T_1921.argsort()
 assert round(K_1921.max() / K_1921.min(), -3) == 6000
 
 
-@figure("p2-06-k-against-t", size=(WIDE, 2.7), aspect="auto",
+@figure("p2-06-k-against-t", size=(WIDE, 2.7), aspect="auto", kind="graph",
         alt="A graph of the rate constant of N2O5 against the temperature from 0 to 65 degrees Celsius. The points at "
             "0, 25 and 35 degrees lie on the axis, then the points climb steeply to 45, 55 and 65 degrees.")
 def k_against_t(c):

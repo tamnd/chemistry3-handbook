@@ -1,0 +1,2 @@
+- Added: Three figures of chapter 6 of P2: the time of the switch against the vitamin C, against the iodide, and the same on logarithmic axes with the residuals.
+- Added: A kind for each figure program of P2, and the Vietnamese labels of the opening, the two reactions and the curves of the clock.

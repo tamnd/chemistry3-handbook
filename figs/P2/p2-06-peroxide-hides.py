@@ -18,7 +18,7 @@ assert round(P0) == 176 and round(P1) == 171 and round(C0, 1) == 6.8 and round(1
 assert round(B0, 1) == 1.6 and round(P0 - P1, 1) == 5.2
 
 
-@figure("p2-06-peroxide-hides", size=(WIDE, 2.1),
+@figure("p2-06-peroxide-hides", size=(WIDE, 2.1), kind="graph",
         alt="Four bars on one scale for one glass of the home lab. Peroxide: 176 mmol/L before the wait and 171 after "
             "it, 5.2 less or 3 percent. Vitamin C: 6.8 mmol/L before and nothing after; 1.6 of it went to the "
             "iodine of the tincture and 5.2 to the iodine that the peroxide made.")

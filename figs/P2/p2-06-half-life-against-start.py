@@ -6,7 +6,7 @@ from chb.figlib import WIDE, figure
 from chb.figlib import physics as pl
 
 
-@figure("p2-06-half-life-against-start", size=(WIDE, 2.6), aspect="auto",
+@figure("p2-06-half-life-against-start", size=(WIDE, 2.6), aspect="auto", kind="graph",
         alt="A graph of the half-life against the concentration at the start, both relative to one mixture. For order "
             "0 the line rises, for order 1 it is level, for order 2 it falls. The three meet at the point one, one.")
 def half_life(c):

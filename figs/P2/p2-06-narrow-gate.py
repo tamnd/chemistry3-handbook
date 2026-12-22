@@ -21,7 +21,7 @@ def places(x0, x1, n, seed):
     return out
 
 
-@figure("p2-06-narrow-gate", size=(FULL, 1.7),
+@figure("p2-06-narrow-gate", size=(FULL, 1.7), kind="drawing",
         alt="A road seen from above. It is wide, but at one place a wall leaves only a narrow gate. Many walkers stand "
             "close together before the gate, one is in it, and few walk on the wide road behind it.")
 def narrow_gate(c):

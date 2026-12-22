@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="143.99pt" viewBox="0 0 374.02 143.99">
 <!-- figure p2-06-tangent-on-curve from figs/P2/p2-06-tangent-on-curve.py, function tangent_on_curve; fig:fas-tangent-on-curve -->
-<metadata id="m3-figure">{"name": "p2-06-tangent-on-curve", "source": "figs/P2/p2-06-tangent-on-curve.py", "function": "tangent_on_curve", "labels": ["fig:fas-tangent-on-curve"], "sha256": "20d0fc92e16fdd5d2342608c0c4082c1958f3f4860ae708e60f1446711731a64", "sidecar": "5684272a42b4e25588c22039822f3e9cdfd68a05721c1750c46e1e4435a9012d", "alt": "Three graphs of the same falling curve, the pressure of N2O5 against time. A straight line goes through two points of the curve about 9 minutes, 12, 6 and 1 minutes apart. Its slope is minus 14.1, minus 13.6 and minus 13.4 mmHg per minute, and in the last graph the line only touches the curve."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-tangent-on-curve", "source": "figs/P2/p2-06-tangent-on-curve.py", "function": "tangent_on_curve", "labels": ["fig:fas-tangent-on-curve"], "sha256": "9d54d9671d2a1d0d5b4f1432fb18a77e04595f6670736e9a3909883c384febc3", "kind": "graph", "sidecar": "5684272a42b4e25588c22039822f3e9cdfd68a05721c1750c46e1e4435a9012d", "alt": "Three graphs of the same falling curve, the pressure of N2O5 against time. A straight line goes through two points of the curve about 9 minutes, 12, 6 and 1 minutes apart. Its slope is minus 14.1, minus 13.6 and minus 13.4 mmHg per minute, and in the last graph the line only touches the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

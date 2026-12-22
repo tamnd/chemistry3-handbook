@@ -24,7 +24,7 @@ def along(e, angle):
 assert [along(*k) >= EA_50 for k in CASES] == [True, False, False, False] and round(along(80, 15)) == 75
 
 
-@figure("p2-06-two-molecules-meet", size=(FULL, 2.9),
+@figure("p2-06-two-molecules-meet", size=(FULL, 2.9), kind="particles",
         alt="Left, four meetings of two balls. With 80 kJ/mol and nearly head-on they react. With 80 kJ/mol and a "
             "glancing hit, or with 40 kJ/mol, they bounce. Right, a map of energy against angle: the shaded part, "
             "where they react, starts at 50 kJ/mol for a head-on hit and bends up for glancing hits; one of four dots "

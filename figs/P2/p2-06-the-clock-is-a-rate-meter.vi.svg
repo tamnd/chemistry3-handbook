@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="171.61pt" viewBox="0 0 297.74 171.61">
 <!-- figure p2-06-the-clock-is-a-rate-meter from figs/P2/p2-06-the-clock-is-a-rate-meter.py, function rate_meter; no label -->
-<metadata id="m3-figure">{"name": "p2-06-the-clock-is-a-rate-meter", "source": "figs/P2/p2-06-the-clock-is-a-rate-meter.py", "function": "rate_meter", "labels": [], "sha256": "255dc581f8e109751938da1decfb636d75d3b67a11c5e42f883b3e44d10a08fa", "sidecar": "009fb5258b7dedd6d7506e23dc792cbaf151b97d92438af7031b40f9439f9d1a", "alt": "A graph of the concentration of vitamin C against time: a straight line falls from 3.263 mmol/L at the start to zero at 119.6 seconds. The height, the width and the slope of the triangle have their names."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-the-clock-is-a-rate-meter", "source": "figs/P2/p2-06-the-clock-is-a-rate-meter.py", "function": "rate_meter", "labels": [], "sha256": "001084a28f8ea2de05c42b588ca58f3b6ff8f707754839257726f1963a54dde6", "kind": "graph", "sidecar": "009fb5258b7dedd6d7506e23dc792cbaf151b97d92438af7031b40f9439f9d1a", "alt": "A graph of the concentration of vitamin C against time: a straight line falls from 3.263 mmol/L at the start to zero at 119.6 seconds. The height, the width and the slope of the triangle have their names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

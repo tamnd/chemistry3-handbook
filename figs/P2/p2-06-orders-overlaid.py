@@ -16,7 +16,7 @@ FIT = pl.linear_fit(np.log(_m), np.log(_t / _c))
 assert round(FIT.slope, 1) == -2.3 and round(FIT.slope_err, 1) == 0.1
 
 
-@figure("p2-06-orders-overlaid", size=(WIDE, 2.9), aspect="auto",
+@figure("p2-06-orders-overlaid", size=(WIDE, 2.9), aspect="auto", kind="graph",
         alt="A graph with two log axes: the switch time against the iodide in the glass. Five points fall steeply. Of "
             "three lines with the slopes for order 1, 2 and 3, the line of order 2 passes nearest, but the "
             "points fall more steeply than it: a line through them has a slope of minus 2.3.")

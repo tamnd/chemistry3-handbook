@@ -19,7 +19,7 @@ def glass(c, x, y, full, blue, w=W, h=H, turn=0.0, foot=(0.0, 0.0)):
             (x + w + 0.08, y + h + 0.05)], width=1.1)
 
 
-@figure("p2-06-opening", size=(FULL, 2.3),
+@figure("p2-06-opening", size=(FULL, 2.3), kind="drawing",
         alt="Four glasses in a row. At 0 seconds a clear liquid runs from a small glass into a glass with another clear "
             "liquid. At 60 seconds the glass is clear. At 116 seconds it is clear. At 118 seconds it is dark blue.")
 def opening(c):

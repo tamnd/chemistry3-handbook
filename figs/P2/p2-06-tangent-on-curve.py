@@ -19,7 +19,7 @@ def chord(w):
 assert [round(-chord(w), 1) for w in WIDTHS] == [14.1, 13.6, 13.4] and round(-SLOPE, 1) == 13.4
 
 
-@figure("p2-06-tangent-on-curve", size=(FULL, 2.3),
+@figure("p2-06-tangent-on-curve", size=(FULL, 2.3), kind="graph",
         alt="Three graphs of the same falling curve, the pressure of N2O5 against time. A straight line goes through "
             "two points of the curve about 9 minutes, 12, 6 and 1 minutes apart. Its slope is minus 14.1, minus 13.6 "
             "and minus 13.4 mmHg per minute, and in the last graph the line only touches the curve.")

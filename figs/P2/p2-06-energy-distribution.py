@@ -20,7 +20,7 @@ def share(e, rt):
 assert round(math.exp(-EA_50 / WARM) / math.exp(-EA_50 / COLD), 1) == 1.9
 
 
-@figure("p2-06-energy-distribution", size=(FULL, 2.6), panels=2, aspect="auto", share=False,
+@figure("p2-06-energy-distribution", size=(FULL, 2.6), panels=2, aspect="auto", share=False, kind="graph",
         alt="Two graphs of the share of the meetings against their energy, each at 25 and 35 degrees Celsius. Left, "
             "from 0 to 15 kJ/mol, the two curves nearly cover each other. Right, from 46 to 60 kJ/mol and much "
             "enlarged, the curve for 35 degrees is twice as high, and the areas beyond 50 kJ/mol are shaded.")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="190.21pt" viewBox="0 0 374.02 190.21">
 <!-- figure p2-06-ruled-out from figs/P2/p2-06-ruled-out.py, function ruled_out; no label -->
-<metadata id="m3-figure">{"name": "p2-06-ruled-out", "source": "figs/P2/p2-06-ruled-out.py", "function": "ruled_out", "labels": [], "sha256": "01c81de0b1b162db7056b489d12c77f8f20e2ee435cf0a9be466d67edaa77e0e", "alt": "Two graphs with the same points of run 26. Left, the curve for a molecule that breaks alone goes through all points. Right, the curve for two molecules that must meet starts the same way, then stays far above the points."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-ruled-out", "source": "figs/P2/p2-06-ruled-out.py", "function": "ruled_out", "labels": [], "sha256": "1f482ad352bd539368793e90b4ec5a8eb19438d1a32e504502c5ad52595d5e1f", "kind": "graph", "alt": "Two graphs with the same points of run 26. Left, the curve for a molecule that breaks alone goes through all points. Right, the curve for two molecules that must meet starts the same way, then stays far above the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

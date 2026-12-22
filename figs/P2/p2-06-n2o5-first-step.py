@@ -8,7 +8,7 @@ WHOLE = molecules.structure("structures/dinitrogen-pentoxide.yaml")
 PARTS = [molecules.structure(f"structures/nitrogen-{name}.yaml") for name in ("dioxide", "trioxide")]
 
 
-@figure("p2-06-n2o5-first-step", size=(FULL, 1.9),
+@figure("p2-06-n2o5-first-step", size=(FULL, 1.9), kind="structure",
         alt="The Lewis structure of N2O5: two groups NO2 joined by one oxygen atom. A mark cuts the bond between the "
             "left nitrogen and that oxygen. After the arrow stand NO2 with one unpaired electron on nitrogen, and NO3 "
             "with one unpaired electron on oxygen.")

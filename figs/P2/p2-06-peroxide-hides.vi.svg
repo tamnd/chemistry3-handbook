@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.09pt" height="97.92pt" viewBox="0 0 347.09 97.92">
 <!-- figure p2-06-peroxide-hides from figs/P2/p2-06-peroxide-hides.py, function peroxide_hides; no label -->
-<metadata id="m3-figure">{"name": "p2-06-peroxide-hides", "source": "figs/P2/p2-06-peroxide-hides.py", "function": "peroxide_hides", "labels": [], "sha256": "93af734d364650774e429d8c28413501fcf1cb9b93ddd693b82154db7411453b", "sidecar": "df08d89048c1adca7526c57a2b96f8544f930b0553c8ced82a3e4a06ff1dfac9", "alt": "Four bars on one scale for one glass of the home lab. Peroxide: 176 mmol/L before the wait and 171 after it, 5.2 less or 3 percent. Vitamin C: 6.8 mmol/L before and nothing after; 1.6 of it went to the iodine of the tincture and 5.2 to the iodine that the peroxide made."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-peroxide-hides", "source": "figs/P2/p2-06-peroxide-hides.py", "function": "peroxide_hides", "labels": [], "sha256": "a011ccf7ef36e589c6c6507cba1cb8da3f4c01462e72a1821dc9144513a1609d", "kind": "graph", "sidecar": "df08d89048c1adca7526c57a2b96f8544f930b0553c8ced82a3e4a06ff1dfac9", "alt": "Four bars on one scale for one glass of the home lab. Peroxide: 176 mmol/L before the wait and 171 after it, 5.2 less or 3 percent. Vitamin C: 6.8 mmol/L before and nothing after; 1.6 of it went to the iodine of the tincture and 5.2 to the iodine that the peroxide made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

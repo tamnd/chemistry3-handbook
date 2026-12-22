@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.47pt" height="109.55pt" viewBox="0 0 301.47 109.55">
 <!-- figure p2-06-steps-and-sum from figs/P2/p2-06-steps-and-sum.py, function steps_and_sum; no label -->
-<metadata id="m3-figure">{"name": "p2-06-steps-and-sum", "source": "figs/P2/p2-06-steps-and-sum.py", "function": "steps_and_sum", "labels": [], "sha256": "a7a0ce7b90fa110f6e0e55807d1a3e931a5fe46f1a2635ec5a24740a332f9c08", "alt": "Three reaction steps, one under the other. N2O5 breaks into NO2 and NO3. NO2 and NO3 give NO2, NO and O2. NO and N2O5 give three NO2. NO3, NO and one NO2 are struck out on both sides. Under a line stands the sum: 2 N2O5 give 4 NO2 and O2."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-steps-and-sum", "source": "figs/P2/p2-06-steps-and-sum.py", "function": "steps_and_sum", "labels": [], "sha256": "a92db84a90da4d65ad49847b559de2263dd117b4453d5fd9ec063a69d5f51286", "kind": "drawing", "alt": "Three reaction steps, one under the other. N2O5 breaks into NO2 and NO3. NO2 and NO3 give NO2, NO and O2. NO and N2O5 give three NO2. NO3, NO and one NO2 are struck out on both sides. Under a line stands the sum: 2 N2O5 give 4 NO2 and O2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
