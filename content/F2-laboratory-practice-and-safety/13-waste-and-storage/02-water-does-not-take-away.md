@@ -86,7 +86,9 @@ Is the sink never right? It is right for many things, and it would be silly to c
 Two questions for a leftover of a home experiment. The rule of your town stands above this picture.
 :::
 
-Salt, sugar and food colour are made to be eaten, and the amounts are those of a kitchen. Cooking oil is made to be eaten too, but it gets stiff in a cold pipe, so it does not go into the sink. Old medicines do not go there either: the environmental agency of the United States advises strongly against it for every household [@epageneratorfaq2026]. And a cleaning product that you no longer need stays in its own closed container, as in @sec:was-at-home, until the collection point takes it. It is never poured away together with another one. Bleach never meets another cleaner, above all not an acid or ammonia, and a drain is a place where two of them can meet.
+Salt, sugar and food colour are made to be eaten, and the amounts are those of a kitchen. Cooking oil is made to be eaten too, but it gets stiff in a cold pipe, so it does not go into the sink. Old medicines do not go there either: the environmental agency of the United States advises strongly against it for every household [@epageneratorfaq2026]. In many places a pharmacy takes them back, and elsewhere the collection point knows where they go.
+
+A cleaning product that you no longer need stays closed in its own container, as in @sec:was-at-home, until the collection point takes it. Nobody pours the rests of two products together, and a drain counts as a vessel here, because two of them can meet in it. Bleach is the worst of all. It never meets another product, above all not an acid or ammonia, because a poisonous gas can form. Vinegar is acid enough for this [@poisoncontrolvinegar2026]. If somebody has breathed in a gas from cleaning products, go out into fresh air together first, and then call the emergency number or the poison centre.
 
 In a laboratory the question is not answered at the sink at all. A list on the wall, or the instruction, says what may go down, and the person in charge of the waste has written it. What is not on the list goes into a bottle.
 
