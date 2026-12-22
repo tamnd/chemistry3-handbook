@@ -1,2 +1,0 @@
-- Added: the front matter of P2: a preface, how to use the book with five ways through it, the kit and the safety page, the constants with a guide to the table of energies, and a test of fifteen questions with its answers at the back.
-- Fixed: the first aid for an eye in the labs of P2 Chapters 2 and 12 is the same as in the other labs: rinse 15 to 20 minutes, then call the poison centre.

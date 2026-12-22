@@ -1,2 +1,0 @@
-- Safety: the problem in P2 Chapter 1 about a jar without a label no longer tells you to stir its powder into acid. A chemist does it in a hood, and for you it is a sum on paper.
-- Safety: three more sentences in P1 Chapter 2, P2 Chapter 2 and F2 Chapter 8 describe what a factory or a laboratory does, and no longer tell you to do it.

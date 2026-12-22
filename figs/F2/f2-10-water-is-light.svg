@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="80.41pt" viewBox="0 0 302.5 80.41">
 <!-- figure f2-10-water-is-light from figs/F2/f2-10-water-is-light.py, function water_is_light; fig:mel-water-light -->
-<metadata id="m3-figure">{"name": "f2-10-water-is-light", "source": "figs/F2/f2-10-water-is-light.py", "function": "water_is_light", "labels": ["fig:mel-water-light"], "sha256": "da0dacff4658e21f941aa091558163629a5920b9a1463f9e0b9ab8ce20455c45", "kind": "graph", "alt": "Two bars of the same length for one wet sample of benzoic acid. By mass the water is 1.5 percent of the bar. By the number of molecules it is 9 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-water-is-light", "source": "figs/F2/f2-10-water-is-light.py", "function": "water_is_light", "labels": ["fig:mel-water-light"], "sha256": "8de55ec8274d84ead207b3c180730e55a75060c47ff04f1770499e33c046b60e", "kind": "graph", "alt": "Two bars of the same length for one wet sample of benzoic acid. By mass the water is 1.5 percent of the bar. By the number of molecules it is 9 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

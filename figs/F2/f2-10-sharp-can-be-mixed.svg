@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.21pt" height="214.6pt" viewBox="0 0 297.21 214.6">
 <!-- figure f2-10-sharp-can-be-mixed from figs/F2/f2-10-sharp-can-be-mixed.py, function sharp; fig:mel-sharp-mixed -->
-<metadata id="m3-figure">{"name": "f2-10-sharp-can-be-mixed", "source": "figs/F2/f2-10-sharp-can-be-mixed.py", "function": "sharp", "labels": ["fig:mel-sharp-mixed"], "sha256": "7c9eb58cc558b8ed90dc67eca510a17ffefc7d339f26eef88cd156a65c4f32fb", "kind": "graph", "alt": "Temperature against the share of cinnamic acid in a mix with benzoic acid, from 0 to 100 percent. The end of the melting falls from 122.4 degrees Celsius on the left and from 133 degrees on the right, and the two curves meet at 42 percent and 86 degrees. A level line marks the first drop at 86 degrees for every mix."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-sharp-can-be-mixed", "source": "figs/F2/f2-10-sharp-can-be-mixed.py", "function": "sharp", "labels": ["fig:mel-sharp-mixed"], "sha256": "b59bd19cc8f05e12718c3b1009dad273729026bd795d5b6a76ae21ae7cac343f", "kind": "graph", "alt": "Temperature against the share of cinnamic acid in a mix with benzoic acid, from 0 to 100 percent. The end of the melting falls from 122.4 degrees Celsius on the left and from 133 degrees on the right, and the two curves meet at 42 percent and 86 degrees. A level line marks the first drop at 86 degrees for every mix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

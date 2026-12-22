@@ -1,0 +1,41 @@
+# F2, chapter 10. The powder has the temperature that the block had 20 seconds before, a choice of ours. It melts at 122.37 °C, and the thermometer in the
+# block is read at that moment. The still picture is figs/F2/f2-10-warm-too-fast.py.
+inputs:
+  - key: speed
+    label: {en: "Speed of heating, °C in a minute", vi: "Tốc độ đun, °C mỗi phút"}
+    min: 0.5
+    max: 20
+    step: 0.5
+    start: 10
+readout:
+  - key: reads
+    label: {en: "The thermometer reads", vi: "Nhiệt kế chỉ"}
+    unit: "°C"
+    digits: 1
+  - key: error
+    label: {en: "Too high by", vi: "Cao hơn thật"}
+    unit: "°C"
+    digits: 1
+  - key: wait
+    label: {en: "Time from 115 °C", vi: "Thời gian từ 115 °C"}
+    unit: "min"
+    digits: 1
+say:
+  slow:
+    en: "The powder keeps up. The error is as small as what the eye can read."
+    vi: "Bột theo kịp. Sai số nhỏ bằng mức mắt đọc được."
+  middle:
+    en: "A degree or so too high. This is good enough to find out where to go slowly."
+    vi: "Cao hơn khoảng một độ. Đủ tốt để biết chỗ nào cần đun chậm lại."
+  fast:
+    en: "Done soon, and wrong by several degrees."
+    vi: "Xong nhanh, và sai vài độ."
+checks:
+  - in: {speed: 1}
+    out: {reads: 122.7033333, error: 0.3333333333333333, wait: 7.703333333333338, say: slow}
+  - in: {speed: 3}
+    out: {reads: 123.3700000, error: 1.0000000, wait: 2.7900000, say: middle}
+  - in: {speed: 10}
+    out: {reads: 125.7033333, error: 3.333333333333333, wait: 1.0703333333333338, say: fast}
+  - in: {speed: 20}
+    out: {reads: 129.0366667, error: 6.666666666666666, wait: 0.7018333333333335, say: fast}
