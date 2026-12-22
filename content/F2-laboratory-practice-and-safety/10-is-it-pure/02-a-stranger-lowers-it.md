@@ -106,7 +106,7 @@ Now the picture has a dashed line that does not care how many strangers there ar
 Benzoic acid and cinnamic acid in all proportions, computed with the simplest law. Above the full lines all is liquid. Below the dashed line all is solid. In between there are crystals in a melt.
 :::
 
-And here is a trap. Suppose that the mix has the composition of the meeting point, 42 percent of cinnamic acid. The first drop comes at 86 °C, and the last crystal goes at 86 °C too. The mix melts at once, as sharply as a pure solid. Such a mixture is called [eutectic]{.idx}. So a sharp range is not a proof that a solid is pure. What gives the mix away? Add a little pure benzoic acid to a part of it. Now it is off the meeting point, and its range opens upward. A pure solid would do the opposite, since any stranger pulls its end down.
+And here is a trap. Suppose that the mix has the composition of the meeting point, 42 percent of cinnamic acid. The first drop comes at 86 °C, and the last crystal goes at 86 °C too. The mix melts at once, as sharply as a pure solid. Such a mixture is called [eutectic]{.idx}. So a sharp range is not a proof that a solid is pure. What gives the mix away? A chemist grinds a part of it with a little pure benzoic acid. This powder is off the meeting point, and its range opens upward. A pure solid would do the opposite, since any stranger pulls its end down.
 
 ::: check chk:a-stranger-lowers-it
 1. Benzoic acid holds 3 percent of a stranger. Where does the last crystal go?
