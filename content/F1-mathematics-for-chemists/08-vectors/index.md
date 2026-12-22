@@ -6,7 +6,7 @@ title: Vectors
 Part of a real crystal file, the one of ice, and what its lines say. How far is it from one oxygen to the next?
 :::
 
-Send X-rays through a single crystal of ice, and they leave a pattern of spots behind it. In 1990 three physicists computed from such a pattern where the atoms sit [@goto1990]. Their result is a short text file. Everybody may read it, and no program is needed for that.
+X-rays that pass through a single crystal of ice leave a pattern of spots behind it. In 1990 three physicists computed from such a pattern where the atoms sit [@goto1990]. Their result is a short text file. Everybody may read it, and no program is needed for that.
 
 @fig:vec-crystal-file has the lines that matter for the oxygen atoms. An ice crystal is one small box, repeated in three directions. The file gives the edges of the box in angstrom, with $\qty{1}{Å} = \qty{1e-10}{m}$. It then gives the place of one oxygen atom: 0.3333, 0.6667, 0.0618. These numbers are shares of the three edges. Another line of the file, which we leave out here, says how to get all the other oxygen atoms from this one.
 
