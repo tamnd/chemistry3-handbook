@@ -39,7 +39,7 @@ The green salt goes one step further. Two ammonia molecules are missing, two chl
 If this is right, then a balance must show it. Let us work out what it has to show.
 
 ::: example ex:cpx-silver-counts (What the balance must show)
-*The question.* You take 1.00 g of each salt, and you add more than enough silver nitrate. How much silver chloride should there be? The molar masses are 267.469 g/mol for the orange salt, 250.438 g/mol for the purple one and 233.407 g/mol for the green one. Silver chloride has 143.32 g/mol.
+*The question.* This is a sum on paper. A laboratory has dissolved 1.00 g of each salt and then added more than enough silver nitrate. How much silver chloride should there be? The molar masses are 267.469 g/mol for the orange salt, 250.438 g/mol for the purple one and 233.407 g/mol for the green one. Silver chloride has 143.32 g/mol.
 
 *The orange salt.* 1.00 g is $1.00/267.469 = 0.00374$ mol. Each formula unit gives three $\ce{AgCl}$, so the mass is $3 \times 0.00374 \times 143.32 = 1.61$ g.
 
