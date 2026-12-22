@@ -19,6 +19,7 @@ You and an adult do this together. It takes two hours, and most of that is waiti
 The pictogram is the exclamation mark. It stands for the washing soda, which irritates the eyes, as a powder and in water.
 
 - **Wear:** you and the adult wear safety glasses the whole time, and gloves from the powder to the last rinse. The juice stains cloth.
+- **Small children:** no child under six and no pet is in the room while you work. The powder is closed and put away at once after the weighing.
 - **An adult** cuts the cabbage and pours the warm water. It is never hotter than 50 °C.
 - **Work:** use open cups only, and no bottle with a lid, because a gas comes out of sparkling water. Never shake it, and never pull it into a syringe.
 - **Only these materials.** No other powder and no cleaning product comes near the cups.
@@ -94,5 +95,5 @@ No reader has sent a result yet, so these are the causes that we expect.
 
 ## Change one thing
 
-- Do the same with ice-cold sparkling water and with sparkling water that has stood in a warm room. Which one keeps its colour longer?
+- Do the same with ice-cold sparkling water and with sparkling water from a closed bottle that has stood in the room for a day, not in the sun and not beside a heater. Open it slowly over the sink, away from the face. Which one keeps its colour longer?
 - Read the label of two brands and foretell which one is pinker. Then look.
