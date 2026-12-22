@@ -38,7 +38,7 @@ S22|Polymers, Biomolecules and Materials|high|12|300|S12,S21|||
 S23|The School Chemistry Laboratory|high|10,11,12|280|S15|S22|S23|
 S24|Olympiad Chemistry: Physical and Inorganic|high|11,12|400|S20|S24||
 S25|Olympiad Chemistry: Organic, Analytical and Biological|high|12|400|S22,S23,S24|||
-F1|Mathematics for Chemists|undergraduate|1|360|S17|N1,A1||65
+F1|Mathematics for Chemists|undergraduate|1|604|S17|N1,A1||65
 F2|Laboratory Practice and Safety|undergraduate|1|320|S23|||47
 F3|Measurement and Statistics for Chemists|undergraduate|1|320|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
@@ -332,7 +332,8 @@ def check(vols):
                 elif LEVELS.index(lv[k])>LEVELS.index(v["level"]): errs.append(f"{v['code']}: {m} higher level")
     # pages inside the range of the level, consecutive codes, unique titles, and the CA sections
     for l,(a,b) in PAGES.items():
-        errs+=[f"{v['code']}: {v['pages']} pages outside {a} to {b}" for v in vols if v["level"]==l and not a<=v["pages"]<=b]
+        errs+=[f"{v['code']}: {v['pages']} pages outside {a} to {b}" for v in vols if v["level"]==l and not a<=v["pages"]<=b and v["code"] not in PAGES_FROM_DRAFTS]
+    errs+=[f"{c}: no budget from drafts needed" for c in PAGES_FROM_DRAFTS for v in vols if v["code"]==c and PAGES[v["level"]][0]<=v["pages"]<=PAGES[v["level"]][1]]
     for sh in SHELVES:
         ns=[int(v["code"][1:]) for v in vols if v["code"][0]==sh]
         if ns!=list(range(1,len(ns)+1)): errs.append(f"{sh}: codes not consecutive or not in order")
@@ -347,6 +348,10 @@ def check(vols):
     return errs, clo
 
 PAGES = {"elementary":(120,200),"middle":(200,280),"high":(250,400),"undergraduate":(300,500),"graduate":(320,550),"research":(300,500)}
+# A volume whose budget comes from built drafts and leaves the range of its level (D17), with the reason
+PAGES_FROM_DRAFTS = {
+ "F1": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F1.md, section 2.3).",
+}
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [
  "Pharmacology",

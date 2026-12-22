@@ -2,7 +2,7 @@
 
 This folder is the map of Chemistry 3.0: every volume that the handbook needs, from "What is this made of?" at age five to the research of December 2026. Each volume is one block of data plus a plan in prose, so that a script can build the full list, check the graph of prerequisites, and check that the graduate and research volumes cover every section of Chemical Abstracts. A new volume is one new block. The rules are those of the Math 3.0 and Physics 3.0 roadmaps, with four changes: the field `phys3` for the physics that a volume uses, the field `cas` for the sections of Chemical Abstracts, a part **Figures** in each block, and a part **Misconceptions** up to the graduate level.
 
-The map has 248 volumes and 99,200 pages of budget: 6 elementary, 6 middle, 13 high, 48 undergraduate, 85 graduate and 90 research volumes (volumes.md).
+The map has 248 volumes and 99,444 pages of budget: 6 elementary, 6 middle, 13 high, 48 undergraduate, 85 graduate and 90 research volumes (volumes.md).
 
 ## The files
 

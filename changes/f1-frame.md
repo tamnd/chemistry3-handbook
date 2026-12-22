@@ -1,0 +1,1 @@
+- Added: The frame of F1, "Mathematics for Chemists": the volume file with its 13 chapters, the symbols with their units, the notation of shelf F, 29 concepts and three shared sources. The roadmap has 604 pages for the volume now.

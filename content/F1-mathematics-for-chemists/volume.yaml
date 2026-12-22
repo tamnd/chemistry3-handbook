@@ -1,0 +1,28 @@
+code: F1
+title: Mathematics for Chemists
+description: >-
+  You may have met calculus and hated it, or passed it and forgotten it. Perhaps somebody told you that you cannot do mathematics. This volume starts from the other end: a cup that cools, a tablet that dissolves, a curve on a screen, and the one piece of mathematics that each of them needs. Every symbol gets a name in words, every step stands on the page, and you can check each result with a number. At the end you can read an equation of the first years of chemistry as a sentence about matter, and you can solve the ones that you need.
+slug: mathematics-for-chemists
+level: undergraduate
+year: 1
+budget: 604
+prerequisites: [S17]
+math3: [N1, A1]
+phys3: []
+cas: [65]
+units: SI
+lean_lib: F1
+chapters:
+  - 01-numbers-with-units
+  - 02-powers-and-logarithms
+  - 03-balancing-as-algebra
+  - 04-slopes
+  - 05-areas
+  - 06-many-variables
+  - 07-rate-equations
+  - 08-vectors
+  - 09-matrices-and-eigenvalues
+  - 10-waves-and-complex-numbers
+  - 11-counting-and-chance
+  - 12-approximation
+  - 13-when-algebra-fails
