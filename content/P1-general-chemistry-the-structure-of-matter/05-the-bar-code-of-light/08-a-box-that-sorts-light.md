@@ -20,7 +20,7 @@ No chemical is used here, so there is no pictogram. The dangers are strong light
 
 - **Never the sun, and never a laser.** Not through the box, not through the film and not on a disc. Such light can harm your eyes for life. Work after sunset, so that no sun can fall into the box. A laser pointer stays out of the room.
 - **Lamps.** Use a room lamp with a white cover, half a metre from the slit. Do not look into a bare LED or the light of a phone from near. Nobody opens a lamp or touches its wires.
-- **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a cup of water beside it. The box is made of paper and burns, so it stands on another table, one metre away. No curtain, no other paper and no rubbing alcohol are near the flame. Tie long hair back.
+- **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a metal lid and a cup of water beside it. **Nobody pours water on burning wax**, because the water throws hot wax about and makes the flame larger. If the candle burns too high, the adult puts the metal lid over it. The water is only for paper that burns. The box is made of paper and burns, so it stands on another table, one metre away. No curtain, no other paper and no rubbing alcohol are near the flame. Tie long hair back.
 - **Cutting.** An adult cuts the holes in the box.
 - **A disc only if you have no film, and only whole.** Nobody cuts, breaks or peels it, because its pieces have edges like a knife. Do not use a disc with a crack.
 - **The street lamp.** Look at it from inside, through a closed window.
@@ -36,7 +36,7 @@ No chemical is used here, so there is no pictogram. The dangers are strong light
 - A box with a lid, about 30 cm long and at least 17 cm wide, black or dark inside. A box for shoes is right.
 - A strip of white paper with a millimetre scale, two pieces of thin card with straight edges, dark tape, a ruler, and a phone with a camera.
 - A room lamp with LEDs in it. The white LED of the list is the one inside this lamp, so do not buy one.
-- A tea candle on a plate, on the other table.
+- A tea candle on a plate, with a metal lid and a cup of water, on the other table. The lid is wider than the candle.
 - The old disc of the list is only for a reader who has no film.
 
 ::: figure fig:lin-lab-setup {fig=p1-05-lab-setup width=1}
