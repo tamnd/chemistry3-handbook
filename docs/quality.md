@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.2.
+These checks are in chb 0.1.3.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ These checks are in chb 0.1.2.
 | Computed examples | N001 to N008 | A printed result that differs from the result computed from its inputs; a printed ΔH°, ΔS°, ΔG° or K that is not the one of the thermodynamic table; a fault in a table |
 | Lean | L001 to L006 | A Lean box without a tie; an incomplete proof at school or undergraduate level |
 | Problems | E001 to E006 | A problem without its answer, solution or hint; a `sim=` that names no simulation |
-| Figures | F001 to F008 | A chapter with fewer figures, moving figures or kinds than its level asks for; a program without a kind; a figure without its program; a picture older than its program; missing alt text; a label that prints too small |
+| Figures | F001 to F009 | A chapter with fewer figures, moving figures or kinds than its level asks for; a program without a kind; a figure without its program; a picture older than its program; missing alt text; a label that prints too small; a photograph with no record, or with a record that has a fault |
 | Style | W001 to W008 | A dash of the wrong kind; a word of the banned list; a long sentence |
 | Budgets | B001, B002 | A chapter or a volume over its page budget: a warning at 10 percent, a fault at 25 percent |
 | Translations | I001 to I008 | A translation whose structure differs from its English file |

@@ -56,7 +56,6 @@ A weak acid is one whose constant is small enough to matter in the calculation, 
 
 ::: example ex:pro-strong (The pH of a strong acid)
 What is the pH of hydrochloric acid with \qty{0.020}{mol/L}? All of it is split, so $[\ce{H3O+}] = 0.020$ and
-<!-- chb:allow N002 chb 0.1.2 takes log10 for the natural logarithm; the value is right -->
 $$ \mathrm{pH} = -\log_{10} 0.020 = 1.70. $$
 There is no equilibrium to solve. Compare ethanoic acid at the same concentration, with pH 3.24. It has 34 times fewer oxonium ions.
 :::
