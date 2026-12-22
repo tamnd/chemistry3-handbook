@@ -20,7 +20,7 @@ Chapter 11 takes your drawing and foretells the shape of the molecule. Chapter 1
 
 ## Other books
 
-*Chemical Principles* by Atkins, Jones and Laverman has the same five steps with many more molecules to practise on [@atkins2016]. We took no number from it. The paper of Lewis is worth an evening [@lewis1916]. Its first pages speak about polar and nonpolar substances in words that need no mathematics, and you now know enough to follow the rest. Look for the places where he says that he is not sure.
+*Chemical Principles* by Atkins, Jones and Laverman is a first university course, and a second voice for what you read here [@atkins2016]. We took nothing from it. The paper of Lewis is worth an evening [@lewis1916]. Its first pages speak about polar and nonpolar substances in words that need no mathematics, and you now know enough to follow the rest. Look for the places where he says that he is not sure.
 
 ## Talk about it
 

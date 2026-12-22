@@ -11,7 +11,7 @@ Draw the Lewis structures of $\ce{PH3}$, $\ce{HOCl}$, $\ce{C2H2}$ and $\ce{CN-}$
 :::
 
 ::: exercise exr:lew-three-charges {level=1 kind=computation}
-Compute the formal charge of each atom in $\ce{ClO-}$, $\ce{PH4+}$ and $\ce{BH4-}$. Each atom has its full count. In which of the three does the charge of the ion stand on the atom with the lower electronegativity?
+Compute the formal charge of each atom in $\ce{ClO-}$, $\ce{PH4+}$ and $\ce{BH4-}$. Each atom has its full count. In which of them does a minus stand on the atom with the lower electronegativity?
 :::
 
 ::: exercise exr:lew-find-the-fault {level=1 kind=data}
@@ -57,7 +57,7 @@ In nitric acid the three bonds from N to O are 140.6, 121.1 and 119.9 pm long [@
 :::
 
 ::: exercise exr:lew-same-count {level=2 kind=context}
-$\ce{N2}$ and CO have the same number of electrons, the same number of pairs and nearly the same bond length. You breathe nitrogen in all your life. Carbon monoxide kills, because it holds the iron of the blood more than 200 times as firmly as oxygen does [@kinoshita2020]. What do the two drawings have in common? What is different, and at which end of CO do you expect the iron?
+$\ce{N2}$ and CO have the same number of electrons, the same number of pairs and nearly the same bond length. You breathe nitrogen all your life. Carbon monoxide kills, because it holds the iron of the blood more than 200 times as firmly as oxygen does [@kinoshita2020]. What do the two drawings have in common? What is different, and at which end of CO do you expect the iron?
 :::
 
 ::: exercise exr:lew-two-lids {level=2 kind=computation}
@@ -91,5 +91,5 @@ You find two drawings of the sulfate ion $\ce{SO4^2-}$ in two books. One has fou
 :::
 
 ::: exercise exr:lew-ring-of-ozone {level=3 kind=computation}
-There is a drawing of $\ce{O3}$ that needs no plus and no minus: a ring with three single bonds. Check its count. By the rules of @sec:lew-choosing it should beat the bent molecule. It does not. Estimate the energy that comes out when each form is made from three oxygen atoms. Use 143 kJ/mol for a single bond O-O, 249.2 kJ/mol for the heat of formation of an O atom and 142.7 kJ/mol for that of ozone [@wagman1968]. What do the rules leave out?
+There is a drawing of $\ce{O3}$ that needs no plus and no minus: a ring with three single bonds. Check its count. By the rules of @sec:lew-choosing it should beat the bent molecule. It does not: nobody has ever caught the ring. Estimate the energy that comes out when each form is made from three oxygen atoms. Use 143 kJ/mol for a single bond O-O, 249.2 kJ/mol for the heat of formation of an O atom and 142.7 kJ/mol for that of ozone [@wagman1968]. What do the rules leave out?
 :::

@@ -14,7 +14,7 @@ Carbon dioxide and quartz in three views. Above, small closed molecules with muc
 - *Choosing.* Full counts first, then small charges, then the minus on the stronger puller. The rules throw out bad drawings, and they cannot always decide between good ones.
 - *More than one drawing.* When several drawings are good, the molecule is one thing with something of each. Nothing jumps. A pair can belong to three atoms or to six, and this makes bonds equal and holds the molecule better.
 - *Pairs, length and strength.* Between the same two atoms, more pairs mean a shorter and a stronger bond. The strength does not grow in proportion.
-- *Where it is attacked.* A hydrogen ion goes to a lone pair. An atom with too few takes a lone pair from somebody else.
+- *Where it is attacked.* A hydrogen ion goes to a lone pair. An atom with too few electrons takes a share in the lone pair of another particle.
 - *Edges.* Look out when the count is odd, when an atom has six or more than eight, when metals are in play, and with oxygen, whose perfect drawing says nothing about the magnet.
 
 ## The formulas and their limits

@@ -83,7 +83,7 @@ ClO, with $7 + 6 = 13$ electrons.
 ::: solution exr:lew-odd-one
 Count the atoms with an odd number of outer electrons. $\ce{N2O4}$ has two, $\ce{SO3}$ none, $\ce{CH3OH}$ four and $\ce{HNO2}$ two. ClO has one.
 
-With one single bond, eleven electrons are left. If chlorine has five of them and oxygen six, the charges are Cl: $7 - 5 - 1 = +1$ and O: $6 - 6 - 1 = -1$. If chlorine has six and oxygen five, both are zero. The second one is better by the rule of small charges. Neither atom can hold the electron for itself, though: the first drawing has a share too.
+With one single bond, eleven electrons are left. If chlorine has five of them and oxygen six, the charges are Cl: $7 - 5 - 1 = +1$ and O: $6 - 6 - 1 = -1$. If chlorine has six and oxygen five, both are zero. The second one is better by the rule of small charges, so the single electron goes to oxygen. But the first drawing has a share too, and so chlorine has a part of it.
 :::
 
 ::: answer exr:lew-unknown-ion
@@ -226,7 +226,7 @@ For the real molecule use the heats of formation: three atoms against one ozone.
 :::
 
 ::: answer exr:lew-ring-of-ozone
-About 430 kJ/mol for the ring and 605 kJ/mol for the bent molecule. The rules leave out what the bonds are worth, and what the shape costs.
+About 430 kJ/mol for the ring and 605 kJ/mol for the bent molecule. The rules leave out what the bonds are worth.
 :::
 
 ::: solution exr:lew-ring-of-ozone
@@ -234,5 +234,9 @@ The ring has 3 shared pairs and 6 lone pairs: 18 electrons. Each oxygen counts e
 
 Ring: $3 \times 143 = 429$ kJ/mol. Real molecule: $3 \times 249.2 - 142.7 = 604.9$ kJ/mol. The bent molecule lies about 175 kJ/mol lower.
 
-Between two oxygen atoms a single bond is weak: 143 kJ/mol, while the double bond of $\ce{O2}$ has 498. So oxygen gains when pairs are put on top of each other, even at the price of two formal charges. The ring is even worse than the estimate, because it forces the angles to 60°. The rules of choice look at the count and at the charges. They do not look at the energy, and energy has the last word.
+Between two oxygen atoms a single bond is weak: 143 kJ/mol, while the double bond of $\ce{O2}$ has 498. So oxygen gains when pairs are put on top of each other, even at the price of two formal charges.
+
+How good is the estimate? No experiment has found the ring yet. Calculations put it about 120 to 130 kJ/mol above the bent molecule [@theis2016]. So our sum has the right sign and is some 50 kJ/mol too large. It took the single bond of hydrogen peroxide for a ring where the angles are 60°, and such a loan is never exact.
+
+The rules of choice look at the count and at the charges. They do not look at the energy, and energy has the last word.
 :::
