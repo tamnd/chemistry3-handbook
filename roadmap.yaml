@@ -1,0 +1,2957 @@
+# The catalogue of the volumes of Chemistry 3.0.
+# Generated from docs/plan/roadmap/tools/catalogue.py and the YAML blocks of docs/plan/roadmap/<shelf>.md
+# by tools/roadmap_export.py. Do not edit by hand: change the catalogue and the shelf file, then run
+#   uv run --with pyyaml python tools/roadmap_export.py export
+# docs/roadmap.md explains the fields.
+
+shelves:
+  S: School chemistry
+  F: Foundations and methods
+  P: Physical chemistry
+  Q: Quantum, theoretical and computational chemistry
+  A: Analytical chemistry and measurement
+  I: Inorganic chemistry
+  O: Organic chemistry
+  B: Biochemistry, chemical biology and medicinal chemistry
+  M: Polymers and materials
+  E: Environment, Earth, food and everyday life
+  T: Technology, catalysis, energy and industry
+  X: Frontiers
+
+levels: [elementary, middle, high, undergraduate, graduate, research]
+
+volumes:
+  - code: S1
+    title: What Things Are Made Of
+    slug: what-things-are-made-of
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 130
+    prerequisites: []
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S2
+    title: Water, Ice and Steam
+    slug: water-ice-and-steam
+    shelf: S
+    level: elementary
+    grades: [1, 2]
+    budget: 130
+    prerequisites: []
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S3
+    title: Mixing and Separating
+    slug: mixing-and-separating
+    shelf: S
+    level: elementary
+    grades: [2, 3]
+    budget: 140
+    prerequisites: [S1, S2]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S4
+    title: Cooking, Rusting and Burning
+    slug: cooking-rusting-and-burning
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 150
+    prerequisites: [S3]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S5
+    title: Air, Rocks and Soil
+    slug: air-rocks-and-soil
+    shelf: S
+    level: elementary
+    grades: [3, 4]
+    budget: 150
+    prerequisites: [S3]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S6
+    title: The Kitchen Laboratory
+    slug: the-kitchen-laboratory
+    shelf: S
+    level: elementary
+    grades: [4, 5]
+    budget: 170
+    prerequisites: [S4]
+    math3: [S6]
+    phys3: [S6]
+    cas: []
+    status: planned
+  - code: S7
+    title: Particles and States of Matter
+    slug: particles-and-states-of-matter
+    shelf: S
+    level: middle
+    grades: [6]
+    budget: 220
+    prerequisites: [S5, S6]
+    math3: [S9]
+    phys3: []
+    cas: []
+    status: planned
+  - code: S8
+    title: Elements, Compounds and Mixtures
+    slug: elements-compounds-and-mixtures
+    shelf: S
+    level: middle
+    grades: [6, 7]
+    budget: 240
+    prerequisites: [S7]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S9
+    title: Chemical Reactions
+    slug: chemical-reactions
+    shelf: S
+    level: middle
+    grades: [7, 8]
+    budget: 240
+    prerequisites: [S8]
+    math3: [S11]
+    phys3: []
+    cas: []
+    status: planned
+  - code: S10
+    title: Acids, Bases and Salts
+    slug: acids-bases-and-salts
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 220
+    prerequisites: [S9]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S11
+    title: Metals and Materials
+    slug: metals-and-materials
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 230
+    prerequisites: [S9]
+    math3: []
+    phys3: [S11]
+    cas: []
+    status: planned
+  - code: S12
+    title: Chemistry of Life and the Environment
+    slug: chemistry-of-life-and-the-environment
+    shelf: S
+    level: middle
+    grades: [8]
+    budget: 240
+    prerequisites: [S10]
+    math3: [S13]
+    phys3: [S12]
+    cas: []
+    status: planned
+  - code: S13
+    title: Atoms and the Periodic Table
+    slug: atoms-and-the-periodic-table
+    shelf: S
+    level: high
+    grades: [9, 10]
+    budget: 300
+    prerequisites: [S10, S11]
+    math3: []
+    phys3: [S9]
+    cas: []
+    status: planned
+  - code: S14
+    title: Bonding and Structure
+    slug: bonding-and-structure
+    shelf: S
+    level: high
+    grades: [10]
+    budget: 300
+    prerequisites: [S13]
+    math3: [S16]
+    phys3: []
+    cas: []
+    status: planned
+  - code: S15
+    title: Moles and Equations
+    slug: moles-and-equations
+    shelf: S
+    level: high
+    grades: [10]
+    budget: 300
+    prerequisites: [S13]
+    math3: [S15]
+    phys3: []
+    cas: []
+    status: planned
+  - code: S16
+    title: Gases, Solutions and States of Matter
+    slug: gases-solutions-and-states-of-matter
+    shelf: S
+    level: high
+    grades: [10, 11]
+    budget: 300
+    prerequisites: [S14, S15]
+    math3: [S17]
+    phys3: [S16]
+    cas: []
+    status: planned
+  - code: S17
+    title: Energy and Rates of Reaction
+    slug: energy-and-rates-of-reaction
+    shelf: S
+    level: high
+    grades: [10, 11]
+    budget: 320
+    prerequisites: [S16]
+    math3: [S18]
+    phys3: [S15]
+    cas: []
+    status: planned
+  - code: S18
+    title: Chemical Equilibrium, Acids and Bases
+    slug: chemical-equilibrium-acids-and-bases
+    shelf: S
+    level: high
+    grades: [11]
+    budget: 320
+    prerequisites: [S17]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S19
+    title: Redox and Electrochemistry
+    slug: redox-and-electrochemistry
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 300
+    prerequisites: [S18]
+    math3: []
+    phys3: [S19]
+    cas: []
+    status: planned
+  - code: S20
+    title: The Elements and Their Compounds
+    slug: the-elements-and-their-compounds
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 340
+    prerequisites: [S19]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S21
+    title: Organic Chemistry at School
+    slug: organic-chemistry-at-school
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 360
+    prerequisites: [S18]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S22
+    title: Polymers, Biomolecules and Materials
+    slug: polymers-biomolecules-and-materials
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 300
+    prerequisites: [S12, S21]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: S23
+    title: The School Chemistry Laboratory
+    slug: the-school-chemistry-laboratory
+    shelf: S
+    level: high
+    grades: [10, 11, 12]
+    budget: 280
+    prerequisites: [S15]
+    math3: [S22]
+    phys3: [S23]
+    cas: []
+    status: planned
+  - code: S24
+    title: "Olympiad Chemistry: Physical and Inorganic"
+    slug: olympiad-chemistry-physical-and-inorganic
+    shelf: S
+    level: high
+    grades: [11, 12]
+    budget: 400
+    prerequisites: [S20]
+    math3: [S24]
+    phys3: []
+    cas: []
+    status: planned
+  - code: S25
+    title: "Olympiad Chemistry: Organic, Analytical and Biological"
+    slug: olympiad-chemistry-organic-analytical-and-biological
+    shelf: S
+    level: high
+    grades: [12]
+    budget: 400
+    prerequisites: [S22, S23, S24]
+    math3: []
+    phys3: []
+    cas: []
+    status: planned
+  - code: F1
+    title: Mathematics for Chemists
+    slug: mathematics-for-chemists
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 360
+    prerequisites: [S17]
+    math3: [N1, A1]
+    phys3: []
+    cas: [65]
+    status: planned
+  - code: F2
+    title: Laboratory Practice and Safety
+    slug: laboratory-practice-and-safety
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 320
+    prerequisites: [S23]
+    math3: []
+    phys3: []
+    cas: [47]
+    status: planned
+  - code: F3
+    title: Measurement and Statistics for Chemists
+    slug: measurement-and-statistics-for-chemists
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 320
+    prerequisites: [S23]
+    math3: [P1]
+    phys3: [F2]
+    cas: [79, 80]
+    status: planned
+  - code: F4
+    title: "The Language of Chemistry: Names, Formulas and Structures"
+    slug: the-language-of-chemistry-names-formulas-and-structures
+    shelf: F
+    level: undergraduate
+    year: 1
+    budget: 300
+    prerequisites: [S21]
+    math3: []
+    phys3: []
+    cas: [20, 21, 78]
+    status: planned
+  - code: F5
+    title: Programming and Data for Chemists
+    slug: programming-and-data-for-chemists
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 380
+    prerequisites: [F1, F3]
+    math3: [C1]
+    phys3: []
+    cas: [65]
+    status: planned
+  - code: F6
+    title: History of Chemistry to 1945
+    slug: history-of-chemistry-to-1945
+    shelf: F
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [S20, S21]
+    math3: []
+    phys3: [F7]
+    cas: [20]
+    status: planned
+  - code: F7
+    title: Symmetry and Group Theory in Chemistry
+    slug: symmetry-and-group-theory-in-chemistry
+    shelf: F
+    level: undergraduate
+    year: 3
+    budget: 380
+    prerequisites: [F1, P1]
+    math3: [A3]
+    phys3: []
+    cas: [65, 75]
+    status: planned
+  - code: F8
+    title: Chemometrics and Experimental Design
+    slug: chemometrics-and-experimental-design
+    shelf: F
+    level: graduate
+    budget: 400
+    prerequisites: [F5, A3]
+    math3: [C5]
+    phys3: []
+    cas: [79, 80]
+    status: planned
+    state: "2026-12"
+  - code: F9
+    title: Cheminformatics
+    slug: cheminformatics
+    shelf: F
+    level: graduate
+    budget: 420
+    prerequisites: [F5, O2]
+    math3: [D3]
+    phys3: []
+    cas: [20, 21]
+    status: planned
+    state: "2026-12"
+  - code: F10
+    title: Machine Learning for Chemistry
+    slug: machine-learning-for-chemistry
+    shelf: F
+    level: graduate
+    budget: 450
+    prerequisites: [F5, Q1]
+    math3: [C12]
+    phys3: [F12]
+    cas: [65]
+    status: planned
+    state: "2026-12"
+  - code: F11
+    title: Philosophy of Chemistry
+    slug: philosophy-of-chemistry
+    shelf: F
+    level: graduate
+    budget: 340
+    prerequisites: [F6, Q1]
+    math3: []
+    phys3: [F13]
+    cas: [20]
+    status: planned
+    state: "2026-12"
+  - code: F12
+    title: History of Chemistry since 1945
+    slug: history-of-chemistry-since-1945
+    shelf: F
+    level: graduate
+    budget: 420
+    prerequisites: [F6, B1, Q1]
+    math3: []
+    phys3: [F14]
+    cas: [20]
+    status: planned
+    state: "2026-12"
+  - code: F13
+    title: Doing Research in Chemistry
+    slug: doing-research-in-chemistry
+    shelf: F
+    level: graduate
+    budget: 320
+    prerequisites: [F5, A3]
+    math3: []
+    phys3: []
+    cas: [20]
+    status: planned
+    state: "2026-12"
+  - code: F14
+    title: How People Learn Chemistry
+    slug: how-people-learn-chemistry
+    shelf: F
+    level: graduate
+    budget: 350
+    prerequisites: [F3, P2]
+    math3: []
+    phys3: [F16]
+    cas: [20]
+    status: planned
+    state: "2026-12"
+  - code: F15
+    title: Chemical Safety, Hazards and Security
+    slug: chemical-safety-hazards-and-security
+    shelf: F
+    level: graduate
+    budget: 380
+    prerequisites: [F2, O2, P4]
+    math3: []
+    phys3: []
+    cas: [4, 47, 50, 59]
+    status: planned
+    state: "2026-12"
+  - code: F16
+    title: Research in Chemistry Education
+    slug: research-in-chemistry-education
+    shelf: F
+    level: research
+    budget: 340
+    prerequisites: [F13, F14]
+    math3: [P2]
+    phys3: [F17]
+    cas: [20]
+    status: planned
+    state: "2026-12"
+  - code: P1
+    title: "General Chemistry: The Structure of Matter"
+    slug: general-chemistry-the-structure-of-matter
+    shelf: P
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [S18]
+    math3: []
+    phys3: []
+    cas: [65, 78]
+    status: planned
+  - code: P2
+    title: "General Chemistry: Reactions and Energy"
+    slug: general-chemistry-reactions-and-energy
+    shelf: P
+    level: undergraduate
+    year: 1
+    budget: 460
+    prerequisites: [P1]
+    math3: [N1]
+    phys3: []
+    cas: [65, 68, 69]
+    status: planned
+  - code: P3
+    title: Chemical Thermodynamics
+    slug: chemical-thermodynamics
+    shelf: P
+    level: undergraduate
+    year: 2
+    budget: 460
+    prerequisites: [P2, F1]
+    math3: [N2]
+    phys3: [T1]
+    cas: [68, 69]
+    status: planned
+  - code: P4
+    title: Chemical Kinetics
+    slug: chemical-kinetics
+    shelf: P
+    level: undergraduate
+    year: 2
+    budget: 400
+    prerequisites: [P2, F1]
+    math3: [N4]
+    phys3: []
+    cas: [67]
+    status: planned
+  - code: P5
+    title: Molecular Spectroscopy
+    slug: molecular-spectroscopy
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [Q1, F7]
+    math3: []
+    phys3: [E3]
+    cas: [73]
+    status: planned
+  - code: P6
+    title: Statistical Thermodynamics
+    slug: statistical-thermodynamics
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [P3, Q1]
+    math3: [P1]
+    phys3: [T2]
+    cas: [69]
+    status: planned
+  - code: P7
+    title: Electrochemistry
+    slug: electrochemistry
+    shelf: P
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [P3, P4]
+    math3: []
+    phys3: [E1]
+    cas: [72]
+    status: planned
+  - code: P8
+    title: Surface and Colloid Chemistry
+    slug: surface-and-colloid-chemistry
+    shelf: P
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [P7]
+    math3: []
+    phys3: []
+    cas: [66]
+    status: planned
+  - code: P9
+    title: Photochemistry
+    slug: photochemistry
+    shelf: P
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [P4, P5]
+    math3: []
+    phys3: []
+    cas: [74]
+    status: planned
+  - code: P10
+    title: Nuclear and Radiochemistry
+    slug: nuclear-and-radiochemistry
+    shelf: P
+    level: undergraduate
+    year: 4
+    budget: 400
+    prerequisites: [P4, A1]
+    math3: []
+    phys3: [H1]
+    cas: [8, 70]
+    status: planned
+  - code: P11
+    title: Solutions, Electrolytes and Ionic Liquids
+    slug: solutions-electrolytes-and-ionic-liquids
+    shelf: P
+    level: graduate
+    budget: 420
+    prerequisites: [P6, P7]
+    math3: []
+    phys3: [T3]
+    cas: [68]
+    status: planned
+    state: "2026-12"
+  - code: P12
+    title: Electrode Kinetics and Electrochemical Methods
+    slug: electrode-kinetics-and-electrochemical-methods
+    shelf: P
+    level: graduate
+    budget: 450
+    prerequisites: [P7]
+    math3: [N9]
+    phys3: []
+    cas: [72]
+    status: planned
+    state: "2026-12"
+  - code: P13
+    title: Surface Science
+    slug: surface-science
+    shelf: P
+    level: graduate
+    budget: 420
+    prerequisites: [P5, P8]
+    math3: []
+    phys3: [C1]
+    cas: [66]
+    status: planned
+    state: "2026-12"
+  - code: P14
+    title: Chemical Reaction Dynamics
+    slug: chemical-reaction-dynamics
+    shelf: P
+    level: graduate
+    budget: 440
+    prerequisites: [P5, P6]
+    math3: []
+    phys3: [Q4]
+    cas: [67]
+    status: planned
+    state: "2026-12"
+  - code: P15
+    title: Magnetic Resonance
+    slug: magnetic-resonance
+    shelf: P
+    level: graduate
+    budget: 480
+    prerequisites: [P5, A2]
+    math3: [N8]
+    phys3: [Q3]
+    cas: [73, 77]
+    status: planned
+    state: "2026-12"
+  - code: P16
+    title: Laser and Ultrafast Spectroscopy
+    slug: laser-and-ultrafast-spectroscopy
+    shelf: P
+    level: graduate
+    budget: 440
+    prerequisites: [P5]
+    math3: []
+    phys3: [E7]
+    cas: [73]
+    status: planned
+    state: "2026-12"
+  - code: P17
+    title: Reaction Networks and Stochastic Chemistry
+    slug: reaction-networks-and-stochastic-chemistry
+    shelf: P
+    level: graduate
+    budget: 440
+    prerequisites: [P6]
+    math3: [N10, P4]
+    phys3: [T5]
+    cas: [67]
+    status: planned
+    state: "2026-12"
+  - code: P18
+    title: Phase Equilibria, Calorimetry and Applied Thermodynamics
+    slug: phase-equilibria-calorimetry-and-applied-thermodynamics
+    shelf: P
+    level: graduate
+    budget: 440
+    prerequisites: [P6]
+    math3: [C4]
+    phys3: []
+    cas: [68, 69]
+    status: planned
+    state: "2026-12"
+  - code: P19
+    title: Photophysics and Radiation Chemistry
+    slug: photophysics-and-radiation-chemistry
+    shelf: P
+    level: graduate
+    budget: 400
+    prerequisites: [P9, P10]
+    math3: []
+    phys3: []
+    cas: [8, 74]
+    status: planned
+    state: "2026-12"
+  - code: P20
+    title: Electron Transfer and Proton-Coupled Electron Transfer
+    slug: electron-transfer-and-proton-coupled-electron-transfer
+    shelf: P
+    level: research
+    budget: 380
+    prerequisites: [P12, Q6]
+    math3: []
+    phys3: []
+    cas: [72, 74]
+    status: planned
+    state: "2026-12"
+  - code: P21
+    title: Polariton Chemistry
+    slug: polariton-chemistry
+    shelf: P
+    level: research
+    budget: 360
+    prerequisites: [P16, Q8]
+    math3: []
+    phys3: [Q6]
+    cas: [73, 74]
+    status: planned
+    state: "2026-12"
+  - code: P22
+    title: Cold and Controlled Chemistry
+    slug: cold-and-controlled-chemistry
+    shelf: P
+    level: research
+    budget: 380
+    prerequisites: [P14, Q3]
+    math3: []
+    phys3: [Q8]
+    cas: [67]
+    status: planned
+    state: "2026-12"
+  - code: P23
+    title: Water, Ice and Aqueous Interfaces
+    slug: water-ice-and-aqueous-interfaces
+    shelf: P
+    level: research
+    budget: 380
+    prerequisites: [P11, P13, Q5]
+    math3: []
+    phys3: []
+    cas: [66, 68, 69]
+    status: planned
+    state: "2026-12"
+  - code: P24
+    title: Watching Reactions as They Happen
+    slug: watching-reactions-as-they-happen
+    shelf: P
+    level: research
+    budget: 380
+    prerequisites: [P14, P16]
+    math3: []
+    phys3: [E13]
+    cas: [67, 73]
+    status: planned
+    state: "2026-12"
+  - code: P25
+    title: The Electrochemical Interface
+    slug: the-electrochemical-interface
+    shelf: P
+    level: research
+    budget: 400
+    prerequisites: [P12, P13, Q5]
+    math3: []
+    phys3: []
+    cas: [66, 72]
+    status: planned
+    state: "2026-12"
+  - code: P26
+    title: Frontiers of Magnetic Resonance
+    slug: frontiers-of-magnetic-resonance
+    shelf: P
+    level: research
+    budget: 380
+    prerequisites: [P15]
+    math3: []
+    phys3: [Q12]
+    cas: [77]
+    status: planned
+    state: "2026-12"
+  - code: Q1
+    title: Quantum Chemistry
+    slug: quantum-chemistry
+    shelf: Q
+    level: undergraduate
+    year: 3
+    budget: 500
+    prerequisites: [P2, F1]
+    math3: [A2, N4]
+    phys3: [Q1]
+    cas: [65]
+    status: planned
+  - code: Q2
+    title: Computational Chemistry
+    slug: computational-chemistry
+    shelf: Q
+    level: undergraduate
+    year: 4
+    budget: 440
+    prerequisites: [P6, F5]
+    math3: []
+    phys3: []
+    cas: [65]
+    status: planned
+  - code: Q3
+    title: Electronic Structure Theory
+    slug: electronic-structure-theory
+    shelf: Q
+    level: graduate
+    budget: 520
+    prerequisites: [Q2, F7]
+    math3: [C3]
+    phys3: [Q3]
+    cas: [65]
+    status: planned
+    state: "2026-12"
+  - code: Q4
+    title: Density Functional Theory
+    slug: density-functional-theory
+    shelf: Q
+    level: graduate
+    budget: 460
+    prerequisites: [Q3]
+    math3: [N17]
+    phys3: [C1]
+    cas: [65, 76]
+    status: planned
+    state: "2026-12"
+  - code: Q5
+    title: Molecular Simulation
+    slug: molecular-simulation
+    shelf: Q
+    level: graduate
+    budget: 480
+    prerequisites: [Q2]
+    math3: [C13]
+    phys3: []
+    cas: [65, 69]
+    status: planned
+    state: "2026-12"
+  - code: Q6
+    title: Theory of Reaction Rates and Nonadiabatic Dynamics
+    slug: theory-of-reaction-rates-and-nonadiabatic-dynamics
+    shelf: Q
+    level: graduate
+    budget: 440
+    prerequisites: [P4, Q3, Q5]
+    math3: [P6]
+    phys3: []
+    cas: [67]
+    status: planned
+    state: "2026-12"
+  - code: Q7
+    title: Intermolecular Forces
+    slug: intermolecular-forces
+    shelf: Q
+    level: graduate
+    budget: 380
+    prerequisites: [Q2]
+    math3: []
+    phys3: []
+    cas: [65, 66]
+    status: planned
+    state: "2026-12"
+  - code: Q8
+    title: Excited States and Theoretical Spectroscopy
+    slug: excited-states-and-theoretical-spectroscopy
+    shelf: Q
+    level: graduate
+    budget: 420
+    prerequisites: [P5, Q4]
+    math3: []
+    phys3: []
+    cas: [73, 74]
+    status: planned
+    state: "2026-12"
+  - code: Q9
+    title: Strong Electron Correlation in Molecules
+    slug: strong-electron-correlation-in-molecules
+    shelf: Q
+    level: research
+    budget: 400
+    prerequisites: [Q4]
+    math3: []
+    phys3: [C14]
+    cas: [65]
+    status: planned
+    state: "2026-12"
+  - code: Q10
+    title: Machine-Learned Potentials and Foundation Models
+    slug: machine-learned-potentials-and-foundation-models
+    shelf: Q
+    level: research
+    budget: 420
+    prerequisites: [Q4, Q5, F10]
+    math3: []
+    phys3: []
+    cas: [65, 69]
+    status: planned
+    state: "2026-12"
+  - code: Q11
+    title: Quantum Computing for Chemistry
+    slug: quantum-computing-for-chemistry
+    shelf: Q
+    level: research
+    budget: 400
+    prerequisites: [Q3]
+    math3: []
+    phys3: [Q5]
+    cas: [65]
+    status: planned
+    state: "2026-12"
+  - code: Q12
+    title: Free Energy, Rare Events and Enhanced Sampling
+    slug: free-energy-rare-events-and-enhanced-sampling
+    shelf: Q
+    level: research
+    budget: 380
+    prerequisites: [Q6]
+    math3: []
+    phys3: []
+    cas: [67, 69]
+    status: planned
+    state: "2026-12"
+  - code: Q13
+    title: Relativistic Quantum Chemistry
+    slug: relativistic-quantum-chemistry
+    shelf: Q
+    level: research
+    budget: 380
+    prerequisites: [Q4]
+    math3: []
+    phys3: [R1]
+    cas: [65, 70]
+    status: planned
+    state: "2026-12"
+  - code: Q14
+    title: Accurate Thermochemistry and New Functionals
+    slug: accurate-thermochemistry-and-new-functionals
+    shelf: Q
+    level: research
+    budget: 380
+    prerequisites: [Q4]
+    math3: []
+    phys3: []
+    cas: [65, 69]
+    status: planned
+    state: "2026-12"
+  - code: Q15
+    title: Multiscale Modelling and Enzyme Simulation
+    slug: multiscale-modelling-and-enzyme-simulation
+    shelf: Q
+    level: research
+    budget: 400
+    prerequisites: [Q4, Q5, B1]
+    math3: []
+    phys3: []
+    cas: [7, 65]
+    status: planned
+    state: "2026-12"
+  - code: Q16
+    title: Nuclear Quantum Effects
+    slug: nuclear-quantum-effects
+    shelf: Q
+    level: research
+    budget: 360
+    prerequisites: [Q6]
+    math3: []
+    phys3: []
+    cas: [65, 67]
+    status: planned
+    state: "2026-12"
+  - code: A1
+    title: Quantitative Analysis
+    slug: quantitative-analysis
+    shelf: A
+    level: undergraduate
+    year: 2
+    budget: 440
+    prerequisites: [P2, F2, F3]
+    math3: []
+    phys3: []
+    cas: [79]
+    status: planned
+  - code: A2
+    title: Structure Determination by Spectroscopy
+    slug: structure-determination-by-spectroscopy
+    shelf: A
+    level: undergraduate
+    year: 2
+    budget: 440
+    prerequisites: [O1]
+    math3: []
+    phys3: []
+    cas: [73, 80]
+    status: planned
+  - code: A3
+    title: Instrumental Analysis
+    slug: instrumental-analysis
+    shelf: A
+    level: undergraduate
+    year: 3
+    budget: 460
+    prerequisites: [A1, A2]
+    math3: []
+    phys3: [E1]
+    cas: [73, 79, 80]
+    status: planned
+  - code: A4
+    title: Separation Science
+    slug: separation-science
+    shelf: A
+    level: graduate
+    budget: 440
+    prerequisites: [A3, P3]
+    math3: [N9]
+    phys3: []
+    cas: [64, 66, 80]
+    status: planned
+    state: "2026-12"
+  - code: A5
+    title: Mass Spectrometry
+    slug: mass-spectrometry
+    shelf: A
+    level: graduate
+    budget: 440
+    prerequisites: [A3]
+    math3: []
+    phys3: []
+    cas: [9, 73, 80]
+    status: planned
+    state: "2026-12"
+  - code: A6
+    title: X-ray Crystallography and Diffraction
+    slug: x-ray-crystallography-and-diffraction
+    shelf: A
+    level: graduate
+    budget: 480
+    prerequisites: [A3, F7]
+    math3: [N8]
+    phys3: [E3]
+    cas: [75]
+    status: planned
+    state: "2026-12"
+  - code: A7
+    title: Electroanalysis and Chemical Sensors
+    slug: electroanalysis-and-chemical-sensors
+    shelf: A
+    level: graduate
+    budget: 420
+    prerequisites: [A3, P7]
+    math3: []
+    phys3: []
+    cas: [72, 79, 80]
+    status: planned
+    state: "2026-12"
+  - code: A8
+    title: Electron Microscopy and Surface Analysis
+    slug: electron-microscopy-and-surface-analysis
+    shelf: A
+    level: graduate
+    budget: 440
+    prerequisites: [A3]
+    math3: []
+    phys3: [C1]
+    cas: [66, 73]
+    status: planned
+    state: "2026-12"
+  - code: A9
+    title: Vibrational and Optical Spectroscopy
+    slug: vibrational-and-optical-spectroscopy
+    shelf: A
+    level: graduate
+    budget: 440
+    prerequisites: [A3, P5]
+    math3: []
+    phys3: [E6]
+    cas: [73, 79]
+    status: planned
+    state: "2026-12"
+  - code: A10
+    title: Forensic and Trace Analysis
+    slug: forensic-and-trace-analysis
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A4, A5]
+    math3: []
+    phys3: []
+    cas: [4, 80]
+    status: planned
+    state: "2026-12"
+  - code: A11
+    title: Elemental Analysis and Chemical Metrology
+    slug: elemental-analysis-and-chemical-metrology
+    shelf: A
+    level: graduate
+    budget: 400
+    prerequisites: [A3]
+    math3: [P2]
+    phys3: [Q4]
+    cas: [79]
+    status: planned
+    state: "2026-12"
+  - code: A12
+    title: Proteomics, Metabolomics and Lipidomics
+    slug: proteomics-metabolomics-and-lipidomics
+    shelf: A
+    level: research
+    budget: 420
+    prerequisites: [A4, A5, B2, F8]
+    math3: []
+    phys3: []
+    cas: [9, 13, 64]
+    status: planned
+    state: "2026-12"
+  - code: A13
+    title: Single-Cell and Single-Molecule Analysis
+    slug: single-cell-and-single-molecule-analysis
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A9, B3]
+    math3: []
+    phys3: []
+    cas: [3, 9]
+    status: planned
+    state: "2026-12"
+  - code: A14
+    title: Cryo-EM and Electron Diffraction
+    slug: cryo-em-and-electron-diffraction
+    shelf: A
+    level: research
+    budget: 420
+    prerequisites: [A6, A8, B1]
+    math3: []
+    phys3: []
+    cas: [9, 75]
+    status: planned
+    state: "2026-12"
+  - code: A15
+    title: Lab on a Chip, Wearables and Diagnostics
+    slug: lab-on-a-chip-wearables-and-diagnostics
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A7, B1]
+    math3: []
+    phys3: []
+    cas: [9, 80]
+    status: planned
+    state: "2026-12"
+  - code: A16
+    title: Chemical Imaging
+    slug: chemical-imaging
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A5, A9]
+    math3: []
+    phys3: []
+    cas: [9, 73]
+    status: planned
+    state: "2026-12"
+  - code: A17
+    title: Nontarget Analysis and the Exposome
+    slug: nontarget-analysis-and-the-exposome
+    shelf: A
+    level: research
+    budget: 380
+    prerequisites: [A10]
+    math3: []
+    phys3: []
+    cas: [4, 59, 80]
+    status: planned
+    state: "2026-12"
+  - code: A18
+    title: Chemistry at Synchrotrons and X-ray Lasers
+    slug: chemistry-at-synchrotrons-and-x-ray-lasers
+    shelf: A
+    level: research
+    budget: 400
+    prerequisites: [A6, A8]
+    math3: []
+    phys3: [E5]
+    cas: [73, 75, 79]
+    status: planned
+    state: "2026-12"
+  - code: I1
+    title: Main Group Chemistry
+    slug: main-group-chemistry
+    shelf: I
+    level: undergraduate
+    year: 2
+    budget: 440
+    prerequisites: [P2]
+    math3: []
+    phys3: []
+    cas: [78]
+    status: planned
+  - code: I2
+    title: Coordination Chemistry
+    slug: coordination-chemistry
+    shelf: I
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [I1, F7]
+    math3: []
+    phys3: []
+    cas: [78]
+    status: planned
+  - code: I3
+    title: Organometallic Chemistry
+    slug: organometallic-chemistry
+    shelf: I
+    level: undergraduate
+    year: 4
+    budget: 440
+    prerequisites: [I2, O2]
+    math3: []
+    phys3: []
+    cas: [29]
+    status: planned
+  - code: I4
+    title: Bioinorganic Chemistry
+    slug: bioinorganic-chemistry
+    shelf: I
+    level: graduate
+    budget: 450
+    prerequisites: [I2, B1]
+    math3: []
+    phys3: []
+    cas: [6, 78]
+    status: planned
+    state: "2026-12"
+  - code: I5
+    title: Advanced Main Group Chemistry
+    slug: advanced-main-group-chemistry
+    shelf: I
+    level: graduate
+    budget: 440
+    prerequisites: [I1, Q1]
+    math3: []
+    phys3: []
+    cas: [29, 78]
+    status: planned
+    state: "2026-12"
+  - code: I6
+    title: Ligand Field Theory and Electronic Structure
+    slug: ligand-field-theory-and-electronic-structure
+    shelf: I
+    level: graduate
+    budget: 420
+    prerequisites: [I2, P5]
+    math3: [A8]
+    phys3: []
+    cas: [73, 77, 78]
+    status: planned
+    state: "2026-12"
+  - code: I7
+    title: Inorganic Reaction Mechanisms
+    slug: inorganic-reaction-mechanisms
+    shelf: I
+    level: graduate
+    budget: 400
+    prerequisites: [I3, P4]
+    math3: []
+    phys3: []
+    cas: [67]
+    status: planned
+    state: "2026-12"
+  - code: I8
+    title: Lanthanides and Actinides
+    slug: lanthanides-and-actinides
+    shelf: I
+    level: graduate
+    budget: 400
+    prerequisites: [I2, Q1]
+    math3: []
+    phys3: []
+    cas: [70, 78]
+    status: planned
+    state: "2026-12"
+  - code: I9
+    title: Clusters and Molecular Magnetism
+    slug: clusters-and-molecular-magnetism
+    shelf: I
+    level: graduate
+    budget: 400
+    prerequisites: [I6]
+    math3: []
+    phys3: [C6]
+    cas: [77, 78]
+    status: planned
+    state: "2026-12"
+  - code: I10
+    title: Low-Valent Main Group Chemistry and Small Molecules
+    slug: low-valent-main-group-chemistry-and-small-molecules
+    shelf: I
+    level: research
+    budget: 400
+    prerequisites: [I3, I5]
+    math3: []
+    phys3: []
+    cas: [29, 78]
+    status: planned
+    state: "2026-12"
+  - code: I11
+    title: Nitrogen Fixation and Multielectron Chemistry
+    slug: nitrogen-fixation-and-multielectron-chemistry
+    shelf: I
+    level: research
+    budget: 420
+    prerequisites: [I4, I7]
+    math3: []
+    phys3: []
+    cas: [6, 67, 78]
+    status: planned
+    state: "2026-12"
+  - code: I12
+    title: The Chemistry of Superheavy Elements
+    slug: the-chemistry-of-superheavy-elements
+    shelf: I
+    level: research
+    budget: 360
+    prerequisites: [I8, P10]
+    math3: []
+    phys3: [H18]
+    cas: [70, 78]
+    status: planned
+    state: "2026-12"
+  - code: I13
+    title: Photoactive Complexes of Earth-Abundant Metals
+    slug: photoactive-complexes-of-earth-abundant-metals
+    shelf: I
+    level: research
+    budget: 380
+    prerequisites: [I6, P9]
+    math3: []
+    phys3: []
+    cas: [74, 78]
+    status: planned
+    state: "2026-12"
+  - code: I14
+    title: Single-Molecule Magnets and Molecular Qubits
+    slug: single-molecule-magnets-and-molecular-qubits
+    shelf: I
+    level: research
+    budget: 400
+    prerequisites: [I8, I9, P15]
+    math3: []
+    phys3: []
+    cas: [77]
+    status: planned
+    state: "2026-12"
+  - code: I15
+    title: High-Pressure Chemistry
+    slug: high-pressure-chemistry
+    shelf: I
+    level: research
+    budget: 380
+    prerequisites: [I5, M2]
+    math3: []
+    phys3: [C7]
+    cas: [69, 75, 78]
+    status: planned
+    state: "2026-12"
+  - code: O1
+    title: Organic Chemistry I
+    slug: organic-chemistry-i
+    shelf: O
+    level: undergraduate
+    year: 1
+    budget: 500
+    prerequisites: [F4, P1]
+    math3: []
+    phys3: []
+    cas: [21, 23]
+    status: planned
+  - code: O2
+    title: Organic Chemistry II
+    slug: organic-chemistry-ii
+    shelf: O
+    level: undergraduate
+    year: 2
+    budget: 500
+    prerequisites: [O1, P2]
+    math3: []
+    phys3: []
+    cas: [21, 25]
+    status: planned
+  - code: O3
+    title: Physical Organic Chemistry
+    slug: physical-organic-chemistry
+    shelf: O
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [O2, P4]
+    math3: []
+    phys3: []
+    cas: [22]
+    status: planned
+  - code: O4
+    title: Organic Synthesis
+    slug: organic-synthesis
+    shelf: O
+    level: undergraduate
+    year: 4
+    budget: 480
+    prerequisites: [O3, A2]
+    math3: []
+    phys3: []
+    cas: [21, 23, 24]
+    status: planned
+  - code: O5
+    title: Heterocyclic Chemistry
+    slug: heterocyclic-chemistry
+    shelf: O
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [O3]
+    math3: []
+    phys3: []
+    cas: [27, 28]
+    status: planned
+  - code: O6
+    title: Stereochemistry and Conformation
+    slug: stereochemistry-and-conformation
+    shelf: O
+    level: graduate
+    budget: 400
+    prerequisites: [O4]
+    math3: []
+    phys3: []
+    cas: [22, 24]
+    status: planned
+  - code: O7
+    title: Reactive Intermediates and Pericyclic Reactions
+    slug: reactive-intermediates-and-pericyclic-reactions
+    shelf: O
+    level: graduate
+    budget: 440
+    prerequisites: [O3, Q1]
+    math3: []
+    phys3: []
+    cas: [22, 24]
+    status: planned
+  - code: O8
+    title: Transition-Metal Catalysis in Organic Synthesis
+    slug: transition-metal-catalysis-in-organic-synthesis
+    shelf: O
+    level: graduate
+    budget: 460
+    prerequisites: [I3, O4]
+    math3: []
+    phys3: []
+    cas: [21, 25, 29]
+    status: planned
+  - code: O9
+    title: Asymmetric Synthesis
+    slug: asymmetric-synthesis
+    shelf: O
+    level: graduate
+    budget: 440
+    prerequisites: [O6, O8]
+    math3: []
+    phys3: []
+    cas: [21, 23]
+    status: planned
+  - code: O10
+    title: Natural Products and Biosynthesis
+    slug: natural-products-and-biosynthesis
+    shelf: O
+    level: graduate
+    budget: 480
+    prerequisites: [O4, O5, B2]
+    math3: []
+    phys3: []
+    cas: [26, 30, 31, 32]
+    status: planned
+  - code: O11
+    title: Carbohydrate Chemistry
+    slug: carbohydrate-chemistry
+    shelf: O
+    level: graduate
+    budget: 420
+    prerequisites: [O4, B1]
+    math3: []
+    phys3: []
+    cas: [33]
+    status: planned
+  - code: O12
+    title: Supramolecular Chemistry
+    slug: supramolecular-chemistry
+    shelf: O
+    level: graduate
+    budget: 420
+    prerequisites: [O3, P3]
+    math3: []
+    phys3: []
+    cas: [22, 28]
+    status: planned
+  - code: O13
+    title: Organic Chemistry of Fluorine, Sulfur, Phosphorus, Boron and Silicon
+    slug: organic-chemistry-of-fluorine-sulfur-phosphorus-boron-and-silicon
+    shelf: O
+    level: graduate
+    budget: 440
+    prerequisites: [O4, I1]
+    math3: []
+    phys3: []
+    cas: [23, 29]
+    status: planned
+  - code: O14
+    title: Heterocycles in Modern Synthesis
+    slug: heterocycles-in-modern-synthesis
+    shelf: O
+    level: graduate
+    budget: 420
+    prerequisites: [O5, O8]
+    math3: []
+    phys3: []
+    cas: [27, 28]
+    status: planned
+  - code: O15
+    title: Total Synthesis
+    slug: total-synthesis
+    shelf: O
+    level: research
+    budget: 440
+    prerequisites: [O9, O10]
+    math3: []
+    phys3: []
+    cas: [24, 30, 31, 32]
+    status: planned
+  - code: O16
+    title: C-H Functionalization
+    slug: c-h-functionalization
+    shelf: O
+    level: research
+    budget: 420
+    prerequisites: [O8]
+    math3: []
+    phys3: []
+    cas: [21, 25, 29]
+    status: planned
+  - code: O17
+    title: Skeletal Editing and Late-Stage Functionalization
+    slug: skeletal-editing-and-late-stage-functionalization
+    shelf: O
+    level: research
+    budget: 400
+    prerequisites: [O14]
+    math3: []
+    phys3: []
+    cas: [27, 28]
+    status: planned
+  - code: O18
+    title: Photoredox Catalysis and Electrosynthesis
+    slug: photoredox-catalysis-and-electrosynthesis
+    shelf: O
+    level: research
+    budget: 420
+    prerequisites: [O8, P9, P7]
+    math3: []
+    phys3: []
+    cas: [21, 23, 72, 74]
+    status: planned
+  - code: O19
+    title: Organocatalysis
+    slug: organocatalysis
+    shelf: O
+    level: research
+    budget: 380
+    prerequisites: [O9]
+    math3: []
+    phys3: []
+    cas: [21, 22]
+    status: planned
+  - code: O20
+    title: Molecular Machines
+    slug: molecular-machines
+    shelf: O
+    level: research
+    budget: 400
+    prerequisites: [O12, P9]
+    math3: []
+    phys3: []
+    cas: [22]
+    status: planned
+  - code: O21
+    title: Glycans and Automated Assembly
+    slug: glycans-and-automated-assembly
+    shelf: O
+    level: research
+    budget: 380
+    prerequisites: [O11]
+    math3: []
+    phys3: []
+    cas: [26, 33]
+    status: planned
+  - code: B1
+    title: Biochemistry
+    slug: biochemistry
+    shelf: B
+    level: undergraduate
+    year: 2
+    budget: 500
+    prerequisites: [O1, P2]
+    math3: []
+    phys3: []
+    cas: [6]
+    status: planned
+  - code: B2
+    title: Metabolism and Bioenergetics
+    slug: metabolism-and-bioenergetics
+    shelf: B
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [B1, P3]
+    math3: []
+    phys3: []
+    cas: [7, 13]
+    status: planned
+  - code: B3
+    title: Molecular Biology for Chemists
+    slug: molecular-biology-for-chemists
+    shelf: B
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [B1]
+    math3: []
+    phys3: []
+    cas: [3, 9]
+    status: planned
+  - code: B4
+    title: Chemical Biology
+    slug: chemical-biology
+    shelf: B
+    level: undergraduate
+    year: 4
+    budget: 440
+    prerequisites: [B3, O2]
+    math3: []
+    phys3: []
+    cas: [6, 9, 26]
+    status: planned
+  - code: B5
+    title: Medicinal Chemistry
+    slug: medicinal-chemistry
+    shelf: B
+    level: undergraduate
+    year: 4
+    budget: 460
+    prerequisites: [B2, O3]
+    math3: []
+    phys3: []
+    cas: [1, 63]
+    status: planned
+  - code: B6
+    title: "Enzymes: Mechanism and Kinetics"
+    slug: enzymes-mechanism-and-kinetics
+    shelf: B
+    level: graduate
+    budget: 460
+    prerequisites: [B2, O3]
+    math3: []
+    phys3: []
+    cas: [7]
+    status: planned
+    state: "2026-12"
+  - code: B7
+    title: Structural Biochemistry
+    slug: structural-biochemistry
+    shelf: B
+    level: graduate
+    budget: 440
+    prerequisites: [B3, P3]
+    math3: []
+    phys3: [B8]
+    cas: [6, 9]
+    status: planned
+    state: "2026-12"
+  - code: B8
+    title: Nucleic Acid Chemistry
+    slug: nucleic-acid-chemistry
+    shelf: B
+    level: graduate
+    budget: 420
+    prerequisites: [B4]
+    math3: []
+    phys3: []
+    cas: [3, 26, 33]
+    status: planned
+    state: "2026-12"
+  - code: B9
+    title: Peptide and Protein Chemistry
+    slug: peptide-and-protein-chemistry
+    shelf: B
+    level: graduate
+    budget: 440
+    prerequisites: [B4]
+    math3: []
+    phys3: []
+    cas: [34]
+    status: planned
+    state: "2026-12"
+  - code: B10
+    title: Lipids and Membranes
+    slug: lipids-and-membranes
+    shelf: B
+    level: graduate
+    budget: 400
+    prerequisites: [B2]
+    math3: []
+    phys3: []
+    cas: [6, 13]
+    status: planned
+    state: "2026-12"
+  - code: B11
+    title: Pharmacology and Toxicology
+    slug: pharmacology-and-toxicology
+    shelf: B
+    level: graduate
+    budget: 460
+    prerequisites: [B5]
+    math3: [N4]
+    phys3: []
+    cas: [1, 4]
+    status: planned
+  - code: B12
+    title: Pharmaceutical Chemistry and Drug Delivery
+    slug: pharmaceutical-chemistry-and-drug-delivery
+    shelf: B
+    level: graduate
+    budget: 440
+    prerequisites: [B5, P8]
+    math3: []
+    phys3: []
+    cas: [63, 64]
+    status: planned
+  - code: B13
+    title: Immunochemistry, Hormones and Signalling
+    slug: immunochemistry-hormones-and-signalling
+    shelf: B
+    level: graduate
+    budget: 440
+    prerequisites: [B2, B3]
+    math3: []
+    phys3: []
+    cas: [2, 14, 15]
+    status: planned
+  - code: B14
+    title: Plant and Microbial Biochemistry
+    slug: plant-and-microbial-biochemistry
+    shelf: B
+    level: graduate
+    budget: 440
+    prerequisites: [B2, B3]
+    math3: []
+    phys3: []
+    cas: [5, 10, 11]
+    status: planned
+  - code: B15
+    title: Comparative and Nutritional Biochemistry
+    slug: comparative-and-nutritional-biochemistry
+    shelf: B
+    level: graduate
+    budget: 400
+    prerequisites: [B2]
+    math3: []
+    phys3: []
+    cas: [12, 13, 18]
+    status: planned
+  - code: B16
+    title: Drug Discovery and New Modalities
+    slug: drug-discovery-and-new-modalities
+    shelf: B
+    level: research
+    budget: 440
+    prerequisites: [B11]
+    math3: []
+    phys3: []
+    cas: [1, 63]
+    status: planned
+  - code: B17
+    title: Protein Design from First Principles
+    slug: protein-design-from-first-principles
+    shelf: B
+    level: research
+    budget: 440
+    prerequisites: [B7, B9, F10]
+    math3: []
+    phys3: []
+    cas: [6, 34]
+    status: planned
+  - code: B18
+    title: Enzyme Engineering and Biocatalysis
+    slug: enzyme-engineering-and-biocatalysis
+    shelf: B
+    level: research
+    budget: 420
+    prerequisites: [B6, O9]
+    math3: []
+    phys3: []
+    cas: [7, 16]
+    status: planned
+  - code: B19
+    title: Bioorthogonal and In-Cell Chemistry
+    slug: bioorthogonal-and-in-cell-chemistry
+    shelf: B
+    level: research
+    budget: 400
+    prerequisites: [B8, B9]
+    math3: []
+    phys3: []
+    cas: [9, 26]
+    status: planned
+  - code: B20
+    title: RNA Therapeutics and Gene Editing Chemistry
+    slug: rna-therapeutics-and-gene-editing-chemistry
+    shelf: B
+    level: research
+    budget: 420
+    prerequisites: [B8, B12]
+    math3: []
+    phys3: []
+    cas: [3, 63]
+    status: planned
+  - code: B21
+    title: Synthetic Biology and Engineered Metabolism
+    slug: synthetic-biology-and-engineered-metabolism
+    shelf: B
+    level: research
+    budget: 420
+    prerequisites: [B14]
+    math3: []
+    phys3: []
+    cas: [10, 11, 16]
+    status: planned
+  - code: B22
+    title: Induced Proximity and Targeted Degradation
+    slug: induced-proximity-and-targeted-degradation
+    shelf: B
+    level: research
+    budget: 400
+    prerequisites: [B9, B11]
+    math3: []
+    phys3: []
+    cas: [1, 6]
+    status: planned
+  - code: B23
+    title: Condensates, Aggregates and Amyloid
+    slug: condensates-aggregates-and-amyloid
+    shelf: B
+    level: research
+    budget: 400
+    prerequisites: [B7]
+    math3: []
+    phys3: [C4]
+    cas: [6, 14]
+    status: planned
+  - code: B24
+    title: Radiopharmaceuticals and Molecular Imaging
+    slug: radiopharmaceuticals-and-molecular-imaging
+    shelf: B
+    level: research
+    budget: 400
+    prerequisites: [B11, I8, P10]
+    math3: []
+    phys3: []
+    cas: [8, 63]
+    status: planned
+  - code: B25
+    title: Antimicrobials, Resistance and Vaccines
+    slug: antimicrobials-resistance-and-vaccines
+    shelf: B
+    level: research
+    budget: 420
+    prerequisites: [B11, B13, B14]
+    math3: []
+    phys3: []
+    cas: [1, 10, 15]
+    status: planned
+  - code: B26
+    title: Peptide Hormones, Metabolism and Obesity Medicines
+    slug: peptide-hormones-metabolism-and-obesity-medicines
+    shelf: B
+    level: research
+    budget: 400
+    prerequisites: [B9, B11, B13]
+    math3: []
+    phys3: []
+    cas: [2, 13, 14]
+    status: planned
+  - code: B27
+    title: The Chemistry of Venoms, Oceans and Unusual Life
+    slug: the-chemistry-of-venoms-oceans-and-unusual-life
+    shelf: B
+    level: research
+    budget: 380
+    prerequisites: [B14, B15, O10]
+    math3: []
+    phys3: []
+    cas: [4, 12, 26]
+    status: planned
+  - code: M1
+    title: Polymer Chemistry
+    slug: polymer-chemistry
+    shelf: M
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [O2, P3, P4]
+    math3: []
+    phys3: []
+    cas: [35]
+    status: planned
+  - code: M2
+    title: Solid State Chemistry
+    slug: solid-state-chemistry
+    shelf: M
+    level: undergraduate
+    year: 4
+    budget: 440
+    prerequisites: [I2, P3]
+    math3: [A3]
+    phys3: []
+    cas: [75, 78]
+    status: planned
+  - code: M3
+    title: Materials Chemistry
+    slug: materials-chemistry
+    shelf: M
+    level: undergraduate
+    year: 4
+    budget: 460
+    prerequisites: [M1, M2]
+    math3: []
+    phys3: []
+    cas: [57, 66, 76]
+    status: planned
+  - code: M4
+    title: Physical Chemistry of Polymers
+    slug: physical-chemistry-of-polymers
+    shelf: M
+    level: graduate
+    budget: 460
+    prerequisites: [M1, P6]
+    math3: []
+    phys3: [C4]
+    cas: [35, 36]
+    status: planned
+    state: "2026-12"
+  - code: M5
+    title: Nanochemistry
+    slug: nanochemistry
+    shelf: M
+    level: graduate
+    budget: 440
+    prerequisites: [M3, P8]
+    math3: []
+    phys3: []
+    cas: [66, 76]
+    status: planned
+    state: "2026-12"
+  - code: M6
+    title: Soft Matter, Liquid Crystals and Self-Assembly
+    slug: soft-matter-liquid-crystals-and-self-assembly
+    shelf: M
+    level: graduate
+    budget: 420
+    prerequisites: [M1, P8]
+    math3: []
+    phys3: []
+    cas: [66, 75]
+    status: planned
+    state: "2026-12"
+  - code: M7
+    title: Ceramics, Glass and Cement
+    slug: ceramics-glass-and-cement
+    shelf: M
+    level: graduate
+    budget: 440
+    prerequisites: [M3]
+    math3: []
+    phys3: []
+    cas: [57, 58]
+    status: planned
+    state: "2026-12"
+  - code: M8
+    title: Metals, Alloys and Corrosion
+    slug: metals-alloys-and-corrosion
+    shelf: M
+    level: graduate
+    budget: 440
+    prerequisites: [M3, P7]
+    math3: []
+    phys3: []
+    cas: [55, 56, 72]
+    status: planned
+    state: "2026-12"
+  - code: M9
+    title: Organic Electronics, Dyes and Pigments
+    slug: organic-electronics-dyes-and-pigments
+    shelf: M
+    level: graduate
+    budget: 420
+    prerequisites: [M3, P19]
+    math3: []
+    phys3: []
+    cas: [41, 76]
+    status: planned
+    state: "2026-12"
+  - code: M10
+    title: Porous Materials
+    slug: porous-materials
+    shelf: M
+    level: graduate
+    budget: 420
+    prerequisites: [M3, P8]
+    math3: []
+    phys3: []
+    cas: [66, 78]
+    status: planned
+    state: "2026-12"
+  - code: M11
+    title: Semiconductor and Thin-Film Chemistry
+    slug: semiconductor-and-thin-film-chemistry
+    shelf: M
+    level: graduate
+    budget: 420
+    prerequisites: [M3, P8]
+    math3: []
+    phys3: [C5]
+    cas: [75, 76]
+    status: planned
+    state: "2026-12"
+  - code: M12
+    title: Biomaterials
+    slug: biomaterials
+    shelf: M
+    level: graduate
+    budget: 400
+    prerequisites: [M3, B1]
+    math3: []
+    phys3: []
+    cas: [38, 63]
+    status: planned
+    state: "2026-12"
+  - code: M13
+    title: Battery Materials
+    slug: battery-materials
+    shelf: M
+    level: research
+    budget: 440
+    prerequisites: [T15, P12]
+    math3: []
+    phys3: []
+    cas: [52, 72]
+    status: planned
+    state: "2026-12"
+  - code: M14
+    title: Perovskites and Photovoltaic Materials
+    slug: perovskites-and-photovoltaic-materials
+    shelf: M
+    level: research
+    budget: 420
+    prerequisites: [M9, M11]
+    math3: []
+    phys3: []
+    cas: [52, 76]
+    status: planned
+    state: "2026-12"
+  - code: M15
+    title: "Reticular Chemistry: MOFs and COFs"
+    slug: reticular-chemistry-mofs-and-cofs
+    shelf: M
+    level: research
+    budget: 440
+    prerequisites: [M10, A6]
+    math3: []
+    phys3: []
+    cas: [66, 75, 78]
+    status: planned
+    state: "2026-12"
+  - code: M16
+    title: Two-Dimensional Materials and MXenes
+    slug: two-dimensional-materials-and-mxenes
+    shelf: M
+    level: research
+    budget: 400
+    prerequisites: [M5]
+    math3: []
+    phys3: []
+    cas: [57, 66, 76]
+    status: planned
+    state: "2026-12"
+  - code: M17
+    title: Quantum Dots and Nanocrystals
+    slug: quantum-dots-and-nanocrystals
+    shelf: M
+    level: research
+    budget: 400
+    prerequisites: [M5, P9]
+    math3: []
+    phys3: []
+    cas: [73, 76]
+    status: planned
+    state: "2026-12"
+  - code: M18
+    title: Recyclable and Sequence-Defined Polymers
+    slug: recyclable-and-sequence-defined-polymers
+    shelf: M
+    level: research
+    budget: 420
+    prerequisites: [M4, B9]
+    math3: []
+    phys3: []
+    cas: [35, 36, 38]
+    status: planned
+    state: "2026-12"
+  - code: M19
+    title: Adaptive, Responsive and Living Materials
+    slug: adaptive-responsive-and-living-materials
+    shelf: M
+    level: research
+    budget: 400
+    prerequisites: [M4, M6, M12]
+    math3: []
+    phys3: []
+    cas: [36, 39, 40]
+    status: planned
+    state: "2026-12"
+  - code: M20
+    title: Quantum Materials from the Chemist's Side
+    slug: quantum-materials-from-the-chemists-side
+    shelf: M
+    level: research
+    budget: 420
+    prerequisites: [M3, Q4]
+    math3: []
+    phys3: [C2]
+    cas: [75, 76, 77]
+    status: planned
+    state: "2026-12"
+  - code: M21
+    title: Nonequilibrium Self-Assembly
+    slug: nonequilibrium-self-assembly
+    shelf: M
+    level: research
+    budget: 380
+    prerequisites: [M6, O12, P17]
+    math3: []
+    phys3: []
+    cas: [36, 66]
+    status: planned
+    state: "2026-12"
+  - code: M22
+    title: Carbon Nanostructures and On-Surface Synthesis
+    slug: carbon-nanostructures-and-on-surface-synthesis
+    shelf: M
+    level: research
+    budget: 400
+    prerequisites: [M5, O7, P13]
+    math3: []
+    phys3: []
+    cas: [25, 66]
+    status: planned
+    state: "2026-12"
+  - code: M23
+    title: High-Entropy and Metastable Materials
+    slug: high-entropy-and-metastable-materials
+    shelf: M
+    level: research
+    budget: 400
+    prerequisites: [M8, P18]
+    math3: []
+    phys3: []
+    cas: [55, 56, 57]
+    status: planned
+    state: "2026-12"
+  - code: M24
+    title: Low-Carbon Cement, Glass and Ceramics
+    slug: low-carbon-cement-glass-and-ceramics
+    shelf: M
+    level: research
+    budget: 380
+    prerequisites: [M7]
+    math3: []
+    phys3: []
+    cas: [57, 58]
+    status: planned
+    state: "2026-12"
+  - code: E1
+    title: Chemistry of Everyday Things
+    slug: chemistry-of-everyday-things
+    shelf: E
+    level: undergraduate
+    year: 1
+    budget: 320
+    prerequisites: [S20, S22]
+    math3: []
+    phys3: []
+    cas: [46, 62]
+    status: planned
+  - code: E2
+    title: Environmental Chemistry
+    slug: environmental-chemistry
+    shelf: E
+    level: undergraduate
+    year: 2
+    budget: 440
+    prerequisites: [P2]
+    math3: []
+    phys3: []
+    cas: [59, 61]
+    status: planned
+  - code: E3
+    title: Food Chemistry
+    slug: food-chemistry
+    shelf: E
+    level: undergraduate
+    year: 3
+    budget: 420
+    prerequisites: [B1]
+    math3: []
+    phys3: []
+    cas: [17]
+    status: planned
+  - code: E4
+    title: Geochemistry
+    slug: geochemistry
+    shelf: E
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [I1, P3]
+    math3: []
+    phys3: []
+    cas: [53]
+    status: planned
+  - code: E5
+    title: Atmospheric Chemistry
+    slug: atmospheric-chemistry
+    shelf: E
+    level: graduate
+    budget: 440
+    prerequisites: [E2, P4]
+    math3: []
+    phys3: [B6]
+    cas: [53, 59]
+    status: planned
+    state: "2026-12"
+  - code: E6
+    title: Aquatic Chemistry and Water Treatment
+    slug: aquatic-chemistry-and-water-treatment
+    shelf: E
+    level: graduate
+    budget: 440
+    prerequisites: [E2, P3, P4]
+    math3: []
+    phys3: []
+    cas: [60, 61]
+    status: planned
+    state: "2026-12"
+  - code: E7
+    title: Soil and Agricultural Chemistry
+    slug: soil-and-agricultural-chemistry
+    shelf: E
+    level: graduate
+    budget: 420
+    prerequisites: [E2, E4, B1]
+    math3: []
+    phys3: []
+    cas: [5, 19]
+    status: planned
+    state: "2026-12"
+  - code: E8
+    title: Marine Chemistry
+    slug: marine-chemistry
+    shelf: E
+    level: graduate
+    budget: 400
+    prerequisites: [E4, E6]
+    math3: []
+    phys3: []
+    cas: [53, 61]
+    status: planned
+    state: "2026-12"
+  - code: E9
+    title: Cosmochemistry and Astrochemistry
+    slug: cosmochemistry-and-astrochemistry
+    shelf: E
+    level: graduate
+    budget: 440
+    prerequisites: [E4, P5]
+    math3: []
+    phys3: [A2]
+    cas: [53, 73]
+    status: planned
+    state: "2026-12"
+  - code: E10
+    title: Isotope Geochemistry
+    slug: isotope-geochemistry
+    shelf: E
+    level: graduate
+    budget: 420
+    prerequisites: [E4, P10]
+    math3: []
+    phys3: []
+    cas: [53, 70]
+    status: planned
+    state: "2026-12"
+  - code: E11
+    title: Fragrance, Flavour and Cosmetics
+    slug: fragrance-flavour-and-cosmetics
+    shelf: E
+    level: graduate
+    budget: 400
+    prerequisites: [E3, O4]
+    math3: []
+    phys3: []
+    cas: [17, 62]
+    status: planned
+    state: "2026-12"
+  - code: E12
+    title: Chemistry of Art and Archaeology
+    slug: chemistry-of-art-and-archaeology
+    shelf: E
+    level: graduate
+    budget: 400
+    prerequisites: [A3, I1]
+    math3: []
+    phys3: []
+    cas: [20, 42, 53]
+    status: planned
+    state: "2026-12"
+  - code: E13
+    title: Aerosols, Clouds and Climate
+    slug: aerosols-clouds-and-climate
+    shelf: E
+    level: research
+    budget: 400
+    prerequisites: [E5]
+    math3: []
+    phys3: [B6, B11]
+    cas: [59]
+    status: planned
+    state: "2026-12"
+  - code: E14
+    title: PFAS and the Forever Chemicals Problem
+    slug: pfas-and-the-forever-chemicals-problem
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [E6, O13]
+    math3: []
+    phys3: []
+    cas: [4, 59, 60, 61]
+    status: planned
+    state: "2026-12"
+  - code: E15
+    title: Microplastics and Emerging Contaminants
+    slug: microplastics-and-emerging-contaminants
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [E6, M1]
+    math3: []
+    phys3: []
+    cas: [4, 59, 61]
+    status: planned
+    state: "2026-12"
+  - code: E16
+    title: The Carbon Cycle and Carbon Removal
+    slug: the-carbon-cycle-and-carbon-removal
+    shelf: E
+    level: research
+    budget: 420
+    prerequisites: [E8, E10]
+    math3: []
+    phys3: [B11]
+    cas: [53, 61]
+    status: planned
+    state: "2026-12"
+  - code: E17
+    title: Interstellar Chemistry
+    slug: interstellar-chemistry
+    shelf: E
+    level: research
+    budget: 400
+    prerequisites: [E9]
+    math3: []
+    phys3: [A5]
+    cas: [53, 73]
+    status: planned
+    state: "2026-12"
+  - code: E18
+    title: Planets, Exoplanets and the Deep Earth
+    slug: planets-exoplanets-and-the-deep-earth
+    shelf: E
+    level: research
+    budget: 400
+    prerequisites: [E9, E10]
+    math3: []
+    phys3: [A9, A17]
+    cas: [53]
+    status: planned
+    state: "2026-12"
+  - code: E19
+    title: Future Food Systems
+    slug: future-food-systems
+    shelf: E
+    level: research
+    budget: 400
+    prerequisites: [E3, E7, B15]
+    math3: []
+    phys3: []
+    cas: [5, 17, 18, 19]
+    status: planned
+    state: "2026-12"
+  - code: E20
+    title: Smell, Taste and the Chemical Senses
+    slug: smell-taste-and-the-chemical-senses
+    shelf: E
+    level: research
+    budget: 380
+    prerequisites: [E11, B7, F10]
+    math3: []
+    phys3: []
+    cas: [17, 62]
+    status: planned
+    state: "2026-12"
+  - code: T1
+    title: Chemical Engineering Principles
+    slug: chemical-engineering-principles
+    shelf: T
+    level: undergraduate
+    year: 2
+    budget: 420
+    prerequisites: [P2, F1]
+    math3: []
+    phys3: []
+    cas: [48]
+    status: planned
+  - code: T2
+    title: Transport Phenomena and Unit Operations
+    slug: transport-phenomena-and-unit-operations
+    shelf: T
+    level: undergraduate
+    year: 3
+    budget: 460
+    prerequisites: [T1, P3]
+    math3: [N4]
+    phys3: []
+    cas: [47, 48]
+    status: planned
+  - code: T3
+    title: Green Chemistry
+    slug: green-chemistry
+    shelf: T
+    level: undergraduate
+    year: 3
+    budget: 380
+    prerequisites: [O2, P3, E2]
+    math3: []
+    phys3: []
+    cas: [21, 60]
+    status: planned
+  - code: T4
+    title: Industrial Chemistry
+    slug: industrial-chemistry
+    shelf: T
+    level: undergraduate
+    year: 3
+    budget: 440
+    prerequisites: [T1, I1, O2]
+    math3: []
+    phys3: []
+    cas: [45, 49]
+    status: planned
+  - code: T5
+    title: Catalysis
+    slug: catalysis
+    shelf: T
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [I2, O3]
+    math3: []
+    phys3: []
+    cas: [67]
+    status: planned
+  - code: T6
+    title: Chemical Reaction Engineering
+    slug: chemical-reaction-engineering
+    shelf: T
+    level: undergraduate
+    year: 4
+    budget: 420
+    prerequisites: [T2, P4]
+    math3: [C1]
+    phys3: []
+    cas: [48, 67]
+    status: planned
+  - code: T7
+    title: Heterogeneous Catalysis
+    slug: heterogeneous-catalysis
+    shelf: T
+    level: graduate
+    budget: 460
+    prerequisites: [T5, P8]
+    math3: []
+    phys3: []
+    cas: [66, 67]
+    status: planned
+    state: "2026-12"
+  - code: T8
+    title: Process Design, Control and Safety
+    slug: process-design-control-and-safety
+    shelf: T
+    level: graduate
+    budget: 460
+    prerequisites: [T4, T6]
+    math3: [C24]
+    phys3: []
+    cas: [47, 48]
+    status: planned
+    state: "2026-12"
+  - code: T9
+    title: Fuels, Refining and Combustion
+    slug: fuels-refining-and-combustion
+    shelf: T
+    level: graduate
+    budget: 440
+    prerequisites: [T4, T6]
+    math3: []
+    phys3: []
+    cas: [51]
+    status: planned
+    state: "2026-12"
+  - code: T10
+    title: Extractive Metallurgy
+    slug: extractive-metallurgy
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [T4, P7]
+    math3: []
+    phys3: []
+    cas: [54, 55, 56]
+    status: planned
+    state: "2026-12"
+  - code: T11
+    title: "Polymer Processing: Plastics, Rubber and Fibres"
+    slug: polymer-processing-plastics-rubber-and-fibres
+    shelf: T
+    level: graduate
+    budget: 440
+    prerequisites: [T2, M1]
+    math3: []
+    phys3: [M5]
+    cas: [37, 38, 39, 40]
+    status: planned
+    state: "2026-12"
+  - code: T12
+    title: Coatings, Surfactants and Formulation
+    slug: coatings-surfactants-and-formulation
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [P8, M1]
+    math3: []
+    phys3: []
+    cas: [42, 45, 46]
+    status: planned
+    state: "2026-12"
+  - code: T13
+    title: Bioprocess Engineering
+    slug: bioprocess-engineering
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [T6, B2, B3]
+    math3: []
+    phys3: []
+    cas: [16]
+    status: planned
+    state: "2026-12"
+  - code: T14
+    title: Cellulose, Lignin and Industrial Carbohydrates
+    slug: cellulose-lignin-and-industrial-carbohydrates
+    shelf: T
+    level: graduate
+    budget: 420
+    prerequisites: [T4, M1, B1]
+    math3: []
+    phys3: []
+    cas: [43, 44]
+    status: planned
+    state: "2026-12"
+  - code: T15
+    title: Electrochemical Energy Conversion and Storage
+    slug: electrochemical-energy-conversion-and-storage
+    shelf: T
+    level: graduate
+    budget: 440
+    prerequisites: [M3, P7]
+    math3: []
+    phys3: []
+    cas: [52]
+    status: planned
+    state: "2026-12"
+  - code: T16
+    title: Nuclear Chemical Technology
+    slug: nuclear-chemical-technology
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [P10, T4]
+    math3: []
+    phys3: [B9]
+    cas: [70, 71]
+    status: planned
+    state: "2026-12"
+  - code: T17
+    title: Waste Treatment and Recycling
+    slug: waste-treatment-and-recycling
+    shelf: T
+    level: graduate
+    budget: 400
+    prerequisites: [T4, E2, T2]
+    math3: []
+    phys3: []
+    cas: [37, 60]
+    status: planned
+    state: "2026-12"
+  - code: T18
+    title: Fine Chemicals, Process Chemistry and Scale-Up
+    slug: fine-chemicals-process-chemistry-and-scale-up
+    shelf: T
+    level: graduate
+    budget: 440
+    prerequisites: [T6, O4]
+    math3: []
+    phys3: []
+    cas: [45, 47, 48, 49, 63]
+    status: planned
+    state: "2026-12"
+  - code: T19
+    title: Electrocatalysis
+    slug: electrocatalysis
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [P12, T7]
+    math3: []
+    phys3: []
+    cas: [52, 67, 72]
+    status: planned
+    state: "2026-12"
+  - code: T20
+    title: Green Ammonia and Low-Carbon Fertilizer
+    slug: green-ammonia-and-low-carbon-fertilizer
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T7, T8]
+    math3: []
+    phys3: []
+    cas: [19, 49, 67]
+    status: planned
+    state: "2026-12"
+  - code: T21
+    title: Carbon Dioxide Capture and Use
+    slug: carbon-dioxide-capture-and-use
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [T7, T8]
+    math3: []
+    phys3: []
+    cas: [45, 49, 60]
+    status: planned
+    state: "2026-12"
+  - code: T22
+    title: Solar Fuels and Artificial Photosynthesis
+    slug: solar-fuels-and-artificial-photosynthesis
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [T7, P9, T15]
+    math3: []
+    phys3: []
+    cas: [52, 74]
+    status: planned
+    state: "2026-12"
+  - code: T23
+    title: Flow Chemistry and Continuous Manufacturing
+    slug: flow-chemistry-and-continuous-manufacturing
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T8, T18]
+    math3: []
+    phys3: []
+    cas: [45, 47, 48, 64]
+    status: planned
+    state: "2026-12"
+  - code: T24
+    title: Plastics Upcycling and the Circular Economy
+    slug: plastics-upcycling-and-the-circular-economy
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T7, T11, T17]
+    math3: []
+    phys3: []
+    cas: [37, 38, 39, 60]
+    status: planned
+    state: "2026-12"
+  - code: T25
+    title: Single-Atom and Computational Catalyst Design
+    slug: single-atom-and-computational-catalyst-design
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [T7, Q4]
+    math3: []
+    phys3: []
+    cas: [66, 67]
+    status: planned
+    state: "2026-12"
+  - code: T26
+    title: Critical Minerals and Battery Recycling
+    slug: critical-minerals-and-battery-recycling
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [T10, T15, I8]
+    math3: []
+    phys3: []
+    cas: [54, 55, 56]
+    status: planned
+    state: "2026-12"
+  - code: T27
+    title: The Chemistry of Chip Making
+    slug: the-chemistry-of-chip-making
+    shelf: T
+    level: research
+    budget: 420
+    prerequisites: [M11, P9, T12]
+    math3: []
+    phys3: []
+    cas: [41, 74, 76]
+    status: planned
+    state: "2026-12"
+  - code: T28
+    title: Biorefineries and Materials from Wood
+    slug: biorefineries-and-materials-from-wood
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T13, T14]
+    math3: []
+    phys3: []
+    cas: [16, 40, 43, 44]
+    status: planned
+    state: "2026-12"
+  - code: T29
+    title: Sustainable Coatings, Detergents and Adhesives
+    slug: sustainable-coatings-detergents-and-adhesives
+    shelf: T
+    level: research
+    budget: 380
+    prerequisites: [T12]
+    math3: []
+    phys3: []
+    cas: [42, 46]
+    status: planned
+    state: "2026-12"
+  - code: T30
+    title: Electrofuels, Hydrogen and Clean Combustion
+    slug: electrofuels-hydrogen-and-clean-combustion
+    shelf: T
+    level: research
+    budget: 400
+    prerequisites: [T9, T15]
+    math3: []
+    phys3: []
+    cas: [51, 52]
+    status: planned
+    state: "2026-12"
+  - code: T31
+    title: New Nuclear Fuel Cycles and Fusion Chemistry
+    slug: new-nuclear-fuel-cycles-and-fusion-chemistry
+    shelf: T
+    level: research
+    budget: 380
+    prerequisites: [T16, I8]
+    math3: [N4]
+    phys3: []
+    cas: [70, 71]
+    status: planned
+    state: "2026-12"
+  - code: X1
+    title: The Origins of Life
+    slug: the-origins-of-life
+    shelf: X
+    level: research
+    budget: 440
+    prerequisites: [B8, E9, P17]
+    math3: []
+    phys3: []
+    cas: [6, 20, 26, 53]
+    status: planned
+  - code: X2
+    title: Autonomous Laboratories
+    slug: autonomous-laboratories
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [F8, F10, T18]
+    math3: []
+    phys3: []
+    cas: [47, 65, 79]
+    status: planned
+  - code: X3
+    title: Artificial Intelligence for Molecular Discovery
+    slug: artificial-intelligence-for-molecular-discovery
+    shelf: X
+    level: research
+    budget: 420
+    prerequisites: [F9, F10, O4]
+    math3: []
+    phys3: []
+    cas: [1, 21, 65]
+    status: planned
+  - code: X4
+    title: Systems Chemistry and Chemical Computing
+    slug: systems-chemistry-and-chemical-computing
+    shelf: X
+    level: research
+    budget: 400
+    prerequisites: [O12, P17]
+    math3: []
+    phys3: []
+    cas: [22, 67]
+    status: planned
+  - code: X5
+    title: Chirality and the Origin of Handedness
+    slug: chirality-and-the-origin-of-handedness
+    shelf: X
+    level: research
+    budget: 420
+    prerequisites: [O9, P17]
+    math3: []
+    phys3: []
+    cas: [21, 22, 73]
+    status: planned
+  - code: X6
+    title: Chemistry under Extreme Conditions
+    slug: chemistry-under-extreme-conditions
+    shelf: X
+    level: research
+    budget: 380
+    prerequisites: [I15, Q4]
+    math3: []
+    phys3: []
+    cas: [69, 78]
+    status: planned
+  - code: X7
+    title: A Carbon-Neutral Chemical Industry
+    slug: a-carbon-neutral-chemical-industry
+    shelf: X
+    level: research
+    budget: 420
+    prerequisites: [T20, T21, T30]
+    math3: []
+    phys3: []
+    cas: [45, 48, 49, 51]
+    status: planned
+  - code: X8
+    title: Open, Reproducible and Fair Chemistry
+    slug: open-reproducible-and-fair-chemistry
+    shelf: X
+    level: research
+    budget: 360
+    prerequisites: [F9, F13]
+    math3: []
+    phys3: []
+    cas: [20]
+    status: planned
+  - code: X9
+    title: Open Problems of Chemistry in 2026
+    slug: open-problems-of-chemistry-in-2026
+    shelf: X
+    level: research
+    budget: 420
+    prerequisites: [I11, O17, P20, Q10, X1]
+    math3: []
+    phys3: []
+    cas: [20, 65]
+    status: planned
