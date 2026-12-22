@@ -1,0 +1,38 @@
+# F2, chapter 7. 100 g of sugar in some water that cools. What stays is read on straight lines between the rows of Seidell 1919
+# (data/F2/solubility-curves/extract/sucrose.csv). The still picture is figs/F2/f2-07-cool-the-sugar.py.
+inputs:
+  - key: cold
+    label: {en: "Temperature at the end, in °C", vi: "Nhiệt độ cuối, tính bằng °C"}
+    min: 0
+    max: 50
+    step: 5
+    start: 20
+  - key: water
+    label: {en: "Mass of the water, in g", vi: "Khối lượng nước, tính bằng g"}
+    min: 40
+    max: 60
+    step: 2
+    start: 40
+readout:
+  - key: stays
+    label: {en: "Stays in solution", vi: "Còn lại trong dung dịch"}
+    unit: "g"
+    digits: 1
+  - key: out
+    label: {en: "Comes out", vi: "Kết tinh ra"}
+    unit: "g"
+    digits: 1
+say:
+  none:
+    en: "All of the sugar can stay dissolved. No crystals come, and a seed would dissolve."
+    vi: "Toàn bộ đường vẫn tan được. Không có tinh thể nào xuất hiện, và một mầm tinh thể cũng sẽ tan mất."
+  some:
+    en: "The light part has to come out. The curve does not say when."
+    vi: "Phần màu nhạt phải kết tinh ra. Đường cong không cho biết khi nào."
+checks:
+  - in: {cold: 20, water: 40}
+    out: {stays: 81.56, out: 18.439999999999998, say: some}
+  - in: {cold: 0, water: 40}
+    out: {stays: 71.68, out: 28.319999999999993, say: some}
+  - in: {cold: 20, water: 50}
+    out: {stays: 100, out: 0, say: none}

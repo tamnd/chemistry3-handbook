@@ -19,3 +19,19 @@ title: Solutions
 4. 20 percent of 250 mL are 50 mL, and they stay. So at most 200 mL come over.
 5. 25 mL of acetone give about 9 L of vapour if the cooling fails. The balloon swells to more than 25 cm across, and then it bursts next to a hot plate, with all of the vapour in one cloud. A closed end that may give way is not an open end.
 :::
+
+::: answer chk:dis-two-layers
+1. (a) Below, because hexane is lighter than water. (b) Above, because dichloromethane is denser. (c) Below, because ethyl acetate is lighter. The pictures (b) and (c) are the same: 30 mL below and 80 mL above. Without the caption one drop of water on the upper layer decides: in (b) it is gone at once, in (c) it falls through.
+2. In (a) and in (b). In (a) the large layer is below, and in (b) it is above. In (c) the water is the small layer of 30 mL.
+3. The stopper is on. The liquid can only leave if air comes in. Shaking mixes the layers again, so the waiting starts from the beginning, and it makes new pressure, now with an open tap below.
+4. 10 kPa on a stopper of 2 cm are still a force of 3 N, and warm hands add to it. And the vapour is not the only gas. If an acid meets a carbonate in the funnel, the pressure grows without a limit of this kind. The habit has to be there on the day when it counts.
+5. For example "upper layer, first shaking, 14:10" and "lower layer, first shaking, 14:10". They stay true, whichever of the two holds the product.
+:::
+
+::: answer chk:dis-portions
+1. $KV/W = 4 \times 0.50 = 2.0$, so $1/3.0 = 33$ percent stay. Twice 25 mL: $(1/2.0)^2 = 25$ percent stay.
+2. Nothing, if the first shaking was long enough. As many particles cross the border in one direction as in the other. Only fresh solvent takes more.
+3. Hardly. Here $K$ is $1/6$. With equal volumes $1/(1 + 1/6) = 0.86$, so 86 percent stay in the water.
+4. The volume of the solvent is fixed. The smaller the portions get, the less each one takes, and all of them together cannot go below $e^{-KV/W}$, here 6.7 percent.
+5. Only for $K = 0$, when nothing goes over at all. For every other $K$ the cut portions leave less behind. When $KV/W$ is small, the difference is small too.
+:::

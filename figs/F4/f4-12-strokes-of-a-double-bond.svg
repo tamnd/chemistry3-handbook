@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-12-strokes-of-a-double-bond from figs/F4/f4-12-strokes-of-a-double-bond.py, function two_forms; fig:smi-strokes -->
-<metadata id="m3-figure">{"name": "f4-12-strokes-of-a-double-bond", "source": "figs/F4/f4-12-strokes-of-a-double-bond.py", "function": "two_forms", "labels": ["fig:smi-strokes"], "sha256": "41b96130f7bb3aa34f29c7a5ec98b85c69cf4bfa07f3c9ca3aa1191e6f4e484e", "kind": "structure", "alt": "Two halves. Left the form E of but-2-ene: its line C, slash, C, equals, C, slash, C is written as steps, up, level, up, so that the last C is higher than the double bond and the first one lower, and the skeleton below is a zigzag. Right the form Z: up, level, down, so that both end carbons are lower, and the skeleton is a bowl upside down."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-strokes-of-a-double-bond", "source": "figs/F4/f4-12-strokes-of-a-double-bond.py", "function": "two_forms", "labels": ["fig:smi-strokes"], "sha256": "9d267986aa694c7a08e4660a9d710ef0a57b5fc70eaa31c700b2f21e37af06a6", "kind": "structure", "alt": "Two halves. Left the form E of but-2-ene: its line C, slash, C, equals, C, slash, C is written as steps, up, level, up, so that the last C is higher than the double bond and the first one lower, and the skeleton below is a zigzag. Right the form Z: up, level, down, so that both end carbons are lower, and the skeleton is a bowl upside down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

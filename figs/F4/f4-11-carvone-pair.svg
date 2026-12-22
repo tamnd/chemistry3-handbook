@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="156.32pt" viewBox="0 0 311.12 156.32">
 <!-- figure f4-11-carvone-pair from figs/F4/f4-11-carvone-pair.py, function carvone_pair; fig:han-pair -->
-<metadata id="m3-figure">{"name": "f4-11-carvone-pair", "source": "figs/F4/f4-11-carvone-pair.py", "function": "carvone_pair", "labels": ["fig:han-pair"], "sha256": "6cc6413a455310830edbfd72eae84bd3de8150b630313d9e14df778620169951", "kind": "molecule-3d", "alt": "A model of (R)-carvone at the left and its mirror image, (S)-carvone, at the right of an upright mirror."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-carvone-pair", "source": "figs/F4/f4-11-carvone-pair.py", "function": "carvone_pair", "labels": ["fig:han-pair"], "sha256": "09e9737be7dfe6e2fac76040f4eec5f03e95022fa6453b35f1c0bf0b9cc92617", "kind": "molecule-3d", "alt": "A model of (R)-carvone at the left and its mirror image, (S)-carvone, at the right of an upright mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

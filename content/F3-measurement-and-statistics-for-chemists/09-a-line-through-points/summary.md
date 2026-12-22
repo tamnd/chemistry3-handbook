@@ -14,6 +14,8 @@ The label of C05 in three steps. (a) The standards give the line. (b) What is le
 - *What is left.* A bow, a fan, a rogue or an order in time shows up in the residuals, and in no other number. Draw them before you believe the line.
 - *Reading back.* The doubt of an unknown has two pieces, its own reading and the line. It is smallest at the mean of the standards. Beyond the last standard nothing tests the line.
 - *The number $r^2$.* It compares the line with no line at all (@def:fit-r2). It says nothing about the shape, and it grows when you make the range longer.
+- *Where to put the points.* At the two ends for a good slope, but then no point can show a bow. When some points are known better than others, each gets the weight $1/u_i^2$ (@eq:fit-weights).
+- *Two lies of an instrument.* A wrong step sits in the slope, and a loss at each use sits in the constant. One reading cannot tell them apart, and a line can (@lab:fit-syringe).
 
 And the label? C05 holds 49.52 µmol of sulfur dioxide in a mole of gas. The line and the reading give this an uncertainty of 0.02. The cylinder on its shelf adds 0.19, and this is the piece that the buyer has to know.
 
