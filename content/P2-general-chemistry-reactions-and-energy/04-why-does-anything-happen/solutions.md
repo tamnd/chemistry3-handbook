@@ -76,7 +76,9 @@ C looks like the winner if you count packets, or if you find that a crowded pict
 :::
 
 ::: answer exr:why-read-the-box
-1. $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$. 2. It goes down. 3. The third case, and it needs a low temperature.
+1. $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$.
+2. It goes down.
+3. The third case, and it needs a low temperature.
 :::
 
 ::: solution exr:why-read-the-box
@@ -105,7 +107,10 @@ The word to change is "ordered". You see the order of a crystal, and the count i
 :::
 
 ::: answer exr:why-read-lines
-1. +60, −80 and −20 kJ/mol. 2. A has the largest, +150 J/(mol K), and B has one below zero. 3. At 300 K B and C, at 700 K A and C. 4. A is the solid that gives off a gas, B is the gas that joins, and C is the liquid.
+1. +60, −80 and −20 kJ/mol.
+2. A has the largest, +150 J/(mol K), and B has one below zero.
+3. At 300 K B and C, at 700 K A and C.
+4. A is the solid that gives off a gas, B is the gas that joins, and C is the liquid.
 :::
 
 ::: solution exr:why-read-lines
@@ -118,7 +123,9 @@ The word to change is "ordered". You see the order of a crystal, and the count i
 ## Problems: on your own
 
 ::: answer exr:why-rubber-band
-1. When it is short. 2. One way, and 252 ways; it is the count of ten coins. 3. The band gets shorter and lifts the weight.
+1. When it is short.
+2. One way, and 252 ways; it is the count of ten coins.
+3. The band gets shorter and lifts the weight.
 :::
 
 ::: solution exr:why-rubber-band
@@ -134,11 +141,13 @@ For a room of 40 m³ about 1 in $10^{3\times10^{26}}$. The small box has an edge
 ::: solution exr:why-air-in-half
 1. A room of 5 m by 3.2 m and 2.5 m high has 40 m³, which is 40 000 L. That is $40\,000/24.8 = 1.6\times10^3$ mol, or $9.7\times10^{26}$ molecules.
 2. Each molecule is in the other half with a chance of one half, so all of them are there with a chance of $(1/2)^{9.7\times10^{26}}$. The logarithm of 2 to the base 10 is 0.301, so this is 1 in $10^{2.9\times10^{26}}$. Another room changes the number in the exponent and not the answer: you can breathe on.
-3. $2^{10} = 1024$, so the box may hold ten molecules. One molecule has $\qty{24.8e-3}{m^3}/6.02\times10^{23} = \qty{4.1e-26}{m^3}$, and ten have \qty{4.1e-25}{m^3}. The edge is the cube root, \qty{7.4e-9}{m}, or 7.4 nm. The box is about 25 water molecules wide.
+3. $2^{10} = 1024$, so the box may hold ten molecules. One mole has \qty{0.0248}{m^3}. Divided by the number of molecules in a mole this is \qty{4.1e-26}{m^3} for each molecule, and \qty{4.1e-25}{m^3} for ten. The edge is the cube root, \qty{7.4e-9}{m}, or 7.4 nm. The box is about 25 water molecules wide.
 :::
 
 ::: answer exr:why-boiling-water
-1. 370.1 K, which is 2.7 K too low. 2. Smaller: 40.88 kJ/mol and 109.55 J/(mol K). 3. 373.2 K. The first estimate took $\Delta H$ and $\Delta S$ as constant.
+1. 370.1 K, which is 2.7 K too low.
+2. Smaller: 40.88 kJ/mol and 109.55 J/(mol K).
+3. 373.2 K. The first estimate took $\Delta H$ and $\Delta S$ as constant.
 :::
 
 ::: solution exr:why-boiling-water
@@ -146,26 +155,28 @@ For a room of 40 m³ about 1 in $10^{3\times10^{26}}$. The small box has an edge
 2. The vapour takes in less heat on the way up than the liquid, $\Delta C_p = 33.58 - 75.29 = \qty{-41.71}{J/(mol K)}$. So the gap between them closes:
 $$ \Delta H = 44.01 - 0.04171 \times 75.00 = \qty{40.88}{kJ/mol}, $$
 $$ \Delta S = 118.91 - 41.71 \times \ln\frac{373.15}{298.15} = \qty{109.55}{J/(mol K)}. $$
-3. $T = 40\,880/109.55 = \qty{373.2}{K}$. Both values fall by about 7 or 8 percent, and so their ratio hardly moves. The change of the heat capacities was left out. A gap of 0.4 K stays, because vapour at 1 bar is not quite an ideal gas, and because its heat capacity changes too.
+3. $T = 40\,880/109.55 = \qty{373.2}{K}$. Both values fall by about 7 or 8 percent, and so their ratio hardly moves. The change of the heat capacities was left out. A gap of 0.4 K stays, because vapour at 1 bar is not exactly an ideal gas, and because its heat capacity changes too.
 :::
 
 ::: answer exr:why-boudouard
-1. +172.47 kJ/mol, +175.86 J/(mol K) and +120.04 kJ/mol. 2. At 981 K, and that fits. 3. Carbon monoxide forms, a poison without a smell.
+1. +172.47 kJ/mol, +175.86 J/(mol K) and +120.04 kJ/mol.
+2. At 981 K, and that fits.
+3. Carbon monoxide forms, a poison without a smell.
 :::
 
 ::: solution exr:why-boudouard
 1. $\Delta H^\circ = 2 \times (-110.52) + 393.51 = \qty{172.47}{kJ/mol}$. $\Delta S^\circ = 2 \times 197.67 - 5.74 - 213.74 = \qty{175.86}{J/(mol K)}$. $\Delta G^\circ = 172.47 - 298.15 \times 0.17586 = \qty{120.04}{kJ/mol}$. Cold coal is safe from this reaction.
 2. $T = 172\,470/175.86 = \qty{981}{K}$, or about 710 °C. Red heat is about the place where the answer turns. No outside energy and no second principle is needed. One mole of gas becomes two, and at red heat this pays for the entropy that the surroundings lose with the heat.
-3. Hot coal turns the carbon dioxide of the fire into carbon monoxide, and with little air it does not burn on to carbon dioxide. The gas has no colour and no smell, and it kills people in closed rooms each winter. A stove needs its draught until the glow is out, and a room with a stove needs an alarm for carbon monoxide.
+3. Hot coal turns the carbon dioxide of the fire into carbon monoxide, and with little air it does not burn on to carbon dioxide. The gas has no colour and no smell, and in a closed room it kills. A stove needs its draught until the glow is out, and a room with a stove needs an alarm for carbon monoxide.
 :::
 
 ::: answer exr:why-hand-warmer
-$\Delta H^\circ = \qty{-1648.4}{kJ/mol}$, $T\,\Delta S^\circ = \qty{-163.9}{kJ/mol}$ and $\Delta G^\circ = \qty{-1484.5}{kJ/mol}$ for the equation as written. The ledger is in @fig:why-solution-hand-warmer.
+$\Delta H^\circ = \qty{-1648.4}{kJ/mol}$, $T\,\Delta S^\circ = \qty{-163.9}{kJ/mol}$ and $\Delta G^\circ = \qty{-1484.5}{kJ/mol}$ for the equation as written. The ledger is with the solution.
 :::
 
 ::: solution exr:why-hand-warmer
 1. $\Delta H^\circ = 2 \times (-824.2) = \qty{-1648.4}{kJ/mol}$. $\Delta S^\circ = 2 \times 87.40 - 4 \times 27.28 - 3 \times 205.14 = \qty{-549.74}{J/(mol K)}$. $T\,\Delta S^\circ = 298.15 \times (-0.54974) = \qty{-163.9}{kJ/mol}$. $\Delta G^\circ = -1648.4 + 163.9 = \qty{-1484.5}{kJ/mol}$.
-2. In @fig:why-solution-hand-warmer the first bar goes down and the second goes up. In the cold pack the entropy of the system pays for the heat. Here the heat pays for the entropy that the system loses, because three moles of gas disappear. The second difference is the size: the heat is ten times the entropy term, so at body temperature nothing is close.
+2. The picture below is the ledger. The first bar goes down and the second goes up. In the cold pack the entropy of the system pays for the heat. Here the heat pays for the entropy that the system loses, because three moles of gas disappear. The second difference is the size: the heat is ten times the entropy term, so at body temperature nothing is close.
 3. The signs are safe. A gas goes into a solid, and the pack gets warm. The numbers belong to pure $\ce{Fe2O3}$. Salt and charcoal are not used up, so they change the speed and not $\Delta G^\circ$.
 
 ::: figure fig:why-solution-hand-warmer {fig=p2-04-solution-hand-warmer width=0.8}
@@ -174,7 +185,9 @@ The ledger of the hand warmer, in kJ/mol for four moles of iron. The heat goes f
 :::
 
 ::: answer exr:why-fridge
-1. It would fall by 0.020 kJ/K. 2. At least 5.8 kJ. 3. Into heat, because the real machine is not the best possible one.
+1. It would fall by 0.020 kJ/K.
+2. At least 5.8 kJ.
+3. Into heat, because the real machine is not the best possible one.
 :::
 
 ::: solution exr:why-fridge
@@ -184,7 +197,9 @@ The ledger of the hand warmer, in kJ/mol for four moles of iron. The heat goes f
 :::
 
 ::: answer exr:why-two-waters
-1. 50 °C; −371 J/K for the hot water and +407 J/K for the cold. 2. The total goes up by 36 J/K. 3. The ways to share the energy between the two.
+1. 50 °C; −371 J/K for the hot water and +407 J/K for the cold.
+2. The total goes up by 36 J/K.
+3. The ways to share the energy between the two.
 :::
 
 ::: solution exr:why-two-waters
@@ -195,12 +210,14 @@ $$ 4180 \times \ln\frac{323.15}{353.15} = \qty{-371}{J/K}, \qquad 4180 \times \l
 :::
 
 ::: answer exr:why-vapour
-1. It changes by $-RT\ln(\qty{1}{bar}/p)$. 2. 0.0316 bar or 3.16 kPa. 3. It dries, and it would stop at 3.17 kPa.
+1. It changes by $-RT\ln(\qty{1}{bar}/p)$.
+2. 0.0316 bar or 3.16 kPa.
+3. It dries, and it would stop at 3.17 kPa.
 :::
 
 ::: solution exr:why-vapour
 1. $\Delta H$ stays, and $\Delta S$ gets larger by $R\ln(\qty{1}{bar}/p)$. So $\Delta G$ gets smaller by $RT\ln(\qty{1}{bar}/p)$.
-2. In balance $\Delta G = 0$, so $\ln(\qty{1}{bar}/p) = 8560/(8.314 \times 298.15) = 3.453$, and $p = \qty{0.0316}{bar}$. That is 3.16 kPa against 3.170 measured, so they agree within half a percent. With $\Delta G^\circ = \qty{8.557}{kJ/mol}$, one digit more, you get 3.17. The heat and the entropies of the table lead to the pressure on a gauge.
+2. In balance $\Delta G = 0$, so $\ln(\qty{1}{bar}/p) = 8.56/2.479 = 3.453$ with $RT = \qty{2.479}{kJ/mol}$, and $p = \qty{0.0316}{bar}$. That is 3.16 kPa against 3.170 measured, so they agree within half a percent. With $\Delta G^\circ = \qty{8.557}{kJ/mol}$, one digit more, you get 3.17. The heat and the entropies of the table lead to the pressure on a gauge.
 3. At 1.5 kPa $\ln(100/1.5) = 4.20$, and $\Delta G = 8.56 - 2.479 \times 4.20 = \qty{-1.85}{kJ/mol}$. The puddle dries. It stops in a closed room when the vapour has reached 3.17 kPa. Then the air holds as much as water at 25 °C can give.
 :::
 
@@ -213,7 +230,7 @@ All atoms can be put in $N!$ orders. If two blue atoms change places, you see no
 ::: answer exr:why-mixing
 The largest value is at $x = 1/2$, and it is $R\ln 2 = \qty{5.76}{J/(mol K)}$. To separate a mole of air takes at least 1.27 kJ.
 
-The number of orders is $N!$, and $(xN)!$ of them differ only in the blue atoms and $((1-x)N)!$ only in the red ones. With the approximation, $\ln W = N\ln N - xN\ln(xN) - (1-x)N\ln((1-x)N)$. Write $\ln(xN) = \ln x + \ln N$, and all terms with $\ln N$ cancel. For $x = 1/2$ each place has two choices, and nearly all of the $2^N$ choices have an even split. In @ex:why-two-flasks each particle has two flasks, which is the same count. For air $-R(0.21\ln 0.21 + 0.79\ln 0.79) = \qty{4.27}{J/(mol K)}$. At constant energy the least work is $T$ times this, $298.15 \times 4.27 = \qty{1.27e3}{J}$.
+The number of orders is $N!$, and $(xN)!$ of them differ only in the blue atoms and $((1-x)N)!$ only in the red ones. With the approximation, $\ln W = N\ln N - xN\ln(xN) - (1-x)N\ln((1-x)N)$. Write $\ln(xN) = \ln x + \ln N$, and all terms with $\ln N$ cancel. For $x = 1/2$ each place has two choices, and nearly all of the $2^N$ choices have an even split. In @ex:why-two-flasks each particle has two flasks, which is the same count. For air $-R(0.21\ln 0.21 + 0.79\ln 0.79) = \qty{4.27}{J/(mol K)}$. The gases have the same energy mixed and apart, so the least work is $T$ times this: $298.15 \times 4.27 = \qty{1.27e3}{J}$.
 :::
 
 ::: hint exr:why-narrow-peak

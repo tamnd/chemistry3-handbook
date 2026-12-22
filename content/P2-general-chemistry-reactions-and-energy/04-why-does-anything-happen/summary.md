@@ -8,7 +8,7 @@ An ice cube melts in the room, although it goes up in energy, because the molecu
 Ice melts in a warm room, in three views. The molecules get more ways, and the room loses some. The arrows on the right are entropies for one mole at 25 °C, from @ex:why-ice. What is left is the reason why it runs.
 :::
 
-## What you can say now
+Six sentences to keep:
 
 - A change has a direction because one side can happen in far more ways than the other. No force and no wish of the particles is needed.
 - Entropy is the logarithm of the number of ways, in the units of heat and temperature. It is not a mess that you can see.
@@ -20,7 +20,7 @@ Ice melts in a warm room, in three views. The molecules get more ways, and the r
 ## The equations and their limits
 
 | Equation | Use it when |
-| --- | --- |
+| ---------------------- | ------------------------------------------------ |
 | $S = k_\mathrm{B} \ln W$ | all $W$ arrangements are equally likely |
 | $\Delta S = q/T$ | the heat goes in slowly, and $T$ stays nearly the same |
 | $\Delta S = C_{p,\mathrm{m}} \ln(T_2/T_1)$ | the pressure and the heat capacity stay the same, and nothing melts or boils |
@@ -32,7 +32,7 @@ Ice melts in a warm room, in three views. The molecules get more ways, and the r
 ## The four cases
 
 | $\Delta H$ | $\Delta S$ | It can run | Reaction of this chapter |
-| --- | --- | --- | --- |
+| ------------ | ------------ | ---------------------- | ------------------------------------------ |
 | below zero | above zero | at each temperature | $\ce{2 H2O2(l) -> 2 H2O(l) + O2(g)}$ |
 | above zero | above zero | when it is hot enough | $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$, from about 1170 K |
 | below zero | below zero | when it is cold enough | $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$ |
@@ -41,7 +41,7 @@ Ice melts in a warm room, in three views. The molecules get more ways, and the r
 ## Symbols
 
 | Symbol | Name | Unit |
-| --- | --- | --- |
+| ------------ | -------------------------------------------- | ---------------- |
 | $W$ | number of ways | none |
 | $S$ | entropy, for one mole | J/(mol K) |
 | $S^\circ$ | standard entropy, at 1 bar | J/(mol K) |

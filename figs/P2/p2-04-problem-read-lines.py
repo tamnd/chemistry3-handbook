@@ -10,7 +10,7 @@ assert [round(h / s) for _, h, s, _ in LINES] == [400, 500, -400]
 assert [[h - t * s < 0 for _, h, s, _ in LINES] for t in (300, 700)] == [[False, True, True], [True, False, True]]
 
 
-@figure("p2-04-problem-read-lines", size=(FULL * 0.9, 2.9), aspect="auto", kind="graph",
+@figure("p2-04-problem-read-lines", size=(FULL * 0.9, 2.45), aspect="auto", kind="graph",
         alt="Three straight lines of the Gibbs energy change against the temperature from 0 to 800 kelvin. A starts at plus 60 and "
             "crosses zero at 400. B starts at minus 80 and crosses zero at 500. C starts at minus 20 and falls slowly.")
 def problem_read_lines(c):

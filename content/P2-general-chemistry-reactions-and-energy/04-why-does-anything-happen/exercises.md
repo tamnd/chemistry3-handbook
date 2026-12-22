@@ -45,7 +45,7 @@ For $\ce{N2(g) + 3 H2(g) -> 2 NH3(g)}$ the table gives $\Delta H^\circ = \qty{-9
 :::
 
 ::: exercise exr:why-snowflake {level=1 kind=context}
-Find the mistake in this answer from a test: *"A snowflake is a highly ordered crystal. It forms from water vapour, where the molecules fly about. The entropy falls a lot. So a snowflake cannot form by itself, and in a cloud something else must do the work."* One sentence of the four is wrong. Which one, and what is missing? Is there one more word that you would change?
+Find the mistake in this answer from a test: *"A snowflake is a highly ordered crystal. It forms from water vapour, where the molecules fly about. The entropy falls by a large amount. So a snowflake cannot form by itself, and in a cloud something else must do the work."* One sentence of the four is wrong. Which one, and what is missing? Is there one more word that you would change?
 :::
 
 ::: exercise exr:why-read-lines {level=1 kind=data}
