@@ -1,0 +1,1 @@
+- Added: P1, Chapters 7 and 11: five figures. Two wells and one spring, a card of the lab (Chapter 7); bromine pentafluoride and dinitrogen monoxide, the triangle of two balloons, two cardboard tetrahedra (Chapter 11).

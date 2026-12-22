@@ -13,9 +13,13 @@ It is hard to hold a protractor between tied balloons. But a length is easy. You
 Write your prediction before you start. With four balloons, the distances between the tips are all the same / of two kinds, because ______.
 
 ::: example ex:sha-tip-distance (From a length to an angle)
-Each balloon is $L = \qty{18.0}{cm}$ long from the knot to the tip, and two tips are $t = \qty{29.0}{cm}$ apart. The two balloons and the line between the tips make a triangle with two equal sides. Cut it in half. Then half of $t$ stands across from half of the angle:
+Each balloon is $L = \qty{18.0}{cm}$ long from the knot to the tip, and two tips are $t = \qty{29.0}{cm}$ apart. The two balloons and the line between the tips make a triangle with two equal sides, as in @fig:sha-tip-triangle. Cut it in half. Then half of $t$ stands across from half of the angle:
 $$ \sin\frac{\theta}{2} = \frac{t}{2L} = \frac{29.0}{36.0} = 0.806, \qquad \frac{\theta}{2} = 53.7^\circ, \qquad \theta = 107^\circ. $$
 How good is this? Balloons are soft, so let $t$ be wrong by 1 cm. With 30.0 cm you get 113°. One centimetre is worth about 5° here. That is enough to tell a tetrahedron from a square. It is not enough to tell ammonia from methane.
+:::
+
+::: figure fig:sha-tip-triangle {fig=p1-11-tip-triangle width=0.8}
+Two of the balloons, with the lengths of the example. The dashed line cuts the triangle in half. In each half, the side across from $\theta/2$ is half of $t$, and the longest side is $L$.
 :::
 
 ::: lab lab:sha-balloons (Seven balloons) {kind=home kit=models,pharmacy adult=true materials="balloon 10 pieces, safety-glasses 2 pieces"}
