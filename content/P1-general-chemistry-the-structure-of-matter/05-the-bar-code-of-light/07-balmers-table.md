@@ -44,7 +44,11 @@ A fifth one, Mendenhall, had 656.162 and 486.016 nm and no calcium line.
 Do your own work first. We computed the numbers below with a short program.
 
 - **One length.** 364.561, 364.556, 364.568 and 364.551 nm. The largest distance is 0.017 nm, and the mean is 364.559 nm. Balmer wrote 364.56.
-- **The rival.** The curve gives 324.5 nm, and the rule gives 396.96 nm. Vogel has 396.9. Both of them pass through the four known lines, within the errors. The curve has four free numbers, so four lines cannot fail it. The rule has one, and it could have failed three times before the fifth line came.
+- **The rival.** The curve gives 324.5 nm, and the rule gives 396.96 nm (@fig:lin-rival-curve). Vogel has 396.9. Both of them pass through the four known lines, within the errors. The curve has four free numbers, so four lines cannot fail it. The rule has one, and it could have failed three times before the fifth line came.
+
+::: figure fig:lin-rival-curve {fig=p1-05-rival-curve width=0.85}
+The four lines of Ångström, the rule (solid) and its rival (dashed). At the first four numbers you cannot tell them apart. The open circle is the line that Vogel measured.
+:::
 - **The other observers.** The four means are 364.782, 364.559, 364.484 and 364.446 nm. From the first to the last this is 0.34 nm. The values of one observer never lie more than 0.07 nm apart. So each of them agrees with the *rule* better than with his *colleagues*.
 - **The ruler.** A factor in all numbers passes into $\lambda_\infty$ and into the calcium line alike, and the quotient of the two does not feel it. The fractions of Balmer are quotients too. That is why he could find them in numbers that were all slightly wrong.
 - **Without the ruler.** Now the means are 364.52, 364.59, 364.60 and 364.60 nm (@fig:lin-each-ruler). The value of today is 364.60 nm. Three of the four agree to 0.01 nm, which is one part in 40,000. Van der Willigen is still off by 0.08 nm, so his calcium line does not have the error of his other lines.
