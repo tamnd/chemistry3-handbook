@@ -15,7 +15,7 @@ Do not turn the idea round either. "Made in a factory" does not mean safe, and i
 ::: misconception mis:rsk-not-me (It will not happen to me)
 Think of all the people who cook with hot oil in your town. Is your risk of a burn lower than theirs, about the same, or higher?
 
-If you said "lower", you are in good company. In 2012 more than 1200 researchers in universities, industry and offices of the state answered questions about safety. On the whole they believed that their own risk was lower than what the place where they worked took it to be [@schroder2016]. All of them cannot be right. And the feeling has an effect: the lower people thought the risk was, the less they wore their glasses and coats.
+If you said "lower", you are in good company. In 2012 more than 1200 researchers in universities, industry and offices of the state answered questions about safety. On the whole they believed that their own risk was lower than what the place where they worked took it to be [@schroder2016]. Some of them were surely right, and nobody could say which ones. And the feeling has an effect: the lower people thought the risk was, the less they wore their glasses and coats.
 
 You cannot switch this feeling off, but you can take it out of the judgement of @sec:rsk-grid-for-guesses. Do not ask "will I burn myself?", ask "would I let my little brother stand here?" The answer is then about the place, and no longer about you.
 :::

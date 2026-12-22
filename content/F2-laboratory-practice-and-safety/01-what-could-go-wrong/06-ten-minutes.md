@@ -51,5 +51,5 @@ How good is the estimate? We let a program look at a kitchen with 17 things, whe
 ## Change one thing
 
 - Look for ten minutes more, by yourself. How many new things came, and how many came in the first ten?
-- Do it in another room. Which one had the longer list, the kitchen or the bathroom? Was that your guess?
+- Do it in another room. The same rules hold there: only the eyes, and no cupboard is opened. Which one had the longer list, the kitchen or the bathroom? Was that your guess?
 - Give the drawing of @fig:rsk-find-eight to two people. There you know that the true number is eight. How close does @eq:rsk-two-lists come?
