@@ -1,0 +1,1 @@
+- Added: P1, Chapter 10 "Dots That Predict": the home lab, a counting game with coins, with a figure.
