@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.82pt" height="183.99pt" viewBox="0 0 376.82 183.99">
-<!-- figure p2-06-one-rate-three-slopes from figs/P2/p2-06-one-rate-three-slopes.py, function one_rate; no label -->
-<metadata id="m3-figure">{"name": "p2-06-one-rate-three-slopes", "source": "figs/P2/p2-06-one-rate-three-slopes.py", "function": "one_rate", "labels": [], "sha256": "f2d342d40276e664bba242ce31b6f4b3e14795c06639be8cdad8bd70f8f854ef", "alt": "Left, a graph of three concentrations against time: N2O5 falls, NO2 rises twice as fast and O2 rises half as fast, with a short tangent on each curve at 5 minutes. Right, bars with the three slopes and, after division by 2, 4 and 1, three bars of the same length."}</metadata>
+<!-- figure p2-06-one-rate-three-slopes from figs/P2/p2-06-one-rate-three-slopes.py, function one_rate; fig:fas-one-rate-three-slopes -->
+<metadata id="m3-figure">{"name": "p2-06-one-rate-three-slopes", "source": "figs/P2/p2-06-one-rate-three-slopes.py", "function": "one_rate", "labels": ["fig:fas-one-rate-three-slopes"], "sha256": "f2d342d40276e664bba242ce31b6f4b3e14795c06639be8cdad8bd70f8f854ef", "alt": "Left, a graph of three concentrations against time: N2O5 falls, NO2 rises twice as fast and O2 rises half as fast, with a short tangent on each curve at 5 minutes. Right, bars with the three slopes and, after division by 2, 4 and 1, three bars of the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

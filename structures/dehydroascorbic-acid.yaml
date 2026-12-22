@@ -1,0 +1,21 @@
+id: dehydroascorbic-acid
+name: dehydroascorbic acid
+vi: dehydroascorbic acid
+formula: C6H6O6
+charge: 0
+smiles: "C([C@@H]([C@@H]1C(=O)C(=O)C(=O)O1)O)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.966, -0.049]
+    - [-1.1, -0.549]
+    - [-0.234, -0.049]
+    - [0.679, -0.456]
+    - [0.887, -1.434]
+    - [1.349, 0.287]
+    - [2.343, 0.183]
+    - [0.849, 1.153]
+    - [1.255, 2.067]
+    - [-0.13, 0.945]
+    - [-1.1, -1.549]
+    - [-2.832, -0.549]
