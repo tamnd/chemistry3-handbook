@@ -4,7 +4,11 @@ title: Is the constant constant?
 
 **A lab on paper.** You need the table below, a calculator and graph paper, or a spreadsheet. A program typed the numbers from a picture of the printed page, and it did so twice. The two typings agree. No person has compared them with the paper yet.
 
-How much ammonia can you get? In 1923 A. T. Larson and R. L. Dodge answered this for a laboratory of the United States Department of Agriculture. They pressed nitrogen and hydrogen through an iron tube nearly five metres long and full of catalyst. The tube lay in a coil in a bath of melted salt. Behind it they measured the ammonia. Then they let the gas flow more slowly and measured again, until a slower flow changed nothing any more. They did it with a gas that brought too little ammonia, and with one that brought too much. Both came to the same end [@larson1923, pages 2919 to 2923]. You know this test from the ester in @sec:far-two-thirds.
+How much ammonia can you get? In 1923 A. T. Larson and R. L. Dodge answered this for a laboratory of the United States Department of Agriculture. They pressed nitrogen and hydrogen through an iron tube nearly five metres long and full of catalyst. The tube lay in a coil in a bath of melted salt (@fig:far-larson-tube). Behind it they measured the ammonia. Then they let the gas flow more slowly and measured again, until a slower flow changed nothing any more. They did it with a gas that brought too little ammonia, and with one that brought too much. Both came to the same end [@larson1923, pages 2919 to 2923]. You know this test from the ester in @sec:far-two-thirds.
+
+::: figure fig:far-larson-tube {fig=p2-05-larson-tube width=1}
+The measurement of 1923 as a scheme. The gas goes in with too little ammonia, or in another run with too much. Not to scale, and the number of turns is not from the paper.
+:::
 
 Before you compute: $K$ of one reaction should depend on the temperature and on nothing else. The pressure in the table goes from 10 to 100 atm. Do you expect the same constant in each row? Write down by how many percent it may change before you stop believing in the law.
 
