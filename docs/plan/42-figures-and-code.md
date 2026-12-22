@@ -26,6 +26,7 @@ At one figure or more on each page up to the undergraduate level, the first eigh
 | Map of ideas, time line | How the ideas or the events join | `ideas`, `timeline` |
 | Photograph or micrograph | Real things: a crystal, a flame, a mineral, a cell | An open licence, a source, a date, a scale bar; never changed in a way that changes what it shows |
 | Comic strip, picture story | School volumes: a sequence of pictures that a child can follow alone | `strip`, with the same figures of children and things through a volume |
+| Drawing | A scene, an object, an analogy or a flow scheme that no other kind fits | The basic shapes of the library. The caption of an analogy says where it fails |
 
 ## Rules for figures
 

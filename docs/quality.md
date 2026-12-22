@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.1.
+These checks are in chb 0.1.2.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -16,22 +16,22 @@ These checks are in chb 0.1.1.
 | Labels and references | R001 to R011 | A label given twice; a reference or a citation to nothing; a figure before the text refers to it |
 | Concepts and notation | C001 to C009 | A bold term without an entry in `concepts/`; a concept with two homes; a symbol with two meanings |
 | Units and constants | U001 to U008 | Sides of an equation with different dimensions; exp or ln of a quantity with a unit; a constant typed by hand |
-| Computed examples | N001 to N005 | A printed result that differs from the result computed from its inputs |
+| Computed examples | N001 to N008 | A printed result that differs from the result computed from its inputs; a printed ΔH°, ΔS°, ΔG° or K that is not the one of the thermodynamic table; a fault in a table |
 | Lean | L001 to L006 | A Lean box without a tie; an incomplete proof at school or undergraduate level |
 | Problems | E001 to E006 | A problem without its answer, solution or hint; a `sim=` that names no simulation |
-| Figures | F001 to F007 | A figure without its program; a picture older than its program; missing alt text; a label that prints too small |
+| Figures | F001 to F008 | A chapter with fewer figures, moving figures or kinds than its level asks for; a program without a kind; a figure without its program; a picture older than its program; missing alt text; a label that prints too small |
 | Style | W001 to W008 | A dash of the wrong kind; a word of the banned list; a long sentence |
 | Budgets | B001, B002 | A chapter or a volume over its page budget: a warning at 10 percent, a fault at 25 percent |
 | Translations | I001 to I008 | A translation whose structure differs from its English file |
 | Web reader | P001, P002 | A page that the reader cannot make |
 | Listings | X001 | A Go listing that is not a copy of its file |
-| Science blocks | K001 to K009 | A law whose evidence does not exist; an experiment without a source; a simulation without a program and a test file; a misconception that nothing settles |
+| Science blocks | K001 to K014 | A reaction that does not balance or that names a species without a record; steps of a mechanism that do not add up to the reaction; a law whose evidence does not exist; an experiment without a source; a simulation without a program and a test file; a misconception that nothing settles |
 | Safety | H001 to H007 | A home lab without a safety box, or a box that does not say how to throw things away and whom to call; a children's activity with heat, a sharp tool or small parts and no "with an adult"; a thing from the never list; a material that `style/materials.yaml` does not allow; missing pictograms; a file that touches `style/restricted.yaml` without a safety review |
 | Formulas and equations | Q001 to Q004 | A formula that does not parse; an equation that does not balance in atoms or in charge; a stated oxidation number that is wrong |
 | Substances and elements | D001 to D008 | A formula that does not fit the structure of the record; a wrong check digit in a CAS number or an InChIKey; a hazard statement without its pictogram; a name that is missing in one language; an atomic weight that is not the one of `elements.yaml` |
 | Structures and mechanisms | M001, M002 | A structure whose electrons, charges or hands do not agree; arrows that do not give the next state of the mechanism |
 
-Some rules in these groups are only planned, as E001 (15 problems in each chapter), F004 (figures for each 1,000 words) and K008 (the test of each simulation passes). The output of `chb rules` marks them.
+Some rules in these groups are only planned, as E001 (15 problems in each chapter) and K008 (the test of each simulation passes). The output of `chb rules` marks them.
 
 ### The checks that chemistry adds
 
