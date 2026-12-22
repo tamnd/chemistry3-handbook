@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="122.47pt" viewBox="0 0 302.5 122.47">
 <!-- figure f4-12-side-trip from figs/F4/f4-12-side-trip.py, function side_trip; fig:smi-side -->
-<metadata id="m3-figure">{"name": "f4-12-side-trip", "source": "figs/F4/f4-12-side-trip.py", "function": "side_trip", "labels": ["fig:smi-side"], "sha256": "9482be451af449e785fc67a3189e38a5ffde5258fc768c6fba2a9e733272fcf2", "kind": "drawing", "alt": "Four discs: a carbon in the middle with a carbon at the left, an oxygen above and a carbon at the right. The walk goes from the left carbon to the middle, up to the oxygen, back along a dashed arrow, and on to the right carbon. The line at the right is C, C, O in brackets, C, and the dashed way back stands at the closing bracket."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-side-trip", "source": "figs/F4/f4-12-side-trip.py", "function": "side_trip", "labels": ["fig:smi-side"], "sha256": "e50006d4c8eabebb5801cd8794c52a6cdce87fbb1b27d2b12cbeedb44e982ead", "kind": "drawing", "alt": "Four discs: a carbon in the middle with a carbon at the left, an oxygen above and a carbon at the right. The walk goes from the left carbon to the middle, up to the oxygen, back along a dashed arrow, and on to the right carbon. The line at the right is C, C, O in brackets, C, and the dashed way back stands at the closing bracket."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
