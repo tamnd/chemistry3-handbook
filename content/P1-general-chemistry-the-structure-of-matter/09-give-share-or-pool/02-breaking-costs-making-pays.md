@@ -14,7 +14,7 @@ Two magnets as a model of a bond. To part them, the hands do work. When they com
 
 ## The account of a flame {#sec:bon-account-of-a-flame}
 
-Burn one mole of methane, the main part of natural gas:
+When one mole of methane burns, the main part of natural gas, this happens:
 $$ \ce{CH4(g) + 2 O2(g) -> CO2(g) + 2 H2O(g)}. $$
 
 Do it in two steps, on paper. First take each molecule apart into single atoms. Then build the new molecules from the same atoms. A real flame does not work in this way, and later you will see its steps. For the account it makes no difference, because the energy at the end depends only on where you start and where you arrive. @fig:bon-three-views-flame shows the way over the loose atoms.

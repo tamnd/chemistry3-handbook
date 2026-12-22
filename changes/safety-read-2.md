@@ -1,0 +1,2 @@
+- Safety: Volume P1, Chapters 9, 11 and 13. Burning methane, melting salt and charged plates are told as what happens and not as orders.
+- Safety: Volume P2, Chapters 2, 3, 7, 8, 10, 11 and 12. Work with hydrogen, iodine, acids, lead, silver and barium salts is told as work of a laboratory, and the larger cup of peroxide is a sum on paper.

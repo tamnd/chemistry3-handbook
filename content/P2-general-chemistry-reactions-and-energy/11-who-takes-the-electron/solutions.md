@@ -130,7 +130,7 @@ The electrons, both metal ions and both ions of the bridge go the wrong way. A s
 :::
 
 ::: solution exr:ele-wrong-drawing
-In a cell that runs by itself electrons go from zinc to copper, $\ce{Zn^2+}$ leaves the zinc strip and $\ce{Cu^2+}$ lands on the copper strip. In the bridge plus ions go to the copper side and minus ions to the zinc side. The drawing has all five turned around. Yet it is one closed loop: copper gives electrons, zinc ions take them, and the bridge keeps both sides neutral. It would need energy, because the electrons climb 1.10 V. Put a stronger battery into the wire that pushes them to the zinc, and this is what happens. Your neighbour drew the charging of a cell, which is a subject of Chapter 12.
+In a cell that runs by itself electrons go from zinc to copper, $\ce{Zn^2+}$ leaves the zinc strip and $\ce{Cu^2+}$ lands on the copper strip. In the bridge plus ions go to the copper side and minus ions to the zinc side. The drawing has all five turned around. Yet it is one closed loop: copper gives electrons, zinc ions take them, and the bridge keeps both sides neutral. It would need energy, because the electrons climb 1.10 V. A stronger battery in the wire, which pushes them to the zinc, brings it. Your neighbour drew the charging of a cell, which is a subject of Chapter 12.
 :::
 
 ::: answer exr:ele-aa-price

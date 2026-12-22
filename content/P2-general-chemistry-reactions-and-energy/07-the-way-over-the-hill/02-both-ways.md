@@ -12,7 +12,7 @@ That was easy, because this reaction runs until nothing is left. Many reactions 
 
 ## A reaction that stops part of the way {#sec:cat-part-way}
 
-Take hydrogen and iodine, heated in a closed bulb of glass:
+Chemists have heated hydrogen and iodine in a closed bulb of glass:
 $$ \ce{H2 + I2 <=> 2HI}. $$
 Max Bodenstein measured both directions in the 1890s. At 700 K his rate constants are, in our units, $k_\mathrm{f} = 0.0321$ L/(mol s) for the way to $\ce{HI}$ and $k_\mathrm{r} = 0.000579$ L/(mol s) for the way back [@hinshelwood1929]. At equilibrium the two rates are equal, so
 $$ k_\mathrm{f}[\ce{H2}][\ce{I2}] = k_\mathrm{r}[\ce{HI}]^2, \qquad K = \frac{[\ce{HI}]^2}{[\ce{H2}][\ce{I2}]} = \frac{k_\mathrm{f}}{k_\mathrm{r}} = \frac{0.0321}{0.000579} = 55. $$ {#eq:cat-k-ratio}

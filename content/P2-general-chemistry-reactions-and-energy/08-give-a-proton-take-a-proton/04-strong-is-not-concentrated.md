@@ -61,7 +61,7 @@ There is no equilibrium to solve. Compare ethanoic acid at the same concentratio
 :::
 
 ::: example ex:pro-very-dilute (A strong acid that is hardly there)
-Dilute hydrochloric acid to \qty{1.0e-8}{mol/L}. Is the pH 8? Then you would have made a base by adding water to an acid. What went wrong?
+Hydrochloric acid is diluted to \qty{1.0e-8}{mol/L}. Is the pH 8? Then you would have made a base by adding water to an acid. What went wrong?
 
 The water was forgotten. It brings about ten times more oxonium than this acid does. Write $c$ and $h$ for the numbers of mol/L of the acid and of the oxonium. The charges must balance, so $h = c + [\ce{OH-}]$, and $[\ce{OH-}] = K_\mathrm{w}/h$:
 $$ h = c + \frac{K_\mathrm{w}}{h} \quad\Rightarrow\quad h^2 - c\,h - K_\mathrm{w} = 0. $$

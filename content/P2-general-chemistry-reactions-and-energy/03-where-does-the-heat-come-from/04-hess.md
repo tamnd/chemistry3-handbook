@@ -2,7 +2,7 @@
 title: The route does not matter
 ---
 
-You cannot burn carbon to carbon monoxide in a clean way. But look at what you can do. You can burn carbon with plenty of oxygen, and all of it turns into carbon dioxide. And a laboratory can burn carbon monoxide from a steel bottle, again to carbon dioxide and nothing else. (This gas kills, and you cannot smell it. It is not for a kitchen.) Both heats can be measured in a good calorimeter:
+You cannot burn carbon to carbon monoxide in a clean way. But look at what a laboratory can do. It can burn carbon with plenty of oxygen, and all of it turns into carbon dioxide. And it can burn carbon monoxide from a steel bottle, again to carbon dioxide and nothing else. (This gas kills, and you cannot smell it. It is not for a kitchen.) Both heats can be measured in a good calorimeter:
 
 $$ \begin{aligned} &\ce{C(\text{graphite}) + O2(g) -> CO2(g)} &\qquad \Delta H^\circ = -393.51\ \mathrm{kJ/mol} \\ &\ce{CO(g) + 1/2 O2(g) -> CO2(g)} &\qquad \Delta H^\circ = -282.99\ \mathrm{kJ/mol} \end{aligned} $$
 
