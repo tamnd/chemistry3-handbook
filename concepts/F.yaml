@@ -507,6 +507,12 @@
     en: [melting ranges]
   home: F2/10-is-it-pure/01-a-solid-melts-at-once
   prerequisites: []
+- id: melting-point-depression
+  term:
+    en: lowering of the melting temperature
+    vi: sự hạ nhiệt độ nóng chảy
+  home: F2/10-is-it-pure/02-a-stranger-lowers-it
+  prerequisites: [melting-range]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
