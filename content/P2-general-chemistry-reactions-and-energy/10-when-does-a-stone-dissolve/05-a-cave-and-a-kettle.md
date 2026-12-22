@@ -104,11 +104,11 @@ Calcite against the carbon dioxide that is dissolved in the water. Two full wate
 
 It does not get 238, because the new stone costs carbon dioxide. When you follow all six facts in a closed mixture, each litre dissolves 37 mg more. So two streams that have done their work can start again where they meet, inside the rock and far from any soil. Water that hides in a crack for a long time has become harmless. A second crack that crosses the first wakes it up. The manual with our drop has such a case too. Ground water that is full of calcite and sea water that is more than full become hungry when they mix [@parkhurst2013, Table 16].
 
-This is the lesson of each bent curve: the mean of two points on it is not on it.
+This is the lesson of every bent curve: the mean of two points on it is not on it.
 
 ## The stone that heat throws out {#sec:sto-kettle}
 
-The second prediction was about cold and warm water. Sugar dissolves better in hot water, and so do most salts of the kitchen. Limestone does the reverse. When it dissolves, it gives off a little heat, \qty{9.6}{kJ/mol} at 25 °C [@ball1991, Table 2]. By the rule of Chapter 5, warmth then pushes the reaction back. From 25 to 90 °C the solubility product falls to less than a quarter. And carbon dioxide does what each gas does, it leaves warm water. @fig:sto-warm has both together.
+The second prediction was about cold and warm water. Sugar dissolves better in hot water, and so do most salts of the kitchen. Limestone does the reverse. When it dissolves, it gives off a little heat, \qty{9.6}{kJ/mol} at 25 °C [@ball1991, Table 2]. By the rule of Chapter 5, warmth then pushes the reaction back. From 25 to 90 °C the solubility product falls to less than a quarter. And carbon dioxide does what every gas does: it leaves warm water. @fig:sto-warm has both together.
 
 ::: figure fig:sto-warm {fig=p2-10-warm-less-soluble width=1}
 Left, the solubility product of calcite from 0 to 90 °C. Right, the limestone in a litre of water, with the carbon dioxide of soil and with that of outside air. The constants at each temperature come from the formulas in the report of the U.S. Geological Survey [@ball1991, Table 2]. The ions ignore each other.
@@ -120,7 +120,7 @@ Now you can read a kettle (@fig:sto-kettle). Cold tap water from a limestone cou
 A kettle as a cave. Gas leaves with the steam, the water gets hot at the heater, and limestone settles there. The two bars have the limestone that a litre can hold before and after.
 :::
 
-A spoon of vinegar or citric acid takes the crust away again, by the leak of Section 4. This also explains the egg. Hot water does not take the shell, it is the worst water for that. Cold vinegar does.
+A spoon of vinegar or citric acid takes the crust away again, by the leak of Section 4. Do it in a cold kettle with the plug out, because hot vinegar stings in the eyes and the nose. Take no other cleaner with it, and rinse the kettle well before the next tea. This also explains the egg. Hot water does not take the shell, it is the worst water for that. Cold vinegar does.
 
 ## One layer in ten seconds {#sec:sto-years}
 
@@ -136,7 +136,7 @@ A stalactite of one metre hangs in many show caves. How old is it? The theory of
 So only about 7 percent of the offer stays on the stalactite. The rest drips off with the water, and a stalagmite grows below. At 1 cm in a century, one metre takes ten thousand years.
 :::
 
-A stalagmite can be much faster. The one in Gibraltar grew by 0.9 mm each year. Can you see that as atoms? In a crystal of calcite, layers of calcium ions and layers of carbonate ions follow each other, 142 pm apart (@fig:sto-calcite). So a pair of layers is 284 pm high. In one year $0.9 \times 10^{-3}/(284 \times 10^{-12}) = 3.2$ million pairs of layers came down. A year has 32 million seconds. If the crystal grew along this direction, one pair of layers was finished in each ten seconds, for fifty years.
+A stalagmite can be much faster. The one in Gibraltar grew by 0.9 mm each year. Can you see that as atoms? In a crystal of calcite, layers of calcium ions and layers of carbonate ions follow each other, 142 pm apart (@fig:sto-calcite). So a pair of layers is 284 pm high. In one year $0.9 \times 10^{-3}/(284 \times 10^{-12}) = 3.2$ million pairs of layers came down. A year has 32 million seconds. If the crystal grew along this direction, one pair of layers was finished every ten seconds, for fifty years.
 
 ::: figure fig:sto-calcite {fig=p2-10-calcite-3d width=1}
 A piece of a calcite crystal from the side, drawn from the entry 7020139 of the Crystallography Open Database [@cod7020139]. The layers of calcium and carbonate lie flat. The flat carbonate ions turn by half a turn from one layer to the next.

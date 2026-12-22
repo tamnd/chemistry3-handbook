@@ -4,7 +4,7 @@ title: Hold the metal
 
 There is a riddle left from Section 3. Silver chloride in strong salt water dissolves better than in pure water. Both ions of the product are there, chloride even in great excess, and by the law nearly all the silver should fall. More than 99.99 percent of the silver that is dissolved in that water breaks the rule. Or does it?
 
-The law speaks of $[\ce{Ag+}]$, of free silver ions with only water around them. It does not say how much silver there is in all. If something in the water takes free silver ions and holds them, the product falls, and the solid sends out more. We know this leak. In Section 4 a proton caught the carbonate. Now something catches the *metal*.
+The law speaks of $[\ce{Ag+}]$, of free silver ions with only water around them. It does not say how much silver there is in all. If something in the water takes free silver ions and holds them, the product falls. Fewer ions come back to the solid than leave it, and it goes on dissolving. We know this leak. In Section 4 a proton caught the carbonate. Now something catches the *metal*.
 
 ## Two chlorides on one silver {#sec:sto-chloride}
 
@@ -27,6 +27,8 @@ A better ligand for silver is ammonia. A silver ion binds two molecules of it, o
 $$
 \ce{Ag+(aq) + 2NH3(aq) <=> Ag(NH3)2+(aq)}
 $$ {#eq:sto-silver-ammonia}
+
+This is a sight for a laboratory and not for the kitchen. Silver nitrate burns the skin, and ammonia water attacks the eyes. The mixture itself has dangers of its own, so a laboratory makes a few drops of it, treats them at once as its safety rules say, and never keeps them.
 
 The Gibbs energies of the National Bureau of Standards give $K = 10^{7.24} = 1.7 \times 10^7$ for it at 25 °C [@wagman1969]. The nitrogen atom has a lone pair, and it points at the silver (@fig:sto-silver-ammonia).
 
@@ -57,8 +59,6 @@ Is the leak always large enough? It has to beat the solid. The three silver salt
 Three silver salts in pure water and in water with 1.0 mol/L of ammonia, in grams for each litre, on a log axis. Ammonia helps each of them by nearly the same factor. The iodide starts so low that the help is not enough. Computed from the constants of this chapter.
 :::
 
-This is a sight for a laboratory and not for the kitchen. Silver nitrate burns the skin, and ammonia water attacks the eyes. The mixture itself has dangers of its own, so a laboratory makes a few drops of it, treats them at once as its safety rules say, and never keeps them.
-
 ## One law, two leaks {#sec:sto-two-leaks}
 
 Look back at the whole chapter from here. The stone obeys one sentence: the product of its free ions stays. Everything that we did to a stone was one of four moves.
@@ -73,7 +73,7 @@ Look back at the whole chapter from here. The stone obeys one sentence: the prod
 The first three do not touch the constant. So when somebody tells you that something "increases the solubility product", ask for a thermometer.
 
 ::: check chk:hold-the-metal
-1. Silver chloride is in ammonia water, and all of it has dissolved. You add nitric acid. White solid falls. Why? Which ion does the acid catch?
+1. Silver chloride is in ammonia water, and all of it has dissolved. A chemist adds nitric acid. White solid falls. Why? Which ion does the acid catch?
 2. In sea water with \qty{0.55}{mol/L} of chloride, what is the concentration of free $\ce{Ag+}$ over solid silver chloride?
 3. Why does ammonia not help barium sulfate into water?
 4. Which of the four moves is "soften the water with a powder that catches calcium"?

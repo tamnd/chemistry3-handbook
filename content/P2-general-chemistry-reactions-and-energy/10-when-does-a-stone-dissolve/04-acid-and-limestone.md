@@ -2,7 +2,7 @@
 title: Take the carbonate away
 ---
 
-Drop a piece of eggshell into a glass of vinegar. In a minute it is covered with bubbles, and it gets thinner while you wait. A shell is nearly all limestone: about 95 parts in 100 are calcite, and the rest is mostly protein and water [@athanasiadou2018]. In plain water the same piece lies for weeks and you see nothing.
+Drop a piece of shell from a boiled egg into a wide open glass of vinegar. Wear safety glasses, because the bubbles throw drops, and follow the safety box of @lab:sto-shell. The glass is never closed, because a gas comes out. In a minute the shell is covered with bubbles, and it gets thinner while you wait. A shell is nearly all limestone: about 95 parts in 100 are calcite, and the rest is mostly protein and water [@athanasiadou2018]. In plain water the same piece lies for weeks and you see nothing.
 
 Vinegar has no calcium in it and no carbonate. The solubility product of calcite is the same in it as in water. So the acid did not change the law. What did it do?
 
@@ -10,7 +10,7 @@ Vinegar has no calcium in it and no carbonate. The solubility product of calcite
 
 Follow a carbonate ion that has left the shell a moment ago. In water it swims about and sooner or later comes back to the stone. In vinegar it meets an oxonium ion first. Carbonate is a base, and Chapter 8 has told you what a base does with a proton: it takes it. Now it is hydrogencarbonate, $\ce{HCO3-}$. It takes a second proton and falls apart into carbon dioxide and water. The gas leaves the glass.
 
-That carbonate ion never comes back. The calcium ion that left with it stands at the stone and waits for a partner, and there is none. Look at the product: the calcium is there, and the carbonate is nearly gone. $\Omega$ is far below 1, so the stone sends out more. The acid takes these too. @fig:sto-carbonate-taken shows the leak.
+That carbonate ion never comes back. The calcium ion that left with it stands at the stone and waits for a partner, and there is none. Look at the product: the calcium is there, and the carbonate is nearly gone. $\Omega$ is far below 1. The stone sends out as many ions as before, but fewer come back. So it goes on dissolving, and the acid takes the new carbonate too. @fig:sto-carbonate-taken shows the leak.
 
 ::: figure fig:sto-carbonate-taken {fig=p2-10-carbonate-taken-away width=1}
 A stone in water that holds acid. A carbonate ion leaves the crystal, takes a proton, and then a second one. What is left is a molecule of carbon dioxide, and it goes away as gas. The calcium ions stay in the water.
@@ -52,7 +52,7 @@ You get $\alpha$ from the two steps of Chapter 8. By @eq:pro-share, each form is
 
 We stop at 6. Below that the water would have to hold so much carbon dioxide that it comes out in bubbles, and then there is no end: the stone dissolves until it is gone or the acid is.
 
-Not each stone cares. @fig:sto-against-ph has three of them. Magnesium hydroxide gives $\ce{OH-}$, the strongest base that lasts in water, and its curve is the steepest. The carbonate comes next. Silver chloride does not notice the acid at all. Why not? Chloride is the base of a strong acid. It does not take a proton, so there is no leak.
+Not every stone cares. @fig:sto-against-ph has three of them. Magnesium hydroxide gives $\ce{OH-}$, the strongest base that lasts in water, and its curve is the steepest. The carbonate comes next. Silver chloride does not notice the acid at all. Why not? Chloride is the base of a strong acid. It does not take a proton, so there is no leak.
 
 ::: figure fig:sto-against-ph {fig=p2-10-solubility-against-ph width=1}
 Three solids in water with a fixed pH. Computed at 25 °C for ions that ignore each other, with the constants of the U.S. Geological Survey [@ball1991].
