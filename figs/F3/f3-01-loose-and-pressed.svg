@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.51pt" height="103.32pt" viewBox="0 0 302.51 103.32">
 <!-- figure f3-01-loose-and-pressed from figs/F3/f3-01-loose-and-pressed.py, function loose_and_pressed; fig:val-loose-and-pressed -->
-<metadata id="m3-figure">{"name": "f3-01-loose-and-pressed", "source": "figs/F3/f3-01-loose-and-pressed.py", "function": "loose_and_pressed", "labels": ["fig:val-loose-and-pressed"], "sha256": "f8570851998871cf44fcd7c09671e842be7c36e2afc014b0438df5f7438c0638", "kind": "drawing", "alt": "Two stacks of twelve sheets seen from the edge. The left one is loose: its sheets are a little wavy, with air between them. The right one is pressed from above and below and is clearly thinner, with the same number of sheets."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-loose-and-pressed", "source": "figs/F3/f3-01-loose-and-pressed.py", "function": "loose_and_pressed", "labels": ["fig:val-loose-and-pressed"], "sha256": "0f6edf66f7cfffdc78595def9a640b34acf47106dca835de00bbe14d4fe0e3c2", "kind": "drawing", "alt": "Two stacks of twelve sheets seen from the edge. The left one is loose: its sheets are a little wavy, with air between them. The right one is pressed from above and below and is clearly thinner, with the same number of sheets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

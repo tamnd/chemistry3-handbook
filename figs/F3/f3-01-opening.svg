@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="133.77pt" viewBox="0 0 377.86 133.77">
 <!-- figure f3-01-opening from figs/F3/f3-01-opening.py, function opening; fig:val-opening -->
-<metadata id="m3-figure">{"name": "f3-01-opening", "source": "figs/F3/f3-01-opening.py", "function": "opening", "labels": ["fig:val-opening"], "sha256": "66cbfe4cd6bdfbd9b1dd7f74accd8c557ce05b8960bf698c397a1e0eac7e4dfb", "kind": "apparatus", "alt": "The edge of a stack of paper, standing, with a ruler along it. The marks of the ruler are numbered from 0 to 15 millimetres. The stack begins at 0 and ends between 12 and 13, a little before the middle. An arrow points to the end and says 12.4."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-opening", "source": "figs/F3/f3-01-opening.py", "function": "opening", "labels": ["fig:val-opening"], "sha256": "5fc6b09bda1b79ace6e41561df53c8095617e2737bbbb374fc8412d28d120d21", "kind": "apparatus", "alt": "The edge of a stack of paper, standing, with a ruler along it. The marks of the ruler are numbered from 0 to 15 millimetres. The stack begins at 0 and ends between 12 and 13, a little before the middle. An arrow points to the end and says 12.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

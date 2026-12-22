@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="168.92pt" viewBox="0 0 377.96 168.92">
 <!-- figure f3-01-question-ladder from figs/F3/f3-01-question-ladder.py, function question_ladder; fig:val-question-ladder -->
-<metadata id="m3-figure">{"name": "f3-01-question-ladder", "source": "figs/F3/f3-01-question-ladder.py", "function": "question_ladder", "labels": ["fig:val-question-ladder"], "sha256": "23ed2962a4e704b692d807203584fbffee1417b7b17678b4525e81221a4b8d39", "kind": "drawing", "alt": "Four boxes, each a step further to the right and longer than the one above. How healthy is an orange: no quantity. How much vitamin C is in an orange: in which one, and in which part of it. How much vitamin C is in the juice of this orange: in all of it, or in each millilitre. Which mass of vitamin C is in 100 millilitres of its juice, an hour after pressing: ready to be measured."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-question-ladder", "source": "figs/F3/f3-01-question-ladder.py", "function": "question_ladder", "labels": ["fig:val-question-ladder"], "sha256": "1f9d76e10c7e60ec7682ed537aa6dd4833fc378ad792a542a4380c1f6b7e0598", "kind": "drawing", "alt": "Four boxes, each a step further to the right and longer than the one above. How healthy is an orange: no quantity. How much vitamin C is in an orange: in which one, and in which part of it. How much vitamin C is in the juice of this orange: in all of it, or in each millilitre. Which mass of vitamin C is in 100 millilitres of its juice, an hour after pressing: ready to be measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

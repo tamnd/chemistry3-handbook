@@ -40,4 +40,15 @@ assert [f"{VOLUME[t]:.2f}" for t in (10, 20, 30)] == ["100.03", "100.18", "100.4
 assert [f"{WATER[t]:.2f}" for t in (10, 20, 30)] == ["999.70", "998.21", "995.65"]
 assert (f"{WATER[18]:.2f}", f"{WATER[25]:.2f}") == ("998.60", "997.05")
 
-__all__ = ["CLASS", "LATER", "MEAN", "READ", "SHEETS", "SHEET_MM", "SPREAD", "STACKS", "VOLUME", "WATER", "math", "tint"]
+COIN = 7.52                                              # g, a new coin of one euro, the mean of 2000 (Shkedy 2006)
+U_STEP = 1 / math.sqrt(12)                               # the standard uncertainty of a step of 1
+assert f"{U_STEP:.2f}" == "0.29" and round(COIN) == 8 and f"{8 - COIN:.2f}" == "0.48"
+
+
+def display(c, x, y, words, w=1.7, h=0.8, colour=READ, size="small"):
+    """A display with its number; (x, y) is the middle."""
+    c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.12, color=colour, width=0.9, fill=tint(colour, 0.82))
+    c.label((x, y), words, pos="center", math=False, size=size)
+
+
+__all__ = ["CLASS", "COIN", "U_STEP", "display", "LATER", "MEAN", "READ", "SHEETS", "SHEET_MM", "SPREAD", "STACKS", "VOLUME", "WATER", "math", "tint"]

@@ -1,0 +1,37 @@
+# F3, chapter 1. The result 0.0770 with the uncertainty 0.0006 mm under a lens that gets stronger. The still picture is
+# figs/F3/f3-01-result-as-a-band.py.
+inputs:
+  - key: lens
+    label: {en: "Strength of the lens", vi: "Độ mạnh của kính lúp"}
+    min: 1
+    max: 40
+    step: 1
+    start: 1
+readout:
+  - key: width
+    label: {en: "Length of line that you see", vi: "Đoạn thẳng nhìn thấy"}
+    unit: "mm"
+    digits: 4
+  - key: share
+    label: {en: "Share of it that the band covers", vi: "Phần đoạn thẳng mà dải che phủ"}
+    unit: "%"
+    digits: 0
+say:
+  point:
+    en: "From here the result looks like a point."
+    vi: "Nhìn từ đây, kết quả trông như một điểm."
+  narrow:
+    en: "The point has a width."
+    vi: "Điểm ấy có bề rộng."
+  band:
+    en: "The result is a band. More digits after 0.0770 would only divide the band."
+    vi: "Kết quả là một dải. Viết thêm chữ số sau 0.0770 chỉ là chia nhỏ cái dải đó."
+# By hand: the line is 0.1 mm / lens long, and the band 0.0012 mm wide. With the lens 1 this is 1.2 percent, with 40 it is 48 percent of
+# 0.0025 mm, and with 10 it is 12 percent of 0.01 mm.
+checks:
+  - in: {lens: 1}
+    out: {width: 0.1, share: 1.2, say: point}
+  - in: {lens: 10}
+    out: {width: 0.01, share: 12, say: narrow}
+  - in: {lens: 40}
+    out: {width: 0.0025, share: 48, say: band}

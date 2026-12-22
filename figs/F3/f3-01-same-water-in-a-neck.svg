@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.06pt" height="127.41pt" viewBox="0 0 301.06 127.41">
 <!-- figure f3-01-same-water-in-a-neck from figs/F3/f3-01-same-water-in-a-neck.py, function same_water_in_a_neck; fig:val-same-water-in-a-neck -->
-<metadata id="m3-figure">{"name": "f3-01-same-water-in-a-neck", "source": "figs/F3/f3-01-same-water-in-a-neck.py", "function": "same_water_in_a_neck", "labels": ["fig:val-same-water-in-a-neck"], "sha256": "1c7efc96c670995ff36c106896ac304d3ce66c2e7b3af5fe3d577abbb2aecaab", "kind": "apparatus", "alt": "Three necks of flasks with the same mark for 100 millilitres. At 10 degrees Celsius the water stands just over the mark, at 20 degrees 2.3 millimetres over it, and at 30 degrees 5.6 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-same-water-in-a-neck", "source": "figs/F3/f3-01-same-water-in-a-neck.py", "function": "same_water_in_a_neck", "labels": ["fig:val-same-water-in-a-neck"], "sha256": "b7f5a4e1394c66b07a119e2882b97f330eece725b1c1794d2fea67be8930a8b8", "kind": "apparatus", "alt": "Three necks of flasks with the same mark for 100 millilitres. At 10 degrees Celsius the water stands just over the mark, at 20 degrees 2.3 millimetres over it, and at 30 degrees 5.6 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
