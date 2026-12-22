@@ -78,21 +78,21 @@
     en: integral
   forms:
     en: [integrals]
-  home: F1/05-areas
+  home: F1/05-areas/01-strips
   prerequisites: [derivative]
 - id: peak-area
   term:
     en: peak area
   forms:
     en: [peak areas]
-  home: F1/05-areas
+  home: F1/05-areas/04-area-from-data
   prerequisites: [integral]
 - id: mean-life
   term:
     en: mean life
   forms:
     en: [mean lives]
-  home: F1/05-areas
+  home: F1/05-areas/05-endless-ranges-and-means
   prerequisites: [integral, half-life]
 - id: partial-derivative
   term:
