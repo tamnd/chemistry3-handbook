@@ -837,7 +837,7 @@
   term:
     en: reproducibility
     vi: độ tái lập
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/03-two-numbers-for-a-method
   prerequisites: [repeatability]
 - id: interlaboratory-trial
   term:
@@ -845,7 +845,7 @@
     vi: thí nghiệm liên phòng
   forms:
     en: [interlaboratory trials]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/01-one-tablet-many-answers
   prerequisites: [reproducibility]
 - id: reference-material
   term:
@@ -853,14 +853,14 @@
     vi: mẫu chuẩn
   forms:
     en: [reference materials]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/06-a-sample-that-knows-itself
   prerequisites: [bias]
 - id: weighted-mean
   term:
     en: weighted mean
   forms:
     en: [weighted means]
-  home: F3/11-many-laboratories
+  home: F3/11-many-laboratories/05-one-value-from-many
   prerequisites: [standard-uncertainty]
 - id: standard-atomic-weight
   term:
