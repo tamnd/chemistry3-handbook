@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.06pt" height="148.07pt" viewBox="0 0 378.06 148.07">
 <!-- figure p1-09-broken-bond-pays-not from figs/P1/p1-09-broken-bond-pays-not.py, function broken_bond; fig:bon-broken-bond-pays-not -->
-<metadata id="m3-figure">{"name": "p1-09-broken-bond-pays-not", "source": "figs/P1/p1-09-broken-bond-pays-not.py", "function": "broken_bond", "labels": ["fig:bon-broken-bond-pays-not"], "sha256": "e30b06a7f3c47a49b2e9a1f7f6db86402011752e60bc9e7e0decdbbe08344fc5", "kind": "energy-profile", "alt": "Two ladders of energy for one mole of hydrogen molecules. Left, with a cross: the two moles of atoms lie 436 kJ below the molecules, so the break gives energy. Right: the atoms lie 436 kJ above the molecules, so the break costs energy."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-broken-bond-pays-not", "source": "figs/P1/p1-09-broken-bond-pays-not.py", "function": "broken_bond", "labels": ["fig:bon-broken-bond-pays-not"], "sha256": "7ad14bcde2170ff18624ee96c02995efba04803eab5b202e51a9ea18d7272e9b", "kind": "energy-profile", "alt": "Two ladders of energy for one mole of hydrogen molecules. Left, with a cross: the two moles of atoms lie 436 kJ below the molecules, so the break gives energy. Right: the atoms lie 436 kJ above the molecules, so the break costs energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

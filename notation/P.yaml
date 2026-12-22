@@ -354,6 +354,12 @@ symbols:
     concept: ""
     volume: P1/11-why-is-water-bent
     local: false
+  - latex: \mathcal{M}
+    macro: ""
+    meaning: sum of the pulls and pushes on one ion, with one pair of neighbours as the unit (Madelung constant)
+    concept: ""
+    volume: P1/09-give-share-or-pool
+    local: true
   - latex: \alpha
     macro: ""
     meaning: energy of one atomic level

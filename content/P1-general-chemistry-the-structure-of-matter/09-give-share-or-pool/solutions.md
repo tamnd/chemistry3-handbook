@@ -19,3 +19,11 @@ title: Answers
 4. The other atoms of the molecule are different, and they pull on the electrons of the C-H bond too. After the break, the rest also settles in its own way.
 5. In the second one, when the new bonds form.
 :::
+
+::: answer chk:give
+1. Half of the value at 100 pm: $-694.7$ kJ/mol.
+2. The electron moved once, and that step cost energy. What holds the crystal is the pull between the charges, and it acts from each ion to all the others.
+3. Four times, because $2 \times 2 = 4$. The real distance in MgO is shorter, so the factor is a little more than four.
+4. Six in the middle, five on a face (one side is empty) and three at a corner.
+5. The ions are there all the time. In the solid they cannot leave their places, and in the melt they can. The X-ray pictures of the solid and its brittle breaks fit ions, and so does the size of the lattice energy.
+:::

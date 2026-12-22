@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.66pt" height="67.66pt" viewBox="0 0 364.66 67.66">
 <!-- figure p1-09-stick-in-the-mud from figs/P1/p1-09-stick-in-the-mud.py, function stick; fig:bon-stick-in-the-mud -->
-<metadata id="m3-figure">{"name": "p1-09-stick-in-the-mud", "source": "figs/P1/p1-09-stick-in-the-mud.py", "function": "stick", "labels": ["fig:bon-stick-in-the-mud"], "sha256": "3a597d3928ff272bccd6432c6c18b4b6bcb1ebb1136e98350929d9f154293c2d", "kind": "drawing", "alt": "Left, two hands pull two bar magnets apart, with arrows outward: you put energy in. Right, the same two magnets have come together with a click, with small lines around the place where they meet: energy comes out."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-stick-in-the-mud", "source": "figs/P1/p1-09-stick-in-the-mud.py", "function": "stick", "labels": ["fig:bon-stick-in-the-mud"], "sha256": "8bbcf93ac05d16888d4a5e7ea8b328be218f336ec4e1dbced1cc28d2e2925e51", "kind": "drawing", "alt": "Left, two hands pull two bar magnets apart, with arrows outward: you put energy in. Right, the same two magnets have come together with a click, with small lines around the place where they meet: energy comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

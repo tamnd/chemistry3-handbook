@@ -1,0 +1,67 @@
+# P1, chapter 9. One ion of the salt crystal in the middle of a block of 27 ions. The reader turns the block and lights the
+# neighbours, shell by shell. The nearest distance is half the cell edge of NBS Circular 539, volume II, 5.6402 angstroms.
+# The still picture is figs/P1/p1-09-count-six-neighbours.py.
+uses: space
+inputs:
+  - key: ion
+    label: {en: "In the middle: 0 Na⁺, 1 Cl⁻", vi: "Ở giữa: 0 Na⁺, 1 Cl⁻"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: shell
+    label: {en: "Light the neighbours: 0 none, 1 nearest, 2 next, 3 third", vi: "Làm sáng: 0 không, 1 gần nhất, 2 kế tiếp, 3 thứ ba"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 16
+readout:
+  - key: n
+    label: {en: "Ions that shine", vi: "Số ion đang sáng"}
+    unit: ""
+    digits: 0
+  - key: r
+    label: {en: "Their distance from the middle", vi: "Khoảng cách tới ion ở giữa"}
+    unit: "pm"
+    digits: 0
+  - key: sum
+    label: {en: "Energy paid so far, one pair = 1", vi: "Năng lượng nhận được tới đây, một cặp = 1"}
+    unit: ""
+    digits: 2
+say:
+  none:
+    en: "One ion in the middle of its crystal. Which of the ions around it is its partner? Light the nearest ones."
+    vi: "Một ion ở giữa tinh thể. Ion nào quanh nó là bạn cặp của nó? Hãy làm sáng các ion gần nhất."
+  six:
+    en: "Six ions of the other sign, all at {r} pm. Turn the block: no one of them is nearer than the rest."
+    vi: "Sáu ion trái dấu, tất cả cách {r} pm. Hãy xoay khối: không ion nào gần hơn các ion khác."
+  twelve:
+    en: "Twelve ions of the same sign at {r} pm. They push, and they cost more energy than the six nearest ones pay."
+    vi: "Mười hai ion cùng dấu ở {r} pm. Chúng đẩy, và tốn nhiều năng lượng hơn phần mà sáu ion gần nhất trả lại."
+  eight:
+    en: "Eight ions of the other sign at {r} pm. The sum jumps up again. The block goes on far beyond this picture."
+    vi: "Tám ion trái dấu ở {r} pm. Tổng lại tăng vọt. Tinh thể còn kéo dài rất xa ngoài hình này."
+# From a second program (numpy over the 27 places). By hand: 6, then 6 - 12/1.41421 = -2.485, then + 8/1.73205 = 2.134.
+checks:
+  - in: {ion: 0, shell: 0}
+    out: {n: 0, r: 0.0, sum: 0.0, say: none}
+  - in: {ion: 0, shell: 1}
+    out: {n: 6, r: 282.01, sum: 6.0, say: six}
+  - in: {ion: 0, shell: 2}
+    out: {n: 12, r: 398.82236672483657, sum: -2.4852813742385695, say: twelve}
+  - in: {ion: 0, shell: 3}
+    out: {n: 8, r: 488.455648242499, sum: 2.1335207792784368, say: eight}
+  - in: {ion: 1, shell: 2}
+    out: {n: 12, r: 398.82236672483657, sum: -2.4852813742385695, say: twelve}

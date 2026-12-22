@@ -23,15 +23,15 @@ Do it in two steps, on paper. First take each molecule apart into single atoms. 
 A gas flame in three views. In the kitchen you see only the heat that is left at the end. The atoms in the middle row stand for the first step of the account, and not for a moment that you could photograph in a flame.
 :::
 
-The first step costs. The four bonds of methane need 1663.5 kJ and the bonds in two moles of $\ce{O2}$ need 996.7 kJ. Together this is 2660.2 kJ, and so far nobody got warm.
+The first step costs. The four bonds of methane need 1663.4 kJ and the bonds in two moles of $\ce{O2}$ need 996.7 kJ. Together this is 2660.1 kJ, and so far nobody got warm.
 
-The second step pays. When $\ce{CO2}$ forms from its atoms, 1608.6 kJ come out, and the two moles of water give 1854.0 kJ. Together this is 3462.6 kJ. @fig:bon-flame-ledger has both steps to scale.
+The second step pays. When $\ce{CO2}$ forms from its atoms, 1608.5 kJ come out, and the two moles of water give 1853.9 kJ. Together this is 3462.4 kJ. @fig:bon-flame-ledger has both steps to scale.
 
 ::: figure fig:bon-flame-ledger {fig=p1-09-flame-ledger width=1}
-The account of one mole of methane in a flame. Up on the left: what the old bonds cost. Down on the right: what the new bonds pay. The small step that is left over at the end heats the pot. From the heats of formation in [@cox1989] and, for methane, [@wagman1968].
+The account of one mole of methane in a flame. Up on the left: what the old bonds cost. Down on the right: what the new bonds pay. The small step that is left over at the end heats the pot. From the heats of formation in [@wagman1968]. The newer key values for the atoms [@cox1989] change the two large sums by less than 0.2 kJ and leave the heat as it is.
 :::
 
-The difference is $3462.6 - 2660.2 = 802.4$ kJ for each mole of methane. This is the heat of the flame. It is the small rest of two large numbers, and it is there because the bonds in $\ce{CO2}$ and $\ce{H2O}$ are stronger than the bonds in $\ce{CH4}$ and $\ce{O2}$.
+The difference is $3462.4 - 2660.1 = 802.3$ kJ for each mole of methane. This is the heat of the flame. It is the small rest of two large numbers, and it is there because the bonds in $\ce{CO2}$ and $\ce{H2O}$ are stronger than the bonds in $\ce{CH4}$ and $\ce{O2}$.
 
 ::: model mod:bon-ledger (The account of the bonds)
 Breaking a bond always costs energy. Making a bond always pays. A reaction between gases gives heat when the new bonds pay more than the old bonds cost:
@@ -66,31 +66,31 @@ One question may still trouble you. If a flame gives so much heat, why does the 
 
 ## What does a bond cost in general? {#sec:bon-mean-energies}
 
-The four bonds of methane cost 1663.5 kJ/mol together. You may divide by four, and say that one C-H bond costs 416 kJ/mol. This is a [mean bond energy]{.idx}. It is not what the first bond costs, because $\ce{CH3}$ is not three quarters of a $\ce{CH4}$. After each break the rest of the molecule settles anew.
+The four bonds of methane cost 1663.4 kJ/mol together. You may divide by four, and say that one C-H bond costs 416 kJ/mol. This is a [mean bond energy]{.idx}. It is not what the first bond costs, because $\ce{CH3}$ is not three quarters of a $\ce{CH4}$. After each break the rest of the molecule settles anew.
 
 The mean is still useful, because a C-H bond costs nearly the same in each molecule that has one. The table below has some of these numbers.
 
 | Bond | Taken from | Mean bond energy (kJ/mol) |
 | --- | --- | --- |
 | O-H | water | 463.5 |
-| C-H | methane | 415.9 |
+| C-H | methane | 415.8 |
 | N-H | ammonia | 390.9 |
 | C-C | ethane, less six C-H | 330.8 |
 | C-O | methanol, less three C-H and one O-H | 327.4 |
 | C=O | carbon dioxide | 804.3 |
 
-Table: Mean bond energies in gases at 25 °C, computed from the heats of formation in [@cox1989] and [@wagman1968].
+Table: Mean bond energies in gases at 25 °C, computed from the heats of formation in [@wagman1968].
 
 How good is a price list of this kind? Test it on a molecule that is not in it. Ethanol, the alcohol of a spirit burner, is $\ce{CH3CH2OH}$. It has one C-C bond, five C-H, one C-O and one O-H.
 
 ::: example ex:bon-ethanol (The price list against the measured value)
 The list gives for all the bonds of one mole of ethanol gas
-$$ \qty{330.8}{kJ/mol} + 5 \times \qty{415.9}{kJ/mol} + \qty{327.4}{kJ/mol} + \qty{463.5}{kJ/mol} = \qty{3201.2}{kJ/mol}. $$
-From its measured heat of formation it is 3225.6 kJ/mol. The list is wrong by less than one percent.
+$$ \qty{330.8}{kJ/mol} + 5 \times \qty{415.8}{kJ/mol} + \qty{327.4}{kJ/mol} + \qty{463.5}{kJ/mol} = \qty{3200.7}{kJ/mol}. $$
+From its measured heat of formation it is 3225.5 kJ/mol. The list is wrong by less than one percent.
 
-This looks like a triumph. Now use both numbers for the flame, $\ce{C2H5OH(g) + 3 O2(g) -> 2 CO2(g) + 3 H2O(g)}$. The new bonds pay 5998.1 kJ/mol, and the oxygen costs 1495.1 kJ/mol. With the list, the heat is
-$$ \qty{5998.1}{kJ/mol} - \qty{1495.1}{kJ/mol} - \qty{3201.2}{kJ/mol} = \qty{1301.8}{kJ/mol}. $$
-With the measured value it is 1277.4 kJ/mol. The same error of 24 kJ/mol is now two percent, because the heat is a small rest of large numbers.
+This looks like a triumph. Now use both numbers for the flame, $\ce{C2H5OH(g) + 3 O2(g) -> 2 CO2(g) + 3 H2O(g)}$. The new bonds pay 5997.9 kJ/mol, and the oxygen costs 1495.0 kJ/mol. With the list, the heat is
+$$ \qty{5997.9}{kJ/mol} - \qty{1495.0}{kJ/mol} - \qty{3200.7}{kJ/mol} = \qty{1302.2}{kJ/mol}. $$
+With the measured value it is 1277.4 kJ/mol. The same error of 25 kJ/mol is now two percent, because the heat is a small rest of large numbers.
 :::
 
 So the price list is good for a first estimate, and it tells you at once if a reaction gives much heat, little heat or none. When you need the heat to one percent, take measured heats of formation. They come in Chapter 3 of P2.

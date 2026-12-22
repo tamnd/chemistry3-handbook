@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.87pt" height="188.03pt" viewBox="0 0 375.87 188.03">
 <!-- figure p1-09-where-the-cloud-goes from figs/P1/p1-09-where-the-cloud-goes.py, function where_the_cloud_goes; fig:bon-where-the-cloud-goes -->
-<metadata id="m3-figure">{"name": "p1-09-where-the-cloud-goes", "source": "figs/P1/p1-09-where-the-cloud-goes.py", "function": "where_the_cloud_goes", "labels": ["fig:bon-where-the-cloud-goes"], "sha256": "367f934bcf120f06af1a16578c6b1e6f9c3f3fd273ae97a2bc633dc7ee36ed41", "kind": "orbital", "alt": "Left, a cut through the two nuclei of a hydrogen molecule. Solid lines around the middle show where the molecule has more electron than two single atoms, and dashed lines behind the two nuclei show where it has less. Right, the change along the line through the nuclei: it is above zero from one nucleus to the other, about 750 electrons in a cubic nanometre, and below zero behind them."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-where-the-cloud-goes", "source": "figs/P1/p1-09-where-the-cloud-goes.py", "function": "where_the_cloud_goes", "labels": ["fig:bon-where-the-cloud-goes"], "sha256": "23b4b7333d5af082565c828a831cd97806ffef0bdfdda3f8db4942e36c45b5c3", "kind": "orbital", "alt": "Left, a cut through the two nuclei of a hydrogen molecule. Solid lines around the middle show where the molecule has more electron than two single atoms, and dashed lines behind the two nuclei show where it has less. Right, the change along the line through the nuclei: it is above zero from one nucleus to the other, about 750 electrons in a cubic nanometre, and below zero behind them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
