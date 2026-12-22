@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="217.51pt" viewBox="0 0 300.94 217.51">
 <!-- figure p2-04-entropy-adds from figs/P2/p2-04-entropy-adds.py, function entropy_adds; fig:why-entropy-adds -->
-<metadata id="m3-figure">{"name": "p2-04-entropy-adds", "source": "figs/P2/p2-04-entropy-adds.py", "function": "entropy_adds", "labels": ["fig:why-entropy-adds"], "sha256": "9295c08849785d65761ac43d6de86bdf4649960b5588c041cfbfbc0ff0b2f7f4", "kind": "graph", "alt": "Three curves against the packets in solid A, from 0 to 50. The entropy of A rises, steeply at first and then less and less. The entropy of B falls, slowly at first and then steeply. Their sum is a hill with its top at 25. Short lines show the slopes at 40, flat for A and steep for B, and at 25, where they are the same."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-entropy-adds", "source": "figs/P2/p2-04-entropy-adds.py", "function": "entropy_adds", "labels": ["fig:why-entropy-adds"], "sha256": "11659b3862cef6f2260594059e183b5d9f61fb6cb48e07352fac5e8ebe105a2d", "kind": "graph", "alt": "Three curves against the packets in solid A, from 0 to 50. The entropy of A rises, steeply at first and then less and less. The entropy of B falls, slowly at first and then steeply. Their sum is a hill with its top at 25. Short lines show the slopes at 40, flat for A and steep for B, and at 25, where they are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

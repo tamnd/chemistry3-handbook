@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure p2-04-three-views-melting from figs/P2/p2-04-three-views-melting.py, function three_views_melting; fig:why-three-views-melting -->
-<metadata id="m3-figure">{"name": "p2-04-three-views-melting", "source": "figs/P2/p2-04-three-views-melting.py", "function": "three_views_melting", "labels": ["fig:why-three-views-melting"], "sha256": "19cc5cb9a1b5e7b0e6202cd7b69083d3a77ab32ea4631433b482aa6a604ad662", "kind": "three-views", "alt": "Three views of melting. What you see: an ice cube above, a puddle below. What the particles do: 14 water molecules in a net of hexagons above, the same 14 molecules close together with no order below. What the symbols say: H2O solid goes to H2O liquid, and the energy goes up by 6.0 kilojoules for each mole."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-three-views-melting", "source": "figs/P2/p2-04-three-views-melting.py", "function": "three_views_melting", "labels": ["fig:why-three-views-melting"], "sha256": "ff32118f0fdf9104b70cc103c29b6aceaabc6c3f62b61a65116a095da3a88005", "kind": "three-views", "alt": "Three views of melting. What you see: an ice cube above, a puddle below. What the particles do: 14 water molecules in a net of hexagons above, the same 14 molecules close together with no order below. What the symbols say: H2O solid goes to H2O liquid, and the energy goes up by 6.0 kilojoules for each mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

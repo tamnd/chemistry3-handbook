@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="183.93pt" viewBox="0 0 376.1 183.93">
 <!-- figure p2-04-entropy-of-surroundings from figs/P2/p2-04-entropy-of-surroundings.py, function surroundings; fig:why-entropy-of-surroundings -->
-<metadata id="m3-figure">{"name": "p2-04-entropy-of-surroundings", "source": "figs/P2/p2-04-entropy-of-surroundings.py", "function": "surroundings", "labels": ["fig:why-entropy-of-surroundings"], "sha256": "f336ba292d3f791da29d5ff917b2572fe29a2b3b7a79e7a214d96d76e3b8c414", "kind": "graph", "alt": "Two rectangles with the same area of 6007 joules, with the temperature as height and the entropy as width. In the freezer at 263 kelvin the width is 22.83 joules per kelvin, more than the dashed line at 21.99. In the room at 298 kelvin it is 20.15, less than the line."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-entropy-of-surroundings", "source": "figs/P2/p2-04-entropy-of-surroundings.py", "function": "surroundings", "labels": ["fig:why-entropy-of-surroundings"], "sha256": "c427a829063cbaa02ec7e4b8e710afbd04ac806f7950bd57a902f190360f1584", "kind": "graph", "alt": "Two rectangles with the same area of 6007 joules, with the temperature as height and the entropy as width. In the freezer at 263 kelvin the width is 22.83 joules per kelvin, more than the dashed line at 21.99. In the room at 298 kelvin it is 20.15, less than the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p2-04-standard-entropies from figs/P2/p2-04-standard-entropies.py, function standard_entropies; fig:why-standard-entropies -->
-<metadata id="m3-figure">{"name": "p2-04-standard-entropies", "source": "figs/P2/p2-04-standard-entropies.py", "function": "standard_entropies", "labels": ["fig:why-standard-entropies"], "sha256": "ad0a1970eaed48c19c148208505f7610ab096b66bcb07351ab93fdf6327d8a49", "kind": "graph", "alt": "Bars of the standard entropy at 25 degrees in joules per mole and kelvin. Solids: diamond 2.4, graphite 5.7, iron 27, calcium oxide 40, sodium chloride 72, calcium carbonate 93. Liquids: water 70, ethanol 161. Gases: hydrogen 131, water vapour 189, nitrogen 192, carbon dioxide 214, nitrogen dioxide 240, dinitrogen tetroxide 304."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-standard-entropies", "source": "figs/P2/p2-04-standard-entropies.py", "function": "standard_entropies", "labels": ["fig:why-standard-entropies"], "sha256": "5b1105ed914db865cc07dbe6a95a8714af2dca2a57834991b81e800c6e73c6b7", "kind": "graph", "alt": "Bars of the standard entropy at 25 degrees in joules per mole and kelvin. Solids: diamond 2.4, graphite 5.7, iron 27, calcium oxide 40, sodium chloride 72, calcium carbonate 93. Liquids: water 70, ethanol 161. Gases: hydrogen 131, water vapour 189, nitrogen 192, carbon dioxide 214, nitrogen dioxide 240, dinitrogen tetroxide 304."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.68pt" height="165.9pt" viewBox="0 0 378.68 165.9">
 <!-- figure p2-04-ways-against-split from figs/P2/p2-04-ways-against-split.py, function ways_against_split; fig:why-ways-against-split -->
-<metadata id="m3-figure">{"name": "p2-04-ways-against-split", "source": "figs/P2/p2-04-ways-against-split.py", "function": "ways_against_split", "labels": ["fig:why-ways-against-split"], "sha256": "4022d7f2a387b14f992a41ab41c414d3391130509fbc1c59c7980487ed8ed7f0", "kind": "graph", "alt": "Three bar charts of the number of ways against the particles in the left half. With 4 particles the bars are 1, 4, 6, 4, 1. With 20 particles the bars form a hill around 10 with 184756 ways at the top. With 100 particles they form a narrow peak around 50 with 1.0 times 10 to the 29 ways at the top."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-ways-against-split", "source": "figs/P2/p2-04-ways-against-split.py", "function": "ways_against_split", "labels": ["fig:why-ways-against-split"], "sha256": "7327506d90835ad630060add0c9555218a4706ea88af2362cdfe997fa4f0c36a", "kind": "graph", "alt": "Three bar charts of the number of ways against the particles in the left half. With 4 particles the bars are 1, 4, 6, 4, 1. With 20 particles the bars form a hill around 10 with 184756 ways at the top. With 100 particles they form a narrow peak around 50 with 1.0 times 10 to the 29 ways at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
