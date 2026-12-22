@@ -10,7 +10,7 @@ You mix two clear liquids. Nothing happens for minutes, and then the glass turns
 
 Write your prediction before you start: with twice the iodine, the wait is ______ times as long, because ______.
 
-::: lab lab:fas-clock (The iodine clock) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 10 g, water, warm-water 500 mL, ice 200 g, syringe 4 pieces, gloves 2 pieces, safety-glasses 1 piece"}
+::: lab lab:fas-clock (The iodine clock) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 10 g, water, warm-water 500 mL, ice 200 g, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
 
 You make 14 small glasses, and you change one thing at a time. The parts are safety, what stands on the table, the three stocks, and the steps for one glass.
 
@@ -18,12 +18,12 @@ You make 14 small glasses, and you change one thing at a time. The parts are saf
 
 Do this first: an adult stays at the table from the first bottle to the last rinse. The pictograms are flame (GHS02), exclamation mark (GHS07) and environment (GHS09), all for the iodine tincture.
 
-- **Wear:** safety glasses and gloves the whole time, and an old shirt. A person with an allergy to iodine does not do this lab.
+- **Wear:** everybody at the table, the adult too, wears safety glasses and gloves the whole time, and an old shirt. A person with an allergy to iodine does not do this lab and does not sit at its table, and this holds for the adult too.
 - **Work:** on a tray near an open window. The tincture is about half alcohol, so no flame and no smoking in the room. Close its bottle after each use. All glasses stay open.
 - **Never mix.** The tincture and the peroxide never meet ammonia, bleach or any other cleaning product. Use peroxide of 3 percent and no stronger.
 - **Not for food.** Cups, spoons and syringes of this lab do not go back to the kitchen. Nobody drinks a mixture. Nobody eats the tablet.
 - **A spill:** pour vitamin C stock on it until the colour is gone, then wipe it with a wet cloth. The same liquid takes a stain off the skin.
-- **Throw away:** collect all glasses in one open jar. Add vitamin C stock until the liquid has no blue or brown. Pour it into the sink at once, with much water. It can turn blue again if it stands, because peroxide is left.
+- **Throw away:** pour the liquid of all glasses into one open jar. Add vitamin C stock until the liquid has no blue or brown. Pour it into the sink at once, with much water. It can turn blue again if it stands, because peroxide is left.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** call at once, and do not make the person throw up [@kasilo1991].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
@@ -40,7 +40,7 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 | Corn or potato starch | 2 level teaspoons (under 10 g) | the starch water |
 | Syringes with no needle | three of 5 mL, one of 10 mL | one for each liquid |
 | Warm water, at most 50 °C, and cold water with ice | half a litre of each, in a bowl | glasses 9 and 10 |
-| Safety glasses and gloves | one pair of each | you |
+| Safety glasses and gloves | one pair of each for each person | you and the adult |
 
 You also need small clear cups, two jars with lids, a tray, white paper, a thermometer and a phone with a stopwatch.
 
