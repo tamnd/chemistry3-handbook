@@ -70,7 +70,7 @@ Look at its last line. The white powder has the right name, and perhaps it is ev
 
 Suppose that you have found a place for everything. Is the plan good then? Not yet. The waste that is easiest to deal with is the waste that never comes into being.
 
-The environmental agency of the United States puts the ways to handle waste in an order. At the top stands to make less and to use things again. Then comes recycling, then burning for its energy, and treatment and disposal stand at the end [@epahierarchy2026]. It is the same idea as in the ladder of F2, Chapter 3: a measure at the top works for everybody, all the time, and one at the bottom needs care each day.
+The environmental agency of the United States puts the ways to handle ordinary waste in an order. At the top stands to make less and to use things again. Then comes recycling, then burning for its energy, and treatment and disposal stand at the end [@epahierarchy2026]. The list was written for waste that is not hazardous, but its top step is good for every kind. It is the same idea as in the ladder of F2, Chapter 3: a measure at the top works for everybody, all the time, and one at the bottom needs care each day.
 
 At the bench this gives four questions, and they are asked in this order. Can it be left out, or can there be less of it? Can it be used again? If not, in which bottle is it collected? And who treats what is in the bottle? The last one is the work of a company or of a trained person with an instruction. A leftover is never "made harmless" in a beaker by somebody who has only read about it.
 
@@ -92,7 +92,7 @@ The rule behind it is that of F2, Chapter 5: several small rinses clean better t
 Four ways to clean three flasks. The bars show the acetone that has to be collected. For brush and soap no share is given, because it depends on the dirt and on the arm.
 :::
 
-If a brush and soap do the work, the bar is gone. No bottle fills, no vapour rises, and nobody has to carry anything away. Soap and water go somewhere too. The first rinse of a vessel that held something hazardous is collected, whatever liquid it is [@mitprevention2026].
+If a brush and soap do the work, the bar is gone. No bottle fills with acetone, no vapour rises, and there is much less to carry away. Soap and water go somewhere too. The first rinse of a vessel that held something hazardous is collected, whatever liquid it is [@mitprevention2026].
 
 ::: pitfall pit:was-half-the-batch (Half of everything?)
 Would it not be simplest to make half as much? Often it is the best idea of all, and many laboratories have gone from grams to tenths of a gram for this reason. Half the batch halves the liquids and the by-product.
@@ -104,7 +104,7 @@ One more way to have less waste is to keep things apart. When somebody pours 10 
 
 ## The same line at home {#sec:was-at-home}
 
-Your own experiments in this volume are made of water, salt, sugar and the colour of the baker. Their waste line is short. The liquids go into the sink, and paper and sand go into the bin. Write it all the same. It takes ten seconds, and it makes a habit of the question.
+Your own experiments in this volume are mostly made of water, salt, sugar and the colour of the baker. Their waste line is short. The liquids go into the sink, and paper and sand go into the bin. Write it all the same. It takes ten seconds, and it makes a habit of the question.
 
 A home also has things that would not pass the question of @sec:was-nothing-happened: old paint, batteries, the rest of a drain cleaner. For these the rule of the place where you live counts, and many towns have a collection point or a day in the year on which they take them. Until then a product stays closed in its own container with its own label, away from children, and it never goes into a bottle for food or drink. What is left of it is never put together with another product [@epahhw2026]. The empty can counts as well. A little is still in it, and that little has not changed.
 

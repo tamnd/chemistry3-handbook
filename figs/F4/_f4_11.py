@@ -8,6 +8,7 @@ Prelog that the chapter teaches. A tie that needs a later rule (isotopes, or a d
 
 import functools
 import math
+import re
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -198,6 +199,20 @@ def order(names):
     return [where[x.index] for x in four]
 
 
+# the six molecules of the first problem: name, length of a bond in the drawing, numbers of the centres
+EIGHT = {"structures/propane-1-2-diol.yaml": ("propane-1,2-diol", 0.62, [2]), "structures/thymol.yaml": ("thymol", 0.62, []),
+         "structures/camphor.yaml": ("camphor", 0.66, [4, 7]), "structures/ascorbic-acid.yaml": ("ascorbic acid", 0.62, [2, 3]),
+         "structures/naproxen.yaml": ("naproxen", 0.62, [9]), "structures/aspartame.yaml": ("aspartame", 0.6, [5, 16])}
+
+
+def flat(mol):
+    """The molecule of the record on the same corners, without a wedge."""
+    out = mole.read(re.sub(r"\[C@+(H?)\]", "C", mol.smiles))
+    assert len(out.atoms) == len(mol.atoms) and out.formula == mol.formula
+    out.xy = mol.xy
+    return out
+
+
 # ------------------------------------------------------------------------------------------------ one centre with its ranks
 def badge(c, p, n, r=0.17, color=None):
     """The place of a group in the ranking: a disc with 1, 2, 3 or 4."""
@@ -265,6 +280,17 @@ def around(c, o, angles, clock, r, color=None, width=1.6, gap=14):
     color = color or (GOOD if clock else BAD)
     c.path(pts[:-5], color=color, width=width)
     c.arrow(tuple(pts[-9]), tuple(pts[-1]), color=color, width=width)
+
+
+def in_cross(smiles, chain, rows):
+    """The letters of a cross. chain has the numbers of the atoms from above to below, both ends too. rows has for each centre
+    the side ("left" or "right") on which its group stands; the hydrogen is on the other side."""
+    mol, out = mole.read(smiles), ""
+    for k, side in enumerate(rows, 1):
+        n, x = chain[k], -1 if side == "left" else 1
+        at = {chain[k - 1] - 1: (0, 1, -0.8), chain[k + 1] - 1: (0, -1, -0.8), None: (-x, 0, 0.8)}
+        out += turns([at.get(b.index, (x, 0, 0.8)) for b in ranked(mol, n)])
+    return out
 
 
 def higher(a, b):
@@ -368,5 +394,5 @@ def tournament(c, at, four, names, step=(1.35, 1.75, 1.75), row=0.78, heads=True
     return ys, xs, end
 
 
-__all__ = ["BAD", "GOOD", "GROUPS", "PLACE", "around", "badge", "branches", "card", "centre", "centres", "clockwise", "decided", "disc", "double", "drawn", "e_or_z",
-           "ends_of", "higher", "in_space", "letter", "lying", "note", "molecules", "of_groups", "order", "page", "ranked", "sets", "sides", "sphere", "tint", "tournament", "turns", "PT"]
+__all__ = ["BAD", "EIGHT", "GOOD", "GROUPS", "PLACE", "around", "badge", "branches", "card", "centre", "centres", "clockwise", "decided", "disc", "double", "drawn", "e_or_z",
+           "ends_of", "flat", "higher", "in_cross", "in_space", "letter", "lying", "note", "molecules", "of_groups", "order", "page", "ranked", "sets", "sides", "sphere", "tint", "tournament", "turns", "unit", "PT"]

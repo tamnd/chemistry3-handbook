@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.52pt" height="152.38pt" viewBox="0 0 365.52 152.38">
 <!-- figure f2-12-page-builder from figs/F2/f2-12-page-builder.py, function page_builder; fig:nbk-page-builder -->
-<metadata id="m3-figure">{"name": "f2-12-page-builder", "source": "figs/F2/f2-12-page-builder.py", "function": "page_builder", "labels": ["fig:nbk-page-builder"], "sha256": "59758265ab1d04a27df1c3095438485436d20838850fc916ec29ddd98d4999d4", "kind": "drawing", "alt": "Three pages with eight fields each. In the first only the date is filled in, and 8 questions are open. In the second also aim, plan, risk and what I did, and 4 are open. In the third all eight fields are filled in, and 1 is open: how long did you stir?"}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-page-builder", "source": "figs/F2/f2-12-page-builder.py", "function": "page_builder", "labels": ["fig:nbk-page-builder"], "sha256": "f31fe19d5148505c95a209a2573bba8368ab14b9759715eb301cc4098bc83f06", "kind": "drawing", "alt": "Three pages with eight fields each. In the first only the date is filled in, and 8 questions are open. In the second also aim, plan, risk and what I did, and 4 are open. In the third all eight fields are filled in, and 1 is open: how long did you stir?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

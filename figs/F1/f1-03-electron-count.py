@@ -36,4 +36,4 @@ def electron_count(c):
             c.segment((x, 2.6), (mid + 0.35 * (x - mid), 1.35), color="muted", width=0.8)
         c.rounded_rect(mid - 1.3, 0.1, mid + 1.3, 1.3, 0.2, color=PURPLE, fill=tint(PURPLE, 0.75), width=1.1)
         c.label((mid, 0.7), r"\mathrm{MnO_4^-}", pos="center")
-    c.view(-6.2, 14.2, -0.1, 5.9)
+    c.view(-6.2, 14.2, -0.1, 6.15)

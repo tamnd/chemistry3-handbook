@@ -1,7 +1,7 @@
 title: Waste and Storage
 budget: 36
 concepts: [hazardous-waste]
-figures: [f2-13-three-beakers-and-a-sink, f2-13-line-before-the-start, f2-13-each-step-has-an-end, f2-13-less-beats-sorted, f2-13-aspirin-waste-table]
+figures: [f2-13-three-beakers-and-a-sink, f2-13-line-before-the-start, f2-13-each-step-has-an-end, f2-13-less-beats-sorted, f2-13-aspirin-waste-table, f2-13-drop-in-ten-bowls, f2-13-dilute-is-not-gone, f2-13-three-views-dilution, f2-13-one-to-hundred-litres, f2-13-where-the-drain-goes, f2-13-may-it-go-down, f2-13-check-which-end]
 sims: []
 data: []
-sources: [clp2026, epahhw2026, epahierarchy2026, mitprevention2026, mitwaste2026]
+sources: [clp2026, epageneratorfaq2026, epahhw2026, epahierarchy2026, epaldr2026, epapretreatment2011, epaprimer2004, mitprevention2026, mitwaste2026, poisoncontrolvinegar2026]

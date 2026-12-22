@@ -11,7 +11,7 @@ LINES = ["16:10  sand 20.0 g, salt 10.0 g, clips 2.0 g, in the bowl", "16:18  cl
          "16:44  rinse, 10 mL   15 mL, then one more, 15 mL", "16:52  dish and filter on the shelf, open, to dry",
          "Thu 16:  sand and filter 21.0 g, salt and dish 12.6 g", "Fri 17:  21.0 g and 12.6 g, so I call it dry",
          "empty:  filter 1.2 g, dish 3.0 g, clips 2.0 g", "sand 19.8 g, salt 9.6 g, all 31.4 g of 32.0 g",
-         "I think the 0.6 g is salt in the wet sand, and", "some sand in the first filter. Next time: weigh both."]
+         "I think the 0.6 g is in the first filter and the", "first dish. Next time: weigh both."]
 NOTES = {0: ("the scale shows one digit", "after the point, so does she"), 2: ("how much, how warm, when",), 3: ("what she saw,", "not what it means"),
          5: ("the surprise has a place", "and a time"), 7: ("one line through it, and", "one can still read it"), 9: ("what the display showed,", "with the vessel"),
          13: ("what she thinks stands apart",)}

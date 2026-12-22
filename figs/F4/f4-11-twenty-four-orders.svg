@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure f4-11-twenty-four-orders from figs/F4/f4-11-twenty-four-orders.py, function orders; fig:han-orders -->
-<metadata id="m3-figure">{"name": "f4-11-twenty-four-orders", "source": "figs/F4/f4-11-twenty-four-orders.py", "function": "orders", "labels": ["fig:han-orders"], "sha256": "135847122a04a61a35ae51557c7b0fa477eed89a2ce0129a033c54adb2f4a95e", "kind": "graph", "alt": "24 small pictures in two fields of 12. Each has three numbers round a circle and one number in the middle, which is the group behind. The left field has the letter R and the right field the letter S."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-twenty-four-orders", "source": "figs/F4/f4-11-twenty-four-orders.py", "function": "orders", "labels": ["fig:han-orders"], "sha256": "904f1766d3f1b8f8fddc366343785a36032bfe1407343d891af08b44278574bb", "kind": "graph", "alt": "24 small pictures in two fields of 12. Each has three numbers round a circle and one number in the middle, which is the group behind. The left field has the letter R and the right field the letter S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

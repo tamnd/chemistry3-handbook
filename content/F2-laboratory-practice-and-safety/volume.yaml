@@ -12,6 +12,7 @@ phys3: []
 cas: [47]
 units: SI
 lean_lib: F2
+status: draft                    # not every chapter is complete; remove this line for the release
 chapters:
   - 01-what-could-go-wrong
   - 02-reading-the-label

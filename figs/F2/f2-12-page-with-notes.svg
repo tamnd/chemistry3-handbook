@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.87pt" height="242.75pt" viewBox="0 0 358.87 242.75">
 <!-- figure f2-12-page-with-notes from figs/F2/f2-12-page-with-notes.py, function page_with_notes; fig:nbk-page-with-notes -->
-<metadata id="m3-figure">{"name": "f2-12-page-with-notes", "source": "figs/F2/f2-12-page-with-notes.py", "function": "page_with_notes", "labels": ["fig:nbk-page-with-notes"], "sha256": "fa815e35883cc9a8b3bdd0b8ef3535a05b4625e61ad939078f3d6e4fd0a0ae13", "kind": "drawing", "alt": "A full page by hand, headed Tuesday 14 April 2026, page 23, with notes in the margin. 16:10  sand 20.0 g, salt 10.0 g, clips 2.0 g, in the bowl 16:18  clips out with a magnet, still dry 16:25  50 mL tap water, 40 °C, on the bowl, stirred 16:31  cloudy, sand below, no salt to be seen 16:34  through a coffee filter into a dish Not planned: fine sand in the dish! The filter has a fold that leaks. New filter, clean dish, 16:38 16:44  rinse, 10 mL is struck out, 15 mL, then one more, 15 mL 16:52  dish and filter on the shelf, open, to dry Thu 16:  sand and filter 21.0 g, salt and dish 12.6 g Fri 17:  21.0 g and 12.6 g, so I call it dry empty:  filter 1.2 g, dish 3.0 g, clips 2.0 g sand 19.8 g, salt 9.6 g, all 31.4 g of 32.0 g I think the 0.6 g is salt in the wet sand, and some sand in the first filter. Next time: weigh both. The notes say: the scale shows one digit after the point, so does she; how much, how warm, when; what she saw, not what it means; the surprise has a place and a time; one line through it, and one can still read it; what the display showed, with the vessel; what she thinks stands apart."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-page-with-notes", "source": "figs/F2/f2-12-page-with-notes.py", "function": "page_with_notes", "labels": ["fig:nbk-page-with-notes"], "sha256": "7cdc241b0699c76ab77e30cd6ace4fe22d35452c5c09554c13b4a8893fc839a7", "kind": "drawing", "alt": "A full page by hand, headed Tuesday 14 April 2026, page 23, with notes in the margin. 16:10  sand 20.0 g, salt 10.0 g, clips 2.0 g, in the bowl 16:18  clips out with a magnet, still dry 16:25  50 mL tap water, 40 °C, on the bowl, stirred 16:31  cloudy, sand below, no salt to be seen 16:34  through a coffee filter into a dish Not planned: fine sand in the dish! The filter has a fold that leaks. New filter, clean dish, 16:38 16:44  rinse, 10 mL is struck out, 15 mL, then one more, 15 mL 16:52  dish and filter on the shelf, open, to dry Thu 16:  sand and filter 21.0 g, salt and dish 12.6 g Fri 17:  21.0 g and 12.6 g, so I call it dry empty:  filter 1.2 g, dish 3.0 g, clips 2.0 g sand 19.8 g, salt 9.6 g, all 31.4 g of 32.0 g I think the 0.6 g is in the first filter and the first dish. Next time: weigh both. The notes say: the scale shows one digit after the point, so does she; how much, how warm, when; what she saw, not what it means; the surprise has a place and a time; one line through it, and one can still read it; what the display showed, with the vessel; what she thinks stands apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1104,108 +1104,82 @@
 <use xlink:href="#glyph-0-3" x="72.403" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-3" x="77.804" y="210.052"/>
-<use xlink:href="#glyph-0-5" x="80.966" y="210.052"/>
-<use xlink:href="#glyph-0-13" x="85.319" y="210.052"/>
-<use xlink:href="#glyph-0-23" x="87.702" y="210.052"/>
+<use xlink:href="#glyph-0-12" x="77.804" y="210.052"/>
+<use xlink:href="#glyph-0-20" x="80.277" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-12" x="92.691" y="210.052"/>
-<use xlink:href="#glyph-0-20" x="95.163" y="210.052"/>
+<use xlink:href="#glyph-0-23" x="87.156" y="210.052"/>
+<use xlink:href="#glyph-0-25" x="89.905" y="210.052"/>
+<use xlink:href="#glyph-0-2" x="94.554" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-23" x="102.042" y="210.052"/>
-<use xlink:href="#glyph-0-25" x="104.792" y="210.052"/>
-<use xlink:href="#glyph-0-2" x="109.441" y="210.052"/>
+<use xlink:href="#glyph-0-36" x="100.385" y="210.052"/>
+<use xlink:href="#glyph-0-11" x="105.437" y="210.052"/>
+<use xlink:href="#glyph-0-3" x="108.635" y="210.052"/>
+<use xlink:href="#glyph-0-23" x="111.797" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-28" x="115.272" y="210.052"/>
+<use xlink:href="#glyph-0-36" x="116.786" y="210.052"/>
+<use xlink:href="#glyph-0-13" x="121.838" y="210.052"/>
+<use xlink:href="#glyph-0-23" x="124.22" y="210.052"/>
+<use xlink:href="#glyph-0-2" x="126.97" y="210.052"/>
+<use xlink:href="#glyph-0-11" x="130.562" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-2" x="121.372" y="210.052"/>
-<use xlink:href="#glyph-0-23" x="124.964" y="210.052"/>
+<use xlink:href="#glyph-0-5" x="135.999" y="210.052"/>
+<use xlink:href="#glyph-0-20" x="140.352" y="210.052"/>
+<use xlink:href="#glyph-0-4" x="144.992" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-3" x="129.944" y="210.052"/>
-<use xlink:href="#glyph-0-5" x="133.106" y="210.052"/>
-<use xlink:href="#glyph-0-20" x="137.459" y="210.052"/>
-<use xlink:href="#glyph-0-4" x="142.099" y="210.052"/>
-<use xlink:href="#glyph-0-22" x="146.479" y="210.052"/>
+<use xlink:href="#glyph-0-23" x="151.611" y="210.052"/>
+<use xlink:href="#glyph-0-25" x="154.361" y="210.052"/>
+<use xlink:href="#glyph-0-2" x="159.01" y="210.052"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-5" x="150.68" y="210.052"/>
-<use xlink:href="#glyph-0-20" x="155.033" y="210.052"/>
-<use xlink:href="#glyph-0-4" x="159.673" y="210.052"/>
+<use xlink:href="#glyph-0-36" x="12.184" y="223.871"/>
+<use xlink:href="#glyph-0-11" x="17.236" y="223.871"/>
+<use xlink:href="#glyph-0-3" x="20.434" y="223.871"/>
+<use xlink:href="#glyph-0-23" x="23.596" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-3" x="12.184" y="223.871"/>
-<use xlink:href="#glyph-0-27" x="15.346" y="223.871"/>
-<use xlink:href="#glyph-0-30" x="19.35" y="223.871"/>
-<use xlink:href="#glyph-0-2" x="26.363" y="223.871"/>
+<use xlink:href="#glyph-0-4" x="28.585" y="223.871"/>
+<use xlink:href="#glyph-0-12" x="32.965" y="223.871"/>
+<use xlink:href="#glyph-0-3" x="35.437" y="223.871"/>
+<use xlink:href="#glyph-0-25" x="38.599" y="223.871"/>
+<use xlink:href="#glyph-0-17" x="43.248" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-3" x="32.195" y="223.871"/>
-<use xlink:href="#glyph-0-5" x="35.356" y="223.871"/>
-<use xlink:href="#glyph-0-20" x="39.71" y="223.871"/>
-<use xlink:href="#glyph-0-4" x="44.349" y="223.871"/>
+<use xlink:href="#glyph-0-37" x="48.192" y="223.871"/>
+<use xlink:href="#glyph-0-2" x="54.157" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-12" x="50.969" y="223.871"/>
-<use xlink:href="#glyph-0-20" x="53.441" y="223.871"/>
+<use xlink:href="#glyph-0-45" x="57.696" y="223.871"/>
+<use xlink:href="#glyph-0-23" x="61.95" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-23" x="60.32" y="223.871"/>
-<use xlink:href="#glyph-0-25" x="63.07" y="223.871"/>
-<use xlink:href="#glyph-0-2" x="67.719" y="223.871"/>
+<use xlink:href="#glyph-0-23" x="66.93" y="223.871"/>
+<use xlink:href="#glyph-0-12" x="69.68" y="223.871"/>
+<use xlink:href="#glyph-0-30" x="72.152" y="223.871"/>
+<use xlink:href="#glyph-0-2" x="79.166" y="223.871"/>
+<use xlink:href="#glyph-0-19" x="82.758" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-36" x="73.55" y="223.871"/>
-<use xlink:href="#glyph-0-11" x="78.602" y="223.871"/>
-<use xlink:href="#glyph-0-3" x="81.799" y="223.871"/>
-<use xlink:href="#glyph-0-23" x="84.961" y="223.871"/>
+<use xlink:href="#glyph-0-28" x="87.702" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-36" x="89.95" y="223.871"/>
-<use xlink:href="#glyph-0-13" x="95.002" y="223.871"/>
-<use xlink:href="#glyph-0-23" x="97.385" y="223.871"/>
-<use xlink:href="#glyph-0-2" x="100.135" y="223.871"/>
-<use xlink:href="#glyph-0-11" x="103.726" y="223.871"/>
+<use xlink:href="#glyph-0-2" x="93.802" y="223.871"/>
+<use xlink:href="#glyph-0-12" x="97.394" y="223.871"/>
+<use xlink:href="#glyph-0-21" x="99.866" y="223.871"/>
+<use xlink:href="#glyph-0-25" x="104.138" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-17" x="106.405" y="223.871"/>
+<use xlink:href="#glyph-0-26" x="111.017" y="223.871"/>
 </g>
 <g fill="#1f3f77">
-<use xlink:href="#glyph-0-37" x="111.34" y="223.871"/>
-<use xlink:href="#glyph-0-2" x="117.305" y="223.871"/>
-</g>
-<g fill="#1f3f77">
-<use xlink:href="#glyph-0-45" x="120.843" y="223.871"/>
-<use xlink:href="#glyph-0-23" x="125.098" y="223.871"/>
-</g>
-<g fill="#1f3f77">
-<use xlink:href="#glyph-0-23" x="130.078" y="223.871"/>
-<use xlink:href="#glyph-0-12" x="132.828" y="223.871"/>
-<use xlink:href="#glyph-0-30" x="135.3" y="223.871"/>
-<use xlink:href="#glyph-0-2" x="142.314" y="223.871"/>
-<use xlink:href="#glyph-0-19" x="145.906" y="223.871"/>
-</g>
-<g fill="#1f3f77">
-<use xlink:href="#glyph-0-28" x="150.85" y="223.871"/>
-</g>
-<g fill="#1f3f77">
-<use xlink:href="#glyph-0-2" x="156.95" y="223.871"/>
-<use xlink:href="#glyph-0-12" x="160.542" y="223.871"/>
-<use xlink:href="#glyph-0-21" x="163.014" y="223.871"/>
-<use xlink:href="#glyph-0-25" x="167.286" y="223.871"/>
-</g>
-<g fill="#1f3f77">
-<use xlink:href="#glyph-0-26" x="174.165" y="223.871"/>
-</g>
-<g fill="#1f3f77">
-<use xlink:href="#glyph-0-27" x="178.536" y="223.871"/>
-<use xlink:href="#glyph-0-23" x="182.54" y="223.871"/>
-<use xlink:href="#glyph-0-25" x="185.29" y="223.871"/>
-<use xlink:href="#glyph-0-17" x="189.939" y="223.871"/>
+<use xlink:href="#glyph-0-27" x="115.389" y="223.871"/>
+<use xlink:href="#glyph-0-23" x="119.392" y="223.871"/>
+<use xlink:href="#glyph-0-25" x="122.142" y="223.871"/>
+<use xlink:href="#glyph-0-17" x="126.791" y="223.871"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-0" x="248.269" y="30.32"/>

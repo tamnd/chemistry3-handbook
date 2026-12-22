@@ -1,6 +1,6 @@
 title: Balancing as Algebra
 budget: 43
 concepts: [atom-matrix, kernel-of-a-matrix, independent-reactions, conserved-quantity]
-figures: [f1-03-four-equations, f1-03-oxygen-foam, f1-03-oxygen-excess, f1-03-propane-three-views, f1-03-atom-table, f1-03-machine, f1-03-charge-row, f1-03-two-lines, f1-03-row-steps, f1-03-ratio-line, f1-03-rank-count, f1-03-pivots, f1-03-reforming-set, f1-03-family, f1-03-electron-count, f1-03-titration-choice, f1-03-adding-reactions, f1-03-enzyme-loop, f1-03-enzyme-totals, f1-03-chain-total]
+figures: [f1-03-four-equations, f1-03-oxygen-foam, f1-03-oxygen-excess, f1-03-propane-three-views, f1-03-atom-table, f1-03-machine, f1-03-charge-row, f1-03-two-lines, f1-03-row-steps, f1-03-ratio-line, f1-03-rank-count, f1-03-pivots, f1-03-reforming-set, f1-03-family, f1-03-electron-count, f1-03-titration-choice, f1-03-adding-reactions, f1-03-enzyme-loop, f1-03-enzyme-totals, f1-03-chain-total, f1-03-long-table, f1-03-long-check, f1-03-particles-wrong, f1-03-small-numbers, f1-03-prob-table, f1-03-prob-covered, f1-03-prob-slip, f1-03-prob-loop, f1-03-prob-graph, f1-03-reaction-map, f1-03-box-and-column, f1-03-chapter-map]
 data: []
-sources: [purdue2013]
+sources: [purdue2013, nurrenbern1987, sanger2005, lavoisier1790]

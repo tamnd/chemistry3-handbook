@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-11-label-ibuprofen from figs/F4/f4-11-label-ibuprofen.py, function label_ibuprofen; fig:han-two-packages -->
-<metadata id="m3-figure">{"name": "f4-11-label-ibuprofen", "source": "figs/F4/f4-11-label-ibuprofen.py", "function": "label_ibuprofen", "labels": ["fig:han-two-packages"], "sha256": "40b3b8a4e6b21aa4232cbd31f55013573ae23a60d023f2031911f77c1bd4a9c8", "kind": "drawing", "alt": "Two packages. The first says ibuprofen, and ten discs beside it are half R and half S. The second says dexibuprofen, and all ten discs are S. Below stand the two molecules, (R)-ibuprofen and (S)-ibuprofen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-label-ibuprofen", "source": "figs/F4/f4-11-label-ibuprofen.py", "function": "label_ibuprofen", "labels": ["fig:han-two-packages"], "sha256": "8a487d99ff9218c5760c81810ca439484d353b837670ad050362b64f6d3548cc", "kind": "drawing", "alt": "Two packages. The first says ibuprofen, and ten discs beside it are half R and half S. The second says dexibuprofen, and all ten discs are S. Below stand the two molecules, (R)-ibuprofen and (S)-ibuprofen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

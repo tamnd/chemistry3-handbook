@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="138.32pt" viewBox="0 0 311.12 138.32">
 <!-- figure f4-11-high-ones-together from figs/F4/f4-11-high-ones-together.py, function together; fig:han-together -->
-<metadata id="m3-figure">{"name": "f4-11-high-ones-together", "source": "figs/F4/f4-11-high-ones-together.py", "function": "together", "labels": ["fig:han-together"], "sha256": "ce72acfc6e8d7e16ce35e1d3438ed91980048f8766e1f9d959ea28776200de8c", "kind": "drawing", "alt": "Two double bonds with CH3 and H at the left end and Cl and CH(CH3)2 at the right end. CH3 and Cl have a mark, because they are the higher group of their end. On the same side: Z. On opposite sides: E."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-high-ones-together", "source": "figs/F4/f4-11-high-ones-together.py", "function": "together", "labels": ["fig:han-together"], "sha256": "d68c5c3355199d5cbf402e8863d119eb756f03f6c01d5095c2e4445bda3066d3", "kind": "drawing", "alt": "Two double bonds with CH3 and H at the left end and Cl and CH(CH3)2 at the right end. CH3 and Cl have a mark, because they are the higher group of their end. On the same side: Z. On opposite sides: E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="138.32pt" viewBox="0 0 311.12 138.32">
 <!-- figure f4-11-letter-from-the-cross from figs/F4/f4-11-letter-from-the-cross.py, function from_the_cross; fig:han-cross -->
-<metadata id="m3-figure">{"name": "f4-11-letter-from-the-cross", "source": "figs/F4/f4-11-letter-from-the-cross.py", "function": "from_the_cross", "labels": ["fig:han-cross"], "sha256": "d91f4c714a7f3d6c18ec5dab369548f38f3e119d14f1bc751cb2ff6032ee4c7e", "kind": "drawing", "alt": "The Fischer cross of L-alanine with COOH above, CH3 below, NH2 at the left and H at the right. From 1 over 2 to 3 the way goes with the clock. H comes toward you, so the answer is turned round, and the letter is S."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-letter-from-the-cross", "source": "figs/F4/f4-11-letter-from-the-cross.py", "function": "from_the_cross", "labels": ["fig:han-cross"], "sha256": "7b204a1a97917a7991562f2b578cd8a9c4ca9c5e929103ce0fefea480f7e1981", "kind": "drawing", "alt": "The Fischer cross of L-alanine with COOH above, CH3 below, NH2 at the left and H at the right. From 1 over 2 to 3 the way goes with the clock. H comes toward you, so the answer is turned round, and the letter is S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -124,12 +124,12 @@
     en: differential equation
   forms:
     en: [differential equations]
-  home: F1/07-rate-equations
+  home: F1/07-rate-equations/01-a-rule-for-the-slope
   prerequisites: [derivative]
 - id: consecutive-reactions
   term:
     en: consecutive reactions
-  home: F1/07-rate-equations
+  home: F1/07-rate-equations/04-two-steps-in-a-row
   prerequisites: [differential-equation, rate-constant]
 - id: scalar-product
   term:
@@ -209,7 +209,7 @@
     vi: phân bố nhị thức
   forms:
     en: [binomial distributions]
-  home: F1/11-counting-and-chance
+  home: F1/11-counting-and-chance/01-count-the-ways
   prerequisites: []
 - id: linear-approximation
   term:
@@ -506,6 +506,13 @@
     en: [laboratory notebooks]
   home: F2/12-the-notebook/01-a-page-for-a-stranger
   prerequisites: []
+- id: raw-data
+  term:
+    en: raw data
+  forms:
+    en: []
+  home: F2/12-the-notebook/02-write-it-when-it-happens
+  prerequisites: [laboratory-notebook]
 - id: distillation
   term:
     en: distillation
@@ -829,21 +836,21 @@
     en: standard atomic weight
   forms:
     en: [standard atomic weights]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/03-why-an-interval
   prerequisites: [isotope]
 - id: isotope-delta
   term:
     en: isotope delta
   forms:
     en: [isotope deltas]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/02-the-delta
   prerequisites: [isotope]
 - id: isotopic-abundance
   term:
     en: isotopic abundance
   forms:
     en: [isotopic abundances]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/01-a-mean-with-weights
   prerequisites: [isotope]
 - id: defining-constant
   term:
@@ -1093,6 +1100,20 @@
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]
+- id: pyrophoric-substance
+  term:
+    en: pyrophoric substance
+  forms:
+    en: [pyrophoric substances]
+  home: F2/11-keeping-air-out/01-air-is-a-reagent
+  prerequisites: [hazard]
+- id: inert-atmosphere
+  term:
+    en: inert atmosphere
+  forms:
+    en: [inert atmospheres]
+  home: F2/11-keeping-air-out/01-air-is-a-reagent
+  prerequisites: [hazard]
 - id: hazardous-waste
   term:
     en: hazardous waste
