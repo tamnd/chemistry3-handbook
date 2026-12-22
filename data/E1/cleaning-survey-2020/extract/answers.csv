@@ -1,0 +1,10 @@
+id,short,percent,kind
+water,"only water at room temperature for thin bleach",23,knowledge
+vinegar,"bleach must not meet vinegar",35,knowledge
+ammonia,"bleach must not meet ammonia",58,knowledge
+eyes,"eye protection for some cleaners",64,knowledge
+gloves,"gloves for some cleaners",71,knowledge
+hands,"wash the hands after using a cleaner",68,knowledge
+air,"fresh air while using some cleaners",73,knowledge
+sure-strong,"I know how to clean safely: strongly agree",51,own view
+sure-some,"I know how to clean safely: somewhat agree",31,own view
