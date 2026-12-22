@@ -17,3 +17,10 @@ title: Answers and solutions
 3. The factor $RT_0^2/\Delta H$ is 88.7 K for the first solid and 44.3 K for the second. One percent lowers them by 0.89 K and 0.44 K. The solid that needs half the heat falls twice as far.
 4. No. All strangers are still in the tube, and the melt holds 2 percent of them again when the last crystal goes. A solid gets purer only when the strangers are carried away from it.
 :::
+
+::: answer chk:mix-and-melt-again
+1. A and B are the same substance. The mix melts where its two parts do, and as sharply. The degree between 114 and 115 °C is the error of the reading.
+2. No. The two melting points differ by 60 degrees, so they are two substances already. The mix is for solids that melt at nearly the same temperature.
+3. Each layer mostly melts by itself, near its own melting point. Only where the layers touch does it get wet early. The tube looks like "no fall", and this answer is worth nothing, because the powders were not mixed.
+4. A sharp range does not prove one substance. This mix has the composition at which both solids melt together, the eutectic one, and it melts far below its two parts. So there are two substances. The fall decides, and not the width.
+:::
