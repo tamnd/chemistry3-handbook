@@ -122,5 +122,5 @@ def slice_of_cake(c, x, y, w, h, crumb=DOUGH, k=0.6, crust=CRUST, thick=2.4, n=6
     bubbles(c, inside, (x, y, x + w, y + h), n, r, seed, colour=crust)
 
 
-__all__ = ["ACID", "ATM", "BASE", "CITRIC", "CRUST", "DOUGH", "M", "MOLAR", "N_SPOON", "SHAPES", "SPOON", "STARCH", "TARTAR", "WATER", "Vessel", "bubbles",
+__all__ = ["ACID", "ATM", "BASE", "CITRIC", "CRUST", "DOUGH", "MOLAR", "N_SPOON", "SHAPES", "SPOON", "STARCH", "TARTAR", "WATER", "M", "Vessel", "bubbles",
            "gas", "glass", "heap", "page", "ph", "slice_of_cake", "swim", "swollen", "vapour"]
