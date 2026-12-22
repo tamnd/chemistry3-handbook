@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. You need these molar masses in g/mol: H 1.008, O 15.999, F 18.998, Na 22.990, Mg 24.305, S 32.06, Cl 35.45, Fe 55.845 and Cu 63.546.
+One star is a first step. Two stars need two ideas, or a picture, or numbers from somebody else. Three stars can take an evening, and each of them has a hint in the solutions. You need these molar masses in g/mol: H 1.008, O 15.999, F 18.998 and Na 22.990. For the heavier ones take Mg 24.305, S 32.06, Cl 35.45, Fe 55.845 and Cu 63.546.
 
 ## First steps
 
