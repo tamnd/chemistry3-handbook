@@ -1,6 +1,18 @@
+// Package model is a crowd of hard discs in a box that react when they meet with enough energy. The motion is that of
+// sims/chem/discs, in a box that wraps around. The command sims/P2/collide and the WebAssembly bundle of P2 run it.
 package model
 
-import "math"
+import (
+	"errors"
+	"math"
+
+	"github.com/tamnd/chemistry3-handbook/sims/chem/discs"
+)
+
+// R is the gas constant in kJ/(mol K).
+const R = discs.R
+
+var errArgs = errors.New("bad arguments")
 
 // The values of a made-up gas: discs of the size of a small molecule, with the mass of one, and a barrier that a few
 // percent of the hits pass at room temperature.
@@ -26,7 +38,7 @@ const (
 
 // Crowd is a box of discs that react.
 type Crowd struct {
-	*Box
+	*discs.Box
 	Kind    []Kind
 	Count   [kinds]int
 	Barrier float64 // kJ/mol: an A and a B that meet with this energy along the line of centres react
@@ -43,7 +55,7 @@ func NewCrowd(nA, nB, nS int, side, radius, mass, T, barrier float64, seed, run 
 	if nA < 0 || nB < 0 || nS < 0 || !(barrier >= 0) {
 		return nil, errArgs
 	}
-	b, err := New(nA+nB+nS, side, radius, mass, T, seed, run)
+	b, err := discs.New(nA+nB+nS, side, radius, mass, T, seed, run)
 	if err != nil {
 		return nil, err
 	}

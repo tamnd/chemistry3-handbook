@@ -8,7 +8,7 @@ The gas is made up, and the box is flat:
 
 - All the discs have one radius (0.2 nm) and one mass (45 u). C and D do not react back, and the reaction gives no heat.
 - The box wraps around, so there are no walls. The energy and the number of discs stay the same.
-- The motion is event-driven: straight lines from one hit to the next, with no time step. A queue holds the next events, and a grid of cells limits the search to near discs.
+- The motion is event-driven: straight lines from one hit to the next, with no time step. A queue holds the next events, and a grid of cells limits the search to near discs. The motion is in the shared package `sims/chem/discs`, and this program adds the rule.
 - A flat gas has the same factor exp(-Ea/RT) as a gas in space. The number of hits differs: the constant of A with B is k = 4r sqrt(pi R T/m) g exp(-Ea/RT) in nm^2/ps, where r is the radius and g is the factor of crowding for hard discs (Henderson 1975, doi 10.1080/00268977500102511), 1.08 here. So do not compare k with a value from a table.
 
 The units are nm, ps and u. In them 1 u nm^2/ps^2 is 1 kJ/mol.
@@ -43,6 +43,8 @@ The second value is lower for a reason. The reaction takes the fast discs of A a
 A small crowd has less energy to share, so hits with much energy are rarer in it: the part (1 - Ea/E)^(n - 3/2) of the hits, where E is the energy of all n discs. For the 50 discs of the moving figure at 400 K this is 4.6 percent, and exp(-Ea/RT) is 4.9 percent. For this reason and the one above, the box of the figure reacts a little more slowly than its smooth curve: in 1000 boxes at 400 K, 9.75 of 25 discs of A were left after 200 ps, and the curve has 9.08. The tests do not repeat that count.
 
 ## Tests
+
+The first four tests are in `sims/chem/discs`.
 
 - One hit against a calculation by hand: its moment, its energy along the line of centres for six distances off the centre, also over the edge of the box, and the exchange of the velocities.
 - The next hit is the first one of a search over all the pairs and all the images of the box, for 4500 hits at three densities.

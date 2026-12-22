@@ -23,6 +23,7 @@ When a simulation is merged, it gets a row in this table.
 | Simulation | Chapter | Method | The tests check |
 | --- | --- | --- | --- |
 | `P1/battery-mole` | P1, counting | the Avogadro constant from a battery, a clock and a tube of hydrogen, in 10,000 virtual kitchens; its readings are simulated | the constant with no error, the vapour pressure of the table, the spread against the error budget, the shift when the vapour is forgotten |
+| `P1/gas-box` | P1, gases | hard discs in a flat box with four walls, from hit to hit; one wall counts the hits and their push | the law of a gas within 1 percent for small discs, the theory of hard discs for large ones, the energy, the law of Maxwell and Boltzmann in two dimensions |
 | `P2/balance` | P2, equations | a chemical equation as a linear system in whole numbers: the table, the row operations and the free numbers | 20 known equations, lists with two free numbers and with none, 2000 random tables |
 | `P2/one-by-one` | P2, rates | the vitamin C clock as rate equations and as random events in a small box | the formula of the switch, the exact mean and variance of the switch time, the mean of many boxes against the curve |
 | `P2/collide` | P2, rates | hard discs in a flat box, from hit to hit, that react when they meet with enough energy | energy and momentum, the law of Maxwell and Boltzmann, the number of hits, the orders, and Ea from the slope of ln k |
@@ -39,6 +40,7 @@ The packages in `sims/chem/` are for all the volumes. Use them before you write 
 | Package | What it gives | The tests check |
 | --- | --- | --- |
 | `chem/kin` | A network of reactions from lines such as `2 A + B -> C`. `Solve` follows the rate equations with a stiff solver (Radau IIA, order 5). `NewCounts` follows single molecules with the direct method of Gillespie. | seven networks with an exact solution, the order of the method, the problem of Robertson; the mean, the variance and the whole law of the counts for five networks |
+| `chem/discs` | A crowd of equal hard discs, from hit to hit, in a box that wraps around or in a box with four walls. `Next` gives each hit: the energy along the line of centres of two discs, or the push on a wall. | one hit by hand, the next hit against a search over all pairs, energy and momentum, the speeds |
 | `chem/stat` | Random numbers with a seed, the mean and its error, a weighted fit of a line, chi^2. | known answers |
 | `chem/out` | CSV and JSON files, with the command that wrote them in the first line. | the text of the files |
 
