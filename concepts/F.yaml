@@ -560,6 +560,11 @@
     en: [retention factors]
   home: F2/09-following-a-reaction/02-a-number-for-a-spot
   prerequisites: [chromatography]
+- id: thin-layer-chromatography
+  term:
+    en: thin-layer chromatography
+  home: F2/09-following-a-reaction/03-a-plate-of-silica
+  prerequisites: [chromatography, retention-factor]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
