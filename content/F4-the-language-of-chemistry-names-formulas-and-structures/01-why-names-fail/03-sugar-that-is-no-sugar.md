@@ -2,7 +2,7 @@
 title: Sugar That Is No Sugar
 ---
 
-On page 140 of the book of 1787 stands *sel ou sucre de saturne*: salt or sugar of Saturn. It sounds like something from a sweet shop on another planet. It is white, it looks like sugar, and people who once tasted it said that it is sweet. It is a compound of lead, and it is a poison. @fig:nam-sweet shows what is in the dish.
+On page 138 of the book of 1787 stands *sel ou sucre de saturne*: salt or sugar of Saturn. It sounds like something from a sweet shop on another planet. It is white, it looks like sugar, and people who once tasted it said that it is sweet. It is a compound of lead, and it is a poison. @fig:nam-sweet shows what is in the dish.
 
 ::: figure fig:nam-sweet {fig=f4-01-sweet-is-not-sugar width=1}
 Sugar of lead in three views. The middle panel is a flat sketch. There is no sugar in any of the panels, and the dish on the left does not warn you.

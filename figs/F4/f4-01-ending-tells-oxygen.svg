@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure f4-01-ending-tells-oxygen from figs/F4/f4-01-ending-tells-oxygen.py, function ending_tells_oxygen; fig:nam-endings -->
-<metadata id="m3-figure">{"name": "f4-01-ending-tells-oxygen", "source": "figs/F4/f4-01-ending-tells-oxygen.py", "function": "ending_tells_oxygen", "labels": ["fig:nam-endings"], "sha256": "0f53665ac1f44c72759d346c579f1d54d4303e016d5a7efe2de309405b403c93", "kind": "structure", "alt": "Two rows. Acide sulfurique gives sulfate; today we know the ion SO4 with two negative charges, one sulfur with four oxygens. Acide sulfureux gives sulfite; today the ion SO3 with two negative charges, one sulfur with three oxygens."}</metadata>
+<metadata id="m3-figure">{"name": "f4-01-ending-tells-oxygen", "source": "figs/F4/f4-01-ending-tells-oxygen.py", "function": "ending_tells_oxygen", "labels": ["fig:nam-endings"], "sha256": "335442d2f763c6b25f2b899a6d6761296031d56ee06bd39a399f5ee5503a2df7", "kind": "structure", "alt": "Two rows. Acide sulfurique gives sulfate; today we know the ion SO4 with two negative charges, one sulfur with four oxygens. Acide sulfureux gives sulfite; today the ion SO3 with two negative charges, one sulfur with three oxygens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

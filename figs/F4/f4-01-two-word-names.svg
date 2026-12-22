@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure f4-01-two-word-names from figs/F4/f4-01-two-word-names.py, function two_word_names; fig:nam-two-words -->
-<metadata id="m3-figure">{"name": "f4-01-two-word-names", "source": "figs/F4/f4-01-two-word-names.py", "function": "two_word_names", "labels": ["fig:nam-two-words"], "sha256": "e1f23ee6cb3d829e4e6483dce0af216a0b52fec8d11a4ee2395e314a2f4410ec", "kind": "map", "alt": "A grid. The rows are the first words sulfate and muriate, the columns the second words de soude and de zinc. The four cells: sulfate de soude, Na2SO4, once sel de Glauber; sulfate de zinc, ZnSO4, once vitriol blanc; muriate de soude, NaCl, once sel marin; muriate de zinc, ZnCl2, once beurre de zinc."}</metadata>
+<metadata id="m3-figure">{"name": "f4-01-two-word-names", "source": "figs/F4/f4-01-two-word-names.py", "function": "two_word_names", "labels": ["fig:nam-two-words"], "sha256": "9c5e6400a9a7455513250a49797f7b24e395617a03480639ca2e002cba059293", "kind": "map", "alt": "A grid. The rows are the first words sulfate and muriate, the columns the second words de soude and de zinc. The four cells: sulfate de soude, Na2SO4, once sel de Glauber; sulfate de zinc, ZnSO4, once vitriol blanc; muriate de soude, NaCl, once sel marin; muriate de zinc, ZnCl2, once beurre de zinc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
