@@ -28,7 +28,7 @@ Two small things on this table are dangerous for a small child: the coins, and t
 
 :::
 
-**Your friend, while you wait outside.** @fig:nuc-lab-bags shows the three steps for each bag.
+**Your friend, while you wait outside.** @fig:nuc-lab-bags shows what happens to each bag.
 
 1. Write a letter on each bag, from A to E. Weigh each bag empty, and write its mass on it.
 2. Put from two to six coins into each bag. Two bags may have the same number. You decide, and you have 20 coins for all five bags. Write the numbers on a paper and hide it.
@@ -41,7 +41,7 @@ Two small things on this table are dangerous for a small child: the coins, and t
 6. Open the bags. Weigh ten coins together and divide by ten. How many percent did you miss?
 
 ::: figure fig:nuc-lab-bags {fig=p1-04-lab-bags width=1}
-What your friend does with a bag. No two paper bags are equally heavy, so each one gets its own mass written on it.
+What happens to a bag. Your friend does steps 1 and 2 and folds the top, and you weigh the closed bag. No two paper bags are equally heavy, so each one gets its own mass written on it.
 :::
 
 | Bag | Empty, g, simulated | Closed, g, simulated | Coins, g | Your empty bag, g | Your closed bag, g | Your coins, g |
@@ -60,7 +60,7 @@ For the simulated bags the program took coins of one euro. Their mean mass and t
 
 We do it with the simulated bags. Do each step with your own numbers beside it.
 
-1. **Put the masses in order and take the differences.** The masses are 15.01, 22.48, 22.56, 37.68 and 45.22 g. The differences are 7.47, 0.08, 15.12 and 7.54 g. The 0.08 g is the scatter of the coins: D and E have the same number. Leave it out. The smallest difference that is left, about 7.5 g, is the first guess for the unit.
+1. **Put the masses in order and take the differences.** The masses are 15.01, 22.48, 22.56, 37.68 and 45.22 g. The differences are 7.47, 0.08, 15.12 and 7.54 g. The 0.08 g is the scatter of the coins: D and E have the same number. Leave it out. The smallest difference that is left, about 7.5 g, is the first guess for the unit. It is only a guess. If no two of your bags differ by exactly one coin, the smallest difference is two coins or more. Then step 2 can show quotients like 1.5 and 2.5. In that case try half of your first guess, and a third of it.
 2. **Divide.** With 7.5 g the bags A to E give 5.02, 2.00, 6.03, 3.01 and 3.00. All five are close to whole numbers. So the bags have 5, 2, 6, 3 and 3 coins.
 3. **Make the unit better.** All five bags together have 142.95 g and 19 coins. One coin has $142.95/19 = 7.52$ g. This is better than any single difference, because the errors of the bags partly cancel.
 4. **Ask how sure you are.** Try half of your unit, and two times your unit. Which of the two fits as well as the unit itself?
@@ -69,15 +69,17 @@ A comb of 3.76 g fits too, with 10, 4, 12, 6 and 6 teeth. A comb of 15.04 g does
 
 ## Now you hide the coins {#sec:nuc-lab-bags-even}
 
-Change places. Read the safety box to your friend. Then put four coins into one bag, two into another and six into a third, and let your friend find the unit. Do not say what is special about your numbers.
+Now you hide coins, and somebody else must find the unit. Your friend already knows the mass of one coin from step 6, so this game needs a person who was not there before. If nobody else is at home, play it with your friend and take twelve coins of a second kind, which nobody has weighed.
 
-In our simulated run the three bags have 30.10, 15.07 and 45.08 g. The differences are 15.03 and 14.98 g, and the unit comes out as 15.04 g. All three masses fit it (@fig:nuc-lab-bags-steps) to better than one part in a hundred, and it is wrong. It is the mass of two coins.
+Read the safety box aloud first. Then put four coins into one bag, two into another and six into a third, while the new player waits outside. Say that all coins are of one kind, and do not say what is special about your numbers. At the end count these coins too.
+
+In our simulated run the coins of the three bags F, G and H have 30.10, 15.07 and 45.08 g. The differences are 15.03 and 14.98 g, and the unit comes out as 15.04 g. All three masses fit it (@fig:nuc-lab-bags-steps) to better than one part in a hundred, and it is wrong. It is the mass of two coins.
 
 ::: figure fig:nuc-lab-bags-steps {fig=p1-04-lab-bags-steps width=1}
 The mass of the coins, in grams, on the steps of the best unit. **Simulated.** (a) The five bags of the table. (b) Three bags with only even numbers of coins. The points sit on their steps equally well in both pictures.
 :::
 
-Your friend made no mistake. The bags did not hold the answer. Which bag would have shown it? Any bag with an odd number of coins. A unit is the largest number that fits *all that you have seen*, and one more measurement can cut it in half.
+The player made no mistake. The bags did not hold the answer. Which bag would have shown it? Any bag with an odd number of coins. A unit is the largest number that fits *all that you have seen*, and one more measurement can cut it in half.
 
 You have reached the goal with two things: a mass that misses the real coin by less than 1 percent, and one sentence that says what your five bags could not show.
 
@@ -101,6 +103,6 @@ No reader has sent a result yet. These are the causes that we expect.
 
 ## Change one thing
 
-- Round all ten readings in our table to whole grams, as a simple kitchen scale would show them. Does the unit still come out within 1 percent?
+- Round all ten readings in our table to whole grams, as a cheap kitchen scale would show them. Try the two smallest differences as units, and also some units between them. Does the unit still come out within 1 percent?
 - Do not take off the mass of the empty bag. What goes wrong with the differences, and what goes wrong with the quotients?
 - Let your friend use two kinds of coins, each bag with one kind only. How do you see it?
