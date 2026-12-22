@@ -202,6 +202,15 @@ else
 fi
 
 if [ "$chb" = 1 ]; then
+  # A picture with an old hash in its record is drawn again and compared (F010, or F003), which needs Tectonic and
+  # pdftocairo. A runner of GitHub gets them only when there is such a picture.
+  if [ "${GITHUB_ACTIONS:-}" = true ]; then
+    step "pictures with an old record"
+    old="$(chb figs --old)"
+    echo "${old:-none}"
+    if [ -n "$old" ]; then scripts/drawing-tools.sh; fi
+  fi
+
   step "chb check"
   chb check
 
