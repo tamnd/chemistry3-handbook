@@ -282,7 +282,7 @@ $$ 2^2 + 3^2 + \dots + 11^2 = 505. $$
 | $\ce{C7H16O5}$ | 180.200 |
 | $\ce{C10H12O3}$ | 180.203 |
 
-A carbon counts 12 and an oxygen 16, and the number of hydrogens is even. So every sum is an even number, plus a small rest that is never more than 0.28. An odd number such as 181 stays empty, and the formulas crowd at the even ones, with 3.5 at each on average.
+A carbon counts 12 and an oxygen 16, and the number of hydrogens is even. So every sum is an even number, plus a small rest that is never more than 0.29. An odd number such as 181 stays empty, and the formulas crowd at the even ones, with 3.5 at each on average.
 
 These are formulas on paper. Not each of them belongs to a substance that you can keep, and on the other hand many of them belong to a large number of substances. Glucose and aspirin had to have such neighbours.
 :::
