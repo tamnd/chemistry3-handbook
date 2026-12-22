@@ -1,23 +1,30 @@
 #!/usr/bin/env python3
-"""The density of water from 1 to 10 °C at 1.01325 bar, from the NIST Chemistry WebBook.
+"""Water from the NIST Chemistry WebBook: its density at a constant pressure and at 25 °C, and its pressure when its volume cannot change.
 
 usage:
   python fetch.py --check     check the numbers, without the network
-  python fetch.py FOLDER      get the table into FOLDER, and compare it with extract/density-1atm.csv as well
+  python fetch.py FOLDER      get the four tables into FOLDER, and compare them with extract/ as well
 """
 
 import csv
 import os
 import sys
+import time
 import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 URL = "https://webbook.nist.gov/cgi/fluid.cgi"
-ASK = {"Action": "Data", "Wide": "on", "ID": "C7732185", "Type": "IsoBar", "Digits": "7", "P": "1.01325", "THigh": "10", "TLow": "1",
-       "TInc": "1", "RefState": "DEF", "TUnit": "C", "PUnit": "bar", "DUnit": "kg/m3", "HUnit": "kJ/mol", "WUnit": "m/s",
-       "VisUnit": "uPa*s", "STUnit": "N/m"}
-PAGE = "water.tsv"
+ASK = {"Action": "Data", "Wide": "on", "ID": "C7732185", "Digits": "7", "RefState": "DEF", "TUnit": "C", "PUnit": "bar",
+       "DUnit": "kg/m3", "HUnit": "kJ/mol", "WUnit": "m/s", "VisUnit": "uPa*s", "STUnit": "N/m"}
+T, P, D = "Temperature (C)", "Pressure (bar)", "Density (kg/m3)"
+# the file of the page, the file of extract/, the question, and the two columns that we take
+TABLES = [
+    ("water.tsv", "density-1atm.csv", {"Type": "IsoBar", "P": "1.01325", "TLow": "1", "THigh": "10", "TInc": "1"}, (T, D)),
+    ("isobar.tsv", "density-1bar.csv", {"Type": "IsoBar", "P": "1", "TLow": "20", "THigh": "65", "TInc": "1"}, (T, D)),
+    ("isotherm.tsv", "density-25C.csv", {"Type": "IsoTherm", "T": "25", "PLow": "1", "PHigh": "101", "PInc": "10"}, (P, D)),
+    ("isochore.tsv", "pressure-closed.csv", {"Type": "IsoChor", "D": "997.048", "TLow": "25", "THigh": "65", "TInc": "5"}, (T, P)),
+]
 faults = []
 
 
@@ -26,9 +33,10 @@ def fault(text):
     print("fault: " + text)
 
 
-def table():
-    with open(os.path.join(HERE, "extract", "density-1atm.csv"), newline="", encoding="utf-8") as f:
-        return [(float(r["t_C"]), float(r["density_kg_m3"])) for r in csv.DictReader(f)]
+def table(name):
+    with open(os.path.join(HERE, "extract", name), newline="", encoding="utf-8") as f:
+        rows = list(csv.reader(f))
+    return [(float(a), float(b)) for a, b in rows[1:]]
 
 
 def top(rows, middle, h):
@@ -39,7 +47,7 @@ def top(rows, middle, h):
 
 
 def check():
-    rows = table()
+    rows = table("density-1atm.csv")
     if [t for t, _ in rows] != list(range(1, 11)):
         fault("the temperatures are not 1 to 10")
     slopes = [b[1] - a[1] for a, b in zip(rows, rows[1:])]
@@ -51,18 +59,34 @@ def check():
         fault(f"the tops are {one:.3f} and {two:.3f}")
     print(f"{len(rows)} densities; the top is at {one:.2f} °C from 3, 4 and 5 °C, and at {two:.2f} °C from 2, 4 and 6 °C")
 
+    warm, press, closed = dict(table("density-1bar.csv")), dict(table("density-25C.csv")), dict(table("pressure-closed.csv"))
+    if list(warm) != list(range(20, 66)) or list(press) != list(range(1, 102, 10)) or list(closed) != list(range(25, 66, 5)):
+        fault("the first columns are not as asked")
+    if abs(warm[25] - press[1]) > 0.0001:
+        fault("the two tables of the density do not agree at 25 °C and 1 bar")
+    alpha = (warm[24] - warm[26]) / 2 / warm[25]
+    kappa = (press[11] - press[1]) / 10 / press[1]
+    first, second = (closed[30] - closed[25]) / 5, (closed[35] - closed[30]) / 5
+    at25 = first - (second - first) / 2
+    if abs(alpha / kappa - at25) > 0.05:
+        fault(f"{alpha / kappa:.2f} bar/K from the densities and {at25:.2f} bar/K from the closed volume")
+    print(f"alpha = {1e4 * alpha:.3f}e-4 /K and kappa = {1e5 * kappa:.3f}e-5 /bar at 25 °C; their ratio is {alpha / kappa:.2f} bar/K, "
+          f"and the table of the closed volume gives {at25:.2f} bar/K")
+
 
 def fetch(out):
     os.makedirs(out, exist_ok=True)
-    path = os.path.join(out, PAGE)
-    if not os.path.exists(path):
-        request = urllib.request.Request(URL + "?" + urllib.parse.urlencode(ASK), headers={"User-Agent": "chemistry3-handbook-fetch"})
-        with urllib.request.urlopen(request, timeout=120) as r, open(path, "wb") as f:
-            f.write(r.read())
-    with open(path, encoding="utf-8") as f:
-        found = [(float(r["Temperature (C)"]), float(r["Density (kg/m3)"])) for r in csv.DictReader(f, delimiter="\t")]
-    if found != table():
-        fault(f"the page has {found}")
+    for page, name, ask, columns in TABLES:
+        path = os.path.join(out, page)
+        if not os.path.exists(path):
+            request = urllib.request.Request(URL + "?" + urllib.parse.urlencode(ASK | ask), headers={"User-Agent": "chemistry3-handbook-fetch"})
+            with urllib.request.urlopen(request, timeout=120) as r, open(path, "wb") as f:
+                f.write(r.read())
+            time.sleep(6)        # the robots file of the site asks for five seconds
+        with open(path, encoding="utf-8") as f:
+            found = [tuple(float(r[c]) for c in columns) for r in csv.DictReader(f, delimiter="\t")]
+        if found != table(name):
+            fault(f"{page} has {found}")
 
 
 def main(args):
