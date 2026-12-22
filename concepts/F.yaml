@@ -485,14 +485,14 @@
     vi: đơn vị cơ bản
   forms:
     en: [base units]
-  home: F3/02-the-units-of-chemistry
+  home: F3/02-the-units-of-chemistry/02-what-holds-the-units-up
   prerequisites: []
 - id: mass-fraction
   term:
     en: mass fraction
   forms:
     en: [mass fractions]
-  home: F3/02-the-units-of-chemistry
+  home: F3/02-the-units-of-chemistry/03-how-much-is-in-it
   prerequisites: []
 - id: histogram
   term:
