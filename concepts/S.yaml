@@ -210,7 +210,7 @@
     vi: bảng tuần hoàn
   forms:
     en: [periodic tables]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [proton-number]
 - id: electron
   term:
@@ -274,7 +274,7 @@
     vi: nhóm
   forms:
     en: [groups]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [periodic-table]
 - id: period-of-the-table
   term:
@@ -282,7 +282,7 @@
     vi: chu kì
   forms:
     en: [periods]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [periodic-table]
 - id: periodic-law
   term:
