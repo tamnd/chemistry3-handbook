@@ -44,7 +44,7 @@ It works like a tournament. Most groups are out after the first round. Only thos
 The ranks are: 1 for $\ce{NH2}$, 2 for $\ce{COOH}$, 3 for $\ce{CH3}$, 4 for $\ce{H}$. @fig:han-alanine shows the two rounds.
 :::
 
-::: figure fig:han-alanine {fig=f4-11-tournament-alanine width=1}
+::: figure fig:han-alanine {fig=f4-11-tournament-alanine width=1 interactive=rank-any-four}
 The tournament of alanine. A group goes on to the next sphere only while it is tied.
 :::
 

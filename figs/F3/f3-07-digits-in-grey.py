@@ -16,13 +16,12 @@ def shade(p):
         alt="The number 2.3000775 in large digits. The first three digits are black, the next is grey, and the last four are light grey. "
             "Under the decimals stand the chances: 100, 100, 42, 4 and 0.4 percent, and less than 0.1 percent for the last two.")
 def digits_in_grey(c):
-    x = 2.0
+    x = 2.75
     for i, d in enumerate(DIGITS):
         k = i - 1                                     # the place after the point
         p = 1.0 if k < 1 else chance(k)
         if d == ".":
             c.text((x - 0.42, 2.8), ".", pos="center", size="Huge")
-            x += 0.2
             continue
         c.text((x, 3.0), d, pos="center", size="Huge", color=shade(p))
         if k >= 1:
@@ -34,6 +33,6 @@ def digits_in_grey(c):
             else:
                 c.text((x, 1.55), words, pos="center", size="footnotesize")
             c.segment((x, 2.05), (x, 2.3), width=0.5)
-        x += 1.5
+        x += 0.75 if i == 0 else 1.5
     c.text((x - 0.3, 3.0), "g", pos="center", size="Large")
-    c.text((1.7, 0.75), "chance in percent that the true value, rounded here, gives the same number", pos="right", gap=0, color=MEAN)
+    c.text((2.45, 0.75), "chance in percent that the true value, rounded here, gives the same number", pos="right", gap=0, color=MEAN)

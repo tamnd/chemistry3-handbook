@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.48pt" height="159.67pt" viewBox="0 0 375.48 159.67">
 <!-- figure f1-07-number-or-function from figs/F1/f1-07-number-or-function.py, function number_or_function; fig:req-number-or-function -->
-<metadata id="m3-figure">{"name": "f1-07-number-or-function", "source": "figs/F1/f1-07-number-or-function.py", "function": "number_or_function", "labels": ["fig:req-number-or-function"], "sha256": "c69a57ed78b9edae39559bae757416c31fa8e83c708e0dc6b272c75237de7dc6", "kind": "graph", "alt": "Left: a number line from 0 to 8 with a point at 4, the answer of three x equals twelve. Right: a falling curve from 100 over 18 hours, the answer of a rate equation, with its tangent at three points."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-number-or-function", "source": "figs/F1/f1-07-number-or-function.py", "function": "number_or_function", "labels": ["fig:req-number-or-function"], "sha256": "0c0bd02c02e59a3d33bbb39c5984718d2bccf1ef02f2435637bd629586acd435", "kind": "graph", "alt": "Left: a number line from 0 to 8 with a point at 4, the answer of three x equals twelve. Right: a falling curve from 100 over 18 hours, the answer of a rate equation, with its tangent at three points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

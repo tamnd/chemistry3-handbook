@@ -1,0 +1,12 @@
+id: propanal
+name: propanal
+formula: C3H6O
+charge: 0
+smiles: "CCC=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.299, -0.25]
+    - [-0.433, 0.25]
+    - [0.433, -0.25]
+    - [1.299, 0.25]

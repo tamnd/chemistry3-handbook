@@ -111,7 +111,7 @@ You know Wilhelmy's day with the sugar from @sec:a-rate-over-an-interval. In @se
 $$ -\frac{\mathrm{d}Z}{\mathrm{d}T} = MZS, $$
 and then he integrated it: "log $Z$" is $-MST$ plus a constant, and he found the constant from the sugar at the start [@wilhelmy1850; @leicester1952]. He did the five steps, in other letters. He also remarked that by this formula the reaction never ends, strictly speaking.
 
-Now we test the curve, and not the slopes. The first nine readings, from the first two hours, give the best line through the start with $k = 0.00315$ per minute. Then we let this curve run to the end of the day, and look how it does.
+Now we test the curve, and not the slopes. The first nine readings, from the first two hours, give the best line through the start with $k = 0.00315$ per minute. Then we let this curve run to the end of the day, and look how it does. The table keeps one more digit, $k = 0.003145$, and rounds only at the end.
 
 | Time, min | 0 | 60 | 120 | 240 | 390 | 510 | 630 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -123,11 +123,11 @@ Now we test the curve, and not the slopes. The first nine readings, from the fir
 The sugar of 1850. The curve has one constant, and it comes from the first two hours only (filled points). Below are the differences between reading and curve. They sink in the warm hours of the day and rise again in the cool evening [@wilhelmy1850].
 :::
 
-A curve from two hours foretells eight more, and it is never wrong by more than four percent of the sugar. That is good. But look at the lower part of @fig:req-wilhelmy. The differences do not jump up and down like errors. They go down in one sweep and come back in another. A row of differences with a shape says that something is missing in the equation.
+A curve from two hours foretells eight more, and it is never wrong by more than four percent of the sugar at the start. That is good. But look at the lower part of @fig:req-wilhelmy. The differences do not jump up and down like errors. They go down in one sweep and come back in another. A row of differences with a shape says that something is missing in the equation.
 
 What is missing? Look for the step that is not true. In step 3 we took $k$ out of the integral, and this is only allowed if $k$ stays the same all day. The tube was at 15.5 °C in the morning, at 18 °C after five and a half hours and at 14.5 °C in the evening. Without this step the derivation still works. It gives
 $$ \ln\frac{c}{c_0} = -\int_0^t k\,\mathrm{d}t'. $$ {#eq:req-k-varies}
-So the logarithm keeps count of the *area* under $k$. Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature.
+So the logarithm keeps count of the *area* under $k$. Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature. Wilhelmy says so himself: he explains the small deviations by the irregularities of the temperature [@wilhelmy1850].
 
 This is a good habit: when a solution does not fit, do not throw the equation away at once. Go through the derivation and ask of each step what it needed.
 

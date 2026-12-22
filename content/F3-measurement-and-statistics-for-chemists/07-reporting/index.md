@@ -44,4 +44,4 @@ The answers: 0.05 and 2.350. The mean is 5.30 g and $s$ is 0.22 g. The mean has 
 
 ## Predict
 
-A hundred chemists measure the same thing, and each takes two readings. Each one finds the mean, computes $s/\sqrt{2}$ from the two readings, and writes down the range "mean ± two of these". You know that a bell has 95 percent within two standard deviations. How many of the hundred ranges hold the true value? Write down a number. The third section counts them.
+A hundred chemists measure the same thing, and each takes two readings. Each one finds the mean, computes $s/\sqrt{2}$ from the two readings, and writes down the range "mean ± two of these". You know that a bell has 95 percent within two standard deviations. How many of the hundred ranges hold the true value? Write down a number. @fig:rep-hundred-intervals counts them.

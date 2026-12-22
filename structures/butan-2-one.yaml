@@ -1,0 +1,13 @@
+id: butan-2-one
+name: butan-2-one
+formula: C4H8O
+charge: 0
+smiles: "CCC(C)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.386, 0]
+    - [-0.52, 0.5]
+    - [0.346, 0]
+    - [1.212, 0.5]
+    - [0.346, -1]

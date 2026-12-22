@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.31pt" height="183.67pt" viewBox="0 0 369.31 183.67">
 <!-- figure f2-11-cold-trap from figs/F2/f2-11-cold-trap.py, function cold; fig:air-trap -->
-<metadata id="m3-figure">{"name": "f2-11-cold-trap", "source": "figs/F2/f2-11-cold-trap.py", "function": "cold", "labels": ["fig:air-trap"], "sha256": "90b12503034cf342cb708be56ba3abc2c0b5207f0cf2009d4431f2ec80ff91e4", "kind": "drawing", "alt": "(a) A closed glass tube stands in a vessel of liquid nitrogen. Vapour comes down an inner tube, green dots of solvent sit as a crust on the cold wall, and a clean arrow goes on to the pump. (b) A scale of temperature with a room at 20 degrees, dry ice at minus 78, oxygen becomes liquid at minus 183, and liquid nitrogen at minus 196."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-cold-trap", "source": "figs/F2/f2-11-cold-trap.py", "function": "cold", "labels": ["fig:air-trap"], "sha256": "3687ed85b7521c0b5989846682455420792cc6d04ac0932dcce61bbc33a896a3", "kind": "drawing", "alt": "(a) A closed glass tube stands in a vessel of liquid nitrogen. Vapour comes down an inner tube, green dots of solvent sit as a crust on the cold wall, and a clean arrow goes on to the pump. (b) A scale of temperature with a room at 20 degrees, dry ice at minus 78, oxygen becomes liquid at minus 183, and liquid nitrogen at minus 196."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

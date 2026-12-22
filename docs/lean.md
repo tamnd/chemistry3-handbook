@@ -52,7 +52,7 @@ A block kind with a tie is one of these: law, model, definition, derivation, the
 - **Nothing else.** A lemma of another library is copied only where its licence allows it, with credit. A person reads a statement before the project trusts it: a theorem that only gives a name to a number proves nothing about chemistry.
 - **Upstream.** A statement that fits Mathlib or Physlib is offered there, with the approval of the author for each one.
 
-"Proved in Lean" is said only after our own build on a server and a look at the axioms. Lean runs on server3 or server4 and never on a laptop.
+"Proved in Lean" is said after a build of every file on a clean machine (the CI of GitHub or a server) at the commit of the release, with the look at the axioms. Never on a laptop.
 
 ## 4. Which statements to choose
 

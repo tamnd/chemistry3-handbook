@@ -11,7 +11,7 @@
     vi: giá trị đại lượng
   forms:
     en: [quantity values]
-  home: F1/01-numbers-with-units
+  home: F1/01-numbers-with-units/01-read-the-head
   prerequisites: []
 - id: dimension-of-a-quantity
   term:
@@ -19,7 +19,7 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/01-numbers-with-units
+  home: F1/01-numbers-with-units/03-the-units-check-the-equation
   prerequisites: [quantity-value]
 - id: logarithmic-scale
   term:
@@ -164,14 +164,14 @@
     en: eigenvalue
   forms:
     en: [eigenvalues]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [atom-matrix]
 - id: eigenvector
   term:
     en: eigenvector
   forms:
     en: [eigenvectors]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [eigenvalue]
 - id: normal-mode
   term:
@@ -179,7 +179,7 @@
     vi: mode chuẩn
   forms:
     en: [normal modes]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/03-two-pendulums-and-co2
   prerequisites: [eigenvector]
 - id: complex-number
   term:
@@ -387,6 +387,7 @@
 - id: volumetric-flask
   term:
     en: volumetric flask
+    vi: bình định mức
   forms:
     en: [volumetric flasks]
   home: F2/05-making-a-solution/02-up-to-the-ring
@@ -394,6 +395,7 @@
 - id: stock-solution
   term:
     en: stock solution
+    vi: dung dịch gốc
   forms:
     en: [stock solutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -401,6 +403,7 @@
 - id: dilution
   term:
     en: dilution
+    vi: pha loãng
   forms:
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -771,21 +774,21 @@
     en: t-test
   forms:
     en: [t-tests]
-  home: F3/08-comparing-two-means
+  home: F3/08-comparing-two-means/04-two-groups
   prerequisites: [standard-deviation-of-the-mean]
 - id: p-value
   term:
     en: p-value
   forms:
     en: [p-values]
-  home: F3/08-comparing-two-means
-  prerequisites: [t-test]
+  home: F3/08-comparing-two-means/02-shuffle-the-labels
+  prerequisites: []
 - id: paired-comparison
   term:
     en: paired comparison
   forms:
     en: [paired comparisons]
-  home: F3/08-comparing-two-means
+  home: F3/08-comparing-two-means/05-pairs
   prerequisites: [t-test]
 - id: least-squares
   term:
@@ -1034,12 +1037,12 @@
     en: suffix
   forms:
     en: [suffixes]
-  home: F4/09-groups
+  home: F4/09-groups/01-a-group-is-a-place
   prerequisites: [systematic-name]
 - id: order-of-groups
   term:
     en: order of groups
-  home: F4/09-groups
+  home: F4/09-groups/04-who-gets-the-ending
   prerequisites: [suffix-of-a-name]
 - id: ortho-meta-para
   term:
@@ -1168,3 +1171,10 @@
     en: secondary containment
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
+- id: peroxide-former
+  term:
+    en: peroxide former
+  forms:
+    en: [peroxide former, peroxide formers]
+  home: F2/13-waste-and-storage/04-who-stands-beside-whom
+  prerequisites: [hazard]
