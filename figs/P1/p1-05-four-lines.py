@@ -6,6 +6,8 @@ from _p1_05 import BALMER, CODES, Strip
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 GAPS = [round(a - b, 2) for a, b in zip(BALMER, BALMER[1:], strict=False)]
 assert GAPS == [170.15, 52.08, 23.88]
 

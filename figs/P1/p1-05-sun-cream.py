@@ -6,6 +6,8 @@ from _p1_05 import HC, MOLAR, Strip
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 LO, HI = 270, 470
 assert [round(HC / w * MOLAR) for w in (295, 320, 400)] == [406, 374, 299]
 

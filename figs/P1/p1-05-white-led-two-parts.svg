@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.5pt" height="166.79pt" viewBox="0 0 298.5 166.79">
 <!-- figure p1-05-white-led-two-parts from figs/P1/p1-05-white-led-two-parts.py, function white_led_two_parts; fig:lin-white-led-two-parts -->
-<metadata id="m3-figure">{"name": "p1-05-white-led-two-parts", "source": "figs/P1/p1-05-white-led-two-parts.py", "function": "white_led_two_parts", "labels": ["fig:lin-white-led-two-parts"], "sha256": "4f1647af45ae3abaa84827c224b198137d00cc3549bd201bec0915b8784ae2df", "kind": "graph", "alt": "A curve of brightness against wavelength from 400 to 750 nanometres, filled with the colours. A narrow blue peak stands at 450, there is a valley near 485, and a wide hill with its top at 540 runs from green to red. A dashed curve shows the hill of the yellow powder by itself."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-white-led-two-parts", "source": "figs/P1/p1-05-white-led-two-parts.py", "function": "white_led_two_parts", "labels": ["fig:lin-white-led-two-parts"], "sha256": "354d3783bea955e771fd7fcfd8a1b543d46bb22aba8464dbb36c062aa77a1a5d", "kind": "graph", "alt": "A curve of brightness against wavelength from 400 to 750 nanometres, filled with the colours. A narrow blue peak stands at 450, there is a valley near 485, and a wide hill with its top at 540 runs from green to red. A dashed curve shows the hill of the yellow powder by itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

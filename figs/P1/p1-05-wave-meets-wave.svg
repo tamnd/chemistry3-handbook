@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="165.95pt" viewBox="0 0 378.07 165.95">
 <!-- figure p1-05-wave-meets-wave from figs/P1/p1-05-wave-meets-wave.py, function wave_meets_wave; fig:lin-wave-meets-wave -->
-<metadata id="m3-figure">{"name": "p1-05-wave-meets-wave", "source": "figs/P1/p1-05-wave-meets-wave.py", "function": "wave_meets_wave", "labels": ["fig:lin-wave-meets-wave"], "sha256": "e104319fedbb40ceaa97de85b45f7babfbf0218b211b8fa3d94518042e168779", "kind": "graph", "alt": "Three panels with two waves and their sum. With no extra way the hills of both waves meet, and the sum is twice as high. With an extra way of half a wavelength each hill meets a valley, and the sum is a flat line. With one wavelength the hills meet again, and the sum is twice as high."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-wave-meets-wave", "source": "figs/P1/p1-05-wave-meets-wave.py", "function": "wave_meets_wave", "labels": ["fig:lin-wave-meets-wave"], "sha256": "b90d1c258fe179a487517c558e11532bd28bf227879dfbd7d9eb372e201714df", "kind": "graph", "alt": "Three panels with two waves and their sum. With no extra way the hills of both waves meet, and the sum is twice as high. With an extra way of half a wavelength each hill meets a valley, and the sum is a flat line. With one wavelength the hills meet again, and the sum is twice as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

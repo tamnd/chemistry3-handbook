@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.89pt" height="254.45pt" viewBox="0 0 374.89 254.45">
 <!-- figure p1-05-element-codes from figs/P1/p1-05-element-codes.py, function element_codes; fig:lin-element-codes -->
-<metadata id="m3-figure">{"name": "p1-05-element-codes", "source": "figs/P1/p1-05-element-codes.py", "function": "element_codes", "labels": ["fig:lin-element-codes"], "sha256": "f04ecdfb3eb3aea27c1f44deb680aae85bb5e64fbfb8339bf88ced393fb86b2b", "kind": "spectrum", "alt": "Six dark strips over one scale from 380 to 780 nanometres. Hydrogen has 4 lines, helium 8, neon 16, most of them orange and red, sodium 2 yellow lines so close that they look like one, mercury 5 and lithium 3."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-element-codes", "source": "figs/P1/p1-05-element-codes.py", "function": "element_codes", "labels": ["fig:lin-element-codes"], "sha256": "b1540b1f1d35c460ac94c213b837788f535f0d49c7aafb7c71a0863b0d03e103", "kind": "spectrum", "alt": "Six dark strips over one scale from 380 to 780 nanometres. Hydrogen has 4 lines, helium 8, neon 16, most of them orange and red, sodium 2 yellow lines so close that they look like one, mercury 5 and lithium 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

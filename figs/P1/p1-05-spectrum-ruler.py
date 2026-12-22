@@ -7,6 +7,8 @@ from _p1_05 import Strip, glass
 
 from chb.figlib import BACK, FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 LEFT, RIGHT = 1.0, -12.0                 # powers of ten of a metre at the two ends
 KINDS = (("radio", 1.0, -1.0, "turns the", "nuclei in", "a magnet"),
          ("microwaves", -1.0, -3.0, "turns whole", "molecules", ""),

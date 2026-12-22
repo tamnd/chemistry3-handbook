@@ -5,6 +5,8 @@ from _p1_05 import CODES, NAMES, Strip
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 CA = ((393.37, 1.0), (396.85, 1.0), (422.67, 0.8))
 ROWS = (("Na", CODES["Na"]), ("Ca", CA), ("H", CODES["H"]))
 

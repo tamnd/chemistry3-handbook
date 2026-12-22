@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.13pt" height="189.45pt" viewBox="0 0 374.13 189.45">
 <!-- figure p1-05-sun-dark-lines from figs/P1/p1-05-sun-dark-lines.py, function sun_dark_lines; fig:lin-sun-dark-lines -->
-<metadata id="m3-figure">{"name": "p1-05-sun-dark-lines", "source": "figs/P1/p1-05-sun-dark-lines.py", "function": "sun_dark_lines", "labels": ["fig:lin-sun-dark-lines"], "sha256": "970b99853a7ab2bd5dc0dbd9dfddeb33957783ba3e1f23b950284eb81619507c", "kind": "spectrum", "alt": "Above, a rainbow band with dark lines. Below, three dark strips with the bright lines of sodium, calcium and hydrogen. Each dark line of the band stands over a bright line in one of the strips."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-sun-dark-lines", "source": "figs/P1/p1-05-sun-dark-lines.py", "function": "sun_dark_lines", "labels": ["fig:lin-sun-dark-lines"], "sha256": "21dfc2f846422e7f1fca6ee83841595a5d770fe9daf86ea9a0086cb7e4ce746b", "kind": "spectrum", "alt": "Above, a rainbow band with dark lines. Below, three dark strips with the bright lines of sodium, calcium and hydrogen. Each dark line of the band stands over a bright line in one of the strips."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,6 +5,8 @@ from _p1_05 import CODES, Strip, colour, wave
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 RED = colour(656)
 
 

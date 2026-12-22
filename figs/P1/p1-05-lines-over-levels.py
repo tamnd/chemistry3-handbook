@@ -5,6 +5,8 @@ from _p1_05 import AIR, BALMER, CODES, HC, Strip, colour, level
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 JUMPS = {3: 656.28, 4: 486.13, 5: 434.05, 6: 410.17}
 for _n, _w in JUMPS.items():
     assert abs(level(_n) - level(2) - HC / (_w * AIR)) < 0.0006

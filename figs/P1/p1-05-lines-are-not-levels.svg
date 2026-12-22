@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.36pt" height="144.71pt" viewBox="0 0 378.36 144.71">
 <!-- figure p1-05-lines-are-not-levels from figs/P1/p1-05-lines-are-not-levels.py, function lines_are_not_levels; fig:lin-lines-are-not-levels -->
-<metadata id="m3-figure">{"name": "p1-05-lines-are-not-levels", "source": "figs/P1/p1-05-lines-are-not-levels.py", "function": "lines_are_not_levels", "labels": ["fig:lin-lines-are-not-levels"], "sha256": "934f42c212ce25158fb10f9e9e46b501ea6e57d0e801acb4a3447cefd45d4d55", "kind": "drawing", "alt": "Two drawings above one strip with four lines. Drawing A has four levels, and an arrow joins each level with one line. Drawing B has five levels. Four arrows start on the upper four and all end on the lowest, and each arrow is joined with one line."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-lines-are-not-levels", "source": "figs/P1/p1-05-lines-are-not-levels.py", "function": "lines_are_not_levels", "labels": ["fig:lin-lines-are-not-levels"], "sha256": "6f917247c0f6b42c662903f0e0a21d2b647b90a46e8ccb76c1d37ad77b7c6d4c", "kind": "drawing", "alt": "Two drawings above one strip with four lines. Drawing A has four levels, and an arrow joins each level with one line. Drawing B has five levels. Four arrows start on the upper four and all end on the lowest, and each arrow is joined with one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
