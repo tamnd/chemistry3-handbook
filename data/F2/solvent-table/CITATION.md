@@ -27,3 +27,27 @@
 - The heat of vaporization at 25 °C is larger than at the boiling point. Three records have both values, and there the difference is between 3 and 10 percent.
 - A program took the values out of the records. No person has compared them yet.
 - These are values of pure substances from a collection. For a bottle in a laboratory the data sheet of that bottle counts.
+
+# The second table: layers with water
+
+`extract/layers.csv` is for the lab `lab:dis-solvents` in Chapter 8 of F2. It has ten solvents and answers two questions: does the solvent make a layer with water, and is the layer above or below? Eight of them stand in the first table too. Anisole (7519) and chlorobenzene (7964) are new. The numbers come from the sections "Density" and "Solubility" of the same service, <https://pubchem.ncbi.nlm.nih.gov/>, read on 2026-12-23.
+
+| Column | What it holds |
+| --- | --- |
+| `name`, `cid` | the name of this book, and the number in PubChem |
+| `density_g_mL`, `density_at_C` | density in g/mL, and the temperature |
+| `mixes_with_water` | `yes` when the page says "miscible with water", and `no` when it gives a solubility |
+| `source_line` | the line of the page from which the density comes |
+
+`fetch.py` looks for each of these lines in the pages again.
+
+## Why two densities for one solvent
+
+The lab compares the solvents with water at 20 °C, and four densities of the first table are for 25 °C. So this table has its own column. We took the line with four digits for 18 or 20 °C. Where the page has none, we took the line with three digits (hexane, toluene). For diethyl ether and dichloromethane the two tables differ in the fourth digit, because two depositors wrote two values.
+
+- **Toluene.** The page has 0.8623 g/cu cm "at 20 °C" and the same 0.8623 "@25 °C" from two depositors. Both cannot be right, because a liquid gets less dense when it is warmed. A third depositor has 0.867 at 68 °F (20 °C), and this agrees with 0.8623 at 25 °C. We took 0.867.
+- **Anisole** is for 18 °C, compared with water at 4 °C. In g/mL this changes the fifth digit only. The value for 20 °C is lower by about 0.002, which the lab does not use.
+
+## Two readings
+
+The numbers in `extract/layers.csv` were typed from the pages. Then a program read the density lines out of the saved pages, and `typed-again/layers.csv` has the table as it came from there. The two agreed for nine solvents. For toluene the program had taken the other line, and so we found the two values above. This row was then chosen by hand. No person has compared the table with the pages yet.
