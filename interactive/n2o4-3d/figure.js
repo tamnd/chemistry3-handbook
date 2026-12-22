@@ -1,6 +1,6 @@
 /* P2, chapter 5: N2O4 as balls and sticks that turn and open. The places are those of the record in structures/. */
 chbFigure("n2o4-3d", (function () {
-  var S = chbSpace, W = 400, H = 220, NN = 178.2;
+  var S = chbSpace, W = 400, H = 300, NN = 178.2;
   function mol(nn) {
     var h = nn / 200, a = [["N", h, 0, 0], ["O", h + 0.4516, 1.101, 0], ["O", h + 0.4516, -1.101, 0],
       ["N", -h, 0, 0], ["O", -h - 0.4516, 1.101, 0], ["O", -h - 0.4516, -1.101, 0]];
@@ -16,7 +16,7 @@ chbFigure("n2o4-3d", (function () {
     },
     draw: function (v, m, t) {
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
-        S.paint(S.molecule(mol(m.nn), { turn: v.turn, tilt: v.tilt, cx: 200, cy: 112, scale: 58 }, t.f2));
+        S.paint(S.molecule(mol(m.nn), { turn: v.turn, tilt: v.tilt, cx: 200, cy: 150, scale: 50 }, t.f2));
     },
   };
 })());
