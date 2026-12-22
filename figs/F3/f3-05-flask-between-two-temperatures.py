@@ -26,6 +26,6 @@ def flask_between_two_temperatures(c):
     c.text(f(20, 100.13), "the room", pos="center", color=MEAN)
     c.text(f(20.3, 99.94), "maker: ±0.08 mL", pos="center", color=LATER)
     c.text(f(14, 100.168), "volume, mL", pos="right", gap=0)
-    c.text(f(20, 99.852), "temperature, °C", pos="center")
+    c.text(f(20, 99.842), "temperature, °C", pos="center")
     c.path([f(t, v) for t, v in sorted(V.items())], color=READ, width=1.6)
     c.points([f(t, v) for t, v in V.items()], color=READ, r=2.0)

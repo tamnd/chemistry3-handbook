@@ -63,7 +63,7 @@ You see that a shape is a sentence about what you know. If you cannot say the se
 ## Two doubts of one flask {#sec:bud-flask}
 
 ::: example ex:bud-flask (A flask in a cool room)
-A flask of 100 mL has been made for 20 °C, and the maker allows an error of 0.08 mL [@hughes1959]. You fill it up to the line with water in a room between 17 and 23 °C. How well do you know the volume of the water, if all of it had 20 °C?
+A flask of 100 mL has been made for 20 °C, and the maker allows an error of 0.08 mL [@hughes1959]. You fill it up to the line with water in a room between 17 and 23 °C. Which volume would this water have at 20 °C, and how well do you know it?
 
 *The maker.* We know a limit, and the maker aims at the middle. We take the triangle: $0.08/\sqrt{6} = 0.033$ mL.
 

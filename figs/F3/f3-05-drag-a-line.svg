@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.97pt" height="80.24pt" viewBox="0 0 352.97 80.24">
 <!-- figure f3-05-drag-a-line from figs/F3/f3-05-drag-a-line.py, function drag_a_line; fig:bud-drag-a-line -->
-<metadata id="m3-figure">{"name": "f3-05-drag-a-line", "source": "figs/F3/f3-05-drag-a-line.py", "function": "drag_a_line", "labels": ["fig:bud-drag-a-line"], "sha256": "6607870a30c89fd0ea9a2c4a0ad7694631374be95caab0a2832461ec93ea7fc8", "kind": "graph", "alt": "Two panels with bars for the marks, the scale, the hand and the total. In the first the bar of the hand is empty, and the total is 2.58 instead of 2.62 percent. In the second the bar of the marks is empty, and the total is 1.23."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-drag-a-line", "source": "figs/F3/f3-05-drag-a-line.py", "function": "drag_a_line", "labels": ["fig:bud-drag-a-line"], "sha256": "ade7252876d0b4333035e5ed0c369b1412733e28274496112d2b2ce858258df5", "kind": "graph", "alt": "Two panels with bars for the marks, the scale, the hand and the total. In the first the bar of the hand is empty, and the total is 2.58 instead of 2.62 percent. In the second the bar of the marks is empty, and the total is 1.23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

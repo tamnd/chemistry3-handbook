@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.93pt" height="162.41pt" viewBox="0 0 338.93 162.41">
 <!-- figure f3-05-type-a from figs/F3/f3-05-type-a.py, function type_a; fig:bud-type-a -->
-<metadata id="m3-figure">{"name": "f3-05-type-a", "source": "figs/F3/f3-05-type-a.py", "function": "type_a", "labels": ["fig:bud-type-a"], "sha256": "f04822f598af118f9a6c34d25eb6160f6aa4e1011d1f1f630b4cc0c08ff279a9", "kind": "graph", "alt": "Two rows over one axis of the distance from the mean, from minus 0.3 to 0.3 grams. Above, 20 dots of single fills with a range of 0.097 grams on each side. Below, a range of 0.22 grams on each side for five fills in one cup."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-type-a", "source": "figs/F3/f3-05-type-a.py", "function": "type_a", "labels": ["fig:bud-type-a"], "sha256": "44028bb67688f04f4c579677e3ed3b9e9b106cd47d2aa4ea946b39edda3a4efa", "kind": "graph", "alt": "Two rows over one axis of the distance from the mean, from minus 0.3 to 0.3 grams. Above, 20 dots of single fills with a range of 0.097 grams on each side. Below, a range of 0.22 grams on each side for five fills in one cup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
