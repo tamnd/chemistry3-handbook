@@ -204,6 +204,33 @@ coin:
   buy: {en: "the purse", vi: "ví tiền"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "A small part that can choke: a coin never goes into the mouth and stays away from small children. The coins are counted at the end. Nobody cuts, heats or etches a coin."
+sand:
+  name: {en: "clean sand", vi: "cát sạch"}
+  words: {en: ["sand"], vi: ["cát"]}
+  kit: kitchen
+  limits:
+    high: {amount: 50 g}
+  buy: {en: "a shop for toys or for aquariums", vi: "cửa hàng đồ chơi hoặc cửa hàng cá cảnh"}
+  disposal: {en: "the waste bin, never the sink", vi: "thùng rác, không bao giờ đổ vào bồn rửa"}
+  note: "Washed sand with grains that one can see, never fine quartz powder. It is poured slowly and near the bowl, and nobody blows at it, because the dust is bad for the lungs. Glasses on. In the sink it blocks the pipe."
+paper-clips:
+  name: {en: "steel paper clips", vi: "kẹp giấy bằng thép"}
+  words: {en: ["paper clip", "paper clips"], vi: ["kẹp giấy"]}
+  kit: kitchen
+  limits:
+    high: {amount: 10 pieces}
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Counted before and after the lab, and no small child is in the room, above all not when a magnet is on the same table. Nobody cuts them. When one is swallowed, call the emergency number at once and go to a hospital."
+magnet:
+  name: {en: "large weak magnet", vi: "nam châm lớn, lực yếu"}
+  words: {en: ["magnet", "magnets"], vi: ["nam châm"]}
+  kit: kitchen
+  limits:
+    high: {amount: 1 piece}
+  buy: {en: "the door of the fridge", vi: "cửa tủ lạnh"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "One large and weak magnet, never a small strong one, and never two. A magnet and a piece of steel, or two magnets, can pull at each other through the walls of the gut of a child who swallows them. It is counted before and after the lab. When one is swallowed, call the emergency number at once and go to a hospital. No iron filings."
 aluminium-foil:
   name: {en: "aluminium foil", vi: "giấy nhôm"}
   words: {en: ["aluminium foil", "kitchen foil", "foil"], vi: ["giấy nhôm", "giấy bạc"]}

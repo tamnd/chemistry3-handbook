@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-retinol-e from figs/F4/f4-11-retinol-e.py, function retinol; fig:han-retinol -->
-<metadata id="m3-figure">{"name": "f4-11-retinol-e", "source": "figs/F4/f4-11-retinol-e.py", "function": "retinol", "labels": ["fig:han-retinol"], "sha256": "a869a7484e7cbcce60585f7ee4d2b2ecc8ae272cdc034d31a7452b165e8b861f", "kind": "structure", "alt": "The skeletal formula of retinol: a ring of six with one double bond, and a chain with four double bonds. Each double bond of the chain has the letter E. The one in the ring has none."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-retinol-e", "source": "figs/F4/f4-11-retinol-e.py", "function": "retinol", "labels": ["fig:han-retinol"], "sha256": "a90d64c35f07dca325ee4bec761ec45d4d3dce33eec1cfd82b64bca757520cbe", "kind": "structure", "alt": "The skeletal formula of retinol: a ring of six with one double bond, and a chain with four double bonds. Each double bond of the chain has the letter E. The one in the ring has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

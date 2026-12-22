@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="120.74pt" viewBox="0 0 378.1 120.74">
 <!-- figure p2-09-four-liquids from figs/P2/p2-09-four-liquids.py, function four_liquids; fig:buf-four-liquids -->
-<metadata id="m3-figure">{"name": "p2-09-four-liquids", "source": "figs/P2/p2-09-four-liquids.py", "function": "four_liquids", "labels": ["fig:buf-four-liquids"], "sha256": "c069b9f397d9e10e039c6230560a302675e41428f8396db733fa59e57a68e9bc", "kind": "graph", "alt": "Four rows on one axis of the pH from 1 to 13. A dot is the start, and an arrow goes to the pH after 1 mmol of strong acid and another to the pH after 1 mmol of strong base. Water goes from 7 to 2 and to 12. Ethanoic acid goes from 2.88 to 2.00 and 3.81. Ethanoate goes from 8.88 to 5.71 and 12.00. The mixture of both stays between 4.67 and 4.85."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-four-liquids", "source": "figs/P2/p2-09-four-liquids.py", "function": "four_liquids", "labels": ["fig:buf-four-liquids"], "sha256": "3a4f51864a775d8d10cc3dabd2c3c670c7a4e4dea0e4577ddf8910b6692f7d6b", "kind": "graph", "alt": "Four rows on one axis of the pH from 1 to 13. A dot is the start, and an arrow goes to the pH after 1 mmol of strong acid and another to the pH after 1 mmol of strong base. Water goes from 7 to 2 and to 12. Ethanoic acid goes from 2.88 to 2.00 and 3.81. Ethanoate goes from 8.88 to 5.71 and 12.00. The mixture of both stays between 4.67 and 4.85."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -127,12 +127,12 @@
 <path fill="#b3472f" stroke-width="1.369" stroke="#b3472f" stroke-miterlimit="10" d="M 6.09 0 L 2.27 1.4 L 3.56 0 L 2.27 -1.4 Z M 6.09 0 " transform="matrix(-0.998, 0, 0, 0.998, 212.814, 65.937)"/>
 <path fill="none" stroke-width="2.59" stroke="#2f5d9b" stroke-miterlimit="10" d="M 271.42 -63.53 L 329.97 -63.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.563)"/>
 <path fill="#2f5d9b" stroke-width="1.369" stroke="#2f5d9b" stroke-miterlimit="10" d="M 6.09 0 L 2.27 1.4 L 3.56 0 L 2.27 -1.4 Z M 6.09 0 " transform="matrix(0.998, 0, 0, -0.998, 324.23, 65.937)"/>
-<path fill="none" stroke-width="4.981" stroke="#b3472f" stroke-miterlimit="10" d="M 187.54 -88.75 L 185.78 -88.75 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.563)"/>
-<path fill="none" stroke-width="4.981" stroke="#2f5d9b" stroke-miterlimit="10" d="M 187.54 -88.75 L 189.33 -88.75 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.563)"/>
+<path fill="none" stroke-width="8.966" stroke="#b3472f" stroke-miterlimit="10" d="M 187.54 -88.75 L 185.78 -88.75 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.563)"/>
+<path fill="none" stroke-width="8.966" stroke="#2f5d9b" stroke-miterlimit="10" d="M 187.54 -88.75 L 189.33 -88.75 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.563)"/>
 <path fill="#1f2328" d="M 233.84 15.57 C 233.84 13.93 232.5 12.59 230.86 12.59 C 229.21 12.59 227.87 13.93 227.87 15.57 C 227.87 17.22 229.21 18.55 230.86 18.55 C 232.5 18.55 233.84 17.22 233.84 15.57 Z M 233.84 15.57 "/>
 <path fill="#1f2328" d="M 150.21 40.74 C 150.21 39.09 148.88 37.76 147.23 37.76 C 145.59 37.76 144.25 39.09 144.25 40.74 C 144.25 42.39 145.59 43.72 147.23 43.72 C 148.88 43.72 150.21 42.39 150.21 40.74 Z M 150.21 40.74 "/>
 <path fill="#1f2328" d="M 272.01 65.94 C 272.01 64.29 270.68 62.96 269.03 62.96 C 267.38 62.96 266.05 64.29 266.05 65.94 C 266.05 67.59 267.38 68.92 269.03 68.92 C 270.68 68.92 272.01 67.59 272.01 65.94 Z M 272.01 65.94 "/>
-<path fill="#1f2328" d="M 188.33 91.11 C 188.33 89.46 187 88.12 185.35 88.12 C 183.71 88.12 182.37 89.46 182.37 91.11 C 182.37 92.75 183.71 94.09 185.35 94.09 C 187 94.09 188.33 92.75 188.33 91.11 Z M 188.33 91.11 "/>
+<path fill="#1f2328" d="M 186.45 91.11 C 186.45 90.5 185.96 90.01 185.35 90.01 C 184.75 90.01 184.26 90.5 184.26 91.11 C 184.26 91.71 184.75 92.2 185.35 92.2 C 185.96 92.2 186.45 91.71 186.45 91.11 Z M 186.45 91.11 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="106.918" y="114.941"/>
 </g>

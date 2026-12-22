@@ -1,6 +1,6 @@
 # Releasing the handbook
 
-A release of chemistry3-handbook is a tag `vX.Y.Z` on main with the PDF and the EPUB of each volume that has a written chapter, in English, and in Vietnamese when the volume is whole in that language. The workflow [books.yml](../.github/workflows/books.yml) builds the books and makes the release when the tag is pushed.
+A release of chemistry3-handbook is a tag `vX.Y.Z` with the PDF and the EPUB of each volume that has a written chapter, in English, and in Vietnamese when the volume is whole in that language. The workflow [books.yml](../.github/workflows/books.yml) builds the books and makes the release when the tag is pushed.
 
 **Two places have the books:**
 
@@ -11,7 +11,7 @@ The release v0.1.0 has no book, because no chapter was on main. A chapter now co
 
 The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com from a workstation. The workflow [site.yml](../.github/workflows/site.yml) builds the whole website with its checks each day on main and before the tag of a patch release, and it deploys nothing. It finds faults that `chb check` does not see, such as a sign that KaTeX does not take or a link to a place that is gone.
 
-**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes on a branch, runs CI and the full build of the website on the branch, merges it with a pull request, tags the commit on main and waits for the books. Other pull requests can come to main at the same time. A change that comes in during the last minute is in the books of the release, and its note is in the next one. When CI or the build of the website is red, it stops, and main has a fault to repair. When an issue with the label `safety` is open, it stops as well and names the issue, because a sentence that can hurt a reader must not go into a book. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release. The setting "Allow GitHub Actions to create and approve pull requests" of the repository must be on.
+**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes on a branch, runs CI and the full build of the website on the branch, merges it with a pull request, tags the commit that it tested and waits for the books. Other pull requests can come to main at the same time. Such a change is not in the books of the release, because nothing tested it together with the rest. The change and its note are in the next release. When CI or the build of the website is red, it stops, and main has a fault to repair. When an issue with the label `safety` is open, it stops as well and names the issue, because a sentence that can hurt a reader must not go into a book. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release. The setting "Allow GitHub Actions to create and approve pull requests" of the repository must be on.
 
 ## When to release
 

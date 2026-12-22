@@ -91,4 +91,26 @@ def land(c, x, y, w, window=(-180, 180, -56, 78), stretch=1.0, fill="#E7E5DF"):
     return at, h
 
 
-__all__ = ["COUNT", "HUE", "MARK", "MINUS", "ORIGIN", "PLUS", "ROOTS", "STEMS", "STRUT", "VIOLET", "land", "page", "pale", "tag", "temporary", "tint", "word"]
+def triangle(c, x, y, r, digit, letters="", colour=MARK):
+    """The code of a plastic: a triangle with its middle at (x, y), a digit in it and letters below."""
+    ends = [(x + r * u, y + r * v) for u, v in ((0, 1), (-0.866, -0.5), (0.866, -0.5))]
+    c.polygon(ends, fill=tint(colour, 0.88), color=colour, width=2.0)
+    c.text((x, y - 0.06 * r), STRUT + rf"\textbf{{{digit}}}", color=colour)
+    if letters:
+        c.text((x, y - 0.5 * r - 0.3), STRUT + letters, color=colour)
+
+
+# the milestone: the one field that the reader gets in each of the 60 rows of data/F4/f4-names
+GIVEN = {
+    "name": (3, 6, 9, 12, 22, 24, 27, 30, 34, 36, 40, 47, 49, 50, 53),
+    "formula": (2, 4, 5, 7, 8, 10, 11, 16, 17, 18, 23, 25, 28, 29, 33),
+    "drawing": (14, 19, 21, 26, 32, 37, 39, 41, 42, 45, 51, 54, 55, 56, 59),
+    "line": (1, 13, 15, 20, 31, 35, 38, 43, 44, 46, 48, 52, 57, 58, 60),
+}
+NO_LINE = (7, 11, 21, 22, 23, 24)                        # solids and complexes: the line is only read
+assert sorted(sum(GIVEN.values(), ())) == list(range(1, 61)) and all(len(v) == 15 for v in GIVEN.values())
+assert not set(NO_LINE) & set(GIVEN["line"])
+
+CJK = r"{\fontspec{FandolSong-Regular.otf} %s}"          # Chinese and Japanese characters in a text of a figure
+
+__all__ = ["CJK", "COUNT", "GIVEN", "HUE", "MARK", "MINUS", "NO_LINE", "ORIGIN", "PLUS", "ROOTS", "STEMS", "STRUT", "VIOLET", "land", "page", "pale", "tag", "temporary", "tint", "triangle", "word"]

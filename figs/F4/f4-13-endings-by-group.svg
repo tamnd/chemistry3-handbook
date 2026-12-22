@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.9pt" height="179.53pt" viewBox="0 0 328.9 179.53">
 <!-- figure f4-13-endings-by-group from figs/F4/f4-13-endings-by-group.py, function endings_by_group; fig:wor-endings -->
-<metadata id="m3-figure">{"name": "f4-13-endings-by-group", "source": "figs/F4/f4-13-endings-by-group.py", "function": "endings_by_group", "labels": ["fig:wor-endings"], "sha256": "b6d7dcb6971a9a382857411b57712ca0cc27c8e68be7f803fc0fe85164f27c20", "kind": "periodic-table", "alt": "The periodic table with three colours. Columns 1 to 16 and the two rows below: new names end in -ium. Column 17: -ine. Column 18: -on."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-endings-by-group", "source": "figs/F4/f4-13-endings-by-group.py", "function": "endings_by_group", "labels": ["fig:wor-endings"], "sha256": "e3657613c400e16da257208c4ec232a5ce51fb0442af1367f68ae29e73c62eee", "kind": "periodic-table", "alt": "The periodic table with three colours. Columns 1 to 16 and the two rows below: new names end in -ium. Column 17: -ine. Column 18: -on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

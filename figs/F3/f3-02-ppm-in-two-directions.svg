@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.18pt" height="55.72pt" viewBox="0 0 372.18 55.72">
 <!-- figure f3-02-ppm-in-two-directions from figs/F3/f3-02-ppm-in-two-directions.py, function ppm_in_two_directions; fig:usi-ppm-in-two-directions -->
-<metadata id="m3-figure">{"name": "f3-02-ppm-in-two-directions", "source": "figs/F3/f3-02-ppm-in-two-directions.py", "function": "ppm_in_two_directions", "labels": ["fig:usi-ppm-in-two-directions"], "sha256": "0ee92c5385b15e6633b8e2cfc18adc0149af06ae769a75a121050b9daefd8eb4", "kind": "drawing", "alt": "Two pairs of bars. For carbon dioxide the bar by count has 420 and the bar by mass is longer, 638. For helium the bar by count has 5.24 and the bar by mass is much shorter, 0.72."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-ppm-in-two-directions", "source": "figs/F3/f3-02-ppm-in-two-directions.py", "function": "ppm_in_two_directions", "labels": ["fig:usi-ppm-in-two-directions"], "sha256": "4ac9c52b500af71bf0ba98eb8b2a3c3d57ec4a8860f01c6591ad56802ad56637", "kind": "drawing", "alt": "Two pairs of bars. For carbon dioxide the bar by count has 420 and the bar by mass is longer, 638. For helium the bar by count has 5.24 and the bar by mass is much shorter, 0.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

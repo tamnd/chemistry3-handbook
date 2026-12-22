@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-geraniol-and-nerol from figs/F4/f4-11-geraniol-and-nerol.py, function two_alcohols; fig:han-geraniol -->
-<metadata id="m3-figure">{"name": "f4-11-geraniol-and-nerol", "source": "figs/F4/f4-11-geraniol-and-nerol.py", "function": "two_alcohols", "labels": ["fig:han-geraniol"], "sha256": "916ca6385c5aad74688640979ed118c3ec8c64464f6f8f4285c0a492b1aeeca2", "kind": "structure", "alt": "Skeletal formulas of geraniol and nerol. At the double bond beside the CH2OH group a dot marks the higher neighbour of each end. In geraniol the two dots are on opposite sides, and in nerol on the same side. The other double bond ends in two CH3 groups and has no letter."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-geraniol-and-nerol", "source": "figs/F4/f4-11-geraniol-and-nerol.py", "function": "two_alcohols", "labels": ["fig:han-geraniol"], "sha256": "969cea1007d2cef53c7b147d3b8a09d91bd1d92888268880abd4e76c9e5ec03e", "kind": "structure", "alt": "Skeletal formulas of geraniol and nerol. At the double bond beside the CH2OH group a dot marks the higher neighbour of each end. In geraniol the two dots are on opposite sides, and in nerol on the same side. The other double bond ends in two CH3 groups and has no letter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -80,7 +80,7 @@ Go through the lines of @fig:mak-label.
 - *The name in words.* A chemist can read the formula, and the person who cleans the shelf perhaps cannot.
 - *The day on which it has to go.* This solution takes up carbon dioxide from the air, so its number does not last.
 
-The bottle is of glass, and a base takes a little of the wall into the solution. It belongs into polyethylene.
+The bottle is of glass, and a base takes a little of the wall into the solution. The solution should be kept in polyethylene.
 
 What happens to such a bottle? Nobody opens it and nobody tests by smell or by hand what is in it. It goes to the person who is responsible for the laboratory, and from there into the waste for bases. It cost a few coins to make, and it costs more to get rid of. The label would have cost half a minute.
 :::

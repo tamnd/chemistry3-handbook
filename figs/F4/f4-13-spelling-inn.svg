@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="122.47pt" viewBox="0 0 302.5 122.47">
 <!-- figure f4-13-spelling-inn from figs/F4/f4-13-spelling-inn.py, function spelling_inn; fig:wor-spelling -->
-<metadata id="m3-figure">{"name": "f4-13-spelling-inn", "source": "figs/F4/f4-13-spelling-inn.py", "function": "spelling_inn", "labels": ["fig:wor-spelling"], "sha256": "03ba9257957de58f2f54918bce45a03b887ece70e32da0f967cd38a721eae08d", "kind": "drawing", "alt": "Four rules of spelling. ae and oe become e, as oestradiol becomes estradiol. ph becomes f, as cephalexin becomes cefalexin. y becomes i, as acyclovir becomes aciclovir. th becomes t."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-spelling-inn", "source": "figs/F4/f4-13-spelling-inn.py", "function": "spelling_inn", "labels": ["fig:wor-spelling"], "sha256": "6e40ee5d6cefae60c94db7c6c6facf198f1587c9f61a5a71f802de7dc42c4478", "kind": "drawing", "alt": "Four rules of spelling. ae and oe become e, as oestradiol becomes estradiol. ph becomes f, as cephalexin becomes cefalexin. y becomes i, as acyclovir becomes aciclovir. th becomes t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

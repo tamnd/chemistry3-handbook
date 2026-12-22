@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.88pt" height="61.23pt" viewBox="0 0 370.88 61.23">
 <!-- figure f3-02-mole-before-and-after from figs/F3/f3-02-mole-before-and-after.py, function mole_before_and_after; fig:usi-mole-before-and-after -->
-<metadata id="m3-figure">{"name": "f3-02-mole-before-and-after", "source": "figs/F3/f3-02-mole-before-and-after.py", "function": "mole_before_and_after", "labels": ["fig:usi-mole-before-and-after"], "sha256": "4977e04cb8ed639b4f9bb8c86baf85dc1062b256c5223a9f5f570ba38842abae", "kind": "drawing", "alt": "Two rows with a mass at the left and a number of atoms at the right, joined by the word are. Before 2019 the mass, 12 grams, has the lock, and the number 602,214,085,700,000,000,000,000 is measured. Since 2019 the number 602,214,076,000,000,000,000,000 has the lock, and the mass, 12.000 000 013 grams, is measured."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-mole-before-and-after", "source": "figs/F3/f3-02-mole-before-and-after.py", "function": "mole_before_and_after", "labels": ["fig:usi-mole-before-and-after"], "sha256": "b58a36ac8415b1b381ba798e27db85ff27acb32ffdea8d8d943d7028be2e6ba2", "kind": "drawing", "alt": "Two rows with a mass at the left and a number of atoms at the right, joined by the word are. Before 2019 the mass, 12 grams, has the lock, and the number 602,214,085,700,000,000,000,000 is measured. Since 2019 the number 602,214,076,000,000,000,000,000 has the lock, and the mass, 12.000 000 013 grams, is measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
