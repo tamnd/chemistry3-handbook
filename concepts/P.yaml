@@ -682,6 +682,14 @@
   home: P2/08-give-a-proton-take-a-proton/03-ph
   prerequisites: [acid, base]
   first_met: S10
+- id: acid-constant
+  term:
+    en: acid constant
+    vi: hằng số acid
+  forms:
+    en: [acid constants]
+  home: P2/08-give-a-proton-take-a-proton/04-strong-is-not-concentrated
+  prerequisites: [acid, equilibrium-constant]
 - id: buffer-solution
   term:
     en: buffer solution

@@ -24,3 +24,10 @@ title: Solutions
 3. No. The first litre has 1000 µmol of oxonium and the second one 10 µmol. Together this is 1010 µmol in two litres, or $5.05\times10^{-4}$ mol/L, and the pH is 3.30. Add amounts, never pH values.
 4. No. The curve is at 6.35 for 75 °C, so this water is neutral.
 :::
+
+::: answer chk:strong-is-not-concentrated
+1. Nitric acid is the strong one, and it is dilute. Ethanoic acid is the weak one, and it is concentrated.
+2. There were 12 molecules, and 4 are split, one third. In the larger box each particle meets a partner less often, and $K_\mathrm{a}$ must stay the same, so more molecules split. The number of whole ones goes down.
+3. $\mathrm{p}K_\mathrm{b} = 14.00 - 9.25 = 4.75$, so $K_\mathrm{b} = 10^{-4.75} = 1.8\times10^{-5}$.
+4. Basic. The ethanoate ion is the base of a weak acid. It takes a few protons from water and leaves $\ce{OH-}$. The sodium ion does nothing.
+:::

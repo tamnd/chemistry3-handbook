@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.78pt" height="252.07pt" viewBox="0 0 353.78 252.07">
 <!-- figure p2-08-proton-relay from figs/P2/p2-08-proton-relay.py, function proton_relay; fig:pro-proton-relay -->
-<metadata id="m3-figure">{"name": "p2-08-proton-relay", "source": "figs/P2/p2-08-proton-relay.py", "function": "proton_relay", "labels": ["fig:pro-proton-relay"], "sha256": "5994cdc316e019b3d63247ba812f63df710e0ba4492123a32783fe8b2f6df11f", "kind": "particles", "alt": "Four rows, each with the same chain of five water molecules. In the first row the molecule at the left end has three hydrogen atoms and a plus sign. In the second row the second molecule has the plus sign, in the third row the third one, and in the last row the molecule at the right end. The marked proton moved once, from the second molecule to the third."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-proton-relay", "source": "figs/P2/p2-08-proton-relay.py", "function": "proton_relay", "labels": ["fig:pro-proton-relay"], "sha256": "41962acc5fb39a330ebabd7d5521e922d7897635b21031c985fa666e0e7b5237", "kind": "particles", "alt": "Four rows, each with the same chain of five water molecules. In the first row the molecule at the left end has three hydrogen atoms and a plus sign. In the second row the second molecule has the plus sign, in the third row the third one, and in the last row the molecule at the right end. The marked proton moved once, from the second molecule to the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
