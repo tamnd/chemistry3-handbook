@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.59pt" viewBox="0 0 378.1 190.59">
 <!-- figure p2-08-kw-hyperbola from figs/P2/p2-08-kw-hyperbola.py, function kw_hyperbola; fig:pro-kw-hyperbola -->
-<metadata id="m3-figure">{"name": "p2-08-kw-hyperbola", "source": "figs/P2/p2-08-kw-hyperbola.py", "function": "kw_hyperbola", "labels": ["fig:pro-kw-hyperbola"], "sha256": "ac0a4160ca485e796a3a5e4b196916025d16a5bddf4f97d357e8683b6ae3b860", "kind": "graph", "alt": "Two graphs of the concentration of OH- against that of H3O+. Left, with normal axes up to 5 times ten to the minus 7: a curve that comes down steeply and flattens, through the point 1, 1 of pure water. Right, with axes in powers of ten from ten to the minus 14 to 1: a straight falling line, with pure water in the middle, a solution of hydrochloric acid at the lower right and lime water at the upper left."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-kw-hyperbola", "source": "figs/P2/p2-08-kw-hyperbola.py", "function": "kw_hyperbola", "labels": ["fig:pro-kw-hyperbola"], "sha256": "66ab77c2c1a549eecd1dbb2f5c96d1d20aac7cdbc05c0c78008d599da38ec42e", "kind": "graph", "alt": "Two graphs of the concentration of OH- against that of H3O+. Left, with normal axes up to 5 times ten to the minus 7: a curve that comes down steeply and flattens, through the point 1, 1 of pure water. Right, with axes in powers of ten from ten to the minus 14 to 1: a straight falling line, with pure water in the middle, a solution of hydrochloric acid at the lower right and lime water at the upper left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

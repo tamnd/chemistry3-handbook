@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.22pt" height="171.39pt" viewBox="0 0 294.22 171.39">
 <!-- figure p2-08-kw-with-temperature from figs/P2/p2-08-kw-with-temperature.py, function kw_with_temperature; fig:pro-kw-with-temperature -->
-<metadata id="m3-figure">{"name": "p2-08-kw-with-temperature", "source": "figs/P2/p2-08-kw-with-temperature.py", "function": "kw_with_temperature", "labels": ["fig:pro-kw-with-temperature"], "sha256": "92ef5fbd2f7316ed59dc730358a451ab2c344700ad119d34c885c5dd3e425cc3", "kind": "graph", "alt": "The pH of neutral water against temperature. It falls in a gentle curve from 7.5 at 0 degrees over 7.0 at 25 degrees and 6.6 at 50 degrees to 6.1 at 100 degrees. Above the curve a solution is basic, below it acidic."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-kw-with-temperature", "source": "figs/P2/p2-08-kw-with-temperature.py", "function": "kw_with_temperature", "labels": ["fig:pro-kw-with-temperature"], "sha256": "b309f082797f90d727016e011404545d334b12a1336841476d4709329fca7420", "kind": "graph", "alt": "The pH of neutral water against temperature. It falls in a gentle curve from 7.5 at 0 degrees over 7.0 at 25 degrees and 6.6 at 50 degrees to 6.1 at 100 degrees. Above the curve a solution is basic, below it acidic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
