@@ -28,6 +28,12 @@ figures:
   - s13-06-potassium-starts-a-new-one
   - s13-06-shells-one-to-twenty
   - s13-06-full-shell-is-a-count
+  - s13-06-misconception-wants-eight
+  - s13-06-lab-strips
+  - s13-06-lab-nine-strangers-graph
+  - s13-06-summary-price-to-shell
+  - s13-06-problem-two-strangers
+  - s13-06-problem-judge-shells
 sims: []
 data: [P1/moore-1958]
 sources: [moore1958, kramida2024, taber2003, tan2009]
