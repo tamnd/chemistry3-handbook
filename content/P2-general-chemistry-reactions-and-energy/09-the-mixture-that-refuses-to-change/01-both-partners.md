@@ -45,6 +45,12 @@ You may think that the acid is there for the show, and that a base like ethanoat
 | 10 mmol ethanoate | 8.88 | 5.71 | 12.00 |
 | 10 mmol of each | 4.76 | 4.67 | 4.85 |
 
+@fig:buf-four-liquids draws these numbers.
+
+::: figure fig:buf-four-liquids {fig=p2-09-four-liquids width=1}
+A dot is the start. The arrows show where \qty{1.0}{mmol} of strong acid or of strong base sends the pH of 100 mL. The last row has room for two short bars only.
+:::
+
 The second row has a partner for the base only. Acid goes straight through, and the pH ends where it ends in water. The third row is its mirror. It takes all the acid in, as you hoped, and still the pH drops by more than three steps. Why does it, if no free proton is left? Because at the start there was almost no ethanoic acid in the glass, and now there is a millimole. That is 1,300 times as much as before. In the last row the same millimole joins ten that were there before, and nobody notices.
 
 That is the whole trick, and it has two halves. Each partner takes one kind of visitor. And because there is much of *both*, one more or one less is a small change.
@@ -71,7 +77,7 @@ Three recipes for 200 mL of the same buffer, with 10 mmol of each partner. The s
 
 Look at the middle way. There are \qty{20}{mmol} of the weak acid and only \qty{10}{mmol} of sodium hydroxide. The hydroxide turns half of the acid into its base, and half stays. In the third way hydrochloric acid turns half of the base into the acid. The word *half* matters. With \qty{20}{mmol} of sodium hydroxide all of the acid would be gone, and the glass would hold one partner only.
 
-This also tells you what is not a buffer, even if the label reads "weak acid and strong base". Always do the reaction first, in millimoles. Then look at what is left.
+This also tells you what is not a buffer, even if the label reads "weak acid and strong base". Always do the reaction first, in millimoles. Then look at what is left. @fig:buf-left-over does it for the two glasses of the example.
 
 ::: example ex:buf-is-it-one (Is it a buffer?)
 A student mixes 50 mL of ammonia with \qty{0.10}{mol/L} and 30 mL of hydrochloric acid with \qty{0.10}{mol/L}. A second one takes 50 mL of each.
@@ -79,6 +85,10 @@ A student mixes 50 mL of ammonia with \qty{0.10}{mol/L} and 30 mL of hydrochlori
 *First glass.* There are \qty{5.0}{mmol} of $\ce{NH3}$ and \qty{3.0}{mmol} of $\ce{H3O+}$. The reaction $\ce{NH3 + H3O+ -> NH4+ + H2O}$ goes nearly to the end, with $K = 10^{9.25}$. What is left is \qty{2.0}{mmol} of $\ce{NH3}$ and \qty{3.0}{mmol} of $\ce{NH4+}$. Both partners are there. It is a buffer.
 
 *Second glass.* Now \qty{5.0}{mmol} meet \qty{5.0}{mmol}. All the ammonia becomes $\ce{NH4+}$, and nobody is left to take the next proton. It is a solution of ammonium chloride and no buffer.
+:::
+
+::: figure fig:buf-left-over {fig=p2-09-left-over width=1}
+The two glasses in millimoles, before and after the reaction. In the first there is some ammonia left beside the ammonium ion. In the second there is none.
 :::
 
 Our second cup was made in the middle way. It had one gram of citric acid in it and a little more of baking soda, which is a base. It foamed, and when the foam was gone, the last proton of the citric acid was only partly taken. So both partners were there, without colour and without smell.

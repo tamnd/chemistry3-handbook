@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="96.36pt" viewBox="0 0 377.76 96.36">
 <!-- figure f3-02-ppm-ladder from figs/F3/f3-02-ppm-ladder.py, function ppm_ladder; fig:usi-ppm-ladder -->
-<metadata id="m3-figure">{"name": "f3-02-ppm-ladder", "source": "figs/F3/f3-02-ppm-ladder.py", "function": "ppm_ladder", "labels": ["fig:usi-ppm-ladder"], "sha256": "158aa1a751b7e90ff4c9d63b10a8a525f9703b00efcbcbe00ba51828fd1b42da", "kind": "graph", "alt": "A ruler from one hundredth at the left to one billionth at the right. Points stand on it for a sugar cube in a mug of 400 grams, 1 percent, in a pot of 4 kilograms, 1 per mille, in a bath of 160 kilograms, 25 ppm, in a tank of 4 tonnes, 1 ppm, and in a pool of 2500 tonnes, 1.6 ppb."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-ppm-ladder", "source": "figs/F3/f3-02-ppm-ladder.py", "function": "ppm_ladder", "labels": ["fig:usi-ppm-ladder"], "sha256": "48edf0f16422655ba985ac23707db53f6da973df680cf752a8394dca374d17a4", "kind": "graph", "alt": "A ruler from one hundredth at the left to one billionth at the right. Points stand on it for a sugar cube in a mug of 400 grams, 1 percent, in a pot of 4 kilograms, 1 per mille, in a bath of 160 kilograms, 25 ppm, in a tank of 4 tonnes, 1 ppm, and in a pool of 2500 tonnes, 1.6 ppb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

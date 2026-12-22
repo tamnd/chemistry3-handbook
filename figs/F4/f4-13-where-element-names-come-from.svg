@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.92pt" height="208.42pt" viewBox="0 0 376.92 208.42">
 <!-- figure f4-13-where-element-names-come-from from figs/F4/f4-13-where-element-names-come-from.py, function where_element_names_come_from; fig:wor-origins -->
-<metadata id="m3-figure">{"name": "f4-13-where-element-names-come-from", "source": "figs/F4/f4-13-where-element-names-come-from.py", "function": "where_element_names_come_from", "labels": ["fig:wor-origins"], "sha256": "659e92f05b04e42ed66a9c1a395d3b99a10e8392a3fb981dc05eccf7dd488723", "kind": "periodic-table", "alt": "The periodic table in five colours by the origin of the name: 28 places, 16 persons, 16 gods, heroes or things in the sky, 31 properties, and 27 names from a mineral, another substance or an old word. The persons stand mostly in the last row."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-where-element-names-come-from", "source": "figs/F4/f4-13-where-element-names-come-from.py", "function": "where_element_names_come_from", "labels": ["fig:wor-origins"], "sha256": "cb8d5ef11ca4dee18853c54969afbe683e4921d37571bacd9edc41f498826cc5", "kind": "periodic-table", "alt": "The periodic table in five colours by the origin of the name: 28 places, 16 persons, 16 gods, heroes or things in the sky, 31 properties, and 27 names from a mineral, another substance or an old word. The persons stand mostly in the last row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

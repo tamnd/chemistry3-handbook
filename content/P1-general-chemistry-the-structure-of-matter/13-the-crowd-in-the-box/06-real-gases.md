@@ -18,7 +18,7 @@ Near 1 bar both gases keep the law. Then they part. Carbon dioxide drops below t
 
 Go back to the box of section 3. Its balls had two properties that no molecule has. They were points, without size. And they took no notice of each other. @fig:gas-size-and-pull puts both things right.
 
-::: figure fig:gas-size-and-pull {fig=p1-13-size-and-pull width=1}
+::: figure fig:gas-size-and-pull {fig=p1-13-size-and-pull width=1 interactive=sticky-balls}
 Not to scale: these balls are far too close for a gas. (a) A ball with a size keeps the centres of the others out of a ring around it. The dashed ball touches the ring's owner and cannot come nearer. (b) A ball that flies to the wall has neighbours behind it and none in front. Their pull slows it down.
 :::
 

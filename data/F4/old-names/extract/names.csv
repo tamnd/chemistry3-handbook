@@ -1,0 +1,31 @@
+no,old_name,systematic_name,formula,smiles,inchikey,pubchem,seen_in
+1,toluene,methylbenzene,C7H8,CC1=CC=CC=C1,YXFVVABEGXRONW-UHFFFAOYSA-N,1140,paint thinner
+2,p-xylene,"1,4-dimethylbenzene",C8H10,CC1=CC=C(C=C1)C,URLKBWYHVLBVBO-UHFFFAOYSA-N,7809,raw material for polyester
+3,styrene,ethenylbenzene,C8H8,C=CC1=CC=CC=C1,PPBRXRYQALVLMV-UHFFFAOYSA-N,7501,polystyrene foam
+4,cumene,propan-2-ylbenzene,C9H12,CC(C)C1=CC=CC=C1,RWGFKTVRMDUZSP-UHFFFAOYSA-N,7406,raw material for phenol
+5,phenol,benzenol,C6H6O,C1=CC=C(C=C1)O,ISWSIDIOOBJBQZ-UHFFFAOYSA-N,996,the old disinfectant carbolic acid
+6,anisole,methoxybenzene,C7H8O,COC1=CC=CC=C1,RDOXTESZEPMUJZ-UHFFFAOYSA-N,7519,perfumes
+7,aniline,benzenamine,C6H7N,C1=CC=C(C=C1)N,PAYRUJLWNCNPSJ-UHFFFAOYSA-N,6115,raw material for dyes
+8,benzaldehyde,benzenecarbaldehyde,C7H6O,C1=CC=C(C=C1)C=O,HUMNYLRZRPPJDN-UHFFFAOYSA-N,240,smell of bitter almonds
+9,acetophenone,1-phenylethan-1-one,C8H8O,CC(=O)C1=CC=CC=C1,KWOLFJPFCHCOCG-UHFFFAOYSA-N,7410,perfumes and soaps
+10,benzoic acid,benzenecarboxylic acid,C7H6O2,C1=CC=C(C=C1)C(=O)O,WPYMKLBDIGXBTP-UHFFFAOYSA-N,243,preservative in food
+11,salicylic acid,2-hydroxybenzoic acid,C7H6O3,C1=CC=C(C(=C1)C(=O)O)O,YGSDEFSMJLZEOE-UHFFFAOYSA-N,338,skin care
+12,vanillin,4-hydroxy-3-methoxybenzaldehyde,C8H8O3,COC1=C(C=CC(=C1)C=O)O,MWOOGOJBHIARFG-UHFFFAOYSA-N,1183,vanilla
+13,thymol,5-methyl-2-(propan-2-yl)phenol,C10H14O,CC1=CC(=C(C=C1)C(C)C)O,MGSRCZKZVOBKFT-UHFFFAOYSA-N,6989,oil of thyme
+14,eugenol,2-methoxy-4-(prop-2-en-1-yl)phenol,C10H12O2,COC1=C(C=CC(=C1)CC=C)O,RRAFCDWBNXTKKO-UHFFFAOYSA-N,3314,cloves
+15,menthol,5-methyl-2-(propan-2-yl)cyclohexan-1-ol,C10H20O,CC1CCC(C(C1)O)C(C)C,NOOLISFMXDJSKH-UHFFFAOYSA-N,1254,peppermint
+16,caffeine,"1,3,7-trimethylpurine-2,6-dione",C8H10N4O2,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,RYYVLZVUVIJVGH-UHFFFAOYSA-N,2519,coffee and tea
+17,theobromine,"3,7-dimethylpurine-2,6-dione",C7H8N4O2,CN1C=NC2=C1C(=O)NC(=O)N2C,YAPQBXQYLJRXSA-UHFFFAOYSA-N,5429,cocoa
+18,nicotinic acid,pyridine-3-carboxylic acid,C6H5NO2,C1=CC(=CN=C1)C(=O)O,PVNIIMVLHYAWGP-UHFFFAOYSA-N,938,a form of vitamin B3
+19,decalin,bicyclo[4.4.0]decane,C10H18,C1CCC2CCCCC2C1,NNBZCPXTIHJBJL-UHFFFAOYSA-N,7044,solvent for resins
+20,camphor,"1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",C10H16O,CC1(C2CCC1(C(=O)C2)C)C,DSSYKIVIOFKYAU-UHFFFAOYSA-N,2537,creams for sore joints
+21,eucalyptol,"1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",C10H18O,CC1(C2CCC(O1)(CC2)C)C,WEEGYLXZBRQIMU-UHFFFAOYSA-N,2758,eucalyptus oil
+22,acetone,propan-2-one,C3H6O,CC(=O)C,CSCPPACGZOOCGX-UHFFFAOYSA-N,180,nail polish remover
+23,acetic acid,ethanoic acid,C2H4O2,CC(=O)O,QTBSBXVTEAMEQO-UHFFFAOYSA-N,176,vinegar
+24,formic acid,methanoic acid,CH2O2,C(=O)O,BDAGIHXWWSANSR-UHFFFAOYSA-N,284,ants
+25,citric acid,"2-hydroxypropane-1,2,3-tricarboxylic acid",C6H8O7,C(C(=O)O)C(CC(=O)O)(C(=O)O)O,KRKNYBCHXYNGOX-UHFFFAOYSA-N,311,citrus fruit
+26,lactic acid,2-hydroxypropanoic acid,C3H6O3,CC(C(=O)O)O,JVTAAEKCZFNVCJ-UHFFFAOYSA-N,612,cultured dairy products
+27,oxalic acid,ethanedioic acid,C2H2O4,C(=O)(C(=O)O)O,MUBZPKHOEPUJKR-UHFFFAOYSA-N,971,rhubarb leaves
+28,glycerol,"propane-1,2,3-triol",C3H8O3,C(C(CO)O)O,PEDCQBHIVMGVHV-UHFFFAOYSA-N,753,sweetener and medicines
+29,formaldehyde,methanal,CH2O,C=O,WSFSSNUMVMOOMR-UHFFFAOYSA-N,712,resins in plywood
+30,tartaric acid,"2,3-dihydroxybutanedioic acid",C4H6O6,C(C(C(=O)O)O)(C(=O)O)O,FEWJPZIEWOKRBE-UHFFFAOYSA-N,875,grapes and wine

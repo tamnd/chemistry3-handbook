@@ -1,0 +1,1 @@
+- Fixed: F2 Chapter 6 tells the end of two stories about cold baths as their sources do: what stayed with the student after the dry ice, and what the lessons from the lost clamp are.

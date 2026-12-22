@@ -16,6 +16,12 @@ $$ k = \qty{4e13}{1/s} \times e^{-210/2.479} = \qty{6e-24}{1/s}, $$
 and the half-life $\ln 2/k$ is about $\qty{1e23}{s}$, or $3 \times 10^{15}$ years. The guess may be wrong by a factor of a thousand. The answer stays the same: no bottle has ever lost its peroxide in this way.
 :::
 
+@fig:cat-how-long puts this time on one line with three others of this chapter.
+
+::: figure fig:cat-how-long {fig=p2-07-how-long width=1}
+Half-lives at room temperature. Each step along the line is a factor, not a sum. The 20 s for yeast are only an example, because they depend on how much yeast you take. The two times for cane sugar belong to @sec:enzymes.
+:::
+
 But real bottles do lose it, slowly. In 1991 five chemists pumped pure water with peroxide through hot tubes. In a tube of stainless steel the peroxide fell apart about 100 times faster than in a tube of Teflon [@lin1991, abstract]. The water was the same. So the reaction does not happen in the water. It happens at the wall.
 
 This changes the question. The molecules in the bottle do not climb the hill of 210 kJ/mol a little faster. They go another way.
@@ -28,6 +34,12 @@ This changes the question. The molecules in the bottle do not climb the hill of 
 | in catalase, the enzyme of a mould | 12.9 ± 0.7 | [@milek2018] |
 
 *Four paths for one reaction. The number for iodide is second-hand: a teaching text gives it after a book of 1947.*
+
+@fig:cat-four-hills draws them to one scale. The last bar is $RT$, the measure of the energy that molecules have from the heat of the room.
+
+::: figure fig:cat-four-hills {fig=p2-07-four-hills width=1}
+The four activation energies, and beside each how many times $RT$ it is. The part of the meetings with enough energy is $e$ to the minus this number.
+:::
 
 The same text gives 75 kJ/mol for peroxide "without a catalyst", and you will meet this number in other books. It is much less than the bond costs. So in that liquid, too, the molecules hardly went over the hill of 210 kJ/mol by themselves. Something helped, perhaps the wall of the vessel, and nobody had put it there on purpose.
 
@@ -59,6 +71,12 @@ $$ \qty{0.0882}{mol} \times \qty{94.66}{kJ/mol} = \qty{8.35}{kJ}. $$
 With yeast this heat comes in a minute or so, and the cup gets warm. Suppose the same cup needs a year, which is $\qty{3.16e7}{s}$. Then it gives out
 $$ \qty{8350}{J} / \qty{3.16e7}{s} = \qty{2.6e-4}{W}. $$
 This is a quarter of a milliwatt. The cup loses it to the room as fast as it comes, and no thermometer in the kitchen shows it.
+:::
+
+Power times time is heat, so in a graph of the power the heat is an area (@fig:cat-same-heat).
+
+::: figure fig:cat-same-heat {fig=p2-07-same-heat width=0.8}
+The heat of the same cup in one, two and four minutes. The blocks have the same area. With 1 cm for each minute, the block for a year would be 5.3 km long, and far too low to draw.
 :::
 
 So yeast does not make heat, and it gives no energy to the molecules. A molecule on the low path gets the energy for its small hill where molecules always get it: from its neighbours, which bump into it.

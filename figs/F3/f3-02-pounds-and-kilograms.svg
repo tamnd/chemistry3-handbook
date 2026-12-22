@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.65pt" height="101.21pt" viewBox="0 0 376.65 101.21">
 <!-- figure f3-02-pounds-and-kilograms from figs/F3/f3-02-pounds-and-kilograms.py, function pounds_and_kilograms; fig:usi-pounds-and-kilograms -->
-<metadata id="m3-figure">{"name": "f3-02-pounds-and-kilograms", "source": "figs/F3/f3-02-pounds-and-kilograms.py", "function": "pounds_and_kilograms", "labels": ["fig:usi-pounds-and-kilograms"], "sha256": "0c1f0966ad5059dc115e88057fba07383b318268f2fd7a70f40122bf18b72ca3", "kind": "graph", "alt": "A block of fuel. Above it runs a scale in pounds from 0 to 16,000, and below it a scale in kilograms from 0 to 7000, both with a mark for each thousand. The block ends at 13,597 on the upper scale and at 6168 on the lower one."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-pounds-and-kilograms", "source": "figs/F3/f3-02-pounds-and-kilograms.py", "function": "pounds_and_kilograms", "labels": ["fig:usi-pounds-and-kilograms"], "sha256": "ba79c199fc3f3ff009fe6e4607581b493dae95c73f8342946ba5f7777f6c71e1", "kind": "graph", "alt": "A block of fuel. Above it runs a scale in pounds from 0 to 16,000, and below it a scale in kilograms from 0 to 7000, both with a mark for each thousand. The block ends at 13,597 on the upper scale and at 6168 on the lower one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

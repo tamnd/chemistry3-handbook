@@ -79,7 +79,7 @@ In liquid water the bonds break and form all the time. In ice all of them are in
 A piece of ice. Large balls are oxygen, small ones hydrogen, and dashed lines are hydrogen bonds. Left: the molecule in the middle has four neighbours. It gives a hydrogen to two of them and takes one from the other two. Right: many molecules from above, to a smaller scale and without their hydrogens. They form rings of six.
 :::
 
-:::: derivation der:sti-ice-count (Two bonds for each molecule) {lean="none: a count of ends, done in the text"}
+:::: derivation der:sti-ice-count (Two bonds for each molecule)
 1. *Count the ends.* In ice each molecule stands at the end of four hydrogen bonds. So $N$ molecules make $4N$ ends.
 2. *Pair them.* Each hydrogen bond has two ends. So there are $4N/2 = 2N$ bonds.
 3. *Test it another way.* Each bond needs one hydrogen, and each hydrogen makes one bond. There are $2N$ hydrogens, so there are $2N$ bonds again.

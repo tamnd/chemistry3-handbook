@@ -1,0 +1,2 @@
+- Added: sections 3 and 4 of P2 Chapter 1 in Vietnamese.
+- Added: Vietnamese words for the extent of reaction, the limiting reagent and four words of equations in the glossary.

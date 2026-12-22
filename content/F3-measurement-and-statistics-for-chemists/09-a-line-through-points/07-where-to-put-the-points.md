@@ -36,7 +36,11 @@ Five made-up readings at $x = 10$ and five at $x = 20$. They come from the curve
 
 The third plan of @fig:fit-where-to-put-ten is a way out. Put four at each end and two in the middle. The slope costs little: 0.0046 in place of 0.0041. For this price you get a test. If the thing is a line, the mean of the two in the middle must lie on it.
 
-How good is this test? The mean of two readings is known to $0.058/\sqrt{2} = 0.041$ g, and the line from the eight others is known at the middle to $0.058/\sqrt{8} = 0.021$ g. Together this is 0.046 g. A bend of 0.1 g would show, and a bend of 0.03 g would not.
+How good is this test? The mean of two readings is known to $0.058/\sqrt{2} = 0.041$ g, and the line from the eight others is known at the middle to $0.058/\sqrt{8} = 0.021$ g. Together this is 0.046 g. A bend of 0.1 g would show, and a bend of 0.03 g would not (@fig:fit-two-in-the-middle).
+
+::: figure fig:fit-two-in-the-middle {fig=f3-09-two-in-the-middle width=1}
+The mass minus the line through the two ends, for two made-up bends, drawn without scatter. The band reaches 0.046 g to each side, the uncertainty of the test in the middle. A mean that lies inside it does not speak against the line.
+:::
 
 Which plan is right depends on what you know.
 

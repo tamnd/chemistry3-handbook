@@ -1,0 +1,56 @@
+# P1, chapters 13 and 14. 108 atoms of argon in a cube that repeats itself. They push when they touch and pull when they are near, with
+# the valley of Section 14.2. The Go model sims/P1/sticky-balls in the bundle of P1 (sims/web/P1) plays a short game and gives the
+# exact line of the pairs. The still picture is figs/P1/p1-13-size-and-pull.py.
+sim: P1
+inputs:
+  - key: kelvin
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    min: 200
+    max: 800
+    step: 50
+    start: 300
+  - key: room
+    label: {en: "Room for a mole", vi: "Chỗ cho một mol"}
+    unit: "L"
+    min: 0.2
+    max: 1
+    step: 0.1
+    start: 0.4
+  - key: seed
+    label: {en: "Another game", vi: "Một ván khác"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: law
+    label: {en: "Pressure by the law", vi: "Áp suất theo định luật"}
+    unit: "bar"
+    digits: 0
+  - key: bar
+    label: {en: "Pressure in the box", vi: "Áp suất trong hộp"}
+    unit: "bar"
+    digits: 0
+  - key: z
+    label: {en: "<var>pV</var>/<var>RT</var>", vi: "<var>pV</var>/<var>RT</var>"}
+    digits: 2
+say:
+  pull:
+    en: "The pulls win. The gas presses less than the law says."
+    vi: "Lực hút thắng. Khí ép yếu hơn so với định luật."
+  even:
+    en: "Pushes and pulls cancel, or nearly. The atoms are not points and they are not strangers, and still the law fits."
+    vi: "Lực đẩy và lực hút triệt tiêu nhau, hoặc gần như thế. Nguyên tử không phải là điểm và vẫn tác dụng lên nhau, vậy mà định luật vẫn đúng."
+  push:
+    en: "The pushes win. The gas presses more than the law says."
+    vi: "Lực đẩy thắng. Khí ép mạnh hơn so với định luật."
+checks:
+  - in: {kelvin: 300, room: 0.4, seed: 1}
+    out: {law: 62.358469636149295, bar: 58.599651528746605, z: 0.9397224125393915, push: 0.5903458548544843, pull: 0.6506234423150927, say: pull}
+  - in: {kelvin: 700, room: 0.2, seed: 2}
+    out: {law: 291.0061916353634, bar: 313.6193730845795, z: 1.077706873940163, push: 0.6238489101992569, pull: 0.5461420362590941, say: push}
+  - in: {kelvin: 200, room: 0.2, seed: 3}
+    out: {law: 83.14462618153239, bar: 58.492964079604945, z: 0.7035086543283668, push: 1.8828627858467386, pull: 2.1793541315183718, say: pull}
+  - in: {kelvin: 500, room: 1, seed: 1}
+    out: {law: 41.5723130907662, bar: 41.77212678795484, z: 1.0048064127861343, push: 0.15714305642933685, pull: 0.1523366436432025, say: even}

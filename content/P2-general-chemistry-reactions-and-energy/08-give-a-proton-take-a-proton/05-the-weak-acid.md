@@ -2,7 +2,7 @@
 title: The weak acid
 ---
 
-Take a cup of vinegar and pour it into nine cups of water. Hydrochloric acid would go up by one step of the scale, as @sec:pro-factor says. Vinegar starts at pH 2.42. Where does it end?
+Think of a cup of vinegar that somebody pours into nine cups of water. Hydrochloric acid would go up by one step of the scale, as @sec:pro-factor says. Vinegar starts at pH 2.42. Where does it end?
 
 It ends at 2.92, only half a step up. The water took nine tenths of the acid out of each cup, and still the oxonium did not fall to a tenth. New ions must have come from somewhere. This section computes how many. Two numbers go in, 0.83 for the concentration and 4.76 for the $\mathrm{p}K_\mathrm{a}$, and the pH has to come out.
 

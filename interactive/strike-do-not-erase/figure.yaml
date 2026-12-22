@@ -1,0 +1,55 @@
+# F2, chapter 12. A wrong number is repaired in four steps, with one line through it or with an eraser. On the right are the
+# questions that a reader has a year later. The still picture is figs/F2/f2-12-strike-do-not-erase.py.
+inputs:
+  - key: way
+    label: {en: "Tool (0: one line, 1: eraser)", vi: "Cách sửa (0: gạch một nét, 1: tẩy)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: open
+    label: {en: "Questions of a reader in a year", vi: "Câu hỏi của người đọc một năm sau"}
+    unit: ""
+    digits: 0
+say:
+  first:
+    en: "The display shows 12.6 g. The page says 16.2 g."
+    vi: "Màn hình chỉ 12,6 g. Trang giấy ghi 16,2 g."
+  s2:
+    en: "One line goes through the wrong number. It can still be read."
+    vi: "Gạch một nét qua số sai. Vẫn còn đọc được số ấy."
+  s3:
+    en: "The new value stands beside it. A reader still asks why it was changed."
+    vi: "Số mới nằm ngay bên cạnh. Người đọc vẫn hỏi vì sao lại sửa."
+  s4:
+    en: "Reason, date and initials. No question is left."
+    vi: "Lý do, ngày và chữ ký tắt. Không còn câu hỏi nào."
+  e2:
+    en: "The wrong number is gone, and nobody can tell now what it was."
+    vi: "Số sai đã mất, và giờ không ai biết trước đó là số nào."
+  e3:
+    en: "The new value stands on a grey spot. The spot says that something happened, but not what."
+    vi: "Số mới nằm trên một vết xám. Vết ấy cho biết đã có chuyện gì đó, nhưng không nói là chuyện gì."
+  e4:
+    en: "The page looks neat, and two questions stay open for ever."
+    vi: "Trang giấy trông gọn gàng, nhưng hai câu hỏi sẽ mãi bỏ ngỏ."
+checks:
+  - in: {way: 0, step: 1}
+    out: {open: 1, say: first}
+  - in: {way: 0, step: 2}
+    out: {open: 2, say: s2}
+  - in: {way: 0, step: 4}
+    out: {open: 0, say: s4}
+  - in: {way: 1, step: 2}
+    out: {open: 3, say: e2}
+  - in: {way: 1, step: 4}
+    out: {open: 2, say: e4}
+# By hand: which number is right (open in steps 1 and 2), what stood here first (open after an eraser), why, when and who (open
+# from step 2 on, and closed only by the line of step 4).

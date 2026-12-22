@@ -410,6 +410,24 @@ symbols:
     concept: ""
     volume: F1/11-counting-and-chance
     local: true
+  - latex: N
+    macro: ""
+    meaning: number of places, particles or cases that are counted
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: p
+    macro: ""
+    meaning: chance of one place to have the property that is counted
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: k
+    macro: ""
+    meaning: number of places with the property that is counted
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
   - latex: f
     macro: ""
     meaning: share of an acid that has split
@@ -429,6 +447,12 @@ symbols:
     meaning: air changes of a room in an hour, in 1/h
     concept: air-change
     volume: F2/03-eyes-hands-and-air
+    local: true
+  - latex: R_\mathrm{f}
+    macro: ""
+    meaning: "retention factor: the way of the middle of a spot divided by the way of the front, from 0 to 1, with two digits"
+    concept: retention-factor
+    volume: F2/09-following-a-reaction
     local: true
 
   # F3 Measurement and Statistics for Chemists

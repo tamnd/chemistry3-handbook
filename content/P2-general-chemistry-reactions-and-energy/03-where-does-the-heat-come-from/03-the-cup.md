@@ -104,7 +104,7 @@ $$ m = \xi \times \qty{80.04}{g/mol} = \qty{39}{g}. $$
 That is a fifth of the pack. The table value is for a solution with much water, and so is the 4.18. For so strong a solution the answer is a first guess, and a maker would test it.
 :::
 
-The next one holds a surprise. It belongs into a school laboratory, with glasses on, because both liquids harm the eyes.
+The next one holds a surprise. It belongs in a school laboratory, with glasses on, because both liquids harm the eyes.
 
 ::: example ex:hea-neutral (One reaction in many bottles)
 A teacher mixes \qty{50.0}{mL} of hydrochloric acid with \qty{50.0}{mL} of sodium hydroxide, both \qty{0.500}{mol/L}. How much warmer does it get? What reacts is \ce{H+(aq) + OH-(aq) -> H2O(l)}, with $\Delta H^\circ = \qty{-55.84}{kJ/mol}$. The extent is

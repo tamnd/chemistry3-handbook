@@ -1,0 +1,1 @@
+- Fixed: F3 Chapter 2 no longer says that the reader knows something from Chapter 4, which comes later.

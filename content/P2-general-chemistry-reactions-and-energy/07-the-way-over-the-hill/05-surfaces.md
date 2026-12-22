@@ -25,10 +25,18 @@ A converter in three steps, each nearer than the one before. (a) The block sits 
 ::: estimate est:cat-wall (How much wall is in one litre?)
 There are 600 channels on a square inch, which is $(\qty{25.4}{mm})^2$. So from one channel to the next it is $25.4/\sqrt{600} = 1.04$ mm. The walls are 0.11 mm thick, and each channel is 0.93 mm wide.
 
-Take a cube of 1 litre, which is 100 mm long. Its front has $(100/1.04)^2$ or about 9200 channels. Each has four walls, 0.93 mm wide and 100 mm long, together 372 mm². All of them have $9200 \times 372$ mm², which is 3.4 m². That is a bed sheet in a box of milk, and the gas still passes easily.
+Take a cube of 1 litre, which is 100 mm long. Its front has $(100/1.04)^2$ or about 9200 channels. Each has four walls, 0.93 mm wide and 100 mm long, together 372 mm². All of them have $9200 \times 372$ mm², which is 3.4 m². That is a bed sheet in a box of milk (@fig:cat-box-and-sheet), and the gas still passes easily.
 :::
 
-And this is only the smooth wall. The oxide on it is rough and full of holes. The metal comes last, in grains so small that you need an electron microscope to see them. For a new converter layer, a paper of 2024 gives a width of 26 nm [@aoyama2024]. Even there, only one palladium atom in 22 lies at the surface. The other 21 hold it up.
+::: figure fig:cat-box-and-sheet {fig=p2-07-box-and-sheet width=0.8}
+One litre of the block, and the area of the walls inside it. Both have the same scale.
+:::
+
+And this is only the smooth wall. The oxide on it is rough and full of holes. The metal comes last, in grains so small that you need an electron microscope to see them. For a new converter layer, a paper of 2024 gives a width of 26 nm [@aoyama2024]. Even there, only one palladium atom in 22 lies at the surface. The other 21 hold it up. @fig:cat-at-the-surface shows why the grains should be small.
+
+::: figure fig:cat-at-the-surface {fig=p2-07-at-the-surface width=1}
+Cubes of metal atoms, cut through the middle. Dark atoms lie at the surface. The percentages count the whole cube, with the two faces that the cut does not show. For one atom in 22, such a cube has about 130 atoms along an edge.
+:::
 
 ## Land, split, meet, leave {#sec:cat-land-split}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f4-12-look-from-the-first from figs/F4/f4-12-look-from-the-first.py, function look_from_the_first; fig:smi-look -->
-<metadata id="m3-figure">{"name": "f4-12-look-from-the-first", "source": "figs/F4/f4-12-look-from-the-first.py", "function": "look_from_the_first", "labels": ["fig:smi-look"], "sha256": "9825b144e8802bb17af466f96a023c9e0f064a0603ed96c02c06325102019d5b", "kind": "drawing", "alt": "Left a centre with four neighbours. An eye stands behind neighbour 1 and looks at the centre, and the neighbours 2, 3 and 4 point away from it. In the middle what the eye sees for one at sign: 1 is in front of the centre, and an arrow leads from 2 to 3 to 4 against the clock. Right the same for two at signs: the arrow goes with the clock."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-look-from-the-first", "source": "figs/F4/f4-12-look-from-the-first.py", "function": "look_from_the_first", "labels": ["fig:smi-look"], "sha256": "7abf65fd282c6b70f59a89976e82cc0d20b4904ef92548c19e46bbcdad212e27", "kind": "drawing", "alt": "Left a centre with four neighbours. An eye stands behind neighbour 1 and looks at the centre, and the neighbours 2, 3 and 4 point away from it. In the middle what the eye sees for one at sign: 1 is in front of the centre, and an arrow leads from 2 to 3 to 4 against the clock. Right the same for two at signs: the arrow goes with the clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

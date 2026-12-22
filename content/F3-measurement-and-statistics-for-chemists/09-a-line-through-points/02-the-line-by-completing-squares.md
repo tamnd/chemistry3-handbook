@@ -32,7 +32,7 @@ A square is never negative. So the smallest value comes when the bracket is zero
 6. Go back to the old axis. At $x = \bar{x}$ the line has the height $\bar{y}$, so $\bar{y} = A + B\bar{x}$.
 :::
 
-::: theorem thm:fit-line (The line of least squares) {lean="none: planned for the Lean library of this volume, not yet written"}
+::: theorem thm:fit-line (The line of least squares)
 Take $N$ points $(x_i, y_i)$ whose $x_i$ are not all equal, and let $X_i = x_i - \bar{x}$. There is exactly one best line $y = A + Bx$, and it has
 $$ B = \frac{S_{xy}}{S_{xx}} = \frac{\sum X_i\,y_i}{\sum X_i^2}, \qquad A = \bar{y} - B\bar{x}. $$ {#eq:fit-slope}
 :::
