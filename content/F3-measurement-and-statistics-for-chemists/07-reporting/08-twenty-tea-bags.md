@@ -18,11 +18,11 @@ You need a new packet of tea and about 40 minutes. A second person can read the 
 
 Read this first. The lab is dry and has no chemicals, but the scale and the small parts of a bag need care.
 
-- **Wear:** safety glasses in step 7, because fine dust flies up when you tear a bag open.
+- **Wear:** Everybody at the table wears safety glasses in step 7, because fine dust flies up when a bag is torn open.
 - **Your hands:** wash and dry them before you start, because somebody may drink this tea later.
 - **The scale:** take one that runs on a battery, and keep the table dry.
-- **The battery:** many scales run on a button cell. Keep the scale and its cell away from small children: a child who swallows a button cell needs a hospital at once [@poisoncontrolbattery2026]. The lid of the battery stays closed.
-- **The bags:** some have a thread, and some are closed with a small metal staple. The staple is sharp, and a small child can swallow it. Count the staples of the bags that you open, and put them into the waste at once.
+- **The battery:** many scales run on a button cell, and a child who swallows one needs a hospital at once [@poisoncontrolbattery2026]. No child under six years is in the room. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
+- **The bags:** some have a thread, and some are closed with a small metal staple. The staple is sharp, and a small child can swallow it. Count the staples against the number of bags that you opened, put them into the waste at once, and wipe the table.
 - **Throw away:** a bag may be used as tea only if it lay on a clean sheet of paper each time, on a kitchen scale with a clean pan, and was not opened. All others go into the waste bin, together with the loose tea and the empty paper. Nobody can know what the pan has touched before.
 - **If something goes wrong:** when somebody has swallowed a battery or a staple, call the emergency number of your country at once. Do not make the person vomit. Write it here before you start: ______
 
@@ -38,7 +38,7 @@ Read this first. The lab is dry and has no chemicals, but the scale and the smal
 4. Do the first part of the analysis now. You need the range before you see the next bag.
 5. Weigh the other ten bags one by one.
 6. Lay all 20 bags on the pan together and read once.
-7. Put on the safety glasses. Tear five bags open over the bowl and shake the tea out. Weigh the five empty bags together, with their threads, tags, staples and wrappers.
+7. Put on the safety glasses. Tear five bags open low over the bowl, so that the dust stays in it, and shake the tea out. Weigh the five empty bags together, with their threads, tags, staples and wrappers.
 
 ::: figure fig:rep-lab-scales {fig=f3-07-lab-scales width=1}
 The three kinds of weighing: one bag, all twenty bags, and five empty ones. A clean sheet of paper lies on the pan each time. The displays are simulated.
