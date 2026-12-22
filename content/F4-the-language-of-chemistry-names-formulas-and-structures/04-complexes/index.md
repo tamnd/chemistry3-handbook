@@ -8,7 +8,7 @@ Three salts of cobalt, and what silver nitrate makes of the same amount of each.
 
 Three small bottles stand on a shelf of a teaching laboratory. One salt is orange, one is purple and one is green. All three hold cobalt, chlorine and ammonia, and all three have three chlorine atoms for each atom of cobalt. Only the ammonia is different. The orange salt has six molecules of it for one cobalt, the purple one has five, and the green one has four.
 
-Look at @fig:cpx-opening. Somebody has dissolved the same amount of each salt, and then added silver nitrate. You met this test before: silver ions and chloride ions make a white solid that sinks. The orange salt gives most of it. The purple one gives two thirds as much, and the green one gives one third.
+Look at @fig:cpx-opening. Somebody has dissolved the same amount of each salt, and then added silver nitrate. This is an old test for chloride: silver ions and chloride ions make a white solid that sinks. The orange salt gives most of it. The purple one gives two thirds as much, and the green one gives one third.
 
 A warning belongs to this shelf. Salts of cobalt are poisonous when they are swallowed, and on the skin they can cause a rash [@pubchem2026]. Silver nitrate burns the skin and the eyes. So this is a picture to think about. Nobody has to make such a salt or hold it, and nothing in this chapter asks you to.
 

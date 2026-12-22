@@ -17,7 +17,7 @@ If you said copper(II) oxide, you may have learned the numerals with chlorides. 
 
 An oxide ion cancels two charges. Copper(II) oxide is $\ce{CuO}$, and only lead(IV) oxide, $\ce{PbO2}$, has two oxygens. The numeral tells you a charge, and the counts follow from it (@sec:sal-stock). When you practise, take oxides and sulfates too.
 
-The numeral is hard for many people. In Ghana, 334 students in the last year of school wrote formulas from names, and the study lists their trouble with the Roman numerals among its main findings [@baah2012]. (We read the abstract only. It does not say how the students read the numeral.)
+The numeral is hard for many people. The study of 334 students in Ghana, which you met in Chapter 2, lists their trouble with the Roman numerals among its main findings [@baah2012]. (We read the abstract only. It does not say how the students read the numeral.)
 :::
 
 ::: misconception mis:sal-charge-on-paper (An oxidation number is not yet a charge)
