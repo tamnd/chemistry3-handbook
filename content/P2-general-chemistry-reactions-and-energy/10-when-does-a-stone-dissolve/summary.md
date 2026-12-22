@@ -44,7 +44,8 @@ All of them let the ions ignore each other. For limestone in ground water the re
 | ------------ | ------------------------------------------ | ------------ |
 | $K_\mathrm{sp}$ | solubility product | no unit |
 | $s$ | solubility, divided by 1 mol/L | no unit |
-| $x$ | concentration of an ion that is there before the salt dissolves, divided by 1 mol/L | no unit |
+| $m$, $x$ as exponents | numbers of the ions $\ce{M}$ and $\ce{X}$ in one unit of the salt | no unit |
+| $x$ in @eq:sto-excess | concentration of an ion that is there before the salt dissolves, divided by 1 mol/L | no unit |
 | $Q_\mathrm{r}$, $\Omega$ | reaction quotient; saturation ratio | no unit |
 | $\alpha$ | share of the carbonate among its three forms | no unit |
 | $h$ | concentration of $\ce{H3O+}$, divided by 1 mol/L | no unit |
