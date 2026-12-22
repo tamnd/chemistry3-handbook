@@ -1037,12 +1037,12 @@
     en: suffix
   forms:
     en: [suffixes]
-  home: F4/09-groups
+  home: F4/09-groups/01-a-group-is-a-place
   prerequisites: [systematic-name]
 - id: order-of-groups
   term:
     en: order of groups
-  home: F4/09-groups
+  home: F4/09-groups/04-who-gets-the-ending
   prerequisites: [suffix-of-a-name]
 - id: ortho-meta-para
   term:
