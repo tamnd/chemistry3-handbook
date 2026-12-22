@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure f4-12-alanine-both from figs/F4/f4-12-alanine-both.py, function alanine_both; fig:smi-both -->
-<metadata id="m3-figure">{"name": "f4-12-alanine-both", "source": "figs/F4/f4-12-alanine-both.py", "function": "alanine_both", "labels": ["fig:smi-both"], "sha256": "2b99cb244e35a744ee9495dd811940875deb6a2ae8c8f2a53b58ad427e2a89a1", "kind": "structure", "alt": "Two halves, L-alanine and D-alanine. Each has a view from the methyl group: a centre with CH3 on a wedge toward the eye, and H, COOH and NH2 around it, with the clock for L and against it for D. Beside it stands the usual zigzag drawing, with NH2 on a wedge for L and on a hashed bond for D. The line for L has two at signs and the line for D has one."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-alanine-both", "source": "figs/F4/f4-12-alanine-both.py", "function": "alanine_both", "labels": ["fig:smi-both"], "sha256": "85b1dda6265ffb179b66ec9873d110838a1f0470b26e7b5c850cd16771fb241c", "kind": "structure", "alt": "Two halves, L-alanine and D-alanine. Each has a view from the methyl group: a centre with CH3 on a wedge toward the eye, and H, COOH and NH2 around it, with the clock for L and against it for D. Beside it stands the usual zigzag drawing, with NH2 on a wedge for L and on a hashed bond for D. The line for L has two at signs and the line for D has one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

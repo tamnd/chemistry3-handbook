@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-12-cut-the-ring from figs/F4/f4-12-cut-the-ring.py, function cut_the_ring; fig:smi-cut -->
-<metadata id="m3-figure">{"name": "f4-12-cut-the-ring", "source": "figs/F4/f4-12-cut-the-ring.py", "function": "cut_the_ring", "labels": ["fig:smi-cut"], "sha256": "d3dc958f3db8c3e61cc42ace205e236baff0055b8be2ceab76be6f7774901853", "kind": "drawing", "alt": "Three pictures. The skeleton of cyclohexane, a hexagon. The ring as six carbons with one bond cut, and both ends of the cut have the digit 1, while five arrows lead round the ring from the first carbon to the sixth. The line C 1 C C C C C 1, with an arc that joins its two digits."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-cut-the-ring", "source": "figs/F4/f4-12-cut-the-ring.py", "function": "cut_the_ring", "labels": ["fig:smi-cut"], "sha256": "2af6ef5c0dc743bc3459a3b46b6392d6be3d26b24b059238fdd0a04e33e9f70f", "kind": "drawing", "alt": "Three pictures. The skeleton of cyclohexane, a hexagon. The ring as six carbons with one bond cut, and both ends of the cut have the digit 1, while five arrows lead round the ring from the first carbon to the sixth. The line C 1 C C C C C 1, with an arc that joins its two digits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
