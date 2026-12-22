@@ -22,7 +22,7 @@ The names of substances in PubChem have the letters *R*, *S*, *E* and *Z* in the
 
 ## Where it goes
 
-Chapter 12 writes a hand into a line of text with the sign @, and a computer can work out the letter from it. In O1, Chapter 6 tells how mirror images are separated, how one hand is made and not the other, and what a reaction does to a centre. A2 measures the turn of light with an instrument, and B5 asks what the hand of a medicine means for the body. The volume O6 counts forms where the power of two fails, for example in a ring of six carbons with an $\ce{OH}$ at each.
+Chapter 12 writes a hand into a line of text with the sign @, and a computer can work out the letter from it. In Volume O1, Chapter 6 tells how mirror images are separated, how one hand is made and not the other, and what a reaction does to a centre. Volume A2 measures the turn of light with an instrument, and Volume B5 asks what the hand of a medicine means for the body. Volume O6 counts forms where the power of two fails, for example in a ring of six carbons with an $\ce{OH}$ at each.
 
 ## Other books
 

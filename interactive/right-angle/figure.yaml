@@ -1,0 +1,57 @@
+# F3, chapter 6. Two doubts as two sides, and the angle between them. The still picture is figs/F3/f3-06-right-angle.py.
+inputs:
+  - key: first
+    label: {en: "First doubt", vi: "Độ không đảm bảo thứ nhất"}
+    unit: "g"
+    min: 0
+    max: 5
+    step: 0.1
+    start: 4
+  - key: second
+    label: {en: "Second doubt", vi: "Độ không đảm bảo thứ hai"}
+    unit: "g"
+    min: 0
+    max: 5
+    step: 0.1
+    start: 3
+  - key: shared
+    label: {en: "Shared cause, from −100 (against) to 100 (the same way)", vi: "Nguyên nhân chung, từ −100 (ngược chiều) đến 100 (cùng chiều)"}
+    unit: "%"
+    min: -100
+    max: 100
+    step: 5
+    start: 0
+readout:
+  - key: total
+    label: {en: "Together", vi: "Tất cả"}
+    unit: "g"
+    digits: 2
+  - key: separate
+    label: {en: "With separate causes", vi: "Nếu các nguyên nhân riêng rẽ"}
+    unit: "g"
+    digits: 2
+say:
+  square:
+    en: "Separate causes: the corner is square, and the squares add."
+    vi: "Nguyên nhân riêng rẽ: góc vuông, và các bình phương cộng lại."
+  line:
+    en: "One cause pushes both the same way: the doubts add like lengths."
+    vi: "Một nguyên nhân đẩy cả hai cùng chiều: hai độ dài cộng lại."
+  fold:
+    en: "One cause pushes them against each other: the doubts subtract."
+    vi: "Một nguyên nhân đẩy hai bên ngược chiều: hai độ dài trừ nhau."
+  opens:
+    en: "A part of the cause is shared: the total is more than with a square corner."
+    vi: "Một phần nguyên nhân là chung: tổng lớn hơn khi góc vuông."
+  closes:
+    en: "A shared part works against itself: the total is less than with a square corner."
+    vi: "Phần chung tự làm giảm nhau: tổng nhỏ hơn khi góc vuông."
+checks:
+  - in: {first: 4, second: 3, shared: 0}
+    out: {total: 5, separate: 5, say: square}
+  - in: {first: 4, second: 3, shared: 100}
+    out: {total: 7, separate: 5, say: line}
+  - in: {first: 4, second: 3, shared: -100}
+    out: {total: 1, separate: 5, say: fold}
+  - in: {first: 4, second: 3, shared: 50}
+    out: {total: 6.082762530298219, separate: 5, say: opens}

@@ -1,0 +1,14 @@
+id: butane-2-3-dione
+name: butane-2,3-dione
+formula: C4H6O2
+charge: 0
+smiles: "CC(=O)C(C)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [0.433, -1.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [-0.433, 1.25]

@@ -1,7 +1,7 @@
 ---
 title: Cân bằng là một bài toán tuyến tính
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/03-balancing-is-linear.md
-source_hash: 8f368037
+source_hash: dd23b108
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $$ (\nu_1, \nu_2, \nu_3, \nu_4) = t\,(-1, -3, 2, 3). $$
 :::
 
 ::: lean der:eqp-kernel
-**Máy tính đã kiểm tra điều này.** Lean là một chương trình kiểm tra chứng minh, từng bước một. Ở đây nó đã kiểm tra hai điều. Bốn số nguyên cân bằng được ngọn lửa ethanol khi và chỉ khi chúng là một bội nguyên của $(-1, -3, 2, 3)$. Và với bất kì tập hợp chất nào, một phương trình giữ nguyên các nguyên tử và điện tích khi và chỉ khi các con số của nó là nghiệm của $A\nu = 0$. Bảng $A$ được đưa vào nguyên như đã có. Lean không kiểm tra rằng ethanol cháy thành carbon dioxide và nước chứ không thành muội than.
+**Máy tính đã kiểm tra điều này.** Lean là một chương trình kiểm tra chứng minh, từng bước một. Ở đây nó đã kiểm tra ba điều. Bốn số nguyên cân bằng được ngọn lửa ethanol khi và chỉ khi chúng là một bội nguyên của $(-1, -3, 2, 3)$. Và với bất kì tập hợp chất nào, một phương trình giữ nguyên các nguyên tử và điện tích khi và chỉ khi các con số của nó là nghiệm của $A\nu = 0$. Điều thứ ba là @prop:eqp-smallest, ở ngay phần sau. Bảng $A$ được đưa vào nguyên như đã có. Lean không kiểm tra rằng ethanol cháy thành carbon dioxide và nước chứ không thành muội than.
 :::
 
 Những phương trình kiểu này, trong đó các ẩn chỉ được nhân với những con số rồi cộng lại, gọi là phương trình tuyến tính. Tất cả các nghiệm của chúng hợp lại thành [hạch]{.idx} (kernel) của bảng $A$.
@@ -73,7 +73,15 @@ Bạn có thể nhìn thấy hạch ấy. Hãy để nước luôn lấy hết h
 Mỗi điểm là một lần thử cân bằng ngọn lửa ethanol, viết theo thứ tự (ethanol, oxygen, carbon dioxide). Chỉ các điểm trên đường thẳng là cân bằng. Dấu chéo ở (2, 3, 1) có oxygen đúng, 8 nguyên tử vào và 8 nguyên tử ra. Nhưng có 4 nguyên tử carbon vào mà chỉ một nguyên tử ra.
 :::
 
-Các điểm cân bằng nằm trên một đường thẳng đi qua gốc. Điểm đầu tiên trên đó có toàn số nguyên là phương trình mà các nhà hoá học viết. Các điểm tiếp theo là cùng phản ứng ấy xảy ra hai lần, ba lần. Những điểm nằm giữa cũng có nghĩa. Ở (½, 1½, 1), nửa mol ethanol cháy, và nửa mol thì chẳng có gì lạ. Nửa phân tử thì vô nghĩa, vì vậy ta chọn số nguyên.
+Các điểm cân bằng nằm trên một đường thẳng đi qua gốc. Điểm đầu tiên trên đó có toàn số nguyên là phương trình mà các nhà hoá học viết. Các điểm tiếp theo là cùng phản ứng ấy xảy ra hai lần, ba lần. Chỉ có thế thôi, hay còn một phương trình khác với toàn số nguyên nằm khuất giữa chúng?
+
+::: proposition prop:eqp-smallest (Bộ số nguyên nhỏ nhất)
+Giả sử chỉ có một số tự do, tức là các nghiệm của $A\nu = 0$ tạo thành một đường thẳng. Gọi $\nu$ là điểm đầu tiên sau gốc mà mọi số đều nguyên. Khi đó mỗi nghiệm nguyên là $\nu$ lấy một số nguyên lần.
+
+Để thấy điều đó, hãy đi dọc đường thẳng tới một nghiệm nguyên bất kì khác. Bớt $\nu$ khỏi nó nhiều lần nhất có thể mà không đi quá gốc. Phần còn lại vẫn nằm trên đường thẳng, các số của nó vẫn nguyên, và nó ở gần gốc hơn $\nu$. Nhưng $\nu$ là điểm đầu tiên như thế. Vậy phần còn lại chính là gốc, và không còn dư gì. Ở phía bên kia của gốc là $-\nu$, cùng phương trình ấy đọc từ phải sang trái. Không điểm nào khác có tính chất này.
+:::
+
+Vậy không có gì nằm khuất ở đó. Những điểm nằm giữa các điểm nguyên cũng có nghĩa. Ở (½, 1½, 1), nửa mol ethanol cháy, và nửa mol thì chẳng có gì lạ. Nửa phân tử thì vô nghĩa, vì vậy ta chọn số nguyên.
 
 ## Chương trình máy tính làm thế nào {#sec:eqp-row-reduction}
 

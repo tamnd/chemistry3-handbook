@@ -1,0 +1,12 @@
+key: bobbin2024
+type: article
+authors: [Maxwell P. Bobbin, Samiha Sharlin, Parivash Feyzishendi, An Hong Dang, Catherine M. Wraback, Tyler R. Josephson]
+title: "Formalizing chemical physics using the Lean theorem prover"
+journal: Digital Discovery
+volume: 3
+number: 2
+pages: 264-280
+year: 2024
+doi: 10.1039/d3dd00077j
+open: true
+note: The theories of Langmuir and of Brunauer, Emmett and Teller written in Lean, with the conditions that the usual derivations do not state. The abstract and the metadata were read.

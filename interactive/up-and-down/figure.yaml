@@ -1,0 +1,34 @@
+# F1, chapter 1, data lab. The diffusion coefficient and the viscosity of water between 0 and 100 °C, and the length k_B T/(viscosity D).
+# The reader drags the temperature in steps of 10 °C, so that every D is a measured one [dietrich2018]. The viscosity is equation 7 of
+# [iapws2011]. The still picture is figs/F1/f1-01-up-and-down.py.
+inputs:
+  - key: t
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 0
+    max: 100
+    step: 10
+    start: 40
+readout:
+  - key: d
+    label: {en: "Diffusion coefficient (10⁻⁹ m²/s)", vi: "Hệ số khuếch tán (10⁻⁹ m²/s)"}
+    digits: 3
+  - key: eta
+    label: {en: "Viscosity (mPa s)", vi: "Độ nhớt (mPa s)"}
+    digits: 3
+  - key: length
+    label: {en: "Length made from both (nm)", vi: "Độ dài tạo từ hai số đó (nm)"}
+    digits: 2
+say:
+  start:
+    en: "Here all three have the value of 0 °C, so all three points stand at 1."
+    vi: "Ở đây cả ba đều có giá trị tại 0 °C, nên cả ba điểm nằm ở mức 1."
+  apart:
+    en: "One goes up and one goes down. The length has moved by less than 15 percent."
+    vi: "Một đại lượng tăng, một đại lượng giảm. Độ dài chỉ thay đổi chưa đến 15 phần trăm."
+checks:
+  - in: {t: 0}
+    out: {d: 1.13, eta: 1.792, length: 1.86, say: start}
+  - in: {t: 40}
+    out: {d: 3.24, eta: 0.653, length: 2.04, say: apart}
+  - in: {t: 100}
+    out: {d: 8.623, eta: 0.282, length: 2.12, say: apart}

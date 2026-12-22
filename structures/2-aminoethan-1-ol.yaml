@@ -1,0 +1,12 @@
+id: 2-aminoethan-1-ol
+name: 2-aminoethan-1-ol
+formula: C2H7NO
+charge: 0
+smiles: "NCCO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, -0.25]
+    - [0.433, 0.25]
+    - [-0.433, -0.25]
+    - [-1.299, 0.25]

@@ -2,7 +2,7 @@
 title: Sixty, and Nobody Helps You
 ---
 
-**The milestone of the volume.** You did ten rows of this kind in earlier chapters, with help. Here there are sixty, and the page helps you only with a hint beside each formula.
+**The milestone of the volume.** You have done parts of such rows in earlier chapters, with help. Here there are sixty, and the page helps you only with a hint beside each formula.
 
 ## The question
 

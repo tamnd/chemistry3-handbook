@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.13pt" height="180.47pt" viewBox="0 0 300.13 180.47">
 <!-- figure f3-12-lead-from-two-mines from figs/F3/f3-12-lead-from-two-mines.py, function lead_from_two_mines; fig:awt-lead-from-two-mines -->
-<metadata id="m3-figure">{"name": "f3-12-lead-from-two-mines", "source": "figs/F3/f3-12-lead-from-two-mines.py", "function": "lead_from_two_mines", "labels": ["fig:awt-lead-from-two-mines"], "sha256": "1d897392ed8d26e572427da42587a138985e4a526d38659a99025de52707de2d", "kind": "graph", "alt": "Pairs of bars for the four isotopes of lead, one bar for each mine. Lead-204: 1.5 and 1.2 percent. Lead-206: 23.7 and 28.5. Lead-207: 22.4 and 19.1. Lead-208: 52.4 and 51.3. The atomic weights of the two leads are 207.219 and 207.169."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-lead-from-two-mines", "source": "figs/F3/f3-12-lead-from-two-mines.py", "function": "lead_from_two_mines", "labels": ["fig:awt-lead-from-two-mines"], "sha256": "07392add26561f2316f68ed8f5356891fc8016ce90a2aac45ea85f7876f62158", "kind": "graph", "alt": "Pairs of bars for the four isotopes of lead, one bar for each mine. Lead-204: 1.5 and 1.2 percent. Lead-206: 23.7 and 28.5. Lead-207: 22.4 and 19.1. Lead-208: 52.4 and 51.3. The atomic weights of the two leads are 207.219 and 207.169."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

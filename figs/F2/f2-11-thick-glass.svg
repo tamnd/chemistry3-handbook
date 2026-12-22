@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f2-11-thick-glass from figs/F2/f2-11-thick-glass.py, function glass; fig:air-thick-glass -->
-<metadata id="m3-figure">{"name": "f2-11-thick-glass", "source": "figs/F2/f2-11-thick-glass.py", "function": "glass", "labels": ["fig:air-thick-glass"], "sha256": "f18756b656a7c8ef64e320a40bd787e6f85610ccc92683eeaf035abd304cd658", "kind": "drawing", "alt": "Three empty flasks with arrows of the pressing air round them. (a) A round flask with a thick wall. (b) A flask with a thin flat bottom that bends inwards, marked in red. (c) A round flask with a small star of cracks in its wall, marked in red."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-thick-glass", "source": "figs/F2/f2-11-thick-glass.py", "function": "glass", "labels": ["fig:air-thick-glass"], "sha256": "0c57bef4a1367e31f439519a87124734cc961492efce3c1dad7f88800f288509", "kind": "drawing", "alt": "Three empty flasks with arrows of the pressing air round them. (a) A round flask with a thick wall. (b) A flask with a thin flat bottom that bends inwards, marked in red. (c) A round flask with a small star of cracks in its wall, marked in red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

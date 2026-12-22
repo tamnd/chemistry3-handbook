@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, the tea candle, the coin, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, the tea candle, the coin, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -231,6 +231,15 @@ magnet:
   buy: {en: "the door of the fridge", vi: "cửa tủ lạnh"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "One large and weak magnet, never a small strong one, and never two. A magnet and a piece of steel, or two magnets, can pull at each other through the walls of the gut of a child who swallows them. It is counted before and after the lab. When one is swallowed, call the emergency number at once and go to a hospital. No iron filings."
+dry-beans:
+  name: {en: "dry beans", vi: "đậu hạt khô"}
+  words: {en: ["dry bean", "dry beans", "dried bean", "dried beans", "bean", "beans"], vi: ["đậu hạt khô", "hạt đậu", "đậu khô"]}
+  kit: kitchen
+  limits:
+    high: {amount: 100 g}
+  buy: {en: "a food shop, two kinds of different size, as mung beans and soybeans", vi: "cửa hàng thực phẩm, hai loại to nhỏ khác nhau, như đậu xanh và đậu nành"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "At most 100 pieces or 100 g, whichever is less. A small part that can choke: never in the mouth, the nose or the ear, and no child under six years in the room. No kidney beans, because raw ones are poisonous. Beans stay dry, nobody cooks or eats a bean of the lab, and they are counted or weighed before and after. Then they go into the waste bin."
 aluminium-foil:
   name: {en: "aluminium foil", vi: "giấy nhôm"}
   words: {en: ["aluminium foil", "kitchen foil", "foil"], vi: ["giấy nhôm", "giấy bạc"]}
@@ -250,6 +259,27 @@ tea-bag:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
+
+spearmint-leaves:
+  name: {en: "dried spearmint leaves", vi: "lá bạc hà lục khô"}
+  words: {en: ["spearmint leaves", "spearmint tea"], vi: ["lá bạc hà lục", "trà bạc hà lục"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 10 g}
+  adult: true
+  buy: {en: "a food shop, as a tea", vi: "cửa hàng thực phẩm, dạng trà"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Only the leaves of a tea, in a closed tea filter or tea bag. Never the oil, which is strong and harms when it is swallowed or gets into an eye. Ask everybody for allergies and asthma first. What was used in a lab is not made into a drink."
+caraway-seeds:
+  name: {en: "caraway seeds", vi: "hạt caraway"}
+  words: {en: ["caraway seeds", "caraway"], vi: ["hạt caraway"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 10 g}
+  adult: true
+  buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "In a closed tea filter, so that no seed gets into a nose or the breath of a small child. Never the oil. Ask everybody for allergies and asthma first. What was used in a lab does not go back to the food."
 
 paper-bag:
   name: {en: "paper bag", vi: "túi giấy"}

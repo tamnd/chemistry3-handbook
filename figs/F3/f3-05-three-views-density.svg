@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure f3-05-three-views-density from figs/F3/f3-05-three-views-density.py, function three_views_density; fig:bud-three-views-density -->
-<metadata id="m3-figure">{"name": "f3-05-three-views-density", "source": "figs/F3/f3-05-three-views-density.py", "function": "three_views_density", "labels": ["fig:bud-three-views-density"], "sha256": "0f0ae286088102e74907818aa39648b4d0298fd2ef92c93a8fd15d0f1ae56672", "kind": "three-views", "alt": "Three pictures of the same measurement. What you see: a syringe over a cup on a kitchen scale with the display 50.7 grams. What the particles do: twelve dots close together, marked cold, and twelve dots further apart, marked warm. What the symbols say: the density is D over V times a factor for the air, one for the scale, one for the marks and one for the temperature."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-three-views-density", "source": "figs/F3/f3-05-three-views-density.py", "function": "three_views_density", "labels": ["fig:bud-three-views-density"], "sha256": "b744a5d4b7daa7b6d64a9b9e4a2c1b390f520336738120a4de74ac6464547b7d", "kind": "three-views", "alt": "Three pictures of the same measurement. What you see: a syringe over a cup on a kitchen scale with the display 50.7 grams. What the particles do: twelve dots close together, marked cold, and twelve dots further apart, marked warm. What the symbols say: the density is D over V times a factor for the air, one for the scale, one for the marks and one for the temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

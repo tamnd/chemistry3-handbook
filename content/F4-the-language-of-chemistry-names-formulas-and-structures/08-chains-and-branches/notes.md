@@ -26,7 +26,7 @@ A program can do what you did in this chapter. Draw a skeleton in a structure ed
 
 ## Where it goes
 
-In Chapter 9 the ending of the name becomes more important than the chain, because it says which group of atoms the molecule carries. Chapter 10 closes the chain to a ring. The two forms of but-2-ene get their letters in Chapter 11. Chapter 12 writes a skeleton as one line of text, and there the question of this chapter returns: how do you get one line, and only one, for each molecule? What a chain does when it turns about its bonds is a subject of Volume O1, and T9 follows the petrol through the refinery.
+In Chapter 9 the ending of the name becomes more important than the chain, because it says which group of atoms the molecule carries. Chapter 10 closes the chain to a ring. The two forms of but-2-ene get their letters in Chapter 11. Chapter 12 writes a skeleton as one line of text, and there the question of this chapter returns: how do you get one line, and only one, for each molecule? What a chain does when it turns about its bonds is a subject of Volume O1, and Volume T9 follows the petrol through the refinery.
 
 ## Other books
 

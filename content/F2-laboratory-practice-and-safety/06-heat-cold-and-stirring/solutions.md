@@ -8,7 +8,7 @@ title: Answers and solutions
 1. The 150 °C are at the sensor, in the plate or close under it. In the flask the layer at the ground is hotter than 60 °C, right where the glass touches the plate. How much hotter, you cannot say without a sum or a second thermometer.
 2. A water bath. After an hour you look at its level, because the water evaporates, and at the thermometer.
 3. Too hot. The table is colder than the wanted temperature and stays so. The plate goes on heating and never gets the sign to stop.
-4. Hexane boils at 69 °C, so there is much vapour over it, and hexane vapour catches fire by itself at 225 °C. A plate with 250 °C would be enough, with no flame in the room. A water bath at 80 °C or so does the work and cannot light it.
+4. Hexane boils at 69 °C, so there is much vapour over it, and hexane vapour catches fire by itself at 225 °C. A plate with 250 °C would be enough, with no flame in the room. Water at 80 °C or so does the work and is far too cold to light the vapour. But a hot plate under the bath can light it, so the water is heated somewhere else, and no hot plate stands near.
 :::
 
 ::: answer chk:stirring-is-seeing
@@ -79,7 +79,7 @@ In stand B the weight hangs beyond the short side of the foot. It may stand for 
 ::: solution exr:bat-find-the-faults
 With the stopper the pressure rises when the liquid gets warm, until the glass gives way. The probe measures the air, so the plate heats the bath without an end, and an oil bath begins to smoke and burn. The condenser has no clamp of its own. It leans on the joint, the joint opens, and the vapour comes out right above the plate. The bath heats dry glass above the liquid, and what splashes there dries and burns on.
 
-The water comes in above and leaves below faster than it comes in, so the jacket is nearly empty. Only its lowest part takes heat away. The vapour climbs until it finds enough cold wall, and this is the high ring. The ring is not a sixth fault. It is the sign by which a person at the bench would notice one.
+The water comes in above and leaves below as fast as it comes in, so the jacket never gets full. The water runs down on one side, and only this strip of the wall is cold. The vapour climbs until it has passed enough cold wall, and this is the high ring. The ring is not a sixth fault. It is the sign by which a person at the bench would notice one.
 
 The order of the repairs matters little while the heat is off. It matters that nobody switches it on after the first three have been found.
 :::
@@ -121,7 +121,7 @@ At its boiling point a liquid takes a little less heat to evaporate than at 25 �
 :::
 
 ::: answer exr:bat-two-curves
-2. In flask B. After the end of the addition it stays warm for a long time.
+2. In flask B, and only a little in flask A. After the end of the addition flask B stays warm for a long time.
 3. Yes, by comparison with a flask in which the reagent reacts at once. Without a comparison, no.
 4. About 19 °C.
 :::

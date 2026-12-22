@@ -70,7 +70,7 @@ Two methyl groups on six corners can be placed in $6 \times 5 / 2 = 15$ ways: si
 *Check.* $6 + 6 + 3 = 15$. No drawing is missing. The heaps of @fig:rin-fifteen-pairs have these sizes.
 :::
 
-The numbers of the heaps have a use in the laboratory too. Think of a machine that puts a second group on the ring blindly. It hits an *ortho* place twice as often as the *para* place, because there are two of the first kind and one of the other. Real reactions are not blind, and volume O2 shows which places they prefer.
+The numbers of the heaps have a use in the laboratory too. Think of a machine that puts a second group on the ring blindly. It hits an *ortho* place twice as often as the *para* place, because there are two of the first kind and one of the other. Real reactions are not blind, and Volume O2 shows which places they prefer.
 
 Before you go on, try your eye on @fig:rin-turn. One *meta* ring stands there in several positions, and in each of them you should find the same name.
 

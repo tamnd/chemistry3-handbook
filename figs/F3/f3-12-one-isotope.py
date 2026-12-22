@@ -1,4 +1,4 @@
-"""F3, Chapter 12, fig:awt-one-isotope. The shares of the isotopes of seven elements as rows of 100 percent, and the entry of the
+"""F3, Chapter 12, fig:awt-one-isotope. The shares of the isotopes of six elements as rows of 100 percent, and the entry of the
 table. Shares from refs/nistisotopes2015.yaml, entries from elements.yaml."""
 
 from _f3_12 import HEAVY, LIGHT, MEAN, OTHER, WEIGHT, tint

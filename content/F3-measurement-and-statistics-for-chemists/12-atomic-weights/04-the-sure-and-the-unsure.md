@@ -44,7 +44,7 @@ Lead from different ores, as it was measured from 1914 on. Values: [@raynercanha
 
 A gap of half a unit cannot be blamed on a scale that is good to a thousandth. The atomic weight of lead depends on the mine.
 
-Compare the dots in @fig:awt-lead-of-1914 with the interval of today. What must be in a lead at its ends? At 206.14 at least 83 of 100 atoms are ²⁰⁶Pb, even if all the others are only one unit heavier. At 207.94 at least 96 of 100 are ²⁰⁸Pb. These are the leads of uranium and thorium rocks, and hardly anybody has one of them in a bottle. The two lowest dots are even outside. The table makes no promise for the inside of a uranium mineral.
+Compare the dots in @fig:awt-lead-of-1914 with the interval of today. What must be in a lead at its ends? At 206.14 at least 83 of 100 atoms are ²⁰⁶Pb, even if all the others are only one unit heavier. (Here we leave out the rare ²⁰⁴Pb.) At 207.94 at least 96 of 100 are ²⁰⁸Pb. These are the leads of uranium and thorium rocks, and hardly anybody has one of them in a bottle. The two lowest dots are even outside. The table makes no promise for the inside of a uranium mineral.
 
 What about lead that people dig up and sell?
 
@@ -70,14 +70,14 @@ All 39 samples in the report on the Wisconsin mine and its neighbours lie betwee
 
 Argon stands beside lead in the picture, and it also has a parent. Potassium-40 decays to ⁴⁰Ar with a half-life of 1.25 thousand million years [@usgsclocks2001]. An atom of ⁴⁰Ar has a mass of 39.9624 u [@nistisotopes2015], and the interval of argon ends at 39.963. So the upper end is argon that has come from potassium and from nothing else.
 
-With lithium the reason is people. Large amounts of lithium have gone through plants that took out ⁶Li for nuclear use. What was left over was sold, and it found its way into the bottles of laboratories. An analysis of 39 bottles found deltas up to $+3013$ ‰ [@usgsranges2002, p. 14]. Four times as many heavy atoms for each light one: this gives 6.996, and the interval ends at 6.997. You can buy that lithium, so the table has to count it as normal.
+With lithium the reason is people. Large amounts of lithium have gone through plants that took out ⁶Li for nuclear use. What was left over was sold, and it found its way into the bottles of laboratories. An analysis of 39 bottles found deltas up to $+3013$ ‰ [@usgsranges2002, pp. 14 to 15]. Four times as many heavy atoms for each light one: this gives 6.996, and the interval ends at 6.997. You can buy that lithium, so the table has to count it as normal.
 
 Three kinds of doubt can stand behind an entry, and it is worth asking which one you have before you:
 
 | What is unsure | Uncertainty divided by the value | For example |
 | -------- | ------ | ------ |
-| the mass of one kind of atom | $10^{-10}$ to $10^{-7}$ | F, Na, P, Au |
-| the count of the isotopes | near $10^{-5}$ | Ga, Ti |
+| the mass of one kind of atom | $10^{-10}$ to $2\times 10^{-7}$ | F, Na, P, Au |
+| the count of the isotopes | mostly $10^{-6}$ to $3\times 10^{-4}$ | Ag, Ti, Zn |
 | the material itself | up to $4\times 10^{-3}$ | H, Ar, Li, Pb |
 
 A better instrument helps with the first two. For the third it helps only if you put your own sample into it.

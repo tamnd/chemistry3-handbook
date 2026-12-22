@@ -45,7 +45,7 @@ Let us watch it happen. @fig:cha-quanta-shuffle starts with 100 places and one p
 One hundred packets on 100 places, simulated with the seed 3. A pass moves one packet from one place to another, both drawn by chance. White places are empty.
 :::
 
-The fair start is gone after a hundred passes, and it does not come back. It is one way of $4.5\times10^{58}$. After ten thousand passes about half of the places are empty, a quarter have one packet, and an eighth have two. The packets go on moving, and every number in the squares changes. Only the *pattern* stays.
+The fair start is gone after a hundred passes, and it does not come back. It is one way of $4.5\times10^{58}$. After ten thousand passes 50 places are empty, 27 have one packet and 8 have two. The mean over many such squares is a half, a quarter and an eighth. The packets go on moving, and every number in the squares changes. Only the *pattern* stays.
 
 An exact count agrees: 49.7, 25.1, 12.6 and 6.3 %. Each step up costs a factor of about one half. A row with a fixed factor is an exponential, and on a logarithmic axis it is a straight line, as in @fig:cha-quanta-exponential.
 
@@ -53,7 +53,7 @@ An exact count agrees: 49.7, 25.1, 12.6 and 6.3 %. Each step up costs a factor o
 One thousand places. (a) One packet for each place on average. (b) The same crowd, a richer one with 3 packets for each place, and a poorer one with a third of a packet, on a logarithmic axis. The numbers at the lines are the packets for each place.
 :::
 
-The rich crowd falls slowly, by ¾ for each step, and the poor one fast, by ¼. So the slope of the line says how rich the crowd is. We have a word for this. We say how *hot* it is.
+The rich crowd keeps ¾ at each step, and the poor one keeps only ¼. So the slope of the line says how rich the crowd is. We have a word for this. We say how *hot* it is.
 
 ## Where the exponential comes from {#sec:cha-exponential}
 

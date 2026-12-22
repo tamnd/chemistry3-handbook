@@ -1,0 +1,9 @@
+key: bmse000297
+type: dataset
+title: "Ethanol, entry bmse000297"
+publisher: Biological Magnetic Resonance Data Bank
+year: 2006
+doi: 10.13018/BMSE000297
+accessed: 2026-12-23
+open: true
+note: Ethanol, 100 mM in D2O at pH 7.4 and 298 K, on a Bruker DMX 400 spectrometer. We took the shifts 3.645 and 1.175 ppm of the two groups. One of its peak lists has lines at 3.667, 3.649, 3.632 and 3.614 ppm and at 1.187, 1.169 and 1.151 ppm. At 400.13 MHz the neighbours are 7.1 and 7.2 Hz apart on the mean, and we use 7.1 Hz. We also took the settings of the proton record (400.13 MHz, fixed frequency 1880.6 Hz above zero, sweep width 4807.7 Hz). The record itself is not in this book.
