@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.64pt" height="129.77pt" viewBox="0 0 372.64 129.77">
 <!-- figure f1-04-noise from figs/F1/f1-04-noise.py, function noise; fig:slo-noise -->
-<metadata id="m3-figure">{"name": "f1-04-noise", "source": "figs/F1/f1-04-noise.py", "function": "noise", "labels": ["fig:slo-noise"], "sha256": "b02b859ab98a69c3af85bd3d91211522ee368aab82097b1cfa4d6c5510b3dfbd", "kind": "graph", "alt": "Three graphs of the slope of the same simulated readings against the time, each with the true slope as a line. With readings 0.5 minutes apart the points scatter wildly around the line, and some are above zero. With 3 minutes they lie close to it. With 16 minutes they are smooth, but they lie below the line everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-noise", "source": "figs/F1/f1-04-noise.py", "function": "noise", "labels": ["fig:slo-noise"], "sha256": "440b6ac0a67f2f4b0fad87cc7ea67ccb63f4791f550cd1d42f5b48728350cab9", "kind": "graph", "alt": "Three graphs of the slope of the same simulated readings against the time, each with the true slope as a line. With readings 0.5 minutes apart the points scatter wildly around the line, and some are above zero. With 3 minutes they lie close to it. With 16 minutes they are smooth, but they lie below the line everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.2pt" height="222.6pt" viewBox="0 0 298.2 222.6">
 <!-- figure f1-04-decay-and-rate from figs/F1/f1-04-decay-and-rate.py, function decay_and_rate; fig:slo-decay-and-rate -->
-<metadata id="m3-figure">{"name": "f1-04-decay-and-rate", "source": "figs/F1/f1-04-decay-and-rate.py", "function": "decay_and_rate", "labels": ["fig:slo-decay-and-rate"], "sha256": "0bc8d55491d5db395f868b25cba7a1d6815e0d9dc3a94f1bf6908f3869bf752f", "kind": "graph", "alt": "Two graphs over one day, one above the other. Above, the number of nuclei falls from 6.09 to 0.38 million million, and it halves each 6 hours. Below, the number of nuclei that drop in a second falls from 195 to 12 million, and it halves at the same times."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-decay-and-rate", "source": "figs/F1/f1-04-decay-and-rate.py", "function": "decay_and_rate", "labels": ["fig:slo-decay-and-rate"], "sha256": "344a2a6e7112debe8916485aa6b5fe5875bac9cbbbfda3b13c6853efe3bd65b0", "kind": "graph", "alt": "Two graphs over one day, one above the other. Above, the number of nuclei falls from 6.09 to 0.38 million million, and it halves each 6 hours. Below, the number of nuclei that drop in a second falls from 195 to 12 million, and it halves at the same times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
