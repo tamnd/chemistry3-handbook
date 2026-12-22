@@ -1,7 +1,7 @@
 title: Lines for Computers
 budget: 44
-concepts: [molecular-graph, line-notation]
-figures: [f4-12-opening-phone, f4-12-drawing-to-dots, f4-12-two-tables, f4-12-same-graph, f4-12-what-a-graph-forgets, f4-12-a-walk-through-ethanol, f4-12-four-lines-one-molecule, f4-12-side-trip, f4-12-two-side-trips, f4-12-bond-signs, f4-12-hidden-hydrogen-rule, f4-12-when-square-brackets]
-sources: [kim2025, opensmiles2016, weininger1988, wikipediasmiles2026]
+concepts: [molecular-graph, line-notation, inchi, inchikey, cas-number]
+figures: [f4-12-opening-phone, f4-12-drawing-to-dots, f4-12-two-tables, f4-12-same-graph, f4-12-what-a-graph-forgets, f4-12-a-walk-through-ethanol, f4-12-four-lines-one-molecule, f4-12-side-trip, f4-12-two-side-trips, f4-12-bond-signs, f4-12-hidden-hydrogen-rule, f4-12-when-square-brackets, f4-12-cut-the-ring, f4-12-two-rings-two-numbers, f4-12-caffeine-walk, f4-12-small-letters, f4-12-aspirin-many-lines, f4-12-line-breaks, f4-12-look-from-the-first, f4-12-alanine-both, f4-12-strokes-of-a-double-bond, f4-12-who-numbers-the-atoms, f4-12-one-structure-one-inchi, f4-12-inchi-read-ethanol, f4-12-layers-of-an-inchi, f4-12-tautomers-one-key, f4-12-key-anatomy, f4-12-empty-layer, f4-12-collisions, f4-12-platinum-twins, f4-12-salt-with-two-keys, f4-12-prussian-blue-two-keys, f4-12-cas-parts, f4-12-check-digit-wheel, f4-12-which-errors-pass, f4-12-four-codes, f4-12-wrong-cas-in-a-record, f4-12-from-line-to-shelf]
+sources: [cas2026, goodman2021, heller2015, inchifaq2026, kim2025, opensmiles2016, pubchem2026, weininger1988, wikipediacas2026, wikipediaglucoseoxidase2026, wikipediaprussianblue2026, wikipediasmiles2026]
 sims: []
-data: []
+data: [f4-names]

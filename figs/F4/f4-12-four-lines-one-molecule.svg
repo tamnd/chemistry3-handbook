@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure f4-12-four-lines-one-molecule from figs/F4/f4-12-four-lines-one-molecule.py, function four_lines_one_molecule; fig:smi-four -->
-<metadata id="m3-figure">{"name": "f4-12-four-lines-one-molecule", "source": "figs/F4/f4-12-four-lines-one-molecule.py", "function": "four_lines_one_molecule", "labels": ["fig:smi-four"], "sha256": "56703c3bafc04f190ed08328ed02a1f6615e62efdd0bd1340685ef01cc89a27d", "kind": "drawing", "alt": "Four times the same three discs C, C and O, with arrows for four walks. From the end carbon to the oxygen: C C O. From the oxygen back: O C C. From the middle first to the oxygen, then to the other carbon: C, O in brackets, C. From the middle first to the carbon, then to the oxygen: C, C in brackets, O."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-four-lines-one-molecule", "source": "figs/F4/f4-12-four-lines-one-molecule.py", "function": "four_lines_one_molecule", "labels": ["fig:smi-four"], "sha256": "7906ed99532cf288a5eca7901feebd9bd458583c3aede922bdd35c5f3b1b3c09", "kind": "drawing", "alt": "Four times the same three discs C, C and O, with arrows for four walks. From the end carbon to the oxygen: C C O. From the oxygen back: O C C. From the middle first to the oxygen, then to the other carbon: C, O in brackets, C. From the middle first to the carbon, then to the oxygen: C, C in brackets, O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

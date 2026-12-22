@@ -1,7 +1,7 @@
 /* F4, chapter 6: up to three exchanges of two neighbours of one carbon. The start is L-alanine as in
    figs/F4/f4-06-two-exchanges.py. The hand of each drawing comes from the places of the groups and not from the count. */
 chbFigure("exchange-counter", (function () {
-  var W = 480, H = 226, PAIRS = [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]];
+  var W = 510, H = 226, PAIRS = [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]];
   var NAMES = [["C", "H3"], ["C", "OOH"], ["N", "H2"], ["H", ""]];
   var PLACES = [[150, 0], [30, 0], [242, 1], [298, -1]];                 /* the angle on the page, and the depth */
 
@@ -38,7 +38,7 @@ chbFigure("exchange-counter", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", all = run(v), picks = [v.one, v.two, v.three], out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
       all.forEach(function (at, step) {
-        var cx = 60 + 120 * step, cy = 72, pick = step < 3 && picks[step] ? PAIRS[picks[step] - 1] : [], l = hand(at) === FIRST;
+        var cx = 60 + 129 * step, cy = 72, pick = step < 3 && picks[step] ? PAIRS[picks[step] - 1] : [], l = hand(at) === FIRST;
         at.forEach(function (k, g) {
           var a = PLACES[k][0] * Math.PI / 180, u = [Math.cos(a), -Math.sin(a)], x = cx + 36 * u[0], y = cy + 36 * u[1], e = 27, n = [-u[1], u[0]], i, r, w;
           if (pick.indexOf(g) >= 0) out += '<circle class="fill-soft" cx="' + t.f2(x) + '" cy="' + t.f2(y) + '" r="12"/>';
@@ -51,13 +51,13 @@ chbFigure("exchange-counter", (function () {
           out += '<text style="font-size:11px" fill="currentColor" x="' + t.f2(x + (left ? 4 : -4)) + '" y="' + t.f2(y + 4) + '"' + (left ? ' text-anchor="end"' : "") + ">" + small(s) + "</text>";
         });
         out += '<text class="' + (l ? "num a" : "num") + '" x="' + cx + '" y="136" text-anchor="middle"' + (l ? ' font-weight="bold"' : "") + ">" + (l ? "L-alanine" : "D-alanine") + "</text>";
-        if (step < 3) out += '<text class="lab" x="' + (cx + 60) + '" y="24" text-anchor="middle">' + (picks[step] ? (vi ? "đổi " : "exchange ") + picks[step] : (vi ? "không đổi" : "none")) + '</text><path class="line" d="M' + (cx + 48) + " 31h23m-6 -3.5l6 3.5l-6 3.5" + '"/>';
+        if (step < 3) out += '<text class="lab" x="' + (cx + 64) + '" y="24" text-anchor="middle">' + (picks[step] ? (vi ? "đổi " : "exchange ") + picks[step] : (vi ? "không đổi" : "none")) + '</text><path class="line" d="M' + (cx + 52) + " 31h23m-6 -3.5l6 3.5l-6 3.5" + '"/>';
       });
       PAIRS.forEach(function (p, i) {
         var on = picks.indexOf(i + 1) >= 0;
-        out += '<text class="num" x="' + (62 + 135 * (i % 3)) + '" y="' + (178 + 22 * Math.floor(i / 3)) + '"' + (on ? ' font-weight="bold"' : "") + ">" + (i + 1) + ": " + small(name(p[0])) + (vi ? " và " : " and ") + small(name(p[1])) + "</text>";
+        out += '<text class="num" x="' + (70 + 143 * (i % 3)) + '" y="' + (178 + 22 * Math.floor(i / 3)) + '"' + (on ? ' font-weight="bold"' : "") + ">" + (i + 1) + ": " + small(name(p[0])) + (vi ? " và " : " and ") + small(name(p[1])) + "</text>";
       });
-      return out + '<line class="grid" x1="20" y1="154" x2="460" y2="154"/>';
+      return out + '<line class="grid" x1="20" y1="154" x2="490" y2="154"/>';
     },
   };
 })());

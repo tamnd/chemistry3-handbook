@@ -1,0 +1,1 @@
+- Fixed: F3 Chapter 1 after the second reading: the digits of 20.0/263 (the sixth decimal is the same in all three rows), the lowest mean of the class (0.0700 mm), what Youden says about reading tenths, and two labels.

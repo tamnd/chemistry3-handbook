@@ -1,0 +1,25 @@
+id: furan
+name: furan
+formula: C4H4O
+charge: 0
+smiles: "c1ccoc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.851, 0]
+    - [0.263, 0.809]
+    - [-0.688, 0.5]
+    - [-0.688, -0.5]
+    - [0.263, -0.809]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [0.955, 0.708, 0]
+    - [0.955, -0.708, 0]
+    - [-0.367, -1.091, 0]
+    - [-1.176, 0, 0]
+    - [-0.367, 1.091, 0]
+    - [1.81, 1.369, 0]
+    - [1.81, -1.369, 0]
+    - [-0.871, -2.047, 0]
+    - [-0.871, 2.047, 0]

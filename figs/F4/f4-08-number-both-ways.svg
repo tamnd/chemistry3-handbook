@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure f4-08-number-both-ways from figs/F4/f4-08-number-both-ways.py, function number_both_ways; fig:chn-both-ways -->
-<metadata id="m3-figure">{"name": "f4-08-number-both-ways", "source": "figs/F4/f4-08-number-both-ways.py", "function": "number_both_ways", "labels": ["fig:chn-both-ways"], "sha256": "b7af2973c2edc112bbd0831101af26967acf74d036439e29b6b78da7d128a576", "kind": "drawing", "alt": "The skeleton of 2,2,4-trimethylpentane twice, in the same position. Numbered from the left, the branches sit at 2, 2 and 4, with a tick. Numbered from the right, they sit at 2, 4 and 4, with a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-number-both-ways", "source": "figs/F4/f4-08-number-both-ways.py", "function": "number_both_ways", "labels": ["fig:chn-both-ways"], "sha256": "cc4647ff6724320f702faee852874b9c84d2a1fcbe7ab2b82fd5fa531cf88cde", "kind": "drawing", "alt": "The skeleton of 2,2,4-trimethylpentane twice, in the same position. Numbered from the left, the branches sit at 2, 2 and 4, with a tick. Numbered from the right, they sit at 2, 4 and 4, with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

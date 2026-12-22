@@ -54,26 +54,26 @@
     en: atom matrix
   forms:
     en: [atom matrices]
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/01-the-atom-table
   prerequisites: [chemical-equation]
 - id: kernel-of-a-matrix
   term:
     en: kernel
   forms:
     en: [kernels]
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/02-row-by-row
   prerequisites: [atom-matrix]
 - id: independent-reactions
   term:
     en: independent reactions
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/03-how-many-answers
   prerequisites: [kernel-of-a-matrix]
 - id: conserved-quantity
   term:
     en: conserved quantity
   forms:
     en: [conserved quantities]
-  home: F1/03-balancing-as-algebra
+  home: F1/03-balancing-as-algebra/05-what-never-changes
   prerequisites: [atom-matrix]
 - id: derivative
   term:
@@ -137,14 +137,14 @@
     vi: tích vô hướng
   forms:
     en: [scalar products]
-  home: F1/08-vectors
+  home: F1/08-vectors/02-length-and-angle
   prerequisites: []
 - id: vector-product
   term:
     en: vector product
   forms:
     en: [vector products]
-  home: F1/08-vectors
+  home: F1/08-vectors/03-planes-and-twists
   prerequisites: [scalar-product]
 - id: dihedral-angle
   term:
@@ -152,12 +152,12 @@
     vi: góc nhị diện
   forms:
     en: [dihedral angles]
-  home: F1/08-vectors
+  home: F1/08-vectors/03-planes-and-twists
   prerequisites: [vector-product]
 - id: fractional-coordinates
   term:
     en: fractional coordinates
-  home: F1/08-vectors
+  home: F1/08-vectors/04-axes-that-lean
   prerequisites: [scalar-product]
 - id: eigenvalue
   term:
@@ -441,6 +441,50 @@
     vi: kết tinh lại
   home: F2/07-solids-from-liquids
   prerequisites: []
+- id: filtration
+  term:
+    en: filtration
+    vi: lọc
+  home: F2/07-solids-from-liquids/01-what-a-filter-stops
+  prerequisites: []
+- id: filtrate
+  term:
+    en: filtrate
+    vi: dịch lọc
+  forms:
+    en: [filtrates]
+  home: F2/07-solids-from-liquids/01-what-a-filter-stops
+  prerequisites: [filtration]
+- id: suction-filtration
+  term:
+    en: suction filtration
+    vi: lọc hút
+  forms:
+    en: [vacuum filtration]
+  home: F2/07-solids-from-liquids/01-what-a-filter-stops
+  prerequisites: [filtration]
+- id: solubility-curve
+  term:
+    en: solubility curve
+    vi: đường cong độ tan
+  forms:
+    en: [solubility curves]
+  home: F2/07-solids-from-liquids/02-more-than-it-can-hold
+  prerequisites: [solution]
+- id: supersaturation
+  term:
+    en: supersaturation
+    vi: sự quá bão hoà
+  home: F2/07-solids-from-liquids/02-more-than-it-can-hold
+  prerequisites: [solubility-curve]
+- id: seed-crystal
+  term:
+    en: seed crystal
+    vi: mầm tinh thể
+  forms:
+    en: [seed crystals]
+  home: F2/07-solids-from-liquids/02-more-than-it-can-hold
+  prerequisites: [supersaturation]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
@@ -448,6 +492,34 @@
     en: [laboratory notebooks]
   home: F2/12-the-notebook
   prerequisites: []
+- id: distillation
+  term:
+    en: distillation
+  forms:
+    en: [distillations]
+  home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
+  prerequisites: []
+- id: distillate
+  term:
+    en: distillate
+  forms:
+    en: [distillates]
+  home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
+  prerequisites: [distillation]
+- id: separating-funnel
+  term:
+    en: separating funnel
+  forms:
+    en: [separating funnels]
+  home: F2/08-liquids-from-liquids/03-two-layers
+  prerequisites: []
+- id: extraction
+  term:
+    en: extraction
+  forms:
+    en: [extractions]
+  home: F2/08-liquids-from-liquids/04-many-small-portions
+  prerequisites: [separating-funnel]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
@@ -485,14 +557,14 @@
     vi: đơn vị cơ bản
   forms:
     en: [base units]
-  home: F3/02-the-units-of-chemistry
+  home: F3/02-the-units-of-chemistry/02-what-holds-the-units-up
   prerequisites: []
 - id: mass-fraction
   term:
     en: mass fraction
   forms:
     en: [mass fractions]
-  home: F3/02-the-units-of-chemistry
+  home: F3/02-the-units-of-chemistry/03-how-much-is-in-it
   prerequisites: []
 - id: histogram
   term:
@@ -892,21 +964,21 @@
 - id: ortho-meta-para
   term:
     en: ortho, meta and para
-  home: F4/10-rings-and-trivial-names
+  home: F4/10-rings-and-trivial-names/01-one-ring-two-groups
   prerequisites: [locant]
 - id: heterocycle
   term:
     en: heterocycle
   forms:
     en: [heterocycles]
-  home: F4/10-rings-and-trivial-names
+  home: F4/10-rings-and-trivial-names/03-rings-with-other-atoms
   prerequisites: [skeletal-formula]
 - id: bicyclic-name
   term:
     en: bicyclic name
   forms:
     en: [bicyclic names]
-  home: F4/10-rings-and-trivial-names
+  home: F4/10-rings-and-trivial-names/04-two-rings-share-atoms
   prerequisites: [parent-chain]
 - id: stereodescriptor
   term:
@@ -967,12 +1039,12 @@
     en: nonproprietary name
   forms:
     en: [nonproprietary names]
-  home: F4/13-names-in-the-world
+  home: F4/13-names-in-the-world/02-names-of-medicines
   prerequisites: [trivial-name]
 - id: systematic-element-name
   term:
     en: systematic element name
   forms:
     en: [systematic element names]
-  home: F4/13-names-in-the-world
+  home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]

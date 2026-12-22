@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f4-12-hidden-hydrogen-rule from figs/F4/f4-12-hidden-hydrogen-rule.py, function hidden_hydrogen_rule; fig:smi-fill -->
-<metadata id="m3-figure">{"name": "f4-12-hidden-hydrogen-rule", "source": "figs/F4/f4-12-hidden-hydrogen-rule.py", "function": "hidden_hydrogen_rule", "labels": ["fig:smi-fill"], "sha256": "91c832e0226ea7f2bf70c6c4324b26253b3b79d38d7eb1fde308d9b07c4f941f", "kind": "periodic-table", "alt": "Ten tiles with the elements that need no brackets and their usual numbers of bonds: B 3, C 4, N 3 or 5, O 2, P 3 or 5, S 2, 4 or 6, and F, Cl, Br and I 1. Under them four lines of one letter and what they mean: C is CH4, N is NH3, O is H2O, S is H2S."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-hidden-hydrogen-rule", "source": "figs/F4/f4-12-hidden-hydrogen-rule.py", "function": "hidden_hydrogen_rule", "labels": ["fig:smi-fill"], "sha256": "e41efc6238c6fc8548f7f940b87ecdee03d771fecc16910c99196ce7d8b1c3af", "kind": "periodic-table", "alt": "Ten tiles with the elements that need no brackets and their usual numbers of bonds: B 3, C 4, N 3 or 5, O 2, P 3 or 5, S 2, 4 or 6, and F, Cl, Br and I 1. Under them four lines of one letter and what they mean: C is CH4, N is NH3, O is H2O, S is H2S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

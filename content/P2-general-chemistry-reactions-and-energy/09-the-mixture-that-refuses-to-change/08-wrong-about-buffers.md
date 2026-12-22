@@ -37,7 +37,11 @@ It is still 4.76. From an acid you have learned the other habit: hydrochloric ac
 :::
 
 ::: misconception mis:buf-weak-needs-less (A weak acid needs as much base as a strong one)
-25 mL of hydrochloric acid and 25 mL of ethanoic acid have the same concentration. Which one needs more sodium hydroxide until the acid is used up?
+25 mL of hydrochloric acid and 25 mL of ethanoic acid have the same concentration. Which one needs more sodium hydroxide until the acid is used up? Decide, and then look at @fig:buf-same-protons.
+
+::: figure fig:buf-same-protons {fig=p2-09-same-protons width=1}
+The protons that the acid in 25 mL with 0.10 mol/L can give. Free ones sit on water as $\ce{H3O+}$. The others are still held.
+:::
 
 Many say hydrochloric acid, because it is stronger and its pH is lower. Both need the same (@fig:buf-strong-weak-dyes). Hydroxide takes protons from whole molecules as well as from $\ce{H3O+}$, with a constant above a billion. What differs is the pH on the way and at the end, and so the dye (@sec:buf-which-dye). We looked up no study of this belief or of the one before it.
 :::

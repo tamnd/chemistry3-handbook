@@ -67,7 +67,7 @@ Two temperatures, drawn from the zero of the kelvin. The number in °C is only t
 
 With lengths this could not happen. A stack twice as thick as another is twice as thick in inches also. The reason lies in the zero. A length of zero is no length at all, in any unit. But 0 °C does not mean "no temperature". It is a mark that people have put at 273.15 K, near the point where ice melts [@sibrochure2019, Section 2.3.1]. So a temperature in °C says how far it is from this mark, and @eq:val-number-times-unit holds for the distance and not for the temperature itself. A difference is safe: from 10 to 20 °C is 10 °C of warming, and in kelvins it is also 10.
 
-Other numbers go even less far. On a scale of pain from 0 to 5, a 4 is worse than a 2. Nobody can say that it is twice as bad, for there is no unit of pain to lay beside it. The dictionary of measurement calls such a number an ordinal quantity [@jcgm2012, 1.26]: it gives an order and no more. And a house number or the number of a catalogue has not even an order that means something. It is a name made of digits.
+Other numbers go even less far. On a scale of pain from 0 to 5, a 4 is worse than a 2. Nobody can say that it is twice as bad, for there is no unit of pain to lay beside it. The dictionary of measurement calls such a number an ordinal quantity [@jcgm2012, 1.26]: it gives an order and no more. And a telephone number has not even an order that means something. It is a name made of digits.
 
 So ask two questions about any number that you meet. What is the unit? And would twice the number be twice the thing?
 

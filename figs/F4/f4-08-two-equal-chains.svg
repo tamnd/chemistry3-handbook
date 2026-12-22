@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-08-two-equal-chains from figs/F4/f4-08-two-equal-chains.py, function two_equal_chains; fig:chn-two-equal -->
-<metadata id="m3-figure">{"name": "f4-08-two-equal-chains", "source": "figs/F4/f4-08-two-equal-chains.py", "function": "two_equal_chains", "labels": ["fig:chn-two-equal"], "sha256": "b3d2024f14e01ae722003cf8eb349ac50731822250475dd938f4443e9b2a386f", "kind": "structure", "alt": "One skeleton with eight carbons, drawn twice in the same way. On the left the band covers a chain of five with two branches, at carbons 2 and 3, and it has a tick. On the right the band covers another chain of five with one branch, at carbon 3, and it has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-two-equal-chains", "source": "figs/F4/f4-08-two-equal-chains.py", "function": "two_equal_chains", "labels": ["fig:chn-two-equal"], "sha256": "3860e7ca35c632a38de0f34b877922578c7e90f4ba9f2b15aab6f703674a74ee", "kind": "structure", "alt": "One skeleton with eight carbons, drawn twice in the same way. On the left the band covers a chain of five with two branches, at carbons 2 and 3, and it has a tick. On the right the band covers another chain of five with one branch, at carbon 3, and it has a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,1 +1,0 @@
-- Added: the simulation `shells` in P1, Chapter 8, with its block in Section 8.3 and a moving figure in Section 8.1, and the first bundle of the simulations of P1.

@@ -52,9 +52,9 @@ Which bath? This depends on how warm the flask has to be.
 
 | Bath | Goes up to about | What it is good at | How it fails |
 | --- | --- | --- | --- |
-| water | 100 °C, and 70 °C in a shallow dish for hours | cheap, clear, does not burn | it evaporates, and the dish runs dry |
+| water | 100 °C | cheap, clear, does not burn | it evaporates, and the dish runs dry |
 | silicone oil | 230 to 250 °C | clear, stays for weeks | water in it splatters when it is hot; too hot, it smokes and can burn |
-| mineral oil | less than silicone oil in one source, more in another | cheap | it burns more easily |
+| mineral oil | less than silicone oil in one source [@berkeley2013], more in another [@nichols2026baths] | cheap | it burns more easily |
 | sand | 250 °C and far more | does not burn | slow; hot below and cool at the surface |
 | metal block | read it on the block | dry, clean, nothing to spill | fits only the flasks for which it was made |
 
@@ -70,9 +70,9 @@ What does the plate do if it is not?
 
 At a medical school in New York somebody wanted an oil bath at 100 °C. The probe had been left on top of the dish and was not in the oil. So it measured the air, which was not at 100 °C and never would be. The plate did what it was told and heated on. Its surface could reach 550 °C. This oil catches fire by itself at 275 °C. After 10 to 15 minutes it burned [@weill2018].
 
-Nobody was hurt. Somebody put an aluminium can over the dish, and without air the fire went out. The extinguisher had made it worse, because its jet spread the burning oil inside the hood.
+The report tells of no injury. Somebody put an aluminium can over the dish, and without air the fire went out. The extinguisher had made it worse, because its jet spread the burning oil inside the hood.
 
-Read the story once more and look for the mistake. No part was broken. The plate worked, the probe worked, the oil was the right one. The probe was in the wrong place, ten centimetres away from the right one, and for ten minutes nobody looked. The university wrote down what would have helped [@weill2018]. The plate should switch off by itself when its probe is not in the bath. The oil should have a flash point at least 50 °C above the working temperature. And whoever does this for the first time does it with somebody who knows the set-up.
+Read the story once more and look for the mistake. No part was broken. The plate worked, and the probe worked. But the probe was in the wrong place, ten centimetres away from the right one, and for ten minutes nobody looked. The university wrote down what would have helped [@weill2018]. The plate should switch off by itself when its probe is not in the bath. The oil should have a flash point at least 50 °C above the working temperature. And whoever does this for the first time does it with somebody who knows the set-up.
 
 There is a second report, from Berkeley in 2013. A borrowed plate of an older type had a dial that could turn past "off" to the highest step, and there it stood when everybody thought that the plate was off. Half an hour later the oil burned. A person who poured a freezing cold liquid on the hot oil got burns on the hands and the face, because it boiled at once and threw the oil out of the dish [@berkeley2013]. Water does the same in hot oil. For an oil fire a laboratory has a lid, an extinguisher of the right kind, an alarm and a way out, and all four are found *before* the plate goes on.
 

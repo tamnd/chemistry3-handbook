@@ -9,15 +9,15 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 870 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,220 |
-| undergraduate | 48 | 20,833 |
+| undergraduate | 48 | 21,067 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 99,633 |
+| total | 248 | 99,867 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 6,480 |
-| [F Foundations and methods](F-foundations.md) | 16 | 6,313 |
+| [F Foundations and methods](F-foundations.md) | 16 | 6,547 |
 | [P Physical chemistry](P-physical.md) | 26 | 10,850 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,560 |
@@ -88,13 +88,13 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 ## Undergraduate
 
-### Year 1 (8 volumes, 3,473 pages)
+### Year 1 (8 volumes, 3,707 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
 | [F1](F-foundations.md#f1-mathematics-for-chemists) | Mathematics for Chemists | S17 | N1, A1 |  | 604 |
-| [F2](F-foundations.md#f2-laboratory-practice-and-safety) | Laboratory Practice and Safety | S23 |  |  | 320 |
-| [F3](F-foundations.md#f3-measurement-and-statistics-for-chemists) | Measurement and Statistics for Chemists | S23 | P1 | F2 | 509 |
+| [F2](F-foundations.md#f2-laboratory-practice-and-safety) | Laboratory Practice and Safety | S23 |  |  | 540 |
+| [F3](F-foundations.md#f3-measurement-and-statistics-for-chemists) | Measurement and Statistics for Chemists | S23 | P1 | F2 | 523 |
 | [F4](F-foundations.md#f4-the-language-of-chemistry-names-formulas-and-structures) | The Language of Chemistry: Names, Formulas and Structures | S21 |  |  | 300 |
 | [P1](P-physical.md#p1-general-chemistry-the-structure-of-matter) | General Chemistry: The Structure of Matter | S18 |  |  | 460 |
 | [P2](P-physical.md#p2-general-chemistry-reactions-and-energy) | General Chemistry: Reactions and Energy | P1 | N1 |  | 460 |

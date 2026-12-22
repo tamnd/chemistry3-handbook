@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure f4-11-first-point-of-difference from figs/F4/f4-11-first-point-of-difference.py, function first_point; fig:han-first-point -->
-<metadata id="m3-figure">{"name": "f4-11-first-point-of-difference", "source": "figs/F4/f4-11-first-point-of-difference.py", "function": "first_point", "labels": ["fig:han-first-point"], "sha256": "68cdcbf1889571f6cc7009b7df854a8dc9264d2f89f9f6b564991e36aa01b035", "kind": "drawing", "alt": "Two comparisons. CH2OH with O, H, H beats C(CH3)3 with C, C, C, because the first pair is O against C. CH(CH3)2 with C, C, H beats CH2CH3 with C, H, H, because the first pair is equal and the second is C against H."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-first-point-of-difference", "source": "figs/F4/f4-11-first-point-of-difference.py", "function": "first_point", "labels": ["fig:han-first-point"], "sha256": "9f62e83030d4ffc718f3ec2589b3ea4afdc98535e9d155c34ed3efc4192a239d", "kind": "drawing", "alt": "Two comparisons. CH2OH with O, H, H beats C(CH3)3 with C, C, C, because the first pair is O against C. CH(CH3)2 with C, C, H beats CH2CH3 with C, H, H, because the first pair is equal and the second is C against H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

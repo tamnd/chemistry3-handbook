@@ -102,7 +102,7 @@ The second is about the paper. Seconds and milligrams are different things. A sh
 One point and one line, drawn high and drawn flat. The violet distance, straight down, meets the line at the same $x$ in both. The dashed one is the shortest way on the paper, and it meets the line at $x = 71$ in the first drawing and at 64 in the second.
 :::
 
-This gives a rule for the work. Put the quantity that you know well on the $x$ axis, and the one that scatters on the $y$ axis. If both scatter by much, this method is no longer right, and the slope comes out too small. There are methods for that case, and NIST used one of them for its cylinders. We come back to it in the data lab.
+This gives a rule for the work. Put the quantity that you know well on the $x$ axis, and the one that scatters on the $y$ axis. If both scatter by much, this method is no longer right, and the slope comes out too small. There are methods for that case, and NIST used one of them for its cylinders. We come back to it in the data lab (@lab:fit-sulfur-dioxide).
 
 ::: check chk:what-best-means
 1. A line has the residuals $+2$, $-2$, $+2$ and $-2$. Another has $0$, $0$, $0$ and $+4$. Which one is better by least squares?
