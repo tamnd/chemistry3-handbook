@@ -1,0 +1,1 @@
+- Fixed: Chapter 8 of P1 after its second reading. The text says why an electron costs more in the sodium ion than in the atom, potassium has the density of its solid at room temperature, and the argument against the half-full shell gives its numbers.
