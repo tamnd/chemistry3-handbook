@@ -1,0 +1,107 @@
+- id: ethane
+  names:
+    en: ethane
+    iupac: ethane
+    vi: ethane
+    vi_old: [etan]
+  formula: C2H6
+  kind: molecular
+  smiles: "CC"
+  inchikey: OTMSDBZUPAUEDD-UHFFFAOYSA-N
+  cas: 74-84-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-002-00-X, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6324, chebi:42266, wikidata:Q52858]
+- id: ethanol
+  names:
+    en: ethanol
+    iupac: ethanol
+    common: [ethyl alcohol, alcohol]
+    vi: ethanol
+    vi_old: [etanol, ancol etylic, rượu etylic]
+  formula: C2H5OH
+  kind: molecular
+  smiles: "CCO"
+  inchikey: LFQSCWFLJHTTHZ-UHFFFAOYSA-N
+  cas: 64-17-5
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 603-002-00-5, signal: danger, pictograms: [GHS02], statements: [H225], looked: 2026-12-22}
+  kit: pharmacy
+  home: P1
+  sources: [pubchem:702, chebi:16236, wikidata:Q153]
+- id: ethene
+  names:
+    en: ethene
+    iupac: ethene
+    common: [ethylene]
+    vi: ethene
+    vi_old: [etilen, eten]
+  formula: C2H4
+  kind: molecular
+  smiles: "C=C"
+  inchikey: VGGSQFUCUMXWEO-UHFFFAOYSA-N
+  cas: 74-85-1
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-010-00-3, signal: danger, pictograms: [GHS02, GHS04, GHS07], statements: [H220, H336], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6325, chebi:18153, wikidata:Q151313]
+- id: ethyl-acetate
+  names:
+    en: ethyl acetate
+    iupac: ethyl acetate
+    common: [ethyl ethanoate]
+    vi: ethyl acetate
+    vi_old: [etyl axetat]
+  formula: CH3COOC2H5
+  kind: molecular
+  smiles: "CCOC(=O)C"
+  inchikey: XEKOWRVHYACXOJ-UHFFFAOYSA-N
+  cas: 141-78-6
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 607-022-00-5, signal: danger, pictograms: [GHS02, GHS07], statements: [H225, H319, H336, EUH066], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:8857, chebi:27750, wikidata:Q407153]
+- id: ethylene-glycol
+  names:
+    en: "ethane-1,2-diol"
+    iupac: "ethane-1,2-diol"
+    common: [ethylene glycol]
+    vi: "ethane-1,2-diol"
+    vi_old: [etylen glycol]
+  formula: C2H6O2
+  kind: molecular
+  smiles: "C(CO)O"
+  inchikey: LYCAIKOWRPUZTN-UHFFFAOYSA-N
+  cas: 107-21-1
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 603-027-00-1, signal: warning, pictograms: [GHS07], statements: [H302], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:174, chebi:30742, wikidata:Q194207]
+- id: ethyne
+  names:
+    en: ethyne
+    iupac: ethyne
+    common: [acetylene]
+    vi: ethyne
+    vi_old: [axetilen]
+  formula: C2H2
+  kind: molecular
+  smiles: "C#C"
+  inchikey: HSFWRNGVRCDJHI-UHFFFAOYSA-N
+  cas: 74-86-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-015-00-0, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6326, chebi:27518, wikidata:Q133145]

@@ -1,0 +1,151 @@
+- id: dehydroascorbic-acid
+  names:
+    en: dehydroascorbic acid
+    iupac: "(5R)-5-[(1S)-1,2-dihydroxyethyl]oxolane-2,3,4-trione"
+    vi: dehydroascorbic acid
+  formula: C6H6O6
+  kind: molecular
+  smiles: "C([C@@H]([C@@H]1C(=O)C(=O)C(=O)O1)O)O"
+  inchikey: SBJKKFFYIZUCET-JLAZNSOCSA-N
+  cas: 490-83-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:440667, chebi:27956, wikidata:Q3116723]
+- id: diamond
+  names:
+    en: diamond
+    iupac: carbon
+    vi: kim cương
+  formula: C
+  kind: network
+  smiles: "[C]"
+  inchikey: OKTJSMMVPCPJKN-UHFFFAOYSA-N
+  cod: 9008564
+  cas: 7782-40-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:5462310, chebi:33417, wikidata:Q5283]
+- id: dichloromethane
+  names:
+    en: dichloromethane
+    iupac: dichloromethane
+    vi: dichloromethane
+  formula: CH2Cl2
+  kind: molecular
+  smiles: "C(Cl)Cl"
+  inchikey: YMWUJEATGCHHMB-UHFFFAOYSA-N
+  cas: 75-09-2
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 602-004-00-3, signal: warning, pictograms: [GHS08], statements: [H351], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6344, chebi:15767, wikidata:Q421748]
+- id: diethyl-ether
+  names:
+    en: diethyl ether
+    iupac: ethoxyethane
+    vi: diethyl ether
+    vi_old: [đietyl ete]
+  formula: C2H5OC2H5
+  kind: molecular
+  smiles: "CCOCC"
+  inchikey: RTZKZFJDLAIYFH-UHFFFAOYSA-N
+  cas: 60-29-7
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 603-022-00-4, signal: danger, pictograms: [GHS02, GHS07], statements: [H224, H302, H336, EUH019, EUH066], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:3283, chebi:35702, wikidata:Q202218]
+- id: dimethyl-ether
+  names:
+    en: dimethyl ether
+    iupac: methoxymethane
+    vi: dimethyl ether
+  formula: CH3OCH3
+  kind: molecular
+  smiles: "COC"
+  inchikey: LCGLNKUTAGEVQW-UHFFFAOYSA-N
+  cas: 115-10-6
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 603-019-00-8, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:8254, chebi:28887, wikidata:Q408050]
+- id: dinitrogen-monoxide
+  names:
+    en: dinitrogen monoxide
+    iupac: dinitrogen monoxide
+    common: [nitrous oxide]
+    vi: dinitrogen monoxide
+    vi_old: [đinitơ monoxit, đinitơ oxit]
+  formula: N2O
+  kind: molecular
+  smiles: "[N-]=[N+]=O"
+  inchikey: GQPLMRYTRLFLPF-UHFFFAOYSA-N
+  cas: 10024-97-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:948, chebi:17045, wikidata:Q905750]
+- id: dinitrogen-pentoxide
+  names:
+    en: dinitrogen pentoxide
+    iupac: dinitrogen pentoxide
+    vi: dinitrogen pentoxide
+    vi_old: [đinitơ pentoxit]
+  formula: N2O5
+  kind: molecular
+  smiles: "[N+](=O)([O-])O[N+](=O)[O-]"
+  inchikey: ZWWCURLKEXEFQT-UHFFFAOYSA-N
+  cas: 10102-03-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:66242, chebi:29802, wikidata:Q408458]
+- id: dinitrogen-tetroxide
+  names:
+    en: dinitrogen tetroxide
+    iupac: dinitrogen tetroxide
+    vi: dinitrogen tetroxide
+    vi_old: [đinitơ tetroxit]
+  formula: N2O4
+  kind: molecular
+  smiles: "[N+](=O)([N+](=O)[O-])[O-]"
+  inchikey: WFPZPJSADLPSON-UHFFFAOYSA-N
+  cas: 10544-72-6
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 007-002-00-0, signal: danger, pictograms: [GHS03, GHS04, GHS05, GHS06], statements: [H270, H314, H330], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:25352, chebi:29803, wikidata:Q382984]
+- id: disodium-hydrogenphosphate
+  names:
+    en: disodium hydrogenphosphate
+    iupac: disodium hydrogenphosphate
+    vi: disodium hydrogenphosphate
+    vi_old: [natri hiđrophotphat]
+  formula: Na2HPO4
+  kind: ionic
+  smiles: "OP(=O)([O-])[O-].[Na+].[Na+]"
+  inchikey: BNIILDVGGAEEIG-UHFFFAOYSA-L
+  cas: 7558-79-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24203, chebi:34683, wikidata:Q418448]

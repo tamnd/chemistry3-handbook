@@ -1,0 +1,189 @@
+- id: iodide
+  names:
+    en: iodide
+    iupac: iodide
+    vi: ion iodide
+    vi_old: [iotua]
+  formula: I^-
+  kind: ion
+  smiles: "[I-]"
+  inchikey: XMBWDFGMSWQBCA-UHFFFAOYSA-M
+  cas: 20461-54-5
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:30165, chebi:16382, wikidata:Q407654]
+- id: iodine
+  names:
+    en: iodine
+    iupac: diiodine
+    vi: iodine
+    vi_old: [iot, iốt]
+  formula: I2
+  kind: molecular
+  smiles: "II"
+  inchikey: PNDPGZBMCMUPRI-UHFFFAOYSA-N
+  cas: 7553-56-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 053-001-00-3, signal: warning, pictograms: [GHS07, GHS09], statements: [H312, H332, H400], looked: 2026-12-22}
+  kit: pharmacy
+  home: P1
+  sources: [pubchem:807, chebi:17606, wikidata:Q2064483]
+- id: iodine-monochloride
+  names:
+    en: iodine monochloride
+    iupac: iodine monochloride
+    vi: iodine monochloride
+  formula: ICl
+  kind: molecular
+  smiles: "ClI"
+  inchikey: QZRGKCOWNLSUDK-UHFFFAOYSA-N
+  cas: 7790-99-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24640, wikidata:Q414607]
+- id: iron
+  names:
+    en: iron
+    iupac: iron
+    vi: sắt
+  formula: Fe
+  kind: metal
+  smiles: "[Fe]"
+  inchikey: XEEYBQQBJWHFJM-UHFFFAOYSA-N
+  cod: 9008536
+  cas: 7439-89-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: kitchen
+  home: P2
+  sources: [pubchem:23925, chebi:82664, wikidata:Q677]
+  note: Steel wool is almost all iron.
+- id: iron-ii-chloride
+  names:
+    en: iron(II) chloride
+    iupac: iron(II) chloride
+    vi: iron(II) chloride
+    vi_old: [sắt(II) clorua, sắt(II) chloride]
+  formula: FeCl2
+  kind: ionic
+  smiles: "Cl[Fe]Cl"
+  inchikey: NMCUIPGRVMDVDB-UHFFFAOYSA-L
+  cas: 7758-94-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24458, chebi:30812, wikidata:Q407867]
+- id: iron-ii-hydroxide
+  names:
+    en: iron(II) hydroxide
+    iupac: iron(II) hydroxide
+    vi: iron(II) hydroxide
+    vi_old: [sắt(II) hydroxit, sắt(II) hydroxide]
+  formula: Fe(OH)2
+  kind: ionic
+  smiles: "[OH-].[OH-].[Fe+2]"
+  inchikey: NCNCGGDMXMBVIA-UHFFFAOYSA-L
+  cas: 18624-44-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:10129897, wikidata:Q804525]
+- id: iron-ii-sulfate
+  names:
+    en: iron(II) sulfate
+    iupac: iron(II) sulfate
+    vi: iron(II) sulfate
+    vi_old: [sắt(II) sunfat, sắt(II) sulfat]
+  formula: FeSO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Fe+2]"
+  inchikey: BAUYGSIQEAFULO-UHFFFAOYSA-L
+  cas: 7720-78-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 026-003-00-7, signal: warning, pictograms: [GHS07], statements: [H302, H315, H319], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24393, chebi:75832, wikidata:Q214863]
+- id: iron-ii-sulfide
+  names:
+    en: iron(II) sulfide
+    iupac: iron(II) sulfide
+    vi: iron(II) sulfide
+    vi_old: [sắt(II) sunfua, sắt(II) sulfide]
+  formula: FeS
+  kind: ionic
+  smiles: "S=[Fe]"
+  inchikey: MBMLMWLHJBBADN-UHFFFAOYSA-N
+  cas: 1317-37-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14828, wikidata:Q407993]
+- id: iron-iii-chloride
+  names:
+    en: iron(III) chloride
+    iupac: iron(III) chloride
+    vi: iron(III) chloride
+    vi_old: [sắt(III) clorua, sắt(III) chloride]
+  formula: FeCl3
+  kind: ionic
+  smiles: "Cl[Fe](Cl)Cl"
+  inchikey: RBTARNINKXHZNM-UHFFFAOYSA-K
+  cas: 7705-08-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24380, chebi:30808, wikidata:Q399771]
+- id: iron-iii-hydroxide
+  names:
+    en: iron(III) hydroxide
+    iupac: iron(III) hydroxide
+    vi: iron(III) hydroxide
+    vi_old: [sắt(III) hydroxit, sắt(III) hydroxide]
+  formula: Fe(OH)3
+  kind: ionic
+  smiles: "[OH-].[OH-].[OH-].[Fe+3]"
+  inchikey: MSNWSDPPULHLDL-UHFFFAOYSA-K
+  cas: 1309-33-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:73964, chebi:135985, wikidata:Q15491377]
+- id: iron-iii-oxide
+  names:
+    en: iron(III) oxide
+    iupac: iron(III) oxide
+    common: [haematite]
+    vi: iron(III) oxide
+    vi_old: [sắt(III) oxit, sắt(III) oxide]
+  formula: Fe2O3
+  kind: ionic
+  smiles: "O=[Fe]O[Fe]=O"
+  inchikey: JEIPFZHSYJVQDO-UHFFFAOYSA-N
+  cas: 1309-37-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:518696, chebi:50819, wikidata:Q419170]
+  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}

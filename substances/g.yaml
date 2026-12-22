@@ -1,0 +1,89 @@
+- id: germane
+  names:
+    en: germane
+    iupac: germane
+    vi: germane
+    vi_old: [gecman]
+  formula: GeH4
+  kind: molecular
+  smiles: "[GeH4]"
+  inchikey: QUZPNFFHZPRKJD-UHFFFAOYSA-N
+  cas: 7782-65-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23984, chebi:30443, wikidata:Q415811]
+- id: glucose
+  names:
+    en: glucose
+    iupac: "(2R,3S,4R,5R)-2,3,4,5,6-pentahydroxyhexanal"
+    common: [D-glucose]
+    vi: glucose
+    vi_old: [glucozơ]
+  formula: C6H12O6
+  kind: molecular
+  smiles: "C([C@H]([C@H]([C@@H]([C@H](C=O)O)O)O)O)O"
+  inchikey: GZCGUPFRVQAUEE-SLPGGIOYSA-N
+  cas: 50-99-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:107526, chebi:42758, wikidata:Q21036645]
+  note: The structure is the open chain. In water almost all of the glucose is in the ring forms.
+- id: glycerol
+  names:
+    en: glycerol
+    iupac: "propane-1,2,3-triol"
+    common: [glycerin]
+    vi: glycerol
+    vi_old: [glyxerol, glycerin]
+  formula: C3H8O3
+  kind: molecular
+  smiles: "C(C(CO)O)O"
+  inchikey: PEDCQBHIVMGVHV-UHFFFAOYSA-N
+  cas: 56-81-5
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:753, chebi:17754, wikidata:Q132501]
+- id: gold
+  names:
+    en: gold
+    iupac: gold
+    vi: vàng
+  formula: Au
+  kind: metal
+  smiles: "[Au]"
+  inchikey: PCHJSUWPFVWCPO-UHFFFAOYSA-N
+  cod: 9008463
+  cas: 7440-57-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23985, chebi:30050, wikidata:Q897]
+- id: graphite
+  names:
+    en: graphite
+    iupac: carbon
+    vi: graphite
+    vi_old: [than chì]
+  formula: C
+  kind: network
+  smiles: "[C]"
+  inchikey: OKTJSMMVPCPJKN-UHFFFAOYSA-N
+  cod: 9011577
+  cas: 7782-42-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: electric
+  home: P1
+  sources: [pubchem:5462310, chebi:33418, wikidata:Q5309]

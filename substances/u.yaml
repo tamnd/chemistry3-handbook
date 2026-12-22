@@ -1,0 +1,18 @@
+- id: urea
+  names:
+    en: urea
+    iupac: urea
+    common: [carbonyl diamide]
+    vi: urea
+    vi_old: [urê, ure]
+  formula: CO(NH2)2
+  kind: molecular
+  smiles: "C(=O)(N)N"
+  inchikey: XSQUKJJJFZCRTK-UHFFFAOYSA-N
+  cas: 57-13-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1176, chebi:16199, wikidata:Q48318]

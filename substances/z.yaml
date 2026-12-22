@@ -1,0 +1,104 @@
+- id: zinc
+  names:
+    en: zinc
+    iupac: zinc
+    vi: kẽm
+  formula: Zn
+  kind: metal
+  smiles: "[Zn]"
+  inchikey: HCHKCACWOHOZIP-UHFFFAOYSA-N
+  cod: 9008522
+  cas: 7440-66-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: electric
+  home: P2
+  sources: [pubchem:23994, chebi:30185, wikidata:Q758]
+  differs: {clp: "Annex VI has entries only for the powder: 030-001-00-1 (pyrophoric) and 030-001-01-9 (stabilised)."}
+- id: zinc-chloride
+  names:
+    en: zinc chloride
+    iupac: zinc chloride
+    vi: zinc chloride
+    vi_old: [kẽm clorua, kẽm chloride]
+  formula: ZnCl2
+  kind: ionic
+  smiles: "Cl[Zn]Cl"
+  inchikey: JIAARYAFYJHUJI-UHFFFAOYSA-L
+  cas: 7646-85-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 030-003-00-2, signal: danger, pictograms: [GHS05, GHS07, GHS09], statements: [H302, H314, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:5727, chebi:49976, wikidata:Q204714]
+- id: zinc-ion
+  names:
+    en: zinc ion
+    iupac: zinc(2+)
+    vi: ion zinc
+  formula: Zn^2+
+  kind: ion
+  smiles: "[Zn+2]"
+  inchikey: PTFCDOFLOPIGGS-UHFFFAOYSA-N
+  cas: 23713-49-7
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:32051, chebi:29105, wikidata:Q26987394]
+- id: zinc-oxide
+  names:
+    en: zinc oxide
+    iupac: zinc oxide
+    vi: zinc oxide
+    vi_old: [kẽm oxit, kẽm oxide]
+  formula: ZnO
+  kind: ionic
+  smiles: "O=[Zn]"
+  inchikey: XLOMVQKBTHCTTD-UHFFFAOYSA-N
+  cas: 1314-13-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 030-013-00-7, signal: warning, pictograms: [GHS09], statements: [H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14806, chebi:36560, wikidata:Q190077]
+  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+- id: zinc-sulfate
+  names:
+    en: zinc sulfate
+    iupac: zinc sulfate
+    vi: zinc sulfate
+    vi_old: [kẽm sunfat, kẽm sulfat]
+  formula: ZnSO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Zn+2]"
+  inchikey: NWONKYPBYAMBJT-UHFFFAOYSA-L
+  cas: 7733-02-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 030-006-00-9, signal: danger, pictograms: [GHS05, GHS07, GHS09], statements: [H302, H318, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24424, chebi:35176, wikidata:Q204954]
+- id: zinc-sulfide
+  names:
+    en: zinc sulfide
+    iupac: zinc sulfide
+    vi: zinc sulfide
+    vi_old: [kẽm sunfua, kẽm sulfide]
+  formula: ZnS
+  kind: ionic
+  smiles: "S=[Zn]"
+  inchikey: WGPCGCOKHWGKJJ-UHFFFAOYSA-N
+  cas: 1314-98-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14821, wikidata:Q204952]
+  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}

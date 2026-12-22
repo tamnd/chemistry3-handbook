@@ -1,0 +1,830 @@
+- id: salicylic-acid
+  names:
+    en: salicylic acid
+    iupac: 2-hydroxybenzoic acid
+    vi: salicylic acid
+    vi_old: [axit salicylic]
+  formula: C7H6O3
+  kind: molecular
+  smiles: "C1=CC=C(C(=C1)C(=O)O)O"
+  inchikey: YGSDEFSMJLZEOE-UHFFFAOYSA-N
+  cas: 69-72-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 607-732-00-5, signal: danger, pictograms: [GHS05, GHS07, GHS08], statements: [H302, H318, H361d], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:338, chebi:16914, wikidata:Q193572]
+- id: silane
+  names:
+    en: silane
+    iupac: silane
+    vi: silane
+    vi_old: [silan]
+  formula: SiH4
+  kind: molecular
+  smiles: "[SiH4]"
+  inchikey: BLRPTPMANUNPDV-UHFFFAOYSA-N
+  cas: 7803-62-5
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23953, chebi:29389, wikidata:Q410572]
+- id: silicon
+  names:
+    en: silicon
+    iupac: silicon
+    vi: silicon
+    vi_old: [silic]
+  formula: Si
+  kind: network
+  smiles: "[Si]"
+  inchikey: XUIMIQQOPSSXEZ-UHFFFAOYSA-N
+  cod: 9008565
+  cas: 7440-21-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5461123, chebi:37763, wikidata:Q670]
+- id: silicon-carbide
+  names:
+    en: silicon carbide
+    iupac: silicon carbide
+    common: [carborundum]
+    vi: silicon carbide
+    vi_old: [silic cacbua]
+  formula: SiC
+  kind: network
+  smiles: "[C-]#[Si+]"
+  inchikey: HBMJWWWQQXIZIP-UHFFFAOYSA-N
+  cod: 9008856
+  cas: 409-21-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:9863, chebi:29390, wikidata:Q412356]
+  differs: {clp: "Annex VI has an entry only for thin fibres: 014-048-00-5."}
+  note: Silicon carbide has many forms that differ in the order of the layers. The crystal structure here is the cubic one.
+- id: silicon-dioxide
+  names:
+    en: silicon dioxide
+    iupac: silicon dioxide
+    common: [quartz, silica]
+    vi: silicon dioxide
+    vi_old: [silic đioxit, silic điôxít]
+  formula: SiO2
+  kind: network
+  smiles: "O=[Si]=O"
+  inchikey: VYPSYNLAJGMNEJ-UHFFFAOYSA-N
+  cod: 9000775
+  cas: 7631-86-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24261, chebi:30563, wikidata:Q116269]
+  note: The crystal structure is that of quartz at room temperature.
+- id: silicon-tetrachloride
+  names:
+    en: silicon tetrachloride
+    iupac: silicon tetrachloride
+    vi: silicon tetrachloride
+    vi_old: [silic tetraclorua]
+  formula: SiCl4
+  kind: molecular
+  smiles: "[Si](Cl)(Cl)(Cl)Cl"
+  inchikey: FDNAPBUWERUEDA-UHFFFAOYSA-N
+  cas: 10026-04-7
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 014-002-00-4, signal: warning, pictograms: [GHS07], statements: [H315, H319, H335, EUH014], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24816, wikidata:Q413709]
+- id: silver
+  names:
+    en: silver
+    iupac: silver
+    vi: bạc
+  formula: Ag
+  kind: metal
+  smiles: "[Ag]"
+  inchikey: BQCADISMDOOEFD-UHFFFAOYSA-N
+  cod: 9008459
+  cas: 7440-22-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 047-004-00-9, signal: warning, pictograms: [GHS08], statements: [H361f, H373], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:23954, chebi:9141, wikidata:Q1090]
+  note: "The entry is for the massive metal. The powder has 047-005-00-4 and the nanoparticles 047-006-00-X, with H410 too."
+- id: silver-bromide
+  names:
+    en: silver bromide
+    iupac: silver bromide
+    vi: silver bromide
+    vi_old: [bạc bromua, bạc bromide]
+  formula: AgBr
+  kind: ionic
+  smiles: "Br[Ag]"
+  inchikey: ADZWSOLPGZMUMY-UHFFFAOYSA-M
+  cas: 7785-23-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:66199, wikidata:Q407515]
+- id: silver-chloride
+  names:
+    en: silver chloride
+    iupac: silver chloride
+    vi: silver chloride
+    vi_old: [bạc clorua, bạc chloride]
+  formula: AgCl
+  kind: ionic
+  smiles: "Cl[Ag]"
+  inchikey: HKZLPVFGJNLROG-UHFFFAOYSA-M
+  cas: 7783-90-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24561, chebi:30341, wikidata:Q216918]
+- id: silver-iodide
+  names:
+    en: silver iodide
+    iupac: silver iodide
+    vi: silver iodide
+    vi_old: [bạc iotua, bạc iodide]
+  formula: AgI
+  kind: ionic
+  smiles: "[Ag]I"
+  inchikey: MSFPLIAKTHOCQP-UHFFFAOYSA-M
+  cas: 7783-96-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24563, wikidata:Q19052]
+- id: silver-ion
+  names:
+    en: silver ion
+    iupac: silver(1+)
+    vi: ion silver
+  formula: Ag^+
+  kind: ion
+  smiles: "[Ag+]"
+  inchikey: FOIXSVOLVBLSDH-UHFFFAOYSA-N
+  cas: 14701-21-4
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:104755, chebi:49468, wikidata:Q27104658]
+- id: silver-nitrate
+  names:
+    en: silver nitrate
+    iupac: silver nitrate
+    vi: silver nitrate
+    vi_old: [bạc nitrat]
+  formula: AgNO3
+  kind: ionic
+  smiles: "[N+](=O)([O-])[O-].[Ag+]"
+  inchikey: SQGYOTSLMSWVJD-UHFFFAOYSA-N
+  cas: 7761-88-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 047-001-00-2, signal: danger, pictograms: [GHS03, GHS05, GHS09], statements: [H272, H314, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24470, chebi:32130, wikidata:Q207442]
+- id: silver-oxide
+  names:
+    en: silver oxide
+    iupac: disilver oxide
+    vi: silver oxide
+    vi_old: [bạc oxit, bạc(I) oxide]
+  formula: Ag2O
+  kind: ionic
+  smiles: "[O-2].[Ag+].[Ag+]"
+  inchikey: NDVLTYZPCACLMA-UHFFFAOYSA-N
+  cas: 20667-12-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:9794626, wikidata:Q407815]
+- id: silver-sulfide
+  names:
+    en: silver sulfide
+    iupac: disilver sulfide
+    vi: silver sulfide
+    vi_old: [bạc sunfua, bạc sulfide]
+  formula: Ag2S
+  kind: ionic
+  smiles: "[S-2].[Ag+].[Ag+]"
+  inchikey: XUARKZBEFFVFRG-UHFFFAOYSA-N
+  cas: 21548-73-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:166738, wikidata:Q421085]
+- id: sodium
+  names:
+    en: sodium
+    iupac: sodium
+    vi: natri
+  formula: Na
+  kind: metal
+  smiles: "[Na]"
+  inchikey: KEAYESYHFKHZAL-UHFFFAOYSA-N
+  cod: 9008545
+  cas: 7440-23-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 011-001-00-0, signal: danger, pictograms: [GHS02, GHS05], statements: [H260, H314, EUH014], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5360545, chebi:26708, wikidata:Q658]
+- id: sodium-acetate
+  names:
+    en: sodium acetate
+    iupac: sodium acetate
+    common: [sodium ethanoate]
+    vi: sodium acetate
+    vi_old: [natri axetat, natri acetat]
+  formula: CH3COONa
+  kind: ionic
+  smiles: "CC(=O)[O-].[Na+]"
+  inchikey: VMHLLURERBWHNL-UHFFFAOYSA-M
+  cas: 127-09-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:517045, chebi:32954, wikidata:Q339940]
+- id: sodium-ascorbate
+  names:
+    en: sodium ascorbate
+    iupac: "sodium (2R)-2-[(1S)-1,2-dihydroxyethyl]-4-hydroxy-5-oxo-2,5-dihydrofuran-3-olate"
+    vi: sodium ascorbate
+  formula: C6H7O6Na
+  kind: ionic
+  smiles: "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)[O-])O)O.[Na+]"
+  inchikey: PPASLZSBLFJQEF-RXSVEWSESA-M
+  cas: 134-03-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:23667548, chebi:113451, wikidata:Q424551]
+- id: sodium-bromide
+  names:
+    en: sodium bromide
+    iupac: sodium bromide
+    vi: sodium bromide
+    vi_old: [natri bromua, natri bromide]
+  formula: NaBr
+  kind: ionic
+  smiles: "[Na+].[Br-]"
+  inchikey: JHJLBTNAGRQEKS-UHFFFAOYSA-M
+  cas: 7647-15-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:253881, chebi:63004, wikidata:Q15768]
+- id: sodium-carbonate
+  names:
+    en: sodium carbonate
+    iupac: sodium carbonate
+    common: [soda ash]
+    vi: sodium carbonate
+    vi_old: [natri cacbonat, natri carbonat]
+  formula: Na2CO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[Na+].[Na+]"
+  inchikey: CDBYLPFSWZWCQE-UHFFFAOYSA-L
+  cas: 497-19-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 011-005-00-2, signal: warning, pictograms: [GHS07], statements: [H319], looked: 2026-12-22}
+  kit: pharmacy
+  home: P1
+  sources: [pubchem:10340, chebi:29377, wikidata:Q190227]
+- id: sodium-carbonate-decahydrate
+  names:
+    en: sodium carbonate decahydrate
+    iupac: sodium carbonate decahydrate
+    common: [washing soda]
+    vi: sodium carbonate decahydrate
+  formula: Na2CO3.10H2O
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].O.O.O.O.O.O.O.O.O.O.[Na+].[Na+]"
+  inchikey: XYQRXRFVKUPBQN-UHFFFAOYSA-L
+  cas: 6132-02-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: pharmacy
+  home: P1
+  sources: [pubchem:151402, chebi:32141, wikidata:Q27283154]
+  note: "Annex VI has an entry only for the salt without water: 011-005-00-2, with H319."
+- id: sodium-chloride
+  names:
+    en: sodium chloride
+    iupac: sodium chloride
+    common: [salt, table salt]
+    vi: sodium chloride
+    vi_old: [natri clorua, muối ăn]
+  formula: NaCl
+  kind: ionic
+  smiles: "[Na+].[Cl-]"
+  inchikey: FAPWRFPIFSIZLT-UHFFFAOYSA-M
+  cas: 7647-14-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: kitchen
+  home: P1
+  sources: [pubchem:5234, chebi:26710, wikidata:Q2314]
+- id: sodium-dihydrogenphosphate
+  names:
+    en: sodium dihydrogenphosphate
+    iupac: sodium dihydrogenphosphate
+    vi: sodium dihydrogenphosphate
+    vi_old: [natri đihiđrophotphat]
+  formula: NaH2PO4
+  kind: ionic
+  smiles: "OP(=O)(O)[O-].[Na+]"
+  inchikey: AJPJDKMHJJGVTQ-UHFFFAOYSA-M
+  cas: 7558-80-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24204, chebi:37585, wikidata:Q415877]
+- id: sodium-fluoride
+  names:
+    en: sodium fluoride
+    iupac: sodium fluoride
+    vi: sodium fluoride
+    vi_old: [natri florua, natri fluoride]
+  formula: NaF
+  kind: ionic
+  smiles: "[F-].[Na+]"
+  inchikey: PUZPDOWCWNUUKD-UHFFFAOYSA-M
+  cas: 7681-49-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 009-004-00-7, signal: danger, pictograms: [GHS06], statements: [H301, H315, H319, EUH032], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5235, chebi:28741, wikidata:Q407520]
+- id: sodium-hydrogencarbonate
+  names:
+    en: sodium hydrogencarbonate
+    iupac: sodium hydrogencarbonate
+    common: [baking soda, sodium bicarbonate]
+    vi: sodium hydrogencarbonate
+    vi_old: [natri hiđrocacbonat, natri bicacbonat, natri bicarbonat]
+  formula: NaHCO3
+  kind: ionic
+  smiles: "C(=O)(O)[O-].[Na+]"
+  inchikey: UIIMBOGNXHQVGW-UHFFFAOYSA-M
+  cas: 144-55-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: kitchen
+  home: P1
+  sources: [pubchem:516892, chebi:32139, wikidata:Q179731]
+- id: sodium-hydrogensulfate
+  names:
+    en: sodium hydrogensulfate
+    iupac: sodium hydrogensulfate
+    common: [sodium bisulfate]
+    vi: sodium hydrogensulfate
+    vi_old: [natri bisunfat, natri bisulfat]
+  formula: NaHSO4
+  kind: ionic
+  smiles: "OS(=O)(=O)[O-].[Na+]"
+  inchikey: WBHQBSYUUJJSRZ-UHFFFAOYSA-M
+  cas: 7681-38-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 016-046-00-X, signal: danger, pictograms: [GHS05], statements: [H318], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:516919, wikidata:Q411103]
+- id: sodium-hydroxide
+  names:
+    en: sodium hydroxide
+    iupac: sodium hydroxide
+    common: [caustic soda]
+    vi: sodium hydroxide
+    vi_old: [natri hiđroxit, natri hydroxit, natri hydroxide]
+  formula: NaOH
+  kind: ionic
+  smiles: "[OH-].[Na+]"
+  inchikey: HEMHJVSKTPXQMS-UHFFFAOYSA-M
+  cas: 1310-73-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 011-002-00-6, signal: danger, pictograms: [GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14798, chebi:32145, wikidata:Q102769]
+- id: sodium-hypochlorite
+  names:
+    en: sodium hypochlorite
+    iupac: sodium hypochlorite
+    vi: sodium hypochlorite
+    vi_old: [natri hipoclorit, natri hypochlorit]
+  formula: NaClO
+  kind: ionic
+  smiles: "[O-]Cl.[Na+]"
+  inchikey: SUKJFIGYRHOWBL-UHFFFAOYSA-N
+  cas: 7681-52-9
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: 017-011-00-1, signal: danger, pictograms: [GHS05, GHS09], statements: [H314, H410, EUH031], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:23665760, chebi:32146, wikidata:Q407204]
+  note: "The solution in water is chlorine bleach. The entry is for the solution. Never for a home lab, and never together with another cleaning product."
+- id: sodium-iodide
+  names:
+    en: sodium iodide
+    iupac: sodium iodide
+    vi: sodium iodide
+    vi_old: [natri iotua, natri iođua, natri iodide]
+  formula: NaI
+  kind: ionic
+  smiles: "[Na+].[I-]"
+  inchikey: FVAUCKIRQBBSSJ-UHFFFAOYSA-M
+  cas: 7681-82-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:5238, chebi:33167, wikidata:Q390305]
+- id: sodium-ion
+  names:
+    en: sodium ion
+    iupac: sodium(1+)
+    vi: ion sodium
+  formula: Na^+
+  kind: ion
+  smiles: "[Na+]"
+  inchikey: FKNQFGJONOIPTF-UHFFFAOYSA-N
+  cas: 17341-25-2
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:923, chebi:29101, wikidata:Q3154110]
+- id: sodium-nitrate
+  names:
+    en: sodium nitrate
+    iupac: sodium nitrate
+    vi: sodium nitrate
+    vi_old: [natri nitrat]
+  formula: NaNO3
+  kind: ionic
+  smiles: "[N+](=O)([O-])[O-].[Na+]"
+  inchikey: VWDWKYIASSYTQR-UHFFFAOYSA-N
+  cas: 7631-99-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24268, chebi:63005, wikidata:Q184373]
+- id: sodium-oxide
+  names:
+    en: sodium oxide
+    iupac: sodium oxide
+    vi: sodium oxide
+    vi_old: [natri oxit, natri oxide]
+  formula: Na2O
+  kind: ionic
+  smiles: "[O-2].[Na+].[Na+]"
+  inchikey: KKCBUQHMOMHUOY-UHFFFAOYSA-N
+  cas: 1313-59-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:73971, wikidata:Q407467]
+- id: sodium-sulfate
+  names:
+    en: sodium sulfate
+    iupac: disodium sulfate
+    vi: sodium sulfate
+    vi_old: [natri sunfat, natri sulfat]
+  formula: Na2SO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Na+].[Na+]"
+  inchikey: PMZURENOXWZQFD-UHFFFAOYSA-L
+  cas: 7757-82-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24436, chebi:32149, wikidata:Q211737]
+- id: sodium-sulfide
+  names:
+    en: sodium sulfide
+    iupac: sodium sulfide
+    vi: sodium sulfide
+    vi_old: [natri sunfua, natri sulfide]
+  formula: Na2S
+  kind: ionic
+  smiles: "[Na+].[Na+].[S-2]"
+  inchikey: GRVFOGOEDUUMBP-UHFFFAOYSA-N
+  cas: 1313-82-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 016-009-00-8, signal: danger, pictograms: [GHS05, GHS06, GHS09], statements: [H302, H311, H314, H400], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14804, chebi:76208, wikidata:Q407510]
+- id: sodium-sulfite
+  names:
+    en: sodium sulfite
+    iupac: disodium sulfite
+    vi: sodium sulfite
+    vi_old: [natri sunfit, natri sulfit]
+  formula: Na2SO3
+  kind: ionic
+  smiles: "[O-]S(=O)[O-].[Na+].[Na+]"
+  inchikey: GEHJYWRUCIMESM-UHFFFAOYSA-L
+  cas: 7757-83-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24437, chebi:86477, wikidata:Q407806]
+- id: sodium-thiosulfate
+  names:
+    en: sodium thiosulfate
+    iupac: disodium sulfurothioate
+    vi: sodium thiosulfate
+    vi_old: [natri thiosunfat, natri thiosulfat]
+  formula: Na2S2O3
+  kind: ionic
+  smiles: "[O-]S(=O)(=S)[O-].[Na+].[Na+]"
+  inchikey: AKHNMLFCWUSKQB-UHFFFAOYSA-L
+  cas: 7772-98-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24477, chebi:132112, wikidata:Q339866]
+- id: stannane
+  names:
+    en: stannane
+    iupac: stannane
+    vi: stannane
+    vi_old: [stannan]
+  formula: SnH4
+  kind: molecular
+  smiles: "[SnH4]"
+  inchikey: KXCAEQNNTZANTK-UHFFFAOYSA-N
+  cas: 2406-52-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:123161, chebi:30419, wikidata:Q417040]
+- id: starch
+  names:
+    en: starch
+    vi: tinh bột
+  formula: (C6H10O5)_n
+  kind: polymer
+  cas: 9005-25-8
+  molar_mass: varies
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: kitchen
+  home: P2
+  sources: [chebi:28017, wikidata:Q41534]
+  note: "A mixture of two polymers of glucose, amylose and amylopectin. The formula is that of the repeating unit."
+- id: stibane
+  names:
+    en: stibane
+    iupac: stibane
+    common: [stibine]
+    vi: stibine
+    vi_old: [stibin]
+  formula: SbH3
+  kind: molecular
+  smiles: "[SbH3]"
+  inchikey: OUULRIDHGPHMNQ-UHFFFAOYSA-N
+  cas: 7803-52-3
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 051-003-00-9, signal: warning, pictograms: [GHS07, GHS09], statements: [H302, H332, H411], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:9359, chebi:30288, wikidata:Q59712]
+  note: The entry is that of the antimony compounds as a group.
+- id: strontium-carbonate
+  names:
+    en: strontium carbonate
+    iupac: strontium carbonate
+    vi: strontium carbonate
+    vi_old: [stronti cacbonat, stronti carbonat]
+  formula: SrCO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[Sr+2]"
+  inchikey: LEDMRZGFZIAGGB-UHFFFAOYSA-L
+  cas: 1633-05-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:15407, wikidata:Q413629]
+- id: strontium-chloride
+  names:
+    en: strontium chloride
+    iupac: strontium chloride
+    vi: strontium chloride
+    vi_old: [stronti clorua, stronti chloride]
+  formula: SrCl2
+  kind: ionic
+  smiles: "[Cl-].[Cl-].[Sr+2]"
+  inchikey: AHBGXTDRMVNFER-UHFFFAOYSA-L
+  cas: 10476-85-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5362485, chebi:36383, wikidata:Q411859]
+- id: sucrose
+  names:
+    en: sucrose
+    iupac: beta-D-fructofuranosyl alpha-D-glucopyranoside
+    common: [sugar, table sugar]
+    vi: saccharose
+    vi_old: [saccarose, đường mía]
+  formula: C12H22O11
+  kind: molecular
+  smiles: "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O"
+  inchikey: CZMRCDWAGMRECN-UGDNZRGBSA-N
+  cas: 57-50-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: kitchen
+  home: P1
+  sources: [pubchem:5988, chebi:17992, wikidata:Q4027534]
+- id: sulfate
+  names:
+    en: sulfate
+    iupac: sulfate
+    vi: ion sulfate
+    vi_old: [sunfat, sulfat]
+  formula: SO4^2-
+  kind: ion
+  smiles: "[O-]S(=O)(=O)[O-]"
+  inchikey: QAOWNCQODCNURD-UHFFFAOYSA-L
+  cas: 14808-79-8
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1117, chebi:16189, wikidata:Q172290]
+- id: sulfur
+  names:
+    en: sulfur
+    iupac: octasulfur
+    vi: lưu huỳnh
+  formula: S8
+  kind: molecular
+  smiles: "S1SSSSSSS1"
+  inchikey: JLQNHALFVCURHW-UHFFFAOYSA-N
+  cas: 10544-50-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:66348, chebi:29385, wikidata:Q7076759]
+- id: sulfur-dioxide
+  names:
+    en: sulfur dioxide
+    iupac: sulfur dioxide
+    vi: sulfur dioxide
+    vi_old: [lưu huỳnh đioxit]
+  formula: SO2
+  kind: molecular
+  smiles: "O=S=O"
+  inchikey: RAHZWNYVWXNFOC-UHFFFAOYSA-N
+  cas: 7446-09-5
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 016-011-00-9, signal: danger, pictograms: [GHS04, GHS05, GHS06, GHS08], statements: [H314, H331, H370], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:1119, chebi:18422, wikidata:Q5282]
+- id: sulfur-hexafluoride
+  names:
+    en: sulfur hexafluoride
+    iupac: sulfur hexafluoride
+    vi: sulfur hexafluoride
+    vi_old: [lưu huỳnh hexaflorua]
+  formula: SF6
+  kind: molecular
+  smiles: "FS(F)(F)(F)(F)F"
+  inchikey: SFZCNBIFKDRMGX-UHFFFAOYSA-N
+  cas: 2551-62-4
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:17358, chebi:30496, wikidata:Q279055]
+- id: sulfur-tetrafluoride
+  names:
+    en: sulfur tetrafluoride
+    iupac: sulfur tetrafluoride
+    vi: sulfur tetrafluoride
+    vi_old: [lưu huỳnh tetraflorua]
+  formula: SF4
+  kind: molecular
+  smiles: "FS(F)(F)F"
+  inchikey: QHMQWEPBXSHHLH-UHFFFAOYSA-N
+  cas: 7783-60-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24555, chebi:30495, wikidata:Q414732]
+- id: sulfur-trioxide
+  names:
+    en: sulfur trioxide
+    iupac: sulfur trioxide
+    vi: sulfur trioxide
+    vi_old: [lưu huỳnh trioxit]
+  formula: SO3
+  kind: molecular
+  smiles: "O=S(=O)=O"
+  inchikey: AKEJUJNQAAGONA-UHFFFAOYSA-N
+  cas: 7446-11-9
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24682, chebi:29384, wikidata:Q242715]
+  note: "Annex VI has no entry for sulfur trioxide, only for oleum, its solution in sulfuric acid: 016-019-00-2, with H314 and H335."
+- id: sulfuric-acid
+  names:
+    en: sulfuric acid
+    iupac: sulfuric acid
+    vi: sulfuric acid
+    vi_old: [axit sunfuric, axít sulfuric]
+  formula: H2SO4
+  kind: molecular
+  smiles: "OS(=O)(=O)O"
+  inchikey: QAOWNCQODCNURD-UHFFFAOYSA-N
+  cas: 7664-93-9
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 016-020-00-8, signal: danger, pictograms: [GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1118, chebi:26836, wikidata:Q4118]

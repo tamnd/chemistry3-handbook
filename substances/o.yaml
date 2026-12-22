@@ -1,0 +1,87 @@
+- id: octane
+  names:
+    en: octane
+    iupac: octane
+    vi: octane
+    vi_old: [octan]
+  formula: C8H18
+  kind: molecular
+  smiles: "CCCCCCCC"
+  inchikey: TVMXDCGIABBOFY-UHFFFAOYSA-N
+  cas: 111-65-9
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 601-009-00-8, signal: danger, pictograms: [GHS02, GHS07, GHS08, GHS09], statements: [H225, H304, H315, H336, H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:356, chebi:17590, wikidata:Q150681]
+- id: oxalic-acid
+  names:
+    en: oxalic acid
+    iupac: oxalic acid
+    common: [ethanedioic acid]
+    vi: oxalic acid
+    vi_old: [axit oxalic]
+  formula: H2C2O4
+  kind: molecular
+  smiles: "C(=O)(C(=O)O)O"
+  inchikey: MUBZPKHOEPUJKR-UHFFFAOYSA-N
+  cas: 144-62-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 607-006-00-8, signal: warning, pictograms: [GHS07], statements: [H302, H312], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:971, chebi:16995, wikidata:Q184832]
+- id: oxonium
+  names:
+    en: oxonium
+    iupac: oxonium
+    common: [hydronium]
+    vi: ion oxonium
+    vi_old: [hiđroni, hydronium]
+  formula: H3O^+
+  kind: ion
+  smiles: "[OH3+]"
+  inchikey: XLYOFNOQVPJJNP-UHFFFAOYSA-O
+  cas: 13968-08-6
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:123332, chebi:29412, wikidata:Q849881]
+- id: oxygen
+  names:
+    en: oxygen
+    iupac: dioxygen
+    vi: oxygen
+    vi_old: [oxi, ôxy, oxy]
+  formula: O2
+  kind: molecular
+  smiles: "O=O"
+  inchikey: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  cas: 7782-44-7
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 008-001-00-8, signal: danger, pictograms: [GHS03, GHS04], statements: [H270], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:977, chebi:15379, wikidata:Q5203615]
+- id: ozone
+  names:
+    en: ozone
+    iupac: trioxygen
+    vi: ozone
+    vi_old: [ozon]
+  formula: O3
+  kind: molecular
+  smiles: "[O-][O+]=O"
+  inchikey: CBENFWSGALASAD-UHFFFAOYSA-N
+  cas: 10028-15-6
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24823, chebi:25812, wikidata:Q36933]

@@ -1,0 +1,138 @@
+- id: tartaric-acid
+  names:
+    en: tartaric acid
+    iupac: "(2R,3R)-2,3-dihydroxybutanedioic acid"
+    vi: tartaric acid
+    vi_old: [axit tartaric]
+  formula: C4H6O6
+  kind: molecular
+  smiles: "[C@@H]([C@H](C(=O)O)O)(C(=O)O)O"
+  inchikey: FEWJPZIEWOKRBE-JCYAYHJZSA-N
+  cas: 87-69-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:444305, chebi:15671, wikidata:Q18226455]
+- id: tetrachloromethane
+  names:
+    en: tetrachloromethane
+    iupac: tetrachloromethane
+    common: [carbon tetrachloride]
+    vi: tetrachloromethane
+    vi_old: [cacbon tetraclorua]
+  formula: CCl4
+  kind: molecular
+  smiles: "C(Cl)(Cl)(Cl)Cl"
+  inchikey: VZGDMQKNWNREIO-UHFFFAOYSA-N
+  cas: 56-23-5
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 602-008-00-5, signal: danger, pictograms: [GHS06, GHS08], statements: [H301, H311, H331, H351, H372, H412, H420], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5943, chebi:27385, wikidata:Q225045]
+- id: tin
+  names:
+    en: tin
+    iupac: tin
+    vi: thiếc
+  formula: Sn
+  kind: metal
+  smiles: "[Sn]"
+  inchikey: ATJFFYVFTNAWJD-UHFFFAOYSA-N
+  cod: 9012005
+  cas: 7440-31-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:5352426, chebi:32990, wikidata:Q1096]
+- id: titanium-dioxide
+  names:
+    en: titanium dioxide
+    iupac: titanium(IV) oxide
+    vi: titanium dioxide
+    vi_old: [titan đioxit, titan(IV) oxit, titan dioxide]
+  formula: TiO2
+  kind: ionic
+  smiles: "O=[Ti]=O"
+  inchikey: GWEVSGVZZGPLCZ-UHFFFAOYSA-N
+  cas: 13463-67-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:26042, chebi:32234, wikidata:Q193521]
+  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+- id: trichloromethane
+  names:
+    en: trichloromethane
+    iupac: trichloromethane
+    common: [chloroform]
+    vi: trichloromethane
+    vi_old: [clorofom]
+  formula: CHCl3
+  kind: molecular
+  smiles: "C(Cl)(Cl)Cl"
+  inchikey: HEDRZPFGACZZDS-UHFFFAOYSA-N
+  cas: 67-66-3
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 602-006-00-4, signal: danger, pictograms: [GHS06, GHS08], statements: [H302, H315, H319, H331, H351, H361d, H372], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6212, chebi:35255, wikidata:Q172275]
+- id: triiodide
+  names:
+    en: triiodide
+    iupac: triiodide
+    vi: ion triiodide
+  formula: I3^-
+  kind: ion
+  smiles: "I[I-]I"
+  inchikey: WRTMQOHKMFDUKX-UHFFFAOYSA-N
+  cas: 14900-04-0
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:105054, wikidata:Q1446811]
+- id: trisodium-citrate
+  names:
+    en: sodium citrate
+    iupac: "trisodium 2-hydroxypropane-1,2,3-tricarboxylate"
+    vi: sodium citrate
+    vi_old: [natri citrat]
+  formula: Na3C6H5O7
+  kind: ionic
+  smiles: "C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O.[Na+].[Na+].[Na+]"
+  inchikey: HRXKRNGNAMMEHJ-UHFFFAOYSA-K
+  cas: 68-04-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:6224, chebi:53258, wikidata:Q409728]
+- id: trisodium-phosphate
+  names:
+    en: sodium phosphate
+    iupac: trisodium phosphate
+    vi: sodium phosphate
+    vi_old: [natri photphat]
+  formula: Na3PO4
+  kind: ionic
+  smiles: "[O-]P(=O)([O-])[O-].[Na+].[Na+].[Na+]"
+  inchikey: RYFMWSXOAZQYPI-UHFFFAOYSA-K
+  cas: 7601-54-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24243, chebi:37583, wikidata:Q409501]

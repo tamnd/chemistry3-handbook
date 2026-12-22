@@ -1,0 +1,242 @@
+- id: helium
+  names:
+    en: helium
+    iupac: helium
+    vi: helium
+    vi_old: [heli]
+  formula: He
+  kind: molecular
+  smiles: "[He]"
+  inchikey: SWQJXJOGLNCZEY-UHFFFAOYSA-N
+  cas: 7440-59-7
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23987, chebi:33681, wikidata:Q560]
+- id: hexane
+  names:
+    en: hexane
+    iupac: hexane
+    vi: hexane
+    vi_old: [hexan]
+  formula: C6H14
+  kind: molecular
+  smiles: "CCCCCC"
+  inchikey: VLKZOEOYAKHREP-UHFFFAOYSA-N
+  cas: 110-54-3
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 601-037-00-0, signal: danger, pictograms: [GHS02, GHS07, GHS08, GHS09], statements: [H225, H304, H315, H336, H361f, H372, H411], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:8058, chebi:29021, wikidata:Q150440]
+- id: hydrogen
+  names:
+    en: hydrogen
+    iupac: dihydrogen
+    vi: hydrogen
+    vi_old: [hiđro, hydro]
+  formula: H2
+  kind: molecular
+  smiles: "[HH]"
+  inchikey: UFHFLCQGNIYNRP-UHFFFAOYSA-N
+  cas: 1333-74-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 001-001-00-9, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:783, chebi:18276, wikidata:Q3027893]
+- id: hydrogen-bromide
+  names:
+    en: hydrogen bromide
+    iupac: hydrogen bromide
+    vi: hydrogen bromide
+    vi_old: [hiđro bromua]
+  formula: HBr
+  kind: molecular
+  smiles: "Br"
+  inchikey: CPELXLSAUQHCOX-UHFFFAOYSA-N
+  cas: 10035-10-6
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 035-002-00-0, signal: danger, pictograms: [GHS04, GHS05, GHS07], statements: [H314, H335], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:260, chebi:47266, wikidata:Q2447]
+- id: hydrogen-chloride
+  names:
+    en: hydrogen chloride
+    iupac: hydrogen chloride
+    vi: hydrogen chloride
+    vi_old: [hydro clorua, hydro chloride]
+  formula: HCl
+  kind: molecular
+  smiles: "Cl"
+  inchikey: VEXZGXHMUGYJMC-UHFFFAOYSA-N
+  cas: 7647-01-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 017-002-00-2, signal: danger, pictograms: [GHS04, GHS05, GHS06], statements: [H314, H331], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:313, chebi:17883, wikidata:Q211086]
+  note: The solution in water is hydrochloric acid.
+- id: hydrogen-fluoride
+  names:
+    en: hydrogen fluoride
+    iupac: hydrogen fluoride
+    vi: hydrogen fluoride
+    vi_old: [hydro florua]
+  formula: HF
+  kind: molecular
+  smiles: "F"
+  inchikey: KRHYYFGTRYWZRS-UHFFFAOYSA-N
+  cas: 7664-39-3
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 009-002-00-6, signal: danger, pictograms: [GHS05, GHS06], statements: [H300, H310, H314, H330], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14917, chebi:29228, wikidata:Q2468]
+  note: "The solution in water is hydrofluoric acid, with its own entry: 009-003-00-1."
+- id: hydrogen-iodide
+  names:
+    en: hydrogen iodide
+    iupac: hydrogen iodide
+    vi: hydrogen iodide
+    vi_old: [hiđro iotua]
+  formula: HI
+  kind: molecular
+  smiles: "I"
+  inchikey: XMBWDFGMSWQBCA-UHFFFAOYSA-N
+  cas: 10034-85-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 053-002-00-9, signal: danger, pictograms: [GHS04, GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24841, chebi:43451, wikidata:Q2462]
+- id: hydrogen-peroxide
+  names:
+    en: hydrogen peroxide
+    iupac: hydrogen peroxide
+    vi: hydrogen peroxide
+    vi_old: [hiđro peroxit, nước oxy già]
+  formula: H2O2
+  kind: molecular
+  smiles: "OO"
+  inchikey: MHAJPDPJQMAIIY-UHFFFAOYSA-N
+  cas: 7722-84-1
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 008-003-00-9, signal: danger, pictograms: [GHS03, GHS05, GHS07], statements: [H271, H302, H314, H332], looked: 2026-12-22}
+  kit: pharmacy
+  home: P2
+  sources: [pubchem:784, chebi:16240, wikidata:Q171877]
+  note: "The entry is for solutions, and the statements depend on the concentration. The statements here are those of the strongest ones."
+- id: hydrogen-selenide
+  names:
+    en: hydrogen selenide
+    iupac: hydrogen selenide
+    vi: hydrogen selenide
+    vi_old: [hydro selenide]
+  formula: H2Se
+  kind: molecular
+  smiles: "[SeH2]"
+  inchikey: SPVXKVOXSXTJOY-UHFFFAOYSA-N
+  cas: 7783-07-5
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 034-002-00-8, signal: danger, pictograms: [GHS06, GHS08, GHS09], statements: [H301, H331, H373, H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:533, chebi:16503, wikidata:Q409314]
+  note: The entry is that of the selenium compounds as a group.
+- id: hydrogen-sulfide
+  names:
+    en: hydrogen sulfide
+    iupac: hydrogen sulfide
+    vi: hydrogen sulfide
+    vi_old: [hydro sunfua, hydro sulfide]
+  formula: H2S
+  kind: molecular
+  smiles: "S"
+  inchikey: RWSOTUBLDIXVET-UHFFFAOYSA-N
+  cas: 7783-06-4
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 016-001-00-4, signal: danger, pictograms: [GHS02, GHS06, GHS09], statements: [H220, H330, H400], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:402, chebi:16136, wikidata:Q170591]
+- id: hydrogen-telluride
+  names:
+    en: hydrogen telluride
+    iupac: hydrogen telluride
+    vi: hydrogen telluride
+  formula: H2Te
+  kind: molecular
+  smiles: "[TeH2]"
+  inchikey: VTLHPSMQDDEFRU-UHFFFAOYSA-N
+  cas: 7783-09-7
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:21765, chebi:49907, wikidata:Q411266]
+- id: hydrogencarbonate
+  names:
+    en: hydrogencarbonate
+    iupac: hydrogencarbonate
+    common: [bicarbonate]
+    vi: ion hydrogencarbonate
+    vi_old: [bicacbonat]
+  formula: HCO3^-
+  kind: ion
+  smiles: "C(=O)(O)[O-]"
+  inchikey: BVKZGUZCCUSVTD-UHFFFAOYSA-M
+  cas: 71-52-3
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:769, chebi:17544, wikidata:Q409202]
+- id: hydroxide
+  names:
+    en: hydroxide
+    iupac: hydroxide
+    vi: ion hydroxide
+    vi_old: [hiđroxit, hydroxit]
+  formula: OH^-
+  kind: ion
+  smiles: "[OH-]"
+  inchikey: XLYOFNOQVPJJNP-UHFFFAOYSA-M
+  cas: 14280-30-9
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:961, chebi:16234, wikidata:Q199877]
+- id: hypochlorous-acid
+  names:
+    en: hypochlorous acid
+    iupac: hypochlorous acid
+    vi: hypochlorous acid
+    vi_old: [axit hipoclorơ]
+  formula: HClO
+  kind: molecular
+  smiles: "OCl"
+  inchikey: QWPPOHNGKGFGJK-UHFFFAOYSA-N
+  cas: 7790-92-3
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24341, chebi:24757, wikidata:Q407318]
