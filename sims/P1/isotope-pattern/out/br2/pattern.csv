@@ -1,0 +1,5 @@
+# go run ./P1/isotope-pattern -formula 'Br2' -least 0.01 -out DIR
+mass_number,mean_mass_u,percent_of_all,percent_of_highest
+158,157.83668,25.65422,51.3171
+160,159.83463,49.99155,100
+162,161.83258,24.35423,48.7167
