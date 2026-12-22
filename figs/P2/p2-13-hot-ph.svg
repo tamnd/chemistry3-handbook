@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.98pt" height="250.55pt" viewBox="0 0 371.98 250.55">
-<!-- figure p2-13-hot-ph from figs/P2/p2-13-hot-ph.py, function hot_ph; no label -->
-<metadata id="m3-figure">{"name": "p2-13-hot-ph", "source": "figs/P2/p2-13-hot-ph.py", "function": "hot_ph", "labels": [], "sha256": "95988c19ccc09a81449f18ee02b8913870cfb30222a2c5ba58e24b2b570de291", "kind": "graph", "alt": "Two graphs with the years 1988 to 2024 across. Above: 339 values of the pH between 8.00 and 8.15 and a line through them that falls from 8.12 to 8.05. Below: the distance of each point from the line. The points fill a band around zero from minus 0.04 to 0.04 for all the years."}</metadata>
+<!-- figure p2-13-hot-ph from figs/P2/p2-13-hot-ph.py, function hot_ph; fig:sea-hot-ph -->
+<metadata id="m3-figure">{"name": "p2-13-hot-ph", "source": "figs/P2/p2-13-hot-ph.py", "function": "hot_ph", "labels": ["fig:sea-hot-ph"], "sha256": "95988c19ccc09a81449f18ee02b8913870cfb30222a2c5ba58e24b2b570de291", "kind": "graph", "alt": "Two graphs with the years 1988 to 2024 across. Above: 339 values of the pH between 8.00 and 8.15 and a line through them that falls from 8.12 to 8.05. Below: the distance of each point from the line. The points fill a band around zero from minus 0.04 to 0.04 for all the years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

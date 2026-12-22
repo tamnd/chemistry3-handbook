@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.72pt" height="201.86pt" viewBox="0 0 374.72 201.86">
-<!-- figure p2-13-hot-seasons from figs/P2/p2-13-hot-seasons.py, function hot_seasons; no label -->
-<metadata id="m3-figure">{"name": "p2-13-hot-seasons", "source": "figs/P2/p2-13-hot-seasons.py", "function": "hot_seasons", "labels": [], "sha256": "daba7c0cfed25cdc92208f722390d440538d0b342d912731fcba44cce8ed3e09", "kind": "graph", "alt": "Two graphs with the months across. Left: the pH lies above its line from December to April, by up to 0.014, and below it from June to October, by up to 0.017 in September. Right: the temperature goes the other way, from 23.5 degrees in February to 26.7 in September."}</metadata>
+<!-- figure p2-13-hot-seasons from figs/P2/p2-13-hot-seasons.py, function hot_seasons; fig:sea-hot-seasons -->
+<metadata id="m3-figure">{"name": "p2-13-hot-seasons", "source": "figs/P2/p2-13-hot-seasons.py", "function": "hot_seasons", "labels": ["fig:sea-hot-seasons"], "sha256": "daba7c0cfed25cdc92208f722390d440538d0b342d912731fcba44cce8ed3e09", "kind": "graph", "alt": "Two graphs with the months across. Left: the pH lies above its line from December to April, by up to 0.014, and below it from June to October, by up to 0.017 in September. Right: the temperature goes the other way, from 23.5 degrees in February to 26.7 in September."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

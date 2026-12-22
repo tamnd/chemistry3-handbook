@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.37pt" height="222.03pt" viewBox="0 0 373.37 222.03">
-<!-- figure p2-13-hot-pco2 from figs/P2/p2-13-hot-pco2.py, function hot_pco2; no label -->
-<metadata id="m3-figure">{"name": "p2-13-hot-pco2", "source": "figs/P2/p2-13-hot-pco2.py", "function": "hot_pco2", "labels": [], "sha256": "c1383de272c6d1862ab08cbb106cf80c91f502c63320d68494153a907b472e6e", "kind": "graph", "alt": "Two rising bands from 1988 to 2024. The air at Mauna Loa goes from 355 to 421 with small regular teeth. The sea water north of Hawaii goes from 325 to 394 with a wide yearly scatter. The sea lies below the air nearly all the time."}</metadata>
+<!-- figure p2-13-hot-pco2 from figs/P2/p2-13-hot-pco2.py, function hot_pco2; fig:sea-hot-pco2 -->
+<metadata id="m3-figure">{"name": "p2-13-hot-pco2", "source": "figs/P2/p2-13-hot-pco2.py", "function": "hot_pco2", "labels": ["fig:sea-hot-pco2"], "sha256": "c1383de272c6d1862ab08cbb106cf80c91f502c63320d68494153a907b472e6e", "kind": "graph", "alt": "Two rising bands from 1988 to 2024. The air at Mauna Loa goes from 355 to 421 with small regular teeth. The sea water north of Hawaii goes from 325 to 394 with a wide yearly scatter. The sea lies below the air nearly all the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

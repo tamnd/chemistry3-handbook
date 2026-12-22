@@ -42,7 +42,7 @@ The order is no accident of this list. If the last reaction were fast, there wou
 Take a kilogram of the sea water of 2023, at 25 °C under 406.5 µatm. It has 211 µmol of carbonate. Lime dissolves in it until the carbonate is back at 262 µmol, as in the year 1800. The air above stays as it is. How much lime is this?
 
 Each $\ce{CaCO3}$ raises the alkalinity by 2. So we look for the alkalinity at which @eq:sea-balance gives 262 under this air. The hunt of @sec:sea-hunt finds 2622 µmol/kg. That is 317 more than 2305, and it takes $317/2 = 159$ µmol of lime, or
-$$ 159\times10^{-6} \times 100.09 = 0.016 \text{ g}. $$
+$$ \qty{159e-6}{mol} \times \qty{100.09}{g/mol} = \qty{0.016}{g}. $$
 In a kilogram this is 16 mg. A crumb of your shell would do.
 
 The total carbon grows by 257 µmol, but the lime brought only 159. The other 98 came out of the air. So lime that dissolves makes room for more gas.

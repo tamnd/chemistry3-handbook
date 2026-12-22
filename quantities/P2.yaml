@@ -362,3 +362,8 @@
   dim: 1
   unit: 1
   home: P2/13-one-glass-of-sea-water
+- symbol: L
+  name: length of a record, in years
+  dim: T
+  unit: s
+  home: P2/13-one-glass-of-sea-water
