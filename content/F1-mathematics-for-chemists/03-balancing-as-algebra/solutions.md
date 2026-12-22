@@ -55,7 +55,7 @@ The third one. Iodine, $\ce{I2}$, has no charge, and the table gives it $-2$. Wi
 ::: solution exr:bal-three-tables
 Go through the last rows with the formulas in your hand. In the first table $-2, 1, 3, 0$ fits $\ce{Cr2O7^2-}$, $\ce{H+}$, $\ce{Cr^3+}$ and $\ce{H2O}$. In the second $2, -2, 0$ fits $\ce{Ba^2+}$, $\ce{SO4^2-}$ and $\ce{BaSO4}$. In the third the two minus signs of the iodide ions have been carried over to $\ce{I2}$. With the wrong row, the row of iodine says that $\ce{I2}$ has half of the iodide ions, and so the charge of the iodine is balanced already. Then $3\nu_1 + 2\nu_3 = 0$, and the row of iron says $\nu_1 = -\nu_3$. Together they leave only zero for the iron. The wrong table says that iodide turns into iodine on its own, $\ce{2I-}$ to $\ce{I2}$, and two electrons are lost without a trace.
 
-The first table is right, and still it has no answer but zero. Six chromium charges have to come from somewhere. A partner that gives electrons is missing from the list.
+The first table is right, and still it has no answer but zero. Two chromium atoms go from $+6$ to $+3$, and the six electrons for that have to come from somewhere. A partner that gives them is missing from the list.
 :::
 
 ::: answer exr:bal-same-or-not
