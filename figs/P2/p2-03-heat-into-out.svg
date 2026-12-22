@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.16pt" height="125.93pt" viewBox="0 0 303.16 125.93">
 <!-- figure p2-03-heat-into-out from figs/P2/p2-03-heat-into-out.py, function heat_into_out; fig:hea-heat-into-out -->
-<metadata id="m3-figure">{"name": "p2-03-heat-into-out", "source": "figs/P2/p2-03-heat-into-out.py", "function": "heat_into_out", "labels": ["fig:hea-heat-into-out"], "sha256": "a8887fd64021bfca3fb673102d7d2f93ceb93d20a0f09314bcb2675d513696af", "kind": "drawing", "alt": "Two boxes with a dashed border. In the first, arrows of heat go into the system and its energy goes up: q is more than zero, endothermic, as when ice melts. In the second, arrows of heat go out and its energy goes down: q is less than zero, exothermic, as when a candle burns."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-heat-into-out", "source": "figs/P2/p2-03-heat-into-out.py", "function": "heat_into_out", "labels": ["fig:hea-heat-into-out"], "sha256": "6f335cbd81eedd273382370ce226f5aa3f8677b6491dd39fd6cdc8e4f1f17433", "kind": "drawing", "alt": "Two boxes with a dashed border. In the first, arrows of heat go into the system and its energy goes up: q is more than zero, endothermic, as when ice melts. In the second, arrows of heat go out and its energy goes down: q is less than zero, exothermic, as when a candle burns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

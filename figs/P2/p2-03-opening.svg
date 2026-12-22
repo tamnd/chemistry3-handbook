@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.55pt" height="139.3pt" viewBox="0 0 370.55 139.3">
 <!-- figure p2-03-opening from figs/P2/p2-03-opening.py, function opening; fig:hea-opening -->
-<metadata id="m3-figure">{"name": "p2-03-opening", "source": "figs/P2/p2-03-opening.py", "function": "opening", "labels": ["fig:hea-opening"], "sha256": "cfaa59462d8ba1f6e5429363cc12c0e1db6f1af58dcba76b95e0c3e5e9f2ac1b", "kind": "drawing", "alt": "Two plastic bags, each with a thermometer beside it. A dashed line marks the 20 degrees of the room. The bag with ammonium nitrate and water is at 12.3 degrees Celsius, below the line. The bag with calcium chloride and water is at 37.5 degrees, above the line."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-opening", "source": "figs/P2/p2-03-opening.py", "function": "opening", "labels": ["fig:hea-opening"], "sha256": "9f91c52dc8c08bc43661a899390af34424d34786efd05fcd8bbf26af5dd7a5e8", "kind": "drawing", "alt": "Two plastic bags, each with a thermometer beside it. A dashed line marks the 20 degrees of the room. The bag with ammonium nitrate and water is at 12.3 degrees Celsius, below the line. The bag with calcium chloride and water is at 37.5 degrees, above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

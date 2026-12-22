@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.46pt" viewBox="0 0 378.07 114.46">
 <!-- figure p2-03-system-borders from figs/P2/p2-03-system-borders.py, function system_borders; fig:hea-system-borders -->
-<metadata id="m3-figure">{"name": "p2-03-system-borders", "source": "figs/P2/p2-03-system-borders.py", "function": "system_borders", "labels": ["fig:hea-system-borders"], "sha256": "089f32df4989e97557d0d6495d55838e3ca8e437ab5119514929e6d4ebc3ef1c", "kind": "drawing", "alt": "Three pictures of one cold pack in a room. In the first the pack is the system, heat goes in across its border, and q is plus 3.2 kilojoules. In the second the hand and the room are the system, heat goes out, and q is minus 3.2 kilojoules. In the third everything is the system, no heat crosses the border, and q is zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-system-borders", "source": "figs/P2/p2-03-system-borders.py", "function": "system_borders", "labels": ["fig:hea-system-borders"], "sha256": "875fa9d86c62d003ddb37088db05e178370870c2998a1b6fa1cd20aa7dd76327", "kind": "drawing", "alt": "Three pictures of one cold pack in a room. In the first the pack is the system, heat goes in across its border, and q is plus 3.2 kilojoules. In the second the hand and the room are the system, heat goes out, and q is minus 3.2 kilojoules. In the third everything is the system, no heat crosses the border, and q is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

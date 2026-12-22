@@ -1,7 +1,7 @@
 title: Where Does the Heat Come From?
 budget: 34
-concepts: []
-figures: [p2-03-opening, p2-03-three-views-cooling, p2-03-system-borders, p2-03-heat-into-out, p2-03-heat-is-not-temperature, p2-03-heating-curve]
+concepts: [enthalpy]
+figures: [p2-03-opening, p2-03-three-views-cooling, p2-03-system-borders, p2-03-heat-into-out, p2-03-heat-is-not-temperature, p2-03-heating-curve, p2-03-piston-work, p2-03-enthalpy-ladder-water, p2-03-state-not-route]
 sims: []
 data: []
 sources: [wagman1968, feistel2006, iapws2009, dunshee1984]
