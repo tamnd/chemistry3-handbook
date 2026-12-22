@@ -78,6 +78,17 @@ func gate(t *testing.T) ([]call, [][]float64) {
 	add("collide", "frames", []float64{25, 25, 8, 400, 10, 1, 1, 1e7, 101}, nil)
 	add("collide", "k", []float64{50, 0, 400, 10}, nil)
 	add("collide", "left", []float64{0, 25, 8, 0.02, 200, 101}, nil)
+	for run := range 3 {
+		add("twoBlocks", "trace", []float64{25, 25, 40, 10, 1877, float64(run), 2000}, many(blocksTrace(25, 25, 40, 10, 1877, run, 2000)))
+		add("twoBlocks", "places", []float64{10, 40, 40, 10, 1877, float64(run), 2000}, many(blocksPlaces(10, 40, 40, 10, 1877, run, 2000)))
+	}
+	add("twoBlocks", "shares", []float64{25, 25, 50}, many(blocksShares(25, 25, 50)))
+	// Null: a solid with no place, half a packet, too many packets, too many steps.
+	add("twoBlocks", "trace", []float64{0, 25, 40, 10, 1877, 1, 100}, nil)
+	add("twoBlocks", "trace", []float64{25, 25, 0.5, 10, 1877, 1, 100}, nil)
+	add("twoBlocks", "places", []float64{25, 25, 40, 5001, 1877, 1, 100}, nil)
+	add("twoBlocks", "places", []float64{25, 25, 40, 10, 1877, 1, 100001}, nil)
+	add("twoBlocks", "shares", []float64{25, 0, 50}, nil)
 	return calls, want
 }
 

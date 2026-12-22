@@ -553,3 +553,9 @@ symbols:
     concept: ""
     volume: P2/11-who-takes-the-electron
     local: false
+  - latex: W
+    macro: ""
+    meaning: number of ways
+    concept: ""
+    volume: P2/04-why-does-anything-happen
+    local: true

@@ -10,6 +10,9 @@
 //	chbSim.collide.frames(a, b, side, T, ea, seed, run, end, count)  a crowd of a discs of A and b of B
 //	chbSim.collide.k(n, side, T, ea)                             the constant of collision theory for n discs, nm^2/ps
 //	chbSim.collide.left(a, b, side, k, end, count)               the discs of A left by the smooth rate law
+//	chbSim.twoBlocks.trace(a, b, qa, qb, seed, run, steps)       the packets in solid A at each step, from 0 to steps
+//	chbSim.twoBlocks.places(a, b, qa, qb, seed, run, steps)      the packets at each of the a + b places after the steps
+//	chbSim.twoBlocks.shares(a, b, q)                             the part of the arrangements for each split of q packets
 //
 // For oneByOne the concentrations are in mmol/L, the constants in L/(mmol s) and the times in s. curve and box give a Float64Array
 // with three numbers (iodide, iodine, vitamin C) for each of count times from 0 to end: concentrations from curve,
@@ -21,7 +24,7 @@
 // each time.
 //
 // The others give a number. A call with bad arguments gives null. The functions run the models of
-// sims/P2/one-by-one/model and sims/P2/collide/model, the code that the tests of those packages check, and web_test.go
+// sims/P2/one-by-one/model, sims/P2/collide/model and sims/P2/two-blocks/model, the code that the tests of those packages check, and web_test.go
 // checks the bundle in Node against the same models run natively.
 //
 // The bundle uses no fmt and no encoding/json, so that it stays small.
@@ -32,15 +35,19 @@ import (
 
 	collide "github.com/tamnd/chemistry3-handbook/sims/P2/collide/model"
 	clock "github.com/tamnd/chemistry3-handbook/sims/P2/one-by-one/model"
+	blocks "github.com/tamnd/chemistry3-handbook/sims/P2/two-blocks/model"
 )
 
-// The most that one call may take, so that a page does not stop for long: times, molecules of vitamin C, discs, and
-// collisions that the theory expects in a run.
+// The most that one call may take, so that a page does not stop for long: times, molecules of vitamin C, discs,
+// collisions that the theory expects in a run, places of two solids, packets, and steps.
 const (
 	mostTimes     = 5000
 	mostMolecules = 5000
 	mostDiscs     = 500
 	mostHits      = 200000
+	mostPlaces    = 1000
+	mostPackets   = 5000
+	mostSteps     = 100000
 )
 
 var errArgs = errors.New("bad arguments")
@@ -148,4 +155,46 @@ func crowdLeft(a, b int, side, k, end float64, count int) ([]float64, error) {
 		out[i] = collide.Left(float64(a), float64(b), k/(side*side), t)
 	}
 	return out, nil
+}
+
+func newBlocks(a, b, qa, qb, seed, run, steps int) (*blocks.Blocks, error) {
+	if a < 1 || b < 1 || qa < 0 || qb < 0 || a > mostPlaces || b > mostPlaces || qa > mostPackets || qb > mostPackets ||
+		seed < 0 || run < 0 || steps < 0 || steps > mostSteps {
+		return nil, errArgs
+	}
+	return blocks.New(a, b, qa, qb, uint64(seed), uint64(run))
+}
+
+func blocksTrace(a, b, qa, qb, seed, run, steps int) ([]float64, error) {
+	s, err := newBlocks(a, b, qa, qb, seed, run, steps)
+	if err != nil {
+		return nil, err
+	}
+	out := make([]float64, steps+1)
+	out[0] = float64(s.QA)
+	for i := range steps {
+		s.Step()
+		out[i+1] = float64(s.QA)
+	}
+	return out, nil
+}
+
+func blocksPlaces(a, b, qa, qb, seed, run, steps int) ([]float64, error) {
+	s, err := newBlocks(a, b, qa, qb, seed, run, steps)
+	if err != nil {
+		return nil, err
+	}
+	s.Run(steps)
+	out := make([]float64, len(s.N))
+	for i, n := range s.N {
+		out[i] = float64(n)
+	}
+	return out, nil
+}
+
+func blocksShares(a, b, q int) ([]float64, error) {
+	if a < 1 || b < 1 || q < 0 || a > mostPlaces || b > mostPlaces || q > mostPackets {
+		return nil, errArgs
+	}
+	return blocks.Shares(a, b, q), nil
 }

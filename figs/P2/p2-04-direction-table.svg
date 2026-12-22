@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.82pt" height="152.61pt" viewBox="0 0 375.82 152.61">
 <!-- figure p2-04-direction-table from figs/P2/p2-04-direction-table.py, function direction_table; fig:why-direction-table -->
-<metadata id="m3-figure">{"name": "p2-04-direction-table", "source": "figs/P2/p2-04-direction-table.py", "function": "direction_table", "labels": ["fig:why-direction-table"], "sha256": "a27d0bae8327d1cbfe4119c9ae187fa5ad69df65f266650396bc9e31cc2cb177", "kind": "graph", "alt": "Seven changes that run by themselves, with bars for the energy of the system in kilojoules for each mole. Down: hydrogen burns, minus 286; water freezes at minus 10 degrees, minus 6. No change: a dye spreads, a gas fills an empty flask. Up: ice melts at 25 degrees, plus 6; the salt of a cold pack dissolves, plus 25; water dries up, plus 44."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-direction-table", "source": "figs/P2/p2-04-direction-table.py", "function": "direction_table", "labels": ["fig:why-direction-table"], "sha256": "86e69015db1884a70ae04b26b8bb73807dd8c8004a4e7be54a619866e3b0bbe8", "kind": "graph", "alt": "Seven changes that run by themselves, with bars for the energy of the system in kilojoules for each mole. Down: hydrogen burns, minus 286; water freezes at minus 10 degrees, minus 6. No change: a dye spreads, a gas fills an empty flask. Up: ice melts at 25 degrees, plus 6; the salt of a cold pack dissolves, plus 26; water dries up, plus 44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -117,7 +117,7 @@
 <path fill="#d6a078" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 323.98 -33.08 L 164.44 -33.08 L 164.44 -22.42 L 323.98 -22.42 Z M 323.98 -33.08 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
 <path fill="#d6a078" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 323.98 -51.34 L 320.6 -51.34 L 320.6 -40.71 L 323.98 -40.71 Z M 323.98 -51.34 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
 <path fill="#7bacac" stroke-width="0.797" stroke="#0f6868" stroke-miterlimit="10" d="M 323.98 -106.13 L 327.32 -106.13 L 327.32 -95.5 L 323.98 -95.5 Z M 323.98 -106.13 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
-<path fill="#7bacac" stroke-width="0.797" stroke="#0f6868" stroke-miterlimit="10" d="M 323.98 -124.42 L 338.18 -124.42 L 338.18 -113.76 L 323.98 -113.76 Z M 323.98 -124.42 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
+<path fill="#7bacac" stroke-width="0.797" stroke="#0f6868" stroke-miterlimit="10" d="M 323.98 -124.42 L 338.32 -124.42 L 338.32 -113.76 L 323.98 -113.76 Z M 323.98 -124.42 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
 <path fill="#7bacac" stroke-width="0.797" stroke="#0f6868" stroke-miterlimit="10" d="M 323.98 -142.67 L 348.52 -142.67 L 348.52 -132.01 L 323.98 -132.01 Z M 323.98 -142.67 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 323.98 -16.33 L 323.98 -148.76 " transform="matrix(0.997, 0, 0, -0.997, -2.12, 1.503)"/>
 <g fill="#1f2328">
@@ -336,9 +336,9 @@
 <use xlink:href="#glyph-0-10" x="114.579" y="122.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-33" x="341.607" y="122.967"/>
-<use xlink:href="#glyph-0-15" x="346.526" y="122.967"/>
-<use xlink:href="#glyph-0-32" x="350.685" y="122.967"/>
+<use xlink:href="#glyph-0-33" x="341.72" y="122.967"/>
+<use xlink:href="#glyph-0-15" x="346.639" y="122.967"/>
+<use xlink:href="#glyph-0-17" x="350.798" y="122.967"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="3.867" y="140.568"/>

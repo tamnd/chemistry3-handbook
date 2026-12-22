@@ -5,6 +5,9 @@ Each number that the text of the chapter gives is checked here with an `assert`.
 """
 
 import math
+from pathlib import Path
+
+import yaml
 
 from chb.figlib import BACK, tint
 
@@ -17,11 +20,20 @@ ZERO_C = 273.15          # K
 M_WATER = 18.015                                       # g/mol
 DH_FUS = 333.427 * M_WATER                             # J/mol, ice to water at 0 °C (feistel2006, table 19)
 assert round(DH_FUS) == 6007
-HF = {"H2O(l)": -285.830, "H2O(g)": -241.826, "NH4+(aq)": -133.26, "NO3-(aq)": -206.85}     # cox1989
-HF_NH4NO3 = -365.56                                    # flowers2019, Appendix G
-DH_VAP = HF["H2O(g)"] - HF["H2O(l)"]
-DH_PACK = HF["NH4+(aq)"] + HF["NO3-(aq)"] - HF_NH4NO3
-assert round(DH_VAP) == 44 and round(DH_PACK) == 25
+T0 = 298.15                                            # K, the temperature of the table
+TABLE = yaml.safe_load((Path(__file__).resolve().parents[2] / "thermo" / "nbs270.yaml").read_text())["species"]    # wagman1968
+
+
+def of(key, *terms):
+    """The sum of a value of the table over (coefficient, species); the products count plus and the reactants minus."""
+    return sum(n * TABLE[name][key] for n, name in terms)
+
+
+VAPORIZE = ((1, "H2O(g)"), (-1, "H2O(l)"))
+PACK = ((1, "NH4+(aq)"), (1, "NO3-(aq)"), (-1, "NH4NO3(cr)"))
+DH_VAP, DH_PACK = of("dfH", *VAPORIZE), of("dfH", *PACK)                                  # kJ/mol
+assert round(DH_VAP) == 44 and round(DH_PACK, 2) == 25.69
+assert round(TABLE["H2O(l)"]["Cp"] / M_WATER, 2) == 4.18                               # J/(g K), the coffee
 
 
 # ------------------------------------------------------------------------------------------------- things that you can see
@@ -49,3 +61,34 @@ def puddle(c, x, y, r):
     pts = [(x + r * (1 + 0.06 * math.sin(3 * t)) * math.cos(t), y + 0.24 * r * math.sin(t))
            for t in (2 * math.pi * i / 60 for i in range(60))]
     c.path(pts, closed=True, color=WATER, width=0.8, fill=tint(WATER, 0.8), layer=BACK)
+
+# ------------------------------------------------------------------------------------------ counting, Section 4.2
+W_100 = math.comb(100, 50)
+assert f"{W_100:.3e}" == "1.009e+29" and f"{2 ** 100:.3e}" == "1.268e+30"
+assert round(100 * W_100 / 2 ** 100) == 8
+assert round(100 * sum(math.comb(100, k) for k in range(40, 61)) / 2 ** 100) == 96
+assert f"{2 ** 100 * 10 / 3.156e7:.0e}" == "4e+23" and f"{2 ** 100 / 1e9 / 3.156e7:.0e}" == "4e+13"
+assert math.comb(20, 10) == 184756 and math.comb(10, 5) == 252
+assert f"{math.comb(200, 10):.1e}" == "2.2e+16" and f"{2 ** 40:.1e}" == "1.1e+12"
+
+
+def ways(places, packets):
+    """The number of ways to share the packets among the places."""
+    return math.comb(places + packets - 1, packets)
+
+
+assert [ways(3, k) * ways(3, 4 - k) for k in range(5)] == [15, 30, 36, 30, 15] and ways(6, 4) == 126
+_far = sum(ways(25, k) * ways(25, 50 - k) for k in range(40, 51))
+assert round(ways(50, 50) / _far) == 861
+
+
+def blocks(c, x, y, places, colour, cols=5, a=1.0):
+    """A solid as a square grid of places; each place shows its packets as dots. (x, y) is the upper left corner."""
+    spots = {1: ((0, 0),), 2: ((-1, 0), (1, 0)), 3: ((-1, -1), (1, -1), (0, 1)), 4: ((-1, -1), (1, -1), (-1, 1), (1, 1)),
+             5: ((-1, -1), (1, -1), (-1, 1), (1, 1), (0, 0)), 6: ((-1, -1), (1, -1), (-1, 1), (1, 1), (-1, 0), (1, 0))}
+    for i, n in enumerate(places):
+        px, py = x + a * (i % cols), y - a * (i // cols)
+        c.path([(px, py), (px + a, py), (px + a, py - a), (px, py - a)], closed=True, color="muted", width=0.5,
+               fill=tint(colour, 0.93))
+        for dx, dy in spots.get(n, ()):
+            c.circle((px + a / 2 + 0.26 * a * dx, py - a / 2 + 0.26 * a * dy), 0.11 * a, color=colour, fill=colour)
