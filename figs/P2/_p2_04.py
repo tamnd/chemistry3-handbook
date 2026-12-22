@@ -92,3 +92,27 @@ def blocks(c, x, y, places, colour, cols=5, a=1.0):
                fill=tint(colour, 0.93))
         for dx, dy in spots.get(n, ()):
             c.circle((px + a / 2 + 0.26 * a * dx, py - a / 2 + 0.26 * a * dy), 0.11 * a, color=colour, fill=colour)
+
+
+# ----------------------------------------------------------------------------------------- entropy and heat, Section 4.3
+K_B, N_A = 1.380649e-23, 6.02214076e23                # exact, J/K and 1/mol
+assert f"{TABLE['H2O(l)']['S'] / K_B / math.log(10):.1e}" == "2.2e+24"                    # the digits of W for a mole of water
+assert f"{N_A * K_B * math.log(2):.2f}" == "5.76" and f"{N_A * math.log10(2):.1e}" == "1.8e+23"
+_gain, _loss = 836 / 293.15, 836 / 332.65                                                 # the coffee and the room, J/K
+assert (f"{_gain:.3f}", f"{_loss:.3f}", f"{_gain - _loss:.3f}") == ("2.852", "2.513", "0.339")
+assert f"{(_gain - _loss) / K_B:.1e}" == "2.5e+22" and round((_gain - _loss) / K_B / math.log(10) / 1e22, 1) == 1.1
+
+
+def melt(t, steps=1000):
+    """The enthalpy and the entropy of melting at t, with the heat capacities of ice (feistel2006, table 13) and water."""
+    h, s, d = DH_FUS, DH_FUS / ZERO_C, (t - ZERO_C) / steps
+    for i in range(steps):
+        x = ZERO_C + (i + 0.5) * d
+        ice = (1999.98 + (2073.48 - 1999.98) * (x - 260) / 10) * M_WATER / 1000
+        c = TABLE["H2O(l)"]["Cp"] - ice
+        h, s = h + c * d, s + c * d / x
+    return h, s
+
+
+_h, _s = melt(ZERO_C - 10)
+assert f"{_s - _h / (ZERO_C - 10):.2f}" == "-0.81"
