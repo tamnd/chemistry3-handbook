@@ -57,7 +57,7 @@ The molecule is $\ce{H2N-CO-NH2}$, urea, with the formula $\ce{CH4N2O}$.
 
 Who decided that the end carbon of ethanol is atom 1? You did, and you could have started with the oxygen. The first number can go to any of three atoms, the second to one of two, and the last atom takes what is left. That makes $3 \times 2 \times 1 = 6$ ways to number ethanol, and six pairs of lists that all describe the same molecule.
 
-With 13 atoms the same count gives $13 \times 12 \times 11 \cdots 2 \times 1 = 6\,227\,020\,800$ pairs of lists for aspirin. A drawing has this freedom too, and you can bend it on top of that. @fig:smi-same-graph shows ibuprofen twice. Take any number and look at its neighbours in both drawings: they are the same.
+With 13 atoms the same count gives $13 \times 12 \times 11 \cdots 2 \times 1 = 6{,}227{,}020{,}800$ pairs of lists for aspirin. A drawing has this freedom too, and you can bend it on top of that. @fig:smi-same-graph shows ibuprofen twice. Take any number and look at its neighbours in both drawings: they are the same.
 
 ::: figure fig:smi-same-graph {fig=f4-12-same-graph width=1}
 Two drawings of ibuprofen with one graph. Atom 9 has the neighbours 8, 10 and 11 in both, and atom 4 has the neighbours 2 and 5.

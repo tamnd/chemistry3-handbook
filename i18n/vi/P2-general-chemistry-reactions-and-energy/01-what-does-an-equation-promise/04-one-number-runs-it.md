@@ -1,7 +1,7 @@
 ---
 title: Một con số điều khiển tất cả
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/04-one-number-runs-it.md
-source_hash: cff8a77b
+source_hash: d897a92b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Những gì phương trình không hứa
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/05-what-it-does-not-promise.md
-source_hash: 4dc22913
+source_hash: 5340cc62
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Thiếu nhiều như vậy, lời hứa ấy còn đáng giá không? Hãy nhìn
 
 ::: check chk:what-it-does-not-promise
 1. Đầu que diêm có thể nằm trong hộp nhiều năm. Bạn quẹt một cái, và nó cháy trong một giây. Phương trình cân bằng của hai ngày ấy là một. Đây là chuyện của câu hỏi nào trong ba câu?
-2. Lấy $\ce{N2 + 3H2 -> 2NH3}$. Phương trình nói điều nào dưới đây? (a) Nếu trộn nitrogen (nitơ) với hydrogen, bạn được ammonia. (b) Cứ 2 mol ammonia tạo thành thì 3 mol hydrogen bị tiêu thụ. (c) Một phân tử nitrogen gặp ba phân tử hydrogen. (d) 28 g nitrogen và 6 g hydrogen có thể cho 34 g ammonia.
+2. Lấy $\ce{N2 + 3H2 -> 2NH3}$. Phương trình nói điều nào dưới đây? (a) Nếu trộn nitơ (nitrogen) với hydrogen, bạn được ammonia. (b) Cứ 2 mol ammonia tạo thành thì 3 mol hydrogen bị tiêu thụ. (c) Một phân tử nitơ gặp ba phân tử hydrogen. (d) 28 g nitơ và 6 g hydrogen có thể cho 34 g ammonia.
 3. Bạn cho 10,0 g baking soda và 7,62 g citric acid vào nước lạnh. Sau một phút, cốc nhẹ đi 2,0 g. Một người bạn nói phương trình sai, vì nó cho 5,2 g. Bạn nói gì với bạn ấy, và làm gì tiếp theo?
 4. Trong một lít giấm loãng, $\xi$ dừng ở 0,0013 mol. Có bao nhiêu mol $\ce{CH3COOH}$ còn nguyên và bao nhiêu mol $\ce{H+}$, nếu lúc đầu bạn có 0,1 mol?
 5. Khi có ion iodide, hydrogen peroxide phân huỷ qua hai giai đoạn: $\ce{H2O2 + I- -> H2O + IO-}$ rồi $\ce{H2O2 + IO- -> H2O + O2 + I-}$. Hãy cộng chúng lại. Phương trình là gì, và những hạt nào không hiện ra trong đó?

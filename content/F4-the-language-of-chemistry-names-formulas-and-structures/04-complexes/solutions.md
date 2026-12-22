@@ -169,13 +169,13 @@ Numbers 2 and 3 are the bad ones, because they say something false about the cha
 :::
 
 ::: answer exr:cpx-platinum-mass
-0.470 kg of platinum. At most 723 g of cisplatin, or about 14 500 vials.
+0.470 kg of platinum. At most 723 g of cisplatin, or about 14,500 vials.
 :::
 
 ::: solution exr:cpx-platinum-mass
 The molar mass is $2 \times 39.098 + 195.084 + 4 \times 35.45 = 415.08$ g/mol. The share of platinum is $195.084/415.08 = 0.470$, so there are 470 g in a kilogram.
 
-A kilogram is $1000/415.08 = 2.409$ mol. One platinum is in each formula of both substances, so the mass of cisplatin is $2.409 \times 300.046 = 723$ g. That fills $723/0.050 \approx 14\,500$ vials.
+A kilogram is $1000/415.08 = 2.409$ mol. One platinum is in each formula of both substances, so the mass of cisplatin is $2.409 \times 300.046 = 723$ g. That fills $723/0.050 \approx 14{,}500$ vials.
 
 A real works ends with less. Some of the product stays dissolved, some goes the wrong way into other complexes, and a part is lost each time the crystals are cleaned. A medicine has to be cleaned well. The platinum in the waste is not gone, and it can be collected and used again.
 :::
@@ -215,13 +215,13 @@ We took the highest amount that the law allows. The number comes from a bracket 
 :::
 
 ::: answer exr:cpx-haem-count
-3.05 g of iron, or $3.3 \times 10^{22}$ atoms; 1.3 L of oxygen; 16 100 g, and about 64 400 g/mol.
+3.05 g of iron, or $3.3 \times 10^{22}$ atoms; 1.3 L of oxygen; 16,100 g, and about 64,400 g/mol.
 :::
 
 ::: solution exr:cpx-haem-count
 1. The haemoglobin is $5.5 \times 160 = 880$ g, and the iron is $880 \times 3.47 = 3054$ mg. That is $3.054/55.845 = 0.0547$ mol, or $0.0547 \times 6.022 \times 10^{23} = 3.3 \times 10^{22}$ atoms.
 2. One oxygen molecule for each iron makes 0.0547 mol, and $0.0547 \times 24 = 1.3$ L. This is the most that the blood could hold in this way. In the veins a part of the places is empty.
-3. $55.845/0.00347 = 16\,100$ g of haemoglobin have one mole of iron. With four haems in a molecule, one mole of haemoglobin has $4 \times 16\,100 = 64\,400$ g.
+3. $55.845/0.00347 = 16{,}100$ g of haemoglobin have one mole of iron. With four haems in a molecule, one mole of haemoglobin has $4 \times 16{,}100 = 64{,}400$ g.
 4. You will have to guess the volume of the blood. The other two numbers are different from person to person as well, and a blood test gives the 160. If your volume is 4 L, all results of part 1 and 2 are smaller by $4/5.5$, and part 3 does not change at all.
 :::
 

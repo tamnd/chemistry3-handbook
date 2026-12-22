@@ -8,7 +8,7 @@ Why is the ring of rust neither at the rim nor in the middle? You can now answer
 Two directions. In both, electrons go through the metal and ions through the water. Only the upper one runs without a source.
 :::
 
-Seven sentences hold the chapter together.
+What is left of the chapter when the beakers are washed? Seven sentences.
 
 1. Rust is a cell on one piece of metal. The iron goes where oxygen is scarce, and the rust falls somewhere else.
 2. A coat protects as a wall. A metal above iron on the ladder also protects in the hole, because it gives in the place of iron.
@@ -57,7 +57,7 @@ The sources stand beside these numbers in the sections.
 
 ## Close the book
 
-Take a sheet of paper and answer without looking. Do it again in a week.
+Answer these the next time you see rust on a fence. Look up only what you missed.
 
 1. Draw the drop in section, with everything that moves. Mark the anode, the cathode, the wire and the bridge.
 2. An iron bucket has a coat of zinc with a scratch, and an iron can has a coat of tin with a scratch. Where does each of them lose metal?

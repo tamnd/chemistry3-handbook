@@ -17,7 +17,7 @@ We write $k_\mathrm{II}$ for the constant, because in the next sections $k_1$ an
 
 Read it first. The curve falls, because a square is never negative. It rests at $c = 0$. And the unit of $k_\mathrm{II}$ is no longer 1/s. Left is mol/(L s), and on the right stands a concentration squared, so $k_\mathrm{II}$ has the unit L/(mol s).
 
-::: derivation der:req-second (Second order in the same five steps) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-second (Second order in the same five steps)
 1. The rule is @eq:req-second-rate, and $c = c_0$ at $t = 0$.
 2. Separate:
 $$ -\frac{\mathrm{d}c}{c^2} = k_\mathrm{II}\,\mathrm{d}t. $$
@@ -58,7 +58,7 @@ Take the reaction 2 A → P, and let $k_\mathrm{s}$ count the *events*: $r = k_\
 
 The next two equations look harder, and they are not. The tea has shown the trick already. @eq:req-cooling says that the temperature changes in proportion to its distance from the room. So do not watch the temperature. Watch the *distance*.
 
-::: derivation der:req-distance (Something comes and something goes) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-distance (Something comes and something goes)
 <!-- chb:allow U003, U004 the letters stand for any quantity that obeys the rule -->
 Let $y$ be an amount that gets a steady supply $a$ and loses the share $b$ of itself per unit of time:
 $$ \frac{\mathrm{d}y}{\mathrm{d}t} = a - b\,y. $$ {#eq:req-supply}
@@ -73,6 +73,10 @@ So the distance obeys $\mathrm{d}d/\mathrm{d}t = -b\,d$. This is order one, and 
 $$ y = y_\infty + (y_0 - y_\infty)\,\mathrm{e}^{-bt}. $$ {#eq:req-approach}
 :::
 
+::: lean der:req-distance
+**A computer checked this.** Lean checked @eq:req-approach both ways. The curve obeys the rule, and no other curve with the same start does. For a positive $b$ it also checked that $y$ comes as near to $a/b$ as you like, from each start. The supply $a$ and the share $b$ went in as numbers that never change. The way back and the tank, later in this section, are checked as two cases of the same proof.
+:::
+
 Say it in words and you will not have to learn it: *the distance from the resting value dies away like a first-order reaction.* The supply $a$ decides where the curve ends. The share $b$ decides where it ends *and* how fast it gets there. Half of the distance is gone after $\ln 2/b$, from above and from below.
 
 For the tea, $b$ is the $k$ of the cup and $y_\infty$ is the room. For a current that charges something, for a room that is heated, and for the next two examples you have only to find $a$ and $b$.
@@ -83,7 +87,7 @@ Some molecules have two shapes and flip between them. A turns into B with the co
 
 Two things change here, and we have a way for one. But no molecule is lost. What is not A is B, so $[\mathrm{A}] = c_0 - [\mathrm{B}]$ at all times. That leaves one unknown.
 
-::: derivation der:req-return (A to B and back) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-return (A to B and back)
 B comes from A and goes back to A:
 $$ \frac{\mathrm{d}[\mathrm{B}]}{\mathrm{d}t} = k_\mathrm{f}\,[\mathrm{A}] - k_\mathrm{r}\,[\mathrm{B}]. $$
 Put in $[\mathrm{A}] = c_0 - [\mathrm{B}]$ and collect the terms with $[\mathrm{B}]$:
@@ -121,7 +125,7 @@ Not every flask is closed. In a factory a solution flows into a stirred tank and
 A stirred tank, cut open. Three things change the amount of A in it: the flow brings some, the flow takes some, and the reaction uses some.
 :::
 
-::: derivation der:req-tank (In, out and used) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-tank (In, out and used)
 Count the *amount* of A, in moles. In a minute the flow brings $\dot V c_\mathrm{in}$. It takes out $\dot V c$. The reaction uses up $kc$ per litre, so $kcV$ in the whole tank. The amount in the tank is $Vc$, and $V$ does not change:
 $$ V\,\frac{\mathrm{d}c}{\mathrm{d}t} = \dot V\,c_\mathrm{in} - \dot V\,c - k\,c\,V. $$
 Divide by $V$. The quotient $\dot V/V$ is the share of the tank that is replaced in each minute. A drop in the tank has this chance to leave, so by @eq:are-mean-life it stays for the time $\tau = V/\dot V$ on average. With this

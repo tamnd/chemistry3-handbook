@@ -1,7 +1,7 @@
 ---
 title: Cùng trao đổi, và ghi chú
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/notes.md
-source_hash: f9476193
+source_hash: d1d6f558
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

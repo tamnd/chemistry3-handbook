@@ -1,0 +1,43 @@
+# F1, chapter 13. A decay in equal steps, forward (slope at the start of the step, red-brown) and backward (slope at its end,
+# green). The black curve is the formula. The still picture is figs/F1/f1-13-three-steps.py.
+inputs:
+  - key: product
+    label: {en: "k times the step", vi: "k nhân với độ dài bước"}
+    min: 0.1
+    max: 3
+    step: 0.1
+    start: 1.5
+readout:
+  - key: forward
+    label: {en: "Factor of a forward step", vi: "Hệ số của một bước tiến"}
+    unit: ""
+    digits: 2
+  - key: backward
+    label: {en: "Factor of a backward step", vi: "Hệ số của một bước lùi"}
+    unit: ""
+    digits: 2
+  - key: truth
+    label: {en: "True factor", vi: "Hệ số đúng"}
+    unit: ""
+    digits: 2
+say:
+  calm:
+    en: "Both walks come down without a swing. Make the step longer."
+    vi: "Cả hai cách đều đi xuống êm. Hãy tăng độ dài bước."
+  swing:
+    en: "The forward walk jumps over zero in each step, and the jumps get smaller."
+    vi: "Bước tiến nhảy qua số không mỗi lần, và các bước nhảy nhỏ dần."
+  edge:
+    en: "The forward walk jumps between 1 and minus 1 for ever."
+    vi: "Bước tiến nhảy mãi giữa 1 và âm 1."
+  burst:
+    en: "Each forward jump is larger than the one before. The backward walk stays calm."
+    vi: "Mỗi bước tiến lớn hơn bước trước. Bước lùi vẫn êm."
+# By hand: the forward factor is 1 - x and the backward factor is 1/(1 + x).
+checks:
+  - in: {product: 0.5}
+    out: {forward: 0.5, backward: 0.6666666666666666, truth: 0.6065306597126334, n: 24, say: calm}
+  - in: {product: 1.5}
+    out: {forward: -0.5, backward: 0.4, truth: 0.22313016014842982, n: 8, say: swing}
+  - in: {product: 3}
+    out: {forward: -2, backward: 0.25, truth: 0.049787068367863944, n: 4, say: burst}

@@ -46,6 +46,7 @@ Write @eq:apx-quadratic as $h^2 = K_\mathrm{a}(c - h)$. With $h = fc$ the bracke
 $$ h = \sqrt{K_\mathrm{a}c\,(1 - f)} = \sqrt{K_\mathrm{a}c}\;\sqrt{1 - f}. $$
 <!-- chb:allow U003 pure numbers of mol/L and shares, and not the quantities with these letters elsewhere -->
 The short formula is $s = \sqrt{K_\mathrm{a}c}$. It leaves the second root out. Since this root is less than 1, $s$ is always too high, and
+<!-- chb:allow U003 pure numbers, shares and mol/L, and not the quantities with these letters elsewhere -->
 $$ \frac{s}{h} = \frac{1}{\sqrt{1 - f}} \approx 1 + \frac{f}{2}. $$ {#eq:apx-half}
 The last step is the tangent at $f = 0$.
 :::
@@ -152,7 +153,7 @@ The loop. It ends when two values in a row agree in the digits that you need.
 
 Take all weak acids and all concentrations at once. @fig:apx-where-it-holds has the $\mathrm{p}K_\mathrm{a}$ on one axis and the concentration on the other. Each point is a solution, and the colour says how wrong the short formula is there.
 
-::: figure fig:apx-where-it-holds {fig=f1-12-where-it-holds width=1}
+::: figure fig:apx-where-it-holds {fig=f1-12-where-it-holds width=1 interactive=short-formula-map}
 Where the short formula is right within 1 and within 5 percent of $h$, computed against the full equation @eq:pro-cubic with the water. The dots are ethanoic acid (4.76), hydrofluoric acid (3.16) and the ammonium ion (9.25), each with 0.001 mol/L [@iupac2026].
 :::
 

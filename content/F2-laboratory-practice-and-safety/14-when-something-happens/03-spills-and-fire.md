@@ -20,7 +20,7 @@ The order after a spill. The floor is in the last picture.
 
 *Say it aloud.* The person who saw it is at first the only one who knows what was in the bottle. A good call has three facts: what, how much and where. "Acetone, a full bottle, by the window!" tells everybody at once where not to go and which flame to think of.
 
-*Step back.* A liquid runs on, and its vapour spreads without being seen. Over a puddle of acetone nearly a quarter of the air can be acetone, as you saw in @fig:eha-near-and-far. If much of a liquid has run out that burns, or whose vapour does harm, a step back is not enough. Then everybody goes out of the room, the last one closes the door, and nobody presses a switch, because a switch can give a spark.
+*Step back.* A liquid runs on, and its vapour spreads without being seen. Over a puddle of acetone nearly a quarter of the air can be acetone, as you saw in @fig:eha-near-and-far. If much of a liquid has run out that burns, or whose vapour does harm, a step back is not enough. Then everybody goes out of the room, the last one closes the door, and nobody presses a switch, because a switch can give a spark. An electrical spark is on the list of things that can light a vapour [@cfrflammable2026, paragraph (b)(6)].
 
 *Look after people.* If a substance has got on the skin or into an eye, the sentence of @sec:lbl-what-you-do and @sec:eha-minutes counts: rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. Nobody wipes a floor while a person needs help. What else is done for this person belongs to the part of the chapter that is still missing.
 

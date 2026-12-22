@@ -38,7 +38,7 @@ These are not all of one kind. The bond length and the bond energy are definitio
 | $E$ | energy, zero for atoms or charges far apart, kJ/mol | @sec:bon-what-pays |
 | $q_1$, $q_2$ | two charges, C, or as multiples of the elementary charge | @sec:bon-what-pays |
 | $\mathcal{M}$ | Madelung constant: the sum for one ion, in units of one pair | @sec:bon-adding-up |
-| $\delta+$, $\delta-$ | the ends of a polar bond, a sign and not a number | @sec:bon-tug |
+| $\delta^+$, $\delta^-$ | the ends of a polar bond, a sign and not a number | @sec:bon-tug |
 | $\chi$ | electronegativity, no unit; the numbers depend on the scale | @sec:bon-share |
 
 ## Six questions for tomorrow

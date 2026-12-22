@@ -25,7 +25,7 @@ S9|Chemical Reactions|middle|7,8|240|S8|S11||
 S10|Acids, Bases and Salts|middle|8|220|S9|||
 S11|Metals and Materials|middle|8|230|S9||S11|
 S12|Chemistry of Life and the Environment|middle|8|240|S10|S13|S12|
-S13|Atoms and the Periodic Table|high|9,10|300|S10,S11||S9|
+S13|Atoms and the Periodic Table|high|9,10|414|S10,S11||S9|
 S14|Bonding and Structure|high|10|300|S13|S16||
 S15|Moles and Equations|high|10|300|S13|S15||
 S16|Gases, Solutions and States of Matter|high|10,11|300|S14,S15|S17|S16|
@@ -353,6 +353,7 @@ PAGES_FROM_DRAFTS = {
  "F1": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F1.md, section 2.3).",
  "F2": "14 chapters at the size of the built Chapter 4, with the labs and the solutions in the print (docs/plan/volumes/F2.md, section 2.3).",
  "F3": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F3.md, section 2.3).",
+ "S13": "12 chapters counted from their sections, with the opening, labs and solutions at the size of built chapters. No draft of S13 exists yet: Chapters 3 and 8 are built first and set the number again (docs/plan/volumes/S13.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [

@@ -1,0 +1,14 @@
+key: goldberg1991
+type: article
+authors: [David Goldberg]
+title: What Every Computer Scientist Should Know About Floating-Point Arithmetic
+journal: ACM Computing Surveys
+volume: 23
+number: 1
+year: 1991
+pages: 5-48
+doi: 10.1145/103162.103163
+url: https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
+accessed: 2026-12-23
+open: true
+note: We read the parts on cancellation and on the quadratic formula in the edited reprint of Oracle.

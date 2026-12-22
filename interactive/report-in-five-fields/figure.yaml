@@ -1,0 +1,41 @@
+# F2, chapter 14. A report of the bottle that broke, field after field. The reader says what he would write and then opens the field.
+# The still picture is figs/F2/f2-14-report-and-repair.py. The report is made up, as the text says.
+inputs:
+  - key: open
+    label: {en: "Fields that are open", vi: "Số mục đã mở"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Fields still closed", vi: "Số mục còn đóng"}
+    digits: 0
+say:
+  ask1:
+    en: "What happened? Write facts, and no opinion."
+    vi: "Chuyện gì đã xảy ra? Hãy viết sự kiện, đừng viết ý kiến."
+  ask2:
+    en: "What could have happened? Think of what stood near."
+    vi: "Chuyện gì đã có thể xảy ra? Hãy nghĩ xem gần đó có gì."
+  ask3:
+    en: "Why had it looked normal? Do not write that somebody was not careful."
+    vi: "Vì sao trước đó mọi thứ trông bình thường? Đừng viết rằng ai đó bất cẩn."
+  ask4:
+    en: "What is repaired? It is one thing, with a day on it."
+    vi: "Sửa điều gì? Chỉ một việc, có ghi ngày."
+  ask5:
+    en: "Who is told? Think of people who have the same shelf."
+    vi: "Báo cho ai? Hãy nghĩ tới những người có cùng loại kệ đó."
+  done:
+    en: "The page is full. In which field could the next bottle be saved?"
+    vi: "Trang giấy đã đầy. Mục nào có thể cứu được chai tiếp theo?"
+checks:
+  - in: {open: 0}
+    out: {left: 5, say: ask1}
+  - in: {open: 1}
+    out: {left: 4, say: ask2}
+  - in: {open: 3}
+    out: {left: 2, say: ask4}
+  - in: {open: 5}
+    out: {left: 0, say: done}

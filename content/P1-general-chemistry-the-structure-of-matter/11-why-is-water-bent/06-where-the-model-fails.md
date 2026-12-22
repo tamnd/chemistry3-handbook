@@ -18,7 +18,7 @@ There is one large step, from row 2 to row 3, and then almost nothing happens. N
 
 ## Repeat the trick that worked
 
-In section 3 ammonia gave us one number, the push $w$ of a lone pair, and with it we predicted water. We were pleased, and we asked for more tests. Here are three.
+In @sec:lone-pairs-take-room ammonia gave us one number, the push $w$ of a lone pair, and with it we predicted water. We were pleased, and we asked for more tests. Here are three.
 
 ::: example ex:sha-same-trick (Ask phosphane, and predict hydrogen sulfide)
 Phosphane, $\ce{PH3}$, has the angle 93.3°. For this the push $w$ of the lone pair must be 2.86, with the score $1/r$. That is already strange. In ammonia it was 1.25.
@@ -42,7 +42,7 @@ The p clouds do. In Chapters 6 and 7 an outer shell has one s cloud, which is a 
 Two pictures of one atom A with two H. (a) Four equal groups that push each other. (b) Two p clouds that cross at a right angle. The electrons that take no part in the bonds are left out of (b).
 :::
 
-So which picture is true? Neither of them is a photograph. For $\ce{H2Te}$ picture (b) is almost perfect, and for water picture (a) is far better. In between, a small change in the atom is enough to move a molecule from one to the other. Why is row 2 different? One part of the answer is room. The atoms of row 2 are small. In water the two H are 151 pm apart, and at 90° they would be only 135 pm apart. In hydrogen sulfide the bonds are longer, so the two H are 192 pm apart even at 92°. This is a reason, and not a proof. Chapter 12 starts again from the clouds, and from there you can compute an answer in place of choosing one.
+So which picture is true? Neither of them is a photograph. For $\ce{H2Te}$ picture (b) is almost perfect, and for water picture (a) is far better. In between, a small change in the atom is enough to move a molecule from one to the other. Why is row 2 different? One part of the answer is room. The atoms of row 2 are small. In water the two H are 151 pm apart, and at 90° they would be only 135 pm apart. In hydrogen sulfide the bonds are longer, so the two H are 192 pm apart even at 92°. This is a reason, and not a proof. Chapter 12 starts again from the clouds, and there the two pictures become the two ends of one scale, the share of the s wave in the bonds.
 
 You may ask why we do not begin with the clouds at once. Try to use picture (b) for methane. Three p clouds at right angles and one ball do not look like four equal bonds. The groups give the right answer in one line. A good chemist keeps both pictures and knows which question each one answers.
 

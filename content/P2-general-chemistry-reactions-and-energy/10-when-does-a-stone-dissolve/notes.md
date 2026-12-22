@@ -36,4 +36,4 @@ And one thing to show: a piece of shell in vinegar. Take the boiled egg, the ope
 
 ## Where it goes
 
-Chapter 11 measures the solubility product of silver chloride with two wires and a voltmeter. Chapter 13 takes the limestone to the sea, where all ions crowd each other, and asks what more carbon dioxide does to a shell there. Volume I1 has more about the ions that hold a metal, and volume E1 goes back into the rock.
+Chapter 11 measures the solubility product of silver chloride with two wires and a voltmeter. Chapter 13 takes the limestone to the sea, where all ions crowd each other, and asks what more carbon dioxide does to a shell there. Volume I1 has more about the ions that hold a metal, and volume E4 goes back into the rock.

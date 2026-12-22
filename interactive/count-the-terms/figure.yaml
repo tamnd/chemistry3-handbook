@@ -1,0 +1,53 @@
+# F1, chapter 12. The series of the exponential for polonium-210, with one to ten terms. The bars are the terms on the chosen day.
+# The still picture is figs/F1/f1-12-terms.py.
+inputs:
+  - key: n
+    label: {en: "Number of terms", vi: "Số số hạng"}
+    min: 1
+    max: 10
+    step: 1
+    start: 2
+  - key: t
+    label: {en: "Day, <var>t</var> (d)", vi: "Ngày, <var>t</var> (d)"}
+    min: 0
+    max: 400
+    step: 10
+    start: 100
+readout:
+  - key: sum
+    label: {en: "Sum of the terms", vi: "Tổng các số hạng"}
+    unit: "%"
+    digits: 1
+  - key: exact
+    label: {en: "Curve", vi: "Đường cong"}
+    unit: "%"
+    digits: 1
+  - key: next
+    label: {en: "Size of the next term", vi: "Độ lớn của số hạng kế tiếp"}
+    unit: "%"
+    digits: 1
+say:
+  start:
+    en: "At the start the first term is all. Choose a later day."
+    vi: "Lúc bắt đầu chỉ cần số hạng thứ nhất. Hãy chọn một ngày muộn hơn."
+  early:
+    en: "The next term is not smaller than the last one. It is too early to stop. Add more terms."
+    vi: "Số hạng kế tiếp không nhỏ hơn số hạng cuối. Dừng ở đây là quá sớm. Hãy thêm số hạng."
+  good:
+    en: "The sum is off by less than 1 percent of the first amount. The next term has told you so. Go to a later day."
+    vi: "Tổng lệch chưa đến 1 phần trăm lượng ban đầu. Số hạng kế tiếp đã cho biết điều đó. Hãy sang một ngày muộn hơn."
+  low:
+    en: "The sum is too low by {off} percent of the first amount, less than the next term. Which side will it be on with one more term?"
+    vi: "Tổng thấp hơn {off} phần trăm lượng ban đầu, ít hơn số hạng kế tiếp. Thêm một số hạng nữa thì tổng sẽ nằm ở phía nào?"
+  high:
+    en: "The sum is too high by {off} percent of the first amount, less than the next term. Which side will it be on with one more term?"
+    vi: "Tổng cao hơn {off} phần trăm lượng ban đầu, ít hơn số hạng kế tiếp. Thêm một số hạng nữa thì tổng sẽ nằm ở phía nào?"
+# By hand for t = 100: k t = 0.50091, so two terms give 0.4991, the third is 0.12546, and the curve has 0.6060. With four terms at
+# 300 days the sum is 1 - 1.50273 + 1.12910 - 0.56558 = 0.0608, and the next term is 0.2125.
+checks:
+  - in: {n: 2, t: 100}
+    out: {sum: 49.90853342950019, exact: 60.59761405576511, next: 12.545775115917499, say: low}
+  - in: {n: 4, t: 300}
+    out: {sum: 6.078311597958985, exact: 22.251873089641347, next: 21.248523889988586, say: low}
+  - in: {n: 1, t: 300}
+    out: {sum: 100, say: early}

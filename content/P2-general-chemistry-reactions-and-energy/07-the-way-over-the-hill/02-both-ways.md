@@ -73,7 +73,7 @@ An enzyme is a good test, because it can bring a slow reaction to its end from b
 
 There was one famous exception. In 1907 Dietz let an ester react with water. With an acid as the catalyst, 14.5 percent of the ester had split at the end. With an enzyme from the pancreas it was 25 percent, and he reached both ends from both sides. Two catalysts, two equilibria! Must the second law go?
 
-J. B. S. Haldane looked for the cause 23 years later, and his guess is a lesson in itself [@haldane1930, page 3]. When the ester splits, it gives butyric acid. In the strongly acid mixture this stays whole. The solution with the enzyme is neutral, and there much of the acid gives its proton away and becomes an ion. The ion does not take part in the way back. So the two flasks did not hold the same reaction (@fig:cat-acid-gives-away). Haldane wanted the experiment done again with this in mind.
+J. B. S. Haldane looked for the cause 23 years later, and his guess is a lesson in itself [@haldane1930, page 3]. When the ester splits, it gives butyric acid, an acid with four carbon atoms. In the strongly acid mixture this stays whole. The solution with the enzyme is neutral, and there much of the acid gives its proton away and becomes an ion. The ion does not take part in the way back. So the two flasks did not hold the same reaction (@fig:cat-acid-gives-away). Haldane wanted the experiment done again with this in mind.
 
 ::: figure fig:cat-acid-gives-away {fig=p2-07-acid-gives-away width=1}
 What Dietz measured at the end, and the guess of Haldane about the cause. In (b) the acid leaves the balance as an ion, so more of the ester has to split.

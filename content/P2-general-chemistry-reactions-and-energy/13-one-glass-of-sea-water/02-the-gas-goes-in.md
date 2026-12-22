@@ -67,7 +67,7 @@ The three forms of the carbon in sea water of 25.8 °C and salinity 35. The band
 
 In the band of today's sea, 89 percent is hydrogencarbonate, 11 percent carbonate and not even 1 percent carbon dioxide. When the pH goes down, you walk to the left in this graph. The orange curve falls, and that is the carbonate.
 
-Why are the curves of the sea farther left than those of pure water? In the sea each carbonate ion is surrounded by $\ce{Mg^2+}$, $\ce{Na+}$ and $\ce{Ca^2+}$. These plus charges keep it company and lower its energy, so the proton leaves hydrogencarbonate more easily. The constants of pure water are wrong here, by a factor of 23 for the second step. Sea chemists therefore measured new ones, in sea water itself. How one can compute such an effect is a question for Volume P3.
+Why are the curves of the sea farther left than those of pure water? In the sea each carbonate ion is surrounded by $\ce{Mg^2+}$, $\ce{Na+}$ and $\ce{Ca^2+}$. These plus charges keep it company and lower its energy, so the proton leaves hydrogencarbonate more easily. The constants of pure water are wrong here, by a factor of 23 for the second step. Sea chemists therefore measured new ones, in sea water itself. How one can compute such an effect is a question for volume P3.
 
 ## Does the pH care? {#sec:sea-same-dose}
 

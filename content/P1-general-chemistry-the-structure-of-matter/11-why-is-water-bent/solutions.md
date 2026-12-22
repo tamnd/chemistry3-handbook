@@ -116,7 +116,7 @@ Two reasons to call it a guess, and you may have found others. The mass does not
 ::: solution exr:sha-aspirin
 1. The carbon (a) has four single bonds. The carbons (b) and (d) have a double bond and two single bonds, three groups each. The oxygens (c) and (e) have two single bonds and two lone pairs, four groups each. At (b) and (d) the double bond pushes more, so the angles beside it are a little larger than 120° and the one across from it is a little smaller.
 2. Each of the six ring carbons has three groups in one plane, and the ring ties these planes together. So the plane has the six C, the four H on them, and the C and the O that hang on the ring. All other atoms may turn out of it. The atom (a) has four neighbours at the corners of a tetrahedron, and no plane holds them all.
-3. The model expects less than 109.5°, and 114.8° is more. So this oxygen is on the wrong side, and that is no small matter. Its bond to the carbon of $\ce{C=O}$ is not an ordinary single bond. Chapter 12 looks at lone pairs beside a double bond. Take the lesson from it: a rule that was right for forty small molecules can meet a neighbour that it never saw.
+3. The model expects less than 109.5°, and 114.8° is more. So this oxygen is on the wrong side, and that is no small matter. Its bond to the carbon of $\ce{C=O}$ is not an ordinary single bond. As in @sec:lew-unequal-shares, you can draw the molecule a second time, with a lone pair of this oxygen as a second line to the carbon. That drawing has only a small share, but it leaves the oxygen with three groups. Take the lesson from it: a rule that was right for forty small molecules can meet a neighbour that it never saw.
 :::
 
 ::: answer exr:sha-ammonia-arrow

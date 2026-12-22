@@ -68,7 +68,7 @@ At the start the ten dye molecules of the drop sit side by side in ten places, a
 
 ## Energy has arrangements too {#sec:why-packets}
 
-Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and Volume P3 shows where it comes from.
+Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and volume P3 shows where it comes from.
 
 Think of a solid as a row of places, each of which can hold 0, 1, 2 or more packets. Two packets on three places can lie in six ways: 200, 020, 002, 110, 101 and 011.
 

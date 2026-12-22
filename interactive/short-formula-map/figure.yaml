@@ -1,0 +1,48 @@
+# F1, chapter 12. The short formula h = sqrt(Ka c) on a map of all weak acids and all concentrations. The bars are the two terms that it
+# leaves out: the acid that has split, as a share of all acid, and the oxonium of the water, as a share of h squared. The still picture is
+# figs/F1/f1-12-where-it-holds.py. The start is ethanoic acid with 0.001 mol/L.
+inputs:
+  - key: pk
+    label: {en: "pKa of the acid", vi: "pKa của axit"}
+    min: 2
+    max: 12
+    step: 0.01
+    start: 4.76
+  - key: x
+    label: {en: "Power of ten of the concentration", vi: "Số mũ của mười trong nồng độ"}
+    min: -7
+    max: 0
+    step: 0.1
+    start: -3
+readout:
+  - key: error
+    label: {en: "Error of the short formula", vi: "Sai số của công thức ngắn"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "Within 1 percent. Both terms that were dropped are small here. Now make the solution more dilute."
+    vi: "Sai chưa đến 1 phần trăm. Ở đây cả hai số hạng đã bỏ đều nhỏ. Bây giờ hãy pha loãng dung dịch hơn nữa."
+  five:
+    en: "Within 5 percent. The error is about half of the difference of the two bars."
+    vi: "Sai chưa đến 5 phần trăm. Sai số bằng khoảng một nửa hiệu của hai cột."
+  luck:
+    en: "Within 5 percent, but not because the dropped terms are small. One pushes the answer up and the other down, and here they nearly cancel."
+    vi: "Sai chưa đến 5 phần trăm, nhưng không phải vì các số hạng đã bỏ là nhỏ. Một số hạng đẩy kết quả lên, số hạng kia kéo xuống, và ở đây chúng gần triệt tiêu nhau."
+  split:
+    en: "Too high by {off} percent: too much of the acid has split. Go up, or to the right."
+    vi: "Cao hơn {off} phần trăm: axit đã phân li quá nhiều. Hãy đi lên trên hoặc sang phải."
+  water:
+    en: "Too low by {off} percent: the water brings a good part of the oxonium. Go up, or to the left."
+    vi: "Thấp hơn {off} phần trăm: nước đóng góp một phần đáng kể ion oxonium. Hãy đi lên trên hoặc sang trái."
+# Ethanoic acid with 0.001 mol/L has 12.3 percent split, and the error is 6.8 percent (the table of Section 12.3). For pKa 9.25 and
+# 0.0001 mol/L, h squared is Ka c + Kw = 5.62e-14 + 1e-14, so the root of 0.849 gives 7.8 percent too low.
+checks:
+  - in: {pk: 4.76, x: -3}
+    out: {error: 6.808236010229907, say: split}
+  - in: {pk: 9.25, x: -4}
+    out: {error: -7.77221474672335, say: water}
+  - in: {pk: 7, x: -2}
+    out: {say: one}
+  - in: {pk: 7, x: -6.5}
+    out: {say: luck}
