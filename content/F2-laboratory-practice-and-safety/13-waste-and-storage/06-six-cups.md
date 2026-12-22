@@ -10,7 +10,7 @@ title: Six cups and one drop
 
 Write down two guesses. The last cup in which another person sees colour is number ______. If all cups are poured together, the water will look like cup number ______.
 
-::: lab lab:was-ten-bowls (Six cups and one drop) {kind=home kit=kitchen,pharmacy,measuring materials="water, food-colour 1 mL, coin 1 piece, safety-glasses 2 pieces"}
+::: lab lab:was-ten-bowls (Six cups and one drop) {kind=home kit=kitchen,pharmacy materials="water, food-colour 1 mL, coin 1 piece, safety-glasses 2 pieces"}
 
 You carry a tenth of the colour from cup to cup, then another person looks for the colour, and at the end all of it comes back into one bowl, as in @fig:was-lab-six-cups. Six cups are enough for this. The lab takes about an hour, and you need a second person.
 

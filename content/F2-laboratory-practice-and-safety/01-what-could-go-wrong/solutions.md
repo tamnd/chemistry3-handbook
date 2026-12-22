@@ -91,11 +91,11 @@ Begin with one day, and round without fear.
 :::
 
 ::: answer exr:rsk-one-in-100000
-About 11 000 times, and 0.11 accidents. In the town about 5500 in ten years.
+About 11,000 times, and 0.11 accidents. In the town about 5500 in ten years.
 :::
 
 ::: solution exr:rsk-one-in-100000
-Three times on a day is a fair guess for one person who cooks. In ten years this makes $3 \cdot 365 \cdot 10 = 10\,950$, about 11 000 times. With one accident in 100 000 times you expect $11\,000/100\,000 = 0.11$ accidents in ten years. So in ten years it happens to about one person in ten, and nine see nothing. In a town with 50 000 cooks it is about 5500 in ten years, which is three on every two days.
+Three times on a day is a fair guess for one person who cooks. In ten years this makes $3 \cdot 365 \cdot 10 = 10{,}950$, about 11,000 times. With one accident in 100,000 times you expect $11{,}000/100{,}000 = 0.11$ accidents in ten years. So in ten years it happens to about one person in ten, and nine see nothing. In a town with 50,000 cooks it is about 5500 in ten years, which is three on every two days.
 
 "It has never happened to me" is what nine people in ten can say, all of them truthfully, about a stove that gives the town three accidents every two days. The sentence tells you that the risk is not huge. It cannot tell you that it is small. For a rare thing your own past is too short to be a measurement, and this is why people collect reports from many kitchens and many laboratories.
 :::
