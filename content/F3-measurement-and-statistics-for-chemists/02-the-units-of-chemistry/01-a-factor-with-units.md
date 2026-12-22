@@ -31,8 +31,8 @@ A fraction with equal things on top and below. Its value is one, though 0.4536 i
 :::
 
 So you may multiply by either fraction of @eq:usi-factor-one at any time. Both are allowed, and only one is useful. Take the one that lets the old unit leave:
-$$ 13{,}597\ \mathrm{lb}\times\frac{\qty{0.45359}{kg}}{1\ \mathrm{lb}} = \qty{6168}{kg}. $$
-What happens if you take the other one? You get 29,976, and the unit is a pound times a pound for each kilogram. This is not even false. It is a correct value of the same mass, written in a unit that no person uses. The strange unit tells you that the fraction stands on its head. Turn it over, and go on.
+$$ 13{,}597\ \mathrm{lb}\times\frac{\qty{0.4536}{kg}}{1\ \mathrm{lb}} = \qty{6168}{kg}. $$
+What happens if you take the other one? You get almost 30,000, and the unit is a pound times a pound for each kilogram. This is not even false. It is a correct value of the same mass, written in a unit that no person uses. The strange unit tells you that the fraction stands on its head. Turn it over, and go on.
 
 @fig:usi-units-cancel has the whole way as a row of tiles.
 

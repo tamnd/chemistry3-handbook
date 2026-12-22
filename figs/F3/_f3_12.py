@@ -67,6 +67,29 @@ assert f"{(107.8682 - SILVER[0][0]) / (SILVER[1][0] - SILVER[0][0]):.5f}" == "0.
 assert WEIGHT["H"]["interval"] == ["1.00784", "1.00811"] and WEIGHT["H"]["abridged"] == "1.0080"
 
 
+def delta_of(a_r):
+    """The delta, in permil, of hydrogen with the atomic weight a_r."""
+    x = (a_r - H1) / (H2 - H1)
+    return 1000 * (x / (1 - x) / R_STANDARD - 1)
+
+
+INTERVAL = tuple(float(v) for v in WEIGHT["H"]["interval"])
+WIDTH = INTERVAL[1] - INTERVAL[0]
+assert [round(1e6 * (a - H1) / (H2 - H1)) for a in INTERVAL] == [15, 283]
+assert [round(delta_of(a)) for a in INTERVAL] == [-905, 819]
+assert abs(weight(-1000) - H1) < 1e-12 and f"{WIDTH:.1e}" == "2.7e-04" and 990 < WIDTH / (U_DELTA * STEP) < 1020
+assert f"{WIDTH / 12 ** 0.5:.1e}" == "7.8e-05"
+
+# The lowest and the highest delta of hydrogen in permil, from table 3 of refs/usgsranges2002.yaml, and the rivers of
+# data/F3/usgs-rivers-2000.
+RANGES = {"sea water": (-2.5, 3.2), "other natural water": (-495, 129), "fruit juice and wine": (-43, 47),
+          "crude oil": (-163, -80), "methane": (-531, -71), "hydrogen in the air": (-136, 180),
+          "hydrogen from the ground": (-836, -250), "hydrogen from a cylinder": (-813, -56)}
+RIVERS = (-198.3, 12.4)
+assert (f"{weight(-813):.6f}", f"{weight(-836):.6f}", f"{weight(180):.6f}") == ("1.007854", "1.007851", "1.008010")
+assert (f"{weight(RIVERS[0]):.6f}", f"{weight(RIVERS[1]):.6f}") == ("1.007951", "1.007984")
+
+
 def tumbler(c, x, y, w, h, colour, full=0.8):
     """A drinking glass with its foot at (x, y), the middle of its lower edge, w wide at the top."""
     foot = 0.36 * w
@@ -80,6 +103,17 @@ def tumbler(c, x, y, w, h, colour, full=0.8):
     c.segment((x - half(low), y + low), (x + half(low), y + low), width=0.5)
 
 
+def bottom_axis(c, f, ticks, labels, grid=True):
+    """The lower axis of a frame f, with no axis on the left: for rows of bars that have their names beside them."""
+    (x0, x1), (y0, y1) = f.xr, f.yr
+    for t, words in zip(ticks, labels, strict=True):
+        if grid:
+            c.path([f(t, y0), f(t, y1)], color="light", width=0.4)
+        c.tick(f(t, y0), (0, 1))
+        c.label(f(t, y0), words, pos="below", size="footnotesize", gap=2.6, tick=True)
+    c.path([f(x0, y0), f(x1, y0)], width=0.8)
+
+
 def scatter_dots(n, seed, gap):
     """n places in the unit square, no two of them closer than gap; the same places on each run."""
     rng, out = random.Random(seed), []
@@ -90,5 +124,5 @@ def scatter_dots(n, seed, gap):
     return out
 
 
-__all__ = ["CHLORINE", "COPPER", "DELTA", "H1", "H2", "HEAVY", "JUICE", "LIGHT", "MEAN", "OTHER", "SILVER", "STEP", "WATER",
-           "WEIGHT", "mean_mass", "scatter_dots", "share", "tint", "tumbler", "weight"]
+__all__ = ["CHLORINE", "COPPER", "DELTA", "H1", "H2", "HEAVY", "INTERVAL", "JUICE", "LIGHT", "MEAN", "OTHER", "RANGES", "RIVERS",
+           "R_STANDARD", "SILVER", "STEP", "U_DELTA", "WATER", "WEIGHT", "WIDTH", "bottom_axis", "delta_of", "mean_mass", "scatter_dots", "share", "tint", "tumbler", "weight"]

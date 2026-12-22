@@ -18,7 +18,7 @@ Look at the centre from the neighbour that comes first in the line. The sign `@`
 
 To remember which is which, draw an `@` with a pen. You begin at the small a in the middle, and your hand goes round against the clock [@opensmiles2016]. Two such signs mean the other way.
 
-::: figure fig:smi-look {fig=f4-12-look-from-the-first width=1}
+::: figure fig:smi-look {fig=f4-12-look-from-the-first width=1 interactive=at-chooser}
 The eye is at the first neighbour. For `@` the numbers 2, 3 and 4 go round against the clock, and for `@@` with the clock.
 :::
 

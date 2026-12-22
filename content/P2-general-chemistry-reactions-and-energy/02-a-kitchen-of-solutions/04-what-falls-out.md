@@ -121,7 +121,7 @@ Computed, not measured. Left: the chalk that falls for each split of 75 mL. Righ
 
 ## What the rules leave out {#sec:sol-rules-leave-out}
 
-Put one grain of Epsom salt into a bath and one grain of washing soda after it. Rule 4 says that magnesium carbonate does not dissolve. No cloud comes. In so thin a solution the ions are below even that small limit, and all of it stays in the water. The rules are for solutions of about \qty{0.1}{mol/L}, and for anything much thinner you must compute.
+Think of one grain of Epsom salt in a bath, and one grain of washing soda after it. Rule 4 says that magnesium carbonate does not dissolve. No cloud comes. In so thin a solution the ions are below even that small limit, and all of it stays in the water. The rules are for solutions of about \qty{0.1}{mol/L}, and for anything much thinner you must compute.
 
 They also say nothing about time, or about what the solid is like. The cloud in our glass is a case. Researchers mixed concentrated solutions of the same two salts and looked at the solid through an electron microscope. At once there were grains of about 100 nm. After 20 to 40 minutes needles had grown in their place, about 0.01 mm long, and the crystal had three molecules of water for each magnesium ion: $\ce{MgCO3.3H2O}$ [@yahyazadeh2025]. So $\ce{MgCO3(s)}$ in our equation is short for something wetter. The count of the ions is right, and the formula of the solid is not complete.
 

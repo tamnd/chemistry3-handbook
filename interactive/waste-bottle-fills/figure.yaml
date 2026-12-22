@@ -1,0 +1,55 @@
+# F2, chapter 13. The waste bottle of a class that rinses with acetone each day: on how many days does it stay under the line at four fifths?
+# The still picture is figs/F2/f2-13-waste-bottle-fills.py.
+inputs:
+  - key: students
+    label: {en: "Students in the class", vi: "Số sinh viên trong lớp"}
+    min: 5
+    max: 60
+    step: 1
+    start: 24
+  - key: each
+    label: {en: "Acetone for each student (mL)", vi: "Axeton cho mỗi sinh viên (mL)"}
+    min: 5
+    max: 50
+    step: 5
+    start: 20
+  - key: bottle
+    label: {en: "Size of the bottle (L)", vi: "Cỡ chai (L)"}
+    min: 1
+    max: 5
+    step: 0.5
+    start: 5
+readout:
+  - key: day
+    label: {en: "Waste in one day (L)", vi: "Chất thải trong một ngày (L)"}
+    digits: 2
+  - key: line
+    label: {en: "The line stands at (L)", vi: "Vạch ở mức (L)"}
+    digits: 1
+  - key: days
+    label: {en: "Days that fit", vi: "Số ngày dùng được"}
+    digits: 0
+say:
+  none:
+    en: "Not even one day fits under the line. This class needs a larger bottle, or a smaller rinse."
+    vi: "Chưa đủ chỗ cho một ngày. Lớp này cần chai lớn hơn, hoặc tráng với ít axeton hơn."
+  week:
+    en: "The bottle is full before the week is over. Who fetches it, and on which day?"
+    vi: "Chai đầy trước khi hết tuần. Ai sẽ đến lấy, và vào ngày nào?"
+  fair:
+    en: "The bottle lasts for one week or more. Halve the rinse and look at the days."
+    vi: "Chai dùng được một tuần hoặc hơn. Hãy giảm một nửa lượng axeton rồi xem số ngày."
+  long:
+    en: "Three weeks of lessons or more. Small rinses do this, and nobody had to sort anything."
+    vi: "Ba tuần học hoặc hơn. Đó là nhờ tráng với ít axeton, và không ai phải phân loại thêm gì."
+# By hand: 24 x 20 mL = 0.48 L and 4 L/0.48 L = 8.3; with 10 mL 0.24 L and 16.7; 60 x 50 mL = 3 L does not fit under 0.8 L;
+# 40 x 25 mL = 1 L fits exactly four times under 4 L.
+checks:
+  - in: {students: 24, each: 20, bottle: 5}
+    out: {day: 0.48, line: 4, days: 8, say: fair}
+  - in: {students: 24, each: 10, bottle: 5}
+    out: {day: 0.24, line: 4, days: 16, say: long}
+  - in: {students: 60, each: 50, bottle: 1}
+    out: {day: 3, line: 0.8, days: 0, say: none}
+  - in: {students: 40, each: 25, bottle: 5}
+    out: {day: 1, line: 4, days: 4, say: week}

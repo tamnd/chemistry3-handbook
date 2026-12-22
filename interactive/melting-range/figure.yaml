@@ -1,0 +1,49 @@
+# F2, chapter 10. Benzoic acid (395.52 K, 18.0 kJ/mol) with 0, 2 and 10 % of strangers. The simplest law of Section 10.2: the strangers stay in the melt.
+# Below 86.468 °C, where the melt of benzoic acid and cinnamic acid freezes, nothing is liquid. The still picture is figs/F2/f2-10-melting-range.py.
+inputs:
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 80
+    max: 125
+    step: 0.1
+    start: 118
+readout:
+  - key: a
+    label: {en: "Solid left, no strangers", vi: "Còn rắn, không có chất lạ"}
+    unit: "%"
+    digits: 0
+  - key: b
+    label: {en: "Solid left, 2 % of strangers", vi: "Còn rắn, 2 % chất lạ"}
+    unit: "%"
+    digits: 0
+  - key: c
+    label: {en: "Solid left, 10 % of strangers", vi: "Còn rắn, 10 % chất lạ"}
+    unit: "%"
+    digits: 0
+say:
+  dry:
+    en: "All three are dry. Nobody can tell them apart."
+    vi: "Cả ba đều khô. Chưa ai phân biệt được chúng."
+  third:
+    en: "The third tube is wet. The second one has a little melt between its crystals, too little to see."
+    vi: "Ống thứ ba đã ướt. Ống thứ hai có một ít chất lỏng giữa các tinh thể, quá ít để nhìn thấy."
+  second:
+    en: "The third tube is clear, and now the second one is wet."
+    vi: "Ống thứ ba đã trong, và bây giờ ống thứ hai mới ướt."
+  first:
+    en: "Two tubes are clear. The pure solid is as dry as at the start."
+    vi: "Hai ống đã trong. Chất rắn tinh khiết vẫn khô như lúc đầu."
+  clear:
+    en: "The pure solid has melted within one step of the slider."
+    vi: "Chất rắn tinh khiết đã nóng chảy hết chỉ trong một nấc của thanh trượt."
+checks:
+  - in: {t: 80}
+    out: {a: 100, b: 100, c: 100, say: dry}
+  - in: {t: 100}
+    out: {a: 100, b: 92.8503544, c: 64.2517717, say: third}
+  - in: {t: 118}
+    out: {a: 100, b: 66.2842161, c: 0, say: second}
+  - in: {t: 122}
+    out: {a: 100, b: 0, c: 0, say: first}
+  - in: {t: 123}
+    out: {a: 0, b: 0, c: 0, say: clear}

@@ -11,3 +11,19 @@ title: Solutions
 4. Right: at a *given* place a ¹³C is rare, about 1 in 94. Wrong: the molecule has 100 such places. The share of the molecules with none is $0.9894^{100} = 0.34$, and about two of three molecules have at least one.
 5. Six ways of filling the four places give this mass, and no other mass has so many.
 :::
+
+::: answer chk:mean-and-spread
+1. $400 \times 0.4935 = 197$. The spread is $\sqrt{400 \times 0.4935 \times 0.5065} = 10.0$. Do not take $\sqrt{197} = 14$ here, because $p$ is not small.
+2. The number is $900 \pm 30$, so you know it to 3.3 %. For 1 % the root must be a hundredth of the count, and this needs 10,000 drops. At the same rate it takes 11 minutes.
+3. "You did not throw these." The spread of 100 coins is 5, and his numbers stray by less than 1. The chance that ten throws all fall between 49 and 51 is about one in two million. Data can be too good.
+4. The root of 31 is 5.6, so 42 is two spreads above the mean. By @eq:cha-poisson a minute with 42 or more comes once in 29 minutes. On a long tape it would be strange if it never came.
+5. $4.4\times10^{-15} \times 10^{-7} \times \const[4]{N_A} = 265$ ions, and $\sigma = 16$. The share is 6 %, against 19 % in the small cell.
+:::
+
+::: answer chk:big-numbers
+1. $\sigma = \sqrt{10^6}/2 = 500$ heads. That is 0.05 % of the million throws.
+2. $1/\sqrt{\bar k} = 10^{-4}$ needs $\bar k = 10^8$, a hundred million ions.
+3. The volume is $100/(2.43\times10^{25}\ \mathrm{m^{-3}}) = 4.1\times10^{-24}\ \mathrm{m^3}$, and the edge is its cube root, 16 nm. The pressure strays by $1/\sqrt{100} = 10\,\%$.
+4. The new throws bring 500, so 1,020 of 2,000, or 51 %. He knows that the share goes to one half, and he thinks that the number must do so too.
+5. $50\ln 50 - 50 = 145.60$. The error is 2.88, a little less than the 3.22 at 100. As a share it is 1.9 %, twice as large as the 0.9 % at 100.
+:::

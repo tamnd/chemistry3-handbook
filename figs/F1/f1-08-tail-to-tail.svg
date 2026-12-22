@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.56pt" height="129.84pt" viewBox="0 0 305.56 129.84">
 <!-- figure f1-08-tail-to-tail from figs/F1/f1-08-tail-to-tail.py, function tail_to_tail; fig:vec-tail-to-tail -->
-<metadata id="m3-figure">{"name": "f1-08-tail-to-tail", "source": "figs/F1/f1-08-tail-to-tail.py", "function": "tail_to_tail", "labels": ["fig:vec-tail-to-tail"], "sha256": "3f07f25fe294e3d83ab85e4cea1a9b1a0922837795487ebcac9a4d893c5d5002", "kind": "drawing", "alt": "Water twice. Left: both arrows start at the oxygen, and the angle between them is 104.48 degrees. Right: one arrow comes from a hydrogen into the oxygen and goes on as a dashed line, and the other arrow leaves the oxygen. The angle between the dashed line and the second arrow is 75.52 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-tail-to-tail", "source": "figs/F1/f1-08-tail-to-tail.py", "function": "tail_to_tail", "labels": ["fig:vec-tail-to-tail"], "sha256": "632686436bd89d9ebd956bbdff929084af0b84b5869ea18faccb4bd371ff0449", "kind": "drawing", "alt": "Water twice. Left: both arrows start at the oxygen, and the angle between them is 104.48 degrees. Right: one arrow comes from a hydrogen into the oxygen and goes on as a dashed line, and the other arrow leaves the oxygen. The angle between the dashed line and the second arrow is 75.52 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

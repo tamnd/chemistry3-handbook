@@ -2,7 +2,11 @@
 title: Summary
 ---
 
-The soup was cold and burnt in the same pot, because the heat came in faster than anything carried it on. Every rule of this chapter is an answer to that.
+The soup was cold and burnt in the same pot, because the heat came in faster than anything carried it on. Every rule of this chapter is an answer to that. @fig:bat-summary-map has the questions in the order in which a chemist asks them.
+
+::: figure fig:bat-summary-map {fig=f2-06-summary-choose-heat width=1}
+Five questions before the plate goes on.
+:::
 
 - *Where the heat comes from.* A flask is colder than the thing that heats it, and the difference is the price for the speed. The number on the dial belongs to the plate.
 - *Bath.* It touches the flask from below and from the sides, and no point of the glass can get hotter than the bath. Choose it by asking how warm, and then how it goes wrong.

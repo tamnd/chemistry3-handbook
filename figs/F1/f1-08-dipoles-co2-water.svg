@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.61pt" height="152.52pt" viewBox="0 0 356.61 152.52">
 <!-- figure f1-08-dipoles-co2-water from figs/F1/f1-08-dipoles-co2-water.py, function dipoles; fig:vec-dipoles -->
-<metadata id="m3-figure">{"name": "f1-08-dipoles-co2-water", "source": "figs/F1/f1-08-dipoles-co2-water.py", "function": "dipoles", "labels": ["fig:vec-dipoles"], "sha256": "df3548b9a0db7752091a9c4bb2725723886b7c99b471254ff799c46292bf4095", "kind": "drawing", "alt": "Left: carbon dioxide, with an arrow from each oxygen to the carbon. Below, the two arrows lead to the right and back to the start, and the sum is zero. Right: water, with an arrow from the oxygen to each hydrogen. Below, the two arrows lead down to the left and down to the right, and the sum points straight down, 1.85 debye."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-dipoles-co2-water", "source": "figs/F1/f1-08-dipoles-co2-water.py", "function": "dipoles", "labels": ["fig:vec-dipoles"], "sha256": "e92d4fd336219133396c40f240dab619af53b6e9392aa3e18815c716df0fb335", "kind": "drawing", "alt": "Left: carbon dioxide, with an arrow from each oxygen to the carbon. Below, the two arrows lead to the right and back to the start, and the sum is zero. Right: water, with an arrow from the oxygen to each hydrogen. Below, the two arrows lead down to the left and down to the right, and the sum points straight down, 1.85 debye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

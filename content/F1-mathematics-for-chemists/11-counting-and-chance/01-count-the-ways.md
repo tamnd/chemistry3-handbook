@@ -108,7 +108,7 @@ $N$ places are filled independently of each other, and each has the property tha
 
 Read @eq:cha-ways aloud as "N choose k". Two cases look strange at first. To choose none of ten places there is one way: leave them all free. The formula gives $10!/(0!\,10!)$, and it is right if we set $0! = 1$. To choose all ten there is also one way.
 
-The word "independently" carries the weight. It says that the atoms do not talk to each other. For isotopes this is true to many digits. For the seats in a train it is false, because people sit down where nobody sits yet.
+The word "independently" carries the weight. It says that the atoms do not talk to each other. For isotopes this is almost exactly true. For the seats in a train it is false, because people sit down where nobody sits yet.
 
 ## Twenty carbon atoms {#sec:cha-carbon}
 

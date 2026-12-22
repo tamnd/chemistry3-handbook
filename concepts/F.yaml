@@ -499,6 +499,14 @@
     vi: khối lượng không đổi
   home: F2/07-solids-from-liquids/05-dry-is-a-number
   prerequisites: []
+- id: melting-range
+  term:
+    en: melting range
+    vi: khoảng nóng chảy
+  forms:
+    en: [melting ranges]
+  home: F2/10-is-it-pure/01-a-solid-melts-at-once
+  prerequisites: []
 - id: laboratory-notebook
   term:
     en: laboratory notebook
@@ -512,6 +520,13 @@
   forms:
     en: []
   home: F2/12-the-notebook/02-write-it-when-it-happens
+  prerequisites: [laboratory-notebook]
+- id: standard-operating-procedure
+  term:
+    en: standard operating procedure
+  forms:
+    en: [standard operating procedures, SOP]
+  home: F2/12-the-notebook/03-from-a-page-to-a-claim
   prerequisites: [laboratory-notebook]
 - id: distillation
   term:
@@ -694,7 +709,7 @@
     vi: bảng thành phần độ không đảm bảo đo
   forms:
     en: [uncertainty budgets]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/04-the-largest-line-rules
   prerequisites: []
 - id: type-a-evaluation
   term:
@@ -702,7 +717,7 @@
     vi: đánh giá loại A của độ không đảm bảo đo
   forms:
     en: [type A evaluations]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/02-two-ways-to-know
   prerequisites: [standard-uncertainty, standard-deviation-of-the-mean]
 - id: type-b-evaluation
   term:
@@ -710,7 +725,7 @@
     vi: đánh giá loại B của độ không đảm bảo đo
   forms:
     en: [type B evaluations]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/02-two-ways-to-know
   prerequisites: [standard-uncertainty]
 - id: propagation-of-uncertainty
   term:
@@ -728,14 +743,14 @@
     vi: hệ số phủ
   forms:
     en: [coverage factors]
-  home: F3/07-reporting
+  home: F3/07-reporting/02-four-meanings-of-plus-minus
   prerequisites: [standard-uncertainty]
 - id: confidence-interval
   term:
     en: confidence interval
   forms:
     en: [confidence intervals]
-  home: F3/07-reporting
+  home: F3/07-reporting/03-how-sure-with-few-readings
   prerequisites: [coverage-factor]
 - id: significant-digits
   term:
@@ -743,7 +758,7 @@
     vi: chữ số có nghĩa
   forms:
     en: [significant digit]
-  home: F3/07-reporting
+  home: F3/07-reporting/01-digits-follow-the-doubt
   prerequisites: []
 - id: t-test
   term:
@@ -792,7 +807,7 @@
     vi: giá trị bất thường
   forms:
     en: [outliers]
-  home: F3/10-outliers
+  home: F3/10-outliers/01-look-for-the-cause
   prerequisites: [standard-deviation]
 - id: median
   term:
@@ -800,14 +815,14 @@
     vi: trung vị
   forms:
     en: [medians]
-  home: F3/10-outliers
+  home: F3/10-outliers/02-the-value-in-the-middle
   prerequisites: []
 - id: median-absolute-deviation
   term:
     en: median absolute deviation
   forms:
     en: [median absolute deviations]
-  home: F3/10-outliers
+  home: F3/10-outliers/02-the-value-in-the-middle
   prerequisites: [median]
 - id: reproducibility
   term:
@@ -1121,6 +1136,13 @@
     en: [inert atmospheres]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
   prerequisites: [hazard]
+- id: cold-trap
+  term:
+    en: cold trap
+  forms:
+    en: [cold traps]
+  home: F2/11-keeping-air-out/02-a-line-with-two-taps
+  prerequisites: [inert-atmosphere]
 - id: hazardous-waste
   term:
     en: hazardous waste
@@ -1128,3 +1150,15 @@
     en: [hazardous wastes]
   home: F2/13-waste-and-storage/01-plan-the-waste-first
   prerequisites: [hazard]
+- id: incompatible-substances
+  term:
+    en: incompatible substances
+  forms:
+    en: [incompatible, incompatible liquids]
+  home: F2/13-waste-and-storage/03-the-right-bottle
+  prerequisites: [hazard]
+- id: secondary-containment
+  term:
+    en: secondary containment
+  home: F2/13-waste-and-storage/03-the-right-bottle
+  prerequisites: [hazardous-waste]

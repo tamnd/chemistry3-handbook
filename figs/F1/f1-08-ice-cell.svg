@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.15pt" height="201.58pt" viewBox="0 0 170.15 201.58">
 <!-- figure f1-08-ice-cell from figs/F1/f1-08-ice-cell.py, function ice_cell; fig:vec-ice-cell -->
-<metadata id="m3-figure">{"name": "f1-08-ice-cell", "source": "figs/F1/f1-08-ice-cell.py", "function": "ice_cell", "labels": ["fig:vec-ice-cell"], "sha256": "1bc988b513772f8fa4c64e692e8ba3e17d9900b56261a6db922d4caffdc28747", "kind": "molecule-3d", "alt": "A box with two edges that meet at 120 degrees and an upright third edge. An oxygen atom near the floor of the box is joined to four others: three a little lower and around it, one straight above it. Two of the lower ones are marked as the first and the second neighbour of the question. All four lines look about equally long."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-ice-cell", "source": "figs/F1/f1-08-ice-cell.py", "function": "ice_cell", "labels": ["fig:vec-ice-cell"], "sha256": "b387b602e2c724fc1b6a357181aaed55bbb57fcfab3a3863b1aacc3c74c4c270", "kind": "molecule-3d", "alt": "A box with two edges that meet at 120 degrees and an upright third edge. An oxygen atom near the floor of the box is joined to four others: three a little lower and around it, one straight above it. Two of the lower ones are marked as the first and the second neighbour of the question. All four lines look about equally long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

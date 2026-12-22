@@ -8,7 +8,7 @@ title: A table that tests itself
 
 The Mississippi of this chapter comes from a table in an old report [@hem1985, Table 3]. The table has four waters: one sample from the Amazon, the Mississippi, and two estimates of the mean river of the world, from 1963 and from 1979. Each ion stands there twice, once in mg/L and once in meq/L. Why would anybody print the same thing twice?
 
-One reason is comfort. But a table with everything in two units has a second use that its author may not have planned. One factor leads from the one number to the other, and you know the factor. So each row can be tested, more than a half century later, by a person who has never seen the water. Is there a wrong number in the table?
+One reason is comfort. But a table with everything in two units has a second use that its author may not have planned. One factor leads from the one number to the other, and you know the factor. So each row can be tested, decades later, by a person who has never seen the water. Is there a wrong number in the table?
 
 Write down what you expect before you open the file: of the 32 pairs, ______ will not fit.
 
@@ -18,10 +18,10 @@ Write down what you expect before you open the file: of the 32 pairs, ______ wil
 
 **Part one, the test.**
 
-1. **The factor.** Beside each ion write its molar mass: Ca 40.08, Mg 24.31, Na 22.99, K 39.10, $\ce{HCO3-}$ 61.02, $\ce{SO4^2-}$ 96.06, Cl 35.45, F 19.00, $\ce{NO3-}$ 62.00 g/mol. Write down with units how you get from mg/L to meq/L.
+1. **The factor.** Beside each ion write its molar mass: Ca 40.08, Mg 24.305, Na 22.99, K 39.10, $\ce{HCO3-}$ 61.02, $\ce{SO4^2-}$ 96.06, Cl 35.45, F 19.00, $\ce{NO3-}$ 62.00 g/mol. Write down with units how you get from mg/L to meq/L.
 2. **Compute.** Make a new column with your own meq/L from the mg/L.
 3. **Compare.** Make one more column: printed meq/L minus your meq/L, times 1000. This is the difference in units of the last printed digit.
-4. **Decide.** How large may this difference be if the author did nothing but round? Mark each row where it is larger.
+4. **Decide.** Suppose that the author began with the printed mg/L, as you did, and rounded only the result. How large may the difference be then? Mark each row where it is larger.
 
 **Part two, the suspects.**
 
@@ -39,15 +39,15 @@ Write down what you expect before you open the file: of the 32 pairs, ______ wil
 
 Do your own work first.
 
-**The test.** A difference of 0.5 in the last digit is the most that rounding can do. Of the 32 pairs, 30 stay inside it, and @fig:usi-table-test shows all of them. Two do not, and both belong to the mean river of 1963. The nitrate is too high by 0.9 of the last digit, and the sulfate by 10.
+**The test.** A difference of 0.5 in the last digit is the most that one rounding of the result can do. Of the 32 pairs, 30 stay inside it, and @fig:usi-table-test shows all of them. Two do not, and both belong to the mean river of 1963. The nitrate is too high by 0.9 of the last digit, and the sulfate by 10.
 
 ::: figure fig:usi-table-test {fig=f3-02-table-test width=1}
-Printed meq/L minus the meq/L that follow from the printed mg/L, in units of the last printed digit. Each dot is one ion in one water. The band is what rounding allows. Data: `data/P2/rivers-hem-1985`, from [@hem1985, Table 3].
+Printed meq/L minus the meq/L that follow from the printed mg/L, in units of the last printed digit. Each dot is one ion in one water. The band is what one rounding of the result allows. Data: `data/P2/rivers-hem-1985`, from [@hem1985, Table 3].
 :::
 
 **Backwards.** The printed 0.239 meq/L of sulfate are 11.5 mg/L, and the table has 11. The printed 0.017 meq/L of nitrate are 1.05 mg/L, and the table has 1.
 
-**The witness.** With the printed numbers the river of 1963 has 1.419 meq/L of plus and 1.427 meq/L of minus. With ours the minus side is 1.416. Both balances are good to one percent, and no water analysis of that time was better. The witness saw nothing.
+**The witness.** With the printed numbers the river of 1963 has 1.419 meq/L of plus and 1.427 meq/L of minus. With ours the minus side is 1.416. Both balances are good to one percent. Hem allows 1 or 2 percent for careful work, and more for a water as thin as this one [@hem1985, page 164]. The witness saw nothing.
 
 **The story.** Suppose that the author had 11.48 mg/L of sulfate and 1.05 mg/L of nitrate, or numbers near them. Suppose that he changed them into meq/L first and shortened them to 11 and 1 only afterwards, for the table. Then both marks are explained at once, and no number is wrong. The other rows of this river fit too. Is this what happened? We do not know. The report names its source for these numbers, a work by Livingstone of 1963, and we have not read it. If you find it in a library, look up the sulfate.
 

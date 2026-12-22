@@ -1,6 +1,6 @@
 title: Rate Equations
 budget: 56
 concepts: [differential-equation]
-figures: [f1-07-generator, f1-07-predict-frame, f1-07-number-or-function, f1-07-follow-the-field, f1-07-slope-field, f1-07-resting-line, f1-07-put-it-back]
-data: []
-sources: [lnhb, arsac2010, dailymed2026b]
+figures: [f1-07-generator, f1-07-predict-frame, f1-07-number-or-function, f1-07-follow-the-field, f1-07-slope-field, f1-07-resting-line, f1-07-put-it-back, f1-07-separation, f1-07-one-curve, f1-07-first-three-views, f1-07-wilhelmy-exponential, f1-07-first-and-second, f1-07-second-line, f1-07-there-and-back, f1-07-return-curve, f1-07-tank, f1-07-tank-bars]
+data: [wilhelmy-1850]
+sources: [lnhb, arsac2010, dailymed2026b, wilhelmy1850, leicester1952]

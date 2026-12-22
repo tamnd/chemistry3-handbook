@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 2: the solution on the number of formulas gives the largest rest above an even mass as 0.29.

@@ -93,7 +93,7 @@ Does it matter? If you need the ozone to 5 percent, it does not. The statistics 
 Three questions to two slopes. The axis counts how many uncertainties the slope lies from the asked value. The grey zone goes to 2. Data: [@nistnorris] for ozone, and @ex:fas-order-iodine for iodide.
 :::
 
-With few points there is one more thing to mind. Volume P2 found the order of a reaction in iodide from five glasses, as the slope 2.30 with $u_B = 0.17$. The authors of the measurement write 2. The distance is $0.30/0.17 = 1.8$ uncertainties. For a bell, a distance of 1.8 or more has a chance of 8 percent. But the 0.17 was itself found from five residuals, and with only three degrees of freedom it can easily be too small. Student's table takes care of that. You will use it for means in Chapter 6, and it works for slopes too, with $N - 2$ in place of $N - 1$. A range that holds the true slope in 95 of 100 cases is
+With few points there is one more thing to mind. Volume P2 found the order of a reaction in iodide from five glasses, as the slope 2.30 with $u_B = 0.17$. The authors of the measurement write 2. The distance is $0.30/0.17 = 1.8$ uncertainties. For a bell, a distance of 1.8 or more has a chance of 8 percent. But the 0.17 was itself found from five residuals, and with only three degrees of freedom it can easily be too small. Student's table takes care of that. You will use it for means in Chapter 7, and it works for slopes too, with $N - 2$ in place of $N - 1$. A range that holds the true slope in 95 of 100 cases is
 $$ B \pm t_{95}\,u_B, $$ {#eq:fit-interval}
 and $t_{95}$ depends on the degrees of freedom:
 

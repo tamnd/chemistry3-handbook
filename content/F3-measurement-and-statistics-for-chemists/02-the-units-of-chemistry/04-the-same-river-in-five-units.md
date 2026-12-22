@@ -78,7 +78,7 @@ Why would anybody leave out the oxygen? Because nitrogen changes its partners. I
 The last unit of the table is meq/L, and hospitals and water laboratories use it. A [milliequivalent]{.idx} of an ion is a millimole of its *charge*. One nitrate ion has one charge, so the number was the same as in mmol/L. For a calcium ion with its two charges it is twice as large:
 $$ \frac{\qty{38}{mg}}{\qty{1}{L}}\times\frac{\qty{1}{mmol}}{\qty{40.08}{mg}}\times\frac{\text{2 meq}}{\text{1 mmol of }\ce{Ca^2+}} = 1.90\ \text{meq/L}. $$
 
-Look at @fig:usi-mass-to-charge. Three equal masses are three different numbers of ions, and the charge puts them into a third order.
+Look at @fig:usi-mass-to-charge. Three equal masses are three different numbers of ions, and the charge changes their order: sodium leads by count, and calcium by charge.
 
 ::: figure fig:usi-mass-to-charge {fig=f3-02-mass-to-charge width=1}
 Forty milligrams of three ions. Each disc is a tenth of a millimole. Sodium has the most ions, and calcium has the most charge.

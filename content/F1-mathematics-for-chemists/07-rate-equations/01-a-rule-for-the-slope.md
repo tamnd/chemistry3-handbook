@@ -51,7 +51,7 @@ At eight o'clock $N = 100$, and the slope is $-0.1154 \times 100 = -11.54$ per h
 
 *One step.* Keep this slope for all 6 hours. You lose $6 \times 11.54 = 69.2$, and 30.8 are left. That is too few. The bottle lost less and less in this time, and we did not look.
 
-*Two steps.* After 3 hours you have lost 34.6, and 65.4 are left. Look again: the slope is now $-0.1154 \times 65.4 = -7.55$ per hour. In the next 3 hours you lose 22.6, and 42.7 are left.
+*Two steps.* After 3 hours you have lost 34.6, and 65.4 are left. Look again: the slope is now $-0.1154 \times 65.4 = -7.55$ per hour. In the next 3 hours you lose 22.6, and 42.7 are left. (With the rounded numbers you get 42.8. The table below keeps all digits until the end.)
 
 *More steps.* The rest is patience, or a computer:
 

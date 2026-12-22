@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.5pt" height="125.19pt" viewBox="0 0 370.5 125.19">
 <!-- figure f1-08-same-arrow from figs/F1/f1-08-same-arrow.py, function same_arrow; fig:vec-same-arrow -->
-<metadata id="m3-figure">{"name": "f1-08-same-arrow", "source": "figs/F1/f1-08-same-arrow.py", "function": "same_arrow", "labels": ["fig:vec-same-arrow"], "sha256": "096ddb43b1ce46fec89d466f3142e52297cce3a9b872cca5c136ddfc9bb0a087", "kind": "drawing", "alt": "A molecule of water twice. The second one is shifted one angstrom to the right and half an angstrom up. Its oxygen is at 1.00 and 0.62 instead of 0 and 0.12. In both, the arrow from O to the first H is minus 0.757 and minus 0.587."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-same-arrow", "source": "figs/F1/f1-08-same-arrow.py", "function": "same_arrow", "labels": ["fig:vec-same-arrow"], "sha256": "21a42251c5d842c7d86adc4509d321064ccdca5281fb6a0ca01e73e491ad7a81", "kind": "drawing", "alt": "A molecule of water twice. The second one is shifted one angstrom to the right and half an angstrom up. Its oxygen is at 1.00 and 0.62 instead of 0 and 0.12. In both, the arrow from O to the first H is minus 0.757 and minus 0.587."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

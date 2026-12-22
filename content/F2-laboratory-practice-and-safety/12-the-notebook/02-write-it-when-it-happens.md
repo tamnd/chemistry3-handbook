@@ -20,7 +20,7 @@ So the book lies where the work is, open, with a pen on it. If a wet hand makes 
 
 ## What the display said {#sec:nbk-raw}
 
-The towel says 12.6, and the evening page says "Salt: 12.6 g". Is anything wrong with that? It has a number and even a unit.
+Say that the towel stays dry. It says 12.6, and the evening page says "Salt: 12.6 g". Is anything wrong with that? It has a number and even a unit.
 
 It is not what the display said. The display knew nothing about salt. It said that whatever stood on the plate was 12.6 g, and on the plate stood salt *and a dish*. The writer did a small piece of thinking on the way to the page, and it was wrong.
 
@@ -158,7 +158,7 @@ All of this may sound like good manners. Think back to @sec:rsk-january-2010, wh
 On the left is what the report of 2011 says about the notebooks. The two other columns are ours. They say what an ordinary line could have done.
 :::
 
-Could a date and a mass have saved a hand? Nobody can say so. But imagine the pages with both on every line, 50 mg, then 300 mg, and somebody who reads them on Friday. That person has a question to ask on Friday, and not after the accident. A notebook does not stop anything. It lets another person see in time.
+Could a date and a mass have prevented this accident? Nobody can say so. But imagine the pages with both on every line, 50 mg, then 300 mg, and somebody who reads them on Friday. That person has a question to ask on Friday, and not after the accident. A notebook does not stop anything. It lets another person see in time.
 
 ::: check chk:nbk-write-it-now
 1. The display shows 7.30 g, and the page says "7.3 g". What did the writer throw away?

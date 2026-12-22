@@ -65,6 +65,8 @@ $+0.6$ mmol/L per hour in the first hour, $-0.15$ from 1 to 5 hours, and $0$ aft
 
 ::: solution exr:slo-sketch
 The three pieces are straight, so each has one slope. The first is $0.6/1$, the second is $-0.6/4 = -0.15$, and the last is level. The sketch of the slope has three level pieces and no others. The top of the curve is a corner, so the slope does not go *through* zero there. It leaps over it. @thm:slo-flat does not help here, because it asks for a derivative at the top.
+
+In the beaker the blue gets deeper for one hour, and quickly. Then it turns paler for four hours, a quarter as fast. After five hours the liquid has no colour, and nothing changes any more. The eye sees the height, how blue it is. The slope is what you notice when you look away and back again.
 :::
 
 ::: answer exr:slo-which-tangent
@@ -135,6 +137,8 @@ A and 3, B and 1, C and 2.
 
 ::: solution exr:slo-match
 A rises, has a top and falls, so its slope goes from plus through zero to minus. Only 3 does this, and it crosses zero below the top of A. B never falls, so its slope is never negative. It is steepest in the middle, where 1 has its hump. C falls all the time, fast at first, so its slope is negative all the time and goes toward zero. This is 2.
+
+In a drop of A the particles become more, for a moment their number stays, and then they become fewer. In B they become more all the time, and fastest in the middle. In C they become fewer all the time, and fastest at the start, when most of them are there.
 :::
 
 ::: answer exr:slo-three-absorbances
