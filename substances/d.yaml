@@ -46,11 +46,11 @@
   cas: 16972-61-5
   molar_mass: computed
   state: aqueous
-  ghs: {clp: none, looked: 2026-12-23}
+  ghs: {clp: none, looked: 2026-12-22}
   kit: none
   home: P2
   sources: [pubchem:3082113, chebi:33049, wikidata:Q19832299]
-  note: "Annex VI has entries for silver and for silver nitrate, but none for this ion."
+  note: "Annex VI has entries for silver and for silver nitrate, but none for this ion. That does not mean that the ion is harmless: its solution can turn dangerous when it is kept, see Section 10.6 of P2."
 - id: diamond
   names:
     en: diamond
