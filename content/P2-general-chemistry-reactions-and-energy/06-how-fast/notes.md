@@ -28,4 +28,4 @@ For a second voice, take *Chemical Principles* by Atkins, Jones and Laverman [@a
 2. No experiment can show that a mechanism is true. Should a book then teach mechanisms as facts?
 3. A pharmacy prints a date on a bottle. What would you have to measure to choose this date, and how sure would you want to be?
 
-And one thing to show: mix the clock for somebody who has not read this chapter. Take the amounts and the safety box of @lab:fas-clock, with an adult at the table. You both wear safety glasses, and you wear gloves too. First tell the other person that nobody drinks from these glasses. Say the time of the switch before you pour, and throw the mixture away as the box says.
+And one thing to show: mix the clock for somebody who has not read this chapter. Take the amounts and the safety box of @lab:fas-clock, with an adult at the table. Everybody at the table wears safety glasses and gloves, the adult and your guest too, so have one pair of each for each person. First tell the other person that nobody drinks from these glasses. Say the time of the switch before you pour, and throw the mixture away as the box says.

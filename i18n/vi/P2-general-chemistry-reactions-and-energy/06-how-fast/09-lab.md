@@ -30,7 +30,7 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 - **Đổ bỏ:** dồn chất lỏng của tất cả các cốc vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** gọi ngay, và không gây nôn [@kasilo1991].
-- **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn.** Ghi số vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
 
