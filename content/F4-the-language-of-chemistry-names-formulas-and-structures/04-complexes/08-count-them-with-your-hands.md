@@ -24,7 +24,7 @@ You do this with an adult at the table. If you are an adult, one more person mak
 - **Nothing here is for eating.** The clay is not food, also when it looks like sweets, and no toothpick of this lab goes into a mouth. If somebody at the table has an allergy, read the label of the clay first. Wash your hands at the end.
 - **No heat.** The models do not go into an oven, and no flame is near them, because the toothpicks burn.
 - **Take the models apart on the same day.** Count the toothpicks: all 40 must be there. Do not leave a model on a chair, on the floor or in a bed.
-- **Throw away:** the toothpicks go into the waste bin, wrapped in paper, so that nobody gets stung. Look for bits of wood in the clay, and keep the clay for the next lab.
+- **Throw away:** the toothpicks go into the waste bin, wrapped in paper, so that nobody gets pricked. Look for bits of wood in the clay, and keep the clay for the next lab.
 - **If something goes wrong:** wash a small prick with water and cover it. If a piece of wood does not come out of the skin, or if something hits an eye, do not rub, and get medical help. If somebody cannot breathe, call for help at once. Write the emergency number of your country here before you start: ______
 
 :::
