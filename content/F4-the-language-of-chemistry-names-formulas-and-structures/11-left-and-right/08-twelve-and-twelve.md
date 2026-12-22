@@ -40,8 +40,8 @@ Left: the template from above, with the slips as chance has laid them. Right: th
 
 **The first model and its image.**
 
-5. Push three arms into one grey ball, from the sides and a little from below, as far as its middle. Set it down so that the three coloured balls stand on the corners of the triangle. The grey ball now hangs over the middle of the triangle, about 2 cm above the paper. Bend the clay until it does.
-6. Push the fourth arm straight down into the top. Now measure from the middle of each coloured ball to the middle of each other one. All six distances should be close to 9.8 cm.
+5. Push three arms into one grey ball, from the sides and a little from below, until each point is about half a centimetre from the middle. The points must not touch each other. Set it down so that the three coloured balls stand on the corners of the triangle. The grey ball now hangs over the middle of the triangle, about 2 cm above the paper. Bend the clay until it does.
+6. Push the fourth arm straight down into the top, and stop at the same distance from the middle. Now measure from the middle of each coloured ball to the middle of each other one. All six distances should be close to 9.8 cm.
 7. Set the model down before the mirror. Build with the other four arms and the second grey ball what you see in the mirror, and not a copy of the model.
 8. Try to lay the two models side by side so that all four colours point the same way. How many balls can you make agree at the same time?
 9. Exchange any two arms of the second model. Try again.
