@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f4-11-six-centres from figs/F4/f4-11-six-centres.py, function six_centres; fig:han-six -->
-<metadata id="m3-figure">{"name": "f4-11-six-centres", "source": "figs/F4/f4-11-six-centres.py", "function": "six_centres", "labels": ["fig:han-six"], "sha256": "578e10fd5e643c31414e029397ce8cc2c7996fba357a47827dd562da2738b2c3", "kind": "structure", "alt": "Six wedge drawings with the names A to F. A has Br, Cl, F and H. B has COOH, CH3, OH and H. C has CH2CH3, CH3, OH and H. D has H, CHO, OH and CH2OH. E has NH2, CH2Cl, CH3 and H. F has Br, CH(CH3)2, CH2CH3 and CH3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-six-centres", "source": "figs/F4/f4-11-six-centres.py", "function": "six_centres", "labels": ["fig:han-six"], "sha256": "596fc0e411ffb158c9e794c1952ef8254bbc53b636718a3a041ffff09ee8f0b1", "kind": "structure", "alt": "Six wedge drawings with the names A to F. A has Br, Cl, F and H. B has COOH, CH3, OH and H. C has CH2CH3, CH3, OH and H. D has H, CHO, OH and CH2OH. E has NH2, CH2Cl, CH3 and H. F has Br, CH(CH3)2, CH2CH3 and CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

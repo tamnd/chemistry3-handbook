@@ -119,7 +119,7 @@ These are the causes that we expect, because nobody has sent us a result yet.
 
 - **One residual is far below the others.** A bubble can only take water away, never add some. @fig:fit-lab-bubble shows what it does. If you wrote "bubble" into the row, do this fill again, and report both.
 - **The residuals climb or fall in the order of the work.** The scale drifts. Wait longer, and set it to zero right before each push.
-- **The residuals form a bow.** You may have held your eye at one height for all marks. Then it looks down on some of them and up at others.
+- **The residuals form a bow.** The barrel may not be equally wide from end to end, so the same step of the marks holds more at one end than at the other. An eye that you keep at one height for all marks makes no bow. It looks down on some marks and up at others, but this error changes evenly from mark to mark, so it hides in the slope. Move your eye with the mark.
 - **The masses at 1 and 2 mL jump.** The step of your scale is 0.1 g. The line helps you here, since it takes a mean over all ten. Give the constant one digit only.
 
 ::: figure fig:fit-lab-bubble {fig=f3-09-lab-bubble width=1}

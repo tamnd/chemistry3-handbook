@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.67pt" height="58.95pt" viewBox="0 0 226.67 58.95">
 <!-- figure f4-13-look-alike from figs/F4/f4-13-look-alike.py, function look_alike; fig:wor-look-alike -->
-<metadata id="m3-figure">{"name": "f4-13-look-alike", "source": "figs/F4/f4-13-look-alike.py", "function": "look_alike", "labels": ["fig:wor-look-alike"], "sha256": "e7a541df6a1f1d08f1be277cffa68bdb8dc1bffc10378505025106e6e1c405fc", "kind": "drawing", "alt": "Two rows. First prednisolone and prednisone in small letters. Then predniSOLONE and predniSONE, with capitals in the part that differs."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-look-alike", "source": "figs/F4/f4-13-look-alike.py", "function": "look_alike", "labels": ["fig:wor-look-alike"], "sha256": "8cf9483f8e7d70984225727882f78facdee467241352d70830a821bcde305c54", "kind": "drawing", "alt": "Two rows. First prednisolone and prednisone in small letters. Then predniSOLONE and predniSONE, with capitals in the part that differs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

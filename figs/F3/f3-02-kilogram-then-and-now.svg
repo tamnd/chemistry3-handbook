@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.08pt" height="121.15pt" viewBox="0 0 375.08 121.15">
 <!-- figure f3-02-kilogram-then-and-now from figs/F3/f3-02-kilogram-then-and-now.py, function kilogram_then_and_now; fig:usi-kilogram-then-and-now -->
-<metadata id="m3-figure">{"name": "f3-02-kilogram-then-and-now", "source": "figs/F3/f3-02-kilogram-then-and-now.py", "function": "kilogram_then_and_now", "labels": ["fig:usi-kilogram-then-and-now"], "sha256": "c9d1d9cf68294bb5b82ffff419a8e88f2f7328d90e505a50be9cdd5090c42337", "kind": "drawing", "alt": "Two pictures, each with a metal cylinder and a box for the Planck constant. Until 2019 the cylinder has a lock and says 1 kilogram, and the constant is 6.626 070 040 with an uncertainty of 81 in the last digits. Now the constant has the lock and says 6.626 070 15, and the cylinder says 1.000 000 00 with an uncertainty of 1 in the last digit."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-kilogram-then-and-now", "source": "figs/F3/f3-02-kilogram-then-and-now.py", "function": "kilogram_then_and_now", "labels": ["fig:usi-kilogram-then-and-now"], "sha256": "c271e69ceaaa42a64d7165cc4227a4bb0570241cd48e2a88d5eac3be137e8889", "kind": "drawing", "alt": "Two pictures, each with a metal cylinder and a box for the Planck constant. Until 2019 the cylinder has a lock and says 1 kilogram, and the constant is 6.626 070 040 with an uncertainty of 81 in the last digits. Now the constant has the lock and says 6.626 070 15, and the cylinder says 1.000 000 00 with an uncertainty of 1 in the last digit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

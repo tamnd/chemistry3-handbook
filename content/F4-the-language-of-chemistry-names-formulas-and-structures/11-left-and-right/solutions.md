@@ -31,3 +31,19 @@ title: Answers
 3. Three: (2*E*,4*E*), (2*E*,4*Z*) and (2*Z*,4*Z*). The form (2*Z*,4*E*) is (2*E*,4*Z*), read from the other end.
 4. No. In a mirror two groups on the same side stay on the same side. The mirror image of an *E* form is an *E* form.
 :::
+
+::: answer chk:han-count
+1. Four. Carbon 2 and carbon 3 are centres, and the two ends of the chain are different.
+2. Three. The two ends are equal, as in tartaric acid: (2*R*,3*R*), (2*S*,3*S*) and the meso form (2*R*,3*S*).
+3. Neither. The letter at carbon 1 is the same, and the letters at carbon 2 and carbon 5 have changed.
+4. Four. There are two letters to choose, and $2 \times 2 = 4$. One pair of mirror images has *E*, and the other pair has *Z*.
+5. One. The ends are equal, so you may read the second row from the other end: *RRSR*.
+:::
+
+::: answer chk:han-labels
+1. No. The sign comes from a measurement. You need a table in which somebody has written the sign beside the letter or the drawing.
+2. The sign (+). The drawing shows β, D and all five letters *R* and *S*.
+3. L. The $\ce{NH2}$ is at the left of the cross in both. The letters *R* and *S* change here because the ranking changes, and no group has moved.
+4. (*R*)-Carvone turns light to the left. D-Alanine, which is also *R*, does it too.
+5. One of the two carvones, and the supplier does not know or does not say which, or a mixture of both. Only the supplier can say.
+:::

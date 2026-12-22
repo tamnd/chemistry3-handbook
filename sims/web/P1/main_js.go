@@ -62,11 +62,16 @@ func main() {
 			return result(shellsCloud(whole(a[0]), whole(a[1]), whole(a[2]), a[3], whole(a[4])))
 		}),
 	}
+	stickyBalls := map[string]any{
+		"box":   fn(3, func(a []float64) any { return result(stickyBox(a[0], a[1], whole(a[2]))) }),
+		"pairs": fn(4, func(a []float64) any { return result(stickyPairs(a[0], a[1], a[2], whole(a[3]))) }),
+	}
 	g := js.Global()
 	if g.Get("chbSim").IsUndefined() {
 		g.Set("chbSim", map[string]any{})
 	}
 	g.Get("chbSim").Set("shells", shells)
+	g.Get("chbSim").Set("stickyBalls", stickyBalls)
 	if ready := g.Get("chbSimReady"); ready.Type() == js.TypeFunction {
 		ready.Invoke("P1")
 	}

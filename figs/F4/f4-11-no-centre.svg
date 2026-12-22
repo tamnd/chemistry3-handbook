@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-no-centre from figs/F4/f4-11-no-centre.py, function no_centre; fig:han-none -->
-<metadata id="m3-figure">{"name": "f4-11-no-centre", "source": "figs/F4/f4-11-no-centre.py", "function": "no_centre", "labels": ["fig:han-none"], "sha256": "b0ce12896d8bcc0fc169e5dec9a24513cf37470259bf1cc00fa078146467ebf6", "kind": "structure", "alt": "Skeletal formulas of ethanol, glycerol and citric acid. In glycerol and in citric acid the two equal arms of the middle carbon lie on a light band."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-no-centre", "source": "figs/F4/f4-11-no-centre.py", "function": "no_centre", "labels": ["fig:han-none"], "sha256": "1479f15704cbef316c7a3a61d96604a3a66df4c7321e18ccbbd199701a242a02", "kind": "structure", "alt": "Skeletal formulas of ethanol, glycerol and citric acid. In glycerol and in citric acid the two equal arms of the middle carbon lie on a light band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

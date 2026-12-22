@@ -1,0 +1,59 @@
+element,code,language,name,group,says
+oxygen,ru,Russian,кислород,acid,sour + give birth
+oxygen,uk,Ukrainian,кисень,acid,turn sour
+oxygen,cs,Czech,kyslík,acid,sour
+oxygen,sk,Slovak,kyslík,acid,sour
+oxygen,de,German,Sauerstoff,acid,sour + stuff
+oxygen,nl,Dutch,zuurstof,acid,sour + stuff
+oxygen,sv,Swedish,syre,acid,sour
+oxygen,is,Icelandic,súrefni,acid,sour + material
+oxygen,fi,Finnish,happi,acid,acid
+oxygen,et,Estonian,hapnik,acid,sour
+oxygen,lv,Latvian,skābeklis,acid,acid
+oxygen,he,Hebrew,חמצן,acid,sour
+oxygen,hy,Armenian,թթվածին,acid,acid + give birth
+oxygen,mn,Mongolian,хүчилтөрөгч,acid,sour + give birth
+oxygen,ja,Japanese,酸素,acid,acid + element
+oxygen,ko,Korean,산소,acid,acid + element
+oxygen,pl,Polish,tlen,fire,to smoulder
+oxygen,lt,Lithuanian,deguonis,fire,to burn
+oxygen,da,Danish,ilt,fire,fire
+oxygen,zh,Chinese,氧,life,to nourish
+oxygen,en,English,oxygen,borrowed,from the French word
+oxygen,es,Spanish,oxígeno,borrowed,from the French word
+oxygen,it,Italian,ossigeno,borrowed,from the French word
+oxygen,tr,Turkish,oksijen,borrowed,from the French word
+oxygen,hu,Hungarian,oxigén,borrowed,from the French word
+oxygen,el,Greek,οξυγόνο,borrowed,from the French word
+oxygen,ar,Arabic,أكسجين,borrowed,from the French word
+oxygen,hi,Hindi,ऑक्सीजन,borrowed,from the French word
+oxygen,id,Indonesian,oksigen,borrowed,from the French word
+oxygen,th,Thai,ออกซิเจน,borrowed,from the French word
+hydrogen,ru,Russian,водород,water,water + give birth
+hydrogen,uk,Ukrainian,водень,water,water
+hydrogen,cs,Czech,vodík,water,water
+hydrogen,sk,Slovak,vodík,water,water
+hydrogen,pl,Polish,wodór,water,water
+hydrogen,de,German,Wasserstoff,water,water + stuff
+hydrogen,nl,Dutch,waterstof,water,water + stuff
+hydrogen,sv,Swedish,väte,water,wet
+hydrogen,is,Icelandic,vetni,water,water
+hydrogen,fi,Finnish,vety,water,water
+hydrogen,et,Estonian,vesinik,water,water
+hydrogen,lv,Latvian,ūdeņradis,water,water + creator
+hydrogen,lt,Lithuanian,vandenilis,water,water
+hydrogen,he,Hebrew,מימן,water,water
+hydrogen,hy,Armenian,ջրածին,water,water + give birth
+hydrogen,ka,Georgian,წყალბადი,water,water + giver of birth
+hydrogen,mn,Mongolian,устөрөгч,water,water + give birth
+hydrogen,ja,Japanese,水素,water,water + element
+hydrogen,ko,Korean,수소,water,water + element
+hydrogen,da,Danish,brint,fire,to burn
+hydrogen,zh,Chinese,氢,light in weight,light in weight
+hydrogen,en,English,hydrogen,borrowed,from the French word
+hydrogen,es,Spanish,hidrógeno,borrowed,from the French word
+hydrogen,it,Italian,idrogeno,borrowed,from the French word
+hydrogen,tr,Turkish,hidrojen,borrowed,from the French word
+hydrogen,hu,Hungarian,hidrogén,borrowed,from the French word
+hydrogen,el,Greek,υδρογόνο,borrowed,from the French word
+hydrogen,ar,Arabic,هيدروجين,borrowed,from the French word

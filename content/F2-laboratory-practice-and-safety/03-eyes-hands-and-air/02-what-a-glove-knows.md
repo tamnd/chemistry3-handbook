@@ -49,7 +49,7 @@ Now look at the two lines for sulfuric acid. With 47 percent of acid the glove h
 The word "resistant" has the same gap. Resistant for how long? The maker of this chart calls everything from 10 to 59 minutes "good" and everything from 60 minutes "excellent". These may be useful words for a splash. They are no good for an afternoon with the hand in the liquid. Three rules follow:
 
 1. No material holds back everything. Choose the glove for the substance, with the chart of the maker of this glove.
-2. A mixture gets through as soon as its fastest part does, so go by the part with the shortest time [@hsegloves2026].
+2. For a mixture, go by the part with the shortest time. This is only a rule of thumb, because substances can behave in another way when they are mixed. Certainty comes only from a test of the mixture itself [@hsegloves2026].
 3. If a chart gives a word and no time, ask for the time.
 
 ## Does a thick glove help? {#sec:eha-thick}

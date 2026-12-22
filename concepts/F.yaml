@@ -209,7 +209,7 @@
     vi: phân bố nhị thức
   forms:
     en: [binomial distributions]
-  home: F1/11-counting-and-chance
+  home: F1/11-counting-and-chance/01-count-the-ways
   prerequisites: []
 - id: linear-approximation
   term:
@@ -485,12 +485,26 @@
     en: [seed crystals]
   home: F2/07-solids-from-liquids/02-more-than-it-can-hold
   prerequisites: [supersaturation]
+- id: mother-liquor
+  term:
+    en: mother liquor
+    vi: nước cái
+  forms:
+    en: [mother liquors]
+  home: F2/07-solids-from-liquids/03-dissolve-to-clean
+  prerequisites: [recrystallization]
+- id: constant-mass
+  term:
+    en: constant mass
+    vi: khối lượng không đổi
+  home: F2/07-solids-from-liquids/05-dry-is-a-number
+  prerequisites: []
 - id: laboratory-notebook
   term:
     en: laboratory notebook
   forms:
     en: [laboratory notebooks]
-  home: F2/12-the-notebook
+  home: F2/12-the-notebook/01-a-page-for-a-stranger
   prerequisites: []
 - id: distillation
   term:
@@ -546,6 +560,11 @@
     en: [retention factors]
   home: F2/09-following-a-reaction/02-a-number-for-a-spot
   prerequisites: [chromatography]
+- id: thin-layer-chromatography
+  term:
+    en: thin-layer chromatography
+  home: F2/09-following-a-reaction/03-a-plate-of-silica
+  prerequisites: [chromatography, retention-factor]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
@@ -810,21 +829,21 @@
     en: standard atomic weight
   forms:
     en: [standard atomic weights]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/03-why-an-interval
   prerequisites: [isotope]
 - id: isotope-delta
   term:
     en: isotope delta
   forms:
     en: [isotope deltas]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/02-the-delta
   prerequisites: [isotope]
 - id: isotopic-abundance
   term:
     en: isotopic abundance
   forms:
     en: [isotopic abundances]
-  home: F3/12-atomic-weights
+  home: F3/12-atomic-weights/01-a-mean-with-weights
   prerequisites: [isotope]
 - id: defining-constant
   term:

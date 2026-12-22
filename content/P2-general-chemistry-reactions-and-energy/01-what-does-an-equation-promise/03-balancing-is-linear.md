@@ -44,7 +44,7 @@ The atoms of the ethanol flame. A column is a molecule: go down the grey one and
 
 Read it in both directions. Down a column you see chemistry, because the numbers are the subscripts of one formula. Along a row you see bookkeeping. The unknown numbers $\nu_1$ to $\nu_4$ stand under the columns.
 
-::: derivation der:eqp-kernel (Balancing as $A\nu = 0$) {lean="none: the case of ethanol is a planned statement and is not checked yet"}
+::: derivation der:eqp-kernel (Balancing as $A\nu = 0$)
 Let $a_{\mathrm{EJ}}$ be the number of atoms of the element E in one particle of the substance J. When the reaction runs once, the number of particles of J changes by $\nu_\mathrm{J}$. This changes the number of atoms of E by $a_{\mathrm{EJ}}\,\nu_\mathrm{J}$. Add this up over all substances. No atom is made or lost, so the sum is zero:
 $$ \sum_\mathrm{J} a_{\mathrm{EJ}}\,\nu_\mathrm{J} = 0 \quad \text{for each element E.} $$ {#eq:eqp-kernel}
 The charge must not change either. It gives one more equation of the same form, with the charge of the particle in place of its atoms. Write the numbers $a_{\mathrm{EJ}}$ as a table $A$ with one row for each element and one for the charge. Then all these equations together are written $A\nu = 0$.

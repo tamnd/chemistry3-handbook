@@ -1,0 +1,31 @@
+no,old_name,systematic_name,formula,inchikey
+1,toluene,methylbenzene,C7H8,YXFVVABEGXRONW-UHFFFAOYSA-N
+2,p-xylene,"1,4-dimethylbenzene",C8H10,URLKBWYHVLBVBO-UHFFFAOYSA-N
+3,styrene,ethenylbenzene,C8H8,PPBRXRYQALVLMV-UHFFFAOYSA-N
+4,cumene,propan-2-ylbenzene,C9H12,RWGFKTVRMDUZSP-UHFFFAOYSA-N
+5,phenol,benzenol,C6H6O,ISWSIDIOOBJBQZ-UHFFFAOYSA-N
+6,anisole,methoxybenzene,C7H8O,RDOXTESZEPMUJZ-UHFFFAOYSA-N
+7,aniline,benzenamine,C6H7N,PAYRUJLWNCNPSJ-UHFFFAOYSA-N
+8,benzaldehyde,benzenecarbaldehyde,C7H6O,HUMNYLRZRPPJDN-UHFFFAOYSA-N
+9,acetophenone,1-phenylethan-1-one,C8H8O,KWOLFJPFCHCOCG-UHFFFAOYSA-N
+10,benzoic acid,benzenecarboxylic acid,C7H6O2,WPYMKLBDIGXBTP-UHFFFAOYSA-N
+11,salicylic acid,2-hydroxybenzoic acid,C7H6O3,YGSDEFSMJLZEOE-UHFFFAOYSA-N
+12,vanillin,4-hydroxy-3-methoxybenzaldehyde,C8H8O3,MWOOGOJBHIARFG-UHFFFAOYSA-N
+13,thymol,2-methyl-5-(propan-2-yl)phenol,C10H14O,RECUKUPTGUEGMW-UHFFFAOYSA-N
+14,eugenol,2-methoxy-4-(prop-2-en-1-yl)phenol,C10H12O2,RRAFCDWBNXTKKO-UHFFFAOYSA-N
+15,menthol,5-methyl-2-(propan-2-yl)cyclohexan-1-ol,C10H20O,NOOLISFMXDJSKH-UHFFFAOYSA-N
+16,caffeine,"1,3,7-trimethylpurine-2,6-dione",C8H10N4O2,RYYVLZVUVIJVGH-UHFFFAOYSA-N
+17,theobromine,"3,7-dimethylpurine-2,6-dione",C7H8N4O2,YAPQBXQYLJRXSA-UHFFFAOYSA-N
+18,nicotinic acid,pyridine-3-carboxylic acid,C6H5NO2,PVNIIMVLHYAWGP-UHFFFAOYSA-N
+19,decalin,bicyclo[4.4.0]decane,C10H18,NNBZCPXTIHJBJL-UHFFFAOYSA-N
+20,camphor,"1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",C10H16O,DSSYKIVIOFKYAU-UHFFFAOYSA-N
+21,eucalyptol,"1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",C10H18O,WEEGYLXZBRQIMU-UHFFFAOYSA-N
+22,acetone,propan-2-one,C3H6O,CSCPPACGZOOCGX-UHFFFAOYSA-N
+23,acetic acid,ethanoic acid,C2H4O2,QTBSBXVTEAMEQO-UHFFFAOYSA-N
+24,formic acid,methanoic acid,CH2O2,BDAGIHXWWSANSR-UHFFFAOYSA-N
+25,citric acid,"propane-1,2,3-tricarboxylic acid",C6H8O7,KRKNYBCHXYNGOX-UHFFFAOYSA-N
+26,lactic acid,2-hydroxypropanoic acid,C3H6O3,JVTAAEKCZFNVCJ-UHFFFAOYSA-N
+27,oxalic acid,ethanedioic acid,C2H2O4,MUBZPKHOEPUJKR-UHFFFAOYSA-N
+28,glycerol,"propane-1,2,3-triol",C3H8O3,PEDCQBHIVMGVHV-UHFFFAOYSA-N
+29,formaldehyde,methanal,CH2O,WSFSSNUMVMOOMR-UHFFFAOYSA-N
+30,tartaric acid,"2,3-dihydroxybutanedioic acid",C4H6O6,FEWJPZIEWOKRBE-UHFFFAOYSA-N

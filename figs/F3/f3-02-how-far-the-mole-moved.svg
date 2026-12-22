@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.85pt" height="106.77pt" viewBox="0 0 293.85 106.77">
 <!-- figure f3-02-how-far-the-mole-moved from figs/F3/f3-02-how-far-the-mole-moved.py, function how_far_the_mole_moved; fig:usi-how-far-the-mole-moved -->
-<metadata id="m3-figure">{"name": "f3-02-how-far-the-mole-moved", "source": "figs/F3/f3-02-how-far-the-mole-moved.py", "function": "how_far_the_mole_moved", "labels": ["fig:usi-how-far-the-mole-moved"], "sha256": "a99b2bc1657146e4b0a3627d30287569c005dc87dadabb6dd3bb831278d84287", "kind": "graph", "alt": "An axis from minus 10 to plus 20 parts in ten billion. A point at zero without a bar: until 2019. A point at minus 3.5 with a bar of 3.0 to each side: value of 2018. A point at plus 10.5 with a bar of 3.1: value of 2022."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-how-far-the-mole-moved", "source": "figs/F3/f3-02-how-far-the-mole-moved.py", "function": "how_far_the_mole_moved", "labels": ["fig:usi-how-far-the-mole-moved"], "sha256": "98e44dbb71d3477643fa29db76e9df76e7b9b3086bdceb35ed9f190a91ec8fd6", "kind": "graph", "alt": "An axis from minus 10 to plus 20 parts in ten billion. A point at zero without a bar: until 2019. A point at minus 3.5 with a bar of 3.0 to each side: value of 2018. A point at plus 10.5 with a bar of 3.1: value of 2022."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

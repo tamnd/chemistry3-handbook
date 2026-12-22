@@ -210,6 +210,11 @@ def note(c, p, words, color="mutedtext", **kw):
     c.text(p, rf"\strut {words}", color=color, **kw)
 
 
+def card(c, x0, y0, x1, y1, color="ink", fill="white"):
+    """A label or a sheet of paper."""
+    c.rounded_rect(x0, y0, x1, y1, 0.12, fill=fill, color=color, width=0.8)
+
+
 DEPTH = {"-": 0.0, "w": 0.8, "h": -0.8, "~": 0.0}
 
 
@@ -363,5 +368,5 @@ def tournament(c, at, four, names, step=(1.35, 1.75, 1.75), row=0.78, heads=True
     return ys, xs, end
 
 
-__all__ = ["BAD", "GOOD", "GROUPS", "PLACE", "around", "badge", "branches", "centre", "centres", "clockwise", "decided", "disc", "double", "drawn", "e_or_z",
+__all__ = ["BAD", "GOOD", "GROUPS", "PLACE", "around", "badge", "branches", "card", "centre", "centres", "clockwise", "decided", "disc", "double", "drawn", "e_or_z",
            "ends_of", "higher", "in_space", "letter", "lying", "note", "molecules", "of_groups", "order", "page", "ranked", "sets", "sides", "sphere", "tint", "tournament", "turns", "PT"]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="134.55pt" viewBox="0 0 378.07 134.55">
 <!-- figure f4-13-three-views-tablet from figs/F4/f4-13-three-views-tablet.py, function three_views_tablet; fig:wor-three-views -->
-<metadata id="m3-figure">{"name": "f4-13-three-views-tablet", "source": "figs/F4/f4-13-three-views-tablet.py", "function": "three_views_tablet", "labels": ["fig:wor-three-views"], "sha256": "795456472305f6f42f2e6ac08befe2cc3c8ed226124397934bb8e3576733efa8", "kind": "three-views", "alt": "Three views of two tablets. What you see: a round tablet from a packet Zanzibrin and a long one from a packet Okapidol. What the particles do: on both sides the same molecules. What the symbols say: one skeletal formula, C8H9NO2."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-three-views-tablet", "source": "figs/F4/f4-13-three-views-tablet.py", "function": "three_views_tablet", "labels": ["fig:wor-three-views"], "sha256": "2dda614b55f0e0da8d52c4a89041bc6bfc3ef2c18f99c82e4103ef40575866f2", "kind": "three-views", "alt": "Three views of two tablets. What you see: a round tablet from a packet Zanzibrin and a long one from a packet Okapidol. What the particles do: on both sides the same molecules. What the symbols say: one skeletal formula, C8H9NO2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,1 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.0, with 107 tied declarations of the volumes F1, F3, F4, P1 and P2.

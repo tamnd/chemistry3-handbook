@@ -28,7 +28,7 @@ The folder `data/F2/lab-habits-2016/` of this book has them as a file. The artic
    $$ u = \sqrt{\frac{x\,(1 - x)}{N}}. $$ {#eq:eha-share}
    Compute it for all nine shares. Take $x$ as 0.61 and not as 61.
 3. **Draw.** Make nine points on a scale from 0 to 100 percent, with a bar of the length $u$ to each side.
-4. **The gaps.** For each habit compare each two groups. The uncertainty of a gap is $\sqrt{u_1^2 + u_2^2}$. Divide the gap by it. Below 2, call it "may be chance". From 3 on, call it "not chance".
+4. **The gaps.** For each habit compare each two groups. The uncertainty of a gap is $\sqrt{u_1^2 + u_2^2}$. Divide the gap by it. Below 2, call it "may be chance". From 2 to 3, call it "probably not chance". From 3 on, call it "not chance".
 5. **Who did not answer?** Write down three reasons why people who answer such a survey may differ from people who throw it away. Say for each whether it makes the 61 percent too high or too low.
 6. **How bad can it be?** Suppose that only 30 of 100 people who were asked have answered. We invent this number, because the summary does not give it. Suppose too that of the silent ones only 40 percent wear eye protection. What is the true share then? Compare the error with the $u$ of step 2.
 
@@ -51,7 +51,7 @@ The nine shares, each with a bar of one standard uncertainty to both sides. The 
 | eye protection | 15, or 3.7 times | 22, or 5.8 times | 7, or 1.4 times |
 | form | 33, or 7.3 times | 25, or 5.3 times | −8, or 1.3 times |
 
-Industry and university differ in all three, and chance does not do that. But the seven points between industry and the state for the eyes may be chance. Our sum cannot tell them apart. The summary says that industry was "significantly more" compliant than both. The authors had all the answers and may have used a finer test, so with our sum we say neither yes nor no.
+Industry and university differ in all three, and chance does not do that. For the coats of industry and the state the number is 2.8, so that gap is probably not chance. But the seven points between industry and the state for the eyes may be chance. Our sum cannot tell them apart. The summary says that industry was "significantly more" compliant than both. The authors had all the answers and may have used a finer test, so with our sum we say neither yes nor no.
 
 - **Who did not answer.** Three reasons, and you may have found better ones. People who care about safety like to answer questions about it. People who had an accident may stay silent, or may be the first to write. People who know that they break a rule may not want to say so, even without a name. The first and the third make 61 percent too high. For the second one nobody knows the direction.
 - **How bad it can be.** The true share would be $0.30 \times 61 + 0.70 \times 40 = 46$ percent, 15 less than in the table. That is about ten times the 1.5 percent of step 2.
