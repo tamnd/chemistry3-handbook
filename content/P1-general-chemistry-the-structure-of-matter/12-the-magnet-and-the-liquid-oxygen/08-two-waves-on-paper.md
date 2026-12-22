@@ -53,4 +53,4 @@ Was your guess "twice"? Many people add the two clouds, $16 + 16 = 32$. But the 
 
 There is one more step, and it makes the result fair. Add up each row of squares. The electron must be somewhere, so the sum has to be the same for all of them. For one wave the row gives 106.3, for plus 329.6, and for minus 95.6. Divide the 64 by 329.6 and the 16 by 106.3. You get 0.194 and 0.150. So the electron is in the middle more often than with one atom, but not four times as often: 1.3 times. Compare it with two half clouds instead, and it is the same number, because in the middle each of them gives 16.
 
-**Go on.** Move B closer, by two squares, or farther away, by eight. When does the plus row lose its high middle?
+**Go on.** Draw the wave of B once with its top at 8, and once with its top at 14. For 14 make the line longer, up to 20. What happens to the middle of the plus row?
