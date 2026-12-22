@@ -81,7 +81,7 @@ Three metals are not all metals, and no metal is a gas. So the step to "all atom
 
 ## How light is light? {#sec:ray-how-light}
 
-One electron is too light for any picture of a scale. Two sums help. The first is about one atom, and the second, in @fig:ray-one-gram, is about one gram.
+No scale can weigh one electron. Two sums help. The first is about one atom, and the second, in @fig:ray-one-gram, is about one gram.
 
 ::: example ex:ray-share (What an electron adds to an atom)
 Chemists give the mass of atoms in a small unit with the sign u. An atom of hydrogen has $\qty{1.00783}{u}$, and its one electron has $\qty{0.000549}{u}$. The share of the electron is
@@ -90,7 +90,7 @@ This is 0.054 percent, or about half a gram in one kilogram. All the rest of the
 :::
 
 ::: figure fig:ray-one-gram {fig=s13-01-how-many-electrons-one-gram width=0.85}
-How many are in one gram? Each step of the scale is a factor of one thousand. Rice and sand are typical grains, and we chose their masses. The last two are measured.
+How many are in one gram? Each step of the scale is a factor of one thousand. Rice and sand are typical grains, and we chose their masses. The last three are measured.
 :::
 
 @fig:ray-one-gram puts the electron at the end of a long ladder. One gram of electrons would be about $10^{27}$ of them. Nobody can hold such a gram, because equal charges push each other away. Thomson computed what his own tube could make. If it ran day and night for a year, it would send out about one three-millionth of a gram [@thomson1897].
