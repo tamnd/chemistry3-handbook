@@ -10,13 +10,13 @@ There is such a road, and it looks like a joke. It is a balance.
 
 A weight hangs on a coil of wire, the coil sits in a magnet, and a current goes through the wire. When the current is right, the coil holds the weight. So a mass is compared with electricity. The electrical standards of today rest on effects of the quantum world, and in all of them there is one constant, the Planck constant $h$. At the end of the work the balance says what $h$ is [@andreas2011]. Such a machine is called a Kibble balance.
 
-But we want $N_\mathrm{A}$, not $h$. Here chemistry gets a present from physics. The *product* $N_\mathrm{A}h$ has been known for a long time and far better than either of the two, because it can be found from the colours of the light of hydrogen. In 2015 it was known to 0.7 parts in a thousand million [@azuma2015]. So whoever measures one of the constants has the other for nothing (@fig:con-watt-and-ball).
+But we want $N_\mathrm{A}$, not $h$. Here chemistry gets a present from physics. The *product* $N_\mathrm{A}h$ has been known for a long time and far better than either of the two, because it can be found from other measurements, above all from the colours of the light of hydrogen. In 2015 it was known to 0.7 parts in a thousand million [@azuma2015]. So whoever measures one of the constants has the other for nothing (@fig:con-watt-and-ball).
 
 ::: figure fig:con-watt-and-ball {fig=f3-13-watt-and-ball width=1}
 Two roads to one pair of constants. The drawing shows only the idea; a real balance of this kind has a room of its own.
 :::
 
-The two roads have nothing in common: no crystal, no X-rays, no isotopes on the right side, and no coil on the left. If they meet, that says more than a hundred balls. Did they?
+The two roads have almost nothing in common: no crystal, no X-rays, no isotopes on the right side, and no coil on the left. Only the kilogram stands behind both, because each of them weighs something. If they meet, that says more than a hundred balls. Did they?
 
 At first they did not. From 1998 on, balls of ordinary silicon and balances were apart by 1.2 parts in a million, far more than their uncertainties allowed. People suspected the molar mass of ordinary silicon [@andreas2011]. This was the reason to pay for a crystal of silicon-28. With it, the gap closed.
 
@@ -33,7 +33,7 @@ You cannot take the plain mean. The value from France has an uncertainty five ti
 Then comes the test. For each value, take its distance from the mean and divide by its own uncertainty. If the uncertainties are honest, these numbers are mostly near 1. Square them and add them up; this sum is called $\chi^2$. With seven values and one mean, you expect about $7-1 = 6$. The root of what you got over what you expected is the *Birge ratio* $R_\mathrm{B}$. It says how many times too small the uncertainties look.
 
 ::: example ex:con-seven-values (Joining the seven)
-The values are 0.76(12), 0.84(15), 0.526(70), 1.48(34), 0.953(81), 0.772(55) and 0.52(35). What is their mean, and are the uncertainties honest?
+We treat the seven values as if they shared nothing. This is not true to the last digit, because the balls share instruments, but it will do for a first look. The values are 0.76(12), 0.84(15), 0.526(70), 1.48(34), 0.953(81), 0.772(55) and 0.52(35). What is their mean, and are the uncertainties honest?
 
 *Votes.* $1/0.12^2 = 69$, and in the same way 44, 204, 9, 152, 331 and 8. Together there are 818 votes.
 
@@ -57,7 +57,7 @@ What would you do now? You could throw out the value that is farthest off. It is
 
 ## A net of constants {#sec:con-a-net}
 
-You have seen that $N_\mathrm{A}$ pulls $h$ with it. It does not stop there. The charge of the electron $e$ goes with the square root of $h$, the Faraday constant is $N_\mathrm{A}e$, and so on. No constant stands by itself. If you correct one, the others must move.
+You have seen that $N_\mathrm{A}$ pulled $h$ with it. It did not stop there. The charge of the electron $e$ went with the square root of $h$, the Faraday constant is $N_\mathrm{A}e$, and so on. Until 2019 none of these constants stood by itself. Whoever corrected one had to move the others. Some of them have been fixed since then, but the rest of the net is as tight as before.
 
 ::: figure fig:con-net-of-measurements {fig=f3-13-net-of-measurements width=1 interactive=net-of-measurements}
 A small net. The balls pull one ring to the left, the balances pull another ring to the left, and the ties do not allow both. So the rings stop between them. Computed from the data of [@bartl2017].
@@ -69,7 +69,7 @@ Look at @fig:con-net-of-measurements. The balls want a lower $N_\mathrm{A}$. The
 An *adjustment of constants* finds one set of values for many constants at the same time. It takes all good measurements with their uncertainties, and all equations that tie the constants to each other. It chooses the values that make the sum $\chi^2$ of all measurements as small as possible.
 :::
 
-A group called CODATA does this every four years. The adjustment of 2022 joined 133 measured numbers. At first $\chi^2$ was 109.6 where 54 was expected. So the group did what we did with the seven values: it made the uncertainties of some data larger, until $\chi^2$ was 44.2 [@mohr2025]. When you copy a constant from a table, you copy one ring of this net. That is also why you should not mix tables: take all your constants from the same year, or the ties do not fit.
+A group called CODATA does this every four years. The adjustment of 2022 joined 133 measured numbers. At first $\chi^2$ was 110 where about 54 was expected. So the group did what we did with the seven values. It made some of the uncertainties larger, by factors of 1.7 and 2.5, and then $\chi^2$ was 44 [@mohr2025]. When you copy a constant from a table, you copy one ring of this net. That is also why you should not mix tables: take all your constants from the same year, or the ties do not fit.
 
 ## The constant that will not agree {#sec:con-gravity}
 
@@ -81,11 +81,11 @@ Sixteen values of the constant of gravitation in the order of their years. The b
 
 Many of these bars do not touch each other. The Birge ratio of the sixteen is 3.6. The group made every uncertainty 3.9 times larger, so that even the farthest value is within two of them, and then took the mean: $G$ = \const{G}. After more than two hundred years of work the fourth digit is still open to doubt.
 
-And in which direction have the results moved since 1982? Neither up nor down. The new ones are as far apart as the old ones. So it is not enough to try harder. Something in us, and not in the instruments, makes the bars too short. The next section goes back to the Sun to look for it.
+And in which direction have the results moved since 1982? Neither up nor down. The new ones are as far apart as the old ones. So it is not enough to try harder. Something that nobody put into the budgets makes the bars too short. Is it in the instruments, or in us? The next section goes back to the Sun to look for it.
 
 ::: check chk:many-roads-one-number
 1. A value has the uncertainty 0.05 and another one 0.10. How many times more votes has the first?
 2. Five values give $\chi^2 = 4.2$. Are you worried?
-3. Somebody finds that $h$ is higher than thought by 10 parts in a thousand million. What happens to $N_\mathrm{A}$?
+3. Suppose that in 2016 somebody had found $h$ higher than thought by 10 parts in a thousand million. What would have happened to $N_\mathrm{A}$?
 4. A new ball is measured in the same laboratory, and it agrees with the first one. A new balance agrees with it too. Which of the two makes you surer, and why?
 :::

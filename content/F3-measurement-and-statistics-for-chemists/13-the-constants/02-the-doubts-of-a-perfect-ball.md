@@ -8,7 +8,7 @@ Go through the words "perfect ball of silicon" one after the other. Is it a ball
 
 ## Is it a ball? {#sec:con-is-it-a-ball}
 
-Nearly. For one of the balls of 2015, the widest place and the narrowest differ by 69 nm [@azuma2015, Figure 2]. @sec:eight-atoms-in-a-cube has this unroundness blown up to the size of the Earth. It looks like bad news. If the width can be 69 nm more or less, how can the uncertainty be 0.2 nm?
+Nearly. For one of the balls of 2015, the widest place and the narrowest differ by 69 nm [@azuma2015, Figure 2]. @sec:eight-atoms-in-a-cube has this unroundness blown up to the size of the Earth. It looks like bad news. If the width can differ by 69 nm, how can the uncertainty be 0.2 nm?
 
 ::: figure fig:con-hills-and-mean {fig=f3-13-hills-and-mean width=1}
 The hills of a ball do no harm when you know them. Data for (b): [@azuma2015, Table 4a and Figure 2] and [@bartl2017]. The outline in (a) is invented.

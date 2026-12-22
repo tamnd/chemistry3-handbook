@@ -21,8 +21,8 @@ title: Solutions
 ::: answer chk:many-roads-one-number
 1. Four times more, because $(0.10/0.05)^2 = 4$.
 2. No. With five values you expect about 4. The Birge ratio is $\sqrt{4.2/4} = 1.02$.
-3. It goes down by 10 parts in a thousand million, because the product of the two stays as it is.
-4. The balance. The ball shares the instruments with the first ball, and a mistake in them would be in both. The balance shares nothing with them.
+3. It would have gone down by 10 parts in a thousand million, because the product of the two stays as it is.
+4. The balance. The ball shares the instruments with the first ball, and a mistake in them would be in both. The balance shares only the standard of mass with them.
 :::
 
 ::: answer chk:people-are-too-sure
