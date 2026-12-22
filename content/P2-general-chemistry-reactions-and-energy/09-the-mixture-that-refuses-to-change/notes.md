@@ -16,7 +16,7 @@ How large is the pH of a buffer, exactly? You would think that the sixteen mixtu
 
 ## Where it goes
 
-In Chapter 10 a stone meets the hydrogencarbonate of this chapter, and in Chapter 13 so does the sea. The plan of this handbook brings titrations back in Volume A1 and blood in Volume B1.
+In Chapter 10 a stone meets the hydrogencarbonate of this chapter, and in Chapter 13 so does the sea. The plan of this handbook brings titrations back in volume A1 and blood in volume B1.
 
 ## Other books
 
