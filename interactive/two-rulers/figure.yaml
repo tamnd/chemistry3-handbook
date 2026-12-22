@@ -1,0 +1,51 @@
+# F1, chapter 2. The hydrogen ions of one solution on two rulers. The first slider is the pH. The second one sets the end of the
+# ruler of amounts, 10^e mol/L, so the reader can stretch it. The ruler of factors always goes from 1e-7 to 1e-1 mol/L.
+# The still picture is figs/F1/f1-02-two-rulers.py.
+inputs:
+  - key: ph
+    label: {en: "pH of the solution", vi: "pH của dung dịch"}
+    min: 1
+    max: 7
+    step: 0.1
+    start: 2
+  - key: e
+    label: {en: "End of the ruler of amounts, as a power of ten", vi: "Đầu cuối của thước đếm lượng, tính theo lũy thừa của mười"}
+    min: -6
+    max: -1
+    step: 1
+    start: -1
+readout:
+  - key: conc
+    label: {en: "Hydrogen ions", vi: "Ion hydro"}
+    unit: "mmol/L"
+    digits: 4
+  - key: amount
+    label: {en: "Place on the ruler of amounts", vi: "Vị trí trên thước đếm lượng"}
+    unit: "%"
+    digits: 1
+  - key: factor
+    label: {en: "Place on the ruler of factors", vi: "Vị trí trên thước đếm số lần"}
+    unit: "%"
+    digits: 1
+say:
+  seen:
+    en: "Both rulers show this solution. Go up by 1 in pH and watch the two marks."
+    vi: "Cả hai thước đều cho thấy dung dịch này. Tăng pH thêm 1 và nhìn hai dấu."
+  near:
+    en: "On the ruler of amounts the mark is close to the zero. One more step of pH, and you cannot tell the two apart."
+    vi: "Trên thước đếm lượng, dấu đã sát số không. Thêm một bậc pH nữa là không phân biệt được."
+  zero:
+    en: "The ruler of amounts puts this solution on the zero. Move its end down to a smaller power of ten to see it again."
+    vi: "Thước đếm lượng đặt dung dịch này vào số không. Hãy đổi đầu cuối của thước sang lũy thừa nhỏ hơn để thấy lại."
+  beyond:
+    en: "Now the ruler of amounts is too short, and the mark lies beyond its end. No single end is good for all solutions."
+    vi: "Bây giờ thước đếm lượng quá ngắn, dấu nằm ngoài đầu thước. Không có đầu cuối nào hợp với mọi dung dịch."
+checks:
+  - in: {ph: 2, e: -1}
+    out: {conc: 10, amount: 10, factor: 83.33333333333333, say: seen}
+  - in: {ph: 3, e: -1}
+    out: {conc: 1, amount: 1, factor: 66.66666666666667, say: near}
+  - in: {ph: 6, e: -1}
+    out: {conc: 0.001, amount: 0.001, factor: 16.666666666666668, say: zero}
+  - in: {ph: 1, e: -3}
+    out: {conc: 100, amount: 10000, factor: 100, say: beyond}

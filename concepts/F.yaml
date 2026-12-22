@@ -24,21 +24,28 @@
     en: logarithmic scale
   forms:
     en: [logarithmic scales]
-  home: F1/02-powers-and-logarithms
+  home: F1/02-powers-and-logarithms/02-which-power
+  prerequisites: [decimal-logarithm]
+- id: decimal-logarithm
+  term:
+    en: decimal logarithm
+  forms:
+    en: [decimal logarithms]
+  home: F1/02-powers-and-logarithms/02-which-power
   prerequisites: []
 - id: natural-logarithm
   term:
     en: natural logarithm
   forms:
     en: [natural logarithms]
-  home: F1/02-powers-and-logarithms
+  home: F1/02-powers-and-logarithms/04-the-number-e
   prerequisites: []
 - id: semi-log-plot
   term:
     en: semi-logarithmic plot
   forms:
     en: [semi-logarithmic plots]
-  home: F1/02-powers-and-logarithms
+  home: F1/02-powers-and-logarithms/05-straight-lines-from-curves
   prerequisites: [logarithmic-scale, natural-logarithm]
 - id: atom-matrix
   term:
