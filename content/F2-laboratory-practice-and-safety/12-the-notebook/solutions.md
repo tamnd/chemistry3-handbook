@@ -200,7 +200,7 @@ A metre of shelf for a whole working life is not much. That is an argument again
 Write each reading as the true value plus its error, or times its factor. Put them into $Y$ and see what is left.
 :::
 ::: solution exr:nbk-first-weighing
-(a) The display showed $D_1 + \delta$. So the claim was
+(a) Let $D_1$ be the true value. The display showed $D_1 + \delta$ in its place. So the claim was
 $$ Y' = \frac{D_2 - (D_1 + \delta)}{M} = Y - \frac{\delta}{M}. $$
 With 0.1 g and 32.0 g the shift is $0.1/32.0 = 0.0031$, or 0.31 percent. It does not depend on how much came back. So a small $M$ makes the same slip worse.
 
