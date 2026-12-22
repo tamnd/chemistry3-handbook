@@ -51,10 +51,10 @@ For the reaction
 $$ \ce{N2O4(g) <=> 2NO2(g)} $$
 the Gibbs energies of formation in [@wagman1968] give
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
-$$ \Delta G^\circ = (2 \times 51.31 - 97.89)\ \unit{kJ/mol} = \qty{4.73}{kJ/mol}. $$
+$$ \Delta G^\circ = (2 \times \qty{51.31}{} - \qty{97.89}{})\ \unit{kJ/mol} = \qty{4.73}{kJ/mol}. $$
 At 25 °C $RT = \qty{8.314}{J/(mol K)} \times \qty{298.15}{K} = \qty{2.479}{kJ/mol}$, so
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
-$$ \ln K = -\frac{4.73}{2.479} = -1.908, \qquad K = \mathrm{e}^{-1.908} = 0.148. $$
+$$ \ln K = -\frac{\qty{4.73}{}}{\qty{2.479}{}} = \qty{-1.908}{}, \qquad K = \mathrm{e}^{\qty{-1.908}{}} = \qty{0.148}{}. $$
 This is the number that we have used all the time. With @eq:far-alpha it gives $\alpha = 0.19$ at 1 bar: 3 of 16 pairs are split, and 13 are whole.
 :::
 
@@ -69,9 +69,9 @@ Now a reaction with a negative value:
 $$ \ce{H2(g) + I2(g) <=> 2HI(g)}. $$
 The table has 1.70 kJ/mol for $\ce{HI}$ and 19.33 kJ/mol for $\ce{I2(g)}$, and hydrogen has zero. So
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
-$$ \Delta G^\circ = (2 \times 1.70 - 19.33)\ \unit{kJ/mol} = \qty{-15.93}{kJ/mol}, $$
+$$ \Delta G^\circ = (2 \times \qty{1.70}{} - \qty{19.33}{})\ \unit{kJ/mol} = \qty{-15.93}{kJ/mol}, $$
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
-$$ K = \mathrm{e}^{15.93/2.479} = 618. $$
+$$ K = \mathrm{e}^{\qty{15.93}{}/\qty{2.479}{}} = 618. $$
 From one mole of each the way of @sec:far-one-unknown leads to $x = 0.926$, which is 1.85 mol of $\ce{HI}$. At 700 K the end was 1.58 mol. So $K$ changes with the temperature, and Section 5.5 finds out how. At 25 °C the result is one on paper, because the reaction is far too slow there. Months are needed even at 265 °C [@nernst1904, p. 435].
 :::
 
@@ -87,12 +87,12 @@ In @fig:far-k-scale the range is absurd, more than 140 powers of ten. This is wh
 Constants at 25 °C on a scale with powers of ten, all from the table [@wagman1968] but the ester, which is measured. Most reactions sit far out on one of the two sides.
 :::
 
-::: example ex:far-shift (Water takes the oxygen)
+::: example ex:far-shift (The oxygen of the water changes hands)
 In a chemical works, carbon monoxide and steam make hydrogen:
 $$ \ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}. $$
 From the table,
-$$ \Delta G^\circ = (-394.36 + 137.17 + 228.57)\ \unit{kJ/mol} = \qty{-28.62}{kJ/mol}, $$
-$$ K = \mathrm{e}^{28.62/2.479} = 1.0\times10^{5}. $$
+$$ \Delta G^\circ = (\qty{-394.36}{} + \qty{137.17}{} + \qty{228.57}{})\ \unit{kJ/mol} = \qty{-28.62}{kJ/mol}, $$
+$$ K = \mathrm{e}^{\qty{28.62}{}/\qty{2.479}{}} = \qty{1.0e5}{}. $$
 If the two gases come in equal amounts, the ratio of $\ce{CO2}$ to $\ce{CO}$ at the end is $\sqrt{K} = 320$, so 0.3 percent of the poisonous $\ce{CO}$ is left. This is for 25 °C. The works need a hot catalyst, and there $K$ is smaller.
 :::
 
@@ -101,7 +101,7 @@ If the two gases come in equal amounts, the ratio of $\ce{CO2}$ to $\ce{CO}$ at 
 @eq:far-gibbs-quotient also works for changes that never reach their end. A wet towel hangs in a room at 25 °C. For
 $$ \ce{H2O(l) <=> H2O(g)} $$
 the table gives $\Delta G^\circ = \qty{8.56}{kJ/mol}$, and $K = 0.032$. So water and vapour are at rest with each other at 0.032 bar, and the measured value is 3.17 kPa [@iapws1992]. When the weather report says 50 percent humidity, the air has half of that, 0.016 bar. Then
-$$ \Delta G = \qty{8.56}{kJ/mol} + \qty{2.479}{kJ/mol} \times \ln 0.016 = \qty{-1.7}{kJ/mol}. $$
+$$ \Delta G = \qty{8.56}{kJ/mol} + \qty{2.479}{kJ/mol} \times \ln \qty{0.016}{} = \qty{-1.7}{kJ/mol}. $$
 Negative, so the towel dries. At 100 percent $\Delta G$ is zero, and it stays wet for ever. Above 100 percent the sign turns, and there is dew on the grass. @fig:far-wet-towel has the whole range of the weather.
 
 ::: figure fig:far-wet-towel {fig=p2-05-wet-towel width=0.8}

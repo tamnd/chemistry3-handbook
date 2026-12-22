@@ -24,7 +24,7 @@ In English the rows are often called *initial*, *change* and *equilibrium*, so t
 The end must have the quotient $K$. The bulb has the volume $V$, and each concentration is an amount divided by $V$. There are two factors above and two below, so $V$ cancels, and we can put in the amounts:
 $$ \frac{(2x)^2}{(1 - x)(1 - x)} = 55. $$
 Both sides are squares. Take the root. All amounts are positive, so we need the positive one:
-$$ \frac{2x}{1 - x} = \sqrt{55} = 7.416, \qquad x = \frac{7.416}{2 + 7.416} = 0.788. $$
+$$ \frac{2x}{1 - x} = \sqrt{55} = \qty{7.416}{}, \qquad x = \frac{\qty{7.416}{}}{2 + \qty{7.416}{}} = \qty{0.788}{}. $$
 :::
 
 ::: lean der:far-ice-table
@@ -44,7 +44,7 @@ Three bulbs at 700 K, amounts in moles. The dashed bars are the start and the fu
 The third bulb gets one mole of hydrogen and two moles of iodine. The end has $1 - x$, $2 - x$ and $2x$, and
 $$ \frac{(2x)^2}{(1 - x)(2 - x)} = 55. $$ {#eq:far-odd-bulb}
 The lower part is no square now. Multiply by it and collect: $51x^2 - 165x + 110 = 0$. The formula for a quadratic equation gives two answers,
-$$ x = \frac{165 \pm \sqrt{165^2 - 4 \times 51 \times 110}}{2 \times 51} = \frac{165 \pm 69.17}{102}, $$
+$$ x = \frac{165 \pm \sqrt{165^2 - 4 \times 51 \times 110}}{2 \times 51} = \frac{165 \pm \qty{69.17}{}}{102}, $$
 which are 0.939 and 2.30. Which one is the bulb? With $x = 2.30$ there would be $1 - 2.30 = -1.30$ mol of hydrogen. No bulb holds less than nothing, so $x = 0.939$.
 
 The hydrogen is now used up to 94 percent. With equal amounts it was 79 percent. The extra iodine did that, although it stays in the bulb nearly unused. This is a common trick. If one of the substances is dear and the other cheap, take more of the cheap one.
@@ -85,9 +85,9 @@ The split part of $\ce{N2O4}$, computed with $K = 0.148$ at 25 °C and $K = 0.88
 ## A shortcut, and its check {#sec:far-shortcut}
 
 In Chapter 1 there was a box with a thousand molecules of acetic acid, also called ethanoic acid, and 13 of them were split. Now you can get this number. The acid splits in water by
-$$ \ce{CH3COOH(aq) <=> CH3COO-(aq) + H+(aq)}, \qquad K = 1.74\times10^{-5} $$ {#eq:far-acid}
+$$ \ce{CH3COOH(aq) <=> CH3COO-(aq) + H+(aq)}, \qquad K = \qty{1.74e-5}{} $$ {#eq:far-acid}
 at 25 °C [@iupac2026]. A litre of weak vinegar has 0.1 mol of it. The last row of the table is $0.1 - x$, $x$ and $x$, so
-$$ \frac{x^2}{0.1 - x} = 1.74\times10^{-5}. $$
+$$ \frac{x^2}{\qty{0.1}{} - x} = \qty{1.74e-5}{}. $$
 $K$ is small, so $x$ will be small. Then $0.1 - x$ is nearly 0.1. Leave the $x$ out there, and the equation is easy: $x^2 = 1.74\times10^{-6}$, so $x = 0.0013$. Of 1000 molecules 13 are split.
 
 You dropped something, so look if you were allowed to. The dropped $x$ is 0.0013, next to 0.1, and that is 1.3 percent. The exact equation gives 0.00131 and the shortcut 0.00132. Good enough.

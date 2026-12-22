@@ -1,0 +1,2 @@
+- Added: sections 3 and 4 of P2 Chapter 5 in Vietnamese.
+- Fixed: the title of the example with carbon monoxide and steam in P2 Section 5.4 said that water takes the oxygen, and it is the water that loses it.
