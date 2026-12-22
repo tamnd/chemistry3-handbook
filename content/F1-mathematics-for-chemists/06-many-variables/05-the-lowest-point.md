@@ -78,7 +78,7 @@ Lines of equal yield, in percent, in a model with made-up numbers. One round of 
 The cure for the line is a better pair of inputs. Give the height $C$ of the line at the mean of the $x$, 91.8 mg, in place of the height at $x = 0$. F3 does this too. Then
 $$ \left(\frac{\partial Q}{\partial C}\right)_B = 10\,(C - 125.2), \qquad \left(\frac{\partial Q}{\partial B}\right)_C = 19725.6\,(B - 1.4435). $$
 
-In the first there is no $B$, and in the second there is no $C$. Each foot now tells you its own number, and two steps are enough. Holding another thing has once more made another slope, for a slope with $B$ is one thing when $A$ is held and another when $C$ is held. @fig:var-bowl shows the field over $C$ and $B$.
+In the first there is no $B$, and in the second there is no $C$. Each foot now tells you its own number, and two steps are enough. @fig:var-bowl shows the field over $C$ and $B$.
 
 ::: figure fig:var-bowl {fig=f1-06-bowl width=0.72 interactive=walk-the-bowl}
 The sum of squares over all lines near the best one. The two cuts go through the line with $C = \qty{125.2}{s}$ and $B = \qty{1.4435}{s/mg}$. There the sum is 223 s², and nowhere is it less.
