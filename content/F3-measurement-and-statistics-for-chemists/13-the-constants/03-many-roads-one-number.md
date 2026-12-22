@@ -10,7 +10,7 @@ There is such a road, and it looks like a joke. It is a balance.
 
 A weight hangs on a coil of wire, the coil sits in a magnet, and a current goes through the wire. When the current is right, the coil holds the weight. So a mass is compared with electricity. The electrical standards of today rest on effects of the quantum world, and in all of them there is one constant, the Planck constant $h$. At the end of the work the balance says what $h$ is [@andreas2011]. Such a machine is called a Kibble balance.
 
-But we want $N_\mathrm{A}$, not $h$. Here chemistry gets a present from physics. The *product* $N_\mathrm{A}h$ has been known for a long time and far better than either of the two, because it can be found from other measurements, above all from the colours of the light of hydrogen. In 2015 it was known to 0.7 parts in a thousand million [@azuma2015]. So whoever measures one of the constants has the other for nothing (@fig:con-watt-and-ball).
+But we want $N_\mathrm{A}$, not $h$. Here chemistry gets a present from physics. The *product* $N_\mathrm{A}h$ has been known for a long time, and far better than either of the two. It can be found from other measurements, above all from the colours of the light of hydrogen. In 2015 it was known to 0.7 parts in a thousand million [@azuma2015]. So whoever measures one of the constants has the other for nothing (@fig:con-watt-and-ball).
 
 ::: figure fig:con-watt-and-ball {fig=f3-13-watt-and-ball width=1}
 Two roads to one pair of constants. The drawing shows only the idea; a real balance of this kind has a room of its own.
