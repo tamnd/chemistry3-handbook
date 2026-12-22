@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f4-13-one-molecule-five-words from figs/F4/f4-13-one-molecule-five-words.py, function one_molecule_five_words; fig:wor-five-words -->
-<metadata id="m3-figure">{"name": "f4-13-one-molecule-five-words", "source": "figs/F4/f4-13-one-molecule-five-words.py", "function": "one_molecule_five_words", "labels": ["fig:wor-five-words"], "sha256": "8f9b4ade45a0c42d4b0594d7022b572f6a44b4c361d271a03c44417f43d94a3a", "kind": "structure", "alt": "The skeletal formula of paracetamol in the middle, with five words round it: N-(4-hydroxyphenyl)acetamide by the rules of IUPAC, paracetamol as the international name, acetaminophen in the United States, APAP in small print, and Zanzibrin, the invented brand of one company."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-one-molecule-five-words", "source": "figs/F4/f4-13-one-molecule-five-words.py", "function": "one_molecule_five_words", "labels": ["fig:wor-five-words"], "sha256": "ee387c3de60e6efbe061f78020451c786f10b8316e916569e391579207fa5a47", "kind": "structure", "alt": "The skeletal formula of paracetamol in the middle, with five words round it: N-(4-hydroxyphenyl)acetamide by the rules of IUPAC, paracetamol as the international name, acetaminophen in the United States, APAP in small print, and Zanzibrin, the invented brand of one company."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

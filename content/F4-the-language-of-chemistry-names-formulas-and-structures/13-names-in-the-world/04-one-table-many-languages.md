@@ -26,7 +26,7 @@ The 203 words for sodium in the data set [@wikidataelements2026], sorted by thei
 
 ## The acid maker {#sec:wor-acid-maker}
 
-Oxygen is more fun, because many languages did not borrow the word. They translated it. In 1787 the authors in Paris built *oxygène* from two Greek words, "acid" and "I beget" (Chapter 1). In German this became *Sauerstoff*, sour stuff. The Russian *кислород* is the sour thing that gives birth. In Japan, in 1834, Udagawa Yōan put the sign for acid in front of the sign for element: 酸素.
+Oxygen is more fun, because many languages did not borrow the word. They translated it. In 1787 the authors in Paris built *oxygène* from two Greek words, "acid" and "I beget" (Chapter 1). In German this became *Sauerstoff*, a sour substance. The Russian *кислород* is the sour thing that gives birth. In Japan, in 1834, Udagawa Yōan put the sign for acid in front of the sign for element: 酸素.
 
 ::: figure fig:wor-acid-maker {fig=f4-13-acid-maker width=1}
 Oxygen in twelve languages, with what the word says [@wiktionaryelements2026]. Eight say acid or sour, three go their own way, and Vietnamese has borrowed the sound.

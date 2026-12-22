@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-13-e-numbers from figs/F4/f4-13-e-numbers.py, function e_numbers; fig:wor-e-numbers -->
-<metadata id="m3-figure">{"name": "f4-13-e-numbers", "source": "figs/F4/f4-13-e-numbers.py", "function": "e_numbers", "labels": ["fig:wor-e-numbers"], "sha256": "27ff76b866ca21e07e94b5498b0a76f7442b24b90e7a900cc145485561fbfe6f", "kind": "structure", "alt": "Five cards. E 300: the skeletal formula of ascorbic acid, keeps food fresh. E 330: citric acid, makes food sour. E 500(ii): a sodium ion and a hydrogencarbonate ion, lets dough rise. E 941: nitrogen, two N with a triple bond, takes the place of air. E 948: oxygen, two O with a double bond, also a gas in packages."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-e-numbers", "source": "figs/F4/f4-13-e-numbers.py", "function": "e_numbers", "labels": ["fig:wor-e-numbers"], "sha256": "1f562d5d6e3be527ceb4716fce4bc737b2e18a52c1f5c21770c9042f1bbdd594", "kind": "structure", "alt": "Five cards. E 300: the skeletal formula of ascorbic acid, keeps food fresh. E 330: citric acid, makes food sour. E 500(ii): a sodium ion and a hydrogencarbonate ion, lets dough rise. E 941: nitrogen, two N with a triple bond, takes the place of air. E 948: oxygen, two O with a double bond, also a gas in packages."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

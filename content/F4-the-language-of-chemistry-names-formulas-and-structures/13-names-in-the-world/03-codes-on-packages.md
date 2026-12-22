@@ -76,7 +76,7 @@ The list on an invented cream, and what the words mean.
 
 *Aqua* is water, *parfum* is a scent, and *tocopherol* is vitamin E. *Mentha piperita oil* is the oil of peppermint. *Glycerin* you know as propane-1,2,3-triol. Why Latin? A plant has another name in every village, and the Latin name of the botanist is the same everywhere. It is an old idea, and it is the idea of this whole volume.
 
-One warning goes with the list. A name on it is a name and not a permit. It does not say that somebody has found the substance good or safe [@wikipediainci2026]. For a person with an allergy the list is worth a lot all the same. She learns two or three words from her doctor, and then she can find them on a tube in any country.
+One warning goes with the list. A name on it is a name and not a permit. It does not say that somebody has found the substance good or safe [@wikipediainci2026]. For a person with an allergy the list is worth having all the same. She learns two or three words from her doctor, and then she can find them on a tube in any country.
 
 ::: check chk:codes
 1. A packet says "acid E 270". You find that E 270 is lactic acid. Name it by the rules of Chapter 9.

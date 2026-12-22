@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="180.07pt" viewBox="0 0 377.31 180.07">
 <!-- figure f4-13-repeat-units from figs/F4/f4-13-repeat-units.py, function repeat_units; fig:wor-units -->
-<metadata id="m3-figure">{"name": "f4-13-repeat-units", "source": "figs/F4/f4-13-repeat-units.py", "function": "repeat_units", "labels": ["fig:wor-units"], "sha256": "94e21864016fd9158a8e970c1fcb08b930dcc856319ae013e92292affeaaab7e", "kind": "structure", "alt": "Five pieces in brackets with the letter n. PET, code 1: O, two carbons, O, C with a double line to O, a benzene ring, C with a double line to O. PE, codes 2 and 4: two carbons. PVC, code 3: two carbons, one with Cl. PP, code 5: two carbons, one with a third carbon. PS, code 6: two carbons, one with a benzene ring."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-repeat-units", "source": "figs/F4/f4-13-repeat-units.py", "function": "repeat_units", "labels": ["fig:wor-units"], "sha256": "549ff1f7fae524d5e1c52d50fc1046d571f63f73e3e0de4f340e14e813a4359f", "kind": "structure", "alt": "Five pieces in brackets with the letter n. PET, code 1: O, two carbons, O, C with a double line to O, a benzene ring, C with a double line to O. PE, codes 2 and 4: two carbons. PVC, code 3: two carbons, one with Cl. PP, code 5: two carbons, one with a third carbon. PS, code 6: two carbons, one with a benzene ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

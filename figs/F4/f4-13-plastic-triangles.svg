@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.79pt" height="93.67pt" viewBox="0 0 377.79 93.67">
 <!-- figure f4-13-plastic-triangles from figs/F4/f4-13-plastic-triangles.py, function plastic_triangles; fig:wor-triangles -->
-<metadata id="m3-figure">{"name": "f4-13-plastic-triangles", "source": "figs/F4/f4-13-plastic-triangles.py", "function": "plastic_triangles", "labels": ["fig:wor-triangles"], "sha256": "659992960a2950696b2d8dd8041f726e02e8e7f3f05d3a78976e2762bcdc7fda", "kind": "drawing", "alt": "Seven triangles with a digit, letters and a use. 1, PET, bottles for drinks. 2, PE-HD, milk bottles and caps. 3, PVC, pipes and windows. 4, PE-LD, bags. 5, PP, food boxes and flower pots. 6, PS, foam cups and toys. 7, O, all other plastics."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-plastic-triangles", "source": "figs/F4/f4-13-plastic-triangles.py", "function": "plastic_triangles", "labels": ["fig:wor-triangles"], "sha256": "e458316b8da0040da92b95a1eb4752d7f2e758606d6c9a2c7d6939c9992c7125", "kind": "drawing", "alt": "Seven triangles with a digit, letters and a use. 1, PET, bottles for drinks. 2, PE-HD, milk bottles and caps. 3, PVC, pipes and windows. 4, PE-LD, bags. 5, PP, food boxes and flower pots. 6, PS, foam cups and toys. 7, O, all other plastics."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

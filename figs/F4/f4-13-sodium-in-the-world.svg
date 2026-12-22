@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="122.47pt" viewBox="0 0 302.5 122.47">
 <!-- figure f4-13-sodium-in-the-world from figs/F4/f4-13-sodium-in-the-world.py, function sodium_in_the_world; fig:wor-sodium -->
-<metadata id="m3-figure">{"name": "f4-13-sodium-in-the-world", "source": "figs/F4/f4-13-sodium-in-the-world.py", "function": "sodium_in_the_world", "labels": ["fig:wor-sodium"], "sha256": "b55bcca3e5704ddbda1ad3c032f3af9e3484c1c4600dbbc2c19bc7f1789f5448", "kind": "graph", "alt": "Four bars. Words that begin with natr-: 81. Words that begin with sod-: 101. The Chinese sign: 16. Not placed: 5."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-sodium-in-the-world", "source": "figs/F4/f4-13-sodium-in-the-world.py", "function": "sodium_in_the_world", "labels": ["fig:wor-sodium"], "sha256": "11794f2f3b6edfa2745a1c20fb88830d4b4ac990fe5df196bf033ccc3d49558c", "kind": "graph", "alt": "Four bars. Words that begin with natr-: 81. Words that begin with sod-: 101. The Chinese sign: 16. Not placed: 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

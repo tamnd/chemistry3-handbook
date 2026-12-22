@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-13-milestone-row from figs/F4/f4-13-milestone-row.py, function milestone_row; fig:wor-row -->
-<metadata id="m3-figure">{"name": "f4-13-milestone-row", "source": "figs/F4/f4-13-milestone-row.py", "function": "milestone_row", "labels": ["fig:wor-row"], "sha256": "a274a207397f01950cfb4481c3c716e3d2c25cc62a05efb9afef3341be1a519a", "kind": "structure", "alt": "In the middle, on a dark field, the skeletal formula of vanillin: a benzene ring with CHO, OCH3 and OH. Arrows go to three fields. Formula: C8H8O3. Name: 4-hydroxy-3-methoxybenzaldehyde. Line: O=Cc1ccc(O)c(OC)c1. Below, the key MWOOGOJBHIARFG-UHFFFAOYSA-N as the judge."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-milestone-row", "source": "figs/F4/f4-13-milestone-row.py", "function": "milestone_row", "labels": ["fig:wor-row"], "sha256": "09525267ff8cc6234d1bf2c93d135d927dcb770b3918d61c7f5cdadd2da9af05", "kind": "structure", "alt": "In the middle, on a dark field, the skeletal formula of vanillin: a benzene ring with CHO, OCH3 and OH. Arrows go to three fields. Formula: C8H8O3. Name: 4-hydroxy-3-methoxybenzaldehyde. Line: O=Cc1ccc(O)c(OC)c1. Below, the key MWOOGOJBHIARFG-UHFFFAOYSA-N as the judge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
