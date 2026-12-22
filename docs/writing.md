@@ -89,13 +89,13 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 
 [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md) gives the reasons and the sources.
 
-- **No constant typed by hand.** Write `\const{N_A}`, `\const{R}` or `\const{F}`. `chb` puts in the value, the unit and the uncertainty from `constants.yaml`.
+- **No constant typed by hand.** Write `\const{N_A}`, `\const{R}` or `\const{F}`. `chb` puts in the value, the unit and the uncertainty from `constants/`.
 - **No atomic weight and no thermodynamic value typed by hand** once their registries exist. The registries of elements, substances, reactions and thermodynamic tables are planned (v0.2.0). Until then, give each value its source and year in the text.
 - **Every number has a unit or is marked as a pure number.** Write a number with its unit as `\qty{0.10}{mol/L}`. Never type the space by hand.
 - **SI units, and the units that chemists use beside them:** litre, mol/L, bar, ångström, electronvolt, cm⁻¹ and dalton. Give the conversion at first use. Energies are in kJ/mol; give kcal/mol once, with the factor, where the field uses it. Say what a ppm counts: mass, volume or amount.
 - **A logarithm takes a pure number.** Divide by the unit first: $\ln(k / \mathrm{s^{-1}})$, and pH from an activity, or from a concentration divided by 1 mol/L.
 - **Units are roman, quantities are italic,** as in ISO 80000 and the Green Book of IUPAC. The symbols of elements are roman.
-- **Each symbol is in `quantities.yaml`** with its dimension. A volume that uses another symbol says so in its table of symbols.
+- **Each symbol is in `quantities/`** with its dimension. A volume that uses another symbol says so in its table of symbols.
 - **Each displayed law, model or result has a label.** The check reads its dimensions.
 - **Significant figures follow the level.** At undergraduate level and above, a measured result is a value with its standard uncertainty, as 24.79(5) kJ/mol.
 - **Worked examples keep full precision and round only at the end.** The example block holds the inputs and the formula, and `chb` computes the result again (D11).
@@ -122,7 +122,7 @@ A result far from the accepted value is not a failed lab. Explain how to find th
 
 ### Home labs
 
-- **Only the materials of the kits,** and only the kit of the volume or of a lower level. The kits of the plan are Kitchen, Pharmacy, Measuring, Light, Electric and Models. The allowed list with amounts by age, `style/materials.yaml`, is planned (v0.2.0).
+- **Only the materials of the kits,** and only the kit of the volume or of a lower level. The kits of the plan are Kitchen, Pharmacy, Measuring, Light, Electric and Models. The allowed list, `style/materials.yaml`, has the largest amount and the strongest concentration for each level. `chb` checks a lab against it from v0.2.0.
 - **Glasses on,** from middle school in every lab.
 - **Never mix cleaning products.** Bleach is in no kit. Say why, because this accident hurts people each year.
 - **No strong acids or bases, no drain cleaner, no organic solvents** apart from small amounts of rubbing alcohol with no flame in the room.

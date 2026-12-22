@@ -22,8 +22,8 @@ Thank you for helping. The repository is public, and the smallest contribution c
 ### Numbers and units
 
 - Every number has a unit or is marked as a pure number. SI units throughout, with the conversion at first use of any other unit.
-- No constant typed by hand: write `\const{R}`, and `chb` takes the value from `constants.yaml`.
-- Each displayed equation of a law, a model or a result has a label, and `chb` checks its dimensions from `quantities.yaml`.
+- No constant typed by hand: write `\const{R}`, and `chb` takes the value from `constants/`.
+- Each displayed equation of a law, a model or a result has a label, and `chb` checks its dimensions from `quantities/`.
 - A result has the significant figures that its inputs allow, and from the undergraduate level on, its uncertainty.
 
 ### Formulas, equations and structures
@@ -55,7 +55,7 @@ Each chapter has at least 15 problems on the ladder ★ to ★★★, of five ki
 
 ### Concepts, quantities and figures
 
-Each concept has one home: the section that defines it, with the term in bold. Other places recall it with a concept reference, as `[[activation-energy]]`. Each quantity has one symbol, from `quantities.yaml`. Each figure is a small program in `figs/<code>/`, each simulation a Go program with a test in `sims/<code>/`, and each data set a folder in `data/<code>/` with its fetch script, checksums, licence and citation.
+Each concept has one home: the section that defines it, with the term in bold. Other places recall it with a concept reference, as `[[activation-energy]]`. Each quantity has one symbol, from `quantities/`. Each figure is a small program in `figs/<code>/`, each simulation a Go program with a test in `sims/<code>/`, and each data set a folder in `data/<code>/` with its fetch script, checksums, licence and citation.
 
 ## The workflow of a pull request
 

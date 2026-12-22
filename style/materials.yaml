@@ -1,0 +1,423 @@
+# The materials that a home lab may use (docs/plan/41-experiments.md and docs/plan/52-hazard-policy.md).
+#
+# A material that is not here is not for a home lab. A new material, a larger amount or a stronger solution needs the safety review of docs/plan/52-hazard-policy.md in its own pull request, with a change note of the kind Safety.
+#
+#   name, words      the name in each language, and the words that a text may use for it
+#   kit              the kit that has it. A lab uses the kits of its volume and of the levels below
+#   limits           the largest amount for one reader and one run, and the strongest concentration, for each level. A level that is not named takes the limits of the nearest level below it, and a level below the first one may not use the material
+#   adult            true: a child uses it only with an adult beside it
+#   ghs              the pictograms of the substance, with the source and the date. No entry means that the source has no hazard class for it in this form; it does not mean that the thing is harmless
+#   buy, disposal    where a reader finds it, and how to throw it away
+#   note             the rules that go with it
+#
+# The amounts and the concentrations are decisions of this project, on the safe side. They are not values from a source. No person has reviewed them yet: the author does it before the first home lab is released.
+#
+# Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
+#
+# Fruit, the tea candle, the coin and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+
+# The kitchen kit: elementary and up
+
+water:
+  name: {en: "water", vi: "nước"}
+  kit: kitchen
+  limits:
+    elementary: {amount: any}
+  buy: {en: "the tap", vi: "vòi nước"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+warm-water:
+  name: {en: "warm water, up to 50 °C", vi: "nước ấm, đến 50 °C"}
+  words: {en: ["warm water"], vi: ["nước ấm"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 500 mL}
+  adult: true
+  buy: {en: "the tap", vi: "vòi nước"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Never hotter than 50 °C, because hot water burns the skin. A text with hotter water needs another entry and a review."
+ice:
+  name: {en: "ice", vi: "nước đá"}
+  words: {en: ["ice", "ice cubes"], vi: ["nước đá", "đá viên"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 500 g}
+  buy: {en: "the freezer", vi: "ngăn đá tủ lạnh"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+salt:
+  name: {en: "table salt", vi: "muối ăn"}
+  words: {en: ["salt", "table salt"], vi: ["muối", "muối ăn"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 100 g}
+    middle: {amount: 250 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+sugar:
+  name: {en: "sugar", vi: "đường"}
+  words: {en: ["sugar", "table sugar"], vi: ["đường", "đường ăn"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 100 g}
+    middle: {amount: 250 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+vinegar:
+  name: {en: "vinegar", vi: "giấm"}
+  words: {en: ["vinegar", "white vinegar"], vi: ["giấm", "giấm ăn"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 100 mL, concentration: 5 %}
+    middle: {amount: 250 mL, concentration: 5 %}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Food vinegar only, 5 percent acetic acid or less. Cleaning vinegar and vinegar essence are stronger and are in no kit. Never in one cup with a cleaning product."
+baking-soda:
+  name: {en: "baking soda", vi: "baking soda"}
+  words: {en: ["baking soda", "bicarbonate of soda"], vi: ["baking soda", "muối nở"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 20 g}
+    middle: {amount: 50 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "With an acid it gives off carbon dioxide, so the vessel is always open."
+vegetable-oil:
+  name: {en: "vegetable oil", vi: "dầu ăn"}
+  words: {en: ["oil", "vegetable oil", "cooking oil"], vi: ["dầu ăn", "dầu thực vật"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 50 mL}
+    middle: {amount: 100 mL}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "wipe it up with paper, then the waste bin; not the sink", vi: "thấm bằng giấy rồi bỏ thùng rác; không đổ vào bồn rửa"}
+  note: "Never heated in a lab."
+starch:
+  name: {en: "starch", vi: "tinh bột"}
+  words: {en: ["starch", "corn starch", "potato starch"], vi: ["tinh bột", "bột năng", "bột bắp"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 20 g}
+    middle: {amount: 50 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Use it wet or as a paste. Dry starch is not blown into the air, and never near a flame."
+red-cabbage:
+  name: {en: "red cabbage", vi: "bắp cải tím"}
+  words: {en: ["red cabbage", "red cabbage juice"], vi: ["bắp cải tím", "nước bắp cải tím"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 250 g}
+    middle: {amount: 500 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "An adult cuts it and pours the hot water."
+yeast:
+  name: {en: "dry yeast", vi: "men nở khô"}
+  words: {en: ["yeast", "dry yeast"], vi: ["men nở", "men khô", "men nở khô"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 10 g}
+    middle: {amount: 20 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "It makes gas, so the vessel is always open."
+milk:
+  name: {en: "milk", vi: "sữa"}
+  kit: kitchen
+  limits:
+    elementary: {amount: 200 mL}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+egg:
+  name: {en: "egg", vi: "trứng"}
+  words: {en: ["egg", "eggs", "egg white"], vi: ["trứng", "lòng trắng trứng"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 2 pieces}
+    middle: {amount: 4 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "Wash the hands after each touch of a raw egg."
+fruit:
+  name: {en: "fruit", vi: "trái cây"}
+  words: {en: ["fruit", "apple", "apple slice", "lemon", "lemon juice"], vi: ["trái cây", "quả táo", "lát táo", "quả chanh", "nước chanh"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 500 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "An adult cuts it."
+steel-wool:
+  name: {en: "steel wool", vi: "bùi nhùi thép"}
+  words: {en: ["steel wool"], vi: ["bùi nhùi thép", "len thép"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 10 g}
+  adult: true
+  buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "It cuts the skin, so wear gloves. It burns, so keep it away from flames and from the poles of a battery. Wool with soap is not for a lab."
+coffee-filter:
+  name: {en: "coffee filter", vi: "giấy lọc cà phê"}
+  words: {en: ["coffee filter", "coffee filters", "filter paper"], vi: ["giấy lọc cà phê", "giấy lọc"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 20 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+candle:
+  name: {en: "tea candle", vi: "nến tealight"}
+  words: {en: ["candle", "tea candle"], vi: ["nến", "nến tealight"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 1 piece}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "The only flame of a home lab, with an adult in the room and a cup of water beside it. No rubbing alcohol, oil or paper on the same table."
+coin:
+  name: {en: "coin", vi: "đồng xu"}
+  words: {en: ["coin", "coins"], vi: ["đồng xu", "xu"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 20 pieces}
+  buy: {en: "the purse", vi: "ví tiền"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "A small part: not for a child under three years in the room."
+
+# The pharmacy kit: middle and up
+
+vitamin-c:
+  name: {en: "vitamin C tablet", vi: "viên vitamin C"}
+  words: {en: ["vitamin C", "vitamin C tablet", "vitamin C tablets"], vi: ["vitamin C", "viên vitamin C"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 3 tablets}
+    high: {amount: 5 tablets}
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "A tablet of a lab is not eaten."
+hydrogen-peroxide:
+  name: {en: "hydrogen peroxide, 3 percent", vi: "nước oxy già 3 %"}
+  words: {en: ["hydrogen peroxide"], vi: ["hydrogen peroxide", "nước oxy già", "oxy già"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 50 mL, concentration: 3 %}
+    high: {amount: 100 mL, concentration: 3 %}
+    undergraduate: {amount: 250 mL, concentration: 3 %}
+  adult: true
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "3 percent only, as the pharmacy sells it. Stronger solutions, as those for hair, are in no kit. It gives off oxygen, so the vessel is always open. The regulation gives no hazard statement below 5 percent (index 008-003-00-9)."
+iodine-tincture:
+  name: {en: "iodine tincture", vi: "cồn iodine"}
+  words: {en: ["iodine tincture", "tincture of iodine", "iodine drops"], vi: ["cồn iodine", "cồn i-ốt", "cồn iốt"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 10 drops, concentration: 2 %}
+    high: {amount: 20 drops, concentration: 2 %}
+    undergraduate: {amount: 5 mL, concentration: 2 %}
+  adult: true
+  ghs: [GHS02, GHS07, GHS09]
+  source: "CLP Regulation (EC) No 1272/2008, Annex VI, consolidated text of 2026-07-01, index 053-001-00-3 (iodine) and 603-002-00-5 (ethanol)"
+  looked: 2026-12-22
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "add vitamin C until the colour is gone, then the sink with water", vi: "cho vitamin C đến khi mất màu, rồi đổ vào bồn rửa, xả nước"}
+  note: "The pictograms are those of iodine and ethanol, and a pack can have fewer. In drops, with gloves; it stains, and vitamin C takes the stain away. Not for a person with an allergy to iodine. Never with ammonia or a cleaning product."
+citric-acid:
+  name: {en: "citric acid", vi: "citric acid"}
+  words: {en: ["citric acid"], vi: ["citric acid", "axit chanh"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 20 g, concentration: 10 %}
+    high: {amount: 50 g, concentration: 20 %}
+  ghs: [GHS07]
+  source: "CLP Regulation (EC) No 1272/2008, Annex VI, consolidated text of 2026-07-01, index 607-750-00-3"
+  looked: 2026-12-22
+  buy: {en: "a shop for baking", vi: "cửa hàng đồ làm bánh"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "The powder irritates the eyes: glasses on. The concentration is that of the solution."
+washing-soda:
+  name: {en: "washing soda", vi: "washing soda"}
+  words: {en: ["washing soda", "sodium carbonate"], vi: ["washing soda", "sodium carbonate", "xô-đa giặt"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 20 g, concentration: 10 %}
+    high: {amount: 50 g, concentration: 10 %}
+  ghs: [GHS07]
+  source: "CLP Regulation (EC) No 1272/2008, Annex VI, consolidated text of 2026-07-01, index 011-005-00-2"
+  looked: 2026-12-22
+  buy: {en: "a shop for household goods", vi: "cửa hàng đồ gia dụng"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "It irritates the eyes: glasses and gloves on. Pure washing soda, not a washing powder."
+epsom-salt:
+  name: {en: "Epsom salt", vi: "muối Epsom"}
+  words: {en: ["Epsom salt", "magnesium sulfate"], vi: ["muối Epsom", "magnesium sulfate"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 50 g}
+    high: {amount: 100 g}
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "It is a medicine too, so nobody tastes it."
+rubbing-alcohol:
+  name: {en: "rubbing alcohol", vi: "cồn y tế"}
+  words: {en: ["rubbing alcohol", "isopropyl alcohol"], vi: ["cồn y tế", "cồn 70 độ", "cồn 70°"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 20 mL, concentration: 70 %}
+    high: {amount: 50 mL, concentration: 70 %}
+  adult: true
+  ghs: [GHS02, GHS07]
+  source: "CLP Regulation (EC) No 1272/2008, Annex VI, consolidated text of 2026-07-01, index 603-117-00-0 (propan-2-ol) and 603-002-00-5 (ethanol)"
+  looked: 2026-12-22
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "No flame and no spark in the room, and the window open. Never in a warm water bath with a flame. Never with a cleaning product."
+food-colour:
+  name: {en: "food colour", vi: "màu thực phẩm"}
+  words: {en: ["food colour", "food colours", "food coloring"], vi: ["màu thực phẩm", "phẩm màu thực phẩm"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 5 mL}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "It stains cloth."
+gloves:
+  name: {en: "gloves", vi: "găng tay"}
+  words: {en: ["gloves"], vi: ["găng tay"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 2 pieces}
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+safety-glasses:
+  name: {en: "safety glasses", vi: "kính bảo hộ"}
+  words: {en: ["safety glasses"], vi: ["kính bảo hộ"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 1 piece}
+  buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+
+# The measuring kit: middle and up
+
+ph-paper:
+  name: {en: "pH paper", vi: "giấy pH"}
+  words: {en: ["pH paper", "pH strips"], vi: ["giấy pH", "giấy đo pH"]}
+  kit: measuring
+  limits:
+    middle: {amount: 50 pieces}
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+syringe:
+  name: {en: "plastic syringe without a needle", vi: "ống tiêm nhựa không kim"}
+  words: {en: ["syringe", "syringes"], vi: ["ống tiêm", "ống tiêm không kim"]}
+  kit: measuring
+  limits:
+    middle: {amount: 4 pieces}
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas."
+
+# The light kit: high and up
+
+led:
+  name: {en: "white LED, 3 V", vi: "đèn LED trắng 3 V"}
+  words: {en: ["LED", "LEDs", "white LED"], vi: ["đèn LED", "LED"]}
+  kit: light
+  limits:
+    high: {amount: 5 pieces}
+  buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
+  disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
+  note: "Nobody looks into the light from near."
+diffraction-film:
+  name: {en: "diffraction grating film", vi: "phim cách tử nhiễu xạ"}
+  words: {en: ["diffraction grating", "diffraction grating film"], vi: ["cách tử nhiễu xạ", "phim cách tử"]}
+  kit: light
+  limits:
+    middle: {amount: 2 pieces}
+  buy: {en: "a shop for teaching materials", vi: "cửa hàng thiết bị dạy học"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Never look at the sun through it."
+
+# The electric kit: high and up
+
+battery-1-5-v:
+  name: {en: "1.5 V battery", vi: "pin 1,5 V"}
+  words: {en: ["1.5 V battery", "1.5 V batteries"], vi: ["pin 1,5 V"]}
+  kit: electric
+  limits:
+    high: {amount: 4 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the collection of old batteries", vi: "điểm thu gom pin cũ"}
+  note: "Never charged, opened or joined pole to pole with a wire. Button cells and lithium cells are in no kit."
+battery-9-v:
+  name: {en: "9 V battery", vi: "pin 9 V"}
+  words: {en: ["9 V battery", "9 V batteries"], vi: ["pin 9 V"]}
+  kit: electric
+  limits:
+    high: {amount: 1 piece}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the collection of old batteries", vi: "điểm thu gom pin cũ"}
+  note: "Never joined pole to pole. Electrolysis only in water with washing soda or Epsom salt, never in salt water, in an open vessel with the window open and no flame."
+pencil-lead:
+  name: {en: "pencil lead", vi: "ruột bút chì"}
+  words: {en: ["pencil lead", "pencil leads"], vi: ["ruột bút chì", "ruột chì"]}
+  kit: electric
+  limits:
+    high: {amount: 10 pieces}
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "It is graphite and clay, with no lead in it."
+copper-strip:
+  name: {en: "copper strip", vi: "lá đồng"}
+  words: {en: ["copper strip", "copper strips", "copper wire"], vi: ["lá đồng", "thanh đồng", "dây đồng"]}
+  kit: electric
+  limits:
+    high: {amount: 4 pieces}
+  buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Sharp edges. The water of the cell goes to the sink with much water."
+zinc-strip:
+  name: {en: "zinc strip", vi: "lá kẽm"}
+  words: {en: ["zinc strip", "zinc strips"], vi: ["lá kẽm", "thanh kẽm"]}
+  kit: electric
+  limits:
+    high: {amount: 4 pieces}
+  buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "A strip, never powder. Sharp edges. Only with food vinegar, lemon juice or salt water."
+
+# The models kit: middle and up
+
+clay:
+  name: {en: "modelling clay", vi: "đất nặn"}
+  words: {en: ["clay", "modelling clay"], vi: ["đất nặn"]}
+  kit: models
+  limits:
+    middle: {amount: 200 g}
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+toothpicks:
+  name: {en: "toothpicks", vi: "tăm"}
+  words: {en: ["toothpick", "toothpicks"], vi: ["tăm", "que tăm"]}
+  kit: models
+  limits:
+    middle: {amount: 50 pieces}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "They are sharp."
+balloon:
+  name: {en: "balloon", vi: "bóng bay"}
+  words: {en: ["balloon", "balloons"], vi: ["bóng bay"]}
+  kit: models
+  limits:
+    middle: {amount: 10 pieces}
+  adult: true
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "A small part: a piece of a balloon can choke a small child. Not for a person with an allergy to latex."

@@ -11,7 +11,8 @@
 #   home    the volume that defines the term
 #   source  the source of the Vietnamese term, in this order: GDPT 2018 (the chemistry and science textbooks
 #           of the 2018 school programme), university textbooks (the standard Vietnamese university
-#           textbooks of chemistry), TCVN (the Vietnamese standards, for units and hazard statements)
+#           textbooks of chemistry), TCVN (the Vietnamese standards, for units and hazard statements).
+#           "choice of this project" is a term that no source has fixed yet, with the reason in the note
 #   note    optional: the sense of the term, or other terms in use and why this one was chosen
 #   kept    optional: true when the English word is kept
 
@@ -350,6 +351,11 @@ entries:
     vi: tốc độ phản ứng
     home: P2
     source: GDPT 2018
+  - en: half-life
+    vi: chu kỳ bán huỷ
+    home: P2
+    source: choice of this project
+    note: "the half-life of a reaction: huỷ, because a substance is used up. Chu kỳ bán rã is only for radioactive decay. The spelling follows docs/languages.md: huỷ, as in thuỷ ngân. No school or university textbook was opened for this term yet"
   - en: rate constant
     vi: hằng số tốc độ phản ứng
     home: P2
@@ -420,6 +426,12 @@ entries:
     vi: phương trình Nernst
     home: P7
     source: university textbooks
+  # P10 Nuclear and Radiochemistry
+  - en: radioactive half-life
+    vi: chu kỳ bán rã
+    home: P10
+    source: choice of this project
+    note: "only for radioactive decay; the half-life of a reaction is chu kỳ bán huỷ. The Vietnamese Wikipedia uses bán rã for nuclides"
   # Q1 Quantum Chemistry
   - en: Pauli principle
     vi: nguyên lí Pauli

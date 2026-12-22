@@ -1,0 +1,58 @@
+# SI defining constants (constants/README.md)
+
+Delta_nu_Cs:
+  symbol: '\Delta\nu_\mathrm{Cs}'
+  name: hyperfine transition frequency of Cs-133
+  value: "9192631770"
+  uncertainty: exact
+  unit: Hz
+  source: SI
+  version: "9th edition, 2019"
+c:
+  symbol: 'c'
+  name: speed of light in vacuum
+  value: "299792458"
+  uncertainty: exact
+  unit: m/s
+  source: SI
+  version: "9th edition, 2019"
+h:
+  symbol: 'h'
+  name: Planck constant
+  value: "6.62607015e-34"
+  uncertainty: exact
+  unit: J s
+  source: SI
+  version: "9th edition, 2019"
+e:
+  symbol: 'e'
+  name: elementary charge
+  value: "1.602176634e-19"
+  uncertainty: exact
+  unit: C
+  source: SI
+  version: "9th edition, 2019"
+k_B:
+  symbol: 'k_\mathrm{B}'
+  name: Boltzmann constant
+  value: "1.380649e-23"
+  uncertainty: exact
+  unit: J/K
+  source: SI
+  version: "9th edition, 2019"
+N_A:
+  symbol: 'N_\mathrm{A}'
+  name: Avogadro constant
+  value: "6.02214076e23"
+  uncertainty: exact
+  unit: mol^-1
+  source: SI
+  version: "9th edition, 2019"
+K_cd:
+  symbol: 'K_\mathrm{cd}'
+  name: luminous efficacy
+  value: "683"
+  uncertainty: exact
+  unit: lm/W
+  source: SI
+  version: "9th edition, 2019"

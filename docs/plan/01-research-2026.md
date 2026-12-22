@@ -1109,7 +1109,7 @@ These stay out until somebody finds a primary source: a long chain of uranium wi
 | "Proved in Lean" is easy to say | We say it only after our own build and `#print axioms` | 43-lean.md |
 | NIST databases have terms of their own | Link, and cite single values; ask in writing for more | 44-numbers-and-data.md |
 | Atomic weights are intervals for some elements | Both the interval and the abridged value are stored | 44-numbers-and-data.md |
-| New CODATA values are due | Typed once in `constants.yaml`, so that one pull request changes them | 44-numbers-and-data.md |
+| New CODATA values are due | Typed once in `constants/`, so that one pull request changes them | 44-numbers-and-data.md |
 | Formulas on the web are read badly by screen readers | `chb` writes MathML from its own parser of formulas, which also checks the balance | 42-figures-and-code.md, 45-architecture.md |
 | Forty results are new since 2020 | Each has a volume in section 19 | the shelf files |
 | Famous claims were retracted or remain in dispute | Section 20 is a list of sentences that no book prints; F13 teaches from the cases in section 16 | F13, X8 |

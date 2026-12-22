@@ -52,7 +52,7 @@ The source format of the sister series (fenced blocks with a kind and a label) g
 | `substance` | A box about one substance: what it looks like, its structure, where it is met, its hazards | The record in `substances/` |
 | `law` | A law with its domain of validity | Units of each side; a link to the measurement that tests it |
 | `model` | A model: its assumptions, what it predicts, where it fails | Assumptions listed; a section that tests it |
-| `definition` | A quantity or a term: symbol, unit, meaning | The symbol and unit match `quantities.yaml` (IUPAC Green Book) |
+| `definition` | A quantity or a term: symbol, unit, meaning | The symbol and unit match `quantities/` (IUPAC Green Book) |
 | `derivation` | A derivation, step by step, with what each step uses | Dimensions of each step; the Lean tie where one exists |
 | `example` | A worked example with numbers | Each number computed again by the build |
 | `experiment` | A historic or modern experiment: who, when, the setup, the result with its uncertainty | Source cited |
