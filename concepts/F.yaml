@@ -240,8 +240,22 @@
     vi: mối nguy hiểm
   forms:
     en: [hazards]
-  home: F2/01-what-could-go-wrong
+  home: F2/01-what-could-go-wrong/02-hazard-and-risk
   prerequisites: []
+- id: exposure
+  term:
+    en: exposure
+    vi: sự phơi nhiễm
+  home: F2/01-what-could-go-wrong/02-hazard-and-risk
+  prerequisites: [hazard]
+- id: risk-assessment
+  term:
+    en: risk assessment
+    vi: đánh giá rủi ro
+  forms:
+    en: [risk assessments]
+  home: F2/01-what-could-go-wrong/02-hazard-and-risk
+  prerequisites: [hazard, exposure]
 - id: ghs-pictogram
   term:
     en: GHS pictogram
