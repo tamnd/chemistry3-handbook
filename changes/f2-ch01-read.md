@@ -1,1 +1,0 @@
-- Fixed: F2 Chapter 1, four small marks of the second reading: the rubber band has its right name, the broken arrows have the right caption, the students and the 30 grams are told as in the report, and the problem about the grid names the sums for which it holds.

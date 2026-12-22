@@ -1,2 +1,0 @@
-- Fixed: F1 Chapter 2, four references to a section are links now, and the lab with the emanation answers its own question about the pattern of the residuals.
-- Fixed: F1 Chapter 5, two answers: the area from the formula for a bell is 494, and half of the work against the attraction is done when the distance has doubled.
