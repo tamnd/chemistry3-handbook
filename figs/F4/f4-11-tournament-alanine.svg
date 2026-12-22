@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-11-tournament-alanine from figs/F4/f4-11-tournament-alanine.py, function tournament_alanine; fig:han-alanine -->
-<metadata id="m3-figure">{"name": "f4-11-tournament-alanine", "source": "figs/F4/f4-11-tournament-alanine.py", "function": "tournament_alanine", "labels": ["fig:han-alanine"], "sha256": "6c1dd59bf26d09ea34c196c47ea1015d4096a57dbb2a82b9ca26fe43897f86a1", "kind": "drawing", "alt": "A carbon atom with four groups, and beside it a table with four rows. Nitrogen has rank 1. The two carbon atoms are equal in the first sphere. In the second, COOH has O, O, O and rank 2, and CH3 has H, H, H and rank 3. Hydrogen has rank 4."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-tournament-alanine", "source": "figs/F4/f4-11-tournament-alanine.py", "function": "tournament_alanine", "labels": ["fig:han-alanine"], "sha256": "d25cb1ffe68f73e99d7148e0e31d4705162b02ae451fdb5ec94ec478284179d5", "kind": "drawing", "alt": "A carbon atom with four groups, and beside it a table with four rows. Nitrogen has rank 1. The two carbon atoms are equal in the first sphere. In the second, COOH has O, O, O and rank 2, and CH3 has H, H, H and rank 3. Hydrogen has rank 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure f4-12-caffeine-walk from figs/F4/f4-12-caffeine-walk.py, function caffeine_walk; fig:smi-caffeine -->
-<metadata id="m3-figure">{"name": "f4-12-caffeine-walk", "source": "figs/F4/f4-12-caffeine-walk.py", "function": "caffeine_walk", "labels": ["fig:smi-caffeine"], "sha256": "86ee6efc3c8d0ad768d9c8bc5bf603b89c4daeec42808cb05923c0d30417f06f", "kind": "drawing", "alt": "The fourteen atoms of caffeine with a walk of thirteen arrows. It goes from a methyl group to a nitrogen, round the ring of five, then round the ring of six with two short side trips to oxygens and one to a methyl group, and ends at the last methyl group. Two bonds are cut, and their ends have the digits 1 and 2. Under the picture stands the whole line, and under each atom its place in the walk."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-caffeine-walk", "source": "figs/F4/f4-12-caffeine-walk.py", "function": "caffeine_walk", "labels": ["fig:smi-caffeine"], "sha256": "67dbe2ec14e6a93969a07e233e8fb6d5f1f4439a290aba538dcaf7619648ebc3", "kind": "drawing", "alt": "The fourteen atoms of caffeine with a walk of thirteen arrows. It goes from a methyl group to a nitrogen, round the ring of five, then round the ring of six with two short side trips to oxygens and one to a methyl group, and ends at the last methyl group. Two bonds are cut, and their ends have the digits 1 and 2. Under the picture stands the whole line, and under each atom its place in the walk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

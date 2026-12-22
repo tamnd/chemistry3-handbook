@@ -210,6 +210,11 @@ def note(c, p, words, color="mutedtext", **kw):
     c.text(p, rf"\strut {words}", color=color, **kw)
 
 
+def card(c, x0, y0, x1, y1, color="ink", fill="white"):
+    """A label or a sheet of paper."""
+    c.rounded_rect(x0, y0, x1, y1, 0.12, fill=fill, color=color, width=0.8)
+
+
 DEPTH = {"-": 0.0, "w": 0.8, "h": -0.8, "~": 0.0}
 
 
@@ -234,7 +239,7 @@ def centre(c, at, groups, want=None, size=0.85, ranks=True, turn=False, corner=T
             w = width(k)
             own = box[2] - box[0]
             far = (own / 2 + 0.24) if abs(math.cos(math.radians(a))) < 0.35 else 0
-            q = end + (0, away * (1 if math.sin(math.radians(a)) > -0.05 else -1))
+            q = end + (0, away * (1 if math.sin(math.radians(a)) > -0.3 else -1))
             if far and w > own + 0.05:
                 q = end + (0, away * (1 if math.sin(math.radians(a)) > 0 else -1))
             badge(c, q, rank[k])
@@ -242,7 +247,12 @@ def centre(c, at, groups, want=None, size=0.85, ranks=True, turn=False, corner=T
         c.circle(o, 0.05, n=16, color="ink", fill="ink")
     if turn:
         three = [groups[k][0] for k in order(tuple(groups))[:3]]
-        around(c, o, three, drawn(groups) == "R", 0.42 * size)
+        around(c, o, three, clockwise(*three), 0.42 * size)
+
+
+def clockwise(a, b, over):
+    """True when the way on the paper from the angle a over b to the third angle goes with the clock."""
+    return (a - b) % 360 < (a - over) % 360
 
 
 def around(c, o, angles, clock, r, color=None, width=1.6, gap=14):
@@ -255,6 +265,42 @@ def around(c, o, angles, clock, r, color=None, width=1.6, gap=14):
     color = color or (GOOD if clock else BAD)
     c.path(pts[:-5], color=color, width=width)
     c.arrow(tuple(pts[-9]), tuple(pts[-1]), color=color, width=width)
+
+
+def higher(a, b):
+    """The one of two group names that has the higher rank at the end of a double bond, None when they are equal."""
+    if a == b:
+        return None
+    if "H" in (a, b):
+        return b if a == "H" else a
+    first = branches(of_groups(SMILES[a], SMILES[b]), 0)[0].index
+    return a if first == 1 else b
+
+
+def sides(left, right):
+    """E or Z of a double bond that lies across the page. left and right are (group above, group below)."""
+    p, q = higher(*left), higher(*right)
+    if p is None or q is None:
+        return None
+    return "Z" if left.index(p) == right.index(q) else "E"
+
+
+def double(c, at, left, right, want, size=0.85, ranks=True, half=0.5, gap=0.075):
+    """A double bond across the page with four groups, and the higher one of each end marked. want is E, Z or None."""
+    if sides(left, right) != want:
+        raise ValueError(f"the drawing shows {sides(left, right)}, and the figure says {want}: {left} {right}")
+    o = np.asarray(at, float)
+    for y in (gap, -gap):
+        c.segment(o + (-half, y), o + (half, y), width=1.0)
+    for s, two in ((-1, left), (1, right)):
+        for up, name in zip((1, -1), two):
+            a = 90 - s * 90 + s * up * 60
+            p = o + (s * half, 0)
+            end = p + polar(a, size)
+            box = group(c, end, name, "left" if s < 0 else "right")
+            bond(c, p, end - clear(end, p, box) * unit(end - p), "-")
+            if ranks and higher(*two) == name:
+                badge(c, end + (0, 0.36 * up), 1)
 
 
 # ------------------------------------------------------------------------------------------------ the tournament
@@ -322,5 +368,5 @@ def tournament(c, at, four, names, step=(1.35, 1.75, 1.75), row=0.78, heads=True
     return ys, xs, end
 
 
-__all__ = ["BAD", "GOOD", "GROUPS", "PLACE", "around", "badge", "branches", "centre", "centres", "decided", "disc", "drawn", "e_or_z",
-           "ends_of", "in_space", "letter", "lying", "note", "molecules", "of_groups", "order", "page", "ranked", "sets", "sphere", "tint", "tournament", "turns", "PT"]
+__all__ = ["BAD", "GOOD", "GROUPS", "PLACE", "around", "badge", "branches", "card", "centre", "centres", "clockwise", "decided", "disc", "double", "drawn", "e_or_z",
+           "ends_of", "higher", "in_space", "letter", "lying", "note", "molecules", "of_groups", "order", "page", "ranked", "sets", "sides", "sphere", "tint", "tournament", "turns", "PT"]

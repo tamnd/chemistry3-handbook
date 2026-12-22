@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-12-two-rings-two-numbers from figs/F4/f4-12-two-rings-two-numbers.py, function two_rings; fig:smi-two-rings -->
-<metadata id="m3-figure">{"name": "f4-12-two-rings-two-numbers", "source": "figs/F4/f4-12-two-rings-two-numbers.py", "function": "two_rings", "labels": ["fig:smi-two-rings"], "sha256": "761b20cfa8e45e8ad33155c4a21c3f97b1ae720d4131aa567f293859a79f2533", "kind": "drawing", "alt": "Left the skeleton of naphthalene. In the middle its ten carbons with a walk of nine arrows round the outside. Two bonds are cut: one in the outer edge, with the digit 1 at both ends, and the shared bond in the middle, with the digit 2. Right the line with two arcs that join the equal digits."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-two-rings-two-numbers", "source": "figs/F4/f4-12-two-rings-two-numbers.py", "function": "two_rings", "labels": ["fig:smi-two-rings"], "sha256": "cbb8d19d089979b9ac3e4a241481bc6df638dcdd00728b5d4b7ea7c1e1a66d3d", "kind": "drawing", "alt": "Left the skeleton of naphthalene. In the middle its ten carbons with a walk of nine arrows round the outside. Two bonds are cut: one in the outer edge, with the digit 1 at both ends, and the shared bond in the middle, with the digit 2. Right the line with two arcs that join the equal digits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

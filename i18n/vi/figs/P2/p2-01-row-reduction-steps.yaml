@@ -1,0 +1,5 @@
+"(a) the count of the atoms": "(a) phép đếm các nguyên tử"
+"(b) clear the first column": "(b) làm sạch cột thứ nhất"
+"(c) swap two rows": "(c) đổi chỗ hai hàng"
+"(d) clear the third column": "(d) làm sạch cột thứ ba"
+"Four tables of three rows and four columns. (a) The start, 2 0 1 0, 6 0 0 2, 1 2 2 1. (b) The first column has zeros under the 2. (c) The second and the third row have changed places. (d) The end, 3 0 0 1, 0 1 0 1, 0 0 3 -2: each of the first three columns has one number that is not zero.": "Bốn bảng, mỗi bảng ba hàng và bốn cột. (a) Lúc đầu, 2 0 1 0, 6 0 0 2, 1 2 2 1. (b) Cột thứ nhất có số không ở dưới số 2. (c) Hàng thứ hai và hàng thứ ba đã đổi chỗ. (d) Lúc cuối, 3 0 0 1, 0 1 0 1, 0 0 3 -2: mỗi cột trong ba cột đầu chỉ có một số khác không."

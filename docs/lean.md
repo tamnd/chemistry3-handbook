@@ -2,7 +2,7 @@
 
 This page tells a writer what Lean means for the Markdown of Chemistry 3.0. The Lean source is in [tamnd/chemistry3-lean](https://github.com/tamnd/chemistry3-lean), on Mathlib and Physlib. The reasons are in [plan/43-lean.md](plan/43-lean.md).
 
-**Today:** chemistry3-lean has the pins, the attribute `book`, the programs that write `book.json` and check the axioms, and their tests. It has no statement of chemistry yet. The first Lean boxes come with v0.3.0. The statements on this page are therefore the plan, not a list of what is proved.
+**Today:** the statements with a proof are the entries of `lean/book.json`, which comes from the release of chemistry3-lean that `EDITION` names. An example on this page is a plan until its label is in that file.
 
 ## 1. What Lean checks and what it does not
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.4pt" height="153.67pt" viewBox="0 0 274.4 153.67">
 <!-- figure f3-02-cube-of-factors from figs/F3/f3-02-cube-of-factors.py, function cube_of_factors; fig:usi-cube-of-factors -->
-<metadata id="m3-figure">{"name": "f3-02-cube-of-factors", "source": "figs/F3/f3-02-cube-of-factors.py", "function": "cube_of_factors", "labels": ["fig:usi-cube-of-factors"], "sha256": "d0949da39afdb00b6167d995fa02b391e21f4dd1a2771ecc37c4454c342eb146", "kind": "drawing", "alt": "A cube with lines on its three faces that cut each edge into ten parts. The front edge says 10 centimetres, the top face 100 square centimetres, the whole cube 1000 cubic centimetres. One small cube at a corner is coloured: 1 cubic centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-cube-of-factors", "source": "figs/F3/f3-02-cube-of-factors.py", "function": "cube_of_factors", "labels": ["fig:usi-cube-of-factors"], "sha256": "4d897d99eb69b56bdb40279fa40184e7c4dedc6315adad9a312296c8bb21b8e4", "kind": "drawing", "alt": "A cube with lines on its three faces that cut each edge into ten parts. The front edge says 10 centimetres, the top face 100 square centimetres, the whole cube 1000 cubic centimetres. One small cube at a corner is coloured: 1 cubic centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

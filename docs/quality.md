@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.7.
+These checks are in chb 0.1.8.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ These checks are in chb 0.1.7.
 | Web reader | P001, P002 | A page that the reader cannot make |
 | Listings | X001 | A Go listing that is not a copy of its file |
 | Science blocks | K001 to K014 | A reaction that does not balance or that names a species without a record; steps of a mechanism that do not add up to the reaction; a law whose evidence does not exist; an experiment without a source; a simulation without a program and a test file; a misconception that nothing settles |
-| Safety | H001 to H007 | A home lab without a safety box, or a box that does not say how to throw things away and whom to call; a children's activity with heat, a sharp tool or small parts and no "with an adult"; a thing from the never list; a material that `style/materials.yaml` does not allow; missing pictograms; a file that touches `style/restricted.yaml` without a safety review |
+| Safety | H001 to H008 | A home lab without a safety box, or a box that does not say how to throw things away and whom to call; a children's activity with heat, a sharp tool or small parts and no "with an adult"; a thing from the never list; a material that `style/materials.yaml` does not allow; missing pictograms; a file that touches `style/restricted.yaml` without a safety review; an order to the reader outside a lab with a thing that asks for care, as "Put a piece of aluminium into a solution with copper ions" (H008, a warning, only in English) |
 | Formulas and equations | Q001 to Q004 | A formula that does not parse; an equation that does not balance in atoms or in charge; a stated oxidation number that is wrong |
 | Substances and elements | D001 to D008 | A formula that does not fit the structure of the record; a wrong check digit in a CAS number or an InChIKey; a hazard statement without its pictogram; a name that is missing in one language; an atomic weight that is not the one of `elements.yaml` |
 | Structures and mechanisms | M001, M002 | A structure whose electrons, charges or hands do not agree; arrows that do not give the next state of the mechanism |

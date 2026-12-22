@@ -107,7 +107,7 @@ $24 \pm 7$ percent and $44 \pm 6$ percent. The gap is $20 \pm 10$ percent, 2.1 t
 ::: solution exr:eha-taught-or-own
 The shares are $8/34 = 0.235$ and $29/66 = 0.439$. Their uncertainties are
 $$ \sqrt{\frac{0.235 \times 0.765}{34}} = 0.073, \qquad \sqrt{\frac{0.439 \times 0.561}{66}} = 0.061. $$
-The gap is 0.204, and its uncertainty is $\sqrt{0.073^2 + 0.061^2} = 0.095$. That is 2.1 times. In the words of @sec:eha-five-steps you may trust it enough to act on it, because the better way costs nothing.
+The gap is 0.204, and its uncertainty is $\sqrt{0.073^2 + 0.061^2} = 0.095$. That is 2.1 times. That is no proof, but you may act on it, because the better way costs nothing.
 
 We also tried it with a program. It took 100 people, 37 of them with a spot, and dealt them out by chance into groups of 34 and 66, many thousand times. A gap of this size in this direction came up in 3 or 4 of 100 deals.
 
@@ -214,7 +214,7 @@ and with the 1 this is $T(k)$. At the outside $1 + T(1) = 1 + L^2 - 1 = L^2 = T(
 
 So a film of 10 places takes 100 steps as a mean, and one of 20 places takes 400. Two equal films are four times as good as one. We let a program walk through them 4000 times each, and it needed 99 and 399.
 
-Why do the times not add? They would, if there were a door between the films that lets nobody back. But a molecule that has made one step into the second film easily goes back into the first one, and it does so again and again. If somebody took away each molecule that comes out of the first film, two films would hold for $2L^2$ steps.
+Why do the times not add? They would, if there were a door between the films that lets nobody back, and then two films would hold for $2L^2$ steps. But a molecule that has made one step into the second film easily goes back into the first one, and it does so again and again.
 
 The breakthrough time is not a mean. It belongs to the first molecules that a test can find. But they walk on the same line with the same steps, so their time grows with the square too.
 :::

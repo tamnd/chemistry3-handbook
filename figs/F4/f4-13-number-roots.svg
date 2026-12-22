@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f4-13-number-roots from figs/F4/f4-13-number-roots.py, function number_roots; fig:wor-roots -->
-<metadata id="m3-figure">{"name": "f4-13-number-roots", "source": "figs/F4/f4-13-number-roots.py", "function": "number_roots", "labels": ["fig:wor-roots"], "sha256": "d141251f06127732021e5573943be6f37bf7137fcc1dadd3aecd4473684b63a0", "kind": "drawing", "alt": "Ten digits and their roots: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex, 7 sept, 8 oct, 9 enn. Below, element 117: un, un, sept and the ending ium make ununseptium, symbol Uus."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-number-roots", "source": "figs/F4/f4-13-number-roots.py", "function": "number_roots", "labels": ["fig:wor-roots"], "sha256": "de4b9120a14a5e433cae495e6f007bd03c262f439c0ca9634500c8b842c5c095", "kind": "drawing", "alt": "Ten digits and their roots: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex, 7 sept, 8 oct, 9 enn. Below, element 117: un, un, sept and the ending ium make ununseptium, symbol Uus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

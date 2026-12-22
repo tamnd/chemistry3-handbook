@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f4-13-paracetamol-cut-two-ways from figs/F4/f4-13-paracetamol-cut-two-ways.py, function paracetamol_cut_two_ways; fig:wor-cut -->
-<metadata id="m3-figure">{"name": "f4-13-paracetamol-cut-two-ways", "source": "figs/F4/f4-13-paracetamol-cut-two-ways.py", "function": "paracetamol_cut_two_ways", "labels": ["fig:wor-cut"], "sha256": "f6da1ce8aad9f42cd1d9ba6bc32d8bdd74d50a6828e4a3ba1e451c81485c9398", "kind": "drawing", "alt": "The word para-acetylaminophenol twice, letter by letter. In the first row the letters par, acet, am and ol are marked, and they make paracetamol. In the second row acet, amino and phen are marked, and they make acetaminophen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-paracetamol-cut-two-ways", "source": "figs/F4/f4-13-paracetamol-cut-two-ways.py", "function": "paracetamol_cut_two_ways", "labels": ["fig:wor-cut"], "sha256": "e0e4d08ebc6abae4797494cc89b1b188410929f3d419efb6f8bf1ba0547f328f", "kind": "drawing", "alt": "The word para-acetylaminophenol twice, letter by letter. In the first row the letters par, acet, am and ol are marked, and they make paracetamol. In the second row acet, amino and phen are marked, and they make acetaminophen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
