@@ -387,6 +387,7 @@
 - id: volumetric-flask
   term:
     en: volumetric flask
+    vi: bình định mức
   forms:
     en: [volumetric flasks]
   home: F2/05-making-a-solution/02-up-to-the-ring
@@ -394,6 +395,7 @@
 - id: stock-solution
   term:
     en: stock solution
+    vi: dung dịch gốc
   forms:
     en: [stock solutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -401,6 +403,7 @@
 - id: dilution
   term:
     en: dilution
+    vi: pha loãng
   forms:
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
