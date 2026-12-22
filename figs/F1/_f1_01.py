@@ -45,3 +45,13 @@ def glass(c, x, y, w, h, level):
               fill=WATER, color="none", width=0)
     c.path([(x, y + h), (x + s, y), (x + w - s, y), (x + w, y + h)], color="ink", width=1.3)
     c.segment((x + s * (1 - level / h), y + level), (x + w - s * (1 - level / h), y + level), color="muted", width=0.9)
+
+
+def hidden_length(t, d):
+    """k_B T / (viscosity times D) in nm, for t in °C and D in 1e-9 m²/s."""
+    return KB * (t + 273.15) / (viscosity(t) * d * 1e-9) * 1e9
+
+
+# Self-diffusion of water that stays liquid below 0 °C, and three points above it: K and 1e-9 m²/s, with 5 percent (Gillen 1972,
+# Table 6 of [dietrich2018]).
+COLD = {254.0: 0.438, 255.8: 0.477, 258.7: 0.553, 261.5: 0.633, 263.7: 0.700, 273.5: 1.05, 285.3: 1.58, 298.2: 2.23}
