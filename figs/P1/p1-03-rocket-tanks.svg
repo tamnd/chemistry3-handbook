@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="67.53pt" viewBox="0 0 377.22 67.53">
 <!-- figure p1-03-rocket-tanks from figs/P1/p1-03-rocket-tanks.py, function rocket_tanks; fig:lim-rocket-tanks -->
-<metadata id="m3-figure">{"name": "p1-03-rocket-tanks", "source": "figs/P1/p1-03-rocket-tanks.py", "function": "rocket_tanks", "labels": ["fig:lim-rocket-tanks"], "sha256": "72962ac72bee650afe5217b872b6ab43981802888e447d24597509efb1a9dc1e", "kind": "graph", "alt": "Two bars. Oxygen: 616 t, all of it used. Hydrogen: 103 t, of which 78 t can burn and 25 t are left over."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-rocket-tanks", "source": "figs/P1/p1-03-rocket-tanks.py", "function": "rocket_tanks", "labels": ["fig:lim-rocket-tanks"], "sha256": "67abc21b58bef03f0291650d43306657c7916449622506a26053f28bea626f81", "kind": "graph", "alt": "Two bars. Oxygen: 616 t, all of it used. Hydrogen: 103 t, of which 78 t can burn and 25 t are left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

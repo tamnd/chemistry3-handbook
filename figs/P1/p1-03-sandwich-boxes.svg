@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="155.15pt" viewBox="0 0 377.42 155.15">
 <!-- figure p1-03-sandwich-boxes from figs/P1/p1-03-sandwich-boxes.py, function sandwich_boxes; fig:lim-sandwich-boxes -->
-<metadata id="m3-figure">{"name": "p1-03-sandwich-boxes", "source": "figs/P1/p1-03-sandwich-boxes.py", "function": "sandwich_boxes", "labels": ["fig:lim-sandwich-boxes"], "sha256": "e41c3d882fd88024fedc9a9b73726628c0a37246c453644eda1445b784974edd", "kind": "drawing", "alt": "Two tables. (a) Seven slices of bread and two of cheese make two sandwiches, and three slices of bread are left. (b) Seven slices of bread and four of cheese make three sandwiches, and one slice of each is left."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-sandwich-boxes", "source": "figs/P1/p1-03-sandwich-boxes.py", "function": "sandwich_boxes", "labels": ["fig:lim-sandwich-boxes"], "sha256": "2fc356cc3c585d5654f50200bbf3bfd28400fa768c2cd82bb2c2eca3fc765c93", "kind": "drawing", "alt": "Two tables. (a) Seven slices of bread and two of cheese make two sandwiches, and three slices of bread are left. (b) Seven slices of bread and four of cheese make three sandwiches, and one slice of each is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

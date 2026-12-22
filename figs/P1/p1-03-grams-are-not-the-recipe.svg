@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="117.27pt" viewBox="0 0 377.76 117.27">
 <!-- figure p1-03-grams-are-not-the-recipe from figs/P1/p1-03-grams-are-not-the-recipe.py, function grams; fig:lim-grams-are-not-the-recipe -->
-<metadata id="m3-figure">{"name": "p1-03-grams-are-not-the-recipe", "source": "figs/P1/p1-03-grams-are-not-the-recipe.py", "function": "grams", "labels": ["fig:lim-grams-are-not-the-recipe"], "sha256": "18dcca02604e20b37ad9716145693bca299bec0189c7fc06ae8129f610e7204e", "kind": "particles", "alt": "Two boxes. The left one, 1 g of hydrogen, has 16 molecules and is 0.496 mol. The right one, 1 g of oxygen, has one molecule and is 0.031 mol."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-grams-are-not-the-recipe", "source": "figs/P1/p1-03-grams-are-not-the-recipe.py", "function": "grams", "labels": ["fig:lim-grams-are-not-the-recipe"], "sha256": "8a495e9521abef4efdc275d6154a4ed1b099575967917c5de2130a286b17eca6", "kind": "particles", "alt": "Two boxes. The left one, 1 g of hydrogen, has 16 molecules and is 0.496 mol. The right one, 1 g of oxygen, has one molecule and is 0.031 mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

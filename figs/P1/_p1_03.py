@@ -52,6 +52,11 @@ assert round(BEND, 3) == 1.525
 assert [round(gas(a), 2) for a in ACIDS] == [0.34, 0.69, 1.03, 1.05, 1.05]
 
 
+def bar(c, x0, y0, x1, y1, **style):
+    """A bar from corner to corner."""
+    c.path([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], closed=True, **style)
+
+
 # ------------------------------------------------------------------------------- things on the kitchen table, in cm
 def tumbler(c, x, y, w=1.7, h=2.3, level=0.4, foam=0.0, bubbles=0, seed=1, k=1.0):
     """A wide open glass of water with the middle of its foot at (x, y). foam is the height of the foam

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.64pt" height="171.74pt" viewBox="0 0 317.64 171.74">
 <!-- figure p1-03-bend-in-the-line from figs/P1/p1-03-bend-in-the-line.py, function bend_in_the_line; fig:lim-bend -->
-<metadata id="m3-figure">{"name": "p1-03-bend-in-the-line", "source": "figs/P1/p1-03-bend-in-the-line.py", "function": "bend_in_the_line", "labels": ["fig:lim-bend"], "sha256": "0c238468669cd8949d69849c19751ce2d960e8a3a5c93472a0172bb8367e27b2", "kind": "graph", "alt": "A graph of the computed mass of carbon dioxide against the mass of citric acid from 0 to 3.2 g, for 2.00 g of soda. A straight line rises from zero to 1.048 g at 1.525 g of acid. From there on it is flat. The five glasses are points on it: three on the slope and two on the flat part."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-bend-in-the-line", "source": "figs/P1/p1-03-bend-in-the-line.py", "function": "bend_in_the_line", "labels": ["fig:lim-bend"], "sha256": "37b451404c26439d1be02ee7cf8237cacd86e9fcf44702ca54dcdfa6b52eb155", "kind": "graph", "alt": "A graph of the computed mass of carbon dioxide against the mass of citric acid from 0 to 3.2 g, for 2.00 g of soda. A straight line rises from zero to 1.048 g at 1.525 g of acid. From there on it is flat. The five glasses are points on it: three on the slope and two on the flat part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

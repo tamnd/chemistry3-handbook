@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="124.67pt" viewBox="0 0 377.86 124.67">
 <!-- figure p1-03-two-roads from figs/P1/p1-03-two-roads.py, function two_roads; fig:lim-two-roads -->
-<metadata id="m3-figure">{"name": "p1-03-two-roads", "source": "figs/P1/p1-03-two-roads.py", "function": "two_roads", "labels": ["fig:lim-two-roads"], "sha256": "468bc92889f7b81886aaf4a02ad6e39a18871fcc2c887044044acbda7bf1ca5a", "kind": "map", "alt": "Two paths from the same start, 2.00 g of soda and 1.00 g of acid, to the same end, the acid runs out. The upper path asks how often each can feed the reaction: soda 0.00794 mol, acid 0.00520 mol. The lower path asks how much acid the soda needs: 1.525 g, and there is 1.00 g."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-two-roads", "source": "figs/P1/p1-03-two-roads.py", "function": "two_roads", "labels": ["fig:lim-two-roads"], "sha256": "c34ad06c453a2ad23c4279a75e44509ca152c530fd62a141639ac6951b5d69ab", "kind": "map", "alt": "Two paths from the same start, 2.00 g of soda and 1.00 g of acid, to the same end, the acid runs out. The upper path asks how often each can feed the reaction: soda 0.00794 mol, acid 0.00520 mol. The lower path asks how much acid the soda needs: 1.525 g, and there is 1.00 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

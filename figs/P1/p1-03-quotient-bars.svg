@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="142pt" viewBox="0 0 377.86 142">
 <!-- figure p1-03-quotient-bars from figs/P1/p1-03-quotient-bars.py, function quotient_bars; fig:lim-quotient-bars -->
-<metadata id="m3-figure">{"name": "p1-03-quotient-bars", "source": "figs/P1/p1-03-quotient-bars.py", "function": "quotient_bars", "labels": ["fig:lim-quotient-bars"], "sha256": "6d8e25b02b07ce73052567828f41f4ecd187ed3fe9b13c18d4418113b1487e00", "kind": "graph", "alt": "Five pairs of bars, one for each glass, in mmol. The bar of the soda is 7.94 in each. The bar of the acid is 2.60, 5.20, 7.81, 10.41 and 15.61. The shorter bar of each pair is filled: the acid in the glasses 1 to 3, the soda in the glasses 4 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-quotient-bars", "source": "figs/P1/p1-03-quotient-bars.py", "function": "quotient_bars", "labels": ["fig:lim-quotient-bars"], "sha256": "f2d9727c7babb121b90cbc2faab9789fac7eba1a8586c404008096fa2d471b1f", "kind": "graph", "alt": "Five pairs of bars, one for each glass, in mmol. The bar of the soda is 7.94 in each. The bar of the acid is 2.60, 5.20, 7.81, 10.41 and 15.61. The shorter bar of each pair is filled: the acid in the glasses 1 to 3, the soda in the glasses 4 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

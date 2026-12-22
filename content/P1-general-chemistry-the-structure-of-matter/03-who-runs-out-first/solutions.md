@@ -29,3 +29,12 @@ title: Solutions
 4. Either the burner gets exactly the air that it needs, or it gets too little. In the second case carbon monoxide can form, and that is dangerous. This is why burners are set to some oxygen in the chimney, and not to zero.
 5. No reaction makes mass. There is an error in the table. Look first for a coefficient that is missing in the row of the change, then for a molar mass.
 :::
+
+
+::: answer chk:yield
+1. It is $4.10/5.00 = 0.82$, so 82 percent.
+2. The promise is $10.0/138.122 \times 180.159 = 13.0$ g. Of this 90 percent are there, $0.90 \times 13.04 = 11.7$ g.
+3. The chain has $0.90 \times 0.50 \times 0.90 = 0.405$, so about 40 percent. The step with 50 percent comes first. If it reached 90 percent too, the chain would have 73 percent.
+4. The mass of the product was divided by the mass of the reactant. It must be divided by the mass of product that the limiting reactant can give. Product and reactant have different molar masses, so the two masses need not agree.
+5. The yield is $0.55/0.687 = 0.80$, or 80 percent. Some of the carbon dioxide is still dissolved in the water of the glass. It is not lost, but it is not in the room.
+:::

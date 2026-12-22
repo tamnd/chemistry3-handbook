@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="36.77pt" viewBox="0 0 377.86 36.77">
 <!-- figure p1-03-gram-to-gram from figs/P1/p1-03-gram-to-gram.py, function gram_to_gram; fig:lim-gram-to-gram -->
-<metadata id="m3-figure">{"name": "p1-03-gram-to-gram", "source": "figs/P1/p1-03-gram-to-gram.py", "function": "gram_to_gram", "labels": ["fig:lim-gram-to-gram"], "sha256": "a18fbb9ae1f4626f7c7ffbfb296e1e48871bad33a1f9ef738ee9f0d5dcc1a22e", "kind": "map", "alt": "A path in four boxes: 2.00 g of soda, divide by 84.006 g/mol, 0.02381 mol of soda, divide by 3 and multiply by 1, 0.007936 mol of acid, multiply by 192.123 g/mol, 1.525 g of acid. The middle step has the coefficients."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-gram-to-gram", "source": "figs/P1/p1-03-gram-to-gram.py", "function": "gram_to_gram", "labels": ["fig:lim-gram-to-gram"], "sha256": "81fa9b77fa84a30df44c8e748e2e4e38ad01a315242240023a66d471b601d1c7", "kind": "map", "alt": "A path in four boxes: 2.00 g of soda, divide by 84.006 g/mol, 0.02381 mol of soda, divide by 3 and multiply by 1, 0.007936 mol of acid, multiply by 192.123 g/mol, 1.525 g of acid. The middle step has the coefficients."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

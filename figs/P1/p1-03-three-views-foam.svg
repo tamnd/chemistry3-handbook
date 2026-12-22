@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.89pt" viewBox="0 0 378.07 127.89">
 <!-- figure p1-03-three-views-foam from figs/P1/p1-03-three-views-foam.py, function three_views_foam; fig:lim-three-views-foam -->
-<metadata id="m3-figure">{"name": "p1-03-three-views-foam", "source": "figs/P1/p1-03-three-views-foam.py", "function": "three_views_foam", "labels": ["fig:lim-three-views-foam"], "sha256": "94f89886a31a63fa8a13c3fb9eeab6ff80afb9e2452f19b050175de2d9085e0d", "kind": "three-views", "alt": "Three panels. What you see: a wide open glass that foams. What the particles do: three hydrogencarbonate ions and three hydrogen ions before, three molecules of carbon dioxide and three of water after. What the symbols say: 3 NaHCO3 and one C6H8O7 for 3 CO2; 2.00 g and 1.525 g give 1.048 g."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-three-views-foam", "source": "figs/P1/p1-03-three-views-foam.py", "function": "three_views_foam", "labels": ["fig:lim-three-views-foam"], "sha256": "1a44af49d53f9e9fbafa1843ba3f3820dd175cc1c44c2535501518138e4467c9", "kind": "three-views", "alt": "Three panels. What you see: a wide open glass that foams. What the particles do: three hydrogencarbonate ions and three hydrogen ions before, three molecules of carbon dioxide and three of water after. What the symbols say: 3 NaHCO3 and one C6H8O7 for 3 CO2; 2.00 g and 1.525 g give 1.048 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

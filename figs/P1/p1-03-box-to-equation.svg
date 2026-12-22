@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.17pt" height="238.61pt" viewBox="0 0 362.17 238.61">
 <!-- figure p1-03-box-to-equation from figs/P1/p1-03-box-to-equation.py, function box_to_equation; fig:lim-box-to-equation -->
-<metadata id="m3-figure">{"name": "p1-03-box-to-equation", "source": "figs/P1/p1-03-box-to-equation.py", "function": "box_to_equation", "labels": ["fig:lim-box-to-equation"], "sha256": "1ea97a335fbdb141fe1017b70e1db89d73c58518cc83645a0f10c9c0c2bd27ec", "kind": "particles", "alt": "Two boxes with a table below. Before: five molecules of carbon monoxide and two of oxygen. After: one of carbon monoxide and four of carbon dioxide. The change is minus 4, minus 2 and plus 4. Divided by 2 it is minus 2, minus 1 and plus 2."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-box-to-equation", "source": "figs/P1/p1-03-box-to-equation.py", "function": "box_to_equation", "labels": ["fig:lim-box-to-equation"], "sha256": "992f63b5a346b6ab0028c058e147179e675efa36f7bb921c526d43e0a0acdc86", "kind": "particles", "alt": "Two boxes with a table below. Before: five molecules of carbon monoxide and two of oxygen. After: one of carbon monoxide and four of carbon dioxide. The change is minus 4, minus 2 and plus 4. Divided by 2 it is minus 2, minus 1 and plus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

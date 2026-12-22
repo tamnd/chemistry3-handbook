@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.97pt" height="81.18pt" viewBox="0 0 375.97 81.18">
 <!-- figure p1-03-two-recipes from figs/P1/p1-03-two-recipes.py, function two_recipes; fig:lim-two-recipes -->
-<metadata id="m3-figure">{"name": "p1-03-two-recipes", "source": "figs/P1/p1-03-two-recipes.py", "function": "two_recipes", "labels": ["fig:lim-two-recipes"], "sha256": "ceddc6c056102c61f95e936cc3abbcf2a6e91183c96b88580e6444121a45ddd8", "kind": "particles", "alt": "Two rows. Upper row: two slices of bread and one slice of cheese, an arrow, one sandwich. Lower row: two molecules of hydrogen and one of oxygen, an arrow, two molecules of water."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-two-recipes", "source": "figs/P1/p1-03-two-recipes.py", "function": "two_recipes", "labels": ["fig:lim-two-recipes"], "sha256": "b9539803e7eee21de597ae063c42d9bac03e2ef80ba3f3cbd9e62d031729e36e", "kind": "particles", "alt": "Two rows. Upper row: two slices of bread and one slice of cheese, an arrow, one sandwich. Lower row: two molecules of hydrogen and one of oxygen, an arrow, two molecules of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="126.75pt" viewBox="0 0 377.96 126.75">
 <!-- figure p1-03-opening from figs/P1/p1-03-opening.py, function opening; fig:lim-opening -->
-<metadata id="m3-figure">{"name": "p1-03-opening", "source": "figs/P1/p1-03-opening.py", "function": "opening", "labels": ["fig:lim-opening"], "sha256": "ce1291b2a434cd8f819bec3e005770278aab5a3c053fca1c57b04aebbd4bec7b", "kind": "story", "alt": "Five wide open glasses of water in a row. Each got 2.0 g of baking soda. The citric acid is 0.5, 1.0, 1.5, 2.0 and 3.0 g. The foam gets higher from the first glass to the third. In the last three it has nearly one height."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-opening", "source": "figs/P1/p1-03-opening.py", "function": "opening", "labels": ["fig:lim-opening"], "sha256": "2bcbbe5b57e29a4698b0e504922ebb03204ff5fc7d1845b273a5459ed6e254ff", "kind": "story", "alt": "Five wide open glasses of water in a row. Each got 2.0 g of baking soda. The citric acid is 0.5, 1.0, 1.5, 2.0 and 3.0 g. The foam gets higher from the first glass to the third. In the last three it has nearly one height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
