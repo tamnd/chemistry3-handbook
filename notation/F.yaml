@@ -410,6 +410,24 @@ symbols:
     concept: ""
     volume: F1/11-counting-and-chance
     local: true
+  - latex: N
+    macro: ""
+    meaning: number of places, particles or cases that are counted
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: p
+    macro: ""
+    meaning: chance of one place to have the property that is counted
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: k
+    macro: ""
+    meaning: number of places with the property that is counted
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
   - latex: f
     macro: ""
     meaning: share of an acid that has split
