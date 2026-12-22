@@ -1,0 +1,13 @@
+key: heller2015
+type: article
+authors: [Stephen R. Heller, Alan McNaught, Igor Pletnev, Stephen Stein, Dmitrii Tchekhovskoi]
+title: InChI, the IUPAC International Chemical Identifier
+journal: Journal of Cheminformatics
+volume: 7
+pages: "23"
+year: 2015
+doi: 10.1186/s13321-015-0068-4
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4486400/
+accessed: 2026-12-23
+open: true
+note: Read in part, on the history, the layers, the numbering of the atoms, the marks of the hands and the return from InChI to a structure.

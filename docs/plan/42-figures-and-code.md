@@ -4,7 +4,7 @@ Most of chemistry happens where no eye can see it. The pictures of a chemistry b
 
 ## The size of the task
 
-At one figure or more on each page up to the undergraduate level, the first eight volumes (3,693 pages) need more than 3,000 figures, in two languages. That is possible only if a common figure takes minutes and not hours. So the figure library comes before the first chapter (v0.3.0), and it draws from data: a writer names a substance, a reaction or a data set and gets a correct picture in the style of the series.
+At one figure or more on each page up to the undergraduate level, the first eight volumes (3,707 pages) need more than 3,000 figures, in two languages. That is possible only if a common figure takes minutes and not hours. So the figure library comes before the first chapter (v0.3.0), and it draws from data: a writer names a substance, a reaction or a data set and gets a correct picture in the style of the series.
 
 ## The kinds of figure
 

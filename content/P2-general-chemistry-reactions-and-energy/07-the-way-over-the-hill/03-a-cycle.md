@@ -14,6 +14,12 @@ $$ \qty{0.0882}{mol} / \qty{3.0e-3}{mol} = \qty{29}{} $$
 molecules of peroxide. All of them fall apart. So each ion must have done its work again and again.
 :::
 
+@fig:cat-turns shows the share of one ion.
+
+::: figure fig:cat-turns {fig=p2-07-turns width=0.8}
+One iodide ion, violet, and its 29 molecules of peroxide. The water between them is left out. In truth there are about 60 molecules of water for each molecule of peroxide.
+:::
+
 A thing that is used once and is ready to be used again has gone round a circle.
 
 ## Once round {#sec:cat-once-round}

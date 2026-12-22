@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-12-bond-signs from figs/F4/f4-12-bond-signs.py, function bond_signs; fig:smi-bonds -->
-<metadata id="m3-figure">{"name": "f4-12-bond-signs", "source": "figs/F4/f4-12-bond-signs.py", "function": "bond_signs", "labels": ["fig:smi-bonds"], "sha256": "07691d09f8ed48270a0855d93e1cbb8d1ba64816e7ccb8c104b336caa7768ca9", "kind": "structure", "alt": "Four molecules with their lines. Ethane, one line between two carbons, is C C with no sign. Ethene, a double line, is C, equals, C. Ethyne, a triple line, is C, hash, C. Acetic acid, a corner with a double line to O and a single one to OH, is C, C, equals and O in brackets, O."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-bond-signs", "source": "figs/F4/f4-12-bond-signs.py", "function": "bond_signs", "labels": ["fig:smi-bonds"], "sha256": "0b65e8a9355a11670c94772f54d7ce138652df25786024339f9268c84959999b", "kind": "structure", "alt": "Four molecules with their lines. Ethane, one line between two carbons, is C C with no sign. Ethene, a double line, is C, equals, C. Ethyne, a triple line, is C, hash, C. Acetic acid, a corner with a double line to O and a single one to OH, is C, C, equals and O in brackets, O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,11 @@
 title: The buffer that breathes
 ---
 
-Every day your food leaves about 1 mmol of acid in you for each kilogram of your body, so 70 to 100 mmol in a grown person [@tucker2025]. Blood holds \qty{24}{mmol/L} of hydrogencarbonate. In five litres, roughly the blood of one person, that makes 120 mmol. Count with the rule of the third section. On the second day the base partner is gone, and the pH breaks. It never does. Where is the mistake?
+Every day your food leaves about 1 mmol of acid in you for each kilogram of your body, so 70 to 100 mmol in a grown person [@tucker2025]. Blood holds \qty{24}{mmol/L} of hydrogencarbonate. In five litres, roughly the blood of one person, that makes 120 mmol. Count with the rule of the third section. On the second day the base partner is gone, and the pH breaks (@fig:buf-two-days). It never does. Where is the mistake?
+
+::: figure fig:buf-two-days {fig=p2-09-two-days width=1}
+The hydrogencarbonate of five litres of blood in mmol, if the blood stood in a closed flask. The dashed part is what the acid of the day took.
+:::
 
 The mistake is the word *flask*. A flask keeps what is in it. Blood does not.
 
@@ -28,7 +32,11 @@ The second door is the kidneys. For each proton that was caught, one $\ce{HCO3-}
 
 ## The pH of the blood in one line {#sec:buf-blood-ph}
 
-The ratio needs the concentration of the dissolved $\ce{CO2}$. Doctors do not measure it directly. They give the pressure of the $\ce{CO2}$ gas that is in balance with the blood. Twice the pressure means twice as much gas in the liquid, and at the temperature of the body each kilopascal keeps \qty{0.230}{mmol/L} dissolved. The $\mathrm{p}K_\mathrm{a}$ is 6.105 there [@rocktaeschel2003]. In Chapter 8 it was 6.37, for cool and pure water. Blood is warm and salty, and you met both reasons in @sec:buf-three-conditions.
+The ratio needs the concentration of the dissolved $\ce{CO2}$. Doctors do not measure it directly. They give the pressure of the $\ce{CO2}$ gas that is in balance with the blood. Twice the pressure means twice as much gas in the liquid, and at the temperature of the body each kilopascal keeps \qty{0.230}{mmol/L} dissolved. @fig:buf-pressure-to-gas has the line for three people whom you will meet in the example. The $\mathrm{p}K_\mathrm{a}$ is 6.105 there [@rocktaeschel2003]. In Chapter 8 it was 6.37, for cool and pure water. Blood is warm and salty, and you met both reasons in @sec:buf-three-conditions.
+
+::: figure fig:buf-pressure-to-gas {fig=p2-09-pressure-to-gas width=0.95}
+From the pressure of $\ce{CO2}$ that the doctor reports to the dissolved $\ce{CO2}$ that the ratio needs, at the temperature of the body.
+:::
 
 ::: example ex:buf-blood (Lungs that work less, and lungs that work more)
 A person at rest has \qty{24}{mmol/L} of $\ce{HCO3-}$ and a $\ce{CO2}$ pressure of \qty{5.33}{kPa}, which doctors call 40 mmHg.
@@ -41,7 +49,11 @@ $$ \mathrm{pH} = 6.105 + \log_{10}\frac{24}{1.23} = 6.105 + 1.290 = 7.40. $$
 *High on Mount Everest, at 8,400 m,* the air is thin, and climbers breathe much more air than at home. Doctors took blood there, and the mean pressure of $\ce{CO2}$ was only \qty{1.77}{kPa} [@grocott2009]. That is \qty{0.41}{mmol/L}. If the hydrogencarbonate were still 24, the pH would be $6.105 + \log_{10}(24/0.41) = 7.87$.
 :::
 
-Healthy blood stays between 7.35 and 7.45 [@tucker2025]. So 7.87 is far outside, and still these climbers walked. The sum has an "if" in it. Such a climb takes weeks, and in weeks the kidneys can let much hydrogencarbonate go. How far must it fall for a pH of 7.40? The ratio must be 19.5 again, so it is $19.5 \times 0.41 = \qty{8.0}{mmol/L}$, a third of the usual value. (The doctors measured the pH too. We have read only the summary of their paper, and it does not give the number.)
+Healthy blood stays between 7.35 and 7.45 [@tucker2025]. So 7.87 is far outside, and still these climbers walked. The sum has an "if" in it. Such a climb takes weeks, and in weeks the kidneys can let much hydrogencarbonate go. How far must it fall for a pH of 7.40? The ratio must be 19.5 again, so it is $19.5 \times 0.41 = \qty{8.0}{mmol/L}$, a third of the usual value. (The doctors measured the pH too. We have read only the summary of their paper, and it does not give the number.) @fig:buf-blood-ratios sets the four cases side by side.
+
+::: figure fig:buf-blood-ratios {fig=p2-09-blood-ratios width=1}
+The two partners in the blood, on one scale. The amounts are far apart in the first and the last row, but the ratio is the same, and so is the pH. The third row is the sum with the "if".
+:::
 
 @fig:buf-blood-map puts all this on one map. The lungs move you from one curve to another. The kidneys move you along a curve.
 
@@ -71,7 +83,11 @@ $$ \beta = -\frac{K_\mathrm{a}s}{h^2}\times(-h\ln 10) = \ln 10\,\frac{K_\mathrm{
 4. *Compare with the closed bottle.* There @eq:buf-capacity gives $\ln 10\,[\ce{HCO3-}]\,s/([\ce{HCO3-}] + s)$. So the open buffer is better by the factor $([\ce{HCO3-}] + s)/s$.
 :::
 
-With our numbers the open buffer has $\beta = 2.303 \times 24 = \qty{55}{mmol/L}$, and the closed one has \qty{2.7}{mmol/L}. The factor is $25.23/1.23 = 20.5$. There is no hill any more. The weak side of the closed buffer was the scarce acid partner, which grew by a large factor with each small portion of acid. The open door takes that weakness away, and what counts is the store of base.
+With our numbers the open buffer has $\beta = 2.303 \times 24 = \qty{55}{mmol/L}$, and the closed one has \qty{2.7}{mmol/L}. The factor is $25.23/1.23 = 20.5$. There is no hill any more. The weak side of the closed buffer was the scarce acid partner, which grew by a large factor with each small portion of acid. The open door takes that weakness away (@fig:buf-lid-and-door), and what counts is the store of base.
+
+::: figure fig:buf-lid-and-door {fig=p2-09-lid-and-door width=1}
+The two partners before and after \qty{10}{mmol/L} of strong acid, in mmol/L, computed. The base falls by the same amount in both. Through the open door the new $\ce{CO2}$ leaves.
+:::
 
 Test it with the figure. Ten millimoles of acid should lower the pH by about $10/55 = 0.18$. The curve falls by 0.23, a little more, because the store gets smaller on the way.
 

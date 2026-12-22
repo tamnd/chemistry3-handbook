@@ -1,0 +1,50 @@
+# F4, chapter 10. Caffeine and theobromine that turn, laid on each other by the nine atoms of their rings, so that a move of
+# the first slider shows what one number in the name means. The places of the atoms are those of structures/caffeine.yaml and
+# structures/theobromine.yaml, calculated shapes. The still picture is figs/F4/f4-10-caffeine-models.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 1 caffeine, 2 theobromine", vi: "Hiện: 1 caffeine, 2 theobromine"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -35
+readout:
+  - key: n
+    label: {en: "Atoms", vi: "Số nguyên tử"}
+    unit: ""
+    digits: 0
+  - key: g
+    label: {en: "Molar mass", vi: "Khối lượng mol"}
+    unit: "g/mol"
+    digits: 3
+  - key: out
+    label: {en: "Atoms outside the plane, all hydrogen", vi: "Nguyên tử ngoài mặt phẳng, đều là hydrogen"}
+    unit: ""
+    digits: 0
+say:
+  caffeine:
+    en: "Caffeine, 1,3,7-trimethyl. The methyl group on the yellow patch is the one with the number 1."
+    vi: "Caffeine, 1,3,7-trimethyl. Nhóm methyl trên nền vàng là nhóm mang số 1."
+  theobromine:
+    en: "Theobromine, 3,7-dimethyl. At place 1 there is one hydrogen. Tilt it to minus 90 to see how flat it is."
+    vi: "Theobromine, 3,7-dimethyl. Ở vị trí 1 chỉ có một hydrogen. Nghiêng đến âm 90 để thấy nó phẳng đến mức nào."
+# By hand: C8H10N4O2 is 96.088 + 10.080 + 56.028 + 31.998 = 194.194, and C7H8N4O2 is 84.077 + 8.064 + 56.028 + 31.998 =
+# 180.167. Each methyl group has two hydrogens outside the plane: 3 times 2 and 2 times 2.
+checks:
+  - in: {pick: 1}
+    out: {n: 24, g: 194.194, out: 6, say: caffeine}
+  - in: {pick: 2}
+    out: {n: 21, g: 180.167, out: 4, say: theobromine}

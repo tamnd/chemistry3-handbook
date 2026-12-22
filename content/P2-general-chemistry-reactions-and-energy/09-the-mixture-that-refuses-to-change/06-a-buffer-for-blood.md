@@ -46,7 +46,11 @@ All the work is with numbers. You need no phosphate.
 
 ## Where the two axes come from
 
-An ion in a salt solution does not swim among equal neighbours. Around a minus ion there are a few more plus ions than minus ions. This cloud holds it a little lower in energy, and it holds an ion with two charges much more than an ion with one. When $\ce{H2PO4-}$ gives its proton away, its one charge becomes two. So the crowd helps it to give, and the acid gets stronger. A stronger acid has a lower $\mathrm{p}K'$.
+An ion in a salt solution does not swim among equal neighbours. Around a minus ion there are a few more plus ions than minus ions. This cloud holds it a little lower in energy, and it holds an ion with two charges much more than an ion with one. When $\ce{H2PO4-}$ gives its proton away, its one charge becomes two. So the crowd helps it to give, and the acid gets stronger. A stronger acid has a lower $\mathrm{p}K'$. @fig:buf-ion-cloud shows the two clouds.
+
+::: figure fig:buf-ion-cloud {fig=p2-09-ion-cloud width=1}
+An ion with one charge and an ion with two, each in its cloud. A scheme, not to scale: the real cloud has no edge, it moves all the time, and the charge that it holds in all is the opposite of the charge of the ion. Water is left out.
+:::
 
 Peter Debye and Erich Hückel calculated how much. In a thin solution the shift grows with $\sqrt I$. In a thicker one the ions cannot come as near to each other as the thin formula believes, so the shift grows more slowly, and that is the work of the $1 + 1.25\sqrt I$. Bates and Acree took the 1.25 from a size that they gave to the ions [@bates1943, Table 4]. We do not derive it here, because it needs the electric energy of a cloud and the motion of its ions. You can test it with the ruler.
 
@@ -64,7 +68,11 @@ Do your own work first. We computed these numbers from the printed tables with a
 The $\mathrm{p}K_\mathrm{a}$ that eight mixtures seem to have at 25 °C, computed from [@bates1943, Table 8]. The numbers show where each line meets the axis. The open circle is the buffer for blood [@bower1961, Table 3].
 :::
 
-**The recipe.** Here is the test of all your work. The ratio is $0.03043/0.008695 = 3.500$, and its logarithm is 0.544. The ionic strength is $0.008695 + 3\times0.03043 = 0.1000$, so $x = 0.2266$.
+**The recipe.** Here is the test of all your work. The ratio is $0.03043/0.008695 = 3.500$, and its logarithm is 0.544. The ionic strength is $0.008695 + 3\times0.03043 = 0.1000$, so $x = 0.2266$. @fig:buf-count-the-crowd shows who makes the crowd.
+
+::: figure fig:buf-count-the-crowd {fig=p2-09-count-the-crowd width=1}
+The ions of the standard of 1961. The two charges of $\ce{HPO4^2-}$ count four times, so 28 percent of the ions give 61 percent of the ionic strength.
+:::
 
 | | 25 °C | 38 °C |
 | --- | --- | --- |
@@ -72,7 +80,11 @@ The $\mathrm{p}K_\mathrm{a}$ that eight mixtures seem to have at 25 °C, compute
 | with the crowd of ions | 7.396 | 7.374 |
 | measured in 1961 | 7.413 | 7.382 |
 
-The simple equation misses by a third of a step. For a doctor this would be useless, since healthy blood moves within a tenth of a step. The line of 1943 misses by 0.02 and by 0.01.
+The simple equation misses by a third of a step (@fig:buf-recipe-test). For a doctor this would be useless, since healthy blood moves within a tenth of a step. The line of 1943 misses by 0.02 and by 0.01.
+
+::: figure fig:buf-recipe-test {fig=p2-09-recipe-test width=1}
+The table as a picture. The band is the healthy range of the blood, a tenth of a step.
+:::
 
 **Is a miss of 0.02 good or bad?** The authors promise 0.003, but only for a ratio between 0.5 and 2 [@bates1943]. You used it at 3.5, outside of their promise. And the two papers do not turn a voltage into a pH in the same way: to do that one needs a number for the chloride that nobody can measure by itself, and in 1961 they took another formula for it. They write that all reasonable formulas put a phosphate buffer with this ionic strength within 0.01 of the same pH [@bower1961, page 268]. So a part of the miss may come from there, and we cannot say how large it is.
 
