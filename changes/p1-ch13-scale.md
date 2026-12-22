@@ -1,0 +1,1 @@
+- Safety: The home lab with books on a syringe (P1 Section 13.9) now says that the kitchen scale can have a button battery, that a button battery can badly hurt a small child, and that the scale is kept closed and out of reach.
