@@ -24,3 +24,17 @@ title: Answers
 3. The order of the ligands. They follow the alphabet without their counting words, and ammine comes before chlorido. The right name is tetraamminedichloridocobalt(III) chloride.
 4. The first and the third. Cuprate and zincate have the ending -ate of a negative complex. Diamminesilver(I) keeps the plain name of its metal, so it is not negative.
 :::
+
+::: answer chk:cis-and-trans
+1. The green one is trans and the violet one is cis. From the formula in the book you cannot tell. That is why the name needs the word in front.
+2. One and one. All places of a square are equal before the first ligand is chosen, and so are all places of an octahedron. One single B can go anywhere, and a turn brings it to the top.
+3. They are trans. With the clock the corners are A, B, A, B, so each A has the other A across from it.
+4. None of them for certain. The hexagon and the prism would allow three forms, and the third may exist without anybody having made it. The octahedron allows two, and two are found, so it fits best. A third form would have ruled out the octahedron at once.
+:::
+
+::: answer chk:more-than-one-tooth
+1. Three ligands and six neighbours; four ligands and six neighbours; one ligand and six neighbours.
+2. $-1 = x - 4$, so $x = +3$. It is cobalt(III).
+3. Dichloridobis(ethane-1,2-diamine)cobalt(III) chloride. The counting words di and bis do not take part, and c comes before e. Two forms: the two chlorides are cis or trans.
+4. The carbon. The nitrogen is at the iron(III).
+:::
