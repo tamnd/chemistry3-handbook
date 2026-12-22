@@ -102,11 +102,11 @@ Basic. Its pH is higher than 6.63, the neutral value at this temperature. The pr
 :::
 
 ::: answer exr:pro-ions-in-a-cola
-$6.4\times10^{20}$ ions, one for about 13 000 water molecules. The line is 180 million kilometres long.
+$6.4\times10^{20}$ ions, one for about 13,000 water molecules. The line is 180 million kilometres long.
 :::
 
 ::: solution exr:pro-ions-in-a-cola
-The oxonium is $10^{-2.37} = 4.3\times10^{-3}$ mol/L. In 0.250 L there are $1.07\times10^{-3}$ mol, and this is $6.4\times10^{20}$ ions. A litre of water has about 55 mol of molecules, so there are $55/0.0043$, about 13 000 water molecules for each ion. The line has $6.4\times10^{20} \times 0.28\times10^{-9}\ \mathrm{m} = 1.8\times10^{11}$ m. That is 180 million kilometres, further than from here to the Sun. The ions are rare among the water molecules, and there are still more of them than you can picture.
+The oxonium is $10^{-2.37} = 4.3\times10^{-3}$ mol/L. In 0.250 L there are $1.07\times10^{-3}$ mol, and this is $6.4\times10^{20}$ ions. A litre of water has about 55 mol of molecules, so there are $55/0.0043$, about 13,000 water molecules for each ion. The line has $6.4\times10^{20} \times 0.28\times10^{-9}\ \mathrm{m} = 1.8\times10^{11}$ m. That is 180 million kilometres, further than from here to the Sun. The ions are rare among the water molecules, and there are still more of them than you can picture.
 :::
 
 ## Two ideas at once
@@ -143,7 +143,7 @@ $\ce{CF3COOH}$, $\ce{CH2FCOOH}$, $\ce{CH3COOH}$, $\ce{CH3CH2OH}$, $\ce{CH3CH3}$.
 - From ethanoic acid to ethanol: the charge no longer spreads over two oxygen atoms.
 - From ethanol to ethane: the charge would sit on carbon, which attracts electrons less than oxygen does.
 
-The numbers of @sec:why-this-proton are 0.5, 2.58, 4.76 and 15.9. Ethane is so weak an acid that water shows nothing of it. If you had the first two in the wrong order, count the fluorine atoms again.
+The dataset of IUPAC has $\mathrm{p}K_\mathrm{a}$ 0.52 for the first, given as approximate, and 2.58 for the second [@iupac2026]. Ethanoic acid has 4.76 and ethanol 15.9, as in @sec:why-this-proton. Ethane is so weak an acid that water shows nothing of it. If you had the first two in the wrong order, count the fluorine atoms again.
 :::
 
 ::: answer exr:pro-mistake-dilute-base
@@ -183,13 +183,13 @@ From 0 to 25 °C you get 52.2, and from 25 to 50 °C you get 52.1. The three agr
 :::
 
 ::: answer exr:pro-half-split
-The pH is $\mathrm{p}K_\mathrm{a}$, here 4.76. Vinegar must be diluted 24 000 times, a teaspoon into 120 L.
+The pH is $\mathrm{p}K_\mathrm{a}$, here 4.76. Vinegar must be diluted 24,000 times, a teaspoon into 120 L.
 :::
 
 ::: solution exr:pro-half-split
 Half is split, so $h = c/2$ and the other half, $c/2$, is whole. Then $K_\mathrm{a} = (c/2)(c/2)/(c/2) = c/2$, and $c = 2K_\mathrm{a}$. The oxonium is $h = c/2 = K_\mathrm{a}$, so the pH is equal to $\mathrm{p}K_\mathrm{a}$.
 
-For ethanoic acid $K_\mathrm{a} = 1.74\times10^{-5}$, so $c = 3.5\times10^{-5}$ mol/L, at pH 4.76. Vinegar has \qty{0.83}{mol/L}, and you must dilute it 24 000 times. The teaspoon goes into $24\,000 \times 0.005 = 120$ L, a bathtub. To leave out the water was allowed: it adds $10^{-14}/1.7\times10^{-5} = 6\times10^{-10}$. In a real bathtub the tap water holds more $\ce{HCO3-}$ than your spoon holds acid. It takes the protons, and you will not see pH 4.76.
+For ethanoic acid $K_\mathrm{a} = 1.74\times10^{-5}$, so $c = 3.5\times10^{-5}$ mol/L, at pH 4.76. Vinegar has \qty{0.83}{mol/L}, and you must dilute it 24,000 times. The teaspoon holds 5 mL, so it goes into 120 L, a bathtub. To leave out the water was allowed: it adds $10^{-14}/1.7\times10^{-5} = 6\times10^{-10}$. In a real bathtub the tap water holds more $\ce{HCO3-}$ than your spoon holds acid. It takes the protons, and you will not see pH 4.76.
 :::
 
 ::: answer exr:pro-same-ph-three-acids
@@ -228,7 +228,7 @@ Write the solution of the quadratic with $s = \sqrt{K_\mathrm{a}c}$. You need $K
 ::: solution exr:pro-error-in-ph
 1. From $h^2 + K_\mathrm{a}h - K_\mathrm{a}c = 0$ we have $h = -K_\mathrm{a}/2 + \sqrt{K_\mathrm{a}^2/4 + s^2}$. Since $\varepsilon s = \frac{1}{2}\sqrt{K_\mathrm{a}/c}\,\sqrt{K_\mathrm{a}c} = K_\mathrm{a}/2$, this is $h = s(\sqrt{1 + \varepsilon^2} - \varepsilon)$. Multiply $s/h$ above and below by $\sqrt{1 + \varepsilon^2} + \varepsilon$. The lower side becomes $1 + \varepsilon^2 - \varepsilon^2 = 1$, so $s/h = \sqrt{1 + \varepsilon^2} + \varepsilon$. The pH misses by the logarithm of this ratio, and it comes out too low.
 2. The function $f(\varepsilon) = \ln(\sqrt{1 + \varepsilon^2} + \varepsilon)$ is zero at $\varepsilon = 0$, and its slope is $1/\sqrt{1 + \varepsilon^2}$. This is less than 1 for each $\varepsilon > 0$, so $f(\varepsilon) < \varepsilon$. Divide by $\ln 10 = 2.303$: the error in the pH is less than $0.434\,\varepsilon$.
-3. For an error of 0.01 we need $f(\varepsilon) = 0.01 \times 2.303 = 0.0230$. For so small a number $\varepsilon = 0.0230$ as well, and $c/K_\mathrm{a} = 1/(4\varepsilon^2) = 470$. For 0.05 the bound gives $\varepsilon = 0.115$ and $c/K_\mathrm{a} = 19$. For ethanoic acid these are 0.0082 mol/L and 0.00033 mol/L. So for ethanoic acid stronger than 0.01 mol/L the short formula is as good as a pH meter with two decimals. The logarithm is kind to errors: 12 percent in $h$ is 0.05 in the pH.
+3. For an error of 0.01 we need $f(\varepsilon) = 0.01 \times 2.303 = 0.0230$. For so small a number $\varepsilon = 0.0230$ as well, and $c/K_\mathrm{a} = 1/(4\varepsilon^2) = 470$. For 0.05 the bound gives $\varepsilon = 0.115$ and $c/K_\mathrm{a} = 19$. For ethanoic acid these are 0.0082 mol/L and 0.00033 mol/L. So for ethanoic acid with more than 0.01 mol/L the short formula is as good as a pH meter with two decimals. The logarithm is kind to errors: 12 percent in $h$ is 0.05 in the pH.
 :::
 
 ::: answer exr:pro-two-weak-acids

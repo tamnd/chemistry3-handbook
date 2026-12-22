@@ -62,7 +62,7 @@ It is easy to picture an acid as a loose molecule that drops protons, which then
 
 Take one mole of ethanoic acid as a gas, with nothing around it, and pull each molecule apart into $\ce{H+}$ and $\ce{CH3COO-}$. This takes 1457 kJ, with an error of about 6 [@nistwebbook2026]. That is a great deal. The energy that a molecule has from its thermal motion at room temperature is around $RT = \const[3]{R} \times \qty{298}{K} = \qty{2.48}{kJ/mol}$, some 600 times less. Left to itself, ethanoic acid would keep its proton for ever.
 
-In water the same acid gives protons in every cup. So the proton does not drop off. The lone pair of the water *takes* it, and the new bond to oxygen pays most of the cost of the old one. The water that crowds round the two ions pays the rest. Without a base there is no acid: the two words name the two ends of one event.
+In water the same acid gives protons in every cup. So the proton does not drop off. The lone pair of the water *takes* it. The new bond to oxygen gives back \qty{691}{kJ/mol} [@nistwebbook2026b], a little less than half of the 1457. The rest, \qty{766}{kJ/mol}, comes from all the other water, which crowds round the two ions and pulls on their charges. One water molecule takes the proton, and a crowd of them pays for it. Without a base there is no acid: the two words name the two ends of one event.
 
 ## The arrows show electrons {#sec:pro-arrows}
 

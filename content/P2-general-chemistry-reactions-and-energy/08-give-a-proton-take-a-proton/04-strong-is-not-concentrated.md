@@ -52,7 +52,7 @@ Ethanoic acid has $\mathrm{p}K_\mathrm{a} = 4.76$ at 25 °C [@iupac2026], so
 $$ K_\mathrm{a} = 10^{-4.76} = 1.74\times10^{-5}. $$
 A small $K_\mathrm{a}$ is a large $\mathrm{p}K_\mathrm{a}$, for the same reason as with pH. A step of one is again a factor of ten.
 
-A weak acid is one whose constant is small enough to matter in the calculation, and most acids are weak. The strong ones make a short list: hydrochloric, hydrobromic and hydroiodic acid, nitric acid, perchloric acid, and sulfuric acid for its first proton. Each of them holds its proton less well than $\ce{H3O+}$ does. In water they all hand it over, so in water they all look equally strong. The acid that is left in the bottle is $\ce{H3O+}$ itself.
+A weak acid is split only in part, so its constant has to come into the calculation. Most acids are weak. The strong ones make a short list: hydrochloric, hydrobromic and hydroiodic acid, nitric acid, perchloric acid, and sulfuric acid for its first proton. Each of them holds its proton less well than $\ce{H3O+}$ does. In water they all hand it over, so in water they all look equally strong. The acid that is left in the bottle is $\ce{H3O+}$ itself.
 
 ::: example ex:pro-strong (The pH of a strong acid)
 What is the pH of hydrochloric acid with \qty{0.020}{mol/L}? All of it is split, so $[\ce{H3O+}] = 0.020$ and
@@ -125,4 +125,4 @@ The ruler also says which way a reaction goes. An acid gives its proton to each 
 4. Does sodium ethanoate, $\ce{CH3COONa}$, make water acidic, basic or neither?
 :::
 
-We used the pH of vinegar all through this section, and we took it as given. Can you compute it from 0.83 and 4.76?
+We used the pH of vinegar all through this section, and we took it as given. After the next section you can compute it from 0.83 and 4.76.

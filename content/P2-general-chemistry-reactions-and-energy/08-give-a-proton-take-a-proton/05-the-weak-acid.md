@@ -8,10 +8,10 @@ It ends at 2.92, only half a step up. The water took nine tenths of the acid out
 
 ## Four unknowns, four facts {#sec:pro-four-facts}
 
-What is in the glass? @fig:pro-weak-acid-bars shows it for a weaker vinegar, with \qty{0.10}{mol/L}.
+What is in the glass? @fig:pro-weak-acid-bars shows it for a more dilute vinegar, with \qty{0.10}{mol/L}.
 
 ::: figure fig:pro-weak-acid-bars {fig=p2-08-weak-acid-bars width=0.9}
-Ethanoic acid with 0.10 mol/L, on a scale of powers of ten. For each ion that carries a proton away, 75 molecules are still whole. There are some hydroxide ions too, from the water, a billion times fewer than whole molecules. Computed in @ex:pro-ethanoic.
+Ethanoic acid with 0.10 mol/L, on a scale of powers of ten. For each ion that carries a proton away, 75 molecules are still whole. There are some hydroxide ions too, from the water, ten thousand million times fewer than whole molecules. Computed in @ex:pro-ethanoic.
 :::
 
 Leave the water aside, because there is always plenty of it. Then four concentrations are unknown, and four facts tie them together. Two of them are equilibria, and two are bookkeeping.
@@ -105,7 +105,7 @@ Is a miss of 0.03 in the pH a failure? For a strip of pH paper it is nothing. Fo
 
 There is a second way to fail, and the bound does not cover it. Go down to $10^{-7}$ mol/L, and a good part of the oxonium comes from the water. Then even the quadratic is wrong, and you need @eq:pro-cubic.
 
-And there is a limit that the cubic itself has. It takes the constants as they are, and that is right when there are few ions. Dissolve \qty{0.025}{mol} of $\ce{KH2PO4}$ and as much $\ce{Na2HPO4}$ in a litre. The acid $\ce{H2PO4-}$ and its base are equally many, so fact 3 says $h = K_\mathrm{a}$ and the pH is its $\mathrm{p}K_\mathrm{a}$, 7.20. The National Bureau of Standards of the United States found 6.86 [@bates1945, Table 8]. No arithmetic is wrong. In this glass every ion lives in a crowd of ions of the other sign, and that shifts the equilibrium. In vinegar the ions are few, and the pH stays right to a hundredth. Expect less of the second decimal when a solution is full of salt.
+And there is a limit that the cubic itself has. It takes the constants as they are, and that is right when there are few ions. Dissolve \qty{0.025}{mol} of $\ce{KH2PO4}$ and as much $\ce{Na2HPO4}$ in a litre. The acid $\ce{H2PO4-}$ and its base are equally many, so fact 3 says $h = K_\mathrm{a}$ and the pH is its $\mathrm{p}K_\mathrm{a}$, 7.21. The National Bureau of Standards of the United States found 6.86 [@bates1945, Table 8]. No arithmetic is wrong. In this glass every ion lives in a crowd of ions of the other sign, and that shifts the equilibrium. In vinegar the ions are few, and the pH stays right to a hundredth. Expect less of the second decimal when a solution is full of salt.
 
 ## More water, more split {#sec:pro-more-water}
 
@@ -119,10 +119,10 @@ Why? A molecule needs only the water around it to split. To become whole again, 
 
 This is where the half step comes from. The acid is diluted ten times, but a larger part of it is split, about $\sqrt{10}$ times larger. The oxonium falls only by the factor $\sqrt{10} = 3.2$, and $\log_{10}\sqrt{10}$ is one half. @eq:pro-short has the same half in front of $\log_{10} c$.
 
-@fig:pro-ph-against-log-c holds a small surprise. Between $10^{-5}$ and $10^{-6}$ mol/L the weak acid runs along the line of a strong one. There $c$ is smaller than $K_\mathrm{a}$, and nearly every molecule is split. Has it become a strong acid? No. $K_\mathrm{a}$ has not moved. But the words "all of it is split" fit it now, and they fit it because of the water. A strong acid is one that is all split even in a concentrated solution.
+@fig:pro-ph-against-log-c holds a small surprise. Near $10^{-6}$ mol/L the weak acid runs along the line of a strong one. There $c$ is much smaller than $K_\mathrm{a}$, and 95 of 100 molecules are split. Has it become a strong acid? No. $K_\mathrm{a}$ has not moved. But the words "all of it is split" fit it now, and they fit it because of the water. A strong acid is one that is all split even in a concentrated solution.
 
 ::: figure fig:pro-ph-against-log-c {fig=p2-08-ph-against-log-c width=0.85}
-Ethanoic acid from strong vinegar to clean water. The curve follows three lines, one after the other. The short formula climbs half a step for each factor of ten. The strong acid climbs a whole step. Pure water does not climb at all.
+Ethanoic acid from undiluted vinegar to clean water. The curve follows three lines, one after the other. The short formula climbs half a step for each factor of ten. The strong acid climbs a whole step. Pure water does not climb at all.
 :::
 
 ## The same for a base {#sec:pro-weak-base}

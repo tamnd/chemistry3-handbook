@@ -14,7 +14,7 @@ For a long time nobody could say how fast a proton moves. A solution reacts as s
 
 What does an extra proton look like in water? We drew $\ce{H3O+}$, because the formula is short and it counts right. Calculations and spectra say that the proton moves between this shape and one in which two water molecules share it equally [@swanson2007]. Each picture that you find is the frame of a film that nobody has seen in full. For the pH this does not matter: it counts protons, whatever they sit on. For the question how the charge travels it matters much, and people still work on it.
 
-A second one is smaller, and you can open it yourself. Our mixture of two phosphates should have pH 7.20, and the measured value is 6.86. We blamed the crowd of ions (@sec:pro-short). A model of this crowd exists, and later volumes use it.
+A second one is smaller, and you can open it yourself. Our mixture of two phosphates should have pH 7.21, and the measured value is 6.86. We blamed the crowd of ions (@sec:pro-short). A model of this crowd exists, and later volumes use it.
 
 ## Where it goes
 
