@@ -1,0 +1,17 @@
+id: 3-methylbutyl-ethanoate
+name: 3-methylbutyl ethanoate
+formula: C7H14O2
+charge: 0
+smiles: "CC(=O)OCCC(C)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.598, -0.5]
+    - [-1.732, 0]
+    - [-1.732, 1]
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, -0.5]
+    - [1.732, 0]
+    - [2.598, -0.5]
+    - [1.732, 1]

@@ -1,0 +1,11 @@
+id: dimethylamine
+name: dimethylamine
+formula: C2H7N
+charge: 0
+smiles: "CNC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.167]
+    - [0, 0.333]
+    - [0.866, -0.167]

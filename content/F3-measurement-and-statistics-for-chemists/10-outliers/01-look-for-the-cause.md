@@ -45,9 +45,9 @@ How it could have been. We made up this instrument and this page. Only the 28.95
 ::: example ex:odd-point (What the point is worth)
 How much does it matter if you repair the value or strike it out?
 
-The 24 results add to \qty{102.73}{\micro g/g}, so their mean is $102.73/24 = 4.28$. Without the 28.95 the other 23 add to 73.78, and their mean is $73.78/23 = 3.21$. With 2.895 in its place the sum is 76.675, and the mean is $76.675/24 = 3.19$.
+The 24 results add to \qty{102.73}{\micro g/g}, so their mean is $102.73/24 = 4.28$. Without the 28.95 the other 23 add to 73.78, and their mean is $73.78/23 = 3.208$. With 2.895 in its place the sum is 76.675, and the mean is $76.675/24 = 3.195$.
 
-So the two ways differ by 0.02 µg/g. The 23 results scatter with $s = 0.69$, so their mean is uncertain by $0.69/\sqrt{23} = 0.14$, which is seven times as much. The repair wins nothing. It has a price, though: a 2.895 in the table looks like a measurement, and it is a guess.
+So the two ways differ by about 0.01 µg/g. The 23 results scatter with $s = 0.69$, so their mean is uncertain by $0.69/\sqrt{23} = 0.14$, more than ten times as much. The repair wins nothing. It has a price, though: a 2.895 in the table looks like a measurement, and it is a guess.
 :::
 
 Test the story with the table itself. A slip leaves traces, and here are two of them, which point in opposite directions.

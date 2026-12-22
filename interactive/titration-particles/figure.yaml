@@ -8,14 +8,14 @@ inputs:
     step: 1
     start: 5
   - key: n
-    label: {en: "Acid molecules at the start", vi: "Số phân tử axit lúc đầu"}
+    label: {en: "Acid molecules at the start", vi: "Số phân tử acid lúc đầu"}
     min: 2
     max: 10
     step: 1
     start: 8
 readout:
   - key: acid
-    label: {en: "Acid molecules left", vi: "Số phân tử axit còn lại"}
+    label: {en: "Acid molecules left", vi: "Số phân tử acid còn lại"}
     unit: ""
     digits: 0
   - key: base
@@ -25,13 +25,13 @@ readout:
 say:
   start:
     en: "No base yet. The few acid molecules that split by themselves are not drawn."
-    vi: "Chưa có bazơ. Hình không vẽ số ít phân tử axit tự phân li."
+    vi: "Chưa có base. Hình không vẽ số ít phân tử acid tự phân li."
   acid:
     en: "Acid is left. Each hydroxide found a partner, so the indicator has nothing to show."
-    vi: "Axit vẫn còn. Mỗi ion hydroxide đều gặp một phân tử axit, nên chất chỉ thị chưa đổi màu."
+    vi: "Acid vẫn còn. Mỗi ion hydroxide đều gặp một phân tử acid, nên chất chỉ thị chưa đổi màu."
   equal:
     en: "Equal. The number added is the number of acid molecules at the start."
-    vi: "Bằng nhau. Số ion đã thêm đúng bằng số phân tử axit lúc đầu."
+    vi: "Bằng nhau. Số ion đã thêm đúng bằng số phân tử acid lúc đầu."
   base:
     en: "Hydroxide is left over. The liquid is pink, and you have gone too far."
     vi: "Hydroxide còn dư. Dung dịch có màu hồng, và bạn đã thêm quá tay."

@@ -82,11 +82,41 @@ def columns(values, step):
     return piles([step * round(v / step) for v in values])
 
 
+# ---------------------------------------------------------------------------------------- the test of Grubbs
+def _tail(t, nu):
+    """The share of Student's curve above t, by Simpson's rule in the angle a with t = sqrt(nu) tan(a)."""
+    low, n = math.atan(t / math.sqrt(nu)), 400
+    step = (math.pi / 2 - low) / n
+    area = sum((1 if k in (0, n) else 4 if k % 2 else 2) * math.cos(low + k * step) ** (nu - 1) for k in range(n + 1)) * step / 3
+    return area * math.exp(math.lgamma((nu + 1) / 2) - math.lgamma(nu / 2)) / math.sqrt(math.pi)
+
+
+def limit(n, share=0.05, sides=2):
+    """The limit for G in a set of n readings: `share` of all honest sets pass it."""
+    low, high = 0.0, 1e4
+    for _ in range(80):
+        t = (low + high) / 2
+        low, high = (t, high) if _tail(t, n - 2) > share / (sides * n) else (low, t)
+    return (n - 1) / math.sqrt(n) * math.sqrt(t * t / (n - 2 + t * t))
+
+
+# The example of the NIST/SEMATECH e-Handbook, 1.3.5.17.1 (one side), and the limits that Dataplot of NIST prints for N = 38.
+URANIUM = [199.31, 199.53, 200.19, 200.82, 201.92, 201.95, 202.18, 245.57]
+assert abs(farthest(URANIUM) - 2.4687) < 1e-4 and near(limit(8, 0.05, 1), 2.032, 3)
+assert all(abs(limit(38, a) - g) < 0.0015 for a, g in ((0.10, 2.846), (0.05, 3.013), (0.025, 3.169), (0.01, 3.355)))
+TABLE = {3: (1.154, 1.155), 4: (1.481, 1.496), 5: (1.715, 1.764), 6: (1.887, 1.973), 7: (2.020, 2.139), 8: (2.127, 2.274),
+         10: (2.290, 2.482), 15: (2.548, 2.806), 20: (2.708, 3.001), 24: (2.802, 3.112), 30: (2.908, 3.236), 50: (3.128, 3.482),
+         100: (3.384, 3.754)}                        # the table of the text
+assert all(near(limit(n), five, 3) and near(limit(n, 0.01), one, 3) for n, (five, one) in TABLE.items())
+TESTS = [(24, farthest(FLOUR)), (23, farthest(ONE_OUT)), (22, farthest(HEAP))]
+assert [round(g, 2) for _, g in TESTS] == [4.66, 3.02, 1.72] and [round(limit(n), 2) for n, _ in TESTS] == [2.80, 2.78, 2.76]
+
+
 def frame(c, xr, yr, box, **kw):
     f = ph.Frame(c, xr, yr, box=box)
     f.axes(**kw)
     return f
 
 
-__all__ = ["FAR", "FLOUR", "HEAP", "LONE", "MID", "ONE_OUT", "PRINTED", "READ", "SPOTS", "TWO_DIGITS", "columns", "farthest", "frame", "mad",
-           "mean", "median", "near", "piles", "rows", "stdev", "tint"]
+__all__ = ["FAR", "FLOUR", "HEAP", "LONE", "MID", "ONE_OUT", "PRINTED", "READ", "SPOTS", "TABLE", "TESTS", "TWO_DIGITS", "columns", "farthest", "frame", "limit",
+           "mad", "mean", "median", "near", "piles", "rows", "stdev", "tint"]
