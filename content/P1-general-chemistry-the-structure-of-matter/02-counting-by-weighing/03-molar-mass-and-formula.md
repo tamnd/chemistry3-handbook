@@ -2,7 +2,7 @@
 title: Molar mass and formula
 ---
 
-In 1928 Albert Szent-Györgyi, in Cambridge, had a few white crystals that nobody could name. He had taken them out of adrenal glands, 300 mg from each kilogram. Orange juice gave him the same crystals, about 100 mg from each litre [@szentgyorgyi1928]. What was this stuff? A chemist who asks that wants a formula: which atoms, and how many of each in one molecule.
+In 1928 Albert Szent-Györgyi, in Cambridge, had a few white crystals that nobody could name. He had taken them out of adrenal glands, 300 mg from each kilogram. Orange juice gave him the same crystals, about 100 mg from each litre [@szentgyorgyi1928]. What was it? A chemist who asks this asks for a formula: which atoms, and how many of each in one molecule.
 
 He could not see a molecule. He could weigh. By the end of this section you will find the formula from his own numbers, with the arithmetic of the coins and nothing more.
 
