@@ -1,0 +1,591 @@
+- id: caesium-chloride
+  names:
+    en: caesium chloride
+    iupac: caesium chloride
+    vi: caesium chloride
+    vi_old: [xesi clorua, caesi chloride]
+  formula: CsCl
+  kind: ionic
+  smiles: "[Cl-].[Cs+]"
+  inchikey: AIYUHDOJVYHVIT-UHFFFAOYSA-M
+  cas: 7647-17-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24293, chebi:63039, wikidata:Q296694]
+- id: calcium
+  names:
+    en: calcium
+    iupac: calcium
+    vi: calcium
+    vi_old: [canxi]
+  formula: Ca
+  kind: metal
+  smiles: "[Ca]"
+  inchikey: OYPRJOBELJOOCE-UHFFFAOYSA-N
+  cod: 9008464
+  cas: 7440-70-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 020-001-00-X, signal: danger, pictograms: [GHS02], statements: [H261], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5460341, chebi:29320, wikidata:Q706]
+- id: calcium-carbonate
+  names:
+    en: calcium carbonate
+    iupac: calcium carbonate
+    common: [limestone, chalk, marble]
+    vi: calcium carbonate
+    vi_old: [canxi cacbonat, calci carbonat]
+  formula: CaCO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[Ca+2]"
+  inchikey: VTYYLEPIZMXCLO-UHFFFAOYSA-L
+  cas: 471-34-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:10112, chebi:3311, wikidata:Q23767]
+- id: calcium-chloride
+  names:
+    en: calcium chloride
+    iupac: calcium chloride
+    vi: calcium chloride
+    vi_old: [canxi clorua, calci chloride]
+  formula: CaCl2
+  kind: ionic
+  smiles: "[Cl-].[Cl-].[Ca+2]"
+  inchikey: UXVMQQNJUSDDNG-UHFFFAOYSA-L
+  cas: 10043-52-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 017-013-00-2, signal: warning, pictograms: [GHS07], statements: [H319], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5284359, chebi:3312, wikidata:Q208451]
+- id: calcium-fluoride
+  names:
+    en: calcium fluoride
+    iupac: calcium fluoride
+    common: [fluorite]
+    vi: calcium fluoride
+    vi_old: [canxi florua, calci fluoride]
+  formula: CaF2
+  kind: ionic
+  smiles: "[F-].[F-].[Ca+2]"
+  inchikey: WUKWITHWXAAZEY-UHFFFAOYSA-L
+  cas: 7789-75-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:84512, chebi:35437, wikidata:Q413374]
+- id: calcium-hydrogencarbonate
+  names:
+    en: calcium hydrogencarbonate
+    iupac: calcium bis(hydrogencarbonate)
+    common: [calcium bicarbonate]
+    vi: calcium hydrogencarbonate
+    vi_old: [canxi bicacbonat, calci bicarbonat]
+  formula: Ca(HCO3)2
+  kind: ionic
+  smiles: "C(=O)(O)[O-].C(=O)(O)[O-].[Ca+2]"
+  inchikey: NKWPZUCBCARRDP-UHFFFAOYSA-L
+  cas: 3983-19-5
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:10176262, wikidata:Q415144]
+  note: It exists only in water.
+- id: calcium-hydroxide
+  names:
+    en: calcium hydroxide
+    iupac: calcium hydroxide
+    common: [slaked lime]
+    vi: calcium hydroxide
+    vi_old: [canxi hiđroxit, canxi hydroxit, calci hydroxide]
+  formula: Ca(OH)2
+  kind: ionic
+  smiles: "[OH-].[OH-].[Ca+2]"
+  inchikey: AXCZMVOFGPJBDE-UHFFFAOYSA-L
+  cas: 1305-62-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:6093208, chebi:31341, wikidata:Q182849]
+- id: calcium-ion
+  names:
+    en: calcium ion
+    iupac: calcium(2+)
+    vi: ion calcium
+  formula: Ca^2+
+  kind: ion
+  smiles: "[Ca+2]"
+  inchikey: BHPQYMZQTOCNFJ-UHFFFAOYSA-N
+  cas: 14127-61-8
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:271, chebi:29108, wikidata:Q23905776]
+- id: calcium-oxalate
+  names:
+    en: calcium oxalate
+    iupac: calcium oxalate
+    vi: calcium oxalate
+    vi_old: [canxi oxalat, calci oxalat]
+  formula: CaC2O4
+  kind: ionic
+  smiles: "C(=O)(C(=O)[O-])[O-].[Ca+2]"
+  inchikey: QXDMQSPYEZFLGF-UHFFFAOYSA-L
+  cas: 563-72-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 607-007-00-3, signal: warning, pictograms: [GHS07], statements: [H302, H312], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:33005, chebi:60579, wikidata:Q412399]
+  note: The entry is that of the salts of oxalic acid as a group.
+- id: calcium-oxide
+  names:
+    en: calcium oxide
+    iupac: calcium oxide
+    common: [quicklime]
+    vi: calcium oxide
+    vi_old: [canxi oxit, calci oxide, vôi sống]
+  formula: CaO
+  kind: ionic
+  smiles: "O=[Ca]"
+  inchikey: ODINCKMPIJJUCX-UHFFFAOYSA-N
+  cas: 1305-78-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14778, chebi:31344, wikidata:Q185006]
+  differs: {chebi: "ChEBI draws two ions, and the record has the bond of PubChem. The substance is the same.", opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+- id: calcium-phosphate
+  names:
+    en: calcium phosphate
+    iupac: tricalcium bis(phosphate)
+    vi: calcium phosphate
+    vi_old: [canxi photphat, tricanxi photphat, tricalci phosphat]
+  formula: Ca3(PO4)2
+  kind: ionic
+  smiles: "[O-]P(=O)([O-])[O-].[O-]P(=O)([O-])[O-].[Ca+2].[Ca+2].[Ca+2]"
+  inchikey: QORWJWZARLRLPR-UHFFFAOYSA-H
+  cas: 7758-87-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24456, chebi:9679, wikidata:Q278387]
+- id: calcium-sulfate
+  names:
+    en: calcium sulfate
+    iupac: calcium sulfate
+    vi: calcium sulfate
+    vi_old: [canxi sunfat, calci sulfat]
+  formula: CaSO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Ca+2]"
+  inchikey: OSGAYBCDTDRGGQ-UHFFFAOYSA-L
+  cas: 7778-18-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24497, chebi:31346, wikidata:Q407258]
+- id: calcium-sulfate-dihydrate
+  names:
+    en: calcium sulfate dihydrate
+    iupac: calcium sulfate dihydrate
+    common: [gypsum]
+    vi: calcium sulfate dihydrate
+    vi_old: [thạch cao]
+  formula: CaSO4.2H2O
+  kind: ionic
+  smiles: "O.O.[O-]S(=O)(=O)[O-].[Ca+2]"
+  inchikey: PASHVRUKOFIRIK-UHFFFAOYSA-L
+  cas: 10101-41-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24928, chebi:32583, wikidata:Q30135771]
+- id: carbon-dioxide
+  names:
+    en: carbon dioxide
+    iupac: carbon dioxide
+    vi: carbon dioxide
+    vi_old: [cacbon đioxit, cacbonic, khí cacbonic]
+  formula: CO2
+  kind: molecular
+  smiles: "C(=O)=O"
+  inchikey: CURLTUGMZLYLDI-UHFFFAOYSA-N
+  cas: 124-38-9
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:280, chebi:16526, wikidata:Q1997]
+- id: carbon-disulfide
+  names:
+    en: carbon disulfide
+    iupac: carbon disulfide
+    vi: carbon disulfide
+    vi_old: [cacbon đisunfua]
+  formula: CS2
+  kind: molecular
+  smiles: "C(=S)=S"
+  inchikey: QGJOPFRUJISHPQ-UHFFFAOYSA-N
+  cas: 75-15-0
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 006-003-00-3, signal: danger, pictograms: [GHS02, GHS07, GHS08], statements: [H225, H315, H319, H361fd, H372], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6348, chebi:23012, wikidata:Q243354]
+- id: carbon-monoxide
+  names:
+    en: carbon monoxide
+    iupac: carbon monoxide
+    vi: carbon monoxide
+    vi_old: [cacbon monoxit]
+  formula: CO
+  kind: molecular
+  smiles: "[C-]#[O+]"
+  inchikey: UGFAIRIUMAVXCW-UHFFFAOYSA-N
+  cas: 630-08-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 006-001-00-2, signal: danger, pictograms: [GHS02, GHS04, GHS06, GHS08], statements: [H220, H331, H360D, H372], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:281, chebi:17245, wikidata:Q2025]
+- id: carbonate
+  names:
+    en: carbonate
+    iupac: carbonate
+    vi: ion carbonate
+    vi_old: [cacbonat]
+  formula: CO3^2-
+  kind: ion
+  smiles: "C(=O)([O-])[O-]"
+  inchikey: BVKZGUZCCUSVTD-UHFFFAOYSA-L
+  cas: 3812-32-6
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:19660, chebi:41609, wikidata:Q27104479]
+- id: carbonic-acid
+  names:
+    en: carbonic acid
+    iupac: carbonic acid
+    vi: carbonic acid
+    vi_old: [axit cacbonic]
+  formula: H2CO3
+  kind: molecular
+  smiles: "C(=O)(O)O"
+  inchikey: BVKZGUZCCUSVTD-UHFFFAOYSA-N
+  cas: 463-79-6
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:767, chebi:28976, wikidata:Q104334]
+  note: "It exists only in water, in equilibrium with dissolved carbon dioxide."
+- id: chloride
+  names:
+    en: chloride
+    iupac: chloride
+    vi: ion chloride
+    vi_old: [clorua]
+  formula: Cl^-
+  kind: ion
+  smiles: "[Cl-]"
+  inchikey: VEXZGXHMUGYJMC-UHFFFAOYSA-M
+  cas: 16887-00-6
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:312, chebi:17996, wikidata:Q108200]
+- id: chlorine
+  names:
+    en: chlorine
+    iupac: dichlorine
+    vi: chlorine
+    vi_old: [clo]
+  formula: Cl2
+  kind: molecular
+  smiles: "ClCl"
+  inchikey: KZBUYRJDOAKODT-UHFFFAOYSA-N
+  cas: 7782-50-5
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 017-001-00-7, signal: danger, pictograms: [GHS03, GHS04, GHS06, GHS09], statements: [H270, H315, H319, H331, H335, H400], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24526, chebi:29310, wikidata:Q1904422]
+- id: citric-acid
+  names:
+    en: citric acid
+    iupac: "2-hydroxypropane-1,2,3-tricarboxylic acid"
+    vi: citric acid
+    vi_old: [axit citric, axit xitric]
+  formula: C6H8O7
+  kind: molecular
+  smiles: "C(C(=O)O)C(CC(=O)O)(C(=O)O)O"
+  inchikey: KRKNYBCHXYNGOX-UHFFFAOYSA-N
+  cas: 77-92-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 607-750-00-3, signal: warning, pictograms: [GHS07], statements: [H319, H335], looked: 2026-12-22}
+  kit: pharmacy
+  home: P1
+  sources: [pubchem:311, chebi:30769, wikidata:Q159683]
+- id: cobalt-ii-chloride
+  names:
+    en: cobalt(II) chloride
+    iupac: cobalt(II) chloride
+    vi: cobalt(II) chloride
+    vi_old: [coban(II) clorua]
+  formula: CoCl2
+  kind: ionic
+  smiles: "Cl[Co]Cl"
+  inchikey: GVPFVAHMJGGAJG-UHFFFAOYSA-L
+  cas: 7646-79-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 027-004-00-5, signal: danger, pictograms: [GHS07, GHS08, GHS09], statements: [H302, H317, H334, H341, H350i, H360F, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24288, chebi:35696, wikidata:Q407849]
+- id: copper
+  names:
+    en: copper
+    iupac: copper
+    vi: đồng
+  formula: Cu
+  kind: metal
+  smiles: "[Cu]"
+  inchikey: RYGMFSIKBFXOCR-UHFFFAOYSA-N
+  cod: 9008468
+  cas: 7440-50-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: electric
+  home: P1
+  sources: [pubchem:23978, chebi:30052, wikidata:Q753]
+  differs: {clp: "Annex VI has an entry only for copper with a specific surface area above 0.67 mm²/mg, which is a fine powder: 029-026-00-0."}
+- id: copper-i-chloride
+  names:
+    en: copper(I) chloride
+    iupac: copper(I) chloride
+    vi: copper(I) chloride
+    vi_old: [đồng(I) clorua, đồng(I) chloride]
+  formula: CuCl
+  kind: ionic
+  smiles: "Cl[Cu]"
+  inchikey: OXBLHERUFWYNTN-UHFFFAOYSA-M
+  cas: 7758-89-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 029-001-00-4, signal: warning, pictograms: [GHS07, GHS09], statements: [H302, H400, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:62652, chebi:53472, wikidata:Q423879]
+- id: copper-i-oxide
+  names:
+    en: copper(I) oxide
+    iupac: copper(I) oxide
+    vi: copper(I) oxide
+    vi_old: [đồng(I) oxit, đồng(I) oxide]
+  formula: Cu2O
+  kind: ionic
+  smiles: "[O-2].[Cu+].[Cu+]"
+  inchikey: KRFJLUBVMFXRPN-UHFFFAOYSA-N
+  cas: 1317-39-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 029-002-00-X, signal: danger, pictograms: [GHS05, GHS07, GHS09], statements: [H302, H318, H332, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:10313194, chebi:81908, wikidata:Q407709]
+  differs: {opsin: "OPSIN 2.10.0 reads one atom of copper, which is an error of the program. The name is right."}
+- id: copper-ii-carbonate
+  names:
+    en: copper(II) carbonate
+    iupac: copper(II) carbonate
+    vi: copper(II) carbonate
+    vi_old: [đồng(II) cacbonat, đồng(II) carbonat]
+  formula: CuCO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[Cu+2]"
+  inchikey: GEZOTWYUIKXWOA-UHFFFAOYSA-L
+  cas: 1184-64-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14452, wikidata:Q409630]
+  note: "Annex VI has an entry only for the basic carbonate, copper(II) carbonate with copper(II) hydroxide: 029-020-00-8. The green solid in a school bottle is that basic carbonate."
+- id: copper-ii-chloride
+  names:
+    en: copper(II) chloride
+    iupac: copper(II) chloride
+    vi: copper(II) chloride
+    vi_old: [đồng(II) clorua, đồng(II) chloride]
+  formula: CuCl2
+  kind: ionic
+  smiles: "Cl[Cu]Cl"
+  inchikey: ORTQZVOHEJQUHG-UHFFFAOYSA-L
+  cas: 7447-39-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24014, chebi:49553, wikidata:Q421781]
+- id: copper-ii-hydroxide
+  names:
+    en: copper(II) hydroxide
+    iupac: copper(II) hydroxide
+    vi: copper(II) hydroxide
+    vi_old: [đồng(II) hiđroxit, đồng(II) hydroxide]
+  formula: Cu(OH)2
+  kind: ionic
+  smiles: "[OH-].[OH-].[Cu+2]"
+  inchikey: JJLJMEJHUUYSSY-UHFFFAOYSA-L
+  cas: 20427-59-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 029-021-00-3, signal: danger, pictograms: [GHS05, GHS06, GHS09], statements: [H302, H318, H330, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:164826, chebi:81907, wikidata:Q186357]
+- id: copper-ii-ion
+  names:
+    en: copper(II) ion
+    iupac: copper(2+)
+    vi: ion copper(II)
+  formula: Cu^2+
+  kind: ion
+  smiles: "[Cu+2]"
+  inchikey: JPVYNHNXODAKFH-UHFFFAOYSA-N
+  cas: 15158-11-9
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:27099, chebi:29036, wikidata:Q27094182]
+- id: copper-ii-nitrate
+  names:
+    en: copper(II) nitrate
+    iupac: copper(II) nitrate
+    vi: copper(II) nitrate
+    vi_old: [đồng(II) nitrat]
+  formula: Cu(NO3)2
+  kind: ionic
+  smiles: "[N+](=O)([O-])[O-].[N+](=O)([O-])[O-].[Cu+2]"
+  inchikey: XTVVROIMIGLXTD-UHFFFAOYSA-N
+  cas: 3251-23-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:18616, chebi:78036, wikidata:Q286064]
+- id: copper-ii-oxide
+  names:
+    en: copper(II) oxide
+    iupac: copper(II) oxide
+    vi: copper(II) oxide
+    vi_old: [đồng(II) oxit, đồng(II) oxide]
+  formula: CuO
+  kind: ionic
+  smiles: "O=[Cu]"
+  inchikey: QPLDLSVMHZLSFG-UHFFFAOYSA-N
+  cas: 1317-38-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 029-016-00-6, signal: warning, pictograms: [GHS09], statements: [H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14829, chebi:47286, wikidata:Q421787]
+- id: copper-ii-sulfate
+  names:
+    en: copper(II) sulfate
+    iupac: copper(II) sulfate
+    vi: copper(II) sulfate
+    vi_old: [đồng(II) sunfat, đồng(II) sulfat]
+  formula: CuSO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Cu+2]"
+  inchikey: ARUVKPQLZAKDPS-UHFFFAOYSA-L
+  cas: 7758-98-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 029-004-00-0, signal: warning, pictograms: [GHS07, GHS09], statements: [H302, H315, H319, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24462, chebi:23414, wikidata:Q107184]
+- id: copper-ii-sulfate-pentahydrate
+  names:
+    en: copper(II) sulfate pentahydrate
+    iupac: copper(II) sulfate pentahydrate
+    common: [blue vitriol]
+    vi: copper(II) sulfate pentahydrate
+  formula: CuSO4.5H2O
+  kind: ionic
+  smiles: "O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]"
+  inchikey: JZCCFEFSEZPSOG-UHFFFAOYSA-L
+  cas: 7758-99-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 029-023-00-4, signal: danger, pictograms: [GHS05, GHS07, GHS09], statements: [H302, H318, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24463, chebi:31440, wikidata:Q6135414]
+- id: copper-ii-sulfide
+  names:
+    en: copper(II) sulfide
+    iupac: copper(II) sulfide
+    vi: copper(II) sulfide
+    vi_old: [đồng(II) sunfua, đồng(II) sulfide]
+  formula: CuS
+  kind: ionic
+  smiles: "[S-2].[Cu+2]"
+  inchikey: OMZSGWSJDCOLKM-UHFFFAOYSA-N
+  cas: 1317-40-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:165914, chebi:51110, wikidata:Q416688]
+  differs: {opsin: "OPSIN draws a bond, and the record has the ions that PubChem and ChEBI draw. The substance is the same."}

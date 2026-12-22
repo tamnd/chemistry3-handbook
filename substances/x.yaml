@@ -1,0 +1,50 @@
+- id: xenon
+  names:
+    en: xenon
+    iupac: xenon
+    vi: xenon
+  formula: Xe
+  kind: molecular
+  smiles: "[Xe]"
+  inchikey: FHNFHKCVQCLJFQ-UHFFFAOYSA-N
+  cas: 7440-63-3
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23991, chebi:49956, wikidata:Q1106]
+- id: xenon-difluoride
+  names:
+    en: xenon difluoride
+    iupac: xenon difluoride
+    vi: xenon difluoride
+    vi_old: [xenon điflorua]
+  formula: XeF2
+  kind: molecular
+  smiles: "F[Xe]F"
+  inchikey: IGELFKKMDLGCJO-UHFFFAOYSA-N
+  cas: 13709-36-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:83674, wikidata:Q411225]
+- id: xenon-tetrafluoride
+  names:
+    en: xenon tetrafluoride
+    iupac: xenon tetrafluoride
+    vi: xenon tetrafluoride
+    vi_old: [xenon tetraflorua]
+  formula: XeF4
+  kind: molecular
+  smiles: "F[Xe](F)(F)F"
+  inchikey: RPSSQXXJRBEGEE-UHFFFAOYSA-N
+  cas: 13709-61-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:123324, wikidata:Q409288]

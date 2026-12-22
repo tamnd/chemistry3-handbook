@@ -1,0 +1,34 @@
+- id: water
+  names:
+    en: water
+    iupac: water
+    common: [oxidane]
+    vi: nước
+  formula: H2O
+  kind: molecular
+  smiles: "O"
+  inchikey: XLYOFNOQVPJJNP-UHFFFAOYSA-N
+  cas: 7732-18-5
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: kitchen
+  home: P1
+  sources: [pubchem:962, chebi:15377, wikidata:Q283]
+- id: white-phosphorus
+  names:
+    en: white phosphorus
+    iupac: tetraphosphorus
+    vi: phosphorus trắng
+    vi_old: [phosphor trắng]
+  formula: P4
+  kind: molecular
+  smiles: "P12P3P1P23"
+  inchikey: OBSZRRSYVTXPNB-UHFFFAOYSA-N
+  cas: 12185-10-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 015-001-00-1, signal: danger, pictograms: [GHS02, GHS05, GHS06, GHS09], statements: [H250, H300, H314, H330, H400], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:123286, chebi:35895, wikidata:Q457515]

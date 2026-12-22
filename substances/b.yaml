@@ -1,0 +1,208 @@
+- id: barium-carbonate
+  names:
+    en: barium carbonate
+    iupac: barium carbonate
+    vi: barium carbonate
+    vi_old: [bari cacbonat, bari carbonat]
+  formula: BaCO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[Ba+2]"
+  inchikey: AYJRCSIUFZENHW-UHFFFAOYSA-L
+  cas: 513-77-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 056-003-00-2, signal: warning, pictograms: [GHS07], statements: [H302], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:10563, chebi:190439, wikidata:Q409224]
+- id: barium-chloride
+  names:
+    en: barium chloride
+    iupac: barium chloride
+    vi: barium chloride
+    vi_old: [bari clorua, bari chloride]
+  formula: BaCl2
+  kind: ionic
+  smiles: "[Cl-].[Cl-].[Ba+2]"
+  inchikey: WDIHJSXYQDMJHN-UHFFFAOYSA-L
+  cas: 10361-37-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 056-004-00-8, signal: danger, pictograms: [GHS06], statements: [H301, H332], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:25204, chebi:63317, wikidata:Q407270]
+- id: barium-hydroxide
+  names:
+    en: barium hydroxide
+    iupac: barium hydroxide
+    vi: barium hydroxide
+    vi_old: [bari hydroxit, bari hydroxide]
+  formula: Ba(OH)2
+  kind: ionic
+  smiles: "[OH-].[OH-].[Ba+2]"
+  inchikey: RQPZNWPYLFFXCP-UHFFFAOYSA-L
+  cas: 17194-00-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 056-002-00-7, signal: warning, pictograms: [GHS07], statements: [H302, H332], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:6093286, chebi:32592, wikidata:Q407605]
+  note: The entry is that of the barium salts as a group.
+- id: barium-sulfate
+  names:
+    en: barium sulfate
+    iupac: barium sulfate
+    vi: barium sulfate
+    vi_old: [bari sunfat, bari sulfat]
+  formula: BaSO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Ba+2]"
+  inchikey: TZCXTZWJZNENPQ-UHFFFAOYSA-L
+  cas: 7727-43-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24414, chebi:133326, wikidata:Q309038]
+- id: benzene
+  names:
+    en: benzene
+    iupac: benzene
+    vi: benzene
+    vi_old: [benzen]
+  formula: C6H6
+  kind: molecular
+  smiles: "C1=CC=CC=C1"
+  inchikey: UHOVQNZJYSORNB-UHFFFAOYSA-N
+  cas: 71-43-2
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 601-020-00-8, signal: danger, pictograms: [GHS02, GHS07, GHS08], statements: [H225, H304, H315, H319, H340, H350, H372], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:241, chebi:16716, wikidata:Q2270]
+- id: benzoic-acid
+  names:
+    en: benzoic acid
+    iupac: benzoic acid
+    vi: benzoic acid
+    vi_old: [axit benzoic]
+  formula: C6H5COOH
+  kind: molecular
+  smiles: "C1=CC=C(C=C1)C(=O)O"
+  inchikey: WPYMKLBDIGXBTP-UHFFFAOYSA-N
+  cas: 65-85-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 607-705-00-8, signal: danger, pictograms: [GHS05, GHS08], statements: [H315, H318, H372], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:243, chebi:30746, wikidata:Q191700]
+- id: beryllium-chloride
+  names:
+    en: beryllium chloride
+    iupac: beryllium chloride
+    vi: beryllium chloride
+    vi_old: [beri clorua]
+  formula: BeCl2
+  kind: network
+  smiles: "[Be+2].[Cl-].[Cl-]"
+  inchikey: LWBPNIJBHRISSS-UHFFFAOYSA-L
+  cod: 1526848
+  cas: 7787-47-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 004-002-00-2, signal: danger, pictograms: [GHS06, GHS08, GHS09], statements: [H301, H315, H317, H319, H330, H335, H350i, H372, H411], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24588, chebi:62843, wikidata:Q265407]
+  note: The entry is that of the beryllium compounds as a group.
+- id: boric-acid
+  names:
+    en: boric acid
+    iupac: boric acid
+    vi: boric acid
+    vi_old: [axit boric]
+  formula: H3BO3
+  kind: molecular
+  smiles: "B(O)(O)O"
+  inchikey: KGBXLFKZBHKPEV-UHFFFAOYSA-N
+  cas: 10043-35-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 005-007-00-2, signal: danger, pictograms: [GHS08], statements: [H360FD], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:7628, chebi:33118, wikidata:Q187045]
+- id: boron-trifluoride
+  names:
+    en: boron trifluoride
+    iupac: boron trifluoride
+    vi: boron trifluoride
+    vi_old: [bo triflorua]
+  formula: BF3
+  kind: molecular
+  smiles: "B(F)(F)F"
+  inchikey: WTEOIRVLGSZEPR-UHFFFAOYSA-N
+  cas: 7637-07-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 005-001-00-X, signal: danger, pictograms: [GHS04, GHS05, GHS06], statements: [H314, H330, EUH014], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6356, chebi:33093, wikidata:Q409602]
+- id: bromine
+  names:
+    en: bromine
+    iupac: dibromine
+    vi: bromine
+    vi_old: [brom]
+  formula: Br2
+  kind: molecular
+  smiles: "BrBr"
+  inchikey: GDTBXPJZTBHREO-UHFFFAOYSA-N
+  cas: 7726-95-6
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 035-001-00-5, signal: danger, pictograms: [GHS05, GHS06, GHS09], statements: [H314, H330, H400], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24408, chebi:29224, wikidata:Q2685750]
+- id: bromine-pentafluoride
+  names:
+    en: bromine pentafluoride
+    iupac: bromine pentafluoride
+    vi: bromine pentafluoride
+    vi_old: [brom pentaflorua]
+  formula: BrF5
+  kind: molecular
+  smiles: "FBr(F)(F)(F)F"
+  inchikey: XHVUVQAANZKEKF-UHFFFAOYSA-N
+  cas: 7789-30-2
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24606, chebi:193148, wikidata:Q417069]
+- id: butane
+  names:
+    en: butane
+    iupac: butane
+    vi: butane
+    vi_old: [butan]
+  formula: C4H10
+  kind: molecular
+  smiles: "CCCC"
+  inchikey: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  cas: 106-97-8
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-004-00-0, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:7843, chebi:37808, wikidata:Q134192]
+  note: "The entry is for butane with less than 0.1 percent of buta-1,3-diene."

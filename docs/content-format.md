@@ -130,7 +130,7 @@ The head of the file explains each field and names the sources. `python tools/el
 
 ### substances/
 
-One record for each substance, in one file for each first letter of the id. [substances/README.md](../substances/README.md) has the fields and an example. The fields `id`, `names`, `formula`, `kind`, `molar_mass`, `state`, `ghs`, `kit`, `home` and `sources` are in every record.
+One record for each substance, in one file for each first letter of the id. [substances/README.md](../substances/README.md) has the fields and an example. The fields `id`, `names`, `formula`, `kind`, `molar_mass`, `state`, `ghs`, `kit`, `home` and `sources` are in every record. The checks have the codes D001 to D012 in [quality.md](quality.md) from v0.2.0.
 
 ### style/materials.yaml
 
