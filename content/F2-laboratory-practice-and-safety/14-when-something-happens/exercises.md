@@ -33,7 +33,7 @@ Five spills. Take each of them through the four questions of @fig:emg-may-wipe. 
 
 (d) A spoon of acetone, half a metre from a hot plate that is switched on.
 
-(e) A spoon of ethanol as in (a), but the person has been in the laboratory since yesterday.
+(e) A spoon of ethanol as in (a), but the person began in this laboratory only yesterday and has had no training.
 :::
 
 ::: exercise exr:emg-good-call {level=1 kind=context}
@@ -97,6 +97,8 @@ We counted the list of the Board (@ex:emg-csb-list) by the kind of place. "Other
 | university | 144 | 200 | 53 | 15 |
 | other | 51 | 104 | 9 | 20 |
 
+The chemical factory of @sec:emg-list-made stands in the line "other".
+
 (a) Check that the three lines add up to 261, 489 and 76.
 
 (b) How many people were injured for each incident, in each kind? Leave out the largest incident of each kind and do it again. Does the order of the three change?
@@ -133,7 +135,7 @@ Here is a simple model of a fire that has enough to burn and enough air: it gets
 
 (b) After how many minutes is it a hundred times as large?
 
-(c) Person A gives the alarm at once, and this costs five seconds. Person B works against the fire for one minute first and gives the alarm then. How many times as large is the fire at the moment of the alarm, for A and for B?
+(c) Person A gives the alarm at once, and this costs five seconds. Person B works against the fire for one minute first, without success, and gives the alarm then, in five seconds too. How many times as large is the fire at the moment of the alarm, for A and for B?
 
 (d) What does the model leave out? Name one thing that makes a real fire slower in the end, and one that can make it faster at once.
 :::
@@ -147,7 +149,7 @@ In the list of @ex:emg-csb-list the mean is 1.9 injured people for each incident
 
 (c) In the list, 26 incidents hold 236 of the 489 injured. What share of the incidents is this, and what share of the injured? Which of your two groups is more like the real list?
 
-(d) A newspaper writes: "In a laboratory accident 1.9 people are hurt." Write a better sentence of the same length.
+(d) A newspaper writes: "In a laboratory accident 1.9 people are hurt." Write a better sentence that is not much longer.
 :::
 
 ::: exercise exr:emg-layer-law {level=2 kind=derivation}
@@ -165,7 +167,7 @@ Test it with the numbers of the example.
 ## Three stars
 
 ::: exercise exr:emg-own-near-misses {level=3 kind=estimation}
-How many near misses stand behind one injury? Nobody has counted this for laboratories in a way that we could cite. But you can estimate it for one life, and that is yours.
+How many near misses stand behind one injury? We have found no count for laboratories that we could cite. But you can estimate it for one life, and that is yours.
 
 (a) Think back over the last seven days, room by room and way by way. How many near misses by @def:emg-near-miss do you find? Make a number for a year of it.
 

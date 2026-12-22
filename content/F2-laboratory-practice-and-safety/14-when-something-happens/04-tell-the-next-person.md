@@ -106,9 +106,9 @@ The incidents of the list in each year. The dark part of each bar counts the inc
 
 From 2006 to 2008 there are 39, 44 and 38 incidents. Then come 5 and 5, and in 2011 there are 37 again. Did the laboratories of a whole country become safe in one winter, and dangerous again two years later? Hardly. What changed is more likely the way in which the Board heard of things. Its first page says that the information comes from many sources, the newspapers among them, and that other incidents may have happened [@csblabincidents2018].
 
-And one line of the list is no laboratory at all. In December 2007 the reactor of a chemical factory exploded, and four people died, four of the ten in the whole list. The company had the word *Laboratories* in its name. The Board's own report on it counts 32 injured people [@csbreactor2009], and the list has 14. So before you believe a sum, look at its largest lines.
-
 The dark part of the bars says the same in another way. In the three years from 2006 to 2008, 59 of 121 incidents hurt nobody, 49 of 100. From 2011 on it is 13 of 121, 11 of 100. A big accident finds its way into a list without help. A small one gets there only when somebody asks for it.
+
+And one line of the list is no laboratory at all. In December 2007 the reactor of a chemical factory exploded, and four people died, four of the ten in the whole list. The company had the word *Laboratories* in its name. The Board's own report on it counts 32 injured people [@csbreactor2009], and the list has 14. So before you believe a sum, look at its largest lines.
 
 ::: example ex:emg-schools (Are schools more dangerous?)
 We sorted the places by the words of their names. Schools have 66 incidents with 185 injured people, and universities have 144 with 200. For each incident this gives

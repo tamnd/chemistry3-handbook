@@ -29,9 +29,9 @@ Only room (a). The others stop at question 6 in (b), 5 in (c), 4 in (d) and 1 in
 ::: solution exr:emg-leave-or-stay
 Only in room (a). There all six questions can get a yes, and even there nobody has to do it.
 
-In (b) question 6 gets a no: the way out is not free. The assistant leaves by the second way out, before the fire grows. In (c) it is question 5, the smoke. In (d) it is question 4: the fire is not small, and it does not burn on one thing only. In (e) it is question 1, and question 2 too. This one can be repaired in five seconds. After the alarm and the call, room (e) is room (a).
+In (b) question 6 gets a no: the way out is not free. The assistant leaves by the second way out, before the fire grows. In (c) it is question 5, the smoke. In (d) it is question 4: the fire is not small, and it does not burn on one thing only. In (e) it is question 1, and question 2 too. This one can be repaired: the alarm first, then the call. After both, room (e) is room (a).
 
-A visitor does the same in all five rooms. The visitor shouts, leaves by the nearest free way, and calls from outside.
+A visitor does the same in all five rooms. The visitor shouts, leaves by the nearest free way and presses the alarm button on the way. The last one closes the door, and the visitor calls from outside.
 :::
 
 ::: answer exr:emg-wipe-or-not
@@ -39,7 +39,7 @@ Only (a). The others stop at question 1 in (b), 2 in (c), 3 in (d) and 4 in (e).
 :::
 
 ::: solution exr:emg-wipe-or-not
-Only (a) gets four times yes. The person who wipes can be one, and a second one stays near.
+Only (a) gets four times yes. One person wipes, and a second one stays near.
 
 (b) stops at question 1. Nobody knows what it is, and the word "clear" says nothing about how it harms. (c) stops at question 2. In @ex:emg-layer the layer of one litre reached over the knee. (d) stops at question 3, because a hot plate can light a vapour like a flame. (e) stops at question 4. The spill of (e) is the same as that of (a), and only the person is another one.
 
@@ -164,7 +164,7 @@ The second graph hides how many incidents stand behind a point. The 20 percent o
 :::
 
 ::: answer exr:emg-alarm-first
-(a) 16 times. (b) After 3.3 minutes. (c) 1.12 times for A and 4 times for B.
+(a) 16 times. (b) After 3.3 minutes. (c) 1.12 times for A and 4.5 times for B.
 :::
 
 ::: solution exr:emg-alarm-first
@@ -172,7 +172,7 @@ The second graph hides how many incidents stand behind a point. The 20 percent o
 
 (b) $2^n = 100$ gives $n = \log 100/\log 2 = 6.64$ steps of 30 seconds, and this is 199 s or 3.3 minutes.
 
-(c) For A it is $2^{5/30} = 1.12$ times as large, 12 percent more. For B it is $2^2 = 4$ times as large. And then the others only begin to leave.
+(c) For A it is $2^{5/30} = 1.12$ times as large, 12 percent more. B needs 65 seconds until the alarm is given, and the fire is $2^{65/30} = 4.5$ times as large. And then the others only begin to leave.
 
 (d) A real fire gets slower when the thing that burns is used up or when the air in a closed room runs short. This is one reason for closing the door. It gets faster at once when a bottle breaks in the heat, or when somebody opens the door and lets fresh air in.
 :::
@@ -220,7 +220,7 @@ Here is one answer, and yours will be another one.
 
 (a) In seven days: a foot slid on wet leaves, a pan handle stuck out over the edge of the stove, and a bicycle came round a corner. That is 3 in a week, and about 150 in a year.
 
-(b) Two cuts, one burned finger and one bruise with a hole in the skin: 4.
+(b) Two cuts, one burned finger and one scraped knee: 4.
 
 (c) $150/4$ is about 40 near misses for one injury. The number is probably too small. We remember an injury, and we forget a near miss within the hour. Of the ones on Monday hardly any is left on Sunday. If you had written them down in the evening of each day, you would have found more. That is the reason for a report on the same day.
 
