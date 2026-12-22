@@ -1,0 +1,42 @@
+{
+  "Ea_error_kJ_per_mol": 0.53,
+  "Ea_kJ_per_mol": 103.07,
+  "Ea_of_the_authors_kJ_per_mol": 103.3,
+  "command": "go run ./P2/arrhenius-1921 -out DIR",
+  "ln_A_error": 0.21,
+  "ln_A_per_s": 31.32,
+  "order_between_runs": {
+    "all_runs": 0.947,
+    "all_runs_error": 0.016,
+    "without_run_25": 0.962,
+    "without_run_25_error": 0.026
+  },
+  "run_11": {
+    "T_C": 35,
+    "k_error_per_min": 0.000061,
+    "k_error_per_min_until_four_fifths": 0.000016,
+    "k_per_min": 0.00737,
+    "k_per_min_start_1_mmHg_higher": 0.007263,
+    "k_per_min_start_1_mmHg_lower": 0.00748,
+    "k_per_min_until_four_fifths": 0.007698,
+    "missed_by_the_line_of_inverse": 0.08694,
+    "missed_by_the_line_of_ln": 0.001165,
+    "order_error": 0.017,
+    "order_from_differences": 1.086
+  },
+  "run_26": {
+    "T_C": 55,
+    "k_error_per_min": 0.000294,
+    "k_error_per_min_until_four_fifths": 0.000244,
+    "k_per_min": 0.090024,
+    "k_per_min_start_1_mmHg_higher": 0.088111,
+    "k_per_min_start_1_mmHg_lower": 0.092087,
+    "k_per_min_until_four_fifths": 0.091195,
+    "missed_by_the_line_of_inverse": 0.16391,
+    "missed_by_the_line_of_ln": 0.000149,
+    "order_error": 0.01,
+    "order_from_differences": 1.03
+  },
+  "source": "doi:10.1021/ja01434a007",
+  "temperatures": 6
+}
