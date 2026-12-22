@@ -39,3 +39,10 @@ title: Solutions
 4. They have all sorts of speeds, from nearly zero to more than 1000 m/s. The value 517 m/s belongs to the mean of the squares, and it stands for the crowd.
 5. No. It can be fast or slow. The temperature belongs to a crowd with a spread of speeds.
 :::
+
+::: answer chk:real-gases
+1. Harder. It takes 6 percent more room than the law gives it, so the size wins over the pull.
+2. The one that becomes liquid at 240 K. Its molecules hold together at a higher temperature, so they pull each other more strongly.
+3. 0.04/25 is 0.0016, or 0.16 percent. That is why the size does not matter in a gas at 1 bar.
+4. Better. The miss goes from 5 percent to 0.3 percent. The hot molecules are faster, so the pull changes their way less, and they are also further apart.
+:::
