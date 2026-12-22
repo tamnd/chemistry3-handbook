@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="164.77pt" viewBox="0 0 378.1 164.77">
 <!-- figure p2-08-water-ions-count from figs/P2/p2-08-water-ions-count.py, function water_ions_count; fig:pro-water-ions-count -->
-<metadata id="m3-figure">{"name": "p2-08-water-ions-count", "source": "figs/P2/p2-08-water-ions-count.py", "function": "water_ions_count", "labels": ["fig:pro-water-ions-count"], "sha256": "1d5a269c0861c39aa52ac6b0a5a3e026cfb553ccfb28e4ba0b9ae51e4cbfd092", "kind": "drawing", "alt": "Left: a square floor with a side of 23.5 metres and a person 1.7 metres tall in front of it. A small frame on the floor is enlarged at the right: a field of small squares, each 1 millimetre wide, one for each molecule of water. One of them is dark. On the whole floor there is one such square for H3O+ and one for OH-."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-water-ions-count", "source": "figs/P2/p2-08-water-ions-count.py", "function": "water_ions_count", "labels": ["fig:pro-water-ions-count"], "sha256": "50a7a438e0808d7f76ef983ebed1e82f2f44dab003155577b8a4ae3a62160734", "kind": "drawing", "alt": "Left: a square floor with a side of 23.5 metres and a person 1.7 metres tall in front of it. A small frame on the floor is enlarged at the right: a field of small squares, each 1 millimetre wide, one for each molecule of water. One of them is dark. On the whole floor there is one such square for H3O+ and one for OH-."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

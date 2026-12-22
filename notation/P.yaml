@@ -559,6 +559,12 @@ symbols:
     concept: ph
     volume: P2/08-give-a-proton-take-a-proton
     local: false
+  - latex: h
+    macro: ""
+    meaning: concentration of oxonium ions divided by 1 mol/L
+    concept: ph
+    volume: P2/08-give-a-proton-take-a-proton
+    local: true
   - latex: \mathrm{pOH}
     macro: ""
     meaning: the same count for the hydroxide ion

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.57pt" height="251.61pt" viewBox="0 0 371.57 251.61">
 <!-- figure p2-08-ph-ladder from figs/P2/p2-08-ph-ladder.py, function ph_ladder; fig:pro-ph-ladder -->
-<metadata id="m3-figure">{"name": "p2-08-ph-ladder", "source": "figs/P2/p2-08-ph-ladder.py", "function": "ph_ladder", "labels": ["fig:pro-ph-ladder"], "sha256": "96853ed1866e7944284f28cb980996f5054dbb6fecba32c071e0e598bc7b2b9f", "kind": "graph", "alt": "Twenty things from the home on a scale of pH from 0 to 14, from the stomach at 1.7 and lemon juice from 2.0 to 2.6 at the top, over vinegar, coffee, milk at 6.4 to 6.8, sea water at 8.1 and soap from 9 to 10, to washing soda at 11.7 and lime water at 12.6. Measured ranges are bars or full dots, computed values are open circles."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-ph-ladder", "source": "figs/P2/p2-08-ph-ladder.py", "function": "ph_ladder", "labels": ["fig:pro-ph-ladder"], "sha256": "0db3238a0a50f0b73331e1c3dd97a0c49e89a080064052cc4511af716754159f", "kind": "graph", "alt": "Twenty things from the home on a scale of pH from 0 to 14, from the stomach at 1.7 and lemon juice from 2.0 to 2.6 at the top, over vinegar, coffee, milk at 6.4 to 6.8, sea water at 8.1 and soap from 9 to 10, to washing soda at 11.7 and lime water at 12.6. Measured ranges are bars or full dots, computed values are open circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

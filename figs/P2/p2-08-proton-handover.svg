@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="84pt" viewBox="0 0 378.07 84">
 <!-- figure p2-08-proton-handover from figs/P2/p2-08-proton-handover.py, function proton_handover; fig:pro-proton-handover -->
-<metadata id="m3-figure">{"name": "p2-08-proton-handover", "source": "figs/P2/p2-08-proton-handover.py", "function": "proton_handover", "labels": ["fig:pro-proton-handover"], "sha256": "3932ebb04625e75fdf6bf347bdc4bbf90f61932ea4be9af909818540e131ee97", "kind": "particles", "alt": "Three moments. Before: the marked proton sits on an O atom of ethanoic acid and points at the O atom of a water molecule. Between: the proton is halfway between the two O atoms. After: it sits on the water, which is now H3O with a plus sign, and the O atom that lost it has a minus sign."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-proton-handover", "source": "figs/P2/p2-08-proton-handover.py", "function": "proton_handover", "labels": ["fig:pro-proton-handover"], "sha256": "8f2b57734e1c7005d65e617cd8238030c657b1de190e92ce6d84dd658ab19420", "kind": "particles", "alt": "Three moments. Before: the marked proton sits on an O atom of ethanoic acid and points at the O atom of a water molecule. Between: the proton is halfway between the two O atoms. After: it sits on the water, which is now H3O with a plus sign, and the O atom that lost it has a minus sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

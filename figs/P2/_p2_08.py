@@ -4,6 +4,7 @@ Each number that the text of the chapter gives for a solution is computed here a
 """
 
 import math
+import random
 
 from chb.figlib import elements as el
 from chb.figlib import tint
@@ -98,3 +99,24 @@ assert round(ph(weak_h(0.0010)), 2) == 3.91 and round(100 * part_split(0.0010)) 
 PKW = {0: 14.95, 25: 13.99, 50: 13.26, 75: 12.70, 100: 12.25}      # iapws2024, Table 3, at 0.1 MPa
 JUICE = ((2, 3, "red"), (3, 5, "pink"), (5, 7.5, "purple"), (7.5, 8.5, "blue"), (8.5, 10.5, "green"),
          (10.5, 12, "yellow"))                         # wu2022 gives whole pH values; the borders between them are ours
+
+
+# ------------------------------------------------------------------------------- particles in a box
+def places(n, box, gap, seed=1):
+    """n places in the box (x0, y0, x1, y1), with at least `gap` between two of them."""
+    rnd, (x0, y0, x1, y1) = random.Random(seed), box
+    while True:
+        out = []
+        for _ in range(4000):
+            p = (rnd.uniform(x0, x1), rnd.uniform(y0, y1))
+            if all(math.dist(p, q) >= gap for q in out):
+                out.append(p)
+                if len(out) == n:
+                    return out
+        gap *= 0.97
+
+
+PKA = {                                                # at 25 °C; from iupac2026, or computed from wagman1968
+    "HSO4-": 1.99, "H3PO4": 2.15, "HF": 3.16, "CO2": 6.37, "H2PO4-": 7.21, "NH4+": 9.25, "HCO3-": 10.33,
+    "HPO4^2-": 12.34, "CCl3COOH": 0.51, "CH2ClCOOH": 2.87, "HCOOH": 3.74, "C6H5COOH": 4.20, "CH3COOH": 4.76,
+    "C6H5OH": 9.98, "CH3NH3+": 10.58}

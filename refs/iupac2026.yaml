@@ -1,0 +1,10 @@
+key: iupac2026
+type: software
+authors: [Jonathan W. Zheng, Olivier Lafontant-Joseph]
+title: IUPAC Digitized pKa Dataset
+version: 2.4a
+publisher: International Union of Pure and Applied Chemistry
+year: 2026
+url: https://doi.org/10.5281/zenodo.7236452
+open: true
+note: The constants of acids and bases in water from three collections of IUPAC, by Serjeant and Dempsey and by Perrin, with method and temperature. Copyright of IUPAC, licence CC BY-NC 4.0, reproduced by permission of IUPAC. We cite single values. Described in RSC Advances 16, 21397 (2026).

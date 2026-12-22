@@ -1,0 +1,61 @@
+# P2, chapter 4. The enthalpy change as a level line and T times the entropy change as a line through zero. Their gap is the
+# Gibbs energy. Both changes are taken as constant. The start is ice that melts at 25 °C, with rounded values: 6 kJ/mol and
+# 22 J/(mol K). The still picture is figs/P2/p2-04-gibbs-lines.py with the exact values.
+inputs:
+  - key: h
+    label: {en: "Enthalpy change, Δ<var>H</var>", vi: "Biến thiên enthalpy, Δ<var>H</var>"}
+    unit: kJ/mol
+    min: -60
+    max: 60
+    step: 1
+    start: 6
+  - key: s
+    label: {en: "Entropy change, Δ<var>S</var>", vi: "Biến thiên entropy, Δ<var>S</var>"}
+    unit: J/(mol K)
+    min: -200
+    max: 200
+    step: 1
+    start: 22
+  - key: t
+    label: {en: "Temperature, <var>T</var>", vi: "Nhiệt độ, <var>T</var>"}
+    unit: K
+    min: 10
+    max: 600
+    step: 1
+    start: 298
+readout:
+  - key: ts
+    label: {en: "<var>T</var> Δ<var>S</var>", vi: "<var>T</var> Δ<var>S</var>"}
+    unit: kJ/mol
+    digits: 2
+  - key: g
+    label: {en: "Δ<var>G</var>", vi: "Δ<var>G</var>"}
+    unit: kJ/mol
+    digits: 2
+say:
+  hot:
+    en: "Both changes are positive. The lines cross at {turn} K, and above this temperature the change can run by itself."
+    vi: "Cả hai biến thiên đều dương. Hai đường cắt nhau ở {turn} K, và trên nhiệt độ này quá trình có thể tự xảy ra."
+  cold:
+    en: "Both changes are negative. The lines cross at {turn} K, and below this temperature the change can run by itself."
+    vi: "Cả hai biến thiên đều âm. Hai đường cắt nhau ở {turn} K, và dưới nhiệt độ này quá trình có thể tự xảy ra."
+  always:
+    en: "The lines do not cross. The change can run by itself at each temperature."
+    vi: "Hai đường không cắt nhau. Quá trình có thể tự xảy ra ở mọi nhiệt độ."
+  never:
+    en: "The lines do not cross. The change does not run by itself at any temperature, and the opposite one can."
+    vi: "Hai đường không cắt nhau. Quá trình không tự xảy ra ở nhiệt độ nào, còn quá trình ngược lại thì có thể."
+  zero:
+    en: "Both changes are zero, and so is the gap."
+    vi: "Cả hai biến thiên đều bằng không, nên khoảng cách cũng bằng không."
+checks:
+  - in: {h: 6, s: 22, t: 298}
+    out: {ts: 6.556, g: -0.556, turn: 272.72727272727275, say: hot}
+  - in: {h: 6, s: 22, t: 263}
+    out: {g: 0.214, say: hot}
+  - in: {h: -46, s: -99, t: 298}
+    out: {g: -16.498, turn: 464.64646464646464, say: cold}
+  - in: {h: -20, s: 50, t: 300}
+    out: {g: -35, say: always}
+  - in: {h: 20, s: -50, t: 300}
+    out: {g: 35, say: never}

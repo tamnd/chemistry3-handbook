@@ -1,0 +1,47 @@
+# P1, chapter 2. The map of mass, amount, molecules and gas volume, with numbers. The molar masses come from the standard
+# atomic weights in elements.yaml, abridged. The gas volume uses 24.79 L/mol, a perfect gas at 25 degrees and 1 bar; the
+# real gases in the list are less than one percent away (NIST Chemistry WebBook). Salt and sugar are solids, so they have
+# no gas volume. The still picture is figs/P1/p1-02-mole-map-builder.py.
+inputs:
+  - key: thing
+    label: {en: "Substance: 1 H₂, 2 N₂, 3 O₂, 4 CO₂, 5 salt, 6 sugar", vi: "Chất: 1 H₂, 2 N₂, 3 O₂, 4 CO₂, 5 muối ăn, 6 đường"}
+    min: 1
+    max: 6
+    step: 1
+    start: 4
+  - key: m
+    label: {en: "Mass", vi: "Khối lượng"}
+    unit: "g"
+    min: 1
+    max: 100
+    step: 1
+    start: 5
+readout:
+  - key: M
+    label: {en: "One mole of it", vi: "Một mol chất này"}
+    unit: "g"
+    digits: 3
+  - key: n
+    label: {en: "Amount", vi: "Lượng chất"}
+    unit: "mol"
+    digits: 4
+say:
+  gas:
+    en: "First divide by {M} to get {n} mol. From there one road goes to the molecules and one to the volume. Now take hydrogen, with the same mass."
+    vi: "Trước hết chia cho {M} để có {n} mol. Từ đó một đường dẫn tới số phân tử, một đường dẫn tới thể tích. Bây giờ hãy chọn hydro, với cùng khối lượng."
+  light:
+    en: "Hydrogen has the lightest molecules, so the same mass has the most of them, and the largest volume."
+    vi: "Phân tử hydro nhẹ nhất, nên cùng một khối lượng thì hydro có nhiều phân tử nhất và thể tích lớn nhất."
+  solid:
+    en: "This is a solid. The road to the gas volume is closed, because 24.79 L/mol is for gases. The other roads stay open."
+    vi: "Đây là chất rắn. Đường tới thể tích khí bị đóng, vì 24,79 L/mol chỉ dùng cho chất khí. Các đường khác vẫn mở."
+# By hand: 5/44.009 = 0.1136 mol, and 0.1136 x 24.79 = 2.816 L. For hydrogen 5/2.016 = 2.480 mol, and 61.48 L.
+checks:
+  - in: {thing: 4, m: 5}
+    out: {M: 44.009, n: 0.11361312458815243, V: 2.8164693585402985, say: gas}
+  - in: {thing: 1, m: 5}
+    out: {M: 2.016, n: 2.4801587301587302, V: 61.48313492063492, say: light}
+  - in: {thing: 5, m: 100}
+    out: {M: 58.44, n: 1.7111567419575633, V: 0, say: solid}
+  - in: {thing: 6, m: 1}
+    out: {M: 342.297, n: 0.0029214395685618045, V: 0, say: solid}

@@ -180,6 +180,16 @@
   dim: 1
   unit: 1
   home: P2
+- symbol: h
+  name: concentration of oxonium ions divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/08-give-a-proton-take-a-proton
+- symbol: c
+  name: amount concentration divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/08-give-a-proton-take-a-proton
 - symbol: \mathrm{pOH}
   name: pOH
   dim: 1

@@ -1,7 +1,7 @@
 title: Give a Proton, Take a Proton
 budget: 36
-concepts: [acid, base, ph]
-figures: [p2-08-opening, p2-08-three-views-acid, p2-08-proton-handover, p2-08-pairs, p2-08-ethanoic-hydroxide-arrows, p2-08-proton-relay, p2-08-water-ions-count, p2-08-kw-hyperbola, p2-08-kw-with-temperature, p2-08-ph-ladder, p2-08-factor-of-ten, p2-08-cabbage-spectrum, p2-08-dye-two-forms]
+concepts: [acid, base, ph, acid-constant]
+figures: [p2-08-opening, p2-08-three-views-acid, p2-08-proton-handover, p2-08-pairs, p2-08-ethanoic-hydroxide-arrows, p2-08-proton-relay, p2-08-water-ions-count, p2-08-kw-hyperbola, p2-08-kw-with-temperature, p2-08-ph-ladder, p2-08-factor-of-ten, p2-08-cabbage-spectrum, p2-08-dye-two-forms, p2-08-strong-weak-grid, p2-08-same-ph-two-bottles, p2-08-pka-ruler]
 sims: []
 data: []
-sources: [wu2022, swanson2007, scorsin2025, nistwebbook2026, codata2022, iapws2024, eigen1967, nistfluid2026, pubchem2026, fda2007, reddy2016, tarun2014, dressman1990, noaa2026, zhang2021]
+sources: [wu2022, swanson2007, scorsin2025, nistwebbook2026, codata2022, iapws2024, eigen1967, nistfluid2026, pubchem2026, fda2007, reddy2016, tarun2014, dressman1990, noaa2026, zhang2021, iupac2026, wagman1968]
