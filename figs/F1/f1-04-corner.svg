@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.86pt" height="164.53pt" viewBox="0 0 298.86 164.53">
 <!-- figure f1-04-corner from figs/F1/f1-04-corner.py, function corner; fig:slo-corner -->
-<metadata id="m3-figure">{"name": "f1-04-corner", "source": "figs/F1/f1-04-corner.py", "function": "corner", "labels": ["fig:slo-corner"], "sha256": "21e74c6a10f5340c6d0b35ba4b3f2c7af4bf9322f045a3547bf5d8530bb77986", "kind": "graph", "alt": "The temperature of ice and water on a heater against the time. It stays at 0 degrees Celsius for 5.6 minutes while the ice melts. Then it rises on a straight line by 7.2 degrees per minute. Where the two lines meet there is a corner, marked with a circle."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-corner", "source": "figs/F1/f1-04-corner.py", "function": "corner", "labels": ["fig:slo-corner"], "sha256": "5207a36b682d2d3ad7aa01d3b8647fa1d820fbc2561270eeabea7dd3ada15f2c", "kind": "graph", "alt": "The temperature of ice and water on a heater against the time. It stays at 0 degrees Celsius for 5.6 minutes while the ice melts. Then it rises on a straight line by 7.2 degrees per minute. Where the two lines meet there is a corner, marked with a circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
