@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="88pt" viewBox="0 0 378.1 88">
-<!-- figure p1-14-size-before-poles from figs/P1/p1-14-size-before-poles.py, function size_before_poles; no label -->
-<metadata id="m3-figure">{"name": "p1-14-size-before-poles", "source": "figs/P1/p1-14-size-before-poles.py", "function": "size_before_poles", "labels": [], "sha256": "1a5e2df7384c6271cca78ee3fdbfee1c171709a09a5bead634f97a597f8d7703", "kind": "graph", "alt": "Two rows with bars. Hydrogen chloride has 18 electrons, a dipole moment of 1.08 debye, and boils at 188 kelvin. Chlorine has 34 electrons, no dipole moment, and boils at 239 kelvin."}</metadata>
+<!-- figure p1-14-size-before-poles from figs/P1/p1-14-size-before-poles.py, function size_before_poles; fig:sti-size-before-poles -->
+<metadata id="m3-figure">{"name": "p1-14-size-before-poles", "source": "figs/P1/p1-14-size-before-poles.py", "function": "size_before_poles", "labels": ["fig:sti-size-before-poles"], "sha256": "1a5e2df7384c6271cca78ee3fdbfee1c171709a09a5bead634f97a597f8d7703", "kind": "graph", "alt": "Two rows with bars. Hydrogen chloride has 18 electrons, a dipole moment of 1.08 debye, and boils at 188 kelvin. Chlorine has 34 electrons, no dipole moment, and boils at 239 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="243.23pt" viewBox="0 0 373.62 243.23">
 <!-- figure p1-14-summary-three-views from figs/P1/p1-14-summary-three-views.py, function summary_three_views; fig:sti-summary -->
-<metadata id="m3-figure">{"name": "p1-14-summary-three-views", "source": "figs/P1/p1-14-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:sti-summary"], "sha256": "46f06480d1f3b561147a61d037324cdd2b3d47dc570949578af2c7f425353dfc", "kind": "three-views", "alt": "Three rows of three pictures. Argon boils at minus 186 degrees Celsius; two clouds lean the same way; minus 1.2 kilojoules per mole. Hydrogen chloride boils at minus 85; plus faces minus; minus 2.2 at best. Water boils at 100; a dashed line goes from a hydrogen to the next oxygen; about minus 25 for one bond."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-summary-three-views", "source": "figs/P1/p1-14-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:sti-summary"], "sha256": "d2486b47162818d52bcc511968fec64c0316516b796058fc608cd1d04d5af257", "kind": "three-views", "alt": "Three rows of three pictures. Argon boils at minus 186 degrees Celsius; two clouds lean the same way; minus 1.2 kilojoules per mole. Hydrogen chloride boils at minus 85; plus faces minus; minus 2.2 at best. Water boils at 100; a dashed line goes from a hydrogen to the next oxygen; about minus 25 for one bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

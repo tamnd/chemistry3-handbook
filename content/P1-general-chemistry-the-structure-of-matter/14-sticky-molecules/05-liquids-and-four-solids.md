@@ -101,7 +101,11 @@ Table: Four solids. Melting points of copper and quartz from [@rossini1952, pp. 
 
 Look at the row of the melting points, and ask what has to give way. In ice, only the pulls *between* molecules. In the other three there are no molecules, so the strong bonds have to let go themselves. A solid of molecules is called a molecular solid, and it is the soft one of the four. If its molecules cannot make hydrogen bonds, it often melts far below 0 °C.
 
-This settles a question from Chapter 9. Carbon dioxide and quartz, $\ce{CO2}$ and $\ce{SiO2}$, stand close together on the map of bonds, and both have strong polar bonds. One is a gas, the other a stone. In quartz the strong bonds go on from atom to atom through the whole grain (@fig:bon-network-solids). In $\ce{CO2}$ they end after three atoms. The next molecule is held by weak pulls only. Solid $\ce{CO2}$ turns into gas at $-78.5$ °C, for 25.2 kJ/mol [@rossini1952, p. 585], and not one bond between C and O breaks on the way. How strong a bond is *inside* the molecule says nothing about the melting point. Ask how far the bonds reach.
+This settles a question from Chapter 9. Carbon dioxide and quartz, $\ce{CO2}$ and $\ce{SiO2}$, stand close together on the map of bonds, and both have strong polar bonds. One is a gas, the other a stone. In quartz the strong bonds go on from atom to atom through the whole grain (@fig:bon-network-solids). In $\ce{CO2}$ they end after three atoms, as you see in @fig:sti-carbon-dioxide-against-quartz. The next molecule is held by weak pulls only. Solid $\ce{CO2}$ turns into gas at $-78.5$ °C, for 25.2 kJ/mol [@rossini1952, p. 585], and not one bond between C and O breaks on the way. How strong a bond is *inside* the molecule says nothing about the melting point. Ask how far the bonds reach.
+
+::: figure fig:sti-carbon-dioxide-against-quartz {fig=p1-14-carbon-dioxide-against-quartz width=1}
+Flat cuts, not to scale. (a) In solid carbon dioxide each molecule ends after three atoms, and only weak pulls act over the free room between them. (b) In quartz you can walk from any atom to any other one along strong bonds.
+:::
 
 ## Which one is it?
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="136.07pt" viewBox="0 0 377.76 136.07">
-<!-- figure p1-14-ion-in-water from figs/P1/p1-14-ion-in-water.py, function ion_in_water; no label -->
-<metadata id="m3-figure">{"name": "p1-14-ion-in-water", "source": "figs/P1/p1-14-ion-in-water.py", "function": "ion_in_water", "labels": [], "sha256": "63cd519698794a472bae27a43f35711de3bc603de792dd789314a4c01fe5338c", "kind": "particles", "alt": "Two boxes of water molecules. In the middle of the left one is a small plus ion, and the four molecules next to it turn their oxygen to it. In the middle of the right one is a large minus ion, and the six molecules next to it each turn one hydrogen to it. The molecules farther out point in all directions."}</metadata>
+<!-- figure p1-14-ion-in-water from figs/P1/p1-14-ion-in-water.py, function ion_in_water; fig:sti-ion-in-water -->
+<metadata id="m3-figure">{"name": "p1-14-ion-in-water", "source": "figs/P1/p1-14-ion-in-water.py", "function": "ion_in_water", "labels": ["fig:sti-ion-in-water"], "sha256": "c8e98d01cbd5ce9aa0142d91e50162fcb14edd1b9c35d6989b06b0959f662449", "kind": "particles", "alt": "Two boxes of water molecules. In the middle of the left one is a small plus ion, and the four molecules next to it turn their oxygen to it. In the middle of the right one is a large minus ion, and the six molecules next to it each turn one hydrogen to it. The molecules farther out point in all directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

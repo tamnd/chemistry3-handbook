@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.3pt" viewBox="0 0 378.1 104.3">
-<!-- figure p1-14-two-drops-meet from figs/P1/p1-14-two-drops-meet.py, function two_drops; no label -->
-<metadata id="m3-figure">{"name": "p1-14-two-drops-meet", "source": "figs/P1/p1-14-two-drops-meet.py", "function": "two_drops", "labels": [], "sha256": "ed604520b0bcc248097b5bde1a17e5c9c42c0fd710a608b187872d5109c9c950", "kind": "drawing", "alt": "Two equal drops of oil in water, and an arrow to one drop with the same volume as both. The border between oil and water is marked. For the two drops it is set to 100 percent, and for the one drop it is 79 percent."}</metadata>
+<!-- figure p1-14-two-drops-meet from figs/P1/p1-14-two-drops-meet.py, function two_drops; fig:sti-two-drops-meet -->
+<metadata id="m3-figure">{"name": "p1-14-two-drops-meet", "source": "figs/P1/p1-14-two-drops-meet.py", "function": "two_drops", "labels": ["fig:sti-two-drops-meet"], "sha256": "eb59aae5eb66e1ad43fe9775b04466a6a838d0ae12e9bdd3cfd6c89672e04e17", "kind": "drawing", "alt": "Two equal drops of oil in water, and an arrow to one drop with the same volume as both. The border between oil and water is marked. For the two drops it is set to 100 percent, and for the one drop it is 79 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

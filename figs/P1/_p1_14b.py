@@ -118,3 +118,17 @@ def ice_cut(c, a=1.42):
         if kind:
             elements.atom(c, step(p, 90, 0.22), "H", r=0.2, show="none")
     return len([q for q in sixes(a) if inside(q, 0.4)])
+
+def quartz_cut(c, b=1.5):
+    """Quartz: silicon atoms in a net of sixes, each joined to the next through an oxygen atom."""
+    knots = [q for q in sixes(b) if inside(q, 0.3)]
+    for x, y, kind in knots:
+        for e in AWAY[kind]:
+            c.segment((x, y), step((x, y), e, b / 2 if inside(step((x, y), e, b / 2), 0.1) else 0.55), color="muted", width=2.0)
+    for x, y, kind in knots:
+        for e in AWAY[kind]:
+            q = step((x, y), e, b / 2)
+            if inside(q, 0.1) and (kind == 0 or not inside(step((x, y), e, b), 0.3)):
+                elements.atom(c, q, "O", r=0.25, show="none")
+    for x, y, _ in knots:
+        elements.atom(c, (x, y), "Si", r=0.34, show="none")

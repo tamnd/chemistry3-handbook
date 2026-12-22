@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="170.9pt" viewBox="0 0 374.15 170.9">
-<!-- figure p1-14-how-to-read-a-gap from figs/P1/p1-14-how-to-read-a-gap.py, function read_a_gap; no label -->
-<metadata id="m3-figure">{"name": "p1-14-how-to-read-a-gap", "source": "figs/P1/p1-14-how-to-read-a-gap.py", "function": "read_a_gap", "labels": [], "sha256": "8ea0f369ae2bd0dc30ee09bc3978e03ae22124c9a51d2ecb7b97e3f14ea2a15a", "kind": "drawing", "alt": "A graph without numbers on its upright axis. Three full points at the periods 3, 4 and 5 lie on a rising line. The line is drawn on, dashed, to period 2, where a hollow point marks the guess. A full point far above it is the true value, and an arrow from the guess up to it is the gap."}</metadata>
+<!-- figure p1-14-how-to-read-a-gap from figs/P1/p1-14-how-to-read-a-gap.py, function read_a_gap; fig:sti-read-a-gap -->
+<metadata id="m3-figure">{"name": "p1-14-how-to-read-a-gap", "source": "figs/P1/p1-14-how-to-read-a-gap.py", "function": "read_a_gap", "labels": ["fig:sti-read-a-gap"], "sha256": "8ea0f369ae2bd0dc30ee09bc3978e03ae22124c9a51d2ecb7b97e3f14ea2a15a", "kind": "drawing", "alt": "A graph without numbers on its upright axis. Three full points at the periods 3, 4 and 5 lie on a rising line. The line is drawn on, dashed, to period 2, where a hollow point marks the guess. A full point far above it is the true value, and an arrow from the guess up to it is the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

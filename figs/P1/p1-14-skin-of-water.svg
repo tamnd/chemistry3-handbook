@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.86pt" height="142.19pt" viewBox="0 0 347.86 142.19">
 <!-- figure p1-14-skin-of-water from figs/P1/p1-14-skin-of-water.py, function skin_of_water; fig:sti-skin-of-water -->
-<metadata id="m3-figure">{"name": "p1-14-skin-of-water", "source": "figs/P1/p1-14-skin-of-water.py", "function": "skin_of_water", "labels": ["fig:sti-skin-of-water"], "sha256": "7738dea680da1f6e89dfb8e0c1aa6712dfda972a96bcd0d6adecdb58698d83e1", "kind": "particles", "alt": "Left: a crowd of water molecules that touch, with a level top and air above. A marked molecule inside has six neighbours around it, and arrows go to all of them. A marked molecule at the top has four, and its arrows go only to the sides and down. Right: a cube with 6.00 square centimetres and a ball of the same volume with 4.84."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-skin-of-water", "source": "figs/P1/p1-14-skin-of-water.py", "function": "skin_of_water", "labels": ["fig:sti-skin-of-water"], "sha256": "3de63359b19ba500585e5b99ec9aae083b3c52752ef30c8b1642dba45301c7ab", "kind": "particles", "alt": "Left: a crowd of water molecules that touch, with a level top and air above. A marked molecule inside has six neighbours around it, and arrows go to all of them. A marked molecule at the top has four, and its arrows go only to the sides and down. Right: a cube with 6.00 square centimetres and a ball of the same volume with 4.84."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

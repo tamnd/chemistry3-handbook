@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="154.87pt" viewBox="0 0 368.41 154.87">
-<!-- figure p1-14-steam-cube from figs/P1/p1-14-steam-cube.py, function steam_cube; no label -->
-<metadata id="m3-figure">{"name": "p1-14-steam-cube", "source": "figs/P1/p1-14-steam-cube.py", "function": "steam_cube", "labels": [], "sha256": "22985fe6435c4e6b841e0a661da1e9747ecfc4193c5056877308b129992cf3d4", "kind": "drawing", "alt": "Two cubes on one scale. The small one is 1 millilitre of boiling water with an edge of 1 centimetre. The large one is the steam from it, 1.6 litres, with an edge of 11.7 centimetres."}</metadata>
+<!-- figure p1-14-steam-cube from figs/P1/p1-14-steam-cube.py, function steam_cube; fig:sti-steam-cube -->
+<metadata id="m3-figure">{"name": "p1-14-steam-cube", "source": "figs/P1/p1-14-steam-cube.py", "function": "steam_cube", "labels": ["fig:sti-steam-cube"], "sha256": "22985fe6435c4e6b841e0a661da1e9747ecfc4193c5056877308b129992cf3d4", "kind": "drawing", "alt": "Two cubes on one scale. The small one is 1 millilitre of boiling water with an edge of 1 centimetre. The large one is the steam from it, 1.6 litres, with an edge of 11.7 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

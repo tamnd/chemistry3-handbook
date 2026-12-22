@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.89pt" viewBox="0 0 378.1 98.89">
 <!-- figure p1-14-four-solids from figs/P1/p1-14-four-solids.py, function four_solids; fig:sti-four-solids -->
-<metadata id="m3-figure">{"name": "p1-14-four-solids", "source": "figs/P1/p1-14-four-solids.py", "function": "four_solids", "labels": ["fig:sti-four-solids"], "sha256": "c05d733c41c47d5541aba0ebff29ae92cb6b2c59d3f9557cfce635954fcde30b", "kind": "structure", "alt": "Four square cuts. Ice: water molecules in rings of six with dashed lines between them. Salt: large minus ions and small plus ions in turn, like a chessboard. Copper: rows of plus cores in a shaded pool with small dots. Quartz: a net of rings, each silicon atom joined through an oxygen atom to the next, with bonds that go on over the edge."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-four-solids", "source": "figs/P1/p1-14-four-solids.py", "function": "four_solids", "labels": ["fig:sti-four-solids"], "sha256": "47f7a5d9159f3798b7496053ecbfff74b1cbf9f990431303d1f6dcd378cce99e", "kind": "structure", "alt": "Four square cuts. Ice: water molecules in rings of six with dashed lines between them. Salt: large minus ions and small plus ions in turn, like a chessboard. Copper: rows of plus cores in a shaded pool with small dots. Quartz: a net of rings, each silicon atom joined through an oxygen atom to the next, with bonds that go on over the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

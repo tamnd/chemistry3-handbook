@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="160.89pt" viewBox="0 0 377.76 160.89">
 <!-- figure p1-14-lawn-of-chains from figs/P1/p1-14-lawn-of-chains.py, function lawn; fig:sti-lawn-of-chains -->
-<metadata id="m3-figure">{"name": "p1-14-lawn-of-chains", "source": "figs/P1/p1-14-lawn-of-chains.py", "function": "lawn", "labels": ["fig:sti-lawn-of-chains"], "sha256": "7ebbec5809b83ee847708cb4c4bd108cd32d09ece12caadec33dd7b326b03a58", "kind": "particles", "alt": "Two boxes with a liquid below and air above. Left: methanol. In the top row each molecule turns its grey CH3 ball to the air and its oxygen to the liquid; below, the molecules point in all directions. Right: water with soap. At the surface stand eight soap molecules, each with a head with a minus sign in the water and a chain of grey balls up in the air, and no water molecule touches the air."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-lawn-of-chains", "source": "figs/P1/p1-14-lawn-of-chains.py", "function": "lawn", "labels": ["fig:sti-lawn-of-chains"], "sha256": "5ec05a3f4485ecc82e9f8a3b9b5329bb98f47513ddc6988c0ae00d96b1ef9c3f", "kind": "particles", "alt": "Two boxes with a liquid below and air above. Left: methanol. In the top row each molecule turns its grey CH3 ball to the air and its oxygen to the liquid; below, the molecules point in all directions. Right: water with soap. At the surface stand eight soap molecules, each with a head with a minus sign in the water and a chain of grey balls up in the air, and no water molecule touches the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

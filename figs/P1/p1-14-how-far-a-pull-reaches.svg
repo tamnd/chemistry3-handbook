@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.37pt" height="186.13pt" viewBox="0 0 360.37 186.13">
-<!-- figure p1-14-how-far-a-pull-reaches from figs/P1/p1-14-how-far-a-pull-reaches.py, function how_far; no label -->
-<metadata id="m3-figure">{"name": "p1-14-how-far-a-pull-reaches", "source": "figs/P1/p1-14-how-far-a-pull-reaches.py", "function": "how_far", "labels": [], "sha256": "35107c1c9111cac70485de45a6118292e2f42ce7d86e40d819c7b931d189a653", "kind": "graph", "alt": "A graph of the energy that is left, in percent of the energy at the start, against the distance from 1 to 4 times the start. At twice the distance two ions still have 50 percent, two dipoles in one line 12.5 percent, and two leaning clouds 1.6 percent."}</metadata>
+<!-- figure p1-14-how-far-a-pull-reaches from figs/P1/p1-14-how-far-a-pull-reaches.py, function how_far; fig:sti-how-far -->
+<metadata id="m3-figure">{"name": "p1-14-how-far-a-pull-reaches", "source": "figs/P1/p1-14-how-far-a-pull-reaches.py", "function": "how_far", "labels": ["fig:sti-how-far"], "sha256": "35107c1c9111cac70485de45a6118292e2f42ce7d86e40d819c7b931d189a653", "kind": "graph", "alt": "A graph of the energy that is left, in percent of the energy at the start, against the distance from 1 to 4 times the start. At twice the distance two ions still have 50 percent, two dipoles in one line 12.5 percent, and two leaning clouds 1.6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
