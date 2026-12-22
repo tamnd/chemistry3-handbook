@@ -1,0 +1,47 @@
+# P1, chapter 13. How 1000 molecules of nitrogen share the speeds, by the curve of Maxwell. No program of sims/ runs here: the
+# bars are sums over the curve. The still picture is figs/P1/p1-13-speeds-by-the-box.py.
+inputs:
+  - key: T
+    label: {en: "Temperature, <var>T</var> (K)", vi: "Nhiệt độ, <var>T</var> (K)"}
+    min: 200
+    max: 1000
+    step: 50
+    start: 300
+  - key: v
+    label: {en: "Count the ones faster than (m/s)", vi: "Đếm các phân tử nhanh hơn (m/s)"}
+    min: 0
+    max: 1500
+    step: 100
+    start: 1000
+readout:
+  - key: above
+    label: {en: "Faster ones, out of 1000", vi: "Số phân tử nhanh hơn, trong 1000"}
+    digits: 1
+  - key: top
+    label: {en: "Most common speed", vi: "Tốc độ hay gặp nhất"}
+    unit: m/s
+    digits: 0
+  - key: mean
+    label: {en: "Mean speed", vi: "Tốc độ trung bình"}
+    unit: m/s
+    digits: 0
+say:
+  start:
+    en: "This is the gas in your room, near enough. Now warm it, and watch the right end of the curve."
+    vi: "Đây gần đúng là khí trong phòng bạn. Hãy làm nóng nó và nhìn đầu bên phải của đường cong."
+  hot:
+    en: "At {T} K the top moves to the right and gets lower. The mean speed grows a little, and the far right end fills up."
+    vi: "Ở {T} K đỉnh dời sang phải và thấp xuống. Tốc độ trung bình tăng ít, còn đầu bên phải thì đầy lên."
+  cold:
+    en: "At {T} K the bars stand closer together, and the fast end is nearly empty."
+    vi: "Ở {T} K các cột đứng gần nhau hơn, và đầu nhanh gần như trống."
+# The numbers of figs/P1/_p1_13_speed.py, which uses the error function and not a sum, to eight digits.
+checks:
+  - in: {T: 300, v: 1000}
+    out: {above: 10.539996821314617, top: 421.9929111901482, mean: 476.1680096489501, say: start}
+  - in: {T: 1000, v: 1000}
+    out: {above: 338.1119291092716, top: 770.4501218870614, mean: 869.3598668235586, say: hot}
+  - in: {T: 200, v: 500}
+    out: {above: 239.4993610679677, top: 344.55576916249356, mean: 388.78955182552824, say: cold}
+  - in: {T: 300, v: 0}
+    out: {above: 1000, top: 421.9929111901482, mean: 476.1680096489501, say: start}
