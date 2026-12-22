@@ -17,13 +17,13 @@ You can see in @fig:nuc-opening what was so strange. When an alpha particle hits
 
 Think of the atom on a school poster: a fat ball in the middle, and electrons that circle close around it. This picture will not help you here. A charge that is spread over so fat a ball pushes far too softly to send a fast alpha particle back, and Section 4.3 has the numbers for it. Yet some come back. The count is small, but it is not zero, and it tells you about the inside.
 
-This chapter follows four experiments. Each one gave a number that people could not fit into the atom they had, and each time they had to give something up.
+This chapter follows five experiments. Each one gave a number that people could not fit into the atom they had, and each time they had to give something up.
 
 ## Goals
 
 After this chapter you can:
 
-- say what each of the four experiments forced people to give up;
+- say what each of the five experiments forced people to give up;
 - find a unit of charge in a list of measured charges, as Robert Millikan did;
 - estimate the largest size of the nucleus of a gold atom;
 - say what puts the elements in order, and find a gap in the order;

@@ -229,7 +229,7 @@ There are six substances: ethanol, oxygen, $\ce{CO2}$, $\ce{CO}$, water and carb
 :::
 
 ::: answer exr:eqp-windows
-$-1.96$, $-2.19$, $-2.10$ and $-2.07$. The mean is $-2.08 \pm 0.05$. One line through all 32 years gives $-2.16$. The difference is no mistake. A short line does not see the steps from one window to the next, and the middles of the four windows lie on a line with a slope of $-2.16$ too. The $\pm 0.05$ holds the scatter of the four windows. It does not hold what changes when you change the method, so write down the method next to the number.
+$-1.96$, $-2.19$, $-2.10$ and $-2.07$. The mean is $-2.08 \pm 0.05$. One line through all 32 years gives $-2.15$. The difference is no mistake. A short line does not see the steps from one window to the next, and the middles of the four windows lie on a line with a slope of $-2.16$ too. The $\pm 0.05$ holds the scatter of the four windows. It does not hold what changes when you change the method, so write down the method next to the number.
 :::
 
 ::: hint exr:eqp-windows

@@ -12,7 +12,13 @@ We know what was in the glasses. Epsom salt is $\ce{MgSO4.7H2O}$, so the first g
 
 Two of the pairs are the salts that you started with. Each of them stayed dissolved in its own glass, and now it has more water than before. So they are not the powder. Two new pairs are left: sodium with sulfate, and magnesium with carbonate.
 
-Now you need one fact about each. Of sodium sulfate, 28 g dissolve in 100 g of water. Of magnesium carbonate it is about 0.01 g [@pubchem2026]. The powder is magnesium carbonate. @fig:sol-ion-pairs shows how it leaves.
+Now you need one fact about each. Of sodium sulfate, 28 g dissolve in 100 g of water. Of magnesium carbonate it is about 0.01 g [@pubchem2026]. The powder is magnesium carbonate. @fig:sol-four-pairs has all four.
+
+::: figure fig:sol-four-pairs {fig=p2-02-four-pairs width=1}
+The four pairs. Two of them were dissolved before the glasses met, and one of the new ones dissolves well. The fourth has to fall out. The solubilities are from PubChem [@pubchem2026].
+:::
+
+@fig:sol-ion-pairs shows how it leaves.
 
 ::: figure fig:sol-ion-pairs {fig=p2-02-ion-pairs width=1}
 Four units of each salt, before and after. Magnesium and carbonate ions meet and stay together. The sodium and sulfate ions go on as before. Count them: nothing was made and nothing was lost.
@@ -62,7 +68,7 @@ Grams of each salt that dissolve in 100 g of water between 18 and 30 °C. The nu
 :::
 
 ::: model mod:sol-solubility-rules (Solubility rules) {lean="none: a summary of measured solubilities"}
-For the ions in the map, in plain water near room temperature:
+For the ions in the map, and for silver, in plain water near room temperature:
 
 1. Each salt of sodium or potassium dissolves.
 2. Each nitrate dissolves. So does each chloride, but silver chloride does not.
@@ -115,14 +121,14 @@ Computed, not measured. Left: the chalk that falls for each split of 75 mL. Righ
 
 ## What the rules leave out {#sec:sol-rules-leave-out}
 
-Put one grain of Epsom salt into a bath and one grain of washing soda after it. Rule 4 says that magnesium carbonate does not dissolve. No cloud comes. In so thin a solution the ions are below even that small limit, and all of it stays in the water. The rules are for solutions of about \qty{0.1}{mol/L}, and between "thin" and "strong" you must compute.
+Put one grain of Epsom salt into a bath and one grain of washing soda after it. Rule 4 says that magnesium carbonate does not dissolve. No cloud comes. In so thin a solution the ions are below even that small limit, and all of it stays in the water. The rules are for solutions of about \qty{0.1}{mol/L}, and for anything much thinner you must compute.
 
-They also say nothing about time, or about what the solid is like. The cloud in our glass is a case. Researchers mixed strong solutions of the same two salts and looked at the solid through an electron microscope. At once there were grains of about 100 nm. After 20 to 40 minutes needles had grown in their place, about 0.01 mm long, and the crystal had three molecules of water for each magnesium ion: $\ce{MgCO3.3H2O}$ [@yahyazadeh2025]. So $\ce{MgCO3(s)}$ in our equation is short for something wetter. The count of the ions is right, and the formula of the solid is not complete.
+They also say nothing about time, or about what the solid is like. The cloud in our glass is a case. Researchers mixed concentrated solutions of the same two salts and looked at the solid through an electron microscope. At once there were grains of about 100 nm. After 20 to 40 minutes needles had grown in their place, about 0.01 mm long, and the crystal had three molecules of water for each magnesium ion: $\ce{MgCO3.3H2O}$ [@yahyazadeh2025]. So $\ce{MgCO3(s)}$ in our equation is short for something wetter. The count of the ions is right, and the formula of the solid is not complete.
 
 ::: check chk:what-falls-out
 1. Which solid falls when you mix barium nitrate and potassium sulfate solutions? Write the net ionic equation.
 2. You mix solutions of potassium chloride and sodium nitrate. What happens, and what is the net ionic equation?
 3. Your tap water turns slightly cloudy when you add washing soda and nothing else. Which ion may be in it?
 4. You mix equal volumes of Epsom salt and washing soda solutions, each \qty{0.10}{mol/L}. Which ion is limiting?
-5. In a school laboratory the teacher adds magnesium sulfate to barium hydroxide until both are used up. The lamp in the circuit goes dark. Why? Use the map.
+5. In a school laboratory the teacher adds magnesium sulfate to barium hydroxide until both are used up. The lamp in the circuit goes dark. Why? Use the map and the rules.
 :::

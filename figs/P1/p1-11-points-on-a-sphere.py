@@ -13,6 +13,38 @@ assert abs(SUMS[-1] - BEST[4]) < 6e-5 and all(a > b for a, b in zip(SUMS, SUMS[1
 R = 1.12
 
 
+def best_angles(n, power):
+    """All angles between n points at their best places, when the score of a pair is 1/r**power."""
+    i, j = np.triu_indices(n, 1)
+    found = None
+    for seed in range(6):                                   # from several starts, because one can end in a poor place
+        p = np.random.default_rng(seed).normal(size=(n, 3))
+        p /= np.linalg.norm(p, axis=1, keepdims=True)
+        score, step = np.inf, 0.1
+        while step > 1e-9:
+            d = p[:, None] - p[None]
+            r = np.linalg.norm(d, axis=2)
+            np.fill_diagonal(r, np.inf)
+            push = (d / r[..., None] ** (power + 2)).sum(axis=1)
+            push -= (push * p).sum(axis=1, keepdims=True) * p
+            q = p + step * push / max(np.linalg.norm(push), 1e-30)
+            q /= np.linalg.norm(q, axis=1, keepdims=True)
+            now = float((np.linalg.norm(q[i] - q[j], axis=1) ** -power).sum())
+            p, score, step = (q, now, 1.3 * step) if now < score - 1e-14 else (p, score, step / 2)
+        if found is None or score < found[0] - 1e-9:
+            found = (score, p)
+    return np.sort(np.degrees(np.arccos(np.clip((found[1][i] * found[1][j]).sum(axis=1), -1, 1))))
+
+
+# The text says that the best places of 2, 3, 4 and 6 groups are the same with 1/r, 1/r^2 and 1/r^6.
+for _n in (2, 3, 4, 6):
+    _p = domains.directions(_n)[0]
+    _i, _j = np.triu_indices(_n, 1)
+    _known = np.sort(np.degrees(np.arccos(np.clip((_p[_i] * _p[_j]).sum(axis=1), -1, 1))))
+    for _power in (1, 2, 6):
+        assert np.abs(best_angles(_n, _power) - _known).max() < 0.05, (_n, _power)
+
+
 @figure("p1-11-points-on-a-sphere", size=(FULL, 2.0), panels=4, share=False, kind="molecule-3d",
         alt="A ball with four points, four times. At the start all four are close together on the front. After two and "
             "after six steps they are further apart. At the end they are the corners of a tetrahedron. The push of all pairs "

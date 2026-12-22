@@ -33,6 +33,14 @@ run_and_wait() { # workflow, ref, commit
   gh run watch "$id" --exit-status --interval 15 >/dev/null
 }
 
+# A sentence that can hurt a reader does not go into a book. An issue with the label safety names such a place, and it closes with its repair.
+unsafe="$(gh issue list --label safety --state open --limit 50 --json number,title --jq '.[] | "- #\(.number) \(.title)"')"
+if [ -n "$unsafe" ]; then
+  say "There is no release while an issue with the label safety is open. Repair these first:"
+  say "$unsafe"
+  exit 1
+fi
+
 for attempt in 1 2 3; do
   git fetch --quiet --force --tags origin main # --force: the tag draft moves
   last="$(git tag --list 'v[0-9]*' --sort=-v:refname | head -n 1)"

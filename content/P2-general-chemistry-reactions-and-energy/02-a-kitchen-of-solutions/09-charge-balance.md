@@ -48,14 +48,18 @@ You can. Water that stands in a bottle carries no charge that you could measure,
 Do your own work first.
 
 - **The sea.** The sums are 605.4 mmol of plus and 604.9 mmol of minus, and the gap is less than 0.1 percent. With all the 13 ions of the full table it is zero, 605.6 mmol against 605.6 mmol (@fig:sol-sea-water-balance).
-- **Its salt.** Sodium and chloride have 86 percent of the mass. There are 9 sodium ions for each magnesium ion.
+- **Its salt.** Sodium and chloride have 86 percent of the mass. There are 9 sodium ions for each magnesium ion. Grams hide the magnesium (@fig:sol-grams-to-charge). Its ion is light and has two charges, so with half the mass of the sulfate it brings nearly twice the charge.
 - **The Mississippi.** You get 3.66 and 3.65 mmol/L. The gap is 0.2 percent of the total.
 - **The Amazon.** You get 0.383 and 0.440 mmol/L. The gap is 6.8 percent, and plus is the side that lacks it (@fig:sol-river-balance). If all of this is potassium, a litre held 2.2 mg of it. That is possible: two estimates of the mean river of the world have 1.3 mg and 2.3 mg [@hem1985].
 - **The conductivity.** The rule gives about 365 µS/cm for the Mississippi, and the meter read 371. For the Amazon it gives 38 from the plus side and 44 from the minus side, and the meter read 40. So it does not decide.
 - **The order.** In the sea it is chloride, sodium, magnesium, sulfate. In the Mississippi it is hydrogen carbonate, calcium, sodium, chloride. No dilution turns one into the other.
 
+::: figure fig:sol-grams-to-charge {fig=p2-02-grams-to-charge width=1}
+Six ions of 1 kg of sea water, (a) by mass and (b) by charge [@ioc2010]. The sulfate and the magnesium change places.
+:::
+
 ::: figure fig:sol-sea-water-balance {fig=p2-02-sea-water-balance width=1}
-The charge in 1 kg of sea water, from the Reference Composition [@ioc2010]. The dark end of the lower bar is seven small ions together, 3.2 mmol. Strontium is too small to see.
+The charge in 1 kg of sea water, from the Reference Composition [@ioc2010]. The dark end of the lower bar is six small ions together, 3.2 mmol. Strontium is too small to see.
 :::
 
 ::: figure fig:sol-river-balance {fig=p2-02-river-balance width=1}

@@ -43,7 +43,12 @@ CODES = {
            (585.25, 0.9), (540.06, 0.6)),
     "Na": ((589.59, 0.9), (589.00, 1.0)),
     "Hg": ((579.07, 0.8), (576.96, 0.8), (546.07, 1.0), (435.83, 1.0), (404.66, 0.7)),
+    "Li": ((670.78, 1.0), (610.35, 0.8), (460.28, 0.4)),
+    "K": ((769.90, 0.9), (766.49, 1.0), (404.72, 0.6), (404.41, 0.7)),
+    "Cs": ((459.32, 0.9), (455.53, 1.0)),
 }
+NAMES = {"H": "hydrogen", "He": "helium", "Li": "lithium", "Na": "sodium", "K": "potassium", "Cs": "caesium",
+         "Ne": "neon", "Hg": "mercury"}
 
 
 def rgb(w):
@@ -140,3 +145,20 @@ def level(n, z=1):
 
 
 assert [round(level(n), 3) for n in range(1, 7)] == [-13.598, -3.400, -1.511, -0.850, -0.544, -0.378]
+
+
+EHE = 54.41776                            # eV, ionization energy of the ion He+ (NIST)
+HE1 = 24.587387                           # eV, first ionization energy of the helium atom (NIST)
+A0 = 52.917721                            # pm, the radius of the first circle of Bohr
+KE2 = 1439.964                            # eV pm, the Coulomb energy of two charges e at a distance of 1 pm
+assert round(KE2 / (2 * A0), 2) == 13.61 and abs(EHE / E1 - 4) < 0.002
+
+
+def bohr_helium():
+    """What two electrons, opposite each other on one circle, would need for the first ionization, in eV. Each electron
+    feels the charge 2 - 1/4, because the other one pushes with 1/4 of the force of a charge e at the centre."""
+    ry = KE2 / (2 * A0)
+    return 2 * 1.75 ** 2 * ry - 4 * ry
+
+
+assert round(bohr_helium(), 1) == 28.9

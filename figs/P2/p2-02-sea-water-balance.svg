@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="73.52pt" viewBox="0 0 372.89 73.52">
 <!-- figure p2-02-sea-water-balance from figs/P2/p2-02-sea-water-balance.py, function sea_water_balance; fig:sol-sea-water-balance -->
-<metadata id="m3-figure">{"name": "p2-02-sea-water-balance", "source": "figs/P2/p2-02-sea-water-balance.py", "function": "sea_water_balance", "labels": ["fig:sol-sea-water-balance"], "sha256": "e664e387395c07799b96bd095e9505ed8d46c05003ce720c38c101cac3cf5cba", "kind": "graph", "alt": "Two level bars of equal length, 605.6 millimoles of charge. The upper bar is sodium 469, magnesium 106, calcium 20.6 and potassium 10.2. The lower bar is chloride 546, sulfate 56.5, and a thin end for seven small ions."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-sea-water-balance", "source": "figs/P2/p2-02-sea-water-balance.py", "function": "sea_water_balance", "labels": ["fig:sol-sea-water-balance"], "sha256": "53738c947e45962c59c5d50cb1ac326ede53c10274fbddccd30f1a1d6b6c0ab6", "kind": "graph", "alt": "Two level bars of equal length, 605.6 millimoles of charge. The upper bar is sodium 469, magnesium 106, calcium 20.6 and potassium 10.2. The lower bar is chloride 546, sulfate 56.5, and a thin end for six small ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

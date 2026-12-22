@@ -1,0 +1,47 @@
+# P1, chapter 5. Four lamps with one or two elements in each, and the codes of six elements. A line of the code is found when
+# the lamp has a line less than 1 nm away. The places of the lines are single values from the NIST Handbook of Basic Atomic
+# Spectroscopic Data, in air, as in figs/P1/_p1_05.py. Lamps: 1 = H + He, 2 = Na + Hg, 3 = Ne, 4 = Li + H.
+inputs:
+  - key: lamp
+    label: {en: "Unknown lamp", vi: "Đèn chưa biết"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: code
+    label: {en: "Code: 1 H, 2 He, 3 Li, 4 Ne, 5 Na, 6 Hg", vi: "Mã: 1 H, 2 He, 3 Li, 4 Ne, 5 Na, 6 Hg"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: found
+    label: {en: "Lines of the code that the lamp has", vi: "Số vạch của mã có trong đèn"}
+    unit: ""
+    digits: 0
+  - key: all
+    label: {en: "Lines in the code", vi: "Số vạch của mã"}
+    unit: ""
+    digits: 0
+say:
+  "yes":
+    en: "Every strong line of this element is there. The element is in the lamp. Does it explain all the lines of the lamp?"
+    vi: "Mọi vạch mạnh của nguyên tố này đều có mặt. Nguyên tố có trong đèn. Nó có giải thích hết các vạch của đèn không?"
+  some:
+    en: "Only a part of the lines fits. A line can stand near another by accident, so this is no sign of the element."
+    vi: "Chỉ một phần số vạch khớp. Một vạch có thể tình cờ nằm gần vạch khác, nên đây không phải là dấu hiệu của nguyên tố."
+  "no":
+    en: "No line fits. You do not find this element in the lamp."
+    vi: "Không vạch nào khớp. Bạn không tìm thấy nguyên tố này trong đèn."
+# By hand: 587.56 (He) and 588.19 (Ne) are 0.63 nm apart; 589.00 (Na) and 588.19 (Ne) are 0.81 nm apart, 589.59 and 588.19 are 1.40.
+checks:
+  - in: {lamp: 1, code: 1}
+    out: {found: 4, all: 4, say: "yes"}
+  - in: {lamp: 1, code: 4}
+    out: {found: 1, all: 16, say: some}
+  - in: {lamp: 3, code: 5}
+    out: {found: 1, all: 2, say: some}
+  - in: {lamp: 2, code: 6}
+    out: {found: 5, all: 5, say: "yes"}
+  - in: {lamp: 4, code: 6}
+    out: {found: 0, all: 5, say: "no"}

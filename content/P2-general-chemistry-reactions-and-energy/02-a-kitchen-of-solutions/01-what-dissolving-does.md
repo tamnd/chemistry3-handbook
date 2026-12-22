@@ -12,7 +12,13 @@ One answer is that the crystals broke into dust, too fine for the eye. Dust in w
 
 So the pieces must be smaller than any dust. They are the smallest pieces that there are. A **solution** is a [[mixture>]] that is uniform down to its single particles: molecules, atoms or ions. The part that does the dissolving, here water, is the [solvent]{.idx}. What is dissolved in it is the [solute]{.idx}. The sign (aq), from the Latin word for water, marks a particle that is dissolved in water.
 
-Milk is not a solution. It has drops of fat of about a thousandth of a millimetre in it, and each of them holds a huge number of molecules. That is why milk is white. Air is a solution, and so is the gold of a ring, because solvents can be gases and solids too. In this chapter the solvent is water.
+Milk is not a solution. It has drops of fat of about a thousandth of a millimetre in it, and each of them holds a huge number of molecules. That is why milk is white. @fig:sol-size-ruler puts the sizes side by side. A drop of fat is as large as a wave of light, and it throws the light about. A dissolved ion with its water is some 700 times smaller, and the light passes.
+
+::: figure fig:sol-size-ruler {fig=p2-02-size-ruler width=1}
+Each step of the ruler is a factor of ten. Things as large as a wave of light, or larger, make water cloudy. Single ions and molecules are far too small for it. The balls are not to scale.
+:::
+
+Air is a solution, and so is the gold of a ring, because solvents can be gases and solids too. In this chapter the solvent is water.
 
 ## Salt comes apart {#sec:sol-salt-comes-apart}
 
@@ -58,6 +64,12 @@ About six of the 162 touch the ion. The rest touch other water.
 How far is it from one ion to the next? Take \qty{100}{cm^3} for the volume. Each ion then has the space of a small cube with the side
 $$ \sqrt[3]{\frac{\qty{100}{cm^3}}{2 \times \qty{0.01711}{mol} \times \const{N_A}}} = \qty{1.69e-7}{cm}. $$
 That is \qty{1.69}{nm}. In the crystal, with a density of \qty{2.17}{g/cm^3} [@pubchem2026], the same sum gives \qty{0.28}{nm}. So in this rather thin soup the ions are six times as far apart as in the solid.
+:::
+
+@fig:sol-water-share draws the share of one ion. Most of the glass is still water that has no ion beside it.
+
+::: figure fig:sol-water-share {fig=p2-02-water-share width=1}
+One sodium ion and its share of the water in the example, 162 molecules. The six with a ring touch the ion.
 :::
 
 ## Sugar stays whole {#sec:sol-sugar-stays-whole}

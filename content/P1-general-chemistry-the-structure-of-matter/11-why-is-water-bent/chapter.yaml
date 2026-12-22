@@ -1,6 +1,6 @@
 title: Why Is Water Bent?
 budget: 32
-concepts: [electron-domain, electron-pair-repulsion]
-figures: [p1-11-opening, p1-11-flat-paper-lies, p1-11-not-two-forms, p1-11-what-counts-as-a-group, p1-11-points-on-a-sphere, p1-11-five-arrangements, p1-11-tetrahedron-in-a-cube, p1-11-tetrahedron-four-ways, p1-11-two-kinds-of-places, p1-11-one-centre-at-a-time]
+concepts: [electron-domain, electron-pair-repulsion, dipole-moment, polar-molecule]
+figures: [p1-11-opening, p1-11-flat-paper-lies, p1-11-not-two-forms, p1-11-what-counts-as-a-group, p1-11-points-on-a-sphere, p1-11-five-arrangements, p1-11-tetrahedron-in-a-cube, p1-11-tetrahedron-four-ways, p1-11-two-kinds-of-places, p1-11-one-centre-at-a-time, p1-11-three-shapes-of-four, p1-11-one-number-two-angles, p1-11-name-without-the-pair, p1-11-shape-gallery, p1-11-five-where-does-it-sit, p1-11-double-bond-pushes, p1-11-angle-ladder, p1-11-bond-arrow, p1-11-co2-against-water, p1-11-arrows-that-cancel, p1-11-nf3-against-nh3, p1-11-chloromethanes, p1-11-in-an-electric-field, p1-11-three-views-water]
 sims: [electron-pairs]
-sources: [nistgeometry2022, vanthoff1891]
+sources: [nelson1967, nistgeometry2022, vanthoff1891]

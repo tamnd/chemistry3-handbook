@@ -1,0 +1,10 @@
+key: dore2025
+type: dataset
+authors: [John Dore, Angelicque White, David Karl]
+title: Hawaii Ocean Time-series (HOT) Carbon Dioxide
+publisher: Zenodo
+year: 2025
+doi: 10.5281/zenodo.15060931
+accessed: 2026-12-22
+open: true
+note: The surface water of each cruise from October 1988 on, licence CC BY 4.0. Total carbon and alkalinity are measured. The pH of the table is computed from them, and a second column has the measured pH where there is one.

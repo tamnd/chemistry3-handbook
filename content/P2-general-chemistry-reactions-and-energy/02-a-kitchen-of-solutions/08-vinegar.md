@@ -1,5 +1,5 @@
 ---
-title: How strong is the vinegar?
+title: How much acid is in the vinegar?
 ---
 
 **For a school or university laboratory only.** Sodium hydroxide destroys skin and eyes. This page tells you what the experiment shows, how it works, and how to treat its numbers. The working instructions and the safety plan come from your laboratory. The readings below are simulated: a program made them, and nobody measured them.
@@ -8,11 +8,15 @@ title: How strong is the vinegar?
 
 **What it shows.** A colour that comes with one drop can test the label of a bottle to better than one percent.
 
-**The idea.** 10.00 mL of vinegar go into a volumetric flask and are made up to 100.0 mL. For each titration a pipette takes 25.00 mL of this into a conical flask, with a few drops of phenolphthalein. Sodium hydroxide with 0.100 mol/L comes from the burette, until one drop leaves a pale pink that stays for half a minute.
+**The idea.** 10.00 mL of vinegar go into a volumetric flask and are made up to 100.0 mL. For each titration a pipette takes 25.00 mL of this into a conical flask, with a few drops of phenolphthalein. Sodium hydroxide with 0.100 mol/L comes from the burette, until one drop leaves a pale pink that stays for half a minute. @fig:sol-dilute-first follows the acid through the glasses.
 
-::: safety {ghs=GHS05}
+::: figure fig:sol-dilute-first {fig=p2-02-dilute-first width=1}
+The acid on its way. The flask makes the vinegar ten times thinner, and one filling is enough for three titres. The colours are drawn darker than those of vinegar.
+:::
 
-- **Hazard:** sodium hydroxide, solid or in water. It is worst for the eyes. The pictogram, corrosion, is that of the solid and of strong solutions.
+::: safety {ghs=GHS05,GHS08}
+
+- **Hazard:** sodium hydroxide, solid or in water. It is worst for the eyes. The pictogram, corrosion, is that of the solid and of concentrated solutions.
 - **Hazard:** phenolphthalein. Most companies that report it in the EU label the pure substance H350 (may cause cancer), H341 (suspected of causing genetic defects) and H361 (suspected of damaging fertility or the unborn child) [@pubchem2026]. Its pictogram is health hazard (GHS08). You use a few drops of a thin solution. Keep it off your skin, and do not taste it. The solution contains alcohol, which burns, so keep the bottle away from flames.
 - **Wear:** safety glasses or goggles the whole time, and the gloves that your laboratory names. Fill the burette below the height of your eyes, through a funnel.
 - **Use a pipette filler.** Nobody sucks at a pipette.
@@ -59,9 +63,13 @@ We chose these errors. Your glassware has its own numbers on it.
 - **Readings.** (a) is 0.40 mL, (b) is 21.20 mL and (c) is 41.95 mL. The trial tells you where to slow down. It ran past the end by an unknown amount.
 - **Titres.** 20.90, 20.85, 20.85, 20.80 and 20.95 mL. The mean is 20.87 mL, and its standard error is 0.03 mL.
 - **Concentration.** The diluted vinegar has \qty{0.0835}{mol/L}, and the bottle has \qty{0.835}{mol/L}. That is 5.01 g in 100 mL. The program that made the readings put in 0.834 mol/L.
-- **Errors.** In percent: burette 0.24, pipette 0.24, vinegar 0.2, flask 0.1, sodium hydroxide 0.5. Add their squares and take the root: 0.64 percent. The scatter adds 0.12 percent, and that changes almost nothing. So the result is $5.01 \pm 0.03$ g.
+- **Errors.** In percent: burette 0.24, pipette 0.24, vinegar 0.2, flask 0.1, sodium hydroxide 0.5. Add their squares and take the root: 0.64 percent. The scatter adds 0.12 percent, and that changes almost nothing. So the result is $5.01 \pm 0.03$ g. In @fig:sol-tool-errors you see why the small ones hardly count.
 - **The label** agrees with this. It would agree with 4.95 g too, because a label with one digit says little.
 - **Titration 5.** It lies 0.10 mL from the most frequent value, and the standard deviation is 0.06 mL. That is no reason to drop it. The note is a reason to look: a first pink that goes away belongs to the work, and the extra drop was right. Keep it.
+
+::: figure fig:sol-tool-errors {fig=p2-02-tool-errors width=1}
+Errors that have nothing to do with each other add as areas. The side of each square is the error in percent. The sodium hydroxide has six tenths of the last square.
+:::
 
 **What five good titres hide.** The mean scatters by 0.12 percent, and the whole uncertainty is five times larger. The largest part comes from a number on a bottle, the 0.100 mol/L of the sodium hydroxide. No sixth titration makes that better. A better bottle does, or a titration of the sodium hydroxide against a weighed acid.
 

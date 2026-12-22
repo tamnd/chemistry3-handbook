@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.5pt" height="161.99pt" viewBox="0 0 292.5 161.99">
 <!-- figure p1-05-ladder-to-zero from figs/P1/p1-05-ladder-to-zero.py, function ladder_to_zero; fig:lin-ladder-to-zero -->
-<metadata id="m3-figure">{"name": "p1-05-ladder-to-zero", "source": "figs/P1/p1-05-ladder-to-zero.py", "function": "ladder_to_zero", "labels": ["fig:lin-ladder-to-zero"], "sha256": "013e797faa02d25c3c8fd152196ae6bd1e63eb406a268e1d34a469892d40e4e7", "kind": "energy-profile", "alt": "A scale of energy from minus 14 to plus 2 electronvolts. The levels of hydrogen lie at minus 13.598, minus 3.400, minus 1.511, minus 0.850 and minus 0.544, and crowd toward zero. Above zero a shaded region stands for a free electron with any energy. An arrow of 13.598 electronvolts leads from the lowest level to zero."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-ladder-to-zero", "source": "figs/P1/p1-05-ladder-to-zero.py", "function": "ladder_to_zero", "labels": ["fig:lin-ladder-to-zero"], "sha256": "ec1196946ef83a1e8e0acff878f14eca296d91ae6a9113a6c109837b2abd6e2e", "kind": "energy-profile", "alt": "A scale of energy from minus 14 to plus 2 electronvolts. The levels of hydrogen lie at minus 13.598, minus 3.400, minus 1.511, minus 0.850 and minus 0.544, and crowd toward zero. Above zero a shaded region stands for a free electron with any energy. An arrow of 13.598 electronvolts leads from the lowest level to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

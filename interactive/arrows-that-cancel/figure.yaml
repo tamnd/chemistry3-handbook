@@ -1,0 +1,49 @@
+# P1, chapter 11. Bend a molecule AX2 and watch the sum of its two arrows. The still picture with 180, 120 and 104.5 degrees
+# is figs/P1/p1-11-arrows-that-cancel.py.
+inputs:
+  - key: angle
+    label: {en: "Angle between the two bonds, degrees", vi: "Góc giữa hai liên kết, độ"}
+    min: 90
+    max: 180
+    step: 0.5
+    start: 180
+  - key: size
+    label: {en: "Arrow of one bond, debye", vi: "Mũi tên của một liên kết, debye"}
+    min: 0.5
+    max: 2
+    step: 0.01
+    start: 1.51
+readout:
+  - key: sum
+    label: {en: "Sum of the two arrows", vi: "Tổng của hai mũi tên"}
+    unit: "D"
+    digits: 2
+  - key: times
+    label: {en: "Sum over one arrow", vi: "Tổng chia cho một mũi tên"}
+    unit: ""
+    digits: 2
+say:
+  zero:
+    en: "The two arrows point against each other. The sum is zero, so the molecule is not polar, however long the arrows are."
+    vi: "Hai mũi tên ngược chiều nhau. Tổng bằng không, nên phân tử không phân cực, dù mũi tên dài bao nhiêu."
+  small:
+    en: "The sum is shorter than one arrow. The two still cancel in good part."
+    vi: "Tổng ngắn hơn một mũi tên. Hai mũi tên vẫn triệt tiêu nhau phần lớn."
+  same:
+    en: "At 120° the sum is as long as one arrow. The three arrows of the drawing make a triangle with equal sides."
+    vi: "Ở 120° tổng dài đúng bằng một mũi tên. Ba mũi tên trong hình tạo thành tam giác đều."
+  large:
+    en: "The sum is longer than one arrow. Water is here: 104.5° and 1.51 D for each bond give 1.85 D."
+    vi: "Tổng dài hơn một mũi tên. Nước ở đây: 104,5° và 1,51 D cho mỗi liên kết cho 1,85 D."
+# By hand: the sum is 2 m cos(angle/2). At 180 it is 0, at 120 it is m, at 90 it is m times the square root of 2.
+checks:
+  - in: {angle: 180, size: 1.51}
+    out: {sum: 0, times: 0, say: zero}
+  - in: {angle: 120, size: 1.51}
+    out: {sum: 1.51, times: 1, say: same}
+  - in: {angle: 90, size: 1}
+    out: {sum: 1.4142135623730951, times: 1.4142135623730951, say: large}
+  - in: {angle: 104.5, size: 1.51}
+    out: {sum: 1.848896185704037, times: 1.2244345600688986, say: large}
+  - in: {angle: 150, size: 2}
+    out: {sum: 1.0352761804100832, times: 0.5176380902050416, say: small}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="95.19pt" viewBox="0 0 376.97 95.19">
 <!-- figure p1-05-four-lines from figs/P1/p1-05-four-lines.py, function four_lines; fig:lin-four-lines -->
-<metadata id="m3-figure">{"name": "p1-05-four-lines", "source": "figs/P1/p1-05-four-lines.py", "function": "four_lines", "labels": ["fig:lin-four-lines"], "sha256": "4c72582d503e357bd7d415afbaf538bfd3b13bf0e8c55c9786b5de35333ab4fb", "kind": "spectrum", "alt": "The spectrum of hydrogen between 380 and 680 nanometres with four lines at 656.28, 486.13, 434.05 and 410.17 nanometres. The gaps between them are 170, 52 and 24 nanometres, each smaller than the one before. A question mark stands left of the last line."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-four-lines", "source": "figs/P1/p1-05-four-lines.py", "function": "four_lines", "labels": ["fig:lin-four-lines"], "sha256": "79445be1b582721f3fa0a5eb10213204acd5e63df06dbf1f3e58674ec812178f", "kind": "spectrum", "alt": "The spectrum of hydrogen between 380 and 680 nanometres with four lines at 656.28, 486.13, 434.05 and 410.17 nanometres. The gaps between them are 170, 52 and 24 nanometres, each smaller than the one before. A question mark stands left of the last line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 title: The Bar Code of Light
 budget: 32
 concepts: [emission-spectrum, photon, energy-level]
-figures: [p1-05-opening, p1-05-wave-meets-wave, p1-05-grating-paths, p1-05-disc-on-the-wall, p1-05-spectrum-ruler, p1-05-three-lamps, p1-05-photoelectric-setup, p1-05-millikan-line, p1-05-packets-by-colour, p1-05-sun-cream, p1-05-four-lines, p1-05-balmer-puzzle, p1-05-balmer-straight, p1-05-crowd-at-the-limit, p1-05-three-series, p1-05-three-views-lamp, p1-05-lines-over-levels, p1-05-jumps-and-lines, p1-05-lines-are-not-levels, p1-05-ladder-to-zero, p1-05-up-and-down]
+figures: [p1-05-opening, p1-05-wave-meets-wave, p1-05-grating-paths, p1-05-disc-on-the-wall, p1-05-spectrum-ruler, p1-05-three-lamps, p1-05-photoelectric-setup, p1-05-millikan-line, p1-05-packets-by-colour, p1-05-sun-cream, p1-05-four-lines, p1-05-balmer-puzzle, p1-05-balmer-straight, p1-05-crowd-at-the-limit, p1-05-three-series, p1-05-three-views-lamp, p1-05-lines-over-levels, p1-05-jumps-and-lines, p1-05-lines-are-not-levels, p1-05-ladder-to-zero, p1-05-up-and-down, p1-05-bohr-model, p1-05-hydrogen-and-ion, p1-05-bohr-fails-helium, p1-05-element-codes, p1-05-flame-colours, p1-05-sun-dark-lines, p1-05-find-the-element, p1-05-white-led-two-parts]
 sims: []
 data: []
-sources: [sansonetti2005, ecma1996, millikan1917, linstrom2026, lawrence2018, balmer1885, ivanjek2015]
+sources: [sansonetti2005, ecma1996, millikan1917, linstrom2026, lawrence2018, balmer1885, ivanjek2015, bohr1922, kirchhoff1860, ramsay1897, hong2022]

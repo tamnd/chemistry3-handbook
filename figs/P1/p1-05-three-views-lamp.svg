@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.84pt" height="167.08pt" viewBox="0 0 356.84 167.08">
 <!-- figure p1-05-three-views-lamp from figs/P1/p1-05-three-views-lamp.py, function three_views_lamp; fig:lin-three-views-lamp -->
-<metadata id="m3-figure">{"name": "p1-05-three-views-lamp", "source": "figs/P1/p1-05-three-views-lamp.py", "function": "three_views_lamp", "labels": ["fig:lin-three-views-lamp"], "sha256": "d3dbaabedd9f02d08683e50cd1c85452b33d8c8891b8e36a5f27bcae8186f50b", "kind": "three-views", "alt": "Three pictures. A narrow glass tube with a metal cap at each end glows pink. An energy drawing of one atom: the electron goes down from level 3 to level 2, and a red packet leaves. The symbols: H star becomes H and a photon; minus 1.511 minus minus 3.400 is 1.889 electronvolts, which is 656 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-three-views-lamp", "source": "figs/P1/p1-05-three-views-lamp.py", "function": "three_views_lamp", "labels": ["fig:lin-three-views-lamp"], "sha256": "70ca37309719276444bac435f732585e6b3c70605a1db681de0d45bf1395e6ba", "kind": "three-views", "alt": "Three pictures. A narrow glass tube with a metal cap at each end glows pink. An energy drawing of one atom: the electron goes down from level 3 to level 2, and a red packet leaves. The symbols: H star becomes H and a photon; minus 1.511 minus minus 3.400 is 1.889 electronvolts, which is 656 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

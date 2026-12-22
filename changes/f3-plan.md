@@ -1,0 +1,1 @@
+- Added: The plan of volume F3, Measurement and Statistics for Chemists, with thirteen chapters that can be written at the same time.

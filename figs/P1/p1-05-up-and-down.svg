@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.08pt" height="163.22pt" viewBox="0 0 378.08 163.22">
 <!-- figure p1-05-up-and-down from figs/P1/p1-05-up-and-down.py, function up_and_down; fig:lin-up-and-down -->
-<metadata id="m3-figure">{"name": "p1-05-up-and-down", "source": "figs/P1/p1-05-up-and-down.py", "function": "up_and_down", "labels": ["fig:lin-up-and-down"], "sha256": "35a42fc9b0ebdf8a69328d93e53b417245713c9482e55bd8659eb201b95765a5", "kind": "spectrum", "alt": "Two drawings. On the left an electron goes down from level 3 to level 2 and a red packet leaves; below is a dark strip with one bright red line at 656 nanometres. On the right a red packet arrives and an electron goes up from level 2 to level 3; below is a full rainbow with one dark line at the same place."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-up-and-down", "source": "figs/P1/p1-05-up-and-down.py", "function": "up_and_down", "labels": ["fig:lin-up-and-down"], "sha256": "b5783b73916026c11311be11a6b53b84bf8c4f3d752d3e17242a9b40f359a0a8", "kind": "spectrum", "alt": "Two drawings. On the left an electron goes down from level 3 to level 2 and a red packet leaves; below is a dark strip with one bright red line at 656 nanometres. On the right a red packet arrives and an electron goes up from level 2 to level 3; below is a full rainbow with one dark line at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
