@@ -5,6 +5,8 @@ from _p1_05 import AIR, R_H, Strip, colour, line_h
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 LIMIT = 4e9 / R_H / AIR
 W = {m: line_h(2, m) / AIR for m in range(3, 31)}
 assert round(LIMIT, 1) == 364.6 and round(W[7], 1) == 397.0 and round(W[8], 1) == 388.9

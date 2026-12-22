@@ -5,6 +5,8 @@ from _p1_05 import CODES, NAMES, Strip
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 MIX = CODES["H"] + CODES["He"]
 NEAR = [(a, b) for a, _ in MIX for b, _ in CODES["Ne"] if abs(a - b) < 1.0]
 assert NEAR == [(587.56, 588.19)]

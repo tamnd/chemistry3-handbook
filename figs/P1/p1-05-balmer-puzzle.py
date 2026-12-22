@@ -5,6 +5,8 @@ from _p1_05 import colour
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 B = 364.56                                                             # nm, the base length of Balmer 1885
 GIVEN = (656.210, 486.074, 434.01, 410.12)
 FRACTIONS = ((9, 5), (4, 3), (25, 21), (9, 8))

@@ -68,7 +68,7 @@ The lines up to $n = 30$, computed. Below, the ultraviolet end is stretched nine
 The rule has a 2 in it that never moves. Balmer asked at once whether another number could stand in its place. Put $n_1$ for the 2 and $n_2$ for $n$:
 
 ::: law law:lin-rydberg (The lines of hydrogen) {evidence=xp:lin-fifth-line}
-Every line of atomic hydrogen has a wavelength in empty space
+The lines of atomic hydrogen in the ultraviolet, the visible and the infrared have the wavelengths in empty space
 $$ \frac{1}{\lambda} = R_\mathrm{H}\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right), $$ {#eq:lin-rydberg}
 where $n_1$ and $n_2$ are whole numbers and $n_2$ is larger than $n_1$.
 :::
@@ -87,7 +87,7 @@ All the lines with $n_1 = 1$ lie in the ultraviolet. Theodore Lyman found them, 
 Three series of hydrogen, computed for empty space. The number beside each name is $n_1$. Each series crowds toward an end of its own, at 91.2, 364.7 and 820.6 nm. The lines that you see belong to one series only by chance: that is where our eyes work.
 :::
 
-How far does the rule reach? It holds for every known line of the hydrogen *atom*. It does not hold for the hydrogen molecule, which has thousands of other lines. It does not hold for helium, sodium or any other neutral atom. Something about one electron and one nucleus makes it simple.
+How far does the rule reach? It holds for the hydrogen *atom*, from the ultraviolet through the visible to the infrared. (One famous radio line of hydrogen, at 21 cm, has another cause, and the formula does not give it.) It does not hold for the hydrogen molecule, which has thousands of other lines. It does not hold for helium, sodium or any other neutral atom. Something about one electron and one nucleus makes it simple.
 
 A formula is not yet a reason. But look at its shape. Each line is a difference of two terms, and each term has one whole number in it. And you know from Section 5.2 what $1/\lambda$ is. It is an energy, apart from the factor $hc$. What has an energy with a whole number in it, and gives away a difference?
 

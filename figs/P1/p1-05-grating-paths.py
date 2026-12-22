@@ -8,6 +8,8 @@ from _p1_05 import SHADE, colour
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 D, TH = 2.6, math.radians(24.2)          # distance of the slits in the drawing, and the angle of the red line
 LAMBDA = D * math.sin(TH)
 assert abs(1600 * math.sin(TH) - 656) < 0.5

@@ -5,6 +5,8 @@ from _p1_05 import CODES, Strip
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p1-05-opening", size=(FULL, 2.1), kind="spectrum", aspect="auto",
         alt="Two strips over one scale of wavelength from 380 to 750 nanometres. The upper strip runs without a gap from "

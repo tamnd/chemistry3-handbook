@@ -52,14 +52,14 @@ If you try it with a disc of your own, take a lamp, and never the sun or a laser
 
 In empty space every kind of light has the same speed, $\const{c}$. Each second, $\nu$ waves leave the lamp, each of them $\lambda$ long. So the front has gone $\nu$ times $\lambda$ in one second:
 $$ c = \lambda\,\nu. $$ {#eq:lin-speed}
-Here $\nu$, the Greek letter nu, is the [frequency]{.idx}, counted in hertz, which means "in each second". Long waves have a low frequency, short waves a high one. For the red line of hydrogen
-$$ \nu = \frac{c}{\lambda} = \frac{\const[5]{c}}{\qty{656.28}{nm}} = \qty{4.5680e14}{Hz}, $$
+Here $\nu$, the Greek letter nu, is the [frequency]{.idx}, counted in hertz, which means "in each second". Long waves have a low frequency, short waves a high one. The red line of hydrogen has 656.46 nm in empty space, so
+$$ \nu = \frac{c}{\lambda} = \frac{\const[5]{c}}{\qty{656.46}{nm}} = \qty{4.5668e14}{Hz}, $$
 more than four hundred million million waves in a second.
 
 The colours that you see fill the wavelengths from about 380 nm, violet, to about 750 nm, red. The two ends are not sharp, and they are not the same for all people. Your eye sees less than a factor of two on a scale that has no end, as @fig:lin-spectrum-ruler shows. On both sides there is more light of the same kind, with other names.
 
 ::: figure fig:lin-spectrum-ruler {fig=p1-05-spectrum-ruler width=1}
-Light of all wavelengths. Each mark on the lower scale is ten times shorter than the mark on its left. The words tell what this light does to matter. The borders between the names are customs, not laws of nature, and books draw them in different places.
+Light of all wavelengths. Red is on the left here, unlike in our other strips, because the waves get shorter to the right. Each mark on the lower scale is ten times shorter than the mark on its left. The words tell what this light does to matter. The borders between the names are customs, not laws of nature, and books draw them in different places.
 :::
 
 A chemist uses nearly all of it, and each part answers another question. Radio waves find the hydrogen atoms of a molecule in a strong magnet. Infrared shows which atoms are bonded. X-rays measure where the atoms lie in a crystal. Visible and ultraviolet light speak with the outer electrons, and these electrons make the bonds. So this chapter stays in the small window and a little beside it.

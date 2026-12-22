@@ -7,6 +7,8 @@ from _p1_05 import colour, wave
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 CASES = ((0.0, "no extra way", "bright"), (0.5, "half a wavelength", "dark"), (1.0, "one wavelength", "bright"))
 for _s, _, _w in CASES:
     _high = abs(2 * math.cos(math.pi * _s))

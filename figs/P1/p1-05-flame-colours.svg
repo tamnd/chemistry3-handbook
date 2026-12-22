@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.21pt" height="171.42pt" viewBox="0 0 376.21 171.42">
 <!-- figure p1-05-flame-colours from figs/P1/p1-05-flame-colours.py, function flame_colours; fig:lin-flame-colours -->
-<metadata id="m3-figure">{"name": "p1-05-flame-colours", "source": "figs/P1/p1-05-flame-colours.py", "function": "flame_colours", "labels": ["fig:lin-flame-colours"], "sha256": "8685cbc12c7c728158da497383f169fc86af7c529cfa87b67b86cdd12d8ae3ce", "kind": "drawing", "alt": "Four burners side by side. The flame with lithium is red, with sodium yellow, with potassium pale violet and with caesium blue violet. Under each is a dark strip with its lines: lithium has a strong red line, sodium a yellow one, potassium one far in the red and one in the violet, caesium two blue lines side by side."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-flame-colours", "source": "figs/P1/p1-05-flame-colours.py", "function": "flame_colours", "labels": ["fig:lin-flame-colours"], "sha256": "683bf49fe6cfc0a847f979e55607991066d168a03790e04e50ac0cd53b532541", "kind": "drawing", "alt": "Four burners side by side. The flame with lithium is red, with sodium yellow, with potassium pale violet and with caesium blue violet. Under each is a dark strip with its lines: lithium has a strong red line, sodium a yellow one, potassium one far in the red and one in the violet, caesium two blue lines side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
