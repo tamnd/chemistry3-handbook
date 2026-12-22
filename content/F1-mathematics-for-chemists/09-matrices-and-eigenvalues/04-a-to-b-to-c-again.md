@@ -56,7 +56,7 @@ The eigenvalues are the rate constants with a minus sign, and a zero for the end
 *The start.* With 100 units of A
 $$ \begin{pmatrix} 100 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 100 \\ -133.3 \\ 33.3 \end{pmatrix} + \begin{pmatrix} 0 \\ 133.3 \\ -133.3 \end{pmatrix} + \begin{pmatrix} 0 \\ 0 \\ 100 \end{pmatrix}. $$
 
-*After 10 minutes.* The factors are $\mathrm{e}^{-2.0} = 0.135$, $\mathrm{e}^{-0.50} = 0.607$ and 1. So A is 13.5. B is 80.9 − 18.0 = 62.8, counted with more digits. C is 100 − 80.9 + 4.5 = 23.6. The sum is 99.9, and the missing 0.1 is rounding.
+*After 10 minutes.* The factors are $\mathrm{e}^{-2.0} = 0.135$, $\mathrm{e}^{-0.50} = 0.607$ and 1. So A is 13.5. B is 80.87 − 18.04 = 62.83. C is 100 − 80.9 + 4.5 = 23.6. The sum is 99.9, and the missing 0.1 is rounding.
 
 *The top.* By @eq:req-tmax B is highest after $\ln 4/0.15 = 9.2$ minutes, with 63.0 units.
 :::
