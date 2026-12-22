@@ -8,9 +8,9 @@ a program made it.
 import math
 import random
 
-from chb.figlib import tint
+from chb.figlib import school, tint
 
-from _s13 import ELECTRON, NEUTRON, PROTON, neutron, nucleus, proton
+from _s13 import ELECTRON, NEUTRON, PROTON, neutron, nucleus, places, proton
 
 MIN, HOUR, DAY = 60.0, 3600.0, 86400.0
 YEAR = 365.2422 * DAY
@@ -54,14 +54,24 @@ def alpha(c, x, y, r=0.17):
     proton(c, x + d, y - d, r)
 
 
+def heap(c, x, y, protons, neutrons, r):
+    """A nucleus of balls that are too small for a plus: the right counts, red and grey. Gives the radius of the heap."""
+    at = places(protons + neutrons, r)
+    red = set(sorted(range(len(at)), key=lambda k: (k * 0.618034) % 1)[:protons])
+    for k, (u, v) in enumerate(at):
+        c.circle((x + u, y + v), r, n=24, fill=PROTON if k in red else NEUTRON, color="white", width=0.3)
+    return max(math.hypot(u, v) for u, v in at) + r
+
+
 def ray(c, p, q, colour=GAMMA, waves=6, width=1.1, amp=0.09):
     """A gamma ray as a small wave with a tip, from p to q."""
     d = math.hypot(q[0] - p[0], q[1] - p[1])
     u, v = (q[0] - p[0]) / d, (q[1] - p[1]) / d
+    tail = 1 - 0.3 / d                  # the last part is straight, so that the tip points along the ray
     pts = []
-    for k in range(121):
-        s = k / 120
-        a = amp * math.sin(2 * math.pi * waves * s) * min(1, 8 * (1 - s))
+    for k in range(401):
+        s = k / 400
+        a = amp * math.sin(2 * math.pi * waves * min(1, s / tail)) if s < tail else 0
         pts.append((p[0] + s * d * u - a * v, p[1] + s * d * v + a * u))
     c.path(pts, color=colour, width=width, arrow="->")
 
@@ -78,5 +88,59 @@ def frame(c, x0, y0, x1, y1, colour="muted", fill=None, width=0.8, r=0.12):
 
 assert abs(left(HOUR, HALF["Fr-223"]) - 0.151) < 0.0005 and abs(left(3 * HOUR, HALF["Fr-223"]) - 0.0034) < 0.0001
 
-__all__ = ["ALPHA", "BETA", "DAY", "ELECTRON", "GAMMA", "GONE", "HALF", "HOUR", "LIVE", "MIN", "NEUTRON", "PROTON", "YEAR", "alpha", "atom", "frame",
-           "left", "neutron", "nuclide", "nucleus", "proton", "ray", "run", "tint"]
+def apples(c, source):
+    """Two apples: a source shines on the left one, or it is gone; dust with its own radiation lies on the right one."""
+    left_x, right_x, y, w = 3.4, 10.0, 2.55, 2.5
+    school.apple(c, (left_x, y), w, color="#BE123C")
+    school.apple(c, (right_x, y), w, color="#BE123C")
+    if source:
+        c.path([(left_x - 0.7, 6.1), (left_x + 0.7, 6.1), (left_x + 0.5, 5.35), (left_x - 0.5, 5.35)], closed=True, color="ink", width=0.9, fill="#94A3B8")
+        c.circle((left_x, 5.35), 0.17, color="ink", width=0.7, fill="#CA8A04")
+        c.text((left_x + 1.0, 5.8), "the source", pos="right")
+        for u, v in ((-0.75, -1.1), (0.0, 0.0), (0.75, 1.1)):
+            ray(c, (left_x + 0.18 * u, 5.1), (left_x + 1.7 * u, 1.0 + 0.2 * abs(v)), GAMMA, waves=10, amp=0.08)
+        c.text((left_x, 0.35), "irradiation")
+    else:
+        c.text((left_x, 5.5), "the source is gone")
+        c.text((left_x, 0.35), "nothing goes on")
+    dice = random.Random(5)
+    for k in range(11):
+        a = math.radians(155 - 13 * k)
+        q = 0.93 + 0.05 * dice.random()
+        px, py = right_x + q * 0.5 * w * math.cos(a), y + 0.9 * q * 0.5 * w * math.sin(a) - (0.17 if 3 < k < 7 else 0.0)
+        if k % 2 == 0:
+            ray(c, (px, py), (px + 0.95 * math.cos(a), py + 0.95 * math.sin(a)), GAMMA, waves=3, amp=0.07, width=0.9)
+        c.circle((px, py), 0.085, color="ink", fill="#1F2937", width=0.3)
+    c.text((right_x, 5.5), "radioactive dust")
+    c.text((right_x, 0.35), "contamination" if source else "it goes on")
+
+
+def person(c, x, y, h, fill="white", color="ink", width=1.0, inside=None):
+    """A person from the front, of height h, with the middle of the feet at (x, y). With inside=(n, seed) gives n places
+    in the body that look scattered."""
+    k = h / 10
+    half = [(0.0, 8.45), (0.45, 8.45), (0.55, 8.1), (1.45, 7.8), (1.75, 7.2), (2.15, 4.6), (1.75, 4.45), (1.2, 6.6), (1.15, 4.7), (1.05, 0.15), (0.3, 0.15), (0.2, 4.2), (0.0, 4.35)]
+    body = [(x + k * u, y + k * v) for u, v in half] + [(x - k * u, y + k * v) for u, v in reversed(half)]
+    c.path(body, closed=True, color=color, width=width, fill=fill)
+    c.circle((x, y + 9.2 * k), 0.75 * k, color=color, width=width, fill=fill)
+    if inside is None:
+        return []
+    n, seed = inside
+    dice, out = random.Random(seed), []
+    while len(out) < n:
+        u, v = dice.uniform(-1.9, 1.9), dice.uniform(0.4, 9.7)
+        if (_within(body, x + k * u, y + k * v) or math.hypot(u, v - 9.2) < 0.55) and all(math.hypot(u - a, v - b) > 0.24 for a, b in out):
+            out.append((u, v))
+    return [(x + k * u, y + k * v) for u, v in out]
+
+
+def _within(poly, x, y):
+    odd = False
+    for (a, b), (p, q) in zip(poly, [*poly[1:], poly[0]], strict=True):
+        if (b > y) != (q > y) and x < a + (y - b) * (p - a) / (q - b):
+            odd = not odd
+    return odd
+
+
+__all__ = ["ALPHA", "BETA", "DAY", "ELECTRON", "GAMMA", "GONE", "HALF", "HOUR", "LIVE", "MIN", "NEUTRON", "PROTON", "YEAR", "alpha", "apples", "atom", "frame",
+           "heap", "left", "neutron", "nuclide", "nucleus", "person", "proton", "ray", "run", "tint"]

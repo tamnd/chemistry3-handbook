@@ -8,9 +8,9 @@ title: Nuclei that change
 One decay in three views. The two nuclei have the right number of balls, but they are drawn far too large. In a true picture you could not see them.
 :::
 
-The middle picture shows why. A nucleus of radium breaks. A small piece flies out of it, very fast. It hits a crystal in the paint, and the crystal gives a tiny flash. Then another nucleus breaks somewhere else, and another one. Many flashes together look like a steady light.
+The middle picture shows why. A nucleus of radium breaks. A small piece flies out of it, at great speed. It hits a crystal in the paint, and the crystal gives a tiny flash. Then another nucleus breaks somewhere else, and another one. Many flashes together look like a steady light.
 
-::: definition def:dec-radioactive-decay (Radioactive decay)
+::: definition def:dec-radioactive-decay (Radioactive decay) {lean="none: a definition of words, with nothing to prove"}
 In a **radioactive decay** a nucleus changes by itself and sends out *radiation*. It becomes another nucleus, or it only gives away energy. A nucleus that can do this is called *radioactive*.
 :::
 
@@ -18,7 +18,7 @@ The words "by itself" are important. Nothing has to hit the nucleus. A chemist c
 
 ## Three things that can leave {#sec:dec-three-kinds}
 
-People found three kinds of radiation before they knew what they were. So they took the first three letters of the Greek alphabet: alpha, beta and gamma, or α, β and γ.
+People found three kinds of radiation before they knew what they were. So they took the first three letters of the Greek alphabet: alpha, beta and gamma, or α, β and γ. The next three figures show one decay of each kind: @fig:dec-alpha-leaves, @fig:dec-beta-leaves and @fig:dec-gamma-leaves.
 
 ::: figure fig:dec-alpha-leaves {fig=s13-12-alpha-leaves width=1}
 Alpha decay of radon-222. Count the balls: four leave together. The nuclei are drawn far too large.
@@ -36,7 +36,9 @@ Beta decay of hydrogen-3. One neutron has become a proton, and an electron leave
 Gamma radiation of radon-222, drawn as steps of energy. The numbers are thousands of electronvolts. In about 6 of 100 cases radium-226 takes the way over the upper step [@iaealivechart2026].
 :::
 
-**Gamma.** After a decay some nuclei have too much energy. They send it away as a packet of light (@fig:dec-gamma-leaves). One packet of yellow light has 2 eV. This one has 186 000 eV. No ball leaves the nucleus, so radon stays radon.
+**Gamma.** After a decay some nuclei have too much energy. They send it away as a packet of light with a certain energy. One packet of yellow light has 2 eV. This one has 186 000 eV. No ball leaves the nucleus, so radon stays radon.
+
+This picture is wrong about the size of the nuclei, and about their look. A nucleus is no pile of hard balls. Its protons and neutrons move all the time, and nobody can say where each one is. Only the counts are true.
 
 How far do the three get? @fig:dec-paper-aluminium-lead shows it. A sheet of paper stops alpha particles. A thin layer of aluminium stops beta particles. Gamma rays pass through both. It takes a lead wall about as thick as your hand is wide to hold them back [@eparadiation2026].
 
@@ -46,7 +48,7 @@ What stops the three kinds of radiation. The drawing shows the idea and not the 
 
 ## Two sums that must be right {#sec:dec-two-sums}
 
-A nucleus has two numbers. The mass number counts all balls. The proton number counts the plus charges. For a decay we write both of them to the left of the symbol: the mass number at the top, the proton number at the bottom.
+A nucleus has two numbers. The mass number counts all balls. The proton number counts the plus charges. For a decay we write both of them to the left of the symbol: the mass number at the top, the proton number at the bottom. @fig:dec-two-sums has two decays written in this way.
 
 ::: figure fig:dec-two-sums {fig=s13-12-two-sums width=1}
 Two decays with their two sums. The electron counts 0 at the top, because it is no proton and no neutron. It counts −1 at the bottom, because of its charge.
@@ -54,7 +56,7 @@ Two decays with their two sums. The electron counts 0 at the top, because it is 
 
 Look at the top line of @fig:dec-two-sums, and then at the bottom line. Each one is a small sum, and each one is right. This is true for every decay that anybody has measured.
 
-::: law law:dec-two-sums (Two sums) {evidence=xp:dec-perey}
+::: law law:dec-two-sums (Two sums) {evidence=xp:dec-perey lean="none: an empirical law"}
 In a radioactive decay the mass numbers on the right add up to the mass number on the left. The proton numbers on the right add up to the proton number on the left. An alpha particle counts 4 and 2. An electron counts 0 and −1.
 :::
 

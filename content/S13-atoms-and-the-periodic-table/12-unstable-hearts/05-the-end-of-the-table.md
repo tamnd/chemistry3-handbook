@@ -2,16 +2,18 @@
 title: The end of the table
 ---
 
+We go back to Paris, and to the woman of the opening. @fig:dec-perey shows her.
+
 ::: figure fig:dec-perey {fig=s13-12-perey width=1}
 Marguerite Perey (1909 to 1975), drawn by Waltercolor in 2022. Beside it are some dates of her life.
 :::
 
-Back to Paris. The two sums say 87. But a sum is only an idea. Perey had very few atoms, and in two hours nearly all of them were gone. How can one show that they belong in this box of the table and in no other? She let them do chemistry.
+The two sums say 87. But a sum is only an idea. Perey had only a few atoms, and in two hours nearly all of them were gone. How can one show that they belong in this box of the table and in no other? She let them do chemistry.
 
 @fig:dec-cell-87 shows the box. In 1938 it was empty. It lies under caesium, in the first column. So the unknown element should go where caesium goes.
 
 ::: figure fig:dec-cell-87 {fig=s13-12-cell-87 width=1}
-The table as Perey had it, with the empty box 87. Its neighbours in the column are lithium, sodium, potassium, rubidium and caesium.
+The elements known in 1938, in the boxes of today. Three boxes were empty: 61, 85 and 87. Above box 87 stand lithium, sodium, potassium, rubidium and caesium.
 :::
 
 ::: experiment xp:dec-perey (Which column is it?)
@@ -65,7 +67,7 @@ The elements that nobody has seen as a piece: astatine, francium, and all from f
 A decay changes a nucleus a little. Two other events change it much more. @fig:dec-split-and-join has them side by side.
 
 ::: figure fig:dec-split-and-join {fig=s13-12-split-and-join width=1}
-Fission and fusion. The nuclei are drawn far too large, and only the counts in the small ones are true.
+Fission and fusion. Uranium-235 can break in many ways, and this is one of them. All balls are counted right, but the nuclei are drawn far too large.
 :::
 
 In *fission* a heavy nucleus breaks into two large parts, and some neutrons fly out. Power stations use the fission of uranium-235. In *fusion* two light nuclei become one. This makes the Sun shine. Both give much more energy than burning, and both obey the two sums. How they work is a story for physics.

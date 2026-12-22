@@ -41,4 +41,4 @@ So his first value was a good one, and it was not exact. Why do the points not l
 
 The chance in a decay can be seen too. Ten years later Rutherford and Hans Geiger counted single alpha particles, one flash for each. For one minute they wrote down the flashes in each eighth of a minute: 3, 7, 4, 4, 2, 3, 2, 0 [@rutherford1910]. The source was the same all the time.
 
-**Change one thing.** Leave out the last two readings and draw the curve again. Does the half-life get longer or shorter? The points far to the right have a strong pull, and they are the smallest ones.
+**Change one thing.** Read one half-life at the start of your curve and one at the end. Which is longer? From the first and the fourth reading we get 56 s, and from the last four 69 s. At the end the currents are small, and a small error counts for much.

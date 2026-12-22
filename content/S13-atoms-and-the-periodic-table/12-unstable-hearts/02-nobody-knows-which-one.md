@@ -10,6 +10,8 @@ Four runs with 16 atoms each. A ring with a dot is an atom that has decayed. A c
 
 After two hours 2, 2, 3 and 5 atoms are left. Not one of the four boxes has exactly four. So the last answer was right: exactly four atoms are left in less than one box of four. But the number is always somewhere near four. In 86 of 100 boxes it lies between 2 and 6.
 
+This picture is wrong about the atoms of a real sample. They do not sit in rows, and there are far more of them. It is right about the chance.
+
 Look at the places too. In each box other atoms have gone. Can somebody say in advance which one is next? No, and better instruments do not help. Two nuclei of francium-223 are alike in everything that can be measured. One of them decays now, and the other one tomorrow.
 
 ## An atom has no age {#sec:dec-no-age}
@@ -23,7 +25,7 @@ Two atoms of francium-223. One was made a minute ago, and the other one is two h
 The old atom is not tired, and nothing in it is worn out. A die is the same. After five throws without a six the next throw is still one in six. The die does not remember.
 
 ::: misconception mis:dec-atoms-age (An old atom is nearly used up)
-*"After one half-life, half of the nucleus has decayed. After two it is gone."* Many students say this about a single nucleus, in schools and at universities [@hull2026]. But a nucleus does not decay bit by bit. It is whole until the moment when it changes. The half-life says nothing about how far a nucleus has got. It says how large the chance is.
+*"After one half-life, half of the nucleus has decayed. After two it is gone."* Many students say this about a single nucleus, in schools and at universities [@hull2026]. But a nucleus does not decay bit by bit. It is whole until the moment when it changes. The half-life says nothing about how far a nucleus has got. It says how large the chance is. @sec:dec-no-age shows two atoms of different age.
 :::
 
 ## Many atoms make a clock {#sec:dec-many-atoms}
@@ -40,7 +42,9 @@ Twenty atoms make rough steps. They are a bad clock. Two thousand atoms already 
 The *half-life* is the time after which half of the atoms are left, in the mean of many cases. (Mean is another word for average.) Its sign is $T_{1/2}$. Each isotope has its own.
 :::
 
-::: law law:dec-half (Half and half again) {evidence=lab:dec-1900}
+@fig:dec-half-and-half-again shows what this does to a sample, step by step.
+
+::: law law:dec-half (Half and half again) {evidence=lab:dec-1900 lean="none: an empirical law"}
 After each half-life half of what was there is left. After $n$ half-lives the share $(1/2)^n$ is left. The number $n$ need not be a whole number.
 :::
 
@@ -49,19 +53,21 @@ What is left after 0, 1, 2, 3 and 4 half-lives. Each bar is half as high as the 
 :::
 
 ::: misconception mis:dec-two-half-lives (After two half-lives nothing is left)
-*"Half goes in the first half-life, and the other half goes in the second."* Look at the third bar of @fig:dec-half-and-half-again. In the second half-life only half of the *rest* goes, so a quarter stays. Then an eighth stays, and so on. After ten half-lives one part in a thousand is still there. A study with 157 students of 15 and 16 years found wrong ideas about the half-life too [@tekin2006].
+*"Half goes in the first half-life, and the other half goes in the second."* Look at the third bar of @fig:dec-half-and-half-again. In the second half-life only half of the *rest* goes, so a quarter stays. Then an eighth stays, and so on. After ten half-lives one part in a thousand is still there. A study with 157 students of 15 and 16 years found wrong ideas about the half-life too [@tekin2006]. @lab:dec-1900 has a real gas on which you can test this.
 :::
 
 ::: example ex:dec-how-much-is-left (How much francium is left?)
 You have francium-223 with $T_{1/2} = \qty{22.0}{min}$. What share is left after one hour? How many half-lives are that?
+<!-- chb:allow U003 n is a count of half-lives here -->
 $$ n = \frac{\qty{60}{min}}{\qty{22.0}{min}} = 2.73 $$
 This is not a whole number. After two half-lives 25 percent is left, and after three 12.5 percent. So the answer lies between them. The button for powers on a calculator gives it:
 $$ \left(\tfrac{1}{2}\right)^{2.73} = 0.151 $$
-About 15 percent is left. After three hours $n = 8.18$, and the share is 0.0034, about 3 atoms of 1000.
+About 15 percent is left. Three hours are 8.18 half-lives. Then the share is 0.0034, about 3 atoms of 1000.
 :::
 
 ::: example ex:dec-iodine (When is the iodine gone?)
 Doctors use iodine-131 against some illnesses of the thyroid, a gland in the neck. Its half-life is 8.03 days [@iaealivechart2026]. After 24 days three half-lives have passed, all but a little:
+<!-- chb:allow U003, N004 n is a count of half-lives here, for another case -->
 $$ n = \frac{\qty{24}{d}}{\qty{8.03}{d}} = 2.99, \qquad \left(\tfrac{1}{2}\right)^{2.99} = 0.126 $$
 About 13 percent is left. After 80 days $n$ is close to 10. Then one part in a thousand is left. "Gone" is never the right word, but there comes a time when it is little enough.
 :::
@@ -76,7 +82,7 @@ Two ways to read the same half-life. Start wherever you like, and go down to hal
 
 Choose a point on the curve and read its height. Go down to half of this height. The time between the two points is the half-life. Now start at another point. The time is the same again. This is the sign of a decay, and a curve that does not do this is something else.
 
-Half-lives are very different from each other. @fig:dec-half-lives-on-a-line needs a scale where each step makes the time a hundred times longer.
+Half-lives differ enormously from each other. @fig:dec-half-lives-on-a-line needs a scale where each step makes the time a hundred times longer.
 
 ::: figure fig:dec-half-lives-on-a-line {fig=s13-12-half-lives-on-a-line width=1}
 The half-lives of twelve isotopes. From one mark to the next the time is a hundred times longer. Values: [@iaealivechart2026].

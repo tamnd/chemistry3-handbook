@@ -327,12 +327,12 @@
     vi: phân rã phóng xạ
   forms:
     en: [radioactive decays]
-  home: S13/12-unstable-hearts
+  home: S13/12-unstable-hearts/01-nuclei-that-change
   prerequisites: [atomic-nucleus]
 - id: contamination-and-irradiation
   term:
     en: contamination and irradiation
   forms:
     en: [contamination, irradiation]
-  home: S13/12-unstable-hearts
+  home: S13/12-unstable-hearts/04-near-and-inside
   prerequisites: [radioactive-decay]

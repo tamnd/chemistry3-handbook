@@ -10,7 +10,7 @@ Paris, at the end of 1938. Marguerite Perey is 29 years old. She is an assistant
 
 Actinium always gets dirty, all by itself. Other radioactive substances appear in it. So she cleans it. One by one she takes out everything that does not belong there. Then she measures at once.
 
-The clean sample does not keep still. On the left of @fig:dec-it-comes-back you see its radiation grow. After two hours it stays level for a while. Is this a rest of dirt? She tries to wash it out, and she fails. She dissolves the sample and separates it once more. The radiation begins to grow again, along the same curve.
+The clean sample does not keep still. On the left of @fig:dec-it-comes-back you see its radiation grow. After two hours it stays level for a while. Is this a rest of dirt? She washes the sample again, and it does not help. She dissolves the sample and separates it once more. The radiation begins to grow again, along the same curve.
 
 Now she measures the liquid that is left over. It gives off radiation too, but there it falls. After 21 minutes half of it is gone, and after 42 minutes three quarters [@perey1939].
 
