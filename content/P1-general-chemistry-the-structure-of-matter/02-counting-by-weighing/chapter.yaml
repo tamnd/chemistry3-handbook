@@ -1,7 +1,7 @@
 title: Counting by Weighing
 budget: 32
-concepts: [amount-of-substance, mole, avogadro-constant]
-figures: [p1-02-opening, p1-02-coins-on-a-line, p1-02-coin-spread, p1-02-two-kinds-of-coins, p1-02-same-number-of-atoms, p1-02-gram-bridge, p1-02-how-long-to-count, p1-02-one-mole-of-six-things, p1-02-atom-molecule-mole, p1-02-three-views-mole]
+concepts: [amount-of-substance, mole, avogadro-constant, molar-mass, empirical-formula]
+figures: [p1-02-opening, p1-02-coins-on-a-line, p1-02-coin-spread, p1-02-two-kinds-of-coins, p1-02-same-number-of-atoms, p1-02-gram-bridge, p1-02-how-long-to-count, p1-02-one-mole-of-six-things, p1-02-atom-molecule-mole, p1-02-three-views-mole, p1-02-glucose, p1-02-molar-mass-from-formula, p1-02-mole-map, p1-02-mass-share-and-atom-share, p1-02-burn-and-weigh, p1-02-vitamin-c-analysis, p1-02-same-empirical-formula]
 sims: []
 data: []
-sources: [shkedy2006, un2024, pubchem2026, cgpm1971, cgpm2018, codata2022]
+sources: [shkedy2006, un2024, pubchem2026, cgpm1971, cgpm2018, codata2022, szentgyorgyi1928, pregl1923, nobel1937, kuveke2022]

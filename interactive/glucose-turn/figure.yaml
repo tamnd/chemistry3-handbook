@@ -1,0 +1,59 @@
+# P1, chapter 2. A molecule of glucose that turns, to count its atoms and to weigh each element in one mole. The places of
+# the atoms are those of structures/beta-d-glucose.yaml, a calculated shape. The masses are those of elements.yaml. The
+# still picture is figs/P1/p1-02-glucose.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 0 all, 1 C, 2 H, 3 O", vi: "Hiện: 0 tất cả, 1 C, 2 H, 3 O"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: n
+    label: {en: "Atoms shown", vi: "Số nguyên tử đang hiện"}
+    unit: ""
+    digits: 0
+  - key: g
+    label: {en: "Their mass in one mole of glucose", vi: "Khối lượng của chúng trong một mol glucose"}
+    unit: "g"
+    digits: 3
+  - key: share
+    label: {en: "Share of the mass", vi: "Phần khối lượng"}
+    unit: "%"
+    digits: 1
+say:
+  all:
+    en: "One molecule of glucose. Turn it and count its atoms. Then pick one element to check your count."
+    vi: "Một phân tử glucose. Hãy xoay và đếm các nguyên tử. Sau đó chọn một nguyên tố để kiểm tra."
+  c:
+    en: "The carbon atoms. Five of them are in the ring, and one stands outside."
+    vi: "Các nguyên tử carbon. Năm nguyên tử nằm trong vòng, một nguyên tử nằm ngoài vòng."
+  h:
+    en: "The hydrogen atoms. They are half of all atoms, and they have the smallest share of the mass."
+    vi: "Các nguyên tử hydrogen. Chúng chiếm một nửa số nguyên tử, nhưng có phần khối lượng nhỏ nhất."
+  o:
+    en: "The oxygen atoms. One of them closes the ring. Together they have more than half of the mass."
+    vi: "Các nguyên tử oxygen. Một nguyên tử khép kín vòng. Tất cả chiếm hơn một nửa khối lượng."
+# By hand: 6 x 12.011 = 72.066, 12 x 1.008 = 12.096, 6 x 15.999 = 95.994, and the sum is 180.156 g.
+checks:
+  - in: {pick: 0}
+    out: {n: 24, g: 180.156, share: 100, say: all}
+  - in: {pick: 1}
+    out: {n: 6, g: 72.066, share: 40.00199826816759, say: c}
+  - in: {pick: 2}
+    out: {n: 12, g: 12.096, share: 6.714181043096, say: h}
+  - in: {pick: 3}
+    out: {n: 6, g: 95.994, share: 53.2838206887364, say: o}
