@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.74pt" height="119.07pt" viewBox="0 0 334.74 119.07">
 <!-- figure f3-11-known-bottle-test from figs/F3/f3-11-known-bottle-test.py, function known_bottle_test; fig:man-known-bottle-test -->
-<metadata id="m3-figure">{"name": "f3-11-known-bottle-test", "source": "figs/F3/f3-11-known-bottle-test.py", "function": "known_bottle_test", "labels": ["fig:man-known-bottle-test"], "sha256": "b84369149ef3e83681b944f83ae7f71c8b21226a05c5a5b470fef46ed4ad979c", "kind": "graph", "alt": "An axis from 115 to 150 with a band around 130.9. L118 stands at 141.0 with a bar that is hardly longer than the dot, far from the band. L123 stands at 131.3 inside the band with a long bar from 125 to 137.5."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-known-bottle-test", "source": "figs/F3/f3-11-known-bottle-test.py", "function": "known_bottle_test", "labels": ["fig:man-known-bottle-test"], "sha256": "14ead2f8da3a48ec175827be87b326edb5ee74aacfb43d99eeafb3f59893be37", "kind": "graph", "alt": "An axis from 115 to 150 with a band around 130.9. L118 stands at 141.0 with a bar that is hardly longer than the dot, far from the band. L123 stands at 131.3 inside the band with a long bar from 125 to 137.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

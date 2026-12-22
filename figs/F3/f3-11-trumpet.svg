@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.5pt" height="189.52pt" viewBox="0 0 351.5 189.52">
 <!-- figure f3-11-trumpet from figs/F3/f3-11-trumpet.py, function trumpet; fig:man-trumpet -->
-<metadata id="m3-figure">{"name": "f3-11-trumpet", "source": "figs/F3/f3-11-trumpet.py", "function": "trumpet", "labels": ["fig:man-trumpet"], "sha256": "b3048ee804165705cc36b8d5007ffd9025e36c12ae02bbdcca0645a44792c819", "kind": "graph", "alt": "A shape like a trumpet that lies on its side. On the left, for a pure substance, it is 2 percent wide above and below the middle. It opens to the right, to 45 percent at one microgram in a kilogram. Iodine at 11 percent and cadmium at 8 percent are marked, iodine a little outside of the curve and cadmium far inside."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-trumpet", "source": "figs/F3/f3-11-trumpet.py", "function": "trumpet", "labels": ["fig:man-trumpet"], "sha256": "aa2b375d57e29f0b56f591f5a052650fa27989345fbfa78e9b577fe357c1487d", "kind": "graph", "alt": "A shape like a trumpet that lies on its side. On the left, for a pure substance, it is 2 percent wide above and below the middle. It opens to the right, to 45 percent at one microgram in a kilogram. Iodine at 11 percent and cadmium at 8 percent are marked, iodine a little outside of the curve and cadmium far inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

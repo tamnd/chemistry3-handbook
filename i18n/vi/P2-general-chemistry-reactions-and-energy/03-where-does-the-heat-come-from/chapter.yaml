@@ -1,0 +1,11 @@
+title: Nhiệt đến từ đâu?
+budget: 66
+concepts: [enthalpy, calorimetry, hess-law, enthalpy-of-formation]
+figures: [p2-03-opening, p2-03-three-views-cooling, p2-03-system-borders, p2-03-heat-into-out, p2-03-heat-is-not-temperature, p2-03-heating-curve, p2-03-piston-work, p2-03-enthalpy-ladder-water, p2-03-state-not-route, p2-03-cup-setup, p2-03-cup-curve, p2-03-cup-balance, p2-03-drawn-back-line, p2-03-calorimeter-bomb, p2-03-hess-triangle, p2-03-hess-1840, p2-03-hess-n2o5, p2-03-hess-loop, p2-03-formation-route, p2-03-methane-ladder, p2-03-formation-table-bars, p2-03-fuels-per-gram, p2-03-make-and-break-particles, p2-03-atoms-route-methane, p2-03-methane-3d, p2-03-heat-per-oxygen, p2-03-dry-and-wet, p2-03-atp-note, p2-03-misconception-bond-votes, p2-03-two-cups, p2-03-summary-three-views, p2-03-problem-three-ladders, p2-03-problem-hand-warmer, p2-03-problem-cold-cup, p2-03-problem-copper-cups, p2-03-problem-carbon-monoxide, p2-03-problem-strong-pack, p2-03-problem-slow-cup, p2-03-lab-table, p2-03-lab-two-reactions, p2-03-rossini-flame, p2-03-rossini-runs, p2-03-rossini-against-table]
+sims: [coffee-cup]
+data: [rossini-1931]
+sources: [wagman1968, feistel2006, iapws2009, dunshee1984, jessup1942, hess1840, nistoctane2026, xu2022, schmidtrohr2020, gajewski1986, cccbdb2022, nistoxygen2026, barker2000, galley2004, nbs1947, rossini1931, rossini1931b, rossini1939, cox1989, goldberg2002, poisoncontrol2026, kasilo1991, atkins2016, flowers2019]
+source: content/P2-general-chemistry-reactions-and-energy/03-where-does-the-heat-come-from/chapter.yaml
+source_hash: 2d265883
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -23,7 +23,7 @@ For five readings the middle of the crowd is at 1.4, for 24 at 2.2, and for 100 
 Frank Grubbs, a statistician, worked out such a limit in 1950 [@nistgrubbs]. The idea is this. Suppose that all readings come from one bell. Find the distance that the farthest reading passes in only 5 of 100 such sets. That distance is the limit for this $N$. If your $G$ is larger, then either you have met one of the rare sets, or the far value does not belong to the bell.
 
 | $N$ | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 15 | 20 | 24 | 30 | 50 | 100 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | limit, 5 percent | 1.154 | 1.481 | 1.715 | 1.887 | 2.020 | 2.127 | 2.290 | 2.548 | 2.708 | 2.802 | 2.908 | 3.128 | 3.384 |
 | limit, 1 percent | 1.155 | 1.496 | 1.764 | 1.973 | 2.139 | 2.274 | 2.482 | 2.806 | 3.001 | 3.112 | 3.236 | 3.482 | 3.754 |
 

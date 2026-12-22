@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.4pt" height="122.03pt" viewBox="0 0 375.4 122.03">
 <!-- figure f3-11-why-less-is-harder from figs/F3/f3-11-why-less-is-harder.py, function why_less_is_harder; fig:man-why-less-is-harder -->
-<metadata id="m3-figure">{"name": "f3-11-why-less-is-harder", "source": "figs/F3/f3-11-why-less-is-harder.py", "function": "why_less_is_harder", "labels": ["fig:man-why-less-is-harder"], "sha256": "77cc3972084d760293e5bba3a15183d3ccaee0a65bf1f949ec0d0f966cb9615d", "kind": "drawing", "alt": "Three squares. In the first lies one dark straw. In the second it lies among many pale straws and you can find it with some care. In the third the pale straws cover everything, and no dark one is in sight."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-why-less-is-harder", "source": "figs/F3/f3-11-why-less-is-harder.py", "function": "why_less_is_harder", "labels": ["fig:man-why-less-is-harder"], "sha256": "8bd411e80d4a5597e96500cb90a9f3a1c2ed0b82a2e8fe8a1749fff7ffdee8cf", "kind": "drawing", "alt": "Three squares. In the first lies one dark straw. In the second it lies among many pale straws and you can find it with some care. In the third the pale straws cover everything, and no dark one is in sight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

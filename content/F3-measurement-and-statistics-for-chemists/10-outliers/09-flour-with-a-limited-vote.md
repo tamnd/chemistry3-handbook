@@ -51,9 +51,13 @@ Do your own work first.
 | --- | --- | --- | --- | --- | --- |
 | Limited vote | 3.25 | 3.21 | 3.21 | 3.26 | 4.28 |
 
-From 1 to 3 widths the result moves by 0.05. This is small against the uncertainty, as you will see now. So here the choice does little harm. It is good to know this and to write it down.
+From 1 to 3 widths the result moves by 0.05. This is small against the uncertainty, as you will see now. So here the choice does little harm. It is good to know this and to write it down. @fig:odd-lab-choice has the whole range. With a tiny limit you come close to the median, and with a limit that reaches the 28.95 you are back at the mean.
 
-- **Draw again.** Your numbers will differ a little from ours, because the lists come from chance. We drew 4000 lists. The means scatter by 1.05, and the formula for the mean promised 1.08. The limited votes scatter by 0.14 (@fig:odd-lab-again). This is the uncertainty that we were looking for, and NIST has 0.14 too, in another way.
+::: figure fig:odd-lab-choice {fig=f3-10-lab-choice width=1}
+The limited vote of the flour for each limit. In the tinted range, from 1 to 3 widths, it hardly depends on the choice. Computed from [@possolo2015, example E22].
+:::
+
+- **Draw again.** Your numbers will differ a little from ours, because the lists come from chance. We drew 4000 lists. The means scatter by 1.05, and the formula for the mean promised 1.08. Most of the gap has a plain reason: the drawing divides by 24 and the formula by 23, and this turns 1.08 into 1.06. The limited votes scatter by 0.14 (@fig:odd-lab-again). This is the uncertainty that we were looking for, and NIST has 0.14 too, in another way.
 
 ::: figure fig:odd-lab-again {fig=f3-10-lab-again width=1}
 Results of 4000 lists that a computer drew from the 24. Above: the limited votes make one heap. Below: the means of the same lists make several, one for each number of times that the 28.95 was drawn. The heights of the two rows have different scales. Data: [@possolo2015, example E22].
@@ -72,4 +76,4 @@ This way to find an uncertainty has a name, the bootstrap. It works for every ru
 
 - Write 289.5 in place of 28.95. Which of the results of step 1 and step 4 change, and which do not? Say it before you compute.
 - Write 2.895 in its place, as in the third way at the start of this chapter. How far does the limited vote move now?
-- Take the twenty coins of @lab:odd-coins. What does the limited vote give there, and is it the mass of any coin? No rule for one middle can help when there are two heaps.
+- Take the twenty coins of @lab:odd-coins. What does the limited vote give there? Which heap does it describe, and what does it tell about the other one? No rule for one middle can help when there are two heaps.

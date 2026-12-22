@@ -23,7 +23,7 @@ Five names, five givers, and the one question that each name answers.
 | :------------------------- | :--------------- |
 | elements with a name | 118, and four of the names are from 2016 |
 | names of elements from places, people, the sky and properties | 28, 16, 16 and 31 |
-| the double dose of the example | 3,000 + 2,600 = 5,600 mg, over the 4,000 mg of the warning |
+| the double dose of the example | 3000 + 2600 = 5600 mg, over the 4000 mg of the warning |
 | people who showed too much with two such products | nearly half of 500 |
 | words for sodium with *natr-* and with *sod-* | 81 and 101 of 203 rows |
 | borders in Europe with one family of words for lead on both sides | 27 of 61, and by luck about 9 |

@@ -98,7 +98,7 @@ $$ c_\mathrm{juice} = \frac{0.0586\,V + 0.034 + 3h}{z(h)} \ \text{mol/L}. $$ {#e
 
 The three terms above the line are the plus charges, counted for 10 mL. The first two are the sodium of your soda and the other ions of the juice. For glasses 3 to 6 the third one is too small to matter. In our simulated row glasses 3, 4 and 5 give 0.22, 0.31 and 0.25 mol/L, with a mean of 0.26. The program had put in 0.25.
 
-Do this with your readings. Do not use glass 1: there $z$ changes so fast with the pH that one step of the paper changes the answer twenty times.
+Do this with your readings. Do not use glass 1: there $z$ changes so fast with the pH that a reading of 2 gives 0.64 mol/L and a reading of 3 gives 0.067, ten times less.
 
 ## What bends the result
 

@@ -153,8 +153,8 @@ For a room of 40 m³ about 1 in $10^{3\times10^{26}}$. The small box has an edge
 ::: solution exr:why-boiling-water
 1. $T = 44{,}010/118.91 = \qty{370.1}{K}$. The measured value is 372.76 K, so the estimate is 2.7 K too low.
 2. The vapour takes in less heat on the way up than the liquid, $\Delta C_p = 33.58 - 75.29 = \qty{-41.71}{J/(mol K)}$. So the gap between them closes:
-$$ \Delta H = 44.01 - 0.04171 \times 75.00 = \qty{40.88}{kJ/mol}, $$
-$$ \Delta S = 118.91 - 41.71 \times \ln\frac{373.15}{298.15} = \qty{109.55}{J/(mol K)}. $$
+$$ \Delta H = \qty{44.01}{} - \qty{0.04171}{} \times \qty{75.00}{} = \qty{40.88}{kJ/mol}, $$
+$$ \Delta S = \qty{118.91}{} - \qty{41.71}{} \times \ln\frac{\qty{373.15}{}}{\qty{298.15}{}} = \qty{109.55}{J/(mol K)}. $$
 3. $T = 40{,}880/109.55 = \qty{373.2}{K}$. Both values fall by about 7 or 8 percent, and so their ratio hardly moves. The change of the heat capacities was left out. A gap of 0.4 K stays, because vapour at 1 bar is not exactly an ideal gas, and because its heat capacity changes too.
 :::
 
@@ -204,7 +204,7 @@ The ledger of the hand warmer, in kJ/mol for four moles of iron. The heat goes f
 
 ::: solution exr:why-two-waters
 1. The two have the same mass, so the end lies in the middle, at 50 °C or 323.15 K. With @eq:why-warming and 4180 J/K for each kilogram:
-$$ 4180 \times \ln\frac{323.15}{353.15} = \qty{-371}{J/K}, \qquad 4180 \times \ln\frac{323.15}{293.15} = \qty{407}{J/K}. $$
+$$ 4180 \times \ln\frac{\qty{323.15}{}}{\qty{353.15}{}} = \qty{-371}{J/K}, \qquad 4180 \times \ln\frac{\qty{323.15}{}}{\qty{293.15}{}} = \qty{407}{J/K}. $$
 2. The sum is +36 J/K. To go back it would have to fall by the same amount, and nothing in the surroundings pays for it.
 3. The molecules of the two kilograms are alike, so their places do not matter here. The packets of energy were crowded in one of them, and now both share them, as in @fig:why-quanta.
 :::

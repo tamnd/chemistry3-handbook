@@ -70,7 +70,7 @@ The heat must be so small that $T$ stays nearly the same, or the body must be so
 The coffee of @sec:why-energy-forbids-nothing has \qty{60}{°C}, and the room has \qty{20}{°C}. The coffee gives \qty{836}{J} to the room and cools by one kelvin, so its temperature on the way is \qty{332.65}{K} on average. The room gains and the coffee loses:
 $$ \frac{\qty{836}{J}}{\qty{293.15}{K}} - \frac{\qty{836}{J}}{\qty{332.65}{K}} = \qty{2.852}{J/K} - \qty{2.513}{J/K} = \qty{0.339}{J/K}. $$
 The false film has to lose this entropy again. With @eq:why-boltzmann the number of ways falls by the factor
-$$ e^{(\qty{0.339}{J/K})/k_\mathrm{B}} = e^{2.5\times10^{22}}, $$
+$$ e^{(\qty{0.339}{J/K})/k_\mathrm{B}} = e^{\qty{2.5e22}{}}, $$
 which is a number with $10^{22}$ digits. For 100 heads you wait for one case in a number with 31 digits.
 :::
 

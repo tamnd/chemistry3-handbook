@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.43pt" height="115.28pt" viewBox="0 0 368.43 115.28">
 <!-- figure f3-11-limit-of-two-results from figs/F3/f3-11-limit-of-two-results.py, function limit_of_two_results; fig:man-limit-of-two-results -->
-<metadata id="m3-figure">{"name": "f3-11-limit-of-two-results", "source": "figs/F3/f3-11-limit-of-two-results.py", "function": "limit_of_two_results", "labels": ["fig:man-limit-of-two-results"], "sha256": "3ef48b23d90daa4a755c0a8c92e812a6a2f7eb018e6f1e951fdc60b9601d4fdb", "kind": "graph", "alt": "An axis from 110 to 180 milligrams per kilogram with two dots, at 123 and 141, and the distance 18 between them. Below, two bars begin at 123. The bar for the same laboratory is 19 long and the bar for two laboratories is 41 long."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-limit-of-two-results", "source": "figs/F3/f3-11-limit-of-two-results.py", "function": "limit_of_two_results", "labels": ["fig:man-limit-of-two-results"], "sha256": "179e9f8bac5cdb77f55ca82d7b3fd835a61d20f1c3720ade2d6c1fd8b0c88953", "kind": "graph", "alt": "An axis from 110 to 180 milligrams per kilogram with two dots, at 123 and 141, and the distance 18 between them. Below, two bars begin at 123. The bar for the same laboratory is 19 long and the bar for two laboratories is 41 long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

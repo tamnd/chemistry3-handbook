@@ -1,0 +1,3 @@
+- Added: P2 Chapter 4 in Vietnamese, complete with its two labs, problems and solutions, and with its 43 figures.
+- Added: Vietnamese words for twelve terms of entropy and Gibbs energy in the glossary.
+- Changed: displayed equations of P2 Chapter 4 write their decimal numbers with the unit command, so that each language prints its own decimal sign.
