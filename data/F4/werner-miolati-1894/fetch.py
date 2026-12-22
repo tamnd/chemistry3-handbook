@@ -2,7 +2,7 @@
 """Tables of Werner and Miolati, 1894: get the images of the six pages and check the typed numbers.
 
 usage:
-  python3 -I fetch.py DIR       download the images of the six pages to DIR, then check the numbers
+  python3 -I fetch.py DIR       download the images of the six pages to DIR and compare their checksums, then check the numbers
   python3 -I fetch.py --check   check the numbers only, without the network
 """
 
@@ -31,6 +31,17 @@ def table(folder, name):
         return list(csv.DictReader(f))
 
 
+def sha256(path):
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()
+
+
+def sums():
+    """The names with "/" are files of this folder; the others are the page images."""
+    with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
+        return {name: want for want, name in (line.split() for line in f)}
+
+
 def check():
     for name in NAMES:
         first, again = table("extract", name), table("typed-again", name)
@@ -49,16 +60,18 @@ def check():
         other = mean.get((r["name_in_the_paper"], "1000"))
         if other and other != r["mu"]:
             fault(f"{r['name_in_the_paper']}: page {r['page']} and page 511 differ")
-    with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
-        for line in f:
-            want, name = line.split()
-            with open(os.path.join(HERE, name), "rb") as g:
-                if hashlib.sha256(g.read()).hexdigest() != want:
-                    fault(f"{name}: the checksum differs")
+    names = {r["name_in_the_paper"] for r in table("extract", "groups")}
+    for r in table("extract", "formulas"):
+        if r["name_in_the_paper"] not in names:
+            fault(f"{r['name_in_the_paper']} has a formula and no row in groups")
+    for name, want in sums().items():
+        if "/" in name and sha256(os.path.join(HERE, name)) != want:
+            fault(f"{name}: the checksum differs")
 
 
 def fetch(out):
     os.makedirs(out, exist_ok=True)
+    want = sums()
     pages = sorted({int(r["page"]) for name in NAMES for r in table("extract", name)})
     for page in pages:
         path = os.path.join(out, f"p{page}.jpg")
@@ -67,6 +80,8 @@ def fetch(out):
             with urllib.request.urlopen(request, timeout=120) as got, open(path, "wb") as f:
                 f.write(got.read())
             time.sleep(3)
+        if sha256(path) != want[f"p{page}.jpg"]:
+            fault(f"p{page}.jpg is not the image of 2026-12-23; compare the numbers by eye")
     print(f"{len(pages)} page images in {out}")
 
 
