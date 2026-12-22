@@ -55,7 +55,7 @@ You should know who made what you read. One author plans and leads this book. AI
 - A program draws each figure from the same formula or the same data that the text uses.
 - The numbers of the examples were calculated a second time, by a program that does not read our result.
 - The measured data come from papers and tables with their names. The files are in the repository of the book.
-- The safety boxes were read once more by a reader who does only that.
+- Another AI agent, which does only this, read the sentences on safety and on first aid once more. No person with training in safety has read them yet.
 
 Some things are not done yet, and you should know them too. No person has read this volume from its first page to its last. No person has tried its labs yet: each home lab says so on its first line, and each reading that we print for it has the word "simulated". The times that we give for the labs are guesses. If you do one of them, you may be the first. Your readings are worth more than ours, so send them.
 
