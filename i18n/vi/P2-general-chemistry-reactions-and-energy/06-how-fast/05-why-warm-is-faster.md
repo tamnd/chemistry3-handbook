@@ -1,7 +1,7 @@
 ---
 title: Vì sao ấm hơn thì nhanh hơn
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/05-why-warm-is-faster.md
-source_hash: 4b64e5b9
+source_hash: d2547b69
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,10 @@ $$ \int_{E_\mathrm{a}}^{\infty} \frac{1}{RT}\,e^{-E/RT}\,\mathrm{d}E = \left[-e^
 Ở cận trên, hàm mũ bằng không. Vậy phần các lần gặp có năng lượng từ $E_\mathrm{a}$ trở lên là
 $$ f = e^{-E_\mathrm{a}/RT}. $$ {#eq:fas-fraction-above}
 Với $E_\mathrm{a} = 0$ thì nó bằng 1: mọi lần gặp đều có tác dụng.
+:::
+
+::: lean der:fas-fraction-above
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra tích phân, với mọi nhiệt độ trên 0 K và mọi $E_\mathrm{a}$. Phần của mỗi năng lượng, $\frac{1}{RT}\,e^{-E/RT}$, được đưa vào nguyên như đã có. Việc các phân tử khí chia nhau năng lượng theo cách này thuộc về vật lí, và Lean không kiểm tra nó.
 :::
 
 ::: example ex:fas-nine-in-five-billion (Chín lần gặp trong năm tỉ)

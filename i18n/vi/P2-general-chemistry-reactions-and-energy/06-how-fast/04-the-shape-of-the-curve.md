@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của đường cong
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/04-the-shape-of-the-curve.md
-source_hash: 1d56d898
+source_hash: 23b98308
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,10 @@ Ta không đoán một nghiệm rồi thử lại. Ta đã bắt đầu từ m�
 :::
 
 Nhiều sách tìm ra cùng đường cong này theo cách khác. Họ viết $\mathrm{d}c/c = -k\,\mathrm{d}t$ rồi lấy tích phân hai vế, và được $\ln c - \ln c_0 = -kt$. Cách này nhanh, và nó cần $c$ luôn lớn hơn không.
+
+::: lean der:fas-first-order
+**Máy tính đã kiểm tra điều này.** Nếu lúc nào $c$ cũng thay đổi với tốc độ $-k\,c$, và $c = c_0$ lúc đầu, thì $c = c_0\,e^{-kt}$. Lean đã kiểm tra rằng đường cong này tuân theo phương trình ấy, và không đường cong nào khác làm được. Nó cũng đã kiểm tra @der:fas-half-life, với $k$ lớn hơn không, và đường cong của @der:fas-second-order. Lean không kiểm tra rằng phản ứng của bạn có bậc một. Chỉ số liệu của bạn mới nói được điều đó.
+:::
 
 Vậy những khoảng thời gian gần bằng nhau lúc nãy không phải là ngẫu nhiên.
 
