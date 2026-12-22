@@ -113,7 +113,7 @@ $$ F = \qty{99.0e3}{Pa} \times \qty{0.002376}{m^2} = \qty{235}{N}. $$
 That is the weight of 24 kg. The liquid presses with $\rho g h = \qty{1000}{kg/m^3} \times \const[3]{g} \times \qty{0.03}{m} = \qty{294}{Pa}$, which on this plate is 0.7 N. The air is more than 300 times as strong.
 :::
 
-Real pumps reach less, since air leaks in through the cake. But the size of the number explains two rules. First, the same push acts on the *outside* of the flask, on each square centimetre with the weight of one kilogram. A thin beaker or an ordinary conical flask can break inward. So this flask has thick walls, a chemist looks for scratches and stars in the glass before use, and wears goggles as long as the pump runs.
+Real pumps reach less, since air leaks in through the cake. But the size of the number explains two rules. First, the same push acts on the *outside* of the flask, on each square centimetre with the weight of one kilogram. A thin beaker or an ordinary conical flask can break inward. So this flask has thick walls, a chemist looks for scratches and stars in the glass before use, and keeps the goggles on until the air is back in the flask, and after that like everybody in the room.
 
 The second rule is about the end. Suppose that somebody turns off the tap first. The pump now stands full of water at the pressure of the air, the flask is still almost empty, and the air pushes the water through the hose, straight to the filtrate. So the vacuum is broken first: the hose comes off, air hisses in, and only then is the tap closed. @fig:cry-break-the-vacuum has both orders. The trap is there for the day when somebody forgets.
 

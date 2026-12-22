@@ -1,0 +1,56 @@
+# F2, chapter 7. 1.915 g of benzoic acid hold 3 g of mother liquor. Each wash mixes with it and takes as much acid as its curve allows
+# (data/F2/solubility-curves/extract/benzoic-acid.csv). The still picture is figs/F2/f2-07-wash-or-lose.py.
+inputs:
+  - key: times
+    label: {en: "Number of washes", vi: "Số lần rửa"}
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+  - key: wash
+    label: {en: "Water for one wash, in g", vi: "Nước cho một lần rửa, tính bằng g"}
+    min: 5
+    max: 30
+    step: 5
+    start: 10
+  - key: warm
+    label: {en: "Temperature of the water, in °C", vi: "Nhiệt độ của nước, tính bằng °C"}
+    min: 0
+    max: 60
+    step: 10
+    start: 0
+readout:
+  - key: dirt
+    label: {en: "Dirt that is left", vi: "Chất bẩn còn lại"}
+    unit: "%"
+    digits: 2
+  - key: kept
+    label: {en: "Product that is left", vi: "Sản phẩm còn lại"}
+    unit: "%"
+    digits: 1
+  - key: lost
+    label: {en: "Product in the washing water", vi: "Sản phẩm trong nước rửa"}
+    unit: "g"
+    digits: 3
+say:
+  wet:
+    en: "No wash yet. All the dirt of the mother liquor is still between the crystals."
+    vi: "Chưa rửa lần nào. Toàn bộ chất bẩn của nước cái vẫn nằm giữa các tinh thể."
+  more:
+    en: "There is still dirt that one more small, cold wash can take."
+    vi: "Vẫn còn chất bẩn mà thêm một lần rửa nhỏ và lạnh có thể lấy đi."
+  good:
+    en: "Nearly all the dirt is gone, and the loss is small. Stop here."
+    vi: "Gần như hết chất bẩn, và phần mất đi còn nhỏ. Hãy dừng ở đây."
+  dear:
+    en: "The dirt is gone, but the product goes with it. Use less water, or colder water."
+    vi: "Chất bẩn đã hết, nhưng sản phẩm cũng mất theo. Hãy dùng ít nước hơn, hoặc nước lạnh hơn."
+checks:
+  - in: {times: 2, wash: 10, warm: 0}
+    out: {dirt: 5.325443786982249, kept: 98.22454308093995, lost: 0.034, say: more}
+  - in: {times: 3, wash: 10, warm: 20}
+    out: {dirt: 1.228948566226673, kept: 95.45691906005223, lost: 0.087, say: good}
+  - in: {times: 6, wash: 30, warm: 60}
+    out: {dirt: 0.00005644739300537775, kept: 0, lost: 1.915, say: dear}
+  - in: {times: 0, wash: 10, warm: 0}
+    out: {dirt: 100, kept: 100, lost: 0, say: wet}
