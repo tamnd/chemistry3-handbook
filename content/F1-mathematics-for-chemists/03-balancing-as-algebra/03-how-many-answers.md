@@ -95,5 +95,5 @@ The short rule "substances minus elements" is often right, and in the lime kiln 
 :::
 
 ::: check chk:bal-coal
-Charcoal burns with too little air. The gases are oxygen, carbon monoxide and carbon dioxide, and the fourth substance is carbon. How many numbers are free? Write down a set of independent reactions. (Carbon monoxide has no smell, and it kills. So nobody burns charcoal in a house or in a tent.)
+Charcoal burns with too little air. The gases are oxygen, carbon monoxide and carbon dioxide, and the fourth substance is carbon. How many numbers are free? Write down a set of independent reactions. (Carbon monoxide has no smell, and it kills. So charcoal must never burn in a house or in a tent.)
 :::

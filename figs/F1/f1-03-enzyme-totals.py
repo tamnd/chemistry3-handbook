@@ -34,7 +34,7 @@ def enzyme_totals(c):
     f = pl.Frame(c, (0, 9), (0, 3.4), box=(0, 0, 14.5, 7.6))
     f.axes("time", "concentration", "", "", xticks=(0, 3, 6, 9), yticks=range(0, 4), over=0.25)
     for j, col in ((0, BLUE), (1, RED), (2, VIOLET), (3, GREEN)):
-        c.path([f(H * i, Y[i][j]) for i in range(0, 901, 10)], color=col, width=1.8)
+        c.path([f(H * i, Y[i][j]) for i in range(0, 901, 3)], color=col, width=1.8)
     for v in (3, 1):
         c.segment(f(0, v), f(9, v), color="ink", width=1.2, dash="dashed")
     c.text(f(9, 3), "S + ES + P", pos="right", gap=6)

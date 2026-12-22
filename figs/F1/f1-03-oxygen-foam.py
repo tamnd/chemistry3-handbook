@@ -13,8 +13,8 @@ COLOURS = "real"   # dark mode of the site keeps them
             "paler, and gas bubbles rise. The third holds a liquid as clear as water, and a few last bubbles.")
 def oxygen_foam(c):
     rng = random.Random(4)
-    for k, (colour, words, n) in enumerate((("#9A4590", "permanganate and acid", 0), ("#D2A9CC", "peroxide drops in", 34),
-                                            ("#E8F2F9", "no colour is left", 7))):
+    for k, (colour, words, n) in enumerate((("#9A4590", "(a) permanganate and acid", 0), ("#D2A9CC", "(b) peroxide drops in", 34),
+                                            ("#E8F2F9", "(c) no colour is left", 7))):
         x = 16.0 * k
         p = ch.glass.conical_flask(c, (x, 0), 250, 110, colour)
         for _ in range(n):

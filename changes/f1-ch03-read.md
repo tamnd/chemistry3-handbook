@@ -1,0 +1,1 @@
+- Fixed: F1 Chapter 3, letters (a) to (c) in the picture of the permanganate, a cut atom, a curve with corners, and the sentence about charcoal in a house.
