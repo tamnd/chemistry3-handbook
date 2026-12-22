@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.99pt" height="71.1pt" viewBox="0 0 376.99 71.1">
-<!-- figure p1-04-problem-six-drops from figs/P1/p1-04-problem-six-drops.py, function six_drops; no label -->
-<metadata id="m3-figure">{"name": "p1-04-problem-six-drops", "source": "figs/P1/p1-04-problem-six-drops.py", "function": "six_drops", "labels": [], "sha256": "0a49938a878338d0fe4c531b3d2d3cad911344ac6f5d2b85c97abd60d775b60d", "kind": "graph", "alt": "Six dots on a line from 0 to 22, at 4.85, 7.98, 11.29, 12.76, 17.55 and 20.95."}</metadata>
+<!-- figure p1-04-problem-six-drops from figs/P1/p1-04-problem-six-drops.py, function six_drops; fig:nuc-problem-six-drops -->
+<metadata id="m3-figure">{"name": "p1-04-problem-six-drops", "source": "figs/P1/p1-04-problem-six-drops.py", "function": "six_drops", "labels": ["fig:nuc-problem-six-drops"], "sha256": "0a49938a878338d0fe4c531b3d2d3cad911344ac6f5d2b85c97abd60d775b60d", "kind": "graph", "alt": "Six dots on a line from 0 to 22, at 4.85, 7.98, 11.29, 12.76, 17.55 and 20.95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

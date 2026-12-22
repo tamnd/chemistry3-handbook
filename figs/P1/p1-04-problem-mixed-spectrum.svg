@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="142.87pt" viewBox="0 0 376.53 142.87">
-<!-- figure p1-04-problem-mixed-spectrum from figs/P1/p1-04-problem-mixed-spectrum.py, function mixed_spectrum; no label -->
-<metadata id="m3-figure">{"name": "p1-04-problem-mixed-spectrum", "source": "figs/P1/p1-04-problem-mixed-spectrum.py", "function": "mixed_spectrum", "labels": [], "sha256": "4eac6afaf9d295f5ec8e5df548a98a04f88e29d8e0ebc403078bbeffa3ab83f9", "kind": "spectrum", "alt": "A mass spectrum with two groups of three lines. At 114, 116 and 118 the heights are 23.0, 29.8 and 7.2 percent. At 158, 160 and 162 they are 10.3, 20.0 and 9.7 percent."}</metadata>
+<!-- figure p1-04-problem-mixed-spectrum from figs/P1/p1-04-problem-mixed-spectrum.py, function mixed_spectrum; fig:nuc-problem-mixed-spectrum -->
+<metadata id="m3-figure">{"name": "p1-04-problem-mixed-spectrum", "source": "figs/P1/p1-04-problem-mixed-spectrum.py", "function": "mixed_spectrum", "labels": ["fig:nuc-problem-mixed-spectrum"], "sha256": "4eac6afaf9d295f5ec8e5df548a98a04f88e29d8e0ebc403078bbeffa3ab83f9", "kind": "spectrum", "alt": "A mass spectrum with two groups of three lines. At 114, 116 and 118 the heights are 23.0, 29.8 and 7.2 percent. At 158, 160 and 162 they are 10.3, 20.0 and 9.7 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

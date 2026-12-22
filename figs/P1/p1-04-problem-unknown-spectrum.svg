@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="136.75pt" viewBox="0 0 300.94 136.75">
-<!-- figure p1-04-problem-unknown-spectrum from figs/P1/p1-04-problem-unknown-spectrum.py, function unknown_spectrum; no label -->
-<metadata id="m3-figure">{"name": "p1-04-problem-unknown-spectrum", "source": "figs/P1/p1-04-problem-unknown-spectrum.py", "function": "unknown_spectrum", "labels": [], "sha256": "ceaff729be70497ed489576c1423e9d0ce3a0eb2f4de861494f125b15d6a4976", "kind": "spectrum", "alt": "A mass spectrum with three lines: 79.0 percent at the mass 23.985 u, 10.0 percent at 24.986 u, and 11.0 percent at 25.983 u."}</metadata>
+<!-- figure p1-04-problem-unknown-spectrum from figs/P1/p1-04-problem-unknown-spectrum.py, function unknown_spectrum; fig:nuc-problem-unknown-spectrum -->
+<metadata id="m3-figure">{"name": "p1-04-problem-unknown-spectrum", "source": "figs/P1/p1-04-problem-unknown-spectrum.py", "function": "unknown_spectrum", "labels": ["fig:nuc-problem-unknown-spectrum"], "sha256": "ceaff729be70497ed489576c1423e9d0ce3a0eb2f4de861494f125b15d6a4976", "kind": "spectrum", "alt": "A mass spectrum with three lines: 79.0 percent at the mass 23.985 u, 10.0 percent at 24.986 u, and 11.0 percent at 25.983 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

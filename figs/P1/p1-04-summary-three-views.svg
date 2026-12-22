@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="136.25pt" viewBox="0 0 378.07 136.25">
-<!-- figure p1-04-summary-three-views from figs/P1/p1-04-summary-three-views.py, function summary_three_views; no label -->
-<metadata id="m3-figure">{"name": "p1-04-summary-three-views", "source": "figs/P1/p1-04-summary-three-views.py", "function": "summary_three_views", "labels": [], "sha256": "907e1f97392fb11625edf1a1a923442e17ba5ddbf9d6756123f7f5986c8f811d", "kind": "three-views", "alt": "Three views of chlorine. What you see: a closed jar with a pale yellow-green gas. What the particles do: sixteen molecules of two atoms, nine with two light atoms, six with one light and one heavy atom, one with two heavy atoms. What the symbols say: chlorine 35 and chlorine 37 with 17 protons, the mean mass 35.45 u, and a spectrum with lines at 70, 72 and 74."}</metadata>
+<!-- figure p1-04-summary-three-views from figs/P1/p1-04-summary-three-views.py, function summary_three_views; fig:nuc-summary-three-views -->
+<metadata id="m3-figure">{"name": "p1-04-summary-three-views", "source": "figs/P1/p1-04-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:nuc-summary-three-views"], "sha256": "907e1f97392fb11625edf1a1a923442e17ba5ddbf9d6756123f7f5986c8f811d", "kind": "three-views", "alt": "Three views of chlorine. What you see: a closed jar with a pale yellow-green gas. What the particles do: sixteen molecules of two atoms, nine with two light atoms, six with one light and one heavy atom, one with two heavy atoms. What the symbols say: chlorine 35 and chlorine 37 with 17 protons, the mean mass 35.45 u, and a spectrum with lines at 70, 72 and 74."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

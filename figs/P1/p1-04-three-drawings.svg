@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.26pt" height="131.89pt" viewBox="0 0 352.26 131.89">
-<!-- figure p1-04-three-drawings from figs/P1/p1-04-three-drawings.py, function three_drawings; no label -->
-<metadata id="m3-figure">{"name": "p1-04-three-drawings", "source": "figs/P1/p1-04-three-drawings.py", "function": "three_drawings", "labels": [], "sha256": "1bd0396ebe2bee7a9bc53d630df382db38a666d94b3e1547bbb520d880157500", "kind": "drawing", "alt": "Three drawings of one carbon atom. (a) A poster: a large brown ball and six electrons with minus signs on two circles. (b) A pale blue cloud without an edge and a dot in the middle. (c) The symbol C with 12 at the upper left and 6 at the lower left."}</metadata>
+<!-- figure p1-04-three-drawings from figs/P1/p1-04-three-drawings.py, function three_drawings; fig:nuc-three-drawings -->
+<metadata id="m3-figure">{"name": "p1-04-three-drawings", "source": "figs/P1/p1-04-three-drawings.py", "function": "three_drawings", "labels": ["fig:nuc-three-drawings"], "sha256": "1bd0396ebe2bee7a9bc53d630df382db38a666d94b3e1547bbb520d880157500", "kind": "drawing", "alt": "Three drawings of one carbon atom. (a) A poster: a large brown ball and six electrons with minus signs on two circles. (b) A pale blue cloud without an edge and a dot in the middle. (c) The symbol C with 12 at the upper left and 6 at the lower left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

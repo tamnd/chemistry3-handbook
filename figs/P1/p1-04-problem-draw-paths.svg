@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="115.65pt" viewBox="0 0 302.5 115.65">
-<!-- figure p1-04-problem-draw-paths from figs/P1/p1-04-problem-draw-paths.py, function draw_paths; no label -->
-<metadata id="m3-figure">{"name": "p1-04-problem-draw-paths", "source": "figs/P1/p1-04-problem-draw-paths.py", "function": "draw_paths", "labels": [], "sha256": "c5d0b7c5bbec7bd98c178747d5a068b22d8adf2fffa6673e76ab2de9527aa062", "kind": "drawing", "alt": "Two atoms of the same size. In the left one the positive charge fills the ball, in the right one it is a dot in the middle. Three arrows, 1, 2 and 3, come from the left in each: 1 near the upper edge, 2 a little above the middle, 3 at the middle. Their paths through the atoms are not drawn."}</metadata>
+<!-- figure p1-04-problem-draw-paths from figs/P1/p1-04-problem-draw-paths.py, function draw_paths; fig:nuc-problem-draw-paths -->
+<metadata id="m3-figure">{"name": "p1-04-problem-draw-paths", "source": "figs/P1/p1-04-problem-draw-paths.py", "function": "draw_paths", "labels": ["fig:nuc-problem-draw-paths"], "sha256": "c5d0b7c5bbec7bd98c178747d5a068b22d8adf2fffa6673e76ab2de9527aa062", "kind": "drawing", "alt": "Two atoms of the same size. In the left one the positive charge fills the ball, in the right one it is a dot in the middle. Three arrows, 1, 2 and 3, come from the left in each: 1 near the upper edge, 2 a little above the middle, 3 at the middle. Their paths through the atoms are not drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
