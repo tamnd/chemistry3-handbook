@@ -10,7 +10,7 @@ You mix two clear liquids. Nothing happens for minutes, and then the glass turns
 
 Write your prediction before you start: with twice the iodine, the wait is ______ times as long, because ______.
 
-::: lab lab:fas-clock (The iodine clock) {kind=home kit=kitchen adult=true materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 10 g, water, warm-water 500 mL, ice 200 g, syringe 4 pieces, gloves 2 pieces, safety-glasses 1 piece"}
+::: lab lab:fas-clock (The iodine clock) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 10 g, water, warm-water 500 mL, ice 200 g, syringe 4 pieces, gloves 2 pieces, safety-glasses 1 piece"}
 
 You make 14 small glasses, and you change one thing at a time. The parts are safety, what stands on the table, the three stocks, and the steps for one glass.
 
@@ -44,7 +44,7 @@ Do this first: an adult stays at the table from the first bottle to the last rin
 
 You also need small clear cups, two jars with lids, a tray, white paper, a thermometer and a phone with a stopwatch.
 
-The amounts follow three published kitchen versions [@wright2002a; @kerr2019; @libretexts2026]. We made each glass smaller, so that all 14 glasses use less than 5 mL of tincture. The starch is raw, as in the third version, so you boil nothing.
+The amounts follow three published kitchen versions [@wright2002a; @kerr2019; @libretexts2026]. We made each glass smaller, so that 4.5 mL of tincture is enough for all 14 glasses. The starch is raw, as in the third version, so you boil nothing.
 
 **The three stocks.**
 
