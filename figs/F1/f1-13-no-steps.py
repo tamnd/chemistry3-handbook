@@ -12,7 +12,7 @@ assert max(b - a for a, b in zip(LEMON[:-1], LEMON[1:-1], strict=False)) < 1.2
 @figure("f1-13-no-steps", size=(FULL, 3.2), kind="graph",
         alt="The pH against moles of sodium for each mole of citric acid, from 0 to 3. The curve of citric acid climbs evenly from 1.8 through "
             "the points 2.92, 3.67, 4.37, 5.03 and 5.73 and shoots up to 9.54 only at 3. A dashed curve of an invented acid with constants "
-            "that lie four units apart has clear steps at 1 and at 2.")
+            "that lie four units apart has clear steps at 1 and at 2 and none at 3.")
 def no_steps(c):
     f = ph.Frame(c, (0, 3), (0, 12), box=(0, 0, 13.5, 7))
     f.axes(r"\mathrm{Na}", r"\mathrm{pH}", r"mol\ per\ mol\ of\ acid", "", xticks=SODA, yticks=range(0, 13, 2), over=0.3)

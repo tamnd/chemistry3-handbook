@@ -1,0 +1,40 @@
+# F1, chapter 13. A first-order decay, k = 0.0900 per minute, for 10 minutes in equal steps along the slope at the start of each
+# step. The black curve is the formula. The still picture is figs/F1/f1-13-euler-steps.py.
+inputs:
+  - key: steps
+    label: {en: "Number of steps", vi: "Số bước"}
+    min: 1
+    max: 40
+    step: 1
+    start: 5
+readout:
+  - key: length
+    label: {en: "Length of a step", vi: "Độ dài một bước"}
+    unit: "min"
+    digits: 2
+  - key: end
+    label: {en: "Share left at 10 min", vi: "Phần còn lại sau 10 phút"}
+    unit: ""
+    digits: 4
+  - key: miss
+    label: {en: "Below the formula by", vi: "Thấp hơn công thức"}
+    unit: ""
+    digits: 4
+say:
+  one:
+    en: "One step keeps the slope of the start for ten minutes. Double the number of steps and look at the miss."
+    vi: "Một bước giữ nguyên độ dốc ban đầu suốt mười phút. Hãy gấp đôi số bước và xem sai số."
+  few:
+    en: "Each corner is a new look at the slope. Double the number of steps and look at the miss."
+    vi: "Mỗi góc là một lần đo lại độ dốc. Hãy gấp đôi số bước và xem sai số."
+  many:
+    en: "Twice as many steps, half the miss. The chain comes near to the curve and stays below it."
+    vi: "Số bước gấp đôi, sai số còn một nửa. Đường gấp khúc tới gần đường cong và luôn nằm dưới."
+# Computed with figs/F1/_f1_13.py. By hand: five steps multiply by 0.82 each, 0.82^5 = 0.3707; the formula gives exp(-0.9) = 0.4066.
+checks:
+  - in: {steps: 1}
+    out: {length: 10, end: 0.1, miss: 0.306569659740599, say: one}
+  - in: {steps: 5}
+    out: {length: 2, end: 0.3707398432, miss: 0.0358298165405991, say: few}
+  - in: {steps: 20}
+    out: {length: 0.5, end: 0.3981689883260307, miss: 0.0084006714145684, say: many}

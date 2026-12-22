@@ -1,0 +1,1 @@
+- Added: the problems, the solutions, the summary and the notes of P1 Chapter 1 in Vietnamese, with the Vietnamese labels of 6 figures. The chapter is complete in Vietnamese.

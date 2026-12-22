@@ -17,7 +17,11 @@ Two half-lives are all that you know. Molybdenum-99 has one of 65.9 hours, and t
 3. More than half, and by a good deal.
 4. Nearly nothing. In six hours only 6 percent of the molybdenum has changed.
 
-Each answer has a reason, and three of the reasons lead to a wrong number. The trouble is that two things happen at once. New technetium comes, and technetium that is there goes away again. How fast it goes depends on how much there is, and this is the number that we are looking for.
+Each answer has a reason, and three of the reasons lead to a wrong number. The trouble is that two things happen at once. New technetium comes, and technetium that is there goes away again (@fig:req-two-oclock). How fast it goes depends on how much there is, and this is the number that we are looking for.
+
+::: figure fig:req-two-oclock {fig=f1-07-two-oclock width=1}
+What the two half-lives tell you, with the amount at eight o'clock as 100. After six hours the column has 94 of its molybdenum, and the bottle has 50 of its technetium. The open bar is the question, and its height tells you nothing yet.
+:::
 
 So we have a rule for the *slope*, and we want the *curve*. In Chapter 4 you had the curve and found its slope. In Chapter 5 you had the slope at each time and added it up. Here the slope depends on the curve itself. An equation of this kind is called a differential equation. The name is longer than the idea. You will solve the first one with a ruler.
 
