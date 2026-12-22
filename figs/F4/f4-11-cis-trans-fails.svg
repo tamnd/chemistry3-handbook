@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="138.32pt" viewBox="0 0 311.12 138.32">
 <!-- figure f4-11-cis-trans-fails from figs/F4/f4-11-cis-trans-fails.py, function fails; fig:han-cis-fails -->
-<metadata id="m3-figure">{"name": "f4-11-cis-trans-fails", "source": "figs/F4/f4-11-cis-trans-fails.py", "function": "fails", "labels": ["fig:han-cis-fails"], "sha256": "c2d90da335e994b8bea0a192c2d4fe752865a376b3f8a9eb3e638a1437b36489", "kind": "drawing", "alt": "Left: a double bond with F and H at one end and Cl and Br at the other. No two groups are equal, and the letter is Z. Right: 2-bromobut-2-ene with both CH3 groups above. The CH3 groups are cis, and the letter is E, because Br is the higher group of its end."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-cis-trans-fails", "source": "figs/F4/f4-11-cis-trans-fails.py", "function": "fails", "labels": ["fig:han-cis-fails"], "sha256": "9302b9072a217725f8b974382ca5f9b22648181ec381a381563ce34fda0147fd", "kind": "drawing", "alt": "Left: a double bond with F and H at one end and Cl and Br at the other. No two groups are equal, and the letter is Z. Right: 2-bromobut-2-ene with both CH3 groups above. The CH3 groups are cis, and the letter is E, because Br is the higher group of its end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

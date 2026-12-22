@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-rank-by-number from figs/F4/f4-11-rank-by-number.py, function rank_by_number; fig:han-steps -->
-<metadata id="m3-figure">{"name": "f4-11-rank-by-number", "source": "figs/F4/f4-11-rank-by-number.py", "function": "rank_by_number", "labels": ["fig:han-steps"], "sha256": "6888ab6372cc631d134882a3910af8328e14c0734e649eb0f04cf48bf1d3fc05", "kind": "drawing", "alt": "A staircase from left to right with the atoms H 1, C 6, N 7, O 8, F 9, P 15, S 16, Cl 17, Br 35 and I 53. Each step is higher than the one before."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-rank-by-number", "source": "figs/F4/f4-11-rank-by-number.py", "function": "rank_by_number", "labels": ["fig:han-steps"], "sha256": "6b31b6671b1c3fedda3d74c65f8b9c03bcad09ad71499105bac832fca7b4af00", "kind": "drawing", "alt": "A staircase from left to right with the atoms H 1, C 6, N 7, O 8, F 9, P 15, S 16, Cl 17, Br 35 and I 53. Each step is higher than the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

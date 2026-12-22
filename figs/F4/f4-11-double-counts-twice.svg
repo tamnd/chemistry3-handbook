@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-11-double-counts-twice from figs/F4/f4-11-double-counts-twice.py, function double_counts_twice; fig:han-copies -->
-<metadata id="m3-figure">{"name": "f4-11-double-counts-twice", "source": "figs/F4/f4-11-double-counts-twice.py", "function": "double_counts_twice", "labels": ["fig:han-copies"], "sha256": "849c2be408d5e1258ecbfd39832c100d3ac808c5ce3d2a9e54f3331ff74bb743", "kind": "drawing", "alt": "Three groups, each with the way it is counted. C with a double bond to O and one H counts as O, O, H, where the second O is a copy with a broken edge. C with a double bond to C and one H counts as C, C, H. C with a triple bond to N counts as N, N, N with two copies."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-double-counts-twice", "source": "figs/F4/f4-11-double-counts-twice.py", "function": "double_counts_twice", "labels": ["fig:han-copies"], "sha256": "41e9369bdd2d7f1e8dff31dcd5258dd5c71859b77f5546fe22e8ead4b3681b5e", "kind": "drawing", "alt": "Three groups, each with the way it is counted. C with a double bond to O and one H counts as O, O, H, where the second O is a copy with a broken edge. C with a double bond to C and one H counts as C, C, H. C with a triple bond to N counts as N, N, N with two copies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
