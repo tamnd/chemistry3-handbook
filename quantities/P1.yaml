@@ -276,3 +276,15 @@
   dim: 1
   unit: 1
   home: P1/09-give-share-or-pool
+- symbol: j
+  name: number of half waves in a box
+  dim: 1
+  unit: 1
+  home: P1/06-an-electron-is-not-a-planet
+  chapters: []
+- symbol: L
+  name: length of a room between two walls
+  dim: L
+  unit: m
+  home: P1/06-an-electron-is-not-a-planet
+  chapters: []

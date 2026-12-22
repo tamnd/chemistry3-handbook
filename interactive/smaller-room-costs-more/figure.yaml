@@ -1,0 +1,42 @@
+# P1, chapter 6. An electron between two hard walls: E = j^2 h^2 / (8 m L^2), 0.376 eV for j = 1 and L = 1 nm. The jump goes
+# from one half wave to two. The eye sees 380 to 750 nm, so the jump is visible light for rooms of 0.588 to 0.826 nm.
+inputs:
+  - key: l
+    label: {en: "Length of the room in nm, <var>L</var>", vi: "Chiều dài căn phòng tính bằng nm, <var>L</var>"}
+    min: 0.2
+    max: 2
+    step: 0.05
+    start: 1
+readout:
+  - key: first
+    label: {en: "Lowest level", vi: "Mức thấp nhất"}
+    unit: "eV"
+    digits: 2
+  - key: jump
+    label: {en: "Jump to the next level", vi: "Bước nhảy lên mức kế tiếp"}
+    unit: "eV"
+    digits: 2
+  - key: wave
+    label: {en: "Light for this jump", vi: "Ánh sáng cho bước nhảy này"}
+    unit: "nm"
+    digits: 0
+say:
+  long:
+    en: "A roomy place. The levels lie close together, and infrared light is enough for the jump. Can you find a room where the jump takes visible light?"
+    vi: "Chỗ khá rộng. Các mức nằm sát nhau, và ánh sáng hồng ngoại đã đủ cho bước nhảy. Bạn có tìm được căn phòng mà bước nhảy cần ánh sáng nhìn thấy không?"
+  seen:
+    en: "Visible light can make this jump. The room is as long as a chain of about six atoms."
+    vi: "Ánh sáng nhìn thấy làm được bước nhảy này. Căn phòng dài bằng một chuỗi khoảng sáu nguyên tử."
+  short:
+    en: "A tight place. Even the lowest level is high, and only ultraviolet light has enough energy for the jump."
+    vi: "Chỗ rất chật. Ngay mức thấp nhất cũng đã cao, và chỉ ánh sáng tử ngoại mới đủ năng lượng cho bước nhảy."
+# By hand: 0.37603 / L^2, three times that, and 1239.84 divided by the jump.
+checks:
+  - in: {l: 1}
+    out: {first: 0.37603016, jump: 1.12809048, wave: 1099.0625326436582, say: long}
+  - in: {l: 0.5}
+    out: {first: 1.50412064, jump: 4.51236192, wave: 274.76563316091455, say: short}
+  - in: {l: 0.7}
+    out: {first: 0.7674084897959185, jump: 2.3022254693877553, wave: 538.5406409953924, say: seen}
+  - in: {l: 2}
+    out: {first: 0.09400754, jump: 0.28202262, wave: 4396.250130574633, say: long}
