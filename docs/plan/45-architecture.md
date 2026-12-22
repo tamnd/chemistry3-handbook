@@ -23,9 +23,9 @@ The text and the figures have the licence CC BY-NC-SA 4.0, the code MIT, the Lea
 | --- | --- | --- |
 | Block kinds `reaction`, `mechanism`, `substance` | Parse, number and render in PDF, EPUB and web, with strings in two languages | v0.2.0 |
 | `\ce{}`, `\sub{}` | Formulas and equations with one parser for all outputs and for the checks; links to substances | v0.2.0 |
-| `chb/formula.py` | Reads formulas, charges, state symbols; molar masses; composition matrices | v0.2.0 |
-| `chb/balance.py` | Atoms and charge of each equation; oxidation numbers; suggests the coefficients when they are wrong | v0.2.0 |
-| `chb/substances.py` | The records and their checks: structure, formula, InChIKey, name, mass | v0.2.0 |
+| `chb/chem/formula.py` | Reads formulas, charges, state symbols; molar masses; composition matrices | v0.2.0 |
+| `chb/chem/balance.py` | Atoms and charge of each equation; oxidation numbers; suggests the coefficients when they are wrong | v0.2.0 |
+| `chb/chem/substances.py` | The records and their checks: structure, formula, InChIKey, name, mass | v0.2.0 |
 | `chb/hazards.py` | The allowed materials for home labs, the hazard pictograms, the restricted list, the words that start a safety review | v0.2.0 |
 | `chb/thermo.py` | Reads the thermodynamic tables; computes ΔH°, ΔG°, K of each reaction that gives them | v0.2.0 |
 | `chb.figlib.chem` | Structures, three views, particles, mechanisms, profiles, spectra, glassware, crystals, the periodic table (42-figures-and-code.md) | v0.3.0 |
