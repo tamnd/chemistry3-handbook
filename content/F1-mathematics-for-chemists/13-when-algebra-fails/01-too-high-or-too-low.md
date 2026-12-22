@@ -12,7 +12,7 @@ You could multiply this out and look for a formula. There is another way to use 
 
 ## One root, and no more {#sec:num-one-crossing}
 
-A test helps only if there is something to find. Could it be that no $h$ passes, or that three of them do? Settle this first. It costs four lines.
+A test helps only if there is something to find. Could it be that no $h$ passes, or that three of them do? Settle this first. It costs a few lines.
 
 ::: theorem thm:num-one-root (A weak acid has one pH) {lean="none: volume P2 has the checked proof, with the equation multiplied out"}
 Let $K_\mathrm{a}$, $K_\mathrm{w}$ and $c$ be larger than zero. Then @eq:num-acetic has exactly one positive root, and it lies between $\sqrt{K_\mathrm{w}}$ and $c + \sqrt{K_\mathrm{w}}$.
@@ -73,7 +73,7 @@ The root is about 0.0013 mol/L. That is close to the left end of an interval tha
 When you do not even know the power of ten of a number, halve its logarithm. This is good advice for concentrations, for equilibrium constants and for rates. Chemistry has its logarithmic scales because its numbers differ by powers of ten, and the pH is one of them.
 
 ::: remark rem:num-new (If this is new to you)
-You know this method from a game. Somebody thinks of a number from 1 to 1000, and you may only ask "is it larger than ...?". If you always ask for the middle, ten questions are enough. The chemistry is only in the person who answers. Here the balance of the charges answers, and it never lies.
+You know this method from a game. Somebody thinks of a number from 1 to 1000, and you may only ask "is it larger than 500?". If you always ask for the middle, ten questions are enough. The chemistry is only in the person who answers. Here the balance of the charges answers.
 :::
 
 ## Three protons {#sec:num-three-protons}
@@ -121,9 +121,9 @@ Three guesses for the same juice. The numbers are charges in mol/L. At pH 4 ther
 Fresh lemon juice has 1.44 g of citric acid in a fluid ounce [@penniston2008]. That is 48.7 g/L, or 0.25 mol/L. Now choose an amount of soda, halve the pH from 0 to 14, write down the result, and take the next amount. By hand this is work for an evening, and a program does it in no time. Both do the same thing.
 
 ::: example ex:num-lemon (Seven glasses)
-Citric acid with $c = \qty{0.25}{mol/L}$ and $\mathrm{p}K_\mathrm{a}$ values of 2.96, 4.38 and 5.68 gives, from @eq:num-lemon:
+Citric acid with $c = \qty{0.25}{mol/L}$ and $\mathrm{p}K_\mathrm{a}$ values of 2.96, 4.38 and 5.68 gives, from @eq:num-lemon, the row below. The sodium is in moles for each mole of acid.
 
-| Sodium for each mole of acid, mol | 0 | 0.5 | 1 | 1.5 | 2 | 2.5 | 3 |
+| Sodium | 0 | 0.5 | 1 | 1.5 | 2 | 2.5 | 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | pH | 1.79 | 2.92 | 3.67 | 4.37 | 5.03 | 5.73 | 9.54 |
 
