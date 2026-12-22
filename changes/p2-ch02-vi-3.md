@@ -1,0 +1,1 @@
+- Added: Sections 5 and 6 of Chapter 2 of "Reactions and Energy" in Vietnamese, with the words of their figures.
