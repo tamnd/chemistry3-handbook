@@ -2,9 +2,9 @@
 title: Two numbers for a method
 ---
 
-A shop sells the tablets. The label says 140 mg of iodine in 1 kg. A test magazine sends a sample to L115 and prints: "Only 124. Too little!" The shop sends one to L118 and answers: "It is 141." Both have a report with a stamp. Does one of them lie?
+A shop sells the tablets. The label says 140 mg of iodine in 1 kg. A test magazine has one portion measured by L115 and prints: "Only 123. Too little!" The shop has one portion measured by L118 and answers: "It is 141." Both have a report with a stamp. Does one of them lie?
 
-You need a yardstick for the distance between two reports, 17 mg/kg. A trial gives you one, or rather two.
+You need a yardstick for the distance between two reports, 18 mg/kg. A trial gives you one, or rather two.
 
 ::: definition def:man-reproducibility (Repeatability and reproducibility as numbers) {lean="none: a definition, with nothing to prove"}
 The *repeatability standard deviation* $s_\mathrm{r}$ is the scatter of single results from the same laboratory: the same person, method and apparatus, and only a short time between the results.
@@ -25,7 +25,7 @@ $$ 1.96\,\sqrt{2}\,s = 2.8\,s. $$ {#eq:man-limit}
 :::
 
 ::: example ex:man-two-reports (The shop and the magazine)
-Do 124 and 141 mg/kg disagree?
+Do 123 and 141 mg/kg disagree? Each is a single result from one portion.
 
 We use the eight laboratories without L137. They have $s_\mathrm{r} = 6.8$ and $s_\mathrm{R} = 14.6$ mg/kg.
 
@@ -33,7 +33,7 @@ We use the eight laboratories without L137. They have $s_\mathrm{r} = 6.8$ and $
 
 *Two results from two laboratories* may lie $2.8\times 14.6 = 41$ mg/kg apart.
 
-The reports come from two laboratories, so the second limit counts. You see both in @fig:man-limit-of-two-results. The distance is 17 mg/kg, less than half of what is common. The reports do not disagree. The magazine has shown nothing about the tablets, and the shop has not either.
+The reports come from two laboratories, so the second limit counts. You see both in @fig:man-limit-of-two-results. The distance is 18 mg/kg, less than half of the limit. The reports do not disagree. The magazine has shown nothing about the tablets, and the shop has not either.
 
 With L137 in the trial the limit would be 79 mg/kg. Then nearly any two reports would agree, and a limit that forgives everything is of no use. So whoever uses such a limit must know which laboratories went into it.
 :::
@@ -42,7 +42,7 @@ With L137 in the trial the limit would be 79 mg/kg. Then nearly any two reports 
 The two reports, and the two limits as lengths. For two results from the same laboratory the distance would be close to the limit. For two laboratories it is nothing special. Computed from [@phillips2016, Table 2].
 :::
 
-The picture also tells the other half of the story. If *one* laboratory had found 124 and then 150 in the same powder, the distance of 26 would be too large. Then something went wrong, and the laboratory has to look for it. Among the eight laboratories this happens. L123 has 122 and 143 among its three results and L160 has 138 and 161, and both distances are above 19. With 24 pairs you expect one such case. Two are no scandal, but remember that the eight do not all repeat equally well.
+The picture also tells the other half of the story. If *one* laboratory had found 123 and then 149 in the same powder, the distance of 26 would be too large. Then something went wrong, and the laboratory has to look for it. Among the eight laboratories this happens. L123 has 122 and 143 among its three results and L160 has 138 and 161, and both distances are above 19. With 24 pairs you expect one such case. Two are no scandal, but remember that the eight do not all repeat equally well.
 
 ## The honest uncertainty of one report {#sec:man-one-report}
 

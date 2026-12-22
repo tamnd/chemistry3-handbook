@@ -8,7 +8,7 @@ title: One tablet, many answers
 The iodine in one powder, 30 results from 11 laboratories. The band is the certified value of NIST with its range for 95 percent, 130.9 ± 6.5 mg/kg. Data: [@phillips2016, Table 2 and page 6].
 :::
 
-Look at one row first. The dots stand close together, in L118 so close that they touch. Then look from row to row. The groups do not meet. L115 and L118 both repeat themselves within 3 mg/kg, and there is a gap of 14 mg/kg between the highest result of the one and the lowest of the other. L137 is far away from everybody.
+Look at one row first. The dots stand close together, in L118 so close that they touch. Then look from row to row. Some groups do not meet at all. L115 and L118 both repeat themselves within 3 mg/kg, and there is a gap of 14 mg/kg between the highest result of the one and the lowest of the other. L137 is far away from everybody.
 
 A trial like this has a name.
 
