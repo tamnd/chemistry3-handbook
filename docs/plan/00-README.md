@@ -2,7 +2,7 @@
 
 Chemistry 3.0 is a handbook of all of chemistry, from the first spoon of salt that disappears in water to the research of December 2026. It is written for people who learn from the page, by themselves and with others. It is the third sibling: Math 3.0 gives the mathematics, Physics 3.0 gives the physics, Chemistry 3.0 gives the chemistry, and the three link to each other. Each law and model comes with its evidence: an experiment that the reader does with safe things, or real published data that the reader analyses, or both. Each reaction equation is balanced by a program, each structure is drawn from a checked record, each number has a source, each simulation is a Go program with a test, and the mathematical steps are checked in Lean where Lean can state them.
 
-The second promise is pictures. Chemistry happens at a scale that nobody sees, and most of the trouble that learners have comes from there. So every main idea is drawn three times: what you see, what the particles do, and what the symbols say. No page of a school or undergraduate volume is without a figure.
+The second promise is pictures. Chemistry happens at a scale that nobody sees, and most of the trouble that learners have comes from there. So every main idea is drawn three times: what you see, what the particles do, and what the symbols say. A school or undergraduate volume has at least one figure for each page as a mean, and roadmap/levels.md says which pages may have none.
 
 The map has 248 volumes and about 99,200 pages of budget on 12 shelves: 25 school volumes from age 5 to 18, 48 undergraduate volumes, 85 graduate volumes and 90 research volumes. The list of all volumes is [roadmap/volumes.md](roadmap/volumes.md). The plan of each volume is in its shelf file.
 
