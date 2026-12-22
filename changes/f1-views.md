@@ -1,1 +1,0 @@
-- Changed: Two problems of Chapter 4 and two of Chapter 5 in Mathematics for Chemists now ask for a second view: what the eye sees in the beaker, or what the particles and the electrons do.
