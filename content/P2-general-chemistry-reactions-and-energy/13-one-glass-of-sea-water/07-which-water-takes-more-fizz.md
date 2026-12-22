@@ -44,7 +44,7 @@ What stands on the table. Upper row: what you mix, and the scale. Lower row: the
 1. Take seven clear cups of the same kind and write 0, 1, 2, 4, 6, S and R on them. Then do the same with each cup. Set it on the scale and press zero. Put in 10 mL of juice, and as many millilitres of B as its number says. R gets 4 mL of B, and S gets 3.5 g of salt. Fill up with tap water to 100 g, and stir.
 2. Look at the row. All cups are blue, with hardly a difference.
 3. **The colour to aim at.** Pour half a glass of sparkling water. Set R on the scale, press zero, and spoon in 15 g of it. Stir gently. R turns to a violet blue. This is your colour for the next ten minutes.
-4. **The hunt.** Put the next cup on the scale and press zero. One of you adds sparkling water, stirs, and reads the scale without a word. The other one does not see the scale, looks from above at the cup and at R, and says stop when the two colours are the same. Write down the grams. **Go in drops where it counts.** Half a teaspoon is about 2.5 g, and that is more than the cups 0, 1 and S may need in all. Give these three their sparkling water in single drops from the tip of the spoon, and stir after every few drops. In the cups 2, 4 and 6 begin with half teaspoons, and go over to drops when the blue begins to change.
+4. **The hunt.** Put the next cup on the scale and press zero. One of you adds sparkling water, stirs, and reads the scale without a word. The other one does not see the scale, looks from above at the cup and at R, and says stop when the two colours are the same. Write down the grams. **Go in drops where it counts.** Half a teaspoon is about 2.5 g, and that is more than the cups 0 and S may need in all. Give these two their sparkling water in single drops from the tip of the spoon, and stir after every few drops. Cup 1 needs more, 3.5 g and 4.9 g in our simulated rows. It gets one half teaspoon first and then single drops, 20 to 50 of them. With drops from the start it would be 70 to 100, and gas leaves the cup all that time. In the cups 2, 4 and 6 begin with half teaspoons, and go over to drops when the blue begins to change.
 5. Take the cups in a mixed order: 2, 6, 0, 4, S, 1. The sparkling water loses gas while it stands. If you went from 0 up to 6, this loss would look like an effect of the soda.
 6. **Once more.** Rinse all cups, and do the whole row again with fresh cups, a fresh R and fresh sparkling water. Change places.
 
@@ -59,11 +59,11 @@ What stands on the table. Upper row: what you mix, and the scale. Lower row: the
 
 :::
 
-For the cups 2, 4 and 6 a scale that shows whole grams will do. It is off by half a gram at most, and your eye is off by more. The cups 0, 1 and S need tenths of a gram. If your scale does not show them, count the drops. Then let 40 drops from the same spoon fall into an empty cup on the scale, and divide.
+For the cups 2, 4 and 6 a scale that shows whole grams will do. It is off by half a gram at most, and your eye is off by more. The cups 0, 1 and S need tenths of a gram. If your scale does not show them, count the drops. Then let 100 drops of tap water from the same spoon fall into an empty cup on the scale, and divide by 100. They weigh about 5 g, so an error of half a gram is a tenth of the result. With 40 drops it would be a quarter. For cup 1 weigh ten half teaspoons of tap water in the same way, and divide by ten.
 
 ## What you see, what the particles do, what the symbols say
 
-**You see:** the cups with little soda turn at the first spoon. The cup with 6 mL swallows spoon after spoon and stays blue. The cup with the salt turns at once.
+**You see:** cup 0 turns after 20 to 40 drops, and cup 1 after one half teaspoon and some drops. The cup with 6 mL swallows spoon after spoon and stays blue. The cup with the salt turns first of all, after a dozen drops or so.
 
 **The particles:** a carbon dioxide molecule from the fizz reacts with water and lets a proton go. In the cup, hydrogencarbonate ions are everywhere, and one of them takes it. The dye gets it only when there is enough carbon dioxide for each hydrogencarbonate. Sodium and chloride ions swim past and take nothing.
 
@@ -101,10 +101,10 @@ Your cups are not the sea, in two ways. A cup has so little carbonate that nearl
 
 No reader has sent a result yet, so these are the causes that we expect.
 
-- **All cups turn at the first spoon.** The stock B was forgotten, or the baking soda was baking powder. Baking powder has its own acid in it.
+- **All cups turn at the first half teaspoon.** The stock B was forgotten, or the baking soda was baking powder. Baking powder has its own acid in it.
 - **Cup 0 is violet before any fizz goes in.** Your tap water is soft and holds little hydrogencarbonate, or the juice is a little sour. Leave this cup out of the line. The other cups still give you the slope.
 - **Cup 6 never gets there.** The sparkling water is flat. Take a new bottle, and pour only what you need for ten minutes.
-- **The cups turn pink and not violet.** You went too far. One spoon less, and more slowly: the last grams decide.
+- **The cups turn pink and not violet.** You went too far. Make the cup again, take less, and go more slowly: the last grams decide.
 - **The colour of R drifts back to blue.** Its gas is leaving. Make a new R.
 
 ## Change one thing
