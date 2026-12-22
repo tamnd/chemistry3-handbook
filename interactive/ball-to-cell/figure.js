@@ -35,7 +35,7 @@ chbFigure("ball-to-cell", (function () {
             if (y0 + (j + 1) * w < 0) continue;
             CELL.forEach(function (p) {
               out += '<circle cx="' + t.f2(x0 + (i + p[0] + 0.125) * w) + '" cy="' + t.f2(y0 + (j + p[1] + 0.125) * w) + '" r="' + t.f2(0.06 * w) + '" style="fill:' +
-                mix(READ, 35) + ";fill-opacity:" + t.f2(a) + '"/>';
+                mix(READ, 5) + ";fill-opacity:" + t.f2(a) + '"/>';
             });
           }
         }

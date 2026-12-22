@@ -27,7 +27,7 @@ Choose one before you read on. The fourth section comes back to it. The question
 
 Chemistry has such numbers too. One of them is behind every weighing in this book, because it leads from grams to atoms: $N_\mathrm{A}$ = \const{N_A}. A table gives it with nine digits and *no* uncertainty at all. Did somebody measure it without any error?
 
-No. Many people measured it on many roads, and their results did not agree at first. A small group weighed them all against each other and joined them. This work is called the **adjustment of constants**. In the end a conference fixed the number by a vote. Since then it is a **defining constant**: it is no longer a result, and a unit rests on it. This chapter follows the number all the way. It starts with a ball that you could hold in your hand.
+No. Many people measured it on many roads, and their results did not agree at first. A small group weighed them all against each other and joined them. This work is called the **adjustment of constants** [@mohr2025]. In the end a conference fixed the number by a vote. Since then it is a **defining constant**: it is no longer a result, and a unit rests on it. This chapter follows the number all the way. It starts with a ball that you could hold in your hand.
 
 ## Goals
 
