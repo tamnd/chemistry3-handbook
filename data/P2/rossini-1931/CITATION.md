@@ -30,6 +30,7 @@ The four tables were typed two times from the page images. The second typist did
 - The author gives 285,775 J/mol with ± 40 J/mol. This is twice a standard error, 34, made a little larger for errors of the system.
 - The nine runs of set 1 have the mean 285,756 with a standard deviation of 55, and those of set 2 the mean 285,788 with 30, both without the correction to 1 atm.
 - All runs of one set share the mean heat capacity of the set. Its standard error is 0.006 percent in set 1 and 0.005 percent in set 2, or 18 and 14 J/mol. The scatter of the runs does not show it.
+- The mean heat capacity of set 2, 15,720.9 J/K with the standard error 0.8, gives run S-1 the weight of one third, after a footnote to Table 3 of the paper. The plain mean of the five runs is 15,720.3 J/K, with 1.1.
 - The joule of 1931 is not the joule of today, and the author took 1.0004 for the ratio. Circular 459 of the bureau (1947, `nbs1947`) gives 1.000165.
 
 ## Misprints and misfits
