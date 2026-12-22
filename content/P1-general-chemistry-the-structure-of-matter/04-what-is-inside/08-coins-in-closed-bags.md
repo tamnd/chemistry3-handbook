@@ -18,7 +18,7 @@ You need a friend, 20 coins of one kind, five small paper bags, a pocket scale t
 
 Two small things on this table are dangerous for a small child: the coins, and the battery of the scale.
 
-- **A coin can stick in the throat of a child. A button battery that sticks there burns the tissue, and two hours are enough for severe damage [@poisoncontrolbattery2026].** So do the lab where no child under three years is in the room. Nobody puts a coin into the mouth.
+- **A coin can stick in the throat of a child. A button battery that sticks there burns the tissue, and two hours are enough for severe damage [@poisoncontrolbattery2026].** So do the lab where no small child is in the room, and none under six years. At the end put the coins and the scale where a child cannot reach them. Nobody puts a coin into the mouth.
 - **The scale:** the lid of its battery stays closed.
 - **Paper bags only.** A plastic bag over the face stops the breath, so no plastic bag is used here.
 - **Hands:** many people have touched the coins, so wash your hands at the end, and do not eat at the table.

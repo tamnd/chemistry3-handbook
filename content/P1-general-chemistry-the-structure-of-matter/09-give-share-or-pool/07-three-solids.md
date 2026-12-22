@@ -30,7 +30,7 @@ You test five dry solids in three ways. Then you test one of them a second time,
 
 ::: safety {ghs=none}
 
-- **Wear:** safety glasses from the first press to the last rinse, because a crystal that breaks throws splinters.
+- **Wear:** safety glasses from the first scratch to the last rinse, because a crystal that breaks throws splinters.
 - **Only Epsom salt goes into the water.** Table salt in the cup could give chlorine at the plus strip, and chlorine is a poisonous gas that hurts the lungs. So table salt is only for the dry tests, and you rinse the strips before the solution. Epsom salt has sulfate ions, and they give no such gas here.
 - **An open cup, an open window, no flame, and 5 seconds.** A trace of hydrogen forms at the minus strip, and hydrogen burns. It must be able to leave. You do not light the candle.
 - **The cells.** A battery that is joined from pole to pole gets hot and can leak, so its two ends are never joined without the resistor and the LED between them. Use common 1.5 V cells and no cells that can be charged again, because those give a much larger current.
