@@ -61,7 +61,7 @@ The table in the first try, seen from above. The helper sits on the other side, 
 **One try.**
 
 1. Look at your bare hands, both sides, and at the wrists. Put a small circle with the pen round each spot that is there already.
-2. Both of you put on gloves. The helper keeps the same pair to the end.
+2. Both of you put on glasses and gloves. The helper keeps the same pair to the end.
 3. Hold your hands over the bowl. The helper pours two teaspoons of the coloured water over them. Rub your hands together as if you washed them, up to the edge of the cuffs, and let them drip while you count to ten.
 4. **In the first try only:** press your palm on five sheets of paper, one after the other. Call them door, phone, pen, tap and book.
 5. Take the gloves off over the bowl, in the five steps of @fig:eha-glove-off. Take your time. The helper may read the steps aloud and may not help.
@@ -69,7 +69,7 @@ The table in the first try, seen from above. The helper sits on the other side, 
 7. Draw two outlines of a hand on the sheet, and mark where the spots were.
 8. Put the gloves into the bin, wash your hands with soap and dry them well.
 
-Do this five times, each time with new gloves. At the end the helper takes the last pair off in the same five steps. That is a sixth try, and you count.
+Do this five times, each time with new gloves. At the end the helper takes the last pair off in the same five steps. That is a sixth try, and you count. A helper with a cut or a rash on the hands leaves the sixth try out.
 
 :::
 
@@ -119,5 +119,5 @@ These are the causes that we expect, because nobody has sent us a result yet.
 ## Change one thing
 
 - Take the gloves off in your own way, without the five steps, three times. In the hospital 44 percent of the people had the liquid on the skin that way, and 24 percent with the steps. Is your gap as large? Could a count of five times show it at all?
-- Do the lab with somebody who has never read this chapter. Read the safety box together first. Then only show the pictures. With a third person only read the words aloud. Which of the two teaches better?
+- Do the lab with somebody who has never read this chapter. Each person reads the safety box first and has glasses and new gloves. Then only show the pictures to one person, and only read the words aloud to another. Which of the two teaches better?
 - After the wash, look at the towel. Is there colour on it? Where would you hang such a towel in a laboratory, or what would you take in its place?
