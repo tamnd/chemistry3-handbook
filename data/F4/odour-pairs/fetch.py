@@ -60,6 +60,8 @@ def check():
             fault(f"{r['pair']}: the three marks do not fit one another")
     with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
         for want, name in (line.split() for line in f):
+            if "/" not in name:                 # an abstract, which is not kept here; fetch compares it
+                continue
             with open(os.path.join(HERE, name), "rb") as g:
                 if hashlib.sha256(g.read()).hexdigest() != want:
                     fault(f"{name}: the checksum differs")
@@ -67,12 +69,16 @@ def check():
 
 def fetch(out):
     os.makedirs(out, exist_ok=True)
+    with open(os.path.join(HERE, "SHA256SUMS"), encoding="utf-8") as f:
+        want = {name: line for line, name in (row.split() for row in f)}
     for study, doi in DOI.items():
         request = urllib.request.Request(SEARCH + urllib.parse.quote(f"DOI:{doi}"), headers={"User-Agent": "chemistry3-handbook-fetch"})
         with urllib.request.urlopen(request, timeout=120) as r:
             text = json.load(r)["resultList"]["result"][0]["abstractText"]
         with open(os.path.join(out, study + ".txt"), "w", encoding="utf-8") as f:
             f.write(text + "\n")
+        if hashlib.sha256((text + "\n").encode()).hexdigest() != want.get(study + ".txt"):
+            fault(f"{study}: the abstract is not the one that we read")
         for words in WORDS[study]:
             if words not in text:
                 fault(f"{study}: the abstract does not say '{words}'")
