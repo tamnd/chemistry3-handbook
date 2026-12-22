@@ -4,7 +4,7 @@ title: What is in the glass
 
 You cannot see what is in sea water. Everybody who has swum in the sea knows that it is salty. How much salt is that? A glass of 250 mL holds 256 g of sea water, because a litre weighs 1.025 kg. In one kilogram there are 35.2 g of salt [@ioc2010], so
 $$ m = 0.256 \times 35.2 = 9.0\ \text{g}. $$
-That is a teaspoon and a half. Let the glass stand in the sun until it is dry, and this is what lies on the bottom. @fig:sea-salt-in-a-glass sorts it.
+That is a teaspoon and a half. If you could take away all the water and nothing else, this would lie on the bottom. @fig:sea-salt-in-a-glass sorts it.
 
 ::: figure fig:sea-salt-in-a-glass {fig=p2-13-salt-in-a-glass width=1}
 The salt of one glass, sorted by its ions. The bar has the 9.0 g to scale. Six ions have 99.4 percent of the mass. Everything else is the black line at the end. Numbers from the Reference Composition [@ioc2010].
@@ -15,10 +15,10 @@ Six kinds of ion are nearly everything. Chloride and sodium come first, as in yo
 But where is the other half of the shell, the carbonate? It is in the thin black line, 0.06 g together with everything else. So is the carbon dioxide. Our whole question is about this line, and a bar with a normal scale cannot show it. @fig:sea-ion-bars uses a scale where each step up means ten times as much.
 
 ::: figure fig:sea-ion-bars {fig=p2-13-ion-bars width=1}
-All solutes of the Reference Composition [@ioc2010], in millimoles for one kilogram of sea water. Each line on the scale is ten times the one below. In colour are the solutes that can take a proton or give one: the family of carbon dioxide, and boric acid with its ion.
+All solutes of the Reference Composition [@ioc2010], in millimoles for one kilogram of sea water. Each line on the scale is ten times the one below. In colour are the solutes that can take a proton or give one: the family of carbon dioxide, and boric acid $\ce{B(OH)3}$ with its ion, borate $\ce{B(OH)4-}$.
 :::
 
-Look at the coloured bars. They stand far down on the scale. For each carbonate ion there are 43 calcium ions and 2,300 chloride ions. For each molecule of dissolved carbon dioxide there are 180 hydrogencarbonate ions, $\ce{HCO3-}$. Remember these four sizes. They come back in every section.
+Look at the coloured bars. They stand far down on the scale. For each carbonate ion there are 43 calcium ions and 2,300 chloride ions. For each molecule of dissolved carbon dioxide there are 180 hydrogencarbonate ions, $\ce{HCO3-}$. Remember these three ratios. They come back in the next sections.
 
 ## One sea, one recipe {#sec:sea-one-recipe}
 
@@ -53,7 +53,7 @@ The account of charge for one kilogram of sea water, in millimoles. The gap at t
 
 The gap is filled by the ions that *can* take a proton: hydrogencarbonate, carbonate twice, borate, and a trace of hydroxide. Their sum is $1.72 + 0.48 + 0.10 + 0.01 = 2.31$, and with more digits exactly 2.304, the gap.
 
-Now read this backwards. The big ions fix the size of the gap. Nothing that carbon dioxide does can change the number of sodium ions. So whatever happens to the carbon in the glass, the ions that fill the gap must always add up to 2.30 mmol of charge. They can trade places with each other. They cannot change their sum.
+Now read this backwards. The big ions fix the size of the gap. Nothing that carbon dioxide does can change the number of sodium ions. So whatever the gas does, and as long as the shell neither grows nor dissolves, the ions that fill the gap must always add up to 2.30 mmol of charge. They can trade places with each other. They cannot change their sum. (A shell that dissolves brings $\ce{Ca^2+}$ and makes the gap larger. @sec:sea-two-knobs follows this.)
 
 @fig:sea-three-views-sea puts the shell into this water. The rest of the chapter plays on this small stage.
 

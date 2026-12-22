@@ -6,7 +6,7 @@ title: One Glass of Sea Water
 A glass of sea water with a shell in it, and the pH of the water at the surface of the sea north of Hawaii. Each dot is one trip of a ship, 339 trips from October 1988 to December 2023. Data of the Hawaii Ocean Time-series [@dore2025].
 :::
 
-Go to a beach and fill a glass from the sea. Pick up a small shell, wash it, and lay it on the bottom of the glass. Now watch.
+Think of a glass that somebody filled from the sea, with a small empty shell on the bottom. You watch it.
 
 Nothing happens. The water is clear and the shell is white. You can come back in the evening, and it will look the same.
 
