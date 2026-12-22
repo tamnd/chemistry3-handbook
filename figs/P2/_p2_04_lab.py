@@ -72,3 +72,12 @@ MEAN = {k: statistics.mean(v) for k, v in DT.items()}
 U_MEAN = SCATTER * 2 ** 0.5 / RUNS ** 0.5                                       # K, for the mean of three runs
 OWN = {k: -CP[k] * MEAN[k] / MOLES[k] / 1000 for k in POWDERS}                  # kJ/mol, what the cup gives
 U_OWN = {k: CP[k] * U_MEAN / MOLES[k] / 1000 for k in POWDERS}
+
+# The numbers that the page prints.
+ORDER = ("NaCl", "Epsom", "Baking", "Dry", "Crystals")
+assert [f"{MEAN[k]:+.1f}" for k in ORDER] == ["-1.3", "-1.4", "-2.8", "+5.3", "-4.5"]
+assert [f"{OWN[k]:.1f} {U_OWN[k]:.1f}" for k in ORDER] == ["3.6 0.2", "17.3 1.0", "18.3 0.5", "-27.5 0.4", "63.5 1.1"]
+assert [f"{DH[k]:.1f}" for k in ORDER] == ["3.3", "17.0", "18.5", "-28.3", "66.7"]
+assert [f"{OWN[k] * 1000 / T0:.0f}" for k in ORDER] == ["12", "58", "61", "-92", "213"]
+assert f"{DH_FAR['Epsom']:.1f} {DS['Dry']:.1f} {DH_FAR['Epsom'] - T0 * DS['Epsom'] / 1000:+.1f}" == "11.8 -73.9 +12.3"
+assert f"{CP['NaCl']:.0f} {U_MEAN:.2f} {1000 / CP['NaCl']:.0f}" == "245 0.08 4"

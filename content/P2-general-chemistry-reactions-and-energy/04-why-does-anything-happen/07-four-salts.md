@@ -10,6 +10,12 @@ Do substances dissolve because they give out heat? You take four white powders f
 
 Write your prediction before you start. The cup with ______ gets warmer, and the cup with ______ gets colder, because ______.
 
+**On the table.** @fig:why-lab-setup has everything. Two light paper cups, one inside the other, hold the water. The scale shows 0.01 g and the thermometer 0.1 °C.
+
+::: figure fig:why-lab-setup {fig=p2-04-lab-setup width=1}
+Everything for the lab, on one scale. The powders and the jug of water stand on the table for an hour before you start, so that all of them have the temperature of the room.
+:::
+
 ::: lab lab:why-four-salts (Four salts in water) {kind=home kit=kitchen,pharmacy,measuring materials="salt 15 g, baking-soda 9 g, washing-soda 15 g 10 %, epsom-salt 15 g, water, gloves 2 pieces, safety-glasses 1 piece"}
 
 You dissolve one powder at a time in 50 g of water and read the thermometer. Each powder gets three runs, so there are twelve in all.
@@ -25,12 +31,6 @@ You dissolve one powder at a time in 50 g of water and read the thermometer. Eac
 - **Under 14 years:** an adult stays at the table.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
-:::
-
-**On the table.** @fig:why-lab-setup has everything. Two light paper cups, one inside the other, hold the water. The scale shows 0.01 g and the thermometer 0.1 °C.
-
-::: figure fig:why-lab-setup {fig=p2-04-lab-setup width=1}
-Everything for the lab, on one scale. The powders and the jug of water stand on the table for an hour before you start, so that all of them have the temperature of the room.
 :::
 
 **One run.**
@@ -108,11 +108,11 @@ The enthalpy from the cup against the one from the table. On the line the two ag
 No reader has sent a result yet. These are the causes that we expect.
 
 - **The washing soda gives a small change, or none.** It may be neither dry nor full of water. Crystals that lie open lose water, and dry powder takes some up. Somewhere between the two, warm and cold cancel.
-- **The temperature creeps and does not stop.** The powder dissolves too slowly. Crush it between two spoons and stir more.
+- **The temperature creeps and does not stop.** The powder dissolves too slowly. Stir more. Baking soda, table salt and Epsom salt can be crushed between two spoons before you weigh them. Do not crush the washing soda, because its dust irritates.
 - **The three runs differ by more than 0.4 K.** The water or the powder was not at the temperature of the room. Wait longer before the next one.
 
 ## Change one thing
 
 - Take 2.50 g and then 7.50 g of table salt. Is the change proportional to the mass?
-- Take citric acid, 5.00 g in 50 g of water. Our table has no value for it, so your cup is the first to tell you.
+- Take citric acid, 5.00 g in 50 g of water. The report behind our table has no value for it, so you find it with your cup. The powder irritates the eyes, so the glasses stay on. It foams with baking soda and washing soda, so it gets a clean cup of its own.
 - Crush the Epsom salt to a fine powder. What changes: the lowest temperature, or the time until you see it?
