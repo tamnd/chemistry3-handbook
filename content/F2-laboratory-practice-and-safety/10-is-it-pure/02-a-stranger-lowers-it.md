@@ -64,7 +64,7 @@ The fall is 1.5 K, and each percent costs 0.72 K, so the melt holds 1.5/0.72 = 2
 
 ## What does not count, and what counts double {#sec:mel-what-counts}
 
-Three kinds of dirt escape the law. Sand is one: it does not dissolve in the melt, its grains lie at the ground of the tube, and the crystals beside them melt as if nobody were there. Only the drop never gets clear. The second kind is a stranger that fits into the crystal. A molecule of nearly the same shape can take a seat, and then it is missing in the melt, and it may even raise the melting temperature. The Japanese pharmacopoeia measures the purity of medicines from their melting, and it names both cases as limits of the method. It also asks for less than about 2 percent of strangers [@jp2016, pp. 70 and 71]. The third kind is gone before the end, because it boils off while the tube gets warm.
+Three kinds of dirt escape the law. Sand is one: it does not dissolve in the melt, its grains lie at the bottom of the tube, and the crystals beside them melt as if nobody were there. Only the drop never gets clear. The second kind is a stranger that fits into the crystal. A molecule of nearly the same shape can take a seat, and then it is missing in the melt, and it may even raise the melting temperature. The Japanese pharmacopoeia measures the purity of medicines from their melting, and it names both cases as limits of the method. It also asks for less than about 2 percent of strangers [@jp2016, pp. 70 and 71]. The third kind is gone before the end, because it boils off while the tube gets warm.
 
 Another kind counts more than you would think.
 
