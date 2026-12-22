@@ -41,7 +41,7 @@ title: Solutions
 
 ::: answer chk:what-r-squared-says
 1. $r^2 = 1 - 2/50 = 0.96$. In the other unit both sums are a million times as large, so $r^2$ is the same.
-2. You cannot tell from $r^2$. Anna's range is ten times as long, and this raises her $r^2$ also if she reads worse. With evenly spaced standards and the same scatter, Binh's rest would be 100 times as large a part of the total as Anna's. It is only four times as large, so Binh's readings scatter less. Ask for the scatter $u$ of both, and for the residuals.
+2. You cannot tell from $r^2$. Anna's range is ten times as long, and this raises her $r^2$ also if she reads worse. With evenly spaced standards and the same scatter, Binh's rest would be about 100 times as large a part of the total as Anna's. It is only four times as large, so Binh's readings scatter less. Ask for the scatter $u$ of both, and for the residuals.
 3. All $y_i$ are equal to their mean, so the total is zero, and the formula says $0/0$. There was nothing for the line to take away, so the question has no answer. The line is still perfect.
 4. The first part, $S_{xx}B^2$, grows with $B^2$, and the rest stays the same. So the rest is a smaller part of the total, and $r^2$ is larger.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure f4-12-two-side-trips from figs/F4/f4-12-two-side-trips.py, function two_side_trips; fig:smi-trips -->
-<metadata id="m3-figure">{"name": "f4-12-two-side-trips", "source": "figs/F4/f4-12-two-side-trips.py", "function": "two_side_trips", "labels": ["fig:smi-trips"], "sha256": "bf9f30079d040f0d945c4dcb16d431f8d9e83c61fc669832be34001051518291", "kind": "drawing", "alt": "Three pictures of a chain that grows. The line is C, C, C in brackets, C, C, C in brackets, C in brackets, C. After the first bracket three carbons are drawn. After the second and the third bracket seven carbons are drawn. After the last letter all eight are there, and the skeleton at the right shows a chain of five with three branches."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-two-side-trips", "source": "figs/F4/f4-12-two-side-trips.py", "function": "two_side_trips", "labels": ["fig:smi-trips"], "sha256": "635af11b4e3c4d97f30df430c61775a0e2319a343e0e1c6ac1bc07fa8ddf38fe", "kind": "drawing", "alt": "Three pictures of a chain that grows. The line is C, C, C in brackets, C, C, C in brackets, C in brackets, C. After the first bracket three carbons are drawn. After the second and the third bracket seven carbons are drawn. After the last letter all eight are there, and the skeleton at the right shows a chain of five with three branches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

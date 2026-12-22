@@ -10,7 +10,11 @@ In 1913 Leonor Michaelis and Maud Menten added an enzyme from yeast to such a so
 $$ \ce{C12H22O11 + H2O -> C6H12O6 + C6H12O6} $$
 :::
 
-The two products have the same formula and different shapes: glucose and fructose. What does an enzyme have that a bare iodide ion does not have? And if you give it more sugar, does it work faster?
+The two products have the same formula and different shapes: glucose and fructose (@fig:cat-sugar-splits). What does an enzyme have that a bare iodide ion does not have? And if you give it more sugar, does it work faster?
+
+::: figure fig:cat-sugar-splits {fig=p2-07-sugar-splits width=1}
+One molecule of water goes in where the two halves meet. The six-sided and the five-sided shape are only signs for the halves. Each stands for a ring with more atoms on it.
+:::
 
 ## A pocket {#sec:cat-pocket}
 
@@ -63,6 +67,12 @@ $$ \ce{E + S <=>[k_1][k_{-1}] ES ->[k_\mathrm{cat}] E + P}. $$
 - Each enzyme has one pocket, and all pockets are the same.
 - There is far more substrate than enzyme, so $[\ce{S}]$ is the same whether we count the bound part or not.
 - We look at the start, where no product is in the way.
+:::
+
+The pocket has one way in and two ways out (@fig:cat-two-states). While as many go in as come out, the number of busy enzymes stays the same.
+
+::: figure fig:cat-two-states {fig=p2-07-two-states width=1}
+The two states of the enzyme. The numbers are an example for one moment: five sugar molecules go in, and two and three come out.
 :::
 
 ::: derivation der:cat-saturation (The rate of an enzyme)
@@ -118,7 +128,11 @@ The derivation speaks of a great crowd of enzymes. This program has ten, and eac
 
 Yeast that was boiled for a minute and has cooled again does nothing in peroxide. No foam comes. The iodide ion has no such trouble. What did the heat do?
 
-The chain of a protein is held in its fold by many weak attractions, most of them weaker than any bond along the chain. Warmth shakes them, and when enough of them give way at once, the fold opens. The atoms are all still there, but the pocket is gone. You see the same in a pan when the white of an egg sets.
+The chain of a protein is held in its fold by many weak attractions, most of them weaker than any bond along the chain. Warmth shakes them, and when enough of them give way at once, the fold opens. The atoms are all still there, but the pocket is gone (@fig:cat-fold-lost). You see the same in a pan when the white of an egg sets.
+
+::: figure fig:cat-fold-lost {fig=p2-07-fold-lost width=1}
+A chain of 44 links in its fold, held by weak attractions (dotted), and the same chain after the heat. No link is cut. It is only a sign: the chain of a real enzyme has hundreds of links and folds in space.
+:::
 
 So warmth does two things to an enzyme. It helps each molecule over the hill, and it spoils the enzyme. Miłek measured both for the catalase of a mould [@milek2018]. The hill of the reaction is low, 12.9 kJ/mol. The loss of the enzyme has a hill of 158.7 kJ/mol. In this experiment the peroxide itself helps to spoil the enzyme, so the loss is faster when there is more of it.
 

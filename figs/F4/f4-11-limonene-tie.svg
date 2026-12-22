@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-limonene-tie from figs/F4/f4-11-limonene-tie.py, function limonene_tie; fig:han-tie -->
-<metadata id="m3-figure">{"name": "f4-11-limonene-tie", "source": "figs/F4/f4-11-limonene-tie.py", "function": "limonene_tie", "labels": ["fig:han-tie"], "sha256": "6097bf9fa129f6d8de0c1b6cfe3d36e540e7c6a0f3876649101093ccec786ae6", "kind": "drawing", "alt": "The skeletal formula of limonene with the ranks beside the four neighbours of its centre, and a table with four rows. All three carbon atoms are equal in the first sphere. In the second, the group outside the ring has C, C, C and rank 1, and both arms of the ring have C, H, H. In the third, the arm toward the double bond has C, C, H and rank 2, the other has C, H, H and rank 3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-limonene-tie", "source": "figs/F4/f4-11-limonene-tie.py", "function": "limonene_tie", "labels": ["fig:han-tie"], "sha256": "b7cdcb475929a6d26ea9c76dffc5368407cf309727cd1270d9c6602766f742c6", "kind": "drawing", "alt": "The skeletal formula of limonene with the ranks beside the four neighbours of its centre, and a table with four rows. All three carbon atoms are equal in the first sphere. In the second, the group outside the ring has C, C, C and rank 1, and both arms of the ring have C, H, H. In the third, the arm toward the double bond has C, C, H and rank 2, the other has C, H, H and rank 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

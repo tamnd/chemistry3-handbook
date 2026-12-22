@@ -4,7 +4,7 @@ title: Reading back
 
 Up to now we knew the $x$ and read the $y$. For the label of C05 we need the way back. The instrument gave the ratio 0.9918, and we ask for the fraction that belongs to it.
 
-Chemists do this every day. An instrument does not count particles. It gives a voltage, a colour, a mass or a time, and something must turn this signal into an amount. So you take a few samples whose amounts you know. They are called standards. You read them, you find the line, and then you read the unknown (@fig:fit-three-views-line). The whole work is called a calibration, and volume P2 did one with a phone and blue glasses (@sec:sol-known-glasses).
+Chemists do this every day. Most instruments do not count particles. They give a voltage, a colour, a mass or a time, and something must turn this signal into an amount. So you take a few samples whose amounts you know. They are called standards. You read them, you find the line, and then you read the unknown (@fig:fit-three-views-line). The whole work is called a calibration, and volume P2 did one with a phone and blue glasses (@sec:sol-known-glasses).
 
 ::: figure fig:fit-three-views-line {fig=f3-09-three-views-line width=1}
 A calibration in three views. The glasses get darker, because the same volume holds more particles of dye. Four known glasses give four points, and the points give the two numbers $A$ and $B$. The numbers of particles are for the drawing only; a real glass has far more.
@@ -72,7 +72,7 @@ The last term in @eq:fit-read-back grows with the distance from the mean of the 
 The uncertainty of a value read back, against its place. The numbers $u$, $B$ and $S_{xx}$ are those of the gas standards. "One reading" is a reading as good as the mean of ten runs. Computed with @eq:fit-read-back.
 :::
 
-In the middle the line is worth 0.016, at the last standards 0.027, and at 30 or 70 it is 0.047. Beyond the last standard there is a second danger, and no formula shows it. No point tells you if the line goes on straight there. The blue glasses of P2 do not: above a certain strength the line bends (@sec:sol-too-dark). So put your standards on both sides of the unknown. If the unknown is too strong, dilute it and read it again.
+In the middle the line brings a doubt of 0.016, at the last standards 0.027, and at 30 or 70 it is 0.047. Beyond the last standard there is a second danger, and no formula shows it. No point tells you if the line goes on straight there. The blue glasses of P2 do not: above a certain strength the line bends (@sec:sol-too-dark). So put your standards on both sides of the unknown. If the unknown is too strong, dilute it and read it again.
 
 ## One more standard, or one more reading? {#sec:fit-one-more}
 
@@ -84,11 +84,11 @@ What stands under the root of @eq:fit-read-back for four plans. The standards ar
 
 Someone with five standards who reads the unknown once has $1 + \frac{1}{5}$ under the root. Five more standards make it $1 + \frac{1}{10}$, and the uncertainty falls by only 4 percent. Five more readings of the unknown make it $\frac{1}{6} + \frac{1}{5}$, and it falls by 45 percent. The largest piece is the one to work on. This is the rule for squares that add, and you know it from @sec:sca-squares-add.
 
-But do not go on for ever. When the unknown has been read as often as there are standards, the pieces are equal, and further readings help less and less. And there are errors that no reading shows.
+But do not go on for ever. When an unknown in the middle has been read as often as there are standards, the two pieces are equal, and further readings help less and less. And there are errors that no reading shows.
 
 ## What the label says {#sec:fit-label}
 
-The label of C05 says 49.52 µmol/mol, the same number as ours. But NIST gives it a range from 49.13 to 49.91, for 95 cases in 100 [@possolo2015, example E18]. This is more than eight times as wide as two of our uncertainties. Did we make a mistake?
+The label of C05 says 49.52 µmol/mol, the same number as ours. But NIST gives it a range from 49.13 to 49.91, for 95 cases in 100 [@possolo2015, example E18]. This is 0.39 to each side, and two of our uncertainties are only 0.046. Did we make a mistake?
 
 We answered a smaller question. Our 0.023 says how well the ratio of that week was read back on that line. A label must hold for years. Gas in a cylinder changes slowly, and from experience NIST gives this a standard uncertainty of 0.19 µmol/mol. It is the largest piece by far. No reading of that week can show it, and no formula of this chapter knows about it.
 
