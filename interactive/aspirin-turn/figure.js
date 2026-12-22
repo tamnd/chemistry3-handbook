@@ -2,7 +2,7 @@
    slider changes only the place where the reaction happens. The places are those of structures/salicylic-acid.yaml and
    structures/aspirin.yaml, calculated shapes; aspirin is turned as a whole. */
 chbFigure("aspirin-turn", (function () {
-  var S = chbSpace, W = 420, H = 240, SCALE = 27;
+  var S = chbSpace, W = 420, H = 264, SCALE = 23;
   var ACID = { atoms: [["O", 2.617, -1.061, 0.27], ["C", 1.983, -0.019, 0.278], ["O", 2.578, 1.169, 0.474],
       ["C", 0.52, 0.068, 0.08], ["C", -0.145, 1.302, 0.102], ["C", -1.528, 1.359, -0.088], ["C", -2.253,
       0.187, -0.3], ["C", -1.599, -1.044, -0.324], ["C", -0.219, -1.105, -0.135], ["O", 0.34, -2.355, -0.174],
@@ -34,7 +34,7 @@ chbFigure("aspirin-turn", (function () {
       return { n: pick(v).atoms.length, g: g, gram: 2 * g / molar(ACID), say: v.pick === 1 ? "acid" : "aspirin" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 84, scale: SCALE };
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 119, scale: SCALE };
       var patch = NEW[v.pick].map(function (i) {
         var a = pick(v).atoms[i], p = S.place([a[1], a[2], a[3]], o);
         return '<circle cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2(SCALE * (a[0] === "H" ? 0.55 : 0.75)) + '" fill="#F5C518"/>';
