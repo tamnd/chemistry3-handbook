@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="139.54pt" viewBox="0 0 372.4 139.54">
 <!-- figure p1-12-order-length-energy from figs/P1/p1-12-order-length-energy.py, function order_length_energy; fig:mag-order-length-energy -->
-<metadata id="m3-figure">{"name": "p1-12-order-length-energy", "source": "figs/P1/p1-12-order-length-energy.py", "function": "order_length_energy", "labels": ["fig:mag-order-length-energy"], "sha256": "7b1f3c33844986dd71e779d4131493df85e64d544642d709134c48e76ed4de34", "kind": "graph", "alt": "Two graphs against the bond order 1, 2 and 3 for F2, O2 and N2. The length falls: 141.2, 120.8 and 109.8 picometres. The energy to break the bond rises: 158.8, 498.4 and 945.4 kilojoules per mole. The points do not lie on straight lines through zero."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-order-length-energy", "source": "figs/P1/p1-12-order-length-energy.py", "function": "order_length_energy", "labels": ["fig:mag-order-length-energy"], "sha256": "3c73dc9758e0aa32a06e478a33ce1f179adb2bf42cf74c6d381348ea4f4ce210", "kind": "graph", "alt": "Two graphs against the bond order 1, 2 and 3 for F2, O2 and N2. The length falls: 141.2, 120.8 and 109.8 picometres. The energy to break the bond rises: 158.8, 498.4 and 945.4 kilojoules per mole. The points do not lie on straight lines through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

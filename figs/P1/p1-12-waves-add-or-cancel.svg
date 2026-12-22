@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.45pt" height="171.14pt" viewBox="0 0 357.45 171.14">
 <!-- figure p1-12-waves-add-or-cancel from figs/P1/p1-12-waves-add-or-cancel.py, function waves_add_or_cancel; fig:mag-waves-add-or-cancel -->
-<metadata id="m3-figure">{"name": "p1-12-waves-add-or-cancel", "source": "figs/P1/p1-12-waves-add-or-cancel.py", "function": "waves_add_or_cancel", "labels": ["fig:mag-waves-add-or-cancel"], "sha256": "f72e3d441d3a337cb4aafc21c05e054c5bb17ce60476092d149dbfe397fbee39", "kind": "orbital", "alt": "Six small graphs. In three columns two nuclei come nearer, 300, 200 and 106 pm. In the upper row two waves of the same sign add, and the cloud fills the place between the nuclei more and more. In the lower row one wave is turned over, and in the middle between the nuclei the cloud is zero at each distance."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-waves-add-or-cancel", "source": "figs/P1/p1-12-waves-add-or-cancel.py", "function": "waves_add_or_cancel", "labels": ["fig:mag-waves-add-or-cancel"], "sha256": "84425ee1414ef495deb9b6c2e0c58ed3554dbd7062c755854e16f4cdbf6dea70", "kind": "orbital", "alt": "Six small graphs. In three columns two nuclei come nearer, 300, 200 and 106 pm. In the upper row two waves of the same sign add, and the cloud fills the place between the nuclei more and more. In the lower row one wave is turned over, and in the middle between the nuclei the cloud is zero at each distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

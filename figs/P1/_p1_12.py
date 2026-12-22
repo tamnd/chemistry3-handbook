@@ -177,3 +177,84 @@ def p_dots(d, head_on, sign, count, seed=12, box=230.0):
         ok = rng.uniform(0, top, size=len(q)) < w * w
         out += [(a, b, s) for (a, b, _), s in zip(q[ok], w[ok], strict=True)]
     return out[:count]
+
+
+# A mix of one s wave and one p wave of the same size. w is the share of s in the electron, 1 - w that of p.
+def amplitude(w, cosine):
+    """The height of the mix in a direction, against that of the s wave; cosine is measured from the axis of the mix."""
+    return math.sqrt(w) + math.sqrt(3 * (1 - w)) * cosine
+
+
+def mix_angle(w):
+    """The angle in degrees between two equal mixes on one atom."""
+    return math.degrees(math.acos(-w / (1 - w)))
+
+
+def in_front(w):
+    """The share of the electron in the half of space towards which the mix points."""
+    return (1 + math.sqrt(3 * w * (1 - w))) / 2
+
+
+assert [round(mix_angle(w), 1) for w in (0, 1 / 4, 1 / 3, 1 / 2)] == [90.0, 109.5, 120.0, 180.0]
+assert in_front(1 / 4) == 0.875 and in_front(0) == 0.5
+# the share in front once more, by a sum over the directions
+_u = (np.arange(200000) + 0.5) / 100000 - 1
+_f = (0.5 + 1.5 * _u) ** 2
+assert abs(_f[_u > 0].sum() / _f.sum() - 0.875) < 1e-6
+
+
+def hull(points):
+    """The outline round points of the plane."""
+    pts = sorted({(round(float(a), 5), round(float(b), 5)) for a, b in points})
+
+    def half(seq):
+        out = []
+        for p in seq:
+            while len(out) > 1 and ((out[-1][0] - out[-2][0]) * (p[1] - out[-2][1])
+                                    - (out[-1][1] - out[-2][1]) * (p[0] - out[-2][0])) <= 0:
+                out.pop()
+            out.append(p)
+        return out[:-1]
+    return half(pts) + half(pts[::-1])
+
+
+def turned(v, turn, tilt):
+    """A direction (x right, y up, z towards the reader) after a turn about y and a tilt towards the reader."""
+    a, b = math.radians(turn), math.radians(tilt)
+    x, y, z = v
+    x, z = x * math.cos(a) + z * math.sin(a), -x * math.sin(a) + z * math.cos(a)
+    return np.array([x, y * math.cos(b) - z * math.sin(b), y * math.sin(b) + z * math.cos(b)])
+
+
+def body(c, at, w, axis, k, back=True, colors=(DOWN, UP), light=0.55, width=0.8, stick=0.0):
+    """The mix as a solid round its axis: the length in each direction is the chance to find the electron in it, k cm for
+    the chance in a ball. The part with the plus sign has the first colour, the part with the minus sign the second.
+    stick: how far a line along the axis goes beyond the tip of the large part."""
+    e = np.asarray(axis, float) / np.linalg.norm(axis)
+    side = np.cross(e, (0.0, 0.0, 1.0) if abs(e[2]) < 0.9 else (1.0, 0.0, 0.0))
+    side /= np.linalg.norm(side)
+    third = np.cross(e, side)
+    flat = abs(e[2]) < 1e-9             # the axis lies in the page: the outline is the section, not the hull
+    rounds = (0.0, math.pi) if flat else np.linspace(0, 2 * math.pi, 37)
+    if flat:
+        side, third = np.array([-e[1], e[0], 0.0]), np.array([0.0, 0.0, 1.0])
+    parts = {0: [], 1: []}
+    for t in rounds:
+        run = {0: [], 1: []}
+        for v in np.linspace(0, math.pi, 181):
+            a = amplitude(w, math.cos(v))
+            p = math.cos(v) * e + math.sin(v) * (math.cos(t) * side + math.sin(t) * third)
+            run[0 if a >= 0 else 1].append(k * a * a * p)
+        for i in run:
+            parts[i] += run[i] if t == 0 or not flat else run[i][::-1]
+    for i in [1, 0] if e[2] >= 0 else [0, 1]:
+        if parts[i] and (i == 0 or back) and max(float(np.linalg.norm(q)) for q in parts[i]) > 0.02:
+            out = [(q[0], q[1]) for q in parts[i]] if flat else hull([(q[0], q[1]) for q in parts[i]])
+            c.path([(at[0] + q[0], at[1] + q[1]) for q in out], closed=True, fill=tint(colors[i], light), color=colors[i],
+                   width=width)
+    if stick:
+        q = e * (k * amplitude(w, 1) ** 2 + stick)
+        c.segment(at, (at[0] + q[0], at[1] + q[1]), color="ink", width=1.1)
+
+
+CORNERS = [np.array(v) / math.sqrt(3) for v in ((1, 1, 1), (-1, -1, 1), (-1, 1, -1), (1, -1, -1))]

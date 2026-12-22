@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.27pt" height="139.14pt" viewBox="0 0 362.27 139.14">
 <!-- figure p1-12-o2-ions-lengths from figs/P1/p1-12-o2-ions-lengths.py, function ions; fig:mag-o2-ions-lengths -->
-<metadata id="m3-figure">{"name": "p1-12-o2-ions-lengths", "source": "figs/P1/p1-12-o2-ions-lengths.py", "function": "ions", "labels": ["fig:mag-o2-ions-lengths"], "sha256": "f11bb769294b54d440435d6f2ce7fb95e346a05e0c87b78c14dec56dd933d5df", "kind": "graph", "alt": "A graph of the distance between the two oxygen nuclei against the number of electrons in the pi star orbitals. One electron, O2 plus, order two and a half: 111.6 picometres. Two, O2: 120.8. Three, O2 minus: 135. Four, the peroxide in H2O2: 145.2. The length grows with each electron."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-o2-ions-lengths", "source": "figs/P1/p1-12-o2-ions-lengths.py", "function": "ions", "labels": ["fig:mag-o2-ions-lengths"], "sha256": "882b6eab145900ef57a6c8cfbfd80f179e897f6314c0ae2f6a9ddfef2332757c", "kind": "graph", "alt": "A graph of the distance between the two oxygen nuclei against the number of electrons in the pi star orbitals. One electron, O2 plus, order two and a half: 111.6 picometres. Two, O2: 120.8. Three, O2 minus: 135. Four, the peroxide in H2O2: 145.2. The length grows with each electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

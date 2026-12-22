@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.56pt" height="135.82pt" viewBox="0 0 386.56 135.82">
 <!-- figure p1-12-n2-and-o2 from figs/P1/p1-12-n2-and-o2.py, function n2_and_o2; fig:mag-n2-and-o2 -->
-<metadata id="m3-figure">{"name": "p1-12-n2-and-o2", "source": "figs/P1/p1-12-n2-and-o2.py", "function": "n2_and_o2", "labels": ["fig:mag-n2-and-o2"], "sha256": "6b5baaa54930277b37fac6d80b26f9b5c686fb6befdc6da2858971405762dff3", "kind": "energy-profile", "alt": "Two level diagrams side by side. In N2 six electrons fill the two pi levels and the sigma level, and the two pi star levels are empty: order 3, no single electron. In O2 eight electrons fill sigma and the two pi levels, and each of the two pi star levels has one electron with the arrow up: order 2, two single electrons."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-n2-and-o2", "source": "figs/P1/p1-12-n2-and-o2.py", "function": "n2_and_o2", "labels": ["fig:mag-n2-and-o2"], "sha256": "76d2a3ea8db79d4b47a8e3b8757c07c435beb30928c4c2092c944263a4faa84f", "kind": "energy-profile", "alt": "Two level diagrams side by side. In N2 six electrons fill the two pi levels and the sigma level, and the two pi star levels are empty: order 3, no single electron. In O2 eight electrons fill sigma and the two pi levels, and each of the two pi star levels has one electron with the arrow up: order 2, two single electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

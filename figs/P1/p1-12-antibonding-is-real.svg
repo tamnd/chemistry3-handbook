@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.95pt" height="117.51pt" viewBox="0 0 378.95 117.51">
 <!-- figure p1-12-antibonding-is-real from figs/P1/p1-12-antibonding-is-real.py, function real; fig:mag-antibonding-is-real -->
-<metadata id="m3-figure">{"name": "p1-12-antibonding-is-real", "source": "figs/P1/p1-12-antibonding-is-real.py", "function": "real", "labels": ["fig:mag-antibonding-is-real"], "sha256": "f1150a16a7300b80e997e3d5ec306d1ffb44deed8bdd04bff20c6500dd103509", "kind": "energy-profile", "alt": "Three frames of the ion H2 plus. First the electron is in the lower level and a photon arrives. Then the electron is in the upper level, at the same distance of the nuclei, and arrows on the nuclei point apart. Last a hydrogen atom and a bare proton fly away from each other."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-antibonding-is-real", "source": "figs/P1/p1-12-antibonding-is-real.py", "function": "real", "labels": ["fig:mag-antibonding-is-real"], "sha256": "de279e2b361ecdac52a7dbde3cee14d6071d83d72e587dfa79e5c2b81e73ee3c", "kind": "energy-profile", "alt": "Three frames of the ion H2 plus. First the electron is in the lower level and a photon arrives. Then the electron is in the upper level, at the same distance of the nuclei, and arrows on the nuclei point apart. Last a hydrogen atom and a bare proton fly away from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

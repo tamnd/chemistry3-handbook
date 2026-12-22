@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.82pt" height="123.02pt" viewBox="0 0 342.82 123.02">
 <!-- figure p1-12-two-waves from figs/P1/p1-12-two-waves.py, function two_waves; fig:mag-two-waves -->
-<metadata id="m3-figure">{"name": "p1-12-two-waves", "source": "figs/P1/p1-12-two-waves.py", "function": "two_waves", "labels": ["fig:mag-two-waves"], "sha256": "48c655f71b36c3566e99efd4b4caccf682927372ce4e1ec050c7fd72abad1a52", "kind": "orbital", "alt": "Two curves on the left. One is a hill with a sharp top at the nucleus, marked plus. The other is the same hill turned down, marked minus. An arrow, the square, leads from both to one and the same hill on the right, the cloud."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-two-waves", "source": "figs/P1/p1-12-two-waves.py", "function": "two_waves", "labels": ["fig:mag-two-waves"], "sha256": "035b93f51793d1436431f653c0c9e61a78eca49e4018141bb891e6a46a8a7d89", "kind": "orbital", "alt": "Two curves on the left. One is a hill with a sharp top at the nucleus, marked plus. The other is the same hill turned down, marked minus. An arrow, the square, leads from both to one and the same hill on the right, the cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

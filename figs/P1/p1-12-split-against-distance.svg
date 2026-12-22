@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.98pt" height="207.51pt" viewBox="0 0 350.98 207.51">
 <!-- figure p1-12-split-against-distance from figs/P1/p1-12-split-against-distance.py, function split; fig:mag-split-against-distance -->
-<metadata id="m3-figure">{"name": "p1-12-split-against-distance", "source": "figs/P1/p1-12-split-against-distance.py", "function": "split", "labels": ["fig:mag-split-against-distance"], "sha256": "28af719d5855ae93ac240ecbe8c72a027cc8dd09671400252c39f5e072ead37a", "kind": "graph", "alt": "Two curves of energy against the distance of the nuclei of H2 plus, from 0 to 420 pm. Far away both are at zero. The curve of the difference rises all the way to the left. The curve of the sum falls to minus 1.76 eV at 132 pm and then goes up. A dot shows the measured ion: 105 pm and minus 2.65 eV."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-split-against-distance", "source": "figs/P1/p1-12-split-against-distance.py", "function": "split", "labels": ["fig:mag-split-against-distance"], "sha256": "7a47a214e2f29398368eddd388064bc4d548a40b54743ec2827eb8ff6f32f3b3", "kind": "graph", "alt": "Two curves of energy against the distance of the nuclei of H2 plus, from 0 to 420 pm. Far away both are at zero. The curve of the difference rises all the way to the left. The curve of the sum falls to minus 1.76 eV at 132 pm and then goes up. A dot shows the measured ion: 105 pm and minus 2.65 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

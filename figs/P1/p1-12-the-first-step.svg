@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.93pt" height="151.26pt" viewBox="0 0 328.93 151.26">
 <!-- figure p1-12-the-first-step from figs/P1/p1-12-the-first-step.py, function first_step; fig:mag-the-first-step -->
-<metadata id="m3-figure">{"name": "p1-12-the-first-step", "source": "figs/P1/p1-12-the-first-step.py", "function": "first_step", "labels": ["fig:mag-the-first-step"], "sha256": "5dbee207f2aa51f7c9ffd32c8a858b45d0a4f0ca08599da9ae948b141a58d7ee", "kind": "energy-profile", "alt": "Three levels of energy. Hydrogen and oxygen stand at zero. A step up of 243 kilojoules per mole leads to a hydrogen atom and HO2. Far below zero, at minus 242, stand water and half a molecule of oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-the-first-step", "source": "figs/P1/p1-12-the-first-step.py", "function": "first_step", "labels": ["fig:mag-the-first-step"], "sha256": "32fb6176e3be6e7980ef749290ec4ee43e1d3955685a39a3bf29c766d8f82d10", "kind": "energy-profile", "alt": "Three levels of energy. Hydrogen and oxygen stand at zero. A step up of 243 kilojoules per mole leads to a hydrogen atom and HO2. Far below zero, at minus 242, stand water and half a molecule of oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

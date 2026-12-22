@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.98pt" height="143.16pt" viewBox="0 0 340.98 143.16">
 <!-- figure p1-12-nitrogen-falls-oxygen-stays from figs/P1/p1-12-nitrogen-falls-oxygen-stays.py, function falls_and_stays; fig:mag-nitrogen-falls-oxygen-stays -->
-<metadata id="m3-figure">{"name": "p1-12-nitrogen-falls-oxygen-stays", "source": "figs/P1/p1-12-nitrogen-falls-oxygen-stays.py", "function": "falls_and_stays", "labels": ["fig:mag-nitrogen-falls-oxygen-stays"], "sha256": "9873ce8360dc9ceaa62f5d82676e0a9352ebfb2c432df7a2ffe335ee1cf5d3ca", "kind": "apparatus", "alt": "Two drawings of a magnet with two poles. On the left liquid nitrogen runs from a vessel through the gap and falls out below; one arrow, the weight, points down. On the right liquid oxygen forms a pale blue bridge from pole to pole; the arrow of the weight points down and an equal arrow of the magnet points up."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-nitrogen-falls-oxygen-stays", "source": "figs/P1/p1-12-nitrogen-falls-oxygen-stays.py", "function": "falls_and_stays", "labels": ["fig:mag-nitrogen-falls-oxygen-stays"], "sha256": "4dfc7100f30cdbf62d52c4f8f6d6bb20cc11eb9169a04c5edb2c04fe0cd737ab", "kind": "apparatus", "alt": "Two drawings of a magnet with two poles. On the left liquid nitrogen runs from a vessel through the gap and falls out below; one arrow, the weight, points down. On the right liquid oxygen forms a pale blue bridge from pole to pole; the arrow of the weight points down and an equal arrow of the magnet points up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
