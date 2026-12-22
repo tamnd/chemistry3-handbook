@@ -88,7 +88,7 @@ And how much does the fast step matter? Compare the time until half of the start
 | --- | --- | --- | --- | --- |
 | Half of the start is C after, h | 1.678 | 0.798 | 0.703 | 0.693 |
 
-With a ratio of 100 you are 1.4 percent off if you forget the fast step. With a ratio of 10 it is 15 percent. And with two equal steps no step is *the* slow one, and you may not forget either. In P2 Chapter 6 the slow step got its name, the rate-determining step (@def:fas-rate-determining-step). Here you see how much slower it has to be for the accuracy that you need.
+With a ratio of 100 you are 1.4 percent off if you forget the fast step. With a ratio of 10 it is 13 percent, and the time that you give is too short. And with two equal steps no step is *the* slow one, and you may not forget either. In P2 Chapter 6 the slow step got its name, the rate-determining step (@def:fas-rate-determining-step). Here you see how much slower it has to be for the accuracy that you need.
 
 One warning belongs here. All of this holds for steps that go forward only. If B can go back to A, then the order does matter, as in the example with $\ce{N2O5}$ in @sec:fas-not-the-first.
 
