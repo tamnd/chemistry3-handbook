@@ -28,7 +28,7 @@ Compare the two labels in @fig:nam-caustic. The first words look like brothers. 
 The hazard field of a label says in fixed words what a substance can do [@pubchem2026]. "Danger" is the stronger of the two signal words, "Warning" the weaker one.
 :::
 
-Even a machine falls for the word. When we looked, the record of washing soda in PubChem had this sentence near the top: "Soda is a beverage consisting of carbonated water and a flavoring." Somebody, or some program, had matched the word and not the substance. Do not drink washing soda because a database calls it a beverage.
+Even a machine falls for the word. The record of washing soda in PubChem had an odd sentence near the top when we looked. It says: "Soda is a beverage consisting of carbonated water and a flavoring." Somebody, or some program, had matched the word and not the substance. Do not drink washing soda because a database calls it a beverage.
 
 And the code on the packet of biscuits? In @fig:nam-four-labels it was E 500(ii), and the small (ii) matters. In the list of food additives, E 500(i) is sodium carbonate. That is the substance of washing soda, made clean enough for food. E 500(ii) is sodium hydrogencarbonate. Many packets print only "E 500". Then you know the family, and not the member.
 
