@@ -20,7 +20,8 @@ No chemical is used here, so there is no pictogram. The dangers are strong light
 
 - **Never the sun, and never a laser.** Not through the box, not through the film and not on a disc. Such light can harm your eyes for life. Work after sunset, so that no sun can fall into the box. A laser pointer stays out of the room.
 - **Lamps.** Use a room lamp with a white cover, half a metre from the slit. Do not look into a bare LED or the light of a phone from near. Nobody opens a lamp or touches its wires.
-- **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a metal lid and a cup of water beside it. **Nobody pours water on burning wax**, because the water throws hot wax about and makes the flame larger. If the candle burns too high, the adult puts the metal lid over it. The water is only for paper that burns. The box is made of paper and burns, so it stands on another table, one metre away. No curtain, no other paper and no rubbing alcohol are near the flame. Tie long hair back.
+- **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a metal lid and a cup of water beside it. The box is made of paper and burns, so it stands on another table, one metre away. No curtain, no other paper and no rubbing alcohol are near the flame. Tie long hair back.
+- **No water on burning wax.** Nobody pours water on it, because the water throws hot wax about and makes the flame larger. If the candle burns too high, the adult puts the metal lid over it. The water is only for paper that burns.
 - **Cutting.** An adult cuts the holes in the box.
 - **A disc only if you have no film, and only whole.** Nobody cuts, breaks or peels it, because its pieces have edges like a knife. Do not use a disc with a crack.
 - **The street lamp.** Look at it from inside, through a closed window.
