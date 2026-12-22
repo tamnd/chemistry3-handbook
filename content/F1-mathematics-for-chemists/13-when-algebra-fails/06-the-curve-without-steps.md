@@ -12,7 +12,7 @@ You have computed that the pH of lemon juice climbs with the soda and makes no j
 
 Write down your predictions first. Glass 1 has no soda, and the paper will read ______. Between two neighbouring glasses the pH rises by at most ______. It will rise most between glass ______ and glass ______.
 
-::: lab lab:num-lemon (Six glasses and one lemon) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="fruit 250 g, baking-soda 10 g, water, coffee-filter 1 piece, ph-paper 20 pieces, syringe 3 pieces, safety-glasses 2 pieces"}
+::: lab lab:num-lemon (Six glasses and one lemon) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="fruit 250 g, baking-soda 10 g, water, coffee-filter 1 piece, ph-paper 20 pieces, syringe 3 pieces, safety-glasses 3 pieces"}
 
 You mix the same lemon juice with more and more baking soda, and read the pH with paper. Plan one hour.
 
@@ -23,18 +23,20 @@ The pictogram is the exclamation mark. Here it stands for the acid of the lemon,
 - **Wear:** everybody at the table wears safety glasses, the adult too, from the cut of the first lemon to the last rinse. The foam throws small drops up.
 - **Keep all vessels open.** The six glasses together make almost half a litre of gas, and a closed vessel can burst. Never do this in a bottle, a tube or a jar with a lid. Never pull juice and soda solution into one syringe.
 - **An adult** cuts the lemons.
+- **Small children:** no small child is at the table, and somebody stays with the glasses until they are empty. The caps of the syringes are small parts that a child can choke on, so they go into the bin first.
+- **Hands:** wash them after the pressing, because lemon juice hurts in a small cut.
 - **Never mix with a cleaning product.** You need the things of the list and nothing else.
-- **Not for drinking.** The glasses look like lemonade and are none. Write NOT A DRINK on each. Nobody drinks from them or tastes the juice, and the glasses, the jar and the syringes do not go back to the kitchen.
-- **The battery of the scale:** some kitchen scales have a button battery in them. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed. If a child has swallowed one, call the emergency number at once.
+- **Not for drinking.** The glasses look like lemonade and are none. Write NOT A DRINK on each. Nobody drinks from them or tastes the juice. The glasses, the jar, the cup, the spoon and the syringes do not go back to the kitchen.
+- **The battery of the scale:** some kitchen scales have a button battery in them. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the weighing the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once.
 - **A spill:** wipe it with a wet cloth.
-- **Throw away:** pour one glass after another into the sink while the water runs, and the rest of the soda solution at the end. It can foam once more. The paper and the lemon peel go into the bin.
+- **Throw away:** first look that no cleaning product is in the sink, because an acid and a bleach cleaner give a poisonous gas. Then pour one glass after another into the sink while the water runs, then the rest of the lemon juice, and the rest of the soda solution at the end. It can foam once more. The paper and the lemon peel go into the bin.
 - **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
 - **Under 14 years:** an adult stays at the table.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
-**On the table.** @fig:num-kitchen-setup has everything. The six glasses are clear and tall and hold 250 mL or more. They get only 30 mL each, because the foam needs the rest. You also need a cup for the juice, a jar for the soda solution, a spoon and a kitchen scale.
+**On the table.** @fig:num-kitchen-setup has everything. The six glasses are clear and tall and hold 250 mL or more. They get only 30 mL each, because the foam needs the rest. You also need a cup for the juice, a jar for the soda solution, a spoon, a kitchen scale, and safety glasses, one for each person.
 
 ::: figure fig:num-kitchen-setup {fig=f1-13-kitchen-setup width=1}
 Everything for the six glasses, on one scale. The liquid in each glass is low, since most of the glass is for the foam.
@@ -114,6 +116,8 @@ No reader has sent a result yet, so these are causes that we expect.
 - **Two strips from one glass differ.** Perhaps the glass was not stirred. Stir it, and take two new strips.
 
 ## Change one thing
+
+The same safety box holds for each new glass.
 
 - Make glasses 4, 5 and 6 with juice from a bottle. How much citric acid does it hold, compared with your lemon?
 - Make a glass with 5 mL of soda solution. Compute it first, with the table of $z$.
