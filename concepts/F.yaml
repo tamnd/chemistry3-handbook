@@ -774,21 +774,21 @@
     en: t-test
   forms:
     en: [t-tests]
-  home: F3/08-comparing-two-means
+  home: F3/08-comparing-two-means/04-two-groups
   prerequisites: [standard-deviation-of-the-mean]
 - id: p-value
   term:
     en: p-value
   forms:
     en: [p-values]
-  home: F3/08-comparing-two-means
-  prerequisites: [t-test]
+  home: F3/08-comparing-two-means/02-shuffle-the-labels
+  prerequisites: []
 - id: paired-comparison
   term:
     en: paired comparison
   forms:
     en: [paired comparisons]
-  home: F3/08-comparing-two-means
+  home: F3/08-comparing-two-means/05-pairs
   prerequisites: [t-test]
 - id: least-squares
   term:
@@ -1037,12 +1037,12 @@
     en: suffix
   forms:
     en: [suffixes]
-  home: F4/09-groups
+  home: F4/09-groups/01-a-group-is-a-place
   prerequisites: [systematic-name]
 - id: order-of-groups
   term:
     en: order of groups
-  home: F4/09-groups
+  home: F4/09-groups/04-who-gets-the-ending
   prerequisites: [suffix-of-a-name]
 - id: ortho-meta-para
   term:
