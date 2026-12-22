@@ -9,7 +9,7 @@ A wrong arrow is drawn with `bent` of _o1 in the colour of the wrong. No record 
 
 import numpy as np
 
-from _o1 import RIGHT, STRUT, WRONG, bent, cross, hook, page, state, tint
+from _o1 import RIGHT, STRUT, WRONG, bent, cross, hook, page, put, state, tint
 
 from chb.figlib import molecules
 
@@ -97,5 +97,5 @@ def strip(c, x0, y0, x1, y1, fields):
     return at
 
 
-__all__ = ["RED", "RIGHT", "STRUT", "WRONG", "YELLOW", "bent", "bubble", "cross", "hook", "lone", "middle", "outer", "page", "ring",
+__all__ = ["RED", "RIGHT", "STRUT", "WRONG", "YELLOW", "bent", "bubble", "cross", "hook", "lone", "middle", "outer", "page", "put", "ring",
            "state", "step", "strip", "table", "tint", "under", "way", "words"]
