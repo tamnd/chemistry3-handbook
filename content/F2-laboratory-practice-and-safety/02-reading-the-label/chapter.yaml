@@ -1,7 +1,7 @@
 title: Reading the Label
 budget: 36
 concepts: [ghs-pictogram, signal-word, hazard-statement, safety-data-sheet, flash-point, flammable-range]
-figures: [f2-02-two-labels-one-name, f2-02-what-a-chemist-reads-first, f2-02-nine-pictures, f2-02-flame-at-home, f2-02-flame-over-circle, f2-02-bottle-under-pressure, f2-02-metal-and-skin, f2-02-skull-against-mark, f2-02-star-on-the-chest, f2-02-tree-and-fish, f2-02-picture-is-a-kind, f2-02-which-picture, f2-02-danger-or-warning, f2-02-code-in-three, f2-02-h-and-p, f2-02-label-anatomy, f2-02-strength-of-vinegar, f2-02-small-label, f2-02-sixteen-drawers, f2-02-sheet-page-one, f2-02-five-facts-route, f2-02-sheet-page-nine, f2-02-two-sheets-disagree, f2-02-what-the-sheet-does-not-know, f2-02-old-sheet, f2-02-air-over-a-liquid, f2-02-flash-points-on-a-scale, f2-02-flash-and-room, f2-02-ln-p-line, f2-02-three-views-vapour, f2-02-vapour-runs-low, f2-02-seven-weeks-in-2014]
+figures: [f2-02-two-labels-one-name, f2-02-what-a-chemist-reads-first, f2-02-nine-pictures, f2-02-flame-at-home, f2-02-flame-over-circle, f2-02-bottle-under-pressure, f2-02-metal-and-skin, f2-02-skull-against-mark, f2-02-star-on-the-chest, f2-02-tree-and-fish, f2-02-picture-is-a-kind, f2-02-which-picture, f2-02-danger-or-warning, f2-02-code-in-three, f2-02-h-and-p, f2-02-label-anatomy, f2-02-strength-of-vinegar, f2-02-small-label, f2-02-sixteen-drawers, f2-02-sheet-page-one, f2-02-five-facts-route, f2-02-sheet-page-nine, f2-02-two-sheets-disagree, f2-02-what-the-sheet-does-not-know, f2-02-old-sheet, f2-02-air-over-a-liquid, f2-02-flash-points-on-a-scale, f2-02-flash-and-room, f2-02-ln-p-line, f2-02-three-views-vapour, f2-02-vapour-runs-low, f2-02-seven-weeks-in-2014, f2-02-lab-pictures, f2-02-lab-words, f2-02-problem-lost-label, f2-02-problem-shop-shelf, f2-02-summary-label-to-act]
 sims: []
-data: []
-sources: [clp2026, pubchem2026, reachsds2020, hsesds2026, csb2014]
+data: [ghs-registry]
+sources: [clp2026, pubchem2026, reachsds2020, hsesds2026, csb2014, rozin2005, kraus1992, eec1967, clp2008]
