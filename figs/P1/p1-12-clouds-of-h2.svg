@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.52pt" height="147.13pt" viewBox="0 0 343.52 147.13">
 <!-- figure p1-12-clouds-of-h2 from figs/P1/p1-12-clouds-of-h2.py, function clouds; fig:mag-clouds-of-h2 -->
-<metadata id="m3-figure">{"name": "p1-12-clouds-of-h2", "source": "figs/P1/p1-12-clouds-of-h2.py", "function": "clouds", "labels": ["fig:mag-clouds-of-h2"], "sha256": "826ef29ae0dc1d9702fdb304b36daec08a0fa1797276ded8da09a71ee1059d79", "kind": "orbital", "alt": "Two clouds of 1200 dots round two nuclei, simulated. In the sum the dots surround both nuclei and lie thick between them. In the difference a free strip, the node, parts a positive half on the left from a negative half on the right."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-clouds-of-h2", "source": "figs/P1/p1-12-clouds-of-h2.py", "function": "clouds", "labels": ["fig:mag-clouds-of-h2"], "sha256": "5195f68c74dde0e998377ba73953bdca515cd83ca168a2c6bab0defc1e79f3e0", "kind": "orbital", "alt": "Two clouds of 1200 dots round two nuclei, simulated. In the sum the dots surround both nuclei and lie thick between them. In the difference a free strip, the node, parts a positive half on the left from a negative half on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

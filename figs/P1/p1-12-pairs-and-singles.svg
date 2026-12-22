@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="98.3pt" viewBox="0 0 373.2 98.3">
 <!-- figure p1-12-pairs-and-singles from figs/P1/p1-12-pairs-and-singles.py, function pairs_and_singles; fig:mag-pairs-and-singles -->
-<metadata id="m3-figure">{"name": "p1-12-pairs-and-singles", "source": "figs/P1/p1-12-pairs-and-singles.py", "function": "pairs_and_singles", "labels": ["fig:mag-pairs-and-singles"], "sha256": "63e9773b1785074f63fcff72e55be2c4a5a3ef8d1e68077dde2967aa42246492", "kind": "drawing", "alt": "Three fields with twelve places each. In the first each place has two opposite arrows. In the second each place has one arrow, and the arrows point in all directions. In the third a magnet is near, and most of the arrows point up along it."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-pairs-and-singles", "source": "figs/P1/p1-12-pairs-and-singles.py", "function": "pairs_and_singles", "labels": ["fig:mag-pairs-and-singles"], "sha256": "538605a0c5f73853d9ed3263d6d030bc9b87b3f46dd2f30891afdcc118fca139", "kind": "drawing", "alt": "Three fields with twelve places each. In the first each place has two opposite arrows. In the second each place has one arrow, and the arrows point in all directions. In the third a magnet is near, and most of the arrows point up along it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

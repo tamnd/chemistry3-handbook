@@ -387,6 +387,22 @@
     en: [bond orders]
   home: P1/12-the-magnet-and-the-liquid-oxygen/02-waves-add-or-cancel
   prerequisites: [molecular-orbital]
+- id: sigma-bond
+  term:
+    en: sigma bond
+    vi: liên kết sigma
+  forms:
+    en: [sigma bonds]
+  home: P1/12-the-magnet-and-the-liquid-oxygen/03-the-second-row
+  prerequisites: [molecular-orbital]
+- id: pi-bond
+  term:
+    en: pi bond
+    vi: liên kết pi
+  forms:
+    en: [pi bonds]
+  home: P1/12-the-magnet-and-the-liquid-oxygen/03-the-second-row
+  prerequisites: [molecular-orbital]
 - id: paramagnetism
   term:
     en: paramagnetism
