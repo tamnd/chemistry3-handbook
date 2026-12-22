@@ -1,0 +1,2 @@
+- Added: sections 3 and 4 of P2 Chapter 3 in Vietnamese.
+- Changed: three displayed equations of the section on Hess's law write their numbers with the unit command, so that each language prints its own decimal sign.
