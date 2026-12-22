@@ -1,6 +1,6 @@
 title: Many Variables
 budget: 44
 concepts: [partial-derivative, exact-differential]
-figures: [f1-06-full-bottle, f1-06-surface, f1-06-two-cuts, f1-06-cuts-flat, f1-06-gas-three-views, f1-06-how-to-read, f1-06-contour-map, f1-06-two-steps, f1-06-tile-error, f1-06-three-slopes, f1-06-water-tables, f1-06-water-two-steps, f1-06-isochore, f1-06-bubble-saves, f1-06-two-paths, f1-06-work-areas, f1-06-loop, f1-06-mixed-order, f1-06-exact-test, f1-06-tiles, f1-06-held-volume-pressure, f1-06-energy-shares, f1-06-slope-directions, f1-06-which-held, f1-06-flat-points, f1-06-valley-maps, f1-06-bowl, f1-06-saddle, f1-06-decoration, f1-06-kappa-from-table, f1-06-prediction, f1-06-lab-map]
+figures: [f1-06-full-bottle, f1-06-surface, f1-06-two-cuts, f1-06-cuts-flat, f1-06-gas-three-views, f1-06-how-to-read, f1-06-contour-map, f1-06-two-steps, f1-06-tile-error, f1-06-three-slopes, f1-06-water-tables, f1-06-water-two-steps, f1-06-isochore, f1-06-bubble-saves, f1-06-two-paths, f1-06-work-areas, f1-06-loop, f1-06-mixed-order, f1-06-exact-test, f1-06-tiles, f1-06-held-volume-pressure, f1-06-energy-shares, f1-06-slope-directions, f1-06-which-held, f1-06-flat-points, f1-06-valley-maps, f1-06-bowl, f1-06-saddle, f1-06-decoration, f1-06-kappa-from-table, f1-06-prediction, f1-06-lab-map, f1-06-prob-nine-numbers, f1-06-prob-three-ways, f1-06-prob-empty-map, f1-06-prob-one-percent, f1-06-prob-thermometer, f1-06-prob-map-of-pass, f1-06-ans-equal-volume, f1-06-ans-heat-over-t, f1-06-ans-three-atoms, f1-06-chapter-map]
 data: [nist-water]
-sources: [nistfluid2026, codata2022, atkins2016, kerr2019, meltzer2004]
+sources: [nistfluid2026, codata2022, atkins2016, kerr2019, meltzer2004, hess1840, millersymbols, strang1991]

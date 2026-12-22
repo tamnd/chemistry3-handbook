@@ -22,7 +22,7 @@ The gas starts at \qty{2.479}{bar} and ends at \qty{1.239}{bar}. One litre times
 *Way C.* The piston moves only at the end, under \qty{1.239}{bar}. This makes \qty{1239}{J}.
 :::
 
-Way B gives twice as much work as way C, and @fig:var-work-areas shows it without a number.
+Way B gives twice as much work as way C. In @fig:var-work-areas you see it from the areas, before you read a number.
 
 ::: figure fig:var-work-areas {fig=f1-06-work-areas width=1 interactive=ways-and-work}
 The same three ways, with the pressure over the volume. The work is the green area. The two ends are the same in all three, and the areas are not.
@@ -95,7 +95,7 @@ The test of @eq:var-exact-test for the volume and for the work, with $T$ and $p$
 How much work is hidden in the difference? Walk round a tile of 10 K and 0.01 bar, with one mole at 300 K and 1 bar. The change of the volume adds up to zero. The work adds up to the difference in the test, times the two sides:
 $$ \frac{nR}{p} \times \qty{10}{K} \times \qty{0.01}{bar} = \qty{0.83}{J}. $$
 
-@fig:var-tiles shows why this small number decides everything. Two ways between the same states have a field of tiles between them. Walk round each tile, and add up all the walks. Each inner edge is used twice, once in each direction, and cancels. Only the outer edge is left, and it is one way out and the other way back. So if every tile gives zero, any two ways give the same total. This is the other direction of the test: a step that passes it everywhere on the map belongs to a state function.
+@fig:var-tiles shows why this small number decides everything. Two ways between the same states have a field of tiles between them. Walk round each tile, and add up all the walks. Each inner edge is used twice, once in each direction, and cancels. Only the outer edge is left, and it is one way out and the other way back. So if every tile gives zero, any two ways give the same total. This is the other direction of the test: a step that passes it everywhere, on a map without holes, belongs to a state function.
 
 ::: figure fig:var-tiles {fig=f1-06-tiles width=0.48}
 Two ways, and the tiles between them. Along an inner edge two neighbours walk against each other.
