@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.03pt" height="185.62pt" viewBox="0 0 371.03 185.62">
 <!-- figure p2-02-volumetric-steps from figs/P2/p2-02-volumetric-steps.py, function volumetric_steps; fig:sol-volumetric-steps -->
-<metadata id="m3-figure">{"name": "p2-02-volumetric-steps", "source": "figs/P2/p2-02-volumetric-steps.py", "function": "volumetric_steps", "labels": ["fig:sol-volumetric-steps"], "sha256": "81c872f0393e34c9ed85dc235e818b443396bcef5fea0604b003f4a70b30663c", "kind": "apparatus", "alt": "Four steps. One: a balance shows 6.16 grams of a white salt. Two: the salt dissolves in a beaker that is half full of water, with a stirring rod. Three: the solution runs from the tilted beaker through a funnel into a flask with a long neck, and rinsing water follows. Four: a dropper fills the flask to the ring."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-volumetric-steps", "source": "figs/P2/p2-02-volumetric-steps.py", "function": "volumetric_steps", "labels": ["fig:sol-volumetric-steps"], "sha256": "1bc4d361067f228f4f146c39769d112710f94c5dcc2e95f477316f14bfb7a204", "kind": "apparatus", "alt": "Four steps. One: a balance shows 6.16 grams of a white salt. Two: the salt dissolves in a beaker that is half full of water, with a stirring rod. Three: the solution runs from the tilted beaker through a funnel into a flask with a long neck, and rinsing water follows. Four: a dropper fills the flask to the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

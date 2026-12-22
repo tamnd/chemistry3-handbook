@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="175.22pt" viewBox="0 0 378.07 175.22">
 <!-- figure p2-02-conductivity-lamps from figs/P2/p2-02-conductivity-lamps.py, function conductivity_lamps; fig:sol-conductivity-lamps -->
-<metadata id="m3-figure">{"name": "p2-02-conductivity-lamps", "source": "figs/P2/p2-02-conductivity-lamps.py", "function": "conductivity_lamps", "labels": ["fig:sol-conductivity-lamps"], "sha256": "df2d43630941f27864cdbe33e74e6d5b7839df4c589b1a2f500f3c74711c3c4a", "kind": "apparatus", "alt": "Three glasses, each in a circuit with a battery and a lamp. Salt water has free ions and the lamp is bright. Sugar water has whole molecules and the lamp is dark. In ethanoic acid nearly all molecules are whole, two ions are free, and the lamp is dim."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-conductivity-lamps", "source": "figs/P2/p2-02-conductivity-lamps.py", "function": "conductivity_lamps", "labels": ["fig:sol-conductivity-lamps"], "sha256": "9b6be505fe7ff2956e9eedfa9fc20b2e2b6bdfeef6fb393c89c4851e99179925", "kind": "apparatus", "alt": "Three glasses, each in a circuit with a battery and a lamp. Salt water has free ions and the lamp is bright. Sugar water has whole molecules and the lamp is dark. In ethanoic acid nearly all molecules are whole, two ions are free, and the lamp is dim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

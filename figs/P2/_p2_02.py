@@ -111,4 +111,22 @@ def view_box(c, x0, y0, x1, y1):
     c.rounded_rect(x0, y0, x1, y1, 0.3, color="muted", width=0.6)
 
 
+# The ions of the section on precipitates: radius in the drawing, colour, charge.
+IONS = {"Mg^2+": (0.42, el.colour("Mg"), 2), "SO4^2-": (0.62, el.colour("S"), -2), "Na+": (0.42, el.colour("Na"), 1),
+        "CO3^2-": (0.56, "#9AA3AE", -2)}
+
+
+def ion(c, p, name, pale=False):
+    """An ion as a disc with one sign for each unit of charge. A pale one is a spectator."""
+    r, colour, charge = IONS[name]
+    c.circle(p, r, color="muted" if pale else "ink", width=0.35 if pale else 0.5, fill=tint(colour, 0.8) if pale else colour)
+    if not pale:
+        n, s = abs(charge), 0.4 * r if abs(charge) == 1 else 0.26 * r
+        for k in range(n):
+            sign(c, (p[0] + (k - (n - 1) / 2) * 0.8 * r, p[1]), "+" if charge > 0 else "-", s)
+
+
+# The two liquids of the section on precipitates, before and after: four units of each salt.
+MIXED = {"Mg^2+": 4, "SO4^2-": 4, "Na+": 8, "CO3^2-": 4}
+assert ch.conserved({"Mg^2+": 1, "CO3^2-": 1}, {"MgCO3": 1})
 assert ch.conserved({"NaCl": 1}, {"Na+": 1, "Cl-": 1})

@@ -481,6 +481,14 @@
   home: P2/02-a-kitchen-of-solutions/04-what-falls-out
   prerequisites: [solution, ion]
   first_met: S10
+- id: net-ionic-equation
+  term:
+    en: net ionic equation
+    vi: phương trình ion rút gọn
+  forms:
+    en: [net ionic equations]
+  home: P2/02-a-kitchen-of-solutions/04-what-falls-out
+  prerequisites: [precipitate, chemical-equation]
 - id: enthalpy
   term:
     en: enthalpy
