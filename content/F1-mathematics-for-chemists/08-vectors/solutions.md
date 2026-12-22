@@ -210,7 +210,7 @@ $$ \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}. $$
 2. The lines give $(z, x, y)$. The arrow (1, 1, 1) stays, because it is the axis.
 3. Three turns by 120° are one full turn. $(x, y, z) \to (z, x, y) \to (y, z, x) \to (x, y, z)$.
 4. The H at (1, 1, 1) stays. The H at (1, −1, −1) goes to (−1, 1, −1), this one goes to (−1, −1, 1), and the last one goes back to the first place. So methane looks the same after this turn.
-5. The triple product of the columns is $+1$, so it is a turn. Exchange two columns, and it is −1. With the first and the third one exchanged $(x, y, z)$ goes to $(z, y, x)$. This is a mirror that stands between the first and the third axis.
+5. The triple product of the columns is $+1$, so it is a turn. Exchange two columns, and it is −1. With the first and the third one exchanged $(x, y, z)$ goes to $(x, z, y)$. This is a mirror that stands between the second and the third axis.
 :::
 
 ::: answer exr:vec-own-mirror
