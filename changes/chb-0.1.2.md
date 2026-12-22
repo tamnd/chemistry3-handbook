@@ -1,4 +1,0 @@
-- Changed: The handbook uses chb 0.1.2. The blocks `reaction`, `mechanism` and `substance` work, and the steps of a mechanism are checked against its reaction.
-- Added: `chb` counts the figures of each chapter against the bar of its level, and each figure program names its kind.
-- Added: `chb` compares the enthalpies, entropies, Gibbs energies and equilibrium constants of an example with a thermodynamic table.
-- Fixed: Each commit of `main` has its own CI run, so a later commit does not stop it.

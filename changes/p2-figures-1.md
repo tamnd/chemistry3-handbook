@@ -1,1 +1,0 @@
-- Added: Ten figures for chapter 6 of P2, "How Fast?": slopes and rates, the iodine clock in three views, the tap and the sponge, half-lives and orders. Each has English and Vietnamese labels.

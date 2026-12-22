@@ -1,2 +1,0 @@
-- Added: Seven figures for chapter 6 of P2: the crowd that reacts, the clock with single molecules, the spread of its switch, its two models, how far and how fast, a problem and the summary.
-- Added: The simulation `collide` writes the places of a small box, for the figure of the crowd.
