@@ -18,7 +18,7 @@ There seem to be three unknown amounts. But they are tied together. Let $x$ mole
 | Change | $-x$ | $-x$ | $+2x$ |
 | End | $1 - x$ | $1 - x$ | $2x$ |
 
-In English the rows are often called *initial*, *change* and *equilibrium*, so this is an [ICE table]{.idx}. The middle row always follows the coefficients. The last row is the sum of the two above it, and it has one unknown.
+The rows are often called *initial*, *change* and *equilibrium*, so this is an [ICE table]{.idx}. The middle row always follows the coefficients. The last row is the sum of the two above it, and it has one unknown.
 
 ::: derivation der:far-ice-table (The end from the start)
 The end must have the quotient $K$. The bulb has the volume $V$, and each concentration is an amount divided by $V$. There are two factors above and two below, so $V$ cancels, and we can put in the amounts:

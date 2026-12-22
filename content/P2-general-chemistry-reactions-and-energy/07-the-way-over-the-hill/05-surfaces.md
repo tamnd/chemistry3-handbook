@@ -100,10 +100,10 @@ In a real pipe the heat of the reaction helps as well. When 1 percent of CO in t
 
 If a metal that holds CO too well blocks itself, should we take one that holds it badly? Then hardly any molecule stays long enough to react. Something in the middle must be best. This was the thought of Paul Sabatier a hundred years ago: a good catalyst holds its guest neither too weakly nor too strongly [@suvarna2025].
 
-You can see it in measured numbers. In 1960 Rootsaert and Sachtler looked at the vapour of formic acid, $\ce{HCOOH}$, which falls apart on a metal into $\ce{CO2}$ and $\ce{H2}$. For each of twelve metals they found the temperature at which the reaction has the same rate (@fig:cat-volcano). The lower this temperature, the better the metal. As a measure of the hold they took the heat that is given out when the metal and the acid make a salt.
+You can see it in measured numbers. In 1960 Rootsaert and Sachtler looked at the vapour of methanoic acid, $\ce{HCOOH}$ (formic acid on many labels), which falls apart on a metal into $\ce{CO2}$ and $\ce{H2}$. For each of twelve metals they found the temperature at which the reaction has the same rate (@fig:cat-volcano). The lower this temperature, the better the metal. As a measure of the hold they took the heat that is given out when the metal and the acid make a salt.
 
 ::: figure fig:cat-volcano {fig=p2-07-volcano width=0.8}
-Formic acid on twelve metals. The best are at the top. The dashed lines go through the metals at the two sides. The numbers of 1960 were read from the old graph by others [@suvarna2025], to about 1 K.
+Methanoic acid on twelve metals. The best are at the top. The dashed lines go through the metals at the two sides. The numbers of 1960 were read from the old graph by others [@suvarna2025], to about 1 K.
 :::
 
 The graph has two slopes and a top, and it is called a [volcano plot]{.idx}. Gold holds the acid too weakly and needs 521 K. Tungsten holds it too strongly and needs 526 K. The two are bad for opposite reasons. At the top is platinum with 351 K, which is 78 °C.
