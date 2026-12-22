@@ -15,7 +15,7 @@ chbFigure("ice-walk", (function () {
   ALL.sort(function (a, b) { return a.d - b.d; });
   function near(v) { return ALL.filter(function (a) { return a.d <= v.reach; }); }
   function where(a, v) {                                     /* the edge c is upright in the picture */
-    return S.place([a.p[0], a.p[2], -a.p[1]], { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 34 });
+    return S.place([a.p[0], a.p[2], -a.p[1]], { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 31 });
   }
   return {
     view: "0 0 " + W + " " + H,

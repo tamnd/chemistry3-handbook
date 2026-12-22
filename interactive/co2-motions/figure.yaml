@@ -1,0 +1,42 @@
+# F1, chapter 9. Carbon dioxide on a line, with the two measured stretching wavenumbers 1,333 and 2,349 per centimetre. The reader chooses one
+# mode or their sum and moves the time. The bonds change by 10 pm at most, a choice, and the steps are drawn three times too large. The
+# still picture is figs/F1/f1-09-co2-modes.py.
+inputs:
+  - key: which
+    label: {en: "Start: 1 both bonds long, 2 one long and one short, 3 only the first long", vi: "Lúc đầu: 1 cả hai liên kết dài, 2 một dài một ngắn, 3 chỉ liên kết thứ nhất dài"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: time
+    label: {en: "Time, femtoseconds", vi: "Thời gian, femto giây"}
+    min: 0
+    max: 60
+    step: 0.5
+    start: 0
+readout:
+  - key: one
+    label: {en: "First bond, longer by", vi: "Liên kết thứ nhất, dài thêm"}
+    unit: "pm"
+    digits: 1
+  - key: two
+    label: {en: "Second bond, longer by", vi: "Liên kết thứ hai, dài thêm"}
+    unit: "pm"
+    digits: 1
+say:
+  both:
+    en: "The symmetric stretch. The carbon stays where it is, and the motion repeats after 25 fs."
+    vi: "Dao động giãn đối xứng. Carbon đứng yên và chuyển động lặp lại sau 25 fs."
+  against:
+    en: "The antisymmetric stretch. The carbon goes to and fro, and the motion repeats after 14 fs."
+    vi: "Dao động giãn phản đối xứng. Carbon đi qua đi lại và chuyển động lặp lại sau 14 fs."
+  sum:
+    en: "One stretched bond is the sum of the two modes. The second bond starts to move at once, and no bond has a frequency of its own."
+    vi: "Một liên kết bị kéo dài là tổng của hai mode. Liên kết thứ hai chuyển động ngay và không liên kết nào có tần số riêng."
+checks:
+  - in: {which: 1, time: 0}
+    out: {one: 10, two: 10, say: both}
+  - in: {which: 2, time: 7}
+    out: {one: -9.99, two: 9.99, say: against}
+  - in: {which: 3, time: 5}
+    out: {one: -1.441, two: 4.543, say: sum}

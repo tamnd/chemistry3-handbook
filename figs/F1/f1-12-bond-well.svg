@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.89pt" height="156.65pt" viewBox="0 0 377.89 156.65">
 <!-- figure f1-12-bond-well from figs/F1/f1-12-bond-well.py, function bond_well; fig:apx-bond-well -->
-<metadata id="m3-figure">{"name": "f1-12-bond-well", "source": "figs/F1/f1-12-bond-well.py", "function": "bond_well", "labels": ["fig:apx-bond-well"], "sha256": "d55e9421b597ccb29fe925611a2bbd3907e53d96fe7bd4c5befdbd5c8012810c", "kind": "graph", "alt": "Two graphs of the energy against the distance of two hydrogen atoms. In the first, the bond curve has a valley at 74 pm and flattens out at 458 to the right, and the parabola goes up steeply on both sides. In the second, from 58 to 94 pm, the two run together near the lowest point. On the right the parabola is above the curve, on the left below. A grey line at 26 crosses both."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-bond-well", "source": "figs/F1/f1-12-bond-well.py", "function": "bond_well", "labels": ["fig:apx-bond-well"], "sha256": "d0bf6466010d5251cd175a7f747545a448507dd345b15d70a856a053a9e2216e", "kind": "graph", "alt": "Two graphs of the energy against the distance of two hydrogen atoms. In the first, the bond curve has a valley at 74 pm and flattens out at 458 to the right, and the parabola goes up steeply on both sides. In the second, from 58 to 94 pm, the two run together near the lowest point. On the right the parabola is above the curve, on the left below. A grey line at 26 crosses both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

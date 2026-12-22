@@ -386,6 +386,18 @@ symbols:
     concept: ""
     volume: F1/08-vectors
     local: true
+  - latex: \mathsf{M}
+    macro: ""
+    meaning: matrix that works on an arrow
+    concept: ""
+    volume: F1/09-matrices-and-eigenvalues
+    local: true
+  - latex: \kappa
+    macro: ""
+    meaning: strength of the coupling of two pendulums
+    concept: ""
+    volume: F1/09-matrices-and-eigenvalues
+    local: true
   - latex: \lambda
     macro: ""
     meaning: eigenvalue of a matrix of pure numbers
@@ -414,6 +426,42 @@ symbols:
     macro: ""
     meaning: complex number
     concept: complex-number
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: S
+    macro: ""
+    meaning: spectrum, the Fourier transform of a signal
+    concept: "fourier-transform"
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: t_\mathrm{r}
+    macro: ""
+    meaning: length of a record
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: difference of two frequencies
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: \nu_0
+    macro: ""
+    meaning: frequency of a tone
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: \Delta\nu_{1/2}
+    macro: ""
+    meaning: width of a line at half height
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: x
+    macro: ""
+    meaning: angle by which the pace is wrong in one time constant
+    concept: ""
     volume: F1/10-waves-and-complex-numbers
     local: true
   - latex: W

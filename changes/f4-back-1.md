@@ -1,0 +1,2 @@
+- Added: the back matter of F4: tables for looking up names, ions, groups, lines and codes, the symbols and units, a glossary, and the page on pictures, data and the next volumes.
+- Fixed: F4 Chapters 7 and 11: three captions write "grey", and F4 writes "database" in one way only.

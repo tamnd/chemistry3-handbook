@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.95pt" height="224.03pt" viewBox="0 0 283.95 224.03">
 <!-- figure f1-06-surface from figs/F1/f1-06-surface.py, function surface; fig:var-surface -->
-<metadata id="m3-figure">{"name": "f1-06-surface", "source": "figs/F1/f1-06-surface.py", "function": "surface", "labels": ["fig:var-surface"], "sha256": "a0ea96a6e352b266c60d77170778c03e414739dcaef1e354a826a2212cc47635", "kind": "graph", "alt": "A bent sheet over a floor. The floor has the temperature from 200 to 400 kelvin along one edge and the volume from 10 to 30 litres along the other. The height is the pressure. The sheet climbs to the corner where the gas is hot and has little room, up to 3.3 bar. Over the point 300 kelvin and 20 litres a stem goes up to the sheet, at 1.25 bar."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-surface", "source": "figs/F1/f1-06-surface.py", "function": "surface", "labels": ["fig:var-surface"], "sha256": "ae371a856188da62070ff194ba8b181c2ccb56a1d43590454132defceb125fa4", "kind": "graph", "alt": "A bent sheet over a floor. The floor has the temperature from 200 to 400 kelvin along one edge and the volume from 10 to 30 litres along the other. The height is the pressure. The sheet climbs to the corner where the gas is hot and has little room, up to 3.3 bar. Over the point 300 kelvin and 20 litres a stem goes up to the sheet, at 1.25 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

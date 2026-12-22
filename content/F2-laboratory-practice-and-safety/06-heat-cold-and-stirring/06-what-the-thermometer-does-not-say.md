@@ -17,7 +17,11 @@ Water boils in a pot, and the thermometer has shown 100 °C for ten minutes. Doe
 
 In one study, about 330 students in chemistry courses at a university in the United States were asked this with a heating curve in front of them. Between 47 and 60 in 100, depending on the course, said that the energy of the substance stays the same as long as the line is flat [@jasien2018]. They read the curve as if temperature and energy were one thing.
 
-But the stove is on, and its heat has to go somewhere. It goes into the vapour (@sec:bat-holds): 2257 J for each gram that leaves the pot. So a larger flame does not give hotter water. It gives more vapour, and the pot is empty sooner. The same mistake can be made with ice. A bath at 0 °C seems to do nothing, and all the time its ice is getting less.
+But the stove is on, and its heat has to go somewhere. It goes into the vapour (@sec:bat-holds): 2257 J for each gram that leaves the pot. @fig:bat-flat-line-heat-goes-on draws both, the temperature and the heat. So a larger flame does not give hotter water. It gives more vapour, and the pot is empty sooner. The same mistake can be made with ice. A bath at 0 °C seems to do nothing, and all the time its ice is getting less.
+:::
+
+::: figure fig:bat-flat-line-heat-goes-on {fig=f2-06-flat-line-heat-goes-on width=1}
+One kilogram of water from 20 °C on, with 1000 W and no heat lost. In the ten flat minutes 266 g of it go away as vapour.
 :::
 
 ::: misconception mis:bat-no-flame-no-fire (A plate can light a vapour)

@@ -1,1 +1,0 @@
-- Added: the simulation `scatter` in F3, Section 3.6, with its block.

@@ -226,13 +226,6 @@
     en: [numerical solutions]
   home: F1/13-when-algebra-fails
   prerequisites: []
-- id: stiff-equation
-  term:
-    en: stiff equation
-  forms:
-    en: [stiff equations]
-  home: F1/13-when-algebra-fails
-  prerequisites: [numerical-solution, differential-equation]
 
 # F2 Laboratory Practice and Safety
 - id: hazard
@@ -517,6 +510,14 @@
     vi: sự hạ nhiệt độ nóng chảy
   home: F2/10-is-it-pure/02-a-stranger-lowers-it
   prerequisites: [melting-range]
+- id: mixed-melting-point
+  term:
+    en: mixed melting point
+    vi: nhiệt độ nóng chảy hỗn hợp
+  forms:
+    en: [mixed melting points]
+  home: F2/10-is-it-pure/03-mix-and-melt-again
+  prerequisites: [melting-point-depression]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
