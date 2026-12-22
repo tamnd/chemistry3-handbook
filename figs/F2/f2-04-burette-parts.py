@@ -24,7 +24,7 @@ def burette_parts(a, b):
     a.polygon([(-5, 0), (5, 0), (5, 0.35), (-5, 0.35)], fill="white", width=0.7)
     ch.glass.conical_flask(a, (0, 0.35), capacity=100, liquid=30, colour=WATER)
     p = ch.glass.burette(a, (0, 11.2), capacity=50, reading=READING, length=42, marks=[0, 10, 20, 30, 40, 50], colour=WATER)
-    note(a, (1.0, 58), (5, 58), "filled above the zero")
+    note(a, (1.0, 58), (5, 58), "the zero, at the top")
     note(a, (0.8, 11.2 + p.level), (5, 11.2 + p.level), "level of the liquid")
     note(a, (-0.9, 44), (-9.5, 48), "clamp", "left")
     note(a, (1.6, 13.95), (5, 15.5), "tap")

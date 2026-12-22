@@ -39,7 +39,7 @@ chbFigure("eye-at-the-glass", (function () {
         out.push('<line class="tick" x1="' + t.f2(L) + '" y1="' + t.f2(y) + '" x2="' + t.f2(L + k) + '" y2="' + t.f2(y) + '"/>');
         if (i % big === 0) out.push(text("num", R + 6, y + 3.5, 100 + i, "start"));
       }
-      var far = 52, a = v.up * Math.PI / 180, x0 = L - far * PX, y0 = Y(m.slip + far * Math.tan(a)), e = 13;
+      var far = 43, a = v.up * Math.PI / 180, x0 = L - far * PX, y0 = Y(m.slip + far * Math.tan(a)), e = 13;
       out.push('<polyline fill="none" stroke-width="1.6" style="' + ink("stroke", col) + '" points="' + t.f2(x0 + e * Math.cos(a)) + "," + t.f2(y0 + e * Math.sin(a)) +
         " " + t.f2(L) + "," + t.f2(Y(m.slip)) + " " + CX + "," + MID + '"/>');
       out.push('<circle r="3.4" style="' + ink("fill", col) + '" cx="' + t.f2(L) + '" cy="' + t.f2(Y(m.slip)) + '"/>');

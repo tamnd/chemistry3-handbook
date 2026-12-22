@@ -1,0 +1,2 @@
+- Fixed: F2 Chapter 4, the drawing of the burette names the zero at the top, and no longer says that it is filled above it.
+- Fixed: F2 Chapter 4, the eye in the moving figure of the reading stays inside the picture at the steepest look down.
