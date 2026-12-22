@@ -8,7 +8,7 @@ The formulas of @sec:from-hum-to-spectrum need the signal at each moment, and th
 
 How many readings does a tone need? In @fig:wav-points the same tone is read 20 times in a second and 4 times in a second. On the left the points draw the curve for you. On the right they lie on a curve too, but it is a slow wave that nobody played.
 
-::: figure fig:wav-points {fig=f1-10-points width=1}
+::: figure fig:wav-points {fig=f1-10-points width=1 interactive=too-few-readings}
 A tone of 3 Hz and its readings. (a) 20 readings in a second. (b) 4 readings in a second. The points of (b) lie equally well on a tone of 1 Hz (dashed).
 :::
 

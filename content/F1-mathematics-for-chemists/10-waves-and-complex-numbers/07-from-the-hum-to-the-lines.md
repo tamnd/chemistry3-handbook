@@ -102,13 +102,13 @@ One line has stayed where it was, so this place is the true one. The other line 
 
 Eight readings cannot show what a group looks like inside. @fig:wav-lab-groups is the spectrum of all 16,384 readings around the two places.
 
-::: figure fig:wav-lab-groups {fig=f1-10-lab-groups width=1}
-The two groups of the whole record. The fine lines are 2 Hz and 0.05 units apart. As usual in this kind of spectrum, the frequency falls from left to right.
-:::
-
 1. Read the places of the first and of the last line of the left group. How large is the step from line to line?
 2. Read the heights of all seven lines. All lines have the same width, so here you may use heights in place of areas. What are the ratios inside each group, and between the groups?
 3. Change the middle of each group into ppm. The fixed frequency lies at 4.700 ppm, and 1 ppm is 400.13 Hz.
+
+::: figure fig:wav-lab-groups {fig=f1-10-lab-groups width=1}
+The two groups of the whole record. The fine lines are 2 Hz and 0.05 units apart. As usual in this kind of spectrum, the frequency falls from left to right.
+:::
 
 On the left the outer lines are near $-411.5$ and $-432.5$ Hz. Three steps make 21 Hz, so one step is about 7.0 Hz. The program used 7.1. The heights are about 0.13, 0.38, 0.38 and 0.13 on the left, which is 1:3:3:1. On the right they are 0.38, 0.75 and 0.38, or 1:2:1. The sums are 1.02 and 1.51, again 2:3. The middles lie at $-422$ and $-1410.5$ Hz, and this gives $4.700 - 1.055 = 3.645$ ppm and $4.700 - 3.525 = 1.175$ ppm.
 
