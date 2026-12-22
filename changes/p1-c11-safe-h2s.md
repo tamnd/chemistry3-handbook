@@ -1,0 +1,1 @@
+- Safety: P1, chapter 11, the prediction at the start: hydrogen sulfide is a poisonous gas, and the nose soon stops smelling it. Never climb into a sewer, a cesspit or a manure tank.
