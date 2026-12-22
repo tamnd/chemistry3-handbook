@@ -33,3 +33,11 @@ title: Solutions
 4. $1.064 \times \qty{80}{mV} \times \qty{6.0}{s} = \qty{511}{mV.s}$, so about 510 mV s.
 5. $\qty{1}{mV} \times \qty{30}{s} = \qty{30}{mV.s}$, a tenth of the peak.
 :::
+
+::: answer chk:endless-ranges-and-means
+1. $\qty{300}{C} \times \mathrm{e}^{-3} = \qty{15}{C}$. That is 5 percent of the whole.
+2. The area is $3^3/3 = 9$ and the width is 3, so the mean is 3. The mean of the two ends is $(0 + 9)/2 = 4.5$. The curve hangs below the straight line between its ends.
+3. $\tau = 1/k$ = 11.1 min, and $t_{1/2} = 0.693\,\tau$ = 7.70 min.
+4. For the end $b$ the area is $(1 - 1/b^2)/2$. Push $b$ out, and $1/2$ is left.
+5. A mean is not a limit. Some nuclei last much less than 8.67 hours and some much more. After one mean life 37 percent of them are left.
+:::

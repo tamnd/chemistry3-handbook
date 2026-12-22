@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.41pt" height="167.35pt" viewBox="0 0 375.41 167.35">
 <!-- figure f1-05-baseline from figs/F1/f1-05-baseline.py, function baseline; fig:are-baseline -->
-<metadata id="m3-figure">{"name": "f1-05-baseline", "source": "figs/F1/f1-05-baseline.py", "function": "baseline", "labels": ["fig:are-baseline"], "sha256": "fae0b4ff15f37b7814f800bd91fe624819c79c8f06b02e9bc25bddb73dca98fa", "kind": "graph", "alt": "The same peak three times, on a signal that climbs from 10 to 14 millivolts. Left: the area down to zero is 741 millivolt seconds. Middle: the area down to a level line at 10 millivolts is 541. Right: the area down to the line that joins the two feet of the peak is 501, and only this one is the area of the substance."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-baseline", "source": "figs/F1/f1-05-baseline.py", "function": "baseline", "labels": ["fig:are-baseline"], "sha256": "562928f32f70fe74847dc1a1122ca004da489d3ef6ced1ff7a28c75a3998e933", "kind": "graph", "alt": "The same peak three times, on a signal that climbs from 10 to 14 millivolts. Left: the area down to zero is 741 millivolt seconds. Middle: the area down to a level line at 10 millivolts is 541. Right: the area down to the line that joins the two feet of the peak is 501, and only this one is the area of the substance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

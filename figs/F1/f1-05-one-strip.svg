@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.28pt" height="188.76pt" viewBox="0 0 282.28 188.76">
 <!-- figure f1-05-one-strip from figs/F1/f1-05-one-strip.py, function one_strip; fig:are-one-strip -->
-<metadata id="m3-figure">{"name": "f1-05-one-strip", "source": "figs/F1/f1-05-one-strip.py", "function": "one_strip", "labels": ["fig:are-one-strip"], "sha256": "cebe461ddec4d66b4dd2bfb0e402158c95b45e2f874a1f6619d1405e4342971a", "kind": "graph", "alt": "The heat capacity of ice against the temperature with two upright strips of ten kelvin. The strip from 70 to 80 kelvin is 11.2 joules per kelvin high and has 112 joules. The strip from 260 to 270 kelvin is 36.0 joules per kelvin high and has 360 joules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-one-strip", "source": "figs/F1/f1-05-one-strip.py", "function": "one_strip", "labels": ["fig:are-one-strip"], "sha256": "ba1e8d345000e41926bdaaddedcb9ed3171b4af0d9769345615682c0bc849d30", "kind": "graph", "alt": "The heat capacity of ice against the temperature with two upright strips of ten kelvin. The strip from 70 to 80 kelvin is 11.2 joules per kelvin high and has 112 joules. The strip from 260 to 270 kelvin is 36.0 joules per kelvin high and has 360 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

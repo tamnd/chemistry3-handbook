@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure f1-05-ice-three-views from figs/F1/f1-05-ice-three-views.py, function ice_three_views; fig:are-ice-three-views -->
-<metadata id="m3-figure">{"name": "f1-05-ice-three-views", "source": "figs/F1/f1-05-ice-three-views.py", "function": "ice_three_views", "labels": ["fig:are-ice-three-views"], "sha256": "b20ba76bad0bd37d45c44989d371697d326434d92ef8ed74087680859a22534f", "kind": "three-views", "alt": "Three views of ice that gets ten kelvin warmer. What you see: a block of ice and a display that goes from 260 to 270 kelvin. What the particles do: six water molecules in a ring of the crystal, each with a full circle for its swing before and a wider dashed circle for its swing after. What the symbols say: 36.0 joules per kelvin times 10 kelvin is 360 joules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-ice-three-views", "source": "figs/F1/f1-05-ice-three-views.py", "function": "ice_three_views", "labels": ["fig:are-ice-three-views"], "sha256": "6b98b5c00a93d75e31fc6a30f656aac03d102578dd7d32bd2ea864ba764e4ab7", "kind": "three-views", "alt": "Three views of ice that gets ten kelvin warmer. What you see: a block of ice and a display that goes from 260 to 270 kelvin. What the particles do: six water molecules in a ring of the crystal, each with a full circle for its swing before and a wider dashed circle for its swing after. What the symbols say: 36.0 joules per kelvin times 10 kelvin is 360 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

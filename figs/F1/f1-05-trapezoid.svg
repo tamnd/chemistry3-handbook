@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="139.11pt" viewBox="0 0 376.97 139.11">
 <!-- figure f1-05-trapezoid from figs/F1/f1-05-trapezoid.py, function trapezoid; fig:are-trapezoid -->
-<metadata id="m3-figure">{"name": "f1-05-trapezoid", "source": "figs/F1/f1-05-trapezoid.py", "function": "trapezoid", "labels": ["fig:are-trapezoid"], "sha256": "8482d05cf97695d750c5ba319acb182fd6bd32791b504172305f4d796628e84a", "kind": "graph", "alt": "Three pictures of the curve 1 over x between 1 and 3. In the first, a rectangle as high as the left end has the area 2. In the second, a straight line joins the two ends and the area is 1.333. In the third, a parabola goes through the ends and the middle, close to the curve, and the area is 1.111. The true area is 1.099."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-trapezoid", "source": "figs/F1/f1-05-trapezoid.py", "function": "trapezoid", "labels": ["fig:are-trapezoid"], "sha256": "1deb0ea340f8bb6bca657e04b2f1d914007aaec80bc5cfef6b284fa995ca6e49", "kind": "graph", "alt": "Three pictures of the curve 1 over x between 1 and 3. In the first, a rectangle as high as the left end has the area 2. In the second, a straight line joins the two ends and the area is 1.333. In the third, a parabola goes through the ends and the middle, close to the curve, and the area is 1.111. The true area is 1.099."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
