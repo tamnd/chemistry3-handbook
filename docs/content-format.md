@@ -260,6 +260,7 @@ Attributes:
 - `kind`: `estimation`, `derivation`, `computation`, `data` or `context` (required);
 - `lean`: true for a Lean problem;
 - `sim`: the simulation that the problem uses;
+- `views`: true for a problem that gives one view (what you see, the particles, the symbols) and asks for another, as `{level=2 kind=data views=true}`. A chapter with 15 problems or more has at least two (E007, a warning);
 - `source`: a reference key.
 
 Each problem has an `answer` in `solutions.md`. Levels 1 and 2 have a `solution`, level 3 has a `hint`:

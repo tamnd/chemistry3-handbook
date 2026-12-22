@@ -80,13 +80,13 @@ The file `EDITION` pins one release of chemistry3-agent, one commit of chemistry
 
 ## Check and build
 
-The builder `chb` comes from tamnd/chemistry3-agent. Install the release that `EDITION` names, with Python 3.14 and `uv`:
+The builder `chb` comes from tamnd/chemistry3-agent. Install the release that `EDITION` names, with Python 3.14 and `uv`, from the root of a checkout of this repository:
 
 ```sh
-uv tool install git+https://github.com/tamnd/chemistry3-agent@v0.1.0
+uv tool install --force --python 3.14 "git+https://github.com/tamnd/chemistry3-agent@$(sed -n 's/^agent_version: *\([^ ]*\).*/\1/p' EDITION)"
 ```
 
-Then, in the root of a checkout of this repository:
+Then, in the same folder:
 
 ```sh
 chb check                  # all checks: structure, labels, concepts, style, budgets, Lean ties
