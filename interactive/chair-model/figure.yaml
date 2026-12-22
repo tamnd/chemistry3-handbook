@@ -1,0 +1,52 @@
+# F4, chapter 6. The two chairs of a ring with one CH3 group, to turn. The corners, the lengths and the angles are those of the
+# ideal chair of the text. The still picture is figs/F4/f4-06-ring-flip.py.
+uses: space
+inputs:
+  - key: chair
+    label: {en: "Chair, first or second", vi: "Dạng ghế, thứ nhất hay thứ hai"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -15
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: high
+    label: {en: "The CH₃ carbon stands above corner 1 by", vi: "Carbon của CH₃ cao hơn góc 1"}
+    unit: "Å"
+    digits: 2
+  - key: near
+    label: {en: "From the CH₃ carbon to the upper H of corner 3", vi: "Từ carbon của CH₃ đến H phía trên của góc 3"}
+    unit: "Å"
+    digits: 2
+say:
+  upright:
+    en: "CH₃ is up and upright. It stands close to the upright H atoms of corners 3 and 5. Now flip the ring."
+    vi: "CH₃ ở phía trên và đứng. Nó ở gần các H đứng của góc 3 và góc 5. Bây giờ hãy lật vòng."
+  outward:
+    en: "CH₃ points outward and has more room. It is still the upper one of the two lines at corner 1."
+    vi: "CH₃ hướng ra ngoài và có nhiều chỗ hơn. Nó vẫn là đường phía trên trong hai đường ở góc 1."
+  above:
+    en: "From above, the chair looks like a flat hexagon. Up means toward you now, as on a full wedge."
+    vi: "Nhìn từ trên xuống, dạng ghế trông như một lục giác phẳng. Bây giờ phía trên là phía hướng về bạn, như ở nét nêm đậm."
+# By hand: the corners 1 and 3 are 2.4985 apart and equally high. Chair 1: CH3 is 1.53 up and H 1.09 up, so the distance is the
+# root of 2.4985^2 + 0.44^2 = 2.5369. Chair 2: both lines lean out by 0.9428 of their length with 120 degrees between them, and
+# rise by a third, 0.51 and 0.3633. The two outer ends are 1.4425 + 1.4425 = 2.8850 and 1.4425 + 1.0277 = 2.4702 from the axis:
+# the root of 2.8850^2 + 2.4702^2 + 2.8850 x 2.4702 + 0.1467^2 is 4.6447.
+checks:
+  - in: {chair: 1, turn: -15, tilt: 15}
+    out: {high: 1.53, near: 2.5369272752682526, say: upright}
+  - in: {chair: 2, turn: -15, tilt: 15}
+    out: {high: 0.51, near: 4.644652839556472, say: outward}
+  - in: {chair: 1, turn: 0, tilt: 90}
+    out: {high: 1.53, near: 2.5369272752682526, say: above}
