@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.38pt" height="155.24pt" viewBox="0 0 298.38 155.24">
 <!-- figure p1-04-find-the-unit from figs/P1/p1-04-find-the-unit.py, function find_the_unit; fig:nuc-find-the-unit -->
-<metadata id="m3-figure">{"name": "p1-04-find-the-unit", "source": "figs/P1/p1-04-find-the-unit.py", "function": "find_the_unit", "labels": ["fig:nuc-find-the-unit"], "sha256": "a1aad2cb70740dcc5806ec813ce46789b5181875b629a6169cc4183afb199cf8", "kind": "graph", "alt": "A graph of the misfit against the size of the unit from 2 to 12. The curve goes up and down between 0.24 and 0.38, and at a unit of 4.91 it falls into a deep and narrow hole, down to 0.04. A second hole, at half this unit, goes down to 0.07. A dashed line at 0.29 is the misfit of charges that lie anywhere."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-find-the-unit", "source": "figs/P1/p1-04-find-the-unit.py", "function": "find_the_unit", "labels": ["fig:nuc-find-the-unit"], "sha256": "bee423a716cacb33068f2ee9d8801108e2b9a5cd4dd49b7c6b5d579ce7d40ef5", "kind": "graph", "alt": "A graph of the misfit against the size of the unit from 2 to 12. The curve goes up and down between 0.24 and 0.38, and at a unit of 4.91 it falls into a deep and narrow hole, down to 0.04. A second hole, at half this unit, goes down to 0.07. A dashed line at 0.29 is the misfit of charges that lie anywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

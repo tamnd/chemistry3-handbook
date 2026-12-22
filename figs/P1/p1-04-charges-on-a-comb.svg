@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.39pt" height="134.3pt" viewBox="0 0 368.39 134.3">
 <!-- figure p1-04-charges-on-a-comb from figs/P1/p1-04-charges-on-a-comb.py, function charges_on_a_comb; fig:nuc-charges-on-a-comb -->
-<metadata id="m3-figure">{"name": "p1-04-charges-on-a-comb", "source": "figs/P1/p1-04-charges-on-a-comb.py", "function": "charges_on_a_comb", "labels": ["fig:nuc-charges-on-a-comb"], "sha256": "22c63813b97d07c921f37cd520f8616338ff27daabd0400cec3c632bf0bec243", "kind": "graph", "alt": "Three combs, one under the other, with the same thirteen dots. The teeth of the first comb are 4.0 apart, and most dots fall between the teeth. The teeth of the second are 4.917 apart, and each of the thirteen dots is at a tooth, from the 4th to the 17th; only the 15th tooth has no dot. The teeth of the third are 6.0 apart, and again most dots miss them."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-charges-on-a-comb", "source": "figs/P1/p1-04-charges-on-a-comb.py", "function": "charges_on_a_comb", "labels": ["fig:nuc-charges-on-a-comb"], "sha256": "1c0a9326e6aec9fde7514c16a0e853ff51a410b6ff91e141f41a110e31ecac60", "kind": "graph", "alt": "Three combs, one under the other, with the same thirteen dots. The teeth of the first comb are 4.0 apart, and most dots fall between the teeth. The teeth of the second are 4.917 apart, and each of the thirteen dots is at a tooth, from the 4th to the 17th; only the 15th tooth has no dot. The teeth of the third are 6.0 apart, and again most dots miss them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

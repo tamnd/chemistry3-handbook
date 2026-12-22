@@ -1,0 +1,14 @@
+{
+  "atom_radius_pm": 128.5,
+  "atoms_per_fm2": 2.359e-8,
+  "ball_atoms_hit": 1223,
+  "ball_foil_mean": 0.166,
+  "ball_foil_most": 0.652,
+  "ball_hill_keV": 2.657,
+  "ball_largest_fm": 44.4,
+  "ball_one_atom": 0.006605,
+  "command": "go run ./P1/alpha-scatter -z 79 -energy 7.687 -molar 196.97 -density 19.288 -thickness 0.4 -ball 1 -paths 100000 -seed 1911 -out DIR",
+  "formula_one_in": 61620,
+  "nearest_fm": 29.6,
+  "one_in_turns_more_than_90": 61700
+}

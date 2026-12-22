@@ -2,7 +2,8 @@ title: What Is Inside?
 budget: 30
 concepts: []
 figures: [p1-04-opening, p1-04-cathode-tube, p1-04-ray-bends, p1-04-charge-to-mass, p1-04-plum-pudding-question, p1-04-oil-drop-setup, p1-04-drop-forces,
-  p1-04-charge-in-steps, p1-04-charges-on-a-comb, p1-04-find-the-unit]
-sims: []
+  p1-04-charge-in-steps, p1-04-charges-on-a-comb, p1-04-find-the-unit,
+  p1-04-foil-setup, p1-04-two-atoms-in-the-beam, p1-04-head-on-hill, p1-04-scatter-angles, p1-04-atom-to-scale]
+sims: [alpha-scatter]
 data: []
-sources: [atkins2016, thomson1897, rutherford1911, geiger1913, millikan1913, millikan1917]
+sources: [atkins2016, thomson1897, rutherford1911, geiger1913, millikan1913, millikan1917, geiger1909, iaealivechart2026, cod9008463]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.39pt" height="106.82pt" viewBox="0 0 287.39 106.82">
 <!-- figure p1-04-charge-to-mass from figs/P1/p1-04-charge-to-mass.py, function charge_to_mass; fig:nuc-charge-to-mass -->
-<metadata id="m3-figure">{"name": "p1-04-charge-to-mass", "source": "figs/P1/p1-04-charge-to-mass.py", "function": "charge_to_mass", "labels": ["fig:nuc-charge-to-mass"], "sha256": "c903980b4d545847d8a33c97c9e59e9b43ce752656d76fced9e3d2350061fdd2", "kind": "graph", "alt": "Three rows on a logarithmic axis of charge for each kilogram, from ten to the seven to ten to the twelve coulombs per kilogram. The hydrogen ion is a dot at 9.58 times ten to the seven. The seven values of Thomson from 1897 are dots between 6.7 and 9.1 times ten to the ten. The electron today is a dot at 1.76 times ten to the eleven, and an arrow says that this is 1836 times as much as for the hydrogen ion."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-charge-to-mass", "source": "figs/P1/p1-04-charge-to-mass.py", "function": "charge_to_mass", "labels": ["fig:nuc-charge-to-mass"], "sha256": "21d8aa4bc1b7f20f5534692d5048f41d861fd6abad2413afe525d37389075a49", "kind": "graph", "alt": "Three rows on a logarithmic axis of charge for each kilogram, from ten to the seven to ten to the twelve coulombs per kilogram. The hydrogen ion is a dot at 9.58 times ten to the seven. The seven values of Thomson from 1897 are dots between 6.7 and 9.1 times ten to the ten. The electron today is a dot at 1.76 times ten to the eleven, and an arrow says that this is 1836 times as much as for the hydrogen ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
