@@ -54,6 +54,16 @@ The label in @fig:was-problem-label hangs on a bottle that is half full. A colle
 A waste label, for @exr:was-three-gaps. EtOAc is a short form of ethyl acetate.
 :::
 
+::: exercise exr:was-two-trays {level=1 kind=context}
+A small laboratory has one cabinet and two trays in it. Four bottles have to go in: propan-2-ol, a solution of sodium hydroxide, ethyl acetate, and a solution of potassium hydroxide.
+
+(a) Which bottles share a tray? Give the reason in one sentence.
+
+(b) On Friday a bottle of nitric acid arrives. In which of the two trays does it go?
+
+(c) Somebody would like to sort the trays by the alphabet. What do you answer?
+:::
+
 ## Two ideas at once
 
 ::: exercise exr:was-half-the-table {level=2 kind=data}
@@ -116,6 +126,34 @@ On Monday morning there are 1.2 L in a waste bottle of 5 L. @fig:was-problem-wee
 One week of solvent waste, for @exr:was-week-of-litres.
 :::
 
+::: exercise exr:was-four-faults {level=2 kind=context}
+@fig:was-problem-store shows a store before the visit of the person who is responsible for safety. Find four places that have to change. Say for each one what could happen as it is, and where the bottle belongs.
+:::
+
+::: figure fig:was-problem-store {fig=f2-13-problem-store width=0.95}
+A store with four faults, for @exr:was-four-faults. The fridge is an ordinary one.
+:::
+
+::: exercise exr:was-two-groups {level=2 kind=data}
+Seven substances, and what their labels say about fire and about burns [@clp2026]. H225 and H226 stand on a liquid that burns easily, H272 on something that feeds a fire, H314 on something that burns the skin badly, and H319 on something that irritates the eyes.
+
+| Substance | What it is | Codes |
+| --- | --- | --- |
+| propan-2-ol | liquid | H225, H319 |
+| formic acid | liquid, an acid | H226, H314 |
+| propanoic acid | liquid, an acid | H314 |
+| potassium hydroxide | solid, a base | H314 |
+| potassium permanganate | solid | H272 |
+| silver nitrate | solid | H272, H314 |
+| calcium chloride | solid | H319 |
+
+(a) Give each substance one of the five groups of @fig:was-map.
+
+(b) Which ones could stand in two groups? What decided for you?
+
+(c) H314 stands on four lines. Why is the code not enough to find the group?
+:::
+
 ## An evening's work
 
 ::: exercise exr:was-class-plan {level=3 kind=context}
@@ -142,4 +180,14 @@ How much acetone do the students of your country pour into waste bottles in one 
 (b) Calculate the volume, and compare it with something that you have seen.
 
 (c) What would two small rinses in place of one large one save in the whole country?
+:::
+
+::: exercise exr:was-no-label {level=3 kind=context}
+At the back of a store, behind the jars, stands a glass bottle with a clear liquid. Its label has come off. The store has 120 bottles and a list, on which somebody last ticked them off two years ago.
+
+(a) Write the steps from the moment when you see the bottle until it has left the store. Say for each step who does it, and who decides.
+
+(b) Which steps would people like to add because they are curious or want to help? Say why each of them is not on your page.
+
+(c) How could the store have noticed it earlier? Propose one habit and estimate what it costs in hours for a year.
 :::

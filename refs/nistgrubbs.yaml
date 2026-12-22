@@ -1,0 +1,10 @@
+key: nistgrubbs
+type: web
+title: "NIST/SEMATECH e-Handbook of Statistical Methods, Section 1.3.5.17.1: Grubbs' test for outliers"
+publisher: National Institute of Standards and Technology
+year: 2012
+doi: 10.18434/M32189
+url: https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h1.htm
+accessed: 2026-12-23
+open: true
+note: "The definition of the test, the formula of its limit from Student's t for two sides and for one side, and an example with eight results for a uranium isotope: G = 2.4687, limit for one side at 5 percent 2.032. The page names the paper of Grubbs from 1969, and the first one, from 1950, stands in the list of references of the same handbook (eda/section4/eda43.htm). For more than one far value it names the Tietjen-Moore test and the generalized extreme studentized deviate test. The book computes its own table from the formula and finds the same two numbers."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="123.4pt" viewBox="0 0 378.07 123.4">
 <!-- figure f3-12-three-views-two-hydrogens from figs/F3/f3-12-three-views-two-hydrogens.py, function three_views_two_hydrogens; fig:awt-three-views-two-hydrogens -->
-<metadata id="m3-figure">{"name": "f3-12-three-views-two-hydrogens", "source": "figs/F3/f3-12-three-views-two-hydrogens.py", "function": "three_views_two_hydrogens", "labels": ["fig:awt-three-views-two-hydrogens"], "sha256": "0d5b05635fd959dc776cf7e3dcc1818721bb1db859b2e449e128b9c68c017861", "kind": "three-views", "alt": "Three pictures. What you see: a glass of orange juice and a glass of water. What the particles do: two squares, each for a million hydrogen atoms, with 158 and 153 dots for the heavy ones; they look the same. What the symbols say: on a line of atomic weights the juice has 1.0079843 and the tap water 1.0079791, far apart compared with their uncertainty."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-three-views-two-hydrogens", "source": "figs/F3/f3-12-three-views-two-hydrogens.py", "function": "three_views_two_hydrogens", "labels": ["fig:awt-three-views-two-hydrogens"], "sha256": "6a4538169472ffd1902ab5112f56644843841ad9e0a2ae343ca95efafa8aa2c9", "kind": "three-views", "alt": "Three pictures. What you see: a glass of orange juice and a glass of water. What the particles do: two squares, each for a million hydrogen atoms, with 158 and 153 dots for the heavy ones; they look the same. What the symbols say: on a line of atomic weights the juice has 1.0079843 and the tap water 1.0079791, far apart compared with their uncertainty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

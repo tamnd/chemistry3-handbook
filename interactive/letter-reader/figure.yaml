@@ -1,0 +1,56 @@
+# F4, chapter 11. The reader turns a centre until the group with rank 4 is behind, and the letter appears. The still picture is
+# figs/F4/f4-11-clockwise-r.py. The figure reads the letter when the bond to 4 is within 60 degrees of the line of sight.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Model: 1 L-alanine, 2 L-cysteine, 3 D-alanine", vi: "Mô hình: 1 L-alanine, 2 L-cysteine, 3 D-alanine"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 80
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: angle
+    label: {en: "Angle between bond 4 and the way straight back", vi: "Góc giữa liên kết 4 và hướng thẳng ra sau"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "Group 4 is at the side. Turn the model until it points away from you, and say R or S before you look at the letter."
+    vi: "Nhóm 4 đang ở bên cạnh. Hãy xoay mô hình cho đến khi nhóm 4 hướng ra xa bạn, và đoán R hay S trước khi nhìn chữ cái."
+  back-r:
+    en: "Group 4 is behind. The way from 1 over 2 to 3 goes with the clock, so the letter is R."
+    vi: "Nhóm 4 ở phía sau. Đường đi từ 1 qua 2 đến 3 thuận chiều kim đồng hồ, nên chữ cái là R."
+  back-s:
+    en: "Group 4 is behind. The way from 1 over 2 to 3 goes against the clock, so the letter is S."
+    vi: "Nhóm 4 ở phía sau. Đường đi từ 1 qua 2 đến 3 ngược chiều kim đồng hồ, nên chữ cái là S."
+  front-r:
+    en: "Group 4 points at you. The way goes against the clock, but you stand on the wrong side. The letter is the other one, R."
+    vi: "Nhóm 4 chỉ về phía bạn. Đường đi ngược chiều kim đồng hồ, nhưng bạn đang nhìn từ phía sai. Chữ cái đúng là chữ còn lại, R."
+  front-s:
+    en: "Group 4 points at you. The way goes with the clock, but you stand on the wrong side. The letter is the other one, S."
+    vi: "Nhóm 4 chỉ về phía bạn. Đường đi thuận chiều kim đồng hồ, nhưng bạn đang nhìn từ phía sai. Chữ cái đúng là chữ còn lại, S."
+# By hand: the bond to 4 is (0, -0.5774, -0.8165). At turn 0 and tilt 0 its angle with the way back is acos(0.8165) = 35.26
+# degrees, and at turn 180 it is 180 - 35.26 = 144.74 degrees. L-alanine is S, L-cysteine is R, D-alanine is R.
+checks:
+  - in: {pick: 1, turn: 0, tilt: 0}
+    out: {angle: 35.264389682754654, say: back-s}
+  - in: {pick: 2, turn: 0, tilt: 0}
+    out: {angle: 35.264389682754654, say: back-r}
+  - in: {pick: 3, turn: 0, tilt: 0}
+    out: {angle: 35.264389682754654, say: back-r}
+  - in: {pick: 1, turn: 180, tilt: 0}
+    out: {angle: 144.73561031724535, say: front-s}
+  - in: {pick: 1, turn: 80, tilt: 0}
+    out: {say: side}

@@ -19,7 +19,7 @@ def dots(step, temperature):
 
 
 @figure("f1-11-boltzmann-levels", size=(FULL, 3.3), kind="energy-profile",
-        alt="Three ladders with one energy axis from 0 to 30 kJ/mol and 100 dots on each. Iodine at 25 degrees has 64, 23, 8, 3 and 1 dots on its lowest rungs, "
+        alt="Three ladders with one energy axis from 0 to 30 kJ/mol and 100 dots on each. Iodine at 25 degrees has 64, 23, 8, 3, 1 and 1 dots on its six lowest rungs, "
             "2.55 kJ/mol apart. At 600 K the dots reach higher, with 40 on the lowest. Nitrogen has its next rung only at 27.9 kJ/mol, and all 100 dots "
             "stand on the lowest one.")
 def boltzmann_levels(c):

@@ -1,0 +1,47 @@
+# F4, chapter 9. The reader chooses the two sides of an ester, and the name and the drawing follow. The still picture is
+# figs/F4/f4-09-ester-two-names.py. The smells are those of the records of PubChem.
+inputs:
+  - key: chain
+    label: {en: "Chain on the oxygen (1 to 4 carbons, 5 = 3-methylbutyl)", vi: "Mạch gắn vào oxygen (1 đến 4 carbon, 5 = 3-methylbutyl)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: acid
+    label: {en: "Carbons on the side of the C=O", vi: "Số carbon ở phía C=O"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+readout:
+  - key: carbons
+    label: {en: "Carbons in the ester", vi: "Số carbon trong ester"}
+    digits: 0
+  - key: hydrogens
+    label: {en: "Hydrogens in the ester", vi: "Số hydrogen trong ester"}
+    digits: 0
+say:
+  pineapple:
+    en: "Ethyl butanoate, C{carbons}H{hydrogens}O2. It smells of pineapple."
+    vi: "Ethyl butanoate, C{carbons}H{hydrogens}O2. Nó có mùi dứa."
+  banana:
+    en: "3-Methylbutyl ethanoate, C{carbons}H{hydrogens}O2. It smells of banana."
+    vi: "3-Methylbutyl ethanoate, C{carbons}H{hydrogens}O2. Nó có mùi chuối."
+  fruity:
+    en: "Ethyl ethanoate, C{carbons}H{hydrogens}O2, or ethyl acetate. Its smell is fruity."
+    vi: "Ethyl ethanoate, C{carbons}H{hydrogens}O2, hay ethyl acetate. Nó có mùi trái cây."
+  other:
+    en: "C{carbons}H{hydrogens}O2. Say the name aloud before you read it over the drawing. Then turn the two sides round."
+    vi: "C{carbons}H{hydrogens}O2. Hãy đọc to tên trước khi nhìn tên ở trên hình. Sau đó đổi hai phía cho nhau."
+# By hand: an ester with n carbons and no ring has 2n hydrogens. 3-Methylbutyl has five carbons.
+checks:
+  - in: {chain: 2, acid: 4}
+    out: {carbons: 6, hydrogens: 12, say: pineapple}
+  - in: {chain: 5, acid: 2}
+    out: {carbons: 7, hydrogens: 14, say: banana}
+  - in: {chain: 2, acid: 2}
+    out: {carbons: 4, hydrogens: 8, say: fruity}
+  - in: {chain: 4, acid: 2}
+    out: {carbons: 6, hydrogens: 12, say: other}
+  - in: {chain: 1, acid: 1}
+    out: {carbons: 2, hydrogens: 4, say: other}
