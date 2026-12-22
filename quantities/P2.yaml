@@ -283,6 +283,11 @@
   unit: 1
   home: P2/09-the-mixture-that-refuses-to-change
 - symbol: s
+  name: concentration of dissolved carbon dioxide in an open buffer, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
+- symbol: s
   name: solubility, divided by 1 mol/L
   dim: 1
   unit: 1

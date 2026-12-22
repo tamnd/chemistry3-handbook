@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.25pt" height="207.12pt" viewBox="0 0 346.25 207.12">
 <!-- figure p2-09-ratio-line from figs/P2/p2-09-ratio-line.py, function ratio_line; fig:buf-ratio-line -->
-<metadata id="m3-figure">{"name": "p2-09-ratio-line", "source": "figs/P2/p2-09-ratio-line.py", "function": "ratio_line", "labels": ["fig:buf-ratio-line"], "sha256": "203e10872c32de6fa16ebf5a49356f6dd20d6bfdfebd9781182e6b863630ec0b", "kind": "graph", "alt": "The pH against the ratio of ethanoate to ethanoic acid on a scale of powers of ten. A straight line goes from 2.76 at 1 to 100 over 3.76 at 1 to 10, 4.76 at 1 to 1 and 5.76 at 10 to 1 to 6.76 at 100 to 1. Bars above the graph show the shares of 100 particles: 1, 9, 50, 91 and 99 of them are the base."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-ratio-line", "source": "figs/P2/p2-09-ratio-line.py", "function": "ratio_line", "labels": ["fig:buf-ratio-line"], "sha256": "6ca99b53b5b6d8e462950ad05fb3d5835fc7ae8ba91173e33486bcae25634eca", "kind": "graph", "alt": "The pH against the ratio of ethanoate to ethanoic acid on a scale of powers of ten. A straight line goes from 2.76 at 1 to 100 over 3.76 at 1 to 10, 4.76 at 1 to 1 and 5.76 at 10 to 1 to 6.76 at 100 to 1. Bars above the graph show the shares of 100 particles: 1, 9, 50, 91 and 99 of them are the base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

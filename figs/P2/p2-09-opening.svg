@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.33pt" height="165.67pt" viewBox="0 0 370.33 165.67">
 <!-- figure p2-09-opening from figs/P2/p2-09-opening.py, function opening; fig:buf-opening -->
-<metadata id="m3-figure">{"name": "p2-09-opening", "source": "figs/P2/p2-09-opening.py", "function": "opening", "labels": ["fig:buf-opening"], "sha256": "837062f890845472da57dc4b06a44e15a33f75cafb4c247ef2c75e8b6895b824", "kind": "drawing", "alt": "Two rows of seven cups after 0, 1, 2, 10, 40, 80 and 130 drops of vinegar. In the row with water the first cup is violet, and all others are pink, with a pH from 4.1 down to 3.0. In the row with the mixture six cups stay violet while the pH falls from 5.8 to 5.1, and only the last cup is pink, at pH 4.9."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-opening", "source": "figs/P2/p2-09-opening.py", "function": "opening", "labels": ["fig:buf-opening"], "sha256": "f03d2bd15774738d24060eb5b81d12df526d0496de9f2cdcbeb1bac5efc7a1a5", "kind": "drawing", "alt": "Two rows of seven cups after 0, 1, 2, 10, 40, 80 and 130 drops of vinegar. In the row with water the first cup is violet, and all others are pink, with a pH from 4.1 down to 3.0. In the row with the mixture six cups stay violet while the pH falls from 5.8 to 5.1, and only the last cup is pink, at pH 4.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
