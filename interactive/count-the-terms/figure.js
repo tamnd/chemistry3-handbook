@@ -19,7 +19,7 @@ chbFigure("count-the-terms", (function () {
     model: function (v) {
       var u = K * v.t, s = sum(u, v.n), e = Math.exp(-u), next = Math.abs(term(u, v.n)), off = 100 * (s - e);
       return { n: v.n, t: v.t, sum: 100 * s, exact: 100 * e, next: 100 * next, off: Math.abs(off),
-        say: v.t === 0 ? "start" : u >= v.n ? "early" : Math.abs(off) < 1 ? "good" : off > 0 ? "high" : "low" };
+        say: v.t === 0 ? "start" : u >= v.n ? "early" : 100 * next < 1 ? "good" : off > 0 ? "high" : "low" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = [], pts = [], run = [], u = K * v.t, i, s, end, lo = 0, hi = 0, at = 0, a, b, w, mid, scale;

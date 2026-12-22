@@ -141,7 +141,7 @@ The curve was drawn with 480 N/m. The 2 percent that are left come from the term
 :::
 
 ::: answer exr:apx-ten-digits
-Not even one digit is safe. The drop added about $2\times10^{-6}$ mol/L, somewhere between 1 and $3\times10^{-6}$.
+Not even one digit is safe. The drop added about $2\times10^{-6}$ mol/L, somewhere between 1.1 and $3.4\times10^{-6}$.
 :::
 
 ::: solution exr:apx-ten-digits
@@ -149,7 +149,7 @@ Not even one digit is safe. The drop added about $2\times10^{-6}$ mol/L, somewhe
 
 *Second mistake.* Two numbers that differ by 5 percent were subtracted, and the difference was trusted like the numbers. Each one is uncertain by about $0.06\times10^{-5}$. In the worst case the difference is uncertain by $0.11\times10^{-5}$, and it is only $0.23\times10^{-5}$.
 
-*The sentence.* "The oxonium rose by about $2\times10^{-6}$ mol/L. With this display we know only that it is between 1 and $3.4\times10^{-6}$ mol/L." To know more, the student needs a display with one more digit, or a larger drop.
+*The sentence.* "The oxonium rose by about $2\times10^{-6}$ mol/L. With this display we know only that it is between 1.1 and $3.4\times10^{-6}$ mol/L." To know more, the student needs a display with one more digit, or a larger drop.
 :::
 
 ::: answer exr:apx-four-digits
@@ -237,7 +237,7 @@ For the second question use @eq:apx-rule. For the third do the same as in @der:a
 
 ::: solution exr:apx-when-steps-fail
 1. The upright lines go from the old value on the diagonal to the curve. That is one use of @eq:apx-steps. The level lines carry the new value back to the diagonal, where it becomes the old value for the next round. On the left the path winds inwards to the crossing, which is the answer. On the right it starts close to the answer and winds outwards. The curve is steeper than the diagonal there.
-2. With $f = 2/3$ @eq:apx-rule gives $c/K_\mathrm{a} = (1/3)/(4/9) = 0.75$. The short formula is $s = \sqrt{K_\mathrm{a}c}$. When $c$ is less than $K_\mathrm{a}$, this is more than $c$. Then $c - s$ is negative and has no root. So between $0.75\,K_\mathrm{a}$ and $K_\mathrm{a}$ the steps would settle, but the short formula is a bad place to start from. Begin with $c/2$ there.
+2. With $f = 2/3$ @eq:apx-rule gives $c/K_\mathrm{a} = (1/3)/(4/9) = 0.75$. The short formula is $s = \sqrt{K_\mathrm{a}c}$. When $c$ is less than $K_\mathrm{a}$, this is more than $c$. Then $c - s$ is negative and has no root. So between $0.75\,K_\mathrm{a}$ and $K_\mathrm{a}$ the steps would settle, but the short formula is a bad place to start from. Begin with $2c/3$ there. Even so, it goes slowly: for six good digits the steps need about 60 rounds near $c = K_\mathrm{a}$ and about 200 at $0.8\,K_\mathrm{a}$. The quadratic is the better way.
 3. Put in $x_\text{old} = h(1 + e)$ and use $h = c - h^2/K_\mathrm{a}$:
 $$ x_\text{new} \approx c - \frac{h^2}{K_\mathrm{a}}(1 + 2e) = h\left(1 - \frac{2h}{K_\mathrm{a}}\,e\right). $$
 From @der:apx-steps we have $K_\mathrm{a}/h = f/(1 - f)$, so the factor is $-2(1 - f)/f$. It is smaller than 1 in size when $2 - 2f < f$, so for $f > 2/3$. The two ways share the work between them, and the border is the same. At the border itself neither of them settles, and you take the quadratic.
