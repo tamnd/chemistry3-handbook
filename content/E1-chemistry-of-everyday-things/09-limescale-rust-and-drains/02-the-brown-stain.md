@@ -14,7 +14,7 @@ What happens there? A substance that loses electrons is oxidized, and the one th
 
 ## A hand with six fingers {#sec:scl-held}
 
-Rust is not a carbonate. An acid from the kitchen works on it, but slowly, and a crust of rust does not fizz. What removers for rust stains use is a second trick. They have a molecule or an ion that takes hold of the iron.
+Rust is not a carbonate. An acid from the kitchen works on it, but slowly, and a crust of rust does not fizz. Many removers for rust stains use a second trick. They have a molecule or an ion that takes hold of the iron.
 
 ::: definition def:scl-chelator (Chelator) {lean="none: a definition by the way in which a molecule binds"}
 A **chelator** is a molecule or an ion that holds one metal ion with two or more of its own atoms at the same time.
@@ -28,7 +28,7 @@ One iron ion, held by three oxalate ions. The six dashed lines are the places wh
 
 Citrate does the same, the ion of citric acid. So a citric acid cleaner can take a thin brown stain along with the stone. You will meet such a claw in @sec:cpx-teeth, where the metal ions are held for other reasons.
 
-The substances in rust removers differ, and so do their dangers. The acid of the oxalate in the figure is oxalic acid, which is harmful when it is swallowed and when it comes on the skin. Some removers for rust contain hydrofluoric acid. The European list gives this acid the words "fatal in contact with skin" and "causes severe skin burns and eye damage" [@clp2026, Annex VI]. It also attacks each kind of stone, granite too [@naturalstone2026]. The front of the pack may say "rust" in friendly letters in both cases. The difference is in the small print on the back.
+The substances in rust removers differ, and so do their dangers. The acid of the oxalate in the figure is oxalic acid. By the European list it is harmful when it is swallowed and when it comes on the skin [@clp2026, Annex VI]. Some removers for rust contain hydrofluoric acid. The same list gives this acid the words "fatal in contact with skin" and "causes severe skin burns and eye damage". It also attacks each kind of stone, granite too [@naturalstone2026]. The front of the pack may say "rust" in friendly letters in both cases. The difference is in the small print on the back.
 
 ::: pitfall pit:scl-front (The front tells you what it is for, the back tells you what it is)
 Two packs with the same word on the front can be as different as lemon juice and an acid that kills through the skin. Read the back in the shop, before you own it. If you see the skull or the word "fatal" there, leave the pack on the shelf. A stain in a tub is not worth it.
@@ -36,12 +36,12 @@ Two packs with the same word on the front can be as different as lemon juice and
 
 ## Bleach fixes what it should remove {#sec:scl-bleach-rust}
 
-The stain is brown, and bleach makes things white. So bleach should be the thing to try. This is the most common mistake with rust, and the result is a worse stain.
+The stain is brown, and bleach makes things white. So bleach should be the thing to try. It is an easy mistake to make, and the result is a worse stain.
 
 Chlorine bleach works by taking electrons. Take them from a dye, and its colour is gone. But the iron in water has one electron to lose as well, and when it loses it, it turns into rust. A sheet that is washed in water with iron comes out of a wash with chlorine bleach with brown spots. The iron that would have gone out with the water now sits in the threads (@fig:scl-bleach) [@strawn1963].
 
 ::: figure fig:scl-bleach {fig=e1-09-bleach-fixes-rust width=1}
-The same cloth with the same iron. Left, a rinse still takes it along. Right, the bleach has turned it into the solid that nobody wants.
+The same cloth with the same iron. Left, a rinse still takes it along. Right, the bleach has turned it into a solid that holds on to the threads.
 :::
 
 For rust that is already there, bleach does nothing at all. The iron has lost all that it loses. There is nothing left to take. So rust stays brown under any amount of bleach, and more bleach is only more bleach. Many rust removers are acids, and an acid must not meet bleach. This makes the mistake dangerous as well as useless. Section 9.4 tells why.
@@ -57,10 +57,10 @@ A spot under the paint loses a layer of iron 0.5 mm deep. How high is its rust?
 
 *The room.* One mole of iron takes \qty{7.09}{cm^3} [@handbookiron]. One mole of goethite, a crystal with the formula $\ce{FeO(OH)}$, takes \qty{20.9}{cm^3} [@handbookgoethite]. The rust needs $20.9/7.09 = 2.9$ times the room of its iron.
 
-*The hill.* The 0.5 mm of iron become $2.9 \times 0.5 = \qty{1.5}{mm}$ of rust. It fills the hole and stands about 1 mm above it. Real rust has pores as well, so its hill is higher.
+*The hill.* The 0.5 mm of iron become $2.9 \times \qty{0.5}{mm} = \qty{1.5}{mm}$ of rust. It fills the hole and stands about 1 mm above it. Real rust has pores as well, so its hill is higher.
 :::
 
-One millimetre is more than any paint can stretch (@fig:scl-lifts). It cracks, water comes in at the crack, and the next iron rusts. This is why a new coat on old rust does not last. The hill goes on growing under it.
+A coat of hard paint is much thinner than this hill, and it cannot stretch over it (@fig:scl-lifts). It cracks, water comes in at the crack, and the next iron rusts. This is why a new coat on old rust does not last. The hill goes on growing under it.
 
 ::: figure fig:scl-lifts {fig=e1-09-rust-lifts-paint width=1}
 Iron under paint, before and after. The rust takes 2.9 times the room of the iron that it was made of.

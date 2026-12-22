@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure e1-09-crust-costs-warmth from figs/E1/e1-09-crust-costs-warmth.py, function warmth; no label -->
-<metadata id="m3-figure">{"name": "e1-09-crust-costs-warmth", "source": "figs/E1/e1-09-crust-costs-warmth.py", "function": "warmth", "labels": [], "sha256": "be0f92a33313845d6ee196cae3a269bafbd7d0a25b23f91025126c1690b42f0b", "kind": "graph", "alt": "Left a heater in water with a layer of limescale on it: heat goes from the heater through the layer into the water. Right two bars: after eight minutes the heater with scale is 44 degrees hotter than the clean one, and the water is 5 degrees cooler."}</metadata>
+<!-- figure e1-09-crust-costs-warmth from figs/E1/e1-09-crust-costs-warmth.py, function warmth; fig:scl-warmth -->
+<metadata id="m3-figure">{"name": "e1-09-crust-costs-warmth", "source": "figs/E1/e1-09-crust-costs-warmth.py", "function": "warmth", "labels": ["fig:scl-warmth"], "sha256": "1833f71eaf13d694798d831f12eac040262f915ab2edcb2a53866e0581ac042c", "kind": "graph", "alt": "Left a heater in water with a layer of limescale on it: heat goes from the heater through the layer into the water. Right two bars: after eight minutes the heater with scale is 44 degrees hotter than the clean one, and the water is 5 degrees cooler."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

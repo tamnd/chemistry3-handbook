@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
-<!-- figure e1-09-where-stone-sits from figs/E1/e1-09-where-stone-sits.py, function where; no label -->
-<metadata id="m3-figure">{"name": "e1-09-where-stone-sits", "source": "figs/E1/e1-09-where-stone-sits.py", "function": "where", "labels": [], "sha256": "ecc8ce78d8f507ea6465930719ad10b9c1ec63d186d2d50df7b189c89ed8d2b8", "kind": "photograph", "alt": "Left a photograph: a bent metal heater from a washing machine with a pale rough coat. Right three drawings: a kettle with a crust on its floor, a shower head with pale plugs in its holes, and a steam iron with a pale spot in its hole."}</metadata>
+<!-- figure e1-09-where-stone-sits from figs/E1/e1-09-where-stone-sits.py, function where; fig:scl-where -->
+<metadata id="m3-figure">{"name": "e1-09-where-stone-sits", "source": "figs/E1/e1-09-where-stone-sits.py", "function": "where", "labels": ["fig:scl-where"], "sha256": "35f37dde7bd65721acdacb6cfe538170a32ce5293a4473e244d618346948ba03", "kind": "photograph", "alt": "Left a photograph: a bent metal heater from a washing machine with a pale rough coat. Right three drawings: a kettle with a crust on its floor, a shower head with pale plugs in its holes, and a steam iron with a pale spot in its hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

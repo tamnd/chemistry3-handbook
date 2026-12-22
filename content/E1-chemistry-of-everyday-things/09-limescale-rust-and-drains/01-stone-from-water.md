@@ -51,11 +51,11 @@ How much stone is it? Water works give the hardness as if all of it were calcium
 ::: example ex:scl-a-year (The stone of one year)
 A family with hard water, 250 mg/L, boils 1.5 litres each day. How much limescale can settle in a year?
 
-*The water.* $1.5 \times 365 = \qty{548}{L}$.
+*The water.* $365 \times \qty{1.5}{L} = \qty{548}{L}$.
 
 *What is in it.* $548 \times \qty{250}{mg} = \qty{137000}{mg}$, which is \qty{137}{g}. This would be the crust if every ion stayed in the kettle.
 
-*What falls out.* Most of it goes into the cups. Let us say that 30 percent stays. This number is our guess, and it depends on how long the water boils. Then $0.30 \times 137 = \qty{41}{g}$ sit in the kettle.
+*What falls out.* Most of it goes into the cups. Let us say that 30 percent stays. This number is our guess, and it depends on how long the water boils. Then $0.30 \times \qty{137}{g} = \qty{41}{g}$ sit in the kettle.
 
 *Does that make sense?* One cubic centimetre of calcite weighs \qty{2.71}{g} [@handbookcalcite]. So 41 g are \qty{15}{cm^3}, a piece as large as a walnut. Spread over a floor of 15 cm across, it is a layer of 0.9 mm. The kettle of @fig:scl-opening looks like that.
 :::
@@ -94,7 +94,7 @@ $$
 $$
 :::
 
-This is the answer to the first question of the chapter. Nobody scratched. The acid did not push the stone away either. It took one of the two partners out of the crystal, and the other one had no reason to stay. A drop of oil has no hydrogen ions to give, and neither has dish soap. In your prediction the kitchen had one thing that fits, the vinegar.
+This is the answer to the first question of the chapter. Nobody scratched. The acid did not push the stone away either. It took one of the two partners out of the crystal, and nothing held the other one any longer. A drop of oil has no hydrogen ions to give, and neither has dish soap. In your prediction the kitchen had one thing that fits, the vinegar.
 
 Descalers for kettles are acids. Citric acid is a common one, and vinegar is another. How much of them does a crust need? A chemist counts particles in moles. One mole is always the same number of particles, and a table gives its mass in grams.
 
@@ -103,11 +103,11 @@ How much citric acid, or how much vinegar, does \qty{10}{g} of calcium carbonate
 
 *The stone.* One mole of $\ce{CaCO3}$ has \qty{100.1}{g}, so \qty{10}{g} are \qty{0.100}{mol}. By @rxn:scl-acid it takes twice as many hydrogen ions, \qty{0.200}{mol}.
 
-*Citric acid.* One molecule can give three hydrogen ions. So $0.200/3 = \qty{0.0666}{mol}$ are enough. One mole has \qty{192.1}{g}, and this makes \qty{12.8}{g}, about three teaspoons.
+*Citric acid.* One molecule can give three hydrogen ions. So $\qty{0.200}{mol}/3 = \qty{0.0667}{mol}$ are enough. One mole has \qty{192.1}{g}, and this makes \qty{12.8}{g}, about three teaspoons.
 
 *Vinegar.* One molecule of acetic acid gives one hydrogen ion. This needs \qty{0.200}{mol}, at \qty{60.05}{g/mol}, or \qty{12.0}{g}. Food vinegar has 5 g of the acid in 100 g, so it takes \qty{240}{g} of vinegar, a large cup.
 
-*The gas.* One carbon dioxide leaves for each carbonate, \qty{0.100}{mol}. At room temperature this is \qty{2.4}{L}, more than the whole kettle holds.
+*The gas.* One carbon dioxide leaves for each carbonate, \qty{0.100}{mol}. At room temperature this is \qty{2.4}{L}, more than most kettles hold.
 :::
 
 The last line is the reason for a sentence in the manual of the kettle: the lid stays open. The gas is the harmless one of sparkling water, but it needs a way out, and it throws small drops of acid into the air when it leaves in a hurry. The manual of a kettle also says that the plug is out, that the water is cold, and that the kettle is rinsed and filled with fresh water before the next tea.
@@ -118,13 +118,13 @@ It is quicker, and that is all. The count of @ex:scl-on-paper does not ask how s
 
 ## What the acid must not touch {#sec:scl-marble}
 
-An acid cannot read. It does not know that the crust in the kettle is dirt and the marble beside the basin is a floor. Both are calcium carbonate. Lemon juice and vinegar dull a polished marble or limestone, and pearls and shells are sensitive to acids in the same way [@naturalstone2026].
+An acid cannot read. It does not know that the crust in the kettle is dirt and the marble beside the basin is a floor. Both are calcium carbonate. Lemon juice and vinegar dull a polished marble or limestone, and pearls and shells are sensitive to acids in the same way [@naturalstone2026]. @fig:scl-marble has three things that need care.
 
 ::: figure fig:scl-marble {fig=e1-09-marble-is-stone-too width=1}
-Three things that stay away from an acid. Two of them are made of the same substance as limescale. The third is iron under a thin coat of glass. A crack in the coat lets the acid in, and the pack or the maker of the tub says which cleaner the coat stands.
+Three things that stay away from an acid. Two of them are made of the same substance as limescale. The third is iron under a thin coat of glass. A crack in the coat lets the acid in, and the pack or the maker of the tub says which cleaner the coat can stand.
 :::
 
-A dull spot on marble is no stain, and no cleaner takes it off. The shine was the smooth surface of the crystals, and it has gone with the gas. So the first question at a crust is not "what takes it?" It is "what is *under* it?" (@fig:scl-marble).
+A dull spot on marble is no stain, and no cleaner takes it off. The shine was the smooth surface of the crystals, and it has gone with the gas. So the first question at a crust is not "what takes it?" It is "what is *under* it?"
 
 And there is one more thing that the acid must not touch. It never meets bleach, in no bucket, no toilet and no pipe, because the two make a poisonous gas. Section 9.4 has the whole rule, and vinegar counts as an acid there [@poisoncontrolvinegar2026].
 
@@ -132,5 +132,5 @@ And there is one more thing that the acid must not touch. It never meets bleach,
 1. A glass dries after a wash with rain water, another one after a wash with hard tap water. Which one has spots, and what are they made of?
 2. Your town has soft water, 50 mg/L. Take the numbers of @ex:scl-a-year and find the stone of one year in the kettle.
 3. Say in one sentence why an acid takes limescale and why oil does not.
-4. A friend has white spots on a marble table and wants to use lemon juice. What do you say, and why?
+4. A friend has white spots on a marble table and reaches for lemon juice. What do you say, and why?
 :::

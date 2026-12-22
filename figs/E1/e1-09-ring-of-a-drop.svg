@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.98pt" height="222.22pt" viewBox="0 0 243.98 222.22">
-<!-- figure e1-09-ring-of-a-drop from figs/E1/e1-09-ring-of-a-drop.py, function tap; no label -->
-<metadata id="m3-figure">{"name": "e1-09-ring-of-a-drop", "source": "figs/E1/e1-09-ring-of-a-drop.py", "function": "tap", "labels": [], "sha256": "251f83733f45c9319b3eaffb6330190d673787a54844afeb2a66ef256546bc02", "kind": "photograph", "alt": "A tap of polished metal. Its upright pipe and its round body have many small pale rings, each as large as a drop. On the flat ring in the middle and on the lever the pale spots have grown together to a rough crust."}</metadata>
+<!-- figure e1-09-ring-of-a-drop from figs/E1/e1-09-ring-of-a-drop.py, function tap; fig:scl-ring -->
+<metadata id="m3-figure">{"name": "e1-09-ring-of-a-drop", "source": "figs/E1/e1-09-ring-of-a-drop.py", "function": "tap", "labels": ["fig:scl-ring"], "sha256": "251f83733f45c9319b3eaffb6330190d673787a54844afeb2a66ef256546bc02", "kind": "photograph", "alt": "A tap of polished metal. Its upright pipe and its round body have many small pale rings, each as large as a drop. On the flat ring in the middle and on the lever the pale spots have grown together to a rough crust."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

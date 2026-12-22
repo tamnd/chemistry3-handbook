@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.45pt" height="80.78pt" viewBox="0 0 326.45 80.78">
-<!-- figure e1-09-bleach-fixes-rust from figs/E1/e1-09-bleach-fixes-rust.py, function fixes; no label -->
-<metadata id="m3-figure">{"name": "e1-09-bleach-fixes-rust", "source": "figs/E1/e1-09-bleach-fixes-rust.py", "function": "fixes", "labels": [], "sha256": "84e3445d593a1961db617873db43a24dd435058545c58a3cec6787248874d9fe", "kind": "drawing", "alt": "Two pieces of cloth. Left: a drop of water with dissolved iron ions, without colour, lies on the cloth. Right: chlorine bleach has come to it, and the iron sits on the cloth as brown rust."}</metadata>
+<!-- figure e1-09-bleach-fixes-rust from figs/E1/e1-09-bleach-fixes-rust.py, function fixes; fig:scl-bleach -->
+<metadata id="m3-figure">{"name": "e1-09-bleach-fixes-rust", "source": "figs/E1/e1-09-bleach-fixes-rust.py", "function": "fixes", "labels": ["fig:scl-bleach"], "sha256": "84e3445d593a1961db617873db43a24dd435058545c58a3cec6787248874d9fe", "kind": "drawing", "alt": "Two pieces of cloth. Left: a drop of water with dissolved iron ions, without colour, lies on the cloth. Right: chlorine bleach has come to it, and the iron sits on the cloth as brown rust."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

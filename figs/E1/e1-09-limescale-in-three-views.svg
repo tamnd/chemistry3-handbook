@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.18pt" viewBox="0 0 386.72 159.18">
-<!-- figure e1-09-limescale-in-three-views from figs/E1/e1-09-limescale-in-three-views.py, function three_views; no label -->
-<metadata id="m3-figure">{"name": "e1-09-limescale-in-three-views", "source": "figs/E1/e1-09-limescale-in-three-views.py", "function": "three_views", "labels": [], "sha256": "3a0c50bd14ae5bcbd0241a8ec8ce1dcfd4084fa1f2e88d5b7c94a272f15a3eb3", "kind": "three-views", "alt": "What you see: pale layers and flakes on the floor of a kettle. What the particles do: calcium ions and carbonate ions sit side by side in turn, in rows, each plus beside a minus. What the symbols say: one calcium ion and one carbonate ion are one CaCO3, a solid."}</metadata>
+<!-- figure e1-09-limescale-in-three-views from figs/E1/e1-09-limescale-in-three-views.py, function three_views; fig:scl-three-views -->
+<metadata id="m3-figure">{"name": "e1-09-limescale-in-three-views", "source": "figs/E1/e1-09-limescale-in-three-views.py", "function": "three_views", "labels": ["fig:scl-three-views"], "sha256": "3a0c50bd14ae5bcbd0241a8ec8ce1dcfd4084fa1f2e88d5b7c94a272f15a3eb3", "kind": "three-views", "alt": "What you see: pale layers and flakes on the floor of a kettle. What the particles do: calcium ions and carbonate ions sit side by side in turn, in rows, each plus beside a minus. What the symbols say: one calcium ion and one carbonate ion are one CaCO3, a solid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

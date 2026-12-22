@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.33pt" height="213.46pt" viewBox="0 0 298.33 213.46">
-<!-- figure e1-09-stains-of-iron from figs/E1/e1-09-stains-of-iron.py, function tub; no label -->
-<metadata id="m3-figure">{"name": "e1-09-stains-of-iron", "source": "figs/E1/e1-09-stains-of-iron.py", "function": "tub", "labels": [], "sha256": "5334054729e9c2fb6ad955f2b1426e610c91422a6f4251bbf730b707565d147f", "kind": "photograph", "alt": "A white bathtub at a tiled wall. Below the tap a wide brown stripe runs from the rim down the wall of the tub, darkest in its middle and near the floor."}</metadata>
+<!-- figure e1-09-stains-of-iron from figs/E1/e1-09-stains-of-iron.py, function tub; fig:scl-tub -->
+<metadata id="m3-figure">{"name": "e1-09-stains-of-iron", "source": "figs/E1/e1-09-stains-of-iron.py", "function": "tub", "labels": ["fig:scl-tub"], "sha256": "5334054729e9c2fb6ad955f2b1426e610c91422a6f4251bbf730b707565d147f", "kind": "photograph", "alt": "A white bathtub at a tiled wall. Below the tap a wide brown stripe runs from the rim down the wall of the tub, darkest in its middle and near the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

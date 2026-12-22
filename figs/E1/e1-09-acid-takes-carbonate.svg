@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
-<!-- figure e1-09-acid-takes-carbonate from figs/E1/e1-09-acid-takes-carbonate.py, function acid; no label -->
-<metadata id="m3-figure">{"name": "e1-09-acid-takes-carbonate", "source": "figs/E1/e1-09-acid-takes-carbonate.py", "function": "acid", "labels": [], "sha256": "27ab7d310d297e9682000d65d9476f9d506c9d7aa9aa525d3e7c9d12ae162297", "kind": "particles", "alt": "Three pictures of the edge of a crystal in water. First: two hydrogen ions come to a carbonate ion at the corner. Second: the carbonate has gone, and one molecule of carbon dioxide and one of water stand in its place. Third: the carbon dioxide rises, and the calcium ion beside the gap swims away. The crystal has lost one pair."}</metadata>
+<!-- figure e1-09-acid-takes-carbonate from figs/E1/e1-09-acid-takes-carbonate.py, function acid; fig:scl-acid -->
+<metadata id="m3-figure">{"name": "e1-09-acid-takes-carbonate", "source": "figs/E1/e1-09-acid-takes-carbonate.py", "function": "acid", "labels": ["fig:scl-acid"], "sha256": "27ab7d310d297e9682000d65d9476f9d506c9d7aa9aa525d3e7c9d12ae162297", "kind": "particles", "alt": "Three pictures of the edge of a crystal in water. First: two hydrogen ions come to a carbonate ion at the corner. Second: the carbonate has gone, and one molecule of carbon dioxide and one of water stand in its place. Third: the carbon dioxide rises, and the calcium ion beside the gap swims away. The crystal has lost one pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

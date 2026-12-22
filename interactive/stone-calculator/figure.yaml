@@ -36,10 +36,10 @@ say:
 # By hand: 250 mg/L * 1.5 L * 365 = 136.9 g, and 30 percent of it is 41.1 g. 350 * 5 * 365 = 638.75 g and 191.6 g. 50 * 1.5 * 365 = 27.4 g and 8.2 g.
 checks:
   - in: {hard: 250, litres: 1.5}
-    out: {water: 137, kettle: 41, say: crust}
+    out: {water: 136.875, kettle: 41.0625, say: crust}
   - in: {hard: 350, litres: 5}
-    out: {water: 639, kettle: 192, say: rock}
+    out: {water: 638.75, kettle: 191.625, say: rock}
   - in: {hard: 50, litres: 1.5}
-    out: {water: 27, kettle: 8, say: little}
+    out: {water: 27.375, kettle: 8.2125, say: little}
   - in: {hard: 0, litres: 3}
     out: {water: 0, kettle: 0, say: none}

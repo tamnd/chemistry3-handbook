@@ -10,7 +10,7 @@ Look into an old kettle. This one is dark blue, and you have to search for the b
 
 A brush does little here. The crust sits as hard as a tile. Now look at the wire on the right of @fig:scl-opening. In the first picture it has had a bath in a thin acid, and each wire is bare. No hand has rubbed it. What took a stone away without a hand?
 
-You might think that this liquid is strong. Take the same liquid to a pan with cold fat in it, and nothing happens. The fat does not even notice. And a bottle that eats the fat out of a blocked pipe within the hour leaves the crust of the kettle where it is.
+You might think that this liquid is strong. On a pan with cold fat in it, the same liquid does nothing. The fat stays as it was. And a bottle that eats the fat out of a blocked pipe within the hour leaves the crust of the kettle where it is.
 
 So "strong" is the wrong word. A stain is a substance. A cleaner that fits it takes it away with almost no work, and a cleaner that does not fit does nothing, or something bad. This chapter sorts dirt by its kind: stone, rust, fat, colour and germs. Then it puts one kind of cleaner beside each.
 
@@ -22,7 +22,7 @@ After this chapter you can:
 
 - say which of five kinds of dirt you have in front of you, and which kind of cleaner fits;
 - say why an acid takes limescale, and count how much stone a year of tea leaves behind;
-- say why bleach makes a rust stain worse, and why bleach is always used alone;
+- say why bleach makes a rust stain worse, and why bleach is used with nothing but water;
 - read the warning on a pack before you read the front of the pack.
 
 ## Are you ready?

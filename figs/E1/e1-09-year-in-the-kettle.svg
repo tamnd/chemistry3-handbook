@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="188.53pt" viewBox="0 0 376.1 188.53">
-<!-- figure e1-09-year-in-the-kettle from figs/E1/e1-09-year-in-the-kettle.py, function year; no label -->
-<metadata id="m3-figure">{"name": "e1-09-year-in-the-kettle", "source": "figs/E1/e1-09-year-in-the-kettle.py", "function": "year", "labels": [], "sha256": "70fd15c226e5f25056111595b72e043ff31345b8e9b6c089228c84337116eb97", "kind": "graph", "alt": "Five pairs of bars for five waters of 50, 125, 175, 250 and 350 mg in a litre. The pale bars have the stone in the water of one year: 27, 68, 96, 137 and 192 grams. The dark bars have the part that stays in the kettle: 8, 21, 29, 41 and 57 grams."}</metadata>
+<!-- figure e1-09-year-in-the-kettle from figs/E1/e1-09-year-in-the-kettle.py, function year; fig:scl-year -->
+<metadata id="m3-figure">{"name": "e1-09-year-in-the-kettle", "source": "figs/E1/e1-09-year-in-the-kettle.py", "function": "year", "labels": ["fig:scl-year"], "sha256": "5eb9022a4876c2dfd336ea18844292544872ed7fbfa3e9cb86ebaea9a2b6feea", "kind": "graph", "alt": "Five pairs of bars for five waters of 50, 125, 175, 250 and 350 mg in a litre. The pale bars have the stone in the water of one year: 27, 68, 96, 137 and 192 grams. The dark bars have the part that stays in the kettle: 8, 21, 29, 41 and 57 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.21pt" height="156.99pt" viewBox="0 0 386.21 156.99">
-<!-- figure e1-09-kettle-before-and-after from figs/E1/e1-09-kettle-before-and-after.py, function twice; no label -->
-<metadata id="m3-figure">{"name": "e1-09-kettle-before-and-after", "source": "figs/E1/e1-09-kettle-before-and-after.py", "function": "twice", "labels": [], "sha256": "54d61e2800ab6b9b2f4ab764075cc159e3dbdc498fe5e3f26a5c4d54b494827b", "kind": "photograph", "alt": "Left the floor of a blue kettle from above. Pale grey layers with steps lie on it, and yellow-white flakes on them. In a few places the dark blue of the kettle shows. Right one roll of steel wire twice: dark and shiny after descaling, and with a pale rough coat after several weeks in a kettle."}</metadata>
+<!-- figure e1-09-kettle-before-and-after from figs/E1/e1-09-kettle-before-and-after.py, function twice; fig:scl-opening -->
+<metadata id="m3-figure">{"name": "e1-09-kettle-before-and-after", "source": "figs/E1/e1-09-kettle-before-and-after.py", "function": "twice", "labels": ["fig:scl-opening"], "sha256": "54d61e2800ab6b9b2f4ab764075cc159e3dbdc498fe5e3f26a5c4d54b494827b", "kind": "photograph", "alt": "Left the floor of a blue kettle from above. Pale grey layers with steps lie on it, and yellow-white flakes on them. In a few places the dark blue of the kettle shows. Right one roll of steel wire twice: dark and shiny after descaling, and with a pale rough coat after several weeks in a kettle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

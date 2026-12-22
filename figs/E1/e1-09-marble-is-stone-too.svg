@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
-<!-- figure e1-09-marble-is-stone-too from figs/E1/e1-09-marble-is-stone-too.py, function marble; no label -->
-<metadata id="m3-figure">{"name": "e1-09-marble-is-stone-too", "source": "figs/E1/e1-09-marble-is-stone-too.py", "function": "marble", "labels": [], "sha256": "9aa67e7a49167507f4d04bf14d2538cc0f4971c05b1d8e4fb820eb18d5da8579", "kind": "drawing", "alt": "Three things, each with a red cross. A marble top with a dull spot where a slice of lemon lay. A pearl in its shell. An enamel sink in section: a thin glass layer on iron."}</metadata>
+<!-- figure e1-09-marble-is-stone-too from figs/E1/e1-09-marble-is-stone-too.py, function marble; fig:scl-marble -->
+<metadata id="m3-figure">{"name": "e1-09-marble-is-stone-too", "source": "figs/E1/e1-09-marble-is-stone-too.py", "function": "marble", "labels": ["fig:scl-marble"], "sha256": "e6e49e73f9055758277313b67199533104df81415810988071b9f632a88bf076", "kind": "drawing", "alt": "Three things, each with a red cross. A marble top with a dull spot where a slice of lemon lay. A pearl in its shell. An enamel sink in section: a thin glass layer on iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

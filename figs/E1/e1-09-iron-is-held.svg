@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="199.52pt" viewBox="0 0 311.12 199.52">
-<!-- figure e1-09-iron-is-held from figs/E1/e1-09-iron-is-held.py, function held; no label -->
-<metadata id="m3-figure">{"name": "e1-09-iron-is-held", "source": "figs/E1/e1-09-iron-is-held.py", "function": "held", "labels": [], "sha256": "7d940ba93fbb49c4298138946397f6f41b908279b4c0af1a977f63726136c216", "kind": "structure", "alt": "One iron ion with three plus in the middle and three oxalate ions round it. Each oxalate turns two oxygen atoms with a minus to the iron. Six dashed lines go from the iron to these six oxygen atoms."}</metadata>
+<!-- figure e1-09-iron-is-held from figs/E1/e1-09-iron-is-held.py, function held; fig:scl-held -->
+<metadata id="m3-figure">{"name": "e1-09-iron-is-held", "source": "figs/E1/e1-09-iron-is-held.py", "function": "held", "labels": ["fig:scl-held"], "sha256": "bde14642ba3c633a4bde9b049d9d1a35aa2ac8ff119070608985573265a021f7", "kind": "structure", "alt": "One iron ion with three plus in the middle and three oxalate ions round it. Each oxalate turns two oxygen atoms with a minus to the iron. Six dashed lines go from the iron to these six oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

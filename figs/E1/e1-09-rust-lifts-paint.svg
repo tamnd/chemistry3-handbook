@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure e1-09-rust-lifts-paint from figs/E1/e1-09-rust-lifts-paint.py, function lifts; no label -->
-<metadata id="m3-figure">{"name": "e1-09-rust-lifts-paint", "source": "figs/E1/e1-09-rust-lifts-paint.py", "function": "lifts", "labels": [], "sha256": "8c41cffa7f52baa87cff1f8c627c301da3eda42d6df1b6d7709d2af3cd52d661", "kind": "drawing", "alt": "Two sections of painted iron. Left: iron with a flat coat of paint; a small field of iron below the paint is marked. Right: the field has turned to rust, which is 2.9 times as high, and the paint above it stands up as a hill with a crack."}</metadata>
+<!-- figure e1-09-rust-lifts-paint from figs/E1/e1-09-rust-lifts-paint.py, function lifts; fig:scl-lifts -->
+<metadata id="m3-figure">{"name": "e1-09-rust-lifts-paint", "source": "figs/E1/e1-09-rust-lifts-paint.py", "function": "lifts", "labels": ["fig:scl-lifts"], "sha256": "8c41cffa7f52baa87cff1f8c627c301da3eda42d6df1b6d7709d2af3cd52d661", "kind": "drawing", "alt": "Two sections of painted iron. Left: iron with a flat coat of paint; a small field of iron below the paint is marked. Right: the field has turned to rust, which is 2.9 times as high, and the paint above it stands up as a hill with a crack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
