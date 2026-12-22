@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.27pt" height="176.47pt" viewBox="0 0 277.27 176.47">
 <!-- figure f2-07-lab-promise from figs/F2/f2-07-lab-promise.py, function promise; fig:cry-lab-promise -->
-<metadata id="m3-figure">{"name": "f2-07-lab-promise", "source": "figs/F2/f2-07-lab-promise.py", "function": "promise", "labels": ["fig:cry-lab-promise"], "sha256": "2d42c3c4ccd9e651580485534e87bd53f10773da1c8b8549993a7af942d93869", "kind": "graph", "alt": "Grams of crystals against grams of water that has left, from 0 to 10. Two straight lines: Epsom salt climbs from 42 to 54, sugar from 18 to 39. A dot for Epsom salt lies just under its line at 6.8 and 49.1. A dot for sugar lies farther under its line at 3.6 and 22.9."}</metadata>
+<metadata id="m3-figure">{"name": "f2-07-lab-promise", "source": "figs/F2/f2-07-lab-promise.py", "function": "promise", "labels": ["fig:cry-lab-promise"], "sha256": "3181030a51c8cf13947565eefb5dcbdaa2a673d9f631f195bbdd2ad8e3d8c547", "kind": "graph", "alt": "Grams of crystals against grams of water that has left, from 0 to 10. Two straight lines: Epsom salt climbs from 42 to 54, sugar from 18 to 39. A dot for Epsom salt lies just under its line at 6.8 and 49.1. A dot for sugar lies farther under its line at 3.6 and 22.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

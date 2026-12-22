@@ -2,9 +2,9 @@
 title: The price of washing
 ---
 
-The crystals lie on the filter, white and wet. The liquid between them is mother liquor, with the last of the dirt. So you wash them with clean, cold water. And because clean is good, you wash them again, and once more, and a sixth time to be sure.
+The crystals lie on the filter, white and wet. The liquid between them is mother liquor, with the last of the dirt. So a chemist washes them with clean, cold water. And because clean is good, once more, and again, and a sixth time to be sure.
 
-Then you weigh, and some of your product is gone. Nobody has spilled anything. Where is it?
+Then comes the balance, and some of the product is gone. Nobody has spilled anything. Where is it?
 
 ## Each wash takes something {#sec:cry-price}
 
@@ -54,7 +54,7 @@ And how do you know that it is pure? Not from its white colour, for table salt i
 
 ::: check chk:cry-wash
 1. Why is the washing liquid cold, and why is it the same liquid from which the crystals came?
-2. Crystals of benzoic acid hold 2 g of mother liquor. You wash them twice with 6 g of water of 0 °C. What share of the dirt is left, and how much product do you lose at most?
+2. Crystals of benzoic acid hold 2 g of mother liquor. A chemist washes them twice with 6 g of water of 0 °C. What share of the dirt is left, and how much product is lost at most?
 3. A friend washes table salt with ice water, "because cold water dissolves less". Look at the curve of salt. Is that a good plan?
 4. Why can you rinse the last crystals out of the flask with the filtrate, but not wash the cake with it?
 :::

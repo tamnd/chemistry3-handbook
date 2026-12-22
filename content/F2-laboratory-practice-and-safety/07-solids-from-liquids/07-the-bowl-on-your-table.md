@@ -21,7 +21,7 @@ You take the mixture apart with a magnet, water, paper and air, and you weigh at
 - **Who is there:** no small child and no pet is in the room, now and on the days of drying. A second person who is old enough can help.
 - **Wear:** safety glasses, each person at the table, because sand and drops can jump into an eye.
 - **The clips and the magnet:** a child who swallows a magnet and a piece of steel can be badly hurt in the gut, because the two pull at each other through its walls [@poisoncontrolmagnets2026]. So take one large, weak magnet from the door of a fridge, and no small strong one. Count the clips and the magnet before the lab and after it, and write both numbers down.
-- **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
+- **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after each weighing, and after the lab, the scale goes where no small child can reach it.
 - **Swallowed?** When somebody has swallowed a clip, a magnet or a battery, or perhaps has, call the emergency number of your country at once and go to a hospital. Do not wait for pain, and do not make the person vomit.
 - **The sand:** pour it slowly and near the bowl, because its dust is bad for the lungs. Do not blow at it, and wipe up what falls with a wet cloth.
 - **The table:** take plastic and no glass. Wipe up water at once, because a wet floor is slippery.
@@ -36,13 +36,13 @@ You take the mixture apart with a magnet, water, paper and air, and you weigh at
 
 | Thing | What to look for |
 | --- | --- |
-| Pocket scale | steps of 0.01 g; it carries 100 g or more |
+| Pocket scale | steps of 0.01 g; it carries 200 g or more |
 | Sand | clean and washed, with grains that you can see; if it feels damp, it lies on a plate for a day first |
 | Table salt, steel paper clips | five or six clips |
 | Magnet | one, large and weak, wrapped in a sheet of thin paper |
 | Bowl, spoon, cup, funnel | plastic; the cup holds the funnel |
 | Coffee filter, measuring jug | one paper, not torn |
-| Two wide plates, light ones of plastic | each one lighter than the scale can carry |
+| Two wide plates of plastic with a rim | each one lighter than 60 g; one of them has to hold 100 mL |
 
 **In.**
 
@@ -58,7 +58,7 @@ You take the mixture apart with a magnet, water, paper and air, and you weigh at
 7. *Rinse, two times.* Rinse the bowl with 15 mL of water and pour it over the sand. Wait until it has run through, and do it once more.
 8. *Out of the wind.* Lift the paper with the sand onto its plate and open it out. Pour the salt water onto the other plate, rinse the cup with a spoon of water, and pour this after it. Put both plates where nobody bumps into them, in open air, and lay a sheet of paper over them like a roof. No oven, no stove and no hair dryer: you have time.
 
-**Out.** Weigh both plates once a day, always the whole plate with all that is on it. You are finished when two weighings, a day apart, differ by less than 0.02 g. Then subtract the masses of step 1.
+**Out.** As soon as you see no more water, weigh both plates once a day, always the whole plate with all that is on it. You are finished when two weighings, a day apart, differ by less than 0.02 g. Then subtract the masses of step 1.
 
 ::: figure fig:cry-lab-steps {fig=f2-07-lab-three-parts-steps width=1}
 Four steps for three parts. (a) The magnet in its paper takes the clips while everything is dry. (b) Water takes the salt. (c) The paper stops the sand, and two small rinses bring the last salt through. (d) The air takes the water, under a roof of paper.
