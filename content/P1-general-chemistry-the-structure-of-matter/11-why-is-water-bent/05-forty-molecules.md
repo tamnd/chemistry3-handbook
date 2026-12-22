@@ -73,7 +73,7 @@ Here are the forty, sorted by their groups. Some molecules have more than one ki
 | 6, 1 | pyramid on a square | 90° | $\ce{BrF5}$: 84.8° | 1.51 |
 | 6, 2 | flat square | 90° | $\ce{XeF4}$: 90° | 0 |
 
-The side of the angle needs a rule for the judge. "Below" is right beside a lone pair or a double bond, and "above" beside the single electron. "Near" is right for all others, and it means within three degrees. In sulfur dioxide the lone pair and the double bonds work against each other, so take the point for "near" and for "below". In $\ce{XeF2}$ and $\ce{XeF4}$ the lone pairs push from all sides alike, so "near" is right.
+The side of the angle needs a rule for the judge. "Below" is right beside a lone pair or a double bond, and "above" beside the single electron. "Near" is right for all others, and it means within three degrees. In sulfur dioxide the lone pair and the double bonds work against each other, so take the point for "near" and for "below". In $\ce{SO3}$ the three groups are alike, and in $\ce{C6H6}$ the double bonds have no fixed place, so "near" is right. In $\ce{XeF2}$ and $\ce{XeF4}$ the lone pairs push from all sides alike, so "near" is right.
 
 How many points do you have? Below 80, go back to @fig:sha-shape-gallery and do ten molecules again tomorrow. Above 110 you can do what this chapter promised. You take a formula, and you know the shape of a thing that you cannot see.
 
