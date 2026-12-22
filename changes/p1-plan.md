@@ -1,0 +1,2 @@
+- Added: The working plan of P1, with its notation, budgets, sections, 436 figures, labs, data, programs and Lean statements.
+- Changed: The plan of P2 names the plan of P1 where it said that none exists.
