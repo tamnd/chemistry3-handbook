@@ -90,7 +90,11 @@ The places 64 to 73 with the names of 1914 [@moseley1914, p. 709] and those of t
 
 Look back at your vote. The line finds the wrong digit, because the neighbours know where the point should be. It finds the missing element, because a place stays empty. It cannot find the wrong name. An X-ray line gives a number, and the name comes from the person who filled the tube. The places that the line gives have stood until today. The names were the weak part.
 
-There is one more thing that the line does not tell you. In step 5 all three of your results were too long, by 0.3 to 0.5 percent. This is not your mistake. The lines that Moseley measured in this family are too long by 0.3 to 0.7 percent as well, wherever we compared them. A probable reason is his ruler. The crystal serves as the ruler for the waves, and with a wrong distance between its layers all wavelengths are wrong by the same factor. Make all of them half a percent longer, and all roots shrink by a quarter of a percent. The line stays as straight as before.
+There is one more thing that the line does not tell you. In step 5 all three of your results were too long, by 0.3 to 0.5 percent. This is not your mistake. The lines that Moseley measured in this family are too long by 0.3 to 0.7 percent as well, in all eight metals that we compared (@fig:nuc-lab-second-ruler). A probable reason is his ruler. The crystal serves as the ruler for the waves, and with a wrong distance between its layers all wavelengths are wrong by the same factor. Make all of them half a percent longer, and all roots shrink by a quarter of a percent. The line stays as straight as before.
+
+::: figure fig:nuc-lab-second-ruler {fig=p1-04-lab-second-ruler width=0.85}
+By how many percent the wavelengths of the second family in [@moseley1914] are longer than those of today [@nistxray2026]. The line that he called holmium is compared with dysprosium. No dot lies below zero.
+:::
 
 So a good fit has two meanings that you must keep apart. It says that the points agree with each other. It does not say that they agree with nature. For that you need a second ruler.
 

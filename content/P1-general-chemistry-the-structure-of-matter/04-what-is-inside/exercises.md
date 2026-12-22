@@ -14,7 +14,7 @@ Count the protons, the neutrons and the electrons in ²³Na⁺, ³⁵Cl⁻, ⁵�
 Of 10,000 boron atoms 1965 are ¹⁰B with 10.0129 u, and 8035 are ¹¹B with 11.0093 u. First say to which whole number the mean mass is closer. Then compute it. A periodic table says 10.81.
 :::
 
-::: exercise exr:nuc-unknown-metal {level=1 kind=data}
+::: exercise exr:nuc-unknown-metal {level=1 kind=data views=true}
 A shiny grey metal gives the spectrum in @fig:nuc-problem-unknown-spectrum. Compute the mean mass of its atoms and name the metal. How many neutrons does each of the three isotopes have?
 
 ::: figure fig:nuc-problem-unknown-spectrum {fig=p1-04-problem-unknown-spectrum width=0.8}
@@ -90,7 +90,7 @@ and find $r$ for ³⁵Cl⁺ and ³⁷Cl⁺ with 3000 V and 0.5 T. How far apart 
 Suppose that Rutherford had owned only aluminium foil, $Z = 13$. How near would a head-on particle of 7.69 MeV come to the centre? The radii are 4.0 fm for aluminium and 2.2 fm for the alpha particle. What does your result say about the nucleus, and about the equation that you used? Give two reasons why gold was the better choice.
 :::
 
-::: exercise exr:nuc-mixed-spectrum {level=3 kind=data}
+::: exercise exr:nuc-mixed-spectrum {level=3 kind=data views=true}
 A bottle holds a brown vapour of two substances, both made of chlorine and bromine atoms only. Its spectrum is in @fig:nuc-problem-mixed-spectrum. Which two are they, and what part of the molecules is each? Which line would betray a third one, Cl₂? How many bromine atoms are there for each chlorine atom? Take the pattern of each molecule from @fig:nuc-pattern-builder, and suppose that all molecules lose an electron equally easily.
 
 ::: figure fig:nuc-problem-mixed-spectrum {fig=p1-04-problem-mixed-spectrum width=1}

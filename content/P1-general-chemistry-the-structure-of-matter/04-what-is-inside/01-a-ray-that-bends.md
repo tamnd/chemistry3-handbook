@@ -26,7 +26,11 @@ Which way does the ray turn? When the upper plate is negative, it goes down. Whe
 
 ## How light is it? {#sec:nuc-how-light}
 
-Can the size of the bend tell the mass? Not with the plates only. A light particle bends far, but so does a slow one. Two things are unknown, and one measurement cannot give both. Thomson needed a second push that depends on the speed in another way, and he used a magnet. Between two coils with a current, a moving charge gets a push to the side, and this push is larger for a faster charge.
+Can the size of the bend tell the mass? Not with the plates only. A light particle bends far, but so does a slow one. Two things are unknown, and one measurement cannot give both. Thomson needed a second push that depends on the speed in another way, and he used a magnet. Between two coils with a current, a moving charge gets a push to the side, and this push is larger for a faster charge. The push of the plates is the same for all speeds. So let the two push against each other, as in @fig:nuc-two-pushes. Only at one speed are they equally strong, and only then does the ray go straight on.
+
+::: figure fig:nuc-two-pushes {fig=p1-04-two-pushes width=0.85}
+The two pushes on each coulomb of charge in the tube of Thomson, with the fields of @ex:nuc-thomson. If the particles are too slow, the plates win. If they are too fast, the coils win. The dashed line shows the speed at which nobody wins.
+:::
 
 ::: example ex:nuc-thomson (The speed and the charge for each kilogram)
 We use the first line of the table that Thomson gives for this method, in the units of today. The electric field between the plates is the voltage divided by the distance, $\mathcal{E} = \qty{225}{V}/\qty{0.015}{m} = \qty{15000}{V/m}$. The magnetic field is $B = \qty{5.5e-4}{T}$. The plates are $l = \qty{0.05}{m}$ long. The electric field without the magnet moved the spot by 8 cm in 110 cm of path. So the angle is $\theta = 0.0727$, in radians, sideways over forward.
