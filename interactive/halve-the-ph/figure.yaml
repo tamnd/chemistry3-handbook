@@ -1,0 +1,43 @@
+# F1, chapter 13. The pH of 0.10 mol/L ethanoic acid by halving. Guess n is the middle of the interval that is left. Above,
+# the whole range from pH 1 to pH 7. Below, only the interval that is left, always drawn in the same width. The still picture
+# is figs/F1/f1-13-halving.py.
+inputs:
+  - key: n
+    label: {en: "Number of the guess", vi: "Lần thử thứ"}
+    min: 1
+    max: 14
+    step: 1
+    start: 1
+readout:
+  - key: guess
+    label: {en: "The guess", vi: "Giá trị thử"}
+    unit: "pH"
+    digits: 4
+  - key: plus
+    label: {en: "Plus charge", vi: "Điện tích dương"}
+    unit: "mmol/L"
+    digits: 3
+  - key: minus
+    label: {en: "Minus charge", vi: "Điện tích âm"}
+    unit: "mmol/L"
+    digits: 3
+  - key: width
+    label: {en: "Width of the interval", vi: "Độ rộng của khoảng"}
+    unit: "pH"
+    digits: 4
+say:
+  low:
+    en: "Guess {n} has more plus than minus. The true pH is higher, so the left half goes."
+    vi: "Lần thử {n} có nhiều điện tích dương hơn. pH đúng cao hơn, nên bỏ nửa bên trái."
+  high:
+    en: "Guess {n} has more minus than plus. The true pH is lower, so the right half goes."
+    vi: "Lần thử {n} có nhiều điện tích âm hơn. pH đúng thấp hơn, nên bỏ nửa bên phải."
+# Computed with the program figs/F1/_f1_13.py: Ka = 10^-4.76, Kw = 1e-14, c = 0.10. By hand for the first guess: h = 1e-4,
+# minus = 1.7378e-6/(1e-4 + 1.7378e-5) + 1e-10 = 1.4806e-2.
+checks:
+  - in: {n: 1}
+    out: {guess: 4.0, plus: 0.1, minus: 14.805165514742631, width: 6, say: high}
+  - in: {n: 4}
+    out: {guess: 2.875, plus: 1.333521432163324, minus: 1.2864028119663442, width: 0.75, say: low}
+  - in: {n: 14}
+    out: {guess: 2.8826904296875, plus: 1.3101154562443338, minus: 1.3090842895372738, width: 0.000732421875, say: low}

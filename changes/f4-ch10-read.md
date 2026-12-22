@@ -1,1 +1,0 @@
-- Fixed: F4 Chapter 10: the warning about *ortho*, *meta* and *para* no longer says that nobody uses such a word for menthol.

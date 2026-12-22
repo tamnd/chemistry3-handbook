@@ -1,2 +1,0 @@
-- Safety: the Vietnamese problem in P2 Chapter 1 about a jar without a label no longer tells you to stir its powder into acid. A chemist does it in a hood, and for you it is a sum on paper.
-- Safety: a question in P2 Chapter 1 and a sentence in P2 Chapter 3 no longer tell you to burn a candle on a scale or to burn methane.

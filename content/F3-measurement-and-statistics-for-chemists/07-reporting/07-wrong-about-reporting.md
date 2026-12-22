@@ -1,0 +1,43 @@
+---
+title: Four sentences that sound right
+---
+
+You will hear each of these sentences from people who know their work. Each one is close to something true, so it is worth finding the point where it goes wrong. Give your own answer to the question in a box before you read on.
+
+::: misconception mis:rep-overlap ("The ranges overlap, so there is no difference")
+One laboratory reports 11.0 ± 1.0 and another one 12.6 ± 1.0, both with ranges for 95 in 100. The first range ends at 12.0 and the second begins at 11.6. May the two samples be the same?
+
+Hardly. The difference is 1.6, and its own range is $\sqrt{1.0^2 + 1.0^2} = 1.4$ wide to each side. So it goes from 0.2 to 3.0 and does not hold zero (@der:rep-overlap in @sec:rep-overlap). For ten readings or more there is a rule of thumb for a graph: the difference is clear as long as the bars overlap by no more than half of one arm [@cumming2007, Figure 6]. The sentence has one true half: if ranges for 95 in 100 do *not* overlap, the difference is clear.
+:::
+
+::: misconception mis:rep-chance-of-this-one ("The true value lies in this range with a chance of 95 percent")
+A blank of pure water is tested for iron. The result is −0.7 mg/L, and the range for 95 in 100 goes from −1.3 to −0.1 mg/L. With which chance does the true content lie in it?
+
+With none. The water cannot have less than no iron. And still nobody made a mistake. Such a range comes out for pure water in 2 or 3 of 100 cases, and the recipe has promised no more than that (@sec:rep-what-95-promises). It misses in 5 of 100 cases, and here you can see that this is one of them (@fig:rep-impossible-range). Usually you cannot see it. The 95 tells how good the recipe is, and not how good your range has turned out.
+
+The mistake is not one of beginners. In a study, 118 researchers in psychology were told that the range for a mean goes from 0.1 to 0.4. Of six sentences about it, all false, one said that the true mean lies between 0.1 and 0.4 with a probability of 95 percent. 59 percent of the researchers ticked it as true, and so did 58 percent of 442 students in their first year [@hoekstra2014, Table 1].
+
+What may you say? "We computed this range in a way that holds the true value in 95 of 100 cases." If you know something beyond the readings, such as that a content is never negative, then use it. There are methods that put such knowledge into the computation, and they may speak of a chance. But they need more than the readings.
+:::
+
+::: figure fig:rep-impossible-range {fig=f3-07-impossible-range width=0.85}
+Three chemists test the same pure water with the same recipe. The first range holds the true value, zero. The second misses it from above. The third lies where no iron content can be. The numbers are made up.
+:::
+
+::: misconception mis:rep-next-reading ("95 percent of the readings lie in the range")
+The hundred results of Youden's rod have the mean 0.0678 percent. The range for 95 in 100 goes from 0.0672 to 0.0684 percent. How many of the hundred results lie in it?
+
+Only 15. The range belongs to the *mean*, and the mean of a hundred is known ten times better than one result. If you analyse the rod a thousand times more, the range becomes narrower still, and even fewer results fall into it. They do not move together because you know their middle better.
+
+A range for single results needs $s$ and not $s/\sqrt{N}$. By the way of @sec:rep-what-95-promises it goes here from 0.0617 to 0.0738 percent, and 97 of the 100 results lie in it (@fig:rep-two-ranges). Ask yourself what your reader will do with the number. Somebody who buys the whole rod needs the first range. The second is for a person who will cut off one small piece.
+:::
+
+::: figure fig:rep-two-ranges {fig=f3-07-two-ranges width=0.85}
+The hundred results of the rod, one dot for each, and two ranges for 95 in 100. The narrow one is for the mean, and the wide one is for one more result. Data: [@youden1984, Table 6].
+:::
+
+The fourth sentence is an old friend: "The calculator gave me these digits" (@mis:val-calculator). There, one reading was moved by one tenth to see which digits stay. When a result has several inputs, move them one after the other. Vinegar A of @fig:rep-good-table needed 20.87 mL of a solution with 0.1000 mol/L for 2.00 mL of vinegar, and the calculator says 62.662175 g/L. @fig:rep-shake-the-inputs changes each input by one in its last digit. Only the 62 stays every time. You also see which input moves the result most. It is the pipette, and a better burette would have been a waste of money. This is a first look and not an uncertainty, because an input can be wrong by less or by more than one in its last digit. The standard uncertainty in the table is 0.33 g/L, and the pipette has most of it.
+
+::: figure fig:rep-shake-the-inputs {fig=f3-07-shake-the-inputs width=0.85}
+The same computation five times. In each line below the first, one input has been changed by one in its last digit. The digits that agree with the first line, up to the first difference, are dark.
+:::

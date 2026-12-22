@@ -29,7 +29,7 @@ Ammonia and a proton. The first arrow starts at a pair and ends where the pair w
 So the arrow is about electrons and not about atoms. In the meeting of @fig:arr-atoms-or-electrons the proton moves to the right, while both arrows point to the left. This surprises nearly everybody at first. The upper picture tells which atom changes its place, and the lower one tells which electrons make and break the bonds.
 
 ::: figure fig:arr-atoms-or-electrons {fig=f4-07-atoms-or-electrons width=1}
-One step, drawn twice. The gray arrow of the upper row is not a sign of chemistry. It only shows a direction.
+One step, drawn twice. The grey arrow of the upper row is not a sign of chemistry. It only shows a direction.
 :::
 
 And the curve? It is not a flight path. No electron runs along that line, and a flat arrow would say the same. Chemists bend it so that it does not cross the letters. Read it as a note in an account book: *this pair was here, and now it is there*.
@@ -129,7 +129,7 @@ A pair is lost. The ring marks where it should be.
 *The pair goes to the wrong atom.* The second arrow starts at the right line, but its head ends at hydrogen, or at carbon. The count over the whole step still agrees. You have to count at each atom. @fig:arr-push shows one such arrow. In its moving form you can put the second arrow in nine ways. Only one of them is good.
 
 ::: figure fig:arr-push {fig=f4-07-push-the-pair width=1 interactive=push-the-pair}
-The first arrow is drawn, in gray. The second one is wrong, and the table shows which atoms complain. "4 of 2" means 4 electrons where there is room for 2.
+The first arrow is drawn, in grey. The second one is wrong, and the table shows which atoms complain. "4 of 2" means 4 electrons where there is room for 2.
 :::
 
 ::: misconception mis:arr-atom-flies (The arrow shows where the atom goes)

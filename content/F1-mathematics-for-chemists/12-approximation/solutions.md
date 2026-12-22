@@ -26,3 +26,11 @@ title: Solutions
 4. The equation becomes $h^2 = 0$. The acid would give no oxonium at all, and the solution would be neutral like pure water. $K_\mathrm{a}$ is a factor there, so it has no larger term beside it.
 5. The values jump from side to side, so the answer lies between 0.0297 and 0.0299. The jump got about seven times smaller, so the next value will be close to 0.0299.
 :::
+
+::: answer chk:digits-that-die
+1. The gas has 0.187 g. In the worst case the difference is off by 0.002 g, and this is 1.1 percent.
+2. The root is 1.000100, so the first way gives 0.000100. The second way gives $0.0002/2.0001 = 0.000099995$. The first way kept only three digits, and the second keeps all.
+3. For those with $K_\mathrm{a}$ far below $c$. There the root is much larger than $K_\mathrm{a}$, and the difference loses nothing. For a large $K_\mathrm{a}$ the root is nearly equal to $K_\mathrm{a}$.
+4. The step is too small. The two heights agree in nearly all their 16 digits, and the difference is mostly noise. In @fig:apx-valley the error at $10^{-15}$ is 14 percent. A step near $10^{-8}$ is far better.
+5. A share of 2 percent in $c$ gives 1 percent in $h$, and this is 0.004 in the pH. The rounded $\mathrm{p}K_\mathrm{a}$ adds about as much. So 2.42 is a fair answer, and the last two digits mean nothing.
+:::

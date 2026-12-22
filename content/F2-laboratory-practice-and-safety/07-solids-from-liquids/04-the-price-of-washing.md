@@ -52,6 +52,12 @@ Each step of the last two sections cost product: the mother liquor kept 0.085 g,
 
 And how do you know that it is pure? Not from its white colour, for table salt is white too. You need a property that dirt changes, and the best one is the melting point. Chapter 10 is about it.
 
+::: simulation sim:cry-crystallize (Again and again) {sim=crystallize}
+The program follows the raw solid of @ex:cry-dirt-left through several rounds, with benzoic acid as the product. After one round 6 mg of the 100 mg of dirt are left, after two rounds 0.4 mg, and each round costs about 4 percent of the product.
+
+Then the dirt becomes a little like the product: a gram of crystal has one hundredth of the dirt that comes with a gram of the product in the mother liquor. That sounds like nothing. But nearly all of the product is in the crystals, and so 18 mg of dirt are now inside them, where no wash reaches. Five washes bring the dirt from 23 mg down to 18 mg and not further. A second round brings it to 5 mg. The dirt is invented, and the program knows nothing of time.
+:::
+
 ::: check chk:cry-wash
 1. Why is the washing liquid cold, and why is it the same liquid from which the crystals came?
 2. Crystals of benzoic acid hold 2 g of mother liquor. A chemist washes them twice with 6 g of water of 0 °C. What share of the dirt is left, and how much product is lost at most?

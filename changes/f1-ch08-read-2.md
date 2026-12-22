@@ -1,1 +1,0 @@
-- Fixed: F1 Chapter 8, labels that stood on a line in five figures of sections 8.3 to 8.5, the hidden N of D-alanine, a grey line on an arrow of the salt cube, and the moving figure of leaning axes, which was cut at 60 degrees.

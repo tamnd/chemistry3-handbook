@@ -1,1 +1,0 @@
-- Fixed: F4 Chapter 13: the two names that look alike have their capitals where the lists of look-alike names put them.

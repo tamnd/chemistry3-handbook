@@ -1,0 +1,5 @@
+"$\\text{steps}$": "$\\text{số bước}$"
+"$\\text{error}\\;(\\mathrm{\\%})$": "$\\text{sai số}\\;(\\mathrm{\\%})$"
+"the same mistake each time": "lần nào cũng sai như nhau"
+"a random sign each time": "mỗi lần một dấu ngẫu nhiên"
+"The error in percent against the number of steps, from 0 to 25. The upper line, for the same mistake in each step, passes 15 percent at 7 steps and 22 percent at 10. The lower curve, for mistakes with a random sign, is 5 percent at 7 steps and 10 percent at 25. Five simulated points lie on the lower curve.": "Sai số tính bằng phần trăm theo số bước, từ 0 đến 25. Đường trên, ứng với cùng một sai số ở mỗi bước, qua 15 phần trăm ở 7 bước và 22 phần trăm ở 10 bước. Đường cong dưới, ứng với sai số có dấu ngẫu nhiên, là 5 phần trăm ở 7 bước và 10 phần trăm ở 25 bước. Năm điểm mô phỏng nằm trên đường cong dưới."
