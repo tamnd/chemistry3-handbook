@@ -1,0 +1,12 @@
+{
+  "c0_mM": 3.263,
+  "command": "go run ./P2/one-by-one -c0 3.263 -m0 6.8718 -k0 0.57 -ratio 10000 -n 20 -runs 2000 -end 300 -seed 2019 -out DIR",
+  "formula_s": 121.2275,
+  "k0_per_M_s": 0.57,
+  "k1_over_k0": 10000,
+  "m0_mM": 6.8718,
+  "molecules": 20,
+  "runs": 2000,
+  "seed": 2019,
+  "switch_s": 121.6451
+}
