@@ -1,6 +1,6 @@
 title: What Does an Equation Promise?
-budget: 28
+budget: 44
 concepts: [extent-of-reaction]
-figures: [p2-01-opening, p2-01-mass-against-time, p2-01-with-and-without-the-gas, p2-01-one-in-a-hundred-million, p2-01-before-after-count, p2-01-three-views-gas, p2-01-subscript-or-coefficient, p2-01-ethanol-3d, p2-01-citric-acid-3d, p2-01-unreacted-left-over, p2-01-charge-ledger, p2-01-composition-matrix, p2-01-kernel-line, p2-01-row-reduction-steps, p2-01-two-free-numbers, p2-01-permanganate-peroxide, p2-01-extent-lines, p2-01-xi-max, p2-01-extent-slider, p2-01-who-stops-first, p2-01-octane-to-co2, p2-01-diamond-and-foam, p2-01-diamonds-1807, p2-01-same-end, p2-01-thirteen-in-a-thousand, p2-01-crowd-of-27, p2-01-two-steps, p2-01-equation-gaps, p2-01-scripps-co2-o2, p2-01-scripps-ratio, p2-01-scripps-missing]
+figures: [p2-01-opening, p2-01-mass-against-time, p2-01-with-and-without-the-gas, p2-01-one-in-a-hundred-million, p2-01-before-after-count, p2-01-three-views-gas, p2-01-subscript-or-coefficient, p2-01-ethanol-3d, p2-01-citric-acid-3d, p2-01-unreacted-left-over, p2-01-charge-ledger, p2-01-composition-matrix, p2-01-kernel-line, p2-01-row-reduction-steps, p2-01-two-free-numbers, p2-01-permanganate-peroxide, p2-01-extent-lines, p2-01-xi-max, p2-01-extent-slider, p2-01-who-stops-first, p2-01-octane-to-co2, p2-01-diamond-and-foam, p2-01-diamonds-1807, p2-01-same-end, p2-01-thirteen-in-a-thousand, p2-01-crowd-of-27, p2-01-two-steps, p2-01-equation-gaps, p2-01-lab-setup, p2-01-lab-invisible-gas, p2-01-lab-loss-against-soda, p2-01-lab-residuals, p2-01-scripps-co2-o2, p2-01-scripps-ratio, p2-01-scripps-missing]
 data: [scripps-o2-mlo]
-sources: [atkins2016, manley1913, sanger2005, purdue2013, pubchem2026, allen1807, allen1808, wagman1968, scripps2026]
+sources: [atkins2016, manley1913, sanger2005, purdue2013, pubchem2026, allen1807, allen1808, wagman1968, scripps2026, poisoncontrol2026]
