@@ -16,7 +16,7 @@ Take half an hour. You are the host, and an adult is with you. You need dried sp
 
 ::: safety
 
-- **Ask first:** before you open a packet, ask everybody in the room: "Do you have an allergy to mint, to caraway or to other herbs and spices? Do you have asthma, or do smells give you a headache?" Whoever says yes, or does not know, does not take part and stays in another room. This also holds for you.
+- **Ask first:** before you open a packet, ask everybody in the room: "Do you have an allergy to mint, to caraway or to other herbs and spices? Do you have asthma, or do smells give you a headache? Do you have a cold?" Whoever says yes, or does not know, does not take part and stays in another room. This also holds for you.
 - **Leaves and seeds only:** do not use an oil of mint or caraway in their place. An oil is many times stronger. It harms a person who swallows it, and it hurts the eyes and the skin.
 - **Distance:** hold the bag a hand's width in front of the nose, and never over the nose and mouth. Two easy breaths are enough. Nobody breathes in deeply, and nobody opens a filter.
 - **Not for food:** nothing is eaten or drunk. What was in a bag does not go back to the kitchen, because many hands and noses were near it.
