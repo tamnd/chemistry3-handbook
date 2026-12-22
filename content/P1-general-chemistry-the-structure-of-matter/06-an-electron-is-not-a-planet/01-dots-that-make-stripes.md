@@ -63,7 +63,7 @@ $$ \sin\theta = \frac{\lambda}{d} = \frac{167}{215} = 0.777, \qquad \theta = 51^
 The box found the beam at $50^\circ$.
 :::
 
-Nothing in this sum was adjusted. One side has a voltage, the mass of the electron and the constant $h$, which came from light. The other side has a crystal and an angle. They agree to about one part in a hundred. Go the other way and the angle gives $215 \times \sin 50^\circ = 165$ pm. In the data lab of this chapter you do the same with more voltages and other faces.
+Nothing in this sum was adjusted. One side has a voltage, the mass of the electron and the constant $h$, which came from light. The other side has a crystal and an angle. They agree to about one part in a hundred. Go the other way and the angle gives $215 \times \sin 50^\circ = 165$ pm. In the data lab of this chapter you do the same with 35 readings.
 
 The same steps work for any voltage, so do them once and keep a short rule. The speed grows with the square root of the voltage, and the wavelength goes down in the same way. *1226 divided by the square root of the volts is the wavelength in picometres.* For 100 V this is 1226/10 = 123 pm. For the 600 V of the two slits it is 50 pm. Compare it with the 280 nm between the slits, more than five thousand times as much. The angle from one stripe to the next is only 0.01 degrees. So the group had to enlarge the picture before anyone could see a stripe in it.
 
