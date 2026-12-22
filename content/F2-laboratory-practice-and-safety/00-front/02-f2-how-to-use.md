@@ -58,6 +58,8 @@ The voice of the text tells you the same. "Weigh 10 g of salt" is an instruction
 - **Where it often goes wrong** marks a step where many people slip.
 - **A note** tells a story or gives an exception. You can skip it the first time.
 
+At the end of the volume stand the tables (@sec:f2-tables), the signs (@sec:f2-symbols), a glossary (@sec:f2-glossary), the list of all labs (@sec:f2-labs) and empty sheets to copy (@sec:f2-sheets).
+
 ## Problems
 
 Each chapter has about fifteen problems, on a ladder:
