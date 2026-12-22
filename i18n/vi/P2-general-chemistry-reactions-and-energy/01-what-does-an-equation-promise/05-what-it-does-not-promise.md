@@ -1,7 +1,7 @@
 ---
 title: Những gì phương trình không hứa
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/05-what-it-does-not-promise.md
-source_hash: 4dc22913
+source_hash: 5340cc62
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

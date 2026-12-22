@@ -1,7 +1,7 @@
 ---
 title: Tốc độ là gì
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/01-what-a-rate-is.md
-source_hash: 18ce0126
+source_hash: b209cd70
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

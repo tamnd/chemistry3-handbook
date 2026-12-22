@@ -1,7 +1,7 @@
 ---
 title: Chuẩn độ
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/05-titration.md
-source_hash: 697b37bb
+source_hash: 3e62c8bf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
