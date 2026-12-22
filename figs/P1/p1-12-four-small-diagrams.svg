@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.87pt" height="124.18pt" viewBox="0 0 382.87 124.18">
 <!-- figure p1-12-four-small-diagrams from figs/P1/p1-12-four-small-diagrams.py, function four; fig:mag-four-small-diagrams -->
-<metadata id="m3-figure">{"name": "p1-12-four-small-diagrams", "source": "figs/P1/p1-12-four-small-diagrams.py", "function": "four", "labels": ["fig:mag-four-small-diagrams"], "sha256": "fc3cfcab00fa0486570218fe8ceeb6f71c772020e2437e3527a524e7f417d967", "kind": "energy-profile", "alt": "Four level diagrams of the same form. H2 plus has one electron in the lower level, order one half. H2 has two there, order 1. He2 plus has two there and one in the upper level, order one half. He2 has two in each, order 0."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-four-small-diagrams", "source": "figs/P1/p1-12-four-small-diagrams.py", "function": "four", "labels": ["fig:mag-four-small-diagrams"], "sha256": "3a416ae0d26cb40614728bcfd71a543a1d55a0ff011d7762492ad73fa0b8e0fe", "kind": "energy-profile", "alt": "Four level diagrams of the same form. H2 plus has one electron in the lower level, order one half. H2 has two there, order 1. He2 plus has two there and one in the upper level, order one half. He2 has two in each, order 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

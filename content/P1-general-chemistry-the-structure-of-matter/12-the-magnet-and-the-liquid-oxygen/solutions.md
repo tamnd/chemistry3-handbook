@@ -18,3 +18,11 @@ title: Solutions
 4. An electron can be there, and in $\ce{He2+}$ one is. The orbital has a place where the electron is never found, the node halfway between the nuclei. An electron in this orbital weakens the bond.
 5. On $\ce{H2+}$ and $\ce{He2+}$. Each of them has one single electron. In $\ce{H2}$ and $\ce{He2}$ all electrons are in pairs.
 :::
+
+::: answer chk:the-second-row
+1. Nine electrons in the levels from 2p: six below and three in $\pi^*$. The order is $(6-3)/2$, which is 1½. In $\pi^*$ there is one pair and one single electron, so a magnet pulls on it, but less than on $\ce{O2}$.
+2. In $\pi^*$, since the first ten fill the same levels as in $\ce{N2}$. The order of NO is 2½. Without the last electron it is 3, and the bond gets shorter: the ion $\ce{NO+}$ has as many electrons as $\ce{N2}$.
+3. Shorter. The electron comes out of $\pi^*$, and the order rises from 1 to 1½.
+4. No bond order changes, because $\sigma$ and $\pi$ are both bonding and the count does not ask which of them is full. But $\ce{B2}$ would have both electrons as a pair in $\sigma$ and would not be magnetic. $\ce{C2}$ would have two electrons in $\sigma$ and one in each $\pi$, and it would be. The measurement says the opposite for both, and so it decides the order of the levels.
+5. The one with the train. When it leaves, the best distance changes, and the nuclei begin to swing.
+:::
