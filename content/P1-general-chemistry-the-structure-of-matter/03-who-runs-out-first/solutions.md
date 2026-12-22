@@ -177,7 +177,7 @@ The yield of a chain is a product. What happens to a product when one factor cha
 :::
 
 ::: answer exr:lim-find-coefficients
-1. A in the runs 1 and 5, B in run 3, and both in the runs 2 and 4. 2. $\ce{2A + 3B -> C}$. 3. No. The table has only proportions. The molar mass of C would decide. 4. One with a large excess of A and one with a large excess of B.
+1. A in the runs 1 and 5, B in run 3, and both in the runs 2 and 4. 2. $\ce{2A + 3B -> C}$. 3. It agrees, and no measurement can part the two. Both equations say the same proportion, and we write it in the smallest whole numbers, so he divides by two. 4. One with a large excess of A and one with a large excess of B.
 :::
 ::: hint exr:lim-find-coefficients
 Compare runs in pairs. Between runs 1 and 2 only A changes, and C changes with it. Between runs 2 and 3 only A changes, and C does not. For the coefficients divide C by the reactant that is the limit.

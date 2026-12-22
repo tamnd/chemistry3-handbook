@@ -1,0 +1,1 @@
+- Fixed: In P1, Chapter 3, the answer on the coefficients 4, 6 and 2 says now that they give the same equation as 2, 3 and 1.
