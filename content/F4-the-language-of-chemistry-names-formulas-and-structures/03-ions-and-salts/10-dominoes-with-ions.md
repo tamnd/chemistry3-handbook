@@ -64,7 +64,7 @@ These are the 36 salts of the game. The number after each formula is its points.
 | $\ce{Fe^3+}$ | $\ce{FeCl3}$, 4 | $\ce{FeF3}$, 4 | $\ce{Fe(NO3)3}$, 4 | $\ce{Fe2S3}$, 5 | $\ce{Fe2(SO4)3}$, 5 | $\ce{FePO4}$, 2 |
 
 - **The good joints.** Six salts give 5 points, and all six join a charge of 2 with a charge of 3. A large charge is no help in itself: aluminium phosphate has 3 against 3 and gives only 2. The points tell you how badly two charges fit.
-- **The names.** The four iron rows need care. $\ce{FeS}$ is iron(II) sulfide and $\ce{Fe2S3}$ is iron(III) sulfide. No other metal of the game has a numeral.
+- **The names.** The two iron rows need care. $\ce{FeS}$ is iron(II) sulfide and $\ce{Fe2S3}$ is iron(III) sulfide. No other metal of the game has a numeral.
 - **Without partners.** Our program looked for a long time and found lines with 86 points. The 23 best salts of the table would give 89, and we do not know if a line can reach that.
 - **A game on paper.** The rule checks the charge and nothing else. It does not promise that each salt keeps in a jar, or that two ions make a solid when they meet in water. That is another question, and P2 asks it.
 
