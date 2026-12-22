@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="128.47pt" viewBox="0 0 302.5 128.47">
-<!-- figure p1-11-two-pictures from figs/P1/p1-11-two-pictures.py, function two_pictures; no label -->
-<metadata id="m3-figure">{"name": "p1-11-two-pictures", "source": "figs/P1/p1-11-two-pictures.py", "function": "two_pictures", "labels": [], "sha256": "545ae7ebb33cea4fbdb1494cbf73d41fccefee729bc3025109d569243f18659c", "kind": "orbital", "alt": "Left, an atom A with two bonds down to two H and two lone pairs up, and the angle 109.5 degrees between the bonds. Right, the same atom with two p clouds, each made of two drops, that cross at a right angle. An H sits at the end of one drop of each cloud, and the angle is 90 degrees."}</metadata>
+<!-- figure p1-11-two-pictures from figs/P1/p1-11-two-pictures.py, function two_pictures; fig:sha-two-pictures -->
+<metadata id="m3-figure">{"name": "p1-11-two-pictures", "source": "figs/P1/p1-11-two-pictures.py", "function": "two_pictures", "labels": ["fig:sha-two-pictures"], "sha256": "545ae7ebb33cea4fbdb1494cbf73d41fccefee729bc3025109d569243f18659c", "kind": "orbital", "alt": "Left, an atom A with two bonds down to two H and two lone pairs up, and the angle 109.5 degrees between the bonds. Right, the same atom with two p clouds, each made of two drops, that cross at a right angle. An H sits at the end of one drop of each cloud, and the angle is 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

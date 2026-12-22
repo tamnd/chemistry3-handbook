@@ -14,23 +14,23 @@ A model that is never wrong has not been asked enough. So let us ask where this 
 The angle between two bonds to hydrogen, against the row of the periodic table. Full dots have one lone pair and hollow dots have two [@nistgeometry2022].
 :::
 
-There is one large step, from row 2 to row 3, and then almost nothing happens. Nitrogen and oxygen stay near the tetrahedron. All others sit just above 90°, and they come closer to it with each row. So the mistake is not a mistake of sulfur. It belongs to every heavier atom of these columns when it binds hydrogen.
+There is one large step, from row 2 to row 3, and then almost nothing happens. Nitrogen and oxygen stay near the tetrahedron. All others sit a little above 90°, and they come closer to it with each row. So the mistake is not a mistake of sulfur. It belongs to every heavier atom of these columns when it binds hydrogen.
 
 ## Repeat the trick that worked
 
 In section 3 ammonia gave us one number, the push $w$ of a lone pair, and with it we predicted water. We were pleased, and we asked for more tests. Here are three.
 
 ::: example ex:sha-same-trick (Ask phosphane, and predict hydrogen sulfide)
-Phosphane, $\ce{PH3}$, has the angle 93.3°. For this the lone pair must push $w = 2.86$ times as hard as a bond, with the score $1/r$. That is already strange. In ammonia it was 1.25.
+Phosphane, $\ce{PH3}$, has the angle 93.3°. For this the push $w$ of the lone pair must be 2.86, with the score $1/r$. That is already strange. In ammonia it was 1.25.
 
-Now give two points this push, and let all four come to rest. The angle between the bonds is 87.7°. The measured angle of $\ce{H2S}$ is 92.1°. With arsane and stibane, $\ce{AsH3}$ and $\ce{SbH3}$, you need $w = 3.07$ and $w = 3.16$. They predict 86.6° for $\ce{H2Se}$ and 86.1° for $\ce{H2Te}$. The measured angles are 90.9° and 90.3°.
+Now give two points this push, and let all four come to rest. The angle between the bonds is 87.7°, as @fig:sha-same-trick-misses shows. The measured angle of $\ce{H2S}$ is 92.1°. With arsane and stibane, $\ce{AsH3}$ and $\ce{SbH3}$, you need a push of 3.07 and of 3.16. They predict 86.6° for $\ce{H2Se}$ and 86.1° for $\ce{H2Te}$. The measured angles are 90.9° and 90.3°.
 :::
 
 ::: figure fig:sha-same-trick-misses {fig=p1-11-same-trick-misses width=0.85}
 One number from the neighbour on the left in the table predicts each angle. For water the two dots fall on each other. For the three others the model goes below the right angle, and nature does not.
 :::
 
-Look at @fig:sha-same-trick-misses. The trick misses three times, by about four degrees, and always on the same side. The model says: a stronger push, a smaller angle, and it knows no reason to stop. The molecules stop at 90°.
+The trick misses three times, by about four degrees, and always on the same side. The model says: a stronger push, a smaller angle, and it knows no reason to stop. The molecules stop at 90°.
 
 Now 90° is a number with a meaning. Do you know something in an atom that has right angles?
 
@@ -48,7 +48,7 @@ You may ask why we do not begin with the clouds at once. Try to use picture (b) 
 
 ## Three other limits
 
-*Which angle is it?* In $\ce{SF4}$ the model finds the right place for the lone pair, and the top and the bottom lean the right way. But two of the angles go in opposite directions: our points open the third angle to 124°, and the measured one closes to 101.6°. When a molecule has two kinds of angles, trust the shape and doubt the size.
+*Which angle is it?* In $\ce{SF4}$ the model finds the right place for the lone pair, and the top and the bottom lean the right way. But the angle on the triangle goes the wrong way: our points open it from 120° to 124°, and in the real molecule it closes to 101.6°. When a molecule has two kinds of angles, trust the shape and doubt the size.
 
 *Small rings.* Three carbon atoms can make a ring, in cyclopropane, $\ce{C3H6}$. Each carbon has four groups, so the model asks for 109.5°. But the three corners of a triangle add up to 180°, and with three equal sides each corner has 60°. Geometry wins. @fig:sha-small-ring shows what the molecule does with the rest of its freedom. The two H on each carbon open to 114.5°. A narrow corner costs energy, and the heat of burning can tell you how much. That is a question for volume P2.
 

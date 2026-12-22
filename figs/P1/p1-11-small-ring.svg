@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.06pt" height="114.56pt" viewBox="0 0 239.06 114.56">
-<!-- figure p1-11-small-ring from figs/P1/p1-11-small-ring.py, function small_ring; no label -->
-<metadata id="m3-figure">{"name": "p1-11-small-ring", "source": "figs/P1/p1-11-small-ring.py", "function": "small_ring", "labels": [], "sha256": "d0eaffd8446207530a67b6ddcb3e09a1277921174e72987d2c4eef2e42b77731", "kind": "molecule-3d", "alt": "Left, a molecule of methane with an angle of 109.5 degrees between two bonds. Right, a molecule of cyclopropane: three carbon atoms in a triangle with 60 degrees at each corner, and two hydrogen atoms on each carbon, one above and one below the ring, with 114.5 degrees between them."}</metadata>
+<!-- figure p1-11-small-ring from figs/P1/p1-11-small-ring.py, function small_ring; fig:sha-small-ring -->
+<metadata id="m3-figure">{"name": "p1-11-small-ring", "source": "figs/P1/p1-11-small-ring.py", "function": "small_ring", "labels": ["fig:sha-small-ring"], "sha256": "d0eaffd8446207530a67b6ddcb3e09a1277921174e72987d2c4eef2e42b77731", "kind": "molecule-3d", "alt": "Left, a molecule of methane with an angle of 109.5 degrees between two bonds. Right, a molecule of cyclopropane: three carbon atoms in a triangle with 60 degrees at each corner, and two hydrogen atoms on each carbon, one above and one below the ring, with 114.5 degrees between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -24,10 +24,10 @@ Now look it up. The angle is 84.8° [@nistgeometry2022, bromine pentafluoride], 
 The measured angle is 180°. The dipole moment is 0.167 D [@nelson1967]. That is tiny, but it is not zero, so you get the point. The question was *if*, and not *how much*.
 :::
 
-Before you start alone, train your eye. @fig:sha-turn-and-guess has a molecule without a name. In the digital book you can turn eight of them, and the program tells you the answer only when you ask for it.
+Before you start, train your eye. @fig:sha-turn-and-guess has a molecule without a name. In the digital book you can turn eight of them, and the program tells you the answer only when you ask for it.
 
 ::: figure fig:sha-turn-and-guess {fig=p1-11-turn-and-guess width=1 interactive=turn-and-guess}
-One molecule from three sides. From (c) alone you would think that it is a straight line with two atoms. How many lone pairs does the atom in the middle have, and what is the shape called?
+One molecule from three sides. If you saw only (c), you would think that it is a straight line with two atoms. How many lone pairs does the atom in the middle have, and what is the shape called?
 :::
 
 It is $\ce{ClF3}$, with three bonds, two lone pairs and the shape of a T. Did you count two atoms in (c)? A picture of a molecule is a shadow. Turn it before you believe it.

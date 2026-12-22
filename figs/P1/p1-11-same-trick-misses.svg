@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.46pt" height="127.69pt" viewBox="0 0 294.46 127.69">
-<!-- figure p1-11-same-trick-misses from figs/P1/p1-11-same-trick-misses.py, function same_trick_misses; no label -->
-<metadata id="m3-figure">{"name": "p1-11-same-trick-misses", "source": "figs/P1/p1-11-same-trick-misses.py", "function": "same_trick_misses", "labels": [], "sha256": "cd5f96f945a3ecaa5c682bdcd78ad07c3947adb13af975c4af4eb26b07b96829", "kind": "graph", "alt": "Four rows with two dots each on a scale from 85 to 106 degrees. For water the predicted and the measured dot fall on each other at 104.4 and 104.5 degrees. For hydrogen sulfide, hydrogen selenide and hydrogen telluride the predicted dot is about 4 degrees to the left of the measured one, and below 90 degrees."}</metadata>
+<!-- figure p1-11-same-trick-misses from figs/P1/p1-11-same-trick-misses.py, function same_trick_misses; fig:sha-same-trick-misses -->
+<metadata id="m3-figure">{"name": "p1-11-same-trick-misses", "source": "figs/P1/p1-11-same-trick-misses.py", "function": "same_trick_misses", "labels": ["fig:sha-same-trick-misses"], "sha256": "cd5f96f945a3ecaa5c682bdcd78ad07c3947adb13af975c4af4eb26b07b96829", "kind": "graph", "alt": "Four rows with two dots each on a scale from 85 to 106 degrees. For water the predicted and the measured dot fall on each other at 104.4 and 104.5 degrees. For hydrogen sulfide, hydrogen selenide and hydrogen telluride the predicted dot is about 4 degrees to the left of the measured one, and below 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

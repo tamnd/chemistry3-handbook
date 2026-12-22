@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.79pt" height="83.29pt" viewBox="0 0 320.79 83.29">
-<!-- figure p1-11-turn-and-guess from figs/P1/p1-11-turn-and-guess.py, function turn_and_guess; no label -->
-<metadata id="m3-figure">{"name": "p1-11-turn-and-guess", "source": "figs/P1/p1-11-turn-and-guess.py", "function": "turn_and_guess", "labels": [], "sha256": "325819ccdea0231ddf19c302a42138abcfdb408bb1f38254b612672228b51b9c", "kind": "molecule-3d", "alt": "One molecule with a green ball in the middle and three light balls, seen from three sides. From the first side it looks like the letter T, from the second like a cross with one arm missing in short, from the third like a straight line."}</metadata>
+<!-- figure p1-11-turn-and-guess from figs/P1/p1-11-turn-and-guess.py, function turn_and_guess; fig:sha-turn-and-guess -->
+<metadata id="m3-figure">{"name": "p1-11-turn-and-guess", "source": "figs/P1/p1-11-turn-and-guess.py", "function": "turn_and_guess", "labels": ["fig:sha-turn-and-guess"], "sha256": "8175d10a2c52a85d11d31b7883da59930bff85af47d85f544c45ff1ce90a72a4", "kind": "molecule-3d", "alt": "One molecule with a green ball in the middle and three light balls, seen from three sides. From the first side it looks like the letter T, from above and beside it like three arms in space, and from the end of one bar like a straight line with two balls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

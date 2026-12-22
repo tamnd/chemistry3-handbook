@@ -6,7 +6,7 @@ title: Why Is Water Bent?
 Four balloons of one size, tied together at one point. A board presses them flat on a table, and they make a cross. Without the board they jump back into space. A drawing, and not a photograph.
 :::
 
-Blow up four balloons and tie them together at one point. Let go. Nobody arranges them, and still they always take the same shape: one points up, three point down and out, and no two of them lie side by side in one plane. Press them flat on a table with a board, and you can force them into a cross. Take the board away. They jump back at once, as @fig:sha-opening shows.
+An adult blows up four balloons, ties them together at one point and lets go. Nobody arranges them, and still they always take the same shape: one points up, three point down and out, and the four of them never lie in one plane. A board can press them flat on a table and force them into a cross. When the board goes away, they jump back at once, as @fig:sha-opening shows.
 
 Keep this picture, and look at two small molecules. Carbon dioxide has three atoms, O, C and O. They lie on a straight line. Water also has three atoms, H, O and H. They do not lie on a line. The two bonds of water make an angle of 104.5° [@nistgeometry2022, water], a little more than the corner of a page.
 

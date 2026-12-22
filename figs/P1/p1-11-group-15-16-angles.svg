@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.88pt" height="185.91pt" viewBox="0 0 300.88 185.91">
-<!-- figure p1-11-group-15-16-angles from figs/P1/p1-11-group-15-16-angles.py, function group_15_16_angles; no label -->
-<metadata id="m3-figure">{"name": "p1-11-group-15-16-angles", "source": "figs/P1/p1-11-group-15-16-angles.py", "function": "group_15_16_angles", "labels": [], "sha256": "4ecf29a3f098ba3731478ed6aed08fc16b4545ba0293e54c3bdab9b242cdb3e7", "kind": "graph", "alt": "The angle between two bonds to hydrogen against the row of the periodic table. Ammonia and water are at 106.7 and 104.5 degrees. From row 2 to row 3 both lines fall steeply, to 93.3 degrees for phosphane and 92.1 degrees for hydrogen sulfide. In rows 4 and 5 they come closer and closer to 90 degrees."}</metadata>
+<!-- figure p1-11-group-15-16-angles from figs/P1/p1-11-group-15-16-angles.py, function group_15_16_angles; fig:sha-group-15-16-angles -->
+<metadata id="m3-figure">{"name": "p1-11-group-15-16-angles", "source": "figs/P1/p1-11-group-15-16-angles.py", "function": "group_15_16_angles", "labels": ["fig:sha-group-15-16-angles"], "sha256": "3358deb413d000308a8e867f393f5a78295a64277ac14f32c11fa303dbb8fe17", "kind": "graph", "alt": "The angle between two bonds to hydrogen against the row of the periodic table. Ammonia and water are at 106.7 and 104.5 degrees. From row 2 to row 3 both lines fall steeply, to 93.3 degrees for phosphane and 92.1 degrees for hydrogen sulfide. In rows 4 and 5 they come closer and closer to 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -324,14 +324,14 @@
 <use xlink:href="#glyph-1-27" x="94.895" y="147.919"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-24" x="140.684" y="156.023"/>
+<use xlink:href="#glyph-1-24" x="152.851" y="160.585"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="147.226" y="157.905"/>
+<use xlink:href="#glyph-4-1" x="159.393" y="162.467"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-27" x="150.502" y="156.023"/>
-<use xlink:href="#glyph-1-5" x="154.849" y="156.023"/>
+<use xlink:href="#glyph-1-27" x="162.669" y="160.585"/>
+<use xlink:href="#glyph-1-5" x="167.016" y="160.585"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-24" x="199.265" y="160.256"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="109.27pt" viewBox="0 0 377.44 109.27">
 <!-- figure p2-11-who-gets-the-pair from figs/P2/p2-11-who-gets-the-pair.py, function pairs; fig:ele-who-gets-the-pair -->
-<metadata id="m3-figure">{"name": "p2-11-who-gets-the-pair", "source": "figs/P2/p2-11-who-gets-the-pair.py", "function": "pairs", "labels": ["fig:ele-who-gets-the-pair"], "sha256": "e504bc5ead64198be1c219e1df7109dd0c4f53399bf6f7b41ec1cc9d16a76bfa", "kind": "structure", "alt": "Three molecules with every outer electron as a dot. In water both shared pairs lie in the area of the oxygen atom: oxygen has minus two and each hydrogen plus one. In hydrogen peroxide the two oxygen atoms split the pair between them, and each has minus one. In carbon dioxide the oxygen atoms have all the shared pairs: carbon has plus four and each oxygen minus two."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-who-gets-the-pair", "source": "figs/P2/p2-11-who-gets-the-pair.py", "function": "pairs", "labels": ["fig:ele-who-gets-the-pair"], "sha256": "bf64ddc9617672e7c12c6349088b3608b4c3da94f3d17bca452eb40f1b9038cc", "kind": "structure", "alt": "Three molecules with every outer electron as a dot. In water both shared pairs lie in the area of the oxygen atom: oxygen has minus two and each hydrogen plus one. In hydrogen peroxide the two oxygen atoms split the pair between them, and each has minus one. In carbon dioxide the oxygen atoms have all the shared pairs: carbon has plus four and each oxygen minus two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

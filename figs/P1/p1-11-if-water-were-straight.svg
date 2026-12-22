@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.22pt" height="185.91pt" viewBox="0 0 303.22 185.91">
-<!-- figure p1-11-if-water-were-straight from figs/P1/p1-11-if-water-were-straight.py, function if_water_were_straight; no label -->
-<metadata id="m3-figure">{"name": "p1-11-if-water-were-straight", "source": "figs/P1/p1-11-if-water-were-straight.py", "function": "if_water_were_straight", "labels": [], "sha256": "0d7b833b38c4166c1729fe8a05c9d7519bb7ee817a6ce817985df6e746b1f4b4", "kind": "graph", "alt": "The temperature at which six substances become a gas, against the mass of the molecule. Methane, ammonia and water have nearly the same mass, and lie at 111, 240 and 373 kelvin. Hydrogen sulfide and carbon dioxide are heavier and lie at 213 and 195 kelvin. Carbon disulfide is four times as heavy as water, not polar, and lies at 319 kelvin."}</metadata>
+<!-- figure p1-11-if-water-were-straight from figs/P1/p1-11-if-water-were-straight.py, function if_water_were_straight; fig:sha-if-water-were-straight -->
+<metadata id="m3-figure">{"name": "p1-11-if-water-were-straight", "source": "figs/P1/p1-11-if-water-were-straight.py", "function": "if_water_were_straight", "labels": ["fig:sha-if-water-were-straight"], "sha256": "0d7b833b38c4166c1729fe8a05c9d7519bb7ee817a6ce817985df6e746b1f4b4", "kind": "graph", "alt": "The temperature at which six substances become a gas, against the mass of the molecule. Methane, ammonia and water have nearly the same mass, and lie at 111, 240 and 373 kelvin. Hydrogen sulfide and carbon dioxide are heavier and lie at 213 and 195 kelvin. Carbon disulfide is four times as heavy as water, not polar, and lies at 319 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 /* P2, chapter 7: hydrogen peroxide as balls and sticks that turn. The places are those of the record in structures/. */
 chbFigure("peroxide-3d", (function () {
   var S = chbSpace, W = 400, H = 220;
-  var MOL = { atoms: [["O", 0.7375, -0.0528, 0], ["O", -0.7375, -0.0528, 0], ["H", 0.817, 0.422, 0.819], ["H", -0.817, 0.422, -0.819]],
+  var MOL = { atoms: [["O", 0.7259, 0, 0], ["O", -0.7259, 0, 0], ["H", 0.8929, 0.5181, 0.7932], ["H", -0.8929, 0.5181, -0.7932]],
     bonds: [[0, 1, 1], [0, 2, 1], [1, 3, 1]] };
   function seen(v) {
     var d = [[0, 2], [1, 3]].map(function (b) {

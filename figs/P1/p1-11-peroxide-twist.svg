@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.31pt" height="71.3pt" viewBox="0 0 252.31 71.3">
-<!-- figure p1-11-peroxide-twist from figs/P1/p1-11-peroxide-twist.py, function peroxide_twist; no label -->
-<metadata id="m3-figure">{"name": "p1-11-peroxide-twist", "source": "figs/P1/p1-11-peroxide-twist.py", "function": "peroxide_twist", "labels": [], "sha256": "e813c3c1890f7fad79c0d2f2a8ba7a8b8f89d2a81415adf8a68b0e514fc80cd2", "kind": "molecule-3d", "alt": "Hydrogen peroxide twice. From the side: two O joined by a bond, and on each an H, with an angle of 100 degrees. Along the bond between the two O: one O hides the other, and the two bonds to H make an angle of 113.7 degrees."}</metadata>
+<!-- figure p1-11-peroxide-twist from figs/P1/p1-11-peroxide-twist.py, function peroxide_twist; fig:sha-peroxide-twist -->
+<metadata id="m3-figure">{"name": "p1-11-peroxide-twist", "source": "figs/P1/p1-11-peroxide-twist.py", "function": "peroxide_twist", "labels": ["fig:sha-peroxide-twist"], "sha256": "e813c3c1890f7fad79c0d2f2a8ba7a8b8f89d2a81415adf8a68b0e514fc80cd2", "kind": "molecule-3d", "alt": "Hydrogen peroxide twice. From the side: two O joined by a bond, and on each an H, with an angle of 100 degrees. Along the bond between the two O: one O hides the other, and the two bonds to H make an angle of 113.7 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

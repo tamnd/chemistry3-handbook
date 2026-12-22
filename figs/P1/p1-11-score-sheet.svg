@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.85pt" height="254.24pt" viewBox="0 0 375.85 254.24">
-<!-- figure p1-11-score-sheet from figs/P1/p1-11-score-sheet.py, function score_sheet; no label -->
-<metadata id="m3-figure">{"name": "p1-11-score-sheet", "source": "figs/P1/p1-11-score-sheet.py", "function": "score_sheet", "labels": [], "sha256": "cfc4bae4a200080dd2feb62f2e33ec7b286f3eae7296551667b76c1aa0cf7f57", "kind": "drawing", "alt": "An empty form with 40 rows in two halves. Each row has the formula of a molecule and four empty fields: groups, shape, angle, and polar or not."}</metadata>
+<!-- figure p1-11-score-sheet from figs/P1/p1-11-score-sheet.py, function score_sheet; fig:sha-score-sheet -->
+<metadata id="m3-figure">{"name": "p1-11-score-sheet", "source": "figs/P1/p1-11-score-sheet.py", "function": "score_sheet", "labels": ["fig:sha-score-sheet"], "sha256": "cfc4bae4a200080dd2feb62f2e33ec7b286f3eae7296551667b76c1aa0cf7f57", "kind": "drawing", "alt": "An empty form with 40 rows in two halves. Each row has the formula of a molecule and four empty fields: groups, shape, angle, and polar or not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

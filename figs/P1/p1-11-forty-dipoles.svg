@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="181.14pt" viewBox="0 0 377.76 181.14">
-<!-- figure p1-11-forty-dipoles from figs/P1/p1-11-forty-dipoles.py, function forty_dipoles; no label -->
-<metadata id="m3-figure">{"name": "p1-11-forty-dipoles", "source": "figs/P1/p1-11-forty-dipoles.py", "function": "forty_dipoles", "labels": [], "sha256": "acf7b7cd2d8918655a9b7551ac49d3740e4b145f6befe4fca27a3066b9782eed", "kind": "graph", "alt": "The formulas of 40 molecules by their dipole moment. 16 stand in a box at exactly zero. The others spread from 0.17 debye for N2O to 2.98 debye for HCN. Many polar ones are weak: ten of 24 lie below 0.75 debye."}</metadata>
+<!-- figure p1-11-forty-dipoles from figs/P1/p1-11-forty-dipoles.py, function forty_dipoles; fig:sha-forty-dipoles -->
+<metadata id="m3-figure">{"name": "p1-11-forty-dipoles", "source": "figs/P1/p1-11-forty-dipoles.py", "function": "forty_dipoles", "labels": ["fig:sha-forty-dipoles"], "sha256": "acf7b7cd2d8918655a9b7551ac49d3740e4b145f6befe4fca27a3066b9782eed", "kind": "graph", "alt": "The formulas of 40 molecules by their dipole moment. 16 stand in a box at exactly zero. The others spread from 0.17 debye for N2O to 2.98 debye for HCN. Many polar ones are weak: ten of 24 lie below 0.75 debye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

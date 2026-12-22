@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="238.83pt" viewBox="0 0 377.76 238.83">
-<!-- figure p1-11-forty-misses from figs/P1/p1-11-forty-misses.py, function forty_misses; no label -->
-<metadata id="m3-figure">{"name": "p1-11-forty-misses", "source": "figs/P1/p1-11-forty-misses.py", "function": "forty_misses", "labels": [], "sha256": "9513bea9f1c334e3e1d6391eb0b5d2141ebefc1a33c66116e3ec68703c4de5be", "kind": "graph", "alt": "The formulas of 40 molecules in columns, by the measured angle minus the ideal angle. 22 stand at zero, six near minus 3 and one at plus 3. Farther to the left are water, NF3 and BrF5 near minus 6, hydrogen peroxide at minus 9, PF3 at minus 12, PH3 at minus 16, and AsH3, H2S, H2Se and SF4 near minus 18. NO2 stands on the right, at plus 14."}</metadata>
+<!-- figure p1-11-forty-misses from figs/P1/p1-11-forty-misses.py, function forty_misses; fig:sha-forty-misses -->
+<metadata id="m3-figure">{"name": "p1-11-forty-misses", "source": "figs/P1/p1-11-forty-misses.py", "function": "forty_misses", "labels": ["fig:sha-forty-misses"], "sha256": "9513bea9f1c334e3e1d6391eb0b5d2141ebefc1a33c66116e3ec68703c4de5be", "kind": "graph", "alt": "The formulas of 40 molecules in columns, by the measured angle minus the ideal angle. 22 stand at zero, six near minus 3 and one at plus 3. Farther to the left are water, NF3 and BrF5 near minus 6, hydrogen peroxide at minus 9, PF3 at minus 12, PH3 at minus 16, and AsH3, H2S, H2Se and SF4 near minus 18. NO2 stands on the right, at plus 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
