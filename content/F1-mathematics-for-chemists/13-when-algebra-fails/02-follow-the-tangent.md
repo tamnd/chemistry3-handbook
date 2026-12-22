@@ -27,9 +27,9 @@ Two tangents for ethanoic acid with 0.10 mol/L, from a start at 3 mmol/L. Each t
 ::: example ex:num-tangent (Three jumps by hand)
 Start at $x = 3$. The height is $9 + 0.052 - 1.738 = 7.314$ and the slope is $6.017$. The way is $7.314/6.017 = 1.216$, and you land at $3 - 1.216 = 1.784$.
 
-Now it is your turn, with a pocket calculator. From 1.784 the next two landings are 1.372 and 1.311. One more jump gives 1.3096, and after that these four decimals do not change any more. So $h = 1.3096\times10^{-3}$ and the pH is 2.88.
+Now it is your turn, with a pocket calculator. From 1.784 the next two landings are 1.372 and 1.311. One more jump gives 1.3097, and after that these four decimals do not change any more. So $h = 1.3097\times10^{-3}$ and the pH is 2.88.
 
-The formula for quadratic equations says the same: $\tfrac{1}{2}\left(-0.01738 + \sqrt{0.01738^2 + 4 \times 1.738}\right) = 1.3096$.
+The formula for quadratic equations says the same: $\tfrac{1}{2}\left(-0.01738 + \sqrt{0.01738^2 + 4 \times 1.738}\right) = 1.3097$.
 :::
 
 ## Twice as many digits {#sec:num-digits-double}
@@ -55,24 +55,24 @@ Test it. The second landing is wrong by 0.063 at $x = 1.372$. The square is 0.00
 
 An error of a thousandth becomes one of about a millionth, and then one of about a million-millionth. Near a root every curve that is smooth and not flat behaves in this way, since a small piece of it looks like a piece of a parabola. The formula also has a warning in it. The square of a *large* error is still larger. The doubling begins only when you are near.
 
-A good start is therefore worth much. The short formula of @sec:pro-short gives one for nothing: $\sqrt{1.738} = 1.3183$. One jump from there lands at 1.3096. For many acids "the short formula and one tangent" is all that you will ever need.
+A good start is therefore worth much. The short formula of @sec:pro-short gives one for nothing: $\sqrt{1.738} = 1.3183$. One jump from there lands at 1.3097. For many acids "the short formula and one tangent" is all that you will ever need.
 
 ## A jump to nowhere {#sec:num-jump-to-nowhere}
 
 With the hydroxide and everything multiplied out, the balance is a cubic, @eq:pro-cubic. In mmol/L it reads
 $$ F(x) = x^3 + 0.01738\,x^2 - 1.738\,x - 0.000\,000\,000\,17. $$ {#eq:num-cubic}
-The last number is so small that you may forget it for now. The slope is $3x^2 + 0.03476\,x - 1.738$. The root that we want is still 1.3096. But a cubic can have three roots, and @fig:num-tangent-fails shows that this one has.
+The last number is so small that you may forget it for now. The slope is $3x^2 + 0.03476\,x - 1.738$. The root that we want is still 1.3097. But a cubic can have three roots, and @fig:num-tangent-fails shows that this one has.
 
 ::: figure fig:num-tangent-fails {fig=f1-13-tangent-fails width=1 interactive=tangent-start}
 The cubic of ethanoic acid, with a first tangent from 0.5, from 0.7 and from 1.0 mmol/L. The two hollow points are the other roots. One is negative, and one lies so close below zero that you cannot see the gap.
 :::
 
 ::: example ex:num-bad-start (Three neighbours, three ends)
-Start at 0.5 mmol/L. This is not a silly guess, since it means pH 3.3. The height is $0.125 + 0.0043 - 0.869 = -0.740$ and the slope is $0.75 + 0.0174 - 1.738 = -0.970$. The way is $0.740/0.970 = 0.762$, and with the two minus signs you go *left*, to $0.5 - 0.762 = -0.262$. The next landings are 0.023 and $-0.000\,02$, and then it stands still a hair below zero.
+Start at 0.5 mmol/L. This is not a silly guess, since it means pH 3.3. The height is $0.125 + 0.0043 - 0.869 = -0.740$ and the slope is $0.75 + 0.0174 - 1.738 = -0.971$. The way is $0.740/0.971 = 0.762$, and with the two minus signs you go *left*, to $0.5 - 0.762 = -0.262$. The next landings are 0.023 and $-0.000\,02$, and then it stands still a hair below zero.
 
 Start at 0.7. The curve is almost level there, so the tangent is long. You land at $-2.85$, and the jumps end at $-1.327$.
 
-Start at 1.0. You land at 1.56, then at 1.36, 1.312 and 1.3096.
+Start at 1.0. You land at 1.56, then at 1.36, 1.312 and 1.3097.
 :::
 
 All three runs stop. In each case the last number solves @eq:num-cubic to all digits of the calculator. Only one of them is a concentration. A program that prints $-1.327$ has made no mistake in its sums. It has solved the equation, and nobody told it that a concentration cannot be negative.
