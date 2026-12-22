@@ -1,0 +1,1 @@
+- Added: the paper lab on the entropy of ice, section 8 of P2 Chapter 4, in Vietnamese.
