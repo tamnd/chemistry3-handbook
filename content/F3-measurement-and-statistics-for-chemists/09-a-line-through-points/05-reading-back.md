@@ -90,7 +90,11 @@ But do not go on for ever. When an unknown in the middle has been read as often 
 
 The label of C05 says 49.52 µmol/mol, the same number as ours. But NIST gives it a range from 49.13 to 49.91, for 95 cases in 100 [@possolo2015, example E18]. This is 0.39 to each side, and two of our uncertainties are only 0.046. Did we make a mistake?
 
-We answered a smaller question. Our 0.023 says how well the ratio of that week was read back on that line. A label must hold for years. Gas in a cylinder changes slowly, and from experience NIST gives this a standard uncertainty of 0.19 µmol/mol. It is the largest piece by far. No reading of that week can show it, and no formula of this chapter knows about it.
+We answered a smaller question. Our 0.023 says how well the ratio of that week was read back on that line. A label must hold for years. Gas in a cylinder changes slowly, and from experience NIST gives this a standard uncertainty of 0.19 µmol/mol. It is the largest piece by far (@fig:fit-pieces-of-the-label). No reading of that week can show it, and no formula of this chapter knows about it.
+
+::: figure fig:fit-pieces-of-the-label {fig=f3-09-pieces-of-the-label width=1}
+The pieces of doubt of C05, each as one standard uncertainty. The squares add, so the two small pieces are nearly lost beside the large one. The piece of the shelf: [@possolo2015, example E18].
+:::
 
 So the third person writes 49.52 on the label, and most of the $\pm 0.40$ beside it comes from the shelf and not from the line.
 
