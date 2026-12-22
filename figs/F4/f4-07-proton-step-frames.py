@@ -33,7 +33,7 @@ def pairs(t):
 
 
 @figure("f4-07-proton-step-frames", size=(FULL, H), aspect="auto", kind="mechanism",
-        alt="Four frames of the hydroxide ion and the acid group, with the two pairs that change their place as colored dots. The "
+        alt="Four frames of the hydroxide ion and the acid group, with the two pairs that change their place as coloured dots. The "
             "proton starts at the oxygen atom of the acid, stands between the two oxygen atoms and ends at the oxygen atom of the "
             "hydroxide ion. One pair is a lone pair at first and then the new bond; the other one is the old bond and then a lone pair.")
 def proton_step_frames(c):
