@@ -55,11 +55,11 @@ The quotient @eq:far-odd-bulb on its way from $x = 0$ to $x = 1$. The scale on t
 
 For most reactions the equation for $x$ is worse than a quadratic, and there is no handy formula. You do not need one. You know that the quotient grows with $x$. So guess the middle, compute $Q_\mathrm{r}$, and see if it is too small or too large. Then you know in which half the answer lies. Take the middle of that half, and go on. This is the [halving method]{.idx}.
 
+In @fig:far-halving the first guess is $x = 0.5$. There $Q_\mathrm{r} = 1/(0.5 \times 1.5) = 1.3$. That is too small, so the answer lies above. The next guess is 0.75, and so on. After six guesses the answer is between 0.9375 and 0.9531. Each step halves the doubt. Ten steps make it a thousand times smaller, and a calculator with a memory does them in some minutes. A computer does fifty steps before you can blink, and it needs no other method for any reaction of this chapter.
+
 ::: figure fig:far-halving {fig=p2-05-halving width=1}
 The halving method for @eq:far-odd-bulb. Each bar is what is left after the last step, and the short line is the next guess. On the right is the quotient there, to compare with 55.
 :::
-
-In @fig:far-halving the first guess is $x = 0.5$. There $Q_\mathrm{r} = 1/(0.5 \times 1.5) = 1.3$. That is too small, so the answer lies above. The next guess is 0.75, and so on. After six guesses the answer is between 0.9375 and 0.9531. Each step halves the doubt. Ten steps make it a thousand times smaller, and a calculator with a memory does them in some minutes. A computer does fifty steps before you can blink, and it needs no other method for any reaction of this chapter.
 
 ## The part that is split {#sec:far-part-split}
 

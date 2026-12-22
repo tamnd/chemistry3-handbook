@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.99pt" height="178.54pt" viewBox="0 0 296.99 178.54">
 <!-- figure p2-05-rates-meet from figs/P2/p2-05-rates-meet.py, function rates_meet; fig:far-rates-meet -->
-<metadata id="m3-figure">{"name": "p2-05-rates-meet", "source": "figs/P2/p2-05-rates-meet.py", "function": "rates_meet", "labels": ["fig:far-rates-meet"], "sha256": "341e47e9a35b9737ea84058e21e3658ac5332f463ee0c5b8c95aec1cb778abdb", "kind": "graph", "alt": "Two rates in millimoles per day against the time from 0 to 800 days. The rate of the forward reaction starts at 5.75 and falls. The rate of the backward reaction starts at zero and rises. They join at 0.64 and stay there."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-rates-meet", "source": "figs/P2/p2-05-rates-meet.py", "function": "rates_meet", "labels": ["fig:far-rates-meet"], "sha256": "7c4eea5466787825978d742c31e9f70a2cca19ffe5768b1e05b8ebd9ba27d5f9", "kind": "graph", "alt": "Two rates in millimoles per day against the time from 0 to 800 days. The rate of the forward reaction starts at 5.75 and falls. The rate of the backward reaction starts at zero and rises. They join at 0.64 and stay there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

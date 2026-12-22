@@ -16,10 +16,10 @@ $$ \frac{(0.636 - 2y)^2}{1.364 + y} = 0.148. $$
 The halving method gives $y = 0.086$. So the gas settles with $p(\ce{NO2}) = \qty{0.463}{bar}$ and $p(\ce{N2O4}) = \qty{1.451}{bar}$.
 :::
 
-So both guesses have a part of the truth. The brown gas has less room, and the cylinder goes dark at once. Then it fades a little, because some brown molecules pair up. From the side it ends darker than before, 0.463 against 0.318, and paler than at the first moment. The gauge shows it too. It jumps to 2 bar and creeps back to 1.91.
+So both guesses have a part of the truth. The brown gas has less room, and the cylinder goes dark at once. Then it fades a little, because some brown molecules pair up. From the side it ends darker than before, 0.463 against 0.318, and paler than at the first moment. The gauge shows it too. It jumps to 2 bar and creeps back to 1.91. @fig:far-pressure-boxes counts the atoms.
 
 ::: figure fig:far-pressure-boxes {fig=p2-05-pressure-boxes width=1}
-The same 32 nitrogen atoms three times. At rest, just after the piston came down, and at rest again. One pair more has formed, and there is one molecule less in the box.
+The same 32 nitrogen atoms three times. At rest, right after the piston came down, and at rest again. One pair more has formed, and there is one molecule less in the box.
 :::
 
 Why does the quotient change at all, when both pressures grow by the same factor? Because $\ce{NO2}$ counts twice in it. The square brings a factor 4, the lower line only 2. In a reaction with the same number of gas molecules on both sides, like @eq:far-iodide, the factors cancel, and you can press as hard as you like. In general, squeezing favours the side with fewer gas molecules.
@@ -54,10 +54,10 @@ From 25 °C to 50 °C the difference of $1/T$ is $-2.595\times10^{-4}$ per kelvi
 $$ \ln\frac{K_2}{0.148} = \frac{57200}{8.314} \times 2.595\times10^{-4} = 1.785, \qquad K_2 = 0.88. $$
 :::
 
-That is six times as large, for 25 degrees. And it can be tested. The brothers Natanson measured the density of the gas at 49.7 °C, and their five points gave 0.88 in @fig:far-alpha-against-pressure. The table on which we stand was made from heats and entropies at 25 °C. The two agree.
+That is six times as large, for 25 degrees. And it can be tested. The brothers Natanson measured the density of the gas at 49.7 °C, and their five points gave 0.88 in @fig:far-alpha-against-pressure. The table on which we stand was made from heats and entropies at 25 °C. The two agree, and @fig:far-van-t-hoff-line shows it for more points.
 
 ::: figure fig:far-van-t-hoff-line {fig=p2-05-van-t-hoff-line width=1}
-$\ln K$ against $1/T$. The lines are computed from the table for 25 °C alone. The dots are measured densities of the brown gas, by Deville and Troost at 26.7 °C and 111.3 °C [@vanthoff1896, p. 154] and by the Natansons at 49.7 °C. Splitting $\ce{N2O4}$ takes in heat, and its line falls to the right. Making ammonia gives out heat, and its line rises.
+$\ln K$ against $1/T$. The lines are computed from the table for 25 °C and from nothing else. The dots are measured densities of the brown gas, by Deville and Troost at 26.7 °C and 111.3 °C [@vanthoff1896, p. 154] and by the Natansons at 49.7 °C. Splitting $\ce{N2O4}$ takes in heat, and its line falls to the right. Making ammonia gives out heat, and its line rises.
 :::
 
 You can also use the line the other way round. Take $K$ at two temperatures, and the slope gives you $\Delta H^\circ$ without a calorimeter. The two points of Deville and Troost give 56.5 kJ/mol. The calorimeter value is 57.20.

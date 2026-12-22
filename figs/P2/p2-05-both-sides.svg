@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.5pt" height="184.85pt" viewBox="0 0 368.5 184.85">
 <!-- figure p2-05-both-sides from figs/P2/p2-05-both-sides.py, function both_sides; fig:far-both-sides -->
-<metadata id="m3-figure">{"name": "p2-05-both-sides", "source": "figs/P2/p2-05-both-sides.py", "function": "both_sides", "labels": ["fig:far-both-sides"], "sha256": "907ec2541b588d947f34454e77291868bf2c329043d5b0f03351fb366478e321", "kind": "graph", "alt": "Moles of ester against the time from 0 to 800 days. A rising curve starts at zero, with nine measured points up to 190 days, where it is at 0.50. A falling curve starts at one mole. Both curves come to 0.667."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-both-sides", "source": "figs/P2/p2-05-both-sides.py", "function": "both_sides", "labels": ["fig:far-both-sides"], "sha256": "05ca8f3001811ca50a4050344afc90fcf2b2bfb03e8def1e9402c837bdee4a59", "kind": "graph", "alt": "Moles of ester against the time from 0 to 800 days. A rising curve starts at zero, with nine measured points up to 190 days, where it is at 0.50. A falling curve starts at one mole. Both curves come to 0.667."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -34,11 +34,15 @@ This answers two old questions. Section 5.2 took the odd form of $Q_\mathrm{r}$,
 For the reaction
 $$ \ce{N2O4(g) <=> 2NO2(g)} $$
 the Gibbs energies of formation in [@wagman1968] give
+<!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
 $$ \Delta G^\circ = (2 \times 51.31 - 97.89)\ \unit{kJ/mol} = \qty{4.73}{kJ/mol}. $$
 At 25 °C $RT = \qty{8.314}{J/(mol K)} \times \qty{298.15}{K} = \qty{2.479}{kJ/mol}$, so
+<!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
 $$ \ln K = -\frac{4.73}{2.479} = -1.908, \qquad K = \mathrm{e}^{-1.908} = 0.148. $$
 This is the number that we have used all the time. With @eq:far-alpha it gives $\alpha = 0.19$ at 1 bar: 3 of 16 pairs are split, and 13 are whole.
 :::
+
+In Chapter 4 the same table gave 4.78 kJ/mol, from $\Delta H^\circ - T\,\Delta S^\circ$. The two do not agree in the last digits, because each printed value of the table is rounded. With 4.78 the constant would be 0.146. So do not trust the third digit of a $K$ from a table.
 
 So nobody has to look into the tube to know how brown it gets. The table comes from heats and heat capacities, and from other reactions.
 
@@ -48,22 +52,24 @@ The riddle is solved too. At the start $Q_\mathrm{r}$ is almost zero, its logari
 Now a reaction with a negative value:
 $$ \ce{H2(g) + I2(g) <=> 2HI(g)}. $$
 The table has 1.70 kJ/mol for $\ce{HI}$ and 19.33 kJ/mol for $\ce{I2(g)}$, and hydrogen has zero. So
+<!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
 $$ \Delta G^\circ = (2 \times 1.70 - 19.33)\ \unit{kJ/mol} = \qty{-15.93}{kJ/mol}, $$
+<!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
 $$ K = \mathrm{e}^{15.93/2.479} = 618. $$
 From one mole of each the way of @sec:far-one-unknown leads to $x = 0.926$, which is 1.85 mol of $\ce{HI}$. At 700 K the end was 1.58 mol. So $K$ changes with the temperature, and Section 5.5 finds out how. At 25 °C the result is one on paper, because the reaction is far too slow there. Months are needed even at 265 °C [@nernst1904, p. 435].
 :::
+
+@fig:far-k-against-gibbs is worth a minute, because the scale of $K$ goes by factors of ten. Some kilojoules decide between a reaction that goes halfway and one that goes to the end. A weak attraction between two molecules can be as large as that. It is also a warning: an error of 1 kJ/mol in the table changes $K$ by the factor $\mathrm{e}^{1/2.479} = 1.5$.
 
 ::: figure fig:far-k-against-gibbs {fig=p2-05-k-against-gibbs width=0.8}
 @eq:far-gibbs-constant as a line. At 25 °C each 5.7 kJ/mol more makes $K$ ten times smaller. The dots are reactions of this chapter.
 :::
 
-@fig:far-k-against-gibbs is worth a minute, because the scale of $K$ goes by factors of ten. Some kilojoules decide between a reaction that goes halfway and one that goes to the end. A weak attraction between two molecules can be as large as that. It is also a warning: an error of 1 kJ/mol in the table changes $K$ by the factor $\mathrm{e}^{1/2.479} = 1.5$.
+In @fig:far-k-scale the range is absurd, more than 140 powers of ten. This is why some reactions look like one-way streets. For $\ce{2H2 + O2 <=> 2H2O}$ $K$ is about $10^{83}$. There is a backward reaction, but you would find no molecule of hydrogen left over. And for the making of ozone from oxygen $K$ is about $10^{-57}$, so ozone in the air needs another source of energy, which is sunlight.
 
 ::: figure fig:far-k-scale {fig=p2-05-k-scale width=1}
 Constants at 25 °C on a scale with powers of ten, all from the table [@wagman1968] but the ester, which is measured. Most reactions sit far out on one of the two sides.
 :::
-
-In @fig:far-k-scale the range is absurd, more than 140 powers of ten. This is why some reactions look like one-way streets. For $\ce{2H2 + O2 <=> 2H2O}$ $K$ is about $10^{83}$. There is a backward reaction, but you would find no molecule of hydrogen left over. And for the making of ozone from oxygen $K$ is about $10^{-57}$, so ozone in the air needs another source of energy, which is sunlight.
 
 ::: example ex:far-shift (Water takes the oxygen)
 In a chemical works, carbon monoxide and steam make hydrogen:
