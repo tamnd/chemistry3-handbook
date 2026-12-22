@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.07pt" viewBox="0 0 378.07 121.07">
 <!-- figure f3-04-three-views-bias from figs/F3/f3-04-three-views-bias.py, function three_views_bias; fig:tru-three-views-bias -->
-<metadata id="m3-figure">{"name": "f3-04-three-views-bias", "source": "figs/F3/f3-04-three-views-bias.py", "function": "three_views_bias", "labels": ["fig:tru-three-views-bias"], "sha256": "f82b125321ba3663e63e932098dc35d85425f646db6ba44aa248a346fa30a57f", "kind": "three-views", "alt": "Three pictures of one bias. What you see: an apple on a card on a kitchen scale, with a coin under the card, and the display shows 157.5 grams. What the crowd does: a pile of dots round the dashed line of the true value, and the same pile moved to the right by b. What the symbols say: the mean is the true value plus b, b is 7.5 grams, and s stays the same."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-three-views-bias", "source": "figs/F3/f3-04-three-views-bias.py", "function": "three_views_bias", "labels": ["fig:tru-three-views-bias"], "sha256": "f0752b55e62302a6e6748d98a6f5ab95fdcb381bddfc0af0e861e4cf460d9aab", "kind": "three-views", "alt": "Three pictures of one bias. What you see: an apple on a card on a kitchen scale, with a coin under the card, and the display shows 157.5 grams. What the crowd does: a pile of dots round the dashed line of the true value, and the same pile moved to the right by b. What the symbols say: the mean is the true value plus b, b is 7.5 grams, and s stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

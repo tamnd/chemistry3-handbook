@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.69pt" height="171.6pt" viewBox="0 0 300.69 171.6">
 <!-- figure f3-04-floor-of-the-bias from figs/F3/f3-04-floor-of-the-bias.py, function floor_of_the_bias; fig:tru-floor-of-the-bias -->
-<metadata id="m3-figure">{"name": "f3-04-floor-of-the-bias", "source": "figs/F3/f3-04-floor-of-the-bias.py", "function": "floor_of_the_bias", "labels": ["fig:tru-floor-of-the-bias"], "sha256": "30574354b4fc6381008cafaf59085907296c6ea3a7a4ee4b4e60fe781223f9c4", "kind": "graph", "alt": "A graph with two logarithmic axes. The line of method Q falls from 0.4 for one reading to 0.04 for a hundred. The line of method P starts at 0.32 and stays at 0.30. The two cross between one and two readings."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-floor-of-the-bias", "source": "figs/F3/f3-04-floor-of-the-bias.py", "function": "floor_of_the_bias", "labels": ["fig:tru-floor-of-the-bias"], "sha256": "4d092fd7aa5e29e9d08ae753cc137a48383b04bf76a2125bf5527d036ef046e8", "kind": "graph", "alt": "A graph with two logarithmic axes. The line of method Q falls from 0.4 for one reading to 0.04 for a hundred. The line of method P starts at 0.32 and stays at 0.30. The two cross between one and two readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

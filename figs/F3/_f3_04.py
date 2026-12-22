@@ -8,6 +8,7 @@ magnesium. FIRST and SECOND are the two rounds, in the order of the table. The t
 import csv
 import math
 import os
+from datetime import date
 
 from chb.figlib import physics as ph
 from chb.figlib import tint
@@ -91,6 +92,7 @@ def kitchen_scale(c, x, y, display, w=6.4, coin=False):
     c.segment((x - w / 2 + 0.5, top + 0.42), (x + w / 2 - 0.5, top + 0.42), width=1.2)
     return top + 0.48
 
+
 # The weighings of nitrogen of Lord Rayleigh, in g (data/F3/rayleigh-1894), without the four with electricity.
 GAS = {}
 with open(os.path.join(ROOT, "data", "F3", "rayleigh-1894", "extract", "weighings.csv"), newline="", encoding="utf-8") as _f:
@@ -98,3 +100,33 @@ with open(os.path.join(ROOT, "data", "F3", "rayleigh-1894", "extract", "weighing
         if _r["electrified"] == "no":
             GAS.setdefault((_r["from"], _r["way"]), []).append(float(_r["mass_g"]))
 assert sum(len(v) for v in GAS.values()) == 20
+
+
+# The weighings of the globe by Lord Rayleigh in 1892, in g (data/F3/rayleigh-1892-globe): the day, counted from
+# 24 September, and the weights on the side of the globe, for the full globe those corrected to 15 degrees.
+EMPTY, FILLED = [], []
+with open(os.path.join(ROOT, "data", "F3", "rayleigh-1892-globe", "extract", "globe.csv"), newline="", encoding="utf-8") as _f:
+    for _r in csv.DictReader(_f):
+        _day = (date.fromisoformat(_r["date"]) - date(1892, 9, 24)).days
+        (EMPTY if _r["state"] == "empty" else FILLED).append((_day, float(_r["corrected_g"])))
+assert (len(EMPTY), len(FILLED)) == (8, 7)
+
+
+def air_in_globe(way):
+    """The seven masses of air in g. way is "one", "before" or "both": the empty weighings that are used."""
+    out = []
+    for day, full in FILLED:
+        before = [w for d, w in EMPTY if d < day]
+        after = [w for d, w in EMPTY if d > day]
+        if way == "one":
+            empty = EMPTY[0][1]
+        elif way == "before" or not after:
+            empty = before[-1]
+        else:
+            empty = (before[-1] + after[0]) / 2
+        out.append(empty - full)
+    return out
+
+
+for _w, _s in (("one", 0.81), ("before", 0.33), ("both", 0.16)):
+    assert abs(1000 * deviation(air_in_globe(_w)) - _s) < 0.005, _w

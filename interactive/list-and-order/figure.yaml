@@ -1,0 +1,47 @@
+# F3, chapter 4. The 100 results of the rod, shuffled or sorted by round. Pushed by 2.2 thousandths of a percent, the second
+# round fits under the first. The still picture is figs/F3/f3-04-list-and-order.py.
+inputs:
+  - key: turned
+    label: {en: "Cards (0 = shuffled, 1 = sorted by round)", vi: "Thẻ (0 = xáo trộn, 1 = xếp theo lượt)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: push
+    label: {en: "Push the second round to the right, in 0.001 %", vi: "Đẩy lượt thứ hai sang phải, tính bằng 0,001 %"}
+    min: 0
+    max: 4
+    step: 0.2
+    start: 0
+readout:
+  - key: gap
+    label: {en: "Mean of the first round minus mean of the second", vi: "Trung bình lượt thứ nhất trừ trung bình lượt thứ hai"}
+    unit: "%"
+    digits: 4
+  - key: all
+    label: {en: "<var>s</var> of all 100 results", vi: "<var>s</var> của cả 100 kết quả"}
+    unit: "%"
+    digits: 4
+say:
+  shuffled:
+    en: "One heap with one hump. Nothing in it speaks of two rounds."
+    vi: "Một đống với một đỉnh. Không có gì cho thấy có hai lượt đo."
+  left:
+    en: "The second round lies too far to the left. Push it until the two dashed lines meet."
+    vi: "Lượt thứ hai nằm lệch về bên trái. Hãy đẩy nó cho đến khi hai đường đứt nét gặp nhau."
+  fit:
+    en: "Now the two heaps fit, and <var>s</var> of all results is as small as it can get."
+    vi: "Bây giờ hai đống khớp nhau, và <var>s</var> của mọi kết quả nhỏ nhất có thể."
+  right:
+    en: "Now the second round is too far to the right, and <var>s</var> grows again."
+    vi: "Bây giờ lượt thứ hai lệch về bên phải, và <var>s</var> lại tăng lên."
+# Computed a second time in Python from data/F3/youden-sp672/extract/rod.csv.
+checks:
+  - in: {turned: 0, push: 0}
+    out: {gap: 0.0022, all: 0.0030355470, say: shuffled}
+  - in: {turned: 1, push: 0}
+    out: {gap: 0.0022, all: 0.0030355470, say: left}
+  - in: {turned: 1, push: 2.2}
+    out: {gap: 0.0, all: 0.0028270697, say: fit}
+  - in: {turned: 1, push: 4}
+    out: {gap: -0.0018, all: 0.0029682495, say: right}

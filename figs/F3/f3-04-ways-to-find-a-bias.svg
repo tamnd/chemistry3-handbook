@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.53pt" height="154.03pt" viewBox="0 0 377.53 154.03">
 <!-- figure f3-04-ways-to-find-a-bias from figs/F3/f3-04-ways-to-find-a-bias.py, function ways_to_find_a_bias; fig:tru-ways-to-find-a-bias -->
-<metadata id="m3-figure">{"name": "f3-04-ways-to-find-a-bias", "source": "figs/F3/f3-04-ways-to-find-a-bias.py", "function": "ways_to_find_a_bias", "labels": ["fig:tru-ways-to-find-a-bias"], "sha256": "f6de6270d69f765db8b4edc60fd8e7e1be936579349a1de8d45e013af6e5c263", "kind": "drawing", "alt": "Four boxes in a chain, sample, treatment, reagents and instrument, lead to a number. Under them five bars show how much of the chain each test covers. The sum of two weighings covers the instrument, and only its zero. The known value and the blank cover treatment to instrument. The known addition covers sample and treatment. The second method covers all four."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-ways-to-find-a-bias", "source": "figs/F3/f3-04-ways-to-find-a-bias.py", "function": "ways_to_find_a_bias", "labels": ["fig:tru-ways-to-find-a-bias"], "sha256": "388a23427fd033e973488aa19b0cc731003d148a8b6b9a013d2314ecba1e28b5", "kind": "drawing", "alt": "Four boxes in a chain, sample, treatment, reagents and instrument, lead to a number. Under them five bars show how much of the chain each test covers. The sum of two weighings covers the instrument, and only its zero. The known value and the blank cover treatment to instrument. The known addition covers sample and treatment. The second method covers all four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

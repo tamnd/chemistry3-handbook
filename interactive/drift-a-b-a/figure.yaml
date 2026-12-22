@@ -1,0 +1,47 @@
+# F3, chapter 4. Weigh A, B and A again while the zero walks. The still picture is figs/F3/f3-04-drift-a-b-a.py.
+inputs:
+  - key: step
+    label: {en: "Walk of the zero from one weighing to the next", vi: "Độ trôi của điểm không giữa hai lần cân"}
+    unit: "g"
+    min: 0
+    max: 0.1
+    step: 0.01
+    start: 0.03
+readout:
+  - key: one
+    label: {en: "First weighing, A", vi: "Lần cân thứ nhất, A"}
+    unit: "g"
+    digits: 2
+  - key: two
+    label: {en: "Second weighing, B", vi: "Lần cân thứ hai, B"}
+    unit: "g"
+    digits: 2
+  - key: three
+    label: {en: "Third weighing, A", vi: "Lần cân thứ ba, A"}
+    unit: "g"
+    digits: 2
+  - key: quick
+    label: {en: "B minus the first A", vi: "B trừ A lần đầu"}
+    unit: "g"
+    digits: 2
+  - key: good
+    label: {en: "B minus the mean of both A", vi: "B trừ trung bình của hai lần A"}
+    unit: "g"
+    digits: 2
+say:
+  still:
+    en: "The zero stands still. Both ways give 0.10 g."
+    vi: "Điểm không đứng yên. Cả hai cách đều cho 0,10 g."
+  walks:
+    en: "The first A gives a difference that is too large. The mean of both A gives 0.10 g at any speed."
+    vi: "A lần đầu cho hiệu quá lớn. Trung bình của hai lần A cho 0,10 g với mọi độ trôi."
+  equal:
+    en: "The drift has lifted A to the same display as B. The mean of both A still gives 0.10 g."
+    vi: "Độ trôi đã nâng A lên bằng số của B. Trung bình của hai lần A vẫn cho 0,10 g."
+checks:
+  - in: {step: 0}
+    out: {one: 20.04, two: 20.14, three: 20.04, quick: 0.10, good: 0.1, say: still}
+  - in: {step: 0.03}
+    out: {one: 20.04, two: 20.17, three: 20.10, quick: 0.13, good: 0.1, say: walks}
+  - in: {step: 0.1}
+    out: {one: 20.04, two: 20.24, three: 20.24, quick: 0.20, good: 0.1, say: equal}
