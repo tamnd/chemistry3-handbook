@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="171.48pt" viewBox="0 0 378.1 171.48">
 <!-- figure f1-07-tank from figs/F1/f1-07-tank.py, function tank; fig:req-tank -->
-<metadata id="m3-figure">{"name": "f1-07-tank", "source": "figs/F1/f1-07-tank.py", "function": "tank", "labels": ["fig:req-tank"], "sha256": "d119aaea2f8e9df8acee45832b125af43df8ae8380a37f7a8efd018352f99164", "kind": "apparatus", "alt": "A tank in section, three quarters full, with a stirrer. A pipe from the upper left lets a solution drop in, and a pipe on the right side lets it run out. Labels: comes in, goes out, is used by the reaction; the volume and the concentration are the same everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-tank", "source": "figs/F1/f1-07-tank.py", "function": "tank", "labels": ["fig:req-tank"], "sha256": "bfa82b820403bdced2e8dc57b8b2867247675b3f4b015608548a65d527a3c1a8", "kind": "apparatus", "alt": "A tank in section, three quarters full, with a stirrer. A pipe from the upper left lets a solution drop in, and a pipe on the right side lets it run out. Labels: comes in, goes out, is used by the reaction; the volume and the concentration are the same everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

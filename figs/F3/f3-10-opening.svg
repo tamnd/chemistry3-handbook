@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="146.62pt" viewBox="0 0 377.57 146.62">
 <!-- figure f3-10-opening from figs/F3/f3-10-opening.py, function opening; fig:odd-opening -->
-<metadata id="m3-figure">{"name": "f3-10-opening", "source": "figs/F3/f3-10-opening.py", "function": "opening", "labels": ["fig:odd-opening"], "sha256": "40b49d57bdd5ee7e55cbfdbedfc88ac4613380febd511f6d88f28b13244616a5", "kind": "graph", "alt": "Two number lines for copper in micrograms in a gram of flour. On the upper one, from 0 to 30, 22 dots stand in one narrow pile near 3, one dot a little to the right at 5.28, and one alone at 28.95. The lower one runs from 2 to 6. The 22 dots lie between 2.2 and 3.8, the mean of all 24 is marked at 4.28, and one dot is at 5.28."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-opening", "source": "figs/F3/f3-10-opening.py", "function": "opening", "labels": ["fig:odd-opening"], "sha256": "40cc0d9f69872c557a56b570c9b548f35fb6619c2e321a069be4bf830529812f", "kind": "graph", "alt": "Two number lines for copper in micrograms in a gram of flour. On the upper one, from 0 to 30, 22 dots stand in one narrow pile near 3, one dot a little to the right at 5.28, and one alone at 28.95. The lower one runs from 2 to 6. The 22 dots lie between 2.2 and 3.8, the mean of all 24 is marked at 4.28, and one dot is at 5.28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

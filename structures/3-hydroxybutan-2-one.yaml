@@ -1,0 +1,14 @@
+id: 3-hydroxybutan-2-one
+name: 3-hydroxybutan-2-one
+formula: C4H8O2
+charge: 0
+smiles: "CC(O)C(C)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [0.433, -1.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [-0.433, 1.25]

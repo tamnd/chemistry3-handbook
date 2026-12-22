@@ -10,33 +10,33 @@ inputs:
     step: 1
     start: 10
   - key: g
-    label: {en: "Last glass", vi: "Ly cuối"}
+    label: {en: "Last glass", vi: "Cốc cuối"}
     min: 1
     max: 24
     step: 1
     start: 8
 readout:
   - key: power
-    label: {en: "Molecules in the last glass, as a power of ten", vi: "Số phân tử trong ly cuối, tính theo lũy thừa của mười"}
+    label: {en: "Molecules in the last glass, as a power of ten", vi: "Số phân tử trong cốc cuối, tính theo luỹ thừa của mười"}
     unit: ""
     digits: 1
   - key: red
-    label: {en: "Red light that comes through the last glass", vi: "Ánh sáng đỏ đi qua ly cuối"}
+    label: {en: "Red light that comes through the last glass", vi: "Ánh sáng đỏ đi qua cốc cuối"}
     unit: "%"
     digits: 1
 say:
   blue:
     en: "You can see that this glass is blue."
-    vi: "Mắt bạn thấy được ly này có màu xanh."
+    vi: "Mắt bạn thấy được cốc này có màu xanh."
   hidden:
     en: "It looks like water. The molecules are there all the same."
     vi: "Trông như nước lọc. Nhưng các phân tử vẫn ở đó."
   few:
     en: "Fewer than a thousand molecules are left. The count is a mean, and two rows of glasses give two counts."
-    vi: "Còn chưa đến một nghìn phân tử. Con số này là trung bình, và hai dãy ly cho hai kết quả đếm khác nhau."
+    vi: "Còn chưa đến một nghìn phân tử. Con số này là trung bình, và hai dãy cốc cho hai kết quả đếm khác nhau."
   chance:
     en: "The mean is below one. This glass has a molecule in it by chance, or it has none."
-    vi: "Trung bình nhỏ hơn một. Ly này tình cờ có một phân tử, hoặc không có phân tử nào."
+    vi: "Trung bình nhỏ hơn một. Cốc này tình cờ có một phân tử, hoặc không có phân tử nào."
 checks:
   - in: {f: 10, g: 8}
     out: {power: 10.880563158452102, red: 99.99988673589286, say: hidden}

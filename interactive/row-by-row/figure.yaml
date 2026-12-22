@@ -1,0 +1,44 @@
+# F1, chapter 3. The atom table of the propane flame in its six forms, times a column that the reader chooses. A column that fits
+# gives three zeros in each form, and one that does not fit gives another number in each form. The still picture is
+# figs/F1/f1-03-row-steps.py.
+inputs:
+  - key: step
+    label: {en: "Table (1 = a, 6 = f)", vi: "Bảng (1 = a, 6 = f)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "O₂ that go in", vi: "Số O₂ đi vào"}
+    min: 3
+    max: 7
+    step: 1
+    start: 4
+readout:
+  - key: "off"
+    label: {en: "Rows that do not give zero", vi: "Số hàng không cho kết quả bằng không"}
+    digits: 0
+say:
+  wrong:
+    en: "This column does not fit. Go through the six tables: no step repairs it, because no step brings in a false answer."
+    vi: "Cột này không khớp. Hãy đi qua sáu bảng: không bước nào chữa được, vì không bước nào đưa vào một nghiệm sai."
+  right:
+    en: "Three zeros. Take the next table: the numbers in it change, and the column still fits. No answer is lost."
+    vi: "Ba số không. Hãy sang bảng tiếp theo: các số trong bảng thay đổi mà cột vẫn khớp. Không nghiệm nào bị mất."
+  end:
+    en: "Still three zeros, and now you can read the column from the table: its last column is 1/4, 5/4, −3/4. Turn the signs and multiply by 4."
+    vi: "Vẫn ba số không, và giờ bạn đọc được nghiệm ngay từ bảng: cột cuối là 1/4, 5/4, −3/4. Đổi dấu rồi nhân với 4."
+# By hand, with four O2: row O of (a) is 2 (-4) + 2 x 3 + 4 = 2; row 2 of (e) is -4 + 3 + 4/2 = 1; row 2 of (f) is -4 + 5/4 x 4 = 1.
+checks:
+  - in: {step: 1, b: 4}
+    out: {"off": 1, r1: 0, r2: 0, r3: 2, say: wrong}
+  - in: {step: 3, b: 5}
+    out: {"off": 0, r1: 0, r2: 0, r3: 0, say: right}
+  - in: {step: 5, b: 4}
+    out: {"off": 1, r1: 0, r2: 1, r3: 0, say: wrong}
+  - in: {step: 6, b: 4}
+    out: {"off": 1, r1: 0, r2: 1, r3: 0, say: wrong}
+  - in: {step: 6, b: 5}
+    out: {"off": 0, r1: 0, r2: 0, r3: 0, say: end}
+  - in: {step: 4, b: 7}
+    out: {"off": 1, r1: 0, r2: -4, r3: 0, say: wrong}

@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The paper strips of 1944 began with a coffee tin and a machine that needed a nurse. A. J. P. Martin told the story in Stockholm in 1952, when he and R. L. M. Synge received the Nobel Prize for it [@martin1952]. For years he had tried to part the substances in wool by shaking them between two liquids. So he built a machine that did the shaking. Then he saw that one of the liquids could stand still, held by grains of silica, while the other one flowed past.
+The paper strips of 1944 have a long history of machines behind them. A. J. P. Martin told it in Stockholm in 1952, when he and R. L. M. Synge received the Nobel Prize [@martin1952]. As a schoolboy he had soldered coffee tins together in the cellar and distilled in them. Later he looked for a way to part substances by shaking them between two liquids many times. By hand this was too much work, so he built a machine for it. He and Synge built another one for the amino acids of wool, and somebody had to nurse it day and night. Then he saw that one of the two liquids could stand still, held by grains of silica, while the other one flowed past.
 
 For amino acids the silica did not do well, because it held them too firmly. Martin knew that people who made dyes tested them on filter paper. He cut a round paper into a half circle with a tail and put a drop with two amino acids, valine and leucine, on the tail. The tail hung in butanol with water. When the liquid had reached the edge, he dried the paper and used a liquid that colours amino acids. There were two arcs of colour.
 
@@ -20,7 +20,7 @@ And the plates? A paper of 1951 by J. G. Kirchner, J. M. Miller and G. J. Keller
 
 ## One open question
 
-How little can a person see under the lamp? For a machine it has been measured [@pyka2018]. For the human eye we found no number, though chemists judge plates with their eyes each day. It could be answered in one afternoon by a class with a teacher and prepared plates. Spots with less and less of one substance stand in a random order, and each person says without help which lanes are empty. Then you would know the limit, and you would also know how much people differ.
+How little can a person see under the lamp? For a machine it has been measured [@pyka2018]. For the human eye we found no number, though chemists judge plates with their eyes each day. It could be answered in one afternoon by a class with a teacher, prepared plates and a lamp that stays in its closed box. Spots with less and less of one substance stand in a random order, and each person says without help which lanes are empty. Then you would know the limit, and you would also know how much people differ.
 
 ## Where it goes
 

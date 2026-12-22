@@ -1,0 +1,63 @@
+# F1, chapter 3. Ammonia burns on platinum to nitrogen monoxide and water. The reader sets the four numbers and sees which atoms
+# have no partner. The excess is what comes out minus what goes in, as in the text. The still picture is
+# figs/F1/f1-03-leftover-atoms.py.
+inputs:
+  - key: a
+    label: {en: "Molecules of NH₃", vi: "Số phân tử NH₃"}
+    min: 1
+    max: 8
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Molecules of O₂", vi: "Số phân tử O₂"}
+    min: 1
+    max: 12
+    step: 1
+    start: 2
+  - key: c
+    label: {en: "Molecules of NO", vi: "Số phân tử NO"}
+    min: 1
+    max: 8
+    step: 1
+    start: 2
+  - key: d
+    label: {en: "Molecules of H₂O", vi: "Số phân tử H₂O"}
+    min: 1
+    max: 12
+    step: 1
+    start: 3
+readout:
+  - key: n
+    label: {en: "Excess of N", vi: "Số N dư"}
+    digits: 0
+  - key: h
+    label: {en: "Excess of H", vi: "Số H dư"}
+    digits: 0
+  - key: o
+    label: {en: "Excess of O", vi: "Số O dư"}
+    digits: 0
+say:
+  far:
+    en: "Rows that fit: {fit} of 3. Begin with N, because it is in two of the substances only."
+    vi: "Số hàng đã khớp: {fit} trong 3. Hãy bắt đầu với N, vì N chỉ có trong hai chất."
+  two:
+    en: "Two rows fit. If you repair the third one, watch the other two: most numbers sit in more than one row."
+    vi: "Hai hàng đã khớp. Khi sửa hàng thứ ba, hãy để ý hai hàng kia: phần lớn các số nằm trong hơn một hàng."
+  done:
+    en: "Each atom has its partner. These are the smallest whole numbers that do it."
+    vi: "Mỗi nguyên tử đều có cặp. Đây là bộ số nguyên nhỏ nhất làm được điều này."
+  twice:
+    en: "Each atom has its partner, and all four numbers have a common divisor. It is the same reaction, written more than once."
+    vi: "Mỗi nguyên tử đều có cặp, và bốn số có ước chung. Đây vẫn là phản ứng ấy, viết nhiều lần."
+# By hand: 2 NH3 + 2 O2 has 2 N, 6 H, 4 O; 2 NO + 3 H2O has 2 N, 6 H, 5 O.
+checks:
+  - in: {a: 2, b: 2, c: 2, d: 3}
+    out: {n: 0, h: 0, o: 1, fit: 2, say: two}
+  - in: {a: 4, b: 5, c: 4, d: 6}
+    out: {n: 0, h: 0, o: 0, fit: 3, say: done}
+  - in: {a: 8, b: 10, c: 8, d: 12}
+    out: {n: 0, h: 0, o: 0, fit: 3, say: twice}
+  - in: {a: 1, b: 1, c: 1, d: 1}
+    out: {n: 0, h: -1, o: 0, fit: 2, say: two}
+  - in: {a: 3, b: 1, c: 2, d: 6}
+    out: {n: -1, h: 3, o: 6, fit: 0, say: far}

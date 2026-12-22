@@ -17,7 +17,7 @@ The [solubility]{.idx} of a solid is the mass of it that 100 g of water hold at 
 @fig:cry-solubility-five has the curves of five solids. Sugar needs an axis of its own, since hot water takes almost five times its own mass of it. Two of the others are weak acids that hardly dissolve in the cold. And table salt does something odd, or rather it does nothing: its line is nearly flat.
 
 ::: figure fig:cry-solubility-five {fig=f2-07-solubility-five width=1}
-Five solids in 100 g of water [@seidell1919]. For Epsom salt the curve counts only the $\ce{MgSO4}$ and not the water of the crystal. Look at the two scales: the curve of sugar stands far above the others.
+Five solids in 100 g of water [@seidell1919]. For Epsom salt the curve counts only the $\ce{MgSO4}$ and not the water of the crystal. Its line has corners, because the table has few rows and the solid at the bottom changes: it has seven waters in the cold, six above 48 °C and one above 68 °C. Look at the two scales: the curve of sugar stands far above the others.
 :::
 
 These numbers are old. Atherton Seidell printed them in 1919, and the measurements are older still: the sugar is from 1892, the benzoic acid from 1878. Do they still hold? For sugar, salt, Epsom salt and benzoic acid, the newer values that we found at 20 or 25 °C lie within 2 percent of the old ones. For salicylic acid the old value is about a tenth higher [@pubchemsolubility2026]. So trust the shapes, and do not trust a third digit.
