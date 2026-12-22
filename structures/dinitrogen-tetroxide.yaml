@@ -1,0 +1,16 @@
+# One of the drawings of this molecule: the two halves are drawn alike, each with one double bond to oxygen.
+id: dinitrogen-tetroxide
+name: dinitrogen tetroxide
+vi: dinitrogen tetroxide
+formula: N2O4
+smiles: "[N+](=O)([O-])[N+](=O)[O-]"
+layout: {by: hand, xy: [[0, 0], [-0.5, 0.866], [-0.5, -0.866], [1, 0], [1.5, 0.866], [1.5, -0.866]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of McClelland, Gundersen and Hedberg, 1972: N-N 1.782 angstrom, N-O 1.190 angstrom, angle O-N-O 135.4 degrees'
+  xyz:
+    - [0, 0, 0]
+    - [0.4516, 1.1010, 0]
+    - [0.4516, -1.1010, 0]
+    - [-1.7820, 0, 0]
+    - [-2.2336, 1.1010, 0]
+    - [-2.2336, -1.1010, 0]
