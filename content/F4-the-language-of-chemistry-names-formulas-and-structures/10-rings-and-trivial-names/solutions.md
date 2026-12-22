@@ -110,7 +110,7 @@ In 6 the numbers in the brackets must go from large to small.
 
 ::: solution exr:rin-find-the-ring
 1. In omeprazole the ring of six with one nitrogen is a pyridine. The other pair of rings shares two carbon atoms. Its ring of five has two nitrogen atoms with one carbon between them, as in imidazole.
-2. *4-Hydroxyphenyl* is a phenyl group with an OH at place 4, counted from the corner that is bonded to the rest. This is the far corner. The word *para* is even in the name para*cetamol*.
+2. *4-Hydroxyphenyl* is a phenyl group with an OH at place 4, counted from the corner that is bonded to the rest. This is the far corner. The word *para* is even in the name *para*cetamol.
 3. Write the numbers of @fig:rin-naphthalene on the frame. The methoxy group is at 6 and the acid chain at 2. Neither of them sits beside a shared atom. The name is 2-(6-methoxynaphthalen-2-yl)propanoic acid.
 4. The pyridine nitrogen has three bonds in its ring. So has one of the two in the ring of five. The other one has two single lines, and it needs the H.
 :::
