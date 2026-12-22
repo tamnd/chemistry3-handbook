@@ -39,6 +39,7 @@ $$ \ce{H2O2 -> H2O} \qquad \ce{I- -> I2} $$
 
 *Step 2. Balance those two elements.* One molecule of peroxide makes two of water, and two iodide ions make one molecule of iodine.
 
+<!-- chb:allow Q003 the text shows an equation whose charge is not balanced yet -->
 *Step 3. Balance oxygen with $\ce{H2O}$, then hydrogen with $\ce{H+}$.* We may add these, because acidic water has plenty of both. The first half needs two hydrogen atoms on the left: $\ce{H2O2 + 2H+ -> 2H2O}$. The second half needs nothing.
 
 *Step 4. Balance the charge with electrons.* Electrons are the only thing left to add. The first half has two plus on the left and none on the right, so two electrons go to the left. The second half has two minus on the left, so two electrons go to the right:
