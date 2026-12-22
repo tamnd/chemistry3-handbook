@@ -16,7 +16,7 @@ This book leaves out which substance it was and what was done with it. You do no
 The case as a line of time. The day of the accident is one mark on it.
 :::
 
-About three years before the accident, two other things went wrong in the same research groups. In one of them, somebody had used the wrong unit and made 30 grams of a solid, far more than was meant. The leader of the group noticed it in a meeting, and at once the 30 grams were divided into small parts. No one was hurt. The groups had seen it and went on working. Nobody outside them was told, and some of the students who came later first heard of it after 2010.
+About three years before the accident, two other things went wrong in the same research groups. In one of them, somebody had used the wrong unit and made 30 grams of a solid, far more than was meant. The leader of the group noticed it in a meeting, and at once the 30 grams were divided into small parts. No one was hurt. The groups had seen it and went on working. Nobody outside them was told, and some of the students first heard of it after the accident of 2010.
 
 In October 2008 a new project began. The two professors who led it set a limit: no more than 100 milligrams of such a solid at a time. That was a good rule. They said it to some of the students and expected them to pass it on. It was written down nowhere.
 
@@ -95,7 +95,7 @@ On paper both cases have the same two signatures. The factor of ten between them
 @fig:rsk-who-knew-what follows the messages. Each person in it had a piece of what was needed.
 
 ::: figure fig:rsk-who-knew-what {fig=f2-01-who-knew-what width=1}
-The ways of five messages. A broken arrow is a message that did not arrive, or arrived and changed nothing.
+The ways of five messages. A broken arrow is a message that did not arrive, or arrived as another number.
 :::
 
 The leaders knew the limit. The students knew the amount. The groups knew the story of the 30 grams. The people who inspected the laboratories had often found faults and had written them down, and often nothing was done. They could not close a laboratory, and they reported to the office for buildings and money. The weekly meetings were about results.
