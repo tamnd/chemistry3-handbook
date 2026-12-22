@@ -34,6 +34,8 @@ Cotton does not melt. But it can catch fire. A colleague in the same room put hi
 
 There was a shower for such a case in the room, and the person ran the other way, to the door. That is no fault of the person. Nobody whose clothes are on fire can stop to think where the shower is. The feet have to know the way before, and for this a group walks it together, again and again.
 
+Outside a laboratory there is no shower on the wall, but clothes can catch fire at a stove or a candle too. For this case the fire administration of the United States has a rule that every child can learn. If your clothes catch fire, stop. Drop to the ground, cover your face with your hands, and roll until the fire is out. A helper can smother the flames with a blanket [@usfastopdrop2026]. After that, call the emergency number, and cool the burn under running water for 20 minutes [@nhsburns2026].
+
 ::: misconception mis:air-experienced (After a hundred times one does not need the coat)
 In the first months one is careful, people say, and later one knows what one does. It is true that practice helps. In @sec:eha-who-does-it-right people with much experience made about half as many errors as beginners. But half is not none, and the coat is there for the one error that is left. Somebody who does a thing a hundred times as often gives that error a hundred times as many chances. The report says that in almost every laboratory of the university people worked without a coat. The safety office of the university knew it and called it "part of the culture". All these people had done it many times, and nothing had happened to them. This is how it felt safe.
 :::

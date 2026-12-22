@@ -132,3 +132,46 @@ def gas_bottle(c, x, y, w=0.95, h=3.6, cap=False, regulator=True, chain=None):
         c.circle((x + u, top + 0.68), 0.2, fill="white", color="ink", width=0.8)
         c.segment((x + u, top + 0.68), (x + u + 0.1, top + 0.78), color="#C0392B", width=0.8)
     return x + 0.66, top + 0.2
+
+
+def small_tap(c, p, is_open, r=0.24):
+    """A tap in a tube that lies flat: the bore lies along the tube, or across it."""
+    x, y = p
+    c.circle(p, r, fill=tint(STEEL, 0.35), color="ink", width=0.9)
+    if is_open:
+        c.segment((x - 0.92 * r, y), (x + 0.92 * r, y), color=FILL["gas"], width=4.0)
+    else:
+        c.segment((x, y - 0.75 * r), (x, y + 0.75 * r), color="white", width=4.0)
+
+
+def side_neck(c, p, r=0.62, stopper=True, turn=42):
+    """A second neck on a flask with its middle at p, on the right side; closed by a dark stopper or open."""
+    a = math.radians(turn)
+    u, v = (math.cos(a), math.sin(a)), (-math.sin(a), math.cos(a))
+
+    def q(s, t):
+        return p[0] + s * u[0] + t * v[0], p[1] + s * u[1] + t * v[1]
+
+    c.polygon([q(r - 0.08, -0.15), q(r + 0.34, -0.15), q(r + 0.34, 0.15), q(r - 0.08, 0.15)], fill="white", color=None)
+    for t in (-0.15, 0.15):
+        c.segment(q(r - 0.02, t), q(r + 0.34, t), color=GLASS, width=1.4)
+    if stopper:
+        c.polygon([q(r + 0.2, -0.11), q(r + 0.36, -0.21), q(r + 0.56, -0.21), q(r + 0.56, 0.21), q(r + 0.36, 0.21), q(r + 0.2, 0.11)], fill=BLACK, color="ink", width=0.6)
+
+
+def state(c, x, letter, supply=True, turned="gas", stopper=True, blocked=False):
+    """One state of a small line, 3.3 wide, for lab:air-follow-the-gas. The left tap lets gas in; the tap over the flask joins it to a tube; blocked closes the bubbler."""
+    low, high, s = 5.0, 5.75, 0.9
+    pipe(c, [(x + 0.62, low), (x + 0.62, low - 1.0)], fill=FILL["gas"], w=6.0)
+    bubbler(c, x + 0.62, low - 2.2, s=s, flow=False)
+    if blocked:
+        c.polygon([(x + 0.62 + 0.72 * s, low - 2.2 + 0.88 * s), (x + 0.62 + 1.0 * s, low - 2.2 + 0.88 * s), (x + 0.62 + 1.0 * s, low - 2.2 + 1.27 * s), (x + 0.62 + 0.72 * s, low - 2.2 + 1.27 * s)], fill=BLACK, color="ink", width=0.6)
+    station(c, x + 2.15, turned, low, high, 3.5, flask=0.55, inside="off")
+    side_neck(c, (x + 2.15, 0.55 + 0.62), stopper=stopper)
+    pipe(c, [(x + 0.05, low), (x + 2.85, low)], fill=FILL["gas"])
+    pipe(c, [(x + 1.2, high), (x + 2.95, high)], fill=FILL["vacuum"])
+    pipe(c, [(x + 2.65, 4.3), (x + 2.65, high - 0.13)], fill=FILL["vacuum"] if turned == "vacuum" else "white", w=7.0)
+    end(c, (x + 2.85, low))
+    end(c, (x + 1.2, high))
+    small_tap(c, (x + 0.22, low), supply)
+    c.text((x + 0.22, 6.0), rf"\textbf{{{letter}}}", gap=0)
