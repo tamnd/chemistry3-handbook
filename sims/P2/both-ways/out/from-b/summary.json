@@ -1,0 +1,34 @@
+{
+  "boxes": [
+    {
+      "mean_b": 66.712,
+      "mean_b_error": 0.20948,
+      "mean_b_law": 66.66667,
+      "molecules": 100,
+      "ratio": 2.00409,
+      "ratio_error": 0.0189,
+      "relative_spread": 0.046841,
+      "variance_b": 21.94094,
+      "variance_b_law": 22.22222
+    },
+    {
+      "mean_b": 6665.854,
+      "mean_b_error": 2.03719,
+      "mean_b_law": 6666.66672,
+      "molecules": 10000,
+      "ratio": 1.99927,
+      "ratio_error": 0.00183,
+      "relative_spread": 0.004555,
+      "variance_b": 2075.06682,
+      "variance_b_law": 2222.22221
+    }
+  ],
+  "command": "go run ./P2/both-ways -n 100,10000 -kf 0.2 -kb 0.1 -start 1 -end 60 -runs 500 -seed 1864 -out DIR",
+  "end_s": 60,
+  "kb_per_s": 0.1,
+  "kf_over_kb": 2,
+  "kf_per_s": 0.2,
+  "runs": 500,
+  "seed": 1864,
+  "start_b": 1
+}
