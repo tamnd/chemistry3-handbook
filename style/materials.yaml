@@ -215,6 +215,16 @@ tea-bag:
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
 
+paper-bag:
+  name: {en: "paper bag", vi: "túi giấy"}
+  words: {en: ["paper bag", "paper bags"], vi: ["túi giấy"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 10 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste paper", vi: "thùng giấy vụn"}
+  note: "Small bags of paper, for sandwiches or fruit. Never a plastic bag in its place, because it can stop the breath of a child."
+
 # The pharmacy kit: middle and up
 
 vitamin-c:
