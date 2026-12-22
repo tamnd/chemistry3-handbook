@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.62pt" height="175.61pt" viewBox="0 0 301.62 175.61">
 <!-- figure f3-01-lab-shuffled-class from figs/F3/f3-01-lab-shuffled-class.py, function lab_shuffled_class; fig:val-lab-shuffled-class -->
-<metadata id="m3-figure">{"name": "f3-01-lab-shuffled-class", "source": "figs/F3/f3-01-lab-shuffled-class.py", "function": "lab_shuffled_class", "labels": ["fig:val-lab-shuffled-class"], "sha256": "f16174ab5fa44586e11a9dce23c3065dcfc56c2d0ac0f0b7a835736380a9fa40", "kind": "graph", "alt": "Four rows of 24 dots on one axis from 0.069 to 0.083 millimetres. The dots of the class spread from 0.070 to 0.082. The dots of the three shuffles stand closer together around 0.077."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-lab-shuffled-class", "source": "figs/F3/f3-01-lab-shuffled-class.py", "function": "lab_shuffled_class", "labels": ["fig:val-lab-shuffled-class"], "sha256": "9b0bcd1aed61cb657a78532aac9f4aff7f7f729ad1af0a7b9a182f572df6403b", "kind": "graph", "alt": "Four rows of 24 short strokes on one axis from 0.069 to 0.083 millimetres. The strokes of the class spread from 0.070 to 0.082. The strokes of the three shuffles stand closer together around 0.077."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

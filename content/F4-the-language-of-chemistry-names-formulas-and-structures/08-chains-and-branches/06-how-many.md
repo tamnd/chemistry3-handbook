@@ -28,7 +28,7 @@ The search for the hexanes, from a chain of six to a chain of three. A place cou
 The five hexanes. Teal dots are the parent chain, and blue dots are the branches.
 :::
 
-The list is complete because the plan leaves no step out: each alkane has a longest chain, and we looked at all lengths. When somebody shows you a sixth one, ask for its name (@fig:chn-sixth).
+If you would like to find the five with your hands, @lab:chn-count-hexanes does it with clay. The list is complete because the plan leaves no step out: each alkane has a longest chain, and we looked at all lengths. When somebody shows you a sixth one, ask for its name (@fig:chn-sixth).
 
 ::: figure fig:chn-sixth {fig=f4-08-sixth-is-a-repeat width=1}
 Two drawings that look new. The band covers the longest chain, and the name is on the list already.
@@ -56,7 +56,7 @@ Where does the argument use that there is no ring? In the step backwards. A ring
 
 ## Ten carbons, twenty carbons {#sec:chn-growth}
 
-Five hexanes, nine heptanes, 18 octanes. @fig:chn-growth goes on to twenty carbons. We counted with a short program. Two chemists, Henze and Blair, had worked out the same numbers by hand in 1931 [@henze1931]. The two lists agree, except for one misprint in the old paper.
+Five hexanes, nine heptanes, 18 octanes. @fig:chn-growth goes on to twenty carbons. We counted with a short program. Two chemists, Henze and Blair, had worked out the same numbers by hand in 1931 [@henze1931]. The two lists agree, except for one misprint in the old paper. In @lab:chn-1931 you can find it yourself.
 
 ::: figure fig:chn-growth {fig=f4-08-growth width=1}
 The number of alkanes by the count of their carbons. Each line of the scale is ten times the one below.

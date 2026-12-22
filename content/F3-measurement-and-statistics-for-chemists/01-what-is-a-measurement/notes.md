@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The class of 24 girls that measured the paper left behind more than a mean. William Youden, a chemist at the National Bureau of Standards, printed all 96 results in a small book for schools, and he did not smooth anything [@youden1984, Table 2]. He says who read tenths of a millimetre and that most girls did not. He leaves the 0.0466 in the table with two stars beside it. Because of that you can do your own work with the numbers today.
+The class of 24 girls that measured the paper left behind more than a mean. William Youden, a chemist at the National Bureau of Standards, printed all 96 results in a small book for schools, and he did not smooth anything [@youden1984, Table 2]. He says that most of the girls did not estimate tenths of a millimetre, and that two or three read only whole ones [@youden1984, page 30]. He leaves the 0.0466 in the table with two stars beside it. Because of that you can do your own work with the numbers today.
 
 The words of this chapter are younger than you may think. People have computed with errors for a long time. To give the uncertainty as a number "is relatively new in the history of measurement", says the guide that most laboratories follow [@jcgm2008, 0.2]. In 1977 the highest committee for measurement saw that the countries did not agree on how to state a doubt. A list of questions went to 32 national laboratories. Of the 21 that answered, almost all wanted one common way, and they did not agree on which one [@jcgm2008, Foreword]. The guide grew out of this.
 :::
