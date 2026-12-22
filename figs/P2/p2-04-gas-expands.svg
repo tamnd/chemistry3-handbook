@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="97.75pt" viewBox="0 0 377.86 97.75">
 <!-- figure p2-04-gas-expands from figs/P2/p2-04-gas-expands.py, function gas_expands; fig:why-gas-expands -->
-<metadata id="m3-figure">{"name": "p2-04-gas-expands", "source": "figs/P2/p2-04-gas-expands.py", "function": "gas_expands", "labels": ["fig:why-gas-expands"], "sha256": "43db9fa0ad727cb2539a2808064df577a46333209994e9546bfce73756319633", "kind": "particles", "alt": "Four pictures of a box with 40 particles. First a wall in the middle holds all 40 on the left. After the wall is gone the numbers on the left and on the right become 34 and 6, then 24 and 16, then 22 and 18."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-gas-expands", "source": "figs/P2/p2-04-gas-expands.py", "function": "gas_expands", "labels": ["fig:why-gas-expands"], "sha256": "a25c311090e2c209e30686694f85f781b9a38e9a3da83bb7633636d677b94614", "kind": "particles", "alt": "Four pictures of a box with 40 particles. First a wall in the middle holds all 40 on the left. After the wall is gone the numbers on the left and on the right become 34 and 6, then 24 and 16, then 22 and 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

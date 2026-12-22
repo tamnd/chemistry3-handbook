@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.82pt" height="152.61pt" viewBox="0 0 375.82 152.61">
 <!-- figure p2-04-direction-table from figs/P2/p2-04-direction-table.py, function direction_table; fig:why-direction-table -->
-<metadata id="m3-figure">{"name": "p2-04-direction-table", "source": "figs/P2/p2-04-direction-table.py", "function": "direction_table", "labels": ["fig:why-direction-table"], "sha256": "1b5805422ea2011786cf229cc5454394a10e1415a05bb83a16cf09be273a8893", "kind": "graph", "alt": "Seven changes that run by themselves, with bars for the energy of the system in kilojoules for each mole. Down: hydrogen burns, minus 286; water freezes at minus 10 degrees, minus 6. No change: a dye spreads, a gas fills an empty flask. Up: ice melts at 25 degrees, plus 6; the salt of a cold pack dissolves, plus 26; water dries up, plus 44."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-direction-table", "source": "figs/P2/p2-04-direction-table.py", "function": "direction_table", "labels": ["fig:why-direction-table"], "sha256": "ee4aac2728778dce4f4994f520ed7ee18dd6f744c168cb0f5fc89a9945f79286", "kind": "graph", "alt": "Seven changes that run by themselves, with bars for the energy of the system in kilojoules for each mole. Down: hydrogen burns, minus 286; water freezes at minus 10 degrees, minus 6. No change: a dye spreads, a gas fills an empty flask. Up: ice melts at 25 degrees, plus 6; the salt of a cold pack dissolves, plus 26; water dries up, plus 44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

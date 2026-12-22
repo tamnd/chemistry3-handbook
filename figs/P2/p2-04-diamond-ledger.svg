@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.21pt" height="130.55pt" viewBox="0 0 295.21 130.55">
 <!-- figure p2-04-diamond-ledger from figs/P2/p2-04-diamond-ledger.py, function diamond_ledger; fig:why-diamond-ledger -->
-<metadata id="m3-figure">{"name": "p2-04-diamond-ledger", "source": "figs/P2/p2-04-diamond-ledger.py", "function": "diamond_ledger", "labels": ["fig:why-diamond-ledger"], "sha256": "2a84b2b73f917a2dee19a657e38e68c8caf5cdd92eac51fa599e3fc973bc4937", "kind": "energy-profile", "alt": "Two levels with a wall between them. Diamond is on the left, 2.90 kilojoules for each mole above graphite on the right. The top of the wall is torn off and has a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-diamond-ledger", "source": "figs/P2/p2-04-diamond-ledger.py", "function": "diamond_ledger", "labels": ["fig:why-diamond-ledger"], "sha256": "013981dffb74af2eefe4f921dc2b31424e0717a7e6edea52b79ab17251c1d3b5", "kind": "energy-profile", "alt": "Two levels with a wall between them. Diamond is on the left, 2.90 kilojoules for each mole above graphite on the right. The top of the wall is torn off and has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

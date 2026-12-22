@@ -3,62 +3,11 @@
 import math
 import random
 
-from _p2_04 import DH_FUS, WATER, cube
+from _p2_04 import DH_FUS, R_OXYGEN, STEP, WATER, cube, hydrogens, in_the_net, sites
 
 from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 from chb.figlib import particles as pt
-
-A = 1.42                 # the step between two neighbours in the drawn layer of ice
-R = 0.42                 # the radius of an oxygen atom
-N = 14
-
-
-def sites():
-    """Three hexagons in a row: 14 places, each one with two or three neighbours, as in a layer of ice."""
-    w = A * math.sqrt(3) / 2
-    out = set()
-    for k in range(3):
-        for i in range(6):
-            a = math.radians(30 + 60 * i)
-            out.add((round(2 * w * k + A * math.cos(a), 6), round(A * math.sin(a), 6)))
-    assert len(out) == N
-    return sorted(out)
-
-
-def hydrogens(places, seed=3):
-    """The angles of the two hydrogen atoms of each molecule. Each one points along a line of the net, and no line has
-    two. The net has room for 26 of the 28, so two molecules point one hydrogen at the reader (None)."""
-    rnd = random.Random(seed)
-    for _ in range(100000):
-        used, out, up = set(), [], 0
-        for x, y in places:
-            near = {round(math.degrees(math.atan2(q - y, p - x))) % 360: frozenset(((x, y), (p, q)))
-                    for p, q in places if 0 < math.hypot(p - x, q - y) < 1.1 * A}
-            rays = [a for a in (min(near) % 120 + 120 * k for k in range(3)) if near.get(a, 0) not in used]
-            rnd.shuffle(rays)
-            rays = rays[:2]
-            up += 2 - len(rays)
-            if not rays or up > 2:
-                break
-            used |= {near[a] for a in rays if a in near}
-            out.append(sorted(rays) if len(rays) == 2 else [rays[0], None])
-        else:
-            if up == 2:
-                return out
-    raise RuntimeError("no arrangement found")
-
-
-def in_the_net(c, p, angles):
-    """One molecule of the net: hydrogen atoms that point at neighbours, or at the reader."""
-    r = 0.62 * R
-    for a in angles:
-        if a is not None:
-            ch.atom(c, (p[0] + 1.18 * R * math.cos(math.radians(a)), p[1] + 1.18 * R * math.sin(math.radians(a))),
-                    "H", r=r, show="mark")
-    ch.atom(c, p, "O", r=R, show="mark")
-    if None in angles:
-        ch.atom(c, p, "H", r=r, show="mark")
 
 
 @figure("p2-04-three-views-melting", size=(FULL, 2.75), panels=3, kind="three-views",
@@ -72,15 +21,15 @@ def three_views_melting(see, do, symbols):
     cube(see, 3.7, 2.2, 2.2, 1.0)
 
     places = sites()
-    w = A * math.sqrt(3) / 2
+    w = STEP * math.sqrt(3) / 2
     for (x, y), a in zip(places, hydrogens(places), strict=True):
         in_the_net(do, (5 - 2 * w + x, 7.6 + y), a)
     do.arrow((5, 5.35), (5, 4.6), color="muted")
     rnd = random.Random(5)
-    spots, _top = pt.pour([0.66] * N, 0.3, 9.7, 0.3, seed=9, filled=0.7)
-    assert len(spots) == N
+    spots, _top = pt.pour([0.66] * 14, 0.3, 9.7, 0.3, seed=9, filled=0.7)
+    assert len(spots) == 14
     for p in spots:
-        ch.molecule(do, p, "H2O", r=R, turn=rnd.uniform(0, 360))
+        ch.molecule(do, p, "H2O", r=R_OXYGEN, turn=rnd.uniform(0, 360))
 
     s = symbols
     s.label((5, 9.0), r"\mathrm{H_2O(s)} \rightarrow \mathrm{H_2O(l)}", pos="center")
