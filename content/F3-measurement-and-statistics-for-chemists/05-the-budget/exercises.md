@@ -83,7 +83,7 @@ A result depends on the density of water, and this changes by the share $\beta$ 
 :::
 
 ::: exercise exr:bud-oil-for-forty-dollars {level=3 kind=context}
-You want the density of cooking oil to 0.3 percent, and you have 40 dollars. A shop has a scale with a step of 0.01 g for 20 dollars, a flask with a ring on its neck at 100 mL for 15, a syringe of 10 mL for 1, a thermometer that is good to ±1 °C for 5, and a litre jug for 8. The neck of the flask is 1.2 cm wide. Take as given that oil gets lighter by 0.07 percent for each degree. Write a plan with its budget *before* you buy anything.
+You want the density of cooking oil to 0.3 percent, and you have 40 dollars. A shop has these five things: a scale with a step of 0.01 g for 20 dollars, and a flask with a ring on its neck at 100 mL for 15. A syringe of 10 mL costs 1 dollar, a thermometer that is good to ±1 °C costs 5, and a litre jug 8. The neck of the flask is 1.2 cm wide. Take as given that oil gets lighter by 0.07 percent for each degree. Write a plan with its budget *before* you buy anything.
 :::
 
 ::: exercise exr:bud-two-budgets {level=3 kind=context}

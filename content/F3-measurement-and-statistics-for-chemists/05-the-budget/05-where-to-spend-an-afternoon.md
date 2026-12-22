@@ -34,8 +34,7 @@ Two rows of the table end at nearly the same place. One needs a balance that you
 
 Ten new coins of one euro have a mass of 75.2 g (@sec:what-repeating-cannot-do). The 2000 coins of that section scatter by 0.03 g each, so ten of them are good to 0.1 g, or 0.14 percent. The steps of the display add 0.05 percent. Together that is 0.15 percent. This beats our guess of ±2 percent by far.
 
-Now put them on the scale. In our simulated run it shows 76.3 g (@fig:bud-ten-coins). That is more than it should show, by the factor
-<!-- chb:allow U003 a factor without a unit -->
+Now they go on the scale. In our simulated run it shows 76.3 g (@fig:bud-ten-coins). That is more than it should show, by the factor
 $$ \frac{76.3}{75.21} = 1.0145. $$
 
 ::: figure fig:bud-ten-coins {fig=f3-05-ten-coins width=0.95}
@@ -53,8 +52,7 @@ One more thing goes into this without a word. The coins have 75 g and the water 
 
 The marks have 2.31 percent, and no work on the scale can bring the total below that. Must you live with it?
 
-Not if you change the question. Suppose you want to know the density of salt water. Take the same syringe, the same marks and the same scale, and do the five fills a second time. If the mark lets 2 percent too much water in, it lets 2 percent too much salt water in. Divide one display by the other, and the mark is gone:
-<!-- chb:allow U003 the ratio of two displays has no unit -->
+Not if you change the question. Suppose you want to know the density of salt water. You do the five fills a second time, with the same syringe, the same marks and the same scale. If the mark lets 2 percent too much water in, it lets 2 percent too much salt water in. Divide one display by the other, and the mark is gone:
 $$ \frac{\rho_\mathrm{salt}}{\rho_\mathrm{water}} = \frac{D_\mathrm{salt}}{D_\mathrm{water}}. $$ {#eq:bud-ratio}
 
 The factor of the scale goes the same way, and so does the push of the air, nearly. What stays is what changes from one cup to the next: the hand and the steps, once for each cup. You see it in @fig:bud-salt-over-water.
@@ -87,7 +85,7 @@ And what does *not* cancel? Whatever treats the two liquids in different ways. O
 ## Not only for syringes {#sec:bud-vinegar}
 
 ::: example ex:bud-vinegar (What to repair in a titration)
-In Volume P2 you found 5.01 g of ethanoic acid in 100 mL of vinegar, with five lines in the budget (@sec:how-much-acid-is-in-the-vinegar). In percent they are: burette 0.24, pipette 0.24, vinegar 0.20, flask 0.10, and the label on the sodium hydroxide 0.50. Together this is 0.64 percent. What should the laboratory buy?
+In Volume P2 you found 5.01 g of ethanoic acid in 100 mL of vinegar, with five lines in the budget (@lab:sol-vinegar). In percent they are: burette 0.24, pipette 0.24, vinegar 0.20, flask 0.10, and the label on the sodium hydroxide 0.50. Together this is 0.64 percent. What should the laboratory buy?
 
 - *A burette that is twice as good.* The first line falls to 0.12, and the total to 0.61.
 - *A flask that is twice as good.* The total stays at 0.64.

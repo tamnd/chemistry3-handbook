@@ -10,7 +10,7 @@ A kitchen jug has a line at 500 mL. How well do you know the density of the wate
 
 Write down your guess before you start: my density will differ from the table by less than ______ percent, because ______.
 
-::: lab lab:bud-density (The density of your water) {kind=home kit=kitchen,measuring materials="water, salt 50 g, measuring-jug 1 piece"}
+::: lab lab:bud-density (The density of your water) {kind=home kit=kitchen,pharmacy,measuring materials="water, salt 50 g, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
 You fill a jug ten times with water and five times with salt water. It takes about an hour. A child can take part with an adult.
 
@@ -18,7 +18,7 @@ You fill a jug ten times with water and five times with salt water. It takes abo
 
 Read this first. The lab uses water and table salt, and the trouble comes from wet floors, from the scale and from its battery.
 
-- **Wear:** old clothes and shoes that do not slip. A towel lies in front of the sink. Wipe up water on the floor at once, before the next filling.
+- **Wear:** old clothes, and shoes that do not slip. In part three each person wears safety glasses, because salt water that splashes stings in the eye. A towel lies in front of the sink. Wipe up water on the floor at once, before the next filling.
 - **The jug:** use one of plastic. The water has the temperature of the room, never hot.
 - **The scale:** use one that runs on a battery. Water and the socket stay apart, so a scale with a cable does not take part. The jug is filled at the sink, never on the scale, and it is dried on the outside before it goes on the pan. Do not put more on the scale than the largest load that is printed on it.
 - **The battery:** small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
@@ -28,16 +28,16 @@ Read this first. The lab uses water and table salt, and the trouble comes from w
 
 :::
 
-**On the table.** A kitchen scale with a step of 1 g that can carry at least 1 kg. A plastic jug with a mark at 500 mL. A ruler, a teaspoon, a towel, a thermometer for the room. Two large bowls. Two litres of tap water that have stood in the room for an hour. For part three: 50 g of table salt.
+**On the table.** A kitchen scale with a step of 1 g that can carry at least 1 kg. A plastic jug with a mark at 500 mL. A ruler, a teaspoon, a towel, a thermometer for the room. Two large bowls. Two litres of tap water that have stood in the room for an hour. For part three: 50 g of table salt and safety glasses.
 
 **Part one, the budget.** You need a pencil, the ruler and the empty jug.
 
 1. Measure how wide the jug is inside, at the height of the mark. For a width $w$, one millimetre of height holds $\pi w^2/4 \times 0.1$ cm of water. With $w = 10$ cm this is 7.9 mL (@fig:bud-lab-parallax-jug).
-2. Copy the empty table below, and fill in what you know about each line. Turn each limit into $u_i$ with @eq:bud-flat, and give it in percent of 500 mL or 500 g.
+2. Copy the table below without our numbers, and fill in what you know about each line. Turn each limit into $u_i$ with @eq:bud-flat, and give it in percent of 500 mL or 500 g.
 3. Compute the total. Mark the lines that change from one filling to the next.
 
 ::: figure fig:bud-lab-parallax-jug {fig=f3-05-lab-parallax-jug width=0.9}
-The same millimetre in two vessels. In a jug that is 10 cm wide it holds 7.9 mL, and that is 1.6 percent of 500 mL. In a syringe that is 1.5 cm wide it holds 0.18 mL.
+The same millimetre in two vessels. In a jug that is 10 cm wide it holds 7.9 mL, and that is 1.6 percent of 500 mL. In the narrow barrel of Chapter 4, 1.5 cm wide, it holds 0.18 mL.
 :::
 
 | Line | What we know | How do we know? | $u_i$, percent | Changes each time? |
@@ -63,7 +63,7 @@ These are our numbers for a jug that is 10 cm wide. Yours will be different, and
 The way of the jug: it is filled at the sink, dried on the outside, and only then weighed. The displays are simulated.
 :::
 
-**Part three, salt water.** Weigh 50 g of salt and 950 g of water into the second bowl, in two portions if your scale ends at 1 kg. Stir until you see no more salt. Rinse the jug with a little of this salt water, and pour the rinse into the sink. Then do steps 2 to 4 five times with the salt water.
+**Part three, salt water.** Put on the safety glasses. Weigh 50 g of salt and 950 g of water into the second bowl, in two portions if your scale ends at 1 kg. Stir until you see no more salt. Rinse the jug with a little of this salt water, and pour the rinse into the sink. Then do steps 2 to 4 five times with the salt water.
 
 :::
 
@@ -76,7 +76,11 @@ The way of the jug: it is filled at the sink, dried on the outside, and only the
 **The symbols:** with the factor for the air of @eq:tru-air,
 <!-- chb:allow U003 the factor 1.00105 has no unit -->
 $$ \rho = \frac{D - J}{V} \times 1.00105. $$ {#eq:bud-jug}
-Each letter has its line in the budget: $D$ and $J$ the steps and the factor of the scale, $V$ the mark and the eye. The temperature has a line and no letter.
+Each letter has its line in the budget: $D$ and $J$ the steps and the factor of the scale, $V$ the mark and the eye. The temperature has a line and no letter. @fig:bud-lab-three-views has the three together.
+
+::: figure fig:bud-lab-three-views {fig=f3-05-lab-three-views width=1}
+Three views of the last spoon of water. The surface stands one millimetre too high, and this is almost 8 g more on the scale. No single molecule can tell you that it is one too many. The formula keeps $V$ at 500 mL, so the density comes out too large by 1.6 percent. Particles not to scale.
+:::
 
 ## The analysis
 
@@ -95,7 +99,11 @@ Ten times the work took the total from 1.87 to 1.66 percent.
 | --------------------- | ------- | ------- | ------- | ------- | ------- |
 | Density of water, g/mL | 0.9997 | 0.9991 | 0.9982 | 0.9970 | 0.9956 |
 
-The values are from [@nistfluid2026]. From 10 to 30 °C they change by 0.4 percent. A jug cannot see that.
+The values are from [@nistfluid2026]. From 10 to 30 °C they change by 0.4 percent. A jug cannot see that (@fig:bud-lab-temperature).
+
+::: figure fig:bud-lab-temperature {fig=f3-05-lab-temperature width=0.85}
+The density of water between 10 and 30 °C, and the total of the budget for ten fillings, 1.66 percent on each side. The bend of the curve is lost in the band. Data: [@nistfluid2026].
+:::
 
 @fig:bud-lab-ten-fills has our simulated run. The program was given a jug whose mark is 4 mL too low, a scale that shows 1.5 percent too much, and an eye that scatters by 4.2 mL.
 
@@ -133,11 +141,15 @@ What to do with the gap between your result and the table. The limits of 1 and 3
 
 These are the causes that we expect, because nobody has sent us a result yet. Most of them give a gap of more than 3 percent.
 
-- **The density is near 0.6 or 0.8 g/mL.** You used a line for flour or sugar. These lines count grams of powder and not millilitres.
-- **It is far too large, by 10 percent or more.** You forgot to subtract the jug, or the scale was set to zero before the last filling was poured out.
+- **The density is far too large, by 15 percent or more.** Perhaps you used a line for sugar or flour. These lines count grams of powder and not millilitres. A loose powder has much air in it and takes more room than the same mass of water, so its line stands higher (@fig:bud-lab-wrong-line).
+- **It is far too large, and you used the right line.** You forgot to subtract the jug, or the scale was set to zero before the last filling was poured out.
 - **All numbers are strange.** Look at the unit in the display. Many scales can show ounces or "mL", and one touch changes it. A weak battery can also make a scale walk.
 - **The masses fall from the first filling to the tenth.** Look at the empty scale. Water on the pan, or a zero that walks, does this.
 - **The salt water is not heavier.** The salt lies at the bottom of the bowl. Stir again, and look with a lamp from the side.
+
+::: figure fig:bud-lab-wrong-line {fig=f3-05-lab-wrong-line width=0.8}
+Three lines with the number 500 on one jug. Only the line for millilitres fits the formula. The heights for sugar and flour are drawn by us as examples.
+:::
 
 ## Change one thing
 
