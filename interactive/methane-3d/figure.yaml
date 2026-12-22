@@ -1,0 +1,58 @@
+# P2, chapter 3. The four molecules of a methane flame, to turn, with the price of their electron pairs. The places of the
+# atoms are those of structures/methane.yaml, oxygen.yaml, carbon-dioxide.yaml and water.yaml. The prices come from
+# thermo/nbs270.yaml, in kJ/mol. The still picture is figs/P2/p2-03-methane-3d.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule: 1 methane, 2 oxygen, 3 carbon dioxide, 4 water", vi: "Phân tử: 1 methane, 2 oxygen, 3 carbon dioxide, 4 nước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: pairs
+    label: {en: "Shared electron pairs", vi: "Số cặp electron chung"}
+    unit: ""
+    digits: 0
+  - key: whole
+    label: {en: "Price of the whole molecule", vi: "Giá của cả phân tử"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: each
+    label: {en: "Price of each pair", vi: "Giá của mỗi cặp"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  methane:
+    en: "Four single bonds, one pair in each. They cost about as much as the bonds that form later."
+    vi: "Bốn liên kết đơn, mỗi liên kết một cặp. Chúng tốn gần bằng các liên kết sẽ hình thành sau đó."
+  oxygen:
+    en: "One double bond, two pairs. No other pair in this flame is so cheap."
+    vi: "Một liên kết đôi, hai cặp. Không cặp nào khác trong ngọn lửa này rẻ như vậy."
+  dioxide:
+    en: "Two double bonds on one line, four pairs. Each pays much more than a pair of oxygen has cost."
+    vi: "Hai liên kết đôi trên một đường thẳng, bốn cặp. Mỗi cặp trả nhiều hơn hẳn giá một cặp của oxygen."
+  water:
+    en: "Two single bonds, and they pay the most of all."
+    vi: "Hai liên kết đơn, và chúng trả nhiều nhất."
+checks:
+  - in: {pick: 1}
+    out: {pairs: 4, whole: 1663.37, each: 415.8425, say: methane}
+  - in: {pick: 2}
+    out: {pairs: 2, whole: 498.34, each: 249.17, say: oxygen}
+  - in: {pick: 3}
+    out: {pairs: 4, whole: 1608.53, each: 402.1325, say: dioxide}
+  - in: {pick: 4}
+    out: {pairs: 2, whole: 926.93, each: 463.465, say: water}
