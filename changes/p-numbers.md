@@ -1,0 +1,1 @@
+- Changed: large numbers have one form in P1 and P2: a comma from 10,000 on, no sign in a number of four digits, and narrow spaces only in long constants. The rule is in docs/writing.md and docs/languages.md.

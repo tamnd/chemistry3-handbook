@@ -4,7 +4,7 @@ title: The line of Arrhenius
 
 Can you foretell how fast a reaction goes at a temperature where nobody has measured it? With the picture of the last section you can try.
 
-@fig:fas-k-against-t shows what Daniels and Johnston found for $\ce{N2O5}$ at six temperatures. From 0 to 65 °C the rate constant grows about 6,000 times. On this graph most of the points lie on the floor. You could not read a value at 0 °C from it, and you could not guess one at 75 °C. We need another graph.
+@fig:fas-k-against-t shows what Daniels and Johnston found for $\ce{N2O5}$ at six temperatures. From 0 to 65 °C the rate constant grows about 6000 times. On this graph most of the points lie on the floor. You could not read a value at 0 °C from it, and you could not guess one at 75 °C. We need another graph.
 
 ::: figure fig:fas-k-against-t {fig=p2-06-k-against-t width=0.8}
 The rate constants of $\ce{N2O5}$ from 0 to 65 °C [@daniels1921], with the line of the Arrhenius equation through them.

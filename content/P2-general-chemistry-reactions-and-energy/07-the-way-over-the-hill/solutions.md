@@ -193,7 +193,7 @@ About $10^{15}$ molecules, or 1.5 nmol. They weigh about 0.3 mg together, less t
 :::
 
 ::: solution exr:cat-how-many-catalases
-17.6 mmol are $\qty{1.06e22}{}$ molecules. In 60 s this makes $\qty{1.8e20}{}$ in each second. Divided by 200,000 it gives $\qty{9e14}{}$ molecules of catalase, which is $\qty{1.5e-9}{mol}$. One mole of catalase has $4 \times 500 \times 110$ g, or 220 kg. So the enzyme weighs $\qty{3.2e-4}{g}$, and half a gram of yeast is 1,500 times as much. The estimate may be wrong by a factor of ten. We do not know how fast the catalase of yeast works at this concentration, and the peroxide has to get into the cells first.
+17.6 mmol are $\qty{1.06e22}{}$ molecules. In 60 s this makes $\qty{1.8e20}{}$ in each second. Divided by 200,000 it gives $\qty{9e14}{}$ molecules of catalase, which is $\qty{1.5e-9}{mol}$. One mole of catalase has $4 \times 500 \times 110$ g, or 220 kg. So the enzyme weighs $\qty{3.2e-4}{g}$, and half a gram of yeast is 1500 times as much. The estimate may be wrong by a factor of ten. We do not know how fast the catalase of yeast works at this concentration, and the peroxide has to get into the cells first.
 :::
 
 ::: answer exr:cat-dietz

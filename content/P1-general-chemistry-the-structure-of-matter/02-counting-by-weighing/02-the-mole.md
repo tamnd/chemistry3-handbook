@@ -16,7 +16,7 @@ $$ N = \frac{a \times \qty{1}{g}}{a \times \qty{1}{u}} = \frac{\qty{1}{g}}{\qty{
 The factor $a$ cancels. So the number does not depend on the atom.
 :::
 
-This is the number of the row: 602 200 000 000 000 000 000 000. It is not a secret of nature. It says how many times 1 u goes into 1 g, as 1000 says how many times a gram goes into a kilogram. If chemists had weighed in ounces, their number would be another one, and the atoms would be the same.
+This is the number of the row: 602,200,000,000,000,000,000,000. It is not a secret of nature. It says how many times 1 u goes into 1 g, as 1000 says how many times a gram goes into a kilogram. If chemists had weighed in ounces, their number would be another one, and the atoms would be the same.
 
 Look at it on a ruler in @fig:mol-gram-bridge. Each step to the right makes the mass ten times larger. The arrow is the factor of @eq:mol-gram-bridge. It has one length, for the light atom and for the heavy one. It starts among masses that nobody can feel, and ends where a kitchen scale works.
 

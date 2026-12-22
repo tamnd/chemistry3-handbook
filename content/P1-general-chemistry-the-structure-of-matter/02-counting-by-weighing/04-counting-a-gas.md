@@ -97,7 +97,7 @@ The map with numbers, for 5.00 g of carbon dioxide. Every road starts or ends at
 Now the ruler. Measure your room. We take one that is 5 m long, 4 m wide and 2.5 m high.
 
 ::: example ex:mol-room (What does the air in a room weigh?)
-The volume is $5 \times 4 \times 2.5 = 50$ m³, which is 50 000 L. The amount of gas is
+The volume is $5 \times 4 \times 2.5 = 50$ m³, which is 50,000 L. The amount of gas is
 $$ n = \frac{V}{V_\mathrm{m}} = \frac{\qty{50000}{L}}{\qty{24.79}{L/mol}} = \qty{2.0e3}{mol}. $$
 Air is a mixture, mostly $\ce{N2}$ and $\ce{O2}$, and one mole of it weighs 28.97 g [@williams2024]. So
 $$ m = n\,M = \frac{\qty{50000}{L}}{\qty{24.79}{L/mol}} \times \qty{28.97}{g/mol} = \qty{5.8e4}{g}. $$

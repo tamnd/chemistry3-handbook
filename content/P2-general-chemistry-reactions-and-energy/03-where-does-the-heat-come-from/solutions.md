@@ -172,7 +172,7 @@ The amount is $10.0/101.10 = 0.0989$ mol.
 :::
 
 ::: solution exr:hea-car
-1. The petrol gives $30\,000 \times 47.9 = 1.437 \times 10^6$ kJ. Hydrogen needs $1.437 \times 10^6/141.8 = 1.013 \times 10^4$ g, or 10.1 kg, a third of the mass.
+1. The petrol gives $30{,}000 \times 47.9 = 1.437 \times 10^6$ kJ. Hydrogen needs $1.437 \times 10^6/141.8 = 1.013 \times 10^4$ g, or 10.1 kg, a third of the mass.
 2. This is $1.013 \times 10^4/2.016 = 5.02 \times 10^3$ mol. At 25 °C and 1 bar one mole takes 24.8 L, so the volume is 125 m³. That is a flat of 50 m² with a ceiling at 2.5 m.
 3. In 200 L, or 0.200 m³, the pressure is $125/0.200 = 620$ times as large, about 620 bar. At such a pressure the molecules fill a part of the space themselves, and the ideal gas law is only a first guess. The real pressure is higher.
 4. The figure compares heat for each gram of fuel. A car also carries the tank, and a tank for hundreds of bar is heavy. It needs space, and hydrogen has to be made first, because the Earth has no wells of it that could feed all cars. And a motor does not turn all heat into motion. None of this is in the bar.
@@ -194,7 +194,7 @@ About 300 matches, give or take a factor of two. The power of the tea light is a
 :::
 
 ::: solution exr:hea-candle-match
-A match has a mass of about 0.1 g, and wood gives 18.7 kJ/g, so one match gives 1.9 kJ. A tea light holds about 12 g of wax. Wax is made of long chains of carbon and hydrogen with hardly any oxygen, like octane, so take 48 kJ/g. That makes 570 kJ, as much as $570/1.9 = 300$ matches. Four hours are 14 400 s, and $570\,000/14\,400 = 40$ W.
+A match has a mass of about 0.1 g, and wood gives 18.7 kJ/g, so one match gives 1.9 kJ. A tea light holds about 12 g of wax. Wax is made of long chains of carbon and hydrogen with hardly any oxygen, like octane, so take 48 kJ/g. That makes 570 kJ, as much as $570/1.9 = 300$ matches. Four hours are 14,400 s, and $570{,}000/14{,}400 = 40$ W.
 
 Did you guess ten matches, or fifty? Most of the difference comes from the mass, a factor of 120. The kind of fuel adds only a factor of 2.6. Our masses are from memory. Put a tea light on a kitchen scale if you want to do better.
 :::
@@ -282,7 +282,7 @@ And $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, so $\theta_\mathrm{max} 
 :::
 
 ::: answer exr:hea-hot-flame
-1. 7,690 K. 2. 11,650 K. 3. 2,500 K and 3,320 K. 5. One gram of ethyne makes fewer molecules of product, so there is less to warm.
+1. 7690 K. 2. 11,650 K. 3. 2500 K and 3320 K. 5. One gram of ethyne makes fewer molecules of product, so there is less to warm.
 :::
 
 ::: hint exr:hea-hot-flame
@@ -290,8 +290,8 @@ Write $\Delta H^\circ + C_p\,\Delta T = 0$, where $C_p$ belongs to all the gas t
 :::
 
 ::: solution exr:hea-hot-flame
-1. From $\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)}$ come one $\ce{CO2}$ and two waters, with $C_p = 37.11 + 2 \times 33.58 = 104.27$ J/K. The rise is $802\,340/104.27 = 7.69 \times 10^3$ K.
-2. From $\ce{C2H2(g) + 5/2 O2(g) -> 2CO2(g) + H2O(g)}$ come $C_p = 2 \times 37.11 + 33.58 = 107.80$ J/K. The rise is $1\,255\,570/107.80 = 1.165 \times 10^4$ K.
+1. From $\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)}$ come one $\ce{CO2}$ and two waters, with $C_p = 37.11 + 2 \times 33.58 = 104.27$ J/K. The rise is $802{,}340/104.27 = 7.69 \times 10^3$ K.
+2. From $\ce{C2H2(g) + 5/2 O2(g) -> 2CO2(g) + H2O(g)}$ come $C_p = 2 \times 37.11 + 33.58 = 107.80$ J/K. The rise is $1{,}255{,}570/107.80 = 1.165 \times 10^4$ K.
 3. Each $\ce{O2}$ brings $78/21 = 3.71$ $\ce{N2}$. For methane these are 7.43 mol with 216.3 J/K, so $C_p = 320.6$ J/K, and the rise is 2500 K. For ethyne it is 9.29 mol with 270.4 J/K, $C_p = 378.2$ J/K, and 3320 K. The nitrogen does not burn, but it has to be warmed. It takes two thirds of the heat of methane. This is why people weld with oxygen from a bottle.
 4. First, $C_p$ is not constant. Hot molecules also vibrate, and they need more energy for each kelvin, so the real rise is smaller. Second, at some thousand kelvin the molecules do not stay whole. A part of $\ce{CO2}$ and $\ce{H2O}$ falls apart, and to break these bonds takes back a part of the heat. At 7000 K there would be hardly any water left. (A real flame also gives off light and heat to all sides.)
 5. The temperature asks how much heat there is for each molecule that must be warmed. In both flames one molecule of fuel makes three molecules of product, and their heat capacities are nearly the same, 104 and 108 J/K. But 1 g of methane is 0.0623 mol and makes 0.187 mol of product. 1 g of ethyne is only 0.0384 mol and makes 0.115 mol. So nearly the same heat goes into fewer molecules. In air the difference is smaller, because each molecule of ethyne needs more oxygen, and with it comes more nitrogen.

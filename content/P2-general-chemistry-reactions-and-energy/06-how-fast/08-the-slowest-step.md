@@ -46,9 +46,9 @@ The clock has other rate laws, but the same thing happens there. In the program 
 
 ## The slow step is not always the first {#sec:fas-not-the-first}
 
-In @mech:fas-n2o5 the first step has to break a bond. Is it the slow one? Compare two constants at 25 °C. An $\ce{N2O5}$ molecule breaks with the constant 0.044 per second, in nitrogen at 1 bar, computed from [@atkinson2004, page 1591]. But the gas goes away with only $3.38 \times 10^{-5}$ per second [@daniels1921]. The ratio is 1,300.
+In @mech:fas-n2o5 the first step has to break a bond. Is it the slow one? Compare two constants at 25 °C. An $\ce{N2O5}$ molecule breaks with the constant 0.044 per second, in nitrogen at 1 bar, computed from [@atkinson2004, page 1591]. But the gas goes away with only $3.38 \times 10^{-5}$ per second [@daniels1921]. The ratio is 1300.
 
-So for each molecule that is lost for good, 1,300 break. Nearly all of them are put together again. The first step runs all the time, back and forth, and the reaction waits for step 2. This step is slow for another reason than a high barrier: its partner $\ce{NO3}$ is rare.
+So for each molecule that is lost for good, 1300 break. Nearly all of them are put together again. The first step runs all the time, back and forth, and the reaction waits for step 2. This step is slow for another reason than a high barrier: its partner $\ce{NO3}$ is rare.
 
 Now look at the law once more, $r = k_2 K\,[\ce{N2O5}]$. It has the constant of step 2 and the constants of step 1, which comes before it. Step 3 comes after it and is not there. This holds in general when one step is much slower than the others. The rate depends on the slow step and on what comes before it. A step after it does not count, however fast it is.
 
@@ -66,10 +66,10 @@ The program puts a few molecules of vitamin C and the iodide that belongs to the
 The clock with 20 molecules of vitamin C, one run with random events. After 60 s seven are left. This box switches at 97.5 s, the glass at 122 s.
 :::
 
-Over 2,000 runs, the boxes with 20 molecules need 125 s on the average, and the standard deviation is 28 s. The mean is a little longer than the 122 s of the glass, because an ion cannot meet itself: the 42 iodide ions of the box have $42 \times 41$ partners to meet and not $42 \times 42$. Now make the box larger. With 1,280 molecules the standard deviation is 3.4 s, as in @fig:fas-spread-of-the-switch. Four times as many molecules make the spread half as large.
+Over 2000 runs, the boxes with 20 molecules need 125 s on the average, and the standard deviation is 28 s. The mean is a little longer than the 122 s of the glass, because an ion cannot meet itself: the 42 iodide ions of the box have $42 \times 41$ partners to meet and not $42 \times 42$. Now make the box larger. With 1280 molecules the standard deviation is 3.4 s, as in @fig:fas-spread-of-the-switch. Four times as many molecules make the spread half as large.
 
 ::: figure fig:fas-spread-of-the-switch {fig=p2-06-spread-of-the-switch width=0.8}
-The larger the box, the sharper its clock. The points show the spread (one standard deviation) of 2,000 simulated runs: 53 s with 5 molecules of vitamin C, 3.4 s with 1,280.
+The larger the box, the sharper its clock. The points show the spread (one standard deviation) of 2000 simulated runs: 53 s with 5 molecules of vitamin C, 3.4 s with 1280.
 :::
 
 You can see why. The switch comes after $N$ slow steps, one after the other. Each one waits a random time, with the mean $t_\mathrm{s}/N$ and a standard deviation of the same size. Independent errors add as squares, as in @der:fas-slope-error. So the sum has the standard deviation $\sqrt{N}\,t_\mathrm{s}/N = t_\mathrm{s}/\sqrt{N}$.

@@ -45,7 +45,7 @@ The analyst did not measure carbonate, because there is too little of it. You co
 Do your own work first.
 
 - **Moles.** The Mississippi has $9.5 \times 10^{-4}$ of calcium and $1.85 \times 10^{-3}$ of hydrogencarbonate. The Amazon has $1.07 \times 10^{-4}$ and $3.1 \times 10^{-4}$.
-- **The hidden ion.** In the Mississippi one carbonate stands beside 850 hydrogencarbonate ions, and in the Amazon beside 6,800. So $[\ce{CO3^2-}]$ is $2.2 \times 10^{-6}$ and $4.6 \times 10^{-8}$.
+- **The hidden ion.** In the Mississippi one carbonate stands beside 850 hydrogencarbonate ions, and in the Amazon beside 6800. So $[\ce{CO3^2-}]$ is $2.2 \times 10^{-6}$ and $4.6 \times 10^{-8}$.
 - **The stone.** $\Omega$ is 0.62 for the Mississippi and 0.0015 for the Amazon. Both can dissolve limestone. The first one is nearly full, the second one is nearly empty.
 - **The distance.** At a fixed $[\ce{HCO3-}]$, carbonate grows as $1/h$, and so does $\Omega$. The Mississippi would be full at pH 7.6, the Amazon at pH 9.3.
 - **The gas.** You get $4.9 \times 10^{-3}$ bar and $6.5 \times 10^{-3}$ bar. That is 12 times and 15 times the air. Both rivers breathe out.

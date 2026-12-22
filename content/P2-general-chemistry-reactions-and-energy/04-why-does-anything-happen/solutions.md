@@ -13,13 +13,13 @@ title: Solutions
 
 ::: answer chk:counting
 1. There are eight arrangements: LLL, LLR, LRL, RLL, LRR, RLR, RRL and RRR. The four splits have 1, 3, 3 and 1 ways.
-2. 184 756 times. Ten heads can come in 184 756 ways and twenty heads in one way.
+2. 184,756 times. Ten heads can come in 184,756 ways and twenty heads in one way.
 3. Now each particle can be in one of two halves, so the factor is $2^{40}$, about $1.1\times10^{12}$.
 4. It ends near 10 packets, so it loses about 30. Solid B gets them and gets warmer. It has four times as many places, so the packets for each place rise only from 0.25 to 1.
 :::
 
 ::: answer chk:entropy-and-heat
-1. $\ln 184\,756 = 12.13$, and $S = 12.13\,k_\mathrm{B} = \qty{1.67e-22}{J/K}$.
+1. $\ln 184{,}756 = 12.13$, and $S = 12.13\,k_\mathrm{B} = \qty{1.67e-22}{J/K}$.
 2. The room gains $100/300 = 0.333$ and the plate loses $100/400 = 0.250$. The total goes up by \qty{0.083}{J/K}.
 3. The law speaks of the water and its surroundings together. The water loses entropy, and it gives out heat. In a cold freezer this heat gives the surroundings more than the water loses.
 4. Below. A colder freezer loses more entropy for the same heat, so the balance is further from zero. The total is $21.99 - 6007/253.15 = 21.99 - 23.73 = -1.74$ J/(mol K).
@@ -40,9 +40,9 @@ title: Solutions
 :::
 
 ::: answer chk:temperature-decides
-1. Below $50\,000/100 = \qty{500}{K}$. Both signs are negative, so the cold side is the one that runs.
+1. Below $50{,}000/100 = \qty{500}{K}$. Both signs are negative, so the cold side is the one that runs.
 2. There is no temperature where the answer turns, because kelvin has no negative numbers. With $\Delta H < 0$ and $\Delta S > 0$ the reaction can run at each temperature.
-3. At $92\,220/198.75 = \qty{464}{K}$, which is 191 °C, for gases at 1 bar. Below it the ammonia is favoured. A hot reactor is faster, so a factory has to choose between far and fast. Chapter 5 does this sum.
+3. At $92{,}220/198.75 = \qty{464}{K}$, which is 191 °C, for gases at 1 bar. Below it the ammonia is favoured. A hot reactor is faster, so a factory has to choose between far and fast. Chapter 5 does this sum.
 4. Below. Carbon dioxide that spreads in much air has more room, and so more ways, than carbon dioxide at 1 bar.
 :::
 
@@ -115,7 +115,7 @@ The word to change is "ordered". You see the order of a crystal, and the count i
 
 ::: solution exr:why-read-lines
 1. At 0 K the product $T\,\Delta S$ is zero, so each line starts at $\Delta H$.
-2. The slope of the line is $-\Delta S$. A falls most steeply. It goes from 60 kJ/mol at 0 K to 0 at 400 K, so $\Delta S = 60\,000/400 = \qty{150}{J/(mol K)}$. B rises, so its $\Delta S$ is negative. Its line crosses zero at 500 K, which gives −160.
+2. The slope of the line is $-\Delta S$. A falls most steeply. It goes from 60 kJ/mol at 0 K to 0 at 400 K, so $\Delta S = 60{,}000/400 = \qty{150}{J/(mol K)}$. B rises, so its $\Delta S$ is negative. Its line crosses zero at 500 K, which gives −160.
 3. A change can run where its line is below zero.
 4. A takes in heat and gains entropy, as a solid does that gives off a gas. B gives out heat and loses entropy, because a gas disappears. C gives out heat and gains entropy, so it can run at each temperature.
 :::
@@ -139,7 +139,7 @@ For a room of 40 m³ about 1 in $10^{3\times10^{26}}$. The small box has an edge
 :::
 
 ::: solution exr:why-air-in-half
-1. A room of 5 m by 3.2 m and 2.5 m high has 40 m³, which is 40 000 L. That is $40\,000/24.8 = 1.6\times10^3$ mol, or $9.7\times10^{26}$ molecules.
+1. A room of 5 m by 3.2 m and 2.5 m high has 40 m³, which is 40,000 L. That is $40{,}000/24.8 = 1.6\times10^3$ mol, or $9.7\times10^{26}$ molecules.
 2. Each molecule is in the left half with a chance of one half, so all of them are there with a chance of $(1/2)^{9.7\times10^{26}}$. The logarithm of 2 to the base 10 is 0.301, so this is 1 in $10^{2.9\times10^{26}}$. Another room changes the number in the exponent and not the answer: you can breathe on.
 3. $2^{10} = 1024$, so the box may hold ten molecules. One mole has \qty{0.0248}{m^3}. Divided by the number of molecules in a mole this is \qty{4.1e-26}{m^3} for each molecule, and \qty{4.1e-25}{m^3} for ten. The edge is the cube root, \qty{7.4e-9}{m}, or 7.4 nm. The box is about 25 water molecules wide.
 :::
@@ -151,11 +151,11 @@ For a room of 40 m³ about 1 in $10^{3\times10^{26}}$. The small box has an edge
 :::
 
 ::: solution exr:why-boiling-water
-1. $T = 44\,010/118.91 = \qty{370.1}{K}$. The measured value is 372.76 K, so the estimate is 2.7 K too low.
+1. $T = 44{,}010/118.91 = \qty{370.1}{K}$. The measured value is 372.76 K, so the estimate is 2.7 K too low.
 2. The vapour takes in less heat on the way up than the liquid, $\Delta C_p = 33.58 - 75.29 = \qty{-41.71}{J/(mol K)}$. So the gap between them closes:
 $$ \Delta H = 44.01 - 0.04171 \times 75.00 = \qty{40.88}{kJ/mol}, $$
 $$ \Delta S = 118.91 - 41.71 \times \ln\frac{373.15}{298.15} = \qty{109.55}{J/(mol K)}. $$
-3. $T = 40\,880/109.55 = \qty{373.2}{K}$. Both values fall by about 7 or 8 percent, and so their ratio hardly moves. The change of the heat capacities was left out. A gap of 0.4 K stays, because vapour at 1 bar is not exactly an ideal gas, and because its heat capacity changes too.
+3. $T = 40{,}880/109.55 = \qty{373.2}{K}$. Both values fall by about 7 or 8 percent, and so their ratio hardly moves. The change of the heat capacities was left out. A gap of 0.4 K stays, because vapour at 1 bar is not exactly an ideal gas, and because its heat capacity changes too.
 :::
 
 ::: answer exr:why-boudouard
@@ -166,7 +166,7 @@ $$ \Delta S = 118.91 - 41.71 \times \ln\frac{373.15}{298.15} = \qty{109.55}{J/(m
 
 ::: solution exr:why-boudouard
 1. $\Delta H^\circ = 2 \times (-110.52) + 393.51 = \qty{172.47}{kJ/mol}$. $\Delta S^\circ = 2 \times 197.67 - 5.74 - 213.74 = \qty{175.86}{J/(mol K)}$. $\Delta G^\circ = 172.47 - 298.15 \times 0.17586 = \qty{120.04}{kJ/mol}$. Cold coal is safe from this reaction.
-2. $T = 172\,470/175.86 = \qty{981}{K}$, or about 710 °C. Red heat is about the place where the answer turns. The reaction takes its heat from the glowing surroundings, and it needs no extra principle. One mole of gas becomes two, and at red heat this pays for the entropy that the surroundings lose with the heat.
+2. $T = 172{,}470/175.86 = \qty{981}{K}$, or about 710 °C. Red heat is about the place where the answer turns. The reaction takes its heat from the glowing surroundings, and it needs no extra principle. One mole of gas becomes two, and at red heat this pays for the entropy that the surroundings lose with the heat.
 3. Hot coal turns the carbon dioxide of the fire into carbon monoxide, and with little air it does not burn on to carbon dioxide. The gas has no colour and no smell, and in a closed room it kills. A stove needs its draught until the glow is out, and a room with a stove needs an alarm for carbon monoxide.
 :::
 
@@ -240,8 +240,8 @@ For 4 coins the chance is 6 of 16. For question 2, think of the peak as a hill o
 ::: answer exr:why-narrow-peak
 1. 0.375, 0.196 and 0.0993. The chance falls to about one half each time.
 2. The width grows like $\sqrt N$, and the width divided by $N$ falls like $1/\sqrt N$. This is why a peak in @fig:why-ways-against-split gets narrow though it covers more splits.
-3. $2 \times \tfrac12\sqrt N = 0.005N$, so $\sqrt N = 200$ and $N = 40\,000$.
-4. For 40 000 coins the sum from 19 800 to 20 200 heads is 0.955. For 10 000 coins the same band has only 0.69.
+3. $2 \times \tfrac12\sqrt N = 0.005N$, so $\sqrt N = 200$ and $N = 40{,}000$.
+4. For 40,000 coins the sum from 19,800 to 20,200 heads is 0.955. For 10,000 coins the same band has only 0.69.
 :::
 
 ::: hint exr:why-ice-sheet
@@ -251,6 +251,6 @@ Each line needs one of two values: which of its two ends has the hydrogen atom. 
 ::: answer exr:why-ice-sheet
 1. Eight lines and 256 patterns.
 2. 18 patterns. The estimate says $(3/2)^4 = 5.06$, so on such a small sheet it is far too low.
-3. 2970 patterns for four by four. $W^{1/N}$ is $18^{1/4} = 2.06$ and $2970^{1/16} = 1.648$. For six by six it is 1.587, with 16 448 400 patterns. It goes down toward the value of the endless sheet.
+3. 2970 patterns for four by four. $W^{1/N}$ is $18^{1/4} = 2.06$ and $2970^{1/16} = 1.648$. For six by six it is 1.587, with 16,448,400 patterns. It goes down toward the value of the endless sheet.
 4. $(4/3)^{3/2} = 1.540$ [@lieb1967]. The entropy is $R\ln 1.540 = \qty{3.59}{J/(mol K)}$, and the estimate gives 3.37. It misses 0.22. In real ice, with its tetrahedra, it misses only 0.04 (@sec:why-ice-keeps).
 :::

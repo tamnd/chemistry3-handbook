@@ -58,8 +58,8 @@ Three of the 31 runs of 1960 [@craig1960]. The time is long, the current is smal
 | Run | Date | Current, A | Time, s | Silver lost, g |
 | --- | ---------------- | --- | --- | --- |
 | 8 | 11 March 1957 | 0.3392756 | 9900.062 | 3.755131 |
-| 20 | 12 February 1958 | 0.0925635 | 23400.024 | 2.421491 |
-| 29 | 18 June 1958 | 0.2036390 | 17999.998 | 4.097935 |
+| 20 | 12 February 1958 | 0.0925635 | 23,400.024 | 2.421491 |
+| 29 | 18 June 1958 | 0.2036390 | 17,999.998 | 4.097935 |
 
 Compute $F$ from each run with 107.8682 g/mol for silver. Then find the mean and the distance from the largest to the smallest value. How many grams of silver would explain this distance in one run? Which digit of the balance is that?
 :::
@@ -77,7 +77,7 @@ A food can has a coat of tin. A scratch of 1 mm² goes through it, and 100 cm² 
 :::
 
 ::: exercise exr:cor-a-slow-plant {level=2 kind=computation}
-A plant for hydrogen has cells with 100 m² of membrane in all. How many kilograms of hydrogen does it make in an hour at 2.0 A for each square centimetre and 1.9 V, and how many kilowatt hours does each kilogram take? The owner thinks of a slow plant with 0.5 A for each square centimetre. Read the voltage from the curve of @fig:cor-overvoltage. How much membrane must the slow plant have for the same hydrogen? How much electricity does it save in a year of 8,000 hours? What must you know before you can say which plant is better?
+A plant for hydrogen has cells with 100 m² of membrane in all. How many kilograms of hydrogen does it make in an hour at 2.0 A for each square centimetre and 1.9 V, and how many kilowatt hours does each kilogram take? The owner thinks of a slow plant with 0.5 A for each square centimetre. Read the voltage from the curve of @fig:cor-overvoltage. How much membrane must the slow plant have for the same hydrogen? How much electricity does it save in a year of 8000 hours? What must you know before you can say which plant is better?
 :::
 
 ## Long ones {#sec:cor-long-ones}

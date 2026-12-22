@@ -10,7 +10,7 @@ Two cups stood side by side, with the same violet juice in both. Somebody took a
 
 The counting went on for the right cup. Twenty, thirty, forty drops, and it was still violet. Only after more than a hundred did the first pink come. Same juice, same vinegar, same colour at the start. The right cup must hold something that the eye does not see, something that takes the acid in as fast as it falls.
 
-You carry such a liquid in you. Six rowers let doctors take blood from an artery while they rowed 2,000 metres as fast as they could [@nielsen2022]. In six and a half minutes their muscles pushed much lactic acid into the blood. As much of it in plain water would give pH 2.8. The blood went from pH 7.42 to pH 7.17. It moved, but it stayed on the basic side of 7.
+You carry such a liquid in you. Six rowers let doctors take blood from an artery while they rowed 2000 metres as fast as they could [@nielsen2022]. In six and a half minutes their muscles pushed much lactic acid into the blood. As much of it in plain water would give pH 2.8. The blood went from pH 7.42 to pH 7.17. It moved, but it stayed on the basic side of 7.
 
 What sits in the second cup, and is it the same thing that sits in the blood? By the end of this chapter you can mix such a liquid for any pH you want, on paper and in a glass. You can also say how much acid it takes before it gives up, because it does give up.
 
