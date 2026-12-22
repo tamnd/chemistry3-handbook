@@ -1,0 +1,12 @@
+key: xu2022plates
+type: article
+authors: [Hao Xu, Jinglong Lin, Qianyi Liu, Yuntian Chen, Jianning Zhang, Yang Yang, Michael C. Young, Yan Xu, Dongxiao Zhang, Fanyang Mo]
+title: "High-throughput discovery of chemical structure-polarity relationships combining automation and machine-learning techniques"
+journal: Chem
+volume: 8
+number: 12
+year: 2022
+pages: "3202-3214"
+doi: 10.1016/j.chempr.2022.08.008
+open: false
+note: Read as the preprint arXiv 2202.05962v1. Robots measured 4944 values for 387 substances in 17 mixtures of solvents, because the values in the literature do not fit each other.
