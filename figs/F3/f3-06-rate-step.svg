@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.89pt" height="173.64pt" viewBox="0 0 316.89 173.64">
 <!-- figure f3-06-rate-step from figs/F3/f3-06-rate-step.py, function rate_step; fig:prp-rate-step -->
-<metadata id="m3-figure">{"name": "f3-06-rate-step", "source": "figs/F3/f3-06-rate-step.py", "function": "rate_step", "labels": ["fig:prp-rate-step"], "sha256": "97b491c5614a138982a77dfecb9ee812d54c3890e9b82c0192de5a717b0fabc2", "kind": "graph", "alt": "A rising curve of the rate against the temperature from 22 to 28 degrees Celsius. One step from 25 to 26 degrees goes up to the curve and across to the side: from 1.00 to 1.07."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-rate-step", "source": "figs/F3/f3-06-rate-step.py", "function": "rate_step", "labels": ["fig:prp-rate-step"], "sha256": "467f7c07ddc6269b8d6917be449b86857efd7d2f921ffb0002e0ff0e4edbe3df", "kind": "graph", "alt": "A rising curve of the rate against the temperature from 22 to 28 degrees Celsius. One step from 25 to 26 degrees goes up to the curve and across to the side: from 1.00 to 1.07."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
