@@ -1,0 +1,10 @@
+key: youden1984
+type: report
+authors: [W. J. Youden]
+title: Experimentation and Measurement
+publisher: National Bureau of Standards
+number: Special Publication 672
+year: 1984
+doi: 10.6028/NBS.SP.672
+open: true
+note: A small book for a reader with school mathematics, written in 1961 for the National Science Teachers' Association and printed again by the bureau. Its long example is the thickness of the paper of a book. The data set youden-sp672 of F3 is typed from it.

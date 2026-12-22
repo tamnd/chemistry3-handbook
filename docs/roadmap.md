@@ -97,16 +97,16 @@ Chemical Abstracts sorts the literature of chemistry into 80 sections. The roadm
 
 ## The numbers
 
-The roadmap has 248 volumes and 99,444 pages of budget.
+The roadmap has 248 volumes and 99,628 pages of budget.
 
 | Level | Volumes | Pages | Pages of one volume |
 | --- | --- | --- | --- |
 | elementary | 6 | 870 | 120 to 200 |
 | middle | 6 | 1,390 | 200 to 280 |
 | high | 13 | 4,220 | 250 to 400 |
-| undergraduate | 48 | 20,644 | 300 to 500, F1 has 604 |
+| undergraduate | 48 | 20,828 | 300 to 500, F1 has 604 and F3 has 504 |
 | graduate | 85 | 36,320 | 320 to 550 |
 | research | 90 | 36,000 | 300 to 500 |
-| total | 248 | 99,444 | |
+| total | 248 | 99,628 | |
 
 The order of the levels is a rule: a prerequisite of a volume has a level at most the level of the volume. The plan of the map, its rules for growth and its reading paths are in [plan/roadmap/README.md](plan/roadmap/README.md), and the levels are in [plan/roadmap/levels.md](plan/roadmap/levels.md).

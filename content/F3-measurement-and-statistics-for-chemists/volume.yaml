@@ -1,0 +1,28 @@
+code: F3
+title: Measurement and Statistics for Chemists
+description: >-
+  You weigh the same coin twice and get two numbers. Which one is right, and how wrong is the other? This volume is about the few words behind a number, "give or take this much", and about where they come from. You learn to see the scatter of your own readings, to find an error that no repeating shows, to write down what you do not know as a list with numbers, and to say when two results differ and when nobody can tell. At the end you measure the density of water in a kitchen and say how far you trust it, and you follow a gap of half a percent between two kinds of nitrogen until it turns out to be a new element.
+slug: measurement-and-statistics-for-chemists
+level: undergraduate
+year: 1
+budget: 504
+prerequisites: [S23]
+math3: [P1]
+phys3: [F2]
+cas: [79, 80]
+units: SI
+lean_lib: F3
+chapters:
+  - 01-what-is-a-measurement
+  - 02-the-units-of-chemistry
+  - 03-scatter
+  - 04-trueness-and-precision
+  - 05-the-budget
+  - 06-combining
+  - 07-reporting
+  - 08-comparing-two-means
+  - 09-a-line-through-points
+  - 10-outliers
+  - 11-many-laboratories
+  - 12-atomic-weights
+  - 13-the-constants
