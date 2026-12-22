@@ -8,7 +8,7 @@ and the true one is 0.6060. The line missed by 0.107. The new value misses by 0.
 
 You can guess what comes next. If the line needed a repair with the square of $kt$, perhaps the repair needs a repair with the cube. @fig:apx-terms shows how this goes on.
 
-::: figure fig:apx-terms {fig=f1-12-terms width=1}
+::: figure fig:apx-terms {fig=f1-12-terms width=1 interactive=count-the-terms}
 The curve $\mathrm{e}^{-kt}$ for the polonium, and what 2, 3, 4 and 5 terms make of it. Each new term keeps the stand-in on the curve for longer. The dots are the values at 100 days.
 :::
 
