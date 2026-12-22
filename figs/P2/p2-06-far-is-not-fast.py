@@ -3,7 +3,8 @@
 Each half-life is ln 2 / k at 25 °C for the way forward. The sources of k: water natzle1985 (as Proc. Natl. Acad. Sci.
 115, E4569 gives it), CO2 johnson1982, N2O4 cher1962 at high pressure, glucose hudson1917, N2O5 daniels1921, sucrose
 wolfenden2008. The sources of K: glucose from the rotations 113.4, 19 and 52.2 of hudson1917a, CO2 soli2002, sucrose
-goldberg1989, N2O4 and N2O5 from the formation values of flowers2019, water flowers2019.
+goldberg1989, N2O4 harris1967 (1.151 kcal/mol at 25 °C, measured with light; the table of flowers2019 would give -0.5),
+N2O5 from the formation values of flowers2019, water flowers2019.
 """
 
 import math
@@ -26,12 +27,12 @@ GLUCOSE = 0.01050 * math.log(10) * BETA / 60           # 1/s, alpha to beta; the
 # half-life in s, log K
 WATER = (math.log(2) / 2.04e-5, -14.0)
 CO2 = (math.log(2) / 0.037, -math.log10(848))
-N2O4 = (math.log(2) / 1.7e5, from_formation(2 * 51.30 - 99.8))
+N2O4 = (math.log(2) / 1.7e5, from_formation(1.151 * 4.184))
 SUGAR = (math.log(2) / GLUCOSE, math.log10(BETA / (1 - BETA)))
 PENT = (math.log(2) / 3.383e-5, from_formation(2 * 51.30 - 115.1))
 SUCROSE = (440 * YEAR, math.log10(4.44e4))
 assert round(WATER[0] / 3600, 1) == 9.4 and round(CO2[0]) == 19 and round(PENT[0] / 3600, 1) == 5.7
-assert round(SUGAR[0] / 60) == 44 and round(N2O4[1], 1) == -0.5 and round(PENT[1], 1) == 2.2
+assert round(SUGAR[0] / 60) == 44 and round(N2O4[1], 1) == -0.8 and round(PENT[1], 1) == 2.2
 
 
 @figure("p2-06-far-is-not-fast", size=(FULL, 3.3), aspect="auto",
@@ -49,12 +50,11 @@ def far_is_not_fast(c):
         c.text((math.log10(v), -15), words, pos="below", tick=True, gap=3)
     c.text((12, -17.2), "half-life at 25 °C", pos="left", gap=0)
     c.path([(-7, 0), (12, 0)], color="muted", width=0.7, dash="dashed")
-    far = math.log10(PENT[0])
-    c.path([(far + 0.1, WATER[1]), (far + 0.1, PENT[1])], color=MARK, width=1.0, dash="dotted")
+    c.path([(math.log10(t), k) for t, k in (WATER, PENT)], color=MARK, width=1.0, dash="dotted")
     for (t, k), colour, label, pos in (
             (WATER, MARK, r"\mathrm{H_2O \to H^+ + OH^-}", "left"), (CO2, "ink",
              r"\mathrm{CO_2 + H_2O \to H_2CO_3}", "left"),
-            (N2O4, NO2, r"\mathrm{N_2O_4 \to 2\,NO_2}", "below right"), (PENT, N2O5,
+            (N2O4, NO2, r"\mathrm{N_2O_4 \to 2\,NO_2}", "right"), (PENT, N2O5,
              r"\mathrm{N_2O_5 \to 2\,NO_2 + \frac{1}{2}\,O_2}", "above")):
         c.point((math.log10(t), k), color=colour, r=2.6)
         c.label((math.log10(t), k), label, pos=pos, color=colour, gap=4)

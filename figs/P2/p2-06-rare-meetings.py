@@ -26,7 +26,7 @@ assert abs(meetings(298.15) / Z - 1) < 0.1 and round(enough(25)) == 9 and round(
 
 
 @figure("p2-06-rare-meetings", size=(WIDE, 2.2), aspect="auto",
-        alt="Three bars on a log axis from 1 to ten billion. All meetings of one molecule in one second: 5 billion. "
+        alt="Three points on a log axis from 1 to ten billion, where each mark is 1000 times the one before. All meetings of one molecule in one second: 5 billion. "
             "Those with 50 kJ/mol or more: 9 at 25 degrees Celsius and 17 at 35 degrees.")
 def rare_meetings(c):
     c.view(0, 10.6, 0, 6.6)
@@ -36,10 +36,12 @@ def rare_meetings(c):
         c.tick((k, 0), (0, 1), 5, width=0.5)
         c.label((k, 0), f"10^{{{k}}}" if k else "1", pos="below", tick=True)
     for y, value, colour, words, number in (
-            (4.4, Z, IODINE, "all meetings of one molecule in one second", r"5 \times 10^9"),
-            (2.4, enough(25), MARK, "those with 50 kJ/mol or more, at 25 °C", "9"),
-            (0.4, enough(35), MARK, "the same at 35 °C", "17")):
+            (4.6, Z, IODINE, "all meetings of one molecule in one second", r"5 \times 10^9"),
+            (2.7, enough(25), MARK, "those with 50 kJ/mol or more, at 25 °C", "9"),
+            (0.8, enough(35), MARK, "the same at 35 °C", "17")):
         x = math.log10(value)
-        c.path([(0, y), (x, y), (x, y + 0.85), (0, y + 0.85)], color=colour, fill=colour, closed=True, width=0.6)
-        c.text((0, y + 1.3), words, pos="right", gap=0, color=colour)
-        c.label((x, y + 0.42), rf"\mathbf{{{number}}}" if number.isdigit() else number, pos="right")
+        c.path([(0, y), (10.2, y)], color="light", width=0.5)
+        c.point((x, y), color=colour, r=3.2)
+        c.text((0, y + 0.95), words, pos="right", gap=0, color=colour)
+        c.label((x, y), rf"\mathbf{{{number}}}" if number.isdigit() else number, pos="right", gap=6)
+    c.text((10.2, -1.75), "each mark is 1000 times the one before", pos="left", gap=0, color="muted")

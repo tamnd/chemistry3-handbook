@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.38pt" height="178.38pt" viewBox="0 0 374.38 178.38">
 <!-- figure p2-06-clock-one-by-one from figs/P2/p2-06-clock-one-by-one.py, function clock_one_by_one; no label -->
-<metadata id="m3-figure">{"name": "p2-06-clock-one-by-one", "source": "figs/P2/p2-06-clock-one-by-one.py", "function": "clock_one_by_one", "labels": [], "sha256": "5eea2b5c5d3612dcf3c682f39400bfef0dfd99d272723501d9cbfd8ec5e26f5a", "sidecar": "1d2eaacfc1eb52af88eefca1e64815d1ea0178137108b94781991acc61d3cb12", "alt": "Three views of the clock at 60 seconds. The glass is clear. A box holds 42 iodide ions and 20 molecules of vitamin C, of which 7 are left. A graph shows vitamin C in steps for the box and as a straight line for the glass; the box is lower than the line at 60 seconds. Iodine stays at zero until about 120 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-clock-one-by-one", "source": "figs/P2/p2-06-clock-one-by-one.py", "function": "clock_one_by_one", "labels": [], "sha256": "05a4e8bd7b373e517e22c024e197b3f09a17cb502a8876e95bc8427c6b3e32f6", "sidecar": "7ead6d0504d822864218c21d8239a5842da904e76ab9c2cf5866d812c583d683", "alt": "Three views of the clock at 60 seconds. The glass is clear. A box holds 42 iodide ions and 20 molecules of vitamin C, of which 7 are left. A graph shows vitamin C in steps for the box and as a straight line for the glass; the box is lower than the line at 60 seconds. Iodine stays at zero until about 120 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

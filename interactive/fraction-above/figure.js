@@ -43,7 +43,7 @@ chbFigure("fraction-above", (function () {
       out.push('<polyline class="path" points="' + tail.join(" ") + '"/>', '<polyline fill="none" stroke="currentColor" stroke-width="1.4" points="' + pts.join(" ") + '"/>');
       out.push(line("axis", X0, Y0, X1 + 6, Y0), line("axis", X0, Y0, X0, Y1 - 8), line("ref", X(v.ea), Y0, X(v.ea), Y(0.36)));
       [0, 25, 50, 75, 100, 125].forEach(function (x) { out.push(line("tick", X(x), Y0, X(x), Y0 + 4), text("num", X(x), Y0 + 15, x)); });
-      out.push(text("lab", X1 + 6, Y0 + 31, '<tspan class="it">E</tspan> (kJ/mol)', "end"), text("lab", X0 + 6, Y1 - 6, vi ? "phần của các va chạm" : "share of the meetings", "start"));
+      out.push(text("lab", X1 + 6, Y0 + 31, '<tspan class="it">E</tspan> (kJ/mol)', "end"), text("lab", X0 + 6, Y1 - 6, vi ? "phần trên mỗi kJ/mol" : "share per kJ/mol", "start"));
       out.push(text("lab", X(v.ea), Y(0.36) - 5, '<tspan class="it">E</tspan><tspan dy="3" font-size="8">a</tspan>'));
       out.push(text("lab", X(v.ea) + (v.ea > 70 ? -6 : 6), Y(0.32), (vi ? "phần đuôi × " : "tail × ") + (k === 1 ? "10" : ten(k)), v.ea > 70 ? "end" : "start"));
 

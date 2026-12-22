@@ -17,9 +17,9 @@ assert round(FIT.slope, 1) == -2.3 and round(FIT.slope_err, 1) == 0.1
 
 
 @figure("p2-06-orders-overlaid", size=(WIDE, 2.9), aspect="auto",
-        alt="A graph with two log axes: the switch time against the iodine in the glass. Five points fall steeply. Of "
-            "three lines with the slopes for order 1, 2 and 3, the line of order 2 passes nearest to the points, and "
-            "each point at the ends is far from the lines of order 1 and 3.")
+        alt="A graph with two log axes: the switch time against the iodide in the glass. Five points fall steeply. Of "
+            "three lines with the slopes for order 1, 2 and 3, the line of order 2 passes nearest, but the "
+            "points fall more steeply than it: a line through them has a slope of minus 2.3.")
 def orders_overlaid(c):
     x0, x1, y0, y1 = 0.5, 1.2, 1.0, 3.0
     xt, yt = (4, 6, 8, 10, 14), (10, 30, 100, 300, 1000)
