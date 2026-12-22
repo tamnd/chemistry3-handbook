@@ -22,6 +22,7 @@ When a simulation is merged, it gets a row in this table.
 
 | Simulation | Chapter | Method | The tests check |
 | --- | --- | --- | --- |
+| `P2/balance` | P2, equations | a chemical equation as a linear system in whole numbers: the table, the row operations and the free numbers | 20 known equations, lists with two free numbers and with none, 2000 random tables |
 | `P2/one-by-one` | P2, rates | the vitamin C clock as rate equations and as random events in a small box | the formula of the switch, the exact mean and variance of the switch time, the mean of many boxes against the curve |
 | `P2/collide` | P2, rates | hard discs in a flat box, from hit to hit, that react when they meet with enough energy | energy and momentum, the law of Maxwell and Boltzmann, the number of hits, the orders, and Ea from the slope of ln k |
 | `P2/vitamin-c-clock` | P2, rates | the vitamin C clock with peroxide, temperature and two laws for the slow step, and the plan of the home lab on paper; its readings are simulated | the formulas of two papers, the constant of the paper of 2019 from its nine mixtures, conservation, the analysis of the plan, the limits of the materials |
