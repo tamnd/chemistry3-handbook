@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p2-09-pick-a-partner from figs/P2/p2-09-pick-a-partner.py, function pick_a_partner; fig:buf-pick-a-partner -->
-<metadata id="m3-figure">{"name": "p2-09-pick-a-partner", "source": "figs/P2/p2-09-pick-a-partner.py", "function": "pick_a_partner", "labels": ["fig:buf-pick-a-partner"], "sha256": "07f6b7a89f9b8ffe72df6a1d3a930c07827a9c5d6e5eb7029f6d4d113f8e7de7", "kind": "graph", "alt": "A scale of pH from 2 to 12 with seven horizontal bars, each from one step below to one step above a pKa: methanoic acid 3.74, ethanoic acid 4.76, hydrogencitrate 5.68, carbon dioxide 6.37, dihydrogenphosphate 7.21, ammonium 9.25, hydrogencarbonate 10.33. Between 8.2 and 8.25 no bar is there."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-pick-a-partner", "source": "figs/P2/p2-09-pick-a-partner.py", "function": "pick_a_partner", "labels": ["fig:buf-pick-a-partner"], "sha256": "1ecf0a8cbad2e8c1f256d437f1828f1027fd1feff503db4b14e342af248eef8e", "kind": "graph", "alt": "A scale of pH from 2 to 12 with seven horizontal bars, each from one step below to one step above a pKa: methanoic acid 3.74, ethanoic acid 4.76, hydrogencitrate 5.68, carbon dioxide 6.37, dihydrogenphosphate 7.21, ammonium 9.25, hydrogencarbonate 10.33. Between 8.2 and 8.25 no bar is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

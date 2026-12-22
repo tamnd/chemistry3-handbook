@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.55pt" height="214.55pt" viewBox="0 0 373.55 214.55">
 <!-- figure p2-09-duel-curves from figs/P2/p2-09-duel-curves.py, function duel_curves; fig:buf-duel-curves -->
-<metadata id="m3-figure">{"name": "p2-09-duel-curves", "source": "figs/P2/p2-09-duel-curves.py", "function": "duel_curves", "labels": ["fig:buf-duel-curves"], "sha256": "a16be7a98161a22586f170fe3d6575b3774b631ecf81d9af263f0a812f542f25", "kind": "graph", "alt": "The pH against the amount of strong acid added to 100 mL. Water falls at once from 7 to 2 with the first millimole and ends near 1. A buffer with 1 mmol of each partner starts at 4.76 and is at 2 after two millimoles. A buffer with 10 mmol of each goes down slowly to 3.8 at 8 mmol, breaks at 10 mmol, and is at 2 after 11 mmol."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-duel-curves", "source": "figs/P2/p2-09-duel-curves.py", "function": "duel_curves", "labels": ["fig:buf-duel-curves"], "sha256": "df18c96e20114668eed870788f65e6faf19bc41c713b23b195f628760abd13b6", "kind": "graph", "alt": "The pH against the amount of strong acid added to 100 mL. Water falls at once from 7 to 2 with the first millimole and ends near 1. A buffer with 1 mmol of each partner starts at 4.76 and is at 2 after two millimoles. A buffer with 10 mmol of each goes down slowly to 3.8 at 8 mmol, breaks at 10 mmol, and is at 2 after 11 mmol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

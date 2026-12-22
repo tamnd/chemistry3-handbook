@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.5pt" height="207.77pt" viewBox="0 0 375.5 207.77">
 <!-- figure p2-09-capacity-curve from figs/P2/p2-09-capacity-curve.py, function capacity_curve; fig:buf-capacity-curve -->
-<metadata id="m3-figure">{"name": "p2-09-capacity-curve", "source": "figs/P2/p2-09-capacity-curve.py", "function": "capacity_curve", "labels": ["fig:buf-capacity-curve"], "sha256": "d016b2f67255aa532b0cca11c725691f4ec9a4ddd5e278e8e9eeb9ef94521dcc", "kind": "graph", "alt": "The buffer capacity in moles per litre against the pH from 1 to 13. Two hills stand at pH 4.76. The one for 0.20 mol/L of both partners together is 0.115 high, the one for 0.10 mol/L is half as high. One step away from the top a third is left. A dashed line for water is zero in the middle and climbs like a wall below pH 2 and above pH 12."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-capacity-curve", "source": "figs/P2/p2-09-capacity-curve.py", "function": "capacity_curve", "labels": ["fig:buf-capacity-curve"], "sha256": "dce914a17bd1086fabdaaca6636857af2c9f63856600b19d09ea32e902e568f4", "kind": "graph", "alt": "The buffer capacity in moles per litre against the pH from 1 to 13. Two hills stand at pH 4.76. The one for 0.20 mol/L of both partners together is 0.115 high, the one for 0.10 mol/L is half as high. One step away from the top a third is left. A dashed line for water is zero in the middle and climbs like a wall below pH 2 and above pH 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

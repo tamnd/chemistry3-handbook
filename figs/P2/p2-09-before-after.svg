@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.12pt" height="183.67pt" viewBox="0 0 380.12 183.67">
 <!-- figure p2-09-before-after from figs/P2/p2-09-before-after.py, function before_after; fig:buf-before-after -->
-<metadata id="m3-figure">{"name": "p2-09-before-after", "source": "figs/P2/p2-09-before-after.py", "function": "before_after", "labels": ["fig:buf-before-after"], "sha256": "966bd297270b2df3f26a10d5d8e52cf95bbcf3fad3cd423afc0855600568bb77", "kind": "graph", "alt": "Four groups of bars with amounts in millimoles. Water before: no free H3O+; water after 1.0 mmol of acid: 1.0 of H3O+, and the pH goes from 7.00 to 2.00. Mixture before: 10.0 of ethanoic acid and 10.0 of ethanoate; after: 11.0 and 9.0, with hardly any H3O+, and the pH goes from 4.76 to 4.67."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-before-after", "source": "figs/P2/p2-09-before-after.py", "function": "before_after", "labels": ["fig:buf-before-after"], "sha256": "a08775180cf7c1b40eccf293642d074285071b7bf1f5f1123cbad3a03dae34e0", "kind": "graph", "alt": "Four groups of bars with amounts in millimoles. Water before: no free H3O+; water after 1.0 mmol of acid: 1.0 of H3O+, and the pH goes from 7.00 to 2.00. Mixture before: 10.0 of ethanoic acid and 10.0 of ethanoate; after: 11.0 and 9.0, with hardly any H3O+, and the pH goes from 4.76 to 4.67."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
