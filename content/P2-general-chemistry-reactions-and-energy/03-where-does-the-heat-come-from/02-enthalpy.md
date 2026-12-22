@@ -48,7 +48,7 @@ Its unit is the joule. At constant pressure, and with no work but that of the vo
 $$ q = \Delta H_\mathrm{sys}. $$ {#eq:hea-q-is-dh}
 :::
 
-Think of a mountain. Two paths go from the hut to the top, as in @fig:hea-state-not-route. One is short and steep, the other goes over a second peak. You sweat a different amount on each. But the difference of height between the hut and the top is the same, and you can look it up on a map before you walk. Enthalpy is like height, and the heat of a careless experiment is like sweat. At constant pressure you read the height from the sweat.
+Think of a mountain. Two paths go from one hut to a higher one, as in @fig:hea-state-not-route. One climbs steadily, the other goes over a peak and comes down again to the hut. You sweat a different amount on each. But the difference of height between the two huts is the same, and you can look it up on a map before you walk. Enthalpy is like height, and the heat of a careless experiment is like sweat. At constant pressure you read the height from the sweat.
 
 ::: figure fig:hea-state-not-route {fig=p2-03-state-not-route width=0.8}
 Two paths, one difference of height. For a quantity like height or enthalpy, only the start and the end count. A drawing, with no scale.
@@ -76,7 +76,7 @@ Here a gas forms from things that are not gases, and the work is large. When onl
 
 Twice the soda takes twice the heat. To get a number that belongs to the reaction and not to your spoon, divide by the extent $\xi$ of Chapter 1:
 $$ \Delta H = \frac{\Delta H_\mathrm{sys}}{\xi}. $$ {#eq:hea-per-mole}
-This is the [reaction enthalpy]{.idx}. Its unit is kJ/mol, and "mol" means one mole of the equation as you wrote it. A small circle, as in $\Delta H^\circ$, says that each substance is in its [standard state]{.idx}. For a gas, a liquid or a solid this is the pure substance at a pressure of 1 bar. For a dissolved substance it is 1 mol/L, with particles that do not feel each other. The values of this volume are for 25 °C.
+This is the [reaction enthalpy]{.idx}. Its unit is kJ/mol, and "mol" means one mole of the equation as you wrote it. A small circle, as in $\Delta H^\circ$, says that each substance is in its [standard state]{.idx}. For a gas, a liquid or a solid this is the pure substance at a pressure of 1 bar, and a gas is counted as an ideal gas. For a dissolved substance it is 1 mol/L, with particles that do not feel each other. The values of this volume are for 25 °C.
 
 The sign works as for heat. An endothermic reaction has $\Delta H > 0$ and an exothermic one has $\Delta H < 0$.
 

@@ -83,7 +83,7 @@ Temperature tells you which way heat will go when two things touch. It does not 
 Can heat go in while the temperature stays level? Put \qty{100}{g} of ice from the freezer into a pot and heat it with a constant \qty{500}{W}, which is \qty{500}{J} in each second. @fig:hea-heating-curve shows what the thermometer does.
 
 ::: figure fig:hea-heating-curve {fig=p2-03-heating-curve width=0.8}
-From ice to steam, with 500 W into 100 g. Calculated from the values of three tables, for liquid and steam [@wagman1968], for the melting [@feistel2006, table 19] and for ice [@iapws2009, table 6], for a pot that loses no heat and keeps its steam at normal pressure. The heat capacity of each form is taken as constant.
+From ice to steam, with 500 W into 100 g. Calculated for a pot that loses no heat and keeps its steam at normal pressure. The values come from three tables: liquid and steam [@wagman1968], the melting [@feistel2006, table 19] and ice [@iapws2009, table 6]. The heat capacity of each form is taken as constant.
 :::
 
 Twice the line goes level. For 1.1 minutes heat flows in and the ice stays at 0 °C while it melts. Then the water warms up, and at 100 °C the line is level again, for 7.6 minutes. The energy goes into the bonds between the molecules. Some of them have to break before ice can flow, and nearly all of them before water becomes steam. On the average the molecules do not get faster.

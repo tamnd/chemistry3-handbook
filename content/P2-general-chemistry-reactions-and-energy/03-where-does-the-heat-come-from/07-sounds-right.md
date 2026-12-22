@@ -14,7 +14,7 @@ All five are false. If you said yes to some of them, that is no shame, because e
 
 ## Test it on the flame {#sec:hea-breaking-pays}
 
-The first sentence is the most stubborn one. Of 250 students who were followed through a whole course of chemistry, many began with wrong ideas on bonds and heat, and it took them the course to get better [@barker2000]. A survey of more than 600 students of biochemistry and physiology had to ask about the same thing again. The title of that paper calls it a persistent misconception [@galley2004].
+The first sentence is the most stubborn one. A study followed 250 students through a whole course of chemistry. Many began with wrong ideas on bonds and heat, and it took them the course to get better [@barker2000]. A survey of more than 600 students of biochemistry and physiology had to ask about the same thing again. The title of that paper calls it a persistent misconception [@galley2004].
 
 It is of little use to say "no" to an idea like this. Take it seriously instead, and compute with it. Suppose that breaking pays and making costs, with the measured numbers of the methane flame. @fig:hea-bond-votes has the result on the left.
 
@@ -61,7 +61,7 @@ The heat of two cups as an area: the mass is the width and the rise is the heigh
 The last sentence is false because of a word that is easy to pass over. The unit of $\Delta H^\circ$ is kJ/mol, and this "mol" is one mole of the equation as it is written. The long equation makes two moles of water each time it runs, and the short one makes one.
 
 ::: misconception mis:hea-per-mole (The equation can be doubled and the number stays)
-*"The ratio is the same, so $\Delta H^\circ$ is the same."* It is $-571.66$ kJ/mol for $\ce{2H2 + O2 -> 2H2O(l)}$ and $-285.83$ kJ/mol for the half. What is true: for a given heap of hydrogen the heat is one and the same. With 2.00 mol of $\ce{H2}$, the first equation runs 1.00 mol times and the second one 2.00 mol times, and both give 572 kJ. The extent does the repair (@sec:one-number-runs-it).
+*"The ratio is the same, so $\Delta H^\circ$ is the same."* It is $-571.66$ kJ/mol for $\ce{2H2 + O2 -> 2H2O(l)}$ and $-285.83$ kJ/mol for the half. What is true: for a given heap of hydrogen the heat is one and the same. With 2.00 mol of $\ce{H2}$, the extent is 1.00 mol for the first equation and 2.00 mol for the second, and both give 572 kJ. The extent does the repair (@sec:one-number-runs-it).
 :::
 
 So never write a $\Delta H^\circ$ without its equation. And when a table or a packet says "kJ/mol" or "kJ for 100 g", ask of what.
