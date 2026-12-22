@@ -232,8 +232,22 @@
     vi: hình đồ cảnh báo GHS
   forms:
     en: [GHS pictograms]
-  home: F2/02-reading-the-label
+  home: F2/02-reading-the-label/01-nine-pictures
   prerequisites: [hazard]
+- id: signal-word
+  term:
+    en: signal word
+  forms:
+    en: [signal words]
+  home: F2/02-reading-the-label/02-words-and-numbers
+  prerequisites: [ghs-pictogram]
+- id: hazard-statement
+  term:
+    en: hazard statement
+  forms:
+    en: [hazard statements]
+  home: F2/02-reading-the-label/02-words-and-numbers
+  prerequisites: [ghs-pictogram]
 - id: tare
   term:
     en: tare
