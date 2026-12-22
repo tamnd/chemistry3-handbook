@@ -120,7 +120,7 @@ The clocks say that each act turns the centre. They do not show a picture of the
 The full cloud of the nucleophile and the empty cloud of the C-Br bond. The empty cloud has its larger lobe behind the carbon atom. The shapes are drawn by hand from the model of P1, Chapter 12.
 :::
 
-A bond has a full cloud and also an empty one, which no electrons use. In @fig:sub-full-cloud the empty cloud of the bond between carbon and bromine is drawn in blue. When a pair goes into this empty cloud, the old bond gets weak and breaks. The cloud has its large lobe *behind* the carbon atom, and there the pair of the nucleophile can reach it best. In front, the leaving group is in the way, and its own pairs push the newcomer off. Computed energies for many such reactions agree with this [@hamlin2018].
+A bond has a full cloud and also an empty one, which no electrons use. In @fig:sub-full-cloud the empty cloud of the bond between carbon and bromine has a dashed edge. When a pair goes into this empty cloud, the old bond gets weak and breaks. The cloud has its large lobe *behind* the carbon atom, and there the pair of the nucleophile can reach it best. In front, the leaving group is in the way, and its own pairs push the newcomer off. Computed energies for many such reactions agree with this [@hamlin2018].
 
 So you have two kinds of support. The measurement says that the centre turns. The model says why. Keep them apart in your mind, for a model can be changed and the numbers of 1935 stay.
 
