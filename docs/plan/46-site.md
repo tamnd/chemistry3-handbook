@@ -2,9 +2,9 @@
 
 This file gives the web edition of Chemistry 3.0. It is built by `chb site build` from the same source as the PDF and the EPUB, so that the editions never disagree. It uses the reader, the search, the themes and the deploy of the sister sites. This file gives only what is new.
 
-## Approval
+## Address and deploy
 
-The proposed address is chemistry3.tamnd.com, on a Cloudflare Worker `chemistry3` with static assets. **It is not approved yet** (51-open-questions.md, Q1). Until the author approves it, the site is built and checked on a server and nothing is deployed; readers get the books from the releases on GitHub.
+The site is at https://chemistry3.tamnd.com. The author approved the address on 2026-12-22 (51-open-questions.md, A5). A Cloudflare Worker `chemistry3` serves static assets only: no request runs code, so the daily limit of Worker requests does not apply. `chb site deploy` builds the site, checks it and uploads it from a workstation. The repositories hold no Cloudflare secret.
 
 ## The pages
 

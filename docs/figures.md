@@ -211,7 +211,7 @@ On the web a figure can move: the reader changes something and the picture, the 
 | Step | Goes through a derivation or a mechanism one step at a time | From the rate law to the straight line |
 | Measure | Takes data from a virtual instrument that has noise | Titrate, read the burette, find the end point |
 
-**Today `chb` has the kind "slide" only:** sliders, a drawing, a readout and a sentence. The other four kinds and the 3D viewer are planned. The website is not deployed, so a moving figure is seen in a local build with `chb site pages`.
+**Today `chb` has the kind "slide" only:** sliders, a drawing, a readout and a sentence. The other four kinds and the 3D viewer are planned. The website has no chapter yet, so you see the moving figure of a chapter in a local build with `chb site pages`.
 
 A moving figure is a folder `interactive/<name>/` with two files. `figure.yaml` has the sliders, the readout, the sentences in both languages, and at least one check:
 

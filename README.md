@@ -72,7 +72,7 @@ The volumes S18, S20, S21, S22 and S23 are school chemistry. A reader who finish
 | tamnd/chemistry3-handbook | This repository: the content only |
 | tamnd/chemistry3-agent | All the tools: the builder `chb`, the figure package, the LaTeX, EPUB and web templates, and the checks of formulas, equations, units, substances, data and safety |
 | tamnd/chemistry3-lean | The formal source in Lean 4, on Mathlib and Physlib, with one Lean declaration for each formal statement of the book |
-| tamnd/chemistry3 | The website, generated from the same source as the PDF and the EPUB. It is not online yet |
+| tamnd/chemistry3 | The website, generated from the same source as the PDF and the EPUB. It is at https://chemistry3.tamnd.com |
 
 Issues are open in each repository. If you find an error, an unsafe step in a lab, or a sentence you had to read three times, please open an issue here; questions about the tools go to chemistry3-agent and questions about the Lean code to chemistry3-lean.
 

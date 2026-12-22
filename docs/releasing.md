@@ -2,7 +2,7 @@
 
 A release of chemistry3-handbook is a tag `vX.Y.Z` on main with the PDF and the EPUB of each volume that has a written chapter, in English, and in Vietnamese when the volume is whole in that language. `chb release` builds the books and uploads them to GitHub.
 
-**Today:** there is no release yet and no written chapter. The website has no address that is approved, so nothing is deployed, and no step on this page deploys it. The books will come from the releases on GitHub.
+**Today:** there is no release yet and no written chapter. The website https://chemistry3.tamnd.com has the home page, the map and the about page. `chb site deploy` updates it from a workstation, and no step on this page does that. The books will come from the releases on GitHub.
 
 ## When to release
 

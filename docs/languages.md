@@ -146,4 +146,4 @@ The registries of elements and substances are planned (v0.2.0). A record of an e
 
 - **`chb i18n status`** prints the states of each volume; with `--files` it lists the files. To see what changed in an English file, use `git log -p` on that file.
 - **`chb build --volume P2 --lang vi`** writes the Vietnamese PDF and EPUB. A release takes the Vietnamese books of a volume only when all its files are translated.
-- **The website** is planned with English at its root and Vietnamese under `/vi/`, with the same paths and anchors. No site is deployed yet ([releasing.md](releasing.md)).
+- **The website** has English at its root and Vietnamese under `/vi/`, with the same paths and anchors ([releasing.md](releasing.md)).
