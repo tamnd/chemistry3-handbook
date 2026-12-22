@@ -6,7 +6,7 @@ title: Answers and solutions
 
 ::: answer chk:a-pan-on-the-stove
 1. A large bottle stands half over the edge of the shelf (height). The cable of the hot plate hangs down in a loop, where a knee or a bag can catch it (height and heat). One bottle has no label, so nobody knows what is in it (fuel, or something worse). An open bottle stands beside a candle (fuel and flame, and the vapour finds the way by itself). A sandwich lies between the bottles (the way into the mouth). Water lies on the floor (people slip). The bag lies in front of the door (the way out). The learner bends over the bench without safety glasses, and they hang on the wall (the way into the eye).
-2. The heat. When it is off, the oil does not burn, the towel does not burn, and no hot drops fly: three things less with one move. The child can still pull the pan down, so the handle is the next one, if you have a second more.
+2. The heat. When it is off, the oil does not burn, the towel does not burn, and the frying stops, and with it the spitting: three things less with one move. The oil stays hot for a long time, and water that falls in would still throw it out. So nobody brings water near it. The child can still pull the pan down, so the handle is the next one, if you have a second more.
 3. Five times the 1.7 L of @ex:rsk-drop-of-water, so 8.5 L, a bucket of steam from one spoon.
 4. A wet potato brings drops of water under oil that is hotter than 100 °C, and they boil at once. An egg has much water in it too, but cold oil does not make it boil. As both get warm together, the water leaves slowly.
 :::

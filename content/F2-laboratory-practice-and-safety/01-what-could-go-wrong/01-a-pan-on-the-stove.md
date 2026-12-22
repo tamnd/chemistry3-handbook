@@ -89,7 +89,7 @@ The handle turned in takes one thing off the list. The child led away takes one 
 
 Not one of the three costs anything. None of them needs a glove, a pair of glasses or a brave person. And they were all possible before the cook went to the door, in less time than it takes to read this paragraph. Standing by the pan, turning its handle to the back and turning off the burner when you leave is also what the fire service tells every cook [@usfacooking2026].
 
-One dot is left at the end. The pan is hot, and it will be for a long time after the flame has gone out. You cannot take that one away, so you tell the others in the kitchen. The list almost never becomes empty, neither at home nor at a bench. You make it short, and you know what is left on it.
+One dot is left at the end. The pan is hot, and it will be for a long time after the flame has gone out. You cannot take that one away, so you tell the others in the kitchen, and nobody brings water near the oil until it is cold. The list almost never becomes empty, neither at home nor at a bench. You make it short, and you know what is left on it.
 
 ::: check chk:a-pan-on-the-stove
 1. There are eight things in @fig:rsk-find-eight that could hurt somebody or make an accident worse. Find them, and give the energy or the way for each.

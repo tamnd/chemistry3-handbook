@@ -4,8 +4,8 @@
 chbFigure("how-far-from-the-pan", (function () {
   var W = 400, H = 250, HOT = "#B3471B", OIL = "#C08A1E", STEEL = "#5F6B78", CLOTH = "#8A5A2B", TOWEL = "#3F7D55", SKIN = "#C98F62", FIRE = "#E07A1F";
   var LIST = {
-    en: ["the pan is pulled down", "hot drops hit the child", "the oil gets too hot and burns", "the towel catches fire", "somebody touches the hot pan"],
-    vi: ["chảo bị kéo đổ", "giọt dầu nóng bắn vào em bé", "dầu quá nóng và bốc cháy", "khăn bén lửa", "có người chạm vào chảo nóng"],
+    en: ["the pan is pulled down", "the frying oil spits at the child", "the oil gets too hot and burns", "the towel catches fire", "somebody touches the hot pan"],
+    vi: ["chảo bị kéo đổ", "dầu đang rán bắn vào em bé", "dầu quá nóng và bốc cháy", "khăn bén lửa", "có người chạm vào chảo nóng"],
   };
 
   function can(v) {

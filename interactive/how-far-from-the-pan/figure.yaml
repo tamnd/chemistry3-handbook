@@ -31,12 +31,12 @@ say:
     en: "The list is shorter. What does the next change take away?"
     vi: "Danh sách đã ngắn hơn. Thay đổi tiếp theo sẽ bỏ được việc nào?"
   heat:
-    en: "One change took three things away. The oil is still hot, and the child can still reach the handle."
-    vi: "Một thay đổi đã bỏ được ba việc. Dầu vẫn còn nóng, và em bé vẫn với tới cán chảo."
+    en: "One change took three things away. The oil is still very hot: keep water away from it. And the child can still reach the handle."
+    vi: "Một thay đổi đã bỏ được ba việc. Dầu vẫn còn rất nóng: đừng để nước đến gần. Và em bé vẫn với tới cán chảo."
   one:
     en: "One thing is left. The pan stays hot for a long time after the flame has gone."
     vi: "Còn lại một việc. Chảo vẫn nóng rất lâu sau khi tắt lửa."
-# By hand: the pan can be pulled down when the handle is out and the child is there. Hot drops hit the child when the child is there and the heat is on.
+# By hand: the pan can be pulled down when the handle is out and the child is there. Oil that fries spits at the child when the child is there and the heat is on; water still has to stay away from oil that is hot.
 # Oil and towel can burn while the heat is on. A hot pan can always be touched.
 checks:
   - in: {handle: 0, child: 0, heat: 0}

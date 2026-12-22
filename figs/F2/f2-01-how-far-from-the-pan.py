@@ -4,7 +4,7 @@ from _f2_01 import CALM, CLOTH, HOT, STEEL, gas, pan, person, stove, tint, towel
 
 from chb.figlib import FULL, figure
 
-CAN = ("the pan is pulled down", "hot drops hit the child", "the oil gets too hot and burns", "the towel catches fire", "somebody touches the hot pan")
+CAN = ("the pan is pulled down", "the frying oil spits at the child", "the oil gets too hot and burns", "the towel catches fire", "somebody touches the hot pan")
 STEPS = (("now", -1, True, 0.75, (1, 1, 1, 1, 1)), ("handle in", 0, True, 0.75, (0, 1, 1, 1, 1)), ("child away", 0, True, None, (0, 0, 1, 1, 1)),
          ("heat off", 0, False, None, (0, 0, 0, 0, 1)))
 
