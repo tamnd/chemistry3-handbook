@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ iodine trên bàn bếp
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/09-lab.md
-source_hash: 619b4ade
+source_hash: c2e7dd21
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 - **Khi đổ ra ngoài:** rót dung dịch vitamin C lên chỗ đổ đến khi mất màu, rồi lau bằng khăn ướt. Dung dịch này cũng tẩy vết màu trên da.
 - **Đổ bỏ:** gom tất cả các cốc vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
-- **Nuốt phải:** gọi ngay, và không gây nôn [@medlineplus2025].
+- **Nuốt phải:** gọi ngay, và không gây nôn [@kasilo1991].
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn.** Ghi số vào đây trước khi bắt đầu: ______
 
 :::
