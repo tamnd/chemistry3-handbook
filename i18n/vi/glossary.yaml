@@ -190,6 +190,48 @@ entries:
     home: F1
     source: choice of this project
     note: "the slope of a line in a graph, and of a curve at a point. School mathematics also has hệ số góc for a straight line; the handbook has one word for both. No textbook was opened for this term yet"
+  - en: quantity value
+    vi: giá trị đại lượng
+    home: F1
+    source: TCVN
+    note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: dimension
+    vi: thứ nguyên
+    home: F1
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: derivative
+    vi: đạo hàm
+    home: F1
+    source: GDPT 2018
+  - en: integral
+    vi: tích phân
+    home: F1
+    source: GDPT 2018
+  - en: scalar product
+    vi: tích vô hướng
+    home: F1
+    source: GDPT 2018
+  - en: dihedral angle
+    vi: góc nhị diện
+    home: F1
+    source: GDPT 2018
+    note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: normal mode
+    vi: mode chuẩn
+    home: F1
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: Fourier transform
+    vi: biến đổi Fourier
+    home: F1
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: binomial distribution
+    vi: phân bố nhị thức
+    home: F1
+    source: GDPT 2018
+    note: the programme of informatics also has phân phối nhị thức; phân bố is the word of the mathematics programme and of TCVN
   # F2 Laboratory Practice and Safety
   - en: hazard
     vi: mối nguy hiểm
@@ -207,6 +249,110 @@ entries:
     vi: kết tinh lại
     home: F2
     source: university textbooks
+  # F3 Measurement and Statistics for Chemists
+  - en: measurand
+    vi: đại lượng đo
+    home: F3
+    source: TCVN
+    note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: resolution
+    vi: độ phân giải
+    home: F3
+    source: TCVN
+    note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: standard uncertainty
+    vi: độ không đảm bảo đo chuẩn
+    home: F3
+    source: TCVN
+    note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: base unit
+    vi: đơn vị cơ bản
+    home: F3
+    source: GDPT 2018
+    note: of the SI
+  - en: standard deviation
+    vi: độ lệch chuẩn
+    home: F3
+    source: GDPT 2018
+  - en: normal distribution
+    vi: phân bố chuẩn
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: trueness
+    vi: độ đúng
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: precision
+    vi: độ chụm
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: bias
+    vi: độ chệch
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: repeatability
+    vi: độ lặp lại
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: uncertainty budget
+    vi: bảng thành phần độ không đảm bảo đo
+    home: F3
+    source: TCVN
+    note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: type A evaluation
+    vi: đánh giá loại A của độ không đảm bảo đo
+    home: F3
+    source: TCVN
+    note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: type B evaluation
+    vi: đánh giá loại B của độ không đảm bảo đo
+    home: F3
+    source: TCVN
+    note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: coverage factor
+    vi: hệ số phủ
+    home: F3
+    source: TCVN
+    note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: significant digits
+    vi: chữ số có nghĩa
+    home: F3
+    source: TCVN
+    note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: residual
+    vi: phần dư
+    home: F3
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: outlier
+    vi: giá trị bất thường
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: median
+    vi: trung vị
+    home: F3
+    source: GDPT 2018
+  - en: reproducibility
+    vi: độ tái lập
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: interlaboratory trial
+    vi: thí nghiệm liên phòng
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: reference material
+    vi: mẫu chuẩn
+    home: F3
+    source: TCVN
+    note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
   # F4 The Language of Chemistry: Names, Formulas and Structures
   - en: skeletal formula
     vi: công thức khung phân tử
@@ -216,6 +362,23 @@ entries:
     vi: tên hệ thống
     home: F4
     source: university textbooks
+  - en: trivial name
+    vi: tên thông thường
+    home: F4
+    source: GDPT 2018
+  - en: molecular formula
+    vi: công thức phân tử
+    home: F4
+    source: GDPT 2018
+  - en: condensed formula
+    vi: công thức cấu tạo thu gọn
+    home: F4
+    source: GDPT 2018
+  - en: cis-trans isomers
+    vi: "đồng phân cis, trans"
+    home: F4
+    source: GDPT 2018
+    note: "the word of the programme for complexes; for alkenes the programme says đồng phân hình học (cis, trans)"
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -314,6 +477,95 @@ entries:
     vi: liên kết hydrogen
     home: P1
     source: GDPT 2018
+  - en: molar volume
+    vi: thể tích mol
+    home: P1
+    source: GDPT 2018
+  - en: mass number
+    vi: số khối
+    home: P1
+    source: GDPT 2018
+  - en: mass spectrum
+    vi: phổ khối lượng
+    home: P1
+    source: GDPT 2018
+  - en: photon
+    vi: photon
+    home: P1
+    source: GDPT 2018
+  - en: emission spectrum
+    vi: quang phổ phát xạ
+    home: P1
+    source: GDPT 2018
+  - en: wave function
+    vi: hàm sóng
+    home: P1
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: node
+    vi: nút
+    home: P1
+    source: GDPT 2018
+    note: "a term of physics, from the glossary of Physics 3.0, where it is the node of a wave"
+  - en: subshell
+    vi: phân lớp electron
+    home: P1
+    source: GDPT 2018
+  - en: atomic radius
+    vi: bán kính nguyên tử
+    home: P1
+    source: GDPT 2018
+  - en: electron affinity
+    vi: ái lực electron
+    home: P1
+    source: choice of this project
+    note: the word of the table of the quantities. No school or university textbook was opened for this term yet
+  - en: bond energy
+    vi: năng lượng liên kết
+    home: P1
+    source: GDPT 2018
+  - en: bond length
+    vi: độ dài liên kết
+    home: P1
+    source: GDPT 2018
+    note: "the programme writes độ dài, góc liên kết"
+  - en: polar bond
+    vi: liên kết cộng hoá trị phân cực
+    home: P1
+    source: GDPT 2018
+  - en: octet rule
+    vi: quy tắc octet
+    home: P1
+    source: GDPT 2018
+  - en: sigma bond
+    vi: liên kết sigma
+    home: P1
+    source: GDPT 2018
+    note: the programme writes it with the Greek letter
+  - en: pi bond
+    vi: liên kết pi
+    home: P1
+    source: GDPT 2018
+    note: the programme writes it with the Greek letter
+  - en: polar molecule
+    vi: phân tử phân cực
+    home: P1
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: paramagnetism
+    vi: tính thuận từ
+    home: P1
+    source: university textbooks
+    note: "a term of physics, from the glossary of Physics 3.0"
+  - en: gas pressure
+    vi: áp suất khí
+    home: P1
+    source: GDPT 2018
+  - en: thermodynamic temperature
+    vi: nhiệt độ nhiệt động lực học
+    home: P1
+    source: choice of this project
+    note: the word of the table of the quantities. The programme says nhiệt độ tuyệt đối for the same scale. No school or university textbook was opened for this term yet
   # P2 General Chemistry: Reactions and Energy
   - en: solution
     vi: dung dịch
@@ -358,10 +610,10 @@ entries:
     home: P2
     source: GDPT 2018
   - en: half-life
-    vi: chu kỳ bán huỷ
+    vi: chu kì bán huỷ
     home: P2
     source: choice of this project
-    note: "the half-life of a reaction: huỷ, because a substance is used up. Chu kỳ bán rã is only for radioactive decay. The spelling follows docs/languages.md: huỷ, as in thuỷ ngân. No school or university textbook was opened for this term yet"
+    note: "the half-life of a reaction: huỷ, because a substance is used up. Chu kì bán rã is only for radioactive decay. The spelling follows docs/languages.md: huỷ, as in thuỷ ngân. No school or university textbook was opened for this term yet"
   - en: rate constant
     vi: hằng số tốc độ phản ứng
     home: P2
@@ -389,10 +641,10 @@ entries:
     source: choice of this project
     note: "giai đoạn, as for an elementary step. No school or university textbook was opened for this term yet"
   - en: rate law
-    vi: định luật tốc độ
+    vi: phương trình tốc độ phản ứng
     home: P2
-    source: choice of this project
-    note: "the equation that gives the rate from the concentrations. No school or university textbook was opened for this term yet"
+    source: GDPT 2018
+    note: "the equation that gives the rate from the concentrations; the programme also says biểu thức tốc độ phản ứng"
   - en: pre-exponential factor
     vi: thừa số trước hàm mũ
     home: P2
@@ -442,6 +694,54 @@ entries:
     vi: điện phân
     home: P2
     source: GDPT 2018
+  - en: net ionic equation
+    vi: phương trình ion rút gọn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absorbance
+    vi: độ hấp thụ
+    home: P2
+    source: choice of this project
+    note: also the word of the table of the quantities. No school or university textbook was opened for this term yet
+  - en: calorimetry
+    vi: phép đo nhiệt lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: enthalpy of formation
+    vi: enthalpy tạo thành
+    home: P2
+    source: GDPT 2018
+    note: the programme also writes nhiệt tạo thành
+  - en: acid constant
+    vi: hằng số acid
+    home: P2
+    source: choice of this project
+    note: also the word of the table of the quantities. No school or university textbook was opened for this term yet
+  - en: alkalinity
+    vi: độ kiềm
+    home: P2
+    source: choice of this project
+    note: of a natural water. No school or university textbook was opened for this term yet
+  - en: buffer capacity
+    vi: dung lượng đệm
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cell voltage
+    vi: sức điện động của pin
+    home: P2
+    source: GDPT 2018
+    note: the chemistry programme writes sức điện động; the physics programme writes suất điện động for the same quantity
+  - en: electrode potential
+    vi: thế điện cực
+    home: P2
+    source: GDPT 2018
+  - en: corrosion
+    vi: ăn mòn
+    home: P2
+    source: GDPT 2018
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
@@ -459,10 +759,10 @@ entries:
     source: university textbooks
   # P10 Nuclear and Radiochemistry
   - en: radioactive half-life
-    vi: chu kỳ bán rã
+    vi: chu kì bán rã
     home: P10
-    source: choice of this project
-    note: "only for radioactive decay; the half-life of a reaction is chu kỳ bán huỷ. The Vietnamese Wikipedia uses bán rã for nuclides"
+    source: GDPT 2018
+    note: "only for radioactive decay; the half-life of a reaction is chu kì bán huỷ"
   # Q1 Quantum Chemistry
   - en: Pauli principle
     vi: nguyên lí Pauli

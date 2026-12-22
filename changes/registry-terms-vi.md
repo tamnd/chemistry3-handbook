@@ -1,0 +1,2 @@
+- Added: 62 Vietnamese terms of F1 to F4, P1 and P2, each with its source, for the pages and the glossary.
+- Changed: The Vietnamese terms follow the school programme of 2018: a rate law is "phương trình tốc độ phản ứng", a cell voltage is "sức điện động của pin", and "chu kì" has an i.
