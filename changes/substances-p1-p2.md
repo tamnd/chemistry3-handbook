@@ -1,1 +1,0 @@
-- Added: The records of 237 substances of P1 and P2, with their names in English and Vietnamese, their structures and their harmonised hazards. Each record names its public sources, and was compared with them.

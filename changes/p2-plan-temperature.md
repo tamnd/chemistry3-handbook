@@ -1,2 +1,0 @@
-- Fixed: The plan of P2 gives the times of the clock lab for 40 °C, the temperature of the water in the paper of 2019, and it names the 14 glasses of the lab page.
-- Safety: The note of the iodine tincture says who measures it in drops and who can use a syringe. The limits are the same.

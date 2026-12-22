@@ -1,4 +1,0 @@
-- Changed: The handbook uses chb 0.1.1. Each equation is checked for its atoms and its charge, each home lab for its materials, and each structure and mechanism for its electrons.
-- Added: The guides show how to write formulas and equations in `\ce{}`, how to give the materials of a home lab, and which helper draws which figure.
-- Safety: The restricted list `style/restricted.yaml`. A file that names one of its subjects needs a safety review of its present version in `style/reviews.yaml`.
-- Added: `chb check` reads the records of substances and the table of the elements, with the codes D001 to D008.
