@@ -1,5 +1,6 @@
 """F1, Chapter 13, fig:num-lemon. A glass of lemon juice that foams, a spoon of baking soda, and a strip of indicator paper."""
 
+import math
 import random
 
 from chb.figlib import FULL, figure, tint
@@ -22,12 +23,11 @@ def lemon(c):
         x, y = rng.uniform(8.1, 11.5), rng.uniform(3.05, 5.05)
         c.circle((x, y), rng.uniform(0.08, 0.2), width=0.5, color="#B79F3C", fill="white")
     for _ in range(16):
-        c.circle((rng.uniform(8.4, 11.2), rng.uniform(0.6, 2.7)), 0.07, width=0.5, color="#9A8427", fill="white")
+        c.circle((rng.uniform(8.4, 11.2), rng.choice((0.6, 0.85, 2.3, 2.6)) + rng.uniform(-0.1, 0.1)), 0.07, width=0.5, color="#9A8427", fill="white")
     c.path([(7.4, 8.0), (8.0, 0.0), (11.6, 0.0), (12.2, 8.0)], width=1.4)
     # half a lemon
     c.circle((2.2, 1.5), 1.5, width=1.0, fill="#E9C93A")
     c.circle((2.2, 1.5), 1.32, width=0.5, fill="#FBF3CF", color="#C9AF3A")
-    import math
     for k in range(9):
         a0, a1 = math.radians(40 * k + 4), math.radians(40 * k + 36)
         pts = [(2.2 + 0.16 * math.cos((a0 + a1) / 2), 1.5 + 0.16 * math.sin((a0 + a1) / 2))]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.1pt" height="189.78pt" viewBox="0 0 325.1 189.78">
-<!-- figure f1-13-two-curves-cross from figs/F1/f1-13-two-curves-cross.py, function two_curves_cross; no label -->
-<metadata id="m3-figure">{"name": "f1-13-two-curves-cross", "source": "figs/F1/f1-13-two-curves-cross.py", "function": "two_curves_cross", "labels": [], "sha256": "d14e7a678a0ccfa76dc39d0111306ebdd8d232788f0511d8658d7f8af658f060", "kind": "graph", "alt": "Charge in mol per litre against pH from 0 to 8. The plus charge falls from 1.5 at pH 0 to a level of 0.50 from pH 2 on. The minus charge rises from 0 to 0.75. The two cross once, at pH 5.03."}</metadata>
+<!-- figure f1-13-two-curves-cross from figs/F1/f1-13-two-curves-cross.py, function two_curves_cross; fig:num-two-curves-cross -->
+<metadata id="m3-figure">{"name": "f1-13-two-curves-cross", "source": "figs/F1/f1-13-two-curves-cross.py", "function": "two_curves_cross", "labels": ["fig:num-two-curves-cross"], "sha256": "d14e7a678a0ccfa76dc39d0111306ebdd8d232788f0511d8658d7f8af658f060", "kind": "graph", "alt": "Charge in mol per litre against pH from 0 to 8. The plus charge falls from 1.5 at pH 0 to a level of 0.50 from pH 2 on. The minus charge rises from 0 to 0.75. The two cross once, at pH 5.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

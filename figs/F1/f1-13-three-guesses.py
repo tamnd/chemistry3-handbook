@@ -14,7 +14,7 @@ def steps(x, places):
 
 
 @figure("f1-13-three-guesses", size=(FULL, 2.2), kind="graph",
-        alt="Three empty-looking graphs of pH against moles of soda for each mole of citric acid, from 0 to 3. In A the curve has three "
+        alt="Three graphs of pH against moles of soda for each mole of citric acid, from 0 to 3. In A the curve has three "
             "steep steps, at 1, 2 and 3. In B it climbs slowly and has one steep step at 3. In C it is a straight ramp with no step.")
 def three_guesses(c):
     for i, (name, colour, places) in enumerate((("A", PLUS, (0.97, 1.97, 2.93)), ("B", MINUS, (2.93,)), ("C", FOURTH, None))):
@@ -23,5 +23,5 @@ def three_guesses(c):
         c.curve(f.fn((lambda x: 2 + 8 * x / 3) if places is None else (lambda x, p=places: steps(x, p)), n=400), color=colour, width=1.8)
         c.label(f(0, 11), r"\mathrm{pH}", pos="above right", gap=2)
         c.text(f(0.3, 9.3), name, pos="right", gap=0, color=colour, size="large")
-        c.text(f(1.5, -3.1), "soda", pos="center")
+        c.text(f(1.5, -2.9), "moles of soda", pos="center")
     c.view(-0.4, 20.0, -1.6, 5.4)

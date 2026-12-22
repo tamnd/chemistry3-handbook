@@ -225,13 +225,6 @@
     en: [numerical solutions]
   home: F1/13-when-algebra-fails
   prerequisites: []
-- id: stiff-equation
-  term:
-    en: stiff equation
-  forms:
-    en: [stiff equations]
-  home: F1/13-when-algebra-fails
-  prerequisites: [numerical-solution, differential-equation]
 
 # F2 Laboratory Practice and Safety
 - id: hazard
