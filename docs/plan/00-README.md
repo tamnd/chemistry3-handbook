@@ -23,6 +23,7 @@ The map has 248 volumes and about 99,200 pages of budget on 12 shelves: 25 schoo
 | [roadmap/phases.md](roadmap/phases.md) | The order of writing, phase by phase |
 | [volumes/P1.md](volumes/P1.md) | The detailed plan of P1, the first undergraduate volume: 14 chapters that several writers can write at the same time, with the battery lab in full |
 | [volumes/P2.md](volumes/P2.md) | The detailed plan of a volume before its first chapter is written: notation, budgets, sections, figures, labs, data, simulations and Lean. P2 is the first, with the sample chapter in full |
+| [volumes/F1.md](volumes/F1.md) | The detailed plan of F1, the mathematics for the first two years of chemistry: 13 chapters, eight of which can start at once, with the simulations and the Lean statements after the text |
 | [40-the-chapter.md](40-the-chapter.md) | The chapter standard: the parts of a chapter, the voice, the three views, the forms of the text |
 | [41-experiments.md](41-experiments.md) | Kitchen labs, phone labs, supervised labs, real data labs, the kits |
 | [42-figures-and-code.md](42-figures-and-code.md) | Figures as programs, molecules in 3D, photographs, simulations in Go, the checks on all of them |
