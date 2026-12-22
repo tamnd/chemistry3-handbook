@@ -234,6 +234,18 @@
     en: [GHS pictograms]
   home: F2/02-reading-the-label
   prerequisites: [hazard]
+- id: tare
+  term:
+    en: tare
+  forms:
+    en: [tares, tared]
+  home: F2/04-weighing-and-volume/01-a-balance-and-its-air
+  prerequisites: []
+- id: weighing-by-difference
+  term:
+    en: weighing by difference
+  home: F2/04-weighing-and-volume/02-by-difference
+  prerequisites: [tare]
 - id: standard-solution
   term:
     en: standard solution
