@@ -22,7 +22,7 @@ title: Answers and solutions
 1. All of it, 3.02 L. The 20 mL cannot be taken out again.
 2. You do not pour. Without the names of what is inside, the first two questions of @fig:was-ask have no answer. Your beaker stays covered, with its name on it, and the person in charge decides about the bottle.
 3. One day makes $15 \times \qty{40}{mL} = \qty{600}{mL}$, and four fifths of 2.5 L are 2000 mL. That is 3.3 days, so three days fit.
-4. No. Nobody opens it and nobody moves it. You leave together, keep others out, and call the person in charge.
+4. No. Nobody opens it and nobody moves it. You leave together, keep others out, and call the person in charge, or the emergency number where nobody is in charge.
 :::
 
 ## Solutions

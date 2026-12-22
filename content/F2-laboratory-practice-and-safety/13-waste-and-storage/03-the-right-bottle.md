@@ -34,7 +34,7 @@ This book gives no list of such pairs. A list would never be complete, and someo
 The same liquid makes the same gas three times. A bottle with swollen sides is a warning, and the only thing to do with it is to go away from it.
 :::
 
-The bottle on the right in the picture is one that nobody should touch. Its sides bulge, or its bottom has become round so that it rocks. How much more the wall can hold, no one can see. So nobody opens it to let the gas out, and nobody carries it outside. You leave the room, take the others with you, keep people out, and call the person in charge.
+The bottle on the right in the picture is one that nobody should touch. Its sides bulge, or its bottom has become round so that it rocks. How much more the wall can hold, no one can see. So nobody opens it to let the gas out, and nobody carries it outside. You leave the room, take the others with you, keep people out, and call the person in charge. Where nobody is in charge, at home for example, you call the emergency number.
 
 Such a bottle starts with a liquid that was not finished. A beaker that still bubbles, or that is still warm from its reaction, stays open in the fume hood. It goes into no bottle, and the person in charge decides when it may. @fig:was-ask puts this together with the rest. Three questions stand between a beaker and a bottle, and one "no" is enough to stop.
 
