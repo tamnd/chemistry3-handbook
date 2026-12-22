@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="153.42pt" viewBox="0 0 377.47 153.42">
 <!-- figure p1-05-crowd-at-the-limit from figs/P1/p1-05-crowd-at-the-limit.py, function crowd_at_the_limit; fig:lin-crowd-at-the-limit -->
-<metadata id="m3-figure">{"name": "p1-05-crowd-at-the-limit", "source": "figs/P1/p1-05-crowd-at-the-limit.py", "function": "crowd_at_the_limit", "labels": ["fig:lin-crowd-at-the-limit"], "sha256": "bf28c24759578e98d44fbe16ddcb04418248693a09205cf1408f5df86ace757a", "kind": "spectrum", "alt": "Two strips. The upper one shows the lines of hydrogen from 356 to 680 nanometres, far apart at the red end and closer and closer toward the ultraviolet. The lower one shows 363 to 399 nanometres, with lines for n equal to 7, 8, 9, 10 and more that crowd together and end at 364.6 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-crowd-at-the-limit", "source": "figs/P1/p1-05-crowd-at-the-limit.py", "function": "crowd_at_the_limit", "labels": ["fig:lin-crowd-at-the-limit"], "sha256": "744a4a8d324b8291f93e2fe99f11cc1e538a05ab00b552c59b6f41edd56da820", "kind": "spectrum", "alt": "Two strips. The upper one shows the lines of hydrogen from 356 to 680 nanometres, far apart at the red end and closer and closer toward the ultraviolet. The lower one shows 363 to 399 nanometres, with lines for n equal to 7, 8, 9, 10 and more that crowd together and end at 364.6 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

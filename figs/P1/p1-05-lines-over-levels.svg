@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.98pt" height="194.47pt" viewBox="0 0 373.98 194.47">
 <!-- figure p1-05-lines-over-levels from figs/P1/p1-05-lines-over-levels.py, function lines_over_levels; fig:lin-lines-over-levels -->
-<metadata id="m3-figure">{"name": "p1-05-lines-over-levels", "source": "figs/P1/p1-05-lines-over-levels.py", "function": "lines_over_levels", "labels": ["fig:lin-lines-over-levels"], "sha256": "a367b8b571511ffd908789a7718d383342e556a0a4826d98ff5cef9e5e4c17b3", "kind": "spectrum", "alt": "Above, the spectrum of hydrogen with lines at 656, 486, 434 and 410 nanometres. Below, the levels 2 to 6 of hydrogen at minus 3.400, minus 1.511, minus 0.850, minus 0.544 and minus 0.378 electronvolts. Under each line an arrow goes from one of the levels 3, 4, 5 and 6 down to the level 2. The longest arrow belongs to violet."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-lines-over-levels", "source": "figs/P1/p1-05-lines-over-levels.py", "function": "lines_over_levels", "labels": ["fig:lin-lines-over-levels"], "sha256": "526bd33d594216cf6967f6bbedc58340ae6370edf107575c537faf786f0183ea", "kind": "spectrum", "alt": "Above, the spectrum of hydrogen with lines at 656, 486, 434 and 410 nanometres. Below, the levels 2 to 6 of hydrogen at minus 3.400, minus 1.511, minus 0.850, minus 0.544 and minus 0.378 electronvolts. Under each line an arrow goes from one of the levels 3, 4, 5 and 6 down to the level 2. The longest arrow belongs to violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

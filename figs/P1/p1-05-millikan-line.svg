@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.45pt" height="175.69pt" viewBox="0 0 296.45 175.69">
 <!-- figure p1-05-millikan-line from figs/P1/p1-05-millikan-line.py, function millikan_line; fig:lin-millikan-line -->
-<metadata id="m3-figure">{"name": "p1-05-millikan-line", "source": "figs/P1/p1-05-millikan-line.py", "function": "millikan_line", "labels": ["fig:lin-millikan-line"], "sha256": "3cfae5436a47192b63c8270212fb0c585e7e316a581da0966dcbb24e12b93a9c", "kind": "graph", "alt": "A graph of the energy of the fastest electrons in electronvolts against the frequency of the light in units of ten to the fourteen hertz. Six points for sodium lie on a straight line that starts at zero energy at 4.39 and reaches 3.04 electronvolts at 11.8. A dashed parallel line, moved to the right, stands for a metal that holds its electrons more tightly."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-millikan-line", "source": "figs/P1/p1-05-millikan-line.py", "function": "millikan_line", "labels": ["fig:lin-millikan-line"], "sha256": "663bb668be02f2d6317615f7bf0fdf9f2e2d162c57e6450ba9a01203894ceb72", "kind": "graph", "alt": "A graph of the energy of the fastest electrons in electronvolts against the frequency of the light in units of ten to the fourteen hertz. Six points for sodium lie on a straight line that starts at zero energy at 4.39 and reaches 3.04 electronvolts at 11.8. A dashed parallel line, moved to the right, stands for a metal that holds its electrons more tightly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

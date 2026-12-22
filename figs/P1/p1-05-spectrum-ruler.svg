@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.76pt" height="134.34pt" viewBox="0 0 378.76 134.34">
 <!-- figure p1-05-spectrum-ruler from figs/P1/p1-05-spectrum-ruler.py, function spectrum_ruler; fig:lin-spectrum-ruler -->
-<metadata id="m3-figure">{"name": "p1-05-spectrum-ruler", "source": "figs/P1/p1-05-spectrum-ruler.py", "function": "spectrum_ruler", "labels": ["fig:lin-spectrum-ruler"], "sha256": "d314a9469d46d724f54d34a8202dc6f61c8d199106bf86aa0b5b46b11434ff0b", "kind": "spectrum", "alt": "A long scale of wavelengths from 10 metres on the left to a millionth of a millionth of a metre on the right. Each mark is ten times shorter than the one before. In order: radio, microwaves, infrared, a very narrow window of visible light, ultraviolet, X-rays and gamma rays. Under each name stands what it does to matter. The visible window is drawn again above, much wider, from 750 to 380 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-spectrum-ruler", "source": "figs/P1/p1-05-spectrum-ruler.py", "function": "spectrum_ruler", "labels": ["fig:lin-spectrum-ruler"], "sha256": "ca480096025a3c7949e4017346f7abff9cf901a7818ecc3e713aaec7a6ab27b6", "kind": "spectrum", "alt": "A long scale of wavelengths from 10 metres on the left to a millionth of a millionth of a metre on the right. Each mark is ten times shorter than the one before. In order: radio, microwaves, infrared, a very narrow window of visible light, ultraviolet, X-rays and gamma rays. Under each name stands what it does to matter. The visible window is drawn again above, much wider, from 750 to 380 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.46pt" height="80.55pt" viewBox="0 0 376.46 80.55">
 <!-- figure p1-05-sun-cream from figs/P1/p1-05-sun-cream.py, function sun_cream; fig:lin-sun-cream -->
-<metadata id="m3-figure">{"name": "p1-05-sun-cream", "source": "figs/P1/p1-05-sun-cream.py", "function": "sun_cream", "labels": ["fig:lin-sun-cream"], "sha256": "95d9f6a46168982e5677b21d183d911df583931ed96967181c6a39b138d1021d", "kind": "spectrum", "alt": "A scale of wavelength from 270 to 470 nanometres with the energy of a mole of photons above it, from 443 to 255 kilojoules. Below 295 nanometres almost no sunlight reaches the ground. From 295 to 320 is the light that does most of the damage to DNA in skin. From 320 to 405 the damage is smaller and not zero. From 380 on the eye sees the light."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-sun-cream", "source": "figs/P1/p1-05-sun-cream.py", "function": "sun_cream", "labels": ["fig:lin-sun-cream"], "sha256": "8c46184f3dd595abb6f54f52200b2867475ba764891e13671e321747b9f71952", "kind": "spectrum", "alt": "A scale of wavelength from 270 to 470 nanometres with the energy of a mole of photons above it, from 443 to 255 kilojoules. Below 295 nanometres almost no sunlight reaches the ground. From 295 to 320 is the light that does most of the damage to DNA in skin. From 320 to 405 the damage is smaller and not zero. From 380 on the eye sees the light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
