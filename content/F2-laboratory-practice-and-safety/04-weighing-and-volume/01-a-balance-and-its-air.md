@@ -28,7 +28,7 @@ Four pushes that are not the mass of the sample. The arrows show the way of the 
 
 Moving air presses on the pan or lifts it. A door that opens, a fan or a sleeve is enough.
 
-A warm thing makes its own wind. The air beside it gets warm and rises, and it drags at the walls. NIST is the national laboratory for measurements in the United States, and it reports what this does to polished weights. Weights of 20 g that were 4 °C away from the temperature of the balance were wrong by up to 0.2 mg, and at 1 kg a difference of 2 °C gave up to 3 mg [@nist2019gmp10].
+A warm thing makes its own wind. The air beside it gets warm and rises, and it drags at the walls. NIST is the national laboratory for measurements in the United States, and it reports what this does to polished weights. Weights of 20 g that were 4 °C away from the temperature of the balance were wrong by up to 0.2 mg. At 1 kg a difference of 2 °C gave up to 3 mg [@nist2019gmp10].
 
 A finger leaves grease and water on the glass, and a hand warms the air in the box. So people take clean glass for an analytical balance with tweezers, with tongs or with a strip of paper. The gloves of the laboratory help against the grease, and not against the warmth.
 

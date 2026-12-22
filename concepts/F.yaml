@@ -279,6 +279,11 @@
     en: [to deliver]
   home: F2/04-weighing-and-volume/04-the-tool-for-the-job
   prerequisites: [meniscus]
+- id: buoyancy-correction
+  term:
+    en: buoyancy correction
+  home: F2/04-weighing-and-volume/06-water-is-the-judge
+  prerequisites: []
 - id: standard-solution
   term:
     en: standard solution
