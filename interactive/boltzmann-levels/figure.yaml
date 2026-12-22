@@ -34,8 +34,8 @@ say:
     en: "The step is of the size of RT. Each rung has a good part of the molecules of the rung below it."
     vi: "Bậc thang cỡ bằng RT. Mỗi bậc có một phần đáng kể số phân tử của bậc ngay dưới nó."
   open:
-    en: "The step is small beside RT. The molecules spread over many rungs. The lowest one is still the fullest."
-    vi: "Bậc thang nhỏ so với RT. Các phân tử trải ra trên nhiều bậc. Bậc thấp nhất vẫn đông nhất."
+    en: "The step is smaller than RT. The molecules spread over many rungs. The lowest one is still the fullest."
+    vi: "Bậc thang nhỏ hơn RT. Các phân tử trải ra trên nhiều bậc. Bậc thấp nhất vẫn đông nhất."
 checks:
   - in: {warm: 300, gap: 2.55}
     out: {ratio: 0.35976112205130811, lowest: 64.02388779486918, mean: 0.56191701947868755, say: some}

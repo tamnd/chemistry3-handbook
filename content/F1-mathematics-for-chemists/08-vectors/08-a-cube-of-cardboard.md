@@ -38,7 +38,7 @@ Take thirty minutes. You need thin cardboard of 24 cm by 24 cm, for example an e
 :::
 
 ::: figure fig:vec-cube-net {fig=f1-08-cube-unfolded width=0.75}
-The net of the open box. The blue corners get a slit of 3 mm. After folding they are four corners of the cube, and no two of them share an edge.
+The net of the open box. The blue corners get a slit of 3 mm. The drawing makes the slits longer than they are, so that you can see them. After folding they are four corners of the cube, and no two of them share an edge.
 :::
 
 ::: figure fig:vec-box-build {fig=f1-08-box-build width=1}
@@ -47,7 +47,7 @@ The net of the open box. The blue corners get a slit of 3 mm. After folding they
 
 ## Compare
 
-- **In the middle.** The wide card should fit all six pairs, and the right angle none. A knot that is 3 mm away from the middle changes some angles by up to 6°, and the slits add up to 3°. So a small gap at the card is no failure.
+- **In the middle.** The wide card should fit all six pairs, and the right angle none. A knot that is 3 mm away from the middle changes some angles by up to about 4°, and the slits add up to 3°. So a small gap at the card is no failure.
 - **The strings.** From the knot to each corner it is half a diagonal of the cube, $\tfrac12\sqrt3 \times 8 = 6.93$ cm. In methane it is 1.087 Å, so your box is a molecule made about 640 million times larger.
 - **Why the sheet of paper knows the angle.** The long side of A4 is $\sqrt2$ times the short one. Cut a cube through two opposite edges, and the cut is a rectangle with the edge as one side and the diagonal of a face, $\sqrt2$ times as long, as the other. Its two diagonals are the ways from corner to corner through the middle. So a sheet of A4 is such a cut. A sheet of the size Letter, 11 by 8.5 inches, gives 104.6° and does not fit. With such paper, draw a rectangle of 11.3 cm by 8.0 cm first.
 - **After the move.** The two upper strings open to 135°, and the two lower ones close to 90°. The second card fits them now. The four mixed pairs come down to about 106°. Put the knot at (0, 0, 1.657) and compute them from the list of the corners, (4, 4, 4) and so on. The cosines are −0.707, 0 and four times −0.271, and their sum is −1.79.
