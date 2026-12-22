@@ -1,15 +1,15 @@
 title: What Is Inside?
 budget: 44
 concepts: [isotope, mass-number, mass-spectrum]
-figures: [p1-04-opening, p1-04-cathode-tube, p1-04-ray-bends, p1-04-charge-to-mass, p1-04-plum-pudding-question, p1-04-oil-drop-setup, p1-04-drop-forces,
+figures: [p1-04-opening, p1-04-cathode-tube, p1-04-ray-bends, p1-04-two-pushes, p1-04-charge-to-mass, p1-04-plum-pudding-question, p1-04-oil-drop-setup, p1-04-drop-forces,
   p1-04-charge-in-steps, p1-04-charges-on-a-comb, p1-04-find-the-unit,
   p1-04-foil-setup, p1-04-two-atoms-in-the-beam, p1-04-head-on-hill, p1-04-scatter-angles, p1-04-atom-to-scale,
   p1-04-x-ray-staircase, p1-04-moseley-line, p1-04-weight-order-fails, p1-04-gap-at-43,
   p1-04-mass-spectrometer, p1-04-chlorine-two-peaks, p1-04-three-particles, p1-04-isotope-row, p1-04-three-views-gold,
   p1-04-weighted-balance, p1-04-cl2-pattern, p1-04-pattern-builder,
-  p1-04-three-drawings, p1-04-evidence-table, p1-04-summary-three-views,
+  p1-04-truck-and-hedge, p1-04-three-drawings, p1-04-evidence-table, p1-04-summary-three-views,
   p1-04-problem-unknown-spectrum, p1-04-problem-six-drops, p1-04-problem-draw-paths, p1-04-problem-mixed-spectrum,
-  p1-04-lab-two-rulers, p1-04-lab-second-line, p1-04-lab-number-the-steps, p1-04-lab-names-and-numbers,
+  p1-04-lab-two-rulers, p1-04-lab-second-line, p1-04-lab-number-the-steps, p1-04-lab-names-and-numbers, p1-04-lab-second-ruler,
   p1-04-lab-bags, p1-04-lab-bags-steps]
 sims: [alpha-scatter, isotope-pattern]
 data: [moseley-1914]

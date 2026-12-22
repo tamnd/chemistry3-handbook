@@ -13,7 +13,11 @@ About one thousandth of a millimetre. For gold the atom is 18,300 times as wide 
 ::: misconception mis:nuc-empty (Mostly empty does not mean easy to cross)
 Nearly all of a gold atom is a place that an alpha particle does not notice. Your hand is made of atoms, and the table too. Why does your hand not go through the table?
 
-Because your hand is not an alpha particle. The room around the nucleus is not empty (@sec:nuc-a-marble-in-a-park). The electrons are there, and with them a negative charge that is as large as the charge of the nucleus. A fast alpha particle runs through it as a truck runs through a hedge. It has 7.69 MeV. An atom of your hand has about 0.04 eV from its heat, and that is 200 million times less. When two such slow atoms meet, their electrons push each other away long before the nuclei come near. What fills the wide room with so little mass is the question of Chapter 6. (For this idea we looked up no study.)
+Because your hand is not an alpha particle. The room around the nucleus is not empty (@sec:nuc-a-marble-in-a-park). The electrons are there, and with them a negative charge that is as large as the charge of the nucleus. A fast alpha particle runs through it as a truck runs through a hedge (@fig:nuc-truck-and-hedge). It has 7.69 MeV. An atom of your hand has about 0.04 eV from its heat, and that is 200 million times less. When two such slow atoms meet, their electrons push each other away long before the nuclei come near. What fills the wide room with so little mass is the question of Chapter 6. (For this idea we looked up no study.)
+:::
+
+::: figure fig:nuc-truck-and-hedge {fig=p1-04-truck-and-hedge width=1}
+Two ways to meet an atom. The alpha particle runs through the electrons. The slow atom turns back where the two clouds touch. The nuclei are drawn far too large.
 :::
 
 ::: misconception mis:nuc-atom-is-the-picture (An atom does not look like one of its pictures)
