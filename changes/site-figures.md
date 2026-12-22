@@ -1,0 +1,1 @@
+- Added: The workflow Site opens each moving figure of the website in a browser and uses its sliders and buttons.

@@ -60,3 +60,21 @@ jobs:
           uv tool dir --bin >>"$GITHUB_PATH"
       - name: Build the website and check it
         run: chb site sync --root handbook --site site
+      - name: "Trial: chb of the branch live-figures"
+        run: |
+          uv venv -q --python 3.14 /tmp/live
+          uv pip install -q --python /tmp/live/bin/python "chb[browser] @ git+https://github.com/tamnd/chemistry3-agent@live-figures"
+      - name: Use each moving figure in Chrome
+        run: /tmp/live/bin/chb site figures --site site --json chrome.json --summary "$GITHUB_STEP_SUMMARY"
+      - name: Install Firefox and WebKit
+        run: /tmp/live/bin/playwright install --with-deps firefox webkit
+      - name: Use each moving figure in Firefox
+        run: /tmp/live/bin/chb site figures --site site --browser firefox --json firefox.json --summary "$GITHUB_STEP_SUMMARY"
+      - name: Use each moving figure in WebKit
+        run: /tmp/live/bin/chb site figures --site site --browser webkit --json webkit.json --summary "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: always()
+        with:
+          name: figures
+          path: "*.json"
+          retention-days: 3
