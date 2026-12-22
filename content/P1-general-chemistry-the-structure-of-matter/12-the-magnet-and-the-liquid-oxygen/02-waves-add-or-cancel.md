@@ -68,6 +68,29 @@ If $c_1 + c_2$ is not zero, you may divide the first equation by it, and $E = \a
 
 For two 1s waves $\beta$ is negative. So the sum, with $\alpha + \beta$, lies below the level of the atom, and the difference, with $\alpha - \beta$, lies above it. The nearer the atoms, the stronger the coupling, and the farther the two levels part.
 
+You can also let a computer find the two levels without any trick. Give the left wave the weight 1 and the right one the weight $x$. The first of the two equations then says $E = \alpha + \beta x$, and the second says $E = (\beta + \alpha x)/x$. For most $x$ these are two different energies, so such a mix is no orbital. This function, in the language Go, searches for the $x$ where they agree:
+
+```go file=examples/P1/two-waves/main.go region=level
+// level looks for the mix 1 : x of two equal waves, with x from lo to hi,
+// for which the two equations give one and the same energy.
+func level(alpha, beta, lo, hi float64) (x, energy float64) {
+    differ := func(x float64) float64 {
+        return (alpha + beta*x) - (beta+alpha*x)/x
+    }
+    for range 60 { // halve the space each time
+        x = (lo + hi) / 2
+        if differ(lo)*differ(x) <= 0 {
+            hi = x
+        } else {
+            lo = x
+        }
+    }
+    return x, alpha + beta*x
+}
+```
+
+The whole program is in the folder `examples/P1/two-waves` of the repository of this book. With $\alpha = -13.6$ eV and $\beta = -2$ eV it finds $x = 1$ with $-15.6$ eV and $x = -1$ with $-11.6$ eV, which are $\alpha + \beta$ and $\alpha - \beta$. Then it draws both waves along the line through the two atoms. (The 2 eV is a round number for a try, not a measured one.)
+
 Remember it as a sentence: *two waves go in, two orbitals come out, one lower and one higher.* The upper one is not a mistake in the drawing, and you cannot leave it out. You will see in a moment that it can hold electrons, and what happens then.
 
 ## Fill them
