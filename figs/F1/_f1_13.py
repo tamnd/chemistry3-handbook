@@ -198,3 +198,38 @@ def chain_exact(t):
     a = math.exp(-K1 * t)
     b = K1 / (K2 - K1) * (math.exp(-K1 * t) - math.exp(-K2 * t))
     return a, b, 1 - a - b
+
+
+# ------------------------------------------------------------------------------- a slow and a fast step: A to R to P, per second
+SLOW, FAST = 0.10, 100.0
+
+
+def pair_exact(t):
+    a = math.exp(-SLOW * t)
+    r = SLOW / (FAST - SLOW) * (math.exp(-SLOW * t) - math.exp(-FAST * t))
+    return a, r, 1 - a - r
+
+
+def pair_forward(dt, n):
+    out = [(1.0, 0.0, 0.0)]
+    for _ in range(n):
+        a, r, p = out[-1]
+        go, on = SLOW * a * dt, FAST * r * dt
+        out.append((a - go, r + go - on, p + on))
+    return out
+
+
+def pair_backward(dt, n):
+    out = [(1.0, 0.0, 0.0)]
+    for _ in range(n):
+        a, r, p = out[-1]
+        a = a / (1 + SLOW * dt)
+        r = (r + SLOW * dt * a) / (1 + FAST * dt)
+        out.append((a, r, p + FAST * dt * r))
+    return out
+
+
+_a, _r, _p = pair_forward(0.025, 40)[-1]               # one second in steps that are a little too long
+assert round(_a, 3) == 0.905 and round(_r) == -11068 and round(_p) == 11068 and abs(_a + _r + _p - 1) < 1e-9
+assert [f"{1000 * s[1]:.3f}" for s in pair_backward(1.0, 2)[1:]] == ["0.900", "0.827"]
+assert [f"{1000 * pair_exact(t)[1]:.3f}" for t in (1, 2)] == ["0.906", "0.820"]

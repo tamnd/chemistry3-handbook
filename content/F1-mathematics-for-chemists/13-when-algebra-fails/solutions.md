@@ -27,3 +27,11 @@ title: Solutions
 4. Below. The curve gets steeper all the time, and each piece keeps the slope of its start, which is too small by the end.
 5. The sum is 1.060 and should be 1. The 0.060 that went to C was not taken out of B. The right line is 0.640, 0.300, 0.060.
 :::
+
+::: answer chk:fast-and-slow
+1. $k\,\Delta t < 2$ gives 0.5 s. Without a swing it is $k\,\Delta t \le 1$, so 0.25 s.
+2. Each step divides by $1 + 4 \times 0.5 = 3$: 33.3, 11.1, 3.7. The walk comes down calmly, and at the end it is about 15 times too high. Calm is not right.
+3. The limit is $2/50 = 0.04$ minutes. One hour has 60 minutes, so you need at least 1500 steps, and more if you want no swing.
+4. The slow one. If there is only the fast decay, you stop looking after a few hundredths of a second, and ten or twenty short steps are enough. It is stiff only if you want to follow something slow for a long time beside it. The unit is missing too: 100 per second is 6000 per minute, and the reaction is the same.
+5. The equation is $y_\text{new} + y_\text{new}^2 = 1$. Its positive root is $(\sqrt{5} - 1)/2 = 0.618$. The formula gives 0.5, so the backward step lands too high, as in @fig:num-three-factors.
+:::

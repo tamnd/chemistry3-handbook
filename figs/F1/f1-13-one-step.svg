@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="189.46pt" viewBox="0 0 378.1 189.46">
 <!-- figure f1-13-one-step from figs/F1/f1-13-one-step.py, function one_step; fig:num-one-step -->
-<metadata id="m3-figure">{"name": "f1-13-one-step", "source": "figs/F1/f1-13-one-step.py", "function": "one_step", "labels": ["fig:num-one-step"], "sha256": "e674c18de9c98613b13d64d9b67066e2e311012b621348ece75ba83c1b6ad734", "kind": "graph", "alt": "The share that is left, against the time from 0 to 8 minutes. The curve falls from 1 and bends upward. From its start a straight line with the slope of the start goes down for 5 minutes and lands at 0.55. The curve is at 0.638 there. The gap between them is marked as the miss of one step."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-one-step", "source": "figs/F1/f1-13-one-step.py", "function": "one_step", "labels": ["fig:num-one-step"], "sha256": "fb37b235512f4d974f847f3552c22e688cbb4b5cd6ee70884dc4144aa32215ca", "kind": "graph", "alt": "The share that is left, against the time from 0 to 8 minutes. The curve falls from 1 and bends upward. From its start a straight line with the slope of the start goes down for 5 minutes and lands at 0.55. The curve is at 0.638 there. The gap between them is marked as the miss of one step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

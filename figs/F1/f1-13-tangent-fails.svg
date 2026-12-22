@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.1pt" height="181.41pt" viewBox="0 0 380.1 181.41">
 <!-- figure f1-13-tangent-fails from figs/F1/f1-13-tangent-fails.py, function tangent_fails; fig:num-tangent-fails -->
-<metadata id="m3-figure">{"name": "f1-13-tangent-fails", "source": "figs/F1/f1-13-tangent-fails.py", "function": "tangent_fails", "labels": ["fig:num-tangent-fails"], "sha256": "a1994bbeefbb5f39cc9e713f3fe138a0e7ff6558bff8229ce5f4035d674d8743", "kind": "graph", "alt": "A curve that comes from below, crosses the level line at -1.33, has a top, crosses at zero, has its lowest point at 0.76 and crosses again at 1.31. Three straight tangents: from 0.5 one goes left to -0.26, from 0.7 an almost level one goes left to -2.85, and from 1.0 one goes right to 1.56."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-tangent-fails", "source": "figs/F1/f1-13-tangent-fails.py", "function": "tangent_fails", "labels": ["fig:num-tangent-fails"], "sha256": "2471eca3edf1fb82256ace2ac5a2a52a0cb0fc3a09f42c25c99a310bda303cc2", "kind": "graph", "alt": "A curve that comes from below, crosses the level line at -1.33, has a top, crosses at zero, has its lowest point at 0.76 and crosses again at 1.31. Three straight tangents: from 0.5 one goes left to -0.26, from 0.7 an almost level one goes left to -2.85, and from 1.0 one goes right to 1.56."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

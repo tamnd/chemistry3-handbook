@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="177.95pt" viewBox="0 0 373.82 177.95">
 <!-- figure f1-13-euler-steps from figs/F1/f1-13-euler-steps.py, function euler_steps; fig:num-euler-steps -->
-<metadata id="m3-figure">{"name": "f1-13-euler-steps", "source": "figs/F1/f1-13-euler-steps.py", "function": "euler_steps", "labels": ["fig:num-euler-steps"], "sha256": "e57852c2684cd93bf621f58119c6819b728f58cc663491980da68156fede4203", "kind": "graph", "alt": "The share that is left, against the time from 0 to 10 minutes. A smooth curve falls from 1 to 0.407. A chain of ten short straight pieces lies below it and ends at 0.389. A chain of five longer pieces lies lower still and ends at 0.371. The gap grows on the way."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-euler-steps", "source": "figs/F1/f1-13-euler-steps.py", "function": "euler_steps", "labels": ["fig:num-euler-steps"], "sha256": "d1e59242effb2f5ea39a29d7fcb0332ca75635af25adbf87cbfc19039b214438", "kind": "graph", "alt": "The share that is left, against the time from 0 to 10 minutes. A smooth curve falls from 1 to 0.407. A chain of ten short straight pieces lies below it and ends at 0.389. A chain of five longer pieces lies lower still and ends at 0.371. The gap grows on the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

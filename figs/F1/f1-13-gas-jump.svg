@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="193.71pt" viewBox="0 0 378.1 193.71">
 <!-- figure f1-13-gas-jump from figs/F1/f1-13-gas-jump.py, function gas_jump; fig:num-gas-jump -->
-<metadata id="m3-figure">{"name": "f1-13-gas-jump", "source": "figs/F1/f1-13-gas-jump.py", "function": "gas_jump", "labels": ["fig:num-gas-jump"], "sha256": "21b2e3e3b6e188be76e782f25681e9cf2cdfa64c5ac3e46d8a7448d9c79a9c88", "kind": "graph", "alt": "Pressure from 30 to 60 bar against the volume from 0.28 to 0.56 litres. The curve of van der Waals falls from 58 bar to 37 bar. A dashed curve, the simple law, lies above it. A level line stands at 50 bar. From 0.499 litres on the curve, at 40 bar, a tangent goes up to the left and meets the line at 0.335. From the curve there a second tangent comes back to 0.363, near the crossing at 0.364."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-gas-jump", "source": "figs/F1/f1-13-gas-jump.py", "function": "gas_jump", "labels": ["fig:num-gas-jump"], "sha256": "3d21c4e474a5f0b5a4675fb52036f445df07a92b3f84fe3ad44f1dd3b8c14b7d", "kind": "graph", "alt": "Pressure from 30 to 60 bar against the volume from 0.28 to 0.56 litres. The curve of van der Waals falls from 58 bar to 37 bar. A dashed curve, the simple law, lies above it. A level line stands at 50 bar. From 0.499 litres on the curve, at 40 bar, a tangent goes up to the left and meets the line at 0.335. From the curve there a second tangent comes back to 0.363, near the crossing at 0.364."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

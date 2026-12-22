@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="192.77pt" viewBox="0 0 376.34 192.77">
 <!-- figure f1-13-chain-in-steps from figs/F1/f1-13-chain-in-steps.py, function chain_in_steps; fig:num-chain-in-steps -->
-<metadata id="m3-figure">{"name": "f1-13-chain-in-steps", "source": "figs/F1/f1-13-chain-in-steps.py", "function": "chain_in_steps", "labels": ["fig:num-chain-in-steps"], "sha256": "3c9547f5fab017164f327161ada272ab7d243af74e0ff186248854b25b56de13", "kind": "graph", "alt": "The shares of A, B and C against the time from 0 to 30 minutes. Curves from the formula: A falls from 1, B rises to 0.30 near 8 minutes and falls, C rises. Points from steps of 2 minutes lie near the curves. The points of A lie a little below their curve and the first points of B too high. A row of small points at the height 1 is the sum of the three."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-chain-in-steps", "source": "figs/F1/f1-13-chain-in-steps.py", "function": "chain_in_steps", "labels": ["fig:num-chain-in-steps"], "sha256": "95fd9e0367d990891057dcd14d1865e45ab56435e6a98f1a5a82446b263a6a68", "kind": "graph", "alt": "The shares of A, B and C against the time from 0 to 30 minutes. Curves from the formula: A falls from 1, B rises to 0.30 near 8 minutes and falls, C rises. Points from steps of 2 minutes lie near the curves. The points of A lie a little below their curve and the first points of B too high. A row of small points at the height 1 is the sum of the three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
