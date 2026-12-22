@@ -1,0 +1,11 @@
+# The record of the safety reviews (docs/plan/52-hazard-policy.md, section "The review").
+# One entry for each file and pull request. `hash` is the start of the SHA-256 of the file, so a new version of the file needs a new review.
+#
+#   - file: content/F2-safety/03-reactive/02-accidents.md
+#     classes: [explosives]
+#     hash: 1a2b3c4d
+#     pull: 57
+#     date: 2026-12-22
+#
+# No file has needed a review yet.
+[]

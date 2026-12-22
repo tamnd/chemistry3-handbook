@@ -67,7 +67,7 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 | 3. What the symbols say | The formula, the equation, the graph | The two equations, and the graph of the concentrations with the switch marked |
 
 - **The order and the frame are the same** in every volume. A thing has the same colour in all three panels, in the text and in the simulation.
-- **The particle panel conserves atoms.** Count them before and after. A count by `chb` is planned (v0.3.0); until then the writer and the second reader count.
+- **The particle panel conserves atoms.** Count them before and after: `ch.conserved` of the figure library does it in the program of the figure.
 - **Show the crowd.** One pair of molecules does not show a rate or an equilibrium. Draw many, and say that a real drop has far more.
 - **Say what the drawing gets wrong:** the scale, the colours, the empty space, the number of particles.
 - **At least two problems in each chapter** give one panel and ask for another.
@@ -77,7 +77,7 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 - **Every law has its evidence (D9).** Each `law` block links to the experiment or the data that tests it. In a volume of theory the evidence is a data lab.
 - **A model lists its assumptions first.** Then its equations, then where it fails. "The reaction is first order" never appears without its condition, such as "at 65 °C, in the gas, at these pressures".
 - **A derivation shows every step that a reader at the level needs.** Each step that is not a direct computation names what it uses. A step that you can skip is marked, not removed.
-- **Each reaction equation balances in atoms and in charge (D10),** and has its state symbols up to the first year of university. The commands `\ce{}` and `\sub{}`, the blocks `reaction`, `mechanism` and `substance`, and the balance check are planned (v0.2.0).
+- **Each reaction equation balances in atoms and in charge (D10),** and has its state symbols up to the first year of university. Write it in `\ce{}`: `chb` counts the atoms and the charge. The command `\sub{}` and the blocks `reaction`, `mechanism` and `substance` are planned (v0.2.0).
 - **A curved arrow starts at electrons:** at a lone pair or a bond, never at a proton. Each step of a mechanism keeps atoms, charge and electrons.
 - **An energy has its basis.** Write ΔH° or ΔG° with the temperature, the standard pressure of 1 bar and "per mole of reaction as written". Never use ΔG° for a mixture that is not at standard conditions: there, ΔG and the reaction quotient decide.
 - **Names follow IUPAC,** with the common name at first use: ethanoic acid (acetic acid).
@@ -90,7 +90,7 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md) gives the reasons and the sources.
 
 - **No constant typed by hand.** Write `\const{N_A}`, `\const{R}` or `\const{F}`. `chb` puts in the value, the unit and the uncertainty from `constants/`.
-- **No atomic weight and no thermodynamic value typed by hand** once their registries exist. The registries of elements, substances, reactions and thermodynamic tables are planned (v0.2.0). Until then, give each value its source and year in the text.
+- **No atomic weight and no thermodynamic value typed by hand** when a record has them. An atomic weight is in `elements.yaml` and a molar mass is in the record of the substance in `substances/`. The registries of reactions and of thermodynamic tables are planned (v0.2.0). Until then, give each of these values its source and year in the text.
 - **Every number has a unit or is marked as a pure number.** Write a number with its unit as `\qty{0.10}{mol/L}`. Never type the space by hand.
 - **SI units, and the units that chemists use beside them:** litre, mol/L, bar, ångström, electronvolt, cm⁻¹ and dalton. Give the conversion at first use. Energies are in kJ/mol; give kcal/mol once, with the factor, where the field uses it. Say what a ppm counts: mass, volume or amount.
 - **A logarithm takes a pure number.** Divide by the unit first: $\ln(k / \mathrm{s^{-1}})$, and pH from an activity, or from a concentration divided by 1 mol/L.
@@ -122,7 +122,7 @@ A result far from the accepted value is not a failed lab. Explain how to find th
 
 ### Home labs
 
-- **Only the materials of the kits,** and only the kit of the volume or of a lower level. The kits of the plan are Kitchen, Pharmacy, Measuring, Light, Electric and Models. The allowed list, `style/materials.yaml`, has the largest amount and the strongest concentration for each level. `chb` checks a lab against it from v0.2.0.
+- **Only the materials of the kits,** and only the kit of the volume or of a lower level. The kits are Kitchen, Pharmacy, Measuring, Light, Electric and Models. The allowed list, `style/materials.yaml`, has the largest amount and the strongest concentration for each level. The lab gives its materials, and `chb` compares them with the list (H004).
 - **Glasses on,** from middle school in every lab.
 - **Never mix cleaning products.** Bleach is in no kit. Say why, because this accident hurts people each year.
 - **No strong acids or bases, no drain cleaner, no organic solvents** apart from small amounts of rubbing alcohol with no flame in the room.
@@ -152,7 +152,7 @@ It never prints:
 
 ### The safety review
 
-A text, figure, data set or simulation on such a subject gets the label `safety` and a review with two questions. The list of classes and trigger words that will start this review in `chb`, `style/restricted.yaml`, is planned (v0.2.0). Until then the writer asks for the review.
+A text, figure, data set or simulation on such a subject gets the label `safety` and a review with two questions. `style/restricted.yaml` has the classes and their trigger words. `chb` stops a file that has one of them until `style/reviews.yaml` has a review of its present version (H007). The list reads words only. So the writer asks for the review when the subject is there and the word is not.
 
 1. Would a person who wants to do harm learn a step here that a general textbook does not give? If yes, the detail goes out, whatever the answer to the second question is.
 2. Does the learner need this detail to understand the idea?
@@ -211,7 +211,7 @@ At every level:
 - **Each experiment has a drawing of its apparatus.**
 - **Each data set has a plot with its uncertainties.**
 - **At least one problem in three has a figure.**
-- **From the high level up, each chapter has at least three moving or 3D figures,** and at undergraduate level each named molecule can be seen in 3D. The 3D viewer is planned (v0.3.0).
+- **From the high level up, each chapter has at least three moving or 3D figures,** and at undergraduate level each named molecule can be seen in 3D. The moving figures of [figures.md](figures.md) can show a molecule in 3D.
 
 The rules for each figure ([figures.md](figures.md) has the steps):
 

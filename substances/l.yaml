@@ -1,0 +1,160 @@
+- id: lactic-acid
+  names:
+    en: lactic acid
+    iupac: 2-hydroxypropanoic acid
+    vi: lactic acid
+    vi_old: [axit lactic]
+  formula: CH3CH(OH)COOH
+  kind: molecular
+  smiles: "CC(C(=O)O)O"
+  inchikey: JVTAAEKCZFNVCJ-UHFFFAOYSA-N
+  cas: 50-21-5
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:612, chebi:78320, wikidata:Q161249]
+  note: "The structure is the racemate, with no handedness."
+- id: lead
+  names:
+    en: lead
+    iupac: lead
+    vi: chì
+  formula: Pb
+  kind: metal
+  smiles: "[Pb]"
+  inchikey: WABPQHHGFIMREM-UHFFFAOYSA-N
+  cod: 9008477
+  cas: 7439-92-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 082-014-00-7, signal: danger, pictograms: [GHS08, GHS09], statements: [H360FD, H362, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:5352425, chebi:27889, wikidata:Q708]
+  note: "The entry is for the massive metal. The powder has 082-013-00-1, with the same statements."
+- id: lead-ii-iodide
+  names:
+    en: lead(II) iodide
+    iupac: lead(II) iodide
+    vi: lead(II) iodide
+    vi_old: [chì(II) iotua, chì(II) iodide]
+  formula: PbI2
+  kind: ionic
+  smiles: "I[Pb]I"
+  inchikey: RQQRAHKHDFPBMC-UHFFFAOYSA-L
+  cas: 10101-63-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 082-001-00-6, signal: danger, pictograms: [GHS07, GHS08, GHS09], statements: [H302, H332, H360Df, H373, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24931, wikidata:Q408805]
+  note: The entry is that of the lead compounds as a group.
+- id: lead-ii-oxide
+  names:
+    en: lead(II) oxide
+    iupac: lead(II) oxide
+    vi: lead(II) oxide
+    vi_old: [chì(II) oxit, chì(II) oxide]
+  formula: PbO
+  kind: ionic
+  smiles: "O=[Pb]"
+  inchikey: YEXPOXQUZXUXJW-UHFFFAOYSA-N
+  cas: 1317-36-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 082-001-00-6, signal: danger, pictograms: [GHS07, GHS08, GHS09], statements: [H302, H332, H360Df, H373, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14827, chebi:81045, wikidata:Q407879]
+  differs: {chebi: "ChEBI draws two ions, and the record has the bond of PubChem. The substance is the same."}
+  note: The entry is that of the lead compounds as a group.
+- id: lithium
+  names:
+    en: lithium
+    iupac: lithium
+    vi: lithium
+    vi_old: [liti]
+  formula: Li
+  kind: metal
+  smiles: "[Li]"
+  inchikey: WHXSMMKQMYFTQS-UHFFFAOYSA-N
+  cod: 9008542
+  cas: 7439-93-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 003-001-00-4, signal: danger, pictograms: [GHS02, GHS05], statements: [H260, H314, EUH014], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:3028194, chebi:30145, wikidata:Q568]
+  differs: {wikidata: "The item of lithium has the InChIKey and the ChEBI number of lithium hydride by mistake, seen on 2026-12-22."}
+- id: lithium-carbonate
+  names:
+    en: lithium carbonate
+    iupac: lithium carbonate
+    vi: lithium carbonate
+    vi_old: [liti cacbonat, lithi carbonat]
+  formula: Li2CO3
+  kind: ionic
+  smiles: "[Li+].[Li+].C(=O)([O-])[O-]"
+  inchikey: XGZVUEUWXADBQD-UHFFFAOYSA-L
+  cas: 554-13-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:11125, chebi:6504, wikidata:Q410174]
+- id: lithium-chloride
+  names:
+    en: lithium chloride
+    iupac: lithium chloride
+    vi: lithium chloride
+    vi_old: [liti clorua]
+  formula: LiCl
+  kind: ionic
+  smiles: "[Li+].[Cl-]"
+  inchikey: KWGKDLIKAYFUFQ-UHFFFAOYSA-M
+  cas: 7447-41-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:433294, chebi:48607, wikidata:Q422930]
+- id: lithium-fluoride
+  names:
+    en: lithium fluoride
+    iupac: lithium fluoride
+    vi: lithium fluoride
+    vi_old: [liti florua]
+  formula: LiF
+  kind: ionic
+  smiles: "[Li+].[F-]"
+  inchikey: PQXKHYXIUOZZFA-UHFFFAOYSA-M
+  cas: 7789-24-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:224478, wikidata:Q409319]
+- id: lithium-hydroxide
+  names:
+    en: lithium hydroxide
+    iupac: lithium hydroxide
+    vi: lithium hydroxide
+    vi_old: [liti hiđroxit]
+  formula: LiOH
+  kind: ionic
+  smiles: "[Li+].[OH-]"
+  inchikey: WMFOQBRAJBCJND-UHFFFAOYSA-M
+  cas: 1310-65-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:3939, chebi:33979, wikidata:Q407613]

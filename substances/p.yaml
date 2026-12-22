@@ -1,0 +1,329 @@
+- id: phosphane
+  names:
+    en: phosphane
+    iupac: phosphane
+    common: [phosphine]
+    vi: phosphine
+    vi_old: [phosphin]
+  formula: PH3
+  kind: molecular
+  smiles: "P"
+  inchikey: XYFCBTPGUUZFHI-UHFFFAOYSA-N
+  cas: 7803-51-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 015-181-00-1, signal: danger, pictograms: [GHS02, GHS04, GHS05, GHS06, GHS09], statements: [H220, H314, H330, H400], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24404, chebi:30278, wikidata:Q207877]
+- id: phosphate
+  names:
+    en: phosphate
+    iupac: phosphate
+    vi: ion phosphate
+    vi_old: [photphat, phosphat]
+  formula: PO4^3-
+  kind: ion
+  smiles: "[O-]P(=O)([O-])[O-]"
+  inchikey: NBIIXXVUZAFLBC-UHFFFAOYSA-K
+  cas: 14265-44-2
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1061, chebi:18367, wikidata:Q177811]
+- id: phosphoric-acid
+  names:
+    en: phosphoric acid
+    iupac: phosphoric acid
+    vi: phosphoric acid
+    vi_old: [axit photphoric, axit phosphoric]
+  formula: H3PO4
+  kind: molecular
+  smiles: "OP(=O)(O)O"
+  inchikey: NBIIXXVUZAFLBC-UHFFFAOYSA-N
+  cas: 7664-38-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 015-011-00-6, signal: danger, pictograms: [GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1004, chebi:26078, wikidata:Q184782]
+- id: phosphorus-pentafluoride
+  names:
+    en: phosphorus pentafluoride
+    iupac: phosphorus pentafluoride
+    vi: phosphorus pentafluoride
+  formula: PF5
+  kind: molecular
+  smiles: "FP(F)(F)(F)F"
+  inchikey: OBCUTHMOOONNBS-UHFFFAOYSA-N
+  cas: 7647-19-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24295, chebi:30202, wikidata:Q414652]
+- id: phosphorus-pentoxide
+  names:
+    en: tetraphosphorus decaoxide
+    iupac: tetraphosphorus decaoxide
+    common: [phosphorus pentoxide]
+    vi: tetraphosphorus decaoxide
+    vi_old: [điphotpho pentoxit, photpho pentoxit]
+  formula: P4O10
+  kind: molecular
+  smiles: "O=P12OP3(=O)OP(=O)(O1)OP(=O)(O2)O3"
+  inchikey: DLYUQMMRRRQYAE-UHFFFAOYSA-N
+  cas: 16752-60-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 015-010-00-0, signal: danger, pictograms: [GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14812, chebi:37376, wikidata:Q369309]
+  differs: {clp: "The entry has the name phosphorus pentoxide and the CAS number of the simple formula, 1314-56-3."}
+- id: phosphorus-trifluoride
+  names:
+    en: phosphorus trifluoride
+    iupac: phosphorus trifluoride
+    vi: phosphorus trifluoride
+  formula: PF3
+  kind: molecular
+  smiles: "FP(F)F"
+  inchikey: WKFBZNUBXWCCHG-UHFFFAOYSA-N
+  cas: 7783-55-3
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:62665, chebi:30205, wikidata:Q423581]
+- id: platinum
+  names:
+    en: platinum
+    iupac: platinum
+    vi: platinum
+    vi_old: [bạch kim, platin]
+  formula: Pt
+  kind: metal
+  smiles: "[Pt]"
+  inchikey: BASFCYQUMIYNBI-UHFFFAOYSA-N
+  cod: 9008480
+  cas: 7440-06-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:23939, chebi:33364, wikidata:Q880]
+- id: potassium
+  names:
+    en: potassium
+    iupac: potassium
+    vi: kali
+  formula: K
+  kind: metal
+  smiles: "[K]"
+  inchikey: ZLMJMSJWJFRBEC-UHFFFAOYSA-N
+  cod: 9011970
+  cas: 7440-09-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 019-001-00-2, signal: danger, pictograms: [GHS02, GHS05], statements: [H260, H314, EUH014], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5462222, chebi:26216, wikidata:Q703]
+- id: potassium-bromide
+  names:
+    en: potassium bromide
+    iupac: potassium bromide
+    vi: potassium bromide
+    vi_old: [kali bromua, kali bromide]
+  formula: KBr
+  kind: ionic
+  smiles: "[K+].[Br-]"
+  inchikey: IOLCXVTUBQKXJR-UHFFFAOYSA-M
+  cas: 7758-02-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:253877, chebi:32030, wikidata:Q2546]
+- id: potassium-carbonate
+  names:
+    en: potassium carbonate
+    iupac: potassium carbonate
+    common: [potash]
+    vi: potassium carbonate
+    vi_old: [kali cacbonat, kali carbonat]
+  formula: K2CO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[K+].[K+]"
+  inchikey: BWHMMNNQKKPAPP-UHFFFAOYSA-L
+  cas: 584-08-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:11430, chebi:131526, wikidata:Q379885]
+- id: potassium-chloride
+  names:
+    en: potassium chloride
+    iupac: potassium chloride
+    vi: potassium chloride
+    vi_old: [kali clorua, kali chloride]
+  formula: KCl
+  kind: ionic
+  smiles: "[Cl-].[K+]"
+  inchikey: WCUXLLCKKVVCTQ-UHFFFAOYSA-M
+  cas: 7447-40-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:4873, chebi:32588, wikidata:Q184630]
+- id: potassium-hydroxide
+  names:
+    en: potassium hydroxide
+    iupac: potassium hydroxide
+    common: [caustic potash]
+    vi: potassium hydroxide
+    vi_old: [kali hiđroxit, kali hydroxit, kali hydroxide]
+  formula: KOH
+  kind: ionic
+  smiles: "[OH-].[K+]"
+  inchikey: KWYUFKZDYYNOTN-UHFFFAOYSA-M
+  cas: 1310-58-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 019-002-00-8, signal: danger, pictograms: [GHS05, GHS07], statements: [H302, H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14797, chebi:32035, wikidata:Q132298]
+- id: potassium-iodide
+  names:
+    en: potassium iodide
+    iupac: potassium iodide
+    vi: potassium iodide
+    vi_old: [kali iotua, kali iođua, kali iodide]
+  formula: KI
+  kind: ionic
+  smiles: "[K+].[I-]"
+  inchikey: NLKNQRATVPKPDG-UHFFFAOYSA-M
+  cas: 7681-11-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:4875, chebi:8346, wikidata:Q121874]
+- id: potassium-permanganate
+  names:
+    en: potassium permanganate
+    iupac: potassium permanganate
+    vi: potassium permanganate
+    vi_old: [kali pemanganat, kali permanganat, thuốc tím]
+  formula: KMnO4
+  kind: ionic
+  smiles: "[O-][Mn](=O)(=O)=O.[K+]"
+  inchikey: VZJVWSHVAAUDKD-UHFFFAOYSA-N
+  cas: 7722-64-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 025-002-00-9, signal: danger, pictograms: [GHS03, GHS07, GHS08, GHS09], statements: [H272, H302, H361d, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:516875, chebi:231501, wikidata:Q190865]
+- id: potassium-sulfate
+  names:
+    en: potassium sulfate
+    iupac: dipotassium sulfate
+    vi: potassium sulfate
+    vi_old: [kali sunfat, kali sulfat]
+  formula: K2SO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[K+].[K+]"
+  inchikey: OTYBMLCTZGSZBG-UHFFFAOYSA-L
+  cas: 7778-80-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24507, chebi:32036, wikidata:Q193054]
+- id: propan-2-ol
+  names:
+    en: propan-2-ol
+    iupac: propan-2-ol
+    common: [isopropyl alcohol, rubbing alcohol]
+    vi: propan-2-ol
+    vi_old: [isopropanol]
+  formula: CH3CH(OH)CH3
+  kind: molecular
+  smiles: "CC(C)O"
+  inchikey: KFZMGEQAYNKOFK-UHFFFAOYSA-N
+  cas: 67-63-0
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 603-117-00-0, signal: danger, pictograms: [GHS02, GHS07], statements: [H225, H319, H336], looked: 2026-12-22}
+  kit: pharmacy
+  home: P1
+  sources: [pubchem:3776, chebi:17824, wikidata:Q16392]
+- id: propane
+  names:
+    en: propane
+    iupac: propane
+    vi: propane
+    vi_old: [propan]
+  formula: C3H8
+  kind: molecular
+  smiles: "CCC"
+  inchikey: ATUOYWHBWRKTHZ-UHFFFAOYSA-N
+  cas: 74-98-6
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-003-00-5, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:6334, chebi:32879, wikidata:Q131189]
+- id: propanoic-acid
+  names:
+    en: propanoic acid
+    iupac: propanoic acid
+    common: [propionic acid]
+    vi: propanoic acid
+    vi_old: [axit propionic]
+  formula: CH3CH2COOH
+  kind: molecular
+  smiles: "CCC(=O)O"
+  inchikey: XBDQKXXYIPTUBI-UHFFFAOYSA-N
+  cas: 79-09-4
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 607-089-00-0, signal: danger, pictograms: [GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1032, chebi:30768, wikidata:Q422956]
+- id: pyridine
+  names:
+    en: pyridine
+    iupac: pyridine
+    vi: pyridine
+    vi_old: [pyridin]
+  formula: C5H5N
+  kind: molecular
+  smiles: "C1=CC=NC=C1"
+  inchikey: JUJWROOIHBZHMG-UHFFFAOYSA-N
+  cas: 110-86-1
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 613-002-00-7, signal: danger, pictograms: [GHS02, GHS07], statements: [H225, H302, H312, H332], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:1049, chebi:16227, wikidata:Q210385]

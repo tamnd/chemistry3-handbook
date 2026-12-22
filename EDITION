@@ -20,5 +20,5 @@ physics3_commit: ea406a8ccd5b5e726e0b974725e492da66cb64e7
 
 # The tooling. chb warns when its version differs from agent_version.
 agent_repo: tamnd/chemistry3-agent
-agent_version: v0.1.0            # a release tag of chemistry3-agent
+agent_version: v0.1.1            # a release tag of chemistry3-agent
 python: "3.14"                   # the Python of the figure environment, from chemistry3-agent
