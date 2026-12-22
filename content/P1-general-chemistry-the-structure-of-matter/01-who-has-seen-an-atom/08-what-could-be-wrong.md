@@ -59,11 +59,11 @@ Finish your own work first. A small program found the numbers below from the sam
 What a change in one number does to $N_\mathrm{A}$. Each of the first three is made 3 percent larger, and the water is made 3 °C warmer.
 :::
 
-**The counting.** The four levels have about 7160, 3370, 1620 and 860 grains. The counts stray by 1.2, 1.7, 2.5 and 3.4 percent. For the slope this means about 1.3 percent, and so for $N_\mathrm{A}$ too. Counting is not the cause. To reach 18 percent it would have to go wrong by fourteen times its usual stray.
+**The counting.** The four levels have about 7160, 3370, 1620 and 860 grains. The counts stray by 1.2, 1.7, 2.5 and 3.4 percent. For the slope of the line this means about 1.6 percent, and so for $N_\mathrm{A}$ too. Counting is not the cause. To reach 18 percent it would have to go wrong by eleven times its usual stray.
 
 **Fifty looks.** The sums are 106 and 46. The upper one is 0.434 of the lower one, and that gives a half height of 24.9 µm. But $\sqrt{106}$ is 10 percent of the first sum, and $\sqrt{46}$ is 15 percent of the second. Together they make 18 percent, and the half height lies somewhere between 21 and 32 µm. The 29.3 µm of Table 1 are inside, although we do not know that it was the same emulsion. Now you see why Perrin needed thousands of looks.
 
-**By chance?** In the lower row 0 stands 6 times, and 1 to 5 stand 11, 12, 14, 6 and 1 times. The mean is 2.12 and the mean square of the distance from it is 1.67. In the upper row the two are 0.92 and 1.11. In one row the second number is smaller, and in the other it is larger. With fifty looks this is as near as you can expect. @fig:ato-lab-fifty-looks has the bars and the law of chance.
+**By chance?** In the lower row 0 stands 6 times, and 1 to 5 stand 11, 12, 14, 6 and 1 times. The mean is 2.12 and the mean square of the distance from it is 1.63. In the upper row the two are 0.92 and 1.07. In one row the second number is smaller, and in the other it is larger. With fifty looks this is as near as you can expect. @fig:ato-lab-fifty-looks has the bars and the law of chance.
 
 ::: figure fig:ato-lab-fifty-looks {fig=p1-01-lab-fifty-looks width=1}
 How often each number of grains was in the window in fifty looks. Bars: Perrin's numbers [@perrin1910]. Dots: the law of chance for the same mean, called the law of Poisson.
@@ -81,7 +81,7 @@ Left, 500 **simulated** steps, all drawn from one point, on rings that are 1.96 
 
 ## Which uncertainty is honest? {#sec:ato-lab-perrin-honest}
 
-A person who trusts only the scatter would write $N_\mathrm{A} = (7.1 \pm 0.1)\times10^{23}$. The 1.3 percent is well computed, and the true value lies far outside. More looks do not help. With a million grains you would have $7.12 \pm 0.01$, and be wrong with more confidence.
+A person who trusts only the scatter would write $N_\mathrm{A} = (7.1 \pm 0.1)\times10^{23}$. The 1.6 percent is well computed, and the true value lies far outside. More looks do not help. With a million grains you would have $7.12 \pm 0.01$, and be wrong with more confidence.
 
 There are two sorts of error, and they need two cures. *Chance* makes the numbers stray to both sides, and it shrinks when you count more. A *constant* error, like a wrong radius, pushes every result the same way. Counting never shows it. Only a second way can, one that leans on the number less or not at all. In the first way the radius enters with its third power, and in the second way only once. If the radius is the weak spot, the two ways must disagree. Yours give 7.1 and 6.5.
 

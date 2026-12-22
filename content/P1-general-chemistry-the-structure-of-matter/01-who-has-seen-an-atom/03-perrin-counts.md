@@ -96,7 +96,7 @@ $$ N_\mathrm{A} = \frac{\qty{2.36e4}{m^{-1}} \times \const[4]{R} \times \qty{293
 It is the same number as by way of the air, and it has to be, because the air obeys the same law.
 :::
 
-The value of today is $6.022\times10^{23}$. Perrin's four numbers give one that is 18 percent too high. Is that bad? Think of what could be wrong. The radius enters with its third power, because the volume is $\frac{4}{3}\pi r^3$. If each grain were only 5.7 percent larger than he thought, the result would drop by the whole 18 percent. That is an error of 0.012 µm, thirty times less than a wave of light. He had several ways to measure a radius, and they agreed. Still, this is the likely weak spot. The data lab at the end of the chapter lets you try it.
+The value of today is $6.022\times10^{23}$. Perrin's four numbers give one that is 18 percent too high. Is that bad? Think of what could be wrong. The radius enters with its third power, because the volume is $\frac{4}{3}\pi r^3$. If each grain were only 5.7 percent larger than he thought, the result would drop by the whole 18 percent. That is an error of 0.012 µm, forty times less than a wave of green light. He had several ways to measure a radius, and they agreed. Still, this is the likely weak spot. The data lab at the end of the chapter lets you try it.
 
 Rather than ask why it is off by a sixth, ask how surprising it is that it is not off by a factor of a thousand.
 
@@ -104,7 +104,7 @@ Rather than ask why it is off by a sixth, ask how surprising it is that it is no
 
 "All right," says the friend. "You assumed that a grain is a large molecule. You put a story in, and a number came out. A wrong story also gives a number."
 
-She is right again, and Perrin knew it. One count could be luck. So he collected others. The first, from the way a gas flows, was older than his own work. Grains gave four: how they thin out, how far they get, how they turn, how they spread. The blue of the sky gives one, because molecules scatter the light. The glow of a hot body gives one, and so does the charge on droplets in a gas. Radioactive matter gives four, for example by the helium that it makes. The table on page 289 of his book has thirteen numbers [@perrin1913], and @fig:ato-perrin-table puts them on one line.
+She is right again, and Perrin knew it. One count could be luck. So he collected others. The first, from the way a gas flows, was older than his own work. Grains gave four: how they thin out, how far they get, how they turn, how they spread. Light that molecules scatter gives two: the blue of the sky, and the clouding of a liquid near its critical point. The glow of a hot body gives one, and so does the charge on droplets in a gas. Radioactive matter gives four, for example by the helium that it makes. The table on page 289 of his book has thirteen numbers [@perrin1913], and @fig:ato-perrin-table puts them on one line.
 
 ::: figure fig:ato-perrin-table {fig=p1-01-perrin-table width=1}
 The thirteen values of 1913 for the number of molecules in one mole [@perrin1913]. Perrin put a question mark behind the blue of the sky. The dashed line is the value of today.
