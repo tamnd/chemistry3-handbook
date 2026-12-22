@@ -1,0 +1,43 @@
+# F3, chapter 9. One of five points goes up or down, and the best line follows. The points are the rounded mean times of the
+# vitamin C clock (Kerr and others 2019, Table 1). The still picture is figs/F3/f3-09-through-the-mean-point.py.
+inputs:
+  - key: point
+    label: {en: "Which point, counted from the left", vi: "Điểm nào, đếm từ bên trái"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: shift
+    label: {en: "How far it goes up, in seconds", vi: "Dời lên bao nhiêu, tính bằng giây"}
+    min: -40
+    max: 40
+    step: 10
+    start: 40
+readout:
+  - key: slope
+    label: {en: "Slope", vi: "Độ dốc"}
+    unit: "s/mg"
+    digits: 3
+  - key: height
+    label: {en: "Height at the mean", vi: "Độ cao tại trung bình"}
+    unit: "s"
+    digits: 1
+say:
+  still:
+    en: "The five points as they are. Move one of them."
+    vi: "Năm điểm như ban đầu. Hãy dời một điểm."
+  turn:
+    en: "The point stands {far} mg from the mean. The line turns, and its slope changes by {change} s/mg."
+    vi: "Điểm này cách trung bình {far} mg. Đường thẳng xoay, độ dốc đổi {change} s/mg."
+  lift:
+    en: "The point stands {far} mg from the mean. The line is lifted or lowered, but it hardly turns."
+    vi: "Điểm này cách trung bình {far} mg. Đường thẳng được nâng hoặc hạ, nhưng gần như không xoay."
+# By hand: the slope is (14237.2 + X times shift)/9862.8. Last point up by 40: (14237.2 + 75.2 times 40)/9862.8 = 17245.2/9862.8
+# = 1.7485. Middle point up by 40: (14237.2 - 352)/9862.8 = 1.4078. The mean height goes up by 40/5 = 8 to 133.2.
+checks:
+  - in: {point: 5, shift: 40}
+    out: {slope: 1.7485, height: 133.2, far: 75.2, change: 0.305, say: turn}
+  - in: {point: 3, shift: 40}
+    out: {slope: 1.4078, height: 133.2, far: 8.8, change: 0.036, say: lift}
+  - in: {point: 1, shift: 0}
+    out: {slope: 1.4435, height: 125.2, say: still}

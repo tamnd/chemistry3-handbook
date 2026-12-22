@@ -1,0 +1,10 @@
+key: nistnorris
+type: web
+title: "NIST StRD, linear least squares regression: Norris"
+publisher: National Institute of Standards and Technology
+year: 1999
+doi: 10.18434/T43G6C
+url: https://www.itl.nist.gov/div898/strd/lls/data/Norris.shtml
+accessed: 2026-12-23
+open: true
+note: "Thirty-six pairs of readings of two ozone monitors, with a line certified by NIST: constant -0.262323073774029, slope 1.00211681802045, residual standard deviation 0.884796396144373. The book uses these single values and does not store the readings, because the Standard Reference Data of NIST are under copyright."

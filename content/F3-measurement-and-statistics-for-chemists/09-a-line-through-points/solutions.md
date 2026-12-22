@@ -17,3 +17,17 @@ title: Solutions
 3. Each $y_i$ is divided by 60, so $S_{xy}$, $B$, $\bar{y}$ and $A$ are divided by 60 too.
 4. Nothing. The mean point stays where it was, and the new $X_i$ is zero, so $S_{xy}$ and $S_{xx}$ stay the same.
 :::
+
+::: answer chk:how-sure-is-the-slope
+1. In the first case $u_B$ is halved. In the second case each $X_i$ is doubled, so $S_{xx}$ is four times as large, its root is doubled, and $u_B$ is halved too.
+2. $u_B = 0.058/\sqrt{82.5} = 0.0064$ g/mL.
+3. Three points leave one degree of freedom, so $t_{95} = 12.71$ and the range is $5.0 \pm 5.1$. It even holds zero.
+4. The constant. The slope is 1.5 uncertainties from 1, which happens often. The constant is 3 uncertainties from 0, so the new scale probably shows 0.03 g too much at every mass.
+:::
+
+::: answer chk:look-at-what-is-left
+1. A bow, open to the top. The points follow a curve, so use a shorter range or fit a curve. With only eight points, check first that the bow is larger than the scatter of repeated readings.
+2. They add up to zero, so if one is positive, at least one other is negative.
+3. It is zero. The ten points at $x = 8$ only fix the height of the line there, at their mean. The far point fixes the rest, so the line goes through it exactly.
+4. The instrument may have drifted during the work. Since the concentration rose with time, she cannot tell a curve from a drift. She should have measured the standards in a mixed order, or some of them again at the end.
+:::

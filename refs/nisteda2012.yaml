@@ -1,0 +1,10 @@
+key: nisteda2012
+type: web
+title: "NIST/SEMATECH e-Handbook of Statistical Methods, Section 1.1.6: Anscombe's four data sets"
+publisher: National Institute of Standards and Technology
+year: 2012
+doi: 10.18434/M32189
+url: https://www.itl.nist.gov/div898/handbook/eda/section1/eda16.htm
+accessed: 2026-12-23
+open: true
+note: The forty-four numbers of the four sets, with their line, residual standard deviation and correlation, and a graph of each set.
