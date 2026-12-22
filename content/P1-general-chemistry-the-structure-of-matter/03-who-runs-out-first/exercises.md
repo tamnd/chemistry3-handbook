@@ -153,7 +153,7 @@ A and B make C, and nothing else. In each run the mixture reacted until it stopp
 
 1. In which runs does A run out, in which does B, and in which do both?
 2. Find the coefficients.
-3. A friend finds the coefficients 4, 6 and 2. Can the table show that he is wrong? What would you have to measure?
+3. A friend finds the coefficients 4, 6 and 2. Does his equation agree with the table? Can any measurement of the three amounts show which of you is right?
 4. You may do only two runs instead of five. Which two do you choose to find the equation?
 :::
 

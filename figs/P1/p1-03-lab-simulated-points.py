@@ -18,4 +18,4 @@ def lab_simulated_points(c):
     f.curve(([0, BEND, 3.2], [0, gas(BEND), gas(3.2)]), color=MARK)
     f.errorbars(ACIDS, LOSS, yerr=SCATTER, color=CO2)
     c.text(f(2.0, 1.13), "the promise", color=MARK, pos="right", gap=0, halo=True)
-    c.text(f(1.85, 0.8), "five glasses, simulated", color=CO2, pos="right", gap=0, halo=True)
+    c.text(f(1.85, 0.8), "five cups, simulated", color=CO2, pos="right", gap=0, halo=True)
