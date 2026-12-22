@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
-<!-- figure f4-05-retinol-reading from figs/F4/f4-05-retinol-reading.py, function retinol_reading; no label -->
-<metadata id="m3-figure">{"name": "f4-05-retinol-reading", "source": "figs/F4/f4-05-retinol-reading.py", "function": "retinol_reading", "labels": [], "sha256": "2b43062b21798c3647d2c714f8d811a49112c9c3032d26ef5ef0acc0ba0007ac", "kind": "structure", "alt": "The skeleton of retinol: a ring of six with one double line and three branches, then a zigzag chain with four double lines and two branches that ends in OH. Each carbon has a dot, and the fifth, tenth, fifteenth and twentieth carbon of the count carry their numbers."}</metadata>
+<!-- figure f4-05-retinol-reading from figs/F4/f4-05-retinol-reading.py, function retinol_reading; fig:ske-retinol -->
+<metadata id="m3-figure">{"name": "f4-05-retinol-reading", "source": "figs/F4/f4-05-retinol-reading.py", "function": "retinol_reading", "labels": ["fig:ske-retinol"], "sha256": "2b43062b21798c3647d2c714f8d811a49112c9c3032d26ef5ef0acc0ba0007ac", "kind": "structure", "alt": "The skeleton of retinol: a ring of six with one double line and three branches, then a zigzag chain with four double lines and two branches that ends in OH. Each carbon has a dot, and the fifth, tenth, fifteenth and twentieth carbon of the count carry their numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

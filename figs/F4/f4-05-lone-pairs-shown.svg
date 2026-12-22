@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="120.32pt" viewBox="0 0 311.12 120.32">
-<!-- figure f4-05-lone-pairs-shown from figs/F4/f4-05-lone-pairs-shown.py, function lone_pairs_shown; no label -->
-<metadata id="m3-figure">{"name": "f4-05-lone-pairs-shown", "source": "figs/F4/f4-05-lone-pairs-shown.py", "function": "lone_pairs_shown", "labels": [], "sha256": "427cad166f0f4a2c887462c789255c9eb447eb4f544bb873cd6273e9d11f6c17", "kind": "structure", "alt": "The skeleton of paracetamol two times. On the left with no electrons. On the right with two dots for each lone pair: one pair at the nitrogen and two at each of the two oxygens, five in all."}</metadata>
+<!-- figure f4-05-lone-pairs-shown from figs/F4/f4-05-lone-pairs-shown.py, function lone_pairs_shown; fig:ske-pairs -->
+<metadata id="m3-figure">{"name": "f4-05-lone-pairs-shown", "source": "figs/F4/f4-05-lone-pairs-shown.py", "function": "lone_pairs_shown", "labels": ["fig:ske-pairs"], "sha256": "427cad166f0f4a2c887462c789255c9eb447eb4f544bb873cd6273e9d11f6c17", "kind": "structure", "alt": "The skeleton of paracetamol two times. On the left with no electrons. On the right with two dots for each lone pair: one pair at the nitrogen and two at each of the two oxygens, five in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

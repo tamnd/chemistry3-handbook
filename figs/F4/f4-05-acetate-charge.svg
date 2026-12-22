@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="116.72pt" viewBox="0 0 311.12 116.72">
-<!-- figure f4-05-acetate-charge from figs/F4/f4-05-acetate-charge.py, function acetate_charge; no label -->
-<metadata id="m3-figure">{"name": "f4-05-acetate-charge", "source": "figs/F4/f4-05-acetate-charge.py", "function": "acetate_charge", "labels": [], "sha256": "484e7c4bced59a30c8d0b3bd3961e1d5943b5a02a45677a8f50d7e6cb8cd7950", "kind": "structure", "alt": "On the left the skeleton of acetic acid with O and OH, C2H4O2. An arrow with the words H plus goes. On the right the acetate ion with O and an O with a minus, C2H3O2 with one minus."}</metadata>
+<!-- figure f4-05-acetate-charge from figs/F4/f4-05-acetate-charge.py, function acetate_charge; fig:ske-acetate -->
+<metadata id="m3-figure">{"name": "f4-05-acetate-charge", "source": "figs/F4/f4-05-acetate-charge.py", "function": "acetate_charge", "labels": ["fig:ske-acetate"], "sha256": "484e7c4bced59a30c8d0b3bd3961e1d5943b5a02a45677a8f50d7e6cb8cd7950", "kind": "structure", "alt": "On the left the skeleton of acetic acid with O and OH, C2H4O2. An arrow with the words H plus goes. On the right the acetate ion with O and an O with a minus, C2H3O2 with one minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

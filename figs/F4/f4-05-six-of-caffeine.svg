@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="149.12pt" viewBox="0 0 311.12 149.12">
-<!-- figure f4-05-six-of-caffeine from figs/F4/f4-05-six-of-caffeine.py, function six_of_caffeine; no label -->
-<metadata id="m3-figure">{"name": "f4-05-six-of-caffeine", "source": "figs/F4/f4-05-six-of-caffeine.py", "function": "six_of_caffeine", "labels": [], "sha256": "76da6011de3768898b5075911aa0cf2da26c6da3aed1d5f7edf327ec633c03ea", "kind": "structure", "alt": "The skeleton of caffeine. Its two rings are filled with a light colour and numbered 1 and 2. Its four double lines have a mark each, numbered 3 to 6. Beside it: 2 rings plus 4 double lines is 6."}</metadata>
+<!-- figure f4-05-six-of-caffeine from figs/F4/f4-05-six-of-caffeine.py, function six_of_caffeine; fig:ske-six -->
+<metadata id="m3-figure">{"name": "f4-05-six-of-caffeine", "source": "figs/F4/f4-05-six-of-caffeine.py", "function": "six_of_caffeine", "labels": ["fig:ske-six"], "sha256": "76da6011de3768898b5075911aa0cf2da26c6da3aed1d5f7edf327ec633c03ea", "kind": "structure", "alt": "The skeleton of caffeine. Its two rings are filled with a light colour and numbered 1 and 2. Its four double lines have a mark each, numbered 3 to 6. Beside it: 2 rings plus 4 double lines is 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

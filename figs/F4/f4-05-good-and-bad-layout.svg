@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="214.68pt" viewBox="0 0 378.1 214.68">
-<!-- figure f4-05-good-and-bad-layout from figs/F4/f4-05-good-and-bad-layout.py, function good_and_bad_layout; no label -->
-<metadata id="m3-figure">{"name": "f4-05-good-and-bad-layout", "source": "figs/F4/f4-05-good-and-bad-layout.py", "function": "good_and_bad_layout", "labels": [], "sha256": "ac045af7ce946fc2d0dfb8a06e367242869b07df2ec1cee0141c86d23a5da7c6", "kind": "drawing", "alt": "Ibuprofen five times, with the same bonds each time. The first drawing has a regular ring and angles of 120 degrees. In the second the chain lies across the ring. In the third the branches stand close together. In the fourth a part of the chain is straight, so that corners are gone. In the fifth the ring has uneven sides."}</metadata>
+<!-- figure f4-05-good-and-bad-layout from figs/F4/f4-05-good-and-bad-layout.py, function good_and_bad_layout; fig:ske-layout -->
+<metadata id="m3-figure">{"name": "f4-05-good-and-bad-layout", "source": "figs/F4/f4-05-good-and-bad-layout.py", "function": "good_and_bad_layout", "labels": ["fig:ske-layout"], "sha256": "ac045af7ce946fc2d0dfb8a06e367242869b07df2ec1cee0141c86d23a5da7c6", "kind": "drawing", "alt": "Ibuprofen five times, with the same bonds each time. The first drawing has a regular ring and angles of 120 degrees. In the second the chain lies across the ring. In the third the branches stand close together. In the fourth a part of the chain is straight, so that corners are gone. In the fifth the ring has uneven sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

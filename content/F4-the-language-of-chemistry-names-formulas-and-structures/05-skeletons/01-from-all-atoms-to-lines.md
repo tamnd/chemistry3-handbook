@@ -2,7 +2,7 @@
 title: From All Atoms to Lines
 ---
 
-In Chapter 3 we left the charges out of a formula. They cancel, and a reader who knows the ions can put them back. The drawing on the mug follows the same idea: leave out what every reader can put back without a mistake.
+In Chapter 3 we left the charges out of a formula. They cancel, and a reader who knows the ions can put them back. The drawing on the mug follows the same idea: leave out what every reader can put back without a mistake. @fig:ske-three-views has the result on the right.
 
 ::: figure fig:ske-three-views {fig=f4-05-three-views-caffeine width=1}
 Caffeine in three views. The substance forms white needles, or a white powder [@pubchem2026]. The molecule is nearly flat, apart from some hydrogens at its three ends. The drawing on the right has no letter for carbon.
@@ -75,7 +75,7 @@ Three molecules as skeletons and as models. Butane and 2-methylpropane have the 
 
 *Atoms.* The full drawing needs $18 + 36 + 2 = 56$ letters. The molecule has no ring, so it has one bond between atoms less than it has atoms: 55.
 
-*The skeleton.* You can point at 18 carbons, one end and 17 corners. The two oxygens are written, as O and as OH. Two letters for the oxygens and one H are the whole text. Of the 36 hydrogens, 35 are not drawn and one is.
+*The skeleton.* You can point at 18 carbons, one end and 17 corners. The two oxygens are written, as O and as OH. Two letters for the oxygens and one H are the whole text. Of the 36 hydrogens, 35 are not drawn and one is. You see both drawings in @fig:ske-stearic.
 :::
 
 ::: figure fig:ske-stearic {fig=f4-05-stearic-both-ways width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure f4-05-half-a-number from figs/F4/f4-05-half-a-number.py, function half_a_number; no label -->
-<metadata id="m3-figure">{"name": "f4-05-half-a-number", "source": "figs/F4/f4-05-half-a-number.py", "function": "half_a_number", "labels": [], "sha256": "93b3546cd7c979196e09e948c2ae540d404566559cf2261092370eedcd5ce864", "kind": "drawing", "alt": "Three formulas on cards with the number of rings and double bonds. C8H9O2 gives 4.5, and no such neutral molecule with full shells exists. With an N added, C8H9NO2 gives 5: paracetamol. With one H less, C8H8O2 gives 5 too."}</metadata>
+<!-- figure f4-05-half-a-number from figs/F4/f4-05-half-a-number.py, function half_a_number; fig:ske-half -->
+<metadata id="m3-figure">{"name": "f4-05-half-a-number", "source": "figs/F4/f4-05-half-a-number.py", "function": "half_a_number", "labels": ["fig:ske-half"], "sha256": "93b3546cd7c979196e09e948c2ae540d404566559cf2261092370eedcd5ce864", "kind": "drawing", "alt": "Three formulas on cards with the number of rings and double bonds. C8H9O2 gives 4.5, and no such neutral molecule with full shells exists. With an N added, C8H9NO2 gives 5: paracetamol. With one H less, C8H8O2 gives 5 too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

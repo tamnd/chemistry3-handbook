@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="111.67pt" viewBox="0 0 374.02 111.67">
-<!-- figure f4-05-ring-sizes from figs/F4/f4-05-ring-sizes.py, function ring_sizes; no label -->
-<metadata id="m3-figure">{"name": "f4-05-ring-sizes", "source": "figs/F4/f4-05-ring-sizes.py", "function": "ring_sizes", "labels": [], "sha256": "4724fb4370b6d139a86e2339b9372fe8253aef74b0874cfc5208a5eff5974e2a", "kind": "drawing", "alt": "Six rings with equal sides: a triangle, a square, and rings of five, six, seven and eight corners. Below each stand its name, its formula from C3H6 to C8H16, and the angle at a corner of the drawing: 60, 90, 108, 120, about 129 and 135 degrees."}</metadata>
+<!-- figure f4-05-ring-sizes from figs/F4/f4-05-ring-sizes.py, function ring_sizes; fig:ske-ring-sizes -->
+<metadata id="m3-figure">{"name": "f4-05-ring-sizes", "source": "figs/F4/f4-05-ring-sizes.py", "function": "ring_sizes", "labels": ["fig:ske-ring-sizes"], "sha256": "4724fb4370b6d139a86e2339b9372fe8253aef74b0874cfc5208a5eff5974e2a", "kind": "drawing", "alt": "Six rings with equal sides: a triangle, a square, and rings of five, six, seven and eight corners. Below each stand its name, its formula from C3H6 to C8H16, and the angle at a corner of the drawing: 60, 90, 108, 120, about 129 and 135 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

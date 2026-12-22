@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
-<!-- figure f4-05-nitrogen-four-faces from figs/F4/f4-05-nitrogen-four-faces.py, function nitrogen_four_faces; no label -->
-<metadata id="m3-figure">{"name": "f4-05-nitrogen-four-faces", "source": "figs/F4/f4-05-nitrogen-four-faces.py", "function": "nitrogen_four_faces", "labels": [], "sha256": "ad0cf1ea8261159bf71169ee4da977d3858ecf8b06fb4dbf91a8f7e60e924df2", "kind": "structure", "alt": "Four molecules with their lone pairs. Trimethylamine: three lines at N, one pair. Acetamide: NH2 with one line and one pair. Pyridine: N in a ring with a double and a single line, one pair. The ammonium ion: four hydrogens, no pair, a plus. The first three have 3 bonds, 1 pair and no charge. The last has 4 bonds, no pair and the charge plus one."}</metadata>
+<!-- figure f4-05-nitrogen-four-faces from figs/F4/f4-05-nitrogen-four-faces.py, function nitrogen_four_faces; fig:ske-nitrogen -->
+<metadata id="m3-figure">{"name": "f4-05-nitrogen-four-faces", "source": "figs/F4/f4-05-nitrogen-four-faces.py", "function": "nitrogen_four_faces", "labels": ["fig:ske-nitrogen"], "sha256": "ad0cf1ea8261159bf71169ee4da977d3858ecf8b06fb4dbf91a8f7e60e924df2", "kind": "structure", "alt": "Four molecules with their lone pairs. Trimethylamine: three lines at N, one pair. Acetamide: NH2 with one line and one pair. Pyridine: N in a ring with a double and a single line, one pair. The ammonium ion: four hydrogens, no pair, a plus. The first three have 3 bonds, 1 pair and no charge. The last has 4 bonds, no pair and the charge plus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

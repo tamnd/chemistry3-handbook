@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
-<!-- figure f4-05-short-forms from figs/F4/f4-05-short-forms.py, function short_forms; no label -->
-<metadata id="m3-figure">{"name": "f4-05-short-forms", "source": "figs/F4/f4-05-short-forms.py", "function": "short_forms", "labels": [], "sha256": "35cfb75aefac15d624d7bf865981ee628c2faa25a9ea09ee1abd6f8005a722da", "kind": "drawing", "alt": "Five short forms. Me is methyl, CH3, one line. Et is ethyl, CH2CH3, two lines. Ph is phenyl, C6H5, a benzene ring. Ac is acetyl, COCH3, a corner with a double line to O and one line more. OMe is methoxy, OCH3, an O with one line. A dotted line shows where the rest of the molecule goes on."}</metadata>
+<!-- figure f4-05-short-forms from figs/F4/f4-05-short-forms.py, function short_forms; fig:ske-short-forms -->
+<metadata id="m3-figure">{"name": "f4-05-short-forms", "source": "figs/F4/f4-05-short-forms.py", "function": "short_forms", "labels": ["fig:ske-short-forms"], "sha256": "35cfb75aefac15d624d7bf865981ee628c2faa25a9ea09ee1abd6f8005a722da", "kind": "drawing", "alt": "Five short forms. Me is methyl, CH3, one line. Et is ethyl, CH2CH3, two lines. Ph is phenyl, C6H5, a benzene ring. Ac is acetyl, COCH3, a corner with a double line to O and one line more. OMe is methoxy, OCH3, an O with one line. A dotted line shows where the rest of the molecule goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

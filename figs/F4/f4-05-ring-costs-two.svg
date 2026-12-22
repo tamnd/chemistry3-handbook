@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
-<!-- figure f4-05-ring-costs-two from figs/F4/f4-05-ring-costs-two.py, function ring_costs_two; no label -->
-<metadata id="m3-figure">{"name": "f4-05-ring-costs-two", "source": "figs/F4/f4-05-ring-costs-two.py", "function": "ring_costs_two", "labels": [], "sha256": "f24fe59f88f194aa7592b09e3b00980f6083f49ce6a87a94caea7eb160047726", "kind": "drawing", "alt": "Three skeletons with six carbons. Hexane is a zigzag, C6H14. Hex-1-ene has a double line at one end, C6H12. Cyclohexane is a ring of six, C6H12. An arrow from hexane to each of the others has the words minus two H."}</metadata>
+<!-- figure f4-05-ring-costs-two from figs/F4/f4-05-ring-costs-two.py, function ring_costs_two; fig:ske-costs-two -->
+<metadata id="m3-figure">{"name": "f4-05-ring-costs-two", "source": "figs/F4/f4-05-ring-costs-two.py", "function": "ring_costs_two", "labels": ["fig:ske-costs-two"], "sha256": "f24fe59f88f194aa7592b09e3b00980f6083f49ce6a87a94caea7eb160047726", "kind": "drawing", "alt": "Three skeletons with six carbons. Hexane is a zigzag, C6H14. Hex-1-ene has a double line at one end, C6H12. Cyclohexane is a ring of six, C6H12. An arrow from hexane to each of the others has the words minus two H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
-<!-- figure f4-05-letters-that-stay from figs/F4/f4-05-letters-that-stay.py, function letters_that_stay; no label -->
-<metadata id="m3-figure">{"name": "f4-05-letters-that-stay", "source": "figs/F4/f4-05-letters-that-stay.py", "function": "letters_that_stay", "labels": [], "sha256": "7f08a66c48ccf92aa519af7fc212392a367393cd22b5191d5f2943bfa6bbd1bd", "kind": "drawing", "alt": "Two skeletons. Cysteine has a short chain with the letters HS, NH2, O and OH. Diclofenac has two rings joined by NH, two letters Cl on one ring, and an O and an OH at a short chain on the other ring."}</metadata>
+<!-- figure f4-05-letters-that-stay from figs/F4/f4-05-letters-that-stay.py, function letters_that_stay; fig:ske-letters -->
+<metadata id="m3-figure">{"name": "f4-05-letters-that-stay", "source": "figs/F4/f4-05-letters-that-stay.py", "function": "letters_that_stay", "labels": ["fig:ske-letters"], "sha256": "7f08a66c48ccf92aa519af7fc212392a367393cd22b5191d5f2943bfa6bbd1bd", "kind": "drawing", "alt": "Two skeletons. Cysteine has a short chain with the letters HS, NH2, O and OH. Diclofenac has two rings joined by NH, two letters Cl on one ring, and an O and an OH at a short chain on the other ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
-<!-- figure f4-05-unsaturation-ledger from figs/F4/f4-05-unsaturation-ledger.py, function unsaturation_ledger; no label -->
-<metadata id="m3-figure">{"name": "f4-05-unsaturation-ledger", "source": "figs/F4/f4-05-unsaturation-ledger.py", "function": "unsaturation_ledger", "labels": [], "sha256": "a5f7cc631525fa7d5c221291c69626106ac657be37127499b4846eb927e086db", "kind": "graph", "alt": "Four bars of hydrogens. Hexane has 14 of 14. Ibuprofen has 18 of 28, and 10 are missing, 5 pairs. Caffeine has 10 of 22, and 12 are missing, 6 pairs. Retinol has 30 of 42, and 12 are missing, 6 pairs."}</metadata>
+<!-- figure f4-05-unsaturation-ledger from figs/F4/f4-05-unsaturation-ledger.py, function unsaturation_ledger; fig:ske-ledger -->
+<metadata id="m3-figure">{"name": "f4-05-unsaturation-ledger", "source": "figs/F4/f4-05-unsaturation-ledger.py", "function": "unsaturation_ledger", "labels": ["fig:ske-ledger"], "sha256": "a5f7cc631525fa7d5c221291c69626106ac657be37127499b4846eb927e086db", "kind": "graph", "alt": "Four bars of hydrogens. Hexane has 14 of 14. Ibuprofen has 18 of 28, and 10 are missing, 5 pairs. Caffeine has 10 of 22, and 12 are missing, 6 pairs. Retinol has 30 of 42, and 12 are missing, 6 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

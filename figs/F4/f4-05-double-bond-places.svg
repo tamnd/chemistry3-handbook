@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="152.72pt" viewBox="0 0 311.12 152.72">
-<!-- figure f4-05-double-bond-places from figs/F4/f4-05-double-bond-places.py, function double_bond_places; no label -->
-<metadata id="m3-figure">{"name": "f4-05-double-bond-places", "source": "figs/F4/f4-05-double-bond-places.py", "function": "double_bond_places", "labels": [], "sha256": "25f4be8256236ccb9a72c1a5538ea31de4992a5de835dd8f1ee9f22c37e7a492", "kind": "structure", "alt": "The skeleton of limonene two times. On the left its two double lines are marked, one in the ring of six and one in the short branch. On the right each carbon has the number of its hidden hydrogens: 3, 0, 1, 2, 2, 1, 2 for the methyl group and the ring, and 0, 3, 2 for the branch."}</metadata>
+<!-- figure f4-05-double-bond-places from figs/F4/f4-05-double-bond-places.py, function double_bond_places; fig:ske-limonene -->
+<metadata id="m3-figure">{"name": "f4-05-double-bond-places", "source": "figs/F4/f4-05-double-bond-places.py", "function": "double_bond_places", "labels": ["fig:ske-limonene"], "sha256": "25f4be8256236ccb9a72c1a5538ea31de4992a5de835dd8f1ee9f22c37e7a492", "kind": "structure", "alt": "The skeleton of limonene two times. On the left its two double lines are marked, one in the ring of six and one in the short branch. On the right each carbon has the number of its hidden hydrogens: 3, 0, 1, 2, 2, 1, 2 for the methyl group and the ring, and 0, 3, 2 for the branch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

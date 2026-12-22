@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="134.72pt" viewBox="0 0 386.72 134.72">
-<!-- figure f4-05-benzene-two-drawings from figs/F4/f4-05-benzene-two-drawings.py, function benzene_two_drawings; no label -->
-<metadata id="m3-figure">{"name": "f4-05-benzene-two-drawings", "source": "figs/F4/f4-05-benzene-two-drawings.py", "function": "benzene_two_drawings", "labels": [], "sha256": "ae2be84460aa1211255df2139ec7089694a8d1dc04170612659eba9e930b2f09", "kind": "structure", "alt": "Two hexagons, each with three double lines. In the second one the double lines are where the first has single ones. Beside them a hexagon with six equal sides, each 139.7 picometres long, for the molecule that both drawings mean."}</metadata>
+<!-- figure f4-05-benzene-two-drawings from figs/F4/f4-05-benzene-two-drawings.py, function benzene_two_drawings; fig:ske-benzene -->
+<metadata id="m3-figure">{"name": "f4-05-benzene-two-drawings", "source": "figs/F4/f4-05-benzene-two-drawings.py", "function": "benzene_two_drawings", "labels": ["fig:ske-benzene"], "sha256": "ae2be84460aa1211255df2139ec7089694a8d1dc04170612659eba9e930b2f09", "kind": "structure", "alt": "Two hexagons, each with three double lines. In the second one the double lines are where the first has single ones. Beside them a hexagon with six equal sides, each 139.7 picometres long, for the molecule that both drawings mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

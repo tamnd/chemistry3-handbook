@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="134.72pt" viewBox="0 0 386.72 134.72">
-<!-- figure f4-05-circle-or-lines from figs/F4/f4-05-circle-or-lines.py, function circle_or_lines; no label -->
-<metadata id="m3-figure">{"name": "f4-05-circle-or-lines", "source": "figs/F4/f4-05-circle-or-lines.py", "function": "circle_or_lines", "labels": [], "sha256": "312aeeeae076dc38f8bb5f50d2fc5f19c2aa74fd15eedbc8290f925459235ab3", "kind": "drawing", "alt": "Toluene with three double lines in its ring, and the same with a circle in the ring. Naphthalene, two rings with one side in common, with five double lines, and the same with two circles. Below stands: ten electrons, and: looks like twelve."}</metadata>
+<!-- figure f4-05-circle-or-lines from figs/F4/f4-05-circle-or-lines.py, function circle_or_lines; fig:ske-circle -->
+<metadata id="m3-figure">{"name": "f4-05-circle-or-lines", "source": "figs/F4/f4-05-circle-or-lines.py", "function": "circle_or_lines", "labels": ["fig:ske-circle"], "sha256": "312aeeeae076dc38f8bb5f50d2fc5f19c2aa74fd15eedbc8290f925459235ab3", "kind": "drawing", "alt": "Toluene with three double lines in its ring, and the same with a circle in the ring. Naphthalene, two rings with one side in common, with five double lines, and the same with two circles. Below stands: ten electrons, and: looks like twelve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

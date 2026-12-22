@@ -12,7 +12,7 @@ All atoms except carbon keep their letters: nitrogen, oxygen, sulfur, chlorine a
 Two molecules with letters. Each hydrogen on N, O or S is written. The hydrogens on carbon stay hidden, as before.
 :::
 
-Why do we hide the hydrogens on carbon and write the others? One reason is space. Most hydrogens in the molecules of life and of medicine sit on carbon, so hiding those saves nearly all the ink. The other reason is what they do. The hydrogen of an OH group goes to other molecules easily, in a glass of vinegar for example, and the hydrogens of hexane stay where they are. A chemist wants to see the first kind.
+Why do we hide the hydrogens on carbon and write the others? One reason is space. Most hydrogens in the molecules of life and of medicine sit on carbon, so hiding those saves nearly all the ink. The other reason is what they do. The hydrogen of an OH group goes to other molecules easily, in a glass of vinegar for example, and the hydrogens of hexane stay where they are. So a chemist looks for the first kind.
 
 ::: example ex:ske-diclofenac (Hidden and written together)
 Read the formula of diclofenac from its skeleton in @fig:ske-letters.
@@ -26,7 +26,7 @@ Read the formula of diclofenac from its skeleton in @fig:ske-letters.
 *The formula.* The hydrogens are $9 + 2 = 11$, and the molecule is $\ce{C14H11Cl2NO2}$.
 :::
 
-A letter has a front and a back, and the line must meet the right one. In the group OH the oxygen is bonded to the chain, and the hydrogen hangs on the oxygen. So a group on the left end of a drawing is written HO, and one on the right end OH. Nobody has turned the molecule round. The writer has only made room for the line.
+A letter has a front and a back, and the line must meet the right one. In the group OH the oxygen is bonded to the chain, and the hydrogen hangs on the oxygen. So a group on the left end of a drawing is written HO, and one on the right end OH. Nobody has turned the molecule round. The writer has only made room for the line, as @fig:ske-oh-or-ho shows.
 
 ::: figure fig:ske-oh-or-ho {fig=f4-05-oh-or-ho width=1}
 The same molecules three times. In the first two columns the line meets the letter of the atom that has the bond. In the third one a hydrogen seems to have two bonds.

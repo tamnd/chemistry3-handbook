@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="140.47pt" viewBox="0 0 302.5 140.47">
-<!-- figure f4-05-oh-or-ho from figs/F4/f4-05-oh-or-ho.py, function oh_or_ho; no label -->
-<metadata id="m3-figure">{"name": "f4-05-oh-or-ho", "source": "figs/F4/f4-05-oh-or-ho.py", "function": "oh_or_ho", "labels": [], "sha256": "8a06f4f339627e1e1de21350441517cad5bcc9607b6c1bcb3763c6fa2a9e73f3", "kind": "drawing", "alt": "Four pairs of drawings. Right: a chain that ends in OH on its right side, and one that begins with HO on its left side; the line meets the letter O. The same with NH2 and H2N. Wrong: the line meets the letter H of HO or of H2N, as if the chain were bonded to the hydrogen."}</metadata>
+<!-- figure f4-05-oh-or-ho from figs/F4/f4-05-oh-or-ho.py, function oh_or_ho; fig:ske-oh-or-ho -->
+<metadata id="m3-figure">{"name": "f4-05-oh-or-ho", "source": "figs/F4/f4-05-oh-or-ho.py", "function": "oh_or_ho", "labels": ["fig:ske-oh-or-ho"], "sha256": "8a06f4f339627e1e1de21350441517cad5bcc9607b6c1bcb3763c6fa2a9e73f3", "kind": "drawing", "alt": "Four pairs of drawings. Right: a chain that ends in OH on its right side, and one that begins with HO on its left side; the line meets the letter O. The same with NH2 and H2N. Wrong: the line meets the letter H of HO or of H2N, as if the chain were bonded to the hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
