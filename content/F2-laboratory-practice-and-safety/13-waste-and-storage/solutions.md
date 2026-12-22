@@ -20,7 +20,7 @@ title: Answers and solutions
 
 ::: answer chk:the-right-bottle
 1. All of it, 3.02 L. The 20 mL cannot be taken out again.
-2. You do not pour. Without the names of what is inside, the first two questions of @fig:was-ask have no answer. Your beaker stays in the hood, covered and with its name on it, and the person in charge decides about the bottle.
+2. You do not pour. Without the names of what is inside, the first two questions of @fig:was-ask have no answer. Your beaker stays in the fume hood, covered if it is quiet, with its name on it. You tell the person in charge at once, and that person decides about the bottle.
 3. One day makes $15 \times \qty{40}{mL} = \qty{600}{mL}$, and four fifths of 2.5 L are 2000 mL. That is 3.3 days, so three days fit.
 4. No. Nobody opens it and nobody moves it. You leave together, keep others out, and call the person in charge, or the emergency number where nobody is in charge.
 :::
