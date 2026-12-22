@@ -625,3 +625,15 @@ symbols:
     concept: ""
     volume: P2/04-why-does-anything-happen
     local: true
+  - latex: r_\mathrm{max}
+    macro: ""
+    meaning: highest rate of an enzyme reaction
+    concept: ""
+    volume: P2/07-the-way-over-the-hill
+    local: false
+  - latex: K_\mathrm{M}
+    macro: ""
+    meaning: Michaelis constant, the concentration of the substrate at half of the highest rate
+    concept: ""
+    volume: P2/07-the-way-over-the-hill
+    local: false

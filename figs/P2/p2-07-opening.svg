@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.15pt" height="158.38pt" viewBox="0 0 377.15 158.38">
 <!-- figure p2-07-opening from figs/P2/p2-07-opening.py, function opening; fig:cat-opening -->
-<metadata id="m3-figure">{"name": "p2-07-opening", "source": "figs/P2/p2-07-opening.py", "function": "opening", "labels": ["fig:cat-opening"], "sha256": "41b204022ba8bcc34df3c636725614d7f4346b438e48b6817399c82ad75db220", "kind": "apparatus", "alt": "Four glasses with the same clear liquid. The first has no yeast and stands still. The other three have a layer of yeast on the floor: at the start there are a few bubbles, a little later the glass is full of foam to the rim, and at the end foam runs over the rim and down the outer side."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-opening", "source": "figs/P2/p2-07-opening.py", "function": "opening", "labels": ["fig:cat-opening"], "sha256": "13ae10a95977066569a411bad3f487343cb62fd791649ee8526cc4d14055b4bb", "kind": "apparatus", "alt": "Four glasses with the same clear liquid. The first has no yeast and stands still. The other three have a layer of yeast on the floor: at the start there are a few bubbles, a little later the glass is full of foam to the rim, and at the end foam runs over the rim and down the outer side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
