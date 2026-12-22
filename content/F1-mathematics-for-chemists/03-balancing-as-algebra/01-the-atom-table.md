@@ -32,7 +32,11 @@ An equation has two sides, and you count each one. There is a way to count only 
 | --- | --- | --- | --- |
 | $-1$ | $-5$ | $+3$ | $+4$ |
 
-Such a number is a stoichiometric number, with the symbol $\nu$, the Greek letter nu (say "new"). Volume P2 uses the same numbers in @sec:balancing-is-linear. What do they mean? They say how the count of each molecule changes when the reaction runs once. One propane fewer, five oxygens fewer, three carbon dioxides more, four waters more.
+Such a number is a stoichiometric number, with the symbol $\nu$, the Greek letter nu (say "new"). Volume P2 uses the same numbers in @sec:balancing-is-linear. What do they mean? They say how the count of each molecule changes when the reaction runs once. One propane fewer, five oxygens fewer, three carbon dioxides more, four waters more (@fig:bal-one-change).
+
+::: figure fig:bal-one-change {fig=f1-03-one-change width=0.85}
+What one run of the reaction does to the count of each molecule. Down is used up, up is made.
+:::
 
 Now "as many oxygen atoms go in as come out" gets shorter. All the changes together must add up to zero:
 
@@ -54,7 +58,11 @@ The **atom matrix** $A$ of a reaction has one row for each element and one colum
 
 Matrix is the word of mathematics for a table of numbers in rows and columns. Some chemists say composition matrix, as volume P2 does in @sec:eqp-composition-matrix. It is the same table.
 
-Read @fig:bal-atom-table in both directions. A column is a molecule. Go down the first one, and you read 3, 8, 0: this is $\ce{C3H8}$ with other marks. A row is a law. Go along the last one, and you read what the conservation of oxygen has to look at. Chemistry is in the columns, and bookkeeping is in the rows.
+Read @fig:bal-atom-table in both directions. A column is a molecule. Go down the first one, and you read 3, 8, 0: this is $\ce{C3H8}$ with other marks. @fig:bal-column does it for all four substances. A row is a law. Go along the last one, and you read what the conservation of oxygen has to look at. Chemistry is in the columns, and bookkeeping is in the rows.
+
+::: figure fig:bal-column {fig=f1-03-column-is-a-molecule width=1}
+Each molecule is taken apart and its atoms are sorted. The counts below it are its column of the table. Nothing in a column depends on the reaction.
+:::
 
 ## Table times column {#sec:bal-machine}
 
