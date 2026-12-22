@@ -30,3 +30,17 @@ title: Solutions
 3. In the open sea the calcium is nearly the same everywhere, and there is 48 times as much of it as of carbonate. What the shell takes or gives changes the calcium by a tiny part and the carbonate by a large one.
 4. The conservation of charge. The gas brings none, so $z + 2y$ is fixed.
 :::
+
+::: answer chk:thirty-five-years
+1. Two days say nothing about 35 years. One dot lies 0.014 from the line, and near a beach the pH may move much more, from day to night and with the rivers. The line falls 0.0019 in a year.
+2. By $\sqrt2 = 1.41$, if the errors of the two ships have nothing to do with each other. If both sail on the same day into the same slow swing of the sea, the gain is smaller.
+3. Both grow by the same factor, $35.2/35.0$, or 0.6 percent. That is 11 µmol/kg of total carbon, as much as ten years of gas. So dry weather could look like a trend if we did not bring all values to one salinity.
+4. The constants change with the temperature. Warm water with the same two counts has more $\ce{H+}$.
+:::
+
+::: answer chk:how-far-how-fast
+1. The reaction can begin only when the water has been at the surface, and a round of the deep water takes centuries.
+2. Carbonate disappears in the first one. The second one gives back what the first one took: the lime brings a carbonate, and the gas turns it into hydrogencarbonate.
+3. On the left all are neutral, so the charge is 0. On the right it is $+2 - 2 = 0$.
+4. No. The reaction of the rock goes nearly to the end and needs hundreds of thousands of years.
+:::
