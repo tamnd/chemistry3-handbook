@@ -1,0 +1,44 @@
+# P2, chapter 6. The part of the meetings that have at least the activation energy, f = exp(-Ea/RT), as the temperature and
+# the activation energy change. The curves are computed from the formula, not measured. The share of the meetings that
+# have the energy E along the line of centres is exp(-E/RT)/RT; the area beyond Ea is f. The start of 50 kJ/mol is chosen.
+# The still picture is figs/P2/p2-06-fraction-above.py.
+inputs:
+  - key: temp
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: 0
+    max: 100
+    step: 5
+    start: 25
+  - key: ea
+    label: {en: "Activation energy, <var>E</var><sub>a</sub> (kJ/mol)", vi: "Năng lượng hoạt hoá, <var>E</var><sub>a</sub> (kJ/mol)"}
+    min: 10
+    max: 100
+    step: 5
+    start: 50
+readout:
+  - key: ten
+    label: {en: "With 10 °C more, times", vi: "Khi tăng thêm 10 °C, gấp (lần)"}
+    unit: ""
+    digits: 2
+say:
+  start:
+    en: "At {temp} °C, 1.7 meetings in a billion have 50 kJ/mol or more. Move the temperature to 35 °C and look at <i>f</i>."
+    vi: "Ở {temp} °C, cứ một tỉ va chạm thì có 1,7 va chạm đạt từ 50 kJ/mol trở lên. Hãy tăng nhiệt độ lên 35 °C và xem <i>f</i>."
+  low:
+    en: "A low activation energy: a larger part of the meetings goes over it, and 10 °C more changes this part only a little."
+    vi: "Năng lượng hoạt hoá thấp: phần va chạm vượt qua lớn hơn, và tăng thêm 10 °C chỉ làm phần này thay đổi ít."
+  middle:
+    en: "With 10 °C more, the part beyond {ea} kJ/mol becomes {ten} times as large, and the dot climbs its line."
+    vi: "Khi tăng thêm 10 °C, phần vượt quá {ea} kJ/mol lớn gấp {ten} lần, và chấm đi lên dọc đường thẳng."
+  high:
+    en: "A high activation energy: the line is steep, and 10 °C more makes the part beyond it {ten} times as large."
+    vi: "Năng lượng hoạt hoá cao: đường thẳng dốc, và tăng thêm 10 °C làm phần vượt qua lớn gấp {ten} lần."
+checks:
+  - in: {temp: 25, ea: 50}
+    out: {f: 1.7393179687362393e-09, ten: 1.9242648158276077, say: start}
+  - in: {temp: 35, ea: 50}
+    out: {f: 3.346908370775888e-09, ten: 1.8466941630756175, say: middle}
+  - in: {temp: 100, ea: 10}
+    out: {f: 0.039828850503697125, ten: 1.087762424802976, say: low}
+  - in: {temp: 0, ea: 100}
+    out: {f: 7.538983410302101e-20, ten: 4.735385792949306, say: high}

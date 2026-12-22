@@ -1,0 +1,45 @@
+# P2, chapter 6. Two balls meet: the energy of the meeting and the angle between the flight and the line of centres. This
+# is a drawing of the model of hard balls with a line-of-centres energy, not a measurement: only the part of the energy
+# along the line of centres, E cos^2(angle), can break a bond, and the balls react when it reaches the activation energy.
+# The activation energy of 50 kJ/mol is chosen. The still picture is figs/P2/p2-06-two-molecules-meet.py.
+inputs:
+  - key: e
+    label: {en: "Energy of the meeting, <var>E</var> (kJ/mol)", vi: "Năng lượng của va chạm, <var>E</var> (kJ/mol)"}
+    min: 10
+    max: 100
+    step: 5
+    start: 80
+  - key: angle
+    label: {en: "Angle to the line of centres, <var>θ</var> (°)", vi: "Góc với đường nối tâm, <var>θ</var> (°)"}
+    min: 0
+    max: 85
+    step: 5
+    start: 15
+readout:
+  - key: along
+    label: {en: "Energy along the line of centres", vi: "Năng lượng dọc đường nối tâm"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: ea
+    label: {en: "Energy that is necessary", vi: "Năng lượng cần có"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  react:
+    en: "They react. The part of the energy along the line of centres is enough. Now turn the angle and keep the energy."
+    vi: "Chúng phản ứng với nhau. Phần năng lượng dọc đường nối tâm đã đủ. Hãy giữ nguyên năng lượng và tăng góc."
+  glance:
+    en: "They bounce. The total energy is enough, but the hit is a glancing one, and too little of it acts along the line of centres."
+    vi: "Chúng bật ra. Tổng năng lượng thì đủ, nhưng va chạm quá lệch tâm nên phần năng lượng dọc đường nối tâm quá nhỏ."
+  weak:
+    en: "They bounce. With less than 50 kJ/mol no angle helps, not even a head-on hit."
+    vi: "Chúng bật ra. Khi năng lượng nhỏ hơn 50 kJ/mol thì không góc nào đủ, kể cả va chạm trực diện."
+checks:
+  - in: {e: 80, angle: 15}
+    out: {along: 74.64101615137756, ea: 50, say: react}
+  - in: {e: 80, angle: 60}
+    out: {along: 20, say: glance}
+  - in: {e: 50, angle: 0}
+    out: {along: 50, say: react}
+  - in: {e: 45, angle: 0}
+    out: {along: 45, say: weak}
