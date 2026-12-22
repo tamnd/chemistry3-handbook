@@ -18,7 +18,8 @@ This chapter counts the particles in a glass of liquid. It counts them with a sc
 
 After this chapter you can:
 
-- draw what salt, sugar and a weak acid look like in water, as particles.
+- draw what salt, sugar and a weak acid look like in water, as particles;
+- prepare a solution of a given concentration within three percent.
 
 ## Are you ready?
 
