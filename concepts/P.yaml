@@ -363,7 +363,7 @@
     vi: orbital lai hoá
   forms:
     en: [hybrid orbitals]
-  home: P1/12-the-magnet-and-the-liquid-oxygen
+  home: P1/12-the-magnet-and-the-liquid-oxygen/04-mixing-for-directions
   prerequisites: [orbital, covalent-bond]
 - id: molecular-orbital
   term:
@@ -371,28 +371,28 @@
     vi: orbital phân tử
   forms:
     en: [molecular orbitals]
-  home: P1/12-the-magnet-and-the-liquid-oxygen
+  home: P1/12-the-magnet-and-the-liquid-oxygen/02-waves-add-or-cancel
   prerequisites: [orbital, covalent-bond]
 - id: antibonding-orbital
   term:
     en: antibonding orbital
   forms:
     en: [antibonding orbitals]
-  home: P1/12-the-magnet-and-the-liquid-oxygen
+  home: P1/12-the-magnet-and-the-liquid-oxygen/02-waves-add-or-cancel
   prerequisites: [molecular-orbital]
 - id: bond-order
   term:
     en: bond order
   forms:
     en: [bond orders]
-  home: P1/12-the-magnet-and-the-liquid-oxygen
+  home: P1/12-the-magnet-and-the-liquid-oxygen/02-waves-add-or-cancel
   prerequisites: [molecular-orbital]
 - id: paramagnetism
   term:
     en: paramagnetism
   forms:
     en: [paramagnetic]
-  home: P1/12-the-magnet-and-the-liquid-oxygen
+  home: P1/12-the-magnet-and-the-liquid-oxygen/01-oxygen-stays
   prerequisites: [electron-spin]
 - id: ideal-gas
   term:
