@@ -21,7 +21,7 @@ Two people do this together. It takes an hour and a half, and half an hour of it
 - **Work:** all cups stay open. Open the bottle slowly, over the sink. Never shake sparkling water, never close a cup, and never pull sparkling water into a syringe.
 - **Never mix with a cleaning product.** You need the materials of the list and nothing else.
 - **Not for food.** Nobody drinks from the cups or from the bottle that you use here. The cups and the syringes do not go back to the kitchen. The two spoons do, after a wash with dish soap.
-- **The scale:** a scale that shows tenths of a gram is often a small one with a button battery, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **The scale:** a scale that shows tenths of a gram is often a small one with a button battery. A small child who swallows such a battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it up with a wet cloth.
 - **Throw away:** pour the cups into the sink while the water runs. The cabbage goes to the food waste.
 - **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].

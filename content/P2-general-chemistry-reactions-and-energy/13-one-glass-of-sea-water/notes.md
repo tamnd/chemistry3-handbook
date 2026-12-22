@@ -30,7 +30,7 @@ Here is a question without an answer yet. On the map of @fig:sea-two-knobs the g
 
 The chemistry is that of this chapter, and nobody doubts it. The numbers are the first trouble. To bind 44 tonnes of $\ce{CO2}$ with lime you need at least 100 tonnes of $\ce{CaCO3}$, by the reaction of the lime in @sec:sea-three-reactions. In the sunlit sea it does not even dissolve. Rocks that do dissolve there do it slowly, unless one grinds them to dust, and this takes energy.
 
-The second trouble is life. The report of the IPCC of 2013 says that more alkalinity "could potentially counteract the effects of ocean acidification". It goes on that it could also change the living world of the sea. And how much carbon would the sea really take up in this way? For the numbers on that the report has only low confidence [@ciais2013]. We have not looked up what people have learned since then. If you want to know, this is a good search for an evening. When you find a claim, ask it the questions of this chapter: how much rock, how far, how fast, and who measured it?
+The second trouble is life. The report of the IPCC of 2013 says that more alkalinity "could potentially counteract the effects of ocean acidification". It goes on that it could also change the living world of the sea. And how much carbon would the sea take up in this way? For the numbers on that the report has only low confidence [@ciais2013]. We have not looked up what people have learned since then. If you want to know, this is a good search for an evening. When you find a claim, ask it the questions of this chapter: how much rock, how far, how fast, and who measured it?
 
 ## Read on
 
