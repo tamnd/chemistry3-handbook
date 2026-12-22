@@ -18,7 +18,7 @@ One lamp tester in three uses. The current must go through the gap between the t
 
 An LED makes one photon for each electron at best, and the energy comes from the voltage. A photon of red light with a wavelength of 630 nm has the energy $hc/\lambda = 1.97$ eV, so a red LED needs about 2 V. A white LED makes blue light first, near 450 nm, and this takes 2.76 eV. Two cells give 3 V. With a white LED, hardly anything would be left for the water. With a red one, about 1 V is left.
 
-The resistor of 100 Ω protects the LED, which can burn out when the current is not limited. The LED keeps about 2 V of the 3 V, so the resistor gets at most 1 V:
+The resistor of 100 Ω protects the LED, which can burn out when the current is not limited. The LED keeps about 2 V of the 3 V, so the resistor gets about 1 V. The current through a resistor is the voltage across it divided by its resistance in ohms ($\Omega$):
 
 $$ I = \frac{\qty{1.0}{V}}{\qty{100}{ohm}} = \qty{0.010}{A}. $$
 
@@ -31,11 +31,11 @@ You test five dry solids in three ways. Then you test one of them a second time,
 ::: safety {ghs=none}
 
 - **Wear:** safety glasses from the first scratch to the last rinse, because a crystal that breaks throws splinters.
-- **Only Epsom salt goes into the water.** Table salt in the cup could give chlorine at the plus strip, and chlorine is a poisonous gas that hurts the lungs. So table salt is only for the dry tests, and you rinse the strips before the solution. Epsom salt has sulfate ions, and they give no such gas here.
+- **Only Epsom salt goes into the water.** Salt water with a current can make chlorine, a poisonous gas that hurts the lungs. We keep this rule for every cell, also for a weak one like this. So table salt is only for the dry tests, and you rinse the strips before the solution. Epsom salt has sulfate ions, and they give no such gas here.
 - **An open cup, an open window, no flame, and 5 seconds.** A trace of hydrogen forms at the minus strip, and hydrogen burns. It must be able to leave. You do not light the candle.
 - **The cells.** A battery that is joined from pole to pole gets hot and can leak, so its two ends are never joined without the resistor and the LED between them. Use common 1.5 V cells and no cells that can be charged again, because those give a much larger current.
 - **Copper strips have sharp edges.** An adult rubs the corners round with a nail file. Hold a strip by its flat sides.
-- **The nail has a point.** Hold the sample from behind and draw the nail away from your hand. **No hammer:** you press with the back of a spoon, and with your hand only.
+- **The nail has a point.** Fix the sample to the paper with sticky tape over its edge, and draw the nail away from the hand that holds the paper. **No hammer:** you press with the back of a spoon, and with your hand only.
 - **Nobody drinks the solution, and nobody tastes a sample.** Epsom salt is a medicine, and a little copper goes into the water from the plus strip. Write LAB on the cup and the spoon, and never use them for food again.
 - **Small parts.** Keep the cells, the LED and the resistor away from small children, who could swallow them. Nobody looks into the lit LED from near.
 - **A spill:** wipe it with a wet cloth.
@@ -60,7 +60,7 @@ You test five dry solids in three ways. Then you test one of them a second time,
 | Resistor, 100 Ω | 1 | the lamp |
 | Safety glasses | 1 pair for each person | you and your helper |
 
-You also need an iron nail, an old spoon, a clear open cup of glass or plastic, a sheet of dark paper, two clothes pegs and wires with clips.
+You also need an iron nail, an old spoon, a clear open cup of glass or plastic, a sheet of dark paper, sticky tape, two clothes pegs and wires with clips.
 
 **The tester.** Put on the glasses, you and your helper, and keep them on.
 
@@ -72,8 +72,8 @@ You also need an iron nail, an old spoon, a clear open cup of glass or plastic, 
 
 **The dry tests.**
 
-1. Lay a large grain of salt on the dark paper. Draw the point of the nail over it once. Write what you see: a groove, a powder or nothing.
-2. Press the back of the spoon on the grain, slowly and then harder. Write if it breaks, bends or takes a dent.
+1. Lay a large grain of salt on the dark paper. Fix it with sticky tape over its edge, so that a part of it stays free. Keep your fingers away from the line of the nail, and draw the point over the free part once. Write what you see: a groove, a powder or nothing.
+2. Take the tape off. Press the back of the spoon on the grain, slowly and then harder. Write if it breaks, bends or takes a dent.
 3. Make a small heap of dry grains, and push the ends of the two strips into it, 2 to 3 mm apart. Write if the LED lights.
 4. Do the same with the sugar, the wax and the Epsom salt. For the wax, press the ends of the strips into the candle. For copper, lay both ends on the third strip.
 
@@ -110,7 +110,7 @@ The current also changes something at each strip. At the minus strip water takes
 
 $$ \ce{2 H2O(l) + 2 e^- -> H2(g) + 2 OH^-(aq)} \qquad \ce{Cu(s) -> Cu^2+(aq) + 2 e^-} $$
 
-How much is this? In 5 s at 0.010 A the charge is at most 0.050 C. Two electrons go with each molecule of $\ce{H2}$ and with each copper ion, so each amount is at most
+How much is this? Take 0.010 A for 5 s, which is a little too much for the solution. The charge is then 0.050 C. Two electrons go with each molecule of $\ce{H2}$ and with each copper ion. In @sec:nuc-size-of-the-charge you met the charge of one mole of hydrogen ions, 96,485 C, and one mole of electrons has the same amount of charge. It has the letter $F$. So each amount is about
 
 $$ n = \frac{It}{2F} = \frac{\qty{0.010}{A}\times\qty{5.0}{s}}{2\times\const[5]{F}} = \qty{2.6e-7}{mol}. $$
 
@@ -126,8 +126,8 @@ A lamp that lights has one meaning: charge moves through the gap. A dark lamp ha
 ## The analysis
 
 1. Put salt, sugar, wax and copper into one of the three corners of @fig:bon-bond-triangle. Write one reason for each. Which two have the same kind of bond inside their molecules?
-2. Which of your three tests decides between copper and the rest? Which test says nothing about salt against sugar?
-3. Salt and sugar both break. What would the lamp say about a solution of sugar in water, and why?
+2. Which of your three tests decides between copper and the rest? None of the three dry tests parts salt from sugar: both break, and both leave the lamp dark. Why does the lamp not see the ions in the dry salt?
+3. Salt and sugar both break. A test in water would part them, but table salt never goes into the cup, because it could give chlorine. Epsom salt takes its place. What would the lamp say about a solution of sugar in water, and why?
 4. Epsom salt has both kinds of bond: ions side by side, and shared pairs inside the sulfate ion. Which of the two lets go in water? How do you know?
 
 ## It did not work?
