@@ -1,0 +1,52 @@
+# P1, chapter 9. The reader chooses two elements, and the mean and the difference of their electronegativities give a place
+# in the triangle of bonding. Values: S. S. Batsanov, Molecules 27, 8215 (2022), Table 1 (the lower charge for a metal with
+# two values, all outer electrons for the others). Borders: G. D. Sproul, ACS Omega 5, 11585 (2020): the higher value 2.10
+# parts the metals from the rest, and the lower value 1.64 parts ionic from covalent. The four words for each region are
+# what the text of the section says of a typical solid there. The still picture is figs/P1/p1-09-walk-in-the-triangle.py.
+inputs:
+  - key: a
+    label: {en: "First element, 1 (Cs) to 24 (F)", vi: "Nguyên tố thứ nhất, từ 1 (Cs) đến 24 (F)"}
+    min: 1
+    max: 24
+    step: 1
+    start: 3
+  - key: b
+    label: {en: "Second element, 1 (Cs) to 24 (F)", vi: "Nguyên tố thứ hai, từ 1 (Cs) đến 24 (F)"}
+    min: 1
+    max: 24
+    step: 1
+    start: 22
+readout:
+  - key: mean
+    label: {en: "Mean of the two", vi: "Trung bình của hai giá trị"}
+    digits: 2
+  - key: difference
+    label: {en: "Difference", vi: "Hiệu của hai giá trị"}
+    digits: 2
+say:
+  metal:
+    en: "{a} and {b} both hold their outer electrons weakly. Expect a pool of electrons. (Not every pair makes a compound.)"
+    vi: "Cả {a} và {b} đều giữ electron ngoài cùng khá yếu. Có thể chờ đợi một biển electron. (Không phải cặp nào cũng tạo hợp chất.)"
+  ions:
+    en: "One of {a} and {b} holds its electrons weakly and the other strongly. Expect ions."
+    vi: "Trong {a} và {b}, một bên giữ electron yếu, bên kia giữ chặt. Có thể chờ đợi các ion."
+  shared:
+    en: "{a} and {b} both hold their electrons strongly. Expect shared pairs, in small molecules or in a net."
+    vi: "Cả {a} và {b} đều giữ electron chặt. Có thể chờ đợi các cặp electron dùng chung, trong phân tử nhỏ hoặc trong một mạng lớn."
+  edge:
+    en: "{a} and {b} stand close to a border. The table below is a guess here: look for a measurement."
+    vi: "{a} và {b} nằm sát đường ranh giới. Ở đây bảng bên dưới chỉ là phỏng đoán: hãy tìm một số liệu đo."
+# The values come from a second program (numpy), which sorts the two numbers and compares them with the two borders.
+checks:
+  - in: {a: 3, b: 22}
+    out: {a: Na, b: Cl, mean: 1.935, difference: 2.09, place: ions, say: ions}
+  - in: {a: 13, b: 23}
+    out: {a: Si, b: O, mean: 2.65, difference: 1.34, place: shared, say: shared}
+  - in: {a: 8, b: 8}
+    out: {a: Cu, b: Cu, mean: 1.48, difference: 0, place: metal, say: metal}
+  - in: {a: 6, b: 13}
+    out: {a: Mg, b: Si, mean: 1.645, difference: 0.67, place: metal, say: metal}
+  - in: {a: 10, b: 18}
+    out: {a: Zn, b: S, mean: 2.145, difference: 1.01, place: shared, say: edge}
+  - in: {a: 24, b: 1}
+    out: {a: F, b: Cs, mean: 2.275, difference: 3.01, place: ions, say: ions}

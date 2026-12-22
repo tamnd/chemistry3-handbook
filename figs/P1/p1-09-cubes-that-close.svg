@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.76pt" height="176.43pt" viewBox="0 0 372.76 176.43">
 <!-- figure p1-09-cubes-that-close from figs/P1/p1-09-cubes-that-close.py, function cubes_that_close; fig:bon-cubes-that-close -->
-<metadata id="m3-figure">{"name": "p1-09-cubes-that-close", "source": "figs/P1/p1-09-cubes-that-close.py", "function": "cubes_that_close", "labels": ["fig:bon-cubes-that-close"], "sha256": "263daf6bf16622791cab354bc33617ebc4ecc3803084178f0f55a84af90a7d8f", "kind": "graph", "alt": "Two graphs of the sum against the size of the piece of crystal. Left, for cubes with shares of the outer ions: 1.456 for one step, then 1.752, 1.747, 1.748, and from there on a level line at 1.7476. Right, for balls of whole ions: the sum jumps up and down between about minus 9 and plus 13 and does not settle."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-cubes-that-close", "source": "figs/P1/p1-09-cubes-that-close.py", "function": "cubes_that_close", "labels": ["fig:bon-cubes-that-close"], "sha256": "df252e920eaff0efef136e1eb365cce1ebf2279880f840dc1e6e46b2f97d294c", "kind": "graph", "alt": "Two graphs of the sum against the size of the piece of crystal. Left, for cubes with shares of the outer ions: 1.456 for one step, then 1.752, 1.747, 1.748, and from there on a level line at 1.7476. Right, for balls of whole ions: the sum jumps up and down between about minus 9 and plus 13 and does not settle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

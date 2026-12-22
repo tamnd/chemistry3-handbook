@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.89pt" height="203.08pt" viewBox="0 0 365.89 203.08">
 <!-- figure p1-09-flame-ledger from figs/P1/p1-09-flame-ledger.py, function flame_ledger; fig:bon-flame-ledger -->
-<metadata id="m3-figure">{"name": "p1-09-flame-ledger", "source": "figs/P1/p1-09-flame-ledger.py", "function": "flame_ledger", "labels": ["fig:bon-flame-ledger"], "sha256": "449b9af70252bcbbd348e8e17f0bf5bbf1e9483b2acf673c2d4b564442985820", "kind": "energy-profile", "alt": "A ladder of energy, to scale. From methane and two oxygen molecules two arrows go up to the loose atoms: 1663.4 kJ for four C-H bonds and 996.7 kJ for two oxygen molecules. From the atoms two arrows go down: 1608.5 kJ for carbon dioxide and 1853.9 kJ for two water molecules. They end 802.3 kJ below the start."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-flame-ledger", "source": "figs/P1/p1-09-flame-ledger.py", "function": "flame_ledger", "labels": ["fig:bon-flame-ledger"], "sha256": "1e0037da2566ed766bf79defff93417a0ff279772be2685c396c1e884c18f702", "kind": "energy-profile", "alt": "A ladder of energy, to scale. From methane and two oxygen molecules two arrows go up to the loose atoms: 1663.4 kJ for four C-H bonds and 996.7 kJ for two oxygen molecules. From the atoms two arrows go down: 1608.5 kJ for carbon dioxide and 1853.9 kJ for two water molecules. They end 802.3 kJ below the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

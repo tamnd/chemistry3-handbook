@@ -1,0 +1,11 @@
+key: nelson1967
+type: report
+authors: [Ralph D. Nelson, David R. Lide, Arthur A. Maryott]
+title: "Selected Values of Electric Dipole Moments for Molecules in the Gas Phase"
+publisher: National Bureau of Standards, Washington, D.C.
+number: NSRDS-NBS 10
+year: 1967
+doi: 10.6028/NBS.NSRDS.10
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds10.pdf
+open: true
+note: Table 1 has one selected value for each molecule, in debye, with a letter for its quality.

@@ -7,6 +7,8 @@ from _p1_09 import MARK, PULL, PUSH, anion, cation
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p1-09-row-of-ions", size=(FULL, 3.4), panels=2, cols=1, share=False, kind="graph",
         alt="Above, a row of nine ions with the signs in turn and a sodium ion in the middle. Arcs from the middle: the "

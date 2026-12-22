@@ -144,6 +144,82 @@ STEPS["the ions meet"] = _nbs["NaCl(cr)"] - sum(STEPS.values())
 assert [one(abs(v)) for v in STEPS.values()] == ["107.5", "121.3", "495.8", "348.6", "787.2"]
 
 
+# ------------------------------------------------------------------------------------------ the metal, section 9.4
+CU_CELL = 361.50                                       # pm at 25 degrees: NBS Circular 539, volume I, page 15
+CU_NEAR = CU_CELL / 2 ** 0.5                           # from a copper atom to each of its 12 neighbours
+CU_APART = _nbs["Cu(g)"]                               # kJ/mol, copper metal to single atoms: NBS Technical Note 270
+assert round(CU_NEAR) == 256 and one(CU_APART) == "338.3"
+
+# ------------------------------------------------------------------------------ between the kinds of bond, section 9.5
+# Electronegativity: S. S. Batsanov, Molecules 27, 8215 (2022), Table 1. Hydrogen is not in it. Where the table has two
+# values, the metals have the one of their lower charge and the others the one with all outer electrons.
+CHI = {"Li": 0.90, "Be": 1.45, "B": 1.90, "C": 2.37, "N": 2.85, "O": 3.32, "F": 3.78, "Na": 0.89, "Mg": 1.31, "Al": 1.64,
+       "Si": 1.98, "P": 2.32, "S": 2.65, "Cl": 2.98, "K": 0.81, "Ca": 1.17, "Fe": 1.35, "Cu": 1.48, "Zn": 1.64, "Ga": 1.83,
+       "Ge": 2.09, "As": 2.27, "Se": 2.61, "Br": 2.88, "I": 2.68, "Cs": 0.77, "Ba": 1.08, "Au": 1.78}
+# Two borders from 358 compounds of known bond type: G. D. Sproul, ACS Omega 5, 11585 (2020), for the same kind of scale.
+METAL_BELOW, IONS_BELOW = 2.10, 1.64
+
+
+def region(a, b):
+    """The corner of the triangle for the elements a and b: "metal" when both hold their electrons weakly, "ions" when
+    one does, "shared" when none does."""
+    low, high = sorted((CHI[a], CHI[b]))
+    return "metal" if high < METAL_BELOW else "ions" if low < IONS_BELOW else "shared"
+
+
+# A second scale, with hydrogen: C. Tantardini and A. R. Oganov, Nature Communications 12, 2087 (2021), Figure 1.
+CHI_2 = {"H": 3.04, "Li": 2.17, "C": 3.15, "O": 3.78, "F": 4.00, "Na": 2.15, "Cl": 3.50, "K": 2.07, "Br": 3.45, "I": 3.20,
+         "Cs": 1.97, "Ag": 2.88, "Tl": 2.26}
+# Dipole moments in debye of molecules in the gas: NSRDS-NBS 10 (1967). Bond lengths in pm: NIST Chemistry WebBook.
+DEBYE = 4.80320e-2                                     # one elementary charge moved by one picometre, in debye
+DIPOLE = {"HF": 1.82, "HCl": 1.08, "HBr": 0.82, "HI": 0.44, "LiF": 6.33, "LiCl": 7.13, "LiBr": 7.27, "LiI": 7.43,
+          "NaF": 8.16, "NaCl": 9.00, "KF": 8.60, "KCl": 10.27, "KBr": 10.41, "CsF": 7.88, "CsCl": 10.42, "AgCl": 5.73, "TlF": 4.23,
+          "TlCl": 4.44, "CO": 0.112}
+APART = {"HF": 91.6808, "HCl": 127.4552, "HBr": 141.4435, "HI": 160.916, "LiF": 156.3864, "LiCl": 202.0673,
+         "LiBr": 217.0427, "LiI": 239.1924, "NaF": 192.5947, "NaCl": 236.0795, "KF": 217.1457, "KCl": 266.665,
+         "KBr": 282.078, "CsF": 234.5351, "CsCl": 290.6272, "AgCl": 228.0792, "TlF": 208.4438, "TlCl": 248.4826,
+         "CO": 112.8323}
+SHARE = {k: 100 * DIPOLE[k] / (DEBYE * APART[k]) for k in DIPOLE}       # percent of one whole charge at the nuclei
+assert [round(SHARE[k]) for k in ("HI", "HBr", "HCl", "HF", "NaCl", "LiF", "CO", "TlF", "AgCl")] == [6, 12, 18, 41, 79, 84, 2, 42, 52]
+
+
+METAL, IONS, SHARED = COPPER, "#4C78A8", "#2E8B6F"     # the three corners of the triangle
+
+
+def in_triangle(a, b):
+    """The place of two elements: the mean of their electronegativities, and the difference."""
+    return (CHI[a] + CHI[b]) / 2, abs(CHI[a] - CHI[b])
+
+
+def triangle(c, words=True, high=1.0):
+    """The triangle of bonding with its three regions. The canvas has the mean to the right and the difference up,
+    stretched by high. Gives the map from (mean, difference) to the canvas."""
+    lo, hi, m, i = CHI["Cs"], CHI["F"], METAL_BELOW, IONS_BELOW
+
+    def at(low, top):
+        return (low + top) / 2, high * (top - low)
+
+    for corners, colour in (((at(lo, lo), at(m, m), at(lo, m)), METAL),
+                            ((at(lo, m), at(i, m), at(i, hi), at(lo, hi)), IONS),
+                            ((at(m, m), at(hi, hi), at(i, hi), at(i, m)), SHARED)):
+        c.polygon(corners, fill=tint(colour, 0.82), color="none", width=0)
+    c.path([at(lo, m), at(m, m)], color="muted", width=0.8, dash="dashed")
+    c.path([at(i, m), at(i, hi)], color="muted", width=0.8, dash="dashed")
+    c.polygon([at(lo, lo), at(hi, hi), at(lo, hi)], fill="none", width=1.0)
+    for x in (1, 2, 3):
+        c.segment((x, 0), (x, -0.05 * high), width=0.7)
+        c.label((x, -0.05 * high), str(x), pos="below")
+    c.segment((0.55, 0), (0.55, 3 * high), width=0.7)
+    for y in (0, 1, 2, 3):
+        c.segment((0.55, y * high), (0.5, y * high), width=0.7)
+        c.label((0.5, y * high), str(y), pos="left")
+    if words:
+        c.text((lo + 0.08, -0.46 * high), "metallic", color=METAL)
+        c.text((hi - 0.1, -0.46 * high), "covalent", color=SHARED)
+        c.text(at(lo, hi), "ionic", color=IONS, pos="above", gap=7)
+    return lambda mean, diff: (mean, high * diff)
+
+
 def cation(c, x, y, r=0.34, show="symbol", size="footnotesize"):
     el.atom(c, (x, y), "Na", r=r, show=show, charge=1, size=size)
 
@@ -161,6 +237,7 @@ def block(c, x, y, w, h=None, turn=0.35):
     c.polygon([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], fill=tint(SALT, 0.7), width=0.7)
 
 
-__all__ = ["CELL", "COPPER", "COST", "COULOMB", "CUBES", "DOWN", "ENERGY", "GAS_PAIR", "GIVE_CL", "IONIZE_NA", "JUMP", "LENGTH",
-           "MARK", "NEAR", "PAY", "PULL", "PUSH", "SALT", "STEPS", "UP", "anion", "block", "cation", "energy_at", "one", "shells",
-           "table", "tint", "two_atoms"]
+__all__ = ["APART", "CELL", "CHI", "CHI_2", "COPPER", "COST", "COULOMB", "CUBES", "CU_APART", "CU_CELL", "CU_NEAR",
+           "DIPOLE", "DOWN", "ENERGY", "GAS_PAIR", "GIVE_CL", "IONIZE_NA", "IONS", "IONS_BELOW", "JUMP", "LENGTH", "MARK",
+           "METAL", "METAL_BELOW", "NEAR", "PAY", "PULL", "PUSH", "SALT", "SHARE", "SHARED", "STEPS", "UP", "anion", "block", "cation",
+           "energy_at", "in_triangle", "one", "region", "shells", "table", "tint", "triangle", "two_atoms"]
