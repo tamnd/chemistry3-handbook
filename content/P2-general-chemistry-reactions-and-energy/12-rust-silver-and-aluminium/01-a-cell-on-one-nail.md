@@ -104,7 +104,7 @@ Is a quarter of a millimetre in a year right? Steel in the air of a city loses b
 Now the jars from the start of the chapter. @fig:cor-four-nails shows what the halves let us expect.
 
 ::: figure fig:cor-four-nails {fig=p2-12-four-nails width=1}
-Four nails after a week, as the two halves let us expect. Drawn from the argument in the text, not from an experiment. The lab at the end of the chapter lets you check it.
+Four nails after a week, as the two halves let us expect. Drawn from the argument in the text, not from an experiment.
 :::
 
 The nail in salt water has the most rust. Salt does not eat iron, and neither $\ce{Na+}$ nor $\ce{Cl-}$ is in the equation. But a cell needs its bridge. In tap water few ions carry the current, so giver and taker must stay close together and the cell runs slowly. Salt water lets the whole nail work as one large cell.

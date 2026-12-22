@@ -2,9 +2,9 @@
 title: Every element has its code
 ---
 
-In 1860 Gustav Kirchhoff and Robert Bunsen blew up 3 mg of a sodium salt with a little sugar in the corner of a large room. At the other end of the room stood a gas flame in front of a prism. After a few minutes the yellow line of sodium came up in the spectrum. It stayed for ten minutes, until the air was clean again. From the volume of the room they computed how much salt had been in the flame at one moment. The eye had seen less than a third of a *millionth* of a milligram [@kirchhoff1860].
+In 1860 Gustav Kirchhoff and Robert Bunsen sent 3 mg of a sodium salt into the air as a fine smoke, in the corner of a large room. At the other end of the room stood a gas flame in front of a prism. After a few minutes the yellow line of sodium came up in the spectrum. It stayed for ten minutes, until the air was clean again. From the volume of the room they computed how much salt had been in the flame at one moment. The eye had seen less than a third of a *millionth* of a milligram [@kirchhoff1860].
 
-No balance in the world could do that. (And do not repeat it. That mixture explodes in the hand.) How can light be so sure of an element?
+No balance in the world could do that. How can light be so sure of an element?
 
 ## A code that nothing can change {#sec:lin-a-code-that-nothing-can-change}
 

@@ -2,7 +2,7 @@
 title: While it runs
 ---
 
-Fill two beakers with 50 mL each, 1 mol/L of $\ce{Zn^2+}$ on the left and 1 mol/L of $\ce{Cu^2+}$ on the right. Join the metals with a small lamp and go away for a week. When you come back, the lamp still shines, and the blue is pale. More than half of the copper ions are metal now, 62 percent of them. So the meter must show something like half of 1.10 V.
+Think of two beakers with 50 mL each, 1 mol/L of $\ce{Zn^2+}$ on the left and 1 mol/L of $\ce{Cu^2+}$ on the right. A small lamp joins the metals, and nobody touches them for a week. At the end the lamp still shines, and the blue is pale. More than half of the copper ions are metal now, 62 percent of them. So the meter must show something like half of 1.10 V.
 
 It shows 1.08 V.
 
@@ -109,7 +109,7 @@ $$ \qty{-0.762}{V} + \frac{\qty{0.05916}{V}}{2} \times (-4) = \qty{-0.880}{V}. $
 The difference is \qty{0.70}{V}.
 :::
 
-Is a guess good enough here? If it is wrong by a factor of ten, the answer moves by 30 mV. So $\ce{H+}$ can explain a layer of 0.6 V, with a little lost on the way. Oxygen could give 1.93 V, as @fig:ele-coin-rungs shows, and the coins never come near it. That does not say that oxygen takes no electrons at all. It is slow at a copper surface, and a slow half cannot set the voltage by itself. In the home lab you can test part of this with your own card.
+Is a guess good enough here? If it is wrong by a factor of ten, the answer moves by 30 mV. So $\ce{H+}$ can explain a layer of 0.6 V, with a little lost on the way. Oxygen could give 1.93 V, as @fig:ele-coin-rungs shows, and the coins never come near it. That does not say that oxygen takes no electrons at all. It is slow at a copper surface, and a slow half cannot set the voltage by itself.
 
 ::: figure fig:ele-coin-rungs {fig=p2-11-coin-rungs width=0.8}
 Three rungs of the ladder, for 1 mol/L and for the wet card with pH 3 and a guess of $10^{-4}$ mol/L of zinc ions. Minus is at the top.

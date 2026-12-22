@@ -12,7 +12,7 @@ $$
 
 The gas needs room. It had none before, for it was part of a solid. Now it pushes the air of the kitchen away, and the air pushes back. To move something against a push is [work]{.idx}, and work costs energy. This is a second way for energy to leave the system, and it has nothing to do with a difference of temperature.
 
-Does the heat depend on it? Let the reaction run twice, with the same amounts, and each time let heat come in until the liquid is back at 25 °C. The first time the vessel is closed with a lid that cannot move. The second time it is open to the air. @fig:hea-piston-work draws the air as a piston that rests on the gas.
+Does the heat depend on it? Think of the reaction twice, and only on paper, because gas in a closed vessel can burst it. The amounts are the same, and each time heat comes in until the liquid is back at 25 °C. The first time the vessel is closed with a lid that cannot move. The second time it is open to the air. @fig:hea-piston-work draws the air as a piston that rests on the gas.
 
 ::: figure fig:hea-piston-work {fig=p2-03-piston-work width=1}
 The same reaction with 0.200 mol of soda, at 25 °C at the start and at the end. (a) The lid is fixed, so no work is done, and 5.77 kJ of heat come in. (b) The gas lifts the piston and pays 0.50 kJ for it, so 6.27 kJ of heat come in. Calculated from [@wagman1968], as if all the gas came out of the liquid. A drawing: in a tight vessel the pressure would rise and could break it, so never close one.

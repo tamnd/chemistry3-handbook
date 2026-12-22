@@ -106,7 +106,7 @@ $K_\mathrm{M}$ does not say how fast an enzyme is. It says how much substrate it
 
 ## Too warm {#sec:cat-too-warm}
 
-Boil yeast for a minute, let it cool, and add it to peroxide. Nothing foams. The iodide ion has no such trouble. What did the heat do?
+Yeast that was boiled for a minute and has cooled again does nothing in peroxide. No foam comes. The iodide ion has no such trouble. What did the heat do?
 
 The chain of a protein is held in its fold by many weak attractions, most of them weaker than any bond along the chain. Warmth shakes them, and when enough of them give way at once, the fold opens. The atoms are all still there, but the pocket is gone. You see the same in a pan when the white of an egg sets.
 

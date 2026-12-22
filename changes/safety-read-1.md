@@ -1,0 +1,2 @@
+- Safety: Volume P1, Chapters 5 and 9. The hydrogen tube is told as an experiment of a laboratory, the old experiment with the smoke of salt no longer names what made the smoke, and the warnings about the sun, lasers and discs stand before you look.
+- Safety: Volume P2, Chapters 1, 2, 3, 6, 7, 8, 11, 12 and 13. Openings and examples that told you to mix, close, build or taste something are now told as what somebody does in a laboratory, or as an experiment on paper. Where the book has a home lab for it, the text sends you there first.

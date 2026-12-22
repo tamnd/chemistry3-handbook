@@ -96,7 +96,7 @@ A laser pointer sends out 1.0 mW, which is $\qty{1.0e-3}{J}$ in each second, at 
 $$ E = \frac{\const[4]{h} \times \const[4]{c}}{\qty{650}{nm}} = \qty{3.06e-19}{J}. $$
 The number of photons in one second is
 $$ N = \frac{\qty{1.0e-3}{J}}{\qty{3.06e-19}{J}} = 3.3\times10^{15}. $$
-That is three thousand million million. Your eye sees no gaps between them, as your hand feels no single molecules in the wind.
+That is three thousand million million. On the wall, where the beam makes its spot, your eye sees no gaps between them, as your hand feels no single molecules in the wind. Look only at the spot, and never into the beam.
 :::
 
 One question stays open. A grating works because light is a wave, spread over many slits. The metal answers as if light were grains. Which is it? In 1917 this still troubled Millikan. His own line fitted Einstein's equation, and yet he called the idea behind it "wholly untenable" [@millikan1917, p. 229], because grains could not explain how light and light make dark. Today both facts stand side by side. Light spreads as a wave tells it to, and it is taken up in whole packets. Nothing that you can hold in your hand does this, so no picture from daily life fits it completely. Chapter 6 finds the same double nature in the electron.

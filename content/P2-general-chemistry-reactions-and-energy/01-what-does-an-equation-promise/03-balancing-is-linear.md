@@ -96,7 +96,7 @@ Carbon that burns to both gases. You may choose the number of $\ce{CO}$ and the 
 
 The balanced equations fill a plane, and no point is better than another. This is no failure of the method. Two reactions run in the stove at the same time, and the air supply decides how much of each. A single equation for "charcoal burns to $\ce{CO}$ and $\ce{CO2}$" does not exist. Write two.
 
-Sometimes the second free number hides. Drop hydrogen peroxide into a violet solution of permanganate with some acid. The colour goes, and oxygen bubbles up. There are four rows (Mn, O, H and charge) for six substances, and each row says something new, so two numbers are free. Here are two equations. Count them:
+Sometimes the second free number hides. In a laboratory, hydrogen peroxide drops into a violet solution of permanganate with some acid. The colour goes, and oxygen bubbles up. There are four rows (Mn, O, H and charge) for six substances, and each row says something new, so two numbers are free. Here are two equations. Count them:
 $$ \ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 5O2 + 8H2O} $$
 $$ \ce{2MnO4- + H2O2 + 6H+ -> 2Mn^2+ + 3O2 + 4H2O} $$
 

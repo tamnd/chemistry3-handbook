@@ -8,7 +8,7 @@ Two kinds of light, spread out by colour over one scale. Above, white light from
 
 Hold a prism in the light of a lamp with a hot wire. Behind it you see red, orange, yellow, green, blue and violet, and each colour runs into the next.
 
-Now take the lamp away. Put in its place a glass tube with a little hydrogen in it, and send an electric current through the gas. The tube glows pink. Its light goes through the same prism, and @fig:lin-opening shows what is left: one red line, one blue green line and two violet ones. Between them it is dark.
+Now a laboratory takes the lamp away. In its place comes a closed glass tube with a little hydrogen in it, and a high voltage sends a current through the gas. The tube glows pink. Its light goes through the same prism, and @fig:lin-opening shows what is left: one red line, one blue green line and two violet ones. Between them it is dark.
 
 Where did the other colours go?
 

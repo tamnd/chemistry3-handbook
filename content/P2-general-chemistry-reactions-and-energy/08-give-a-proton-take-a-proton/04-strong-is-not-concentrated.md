@@ -2,9 +2,9 @@
 title: Strong is not concentrated
 ---
 
-Put two bottles side by side, a litre in each. One has vinegar, with \qty{0.83}{mol/L} of ethanoic acid. The other has hydrochloric acid, diluted with water until its pH is that of the vinegar, 2.42. A strip of pH paper cannot tell the two apart, and neither can cabbage juice.
+Think of two open bottles side by side, a litre in each. This is an experiment on paper. One has vinegar, with \qty{0.83}{mol/L} of ethanoic acid. The other has hydrochloric acid, diluted with water until its pH is that of the vinegar, 2.42. A strip of pH paper cannot tell the two apart, and neither can cabbage juice.
 
-Baking soda can. It takes protons, one for each unit of $\ce{NaHCO3}$. Drop it in, a little at a time, until nothing fizzes any more. The hydrochloric acid is finished after \qty{0.32}{g}, less than a tenth of a teaspoon. The vinegar goes on and on, and it takes \qty{70}{g}. Two bottles with the same pH, and one of them has 220 times as much acid. Where was it hiding?
+Baking soda can. It takes protons, one for each unit of $\ce{NaHCO3}$. In our thoughts it falls in, a little at a time, until nothing fizzes any more. The hydrochloric acid is finished after \qty{0.32}{g}, less than a tenth of a teaspoon. The vinegar goes on and on, and it takes \qty{70}{g}. Two bottles with the same pH, and one of them has 220 times as much acid. Where was it hiding?
 
 ## Most of it had not started {#sec:pro-same-ph}
 

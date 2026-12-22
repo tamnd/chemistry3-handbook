@@ -12,13 +12,13 @@ This speaks for the third answer of the vote: the bubbles hold a gas, the gas ha
 
 ## Weigh the gas too {#sec:eqp-weigh-the-gas}
 
-Do not let the gas go. Take a strong steel vessel with a lid that is screwed tight, put everything in it, and let the powders fall into the water after you close it. @fig:eqp-with-and-without-the-gas compares it with the glass. The number of the closed vessel does not move. The same reaction ran in it, with the same foam. The only difference is that the gas could not go into the room.
+Never close your own glass, because a jar or a bag can burst. A laboratory can keep the gas in. It has a strong steel vessel that is made for pressure, with a lid that is screwed tight, and the powders fall into the water only when it is closed. @fig:eqp-with-and-without-the-gas compares it with the glass. The number of the closed vessel does not move. The same reaction ran in it, with the same foam. The only difference is that the gas could not go into the room.
 
 ::: figure fig:eqp-with-and-without-the-gas {fig=p2-01-with-and-without-the-gas width=1}
 The same reaction, open and closed. The open glass gets lighter. The closed vessel does not, because all the gas is still in it. A drawing. We took 5000 g more for the steel.
 :::
 
-Do not try this at home, not with a bottle, not with a jar and not with a bag. The gas of 10 g of soda would fill 3 litres. In a jar of half a litre it pushes about six times as hard as the air around you, and glass breaks into flying pieces. A closed bag swells until it bursts, and then acid foam flies into your face. In this book your glass is always open.
+This is why nobody does it at home, not with a bottle, not with a jar and not with a bag. The gas of 10 g of soda would fill 3 litres. In a jar of half a litre it pushes about six times as hard as the air around you, and glass breaks into flying pieces. A closed bag swells until it bursts, and then acid foam flies into your face. In this book your glass is always open.
 
 So who has done it? Many people, for a long time, and with great care. In Berlin, Hans Landolt weighed sealed glass vessels before and after a reaction, for 17 years. Then J. J. Manley in Oxford repeated one of the experiments with still more care [@manley1913].
 

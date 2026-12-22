@@ -30,7 +30,7 @@ At other angles the many waves are out of step and cancel. A longer wavelength n
 
 The rule works when $\lambda$ is smaller than $d$ and not a great deal smaller. With $d$ less than $\lambda$ no angle fits, because a sine is never above 1. With $d$ a thousand times $\lambda$ all the colours lie almost on the straight way. There are weaker bands farther out too, where the extra way is two wavelengths or three. We use the first.
 
-You may own such a row of lines. A [CD]{.idx} has one long track that winds from the inside to the outside, and the turns of it are 1600 nm apart, with a margin of 100 nm [@ecma1996]. (1 nm is a millionth of a millimetre.) It sends the light back and not through, and the triangle is the same. The coloured bands on its silver side are @eq:lin-grating at work.
+You may own such a row of lines. If you hold it into the light, use a lamp and never the sun or a laser, because it is a mirror, and such light can harm your eyes for life. A [CD]{.idx} has one long track that winds from the inside to the outside, and the turns of it are 1600 nm apart, with a margin of 100 nm [@ecma1996]. (1 nm is a millionth of a millimetre.) It sends the light back and not through, and the triangle is the same. The coloured bands on its silver side are @eq:lin-grating at work.
 
 ::: example ex:lin-disc (Two lines on a card)
 A lamp stands behind a card with a slit. Its light falls straight on a disc that is 500 mm from the card. Where on the card do the red line and the blue green line of hydrogen appear? See @fig:lin-disc-on-the-wall.
@@ -46,7 +46,7 @@ Turn it around. You measure 225 mm and 500 mm with a school ruler, and you know 
 A card, a slit, a disc and a ruler, seen from above. The same bands appear on the other side of the slit; they are not drawn. The angles are computed for tracks 1600 nm apart.
 :::
 
-If you hold a disc into the light yourself, use a lamp and never the sun or a laser, because a disc is a mirror, and such light can harm your eyes for life. Leave the disc whole: a broken one has edges like a knife.
+If you try it with a disc of your own, take a lamp, and never the sun or a laser. Leave the disc whole: a broken one has edges like a knife.
 
 ## From radio to gamma {#sec:lin-from-radio-to-gamma}
 
@@ -66,7 +66,7 @@ A chemist uses nearly all of it, and each part answers another question. Radio w
 
 ## Three lamps {#sec:lin-three-lamps}
 
-Now look at lamps through a grating, as in @fig:lin-three-lamps.
+Now look at lamps through a grating, as in @fig:lin-three-lamps, but never at the sun or into a laser.
 
 ::: figure fig:lin-three-lamps {fig=p1-05-three-lamps width=1}
 The light of three lamps, sorted by wavelength. The candle and the white LED are drawings that show the shape, not measurements. The lines of hydrogen are measured [@sansonetti2005].

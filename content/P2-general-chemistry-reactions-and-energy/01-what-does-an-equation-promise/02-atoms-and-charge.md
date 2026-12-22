@@ -52,7 +52,7 @@ The equation is for the reaction, and not for the box. So first take away what s
 
 ## The charge must fit too {#sec:eqp-charge}
 
-Now a reaction that you may have seen in school. Hang a clean copper wire into a clear solution of silver nitrate. Within minutes the wire grows a grey fur of silver, and in the next hour the liquid turns blue. Silver ions become silver metal, and copper metal becomes copper ions. Write that down:
+Now a reaction that you may have seen in school. The teacher hangs a clean copper wire into a clear solution of silver nitrate. Within minutes the wire grows a grey fur of silver, and in the next hour the liquid turns blue. Silver ions become silver metal, and copper metal becomes copper ions. Write that down:
 <!-- chb:allow Q003 the text shows an equation whose charge is not balanced -->
 $$ \ce{Cu + Ag+ -> Cu^2+ + Ag} $$
 

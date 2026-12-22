@@ -2,11 +2,11 @@
 title: Make them take the wire
 ---
 
-Put the zinc in one glass and the blue solution in another, half a metre apart. Now the zinc has no copper ion beside it, and nothing happens. The electrons of the zinc would go down in energy if they could reach the copper ions. There is no road.
+In a school laboratory the zinc is in one glass and the blue solution in another, half a metre apart. Now the zinc has no copper ion beside it, and nothing happens. The electrons of the zinc would go down in energy if they could reach the copper ions. There is no road.
 
-So build one. Hang the zinc strip in zinc sulfate, and hang a copper strip in the copper sulfate. Join the two strips with a wire and put a small lamp in the wire. Metal carries electrons, so the road is open from end to end. The lamp stays dark. Something is still missing, and it is not in the wire.
+So the teacher builds one. The zinc strip hangs in zinc sulfate, and a copper strip hangs in the copper sulfate. A wire joins the two strips, with a small lamp in it. Metal carries electrons, so the road is open from end to end. The lamp stays dark. Something is still missing, and it is not in the wire.
 
-Take a bent glass tube, fill it with a solution of potassium sulfate, plug the ends with cotton and set one leg in each beaker, as in @fig:ele-cell-section. A strip of paper soaked in the same solution does the job as well. The lamp lights up. This tube is the [salt bridge]{.idx}.
+Now comes a bent glass tube, filled with a solution of potassium sulfate and plugged with cotton at its ends. One leg stands in each beaker, as in @fig:ele-cell-section. A strip of paper soaked in the same solution does the job as well. The lamp lights up. This tube is the [salt bridge]{.idx}.
 
 ::: figure fig:ele-cell-section {fig=p2-11-cell-section width=1 interactive=cell-in-pieces}
 A running cell with everything that moves in it. Electrons go from zinc to copper in the wire. Ions move in the liquid. The arrow *I* is the current as electricians draw it, and it points against the electrons. On the site you change the metals and take the bridge away.

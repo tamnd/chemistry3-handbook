@@ -2,7 +2,7 @@
 title: What the clock measures
 ---
 
-Why does nothing happen for two minutes, and then everything at once? You voted. Here is a hint, and you can see it in the kitchen. Iodine in water is brown. Stir it into water with vitamin C, and the brown is gone in a moment. The first cup of the clock was made in this way, so it was clear before you began.
+Why does nothing happen for two minutes, and then everything at once? You voted. Here is a hint, and you will see it in the first cup of @lab:fas-clock, with gloves and safety glasses on. Iodine in water is brown. When it meets water with vitamin C, the brown is gone in a moment. The first cup of the clock was made in this way, so it was clear before you began.
 
 So vitamin C takes iodine away, and it does so fast. That speaks for the third answer. A reaction runs from the first second and makes iodine, and the vitamin C undoes its work. The glass stays clear while there is vitamin C to do it. Then the iodine stays, and iodine with starch is blue.
 
