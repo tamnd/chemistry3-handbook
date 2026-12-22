@@ -77,7 +77,7 @@ are water. By mass they are 1.5 percent, by number 9 percent, because a molecule
 :::
 
 ::: figure fig:mel-water-light {fig=f2-10-water-is-light width=0.8}
-The same wet sample, counted in two ways. The law asks for the lower one.
+The same wet sample, counted in two ways. The law asks for the second bar, the count of molecules.
 :::
 
 Water is itself a solid that melts, and so it obeys the law like any other. Salt on a road is the best known case. @fig:mel-road shows a road at −3 °C.
