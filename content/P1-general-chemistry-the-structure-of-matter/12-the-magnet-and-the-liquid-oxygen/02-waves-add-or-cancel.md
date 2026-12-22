@@ -148,10 +148,6 @@ $$ \frac{2\beta}{1+S} - \frac{2\beta}{1-S} = \frac{-4\beta S}{1-S^2}, $$
 which is above zero, because $\beta$ is negative. Two helium atoms that come near push each other away.
 :::
 
-::: lean der:mag-no-helium-molecule
-**A computer checked this.** Lean checked both sums. It also checked that the second one is above zero for each negative $\beta$ and each overlap between 0 and 1. It took the two levels with the overlap as they stand here, because the text does not derive them.
-:::
-
 This is the reason behind the name "noble gas", for helium at least. The tiny 0.00000015 eV that is left in the table has another source, a weak pull between all atoms, which has a chapter of its own later in this volume. In a balloon at room temperature the average knock carries more than a hundred thousand times as much. A pair of helium atoms would not outlive the first one.
 
 ## The upper orbital is real
