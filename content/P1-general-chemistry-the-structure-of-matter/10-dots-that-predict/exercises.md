@@ -69,7 +69,7 @@ Imagine a solid in which each nitrogen atom has three single bonds to three neig
 :::
 
 ::: exercise exr:lew-electrons-in-you {level=2 kind=estimation}
-Estimate how many electrons are in a person of 60 kg. Treat the person as water. How many of them are in shared pairs? What is the mass of all the electrons, if one has $9.11 \times 10^{-31}$ kg?
+Estimate how many electrons are in a person of 60 kg. Treat the person as water. How many of them are in shared pairs? What is the mass of all the electrons, if one has $\const[3]{m_e}$?
 :::
 
 ## Further out
