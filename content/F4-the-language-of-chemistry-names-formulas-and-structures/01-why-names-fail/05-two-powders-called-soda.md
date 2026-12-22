@@ -10,7 +10,7 @@ In @sec:nam-scale a sum on paper told two white powders apart. Can a pocket scal
 
 Say your guess before you start. The cup with ______ gets lighter by more, because ______.
 
-::: lab lab:nam-two-powders (Can a scale read a name?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="vinegar 200 mL 5 %, water, baking-soda 2 g, washing-soda 2 g 2 %, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:nam-two-powders (Can a scale read a name?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="vinegar 200 mL 5 %, water, pocket-scale 1 piece, baking-soda 2 g, washing-soda 2 g 2 %, gloves 4 pieces, safety-glasses 2 pieces"}
 
 You need two powders, two wide and light plastic cups of half a litre, paper, a card, two dry plastic spoons and a pocket scale that shows 0.01 g. The vinegar is food vinegar with 5 % of acid or less, not cleaning vinegar and not vinegar essence, because strong ones burn. Write "baking soda" on one spoon and "washing soda" on the other, so that no washing soda gets into a packet of food. A cup of glass is too heavy for most pocket scales. The lab takes about forty minutes.
 
