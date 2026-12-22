@@ -20,7 +20,7 @@ The buffer of the blood with its two doors. The lungs let the acid partner out. 
 
 The first door is the lungs. They work within minutes. The fire of your food makes about \qty{15000}{mmol} of $\ce{CO2}$ in a day [@tucker2025], and all of it goes out through this door. The few millimoles that come from a buffered acid are nothing to it.
 
-The second door is the kidneys. For each proton that was caught, one $\ce{HCO3-}$ is gone, and no breath brings it back. The kidneys make new ones and send the acid out in another form. They need days for a large change. So the lungs hold the $\ce{CO2}$ steady, the kidneys hold the $\ce{HCO3-}$ steady, and the ratio of the two is the pH.
+The second door is the kidneys. For each proton that was caught, one $\ce{HCO3-}$ is gone, and no breath brings it back. The kidneys make new ones and send the acid out in another form. They need days for a large change. So the lungs hold the $\ce{CO2}$ steady, the kidneys hold the $\ce{HCO3-}$ steady, and the ratio of the two sets the pH.
 
 ::: pitfall pit:buf-breath
 "We breathe out the acid." Not the proton. It stays in the body, in a molecule of water. What leaves is $\ce{CO2}$, and with it leaves the chance that the reaction goes back.
@@ -46,7 +46,7 @@ Healthy blood stays between 7.35 and 7.45 [@tucker2025]. So 7.87 is far outside,
 @fig:buf-blood-map puts all this on one map. The lungs move you from one curve to another. The kidneys move you along a curve.
 
 ::: figure fig:buf-blood-map {fig=p2-09-blood-map width=1}
-A map of the blood. On each curve the pressure of $\ce{CO2}$ is the same. The coloured dot is a person at rest. Black dots: six rowers in a race of 2,000 m, measured at rest, after 2, 4 and 6 minutes, and twice in the rest after it [@nielsen2022]. The arrows are the sum for Everest: first the lungs, then the kidneys.
+A map of the blood. On each curve the pressure of $\ce{CO2}$ is the same. The coloured dot is a person at rest. Black dots: six rowers in a race of 2,000 m, measured at rest, after 2, 4 and 6 minutes, and twice in the rest after it [@nielsen2022]. Salt water ran into a vein during the race, as the trial compared it with another liquid. The arrows are the sum for Everest: first the lungs, then the kidneys.
 :::
 
 Now find the rowers of the first page. In six minutes the lactate in their blood rose by \qty{17.4}{mmol/L}, and the hydrogencarbonate fell by \qty{14.0}{mmol/L}. The other protons went to other buffers, such as the proteins of the blood. The kidneys are far too slow for a race. But look at the black dots again. They do not climb to higher pressures of $\ce{CO2}$, although 14 mmol of it were made in each litre. They even go a little down. The rowers breathed it all out.
