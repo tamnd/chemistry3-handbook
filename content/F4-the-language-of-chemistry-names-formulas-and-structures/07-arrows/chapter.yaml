@@ -1,7 +1,7 @@
 title: Arrows
 budget: 40
 concepts: [fishhook-arrow]
-figures: [f4-07-opening-eight-arrows, f4-07-one-way, f4-07-both-ways, f4-07-three-views-acetic, f4-07-long-and-short, f4-07-over-the-arrow, f4-07-two-arrows-are-wrong, f4-07-arrow-gallery, f4-07-nothing-happens, f4-07-time-line-of-two-signs, f4-07-one-can, f4-07-allowed-and-not, f4-07-pair-tour, f4-07-tail-and-head, f4-07-atoms-or-electrons, f4-07-four-moves, f4-07-proton-step, f4-07-proton-step-frames, f4-07-count-table, f4-07-ammonia-and-water, f4-07-bond-breaks-to-one-side, f4-07-arrow-from-proton, f4-07-five-bond-mistake, f4-07-lost-electrons, f4-07-push-the-pair, f4-07-kermack-robinson, f4-07-hook-and-full, f4-07-chlorine-in-light, f4-07-backward-question, f4-07-family-tree-backward]
-sources: [cod2008187, cod4500141, cox1989, galloway2017, iupac2026, kermack1922, kramida2024, lapworth1922, linstrom2026, nernst1904]
+figures: [f4-07-opening-eight-arrows, f4-07-one-way, f4-07-both-ways, f4-07-three-views-acetic, f4-07-long-and-short, f4-07-over-the-arrow, f4-07-two-arrows-are-wrong, f4-07-arrow-gallery, f4-07-nothing-happens, f4-07-time-line-of-two-signs, f4-07-one-can, f4-07-allowed-and-not, f4-07-pair-tour, f4-07-tail-and-head, f4-07-atoms-or-electrons, f4-07-four-moves, f4-07-proton-step, f4-07-proton-step-frames, f4-07-count-table, f4-07-ammonia-and-water, f4-07-bond-breaks-to-one-side, f4-07-arrow-from-proton, f4-07-five-bond-mistake, f4-07-lost-electrons, f4-07-push-the-pair, f4-07-kermack-robinson, f4-07-hook-and-full, f4-07-chlorine-in-light, f4-07-backward-question, f4-07-family-tree-backward, f4-07-two-dipole-arrows, f4-07-water-dipole, f4-07-which-habit, f4-07-arrow-to-the-metal, f4-07-length-arrow, f4-07-arrow-chooser, f4-07-coin-sheet, f4-07-lengths-in-four-crystals]
+sources: [cod2008187, cod4500141, cod7229205, cod7229207, cox1989, galloway2017, iupac2026, kermack1922, kramida2024, lapworth1922, linstrom2026, nelson1967, nernst1904, xue2020]
 sims: []
-data: []
+data: [acetate-bonds]

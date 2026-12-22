@@ -1,0 +1,78 @@
+# F4, chapter 7. Eight lines without their arrow. The reader takes one of six signs for each. The model holds the table of the
+# good signs: the plain arrow serves three of the lines, for a reaction, for the ends of a dipole and for a pair that a metal
+# got from ammonia. The still picture is figs/F4/f4-07-arrow-chooser.py, with the same lines in the same order.
+inputs:
+  - key: claim
+    label: {en: "The line"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: arrow
+    label: {en: "The sign: 1 plain, 2 two halves, 3 two heads, 4 curved, 5 with half a head, 6 open and double"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: fits
+    label: {en: "Lines of the eight for which this sign is good"}
+    digits: 0
+say:
+  r1:
+    en: "Good. Methane burns until one of the two is used up, and the plain arrow says so."
+  w1:
+    en: "Methane burns with oxygen until one of the two is used up. No way back is open. Which sign says this?"
+  r2:
+    en: "Good. The acid splits and is made again all the time, and the two halves say so."
+  w2:
+    en: "In vinegar the acid splits and is made again, both at the same time. Which sign says this?"
+  r3:
+    en: "Good. These are two drawings of one ion, and nothing happens between them."
+  w3:
+    en: "The same ion is drawn twice, and no atom has another place. Which sign says that nothing happens?"
+  r4:
+    en: "Good. The curved arrow with a full head moves the pair of ammonia to the proton."
+  w4:
+    en: "A lone pair of ammonia makes a bond to a proton. Which sign moves two electrons?"
+  r5:
+    en: "Good. Half a head moves one electron. The other one goes to the left with a hook of its own."
+  w5:
+    en: "Light parts a chlorine molecule, and one electron of the pair goes to the right atom. Which sign moves one electron?"
+  r6:
+    en: "Good. This is a question: from what could I make the ester?"
+  w6:
+    en: "Somebody wants to make the ester and asks from what. Nothing has happened yet. Which sign asks this?"
+  r7:
+    en: "Good. The plain arrow goes from the minus end to the plus end. Here it is the arrow of a dipole."
+  w7:
+    en: "The left end of this molecule is a little negative, and the right end a little positive. Which sign goes from one end to the other?"
+  r8:
+    en: "Good. The plain arrow says here that both electrons of the bond came from ammonia."
+  w8:
+    en: "Both electrons of this bond came from ammonia, and now platinum has a share in them. Which sign goes from the giver to the metal?"
+checks:
+  - in: {claim: 1, arrow: 2}
+    out: {fits: 1, say: w1}
+  - in: {claim: 1, arrow: 1}
+    out: {fits: 3, say: r1}
+  - in: {claim: 2, arrow: 2}
+    out: {fits: 1, say: r2}
+  - in: {claim: 3, arrow: 2}
+    out: {fits: 1, say: w3}
+  - in: {claim: 3, arrow: 3}
+    out: {fits: 1, say: r3}
+  - in: {claim: 4, arrow: 4}
+    out: {fits: 1, say: r4}
+  - in: {claim: 5, arrow: 4}
+    out: {fits: 1, say: w5}
+  - in: {claim: 5, arrow: 5}
+    out: {fits: 1, say: r5}
+  - in: {claim: 6, arrow: 6}
+    out: {fits: 1, say: r6}
+  - in: {claim: 7, arrow: 1}
+    out: {fits: 3, say: r7}
+  - in: {claim: 8, arrow: 1}
+    out: {fits: 3, say: r8}
+  - in: {claim: 8, arrow: 4}
+    out: {fits: 1, say: w8}
