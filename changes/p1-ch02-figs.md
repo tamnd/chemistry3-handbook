@@ -1,0 +1,1 @@
+- Added: P1, chapter 2: five figures. They show where a count by weighing goes wrong, two formulas that fit one analysis, the room of a molecule in a gas, the walk of five errors, and eight whole atoms in the cube of silicon.

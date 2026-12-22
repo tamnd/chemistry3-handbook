@@ -26,7 +26,11 @@ The mass $m$ of the first $N$ coins of the bag, measured [@shkedy2006]. The line
 
 The official mass of the coin is 7.5 g. Why weigh 20 coins, when the bank has printed the number? Try it: $1879.9/7.5 = 250.7$, and the nearest whole number is 251. The official number gives a wrong count.
 
-The reason is small, and it grows. The 2000 coins have a mean mass of 7.521 g, about 0.3 percent more than the official one. For ten coins this makes 0.2 g, and nobody notices. For 250 coins it makes 5 g. That is more than half a coin, so the count jumps to the next number. If you add the coins of the bag one by one, the count from 7.5 g first goes wrong at 182 coins.
+The reason is small, and it grows. The 2000 coins have a mean mass of 7.521 g, about 0.3 percent more than the official one. For ten coins this makes 0.2 g, and nobody notices. For 250 coins it makes 5 g. That is more than half a coin, so the count jumps to the next number. If you add the coins of the bag one by one, the count from 7.5 g first goes wrong at 182 coins. In @fig:mol-count-goes-wrong the error leaves the band of half a coin there. The mean of your own 20 coins stays inside it for the whole bag.
+
+::: figure fig:mol-count-goes-wrong {fig=p1-02-count-goes-wrong width=0.8}
+The computed number of coins less the true number, for the first $N$ coins of the bag. In the pale band, half a coin up and down, the nearest whole number is the right one. Calculated from the measured masses [@shkedy2006].
+:::
 
 There is a second thing. The coins are not equal. The mass differs from coin to coin by a few hundredths of a gram, as @fig:mol-coin-spread shows.
 

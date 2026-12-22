@@ -108,7 +108,11 @@ The **empirical formula** of a substance has the ratio of its atoms in the small
 
 Do not let this pass too easily. Somebody who hopes for a 4 will find one. What do the *other* crystals say, those from the glands? Their 40.7, 4.8 and 54.5 percent give $1 : 1.405 : 1.005$. Times three, the hydrogen is 4.2. Times five, it is 7.0, and the formula is $\ce{C5H7O5}$. That fits better!
 
-So one analysis says $\ce{C3H4O3}$, and the other one says $\ce{C5H7O5}$. The weak spot is the hydrogen. It is so light that a mistake of 0.4 percent of the sample is a twelfth of all the hydrogen there is. And larger mistakes happen in good laboratories. For a study of 2022, five pure substances went to 18 laboratories. Of 436 results, 47 were off by more than 0.4 percent of the sample [@kuveke2022].
+So one analysis says $\ce{C3H4O3}$, and the other one says $\ce{C5H7O5}$. The weak spot is the hydrogen. It is so light that a mistake of 0.4 percent of the sample is a twelfth of all the hydrogen there is. And larger mistakes happen in good laboratories. For a study of 2022, five pure substances went to 18 laboratories. Of 436 results, 47 were off by more than 0.4 percent of the sample [@kuveke2022]. @fig:mol-is-it-a-four has bars of this size on both analyses. Look at three carbon atoms and at five: each time both bars reach the whole number. The two formulas are both possible.
+
+::: figure fig:mol-is-it-a-four {fig=p1-02-is-it-a-four width=1}
+How many hydrogen atoms belong to one, two, three and more carbon atoms? The dots are the two analyses of 1928 [@szentgyorgyi1928]. The bars show what an error of 0.4 percent of the sample does. The dark lines are 4 and 7.
+:::
 
 A better balance would help. A different measurement helps more.
 

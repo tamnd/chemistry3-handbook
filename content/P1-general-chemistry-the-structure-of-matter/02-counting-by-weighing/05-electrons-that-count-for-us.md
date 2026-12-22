@@ -105,7 +105,11 @@ The error budget of the run. Each bar says how far the result moves when one rea
 
 What do they make together? The sum of the five is 6.5 percent. But this would need five bad readings that all push to the same side. Mostly one pushes up while another pushes down. For errors that do not know of each other there is a rule. Add their squares and take the root:
 $$ \sqrt{2.1^2 + 2.0^2 + 1.1^2 + 1.0^2 + 0.3^2} = 3.3\ \text{percent}. $$ {#eq:mol-budget}
-It is the rule for a walk: 3 km to the east and 4 km to the north take you 5 km from home, not 7.
+It is the rule for a walk: 3 km to the east and 4 km to the north take you 5 km from home, not 7. In @fig:mol-walk-of-errors you can take the walk with our five errors. The first two steps take you most of the way. The last one, for the clock, hardly takes you farther from the start.
+
+::: figure fig:mol-walk-of-errors {fig=p1-02-walk-of-errors width=0.8}
+The five errors in percent, as steps of a walk. Above: all in one direction, 6.5 from the start. Below: each step at a right angle to the way so far, 3.3 from the start.
+:::
 
 So our result is $(5.99 \pm 0.20)\times10^{23}$, and the true value lies well inside. The budget also tells you where to work. A perfect clock would change nothing that you can see. A tube that you can read to 0.05 mL would bring 3.3 down to 2.7 percent.
 
