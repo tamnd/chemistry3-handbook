@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="151.25pt" viewBox="0 0 373.06 151.25">
 <!-- figure f1-07-first-and-second from figs/F1/f1-07-first-and-second.py, function first_and_second; fig:req-first-and-second -->
-<metadata id="m3-figure">{"name": "f1-07-first-and-second", "source": "figs/F1/f1-07-first-and-second.py", "function": "first_and_second", "labels": ["fig:req-first-and-second"], "sha256": "aff522a4b31b4611d967bd03c4fc394902bb3f01abd853bdb4a7fb9513cccf92", "kind": "graph", "alt": "Left: two falling curves from 0.10 mol per litre over 200 seconds. They meet at 0.05 after 20 seconds, then order one falls to nearly nothing while order two still has 0.01 after 180 seconds. Right: bars for four halvings. Order one: 20 seconds each. Order two: 20, 40, 80 and 160 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-first-and-second", "source": "figs/F1/f1-07-first-and-second.py", "function": "first_and_second", "labels": ["fig:req-first-and-second"], "sha256": "619fd960abd9217fd83d92643a79f00be04891e97e839c2dc87b387ff2d7f204", "kind": "graph", "alt": "Left: two falling curves from 0.10 mol per litre over 200 seconds. They meet at 0.05 after 20 seconds, then order one falls to nearly nothing while order two still has 0.01 after 180 seconds. Right: bars for four halvings. Order one: 20 seconds each. Order two: 20, 40, 80 and 160 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

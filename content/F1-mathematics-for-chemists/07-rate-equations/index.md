@@ -6,7 +6,7 @@ title: Rate Equations
 A technetium generator, cut open. The molybdenum holds on to the grains of the column. When salt water runs through, the technetium comes along into the empty bottle. Schematic and not to scale, after the description in [@dailymed2026b].
 :::
 
-At eight in the morning a pharmacist in a hospital washes a small column with salt water. The column sits in a heavy pot of lead, as in @fig:req-generator, because it holds molybdenum-99, which is radioactive. The molybdenum stays where it is. What comes out with the water is technetium-99m, which forms from the molybdenum all the time. The hospital needs it for the scans of the day. In the United Kingdom most hospitals wash their column once a day, in the morning [@arsac2010].
+At eight in the morning a pharmacist in a hospital washes a small column with salt water. The column sits in a heavy pot of lead, as in @fig:req-generator, because it holds molybdenum-99, which is radioactive. The molybdenum stays where it is. What comes out with the water is technetium-99m, which forms from the molybdenum all the time. The hospital needs it for the scans of the day. One wash a day, always at the same hour, suits such a column, says a guide for the people who do this work [@eanm2019, page 68].
 
 Today one scan was forgotten. It is two in the afternoon, and the technetium of the morning is used up. The column has had six hours to fill again. How much technetium is in it now, compared with the most that it will ever hold after this wash?
 
