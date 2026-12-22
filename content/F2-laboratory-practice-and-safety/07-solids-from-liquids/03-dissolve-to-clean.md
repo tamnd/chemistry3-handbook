@@ -80,7 +80,7 @@ Two flasks with the same solution. (a) From the boil into ice: fine powder. (b) 
 
 ## The work in six pictures {#sec:cry-six-pictures}
 
-@fig:cry-in-six is what you would see in a laboratory. This is a page to watch, not to do: the liquid boils, and benzoic acid is dangerous to the eyes (Danger, H318). The supervised page at the end of the chapter has the whole of it.
+@fig:cry-in-six is what you would see in a laboratory. This is a page to watch, not to do: the liquid boils, and benzoic acid is dangerous to the eyes (Danger, H318). The supervised page at the end of the chapter follows four groups through it.
 
 ::: figure fig:cry-in-six {fig=f2-07-recrystallize-in-six width=1}
 A recrystallization from water. (a) The raw solid gets a little hot water. (b) More, in small portions, until all of it has dissolved. (c) Filter it hot. (d) Cool on the bench, covered. (e) Ice. (f) Filter it cold.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="108.11pt" viewBox="0 0 302.16 108.11">
 <!-- figure f3-05-two-dice from figs/F3/f3-05-two-dice.py, function two_dice; fig:bud-two-dice -->
-<metadata id="m3-figure">{"name": "f3-05-two-dice", "source": "figs/F3/f3-05-two-dice.py", "function": "two_dice", "labels": ["fig:bud-two-dice"], "sha256": "e24ea74a249f31fba431c962b693c0a7f17b0d654d068fc4a9a111720667d3d3", "kind": "drawing", "alt": "Eleven columns for the sums 2 to 12. In each column lie the pairs of dice that give this sum, from one pair for 2 up to six pairs for 7 and down to one pair for 12. The heap has the shape of a triangle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-two-dice", "source": "figs/F3/f3-05-two-dice.py", "function": "two_dice", "labels": ["fig:bud-two-dice"], "sha256": "d408d81a08f52a291dd8d5ba8620b9c8131c424cd67625b7bce31b144fe1a873", "kind": "drawing", "alt": "Eleven columns for the sums 2 to 12. In each column lie the pairs of dice that give this sum, from one pair for 2 up to six pairs for 7 and down to one pair for 12. The heap has the shape of a triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

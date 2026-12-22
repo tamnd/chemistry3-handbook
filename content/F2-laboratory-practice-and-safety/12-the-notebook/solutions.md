@@ -20,7 +20,7 @@ title: Solutions
 :::
 
 ::: answer chk:nbk-page-to-claim
-1. You can walk from the claim to the page, and there it ends. The 9.6 g is already the result of a sum, and the two displays, salt with dish and the empty dish, are not on the page. If the salt was weighed with something under it, nobody will ever find out.
+1. You can walk from the claim to the page, and there it ends. The 9.6 g is already the result of a sum, and the two displays, salt with dish and the empty dish, are not on the page. Even the 96 % cannot be worked out again, because the mass at the start, 10.0 g, is not there either. If the salt was weighed with something under it, nobody will ever find out.
 2. The scale can have made it up. Eight readings that are off by 0.05 g each can hide 0.4 g, and 0.2 g is less than that. The sentence is then "nothing was lost that this scale can see", and not "0.2 g was lost".
 3. It leaves out the fourth time, and the reader will think that there was none. The result can still be right. But whether three out of three agree or three out of four is a different claim, and the reader has a right to know which one it is.
 4. The column *why*. Salt water stays between the grains, and half as much sand holds about half as much water. So two rinses with half the water do the same work. The step says "15 mL", and the reason tells you what the 15 mL are for.

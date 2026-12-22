@@ -304,7 +304,7 @@ Ask for each one: which atoms are on the list, and where does the list end?
 ::: solution exr:smi-limits
 - *Vinegar* is water with some acetic acid. You can put both into one line with a dot, but the line has no place for *how much*. The label needs the names and the share of each.
 - *Polyethene* has chains with thousands of carbons, and hardly two of them have the same length. A list is about one chain. Write the unit that repeats and the mean length.
-- *Table salt* has no molecule. The line `[Na+].[Cl-]` gives the kinds of ions and their ratio. It does not say that each ion has six neighbours. For the crystal you need a description of its pattern, as in volume F3.
+- *Table salt* has no molecule. The line `[Na+].[Cl-]` gives the kinds of ions and their ratio. It does not say that each ion has six neighbours. For the crystal you need a description of its pattern, as in Volume F3.
 - *Steel* is iron with a little carbon and other elements. Its properties hang on how the grains lie, and no list of bonds has grains. A label gives the shares and the treatment.
 - *Glucose in water* is a mixture of ring forms and a small part of the open chain, and each molecule goes from one to the other. You would need several lists. A label says glucose, and a chemist adds that all forms are there together.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.31pt" height="102.42pt" viewBox="0 0 302.31 102.42">
 <!-- figure f3-05-budget-syringe from figs/F3/f3-05-budget-syringe.py, function budget_syringe; fig:bud-budget-syringe -->
-<metadata id="m3-figure">{"name": "f3-05-budget-syringe", "source": "figs/F3/f3-05-budget-syringe.py", "function": "budget_syringe", "labels": ["fig:bud-budget-syringe"], "sha256": "f00a73cafff923370ca7888f1a2af359d32d838074e683baa0584013f96b7766", "kind": "graph", "alt": "Horizontal bars. Marks of the syringe 2.31 percent, factor of the scale 1.15, hand 0.43, steps of the display 0.08, temperature 0.04. Under a line stands the total, 2.62 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-budget-syringe", "source": "figs/F3/f3-05-budget-syringe.py", "function": "budget_syringe", "labels": ["fig:bud-budget-syringe"], "sha256": "97e99f3e40a328f01aa6943fbb67596969f82ab5ad53f2845dc5844529e2a16d", "kind": "graph", "alt": "Horizontal bars. Marks of the syringe 2.31 percent, factor of the scale 1.15, hand 0.43, steps of the display 0.08, temperature 0.04. Under a line stands the total, 2.62 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
