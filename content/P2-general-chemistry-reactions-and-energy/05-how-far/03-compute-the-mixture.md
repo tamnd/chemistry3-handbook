@@ -90,6 +90,14 @@ You dropped something, so look if you were allowed to. The dropped $x$ is 0.0013
 
 Now try the same with the brown gas. If $\alpha$ is small, $1 - \alpha^2$ is nearly 1, and @eq:far-alpha becomes $\alpha = \sqrt{K/4p}$. At 1 bar this gives 0.192 in place of 0.189. Fine. At 0.1 bar it gives 0.61 in place of 0.52. Not fine, and the result itself says so: 0.61 is not small. So the check costs nothing. Use the shortcut, look at the result, and if the part that you dropped is more than some percent, go back to the full equation.
 
+::: simulation sim:far-mixture (Any mixture you like) {sim=mixture}
+The program does the halving for you. Give it a reaction, its $K$ and the amounts at the start, and it finds the end, where $Q_\mathrm{r} = K$. Without any change it takes one mole of $\ce{N2O4}$ at 25 °C and 1 bar. Each run also needs `-out` and the name of a folder, where it writes its curves.
+
+- Let the program press harder with `-p 5`, or less with `-p 0.1`. Which way does the mixture go?
+- Let it start from the other side with `-start 'NO2=2'`. What is different at the end?
+- Let it add a gas that takes no part, with `-start 'N2O4=1,Ar=3'`. Run this once as it is, and once with `-p 0 -v 25`, which keeps the volume. Why do the two answers differ?
+:::
+
 ::: check chk:compute-the-mixture
 1. You start with 1 mol of $\ce{N2}$ and 3 mol of $\ce{H2}$ for $\ce{N2 + 3H2 <=> 2NH3}$. Write the last row of the table, and the total amount.
 2. A reaction $\ce{A <=> B}$ has $K = 3$. You start with 1 mol of A. How much B is there at the end? And if you start with 1 mol of B?
