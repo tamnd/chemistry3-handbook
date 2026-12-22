@@ -63,7 +63,7 @@ At the smallest volume the simple law is wrong by 43 bar, and the new equation b
 The simple law is still the one to use on most days. It needs no table, and for air in a room it is right within a tenth of a percent. @fig:gas-when-to-trust shows for carbon dioxide where that ends.
 
 ::: figure fig:gas-when-to-trust {fig=p1-13-when-to-trust width=1}
-How far the measured room of carbon dioxide is from the room by the law. Blue, with a minus sign: less room, because the pull wins. Orange, with a plus sign: more room, because the size wins. The darker the tile, the larger the miss. From single values of [@webbook2026].
+How far the measured room of carbon dioxide is from the room by the law. Blue, with a minus sign: less room, because the pull wins. Orange, with a plus sign: more room, because the size wins. The darker a tile, the larger the miss. From single values of [@webbook2026].
 :::
 
 Read the tiles from left to right: more pressure brings the molecules closer, and the misses grow. Read them from bottom to top: in a hot gas the molecules are fast, and a pull of the same strength bends a fast molecule less. So the blue fades, and orange takes its place. The rule for daily use has three lines.

@@ -19,7 +19,7 @@ assert round(300 * FALL, 1) == -1.5
 
 
 @figure("p1-13-window-of-1662", size=(FULL, 2.6), panels=2, kind="graph",
-        alt="Two graphs of pressure times volume over its value at the start. In (a), up to 5 bar, the 25 points of 1662 "
+        alt="Two graphs of pressure times volume over a fixed value. In (a), up to 5 bar, the 25 points of 1662 "
             "scatter by less than 1 percent around 1, nitrogen lies on 1, and carbon dioxide falls to 0.995 at 2 bar. "
             "In (b), up to 400 bar, nitrogen stays at 1 up to 100 bar and rises to 1.25, and carbon dioxide falls to 0.58 "
             "at 60 bar.")
@@ -46,4 +46,4 @@ def window(a, b):
     b.label(g(105, 0.62), r"\mathrm{CO_2}", color=PUSH, pos="center")
     b.label(g(265, 1.21), r"\mathrm{N_2}", color=AIR, pos="center")
     for h, c in ((f, a), (g, b)):
-        c.text((0, 6.1), "$pV$ over its value at the start", pos="right", size="footnotesize")
+        c.text((0, 6.1), "$pV$ over a fixed value", pos="right", size="footnotesize")
