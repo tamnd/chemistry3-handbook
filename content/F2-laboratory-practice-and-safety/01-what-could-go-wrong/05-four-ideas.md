@@ -15,7 +15,7 @@ Do not turn the idea round either. "Made in a factory" does not mean safe, and i
 ::: misconception mis:rsk-not-me (It will not happen to me)
 Think of all the people who cook with hot oil in your town. Is your risk of a burn lower than theirs, about the same, or higher?
 
-If you said "lower", you are in good company. In 2012 more than 1200 researchers in universities, industry and offices of the state answered questions about safety. On the whole they believed that their own risk was lower than what the place where they worked took it to be [@schroder2016]. Some of them were surely right, and nobody could say which ones. And the feeling has an effect: the lower people thought the risk was, the less they wore their glasses and coats.
+If you said "lower", you are in good company. In 2012 more than 1200 researchers in universities, industry and offices of the state answered questions about safety. On the whole they believed that their own risk was lower than what the place where they worked took it to be [@schroeder2016]. Some of them were surely right, and nobody could say which ones. And the feeling goes together with a habit: the lower people thought the risk was, the less they wore their glasses and coats.
 
 You cannot switch this feeling off, but you can take it out of the judgement of @sec:rsk-grid-for-guesses. Do not ask "will I burn myself?", ask "would I let my little brother stand here?" The answer is then about the place, and no longer about you.
 :::
@@ -29,7 +29,7 @@ The child pulled. The cloth hung over the edge, though, and the cup was full and
 ::: misconception mis:rsk-list-of-rules (Safety is a list of rules)
 A sign on the door of a laboratory has twelve rules. A student keeps all twelve. Is this student safe?
 
-For everything that the author of the sign has thought of, yes. In the laboratory of @sec:rsk-january-2010 somebody decided to make far more than on any day before, and no written rule was broken. *There was none about it.* A list knows the past. It is worth keeping, because many of its lines were written after somebody had been hurt. But the thing in front of you may be new, and then only the four questions help.
+For everything that the author of the sign has thought of, yes. In the laboratory of @sec:rsk-january-2010 two students decided to make far more of a solid than they had ever made of it, and no written rule was broken. *There was none about it.* A list knows the past. It is worth keeping, because many of its lines were written after somebody had been hurt. But the thing in front of you may be new, and then only the four questions help.
 :::
 
 What do the four have in common? Each of them gives an answer before anybody has looked. How do you find out which of them is yours? Take ten minutes and look at a room that you know too well.

@@ -167,7 +167,7 @@ The cloth under the board and the flat side still work when the person is tired,
 
 (b) Under 50 mg it takes $200/50 = 4$ batches, and under 500 mg it takes one.
 
-(c) With the small limit each accident does less harm. But the work is done four times, so there are four chances for a mistake, and somebody will be tempted to make one larger batch, as it happened here. The large limit saves work, and when it goes wrong it is much worse for a hand. For harm that lasts for life the smaller one is the better choice, and the two leaders chose it.
+(c) With the small limit each accident does less harm. But the work is done four times, so there are four chances for a mistake, and somebody will be tempted to make one larger batch, as it happened here. The large limit saves work, and when it goes wrong it is much worse for a hand. The board took its 500 mg from rules of the Navy, which say that such an amount can hurt a person, but not for life. The two leaders did not want to accept even that [@csb2011, p. 9].
 
 The second layer is what makes the small limit hold: "Whoever needs more than 50 mg asks two people first, and writes the reason in the notebook." A limit without a way to ask is a limit that will be broken quietly. It also helps to ask the tests a question: can they be done with less?
 :::
@@ -229,7 +229,7 @@ For (a), ask first what one check lets pass, and then what the second one gets t
 
 (c) One check: $0.02 + 0.98 \cdot 0.1 = 0.118$. Two: $0.02 + 0.98 \cdot 0.01 = 0.0298$. Three: $0.02 + 0.98 \cdot 0.001 = 0.02098$. Ten: 0.0200. The fourth check moves the number from 0.02098 to 0.02010, by less than one fault in 1000. However large $n$ is, the result never falls below $c$.
 
-(d) A check of another kind. Ten people who read one instruction all miss the mistake in it. One person who weighs the product, or who comes from another group and asks "why this number?", can see it. This is why the report asks for people from outside.
+(d) A check of another kind. Ten people who read one instruction all miss the mistake in it. One person who weighs the product, or who comes from another group and asks "why this number?", can see it. This is why the report speaks for a look by others who know such work, and not only by those who do it [@csb2011, p. 9].
 :::
 
 ::: hint exr:rsk-the-list-grows
