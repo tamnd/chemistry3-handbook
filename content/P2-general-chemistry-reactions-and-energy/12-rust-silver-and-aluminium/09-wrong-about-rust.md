@@ -25,7 +25,7 @@ What does the source pay for, if the least work is nothing? Look at what changes
 ## Does a nail get lighter? {#sec:cor-lighter}
 
 ::: misconception mis:cor-rust-is-lighter (Rust weighs less than the iron did)
-*"Rust eats the nail away, so what is left weighs less."* What is left of the *nail* does weigh less. But nobody took the iron atoms away. They are in the rust, and each one has brought oxygen along. One gram of iron becomes 1.43 g of $\ce{Fe2O3}$ or 1.59 g of $\ce{FeOOH}$ (@ex:cor-rust-mass in @sec:cor-four-jars).
+*"Rust eats the nail away, so what is left weighs less."* What is left of the *nail* does weigh less. But nobody took the iron atoms away. They are in the rust, and each one has brought oxygen along. One gram of iron becomes 1.43 g of $\ce{Fe2O3}$ or 1.59 g of $\ce{FeOOH}$ (@ex:cor-rust-mass, before @sec:cor-two-halves).
 :::
 
 You can see where the idea comes from. Rust is a loose powder, it falls off, and an old gate is thinner than a new one. The word "eat" does the rest. When you hear that something is eaten, ask where its atoms are now.
