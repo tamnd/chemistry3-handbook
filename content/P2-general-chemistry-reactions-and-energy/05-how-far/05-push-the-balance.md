@@ -64,7 +64,7 @@ You can also use the line the other way round. Take $K$ at two temperatures, and
 
 ## The rule of thumb and its limits {#sec:far-rule-limits}
 
-Many books put all of this into one sentence. *If you disturb a mixture at rest, it shifts so that the disturbance gets smaller.* This is the principle of [Le Chatelier]{.idx}. It is short, and it is right for the piston and for the hot bath. But it does not say what "the disturbance" is, and so it can mislead you. Look at @fig:far-lechatelier-fails. In each row somebody adds a gas or a solid.
+Many books put all of this into one sentence. *If you disturb a mixture at rest, it shifts so that the disturbance gets smaller.* This is the principle of [Le Chatelier]{.idx}. It is short, and it is right for the piston and for the hot bath. But it does not say what "the disturbance" is, and so it can mislead you. Look at @fig:far-lechatelier-fails. The first row is the piston. In the four others somebody adds a gas or a solid.
 
 ::: figure fig:far-lechatelier-fails {fig=p2-05-lechatelier-fails width=1}
 What a disturbance does to $Q_\mathrm{r}/K$ in five cases. At 1 the mixture stays at rest. Below 1 it runs to the right, above 1 to the left.
@@ -75,7 +75,7 @@ What a disturbance does to $Q_\mathrm{r}/K$ in five cases. At 1 the mixture stay
 - **More limestone goes into the kiln.** Solids are not in the quotient. The pressure of $\ce{CO2}$ stays.
 - **Nitrogen goes into a mixture that makes ammonia, at constant pressure.** One expects more ammonia. As long as nitrogen is less than half of the gas, that is right. But take 6 mol of nitrogen, 2 mol of hydrogen and 2 mol of ammonia at rest, and add 1 mol of nitrogen. The gas swells, and this thins the hydrogen, which counts three times. $Q_\mathrm{r}$ goes *up* by 4 percent, so ammonia falls apart and makes still more nitrogen.
 
-The last case happens always when more than half of the gas is nitrogen already. The problems show why. The rule of thumb gives the wrong direction there, and $Q_\mathrm{r}$ and $K$ give the right one. So use the rule for a first guess, and the quotient for the answer.
+The last case always happens when more than half of the gas is nitrogen already. The problems show why. The rule of thumb gives the wrong direction there, and $Q_\mathrm{r}$ and $K$ give the right one. So use the rule for a first guess, and the quotient for the answer.
 
 One thing changes neither $Q_\mathrm{r}$ nor $K$, a [catalyst]{.idx}. It is in no quotient, and it does not change the Gibbs energies of the substances. It makes the way in both directions faster, by the same factor. The mixture gets to the same place, only sooner.
 

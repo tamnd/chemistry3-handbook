@@ -44,7 +44,7 @@ This is the number that we have used all the time. With @eq:far-alpha it gives $
 
 In Chapter 4 the same table gave 4.78 kJ/mol, from $\Delta H^\circ - T\,\Delta S^\circ$. The two do not agree in the last digits, because each printed value of the table is rounded. With 4.78 the constant would be 0.146. So do not trust the third digit of a $K$ from a table.
 
-So nobody has to look into the tube to know how brown it gets. The table comes from heats and heat capacities, and from other reactions.
+But the first two digits are there, and nobody had to look into the tube to find out how brown it gets. The table comes from heats and heat capacities, and from other reactions.
 
 The riddle is solved too. At the start $Q_\mathrm{r}$ is almost zero, its logarithm is a large negative number, and $\Delta G$ is negative in spite of the $+4.73$. The gas must split a little. A positive $\Delta G^\circ$ means that $K$ is less than 1. It does not mean that nothing happens.
 
@@ -77,7 +77,7 @@ $$ \ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}. $$
 From the table,
 $$ \Delta G^\circ = (-394.36 + 137.17 + 228.57)\ \unit{kJ/mol} = \qty{-28.62}{kJ/mol}, $$
 $$ K = \mathrm{e}^{28.62/2.479} = 1.0\times10^{5}. $$
-Start with equal amounts. At the end the ratio of $\ce{CO2}$ to $\ce{CO}$ is $\sqrt{K} = 320$, so 0.3 percent of the poisonous $\ce{CO}$ is left. This is for 25 °C. The works need a hot catalyst, and there $K$ is smaller.
+If the two gases come in equal amounts, the ratio of $\ce{CO2}$ to $\ce{CO}$ at the end is $\sqrt{K} = 320$, so 0.3 percent of the poisonous $\ce{CO}$ is left. This is for 25 °C. The works need a hot catalyst, and there $K$ is smaller.
 :::
 
 ## A wet towel {#sec:far-towel}
@@ -90,7 +90,7 @@ Negative, so the towel dries. At 100 percent $\Delta G$ is zero, and it stays we
 
 ## The valley {#sec:far-valley}
 
-Now follow $G$ on the whole way. Put one mole of $\ce{N2O4}$ under a piston at 25 °C and 1 bar, and let it split step by step. @fig:far-gibbs-valley shows the Gibbs energy of all that is under the piston.
+Now follow $G$ on the whole way, on paper. One mole of $\ce{N2O4}$ is under a piston at 25 °C and 1 bar, and it splits step by step. @fig:far-gibbs-valley shows the Gibbs energy of all that is under the piston.
 
 ::: figure fig:far-gibbs-valley {fig=p2-05-gibbs-valley width=1 interactive=gibbs-valley}
 The Gibbs energy under a piston at 25 °C and 1 bar, from one mole of $\ce{N2O4}$ to two moles of $\ce{NO2}$. The straight line is for gases that are kept apart, each at 1 bar. The curve is for the mixture. It has its lowest point at $\alpha = 0.19$.
