@@ -10,13 +10,13 @@ Do substances dissolve because they give out heat? You take four white powders f
 
 Write your prediction before you start. The cup with ______ gets warmer, and the cup with ______ gets colder, because ______.
 
-::: lab lab:why-four-salts (Four salts in water) {kind=home kit=kitchen,pharmacy,measuring materials="salt 15 g, baking-soda 9 g, washing-soda 15 g 10 %, epsom-salt 15 g, water, gloves 2 pieces, safety-glasses 1 piece"}
+::: lab lab:why-four-salts (Four salts in water) {kind=home kit=kitchen,pharmacy,measuring materials="salt 15 g, baking-soda 9 g, washing-soda 15 g 10 %, epsom-salt 15 g, water, gloves 2 pieces, safety-glasses 2 pieces"}
 
 You dissolve one powder at a time in 50 g of water and read the thermometer. Each powder gets three runs, so there are twelve in all.
 
 ::: safety {ghs=GHS07}
 
-- **Wear:** safety glasses from the first powder to the last rinse, and gloves for the washing soda. Its powder and its solution irritate the eyes and the skin. That is what the exclamation mark (GHS07) on the pack says.
+- **Wear:** safety glasses for everybody at the table, from the first powder to the last rinse. One person handles the washing soda and wears the gloves for it. Its powder and its solution irritate the eyes and the skin. That is what the exclamation mark (GHS07) on the pack says.
 - **One salt in one cup, never two together.** Take pure washing soda, not a washing powder with other things in it. Nothing else from the cleaning cupboard comes near the cups.
 - **No old thermometer with mercury in it.** When the glass breaks, the vapour is poisonous.
 - **Do not blow or shake the powders.** Pour them from a folded paper, close to the water.
@@ -116,5 +116,5 @@ No reader has sent a result yet. These are the causes that we expect.
 ## Change one thing
 
 - Take 2.50 g and then 7.50 g of table salt. Is the change proportional to the mass?
-- Take citric acid, 5.00 g in 50 g of water. The report behind our table has no value for it, so you find it with your cup. The powder irritates the eyes, so the glasses stay on. It foams with baking soda and washing soda, so it gets a clean cup of its own.
+- Take citric acid, 5.00 g in 50 g of water. The report behind our table has no value for it, so you find it with your cup. The powder irritates the eyes, so everybody at the table keeps the glasses on. It foams with baking soda and washing soda, so it gets a clean cup of its own.
 - Crush the Epsom salt to a fine powder. What changes: the lowest temperature, or the time until you see it?
