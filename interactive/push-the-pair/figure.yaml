@@ -4,7 +4,7 @@
 # the reader mends. The still picture is figs/F4/f4-07-push-the-pair.py, with the same table.
 inputs:
   - key: tail
-    label: {en: "The tail: 1 is the O–H bond, 2 the C–O bond, 3 the second line of C=O"}
+    label: {en: "The tail: 1 is the O-H bond, 2 the C-O bond, 3 the second line of C=O"}
     min: 1
     max: 3
     step: 1
