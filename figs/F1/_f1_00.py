@@ -9,8 +9,9 @@ TITLES = {1: "Numbers with Units", 2: "Powers and Logarithms", 3: "Balancing as 
           10: "Waves and Complex Numbers", 11: "Counting and Chance", 12: "Approximation", 13: "When Algebra Fails"}
 assert [n for _, chs in PARTS for n in chs] == list(range(1, 14)) == sorted(TITLES)
 
-# What a chapter needs so much that it cannot be read before it (docs/plan/volumes/F1.md, section 2.3).
-NEEDS = {5: [4], 6: [4], 7: [4, 5], 9: [3, 7, 8], 13: [4]}
+# What a chapter needs so much that it cannot be read before it (docs/plan/volumes/F1.md, section 3). The written Chapter 13
+# also leans on the walk and on the chain of Chapter 7.
+NEEDS = {5: [4], 6: [4], 7: [4, 5], 9: [3, 7, 8], 13: [4, 7]}
 
 DECADE_MARKS = [1 + k / 10 for k in range(10)] + [2 + k / 5 for k in range(5)] + [3 + k / 5 for k in range(5)] \
     + [4 + k / 5 for k in range(5)] + [5 + k / 2 for k in range(10)]

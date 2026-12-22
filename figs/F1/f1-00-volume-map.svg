@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure f1-00-volume-map from figs/F1/f1-00-volume-map.py, function graph; fig:f1-volume-map -->
-<metadata id="m3-figure">{"name": "f1-00-volume-map", "source": "figs/F1/f1-00-volume-map.py", "function": "graph", "labels": ["fig:f1-volume-map"], "sha256": "407e57aa54375c13239648f7c318e4e0033b852ace7564e8b9bb0294f14ca996", "kind": "map", "alt": "A list of the thirteen chapters in four parts. Arcs on the left join a chapter to a later one that needs it: 3 to 9, 4 to 5, 6, 7 and 13, 5 to 7, and 7 and 8 to 9. Three columns mark three ways through the book. Eight more columns, one for each of eight later volumes, mark the chapters that the volume uses. Chapter 1 has a mark in every column of a volume."}</metadata>
+<metadata id="m3-figure">{"name": "f1-00-volume-map", "source": "figs/F1/f1-00-volume-map.py", "function": "graph", "labels": ["fig:f1-volume-map"], "sha256": "537c5550216c19cd38de1d80e6f10ec9f0a86c1e7c3d74e18254ae273f557383", "kind": "map", "alt": "A list of the thirteen chapters in four parts. Arcs on the left join a chapter to a later one that needs it: 3 to 9, 4 to 5, 6, 7 and 13, 5 to 7, 7 to 9 and 13, and 8 to 9. Three columns mark three ways through the book. Eight more columns, one for each of eight later volumes, mark the chapters that the volume uses. Chapter 1 has a mark in every column of a volume."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -155,6 +155,9 @@
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 86 L 57 86 L 57 253.22 L 1.99 253.22 Z M 1.99 86 "/>
 </clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 13 124 L 57 124 L 57 253.22 L 13 253.22 Z M 13 124 "/>
+</clipPath>
 </defs>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 182.72 -14.6 L 242.54 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 254.5 -14.6 L 375.28 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
@@ -167,6 +170,9 @@
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 50.17 -161.01 L 50.17 -173.88 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 50.17 -92.27 L 46.03 -92.66 L 41.95 -93.89 L 37.98 -95.93 L 34.1 -98.76 L 30.45 -102.33 L 26.96 -106.61 L 23.75 -111.57 L 20.83 -117.13 L 18.23 -123.25 L 15.99 -129.86 L 14.12 -136.86 L 12.64 -144.2 L 11.57 -151.82 L 10.91 -159.59 L 10.69 -167.44 L 10.91 -175.3 L 11.57 -183.09 L 12.64 -190.69 L 14.12 -198.03 L 15.99 -205.03 L 18.23 -211.64 L 20.83 -217.76 L 23.75 -223.32 L 26.96 -228.28 L 30.45 -232.56 L 34.1 -236.13 L 37.98 -238.96 L 41.95 -241 L 46.03 -242.22 L 50.17 -242.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 50.17 -130.85 L 47.42 -131.16 L 44.7 -132.07 L 42.04 -133.57 L 39.46 -135.67 L 37.02 -138.33 L 34.69 -141.51 L 32.57 -145.19 L 30.61 -149.33 L 28.88 -153.9 L 27.38 -158.8 L 26.14 -164.01 L 25.14 -169.46 L 24.44 -175.13 L 24.01 -180.91 L 23.87 -186.75 L 24.01 -192.59 L 24.44 -198.37 L 25.14 -204.01 L 26.14 -209.48 L 27.38 -214.7 L 28.88 -219.6 L 30.61 -224.14 L 32.57 -228.28 L 34.69 -231.96 L 37.02 -235.17 L 39.46 -237.8 L 42.04 -239.9 L 44.7 -241.43 L 47.42 -242.34 L 50.17 -242.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 </g>
 <path fill="#0f6868" d="M 50.3 38.94 C 50.3 37.84 49.41 36.96 48.31 36.96 C 47.21 36.96 46.32 37.84 46.32 38.94 C 46.32 40.04 47.21 40.93 48.31 40.93 C 49.41 40.93 50.3 40.04 50.3 38.94 Z M 50.3 38.94 "/>
 <path fill="#0f6868" d="M 188.7 38.94 C 188.7 37.73 187.72 36.76 186.51 36.76 C 185.3 36.76 184.32 37.73 184.32 38.94 C 184.32 40.15 185.3 41.13 186.51 41.13 C 187.72 41.13 188.7 40.15 188.7 38.94 Z M 188.7 38.94 "/>

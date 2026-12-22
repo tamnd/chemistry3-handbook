@@ -1,6 +1,6 @@
 """F1, How to use this book, fig:f1-volume-map. The thirteen chapters, what each needs, three ways through, and the later volumes.
 
-The needs, the ways and the uses are those of docs/plan/volumes/F1.md, sections 2.3, 4 and 5. The program tests that each way
+The needs, the ways and the uses are those of docs/plan/volumes/F1.md, sections 3, 4 and 5. The program tests that each way
 holds what its chapters need, with the exceptions that the text names."""
 
 import math
@@ -31,7 +31,7 @@ WAY_X = [7.05, 7.9, 9.15]
 USED_X = [10.65 + 0.78 * k for k in range(len(USED))]
 
 ALT = ("A list of the thirteen chapters in four parts. Arcs on the left join a chapter to a later one that needs it: 3 to 9, 4 to "
-       "5, 6, 7 and 13, 5 to 7, and 7 and 8 to 9. Three columns mark three ways through the book. Eight more columns, one for "
+       "5, 6, 7 and 13, 5 to 7, 7 to 9 and 13, and 8 to 9. Three columns mark three ways through the book. Eight more columns, one for "
        "each of eight later volumes, mark the chapters that the volume uses. Chapter 1 has a mark in every column of a volume.")
 
 

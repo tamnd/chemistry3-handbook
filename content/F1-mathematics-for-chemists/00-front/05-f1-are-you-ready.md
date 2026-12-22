@@ -19,7 +19,7 @@ Twenty questions, about half an hour, one sheet of paper, no calculator. They ar
 
 **Equations**
 
-8. Solve $5x - 3 = 12$. (math3:S11, Chapter 7)
+8. Solve $5x - 3 = 12$. (math3:S11, Chapter 6)
 9. Solve $c = n/V$ for $V$. (math3:S11, Chapter 11)
 10. For which two numbers is $x^2 - x - 6 = 0$? (math3:S15, Chapters 6 and 8)
 11. Two numbers add up to 10, and one is larger than the other by 4. What are they? (math3:A1, Chapter 2)

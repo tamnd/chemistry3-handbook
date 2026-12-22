@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="238.09pt" viewBox="0 0 377.57 238.09">
 <!-- figure f1-00-slide-rule from figs/F1/f1-00-slide-rule.py, function cut; fig:f1-slide-rule -->
-<metadata id="m3-figure">{"name": "f1-00-slide-rule", "source": "figs/F1/f1-00-slide-rule.py", "function": "cut", "labels": ["fig:f1-slide-rule"], "sha256": "1f3b72d4dc09485d6eb2d7e159a01c81f2a9fca899776e47be4f5221f467cade", "kind": "drawing", "alt": "Two paper strips and a paper circle. Each strip has the same scale from 1 to 10, with wide steps at the left and narrow ones at the right: one has its marks at the lower edge, the other at the upper edge. The circle has a mark for each five degrees and a number for each thirty degrees, counted against the clock from the right."}</metadata>
+<metadata id="m3-figure">{"name": "f1-00-slide-rule", "source": "figs/F1/f1-00-slide-rule.py", "function": "cut", "labels": ["fig:f1-slide-rule"], "sha256": "115a4ca8aeaa78cfbb24ab57b5484c28291d47e1794319e6612136fba618b201", "kind": "drawing", "alt": "Two paper strips and a paper circle. Each strip has the same scale from 1 to 10, with wide steps at the left and narrow ones at the right: one has its marks at the lower edge, the other at the upper edge. The circle has a mark for each five degrees and a number for each thirty degrees, counted against the clock from the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

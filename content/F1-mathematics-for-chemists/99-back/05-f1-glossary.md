@@ -11,6 +11,7 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Absorbance | The power of ten by which a liquid weakens light on its way through | @sec:lgs-light |
 | Amplitude | The height of a crest of a wave above the middle line | @sec:wav-three-numbers |
 | Atom matrix | The table that counts the atoms of each element in each substance of a reaction | @sec:the-atom-table |
+| Backward step | A step along a curve with the slope at its end and not at its start | @sec:num-backward-step |
 | Baseline | The line that a signal would have without the substance | @sec:are-peak |
 | Beat | The swelling and fading of the sum of two tones that are nearly alike | @sec:wav-beats |
 | Binomial distribution | The chances of 0, 1, 2 and more hits in a fixed number of tries | @sec:cha-triangle |
@@ -44,6 +45,7 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Equivalence point | The moment of a titration when the base has used up the acid | @sec:slo-steepest |
 | Exact differential | A small step that belongs to a quantity of the state, so that the way does not matter | @sec:var-exact |
 | Exponent | The small number that says how often a factor is taken | @sec:powers-and-decades |
+| Flat point | A place on a surface where both slopes are zero | @sec:var-flat-point |
 | Formula of Stirling | A short way to the logarithm of the product of all numbers up to a large $N$ | @sec:cha-stirling |
 | Fourier transform | The formula that asks a signal how much of each tone is in it | @sec:wav-fading |
 | Fractional coordinates | The place of an atom in a crystal, as shares of the three edges of the cell | @sec:vec-shares |
@@ -77,6 +79,8 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Mean life | The average time until a particle reacts or decays; one over the rate constant | @sec:are-mean-life |
 | Mean rate | A change divided by the time that it took | @sec:slo-rise-over-run |
 | Method of Euler | A walk along an unknown curve in small steps, each with the slope of its start | @sec:req-walk |
+| Method of Heun | A step with the mean of two slopes, one at the start and one where a trial step lands | @sec:num-heun |
+| Method of Newton | A way to a root: follow the tangent down to zero, and start again from there | @sec:num-triangle |
 | Morse curve | A formula for the energy of a bond against its length | @sec:apx-bond |
 | Natural logarithm | The logarithm with base e, written $\ln$ | @sec:lgs-ln |
 | Numerical solution | A number that satisfies an equation closely enough, found by steps and not by a formula | @sec:num-one-crossing |
@@ -86,6 +90,7 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Word | Its meaning | Read |
 | ---------------- | ------------------------------------------ | -------- |
 | Partial derivative | The slope with one input while the others are held | @sec:var-hold-one |
+| Pass | A flat point that is lowest along one way and highest along another | @sec:var-pass |
 | Peak area | The area between a signal and its baseline | @sec:are-peak |
 | Period | The time of one full swing | @sec:wav-three-numbers |
 | Phase | The angle that says where a wave was at the time zero | @sec:wav-three-numbers |
@@ -110,6 +115,7 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Slope field | A picture with a short line for the slope at many points | @sec:req-field |
 | Spectrum | A list of tones, each with its amplitude | @sec:wav-square |
 | Steady state | A substance gets as much as it loses, so its amount hardly changes | @sec:req-steady |
+| Stiff equation | A rate equation with a fast part and a slow part, where the fast one keeps the steps short | @sec:num-still-rules |
 | Substitution | A change of the variable of an integral, with its step and its limits | @sec:are-substitution |
 | Superposition | The sum of two signals at each moment | @sec:wav-two-tones |
 | Surface | The picture of a quantity that depends on two others | @sec:var-surface |

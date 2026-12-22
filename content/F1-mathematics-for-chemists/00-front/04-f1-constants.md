@@ -49,6 +49,6 @@ A calculation in the text takes all digits and rounds once, at the end. If your 
 
 **Two logarithms.** We write $\log_{10}$ for the logarithm with base ten and $\ln$ for the one with base e. Other books write "log" and mean one or the other. On a calculator the button "log" is nearly always base ten. When you are not sure, type 100: the button that shows 2 is base ten.
 
-**A logarithm eats only pure numbers.** The pH is the logarithm of a concentration *divided by* 1 mol/L @eq:lgs-ph. When a formula has $\ln k$ in it, we mean the number of $k$ in the unit that the text names.
+**A logarithm eats only pure numbers.** The pH is minus the logarithm of a concentration *divided by* 1 mol/L @eq:lgs-ph. When a formula has $\ln k$ in it, we mean the number of $k$ in the unit that the text names.
 
-**Units in brackets?** Not here. An axis or the head of a column says $t/\mathrm{min}$ or "Time, min". Both mean the same thing: the numbers below are minutes.
+**Where the unit stands.** At the axis of a figure you read $t$ (min). At the head of a column you may also find $t/\mathrm{min}$, or "Time, min". All three mean the same thing: the numbers are minutes.

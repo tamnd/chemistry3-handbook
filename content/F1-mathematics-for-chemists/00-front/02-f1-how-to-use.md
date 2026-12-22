@@ -9,11 +9,11 @@ Read with a pencil. In a novel you may read the next page before you have unders
 The thirteen chapters stand in four parts. Few of them need each other, so you do not have to read them in order. @fig:f1-volume-map shows what needs what.
 
 ::: figure fig:f1-volume-map {fig=f1-00-volume-map width=1}
-An arc or a line on the left joins a chapter to a later one that needs it. The three blue columns are three ways through the book. The brown columns show which chapters eight later volumes use. All of them use Chapter 1.
+An arc or a line on the left joins two chapters when you cannot read the later one before the earlier one. When a chapter borrows only one idea, it says so, and there is no arc. The three blue columns are three ways through the book. The brown columns show which chapters eight later volumes use. All of them use Chapter 1.
 :::
 
 - **The whole book**, Chapters 1 to 13. This is the way for a course, and for you if you have the time.
-- **"I am in Volume P2 now."** Chapters 1, 2, 4 and 12. They hold what the first course asks for most: units, logarithms, rates, and the small term that you may drop. Read Chapter 12 when you meet the weak acids. It uses the slope of a curve from Chapter 4 and nothing else.
+- **"I am in Volume P2 now."** Chapters 1, 2, 4 and 12. They hold what the first course asks for most: units, logarithms, rates, and the small term that you may drop. Read Chapter 12 when you meet the weak acids. It uses the slope of a curve from Chapter 4 (@sec:the-slope-at-a-point), the mean life of @sec:are-mean-life, and little else.
 - **"I need to read a spectrum."** Chapters 2, 8, 9 and 10. You borrow four things on the way. For Chapter 9 look up how a table stands for equations (@sec:bal-table), and how A turns into B and C (@sec:two-steps-in-a-row). For Chapter 10 you need the slope of $\mathrm{e}^{kt}$ (@sec:slo-exp) and the area of a curve that never ends (@sec:are-endless).
 
 The later volumes in the figure are P2, Reactions and Energy; P3, Chemical Thermodynamics; P4, Chemical Kinetics; P5, Molecular Spectroscopy. Then come Q1, Quantum Chemistry; F3, Measurement and Statistics; F5, Programming and Data; and T1, Chemical Engineering Principles. If you are on your way to one of them, read its column from the top. Then follow the lines on the left to see what else you need.

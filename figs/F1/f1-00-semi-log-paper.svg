@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.02pt" viewBox="0 0 378.1 252.02">
 <!-- figure f1-00-semi-log-paper from figs/F1/f1-00-semi-log-paper.py, function paper; fig:f1-semi-log-paper -->
-<metadata id="m3-figure">{"name": "f1-00-semi-log-paper", "source": "figs/F1/f1-00-semi-log-paper.py", "function": "paper", "labels": ["fig:f1-semi-log-paper"], "sha256": "eb07720521c54a5403c6d26f21187c7691a2de82df4a960775e9357212874933", "kind": "graph", "alt": "Empty semi-logarithmic paper. The lines across the page stand at equal steps. The lines up the page crowd together three times, once in each decade, and the numbers 1, 2 and 5 stand beside each decade."}</metadata>
+<metadata id="m3-figure">{"name": "f1-00-semi-log-paper", "source": "figs/F1/f1-00-semi-log-paper.py", "function": "paper", "labels": ["fig:f1-semi-log-paper"], "sha256": "5589047aa6b1392131d0dc43fb1dbbefc67c9df3e4b38762997ad1d6414ad10e", "kind": "graph", "alt": "Empty semi-logarithmic paper. The lines across the page stand at equal steps. The lines up the page crowd together three times, once in each decade, and the numbers 1, 2 and 5 stand beside each decade."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -39,6 +39,19 @@ And three ways to join them:
 | a product $f\,g$ | the slope of $f$ times $g$, plus $f$ times the slope of $g$ | @eq:slo-product |
 | $y$ of $u$ of $x$ | $(\mathrm{d}y/\mathrm{d}u) \times (\mathrm{d}u/\mathrm{d}x)$ | @eq:slo-chain |
 
+## Slopes when something is held
+
+A quantity with two inputs has two slopes, and the small letter says which input stays (@def:var-partial).
+
+| Rule | In words | Where |
+| ------------------------------------------ | ------------------------------------- | -------- |
+| $\mathrm{d}f = (\partial f/\partial x)_y\,\mathrm{d}x + (\partial f/\partial y)_x\,\mathrm{d}y$ | small changes add | @eq:var-total |
+| $(\partial p/\partial T)_V = \alpha_V/\kappa_T$ | a closed bottle, from two tables about open ones | @eq:var-bottle |
+| the slope of $a$ with $y$ is the slope of $b$ with $x$ | then $a\,\mathrm{d}x + b\,\mathrm{d}y$ belongs to a state function | @eq:var-exact-test |
+| $C_p - C_V = nR$ | the work of an ideal gas, for one kelvin | @eq:var-cp-cv |
+| both slopes are zero | the lowest point, the highest one, or a pass | @eq:var-flat-point |
+| $ac > b^2$, with $a > 0$ | a flat point is the bottom of a bowl | @thm:var-bowl-or-pass |
+
 ## Areas, and the chemistry in them
 
 | Area | Its value | You use it for |
@@ -85,7 +98,19 @@ Two steps in a row, $\ce{A -> B -> C}$, with only A at the start (@sec:two-steps
 | the same, when $k_1 = k_2 = k$ | $[\mathrm{A}]_0\,kt\,\mathrm{e}^{-kt}$ | @eq:req-equal |
 | the time of the most B | $\ln(k_2/k_1)/(k_2 - k_1)$ | @eq:req-tmax |
 
-For any other rate equation, let a computer walk in small steps (@sec:req-walk).
+For any other rate equation, let a computer walk in small steps, with the rules of the next table.
+
+## Numbers by steps
+
+| You look for | The rule | What it costs you | Where |
+| ------------------ | ------------------------------------ | -------------------------------- | -------- |
+| a zero of $F$ | test the middle, keep the half with the zero | ten halvings give three more digits, and it never fails | @sec:num-halving |
+| the same, faster | $x_{n+1} = x_n - F(x_n)/F'(x_n)$ | near the zero the digits double; from a bad start it can go anywhere | @eq:num-newton |
+| a curve from its slope | new $y$ = old $y$ + $\Delta t$ times the slope | half the step, half the error | @eq:num-euler |
+| the same, better | the mean of the slopes at both ends | half the step, a quarter of the error | @sec:num-heun |
+| the same, with a fast part in it | the slope at the *end* of the step | an equation to solve in each step | @eq:num-backward |
+
+A forward step for a decay needs $k\,\Delta t < 2$ @eq:num-stable. Otherwise the walk explodes.
 
 ## Can you trust this number?
 

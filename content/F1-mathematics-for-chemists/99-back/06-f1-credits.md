@@ -15,6 +15,7 @@ The labs and many figures use measurements of other people. Each set stands in t
 | Folder | What it holds | Source |
 | ------------------------ | ---------------------------------- | ------------ |
 | `F1/cod-1538173-ice` | the crystal file of ordinary ice | [@goto1990] |
+| `F1/ethanol-hum` | a signal of ethanol that a program calculated, not measured | from the shifts in Chapter 10 |
 | `F1/nist-water` | the density of water, calculated by NIST from an equation that fits the measurements | [@nistfluid2026] |
 | `F1/rutherford-1900` | the current through the air beside a radioactive gas; read in a reprint | [@rutherford1900] |
 | `F1/rutherford-1905` | the activity of a rod after a long and a short time in the gas | [@rutherford1905] |
@@ -22,6 +23,7 @@ The labs and many figures use measurements of other people. Each set stands in t
 | `F1/water-diffusion` | how fast molecules move in water, from a later collection of the tables | [@dietrich2018] |
 | `F1/wilhelmy-1850` | the angle of a sugar solution with acid; read in a translation | [@wilhelmy1850] |
 | `P1/pachucki-2010` | the energy of two hydrogen atoms against their distance, calculated and not measured | [@pachucki2010] |
+| `P2/daniels-johnston-1921` | how nitrogen pentoxide decays, read from its pressure | [@daniels1921] |
 | `P2/iapws-ice-water` | the properties of water and ice | [@iapws2009] |
 | `P2/scripps-o2-mlo` | carbon dioxide in the air of Mauna Loa | [@scripps2026] |
 
