@@ -45,5 +45,6 @@ jobs:
               echo "exit $?"
             done
             wc -c /tmp/$l-*.json
-            cmp /tmp/$l-fast-check.json /tmp/$l-v0.1.9.json && echo "$l: the same output"
+            sha256sum /tmp/$l-*.json
+            if [ ! -s /tmp/$l-v0.1.9.json ]; then echo "$l: NO OUTPUT, nothing compared"; elif cmp /tmp/$l-fast-check.json /tmp/$l-v0.1.9.json; then echo "$l: the same output"; else echo "$l: DIFFERENT"; diff /tmp/$l-fast-check.json /tmp/$l-v0.1.9.json | head -40; fi
           done
