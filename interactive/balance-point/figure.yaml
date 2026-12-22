@@ -1,0 +1,37 @@
+# F3, chapter 3. Five equal weights on a ruler, one at each reading, and a knife edge at the mean. The slider moves one of the
+# five. The readings are the first five results of bar 5 in Table 6 of Youden (1984): 0.069, 0.071, 0.068, 0.071 and
+# 0.066 percent. The still picture is figs/F3/f3-03-balance-point.py.
+inputs:
+  - key: x
+    label: {en: "The reading that you move, in thousandths of a percent", vi: "Số đọc bạn dời đi, tính bằng phần nghìn của một phần trăm"}
+    min: 64
+    max: 83
+    step: 1
+    start: 71
+readout:
+  - key: reading
+    label: {en: "Moved reading", vi: "Số đọc bị dời"}
+    unit: "%"
+    digits: 3
+  - key: mean
+    label: {en: "Mean", vi: "Trung bình"}
+    unit: "%"
+    digits: 4
+say:
+  start:
+    en: "The five results as they are printed. The ruler balances at their mean. Move one reading."
+    vi: "Năm kết quả như trong bảng. Thước cân bằng tại trung bình của chúng. Hãy dời một số đọc."
+  right:
+    en: "You moved one reading up by {far} thousandths. The mean went up by {fifth}, one fifth of it."
+    vi: "Bạn dời một số đọc lên {far} phần nghìn. Trung bình tăng {fifth}, bằng một phần năm."
+  left:
+    en: "You moved one reading down by {far} thousandths. The mean went down by {fifth}, one fifth of it."
+    vi: "Bạn dời một số đọc xuống {far} phần nghìn. Trung bình giảm {fifth}, bằng một phần năm."
+# By hand: 69 + 71 + 68 + 71 + 66 = 345, and 345/5 = 69. With 81 for one 71 the sum is 355, and 355/5 = 71.
+checks:
+  - in: {x: 71}
+    out: {reading: 0.071, mean: 0.069, say: start}
+  - in: {x: 81}
+    out: {reading: 0.081, mean: 0.071, far: 10, fifth: 2, say: right}
+  - in: {x: 66}
+    out: {reading: 0.066, mean: 0.068, far: 5, fifth: 1, say: left}
