@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.03pt" height="185.98pt" viewBox="0 0 299.03 185.98">
 <!-- figure f3-12-delta-to-weight from figs/F3/f3-12-delta-to-weight.py, function delta_to_weight; fig:awt-delta-to-weight -->
-<metadata id="m3-figure">{"name": "f3-12-delta-to-weight", "source": "figs/F3/f3-12-delta-to-weight.py", "function": "delta_to_weight", "labels": ["fig:awt-delta-to-weight"], "sha256": "f632b91263731e6d1c2b67f41ffe54823d9faca5cf4e29e73eee88c5eb1bde4a", "kind": "graph", "alt": "A graph of the atomic weight against delta from minus 30 to plus 30 per mill, a straight line from 1.0079770 to 1.0079864. Tap water is at minus 16.8 and 1.0079791, the standard at 0 and 1.0079817, juice at 16.2 and 1.0079843. A band of 1.7 per mill on each side of the juice turns the corner at the line and meets the other axis as a band of three units of the seventh decimal on each side."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-delta-to-weight", "source": "figs/F3/f3-12-delta-to-weight.py", "function": "delta_to_weight", "labels": ["fig:awt-delta-to-weight"], "sha256": "7c854e9d8d1a0592c9ff6315f9464c312b512921f20734f48655cae5adc3916a", "kind": "graph", "alt": "A graph of the atomic weight against delta from minus 30 to plus 30 per mill, a straight line from 1.0079770 to 1.0079864. Tap water is at minus 16.8 and 1.0079791, the standard at 0 and 1.0079817, juice at 16.2 and 1.0079843. A band of 1.7 per mill on each side of the juice turns the corner at the line and meets the other axis as a band of three units of the seventh decimal on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
