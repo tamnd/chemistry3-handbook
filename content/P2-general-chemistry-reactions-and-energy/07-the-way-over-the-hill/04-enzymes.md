@@ -104,6 +104,14 @@ The law may be a little wrong here, or our slopes may be. The first point of a r
 $K_\mathrm{M}$ does not say how fast an enzyme is. It says how much substrate it needs to be half busy. The speed of a full pocket is $k_\mathrm{cat}$. An enzyme can have a small $K_\mathrm{M}$ and be slow, or a large one and be fast.
 :::
 
+::: simulation sim:cat-busy-enzymes (Count the conversions) {sim=busy-enzymes}
+The derivation speaks of a great crowd of enzymes. This program has ten, and each one binds, lets go and converts by chance. The program does not know @eq:cat-saturation. It only counts the conversions. With 200 substrate molecules in the box, one $K_\mathrm{M}$, it counts 4.8 in a second, and the law says 5. With 3200 molecules it counts 9.6. The highest rate is 10.
+
+- Take 20 enzymes with `-enzymes 20`. Which of the two numbers of the law changes?
+- Let the pockets hold less firmly with `-off 9`. Now which one changes, and by what factor?
+- Look at the first lines of the table, where ten enzymes share 25 or 50 molecules. The count is far below the law. Compare with `-enzymes 1`, where it is not. Which assumption of @mod:cat-one-pocket has failed?
+:::
+
 ## Too warm {#sec:cat-too-warm}
 
 Boil yeast for a minute, let it cool, and add it to peroxide. Nothing foams. The iodide ion has no such trouble. What did the heat do?
