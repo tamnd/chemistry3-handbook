@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-The stars count ideas and not pages. With one star, one idea of the chapter is enough. With two, you have to join two of them, or read a graph with care. The three with three stars go further than the text, and each has a hint in the solutions. Before you compute, write down the sign that you expect. A wrong guess is the best thing that can happen to you here, because then you know what to look for.
+The stars count ideas and not pages. With one star, one idea of the chapter is enough. With two, you have to join two of them, or read a graph with care. The four with three stars go further than the text, and each has a hint in the solutions. Before you compute, write down the sign that you expect. A wrong guess is the best thing that can happen to you here, because then you know what to look for.
 
 If a problem gives no value for a substance, take it from the text or from @fig:hea-formation-bars. All values are for 25 °C.
 
@@ -204,5 +204,16 @@ How hot can a flame get? Suppose that all the heat of the reaction stays in the 
 2. Do the same with ethyne, $\ce{C2H2}$, which gives 1255.57 kJ/mol.
 3. Now take air. For each 21 molecules of $\ce{O2}$ it brings 78 molecules of $\ce{N2}$ that do not react. (Leave out the argon.) What are the two rises now?
 4. No flame is as hot as your numbers from 1 and 2. Which two things did we leave out?
-5. Ethyne gives only 1.6 times as much heat for each mole as methane. Its flame is hotter for another reason too. Which one?
+5. For each gram, ethyne gives a little less heat than methane, 48.2 kJ against 50.0 kJ. Why is its flame still the hotter one?
+:::
+
+::: exercise exr:hea-rossini-joule {level=3 kind=data}
+Which mistakes can a hundred repeats not find? In @lab:hea-rossini the flame was honest and the joule was not. Rossini warmed the same pot once with a heater and once with the flame. In one run with the heater the current was 0.969952 A, the voltage 57.6717 V and the time 780.000 s, and the temperature rose by 2.77626 K.
+
+1. Which heat capacity does this run give?
+2. Write the heat of the flame with the energy $E$ of the heater and the two rises $\Delta T_1$ (heater) and $\Delta T_2$ (flame). The thermometer shows 1.001 kelvins for each real one. How large is the error of the heat of the flame? Which other quantity did he not have to know?
+3. A volt comes from a standard cell, and an ampere is a volt over a standard resistor. So $E$ goes as (volt)² over ohm. The standards of the bureau had 1.00033 of our volts and 1.000495 of our ohms [@nbs1947]. How many of our joules has the joule of 1931?
+4. Rossini took 1.0004 for this number. How many joules in one mole of water does the difference make, with 285,775 J/mol? How wrong would the standard cell have to be, if it had to explain all of it?
+5. The scatter of Set I is $s = 55$ J/mol. How many runs would bring the standard error down to 5 J/mol? Would they show the mistake of part 4?
+6. Here are three more mistakes. The balance shows 0.01 percent too much. The spark gives 1 J more than he thinks, each time. The stirrer runs a little faster on some days. How large are the first two in J/mol, if a run makes 0.1587 mol of water? Which of the three does a repeat show?
 :::

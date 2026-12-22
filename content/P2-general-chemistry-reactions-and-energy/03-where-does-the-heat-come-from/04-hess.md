@@ -32,7 +32,7 @@ What if it were false? Suppose that one route from A to B gave 10 kJ more than a
 That is an argument. Hess had measurements, made with a copper vessel, 7.5 litres of water and a thermometer.
 
 ::: experiment xp:hea-hess-1840 (Strong acid, weak acid)
-Hess took sulfuric acid and mixed it with ammonia solution. Then he did it again with acid to which he had added some water before. Sulfuric acid gets hot with water, so a part of its heat was already gone, and the ammonia gave less. In the table the unit is the calorie, the heat that warms a gram of water by one degree, for each gram of $\ce{SO3}$ in the acid [@hess1840, sections 14 to 18].
+Hess took sulfuric acid and mixed it with ammonia solution. Then he did it again with acid to which he had added some water before. Sulfuric acid gets hot with water, so a part of its heat was already gone, and the ammonia gave less. In the table the unit is the calorie, the heat that warms a gram of water by one degree. All heats are for one gram of $\ce{SO3}$ in the acid [@hess1840, sections 14 to 18].
 
 | Water for each $\ce{H2SO4}$ | Heat with water, before | Heat with ammonia | Sum |
 |:--|--:|--:|--:|
@@ -48,7 +48,7 @@ He wrote: when a compound forms, the heat is constant, whether it forms directly
 The numbers of Hess, from 1840. The more heat the water took out before, the less was left for the ammonia. The sum stays between 595.8 and 601.8 [@hess1840].
 :::
 
-Is the evidence as good as it looks? The four sums differ by one percent. But read his notes. In the last run the thermometer rose by 1.7 degrees, and he gives one digit after the point. Half a unit of this digit is 3 percent. So the agreement is better than the thermometer, and a bit of luck must be in it. The numbers for water are not raw either. He had found 77.2, 77.3, 38.6 and 116.7, and he put 77.8, 116.7 and 155.6 into the table, because he believed that they are multiples of 38.9. One paper with four rows does not make a law. The many thousand heats measured since then, which fit together in one table, do more. We come to that table in the next section.
+Is the evidence as good as it looks? The four sums differ by one percent. But read his notes. In the last run the thermometer rose by 1.7 degrees, and he gives one digit after the point. Half a unit of this digit is 3 percent. So the agreement is better than the thermometer, and a bit of luck must be in it. The numbers for water are not raw either. He had measured 77.2 and 77.3 for the first portion of water, 38.6 for the second one by itself, and 116.7 for both together. In his table stand 77.8, 116.7 and 155.6. These are two, three and four times 38.9, because he believed that such heats are multiples of one number. One paper with four rows does not make a law. The many thousand heats measured since then, which fit together in one table, do more. We come to that table in the next section.
 
 ## How to add equations {#sec:hea-adding-equations}
 

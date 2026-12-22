@@ -17,7 +17,7 @@ title: Solutions
 2. Four moles of gas become two, so the volume shrinks. The air follows and does work on the system: $w > 0$.
 3. Two moles of water stay as vapour, and each keeps 44.01 kJ. So $\Delta H^\circ = -890.36 + 2 \times 44.01 = -802.34$ kJ/mol.
 4. No. In the steel vessel the heat is $\Delta U$, in the cup it is $\Delta H_\mathrm{sys}$. When the reaction makes or uses gas, the two differ by the work on the air.
-5. Heat is energy that crosses a border, so no system has heat in it. And in the closed thermos of the last section, or in a vessel with fixed walls, the heat is not even the change of the enthalpy.
+5. Heat is energy that crosses a border, so no system has heat in it. And in a vessel with fixed walls the heat is not even the change of the enthalpy.
 :::
 
 ::: answer chk:the-cup
@@ -78,7 +78,7 @@ The soup changes its temperature by a flow of heat inside, the air in the pump b
 
 ::: answer exr:hea-ethane-and-ethene
 1. $-1559.83$ kJ/mol for ethane and $-1410.94$ kJ/mol for ethene.
-2. Ethane, with 51.87 kJ/g against 50.29 kJ/g.
+2. Ethane, with 51.87 kJ/g against 50.30 kJ/g.
 3. Ethene, with 470 kJ against 446 kJ for each mole of $\ce{O2}$.
 :::
 
@@ -228,7 +228,7 @@ Did you guess ten matches, or fifty? Most of the difference comes from the mass,
 ::: solution exr:hea-real-cold-pack
 1. In a strong solution there is less water for each ion, and more ions of the other charge are near it. The ions are not taken apart as far as in much water. So the parting costs less, and the water that turns to them also pays less. The sum of the two could go either way, and only the measurement tells that it takes in less heat.
 2. There are 90.0 g of water, or 4.996 mol, and 0.1249 mol of the salt. This is 40.0 for each unit. The graph shows 24.0 kJ/mol. So the salt takes $0.1249 \times 24.0 = 3.00$ kJ, and the fall is $3000/418 = 7.2$ K. We kept 4.18 J/(g K) for the solution. That is one more thing a maker would measure.
-3. Here 161 g of water are 8.94 mol and 39 g of salt are 0.487 mol, which makes 18.3 for each unit. Between the points at 15 and 20 you read about 22.4 kJ/mol. This is 87 percent of 25.69, so the pack falls by about 13 K and not by 15 K. The maker needs more salt, about 45 g. (With more salt there is again less water for each unit, but the heat falls only to about 22 kJ/mol.)
+3. Here 161 g of water are 8.94 mol and 39 g of salt are 0.487 mol, which makes 18.3 for each unit. Between the points at 15 and 20 you read about 22.4 kJ/mol. This is 87 percent of 25.69, so the pack falls by about 13 K and not by 15 K. The maker needs more salt, about 46 g. (With more salt there is again less water for each unit, but the heat falls only to about 22 kJ/mol.)
 4. The one at 15. It has 22.1 kJ/mol. The points at 12 and 20 with their neighbours lead you to expect about 21.8. We looked at the page twice. It has $-82.080$ kcal/mol, and $-82.180$ would fit well, so one digit may be a misprint. That is a guess. Do not move the point. Report it as it is, say that it does not fit, and do not build on it.
 :::
 
@@ -282,7 +282,7 @@ And $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, so $\theta_\mathrm{max} 
 :::
 
 ::: answer exr:hea-hot-flame
-1. 7,690 K. 2. 11,650 K. 3. 2,500 K and 3,320 K. 5. Its products are fewer for the same heat, so less matter has to be warmed.
+1. 7,690 K. 2. 11,650 K. 3. 2,500 K and 3,320 K. 5. One gram of ethyne makes fewer molecules of product, so there is less to warm.
 :::
 
 ::: hint exr:hea-hot-flame
@@ -294,5 +294,24 @@ Write $\Delta H^\circ + C_p\,\Delta T = 0$, where $C_p$ belongs to all the gas t
 2. From $\ce{C2H2(g) + 5/2 O2(g) -> 2CO2(g) + H2O(g)}$ come $C_p = 2 \times 37.11 + 33.58 = 107.80$ J/K. The rise is $1\,255\,570/107.80 = 1.165 \times 10^4$ K.
 3. Each $\ce{O2}$ brings $78/21 = 3.71$ $\ce{N2}$. For methane these are 7.43 mol with 216.3 J/K, so $C_p = 320.6$ J/K, and the rise is 2500 K. For ethyne it is 9.29 mol with 270.4 J/K, $C_p = 378.2$ J/K, and 3320 K. The nitrogen does not burn, but it has to be warmed. It takes two thirds of the heat of methane. This is why people weld with oxygen from a bottle.
 4. First, $C_p$ is not constant. Hot molecules also vibrate, and they need more energy for each kelvin, so the real rise is smaller. Second, at some thousand kelvin the molecules do not stay whole. A part of $\ce{CO2}$ and $\ce{H2O}$ falls apart, and to break these bonds takes back a part of the heat. At 7000 K there would be hardly any water left. (A real flame also gives off light and heat to all sides.)
-5. The heat goes into fewer places. Ethyne gives 1.6 times the heat of methane, and what comes out has nearly the same heat capacity: three molecules in both cases. In air the difference is smaller, because ethyne needs more oxygen, and with it comes more nitrogen.
+5. The temperature asks how much heat there is for each molecule that must be warmed. In both flames one molecule of fuel makes three molecules of product, and their heat capacities are nearly the same, 104 and 108 J/K. But 1 g of methane is 0.0623 mol and makes 0.187 mol of product. 1 g of ethyne is only 0.0384 mol and makes 0.115 mol. So nearly the same heat goes into fewer molecules. In air the difference is smaller, because each molecule of ethyne needs more oxygen, and with it comes more nitrogen.
+:::
+
+::: answer exr:hea-rossini-joule
+1. 15,716 J/K. 2. None. 3. 1.000165. 4. 67 J/mol; 0.012 percent. 5. 121, and no. 6. 29 J/mol and 6 J/mol. Only the third.
+:::
+
+::: hint exr:hea-rossini-joule
+Ask of each mistake where it enters: in the run with the heater, in the run with the flame, or in both. If it enters both in the same way, look at the quotient. For part 4 remember that a small error of the volt enters twice.
+:::
+
+::: solution exr:hea-rossini-joule
+1. $E = 0.969952 \times 57.6717 \times 780.000 = 43{,}632$ J. Divided by 2.77626 K this is 15,716 J/K.
+2. The heat capacity is $E/\Delta T_1$, so the flame gave
+$$ q = E\,\frac{\Delta T_2}{\Delta T_1}. $$
+The factor 1.001 stands above and below the line, and it goes away. The error is zero. He also did not have to know the heat capacity of water, or that of the pot. What stays is that the pot must be the same in both runs. (His corrections for a few grams of water more or less do need the heat capacity of water. But they are small, and a small error of a small number does no harm.)
+3. $1.00033^2/1.000495 = 1.000660/1.000495 = 1.000165$.
+4. $285{,}775 \times (1.0004 - 1.000165) = 285{,}775 \times 0.000235 = 67$ J/mol. The volt enters squared, so half of 0.0235 percent is enough, or 0.012 percent. That is a cell of 1.0183 V that is wrong by 0.12 mV.
+5. $n = (55/5)^2 = 121$. No. Each of the runs has the same factor in it, so all move together, and the scatter does not see it. You find such an error only with another method, here with a better measurement of the ampere and the ohm.
+6. The amount comes from the weighed water. With 0.01 percent too much water the heat for one mole comes out too small by 0.01 percent, or 29 J/mol. The spark makes it too large by $1/0.1587 = 6.3$ J/mol. Both are the same in all runs, and no repeat shows them. The stirrer changes from day to day, so it is a part of the scatter, and the mean of many runs makes it small. (The water in the pot was weighed too, in the runs with the heater and with the flame. There a wrong balance does the same to both, as the thermometer does.)
 :::
