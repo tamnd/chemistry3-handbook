@@ -1,1 +1,0 @@
-- Added: The frame of the volume P1, "General Chemistry: The Structure of Matter": its fourteen chapters in order, its symbols and its concepts. The chapters come one after another.

@@ -1,1 +1,0 @@
-- Added: Section 5 of "How Fast?", Why warm is faster: meetings that count, the activation energy, and a crowd of discs that finds the rate law by itself.
