@@ -75,11 +75,21 @@ func main() {
 			return number(clockBoxSwitch(mix(a), whole(a[4]), whole(a[5]), whole(a[6])))
 		}),
 	}
+	crowd := map[string]any{
+		"frames": fn(9, func(a []float64) any {
+			return result(crowdFrames(whole(a[0]), whole(a[1]), a[2], a[3], a[4], whole(a[5]), whole(a[6]), a[7], whole(a[8])))
+		}),
+		"k": fn(4, func(a []float64) any { return number(crowdK(whole(a[0]), a[1], a[2], a[3])) }),
+		"left": fn(6, func(a []float64) any {
+			return result(crowdLeft(whole(a[0]), whole(a[1]), a[2], a[3], a[4], whole(a[5])))
+		}),
+	}
 	g := js.Global()
 	if g.Get("chbSim").IsUndefined() {
 		g.Set("chbSim", map[string]any{})
 	}
 	g.Get("chbSim").Set("oneByOne", oneByOne)
+	g.Get("chbSim").Set("collide", crowd)
 	if ready := g.Get("chbSimReady"); ready.Type() == js.TypeFunction {
 		ready.Invoke("P2")
 	}
