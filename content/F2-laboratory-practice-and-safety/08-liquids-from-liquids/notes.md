@@ -28,6 +28,8 @@ The book of Sydney Young from 1903 is free to read [@young1903]. Its tables are 
 
 ## Talk about it
 
+One thing to show is the bottle of @lab:dis-which-layer, with its safety box and safety glasses for the one who turns it and for everybody near the bottle. Ask first which layer is the water, and let everybody write down an answer. Then one drop of water falls in. Nobody drinks from the bottle, and the oil goes into paper and the household waste at the end.
+
 1. A perfume maker takes the smell out of roses with steam, and another one takes it out with a solvent. What could be different in the two bottles at the end? What would you ask each of them?
 2. Two students have worked for a day. One has 4.1 g of product and clean notes, the other one 4.6 g and cannot say which layer she kept. Whose result would you use?
 3. In a laboratory three small portions are the custom, and nobody has computed it for years. Is it bad to follow a custom that you could check?
