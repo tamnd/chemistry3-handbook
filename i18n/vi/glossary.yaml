@@ -759,6 +759,73 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: system
+    vi: hệ
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surroundings
+    vi: môi trường
+    home: P2
+    source: choice of this project
+    note: of a system. No school or university textbook was opened for this term yet
+  - en: heat
+    vi: nhiệt
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: work
+    vi: công
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: endothermic
+    vi: thu nhiệt
+    home: P2
+    source: GDPT 2018
+  - en: exothermic
+    vi: toả nhiệt
+    home: P2
+    source: GDPT 2018
+  - en: reaction enthalpy
+    vi: biến thiên enthalpy của phản ứng
+    home: P2
+    source: GDPT 2018
+  - en: internal energy
+    vi: nội năng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: state function
+    vi: hàm trạng thái
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard state
+    vi: trạng thái chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: heat capacity
+    vi: nhiệt dung
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: calorimeter
+    vi: nhiệt lượng kế
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bomb calorimeter
+    vi: bom nhiệt lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: enthalpy of atomization
+    vi: enthalpy nguyên tử hoá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: enthalpy of formation
     vi: enthalpy tạo thành
     home: P2
