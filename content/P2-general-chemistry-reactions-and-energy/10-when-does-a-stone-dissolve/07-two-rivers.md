@@ -10,6 +10,12 @@ Put a block of limestone into the Mississippi, and another one into the Amazon. 
 
 Two numbers from a water analysis decide it, and the pH. You have all three. Write your guess before you start: the block in the ______ dissolves faster, because ______.
 
+@fig:sto-three-numbers shows the way through the work. Two of the three numbers are needed twice.
+
+::: figure fig:sto-three-numbers {fig=p2-10-three-numbers width=1}
+From three measured numbers to two answers. The carbonate stands in no table, and you get it from the pH and its neighbour. The constants stand beside the steps that use them.
+:::
+
 ::: lab lab:sto-rivers (Is the river full of stone?) {kind=data data=rivers-hem-1985}
 
 The Mississippi at Luling Ferry is a mean over a year, from October 1964. The Amazon at Obidos is one sample, from 16 July 1963 [@hem1985, Table 3].

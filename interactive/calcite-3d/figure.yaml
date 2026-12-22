@@ -1,0 +1,51 @@
+# P2, chapter 10. A piece of calcite, which the reader turns and builds up layer by layer. The places come from entry 7020139
+# of the Crystallography Open Database: a = 498.69 pm, c = 1703.35 pm, space group R -3 c, x of oxygen 0.26569. The balls are
+# signs and not sizes. The still picture is figs/P2/p2-10-calcite-3d.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Layers", vi: "Số lớp"}
+    min: 1
+    max: 7
+    step: 1
+    start: 7
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 4
+readout:
+  - key: ca
+    label: {en: "Layers of calcium", vi: "Số lớp calcium"}
+    digits: 0
+  - key: co
+    label: {en: "Layers of carbonate", vi: "Số lớp carbonate"}
+    digits: 0
+  - key: high
+    label: {en: "From the lowest layer to the highest", vi: "Từ lớp thấp nhất đến lớp cao nhất"}
+    unit: "pm"
+    digits: 0
+say:
+  one:
+    en: "One flat layer of calcium ions. Add the next layer."
+    vi: "Một lớp phẳng gồm các ion calcium. Hãy thêm lớp tiếp theo."
+  flat:
+    en: "Calcium, carbonate, calcium, carbonate. In each carbonate layer the three oxygen atoms and the carbon atom lie flat."
+    vi: "Calcium, carbonate, calcium, carbonate. Trong mỗi lớp carbonate, ba nguyên tử oxygen và nguyên tử carbon nằm trên cùng một mặt phẳng."
+  above:
+    en: "You look from above. The triangles of one carbonate layer point one way, and those of the next layer the other way."
+    vi: "Bạn đang nhìn từ trên xuống. Các tam giác của một lớp carbonate hướng về một phía, còn các tam giác của lớp kế tiếp hướng ngược lại."
+checks:
+  - in: {n: 1, turn: 0, tilt: 4}
+    out: {ca: 1, co: 0, high: 0, say: one}
+  - in: {n: 7, turn: 0, tilt: 4}
+    out: {ca: 4, co: 3, high: 851.675, say: flat}
+  - in: {n: 4, turn: 0, tilt: 90}
+    out: {ca: 2, co: 2, high: 425.8375, say: above}

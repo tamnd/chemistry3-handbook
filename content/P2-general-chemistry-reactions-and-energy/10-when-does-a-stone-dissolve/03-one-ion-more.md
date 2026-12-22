@@ -94,7 +94,13 @@ How many times too full of calcium oxalate the urine of 24 hours was, in three l
 
 People with stones have more. But look at the people *without* stones: the middle one of them is above 1 too, in all three groups. More than half of them walk around too full, and have no stone.
 
-$\Omega$ says what can happen, and not when. To begin, a few ions must meet and hold on until they are a crystal, and this first crystal is the hard part. Chapter 7 has such hills on the way. Water that is a little too full can wait for hours or years. A scratch in the glass, a grain of dust or a crystal that is there already takes the hill away. Above 1 a solid *can* form. Far above 1, as in the glass with the drop of silver nitrate, you do not wait long.
+$\Omega$ says what can happen, and not when. To begin, a few ions must meet and hold on until they are a crystal, and this first crystal is the hard part. In a small crystal most ions sit at the surface, where they have few neighbours to hold them. So one more ion helps the crystal only when it is large enough already. This is a hill, like those of Chapter 7, and @fig:sto-first-crystal draws it. Water that is a little too full can wait in front of it for hours or years. A scratch in the glass or a grain of dust makes the hill lower, and a crystal that is there already takes it away.
+
+::: figure fig:sto-first-crystal {fig=p2-10-first-crystal width=1}
+The hill in front of the first crystal. A crystal that is smaller than the one at the top falls apart more easily than it grows. On a grain of dust some of the surface is saved, and the hill is low. A sketch of the idea: the curves have no numbers and belong to no salt.
+:::
+
+Above 1 a solid *can* form. Far above 1, as in the glass with the drop of silver nitrate, you do not wait long.
 
 And below 1? There is no such waiting room on that side. In water with $\Omega$ below 1 no stone lasts for ever. To drink much is the plainest use of it: twice the water halves both ions, and the product falls to a quarter.
 

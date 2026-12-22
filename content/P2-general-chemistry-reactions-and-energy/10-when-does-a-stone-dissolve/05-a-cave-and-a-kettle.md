@@ -16,13 +16,17 @@ Read it to the right, and you have the birth of a cave. The proton that the carb
 
 Read it to the left, and you have a stalactite. The drop comes out of its crack into a hall where the air has less carbon dioxide. Gas goes out of the drop. The reaction turns round, and stone comes back. No water has to dry up for this. @fig:sto-cave-map follows one drop on its way.
 
-::: figure fig:sto-cave-map {fig=p2-10-cave-map width=1}
+::: figure fig:sto-cave-map {fig=p2-10-cave-map width=1 interactive=cave-map}
 A drop on its way through a hill, with the pressure of carbon dioxide around it, its pH, and the limestone that a litre of such water holds. The values are computed below for 25 °C, and the air in this cave is as fresh as the air outside. The pH of 4.9 in the soil comes only from the gas, like that of clean rain in Chapter 8.
 :::
 
 ## Six facts for six unknowns {#sec:sto-six}
 
-How much stone does the drop carry? In water with limestone and carbon dioxide there are $\ce{CO2}$, $\ce{HCO3-}$, $\ce{CO3^2-}$, $\ce{Ca^2+}$, $\ce{H3O+}$ and $\ce{OH-}$. Six unknown concentrations look like a wall. But you know a fact about each of them, and all six can be written with one unknown, $h$.
+How much stone does the drop carry? In water with limestone and carbon dioxide there are $\ce{CO2}$, $\ce{HCO3-}$, $\ce{CO3^2-}$, $\ce{Ca^2+}$, $\ce{H3O+}$ and $\ce{OH-}$. Six unknown concentrations look like a wall. But you know a fact about each of them, and all six can be written with one unknown, $h$. @fig:sto-six-facts shows which fact leads to which ion.
+
+::: figure fig:sto-six-facts {fig=p2-10-six-facts width=1}
+The six facts as a map. The numbers are those of the derivation below. The gas gives the first concentration, and each arrow gives the next one. Then the charge has to agree, and this fixes $h$.
+:::
 
 ::: derivation der:sto-calcite-co2 (Limestone under carbon dioxide)
 The gas has the pressure $p$, in bar, and does not run out. All concentrations are divided by \qty{1}{mol/L}.
@@ -133,12 +137,16 @@ A stalactite of one metre hangs in many show caves. How old is it? The theory of
 
 *The offer.* With 90 mg from each litre, the water could leave $35\,000 \times 0.090 = 3200$ g.
 
-So only about 7 percent of the offer stays on the stalactite. The rest drips off with the water, and a stalagmite grows below. At 1 cm in a century, one metre takes ten thousand years.
+So only about 7 percent of the offer stays on the stalactite (@fig:sto-seven). The rest drips off with the water, and a stalagmite grows below. At 1 cm in a century, one metre takes ten thousand years.
+:::
+
+::: figure fig:sto-seven {fig=p2-10-seven-of-a-hundred width=0.95}
+One century at the tip of a stalactite, from the numbers of the example. Each small square is a hundredth of the stone that the water could leave.
 :::
 
 A stalagmite can be much faster. The one in Gibraltar grew by 0.9 mm each year. Can you see that as atoms? In a crystal of calcite, layers of calcium ions and layers of carbonate ions follow each other, 142 pm apart (@fig:sto-calcite). So a pair of layers is 284 pm high. In one year $0.9 \times 10^{-3}/(284 \times 10^{-12}) = 3.2$ million pairs of layers came down. A year has 32 million seconds. If the crystal grew along this direction, one pair of layers was finished every ten seconds, for fifty years.
 
-::: figure fig:sto-calcite {fig=p2-10-calcite-3d width=1}
+::: figure fig:sto-calcite {fig=p2-10-calcite-3d width=1 interactive=calcite-3d}
 A piece of a calcite crystal from the side, drawn from the entry 7020139 of the Crystallography Open Database [@cod7020139]. The layers of calcium and carbonate lie flat. The flat carbonate ions turn by half a turn from one layer to the next.
 :::
 

@@ -1,0 +1,51 @@
+# P2, chapter 10. One drop from the rain through the soil and the limestone into the cave. The reader chooses the place of the
+# drop and the carbon dioxide of the soil. The balance is that of cave() in figs/P2/_p2_10.py: calcite, carbon dioxide and
+# water at 25 degrees, and the ions ignore each other. The still picture is figs/P2/p2-10-cave-map.py.
+inputs:
+  - key: at
+    label: {en: "Place: 1 rain, 2 soil, 3 rock, 4 cave", vi: "Vị trí: 1 mưa, 2 đất, 3 đá, 4 hang"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: soil
+    label: {en: "Carbon dioxide in the soil air (%)", vi: "Carbon dioxide trong không khí của đất (%)"}
+    min: 0.1
+    max: 5
+    step: 0.1
+    start: 1
+readout:
+  - key: ph
+    label: {en: "pH of the drop here", vi: "pH của giọt nước ở đây"}
+    unit: ""
+    digits: 1
+  - key: held
+    label: {en: "Limestone in it", vi: "Đá vôi hoà tan trong nước"}
+    unit: "mg/L"
+    digits: 0
+  - key: left
+    label: {en: "Limestone that it leaves in the cave", vi: "Đá vôi để lại trong hang"}
+    unit: "mg/L"
+    digits: 0
+say:
+  rain:
+    en: "Rain has met only the thin carbon dioxide of the open air. It is a weak acid and holds no stone."
+    vi: "Nước mưa mới chỉ gặp lượng carbon dioxide ít ỏi của không khí ngoài trời. Nó là axit yếu và chưa mang theo đá."
+  soil:
+    en: "Roots and small living things fill the soil with carbon dioxide. The drop takes it up and becomes a little more acid."
+    vi: "Rễ cây và các sinh vật nhỏ thải carbon dioxide vào đất. Giọt nước hoà tan khí này và có tính axit mạnh hơn một chút."
+  rock:
+    en: "The acid takes limestone until the water is full. The more gas in the soil, the more stone goes along."
+    vi: "Axit hoà tan đá vôi cho đến khi nước bão hoà. Đất càng nhiều khí thì nước càng mang theo nhiều đá."
+  cave:
+    en: "The air of the cave has little carbon dioxide. Gas leaves the drop, the pH rises, and the extra stone stays in the cave."
+    vi: "Không khí trong hang có ít carbon dioxide. Khí thoát khỏi giọt nước, pH tăng, và phần đá dư ở lại trong hang."
+checks:
+  - in: {at: 1, soil: 1}
+    out: {ph: 5.59837535480105, held: 0, say: rain}
+  - in: {at: 2, soil: 1}
+    out: {ph: 4.91, held: 0, say: soil}
+  - in: {at: 3, soil: 1}
+    out: {ph: 7.26342178950288, held: 139.1704752311347, left: 90.34674045362338, say: rock}
+  - in: {at: 4, soil: 5}
+    out: {ph: 8.179255200545544, held: 48.82373477751131, left: 188.96505684351558, say: cave}
