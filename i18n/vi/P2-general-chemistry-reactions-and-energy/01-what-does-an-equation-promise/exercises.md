@@ -28,7 +28,7 @@ Bạn cho 3,0 g baking soda vào một cốc nước có nhiều citric acid. C�
 Hai hộp trong @fig:eqp-problem-read-the-box cho thấy một phản ứng của nitrogen monoxide (nitơ monoxit), $\ce{NO}$, trong không khí. Hãy viết phương trình của nó. Phương trình của bạn đã xảy ra bao nhiêu lần?
 
 ::: figure fig:eqp-problem-read-the-box {fig=p2-01-problem-read-the-box width=0.8}
-Trước và sau. Nitrogen có vạch, oxygen có chấm trắng.
+Trước và sau. Nitơ có vạch, oxygen có chấm trắng.
 :::
 :::
 
