@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure f4-11-tartaric-three from figs/F4/f4-11-tartaric-three.py, function tartaric_three; fig:han-tartaric -->
-<metadata id="m3-figure">{"name": "f4-11-tartaric-three", "source": "figs/F4/f4-11-tartaric-three.py", "function": "tartaric_three", "labels": ["fig:han-tartaric"], "sha256": "f4bcc7960844abddf8a5c1544ccabc3daaf6b61c48f8f4b29d9a616e513fa11e", "kind": "structure", "alt": "Four crosses with COOH above and below. First OH right then left, R and R. Second OH left then right, S and S. Third both OH right, R and S. Fourth both OH left, S and R. A dashed line runs through the middle of the last two, and an arrow says that half a turn on the paper leads from one to the other."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-tartaric-three", "source": "figs/F4/f4-11-tartaric-three.py", "function": "tartaric_three", "labels": ["fig:han-tartaric"], "sha256": "794d2eef33c52d23ac9ceb875f5411cccca65156c7a4245a535cc4251a1420a2", "kind": "structure", "alt": "Four crosses with COOH above and below. First OH right then left, R and R. Second OH left then right, S and S. Third both OH right, R and S. Fourth both OH left, S and R. A dashed line runs through the middle of the last two, and an arrow says that half a turn on the paper leads from one to the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

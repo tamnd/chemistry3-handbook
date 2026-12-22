@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="163.52pt" viewBox="0 0 311.12 163.52">
 <!-- figure f4-11-meso-model from figs/F4/f4-11-meso-model.py, function meso_model; fig:han-meso-model -->
-<metadata id="m3-figure">{"name": "f4-11-meso-model", "source": "figs/F4/f4-11-meso-model.py", "function": "meso_model", "labels": ["fig:han-meso-model"], "sha256": "fde46fe100c80cafdce62ebcd084d158375364a226f3be7c46e64737c8c7b0b0", "kind": "molecule-3d", "alt": "A model of meso-tartaric acid. An upright dashed line runs through the middle of the bond between carbon 2 and carbon 3. Each atom at the left has the same atom at the right, at the same distance from the line. The left centre is R and the right one is S."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-meso-model", "source": "figs/F4/f4-11-meso-model.py", "function": "meso_model", "labels": ["fig:han-meso-model"], "sha256": "0b6e036f2ccbc1cf432fe2525c6260ddaff3d7bd13ae220823f6431cd81dedac", "kind": "molecule-3d", "alt": "A model of meso-tartaric acid. An upright dashed line runs through the middle of the bond between carbon 2 and carbon 3. Each atom at the left has the same atom at the right, at the same distance from the line. The left centre is R and the right one is S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

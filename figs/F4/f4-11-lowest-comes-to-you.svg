@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f4-11-lowest-comes-to-you from figs/F4/f4-11-lowest-comes-to-you.py, function lowest_comes; fig:han-three-cases -->
-<metadata id="m3-figure">{"name": "f4-11-lowest-comes-to-you", "source": "figs/F4/f4-11-lowest-comes-to-you.py", "function": "lowest_comes", "labels": ["fig:han-three-cases"], "sha256": "6d7d665dbb312ab584574d01a66c4fe5a8c3bf43b23fb0e0cc946b2ea9db6f0b", "kind": "drawing", "alt": "Lactic acid in three positions, with the ranks. In the first H is on the broken wedge: the way from 1 over 2 to 3 goes against the clock, and the letter is S. In the second H is on the full wedge: the way goes with the clock, and the letter is S again. In the third H is on a plain line. It changes places with OH on the broken wedge, the way then goes with the clock, and the letter is S."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-lowest-comes-to-you", "source": "figs/F4/f4-11-lowest-comes-to-you.py", "function": "lowest_comes", "labels": ["fig:han-three-cases"], "sha256": "1fbf703cf143fad80b847e238e705c64c979ae91a6dbf8cef1d68498caed664d", "kind": "drawing", "alt": "Lactic acid in three positions, with the ranks. In the first H is on the broken wedge: the way from 1 over 2 to 3 goes against the clock, and the letter is S. In the second H is on the full wedge: the way goes with the clock, and the letter is S again. In the third H is on a plain line. It changes places with OH on the broken wedge, the way then goes with the clock, and the letter is S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

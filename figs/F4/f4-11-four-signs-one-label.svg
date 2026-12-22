@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f4-11-four-signs-one-label from figs/F4/f4-11-four-signs-one-label.py, function four_signs; fig:han-label -->
-<metadata id="m3-figure">{"name": "f4-11-four-signs-one-label", "source": "figs/F4/f4-11-four-signs-one-label.py", "function": "four_signs", "labels": ["fig:han-label"], "sha256": "d71071ecb6621ebbd19f35b77b82217ee5cdffcea3eae20460912d3e17c2c46a", "kind": "drawing", "alt": "A label with two lines: alpha-D-(+)-glucose, and (2S,3R,4S,5S,6R)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol. Alpha leads to the question: where is the OH that the ring made? D: on which side is the lowest rung, compared with glyceraldehyde? Plus: which way does it turn light? The five letters: which way does each centre turn, by the tournament?"}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-four-signs-one-label", "source": "figs/F4/f4-11-four-signs-one-label.py", "function": "four_signs", "labels": ["fig:han-label"], "sha256": "b9f41b3cd4f3adf6dbd4f888e9f246397fc6ae4996e9afeaa5191cf1c9b18ccd", "kind": "drawing", "alt": "A label with two lines: alpha-D-(+)-glucose, and (2S,3R,4S,5S,6R)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol. Alpha leads to the question: where is the OH that the ring made? D: on which side is the lowest rung, compared with glyceraldehyde? Plus: which way does it turn light? The five letters: which way does each centre turn, by the tournament?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
