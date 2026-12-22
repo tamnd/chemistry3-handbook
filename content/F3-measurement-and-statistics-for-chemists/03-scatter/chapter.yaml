@@ -2,6 +2,6 @@ title: Scatter
 budget: 46
 concepts: [histogram, standard-deviation, normal-distribution, standard-deviation-of-the-mean]
 figures: [f3-03-opening, f3-03-dots-and-bars, f3-03-counts-of-magnesium, f3-03-growing-histogram, f3-03-three-bins, f3-03-balance-point, f3-03-distances, f3-03-squares-of-distances, f3-03-two-value-world, f3-03-sample-mean-is-too-near, f3-03-three-views-scatter, f3-03-coins-as-causes, f3-03-ten-coins, f3-03-bars-to-bell, f3-03-areas-of-the-bell, f3-03-magnesium-and-the-bell, f3-03-not-every-heap-is-a-bell, f3-03-products-cancel, f3-03-means-of-four, f3-03-root-of-n, f3-03-price-of-a-digit, f3-03-running-mean, f3-03-s-from-three, f3-03-s-gets-better, f3-03-eight-packages, f3-03-foretold-and-found, f3-03-shared-push, f3-03-twice-or-mean, f3-03-lab-syringe, f3-03-lab-mark, f3-03-lab-result, f3-03-lab-tens, f3-03-lab-halves, f3-03-summary-map, f3-03-problem-which-is-wider, f3-03-problem-class-of-paper, f3-03-problem-range-of-ten, f3-03-problem-which-crowd, f3-03-problem-two-hills]
-sims: []
+sims: [spread-of-s]
 data: [youden-sp672, euro-coins-2006]
 sources: [youden1984, jcgm2008, shkedy2006, volkwyn2008, lubben1996, tversky1971, poisoncontrolbattery2026]
