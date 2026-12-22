@@ -24,7 +24,7 @@ Names can be turned into lines too. The free program OPSIN reads a systematic na
 
 ## Where it goes
 
-Chapter 13 takes the codes outside, to labels, packets and old bottles. In volume F5 you use a program that reads and writes these lines for you. Volume F9 opens the program: how it finds the rings, how it numbers the atoms without trying billions of ways, and how it searches a hundred million compounds for a piece of a molecule.
+Chapter 13 takes the codes outside, to labels, packets and old bottles. In Volume F5 you use a program that reads and writes these lines for you. Volume F9 opens the program: how it finds the rings, how it numbers the atoms without trying billions of ways, and how it searches a hundred million compounds for a piece of a molecule.
 
 ## Other books
 
