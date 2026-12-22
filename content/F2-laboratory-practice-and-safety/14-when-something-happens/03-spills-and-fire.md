@@ -22,7 +22,7 @@ The order after a spill. The floor is in the last picture.
 
 *Step back.* A liquid runs on, and its vapour spreads without being seen. Over a puddle of acetone nearly a quarter of the air can be acetone, as you saw in @fig:eha-near-and-far. If much of a liquid has run out that burns, or whose vapour does harm, a step back is not enough. Then everybody goes out of the room, the last one closes the door, and nobody presses a switch, because a switch can give a spark.
 
-*Look after people.* Somebody who is wet rinses at once with a lot of running water, as in @sec:eha-minutes. Another person calls the emergency number or the poison centre while the water runs, and the rinsing does not stop until they say so. Nobody wipes a floor while a person needs help. What else is done for this person belongs to the part of the chapter that is still missing.
+*Look after people.* If a substance has got on the skin or into an eye, the sentence of @sec:lbl-what-you-do and @sec:eha-minutes counts: rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. Nobody wipes a floor while a person needs help. What else is done for this person belongs to the part of the chapter that is still missing.
 
 *Then the thing.* The person in charge of the room hears what has happened and decides who does something about the floor. Often that is nobody in the room.
 
@@ -117,7 +117,7 @@ Running, and then the three steps of the rule: stop, drop with the hands over th
 
 Flames climb. On a person who stands or runs, they climb from the coat to the face, and running gives them more air. On a person who lies on the floor there is nothing above them to climb. The rolling presses the cloth against the floor, and the air is shut out.
 
-Many laboratories have a shower. The MIT names it as the better way, but only when it is no more than five feet away, about 1.5 m [@mitfire2026]. That is two steps. For everybody else in the room the floor is nearer. When the flames are out, the burn is cooled at once with running water, as @sec:air-coat-missing says, and somebody else calls the emergency number while the water runs.
+Many laboratories have a shower. The MIT names it as the better way, but only when it is no more than five feet away, about 1.5 m [@mitfire2026]. That is two steps. For everybody else in the room the floor is nearer. When the fire is out, the rule in @sec:air-coat-missing goes on: cool the burn at once under cool running water for 20 minutes, and not with ice, while somebody else calls the emergency number. Cloth that sticks to the skin stays where it is [@nhsburns2026; @redcrossburns2026].
 
 ## Everybody is outside {#sec:emg-outside}
 
