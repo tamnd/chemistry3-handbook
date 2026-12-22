@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="155.81pt" viewBox="0 0 302.5 155.81">
 <!-- figure p1-09-cut-the-outer-ions from figs/P1/p1-09-cut-the-outer-ions.py, function cut_the_outer_ions; fig:bon-cut-the-outer-ions -->
-<metadata id="m3-figure">{"name": "p1-09-cut-the-outer-ions", "source": "figs/P1/p1-09-cut-the-outer-ions.py", "function": "cut_the_outer_ions", "labels": ["fig:bon-cut-the-outer-ions"], "sha256": "f1cbef994a2c366dd82eb0ec8235f35c332f4534852cb4e6bbba7613495fa0a2", "kind": "crystal", "alt": "Two square layers of the smallest cube of salt, with nine ions each. Middle layer: a whole ion in the centre with the share 1, four ions cut in half by the sides with the share one half, four corners with one quarter. Top layer: the ion in the centre has one half, the four at the sides one quarter, the four corners one eighth."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-cut-the-outer-ions", "source": "figs/P1/p1-09-cut-the-outer-ions.py", "function": "cut_the_outer_ions", "labels": ["fig:bon-cut-the-outer-ions"], "sha256": "30f85868295350680b6492fd80b4e8fc8db6af642d74f0ec31a40e86a390e7f9", "kind": "crystal", "alt": "Two square layers of the smallest cube of salt, with nine ions each. Middle layer: a whole ion in the centre with the share 1, four ions cut in half by the sides with the share one half, four corners with one quarter. Top layer: the ion in the centre has one half, the four at the sides one quarter, the four corners one eighth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

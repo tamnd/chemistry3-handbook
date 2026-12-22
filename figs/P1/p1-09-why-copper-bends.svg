@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.6pt" height="92.12pt" viewBox="0 0 380.6 92.12">
 <!-- figure p1-09-why-copper-bends from figs/P1/p1-09-why-copper-bends.py, function why_copper_bends; fig:bon-why-copper-bends -->
-<metadata id="m3-figure">{"name": "p1-09-why-copper-bends", "source": "figs/P1/p1-09-why-copper-bends.py", "function": "why_copper_bends", "labels": ["fig:bon-why-copper-bends"], "sha256": "0167a05aa2d0db769d8ec1291e44721c7af1ea06efc17e104cf6e173cda841de", "kind": "crystal", "alt": "Four rows of copper cores in three moments, in a pale field for the pool of electrons. In each row the balls sit in the gaps of the row below. First the piece is whole. Then the upper two rows are half a step to the right and ride over the lower ones. Then they have moved by one whole atom and sit in the gaps again. The pattern is the same as at the start, with one step at each side."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-why-copper-bends", "source": "figs/P1/p1-09-why-copper-bends.py", "function": "why_copper_bends", "labels": ["fig:bon-why-copper-bends"], "sha256": "860b9959c444e3b8889f33a20ecb824c2e4d53aa5eecced2b67bae9b525957ba", "kind": "crystal", "alt": "Four rows of copper cores in three moments, in a pale field for the pool of electrons. In each row the balls sit in the gaps of the row below. First the piece is whole. Then the upper two rows are half a step to the right and ride over the lower ones. Then they have moved by one whole atom and sit in the gaps again. The pattern is the same as at the start, with one step at each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

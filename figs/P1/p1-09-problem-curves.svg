@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.67pt" height="164.41pt" viewBox="0 0 283.67 164.41">
 <!-- figure p1-09-problem-curves from figs/P1/p1-09-problem-curves.py, function problem_curves; fig:bon-problem-curves -->
-<metadata id="m3-figure">{"name": "p1-09-problem-curves", "source": "figs/P1/p1-09-problem-curves.py", "function": "problem_curves", "labels": ["fig:bon-problem-curves"], "sha256": "55decc36dd7d941fe1a9ba4467cd7062cbe5ff40056aa43ad89e7f0f883ea9e1", "kind": "graph", "alt": "Two curves of the energy of two atoms against their distance. Curve A has its lowest point at 121 pm and about 500 kJ/mol below zero. Curve B has its lowest point at 199 pm and about 245 kJ/mol below zero."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-problem-curves", "source": "figs/P1/p1-09-problem-curves.py", "function": "problem_curves", "labels": ["fig:bon-problem-curves"], "sha256": "0e85e60e3edea1e5af91d2972bc1f2e47ca95dcdab82167903a375602588213b", "kind": "graph", "alt": "Two curves of the energy of two atoms against their distance. Curve A has its lowest point at 121 pm and about 500 kJ/mol below zero. Curve B has its lowest point at 199 pm and about 245 kJ/mol below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
