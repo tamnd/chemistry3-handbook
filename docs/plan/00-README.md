@@ -78,7 +78,7 @@ Each other file follows these. A change to one of them is a change to this file 
 
 **D18. Releases are regular.** A patch release goes out about once a day when something changed, with the PDF and the EPUB of every volume that changed, in both languages. A minor release ends a milestone. The release does not wait for the last small fix.
 
-**D19. English and Vietnamese from the start.** English is the source. Each chapter gets its Vietnamese text in the same pull request. A glossary fixes one Vietnamese word for each term, and the names of the elements and compounds follow the IUPAC style of the Vietnamese school programme of 2018 (47-languages.md).
+**D19. English and Vietnamese from the start.** English is the source. Each chapter gets its Vietnamese text in a pull request that follows the English one, and a volume is not complete without it. A glossary fixes one Vietnamese word for each term, and the names of the elements and compounds follow the IUPAC style of the Vietnamese school programme of 2018 (47-languages.md).
 
 **D20. Research is dated.** Each graduate and research volume has `state: YYYY-MM`, the month when its survey of the literature closed. The yearly review renews it. A claim that fails later is corrected in the next release with a note.
 

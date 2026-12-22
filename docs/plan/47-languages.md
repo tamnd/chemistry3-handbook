@@ -1,11 +1,11 @@
 # Languages
 
-English is the source text, and each chapter is written in English and Vietnamese in the same pull request (D19). The system is that of the sister projects. This file gives what is special in chemistry: the names of elements and compounds, which changed in Vietnamese schools with the programme of 2018.
+English is the source text, and each chapter gets its Vietnamese text in a pull request that follows the English one (D19). The system is that of the sister projects. This file gives what is special in chemistry: the names of elements and compounds, which changed in Vietnamese schools with the programme of 2018.
 
 ## The order of work
 
 1. A chapter is written in English in `content/<volume>/<chapter>/`.
-2. In the same pull request the Vietnamese text is written in `i18n/vi/...` with the same file names. Each file names its English source and its hash.
+2. When the English text of the chapter is complete and read, the Vietnamese text is written in `i18n/vi/...` with the same file names. Each file names its English source and its hash.
 3. The Vietnamese text is written for a Vietnamese reader, not word for word. The structure is the same: the same blocks, labels, equations, figures and problems in the same order, and `chb check --lang vi` compares them. An example can change its setting where the English one means nothing in Vietnam (a bus fare, a dish, a plant), with the same numbers.
 4. A fix that changes the meaning changes both languages in one pull request.
 5. A volume whose Vietnamese text is not complete goes out in English, and the release notes say so. It does not stop the release.
