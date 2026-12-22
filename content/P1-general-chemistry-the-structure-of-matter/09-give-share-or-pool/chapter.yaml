@@ -3,4 +3,5 @@ budget: 30
 concepts: [covalent-bond, bond-length, bond-energy, ionic-bond]
 figures: [p1-09-opening, p1-09-valley-of-two-atoms, p1-09-three-parts-of-the-curve, p1-09-where-the-cloud-goes, p1-09-length-and-depth, p1-09-stick-in-the-mud, p1-09-three-views-flame, p1-09-flame-ledger, p1-09-broken-bond-pays-not, p1-09-three-views-salt-crystal, p1-09-electron-moves-over, p1-09-crossing-distance, p1-09-row-of-ions, p1-09-count-six-neighbours, p1-09-cubes-that-close, p1-09-pays-for-everything, p1-09-why-salt-breaks, p1-09-ions-that-can-walk]
 sources: [coll2003, cooper2013, cox1989, kramida2024, linstrom2026, liu2009, pachucki2010, swanson1953, taber2012, wagman1968]
+sims: [salt-sum]
 data: [pachucki-2010, h2-cloud]

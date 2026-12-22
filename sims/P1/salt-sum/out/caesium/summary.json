@@ -1,0 +1,11 @@
+{
+  "balls_highest": 15.0612,
+  "balls_lowest": -11.6883,
+  "charge": 1,
+  "command": "go run ./P1/salt-sum -lattice caesium -cubes 10 -balls 8 -charge 1 -distance 282 -out DIR",
+  "distance_pm": 282,
+  "energy_kJ_per_mol": 868.62,
+  "last_cube": 3.119695,
+  "lattice": "caesium",
+  "mean_of_two_cubes": 1.763065
+}
