@@ -40,7 +40,7 @@ At the start of this chapter somebody wanted to multiply. Heat capacity times th
 
 There is. Think of the area under the curve as water in a narrow tank. Let it settle. The hills sink, the valleys fill, and the surface comes to rest at one height. The width is the same and the area is the same. This height is the mean.
 
-::: definition def:are-mean (The mean of a curve)
+::: definition def:are-mean (The mean of a curve) {lean="none: a definition, with nothing to prove"}
 The mean of a quantity $f$ from $a$ to $b$ is the height of the rectangle that is as wide as the way from $a$ to $b$ and has the same area as the curve:
 $$ \bar f = \frac{1}{b - a}\int_a^b f\,\mathrm{d}x. $$ {#eq:are-mean}
 :::
@@ -73,7 +73,7 @@ Twenty lives as bars, the longest at the bottom. The bars are drawn as the decay
 
 So the sum of all lives is the area under the curve $N = N_0\,\mathrm{e}^{-kt}$. By @eq:are-endless it is $N_0/k$, and for each nucleus this is $1/k$.
 
-::: definition def:are-mean-life (Mean life)
+::: definition def:are-mean-life (Mean life) {lean="none: a definition, with nothing to prove"}
 The **mean life** $\tau$ of something that decays with the rate constant $k$ is the mean of the times that its members last:
 $$ \tau = \frac{1}{k}. $$ {#eq:are-mean-life}
 :::

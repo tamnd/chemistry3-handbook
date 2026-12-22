@@ -26,7 +26,7 @@ The numbers climb, but they do not climb for ever. They settle at 834.2. So 165.
 
 This way of cutting works for every speed that is a fixed share of what is there. It would be good to do it once and for all. So take the simplest case. Something grows with a speed of 100 % per day, and we start with one piece of it. @fig:lgs-steps-to-e shows what the cutting does.
 
-::: derivation der:lgs-e (Growth in ever smaller steps)
+::: derivation der:lgs-e (Growth in ever smaller steps) {lean="none: the library Mathlib has this limit"}
 *One step.* The whole day at the speed of its start: 1 becomes $1 + 1 = 2$.
 
 *Two steps.* Each half day adds a half of what is there. The factor is $1 + \frac12$, and it comes twice: $1.5^2 = 2.25$.
@@ -80,7 +80,7 @@ and the speed stands openly in the exponent. In $\mathrm{e}^{-0.1813\,t/\mathrm{
 
 Each base has its own question. For the base 10 it was "ten to which power is this?" For the base $\mathrm{e}$ it is "$\mathrm{e}$ to which power is this?"
 
-::: definition def:lgs-ln (Natural logarithm)
+::: definition def:lgs-ln (Natural logarithm) {lean="none: a definition, with nothing to prove"}
 The **natural logarithm** of a positive number $x$ is the exponent that turns $\mathrm{e}$ into $x$. It is written $\ln x$:
 $$ y = \ln x \qquad\text{means}\qquad \mathrm{e}^y = x. $$
 :::
@@ -89,7 +89,7 @@ So $\ln \mathrm{e} = 1$, $\ln 1 = 0$, and $\ln \mathrm{e}^{-3} = -3$. You have t
 
 You also have to buy no second ruler. The two kinds of logarithm are the same ruler with two sorts of marks, like a ruler with inches along one edge and centimetres along the other (@fig:lgs-two-bases).
 
-::: derivation der:lgs-change-of-base (From one logarithm to the other)
+::: derivation der:lgs-change-of-base (From one logarithm to the other) {lean="none: the library Mathlib has this rule"}
 How long is one step of ten, measured in steps of $\mathrm{e}$? This is the question "$\mathrm{e}$ to which power is 10?", and a calculator gives
 $$ \ln 10 = 2.302585. $$
 
@@ -126,7 +126,7 @@ Thirty-two atoms and five half-lives. The picture is tidier than nature. With so
 
 After $n$ half-lives the share that is left is $\left(\frac12\right)^n$. This is the way to think, and $\mathrm{e}^{-kt}$ is the way to calculate. The two must be the same curve.
 
-::: derivation der:lgs-half-life (From the constant to the half-life)
+::: derivation der:lgs-half-life (From the constant to the half-life) {lean="none: the statement for a decay is der:fas-half-life in volume P2"}
 After one half-life $t_{1/2}$, half is left. Put that into @eq:lgs-decay:
 $$ \frac12 = \mathrm{e}^{-k t_{1/2}}. $$
 
