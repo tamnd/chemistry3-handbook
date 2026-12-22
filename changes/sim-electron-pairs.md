@@ -1,2 +1,0 @@
-- Added: the simulation `electron-pairs`, points on a sphere that push each other apart, as a first guess for the shape of a molecule.
-- Added: the simulation `isotope-pattern` has its place in P1, Section 4.5, with three things to change.

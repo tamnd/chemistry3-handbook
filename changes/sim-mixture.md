@@ -1,2 +1,0 @@
-- Added: the simulation `mixture` for P2, Chapter 5: the mixture at which reactions stop, from their constants K.
-- Added: the shared package `chem/eq` for the simulations: equilibrium by bisection on the extent.

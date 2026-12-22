@@ -1,1 +1,0 @@
-- Added: "The Way Over the Hill", Section 7.3 "A cycle": how iodide takes part and comes back, and how to tell a catalyst from an intermediate, with 5 figures. Two of them move.

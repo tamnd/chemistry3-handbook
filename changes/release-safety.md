@@ -1,1 +1,0 @@
-- Safety: No release goes out while an issue with the label `safety` is open, and somebody reads the new text for safety before each release.

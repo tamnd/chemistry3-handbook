@@ -1,1 +1,0 @@
-- Fixed: P2, Chapter 12: repairs after the second reading. The electrons in the joint of the Statue of Liberty cross where the metals touch. Aluminium stands above hydrogen on the ladder, and the loss of 5 electrons in 100 is counted. Each reaction equation has its state symbols.

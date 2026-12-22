@@ -1,1 +1,0 @@
-- Added: The detailed plan of F4, "The Language of Chemistry": 13 chapters with their sections, worked numbers, figures, labs, problems and sources, the 60 substances of the milestone, and a graph that says which chapters can be written at the same time.
