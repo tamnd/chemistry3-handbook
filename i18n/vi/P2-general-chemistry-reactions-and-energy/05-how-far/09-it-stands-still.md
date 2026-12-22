@@ -45,7 +45,7 @@ Hai tốc độ của một phản ứng thu nhiệt $\ce{A <=> B}$. Ở vạch 
 ## Hằng số làm gì {#sec:far-wrong-constant}
 
 ::: misconception mis:far-k-shifts (Thêm chất phản ứng thì K lớn lên)
-*"Thêm iodine thì có thêm $\ce{HI}$, vậy $K$ tăng."* Hỗn hợp thay đổi, còn $K$ giữ nguyên. Lúc cuối, bình thứ ba của @sec:far-one-unknown có các lượng khác với hai bình đầu, vậy mà nó cũng cho 55. Khi thêm iodine, $Q_\mathrm{r}$ tụt xuống dưới $K$, và phản ứng chạy cho đến khi $Q_\mathrm{r}$ về lại đúng $K$ *cũ* (@fig:far-k-comes-back). Trong tất cả những gì bạn có thể làm với một hỗn hợp, chỉ một nhiệt độ khác mới cho một $K$ khác.
+*"Thêm iodine thì có thêm $\ce{HI}$, vậy $K$ tăng."* Hỗn hợp thay đổi, còn $K$ giữ nguyên. Lúc cuối, bình thứ ba của @sec:far-one-unknown có các lượng khác với hai bình đầu, vậy mà nó cũng cho 55. Khi thêm iodine, $Q_\mathrm{r}$ tụt xuống dưới $K$, và phản ứng tiếp diễn cho đến khi $Q_\mathrm{r}$ về lại đúng $K$ *cũ* (@fig:far-k-comes-back). Trong tất cả những gì bạn có thể làm với một hỗn hợp, chỉ một nhiệt độ khác mới cho một $K$ khác.
 :::
 
 ::: figure fig:far-k-comes-back {fig=p2-05-k-comes-back width=1}

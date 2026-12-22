@@ -28,13 +28,13 @@ Trong một hỗn hợp, mỗi khí có cả cái bình cho riêng mình, như t
 ## Phương trình của cả chương {#sec:far-equation}
 
 ::: derivation der:far-k-gibbs (Từ năng lượng Gibbs đến hằng số)
-Lấy phản ứng tổng quát $a\,\mathrm{A} + b\,\mathrm{B} \rightleftharpoons c\,\mathrm{C} + d\,\mathrm{D}$ của các khí trong một hỗn hợp lớn, và cho một mol của nó xảy ra. Hỗn hợp lớn đến mức các áp suất vẫn như cũ. Độ biến thiên của $G$ là của các sản phẩm trừ đi của các chất phản ứng, và mỗi chất mang theo số hạng $RT\ln p$ của mình, với $p$ tính bằng bar:
+Lấy phản ứng tổng quát $a\,\mathrm{A} + b\,\mathrm{B} \rightleftharpoons c\,\mathrm{C} + d\,\mathrm{D}$ của các khí trong một hỗn hợp lớn, và cho nó xảy ra với độ tiến triển một mol. Hỗn hợp lớn đến mức các áp suất vẫn như cũ. Độ biến thiên của $G$ là của các sản phẩm trừ đi của các chất phản ứng, và mỗi chất mang theo số hạng $RT\ln p$ của mình, với $p$ tính bằng bar:
 $$ \Delta G = \Delta G^\circ + RT\,(c\ln p_\mathrm{C} + d\ln p_\mathrm{D} - a \ln p_\mathrm{A} - b \ln p_\mathrm{B}). $$
 Một thừa số đứng trước logarit là một số mũ ở bên trong, và tổng các logarit là logarit của tích. Dấu ngoặc bằng
 $$ \ln \frac{p_\mathrm{C}^c\,p_\mathrm{D}^d}{p_\mathrm{A}^a\,p_\mathrm{B}^b} = \ln Q_\mathrm{r}. $$
 Vậy với mỗi hỗn hợp
 $$ \Delta G = \Delta G^\circ + RT \ln Q_\mathrm{r}. $$ {#eq:far-gibbs-quotient}
-Chừng nào $\Delta G$ còn âm thì phản ứng còn đi sang phải. Khi nó dương thì phản ứng đi sang trái. Lúc cuối, không chiều nào còn là xuống dốc, nên $\Delta G = 0$, và khi ấy $Q_\mathrm{r}$ là $K$:
+Chừng nào $\Delta G$ còn âm thì phản ứng còn đi sang phải. Khi nó dương thì phản ứng đi sang trái. Lúc cuối, không còn chiều nào là xuống dốc nữa, nên $\Delta G = 0$, và khi ấy $Q_\mathrm{r}$ là $K$:
 $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#eq:far-gibbs-constant}
 :::
 
@@ -48,7 +48,7 @@ $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#
 Độ biến thiên năng lượng Gibbs của phản ứng tách $\ce{N2O4}$ ở 25 °C, cho mỗi thương số. Hai chấm màu là hai hỗn hợp của @ex:far-which-way. Khi thương số bằng 1 thì giá trị là $\Delta G^\circ$.
 :::
 
-Phương trình này trả lời hai câu hỏi cũ. Mục 5.2 lấy dạng kì lạ của $Q_\mathrm{r}$, có tích và có số mũ, từ thí nghiệm. Bây giờ bạn thấy nó từ đâu ra. Mỗi phân tử đếm số chỗ của mình, các logarit cộng lại, và các hệ số trở thành số mũ. Còn Mục 4.5 hỏi vòng tròn nhỏ giấu điều gì. Nó giấu số hạng $RT\ln Q_\mathrm{r}$, số hạng này chỉ bằng không nếu mọi chất đều ở 1 bar hay 1 mol/L.
+Phương trình này trả lời hai câu hỏi cũ. Ở @sec:far-power, ta đã rút ra từ thí nghiệm dạng kì lạ của $Q_\mathrm{r}$, có tích và có số mũ. Bây giờ bạn thấy nó từ đâu ra. Mỗi phân tử đếm số chỗ của mình, các logarit cộng lại, và các hệ số trở thành số mũ. Còn @sec:why-gibbs-limits hỏi vòng tròn nhỏ giấu điều gì. Nó giấu số hạng $RT\ln Q_\mathrm{r}$, số hạng này chỉ bằng không nếu mọi chất đều ở 1 bar hay 1 mol/L.
 
 ::: example ex:far-n2o4 (Khí nâu từ một bảng số)
 Với phản ứng
@@ -76,7 +76,7 @@ Bảng cho 1,70 kJ/mol với $\ce{HI}$ và 19,33 kJ/mol với $\ce{I2(g)}$, còn
 $$ \Delta G^\circ = (2 \times \qty{1.70}{} - \qty{19.33}{})\ \unit{kJ/mol} = \qty{-15.93}{kJ/mol}, $$
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
 $$ K = \mathrm{e}^{\qty{15.93}{}/\qty{2.479}{}} = 618. $$
-Bắt đầu với mỗi khí một mol, cách làm ở @sec:far-one-unknown dẫn đến $x = 0{,}926$, tức là 1,85 mol $\ce{HI}$. Ở 700 K, lúc cuối là 1,58 mol. Vậy $K$ thay đổi theo nhiệt độ, và Mục 5.5 tìm ra nó thay đổi thế nào. Ở 25 °C, kết quả này chỉ có trên giấy, vì ở đó phản ứng quá chậm. Ngay ở 265 °C cũng cần nhiều tháng [@nernst1904, p. 435].
+Bắt đầu với mỗi khí một mol, cách làm ở @sec:far-one-unknown dẫn đến $x = 0{,}926$, tức là 1,85 mol $\ce{HI}$. Ở 700 K, lúc cuối là 1,58 mol. Vậy $K$ thay đổi theo nhiệt độ, và @sec:far-heat tìm ra nó thay đổi thế nào. Ở 25 °C, kết quả này chỉ có trên giấy, vì ở đó phản ứng quá chậm. Ngay ở 265 °C cũng cần nhiều tháng [@nernst1904, p. 435].
 :::
 
 @fig:far-k-against-gibbs đáng để bạn nhìn một phút, vì thang của $K$ nhân mười ở mỗi vạch. Vài kilôjun quyết định một phản ứng đi nửa đường hay đi đến cùng. Một lực hút yếu giữa hai phân tử cũng có thể lớn cỡ ấy. Đó cũng là một lời nhắc: sai 1 kJ/mol trong bảng thì $K$ thay đổi $\mathrm{e}^{1/2{,}479} = 1{,}5$ lần.

@@ -14,7 +14,7 @@ Ta thu được bao nhiêu ammonia? Năm 1923, A. T. Larson và R. L. Dodge tr�
 Sơ đồ của phép đo năm 1923. Khí đi vào với quá ít ammonia, hoặc trong một lần đo khác, với quá nhiều. Hình không theo tỉ lệ, và số vòng của ống không lấy từ bài báo.
 :::
 
-Trước khi tính, hãy nghĩ một chút. $K$ của một phản ứng chỉ phụ thuộc vào nhiệt độ, và không phụ thuộc vào gì khác. Áp suất trong bảng đi từ 10 đến 100 atm. Bạn có chờ đợi cùng một hằng số trong mỗi hàng không? Hãy ghi ra giấy: nó được phép thay đổi bao nhiêu phần trăm trước khi bạn thôi tin vào định luật?
+Trước khi tính, hãy nghĩ một chút. $K$ của một phản ứng chỉ phụ thuộc vào nhiệt độ, và không phụ thuộc vào gì khác. Áp suất trong bảng đi từ 10 đến 100 atm. Bạn có đoán rằng trong mỗi hàng, cả bốn áp suất cho cùng một hằng số không? Hãy ghi ra giấy: nó được phép thay đổi bao nhiêu phần trăm trước khi bạn thôi tin vào định luật?
 
 ::: lab lab:far-one-constant (Hai mươi tám hỗn hợp ammonia) {kind=data data=larson-dodge-1923}
 
@@ -56,7 +56,7 @@ Các hằng số tính từ số phần trăm, chia cho các hằng số mà tá
 
 Nguyên nhân nằm trong khí. Nó hơi thừa hydrogen, nhưng điều này chỉ gây ra 0,1 phần trăm. Phần còn lại là do argon. Ba phần nghìn ấy không tham gia vào việc gì, nhưng chúng vẫn chiếm phần của mình trong áp suất. Trong $\sqrt{K}$, áp suất của nitơ và hydrogen mang các số mũ 1/2 và 3/2, nên 0,3 phần trăm thành gấp đôi, 0,6 phần trăm. Hai điều cộng lại giải thích được gần hết độ lệch. Trung bình còn lại 0,2 phần trăm, và lại gần như chỉ ở một phía. Bài báo cho thành phần của khí đến một phần mười của phần trăm, và mức làm tròn ấy đủ thô để giấu nó: với 0,25 phần trăm argon thay cho 0,3 thì trung bình gần bằng không.
 
-Giá như bạn bằng lòng với câu "khớp đến một phần trăm" thì bạn đã không thấy argon. Chính khí này cũng được tìm ra theo cách đó. Lord Rayleigh cân nitơ lấy từ không khí và nitơ làm từ ammonia, và loại thứ hai lần nào cũng nhẹ hơn, cuối cùng là nhẹ hơn một phần 200. Như thế là vượt xa sai số của ông. Ông cùng William Ramsay đi tìm nguyên nhân, và đó là một chất khí chưa ai biết [@rayleigh1904, page 91].
+Nếu bạn bằng lòng với câu "khớp đến một phần trăm" thì bạn đã không thấy argon. Chính khí này cũng được tìm ra theo cách đó. Lord Rayleigh cân nitơ lấy từ không khí và nitơ làm từ ammonia, và loại thứ hai lần nào cũng nhẹ hơn, cuối cùng là nhẹ hơn một phần 200. Như thế là vượt xa sai số của ông. Ông cùng William Ramsay đi tìm nguyên nhân, và đó là một chất khí chưa ai biết [@rayleigh1904, page 91].
 
 ## Định luật hơi cong đi {#sec:far-lab-bend}
 
@@ -68,7 +68,7 @@ Ammonia lúc cân bằng theo áp suất. Các điểm là số đo năm 1923. M
 
 Sai số của các tác giả không giải thích được điều này. Một nhiệt kế sai thì làm cả bốn giá trị trong một hàng cùng lệch như nhau. Vậy $K$, theo cách ta tính từ các áp suất, chỉ gần như không đổi. Nó là một định luật tốt cho khí loãng, còn ở 100 atm thì các phân tử không còn ở xa nhau nữa. Chúng hút nhau, ammonia hút mạnh hơn cả. Tập P3 thay áp suất bằng một đại lượng có tính đến điều đó.
 
-Một định luật sai 10 phần trăm thì có tệ không? Áp suất đã tăng mười lần. Từ một giá trị đo ở 10 atm, @eq:far-ammonia-part báo trước 24,0 phần trăm ammonia ở 400 °C và 100 atm, và thực tế là 24,9 phần trăm. Một kĩ sư có thể dựa vào đó mà thiết kế.
+Một định luật sai 10 phần trăm thì có tệ không? Áp suất đã tăng mười lần. Từ một giá trị đo ở 10 atm, @eq:far-ammonia-part dự đoán 24,0 phần trăm ammonia ở 400 °C và 100 atm, và thực tế là 24,9 phần trăm. Một kĩ sư có thể dựa vào đó mà thiết kế.
 
 ## Độ dốc và ý nghĩa của nó {#sec:far-lab-slope}
 
@@ -78,9 +78,9 @@ Một định luật sai 10 phần trăm thì có tệ không? Áp suất đã t
 Trên: $\ln K$ theo $1/T$ cho 10 atm, với đường thẳng khớp nhất. Dưới: các điểm trừ đi đường thẳng. Sai số 3 phần trăm của $\sqrt{K}$ thì ở đây là 0,06.
 :::
 
-Bảng cho 25 °C ghi −92,2 kJ/mol. Chênh lệch này gấp 15 lần sai số chuẩn, mà không ai làm sai cả. Bảng nói về 25 °C, còn độ dốc nói về khoảng giữa của vùng nhiệt độ đã đo, 410 °C. Khi nóng thêm một kelvin, bốn mol khí nhận nhiều nhiệt hơn hai mol ammonia sinh ra từ chúng. Vì vậy, khi nóng, các khí nằm cao hơn ammonia một khoảng lớn hơn so với khi lạnh. Với các nhiệt dung của bảng [@wagman1968] ở 25 °C, 35,06 J/(mol K) cho ammonia, 29,12 cho nitơ và 28,82 cho hydrogen, bạn được
+Bảng cho 25 °C ghi −92,2 kJ/mol. Chênh lệch này gấp 15 lần sai số chuẩn, mà không ai làm sai cả. Bảng nói về 25 °C, còn độ dốc nói về khoảng giữa của vùng nhiệt độ đã đo, 410 °C. Khi nóng thêm một kelvin, bốn mol khí nhận nhiều nhiệt hơn hai mol ammonia sinh ra từ chúng. Vì vậy, khi nóng, enthalpy của các khí cao hơn enthalpy của ammonia một khoảng lớn hơn so với khi lạnh. Với các nhiệt dung của bảng [@wagman1968] ở 25 °C, 35,06 J/(mol K) cho ammonia, 29,12 cho nitơ và 28,82 cho hydrogen, bạn được
 $$ \Delta C_p = 2 \times \qty{35.06}{} - \qty{29.12}{} - 3 \times \qty{28.82}{} = \qty{-45.5}{}\ \text{J/(mol K)}. $$ {#eq:far-lab-capacity}
-Trên 385 K, số này cho 17,5 kJ/mol. Như thế còn nhiều hơn 10,8 mà ta cần, vì nhiệt dung của ammonia tăng lên khi nó nóng. Dấu thì đúng và độ lớn thì hợp lí.
+Trên quãng 385 K từ 25 °C đến 410 °C, số này cho 17,5 kJ/mol. Như thế còn nhiều hơn 10,8 mà ta cần, vì nhiệt dung của ammonia tăng lên khi nó nóng. Dấu thì đúng và độ lớn thì hợp lí.
 
 **Dự báo.** Khi bỏ hàng đầu, đường thẳng cho 10,47 phần trăm ở 325 °C, còn số đo được là 10,38. Đi thêm một bước ra ngoài các điểm thì ổn. Đi cả quãng dài đến 25 °C thì không: đường thẳng của cả tám hàng dẫn đến $K = 1{,}8\times10^6$, lớn gấp ba. Đây là mặt kia của điều đã xảy ra ở @sec:far-cold-far, nơi ta đi từ lạnh đến nóng. Một đường thẳng không biết gì về chỗ cong nằm ngoài các điểm của nó.
 

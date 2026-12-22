@@ -18,17 +18,17 @@ Bạn đã gặp chất khí này ở Chương 4. Phần màu nâu là $\ce{NO2}
 
 Hãy nhìn ống nhạt. $\ce{N2O4}$ của nó tự tách ra và tạo thành khí nâu. Vậy vì sao nó dừng ở màu nâu nhạt, khi phần lớn các cặp còn nguyên? Và hãy nhìn ống sẫm. Các phân tử của nó tự ghép lại. Vì sao không phải tất cả đều ghép? Ở mỗi nhiệt độ, Chương 4 chỉ cho một chiều: dưới 52 °C các cặp thắng. Ống này chẳng theo phe nào. Từ cả hai đầu, nó đi một quãng rồi dừng ở cùng một chỗ.
 
-Chương này đi tìm chỗ ấy. Ở nửa đầu, bạn học cách tính ra nó từ một con số. Ở nửa sau, con số ấy đi ra từ một bảng số liệu, và bạn thấy điều gì làm nó xê dịch. Mục 5.6 dùng cả hai cho chất khí nuôi sống khoảng một nửa số người trên Trái Đất.
+Chương này đi tìm chỗ ấy. Ở nửa đầu, bạn học cách tính ra nó từ một con số. Ở nửa sau, con số ấy đi ra từ một bảng số liệu, và bạn thấy điều gì làm nó xê dịch. @sec:far-cold-far dùng cả hai cho chất khí nuôi sống khoảng một nửa số người trên Trái Đất.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
 - nói trong một hỗn hợp ở trạng thái cân bằng, cái gì đứng yên và cái gì vẫn tiếp diễn;
-- viết thương số $Q_\mathrm{r}$ của một hỗn hợp, so nó với $K$, và nói phản ứng chạy theo chiều nào;
+- viết thương số $Q_\mathrm{r}$ của một hỗn hợp, so nó với $K$, và nói phản ứng đi theo chiều nào;
 - tính hỗn hợp lúc cuối, khi biết $K$ và lúc đầu;
 - tìm $K$ từ $\Delta G^\circ$, ở 25 °C và ở một nhiệt độ khác;
-- nói áp suất và nhiệt độ làm gì với một hỗn hợp, và vì sao.
+- nói một hỗn hợp thay đổi thế nào khi áp suất hay nhiệt độ thay đổi, và vì sao.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -46,7 +46,7 @@ Hãy viết câu trả lời của bạn ra trước khi đọc tiếp.
 
 Thứ nhất, ống đã yên ở 25 °C và màu nâu của nó không thay đổi nữa. Các phân tử của nó còn tách ra và ghép lại không, hay tất cả đã dừng?
 
-Thứ hai, một phòng thí nghiệm có cùng chất khí ấy trong một xi lanh thuỷ tinh dưới một pit-tông, và một cái máy đẩy pit-tông xuống còn nửa thể tích (@fig:far-piston-question). Một máy quay nhìn khối khí từ bên cạnh. Sau một giây, khi mọi thứ đã yên, khối khí sẫm hơn trước khi đẩy, nhạt hơn, hay vẫn thế? Mục 5.1 trả lời câu thứ nhất. Câu thứ hai phải đợi đến Mục 5.5, và phần lớn những người đoán đều đoán sai.
+Thứ hai, một phòng thí nghiệm có cùng chất khí ấy trong một xi lanh thuỷ tinh dưới một pit-tông, và một cái máy đẩy pit-tông xuống còn nửa thể tích (@fig:far-piston-question). Một máy quay nhìn khối khí từ bên cạnh. Sau một giây, khi mọi thứ đã yên, khối khí sẫm hơn trước khi đẩy, nhạt hơn, hay vẫn thế? @sec:far-two-thirds trả lời câu thứ nhất. Câu thứ hai phải đợi đến @sec:far-piston, và phần lớn những người đoán đều đoán sai.
 
 ::: figure fig:far-piston-question {fig=p2-05-piston-question width=0.8}
 Khí nâu lúc yên trong xi lanh, và xi lanh sau khi đẩy. Khoảng trống phải có màu gì? Hãy tô màu, hoặc viết một từ.

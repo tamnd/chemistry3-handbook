@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.36pt" height="91.99pt" viewBox="0 0 310.36 91.99">
 <!-- figure p2-05-n2o4-3d from figs/P2/p2-05-n2o4-3d.py, function n2o4_3d; fig:far-n2o4-3d -->
-<metadata id="m3-figure">{"name": "p2-05-n2o4-3d", "source": "figs/P2/p2-05-n2o4-3d.py", "function": "n2o4_3d", "labels": ["fig:far-n2o4-3d"], "sha256": "dae82d2a59f74cb33349d79e3fd72de78d9b90055f5a6c5b966f19729cfd450a", "kind": "molecule-3d", "sidecar": "7ecf1240e7863e1c321b0cbdb4e94ca4c6ec90250fc733a871ebe6e1dbfb56ea", "alt": "Balls and sticks. Left: N2O4, two nitrogen atoms with two oxygen atoms each, all six in one plane, with a long bond between the nitrogen atoms. Right: two bent molecules NO2 apart from each other."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-n2o4-3d", "source": "figs/P2/p2-05-n2o4-3d.py", "function": "n2o4_3d", "labels": ["fig:far-n2o4-3d"], "sha256": "dae82d2a59f74cb33349d79e3fd72de78d9b90055f5a6c5b966f19729cfd450a", "kind": "molecule-3d", "sidecar": "11e433df41658858d42910415b0e05e9a173c4ab7847c1fb172130f0e5b8013e", "alt": "Balls and sticks. Left: N2O4, two nitrogen atoms with two oxygen atoms each, all six in one plane, with a long bond between the nitrogen atoms. Right: two bent molecules NO2 apart from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -71,7 +71,7 @@ Khí nâu ở trong một xi lanh có pit-tông. Ba lần có người thay đ�
 2. Sau thay đổi nào thì hỗn hợp có một $K$ khác?
 
 ::: figure fig:far-problem-three-jumps {fig=p2-05-problem-three-jumps width=1}
-Áp suất của hai khí. Đây là kết quả tính, với một phản ứng chậm hơn phản ứng thật rất nhiều, để bạn thấy được nó chạy.
+Áp suất của hai khí. Đây là kết quả tính, với một phản ứng chậm hơn phản ứng thật rất nhiều, để bạn kịp thấy nó diễn ra.
 :::
 :::
 
@@ -121,7 +121,7 @@ Larson và Dodge đo lượng ammonia trong một khối khí đã yên, lúc đ
 
 1. Dùng @eq:far-ammonia-part để tìm $\sqrt{K}$ ở cả hai nhiệt độ. Ở đây hãy coi 1 atm là 1 bar.
 2. Tính $\Delta H^\circ$ từ hai hằng số ấy. Bảng cho −92,2 kJ/mol ở 25 °C. Giá trị của bạn có sai không?
-3. Bạn chờ đợi bao nhiêu ở 450 °C? Họ đo được 2,04 phần trăm.
+3. Bạn dự đoán bao nhiêu phần trăm ở 450 °C? Họ đo được 2,04 phần trăm.
 :::
 
 ::: exercise exr:far-four-ideas {level=2 kind=context}
@@ -132,7 +132,7 @@ Một nhà máy sản xuất ammonia ở 200 bar và 450 °C. Khi khí rời kh�
 3. Cho vào gấp đôi lượng chất xúc tác, vẫn loại ấy.
 4. Lấy ammonia ra sau một thời gian ngắn hơn và cho khí đi vòng nhiều lần hơn.
 
-Với mỗi ý tưởng, hãy nói nó làm gì với số phần trăm lúc cân bằng, và làm gì với số phần trăm đi ra. Ý tưởng nào phải trả giá, và trả bằng gì?
+Với mỗi ý tưởng, hãy nói số phần trăm lúc cân bằng và số phần trăm đi ra thay đổi thế nào. Ý tưởng nào phải trả giá, và trả bằng gì?
 :::
 
 ::: exercise exr:far-hot-engine {level=2 kind=computation}
@@ -165,7 +165,7 @@ Buổi tối, không khí ở 25 °C và độ ẩm 50 phần trăm, nên $p(\ce
 Một chất A có thể biến thành B và thành C, còn B và C có thể biến thành nhau. Ở một nhiệt độ nào đó, $K_1 = 2$ cho $\ce{A <=> B}$ và $K_2 = 3$ cho $\ce{A <=> C}$.
 
 1. Bạn bắt đầu với 1 mol A. Lúc cuối mỗi chất có bao nhiêu?
-2. Phản ứng biến B thành C phải có $K$ bằng bao nhiêu? Nếu nó có một giá trị khác thì điều gì trên đời sẽ không ổn?
+2. Phản ứng biến B thành C phải có $K$ bằng bao nhiêu? Nếu nó có một giá trị khác thì sẽ sinh ra điều gì vô lí?
 3. Một chất xúc tác làm $\ce{A <=> B}$ nhanh lên một nghìn lần, còn hai phản ứng kia vẫn chậm. Hãy mô tả điều một nhà hoá học tìm thấy sau một giờ và sau một năm.
 :::
 

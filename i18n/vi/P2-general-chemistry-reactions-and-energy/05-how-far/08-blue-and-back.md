@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Một giọt iodine màu nâu làm nước tinh bột hoá xanh. Sau đó cốc nước nghỉ hẳn, hay trong đó tinh bột và iodine vẫn cứ rời nhau rồi lại gặp nhau? Bạn không nhìn thấy một phân tử rời đi. Nhưng nếu có hai chiều cùng chạy, cân bằng của chúng phải dịch đi khi bạn hâm ấm cốc, và phải trở về khi bạn làm lạnh nó.
+Một giọt iodine màu nâu làm nước tinh bột hoá xanh. Sau đó cốc nước nghỉ hẳn, hay trong đó tinh bột và iodine vẫn cứ rời nhau rồi lại gặp nhau? Bạn không nhìn thấy một phân tử rời đi. Nhưng nếu có hai chiều cùng diễn ra, cân bằng của chúng phải dịch đi khi bạn hâm ấm cốc, và phải trở về khi bạn làm lạnh nó.
 
 Hãy viết dự đoán trước khi bắt đầu. Khi cốc ấm lên, màu xanh ______. Khi cốc lạnh trở lại, màu xanh ______ so với trước, vì ______.
 
@@ -116,9 +116,9 @@ Mất iodine cũng làm lượt lạnh dần nhạt hơn. Làm sao phân biệt 
 
 ## Lấy iodine đi
 
-Trước khi đổ cốc màu xanh đi, hãy làm lạnh nó và nhìn thêm một lần nữa. Thêm nước vitamin C, mỗi lần vài giọt, và khuấy. Màu xanh mất đi, ngay trong lạnh, và lần này nó không trở lại.
+Trước khi đổ cốc màu xanh đi, hãy làm lạnh nó và nhìn thêm một lần nữa. Thêm nước vitamin C, mỗi lần vài giọt, và khuấy. Màu xanh mất đi, dù cốc đang lạnh, và lần này nó không trở lại.
 
-Vitamin C biến iodine tự do thành iodide. Nó chỉ lấy đi một bên của @eq:far-lab-blue, và nó không cần chạm vào màu xanh. Các ghế trống dần vì không còn gì đến ngồi vào nữa. Trong @sec:far-more-of-one, ta đã thêm một chất. Ở đây bạn thấy nước đi ngược lại, làm đến cùng.
+Vitamin C biến iodine tự do thành iodide. Nó chỉ lấy đi một bên của @eq:far-lab-blue, và nó không cần chạm vào màu xanh. Các ghế trống dần vì không còn gì đến ngồi vào nữa. Trong @sec:far-more-of-one, ta đã thêm một chất. Ở đây bạn làm điều ngược lại, và làm đến cùng.
 
 ## Không thành công?
 

@@ -14,12 +14,12 @@ Khí nâu ở 25 °C và 1 bar, theo ba cách nhìn. Hai ống đi từ hai phí
 
 Sáu câu nên giữ lại:
 
-- Khi cân bằng, phản ứng thuận và phản ứng nghịch vẫn chạy với cùng tốc độ, nên các lượng không đổi. Chúng không nhất thiết bằng nhau.
+- Khi cân bằng, phản ứng thuận và phản ứng nghịch vẫn diễn ra với cùng tốc độ, nên các lượng không đổi. Chúng không nhất thiết bằng nhau.
 - Mọi hỗn hợp của một phản ứng ở một nhiệt độ có cùng $K$ khi cân bằng, dù lúc đầu thế nào.
 - So sánh $Q_\mathrm{r}$ với $K$: nhỏ hơn thì phản ứng đi sang phải, lớn hơn thì đi sang trái.
 - $K$ có được từ $\Delta G^\circ$, và $\Delta G^\circ$ dương nghĩa là $K$ nhỏ hơn 1. Vẫn có một ít xảy ra.
 - Áp suất và việc thêm chất làm thay đổi $Q_\mathrm{r}$. Chỉ nhiệt độ mới làm thay đổi $K$, và nóng lên thì có lợi cho chiều thu nhiệt.
-- $K$ nói phản ứng đi xa đến đâu, không nói nó nhanh đến đâu, và chất xúc tác chỉ làm thay đổi chuyện nhanh.
+- $K$ nói phản ứng đi xa đến đâu, không nói nó nhanh đến đâu, và chất xúc tác chỉ làm nó nhanh hơn.
 
 ## Các công thức và giới hạn của chúng
 
@@ -35,7 +35,7 @@ Sáu câu nên giữ lại:
 
 1. Viết phương trình và $K$ của nó ở nhiệt độ này.
 2. Lập ba hàng: lúc đầu, thay đổi, lúc cuối. Hàng thay đổi đi theo các hệ số.
-3. Đưa hàng cuối vào thương số rồi cho nó bằng $K$. Nếu tổng số mũ ở tử số và mẫu số không bằng nhau thì hãy dùng nồng độ hay áp suất, đừng dùng lượng chất.
+3. Thay hàng cuối vào thương số rồi cho nó bằng $K$. Nếu tổng số mũ ở tử số và mẫu số không bằng nhau thì hãy dùng nồng độ hay áp suất, đừng dùng lượng chất.
 4. Giải bằng căn bậc hai, bằng công thức nghiệm của phương trình bậc hai, hoặc bằng cách chia đôi. Bỏ mọi nghiệm cho một lượng âm.
 5. Thay các lượng trở lại vào thương số. Có ra đúng $K$ không?
 

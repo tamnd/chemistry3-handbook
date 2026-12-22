@@ -14,7 +14,7 @@ Một phòng thí nghiệm nung nóng hydrogen và iodine trong một bình cầ
 $$ \ce{H2(g) + I2(g) <=> 2HI(g)}, \qquad K = 55. $$ {#eq:far-iodide}
 Giá trị này là của 700 K, và Chương 7 tìm ra nó từ hai tốc độ đo được [@hinshelwood1929]. Bình bắt đầu với một mol hydrogen và một mol iodine. Lúc cuối trong bình có gì?
 
-Có vẻ như có ba lượng chưa biết. Nhưng chúng buộc vào nhau. Cho $x$ mol hydrogen phản ứng. Khi ấy $x$ mol iodine cũng phản ứng, và $2x$ mol $\ce{HI}$ tạo thành. Số $x$ này chính là độ tiến triển $\xi$ của Chương 1. Hãy viết ra thành ba hàng:
+Có vẻ như có ba lượng chưa biết. Nhưng chúng liên hệ với nhau. Cho $x$ mol hydrogen phản ứng. Khi ấy $x$ mol iodine cũng phản ứng, và $2x$ mol $\ce{HI}$ tạo thành. Số $x$ này chính là độ tiến triển $\xi$ của Chương 1. Hãy viết ra thành ba hàng:
 
 | Lượng, mol | $\ce{H2}$ | $\ce{I2}$ | $\ce{HI}$ |
 |:-----------|------:|------:|------:|
@@ -25,7 +25,7 @@ Có vẻ như có ba lượng chưa biết. Nhưng chúng buộc vào nhau. Cho 
 Trong tiếng Anh, ba hàng này thường được gọi là *initial*, *change* và *equilibrium* (ban đầu, thay đổi, cân bằng), nên đây là một [bảng ICE]{.idx}. Hàng giữa luôn theo các hệ số. Hàng cuối là tổng của hai hàng trên, và nó chỉ có một ẩn.
 
 ::: derivation der:far-ice-table (Lúc cuối từ lúc đầu)
-Lúc cuối, thương số phải bằng $K$. Bình có thể tích $V$, và mỗi nồng độ là một lượng chất chia cho $V$. Trên có hai thừa số và dưới cũng có hai, nên $V$ triệt tiêu, và ta có thể đặt thẳng các lượng chất vào:
+Lúc cuối, thương số phải bằng $K$. Bình có thể tích $V$, và mỗi nồng độ là một lượng chất chia cho $V$. Tử số có hai thừa số và mẫu số cũng có hai, nên $V$ triệt tiêu, và ta có thể thay thẳng các lượng chất vào:
 $$ \frac{(2x)^2}{(1 - x)(1 - x)} = 55. $$
 Cả hai vế đều là bình phương. Hãy lấy căn. Mọi lượng chất đều dương, nên ta cần căn dương:
 $$ \frac{2x}{1 - x} = \sqrt{55} = \qty{7.416}{}, \qquad x = \frac{\qty{7.416}{}}{2 + \qty{7.416}{}} = \qty{0.788}{}. $$
@@ -35,7 +35,7 @@ $$ \frac{2x}{1 - x} = \sqrt{55} = \qty{7.416}{}, \qquad x = \frac{\qty{7.416}{}}
 **Máy tính đã kiểm tra điều này.** Lean lấy một hằng số $K$ bất kì lớn hơn không và hai lượng bằng nhau $a$ bất kì của hai khí. Khi đó $x = a\sqrt{K}/(2 + \sqrt{K})$, và không có $x$ nào khác giữa 0 và $a$ thoả mãn. Nó cũng kiểm tra rằng một phản ứng có nhiều nhất một lúc cuối cho mỗi lúc đầu, dù phương trình của nó là gì. Ở dưới, trong cùng mục này, có @eq:far-alpha cho khí nâu. Lean cũng đã kiểm tra nó, và cả việc áp suất lớn hơn thì phần bị tách nhỏ hơn. Lean coi các khí là khí lí tưởng.
 :::
 
-Vậy lúc cuối bình có 0,212 mol hydrogen, 0,212 mol iodine và 1,575 mol hydrogen iodide. Hãy đặt các con số trở lại để kiểm tra: $1{,}575^2/0{,}212^2 = 55$. Bước cuối này mất mười giây, và nó bắt được phần lớn các lỗi.
+Vậy lúc cuối bình có 0,212 mol hydrogen, 0,212 mol iodine và 1,575 mol hydrogen iodide. Hãy thay các con số trở lại để kiểm tra: $1{,}575^2/0{,}212^2 = 55$. Bước cuối này mất mười giây, và nó bắt được phần lớn các lỗi.
 
 Bây giờ hãy bắt đầu từ phía bên kia, với 2 mol $\ce{HI}$ và không có gì khác. Các nguyên tử vẫn như trước. Nếu $y$ mol hydrogen tạo thành thì hàng cuối là $y$, $y$ và $2 - 2y$, và $(2 - 2y)^2/y^2 = 55$ cho $y = 0{,}212$. Bình này kết thúc y như bình đầu. @fig:far-ice-table-bars cho thấy cả hai, và một bình thứ ba.
 
@@ -49,7 +49,7 @@ Bình thứ ba nhận một mol hydrogen và hai mol iodine. Lúc cuối có $1 
 $$ \frac{(2x)^2}{(1 - x)(2 - x)} = 55. $$ {#eq:far-odd-bulb}
 Bây giờ mẫu số không phải là một bình phương. Nhân hai vế với nó rồi thu gọn: $51x^2 - 165x + 110 = 0$. Công thức nghiệm của phương trình bậc hai cho hai kết quả,
 $$ x = \frac{165 \pm \sqrt{165^2 - 4 \times 51 \times 110}}{2 \times 51} = \frac{165 \pm \qty{69.17}{}}{102}, $$
-là 0,939 và 2,30. Số nào là của bình? Với $x = 2{,}30$ sẽ có $1 - 2{,}30 = -1{,}30$ mol hydrogen. Không bình nào chứa ít hơn không có gì, nên $x = 0{,}939$.
+là 0,939 và 2,30. Số nào là của bình? Với $x = 2{,}30$ sẽ có $1 - 2{,}30 = -1{,}30$ mol hydrogen. Không bình nào chứa một lượng âm, nên $x = 0{,}939$.
 
 Lúc này hydrogen đã phản ứng đến 94 phần trăm. Với hai lượng bằng nhau thì chỉ 79 phần trăm. Đó là nhờ phần iodine lấy thêm, tuy nó nằm lại trong bình gần như không dùng đến. Người ta hay dùng mẹo này. Nếu một chất đắt và chất kia rẻ, hãy lấy nhiều chất rẻ hơn.
 
@@ -71,12 +71,12 @@ Phương pháp chia đôi cho @eq:far-odd-bulb. Mỗi thanh là phần còn lạ
 
 ## Phần bị tách {#sec:far-part-split}
 
-Với khí nâu, người ta hỏi một câu khác: bao nhiêu phần của $\ce{N2O4}$ đã tách? Phần ấy gọi là [độ phân li]{.idx} $\alpha$. Nó bằng 0 khi mọi cặp còn nguyên và bằng 1 khi không còn cặp nào. Một áp kế gắn với ống cho biết áp suất tổng cộng $p$, nên ta hãy tìm $\alpha$ từ $K$ và $p$.
+Với khí nâu, người ta hỏi một câu khác: bao nhiêu phần của $\ce{N2O4}$ đã tách? Phần ấy gọi là [độ phân li]{.idx} $\alpha$. Nó bằng 0 khi mọi cặp còn nguyên và bằng 1 khi không còn cặp nào. Một áp kế gắn với ống cho biết áp suất chung $p$, nên ta hãy tìm $\alpha$ từ $K$ và $p$.
 
 ::: derivation der:far-alpha (Phần bị tách và áp suất)
-Trước khi tách, có một mol $\ce{N2O4}$. Phần $\alpha$ tách ra, nên bây giờ có $1 - \alpha$ mol $\ce{N2O4}$ và $2\alpha$ mol $\ce{NO2}$, tất cả là $1 + \alpha$. Mỗi khí có phần của mình trong áp suất tổng cộng. Ta tính $p$ bằng bar:
+Trước khi tách, có một mol $\ce{N2O4}$. Phần $\alpha$ tách ra, nên bây giờ có $1 - \alpha$ mol $\ce{N2O4}$ và $2\alpha$ mol $\ce{NO2}$, tất cả là $1 + \alpha$. Mỗi khí có phần của mình trong áp suất chung. Ta tính $p$ bằng bar:
 $$ p(\ce{N2O4}) = \frac{1 - \alpha}{1 + \alpha}\,p, \qquad p(\ce{NO2}) = \frac{2\alpha}{1 + \alpha}\,p. $$
-Đặt chúng vào $K = p(\ce{NO2})^2/p(\ce{N2O4})$. Một thừa số $1 + \alpha$ triệt tiêu, và $(1 + \alpha)(1 - \alpha) = 1 - \alpha^2$:
+Thay chúng vào $K = p(\ce{NO2})^2/p(\ce{N2O4})$. Một thừa số $1 + \alpha$ triệt tiêu, và $(1 + \alpha)(1 - \alpha) = 1 - \alpha^2$:
 $$ K = \frac{4\alpha^2}{1 - \alpha^2}\,p, \qquad\text{nên}\qquad \alpha = \sqrt{\frac{K}{K + 4p}}. $$ {#eq:far-alpha}
 :::
 
@@ -88,7 +88,7 @@ Phần bị tách của $\ce{N2O4}$, tính với $K = 0{,}148$ ở 25 °C và $K
 
 ## Một lối tắt, và cách kiểm tra nó {#sec:far-shortcut}
 
-Trong Chương 1 có một chiếc hộp với một nghìn phân tử acetic acid, còn gọi là ethanoic acid, và 13 phân tử trong đó đã phân li. Bây giờ bạn tìm được con số này. Trong nước, acid phân li theo
+Trong Chương 1 có một chiếc hộp với một nghìn phân tử acetic acid, và 13 phân tử trong đó đã phân li. Bây giờ bạn tìm được con số này. Trong nước, acid phân li theo
 $$ \ce{CH3COOH(aq) <=> CH3COO-(aq) + H+(aq)}, \qquad K = \qty{1.74e-5}{} $$ {#eq:far-acid}
 ở 25 °C [@iupac2026]. Một lít giấm loãng có 0,1 mol acid. Hàng cuối của bảng là $0{,}1 - x$, $x$ và $x$, nên
 $$ \frac{x^2}{\qty{0.1}{} - x} = \qty{1.74e-5}{}. $$

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một hỗn hợp đã yên thì cứ yên như thế cho đến khi có ai thay đổi điều gì đó. Bạn đẩy pit-tông, cho thêm một chất, hay hâm nóng chậu nước. Khi ấy $Q_\mathrm{r}$ và $K$ không còn bằng nhau, và phản ứng chạy cho đến khi chúng bằng nhau trở lại. Vì thế mọi câu hỏi của mục này đều được trả lời qua hai bước. Thay đổi ấy làm gì với $Q_\mathrm{r}$, và làm gì với $K$?
+Một hỗn hợp đã yên thì cứ yên như thế cho đến khi có ai thay đổi điều gì đó. Bạn đẩy pit-tông, cho thêm một chất, hay hâm nóng chậu nước. Khi ấy $Q_\mathrm{r}$ và $K$ không còn bằng nhau, và phản ứng tiếp diễn cho đến khi chúng bằng nhau trở lại. Vì thế mọi câu hỏi của mục này đều được trả lời qua hai bước. Thay đổi ấy làm gì với $Q_\mathrm{r}$, và làm gì với $K$?
 
 ## Pit-tông {#sec:far-piston}
 
@@ -26,11 +26,11 @@ Hoá ra người đoán sẫm hơn và người đoán nhạt hơn đều đúng
 Cùng 32 nguyên tử nitơ, ba lần: khi đứng yên, ngay sau khi pit-tông đi xuống, và khi yên trở lại. Có thêm một cặp được tạo thành, và trong hộp bớt đi một phân tử.
 :::
 
-Hai áp suất cùng tăng bấy nhiêu lần, vậy tại sao thương số lại thay đổi? Vì trong đó $\ce{NO2}$ được tính hai lần. Bình phương làm tử số tăng 4 lần, còn mẫu số chỉ tăng 2 lần. Trong một phản ứng có số phân tử khí hai bên bằng nhau, như @eq:far-iodide, các thừa số triệt tiêu, và bạn muốn nén mạnh đến đâu cũng được. Nói chung, nén thì có lợi cho phía có ít phân tử khí hơn.
+Hai áp suất cùng tăng bấy nhiêu lần, vậy tại sao thương số lại thay đổi? Vì trong đó $\ce{NO2}$ mang số mũ 2. Bình phương làm tử số tăng 4 lần, còn mẫu số chỉ tăng 2 lần. Trong một phản ứng có số phân tử khí hai bên bằng nhau, như @eq:far-iodide, các thừa số triệt tiêu, và bạn muốn nén mạnh đến đâu cũng được. Nói chung, nén thì có lợi cho phía có ít phân tử khí hơn.
 
 ## Thêm một chất {#sec:far-more-of-one}
 
-Thêm một chất phản ứng vào thì nó nằm ở mẫu số của $Q_\mathrm{r}$. Thương số tụt xuống dưới $K$, và có thêm sản phẩm. Ta đã thấy điều đó với iodine trong @sec:far-quadratic. Lấy bớt một sản phẩm đi thì tử số nhỏ lại, và phản ứng chạy tiếp để bù vào. Nếu bạn lấy nó đi liên tục, ngay cả một phản ứng có $K$ nhỏ cũng có thể đi đến cùng. Lò nung vôi làm việc này bằng ống khói của nó (@fig:far-kiln).
+Thêm một chất phản ứng vào thì nó nằm ở mẫu số của $Q_\mathrm{r}$. Thương số tụt xuống dưới $K$, và có thêm sản phẩm. Ta đã thấy điều đó với iodine trong @sec:far-quadratic. Lấy bớt một sản phẩm đi thì tử số nhỏ lại, và phản ứng đi tiếp để bù vào. Nếu bạn lấy nó đi liên tục, ngay cả một phản ứng có $K$ nhỏ cũng có thể đi đến cùng. Lò nung vôi làm việc này bằng ống khói của nó (@fig:far-kiln).
 
 ::: figure fig:far-kiln {fig=p2-05-kiln width=0.8}
 Cùng một mẻ đá vôi nóng, hai lần. Trong lò kín, khí đạt đến áp suất $K$ và sự phân huỷ dừng lại. Ống khói thì mang khí đi, nên chừng nào còn đá thì chưa bao giờ yên. Đây là hình vẽ, không có gì trong đó được tính.
@@ -51,7 +51,7 @@ Hai ion của nước ở 25 °C. Mỗi dung dịch là một điểm trên đư
 ::: derivation der:far-van-t-hoff (Hằng số ở một nhiệt độ khác)
 Thay $\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ$ vào @eq:far-gibbs-constant rồi chia cho $RT$:
 $$ \ln K = -\frac{\Delta H^\circ}{R}\,\frac{1}{T} + \frac{\Delta S^\circ}{R}. $$ {#eq:far-line}
-Coi $\Delta H^\circ$ và $\Delta S^\circ$ là không đổi, như trong Mục 4.6. Khi đó đồ thị của $\ln K$ theo $1/T$ là một đường thẳng có độ dốc $-\Delta H^\circ/R$. Viết phương trình này cho hai nhiệt độ rồi trừ đi. Entropy biến mất:
+Coi $\Delta H^\circ$ và $\Delta S^\circ$ là không đổi, như trong @sec:why-turning-point. Khi đó đồ thị của $\ln K$ theo $1/T$ là một đường thẳng có độ dốc $-\Delta H^\circ/R$. Viết phương trình này cho hai nhiệt độ rồi trừ đi. Entropy biến mất:
 $$ \ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right). $$ {#eq:far-van-t-hoff}
 :::
 
@@ -89,7 +89,7 @@ Một tác động làm gì với $Q_\mathrm{r}/K$, trong năm trường hợp. 
 - **Argon đi vào bình khí nâu, thể tích giữ nguyên.** Áp suất chung tăng. Phản ứng có chống lại không? Áp suất riêng phần của hai khí vẫn như trước, nên $Q_\mathrm{r}$ vẫn thế. Không có gì xảy ra.
 - **Argon đi vào, và pit-tông lùi ra để áp suất chung giữ nguyên.** Bây giờ cả hai khí có nhiều chỗ hơn, và có thêm $\ce{N2O4}$ bị tách.
 - **Thêm đá vôi vào lò nung.** Chất rắn không có mặt trong thương số. Áp suất của $\ce{CO2}$ giữ nguyên.
-- **Nitơ đi vào một hỗn hợp đang tạo ammonia, ở áp suất không đổi.** Ai cũng nghĩ sẽ có thêm ammonia. Chừng nào nitơ còn chiếm chưa đến một nửa khối khí thì đúng là như vậy. Nhưng hãy lấy 6 mol nitơ, 2 mol hydrogen và 2 mol ammonia đang cân bằng, rồi thêm 1 mol nitơ. Khối khí phồng ra và làm loãng hydrogen, chất được tính ba lần. $Q_\mathrm{r}$ *tăng* 4 phần trăm, nên ammonia phân huỷ và lại sinh thêm nitơ.
+- **Nitơ đi vào một hỗn hợp đang tạo ammonia, ở áp suất không đổi.** Ai cũng nghĩ sẽ có thêm ammonia. Chừng nào nitơ còn chiếm chưa đến một nửa khối khí thì đúng là như vậy. Nhưng hãy lấy 6 mol nitơ, 2 mol hydrogen và 2 mol ammonia đang cân bằng, rồi thêm 1 mol nitơ. Khối khí phồng ra và làm loãng hydrogen, chất mang số mũ 3. $Q_\mathrm{r}$ *tăng* 4 phần trăm, nên ammonia phân huỷ và lại sinh thêm nitơ.
 
 Trường hợp cuối luôn xảy ra khi nitơ đã chiếm hơn một nửa khối khí. Phần bài tập cho thấy vì sao. Ở đó quy tắc nhớ nhanh chỉ sai chiều, còn $Q_\mathrm{r}$ và $K$ chỉ đúng. Vậy hãy dùng quy tắc để đoán, và dùng thương số để trả lời.
 

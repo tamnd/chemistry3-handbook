@@ -46,7 +46,7 @@ $$ \frac{y}{(1-y)^2} = \qty{0.325}{}\,p\,\sqrt{K}. $$ {#eq:far-ammonia-part}
 
 Đây là một phương trình bậc hai theo $y$. Ở 25 °C và 1 bar, vế phải là 247, và $y = 0{,}94$. Gần như toàn bộ khí sẽ thành ammonia. Ở 450 °C và 1 bar, vế phải là 0,0044, và $y$ là 0,4 phần trăm. Một nhà hoá học đun nóng hai khí này ở áp suất thường thì hầu như không thu được gì.
 
-Con số 0,4 phần trăm tốt đến đâu? Năm 1923, Alfred Larson và Richard Dodge cho hai khí đi qua một chất xúc tác ở 450 °C cho đến khi không còn gì thay đổi, và họ đi đến đó từ cả hai phía [@larson1923]. Ở 10 atm, họ tìm được 2,04 phần trăm ammonia. Từ đó $K = 4{,}2\times10^{-5}$, *nhỏ hơn* số của ta khoảng bốn lần. Ở đây đường thẳng @eq:far-line quá đơn giản. Qua 425 độ, $\Delta H^\circ$ không giữ nguyên, vì nhiệt dung của ammonia khác với nhiệt dung của hai đơn chất. Nếu dùng nhiệt dung trong bảng thì giá trị tính được trở thành $3{,}6\times10^{-5}$, gần với phép đo. Từ đây trở đi, ta dùng các giá trị đo được. Bài thực hành trên giấy của chương này cũng làm việc với chúng. @fig:far-ammonia-share đặt ba bình cạnh nhau. Trong bình lạnh, gần như tất cả là ammonia, còn trong bình nóng thì hầu như không có. Bình thứ ba nóng bằng bình thứ hai, nhưng chịu áp suất 200 bar. Hãy nhớ lấy nó.
+Con số 0,4 phần trăm đúng đến đâu? Năm 1923, Alfred Larson và Richard Dodge cho hai khí đi qua một chất xúc tác ở 450 °C cho đến khi không còn gì thay đổi, và họ đi đến đó từ cả hai phía [@larson1923]. Ở 10 atm, họ tìm được 2,04 phần trăm ammonia. Từ đó $K = 4{,}2\times10^{-5}$, *nhỏ hơn* số của ta khoảng bốn lần. Ở đây đường thẳng @eq:far-line quá đơn giản. Trên một quãng dài 425 độ, $\Delta H^\circ$ không giữ nguyên, vì nhiệt dung của ammonia khác với nhiệt dung của hai đơn chất. Nếu dùng nhiệt dung trong bảng thì giá trị tính được trở thành $3{,}6\times10^{-5}$, gần với phép đo. Từ đây trở đi, ta dùng các giá trị đo được. Bài thực hành trên giấy của chương này cũng làm việc với chúng. @fig:far-ammonia-share đặt ba bình cạnh nhau. Trong bình lạnh, gần như tất cả là ammonia, còn trong bình nóng thì hầu như không có. Bình thứ ba nóng bằng bình thứ hai, nhưng chịu áp suất 200 bar. Hãy nhớ lấy nó.
 
 ::: figure fig:far-ammonia-share {fig=p2-05-ammonia-share width=1}
 Năm trăm phân tử lấy từ một bình đã yên, xếp theo loại, ammonia được tô màu. (a) Tính từ bảng. (b), (c) Tính với hằng số đo được ở 10 atm năm 1923.
@@ -58,7 +58,7 @@ Lạnh thì được nhiều ammonia nhất. Vậy sao không cứ để lạnh?
 
 Fritz Haber kể lại chuyện này trong bài giảng nhận giải Nobel [@haber1920]. Ở gần 1000 °C, với chất xúc tác là sắt, nhóm của ông thu được cùng một lượng ammonia từ cả hai phía. Lượng ấy nằm giữa 1/200 và 1/80 của một phần trăm. Nếu ta kéo dài đường thẳng của Larson và Dodge đến nhiệt độ đó thì @eq:far-ammonia-part cho khoảng 1/190 phần trăm. Ở áp suất thường, người ta phải làm việc dưới khoảng 300 °C, mà ở đó không chất xúc tác nào đủ nhanh. Năm 1905, ông cho rằng làm tiếp cũng vô ích.
 
-@fig:far-far-against-fast chỉ ra lối thoát. Có ba nước đi, và nước nào cũng lấy từ chương này.
+@fig:far-far-against-fast chỉ ra lối thoát. Có ba cách, và cách nào cũng dựa vào chương này.
 
 ::: figure fig:far-far-against-fast {fig=p2-05-far-against-fast width=1}
 Phần ammonia ở lúc cuối, cho một phần nitơ và ba phần hydrogen. Các dải xám chỉ vùng mà một chất xúc tác đủ nhanh: sắt ở gần 1000 °C trong những lần thử đầu tiên, osmium và uranium giữa 500 °C và 600 °C [@haber1920]. Các đường cong được tính từ đường thẳng đi qua những hằng số đo ở 10 atm [@larson1923].
@@ -82,7 +82,7 @@ Tất cả những việc này diễn ra trong thép dày, sau những bức tư
 
 ## Nó dùng để làm gì {#sec:far-what-for}
 
-Khoảng ba phần tư lượng ammonia trở thành phân bón [@epa1995, for the United States]. Vậy có bao nhiêu người sống nhờ nó? Điều này chỉ ước lượng được, vì không ai có thể cho thế giới chạy hai lần. Người ta so sánh mùa màng khi có và khi không có phân bón ấy. Một nghiên cứu như thế thấy rằng vào năm 2008, khoảng 48 trong 100 người được nuôi sống nhờ nó, và các ước lượng khác nằm giữa 40 và 50 [@ritchie2017]. @fig:far-fed-by-ammonia vẽ họ thành từng người.
+Khoảng ba phần tư lượng ammonia trở thành phân bón [@epa1995, for the United States]. Vậy có bao nhiêu người sống nhờ nó? Điều này chỉ ước lượng được, vì không ai có thể cho lịch sử diễn ra hai lần. Người ta so sánh mùa màng khi có và khi không có phân bón ấy. Một nghiên cứu như thế thấy rằng vào năm 2008, khoảng 48 trong 100 người được nuôi sống nhờ nó, và các ước lượng khác nằm giữa 40 và 50 [@ritchie2017]. @fig:far-fed-by-ammonia vẽ họ thành từng người.
 
 ::: figure fig:far-fed-by-ammonia {fig=p2-05-fed-by-ammonia width=0.8}
 Một trăm người của năm 2008. Những người được tô màu sống nhờ nitơ từ phản ứng này, theo ước lượng trong [@ritchie2017].

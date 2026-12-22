@@ -137,7 +137,7 @@ $K = 3{,}6$.
 :::
 
 ::: hint exr:far-three-moles
-Phản ứng chạy theo chiều nghịch, vì lúc đầu không có iodine. Hãy gọi $y$ là số mol iodine tạo thành.
+Phản ứng đi theo chiều nghịch, vì lúc đầu không có iodine. Hãy gọi $y$ là số mol iodine tạo thành.
 :::
 
 ::: answer exr:far-three-moles
@@ -205,7 +205,7 @@ Hai ý đầu làm tăng số phần trăm lúc cân bằng. Ý thứ ba chỉ l
 1. Lúc cân bằng sẽ có khoảng 60 phần trăm, vì phản ứng toả nhiệt. Nhưng ở 300 °C phản ứng chậm, nên khí rời chất xúc tác rất lâu trước khi đi đến cân bằng, và phần đi ra có thể còn ít hơn bây giờ. Muốn dùng ý này thì phải có một chất xúc tác tốt hơn.
 2. Lúc cân bằng sẽ có hơn 50 phần trăm. Khí đặc hơn, nên các phân tử cũng gặp nhau thường hơn. Cách này có tác dụng, và cái giá là thép, máy bơm, năng lượng và an toàn.
 3. Lúc cân bằng không có gì thay đổi, vẫn là 24 phần trăm. Khí đến gần con số ấy hơn, nên phần đi ra có thể nhiều hơn 15 phần trăm. Cái giá là chất xúc tác, và không bao giờ được quá 24.
-4. Lúc cân bằng không có gì thay đổi. Trong mỗi vòng, ammonia tạo thành chưa đến 15 phần trăm. Nhưng phản ứng chạy nhanh nhất ở lúc đầu, khi còn ít ammonia, nên mỗi ngày làm ra được nhiều hơn. Cái giá là công, vì toàn bộ khí phải được làm lạnh, bơm đi và đun nóng lại nhiều lần hơn.
+4. Lúc cân bằng không có gì thay đổi. Trong mỗi vòng, ammonia tạo thành chưa đến 15 phần trăm. Nhưng phản ứng diễn ra nhanh nhất ở lúc đầu, khi còn ít ammonia, nên mỗi ngày làm ra được nhiều hơn. Cái giá là công, vì toàn bộ khí phải được làm lạnh, bơm đi và đun nóng lại nhiều lần hơn.
 :::
 
 ::: answer exr:far-hot-engine
