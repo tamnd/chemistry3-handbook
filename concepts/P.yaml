@@ -718,9 +718,17 @@
     vi: dung dịch đệm
   forms:
     en: [buffer solutions]
-  home: P2/09-the-mixture-that-refuses-to-change
+  home: P2/09-the-mixture-that-refuses-to-change/01-both-partners
   prerequisites: [ph, chemical-equilibrium]
   first_met: S18
+- id: buffer-capacity
+  term:
+    en: buffer capacity
+    vi: dung lượng đệm
+  forms:
+    en: [buffer capacities]
+  home: P2/09-the-mixture-that-refuses-to-change/03-how-much
+  prerequisites: [buffer-solution]
 - id: solubility-product
   term:
     en: solubility product

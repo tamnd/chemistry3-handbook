@@ -262,3 +262,23 @@
   dim: N L^-3
   unit: mol/m^3
   home: P2/07-the-way-over-the-hill
+- symbol: h
+  name: concentration of oxonium ions divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
+- symbol: c
+  name: concentration of both partners of a buffer together, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
+- symbol: c_\mathrm{b}
+  name: strong base added, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
+- symbol: \beta
+  name: buffer capacity divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
