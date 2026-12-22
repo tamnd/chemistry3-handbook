@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="139.54pt" viewBox="0 0 376.97 139.54">
 <!-- figure p2-11-zinc-in-copper-particles from figs/P2/p2-11-zinc-in-copper-particles.py, function particles; fig:ele-zinc-in-copper-particles -->
-<metadata id="m3-figure">{"name": "p2-11-zinc-in-copper-particles", "source": "figs/P2/p2-11-zinc-in-copper-particles.py", "function": "particles", "labels": ["fig:ele-zinc-in-copper-particles"], "sha256": "20f9317cc334084fd3c1090cc5de8186e25ed5e073be00aefd3f1a5aab550849", "kind": "particles", "alt": "Two pictures of the face of a zinc strip. Before: twelve zinc atoms in the metal and two copper ions with the charge two plus in the water. One copper ion touches the metal. Two electrons in the metal go to it from a zinc atom. After: eleven zinc atoms and one copper atom on the metal, and one zinc ion with two plus and one copper ion in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-zinc-in-copper-particles", "source": "figs/P2/p2-11-zinc-in-copper-particles.py", "function": "particles", "labels": ["fig:ele-zinc-in-copper-particles"], "sha256": "11b4ccb9c1cdec58340e7af42d08e26c0e6a49ea3d561681000de83506fdbfa7", "kind": "particles", "alt": "Two pictures of the face of a zinc strip. Before: twelve zinc atoms in the metal and two copper ions with the charge two plus in the water. One copper ion touches the metal. Two electrons in the metal go to it from a zinc atom. After: eleven zinc atoms and one copper atom on the metal, and one zinc ion with two plus and one copper ion in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

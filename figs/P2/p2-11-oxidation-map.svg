@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.22pt" height="118.92pt" viewBox="0 0 372.22 118.92">
 <!-- figure p2-11-oxidation-map from figs/P2/p2-11-oxidation-map.py, function oxidation_map; fig:ele-oxidation-map -->
-<metadata id="m3-figure">{"name": "p2-11-oxidation-map", "source": "figs/P2/p2-11-oxidation-map.py", "function": "oxidation_map", "labels": ["fig:ele-oxidation-map"], "sha256": "b2e8d5680dde8abe5a375549b0380876268f7c458e5144229b5c5926e6972d48", "kind": "graph", "alt": "A line with the numbers from minus three to plus five. Above each number is one substance with nitrogen: ammonia at minus three, hydrazine, hydroxylamine, nitrogen at zero, nitrous oxide, nitric oxide, nitrous acid, nitrogen dioxide, and nitric acid at plus five. An arrow to the right says that nitrogen loses electrons, and one to the left that it gains them."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-oxidation-map", "source": "figs/P2/p2-11-oxidation-map.py", "function": "oxidation_map", "labels": ["fig:ele-oxidation-map"], "sha256": "c2a3240c24769dcdb826fd46a449b724a0f29fc224ae892132bd6ce8891f551f", "kind": "graph", "alt": "A line with the numbers from minus three to plus five. Above each number is one substance with nitrogen: ammonia at minus three, hydrazine, hydroxylamine, nitrogen at zero, nitrous oxide, nitric oxide, nitrous acid, nitrogen dioxide, and nitric acid at plus five. An arrow to the right says that nitrogen loses electrons, and one to the left that it gains them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

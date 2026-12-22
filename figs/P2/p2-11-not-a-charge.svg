@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.15pt" height="123.29pt" viewBox="0 0 300.15 123.29">
 <!-- figure p2-11-not-a-charge from figs/P2/p2-11-not-a-charge.py, function not_a_charge; fig:ele-not-a-charge -->
-<metadata id="m3-figure">{"name": "p2-11-not-a-charge", "source": "figs/P2/p2-11-not-a-charge.py", "function": "not_a_charge", "labels": ["fig:ele-not-a-charge"], "sha256": "7fbd2799c650b039f7126257a8607bae9f4e8f3df22c81aaf6c1f5f8e95a1dbf", "kind": "structure", "alt": "Two pictures of one water molecule in its true shape. On the left the oxidation numbers: oxygen minus two, each hydrogen plus one. On the right the charges that give the measured dipole moment: oxygen minus 0.66, each hydrogen plus 0.33."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-not-a-charge", "source": "figs/P2/p2-11-not-a-charge.py", "function": "not_a_charge", "labels": ["fig:ele-not-a-charge"], "sha256": "5c9a121d3c793cd9a22deec62d612abedcf97d341d29a50ed4627e54dc146db3", "kind": "structure", "alt": "Two pictures of one water molecule in its true shape. On the left the oxidation numbers: oxygen minus two, each hydrogen plus one. On the right the charges that give the measured dipole moment: oxygen minus 0.66, each hydrogen plus 0.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

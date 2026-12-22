@@ -54,7 +54,7 @@ def plate(c, x0, y0, x1, y1, colour, k=0.0, **kw):
 
 
 # ---------------------------------------------------------------------------- whose electrons are they?
-PAULING = {"H": 2.1, "C": 2.5, "N": 3.0, "O": 3.5, "F": 4.0, "Cl": 3.0}      # flowers2019, Figure 7.6
+PAULING = {"H": 2.20, "C": 2.55, "N": 3.04, "O": 3.44, "F": 3.98, "Cl": 3.16}      # pubchem2026, table of the elements
 OUTER = {"H": 1, "C": 4, "N": 5, "O": 6, "F": 7, "Cl": 7}                    # outer electrons of a free atom
 
 
