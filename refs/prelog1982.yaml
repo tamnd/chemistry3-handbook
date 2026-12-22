@@ -1,0 +1,12 @@
+key: prelog1982
+type: article
+authors: [Vladimir Prelog, Günter Helmchen]
+title: "Basic Principles of the CIP-System and Proposals for a Revision"
+journal: "Angewandte Chemie International Edition in English"
+volume: 21
+number: 8
+year: 1982
+pages: 567-583
+doi: 10.1002/anie.198205671
+open: false
+note: Only the abstract was read. Attempts to teach the rules to computers showed that some points had to be put more strictly.

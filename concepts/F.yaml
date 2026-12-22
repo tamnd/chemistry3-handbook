@@ -906,19 +906,19 @@
     en: stereodescriptor
   forms:
     en: [stereodescriptors]
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/03-r-and-s
   prerequisites: [wedge-drawing, systematic-name]
 - id: e-z-isomers
   term:
     en: E and Z isomers
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/04-e-and-z
   prerequisites: [stereodescriptor]
 - id: meso-form
   term:
     en: meso form
   forms:
     en: [meso forms]
-  home: F4/11-left-and-right
+  home: F4/11-left-and-right/05-many-centres
   prerequisites: [stereodescriptor]
 - id: line-notation
   term:

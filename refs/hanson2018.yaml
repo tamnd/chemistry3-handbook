@@ -1,0 +1,12 @@
+key: hanson2018
+type: article
+authors: [Robert M. Hanson, Sophia Musacchio, John W. Mayfield, Mikko J. Vainio, Andrey Yerin, Dmitry Redkin]
+title: "Algorithmic Analysis of Cahn-Ingold-Prelog Rules of Stereochemistry: Proposals for Revised Rules and a Guide for Machine Implementation"
+journal: "Journal of Chemical Information and Modeling"
+volume: 58
+number: 9
+year: 2018
+pages: 1755-1765
+doi: 10.1021/acs.jcim.8b00324
+open: false
+note: Only the abstract was read. Several programs were compared, and a set of 300 compounds for the test of programs was made.
