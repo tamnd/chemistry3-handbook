@@ -13,7 +13,6 @@ assert abs(SUMS[-1] - BEST[4]) < 6e-5 and all(a > b for a, b in zip(SUMS, SUMS[1
 R = 1.12
 
 
-<<<<<<< HEAD
 def best_angles(n, power):
     """All angles between n points at their best places, when the score of a pair is 1/r**power."""
     i, j = np.triu_indices(n, 1)
@@ -46,8 +45,6 @@ for _n in (2, 3, 4, 6):
         assert np.abs(best_angles(_n, _power) - _known).max() < 0.05, (_n, _power)
 
 
-=======
->>>>>>> origin/main
 @figure("p1-11-points-on-a-sphere", size=(FULL, 2.0), panels=4, share=False, kind="molecule-3d",
         alt="A ball with four points, four times. At the start all four are close together on the front. After two and "
             "after six steps they are further apart. At the end they are the corners of a tetrahedron. The push of all pairs "
