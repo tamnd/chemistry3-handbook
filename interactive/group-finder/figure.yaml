@@ -1,0 +1,48 @@
+# F4, chapter 9. The reader walks from atom to atom of aspirin, and the whole group of that atom lights up. The still picture is
+# figs/F4/f4-09-circle-the-groups.py.
+inputs:
+  - key: atom
+    label: {en: "The atom where you stand (1 to 13)", vi: "Nguyên tử mà bạn đang đứng (1 đến 13)"}
+    min: 1
+    max: 13
+    step: 1
+    start: 3
+readout:
+  - key: size
+    label: {en: "Atoms that light up", vi: "Số nguyên tử sáng lên"}
+    digits: 0
+say:
+  end:
+    en: "A carbon with three hydrogens. It is frame, and nothing lights up but itself."
+    vi: "Một carbon với ba hydrogen. Đây là phần khung nên chỉ một mình nó sáng lên."
+  ketone:
+    en: "You see C=O. Do not say ketone yet: this carbon has an O on its other side. The three together are an ester."
+    vi: "Bạn thấy C=O. Đừng vội gọi là ketone: carbon này còn một O ở phía bên kia. Cả ba nguyên tử là một ester."
+  ether:
+    en: "An O between two carbons. It is no ether, because one of the two carbons has a C=O. It belongs to the ester."
+    vi: "Một O nằm giữa hai carbon. Đây không phải ether vì một trong hai carbon có C=O. O này thuộc về ester."
+  ring:
+    en: "One of the six carbons of the ring. The ring is a frame with a name of its own."
+    vi: "Một trong sáu carbon của vòng. Vòng là một cái khung có tên riêng."
+  acid:
+    en: "You see C=O. Its carbon has an OH on the other side, so the group is an acid."
+    vi: "Bạn thấy C=O. Carbon của nó có OH ở phía bên kia, vậy nhóm này là acid."
+  alcohol:
+    en: "An OH. It is no alcohol, because its carbon has a C=O. It belongs to the acid."
+    vi: "Một nhóm OH. Đây không phải alcohol vì carbon của nó có C=O. Nhóm OH này thuộc về acid."
+# By hand, on the drawing: 1 is the methyl group; 2, 3 and 4 the ester; 5 to 10 the ring; 11, 12 and 13 the acid.
+checks:
+  - in: {atom: 1}
+    out: {size: 1, say: end}
+  - in: {atom: 3}
+    out: {size: 3, say: ketone}
+  - in: {atom: 4}
+    out: {size: 3, say: ether}
+  - in: {atom: 5}
+    out: {size: 6, say: ring}
+  - in: {atom: 10}
+    out: {size: 6, say: ring}
+  - in: {atom: 11}
+    out: {size: 3, say: acid}
+  - in: {atom: 13}
+    out: {size: 3, say: alcohol}
