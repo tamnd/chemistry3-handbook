@@ -1,0 +1,50 @@
+# P1, chapter 4. The ray of Thomson (1897) between two plates and between two coils. The numbers are the first line of the
+# second table of thomson1897: at 225 V over 1.5 cm the patch moves 8 cm for 110 cm of path, and coils with 5.5e-4 T move
+# it by the same amount. Both shifts grow in proportion to the push. The coils push the ray up here. The still picture is
+# figs/P1/p1-04-ray-bends.py. In the drawing the bend is three times larger than it was, and the tube is cut short.
+inputs:
+  - key: u
+    label: {en: "Voltage of the upper plate against the lower one (V)", vi: "Hiệu điện thế giữa bản trên và bản dưới (V)"}
+    min: -225
+    max: 225
+    step: 25
+    start: -225
+  - key: b
+    label: {en: "Magnetic field of the coils (10<sup>−4</sup> T)", vi: "Từ trường của hai cuộn dây (10<sup>−4</sup> T)"}
+    min: 0
+    max: 6
+    step: 0.1
+    start: 0
+readout:
+  - key: shift
+    label: {en: "Place of the spot, up is plus (cm)", vi: "Vị trí vết sáng, phía trên là dương (cm)"}
+    unit: "cm"
+    digits: 1
+  - key: field
+    label: {en: "Electric field between the plates", vi: "Điện trường giữa hai bản"}
+    unit: "V/cm"
+    digits: 0
+say:
+  rest:
+    en: "No push on the ray. It goes straight, and the spot is in the middle."
+    vi: "Không có lực nào tác dụng lên tia. Tia đi thẳng và vết sáng nằm ở giữa."
+  down:
+    en: "The spot is {size} cm below the middle. The ray turns away from the plate that is negative, so its own charge is negative."
+    vi: "Vết sáng nằm dưới điểm giữa {size} cm. Tia lệch ra xa bản âm, vậy nó mang điện âm."
+  up:
+    en: "The spot is {size} cm above the middle. Make the upper plate negative and look for the place where the two pushes cancel."
+    vi: "Vết sáng nằm trên điểm giữa {size} cm. Hãy cho bản trên âm và tìm chỗ hai lực triệt tiêu nhau."
+  even:
+    en: "The two pushes cancel, and the ray goes straight. Its speed is the electric field divided by the magnetic field: {speed} million m/s."
+    vi: "Hai lực triệt tiêu nhau và tia đi thẳng. Tốc độ của tia bằng điện trường chia cho từ trường: {speed} triệu m/s."
+# By hand: 8 cm x 100/225 = 3.556 cm. 15000 V/m divided by 5.5e-4 T is 27.27 million m/s. With -100 V and 2.4e-4 T the
+# spot is 8 x (2.4/5.5 - 100/225) = -0.065 cm from the middle, which the eye does not see.
+checks:
+  - in: {u: -225, b: 0}
+    out: {shift: -8, field: 150, say: down}
+  - in: {u: 100, b: 0}
+    out: {shift: 3.5555555555555554, field: 66.66666666666667, say: up}
+  - in: {u: -225, b: 5.5}
+    out: {shift: 0, field: 150, speed: 27.272727272727273, say: even}
+  - in: {u: 0, b: 0}
+    out: {shift: 0, field: 0, say: rest}

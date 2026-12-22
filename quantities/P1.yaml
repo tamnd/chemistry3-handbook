@@ -106,12 +106,27 @@
   dim: L T^-1
   unit: m/s
   home: P1/13-the-crowd-in-the-box
-  chapters: [P1/06-an-electron-is-not-a-planet]
+  chapters: [P1/04-what-is-inside, P1/06-an-electron-is-not-a-planet]
 - symbol: y
   name: height in a column of grains
   dim: L
   unit: m
   home: P1/01-who-has-seen-an-atom
+- symbol: \mathcal{E}
+  name: electric field strength
+  dim: M L I^-1 T^-3
+  unit: V/m
+  home: P1/04-what-is-inside
+- symbol: B
+  name: magnetic flux density
+  dim: M I^-1 T^-2
+  unit: T
+  home: P1/04-what-is-inside
+- symbol: l
+  name: length of the plates
+  dim: L
+  unit: m
+  home: P1/04-what-is-inside
 - symbol: A
   name: mass number
   dim: 1

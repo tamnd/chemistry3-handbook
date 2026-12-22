@@ -168,6 +168,24 @@ symbols:
     concept: ""
     volume: P1/01-who-has-seen-an-atom
     local: true
+  - latex: \mathcal{E}
+    macro: ""
+    meaning: electric field strength
+    concept: ""
+    volume: P1/04-what-is-inside
+    local: true
+  - latex: B
+    macro: ""
+    meaning: magnetic flux density
+    concept: ""
+    volume: P1/04-what-is-inside
+    local: true
+  - latex: l
+    macro: ""
+    meaning: length of the plates
+    concept: ""
+    volume: P1/04-what-is-inside
+    local: true
   - latex: A
     macro: ""
     meaning: mass number
