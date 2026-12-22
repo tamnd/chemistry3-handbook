@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure f4-08-three-builders from figs/F4/f4-08-three-builders.py, function three_builders; fig:chn-builders -->
-<metadata id="m3-figure">{"name": "f4-08-three-builders", "source": "figs/F4/f4-08-three-builders.py", "function": "three_builders", "labels": ["fig:chn-builders"], "sha256": "5e33e0335ab1917f08e41a9bca9bde1962f1a48c1a1df82d562f8de4a84e5d76", "kind": "molecule-3d", "alt": "Three models of clay balls and toothpicks, each with eight balls and seven sticks. The first is one chain of eight. The second has a chain of five with two branches. The third has a chain of five with three branches."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-three-builders", "source": "figs/F4/f4-08-three-builders.py", "function": "three_builders", "labels": ["fig:chn-builders"], "sha256": "60b08b9d32c00c36f4121bc4c16670d376dba76a60e262bc96a4bc83f84c9fcd", "kind": "molecule-3d", "alt": "Three models of clay balls and toothpicks, each with eight balls and seven sticks. The first is one chain of eight. The second has a chain of five with two branches. The third has a chain of five with three branches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,3 +25,27 @@ title: Solutions
 4. At carbon 1 the chain ends. A carbon that hangs on it makes the chain longer by one, and then it is no branch.
 5. From the other end the branch sits at $7 - 4 = 3$. The right name is 3-methylhexane. The wrong name leads to the same drawing, but not to the same place in an index.
 :::
+
+::: answer chk:chn-branches
+1. *Tert*-butyl. The *tert* does not count, and b comes before e, m and p.
+2. Ethyl comes before methyl: 3-ethyl-2-methylhexane.
+3. A chain of seven, and at its middle carbon a branch of three carbons that holds on with its own middle one. Together $7 + 3 = 10$ carbons.
+4. 3-Ethyl-2,2-dimethylhexane. There is a comma between the two numbers 2, a hyphen on each side between number and letter, and no gap between dimethyl and hexane.
+5. Two numbers stand there, so there are two methyl groups, and the name must say so: 2,2-dimethylbutane.
+:::
+
+::: answer chk:chn-unsaturated
+1. Pent-2-ene. From the other end the double bond would start at 3, and 2 is lower. Like but-2-ene, it exists in two forms.
+2. The count began at the wrong end. The double bond is at the end of the chain, so it starts at 1: pent-1-ene.
+3. Three carbons in the chain, with a double bond at the end, and a methyl group at the middle carbon. A double bond in a chain of three always starts at carbon 1, if you count from the right end. So there is only one possible place.
+4. 2-Methylbutane, $\ce{C5H12}$. It has four hydrogens more, two for each double bond.
+5. The chain has five carbons. The triple bond starts at 2 from the left, and at 3 from the right, so 2 is right. The branch sits at 4: 4-methylpent-2-yne. The carbons 1, 2, 3 and 4 lie on one line.
+:::
+
+::: answer chk:chn-count
+1. Five, four and three. They give pentane, 2-methylbutane and 2,2-dimethylpropane.
+2. At least one of them is a repeat, because there are three. Give each drawing its name, and you will find it.
+3. $2n + 2 = 30$ gives $n = 14$. The count of hydrogens is the same with branches and without. You need to know only that there is no ring and no double bond.
+4. 2,2-Dimethylbutane has the lowest boiling point, 49.7 °C, so the first vapour is richest in it. But the others evaporate too, even below their own boiling points. The vapour is a mixture from the beginning.
+5. $10359 \times 2.4 = 24862$. The true number is higher by 32, about 0.1 percent.
+:::

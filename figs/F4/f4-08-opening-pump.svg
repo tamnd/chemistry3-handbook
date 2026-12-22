@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f4-08-opening-pump from figs/F4/f4-08-opening-pump.py, function opening_pump; fig:chn-opening -->
-<metadata id="m3-figure">{"name": "f4-08-opening-pump", "source": "figs/F4/f4-08-opening-pump.py", "function": "opening_pump", "labels": ["fig:chn-opening"], "sha256": "ebae2303d2b9bc0600894d483dc0fa21e118e918b2f2edb8f33fbb6933b736d0", "kind": "drawing", "alt": "On the left a petrol pump with a hose and a sign that says octane 95. On the right the skeleton of the molecule of the octane scale, 2,2,4-trimethylpentane. Its longest chain has five carbons, numbered 1 to 5, and three more carbons hang on it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-opening-pump", "source": "figs/F4/f4-08-opening-pump.py", "function": "opening_pump", "labels": ["fig:chn-opening"], "sha256": "4d55187bb3795c0c72a14432112887090e89193c61853755d0d2e0904a274c65", "kind": "drawing", "alt": "On the left a petrol pump with a hose and a sign that says octane 95. On the right the skeleton of the molecule of the octane scale, 2,2,4-trimethylpentane. Its longest chain has five carbons, numbered 1 to 5, and three more carbons hang on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
