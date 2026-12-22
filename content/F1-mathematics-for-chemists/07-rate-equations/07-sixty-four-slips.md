@@ -45,9 +45,9 @@ One round. First the slips of B are thrown, then those of A. A slip with the dot
 
 **Game 2, a slow second step.** Now a slip leaves B only if it shows its dot twice. So throw the slips of B, take those with the dot up and throw them once more. Those that show the dot again go to C, and all others go back to B. The rule for A stays.
 
-**Game 3, the other order.** Now A has the slow rule, with two throws, and B has the fast rule, with one.
+**Game 3, the other order.** Now A has the slow rule, with two throws, and B has the fast rule, with one. The table has three columns for each game.
 
-| Round | A, game 1 | B | C | A, game 2 | B | C | A, game 3 | B | C |
+| Round | 1: A | B | C | 2: A | B | C | 3: A | B | C |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 64 | 0 | 0 | 64 | 0 | 0 | 64 | 0 | 0 |
 | 1 | | | | | | | | | |
@@ -67,13 +67,13 @@ Draw the three columns of each game as curves. Then compare the column B of game
 
 Play first. Then look here.
 
-**What to expect in game 1.** On average half of A goes in each round, so A is 64, 32, 16, 8 and so on. B gets this half and loses half of what it had. From round 2 to round 3, for example, it goes from 32 to $32 - 16 + 8 = 24$.
+**What to expect in game 1.** On average half of A goes in each round, so A is 64, 32, 16, 8 and so on. B gets this half and loses half of what it had. From round 2 to round 3, for example, it goes from 32 to $32 - 16 + 8 = 24$. In the table A and B are the expected numbers, and the last line is one simulated game.
 
 | Round | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A, expected | 64 | 32 | 16 | 8 | 4 | 2 | 1 | 0.5 | 0.3 |
-| B, expected | 0 | 32 | 32 | 24 | 16 | 10 | 6 | 3.5 | 2 |
-| B, one simulated game | 0 | 30 | 37 | 28 | 20 | 10 | 5 | 4 | 2 |
+| A | 64 | 32 | 16 | 8 | 4 | 2 | 1 | 0.5 | 0.3 |
+| B | 0 | 32 | 32 | 24 | 16 | 10 | 6 | 3.5 | 2 |
+| B played | 0 | 30 | 37 | 28 | 20 | 10 | 5 | 4 | 2 |
 
 @fig:req-slip-table shows this simulated game slip by slip.
 
