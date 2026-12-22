@@ -1,7 +1,7 @@
 title: Who Takes the Electron?
 budget: 34
-concepts: [oxidation-number]
-figures: [p2-11-opening, p2-11-zinc-in-copper, p2-11-zinc-in-copper-particles, p2-11-who-gets-the-pair, p2-11-oxidation-rules, p2-11-oxidation-map, p2-11-not-a-charge, p2-11-two-halves, p2-11-clock-as-redox, p2-11-breathalyser]
+concepts: [oxidation-number, galvanic-cell, cell-voltage]
+figures: [p2-11-opening, p2-11-zinc-in-copper, p2-11-zinc-in-copper-particles, p2-11-who-gets-the-pair, p2-11-oxidation-rules, p2-11-oxidation-map, p2-11-not-a-charge, p2-11-two-halves, p2-11-clock-as-redox, p2-11-breathalyser, p2-11-cell-section, p2-11-cell-zoom, p2-11-no-bridge, p2-11-bridge-zoom, p2-11-circuit-of-charge, p2-11-three-views-cell]
 sims: []
 data: []
 sources: [exploratorium2026, karen2016, cccbdb2022, garnett1992, borkenstein1958]
