@@ -6,7 +6,7 @@ from _f2_09_plate import GLOW, SHADE, mix, oval
 from chb.figlib import FULL, figure, tint
 
 GOOD, SILENT = "#2F6F9F", "#A1381B"
-ROWS = (((0.72, 0.36), ("Two spots",), ("It is a mixture.",), ("how much there is of each",)),
+ROWS = (((0.72, 0.36), ("Two spots",), ("Nearly always a mixture.",), ("how much there is of each",)),
         ((0.55,), ("One spot",), ("It passed this test.",), ("that it is one substance",)),
         ((), ("No spot",), ("Less than I can see.",), ("that there is nothing",)),
         (("pair",), ("Same height,", "side by side"), ("It may be the same.",), ("that it is the same",)),
@@ -14,7 +14,7 @@ ROWS = (((0.72, 0.36), ("Two spots",), ("It is a mixture.",), ("how much there i
 
 
 @figure("f2-09-summary-plate-says", size=(FULL, 3.4), kind="map",
-        alt="A table with five rows. Two spots say that it is a mixture, and not how much there is of each. One spot says that it passed this test, and not that it is one substance. No spot says less than I can see, and not that there is nothing. "
+        alt="A table with five rows. Two spots say that it is nearly always a mixture, and not how much there is of each. One spot says that it passed this test, and not that it is one substance. No spot says less than I can see, and not that there is nothing. "
             "The same height side by side says that it may be the same, and not that it is the same. Another height side by side says that it is another substance, and not what it is.")
 def plate_says(c):
     page(c, FULL, 3.4)

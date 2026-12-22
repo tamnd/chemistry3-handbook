@@ -19,7 +19,7 @@ So today the box has two numbers, [1.00784, 1.00811]. They are the ends of the r
 ::: definition def:awt-standard (What the table promises) {lean="none: a convention for a table, with nothing to prove"}
 The **standard atomic weight** of an element belongs to all its *normal materials* and not to one sample. When it is an interval, it says: take a normal material, and the atomic weight of the element in it lies between these two ends.
 
-It is not the uncertainty of a measurement. It has no best value in the middle. And it does not speak of materials that were changed on purpose or by a rare accident of nature.
+It is not the uncertainty of a measurement. It has no best value in the middle. And it makes no promise for materials that were changed on purpose or by a rare accident of nature.
 :::
 
 What is normal? The commission that makes the table has a sentence for it. A normal material comes from the Earth and "is a reasonably possible source for this element or its compounds in commerce, for industry or science". It is not studied for "some extraordinary anomaly". And its isotopes were not changed much "in a geologically brief period" [@possolo2015, example E33]. Sea water is normal, and so are the juice and the gas in the cylinder. Heavy water from a factory is not. No table can protect you from a bottle that somebody has sorted atom by atom.
@@ -32,12 +32,12 @@ The interval of hydrogen goes from 1.00784 to 1.00811. How many heavy atoms are 
 | | Lower end | Standard water | Upper end |
 | -------- | ----- | ----- | ----- |
 | $A_\mathrm{r}$ | 1.00784 | 1.0079817 | 1.00811 |
-| Heavy atoms in a million | 15 | 156 | 283 |
-| $\delta$ | $-905$ ‰ | 0 | $+819$ ‰ |
+| Heavy atoms in a million | about 15 | 156 | about 283 |
+| $\delta$ | about $-900$ ‰ | 0 | about $+820$ ‰ |
 
-*Look back.* From one end to the other the number of heavy atoms grows by a factor of 19, and the atomic weight by 0.03 percent. Both are true. The heavy atoms are so few that even 19 times as many hardly move the mean.
+*Look back.* The deltas can only be round numbers. The ends are printed with five decimals, and half a unit of the last one is already 32 ‰. From one end to the other the number of heavy atoms grows by a factor of nearly 20, and the atomic weight by 0.03 percent. Both are true. The heavy atoms are so few that even this hardly moves the mean.
 
-*A gap that we leave open.* The survey of 2002 stops at $-836$ ‰ on one side, close to the lower end. On the other side its highest value is $+180$ ‰, in the hydrogen of the air, and this is only 1.00801. So a material near the upper end came later. We found no open page that names it.
+*A gap that we leave open.* The survey of 2002 stops at $-836$ ‰ on one side, close to the lower end. On the other side its table ends with $+180$ ‰, in the hydrogen of the air, and this is only 1.00801. The text of the survey tells of one strange water from a well in a French gas field, with $+375$ ‰, and even this is only 1.00804 [@usgsranges2002, p. 5]. So a material near the upper end came later. We found no open page that names it.
 :::
 
 ## Measured well, and still wide {#sec:awt-measure-or-nature}
@@ -72,9 +72,9 @@ $$ A_\mathrm{r} = \frac{a + b}{2}, \qquad u(A_\mathrm{r}) = \frac{b - a}{\sqrt{1
 For hydrogen this gives 1.007975 with $u = 0.00027/\sqrt{12} = 0.00008$.
 :::
 
-"Equally likely" is a choice that we make because we know no better. @fig:awt-interval-of-hydrogen shows that it is not how matter is spread: far more hydrogen sits in the sea than in all cylinders together. So if your sample is a water, you do know better. All natural waters of the survey lie between 1.00790 and 1.00800, and @eq:awt-interval with these ends gives an uncertainty of 0.00003.
+"Equally likely" is a choice that we make because we know no better. @fig:awt-interval-of-hydrogen shows that it is not how matter is spread: far more hydrogen sits in the sea than in all cylinders together. So if your sample is a water, you do know better. All natural waters in the table of the survey lie between 1.00790 and 1.00800, and @eq:awt-interval with these ends gives an uncertainty of 0.00003.
 
-Many tables print one short number beside the interval or in place of it. For hydrogen it is 1.0080, and for chlorine 35.45. These are good enough for nearly everything, and @sec:awt-one-number is the reason why they have so few digits: more digits would promise something about your bottle that nobody knows.
+Many tables print one short number beside the interval or in place of it. For hydrogen it is 1.0080, and for chlorine 35.45. These are good enough for nearly everything, and the interval is the reason why they have so few digits: more digits would promise something about your bottle that nobody knows.
 
 ::: check chk:why-an-interval
 1. A student reads [15.99903, 15.99977] for oxygen and says: "They measured it several times and got results between these numbers." What was found in fact?

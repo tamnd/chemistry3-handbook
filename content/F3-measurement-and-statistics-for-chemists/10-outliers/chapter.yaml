@@ -1,0 +1,7 @@
+title: Outliers
+budget: 32
+concepts: [outlier, median, median-absolute-deviation]
+figures: [f3-10-opening, f3-10-three-views-outlier, f3-10-causes-of-a-far-value, f3-10-shifted-point, f3-10-two-decimals, f3-10-magnesium-pairs, f3-10-rule-before, f3-10-mean-runs-away, f3-10-median-by-hand, f3-10-mad-by-hand, f3-10-box-of-the-flour, f3-10-three-middles, f3-10-farthest-of-n, f3-10-grubbs-line, f3-10-one-hides-another]
+sims: []
+data: [tn1900-flour]
+sources: [possolo2015, youden1984, anscombe1966, natrella1963, nistgrubbs, nistoutliers]

@@ -1,0 +1,54 @@
+# F4, chapter 12. The reader puts the layers of an InChI on one after the other and sees how many drawings still fit. The still
+# picture is figs/F4/f4-12-layers-of-an-inchi.py: L-alanine, 391, 4, 1 and 1.
+inputs:
+  - key: molecule
+    label: {en: "Molecule (1 ethanol, 2 E-but-2-ene, 3 L-alanine)", vi: "Phân tử (1 ethanol, 2 E-but-2-ene, 3 L-alanine)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: layers
+    label: {en: "Layers that you read", vi: "Số lớp bạn đọc"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: drawings
+    label: {en: "Drawings that still fit", vi: "Số hình vẽ còn khớp"}
+    digits: 0
+  - key: substances
+    label: {en: "Substances that the last drawing stands for (0: not yet one drawing)", vi: "Số chất mà hình cuối cùng biểu diễn (0: chưa còn một hình)"}
+    digits: 0
+say:
+  many:
+    en: "More than one drawing fits. Read the next layer."
+    vi: "Có hơn một hình vẽ khớp. Hãy đọc lớp tiếp theo."
+  twins:
+    en: "One drawing is left, and it stands for two substances. The last layer chooses."
+    vi: "Còn lại một hình, và nó biểu diễn hai chất. Lớp cuối cùng sẽ chọn."
+  one:
+    en: "One substance is left."
+    vi: "Còn lại một chất."
+  enough:
+    en: "One substance is left. Ethanol has no hand and no double bond, so its InChI ends after the hydrogens."
+    vi: "Còn lại một chất. Ethanol không có tay và không có liên kết đôi, nên InChI của nó kết thúc sau lớp hydro."
+# By hand: C2H6O is ethanol or dimethyl ether, and C-C-O leaves ethanol. C4H8 is but-1-ene, but-2-ene, methylpropene, cyclobutane or
+# methylcyclopropane; a chain of four leaves the first two. The 391 and the 4 of alanine are the counts of the text, made by a program.
+checks:
+  - in: {molecule: 1, layers: 1}
+    out: {drawings: 2, substances: 0, say: many}
+  - in: {molecule: 1, layers: 4}
+    out: {drawings: 1, substances: 1, say: enough}
+  - in: {molecule: 2, layers: 1}
+    out: {drawings: 5, substances: 0, say: many}
+  - in: {molecule: 2, layers: 2}
+    out: {drawings: 2, substances: 0, say: many}
+  - in: {molecule: 2, layers: 3}
+    out: {drawings: 1, substances: 2, say: twins}
+  - in: {molecule: 3, layers: 1}
+    out: {drawings: 391, substances: 0, say: many}
+  - in: {molecule: 3, layers: 2}
+    out: {drawings: 4, substances: 0, say: many}
+  - in: {molecule: 3, layers: 4}
+    out: {drawings: 1, substances: 1, say: one}

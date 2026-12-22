@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.35pt" height="147.67pt" viewBox="0 0 246.35 147.67">
 <!-- figure f2-10-read-four-tubes from figs/F2/f2-10-read-four-tubes.py, function four_tubes; fig:mel-four-tubes -->
-<metadata id="m3-figure">{"name": "f2-10-read-four-tubes", "source": "figs/F2/f2-10-read-four-tubes.py", "function": "four_tubes", "labels": ["fig:mel-four-tubes"], "sha256": "3a340ba76da3a594408a6f2ddfae501c6949ba4280e6a7a86bbd242926fa827d", "kind": "drawing", "alt": "Four thin tubes, A to D, at the same temperature. A holds a dry powder, B a powder with drops at the wall, C a clear liquid, and D a clear liquid with one crystal in it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-read-four-tubes", "source": "figs/F2/f2-10-read-four-tubes.py", "function": "four_tubes", "labels": ["fig:mel-four-tubes"], "sha256": "f5a8a499b61cfff6a2c84f529780b99fce9b4285f217171fb06b9399bf82adfd", "kind": "drawing", "alt": "Four thin tubes, A to D, at the same temperature. A holds a dry powder, B a powder with drops at the wall, C a clear liquid, and D a clear liquid with one crystal in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

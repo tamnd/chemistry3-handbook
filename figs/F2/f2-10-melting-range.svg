@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="101.06pt" viewBox="0 0 378.1 101.06">
 <!-- figure f2-10-melting-range from figs/F2/f2-10-melting-range.py, function melting_range; fig:mel-range -->
-<metadata id="m3-figure">{"name": "f2-10-melting-range", "source": "figs/F2/f2-10-melting-range.py", "function": "melting_range", "labels": ["fig:mel-range"], "sha256": "bf514044fa98884d6e6dfb150f4ddf4714465f0b9762c699876ac8e4983b0d9b", "kind": "drawing", "alt": "Three thin tubes at four temperatures. They hold benzoic acid with no strangers, with 2 percent and with 10 percent. At 80 degrees Celsius all are dry. At 110 degrees the third one sinks into its liquid. At 118 degrees the third is clear and the second is wet. At 122 degrees the second is clear too, and the first is still dry."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-melting-range", "source": "figs/F2/f2-10-melting-range.py", "function": "melting_range", "labels": ["fig:mel-range"], "sha256": "a1f80ce0ebf0aff714f7606cb7a8780f641d672706d988ecb015d3a13be25655", "kind": "drawing", "alt": "Three thin tubes at four temperatures. They hold benzoic acid with no strangers, with 2 percent and with 10 percent. At 80 degrees Celsius all are dry. At 110 degrees the third one sinks into its liquid. At 118 degrees the third is clear and the second is wet. At 122 degrees the second is clear too, and the first is still dry."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

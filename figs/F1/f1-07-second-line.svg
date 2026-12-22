@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.18pt" height="138.77pt" viewBox="0 0 374.18 138.77">
 <!-- figure f1-07-second-line from figs/F1/f1-07-second-line.py, function second_line; fig:req-second-line -->
-<metadata id="m3-figure">{"name": "f1-07-second-line", "source": "figs/F1/f1-07-second-line.py", "function": "second_line", "labels": ["fig:req-second-line"], "sha256": "2d75e7c472548ae48da9340ec68e4ecaa971eff2b3aabd7d769383e4dca3583b", "kind": "graph", "alt": "Left: the logarithm of c over c0 against the time to 100 seconds. Order one is a falling straight line, order two bends and gets flatter. Right: one over c. Order two is a rising straight line from 10 to 60 litres per mole, and order one bends upward."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-second-line", "source": "figs/F1/f1-07-second-line.py", "function": "second_line", "labels": ["fig:req-second-line"], "sha256": "47974c77b46a1243ebf4182a240efcac9d64bb820fa8d7106bddc3f3b5e7040b", "kind": "graph", "alt": "Left: the logarithm of c over c0 against the time to 100 seconds. Order one is a falling straight line, order two bends and gets flatter. Right: one over c. Order two is a rising straight line from 10 to 60 litres per mole, and order one bends upward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ The unit of the tubes is 1 mm of the real thing: 1 mm wide inside, 3 mm of powde
 import math
 import random
 
-from _f2_04 import STEEL, tint
+from _f2_04 import PUSH, STEEL, tint
 
 MELT = "#3B78A8"         # what is liquid
 CRYSTAL = "#8C969E"      # what is solid
@@ -123,10 +123,33 @@ def thermometer(c, x, y, long, thread, r=0.42, bulb=0.7, colour=HOT):
     c.circle((x, y), bulb, fill=colour, width=0.8, n=40)
 
 
+def oval(c, p, turn, fill, edge, r=0.42, width=0.6):
+    """A flat molecule from the side, longer than it is thick."""
+    a = math.radians(turn)
+    pts = [(p[0] + r * math.cos(t) * math.cos(a) - 0.6 * r * math.sin(t) * math.sin(a), p[1] + r * math.cos(t) * math.sin(a) + 0.6 * r * math.sin(t) * math.cos(a))
+           for t in [2 * math.pi * i / 28 for i in range(28)]]
+    c.path(pts, closed=True, fill=fill, color=edge, width=width)
+
+
 def words(c, x, y, lines, step, size="small", pos="right", colour="ink"):
     """Lines of text from (x, y) down."""
     for i, line in enumerate(lines):
         c.text((x, y - i * step), line, pos=pos, gap=0, size=size, color=colour)
+
+
+def page(c, lines, w=9.4, h=5.2, lines_from=0.75, step=0.9, colours=()):
+    """A page of a notebook with its lower left corner at (0, 0); the first line of text stands on the highest rule."""
+    c.rounded_rect(0, 0, w, h, 0.12, fill="#FFFDF5", color=STEEL, width=0.8)
+    rules = []
+    y = lines_from
+    while y < h - 0.6:
+        c.segment((0.3, y), (w - 0.3, y), color="#A9BCCB", width=0.5)
+        rules.append(y)
+        y += step
+    c.segment((1.1, 0), (1.1, h), color=tint(PUSH, 0.55), width=0.6)
+    for i, line in enumerate(lines):
+        if line:
+            c.text((1.4, rules[-1 - i] + 0.28), line, pos="right", gap=0, size="small", color=colours[i] if i < len(colours) else "ink")
 
 
 assert [round(ends_at(BENZOIC, x), 1) for x in (0, 0.01, 0.02, 0.05, 0.1)] == [122.4, 121.6, 120.9, 118.7, 114.9]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.98pt" height="180.5pt" viewBox="0 0 298.98 180.5">
 <!-- figure f3-12-measure-or-nature from figs/F3/f3-12-measure-or-nature.py, function measure_or_nature; fig:awt-measure-or-nature -->
-<metadata id="m3-figure">{"name": "f3-12-measure-or-nature", "source": "figs/F3/f3-12-measure-or-nature.py", "function": "measure_or_nature", "labels": ["fig:awt-measure-or-nature"], "sha256": "db69821fa115df23b2913125e03a5ce44057acdd19f8ae858021cee3ea92b6cc", "kind": "graph", "alt": "Seven rows for hydrogen, lithium, boron, carbon, nitrogen, oxygen and sulfur over a logarithmic axis from a ten millionth to a tenth. In each row a left dot, the scatter of one measurement, and a right dot, the width in nature, are joined by a line. For boron the two dots are a factor of 94 apart, for nitrogen 2400."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-measure-or-nature", "source": "figs/F3/f3-12-measure-or-nature.py", "function": "measure_or_nature", "labels": ["fig:awt-measure-or-nature"], "sha256": "6f963ea6b1cb041242931a7febd24c9e2b85607a0ebeccbad45cb8b6088e2a6d", "kind": "graph", "alt": "Seven rows for hydrogen, lithium, boron, carbon, nitrogen, oxygen and sulfur over a logarithmic axis from a ten millionth to a tenth. In each row a left dot, the scatter of one measurement, and a right dot, the width in nature, are joined by a line. For boron the two dots are a factor of 94 apart, for nitrogen 2400."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

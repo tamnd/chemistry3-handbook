@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="152.35pt" viewBox="0 0 378.1 152.35">
 <!-- figure f2-10-two-bottles-no-label from figs/F2/f2-10-two-bottles-no-label.py, function two_bottles; fig:mel-two-bottles -->
-<metadata id="m3-figure">{"name": "f2-10-two-bottles-no-label", "source": "figs/F2/f2-10-two-bottles-no-label.py", "function": "two_bottles", "labels": ["fig:mel-two-bottles"], "sha256": "23fc2bfcbbd34c8d06c3d32d4bdcc423ed7eab1569e0b0e5318ea6a3e815b7ac", "kind": "drawing", "alt": "Two equal glass bottles. Both are half full of white crystals, and on both the label is empty except for a question mark. Beside each of them stands a card with the words melts at 133 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-two-bottles-no-label", "source": "figs/F2/f2-10-two-bottles-no-label.py", "function": "two_bottles", "labels": ["fig:mel-two-bottles"], "sha256": "c56b0a98ed747b5fc689ace8a1b510f188c756f9aaf3037819d2fee9af23188b", "kind": "drawing", "alt": "Two equal glass bottles. Both are half full of white crystals, and on both the label is empty except for a question mark. Beside each of them stands a card with the words melts at 133 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

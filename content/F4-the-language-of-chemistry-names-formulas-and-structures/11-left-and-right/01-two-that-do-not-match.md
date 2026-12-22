@@ -10,7 +10,7 @@ The two carvones in three views. The dashed line between the models is a mirror 
 
 Is that a real difference, or can you turn one model until it looks like the other? Try it with your eyes in @fig:han-pair. The two models stand face to face with a mirror between them. Take the right one and turn it round, so that its oxygen atom points to the right like that of the left one. Now what was in front is behind. One thing or another is always wrong.
 
-::: figure fig:han-pair {fig=f4-11-carvone-pair width=0.85}
+::: figure fig:han-pair {fig=f4-11-carvone-pair width=0.85 interactive=carvone-pair}
 (*R*)-Carvone and its mirror image, (*S*)-carvone. The oxygen atom is red and the hydrogen atoms are white.
 :::
 

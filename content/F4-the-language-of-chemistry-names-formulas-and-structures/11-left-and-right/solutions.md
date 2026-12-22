@@ -126,7 +126,7 @@ A same, B mirror images, C neither, D same, E neither, F mirror images.
 - *A*: both are *R*. The ranks are Br, Cl, F, H, with H behind, and both times you go with the clock. The second drawing is the first one, turned on the paper by 120°.
 - *B*: the first is (*R*)-limonene and the second (*S*)-limonene. The skeleton was turned by half a turn on the paper, and the wedge has changed its kind.
 - *C*: the first cross has the letters *RR* and the second *SR*. One letter has changed and one has stayed. They are neither the same nor mirror images.
-- *D*: *RS* and *SR* with equal ends. Turn one cross by half a turn, and you have the other. It is a meso form.
+- *D*: *SR* and *RS* with equal ends. Turn one cross by half a turn, and you have the other. It is a meso form.
 - *E*: *E* and *Z*. They are two forms of but-2-ene, and each is its own mirror image.
 - *F*: the first is *S* and the second is *R*. The second cross is the first after a quarter turn with the clock, and Chapter 6 showed that a quarter turn gives the mirror image.
 :::
@@ -160,7 +160,7 @@ Menthol: carbon 2 is *S* and carbon 5 is *R*. Vitamin C: *p* is *R* and *q* is *
 
 *Centre q.* The ranks are $\ce{OH}$, the carbon *p*, $\ce{CH2OH}$, H. The $\ce{OH}$ is on a full wedge and H is behind. From below to the right and to the upper left: against the clock, *S*.
 
-The page of PubChem calls menthol (1*R*,2*S*,5*R*). For vitamin C its name begins with (5*R*)-5-[(1*S*)-1,2-dihydroxyethyl]: *p* is atom 5 of the ring, and *q* is atom 1 of the side chain.
+The page of PubChem calls menthol (1*R*,2*S*,5*R*). For vitamin C its name begins with (2*R*)-2-[(1*S*)-1,2-dihydroxyethyl]: *p* is atom 2 of the ring in this name, and *q* is atom 1 of the side chain.
 
 The wedge between *p* and *q* has its narrow end at *p*. So it speaks about *p* only. At *q* the wedge to the $\ce{OH}$ does the work.
 :::

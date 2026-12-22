@@ -1,7 +1,7 @@
 ---
 title: Giai đoạn chậm nhất quyết định nhịp độ
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/08-the-slowest-step.md
-source_hash: d6d327f5
+source_hash: 461fb5de
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,10 @@ $$ 0 \le b \le \frac{k_1}{k_2}\,c_0. $$
 Không hạt nào mất đi, nên $a + b + c = c_0$, và
 $$ c = c_0\left(1 - e^{-k_1 t}\right) - b. $$ {#eq:fas-product-behind}
 Số hạng thứ nhất là đường cong mà bạn sẽ có nếu giai đoạn hai không mất chút thời gian nào. Sản phẩm thấp hơn đường cong này một khoảng $b$, và khoảng đó nhiều nhất là phần $k_1/k_2$ của $c_0$.
+:::
+
+::: lean der:fas-slow-step
+**Máy tính đã kiểm tra điều này.** Lean lấy ba dòng của @mod:fas-two-steps và kiểm tra cả hai kết quả cho mọi thời điểm sau lúc bắt đầu. B không bao giờ vượt quá phần $k_1/k_2$ của $c_0$. Còn sản phẩm chậm hơn đường cong của giai đoạn thứ nhất nhiều nhất cũng chừng ấy, và không bao giờ đi trước nó. Cơ chế có một giai đoạn chạy được cả chiều ngược lại là một trường hợp khác, và ở đây Lean không xét đến.
 :::
 
 Nếu giai đoạn hai nhanh hơn một trăm lần thì sản phẩm không bao giờ thấp hơn quá một phần trăm của $c_0$. Bạn khó mà tìm ra điều đó trong một phép đo, và bạn sẽ chỉ thấy $k_1$.

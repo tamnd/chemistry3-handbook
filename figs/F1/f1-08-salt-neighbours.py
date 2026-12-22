@@ -30,7 +30,7 @@ def salt_neighbours(c):
     o = np.zeros(3)
     ends = [np.array([1.0, 0, 0]), np.array([1.0, 0, -1.0]), np.array([1.0, 1.0, -1.0])]
     for e, colour in zip(ends, (FIRST, SECOND, SUM), strict=True):
-        s.arrow(o, e, start=0.3, end=0.3, color=colour, width=2.0)
+        s.arrow(o, e, start=0.3, end=0.3, color=colour, width=2.0, lift=0.15)
     s.show()
     for e, colour, far, share, side in zip(ends, (FIRST, SECOND, SUM), FAR, (1, 1, 1), ("below", "right", "right"), strict=True):
         c.text(s.at(share * e), far, pos=side, gap=12, color=colour)

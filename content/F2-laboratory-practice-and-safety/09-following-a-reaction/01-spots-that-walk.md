@@ -118,7 +118,7 @@ If the share of the time decides, then you can change it from two sides: with an
 What salt in the water can do. The heights are made up. Whether your colours move like this, only your own strips can tell.
 :::
 
-With a pinch of salt in it, the water between the fibres is full of ions. They hold on to the water, and they stand between the charges of the dye and those of the paper. So the bargain between the paper and the water changes, and each colour has its own bargain. One spot may rise and the other may fall, as in @fig:tlc-salt-in-the-water. It is hard to say beforehand which one. It is easy to try.
+With a pinch of salt in it, the water between the fibres is full of ions. They hold on to the water, and they stand between the charges of the dye and those of the paper. So the bargain between the paper and the water changes, and each colour has its own bargain. One spot may rise and the other may fall, as in @fig:tlc-salt-in-the-water. It is hard to say beforehand which one. You can try it with six strips of a coffee filter (@lab:tlc-colours-walk).
 
 ::: check chk:spots-that-walk
 1. In @fig:tlc-five-lanes, which of the lanes 1 to 5 hold one colour and which hold more than one?

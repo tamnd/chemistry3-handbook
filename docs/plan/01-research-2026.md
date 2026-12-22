@@ -1106,7 +1106,7 @@ These stay out until somebody finds a primary source: a long chain of uranium wi
 | Lean and Mathlib have moved past the pin of the sister projects | chemistry3-lean keeps their pin, v4.36.0, and the three projects move together | 43-lean.md |
 | Statements in Lean can hide their chemistry | Each theorem lists its chemical assumptions, and none of them is its conclusion | 43-lean.md |
 | A proof of the deficiency zero theorem exists elsewhere | Port it with credit, after a person has read its statements | 43-lean.md, P17 |
-| "Proved in Lean" is easy to say | We say it only after our own build and `#print axioms` | 43-lean.md |
+| "Proved in Lean" is easy to say | We say it after a build of every file on a clean machine and a look at the axioms | 43-lean.md |
 | NIST databases have terms of their own | Link, and cite single values; ask in writing for more | 44-numbers-and-data.md |
 | Atomic weights are intervals for some elements | Both the interval and the abridged value are stored | 44-numbers-and-data.md |
 | New CODATA values are due | Typed once in `constants/`, so that one pull request changes them | 44-numbers-and-data.md |

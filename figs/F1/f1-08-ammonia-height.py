@@ -42,6 +42,6 @@ def ammonia_height(left, right):
             c.label(s.at(H[0] + 0.55 * A), r"\mathbf{a}", pos="below", gap=5, color=FIRST)
             c.label(s.at(H[0] + 0.62 * B), r"\mathbf{b}", pos="above", gap=5, color=SECOND)
         else:
-            c.text(s.at(middle + [0, 0.06, 0]), "0.382 Å", pos="right", gap=5, color=SUM)
+            c.text(s.at(middle), "0.382 Å", pos="below right", gap=16, color=SUM)
         c.view(-2.45, 2.2, -1.6, 1.5)
         c.caption = "two arrows in the plane, one upright" if c is left else "the shadow of a bond"

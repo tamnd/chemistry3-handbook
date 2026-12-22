@@ -1,0 +1,58 @@
+# F4, chapter 11. The reader chooses four groups, and the tournament gives the ranks 1 to 4. The still picture is
+# figs/F4/f4-11-tournament-alanine.py. The start is alanine.
+uses: space
+inputs:
+  - key: a
+    label: {en: "First group", vi: "Nhóm thứ nhất"}
+    min: 1
+    max: 18
+    step: 1
+    start: 5
+  - key: b
+    label: {en: "Second group", vi: "Nhóm thứ hai"}
+    min: 1
+    max: 18
+    step: 1
+    start: 1
+  - key: c
+    label: {en: "Third group", vi: "Nhóm thứ ba"}
+    min: 1
+    max: 18
+    step: 1
+    start: 8
+  - key: d
+    label: {en: "Fourth group", vi: "Nhóm thứ tư"}
+    min: 1
+    max: 18
+    step: 1
+    start: 11
+readout:
+  - key: rounds
+    label: {en: "Spheres that you need", vi: "Số vòng cần xét"}
+    digits: 0
+say:
+  one:
+    en: "The four atoms on the centre are all different, so the first sphere decides everything."
+    vi: "Bốn nguyên tử gắn vào nguyên tử trung tâm đều khác nhau, nên vòng thứ nhất quyết định tất cả."
+  two:
+    en: "Groups that are equal in the first sphere go on to the second. A disc with a broken edge is a copy."
+    vi: "Các nhóm bằng nhau ở vòng thứ nhất phải xét tiếp vòng thứ hai. Hình tròn viền đứt là nguyên tử được đếm lặp."
+  three:
+    en: "Two groups are still equal after the second sphere, so the third one decides. A disc with a broken edge is a copy."
+    vi: "Có hai nhóm vẫn bằng nhau sau vòng thứ hai, nên vòng thứ ba quyết định. Hình tròn viền đứt là nguyên tử được đếm lặp."
+  tie:
+    en: "Two of the groups are the same. This carbon atom has no hand, and there are no ranks to give."
+    vi: "Có hai nhóm giống nhau. Nguyên tử carbon này không có tính trái phải, nên không có hạng để xếp."
+# r1 to r4 are the ranks of the first to the fourth group. All 3060 choices of four of the 18 groups were compared with the
+# CIP labels of RDKit when this figure was made.
+checks:
+  - in: {a: 5, b: 1, c: 8, d: 11}
+    out: {rounds: 2, r1: 4, r2: 3, r3: 1, r4: 2, say: two}
+  - in: {a: 5, b: 6, c: 14, d: 2}
+    out: {rounds: 3, r1: 4, r2: 3, r3: 2, r4: 1, say: three}
+  - in: {a: 5, b: 1, c: 8, d: 9}
+    out: {rounds: 1, r1: 4, r2: 3, r3: 2, r4: 1, say: one}
+  - in: {a: 11, b: 3, c: 8, d: 5}
+    out: {rounds: 2, r1: 3, r2: 2, r3: 1, r4: 4, say: two}
+  - in: {a: 5, b: 1, c: 1, d: 9}
+    out: {r1: 0, say: tie}

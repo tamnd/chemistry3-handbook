@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng Arrhenius
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/06-the-line-of-arrhenius.md
-source_hash: a2d99812
+source_hash: 82fbdadb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,10 @@ Thường thì bạn chỉ có hằng số tốc độ phản ứng ở hai nhi�
 Viết @eq:fas-arrhenius-line cho $T_1$ và cho $T_2$, rồi trừ. Số hạng $\ln A$ mất đi:
 $$ \ln\frac{k(T_2)}{k(T_1)} = \frac{E_\mathrm{a}}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right). $$ {#eq:fas-arrhenius-two-point}
 Vế trái là logarit của một tỉ số, nên đơn vị của $k$ không quan trọng. Có thể tính theo giây hay theo phút, miễn là cả hai lần như nhau.
+:::
+
+::: lean der:fas-arrhenius-two-point
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:fas-arrhenius-two-point rồi lật ngược nó lại: hai hằng số tốc độ phản ứng ở hai nhiệt độ khác nhau cho đúng một $E_\mathrm{a}$. Nó coi @eq:fas-arrhenius là đúng ở cả hai nhiệt độ, với $A$ lớn hơn không. Hai điểm thì lúc nào cũng nằm trên một đường thẳng, nên chúng không cho bạn biết định luật có đúng hay không. Phải có thêm điểm mới biết được.
 :::
 
 ::: example ex:fas-ea-two-points (Rào năng lượng từ hai hằng số)

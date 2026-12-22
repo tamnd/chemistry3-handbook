@@ -38,5 +38,5 @@ def ratio_against_a_standard(c):
         c.text((x - 0.9, y - 0.42), b, color=colour)
         c.segment((x - 1.65, y), (x - 0.15, y), color=colour, width=0.8)
         c.text((x + 0.1, y), "= 1.0162", pos="right", gap=0, color=colour)
-    c.arrow((10.8, 3.2), (11.75, 3.45), color="muted", width=0.8)
-    c.arrow((10.8, 1.8), (11.75, 3.05), color="muted", width=0.8)
+    c.arrow((10.75, 3.75), (11.75, 3.6), color="muted", width=0.8)
+    c.arrow((10.75, 1.4), (11.75, 3.1), color="muted", width=0.8)
