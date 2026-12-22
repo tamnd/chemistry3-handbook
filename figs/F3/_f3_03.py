@@ -58,3 +58,29 @@ def bars(f, counts, width=1.0, colour=READ, k=0.6, first=None):
             continue
         a = x - width / 2 if first is None else x
         f.c.polygon([f(a, 0), f(a + width, 0), f(a + width, n), f(a, n)], fill=tint(colour, k), width=0.5, color=colour)
+
+
+def bell(x, m=0.0, s=1.0):
+    """The height of the bell curve with the mean m and the standard deviation s; the area is 1."""
+    return math.exp(-((x - m) / s) ** 2 / 2) / (s * math.sqrt(2 * math.pi))
+
+
+def within(k):
+    """The share of the bell within k standard deviations of the mean."""
+    return math.erf(k / math.sqrt(2))
+
+
+assert [round(100 * within(k), 1) for k in (1, 2, 3)] == [68.3, 95.4, 99.7]
+# The numbers of ways in which ten coins show 0 to 10 heads.
+WAYS = [math.comb(10, k) for k in range(11)]
+assert sum(WAYS) == 1024 and sum(w * (k - 5) ** 2 for k, w in enumerate(WAYS)) == 2560
+assert sum(WAYS[4:7]) == 672 and sum(WAYS[2:9]) == 1002
+
+
+def groups(n):
+    """The means of the results of the rod in groups of n, in the order of the table."""
+    return [mean(RESULTS[i:i + n]) for i in range(0, len(RESULTS) - n + 1, n)]
+
+
+FOURS = groups(4)
+assert len(FOURS) == 25 and abs(deviation(FOURS) - 1.27) < 0.005 and abs(S / 2 - 1.52) < 0.005

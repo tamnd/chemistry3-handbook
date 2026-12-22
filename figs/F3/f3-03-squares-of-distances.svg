@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.13pt" height="80.8pt" viewBox="0 0 375.13 80.8">
 <!-- figure f3-03-squares-of-distances from figs/F3/f3-03-squares-of-distances.py, function squares_of_distances; fig:sca-squares-of-distances -->
-<metadata id="m3-figure">{"name": "f3-03-squares-of-distances", "source": "figs/F3/f3-03-squares-of-distances.py", "function": "squares_of_distances", "labels": ["fig:sca-squares-of-distances"], "sha256": "7cd6675d079ac1187d44753c19fa1073eb6867ea9fe497b5edf9b584cdacd68b", "kind": "drawing", "alt": "Four squares stand in a row. Their sides are the distances 2, 1, 2 and 3 and their areas are 4, 1, 4 and 9; the result on the mean has a point only. The areas add to 18. Beside them stands one more square, of the area 18 divided by 4, which is 4.5. Its side is 2.12, the standard deviation."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-squares-of-distances", "source": "figs/F3/f3-03-squares-of-distances.py", "function": "squares_of_distances", "labels": ["fig:sca-squares-of-distances"], "sha256": "89ee8127603d72aba14ea899e3c5dc5ec3090bffaeab46fe10b8aacbf7ca481b", "kind": "drawing", "alt": "Four squares stand in a row. Their sides are the distances 2, 1, 2 and 3 and their areas are 4, 1, 4 and 9; the result on the mean has a point only. The areas add to 18. Beside them stands one more square, of the area 18 divided by 4, which is 4.5. Its side is 2.12, the standard deviation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

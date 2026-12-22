@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.83pt" height="109.86pt" viewBox="0 0 297.83 109.86">
 <!-- figure f3-03-distances from figs/F3/f3-03-distances.py, function distances; fig:sca-distances -->
-<metadata id="m3-figure">{"name": "f3-03-distances", "source": "figs/F3/f3-03-distances.py", "function": "distances", "labels": ["fig:sca-distances"], "sha256": "c731bdc3f4a3bee13fbe0abfea278c9e85e7ed5fdb5c6b144ecac735a7fe8f70", "kind": "drawing", "alt": "Five rows, one for each result. A vertical line marks the mean, 0.069 percent. The first result lies on the line. Arrows lead from the line to the other four: 0.002 to the right, 0.001 to the left, 0.002 to the right and 0.003 to the left. Together the arrows to the right are as long as the arrows to the left."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-distances", "source": "figs/F3/f3-03-distances.py", "function": "distances", "labels": ["fig:sca-distances"], "sha256": "2a316b236c715a107f79915acdb0cf9ceb6e2e72a375dea87846b7b793f67bc9", "kind": "drawing", "alt": "Five rows, one for each result. A vertical line marks the mean, 0.069 percent. The first result lies on the line. Arrows lead from the line to the other four: 0.002 to the right, 0.001 to the left, 0.002 to the right and 0.003 to the left. Together the arrows to the right are as long as the arrows to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

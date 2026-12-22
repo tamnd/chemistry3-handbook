@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.46pt" height="119.54pt" viewBox="0 0 376.46 119.54">
 <!-- figure f3-03-three-views-scatter from figs/F3/f3-03-three-views-scatter.py, function three_views_scatter; fig:sca-three-views -->
-<metadata id="m3-figure">{"name": "f3-03-three-views-scatter", "source": "figs/F3/f3-03-three-views-scatter.py", "function": "three_views_scatter", "labels": ["fig:sca-three-views"], "sha256": "195af79e12bbe1af1cedcb5fcf949e66adef3ad787e4ac167ecd3450bc3b9339", "kind": "three-views", "alt": "Three pictures of one result. What you see: a square piece of metal with ten marked spots, and a display with 0.071 percent. What the crowd does: a pile of 100 dots, with one of the dots at 0.071 marked. What the symbols say: this result is 0.071 percent, the mean is 0.0678 percent, and the standard deviation 0.0030."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-three-views-scatter", "source": "figs/F3/f3-03-three-views-scatter.py", "function": "three_views_scatter", "labels": ["fig:sca-three-views"], "sha256": "81b179cd5b3bf64895ab4c395704e5cdb689d2d30bd0edb64e6fe0637777a0ac", "kind": "three-views", "alt": "Three pictures of one result. What you see: a square piece of metal with ten marked spots, and a display with 0.071 percent. What the crowd does: a pile of 100 dots, with one of the dots at 0.071 marked. What the symbols say: this result is 0.071 percent, the mean is 0.0678 percent, and the standard deviation 0.0030."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

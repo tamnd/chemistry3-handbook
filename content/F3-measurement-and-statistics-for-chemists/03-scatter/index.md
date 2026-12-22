@@ -48,4 +48,4 @@ The answers are 7; between 4 and 5; four cases, HH, HT, TH and TT, so 1 in 4; \q
 
 ## Predict
 
-Four people have the same coin and the same scale. Each of them weighs the coin 25 times and takes the mean of the 25 readings. So there are 100 single readings and four means. The single readings scatter. By how much do the four means differ: as much as single readings do, half as much, a fifth as much, or not at all? Write your answer down, with a reason. The fourth section of this chapter works it out.
+Four people have the same coin and the same scale. Each of them weighs the coin 25 times and takes the mean of the 25 readings. So there are 100 single readings and four means. The single readings scatter. By how much do the four means differ: as much as single readings do, half as much, a fifth as much, or not at all? Write your answer down, with a reason. @sec:the-mean-of-many works it out.
