@@ -202,7 +202,7 @@
     vi: lớp electron
   forms:
     en: [electron shells]
-  home: S13/06-tearing-off-electrons
+  home: S13/06-tearing-off-electrons/03-the-jumps-make-groups
   prerequisites: [atom]
 - id: periodic-table
   term:
