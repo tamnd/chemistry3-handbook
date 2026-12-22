@@ -13,7 +13,7 @@ After the last section you do not answer so fast. You ask for the units, and her
 | third book | 62.36 | L Torr/(mol K) |
 | fourth book | 1.987 | cal/(mol K) |
 
-The torr is an old unit of pressure, with $\qty{760}{Torr} = \qty{101325}{Pa}$, and the calorie is an old unit of energy, with $\qty{1}{cal} = \qty{4.184}{J}$ [@thompson2008, Appendix B.8]. If the four books agree, then there must be a way from the first row to each of the others. This section is about that way.
+The torr is an old unit of pressure, with 760 Torr = 101,325 Pa, and the calorie is an old unit of energy, with $\qty{1}{cal} = \qty{4.184}{J}$ [@thompson2008, Appendix B.8]. If the four books agree, then there must be a way from the first row to each of the others. This section is about that way.
 
 ## A litre times a bar is an energy {#sec:uni-litre-bar}
 
@@ -55,7 +55,7 @@ Which of them do you take? The one whose units cancel in your sum. For a pressur
 
 ## Upside down {#sec:uni-upside-down}
 
-A factor equal to one has a twin. If $a/b = 1$, then $b/a = 1$ too. So how do you know which way up it goes? No rule is needed, because the units decide. @fig:uni-upside-down has the same step with the factor both ways up. On the right the joule does not cancel. It stands there twice, and nobody wants a gas constant in $\mathrm{J^2}$ per litre and bar. The result is not wrong, since it was multiplied by one. It is useless, and you see it at once.
+A factor equal to one has a twin. If $a/b = 1$, then $b/a = 1$ too. So how do you know which way up it goes? No rule is needed, because the units decide. @fig:uni-upside-down has the same step with the factor both ways up. On the right the joule does not cancel. It stands there twice, and a gas constant in $\mathrm{J^2}$ per litre and bar is of no use to anybody. The result is not wrong, since it was multiplied by one. But you see at once that it is not what you were looking for.
 
 ::: figure fig:uni-upside-down {fig=f1-01-upside-down width=1}
 The factor between joule and litre bar, both ways up. On the left the joule cancels. On the right it does not, and the unit of the result shows it before you touch the calculator.

@@ -13,7 +13,7 @@ You look it up. The table has the head "$D \times 10^9$, m²/s", and in the row 
 - Anna writes $D = 2.296 \times 10^{9}$ m²/s.
 - Ben writes $D = 2.296 \times 10^{-9}$ m²/s.
 
-They used the same table, and neither of them made a mistake with the calculator. But their results differ by a factor of $10^{18}$. By the same factor a step of one metre differs from a journey of a hundred years at the speed of light. So take a vote:
+They used the same table, and neither of them made a mistake with the calculator. But their results differ by a factor of $10^{18}$. By the same factor one metre differs from the way that light goes in a hundred years. So take a vote:
 
 1. Anna is right. The table says "times $10^9$", so she multiplies.
 2. Ben is right. The table says "times $10^9$", and this is why he must divide.
@@ -25,7 +25,7 @@ Perhaps the unit helps you. It is a square metre in each second. That looks like
 A marked molecule of water among the others, at the start and at two later times. The path is one example, made by chance on a computer. How long does it take for a way of one centimetre?
 :::
 
-@sec:read-the-head shows how the head of a table is read, and most chemists would stop there. In @sec:the-units-check-the-equation we do not stop. We take the unit alone, that odd square metre in a second, and make a time from it. Then you can see for yourself which of the two numbers is impossible.
+@sec:read-the-head shows how the head of a table is read, and most chemists would stop there. In @sec:the-units-check-the-equation we do not stop. We take nothing but the unit, that odd square metre in a second, and make a time from it. Then you can see for yourself which of the two numbers is impossible.
 
 This is what the chapter is about. At school the unit is often a label that you put behind the result, so that the teacher is content. In chemistry it is a part of the calculation. It tells you what to multiply, it finds your mistakes, and sometimes it finds the formula.
 

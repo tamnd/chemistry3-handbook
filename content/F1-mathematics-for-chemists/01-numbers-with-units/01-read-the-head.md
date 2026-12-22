@@ -2,7 +2,7 @@
 title: Read the head of a table
 ---
 
-What is the 2.296 in the table? It is not a diffusion coefficient. A diffusion coefficient has a unit, and this is a bare number. The author has taken away the unit and a power of ten, because nobody wants to print them twelve times in one column. What was taken away stands in the head. To read a table is to put it back.
+What is the 2.296 in the table? It is not a diffusion coefficient. A diffusion coefficient has a unit, and this is a bare number. The author has taken away the unit and a power of ten, so that they are not printed twelve times in one column. What was taken away stands in the head. To read a table is to put it back.
 
 But how? For that you must know what a value with a unit is.
 
