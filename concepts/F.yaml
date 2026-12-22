@@ -335,6 +335,20 @@
     en: [volumetric flasks]
   home: F2/05-making-a-solution/02-up-to-the-ring
   prerequisites: [solution]
+- id: stock-solution
+  term:
+    en: stock solution
+  forms:
+    en: [stock solutions]
+  home: F2/05-making-a-solution/03-from-strong-to-weak
+  prerequisites: [solution]
+- id: dilution
+  term:
+    en: dilution
+  forms:
+    en: [dilutions]
+  home: F2/05-making-a-solution/03-from-strong-to-weak
+  prerequisites: [solution]
 - id: standard-solution
   term:
     en: standard solution
