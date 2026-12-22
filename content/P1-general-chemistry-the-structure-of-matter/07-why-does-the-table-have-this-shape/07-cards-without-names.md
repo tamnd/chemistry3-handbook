@@ -23,7 +23,7 @@ Take an hour and a half. You need five sheets of paper, a pen, a pair of scissor
 
 :::
 
-**The cards.** Fold each sheet in half three times and cut along the folds. That makes eight cards of a sheet. Write one line of the table on each card, with its number in a corner. *Mass* is the mean mass of an atom [@ciaaw2026]. Then come the temperature at which the element melts [@pubchem2026] and the price of the electron that is the easiest to take [@kramida2024]. The last fact is a formula. E stands for the element, and the formula says how many oxygen atoms it holds in its highest oxide, or in the one that Mendeleev chose to place it [@mendeleev1897]. "None" means that he gave no such oxide for it.
+**The cards.** Fold each sheet in half three times and cut along the folds. That makes eight cards of a sheet. Write one line of the table on each card, with its number in a corner. *Mass* is the mean mass of an atom [@ciaaw2026]. Then come the temperature at which the element melts [@pubchem2026] and the price of the electron that is the easiest to take [@kramida2024]. The last fact is a formula. E stands for the element, and the formula says how many oxygen atoms it holds in its highest oxide, or in the one that Mendeleev chose to place it [@mendeleev1897]. "None" means that his table of these oxides has no entry for it.
 
 | Card | Mass (u) | Melts at (K) | First electron (eV) | Oxide | Card | Mass (u) | Melts at (K) | First electron (eV) | Oxide |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,14 +42,14 @@ Take an hour and a half. You need five sheets of paper, a pen, a pair of scissor
 | 13 | 22.99 | 371 | 5.14 | $\ce{E2O}$ | 30 | 52.00 | 2180 | 6.77 | $\ce{EO3}$ |
 | 14 | 32.06 | 388 | 10.36 | $\ce{EO3}$ | 31 | 50.94 | 2183 | 6.75 | $\ce{E2O5}$ |
 | 15 | 6.94 | 454 | 5.39 | $\ce{E2O}$ | 32 | 10.81 | 2348 | 8.30 | $\ce{E2O3}$ |
-| 16 | 78.97 | 494 | 9.75 | none | 33 | 12.01 | 3823 | 11.26 | $\ce{EO2}$ |
+| 16 | 78.97 | 494 | 9.75 | $\ce{EO3}$ | 33 | 12.01 | 3823 | 11.26 | $\ce{EO2}$ |
 | 17 | 65.38 | 693 | 9.39 | $\ce{EO}$ | | | | | |
 
 The numbers of the cards follow the melting point. They have nothing to do with the place in the periodic table. Carbon and arsenic melt only under pressure, and so does helium.
 
 **Your work.** Do not look at a periodic table before the end.
 
-1. Mix the cards. Lay them in one long line by the mass, the lightest first.
+1. Mix the cards. Hold them upright and lay them in one line by the mass, the lightest first. Side by side they would be 2.4 m long, so let them overlap.
 2. Go along the line and read the price of the first electron. It goes up and down. Look for the places where it falls by more than half from one card to the next. Begin a new row at each of them.
 3. Two of these places are too close together, and the row between them has only two cards. Look at these two and their neighbours. Which two would you exchange, against the order of the mass? Write down your reason.
 4. Push the cards of each row apart until equal oxides stand below each other. In the longest row the oxides run through the same list twice. Decide what to do with that. There is more than one good answer.
@@ -63,12 +63,13 @@ The numbers of the cards follow the melting point. They have nothing to do with 
 Finish your forecast first. @fig:per-cards-on-a-floor has one good answer.
 
 ::: figure fig:per-cards-on-a-floor {fig=p1-07-cards-on-a-floor width=1}
-The 33 cards in four rows, with the three gaps. The colour stands for the oxide, and the number is the one of the card. A drawing, and not a photograph of a floor.
+The 33 cards in four rows, with the three gaps. Colour and formula tell the oxide. The number is the one of the card, and not the number of the element. A drawing, and not a photograph of a floor.
 :::
 
 - **The new rows.** The price falls by more than half after the cards 1, 3, 9 and 7. The last two belong to the riddle of step 3.
 - **The exchange.** By the mass, card 12 comes before card 7: potassium with 39.10 before argon with 39.95. Then potassium would stand in the column of neon, and argon in the column of lithium and sodium. The other facts speak against that, so you put argon first. The exchange was right. The number that counts the protons is 18 for argon and 19 for potassium, as @sec:nuc-what-is-counted shows.
 - **The pair that you could not see.** Card 26 is lighter than card 27, but cobalt, card 27, comes before nickel. Nothing on the cards tells you so. For that you need the X-rays of @sec:nuc-a-line-that-counts. If you have this pair the other way round, you did everything right.
+- **A card from another page.** Mendeleev's table of the oxides leaves out selenium, card 16. The formula on the card is from pages 271 and 272 of the same book, where he says that selenium has two oxides, as sulfur has.
 - **The long row.** If you broke it before card 22, you have two short rows, one below the other. Mendeleev printed his table in that way. If you left it whole, you have the table of today.
 - **The gaps.** One is between the cards 21 and 29. The oxide goes from $\ce{EO}$ to $\ce{EO2}$, and the mass grows by 7.8. Two are between the cards 17 and 20. The oxide goes from $\ce{EO}$ to $\ce{E2O5}$, and the mass grows by 9.5.
 
