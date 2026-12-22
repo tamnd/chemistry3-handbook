@@ -1,2 +1,0 @@
-- Fixed: Chapter 13 of P2, opening and Sections 1 and 2, after the second reading: why hydrogencarbonate wins, when the gap in the charge stays the same, the reaction of borate, and how much more gas the sea takes than pure water.
-- Changed: Section 13.4 of P2 names three causes for the deep water that dissolves shells: cold, breath and pressure.

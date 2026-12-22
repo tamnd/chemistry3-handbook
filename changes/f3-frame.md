@@ -1,1 +1,0 @@
-- Added: The frame of F3, Measurement and Statistics for Chemists: its symbols, its 41 concepts, four sources, and ten sets of real data, from Rayleigh's weighings of 1894 to 391 rivers of the United States. The roadmap gives the volume 504 pages.
