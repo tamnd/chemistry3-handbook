@@ -1,0 +1,3 @@
+- Added: The frame of volume S13, Atoms and the Periodic Table: the notation and the quantities of the volume, 16 new concepts with their Vietnamese terms, and the first helpers for its figures.
+- Changed: Breaking: The concept `electron-shell` has its home in S13, Chapter 6, where the reader finds the shells as jumps in the energy, and no longer in Chapter 7.
+- Changed: The school volume where a reader first meets electronegativity is S13 and no longer S14.

@@ -1,0 +1,116 @@
+# The notation of shelf S, School chemistry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. S13 is the first volume of the shelf with symbols here, and it takes the letters of P1 but for the frequency. Later volumes add their own below.
+
+conventions:
+  - "The charge of a small particle is counted in charges of the proton, and its sign is always written: +1 and -1. The charge in coulomb stands once, in Chapter 1 of S13."
+  - "The symbols of elements, of particles and of subshells are upright: Na, p, n, e^-, 2p. A quantity is in italics, so N is a number of neutrons and N upright is nitrogen."
+  - "The charge of an ion has the number first and the sign last, as in Mg^{2+}. The number 1 is not written, as in Na^+."
+  - "An isotope is written with its mass number at the upper left, as ^{35}Cl, and read as chlorine-35. The proton number stands at the lower left only where a nucleus changes."
+  - "S13 says proton number, the name that says what is counted. The name atomic number stands beside it at the first use, and P1 uses that one."
+  - "Mass is in u and energy is in eV, for one atom. S13 has no g/mol and no kJ/mol in its main text, because the mole comes in S16."
+  - "The shells are written from the inside, with commas and no brackets, as 2, 8, 1. In an electron configuration, as 1s^2 2s^2 2p^6 3s^1, the small raised number is a count of electrons and not a power."
+  - "The frequency is f in this shelf. P1, P2 and F1 write \\nu for it."
+  - "An axis and the head of a table have the name of the quantity and its unit in brackets, as \"Time (min)\", the form of P1 and P2."
+  - "We say mean, and average once beside it."
+  - "An atom does not want, like, need or try. A full shell is a fact about a count and never a cause."
+  - "No figure shows an electron on a track. Electrons are a count on the ring of a shell model, with the words \"a count, not a path\", or a cloud of dots, or arrows in boxes."
+  - "A nucleus is drawn too large, and the caption says so."
+  - "Protons are red with a plus, neutrons are grey with no sign and electrons are blue with a minus. Metals, non-metals and the elements between have one colour and one pattern each. The helpers in figs/S13/_s13.py have these colours."
+  - "The Vietnamese page uses the decimal comma, and the terms of i18n/vi/glossary.yaml."
+
+symbols:
+  # S13 Atoms and the Periodic Table
+  - latex: m
+    macro: ""
+    meaning: mass
+    concept: ""
+    volume: S13
+    local: false
+  - latex: t
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: S13
+    local: false
+  - latex: q
+    macro: ""
+    meaning: electric charge
+    concept: ""
+    volume: S13/01-smaller-than-an-atom
+    local: false
+  - latex: Z
+    macro: ""
+    meaning: proton number (atomic number)
+    concept: proton-number
+    volume: S13/03-the-number-that-names
+    local: false
+  - latex: N
+    macro: ""
+    meaning: number of neutrons
+    concept: neutron
+    volume: S13/03-the-number-that-names
+    local: false
+  - latex: A
+    macro: ""
+    meaning: mass number, the number of protons and neutrons
+    concept: mass-number
+    volume: S13/03-the-number-that-names
+    local: false
+  - latex: A_\mathrm{r}
+    macro: ""
+    meaning: relative atomic mass, the number on the periodic table
+    concept: relative-atomic-mass
+    volume: S13/04-atoms-on-a-scale
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: S13/05-colours-in-a-flame
+    local: false
+  - latex: E
+    macro: ""
+    meaning: energy
+    concept: ""
+    volume: S13/05-colours-in-a-flame
+    local: false
+  - latex: E_1
+    macro: ""
+    meaning: first ionization energy, the price of the first electron
+    concept: ionization-energy
+    volume: S13/06-tearing-off-electrons
+    local: false
+  - latex: E_2
+    macro: ""
+    meaning: second ionization energy
+    concept: ionization-energy
+    volume: S13/06-tearing-off-electrons
+    local: false
+  - latex: E_3
+    macro: ""
+    meaning: third ionization energy
+    concept: ionization-energy
+    volume: S13/06-tearing-off-electrons
+    local: false
+  - latex: f
+    macro: ""
+    meaning: frequency
+    concept: ""
+    volume: S13/09-moseleys-straight-line
+    local: false
+  - latex: T_{1/2}
+    macro: ""
+    meaning: half-life
+    concept: half-life
+    volume: S13/12-unstable-hearts
+    local: false
