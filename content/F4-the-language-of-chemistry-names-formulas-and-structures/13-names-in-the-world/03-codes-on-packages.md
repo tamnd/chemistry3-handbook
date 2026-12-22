@@ -78,7 +78,7 @@ The list on an invented cream, and what the words mean.
 
 One warning goes with the list. A name on it is a name and not a permit. It does not say that somebody has found the substance good or safe [@wikipediainci2026]. For a person with an allergy the list is worth having all the same. She learns two or three words from her doctor, and then she can find them on a tube in any country.
 
-::: check chk:codes
+::: check chk:package-codes
 1. A packet says "acid E 270". You find that E 270 is lactic acid. Name it by the rules of Chapter 9.
 2. "This juice is natural, so it has no E numbers in it." Give an example that shows what is wrong.
 3. A cup has a triangle with a 6. Which plastic is it, and what does the triangle tell you about the bin?
