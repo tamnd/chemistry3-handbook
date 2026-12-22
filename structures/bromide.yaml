@@ -1,0 +1,8 @@
+id: bromide
+name: bromide ion
+vi: ion bromide
+formula: Br
+charge: -1
+smiles: "[Br-]"
+pairs: [4]
+layout: {by: hand, xy: [[0, 0]]}

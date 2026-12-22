@@ -1,0 +1,8 @@
+id: cyanide
+name: cyanide ion
+vi: ion cyanide
+formula: CN
+charge: -1
+smiles: "[C-]#N"
+pairs: [1, 1]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
