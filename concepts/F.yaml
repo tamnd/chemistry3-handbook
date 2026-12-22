@@ -498,6 +498,13 @@
     en: constant mass
     vi: khối lượng không đổi
   home: F2/07-solids-from-liquids/05-dry-is-a-number
+- id: melting-range
+  term:
+    en: melting range
+    vi: khoảng nóng chảy
+  forms:
+    en: [melting ranges]
+  home: F2/10-is-it-pure/01-a-solid-melts-at-once
   prerequisites: []
 - id: laboratory-notebook
   term:
