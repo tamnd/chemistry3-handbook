@@ -4,7 +4,7 @@ Chemistry 3.0 is a handbook of all of chemistry, from the first spoon of salt th
 
 The second promise is pictures. Chemistry happens at a scale that nobody sees, and most of the trouble that learners have comes from there. So every main idea is drawn three times: what you see, what the particles do, and what the symbols say. A school or undergraduate volume has at least one figure for each page as a mean, and roadmap/levels.md says which pages may have none.
 
-The map has 248 volumes and about 99,900 pages of budget on 12 shelves: 25 school volumes from age 5 to 18, 48 undergraduate volumes, 85 graduate volumes and 90 research volumes. The list of all volumes is [roadmap/volumes.md](roadmap/volumes.md). The plan of each volume is in its shelf file.
+The map has 248 volumes and about 100,000 pages of budget on 12 shelves: 25 school volumes from age 5 to 18, 48 undergraduate volumes, 85 graduate volumes and 90 research volumes. The list of all volumes is [roadmap/volumes.md](roadmap/volumes.md). The plan of each volume is in its shelf file.
 
 ## The files of this plan
 
