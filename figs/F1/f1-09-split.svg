@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.91pt" height="108.06pt" viewBox="0 0 383.91 108.06">
 <!-- figure f1-09-split from figs/F1/f1-09-split.py, function split; fig:eig-split -->
-<metadata id="m3-figure">{"name": "f1-09-split", "source": "figs/F1/f1-09-split.py", "function": "split", "labels": ["fig:eig-split"], "sha256": "c3fdfda46da3b0a90bd7aedf44fd5fea373b379ecfa60a4e2daa45beb42d8571", "kind": "drawing", "alt": "Three graphs with alpha to the right and beta up. In each a green arrow goes from zero to 35.5, 64.5. From its tip a violet arrow goes down to the right, to 100, 0 at the start, to 80, 20 after 15 minutes and to 50, 50 after an hour. The green arrow is always the same and the violet one shrinks."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-split", "source": "figs/F1/f1-09-split.py", "function": "split", "labels": ["fig:eig-split"], "sha256": "866e298c6c6e74355f125a8dcfd9f3728001b55cc702d48007e2d5ce453114d0", "kind": "drawing", "alt": "Three graphs with alpha to the right and beta up. In each a green arrow goes from zero to 35.5, 64.5. From its tip a violet arrow goes down to the right, to 100, 0 at the start, to 80, 20 after 15 minutes and to 50, 50 after an hour. The green arrow is always the same and the violet one shrinks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

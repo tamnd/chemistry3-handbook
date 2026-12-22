@@ -5,17 +5,22 @@ Each number that the text gives for it is checked here with an `assert`.
 """
 
 import math
+import os
 
 import numpy as np
 
 from chb.figlib import BACK, tint
+from chb.figlib import physics as ph
 from chb.figlib.space import Camera
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 # The colours of the chapter. All have 4:1 or more on white. A slope has one colour in every figure, after what is held.
 SURF = "#4C7391"         # the surface and its lines; grey-blue
 HOLD_V = "#B3471B"       # V is held, T moves; red-brown
 HOLD_T = "#0F6868"       # T is held, V moves; green
 HOLD_P = "#5B3E8C"       # p is held; violet
+TILE = "#8A6100"         # the flat tile that touches the surface; brown-yellow
 
 R = 0.08314462618        # L bar/(K mol), the exact R of codata2022 in the units of the text
 T0, V0 = 300.0, 20.0     # K, L: the point of the section
@@ -108,3 +113,40 @@ def gas_surface(c, k=(0.86, 0.5), **kw):
 
 
 assert math.isclose(p(400, 10), 3.3258, rel_tol=1e-4)
+
+
+# Water, from the tables of data/F1/nist-water.
+WATER = "#8FB8D6"
+STEEL = "#8A9199"
+_FOLDER = os.path.join(ROOT, "data", "F1", "nist-water", "extract")
+_warm = ph.read_table(os.path.join(_FOLDER, "density-1bar.csv"))
+_press = ph.read_table(os.path.join(_FOLDER, "density-25C.csv"))
+_closed = ph.read_table(os.path.join(_FOLDER, "pressure-closed.csv"))
+RHO_T = {round(float(t)): float(d) for t, d in zip(_warm["t_C"], _warm["density_kg_m3"], strict=True)}         # at 1 bar
+RHO_P = {round(float(b)): float(d) for b, d in zip(_press["p_bar"], _press["density_kg_m3"], strict=True)}     # at 25 degrees
+CLOSED = {round(float(t)): float(b) for t, b in zip(_closed["t_C"], _closed["p_bar"], strict=True)}            # bar at 997.048 kg/m3
+
+
+def alpha(t):
+    """The share by which water grows for each kelvin at 1 bar, from the readings one degree below and above."""
+    return (RHO_T[t - 1] - RHO_T[t + 1]) / (2 * RHO_T[t])
+
+
+ALPHA = alpha(25)                                              # 1/K
+KAPPA = (RHO_P[11] - RHO_P[1]) / (10 * RHO_P[1])               # 1/bar
+RATIO = ALPHA / KAPPA                                          # bar/K
+assert (round(1e4 * ALPHA, 2), round(1e5 * KAPPA, 2), round(RATIO, 1)) == (2.57, 4.52, 5.7)
+assert round(1e4 * alpha(35), 2) == 3.46
+assert round(1000 * (RHO_T[25] / RHO_T[35] - 1), 1) == 3.0     # mL for each litre from 25 to 35 degrees
+
+
+def bottle(c, x, level=4.45):
+    """A bottle with thick walls, cut open, and water up to the level, which is the cap when it is not given. Its middle is at x."""
+    out = [(-1.25, 0.0), (-1.25, 3.0), (-0.95, 3.6), (-0.52, 3.95), (-0.52, 4.7), (0.52, 4.7), (0.52, 3.95), (0.95, 3.6), (1.25, 3.0), (1.25, 0.0)]
+    into = [(-0.97, 0.28), (-0.97, 2.92), (-0.72, 3.4), (-0.28, 3.77), (-0.28, 4.7), (0.28, 4.7), (0.28, 3.77), (0.72, 3.4), (0.97, 2.92), (0.97, 0.28)]
+    c.polygon([(x + a, b) for a, b in out], fill=tint(STEEL, 0.35), color="ink", width=0.9, layer=BACK)
+    wet = [(a, min(b, level)) for a, b in into]
+    c.polygon([(x + a, b) for a, b in into], fill="white", color="none", width=0, layer=BACK)
+    c.polygon([(x + a, b) for a, b in wet], fill=tint(WATER, 0.4), color="none", width=0, layer=BACK)
+    c.path([(x + a, b) for a, b in [into[-1], *into]], width=0.7)
+    c.polygon([(x - 0.68, 4.45), (x + 0.68, 4.45), (x + 0.68, 5.1), (x - 0.68, 5.1)], fill=STEEL, color="ink", width=0.9)

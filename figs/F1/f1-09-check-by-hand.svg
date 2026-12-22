@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="53.88pt" viewBox="0 0 378.1 53.88">
 <!-- figure f1-09-check-by-hand from figs/F1/f1-09-check-by-hand.py, function check_by_hand; fig:eig-check-by-hand -->
-<metadata id="m3-figure">{"name": "f1-09-check-by-hand", "source": "figs/F1/f1-09-check-by-hand.py", "function": "check_by_hand", "labels": ["fig:eig-check-by-hand"], "sha256": "9fda039a40a7f1b2ac845921e225849f724a326b25f7208e8d0862d6275d5e78", "kind": "drawing", "alt": "Two checks side by side. The matrix times 11, 20 gives 8.8 plus 2.2 and 2.2 plus 17.8, which is 11, 20: one times the arrow. The matrix times 1, minus 1 gives 0.69, minus 0.69: 0.69 times the arrow."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-check-by-hand", "source": "figs/F1/f1-09-check-by-hand.py", "function": "check_by_hand", "labels": ["fig:eig-check-by-hand"], "sha256": "000bc79420f09c2aa0ed21069e962e5d72832592e55a1ae603888163b985151d", "kind": "drawing", "alt": "Two checks side by side. The matrix times 11, 20 gives 8.8 plus 2.2 and 2.2 plus 17.8, which is 11, 20: one times the arrow. The matrix times 1, minus 1 gives 0.69, minus 0.69: 0.69 times the arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 title: Is It Pure
 budget: 38
-concepts: [melting-range, melting-point-depression]
-figures: [f2-10-two-bottles-no-label, f2-10-three-tubes, f2-10-each-seat-alike, f2-10-melting-tube, f2-10-apparatus-in-section, f2-10-wet-first-clear-last, f2-10-melting-range, f2-10-range-in-a-notebook, f2-10-three-views-melting, f2-10-read-four-tubes, f2-10-stranger-in-the-melt, f2-10-more-ways-in-the-melt, f2-10-fall-with-strangers, f2-10-water-is-light, f2-10-salt-on-ice-cousin, f2-10-first-drop-and-last-crystal, f2-10-sharp-can-be-mixed]
+concepts: [melting-range, melting-point-depression, mixed-melting-point]
+figures: [f2-10-two-bottles-no-label, f2-10-three-tubes, f2-10-each-seat-alike, f2-10-melting-tube, f2-10-apparatus-in-section, f2-10-wet-first-clear-last, f2-10-melting-range, f2-10-range-in-a-notebook, f2-10-three-views-melting, f2-10-read-four-tubes, f2-10-stranger-in-the-melt, f2-10-more-ways-in-the-melt, f2-10-fall-with-strangers, f2-10-water-is-light, f2-10-salt-on-ice-cousin, f2-10-first-drop-and-last-crystal, f2-10-sharp-can-be-mixed, f2-10-mix-and-melt, f2-10-grind-together, f2-10-same-or-not, f2-10-urea-and-cinnamic, f2-10-bottles-solved, f2-10-warm-too-fast, f2-10-aspirin-many-values, f2-10-falls-apart-while-melting, f2-10-brown-in-the-tube, f2-10-two-crystal-forms, f2-10-fits-but-is-not, f2-10-second-witness, f2-10-three-witnesses-for-aspirin, f2-10-before-and-after, f2-10-purity-is-for-a-use]
 sims: []
-data: []
-sources: [feistel2006, jp2016, linstrom2026, pubchem2026]
+data: [melting-points]
+sources: [bradley2014, feistel2006, jp2016, linstrom2026, netzsch135, pubchem2026]

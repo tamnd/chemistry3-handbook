@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="191.13pt" viewBox="0 0 371.1 191.13">
 <!-- figure f1-12-polonium from figs/F1/f1-12-polonium.py, function polonium; fig:apx-polonium -->
-<metadata id="m3-figure">{"name": "f1-12-polonium", "source": "figs/F1/f1-12-polonium.py", "function": "polonium", "labels": ["fig:apx-polonium"], "sha256": "e9729cb1ded23d145e872ac6030f1f02fe6fc7ee0fdd0a4ed0b48d7f344528e4", "kind": "graph", "alt": "The share of polonium that is left against the time, up to 300 days. A straight line falls from 1 to zero at 200 days and goes on below zero. The exponential starts in the same direction, bends away and is at 0.37 after 200 days. A small grey box at the upper left shows the first 30 days, where the two cannot be told apart."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-polonium", "source": "figs/F1/f1-12-polonium.py", "function": "polonium", "labels": ["fig:apx-polonium"], "sha256": "cf09008bf39c95b15990abf9a944aa2b34c12a56cf7d0068227562ef7a0fe7be", "kind": "graph", "alt": "The share of polonium that is left against the time, up to 300 days. A straight line falls from 1 to zero at 200 days and goes on below zero. The exponential starts in the same direction, bends away and is at 0.37 after 200 days. A small grey box at the upper left shows the first 30 days, where the two cannot be told apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.55pt" height="165.17pt" viewBox="0 0 298.55 165.17">
 <!-- figure f1-09-quadratic from figs/F1/f1-09-quadratic.py, function quadratic; fig:eig-quadratic -->
-<metadata id="m3-figure">{"name": "f1-09-quadratic", "source": "figs/F1/f1-09-quadratic.py", "function": "quadratic", "labels": ["fig:eig-quadratic"], "sha256": "588f63c6a700e4e3ff586bd0c27287393ac46552b2c99378705941a602a34fcd", "kind": "graph", "alt": "A parabola against lambda from 0 to 1.6. It starts at 0.69, falls, crosses zero at 0.69, stays a little below zero, and crosses zero again at 1."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-quadratic", "source": "figs/F1/f1-09-quadratic.py", "function": "quadratic", "labels": ["fig:eig-quadratic"], "sha256": "280ae81cfc8622f95eeae9cd1c8cb57b32b46951a33c107548b6333451dcc998", "kind": "graph", "alt": "A parabola against lambda from 0 to 1.6. It starts at 0.69, falls, crosses zero at 0.69, stays a little below zero, and crosses zero again at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

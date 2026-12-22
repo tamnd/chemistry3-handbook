@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.35pt" height="148.34pt" viewBox="0 0 359.35 148.34">
 <!-- figure f1-12-range-strips from figs/F1/f1-12-range-strips.py, function range_strips; fig:apx-range-strips -->
-<metadata id="m3-figure">{"name": "f1-12-range-strips", "source": "figs/F1/f1-12-range-strips.py", "function": "range_strips", "labels": ["fig:apx-range-strips"], "sha256": "db4160de9fcb694ed8f63fcd2e5dcf091228afc655f37754e0a1ae7aefc9204f", "kind": "drawing", "alt": "Five strips above one scale of x from minus 0.3 to 0.4. They show where the tangent is right to 1 percent. The root from minus 0.25 to 0.33, the sine from minus 0.24 to 0.24, the exponential from minus 0.14 to 0.15, one over 1 plus x from minus 0.10 to 0.10, and the logarithm only from minus 0.02 to 0.02."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-range-strips", "source": "figs/F1/f1-12-range-strips.py", "function": "range_strips", "labels": ["fig:apx-range-strips"], "sha256": "007b6cb96bed056554a652989bb4a2c8920b4e9f3c7f488d57b99d125f503ece", "kind": "drawing", "alt": "Five strips above one scale of x from minus 0.3 to 0.4. They show where the tangent is right to 1 percent. The root from minus 0.25 to 0.33, the sine from minus 0.24 to 0.24, the exponential from minus 0.14 to 0.15, one over 1 plus x from minus 0.10 to 0.10, and the logarithm only from minus 0.02 to 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

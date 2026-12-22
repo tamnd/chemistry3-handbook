@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="121.98pt" viewBox="0 0 377.74 121.98">
 <!-- figure f1-06-cuts-flat from figs/F1/f1-06-cuts-flat.py, function cuts_flat; fig:var-cuts-flat -->
-<metadata id="m3-figure">{"name": "f1-06-cuts-flat", "source": "figs/F1/f1-06-cuts-flat.py", "function": "cuts_flat", "labels": ["fig:var-cuts-flat"], "sha256": "457578df4242324bb3df74aecc4bee707150a319372be234471da601a938429e", "kind": "graph", "alt": "Two graphs of the pressure of one mole of gas. Left: at 20 litres the pressure rises along a straight line from 0.83 bar at 200 kelvin to 1.66 bar at 400 kelvin, with the slope 4.16 millibar per kelvin. Right: at 300 kelvin the pressure falls along a bent curve from 2.49 bar at 10 litres to 0.83 bar at 30 litres. The tangent at 20 litres has the slope minus 62.4 millibar per litre."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-cuts-flat", "source": "figs/F1/f1-06-cuts-flat.py", "function": "cuts_flat", "labels": ["fig:var-cuts-flat"], "sha256": "4b88f5bc4bffbd1f4f46764416f0b61fe63b5daa268ef77b4650f4ffdd396e3a", "kind": "graph", "alt": "Two graphs of the pressure of one mole of gas. Left: at 20 litres the pressure rises along a straight line from 0.83 bar at 200 kelvin to 1.66 bar at 400 kelvin, with the slope 4.16 millibar per kelvin. Right: at 300 kelvin the pressure falls along a bent curve from 2.49 bar at 10 litres to 0.83 bar at 30 litres. The tangent at 20 litres has the slope minus 62.4 millibar per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

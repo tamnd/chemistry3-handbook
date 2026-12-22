@@ -15,7 +15,7 @@ Five oxides of nitrogen. The first is the gas of the dentist and the third the b
 When the charges are silent, the name must count. It does so with the words that you know from the hydrates.
 
 ::: definition def:sal-prefixes (Counting words for molecules) {lean="none: a convention for names, with nothing to prove"}
-The name of a molecule of two non-metals has the first element of the formula, then the second one with the ending -ide. Each has a counting word in front: mono, di, tri, tetra, penta, hexa, hepta, octa, nona, deca for one to ten. A *mono* at the first element is left out.
+The name of a molecule of two nonmetals has the first element of the formula, then the second one with the ending -ide. Each has a counting word in front: mono, di, tri, tetra, penta, hexa, hepta, octa, nona, deca for one to ten. A *mono* at the first element is left out.
 :::
 
 So $\ce{CO2}$ is carbon dioxide and $\ce{CO}$ is carbon monoxide. Here the counting word matters. You breathe out the first gas, and the second one is a poison without colour or smell, which stoves, heaters and engines can give off in a home [@epaco2026]. Before *oxide*, a counting word that ends in a or o loses this letter, because it is easier to say: monoxide, tetroxide, pentoxide. Di and tri stay whole. @fig:sal-prefix-row has one molecule for each count from one to six.

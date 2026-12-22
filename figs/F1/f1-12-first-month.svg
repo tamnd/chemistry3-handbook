@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.08pt" height="161.97pt" viewBox="0 0 359.08 161.97">
 <!-- figure f1-12-first-month from figs/F1/f1-12-first-month.py, function first_month; fig:apx-first-month -->
-<metadata id="m3-figure">{"name": "f1-12-first-month", "source": "figs/F1/f1-12-first-month.py", "function": "first_month", "labels": ["fig:apx-first-month"], "sha256": "13246b76ee0a7c3e2dd5f3518f0a04fc80a4c0f434a38df61be993511b54c032", "kind": "graph", "alt": "A graph of the share of polonium that is left, from 0 to 1, against the time from 0 to 30 days. Two lines start at 1 and fall a little. They look like one line. At 30 days one is at 0.850 and the other at 0.860."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-first-month", "source": "figs/F1/f1-12-first-month.py", "function": "first_month", "labels": ["fig:apx-first-month"], "sha256": "4f9be4392e085fd073ee23986f15d6db9abc7a7847dbb958e83a6512c1adee58", "kind": "graph", "alt": "A graph of the share of polonium that is left, from 0 to 1, against the time from 0 to 30 days. Two lines start at 1 and fall a little. They look like one line. At 30 days one is at 0.850 and the other at 0.860."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372pt" height="162.33pt" viewBox="0 0 372 162.33">
 <!-- figure f1-11-small-samples from figs/F1/f1-11-small-samples.py, function small_samples; fig:cha-small-samples -->
-<metadata id="m3-figure">{"name": "f1-11-small-samples", "source": "figs/F1/f1-11-small-samples.py", "function": "small_samples", "labels": ["fig:cha-small-samples"], "sha256": "82e7ad8b21d0b3662b8a789c85c00c5826b7338f16374643db9813dc22c60bac", "kind": "graph", "alt": "Two graphs with one dot for each of ten groups. Left, 10 coins each: the heads are 6, 5, 8, 7, 3, 4, 4, 5, 3, 2 of 10, far above and far below one half. Right, 100 coins each: 54, 50, 54, 41, 43, 51, 46, 37, 50, 53 of 100, all close to one half."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-small-samples", "source": "figs/F1/f1-11-small-samples.py", "function": "small_samples", "labels": ["fig:cha-small-samples"], "sha256": "aa62aa2c8fdabc09ce744bfca55cf74b9d3f0ec45ca3db21cac03910586dbab7", "kind": "graph", "alt": "Two graphs with one dot for each of ten groups. Left, 10 coins each: the heads are 6, 5, 8, 7, 3, 4, 4, 5, 3, 2 of 10, far above and far below one half. Right, 100 coins each: 54, 50, 54, 41, 43, 51, 46, 37, 50, 53 of 100, all but one within 0.09 of one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

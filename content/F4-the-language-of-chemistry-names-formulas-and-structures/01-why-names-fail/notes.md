@@ -15,7 +15,7 @@ The plan of 1787 had no numbers in it. For a salt with one kind of iron this did
 :::
 
 ::: note {for=history}
-The three late stops gave up the wish to say a name aloud. A register that began to work in 1965 gives each substance a number, and the number tells nothing about what is inside. By now it holds more than 204 million substances [@wikipediacas2026]. PubChem followed in 2004 as a free database [@wikipediapubchem2026]. In 2005 came the InChI, a line of letters and signs that a program makes from the structure [@wikipediainchi2026]. This last one is the old dream of Paris and Geneva again. You can walk from the line to the structure and back, but you would not want to read it to a friend over the telephone.
+The three late stops gave up the wish to say a name aloud. A register that began to work in 1965 gives each substance a number, and the number tells nothing about what is inside [@wikipediacas2026]. By now it holds more than 300 million substances [@cas2026]. PubChem followed in 2004 as a free database [@wikipediapubchem2026]. In 2005 came the InChI, a line of letters and signs that a program makes from the structure [@wikipediainchi2026]. This last one is the old dream of Paris and Geneva again. You can walk from the line to the structure and back, but you would not want to read it to a friend over the telephone.
 :::
 
 ## Where it is used today

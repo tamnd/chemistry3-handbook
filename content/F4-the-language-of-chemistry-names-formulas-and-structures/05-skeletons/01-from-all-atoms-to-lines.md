@@ -82,7 +82,7 @@ Three molecules as skeletons and as models. Butane and 2-methylpropane have the 
 Stearic acid with all its letters, and as a skeleton. In the upper drawing it is hard to say whether the chain has 17, 18 or 19 carbons. In the lower one you count the corners.
 :::
 
-A skeleton is a map, but with two numbers it gives you a length. In a chain a bond between two carbons is about 1.53 Å long.
+A skeleton is a map, but with two numbers it gives you a length. In a chain a bond between two carbons is about 1.53 Å long. The letter Å stands for an ångström, $10^{-10}$ m or 100 pm, a unit that chemists like for bonds.
 
 ::: example ex:ske-zigzag (How long is the chain?)
 *Given.* A stretched chain of 18 carbons, bonds of 1.53 Å and angles of 109.47°, as in @fig:ske-chain-length.

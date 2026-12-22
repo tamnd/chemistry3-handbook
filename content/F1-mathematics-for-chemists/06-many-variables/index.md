@@ -52,4 +52,4 @@ One mole of an ideal gas goes from 10 L to 20 L. It has 25 °C at the start and 
 - *Way A.* A bath holds the gas at 25 °C all the time, and the piston goes up while the pressure falls.
 - *Way B.* First the gas is heated under a constant pressure until it has 20 L. Then the piston is locked, and the gas cools down to 25 °C.
 
-Does the gas do the same work on both ways? If not, on which one does it do more? And what about the heat that goes in? Write your answer down, with a reason. Section 6.3 comes back to it.
+Does the gas do the same work on both ways? If not, on which one does it do more? And what about the heat that goes in? Write your answer down, with a reason. @sec:state-or-path comes back to it.

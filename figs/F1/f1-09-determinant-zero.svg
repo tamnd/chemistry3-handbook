@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.67pt" height="110.53pt" viewBox="0 0 378.67 110.53">
 <!-- figure f1-09-determinant-zero from figs/F1/f1-09-determinant-zero.py, function determinant_zero; fig:eig-determinant-zero -->
-<metadata id="m3-figure">{"name": "f1-09-determinant-zero", "source": "figs/F1/f1-09-determinant-zero.py", "function": "determinant_zero", "labels": ["fig:eig-determinant-zero"], "sha256": "1ab8b6a548e31687f662b3b7e4d3e4445f9b4354e851e9396ac30d72787feb20", "kind": "drawing", "alt": "Four small drawings of the two columns of the matrix after lambda was taken away from its diagonal. For 0.4 the columns span an area. For 0.69 both columns are the same arrow, and the area is zero. For 0.9 they span a thin area. For 1 the two columns point in opposite directions on one line, and the area is zero again."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-determinant-zero", "source": "figs/F1/f1-09-determinant-zero.py", "function": "determinant_zero", "labels": ["fig:eig-determinant-zero"], "sha256": "a4ecbc39bbe4a5b21bff8b4d7dae6cad5d23d2eb02f3db4b09559e5d0c8b9c1b", "kind": "drawing", "alt": "Four small drawings of the two columns of the matrix after lambda was taken away from its diagonal. For 0.4 the columns span an area. For 0.69 both columns are the same arrow, and the area is zero. For 0.9 they span a thin area. For 1 the two columns point in opposite directions on one line, and the area is zero again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
