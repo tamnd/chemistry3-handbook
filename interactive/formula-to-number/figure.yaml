@@ -1,0 +1,57 @@
+# F4, chapter 5. The reader chooses the counts of C, H, N and O. The most hydrogens that fit are 2 C + 2 + N, and each
+# missing pair is a ring or an extra bond. The still picture is figs/F4/f4-05-unsaturation-ledger.py.
+inputs:
+  - key: c
+    label: {en: "Carbon", vi: "Carbon"}
+    min: 1
+    max: 20
+    step: 1
+    start: 8
+  - key: h
+    label: {en: "Hydrogen", vi: "Hydro"}
+    min: 0
+    max: 46
+    step: 1
+    start: 10
+  - key: n
+    label: {en: "Nitrogen", vi: "Nitơ"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+  - key: o
+    label: {en: "Oxygen", vi: "Oxi"}
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: most
+    label: {en: "Most hydrogens that fit", vi: "Số hydro nhiều nhất"}
+    digits: 0
+  - key: number
+    label: {en: "Rings and extra bonds", vi: "Số vòng và liên kết pi"}
+    digits: 1
+say:
+  full:
+    en: "All {most} places for hydrogen are taken. So the molecule has no ring and no double bond."
+    vi: "Cả {most} chỗ dành cho hydro đều đã đầy. Vậy phân tử không có vòng và không có liên kết đôi."
+  some:
+    en: "Of {most} places for hydrogen some are empty. The empty ones make {number} pairs, and each pair is a ring or an extra bond."
+    vi: "Trong {most} chỗ dành cho hydro có một số chỗ trống. Chúng tạo thành {number} cặp, và mỗi cặp là một vòng hoặc một liên kết pi."
+  half:
+    en: "The number is {number}, and there is no half ring. Count again: a hydrogen or a nitrogen is wrong, or the molecule has a charge or a lone electron."
+    vi: "Kết quả là {number}, mà không có nửa vòng. Hãy đếm lại: số hydro hoặc nitơ bị sai, hoặc phân tử có điện tích hay có electron độc thân."
+  over:
+    en: "Only {most} hydrogens fit on these atoms. This formula has too many of them."
+    vi: "Các nguyên tử này chỉ mang được {most} hydro. Công thức này có quá nhiều hydro."
+# By hand: caffeine 2 x 8 + 2 + 4 = 22, 22 - 10 = 12, half of it 6. Hexane 14 of 14. C8H9O2: 18 - 9 = 9, half of it 4.5.
+checks:
+  - in: {c: 8, h: 10, n: 4, o: 2}
+    out: {most: 22, number: 6, say: some}
+  - in: {c: 6, h: 14, n: 0, o: 0}
+    out: {most: 14, number: 0, say: full}
+  - in: {c: 8, h: 9, n: 0, o: 2}
+    out: {most: 18, number: 4.5, say: half}
+  - in: {c: 1, h: 6, n: 0, o: 0}
+    out: {most: 4, number: -1, say: over}

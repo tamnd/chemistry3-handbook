@@ -1,0 +1,23 @@
+id: urea
+name: urea
+formula: CH4N2O
+charge: 0
+smiles: "NC(N)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.866, 0.5]
+    - [0, 0]
+    - [-0.866, 0.5]
+    - [0, -1]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-0.678, 1.125, 0]
+    - [0.068, 0, 0]
+    - [-0.678, -1.125, 0]
+    - [1.287, 0, 0]
+    - [-1.517, 1.089, 0.56]
+    - [-0.124, 1.962, 0.137]
+    - [-0.124, -1.962, -0.137]
+    - [-1.517, -1.089, -0.56]

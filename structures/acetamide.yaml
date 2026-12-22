@@ -1,0 +1,24 @@
+id: acetamide
+name: acetamide
+formula: C2H5NO
+charge: 0
+smiles: "CC(N)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, -0.5]
+    - [0, 1]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-1.44, -0.082, 0]
+    - [0.056, 0.056, -0.001]
+    - [0.753, -1.113, 0]
+    - [0.63, 1.139, 0]
+    - [-1.839, 0.344, -0.924]
+    - [-1.747, -1.129, 0.066]
+    - [-1.848, 0.454, 0.862]
+    - [1.761, -1.046, -0.066]
+    - [0.32, -2.008, -0.179]

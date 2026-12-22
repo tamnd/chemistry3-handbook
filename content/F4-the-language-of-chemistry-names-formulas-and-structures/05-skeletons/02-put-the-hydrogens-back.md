@@ -60,7 +60,7 @@ Vanillin as a skeleton, and with the count at each carbon. Seven hydrogens are h
 
 ## A carbon with five bonds {#sec:ske-five}
 
-The same count finds the most common mistake in drawings by hand. If the lines at a corner add up to five, then $4 - 5$ gives a hydrogen count of minus one, and the drawing is wrong. A carbon has room for four shared pairs in its outer shell, and a fifth does not fit.
+The same count finds the most common mistake in drawings by hand. If the lines at a corner add up to five, then $4 - 5$ gives a hydrogen count of minus one, and the drawing is wrong. @fig:ske-five-bonds has four such cases. A carbon has room for four shared pairs in its outer shell, and a fifth does not fit.
 
 ::: figure fig:ske-five-bonds {fig=f4-05-five-bonds width=1}
 Four faulty drawings and a repair of each. In the first one the double line in the ring is easy to miss. In the third one the letters say $\ce{CH3}$, and the two lines add two bonds to those three.
