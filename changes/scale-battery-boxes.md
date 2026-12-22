@@ -1,1 +1,0 @@
-- Safety: Three home labs with a pocket scale (F1 Section 4.7, P2 Sections 1.6 and 4.7) now say in their safety box that a button battery can badly hurt a small child, and that the scale is kept closed and out of reach.

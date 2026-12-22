@@ -1,1 +1,0 @@
-- Added: P1, chapter 11: the home lab `lab:sha-balloons`, the angles that two to six balloons choose, with two figures. No person has done it yet.
