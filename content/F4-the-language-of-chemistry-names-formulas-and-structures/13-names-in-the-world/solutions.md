@@ -163,8 +163,8 @@ Rows 46 to 60, those without a given drawing. For the two salts both ions are dr
 
 Some rows need a word.
 
-- *Rows 7 and 11* are crystals. The line in the data base, `O=[Fe]O[Fe]=O` or `O=[Ti]=O`, draws a molecule that is not in the solid. The key belongs to this drawing.
-- *Row 21.* The CAS number is 15663-27-1. The partner with the chlorides opposite each other has 14913-33-8, and in the data base both have the same standard key.
+- *Rows 7 and 11* are crystals. The line in the database, `O=[Fe]O[Fe]=O` or `O=[Ti]=O`, draws a molecule that is not in the solid. The key belongs to this drawing.
+- *Row 21.* The CAS number is 15663-27-1. The partner with the chlorides opposite each other has 14913-33-8, and in the database both have the same standard key.
 - *Row 22.* There are two records of Prussian blue with two keys. The other one begins with DNMNDNSFJMUUFM. If you search for one of them, you miss what stands under the other one.
 - *Rows 51 and 52.* The line has a capital C for the two carbons of $\ce{C=O}$. Another program writes small letters for the whole ring, and the key is the same.
 - *Row 54.* This is the β form of the ring, 492-61-5. Glucose in general has 50-99-7.
@@ -316,7 +316,7 @@ A: glucose in general and one form of its ring. B: two substances. C: one substa
 - *Pair A.* Nearly the same. 50-99-7 stands for glucose in any form, and 492-61-5 for the β form of the ring. In water the forms turn into each other (Chapter 6), so in a drink there is no difference. In a crystal there is. The name "glucose" is not enough here.
 - *Pair B.* Two substances. The blue one has five units of water in the crystal, and the white one has none. The numbers and the keys are different. A name without *pentahydrate* is not enough. It matters on the balance: a gram of the blue salt holds less copper.
 - *Pair C.* One substance. E 300 is the code of ascorbic acid, and the number is the same.
-- *Pair D.* Two substances with one formula. In cisplatin the chlorides are neighbours, and in the other one they stand opposite. Here even the key of the data base is the same for both, and only the CAS number or a drawing tells them apart.
+- *Pair D.* Two substances with one formula. In cisplatin the chlorides are neighbours, and in the other one they stand opposite. Here even the key of the database is the same for both, and only the CAS number or a drawing tells them apart.
 :::
 
 ::: answer exr:wor-long-and-short

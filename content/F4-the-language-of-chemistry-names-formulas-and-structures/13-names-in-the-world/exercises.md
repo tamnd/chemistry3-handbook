@@ -152,7 +152,7 @@ An office must find beginnings for a family of medicines. Each beginning has fiv
 :::
 
 ::: exercise exr:wor-all-the-words {level=3 kind=estimation}
-How many different words for elements are there in one open data base, for all 118 elements together? We counted six records on 23 December 2026 [@wikidataelements2026].
+How many different words for elements are there in one open database, for all 118 elements together? We counted six records on 23 December 2026 [@wikidataelements2026].
 
 | Element | Codes of languages with a word | Different words |
 | :------- | --------------: | --------------: |
