@@ -103,7 +103,7 @@ How many figures a chapter needs is in [writing.md](writing.md), section 10, and
 
 Use a figure with `aspect="auto"`, so that each axis has its own scale. `plot_frame(c, x0, x1, y0, y1, x=, xunit=, y=, yunit=, xticks=, yticks=)` draws the axes with ticks, numbers, names and units, and a light grid. `errorbars(c, xs, ys, yerr, xerr=None)` draws the points with their bars. `linear_fit(xs, ys, yerr)` fits a straight line by weighted least squares and gives back a `Fit` with `slope`, `intercept`, `slope_err`, `intercept_err`, `chi2` and `dof`; `fit_line(c, fit, x0, x1, label=)` draws it.
 
-This is the Arrhenius plot of the 1921 measurements. The file that it reads belongs to a data folder that does not exist yet:
+This is the Arrhenius plot of the 1921 measurements:
 
 ```python
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
@@ -123,7 +123,7 @@ def arrhenius(c):
     ph.errorbars(c, x, y)
 ```
 
-With no `yerr` the fit gives each point the same weight, and the uncertainty of the slope comes from the scatter. When the source gives an uncertainty for each point, pass it to both `linear_fit` and `errorbars`.
+With no `yerr` the fit gives each point the same weight, and the uncertainty of the slope comes from the scatter. When the source gives an uncertainty for each point, pass it to both `linear_fit` and `errorbars`. Here one point has none (`u_per_s` is `nan` at 0 °C), so the fit has equal weights.
 
 ## A picture and a graph on one canvas
 
