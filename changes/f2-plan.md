@@ -1,0 +1,1 @@
+- Added: The detailed plan of F2, "Laboratory Practice and Safety": 14 chapters with their sections, worked numbers, figures, labs, problems and sources, one table of hazards for the whole volume, the two tasks of the milestone, fifteen decisions for a safety reviewer, and a graph that says which chapters can be written at the same time.

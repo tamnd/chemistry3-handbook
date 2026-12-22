@@ -13,6 +13,7 @@ cas: [65, 68, 69]
 units: SI
 lean_lib: P2
 thermo: nbs270
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
 chapters:
   - 01-what-does-an-equation-promise
   - 02-a-kitchen-of-solutions

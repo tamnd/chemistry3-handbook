@@ -1,0 +1,1 @@
+- Fixed: The picture of the five nitrogen oxides in F4 is drawn again from the record of N2O4 that Chapter 5 of P2 also uses.

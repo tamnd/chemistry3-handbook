@@ -1,0 +1,2 @@
+- Changed: The handbook uses chb 0.1.4. It draws tables and matrices with frames, struck entries and arrows, and it judges the figure bar as a mean over the pages of the text, without the notes, the summary, the problems and the answers.
+- Fixed: The problems and the solutions can name the figures and equations of `solutions.md`, and `chb` finds a reference to a concept that is written in a wrong form.

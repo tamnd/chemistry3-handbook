@@ -435,7 +435,7 @@
     vi: lực liên phân tử
   forms:
     en: [intermolecular forces]
-  home: P1/14-sticky-molecules
+  home: P1/14-sticky-molecules/01-between-and-not-inside
   prerequisites: [dipole-moment]
   first_met: S14
 - id: hydrogen-bond
@@ -444,7 +444,7 @@
     vi: liên kết hydrogen
   forms:
     en: [hydrogen bonds]
-  home: P1/14-sticky-molecules
+  home: P1/14-sticky-molecules/04-the-hydrogen-bond
   prerequisites: [intermolecular-force]
   first_met: S14
 - id: dispersion-force
@@ -452,19 +452,19 @@
     en: dispersion force
   forms:
     en: [dispersion forces]
-  home: P1/14-sticky-molecules
+  home: P1/14-sticky-molecules/02-clouds-that-lean
   prerequisites: [intermolecular-force]
 - id: dipole-dipole-force
   term:
     en: dipole-dipole force
   forms:
     en: [dipole-dipole forces]
-  home: P1/14-sticky-molecules
+  home: P1/14-sticky-molecules/03-poles-that-turn
   prerequisites: [intermolecular-force, dipole-moment]
 - id: surface-tension
   term:
     en: surface tension
-  home: P1/14-sticky-molecules
+  home: P1/14-sticky-molecules/05-liquids-and-four-solids
   prerequisites: [intermolecular-force]
 
 # P2 General Chemistry: Reactions and Energy
@@ -572,7 +572,7 @@
     vi: cân bằng hoá học
   forms:
     en: [chemical equilibria]
-  home: P2/05-how-far
+  home: P2/05-how-far/01-from-both-sides
   prerequisites: [chemical-reaction]
   first_met: S18
 - id: equilibrium-constant
@@ -581,7 +581,7 @@
     vi: hằng số cân bằng
   forms:
     en: [equilibrium constants]
-  home: P2/05-how-far
+  home: P2/05-how-far/02-one-number
   prerequisites: [chemical-equilibrium, amount-concentration]
   first_met: S18
 - id: rate-of-reaction

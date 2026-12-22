@@ -1,0 +1,2 @@
+- Safety: The safety box of the Vietnamese iodine clock lab (P2 Chapter 6) now gives the older names beside the new ones: cồn i-ốt for the tincture and amoniac for ammonia. These are the names on many bottles at home.
+- Fixed: The Vietnamese P2 Chapter 6 uses one word for a slope and one for a step of a reaction, writes the decimal comma in all figures, and says what the average rate constant of 1921 is an average of.

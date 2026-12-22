@@ -1,0 +1,11 @@
+key: rossini1952
+type: report
+authors: [Frederick D. Rossini, Donald D. Wagman, William H. Evans, Samuel Levine, Irving Jaffe]
+title: "Selected Values of Chemical Thermodynamic Properties"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Circular 500
+year: 1952
+doi: 10.6028/NBS.CIRC.500
+url: https://doi.org/10.6028/NBS.CIRC.500
+open: true
+note: For P1, Chapter 14, the boiling points and heats of boiling in Series II, pages 539 to 649. The values that the book uses are in data/P1/rossini-1952, typed from the pictures of the pages.

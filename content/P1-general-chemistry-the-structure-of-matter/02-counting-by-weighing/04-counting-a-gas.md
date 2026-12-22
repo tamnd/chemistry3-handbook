@@ -47,7 +47,7 @@ Why must it be exactly the same? The answer needs molecules that move, and Chapt
 It was found without a table of molar masses. The first step was to let gases react, and to measure only their volumes.
 
 ::: experiment xp:mol-gay-lussac (Gases meet in whole numbers)
-Joseph Louis Gay-Lussac printed these ratios in 1809. 100 parts of oxygen use up 200 parts of hydrogen. 100 parts of hydrogen chloride use up 100 parts of ammonia. 100 parts of carbon monoxide use up 50 parts of oxygen, and carbon dioxide takes their place, 100 parts of it. With masses the numbers are not simple: the white salt from hydrogen chloride and ammonia had 38.35 percent of ammonia [@gaylussac1809].
+Joseph Louis Gay-Lussac printed these ratios in 1809. 100 parts of oxygen use up 200 parts of hydrogen. 100 parts of hydrogen chloride use up 100 parts of ammonia. 100 parts of carbon monoxide, a deadly gas without colour or smell, use up 50 parts of oxygen, and carbon dioxide takes their place, 100 parts of it. With masses the numbers are not simple: the white salt from hydrogen chloride and ammonia had 38.35 percent of ammonia [@gaylussac1809].
 :::
 
 Whole numbers come from things that you count. Two years later Amedeo Avogadro gave the reason: the volumes are counts, and one molecule meets one, or two, or three. Then he met a problem, and it is a good one. The water, as vapour, had *twice* the volume of the oxygen [@avogadro1811].

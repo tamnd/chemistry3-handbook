@@ -1,0 +1,41 @@
+formula,name,name_in_report,dipole_D,quality,several_forms,page
+HF,hydrogen fluoride,Hydrogen fluoride,1.82,A,,11
+HCl,hydrogen chloride,Hydrogen chloride,1.08,B,,10
+HBr,hydrogen bromide,Hydrogen bromide,0.82,B,,9
+HI,hydrogen iodide,Hydrogen iodide,0.44,B,,12
+H2O,water,Water,1.85,A,,13
+H2S,hydrogen sulfide,Hydrogen sulfide,0.97,A,,13
+OF2,oxygen difluoride,Oxygen difluoride,0.297,A,,11
+NH3,ammonia,Ammonia,1.47,A,,13
+PH3,phosphane,Phosphine,0.58,A,,13
+AsH3,arsane,Arsine,0.20,C,,9
+SbH3,stibane,Stibine,0.12,C,,13
+NF3,nitrogen trifluoride,Nitrogen trifluoride,0.235,A,,12
+PF3,phosphorus trifluoride,Phosphorus trifluoride,1.03,A,,12
+AsF3,arsenic trifluoride,Arsenic trifluoride,2.59,B,,9
+CH4,methane,Methane,0,S,,18
+CH3F,fluoromethane,Fluoromethane,1.85,A,,17
+CH2F2,difluoromethane,Difluoromethane,1.97,A,,17
+CHF3,trifluoromethane,Trifluoromethane,1.65,A,,16
+CF4,tetrafluoromethane,Carbon tetrafluoride,0,S,,15
+CH3Cl,chloromethane,Chloromethane,1.87,A,,17
+CH2Cl2,dichloromethane,Dichloromethane,1.60,B,,17
+CHCl3,trichloromethane,Trichloromethane,1.01,B,,16
+CCl4,tetrachloromethane,Carbon tetrachloride,0,S,,15
+CH3OH,methanol,Methanol,1.70,A,,18
+C2H5OH,ethanol,Ethanol,1.69,B,yes,22
+C3H7OH,1-propanol,1-Propanol,1.68,B,yes,26
+C2H5Cl,chloroethane,Chloroethane,2.05,A,,22
+C3H7Cl,1-chloropropane,1-Chloropropane,2.05,B,yes,26
+CO2,carbon dioxide,Carbon dioxide,0,S,,16
+OCS,carbon oxide sulfide,Carbonyl sulfide,0.712,A,,15
+CO,carbon monoxide,Carbon monoxide,0.112,A,,15
+SO2,sulfur dioxide,Sulfur dioxide,1.63,A,,14
+O3,ozone,Ozone,0.53,B,,14
+BF3,boron trifluoride,Boron trifluoride,0,S,,9
+SiF4,silicon tetrafluoride,Silicon tetrafluoride,0,S,,12
+SF6,sulfur hexafluoride,Sulfur hexafluoride,0,S,,12
+BrF5,bromine pentafluoride,Bromine pentafluoride,1.51,D,,9
+ClF3,chlorine trifluoride,Chlorine trifluoride,0.6,D,,10
+CH3OCH3,dimethyl ether,Dimethyl ether,1.30,A,,22
+C6H6,benzene,Benzene,0,S,,31
