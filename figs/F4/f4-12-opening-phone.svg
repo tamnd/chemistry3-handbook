@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure f4-12-opening-phone from figs/F4/f4-12-opening-phone.py, function opening_phone; fig:smi-opening -->
-<metadata id="m3-figure">{"name": "f4-12-opening-phone", "source": "figs/F4/f4-12-opening-phone.py", "function": "opening_phone", "labels": ["fig:smi-opening"], "sha256": "e0e94193a0207da02c64e78f9a83ea995612b1e88c0444236932f7cea82c74e0", "kind": "story", "alt": "Four frames. In each frame a speech bubble has the signs of a line that are said so far, and a sheet of paper under it has the drawing so far. After 6 signs the sheet has a chain of four atoms. After 11 signs a ring of five atoms is closed. After 23 signs most of a second ring is there. After all 28 signs the sheet shows the whole of caffeine: 14 atoms in two rings that share a side."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-opening-phone", "source": "figs/F4/f4-12-opening-phone.py", "function": "opening_phone", "labels": ["fig:smi-opening"], "sha256": "ba480391d39d758c8b49146215b6dfeee61ed0ea870fb27b6fe407346959d534", "kind": "story", "alt": "Four frames. In each frame a speech bubble has the signs of a line that are said so far, and a sheet of paper under it has the drawing so far. After 6 signs the sheet has a chain of four atoms. After 11 signs a ring of five atoms is closed. After 23 signs most of a second ring is there. After all 28 signs the sheet shows the whole of caffeine: 14 atoms in two rings that share a side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

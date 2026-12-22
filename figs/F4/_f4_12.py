@@ -5,6 +5,7 @@ line back with the reader of chb, so that a line on a picture cannot belong to a
 of the canvas is one centimetre.
 """
 
+import re
 from dataclasses import dataclass
 
 import numpy as np
@@ -189,6 +190,27 @@ def graph(c, mol, p, bond=1.0, r=0.24, turn=0.0, at=None, numbers=False, colours
     return Graph(list(xy), r)
 
 
+def strokes(mol, tokens, doubles):
+    """The line with a stroke on each side of the double bonds (pairs of atom numbers), read off the drawing of the record. At
+    a stroke / the later of the two atoms is the higher one, and at \\ the lower one."""
+    out, xy = list(tokens), np.asarray(mol.xy, float)
+    place = {t.atom: t.step for t in tokens if t.kind == "atom"}
+    for a, b in doubles:
+        axis, side = xy[b - 1] - xy[a - 1], {}
+        for u, other in ((a, b), (b, a)):
+            v = next(n for n in mol.neighbours(u) if n != other)
+            d = xy[v - 1] - xy[u - 1]
+            side[u, v] = np.sign(axis[0] * d[1] - axis[1] * d[0])
+        first = None
+        for (u, v), s in sorted(side.items(), key=lambda e: max(place[e[0][0]], place[e[0][1]])):
+            high = s if place[v] > place[u] else -s              # +1 when the later atom is the higher one
+            first = first or high
+            late = max(u, v, key=place.get)
+            k = next(i for i, t in enumerate(out) if t.kind == "atom" and t.atom == late)
+            out.insert(k, Token("/" if high == first else "\\", "bond", min(u, v, key=place.get)))
+    return out
+
+
 def outside(mol, xy, r, off=0.2):
     """A place for a number beside each atom, where there is the most room between its bonds."""
     out = []
@@ -232,5 +254,85 @@ def trail(c, g, tokens, upto=99, colour=MARK, width=1.8, numbers=True, off=0.17,
                 c.text(q, str(order.index(k) + 1), color=colour, size="footnotesize")
 
 
-__all__ = ["COUNT", "MARK", "MINUS", "PITCH", "PLUS", "SHADE", "Token", "centred", "cross", "graph", "hook", "line", "molecules",
-           "mono", "outside", "page", "parity", "skeleton", "steps", "tag", "text", "tint", "trail", "write"]
+def parts(inchi):
+    """The layers of an InChI: the formula under "f", and the others under their letters."""
+    head, formula, *rest = inchi.split("/")
+    assert head == "InChI=1S", inchi
+    return {"f": formula, **{x[0]: x[1:] for x in rest}}
+
+
+def span(words):
+    """The numbers in a list such as 1,3-5."""
+    out = []
+    for w in words.split(","):
+        a, _, b = w.partition("-")
+        out += range(int(a), int(b or a) + 1)
+    return out
+
+
+def numbered(inchi, mol):
+    """The number that the InChI gives to each atom of a record, and the check that both say the same: the elements, the
+    bonds and the hydrogens. Gives a dictionary from the number in the record."""
+    lay = parts(inchi)
+    kinds = []
+    for sym, n in re.findall(r"([A-Z][a-z]?)(\d*)", lay["f"]):
+        kinds += [sym] * int(n or 1) if sym != "H" else []
+    bonds, stack, last = set(), [], None
+    for t in re.findall(r"\d+|[-(),]", lay.get("c", "")):
+        if t.isdigit():
+            if last:
+                bonds.add(frozenset((last, int(t))))
+            last = int(t)
+        elif t == "(":
+            stack.append(last)
+        elif t == ")":
+            last = stack.pop()
+        elif t == ",":
+            last = stack[-1]
+    fixed, shared = dict.fromkeys(range(1, len(kinds) + 1), 0), []
+    h = lay.get("h", "")
+    for group in re.findall(r"\(H(\d*),([\d,-]+)\)", h):
+        shared.append((int(group[0] or 1), set(span(group[1]))))
+    for places, n in re.findall(r"([\d,-]+)H(\d*)", re.sub(r"\(H[^)]*\)", "", h)):
+        for k in span(places.strip(",")):
+            fixed[k] = int(n or 1)
+    free = set().union(*[g for _, g in shared]) if shared else set()
+    atoms = range(1, len(mol.atoms) + 1)
+    assert len(kinds) == len(mol.atoms) and len(bonds) == len(mol.bonds), inchi
+
+    def grow(found):
+        if len(found) == len(kinds):
+            ok = all(sum(mol.atoms[a - 1].h - fixed[k] for a, k in found.items() if k in g) == n for n, g in shared)
+            return found if ok else None
+        a = min((x for x in atoms if x not in found), key=lambda x: -sum(y in found for y in mol.neighbours(x)))
+        for k in range(1, len(kinds) + 1):
+            if k in found.values() or kinds[k - 1] != mol.atoms[a - 1].symbol:
+                continue
+            if k not in free and fixed[k] != mol.atoms[a - 1].h:
+                continue
+            if all((frozenset((k, found[b])) in bonds) == (b in mol.neighbours(a)) for b in found):
+                done = grow({**found, a: k})
+                if done:
+                    return done
+        return None
+
+    got = grow({})
+    assert got, f"{inchi} is another molecule than {mol.smiles}"
+    return got
+
+
+def flat(mol):
+    """The molecule without the signs of its hands, on the same places."""
+    out = mole.read(re.sub(r"\[(\w)@+H?\]", r"\1", mol.smiles))
+    assert out.formula == mol.formula and not any(a.stereo for a in out.atoms), out.smiles
+    out.xy = mol.xy
+    return out
+
+
+def code(c, x, y, words, size="normalsize", color="ink"):
+    """Words of a machine from x to the right."""
+    c.label((x, y), r"\strut " + mono(words), pos="right", math=False, gap=0, color=color, size=size)
+
+
+__all__ = ["COUNT", "MARK", "MINUS", "PITCH", "PLUS", "SHADE", "Token", "centred", "code", "cross", "flat", "graph", "hook", "line", "molecules",
+           "mono", "numbered", "outside", "page", "parity", "parts", "skeleton", "steps", "strokes", "tag", "text", "tint", "trail", "write"]

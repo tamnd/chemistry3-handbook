@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.56pt" height="100.87pt" viewBox="0 0 363.56 100.87">
 <!-- figure f4-08-first-difference from figs/F4/f4-08-first-difference.py, function first_difference; fig:chn-first-difference -->
-<metadata id="m3-figure">{"name": "f4-08-first-difference", "source": "figs/F4/f4-08-first-difference.py", "function": "first_difference", "labels": ["fig:chn-first-difference"], "sha256": "73dfffa0e7b8f4b67692c7037b15eb051ece6efddbdb2898c1ee8d33148170a7", "kind": "graph", "alt": "Two rows of numbers in boxes: 2, 2, 4 from the left and 2, 4, 4 from the right. The first pair is equal. The second pair is 2 and 4, in a frame, and here the upper row wins. The third pair is grey, because nobody has to look at it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-first-difference", "source": "figs/F4/f4-08-first-difference.py", "function": "first_difference", "labels": ["fig:chn-first-difference"], "sha256": "0fe313419bbc7a9019724854322dd941461877c4e72f5321e978de6c8f46e2cb", "kind": "graph", "alt": "Two rows of numbers in boxes: 2, 2, 4 from the left and 2, 4, 4 from the right. The first pair is equal. The second pair is 2 and 4, in a frame, and here the upper row wins. The third pair is grey, because nobody has to look at it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

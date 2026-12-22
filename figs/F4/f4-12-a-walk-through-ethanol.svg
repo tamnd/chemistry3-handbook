@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="131.12pt" viewBox="0 0 311.12 131.12">
 <!-- figure f4-12-a-walk-through-ethanol from figs/F4/f4-12-a-walk-through-ethanol.py, function a_walk_through_ethanol; fig:smi-walk -->
-<metadata id="m3-figure">{"name": "f4-12-a-walk-through-ethanol", "source": "figs/F4/f4-12-a-walk-through-ethanol.py", "function": "a_walk_through_ethanol", "labels": ["fig:smi-walk"], "sha256": "eaa5d79d5e944cd0fbab44cabd8032276dea19a536ced58f5348dc964eeb11b2", "kind": "drawing", "alt": "Left: the skeletal formula of ethanol. Middle: its three atoms as discs C, C and O with the numbers 1, 2 and 3, and an arrow beside each bond that shows the way from the first to the last. Right: the line C, C, O with the same numbers under the letters."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-a-walk-through-ethanol", "source": "figs/F4/f4-12-a-walk-through-ethanol.py", "function": "a_walk_through_ethanol", "labels": ["fig:smi-walk"], "sha256": "1cc04fbde37a3a649f417104bdd775e3c38140502437dbe5d3f3c101d3ab28c1", "kind": "drawing", "alt": "Left: the skeletal formula of ethanol. Middle: its three atoms as discs C, C and O with the numbers 1, 2 and 3, and an arrow beside each bond that shows the way from the first to the last. Right: the line C, C, O with the same numbers under the letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

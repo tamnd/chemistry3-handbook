@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure f4-08-same-zigzag from figs/F4/f4-08-same-zigzag.py, function same_zigzag; fig:chn-same-zigzag -->
-<metadata id="m3-figure">{"name": "f4-08-same-zigzag", "source": "figs/F4/f4-08-same-zigzag.py", "function": "same_zigzag", "labels": ["fig:chn-same-zigzag"], "sha256": "b1fafa559d54f1e213b62a7477cc2f1cff9aa2bb26b72191beec4a81d31fa5fd", "kind": "drawing", "alt": "Five drawings of hexane: a level zigzag, a standing zigzag, a chain with a bend upwards, a chain bent round so far that its two ends nearly meet, and a stair. Each has six dots in one line without a fork."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-same-zigzag", "source": "figs/F4/f4-08-same-zigzag.py", "function": "same_zigzag", "labels": ["fig:chn-same-zigzag"], "sha256": "41f3e6acdc01b01d9a34f9b9144f9fb7dfccee88813fadbef95a6139e320b99b", "kind": "drawing", "alt": "Five drawings of hexane: a level zigzag, a standing zigzag, a chain with a bend upwards, a chain bent round so far that its two ends nearly meet, and a stair. Each has six dots in one line without a fork."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

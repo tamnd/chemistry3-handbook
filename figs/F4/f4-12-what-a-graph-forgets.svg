@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-12-what-a-graph-forgets from figs/F4/f4-12-what-a-graph-forgets.py, function what_a_graph_forgets; fig:smi-forgets -->
-<metadata id="m3-figure">{"name": "f4-12-what-a-graph-forgets", "source": "figs/F4/f4-12-what-a-graph-forgets.py", "function": "what_a_graph_forgets", "labels": ["fig:smi-forgets"], "sha256": "b15fd08054fc62d0cdb97d56a1b74500f248e73e9616f1df03bc8680656a17ab", "kind": "drawing", "alt": "Three panels. First, a model of water with the question how long and how wide: sizes. Second, the skeleton of butane stretched, and butane folded back at its middle bond: turns. Third, two wedge drawings of alanine that are mirror images: the hand. A line under the third says that this one makes two substances."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-what-a-graph-forgets", "source": "figs/F4/f4-12-what-a-graph-forgets.py", "function": "what_a_graph_forgets", "labels": ["fig:smi-forgets"], "sha256": "fb0b5d7bdeadcc3dfca769fa1cbbcb64874f8bec0cb4fe950104b72534fa8841", "kind": "drawing", "alt": "Three panels. First, a model of water with the question how long and how wide: sizes. Second, the skeleton of butane stretched, and butane folded back at its middle bond: turns. Third, two wedge drawings of alanine that are mirror images: the hand. A line under the third says that this one makes two substances."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,1 +1,0 @@
-- Fixed: The list of things for the lab "Can a scale read a name?" in F4 Chapter 1 now holds the pocket scale.

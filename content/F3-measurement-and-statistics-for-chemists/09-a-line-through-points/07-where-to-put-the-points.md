@@ -66,7 +66,7 @@ What are the right weights for the clock? The pairs of runs suggest that a time 
 $$ B = 1.57 \pm 0.07\ \mathrm{s/mg}, \qquad A = -18 \pm 4\ \mathrm{s}. $$
 With equal votes we had $1.44 \pm 0.09$ and $-7 \pm 9$.
 
-The slope has moved by more than one of its uncertainties. And look at the constant. With equal votes it agreed with zero. Now, if the 5 percent are right, it is four uncertainties away from zero. The short times are sure enough to say that a line through them does not start at zero. So either the clock has a bow, or the zero of the amount is not where we think. This is the bow that we could not decide on in @sec:fit-clock-residuals, and the weights make the question sharper. They do not answer it. For that you would run the clock with less than 40 mg.
+The slope has moved by more than one of its uncertainties. And look at the constant. With equal votes it agreed with zero. Now, if the 5 percent are right, it is four uncertainties away from zero. The short times are sure enough to say that a line through them does not start at zero. So either the clock has a bow, or the zero of the amount is not where we think. This is the bow that we could not decide on in @sec:fit-clock-residuals, and the weights make the question sharper. They do not answer it. For that somebody would have to run the clock with less than 40 mg.
 
 Weights are a strong tool, and they can be misused. Take them from repeated readings, or from what you know about the instrument, and fix them before you look at the line. Someone who gives a small weight to each point that lies badly can have any line.
 

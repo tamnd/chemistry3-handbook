@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f4-08-lowest-sum-trap from figs/F4/f4-08-lowest-sum-trap.py, function lowest_sum_trap; fig:chn-sum-trap -->
-<metadata id="m3-figure">{"name": "f4-08-lowest-sum-trap", "source": "figs/F4/f4-08-lowest-sum-trap.py", "function": "lowest_sum_trap", "labels": ["fig:chn-sum-trap"], "sha256": "5b9f21b83c0d65751a1a1e19b14932acbbe2ebaf036276ef2e8e5d61c7c8e865", "kind": "drawing", "alt": "A chain of ten with three branches, numbered twice. From the left the branches sit at 2, 7 and 8, the sum is 17, and there is a tick. From the right they sit at 3, 4 and 9, the sum is 16, and there is a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-lowest-sum-trap", "source": "figs/F4/f4-08-lowest-sum-trap.py", "function": "lowest_sum_trap", "labels": ["fig:chn-sum-trap"], "sha256": "75352c59a764fd0c282eca237c88a03e9fc80ac341e798bc083e662e21c9df43", "kind": "drawing", "alt": "A chain of ten with three branches, numbered twice. From the left the branches sit at 2, 7 and 8, the sum is 17, and there is a tick. From the right they sit at 3, 4 and 9, the sum is 16, and there is a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

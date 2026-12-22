@@ -86,7 +86,7 @@ $$ V = \qty{100.00}{mL} \times \frac{0.99565}{0.99820} = \qty{99.74}{mL}. $$
 The missing 0.26 mL are 2.3 mm in the neck. The amount of the solute is what it was, but the volume is smaller by 0.26 percent, so the concentration is too *high* by 0.26 percent.
 :::
 
-Go back to @fig:mak-eight-steps, and you see now why the solution waits in the beaker until it is as warm as the room. If you find the level below the ring the next morning, you know what has happened. Do not top it up.
+Go back to @fig:mak-eight-steps, and you see now why the solution waits in the beaker until it is as warm as the room. If you find the level below the ring the next morning, you know what may have happened. Before you add water, ask what is missing. If the liquid has only shrunk, all of the salt is still there, and water up to the ring makes the number right again. If a part of the *solution* is gone, on the stopper or in a pipette, the same water makes it too weak.
 
 And if the room itself is at 30 °C, as many are? Then the solution is made at 30 °C and used at 30 °C, and there is no error to speak of, because the glass hardly notices. What must not happen is that the solution is made at one temperature and used at another. So the temperature belongs on the label.
 

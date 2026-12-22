@@ -15,7 +15,7 @@ assert f"{sum(WIDTH.values()) / 24:.4f}" == "0.0047" and f"{min(WIDTH.values()):
 
 
 @figure("f3-01-lab-rows", size=(FULL, 3.0), aspect="auto", kind="graph",
-        alt="A graph with one column of four dots for each of 24 students, sorted from the lowest mean, student D near 0.070 millimetres, to the "
+        alt="A graph with one column of dots for each of 24 students, sorted from the lowest mean, student D near 0.070 millimetres, to the "
             "highest, student P near 0.082. Short strokes mark the means. The columns are from 0.0013 to 0.0099 millimetres high. One open dot, "
             "at 0.0466, belongs to student U and lies far below all others.")
 def lab_rows(c):

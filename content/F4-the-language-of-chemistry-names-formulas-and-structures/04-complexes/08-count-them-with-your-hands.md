@@ -99,6 +99,6 @@ These are the causes that we expect. No reader has sent a result yet.
 
 Do these before you take the models apart, with the glasses still on. The rules of the safety box hold here too.
 
-- Take off two arms that are across from each other, so that a square is left. How many forms do two A and two B have now? And one each of four kinds? Look at @fig:cpx-count when you are done.
+- Take off two arms that are across from each other, so that a square is left. How many forms do two A and two B have now? Then take a pencil: how many squares can you draw with one A, one B, one C and one D? Look at @fig:cpx-count when you are done.
 - Lay a strip of paper from one arm to its neighbour. It plays *en*, the ligand with two teeth. Put three strips on one model, so that each arm has one, and build the mirror image too. Do the two match?
 - Throw the die three times for three B, with three different numbers. How often is no pair among them across from each other? Count first in 20 throws, and then find the share by thinking.

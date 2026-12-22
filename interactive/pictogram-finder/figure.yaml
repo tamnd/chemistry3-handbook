@@ -1,0 +1,64 @@
+# F2, chapter 2. Ten sentences from labels. Step 1 shows the sentence and asks for the picture, step 2 shows the picture and
+# a thing that has it. The tenth sentence has no picture. The still picture is figs/F2/f2-02-nine-pictures.py.
+inputs:
+  - key: line
+    label: {en: "Sentence, 1 to 10", vi: "Câu, từ 1 đến 10"}
+    min: 1
+    max: 10
+    step: 1
+    start: 5
+  - key: step
+    label: {en: "1 your guess, 2 the picture", vi: "1 bạn đoán, 2 hình cảnh báo"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: family
+    label: {en: "First digit of the H code", vi: "Chữ số đầu của mã H"}
+    unit: ""
+    digits: 0
+say:
+  guess:
+    en: "This sentence is on a label. Which picture stands beside it? Say it, and then move to step 2."
+    vi: "Câu này nằm trên một nhãn. Hình nào đứng cạnh nó? Hãy nói ra rồi chuyển sang bước 2."
+  p1:
+    en: "The bomb is for things that explode by themselves. No substance of this series has it."
+    vi: "Hình quả bom dành cho những thứ tự nổ. Không có chất nào của bộ sách này mang hình đó."
+  p2:
+    en: "The flame says that the thing itself burns."
+    vi: "Ngọn lửa cho biết chính thứ đó cháy được."
+  p3:
+    en: "The flame over a circle makes other things burn faster. The gas itself does not have to burn."
+    vi: "Ngọn lửa trên vòng tròn làm những thứ khác cháy nhanh hơn. Bản thân khí đó không nhất thiết phải cháy."
+  p4:
+    en: "The cylinder is about pressure, and not about what the gas does to you."
+    vi: "Hình bình khí nói về áp suất, không nói về tác động của khí lên cơ thể."
+  p5:
+    en: "The sign for corrosion stands for skin, eyes and metal. The sentence tells you which of them."
+    vi: "Hình ăn mòn dùng cho da, mắt và kim loại. Câu cảnh báo cho biết là thứ nào."
+  p6:
+    en: "The skull says that a small amount can kill."
+    vi: "Đầu lâu cho biết một lượng nhỏ có thể gây chết người."
+  p7:
+    en: "The exclamation mark has many jobs. When you see it, read the sentence."
+    vi: "Dấu chấm than có nhiều nghĩa. Khi thấy nó, hãy đọc câu cảnh báo."
+  p8:
+    en: "The person with the star is about harm inside the body. Here it can come at once."
+    vi: "Hình người với ngôi sao nói về tổn hại bên trong cơ thể. Ở đây tổn hại có thể đến ngay."
+  p9:
+    en: "The tree and the fish are about life in water, and not about you."
+    vi: "Cây và cá nói về sinh vật dưới nước, không phải về bạn."
+  p10:
+    en: "A sentence and no picture. So a label with no picture can still tell you about a hazard."
+    vi: "Có câu cảnh báo mà không có hình. Vậy nhãn không có hình vẫn có thể báo một mối nguy."
+# By hand from Annexes I and III of Regulation (EC) No 1272/2008: H2.. physical, H3.. health, H4.. environment.
+checks:
+  - in: {line: 1, step: 2}
+    out: {family: 2, pictures: 1, say: p1}
+  - in: {line: 5, step: 1}
+    out: {family: 3, pictures: 1, say: guess}
+  - in: {line: 8, step: 2}
+    out: {family: 3, pictures: 1, say: p8}
+  - in: {line: 10, step: 2}
+    out: {family: 4, pictures: 0, say: p10}

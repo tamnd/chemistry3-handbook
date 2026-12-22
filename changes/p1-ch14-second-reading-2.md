@@ -1,1 +1,0 @@
-- Fixed: P1 Chapter 14: the caption of the figure with solid carbon dioxide and quartz says that the fourth bond of each silicon is missing in the flat cut, and the sentence on hands and hooks is clear.

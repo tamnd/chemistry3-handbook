@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-08-parts-of-a-name from figs/F4/f4-08-parts-of-a-name.py, function parts_of_a_name; fig:chn-parts -->
-<metadata id="m3-figure">{"name": "f4-08-parts-of-a-name", "source": "figs/F4/f4-08-parts-of-a-name.py", "function": "parts_of_a_name", "labels": ["fig:chn-parts"], "sha256": "cad86fcc620e6a9aee28ba18101b30cba9acb42b7d129be1eb13bb24607b50c1", "kind": "drawing", "alt": "On the left the name 2,2,4-trimethylpentane in five tags: 2,2,4 says where, tri says how many, methyl says what, pent says a chain of five, and ane says single bonds. On the right the skeleton with the chain numbered 1 to 5 and three marked branches, two at carbon 2 and one at carbon 4."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-parts-of-a-name", "source": "figs/F4/f4-08-parts-of-a-name.py", "function": "parts_of_a_name", "labels": ["fig:chn-parts"], "sha256": "5b297299bb2fc65be07c0272b07161520b920c97128d3e4df8608b9b63b46adf", "kind": "drawing", "alt": "On the left the name 2,2,4-trimethylpentane in five tags: 2,2,4 says where, tri says how many, methyl says what, pent says a chain of five, and ane says single bonds. On the right the skeleton with the chain numbered 1 to 5 and three marked branches, two at carbon 2 and one at carbon 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

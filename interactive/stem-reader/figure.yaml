@@ -1,0 +1,65 @@
+# F4, chapter 13. The reader chooses a medicine and moves a cut until the letters behind it are a stem. The still picture is
+# figs/F4/f4-13-stem-table.py, with the same eight stems. The ninth word has none of them.
+inputs:
+  - key: medicine
+    label: {en: "The medicine"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+  - key: letters
+    label: {en: "Letters behind the cut"}
+    min: 2
+    max: 8
+    step: 1
+    start: 2
+readout:
+  - key: letters_left
+    label: {en: "Letters in front of the cut"}
+    digits: 0
+say:
+  short:
+    en: "These letters are the end of a stem, but the stem is longer. Move the cut to the left."
+  long:
+    en: "The stem is in here, with letters in front of it that belong to this one medicine. Move the cut to the right."
+  s1:
+    en: "-olol: a beta blocker, for the heart."
+  s2:
+    en: "-pril: a medicine that lowers the blood pressure."
+  s3:
+    en: "-sartan: another family that lowers the blood pressure, in another way."
+  s4:
+    en: "-vastatin: a medicine that lowers cholesterol."
+  s5:
+    en: "-prazole: a medicine that makes less acid in the stomach."
+  s6:
+    en: "-cillin: an antibiotic, against bacteria."
+  s7:
+    en: "-vir: a medicine against a virus."
+  s8:
+    en: "-caine: it makes one place of the body numb."
+  none:
+    en: "None of the eight stems is in this word. It was cut from a chemical name before the system of stems."
+checks:
+  - in: {medicine: 1, letters: 2}
+    out: {letters_left: 6, say: short}
+  - in: {medicine: 1, letters: 4}
+    out: {letters_left: 4, say: s1}
+  - in: {medicine: 1, letters: 5}
+    out: {letters_left: 3, say: long}
+  - in: {medicine: 2, letters: 4}
+    out: {letters_left: 5, say: s2}
+  - in: {medicine: 3, letters: 6}
+    out: {letters_left: 2, say: s3}
+  - in: {medicine: 4, letters: 8}
+    out: {letters_left: 3, say: s4}
+  - in: {medicine: 5, letters: 7}
+    out: {letters_left: 3, say: s5}
+  - in: {medicine: 6, letters: 6}
+    out: {letters_left: 5, say: s6}
+  - in: {medicine: 7, letters: 3}
+    out: {letters_left: 6, say: s7}
+  - in: {medicine: 8, letters: 5}
+    out: {letters_left: 3, say: s8}
+  - in: {medicine: 9, letters: 4}
+    out: {letters_left: 7, say: none}

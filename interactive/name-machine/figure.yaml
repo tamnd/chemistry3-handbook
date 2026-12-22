@@ -1,0 +1,67 @@
+# F4, chapter 8. A chain of seven carbons, an ethyl group and one or two methyl groups. The reader slides the groups along the
+# chain, counted from the left, and the figure builds the name. The still picture is figs/F4/f4-08-name-machine.py.
+inputs:
+  - key: e
+    label: {en: "Ethyl at carbon, from the left", vi: "Nhóm etyl ở carbon số, đếm từ trái"}
+    min: 3
+    max: 5
+    step: 1
+    start: 4
+  - key: m
+    label: {en: "Methyl at carbon, from the left", vi: "Nhóm metyl ở carbon số, đếm từ trái"}
+    min: 2
+    max: 6
+    step: 1
+    start: 3
+  - key: k
+    label: {en: "Second methyl at carbon (1 = none)", vi: "Nhóm metyl thứ hai ở carbon số (1 = không có)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: carbons
+    label: {en: "Carbons in the molecule", vi: "Số carbon trong phân tử"}
+    digits: 0
+  - key: ethyl
+    label: {en: "Number of the ethyl group in the name", vi: "Số chỉ của nhóm etyl trong tên"}
+    digits: 0
+  - key: low
+    label: {en: "Lower number of a methyl group in the name", vi: "Số chỉ nhỏ hơn của nhóm metyl trong tên"}
+    digits: 0
+  - key: high
+    label: {en: "Higher number of a methyl group in the name", vi: "Số chỉ lớn hơn của nhóm metyl trong tên"}
+    digits: 0
+say:
+  one:
+    en: "{ethyl}-Ethyl-{low}-methylheptane. Slide the methyl group to the mirror place, and see whether the name changes."
+    vi: "{ethyl}-Etyl-{low}-metylheptan. Hãy dời nhóm metyl tới chỗ đối xứng và xem tên có đổi không."
+  tie:
+    en: "{ethyl}-Ethyl-{low}-methylheptane. Both directions give the same set of numbers, so the ethyl group gets the lower one: e comes before m."
+    vi: "{ethyl}-Etyl-{low}-metylheptan. Hai chiều cho cùng một bộ số, nên nhóm etyl nhận số nhỏ hơn: e đứng trước m."
+  two:
+    en: "{ethyl}-Ethyl-{low},{high}-dimethylheptane. Two methyl groups need two numbers and the word di, and di does not change the order."
+    vi: "{ethyl}-Etyl-{low},{high}-đimetylheptan. Hai nhóm metyl cần hai số và từ đi, và từ đi không làm đổi thứ tự."
+  full:
+    en: "Three groups and two neighbours on one carbon make five bonds. Carbon has four. Move one of the groups."
+    vi: "Ba nhóm và hai carbon bên cạnh là năm liên kết trên một carbon. Carbon chỉ có bốn. Hãy dời một nhóm."
+# By hand. Ethyl 4, methyl 3: 3,4 from the left and 4,5 from the right, so 4-ethyl-3-methyl. Ethyl 3, methyl 5: 3,5 twice, ethyl 3.
+# Ethyl 5, methyl 3: 3,5 twice, and from the right ethyl is 3. Ethyl 4, methyl 5 and 6: from the right 2,3,4 against 4,5,6.
+# Ethyl 5, methyl 2 and 2: 2,2,5 against 3,6,6. Ethyl 4, methyl 2 and 6: 2,4,6 twice, ethyl 4 twice.
+checks:
+  - in: {e: 4, m: 3, k: 1}
+    out: {carbons: 10, ethyl: 4, low: 3, high: 3, say: one}
+  - in: {e: 4, m: 5, k: 1}
+    out: {carbons: 10, ethyl: 4, low: 3, high: 3, say: one}
+  - in: {e: 3, m: 5, k: 1}
+    out: {carbons: 10, ethyl: 3, low: 5, high: 5, say: tie}
+  - in: {e: 5, m: 3, k: 1}
+    out: {carbons: 10, ethyl: 3, low: 5, high: 5, say: tie}
+  - in: {e: 4, m: 5, k: 6}
+    out: {carbons: 11, ethyl: 4, low: 2, high: 3, say: two}
+  - in: {e: 5, m: 2, k: 2}
+    out: {carbons: 11, ethyl: 5, low: 2, high: 2, say: two}
+  - in: {e: 4, m: 6, k: 2}
+    out: {carbons: 11, ethyl: 4, low: 2, high: 6, say: two}
+  - in: {e: 4, m: 4, k: 4}
+    out: {carbons: 11, ethyl: 4, low: 4, high: 4, say: full}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.69pt" height="209.73pt" viewBox="0 0 373.69 209.73">
 <!-- figure f3-01-lab-rows from figs/F3/f3-01-lab-rows.py, function lab_rows; fig:val-lab-rows -->
-<metadata id="m3-figure">{"name": "f3-01-lab-rows", "source": "figs/F3/f3-01-lab-rows.py", "function": "lab_rows", "labels": ["fig:val-lab-rows"], "sha256": "0dd2cbddbb166e85686319cac8814b711db49d188d42e4b88ca4073a73235cbe", "kind": "graph", "alt": "A graph with one column of four dots for each of 24 students, sorted from the lowest mean, student D near 0.070 millimetres, to the highest, student P near 0.082. Short strokes mark the means. The columns are from 0.0013 to 0.0099 millimetres high. One open dot, at 0.0466, belongs to student U and lies far below all others."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-lab-rows", "source": "figs/F3/f3-01-lab-rows.py", "function": "lab_rows", "labels": ["fig:val-lab-rows"], "sha256": "7ee082ffd0aff31709e12f32a35d47de482e29bcfc5f12d2ace5640280e8c990", "kind": "graph", "alt": "A graph with one column of dots for each of 24 students, sorted from the lowest mean, student D near 0.070 millimetres, to the highest, student P near 0.082. Short strokes mark the means. The columns are from 0.0013 to 0.0099 millimetres high. One open dot, at 0.0466, belongs to student U and lies far below all others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

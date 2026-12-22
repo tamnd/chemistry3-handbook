@@ -1,2 +1,0 @@
-- Fixed: The moving figure of the iodide cycle writes the formula of water and of peroxide without a fault in the browser.
-- Changed: Three moving figures have clearer words: the formulas of the two nitrogen oxides have small numbers, and the energy of an ion in salt is counted in pairs.
