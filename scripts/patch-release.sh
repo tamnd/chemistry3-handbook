@@ -16,7 +16,7 @@ say() {
   if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then echo "$*" >>"$GITHUB_STEP_SUMMARY"; fi
 }
 
-# Start a workflow at a branch or a tag, and wait until its run ends. The exit code is the one of the run.
+# Start a workflow at a branch or a tag, and wait until its run ends. The exit code is the one of the run, and run_id is its number.
 run_and_wait() { # workflow, ref, commit
   local id=""
   gh workflow run "$1" --ref "$2"
@@ -29,6 +29,7 @@ run_and_wait() { # workflow, ref, commit
     say "No run of $1 started at $2."
     return 1
   fi
+  run_id="$id"
   gh run watch "$id" --exit-status --interval 15 >/dev/null
 }
 
@@ -62,6 +63,11 @@ for attempt in 1 2 3; do
     say "CI is red for v$version at $commit, so there is no release. Repair main, then run this workflow again."
     exit 1
   fi
+
+  # CI was green on this commit, or the script has stopped above. GitHub does not count a run that was started by hand for the check of a pull
+  # request, so the result of that run goes on the commit as a status with the same name and a link to the run.
+  gh api "repos/$GH_REPO/statuses/$commit" -f state=success -f context=check -f description="CI passed on this commit" \
+    -f target_url="https://github.com/$GH_REPO/actions/runs/$run_id" --silent
 
   # The commit goes to main through a pull request. The rules of main ask for a green check on the head of the branch, and it has one, so the
   # merge works also when other pull requests came to main during CI. The tag goes on the commit that main gets.

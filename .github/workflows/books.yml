@@ -111,7 +111,9 @@ jobs:
           A chapter in progress has only the sections that are written. For a version that does not change, take the [latest release](https://github.com/${GITHUB_REPOSITORY}/releases/latest).
           EOF
           if gh release view draft >/dev/null 2>&1; then
-            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/git/refs/tags/draft" -f sha="$GITHUB_SHA" -F force=true --silent
+            # GitHub refuses to move the tag when a workflow file on main changed after this commit. The books are still good: the notes name the commit.
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/git/refs/tags/draft" -f sha="$GITHUB_SHA" -F force=true --silent \
+              || echo "::warning::The tag draft stays at its old commit."
             gh release edit draft --notes-file /tmp/notes.md --prerelease
           else
             gh release create draft --target "$GITHUB_SHA" --title "Draft of the newest text" --notes-file /tmp/notes.md --prerelease
