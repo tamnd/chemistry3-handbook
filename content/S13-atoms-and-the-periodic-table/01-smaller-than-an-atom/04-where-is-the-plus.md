@@ -48,7 +48,7 @@ What should we send? It must be small, or it does not get in. It must be fast an
 One test and two forecasts. With guess A the push is weak everywhere, and all paths are almost straight. With guess B most paths are straight too, but a path that comes near the middle turns sharply. The paths are sketches.
 :::
 
-@fig:ray-decide has the two forecasts. They differ in one point. With guess A nothing can come back. With guess B a few out of many thousands must come back. So somebody had to look for the few. In 1909 two people in Manchester did this in a dark room [@geiger1909]. The next chapter tells what they saw.
+@fig:ray-decide has the two forecasts. They differ in one point. With guess A as good as nothing comes back. With guess B a few out of many thousands come back. In 1909 two people in Manchester sat in a dark room and counted such a few [@geiger1909]. Nobody knew yet what they would mean. The next chapter tells what they saw.
 
 ::: check chk:where-is-the-plus
 1. An atom has eight electrons and is neutral. What is the charge of the rest?

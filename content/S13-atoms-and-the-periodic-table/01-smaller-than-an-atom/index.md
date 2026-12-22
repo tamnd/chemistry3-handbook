@@ -10,7 +10,7 @@ An adult has blown up a balloon. A girl rubs it on her dry hair and holds it ove
 
 Before the rubbing the same balloon did nothing. So the hair gave it something. You see no dust on the balloon, and no scale in the house finds a change in its mass. What went over must be small. How small?
 
-The answer came in 1897 from another place, and @fig:ray-opening has it on the right. J. J. Thomson in Cambridge worked with a glass tube with almost no air in it. Something crossed the tube, and the glass at the far end glowed green. He pushed it from the side, and he measured how far it went out of its way. It turned out to be about a thousand times lighter than the lightest atom. And he found the same thing with each metal that he tried [@thomson1897].
+The answer came in 1897 from another place, and @fig:ray-opening has it on the right. J. J. Thomson in Cambridge worked with a glass tube with almost no air in it. Something crossed the tube, and the glass at the far end glowed green. He pushed it from the side, and he measured how far it went out of its way. For the same charge it had about a thousand times less mass than the lightest atom. A few years later it was clear that the thing itself is so light. And he found the same thing with each metal that he tried [@thomson1897].
 
 Many people thought that nothing is smaller than an atom. The word is Greek and means "that cannot be cut". An atom would then be a small solid ball, one kind of ball for each element. This chapter takes a piece out of that ball. The piece is the same for iron, for platinum and for the hair on your head.
 

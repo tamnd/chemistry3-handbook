@@ -70,7 +70,7 @@ $$ \qty{6.24e10}{} \times \const{m_e} = \qty{5.68e-20}{kg}. $$
 In grams this is 0.000 000 000 000 000 06, with sixteen zeros after the point. A kitchen scale shows one gram. This is why no scale finds the difference.
 :::
 
-This picture of rubbing is wrong about one thing. It looks as if the balloon were minus everywhere and the hair plus everywhere. In 2011 a group looked closely at surfaces that had touched and parted. Each surface had tiny places with plus and tiny places with minus, side by side. Only the sum has one sign [@baytekin2011].
+This picture of rubbing is wrong about one thing. It looks as if the balloon were minus everywhere and the hair plus everywhere. In 2011 a group looked closely at surfaces that had touched and parted. Each surface had tiny places with plus and tiny places with minus, side by side. Only the sum has one sign [@baytekin2011]. And it is not settled what carries the charge. It can be electrons, charged atoms, or tiny bits of the surface [@yan2026]. For the sum this makes no difference.
 
 ::: check chk:rub-and-pull
 1. @fig:ray-three-balls has three pairs of balls on threads. The sign of one ball in each pair is covered. Find it, or say why you cannot.

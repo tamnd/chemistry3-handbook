@@ -10,7 +10,7 @@ The parts of the tube. The ray itself cannot be seen, and it is drawn here as a 
 
 @fig:ray-tube-parts names the parts. The voltage between the plates is large. Thomson measured 1800 volts with aluminium and 2900 volts with iron [@thomson1897]. A battery for a torch has 1.5 volts. Such a voltage can kill, so this tube is a thing for a laboratory.
 
-Why does the pump matter? @fig:ray-less-air shows one tube with less and less air. With much air there is no light at all. With less air thin ribbons of light go from plate to plate. With less again the whole tube glows, and then it can show bright and dark stripes [@ucsbglow2026]. With almost no air the inside gets dark, and the glass at the end begins to glow green [@thomson1906]. Something now gets through from one end to the other, because hardly any air is in its way.
+Why does the pump matter? @fig:ray-less-air shows one tube with less and less air. With much air there is no light at this voltage. With less air thin ribbons of light go from plate to plate. With less again the whole tube glows, and then it can show bright and dark stripes [@ucsbglow2026]. With almost no air the inside gets dark, and the glass at the end begins to glow green [@thomson1906]. Something now gets through from one end to the other, because hardly any air is in its way.
 
 ::: figure fig:ray-less-air {fig=s13-01-less-air width=0.85}
 The same tube with less and less air, from the top down. The light in the air is a sketch: its colour and its stripes depend on the gas and on the tube.

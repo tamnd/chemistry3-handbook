@@ -4,12 +4,12 @@ from _s13_01 import ELECTRON, FULL, IRON, electron, figure, page, tint
 
 
 @figure("s13-01-same-from-any-metal", size=(FULL, 1.95), kind="drawing",
-        alt="At the left three blocks: aluminium, iron, platinum, with balls of three sizes for their atoms. From each block a small "
+        alt="At the left three blocks: aluminium, iron, platinum, with balls in three shades for their atoms. From each block a small "
             "blue ball with a minus flies to the right, and all three are equal. In the middle: air, hydrogen or carbon dioxide in the "
             "tube. At the right: the same mass for each unit of charge.")
 def anymetal(c):
     page(c, FULL, 1.95)
-    for k, (name, r, colour) in enumerate((("aluminium", 0.15, "#9CA3AF"), ("iron", 0.18, "#7C5A44"), ("platinum", 0.23, "#4B5563"))):
+    for k, (name, r, colour) in enumerate((("aluminium", 0.19, "#9CA3AF"), ("iron", 0.19, "#7C5A44"), ("platinum", 0.19, "#4B5563"))):
         y = 4.1 - 1.55 * k
         c.text((2.0, y), name, pos="left", gap=0)
         c.rounded_rect(2.2, y - 0.6, 4.0, y + 0.6, 0.06, color="ink", width=0.7, fill=tint(IRON, 0.9))

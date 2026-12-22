@@ -27,14 +27,14 @@ The tube of 1897, drawn after the sketch in the paper. The ray starts at the cat
 :::
 
 ::: experiment xp:ray-seven-values (Mass for each unit of charge, 1897)
-Thomson bent the ray with plates 5 cm long, and then with a magnet. He did this seven times: with air, hydrogen and carbon dioxide in the tube, and with a cathode of aluminium or of platinum. A second method used the heat that the ray gives to a small thermometer. It gave 26 more values, and there he also took iron [@thomson1897]. @fig:ray-seven has the first seven.
+Thomson bent the ray with plates 5 cm long, and then with a magnet. He did this seven times: with air, hydrogen and carbon dioxide in the tube, and with a cathode of aluminium or of platinum. A second method used the heat that the ray gives to a small thermometer. It gave 26 more values. With it he also tried plates of iron instead of aluminium, and the result was the same [@thomson1897]. @fig:ray-seven has the first seven.
 :::
 
 ::: figure fig:ray-seven {fig=s13-01-seven-measurements width=0.9}
 The seven values from the plates and the magnet, as the mass that carries one coulomb. One microgram, µg, is a millionth of a gram. The mark for hydrogen would be far outside the picture: it is about 800 times farther from zero.
 :::
 
-Look at @fig:ray-seven. The values go from 0.011 to 0.015 micrograms for one coulomb. They are not equal, because each measurement has an error. But there is no step between the gases, and none between the two metals.
+Look at @fig:ray-seven. The values go from 0.011 to 0.015 micrograms for one coulomb. They are not equal, because each measurement has an error. Between the two metals there is no step. The two values with other gases are a little higher than the five with air. But two values are few. In the 26 values of the second method the gases agree (@sec:ray-lab-compare).
 
 ## Lighter than the lightest {#sec:ray-lighter}
 
@@ -47,7 +47,7 @@ So the ray needs about 800 times less mass for the same charge.
 
 The value of today for the ray is $\qty{0.00569}{\micro g}$, and it gives
 $$ \frac{\qty{10.4}{\micro g}}{\qty{0.00569}{\micro g}} = \qty{1830}{}. $$
-With more digits it is 1836 [@codata2022]. The number for hydrogen was right in 1897. The number for the ray was 2.3 times too large. Thomson himself named one reason: the magnet also bent the ray outside the plates [@thomson1897]. His conclusion stands with both numbers.
+With more digits it is 1836 [@codata2022]. This is for a hydrogen atom that has lost one electron, and the whole atom is as heavy as 1837. The number for hydrogen was right in 1897. The number for the ray was 2.3 times too large. Thomson himself named one reason: the magnet also bent the ray outside the plates [@thomson1897]. His conclusion stands with both numbers.
 :::
 
 There are still two ways to read the 800. The thing in the ray can be much lighter than a hydrogen atom, or it can have a much larger charge. In 1897 Thomson thought that both could be true. In the years after it, he and others measured the charge itself with small drops of water in a cloud. It was the same as that of a hydrogen atom in water [@thomson1906]. So only one way is left. The thing is light. @fig:ray-lighter puts it on a balance.
@@ -74,7 +74,7 @@ Now follow the argument step by step. It is the most important one of this chapt
 After 1897 the same thing was found in other places. It comes out of metals that are red hot, and out of metals in the light of a lamp. The element radium sends it out with no help at all [@thomson1906]. The name is now electron.
 
 ::: definition def:ray-electron (Electron) {lean="none: a name for a particle that experiments find"}
-An **electron** is a particle with the charge −1. It is the same in all atoms. Its mass is $\const{m_e}$, and 1836 of them are as heavy as the core of one hydrogen atom.
+An **electron** is a particle with the charge −1. It is the same in all atoms. Its mass is $\const{m_e}$, and about 1840 of them are as heavy as one atom of hydrogen.
 :::
 
 Three metals are not all metals, and no metal is a gas. So the step to "all atoms" was a bold one in 1897. It has been tested ever since, and nobody has found a neutral atom that has no electron.
