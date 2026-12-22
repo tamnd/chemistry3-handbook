@@ -14,7 +14,7 @@ This is a book for a pencil. Most of its labs need nothing but paper. The home l
 | 4 | @lab:slo-tablet | three fizzy vitamin C tablets, a light plastic cup, a plate, water, ice, a pocket scale with steps of 0.01 g, a thermometer, a phone, safety glasses for each person | 1 hour | with an adult at the table |
 | 7 | @lab:req-slips | one sheet of paper, a pen, a closed box | 45 min | no child under six in the room |
 | 8 | @lab:vec-cube | thin cardboard of 24 cm by 24 cm, two soft strings of 35 cm, two sheets of paper, scissors, a ruler, tape | 30 min | not for children under six |
-| 9 | @lab:eig-pendulums | two chairs with straight backs, four heavy books, 3.5 m of soft string, 20 coins of one kind, two small paper bags, scissors, tape, a ruler, a phone | 1 hour | no child under six and no pet in the room |
+| 9 | @lab:eig-pendulums | two chairs with straight backs, four heavy books, 3.5 m of soft string, 20 coins of one kind, two small paper bags, a bright cloth, scissors, tape, a ruler, a phone | 1 hour | no child under six and no pet in the room |
 | 11 | @lab:cha-coins | 20 coins of one kind, a plastic cup, a towel, squared paper | 45 min | no child under six in the room |
 | 13 | @lab:num-lemon | two or three lemons (250 g), 10 g of baking soda, a coffee filter, 20 strips of pH paper, three plastic syringes with no needle, six tall clear glasses, a cup, a jar, a spoon, a kitchen scale, safety glasses for each person | 1 hour | with an adult at the table, who also cuts the lemons; no small child at the table |
 
