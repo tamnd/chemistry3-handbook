@@ -1,0 +1,41 @@
+# F2, chapter 5. The neck of a volumetric flask with drops of 0.05 mL that fall into it. The necks are 7, 12 and 20 mm wide
+# inside, as in the still picture figs/F2/f2-05-fill-to-the-ring.py. The reader starts ten drops below the ring.
+inputs:
+  - key: size
+    label: {en: "Flask: 1 is 10 mL, 2 is 100 mL, 3 is 1000 mL", vi: "Bình: 1 là 10 mL, 2 là 100 mL, 3 là 1000 mL"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: drops
+    label: {en: "Drops", vi: "Số giọt"}
+    min: 0
+    max: 20
+    step: 1
+    start: 6
+readout:
+  - key: over
+    label: {en: "Level above the ring (minus: below it)", vi: "Mực nước so với vạch (dấu trừ: thấp hơn vạch)"}
+    unit: "mm"
+    digits: 1
+  - key: wrong
+    label: {en: "The concentration is wrong by", vi: "Nồng độ sai lệch"}
+    unit: "%"
+    digits: 3
+say:
+  low:
+    en: "The water is below the ring. Go on, drop by drop. A solution with this level would be too strong."
+    vi: "Nước còn dưới vạch. Hãy nhỏ tiếp từng giọt. Dung dịch ở mực này sẽ đặc quá."
+  ring:
+    en: "The lowest point of the water stands at the ring. Stop."
+    vi: "Điểm thấp nhất của mặt nước nằm đúng vạch. Dừng lại."
+  high:
+    en: "Too far. The solution is too weak, and nothing that you take out makes it right again."
+    vi: "Quá vạch rồi. Dung dịch loãng quá, và có hút bớt ra cũng không cứu được."
+checks:
+  - in: {size: 2, drops: 6}
+    out: {over: -1.7683882565766147, wrong: 0.20040080160320661, say: low}
+  - in: {size: 2, drops: 10}
+    out: {over: 0, wrong: 0, say: ring}
+  - in: {size: 1, drops: 14}
+    out: {over: 5.196896100959848, wrong: -1.9607843137254832, say: high}

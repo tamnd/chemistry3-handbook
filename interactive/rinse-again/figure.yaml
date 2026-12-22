@@ -1,0 +1,56 @@
+# F2, chapter 5. The salt that stays in a beaker after each rinse, for a film of a chosen size. law:mak-rinse: each rinse
+# leaves r/(r + v) of what was there. The first pour leaves r of 50 mL. The still picture is figs/F2/f2-05-rinse-again.py.
+inputs:
+  - key: r
+    label: {en: "What stays on the wall (mL)", vi: "Lượng dính lại trên thành cốc (mL)"}
+    min: 0.1
+    max: 2
+    step: 0.1
+    start: 0.5
+  - key: v
+    label: {en: "Water for one rinse (mL)", vi: "Nước cho một lần tráng (mL)"}
+    min: 2
+    max: 30
+    step: 1
+    start: 10
+  - key: k
+    label: {en: "Number of rinses", vi: "Số lần tráng"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: left
+    label: {en: "Salt still in the beaker", vi: "Muối còn lại trong cốc"}
+    unit: "% of all"
+    digits: 5
+  - key: factor
+    label: {en: "One rinse makes it smaller by a factor of", vi: "Mỗi lần tráng làm lượng đó giảm đi (lần)"}
+    unit: ""
+    digits: 0
+  - key: water
+    label: {en: "Water used for the rinses", vi: "Tổng lượng nước tráng"}
+    unit: "mL"
+    digits: 0
+say:
+  none:
+    en: "Nothing has been rinsed. All the salt in the film is lost."
+    vi: "Chưa tráng lần nào. Toàn bộ muối trong lớp nước dính bị mất."
+  more:
+    en: "This is still more than the 0.08 percent that a good flask may be wrong. Rinse again."
+    vi: "Lượng này vẫn lớn hơn sai số cho phép 0,08 phần trăm của một bình tốt. Hãy tráng thêm."
+  fine:
+    en: "This is less than the 0.08 percent that a good flask may be wrong. The flask is now the larger doubt."
+    vi: "Lượng này nhỏ hơn sai số cho phép 0,08 phần trăm của một bình tốt. Giờ sai số của bình mới là phần lớn hơn."
+  full:
+    en: "The rinses together need more than 50 mL. With the first 50 mL they do not fit into a flask of 100 mL."
+    vi: "Tổng nước tráng đã quá 50 mL. Cộng với 50 mL ban đầu thì bình 100 mL không chứa hết."
+checks:
+  - in: {r: 0.5, v: 10, k: 2}
+    out: {left: 0.0022675736961451248, factor: 21, water: 20, say: fine}
+  - in: {r: 0.5, v: 10, k: 0}
+    out: {left: 1, factor: 21, water: 0, say: none}
+  - in: {r: 2, v: 10, k: 1}
+    out: {left: 0.6666666666666666, factor: 6, water: 10, say: more}
+  - in: {r: 0.5, v: 20, k: 3}
+    out: {factor: 41, water: 60, say: full}

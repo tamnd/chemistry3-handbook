@@ -1,0 +1,14 @@
+key: rogers1982
+type: article
+title: Volumetric Properties of Aqueous Sodium Chloride Solutions
+authors: [P. S. Z. Rogers, Kenneth S. Pitzer]
+journal: Journal of Physical and Chemical Reference Data
+volume: 11
+issue: 1
+pages: 15-81
+year: 1982
+doi: 10.1063/1.555660
+url: https://srd.nist.gov/jpcrdreprint/1.555660.pdf
+accessed: 2026-12-23
+open: true
+note: Table A-4 has the volume of one gram of solution from 0 to 300 °C. At 20 °C and 1 bar it is 0.997620 mL/g for 0.1 mol of salt in 1 kg of water and 0.991564 mL/g for 0.25 mol.
