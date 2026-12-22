@@ -258,6 +258,11 @@
   unit: m
   home: F1/08-vectors
 - symbol: \alpha
+  name: angle through which a solution turns polarized light
+  dim: 1
+  unit: rad
+  home: F1/04-slopes
+- symbol: \alpha
   name: angle of a cell
   dim: 1
   unit: rad
