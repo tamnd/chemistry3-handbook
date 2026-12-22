@@ -73,7 +73,7 @@ $$ \beta = -\frac{K_\mathrm{a}s}{h^2}\times(-h\ln 10) = \ln 10\,\frac{K_\mathrm{
 
 With our numbers the open buffer has $\beta = 2.303 \times 24 = \qty{55}{mmol/L}$, and the closed one has \qty{2.7}{mmol/L}. The factor is $25.23/1.23 = 20.5$. There is no hill any more. The weak side of the closed buffer was the scarce acid partner, which grew by a large factor with each small portion of acid. The open door takes that weakness away, and what counts is the store of base.
 
-Test it with the figure. Ten millimoles of acid should lower the pH by about $10/55 = 0.18$. The curve falls by 0.24, a little more, because the store gets smaller on the way.
+Test it with the figure. Ten millimoles of acid should lower the pH by about $10/55 = 0.18$. The curve falls by 0.23, a little more, because the store gets smaller on the way.
 
 ::: check chk:blood
 1. The $\ce{CO2}$ pressure in somebody's blood doubles, and the hydrogencarbonate stays the same. By how much does the pH fall? You need no constant.

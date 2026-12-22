@@ -101,7 +101,7 @@ If the two gases were kept in separate boxes, each at 1 bar, $G$ would follow th
 How near is the bottom to an edge? In @fig:far-valley-three-reactions it lies near the left, in the middle, and so close to the right edge that no drawing can show the gap.
 
 ::: figure fig:far-valley-three-reactions {fig=p2-05-valley-three-reactions width=1}
-Three valleys at 25 °C. The gases are at 1 bar. The third reaction leaves about one $\ce{NO}$ in ten thousand, so its lowest point seems to lie on the edge.
+Three valleys at 25 °C. The gases are at 1 bar. Zero is the start before the substances are mixed, so the second and the third curve begin below it. The third reaction leaves about one $\ce{NO}$ in ten thousand, so its lowest point seems to lie on the edge.
 :::
 
 Limestone in a kiln is different, and now you can say why. Calcium carbonate and lime are two solids. They do not mix, so they gain no room from each other. The one gas has a fixed $K = p(\ce{CO2})$. If the pressure is held below $K$, the stone falls apart to the last crumb. If it is held above, none of it does.
