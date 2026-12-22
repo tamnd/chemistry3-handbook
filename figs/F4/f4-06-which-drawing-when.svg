@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure f4-06-which-drawing-when from figs/F4/f4-06-which-drawing-when.py, function which_drawing_when; fig:dep-which -->
-<metadata id="m3-figure">{"name": "f4-06-which-drawing-when", "source": "figs/F4/f4-06-which-drawing-when.py", "function": "which_drawing_when", "labels": ["fig:dep-which"], "sha256": "37898abcdf463b0c4c83c4160163dab5ec4fd06d97666ffde0584ee969446dc7", "kind": "drawing", "alt": "A table with five rows, each with a small drawing. Wedges show the hand of one centre and hide the turn of a bond. Newman shows the turn of one bond and hides the other bonds. The chair shows the shape of a ring and hides that the ring can flip. Fischer shows the hands of a long chain and hides its shape. Haworth shows up and down round a ring and hides its bend."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-which-drawing-when", "source": "figs/F4/f4-06-which-drawing-when.py", "function": "which_drawing_when", "labels": ["fig:dep-which"], "sha256": "5c5540db8eb6ca5b5ef7b27115f7706de24a373f8d562f8412944fc78fb1a860", "kind": "drawing", "alt": "A table with five rows, each with a small drawing. Wedges show the hand of one centre and hide the turn of a bond. Newman shows the turn of one bond and hides the other bonds. The chair shows the shape of a ring and hides that the ring can flip. Fischer shows the hands of a long chain and hides its shape. Haworth shows up and down round a ring and hides its bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

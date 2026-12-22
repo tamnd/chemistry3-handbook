@@ -1,0 +1,38 @@
+# F2, chapter 4. One amount of water in cylinders of different sizes: the allowed error of each, as a share of the
+# amount. The limits "to contain" are those of NBS Circular 602, Table 12 (data/F2/flask-tolerances). The still picture
+# is figs/F2/f2-04-tool-and-share.py.
+inputs:
+  - key: want
+    label: {en: "Water that you want, in mL", vi: "Lượng nước cần lấy, theo mL"}
+    min: 5
+    max: 100
+    step: 5
+    start: 20
+readout:
+  - key: best
+    label: {en: "Smallest cylinder that holds it", vi: "Ống đong nhỏ nhất chứa đủ"}
+    unit: "mL"
+    digits: 0
+  - key: small
+    label: {en: "Its allowed error", vi: "Sai số cho phép của nó"}
+    unit: "%"
+    digits: 1
+  - key: large
+    label: {en: "In a cylinder of 1000 mL", vi: "Trong ống đong 1000 mL"}
+    unit: "%"
+    digits: 1
+say:
+  full:
+    en: "This amount fills its cylinder to the top line. A cylinder is at its best when it is full."
+    vi: "Lượng này đầy đến vạch trên cùng của ống. Ống đong tốt nhất khi được dùng đầy."
+  part:
+    en: "The cylinder is only partly full, but a larger one is worse. Its allowed error in mL is larger, for the same water."
+    vi: "Ống chỉ đầy một phần, nhưng ống lớn hơn còn kém hơn. Với cùng lượng nước, sai số cho phép theo mL của nó lớn hơn."
+checks:
+  - in: {want: 20}
+    out: {best: 25, small: 0.7, large: 10, say: part}
+  - in: {want: 25}
+    out: {best: 25, small: 0.56, large: 8, say: full}
+  - in: {want: 100}
+    out: {best: 100, small: 0.35, large: 2, say: full}
+# By hand for 20 mL: 0.14/20 = 0.7 percent, and 2.0/20 = 10 percent.

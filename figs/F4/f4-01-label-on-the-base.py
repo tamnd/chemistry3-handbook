@@ -2,7 +2,6 @@
 the base of one of them, where nobody looks."""
 
 from _f4_names import COUNT, MARK, MINUS, STRUT, page, tint
-
 from chb.figlib import FULL, figure
 
 WOOD = "#C9A36B"

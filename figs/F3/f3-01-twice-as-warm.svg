@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.46pt" height="92.15pt" viewBox="0 0 299.46 92.15">
 <!-- figure f3-01-twice-as-warm from figs/F3/f3-01-twice-as-warm.py, function twice_as_warm; fig:val-twice-as-warm -->
-<metadata id="m3-figure">{"name": "f3-01-twice-as-warm", "source": "figs/F3/f3-01-twice-as-warm.py", "function": "twice_as_warm", "labels": ["fig:val-twice-as-warm"], "sha256": "4cee46393db788f17fb052bee62532d53c407a028256d10b097e558fbef88094", "kind": "drawing", "alt": "Two long bars that start at zero kelvin. The one for 10 degrees Celsius ends at 283 kelvin and the one for 20 degrees at 293 kelvin, so they are nearly equal. A dashed line at 273 kelvin marks the zero of the Celsius scale, and the two small ends to its right have lengths of 10 and 20."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-twice-as-warm", "source": "figs/F3/f3-01-twice-as-warm.py", "function": "twice_as_warm", "labels": ["fig:val-twice-as-warm"], "sha256": "c0c9f0de969769b1725bfa077abdc8d8837af795cf936f3a369390d7d51b25e1", "kind": "drawing", "alt": "Two long bars that start at zero kelvin. The one for 10 degrees Celsius ends at 283 kelvin and the one for 20 degrees at 293 kelvin, so they are nearly equal. A dashed line at 273 kelvin marks the zero of the Celsius scale, and the two small ends to its right have lengths of 10 and 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

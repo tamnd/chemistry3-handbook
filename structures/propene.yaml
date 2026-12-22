@@ -1,0 +1,23 @@
+id: propene
+name: propene
+formula: C3H6
+charge: 0
+smiles: "CC=C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.167]
+    - [0, 0.333]
+    - [0.866, -0.167]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [1.284, -0.203, 0]
+    - [-0.064, 0.44, 0]
+    - [-1.219, -0.237, 0]
+    - [1.844, 0.107, 0.887]
+    - [1.844, 0.107, -0.887]
+    - [1.221, -1.296, 0]
+    - [-0.087, 1.527, 0]
+    - [-1.246, -1.322, 0]
+    - [-2.17, 0.288, 0]

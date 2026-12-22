@@ -1,0 +1,42 @@
+# F2, chapter 1. A grid of five marks for how bad and five for how likely. The reader puts one thing on it and gets the product, the other
+# fields with the same product, and what this book would do. The still picture is figs/F2/f2-01-risk-grid.py.
+inputs:
+  - key: bad
+    label: {en: "How bad: 1 a plaster, 2 a doctor, 3 hospital, 4 harm for life, 5 death", vi: "Nặng đến đâu: 1 miếng băng, 2 bác sĩ, 3 bệnh viện, 4 tổn hại suốt đời, 5 tử vong"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: often
+    label: {en: "How often: 1 once in 1000 years, 2 in 100, 3 in ten, 4 in one, 5 in a week", vi: "Thường đến đâu: 1 lần trong 1000 năm, 2: 100 năm, 3: mười năm, 4: một năm, 5: một tuần"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: product
+    label: {en: "Product of the two marks", vi: "Tích của hai điểm"}
+    digits: 0
+say:
+  stop:
+    en: "Rare or not, this can take a life or change it. Do not start before the task is changed."
+    vi: "Dù hiếm hay không, việc này có thể cướp đi hoặc thay đổi cả một đời người. Đừng bắt đầu khi chưa đổi cách làm."
+  habit:
+    en: "Small harm, again and again. Change the habit, and keep the plasters near."
+    vi: "Tổn hại nhỏ nhưng lặp đi lặp lại. Hãy đổi thói quen, và để băng dán ở gần."
+  change:
+    en: "Look for one change before you start."
+    vi: "Hãy tìm một thay đổi trước khi bắt đầu."
+  go:
+    en: "Go on, and keep your eyes open."
+    vi: "Cứ làm tiếp, và vẫn để ý quan sát."
+# By hand: 5 x 1 and 1 x 5 are both 5, and the two ask for different things.
+checks:
+  - in: {bad: 5, often: 1}
+    out: {product: 5, say: stop}
+  - in: {bad: 1, often: 5}
+    out: {product: 5, say: habit}
+  - in: {bad: 3, often: 3}
+    out: {product: 9, say: change}
+  - in: {bad: 2, often: 2}
+    out: {product: 4, say: go}

@@ -34,3 +34,11 @@ title: Solutions
 4. Yes. The arrow $\Rightarrow$ reads "can be made from", and that is what the writer means. The reaction runs from ethanol to ethene, and water leaves.
 5. It means "therefore". There is an equation on each side and no formula of a substance.
 :::
+
+::: answer chk:arrows-of-charge
+1. To hydrogen, the positive end. The arrow with a cross points to fluorine, the negative end.
+2. The tip at hydrogen is a positive end, so all tips of this table are positive ends. Y is positive and X is negative.
+3. Zero in both. The two arrows cancel, and they still cancel when both are turned round.
+4. It starts at nitrogen, which gave the pair, and ends at boron.
+5. No. The line measures the gap between the two levels.
+:::

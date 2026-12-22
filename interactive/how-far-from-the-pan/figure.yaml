@@ -1,0 +1,51 @@
+# F2, chapter 1. Three changes at a cooker with a pan of hot oil, in any order, and what can still happen after them.
+# The still picture is figs/F2/f2-01-how-far-from-the-pan.py. The list is a list of this book and not a measurement.
+inputs:
+  - key: handle
+    label: {en: "Handle: 0 sticks out, 1 turned in", vi: "Cán chảo: 0 chìa ra, 1 quay vào trong"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: child
+    label: {en: "Child: 0 at the cooker, 1 led away", vi: "Em bé: 0 đứng bên bếp, 1 được dẫn ra xa"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: heat
+    label: {en: "Heat: 0 on, 1 off", vi: "Lửa: 0 bật, 1 tắt"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Things that can still happen", vi: "Số việc còn có thể xảy ra"}
+    digits: 0
+say:
+  all:
+    en: "Nothing has happened yet, and five things can."
+    vi: "Chưa có gì xảy ra, nhưng năm việc có thể xảy ra."
+  some:
+    en: "The list is shorter. What does the next change take away?"
+    vi: "Danh sách đã ngắn hơn. Thay đổi tiếp theo sẽ bỏ được việc nào?"
+  heat:
+    en: "One change took three things away. The oil is still very hot: keep water away from it. And the child can still reach the handle."
+    vi: "Một thay đổi đã bỏ được ba việc. Dầu vẫn còn rất nóng: đừng để nước đến gần. Và em bé vẫn với tới cán chảo."
+  one:
+    en: "One thing is left. The pan stays hot for a long time after the flame has gone."
+    vi: "Còn lại một việc. Chảo vẫn nóng rất lâu sau khi tắt lửa."
+# By hand: the pan can be pulled down when the handle is out and the child is there. Oil that fries spits at the child when the child is there and the heat is on; water still has to stay away from oil that is hot.
+# Oil and towel can burn while the heat is on. A hot pan can always be touched.
+checks:
+  - in: {handle: 0, child: 0, heat: 0}
+    out: {left: 5, say: all}
+  - in: {handle: 1, child: 0, heat: 0}
+    out: {left: 4, say: some}
+  - in: {handle: 0, child: 1, heat: 0}
+    out: {left: 3, say: some}
+  - in: {handle: 0, child: 0, heat: 1}
+    out: {left: 2, say: heat}
+  - in: {handle: 1, child: 1, heat: 1}
+    out: {left: 1, say: one}

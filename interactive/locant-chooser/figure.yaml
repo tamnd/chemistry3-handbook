@@ -1,0 +1,45 @@
+# F4, chapter 8. The reader puts the number 1 on the left or on the right end of a chain, and the numbers of the three branches
+# change. The still picture is figs/F4/f4-08-number-both-ways.py.
+inputs:
+  - key: mol
+    label: {en: "Molecule", vi: "Phân tử"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: end
+    label: {en: "Number 1 at the left (1) or at the right (2)", vi: "Số 1 ở bên trái (1) hay bên phải (2)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: first
+    label: {en: "First number of the set", vi: "Số thứ nhất của bộ"}
+    digits: 0
+  - key: second
+    label: {en: "Second number", vi: "Số thứ hai"}
+    digits: 0
+  - key: third
+    label: {en: "Third number", vi: "Số thứ ba"}
+    digits: 0
+say:
+  lower:
+    en: "This set is {first}, {second}, {third}. From the other end it is {of}, {os}, {ot}. The first pair that differs says: this direction is right."
+    vi: "Bộ này là {first}, {second}, {third}. Từ đầu kia là {of}, {os}, {ot}. Cặp khác nhau đầu tiên cho biết hướng này đúng."
+  higher:
+    en: "This set is {first}, {second}, {third}. From the other end it is {of}, {os}, {ot}, and that set is lower at the first difference. Turn round."
+    vi: "Bộ này là {first}, {second}, {third}. Từ đầu kia là {of}, {os}, {ot}, thấp hơn ở chỗ khác nhau đầu tiên. Hãy đổi hướng."
+# By hand: a number k from the left is n + 1 - k from the right. 2,2,4 of 5 gives 4,4,2; 3,5,5 of 7 gives 5,3,3; 2,7,8 of 10
+# gives 9,4,3.
+checks:
+  - in: {mol: 1, end: 1}
+    out: {first: 2, second: 2, third: 4, of: 2, os: 4, ot: 4, say: lower}
+  - in: {mol: 1, end: 2}
+    out: {first: 2, second: 4, third: 4, of: 2, os: 2, ot: 4, say: higher}
+  - in: {mol: 2, end: 1}
+    out: {first: 3, second: 5, third: 5, of: 3, os: 3, ot: 5, say: higher}
+  - in: {mol: 2, end: 2}
+    out: {first: 3, second: 3, third: 5, of: 3, os: 5, ot: 5, say: lower}
+  - in: {mol: 3, end: 1}
+    out: {first: 2, second: 7, third: 8, of: 3, os: 4, ot: 9, say: lower}

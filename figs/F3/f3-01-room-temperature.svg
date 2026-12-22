@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.81pt" height="174.38pt" viewBox="0 0 299.81 174.38">
 <!-- figure f3-01-room-temperature from figs/F3/f3-01-room-temperature.py, function room_temperature; fig:val-room-temperature -->
-<metadata id="m3-figure">{"name": "f3-01-room-temperature", "source": "figs/F3/f3-01-room-temperature.py", "function": "room_temperature", "labels": ["fig:val-room-temperature"], "sha256": "ace4625e95c110436e3e2353bb2f5a6f15e8f8a5d8fb7c169ade07427400888e", "kind": "graph", "alt": "The density of water from 14 to 30 degrees Celsius. The part of the curve from 18 to 25 degrees is thick, and a band leads from it to the axis of the density, from 997.05 to 998.60 kilograms per cubic metre."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-room-temperature", "source": "figs/F3/f3-01-room-temperature.py", "function": "room_temperature", "labels": ["fig:val-room-temperature"], "sha256": "9b18c1781ef7705c545de8d62d44104bc84a47cbd641b32a4443359060c4a679", "kind": "graph", "alt": "The density of water from 14 to 30 degrees Celsius. The part of the curve from 18 to 25 degrees is thick, and a band leads from it to the axis of the density, from 997.05 to 998.60 kilograms per cubic metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

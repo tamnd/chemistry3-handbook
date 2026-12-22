@@ -240,8 +240,22 @@
     vi: mối nguy hiểm
   forms:
     en: [hazards]
-  home: F2/01-what-could-go-wrong
+  home: F2/01-what-could-go-wrong/02-hazard-and-risk
   prerequisites: []
+- id: exposure
+  term:
+    en: exposure
+    vi: sự phơi nhiễm
+  home: F2/01-what-could-go-wrong/02-hazard-and-risk
+  prerequisites: [hazard]
+- id: risk-assessment
+  term:
+    en: risk assessment
+    vi: đánh giá rủi ro
+  forms:
+    en: [risk assessments]
+  home: F2/01-what-could-go-wrong/02-hazard-and-risk
+  prerequisites: [hazard, exposure]
 - id: ghs-pictogram
   term:
     en: GHS pictogram
@@ -285,6 +299,20 @@
     en: [flash points]
   home: F2/02-reading-the-label/04-when-a-vapour-burns
   prerequisites: [flammable-range]
+- id: personal-protective-equipment
+  term:
+    en: personal protective equipment
+  forms:
+    en: [PPE]
+  home: F2/03-eyes-hands-and-air/01-two-eyes
+  prerequisites: [hazard]
+- id: breakthrough-time
+  term:
+    en: breakthrough time
+  forms:
+    en: [breakthrough times]
+  home: F2/03-eyes-hands-and-air/02-what-a-glove-knows
+  prerequisites: [diffusion]
 - id: tare
   term:
     en: tare
@@ -683,14 +711,14 @@
     vi: công thức phân tử
   forms:
     en: [molecular formulas]
-  home: F4/02-symbols-and-formulas
+  home: F4/02-symbols-and-formulas/03-what-a-formula-counts
   prerequisites: [chemical-formula, molecule]
 - id: formula-unit
   term:
     en: formula unit
   forms:
     en: [formula units]
-  home: F4/02-symbols-and-formulas
+  home: F4/02-symbols-and-formulas/03-what-a-formula-counts
   prerequisites: [chemical-formula, salt]
 - id: condensed-formula
   term:
@@ -698,7 +726,7 @@
     vi: công thức cấu tạo thu gọn
   forms:
     en: [condensed formulas]
-  home: F4/02-symbols-and-formulas
+  home: F4/02-symbols-and-formulas/04-groups-and-order
   prerequisites: [molecular-formula]
 - id: hydrate
   term:
@@ -783,26 +811,26 @@
     vi: tên hệ thống
   forms:
     en: [systematic names]
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [chemical-formula]
 - id: parent-chain
   term:
     en: parent chain
   forms:
     en: [parent chains]
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [systematic-name]
 - id: locant
   term:
     en: locant
   forms:
     en: [locants]
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/03-count-from-the-right-end
   prerequisites: [parent-chain]
 - id: constitutional-isomers
   term:
     en: constitutional isomers
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [molecular-formula]
 - id: suffix-of-a-name
   term:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-06-look-along from figs/F4/f4-06-look-along.py, function look_along; fig:dep-look-along -->
-<metadata id="m3-figure">{"name": "f4-06-look-along", "source": "figs/F4/f4-06-look-along.py", "function": "look_along", "labels": ["fig:dep-look-along"], "sha256": "d72040c4d699a48a43a2f52f7f3ba61cc81da694dff1c97f868e693f5b3a4b62", "kind": "molecule-3d", "alt": "At the left a model of butane from the side. The bond in the middle is level, and an eye looks along it from the left. At the right the same model as the eye sees it: the second carbon hides the third one, one end is above, and the other end is to the right of it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-look-along", "source": "figs/F4/f4-06-look-along.py", "function": "look_along", "labels": ["fig:dep-look-along"], "sha256": "a647fb130f748d67f74ab569bac9104cd47e4210304d31abf8c8230338366bdf", "kind": "molecule-3d", "alt": "At the left a model of butane from the side. The bond in the middle is level, and an eye looks along it from the left. At the right the same model as the eye sees it: the second carbon hides the third one, one end is above, and the other end is to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

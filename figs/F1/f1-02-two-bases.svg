@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.09pt" height="100.73pt" viewBox="0 0 382.09 100.73">
 <!-- figure f1-02-two-bases from figs/F1/f1-02-two-bases.py, function two_bases; fig:lgs-two-bases -->
-<metadata id="m3-figure">{"name": "f1-02-two-bases", "source": "figs/F1/f1-02-two-bases.py", "function": "two_bases", "labels": ["fig:lgs-two-bases"], "sha256": "e6d227dbb56cc9cd95a4121f4d5547bd4973e6e4febeb278f3bffd73299c56bb", "kind": "graph", "alt": "A ruler. The numbers 1, 10, 100 and 1,000 stand above it. Its upper edge has the decimal logarithm, 0 to 3, and its lower edge has the natural logarithm, 0 to 6, with marks that are 2.303 times as close. The 1 above stands over 2.303 below."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-two-bases", "source": "figs/F1/f1-02-two-bases.py", "function": "two_bases", "labels": ["fig:lgs-two-bases"], "sha256": "1b2d32460018ae2b0c528f9535cc665ff900ba0260e43ba38a95fa1856002295", "kind": "graph", "alt": "A ruler. The numbers 1, 10, 100 and 1,000 stand above it. Its upper edge has the decimal logarithm, 0 to 3, and its lower edge has the natural logarithm, 0 to 6, with marks that are 2.303 times as close. The 1 above stands over 2.303 below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

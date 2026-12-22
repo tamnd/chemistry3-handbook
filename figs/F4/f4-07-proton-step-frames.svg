@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure f4-07-proton-step-frames from figs/F4/f4-07-proton-step-frames.py, function proton_step_frames; fig:arr-frames -->
-<metadata id="m3-figure">{"name": "f4-07-proton-step-frames", "source": "figs/F4/f4-07-proton-step-frames.py", "function": "proton_step_frames", "labels": ["fig:arr-frames"], "sha256": "6307eea4ffd2b9e591e0da27a4e96f9cf6f60714a2f5d0f63ec668d7dcd8ebe7", "kind": "mechanism", "alt": "Four frames of the hydroxide ion and the acid group, with the two pairs that change their place as colored dots. The proton starts at the oxygen atom of the acid, stands between the two oxygen atoms and ends at the oxygen atom of the hydroxide ion. One pair is a lone pair at first and then the new bond; the other one is the old bond and then a lone pair."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-proton-step-frames", "source": "figs/F4/f4-07-proton-step-frames.py", "function": "proton_step_frames", "labels": ["fig:arr-frames"], "sha256": "295ccefc00ad9e3a6d0a9844e75b07b247012ab5a44a31be7235a707bb4036d1", "kind": "mechanism", "alt": "Four frames of the hydroxide ion and the acid group, with the two pairs that change their place as coloured dots. The proton starts at the oxygen atom of the acid, stands between the two oxygen atoms and ends at the oxygen atom of the hydroxide ion. One pair is a lone pair at first and then the new bond; the other one is the old bond and then a lone pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

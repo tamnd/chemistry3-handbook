@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="134.72pt" viewBox="0 0 386.72 134.72">
 <!-- figure f4-06-flat-to-chair from figs/F4/f4-06-flat-to-chair.py, function flat_to_chair; fig:dep-flat-to-chair -->
-<metadata id="m3-figure">{"name": "f4-06-flat-to-chair", "source": "figs/F4/f4-06-flat-to-chair.py", "function": "flat_to_chair", "labels": ["fig:dep-flat-to-chair"], "sha256": "6f434f5b3c94e12bc4fc83290957b28f2164693cdfb5cf06ac58d569816f6071", "kind": "drawing", "alt": "Menthol in three steps. A hexagon with wedges and the corners numbered 1 to 6 with the clock: OH, propan-2-yl and methyl at corners 1, 2 and 5. A list that says up or down for each. A chair with the same numbers and the three groups, all of them outward."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-flat-to-chair", "source": "figs/F4/f4-06-flat-to-chair.py", "function": "flat_to_chair", "labels": ["fig:dep-flat-to-chair"], "sha256": "aee8f6cefc718dc87a79091776363e2827e03acf9ceed0739c22a1f69d8c22ed", "kind": "drawing", "alt": "Menthol in three steps. A hexagon with wedges and the corners numbered 1 to 6 with the clock: OH, propan-2-yl and methyl at corners 1, 2 and 5. A list that says up or down for each. A chair with the same numbers and the three groups, all of them outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
