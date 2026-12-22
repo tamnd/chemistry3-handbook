@@ -13,7 +13,7 @@ This is right for a product, nearly. In a difference the grams stay and the perc
 ::: misconception mis:prp-division-cancels (In a division the errors cancel)
 *"In a ratio the errors go out, because we divide."*
 
-They go out if both numbers share the error. The mark of one jug goes out of the ratio of two fillings. But if you take a different jug for the second liquid, its mark is a new doubt, and the squares add in a quotient exactly as in a product (@eq:prp-relative). The line between the numbers does nothing. The common cause does it all (@fig:prp-wrong-quotient, @sec:prp-shared).
+They go out if both numbers share the error. The mark of one jug goes out of the ratio of two fillings. But if you take a different jug for the second liquid, its mark is a new doubt, and the squares add in a quotient exactly as in a product, by @eq:prp-relative. The line between the numbers does nothing. The common cause does it all (@fig:prp-wrong-quotient, @sec:prp-shared).
 :::
 
 ::: figure fig:prp-wrong-quotient {fig=f3-06-wrong-quotient width=0.9}

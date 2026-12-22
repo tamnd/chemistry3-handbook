@@ -45,7 +45,7 @@ A solution is made a hundred times weaker in two steps (@fig:prp-problem-dilute)
 :::
 
 ::: figure fig:prp-problem-dilute {fig=f3-06-problem-dilute width=0.9}
-For @exr:prp-dilute-twice. Two steps, each ten times weaker. For the drawing, one dot stands for a tenth of what the last flask gets.
+For @exr:prp-dilute-twice. Two steps, each ten times weaker. All three flasks hold 100 mL, and the dots count what is dissolved: 100, 10 and 1.
 :::
 
 ::: exercise exr:prp-three-from-one-tube {level=2 kind=data}
@@ -96,6 +96,6 @@ Do the half-life from the beginning of @sec:when-a-slope-is-not-enough with a cr
 @fig:prp-problem-report is a page from a report. All the arithmetic is right, and still there are three faults in it. Find them, and write the page again. How far off was the last line?
 :::
 
-::: figure fig:prp-problem-report {fig=f3-06-problem-report width=0.85}
+::: figure fig:prp-problem-report {fig=f3-06-problem-report width=0.9}
 For @exr:prp-find-three-faults. The density of a block of glass. The numbers are made up.
 :::

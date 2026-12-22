@@ -10,9 +10,9 @@ To find the molar mass of carbon dioxide you add one carbon and two oxygens. You
 
 Write down your answer to the last question, and one reason, before you open the spreadsheet.
 
-::: lab lab:prp-one-molecule (The weight of one molecule) {kind=data}
+::: lab lab:prp-one-molecule (The weight of one molecule) {kind=data data=atomic-weight-intervals}
 
-**Get the numbers.** Type the four intervals into a sheet. They are the standard atomic weights of the commission of IUPAC [@ciaaw2026], and `elements.yaml` in the files of this book has them too.
+**Get the numbers.** Type the four intervals into a sheet. They are the standard atomic weights of the commission of IUPAC [@ciaaw2026], and the file `extract/intervals.csv` of the data set `atomic-weight-intervals` has them too.
 
 | Element | from | to |
 | ----------- | --------- | --------- |
@@ -49,7 +49,7 @@ Do your own work first.
 
 - **Middle and $u$.** Hydrogen 1.007975 with 0.000078, carbon 12.0106 with 0.00058, oxygen 15.9994 with 0.00021, lead 207.04 with 0.52.
 - **Carbon dioxide.** The weight is 44.0094. With three separate atoms $u$ is 0.00065, and with two causes it is 0.00072.
-- **Decide.** The gas in one bottle was made from one lot of oxygen. If this lot is a little heavy, both places in the molecule get the heavier mixture. So there is one cause for both, and the number is 44.0094 ± 0.0007. The example in the guide of NIST counts the same way and has 0.0007 [@possolo2015, example E8].
+- **Decide.** The gas in one bottle was made from one lot of oxygen. If this lot is a little heavy, both places in the molecule get the heavier mixture. So there is one cause for both, and the number is 44.0094 ± 0.0007. The example in the guide of NIST counts the same way and has 0.0007 [@possolo2015, example E8]. @fig:prp-two-oxygens shows the two ways.
 
 ::: figure fig:prp-two-oxygens {fig=f3-06-two-oxygens width=0.95}
 One interval for both oxygens of a molecule. (a) If each place drew its own oxygen, a heavy one could meet a light one. (b) In one bottle both places draw from the same lot. The lots are drawn as levels between the ends of the interval.
@@ -57,7 +57,7 @@ One interval for both oxygens of a molecule. (a) If each place drew its own oxyg
 
 - **Water.** 18.01535, with 0.00026 for two causes and 0.00024 for three atoms. The oxygen gives 0.00021 and the two hydrogens $2 \times 0.000078 = 0.00016$.
 - **Lead oxide.** 223.04 ± 0.52. The oxygen does nothing, because its square is six million times smaller.
-- **In percent.** Carbon dioxide has 0.0016 percent, water 0.0015 and lead oxide 0.23.
+- **In percent.** Carbon dioxide has 0.0016 percent, water 0.0015 and lead oxide 0.23 (@fig:prp-data-three-molecules).
 
 ::: figure fig:prp-data-three-molecules {fig=f3-06-data-three-molecules width=0.9}
 The uncertainty of three molecular weights, in percent. Each mark on the axis is ten times the one before. Computed from the intervals of [@ciaaw2026].

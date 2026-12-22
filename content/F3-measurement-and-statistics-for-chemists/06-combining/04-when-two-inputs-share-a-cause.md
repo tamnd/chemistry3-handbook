@@ -4,7 +4,7 @@ title: When two inputs share a cause
 
 You need 75 mL of a solution, and you have a pipette of 25 mL. The maker allows an error of 0.03 mL. You fill the pipette three times and pour all into one flask. How well do you know the 75 mL?
 
-It looks easy. A limit of 0.03 mL gives a standard uncertainty of $0.03/\sqrt{3} = 0.017$ mL (@eq:bud-flat). There are three volumes in the sum, so the squares add: $\sqrt{3} \times 0.017 = 0.030$ mL.
+It looks easy. A limit of 0.03 mL gives a standard uncertainty of $0.03/\sqrt{3} = 0.017$ mL, by @eq:bud-flat. There are three volumes in the sum, so the squares add: $\sqrt{3} \times 0.017 = 0.030$ mL.
 
 But there is only *one* pipette. Its ring sits a little too high or a little too low, and we do not know which. It will not move between the first filling and the third.
 
@@ -43,7 +43,7 @@ $$ u(x + y) = 2u(x) \qquad\text{and}\qquad u(x - y) = 0. $$ {#eq:prp-shared}
 4. In between, the mean of $e_x e_y$ is neither zero nor as large as it can be. Then the corner in @fig:prp-right-angle is neither square nor straight.
 :::
 
-Two inputs whose errors go up and down together have **correlated uncertainties**. In a sum this is bad luck, and in a difference it is a gift. You have used the gift many times. Weigh by difference on one scale, and its wrong zero disappears (@eq:val-difference). Compare salt water with water in the same jug, and the mark disappears (@sec:bud-cancel).
+Two inputs whose errors go up and down together have **correlated uncertainties**. In a sum this is bad luck, and in a difference it is a gift (@fig:prp-shared-and-separate). You have used the gift many times. Weigh by difference on one scale, and its wrong zero disappears, as in @eq:val-difference. Compare salt water with water in the same jug, and the mark disappears (@sec:bud-cancel).
 
 ::: figure fig:prp-shared-and-separate {fig=f3-06-shared-and-separate width=0.95}
 Two inputs with $u = 1$ g each. With separate causes the sum and the difference are equally uncertain. With one cause the sum gets it twice, and the difference gets nothing.
@@ -96,7 +96,7 @@ $$ H_\mathrm{diamond} - H_\mathrm{graphite} = (1.004820 - 1)\,H_\mathrm{graphite
 *Together.* $1.896 \pm 0.085$ kJ/mol, as the authors have it.
 :::
 
-The ± of graphite has nearly disappeared, because it was in both. And what is the 0.096 of the diamond? It is $\sqrt{0.085^2 + 0.045^2}$. The doubt of graphite was already inside it. When we combined 0.096 with 0.045, we paid for graphite twice.
+The ± of graphite has nearly disappeared, because it was in both. And what is the 0.096 of the diamond? It is $\sqrt{0.085^2 + 0.045^2}$. The doubt of graphite was already inside it. When we combined 0.096 with 0.045, we paid for graphite twice (@fig:prp-diamond-roads).
 
 ::: figure fig:prp-diamond-roads {fig=f3-06-diamond-roads width=0.9}
 Two sheets for one result. (a) With both heats as separate inputs, the doubt of graphite is counted two times. (b) With the ratio and one heat it nearly disappears. The bars are in kJ/mol. Data: [@prosen1944].

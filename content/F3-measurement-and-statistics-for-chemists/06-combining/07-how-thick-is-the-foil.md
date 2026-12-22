@@ -10,7 +10,7 @@ Kitchen foil is so thin that a ruler cannot see its thickness. But a scale can f
 
 Write down your guess before you start: the foil is ______ thousandths of a millimetre thick, and the better road is ______, because ______.
 
-::: lab lab:prp-foil (How thick is kitchen foil?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="aluminium-foil 4 pieces, gloves 4 pieces, pocket-scale 1 piece"}
+::: lab lab:prp-foil (How thick is kitchen foil?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="aluminium-foil 4 pieces, gloves 4 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You cut four sheets of aluminium foil, weigh them, and fold them. It takes about an hour. A child of six years or more can take part with an adult, and the adult does the cutting.
 
@@ -18,7 +18,7 @@ You cut four sheets of aluminium foil, weigh them, and fold them. It takes about
 
 Read this first. Nothing here is wet or hot. The trouble can come from the edges of the foil and from the battery of the scale.
 
-- **Wear:** gloves, one pair for each person, as long as you have foil in your hands. The edge of a sheet can cut the skin like the edge of paper. Nobody runs a finger along it, and nobody presses a fold flat with a finger. The cover of a book does this.
+- **Wear:** safety glasses, and gloves, one pair for each person, as long as you have foil in your hands. A sheet is stiff enough at its corners to hurt an eye. The edge of a sheet can cut the skin like the edge of paper. Nobody runs a finger along it, and nobody presses a fold flat with a finger. The cover of a book does this.
 - **Cutting:** only the adult cuts, with scissors, and nobody else has a hand on the sheet. The foil does not come off the roll over the teeth of the package.
 - **Where the foil never goes:** into a microwave oven, near a socket or a cable, near a battery, into a liquid, into a mouth. It lets a current through.
 - **The scale:** use one that runs on a battery and not on a cable. Do not put more on the scale than the largest load that is printed on it.
@@ -51,7 +51,7 @@ Six folds of one sheet. The square gets smaller, and the number of layers double
 
 ## What you see, what the particles do, what the symbols say
 
-**You see:** a sheet that floats when you let it fall, and that has a mass of less than 4 grams. The small square from the same sheet feels like a piece of metal.
+**You see** (@fig:prp-lab-three-views): a sheet that floats when you let it fall, and that has a mass of less than 4 grams. The small square from the same sheet feels like a piece of metal.
 
 **The particles:** in aluminium each atom has the room of a cube with an edge of 0.255 nm. So a foil of 15 thousandths of a millimetre is about 59 000 atoms thick. One such thousandth is a micrometre, 1 µm.
 
@@ -65,7 +65,7 @@ Three views of one sheet. You see an area and feel nearly no mass. The atoms lie
 
 ## The analysis
 
-**The first road.** All steps are products and quotients, so we work in percent (@eq:prp-relative). Here is the budget of one sheet of our simulated run, with $m = 3.70$ g and both sides 30.0 cm. By @eq:prp-foil it is 15.23 µm thick.
+**The first road.** All steps are products and quotients, so we work in percent, by @eq:prp-relative. Here is the budget of one sheet of our simulated run, with $m = 3.70$ g and both sides 30.0 cm. By @eq:prp-foil it is 15.23 µm thick.
 
 | Line | What we know | How do we know? | $u_i$, percent | New for each sheet? |
 | ----------------------- | ----------- | ------------------ | ------ | ------ |
@@ -76,7 +76,7 @@ Three views of one sheet. You see an area and feel nearly no mass. The atoms lie
 | steps of the display | 0.01 g, two times | read from the display | 0.11 | yes |
 | **together, one sheet** | | | **1.24** | |
 
-Look at the two lines about length. Your eye is new at each end, so the two sides are separate there: $\sqrt{2} \times 0.19 = 0.27$ percent. But the ruler is the same for both sides. If it is too long, it is too long two times, and we count $2 \times 0.096 = 0.19$ percent. One tool, one line (@sec:prp-one-cell).
+Look at the two lines about length. Your eye is new at each end, so the two sides are separate there: $\sqrt{2} \times 0.19 = 0.27$ percent. But the ruler is the same for both sides. If it is too long, it is too long two times, and we count $2 \times 0.096 = 0.19$ percent. One tool, one line (@sec:prp-one-cell). @fig:prp-lab-budget has all the lines.
 
 ::: figure fig:prp-lab-budget {fig=f3-06-lab-budget width=0.85}
 The lines of the budget for one sheet, in percent of the thickness, and their total. Without the scale only 0.45 percent would be left.
@@ -116,7 +116,7 @@ Eight layers in a pile. (a) What the formula thinks. (b) What lies on the table:
 
 These are the causes that we expect, because nobody has sent us a result yet.
 
-- **The scale shows 0.00 g, or it jumps.** Some scales take a slow, small load for a walk of their own zero. Put a coin on the pan first, press the key for zero, and then lay the foil on it. Coins do not belong near a small child.
+- **The scale shows 0.00 g, or it jumps.** Some scales take a slow, small load for a walk of their own zero. Lay the pencil on the pan first, press the button for zero, and then lay the foil on it.
 - **The thickness is off by ten or by a hundred.** The mass is in grams, the density in g/cm³ and the sides in centimetres. Then $t$ comes out in centimetres, and 1 cm is 10 000 µm.
 - **The pile is higher than 7 mm.** The folds spring up. Press each fold with the book again, and read the height while the book lies on the pile. Then the thickness of the cover does not count, because you read to its lower side.
 - **The sixth fold does not go.** Stop at five folds, 32 layers in each square and 128 in the pile. What does this do to the percent of the second road?
