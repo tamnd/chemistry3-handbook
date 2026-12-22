@@ -17,7 +17,7 @@ Before and after. (a) The hot solution, with everything dissolved. (b) The cold 
 :::
 
 ::: definition def:cry-recrystallization (Recrystallization) {lean="none: a definition, with nothing to prove"}
-To clean a solid by [recrystallization]{.idx}, dissolve it in a hot liquid, let it crystallize while the liquid cools, and part the crystals from the liquid.
+In a [recrystallization]{.idx} a solid is dissolved in a hot liquid, crystallizes while the liquid cools, and is parted from it.
 :::
 
 ::: definition def:cry-mother-liquor (Mother liquor) {lean="none: a definition, with nothing to prove"}
@@ -99,7 +99,7 @@ Sometimes the flask is cold and clear, and no crystal comes. You know both reaso
 Offer it a start. @fig:cry-scratch-the-glass has three ways, and the oldest is a scratch: the chemist rubs a glass rod on the inside of the flask, and crystals often come along the line. It works, and nobody knows for certain why. Perhaps tiny splinters of glass are the seeds, or solid that has dried on the rod [@nichols2026starting].
 
 ::: figure fig:cry-scratch-the-glass {fig=f2-07-scratch-the-glass width=1}
-Three ways to begin. (a) Scratch the glass under the liquid. (b) Drop in a grain that was kept back. (c) Dip a rod, let it dry, and put it back with its crust.
+Three ways in which a chemist begins. (a) A scratch on the glass under the liquid. (b) A grain that was kept back. (c) A rod with a dry crust.
 :::
 
 If the seed disappears, the solution was under its limit. Then some of the water has to boil away, and the cooling begins again.
