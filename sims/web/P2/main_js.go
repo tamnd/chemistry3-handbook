@@ -98,6 +98,12 @@ func main() {
 		"state": fn(4, func(a []float64) any { return result(bloodState(a[0], a[1], a[2], whole(a[3]))) }),
 		"curve": fn(4, func(a []float64) any { return result(bloodCurve(a[0], a[1], a[2], whole(a[3]))) }),
 	}
+	five := func(f func(water, layer, swap, seed, minutes int) ([]float64, error)) js.Func {
+		return fn(5, func(a []float64) any {
+			return result(f(whole(a[0]), whole(a[1]), whole(a[2]), whole(a[3]), whole(a[4])))
+		})
+	}
+	paintedIons := map[string]any{"trace": five(paintedTrace), "places": five(paintedPlaces)}
 	g := js.Global()
 	if g.Get("chbSim").IsUndefined() {
 		g.Set("chbSim", map[string]any{})
@@ -106,6 +112,7 @@ func main() {
 	g.Get("chbSim").Set("collide", crowd)
 	g.Get("chbSim").Set("twoBlocks", twoBlocks)
 	g.Get("chbSim").Set("blood", blood)
+	g.Get("chbSim").Set("paintedIons", paintedIons)
 	if ready := g.Get("chbSimReady"); ready.Type() == js.TypeFunction {
 		ready.Invoke("P2")
 	}

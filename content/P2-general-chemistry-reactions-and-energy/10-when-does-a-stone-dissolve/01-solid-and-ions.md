@@ -40,7 +40,7 @@ Now lead sulfate, a white solid that hardly dissolves, is shaken with its own sa
 
 It goes on until the marks are spread evenly: the ratio of marked to unmarked lead is then the same on the surface as in the water. @fig:sto-tagged-crystal plays it for a small case.
 
-::: figure fig:sto-tagged-crystal {fig=p2-10-tagged-crystal width=1}
+::: figure fig:sto-tagged-crystal {fig=p2-10-tagged-crystal width=1 interactive=painted-ions}
 A computed example, not the data of the experiment. The water holds 100 ions, all marked at the start, and the outer layer of the crystal holds 300. In each minute 10 ions leave and 10 come, so both numbers stay. The marks move until a quarter of the ions is marked everywhere.
 :::
 
@@ -51,6 +51,15 @@ The edge of a crystal in three kinds of water. In thin water more ions leave tha
 :::
 
 Paneth got something for free. The exchange stopped at the uppermost layer of the crystal, and so the lost marks count the ions that lie at the surface. From this he had a method to measure the surface of a powder [@hevesy1944]. You would not get that number with a ruler.
+
+::: simulation sim:sto-painted-ions (Measure a surface with paint) {sim=painted-ions}
+The program plays the game of @fig:sto-tagged-crystal with chance. Each ion that leaves is taken at random, marked or not. Every five minutes it writes the number of marks in the water, beside the mean that you expect. The last line turns the marks into the number of ions at the surface, as Paneth did.
+
+- Without any change the layer holds 300 ions, but the last line says 245. Run it again with `-seed 2` and more numbers. How far apart are the answers, and is the method wrong or only unsure?
+- Take ten times more of everything, with `-water 1000 -layer 3000 -swap 100`. How much closer do the answers lie now? Why would a real powder, with far more ions, give a sure number?
+- Stop too early, with `-minutes 10`. Guess first: does the layer come out too large or too small?
+- In the column "never out of the water" you see how many of the first 100 ions have stayed there all the time. What would it say if the ions rested?
+:::
 
 ::: pitfall pit:sto-equal-rates (Equal rates are not equal amounts)
 "At equilibrium there is as much salt in the water as in the crystal." No. In @fig:sto-tagged-crystal there are 100 ions in the water and 300 in the layer. Below that layer there are millions. What is equal is the number that goes and the number that comes, in each minute.
