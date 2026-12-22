@@ -22,12 +22,13 @@ Two small things on this table are dangerous for a small child: the coins, and t
 - **The scale:** the lid of its battery stays closed.
 - **Paper bags only.** A plastic bag over the face stops the breath, so no plastic bag is used here.
 - **Hands:** many people have touched the coins, so wash your hands at the end, and do not eat at the table.
-- **Clean up:** count the coins. All 20 must be there again. The coins go back to the purse, and the bags go to the waste paper.
+- **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
+- **Throw away:** nothing goes into the sink. First count the coins. All 20 must be there again. The coins go back to the purse, and the bags go to the waste paper.
 - **If somebody has swallowed a coin or a battery, call the emergency number of your country at once.** Do not wait for a sign that something is wrong, and do not make the person vomit. Write the number here before you start: ______
 
 :::
 
-**Your friend, alone in the room.** @fig:nuc-lab-bags shows the three steps for each bag.
+**Your friend, while you wait outside.** @fig:nuc-lab-bags shows the three steps for each bag.
 
 1. Write a letter on each bag, from A to E. Weigh each bag empty, and write its mass on it.
 2. Put from two to six coins into each bag. Two bags may have the same number. You decide, and you have 20 coins for all five bags. Write the numbers on a paper and hide it.
@@ -70,7 +71,7 @@ A comb of 3.76 g fits too, with 10, 4, 12, 6 and 6 teeth. A comb of 15.04 g does
 
 Change places. Read the safety box to your friend. Then put four coins into one bag, two into another and six into a third, and let your friend find the unit. Do not say what is special about your numbers.
 
-In our simulated run the three bags have 30.10, 15.07 and 45.08 g. The differences are 15.03 and 14.98 g, and the unit comes out as 15.04 g. All three masses fit it to better than one part in a hundred, and it is wrong. It is the mass of two coins.
+In our simulated run the three bags have 30.10, 15.07 and 45.08 g. The differences are 15.03 and 14.98 g, and the unit comes out as 15.04 g. All three masses fit it (@fig:nuc-lab-bags-steps) to better than one part in a hundred, and it is wrong. It is the mass of two coins.
 
 ::: figure fig:nuc-lab-bags-steps {fig=p1-04-lab-bags-steps width=1}
 The mass of the coins, in grams, on the steps of the best unit. **Simulated.** (a) The five bags of the table. (b) Three bags with only even numbers of coins. The points sit on their steps equally well in both pictures.

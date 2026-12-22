@@ -68,7 +68,7 @@ How far each metal misses the line from calcium to zinc, in $10^8\,\sqrt{\text{H
 The weak line of the ten metals as the paper of 1914 prints it. The ring is manganese with the wavelength of the paper of 1913.
 :::
 
-**Step 3.** In the three columns the roots are 7.22, 7.43, 7.85, 8.05, 8.27, then 11.22, 11.65, 11.86, 12.07, 12.51, and 12.94, 14.02, 14.20, 14.65, 14.88. The steps are close to 1, 2, 1, 1, 14, 2, 1, 1, 2, 2, 5, 1, 2 and 1 places. The one from tantalum to tungsten is the worst: 0.86 of a place. So the metals have the places 41, 42, 44, 45, 46, then 60, 62, 63, 64, 66, 68, and 73, 74, 76, 77.
+**Step 3.** The first column has the roots 7.22, 7.43, 7.85, 8.05 and 8.27. The second has 11.22, 11.65, 11.86, 12.07 and 12.51. The third has 12.94, 14.02, 14.20, 14.65 and 14.88. The steps are close to 1, 2, 1, 1, 14, 2, 1, 1, 2, 2, 5, 1, 2 and 1 places. The one from tantalum to tungsten is the worst: 0.86 of a place. So the first five metals have the places 41, 42, 44, 45 and 46. Then come 60, 62, 63, 64, 66 and 68, and at the end 73, 74, 76 and 77.
 
 The long step from palladium to neodymium should make you careful. We divided it by 0.21 and got 14.05. With 0.20 it would be 15, and all places after it would be wrong by one. The other metals of his table lie in between and make the bridge safe.
 
