@@ -23,7 +23,7 @@ def volume_at(ph, ks):
 WEAK = [[volume_at(p, (KA,)) for p in d[1:3]] for d in DYES]
 STRONG = [[volume_at(p, ()) for p in d[1:3]] for d in DYES]
 assert [[round(v, 2) for v in w] for w in WEAK] == [[5.38, 24.12], [23.64, 24.96], [24.99, 25.03]], WEAK
-assert all(24.96 < v < 25.04 for w in STRONG for v in w), STRONG
+assert all(24.965 < v < 25.035 for w in STRONG for v in w), STRONG
 
 
 @figure("p2-09-strong-weak-dyes", size=(FULL, 3.3), kind="graph", aspect="auto",
@@ -37,6 +37,8 @@ def strong_weak_dyes(c):
                   yticks=range(0, 15, 2))
     for k, (name, lo, hi, acid, base) in enumerate(DYES):
         c.path([(0, lo), (40, lo), (40, hi), (0, hi)], closed=True, color=None, fill="#EEF0F3")
+        for y in (lo, hi):                              # a line at each border, because two bands overlap
+            c.path([(0, y), (40, y)], color="muted", width=0.5)
         x0 = 41.0 + (1.6 if k == 1 else 0)
         for n in range(24):                             # the dye goes over from one colour to the other
             y0 = lo + (hi - lo) * n / 24                # up to the top, so that no gap shows between two stripes
