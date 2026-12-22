@@ -209,7 +209,7 @@
     vi: phân bố nhị thức
   forms:
     en: [binomial distributions]
-  home: F1/11-counting-and-chance
+  home: F1/11-counting-and-chance/01-count-the-ways
   prerequisites: []
 - id: linear-approximation
   term:
