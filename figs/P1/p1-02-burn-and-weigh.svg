@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.16pt" height="96.92pt" viewBox="0 0 378.16 96.92">
 <!-- figure p1-02-burn-and-weigh from figs/P1/p1-02-burn-and-weigh.py, function burn_and_weigh; fig:mol-burn-and-weigh -->
-<metadata id="m3-figure">{"name": "p1-02-burn-and-weigh", "source": "figs/P1/p1-02-burn-and-weigh.py", "function": "burn_and_weigh", "labels": ["fig:mol-burn-and-weigh"], "sha256": "f27b9a62901927d889739916d886ed47b6cacf60f5fb4112ab3b8fd830cd4bc9", "kind": "apparatus", "alt": "From left to right: oxygen flows into a wide glass tube with a small boat, which holds 4.600 mg of crystals over a flame. The gas goes on through a narrow tube with a salt that holds water and gains 1.97 mg, and through a second one with a mixture that holds carbon dioxide and gains 6.865 mg."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-burn-and-weigh", "source": "figs/P1/p1-02-burn-and-weigh.py", "function": "burn_and_weigh", "labels": ["fig:mol-burn-and-weigh"], "sha256": "7e838ba7c377fb3784239c3b4538ee4d5409ef0034b0dea70ba63c58d1e16957", "kind": "apparatus", "alt": "From left to right: oxygen flows into a wide glass tube with a small boat, which holds 4.600 mg of crystals over a flame. The gas goes on through a narrow tube with a salt that holds water and gains 1.97 mg, and through a second one with a mixture that holds carbon dioxide and gains 6.865 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

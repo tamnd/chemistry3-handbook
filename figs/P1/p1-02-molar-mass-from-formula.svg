@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.22pt" height="154.26pt" viewBox="0 0 345.22 154.26">
 <!-- figure p1-02-molar-mass-from-formula from figs/P1/p1-02-molar-mass-from-formula.py, function taken_apart; fig:mol-molar-mass-from-formula -->
-<metadata id="m3-figure">{"name": "p1-02-molar-mass-from-formula", "source": "figs/P1/p1-02-molar-mass-from-formula.py", "function": "taken_apart", "labels": ["fig:mol-molar-mass-from-formula"], "sha256": "d01b88f733af3efb5f65dfea2d02d5f46369528241e2044e5b057bde6071ba51", "kind": "drawing", "alt": "Above, the atoms of one molecule of glucose: 6 carbon, 12 hydrogen, 6 oxygen. Below, a bar for the mass of one mole, 180.156 g, in three parts: carbon 72.066 g, hydrogen 12.096 g, oxygen 95.994 g."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-molar-mass-from-formula", "source": "figs/P1/p1-02-molar-mass-from-formula.py", "function": "taken_apart", "labels": ["fig:mol-molar-mass-from-formula"], "sha256": "fef515dbae5b0b616bda154e6e1b79e56dc795c320957222f2bf6df19322b3db", "kind": "drawing", "alt": "Above, the atoms of one molecule of glucose: 6 carbon, 12 hydrogen, 6 oxygen. Below, a bar for the mass of one mole, 180.156 g, in three parts: carbon 72.066 g, hydrogen 12.096 g, oxygen 95.994 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
