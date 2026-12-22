@@ -1,7 +1,7 @@
 ---
 title: Một con số điều khiển tất cả
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/04-one-number-runs-it.md
-source_hash: 9248904d
+source_hash: cff8a77b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Kí hiệu là chữ Hi Lạp xi, và đơn vị là mol. Nó cho biết phản 
 
 Định nghĩa nói về một chất J mà không nói đó là chất nào. Bạn được lấy chất nào cũng được sao? Đúng vậy, và chính vì thế mà con số này hữu ích.
 
-::: derivation der:eqp-extent (Mọi lượng chất từ một con số) {lean="none: một mệnh đề đã lên kế hoạch về các nguyên tử được bảo toàn thuộc về đây và chưa được kiểm tra"}
+::: derivation der:eqp-extent (Mọi lượng chất từ một con số)
 Giả sử phản ứng xảy ra $N$ lần. Mỗi lần, số hạt của J thay đổi $\nu_\mathrm{J}$, nên sau $N$ lần nó đã thay đổi $\nu_\mathrm{J} N$. Chia cho hằng số Avogadro để được mol:
 $$ n_\mathrm{J} - n_{\mathrm{J},0} = \nu_\mathrm{J}\,\frac{N}{N_\mathrm{A}}. $$
 Phân số $N/N_\mathrm{A}$ chính là $\xi$ trong định nghĩa, và trong đó không có J. Vậy $\xi$ như nhau với mọi chất, và
@@ -30,6 +30,10 @@ $$ n_\mathrm{J} = n_{\mathrm{J},0} + \nu_\mathrm{J}\,\xi. $$ {#eq:eqp-amounts}
 
 Phản ứng đi xa được đến đâu? Không lượng chất nào xuống dưới không. Với một chất bị tiêu thụ, $\nu_\mathrm{J}$ âm, và $n_{\mathrm{J},0} - |\nu_\mathrm{J}|\,\xi \ge 0$ cho $\xi \le n_{\mathrm{J},0}/|\nu_\mathrm{J}|$. Mỗi chất phản ứng đặt ra một giới hạn như thế. Giới hạn nhỏ nhất có hiệu lực:
 $$ \xi_\text{max} = \text{số nhỏ nhất trong các } \frac{n_{\mathrm{J},0}}{|\nu_\mathrm{J}|} \text{ của các chất phản ứng.} $$ {#eq:eqp-xi-max}
+:::
+
+::: lean der:eqp-extent
+**Máy tính đã kiểm tra điều này.** Các lượng chất lúc đầu không âm, và $\xi$ bắt đầu từ không. Lean đã kiểm tra rằng không lượng chất nào xuống dưới không khi và chỉ khi $\xi \le n_{\mathrm{J},0}/|\nu_\mathrm{J}|$ với mỗi chất bị dùng đi. Với một phương trình đã cân bằng, nó còn kiểm tra rằng số nguyên tử của mỗi nguyên tố và điện tích là như nhau ở mọi $\xi$. Lean không kiểm tra rằng một phản ứng đi được đến $\xi_\text{max}$. Nhiều phản ứng dừng lại sớm hơn.
 :::
 
 Theo @eq:eqp-amounts, mỗi lượng chất là một đường thẳng theo $\xi$, và @fig:eqp-extent-lines vẽ các đường ấy cho cái cốc. Đặt ngón tay lên trục nằm ngang rồi đưa sang phải. Mọi đường cùng chuyển động. Độ dốc của mỗi đường là số tỉ lượng của chất đó.

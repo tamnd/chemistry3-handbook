@@ -1,7 +1,7 @@
 ---
 title: Cân bằng là một bài toán tuyến tính
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/03-balancing-is-linear.md
-source_hash: 59e4c875
+source_hash: 8f368037
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Các nguyên tử của ngọn lửa ethanol. Mỗi cột là một phân tử: 
 
 Hãy đọc bảng theo cả hai chiều. Đọc dọc một cột, bạn thấy hoá học, vì các số là chỉ số của một công thức. Đọc ngang một hàng, bạn thấy sổ sách. Các số chưa biết, từ $\nu_1$ đến $\nu_4$, đứng dưới các cột.
 
-::: derivation der:eqp-kernel (Cân bằng là giải $A\nu = 0$) {lean="none: trường hợp ethanol là một mệnh đề đã lên kế hoạch và chưa được kiểm tra"}
+::: derivation der:eqp-kernel (Cân bằng là giải $A\nu = 0$)
 Gọi $a_{\mathrm{EJ}}$ là số nguyên tử của nguyên tố E trong một hạt của chất J. Khi phản ứng xảy ra một lần, số hạt của J thay đổi $\nu_\mathrm{J}$. Vì thế số nguyên tử E thay đổi $a_{\mathrm{EJ}}\,\nu_\mathrm{J}$. Hãy cộng lại cho mọi chất. Không nguyên tử nào sinh ra hay mất đi, nên tổng bằng không:
 $$ \sum_\mathrm{J} a_{\mathrm{EJ}}\,\nu_\mathrm{J} = 0 \quad \text{với mỗi nguyên tố E.} $$ {#eq:eqp-kernel}
 Điện tích cũng không được thay đổi. Nó cho thêm một phương trình cùng dạng, trong đó điện tích của hạt thay cho số nguyên tử. Hãy viết các số $a_{\mathrm{EJ}}$ thành một bảng $A$, mỗi nguyên tố một hàng và thêm một hàng cho điện tích. Khi đó tất cả các phương trình này viết chung là $A\nu = 0$.
@@ -57,6 +57,10 @@ Với ngọn lửa ethanol, các hàng của C, H và O là
 $$ 2\nu_1 + \nu_3 = 0, \qquad 6\nu_1 + 2\nu_4 = 0, \qquad \nu_1 + 2\nu_2 + 2\nu_3 + \nu_4 = 0. $$
 Hai phương trình đầu cho $\nu_3 = -2\nu_1$ và $\nu_4 = -3\nu_1$. Khi đó phương trình thứ ba là $\nu_1 + 2\nu_2 - 4\nu_1 - 3\nu_1 = 0$, nên $\nu_2 = 3\nu_1$. Còn một số tự do. Gọi nó là $t$ và đặt $\nu_1 = -t$. Khi đó mọi nghiệm đều có dạng
 $$ (\nu_1, \nu_2, \nu_3, \nu_4) = t\,(-1, -3, 2, 3). $$
+:::
+
+::: lean der:eqp-kernel
+**Máy tính đã kiểm tra điều này.** Lean là một chương trình kiểm tra chứng minh, từng bước một. Ở đây nó đã kiểm tra hai điều. Bốn số nguyên cân bằng được ngọn lửa ethanol khi và chỉ khi chúng là một bội nguyên của $(-1, -3, 2, 3)$. Và với bất kì tập hợp chất nào, một phương trình giữ nguyên các nguyên tử và điện tích khi và chỉ khi các con số của nó là nghiệm của $A\nu = 0$. Bảng $A$ được đưa vào nguyên như đã có. Lean không kiểm tra rằng ethanol cháy thành carbon dioxide và nước chứ không thành muội than.
 :::
 
 Những phương trình kiểu này, trong đó các ẩn chỉ được nhân với những con số rồi cộng lại, gọi là phương trình tuyến tính. Tất cả các nghiệm của chúng hợp lại thành [hạch]{.idx} (kernel) của bảng $A$.
