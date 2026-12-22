@@ -132,3 +132,42 @@ A_PEAK, B_PEAK = (100.0, 2.0), (50.0, 5.0)             # (mV, s)
 assert round(peak_area(*A_PEAK)) == 501 and round(peak_area(*B_PEAK)) == 627
 HALF_WIDTH = 2 * math.sqrt(2 * math.log(2))            # the width at half height, in units of s
 assert round(HALF_WIDTH, 3) == 2.355 and round(math.sqrt(2 * math.pi) / HALF_WIDTH, 3) == 1.064
+
+
+# ------------------------------------------------------------------- endless ranges and means
+LIFE = 6.0067                                          # h, the half-life of technetium-99m (lnhb)
+MEAN_LIFE = LIFE / math.log(2)
+MEAN_CP = HEAT / 253.15                                # J/K, the mean heat capacity of the ice
+assert round(MEAN_LIFE, 2) == 8.67 and round(MEAN_CP, 1) == 21.2 and round((WAY[0][1] + WAY[-1][1]) / 2, 1) == 19.9
+assert round((heat(273.15) - heat(200)) / 73.15, 1) == 33.0
+
+C0, KE, KA = 12.5, math.log(2) / 4, 0.9                # mg/L, 1/h, 1/h: the drug of ex:are-drug, invented
+
+
+def injected(t):
+    return C0 * math.exp(-KE * t)
+
+
+def swallowed(t):
+    """The same amount through a tablet that dissolves with the rate constant KA."""
+    return C0 * KA / (KA - KE) * (math.exp(-KE * t) - math.exp(-KA * t))
+
+
+assert round(C0 / KE) == 72 and abs(trapezoids(swallowed, 20000, 0, 200) / (C0 / KE) - 1) < 1e-5
+
+
+# ------------------------------------------------------------------- the data lab lab:are-ice, with the table as it is printed
+TABLE = [(t, round(h, 2)) for t, h in WAY]             # K, J/K
+TABLE_S = [(t, round(h / t, 4)) for t, h in TABLE]     # K, J/K for each kelvin
+
+
+def slanted(points):
+    """The area of the strips with slanted tops between the points."""
+    return sum((p[1] + q[1]) / 2 * (q[0] - p[0]) for p, q in zip(points, points[1:], strict=False))
+
+
+assert len(TABLE) == 27 and TABLE[25][0] == 270
+LAB = [(slanted(tab[:26][::5]), slanted(tab[:26]), slanted(tab[25:])) for tab in (TABLE, TABLE_S)]    # wide, narrow, last
+assert [round(x, 1) for x in LAB[0]] == [5232.5, 5250.4, 118.3] and [round(x, 2) for x in LAB[1]] == [35.88, 36.75, 0.44]
+assert round(LAB[0][1] + (LAB[0][1] - LAB[0][0]) / 24, 1) == 5251.1 and round(LAB[1][1] + (LAB[1][1] - LAB[1][0]) / 24, 2) == 36.78
+assert round(LAB[1][1] + LAB[1][2] + TABLE[0][1] / 3, 2) == 37.85

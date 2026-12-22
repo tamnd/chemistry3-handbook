@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.06pt" height="125.03pt" viewBox="0 0 378.06 125.03">
 <!-- figure f1-05-piston-steps from figs/F1/f1-05-piston-steps.py, function piston_steps; fig:are-piston-steps -->
-<metadata id="m3-figure">{"name": "f1-05-piston-steps", "source": "figs/F1/f1-05-piston-steps.py", "function": "piston_steps", "labels": ["fig:are-piston-steps"], "sha256": "ad32f1b9fe2a1d5fe8332f09b7f1f9eb25fec14c11eb681625b9a9b1beb9a7ca", "kind": "drawing", "alt": "Two ways from 10 to 20 litres. On the left in one step: the cylinder with 10 litres carries a high weight for 2.48 bar, and the next one with 20 litres a weight half as high, for 1.24 bar. The gas has done 1239 joules. On the right in two steps, by way of 15 litres and 1.65 bar: 826 joules and 620 joules, together 1446."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-piston-steps", "source": "figs/F1/f1-05-piston-steps.py", "function": "piston_steps", "labels": ["fig:are-piston-steps"], "sha256": "2617f785a97f0160754fc6dccfab551ae21ff465cd825c025e99adbab03995d0", "kind": "drawing", "alt": "Two ways from 10 to 20 litres. On the left in one step: the cylinder with 10 litres carries a high weight for 2.48 bar, and the next one with 20 litres a weight half as high, for 1.24 bar. The gas has done 1239 joules. On the right in two steps, by way of 15 litres and 1.65 bar: 826 joules and 620 joules, together 1446."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

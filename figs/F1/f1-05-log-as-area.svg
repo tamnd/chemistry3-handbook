@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.69pt" height="157.23pt" viewBox="0 0 298.69 157.23">
 <!-- figure f1-05-log-as-area from figs/F1/f1-05-log-as-area.py, function log_as_area; fig:are-log-as-area -->
-<metadata id="m3-figure">{"name": "f1-05-log-as-area", "source": "figs/F1/f1-05-log-as-area.py", "function": "log_as_area", "labels": ["fig:are-log-as-area"], "sha256": "5d5daa09933cfe778b11937d71f402b63cb80b38c754394713b4a93b55095a71", "kind": "graph", "alt": "The curve of 1 over x from 0.7 to 5. The area from 1 to 2 is green and the area from 2 to 4 is violet. Both have the size 0.693. The second one is twice as wide and half as high."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-log-as-area", "source": "figs/F1/f1-05-log-as-area.py", "function": "log_as_area", "labels": ["fig:are-log-as-area"], "sha256": "17a5307e1c2b2e71636ec0b13f70942d429168aae4df7f87bc7d14f7505523e2", "kind": "graph", "alt": "The curve of 1 over x from 0.7 to 5. The area from 1 to 2 is green and the area from 2 to 4 is violet. Both have the size 0.693. The second one is twice as wide and half as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

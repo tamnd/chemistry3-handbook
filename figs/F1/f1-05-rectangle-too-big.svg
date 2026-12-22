@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.28pt" height="188.76pt" viewBox="0 0 282.28 188.76">
 <!-- figure f1-05-rectangle-too-big from figs/F1/f1-05-rectangle-too-big.py, function rectangle_too_big; fig:are-rectangle -->
-<metadata id="m3-figure">{"name": "f1-05-rectangle-too-big", "source": "figs/F1/f1-05-rectangle-too-big.py", "function": "rectangle_too_big", "labels": ["fig:are-rectangle"], "sha256": "f55f24bb4351d32c2e385ec10738f0aad77b101f8fdc4cf52a6d40cbba814cb5", "kind": "graph", "alt": "The heat capacity of ice from 20 to 273 kelvin. The area under the curve is green, 5.4 kilojoules. A rectangle with the height of the last point covers it and also a large red area above the curve, 4.2 kilojoules that never went in."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-rectangle-too-big", "source": "figs/F1/f1-05-rectangle-too-big.py", "function": "rectangle_too_big", "labels": ["fig:are-rectangle"], "sha256": "d2439c71359332c6e0af755f4070c3f375b3697163d21e17f1d7e5dd2f5cc526", "kind": "graph", "alt": "The heat capacity of ice from 20 to 273 kelvin. The area under the curve is green, 5.4 kilojoules. A rectangle with the height of the last point covers it and also a large red area above the curve, 4.2 kilojoules that never went in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

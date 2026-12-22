@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.65pt" height="221.83pt" viewBox="0 0 333.65 221.83">
 <!-- figure f1-05-chromatogram from figs/F1/f1-05-chromatogram.py, function chromatogram; fig:are-chromatogram -->
-<metadata id="m3-figure">{"name": "f1-05-chromatogram", "source": "figs/F1/f1-05-chromatogram.py", "function": "chromatogram", "labels": ["fig:are-chromatogram"], "sha256": "82ce9d8cf2b3a96b05361d4eb48a966563fdec9901d033e7016d925a1dabbdfc", "kind": "apparatus", "alt": "Above, a long tube. Gas comes in at the left. In the tube are two groups of dots, green ones in front and violet ones behind them, spread out more. At the right end stands a detector. Below, the signal of the detector in millivolts against the time: a high narrow peak A at 40 seconds and a peak B at 75 seconds, half as high and wider."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-chromatogram", "source": "figs/F1/f1-05-chromatogram.py", "function": "chromatogram", "labels": ["fig:are-chromatogram"], "sha256": "053d3f7392f394aa4bf4a015845e156a3824fb9b198f10800657343f5466b6fb", "kind": "apparatus", "alt": "Above, a long tube. Gas comes in at the left. In the tube are two groups of dots, green ones in front and violet ones behind them, spread out more. At the right end stands a detector. Below, the signal of the detector in millivolts against the time: a high narrow peak A at 40 seconds and a peak B at 75 seconds, half as high and wider."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

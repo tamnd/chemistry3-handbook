@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277pt" height="224.58pt" viewBox="0 0 277 224.58">
 <!-- figure f1-05-error-of-the-rule from figs/F1/f1-05-error-of-the-rule.py, function error_of_the_rule; fig:are-error-of-the-rule -->
-<metadata id="m3-figure">{"name": "f1-05-error-of-the-rule", "source": "figs/F1/f1-05-error-of-the-rule.py", "function": "error_of_the_rule", "labels": ["fig:are-error-of-the-rule"], "sha256": "522ce509336459cc83f2e6ee1f98caff19a4632e3432eea154b4164249459166", "kind": "graph", "alt": "The error of the work of a gas in joules against the number of strips, both axes logarithmic. Flat tops: a line that falls from 479 joules at 1 strip to 10 joules at 64 strips. Slanted tops: from 141 joules at 1 strip to 0.04 at 64, twice as steep. Parabolas: from 3.2 joules at 2 strips to 0.02 at 8, four times as steep."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-error-of-the-rule", "source": "figs/F1/f1-05-error-of-the-rule.py", "function": "error_of_the_rule", "labels": ["fig:are-error-of-the-rule"], "sha256": "1c5e40413b879ccf6c32e7a95d80e3baca7dc621cdd41df718706e7aa9bf7a64", "kind": "graph", "alt": "The error of the work of a gas in joules against the number of strips, both axes logarithmic. Flat tops: a line that falls from 479 joules at 1 strip to 10 joules at 64 strips. Slanted tops: from 141 joules at 1 strip to 0.04 at 64, twice as steep. Parabolas: from 3.2 joules at 2 strips to 0.02 at 8, four times as steep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.29pt" height="188.92pt" viewBox="0 0 259.29 188.92">
 <!-- figure f1-05-last-strip from figs/F1/f1-05-last-strip.py, function last_strip; fig:are-last-strip -->
-<metadata id="m3-figure">{"name": "f1-05-last-strip", "source": "figs/F1/f1-05-last-strip.py", "function": "last_strip", "labels": ["fig:are-last-strip"], "sha256": "91260e91614c4780ed1b5e9681b88998c0f700e2de186c48ac4d4de5f6fd12e9", "kind": "drawing", "alt": "A rising curve. The area to the left of x is pale. Between x and x plus a step stands a new strip: a green box as high as the curve at x, and above it a dashed box up to the height of the curve at the end of the step."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-last-strip", "source": "figs/F1/f1-05-last-strip.py", "function": "last_strip", "labels": ["fig:are-last-strip"], "sha256": "e94f542e05020b3f0723800ade9dd79beb481e349e6e14d2b6979209c141a366", "kind": "drawing", "alt": "A rising curve. The area to the left of x is pale. Between x and x plus a step stands a new strip: a green box as high as the curve at x, and above it a dashed box up to the height of the curve at the end of the step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

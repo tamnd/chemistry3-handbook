@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.62pt" height="195.82pt" viewBox="0 0 280.62 195.82">
 <!-- figure f1-05-isotherm-work from figs/F1/f1-05-isotherm-work.py, function isotherm_work; fig:are-isotherm-work -->
-<metadata id="m3-figure">{"name": "f1-05-isotherm-work", "source": "figs/F1/f1-05-isotherm-work.py", "function": "isotherm_work", "labels": ["fig:are-isotherm-work"], "sha256": "1bd65fdecb473f1aed5a9dd68789e206dd9ff504662dca4bbb48286a63aa1c5d", "kind": "graph", "alt": "The pressure of one mole of gas at 25 degrees Celsius against its volume. It falls from 2.48 bar at 10 litres to 1.24 bar at 20 litres. The area between these volumes is green, 1718 joules. Two dashed lines at 2.48 and 1.24 bar are the tops of the rectangles that hold it, 2479 and 1239 joules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-isotherm-work", "source": "figs/F1/f1-05-isotherm-work.py", "function": "isotherm_work", "labels": ["fig:are-isotherm-work"], "sha256": "55433a5d090f357815e93263413d3ba9eb4f971115c5d64bc7e7d35635194a68", "kind": "graph", "alt": "The pressure of one mole of gas at 25 degrees Celsius against its volume. It falls from 2.48 bar at 10 litres to 1.24 bar at 20 litres. The area between these volumes is green, 1718 joules. Two dashed lines at 2.48 and 1.24 bar are the tops of the rectangles that hold it, 2479 and 1239 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.36pt" height="188.64pt" viewBox="0 0 372.36 188.64">
 <!-- figure f1-05-height-and-area from figs/F1/f1-05-height-and-area.py, function height_and_area; fig:are-height-and-area -->
-<metadata id="m3-figure">{"name": "f1-05-height-and-area", "source": "figs/F1/f1-05-height-and-area.py", "function": "height_and_area", "labels": ["fig:are-height-and-area"], "sha256": "0367261c1edd1d3bf6ad9dc1cfec26e18659a5e1efdaad11a82aefc13110cba7", "kind": "graph", "alt": "Two peaks against time. Peak A is 100 millivolts high and narrow, with readings every 2 seconds, and its area is 501 millivolt seconds. Peak B is 50 millivolts high and wider, with readings every 5 seconds, and its area is 627."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-height-and-area", "source": "figs/F1/f1-05-height-and-area.py", "function": "height_and_area", "labels": ["fig:are-height-and-area"], "sha256": "65f3b8b40727032cfd6ac6d0446ca77bd10e7ac24f9f39cfd915d65efd323f0f", "kind": "graph", "alt": "Two peaks against time. Peak A is 100 millivolts high and narrow, with readings every 2 seconds, and its area is 501 millivolt seconds. Peak B is 50 millivolts high and wider, with readings every 5 seconds, and its area is 627."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

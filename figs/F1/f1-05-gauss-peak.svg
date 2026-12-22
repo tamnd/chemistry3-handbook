@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="175.82pt" viewBox="0 0 302.16 175.82">
 <!-- figure f1-05-gauss-peak from figs/F1/f1-05-gauss-peak.py, function gauss_peak; fig:are-gauss-peak -->
-<metadata id="m3-figure">{"name": "f1-05-gauss-peak", "source": "figs/F1/f1-05-gauss-peak.py", "function": "gauss_peak", "labels": ["fig:are-gauss-peak"], "sha256": "a6d4d7fc72f1e5111283ce7618a3a24205ecbec83cd66e96e45146b329d7b75e", "kind": "graph", "alt": "A bell curve against the distance from its middle in units of sigma, from minus 4 to 4. It is as high as h. At one sigma from the middle it is 0.61 h high. At half height it is 2.355 sigma wide. A dashed triangle of the same height and the same width at half height lies close to it, and the curve has a little more area at its feet."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-gauss-peak", "source": "figs/F1/f1-05-gauss-peak.py", "function": "gauss_peak", "labels": ["fig:are-gauss-peak"], "sha256": "adb3499f3880e5c26aca8c15679356ab1896a0ba4783ba5f227cebf4a805c05c", "kind": "graph", "alt": "A bell curve against the distance from its middle in units of sigma, from minus 4 to 4. It is as high as h. At one sigma from the middle it is 0.61 h high. At half height it is 2.355 sigma wide. A dashed triangle of the same height and the same width at half height lies close to it, and the curve has a little more area at its feet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="153.39pt" viewBox="0 0 376.97 153.39">
 <!-- figure f1-05-steps-of-work from figs/F1/f1-05-steps-of-work.py, function the_steps_of_work; fig:are-steps-of-work -->
-<metadata id="m3-figure">{"name": "f1-05-steps-of-work", "source": "figs/F1/f1-05-steps-of-work.py", "function": "the_steps_of_work", "labels": ["fig:are-steps-of-work"], "sha256": "11ec76223137b81a18a62de18a27dacc27b4d0273844d419b24dcefec4ac5bdf", "kind": "graph", "alt": "Three times the falling pressure of a gas between 10 and 20 litres, with strips below the curve. One strip has 1239 joules, two strips have 1446 and ten have 1658. The more strips, the less room is left between them and the curve."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-steps-of-work", "source": "figs/F1/f1-05-steps-of-work.py", "function": "the_steps_of_work", "labels": ["fig:are-steps-of-work"], "sha256": "f0b7078da29ce8f65e21efcb8f016a2d87adf76b4ec94f61bdcf760c77593676", "kind": "graph", "alt": "Three times the falling pressure of a gas between 10 and 20 litres, with strips below the curve. One strip has 1239 joules, two strips have 1446 and ten have 1658. The more strips, the less room is left between them and the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.43pt" height="200.62pt" viewBox="0 0 297.43 200.62">
 <!-- figure f1-05-substitution from figs/F1/f1-05-substitution.py, function substitution; fig:are-substitution -->
-<metadata id="m3-figure">{"name": "f1-05-substitution", "source": "figs/F1/f1-05-substitution.py", "function": "substitution", "labels": ["fig:are-substitution"], "sha256": "a8693d55fb948c6dd68a5c8be93570286d5291d8ac08387ee0f2cc818c67fab2", "kind": "graph", "alt": "A current that falls from 0.50 ampere, with two scales below it. The upper scale has the time from 0 to 1800 seconds, the lower one the same time in units of 600 seconds, from 0 to 3. One strip is marked. It goes from 480 to 600 seconds, and on the lower scale from 0.8 to 1.0."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-substitution", "source": "figs/F1/f1-05-substitution.py", "function": "substitution", "labels": ["fig:are-substitution"], "sha256": "315bc558e35fc67b03d22cda51737f95ce1dbd490367ca505da4ab0503f59210", "kind": "graph", "alt": "A current that falls from 0.50 ampere, with two scales below it. The upper scale has the time from 0 to 1800 seconds, the lower one the same time in units of 600 seconds, from 0 to 3. One strip is marked. It goes from 480 to 600 seconds, and on the lower scale from 0.8 to 1.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
