@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="100.68pt" viewBox="0 0 378.71 100.68">
 <!-- figure f3-09-residuals-four-shapes from figs/F3/f3-09-residuals-four-shapes.py, function four_shapes; fig:fit-residuals-four-shapes -->
-<metadata id="m3-figure">{"name": "f3-09-residuals-four-shapes", "source": "figs/F3/f3-09-residuals-four-shapes.py", "function": "four_shapes", "labels": ["fig:fit-residuals-four-shapes"], "sha256": "e1224780f451d59058f3f4a345f95d64f62c5c4b60c4f22bd08fd8f8d80b8734", "kind": "graph", "alt": "Four simulated graphs of residuals. The first has points on both sides of zero in no order. In the second they form a bow, low at the ends and high in the middle. In the third they spread out to the right like a fan. In the fourth one point stands far above all others."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-residuals-four-shapes", "source": "figs/F3/f3-09-residuals-four-shapes.py", "function": "four_shapes", "labels": ["fig:fit-residuals-four-shapes"], "sha256": "0cbbffd20b7cf4a2fafab6bc572cbde8a59ffb70554ecadec4dbd2be8ab52404", "kind": "graph", "alt": "Four simulated graphs of residuals. The first has points on both sides of zero in no order. In the second they form a bow, low at the ends and high in the middle. In the third they spread out to the right like a fan. In the fourth one point stands far above all others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

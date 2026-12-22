@@ -62,6 +62,19 @@ def again(f):
         assert abs(mine - other) <= 1e-6 * max(abs(mine), 1e-3), (mine, other)
 
 
+def wfit(xs, ys, us):
+    """The best line when the points have unequal uncertainties: each square is divided by the square of its own u."""
+    w = [1 / u ** 2 for u in us]
+    whole = sum(w)
+    xm, ym = (sum(p * v for p, v in zip(w, vs, strict=True)) / whole for vs in (xs, ys))
+    sxx = sum(p * (x - xm) ** 2 for p, x in zip(w, xs, strict=True))
+    b = sum(p * (x - xm) * y for p, x, y in zip(w, xs, ys, strict=True)) / sxx
+    f = SimpleNamespace(xm=xm, ym=ym, b=b, a=ym - b * xm, ub=1 / math.sqrt(sxx), ua=math.sqrt(1 / whole + xm * xm / sxx))
+    q = np.polyfit(xs, ys, 1, w=[1 / u for u in us])                  # the second way
+    assert abs(q[0] - f.b) < 1e-8 * abs(f.b) + 1e-9 and abs(q[1] - f.a) < 1e-6
+    return f
+
+
 def near(value, printed, digits):
     """True if the value rounds to the printed number with so many digits after the point."""
     return abs(value - printed) <= 0.5000001 * 10.0 ** -digits
@@ -92,6 +105,9 @@ assert near(square_sum(HAND_X, HAND_Y, 0, 1.4), 296.8, 1)
 CLOCK = fit(MG, MEANS)
 assert near(CLOCK.b, 1.448, 3) and near(CLOCK.ub, 0.079, 3) and near(CLOCK.a, -7.7, 1) and near(CLOCK.ua, 8.1, 1)
 assert near(CLOCK.u, 7.9, 1) and near(CLOCK.r2, 0.991, 3)
+# If the scatter of a time is 5 percent of the time, the short times get more weight.
+SHARE = wfit(HAND_X, HAND_Y, [0.05 * v for v in HAND_Y])
+assert near(SHARE.b, 1.57, 2) and near(SHARE.ub, 0.07, 2) and near(SHARE.a, -18.2, 1) and near(SHARE.ua, 4.3, 1)
 TEN = fit([x for x in MG for _ in range(2)], [t for pair in TIMES for t in pair])
 assert near(TEN.b, CLOCK.b, 6) and near(TEN.a, CLOCK.a, 5) and near(TEN.ub, 0.082, 3)
 
@@ -155,5 +171,5 @@ def dots(f, xs, ys, color=READ, r=2.4, **kw):
 
 
 __all__ = ["ANSCOMBE", "CLOCK", "CYL", "CYLINDER", "CYL_S", "ENDS_A", "ENDS_B", "FOUR", "FRACTION", "HAND", "HAND_X", "HAND_Y",
-           "LINE", "MEANS", "MG", "ORDER", "RATIO", "READ", "REST", "RUNS", "SO2", "TEN", "TIMES", "VOLT", "VOLT_E",
-           "VOLT_T", "dots", "drops", "fit", "frame", "near", "square_sum", "straight", "tint"]
+           "LINE", "MEANS", "MG", "ORDER", "RATIO", "READ", "REST", "RUNS", "SHARE", "SO2", "TEN", "TIMES", "VOLT", "VOLT_E",
+           "VOLT_T", "dots", "drops", "fit", "frame", "near", "square_sum", "straight", "tint", "wfit"]

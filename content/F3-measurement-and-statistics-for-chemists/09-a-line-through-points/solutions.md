@@ -31,3 +31,24 @@ title: Solutions
 3. It is zero. The ten points at $x = 8$ only fix the height of the line there, at their mean. The far point fixes the rest, so the line goes through it exactly.
 4. The instrument may have drifted during the work. Since the concentration rose with time, she cannot tell a curve from a drift. She should have measured the standards in a mixed order, or some of them again at the end.
 :::
+
+::: answer chk:reading-back
+1. $x_0 = (0.42 - 0.02)/0.10 = 4.0$ mg/L. The reading brings $0.005/0.10 = 0.05$ mg/L.
+2. Here $u/B = 0.2$ mg/L, $\bar{x} = 6$ and $S_{xx} = 40$. At 6 mg/L: $0.2\sqrt{1 + 1/5} = 0.22$ mg/L. At 12 mg/L: $0.2\sqrt{1 + 1/5 + 36/40} = 0.29$ mg/L. The second one lies beyond the last standard, where no point tests the line.
+3. The piece of the line stays, $1/N$ and the distance term. So does each error that all readings share, such as a slow change of the sample.
+4. Dilute it by a known factor so that it falls between the standards, best near their mean. Read it again, and multiply the result by the factor. Or make a stronger standard, and test with the residuals that the line still holds there.
+:::
+
+::: answer chk:what-r-squared-says
+1. $r^2 = 1 - 2/50 = 0.96$. In the other unit both sums are a million times as large, so $r^2$ is the same.
+2. You cannot tell from $r^2$. Anna's range is ten times as long, and this raises her $r^2$ also if she reads worse. With evenly spaced standards and the same scatter, Binh's rest would be 100 times as large a part of the total as Anna's. It is only four times as large, so Binh's readings scatter less. Ask for the scatter $u$ of both, and for the residuals.
+3. All $y_i$ are equal to their mean, so the total is zero, and the formula says $0/0$. There was nothing for the line to take away, so the question has no answer. The line is still perfect.
+4. The first part, $S_{xx}B^2$, grows with $B^2$, and the rest stays the same. So the rest is a smaller part of the total, and $r^2$ is larger.
+:::
+
+::: answer chk:where-to-put-the-points
+1. Even spacing: the distances from 5 are 5, 3, 1, 1, 3, 5, so $S_{xx} = 70$ and $u_B = 0.120\,u$. Three at each end: $S_{xx} = 6 \times 25 = 150$ and $u_B = 0.082\,u$.
+2. The mean is 19.2, so the point at 100 is 81 out and the others 14 to 18. Its square is 6534 of the 7851 units of $S_{xx}$, and the slope is almost its reading divided by its amount. If it is 3 percent too high, the slope is about 3 percent too high, and the small standards cannot correct it.
+3. The third has the weight $1/2^2 = 1/4$.
+4. Each of them, if you take the readings in a mixed order and write the order down. Then draw the residuals against the order. If you go from small to large, the drift goes into the slope, and no plan shows it.
+:::

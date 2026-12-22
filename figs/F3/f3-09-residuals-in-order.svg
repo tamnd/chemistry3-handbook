@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.97pt" height="148.93pt" viewBox="0 0 358.97 148.93">
 <!-- figure f3-09-residuals-in-order from figs/F3/f3-09-residuals-in-order.py, function in_order; fig:fit-residuals-in-order -->
-<metadata id="m3-figure">{"name": "f3-09-residuals-in-order", "source": "figs/F3/f3-09-residuals-in-order.py", "function": "in_order", "labels": ["fig:fit-residuals-in-order"], "sha256": "3e5320a83b83d5d6b91aa266b404887b1fe14f21d50922983304e565d8907ef0", "kind": "graph", "alt": "Fifty residuals in thousandths of a ratio, in five groups of ten runs, one group for each cylinder. The points scatter between -4 and +4 on both sides of zero. A short bar marks the mean of each group; all five lie within 1.1 of zero."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-residuals-in-order", "source": "figs/F3/f3-09-residuals-in-order.py", "function": "in_order", "labels": ["fig:fit-residuals-in-order"], "sha256": "c5b64dfee6ab5e2981a57f2555f59e5b9227de276e1d6be60ee494f6ab5ada66", "kind": "graph", "alt": "Fifty residuals in thousandths of a ratio, in five groups of ten runs, one group for each cylinder. The points scatter between -4 and +4 on both sides of zero. A short bar marks the mean of each group; all five lie within 1.1 of zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
