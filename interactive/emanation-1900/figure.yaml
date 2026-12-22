@@ -23,13 +23,13 @@ readout:
 say:
   far:
     en: "Change the half-life until the distance is as small as it can be. Look at the paper on the right: it shows a wrong slope at once."
-    vi: "Hãy đổi chu kỳ bán rã cho đến khi khoảng cách nhỏ nhất có thể. Nhìn giấy bên phải: nó cho thấy ngay độ dốc sai."
+    vi: "Hãy đổi chu kì bán rã cho đến khi khoảng cách nhỏ nhất có thể. Nhìn giấy bên phải: nó cho thấy ngay độ dốc sai."
   best:
     en: "Without a rest current you cannot come nearer than this. The value of today is 55.8 s. Now try a small rest current."
     vi: "Không có dòng điện dư thì không thể gần hơn nữa. Giá trị ngày nay là 55,8 s. Bây giờ hãy thử một dòng điện dư nhỏ."
   rest:
     en: "With a rest current the best half-life is shorter. More than one pair of numbers fits well, so the points cannot decide between them."
-    vi: "Khi có dòng điện dư, chu kỳ bán rã tốt nhất ngắn hơn. Có nhiều cặp số khớp tốt, nên các điểm không thể quyết định giữa chúng."
+    vi: "Khi có dòng điện dư, chu kì bán rã tốt nhất ngắn hơn. Có nhiều cặp số khớp tốt, nên các điểm không thể quyết định giữa chúng."
 checks:
   - in: {half: 50, rest: 0}
     out: {height: 1.334761433895886, miss: 35.87557436314097, say: far}

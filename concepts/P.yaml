@@ -61,6 +61,7 @@
 - id: limiting-reagent
   term:
     en: limiting reagent
+    vi: chất phản ứng hết
   forms:
     en: [limiting reagents, limiting reactant, limiting reactants]
   home: P1/03-who-runs-out-first/02-the-smallest-quotient
@@ -512,6 +513,7 @@
 - id: extent-of-reaction
   term:
     en: extent of reaction
+    vi: độ tiến triển của phản ứng
   forms:
     en: [extent, extents]
   home: P2/01-what-does-an-equation-promise/04-one-number-runs-it
