@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="147.67pt" viewBox="0 0 302.5 147.67">
 <!-- figure f4-13-double-dose from figs/F4/f4-13-double-dose.py, function double_dose; fig:wor-double-dose -->
-<metadata id="m3-figure">{"name": "f4-13-double-dose", "source": "figs/F4/f4-13-double-dose.py", "function": "double_dose", "labels": ["fig:wor-double-dose"], "sha256": "79f59750ae5ff51b7993b886a757a85657374a3d873293f4e67a46ed3fecb31c", "kind": "graph", "alt": "Three bars in milligrams. The tablets by themselves 3000, the cold remedy by itself 2600, both together 5600. A line stands at 4000, and only the third bar goes over it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-double-dose", "source": "figs/F4/f4-13-double-dose.py", "function": "double_dose", "labels": ["fig:wor-double-dose"], "sha256": "5ecea0d258f519445911f92861f2cc7fb353e36e142e976b05433638005a9383", "kind": "graph", "alt": "Three bars in milligrams. The tablets by themselves 3000, the cold remedy by itself 2600, both together 5600. A line stands at 4000, and only the third bar goes over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
