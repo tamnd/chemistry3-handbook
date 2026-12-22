@@ -1,0 +1,48 @@
+# F4, chapter 3. A sample of 2.00 g of Epsom salt. The reader chooses a count of water for the formula and drives the
+# molecules out. The band is the loss that was measured, 51.4 with an uncertainty of 1.9 percent (Ruiz-Agudo and
+# co-authors 2007). The still picture is figs/F4/f4-03-hydrate-balance.py.
+inputs:
+  - key: n
+    label: {en: "Waters in your formula", vi: "Số phân tử nước trong công thức của bạn"}
+    min: 1
+    max: 10
+    step: 1
+    start: 6
+  - key: k
+    label: {en: "Waters driven out", vi: "Số phân tử nước đã bị đuổi ra"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Mass that is left of 2.00 g", vi: "Khối lượng còn lại từ 2,00 g"}
+    unit: "g"
+    digits: 2
+  - key: loss
+    label: {en: "Loss of mass", vi: "Phần khối lượng mất đi"}
+    unit: "%"
+    digits: 1
+say:
+  wet:
+    en: "Now {loss} percent is gone, and some water is still inside. Drive out the rest."
+    vi: "Đã mất {loss} phần trăm, và vẫn còn nước bên trong. Hãy đuổi hết phần còn lại."
+  low:
+    en: "All the water is out, and the loss is only {loss} percent. The measured loss is larger. Take a larger count."
+    vi: "Nước đã ra hết, nhưng chỉ mất {loss} phần trăm. Kết quả đo lớn hơn. Hãy chọn số phân tử lớn hơn."
+  high:
+    en: "Your formula loses {loss} percent, and that is more than the measured loss. Take a smaller count."
+    vi: "Công thức của bạn mất {loss} phần trăm, nhiều hơn kết quả đo. Hãy chọn số phân tử nhỏ hơn."
+  fits:
+    en: "The loss of {loss} percent lies in the measured band, and {left} g is left. No other whole number does this."
+    vi: "Phần mất đi, {loss} phần trăm, nằm trong dải đo được, và còn lại {left} g. Không số nguyên nào khác cho kết quả này."
+# By hand: 7 x 18.015 / 246.466 = 0.51165; 2.00 x 120.361 / 246.466 = 0.977; 6 x 18.015 / 228.451 = 0.47314.
+checks:
+  - in: {n: 7, k: 7}
+    out: {left: 0.9766945542184318, loss: 51.16527228907841, say: fits}
+  - in: {n: 6, k: 6}
+    out: {left: 1.053713925524511, loss: 47.31430372377446, say: low}
+  - in: {n: 8, k: 10}
+    out: {left: 0.9101674600443888, loss: 54.49162699778056, say: high}
+  - in: {n: 7, k: 0}
+    out: {left: 2, loss: 0, say: wet}

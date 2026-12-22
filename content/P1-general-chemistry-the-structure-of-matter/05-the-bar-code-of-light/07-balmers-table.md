@@ -53,7 +53,7 @@ Do your own work first. We computed the numbers below with a short program.
 Each dot is $\lambda_\infty$ from one line of hydrogen. On the left are the numbers as they were printed. On the right each observer is corrected with his own calcium line. The dashed line is the value of today, 364.60 nm.
 :::
 
-- **The stars.** Huggins gives 364.45, 364.47, 364.32 and 364.30 nm. Perhaps all his numbers came out too small, as those of Ditscheiner did. Or perhaps the rule fails a little for large $n$. The table has no calcium line of Huggins, so it cannot decide. The lines of today can: for $n = 7$, 8 and 9 they give 364.60 each time. The rule does not fail there.
+- **The stars.** Huggins gives 364.45, 364.47, 364.32 and 364.30 nm. Perhaps all his numbers came out too small, as those of Ditscheiner did. Or perhaps the rule fails a little for large $n$. The table has no calcium line of Huggins, so it cannot decide. The lines of today can: for $n = 7$, 8 and 9 they give 364.60 each time. The rule does not fail there. We did not look up $n = 10$ and 11, where Huggins is lowest. A table of today closes this gap, and you can do it.
 
 Two kinds of error were in this table. One kind moves each line by itself, and more lines make it smaller. The other kind moves all lines of one observer together, and no number of lines helps against it. You need a line whose place you know. A chemist who sets a balance to a known mass, or a spectrometer to a known lamp, does step 5 every day.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.51pt" height="143.7pt" viewBox="0 0 252.51 143.7">
 <!-- figure f1-04-square-strips from figs/F1/f1-04-square-strips.py, function square_strips; fig:slo-square-strips -->
-<metadata id="m3-figure">{"name": "f1-04-square-strips", "source": "figs/F1/f1-04-square-strips.py", "function": "square_strips", "labels": ["fig:slo-square-strips"], "sha256": "50e859ec56aadf5004947fe51c9b5124a759d36c0313622c067ad3689f3dc550", "kind": "drawing", "alt": "A square with the side x. On its right side and on its upper side lies a strip with the length x and the width delta x. Where the two strips meet there is a small square with the side delta x."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-square-strips", "source": "figs/F1/f1-04-square-strips.py", "function": "square_strips", "labels": ["fig:slo-square-strips"], "sha256": "c22d072a776b2d7ad33a43a85725a25f6cc963a10f1db52bd09d128d44746478", "kind": "drawing", "alt": "A square with the side x. On its right side and on its upper side lies a strip with the length x and the width delta x. Where the two strips meet there is a small square with the side delta x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

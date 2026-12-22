@@ -68,6 +68,14 @@ One step away from the top of the hill a third is left, and two steps away 4 per
 
 The capacity is a slope, so use it for small changes only. For large ones go back to the millimoles and the ratio. How much acid takes an equal mixture down one whole step? Then the ratio must be 1 to 10. Of 22 parts, half and half is 11 and 11, and in the end it is 2 and 20. So 9 of the 11 parts of the base are gone. When the pH has moved by one step, four fifths of the buffer are used up, and the break is near.
 
+::: simulation sim:buf-titrate (The break in your own beaker) {sim=titrate}
+The program lets an acid or a base run into a beaker, and it writes the pH and the capacity on the way. The solid line of @fig:buf-duel-curves is `-acid ethanoic:0.20:0:4.76 -strong 0.10 -volume 100 -base -1 -to 12`. Here `-strong` is the sodium that came with the salt, and each millilitre from the burette brings one millimole of strong acid.
+
+- Put in more base than acid, with `-strong 0.15`. Guess first: does the break come sooner or later? Is the capacity at the start larger or smaller?
+- Take ten times less of both partners, with `-acid ethanoic:0.02:0:4.76 -strong 0.01`. What happens to the pH at the start, and what to the break?
+- Take another pair with the same amounts, `-acid boric:0.20:0:9.24`. The start moves. Does the break move too?
+:::
+
 ::: check chk:how-much
 1. Buffer P has \qty{5}{mmol} of each partner in 50 mL. Buffer Q has \qty{5}{mmol} of each in 500 mL. Each gets \qty{1}{mmol} of strong acid. Which pH moves more? And which one has the larger $\beta$?
 2. A beaker holds \qty{8}{mmol} of $\ce{HA}$ and \qty{2}{mmol} of $\ce{A-}$. How much strong base can it take before it breaks, and how much strong acid?

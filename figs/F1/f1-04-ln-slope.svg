@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="142.88pt" viewBox="0 0 377.1 142.88">
 <!-- figure f1-04-ln-slope from figs/F1/f1-04-ln-slope.py, function ln_slope; fig:slo-ln-slope -->
-<metadata id="m3-figure">{"name": "f1-04-ln-slope", "source": "figs/F1/f1-04-ln-slope.py", "function": "ln_slope", "labels": ["fig:slo-ln-slope"], "sha256": "1a4f9a582c3832211c87e6c19af77d5778d755845844dbbfa6d47b100be79637", "kind": "graph", "alt": "Two graphs. The first is e to the y against y, with the point at y equal to 1 and height 2.72. The triangle below its touching line has the run 1 and the rise 2.72. The second is the same curve with its axes exchanged, ln x against x. The triangle at the point 2.72 has the run 2.72 and the rise 1, so its slope is 1 over 2.72."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-ln-slope", "source": "figs/F1/f1-04-ln-slope.py", "function": "ln_slope", "labels": ["fig:slo-ln-slope"], "sha256": "57620a34c210c3eb60d1d29151d5f5b0893bdcf555fdda751d0da736e0ebdfdd", "kind": "graph", "alt": "Two graphs. The first is e to the y against y, with the point at y equal to 1 and height 2.72. The triangle below its touching line has the run 1 and the rise 2.72. The second is the same curve with its axes exchanged, ln x against x. The triangle at the point 2.72 has the run 2.72 and the rise 1, so its slope is 1 over 2.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

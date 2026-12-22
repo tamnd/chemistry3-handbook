@@ -26,4 +26,5 @@ def growing_histogram(cs):
         c.polygon([(last - 0.5, h - 1), (last + 0.5, h - 1), (last + 0.5, h), (last - 0.5, h)], fill=MEAN, color=MEAN,
                   width=0.5)
         c.text(f(62, 1.1 * top), "how many", pos="right", gap=0)
+        c.text(f(72, -0.27 * top), "magnesium, percent", gap=0)
         c.caption = f"after {n} results"

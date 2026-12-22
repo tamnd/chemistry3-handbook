@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.17pt" height="125.37pt" viewBox="0 0 375.17 125.37">
 <!-- figure f3-03-balance-point from figs/F3/f3-03-balance-point.py, function balance_point; fig:sca-balance-point -->
-<metadata id="m3-figure">{"name": "f3-03-balance-point", "source": "figs/F3/f3-03-balance-point.py", "function": "balance_point", "labels": ["fig:sca-balance-point"], "sha256": "32682d415699531ef0a7ec364a817cfc5e9b6753a0c891ce4a905de441c763d7", "kind": "drawing", "alt": "A ruler from 0.064 to 0.083 percent with five equal weights on it, at 0.066, 0.068, 0.069 and two at 0.071. It balances on a knife edge at the mean, 0.069. Below, one of the weights at 0.071 has moved out to 0.081, and the knife edge has moved to 0.071 to keep the balance."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-balance-point", "source": "figs/F3/f3-03-balance-point.py", "function": "balance_point", "labels": ["fig:sca-balance-point"], "sha256": "b45f1ea04e40898b39dc270784506afc818142e4151fa1c1e8ddc22ec06cab95", "kind": "drawing", "alt": "A ruler from 0.064 to 0.083 percent with five equal weights on it, at 0.066, 0.068, 0.069 and two at 0.071. It balances on a knife edge at the mean, 0.069. Below, one of the weights at 0.071 has moved out to 0.081, and the knife edge has moved to 0.071 to keep the balance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

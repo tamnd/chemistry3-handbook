@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:surfaces
 1. The atoms of the top row with an empty place are the catalyst. CO on the metal and O on the metal are intermediates. The steps are $\ce{CO} + * \to \ce{CO}*$ twice, then $\ce{O2} + 2* \to 2\,\ce{O}*$, and $\ce{CO}* + \ce{O}* \to \ce{CO2} + 2*$ twice. In the sum all stars and all intermediates cancel, and $\ce{2 CO + O2 -> 2 CO2}$ is left.
-2. With $b = 1$ the rate goes as $o/(2 + o)^2$. This is 0.080, 0.111, 0.125 and 0.111. The best of the four is $o = 2$, which is $1 + b$. The law treats the two guests alike.
+2. With $b = 1$ the rate goes as $o/(2 + o)^2$. This is 0.080, 0.111, 0.125 and 0.111. The best of the four is $o = 2$, which is $1 + b$. This is a feature of the model, which treats the two guests alike. On a real metal much oxygen blocks the CO far less.
 3. Nothing gets lost, and nearly nothing works. In a sheet almost all atoms are inside, where no gas comes. The converter needs the same metal in small grains.
 4. Give each metal more of the gas. A metal that holds too weakly is nearly empty, so twice the gas gives about twice the rate. A metal that holds too strongly is already full, and more gas changes hardly anything.
 :::

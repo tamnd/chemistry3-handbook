@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.2pt" height="124.97pt" viewBox="0 0 374.2 124.97">
 <!-- figure p2-10-common-ion-slide from figs/P2/p2-10-common-ion-slide.py, function slide; fig:sto-common-ion-slide -->
-<metadata id="m3-figure">{"name": "p2-10-common-ion-slide", "source": "figs/P2/p2-10-common-ion-slide.py", "function": "slide", "labels": ["fig:sto-common-ion-slide"], "sha256": "8f2582a98ca7f0bd38e5607798a6eab047acf7af448198d7530a194ff125b88d", "kind": "graph", "alt": "A map with chloride on the flat axis from 0 to 60 and silver on the upright axis from 0 to 20, in millionths of a mole in a litre. The glass starts on the curve at 13 and 13. An arrow goes right by 30, away from the curve. A second arrow goes down and left at 45 degrees to the curve, at 35 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-common-ion-slide", "source": "figs/P2/p2-10-common-ion-slide.py", "function": "slide", "labels": ["fig:sto-common-ion-slide"], "sha256": "309b8085d74d1f24f66b0d3622dfa22403dcd3e817131fca8e7210b27e0828f0", "kind": "graph", "alt": "A map with chloride on the flat axis from 0 to 60 and silver on the upright axis from 0 to 20, in millionths of a mole in a litre. The glass starts on the curve at 13 and 13. An arrow goes right by 30, away from the curve. A second arrow goes down and left at 45 degrees to the curve, at 35 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -193,14 +193,14 @@ For ethanoic acid $K_\mathrm{a} = 1.74\times10^{-5}$, so $c = 3.5\times10^{-5}$ 
 :::
 
 ::: answer exr:pro-same-ph-three-acids
-0.0010, 0.0024 and 0.059 mol/L. For ammonium chloride 1800 mol/L, and no such solution exists.
+0.0010, 0.0065 and 0.059 mol/L. For ammonium chloride 1800 mol/L, and no such solution exists.
 :::
 
 ::: solution exr:pro-same-ph-three-acids
 Now $h = 0.0010$ is given, and $c$ is the unknown. From $K_\mathrm{a} = h^2/(c - h)$ follows $c = h + h^2/K_\mathrm{a}$.
 
 - Hydrochloric acid: \qty{0.0010}{mol/L}, because all of it splits.
-- Hydrogen fluoride, $K_\mathrm{a} = 6.9\times10^{-4}$: $0.0010 + 0.00145 = 0.0024$ mol/L.
+- Methanoic acid, $K_\mathrm{a} = 1.8\times10^{-4}$: $0.0010 + 0.0055 = 0.0065$ mol/L.
 - Ethanoic acid: $0.0010 + 0.0575 = 0.059$ mol/L.
 - Ammonium chloride: $10^{-6}/5.6\times10^{-10} = 1800$ mol/L. A litre of pure water has only 55 mol of molecules, so this solution does not exist. An acid as weak as this never gets you to pH 3.
 :::

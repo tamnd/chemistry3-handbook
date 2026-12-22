@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.86pt" height="175.15pt" viewBox="0 0 298.86 175.15">
 <!-- figure f1-04-rise-and-run from figs/F1/f1-04-rise-and-run.py, function rise_and_run; fig:slo-rise-and-run -->
-<metadata id="m3-figure">{"name": "f1-04-rise-and-run", "source": "figs/F1/f1-04-rise-and-run.py", "function": "rise_and_run", "labels": ["fig:slo-rise-and-run"], "sha256": "107eba7d13e09eda69eccbc01021f1910cbf46b37fcde28d989df2a33d68279a", "kind": "graph", "alt": "The angle of the light against the time for the first five readings after the mixing. A straight line joins the readings at 15 and at 60 minutes. Under it a triangle has a level side of 45 minutes and an upright side that goes down by 8.00 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-rise-and-run", "source": "figs/F1/f1-04-rise-and-run.py", "function": "rise_and_run", "labels": ["fig:slo-rise-and-run"], "sha256": "53271efb9c6ea56a709d32c8ad0d492833d2077812e81f367e2a443d62c5077f", "kind": "graph", "alt": "The angle of the light against the time for the first five readings after the mixing. A straight line joins the readings at 15 and at 60 minutes. Under it a triangle has a level side of 45 minutes and an upright side that goes down by 8.00 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

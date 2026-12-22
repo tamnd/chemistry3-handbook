@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.98pt" height="91.35pt" viewBox="0 0 364.98 91.35">
 <!-- figure p2-10-gypsum-gap from figs/P2/p2-10-gypsum-gap.py, function gypsum; fig:sto-gypsum-gap -->
-<metadata id="m3-figure">{"name": "p2-10-gypsum-gap", "source": "figs/P2/p2-10-gypsum-gap.py", "function": "gypsum", "labels": ["fig:sto-gypsum-gap"], "sha256": "c3a4e461cc01bd616513c04e076deafcd37e594e022c3b8c1e955437b5e12fb2", "kind": "graph", "alt": "Four flat bars on an axis from 0 to 18 millimoles in a litre. The simple law gives 5.1. With the crowd it is 10.5. With the crowd and the pairs it is 15.7, of which 5.2 are pairs. Measured are 15.4."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-gypsum-gap", "source": "figs/P2/p2-10-gypsum-gap.py", "function": "gypsum", "labels": ["fig:sto-gypsum-gap"], "sha256": "08ec1c1ec91c6e7c1d1739c17b60a26cc97999064973f4d05b7dddfc682d7366", "kind": "graph", "alt": "Four flat bars on an axis from 0 to 18 millimoles in a litre. The simple law gives 5.1. With the crowd it is 10.5. With the crowd and the pairs it is 15.7, of which 5.2 are pairs. Measured are 15.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

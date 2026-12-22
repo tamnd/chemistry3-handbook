@@ -283,6 +283,11 @@
   unit: 1
   home: P2/09-the-mixture-that-refuses-to-change
 - symbol: s
+  name: concentration of dissolved carbon dioxide in an open buffer, divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: P2/09-the-mixture-that-refuses-to-change
+- symbol: s
   name: solubility, divided by 1 mol/L
   dim: 1
   unit: 1
@@ -361,4 +366,9 @@
   name: alkalinity without borate and the ions of water, divided by 1 mol/kg
   dim: 1
   unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: L
+  name: length of a record, in years
+  dim: T
+  unit: s
   home: P2/13-one-glass-of-sea-water

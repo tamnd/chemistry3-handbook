@@ -24,7 +24,7 @@ $$ -zFE = -zFE^\circ + RT\ln Q_\mathrm{r}. $$
 Divide by $-zF$, and the law below stands there.
 :::
 
-::: law law:ele-nernst (The Nernst equation) {lean="none: a law of nature; the derivation starts from the Gibbs energy of a mixture"}
+::: law law:ele-nernst (The Nernst equation) {evidence=lab:ele-bates-bower lean="none: a law of nature; the derivation starts from the Gibbs energy of a mixture"}
 A cell whose reaction moves $z$ electrons and has the quotient $Q_\mathrm{r}$ shows, while no current flows,
 $$ E = E^\circ - \frac{RT}{zF}\ln Q_\mathrm{r}. $$ {#eq:ele-nernst}
 At 25 °C this is $E = E^\circ - \dfrac{\qty{0.05916}{V}}{z}\log Q_\mathrm{r}$.
@@ -99,7 +99,7 @@ The factor $RT/F$ has a temperature in it. At 37 °C a unit of pH is 61.5 mV, so
 
 ## The coins again {#sec:ele-coins}
 
-In the opening a layer of zinc, wet card and copper gave a little more than 0.6 V, and Section 11.4 could not say why. The card is not a standard solution. Now we can correct for that.
+In the opening a layer of zinc, wet card and copper gave a little more than 0.6 V, and @sec:the-potential-table could not say why. The card is not a standard solution. Now we can correct for that.
 
 ::: estimate est:ele-coins (The rungs in a wet card)
 Take pH 3 for salt water with a splash of vinegar. The zinc ions come only from the coin itself, so guess $10^{-4}$ mol/L of them. The half of hydrogen then stands at
@@ -109,7 +109,7 @@ $$ \qty{-0.762}{V} + \frac{\qty{0.05916}{V}}{2} \times (-4) = \qty{-0.880}{V}. $
 The difference is \qty{0.70}{V}.
 :::
 
-Is a guess good enough here? If it is wrong by a factor of ten, the answer moves by 30 mV. So $\ce{H+}$ can explain a layer of 0.6 V, with a little lost on the way. Oxygen could give 1.93 V, as @fig:ele-coin-rungs shows, and the coins never come near it. That does not say that oxygen takes no electrons at all. It is slow at a copper surface, and a slow half cannot set the voltage by itself.
+Are guesses good enough here? A factor of ten in the zinc ions moves the answer by 30 mV, and a factor of ten in $\ce{H+}$ by 59 mV. A third guess is hidden: we took hydrogen of 1 bar at the copper, as if its bubbles had pushed the air away. Still, $\ce{H+}$ can explain a layer of 0.6 V, with a little lost on the way. Oxygen could give 1.93 V, as @fig:ele-coin-rungs shows, and the coins never come near it. That does not say that oxygen takes no electrons at all. It is slow at a copper surface, and a slow half cannot feed a lamp by itself. A meter takes far less current than a lamp, so @lab:ele-four-cups puts the claim of $\ce{H+}$ to a test.
 
 ::: figure fig:ele-coin-rungs {fig=p2-11-coin-rungs width=0.8}
 Three rungs of the ladder, for 1 mol/L and for the wet card with pH 3 and a guess of $10^{-4}$ mol/L of zinc ions. Minus is at the top.
@@ -124,4 +124,4 @@ One clue from the museum is left. The lamp grows faint while the card dries, and
 4. The cell is flat. Do zinc atoms still go into the solution?
 :::
 
-So a voltage from a table and a voltage on a meter differ by a logarithm. This can be turned around: measure at several concentrations, take the logarithm away, and you get the number for the table. Bates and Bower did it, and their readings are waiting for you after the coins.
+So a voltage from a table and a voltage on a meter differ by a logarithm. This can be turned around: measure at several concentrations, take the logarithm away, and you get the number for the table. Bates and Bower did it, and you can repeat it with their readings in @lab:ele-bates-bower.

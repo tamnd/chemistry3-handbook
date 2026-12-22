@@ -7,4 +7,4 @@ year: 2024
 url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
 accessed: 2026-12-22
 open: true
-note: The mass of the whole atmosphere, the mean molar mass of the air and the gases in it.
+note: The mass of the whole atmosphere, its scale height of 8.5 km (so it halves in 5.9 km), the mean molar mass of the air and the gases in it, the mass of the hydrosphere and the radius of the Earth.

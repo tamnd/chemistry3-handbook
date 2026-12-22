@@ -10,7 +10,7 @@ Your eye tells red from pink, and a phone gives the colour a number. How well ca
 
 Write two predictions before you start. Cup 3 has ten times as much vinegar as cup 4, so its pH is lower by ______. My answer for the unknown cup will be right within ______ of a pH step.
 
-::: lab lab:pro-cabbage-ladder (Twelve cups and one unknown) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, fruit 100 g, vinegar 25 mL 5 %, sparkling-water 45 mL, baking-soda 5 g, citric-acid 2.5 g 5 %, washing-soda 2.5 g 5 %, water, coffee-filter 1 piece, ph-paper 20 pieces, syringe 4 pieces, gloves 2 pieces, safety-glasses 1 piece"}
+::: lab lab:pro-cabbage-ladder (Twelve cups and one unknown) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, fruit 100 g, vinegar 25 mL 5 %, sparkling-water 45 mL, baking-soda 5 g, citric-acid 2.5 g 5 %, washing-soda 2.5 g 5 %, water, coffee-filter 1 piece, ph-paper 20 pieces, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
 
 Take two hours. The juice needs half an hour, the cups an hour, and the picture must follow at once.
 
@@ -18,7 +18,7 @@ Take two hours. The juice needs half an hour, the cups an hour, and the picture 
 
 The pictogram is the exclamation mark. It stands for two powders, washing soda and citric acid. Both irritate the eyes, as powder and in water.
 
-- **Wear:** safety glasses the whole time, and gloves from the first powder to the last rinse. The juice stains cloth.
+- **Wear:** everybody at the table, the adult too, wears safety glasses the whole time, and gloves from the first powder to the last rinse. The juice stains cloth.
 - **An adult** cuts the cabbage and the lemon, and pours the warm water. It is never hotter than 50 °C.
 - **Work:** all cups stay open. Citric acid, vinegar and lemon juice make gas with both sodas. Never pull an acid and a soda into one syringe, because a closed syringe with gas can burst. Pour the sparkling water into an open cup, and never shake or close it.
 - **Never mix with a cleaning product.** No bleach, no drain cleaner, no soap in any cup, also not as the unknown. You need the materials of the list and nothing else.

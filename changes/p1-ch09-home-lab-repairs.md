@@ -1,0 +1,2 @@
+- Safety: in the home lab with the lamp of P1 Chapter 9 the grain is now fixed with sticky tape before the nail touches it and the rule on table salt in the cup holds for every cell.
+- Fixed: the same lab gives the current as about 0.010 A and no longer as an upper limit, names the rule for a resistor and the charge of a mole of electrons, and says that no dry test parts salt from sugar.

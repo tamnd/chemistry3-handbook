@@ -100,3 +100,77 @@ def rise(celsius, energy=50000.0):
 PER_K = 50000.0 / 8.31446261815324 / 298.15 ** 2       # 1/K, the slope of ln k at 25 °C
 assert round(PER_K, 4) == 0.0676 and round(rise(35), 2) == 0.65 and round(math.exp(rise(35)), 2) == 1.92
 assert round(math.exp(10 * PER_K), 2) == 1.97
+
+
+# ------------------------------------------------------------------------------- slopes from the readings of 1850
+def steps():
+    """The slope between each reading and the next one: a list of (start, end, slope)."""
+    return [(float(a), float(b), float((y - x) / (b - a))) for a, b, x, y in zip(T, T[1:], TURN, TURN[1:], strict=False)]
+
+
+FOUR = ((7.5, 0, 15), (60, 45, 75), (240, 210, 270), (450, 390, 510))    # the middle and the two ends, min
+SLOPES = [chord(turn(a), turn(b)) for _, a, b in FOUR]
+REST = [(TURN[0] + TURN[1]) / 2 - END, turn(60)[1] - END, turn(240)[1] - END, turn(450)[1] - END]    # degrees
+assert [round(s, 4) for s in SLOPES] == [-0.2, -0.1667, -0.1125, -0.0437] or [round(s, 3) for s in SLOPES] == [-0.2, -0.167, -0.113, -0.044]
+assert [round(float(x), 2) for x in REST] == [63.79, 54.29, 30.04, 14.04]
+assert [round(float(s / x), 4) for s, x in zip(SLOPES, REST, strict=True)] == [-0.0031, -0.0031, -0.0037, -0.0031]
+
+
+# ------------------------------------------------------------------------------- a curve whose slope is known
+K, SIGMA, MID = 0.1, 0.01, 10.0                        # 1/min, the error of a reading, and the time in min
+
+
+def noise_error(h):
+    """The error of the slope from two readings h before and h after, from the errors of the readings (1/min)."""
+    return math.sqrt(2) * SIGMA / (2 * h)
+
+
+def bend_error(h):
+    """The same from the bend of exp(-0.1 t) at 10 min (1/min)."""
+    return K * math.exp(-K * MID) * (math.sinh(K * h) / (K * h) - 1)
+
+
+assert (round(noise_error(4), 4), round(bend_error(4), 4), round(K * math.exp(-1), 4)) == (0.0018, 0.0010, 0.0368)
+
+
+# ------------------------------------------------------------------------------- the density of water at 1.013 bar (nistfluid2026)
+_water = ph.read_table(os.path.join(ROOT, "data", "F1", "nist-water", "extract", "density-1atm.csv"))
+WARMTH, DENSITY = _water["t_C"], _water["density_kg_m3"]                        # °C, kg/m³
+WATER_SLOPES = np.diff(DENSITY) / np.diff(WARMTH)                               # kg/m³ per degree, between neighbours
+assert [round(float(s), 4) for s in WATER_SLOPES[:6]] == [0.0412, 0.0242, 0.0077, -0.0083, -0.0237, -0.0386]
+
+
+def top(x0, h, below, middle, above):
+    """The top of the parabola through three readings at equal distances h."""
+    return x0 - h * (above - below) / (2 * (above - 2 * middle + below))
+
+
+TOP = top(4, 1, *DENSITY[2:5])                                                  # °C
+assert round(TOP, 2) == 3.98 and round(top(4, 2, *DENSITY[1:6:2]), 2) == 4.00
+assert round(3.5 + WATER_SLOPES[2] / (WATER_SLOPES[2] - WATER_SLOPES[3]), 2) == 3.98
+
+
+# ------------------------------------------------------------------------------- technetium-99m from molybdenum-99 (lnhb)
+K_MO, SHARE = math.log(2) / (2.7479 * 24), 0.876       # 1/h, and the part of the molybdenum that goes through Tc-99m
+PRE = 100 * SHARE * K_MO / (K_TC - K_MO)
+
+
+def grown(t):
+    """Nuclei of Tc-99m at t hours after the washing, for each 100 nuclei of Mo-99 at the time 0."""
+    return PRE * (math.exp(-K_MO * t) - math.exp(-K_TC * t))
+
+
+def growth(t):
+    """The slope of `grown`, in 1/h."""
+    return PRE * (K_TC * math.exp(-K_TC * t) - K_MO * math.exp(-K_MO * t))
+
+
+FULLEST = math.log(K_TC / K_MO) / (K_TC - K_MO)        # h
+assert round(FULLEST, 1) == 22.8 and abs(growth(FULLEST)) < 1e-12 and round(grown(FULLEST), 1) == 6.3
+assert all(0.999 < grown(FULLEST + d) / grown(FULLEST) < 1 for d in (-1, 1))
+
+
+# ------------------------------------------------------------------------------- the Mays of Mauna Loa, ten years apart
+MAYS = [air(y, 5)[1] for y in (1995, 2005, 2015, 2025)]
+assert MAYS == [363.16, 382.05, 404.51, 429.66]
+assert [round((b - a) / 10, 3) for a, b in zip(MAYS, MAYS[1:], strict=False)] == [1.889, 2.246, 2.515]

@@ -10,7 +10,7 @@ You tip a white powder into one cup and pour some yeast into another. Both foam.
 
 Write it down before you start: the soda cup changes by about ______ degrees and the peroxide cup by about ______ degrees, because ______.
 
-::: lab lab:hea-two-cups (A cold cup and a warm cup) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="citric-acid 20 g 10 %, baking-soda 24 g, hydrogen-peroxide 100 mL 3 %, yeast 7 g, water, safety-glasses 1 piece"}
+::: lab lab:hea-two-cups (A cold cup and a warm cup) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="citric-acid 20 g 10 %, baking-soda 24 g, hydrogen-peroxide 100 mL 3 %, yeast 7 g, water, safety-glasses 2 pieces"}
 
 You mix the soda cup two times and the peroxide cup once. For each cup you read a thermometer every 10 seconds, for 6 minutes. One person reads and one writes.
 
@@ -18,7 +18,7 @@ You mix the soda cup two times and the peroxide cup once. For each cup you read 
 
 An adult stays at the table from the first bag to the last rinse.
 
-- **Wear:** safety glasses the whole time, and an old shirt. The powder of citric acid stings in the eye. That is what the exclamation mark (GHS07) on it says. Keep the peroxide out of the eyes too. It takes the colour out of cloth. Baking soda and dry yeast carry no warning, but do not breathe their dust.
+- **Wear:** safety glasses for everybody at the table, the whole time, and an old shirt. The powder of citric acid stings in the eye. That is what the exclamation mark (GHS07) on it says. Keep the peroxide out of the eyes too. It takes the colour out of cloth. Baking soda and dry yeast carry no warning, but do not breathe their dust.
 - **Keep every cup open.** Both reactions make a gas, 1 litre in the peroxide cup and more than 2 litres in the soda cup. Never do this in a bottle, a bag or a jar with a lid. A closed vessel can burst.
 - **Work in the sink or on a tray.** Take cups of half a litre, and fill them to less than a third. The foam needs the rest. Do not put your face over a cup, and open a window.
 - **Do not mix:** the peroxide stays away from vinegar, bleach and every cleaning product. Take peroxide of 3 percent and no stronger.

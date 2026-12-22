@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="157.5pt" viewBox="0 0 378.07 157.5">
 <!-- figure p2-10-saturation-traffic from figs/P2/p2-10-saturation-traffic.py, function traffic; fig:sto-saturation-traffic -->
-<metadata id="m3-figure">{"name": "p2-10-saturation-traffic", "source": "figs/P2/p2-10-saturation-traffic.py", "function": "traffic", "labels": ["fig:sto-saturation-traffic"], "sha256": "88f4e8ab43c154dd6fa197a141f694a87112adbeb858cefd1c9433fde7b84038", "kind": "particles", "alt": "Three boxes with the same crystal on the floor. In thin water there is one pair of ions, three arrows go up and one goes down. In full water there are three pairs, two arrows go up and two down. In water that is too full there are six pairs, one arrow goes up and three go down."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-saturation-traffic", "source": "figs/P2/p2-10-saturation-traffic.py", "function": "traffic", "labels": ["fig:sto-saturation-traffic"], "sha256": "0c56e057f1ea12381fb9483ed51926991def8b5fe87b938fdfa21b2fe63ffac7", "kind": "particles", "alt": "Three boxes with the same crystal on the floor. In thin water there is one pair of ions, three arrows go up and one goes down. In full water there are three pairs, two arrows go up and two down. In water that is too full there are six pairs, one arrow goes up and three go down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

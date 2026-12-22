@@ -1,6 +1,6 @@
 title: Slopes
 budget: 45
 concepts: [derivative]
-figures: [f1-04-mauna-loa, f1-04-two-answers, f1-04-rise-and-run, f1-04-three-intervals, f1-04-tablet-three-views, f1-04-units-of-slopes, f1-04-hill-or-road, f1-04-square-strips, f1-04-chord-table, f1-04-chord-to-tangent, f1-04-zoom, f1-04-corner, f1-04-height-or-slope, f1-04-sum-rule, f1-04-product-rule, f1-04-chain-rule, f1-04-exp-slope, f1-04-decay-and-rate, f1-04-ln-slope, f1-04-arrhenius-slope, f1-04-rules-map]
-data: [scripps-o2-mlo, wilhelmy-1850]
-sources: [scripps2026, kelly2013, wilhelmy1850, leicester1952, feistel2006, lnhb, daniels1921]
+figures: [f1-04-mauna-loa, f1-04-two-answers, f1-04-rise-and-run, f1-04-three-intervals, f1-04-tablet-three-views, f1-04-units-of-slopes, f1-04-hill-or-road, f1-04-square-strips, f1-04-chord-table, f1-04-chord-to-tangent, f1-04-zoom, f1-04-corner, f1-04-height-or-slope, f1-04-sum-rule, f1-04-product-rule, f1-04-chain-rule, f1-04-exp-slope, f1-04-decay-and-rate, f1-04-ln-slope, f1-04-arrhenius-slope, f1-04-rules-map, f1-04-wilhelmy-points, f1-04-noise, f1-04-choose-the-step, f1-04-wilhelmy-chords, f1-04-wilhelmy-relative, f1-04-lake, f1-04-water-density, f1-04-sign-of-slope, f1-04-titration-slope, f1-04-bend, f1-04-c-over-t, f1-04-prob-curves, f1-04-prob-sketch, f1-04-prob-which-tangent, f1-04-prob-match, f1-04-chapter-map]
+data: [scripps-o2-mlo, wilhelmy-1850, nist-water]
+sources: [scripps2026, kelly2013, wilhelmy1850, leicester1952, feistel2006, lnhb, daniels1921, nistfluid2026, beichner1994, strang1991]

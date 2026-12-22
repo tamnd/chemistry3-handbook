@@ -24,3 +24,17 @@ title: Solutions
 3. $0.576 \times 0.30 = \qty{0.17}{mol/L}$. One step away a third of it, \qty{0.057}{mol/L}.
 4. Not in our sense. It has no pair of partners. It resists because so much $\ce{H3O+}$ is there already. Dilute it ten times, and its pH goes up by one step. A buffer would stay where it is.
 :::
+
+::: answer chk:titration-curves
+1. The base brought \qty{3.0}{mmol}, so the acid has $3.0/20.0 = \qty{0.15}{mol/L}$. At 15.0 mL half of it is turned over, and the $\mathrm{p}K_\mathrm{a}$ is 4.2.
+2. Below 7. At the equivalence point the flask is full of $\ce{NH4+}$, a weak acid. With \qty{0.050}{mol/L} and $\mathrm{p}K_\mathrm{a} = 9.25$ the pH is $\frac{1}{2}(9.25 + 1.30) = 5.28$. Methyl red changes there. Phenolphthalein would change much too early.
+3. The jump stays at 25.0 mL, since the amount of acid is the same. The pH at the start goes up, because the acid is thinner. Half way the ratio is 1 as before, and the pH stays at 4.76. The jump itself gets a little smaller.
+4. At the equivalence point. No partner is there in a large amount, neither the acid nor free hydroxide. So one drop makes a large change, and the end is sharp.
+:::
+
+::: answer chk:blood
+1. By $\log_{10} 2 = 0.30$. The pressure stands under the fraction, so twice the pressure is half the ratio.
+2. The ratio must stay the same, so the pressure must fall to one half as well, to \qty{2.7}{kPa}. The person breathes deeper and faster, often without knowing why.
+3. The pH would go up. The $\ce{CO2}$ leaves into the air, where its pressure is far lower than in the blood. The acid partner gets less, and the base stays.
+4. The lungs let out $\ce{CO2}$ only. Each proton from the food still uses up one $\ce{HCO3-}$, and without the kidneys nobody makes it new. For a while a lower pressure of $\ce{CO2}$ keeps the ratio right. But the base partner runs out, and a ratio needs two partners.
+:::

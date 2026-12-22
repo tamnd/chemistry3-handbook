@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.86pt" height="178.81pt" viewBox="0 0 298.86 178.81">
 <!-- figure f1-04-height-or-slope from figs/F1/f1-04-height-or-slope.py, function height_or_slope; fig:slo-height-or-slope -->
-<metadata id="m3-figure">{"name": "f1-04-height-or-slope", "source": "figs/F1/f1-04-height-or-slope.py", "function": "height_or_slope", "labels": ["fig:slo-height-or-slope"], "sha256": "745d44fc3c1cb8c66001196773eebd93c882578f08a8002e8496a5ae2f83cd35", "kind": "graph", "alt": "Two falling curves of a concentration against the time. A starts at 10 millimoles per litre and falls fast, B starts at 4.3 and falls slowly. They cross at 5 minutes at the height 2.9. The line that touches A there has the slope minus 0.72, and the line that touches B has the slope minus 0.23."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-height-or-slope", "source": "figs/F1/f1-04-height-or-slope.py", "function": "height_or_slope", "labels": ["fig:slo-height-or-slope"], "sha256": "76c88a7eb31bc743472479da79665c57fe8a1ae8898ddd10b9c8de63422266b8", "kind": "graph", "alt": "Two falling curves of a concentration against the time. A starts at 10 millimoles per litre and falls fast, B starts at 4.3 and falls slowly. They cross at 5 minutes at the height 2.9. The line that touches A there has the slope minus 0.72, and the line that touches B has the slope minus 0.23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

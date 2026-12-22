@@ -34,6 +34,23 @@
   sources: [pubchem:24523, chebi:29294]
   differs: {chebi: "ChEBI counts D as an element of its own, and chb counts it as hydrogen. The atoms are the same."}
   note: "Annex VI has an entry for hydrogen, 001-001-00-9, but none for deuterium. The gas burns as hydrogen does."
+- id: diamminesilver-ion
+  names:
+    en: diamminesilver ion
+    iupac: diamminesilver(1+)
+    vi: ion diamminesilver
+  formula: Ag(NH3)2^+
+  kind: ion
+  smiles: "N.N.[Ag+]"
+  inchikey: IWIFJNQIJSKDJE-UHFFFAOYSA-N
+  cas: 16972-61-5
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:3082113, chebi:33049, wikidata:Q19832299]
+  note: "Annex VI has entries for silver and for silver nitrate, but none for this ion. That does not mean that the ion is harmless: its solution can turn dangerous when it is kept, see Section 10.6 of P2."
 - id: diamond
   names:
     en: diamond

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.98pt" height="155.75pt" viewBox="0 0 374.98 155.75">
 <!-- figure f1-04-sum-rule from figs/F1/f1-04-sum-rule.py, function sum_rule; fig:slo-sum-rule -->
-<metadata id="m3-figure">{"name": "f1-04-sum-rule", "source": "figs/F1/f1-04-sum-rule.py", "function": "sum_rule", "labels": ["fig:slo-sum-rule"], "sha256": "f7665a8a3df96bc0a2ec33acaa5c60f53a88efec99e17a94fad0a02dbf42ffea", "kind": "graph", "alt": "Three graphs over the years 2024 and 2025. The first is a straight line that rises by 2.8 ppm per year. The second is a wave of the seasons that falls from May to September 2025 at 19.3 ppm per year. The third is the measured curve, the sum of the two, and it falls in the same months at 16.5 ppm per year."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-sum-rule", "source": "figs/F1/f1-04-sum-rule.py", "function": "sum_rule", "labels": ["fig:slo-sum-rule"], "sha256": "8d4cf6fde73c75fa9eddf2b1613869f294fb2c8fea6e32b46d7235bd500b0a93", "kind": "graph", "alt": "Three graphs over the years 2024 and 2025. The first is a straight line that rises by 2.8 ppm per year. The second is a wave of the seasons that falls from May to September 2025 at 19.3 ppm per year. The third is the measured curve, the sum of the two, and it falls in the same months at 16.5 ppm per year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

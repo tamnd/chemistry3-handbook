@@ -1,0 +1,6 @@
+id: carbon-monoxide
+name: carbon monoxide
+vi: carbon monoxide
+formula: CO
+smiles: "[C-]#[O+]"
+layout: {by: hand, xy: [[0, 0], [1, 0]]}

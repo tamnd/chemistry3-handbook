@@ -1,2 +1,0 @@
-- Added: the simulation `random-walk` for P1, Chapter 1: a crowd that takes each step by coin, and a column of heavy grains.
-- Added: the simulation `electron-pairs` has its place in P1, Section 11.2, with three things to change.

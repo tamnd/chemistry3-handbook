@@ -22,7 +22,7 @@ So the loop of the electrons is open? Yes, and that is the whole story of a batt
 *"Anode means plus, cathode means minus."* The names say what happens at a metal, and the signs say something else. At the anode electrons are given, at the cathode they are taken. In our cell the anode is zinc, and it is the minus pole (@sec:ele-at-the-metals).
 :::
 
-There is a good reason for the confusion, because the sentence is true in some cells and false in others. Look at one cell of a car battery in @fig:ele-names-and-signs. It gives current while the engine starts, and it is charged while the car drives. The lead plate is the minus pole all the time. But first it gives electrons, and later the charger pushes them back into it. So the same plate is the anode at eight o'clock and the cathode at five past eight.
+There is a good reason for the confusion, because the sentence is true in some cells and false in others. @fig:ele-names-and-signs shows one cell of a car battery. Nobody opens a real one to look: its liquid is sulfuric acid, which burns skin and eyes, and charging makes hydrogen, which can explode [@hse2011]. The cell gives current while the engine starts, and it is charged while the car drives. The lead plate is the minus pole all the time. But first it gives electrons, and later the charger pushes them back into it. So the same plate is the anode at eight o'clock and the cathode at five past eight.
 
 ::: figure fig:ele-names-and-signs {fig=p2-11-names-and-signs width=1}
 One cell of a car battery, first with a lamp and then with a charger. The signs stay with the plates. The names change with the direction of the electrons.

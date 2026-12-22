@@ -1,1 +1,0 @@
-- Safety: Chapter 4 of P1 tells the experiments with high voltage, X-rays, alpha particles and the shell as descriptions, and no longer as instructions. The sum with 840 batteries says that such a row can kill.

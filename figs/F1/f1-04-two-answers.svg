@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="178.93pt" viewBox="0 0 300.5 178.93">
 <!-- figure f1-04-two-answers from figs/F1/f1-04-two-answers.py, function two_answers; fig:slo-two-answers -->
-<metadata id="m3-figure">{"name": "f1-04-two-answers", "source": "figs/F1/f1-04-two-answers.py", "function": "two_answers", "labels": ["fig:slo-two-answers"], "sha256": "895038b8719952cb9f4e13fb3fa88e17d7f8ea2594b78991d5446ea6dbe1c914", "kind": "graph", "alt": "The carbon dioxide of the air at Mauna Loa from January 2024 to December 2025, month by month. A straight line from May 2024 to May 2025 rises with the slope 3.04 ppm per year. A second line from May 2025 to September 2025 falls with the slope 16.5 ppm per year."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-two-answers", "source": "figs/F1/f1-04-two-answers.py", "function": "two_answers", "labels": ["fig:slo-two-answers"], "sha256": "cd76beb448ba53625bf868cc817c02328b3ee90943a7ce4cf7c22aa9cee05911", "kind": "graph", "alt": "The carbon dioxide of the air at Mauna Loa from January 2024 to December 2025, month by month. A straight line from May 2024 to May 2025 rises with the slope 3.04 ppm per year. A second line from May 2025 to September 2025 falls with the slope 16.5 ppm per year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

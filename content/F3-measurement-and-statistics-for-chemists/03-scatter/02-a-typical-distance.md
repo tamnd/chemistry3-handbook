@@ -2,7 +2,7 @@
 title: A typical distance
 ---
 
-Take a small case first, so that you can do all of it by hand. The first five results of bar 5 are 0.069, 0.071, 0.068, 0.071 and 0.066 percent. Their sum is 0.345, so their mean is 0.069 percent. We write $x_1, x_2, \dots, x_N$ for $N$ readings and $\bar{x}$ for their mean:
+Take a small case first, so that you can do all of it by hand. The first round at spots 1 to 5 of bar 5 gave 0.069, 0.071, 0.068, 0.071 and 0.066 percent. In this section we call them the first five results of bar 5. Their sum is 0.345, so their mean is 0.069 percent. We write $x_1, x_2, \dots, x_N$ for $N$ readings and $\bar{x}$ for their mean:
 $$ \bar{x} = \frac{x_1 + x_2 + \dots + x_N}{N}. $$ {#eq:sca-mean}
 Many books write $n$ for the number of readings. In chemistry $n$ is the amount of substance, so this book takes $N$.
 
@@ -51,7 +51,7 @@ The mean is
 $$ \bar{x} = \frac{\qty{0.069}{%} + \qty{0.071}{%} + \qty{0.068}{%} + \qty{0.071}{%} + \qty{0.066}{%}}{5} = \qty{0.0690}{%}. $$
 The squares of the distances are 0, 4, 1, 4 and 9, in units of $(0.001\ \%)^2$, and their sum is 18. So
 $$ s = \sqrt{\frac{18}{4}} \times \qty{0.001}{%} = \qty{0.00212}{%}. $$
-Does it make sense? The five distances are 0, 1, 2, 2 and 3 thousandths. A typical one of 2.1 is neither the smallest nor the largest. If your $s$ comes out twice as large as the largest distance, look for a mistake.
+Does it make sense? The five distances are 0, 1, 2, 2 and 3 thousandths. A typical one of 2.1 is neither the smallest nor the largest. If your $s$ comes out larger than the largest distance, compute it again. For five readings it can never be more than 1.12 times as large, and for two 1.41 times.
 :::
 
 ## Why divide by one less {#sec:sca-one-less}
@@ -102,7 +102,7 @@ About three quarters within one $s$ and nearly all within two: that is what "typ
 One result in three views. (a) A spot on the metal and the number that the analysis gave. (b) The crowd of the 100 results; each dot is a reading and not a particle. (c) The result, the mean and the standard deviation as numbers, and as a line. The red-brown dot is the same result in all three. The piece of metal is a drawing.
 :::
 
-The five results had $s = 0.0021$ percent, and the hundred have 0.0030. Same rod, same chemist, same method. So $s$ scatters too, and @sec:sca-one-less warned us of that. How far to trust an $s$ from a few readings is a question of its own, and Section 3.5 takes it up.
+The five results had $s = 0.0021$ percent, and the hundred have 0.0030. Same rod, same chemist, same method. So $s$ scatters too, and @sec:sca-one-less warned us of that. How far to trust an $s$ from a few readings is a question of its own, and @sec:how-well-do-you-know-s takes it up.
 
 ::: pitfall pit:sca-s-is-not-the-error (What $s$ does not say)
 A small $s$ says that the readings lie close to each other. It does not say that they lie close to the truth. If the chemist's standard was wrong by a tenth, all 100 results are wrong by a tenth, and $s$ looks as good as before. Chapter 4 is about this.

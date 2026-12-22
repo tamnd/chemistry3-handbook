@@ -49,7 +49,7 @@ The map of calcium and carbonate at 25 °C, for calcite. On the curve the produc
 - A point *below* the curve can take more stone. If there is stone, it dissolves until the point reaches the curve or the stone is gone.
 - A point *above* the curve has too much. Stone can form until the point is back on the curve.
 
-One point of the curve is special. If the ions come from the stone and from nowhere else, there are as many of the one as of the other, and the point lies on the diagonal. This is the glass of pure water with a stone in it.
+One point of the curve is special. If the ions come from the stone and from nowhere else, there are as many of the one as of the other, and the point lies on the diagonal. This is the glass of pure water with a stone in it, if nothing else takes the ions. For calcite both would be $\sqrt{3.3 \times 10^{-9}} = 5.8 \times 10^{-5}$, about 6 mg of stone in a litre. Section 4 comes back to that "if".
 
 ## From the product to the grams {#sec:sto-to-grams}
 
@@ -92,16 +92,16 @@ Twelve salts by their solubility product and by the solubility that follows from
 What the word "insoluble" hides is in @fig:sto-ladder: from silver iodide to calcium hydroxide there is a factor of four hundred thousand.
 
 ::: figure fig:sto-ladder {fig=p2-10-solubility-ladder width=1}
-The same twelve salts in milligrams for each litre of water, on a log axis, with ions that ignore each other.
+The same twelve salts in milligrams for each litre of water, on a log axis, with ions that ignore each other. The calcium sulfate is gypsum, here and in @fig:sto-ksp-not-s.
 :::
 
 ## Where the law fails {#sec:sto-gypsum}
 
-Gypsum is the stone from which plaster is made. For it the law gives $s = \sqrt{2.6 \times 10^{-5}} = 5.1 \times 10^{-3}$, so \qty{5.1}{mmol/L}. The measured solubility is 0.209 g of $\ce{CaSO4}$ in 100 g of water [@pubchem2026], and that is \qty{15.4}{mmol/L}. The law misses by a factor of three.
+Gypsum is the stone from which plaster is made. For it the law gives $s = \sqrt{2.6 \times 10^{-5}} = 5.1 \times 10^{-3}$, so \qty{5.1}{mmol/L}. The measured solubility is 0.209 g of $\ce{CaSO4}$ in 100 g of water at 30 °C [@pubchem2026], and that is \qty{15.4}{mmol/L}. The law misses by a factor of three.
 
 There is no mistake in the arithmetic. Two assumptions break. The first is that ions ignore each other. In this water each calcium ion gathers a cloud of sulfate ions around it, and each sulfate ion a cloud of calcium. The clouds hold the ions back, so the stone catches fewer of them, and more must dissolve before the traffic is even. The second is that all the dissolved salt is ions. Some calcium and sulfate ions travel as a pair, $\ce{CaSO4(aq)}$. A pair has no charge, it is not in the product, and it is dissolved all the same.
 
-The report of the Survey has a formula for the crowd and a constant for the pair [@ball1991]. With both, the free ions rise from 5.1 to \qty{10.5}{mmol/L}, and the pairs add 5.2. The sum is \qty{15.7}{mmol/L}, close to what people measure. @fig:sto-gypsum-gap adds it up.
+The report of the Survey has a formula for the crowd and a constant for the pair [@ball1991]. With both, the free ions rise from 5.1 to \qty{10.5}{mmol/L}, and the pairs add 5.2. The sum is \qty{15.7}{mmol/L}, close to what people measure. (The measured value is for 30 °C and the constants are for 25 °C.) @fig:sto-gypsum-gap adds it up.
 
 ::: figure fig:sto-gypsum-gap {fig=p2-10-gypsum-gap width=1}
 How much gypsum dissolves. The simple law, then the crowd, then the pairs, and what is measured [@pubchem2026]. The two corrections are computed from the report of the U.S. Geological Survey [@ball1991].

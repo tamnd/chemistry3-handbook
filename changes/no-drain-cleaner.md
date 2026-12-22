@@ -1,1 +1,0 @@
-- Safety: The chapter "Give a Proton, Take a Proton" no longer speaks of vinegar in drain cleaner; the proton moves in a solution of washing soda, and nobody is asked to mix anything.

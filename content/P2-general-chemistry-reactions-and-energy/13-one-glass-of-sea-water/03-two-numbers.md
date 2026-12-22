@@ -98,6 +98,14 @@ $$ \ce{Ca^2+ + 2HCO3- -> CaCO3 + CO2 + H2O}. $$
 
 You see on the map that the three arrows are not parallel. So a person with both numbers can say *what* happened to the water, and not only that something did. With the pH as the only number you could not tell a new shell from a gas that went in.
 
+::: simulation sim:sea-glass-of-sea (Your own glass of sea) {sim=glass-of-sea}
+The program does the hunt for you. Give it two of the four numbers, the alkalinity, the total carbon, the pH and the carbon dioxide of the air, and it prints all the others. Without any it takes the sea near Hawaii.
+
+- Cool the closed bottle to 7 °C with `-t 7`. The two counts stay. What does the pH do?
+- Put the water below air with 800 millionths of an atmosphere of carbon dioxide, with `-alkalinity 2304.7 -air 800`. How much of the 215 µmol/kg of carbonate is left?
+- Forget the borate with `-borate=false`, or take the wrong constants with `-pure -t 25`, and compare with @fig:sea-other-weak-acids.
+:::
+
 ::: check chk:two-numbers
 1. A glass of sea water warms up in the sun. No gas goes in or out. Which of these change: the pH, the total carbon, the alkalinity, the carbonate?
 2. You add 10 µmol of $\ce{NaHCO3}$ to a kilogram of sea water. By how much do the total carbon and the alkalinity grow?

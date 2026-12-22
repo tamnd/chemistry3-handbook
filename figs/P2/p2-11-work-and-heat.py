@@ -12,7 +12,7 @@ COLOURS = "real"   # dark mode of the site keeps them
 @figure("p2-11-work-and-heat", size=(FULL, 3.1), kind="drawing",
         alt="Left: a beaker of blue copper sulfate with grey zinc powder at the bottom and three wavy arrows of heat. "
             "Below it a bar for 218.7 kilojoules, all of it heat. Right: a cell of zinc and copper that drives a "
-            "motor, and the motor lifts a weight. Below it a bar of the same length: 212.5 kilojoules of work and "
+            "motor, and the motor lifts a weight. Below it a bar of the same length: 212.6 kilojoules of work and "
             "6.1 kilojoules of heat.")
 def work_and_heat(c):
     # a beaker
@@ -46,7 +46,7 @@ def work_and_heat(c):
     c.arrow((s + 0.65, 1.0), (s + 0.65, 2.1), width=1.1)
     # the two ledgers, drawn to one scale
     k = 6.6 / -DH
-    for x, parts in ((0.3, ((-DH, "heat 218.7 kJ", 0.75),)), (9.2, ((-DG, "work 212.5 kJ", 1.0), (DG - DH, "", 0.75)))):
+    for x, parts in ((0.3, ((-DH, "heat 218.7 kJ", 0.75),)), (9.2, ((-DG, "work 212.6 kJ", 1.0), (DG - DH, "", 0.75)))):
         for value, words, shade in parts:
             c.path([(x, -1.35), (x + k * value, -1.35), (x + k * value, -0.65), (x, -0.65)], closed=True, width=0.9,
                    fill=None if shade == 1.0 else tint(BLUE, 0) if shade == 0 else tint("ink", shade))

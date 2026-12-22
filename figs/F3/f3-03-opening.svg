@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.53pt" height="231.43pt" viewBox="0 0 329.53 231.43">
 <!-- figure f3-03-opening from figs/F3/f3-03-opening.py, function opening; fig:sca-opening -->
-<metadata id="m3-figure">{"name": "f3-03-opening", "source": "figs/F3/f3-03-opening.py", "function": "opening", "labels": ["fig:sca-opening"], "sha256": "7d06f2c307d679b9cec35aa3808306dab1570c7fb6b10d717683cf6ac72139f5", "kind": "drawing", "alt": "A long rod is drawn at the bottom, with five short pieces marked in it: bars 1, 5, 20, 50 and 85 of 100. A line leads from each piece to a column of twenty dots. The height of a dot is the magnesium that one analysis found. In every column the dots are thrown between 0.062 and 0.076 percent, and one dot over bar 50 stands alone at 0.082."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-opening", "source": "figs/F3/f3-03-opening.py", "function": "opening", "labels": ["fig:sca-opening"], "sha256": "76237e1977c9df01aa6bdade59bf1897bbee9061f32636450469307f61892e9b", "kind": "drawing", "alt": "A long rod is drawn at the bottom, with five short pieces marked in it: bars 1, 5, 20, 50 and 85 of 100. A line leads from each piece to a column of twenty dots. The height of a dot is the magnesium that one analysis found. In every column the dots are thrown between 0.062 and 0.076 percent, and one dot over bar 50 stands alone at 0.082."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

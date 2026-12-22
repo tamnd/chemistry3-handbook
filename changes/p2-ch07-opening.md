@@ -1,2 +1,0 @@
-- Added: "The Way Over the Hill": the opening and the first two sections, a second path beside the first and why a catalyst speeds up both ways, with 12 figures. One figure moves.
-- Changed: The plan of the chapter has the barriers of peroxide from papers that we opened: 210, 56 and 13 kJ/mol.

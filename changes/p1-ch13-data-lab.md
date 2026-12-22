@@ -1,1 +1,0 @@
-- Added: P1, chapter 13, the data lab with the table of 1662, 25 rows with lost and wrong digits and two gases of today, with two figures.

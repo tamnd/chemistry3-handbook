@@ -8,7 +8,7 @@
 - id: law-of-multiple-proportions
   term:
     en: law of multiple proportions
-  home: P1/01-who-has-seen-an-atom
+  home: P1/01-who-has-seen-an-atom/01-whole-numbers-of-something
   prerequisites: [element, compound]
 - id: amount-of-substance
   term:
@@ -62,7 +62,7 @@
     en: limiting reagent
   forms:
     en: [limiting reagents, limiting reactant, limiting reactants]
-  home: P1/03-who-runs-out-first
+  home: P1/03-who-runs-out-first/02-the-smallest-quotient
   prerequisites: [mole, chemical-equation]
   first_met: S15
 - id: yield
@@ -71,7 +71,7 @@
     vi: hiệu suất
   forms:
     en: [yields]
-  home: P1/03-who-runs-out-first
+  home: P1/03-who-runs-out-first/04-yield
   prerequisites: [limiting-reagent]
   first_met: S15
 - id: isotope
@@ -124,7 +124,7 @@
     vi: orbital
   forms:
     en: [orbitals]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [energy-level]
 - id: quantum-number
   term:
@@ -132,35 +132,35 @@
     vi: số lượng tử
   forms:
     en: [quantum numbers]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/05-names-and-shapes
   prerequisites: [orbital]
 - id: wave-function
   term:
     en: wave function
   forms:
     en: [wave functions]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [energy-level]
 - id: electron-density
   term:
     en: electron density
   forms:
     en: [electron densities]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [wave-function]
 - id: node
   term:
     en: node
   forms:
     en: [nodes]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/05-names-and-shapes
   prerequisites: [wave-function]
 - id: electron-spin
   term:
     en: electron spin
   forms:
     en: [electron spins]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/06-a-fourth-number
   prerequisites: [quantum-number]
 - id: electron-configuration
   term:
@@ -572,7 +572,7 @@
     vi: cân bằng hoá học
   forms:
     en: [chemical equilibria]
-  home: P2/05-how-far
+  home: P2/05-how-far/01-from-both-sides
   prerequisites: [chemical-reaction]
   first_met: S18
 - id: equilibrium-constant
@@ -581,7 +581,7 @@
     vi: hằng số cân bằng
   forms:
     en: [equilibrium constants]
-  home: P2/05-how-far
+  home: P2/05-how-far/02-one-number
   prerequisites: [chemical-equilibrium, amount-concentration]
   first_met: S18
 - id: rate-of-reaction

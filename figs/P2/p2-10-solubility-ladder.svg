@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.69pt" height="140.43pt" viewBox="0 0 366.69 140.43">
 <!-- figure p2-10-solubility-ladder from figs/P2/p2-10-solubility-ladder.py, function ladder; fig:sto-ladder -->
-<metadata id="m3-figure">{"name": "p2-10-solubility-ladder", "source": "figs/P2/p2-10-solubility-ladder.py", "function": "ladder", "labels": ["fig:sto-ladder"], "sha256": "d94fd47b34b6bcc2ffcdbe9af21e0a832dc6f7bf1a546e5d423c2af0a6720bc8", "kind": "graph", "alt": "Twelve rows, each with a formula, a line, a dot on a log axis from 0.001 to 1000 milligrams in a litre, and the number: silver iodide 0.0022, silver bromide 0.14, silver chloride 1.9, barium sulfate 2.4, magnesium hydroxide 7.0, calcium fluoride 14, lead sulfate 39, strontium sulfate 89, lead fluoride 510, lead iodide 590, calcium sulfate 700, calcium hydroxide 860."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-solubility-ladder", "source": "figs/P2/p2-10-solubility-ladder.py", "function": "ladder", "labels": ["fig:sto-ladder"], "sha256": "46610223fae3e4b22f994061bf45ab5ccca4883420b4e4da3ae02265a7748f48", "kind": "graph", "alt": "Twelve rows, each with a formula, a line, a dot on a log axis from 0.001 to 1000 milligrams in a litre, and the number: silver iodide 0.0022, silver bromide 0.14, silver chloride 1.9, barium sulfate 2.4, magnesium hydroxide 7.0, calcium fluoride 14, lead sulfate 39, strontium sulfate 89, lead fluoride 510, lead iodide 590, calcium sulfate 700, calcium hydroxide 860."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

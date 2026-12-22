@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.26pt" height="200.15pt" viewBox="0 0 299.26 200.15">
 <!-- figure p2-09-capacity-as-slope from figs/P2/p2-09-capacity-as-slope.py, function capacity_as_slope; fig:buf-capacity-as-slope -->
-<metadata id="m3-figure">{"name": "p2-09-capacity-as-slope", "source": "figs/P2/p2-09-capacity-as-slope.py", "function": "capacity_as_slope", "labels": ["fig:buf-capacity-as-slope"], "sha256": "53d49ac2d2ea6484b0f10f5b452dc91fec6bf6162ccd8a987f0a6f394c7ca6b4", "kind": "graph", "alt": "The pH of a buffer against the strong base that goes in, from minus 100 to plus 100 mmol/L. The curve is flat in the middle at pH 4.76 and steep at both ends. A tangent in the middle climbs 0.35 for 40 mmol/L, and a tangent at 85 mmol/L climbs four times as fast."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-capacity-as-slope", "source": "figs/P2/p2-09-capacity-as-slope.py", "function": "capacity_as_slope", "labels": ["fig:buf-capacity-as-slope"], "sha256": "adfe606e5b220d6b089403f7b54f2ece21123b070cc19113903af562b8e974cb", "kind": "graph", "alt": "The pH of a buffer against the strong base that goes in, from minus 100 to plus 100 mmol/L. The curve is flat in the middle at pH 4.76 and steep at both ends. A tangent in the middle climbs 0.35 for 40 mmol/L, and a tangent at 85 mmol/L climbs four times as fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

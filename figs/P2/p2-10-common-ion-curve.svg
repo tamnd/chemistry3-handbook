@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.61pt" height="130.13pt" viewBox="0 0 365.61 130.13">
 <!-- figure p2-10-common-ion-curve from figs/P2/p2-10-common-ion-curve.py, function curve; fig:sto-common-ion-curve -->
-<metadata id="m3-figure">{"name": "p2-10-common-ion-curve", "source": "figs/P2/p2-10-common-ion-curve.py", "function": "curve", "labels": ["fig:sto-common-ion-curve"], "sha256": "9cf8ab8d2b3c0777dbe81452844128cb55766037d25af13d9a8ce8c035949fbd", "kind": "graph", "alt": "Log axes. Chloride from 10 to the minus 5 to 1 mole in a litre, dissolved silver from 10 to the minus 10 to 10 to the minus 3. The dashed line of the short formula falls straight. The full curve leaves it near 10 to the minus 4, is lowest near 2 thousandths, and rises again. In sea water it is above the grey line for pure water."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-common-ion-curve", "source": "figs/P2/p2-10-common-ion-curve.py", "function": "curve", "labels": ["fig:sto-common-ion-curve"], "sha256": "c67d887f7c37cf444c52f7a25e8958fdc4ad5015c57af37e826d5b8b3a61b072", "kind": "graph", "alt": "Log axes. Chloride from 10 to the minus 5 to 1 mole in a litre, dissolved silver from 10 to the minus 10 to 10 to the minus 3. The dashed line of the short formula falls straight. The full curve leaves it near 10 to the minus 4, is lowest near 2 thousandths, and rises again. In sea water it is above the grey line for pure water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
