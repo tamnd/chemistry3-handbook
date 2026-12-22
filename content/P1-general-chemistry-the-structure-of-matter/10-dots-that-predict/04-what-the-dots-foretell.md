@@ -31,13 +31,13 @@ Carbon is not a model for all, though. The single bond in hydrazine, $\ce{N2H4}$
 
 ## Where a molecule is attacked {#sec:lew-where-attacked}
 
-A hydrogen ion has no electrons. It can make a bond only if somebody else brings the whole pair. So it looks for a pair that is not in use, and your drawing shows you where the lone pairs are.
+A hydrogen ion has no electrons. It can make a bond only if somebody else brings the whole pair. So it looks for a pair that is not in use, and your drawing shows you where the lone pairs are. @fig:lew-where-an-acid-attacks has four molecules for a try.
 
 ::: figure fig:lew-where-an-acid-attacks {fig=p1-10-where-an-acid-attacks width=1}
 Four molecules and a hydrogen ion. The curved arrow shows the path of a pair of electrons. It starts at a lone pair and ends where the new bond will be. Methane has no lone pair, and water with a normal acid in it does nothing to it.
 :::
 
-In ammonia it is the nitrogen, in water and in formaldehyde the oxygen, as @fig:lew-where-an-acid-attacks shows. Methane has no lone pair. You have just used a curved arrow, the most important sign of organic chemistry. Volume O1 is written with it.
+In ammonia it is the nitrogen, in water and in formaldehyde the oxygen, and methane has no lone pair. The curved arrow in the figure is the most important sign of organic chemistry. Volume O1 is written with it.
 
 Does each lone pair do it equally well? No. In water with ammonia dissolved in it, nearly every hydrogen ion sits on the ammonia. Nitrogen holds its lone pair less strongly than oxygen, so it is easier to share. The drawing gives you the places, and the electronegativity helps you to rank them.
 
@@ -70,7 +70,7 @@ $$ \qty{450.0}{kJ/mol} + 2 \times \qty{249.18}{kJ/mol} + \qty{305.4}{kJ/mol} = \
 *Silicon, four single bonds.* Quartz has $-910.7$ kJ/mol [@cox1989]:
 $$ \qty{450.0}{kJ/mol} + 2 \times \qty{249.18}{kJ/mol} + \qty{910.7}{kJ/mol} = \qty{1859.1}{kJ/mol}. $$
 
-*Compare.* For carbon the double bonds give 299 kJ/mol more. For silicon the single ones give 605 kJ/mol more.
+*Compare.* For carbon the double bonds give 299 kJ/mol more. For silicon the single ones give 605 kJ/mol more (@fig:lew-carbon-against-silicon).
 :::
 
 ::: figure fig:lew-carbon-against-silicon {fig=p1-10-carbon-against-silicon width=1}

@@ -63,8 +63,8 @@ Here are the steps, with formaldehyde, $\ce{H2CO}$, in @fig:lew-five-steps.
 4. *Fill outside.* Give lone pairs to the atoms at the edge until each has its full count, and then give what is left to the middle. Here all six go to oxygen.
 5. *Mend the middle.* If the atom in the middle is short, turn a lone pair of a neighbour into a second or third line. Carbon had only six. Now it has eight.
 
-::: figure fig:lew-five-steps {fig=p1-10-five-steps width=1}
-Formaldehyde in five steps. The last step uses no new electron. It moves a pair that was lone into the space between two atoms.
+::: figure fig:lew-five-steps {fig=p1-10-five-steps width=1 interactive=dot-builder}
+Formaldehyde in five steps. The last step uses no new electron. It moves a pair that was lone into the space between two atoms. On the web page you move the pairs in five molecules.
 :::
 
 At the end, count twice. First all dots and lines together: the number must be that of step 1. Then the count of each atom. Most wrong drawings fail at one of these two counts, and it takes ten seconds to find it.

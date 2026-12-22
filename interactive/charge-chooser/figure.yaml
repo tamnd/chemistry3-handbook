@@ -1,0 +1,63 @@
+# P1, chapter 10. Four particles with three atoms in a row and 16 electrons. The reader moves a pair from one bond to the other,
+# and the formal charges change. The still picture is figs/P1/p1-10-thiocyanate-three.py.
+inputs:
+  - key: particle
+    label: {en: "Particle: 1 SCN⁻, 2 OCN⁻, 3 N₂O, 4 CO₂", vi: "Hạt: 1 SCN⁻, 2 OCN⁻, 3 N₂O, 4 CO₂"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: left
+    label: {en: "Pairs in the left bond (four in all)", vi: "Số cặp ở liên kết bên trái (tổng cộng bốn)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: q1
+    label: {en: "Formal charge, left atom", vi: "Điện tích hình thức, nguyên tử bên trái"}
+    digits: 0
+  - key: q2
+    label: {en: "Formal charge, middle atom", vi: "Điện tích hình thức, nguyên tử ở giữa"}
+    digits: 0
+  - key: q3
+    label: {en: "Formal charge, right atom", vi: "Điện tích hình thức, nguyên tử bên phải"}
+    digits: 0
+  - key: sum
+    label: {en: "Sum: the charge of the particle", vi: "Tổng: điện tích của hạt"}
+    digits: 0
+say:
+  zero:
+    en: "No atom has a formal charge. This is the best drawing."
+    vi: "Không nguyên tử nào có điện tích hình thức. Đây là cách vẽ tốt nhất."
+  best:
+    en: "No drawing of this particle has smaller charges, and the minus is on the atom that pulls more strongly. This drawing has the larger share."
+    vi: "Không cách vẽ nào của hạt này có điện tích nhỏ hơn, và dấu trừ nằm ở nguyên tử hút electron mạnh hơn. Cách vẽ này đóng góp nhiều hơn."
+  good:
+    en: "The charges are as small as in the best drawing, but the minus is on the atom that pulls less. This drawing has a smaller share."
+    vi: "Điện tích cũng nhỏ như ở cách vẽ tốt nhất, nhưng dấu trừ nằm ở nguyên tử hút yếu hơn. Cách vẽ này đóng góp ít hơn."
+  out:
+    en: "Another drawing of this particle has smaller charges. All counts are full here too, but this one is out."
+    vi: "Có cách vẽ khác của hạt này với điện tích nhỏ hơn. Ở đây các nguyên tử cũng đủ electron, nhưng cách vẽ này bị loại."
+# By hand, with v - l - b for each atom.
+checks:
+  - in: {particle: 1, left: 2}
+    out: {q1: 0, q2: 0, q3: -1, sum: -1, say: best}
+  - in: {particle: 1, left: 1}
+    out: {q1: -1, q2: 0, q3: 0, sum: -1, say: good}
+  - in: {particle: 1, left: 3}
+    out: {q1: 1, q2: 0, q3: -2, sum: -1, say: out}
+  - in: {particle: 2, left: 1}
+    out: {q1: -1, q2: 0, q3: 0, sum: -1, say: best}
+  - in: {particle: 2, left: 2}
+    out: {q1: 0, q2: 0, q3: -1, sum: -1, say: good}
+  - in: {particle: 3, left: 3}
+    out: {q1: 0, q2: 1, q3: -1, sum: 0, say: best}
+  - in: {particle: 3, left: 2}
+    out: {q1: -1, q2: 1, q3: 0, sum: 0, say: good}
+  - in: {particle: 3, left: 1}
+    out: {q1: -2, q2: 1, q3: 1, sum: 0, say: out}
+  - in: {particle: 4, left: 2}
+    out: {q1: 0, q2: 0, q3: 0, sum: 0, say: zero}
+  - in: {particle: 4, left: 1}
+    out: {q1: -1, q2: 0, q3: 1, sum: 0, say: out}

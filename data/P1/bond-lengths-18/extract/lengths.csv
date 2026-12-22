@@ -1,0 +1,19 @@
+formula,name,cas,bond,pairs,times,length_pm,source,paper
+C2H6,ethane,74-84-0,CC,1,1,153.6,nistgeometry2022,Herzberg 1966
+C6H6,benzene,71-43-2,CC,1.5,6,139.7,nistgeometry2022,Herzberg 1966
+C2H4,ethene,74-85-1,CC,2,1,133.9,nistgeometry2022,Herzberg 1966
+C2H2,ethyne,74-86-2,CC,3,1,120.3,nistgeometry2022,Kuchitsu 1998
+CH4O,methanol,67-56-1,CO,1,1,142.7,nistgeometry2022,Venkateswarlu and Gordy 1955
+CH2O,formaldehyde,50-00-0,CO,2,1,120.5,nistgeometry2022,Gurvich and others
+CO2,carbon dioxide,124-38-9,CO,2,2,116.2,nistgeometry2022,Herzberg 1966
+CO,carbon monoxide,630-08-0,CO,3,1,112.8,nistgeometry2022,NIST diatomic constants
+N2H4,hydrazine,302-01-2,NN,1,1,144.6,nistgeometry2022,Tsuboi and Overend 1974
+N2O,dinitrogen monoxide,10024-97-2,NN,2.5,1,112.8,nistgeometry2022,Herzberg 1966
+N2,nitrogen,7727-37-9,NN,3,1,109.8,nistgeometry2022,Huber and Herzberg 1979
+H2O2,hydrogen peroxide,7722-84-1,OO,1,1,145.2,herberth2021,Herberth and others 2021
+O3,ozone,10028-15-6,OO,1.5,2,127.8,nistgeometry2022,Herzberg 1966
+O2,oxygen,7782-44-7,OO,2,1,120.8,nistgeometry2022,Huber and Herzberg 1979
+H3NO,hydroxylamine,7803-49-8,NO,1,1,145.3,nistgeometry2022,Tsunekawa 1972
+N2O,dinitrogen monoxide,10024-97-2,NO,1.5,1,118.4,nistgeometry2022,Herzberg 1966
+NO2,nitrogen dioxide,10102-44-0,NO,1.5,2,119.3,nistgeometry2022,Herzberg 1966
+HNO,nitrosyl hydride,14332-28-6,NO,2,1,120.9,nistgeometry2022,CCCBDB 1976OGI

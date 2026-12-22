@@ -68,8 +68,8 @@ Benzene, $\ce{C6H6}$, is a ring of six carbon atoms with one hydrogen atom each.
 
 Again the real molecule has neither. @fig:lew-benzene-equal-sides shows it with six sides of the same length, 139.7 pm. This is less than the single bond in ethane and more than the double bond in ethene [@nistgeometry2022].
 
-::: figure fig:lew-benzene-equal-sides {fig=p1-10-benzene-equal-sides width=1}
-Benzene. The corners are carbon atoms, and the hydrogen atoms are left out. The dashed circle stands for three pairs that belong to all six atoms.
+::: figure fig:lew-benzene-equal-sides {fig=p1-10-benzene-equal-sides width=1 interactive=benzene-equal-sides}
+Benzene. The corners are carbon atoms, and the hydrogen atoms are left out. The dashed circle stands for three pairs that belong to all six atoms. On the web page you mix the two drawings and turn the ring.
 :::
 
 This ring lets you measure what delocalization is worth. Hydrogen can be added to a double bond, and heat comes out. A ring of six carbon atoms with *one* double bond gives 119 kJ for each mole of $\ce{H2}$ that it takes. With three double bonds that have nothing to do with each other, you would expect three times as much, 356 kJ. The heats of formation of benzene and of the full ring say that it is only 206 kJ [@linstrom2026].
@@ -98,7 +98,7 @@ The atoms of dinitrogen monoxide, $\ce{N2O}$, stand in the order N, N, O. Which 
 Three drawings of dinitrogen monoxide. The middle nitrogen has a plus in each of them.
 :::
 
-Half right is a fair mark. The drawings told you that neither bond is a normal one and that the end with the two nitrogen atoms has nearly a triple bond. They could not give you the second length. Charges on neighbours also pull the atoms together, and the dots know nothing of that.
+Half right is a fair mark. The drawings told you that neither bond is a normal one and that the end with the two nitrogen atoms has nearly a triple bond. They could not give you the second length. Perhaps the charges on neighbours pull the atoms together too. @sec:lew-eighteen-compare puts this guess to a test.
 
 ::: check chk:more-than-one-drawing
 1. Draw the resonance structures of sulfur dioxide, $\ce{SO2}$, with full counts. What do you foretell about its two bonds?
