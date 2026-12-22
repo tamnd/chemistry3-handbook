@@ -24,6 +24,6 @@
 - The records give no uncertainty. Where two sources measure the same thing, they can be far apart. For 2-propanol the vapour catches fire by itself at 456 °C in one and at 399 °C in the other. The records do not say how each of them was measured.
 - The temperatures of the columns are not all the same: the vapour pressure of toluene is for 25 °C, and that of the others for 20 °C. Four of the densities are for 25 °C.
 - The heat of vaporization of diethyl ether is 89.80 cal/g at 30 °C in the source. It was changed with 4.184 J for a calorie.
-- The heat of vaporization at 25 °C is larger than at the boiling point. Three records have both values, and there the difference is between 3 and 11 percent.
+- The heat of vaporization at 25 °C is larger than at the boiling point. Three records have both values, and there the difference is between 3 and 10 percent.
 - A program took the values out of the records. No person has compared them yet.
 - These are values of pure substances from a collection. For a bottle in a laboratory the data sheet of that bottle counts.
