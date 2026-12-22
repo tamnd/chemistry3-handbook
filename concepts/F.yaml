@@ -396,6 +396,28 @@
     vi: kết tinh lại
   home: F2/07-solids-from-liquids
   prerequisites: []
+- id: filtration
+  term:
+    en: filtration
+    vi: lọc
+  home: F2/07-solids-from-liquids/01-what-a-filter-stops
+  prerequisites: []
+- id: filtrate
+  term:
+    en: filtrate
+    vi: dịch lọc
+  forms:
+    en: [filtrates]
+  home: F2/07-solids-from-liquids/01-what-a-filter-stops
+  prerequisites: [filtration]
+- id: suction-filtration
+  term:
+    en: suction filtration
+    vi: lọc hút
+  forms:
+    en: [vacuum filtration]
+  home: F2/07-solids-from-liquids/01-what-a-filter-stops
+  prerequisites: [filtration]
 - id: laboratory-notebook
   term:
     en: laboratory notebook

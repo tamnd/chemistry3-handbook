@@ -8,7 +8,7 @@ This file sets the order in which the 248 volumes are written. The phases are th
 | --- | --- | --- | --- | --- |
 | 0. Tools | v0.1.0 to v0.4.0 | none: the four repositories, the chemistry checks of `chb`, the figures with molecules, the simulation harness, chemistry3-lean, and the sample chapter "How Fast?" of P2 | 0 | 0 |
 | 1. Pilot | v0.5.0, v0.6.0 | P1, P2 | 2 | 920 |
-| 2. First year | v0.7.0 to v0.12.0 | F4, F2, F3, F1, O1, E1 | 6 | 2,120 |
+| 2. First year | v0.7.0 to v0.12.0 | F4, F2, F3, F1, O1, E1 | 6 | 2,773 |
 | 3. Review | v1.0.0 | a second reading of the eight first-year volumes | 0 | 0 (revision) |
 | 4. Year two | v1.x, then v2.0.0 | the 11 year 2 volumes | 11 | 4,820 |
 | 5. Year three | v2.x, then v3.0.0 | the 15 year 3 volumes | 15 | 6,500 |
@@ -16,7 +16,7 @@ This file sets the order in which the 248 volumes are written. The phases are th
 | 7. Graduate | v4.x, then v5.0.0 | the 85 graduate volumes | 85 | 36,320 |
 | 8. Research | v5.x, then v6.0.0 | the 90 research volumes, with shelf X | 90 | 36,000 |
 | S. School track | beside phases 2 to 8 | high school, middle, elementary, then the olympiad volumes | 25 | 6,480 |
-| Total | | | 248 | 99,200 |
+| Total | | | 248 | 99,853 |
 
 ## Why the pilot is P1 and P2
 
@@ -50,10 +50,10 @@ In each table the order is a topological order inside the phase, with more depen
 | 4 | F4 The Language of Chemistry: Names, Formulas and Structures | 300 | 147 | S21 |
 | 5 | O1 Organic Chemistry I | 500 | 146 | F4, P1 |
 | 6 | F3 Measurement and Statistics for Chemists | 509 | 66 | S23 |
-| 7 | F2 Laboratory Practice and Safety | 320 | 36 | S23 |
+| 7 | F2 Laboratory Practice and Safety | 540 | 36 | S23 |
 | 8 | E1 Chemistry of Everyday Things | 320 | 0 | S20, S22 |
 
-Total: 8 volumes, 3,473 pages.
+Total: 8 volumes, 3,693 pages.
 
 ### Phase 4: year 2
 
