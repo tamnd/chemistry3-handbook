@@ -1,0 +1,43 @@
+# P2, chapter 12. The cell of zinc and copper with an outer source against it. The reader moves the voltage of the source
+# from 0 (a wire) to 2.2 V. The model is one resistance: I = (1.10 V - V)/10 ohm, and the mass is 63.546 g/mol times I t/(2 F)
+# for one hour. The 10 ohm are chosen and not measured, and a real cell does not follow a straight line.
+# The still picture is figs/P2/p2-12-cell-and-reverse.py.
+inputs:
+  - key: volt
+    label: {en: "Voltage of the source", vi: "Điện áp của nguồn"}
+    unit: "V"
+    min: 0
+    max: 2.2
+    step: 0.05
+    start: 0
+readout:
+  - key: current
+    label: {en: "Current, plus when the cell runs by itself", vi: "Dòng điện, dương khi pin tự chạy"}
+    unit: "mA"
+    digits: 0
+  - key: copper
+    label: {en: "Change of the copper strip in one hour", vi: "Lá đồng thay đổi trong một giờ"}
+    unit: "mg"
+    digits: 0
+say:
+  wire:
+    en: "No source, only a wire. The electrons fall from zinc to copper, and copper grows."
+    vi: "Không có nguồn, chỉ có dây dẫn. Electron rơi từ kẽm sang đồng, và lá đồng dày lên."
+  slower:
+    en: "The source pushes back, but the cell is stronger. The electrons still go to the copper, only slower."
+    vi: "Nguồn đẩy ngược lại, nhưng pin mạnh hơn. Electron vẫn sang đồng, chỉ chậm hơn."
+  still:
+    en: "The two pushes are equal. Nothing moves, and no metal changes its mass."
+    vi: "Hai lực đẩy bằng nhau. Không có gì chuyển động, khối lượng các kim loại không đổi."
+  back:
+    en: "The source is stronger. The electrons go to the zinc, zinc grows and copper dissolves."
+    vi: "Nguồn mạnh hơn. Electron đi về phía kẽm, lá kẽm dày lên và đồng tan ra."
+checks:
+  - in: {volt: 0}
+    out: {current: 110, copper: 130.4, say: wire}
+  - in: {volt: 0.6}
+    out: {current: 50, copper: 59.3, say: slower}
+  - in: {volt: 1.1}
+    out: {current: 0, copper: 0, say: still}
+  - in: {volt: 2}
+    out: {current: -90, copper: -106.7, say: back}

@@ -1,7 +1,7 @@
 title: Rust, Silver and Aluminium
 budget: 32
-concepts: [corrosion]
-figures: [p2-12-opening, p2-12-three-views-rust, p2-12-oxygen-in-drop, p2-12-drop-section, p2-12-where-the-metal-goes, p2-12-four-nails, p2-12-rust-against-humidity, p2-12-ladder-of-protection, p2-12-coat-scratched-zinc, p2-12-coat-scratched-tin, p2-12-boats-and-bridges, p2-12-aluminium-skin]
+concepts: [corrosion, electrolysis]
+figures: [p2-12-opening, p2-12-three-views-rust, p2-12-oxygen-in-drop, p2-12-drop-section, p2-12-where-the-metal-goes, p2-12-four-nails, p2-12-rust-against-humidity, p2-12-ladder-of-protection, p2-12-coat-scratched-zinc, p2-12-coat-scratched-tin, p2-12-boats-and-bridges, p2-12-aluminium-skin, p2-12-cell-and-reverse, p2-12-uphill-ladder, p2-12-water-split, p2-12-which-ion-first, p2-12-plating-section, p2-12-plating-particles, p2-12-mass-against-charge, p2-12-coulometer-1960, p2-12-faraday-runs, p2-12-faraday-through-time]
 sims: []
-data: []
-sources: [evans1926, ricard2023, han1996, martinelliorlando2024, galvanizers2026, park2004, greenspan1977, wagman1968, ackland2024, aga2021, nist2017, hinuma2026]
+data: [craig-1960]
+sources: [evans1926, ricard2023, han1996, martinelliorlando2024, galvanizers2026, park2004, greenspan1977, wagman1968, ackland2024, aga2021, nist2017, hinuma2026, xiao2023, faraday1849, craig1960, nist2026f, codata2022]
