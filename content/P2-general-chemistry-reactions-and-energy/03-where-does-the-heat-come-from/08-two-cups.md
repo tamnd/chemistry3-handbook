@@ -22,6 +22,8 @@ An adult stays at the table from the first bag to the last rinse.
 - **Keep every cup open.** Both reactions make a gas, 1 litre in the peroxide cup and more than 2 litres in the soda cup. Never do this in a bottle, a bag or a jar with a lid. A closed vessel can burst.
 - **Work in the sink or on a tray.** Take cups of half a litre, and fill them to less than a third. The foam needs the rest. Do not put your face over a cup, and open a window.
 - **Do not mix:** the peroxide stays away from vinegar, bleach and every cleaning product. Take peroxide of 3 percent and no stronger.
+- **No old thermometer with mercury in it.** When the glass breaks, the vapour is poisonous.
+- **The scale and the thermometer:** one with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Not for food.** Nobody drinks what is in the cups. The cups and the spoons do not go back to the kitchen.
 - **A spill:** wipe it up with a wet cloth, and wash the skin with water.
 - **Throw away:** pour each cup down the sink with much water. Leave the peroxide cup open until it has stopped foaming.
@@ -93,7 +95,7 @@ Both cups, each with the line drawn back. The rings are the temperatures that a 
 :::
 
 **The heat capacity.** Which mass warms or cools? In the peroxide cup take all 110 g of liquid as water. In the soda cup take the 100 g of water and leave the salt out. Ions in water add little to the heat capacity, and some even take a little away: the table has $+46$ J/(mol K) for $\ce{Na+}$ and $-136$ J/(mol K) for $\ce{Cl-}$ [@wagman1968]. Add 15 J/K for a light cup and the thermometer, or measure it as in @sec:hea-line-limits. So
-$$ C_p(\text{soda}) = 100 \times 4.18 + 15 = \qty{433}{J/K}, \qquad C_p(\text{peroxide}) = 110 \times 4.18 + 15 = \qty{475}{J/K}. $$
+$$ C_p(\text{soda}) = \qty{100}{} \times \qty{4.18}{} + \qty{15}{} = \qty{433}{J/K}, \qquad C_p(\text{peroxide}) = \qty{110}{} \times \qty{4.18}{} + \qty{15}{} = \qty{475}{J/K}. $$
 
 **The extent.** 8.00 g of soda with 84.01 g/mol are 0.0952 mol. The 10.0 g of acid could give 0.156 mol of hydrogen ions, so they are enough. In the peroxide, 3.00 g with 34.01 g/mol are 0.0882 mol, if the bottle is right.
 
@@ -131,9 +133,9 @@ Do your own work first.
 **The peroxide.** The table of this chapter gives $-94.66$ kJ/mol, as in @ex:hea-peroxide.
 
 **The soda.** From the table, soda with free hydrogen ions gives $+31.35$ kJ/mol. But your hydrogen ions sit on the citric acid, and to take them off costs a little too. A review of measurements has 4.07, 2.23 and $-3.38$ kJ/mol for the first, second and third one [@goldberg2002, Table 7.22]. Your soda needs 0.0952 mol from 0.0521 mol of acid. So each acid gives its first ion, and 83 of 100 give a second one:
-$$ \frac{4.07 + 0.83 \times 2.23}{1.83} = \qty{3.2}{kJ/mol}. $$
+$$ \frac{\qty{4.07}{} + \qty{0.83}{} \times \qty{2.23}{}}{\qty{1.83}{}} = \qty{3.2}{kJ/mol}. $$
 One more thing goes the other way. About 0.15 g of the gas stays in the water, as you can find with a scale (@lab:eqp-lost-mass). That is 3.6 percent of it, and dissolving gives back 20.29 kJ/mol, so 0.7 kJ/mol less. Together we expect
-$$ 31.35 + 3.2 - 0.7 = \qty{33.9}{kJ/mol}. $$
+$$ \qty{31.35}{} + \qty{3.2}{} - \qty{0.7}{} = \qty{33.9}{kJ/mol}. $$
 These numbers are for much water. In your cup the ions are crowded, and we do not know how much this changes. We found no direct measurement of this mixture.
 
 ## It did not work?
