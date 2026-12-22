@@ -1,0 +1,48 @@
+# Languages
+
+English is the source text, and each chapter is written in English and Vietnamese in the same pull request (D19). The system is that of the sister projects. This file gives what is special in chemistry: the names of elements and compounds, which changed in Vietnamese schools with the programme of 2018.
+
+## The order of work
+
+1. A chapter is written in English in `content/<volume>/<chapter>/`.
+2. In the same pull request the Vietnamese text is written in `i18n/vi/...` with the same file names. Each file names its English source and its hash.
+3. The Vietnamese text is written for a Vietnamese reader, not word for word. The structure is the same: the same blocks, labels, equations, figures and problems in the same order, and `chb check --lang vi` compares them. An example can change its setting where the English one means nothing in Vietnam (a bus fare, a dish, a plant), with the same numbers.
+4. A fix that changes the meaning changes both languages in one pull request.
+5. A volume whose Vietnamese text is not complete goes out in English, and the release notes say so. It does not stop the release.
+
+A person who teaches or works in chemistry in Vietnamese reads each volume before its first minor release. Until that person is found, the release notes say so.
+
+## Names of elements and compounds
+
+Two styles live side by side in Vietnam. Older books write `natri clorua`, `axit clohiđric`, `rượu etylic`. The programme of 2018 uses the English IUPAC names: `sodium chloride`, `hydrochloric acid`, `ethanol`. It keeps thirteen names of elements in Vietnamese: vàng, bạc, đồng, chì, sắt, nhôm, kẽm, lưu huỳnh, thiếc, nitơ, natri, kali and thuỷ ngân. The compounds of these thirteen take the IUPAC name, so the element is natri and its salt is sodium chloride. A child who learns today uses the new names; their parents know the old ones; the pharmacy and the market use the old ones too.
+
+| Rule | Example |
+| --- | --- |
+| The text uses the names of the school programme of 2018 | sodium chloride |
+| The thirteen elements of the list keep the Vietnamese name, with the English one at first use in each volume | natri (sodium), kali (potassium), sắt (iron) |
+| Every other element has its English name, with the older one at first use | magnesium (magie), oxygen (oxi) |
+| A compound has its IUPAC name, with the older one at first use, also when its element is on the list | sodium chloride (natri clorua), iron(III) oxide (sắt(III) oxit) |
+| A volume for adults (E1, E3, B11) repeats the older name where a label in the market or the pharmacy uses it | acetic acid (axit axetic, in vinegar) |
+| `elements.yaml` has `name_en`, `name_vi_element`, `name_vi_compound` and `name_vi_old`; a record in `substances/` has the new and the old name; the search of the site finds all of them | natri, sodium |
+| Formulas and symbols are the same in both languages | NaCl |
+
+The source of the list is in 01-research-2026.md. The standards TCVN 5529:2010 and TCVN 5530:2010, to which the programme refers, are read before the glossary is fixed. The spelling follows the programme: hoá học, thuỷ ngân. Where the textbooks differ from the programme, the glossary says which one the books follow.
+
+## The glossary
+
+`i18n/glossary/<shelf>.yaml` fixes one Vietnamese word for each term, with the fields `en`, `vi`, `home`, `source` and `note`. The first version of the tool reads one file for all shelves, `i18n/vi/glossary.yaml`; the split into one file for each shelf comes with v0.2.0. Sources in order: the programme of 2018 and its textbooks for school terms; the standard Vietnamese university textbooks for university terms; Vietnamese standards (TCVN) for units and hazard statements. A research term with no Vietnamese word in use keeps the English word in italics, with a short explanation at first use. Terms of mathematics and physics come from the glossaries of the sister projects.
+
+Terms that need care from the first day, because everyday Vietnamese or an older book uses them in another sense: chất (substance), hợp chất (compound), hỗn hợp (mixture), lượng chất (amount of substance), khối lượng mol (molar mass), nồng độ (concentration), hoạt độ (activity), cân bằng (equilibrium), tốc độ phản ứng (rate of reaction), độ tan (solubility), chất khử and chất oxi hoá.
+
+## Rules for both languages
+
+1. The decimal mark follows the language: a point in English, a comma in Vietnamese. `chb` sets it.
+2. Units and symbols are the same.
+3. Names of people keep their own spelling.
+4. The hazard statements use the official text of the GHS in each language, never a new translation.
+5. Safety boxes are translated first and read twice.
+6. Labels of figures come from sidecar files. A figure is looked at in both languages, because Vietnamese words are longer.
+
+## Later languages
+
+The structure allows more languages. A new one needs a glossary, a person who knows chemistry in that language, and the author's decision. None is planned before v2.0.0.
