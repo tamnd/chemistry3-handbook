@@ -137,7 +137,7 @@ If $s = 0.1$ mL, two thirds of the readings lie from 4.9 to 5.1. That is (a). If
 :::
 
 ::: answer exr:sca-two-hills
-From $D = 2s$ on. The packages 3 and 4 are only $0.6\,s$ apart, so their histogram has one hill.
+Above $D = 2s$. At exactly $2s$ the sum has one flat top. A histogram of a few hundred coins needs a larger distance before you can be sure, because the dip is shallow and the bars jump. The packages 3 and 4 are only $0.6\,s$ apart, so their histogram has one hill.
 :::
 
 ::: hint exr:sca-two-hills
@@ -153,7 +153,7 @@ Write $x_i - a = (x_i - \bar{x}) + (\bar{x} - a)$ and square it. In the sum of t
 :::
 
 ::: answer exr:sca-short-ruler
-The mean is about 1.2 mm too large. After about ten readings more of them hardly helped. The report needs a sentence like: "All readings were taken with one ruler, which we did not check against another one."
+The mean is about 1.2 mm too large. After about ten readings more of them hardly helped, because $2/\sqrt{10} = 0.6$ mm is already only half of the shared 1.2 mm. The report needs a sentence like: "All readings were taken with one ruler, which we did not check against another one."
 :::
 
 ::: hint exr:sca-short-ruler

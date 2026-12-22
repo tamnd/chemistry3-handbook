@@ -5,7 +5,7 @@ title: Summary
 One rod gave 100 results, and none of them is the right one. @fig:sca-summary-map has the whole way in one picture, from the readings to the line on the label.
 
 ::: figure fig:sca-summary-map {fig=f3-03-summary-map width=1}
-The label for the rod, at last. (a) The readings make a crowd with the width $s$. (b) The mean of all of them has a crowd of its own, $\sqrt{N}$ times narrower. (c) A push that all readings share is in neither of the two, and more readings do not show it. Numbers: [@youden1984, Table 6].
+The label for the rod, at last. (a) The readings make a crowd with the width $s$. You see 99 of the 100, because the lone 0.082 is off the scale. (b) The mean of all of them has a crowd of its own, $\sqrt{N}$ times narrower. (c) A push that all readings share is in neither of the two, and more readings do not show it. Numbers: [@youden1984, Table 6].
 :::
 
 - *The histogram.* Many readings make a shape, and the shape is steadier than any reading. The bins are your choice, so try two or three widths (@def:sca-histogram).

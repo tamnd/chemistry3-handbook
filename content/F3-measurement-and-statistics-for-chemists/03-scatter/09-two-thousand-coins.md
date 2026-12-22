@@ -45,7 +45,7 @@ Do your own work first.
 | Mean, g | 7.5197 | 7.5232 | 7.5095 | 7.5311 | 7.5314 | 7.5152 | 7.5230 | 7.5167 |
 | $s$, g | 0.0344 | 0.0355 | 0.0370 | 0.0294 | 0.0296 | 0.0334 | 0.0330 | 0.0364 |
 
-- **Neighbours.** The means of 25 coins inside a package scatter by 0.0109 g, and $s/5$ is 0.0069 g. This surprised us (@fig:sca-lab-tens). In a thousand lists that we shuffled inside the packages, no value was as large. So neighbours share something, inside a package too.
+- **Neighbours.** The means of 25 coins inside a package scatter by 0.0109 g, and $s/5$ is 0.0069 g. This surprised us (@fig:sca-lab-tens). In a thousand lists that we shuffled inside the packages, no value was as large. So neighbours share something, inside a package too. How much they share is less sure, because it hangs on the place of the cut. Begin the parts ten coins later, with nine parts in each package, and the scatter is only 0.0079 g. We tried 24 other cuts. The mean of their results is 0.0086 g, or 1.3 times the law, and our first cut gave more than any of them. In two thousand shuffled lists this mean was never above 0.0083 g.
 - **The halves.** The left side of @eq:sca-halves gives 0.0030 g, and the right side 0.0031 g. The two halves of a package stand together, and the packages do not (@fig:sca-lab-halves). The halves of package 3 are farther apart than the others, by 0.011 g. This is 2.5 times the scatter of such a difference, and among eight packages chance does this about once in ten times.
 - **The strange coins.** They are number 516 with 7.201 g, in package 3, and number 1775 with 7.752 g, in package 8. Without them $s$ falls to 0.0332 g, and the eight means still scatter by 0.0074 g. They explain nothing.
 - **The shuffle.** We did it a thousand times. The eight means then scatter by 0.0021 g on the average, and the largest of the thousand values was 0.0042 g. The 0.0076 g of the real order never came.
@@ -58,14 +58,17 @@ The whole list from left to right. Each dot is the mean of 25 coins. The level l
 Each package in two halves of 125 coins. A bar reaches $s/\sqrt{125}$ to each side. A slow drift of the balance would separate the halves of a package too. Data: our sums from the list of [@shkedy2006].
 :::
 
-**What can you conclude?** The assistants needed 7 hours and 22 minutes for the 2000 coins. That is 13 seconds for a coin, 6 minutes for 25 coins and nearly an hour for a package. So the list tells two stories. One push stays for some minutes and is gone after half an hour, because it leaves no trace in the halves. The other one jumps where one package ends and the next begins, and it stays for the whole package. A slow drift through the day does not fit, because it would not know where a package ends.
+**What can you conclude?** The assistants needed 7 hours and 22 minutes for the 2000 coins. That is 13 seconds for a coin, 6 minutes for 25 coins and nearly an hour for a package. So the list tells two stories. One push jumps where one package ends and the next begins, and it stays for the whole package. A slow drift through the day does not fit, because it would not know where a package ends.
 
-We do not know the cause of either. Coins that lie side by side in a package may have been pressed one after the other. The scale showed 0.000 g before each coin, so its zero was right, but its reading at 7.5 g can move for some minutes, and somebody can set it anew before each package. The paper does not say, and the list cannot tell you. Whoever weighs the next 2000 coins should mix them first.
+The other story is that neighbours share something. If each 25 coins had a push of their own, then the halves would have to show it too, with $0.0109/\sqrt{5} = 0.0049$ g in place of 0.0030 g. They show less than that. We put the ten parts of each package into a random order twenty thousand times, and in 8 of 100 cases the halves were as quiet as here. So this can be chance, and the list does not say.
+
+We do not know the cause of either. Coins that lie side by side in a package may have been pressed one after the other. The scale showed 0.000 g before each coin, so its zero was right, but its reading at 7.5 g can still move. Two sentences of the paper speak against the scale: it was calibrated at the start, and the temperature of the room was kept constant. The paper also says that each mass was typed into the list when it was read, and the whole test of neighbours rests on this. The cause is not in the paper, and the list cannot tell you. Whoever weighs the next 2000 coins should mix them first.
 
 You have used a comparison that chemists make each week: the scatter inside the groups against the scatter between them. Chapter 11 makes a method of it.
 
 ## Change one thing
 
+- Move the cut. Leave out the first 5, 10 or 20 coins of each package and cut the rest into nine parts of 25. How much of the 1.6 stays?
 - Cut the packages into parts of 5, 10 and 50 coins. At which size is the scatter farthest above the law?
 - Take one coin from each package, eight in all, and compute their mean. Do this for the first, the second and the third coin of each package, and so on. How do these 250 means scatter, and what does the law say?
 - Weigh 20 coins of one kind from your own purse on a scale with a step of 0.01 g. Is their $s$ larger than 0.034 g? What has happened to your coins that had not happened to these? Coins never go into the mouth, and they stay away from small children, who can choke on them. Wash your hands afterwards.

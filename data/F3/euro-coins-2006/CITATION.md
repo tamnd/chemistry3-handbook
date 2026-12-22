@@ -18,5 +18,5 @@ Two assistants weighed 2000 new Belgian coins of one euro, one by one, on a bala
 
 - The paper gives no uncertainty for a single mass. The step of the balance is 0.001 g, and the coins scatter by 0.034 g.
 - The means of the packages scatter 3.5 times as much as 250 independent coins allow. The paper names no cause.
-- The means of 25 neighbours inside a package scatter 1.6 times as much as independent coins allow. This is our own finding and is not in the paper.
+- The means of 25 neighbours inside a package scatter 1.6 times as much as independent coins allow, with the cut of `parts.csv`. Over 24 other places of the cut the mean is 1.3 times. This is our own finding and is not in the paper.
 - The paper names three outliers: 7.201 g in package 3, 7.656 g in package 5 and 7.752 g in package 8. All three are in the means.

@@ -11,7 +11,7 @@ assert abs(S / 10 - 0.30) < 0.005
 
 
 @figure("f3-03-summary-map", size=(FULL, 2.5), panels=3, cols=3, aspect="auto", kind="graph",
-        alt="Three panels with the same scale. Left, the histogram of the 100 results with its mean at 0.0678 percent and a "
+        alt="Three panels with the same scale. Left, the histogram of 99 of the 100 results (the lone 0.082 is off the scale) with its mean at 0.0678 percent and a "
             "bar s of 0.0030 percent. Middle, a narrow curve at the same mean with the width 0.0003 percent. Right, the "
             "pale histogram and the narrow curve stand together, a dashed line with a question mark stands to the left "
             "of them, and an arrow b leads from it to the curve.")
