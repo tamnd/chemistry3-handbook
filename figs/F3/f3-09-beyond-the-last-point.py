@@ -36,4 +36,4 @@ def beyond(c):
     c.segment(f(95, F.at(95)), f(95, VOLT_E[-1] + 0.0009), color=REST, width=1.4)
     c.text(f(95, 0.1715), "13 mV", pos="right", gap=4, color=REST)
     c.text(f(21, 0.2345), "used for the line", pos="right", gap=2, color=READ)
-    c.text(f(68, 0.181), "read later", pos="left", gap=2, color=READ)
+    c.text(f(68, 0.181), "not used", pos="left", gap=2, color=READ)
