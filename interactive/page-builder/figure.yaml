@@ -1,0 +1,44 @@
+# F2, chapter 12. The fields of a page are filled in one after the other, and the questions of a stranger that are still open.
+# The still picture is figs/F2/f2-12-page-builder.py.
+inputs:
+  - key: fields
+    label: {en: "Fields that are filled in", vi: "Số mục đã điền"}
+    min: 0
+    max: 8
+    step: 1
+    start: 1
+readout:
+  - key: open
+    label: {en: "Questions still open", vi: "Câu hỏi còn bỏ ngỏ"}
+    unit: ""
+    digits: 0
+say:
+  empty:
+    en: "This is the page with seven lines. The stranger has nine questions."
+    vi: "Đây là trang chỉ có bảy dòng. Người lạ có chín câu hỏi."
+  answers:
+    en: "This field answers what the stranger asked."
+    vi: "Mục này trả lời điều người lạ đã hỏi."
+  silent:
+    en: "No question goes away. This field is for something that the stranger did not think of."
+    vi: "Không câu hỏi nào mất đi. Mục này dành cho điều người lạ chưa nghĩ tới."
+  did:
+    en: "Five questions go away, and a new one comes: the page now says that you stirred, but not for how long."
+    vi: "Năm câu hỏi mất đi và một câu mới xuất hiện: trang giấy nói bạn có khuấy, nhưng không nói khuấy bao lâu."
+  last:
+    en: "All eight fields are filled in. One question is left."
+    vi: "Cả tám mục đã được điền. Còn lại một câu hỏi."
+checks:
+  - in: {fields: 0}
+    out: {open: 9, say: empty}
+  - in: {fields: 1}
+    out: {open: 8, say: answers}
+  - in: {fields: 4}
+    out: {open: 8, say: silent}
+  - in: {fields: 5}
+    out: {open: 4, say: did}
+  - in: {fields: 7}
+    out: {open: 1, say: answers}
+  - in: {fields: 8}
+    out: {open: 1, say: last}
+# By hand: 9 questions, of which date answers 1, what I did 5, what I saw 1, numbers 2; what I did brings 1 new one.
