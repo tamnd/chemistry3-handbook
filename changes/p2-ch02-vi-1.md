@@ -1,2 +1,0 @@
-- Added: the opening and sections 1 and 2 of P2 Chapter 2 in Vietnamese.
-- Added: Vietnamese words for twelve terms of solutions and titration in the glossary.

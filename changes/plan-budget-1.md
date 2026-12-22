@@ -1,1 +1,0 @@
-- Changed: the page budgets of P1 and P2 are the pages of the built draft: 718 pages of chapters in P1 and 756 in P2. The plans say where the books grew.

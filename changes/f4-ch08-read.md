@@ -1,1 +1,0 @@
-- Fixed: F4 Chapter 8: from 40 to 41 carbons the number of alkanes grows by a factor of 2.65, not 2.64.

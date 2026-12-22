@@ -14,9 +14,9 @@ A guess is not enough. @fig:wor-search shows the way to an answer that you can t
 From a word in any language to a drawing. The word is needed only for the first step.
 :::
 
-Put the word into an open data base. It gives you a record, and in the record stand the CAS number 144-55-8 and the key UIIMBOGNXHQVGW-UHFFFAOYSA-M [@wikidatalabels2026]. Take the key to a second data base that has structures. Now you see a sodium ion and a hydrogencarbonate ion, so the bag holds baking soda.
+Put the word into an open database. It gives you a record, and in the record stand the CAS number 144-55-8 and the key UIIMBOGNXHQVGW-UHFFFAOYSA-M [@wikidatalabels2026]. Take the key to a second database that has structures. Now you see a sodium ion and a hydrogencarbonate ion, so the bag holds baking soda.
 
-Why take the detour over the key? You could search the second data base for the word. But a search for a word finds what somebody typed. With the key you ask for one structure, and either it is there or it is not.
+Why take the detour over the key? You could search the second database for the word. But a search for a word finds what somebody typed. With the key you ask for one structure, and either it is there or it is not.
 
 ## Four ways to say one thing {#sec:wor-four-ways}
 
@@ -72,7 +72,7 @@ Now it is your turn. This is the milestone of the volume. There are sixty substa
 Fifty rows out of sixty is the goal. Do not do them in one evening. Fifteen rows are a good portion, and a mistake that you find on Monday is worth more than a row that you copied on Sunday.
 
 ::: pitfall
-Six rows need a rule of their own: iron(III) oxide, titanium dioxide and the four complexes. The first two are solids in which every ion has many neighbours. A line describes a molecule, and there is none. For complexes the programs do not agree on how to write the bonds to the metal. In open data bases Prussian blue even has two keys. So for these six give the name, the formula and a drawing of the ions or of the complex. The line from the data base stands in the answers, and you only read it.
+Six rows need a rule of their own: iron(III) oxide, titanium dioxide and the four complexes. The first two are solids in which every ion has many neighbours. A line describes a molecule, and there is none. For complexes the programs do not agree on how to write the bonds to the metal. In open databases Prussian blue even has two keys. So for these six give the name, the formula and a drawing of the ions or of the complex. The line from the database stands in the answers, and you only read it.
 :::
 
 And one row needs the CAS number as well. The key of cisplatin is the key of its partner too. If you drew the two chlorides on opposite sides, the judge would not notice, but a doctor would.

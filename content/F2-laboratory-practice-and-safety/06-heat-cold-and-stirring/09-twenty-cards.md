@@ -48,7 +48,11 @@ Your set-up can be different from ours and still be good. A reason counts more t
 | B, ethyl acetate boils | 1 to 6, 8, 10, 11, 13 to 20 | 7, because 97 °C is hard to hold with water; 9; 12, because the boiling holds the temperature |
 | C, 0 °C | 1, 2, 4 to 6, 9, 10, 12, 17 to 20 | 7, 8; 3 and 13 to 16; 11, because the plate only stirs and its heat stays off |
 
-Two of the choices are worth a talk. In task A the ethanol does not boil at 60 °C. But it has much vapour at this temperature, and in two hours a part of it would be gone, so the condenser is there all the same. In task B a thermometer in the flask is no mistake. It would tell you when the ethyl acetate is gone.
+@fig:bat-cards-task-c shows one way to lay out task C. Two of the choices are worth a talk. In task A the ethanol does not boil at 60 °C. But it has much vapour at this temperature, and in two hours a part of it would be gone, so the condenser is there all the same. In task B a thermometer in the flask is no mistake. It would tell you when the ethyl acetate is gone.
+
+::: figure fig:bat-cards-task-c {fig=f2-06-cards-task-c width=1}
+Twelve cards for task C. The two in blue hold the cold and watch it. The three at the right belong to the room and not to the apparatus.
+:::
 
 And here is what goes wrong for some of the cards:
 

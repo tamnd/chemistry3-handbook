@@ -1,1 +1,0 @@
-- Added: Five blocks of P2 that the Lean statements of Chapters 1 and 6 point to: what "balanced" means, the smallest whole numbers, the straight line of order one, the course of order zero, and the line of Arrhenius. The Vietnamese text has the same blocks.

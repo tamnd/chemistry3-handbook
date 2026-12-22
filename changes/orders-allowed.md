@@ -1,1 +1,0 @@
-- Safety: Two sentences that read as orders to the reader are a thought experiment and a task of a laboratory now, and three harmless ones have a note for the check H008.
