@@ -12,6 +12,7 @@ phys3: []
 cas: [65]
 units: SI
 lean_lib: F1
+status: draft                    # not every chapter is complete; remove this line for the release
 chapters:
   - 01-numbers-with-units
   - 02-powers-and-logarithms

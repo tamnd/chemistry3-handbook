@@ -12,6 +12,7 @@ phys3: [F2]
 cas: [79, 80]
 units: SI
 lean_lib: F3
+status: draft                    # not every chapter is complete; remove this line for the release
 chapters:
   - 01-what-is-a-measurement
   - 02-the-units-of-chemistry
