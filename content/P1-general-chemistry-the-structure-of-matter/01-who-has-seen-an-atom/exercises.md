@@ -62,7 +62,7 @@ How many atoms lie side by side across the full stop at the end of this sentence
 :::
 
 ::: exercise exr:ato-dust {level=2 kind=context}
-Dust floats in the air for hours, and a stone does not. @fig:ato-problem-dust compares two motions of a tiny droplet of water in still air. It falls, and the molecules of the air push it about.
+Dust floats in the air for hours, and a stone does not. @fig:ato-problem-dust compares two motions of a tiny droplet of water in still air. The air is so damp that the droplet does not dry up. It falls, and the molecules of the air push it about.
 
 1. How far does a droplet of 10 µm fall in one second? How far do the hits move it?
 2. At what width are the two about equal?
