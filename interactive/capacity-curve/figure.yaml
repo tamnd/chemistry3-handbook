@@ -1,0 +1,62 @@
+# P2, chapter 9. The buffer capacity from the equation of Section 9.3. pKw is 14.00. The still picture is figs/P2/p2-09-capacity-curve.py.
+inputs:
+  - key: ph
+    label: {en: "pH of the solution", vi: "pH của dung dịch"}
+    min: 1.0
+    max: 13.0
+    step: 0.01
+    start: 5.76
+  - key: c
+    label: {en: "Both partners together, mol/L", vi: "Tổng nồng độ hai thành phần của cặp, mol/L"}
+    min: 0.02
+    max: 0.30
+    step: 0.01
+    start: 0.20
+  - key: pka
+    label: {en: "p<var>K</var><sub>a</sub> of the pair", vi: "p<var>K</var><sub>a</sub> của cặp"}
+    min: 3.0
+    max: 11.0
+    step: 0.01
+    start: 4.76
+readout:
+  - key: beta
+    label: {en: "Capacity <var>β</var>", vi: "Dung lượng đệm <var>β</var>"}
+    unit: "mol/L"
+    digits: 4
+  - key: best
+    label: {en: "The pair at its best place", vi: "Của cặp ở chỗ tốt nhất"}
+    unit: "mol/L"
+    digits: 4
+  - key: share
+    label: {en: "Left of the best", vi: "Còn lại so với chỗ tốt nhất"}
+    unit: "%"
+    digits: 1
+  - key: base
+    label: {en: "Share of the base partner", vi: "Phần bazơ trong cặp"}
+    unit: "%"
+    digits: 1
+say:
+  top:
+    en: "The top of the hill. The two partners are nearly equal, so both an acid and a base find somebody."
+    vi: "Đỉnh đồi. Hai thành phần của cặp gần bằng nhau, nên cả axit lẫn bazơ thêm vào đều gặp chất nhận."
+  side:
+    en: "Within one step of the p<var>K</var><sub>a</sub>. About a third of the best is left, or more."
+    vi: "Cách p<var>K</var><sub>a</sub> không quá một đơn vị. Còn lại khoảng một phần ba so với chỗ tốt nhất, hoặc nhiều hơn."
+  tail:
+    en: "More than one step away. One partner is nearly used up, and less than a third is left."
+    vi: "Cách p<var>K</var><sub>a</sub> hơn một đơn vị. Một thành phần gần như đã hết, và còn chưa đến một phần ba."
+  wall:
+    en: "This is a wall of water. The solution resists because it already holds much H₃O⁺ or OH⁻. The pair gives less than half of the capacity here."
+    vi: "Đây là bức tường của nước. Dung dịch chống lại sự thay đổi vì đã có nhiều H₃O⁺ hoặc OH⁻. Cặp axit bazơ góp chưa đến một nửa dung lượng ở đây."
+# By another way: the slope of the strong base against the pH, as a difference over 0.00002 of pH with 50 digits.
+checks:
+  - in: {ph: 4.76, c: 0.20, pka: 4.76}
+    out: {beta: 0.11516927, best: 0.1151292546497023, share: 100, base: 50, say: top}
+  - in: {ph: 5.76, c: 0.20, pka: 4.76}
+    out: {beta: 0.038063272, best: 0.1151292546497023, share: 33.05785123966942, base: 90.9090909090909, say: side}
+  - in: {ph: 7, c: 0.20, pka: 4.76}
+    out: {beta: 0.0026202223, best: 0.1151292546497023, share: 2.2754961730836505, base: 99.42785242829096, say: tail}
+  - in: {ph: 7.4, c: 0.05, pka: 7.21}
+    out: {beta: 0.027448531, best: 0.028782314, share: 95.3636381084323, base: 60.766106412682, say: top}
+  - in: {ph: 12.2, c: 0.30, pka: 9.24}
+    out: {beta: 0.037249276, best: 0.17269388197455343, share: 0.4376310465081292, base: 99.89047227514786, say: wall}
