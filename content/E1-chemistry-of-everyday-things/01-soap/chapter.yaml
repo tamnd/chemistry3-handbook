@@ -1,0 +1,7 @@
+title: Soap
+budget: 42
+concepts: [surfactant, hard-water]
+figures: [e1-01-greasy-plate-two-pours, e1-01-water-holds-water, e1-01-oil-makes-a-ball, e1-01-head-and-tail, e1-01-same-tail-other-head, e1-01-soap-turn, e1-01-where-will-it-sit, e1-01-skin-of-soap, e1-01-surface-weakens, e1-01-pepper-runs, e1-01-ball-of-tails, e1-01-add-soap-count-balls, e1-01-not-a-fixed-ball, e1-01-micelle-and-light, e1-01-three-steps-off-the-plate, e1-01-soap-at-work, e1-01-coats-keep-apart, e1-01-dish-hand-cloth, e1-01-foam-is-not-the-work, e1-01-three-jars, e1-01-hardness-scale, e1-01-calcium-takes-two, e1-01-scum-in-three-views, e1-01-soap-lost-in-a-basin, e1-01-washing-soda-goes-first, e1-01-rain-has-none, e1-01-fat-to-soap, e1-01-why-not-at-home, e1-01-soap-factory, e1-01-bar-liquid-syndet, e1-01-ph-of-three-bars, e1-01-twenty-seconds, e1-01-soap-in-the-eye, e1-01-lab-hardness-page, e1-01-problem-four-molecules, e1-01-problem-two-towns, e1-01-solution-oil-over-water, e1-01-summary-one-molecule-four-places]
+sims: []
+data: [sds-cmc, hardness-classes]
+sources: [mukerjee1971, dwihardness2026, tarun2014, poisoncontrol2026, poisoncontroldishsoap2026, poisoncontrolsoap2026, poisoncontrollye2026, nhshands2026, pockels1891, pubchem2026, ioc2010, cooper2015, schmidt2009, flowers2019]
