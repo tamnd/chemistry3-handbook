@@ -1,0 +1,2 @@
+- Added: Section 7.5 of P2, "Surfaces": the converter of a car, oxygen that splits on a metal, a surface that is full of the wrong guest, the volcano of twelve metals, and grains that grow. With six figures and the data set `formic-acid-volcano`.
+- Fixed: Chapter 7 of P2 after its second reading. Michaelis and Menten took samples and stopped them with soda, the 56 kJ/mol of iodide has a source that prints it, and the turns of catalase have a source.

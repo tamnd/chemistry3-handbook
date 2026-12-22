@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="142.54pt" viewBox="0 0 377.67 142.54">
 <!-- figure p2-07-enzyme-busy from figs/P2/p2-07-enzyme-busy.py, function enzyme_busy; fig:cat-enzyme-busy -->
-<metadata id="m3-figure">{"name": "p2-07-enzyme-busy", "source": "figs/P2/p2-07-enzyme-busy.py", "function": "enzyme_busy", "labels": ["fig:cat-enzyme-busy"], "sha256": "b50070bf6cc6af9dd88420b6292e91f45c2b7442deca9a152862ab1192320c8d", "kind": "particles", "alt": "Three boxes with ten enzymes each, drawn as brown discs with a notch. With 3 free sugar molecules, 2 enzymes hold one. With 12 free ones, 5 enzymes hold one. With 108 free ones, 9 enzymes hold one, and only one is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-enzyme-busy", "source": "figs/P2/p2-07-enzyme-busy.py", "function": "enzyme_busy", "labels": ["fig:cat-enzyme-busy"], "sha256": "e3c748abdb364815fa14fd9f3dc3186af2e8370f0e5ce7f58a35a546214b06ba", "kind": "particles", "alt": "Three boxes with ten enzymes each, drawn as brown discs with a notch. With 3 free sugar molecules, 2 enzymes hold one. With 12 free ones, 5 enzymes hold one. With 108 free ones, 9 enzymes hold one, and only one is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

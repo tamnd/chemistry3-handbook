@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.02pt" height="173.05pt" viewBox="0 0 373.02 173.05">
 <!-- figure p2-07-perpetual-machine from figs/P2/p2-07-perpetual-machine.py, function perpetual_machine; fig:cat-perpetual-machine -->
-<metadata id="m3-figure">{"name": "p2-07-perpetual-machine", "source": "figs/P2/p2-07-perpetual-machine.py", "function": "perpetual_machine", "labels": ["fig:cat-perpetual-machine"], "sha256": "b71ea8d86b3280a8458be1938fe7bee451c5b49d476da198317167ea54cb05b0", "kind": "drawing", "alt": "Two cylinders with a piston and arrows from one to the other and back. On the left the catalyst is out of the gas, there are nine single particles, and the piston is high. On the right the catalyst is in the gas, most particles are in pairs, and the piston is low. The arrows make a circle that is struck out."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-perpetual-machine", "source": "figs/P2/p2-07-perpetual-machine.py", "function": "perpetual_machine", "labels": ["fig:cat-perpetual-machine"], "sha256": "9b0c2a976e8681192691771fcc61f535b320fbca78f39c076acb400e8b97a809", "kind": "drawing", "alt": "Two cylinders with a piston and arrows from one to the other and back. On the left the catalyst is out of the gas, there are nine single particles, and the piston is high. On the right the catalyst is in the gas, most particles are in pairs, and the piston is low. The arrows make a circle that is struck out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

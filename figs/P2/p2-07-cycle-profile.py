@@ -17,7 +17,7 @@ assert VALLEY < SECOND < IODIDE_EA
             "kilojoule per mole, falls into a shallow valley with the hypoiodite ion, climbs a second and lower hill, and falls "
             "to the products, 189 kilojoule below the start.")
 def cycle_profile(c):
-    p = ch.profile(c, (0, IODIDE_EA, VALLEY, SECOND, END), source="sweeney2014 for the first hill; the valley and the second hill are drawn",
+    p = ch.profile(c, (0, IODIDE_EA, VALLEY, SECOND, END), source="dolhun2012 for the first hill; the valley and the second hill are drawn",
                    color=IODIDE, height=5.4, step=2.4, half=0.6, low=END, high=IODIDE_EA)
     c.label(p.at(0), r"\mathrm{I^- + 2\,H_2O_2}", pos="below", gap=5)
     c.label(p.at(2), r"\mathrm{IO^-}", pos="below", color=IODIDE, gap=5)

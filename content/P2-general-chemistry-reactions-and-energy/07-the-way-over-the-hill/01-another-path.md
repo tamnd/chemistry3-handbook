@@ -24,10 +24,12 @@ This changes the question. The molecules in the bottle do not climb the hill of 
 |:--|--:|:--|
 | in the water, when the $\ce{O-O}$ bond breaks | 210 | [@petersson2026] |
 | on the wall of a steel tube, 100 to 280 °C | 62 | [@lin1991, abstract] |
-| in water with iodide ions | 56 | [@sweeney2014, abstract] |
+| in water with iodide ions | 56 | [@dolhun2012] |
 | in catalase, the enzyme of a mould | 12.9 ± 0.7 | [@milek2018] |
 
-*Four paths for one reaction.*
+*Four paths for one reaction. The number for iodide is second-hand: a teaching text gives it after a book of 1947.*
+
+The same text gives 75 kJ/mol for peroxide "without a catalyst", and you will meet this number in other books. It is much less than the bond costs. So in that liquid, too, the molecules hardly went over the hill of 210 kJ/mol by themselves. Something helped, perhaps the wall of the vessel, and nobody had put it there on purpose.
 
 The last line leads back to the yeast. [Catalase]{.idx} is an [enzyme]{.idx}, a protein that a living cell makes to speed up a reaction. Peroxide forms in cells as a by-product and harms them, and nearly all cells that live in air have catalase against it. Baker's yeast has two kinds of it [@martins2019]. @fig:cat-three-views-peroxide shows the yeast in three views.
 
@@ -101,7 +103,7 @@ Is $A$ the same? Hardly. In $A$ stands how often the molecules meet the catalyst
 Is the path with the low hill always the fast one? Look at the two lines of Arrhenius in @fig:cat-arrhenius-two-lines, one for steel and one for the molecules by themselves.
 
 ::: figure fig:cat-arrhenius-two-lines {fig=p2-07-arrhenius-two-lines width=0.8}
-Peroxide in water, on a steel wall and by itself. The thick part was measured [@lin1991, abstract]. The dashed line has the measured barrier of 210 kJ/mol and the $A$ that we guessed above. Water is not a liquid at the crossing. The lines are extended only to show the idea.
+Peroxide in water, on a steel wall and by itself. The thick part was measured in a tube 4 mm wide [@lin1991, abstract]. The dashed line has the measured barrier of 210 kJ/mol and the $A$ that we guessed above. Water is not a liquid at the crossing. The lines are extended only to show the idea.
 :::
 
 The low hill gives the flat line. Toward the left, where it is hot, the steep line gains on it, and at some temperature it overtakes. There most molecules have enough energy for any hill, and the values of $A$ decide. The wall has few places and the water has many molecules, so the wall loses.
