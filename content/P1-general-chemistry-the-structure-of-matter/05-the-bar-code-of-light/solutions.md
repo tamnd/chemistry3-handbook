@@ -19,3 +19,10 @@ title: Solutions
 4. One red packet is small, but a lamp can send any number of them. The strength of a lamp is the energy of all its packets in a second.
 5. The line gives $0.4124 \times (10 - 4.39) = 2.3$ eV.
 :::
+
+::: answer chk:balmers-numbers
+1. The fraction is $64/60 = 16/15$, and $364.60 \times 16/15 = 388.91$ nm. This is at the edge of the violet, and most eyes do not see it.
+2. $n_1 = 3$ and $n_2 = 4$. Then $1/\lambda = 1.09678\times10^7 \times (1/9 - 1/16) = 5.3316\times10^5$ for each metre, and the wavelength is 1875.6 nm, in the infrared.
+3. No. 102.57 nm is the line with $n_2 = 3$, and there is no whole number between 3 and 4. The other series lie at longer waves.
+4. The fractions were chosen so that they fit the four lines. Nobody could choose anything for the fifth. A wrong rule would have missed it.
+:::
