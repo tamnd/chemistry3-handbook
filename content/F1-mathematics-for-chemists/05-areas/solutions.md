@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:strips
 1. Between \qty{282.5}{J} and \qty{295.2}{J}. The step is \qty{10}{K} wide, and the curve goes up inside it.
-2. The gap is \qty{35.35}{J/K} times the width. It is less than \qty{100}{J} when the strips are thinner than \qty{2.83}{K}. For \qty{250}{K} you need 89 strips.
+2. The gap is \qty{35.34}{J/K} times the width. It is less than \qty{100}{J} when the strips are thinner than \qty{2.83}{K}. For \qty{250}{K} you need 89 strips.
 3. At most 2.0 A during all 3 hours, which is \qty{6.0}{A.h}. At least 0.5 A during all 3 hours, which is \qty{1.5}{A.h}. The area under the curve stands for the charge. In coulombs the bounds are 21,600 C and 5400 C.
 4. The area on the paper is four times as large. The heat is the same, since one square on the paper now stands for a quarter of the joules.
 :::
@@ -21,7 +21,7 @@ title: Solutions
 ::: answer chk:a-small-table
 1. $(3^3 - 1^3)/3 = 26/3$, about 8.67. The width is 2 and the heights at the ends are 1 and 9, so the area lies between 2 and 18.
 2. $w$ = +1718 J. The ends have changed places, so the ratio is $1/2$, and $\ln (1/2) = -\ln 2$. The plus says that somebody does work on the gas.
-3. From 10 to 40 L is two doublings, so 2 times 1718 J, which is 3437 J.
+3. From 10 to 40 L is two doublings, so 2 times 1718 J, about 3.44 kJ.
 4. The rule for powers was used for $n = -1$, the one power for which it does not hold. It divides by zero. The area is $\ln 2$.
 5. $0.632 \times \qty{2.0}{A} \times \qty{30}{s} = \qty{38}{C}$.
 :::
