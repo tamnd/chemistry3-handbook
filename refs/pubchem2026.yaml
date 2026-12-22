@@ -1,0 +1,9 @@
+key: pubchem2026
+type: web
+title: PubChem
+publisher: National Center for Biotechnology Information, U.S. National Library of Medicine
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/
+accessed: 2026-12-22
+open: true
+note: Properties of single compounds, as sodium chloride (compound 5234), sucrose (5988) and Brilliant Blue FCF (19700). Each record names the source of each value.

@@ -237,7 +237,7 @@
     vi: dung dịch
   forms:
     en: [solutions]
-  home: P2/02-a-kitchen-of-solutions
+  home: P2/02-a-kitchen-of-solutions/01-what-dissolving-does
   prerequisites: [mixture]
   first_met: S15
 - id: amount-concentration
@@ -246,7 +246,7 @@
     vi: nồng độ mol
   forms:
     en: [amount concentrations]
-  home: P2/02-a-kitchen-of-solutions
+  home: P2/02-a-kitchen-of-solutions/02-concentration
   prerequisites: [solution, mole]
   first_met: S15
 - id: precipitate
@@ -255,7 +255,7 @@
     vi: chất kết tủa
   forms:
     en: [precipitates]
-  home: P2/02-a-kitchen-of-solutions
+  home: P2/02-a-kitchen-of-solutions/04-what-falls-out
   prerequisites: [solution, ion]
   first_met: S10
 - id: enthalpy
