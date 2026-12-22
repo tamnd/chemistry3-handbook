@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.76pt" height="90.03pt" viewBox="0 0 302.76 90.03">
 <!-- figure f3-01-calculator-digits from figs/F3/f3-01-calculator-digits.py, function calculator_digits; fig:val-calculator-digits -->
-<metadata id="m3-figure">{"name": "f3-01-calculator-digits", "source": "figs/F3/f3-01-calculator-digits.py", "function": "calculator_digits", "labels": ["fig:val-calculator-digits"], "sha256": "6f9e92a9e7b38e3ed32941f01aa05d5ee6b15630f2c5a654b5e8e5f6a5fbb43a", "kind": "drawing", "alt": "Three rows. 19.9 mm divided by 263 is 0.0756654 mm, 20.0 divided by 263 is 0.0760456, and 20.1 divided by 263 is 0.0764259. The first digits 0.07 are the same in each row, and all that follow differ."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-calculator-digits", "source": "figs/F3/f3-01-calculator-digits.py", "function": "calculator_digits", "labels": ["fig:val-calculator-digits"], "sha256": "64f5768ffb3eacd2e6fcb332e3089e8cc43a007cf60c8ccbe75f4b92f79618ac", "kind": "drawing", "alt": "Three rows. 19.9 mm divided by 263 is 0.0756654 mm, 20.0 divided by 263 is 0.0760456, and 20.1 divided by 263 is 0.0764259. The first digits 0.07 are the same in each row. The next two decimals differ, and the 5 in the sixth decimal is the same by chance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

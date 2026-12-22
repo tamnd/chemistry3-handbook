@@ -8,7 +8,7 @@ How thick is the paper of a book? B. G. pressed her stack between thumb and fing
 Twelve sheets, two times. The sheets are the same, and the thickness of the stack divided by twelve is not. Drawn, not measured.
 :::
 
-Both can be right. Each of them has answered a question, but it was not the same question. One is about sheets with air between them, and the other about sheets that are pressed. Even "pressed" is not enough, for fingers can press lightly or hard. Youden names this as one of the two main reasons why the results of a class differ. People who trade in paper have therefore agreed on a pressure. They put the same load on every stack and then measure [@youden1984, pages 27 to 29].
+Both can be right. Each of them has answered a question, but it was not the same question. One is about sheets with air between them, and the other about sheets that are pressed. Even "pressed" is not enough, for fingers can press lightly or hard. Youden names this as one of the two main reasons why such results differ. People who trade in paper have therefore agreed on a pressure. They put the same load on every stack and then measure [@youden1984, pages 27 to 29].
 
 So before the first reading there is work to do with words.
 

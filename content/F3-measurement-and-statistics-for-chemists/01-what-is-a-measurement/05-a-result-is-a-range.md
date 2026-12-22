@@ -9,7 +9,7 @@ The class of 24 has to give an answer. How thick is the paper? One student says 
 Three words get mixed up in such an argument. They mean three different things.
 
 ::: definition def:val-error (Error, uncertainty and mistake) {lean="none: a definition of words, with nothing to prove"}
-The **measurement error** is the result minus the true value. The uncertainty is the width of the range in which the true value may lie, as far as we know. A mistake is something that went wrong in the work and could have been avoided.
+The **measurement error** is the result minus the true value. The uncertainty says how wide the range is in which the true value may lie, as far as we know. A mistake is something that went wrong in the work and could have been avoided.
 :::
 
 Take the coin on the kitchen scale once more. The display is 8 g, and the coin has 7.52 g. So the error is $8 - 7.52 = +\qty{0.48}{g}$. It is one number, and it has a sign. We could compute it only because we took the mass from somewhere else. With your own coin and only this scale, you do not know the error. You know that it lies between −0.5 and +0.5 g, and the typical size of it is 0.29 g. That is the uncertainty. It has no sign, and it says something about your knowledge. @fig:val-error-and-uncertainty shows both for two coins.
