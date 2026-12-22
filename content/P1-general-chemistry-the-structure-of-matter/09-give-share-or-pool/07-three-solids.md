@@ -24,7 +24,7 @@ $$ I = \frac{\qty{1.0}{V}}{\qty{100}{ohm}} = \qty{0.010}{A}. $$
 
 In the solution the current is smaller still, because the water needs a part of this 1 V.
 
-::: lab lab:bon-three-solids (Three tests for a solid) {kind=home kit=kitchen,pharmacy,light,electric adult=true materials="salt 5 g, sugar 5 g, candle 1 piece, epsom-salt 15 g, water, copper-strip 3 pieces, battery-1-5-v 2 pieces, led 1 piece, resistor 1 piece, safety-glasses 1 piece"}
+::: lab lab:bon-three-solids (Three tests for a solid) {kind=home kit=kitchen,pharmacy,light,electric adult=true materials="salt 5 g, sugar 5 g, candle 1 piece, epsom-salt 15 g, water, copper-strip 3 pieces, battery-1-5-v 2 pieces, led 1 piece, resistor 1 piece, safety-glasses 2 pieces"}
 
 You test five dry solids in three ways. Then you test one of them a second time, dissolved in water.
 

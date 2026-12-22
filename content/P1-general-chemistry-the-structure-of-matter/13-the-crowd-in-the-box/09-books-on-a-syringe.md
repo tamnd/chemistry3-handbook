@@ -18,7 +18,7 @@ $$ V = \qty{10.0}{mL} \times \frac{101.3}{101.3 + 59.4} = \qty{6.30}{mL}. $$
 With \qty{2}{kg} the pressure is \qty{220.1}{kPa} and the volume \qty{4.60}{mL}. The first kilogram moves the plunger by 3.7 mL, and the second by 1.7 mL.
 :::
 
-::: lab lab:gas-books (Books on a syringe) {kind=home kit=kitchen,pharmacy,measuring,models adult=true materials="syringe 1 piece, clay 100 g, safety-glasses 1 piece"}
+::: lab lab:gas-books (Books on a syringe) {kind=home kit=kitchen,pharmacy,measuring,models adult=true materials="syringe 1 piece, clay 100 g, safety-glasses 2 pieces"}
 
 You need a second person. One of you holds the books, and the other one reads. The load goes up in four steps to 2 kg and comes down again. Read the safety box to its end first.
 
