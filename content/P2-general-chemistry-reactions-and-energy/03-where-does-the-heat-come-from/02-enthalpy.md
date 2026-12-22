@@ -2,7 +2,7 @@
 title: Enthalpy
 ---
 
-Pour an acid on baking soda. It foams, and the liquid gets cold. The gas in the foam is carbon dioxide:
+Vinegar runs over baking soda. It foams, and the liquid gets cold. The vinegar brings the hydrogen ions, and the gas in the foam is carbon dioxide:
 
 ::: reaction rxn:hea-soda (Baking soda and an acid)
 $$
