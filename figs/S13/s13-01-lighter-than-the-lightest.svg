@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.47pt" height="165.67pt" viewBox="0 0 295.47 165.67">
 <!-- figure s13-01-lighter-than-the-lightest from figs/S13/s13-01-lighter-than-the-lightest.py, function balance; fig:ray-lighter -->
-<metadata id="m3-figure">{"name": "s13-01-lighter-than-the-lightest", "source": "figs/S13/s13-01-lighter-than-the-lightest.py", "function": "balance", "labels": ["fig:ray-lighter"], "sha256": "92b6916db7c0ac9731e37becff5b9096a7d38956d242690c3e48634d904927e7", "kind": "drawing", "alt": "A balance with two pans at the same height. On the left pan lies a block of 40 rows with 46 small blue dots, about 1840 electrons. On the right pan lies one ball, a hydrogen atom."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-lighter-than-the-lightest", "source": "figs/S13/s13-01-lighter-than-the-lightest.py", "function": "balance", "labels": ["fig:ray-lighter"], "sha256": "5a14b6567c1d46b29a47ce085ca5ecb356a6ea5dcda97142d0938584869972ee", "kind": "drawing", "alt": "A balance with two pans at the same height. On the left pan lies a block of 40 rows with 46 small blue dots, about 1840 electrons. On the right pan lies one ball, a hydrogen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

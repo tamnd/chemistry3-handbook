@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.45pt" height="205.27pt" viewBox="0 0 298.45 205.27">
 <!-- figure s13-01-less-air from figs/S13/s13-01-less-air.py, function less; fig:ray-less-air -->
-<metadata id="m3-figure">{"name": "s13-01-less-air", "source": "figs/S13/s13-01-less-air.py", "function": "less", "labels": ["fig:ray-less-air"], "sha256": "de08578467e36edf6dc2edd96fb4ed12985df465052416264b6fc1a6f372c89e", "kind": "apparatus", "alt": "Four equal tubes, one under the other. With much air there is no light. With less air a thin ribbon of light goes from plate to plate. With less again the space between the plates glows, with stripes. With almost no air the inside is dark and the glass at the right end glows green."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-less-air", "source": "figs/S13/s13-01-less-air.py", "function": "less", "labels": ["fig:ray-less-air"], "sha256": "953886f01efa6d78fe848c13e85f2ab5be5d2e1eaf57e2150d3f99fba5612444", "kind": "apparatus", "alt": "Four equal tubes, one under the other. With much air there is no light. With less air a thin ribbon of light goes from plate to plate. With less again the space between the plates glows, with stripes. With almost no air the inside is dark and the glass at the right end glows green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

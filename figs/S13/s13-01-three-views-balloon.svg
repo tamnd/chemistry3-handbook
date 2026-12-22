@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure s13-01-three-views-balloon from figs/S13/s13-01-three-views-balloon.py, function three; fig:ray-three-views -->
-<metadata id="m3-figure">{"name": "s13-01-three-views-balloon", "source": "figs/S13/s13-01-three-views-balloon.py", "function": "three", "labels": ["fig:ray-three-views"], "sha256": "99155f8eac8113bc2d9d816887976e2b060ff52bc927977f84d0922e8b1928df", "kind": "three-views", "alt": "Three panels. What you see: a balloon over a head of hair, and the hairs stand up toward it. What the particles do: the balloon has five minus and two plus, the hair has five plus and two minus, and arrows show that three minus went from the hair to the balloon. What the symbols say: balloon minus 3, hair plus 3, together 0."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-three-views-balloon", "source": "figs/S13/s13-01-three-views-balloon.py", "function": "three", "labels": ["fig:ray-three-views"], "sha256": "9a9cdcdc7fde4b5e97909c0dd995612a99f31b291dc6d45ecb9a63e511023ae4", "kind": "three-views", "alt": "Three panels. What you see: a balloon over a head of hair, and the hairs stand up toward it. What the particles do: the balloon has five minus and two plus, the hair has five plus and two minus, and arrows show that three minus went from the hair to the balloon. What the symbols say: balloon minus 3, hair plus 3, together 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

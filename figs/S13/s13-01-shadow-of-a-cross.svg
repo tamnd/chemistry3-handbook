@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure s13-01-shadow-of-a-cross from figs/S13/s13-01-shadow-of-a-cross.py, function shadow; fig:ray-shadow -->
-<metadata id="m3-figure">{"name": "s13-01-shadow-of-a-cross", "source": "figs/S13/s13-01-shadow-of-a-cross.py", "function": "shadow", "labels": ["fig:ray-shadow"], "sha256": "0a20455955b0639d9c882b1e703fc2a424be95b934133b44763eaed65e080120", "kind": "apparatus", "alt": "Left: a wide tube from the side. Straight blue lines start at the minus plate. Those in the middle stop at a cross, and the others reach the glass end, which glows green above and below. Right: the round end of the tube from the front, green with a dark cross in its middle that is larger than the real cross."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-shadow-of-a-cross", "source": "figs/S13/s13-01-shadow-of-a-cross.py", "function": "shadow", "labels": ["fig:ray-shadow"], "sha256": "e9a652c130c676b5a89f6253c49be074fd94de79e011c70d199b609562f66abf", "kind": "apparatus", "alt": "Left: a wide tube from the side. Straight blue lines start at the minus plate. Those in the middle stop at a cross, and the others reach the glass end, which glows green above and below. Right: the round end of the tube from the front, green with a dark cross in its middle that is larger than the real cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

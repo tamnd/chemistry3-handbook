@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.27pt" height="135.5pt" viewBox="0 0 285.27 135.5">
 <!-- figure s13-01-how-many-electrons-one-gram from figs/S13/s13-01-how-many-electrons-one-gram.py, function onegram; fig:ray-one-gram -->
-<metadata id="m3-figure">{"name": "s13-01-how-many-electrons-one-gram", "source": "figs/S13/s13-01-how-many-electrons-one-gram.py", "function": "onegram", "labels": ["fig:ray-one-gram"], "sha256": "1fa2057870a83cde0f67e247849f51f5059930327c1b27afb7cc36aab1d0055e", "kind": "graph", "alt": "A scale from 1 to ten to the 27 with steps of a factor 1000, and one bar for each thing. In one gram are about 50 grains of rice, ten thousand grains of sand, ten to the 22 atoms of iron, 6 times ten to the 23 atoms of hydrogen and ten to the 27 electrons."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-how-many-electrons-one-gram", "source": "figs/S13/s13-01-how-many-electrons-one-gram.py", "function": "onegram", "labels": ["fig:ray-one-gram"], "sha256": "fe22b79caaa05b5428d12d75b94f85df3eb709d91f5ecccdf4779db9403ed657", "kind": "graph", "alt": "A scale from 1 to ten to the 27 with steps of a factor 1000, and one bar for each thing. In one gram are about 50 grains of rice, ten thousand grains of sand, ten to the 22 atoms of iron, 6 times ten to the 23 atoms of hydrogen and ten to the 27 electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

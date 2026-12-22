@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure s13-01-same-push-other-mass from figs/S13/s13-01-same-push-other-mass.py, function masses; fig:ray-other-mass -->
-<metadata id="m3-figure">{"name": "s13-01-same-push-other-mass", "source": "figs/S13/s13-01-same-push-other-mass.py", "function": "masses", "labels": ["fig:ray-other-mass"], "sha256": "6741a0f4dd4ca656049c39df9bf963bf3ed026f3b642d30c33ef76b8ac9245c9", "kind": "graph", "alt": "Three paths start at the same place between two plates, the upper one plus. The path of mass 1 ends 4 steps up on a scale, that of mass 2 ends 2 steps up, and that of mass 4 ends 1 step up. Each has a ball with a minus, and the heavier balls are drawn larger."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-same-push-other-mass", "source": "figs/S13/s13-01-same-push-other-mass.py", "function": "masses", "labels": ["fig:ray-other-mass"], "sha256": "73e46f5baf2854e22f293031f61ef92b1219124bdad0e4edc9eb86020df13388", "kind": "graph", "alt": "Three paths start at the same place between two plates, the upper one plus. The path of mass 1 ends 4 steps up on a scale, that of mass 2 ends 2 steps up, and that of mass 4 ends 1 step up. Each has a ball with a minus, and the heavier balls are drawn larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
