@@ -372,12 +372,34 @@ A structure is a record in `structures/` and a mechanism is a record in `mechani
 
 ### Planned for v0.2.0
 
-`chb` does not read these forms today. An unknown block is S004 and an unknown command is S013. The table says what will come, so that a writer can plan a chapter. The names can still change. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
+`chb` does not read these forms today. An unknown block is S004 and an unknown command is S013. Use them when `EDITION` pins the release that has them. The section says what comes, so that a writer can plan a chapter. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
 
 | Form | What it will do | Until then |
 | --- | --- | --- |
-| `\sub{...}` | The name or the formula of a substance, with a link to its record | The name in words |
-| Block `reaction` | An equation with a number, its conditions and its data | A display with a label |
-| Block `mechanism` | Steps with arrows, checked against the bonds that change | A figure that draws the record of the mechanism |
-| Block `substance` | A card made from the record of a substance | A short paragraph |
+| `\sub{...}` | The name or the formula of a substance, with a link to its record. Not made yet | The name in words |
+| Block `reaction`, label `rxn:` | An equation with a number, its conditions and its data | A display with a label |
+| Block `mechanism`, label `mech:` | Steps with arrows, checked against the equation of the reaction | A figure that draws the record of the mechanism |
+| Block `substance`, label `sub:` | A card made from the record of a substance | A short paragraph |
 | A check of each thermodynamic value | Compares the text with the tables | A citation for each value |
+
+The three blocks have a number from the counter of the statements, as Reaction 6.4:
+
+```markdown
+::: reaction rxn:hydrogen-chlorine (Hydrogen and chlorine)
+$$
+\ce{H2(g) + Cl2(g) -> 2HCl(g)}
+$$
+:::
+
+::: mechanism mech:hydrogen-chlorine (The chain) {reaction=rxn:hydrogen-chlorine record=hydrogen-chlorine}
+The text says what each step does and cites the evidence [@rodebush1933].
+:::
+
+::: substance sub:chlorine
+One or two sentences on the substance.
+:::
+```
+
+- **A reaction** has an equation with an arrow (K010). Each species has a record in `substances/` with the same atoms and charge (K011). A species that nobody can keep in a bottle has no record: name it with `intermediates="Cl, H"`.
+- **A mechanism** names its reaction with `reaction=`. Its steps are the record that `record=` names in `mechanisms/`, or the equations in its text, or both. The steps, each one taken as often as needed, add up to the equation of the reaction (K012). The check counts atoms and charge, so it does not see that a step gives the wrong isomer. The text cites the evidence for the mechanism, or refers to an experiment or a lab (K013).
+- **A substance** takes its record from the name in its label, or from `record=` (K014). The card shows the name, the formula, the molar mass, the CAS number, the state and the hazards of the record. Do not write these again in the text.
