@@ -73,6 +73,22 @@ Before and after the mixing. Each dot stands for $\qty{1e-5}{mol}$ of hydrogen i
 
 If your cross was in the middle, at 4, you are in good company. The middle of two pH values is the middle of two *lengths* on the ruler. The ions do not know the ruler. They are counted, and to mix is to add. To get pH 4 out of one litre of pH 3 you would need ten litres of the solution of pH 5.
 
+Is it always like this, or only for 3 and 5? The next lines answer it for any two solutions, as long as the ions are only shared out over the new volume.
+
+::: derivation der:lgs-mixture (The pH of an equal mixture)
+Equal volumes of two solutions are mixed. Call the smaller pH $\mathrm{pH}_1$ and the larger one $\mathrm{pH}_2$. Divided by the reference, the two concentrations are $x = 10^{-\mathrm{pH}_1}$ and $y = 10^{-\mathrm{pH}_2}$, and $x$ is the larger one.
+
+1. Each litre of the mixture holds half a litre of each solution. So its concentration is $(x + y)/2$.
+2. The second solution brings some ions, but fewer than the first. So $(x + y)/2$ is more than $x/2$ and less than $x$. Half the concentration is a pH that is higher by $\log_{10} 2 = 0.30$. The pH of the mixture lies between $\mathrm{pH}_1$ and $\mathrm{pH}_1 + 0.30$.
+3. The middle of the two pH values, $(\mathrm{pH}_1 + \mathrm{pH}_2)/2$, belongs to the concentration $\sqrt{xy}$, because a mean of logarithms is the logarithm of a root of a product. The mixture has more than that:
+$$ \frac{x + y}{2} - \sqrt{xy} = \frac{\left(\sqrt{x} - \sqrt{y}\right)^2}{2} > 0. $$
+So its pH is below the middle.
+:::
+
+::: lean der:lgs-mixture
+**A computer checked this.** Lean checked that the pH of an equal mixture lies above the smaller pH, by less than $\log_{10} 2$, and below the middle of the two, for any two different pH values. One thing went in as it is: the hydrogen ions are only shared out, and none is made or used up. For strong acids in water this is a good assumption. In a buffer, or when an acid meets a base, the ions react, and the statement says nothing.
+:::
+
 ## A small step is a percentage {#sec:lgs-small}
 
 Suppose a pH meter is right to 0.02, and it shows 4.26. Then the pH is somewhere from 4.24 to 4.28. How well do you know the concentration?

@@ -30,6 +30,10 @@ $$ \sum (y_i - \bar{y})^2 = S_{xx} B^2 + \sum d_i^2. $$ {#eq:fit-total}
 
 For the clock, $S_{xx}B^2 = S_{xy}^2/S_{xx} = 14237.2^2/9862.8 = 20552$, and $20552 + 223 = 20775$.
 
+::: lean der:fit-r2
+**A computer checked this.** Lean checked @eq:fit-total for any number of points, and that $r^2$ lies between 0 and 1. The $x$ must not all be equal, and the $y$ must not all be equal, because then $r^2$ would be a division by zero. Nothing else about the points went in. So the proof is as true for a curve as for a line, and it cannot tell you which of the two you have.
+:::
+
 The letter $r$ itself, without the square, is the [correlation coefficient]{.idx}. It has the sign of the slope. For points on a line it does not tell you more than $r^2$ and the slope together.
 
 So $r^2$ compares your line with *no line*. That is all. A value near 1 says that the line foretells the $y$ much better than their mean does. It does not say that a line is right, because it never compares the line with a curve.
