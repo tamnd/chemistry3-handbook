@@ -1,0 +1,79 @@
+name: Trial check
+on:
+  pull_request:
+    paths: [.github/workflows/trial-draw.yml]
+permissions:
+  contents: read
+concurrency:
+  group: trial-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  PANDOC_VERSION: "3.14"
+  CHB_NO_CHECK_CACHE: "1"
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: sims/go.mod
+          cache: false
+      - name: pandoc and chb
+        run: |
+          curl -fsSL -o /tmp/pandoc.tar.gz "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
+          sudo tar -xzf /tmp/pandoc.tar.gz -C /usr/local --strip-components 1
+          uv venv -q --python 3.14 /tmp/chb
+          uv pip install -q --python /tmp/chb/bin/python "git+https://github.com/tamnd/chemistry3-agent@v0.1.8"
+      - name: the time of each part
+        run: |
+          cat > /tmp/parts.py <<'EOF'
+          # wall time of each function that run_checks calls, by name
+          import sys, time, types, collections
+          from chb import check, model, __main__
+          T, N, stack = collections.Counter(), collections.Counter(), []
+          def timed(name, f):
+              def g(*a, **k):
+                  t = time.perf_counter()
+                  try:
+                      return f(*a, **k)
+                  finally:
+                      T[name] += time.perf_counter() - t; N[name] += 1
+              return g
+          src = check.run_checks.__code__.co_names
+          for n in src:
+              o = getattr(check, n, None)
+              if isinstance(o, types.FunctionType):
+                  setattr(check, n, timed(n, o))
+              elif isinstance(o, types.ModuleType):
+                  for m in src:
+                      p = getattr(o, m, None)
+                      if isinstance(p, types.FunctionType) and p.__module__ == o.__name__:
+                          setattr(o, m, timed(f"{n}.{m}", p))
+          from chb import reader
+          reader.run = timed("  in web: reader.run", reader.run)
+          B = check.Book
+          B.collect = timed("Book.collect", B.collect)
+          B.markdown = timed("Book.markdown", B.markdown)
+          t = time.perf_counter()
+          sys.argv = ["chb", "check"]
+          try:
+              rc = __main__.main(["check"])
+          finally:
+              print(f"all {time.perf_counter() - t:.1f} s", file=sys.stderr)
+              for n, s in T.most_common(40):
+                  print(f"{s:8.1f} s {N[n]:4d} x {n}", file=sys.stderr)
+          EOF
+          time /tmp/chb/bin/python /tmp/parts.py >/tmp/out.txt || true
+          tail -3 /tmp/out.txt
+      - name: the profile without the web pages
+        run: |
+          time /tmp/chb/bin/python -m cProfile -o /tmp/p.prof -m chb check --no-web >/dev/null || true
+          /tmp/chb/bin/python -c "import pstats; p=pstats.Stats('/tmp/p.prof'); p.sort_stats('tottime').print_stats(45); p.sort_stats('cumulative').print_stats(110)" | cut -c1-170
