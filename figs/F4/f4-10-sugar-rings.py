@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-sugar. Oxane and oxolane, and the same rings in glucose and in sucrose."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import floor, places
 from _f4_ring import COUNT, MARK, bonded, page, skeleton, turned
+from chb.figlib import FULL, figure, molecules
 
 OXANE, OXOLANE, GLUCOSE, SUCROSE = (molecules.structure(f"structures/{n}.yaml") for n in ("oxane", "oxolane", "alpha-d-glucose", "sucrose"))
 SHOWN = ((OXANE, ((4, 5, 6, 1, 2, 3),), (1.35, 4.1), 0.75, 30, "oxane"), (OXOLANE, ((4, 5, 1, 2, 3),), (1.35, 1.35), 0.75, 0, "oxolane"),

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-10-decalin-two-names from figs/F4/f4-10-decalin-two-names.py, function decalin; fig:rin-decalin -->
-<metadata id="m3-figure">{"name": "f4-10-decalin-two-names", "source": "figs/F4/f4-10-decalin-two-names.py", "function": "decalin", "labels": ["fig:rin-decalin"], "sha256": "994130b623b628fc9e1ebc82485dc239e5ba165e032e807d539a8bfa77eb63bc", "kind": "structure", "alt": "Naphthalene, C10H8, with alternate double lines. Decalin, C10H18, with single lines only. In decalin the two shared atoms have a dot. The bridge on the left has 4 atoms, the one on the right has 4, and the bond between the dots is a bridge with 0."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-decalin-two-names", "source": "figs/F4/f4-10-decalin-two-names.py", "function": "decalin", "labels": ["fig:rin-decalin"], "sha256": "7f59d28ec572864e2270b0e1ffd9818d405674a45a2a9141324fef4e8d29235f", "kind": "structure", "alt": "Naphthalene, C10H8, with alternate double lines. Decalin, C10H18, with single lines only. In decalin the two shared atoms have a dot. The bridge on the left has 4 atoms, the one on the right has 4, and the bond between the dots is a bridge with 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

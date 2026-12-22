@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-decalin. Naphthalene and decalin, and the bridge without an atom."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_ring import COUNT, MARK, PLUS, molecule, page, straight
 from _f4_skel import dots
+from chb.figlib import FULL, figure, molecules
 
 NAPHTHALENE, DECALIN = (molecules.structure(f"structures/{n}.yaml") for n in ("naphthalene", "decalin"))
 HEADS = (4, 9)

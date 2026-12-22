@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-h. 1H-pyrrole, 7H-purine and 9H-purine: which nitrogen holds the hydrogen."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import PURINE, inside, nine, purine, tip, way
 from _f4_ring import MARK, MINUS, molecule, page
+from chb.figlib import FULL, figure, molecules
 
 PYRROLE = molecules.structure("structures/pyrrole.yaml")
 SEVEN = molecules.structure("structures/purine.yaml")

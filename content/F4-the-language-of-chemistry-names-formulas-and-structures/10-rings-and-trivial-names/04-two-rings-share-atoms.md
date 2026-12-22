@@ -16,7 +16,7 @@ If you count the atoms of such a pair, take care not to count the shared ones tw
 
 ## The numbers of naphthalene {#sec:rin-naphthalene}
 
-A second ring makes the count simpler in one way. It takes away most of the freedom to choose. The numbers begin next to a shared atom and go round the outside, and shared atoms are jumped over. They have no free place for a group.
+A second ring makes the count simpler in one way. It takes away most of the freedom to choose. The numbers begin next to a shared atom and go round the outside, and shared atoms are jumped over. They have no free place for a group. @fig:rin-naphthalene shows the result.
 
 ::: figure fig:rin-naphthalene {fig=f4-10-naphthalene-places width=1}
 Naphthalene with its numbers. The shared atoms are called 4a and 8a. The places of one colour are equal to each other.
@@ -40,17 +40,21 @@ How many molecules can you make with two equal groups on naphthalene?
 
 ## A cage with two heads {#sec:rin-bridges}
 
-Camphor is a white solid with a strong smell, and it is in many creams for itching skin and sore joints [@wikipediacamphor2026]. Its molecule has two rings too, but they share more than one side. No flat drawing shows it well, and *fused* does not fit. Chemists have a way to name it that needs nothing but counting.
+Camphor is a white solid with a strong smell, and it is in many creams for itching skin and sore joints [@wikipediacamphor2026]. It is a poison when it is swallowed. Even a small amount can bring on fits in a small child soon afterwards, so such a cream, or a packet with camphor in it, belongs where no child can reach it [@tekin2015].
+
+The molecule of camphor has two rings too, but they share more than one side. No flat drawing shows it well, and *fused* does not fit. Chemists have a way to name it that needs nothing but counting.
 
 ::: definition def:rin-bicyclo (Names with bicyclo) {lean="none: a rule of naming; the sum of the atoms is a count"}
 In a molecule with two rings, two atoms are the *bridgeheads*. Three ways lead from one to the other, and these ways are the *bridges*. The **bicyclic name** has *bicyclo*, then the number of atoms in each bridge, in brackets and from large to small, and then the chain with as many carbons as the rings have together. The heads are not in the brackets.
 :::
 
+@fig:rin-bridges shows the smallest name of this kind that you will meet often.
+
 ::: figure fig:rin-bridges {fig=f4-10-bridge-count width=1}
 Bicyclo[2.2.1]heptane. Two heads, and three bridges with two atoms, two atoms and one atom.
 :::
 
-For @fig:rin-bridges the sum is $2 + 2 + 1 = 5$ atoms in the bridges, and with the two heads there are 7. That is why it is a *heptane*. You can use this as a test for each name of the kind: add up the brackets, add 2, and compare with the last word. The points in the brackets are only there to part the numbers.
+For this molecule the sum is $2 + 2 + 1 = 5$ atoms in the bridges, and with the two heads there are 7. That is why it is a *heptane*. You can use this as a test for each name of the kind: add up the brackets, add 2, and compare with the last word. The points in the brackets are only there to part the numbers.
 
 The numbers start at one head. They go along the longest bridge to the other head, back along the next longest one, and at last over the shortest [@wikipediabicyclic2026]. In bicyclo[2.2.1]heptane the heads are therefore 1 and 4, and the small bridge on top has number 7. A group with an ending gets the lowest number that this path allows.
 
@@ -67,18 +71,18 @@ Camphor is 1,7,7-trimethylbicyclo[2.2.1]heptan-2-one. Build the drawing, and fin
 
 *Why not 4,7,7?* The count could start at the other head as well, if you go round so that the oxygen is at 2 or 3. With the methyl group on 1 the ketone is at 2. From the other head it would be at 3 at the lowest. The ending comes first, so the count starts at the head with the methyl group.
 
-*Check.* The record has $\ce{C10H16O}$ [@pubchem2026].
+*Check.* The record has $\ce{C10H16O}$ [@pubchem2026]. The finished drawing is in @fig:rin-camphor.
 :::
 
 ::: figure fig:rin-camphor {fig=f4-10-camphor-in-depth width=1}
 Camphor as a model and as a drawing. The seven atoms of the frame are in colour in both.
 :::
 
-The word camphor has travelled further than the word toluene. It came through Latin and Arabic, and probably from the Malay word *kapur*, chalk [@wikipediacamphor2026]. Beside such a journey "1,7,7-trimethylbicyclo[2.2.1]heptan-2-one" looks dry. But try to draw the molecule from the word *chalk*. Camphor is also in some mothballs, which makes it the third substance under that one word. It has a place on the skin and none in the mouth: camphor is poisonous when somebody eats it [@wikipediacamphor2026].
+The word camphor has come from further away than the word toluene. It came through Latin and Arabic, and it seems to go back to the Malay word *kapur*, lime or chalk [@wikipediacamphor2026]. After such a story "1,7,7-trimethylbicyclo[2.2.1]heptan-2-one" looks dry. But try to draw the molecule from the word *chalk*. Camphor is also in some mothballs, which makes it the third substance under that one word.
 
 ## A bridge of nothing {#sec:rin-decalin}
 
-May a bridge have no atom at all? It may. In a fused pair the two heads are neighbours, and the bond between them is a bridge with zero atoms.
+May a bridge have no atom at all? It may. In a fused pair the two heads are neighbours, and the bond between them is a bridge with zero atoms. @fig:rin-decalin has an example.
 
 ::: figure fig:rin-decalin {fig=f4-10-decalin-two-names width=1}
 Decalin and naphthalene. They have the same ten carbons. Decalin has ten hydrogens more and no double line.
@@ -88,7 +92,7 @@ So decalin, a solvent for resins [@wikipediadecalin2026], is bicyclo[4.4.0]decan
 
 ## An oxygen in the cage {#sec:rin-oxa}
 
-Eucalyptus oil consists mostly of one substance, eucalyptol, which is also in mouthwashes and in medicines for a cough [@wikipediaeucalyptol2026]. To read its name you need one more part. It is 1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane.
+Eucalyptus oil consists mostly of one substance, eucalyptol, which is also in mouthwashes and in medicines for a cough. These products are strongly diluted. The pure liquid is harmful when somebody swallows it [@wikipediaeucalyptol2026]. To read its name you need one more part. It is 1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane, and @fig:rin-eucalyptol shows it.
 
 ::: figure fig:rin-eucalyptol {fig=f4-10-eucalyptol width=1}
 Eucalyptol. The frame is bicyclo[2.2.2]octane, and *2-oxa* puts an oxygen atom at place 2 instead of a carbon.

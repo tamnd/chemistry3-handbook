@@ -1,10 +1,9 @@
 """F4, Chapter 10, fig:rin-caffeine. Caffeine with the nine places of purine and the parts of its name."""
 
-from chb.figlib import figure, molecules
-
 from _f4_hetero import CAFFEINE, nine, purine
 from _f4_ring import COUNT, MARK, MINUS, molecule, page
 from _f4_tags import word
+from chb.figlib import figure, molecules
 
 MOL = molecules.structure("structures/caffeine.yaml")
 METHYL, OXYGEN = {1: 10, 3: 14, 7: 1}, {2: 12, 6: 8}

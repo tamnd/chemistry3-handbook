@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.92pt" height="174.32pt" viewBox="0 0 285.92 174.32">
 <!-- figure f4-10-purine-numbers from figs/F4/f4-10-purine-numbers.py, function purine_numbers; fig:rin-purine -->
-<metadata id="m3-figure">{"name": "f4-10-purine-numbers", "source": "figs/F4/f4-10-purine-numbers.py", "function": "purine_numbers", "labels": ["fig:rin-purine"], "sha256": "a7235735ca34c637823592847093c4fe4300a419a940deee8f756d9a216dd996", "kind": "structure", "alt": "Purine. The numbers 1 to 6 go round the ring of six against the clock, from the nitrogen at the upper left. Then 7, 8 and 9 go round the ring of five with the clock, from the nitrogen at the top. Nitrogen is at 1, 3, 7 and 9."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-purine-numbers", "source": "figs/F4/f4-10-purine-numbers.py", "function": "purine_numbers", "labels": ["fig:rin-purine"], "sha256": "9a2841efbecd6489fbb9889dcafbc3d4f4f16baaf5798a2c3d5d377ec75edd71", "kind": "structure", "alt": "Purine. The numbers 1 to 6 go round the ring of six against the clock, from the nitrogen at the upper left. Then 7, 8 and 9 go round the ring of five with the clock, from the nitrogen at the top. Nitrogen is at 1, 3, 7 and 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

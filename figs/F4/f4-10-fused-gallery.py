@@ -1,10 +1,9 @@
 """F4, Chapter 10, fig:rin-fused. Three pairs of fused rings with the two atoms that belong to both."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import PURINE, purine
 from _f4_ring import COUNT, MARK, MINUS, molecule, page, straight
 from _f4_skel import dots
+from chb.figlib import FULL, figure, molecules
 
 NAPHTHALENE, INDOLE, PURE = (molecules.structure(f"structures/{n}.yaml") for n in ("naphthalene", "indole", "purine"))
 SHOWN = ((straight(NAPHTHALENE, 9, 4, 90), (4, 9), "naphthalene", 2.3), (straight(INDOLE, 4, 8, 90), (4, 8), "indole", 6.75),

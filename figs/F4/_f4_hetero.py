@@ -4,10 +4,9 @@ use, the place of the first atom on the page, numbers inside a chosen ring, and 
 import math
 
 import numpy as np
+from _f4_ring import bonded, straight, turned
 from chb.figlib import tint
 from chb.figlib.molecules import FILL
-
-from _f4_ring import bonded, straight, turned
 
 FIRST = "OSN"                            # which atom has the number 1
 
@@ -18,7 +17,7 @@ def way(mol, ring=None):
     ring = list(ring or [n + 1 for n in mol.rings()[0]])
     ways = [r[k:] + r[:k] for r in (ring, ring[::-1]) for k in range(len(ring))]
     symbol = {n: mol.atoms[n - 1].symbol for n in ring}
-    top = min((FIRST.index(s) for s in symbol.values() if s != "C"))
+    top = min(FIRST.index(s) for s in symbol.values() if s != "C")
 
     def rank(w):
         return (symbol[w[0]] != FIRST[top], places(mol, w), -mol.atoms[w[0] - 1].h)

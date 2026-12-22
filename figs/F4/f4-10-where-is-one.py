@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-where-is-one. Place 1 of benzoic acid and of pyridine-3-carboxylic acid."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import inside, places, tip
 from _f4_ring import COUNT, MARK, MINUS, bonded, molecule, page
+from chb.figlib import FULL, figure, molecules
 
 BENZOIC = molecules.structure("structures/benzoic-acid.yaml")
 VITAMIN = molecules.structure("structures/nicotinic-acid.yaml")

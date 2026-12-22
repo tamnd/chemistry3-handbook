@@ -1,11 +1,10 @@
 """F4, Chapter 10, fig:rin-camphor. Camphor as a model without its hydrogens and as a drawing with numbers."""
 
 import numpy as np
-from chb.figlib import FULL, figure, models, molecules, tint
-from chb.figlib.molecules import FILL
-
 from _f4_hetero import beside
 from _f4_ring import COUNT, MARK, MINUS, page, skeleton
+from chb.figlib import FULL, figure, models, molecules, tint
+from chb.figlib.molecules import FILL
 
 COLOURS = "real"
 MOL = molecules.structure("structures/camphor.yaml")

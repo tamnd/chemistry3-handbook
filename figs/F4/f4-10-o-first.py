@@ -1,10 +1,9 @@
 """F4, Chapter 10, fig:rin-o-first. Which atom of a ring is number 1 when there are two different ones."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import inside, places, tip, way
 from _f4_ring import COUNT, MARK, MINUS, molecule, page
 from _f4_tags import tag
+from chb.figlib import FULL, figure, molecules
 
 SHOWN = (("1-4-oxathiane", "1,4-oxathiane", "O before S", 5.35), ("thiazole", "1,3-thiazole", "S before N", 8.35), ("morpholine", "1,4-oxazinane", "O before N", 11.6))
 MOLS = [molecules.structure(f"structures/{n}.yaml") for n, *_ in SHOWN]

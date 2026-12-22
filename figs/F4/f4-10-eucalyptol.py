@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-eucalyptol. The frame bicyclo[2.2.2]octane, and eucalyptol with an oxygen at place 2."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import beside
 from _f4_ring import COUNT, MARK, MINUS, page, skeleton
+from chb.figlib import FULL, figure, molecules
 
 FRAME, MOL = (molecules.structure(f"structures/{n}.yaml") for n in ("bicyclo-2-2-2-octane", "eucalyptol"))
 BOTH = ((FRAME, (6, 7, 8, 3, 4, 5, 1, 2)), (MOL, (5, 4, 2, 9, 8, 7, 11, 10)))            # the atoms of places 1 to 8
@@ -21,7 +20,7 @@ def eucalyptol(c):
     page(c, FULL, 2.3)
     for (mol, w), x, name, note in zip(BOTH, (3.3, 9.9), ("bicyclo[2.2.2]octane", "eucalyptol"), ("eight carbon atoms", "oxygen at 2, methyl groups at 1, 3 and 3"),
                                        strict=True):
-        d = skeleton(c, mol, (x, 3.35), 1.3, letters=tuple(METHYL) if mol is MOL else ())
+        d = skeleton(c, mol, (x, 3.6 if mol is MOL else 3.45), 1.15, letters=tuple(METHYL) if mol is MOL else ())
         where = dict(zip(range(1, 9), (0, 60, 120, 180, 240, 300, 60, 120), strict=True))
         if mol is MOL:
             where |= {1: 285, 2: 235, 3: 300, 4: 180}

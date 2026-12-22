@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-nicotinic. The acid group at place 2, 3 or 4 of pyridine."""
 
-from chb.figlib import FULL, figure, molecules, tint
-
 from _f4_hetero import inside, places, tip
 from _f4_ring import COUNT, MARK, MINUS, bonded, molecule, page
+from chb.figlib import FULL, figure, molecules, tint
 
 NAMES = ("pyridine-2-carboxylic-acid", "nicotinic-acid", "pyridine-4-carboxylic-acid")
 MOLS = [molecules.structure(f"structures/{n}.yaml") for n in NAMES]
@@ -16,7 +15,7 @@ def ways(mol):
     i = ring.index(n)
     both = [ring[i:] + ring[:i], (ring[i:] + ring[:i])[:1] + (ring[i:] + ring[:i])[:0:-1]]
     acid = next(k + 1 for k, a in enumerate(mol.atoms) if a.symbol == "C" and k + 1 not in ring)
-    return min(((next(p for p, a in enumerate(w, 1) if acid - 1 in mol._near(a - 1)), bonded(mol, w)) for w in both))
+    return min((next(p for p, a in enumerate(w, 1) if acid - 1 in mol._near(a - 1)), bonded(mol, w)) for w in both)
 
 
 ALL = [ways(m) for m in MOLS]
@@ -29,8 +28,8 @@ assert all(places(m, w) == [1] for m, (_, w) in zip(MOLS, ALL, strict=True))
             "place 4 in the third. The second one stands on a coloured ground and is vitamin B3.")
 def nicotinic(c):
     page(c, FULL, 2.0)
-    c.rounded_rect(4.85, 0.12, 9.1, 4.95, 0.12, fill=tint(MARK, 0.9), color=None)
-    for (place, w), mol, x in zip(ALL, MOLS, (2.35, 6.7, 11.05), strict=True):
+    c.rounded_rect(4.85, 0.12, 9.3, 4.95, 0.12, fill=tint(MARK, 0.9), color=None)
+    for (place, w), mol, x in zip(ALL, MOLS, (2.35, 6.7, 11.2), strict=True):
         side = [tip(mol, w[0], w, -90, f) for f in (False, True)]
         up = max(side, key=lambda m: m.xy[w[1] - 1][0])                      # the count goes to the right side
         d = molecule(c, up, (x, 2.6), bond=0.85, around=w)

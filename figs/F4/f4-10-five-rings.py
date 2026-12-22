@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-five. Furan, thiophene, pyrrole, imidazole and pyridine with their numbers."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import inside, places, tip, way
 from _f4_ring import MARK, MINUS, molecule, page
+from chb.figlib import FULL, figure, molecules
 
 ROWS = tuple((name, molecules.structure(f"structures/{name}.yaml"), x) for name, x in
              (("furan", 1.35), ("thiophene", 4.0), ("pyrrole", 6.7), ("imidazole", 9.4), ("pyridine", 12.1)))

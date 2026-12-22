@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-10-fused-gallery from figs/F4/f4-10-fused-gallery.py, function fused; fig:rin-fused -->
-<metadata id="m3-figure">{"name": "f4-10-fused-gallery", "source": "figs/F4/f4-10-fused-gallery.py", "function": "fused", "labels": ["fig:rin-fused"], "sha256": "6c2826281eeaae8c3aa7a6068dacb0b9c0e75acc2e18d60649399dd22d65ba0b", "kind": "structure", "alt": "Naphthalene, two rings of six. Indole and purine, a ring of six and a ring of five. In each the two atoms that belong to both rings are marked with a dot. Below, the count: 6 plus 6 minus 2 is 10, and 6 plus 5 minus 2 is 9 for the other two."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-fused-gallery", "source": "figs/F4/f4-10-fused-gallery.py", "function": "fused", "labels": ["fig:rin-fused"], "sha256": "cd6450f15e9e53c56bd2a78e21323a2ba3e84cc0cab20dfaacbf91b5b1757424", "kind": "structure", "alt": "Naphthalene, two rings of six. Indole and purine, a ring of six and a ring of five. In each the two atoms that belong to both rings are marked with a dot. Below, the count: 6 plus 6 minus 2 is 10, and 6 plus 5 minus 2 is 9 for the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

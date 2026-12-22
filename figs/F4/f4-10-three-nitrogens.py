@@ -1,9 +1,8 @@
 """F4, Chapter 10, fig:rin-three-nitrogens. Pyridine, pyrimidine and purine with their nitrogen atoms."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import PURINE, floor, inside, nine, places, purine, tip, way
 from _f4_ring import COUNT, MARK, MINUS, molecule, page
+from chb.figlib import FULL, figure, molecules
 
 PYRIDINE, PYRIMIDINE = (molecules.structure(f"structures/{n}.yaml") for n in ("pyridine", "pyrimidine"))
 SEVEN = molecules.structure("structures/purine.yaml")

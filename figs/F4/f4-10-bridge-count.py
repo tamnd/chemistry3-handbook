@@ -1,11 +1,10 @@
 """F4, Chapter 10, fig:rin-bridges. Bicyclo[2.2.1]heptane: two heads, three bridges, and the parts of the name."""
 
-from chb.figlib import FULL, figure, molecules
-
 from _f4_hetero import beside
 from _f4_ring import COUNT, MARK, MINUS, PLUS, page, skeleton
 from _f4_skel import dots
 from _f4_tags import word
+from chb.figlib import FULL, figure, molecules
 
 MOL = molecules.structure("structures/bicyclo-2-2-1-heptane.yaml")
 WAY = (3, 4, 5, 6, 1, 2, 7)                                       # the atoms of places 1 to 7

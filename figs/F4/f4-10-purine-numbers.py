@@ -1,10 +1,9 @@
 """F4, Chapter 10, fig:rin-purine. The nine places of purine and the way of the count."""
 
 import numpy as np
-from chb.figlib import figure, molecules
-
 from _f4_hetero import PURINE, purine
 from _f4_ring import COUNT, MARK, molecule, page
+from chb.figlib import figure, molecules
 
 MOL = molecules.structure("structures/purine.yaml")
 WIDTH, HEIGHT = 3.9, 2.35

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-10-where-is-one from figs/F4/f4-10-where-is-one.py, function where_is_one; fig:rin-where-is-one -->
-<metadata id="m3-figure">{"name": "f4-10-where-is-one", "source": "figs/F4/f4-10-where-is-one.py", "function": "where_is_one", "labels": ["fig:rin-where-is-one"], "sha256": "3c69a7a309c8dabebd6a5012ea04456782770d61426fbe6546727a1443f6acd7", "kind": "structure", "alt": "Two rings of six, each with a COOH group. In benzoic acid the carbon with the COOH group is number 1. In pyridine-3-carboxylic acid the nitrogen atom of the ring is number 1, and the carbon with the COOH group is number 3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-where-is-one", "source": "figs/F4/f4-10-where-is-one.py", "function": "where_is_one", "labels": ["fig:rin-where-is-one"], "sha256": "4b6220804e255bcedc8d3581dc8ff9ff569a8cd4899eb50f4998d59838777307", "kind": "structure", "alt": "Two rings of six, each with a COOH group. In benzoic acid the carbon with the COOH group is number 1. In pyridine-3-carboxylic acid the nitrogen atom of the ring is number 1, and the carbon with the COOH group is number 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
