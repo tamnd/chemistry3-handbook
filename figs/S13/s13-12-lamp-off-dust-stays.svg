@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s13-12-lamp-off-dust-stays from figs/S13/s13-12-lamp-off-dust-stays.py, function two; fig:dec-lamp-off-dust-stays -->
-<metadata id="m3-figure">{"name": "s13-12-lamp-off-dust-stays", "source": "figs/S13/s13-12-lamp-off-dust-stays.py", "function": "two", "labels": ["fig:dec-lamp-off-dust-stays"], "sha256": "03d0a33ae09e21ed8806fb144b16d32e99108d546d7bb1f02a7bd55cc597995a", "kind": "drawing", "alt": "The same two apples one hour later. The source over the left one is gone, and nothing goes out from the apple. On the right one the grains of dust are still there, and waves still go out from them."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-lamp-off-dust-stays", "source": "figs/S13/s13-12-lamp-off-dust-stays.py", "function": "two", "labels": ["fig:dec-lamp-off-dust-stays"], "sha256": "46cb1c4972ebb1f6348c7c483081c6f893039e2e1d2f329eb44e5905b5c04206", "kind": "drawing", "alt": "The same two apples one hour later. The source over the left one is gone, and nothing goes out from the apple. On the right one the grains of dust are still there, and waves still go out from them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

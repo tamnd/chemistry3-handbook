@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-12-read-a-half-life from figs/S13/s13-12-read-a-half-life.py, function curve; fig:dec-read-a-half-life -->
-<metadata id="m3-figure">{"name": "s13-12-read-a-half-life", "source": "figs/S13/s13-12-read-a-half-life.py", "function": "curve", "labels": ["fig:dec-read-a-half-life"], "sha256": "b3e0f67771cbea5abf60b30e43f70e6898fad84f5eb33e47a5c1198661f8ed7f", "kind": "graph", "alt": "A falling curve of radiation against time in minutes. It starts at 80. Two readings are marked. From 80 at 0 minutes to 40 at 8 minutes it takes 8 minutes. From 28 at 12 minutes to 14 at 20 minutes it takes 8 minutes too."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-read-a-half-life", "source": "figs/S13/s13-12-read-a-half-life.py", "function": "curve", "labels": ["fig:dec-read-a-half-life"], "sha256": "cb2b1d27dfb7bb4bd0cb56e0a6ff4365f74d661be31159edc270fd7b3617e7f2", "kind": "graph", "alt": "A falling curve of radiation against time in minutes. It starts at 80. Two readings are marked. From 80 at 0 minutes to 40 at 8 minutes it takes 8 minutes. From 28 at 12 minutes to 14 at 20 minutes it takes 8 minutes too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

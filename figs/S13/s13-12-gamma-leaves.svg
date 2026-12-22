@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-12-gamma-leaves from figs/S13/s13-12-gamma-leaves.py, function levels; fig:dec-gamma-leaves -->
-<metadata id="m3-figure">{"name": "s13-12-gamma-leaves", "source": "figs/S13/s13-12-gamma-leaves.py", "function": "levels", "labels": ["fig:dec-gamma-leaves"], "sha256": "b0dd574fc4daaf4e23c9e99721e9ae1e22c943eec08f0f2347e1b967c488c052", "kind": "energy-profile", "alt": "Levels of energy. At the upper left the level of radium-226. Two arrows of alpha decay go down from it to the right: 94 of 100 go to the lowest level of radon-222, and 6 of 100 go to a level that is higher by 186 thousand electronvolts. From this level a wave, the gamma ray, goes down to the lowest level."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-gamma-leaves", "source": "figs/S13/s13-12-gamma-leaves.py", "function": "levels", "labels": ["fig:dec-gamma-leaves"], "sha256": "a98ec10f4a9b77b5a4e5d55f82cf3624e589fce9ab59aa23b947b96ea7af520c", "kind": "energy-profile", "alt": "Levels of energy. At the upper left the level of radium-226. Two arrows of alpha decay go down from it to the right: 94 of 100 go to the lowest level of radon-222, and 6 of 100 go to a level that is higher by 186 thousand electronvolts. From this level a wave, the gamma ray, goes down to the lowest level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

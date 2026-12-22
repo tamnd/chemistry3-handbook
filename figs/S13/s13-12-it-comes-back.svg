@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s13-12-it-comes-back from figs/S13/s13-12-it-comes-back.py, function two; fig:dec-it-comes-back -->
-<metadata id="m3-figure">{"name": "s13-12-it-comes-back", "source": "figs/S13/s13-12-it-comes-back.py", "function": "two", "labels": ["fig:dec-it-comes-back"], "sha256": "e1dab5d40f57de92d08aa7def86b058b37666625dc6b314e1deedbca3bdca2de", "kind": "graph", "alt": "Two graphs of radiation against time. On the left, clean actinium: the curve starts at zero, grows fast, and is nearly level after two hours. Then the sample is cleaned again, the curve falls to zero, and it grows along the same curve once more. On the right, the liquid that was left over: the curve starts at 1 and falls, to one half after 22 minutes and to one quarter after 44 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-it-comes-back", "source": "figs/S13/s13-12-it-comes-back.py", "function": "two", "labels": ["fig:dec-it-comes-back"], "sha256": "38529dbdebd1c398f788667c03d06645efc940a0ebdc3249042348d96e325ab6", "kind": "graph", "alt": "Two graphs of radiation against time. On the left, clean actinium: the curve starts at zero, grows fast, and is nearly level after two hours. Then the sample is cleaned again, the curve falls to zero, and it grows along the same curve once more. On the right, the liquid that was left over: the curve starts at 1 and falls, to one half after 22 minutes and to one quarter after 44 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

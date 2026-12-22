@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure s13-12-beta-leaves from figs/S13/s13-12-beta-leaves.py, function leaves; fig:dec-beta-leaves -->
-<metadata id="m3-figure">{"name": "s13-12-beta-leaves", "source": "figs/S13/s13-12-beta-leaves.py", "function": "leaves", "labels": ["fig:dec-beta-leaves"], "sha256": "00c9b1d880f10734c854260c706bad8497c91acce879a90f92f5f68b2231e8e3", "kind": "particles", "alt": "A nucleus of hydrogen-3 with one proton and two neutrons. An arrow leads to a nucleus of helium-3 with two protons and one neutron. The ball that was a neutron is a proton now, and it has a ring. An electron flies away to the right."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-beta-leaves", "source": "figs/S13/s13-12-beta-leaves.py", "function": "leaves", "labels": ["fig:dec-beta-leaves"], "sha256": "c8fe8064545a6923286ae034c0725e211b0b58e863f62a7e24fe0f26454a1cb1", "kind": "particles", "alt": "A nucleus of hydrogen-3 with one proton and two neutrons. An arrow leads to a nucleus of helium-3 with two protons and one neutron. The ball that was a neutron is a proton now, and it has a ring. An electron flies away to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

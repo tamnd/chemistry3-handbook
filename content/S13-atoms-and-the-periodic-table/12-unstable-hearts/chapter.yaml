@@ -30,6 +30,14 @@ figures:
   - s13-12-known-from-atoms
   - s13-12-split-and-join
   - s13-12-lab-curve-of-1900
+  - s13-12-lab-coins-on-a-tray
+  - s13-12-lab-coin-steps
+  - s13-12-problem-read-the-curve
+  - s13-12-problem-five-cases
+  - s13-12-problem-map-of-nuclei
+  - s13-12-problem-judge-the-curves
+  - s13-12-solution-map-of-nuclei
+  - s13-12-summary-one-and-many
 sims: []
 data: [F1/rutherford-1900, F1/rutherford-geiger-1910]
 sources: [epaantiques2026, epadose2026, epafacts2026, eparadiation2026, fdafood2026, hull2026, iaeagoiania1988, iaealivechart2026, millar1996, oxfordradiocarbon, perey1939, prather2005, reimer2020, rutherford1900, rutherford1910, tekin2006, usgsbelt1984, usgsclocks2001, usgslead1995, wikipediafrancium2026, wikipediaoganesson2026, wikipediaperey2026, wikipediapet2026]

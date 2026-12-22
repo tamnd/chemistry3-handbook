@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s13-12-carbon-goes-round from figs/S13/s13-12-carbon-goes-round.py, function round_; fig:dec-carbon-goes-round -->
-<metadata id="m3-figure">{"name": "s13-12-carbon-goes-round", "source": "figs/S13/s13-12-carbon-goes-round.py", "function": "round_", "labels": ["fig:dec-carbon-goes-round"], "sha256": "b602b5bb4774cf69908b98e0a6bea3e47ae930af21c5166e49ccf4422eff50b6", "kind": "drawing", "alt": "A meadow with the sky over it and the ground under it. In the sky a neutron hits nitrogen and carbon-14 is made. It goes into the carbon dioxide of the air. Arrows lead from the air to a plant and from the plant to a deer. On the right a bone lies in the ground, and no arrow leads to it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-carbon-goes-round", "source": "figs/S13/s13-12-carbon-goes-round.py", "function": "round_", "labels": ["fig:dec-carbon-goes-round"], "sha256": "954f33accccd60377d28b899319ee2ec14d9cd67ee1cde79c4b59a6cbea315fc", "kind": "drawing", "alt": "A meadow with the sky over it and the ground under it. In the sky a neutron hits nitrogen and carbon-14 is made. It goes into the carbon dioxide of the air. Arrows lead from the air to a plant and from the plant to a deer. On the right a bone lies in the ground, and no arrow leads to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

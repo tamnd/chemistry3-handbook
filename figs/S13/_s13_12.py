@@ -142,5 +142,41 @@ def _within(poly, x, y):
     return odd
 
 
+CHAIN = (("U", 146, 92), ("Th", 144, 90), ("Pa", 143, 91), ("U", 142, 92), ("Th", 140, 90), ("Ra", 138, 88), ("Rn", 136, 86))
+assert all((n - m, z - y) in ((2, 2), (1, -1)) for (_, n, z), (_, m, y) in zip(CHAIN, CHAIN[1:], strict=False))
+
+
+def nuclei_map(c, steps, named):
+    """A map of nuclei, neutrons to the right and protons up, with the first steps of the way from uranium-238 to radon-222."""
+    x0, y0, w, h = 1.6, 1.35, 1.0, 0.86
+
+    def at(n, z):
+        return x0 + (n - 135.5) * w, y0 + (z - 85.5) * h
+
+    for k in range(12):
+        c.segment(at(135.5 + k, 85.5), at(135.5 + k, 92.5), color="light", width=0.6)
+    for k in range(8):
+        c.segment(at(135.5, 85.5 + k), at(146.5, 85.5 + k), color="light", width=0.6)
+    for n in range(136, 147):
+        c.text((at(n, 86)[0], y0 - 0.28), str(n), size="footnotesize")
+    for z in range(86, 93):
+        c.text((x0 - 0.15, at(136, z)[1]), str(z), pos="left", size="footnotesize")
+    c.text((x0 + 5.5 * w, 0.4), "Number of neutrons")
+    c.text((x0 - 0.9, y0 + 7 * h + 0.35), "Number of protons", pos="right")
+    for k in range(steps):
+        (_, n, z), (_, m, y) = CHAIN[k], CHAIN[k + 1]
+        p, q = at(n, z), at(m, y)
+        d = math.hypot(q[0] - p[0], q[1] - p[1])
+        u = (q[0] - p[0]) / d, (q[1] - p[1]) / d
+        a, b = (0.44, 0.44) if named else (0.46 if k == 0 else 0.14, 0.14)
+        c.arrow((p[0] + a * u[0], p[1] + a * u[1]), (q[0] - b * u[0], q[1] - b * u[1]), color=ALPHA if n - m == 2 else BETA, width=1.5)
+    for k, (s, n, z) in enumerate(CHAIN[: steps + 1]):
+        x, y = at(n, z)
+        if named or k == 0:
+            c.label((x, y), nuclide(s, n + z), pos="center")
+        else:
+            c.point((x, y), color="ink", r=2.2)
+
+
 __all__ = ["ALPHA", "BETA", "DAY", "ELECTRON", "GAMMA", "GONE", "HALF", "HOUR", "LIVE", "MIN", "NEUTRON", "PROTON", "YEAR", "alpha", "apples", "atom", "frame",
-           "heap", "left", "neutron", "nuclide", "nucleus", "person", "proton", "ray", "run", "tint"]
+           "heap", "left", "neutron", "nuclei_map", "nuclide", "nucleus", "person", "proton", "ray", "run", "tint"]

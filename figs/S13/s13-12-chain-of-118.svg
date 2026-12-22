@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-12-chain-of-118 from figs/S13/s13-12-chain-of-118.py, function chain; fig:dec-chain-of-118 -->
-<metadata id="m3-figure">{"name": "s13-12-chain-of-118", "source": "figs/S13/s13-12-chain-of-118.py", "function": "chain", "labels": ["fig:dec-chain-of-118"], "sha256": "4d7b08dbda492ab0388c16991d5e91657978290ed99869719a78d74d8308d88a", "kind": "mechanism", "alt": "Four boxes in a row, joined by arrows: oganesson-294 with 118 and a half-life of 0.58 milliseconds, livermorium-290 with 116 and 8.3 milliseconds, flerovium-286 with 114 and 0.17 seconds, copernicium-282 with 112 and 0.96 milliseconds. At each of the three arrows an alpha particle leaves. After the last box the nucleus breaks into two parts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-chain-of-118", "source": "figs/S13/s13-12-chain-of-118.py", "function": "chain", "labels": ["fig:dec-chain-of-118"], "sha256": "b3bc98b995848df9141c49f12daf70bbd94211b3bd3a644b02368a37387ae4e1", "kind": "mechanism", "alt": "Four boxes in a row, joined by arrows: oganesson-294 with 118 and a half-life of 0.58 milliseconds, livermorium-290 with 116 and 8.3 milliseconds, flerovium-286 with 114 and 0.17 seconds, copernicium-282 with 112 and 0.96 milliseconds. At each of the three arrows an alpha particle leaves. After the last box the nucleus breaks into two parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

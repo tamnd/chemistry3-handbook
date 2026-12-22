@@ -16,7 +16,7 @@ The way of carbon-14. While a plant or an animal is alive, new carbon comes in. 
 
 The carbon-14 is part of the carbon dioxide in the air. A plant takes it up, and a deer eats the plant. So the same small share of the carbon is carbon-14 in the air, in the plant and in the deer. What decays is replaced by the next meal. Then the deer dies. From this day on the carbon-14 only gets less [@oxfordradiocarbon]. @fig:dec-clock-of-a-bone shows how.
 
-::: figure fig:dec-clock-of-a-bone {fig=s13-12-clock-of-a-bone width=1}
+::: figure fig:dec-clock-of-a-bone {fig=s13-12-clock-of-a-bone width=1 interactive=clock-of-a-bone}
 The share of carbon-14 that is left. The curve starts at 1 on the day of death. The three finds are made up: a cloth with 0.78 left, grains of wheat with 0.45, and a bone with 0.25.
 :::
 

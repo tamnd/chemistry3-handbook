@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s13-12-half-and-half-again from figs/S13/s13-12-half-and-half-again.py, function bars; fig:dec-half-and-half-again -->
-<metadata id="m3-figure">{"name": "s13-12-half-and-half-again", "source": "figs/S13/s13-12-half-and-half-again.py", "function": "bars", "labels": ["fig:dec-half-and-half-again"], "sha256": "22c7f57981f98a1efae9aca954055eefc9cf92f0a66c884c50292995b7598884", "kind": "graph", "alt": "Five bars, for 0, 1, 2, 3 and 4 half-lives. The first is full. Each one after it is half as high as the one before: one half, one quarter, one eighth and one sixteenth. The part that is gone is an empty frame over the bar."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-half-and-half-again", "source": "figs/S13/s13-12-half-and-half-again.py", "function": "bars", "labels": ["fig:dec-half-and-half-again"], "sha256": "eaae37281faaeb43e306e7f265d5a19a509ce20d65ba24fb4c4731f49a8eb042", "kind": "graph", "alt": "Five bars, for 0, 1, 2, 3 and 4 half-lives. The first is full. Each one after it is half as high as the one before: one half, one quarter, one eighth and one sixteenth. The part that is gone is an empty frame over the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

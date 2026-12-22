@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s13-12-atom-has-no-age from figs/S13/s13-12-atom-has-no-age.py, function two; fig:dec-atom-has-no-age -->
-<metadata id="m3-figure">{"name": "s13-12-atom-has-no-age", "source": "figs/S13/s13-12-atom-has-no-age.py", "function": "two", "labels": ["fig:dec-atom-has-no-age"], "sha256": "4b159a147da86e8eff661ad8fa621fe2704ec66c1dea79d4b70cc61b95c45aaa", "kind": "drawing", "alt": "Two lines of time. On the upper one an atom was made a minute ago. On the lower one an atom was made two hours ago. Both are whole at the line that says now. To the right of it both have the same bar for the next 22 minutes: one half says that it decays, and one half says that it is still there."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-atom-has-no-age", "source": "figs/S13/s13-12-atom-has-no-age.py", "function": "two", "labels": ["fig:dec-atom-has-no-age"], "sha256": "7c16d4993d9363b51a958263f752673ec27f6c52c44836be9d7ad7704a5dc509", "kind": "drawing", "alt": "Two lines of time. On the upper one an atom was made a minute ago. On the lower one an atom was made two hours ago. Both are whole at the line that says now. To the right of it both have the same bar for the next 22 minutes: one half says that it decays, and one half says that it is still there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

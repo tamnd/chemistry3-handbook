@@ -50,7 +50,7 @@ What stops the three kinds of radiation. The drawing shows the idea and not the 
 
 A nucleus has two numbers. The mass number counts all balls. The proton number counts the plus charges. For a decay we write both of them to the left of the symbol: the mass number at the top, the proton number at the bottom. @fig:dec-two-sums has two decays written in this way.
 
-::: figure fig:dec-two-sums {fig=s13-12-two-sums width=1}
+::: figure fig:dec-two-sums {fig=s13-12-two-sums width=1 interactive=choose-a-decay}
 Two decays with their two sums. The electron counts 0 at the top, because it is no proton and no neutron. It counts −1 at the bottom, because of its charge.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s13-12-paper-aluminium-lead from figs/S13/s13-12-paper-aluminium-lead.py, function walls; fig:dec-paper-aluminium-lead -->
-<metadata id="m3-figure">{"name": "s13-12-paper-aluminium-lead", "source": "figs/S13/s13-12-paper-aluminium-lead.py", "function": "walls", "labels": ["fig:dec-paper-aluminium-lead"], "sha256": "19e22b6a766a8c9ceee7160505ac31ef01d31dd9f6bf53898b8569882ccbddab", "kind": "drawing", "alt": "Three rays go from the left to the right, towards three walls: a sheet of paper, a thin layer of aluminium and a thick wall of lead. The alpha particle ends at the paper. The beta particle goes through the paper and ends in the aluminium. The gamma ray goes through the paper and the aluminium and ends in the lead."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-paper-aluminium-lead", "source": "figs/S13/s13-12-paper-aluminium-lead.py", "function": "walls", "labels": ["fig:dec-paper-aluminium-lead"], "sha256": "04cd0dc3a68283418d82ff79121f67b181472d427b304cdc582b88f59d1bea12", "kind": "drawing", "alt": "Three rays go from the left to the right, towards three walls: a sheet of paper, a thin layer of aluminium and a thick wall of lead. The alpha particle ends at the paper. The beta particle goes through the paper and ends in the aluminium. The gamma ray goes through the paper and the aluminium and ends in the lead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

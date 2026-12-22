@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-12-inside-your-body from figs/S13/s13-12-inside-your-body.py, function body; fig:dec-inside-your-body -->
-<metadata id="m3-figure">{"name": "s13-12-inside-your-body", "source": "figs/S13/s13-12-inside-your-body.py", "function": "body", "labels": ["fig:dec-inside-your-body"], "sha256": "49054ecf9d9b70fd310db4dcd66d48b384ebcac39ceae0d9ea1a8b7fb23ca60f", "kind": "drawing", "alt": "A person from the front with 44 small stars spread over the whole body. Beside it: 70 kilograms of body, 140 grams of potassium, about 4400 decays in each second. One star stands for 100 decays in one second."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-inside-your-body", "source": "figs/S13/s13-12-inside-your-body.py", "function": "body", "labels": ["fig:dec-inside-your-body"], "sha256": "8f4d255589e881b8e826e185537f886e38f70a11c373c7314c8ceb95d70ccccb", "kind": "drawing", "alt": "A person from the front with 44 small stars spread over the whole body. Beside it: 70 kilograms of body, 140 grams of potassium, about 4400 decays in each second. One star stands for 100 decays in one second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

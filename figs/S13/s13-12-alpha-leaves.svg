@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s13-12-alpha-leaves from figs/S13/s13-12-alpha-leaves.py, function leaves; fig:dec-alpha-leaves -->
-<metadata id="m3-figure">{"name": "s13-12-alpha-leaves", "source": "figs/S13/s13-12-alpha-leaves.py", "function": "leaves", "labels": ["fig:dec-alpha-leaves"], "sha256": "83e74ac32347b597197dab0fc24a6c35c262890b8fb17a2a2b01c111fc6d60ee", "kind": "particles", "alt": "A nucleus of radon-222 with 86 protons and 136 neutrons. An arrow leads to a nucleus of polonium-218 with 84 protons and 134 neutrons. A packet of two protons and two neutrons, the alpha particle, flies away to the right."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-alpha-leaves", "source": "figs/S13/s13-12-alpha-leaves.py", "function": "leaves", "labels": ["fig:dec-alpha-leaves"], "sha256": "d8b94ce128e7c2d9ab075fab80df3176ad5c1c89adf0bd899e6afea364b08411", "kind": "particles", "alt": "A nucleus of radon-222 with 86 protons and 136 neutrons. An arrow leads to a nucleus of polonium-218 with 84 protons and 134 neutrons. A packet of two protons and two neutrons, the alpha particle, flies away to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-12-split-and-join from figs/S13/s13-12-split-and-join.py, function two; fig:dec-split-and-join -->
-<metadata id="m3-figure">{"name": "s13-12-split-and-join", "source": "figs/S13/s13-12-split-and-join.py", "function": "two", "labels": ["fig:dec-split-and-join"], "sha256": "b8e1d169b1e34233af45741d83768d40ccac497152227168a422f5657c42e29a", "kind": "particles", "alt": "On the left, fission: a neutron hits a nucleus of uranium-235. It breaks into barium-141, krypton-92 and three neutrons. On the right, fusion: a nucleus of hydrogen-2 and one of hydrogen-1 become a nucleus of helium-3, and a gamma ray leaves."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-split-and-join", "source": "figs/S13/s13-12-split-and-join.py", "function": "two", "labels": ["fig:dec-split-and-join"], "sha256": "4835c91b89ff3770939cba2dc0f3ff1a111b48ce86733d08a88b9941842b98fb", "kind": "particles", "alt": "On the left, fission: a neutron hits a nucleus of uranium-235. It breaks into barium-141, krypton-92 and three neutrons. On the right, fusion: a nucleus of hydrogen-2 and one of hydrogen-1 become a nucleus of helium-3, and a gamma ray leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="193.68pt" viewBox="0 0 368.52 193.68">
 <!-- figure s13-12-picture-from-inside from figs/S13/s13-12-picture-from-inside.py, function two; fig:dec-picture-from-inside -->
-<metadata id="m3-figure">{"name": "s13-12-picture-from-inside", "source": "figs/S13/s13-12-picture-from-inside.py", "function": "two", "labels": ["fig:dec-picture-from-inside"], "sha256": "6e3c945a88fa30894bba003e1eb3d0faf248edf8ebd0fd4845eed378f7a92988", "kind": "apparatus", "alt": "On the left a person in the middle of a ring of detectors. From one spot in the chest two gamma rays go in opposite directions, and each one hits a detector. On the right the curve of fluorine-18 against time in hours: one half after 1.8 hours, one tenth after 6 hours."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-picture-from-inside", "source": "figs/S13/s13-12-picture-from-inside.py", "function": "two", "labels": ["fig:dec-picture-from-inside"], "sha256": "2cf716ac040db7a8ea555b7e27907788a0b5d275883bd2916014ef2b75bb3ab1", "kind": "apparatus", "alt": "On the left a person in the middle of a ring of detectors. From one spot in the chest two gamma rays go in opposite directions, and each one hits a detector. On the right the curve of fluorine-18 against time in hours: one half after 1.8 hours, one tenth after 6 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

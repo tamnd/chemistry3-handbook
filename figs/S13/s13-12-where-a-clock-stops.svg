@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s13-12-where-a-clock-stops from figs/S13/s13-12-where-a-clock-stops.py, function curve; fig:dec-where-a-clock-stops -->
-<metadata id="m3-figure">{"name": "s13-12-where-a-clock-stops", "source": "figs/S13/s13-12-where-a-clock-stops.py", "function": "curve", "labels": ["fig:dec-where-a-clock-stops"], "sha256": "ad7223093cb2fc2dca2b47a00a8633ef01dab113e90db78c4122fbd1721f43d9", "kind": "graph", "alt": "The age that the clock shows against the true age, both in thousands of years. A dashed straight line shows a clean bone. The curve for a bone with one percent of new carbon follows it up to about 20 thousand years, then it bends and becomes level at 38 thousand years. A bone of 50 thousand years looks 36 thousand years old."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-where-a-clock-stops", "source": "figs/S13/s13-12-where-a-clock-stops.py", "function": "curve", "labels": ["fig:dec-where-a-clock-stops"], "sha256": "7627e9ee0dd49ccff6dbfcf61573b6e580a2f0c0b6b7a16bcb65761aa170b6d5", "kind": "graph", "alt": "The age that the clock shows against the true age, both in thousands of years. A dashed straight line shows a clean bone. The curve for a bone with one percent of new carbon follows it up to about 20 thousand years, then it bends and becomes level at 38 thousand years. A bone of 50 thousand years looks 36 thousand years old."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

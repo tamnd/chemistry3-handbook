@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.72pt" height="251.34pt" viewBox="0 0 372.72 251.34">
 <!-- figure s13-12-sixteen-atoms-four-runs from figs/S13/s13-12-sixteen-atoms-four-runs.py, function boxes; fig:dec-sixteen-atoms-four-runs -->
-<metadata id="m3-figure">{"name": "s13-12-sixteen-atoms-four-runs", "source": "figs/S13/s13-12-sixteen-atoms-four-runs.py", "function": "boxes", "labels": ["fig:dec-sixteen-atoms-four-runs"], "sha256": "092d3cc4028f88bfa01f09678c46962d3202275d0617861855ad6d849bb26cfb", "kind": "particles", "alt": "Four boxes stand side by side, each with 16 atoms in four rows, and below them the same boxes after one hour and after two hours. After one hour 8, 7, 8 and 8 atoms are left. After two hours 2, 2, 3 and 5 atoms are left. An empty ring with a dot is an atom that has decayed."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-sixteen-atoms-four-runs", "source": "figs/S13/s13-12-sixteen-atoms-four-runs.py", "function": "boxes", "labels": ["fig:dec-sixteen-atoms-four-runs"], "sha256": "d5ee24f0043225288a5c29bbe7943fa430b07f704194d168fdd3bfc7b791d639", "kind": "particles", "alt": "Four boxes stand side by side, each with 16 atoms in four rows, and below them the same boxes after one hour and after two hours. After one hour 8, 7, 8 and 8 atoms are left. After two hours 2, 2, 3 and 5 atoms are left. An empty ring with a dot is an atom that has decayed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s13-12-lab-curve-of-1900 from figs/S13/s13-12-lab-curve-of-1900.py, function points; fig:dec-lab-curve-of-1900 -->
-<metadata id="m3-figure">{"name": "s13-12-lab-curve-of-1900", "source": "figs/S13/s13-12-lab-curve-of-1900.py", "function": "points", "labels": ["fig:dec-lab-curve-of-1900"], "sha256": "c860f7932538fda2207960a73dc75ffb3f1172ba47d4a3eea3d3c001d8bc64ab", "kind": "graph", "alt": "Eight points on squared paper: the current against the time in seconds. The points fall from 1 at the start to 0.51 at 62 seconds, 0.23 at 118 seconds and 0.018 at 360 seconds. No curve is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-lab-curve-of-1900", "source": "figs/S13/s13-12-lab-curve-of-1900.py", "function": "points", "labels": ["fig:dec-lab-curve-of-1900"], "sha256": "9d8bde8b4a96b26d87346f1085a009f448ed1177eb316e4e5bdc1d8145df1017", "kind": "graph", "alt": "Eight points on squared paper: the current against the time in seconds. The points fall from 1 at the start to 0.51 at 62 seconds, 0.23 at 118 seconds and 0.018 at 360 seconds. No curve is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

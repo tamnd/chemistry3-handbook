@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s13-12-heaviest-on-the-map from figs/S13/s13-12-heaviest-on-the-map.py, function points; fig:dec-heaviest-on-the-map -->
-<metadata id="m3-figure">{"name": "s13-12-heaviest-on-the-map", "source": "figs/S13/s13-12-heaviest-on-the-map.py", "function": "points", "labels": ["fig:dec-heaviest-on-the-map"], "sha256": "ed8d33ebf2c545589806c73651425d5e5d02f2e686253c83b6b5de7f94286842", "kind": "graph", "alt": "A graph of the longest half-life of an element against its proton number, for the even numbers from 84 to 118. Each line up is a thousand times longer. Thorium and uranium stand at the top with billions of years. From plutonium on the points go down: californium at hundreds of years, fermium at days, rutherfordium at an hour, flerovium at seconds, and oganesson under a thousandth of a second."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-heaviest-on-the-map", "source": "figs/S13/s13-12-heaviest-on-the-map.py", "function": "points", "labels": ["fig:dec-heaviest-on-the-map"], "sha256": "af7e1a6761591820c8683b26aeabc655f1f81888fb27d7997313c9dee2fd5533", "kind": "graph", "alt": "A graph of the longest half-life of an element against its proton number, for the even numbers from 84 to 118. Each line up is a thousand times longer. Thorium and uranium stand at the top with billions of years. From plutonium on the points go down: californium at hundreds of years, fermium at days, rutherfordium at an hour, flerovium at seconds, and oganesson under a thousandth of a second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

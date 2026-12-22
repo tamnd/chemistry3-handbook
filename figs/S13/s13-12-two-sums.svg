@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure s13-12-two-sums from figs/S13/s13-12-two-sums.py, function sums; fig:dec-two-sums -->
-<metadata id="m3-figure">{"name": "s13-12-two-sums", "source": "figs/S13/s13-12-two-sums.py", "function": "sums", "labels": ["fig:dec-two-sums"], "sha256": "e09190c3bb74b1490ab671008e55e94d22c01dd7c219425dabeefeb593056200", "kind": "drawing", "alt": "Two decays in signs. Actinium with 227 at the top and 89 at the bottom gives francium with 223 and 87, and helium with 4 and 2. Beside it stand the sums 227 is 223 plus 4, and 89 is 87 plus 2. Francium with 223 and 87 gives radium with 223 and 88, and an electron with 0 and minus 1. The sums are 223 is 223 plus 0, and 87 is 88 minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "s13-12-two-sums", "source": "figs/S13/s13-12-two-sums.py", "function": "sums", "labels": ["fig:dec-two-sums"], "sha256": "a48f6dce22f3ee97cd59a0aa5e6790eb0a0d5d6d026285b23361cb5c234d9578", "kind": "drawing", "alt": "Two decays in signs. Actinium with 227 at the top and 89 at the bottom gives francium with 223 and 87, and helium with 4 and 2. Beside it stand the sums 227 is 223 plus 4, and 89 is 87 plus 2. Francium with 223 and 87 gives radium with 223 and 88, and an electron with 0 and minus 1. The sums are 223 is 223 plus 0, and 87 is 88 minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,7 +12,7 @@ After two hours 2, 2, 3 and 5 atoms are left. Not one of the four boxes has exac
 
 This picture is wrong about the atoms of a real sample. They do not sit in rows, and there are far more of them. It is right about the chance.
 
-Look at the places too. In each box other atoms have gone. Can somebody say in advance which one is next? No, and better instruments do not help. Two nuclei of francium-223 are alike in everything that can be measured. One of them decays now, and the other one tomorrow.
+Look at the places too. In each box other atoms have gone. Can somebody say in advance which one is next? No, and better instruments do not help. Two nuclei of francium-223 are alike in everything that can be measured. One of them decays now, and the other one an hour later.
 
 ## An atom has no age {#sec:dec-no-age}
 
@@ -32,7 +32,7 @@ The old atom is not tired, and nothing in it is worn out. A die is the same. Aft
 
 If one atom is pure chance, how could Perey measure 21 minutes? She had many atoms. @fig:dec-twenty-atoms-two-thousand shows what many atoms do.
 
-::: figure fig:dec-twenty-atoms-two-thousand {fig=s13-12-twenty-atoms-two-thousand width=1}
+::: figure fig:dec-twenty-atoms-two-thousand {fig=s13-12-twenty-atoms-two-thousand width=1 interactive=decay-at-will}
 The share that is left, for 20 atoms and for 2000 atoms. A computer program chose the decays by chance. The thin line is the rule: half is left after each half-life.
 :::
 
