@@ -1,0 +1,49 @@
+# P1, chapter 2. A heap of atoms grows from one atom to one mole, on a log ruler of masses. The masses of the atoms are
+# the standard atomic weights in elements.yaml, abridged; 1 u is 1.66053906892e-24 g (CODATA 2022), and one mole has
+# 6.02214076e23 atoms. Seven steps are a factor of a thousand, and the last one is 602.2. The still picture is
+# figs/P1/p1-02-gram-bridge.py.
+inputs:
+  - key: atom
+    label: {en: "Atom: 1 H, 2 C, 3 O, 4 Na, 5 Fe, 6 Cu", vi: "Nguyên tử: 1 H, 2 C, 3 O, 4 Na, 5 Fe, 6 Cu"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: s
+    label: {en: "Steps from one atom", vi: "Số bước kể từ một nguyên tử"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: one
+    label: {en: "One atom", vi: "Một nguyên tử"}
+    unit: "u"
+    digits: 3
+  - key: full
+    label: {en: "One mole of these atoms", vi: "Một mol nguyên tử này"}
+    unit: "g"
+    digits: 3
+say:
+  one:
+    en: "One atom weighs {one} u. No balance can feel it. Go up in steps, each a thousand times more atoms."
+    vi: "Một nguyên tử nặng {one} u. Không cân nào cảm nhận được. Hãy đi từng bước, mỗi bước số nguyên tử tăng một nghìn lần."
+  low:
+    en: "The heap is still lighter than 0.0001 g. A good laboratory balance shows nothing."
+    vi: "Đống nguyên tử vẫn nhẹ hơn 0,0001 g. Một cân tốt trong phòng thí nghiệm vẫn chưa chỉ gì."
+  feel:
+    en: "Now a laboratory balance can feel the heap. One more step, 602.2 times as many, makes one mole."
+    vi: "Bây giờ cân phòng thí nghiệm đã cảm nhận được. Thêm một bước nữa, gấp 602,2 lần, là đủ một mol."
+  mole:
+    en: "One mole. The heap weighs {full} g, and one atom weighs {one} u: the same digits. Try another atom."
+    vi: "Đủ một mol. Đống nguyên tử nặng {full} g, còn một nguyên tử nặng {one} u: cùng các chữ số. Hãy thử nguyên tử khác."
+# By hand: 12.011 u x 1.66053906892e-24 g/u x 6.02214076e23 = 12.011 g, less one part in a thousand million.
+checks:
+  - in: {atom: 2, s: 0}
+    out: {one: 12.011, full: 12.01100001263026, say: one}
+  - in: {atom: 1, s: 6}
+    out: {one: 1.008, full: 1.0080000010599706, say: low}
+  - in: {atom: 6, s: 7}
+    out: {one: 63.546, full: 63.54600006682231, say: feel}
+  - in: {atom: 5, s: 8}
+    out: {one: 55.845, full: 55.84500005872427, say: mole}

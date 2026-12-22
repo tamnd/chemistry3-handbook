@@ -1,7 +1,7 @@
 title: Counting by Weighing
 budget: 32
-concepts: []
-figures: [p1-02-opening, p1-02-coins-on-a-line, p1-02-coin-spread, p1-02-two-kinds-of-coins, p1-02-same-number-of-atoms]
+concepts: [amount-of-substance, mole, avogadro-constant]
+figures: [p1-02-opening, p1-02-coins-on-a-line, p1-02-coin-spread, p1-02-two-kinds-of-coins, p1-02-same-number-of-atoms, p1-02-gram-bridge, p1-02-how-long-to-count, p1-02-one-mole-of-six-things, p1-02-atom-molecule-mole, p1-02-three-views-mole]
 sims: []
 data: []
-sources: [shkedy2006]
+sources: [shkedy2006, un2024, pubchem2026, cgpm1971, cgpm2018, codata2022]

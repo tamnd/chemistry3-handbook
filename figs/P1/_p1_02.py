@@ -3,6 +3,9 @@
 The masses of the coins are measured: 2000 Belgian coins of one euro, weighed one by one (Shkedy, Aerts and Callaert,
 Journal of Statistics Education 14 (2), 2006). RUNNING has the sums of the first n coins of their list, and PACK the
 sum of the 250 coins of their first package. Each number that the text gives for the coins is checked here.
+
+NA is the exact number of the SI since 2019, and U the atomic mass constant of CODATA 2022. MOLE has the mass of one mole
+in g, and DENSITY a density in g/cm3 of the solid or the liquid at room temperature (PubChem; water at 25 degrees).
 """
 
 import math
@@ -17,7 +20,13 @@ COIN, COIN2 = 7.50, 8.50                          # g, the official masses
 MEAN, SPREAD = 7.5212, 0.0344                     # g, the mean and the standard deviation of all 2000
 RUNNING = {1: 7.5, 2: 15.0, 5: 37.6, 10: 75.2, 20: 150.6, 50: 375.9, 100: 752.2, 150: 1128.4, 200: 1504.1, 250: 1879.9}
 # u, the mean mass of one atom, from the standard atomic weights
-ATOM = {"H": 1.008, "C": 12.011, "O": 15.999}
+ATOM = {"H": 1.008, "C": 12.011, "O": 15.999, "Na": 22.990, "Cl": 35.45, "Fe": 55.845, "Cu": 63.546}
+NA, U = 6.02214076e23, 1.66053906892e-24          # the number in one mole, and u in g
+assert abs(1 / (U * NA) - 1) < 1.1e-9             # 1 g is NA times 1 u to about one part in a thousand million
+MOLE = {name: sum(k * ATOM[e] for e, k in parts.items()) for name, parts in {
+    "water": {"H": 2, "O": 1}, "salt": {"Na": 1, "Cl": 1}, "sugar": {"C": 12, "H": 22, "O": 11},
+    "baking soda": {"Na": 1, "H": 1, "C": 1, "O": 3}, "iron": {"Fe": 1}, "copper": {"Cu": 1}}.items()}
+DENSITY = {"water": 0.995, "salt": 2.17, "sugar": 1.59, "baking soda": 2.20, "iron": 7.87, "copper": 8.96}
 TWENTY, PACK = RUNNING[20], RUNNING[250]
 assert round(PACK / (TWENTY / 20)) == 250         # the count from 20 weighed coins is right
 assert round(PACK / COIN) == 251                  # the count from the official mass is wrong by one
