@@ -26,11 +26,19 @@ Why does the quotient change at all, when both pressures grow by the same factor
 
 ## More of one substance {#sec:far-more-of-one}
 
-Add one of the reactants, and it stands in the lower part of $Q_\mathrm{r}$. The quotient falls below $K$, and more product forms. We saw it with iodine in @sec:far-quadratic. Take a product away, and the upper part gets smaller. The reaction runs on to replace it. If you take it away all the time, a reaction with a small $K$ can go to its end. A lime kiln does this with its chimney.
+Add one of the reactants, and it stands in the lower part of $Q_\mathrm{r}$. The quotient falls below $K$, and more product forms. We saw it with iodine in @sec:far-quadratic. Take a product away, and the upper part gets smaller. The reaction runs on to replace it. If you take it away all the time, a reaction with a small $K$ can go to its end. A lime kiln does this with its chimney (@fig:far-kiln).
+
+::: figure fig:far-kiln {fig=p2-05-kiln width=0.8}
+The same hot limestone twice. In the closed oven the gas gets to the pressure $K$, and the splitting comes to rest. The chimney carries the gas away, so rest never comes while any stone is left. A drawing, and nothing in it is computed.
+:::
 
 With two ions the same rule looks almost like a trick. In water a few molecules are split:
 $$ \ce{H2O(l) <=> H+(aq) + OH-(aq)}, \qquad K = 1.0\times10^{-14}. $$ {#eq:far-water-ions}
-Water itself is not in the quotient, so the product of the two concentrations is fixed at $10^{-14}$. In pure water both are $10^{-7}$ mol/L. Now something else brings in $\ce{H+}$ until there is $10^{-3}$ mol/L of it. Then $\ce{OH-}$ must go down to $10^{-11}$ mol/L. When one partner goes up a thousand times, the other goes down a thousand times. Chapter 8 lives on this line.
+Water itself is not in the quotient, so the product of the two concentrations is fixed at $10^{-14}$. In pure water both are $10^{-7}$ mol/L. Now something else brings in $\ce{H+}$ until there is $10^{-3}$ mol/L of it. Then $\ce{OH-}$ must go down to $10^{-11}$ mol/L. When one partner goes up ten thousand times, the other goes down ten thousand times. @fig:far-water-ions shows it, and Chapter 8 lives on this line.
+
+::: figure fig:far-water-ions {fig=p2-05-water-ions width=0.8}
+The two ions of water at 25 °C. Each mixture is a point on the line, because the product of the two concentrations is fixed. Both scales go in factors of ten and are in mol/L.
+:::
 
 ## Heat changes the constant {#sec:far-heat}
 

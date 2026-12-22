@@ -21,7 +21,11 @@ For 450 °C, or 723 K, use @eq:far-van-t-hoff. The difference of $1/T$ is $-1.97
 $$ \ln\frac{K_2}{5.8\times10^{5}} = -\frac{92220}{8.314} \times 1.971\times10^{-3} = -21.86, \qquad K_2 = 1.9\times10^{-4}. $$
 :::
 
-From 25 °C to 450 °C the constant falls by a factor of three thousand million. The reason is the usual one. The reaction gives out heat, and four molecules of gas become two. Its entropy falls, and the hotter it is, the more this loss counts.
+From 25 °C to 450 °C the constant falls by a factor of three thousand million. The reason is the usual one. The reaction gives out heat, and four molecules of gas become two. Its entropy falls, and the hotter it is, the more this loss counts. In @fig:far-ammonia-zero you see the two sides. Near 190 °C $\Delta G^\circ$ goes through zero, and $K$ is 1.
+
+::: figure fig:far-ammonia-zero {fig=p2-05-ammonia-zero width=0.8}
+$\Delta G^\circ$ for two moles of ammonia, from the table, with the same $\Delta H^\circ$ and $\Delta S^\circ$ at all temperatures. Cold favours ammonia, and heat favours the two elements.
+:::
 
 What do these numbers mean for the gas in a vessel? Let us find the part $y$ of the molecules that are ammonia at the end.
 
@@ -34,7 +38,11 @@ $$ \frac{y}{(1-y)^2} = 0.325\,p\,\sqrt{K}. $$ {#eq:far-ammonia-part}
 
 This is a quadratic equation for $y$. At 25 °C and 1 bar the right side is 247, and $y = 0.94$. Nearly all of the gas would become ammonia. At 450 °C and 1 bar it is 0.0044, and $y$ is 0.4 percent. A chemist who heats the two gases at normal pressure finds next to nothing.
 
-How good is the 0.4 percent? In 1923 Alfred Larson and Richard Dodge led the gases over a catalyst at 450 °C until nothing changed, and they came from both sides [@larson1923]. At 10 atm they found 2.04 percent of ammonia. From this $K = 4.2\times10^{-5}$, about four times *smaller* than ours. Here the line of @eq:far-line is too simple. Over 425 degrees $\Delta H^\circ$ does not stay constant, because the heat capacity of ammonia is not that of its elements. With the heat capacities of the table the computed value becomes $3.6\times10^{-5}$, close to the measurement. From here on we use the measured values. The data lab of this chapter works with them.
+How good is the 0.4 percent? In 1923 Alfred Larson and Richard Dodge led the gases over a catalyst at 450 °C until nothing changed, and they came from both sides [@larson1923]. At 10 atm they found 2.04 percent of ammonia. From this $K = 4.2\times10^{-5}$, about four times *smaller* than ours. Here the line of @eq:far-line is too simple. Over 425 degrees $\Delta H^\circ$ does not stay constant, because the heat capacity of ammonia is not that of its elements. With the heat capacities of the table the computed value becomes $3.6\times10^{-5}$, close to the measurement. From here on we use the measured values. The data lab of this chapter works with them. @fig:far-ammonia-share shows what they say about three vessels. The third one has a pressure of 200 bar. Keep it in mind for the next section.
+
+::: figure fig:far-ammonia-share {fig=p2-05-ammonia-share width=1}
+Five hundred molecules from a vessel at rest, sorted, with ammonia in colour. (a) Computed from the table. (b), (c) Computed with the constant that was measured at 10 atm in 1923.
+:::
 
 ## Warm is fast {#sec:far-warm-fast}
 
