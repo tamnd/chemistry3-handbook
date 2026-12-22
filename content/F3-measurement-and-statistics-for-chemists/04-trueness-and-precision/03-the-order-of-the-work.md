@@ -86,7 +86,7 @@ Things that you want to compare belong in the same round. You test a fertiliser 
 
 ## A zero that walks {#sec:tru-drift}
 
-In the rod the apparatus made one step. A slow walk is more common. A balance gets warmer while you work, and its zero creeps up by a little from one weighing to the next. That is a [drift]{.idx}.
+The rod shows us a step, from the first round to the second. A slow walk is another kind of change. A balance gets warmer while you work, and its zero creeps up by a little from one weighing to the next. That is a [drift]{.idx}.
 
 You want to know how much heavier steel ball B is than steel ball A. The balance shows 20.04 g for A and then 20.17 g for B. Is B heavier by 0.13 g? You put A on the pan once more, and now it shows 20.10 g. The same ball has gained 0.06 g while you did two weighings.
 
