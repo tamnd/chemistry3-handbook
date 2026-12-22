@@ -22,7 +22,7 @@ A ring needs a drop that dries. A kettle does not dry, and still it gets its cru
 Three calcium ions and six hydrogencarbonate ions in cold water, and the same ions after heating. Four of the six have changed: two became carbonate and went into the stone, and two became carbon dioxide and left. Not to scale. The water is not drawn, and neither are the two water molecules that the change makes.
 :::
 
-Two hydrogencarbonate ions can meet and share out what they have. One gives a hydrogen ion to the other. The one that gives is now a carbonate ion, $\ce{CO3^2-}$. The one that takes falls apart into water and carbon dioxide:
+Two hydrogencarbonate ions can meet and share out what they have. One gives a hydrogen ion to the other. This is a hydrogen atom without its electron, so it has one plus charge. The one that gives is now a carbonate ion, $\ce{CO3^2-}$. The one that takes falls apart into water and carbon dioxide:
 
 ::: reaction rxn:scl-kettle (Limescale in a kettle)
 $$
@@ -36,7 +36,7 @@ In cold water in a closed pipe this hardly happens, because the carbon dioxide s
 **Limescale** is the solid that hard water leaves on warm or drying surfaces. It is mostly calcium carbonate, $\ce{CaCO3}$, the substance of limestone, marble and egg shells.
 :::
 
-@fig:scl-three-views has the crust in the three ways in which a chemist looks at anything. The eye sees pale layers. The particles are ions, plus beside minus in all directions. This is why the crust is hard: there is no loose place where one layer could slip over another. And the symbols say in one line what is in it, one calcium for one carbonate.
+@fig:scl-three-views has the crust in the three ways in which a chemist looks at anything. The eye sees pale layers. The particles are ions, plus beside minus in all directions. Each ion is held by its neighbours on all sides, so the crust does not bend. A hard push breaks it, and it comes off in flakes. And the symbols say in one line what is in it, one calcium for one carbonate.
 
 ::: figure fig:scl-three-views {fig=e1-09-limescale-in-three-views width=1}
 One crust, three views. In the real crystal the carbonate ions are flat triangles, and they stand in layers between the layers of calcium.
@@ -57,10 +57,10 @@ A family with hard water, 250 mg/L, boils 1.5 litres each day. How much limescal
 
 *What falls out.* Most of it goes into the cups. Let us say that 30 percent stays. This number is our guess, and it depends on how long the water boils. Then $0.30 \times \qty{137}{g} = \qty{41}{g}$ sit in the kettle.
 
-*Does that make sense?* One cubic centimetre of calcite weighs \qty{2.71}{g} [@handbookcalcite]. So 41 g are \qty{15}{cm^3}, a piece as large as a walnut. Spread over a floor of 15 cm across, it is a layer of 0.9 mm. The kettle of @fig:scl-opening looks like that.
+*Does that make sense?* One cubic centimetre of calcite weighs \qty{2.71}{g} [@handbookcalcite]. So 41 g are \qty{15}{cm^3}, one level tablespoon of solid stone. Spread over a floor of 15 cm across, it is a layer of 0.9 mm.
 :::
 
-A walnut of rock in one year, out of clear water. @fig:scl-year has the same count for five waters. If you know the hardness of your own town, you can put it in.
+A tablespoon of rock in one year, out of clear water. @fig:scl-year has the same count for five waters. If you know the hardness of your own town, you can put it in.
 
 ::: figure fig:scl-year {fig=e1-09-year-in-the-kettle width=1 interactive=stone-calculator}
 The stone in 1.5 litres a day for one year, for one water of each class of the inspectorate [@dwihardness2026]. The second bar takes the guess of the example, that 30 percent stays in the kettle.
@@ -80,9 +80,9 @@ A computed heater with 2 mm of limescale, compared with a clean one after 480 se
 
 ## An acid takes it back {#sec:scl-acid}
 
-Why does more water not wash the crust away? A solid of ions gives some of its ions to water until as many come back as go. For limestone in water this point comes early. A litre of cold water without carbon dioxide takes about a hundredth of a gram, so that 41 g would need thousands of litres.
+Why does more water not wash the crust away? A solid of ions gives some of its ions to water until as many come back as go. For limestone in water this point comes early. A litre of water that stands in the open air can hold about 49 mg of it, by the count of @sec:sto-six. The \qty{41}{g} of our kettle would need more than 800 litres.
 
-An acid gives hydrogen ions to water, a base takes them away. A hydrogen ion, $\ce{H+}$, is all that is needed at the edge of the crust. When two of them come to one carbonate ion, there is no carbonate any more. There is water and carbon dioxide, and the gas leaves (@fig:scl-acid). Now ions go from the stone, and no carbonate comes back.
+An acid gives hydrogen ions, $\ce{H+}$, to water, and a base takes them away. At the edge of the crust a hydrogen ion is all that is needed. When two of them come to one carbonate ion, there is no carbonate any more. There is water and carbon dioxide, and the gas leaves (@fig:scl-acid). Now ions go from the stone, and no carbonate comes back.
 
 ::: figure fig:scl-acid {fig=e1-09-acid-takes-carbonate width=1}
 The edge of the crust in three moments. The calcium ion beside the gap has lost its partner, and water takes it along. What was stone is now something that dissolves and a gas.
@@ -94,7 +94,7 @@ $$
 $$
 :::
 
-This is the answer to the first question of the chapter. Nobody scratched. The acid did not push the stone away either. It took one of the two partners out of the crystal, and nothing held the other one any longer. A drop of oil has no hydrogen ions to give, and neither has dish soap. In your prediction the kitchen had one thing that fits, the vinegar.
+This is the answer to the first question of the chapter. Nobody scratched. The acid did not push the stone away either. It took one of the two partners out of the crystal, and nothing held the other one any longer. Oil and dish soap have no hydrogen ions that the crust could use. In your prediction the kitchen had one thing that fits, the vinegar.
 
 Descalers for kettles are acids. Citric acid is a common one, and vinegar is another. How much of them does a crust need? A chemist counts particles in moles. One mole is always the same number of particles, and a table gives its mass in grams.
 
@@ -103,17 +103,17 @@ How much citric acid, or how much vinegar, does \qty{10}{g} of calcium carbonate
 
 *The stone.* One mole of $\ce{CaCO3}$ has \qty{100.1}{g}, so \qty{10}{g} are \qty{0.100}{mol}. By @rxn:scl-acid it takes twice as many hydrogen ions, \qty{0.200}{mol}.
 
-*Citric acid.* One molecule can give three hydrogen ions. So $\qty{0.200}{mol}/3 = \qty{0.0667}{mol}$ are enough. One mole has \qty{192.1}{g}, and this makes \qty{12.8}{g}, about three teaspoons.
+*Citric acid.* One molecule can give three hydrogen ions. So $\qty{0.200}{mol}/3 = \qty{0.0667}{mol}$ are enough. One mole has \qty{192.1}{g}, and this makes \qty{12.8}{g}, about three teaspoons. A real crust needs more, because the last hydrogen ions of this acid come off slowly.
 
 *Vinegar.* One molecule of acetic acid gives one hydrogen ion. This needs \qty{0.200}{mol}, at \qty{60.05}{g/mol}, or \qty{12.0}{g}. Food vinegar has 5 g of the acid in 100 g, so it takes \qty{240}{g} of vinegar, a large cup.
 
 *The gas.* One carbon dioxide leaves for each carbonate, \qty{0.100}{mol}. At room temperature this is \qty{2.4}{L}, more than most kettles hold.
 :::
 
-The last line is the reason for a sentence in the manual of the kettle: the lid stays open. The gas is the harmless one of sparkling water, but it needs a way out, and it throws small drops of acid into the air when it leaves in a hurry. The manual of a kettle also says that the plug is out, that the water is cold, and that the kettle is rinsed and filled with fresh water before the next tea.
+The last line is the reason why the lid stays open. The gas is the one of sparkling water. It needs a way out, and it throws small drops of acid into the air when it leaves in a hurry. In hot water it hurries more. Do what the manual of your own kettle says. The plug is out, the kettle and the water are cold, and nobody bends over it while it fizzes. Nothing else goes in with the acid. At the end the kettle is rinsed well, and the first fresh water is poured away.
 
 ::: pitfall pit:scl-more-acid (A stronger acid must be better)
-It is quicker, and that is all. The count of @ex:scl-on-paper does not ask how strong an acid is. It asks how many hydrogen ions it brings. A strong acid also takes the metal under the crust, the skin of a hand and the eye. A weak one that has an hour is the better tool.
+It is quicker, and that is all. The count of @ex:scl-on-paper does not ask how strong an acid is. It asks how many hydrogen ions it brings. A strong acid also takes the metal under the crust, the skin of a hand and the eye. A weak and thin one that has an hour is the better tool.
 :::
 
 ## What the acid must not touch {#sec:scl-marble}

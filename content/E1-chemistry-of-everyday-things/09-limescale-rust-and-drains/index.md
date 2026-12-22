@@ -3,12 +3,12 @@ title: Limescale, Rust and Drains
 ---
 
 ::: figure fig:scl-opening {fig=e1-09-kettle-before-and-after width=1}
-Left: the floor of a blue kettle. Everything pale on it came out of the water. Right: one roll of steel wire that lies in a kettle to catch the stone, on the day when it was cleaned with an acid, and after some weeks of use.
+Left: the floor of a blue kettle. Everything pale on it came out of the water. Right: one roll of steel wire that lies in a kettle to catch the stone, when it had just been descaled, and after some weeks of use.
 :::
 
 Look into an old kettle. This one is dark blue, and you have to search for the blue. Pale layers lie over it like the sheets of a map, and on them lie loose flakes that crunch under a spoon. Nobody put anything into this kettle but water, and the water was clear.
 
-A brush does little here. The crust sits as hard as a tile. Now look at the wire on the right of @fig:scl-opening. In the first picture it has had a bath in a thin acid, and each wire is bare. No hand has rubbed it. What took a stone away without a hand?
+A brush does little here. The crust sits as hard as a tile. The wire on the right of @fig:scl-opening shows how fast it comes: a few weeks lie between the two pictures. Now think of a kettle like this one with a thin descaler standing in it. It fizzes for an hour, and then the floor is blue again. No hand has rubbed it. What took a stone away without a hand?
 
 You might think that this liquid is strong. On a pan with cold fat in it, the same liquid does nothing. The fat stays as it was. And a bottle that eats the fat out of a blocked pipe within the hour leaves the crust of the kettle where it is.
 

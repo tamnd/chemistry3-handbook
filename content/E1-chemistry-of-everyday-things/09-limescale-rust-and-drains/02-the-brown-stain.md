@@ -8,9 +8,9 @@ The next stain is under the tap of an old bathtub. It is brown, it has the shape
 A tap that has dripped for years. The stain is widest where the water runs slowly.
 :::
 
-This is rust. Rust is iron that has met oxygen and water. The iron comes from an old pipe, or from the rock, because some ground water has iron ions in it. Such water comes out of the tap as clear as any other. Then it stands in the air, and it turns cloudy and brown [@strawn1963].
+This is rust. Rust is iron that has met oxygen and water. The iron comes from an old pipe, or from the rock, because some ground water has iron ions in it. Such water comes out of the tap as clear as any other. Then it stands in the air for a few hours, and it turns yellow or reddish [@ksuredwater].
 
-What happens there? A substance that loses electrons is oxidized, and the one that takes them is reduced. The iron ion in clear water is $\ce{Fe^2+}$. It loses one more electron to the oxygen of the air and becomes $\ce{Fe^3+}$, and this ion with its three plus charges does not stay in clean water. It falls out with oxygen and water as a brown solid. @sec:cor-two-halves tells the same story for a whole piece of iron.
+What happens there? Electrons are the light particles with a minus charge at the outside of each atom. A substance that loses electrons is oxidized, and the one that takes them is reduced. The iron ion in clear water is $\ce{Fe^2+}$. It loses one more electron to the oxygen of the air and becomes $\ce{Fe^3+}$, and this ion with its three plus charges does not stay in clean water. It falls out with oxygen and water as a brown solid. @sec:cor-two-halves tells the same story for a whole piece of iron.
 
 ## A hand with six fingers {#sec:scl-held}
 
@@ -28,17 +28,23 @@ One iron ion, held by three oxalate ions. The six dashed lines are the places wh
 
 Citrate does the same, the ion of citric acid. So a citric acid cleaner can take a thin brown stain along with the stone. You will meet such a claw in @sec:cpx-teeth, where the metal ions are held for other reasons.
 
-The substances in rust removers differ, and so do their dangers. The acid of the oxalate in the figure is oxalic acid. By the European list it is harmful when it is swallowed and when it comes on the skin [@clp2026, Annex VI]. Some removers for rust contain hydrofluoric acid. The same list gives this acid the words "fatal in contact with skin" and "causes severe skin burns and eye damage". It also attacks each kind of stone, granite too [@naturalstone2026]. The front of the pack may say "rust" in friendly letters in both cases. The difference is in the small print on the back.
+The substances in rust removers differ, and so do their dangers. The acid of the oxalate in the figure is oxalic acid. By the European list it is harmful when it is swallowed and when it comes on the skin [@clp2026, Annex VI]. Some removers for rust contain hydrofluoric acid. The same list gives this acid the words "fatal in contact with skin" and "causes severe skin burns and eye damage". It also attacks each kind of stone, granite too [@naturalstone2026].
+
+Such an acid may not hurt at first. After a thin solution the burn can show itself up to a day later [@ukhsa2024]. If a rust remover has touched the skin and you do not know what is in it, do not wait for pain. Take off what is wet, rinse at once with a lot of running water, and call the emergency number while you rinse.
+
+The front of the pack may say "rust" in friendly letters in both cases. The difference is in the small print on the back.
 
 ::: pitfall pit:scl-front (The front tells you what it is for, the back tells you what it is)
-Two packs with the same word on the front can be as different as lemon juice and an acid that kills through the skin. Read the back in the shop, before you own it. If you see the skull or the word "fatal" there, leave the pack on the shelf. A stain in a tub is not worth it.
+Two packs with the same word on the front can be as different as lemon juice and an acid that kills through the skin. Read the back in the shop, before you own it. Look for a name first: hydrofluoric acid, hydrogen fluoride, or any other name with "fluoride" in it. Then look for the skull and the word "fatal". If you find one of them, or if the back does not say what is in the pack, leave it on the shelf. A stain in a tub is not worth it.
+
+If such a pack is already in the house, keep it closed and away from children, and ask the place that collects dangerous waste how to give it back.
 :::
 
 ## Bleach fixes what it should remove {#sec:scl-bleach-rust}
 
 The stain is brown, and bleach makes things white. So bleach should be the thing to try. It is an easy mistake to make, and the result is a worse stain.
 
-Chlorine bleach works by taking electrons. Take them from a dye, and its colour is gone. But the iron in water has one electron to lose as well, and when it loses it, it turns into rust. A sheet that is washed in water with iron comes out of a wash with chlorine bleach with brown spots. The iron that would have gone out with the water now sits in the threads (@fig:scl-bleach) [@strawn1963].
+Chlorine bleach works by taking electrons. Take them from a dye, and its colour is gone. But the iron in water has one electron to lose as well, and when it loses it, it turns into rust. In water with iron, chlorine changes the clear iron into the coloured one, and it does so fast [@ksuredwater]. The iron that would have gone out with the water now sits in the threads of the sheet (@fig:scl-bleach). So chlorine bleach can make the brown stains of a wash darker, and washing powder does not take them out [@ndsuiron2025].
 
 ::: figure fig:scl-bleach {fig=e1-09-bleach-fixes-rust width=1}
 The same cloth with the same iron. Left, a rinse still takes it along. Right, the bleach has turned it into a solid that holds on to the threads.
