@@ -1,4 +1,4 @@
-"""P2, Chapter 13, fig:sea-how-far-how-fast. What is left in the air of 100 molecules of extra carbon dioxide (ciais2013, box 6.1)."""
+"""P2, Chapter 13, fig:sea-how-far-how-fast. What is left in the air of an extra amount of 100 (ciais2013, box 6.1)."""
 
 from _p2_13 import BICARB, GAS, SHELL, WATER, tint
 
@@ -17,7 +17,7 @@ H = 4.2
 
 
 @figure("p2-13-how-far-how-fast", size=(FULL, 2.9), kind="graph", aspect="auto",
-        alt="Five columns. Of 100 molecules of extra carbon dioxide all are in the air at the start. After some tens of years 50 to 67 are left, after "
+        alt="Five columns. Of an extra amount of 100 of carbon dioxide all is in the air at the start. After some tens of years 50 to 67 are left, after "
             "1000 years 15 to 40, after 10000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: "
             "sea and plants, the sea, lime and rock.")
 def how_far_how_fast(c):

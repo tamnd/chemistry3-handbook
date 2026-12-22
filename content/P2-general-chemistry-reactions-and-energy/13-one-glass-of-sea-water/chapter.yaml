@@ -1,7 +1,7 @@
 title: One Glass of Sea Water
 budget: 36
 concepts: [alkalinity]
-figures: [p2-13-opening, p2-13-salt-in-a-glass, p2-13-ion-bars, p2-13-same-ratio, p2-13-charge-gap, p2-13-three-views-sea, p2-13-gas-exchange, p2-13-rod-bends, p2-13-hundred, p2-13-three-species-graph, p2-13-same-dose, p2-13-alkalinity-as-charge, p2-13-solver-steps, p2-13-other-weak-acids, p2-13-two-knobs, p2-13-pitted-shell, p2-13-seesaw, p2-13-omega-against-co2, p2-13-shell-loss, p2-13-depth-profile, p2-13-hot-ph, p2-13-hot-seasons, p2-13-hot-carbonate, p2-13-hot-pco2, p2-13-is-it-the-air, p2-13-time-scales, p2-13-how-far-how-fast, p2-13-volume-map]
+figures: [p2-13-opening, p2-13-salt-in-a-glass, p2-13-ion-bars, p2-13-same-ratio, p2-13-charge-gap, p2-13-three-views-sea, p2-13-gas-exchange, p2-13-rod-bends, p2-13-hundred, p2-13-three-species-graph, p2-13-same-dose, p2-13-alkalinity-as-charge, p2-13-solver-steps, p2-13-other-weak-acids, p2-13-two-knobs, p2-13-pitted-shell, p2-13-seesaw, p2-13-omega-against-co2, p2-13-shell-loss, p2-13-depth-profile, p2-13-hot-ph, p2-13-hot-seasons, p2-13-hot-carbonate, p2-13-hot-pco2, p2-13-is-it-the-air, p2-13-time-scales, p2-13-how-far-how-fast, p2-13-volume-map, p2-13-lab-fizz-setup, p2-13-lab-fizz-count, p2-13-hawaii-windows, p2-13-misconception-acid-sea, p2-13-misconception-count, p2-13-two-suspects]
 sims: [glass-of-sea]
 data: [hot-carbon, scripps-o2-mlo]
-sources: [dore2025, macfarling2006, lan2026, ioc2010, jiang2015, dickson2007, johnson1982, hotbottles2025, bednarsek2014, orr2015, dore2009, ciais2013, scripps2026]
+sources: [dore2025, macfarling2006, lan2026, ioc2010, jiang2015, dickson2007, johnson1982, hotbottles2025, bednarsek2014, orr2015, dore2009, ciais2013, scripps2026, hem1985, poisoncontrol2026, danielson2015]
