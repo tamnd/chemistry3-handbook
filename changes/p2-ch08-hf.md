@@ -1,1 +1,0 @@
-- Safety: Section 8.6 of P2 says that hydrofluoric acid is weak and can still kill through the skin. Sections 8.4 and 8.9 and the summary say that weak does not mean harmless.

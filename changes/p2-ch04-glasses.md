@@ -1,1 +1,0 @@
-- Fixed: P2 Chapter 4, the lab with four salts counts safety glasses for two people, and the safety box says that everybody at the table wears them.

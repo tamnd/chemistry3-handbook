@@ -1,1 +1,0 @@
-- Added: the simulation `rust-drop` for P2, Chapter 12, with its block in Section 12.1: where the iron goes and where the rust falls below a drop.
