@@ -61,7 +61,11 @@ The mean square of the place after 4, 9, 16 and 20 coins. **Simulated.** The lin
 
 One thing hardly ever fails. The mean square after 16 coins is larger than after 4 coins, and by a good deal. If the walker went away like a car, it would be 16 times as large, not 4 times. Which of the two do your coins choose?
 
-Do you want a sharper answer without more throws? Your rows hold more than you have used. Cut each row of 20 into five pieces of 4 coins. Each piece is a walk of its own that begins at 0. Now you have 100 walks of 4 steps instead of 20, and the mean square of them strays by only 12 percent. In our run it is 4.4. We did the same with the track of Perrin's grain.
+Do you want a sharper answer without more throws? Your rows hold more than you have used. Cut each row of 20 into five pieces of 4 coins. Each piece is a walk of its own that begins at 0, as in @fig:ato-one-row-five-walks. Now you have 100 walks of 4 steps instead of 20, and the mean square of them strays by only 12 percent. In our run it is 4.4. We did the same with the track of Perrin's grain.
+
+::: figure fig:ato-one-row-five-walks {fig=p1-01-one-row-five-walks width=1}
+The first simulated row, cut into five walks of four coins. Each walk starts again at 0. The five squares are 16, 0, 0, 4 and 0, with the mean 4. That one row comes so close to the law is luck.
+:::
 
 ## Fewer coins, larger steps {#sec:ato-lab-walk-pairs}
 

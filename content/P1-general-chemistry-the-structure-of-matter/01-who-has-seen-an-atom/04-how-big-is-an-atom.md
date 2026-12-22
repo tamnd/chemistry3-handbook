@@ -33,7 +33,11 @@ So a line of atoms one centimetre long has about 44 million of them. @fig:ato-ro
 Cut each edge of a cubic centimetre of copper into 44 million equal parts. Each small cube is then the room of one atom. The two small pictures are enlarged so much that no part of the large cube could be drawn beside them to the same scale.
 :::
 
-Is that right? The distance between atoms in copper can be measured in a different way, with X-rays. Two neighbours stand 255.6 pm apart [@swanson1953a]. We have 228 pm, which is 11 percent less. The cause is our cube. Real atoms do not stand in square rows like boxes in a store. They lie like oranges on a market stall, each in the hollow between others. Oranges in hollows fill the space better, so the same spheres need less room. The size is right, and the shape of the room is a makeshift.
+Is that right? The distance between atoms in copper can be measured in a different way, with X-rays. Two neighbours stand 255.6 pm apart [@swanson1953a]. We have 228 pm, which is 11 percent less. The cause is our cube. Real atoms do not stand in square rows like boxes in a store. They lie like oranges on a market stall, each in the hollow between others, as in @fig:ato-boxes-and-oranges. Oranges in hollows fill the space better, so the same spheres need less room. The size is right, and the shape of the room is a makeshift.
+
+::: figure fig:ato-boxes-and-oranges {fig=p1-01-boxes-and-oranges width=1}
+Sixteen equal balls, stacked in two ways. In the hollows they need less height, because the gaps are smaller. In copper the next sheet also lies in the hollows of the one behind it. For balls that are 255.6 pm wide, the room of one is then as large as a cube with an edge of 228 pm.
+:::
 
 And what if you do not trust the value of $N_\mathrm{A}$? Then take the one that we found from Perrin's grains, 18 percent too large. The room comes out 15 percent too small. But the edge is a cube root, and it is only 5 percent too small. The size of an atom is hard to get badly wrong.
 
@@ -51,8 +55,8 @@ It is not larger at all. The edge of the room is 255 pm for aluminium and 257 pm
 
 Now the first question of the chapter has an answer. You began with 10 cm of foil and halved it. How many cuts, until the piece is as long as one atom? @fig:ato-halving-foil is a ruler that counts them.
 
-::: figure fig:ato-halving-foil {fig=p1-01-halving-foil width=1}
-Every cut is one step to the right, and a step is a half. The strip has 10 cm at the start. After 28 cuts it would be 0.37 nm long, after 29 cuts 0.19 nm, and that is less than the room of one atom of aluminium.
+::: figure fig:ato-halving-foil {fig=p1-01-halving-foil width=1 interactive=halve-the-foil}
+Every cut is one step to the right, and a step is a half. The strip has 10 cm at the start. After 28 cuts it would be 0.37 nm long, after 29 cuts 0.19 nm, and that is less than the room of one atom of aluminium. On the web page you can make the cuts yourself.
 :::
 
 Twenty-eight cuts. The opening picture has eight of them. Many people guess thousands or millions. Halving is much faster than it feels, because each cut takes away half of all that is left.
@@ -83,7 +87,11 @@ There are about 340 layers. This is thin, but the end is still far off. Oil goes
 
 In 1774 Benjamin Franklin told what he had seen on a windy day at the pond of Clapham, now a part of London. He dropped a little oil on the rough water, "not more than a tea spoonful". The waves went flat at once around it, and the calm grew until it covered "perhaps half an acre", which was "as smooth as a looking-glass" [@franklin1774]. How thick the oil was he does not say. We can say it, because we know what to divide. A teaspoon holds about 5 mL, and half an acre is about 2000 m². So the oil lay
 $$ \frac{5\times10^{-6}\ \text{m}^3}{2000\ \text{m}^2} = 2.5\times10^{-9}\ \text{m} = 2.5\ \text{nm} $$
-thick. That is as thick as ten atoms of gold. Molecules of oil have long chains, with about 18 atoms of carbon in a row, and such a chain is some 2 nm long. So the oil had spread until it was about one molecule thick. The spoon, the edge of the calm and the evenness of the layer are all rough. The order of size is right, and it lay on a pond in 1774.
+thick. That is as thick as ten atoms of gold. Molecules of oil have long chains, with about 18 atoms of carbon in a row, and such a chain is some 2 nm long. So the oil had spread until it was about one molecule thick, as in @fig:ato-oil-on-a-pond. The spoon, the edge of the calm and the evenness of the layer are all rough. The order of size is right, and it lay on a pond in 1774.
+
+::: figure fig:ato-oil-on-a-pond {fig=p1-01-oil-on-a-pond width=1}
+A teaspoon of oil on a pond. Half an acre is a round patch about 50 m wide. From the side the oil is one row of molecules. Each is drawn with one zigzag chain and a round end that holds on to the water. A real molecule of a kitchen oil has three such chains.
+:::
 
 ::: remark rem:ato-oil-pond (Leave the pond in peace)
 This is a story to calculate with, and not one to repeat. Oil does harm to a pond, because insects that take their air at the surface can no longer do so.

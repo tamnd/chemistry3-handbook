@@ -1,0 +1,39 @@
+# P1, chapter 1. One simulated walk of a grain. The reader marks its place more and more often, and the way that is seen gets longer
+# each time. The still picture is figs/P1/p1-01-track-look-closer.py.
+inputs:
+  - key: look
+    label: {en: "Look more often, step", vi: "Nhìn thường xuyên hơn, bước"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: time
+    label: {en: "Time between two marks", vi: "Thời gian giữa hai lần đánh dấu"}
+    unit: s
+    digits: 1
+  - key: marks
+    label: {en: "Marks", vi: "Số dấu"}
+    digits: 0
+  - key: way
+    label: {en: "Length of the line", vi: "Chiều dài của đường"}
+    unit: "µm"
+    digits: 0
+say:
+  seldom:
+    en: "Nine marks and eight straight lines. Look more often: do the lines stay straight?"
+    vi: "Chín dấu và tám đoạn thẳng. Hãy nhìn thường xuyên hơn: các đoạn có còn thẳng không?"
+  closer:
+    en: "Between the old marks there are new corners, and the line got longer. The nine dots stay where they were."
+    vi: "Giữa các dấu cũ có thêm những góc mới, và đường dài ra. Chín chấm vẫn ở chỗ cũ."
+  last:
+    en: "Now 0.3 s between two marks. The line has a length for this time only. A still closer look would make it longer again."
+    vi: "Bây giờ hai dấu cách nhau 0,3 s. Chiều dài này chỉ đúng cho khoảng thời gian ấy. Nhìn kĩ hơn nữa thì đường lại dài thêm."
+# The same walk in Python (plane_walk in figs/P1/_p1_01_walk.py) gives these lengths.
+checks:
+  - in: {look: 1}
+    out: {time: 30, marks: 9, way: 44.61964842430742, say: seldom}
+  - in: {look: 5}
+    out: {time: 3, marks: 81, way: 142.1567753910075, say: closer}
+  - in: {look: 9}
+    out: {time: 0.3, marks: 801, way: 426.07322214845334, say: last}

@@ -4,7 +4,11 @@ title: To see with a needle
 
 "Show me one," says the friend. Why not use a better microscope?
 
-The trouble is the light. Light is a wave, and the crests of violet light are some 400 nm apart. Between two crests there is space for about 1600 atoms of copper in a row. A wave does not notice a thing that is so much smaller than itself. Long waves of the sea roll past a thin post as if it were not there, and nobody can tell from the waves behind it how thick the post was. A better lens does not help. The light itself is too coarse.
+The trouble is the light. Light is a wave, and the crests of violet light are some 400 nm apart. Between two crests there is space for about 1600 atoms of copper in a row, as @fig:ato-wave-too-coarse shows. A wave does not notice a thing that is so much smaller than itself. Long waves of the sea roll past a thin post as if it were not there, and nobody can tell from the waves behind it how thick the post was. A better lens does not help. The light itself is too coarse.
+
+::: figure fig:ato-wave-too-coarse {fig=p1-01-wave-too-coarse width=1}
+Why light cannot show an atom. The wave is drawn to scale over a row of copper atoms, and the row is a line. Below, a small piece of the row is enlarged. The wave has the same height over all the atoms in it, so it carries no sign of them.
+:::
 
 There is another way to get to know a thing. Close your eyes and put a finger on a coin. You feel the edge, then the letters. You have an idea of the coin after a minute, and no light was needed. People who read braille do this all day. How would you do it with atoms? You need a small finger.
 
@@ -56,7 +60,11 @@ Is it a trick, that only every second atom shows? It sounds like an excuse. We c
 The densest pieces of graphite have 2.23 g/cm³, and the layers are 0.336 nm apart [@handbookgraphite]. One atom of carbon has the room $12.011/(2.23 \times 6.022\times10^{23}) = 8.94\times10^{-24}$ cm³, or 0.00894 nm³. The room is as high as one layer. So on the surface each atom has an area of
 $$ \frac{0.00894\ \text{nm}^3}{0.336\ \text{nm}} = 0.0266\ \text{nm}^2. $$
 
-Now the picture, with our own 0.249 nm. In a row there is a spot every 0.249 nm. Three neighbours make a triangle with equal sides, so the rows are $0.249 \times \frac{\sqrt3}{2} = 0.216$ nm apart. Each spot has the area $0.249 \times 0.216 = 0.0538$ nm². That is 2.02 times as much. There are two atoms for each bright spot, and one of them stays dark.
+Now the picture, with our own 0.249 nm. In a row there is a spot every 0.249 nm. Three neighbours make a triangle with equal sides, so the rows are $0.249 \times \frac{\sqrt3}{2} = 0.216$ nm apart. Each spot has the area $0.249 \times 0.216 = 0.0538$ nm². That is 2.02 times as much. There are two atoms for each bright spot, and one of them stays dark. @fig:ato-two-atoms-for-each-spot has the count as a drawing.
+
+::: figure fig:ato-two-atoms-for-each-spot {fig=p1-01-two-atoms-for-each-spot width=1}
+The slanted box is the share of one bright spot, and boxes like it cover the whole surface. On the net of graphite the same box holds one atom that shows (black) and one that stays dark (white). Both are atoms of carbon.
+:::
 
 Look at what happened here. A balance and the number of molecules in a mole told us something about a picture that was made with a needle. They could have disagreed. They agree within a few percent.
 

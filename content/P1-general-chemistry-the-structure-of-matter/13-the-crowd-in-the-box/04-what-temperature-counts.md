@@ -38,7 +38,11 @@ Three remarks keep the rule honest. Molecules also turn and shake, and that ener
 
 A molecule of carbon dioxide has 11.0 times the mass of a helium atom, and still the two gases press alike. Now you can take the riddle apart.
 
-The energies are the same, so the heavy molecule must be slower. In $\tfrac12mv^2$ a mass of 11.0 times is made up by a $v^2$ that is 11.0 times smaller. The speed is then smaller by $\sqrt{11.0} = 3.32$. The push of one hit is $2mv_x$: the mass makes it 11.0 times larger, and the speed 3.32 times smaller. What remains is a push 3.32 times as hard. But the slow molecule also needs 3.32 times as long for its way to the wall and back. It hits harder, and it comes less often, by the same factor. The wall feels no difference.
+The energies are the same, so the heavy molecule must be slower. In $\tfrac12mv^2$ a mass of 11.0 times is made up by a $v^2$ that is 11.0 times smaller. The speed is then smaller by $\sqrt{11.0} = 3.32$. The push of one hit is $2mv_x$: the mass makes it 11.0 times larger, and the speed 3.32 times smaller. What remains is a push 3.32 times as hard. But the slow molecule also needs 3.32 times as long for its way to the wall and back. It hits harder, and it comes less often, by the same factor. The wall feels no difference. @fig:gas-heavy-and-light-hits shows the two lists of hits.
+
+::: figure fig:gas-heavy-and-light-hits {fig=p1-13-heavy-and-light-hits width=1}
+The same number of molecules, the same box and the same temperature, for the same short time. Each mark is one hit with the mean push, and the push of helium counts as 1. Put all the marks of one list on top of each other, and both towers are 40 high. The times are drawn by chance.
+:::
 
 That answers the last question of the Predict at the start of the chapter. The helium is faster. On the wall the two boxes push alike.
 
@@ -63,7 +67,11 @@ The others do. First, how much room is there between them?
 ::: example ex:gas-distance (From one molecule to the next)
 At $T = \qty{298.15}{K}$ and $p = \const[4]{p_std}$ each molecule has, on average, the volume $V/N = k_\mathrm{B}T/p$ for itself. Think of this volume as a cube. Its edge is
 $$ \sqrt[3]{\frac{\const[7]{k_B} \times T}{p}} = \qty{3.45}{nm}. $$
-Seen as a ball, a molecule of air has a diameter of about 0.365 nm [@noaa1976, p. 4]. So the neighbours are nine to ten diameters away.
+Seen as a ball, a molecule of air has a diameter of about 0.365 nm [@noaa1976, p. 4]. So the neighbours are nine to ten diameters away. @fig:gas-one-cube-each shows cube and molecule to one scale.
+:::
+
+::: figure fig:gas-one-cube-each {fig=p1-13-one-cube-each width=0.8}
+The room of one molecule of air. The blue ball is the molecule, and the pale balls only measure the edge: nine of them fit side by side, and a small gap is left. In a real gas the molecules are not in the middle of such cubes. They are anywhere.
 :::
 
 That sounds roomy. But a molecule sweeps a lane through the crowd as it flies, and sooner or later somebody stands in the lane. In air at sea level it gets 66 nm far, about 180 times its own size. @fig:gas-a-lane-through-the-crowd shows the lane to scale. Then it hits another one and flies off in a new direction. This happens 6.9 billion times in a second [@noaa1976, Table II]. @fig:gas-smell-is-slow follows one molecule through 400 hits.
@@ -84,7 +92,11 @@ For 400 hits that is $20 \times 66\ \text{nm} = 1.3$ µm. This holds when all fl
 
 For your five metres the molecule needs $\sqrt n = 5\ \text{m}/66\ \text{nm}$, about 75 million. So $n$ is the square of it, $5.7\times10^{15}$ hits, and at 6.9 billion hits a second they take more than nine days. With flights of different lengths the square grows twice as fast, and half of that time is enough. It is still days. A large molecule of a perfume is even slower.
 
-But you smell the perfume within a minute or so. So the molecules did not walk. They rode. The air of a room is never still. Warm air rises from your body and the lamp, and people walk about. A draught of 10 cm in a second is a gentle one, and it carries the whole crowd over five metres in 50 seconds. Molecules do the last short piece on foot. In a closed tube, where the air stands still, the same kind of count gives some ten minutes for 10 cm, and most of a day for one metre.
+But you smell the perfume within a minute or so. So the molecules did not walk. They rode. The air of a room is never still. Warm air rises from your body and the lamp, and people walk about. A draught of 10 cm in a second is a gentle one, and it carries the whole crowd over five metres in 50 seconds. Molecules do the last short piece on foot. In a closed tube, where the air stands still, the same kind of count gives some ten minutes for 10 cm, and most of a day for one metre. @fig:gas-walk-or-ride has both ways to travel.
+
+::: figure fig:gas-walk-or-ride {fig=p1-13-walk-or-ride width=1}
+How far a molecule of air gets, on foot and with a draught of 10 cm in a second. Each step on the two scales is a factor. The walk is counted along a closed tube. Ten times as far takes the draught ten times as long, and the walk a hundred times.
+:::
 
 ::: check chk:what-temperature-counts
 1. One balloon holds neon and another one argon, both at 20 °C. Which atoms have more energy of flight in the mean? Which are faster?

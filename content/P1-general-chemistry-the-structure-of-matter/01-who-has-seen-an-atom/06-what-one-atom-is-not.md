@@ -31,11 +31,15 @@ Take a pencil and draw the air in an empty flask, as you would see it if you cou
 
 *What is the case.* The air *is* the particles. If there were air between them, of what would that air be made? Between the molecules there is nothing at all. We can say how much nothing. In a litre of air at room temperature are $2.4\times10^{22}$ molecules, as you can count with @sec:counting-a-gas. So each has a room with an edge of about 3.5 nm, and a molecule itself is about a tenth of that wide.
 
-*A test.* Take a plastic syringe without a needle, fill it with air and close the opening with a finger. Now push. The air goes together to half its volume, and you can feel it push back. Fill it with water, and nothing moves. In water the molecules touch each other, and there is no empty place left to push out.
+*A test.* Take a plastic syringe without a needle, fill it with air and close the opening with a finger. Now push. The air goes together to half its volume, and you can feel it push back. Fill it with water, and nothing moves. In water the molecules touch each other, and there is no empty place left to push out. @fig:ato-syringe-test shows both.
 :::
 
 ::: figure fig:ato-air-between {fig=p1-01-air-between width=1}
 Left, how many people draw the air: dots that swim in something. Right, molecules and nothing else. The air is here drawn far too dense: with molecules of this size, the next one would be ten widths away.
+:::
+
+::: figure fig:ato-syringe-test {fig=p1-01-syringe-test width=1}
+The test with the closed syringe. The push takes away empty space between the molecules of the air. Count the dots: there are 14 before and 14 after. Water has hardly any empty space to give.
 :::
 
 The pattern is the same for a solid and for a liquid. Between the atoms of copper there is no copper. The atoms are the copper.

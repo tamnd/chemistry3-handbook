@@ -4,7 +4,11 @@ title: Pool
 
 Pick up the copper wire from the board. The hammer made a part of it flat, and it is still one piece. Bend it, and it stays bent. Hit it again, and it gets longer and thinner. Put it in a circuit after all that, and the lamp shines as before.
 
-Neither of the two bonds that you know can do this. A shared pair sits between two atoms. In copper metal each atom touches 12 neighbours, all at the same distance, 256 pm [@swanson1953a]. For 12 shared pairs it would need 12 electrons to share, and its outermost shell has only one. Giving does not work either. All the atoms are the same, so none of them is the one that takes.
+Neither of the two bonds that you know can do this. A shared pair sits between two atoms. In copper metal each atom touches 12 neighbours, all at the same distance, 256 pm [@swanson1953a]. @fig:bon-twelve-neighbours shows where they are. For 12 shared pairs it would need 12 electrons to share, and its outermost shell has only one. Giving does not work either. All the atoms are the same, so none of them is the one that takes.
+
+::: figure fig:bon-twelve-neighbours {fig=p1-09-twelve-neighbours width=1}
+The twelve neighbours of one atom in copper. The same layer three times, from above. (a) Six atoms of the layer touch the marked atom. (b) Three more lie on top of it, in the hollows. (c) Three lie under it, in the other hollows. The atoms of the layer are drawn as rings in (b) and (c).
+:::
 
 There is a third way. Each atom puts its outer electron into a pool, and the pool belongs to all.
 
@@ -30,14 +34,22 @@ The experiment of Tolman and Stewart. (a) The coil turns with the wheel, and its
 
 Each time the wheel stopped, the meter jumped. A current ran through a coil that was joined to no battery at all. Something in the wire had run on, as in part (b) of the figure. From the direction of the jump they could say that it carries a negative charge.
 
-They could also weigh it. The heavier the loose things are for their charge, the larger the jump. From 131 runs with copper they found that one mole of them has a mass of 0.52 mg. One mole of electrons has a mass of 0.55 mg. One mole of copper ions has a mass of 64 g, more than a hundred thousand times as much. What runs loose in a copper wire is electrons.
+They could also weigh it. The heavier the loose things are for their charge, the larger the jump. From 131 runs with copper they found that one mole of them has a mass of 0.52 mg. One mole of electrons has a mass of 0.55 mg. One mole of copper ions has a mass of 64 g, more than a hundred thousand times as much. What runs loose in a copper wire is electrons. @fig:bon-weigh-the-runners puts the three masses on one line.
+
+::: figure fig:bon-weigh-the-runners {fig=p1-09-weigh-the-runners width=1}
+What is loose in the wire? The masses are for one mole, and each step on the line is a factor of ten. The value from the coil falls on the electrons. For copper ions it would have to be five steps farther to the right.
+:::
 
 ::: misconception mis:bon-metals-no-bond (There is no true bond in a metal)
 *"Metals have no real bonds. The atoms lie side by side, and the electrons swim around."* The pool is easy to picture, and learners like it. In one study they used it well to explain why metals conduct. The same learners, from school to university, could not explain why a metal bends [@coll2003a]. A pool with nothing to hold is half of a picture.
 
-Ask how much it costs to take a metal apart. To turn one mole of copper metal into single atoms takes 338 kJ [@wagman1968]. To turn one mole of chlorine molecules into single atoms takes 243 kJ, and that gives two moles of atoms, so 121 kJ for each. So copper is held together, and firmly. The answer to the *why* is in @sec:bon-pool: the electrons between the cores are what holds them.
+Ask how much it costs to take a metal apart. To turn one mole of copper metal into single atoms takes 338 kJ [@wagman1968]. To turn one mole of chlorine molecules into single atoms takes 243 kJ, and that gives two moles of atoms, so 121 kJ for each. @fig:bon-price-of-free-atoms compares the two. So copper is held together, and firmly. The answer to the *why* is in @sec:bon-pool: the electrons between the cores are what holds them.
 
 Metals differ in this. For sodium the same step costs 107 kJ. Its pool holds more weakly, and you can cut the metal with a knife.
+:::
+
+::: figure fig:bon-price-of-free-atoms {fig=p1-09-price-of-free-atoms width=1}
+The energy that it takes to get one mole of single atoms. A chlorine atom leaves one partner. A copper atom leaves twelve neighbours, and that costs almost three times as much.
 :::
 
 ## Why it bends {#sec:bon-copper-bends}
