@@ -712,6 +712,14 @@
     en: [cell voltages]
   home: P2/11-who-takes-the-electron/03-the-cell
   prerequisites: [galvanic-cell]
+- id: electrode-potential
+  term:
+    en: electrode potential
+    vi: thế điện cực
+  forms:
+    en: [electrode potentials]
+  home: P2/11-who-takes-the-electron/04-the-potential-table
+  prerequisites: [cell-voltage]
 - id: electrolysis
   term:
     en: electrolysis

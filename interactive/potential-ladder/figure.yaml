@@ -1,0 +1,54 @@
+# P2, chapter 11. The ladder of twenty half-reactions. The reader chooses the half on the left and the half on the right
+# of a cell and reads the voltage as the distance of the two rungs. The potentials are computed from the Gibbs energies
+# of NBS Technical Note 270 (thermo/nbs270.yaml), as in figs/P2/_p2_11_table.py, and have four digits here.
+# The still picture is figs/P2/p2-11-potential-ladder.py.
+inputs:
+  - key: left
+    label: {en: "Left half, from the top", vi: "Nửa bên trái, đếm từ trên"}
+    min: 1
+    max: 20
+    step: 1
+    start: 4
+  - key: right
+    label: {en: "Right half, from the top", vi: "Nửa bên phải, đếm từ trên"}
+    min: 1
+    max: 20
+    step: 1
+    start: 9
+readout:
+  - key: volt
+    label: {en: "Voltage, right minus left", vi: "Điện áp, phải trừ trái"}
+    unit: "V"
+    digits: 2
+  - key: n
+    label: {en: "Electrons in the balanced equation", vi: "Số electron trong phương trình đã cân bằng"}
+    digits: 0
+say:
+  start:
+    en: "Zinc and copper: 1.10 V. Move one of the halves and watch the distance."
+    vi: "Kẽm và đồng: 1,10 V. Hãy đổi một trong hai nửa và xem khoảng cách."
+  down:
+    en: "The electrons fall from the left half to the right half. The reaction runs by itself."
+    vi: "Electron rơi từ nửa trái sang nửa phải. Phản ứng tự xảy ra."
+  up:
+    en: "The electrons would have to climb. The reaction runs the other way, from right to left."
+    vi: "Electron sẽ phải leo lên. Phản ứng chạy theo chiều ngược lại, từ phải sang trái."
+  same:
+    en: "The same half on both sides: no distance, no voltage."
+    vi: "Hai bên là cùng một nửa: không có khoảng cách, không có điện áp."
+  peroxide:
+    en: "Hydrogen peroxide stands on two rungs. It can give electrons to itself, and so it falls apart."
+    vi: "Hydro peroxide đứng ở hai bậc. Nó có thể nhường electron cho chính nó, vì vậy nó phân huỷ."
+checks:
+  - in: {left: 4, right: 9}
+    out: {volt: 1.1015, n: 2, say: start}
+  - in: {left: 9, right: 4}
+    out: {volt: -1.1015, n: 2, say: up}
+  - in: {left: 9, right: 13}
+    out: {volt: 0.4598, n: 2, say: down}
+  - in: {left: 11, right: 19}
+    out: {volt: 1.0685, n: 2, say: peroxide}
+  - in: {left: 3, right: 15}
+    out: {volt: 2.9044, n: 12, say: down}
+  - in: {left: 7, right: 7}
+    out: {volt: 0, n: 2, say: same}
