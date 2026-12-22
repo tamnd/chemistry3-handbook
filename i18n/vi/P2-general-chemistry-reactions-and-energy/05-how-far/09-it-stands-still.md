@@ -23,7 +23,7 @@ Một lỗi gần giống thế lại dựa vào phương trình. Với $\ce{N2O
 ## Hai tốc độ làm gì {#sec:far-wrong-rates}
 
 ::: misconception mis:far-stops (Khi cân bằng, phản ứng đã dừng)
-*"Không còn gì thay đổi, vậy là không còn gì xảy ra."* Các lượng đứng yên, còn các phân tử thì không. Những nguyên tử chì đánh dấu của Hevesy vẫn tiếp tục đổi chỗ (@sec:far-runs-on), và một cặp $\ce{N2O4}$ mở ra sau khoảng mười micro giây. Nếu phản ứng đã dừng thì làm sao cái ống sẫm lại ngay khi nó ấm lên?
+*"Không còn gì thay đổi, vậy là không còn gì xảy ra."* Các lượng đứng yên, còn các phân tử thì không. Những nguyên tử chì đánh dấu của Hevesy vẫn tiếp tục đổi chỗ (@sec:far-runs-on), và một cặp $\ce{N2O4}$ mở ra sau khoảng mười phần triệu giây. Nếu phản ứng đã dừng thì làm sao cái ống sẫm lại ngay khi nó ấm lên?
 :::
 
 ::: misconception mis:far-rate-rises (Phản ứng thuận nhanh dần cho đến khi cân bằng)
