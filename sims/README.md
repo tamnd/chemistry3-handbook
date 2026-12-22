@@ -50,6 +50,7 @@ When a simulation is merged, it gets a row in this table.
 | `P2/cave-drip` | P2, when does a stone dissolve | water that takes up CO2, dissolves limestone and leaves a part of it in a cave: the balance of the charges by bisection in pH | a published table of pH and calcium, the same mixture from `chem/eq`, charge and carbon balance |
 | `P2/rust-drop` | P2, rust, silver and aluminium | a drop of salt water on iron: oxygen in radius and height, the voltage along the metal, two ions and the rust, with implicit steps | the Bessel function below a tight cover, the exact long drop and film, balances of current, iron and ions |
 | `P2/glass-of-sea` | P2, one glass of sea water | the pH and all forms of the carbon in sea water from two measured numbers, by bisection | the check values of the guide, 339 cruises near Hawaii, 400 random waters |
+| `F3/scatter` | F3, scatter | many people with N readings each: the scatter of their means and how often their intervals hold the true value, with or without a push that the readings share | the law of Student and the table of t95, the coins of the section, 20000 people for each of seven cases |
 | `F3/spread-of-s` | F3, scatter | many small samples from one bell and the standard deviation of each, beside the exact law | Table E.1 of the guide to uncertainty for 2 to 50 readings, the shares of the section, 40000 samples against the law |
 
 ## Shared packages
