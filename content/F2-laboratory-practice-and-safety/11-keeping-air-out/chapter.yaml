@@ -1,7 +1,7 @@
 title: Keeping Air Out
 budget: 30
-concepts: [pyrophoric-substance, inert-atmosphere]
-figures: [f2-11-apple-in-air, f2-11-one-litre-of-air, f2-11-how-much-in-a-flask, f2-11-three-views-air, f2-11-fast-and-slow-with-air, f2-11-labels-for-air, f2-11-class-and-care, f2-11-metal-under-oil, f2-11-check-what-comes-in]
+concepts: [pyrophoric-substance, inert-atmosphere, cold-trap]
+figures: [f2-11-apple-in-air, f2-11-one-litre-of-air, f2-11-how-much-in-a-flask, f2-11-three-views-air, f2-11-fast-and-slow-with-air, f2-11-labels-for-air, f2-11-class-and-care, f2-11-metal-under-oil, f2-11-check-what-comes-in, f2-11-double-line, f2-11-valve-two-ways, f2-11-fill-and-empty, f2-11-bubbler, f2-11-cold-trap, f2-11-blue-in-the-trap, f2-11-thick-glass, f2-11-glove-box, f2-11-through-the-lock, f2-11-three-ways-to-injure, f2-11-gas-bottle, f2-11-nitrogen-in-a-room, f2-11-dewar-and-lift]
 sims: []
 data: []
-sources: [cameosodium2026, clp2026, galvanizers2026, lan2026, nistwatervapour2026, noaa1976, shrestha2020, woolington2018]
+sources: [cameosodium2026, clp2026, csbnitrogen2003, galvanizers2026, lan2026, mitglovebox2023, nistfluids2026, nistwatervapour2026, noaa1976, northwesterntrap2021, pennvacuum2026, shrestha2020, ucitrap2024, ucrgas2026, unmcnitrogen2026, woolington2018]

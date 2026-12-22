@@ -1,0 +1,9 @@
+key: nistfluids2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Thermophysical Properties of Fluid Systems, nitrogen and oxygen"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/fluid/
+accessed: 2026-12-23
+open: true
+note: "At 101.325 kPa nitrogen boils at 77.36 K, and the liquid has 806.1 kg/m3 there. Oxygen boils at 90.19 K with 1141 kg/m3."
