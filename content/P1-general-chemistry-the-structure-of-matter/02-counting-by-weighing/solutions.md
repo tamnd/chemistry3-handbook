@@ -44,6 +44,13 @@ title: Solutions
 5. There is one loop, so the same number of electrons passes each point of it in each second. It does not matter where in the loop you count.
 :::
 
+::: answer chk:eight-atoms-in-a-cube
+1. It is too large by the factor 18/8, so $13.5\times10^{23}$. A wrong tally spoils the first digit, and no good scale can repair it.
+2. Two. The eight corners give $8 \times \frac{1}{8} = 1$, and the one in the middle belongs to the cell completely.
+3. The volume is \qty{1.00}{cm^3}. That is $1/(1.602\times10^{-22}) = 6.24\times10^{21}$ cells, and eight times as many atoms, $4.99\times10^{22}$.
+4. A crystal grows a little when it gets warmer, and its cells grow with it. The volume of the ball and the volume of the cell must belong to the same temperature. Then the ratio is a count, and a count does not depend on the temperature.
+:::
+
 ## First steps
 
 ::: answer exr:mol-drop

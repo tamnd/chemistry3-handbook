@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="189.79pt" viewBox="0 0 378.1 189.79">
 <!-- figure p2-04-ice-balance from figs/P2/p2-04-ice-balance.py, function ice_balance; fig:why-ice-balance -->
-<metadata id="m3-figure">{"name": "p2-04-ice-balance", "source": "figs/P2/p2-04-ice-balance.py", "function": "ice_balance", "labels": ["fig:why-ice-balance"], "sha256": "80a9e996f1ee12729a81a669f245963ef8335c0cf42058f231c4dc7c717aa026", "kind": "graph", "alt": "Bars at three temperatures for one mole of ice that melts. The ice gains 21.99 joules per kelvin each time. The surroundings lose 22.83 at minus 10 degrees, 21.99 at 0 degrees and 20.15 at 25 degrees. The totals are minus 0.84, zero and plus 1.84."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-ice-balance", "source": "figs/P2/p2-04-ice-balance.py", "function": "ice_balance", "labels": ["fig:why-ice-balance"], "sha256": "975e183ddc7488e8641be43c1ef964c0afde2bcad63b7f3b7272522cccbdac50", "kind": "graph", "alt": "Bars at three temperatures for one mole of ice that melts. The ice gains 21.99 joules per kelvin each time. The surroundings lose 22.83 at minus 10 degrees, 21.99 at 0 degrees and 20.15 at 25 degrees. The totals are minus 0.84, zero and plus 1.84."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

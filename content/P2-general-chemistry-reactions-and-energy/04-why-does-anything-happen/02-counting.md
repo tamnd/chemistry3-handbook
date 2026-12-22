@@ -42,7 +42,7 @@ ways, and that is 8 of every 100 throws. If you add up the splits from 40 to 60 
 How long must you wait for 100 heads? One throw takes ten seconds. You need about $1.268\times10^{30}$ throws, or $1.268\times10^{31}$ seconds. A year has $3.156\times10^{7}$ seconds, so this is about $4\times10^{23}$ years. Let a billion people help you, each with a throw every second. It still takes them $4\times10^{13}$ years, which is 40 million million.
 :::
 
-Compare this with your guess from the start of the chapter. Most people say a few years. No law forbids 100 heads. It is one row among so many that nobody will see it.
+Compare this with your guess from the start of the chapter. Perhaps you wrote a few years. No law forbids 100 heads. It is one row among so many that nobody will see it.
 
 The width of the peak has a rule, which statistics gives and we only use here. For $N$ particles the number on the left differs from one half of $N$ by about $\tfrac{1}{2}\sqrt{N}$. For 100 particles this is 5. For $10^{22}$ particles, the air in a small bottle, it is $5\times10^{10}$. That is a large number, but it is only five parts in a million million of the whole. No gauge can measure such a small difference. So with a real gas you do not see a peak. You see one result, each time.
 
@@ -112,11 +112,11 @@ On the right solid A has 10 places and B has 40. Now the peak is not at one half
 
 You know this state from daily life. A spoon left in a pot of soup has the temperature of the soup, though it has far less energy. When two bodies touch, energy goes over until the split with the most ways is reached. Then we say that they have the same [temperature]{.idx}. For two solids of one kind it means the same number of packets for each place. For two different substances the packets have different sizes, and we need a better measure. Section 4.3 makes one.
 
-The word "never" of Section 4.1 needs a repair too. Our small solids do go back at times. In 1 of about 860 looks solid A has 40 packets or more again, as at the start. For 250 and 250 places with 500 packets, the usual distance from the middle is 3 in 100 of the energy. For a spoon with $10^{22}$ places it is less than one part in a hundred thousand million. A cold cup that heats itself is not forbidden. It is a throw of $10^{22}$ coins that all show heads.
+Section 4.1 says that no cup of coffee "has ever" become hotter than the room by itself. The count gives this sentence its exact meaning. Our small solids do go back at times. In 1 of about 860 looks solid A has 40 packets or more again, as at the start. For 250 and 250 places with 500 packets, the usual distance from the middle is 3 in 100 of the energy. For a spoon with $10^{22}$ places it is less than one part in a hundred thousand million. A cup that heats itself above the room is not forbidden. It is a throw of $10^{22}$ coins that all show heads.
 
 ::: check chk:counting
 1. Draw or list the arrangements of three particles in two halves. How many splits are there, and how many ways has each?
 2. You throw 20 coins and get 10 heads. A friend gets 20 heads. How many times more likely was your split? @fig:why-ways-against-split has the number.
-3. A box with 40 particles is even. A second box, twice as wide, holds the same 40 particles, now in the left half. The wall goes away. By what factor does the number of arrangements of halves grow?
+3. A wall divides a box into two equal halves, and 40 particles are in the left half. You take the wall away. Before, each particle had one half to be in. By what factor does the number of arrangements grow?
 4. In @fig:why-ways-of-sharing, on the right, solid A starts with 40 packets on 10 places. How many packets does it lose, about, and which solid gets warmer?
 :::

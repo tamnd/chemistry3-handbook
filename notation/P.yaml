@@ -150,6 +150,12 @@ symbols:
     concept: dipole-moment
     volume: P1/11-why-is-water-bent
     local: true
+  - latex: a
+    macro: ""
+    meaning: edge of the unit cell of a crystal
+    concept: ""
+    volume: P1/02-counting-by-weighing
+    local: true
   - latex: v
     macro: ""
     meaning: speed of a particle

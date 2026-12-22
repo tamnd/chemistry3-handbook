@@ -46,9 +46,24 @@ chbFigure("shape-gallery", (function () {
           '" fill="#ffffff" stroke="#1a1a1a"/><text class="lab" style="fill:#1a1a1a" x="' + t.f2(a.x) + '" y="' + t.f2(a.y + 4) +
           '" text-anchor="middle">' + letter + "</text>" };
       }
+      function pair(p) {                               // a lone pair: a drop from the centre with two electrons
+        var end = S.place(p.map(function (x) { return 0.79 * x; }), o), r = 0.36 * o.scale * end.f, f = t.f2;
+        var dx = mid.x - end.x, dy = mid.y - end.y, far = Math.hypot(dx, dy), u = far > 1 ? [-dy / far, dx / far] : [1, 0];
+        function dot(s) {
+          return '<circle cx="' + f(end.x + s * r * u[0]) + '" cy="' + f(end.y + s * r * u[1]) + '" r="2.5" fill="#1a1a1a"/>';
+        }
+        var drop = "";
+        if (far > 1.02 * r) {
+          var back = Math.atan2(dy, dx), half = Math.acos(r / far);
+          var on = [back + half, back - half].map(function (a) { return f(end.x + r * Math.cos(a)) + " " + f(end.y + r * Math.sin(a)); });
+          drop = '<path d="M' + f(mid.x) + " " + f(mid.y) + "L" + on[0] + "A" + f(r) + " " + f(r) + " 0 1 1 " + on[1] +
+            'Z" fill="#e8c9b8" stroke="#1a1a1a"/>';
+        } else drop = '<circle cx="' + f(end.x) + '" cy="' + f(end.y) + '" r="' + f(r) + '" fill="#e8c9b8" stroke="#1a1a1a"/>';
+        return { z: end.z, svg: drop + dot(0.4) + dot(-0.4) };
+      }
       m.all.forEach(function (p, i) {
-        if (i < v.lone) { parts.push(S.lobe([0, 0, 0], p, o, t.f2, 2)); return; }
-        var end = p.map(function (x) { return BOND * x; }), b = S.place(end, o);
+        if (i < v.lone) { parts.push(pair(p)); return; }
+        var end = p.map(function (x) { return BOND * x; }), b = S.place(p.map(function (x) { return (BOND - 0.22) * x; }), o);
         parts.push({ z: b.z / 2, svg: '<line class="stick" x1="' + t.f2(mid.x) + '" y1="' + t.f2(mid.y) + '" x2="' + t.f2(b.x) +
           '" y2="' + t.f2(b.y) + '"/>' });
         parts.push(ball(end, 0.22, "X"));

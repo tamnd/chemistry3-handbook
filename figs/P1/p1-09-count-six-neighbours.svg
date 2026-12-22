@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="193.72pt" viewBox="0 0 376.48 193.72">
 <!-- figure p1-09-count-six-neighbours from figs/P1/p1-09-count-six-neighbours.py, function count_six_neighbours; fig:bon-count-six-neighbours -->
-<metadata id="m3-figure">{"name": "p1-09-count-six-neighbours", "source": "figs/P1/p1-09-count-six-neighbours.py", "function": "count_six_neighbours", "labels": ["fig:bon-count-six-neighbours"], "sha256": "274815ab2d90e56e24f496df3173f3b130bf51e16fe676bca6559a44dab852a0", "kind": "crystal", "alt": "A cube of 27 ions of the salt crystal, seen from the side. The sodium ion in the middle and the six chloride ions around it, left, right, above, below, in front and behind, have strong colours and lines to the middle. The other twenty ions are pale. A list beside the cube: 6 chloride ions at 282 pm, 12 sodium ions at 399 pm, 8 chloride ions at 488 pm."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-count-six-neighbours", "source": "figs/P1/p1-09-count-six-neighbours.py", "function": "count_six_neighbours", "labels": ["fig:bon-count-six-neighbours"], "sha256": "ad76ae90521fae5e87aa7eaad0666bfce06d598d49b905d0b5192ab5f1eeea27", "kind": "crystal", "alt": "A cube of 27 ions of the salt crystal, seen from the side. The sodium ion in the middle and the six chloride ions around it, left, right, above, below, in front and behind, have strong colours and lines to the middle. The other twenty ions are pale. A list beside the cube: 6 chloride ions at 282 pm, 12 sodium ions at 399 pm, 8 chloride ions at 488 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

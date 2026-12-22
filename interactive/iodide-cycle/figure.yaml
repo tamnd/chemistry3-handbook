@@ -1,0 +1,45 @@
+# P2, chapter 7. One iodide ion goes round its cycle in a box that starts with twelve molecules of hydrogen peroxide. Each step
+# uses one of them. The numbers are counted from the two equations of mech:cat-iodide-cycle; nothing is measured. The still
+# picture with all four stations is figs/P2/p2-07-iodide-cycle.py.
+inputs:
+  - key: steps
+    label: {en: "Steps done", vi: "Số bước đã đi"}
+    min: 0
+    max: 12
+    step: 1
+    start: 1
+readout:
+  - key: water
+    label: {en: "Water made", vi: "Nước tạo thành"}
+    unit: ""
+    digits: 0
+  - key: oxygen
+    label: {en: "Oxygen made", vi: "Oxygen tạo thành"}
+    unit: ""
+    digits: 0
+  - key: iodine
+    label: {en: "Iodine atoms in the box", vi: "Số nguyên tử iodine trong hộp"}
+    unit: ""
+    digits: 0
+say:
+  zero:
+    en: "One iodide ion and twelve molecules of peroxide. Do the first step."
+    vi: "Một ion iodide và mười hai phân tử peroxide. Hãy đi bước đầu tiên."
+  half:
+    en: "Half a turn: the iodine atom carries an oxygen atom. The iodide ion is gone for now, so it is not back yet."
+    vi: "Nửa vòng: nguyên tử iodine mang một nguyên tử oxygen. Ion iodide tạm biến mất và chưa trở lại."
+  back:
+    en: "The iodide ion is back. Two molecules of peroxide went into each turn, and each turn made one oxygen molecule."
+    vi: "Ion iodide đã trở lại. Mỗi vòng dùng hai phân tử peroxide và tạo ra một phân tử oxygen."
+  end:
+    en: "All twelve are used after six turns. The iodide ion is the same as at the start."
+    vi: "Cả mười hai phân tử đã dùng hết sau sáu vòng. Ion iodide vẫn như lúc đầu."
+checks:
+  - in: {steps: 0}
+    out: {water: 0, oxygen: 0, iodine: 1, say: zero}
+  - in: {steps: 1}
+    out: {water: 1, oxygen: 0, iodine: 1, say: half}
+  - in: {steps: 8}
+    out: {water: 8, oxygen: 4, iodine: 1, say: back}
+  - in: {steps: 12}
+    out: {water: 12, oxygen: 6, iodine: 1, say: end}

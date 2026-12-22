@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.87pt" height="190.87pt" viewBox="0 0 372.87 190.87">
 <!-- figure p2-04-entropy-may-fall from figs/P2/p2-04-entropy-may-fall.py, function entropy_may_fall; fig:why-entropy-may-fall -->
-<metadata id="m3-figure">{"name": "p2-04-entropy-may-fall", "source": "figs/P2/p2-04-entropy-may-fall.py", "function": "entropy_may_fall", "labels": ["fig:why-entropy-may-fall"], "sha256": "48419df81bf809fb8bc9cf3711255f0704317354f85e5027dc8d90bac511932d", "kind": "graph", "alt": "Four pairs of bars in joules per kelvin. In each pair the bar of the system goes to the left of zero and the bar of the surroundings goes further to the right: freezing water, quicklime with water, ammonia and burning hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-entropy-may-fall", "source": "figs/P2/p2-04-entropy-may-fall.py", "function": "entropy_may_fall", "labels": ["fig:why-entropy-may-fall"], "sha256": "efae5dc6a8b8e57d1283470a96ff6228586bdd1d75d9d5070455c688f5347511", "kind": "graph", "alt": "Four pairs of bars in joules per kelvin. In each pair the bar of the system goes to the left of zero and the bar of the surroundings goes further to the right: freezing water, quicklime with water, ammonia and burning hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,7 +30,7 @@ No statement of this chapter has a formal proof in Lean. Its derivations are one
 2. "Insoluble" in this book means less than 0.1 g in 100 g of water. Who would need another border, and why?
 3. We never saw an ion in this chapter. Which of its observations convinced you most that ions are there, and which could still have another reason?
 
-And one thing to show: put the two clear glasses of @sec:sol-four-suspects in front of somebody. Ask what will happen, and then pour.
+And one thing to show: the two clear glasses of @sec:sol-four-suspects. Take the cups, the amounts and the safety box of @lab:sol-colour-meter, not glasses from the kitchen. You both wear safety glasses. First tell the other person that this is not water, and that nobody drinks it. Then ask what will happen, and pour. Afterwards all of it goes down the sink with water.
 
 ## Where it goes
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="146.6pt" viewBox="0 0 302.5 146.6">
 <!-- figure p2-04-problem-fridge from figs/P2/p2-04-problem-fridge.py, function problem_fridge; fig:why-problem-fridge -->
-<metadata id="m3-figure">{"name": "p2-04-problem-fridge", "source": "figs/P2/p2-04-problem-fridge.py", "function": "problem_fridge", "labels": ["fig:why-problem-fridge"], "sha256": "813b895f70515c80b7ce404ad4947449846445d9fb829e0125e72e8f9518ad75", "kind": "drawing", "alt": "Left, the inside of the fridge at 4 degrees. A wide arrow with 100 kilojoules goes to the machine in the middle. A thin arrow of work comes to the machine from below. A wide arrow goes on to the kitchen at 20 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-problem-fridge", "source": "figs/P2/p2-04-problem-fridge.py", "function": "problem_fridge", "labels": ["fig:why-problem-fridge"], "sha256": "46b4376af5e07617ca2fa5e7229226ca797ca590a1303b4d9ddbd9f567769262", "kind": "drawing", "alt": "Left, the inside of the fridge at 4 degrees. A wide arrow with 100 kilojoules goes to the machine in the middle. A thin arrow of work comes to the machine from below. A wide arrow goes on to the kitchen at 20 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

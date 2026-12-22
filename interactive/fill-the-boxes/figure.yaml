@@ -1,0 +1,57 @@
+# P1, chapter 7. The reader adds one electron after the other, from hydrogen to krypton, and chooses how: by the rules, with
+# pairs first, or with the last electron one subshell too high. The picture says which rule is broken. The still picture is
+# figs/P1/p1-07-fill-the-boxes.py.
+inputs:
+  - key: z
+    label: {en: "Number of electrons", vi: "Số electron"}
+    min: 1
+    max: 36
+    step: 1
+    start: 6
+  - key: way
+    label: {en: "Way of filling: 0 by the rules, 1 pairs first, 2 the last electron one step too high", vi: "Cách điền: 0 theo quy tắc, 1 ghép cặp trước, 2 electron cuối cao hơn một bậc"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: unpaired
+    label: {en: "Electrons without a partner", vi: "Số electron không ghép cặp"}
+    digits: 0
+  - key: last
+    label: {en: "Electrons in the last subshell", vi: "Số electron ở phân lớp cuối"}
+    digits: 0
+say:
+  good:
+    en: "No rule is broken. {unpaired} electrons have no partner."
+    vi: "Không quy tắc nào bị vi phạm. {unpaired} electron không ghép cặp."
+  breaks:
+    en: "This is what the rule gives. The atom does something else here: Section 7.5 tells what."
+    vi: "Đây là kết quả của quy tắc. Ở đây nguyên tử thật khác đi: Mục 7.5 cho biết khác thế nào."
+  same:
+    en: "Here it makes no difference whether you pair first. Try 6, 7 or 8 electrons."
+    vi: "Ở đây ghép cặp trước hay sau cũng như nhau. Hãy thử 6, 7 hoặc 8 electron."
+  pairs:
+    en: "Broken: one electron in each room first. This arrangement has more energy than the lowest one."
+    vi: "Sai quy tắc: mỗi ô phải có một electron trước. Cách sắp xếp này có năng lượng cao hơn mức thấp nhất."
+  above:
+    en: "Broken: the lowest free place first. Such an atom exists for a moment, after it has taken in light. Then the electron falls back."
+    vi: "Sai quy tắc: phải điền chỗ trống thấp nhất trước. Nguyên tử như thế chỉ tồn tại trong chốc lát sau khi hấp thụ ánh sáng, rồi electron rơi trở lại."
+# By hand from the rules.
+checks:
+  - in: {z: 6, way: 0}
+    out: {unpaired: 2, last: 2, say: good}
+  - in: {z: 7, way: 1}
+    out: {unpaired: 1, last: 3, say: pairs}
+  - in: {z: 6, way: 1}
+    out: {unpaired: 0, last: 2, say: pairs}
+  - in: {z: 5, way: 1}
+    out: {unpaired: 1, last: 1, say: same}
+  - in: {z: 24, way: 0}
+    out: {unpaired: 4, last: 4, say: breaks}
+  - in: {z: 26, way: 0}
+    out: {unpaired: 4, last: 6, say: good}
+  - in: {z: 11, way: 2}
+    out: {unpaired: 1, last: 1, say: above}
+  - in: {z: 36, way: 2}
+    out: {unpaired: 2, last: 1, say: above}

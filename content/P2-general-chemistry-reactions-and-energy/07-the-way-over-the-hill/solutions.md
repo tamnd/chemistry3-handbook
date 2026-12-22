@@ -17,3 +17,10 @@ title: Solutions
 3. No. Peroxide falls apart downhill, with a negative $\Delta G^\circ$. The way back is uphill, and a catalyst cannot make a reaction go uphill. It would only make peroxide fall apart faster.
 4. The temperature moved the equilibrium. For a reaction that gives out heat, $K$ is larger at 400 °C than at 550 °C. The catalyst made the reaction fast enough to work there.
 :::
+
+::: answer chk:a-cycle
+1. The missing product is O₂. The sum is O₃ + O → 2O₂. The chlorine atom is used first and made later, so it is the catalyst. ClO is made first and used later, so it is the intermediate.
+2. With twice the ions for the same peroxide each ion goes round about 7 times. Twice the iodide makes the rate twice as large, so it takes half the time.
+3. Let the reaction run to its end and measure again. A catalyst is back at 100 percent. She can also add fresh reactants: a catalyst works again as fast as before.
+4. $\ce{I-}$ has 8 and $\ce{H2O2}$ has $2 \times 1 + 2 \times 6 = 14$, which gives 22. On the other side $\ce{H2O}$ has 8 and $\ce{IO-}$ has $7 + 6 + 1 = 14$, which gives 22 too.
+:::

@@ -252,6 +252,11 @@
   unit: J
   home: P1/12-the-magnet-and-the-liquid-oxygen
 - symbol: a
+  name: edge of the unit cell of a crystal
+  dim: L
+  unit: m
+  home: P1/02-counting-by-weighing
+- symbol: a
   name: van der Waals constant of the attraction
   dim: M L^5 T^-2 N^-2
   unit: Pa m^6/mol^2

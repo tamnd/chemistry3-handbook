@@ -68,6 +68,14 @@ The two shapes differ by about one part in 700. So five groups have no firm choi
 
 With six groups the order returns. Each of the six has four neighbours at 90° and one across, and all six places are equal.
 
+::: simulation sim:sha-electron-pairs (Points that push each other) {sim=electron-pairs}
+The program throws points on a sphere at random places and lets them push each other until they rest. It uses the score of @ex:sha-five. For five points it finds the double pyramid, with the sum 6.475.
+
+- Change the number of points from 2 to 6 and read the angles. Then try 8. Do the points sit at the corners of a cube?
+- Let the first of four points push 1.5 times as hard as the others. What happens to the angles between the other three?
+- Do the same with five points. Does the strong point choose the triangle, or a place above or below it?
+:::
+
 ## One atom at a time
 
 Most molecules do not have one centre. That is no problem. Take one atom after the other, and count its groups. @fig:sha-one-centre-at-a-time does it for ethanol, the alcohol in wine.

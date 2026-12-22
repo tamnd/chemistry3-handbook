@@ -57,7 +57,7 @@ Take the limit with care. It belongs to carbon dioxide at 1 bar. If the draught 
 
 The brown gas $\ce{NO2}$ joins in pairs to $\ce{N2O4}$, which has no colour. The opposite change takes in heat and makes two moles of gas from one:
 $$ \ce{N2O4(g) -> 2 NO2(g)}. $$
-The table gives $\Delta H^\circ = \qty{57.20}{kJ/mol}$ and $\Delta S^\circ = \qty{175.8}{J/(mol K)}$. The answer turns at 325 K, which is 52 °C, the temperature of hot tap water. A closed tube of this gas is pale in ice water and dark brown in hot water, and it goes back and forth as often as you like. @fig:why-n2o4-turn has the line.
+The table gives $\Delta H^\circ = \qty{57.20}{kJ/mol}$ and $\Delta S^\circ = \qty{175.8}{J/(mol K)}$. The answer turns at 325 K, which is 52 °C, the temperature of hot tap water. The gas is poisonous, so a laboratory seals it into a glass tube, and this is not for a kitchen. The tube is pale in ice water and dark brown in hot water. It goes back and forth as often as you like. @fig:why-n2o4-turn has the line.
 
 ::: figure fig:why-n2o4-turn {fig=p2-04-n2o4-turn width=0.9}
 $\Delta G^\circ$ for $\ce{N2O4}$ that splits into two $\ce{NO2}$. Below 325 K the pairs are favoured, and above it the single molecules. The colour is a sketch and not a measurement.

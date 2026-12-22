@@ -1,0 +1,1 @@
+- Added: The detailed plan of F1, "Mathematics for Chemists": 13 chapters with their sections, worked numbers, figures, labs, problems and sources, and a graph that says which chapters can be written at the same time.

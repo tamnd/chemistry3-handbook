@@ -11,3 +11,11 @@ title: Answers
 4. In neon the new electron goes into the same shell and hides only 0.35 of the new proton. In sodium it begins a new shell, and all ten others are now below it and hide 8.80 of 11 protons.
 5. The one in 4s, because it is found inside the inner shells most often, and there it feels nearly the whole nucleus.
 :::
+
+::: answer chk:how-large-is-an-atom
+1. Yes. In the free atom the densest shell of the cloud lies at 53 pm. The covalent radius, half of the bond in a molecule, is 31 pm. The van der Waals radius, for atoms side by side with no bond, is 120 pm. A radius with no rule says little.
+2. $\ce{F} < \ce{O} < \ce{Li} < \ce{Mg} < \ce{K}$. The rules do not settle lithium against magnesium. Magnesium is a row lower, which makes it larger, and a column farther to the right, which makes it smaller. The table says 128 and 141 pm.
+3. The potassium atom has one electron in $n = 4$. In the ion it is gone, and the outer shell is now $n = 3$. Its electrons hide little from each other, so they feel much more of the nucleus.
+4. $\ce{S^2-} > \ce{Cl-} > \ce{K+}$. All three have 18 electrons in the same shells, and the nucleus with the most protons draws them in most.
+5. $\ce{Na+}$ becomes $231.7 - 140 = 92$ pm. $\ce{K+}$ becomes 127 pm, and $\ce{Cl-}$ becomes $314.7 - 127.4 = 187$ pm. The foretold distance stays 279 pm, because one radius grows by the 7 pm that the other loses.
+:::

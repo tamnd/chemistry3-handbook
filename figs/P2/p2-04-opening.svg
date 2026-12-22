@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.53pt" height="188.5pt" viewBox="0 0 361.53 188.5">
 <!-- figure p2-04-opening from figs/P2/p2-04-opening.py, function opening; fig:why-opening -->
-<metadata id="m3-figure">{"name": "p2-04-opening", "source": "figs/P2/p2-04-opening.py", "function": "opening", "labels": ["fig:why-opening"], "sha256": "a277892700069f581525372794faf424a1549fea243091501cd80097e6c03dc2", "kind": "story", "alt": "Two rows of three pictures. In a room at 25 degrees Celsius an ice cube becomes smaller in a growing puddle, and at the end there is only water. In a freezer at minus 10 degrees Celsius the same cube is the same at all three moments."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-opening", "source": "figs/P2/p2-04-opening.py", "function": "opening", "labels": ["fig:why-opening"], "sha256": "05b808d17f6704a7f5d946790b23ea060b2412e81c103d57ed94594a0ca05bab", "kind": "story", "alt": "Two rows of three pictures. In a room at 25 degrees Celsius an ice cube becomes smaller in a growing puddle, and at the end there is only water. In a freezer at minus 10 degrees Celsius the same cube is the same at all three moments."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

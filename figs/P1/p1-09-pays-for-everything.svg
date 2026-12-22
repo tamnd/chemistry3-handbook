@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.1pt" height="217.83pt" viewBox="0 0 360.1 217.83">
 <!-- figure p1-09-pays-for-everything from figs/P1/p1-09-pays-for-everything.py, function pays_for_everything; fig:bon-pays-for-everything -->
-<metadata id="m3-figure">{"name": "p1-09-pays-for-everything", "source": "figs/P1/p1-09-pays-for-everything.py", "function": "pays_for_everything", "labels": ["fig:bon-pays-for-everything"], "sha256": "b00573b49ec03a91296bef4a2479bb107f6f31575b267018fdba8420aba8b3db", "kind": "energy-profile", "alt": "A ladder of energy, to scale, for one mole of salt. Three steps go up: 107.5 kJ to free the sodium atoms, 121.3 kJ to split the chlorine, 495.8 kJ to take the electron. Two steps go down: 348.6 kJ when chlorine takes the electron, and 787.2 kJ when the ions meet and form the crystal, which lies 411.2 kJ below the elements."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-pays-for-everything", "source": "figs/P1/p1-09-pays-for-everything.py", "function": "pays_for_everything", "labels": ["fig:bon-pays-for-everything"], "sha256": "3fa243937b359357b44cde706e2a31ea4058313a7f720d248082b6f55a349529", "kind": "energy-profile", "alt": "A ladder of energy, to scale, for one mole of salt. Three steps go up: 107.5 kJ to free the sodium atoms, 121.3 kJ to split the chlorine, 495.8 kJ to take the electron. Two steps go down: 348.6 kJ when chlorine takes the electron, and 787.2 kJ when the ions meet and form the crystal, which lies 411.2 kJ below the elements."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

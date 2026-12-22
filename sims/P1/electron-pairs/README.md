@@ -1,6 +1,6 @@
 # electron-pairs
 
-Points on a sphere push each other away until they rest (P1, Chapter 11). Each point stands for one group of electrons round an atom, and the angles between the points are the first guess for the shape of a molecule.
+Points on a sphere push each other away until they rest (P1, Chapter 11, Section 11.2). Each point stands for one group of electrons round an atom, and the angles between the points are the first guess for the shape of a molecule.
 
 Two points have the energy q1 q2/r, where r is the straight distance between them, the radius of the sphere is 1, and q is the push of a point. The energy has no unit. All points start at random places. At each step every point moves a little way downhill along the sphere. When the energy does not fall, the step is halved, and after a good step the next one is longer by a factor of 1.3. The program stops when no force along the sphere is larger than 1e-7. It starts again from new places as often as you ask, and keeps the lowest energy, because a crowd of points can also come to rest in a higher valley.
 

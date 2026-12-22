@@ -23,12 +23,12 @@ It is an arrow, and it points from the negative to the positive charge. For a wh
 
 The unit would be coulomb times metre, and for a molecule that gives tiny numbers. So chemists use the *debye*, with the sign D. One debye is $\qty{3.33564e-30}{C m}$.
 
-::: example ex:sha-hcl (How much charge has moved in HCl?)
-Suppose that a whole electron went over from H to Cl, 127.5 pm away. The dipole moment would be
-$$ \const[4]{e} \times \qty{127.5e-12}{m} = \qty{2.043e-29}{C m}, $$
-and that is 6.12 D. The measured value is 1.08 D [@nelson1967]. The ratio is
-$$ \frac{1.08}{6.12} = \qty{0.18}{}. $$
-So the bond behaves as if 18 % of an electron had moved. It is not an ionic bond, and it is not an equal sharing either.
+::: example ex:sha-hcl (Where the 4.803 comes from)
+In @sec:bon-share you compared each measured value with 4.803 D for one whole charge over 100 pm. Now you can compute this number:
+$$ \frac{\const[4]{e} \times \qty{100e-12}{m}}{\qty{3.33564e-30}{C m}} = \qty{4.803}{}. $$
+Go the other way for hydrogen chloride. Its nuclei are 127.5 pm apart, and it has 1.08 D [@nelson1967]. The charge at each end is
+$$ \frac{1.08 \times \qty{3.33564e-30}{C m}}{\qty{127.5e-12}{m}} = \qty{2.83e-20}{C}, $$
+and this is 0.18 of the charge of an electron. The bond behaves as if 18 % of an electron had moved.
 :::
 
 "As if" is meant literally. No piece of an electron sits on the chlorine. The cloud is lopsided, and the number says how much.
