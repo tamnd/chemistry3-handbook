@@ -46,7 +46,7 @@ The simple ratio falls from 27 to 2. The last column stays near 0.88, while the 
 
 You can see where the square comes from. A pair splits without help, so with twice as many pairs twice as many split. To join, two single molecules must meet. Put twice as many into the box. There are twice as many, and each meets twice as many others, so they join four times as often. The way back goes with the square.
 
-::: law law:far-mass-action (The law of mass action) {lean="none: an empirical law"}
+::: law law:far-mass-action (The law of mass action) {evidence=lab:far-one-constant lean="none: an empirical law"}
 At equilibrium at one temperature, the mixtures of the reaction $a\,\mathrm{A} + b\,\mathrm{B} \rightleftharpoons c\,\mathrm{C} + d\,\mathrm{D}$ all have the same value of
 <!-- chb:allow U004 a, b, c and d are the coefficients of the equation -->
 $$ K = \frac{[\ce{C}]^c\,[\ce{D}]^d}{[\ce{A}]^a\,[\ce{B}]^b}. $$
