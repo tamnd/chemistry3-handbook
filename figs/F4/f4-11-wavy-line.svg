@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure f4-11-wavy-line from figs/F4/f4-11-wavy-line.py, function wavy; fig:han-wavy -->
-<metadata id="m3-figure">{"name": "f4-11-wavy-line", "source": "figs/F4/f4-11-wavy-line.py", "function": "wavy", "labels": ["fig:han-wavy"], "sha256": "4ffb4ec5e7d32a009433ef8aa11617da7f16b1a51e3ed1e4874f008ac4361bb3", "kind": "structure", "alt": "Lactic acid three times. With OH on a full wedge: S. With OH on a plain line: the drawing says nothing. With OH on a wavy line: not known, or both. At the right a double bond with one wavy line at its end: E or Z not known, or both."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-wavy-line", "source": "figs/F4/f4-11-wavy-line.py", "function": "wavy", "labels": ["fig:han-wavy"], "sha256": "a336117dd927089a164a460acc3f7fb2f2f12dcdd20e69e4fac2a449dafc1eed", "kind": "structure", "alt": "Lactic acid three times. With OH on a full wedge: S. With OH on a plain line: the drawing says nothing. With OH on a wavy line: not known, or both. At the right a double bond with one wavy line at its end: E or Z not known, or both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

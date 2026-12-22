@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure f4-11-mirror-or-not from figs/F4/f4-11-mirror-or-not.py, function mirror_or_not; fig:han-same-or-not -->
-<metadata id="m3-figure">{"name": "f4-11-mirror-or-not", "source": "figs/F4/f4-11-mirror-or-not.py", "function": "mirror_or_not", "labels": ["fig:han-same-or-not"], "sha256": "bfb8dab24133f8544b94698a0ca0020c4c4cd5d5cab3c5e354cab08fb444fe26", "kind": "map", "alt": "A decision tree with two questions. Start: two drawings with the same skeleton, a letter at every centre; when the two ends of the molecule are equal, a row of letters may also be read from the other end. Are the rows equal? Yes: one substance. No: is every letter the other one? Yes: mirror images, two substances. No: two substances that are no mirror images."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-mirror-or-not", "source": "figs/F4/f4-11-mirror-or-not.py", "function": "mirror_or_not", "labels": ["fig:han-same-or-not"], "sha256": "70b0e7cc03085fcc4bbe78476fedff7b16ad25001242ab3d957b31b7d8385487", "kind": "map", "alt": "A decision tree with two questions. Start: two drawings with the same skeleton, a letter at every centre; when the two ends of the molecule are equal, a row of letters may also be read from the other end. Are the rows equal? Yes: one substance. No: is every letter the other one? Yes: mirror images, two substances. No: two substances that are no mirror images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
