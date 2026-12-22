@@ -174,6 +174,15 @@ elif [ "$rc" != 1 ]; then
 fi
 echo "none"
 
+# A picture with an old hash in its record is drawn again and compared (F010, or F003), which needs Tectonic and
+# pdftocairo. A runner of GitHub gets them only when there is such a picture.
+if [ "$chb" = 1 ] && [ "${GITHUB_ACTIONS:-}" = true ]; then
+  step "pictures with an old record"
+  old="$(chb figs --old)"
+  echo "${old:-none}"
+  if [ -n "$old" ]; then scripts/drawing-tools.sh; fi
+fi
+
 # The three slow parts run side by side, each with its own log: the Go tests, chb check, and chb check for the Vietnamese
 # text. The logs are printed one after the other at the end, and one part that fails makes the whole script fail.
 go_part() {
