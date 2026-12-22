@@ -41,13 +41,13 @@ Six sentences to keep:
 ## Symbols
 
 | Symbol | Name | Unit |
-| ------------ | -------------------------------------------- | ---------------- |
+| ------------ | ------------------------------------ | ------------------------------ |
 | $W$ | number of ways | none |
-| $S$ | entropy, for one mole | J/(mol K) |
+| $S$ | entropy | J/K, or J/(mol K) for one mole |
 | $S^\circ$ | standard entropy, at 1 bar | J/(mol K) |
 | $k_\mathrm{B}$ | Boltzmann constant, the gas constant for one particle | J/K |
 | $q$ | heat that a body takes in | J |
-| $\Delta S_\mathrm{surr}$ | entropy change of the surroundings | J/(mol K) |
+| $\Delta S_\mathrm{surr}$ | entropy change of the surroundings | J/K, or J/(mol K) for one mole |
 | $G$ | Gibbs energy, $H - TS$ | kJ/mol |
 | $\Delta_\mathrm{f}G^\circ$ | standard Gibbs energy of formation | kJ/mol |
 | $C_{p,\mathrm{m}}$ | molar heat capacity | J/(mol K) |

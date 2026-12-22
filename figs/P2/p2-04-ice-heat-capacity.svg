@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.05pt" height="172.37pt" viewBox="0 0 302.05 172.37">
 <!-- figure p2-04-ice-heat-capacity from figs/P2/p2-04-ice-heat-capacity.py, function ice_heat_capacity; fig:why-ice-heat-capacity -->
-<metadata id="m3-figure">{"name": "p2-04-ice-heat-capacity", "source": "figs/P2/p2-04-ice-heat-capacity.py", "function": "ice_heat_capacity", "labels": ["fig:why-ice-heat-capacity"], "sha256": "0275137981682a8a8493e1418bc2019cc05f6a28de876c7206dac6377553e660", "kind": "graph", "alt": "The heat capacity of ice against the temperature. It starts at zero at 0 kelvin, rises to 16 at 100 kelvin and to 38 joules per mole and kelvin at the melting point. There it jumps to 75, the value of liquid water. The part below 15 kelvin is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-ice-heat-capacity", "source": "figs/P2/p2-04-ice-heat-capacity.py", "function": "ice_heat_capacity", "labels": ["fig:why-ice-heat-capacity"], "sha256": "e1ba7dbff203dbbfb4266bfb0d41fd2258b429024769772b323f8b271183fb51", "kind": "graph", "alt": "The heat capacity of ice against the temperature. It starts at zero at 0 kelvin, rises to 16 at 100 kelvin and to 38 joules per mole and kelvin at the melting point. There it jumps to 75, the value of liquid water. The part below 15 kelvin is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

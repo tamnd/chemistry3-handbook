@@ -8,7 +8,7 @@ Nobody can count the arrangements in a glass of water. But you can warm the wate
 
 Cool a crystal. Its packets of energy leave, one after the other, and with each packet the number of ways gets smaller. At 0 K the last packet is gone. If the crystal is perfect, each atom sits in its own place, and there is one way to do that. With $W = 1$ the entropy is $k_\mathrm{B}\ln 1 = 0$.
 
-::: law law:why-third-law (The third law of thermodynamics) {lean="none: a law of nature"}
+::: law law:why-third-law (The third law of thermodynamics) {evidence=lab:why-ice-entropy lean="none: a law of nature"}
 The entropy of a perfect crystal goes to zero when its temperature goes to 0 K.
 :::
 
@@ -19,7 +19,7 @@ This gives the scale of entropy a true zero. Enthalpy has nothing like it. In Ch
 You cool a piece of ice as far as you can, hang it in a vacuum so that no other heat comes in, and warm it with a small electric heater. You know the energy of the heater, and a thermometer in the ice shows the rise. The energy for one mole and one kelvin is the [molar heat capacity]{.idx} $C_{p,\mathrm{m}}$, in J/(mol K). It is the heat capacity of Chapter 3 for one mole. In 1936 William Giauque and John Stout did this with ice from 15 K up to the melting point [@giauque1936]. We could not read their table, because the paper is not open. We use a formula instead that was fitted to the measurements of many laboratories, and theirs are among them [@iapws2009; @feistel2006]. @fig:why-ice-heat-capacity shows it.
 
 ::: figure fig:why-ice-heat-capacity {fig=p2-04-ice-heat-capacity width=0.8}
-The heat capacity of ice, from the formula of [@iapws2009]. The points are values of the formula every ten kelvin, and not single measurements. Its uncertainty is 2 percent. Below 15 K the curve is dashed: there the formula follows a law of theory, $C_{p,\mathrm{m}} \propto T^3$.
+The heat capacity of ice, from the formula of [@iapws2009]. The points are values of the formula every ten kelvin, and not single measurements. A value of the formula at one temperature can be wrong by about 2 percent. Below 15 K the curve is dashed: there the formula follows a law of theory, $C_{p,\mathrm{m}} \propto T^3$.
 :::
 
 Near 0 K ice takes in almost no heat. Its atoms take energy in packets of a fixed size, and in the cold a packet is too large to be had. Diamond is so stiff that its packets are large even at room temperature.
@@ -28,13 +28,13 @@ Now add up. Take the step from 200 K to 210 K. In the middle of it $C_{p,\mathrm
 
 $$ S(T) - S(0) = \int_0^{T} \frac{C_{p,\mathrm{m}}}{T}\,\mathrm{d}T. $$ {#eq:why-area}
 
-::: figure fig:why-cp-over-t {fig=p2-04-cp-over-t width=1}
-The entropy of ice as an area. One strip of ten kelvin adds 1.41 J/(mol K), and all of them up to 273 K add 37.95. The corner below 15 K, where theory stands in for a measurement, has 0.30.
-:::
-
 If $C_{p,\mathrm{m}}$ is the same all the way from $T_1$ to $T_2$, you do not need a drawing. The area is
 
 $$ \Delta S = C_{p,\mathrm{m}} \ln \frac{T_2}{T_1}. $$ {#eq:why-warming}
+
+::: figure fig:why-cp-over-t {fig=p2-04-cp-over-t width=1}
+The entropy of ice as an area. One strip of ten kelvin adds 1.41 J/(mol K), and all of them up to 273 K add 37.95. The corner below 15 K, where theory stands in for a measurement, has 0.30.
+:::
 
 ::: example ex:why-water-from-below (Water at 25 °C, from below)
 Three steps lead from ice near 0 K to water at 25 °C. The ice warms up to its melting point, which gives the area \qty{37.95}{J/(mol K)}. It melts, which gives \qty{21.99}{J/(mol K)}, as in @ex:why-ice. The water warms up with $C_{p,\mathrm{m}} = \qty{75.29}{J/(mol K)}$ [@wagman1968], which by @eq:why-warming gives
@@ -46,7 +46,7 @@ $$ \qty{37.95}{J/(mol K)} + \qty{21.99}{J/(mol K)} + \qty{6.59}{J/(mol K)} = \qt
 @fig:why-entropy-steps goes on to the vapour. A gas has far more room than a liquid, so far more ways, and the jump at the boiling point is the largest step of all.
 
 ::: figure fig:why-entropy-steps {fig=p2-04-entropy-steps width=0.8}
-The entropy of one mole of water at normal pressure, from 0 K to 400 K. It grows while the water warms up, and it jumps where the water melts and boils. The jump at 373 K is five times as high as the one at 273 K. The curve does not start at zero, and the next pages say why.
+The entropy of one mole of water at normal pressure, from 0 K to 400 K. It grows while the water warms up, and it jumps where the water melts and boils. The jump at 373 K is five times as high as the one at 273 K. It is computed from the heat at 25 °C, with heat capacities that stay the same. The curve does not start at zero, and the next pages say why.
 :::
 
 ## Something is missing {#sec:why-ice-keeps}
@@ -60,9 +60,9 @@ Then it turns into water and gives out \qty{44.01}{kJ/mol} at 298.15 K, so it lo
 $$ \qty{188.81}{J/(mol K)} + \qty{28.70}{J/(mol K)} - \qty{147.61}{J/(mol K)} = \qty{69.90}{J/(mol K)}. $$
 :::
 
-From below we found 66.53 and from above 69.90. The two should agree, and they differ by \qty{3.37}{J/(mol K)}. The uncertainty of the ice formula is \qty{0.04}{J/(mol K)}, so an error of the measurement is far too small to explain the gap. The way from below counts only what the ice takes in on the way up. If the ice still has more than one arrangement at 0 K, the sum misses it.
+From below we found 66.53 and from above 69.90. The two should agree, and they differ by \qty{3.37}{J/(mol K)}. Can the heater and the thermometer explain that? Giauque and Stout gave about \qty{0.2}{J/(mol K)} as the uncertainty of their sum [@feistel2006, section 4.2], and the gap is about 15 times as large. Or take the 2 percent of @fig:why-ice-heat-capacity and let every value be wrong to the same side. Then the area moves by 0.76, which is still less than a quarter of the gap. The way from below counts only what the ice takes in on the way up. If the ice still has more than one arrangement at 0 K, the sum misses it.
 
-In 1935 Linus Pauling said what the ice keeps. In ice each oxygen atom has four others around it, and on each line between two of them sits one hydrogen atom. It is nearer to one end than to the other. Each oxygen atom has two hydrogen atoms near it, which are its own, and two that are far. Many patterns obey this rule, and @fig:why-residual-entropy shows a piece of one.
+In 1935 Linus Pauling said what the ice keeps [@feistel2006, section 3]. In ice each oxygen atom has four others around it, and on each line between two of them sits one hydrogen atom. It is nearer to one end than to the other. Each oxygen atom has two hydrogen atoms near it, which are its own, and two that are far. Many patterns obey this rule, and @fig:why-residual-entropy shows a piece of one.
 
 ::: figure fig:why-residual-entropy {fig=p2-04-residual-entropy width=1}
 Oxygen atoms are red, hydrogen atoms are white. (a) Each line has one hydrogen atom, and each oxygen atom has two of them near. In real ice the four lines point to the corners of a tetrahedron, but the count is the same. (b) Of the 16 ways to place the atoms on four lines, these six have two near and two far.
@@ -77,9 +77,9 @@ For one mole the entropy is
 $$ S = R \ln\tfrac{3}{2} = \qty{3.37}{J/(mol K)}. $$ {#eq:why-residual}
 :::
 
-This is the entropy that was missing. The count treats the oxygen atoms as if they did not depend on each other. A more careful count gives 3.41 [@iapws2009], and measurements in another laboratory gave $3.4 \pm 0.2$ [@feistel2006, section 3]. So the ice of the laboratory is not the perfect crystal of the third law. When it freezes, the hydrogen atoms stay in one of the many patterns, and in the cold they cannot move to change it. Such an entropy is called a [residual entropy]{.idx}.
+This is the entropy that was missing. The count treats the oxygen atoms as if they did not depend on each other. A more careful count gives 3.41 [@iapws2009]. So the ice of the laboratory is not the perfect crystal of the third law. When it freezes, the hydrogen atoms stay in one of the many patterns, and in the cold they cannot move to change it. Such an entropy is called a [residual entropy]{.idx}.
 
-Look at what has happened here. One number comes from heaters and thermometers. The other comes from drawing dots on lines and counting to six. They agree, and this is a strong reason to trust $S = k_\mathrm{B}\ln W$.
+Is this a fair test of $S = k_\mathrm{B}\ln W$? Our own sum is not a clean one. The people who made the ice formula also gave it the entropy of liquid water from a table, so the formula knew a part of the answer [@feistel2006, table 5]. But in 1974 another laboratory measured the heat again, and between its sum from below and the count from above $3.4 \pm 0.2$ was missing [@feistel2006, section 3]. Pauling's count needs no heater. You draw dots on lines and count to six, and you get 3.37. That is a strong reason to trust the counting of ways.
 
 ## Reading the table {#sec:why-standard-entropies}
 

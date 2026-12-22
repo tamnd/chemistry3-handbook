@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="133.19pt" viewBox="0 0 378.07 133.19">
 <!-- figure p2-04-summary-three-views from figs/P2/p2-04-summary-three-views.py, function summary_three_views; fig:why-summary -->
-<metadata id="m3-figure">{"name": "p2-04-summary-three-views", "source": "figs/P2/p2-04-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:why-summary"], "sha256": "6930825ddfbc6a9e4e2485558d9c384bf525bbaae1d724c74f2544a6d651d1b8", "kind": "three-views", "alt": "Three views of ice that melts in a warm room. What you see: an ice cube in a puddle, and heat from the room. What the particles do: ten molecules in a net of ice above, ten molecules of water below with no fixed places. What the symbols say: the ice gains 21.99, the room loses 20.15, and 1.84 joules per kelvin are left."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-summary-three-views", "source": "figs/P2/p2-04-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:why-summary"], "sha256": "6e2c3583e4c66e1d90dea38c5357dfc6ebe2ec00af954ce5e46cb278dc53b649", "kind": "three-views", "alt": "Three views of ice that melts in a warm room. What you see: an ice cube in a puddle, and heat from the room. What the particles do: ten molecules in a net of ice above, ten molecules of water below with no fixed places. What the symbols say: the ice gains 21.99, the room loses 20.15, and 1.84 joules per kelvin are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

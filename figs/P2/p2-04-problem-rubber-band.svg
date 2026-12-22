@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="135.13pt" viewBox="0 0 378.1 135.13">
 <!-- figure p2-04-problem-rubber-band from figs/P2/p2-04-problem-rubber-band.py, function problem_rubber_band; fig:why-problem-rubber-band -->
-<metadata id="m3-figure">{"name": "p2-04-problem-rubber-band", "source": "figs/P2/p2-04-problem-rubber-band.py", "function": "problem_rubber_band", "labels": ["fig:why-problem-rubber-band"], "sha256": "ab079cacf3e33254d9bcd7f05fa3db031ac23908e1bafd4a0f90b4cf718537c1", "kind": "drawing", "alt": "Left, a rubber band round two pins, above long and thin, below short and thick. Right, a chain of ten arrows of equal length: above all ten point to the right in one line, below five point to the right and five to the left, and the ends meet."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-problem-rubber-band", "source": "figs/P2/p2-04-problem-rubber-band.py", "function": "problem_rubber_band", "labels": ["fig:why-problem-rubber-band"], "sha256": "7affe51e10a398181b60331915ffabc1f1605b29ae2c28da87a21d8e5a4c8ac4", "kind": "drawing", "alt": "Left, a rubber band round two pins, above long and thin, below short and thick. Right, a chain of ten arrows of equal length: above all ten point to the right in one line, below five point to the right and five to the left, and the ends meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

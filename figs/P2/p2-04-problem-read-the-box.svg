@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="135.4pt" viewBox="0 0 378.1 135.4">
 <!-- figure p2-04-problem-read-the-box from figs/P2/p2-04-problem-read-the-box.py, function problem_read_the_box; fig:why-problem-read-the-box -->
-<metadata id="m3-figure">{"name": "p2-04-problem-read-the-box", "source": "figs/P2/p2-04-problem-read-the-box.py", "function": "problem_read_the_box", "labels": ["fig:why-problem-read-the-box"], "sha256": "ade84f27cc145944b5b93c809d90b90acb458e3ead2d4310acc8667cd3a2209b", "kind": "particles", "alt": "Two boxes with an arrow between them. The left box has two molecules of two dark balls with a stripe and six molecules of two white balls. The right box has four molecules, each with one dark ball and three white ones."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-problem-read-the-box", "source": "figs/P2/p2-04-problem-read-the-box.py", "function": "problem_read_the_box", "labels": ["fig:why-problem-read-the-box"], "sha256": "0a1221194807655de8725f5ab3bec1f03e90680aee0bd47bb346535f2750c9ac", "kind": "particles", "alt": "Two boxes with an arrow between them. The left box has two molecules of two dark balls with a stripe and six molecules of two white balls. The right box has four molecules, each with one dark ball and three white ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

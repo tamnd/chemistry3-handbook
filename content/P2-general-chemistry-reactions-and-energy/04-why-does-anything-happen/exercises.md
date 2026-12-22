@@ -30,7 +30,7 @@ Three solids with their packets of energy. A has four packets on four places, B 
 
 1. Write the equation with the smallest whole numbers.
 2. Does the entropy of the system go up or down? Say what in the picture tells you.
-3. The box gives out heat while this happens. Which of the four cases of @fig:why-four-cases is it? Does it need a high or a low temperature?
+3. The box gives out heat while this happens. Give the signs of $\Delta H$ and $\Delta S$. Does the reaction need a high or a low temperature?
 
 ::: figure fig:why-problem-read-the-box {fig=p2-04-problem-read-the-box width=1}
 The same box before and after a reaction. A drawing: real molecules of a gas are much further apart.
@@ -64,9 +64,9 @@ $\Delta G$ of three changes against the temperature. The lines are made up for t
 ## On your own
 
 ::: exercise exr:why-rubber-band {level=2 kind=context}
-Take a wide rubber band. Hold it against your lips, wait, and stretch it fast. It feels warm. Keep it stretched until it has the temperature of the room, then let it get short slowly, with the ends in your hands. It feels cool. Keep the band away from your eyes, and do not let it snap.
+Leave this experiment out if latex gives you a rash or trouble with breathing, and put on safety glasses. Take a wide rubber band without cracks and hold it far from your face, close above your bare knee. Stretch it fast to about three times its length, and not more. Lay it on your knee at once: it feels a little warm. Keep it stretched for a minute in the air. Then let it get short, with the ends in your hands, and lay it on your knee again. It feels cool.
 
-1. The band gets short slowly at the temperature of the room and takes in heat from your lips. Is its entropy larger when it is long or when it is short? Use @eq:why-heat-over-t.
+1. Now let the band get short slowly, so that it keeps the temperature of the room. It takes in heat from the air and from your skin. Is its entropy larger when it is long or when it is short? Use @eq:why-heat-over-t.
 2. @fig:why-problem-rubber-band shows a model: a chain of ten links, and each link points to the left or to the right. In how many ways can the chain be ten links long to the right? In how many ways can its ends meet? Where have you seen this count before?
 3. A weight hangs from a rubber band. You warm the band with a hair dryer. The model says that something unexpected happens. What?
 
@@ -76,11 +76,11 @@ A rubber band, and a chain of ten links as a model of one of its molecules. The 
 :::
 
 ::: exercise exr:why-air-in-half {level=2 kind=estimation}
-Estimate the chance that at this moment all the air of your room is in the half without you.
+Estimate the chance that at this moment all the air of your room is in the left half of it.
 
 1. Guess the volume of the room. One mole of gas fills 24.8 L at 25 °C and 1 bar. How many molecules is that?
 2. Write the chance as a power of ten.
-3. How small must a box be, so that you find all its air in one half once in about a thousand looks? Give the edge of the box in nanometres.
+3. How small must a box be, so that you find all its air in the left half once in about a thousand looks? Give the edge of the box in nanometres.
 :::
 
 ::: exercise exr:why-boiling-water {level=2 kind=data}
@@ -122,10 +122,10 @@ The heat flows of a fridge. The widths of the arrows are to scale for the best p
 :::
 
 ::: exercise exr:why-two-waters {level=2 kind=computation}
-You pour one litre of water at 80 °C into one litre at 20 °C, and no heat gets out. Each kilogram takes 4.18 kJ to warm by one kelvin.
+You pour one kilogram of water at 80 °C into one kilogram at 20 °C, and no heat gets out. Each of them takes 4.18 kJ to warm by one kelvin.
 
 1. What is the temperature at the end? How much does the entropy of the hot water change, and how much that of the cold water?
-2. Show with the numbers that the two litres do not go back to 80 °C and 20 °C.
+2. Show with the numbers that the two kilograms do not go back to 80 °C and 20 °C.
 3. No heat went to the surroundings. Which number of ways has grown?
 :::
 
@@ -150,7 +150,7 @@ $$ \Delta S_\mathrm{mix} = -R\,[\,x\ln x + (1-x)\ln(1-x)\,]. $$
 :::
 
 ::: exercise exr:why-narrow-peak {level=3 kind=computation}
-Section 4.2 used a rule and did not derive it: the number of heads differs from $N/2$ by about $\tfrac12\sqrt N$.
+@sec:why-narrow-peak used a rule and did not derive it: the number of heads differs from $N/2$ by about $\tfrac12\sqrt N$.
 
 1. Compute the chance of exactly $N/2$ heads for $N = 4$, 16 and 64, with the numbers of ways. What happens to this chance each time that $N$ gets four times as large?
 2. The height of the peak falls like $1/\sqrt N$, and the sum over all splits stays 1. What does this say about the width of the peak? And about the width divided by $N$?

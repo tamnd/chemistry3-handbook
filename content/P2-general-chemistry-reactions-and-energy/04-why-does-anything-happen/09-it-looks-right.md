@@ -19,10 +19,20 @@ What would make the entropy of this gas larger? A larger box, because it has mor
 ## Down in energy, so it runs? {#sec:why-not-downhill}
 
 ::: misconception mis:why-heat-decides (What gives out heat runs, and what takes in heat does not)
-*"The cold pack cannot run by itself, because it needs heat."* It runs in your hand. The heat $\Delta H$ is only one part of the balance, and at a high temperature the other part, $T\,\Delta S$, is larger (@sec:why-cold-pack). The opposite mistake is as common. Ammonia forms with 92 kJ of heat for two moles, and above about 460 K the elements win all the same, for gases at 1 bar (@sec:why-four-cases).
+*"The cold pack cannot run by itself, because it needs heat."* It runs in your hand. The heat $\Delta H$ is only one part of the balance, and when it is warm enough the other part, $T\,\Delta S$, is larger. For this salt 25 °C is enough (@sec:why-cold-pack).
 :::
 
 The rule in this mistake is not useless. At room temperature $T\,\Delta S$ is often some tens of kilojoules for each mole and $\Delta H$ is often some hundreds, so the sign of $\Delta H$ is often the sign of $\Delta G$. A rule that is right in most cases is hard to give up. The chemist Berthelot built two volumes on it, and the notes of this chapter tell what became of that.
+
+::: misconception mis:why-heat-helps (Heating helps each reaction to go further)
+*"If little ammonia forms, make it hotter."* Two moles of ammonia form with 92 kJ of heat, and gas disappears. So heating weighs down the wrong side: above about 460 K the elements win, for gases at 1 bar (@sec:why-four-cases). Hot gases do react faster, and this is why the mistake is easy to make. A faster road can lead to a poorer end.
+:::
+
+The next mistake is about the number and not about the sign. You compute $\Delta G^\circ = \qty{-6.72}{kJ/mol}$ for the salt of the cold pack. Will a thermometer in the bag go up or down?
+
+::: misconception mis:why-second-heat (ΔG is a heat that the reaction gives out)
+*"$\Delta G^\circ$ is below zero, so the bag gives out 6.72 kJ for each mole."* The bag gets cold. The thermometer answers to $\Delta H^\circ$, which is +25.69 kJ/mol (@sec:why-cold-pack). $\Delta G$ is the total entropy in another unit, with its sign turned around. As an energy it tells you how much work you could get, and only in a machine that takes it (@sec:why-water-forms).
+:::
 
 ## Must the entropy go up? {#sec:why-may-fall}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352pt" height="167.06pt" viewBox="0 0 352 167.06">
 <!-- figure p2-04-living-balance from figs/P2/p2-04-living-balance.py, function living; fig:why-living-balance -->
-<metadata id="m3-figure">{"name": "p2-04-living-balance", "source": "figs/P2/p2-04-living-balance.py", "function": "living", "labels": ["fig:why-living-balance"], "sha256": "091c957edae67b7469222ea716ea4b6e7c27187122dff79ef44942e5c91a5e81", "kind": "story", "alt": "Left, a person on a chair in a room, with food that goes in and wavy arrows of heat that go out. Right, two bars: the room gains 28.7 kilojoules per kelvin each day, and 40 kilograms of water would lose 48.8 if they froze."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-living-balance", "source": "figs/P2/p2-04-living-balance.py", "function": "living", "labels": ["fig:why-living-balance"], "sha256": "0cb317f55cd1a885dedfee03ca63388b50c203957d19d055120d62e29989e458", "kind": "story", "alt": "Left, a person on a chair in a room, with food that goes in and wavy arrows of heat that go out. Right, two bars: the room gains 28.7 kilojoules per kelvin each day, and 40 kilograms of water would lose 48.8 if they froze."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

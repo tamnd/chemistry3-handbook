@@ -24,7 +24,7 @@ $$ q = C_p\,\Delta T = \qty{836}{J}. $$
 Run the film backward. Now the table and the air lose \qty{836}{J}, and the coffee gains \qty{836}{J} and gets warmer by one kelvin. The energy of the coffee and the room together is the same before and after, in the true film and in the false one.
 :::
 
-The law of conservation of energy allows both films. It is a law about a sum, and the sum has no direction. Yet no cold cup has ever warmed itself on a cool table. Something else forbids it.
+The law of conservation of energy allows both films. It is a law about a sum, and the sum has no direction. Yet no cup of coffee has ever become hotter than the room by itself. Something else forbids it.
 
 ## Downhill is not the rule {#sec:why-downhill}
 
@@ -33,7 +33,7 @@ Here is a better try. Look only at the system, which is the part that changes, a
 The rule is often right. Fuels burn, metals rust, plaster sets and gets warm. But one exception is enough to break a rule, and @fig:why-direction-table has five.
 
 ::: figure fig:why-direction-table {fig=p2-04-direction-table width=1}
-Seven changes that run by themselves, and the energy of the system in kJ for each mole. Two go down, two stay level and three go up. The gas is thin and the dye is dilute, so their zeros are nearly exact. Values for ice from [@feistel2006, table 19] and the others from [@wagman1968].
+Seven changes that run by themselves, and the heat $\Delta H$ that the system takes in, in kJ for each mole. A bar to the left means that the system gives heat out. Two go down, two stay level and three go up. The gas is thin and the dye is dilute, so their zeros are nearly exact. Values for ice from [@feistel2006, table 19] and the others from [@wagman1968].
 :::
 
 Read the figure from the bottom. A wet towel dries in the wind, and each mole of water takes in 44 kJ on the way. The salt of the cold pack is ammonium nitrate, and it takes in 26 kJ. Ice at 25 °C takes in 6.
@@ -59,7 +59,7 @@ Go through the changes once more, and ask what gets spread out.
 - The energy of the coffee spreads from the cup to the table and the air.
 - The energy of a burning gas spreads through the room.
 
-In each case a thing was in one place and is later in more places. The false films gather it again. Nobody has seen 836 J come out of a table and into a cup.
+In each case a thing was in one place and is later in more places. The false films gather it again. Nobody has seen 836 J go from a table into a cup that was hotter than the table.
 
 For ice the two halves disagree. When it melts, the molecules get more places and more ways to turn. But energy that was spread out in the room gets collected in the water. When water freezes, the energy goes out into the freezer and the molecules lose their freedom. So two things count, and they pull in opposite directions. In the next sections we measure both in the same unit, and then we can say which one wins.
 

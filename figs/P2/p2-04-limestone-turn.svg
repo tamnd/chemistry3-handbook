@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.21pt" height="175.25pt" viewBox="0 0 378.21 175.25">
 <!-- figure p2-04-limestone-turn from figs/P2/p2-04-limestone-turn.py, function limestone_turn; fig:why-limestone-turn -->
-<metadata id="m3-figure">{"name": "p2-04-limestone-turn", "source": "figs/P2/p2-04-limestone-turn.py", "function": "limestone_turn", "labels": ["fig:why-limestone-turn"], "sha256": "20fac0db1fb915803a2238cdfd3faf665ecc74caf57af8a997d72463d1e40fb9", "kind": "graph", "alt": "The Gibbs energy of lime burning against the temperature. A straight line falls from 130 kilojoules at 298 kelvin through zero at 1110 kelvin. Ten dots of a better table lie on the line at first and a little above it at the end. A tick marks 1171 kelvin, the measured temperature. A band from 1273 to 1698 kelvin is the inside of kilns."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-limestone-turn", "source": "figs/P2/p2-04-limestone-turn.py", "function": "limestone_turn", "labels": ["fig:why-limestone-turn"], "sha256": "f608597af213f5265423202a1a11b65f8453efc8d21d2e936e883cb9702bcc5c", "kind": "graph", "alt": "The Gibbs energy of lime burning against the temperature. A straight line falls from 130 kilojoules at 298 kelvin through zero at 1110 kelvin. Ten dots of a better table lie on the line at first and a little above it at the end. A tick marks 1171 kelvin, the measured temperature. A band from 1273 to 1698 kelvin is the inside of kilns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

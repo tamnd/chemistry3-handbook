@@ -84,7 +84,7 @@ A flame does no work at all. A fuel cell runs the same reaction with a wire in b
 
 ## How a body stays in shape {#sec:why-living}
 
-A seed becomes a tree, and a child grows. Air, water and food turn into cells in which each molecule has its place. Some say that life breaks the second law. They forget the surroundings.
+A seed becomes a tree, and a child grows. Air, water and food turn into cells. The carbon in the wood of the tree was carbon dioxide in the air before. Now its atoms are tied into large molecules that stay in one place, and that leaves them far fewer ways than a gas has. So the entropy of these atoms went down. Some say that life breaks the second law. They forget the surroundings.
 
 Do the sum for a day of your own. Say that you eat food with 8400 kJ, that your mass stays the same, and that you sit in a room at 20 °C. Then these 8400 kJ leave you as heat in the end, and the room gains
 
@@ -92,11 +92,11 @@ $$ \Delta S_\mathrm{surr} = \frac{\qty{8.40e6}{J}}{\qty{293.15}{K}} = \qty{28.7}
 
 Is this much? Compare it with a drastic change. A body has about 40 kg of water in it, which is 2220 mol. If all of it froze to ice, it would lose $2220 \times \qty{21.99}{J/K} = \qty{48.8}{kJ/K}$. Your room gains more than that every two days. @fig:why-living-balance has the two numbers.
 
+A living thing is not a closed box. It takes in food and gives out heat, and the total entropy goes up all the time. When the food stops, the change runs the other way: the large molecules fall apart into small ones, which have more ways.
+
 ::: figure fig:why-living-balance {fig=p2-04-living-balance width=1}
 A person who eats 8400 kJ in a day and keeps the same mass. The heat gives the room 28.7 kJ/K each day. The second bar is the entropy that 40 kg of water would lose if it froze, 48.8 kJ/K.
 :::
-
-A living thing is not a closed box. It takes in food and gives out heat, and the total entropy goes up all the time. When the food stops, the order does not last.
 
 ## What the sign does not tell you {#sec:why-gibbs-limits}
 

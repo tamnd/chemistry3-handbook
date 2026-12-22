@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="127.16pt" viewBox="0 0 377.86 127.16">
 <!-- figure p2-04-misconception-disorder from figs/P2/p2-04-misconception-disorder.py, function misconception_disorder; fig:why-misconception-disorder -->
-<metadata id="m3-figure">{"name": "p2-04-misconception-disorder", "source": "figs/P2/p2-04-misconception-disorder.py", "function": "misconception_disorder", "labels": ["fig:why-misconception-disorder"], "sha256": "e4b5d14c69fc9ef00db44259ac01de4e609230be114991a82dc6179f304a9aef", "kind": "particles", "alt": "Three boxes, each with 8 by 8 places and 16 particles. In A the particles stand in four rows of four with equal gaps. In B they are scattered by chance. In C they stand on the two diagonals and make a cross."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-misconception-disorder", "source": "figs/P2/p2-04-misconception-disorder.py", "function": "misconception_disorder", "labels": ["fig:why-misconception-disorder"], "sha256": "b1335a45ed95723dedac9c1d6271aa19e3ebf27de0906288b067b9c0435f7993", "kind": "particles", "alt": "Three boxes, each with 8 by 8 places and 16 particles. In A the particles stand in four rows of four with equal gaps. In B they are scattered by chance. In C they stand on the two diagonals and make a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
