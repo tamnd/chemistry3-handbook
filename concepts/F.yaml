@@ -484,6 +484,20 @@
     en: [distillates]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
   prerequisites: [distillation]
+- id: separating-funnel
+  term:
+    en: separating funnel
+  forms:
+    en: [separating funnels]
+  home: F2/08-liquids-from-liquids/03-two-layers
+  prerequisites: []
+- id: extraction
+  term:
+    en: extraction
+  forms:
+    en: [extractions]
+  home: F2/08-liquids-from-liquids/04-many-small-portions
+  prerequisites: [separating-funnel]
 
 # F3 Measurement and Statistics for Chemists
 - id: measurand
