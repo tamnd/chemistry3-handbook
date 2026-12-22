@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="84.59pt" viewBox="0 0 377.67 84.59">
 <!-- figure f3-13-ball-to-cell from figs/F3/f3-13-ball-to-cell.py, function ball_to_cell; fig:con-ball-to-cell -->
-<metadata id="m3-figure">{"name": "f3-13-ball-to-cell", "source": "figs/F3/f3-13-ball-to-cell.py", "function": "ball_to_cell", "labels": ["fig:con-ball-to-cell"], "sha256": "77458fead33977ba80ee80a94f4abebdd0aefc8beff35fe237a347e95d916763", "kind": "drawing", "alt": "Five square pictures in a row, each 100 times larger than the one before. In 200 millimetres there is the whole ball. In 2 millimetres and in 20 micrometres there is only a straight edge. In 200 nanometres the edge has a thin skin. In 2 nanometres there are rows of atoms, and a square of 0.543 nanometres is marked, with eight atoms."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-ball-to-cell", "source": "figs/F3/f3-13-ball-to-cell.py", "function": "ball_to_cell", "labels": ["fig:con-ball-to-cell"], "sha256": "9918b98f3a0da0e05dc518341962148b3f9d70689f927b71fd47939ed2d7a75b", "kind": "drawing", "alt": "Five square pictures in a row, each 100 times larger than the one before. In 200 millimetres there is the whole ball. In 2 millimetres and in 20 micrometres there is only a straight edge. In 200 nanometres the edge has a thin skin. In 2 nanometres there are rows of atoms, and a square of 0.543 nanometres is marked, with eight atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -50,4 +50,4 @@ The answers: 4.19 cm³. Then 2 mol. The brackets hold the standard uncertainty i
 
 ## Predict
 
-Two balls are cut from the same crystal of silicon. The same people measure both, with the same instruments. Each ball gives a value of $N_\mathrm{A}$ with an uncertainty of 14 parts in a thousand million. You take the mean of the two. How large is its uncertainty: 14, 10 or 7? Write down your choice. The answer is in the second section.
+Two balls are cut from the same crystal of silicon. The same people measure both, with the same instruments. Each ball gives a value of $N_\mathrm{A}$ with an uncertainty of 14 parts in a thousand million. You take the mean of the two. How large is its uncertainty: 14, 10 or 7? Write down your choice. @sec:the-doubts-of-a-perfect-ball has the answer.
