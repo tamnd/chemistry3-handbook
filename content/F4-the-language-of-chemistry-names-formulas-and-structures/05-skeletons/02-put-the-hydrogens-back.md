@@ -8,7 +8,7 @@ A drawing without hydrogens is of use only if you can put them back, each one, w
 
 Put your finger on a corner and count the lines that end there. A double line stands for two bonds, so it counts as two. What is missing to four bonds is hydrogen, and there is nothing else that it could be, because every other atom has its letter in the drawing.
 
-::: law law:ske-hidden-hydrogens (Hidden hydrogens) {lean="none: a rule of counting that rests on the four bonds of carbon, and those are a fact of experience"}
+::: law law:ske-hidden-hydrogens (Hidden hydrogens) {evidence=lab:ske-hidden lean="none: a rule of counting that rests on the four bonds of carbon, and those are a fact of experience"}
 A carbon without a letter and without a charge has
 $$ \text{hidden hydrogens} = 4 - \text{lines}, $$ {#eq:ske-hidden}
 where a double line counts as two and a triple line as three.
@@ -20,7 +20,7 @@ where a double line counts as two and a triple line as three.
 A corner with one to four lines, and the hydrogens that it hides. The dotted ends mean that the molecule goes on there. In the lower row one of the lines is double.
 :::
 
-How far can you trust the rule? It has the same limits as the four bonds of carbon. Carbon monoxide breaks it, and so do a few molecules that live for a tiny part of a second, in which a carbon has only three bonds and one lone electron. A careful writer gives such a carbon its letter or its dot. When a drawing shows a bare corner, the rule holds.
+How far can you trust the rule? It has the same limits as the four bonds of carbon. Carbon monoxide breaks it, and so do a few molecules that live for a tiny part of a second, in which a carbon has only three bonds and one lone electron. A careful writer gives such a carbon its letter or its dot. When a drawing shows a bare corner, the rule holds. You can test it with real substances in @lab:ske-hidden, where 36 formulas stand beside the counts of rings and double bonds. That tests the sum over a whole molecule, and not each corner.
 
 ::: example ex:ske-caffeine (The ten hydrogens of caffeine)
 *Carbons.* On the skeleton of @fig:ske-count-hidden there are three ends and five corners without a letter. That gives 8 carbons.

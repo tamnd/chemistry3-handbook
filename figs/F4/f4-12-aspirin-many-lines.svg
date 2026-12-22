@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure f4-12-aspirin-many-lines from figs/F4/f4-12-aspirin-many-lines.py, function many_lines; fig:smi-many -->
-<metadata id="m3-figure">{"name": "f4-12-aspirin-many-lines", "source": "figs/F4/f4-12-aspirin-many-lines.py", "function": "many_lines", "labels": ["fig:smi-many"], "sha256": "98133824f2a3db87545e41a8c5c196a4d2c7b1f30946c1321daa939338b17d1f", "kind": "graph", "alt": "Five rows of small squares, one square for each line. Ethanol has 4, acetic acid 12, toluene 12, paracetamol 72 and aspirin 304. The squares of aspirin fill a field four rows high and 76 wide."}</metadata>
+<metadata id="m3-figure">{"name": "f4-12-aspirin-many-lines", "source": "figs/F4/f4-12-aspirin-many-lines.py", "function": "many_lines", "labels": ["fig:smi-many"], "sha256": "2b25e2dcb610eef7d58bdeabe6c91bdcff74b1f659b5876da7d1a1aaccb333c5", "kind": "graph", "alt": "Five rows of small squares, one square for each line. Ethanol has 4, acetic acid 12, toluene 12, paracetamol 72 and aspirin 304. The squares of aspirin fill a field four rows high and 76 wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
