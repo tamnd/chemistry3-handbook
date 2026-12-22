@@ -100,7 +100,7 @@ Six metals that use their Latin name when the complex is negative. The symbol of
 The ending gives you a quick check. If the name of the metal ends in -ate, the complex is negative, and somewhere there must be a positive ion. If it does not, the complex is positive or has no charge.
 
 ::: pitfall
-The -ate of *ferrate* has nothing to do with oxygen here. In Chapter 3 sulfate and nitrate were ions with oxygen, and *ferrate* alone can be such an ion too. With ligands in front of it, the ending only says: this complex is negative.
+The -ate of *ferrate* has nothing to do with oxygen here. In Chapter 3 sulfate and nitrate were ions with oxygen, and *ferrate* with nothing in front of it can be such an ion too. With ligands in front of it, the ending only says: this complex is negative.
 :::
 
 ## Ferro and ferri {#sec:cpx-ferro}
@@ -139,5 +139,5 @@ Do not spend much time on this. A formula with another order is the same substan
 1. Name $\ce{[CoBr(NH3)5]SO4}$ and $\ce{K2[PtCl4]}$.
 2. What are the formula and the charge of the hexaaquairon(III) ion, and how many nitrate ions go with it in a salt?
 3. A student writes "dichloridotetraamminecobalt(III) chloride". Which rule was broken?
-4. Which of these three complexes are negative, and how can you see it from the name alone: tetrachloridocuprate(II), diamminesilver(I), tetrahydroxidozincate(II)?
+4. Which of these three complexes are negative, and how can you see it from nothing but the name: tetrachloridocuprate(II), diamminesilver(I), tetrahydroxidozincate(II)?
 :::

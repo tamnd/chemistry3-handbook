@@ -58,7 +58,7 @@ This book writes the newer form. You have to be able to read both, since a searc
 
 ## Twice two {#sec:cpx-bis}
 
-The counting words are those of Section 3.2: di, tri, tetra, penta, hexa. Six water molecules are *hexaaqua*, and four chlorides are *tetrachlorido*. One ligand alone gets no word.
+The counting words are those of Section 3.2: di, tri, tetra, penta, hexa. Six water molecules are *hexaaqua*, and four chlorides are *tetrachlorido*. A single ligand gets no word.
 
 What do you do when the name of the ligand has a counting word in it already? The molecule in the last box of @fig:cpx-twelve is ethane-1,2-diamine. The *di* is a part of its name, and it says that there are two amine groups. Two such molecules would be "diethane-1,2-diamine", and a reader would have to guess which *di* counts what. @fig:cpx-bis has the way out.
 
