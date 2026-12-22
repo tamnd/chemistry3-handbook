@@ -32,7 +32,7 @@ Each metal has a name. The place where electrons are given, by oxidation, is the
 
 ## What the bridge is for {#sec:ele-the-bridge}
 
-Take the bridge out while the lamp shines. It goes dark at once. The wire is still there, the zinc is still there, and so are the copper ions. Why does it stop?
+The teacher takes the bridge out while the lamp shines. It goes dark at once. The wire is still there, the zinc is still there, and so are the copper ions. Why does it stop?
 
 Count charge. For each atom of zinc that steps into the left beaker, two plus charges come in. On the right a $\ce{Cu^2+}$ becomes metal, and its sulfate stays behind with two minus. After a moment the left beaker is plus and the right one is minus. The plus holds the electrons back, and the minus pushes new ones away. How long can that go on?
 

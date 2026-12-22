@@ -8,7 +8,7 @@ You cannot pour the air on a kitchen scale. But this section will let you weigh 
 
 ## One litre of six gases
 
-Fill a bottle of exactly one litre with one gas after another, and weigh the gas each time. Every measurement is at the same temperature, 25 °C, and at the same pressure, \qty{1}{bar}, close to the pressure of the air at the sea. @fig:mol-one-litre has the masses on the left [@webbook2026].
+A laboratory fills a bottle of exactly one litre with one gas after another, and weighs the gas each time. Every measurement is at the same temperature, 25 °C, and at the same pressure, \qty{1}{bar}, close to the pressure of the air at the sea. @fig:mol-one-litre has the masses on the left [@webbook2026].
 
 ::: figure fig:mol-one-litre {fig=p1-02-one-litre width=1}
 One litre of six gases at 25 °C and \qty{1}{bar}. Left: its mass. Right: its amount in moles, which is the mass divided by the molar mass. The masses come from equations that NIST has fitted to measurements [@webbook2026].

@@ -2,7 +2,7 @@
 title: Counting electrons that you cannot see
 ---
 
-Before the lamp, look at the same two metals with no wire at all. Put a strip of zinc into a blue solution of copper sulfate. A teacher does this in a tray and with gloves, because copper sulfate harms water life and must not go down the sink. Then wait. In a few minutes the grey strip turns dark, and a brown layer grows on it, as in @fig:ele-zinc-in-copper. The blue gets weaker. After some hours the liquid can be nearly clear, with brown crumbs on the floor of the beaker.
+Before the lamp, look at the same two metals with no wire at all. A teacher puts a strip of zinc into a blue solution of copper sulfate, in a tray and with gloves and glasses, because copper sulfate harms the eyes and water life and must not go down the sink. In a few minutes the grey strip turns dark, and a brown layer grows on it, as in @fig:ele-zinc-in-copper. The blue gets weaker. After some hours the liquid can be nearly clear, with brown crumbs on the floor of the beaker.
 
 ::: figure fig:ele-zinc-in-copper {fig=p2-11-zinc-in-copper width=1}
 Zinc in a solution of copper sulfate. The brown coat is copper metal, and the blue fades because the copper ions leave the water. A drawing, not a photograph.
@@ -94,7 +94,7 @@ Nitrogen can have nine different oxidation numbers, one for each whole step from
 
 Life depends on this ladder. The ammonium ion $\ce{NH4+}$ is on the same step as ammonia, −3. Plants take up nitrogen as $\ce{NH4+}$ or $\ce{NO3-}$, and the air offers $\ce{N2}$, in the middle. To get off the middle step costs a great deal of energy or a good catalyst.
 
-Do all reactions move electrons? No. Pour a solution of table salt into one of silver nitrate, and white silver chloride falls out: $\ce{Ag+ + Cl- -> AgCl}$. Silver has +1 before and after, chlorine −1 before and after. Ions found each other, and no electron changed its owner. When you meet a new equation, this is the first thing to test, and it takes a minute.
+Do all reactions move electrons? No. When a solution of table salt meets one of silver nitrate, white silver chloride falls out: $\ce{Ag+ + Cl- -> AgCl}$. Silver has +1 before and after, chlorine −1 before and after. Ions found each other, and no electron changed its owner. When you meet a new equation, this is the first thing to test, and it takes a minute.
 
 ## What the number is not {#sec:ele-not-a-charge}
 

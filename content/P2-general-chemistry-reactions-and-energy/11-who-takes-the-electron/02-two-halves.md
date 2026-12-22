@@ -2,7 +2,7 @@
 title: Two halves of one deed
 ---
 
-Hang a copper wire in a solution of silver nitrate. In an hour the wire has a fur of silver needles, and the water turns blue. Copper now plays the part that zinc had before: it gives, and silver takes. Write it down in the same way as last time:
+In a school laboratory a copper wire hangs in a solution of silver nitrate. In an hour the wire has a fur of silver needles, and the water turns blue. Copper now plays the part that zinc had before: it gives, and silver takes. Write it down in the same way as last time:
 
 <!-- chb:allow Q003 the text shows an equation whose charge is not balanced yet -->
 $$ \ce{Cu + Ag+ -> Cu^2+ + Ag} \qquad \text{(wrong)} $$

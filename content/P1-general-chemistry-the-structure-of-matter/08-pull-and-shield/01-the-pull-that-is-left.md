@@ -54,7 +54,7 @@ This is far above the shared value. So each electron feels the whole pull of bot
 Three guesses for helium. Blue arrows are the pull of the nucleus, and brown arrows are the push of the other electron. Only the picture in the middle fits the measured price. The arrows of the push are longer than they should be, so that you can see them.
 :::
 
-The wrong picture has a true part. After sodium has lost one electron, the ten others *are* held more tightly. But no piece of pull was handed round. There is one electron fewer to push. The force between a proton and an electron does not ask who else is there.
+The wrong picture has a true part. After sodium has lost one electron, the ten others *are* held more tightly. An electron in 2p costs 38.0 eV in the atom and 47.3 eV in $\ce{Na+}$ [@kramida2024]. But no piece of pull was handed round. Deep inside the atom the force on it hardly changes, since the electron in 3s was outside and did next to nothing there. The difference lies on the way out. In the atom the leaving electron passes the one in 3s, and from there on this one hides a proton too. In $\ce{Na+}$ nobody is there to hide it. The pull stays stronger for the rest of the way, so the whole trip costs more.
 
 ## First road: from the price {#sec:pul-first-road}
 
@@ -121,7 +121,7 @@ What is left for an outer electron of chlorine. The bars are to scale. The large
 Read the results as a story. From one element to the next in a row, a proton pulls with 1 and the new electron hides only 0.35. So 0.65 is left over at each step, and the pull on the outer shell gets stronger and stronger. Then the row is full, and the next electron begins a new shell. All the others are now below it, and the pull drops back to 2.20. Try it in @fig:pul-shield-slider, step by step from neon to sodium.
 
 ::: figure fig:pul-shield-slider {fig=p1-08-shield-slider width=1 interactive=shield-slider}
-Sodium and magnesium by the rules of Slater. The numbers in the discs count the electrons in each shell. Below, there is one box for each proton: brown boxes are hidden from the outer electron, and green ones are left. The discs are not to scale.
+Sodium and magnesium by the rules of Slater. The numbers in the discs count the electrons in each shell. Below, there is one box for each proton: brown boxes are hidden from the outer electron, and green ones are left. The pale strip in magnesium is the 0.35 that the second electron of the same shell hides. The discs are not to scale.
 :::
 
 ## Two roads, two numbers {#sec:pul-two-roads}

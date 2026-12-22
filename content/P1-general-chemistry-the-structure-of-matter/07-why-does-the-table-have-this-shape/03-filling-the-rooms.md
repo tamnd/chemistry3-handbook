@@ -14,7 +14,7 @@ You have most of the list already. The ridges of the last section began in the o
 The rooms in the order in which they fill, for the first 36 elements. The heights show the order and are not to scale.
 :::
 
-One step is a surprise. After 3p you expect 3d, for it has the same number 3. But potassium, element 19, begins 4s. How do we know? From its price. The new electron of potassium is held by only 4.34 eV, and it sits in 4s. Light can lift it from there to 3d, and that costs 2.67 eV more [@kramida2024]. So in a potassium atom 3d lies higher than 4s, and it is empty. This answers the question at the start of the chapter. You take the electron from *4s*. The trap was 3d: there is no electron in it that you could take.
+One step is a surprise. After 3p you expect 3d, for it has the same number 3. But potassium, element 19, begins 4s. How do we know? From its price. The new electron of potassium is held by only 4.34 eV, and it sits in 4s. The lines of its light also tell where 3d lies: an electron in 3d has 2.67 eV more [@kramida2024]. So in a potassium atom 3d lies higher than 4s, and it is empty. This answers the question at the start of the chapter. You take the electron from *4s*. The trap was 3d: there is no electron in it that you could take.
 
 ::: model mod:per-filling (The rule of n plus l) {lean="none: an order found in measured spectra, and not a theorem"}
 The electrons fill the subshells in the order of growing $n + \ell$. Of two subshells with the same sum, the one with the smaller $n$ comes first. Here $n$ is the number in the name, and $\ell$ is 0 for s, 1 for p, 2 for d and 3 for f.
@@ -74,7 +74,7 @@ Now the two small steps back in @fig:per-ridges-against-z have an explanation. I
 
 An electron with no partner in its room is called *unpaired*. Carbon has two, nitrogen has three and oxygen has two again. You can test this with a magnet, because an unpaired electron is itself a tiny magnet and a pair is not. Chapter 12 does it with liquid oxygen.
 
-In the moving form of @fig:per-fill-the-boxes you add the electrons yourself. You can also do it wrong on purpose. Pair the electrons too early, or put the last one a floor too high. These atoms are not impossible. They have too much energy, and they lose it as light within a short time. That light is what the lamps and the spectra of Chapter 5 are made of. So the rules of this section do not say what an atom may do. They say where it ends up when you leave it in peace.
+In the moving form of @fig:per-fill-the-boxes you add the electrons yourself. You can also do it wrong on purpose. Pair the electrons too early, or put the last one a floor too high. These atoms are not impossible. They have too much energy. An electron on a floor that is too high falls down within a tiny part of a second in most cases, and it gives the energy away as light. The lamps and the spectra of Chapter 5 are made of such light. Electrons that are paired too early can wait much longer. An oxygen atom with two full rooms in 2p and an empty one keeps its extra energy for about two minutes, if no other atom hits it [@kramida2024]. So the rules of this section do not say what an atom may do. They say where it ends up when you leave it in peace.
 
 ::: figure fig:per-fill-the-boxes {fig=p1-07-fill-the-boxes width=1 interactive=fill-the-boxes}
 Carbon, oxygen and iron in boxes, in the order of filling. In the moving figure you add the electrons and choose how, and it tells you when a rule is broken.

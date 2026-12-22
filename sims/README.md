@@ -42,6 +42,7 @@ When a simulation is merged, it gets a row in this table.
 | `P2/both-ways` | P2, how far | molecules that change from A to B and back, one by one, by the direct method of Gillespie; its output is simulated | the ratio kf/kb and the variance of the binomial law within four standard errors, as many changes one way as the other at rest |
 | `P2/mixture` | P2, how far | the mixture at which reactions stop, from K and the amounts at the start, by bisection on the extent (`chem/eq`) | the part of N2O4 that splits to 1 part in 10⁹ from both sides, HI and ammonia against formulas, two reactions, a solid |
 | `P2/busy-enzymes` | P2, the way over the hill | single enzymes that bind, let go and convert at random, by the direct method of Gillespie, and a reaction that can go back; its output is simulated | the saturation formula within 3 percent, the same end with and without enzymes for three values of K, the rate equations |
+| `P2/titrate` | P2, the mixture that refuses to change | a base that runs into a mixture of acids: the pH from `ph-solver`, the buffer capacity, the steps and the indicator | pH = pKa half way, the capacity from the formula and from the slope to 1 part in 10⁴, the same pH from `chem/eq` |
 
 ## Shared packages
 
