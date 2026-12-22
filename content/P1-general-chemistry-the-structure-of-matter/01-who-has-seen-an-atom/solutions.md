@@ -33,3 +33,18 @@ title: Solutions
 4. The room of an atom does not change, because it is the same metal with the same density. The thickness is twice as many atoms, about 130,000.
 5. They say no. The room of an atom of gold has an edge of 257 pm and that of aluminium 255 pm. So the atoms of gold are not closer together. Each one is about seven times as heavy.
 :::
+
+::: answer chk:to-see-with-a-needle
+1. It becomes $10 \times 10 = 100$ times smaller.
+2. The crests of a light wave are about 1600 atoms apart, so the wave passes an atom without a trace. The current through the needle changes ten times for each 0.1 nm, so it feels a height much smaller than one atom.
+3. Only every second atom is bright. The spots are second neighbours. The bond goes to the dark atom between them, and it is 0.142 nm long.
+4. From the computer. The machine writes down heights, and a person chooses the paint. A yellow like that of the metal helps the reader to remember which element it is.
+5. The picture shows how the atoms stand in a pattern. The grains of Perrin do not. The grains show how many molecules are in a mole, and that they move without rest. The picture has nothing to say about that.
+:::
+
+::: answer chk:what-one-atom-is-not
+1. One atom has a mass and a size. The melting point, the density of a metal, the hardness and the smell need many. A smell is what we notice when many molecules reach the nose.
+2. For example: "In your drawing the molecules melt. But one molecule has no melting. In ice each stays at its place in a pattern. In water the same molecules, with the same shape, move past each other."
+3. The room of each atom. The atoms move more strongly and keep a larger distance. The atoms themselves stay as they are.
+4. The room is ten times as wide as the molecule. So the molecules must be about 10 cm apart, and then a page of this book has space for a few of them.
+:::
