@@ -92,7 +92,7 @@ So decalin, a solvent for resins [@wikipediadecalin2026], is bicyclo[4.4.0]decan
 
 ## An oxygen in the cage {#sec:rin-oxa}
 
-Eucalyptus oil consists mostly of one substance, eucalyptol, which is also in mouthwashes and in medicines for a cough. These products are strongly diluted. The pure liquid is harmful when somebody swallows it [@wikipediaeucalyptol2026]. To read its name you need one more part. It is 1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane, and @fig:rin-eucalyptol shows it.
+Eucalyptus oil consists mostly of one substance, eucalyptol, which is also in mouthwashes and in medicines for a cough. These products are strongly diluted. The pure liquid is harmful when somebody swallows it [@wikipediaeucalyptol2026], and so is the oil. Small children have been poisoned by it, so a bottle of eucalyptus oil belongs where no child can reach it [@sitaraman2019]. To read its name you need one more part. It is 1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane, and @fig:rin-eucalyptol shows it.
 
 ::: figure fig:rin-eucalyptol {fig=f4-10-eucalyptol width=1}
 Eucalyptol. The frame is bicyclo[2.2.2]octane, and *2-oxa* puts an oxygen atom at place 2 instead of a carbon.
