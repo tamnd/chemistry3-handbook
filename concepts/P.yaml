@@ -496,6 +496,14 @@
     en: [net ionic equations]
   home: P2/02-a-kitchen-of-solutions/04-what-falls-out
   prerequisites: [precipitate, chemical-equation]
+- id: absorbance
+  term:
+    en: absorbance
+    vi: độ hấp thụ
+  forms:
+    en: [absorbances]
+  home: P2/02-a-kitchen-of-solutions/06-light-as-a-meter
+  prerequisites: [amount-concentration]
 - id: enthalpy
   term:
     en: enthalpy

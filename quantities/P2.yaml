@@ -20,6 +20,26 @@
   dim: 1
   unit: 1
   home: P2/02-a-kitchen-of-solutions
+- symbol: I
+  name: intensity of light
+  dim: M T^-3
+  unit: W/m^2
+  home: P2/02-a-kitchen-of-solutions
+- symbol: A
+  name: absorbance
+  dim: 1
+  unit: 1
+  home: P2/02-a-kitchen-of-solutions
+- symbol: l
+  name: length of the way of the light in the liquid
+  dim: L
+  unit: m
+  home: P2/02-a-kitchen-of-solutions
+- symbol: \varepsilon
+  name: molar absorption coefficient
+  dim: L^2 N^-1
+  unit: m^2/mol
+  home: P2/02-a-kitchen-of-solutions
 - symbol: \xi
   name: extent of reaction
   dim: N

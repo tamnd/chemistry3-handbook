@@ -43,3 +43,11 @@ title: Solutions
 4. The hydroxide is \qty{3.00}{mmol}. Half of this is acid, \qty{1.50}{mmol} in 20.0 mL, so \qty{0.0750}{mol/L}.
 5. Carbon dioxide from the air. In water it makes a weak acid, which takes the few free hydroxide ions.
 :::
+
+::: answer chk:light-as-a-meter
+1. 1.40, because absorbances add. The part that comes through is $10^{-1.40} = 0.040$, which is $0.20 \times 0.20$.
+2. It doubles. The light passes twice as many molecules.
+3. The blue one. A dye changes the number of the light that it takes.
+4. The steps are 0.30, 0.28, 0.23 and 0.17, so the line bends. Use the first three points, and dilute the darker glasses before you measure them.
+5. The titration for the vinegar, which has no colour. The meter for the drink. Each molecule of the dye takes much red light, so the meter sees a millionth of a mole in a litre. A titre for so little dye would be far less than a drop.
+:::
