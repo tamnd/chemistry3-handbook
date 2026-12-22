@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="106.69pt" viewBox="0 0 377.76 106.69">
-<!-- figure p1-04-opening from figs/P1/p1-04-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "p1-04-opening", "source": "figs/P1/p1-04-opening.py", "function": "opening", "labels": [], "sha256": "6fe2e58eaad8f7fcb774607bf940c4663f551a05f90a1b639d5435cf18762b29", "kind": "story", "alt": "Left: a gun fires a shell at a thin sheet of tissue paper, and an arrow shows the shell coming back to the gun. Right: three round screens of the same size, with one dot for each flash of light. At 22.5 degrees from the beam there are 825 dots, at 60 degrees 14, and at 150 degrees, behind the source side of the foil, one dot."}</metadata>
+<!-- figure p1-04-opening from figs/P1/p1-04-opening.py, function opening; fig:nuc-opening -->
+<metadata id="m3-figure">{"name": "p1-04-opening", "source": "figs/P1/p1-04-opening.py", "function": "opening", "labels": ["fig:nuc-opening"], "sha256": "6fe2e58eaad8f7fcb774607bf940c4663f551a05f90a1b639d5435cf18762b29", "kind": "story", "alt": "Left: a gun fires a shell at a thin sheet of tissue paper, and an arrow shows the shell coming back to the gun. Right: three round screens of the same size, with one dot for each flash of light. At 22.5 degrees from the beam there are 825 dots, at 60 degrees 14, and at 150 degrees, behind the source side of the foil, one dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

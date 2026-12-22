@@ -80,7 +80,7 @@
     vi: đồng vị
   forms:
     en: [isotopes]
-  home: P1/04-what-is-inside
+  home: P1/04-what-is-inside/05-atoms-of-one-element
   prerequisites: [atomic-nucleus]
   first_met: S13
 - id: mass-number
@@ -88,14 +88,14 @@
     en: mass number
   forms:
     en: [mass numbers]
-  home: P1/04-what-is-inside
+  home: P1/04-what-is-inside/05-atoms-of-one-element
   prerequisites: [atomic-nucleus, proton-number]
 - id: mass-spectrum
   term:
     en: mass spectrum
   forms:
     en: [mass spectra]
-  home: P1/04-what-is-inside
+  home: P1/04-what-is-inside/05-atoms-of-one-element
   prerequisites: [isotope, ion]
 - id: energy-level
   term:
