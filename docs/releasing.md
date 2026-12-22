@@ -11,6 +11,8 @@ The release v0.1.0 has no book, because no chapter was on main. A chapter now co
 
 The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com from a workstation.
 
+**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes, runs CI on the result, moves main to it, tags it and waits for the books. When CI is red, it stops, and main has a fault to repair. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release.
+
 ## When to release
 
 - **Patch** `v0.x.y`: about once a day, on a day when a chapter, a figure set or a fix for readers was merged (D18). A patch takes main as it is. It does not wait for an open pull request, for a page budget or for the last small fix. On a day with nothing new for readers there is no patch.
@@ -29,7 +31,9 @@ The Vietnamese files come only when every file of the volume is translated, no t
 
 The plan also asks for a second copy of each file with the version in its name (D4). `chb release` does not write that copy yet. The version is on the title page.
 
-## Steps
+## Steps for a release by a person
+
+A minor release takes these steps. So does a patch whose notes need the hand of a person.
 
 1. Pick the version. Read the last tag with `git tag --sort=-v:refname | head -1`.
 2. Make a branch from main, join the change notes, and open a pull request with the result:

@@ -1,0 +1,35 @@
+name: Release
+
+# The patch release of the day (docs/releasing.md). When the text, the figures or the data of a book changed since the last tag, this workflow
+# joins the change notes, runs CI on the result, moves main to it, tags it and starts the workflow Books, which builds the PDF and the EPUB.
+# On a day with nothing new for readers it does nothing. A minor release is made by a person.
+
+on:
+  schedule:
+    - cron: "17 22 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: write # the commit of the release and its tag
+      actions: write # starts CI and Books: an event made with this token starts no workflow by itself
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the version comes from the tags
+          persist-credentials: true # it pushes the release
+      - name: Release
+        run: scripts/patch-release.sh

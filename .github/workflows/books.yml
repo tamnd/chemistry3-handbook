@@ -35,7 +35,7 @@ permissions: {}
 
 concurrency:
   group: books-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref_type == 'branch' }}
+  cancel-in-progress: false # else a day with many merges never gives a draft; GitHub keeps only the newest run that waits
 
 env:
   PANDOC_VERSION: "3.14"
