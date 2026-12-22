@@ -1,0 +1,12 @@
+key: pachucki2010
+type: article
+authors: [Krzysztof Pachucki]
+title: "Born-Oppenheimer potential for H2"
+journal: Physical Review A
+volume: 82
+number: 3
+year: 2010
+pages: "032509"
+doi: 10.1103/PhysRevA.82.032509
+open: true
+note: The energy of two hydrogen atoms at many distances, calculated to more than ten digits. We read the preprint, arXiv:1007.0322. It is the check of the curve in P1, Chapter 9.

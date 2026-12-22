@@ -1,0 +1,50 @@
+# P1, chapter 9. Two hydrogen atoms at a distance d of their nuclei: the energy, the force, and what it costs to part them.
+# The curve is calculated, from data/P1/pachucki-2010/extract/h2-curve.csv. The still picture is
+# figs/P1/p1-09-valley-of-two-atoms.py, and the smooth line through the points is the one of figs/P1/_p1_09.py.
+inputs:
+  - key: d
+    label: {en: "Distance of the nuclei, <var>d</var> (pm)", vi: "Khoảng cách hai hạt nhân, <var>d</var> (pm)"}
+    min: 40
+    max: 400
+    step: 2
+    start: 200
+readout:
+  - key: energy
+    label: {en: "Energy <var>E</var>", vi: "Năng lượng <var>E</var>"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: part
+    label: {en: "To part them from here", vi: "Để tách chúng từ đây"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: force
+    label: {en: "Force on each atom", vi: "Lực lên mỗi nguyên tử"}
+    unit: "nN"
+    digits: 1
+say:
+  far:
+    en: "At {d} pm the atoms hardly notice each other. Bring them closer."
+    vi: "Ở {d} pm, hai nguyên tử gần như chưa tác dụng lên nhau. Hãy đưa chúng lại gần."
+  pull:
+    en: "At {d} pm the ground goes down to the left: the atoms pull on each other. You must pay {part} kJ/mol to part them."
+    vi: "Ở {d} pm, đường cong dốc xuống về bên trái: hai nguyên tử hút nhau. Phải tốn {part} kJ/mol để tách chúng."
+  floor:
+    en: "The floor of the valley. There is no force here, and it costs the most to part the atoms: {part} kJ/mol."
+    vi: "Đáy thung lũng. Ở đây không có lực, và tách hai nguyên tử tốn nhiều năng lượng nhất: {part} kJ/mol."
+  push:
+    en: "At {d} pm the atoms are too close and push each other apart. The ground goes down to the right."
+    vi: "Ở {d} pm, hai nguyên tử quá gần nên đẩy nhau ra. Đường cong dốc xuống về bên phải."
+# The values come from a second program (numpy, the same points). A polynomial of the sixth degree through the seven
+# nearest points gives the same numbers to 0.1 kJ/mol and 0.1 nN: -273.8 and 34.2 at 50 pm, -458.1 and 0.1 at 74 pm,
+# -299.5 and 7.4 at 120 pm, -58.2 and 2.4 at 200 pm.
+checks:
+  - in: {d: 50}
+    out: {energy: -273.73572589565606, part: 273.73572589565606, force: 34.268370163024116, say: push}
+  - in: {d: 74}
+    out: {energy: -458.0872661554187, part: 458.0872661554187, force: 0.08209668731951635, say: floor}
+  - in: {d: 120}
+    out: {energy: -299.46314752303806, part: 299.46314752303806, force: 7.357825978449267, say: pull}
+  - in: {d: 200}
+    out: {energy: -58.16737552102779, part: 58.16737552102779, force: 2.4471693386704843, say: pull}
+  - in: {d: 350}
+    out: {energy: -0.8918264598670597, part: 0.8918264598670597, force: 0.03993789443435889, say: far}
