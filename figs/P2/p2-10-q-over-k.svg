@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.4pt" height="109.24pt" viewBox="0 0 373.4 109.24">
 <!-- figure p2-10-q-over-k from figs/P2/p2-10-q-over-k.py, function q_over_k; fig:sto-q-over-k -->
-<metadata id="m3-figure">{"name": "p2-10-q-over-k", "source": "figs/P2/p2-10-q-over-k.py", "function": "q_over_k", "labels": ["fig:sto-q-over-k"], "sha256": "daf14a4197b84c81c854f99aa5a78c371550cc1d8286096b5ac08ed09b260a91", "kind": "graph", "alt": "A flat log axis of the saturation ratio from 0.001 to 10000. The part below 1 is pale blue and says the solid dissolves, the part above 1 is sand and says the solid can form. Points: the Amazon 0.0015, the Mississippi 0.62, water over silver chloride 1, urine of people with stones 1.5, tap water with a drop of silver nitrate 1600."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-q-over-k", "source": "figs/P2/p2-10-q-over-k.py", "function": "q_over_k", "labels": ["fig:sto-q-over-k"], "sha256": "786fc40eb85828b2c28f8def892a3d79fed379dfc81af263127f1382a3cf5610", "kind": "graph", "alt": "A flat log axis of the saturation ratio from 0.001 to 10000. The part below 1 is pale blue and says the solid dissolves, the part above 1 is sand and says the solid can form. Points: the Amazon 0.0015, the Mississippi 0.62, water over silver chloride 1, urine of people with stones 1.5, tap water with a drop of silver nitrate 1600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

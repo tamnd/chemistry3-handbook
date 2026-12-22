@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.1pt" height="94.1pt" viewBox="0 0 375.1 94.1">
 <!-- figure p2-10-tagged-crystal from figs/P2/p2-10-tagged-crystal.py, function tagged; fig:sto-tagged-crystal -->
-<metadata id="m3-figure">{"name": "p2-10-tagged-crystal", "source": "figs/P2/p2-10-tagged-crystal.py", "function": "tagged", "labels": ["fig:sto-tagged-crystal"], "sha256": "7a4a874002372b17bd6650aab4b12142f490a6f9fecfda670ce10690001bbef4", "kind": "graph", "alt": "Left: two drawings with 5 ions in the water over a layer of 15 ions. At the start all 5 in the water are marked and none in the layer. At the end 1 in the water and 4 in the layer are marked. Right: the marked ions against the time. Those in the water fall from 100 to 25, those in the layer rise from 0 to 75."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-tagged-crystal", "source": "figs/P2/p2-10-tagged-crystal.py", "function": "tagged", "labels": ["fig:sto-tagged-crystal"], "sha256": "5b800dab56cb3c299ad90bded5b5e6b84603eeb26c1091979d0c5a4d4ac414df", "kind": "graph", "alt": "Left: two drawings with 5 ions in the water over a layer of 15 ions. At the start all 5 in the water are marked and none in the layer. At the end 1 in the water and 4 in the layer are marked. Right: the marked ions against the time. Those in the water fall from 100 to 25, those in the layer rise from 0 to 75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

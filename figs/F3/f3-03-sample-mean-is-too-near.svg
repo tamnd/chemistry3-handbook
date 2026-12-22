@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.55pt" height="171.65pt" viewBox="0 0 305.55 171.65">
 <!-- figure f3-03-sample-mean-is-too-near from figs/F3/f3-03-sample-mean-is-too-near.py, function too_near; fig:sca-sample-mean-is-too-near -->
-<metadata id="m3-figure">{"name": "f3-03-sample-mean-is-too-near", "source": "figs/F3/f3-03-sample-mean-is-too-near.py", "function": "too_near", "labels": ["fig:sca-sample-mean-is-too-near"], "sha256": "eb0315dfc73639a9a998508278473de151dcaa12a7ac46de5ee05ed81846e2c1", "kind": "graph", "alt": "A curve like a bowl. Across is the value from which the distances are measured, up is the sum of the five squares. The lowest point is at the mean of the five results, 0.069 percent, with the sum 18. At the mean of all 100 results, 0.0678 percent, the sum is 25.7."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-sample-mean-is-too-near", "source": "figs/F3/f3-03-sample-mean-is-too-near.py", "function": "too_near", "labels": ["fig:sca-sample-mean-is-too-near"], "sha256": "316c56d68ab9a646e2a660294f0c632b2fe666f36f02d6528d3eeb04f4e447d6", "kind": "graph", "alt": "A curve like a bowl. Across is the value from which the distances are measured, up is the sum of the five squares. The lowest point is at the mean of the five results, 0.069 percent, with the sum 18. At the mean of all 100 results, 0.0678 percent, the sum is 25.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

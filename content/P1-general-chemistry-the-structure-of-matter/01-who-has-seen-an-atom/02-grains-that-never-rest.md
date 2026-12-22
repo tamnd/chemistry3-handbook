@@ -79,6 +79,14 @@ $$ 2 \times \qty{6.0}{\micro m} = \qty{12}{\micro m}. $$
 
 The grain needs half a minute for 6 µm and ten days for a millimetre. Kicks are a quick way to go nowhere far. This is why nobody waits for sugar to spread through a cup of tea. We stir.
 
+::: simulation sim:ato-random-walk (Ten thousand coins) {sim=random-walk}
+The program lets 10,000 walkers throw a coin for each step. After every step it writes the mean place and the mean square of the place, beside the law.
+
+- Let them walk four times as long with `-steps 400`. Guess the typical distance first.
+- Take only 100 walkers with `-walkers 100`. How far from the law is the mean square now?
+- Bend the coin a little with `-right 0.55`. Now the mean place moves too. Which one wins after many steps, the drift or the spread?
+:::
+
 ## Does the real grain obey?
 
 A law for coins is one thing. We measured the middle track of @fig:ato-brownian-track with a ruler on the scan of the page, 32 dots, and took the distance between dots that are one interval apart, two apart, and so on. @fig:ato-root-of-time has the result.

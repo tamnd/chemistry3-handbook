@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.36pt" height="91.99pt" viewBox="0 0 310.36 91.99">
 <!-- figure p2-05-n2o4-3d from figs/P2/p2-05-n2o4-3d.py, function n2o4_3d; fig:far-n2o4-3d -->
-<metadata id="m3-figure">{"name": "p2-05-n2o4-3d", "source": "figs/P2/p2-05-n2o4-3d.py", "function": "n2o4_3d", "labels": ["fig:far-n2o4-3d"], "sha256": "c156a6c103affe78b65b89a43b13872e461e1544adc762081918295b5da8772e", "kind": "molecule-3d", "alt": "Balls and sticks. Left: N2O4, two nitrogen atoms with two oxygen atoms each, all six in one plane, with a long bond between the nitrogen atoms. Right: two bent molecules NO2 apart from each other."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-n2o4-3d", "source": "figs/P2/p2-05-n2o4-3d.py", "function": "n2o4_3d", "labels": ["fig:far-n2o4-3d"], "sha256": "dae82d2a59f74cb33349d79e3fd72de78d9b90055f5a6c5b966f19729cfd450a", "kind": "molecule-3d", "alt": "Balls and sticks. Left: N2O4, two nitrogen atoms with two oxygen atoms each, all six in one plane, with a long bond between the nitrogen atoms. Right: two bent molecules NO2 apart from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -42,8 +42,8 @@
 <path fill="#0353c9" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 71.91 -32.12 C 71.91 -27.5 68.17 -23.76 63.55 -23.76 C 58.93 -23.76 55.19 -27.5 55.19 -32.12 C 55.19 -36.74 58.93 -40.48 63.55 -40.48 C 68.17 -40.48 71.91 -36.74 71.91 -32.12 Z M 71.91 -32.12 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 19.79 -45.3 L 16.44 -53.97 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 55.42 -33.37 L 30.93 -37.14 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 68.54 -26.08 L 72.71 -16.84 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 64.74 -24.38 L 68.91 -15.11 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 68.91 -15.11 L 64.74 -24.38 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 72.71 -16.84 L 68.54 -26.08 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
 <path fill="#0353c9" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 31.01 -38.44 C 31.01 -33.69 27.17 -29.85 22.42 -29.85 C 17.68 -29.85 13.83 -33.69 13.83 -38.44 C 13.83 -43.18 17.68 -47.03 22.42 -47.03 C 27.17 -47.03 31.01 -43.18 31.01 -38.44 Z M 31.01 -38.44 " transform="matrix(0.998, 0, 0, -0.998, 2.159, 2.281)"/>
 <path fill="#c30503" d="M 84.79 10.96 C 84.79 6.17 80.9 2.28 76.11 2.28 C 71.31 2.28 67.42 6.17 67.42 10.96 C 67.42 15.76 71.31 19.65 76.11 19.65 C 80.9 19.65 84.79 15.76 84.79 10.96 Z M 84.79 10.96 "/>
 <g clip-path="url(#clip-0)">

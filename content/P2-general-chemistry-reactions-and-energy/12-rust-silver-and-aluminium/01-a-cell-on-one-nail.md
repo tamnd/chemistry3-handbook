@@ -91,6 +91,14 @@ And the place matters. Look at the iron after the drop has gone, in @fig:cor-whe
 The iron in section after the drop has gone. The dashed line is the old surface. The depth is drawn much too large.
 :::
 
+::: simulation sim:cor-rust-drop (A drop in the computer) {sim=rust-drop}
+The program puts a drop on iron and follows its oxygen, the two currents and the ions for six hours. It prints where the iron goes and where most rust falls. The film in basic water is a number that you choose.
+
+- Take the film away with `-film 1`. In salt water the iron now goes everywhere at nearly the same speed. So it takes both to make a pit: thin water at the rim, and something that protects the rim.
+- Put tap water in place of salt water with `-salt 0.003`. How much of the lost iron still comes from the middle?
+- Make the drop twice as wide with `-radius 8 -height 2`. Guess first where the ring will be.
+:::
+
 ::: estimate est:cor-how-fast (How fast can a wet sheet rust?)
 Let a sheet of steel be under a film of still water, 1 mm thick, and let the iron use all oxygen that comes through. The oxygen falls from $\qty{0.28}{mol/m^3}$ to zero over $\qty{1.0e-3}{m}$, so the flow of oxygen to the metal is
 $$ \frac{\qty{2.0e-9}{m^2/s} \times \qty{0.28}{mol/m^3}}{\qty{1.0e-3}{m}} = \qty{5.6e-7}{mol/(m^2 s)}. $$

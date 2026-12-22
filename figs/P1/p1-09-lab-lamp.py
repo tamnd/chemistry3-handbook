@@ -40,7 +40,7 @@ def tester(c, left, right, lit):
     led(c, 8.0, y + 1.35, lit)
     c.path([(8.22, y + 0.4), (9.75, y + 0.4), (9.75, right[1]), right], color=RED, width=1.1)
     c.label((0.45, y + 0.3), "-", pos="above", gap=1)
-    c.label((5.2, y - 0.25), "+", pos="below", gap=1)
+    c.label((5.2, y + 0.3), "+", pos="above", gap=1)
 
 
 def strip(c, p, q, w=0.3):
@@ -79,8 +79,8 @@ def lab_lamp(*panels):
             strip(c, (7.9, 2.45), (4.4, 0.95))
             c.text((2.6, 7.6), "two cells", pos="below", gap=2)
             c.text((6.2, 7.9), "100 Ω", pos="below", gap=2)
-            c.text((7.3, 10.2), "red LED", pos="left", gap=2)
-            c.text((7.6, 9.1), "long leg", pos="left", gap=2)
+            c.text((7.3, 10.75), "red LED", pos="left", gap=2)
+            c.text((7.6, 9.75), "long leg", pos="left", gap=2)
             c.text((5.0, 2.6), "strips touch", pos="above", gap=0, color=MARK)
         else:
             tester(c, (1.9, 2.4), (8.0, 2.4), False)

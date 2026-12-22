@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="193.69pt" viewBox="0 0 374.68 193.69">
 <!-- figure p2-09-ratio-fails from figs/P2/p2-09-ratio-fails.py, function ratio_fails; fig:buf-ratio-fails -->
-<metadata id="m3-figure">{"name": "p2-09-ratio-fails", "source": "figs/P2/p2-09-ratio-fails.py", "function": "ratio_fails", "labels": ["fig:buf-ratio-fails"], "sha256": "37d8a62541b2dabfc2791a693ffd1d7a5201924f88ab4b7260f4065875c374d7", "kind": "graph", "alt": "Two graphs. (a) The exact pH of two ethanoate buffers against the concentration of the acid, from 0.1 to ten to the minus 7 moles in a litre. With equal partners it stays at 4.76 down to 0.001 and then climbs towards 7; with ten times more base it leaves 5.76 near 0.0001. (b) Sixteen measured phosphate mixtures: the pH falls from 7.00 at 0.004 mol/kg to 6.63 at 0.09, below a dashed line at 7.19."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-ratio-fails", "source": "figs/P2/p2-09-ratio-fails.py", "function": "ratio_fails", "labels": ["fig:buf-ratio-fails"], "sha256": "9c8efc1da86190421a7a738a24a16f40f2cd53aed80a0a5bc4f2d3c23a630883", "kind": "graph", "alt": "Two graphs. (a) The exact pH of two ethanoate buffers against the concentration of the acid, from 0.1 to ten to the minus 7 moles in a litre. With equal partners it stays at 4.76 down to 0.001 and then climbs towards 7; with ten times more base it leaves 5.76 near 0.0001. (b) Sixteen measured phosphate mixtures: the pH falls from 7.00 at 0.004 mol/kg to 6.63 at 0.09, below a dashed line at 7.19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

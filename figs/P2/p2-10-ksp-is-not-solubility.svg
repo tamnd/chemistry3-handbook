@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.63pt" height="186.71pt" viewBox="0 0 375.63 186.71">
 <!-- figure p2-10-ksp-is-not-solubility from figs/P2/p2-10-ksp-is-not-solubility.py, function ksp_not_s; fig:sto-ksp-not-s -->
-<metadata id="m3-figure">{"name": "p2-10-ksp-is-not-solubility", "source": "figs/P2/p2-10-ksp-is-not-solubility.py", "function": "ksp_not_s", "labels": ["fig:sto-ksp-not-s"], "sha256": "cf5c9a147b08a4cb4f13a58737bda04e74ca72c2009c54abe14b28590d3d9627", "kind": "graph", "alt": "Points on log axes, solubility product from 10 to the minus 17 to 10 to the minus 4, solubility from 10 to the minus 9 to 10 to the minus 1. Seven salts of type one to one lie on a steep line, five of type one to two on a flatter line above it. A dashed line from calcium fluoride falls to silver chloride, which is further right."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-ksp-is-not-solubility", "source": "figs/P2/p2-10-ksp-is-not-solubility.py", "function": "ksp_not_s", "labels": ["fig:sto-ksp-not-s"], "sha256": "5274b74a3098e18f038f1fb828973324f53086b6f315e6447cb76afee15c797a", "kind": "graph", "alt": "Points on log axes, solubility product from 10 to the minus 17 to 10 to the minus 4, solubility from 10 to the minus 9 to 10 to the minus 1. Seven salts of type one to one lie on a steep line, five of type one to two on a flatter line above it. A dashed line from calcium fluoride falls to silver chloride, which is further right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

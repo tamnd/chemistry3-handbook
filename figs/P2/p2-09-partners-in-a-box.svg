@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.22pt" viewBox="0 0 378.1 118.22">
 <!-- figure p2-09-partners-in-a-box from figs/P2/p2-09-partners-in-a-box.py, function partners_in_a_box; fig:buf-partners-in-a-box -->
-<metadata id="m3-figure">{"name": "p2-09-partners-in-a-box", "source": "figs/P2/p2-09-partners-in-a-box.py", "function": "partners_in_a_box", "labels": ["fig:buf-partners-in-a-box"], "sha256": "758b935cf22478911187f9fa42e4d2b938e304465d6ee279aebcf593afc68a30", "kind": "particles", "alt": "Three boxes with 20 particles each. In the middle ten molecules of the acid HA and ten ions A minus. At the left eleven HA and nine A minus, at the right nine HA and eleven A minus. The particle that has changed has a coloured edge."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-partners-in-a-box", "source": "figs/P2/p2-09-partners-in-a-box.py", "function": "partners_in_a_box", "labels": ["fig:buf-partners-in-a-box"], "sha256": "3abde783d77460f48a229a9b8a939f6f0394de31874bdd981640aa0d170bb69d", "kind": "particles", "alt": "Three boxes with 20 particles each. In the middle ten molecules of the acid HA and ten ions A minus. At the left eleven HA and nine A minus, at the right nine HA and eleven A minus. The particle that has changed has a coloured edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.63pt" height="141.51pt" viewBox="0 0 373.63 141.51">
 <!-- figure p2-10-ksp-hyperbola from figs/P2/p2-10-ksp-hyperbola.py, function hyperbola; fig:sto-hyperbola -->
-<metadata id="m3-figure">{"name": "p2-10-ksp-hyperbola", "source": "figs/P2/p2-10-ksp-hyperbola.py", "function": "hyperbola", "labels": ["fig:sto-hyperbola"], "sha256": "e007c833c1a923d7f69204214dadde74d170b4dc90f05ad24bf86fa541aa4f04", "kind": "graph", "alt": "A map with calcium on the flat axis from 0 to 400 and carbonate on the upright axis from 0 to 160 micromoles in a litre. A falling curve separates a pale area below from a sand area above. From a point above it an arrow goes down and left to the curve. From a point below it an arrow goes up and right. A dot marks the point of the curve with 58 of both."}</metadata>
+<metadata id="m3-figure">{"name": "p2-10-ksp-hyperbola", "source": "figs/P2/p2-10-ksp-hyperbola.py", "function": "hyperbola", "labels": ["fig:sto-hyperbola"], "sha256": "3ef1c79e31fb3f8a3850648aaba309dea5475dbf275d5d8847fda362a85e5894", "kind": "graph", "alt": "A map with calcium on the flat axis from 0 to 400 and carbonate on the upright axis from 0 to 160 micromoles in a litre. A falling curve separates a pale area below from a sand area above. From a point above it an arrow goes down and left to the curve. From a point below it an arrow goes up and right. A dot marks the point of the curve with 58 of both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

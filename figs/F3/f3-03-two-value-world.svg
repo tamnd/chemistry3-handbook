@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="147.24pt" viewBox="0 0 377.47 147.24">
 <!-- figure f3-03-two-value-world from figs/F3/f3-03-two-value-world.py, function two_value_world; fig:sca-two-value-world -->
-<metadata id="m3-figure">{"name": "f3-03-two-value-world", "source": "figs/F3/f3-03-two-value-world.py", "function": "two_value_world", "labels": ["fig:sca-two-value-world"], "sha256": "1447851c24c28a8dd7a6430030c93eda4b35a9597cedc08cc9f99d0afe5b2f42", "kind": "drawing", "alt": "A table with a row for each of the four samples of two: 0 and 0, 0 and 1, 1 and 0, 1 and 1. The sums of the squares are 0, one half, one half and 0. Divided by N, which is 2, they are 0, one quarter, one quarter, 0, with the average one eighth. Divided by N minus 1, which is 1, the average is one quarter, the right value."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-two-value-world", "source": "figs/F3/f3-03-two-value-world.py", "function": "two_value_world", "labels": ["fig:sca-two-value-world"], "sha256": "472383a1dd2bcfb5c53c034cb3c94384defde6e49083c5a34bcd9e52bda4552d", "kind": "drawing", "alt": "A table with a row for each of the four samples of two: 0 and 0, 0 and 1, 1 and 0, 1 and 1. The sums of the squares are 0, one half, one half and 0. Divided by N, which is 2, they are 0, one quarter, one quarter, 0, with the average one eighth. Divided by N minus 1, which is 1, the average is one quarter, the right value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

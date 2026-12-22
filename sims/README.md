@@ -44,6 +44,8 @@ When a simulation is merged, it gets a row in this table.
 | `P2/busy-enzymes` | P2, the way over the hill | single enzymes that bind, let go and convert at random, by the direct method of Gillespie, and a reaction that can go back; its output is simulated | the saturation formula within 3 percent, the same end with and without enzymes for three values of K, the rate equations |
 | `P2/titrate` | P2, the mixture that refuses to change | a base that runs into a mixture of acids: the pH from `ph-solver`, the buffer capacity, the steps and the indicator | pH = pKa half way, the capacity from the formula and from the slope to 1 part in 10⁴, the same pH from `chem/eq` |
 | `P2/cave-drip` | P2, when does a stone dissolve | water that takes up CO2, dissolves limestone and leaves a part of it in a cave: the balance of the charges by bisection in pH | a published table of pH and calcium, the same mixture from `chem/eq`, charge and carbon balance |
+| `P2/rust-drop` | P2, rust, silver and aluminium | a drop of salt water on iron: oxygen in radius and height, the voltage along the metal, two ions and the rust, with implicit steps | the Bessel function below a tight cover, the exact long drop and film, balances of current, iron and ions |
+| `P2/glass-of-sea` | P2, one glass of sea water | the pH and all forms of the carbon in sea water from two measured numbers, by bisection | the check values of the guide, 339 cruises near Hawaii, 400 random waters |
 
 ## Shared packages
 

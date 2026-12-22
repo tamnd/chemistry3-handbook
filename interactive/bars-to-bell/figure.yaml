@@ -1,0 +1,40 @@
+# F3, chapter 3. All ways in which n coins can fall, as shares, against the distance from the mean in units of the
+# standard deviation, with the bell curve on top. The shares are exact: the number of ways with k heads divided by 2^n.
+# The still picture is figs/F3/f3-03-bars-to-bell.py.
+inputs:
+  - key: n
+    label: {en: "Number of coins", vi: "Số đồng xu"}
+    min: 1
+    max: 60
+    step: 1
+    start: 10
+readout:
+  - key: s
+    label: {en: "Standard deviation, <var>s</var> (heads)", vi: "Độ lệch chuẩn, <var>s</var> (mặt ngửa)"}
+    digits: 2
+  - key: one
+    label: {en: "Within one <var>s</var>", vi: "Trong vòng một <var>s</var>"}
+    unit: "%"
+    digits: 1
+  - key: two
+    label: {en: "Within two <var>s</var>", vi: "Trong vòng hai <var>s</var>"}
+    unit: "%"
+    digits: 1
+say:
+  few:
+    en: "With so few coins the heap is a staircase. Add coins and compare it with the curve."
+    vi: "Ít đồng xu như vậy thì đống chỉ là vài bậc thang. Hãy thêm đồng xu rồi so với đường cong."
+  some:
+    en: "The staircase follows the curve. The shares still jump, because a whole step is inside the limit or outside."
+    vi: "Các bậc thang bám theo đường cong. Các phần trăm vẫn nhảy, vì cả một bậc nằm trong hoặc nằm ngoài giới hạn."
+  many:
+    en: "The bars nearly fill the curve. The bell has 68.3 percent within one s and 95.4 within two."
+    vi: "Các cột gần như lấp đầy đường cong. Đường cong chuông có 68.3 phần trăm trong vòng một s và 95.4 trong vòng hai s."
+# By hand for 10 coins: s = sqrt(10)/2 = 1.58; 672 of 1024 ways are within one s and 1002 within two.
+checks:
+  - in: {n: 2}
+    out: {s: 0.7071067811865476, one: 50.0, two: 100.0, say: few}
+  - in: {n: 10}
+    out: {s: 1.5811388300841898, one: 65.625, two: 97.8515625, say: some}
+  - in: {n: 50}
+    out: {s: 3.5355339059327378, one: 67.77636796424531, two: 96.71608624357316, say: many}

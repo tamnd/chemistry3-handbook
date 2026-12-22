@@ -70,3 +70,28 @@ assert [round(ethanoate(10, 0, e, v), 2) for e, v in ((0, 100), (-1, 101), (1, 1
 assert [round(ethanoate(0, 10, e, v), 2) for e, v in ((0, 100), (-1, 101), (1, 101))] == [8.88, 5.71, 12.00]
 assert [round(ph_of(e / 101, []), 2) for e in (-1, 1)] == [2.00, 12.00]
 assert round(ph_of(0, [(0.0174, (LACTIC,))]), 1) == 2.8
+
+
+def titrate(v, ks, conc=0.1, volume=25.0, base=0.1):
+    """The pH of `volume` mL of an acid with `conc` mol/L after `v` mL of sodium hydroxide with `base` mol/L. `ks` has
+    the acid constants, the first proton first; an empty `ks` is a strong acid."""
+    total = volume + v
+    n = conc * volume
+    return ph_of(base * v / total - (0 if ks else n / total), [(n / total, ks)] if ks else [])
+
+
+assert [round(titrate(v, (KA,)), 2) for v in (0, 12.5, 24.95, 25, 25.05, 50)] == [2.88, 4.76, 7.46, 8.73, 10.00, 12.52]
+assert [round(titrate(v, ()), 2) for v in (0, 12.5, 24.95, 25, 25.05, 50)] == [1.00, 1.48, 4.00, 7.00, 10.00, 12.52]
+
+
+# The blood at 37 °C (cc2333, rocktaeschel2003): pK' = 6.105, and 0.0307 mmol of CO2 dissolve in a litre for each mmHg.
+PK_BLOOD, S_MMHG, KPA = 6.105, 0.0307, 0.133322
+S_KPA = S_MMHG / KPA                                   # 0.230 mmol/(L kPa)
+
+
+def blood(hco3, kpa):
+    """The pH of blood with `hco3` mmol/L of hydrogencarbonate over carbon dioxide of `kpa` kilopascal."""
+    return PK_BLOOD + math.log10(hco3 / (S_KPA * kpa))
+
+
+assert round(S_KPA, 3) == 0.230 and round(blood(24, 40 * KPA), 2) == 7.40 and round(40 * KPA, 2) == 5.33

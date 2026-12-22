@@ -1,0 +1,49 @@
+# P1, chapter 6. Electrons land one by one behind two slits that are 50 nm wide and 280 nm apart, as in the experiment of
+# Bach and co-authors (2013). The chance of a place goes with the square of the sum of the waves from the open slits.
+# A dot is in a bright half when its extra way is less than a quarter of a wavelength from a whole number.
+inputs:
+  - key: n
+    label: {en: "Electrons that have landed", vi: "Số electron đã đến màn"}
+    min: 1
+    max: 4000
+    step: 1
+    start: 7
+  - key: slits
+    label: {en: "Open slits", vi: "Số khe mở"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: bright
+    label: {en: "Dots in the bright halves", vi: "Số chấm ở các nửa sáng"}
+    unit: ""
+    digits: 0
+  - key: dark
+    label: {en: "Dots in the dark halves", vi: "Số chấm ở các nửa tối"}
+    unit: ""
+    digits: 0
+say:
+  few:
+    en: "A handful of dots, by chance. Nobody can say where the next one will be. Send more."
+    vi: "Mới có ít chấm, rơi ngẫu nhiên. Không ai nói được chấm tiếp theo ở đâu. Hãy gửi thêm."
+  maybe:
+    en: "Is that a pattern? With so few dots you can be wrong. Send more."
+    vi: "Đã thành hình chưa? Với ít chấm như vậy ta có thể nhầm. Hãy gửi thêm."
+  two:
+    en: "Stripes. Each electron came alone, and it made one dot. Now close one slit."
+    vi: "Đã có các vân. Mỗi electron đến một mình và để lại một chấm. Bây giờ hãy đóng một khe."
+  one:
+    en: "With one slit open there are no stripes. The dark halves get about as many dots as the bright ones."
+    vi: "Khi chỉ mở một khe thì không có vân. Các nửa tối nhận số chấm gần bằng các nửa sáng."
+# The counts below are from this program. For very many dots the share in the bright halves is 82 percent with two slits
+# (1/2 + 1/pi, and a little more for the middle), and 50 percent with one slit.
+checks:
+  - in: {n: 7, slits: 2}
+    out: {bright: 7, dark: 0, say: few}
+  - in: {n: 209, slits: 2}
+    out: {bright: 178, dark: 31, say: maybe}
+  - in: {n: 4000, slits: 2}
+    out: {bright: 3290, dark: 710, say: two}
+  - in: {n: 4000, slits: 1}
+    out: {bright: 2031, dark: 1969, say: one}

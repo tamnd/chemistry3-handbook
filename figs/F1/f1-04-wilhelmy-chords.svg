@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.88pt" height="193.11pt" viewBox="0 0 299.88 193.11">
 <!-- figure f1-04-wilhelmy-chords from figs/F1/f1-04-wilhelmy-chords.py, function wilhelmy_chords; fig:slo-wilhelmy-chords -->
-<metadata id="m3-figure">{"name": "f1-04-wilhelmy-chords", "source": "figs/F1/f1-04-wilhelmy-chords.py", "function": "wilhelmy_chords", "labels": ["fig:slo-wilhelmy-chords"], "sha256": "88202a775fd33a15d797a7ea779b5340063f6ab9003835a851f3fa0433778878", "kind": "graph", "alt": "The readings of the angle against the time, with four straight lines through them. The slopes are minus 0.200 degrees per minute at the start, minus 0.167 at 60 minutes, minus 0.113 at 240 and minus 0.044 at 450. A dashed line at minus 18.54 degrees is the end of the reaction."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-wilhelmy-chords", "source": "figs/F1/f1-04-wilhelmy-chords.py", "function": "wilhelmy_chords", "labels": ["fig:slo-wilhelmy-chords"], "sha256": "0599f742baad819951515f9f4bf2ebf2f23adfd05fe5a7a3b1ed72cacde77604", "kind": "graph", "alt": "The readings of the angle against the time, with four straight lines through them. The slopes are minus 0.200 degrees per minute at the start, minus 0.167 at 60 minutes, minus 0.113 at 240 and minus 0.044 at 450. A dashed line at minus 18.54 degrees is the end of the reaction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

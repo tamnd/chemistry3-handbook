@@ -1,0 +1,37 @@
+# F3, chapter 3. The mean of the first N results of the magnesium in a rod, with the band s/sqrt(N) about the mean of all 100.
+# The results are those of data/F3/youden-sp672 (Youden 1984, Table 6), spot after spot, in thousandths of a percent in
+# figure.js. The still picture is figs/F3/f3-03-running-mean.py.
+inputs:
+  - key: n
+    label: {en: "Number of results, <var>N</var>", vi: "Số kết quả, <var>N</var>"}
+    min: 1
+    max: 100
+    step: 1
+    start: 4
+readout:
+  - key: mean
+    label: {en: "Mean so far", vi: "Trung bình đến lúc này"}
+    unit: "%"
+    digits: 4
+  - key: band
+    label: {en: "<var>s</var>/√<var>N</var>", vi: "<var>s</var>/√<var>N</var>"}
+    unit: "%"
+    digits: 4
+say:
+  out:
+    en: "The mean is outside the band. That happens, most of all with few results."
+    vi: "Trung bình nằm ngoài dải. Chuyện này vẫn xảy ra, nhất là khi có ít kết quả."
+  in:
+    en: "The mean is inside the band. The band gets narrower as N grows, but more and more slowly."
+    vi: "Trung bình nằm trong dải. Dải hẹp dần khi N tăng, nhưng càng về sau càng hẹp chậm."
+  end:
+    en: "All 100 results are in. The mean is 0.0678 percent, and the band is ten times narrower than for one result."
+    vi: "Đã có đủ 100 kết quả. Trung bình là 0.0678 phần trăm, và dải hẹp hơn mười lần so với khi chỉ có một kết quả."
+# By hand for N = 4: 76 + 67 + 71 + 66 = 280 thousandths, so the mean is 0.070; the band is 0.003036/2 = 0.001518.
+checks:
+  - in: {n: 4}
+    out: {mean: 0.07, band: 0.0015177734889094499, say: out}
+  - in: {n: 20}
+    out: {mean: 0.06765, band: 0.0006787689391297106, say: in}
+  - in: {n: 100}
+    out: {mean: 0.06776, band: 0.00030355469778189, say: end}

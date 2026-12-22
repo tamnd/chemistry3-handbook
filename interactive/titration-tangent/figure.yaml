@@ -1,0 +1,47 @@
+# F1, chapter 4. The titration of 25.0 mL of ethanoic acid (0.0966 mol/L, pKa 4.76) with sodium hydroxide (0.100 mol/L), and
+# the tangent at the volume of the slider. The still picture is figs/F1/f1-04-titration-slope.py.
+inputs:
+  - key: volume
+    label: {en: "Volume of the base (mL)", vi: "Thể tích bazơ (mL)"}
+    min: 1.0
+    max: 34.0
+    step: 0.1
+    start: 12.0
+readout:
+  - key: pH
+    label: {en: "pH", vi: "pH"}
+    unit: ""
+    digits: 2
+  - key: slope
+    label: {en: "Slope of the pH", vi: "Độ dốc của pH"}
+    unit: "1/mL"
+    digits: 2
+say:
+  start:
+    en: "There is hardly any ethanoate yet. The pH still rises a little faster."
+    vi: "Hầu như chưa có ion etanoat. pH vẫn còn tăng nhanh hơn một chút."
+  buffer:
+    en: "The curve is almost flat. Acid that is left catches the hydroxide."
+    vi: "Đường cong gần như nằm ngang. Phần axit còn lại bắt lấy hiđroxit."
+  near:
+    en: "The acid runs out, and the slope grows from drop to drop."
+    vi: "Axit sắp hết, và độ dốc tăng lên sau từng giọt."
+  leap:
+    en: "The leap. Here the curve is steepest, and the equivalence point is at 24.15 mL."
+    vi: "Bước nhảy. Ở đây đường cong dốc nhất, và điểm tương đương ở 24,15 mL."
+  after:
+    en: "All the acid has reacted. More base changes the pH less and less."
+    vi: "Toàn bộ axit đã phản ứng. Thêm bazơ làm pH thay đổi ngày càng ít."
+# The pH solves the charge balance h - Kw/h + 0.1 v/(25 + v) - (0.0966 x 25/(25 + v)) Ka/(Ka + h) = 0. The slope is its
+# derivative; a difference quotient with steps of 0.00001 mL gives the same to eight digits.
+checks:
+  - in: {volume: 5.0}
+    out: {pH: 4.178974289729025, slope: 0.10874623505197696, say: buffer}
+  - in: {volume: 12.0}
+    out: {pH: 4.755072765091555, slope: 0.07187037195414558, say: buffer}
+  - in: {volume: 23.5}
+    out: {pH: 6.318307613244908, slope: 0.6865941902482879, say: near}
+  - in: {volume: 24.2}
+    out: {pH: 10.008188222921657, slope: 8.629946447558448, say: leap}
+  - in: {volume: 30.0}
+    out: {pH: 12.02679327362197, slope: 0.06634207825851911, say: after}
