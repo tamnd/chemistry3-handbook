@@ -21,7 +21,7 @@ Nobody can say. If the 12 stands for the ion, it is 2.7 mg/L of nitrogen, far be
 :::
 
 ::: misconception mis:usi-new-mole ("Since 2019 a mole is a different amount")
-On a shelf stands a bottle with a solution of 1.000 mol/L, made in 2018. A colleague wants to throw it away, since the mole has been defined anew. What do you say?
+On a shelf stands a bottle with a solution of 1.000 mol/L, made in 2018. A colleague says that it must be thrown away, since the mole has been defined anew. What do you say?
 
 Compare the two numbers. In 2014 the best value for a mole of atoms was $6.022\,140\,857\times10^{23}$, and the fixed number is $6.022\,140\,76\times10^{23}$. They differ by 16 parts in a billion, and the old value was uncertain by 12. The label on the bottle has four digits. It would notice a change of one part in a thousand, and that is about 60,000 times more. What is new is the reason why the number holds, and not the amount in the bottle (@sec:usi-mole).
 :::

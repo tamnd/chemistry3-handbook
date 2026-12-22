@@ -79,7 +79,7 @@ Two ways to fix a unit. (a) Ten thumb widths along a ruler. (b) A cup on the sca
 | Water in one cup, g | 230 | 314 | | |
 | Pot, mL | 2720 | 2740 | | |
 
-In the program the table was 120.0 cm long, the thumbs had 20.4 and 17.9 mm, and a thumb came out wider or narrower by typically 0.7 mm each time. The pot took 2750 mL.
+@fig:usi-lab-two-people has the table of this run in three stages. In the program the table was 120.0 cm long, the thumbs had 20.4 and 17.9 mm, and a thumb came out wider or narrower by typically 0.7 mm each time. The pot took 2750 mL.
 
 Now look at the counts of B in our run. The three of them agree to half a thumb, which is less than one percent. And yet the length by one thumb is wrong by 13 cm! The counting was good, and the *unit* was bad. B pressed the thumb once and read 16 mm. (Such an unlucky reading is rare. The program gives it to a person with this thumb about 2 times in 100.) That one slip then went into each of the 67 thumbs, always in the same direction.
 
@@ -93,7 +93,7 @@ How far the end of a chain of thumbs is off. Grey: twenty simulated chains with 
 The simulated table in three stages. (a) In thumbs the two people disagree. (b) In centimetres, with the unit from one thumb. (c) In centimetres, with the unit from ten thumbs. The dashed line is the length that the program used.
 :::
 
-So a private unit is as good as its link to a common one. @fig:usi-lab-two-people shows this for the run. That link deserves as much work as the measurement itself. The kilogram in its vault was in the same place for all the scales of the world, and so were the pounds in a litre for the aircraft.
+So a private unit is as good as its link to a common one. That link deserves as much work as the measurement itself. The kilogram in its vault was in the same place for all the scales of the world, and so were the pounds in a litre for the aircraft.
 
 ## It did not work?
 

@@ -58,5 +58,5 @@ So the test has found something, and it is not a mistake in the river. It is a t
 ## Change one thing
 
 - Put a mistake into the table: exchange two digits in one mg/L, as a tired person would. Let a friend find it. Does the test find *each* such mistake?
-- The label on a bottle of mineral water gives only mg/L. Which test is left for it, and what does it find? Problem @exr:usi-stained-label has one.
+- The label on a bottle of mineral water gives only mg/L. Which test is left for it, and what does it find? @exr:usi-stained-label has one.
 - Compare the two mean rivers of 1963 and 1979 ion by ion. Which ion differs most, as a fraction? The rivers did not change by that much. What else can make two estimates differ?

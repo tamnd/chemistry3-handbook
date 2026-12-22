@@ -129,7 +129,7 @@ Only charges must balance, so go to meq/L.
 | $\ce{NO3-}$ | 5 | 0.08 |
 | Sum of minus | | 1.48 |
 
-The minus side lacks $6.63 - 1.48 = 5.14$ meq/L (from the numbers before rounding). For hydrogencarbonate with one charge this is $5.14\times61.02 = 314$ mg/L.
+The minus side lacks 5.14 meq/L, computed from the numbers before rounding. For hydrogencarbonate with one charge this is $5.14\times61.02 = 314$ mg/L.
 
 How sure is it? The step of 1 mg/L leaves up to 0.5 mg/L for each ion. For calcium that is 0.025 meq/L, and for magnesium 0.041. If all seven were off by the most, and all to the same side, the result would move by 8 mg/L. A typical shift is about 2 mg/L. So write "about 310 mg/L". You also had to believe that the list is complete. An ion that the label does not name would end up in your hydrogencarbonate.
 :::

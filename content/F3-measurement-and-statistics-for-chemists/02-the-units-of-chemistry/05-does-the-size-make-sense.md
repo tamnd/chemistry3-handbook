@@ -2,7 +2,11 @@
 title: Does the size make sense?
 ---
 
-The paper in Montreal had no units on it. Could somebody still have seen the mistake? Take only two of its numbers: 7682 litres became 13,597 "kilograms". Then one litre of this fuel would have 1.77 kg. A litre of water has 1 kg, and fuel floats on water. So a litre of fuel must have *less* than 1 kg. The number was impossible, and one division shows it.
+The paper in Montreal had no units on it. Could somebody still have seen the mistake? Take only two of its numbers: 7682 litres became 13,597 "kilograms". Then one litre of this fuel would have 1.77 kg. A litre of water has 1 kg, and fuel floats on water. So a litre of fuel must have *less* than 1 kg. The number was impossible, and one division shows it (@fig:usi-a-litre-of-fuel).
+
+::: figure fig:usi-a-litre-of-fuel {fig=f3-02-a-litre-of-fuel width=0.8}
+Three litres and what they weigh. Real fuel floats on water. The fuel of the sum in Montreal would sink like a stone.
+:::
 
 Units find a mistake in the way you compute. Size finds a mistake in what comes out. You need both, because each one sees what the other misses. In this section you learn to do the two tests fast, on formulas that you half remember and on results that you do not trust.
 
