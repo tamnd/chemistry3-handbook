@@ -1,7 +1,7 @@
 name: Release
 
 # The patch release of the day (docs/releasing.md). When the text, the figures or the data of a book changed since the last tag, this workflow
-# joins the change notes, runs CI on the result, moves main to it, tags it and starts the workflow Books, which builds the PDF and the EPUB.
+# joins the change notes, runs CI on the result, merges it with a pull request, tags it and starts the workflow Books, which builds the PDF and the EPUB.
 # On a day with nothing new for readers it does nothing. A minor release is made by a person.
 
 on:
@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 90
     permissions:
       contents: write # the commit of the release and its tag
+      pull-requests: write # the pull request that brings the commit to main
       actions: write # starts CI and Books: an event made with this token starts no workflow by itself
     env:
       GH_TOKEN: ${{ github.token }}

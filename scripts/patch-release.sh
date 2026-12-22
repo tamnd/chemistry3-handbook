@@ -4,7 +4,7 @@
 # Usage: scripts/patch-release.sh [--dry-run]
 #   --dry-run   say what it would release, and change nothing
 #
-# It needs git with the right to push, and gh with GH_TOKEN and GH_REPO.
+# It needs git with the right to push, and gh with GH_TOKEN and GH_REPO. The token must be able to open a pull request.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -32,7 +32,7 @@ run_and_wait() { # workflow, ref, commit
   gh run watch "$id" --exit-status --interval 15 >/dev/null
 }
 
-for attempt in 1 2 3 4 5; do
+for attempt in 1 2 3; do
   git fetch --quiet --force --tags origin main # --force: the tag draft moves
   last="$(git tag --list 'v[0-9]*' --sort=-v:refname | head -n 1)"
   IFS=. read -r major minor patch <<<"${last#v}"
@@ -63,17 +63,27 @@ for attempt in 1 2 3 4 5; do
     exit 1
   fi
 
-  # The rules of main ask for a green check on the commit. When main moved in the meantime, the push fails and the work starts again.
-  if git push --quiet origin "$commit:refs/heads/main"; then
-    git push --quiet origin --delete "$branch"
+  # The commit goes to main through a pull request. The rules of main ask for a green check on the head of the branch, and it has one, so the
+  # merge works also when other pull requests came to main during CI. The tag goes on the commit that main gets.
+  gh pr create --base main --head "$branch" --title "Release $version" --label kind/release \
+    --body "The change notes since $last, joined by the workflow Release. CI ran on this commit: https://github.com/$GH_REPO/commit/$commit" >/dev/null
+  for _ in 1 2 3 4 5 6; do
+    if gh pr merge "$branch" --squash --match-head-commit "$commit" --subject "Release $version" --body ""; then break; fi
+    sleep 10 # GitHub needs some seconds to find out that it can merge
+  done
+  merged="$(gh pr view "$branch" --json state,mergeCommit --jq 'select(.state == "MERGED") | .mergeCommit.oid')"
+  if [ -n "$merged" ]; then
+    git fetch --quiet origin main
+    git push --quiet origin --delete "$branch" || true # GitHub deletes it too
     git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-      tag --annotate "v$version" --message "Chemistry 3.0 v$version" "$commit"
+      tag --annotate "v$version" --message "Chemistry 3.0 v$version" "$merged"
     git push --quiet origin "v$version"
-    run_and_wait books.yml "v$version" "$commit"
+    run_and_wait books.yml "v$version" "$merged"
     gh release view "v$version" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | while read -r line; do say "$line"; done
     exit 0
   fi
-  echo "main moved during attempt $attempt, so the notes are joined again."
+  gh pr close "$branch" --delete-branch --comment "This pull request could not be merged. The notes are joined again." || true
+  echo "Attempt $attempt did not reach main, so the notes are joined again."
 done
-say "main moved five times during CI, so there is no release. Run this workflow again."
+say "The notes of v$version did not reach main in three attempts, so there is no release. Look at the pull requests with the label kind/release."
 exit 1

@@ -11,7 +11,7 @@ The release v0.1.0 has no book, because no chapter was on main. A chapter now co
 
 The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com from a workstation.
 
-**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes, runs CI on the result, moves main to it, tags it and waits for the books. When CI is red, it stops, and main has a fault to repair. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release.
+**The patch of the day needs nobody.** The workflow [release.yml](../.github/workflows/release.yml) runs each day at 22:17 UTC. When the text, the figures or the data of a book changed since the last tag, it joins the change notes on a branch, runs CI on the branch, merges it with a pull request, tags the commit on main and waits for the books. Other pull requests can come to main at the same time. A change that comes in during the last minute is in the books of the release, and its note is in the next one. When CI is red, it stops, and main has a fault to repair. Start it by hand for a release on the spot: `gh workflow run release.yml`. `scripts/patch-release.sh --dry-run` says what it would release. The setting "Allow GitHub Actions to create and approve pull requests" of the repository must be on.
 
 ## When to release
 
