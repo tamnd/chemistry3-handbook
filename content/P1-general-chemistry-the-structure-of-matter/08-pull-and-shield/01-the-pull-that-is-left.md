@@ -24,6 +24,12 @@ How large a part depends on where the pushing electron is. Think of its cloud as
 - A shell that lies closer to the nucleus than you pushes as if all its charge sat in the centre. It cancels its full share of the pull.
 - A shell that lies farther out than you does nothing at all. Its near side is close and pushes you one way, and its far side is larger and pushes you the other way. The two are exactly equal.
 
+The second rule is the strange one. Stand inside the shell of @fig:pul-onion-shells, twice as far from one side as from the other, and look both ways through the same narrow cone. On the far side the cone cuts out a piece that is twice as wide and twice as high. It has four times the charge. But at twice the distance each bit of charge pushes only a quarter as much. The two pieces cancel, and so does every other pair.
+
+::: figure fig:pul-onion-shells {fig=p1-08-onion-shells width=1}
+Two shells of negative charge, cut open. Outside, the electron is pushed away as if from the centre. Inside, the near piece and the far piece push equally, one against the other.
+:::
+
 So an electron hides one proton from you only while it is nearer to the nucleus than you are. An electron far below you hides almost one full proton. An electron in your own shell is nearer about as often as it is farther, so it hides much less. An electron above you hides nothing.
 
 This weakening of the pull by the other electrons is called **shielding**. We write $\sigma$ for the number of protons that are hidden. What is left for the electron is the **effective nuclear charge** $Z_\mathrm{eff}$.
@@ -54,7 +60,11 @@ This is far above the shared value. So each electron feels the whole pull of bot
 Three guesses for helium. Blue arrows are the pull of the nucleus, and brown arrows are the push of the other electron. Only the picture in the middle fits the measured price. The arrows of the push are longer than they should be, so that you can see them.
 :::
 
-The wrong picture has a true part. After sodium has lost one electron, the ten others *are* held more tightly. An electron in 2p costs 38.0 eV in the atom and 47.3 eV in $\ce{Na+}$ [@kramida2024]. But no piece of pull was handed round. Deep inside the atom the force on it hardly changes, since the electron in 3s was outside and did next to nothing there. The difference lies on the way out. In the atom the leaving electron passes the one in 3s, and from there on this one hides a proton too. In $\ce{Na+}$ nobody is there to hide it. The pull stays stronger for the rest of the way, so the whole trip costs more.
+The wrong picture has a true part. After sodium has lost one electron, the ten others *are* held more tightly. An electron in 2p costs 38.0 eV in the atom and 47.3 eV in $\ce{Na+}$ [@kramida2024]. But no piece of pull was handed round. Deep inside the atom the force on it hardly changes, since the electron in 3s was outside and did next to nothing there. The difference lies on the way out. In the atom the leaving electron passes the one in 3s, and from there on this one hides a proton too. In $\ce{Na+}$ nobody is there to hide it. The pull stays stronger for the rest of the way, so the whole trip costs more. @fig:pul-way-out follows the electron from the nucleus outward.
+
+::: figure fig:pul-way-out {fig=p1-08-way-out width=1}
+The charge that pulls on a 2p electron of sodium on its way out: the 11 protons less all the electrons that are nearer to the nucleus. In the shaded part the atom pulls less than the ion. Computed with the clouds of Slater's rules.
+:::
 
 ## First road: from the price {#sec:pul-first-road}
 
@@ -68,6 +78,12 @@ $$ \begin{aligned} \text{Na:}\quad Z_\mathrm{eff} &= 3 \times \sqrt{\frac{5.139}
 So more of the pull is left in potassium, as you might expect from the larger nucleus. But look how little it is. Eight protons came in, and eight electrons came with them. Of the eight new protons, 7.6 are hidden and 0.4 are left over.
 
 Against this gain stands a loss. The electron is now in the level $n = 4$, farther out, and @eq:pul-price divides by $n^2$. The square of the charge grows from 3.40 to 5.10, which is a factor of 1.50. The square of $n$ grows from 9 to 16, a factor of 1.78. The distance wins.
+:::
+
+You can do the same with a ruler in @fig:pul-price-to-charge. Go across from the price to the curve of the right level, and then down to the charge. The two curves also show what the level does. At the same charge an electron with $n = 4$ is always the cheaper one.
+
+::: figure fig:pul-price-to-charge {fig=p1-08-price-to-charge width=0.85}
+The price of an electron as two curves, one for each level. The dashed lines lead from the measured prices of sodium and potassium to the charges that are left.
 :::
 
 This is the answer to the question from the start. The nucleus of potassium is stronger, and nearly all of the extra strength is hidden. The electron is farther away, and that costs more than the rest of the extra pull brings.
@@ -84,7 +100,11 @@ The chance to find an electron at the distance $r$ from the nucleus, in 2s and i
 
 A few percent sounds like little. But so close to the nucleus the pull is enormous, and the rare visits pay for the whole difference. We say that the 2s electron [penetrates]{.idx} the inner shell.
 
-Sodium shows the same effect in three steps. Lift its outer electron to 3p, and it costs 3.04 eV from there. Lift it to 3d, and it costs 1.52 eV. A single electron with $n = 3$ around one proton would cost 1.51 eV. So an electron in 3d sees ten protons hidden by ten electrons, nearly perfectly. It almost never gets inside. Here your second guess from the start of this section comes true.
+Sodium shows the same effect in three steps. Lift its outer electron to 3p, and it costs 3.04 eV from there. Lift it to 3d, and it costs 1.52 eV. A single electron with $n = 3$ around one proton would cost 1.51 eV. So an electron in 3d sees ten protons hidden by ten electrons, nearly perfectly. It almost never gets inside. Here your second guess from the start of this section comes true. @fig:pul-sodium-lifted has the three levels.
+
+::: figure fig:pul-sodium-lifted {fig=p1-08-sodium-lifted width=1}
+The outer electron of sodium in three orbitals with $n = 3$ [@kramida2024]. The heights are to scale. The blue line is the energy that all three would have around a single proton.
+:::
 
 You have seen one of these steps with your own eyes. When the electron falls back from 3p to 3s, the atom gives off light with 2.10 eV. This is the yellow of a salty flame, one of the lines of Chapter 5.
 
@@ -134,9 +154,13 @@ The effective charge of the outer electron in two ways: from the measured price 
 
 They answer different questions. The rules tell how strongly the nucleus pulls on an electron *while it lives in the atom*. The price tells what you pay when it *leaves*. And when it leaves, the others do not sit still.
 
-Follow the money in chlorine. Held by a charge of 6.10, an outer electron would cost $13.6 \times 6.10^2/9 = 56$ eV. But the six others in its shell lose a neighbour that pushed them. For each of them $Z_\mathrm{eff}$ grows by 0.35, to 6.45. So each sinks deeper by $13.6 \times (6.45^2 - 6.10^2)/9 = 6.6$ eV, and the atom gets this energy back. The bill is
+Follow the money in chlorine, with @fig:pul-relaxation-bill. Held by a charge of 6.10, an outer electron would cost $13.6 \times 6.10^2/9 = 56$ eV. But the six others in its shell lose a neighbour that pushed them. For each of them $Z_\mathrm{eff}$ grows by 0.35, to 6.45. So each sinks deeper by $13.6 \times (6.45^2 - 6.10^2)/9 = 6.6$ eV, and the atom gets this energy back. The bill is
 $$ 56 - 6 \times 6.6 = 16\ \text{eV}. $$
 The measured value is 13 eV. A set of rules with three numbers in it comes within a quarter of the truth, and it explains why the two roads part. In sodium nobody else is in the outer shell, so nobody sinks, and the roads stay together.
+
+::: figure fig:pul-relaxation-bill {fig=p1-08-relaxation-bill width=1}
+The bill for the first electron of chlorine. Six neighbours sink deeper when it leaves, and each gives back 6.6 eV.
+:::
 
 Keep both, and say which one you mean. For the size of an atom, the next section asks how strongly the cloud is pulled in, and there the rules are the better guide. For the energy of the first electron use the price itself. Books print other lists of $Z_\mathrm{eff}$ too, from larger computations. A number for $Z_\mathrm{eff}$ without its method tells you little.
 

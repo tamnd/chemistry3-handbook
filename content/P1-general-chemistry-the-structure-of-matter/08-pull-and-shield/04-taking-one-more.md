@@ -4,7 +4,11 @@ title: Taking one more
 
 A chlorine atom has 17 protons and 17 electrons. From outside it is neutral. Now an eighteenth electron comes by. Why should it stay?
 
-It does stay. Chlorine atoms with one electron too many can be kept in a trap, and you can ask them how well they hold it. Shine light on them and change its colour. Red light does nothing, and neither does violet. In the near ultraviolet, at 343 nm, the first electrons come off. By the rule of Chapter 5, light of this wavelength carries 3.61 eV in each photon. So this is the price of the extra electron.
+It does stay. Chlorine atoms with one electron too many can be kept in a trap, and you can ask them how well they hold it. Shine light on them and change its colour. Red light does nothing, and neither does violet. In the near ultraviolet, at 343 nm, the first electrons come off. By the rule of Chapter 5, light of this wavelength carries 3.61 eV in each photon. So this is the price of the extra electron. In @fig:pul-light-on-chloride the arrow of each photon must reach the dashed line, or nothing happens. More red light does not help, because one electron takes one photon.
+
+::: figure fig:pul-light-on-chloride {fig=p1-08-light-on-chloride width=1}
+Four photons and the extra electron of $\ce{Cl-}$. The length of each arrow is the energy of one photon. Only the last one is long enough.
+:::
 
 The same energy comes out when the electron falls in. We call it the **electron affinity** $E_\mathrm{ea}$. It is the energy that a single atom in a gas gives out when it takes one electron:
 $$ \ce{Cl(g) + e- -> Cl-(g)}, \qquad E_\mathrm{ea} = \qty{3.613}{eV}, \quad\text{or}\quad \qty{348.6}{kJ/mol}. $$
@@ -50,7 +54,11 @@ A sodium atom gives its electron to a chlorine atom, and both stay far apart. Fo
 $$ 495.8 - 348.6 = \qty{147.2}{kJ/mol} $$
 are missing. With more digits it is $5.1391 - 3.6127 = 1.5264$ eV for each pair of atoms, which is 147.3 kJ/mol.
 
-Perhaps sodium was a bad choice. Take the best. No element has a cheaper electron than caesium, with 3.894 eV, and none brings more for an extra one than chlorine, with 3.613 eV. Still 0.281 eV are missing, or 27 kJ/mol.
+Perhaps sodium was a bad choice. Take the best. No element has a cheaper electron than caesium, with 3.894 eV, and none brings more for an extra one than chlorine, with 3.613 eV. Still 0.281 eV are missing, or 27 kJ/mol. @fig:pul-bill-for-one-electron shows both bills.
+:::
+
+::: figure fig:pul-bill-for-one-electron {fig=p1-08-bill-for-one-electron width=1}
+What the giver costs and what chlorine brings, for one mole of electrons. The atoms are far apart. Even the cheapest giver, caesium, leaves a part of the bill open.
 :::
 
 So there is a general answer. Between two neutral atoms that are far apart, an electron never moves over by itself. It would cost energy for every pair in the table. And yet salt exists. Something else must pay, and it can only be there when the two ions are *close*. Chapter 9 finds it.

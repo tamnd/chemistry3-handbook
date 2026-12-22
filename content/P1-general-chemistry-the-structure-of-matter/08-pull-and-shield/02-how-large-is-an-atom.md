@@ -91,7 +91,7 @@ Four crystals have the same form, and the distances of their neighbours are meas
 | $\ce{NaCl}$ | 282.0 pm |
 | $\ce{KCl}$ | 314.7 pm |
 
-*Do radii add at all?* Change sodium into potassium. In the fluorides the distance grows by 35.7 pm, and in the chlorides by 32.7 pm. If each ion had a fixed radius, the two numbers would be equal. They nearly are.
+*Do radii add at all?* Change sodium into potassium. In the fluorides the distance grows by 35.7 pm, and in the chlorides by 32.7 pm. If each ion had a fixed radius, the two numbers would be equal. They nearly are, as @fig:pul-radii-that-add shows.
 
 *One agreement.* Differences do not fix the parts. Somebody has to choose one radius, and a common choice is 133 pm for $\ce{F-}$ [@libretexts2026b]. Then the rest follows:
 
@@ -100,6 +100,10 @@ Four crystals have the same form, and the distances of their neighbours are meas
 - $\ce{Cl-}$: $314.7 - 134.4 = 180$ pm.
 
 *A test.* Rock salt was not used yet. The radii foretell $98.7 + 180.3 = 279.0$ pm, and the measured distance is 282.0 pm. For this crystal the rule is good to about one percent.
+:::
+
+::: figure fig:pul-radii-that-add {fig=p1-08-radii-that-add width=1}
+Neighbours in four crystals, to one scale. The numbers are the measured distances between the nuclei in picometres [@swanson1953a; @swanson1953]. The larger ion $\ce{K+}$ adds nearly the same length beside $\ce{F-}$ and beside $\ce{Cl-}$.
 :::
 
 Another choice for $\ce{F-}$ would move all the positive ions one way and all the negative ones the other way. Tables of ionic radii differ for this reason, so never mix two of them. The sums stay the same.
