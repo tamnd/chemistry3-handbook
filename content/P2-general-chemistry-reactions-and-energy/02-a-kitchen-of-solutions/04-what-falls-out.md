@@ -126,7 +126,7 @@ Think of one grain of Epsom salt in a bath, and one grain of washing soda after 
 They also say nothing about time, or about what the solid is like. The cloud in our glass is a case. Researchers mixed concentrated solutions of the same two salts and looked at the solid through an electron microscope. At once there were grains of about 100 nm. After 20 to 40 minutes needles had grown in their place, about 0.01 mm long, and the crystal had three molecules of water for each magnesium ion: $\ce{MgCO3.3H2O}$ [@yahyazadeh2025]. So $\ce{MgCO3(s)}$ in our equation is short for something wetter. The count of the ions is right, and the formula of the solid is not complete.
 
 ::: check chk:what-falls-out
-1. Which solid falls when you mix barium nitrate and potassium sulfate solutions? Write the net ionic equation.
+1. In a laboratory, solutions of barium nitrate, which is poisonous, and potassium sulfate are mixed. Which solid falls? Write the net ionic equation.
 2. You mix solutions of potassium chloride and sodium nitrate. What happens, and what is the net ionic equation?
 3. Your tap water turns slightly cloudy when you add washing soda and nothing else. Which ion may be in it?
 4. You mix equal volumes of Epsom salt and washing soda solutions, each \qty{0.10}{mol/L}. Which ion is limiting?
