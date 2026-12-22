@@ -2,7 +2,7 @@
 title: Two That Do Not Match
 ---
 
-Imagine two bottles of oil without a label. One is from spearmint and one is from caraway. You may weigh them, boil them and burn them, and you will find no difference. @fig:han-three-views shows why. The two molecules have the same atoms, the same bonds and the same lengths and angles. What one has at the left, the other has at the right.
+Imagine two bottles of carvone in a laboratory. One carvone was made from spearmint and the other from caraway, and the labels have come off. A chemist who weighs them and measures where they boil finds no difference. @fig:han-three-views shows why. The two molecules have the same atoms, the same bonds and the same lengths and angles. What one has at the left, the other has at the right.
 
 ::: figure fig:han-three-views {fig=f4-11-three-views-carvone width=1}
 The two carvones in three views. The dashed line between the models is a mirror seen from its edge.
