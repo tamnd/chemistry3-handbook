@@ -29,7 +29,8 @@ After this chapter you can:
 - find the order of a reaction from measured times, and say how sure you are;
 - foretell the time of a clock that nobody has mixed yet;
 - tell the order from the shape of one curve, and compute what is left after a time from the half-life;
-- say why ten degrees change a rate so much, and what the activation energy has to do with it.
+- say why ten degrees change a rate so much, and what the activation energy has to do with it;
+- find an activation energy from rate constants, and foretell a rate at a temperature where nobody measured it.
 
 ## Are you ready?
 

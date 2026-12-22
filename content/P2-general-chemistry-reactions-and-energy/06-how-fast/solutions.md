@@ -38,3 +38,10 @@ title: Solutions
 3. The rate is four times as large: each B meets an A twice as often, and there are twice as many B. The factor $e^{-E_\mathrm{a}/RT}$ stays as it is, because it depends on the temperature and not on the concentrations.
 4. The one with 80 kJ/mol. Its meetings that count are further out in the tail, where the warmth changes more. From 25 to 35 °C the factors are 1.7 and 2.9.
 :::
+
+::: answer chk:the-line-of-arrhenius
+1. The steep line belongs to the higher barrier, because the slope is $-E_\mathrm{a}/R$. This reaction also gains more from ten degrees.
+2. At $\ln A$. No, you cannot measure there: $1/T = 0$ would need a temperature without limit. You reach this point only by extending the line.
+3. The points no longer lie on a line, and at 0 °C the value $1/T$ does not exist. The law needs the absolute temperature, which is zero when no energy of motion can be taken out any more.
+4. Nothing. The heat is the difference between the start and the end. The rate depends on the hill between them.
+:::

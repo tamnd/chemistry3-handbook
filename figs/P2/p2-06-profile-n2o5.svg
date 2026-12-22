@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.11pt" height="148.7pt" viewBox="0 0 305.11 148.7">
-<!-- figure p2-06-profile-n2o5 from figs/P2/p2-06-profile-n2o5.py, function profile_n2o5; no label -->
-<metadata id="m3-figure">{"name": "p2-06-profile-n2o5", "source": "figs/P2/p2-06-profile-n2o5.py", "function": "profile_n2o5", "labels": [], "sha256": "81c39e082469051bd030f6c92b9375e46b639f5afb700d24c9100ff63a3b1661", "kind": "energy-profile", "alt": "An energy profile. N2O5 lies at zero. The curve climbs to a hill of 103 kilojoule per mole and falls to the products, 2 NO2 and half an O2, which lie 55 kilojoule per mole above the start."}</metadata>
+<!-- figure p2-06-profile-n2o5 from figs/P2/p2-06-profile-n2o5.py, function profile_n2o5; fig:fas-profile-n2o5 -->
+<metadata id="m3-figure">{"name": "p2-06-profile-n2o5", "source": "figs/P2/p2-06-profile-n2o5.py", "function": "profile_n2o5", "labels": ["fig:fas-profile-n2o5"], "sha256": "81c39e082469051bd030f6c92b9375e46b639f5afb700d24c9100ff63a3b1661", "kind": "energy-profile", "alt": "An energy profile. N2O5 lies at zero. The curve climbs to a hill of 103 kilojoule per mole and falls to the products, 2 NO2 and half an O2, which lie 55 kilojoule per mole above the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

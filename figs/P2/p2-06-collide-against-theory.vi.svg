@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392.91pt" height="183.93pt" viewBox="0 0 392.91 183.93">
-<!-- figure p2-06-collide-against-theory from figs/P2/p2-06-collide-against-theory.py, function collide_against_theory; no label -->
-<metadata id="m3-figure">{"name": "p2-06-collide-against-theory", "source": "figs/P2/p2-06-collide-against-theory.py", "function": "collide_against_theory", "labels": [], "sha256": "8620127ac4ed0bf417f792a6070dfa82abe6089a50846cd69b072bdef633004f", "kind": "graph", "sidecar": "f545c1d9d965102c53733fd8debac7ecf6d1a260cf3b786d1412e31cc83d63d6", "alt": "Left, the logarithm of the rate constant against one over the temperature: six points of the simulation on the line of the theory. Right, how far each point is from the line in percent: all within 3 percent, with error bars of 1.8 percent."}</metadata>
+<!-- figure p2-06-collide-against-theory from figs/P2/p2-06-collide-against-theory.py, function collide_against_theory; fig:fas-collide-against-theory -->
+<metadata id="m3-figure">{"name": "p2-06-collide-against-theory", "source": "figs/P2/p2-06-collide-against-theory.py", "function": "collide_against_theory", "labels": ["fig:fas-collide-against-theory"], "sha256": "8620127ac4ed0bf417f792a6070dfa82abe6089a50846cd69b072bdef633004f", "kind": "graph", "sidecar": "f545c1d9d965102c53733fd8debac7ecf6d1a260cf3b786d1412e31cc83d63d6", "alt": "Left, the logarithm of the rate constant against one over the temperature: six points of the simulation on the line of the theory. Right, how far each point is from the line in percent: all within 3 percent, with error bars of 1.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
