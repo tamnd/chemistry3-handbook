@@ -26,7 +26,7 @@ If you know the experiment, you own the fact. You can say how sure it is. You ca
 
 It has two halves, one in the kitchen and one on paper.
 
-In Chapter 2 you send a small current through a bowl of water for ten minutes and catch the hydrogen in a tube. From the volume of the gas and the time on the clock you find the Avogadro constant (@lab:mol-battery). With care, you should come within 10 percent. That is a number with 23 zeros, from a battery that usually sits in a smoke alarm.
+In Chapter 2, with an adult beside you, you send a small current for ten minutes through a bowl of water with washing soda, and you catch the hydrogen in a tube. From the volume of the gas and the time on the clock you find the Avogadro constant (@lab:mol-battery). With care, you should come within 10 percent. That is a number with 23 zeros, from one small 9 V battery.
 
 In Chapter 11 you get forty formulas, and nothing else (@sec:forty-molecules). You foretell the shape of each molecule, its angles, and if it has a plus and a minus end. Then you turn the page and compare with what was measured. We did it too. The table prints our misses next to our hits.
 
