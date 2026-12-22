@@ -86,11 +86,15 @@ The band also shows a second thing. Each of the two dark places is long. A slow 
 
 Why are there two lowest places? The map is a mirror picture of itself, and the mirror is the line of equal half-lives. The pair 660 and 55 fits exactly as well as the pair 55 and 660. This is no accident of the six readings.
 
-::: derivation der:req-swap (The exchange of the two constants) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-swap (The exchange of the two constants)
 1. *What the instrument sees* is $k_2[\mathrm{B}]$. Take $[\mathrm{B}]$ from @eq:req-chain:
 $$ k_2\,[\mathrm{B}] = [\mathrm{A}]_0\,\frac{k_1k_2}{k_2 - k_1}\left(\mathrm{e}^{-k_1t} - \mathrm{e}^{-k_2t}\right). $$ {#eq:req-signal}
 2. *Exchange 1 and 2.* The product $k_1k_2$ stays. The denominator changes its sign, and the bracket changes its sign.
 3. Two changes of the sign cancel, so the right side is what it was, *at every time*.
+:::
+
+::: lean der:req-swap
+**A computer checked this.** Lean took two chains with the same A at the start and no B, and with the two constants exchanged. It checked that the activity $k_2[\mathrm{B}]$ of the one is equal to the activity of the other at every later time. Here $k_2$ stands for the constant of the second step, so it is a different number in each chain. The proof also covers two equal constants. That each step is of first order went in as it is.
 :::
 
 So the activity is the same curve in both orders, in shape and in height. The *amount* of B is not. With the slow step first there is never more of B than 6.6 percent of the start. With the fast step first it is 80 percent, twelve times as much. But if there is twelve times as much of a B that decays twelve times more slowly, the instrument counts the same number of changes per minute (@fig:req-swap).

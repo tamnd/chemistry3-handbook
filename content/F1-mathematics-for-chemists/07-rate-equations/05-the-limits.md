@@ -45,13 +45,17 @@ The table has a line that our formula cannot give. For $k_2 = k_1$ it says zero 
 
 Zero divided by zero is no result, and it is no disaster either. It says that this way of calculating has come to its end. So we go back to the last line that was still right, and that is the slope of $u$ in @eq:req-u.
 
-::: derivation der:req-equal (Two equal constants) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-equal (Two equal constants)
 1. *Put in $k_1 = k_2 = k$.* In @eq:req-u the exponent $(k_2 - k_1)\,t$ is zero, so the exponential is 1:
 $$ \frac{\mathrm{d}u}{\mathrm{d}t} = k\,[\mathrm{A}]_0. $$
 2. *Add up.* The slope is constant, so $u$ is a straight line from zero: $u = k\,[\mathrm{A}]_0\,t$.
 3. *Go back to B.* Multiply by $\mathrm{e}^{-kt}$:
 $$ [\mathrm{B}] = [\mathrm{A}]_0\;k\,t\;\mathrm{e}^{-kt}. $$ {#eq:req-equal}
 4. *The top.* The slope of $t\,\mathrm{e}^{-kt}$ is $(1 - k\,t)\,\mathrm{e}^{-kt}$. It is zero for $t_\mathrm{max} = 1/k$, and there $[\mathrm{B}]$ is $[\mathrm{A}]_0/\mathrm{e} = 0.368\,[\mathrm{A}]_0$.
+:::
+
+::: lean der:req-equal
+**A computer checked this.** Lean took one constant for both steps from the beginning, so there was never a zero to divide by. It checked @eq:req-equal, and that B has its top at $1/k$ and nowhere else, with $[\mathrm{A}]_0/\mathrm{e}$ at the top. That the curves for nearly equal constants lie close to this one is not a part of the proof. The figure below shows it for two ratios.
 :::
 
 The formula looks different from @eq:req-chain, because $t$ now stands in front as a factor. Does the shape change suddenly at this one ratio? @fig:req-equal-constants shows that it does not. The curves for the ratios 0.9 and 1.1 lie close to it, one on each side. Make the ratios 0.99 and 1.01, and you cannot tell the three curves apart.
