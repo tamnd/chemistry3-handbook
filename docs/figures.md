@@ -78,6 +78,8 @@ The program computes each point from the numbers of the text. The `assert` stops
 5. Run `chb figs --volume P2 --lang vi` for the Vietnamese pictures (see below), then `chb check --volume P2`.
 6. Commit the program, its SVG, its sidecar and its `.vi.svg` together.
 
+When you change a record that many figures share (a file of `structures/` or `data/`, or a helper), rebase on main, run `chb figs` for all volumes, commit each picture that changes, and look for open pull requests with a figure that reads the same record. Two pull requests can each be green, and main still fails F003 after both are merged.
+
 The text uses a figure with a figure block, as in [content-format.md](content-format.md): `::: figure fig:fas-half-life {fig=p2-06-half-life width=1}`. The PDF and the web pages take the picture from the cache, and `chb figs` keeps the cache current: a figure is drawn again only when its program, its helpers, the library, or a file of `data/` or `sims/` that the program reads changes.
 
 `chb figs --where fig:fas-half-life` prints the program of a figure and each place that uses it.

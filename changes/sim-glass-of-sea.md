@@ -1,1 +1,0 @@
-- Added: the simulation `glass-of-sea` for P2, Chapter 13, with its block in Section 13.3, and the block of `random-walk` in P1, Section 1.2.

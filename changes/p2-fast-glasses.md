@@ -1,1 +1,0 @@
-- Safety: In the iodine clock lab of P2, "How Fast?", the materials now count safety glasses and gloves for the adult too, everybody at the table wears them, and nobody with an allergy to iodine sits at the table.

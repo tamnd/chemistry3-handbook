@@ -37,7 +37,7 @@ Two drops, and two and a half steps. Now go back to the middle of the curve. The
 The jump tells you *how much* acid there was. The flat part tells you *which* acid, or at least it gives a strong hint. @fig:buf-half-way shows how to read both.
 
 ::: figure fig:buf-half-way {fig=p2-09-half-way width=0.85}
-An acid that somebody finds in a bottle without a label: 20.0 mL of it, with sodium hydroxide of 0.100 mol/L. Computed, not measured. Find the jump, go back to half of its volume, go up to the curve, and read the pH.
+An acid from a bottle without a label, in a laboratory: 20.0 mL of it, with sodium hydroxide of 0.100 mol/L. Computed, not measured. Find the jump, go back to half of its volume, go up to the curve, and read the pH.
 :::
 
 The jump is at 18.4 mL. So the acid had $18.4 \times 0.100 = \qty{1.84}{mmol}$, and its concentration is $1.84/20.0 = \qty{0.0920}{mol/L}$. Half of 18.4 is 9.2, and there the pH is 3.83. That is the $\mathrm{p}K_\mathrm{a}$ of lactic acid, the acid of sour milk (at 31 °C [@iupac2026]). Methanoic acid has 3.74, which is close, so a careful chemist would do one more test.
@@ -60,11 +60,11 @@ $$ \ce{HIn + H2O <=> In- + H3O+} $$ {#eq:buf-indicator}
 
 So @eq:buf-ratio holds for it as well. Each dye has its own $\mathrm{p}K_\mathrm{a}$, and around it the colour goes over from one to the other. For the eye this takes about two steps of pH. Methyl red goes from red to yellow [@hlaoperm2021] between 4.2 and 6.2. Bromothymol blue goes from yellow to blue between 6.0 and 7.6. Phenolphthalein goes from no colour to pink between 8.2 and 9.8. Other tables have borders that differ by a few tenths, because people do not agree on when a colour begins.
 
-What does a good dye do? It must change on the steep part of *your* curve. For hydrochloric acid all three will do. The curve runs through all the bands between 24.96 and 25.04 mL, less than two drops. For ethanoic acid take methyl red, and the flask begins to change at 5.4 mL and ends at 24.1 mL. The colour creeps along, and nobody can say where the end is. Bromothymol blue starts at 23.6 mL, still too early. Phenolphthalein goes over between 24.99 and 25.03 mL, within one drop. That is why it was the dye for the vinegar.
+What does a good dye do? It must change on the steep part of *your* curve. For hydrochloric acid all three will do. The curve runs through all the bands between 24.97 and 25.03 mL, less than two drops. For ethanoic acid take methyl red, and the flask begins to change at 5.4 mL and ends at 24.1 mL. The colour creeps along, and nobody can say where the end is. Bromothymol blue starts at 23.6 mL, still too early. Phenolphthalein goes over between 24.99 and 25.03 mL, within one drop. That is why it was the dye for the vinegar.
 
 And why only a few drops of the dye? Because it is an acid. A spoonful would need hydroxide of its own, and you would count it.
 
-## Three protons, one jump {#sec:buf-many-protons}
+## Three protons, never three jumps {#sec:buf-many-protons}
 
 Some acids have more than one proton. Phosphoric acid and citric acid both have three. Do you see three jumps? @fig:buf-many-protons says no, twice.
 
@@ -74,7 +74,7 @@ Two acids with three protons, 25 mL with 0.10 mol/L, computed from their three c
 
 Phosphoric acid has $\mathrm{p}K_\mathrm{a}$ values of 2.15, 7.21 and 12.34. The first two protons go one after the other, and each jump tells you that one kind is used up. Between them, at 37.5 mL, sits the buffer of $\ce{H2PO4-}$ and $\ce{HPO4^2-}$ at pH 7.21. But where is the third jump, at 75 mL? The third proton is held so tightly that hydroxide and phosphate share it. The pH is at 12 by then, and we are in the wall of @fig:buf-capacity-curve, where more base changes little.
 
-Citric acid is the other way round. Its values, 2.96, 4.38 and 5.68, lie so close together that the second proton starts to leave before the first ones have all gone. Three buffers overlap and make one long slope. Only the last proton has a jump behind it. So one jump does not mean one proton. If you know the acid, divide by three.
+Citric acid is the other way round. Its values, 2.96, 4.38 and 5.68, lie so close together that the second proton starts to leave before the first ones have all gone. Three buffers overlap and make one long slope. Only the last proton has a jump behind it. So one jump does not mean one proton. If you know that it is citric acid, and you stop at the jump, divide the amount of base by three. With phosphoric acid it depends on the jump at which you stop.
 
 ::: check chk:titration-curves
 1. 20.0 mL of an unknown acid need 30.0 mL of sodium hydroxide with \qty{0.10}{mol/L}. At 15.0 mL the pH is 4.2. What are the concentration and the $\mathrm{p}K_\mathrm{a}$?

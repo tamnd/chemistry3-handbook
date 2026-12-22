@@ -56,8 +56,16 @@ Finish your own work first.
 - **Step 3.** The falls at 8 and 16 are left. Both are the fourth element of a group of six, the first one in which two electrons share a room (@sec:per-one-each). So the third and the fifth column do step back, and the other three do not.
 - **Step 4.** The root goes from 29.5 for neon to 56.6 for argon, and a step is 3.2 to 3.5. The two last points give 60.1 for element 19, and that is 3610 eV.
 <!-- chb:allow W006 the depth of a level is an energy in eV -->
-- **Step 5.** From boron to carbon the root grows by 2.7, and the steps beside it are 3.0 and 3.4. In the rows 3 to 5 the first number is for a single atom, and from carbon on it is for the natural form. Carbon is a solid. The next four are gases, and neon is again a single atom, so no step after carbon is as odd as this one. In a solid a deep electron costs some 10 eV less. In a small number that is much, and in 3206 eV you would not see it. No law of nature has a crack here. Two kinds of measurement meet.
+- **Step 5.** From boron to carbon the root grows by 2.7, and the steps beside it are 3.0 and 3.4. In @fig:per-a-crack-in-the-list this step falls out of the line. In the rows 3 to 5 the first number is for a single atom, and from carbon on it is for the natural form. Carbon is a solid. The next four are gases, and neon is again a single atom, so no step after carbon is as odd as this one. In a solid a deep electron costs some 10 eV less. In a small number that is much, and in 3206 eV you would not see it. Part of the difference is only a matter of where you count from, and @fig:per-where-is-zero shows it for lithium. No law of nature has a crack here. Two kinds of measurement meet.
 - **Step 6.** The list gives $3205.9 - 248.4 = 2957.5$ eV and Moseley's law 2952 eV. They differ by 0.2 percent. One number comes from the depths of two levels, and the other from the X-rays of other elements in 1914. Argon was not in Moseley's table.
 - **Step 7.** The booklet has for potassium 3608.4, 378.6, 294.6, 34.8 and 18.3 eV, all for the metal [@williams2000]. The sixth number, 4.34 eV, belongs to the single atom. The wide gaps are after the first, the third and the fifth. The last quotient is only 4.2, but it mixes two kinds of samples: 18.3 is for the metal, and 4.34 is for the single atom. The first number was foretold within two parts in a thousand.
+
+::: figure fig:per-a-crack-in-the-list {fig=p1-07-a-crack-in-the-list width=1}
+How much the root of the first number grows from one element to the next. Each dot stands between its two elements. The scale begins at 2.4, so the crack looks larger than it is.
+:::
+
+::: figure fig:per-where-is-zero {fig=p1-07-where-is-zero width=0.85}
+The depth of 1s in lithium, for a single atom from the free electron [@kramida2024] and for the metal from the Fermi level [@williams2000]. Not to scale.
+:::
 
 What does the list *not* tell? It has no letters. That a group of six is three rooms with two electrons each, and not two rooms with three, is not written in it. The falls at 8 and 16 give a hint, for they come after three electrons. A hint is no proof, and for more you need another experiment or the theory of Chapter 6. And the list ends at 18. The groups of ten and of fourteen begin later in the table.

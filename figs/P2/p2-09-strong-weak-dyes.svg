@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.46pt" height="228.95pt" viewBox="0 0 374.46 228.95">
 <!-- figure p2-09-strong-weak-dyes from figs/P2/p2-09-strong-weak-dyes.py, function strong_weak_dyes; fig:buf-strong-weak-dyes -->
-<metadata id="m3-figure">{"name": "p2-09-strong-weak-dyes", "source": "figs/P2/p2-09-strong-weak-dyes.py", "function": "strong_weak_dyes", "labels": ["fig:buf-strong-weak-dyes"], "sha256": "27f75af9ad2dff5e1222963e921006c57723ebf475e0618e4c0d229918aabbc7", "kind": "graph", "alt": "Two titration curves for 25 mL of an acid with 0.10 mol/L. Hydrochloric acid starts at pH 1, stays below 2.3 up to 22 mL and jumps from 4 to 10 at 25.0 mL. Ethanoic acid starts at 2.88 and jumps from 7.5 to 10 at the same 25.0 mL. Three bands show where the dyes change: methyl red from 4.2 to 6.2, bromothymol blue from 6.0 to 7.6 and phenolphthalein from 8.2 to 9.8. The curve of ethanoic acid crosses the band of methyl red slowly, between 5 and 24 mL."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-strong-weak-dyes", "source": "figs/P2/p2-09-strong-weak-dyes.py", "function": "strong_weak_dyes", "labels": ["fig:buf-strong-weak-dyes"], "sha256": "ca6db31684e67e29028d72449124ee8c2409dac77f18b33240db73674fdc079f", "kind": "graph", "alt": "Two titration curves for 25 mL of an acid with 0.10 mol/L. Hydrochloric acid starts at pH 1, stays below 2.3 up to 22 mL and jumps from 4 to 10 at 25.0 mL. Ethanoic acid starts at 2.88 and jumps from 7.5 to 10 at the same 25.0 mL. Three bands show where the dyes change: methyl red from 4.2 to 6.2, bromothymol blue from 6.0 to 7.6 and phenolphthalein from 8.2 to 9.8. The curve of ethanoic acid crosses the band of methyl red slowly, between 5 and 24 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,6 +132,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.7 -46.15 L 19.67 -46.15 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 16.7 -18.03 L 19.67 -18.03 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="#eef0f3" d="M 15.18 157.05 L 272.88 157.05 L 272.88 128.94 L 15.18 128.94 Z M 15.18 157.05 "/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 18.2 -155.91 L 276.27 -155.91 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 18.2 -127.76 L 276.27 -127.76 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="#c4203a" d="M 279.3 157.05 L 287.68 157.05 L 287.68 128.94 L 279.3 128.94 Z M 279.3 157.05 "/>
 <path fill="#c5273a" d="M 279.3 155.89 L 287.68 155.89 L 287.68 128.94 L 279.3 128.94 Z M 279.3 155.89 "/>
 <path fill="#c62e3a" d="M 279.3 154.7 L 287.68 154.7 L 287.68 128.94 L 279.3 128.94 Z M 279.3 154.7 "/>
@@ -158,6 +160,8 @@
 <path fill="#e0c23c" d="M 279.3 130.12 L 287.68 130.12 L 287.68 128.94 L 279.3 128.94 Z M 279.3 130.12 "/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 282.7 -155.91 L 291.09 -155.91 L 291.09 -127.76 L 282.7 -127.76 Z M 282.7 -155.91 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="#eef0f3" d="M 15.18 131.77 L 272.88 131.77 L 272.88 109.27 L 15.18 109.27 Z M 15.18 131.77 "/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 18.2 -130.59 L 276.27 -130.59 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 18.2 -108.06 L 276.27 -108.06 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="#e0c23c" d="M 289.63 131.77 L 297.98 131.77 L 297.98 109.27 L 289.63 109.27 Z M 289.63 131.77 "/>
 <path fill="#d8be41" d="M 289.63 130.84 L 297.98 130.84 L 297.98 109.27 L 289.63 109.27 Z M 289.63 130.84 "/>
 <path fill="#d1bb47" d="M 289.63 129.87 L 297.98 129.87 L 297.98 109.27 L 289.63 109.27 Z M 289.63 129.87 "/>
@@ -184,6 +188,8 @@
 <path fill="#2f6db5" d="M 289.63 110.23 L 297.98 110.23 L 297.98 109.27 L 289.63 109.27 Z M 289.63 110.23 "/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 293.05 -130.59 L 301.41 -130.59 L 301.41 -108.06 L 293.05 -108.06 Z M 293.05 -130.59 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="#eef0f3" d="M 15.18 100.86 L 272.88 100.86 L 272.88 78.36 L 15.18 78.36 Z M 15.18 100.86 "/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 18.2 -99.64 L 276.27 -99.64 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 18.2 -77.1 L 276.27 -77.1 " transform="matrix(0.999, 0, 0, -0.999, -2.994, 1.363)"/>
 <path fill="#ffffff" d="M 279.3 100.86 L 287.68 100.86 L 287.68 78.36 L 279.3 78.36 Z M 279.3 100.86 "/>
 <path fill="#fdf7fa" d="M 279.3 99.89 L 287.68 99.89 L 287.68 78.36 L 279.3 78.36 Z M 279.3 99.89 "/>
 <path fill="#fbeff5" d="M 279.3 98.96 L 287.68 98.96 L 287.68 78.36 L 279.3 78.36 Z M 279.3 98.96 "/>

@@ -37,8 +37,12 @@ What is in row $k$ is therefore $k\mathrm{s}$ and all subshells with the sum $k 
 
 A subshell has $2\ell + 1$ rooms and holds $2(2\ell + 1)$ electrons. For $\ell = 0$ these are the two electrons of $k\mathrm{s}$. The length of the row is the sum
 $$ 2\,(1 + 3 + 5 + \dots + (2L+1)). $$
-The sum of the first odd numbers is a square: $1 + 3 = 4$, $1 + 3 + 5 = 9$, and so on. There are $L + 1$ of them here, and so
+The sum of the first odd numbers is a square: $1 + 3 = 4$, $1 + 3 + 5 = 9$, and so on. @fig:per-rooms-make-a-square shows why it always goes on. There are $L + 1$ of them here, and so
 $$ \text{length of row } k = 2\,(L+1)^2, \qquad L = k/2 \text{ rounded down}. $$ {#eq:per-lengths}
+:::
+
+::: figure fig:per-rooms-make-a-square {fig=p1-07-rooms-make-a-square width=0.85}
+One box is one room. Each new kind of room has two rooms more than the one before. It fits as a corner around the square that is there and makes the next square. Two electrons go into each room.
 :::
 
 For $k = 1$ to 7 the largest value $L$ is 0, 1, 1, 2, 2, 3, 3. The lengths are twice the squares of 1, 2, 2, 3, 3, 4, 4. So @eq:per-lengths gives 2, 8, 8, 18, 18, 32, 32. It also tells why the lengths come in pairs. A new kind of room, p or d or f, joins only at every second row. The first row has no partner, because there is no row 0.

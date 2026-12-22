@@ -22,7 +22,7 @@ An adult stays at the table from the first step to the last. Food vinegar and sa
 - **An open window and no flame.** Zinc in vinegar slowly makes a little hydrogen, and hydrogen burns. All cups stay open.
 - **Only these liquids.** Food vinegar of 5 percent, table salt and water. No stronger acid and no cleaning product comes near the cups.
 - **The cups are the only source of current.** No battery, no charger and no socket is ever joined to them. With a battery, salt water makes chlorine, which hurts the lungs.
-- **Not for food.** Zinc and copper go into the liquid. Nobody tastes it. The cups and the spoon do not go back to the kitchen.
+- **Not for food.** Zinc and copper go into the liquid. Nobody tastes it. The cups, the spoon and the measuring cup do not go back to the kitchen.
 - **Keep small children away from the table.** The lamp and the resistor are small enough to swallow. Nobody looks into the lamp from near.
 - **A spill:** wipe it up with a wet cloth.
 - **A cut:** rinse it with clean water and cover it.
@@ -36,10 +36,10 @@ An adult stays at the table from the first step to the last. Food vinegar and sa
 **On the table.** @fig:ele-lab-setup shows all of it.
 
 - Four copper strips and four zinc strips, about 1 cm wide and 8 cm long.
-- Seven clear cups that you will not need for food again, and a plastic teaspoon of 5 mL.
+- Seven clear cups that you will not need for food again, a plastic teaspoon of 5 mL and a small measuring cup.
 - Food vinegar of 5 percent, 205 mL, and table salt, less than 15 g.
 - Four pieces of pH paper with their colour card.
-- A multimeter and five wires with clips. A wooden peg on the rim holds each strip.
+- A multimeter with its two wires, and six wires with clips: three between the cups and three for the lamp. A wooden peg on the rim holds each strip.
 - One red LED and one resistor of 100 ohm.
 - Safety glasses and a pair of gloves for each person, and a wet sponge with a rough side.
 
@@ -102,10 +102,12 @@ The things for the lab. Below, the row of four cups with the lamp. Zinc of one c
 | pH, computed | 7.0 | 3.4 | 2.9 | 2.4 |
 | Voltage if $\ce{H+}$ sets it, V | 0.47 | 0.68 | 0.71 | 0.74 |
 
-Look at the steps and not at the size. A wrong guess for the zinc or for the hydrogen moves all four values together, and the steps stay. If there is a thousand times less hydrogen at the copper than we guessed, each cup shows 0.09 V more.
+Look at the steps first. A wrong guess for the zinc or for the hydrogen moves all four values together, and the steps stay. If there is a thousand times less hydrogen at the copper than we guessed, each cup shows 0.09 V more.
 
-- **Your voltage falls by about 0.06 V for each unit of pH.** Then $\ce{H+}$ sets the voltage, and the estimate has passed a real test.
-- **Your voltage is nearly the same in all cups.** Then something else takes the electrons, and it does not need the acid. The oxygen of the air and a trace of dissolved copper are candidates. Our estimate then has a good number for a bad reason, and you found it out.
+The steps have one gap. The half of oxygen in @sec:two-halves takes $\ce{H+}$ too, $\ce{O2 + 4H+ + 4e- -> 2H2O}$, so at its full potential it gives the same steps. But then each cup shows 1.2 V more, about 2 V in vinegar. No guess of ours is wrong by so much. So look at the size after the steps.
+
+- **Your voltage falls by about 0.06 V for each unit of pH, and vinegar gives less than 1 V or so.** Then $\ce{H+}$ sets the voltage, and the estimate has passed a real test.
+- **Your voltage is nearly the same in all cups.** Then something else takes the electrons. A trace of dissolved copper is a candidate, because its half has no $\ce{H+}$ in it. Slow oxygen is another one, because a slow half follows no simple rule. Our estimate then has a good number for a bad reason, and you found it out.
 - **It is in between.** Two things take electrons at the same time.
 
 We do not know which of the three you will see. There is a warning, too. A lemon with a copper coin and a zinc-coated nail is reported to give one volt [@swartling1998], and our guesses give only 0.74 V for vinegar. A meter takes hardly any current, less than a ten-millionth of an ampere with a usual 10 megaohm inside. So a slow helper that could never feed a lamp can still show itself on the meter.
@@ -155,4 +157,4 @@ These are the causes that we expect, because no reader has sent a result yet.
 
 - Let the lamp shine for ten minutes and read the current each minute. Which of the two metals has bubbles?
 - Stir one cup while the meter is on it. If oxygen takes the electrons, stirring brings more of it to the copper.
-- Take two copper strips in cup 4, with no zinc. What does the meter show, and what should it show?
+- Take two copper strips in cup 4, with no zinc. What does the meter show? It should be zero, because the two sides are the same. A few millivolts tell you how unequal two equal strips are.

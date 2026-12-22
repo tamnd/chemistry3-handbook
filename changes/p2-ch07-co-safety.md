@@ -1,1 +1,0 @@
-- Fixed: Section 7.5 of P2 (Surfaces) no longer tells the reader to start a car. It says that carbon monoxide has no colour and no smell and kills, and that no engine may run in a closed room or a garage, not even with the door open. The example of the metal grains, the model of the two guests and the light-off curve say what was measured and what was chosen.

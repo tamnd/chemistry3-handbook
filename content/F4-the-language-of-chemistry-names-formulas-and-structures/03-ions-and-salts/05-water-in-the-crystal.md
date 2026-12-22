@@ -57,7 +57,7 @@ The share of water in three hydrates, by mass. A larger count gives a larger sha
 
 ## Counting what is gone {#sec:sal-count-water}
 
-You can walk this road backwards. Weigh a hydrate, drive the water out, weigh again. From the loss you get the count.
+You can walk this road backwards. In a laboratory, a chemist weighs a hydrate, drives the water out with heat, and weighs again. From the loss you get the count.
 
 ::: example ex:sal-hydrate-count (How many waters?)
 A sample of Epsom salt has 2.00 g. After strong heating 0.98 g is left, and this mass does not change any more. Find $n$ in $\ce{MgSO4}\cdot n\,\ce{H2O}$.
@@ -99,7 +99,7 @@ So "dried" does not mean "without water". The powder in the tablet still has abo
 The same iron, weighed with more water and with less. Iron and sulfate have the same mass in both bars.
 :::
 
-All three masses are right, and each counts another thing. Only the smallest one tells you how much iron a person gets, so this is the number to compare when you stand before a shelf.
+All three masses are right, and each counts another thing. Only the smallest one tells you how much iron a person gets, so this is the number that you can check against the paper of your doctor. Whether a person needs iron at all, and how much, is for a doctor or a pharmacist to say. More is not better: too much iron is a poison.
 
 ::: check chk:water-in-the-crystal
 1. Name $\ce{CoCl2*6H2O}$. Write the formula of sodium carbonate decahydrate, where *deca* is ten.
