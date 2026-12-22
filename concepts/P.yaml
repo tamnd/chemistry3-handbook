@@ -750,11 +750,17 @@
     en: [electrode potentials]
   home: P2/11-who-takes-the-electron/04-the-potential-table
   prerequisites: [cell-voltage]
+- id: corrosion
+  term:
+    en: corrosion
+    vi: ăn mòn
+  home: P2/12-rust-silver-and-aluminium/01-a-cell-on-one-nail
+  prerequisites: [galvanic-cell]
 - id: electrolysis
   term:
     en: electrolysis
     vi: điện phân
-  home: P2/12-rust-silver-and-aluminium
+  home: P2/12-rust-silver-and-aluminium/03-uphill
   prerequisites: [galvanic-cell]
   first_met: S19
 
