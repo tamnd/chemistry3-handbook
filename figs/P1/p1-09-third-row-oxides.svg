@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="204.11pt" viewBox="0 0 378.1 204.11">
 <!-- figure p1-09-third-row-oxides from figs/P1/p1-09-third-row-oxides.py, function third_row_oxides; fig:bon-third-row-oxides -->
-<metadata id="m3-figure">{"name": "p1-09-third-row-oxides", "source": "figs/P1/p1-09-third-row-oxides.py", "function": "third_row_oxides", "labels": ["fig:bon-third-row-oxides"], "sha256": "aa4f2513a7829dbc9815ee559d290e8b3c2b05d9f2aba35224f9207edaa3159c", "kind": "map", "alt": "The triangle of bonding with seven points on a straight line that ends at oxygen on the base. From the top down: sodium oxide and magnesium oxide in the ionic region, aluminium oxide on the dashed border, and the oxides of silicon, phosphorus, sulfur and chlorine in the covalent region."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-third-row-oxides", "source": "figs/P1/p1-09-third-row-oxides.py", "function": "third_row_oxides", "labels": ["fig:bon-third-row-oxides"], "sha256": "e890a36889b927c5977c495adebf2a223d9772443515ce0d72581984562fda4d", "kind": "map", "alt": "The triangle of bonding with seven points on a straight line that ends at oxygen on the base. From the top down: sodium oxide and magnesium oxide in the ionic region, aluminium oxide on the dashed border, and the oxides of silicon, phosphorus, sulfur and chlorine in the covalent region."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

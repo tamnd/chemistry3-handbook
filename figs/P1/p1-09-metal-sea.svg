@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="142.55pt" viewBox="0 0 378.1 142.55">
 <!-- figure p1-09-metal-sea from figs/P1/p1-09-metal-sea.py, function metal_sea; fig:bon-metal-sea -->
-<metadata id="m3-figure">{"name": "p1-09-metal-sea", "source": "figs/P1/p1-09-metal-sea.py", "function": "metal_sea", "labels": ["fig:bon-metal-sea"], "sha256": "733f7c9b9c369d5a2f2ae4758ea6330dfd50e4e876a301b70b45396ba4a949fd", "kind": "particles", "alt": "Two pieces of copper. In each, balls with the sign Cu and a plus stand in rows, and one small dot for each ball, an electron, is somewhere between them. Left, the arrows on the dots point in all directions. Right, the ends of the piece are joined to a cell, and most arrows point a little to the positive end."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-metal-sea", "source": "figs/P1/p1-09-metal-sea.py", "function": "metal_sea", "labels": ["fig:bon-metal-sea"], "sha256": "44d2071da65a31f2308760e808eb5f4650f5dd4e1b91090f3da3e92e7f89d551", "kind": "particles", "alt": "Two pieces of copper. In each, balls with the sign Cu and a plus stand in rows, and one small dot for each ball, an electron, is somewhere between them. Left, the arrows on the dots point in all directions. Right, the ends of the piece are joined to a cell, and most arrows point a little to the positive end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

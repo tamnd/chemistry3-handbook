@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.85pt" height="205.06pt" viewBox="0 0 369.85 205.06">
 <!-- figure p1-09-row-of-ions from figs/P1/p1-09-row-of-ions.py, function row_of_ions; fig:bon-row-of-ions -->
-<metadata id="m3-figure">{"name": "p1-09-row-of-ions", "source": "figs/P1/p1-09-row-of-ions.py", "function": "row_of_ions", "labels": ["fig:bon-row-of-ions"], "sha256": "34426481813fef1f3c32bd44705ab8a89a45954bbf2adff5484718c031c1894d", "kind": "graph", "alt": "Above, a row of nine ions with the signs in turn and a sodium ion in the middle. Arcs from the middle: the neighbour at d pulls with 1, the one at 2d pushes with one half, the next pulls with one third, the next pushes with one quarter. Below, the sum for both sides after 1 to 16 steps: 2, 1, 1.67, 1.17 and so on, up and down around a line at 1.386, closer with each step."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-row-of-ions", "source": "figs/P1/p1-09-row-of-ions.py", "function": "row_of_ions", "labels": ["fig:bon-row-of-ions"], "sha256": "e3a5604e3b00118003f3f2d7e5a77ff22232fea435f9e4b0b5a19b4a98eed04b", "kind": "graph", "alt": "Above, a row of nine ions with the signs in turn and a sodium ion in the middle. Arcs from the middle: the neighbour at d pulls with 1, the one at 2d pushes with one half, the next pulls with one third, the next pushes with one quarter. Below, the sum for both sides after 1 to 16 steps: 2, 1, 1.67, 1.17 and so on, up and down around a line at 1.386, closer with each step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
