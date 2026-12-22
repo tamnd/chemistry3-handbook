@@ -1,7 +1,7 @@
 title: The Notebook
 budget: 32
 concepts: [laboratory-notebook, raw-data, standard-operating-procedure]
-figures: [f2-12-curie-spread, f2-12-stir-or-rock, f2-12-worked-well, f2-12-two-pages-one-hour, f2-12-nine-questions, f2-12-eight-fields, f2-12-page-builder, f2-12-page-with-notes, f2-12-plan-left-done-right, f2-12-what-i-saw, f2-12-words-that-measure, f2-12-check-find-the-gaps, f2-12-paper-towel, f2-12-raw-and-worked-out, f2-12-digits-that-count, f2-12-strike-do-not-erase, f2-12-erased-and-struck, f2-12-time-in-the-margin, f2-12-surprise-box, f2-12-sketch-of-a-set-up, f2-12-photo-is-not-enough, f2-12-undated, f2-12-page-to-claim, f2-12-report-in-five, f2-12-who-can-repeat, f2-12-procedure-from-pages, f2-12-procedure-has-a-reason, f2-12-paper-and-screen, f2-12-two-names-below, f2-12-three-views-page]
+figures: [f2-12-curie-spread, f2-12-stir-or-rock, f2-12-worked-well, f2-12-two-pages-one-hour, f2-12-nine-questions, f2-12-eight-fields, f2-12-page-builder, f2-12-page-with-notes, f2-12-plan-left-done-right, f2-12-what-i-saw, f2-12-words-that-measure, f2-12-check-find-the-gaps, f2-12-paper-towel, f2-12-raw-and-worked-out, f2-12-digits-that-count, f2-12-strike-do-not-erase, f2-12-erased-and-struck, f2-12-time-in-the-margin, f2-12-surprise-box, f2-12-sketch-of-a-set-up, f2-12-photo-is-not-enough, f2-12-undated, f2-12-page-to-claim, f2-12-report-in-five, f2-12-who-can-repeat, f2-12-procedure-from-pages, f2-12-procedure-has-a-reason, f2-12-paper-and-screen, f2-12-two-names-below, f2-12-three-views-page, f2-12-old-page, f2-12-problem-which-page, f2-12-problem-repair, f2-12-summary-page]
 sims: []
-data: []
-sources: [crotty2014, curie1902notebook, paaspdetails, csb2011, danheiser2013, schnell2015]
+data: [school-notebook-1886]
+sources: [crotty2014, curie1902notebook, paaspdetails, csb2011, danheiser2013, schnell2015, stanley2016, studentnotebook1886, poisoncontrolbattery2026, poisoncontrolmagnets2026, paulingnotebooks2024]

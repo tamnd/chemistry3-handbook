@@ -68,7 +68,7 @@ She has checked every atom twice. Where is the fault? Repair it, and say in word
 :::
 
 ::: exercise exr:eqp-unknown-gas {level=2 kind=data}
-A jar has lost its label. It holds a white powder, and it is calcium carbonate, sodium carbonate or potassium carbonate. You stir 1 to 5 g of it into 100 mL of water with much acid, and each time you note the loss of mass (@fig:eqp-problem-unknown-gas).
+A jar in a laboratory has lost its label. It holds a white powder, and the list of the shelf says that it is calcium carbonate, sodium carbonate or potassium carbonate. A chemist works in the hood with goggles and gloves. She stirs 1 to 5 g of the powder into 100 mL of water with much acid, and each time she notes the loss of mass (@fig:eqp-problem-unknown-gas). This is a sum on paper. A powder without a label never meets an acid at home, because some white powders then give off a poisonous gas.
 
 | powder (g) | 1.00 | 2.00 | 3.00 | 4.00 | 5.00 |
 | --- | --- | --- | --- | --- | --- |

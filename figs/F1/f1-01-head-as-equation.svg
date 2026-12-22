@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.76pt" height="108.99pt" viewBox="0 0 382.76 108.99">
 <!-- figure f1-01-head-as-equation from figs/F1/f1-01-head-as-equation.py, function head_as_equation; fig:uni-head-as-equation -->
-<metadata id="m3-figure">{"name": "f1-01-head-as-equation", "source": "figs/F1/f1-01-head-as-equation.py", "function": "head_as_equation", "labels": ["fig:uni-head-as-equation"], "sha256": "e43d55f9105b355e43507a0cfc7ef30598d051cf334515153c41da8e193241d5", "kind": "drawing", "alt": "Left: a table with the head D divided by ten to the minus nine square metres per second, and the cell 2.296. Middle: the same as an equation, D divided by the unit equals 2.296. Right: solved for D, which is 2.296 times ten to the minus nine square metres per second. An arrow shows that the lower part of the fraction goes to the other side."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-head-as-equation", "source": "figs/F1/f1-01-head-as-equation.py", "function": "head_as_equation", "labels": ["fig:uni-head-as-equation"], "sha256": "612a4b5812862f7f6c719e645696f37e27f78dda8d256654e1e163c87d3bab43", "kind": "drawing", "alt": "Left: a table with the head D divided by ten to the minus nine square metres per second, and the cell 2.296. Middle: the same as an equation, D divided by the unit equals 2.296. Right: solved for D, which is 2.296 times ten to the minus nine square metres per second. An arrow leads from each part to the next one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Four chemists in Paris wrote most of the endings of this chapter into one book, the *Méthode de nomenclature chimique* of 1787 [@guyton1787]. Their table lists the older names beside the new ones. For the salt in your iron tablet there are four: martial vitriol, green vitriol, vitriol of iron and green copperas. The new name is *sulfate de fer*, and it says what is inside. They called an acid *sulfurique* when its sulfur has taken all the oxygen that it can hold, and *sulfureux* when it has less. The salts followed: *sulfate* and *sulfite*, *nitrate* and *nitrite*. They also made the word *carbonate*. An -ate still has more oxygen than an -ite, although nobody then knew an ion or could count an atom.
+The four chemists of Chapter 1 wrote most of the endings of this chapter into one book, the *Méthode de nomenclature chimique* of 1787 [@guyton1787]. Their table lists the older names beside the new ones. For the salt in your iron tablet there are four: martial vitriol, green vitriol, vitriol of iron and green copperas. The new name is *sulfate de fer*, and it says what is inside. They called an acid *sulfurique* when its sulfur has taken all the oxygen that it can hold, and *sulfureux* when it has less. The salts followed: *sulfate* and *sulfite*, *nitrate* and *nitrite*. They also made the word *carbonate*. An -ate still has more oxygen than an -ite, although nobody then knew an ion or could count an atom.
 
 They kept one old word on purpose. *Nitre* stayed beside *nitrate de potasse*, "out of respect for use". Common names have lived next to the systematic ones ever since, and your bottle of ferrous sulfate is one more case.
 :::
@@ -22,7 +22,7 @@ A database must answer the question too. PubChem is free and has a page for each
 
 ## Where it goes
 
-Chapter 4 does the same for ions that carry whole molecules around with them, and there the Roman numeral and the ten ions come back. In Chapter 7 you draw the electrons of sulfate, and a third number with a sign appears beside the two that you have. Chapter 12 turns a name into a line of letters that a computer can read. Why gypsum takes two waters and Epsom salt seven is a question of energy and space, and the volumes on solids take it up.
+Chapter 4 does the same for ions that carry whole molecules around with them, and there the Roman numeral and the ten ions come back. In Chapter 7 the charges come back in drawings with all outer electrons, and an arrow shows how a charge goes from one atom to another. Chapter 12 turns a name into a line of letters that a computer can read. Why gypsum takes two waters and Epsom salt seven is a question of energy and space, and the volumes on solids take it up.
 
 ## Other books
 

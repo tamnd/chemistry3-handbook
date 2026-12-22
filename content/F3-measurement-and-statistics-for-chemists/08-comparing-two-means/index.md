@@ -13,6 +13,8 @@ In the winter of 1893 Lord Rayleigh filled a glass globe with nitrogen, weighed 
 | Made | 2.30143 | 2.29890 | 2.29816 | 2.30182 | 2.29869 | 2.29940 | 2.29849 | 2.29889 |
 | Air | 2.31017 | 2.30986 | 2.31010 | 2.31001 | 2.31024 | 2.31010 | 2.31028 | |
 
+Rayleigh's paper has nine more fillings. Five are an older series of 1892, and four are gas that had been treated with electricity. We leave them out before we compute anything, because they are not the same work. The data lab at the end takes them in again.
+
 The mean of the first row is 2.29947 g and the mean of the second is 2.31011 g. The gas from the air is heavier by 0.0106 g, which is about the mass of a fifth of a drop of water, or half a percent of the gas.
 
 If you have read Chapter 4, you know how the story ends. Rayleigh did not know it. Put yourself at his desk in February 1894, with these fifteen numbers. What do you say to the gap?

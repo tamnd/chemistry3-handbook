@@ -88,7 +88,7 @@ If three are better than one, are thirty better than three? They are, and @fig:d
 **A computer checked this.** Lean checked @eq:dis-many-portions, and three things about it for each $K$, $V$ and $W$ above zero. One portion more, with the same solvent, always leaves less. What stays is always more than the share $e^{-KV/W}$. And with more and more portions it comes as near to this floor as you like. Three things went in as they are: $K$ is the same in each step, the layers come to rest each time, and the two liquids keep their volumes. Real layers dissolve a little in each other, and no proof sees that.
 :::
 
-::: figure fig:dis-limit {fig=f2-08-limit-of-portions width=0.8}
+::: figure fig:dis-limit {fig=f2-08-limit-of-portions width=0.8 interactive=once-or-thrice}
 What stays in the water when 90 mL of solvent are used in equal parts, with $K = 3$ and 100 mL of water.
 :::
 

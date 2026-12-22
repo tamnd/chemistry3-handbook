@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.13pt" height="177.53pt" viewBox="0 0 375.13 177.53">
 <!-- figure f3-05-input-tree from figs/F3/f3-05-input-tree.py, function input_tree; fig:bud-input-tree -->
-<metadata id="m3-figure">{"name": "f3-05-input-tree", "source": "figs/F3/f3-05-input-tree.py", "function": "input_tree", "labels": ["fig:bud-input-tree"], "sha256": "19fd96189ae9f45710bb1e83e310ea4c1488bbfae616ee4e1fdb933d4b6f2edc", "kind": "drawing", "alt": "A tree that lies on its side. At the left is the density. Three branches lead to the mass, the volume and the temperature. The mass has the twigs zero of the scale, factor of the scale, steps of the display and push of the air. The volume has place of the marks, hand at the line and bubble at the plunger. The temperature has one: the water of the room is not at 20 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-input-tree", "source": "figs/F3/f3-05-input-tree.py", "function": "input_tree", "labels": ["fig:bud-input-tree"], "sha256": "a58aacd3258b6b47e61845ad8bc2e80e5aafa32b791cfa111ab86aed92b6d63f", "kind": "drawing", "alt": "A tree that lies on its side. At the left is the density. Three branches lead to the mass, the volume and the temperature. The mass has the twigs zero of the scale, factor of the scale, steps of the display and push of the air. The volume has place of the marks, hand at the line and bubble at the plunger. The temperature has one: the water of the room is not at 20 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

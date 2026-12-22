@@ -5,6 +5,7 @@ that the text gives for them is checked here with an `assert`.
 """
 
 import csv
+import itertools
 import math
 import os
 
@@ -59,6 +60,23 @@ assert (f"{GLOBE_GAP:.4f}", f"{GLOBE_U:.5f}", f"{GLOBE_T:.0f}") == ("0.0106", "0
 assert f"{1000 * (max(COMPOUNDS) - min(COMPOUNDS)):.1f}" == "3.7" and 0.46 < 100 * GLOBE_GAP / M_MADE < 0.47
 assert 9 < of_mean(COMPOUNDS) / of_mean(FROM_AIR) < 9.1 and 9.6 < deviation(COMPOUNDS) / deviation(FROM_AIR) < 9.7
 
+# By the compound: the first four are from nitric oxide, the next two from nitrous oxide, the last two from ammonium nitrite.
+_kinds = [g for d, g, e, m in sorted(WEIGHINGS) if g != "air" and not e]
+assert _kinds == ["nitric oxide"] * 4 + ["nitrous oxide"] * 2 + ["ammonium nitrite"] * 2
+FROM_NO, FROM_OTHERS = COMPOUNDS[:4], COMPOUNDS[4:]
+assert (f"{1000 * deviation(FROM_NO):.1f}", f"{1000 * deviation(FROM_OTHERS):.1f}") == ("1.8", "0.4")
+assert 3.2 < 100 * GLOBE_GAP / M_MADE * 28.013 / (31.998 - 28.013) < 3.3      # percent of oxygen that would make the gap
+
+
+def deals(a, b):
+    """The gap mean(second) - mean(first) for each way to put the labels on the readings, in the units of the readings.
+    It works with whole numbers of 0.00001, so that no gap is large or small by rounding."""
+    v = [round(1e5 * x) for x in a + b]
+    n, m, total = len(a), len(b), sum(round(1e5 * x) for x in a + b)
+    sums = (sum(c) for c in itertools.combinations(v, m))
+    return [(s * n - (total - s) * m) / (n * m) / 1e5 for s in sums]
+
+
 # ------------------------------------------------------------------------------------------------ the gaps inside the rod
 _rod = rows("youden-sp672", "extract", "rod.csv")
 EMPTY_T = []
@@ -80,6 +98,58 @@ U_SHARE = SHARE * GLOBE_U / GLOBE_GAP
 IN_AIR = 0.934 / (78.084 + 0.934)                                      # refs/noaa1976.yaml, Table 3
 assert (f"{100 * SHARE:.2f}", f"{100 * U_SHARE:.2f}", f"{100 * IN_AIR:.2f}") == ("1.09", "0.05", "1.18")
 assert f"{(IN_AIR - SHARE) / U_SHARE:.1f}" == "1.9"
+
+
+# ------------------------------------------------------------------------------------------- Student's curve and the F curve
+def _share(a, b, x):
+    """The incomplete beta function, by its continued fraction."""
+    if x <= 0 or x >= 1:
+        return float(x > 0)
+    if x > (a + 1) / (a + b + 2):
+        return 1 - _share(b, a, 1 - x)
+    front = math.exp(math.lgamma(a + b) - math.lgamma(a) - math.lgamma(b) + a * math.log(x) + b * math.log(1 - x)) / a
+    c, d = 1.0, 1 / (1 - (a + b) * x / (a + 1))
+    h = d
+    for m in range(1, 400):
+        for k in (m * (b - m) * x / ((a + 2 * m - 1) * (a + 2 * m)), -(a + m) * (a + b + m) * x / ((a + 2 * m) * (a + 2 * m + 1))):
+            d = 1 / (1 + k * d)
+            c = 1 + k / c
+            h *= c * d
+    return front * h
+
+
+def p_of_t(t, nu):
+    """The chance of a ratio beyond t, to either side, with nu degrees of freedom."""
+    return _share(nu / 2, 0.5, nu / (nu + t * t))
+
+
+def p_of_f(f, top, below):
+    """The chance of a ratio of two squares above f."""
+    return _share(below / 2, top / 2, below / (below + top * f))
+
+
+def limit_of_t(p, nu):
+    """The t that has the chance p."""
+    low, high = 0.0, 1e4
+    for _ in range(80):
+        middle = (low + high) / 2
+        low, high = (middle, high) if p_of_t(middle, nu) > p else (low, middle)
+    return low
+
+
+# The tables of the NIST/SEMATECH e-Handbook (refs/nistttable.yaml, refs/nistftable.yaml).
+for _nu, _row in ((3, "2.353 3.182 4.541 5.841 10.215"), (9, "1.833 2.262 2.821 3.250 4.297"), (18, "1.734 2.101 2.552 2.878 3.610")):
+    assert " ".join(f"{limit_of_t(p, _nu):.3f}" for p in (0.10, 0.05, 0.02, 0.01, 0.002)) == _row
+assert abs(p_of_f(8.260, 7, 6) - 0.01) < 1e-5 and abs(p_of_f(4.207, 7, 6) - 0.05) < 1e-4 and abs(p_of_t(3.250, 9) - 0.01) < 1e-5
+
+
+def freedom(a, b):
+    """The degrees of freedom of Welch and Satterthwaite."""
+    x, y = of_mean(a) ** 2, of_mean(b) ** 2
+    return (x + y) ** 2 / (x * x / (len(a) - 1) + y * y / (len(b) - 1))
+
+
+assert f"{freedom(COMPOUNDS, FROM_AIR):.1f}" == "7.2" and p_of_t(GLOBE_T, freedom(COMPOUNDS, FROM_AIR)) < 1.2e-7
 
 
 # --------------------------------------------------------------------------------------------------------------- drawing

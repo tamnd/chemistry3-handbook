@@ -54,7 +54,7 @@ The two drawings of benzene and the one molecule that they mean. The length was 
 
 If the drawings were photographs, the ring would have three short sides and three long ones, since two shared pairs pull two carbons closer together than one. In ethane the bond is 153.6 pm long, and in ethene, with a double bond, 133.9 pm. In benzene all six sides measure 139.7 pm [@nistgeometry2022]. There is one length, between the two. So there is one benzene, and each of the two drawings says something false about it if you take it by its word.
 
-Why do we keep such drawings? Because the lines count electrons well. Three double lines are three second pairs, which is 6 electrons, and that is right. What a line cannot show is that these electrons belong to the whole ring. This is a case of [[resonance>]], and Volume P1 comes back to it.
+Why do we keep such drawings? Because the lines count electrons well. Three double lines are three second pairs, which is 6 electrons, and that is right. What a line cannot show is that these electrons belong to the whole ring. This is a case of [[resonance>]], as you know it from Volume P1, Chapter 10.
 
 ::: misconception mis:ske-two-benzenes (Two drawings, two substances)
 *"The double bonds in benzene jump from side to side. Half of the time it is the first drawing, and half of the time the second."*

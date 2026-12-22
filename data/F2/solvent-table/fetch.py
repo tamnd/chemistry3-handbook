@@ -4,10 +4,12 @@ density and heat of vaporization, from the records of PubChem.
 
 Most columns are from one source, the International Chemical Safety Cards of ILO and WHO, as PubChem shows them. The second
 value for the fire and the heat of vaporization are from the Hazardous Substances Data Bank (HSDB), and the density is from
-the PAC Chemical Database of the U.S. Department of Energy.
+the PAC Chemical Database of the U.S. Department of Energy. A second table, layers.csv, has the density of ten solvents and
+whether they mix with water, each with the line of the page in which the number stands.
 
 usage:
-  python3 -I fetch.py DIR       download the ten records to DIR, make the table again and compare
+  python3 -I fetch.py DIR       download the records to DIR, make the first table again and compare, and look for each line
+                                of the second table in the pages
   python3 -I fetch.py --check   check the numbers only, without the network
 """
 
@@ -22,6 +24,7 @@ import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE = os.path.join(HERE, "extract", "solvents.csv")
+DENSITY = "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{}/JSON?heading=Density"
 URL = "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{}/JSON?heading=Experimental+Properties"
 SOLVENTS = [("diethyl ether", 3283, "C4H10O"), ("dichloromethane", 6344, "CH2Cl2"), ("acetone", 180, "C3H6O"), ("methanol", 887, "CH4O"),
             ("hexane", 8058, "C6H14"), ("ethyl acetate", 8857, "C4H8O2"), ("ethanol", 702, "C2H6O"), ("cyclohexane", 8078, "C6H12"),
@@ -125,21 +128,59 @@ def check(table):
     print(f"{len(table)} solvents, {sum(bool(r['flash_C']) for r in table)} of them with a flash point")
 
 
+def download(url, path):
+    if not os.path.exists(path):
+        request = urllib.request.Request(url, headers={"User-Agent": "chemistry3-handbook-fetch"})
+        with urllib.request.urlopen(request, timeout=120) as page:
+            data = page.read()
+        with open(path, "wb") as f:
+            f.write(data)
+        time.sleep(5)                                          # robots.txt of PubChem asks for it
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)["Record"]
+
+
 def fetch(out):
     os.makedirs(out, exist_ok=True)
     got = []
     for name, cid, formula in SOLVENTS:
-        path = os.path.join(out, f"{cid}.json")
-        if not os.path.exists(path):
-            request = urllib.request.Request(URL.format(cid), headers={"User-Agent": "chemistry3-handbook-fetch"})
-            with urllib.request.urlopen(request, timeout=120) as page:
-                data = page.read()
-            with open(path, "wb") as f:
-                f.write(data)
-            time.sleep(5)                                      # robots.txt of PubChem asks for it
-        with open(path, encoding="utf-8") as f:
-            got.append(row(name, cid, formula, json.load(f)["Record"]))
+        got.append(row(name, cid, formula, download(URL.format(cid), os.path.join(out, f"{cid}.json"))))
     return got
+
+
+def layers(folder):
+    with open(os.path.join(HERE, folder, "layers.csv"), newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def check_layers():
+    """The table of the lab lab:dis-solvents."""
+    table = layers("extract")
+    if table != layers("typed-again"):
+        fault("the two typings differ")
+    if len(table) != 10 or len({r["cid"] for r in table}) != 10:
+        fault("there are not ten solvents")
+    for r in table:
+        if not r["source_line"].startswith(r["density_g_mL"]):
+            fault(f"{r['name']}: the density is not the one of its line")
+        if r["mixes_with_water"] not in ("yes", "no") or r["density_at_C"] not in ("18", "20"):
+            fault(f"{r['name']}: a value that the table does not know")
+    print(f"{len(table)} solvents, {sum(r['mixes_with_water'] == 'no' for r in table)} of them make a layer with water")
+
+
+def lines(part):
+    for info in part.get("Information", []):
+        for text in info.get("Value", {}).get("StringWithMarkup", []):
+            yield re.sub(r"\s+", " ", text["String"]).strip()
+    for section in part.get("Section", []):
+        yield from lines(section)
+
+
+def fetch_layers(out):
+    for r in layers("extract"):
+        record = download(DENSITY.format(r["cid"]), os.path.join(out, f"{r['cid']}-density.json"))
+        if r["source_line"] not in set(lines(record)):
+            fault(f"{r['name']}: the page has no line {r['source_line']!r} any more; compare by eye")
 
 
 def main():
@@ -149,7 +190,9 @@ def main():
         text = text_of(fetch(sys.argv[1]))
         if text != text_of(rows()):
             fault("PubChem has other values today than the table")
+        fetch_layers(sys.argv[1])
     check(rows())
+    check_layers()
     sys.exit(1 if faults else 0)
 
 

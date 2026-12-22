@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.76pt" height="75.83pt" viewBox="0 0 358.76 75.83">
 <!-- figure f3-05-human-error-opened from figs/F3/f3-05-human-error-opened.py, function human_error_opened; fig:bud-human-error-opened -->
-<metadata id="m3-figure">{"name": "f3-05-human-error-opened", "source": "figs/F3/f3-05-human-error-opened.py", "function": "human_error_opened", "labels": ["fig:bud-human-error-opened"], "sha256": "bed07c040110e7d1594b1f93b088574895eaace95d7934eacd83cdd50cb5632f", "kind": "drawing", "alt": "An open box with the words human error on its front. Four lines come out of it. Half a mark off: 1 percent, up or down. Bubble of 5 millimetres: 0.7 percent, always too little. Drop left at the tip: 0.5 percent, always too little. One fill forgotten: 20 percent, a mistake, do it again."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-human-error-opened", "source": "figs/F3/f3-05-human-error-opened.py", "function": "human_error_opened", "labels": ["fig:bud-human-error-opened"], "sha256": "d5fb691d48fe5b048f0f09460bc0d97734c76f0ce2597d8795377e0ee20f679a", "kind": "drawing", "alt": "An open box with the words human error on its front. Four lines come out of it. Half a mark off: 1 percent, up or down. Bubble of 5 millimetres: 0.7 percent, always too little. Drop left at the tip: 0.5 percent, always too little. One fill forgotten: 20 percent, a mistake, do it again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

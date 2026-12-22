@@ -152,6 +152,14 @@ The same ten millilitres. Over the puddle the air is nearly a quarter acetone. T
 
 The person who bends down to wipe has the nose on the left side of the picture. This is why the air of the room, however often it is changed, does not count as protection [@unrhoods2025]. It clears up after everybody has gone. The hood takes the vapour where it starts.
 
+::: simulation sim:eha-hood (Molecules that leave a box) {sim=hood}
+The program follows a thousand molecules in a box with 6 air changes in an hour and counts how many are left. This is arithmetic for a box on paper. It is no advice for a real spill, and no number in it says when a room is safe or when somebody may go back.
+
+- Compare the two columns "found" and "exact". Then change the start of the random numbers with `-seed 1` and `-seed 2`. Which column moves, and why?
+- The model says "well mixed". Now a tenth of the box is a corner behind a cupboard, and it changes its own air only once in an hour: `-corner 0.1 -slow 1`. Guess how many of the thousand are left after six air changes. Without the corner it was two or three.
+- Look at the last column of the same run. What is the air in the corner like, when the mean of the box looks almost clean?
+:::
+
 ::: check chk:a-wall-of-air
 1. Find the five faults in @fig:eha-find-five, and say for each what it does to the air or to the person.
 2. In a hood with a fan that always moves the same air the sash goes from 45 cm to 15 cm. What happens to the face speed?

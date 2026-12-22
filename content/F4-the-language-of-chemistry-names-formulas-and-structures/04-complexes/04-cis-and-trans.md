@@ -81,7 +81,7 @@ Four different ligands on a square give three forms. The letter across from A gi
 With an octahedron the same trick works, and it helps to draw one. @fig:cpx-by-hand has a way with five steps that anybody can learn.
 
 ::: figure fig:cpx-by-hand {fig=f4-04-octahedron-by-hand width=1}
-An octahedron by hand. First the metal and a line up and down, then two wedges to the front and two hashed lines to the back. The wedge comes out of the page towards you.
+An octahedron by hand. First the metal and a line up and down, then two full wedges to the front and two broken ones to the back. The full wedge comes out of the page towards you, and the broken one goes behind it.
 :::
 
 Now put two ligands B and four A on it. Turn it until one B is at the top. The other B is at the bottom, or it is one of the four in the belt. The four in the belt are equal, since a turn about the upright line takes one into the next. So $\ce{[MA4B2]}$ has two forms, trans and cis: the green ion and the violet one.
@@ -112,7 +112,7 @@ If the six ligands lay on a flat hexagon, there would be three forms of $\ce{[MA
 
 A hexagon asks for three forms, a prism asks for three as well, and the octahedron asks for two. In series after series Werner found two, and never a third [@nobel1913]. That speaks for the octahedron.
 
-It is no full proof, though. A third form could be there, and nobody has made it yet. An empty place on a shelf is weak evidence, and Werner knew it. He went on to foretell something that only the octahedron allows, a complex and its mirror image as two substances, and then he found that too. Today X-rays show the places of the atoms, and he was right. Chapter 7 comes back to mirror images.
+It is no full proof, though. A third form could be there, and nobody has made it yet. An empty place on a shelf is weak evidence, and Werner knew it. He went on to foretell something that only the octahedron allows, a complex and its mirror image as two substances, and then he found that too. Today X-rays show the places of the atoms, and he was right. Chapter 6 shows how to draw mirror images, and Chapter 11 gives them names.
 
 @fig:cpx-count has the counts for more cases. You can check the last ones with balls and toothpicks in the home lab (@lab:cpx-models).
 

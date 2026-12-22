@@ -10,7 +10,7 @@ FLOOR = 0.35
 
 
 @figure("f2-11-coat-that-was-not-there", size=(FULL, 2.75), kind="drawing",
-        alt="Left: a person in a sweatshirt of synthetic cloth, with safety glasses and without a coat. Middle: a person in a closed white coat that does not go on burning, with eye protection, gloves, clothes of cotton under the coat, long "
+        alt="Left: a person in a sweatshirt of synthetic cloth, with safety glasses and thin gloves and without a coat. Middle: a person in a closed white coat that does not go on burning, with eye protection, gloves, clothes of cotton under the coat, long "
             "trousers and closed shoes. Right: three pieces of cloth over a small flame. Synthetic cloth melts and sticks to the skin. Cotton does not melt, but it can catch fire. Flame-resistant "
             "cloth does not go on burning.")
 def coat(c):
@@ -19,8 +19,10 @@ def coat(c):
     h = 4.9
     c.text((1.5, 6.6), r"\strut on the day", gap=0, color="mutedtext")
     person(c, 1.5, FLOOR, h, cloth=HOT, arms=arms, legs=0.13)
-    c.text((1.5, 5.95), r"\strut synthetic cloth, no coat", gap=0)
+    c.text((1.5, 6.13), r"\strut synthetic cloth,", gap=0)
+    c.text((1.5, 5.68), r"\strut thin gloves, no coat", gap=0)
     for s in (-1, 1):
+        c.circle((1.5 + 0.19 * h * s, FLOOR + 0.415 * h), 0.034 * h, fill=tint(GLASS, 0.6), color=GLASS, width=0.7)
         c.circle((1.5 + 0.042 * h * s, FLOOR + 0.868 * h), 0.17, fill=tint(GLASS, 0.75), color=GLASS, width=1.4)
     x = 5.0
     c.text((x + 1.0, 6.6), r"\strut what is asked for today", gap=0, color="mutedtext")
