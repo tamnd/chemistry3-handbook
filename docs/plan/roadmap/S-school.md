@@ -66,7 +66,7 @@ Take the first row that you cannot do with confidence. An adult who starts again
 | S10 | Acids, Bases and Salts | middle | 8 | S9 | 220 | A home pH scale, and an acid measured in drops |
 | S11 | Metals and Materials | middle | 8 | S9 | 230 | Rank metals by reactivity, and explain how each is won |
 | S12 | Chemistry of Life and the Environment | middle | 8 | S10 | 240 | Follow one carbon atom through air, leaf, bread and breath |
-| S13 | Atoms and the Periodic Table | high | 9, 10 | S10, S11 | 300 | Predict a missing element as Mendeleev did |
+| S13 | Atoms and the Periodic Table | high | 9, 10 | S10, S11 | 414 | Predict a missing element as Mendeleev did |
 | S14 | Bonding and Structure | high | 10 | S13 | 300 | From formula to shape to boiling point |
 | S15 | Moles and Equations | high | 10 | S13 | 300 | Predict the mass of gas from a fizz within 10 percent |
 | S16 | Gases, Solutions and States of Matter | high | 10, 11 | S14, S15 | 300 | Weigh a gas at home and find its molar mass |
@@ -543,7 +543,7 @@ prereqs: [S10, S11]
 math3: []
 phys3: [physics3:S9]
 cas: []
-pages: 300
+pages: 414
 status: planned
 ```
 
@@ -555,7 +555,7 @@ status: planned
 
 **Figures.** (1) A two-page zoom: a gold ring, its atoms, one atom, and the nucleus drawn as a grain on a football field; (2) an interactive foil with paths that bend; (3) mass spectra of neon, chlorine and lead, from data; (4) real emission spectra of H, He, Na, Hg and Ne on one wavelength axis; (5) an energy ladder for hydrogen with the visible lines drawn as drops; (6) successive ionisation energies of sodium on a log axis; (7) first ionisation energy against atomic number, 1 to 54, from the NIST tables; (8) turning 3D clouds for s, p and d; (9) Mendeleev's draft of 1869, photographed; (10) Moseley's line, the square root of the frequency against atomic number; (11) atomic radius as circles laid on the periodic table; (12) lithium, sodium and potassium on water as film frames; (13) a time line of discovery, with the number of known elements as a curve.
 
-**Experiments.** At home: a spectroscope from a card box and an old CD, used on lamps and never on the Sun; a box with a hidden shape, explored with marbles only; isotopes as two kinds of dried bean, weighed to find the mean; 100 coins as decaying atoms, thrown ten times; a set of 30 element cards sorted without the answer. In a supervised laboratory: flame tests with chloride salts on damp wooden splints, gas discharge tubes, and alkali metals on water as a teacher demonstration behind a screen. With real data: the ionisation energies of the NIST Atomic Spectra Database, from which the reader draws the shell pattern, and Mendeleev's own table of 1871 against modern values.
+**Experiments.** At home: a spectroscope from a card box and an old CD, used on lamps and never on the Sun; a box with a hidden shape, explored with a ball of clay; isotopes as two kinds of dried bean, weighed to find the mean; 20 coins as decaying atoms, thrown five times; a set of 30 element cards sorted without the answer. In a supervised laboratory: flame tests with chloride salts on damp wooden splints, gas discharge tubes, and alkali metals on water as a teacher demonstration behind a screen. With real data: the ionisation energies of the NIST Atomic Spectra Database, from which the reader draws the shell pattern, and Mendeleev's own table of 1871 against modern values.
 
 **Simulations.** `gold-foil`: charged particles pass a nucleus; check: the deflection angle agrees with Rutherford's formula to 1 percent, and doubling the charge acts as the formula says. `mass-spec`: ions of mixed isotopes make peaks; check: ³⁵Cl and ³⁷Cl at 75.8 and 24.2 percent give a mean of 35.45. `half-life`: a random decay with a chosen chance; check: the mean of many runs falls to one half after ln 2 divided by the rate. `fill-shells`: electrons go in by the usual order; check: the 36 results match the table, with chromium and copper marked as exceptions to the rule.
 
