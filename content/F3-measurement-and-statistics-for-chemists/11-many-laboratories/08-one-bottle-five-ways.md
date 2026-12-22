@@ -30,13 +30,13 @@ Read this first. The lab uses water and table salt, and nothing else. The troubl
 
 :::
 
-**On the table.** A kitchen scale with a step of 1 g, or better 0.1 g. A clean plastic bottle for 1.5 litres with a cap, and a large bowl for the used salt water. A light plastic cup for the scale. A towel, a pencil and five pieces of paper. And the vessels of the five ways, as in @fig:man-lab-family-table.
+**On the table.** A kitchen scale with a step of 1 g, or better 0.1 g. A clean plastic bottle for 1.5 litres with a cap, a plastic funnel, and a large bowl. A light plastic cup for the scale. A towel, a pencil and five pieces of paper. And the vessels of the five ways, as in @fig:man-lab-family-table.
 
 | Way | How the volume is found | One measurement |
 | -------- | ----------------------------------------------- | --------- |
 | 1 | measuring jug, filled to the line for 100 mL | one filling |
 | 2 | tablespoon of a measuring set, 15 mL, filled level | six spoons |
-| 3 | small plastic bottle, filled to the brim, first with tap water and then with salt water | one filling |
+| 3 | small plastic bottle, at most 300 mL, filled to the brim, first with tap water and then with salt water | one filling |
 | 4 | plastic box with straight walls: length, width and height of the water with a ruler | about 200 mL |
 | 5 | cup from a bottle of medicine, to the line for 20 mL | four cups |
 
@@ -54,7 +54,7 @@ One labelled bottle, five ways to find a volume, and one scale for all. The vess
 
 1. Dry your vessel, and look if the empty scale shows zero.
 2. Fill a volume of salt water in your own way, and find its mass with the scale. In the ways 1, 2 and 5 set the scale to zero with the dry cup on it, and pour the salt water into the cup. In the ways 3 and 4 weigh the vessel empty and full.
-3. Pour the used salt water into the bowl and never back into the bottle.
+3. Stand the large bottle in the bowl, and pour the used salt water back into it through the funnel. One litre is not enough for all fifteen measurements, and a drop that is lost does not change the density. Tap water does change it. So in way 3 let the small bottle drain well after the tap water, before the salt water goes in.
 4. Compute the density, mass divided by volume, with three digits after the point. In way 3 divide the mass of the salt water by the mass of the tap water, and multiply by 0.998 g/mL.
 5. Write the three results on your paper, and fold it. Show it to nobody before all five have finished.
 
@@ -107,6 +107,7 @@ These are the causes that we expect, because nobody has sent us a result yet.
 - **The box gives strange numbers.** Boxes for food often have walls that lean, and round corners. Measure the length and the width at half the height of the water.
 - **All five are too high or too low.** Then it is something that all five share, and that is the scale. Weigh a full packet of a known mass.
 - **The later results are higher than the first ones.** Perhaps some salt had not dissolved. Turn the bottle over more often, and look at the bottom.
+- **The later results are lower than the first ones.** Perhaps some tap water came into the bottle with a wet vessel. With 20 mL of it the density falls by 0.0006, and with 200 mL by 0.006.
 - **Everybody agrees perfectly.** Ask if somebody saw another paper.
 
 ## Change one thing

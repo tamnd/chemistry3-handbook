@@ -34,7 +34,7 @@ Do your own work first.
 - **Look.** Most results lie between 0.065 and 0.075 (@fig:man-data-histogram). The 0.00 stands far off on its own.
 
 ::: figure fig:man-data-histogram {fig=f3-11-data-histogram-cadmium width=0.95}
-All 62 results for the cadmium in the chocolate, in steps of 0.005 mg/kg. The three of D019 are dark. The band is the certified value with its range for 95 percent. Data: [@barber2020, Table 2-2].
+All 62 results for the cadmium in the chocolate, in steps of 0.005 mg/kg. The three of D019 are red-brown. The band is the certified value with its range for 95 percent. Data: [@barber2020, Table 2-2].
 :::
 
 - **The split, and the middle.** The table has the numbers in mg/kg. If your last digit differs by one, you have counted the two results of D024 in another way, and that does no harm.
@@ -60,4 +60,4 @@ One row, three decisions. Each bar has the mean of the laboratories in the middl
 
 ## If you want to go on
 
-Do the peanut butter in the same way. Two laboratories report only that they could not see the cadmium. What do you do with a "<0.010" in a mean? Without these two and without D019 there are 19 laboratories, and their scatter $s_\mathrm{R}$ is 9.6 percent of 0.054 mg/kg. With D019 it is 21 percent. Which of the three decisions would you take here?
+Do the peanut butter in the same way. Two laboratories, D002 and D036, report only that they could not see the cadmium. What do you do with a "<0.010" in a mean? And what may the other one mean by "<0.000"? Without these two and without D019 there are 19 laboratories, and their scatter $s_\mathrm{R}$ is 9.6 percent of 0.054 mg/kg. With D019 it is 21 percent. Which of the three decisions would you take here?

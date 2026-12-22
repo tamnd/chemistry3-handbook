@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.76pt" height="150.4pt" viewBox="0 0 268.76 150.4">
 <!-- figure f3-11-data-histogram-cadmium from figs/F3/f3-11-data-histogram-cadmium.py, function data_histogram; fig:man-data-histogram -->
-<metadata id="m3-figure">{"name": "f3-11-data-histogram-cadmium", "source": "figs/F3/f3-11-data-histogram-cadmium.py", "function": "data_histogram", "labels": ["fig:man-data-histogram"], "sha256": "41d8db8ef185073322cfe358aee94df3bc361d7e56f7ab02eaf1a3db036c464b", "kind": "graph", "alt": "Columns of small squares over an axis from 0 to 0.1. The tallest two have 20 and 21 squares and reach from 0.065 to 0.075. Three dark squares belong to D019: one at zero and two at 0.060."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-data-histogram-cadmium", "source": "figs/F3/f3-11-data-histogram-cadmium.py", "function": "data_histogram", "labels": ["fig:man-data-histogram"], "sha256": "ffa1896a21f70f042079aa312aef8b7c98e17c9aa9263ed74c1c01c6d87cd704", "kind": "graph", "alt": "Columns of small squares over an axis from 0 to 0.1. The tallest two have 20 and 21 squares and reach from 0.065 to 0.075. Three red-brown squares belong to D019: one at zero and two at 0.060."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

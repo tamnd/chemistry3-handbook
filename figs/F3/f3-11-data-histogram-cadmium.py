@@ -10,7 +10,7 @@ STEP = 0.005
 
 
 @figure("f3-11-data-histogram-cadmium", size=(WIDE, 2.2), kind="graph",
-        alt="Columns of small squares over an axis from 0 to 0.1. The tallest two have 20 and 21 squares and reach from 0.065 to 0.075. Three dark "
+        alt="Columns of small squares over an axis from 0 to 0.1. The tallest two have 20 and 21 squares and reach from 0.065 to 0.075. Three red-brown "
             "squares belong to D019: one at zero and two at 0.060.")
 def data_histogram(c):
     def x(v):
