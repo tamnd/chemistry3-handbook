@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 W, H = 1.9, 3.4
 
 
-@figure("p2-07-opening", size=(FULL, 2.75), kind="drawing",
+@figure("p2-07-opening", size=(FULL, 2.75), kind="apparatus",
         alt="Four glasses with the same clear liquid. The first has no yeast and stands still. The other three have a "
             "layer of yeast on the floor: at the start there are a few bubbles, a little later the glass is full of "
             "foam to the rim, and at the end foam runs over the rim and down the outer side.")
