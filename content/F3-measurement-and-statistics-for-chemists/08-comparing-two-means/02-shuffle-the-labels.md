@@ -40,7 +40,7 @@ For the fifteen fillings nobody writes the ways down. We count them first, and a
 
 @fig:two-all-6435-ways has the gaps of all the hands. Two thirds of them lie within 0.0029 g of zero. Only 23 of the 6435 reach 0.0080 g. The real one stands outside, at the end, with nobody near it.
 
-::: figure fig:two-all-6435-ways {fig=f3-08-all-6435-ways width=1}
+::: figure fig:two-all-6435-ways {fig=f3-08-all-6435-ways width=1 interactive=gap-or-more}
 The gap for all 6435 ways to call seven of the fifteen fillings "air". Each bar counts the ways in a step of 0.0005 g. The arrow shows the one way that is Lord Rayleigh's list. Data: [@rayleigh1894].
 :::
 

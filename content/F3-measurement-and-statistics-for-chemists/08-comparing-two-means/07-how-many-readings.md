@@ -31,7 +31,7 @@ The derivation uses the bell, and you will use $t$. This costs one or two readin
 
 The number to keep in your head is 16. A gap as large as $s$ takes about 16 readings in each group, and half the gap takes four times as many.
 
-::: figure fig:two-how-many-readings {fig=f3-08-how-many-readings width=0.95}
+::: figure fig:two-how-many-readings {fig=f3-08-how-many-readings width=0.95 interactive=found-of-hundred}
 How many readings each group needs to show a gap in 80 of 100 experiments, with a limit of 5 percent. The dots are the numbers of the table. Both axes are stretched for small numbers, so that each step is a doubling.
 :::
 

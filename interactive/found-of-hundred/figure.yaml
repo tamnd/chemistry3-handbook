@@ -1,0 +1,56 @@
+# F3, chapter 8. Two groups of N readings with a true gap. How many of 100 such experiments give P below 0.05? The model computes it from
+# Student's t and the spread of the found scatter, as figs/F3/f3-08-how-many-readings.py does; nothing is drawn by lot.
+inputs:
+  - key: gap
+    label: {en: "True gap, divided by the scatter <var>s</var>", vi: "Khoảng cách thật, chia cho độ tản <var>s</var>"}
+    min: 0
+    max: 2
+    step: 0.25
+    start: 1
+  - key: n
+    label: {en: "Readings in each group", vi: "Số lần đo trong mỗi nhóm"}
+    min: 2
+    max: 100
+    step: 1
+    start: 17
+readout:
+  - key: found
+    label: {en: "experiments with <var>P</var> below 0.05, of 100", vi: "số thí nghiệm có <var>P</var> dưới 0,05, trên 100"}
+    digits: 0
+  - key: all
+    label: {en: "readings together", vi: "tổng số lần đo"}
+    digits: 0
+say:
+  nothing:
+    en: "There is no gap. The 5 are false alarms, and more readings do not change that."
+    vi: "Không có khoảng cách nào. Số 5 này là báo động giả, và đo thêm cũng không thay đổi được."
+  miss:
+    en: "The gap is real, and most of these experiments miss it."
+    vi: "Khoảng cách là có thật, vậy mà phần lớn các thí nghiệm này bỏ lỡ nó."
+  risky:
+    en: "The gap is real, and more than 20 of 100 experiments still miss it."
+    vi: "Khoảng cách là có thật, và hơn 20 trên 100 thí nghiệm vẫn bỏ lỡ nó."
+  enough:
+    en: "At least 80 of 100 experiments find the gap. This is the usual plan."
+    vi: "Ít nhất 80 trên 100 thí nghiệm tìm ra khoảng cách. Đây là kế hoạch thường dùng."
+  plenty:
+    en: "Nearly every experiment finds the gap. You could save readings."
+    vi: "Gần như thí nghiệm nào cũng tìm ra khoảng cách. Bạn có thể đo ít hơn."
+# The numbers come from the program of the still picture. The rule 16 (s/gap)^2 gives 16 for a gap of one s and 64 for half of it.
+checks:
+  - in: {gap: 1, n: 17}
+    out: {found: 81, all: 34, say: enough}
+  - in: {gap: 1, n: 5}
+    out: {found: 29, all: 10, say: miss}
+  - in: {gap: 1, n: 2}
+    out: {found: 10, all: 4, say: miss}
+  - in: {gap: 0, n: 17}
+    out: {found: 5, all: 34, say: nothing}
+  - in: {gap: 0.5, n: 64}
+    out: {found: 80, all: 128, say: enough}
+  - in: {gap: 2, n: 5}
+    out: {found: 79, all: 10, say: risky}
+  - in: {gap: 0.25, n: 100}
+    out: {found: 42, all: 200, say: miss}
+  - in: {gap: 1, n: 30}
+    out: {found: 97, all: 60, say: plenty}

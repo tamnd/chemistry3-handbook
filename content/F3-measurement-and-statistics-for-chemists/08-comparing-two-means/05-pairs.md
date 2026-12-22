@@ -32,7 +32,7 @@ This was the question of the page "Predict". If you answered "it can be chance",
 
 Look at the patients in @fig:two-sleep-pairs. Patient 7 sleeps much longer with both drugs. Patient 4 hardly gains with either. The dots are all over the place, but nearly every line goes up.
 
-::: figure fig:two-sleep-pairs {fig=f3-08-sleep-pairs width=0.95}
+::: figure fig:two-sleep-pairs {fig=f3-08-sleep-pairs width=0.95 interactive=patients-apart}
 The gain in sleep of ten patients, in hours, with drug 1 on the left and drug 2 on the right. (a) The dots of the two lists. (b) The same dots, with a line for each patient. Data: [@student1908].
 :::
 

@@ -4,7 +4,7 @@ title: A gap and its uncertainty
 
 You vote with your eyes first. @fig:two-gap-in-two-lights shows two pairs of groups. In both pictures the means are 10 mg apart, to the milligram. On the left the readings of a group lie within about 3 mg of each other. On the right they are spread over about 30 mg. Nobody needs a formula to say in which picture the two groups are different.
 
-::: figure fig:two-gap-in-two-lights {fig=f3-08-gap-in-two-lights width=1}
+::: figure fig:two-gap-in-two-lights {fig=f3-08-gap-in-two-lights width=1 interactive=gap-and-scatter}
 The same gap of 10 mg, once with little scatter and once with much. Each dot is a reading, and the short lines are the means. The numbers are made up. The scatter on the right is ten times that on the left.
 :::
 
