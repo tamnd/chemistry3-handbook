@@ -37,7 +37,7 @@ readout:
     unit: "pm"
     digits: 0
   - key: sum
-    label: {en: "Energy paid so far, one pair = 1", vi: "Năng lượng nhận được tới đây, một cặp = 1"}
+    label: {en: "Energy paid so far, counted in pairs", vi: "Năng lượng nhận được tới đây, tính bằng số cặp"}
     unit: ""
     digits: 2
 say:

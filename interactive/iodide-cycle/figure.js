@@ -10,7 +10,7 @@ chbFigure("iodide-cycle", (function () {
   function ball(x, y, r, colour) {
     return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + r + '" fill="' + colour + '" stroke="#1F2328" stroke-width="0.7"/>';
   }
-  function sub(s) { return s.replace(/_(\d)/g, '<tspan dy="3" font-size="8">$1</tspan><tspan dy="-3">\u200b</tspan>').replace(/-/g, "\u207b"); }
+  function sub(s) { return s.replace(/-/g, "\u207b").replace(/_(\d)/g, '<tspan dy="3" font-size="8">$1</tspan><tspan dy="-3">\u200b</tspan>'); }
   var DRAW = {
     peroxide: function (x, y) { return ball(x - 8, y - 6, 3, "#fff") + ball(x + 8, y + 6, 3, "#fff") + ball(x - 4.5, y, 4.6, OXY) + ball(x + 4.5, y, 4.6, OXY); },
     water: function (x, y) { return ball(x - 5, y + 4, 3, "#fff") + ball(x + 5, y + 4, 3, "#fff") + ball(x, y - 1, 4.6, OXY); },

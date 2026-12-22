@@ -37,11 +37,11 @@ readout:
     digits: 1
 say:
   right:
-    en: "The curve falls to the right here, so more N2O4 splits."
-    vi: "Ở đây đường cong dốc xuống về bên phải, nên thêm N2O4 bị tách."
+    en: "The curve falls to the right here, so more N₂O₄ splits."
+    vi: "Ở đây đường cong dốc xuống về bên phải, nên thêm N₂O₄ bị tách."
   left:
-    en: "The curve falls to the left here, so NO2 joins to N2O4."
-    vi: "Ở đây đường cong dốc xuống về bên trái, nên NO2 ghép lại thành N2O4."
+    en: "The curve falls to the left here, so NO₂ joins to N₂O₄."
+    vi: "Ở đây đường cong dốc xuống về bên trái, nên NO₂ ghép lại thành N₂O₄."
   rest:
     en: "The ball lies at the lowest point. Nothing changes any more."
     vi: "Viên bi nằm ở điểm thấp nhất. Không còn gì thay đổi nữa."

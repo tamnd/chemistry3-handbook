@@ -89,7 +89,7 @@ Test it with real steps. Add 0.01 bar, and the volume is 24.544 L. This is 0.245
 Did the slope lie? It told you how fast the gas shrinks *at* 1 bar. On the way to 2 bar the gas gets harder to press, and the slope changes all the time. A slope at a point is good for small steps. For large ones it is a first guess, and you can see in the figure on which side the guess lies.
 
 ::: figure fig:slo-chord-to-tangent {fig=f1-04-chord-to-tangent width=1 interactive=gas-chord}
-One mole of an ideal gas at 25 °C. The red line goes through the point at 1 bar and a second point. When the second point comes closer, the red line turns into the dashed one, the tangent. Its slope is $-24.8$ L/bar.
+One mole of an ideal gas at 25 °C. The solid straight line goes through the point at 1 bar and a second point. When the second point comes closer, the solid line turns into the dashed one, the tangent. Its slope is $-24.8$ L/bar.
 :::
 
 The dashed line has a name. The [tangent]{.idx} at a point goes through this point of the curve and has the slope of the curve there. To draw one by hand, lay a ruler on the curve so that near the point the curve leaves it in the same way on both sides.
