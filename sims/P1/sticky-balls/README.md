@@ -38,7 +38,8 @@ The error behind +- is that of chance, from 20 parts of the run. Pairs beyond 10
 
 - B and its two parts against the exact series with the gamma function, and its zero at 3.417928 ε.
 - 30 atoms at given places: the energy and the virial of the NIST Standard Reference Simulation Website (Lennard-Jones, cuboid cell, configuration 4) to all printed digits, for two cuts. The places are in `model/testdata`.
-- Vapour and liquid at 0.85 and 1.1 ε: pressure and energy against the coexistence table of the same website.
+- Vapour and liquid at 0.85 and 1.1 ε: pressure and energy against the coexistence table of the same website. The page lets the number of atoms change, and here it is fixed at 256. In the denser vapour that alters the energy by 1 to 2 percent, and the test allows for that.
+- The same vapour as the page has it: boxes with 0 to 74 atoms in its small cube, each with the weight that follows from the work to put one more atom in.
 - Two atoms in a box against a sum over all places.
 - Measured argon from the equation of state in the NIST Chemistry WebBook: at 1 bar from 200 to 700 K, and at 100 bar at 300, 400 and 600 K, with the fitted valley.
 - The sums that the game keeps against a new count of all pairs.

@@ -185,7 +185,7 @@ func TestCoexistence(t *testing.T) {
 	}
 	for _, x := range []struct{ heat, density, pressure, energy, tolZ, tolE float64 }{
 		{0.85, 9.6404e-3, 7.6357e-3, -0.10193, 0, 0},
-		{1.1, 5.5061e-2, 4.6010e-2, -0.49332, 0, 0},
+		{1.1, 5.5061e-2, 4.6010e-2, -0.49332, 0, 0.006},  // 256 atoms, where the number changes on the page: see TestChangingNumber
 		{0.85, 0.77681, 7.6357e-3, -5.5179, 0.02, 0.005}, // 256 atoms, where the page has about 400
 		{1.1, 0.64075, 4.6010e-2, -4.4304, 0.02, 0.005},
 	} {
@@ -203,6 +203,61 @@ func TestCoexistence(t *testing.T) {
 			t.Logf("pV/RT %.4f +- %.4f, NIST %.4f; energy %.4f +- %.4f, NIST %.4f", r.Z, r.ErrZ, x.pressure/(x.density*x.heat), r.Hold, r.ErrH, x.energy)
 		})
 	}
+}
+
+// The page has the vapour at 1.1 in a small cube of side 8 sigma, where the number of atoms changes. Its energy is an
+// average over all numbers. So this test plays boxes with 0, 1, 2, ... atoms in such a cube, finds the weight of each number
+// from the work to put one more atom in (Widom), and takes the average at the density of the page.
+func TestChangingNumber(t *testing.T) {
+	if testing.Short() {
+		t.Skip("long")
+	}
+	const heat, mean, most, rounds = 1.1, 5.5061e-2 * 512, 75, 3000
+	volume := 512 * sigma * sigma * sigma
+	c3 := Reach * Reach * Reach
+	tail := 2 * math.Pi / volume * (1/(9*c3*c3*c3) - 2/(3*c3)) // times n * n: the pairs beyond the cut
+	weight := make([]float64, most+1)                          // the logarithm
+	hold := make([]float64, most+1)
+	weight[1] = math.Log(volume) - tail/heat
+	hold[1] = tail
+	for n := 1; n < most; n++ {
+		b, err := New(n, volume/float64(n), heat, 3, uint64(n))
+		if err != nil {
+			t.Fatal(err)
+		}
+		b.Settle(1000)
+		hold[n] = 0
+		sum, tries := 0.0, max(4, n/2)
+		for range rounds {
+			b.Round()
+			hold[n] += float64(n) * b.Hold() / rounds
+			for range tries {
+				e, _, _ := b.one(-1, [3]float64{b.Side * b.draw(), b.Side * b.draw(), b.Side * b.draw()}, 0)
+				sum += math.Exp(-(e + tail*float64(2*n+1)) / heat)
+			}
+		}
+		weight[n+1] = weight[n] + math.Log(volume/float64(n+1)*sum/float64(rounds*tries))
+	}
+	average := func(push float64) (number, energy, all, last float64) {
+		for n := range most {
+			w := math.Exp(weight[n] + push*float64(n))
+			number, energy, all, last = number+w*float64(n), energy+w*hold[n], all+w, w
+		}
+		return number / all, energy / number, all, last / all
+	}
+	lo, hi := -10.0, 2.0
+	for range 60 {
+		if number, _, _, _ := average((lo + hi) / 2); number < mean {
+			lo = (lo + hi) / 2
+		} else {
+			hi = (lo + hi) / 2
+		}
+	}
+	_, energy, all, last := average(lo)
+	pressure := heat * math.Log(all) / 512
+	near(t, "the energy", energy, -0.49332, 0.004)
+	near(t, "the pressure", pressure, 4.6010e-2, 2e-4)
+	t.Logf("energy %.5f, NIST -0.49332; pressure %.6f, NIST 0.046010; the weight of %d atoms is %.1e", energy, pressure, most-1, last)
 }
 
 // Argon at 100 bar, from the same equation of state in the NIST Chemistry WebBook, against the game with the fitted
