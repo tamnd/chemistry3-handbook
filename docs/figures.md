@@ -101,7 +101,9 @@ And the rules of the library:
 - Units are upright in brackets on an axis: `plot_frame(..., x="t", xunit="s")` gives *t* (s).
 - Sizes are in inches at print size: `FULL` (5.3), `WIDE` (4.25), `HALF` (2.6) and `MARGIN` (1.5) for the width, and at most 3.6 for the height.
 
-How many figures a chapter needs is in [writing.md](writing.md), section 10, and in [plan/roadmap/levels.md](plan/roadmap/levels.md): one on each page up to the undergraduate level, and one for each main result above it. `chb` does not count them yet.
+How many figures a chapter needs is in [writing.md](writing.md), section 10, and in [plan/roadmap/levels.md](plan/roadmap/levels.md): one on each page up to the undergraduate level, and one for each main result above it. `chb figs --count` prints the figures of each chapter, for each page and of each kind, and `chb check` gives F004 for a chapter under the bar.
+
+Each figure program names its kind, so that the count of the kinds is right (F008). Write `kind="graph"` in `@figure(...)`, or the line `KIND = "graph"` in a program with `tikz()` or `draw()`. The kinds are `three-views`, `particles`, `structure`, `molecule-3d`, `orbital`, `mechanism`, `energy-profile`, `graph`, `spectrum`, `phase-map`, `apparatus`, `crystal`, `periodic-table`, `map`, `photograph`, `story` and `drawing`. The table in [plan/42-figures-and-code.md](plan/42-figures-and-code.md) says what each one shows.
 
 ## Data, error bars and a fit
 

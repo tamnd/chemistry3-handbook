@@ -1,0 +1,119 @@
+name: Books
+
+# The PDF and the EPUB of each volume with a written chapter.
+#   A tag vX.Y.Z:    `chb release` builds the books and makes the release with its notes (docs/releasing.md).
+#   A push to main:  the same books go to the prerelease "draft", so that the newest text always has a PDF and an EPUB.
+#   By hand:         the same as a push to main.
+
+on:
+  push:
+    tags: ["v*"]
+    branches: [main]
+    paths:
+      - .github/workflows/books.yml
+      - EDITION
+      - concepts/**
+      - constants/**
+      - content/**
+      - data/**
+      - elements.yaml
+      - figs/**
+      - i18n/**
+      - interactive/**
+      - labs/**
+      - lean/**
+      - mechanisms/**
+      - notation/**
+      - quantities/**
+      - refs/**
+      - structures/**
+      - substances/**
+      - thermo/**
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: books-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type == 'branch' }}
+
+env:
+  PANDOC_VERSION: "3.14"
+  TECTONIC_VERSION: "0.17.0"
+
+jobs:
+  books:
+    if: github.ref_type == 'tag' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: write # the release and its files
+      issues: read # the open doubts in the notes
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0 # the version comes from the tags
+      - name: Look for a written chapter
+        id: look
+        run: |
+          if compgen -G "content/*/*/index.md" >/dev/null; then
+            echo "chapter=yes" >>"$GITHUB_OUTPUT"
+          else
+            echo "chapter=no" >>"$GITHUB_OUTPUT"
+            echo "No chapter is on main yet, so there is no book to build." >>"$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        if: steps.look.outputs.chapter == 'yes'
+        with:
+          python-version: "3.14"
+          enable-cache: false
+      - name: Install pandoc, Tectonic and poppler
+        if: steps.look.outputs.chapter == 'yes'
+        run: |
+          curl -fsSL --retry 3 -o /tmp/pandoc.tar.gz "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
+          sudo tar -xzf /tmp/pandoc.tar.gz -C /usr/local --strip-components 1
+          curl -fsSL --retry 3 -o /tmp/tectonic.tar.gz "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%40${TECTONIC_VERSION}/tectonic-${TECTONIC_VERSION}-x86_64-unknown-linux-musl.tar.gz"
+          sudo tar -xzf /tmp/tectonic.tar.gz -C /usr/local/bin
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+      - name: Install chb at the version that EDITION pins
+        if: steps.look.outputs.chapter == 'yes'
+        run: |
+          pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
+          uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
+          uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Release the books of the tag
+        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: chb release "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
+      - name: Build the draft books
+        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'branch'
+        run: |
+          version="draft-$(date -u +%Y-%m-%d)"
+          chb build --all --formats pdf,epub --version "$version" --out books
+          mkdir draft
+          for f in books/*.pdf books/*.epub; do
+            name="$(basename "$f")"
+            cp "$f" "draft/${name/-$version/}"
+          done
+          ls -l draft
+      - name: Put the draft books in the prerelease
+        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'branch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cat >/tmp/notes.md <<EOF
+          These are the books of the newest text on \`main\`, built on $(date -u +%Y-%m-%d) from the commit ${GITHUB_SHA}. A workflow replaces the files after each change of the text, so a link to them always gives the newest draft.
+
+          A chapter in progress has only the sections that are written. For a version that does not change, take the [latest release](https://github.com/${GITHUB_REPOSITORY}/releases/latest).
+          EOF
+          if gh release view draft >/dev/null 2>&1; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/git/refs/tags/draft" -f sha="$GITHUB_SHA" -F force=true --silent
+            gh release edit draft --notes-file /tmp/notes.md --prerelease
+          else
+            gh release create draft --target "$GITHUB_SHA" --title "Draft of the newest text" --notes-file /tmp/notes.md --prerelease
+          fi
+          gh release upload draft draft/* --clobber

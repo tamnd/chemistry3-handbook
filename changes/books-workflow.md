@@ -1,0 +1,1 @@
+- Added: A workflow builds the PDF and the EPUB. A tag makes a release with the books, and the prerelease `draft` always has the books of the newest text on `main`.
