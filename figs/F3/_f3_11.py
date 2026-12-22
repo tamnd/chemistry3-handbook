@@ -155,6 +155,27 @@ assert near(SCORES["L137"], 7.3, 1) and near(SCORES["L139"], -2.8, 1) and near(S
 assert sum(abs(z) < 2 for z in SCORES.values()) == 8
 
 
-__all__ = ["BOTH", "CADMIUM", "EIGHT", "E_BOTH", "E_IN", "E_OUT", "IN", "IODINE", "KNOWN", "LIMIT_BOTH", "LIMIT_IN", "NINE", "NIST",
+def two_decimals(x):
+    """x rounded to two decimals, halves up, as a person does it."""
+    return math.floor(100 * x + 0.5 + 1e-9) / 100
+
+
+# The table of the data lab, in units of 0.0001 mg/kg: s_r, s_L, s_R, mean, median.
+CHOICES = {"without D019": TWENTY, "all 21": CADMIUM, "without the 0.00": {**CADMIUM, "D019": [0.06, 0.06]}}
+
+
+def row(t):
+    r, _, between, both = split(t)
+    m = [mean(v) for v in t.values()]
+    return [round(1e4 * v) for v in (r, between, both, mean(m), median(m))]
+
+
+assert [row(t) for t in CHOICES.values()] == [[32, 47, 56, 704, 703], [82, 67, 106, 690, 701], [31, 51, 60, 700, 701]]
+ROUNDED = {k: [two_decimals(x) for x in v] for k, v in TWENTY.items()}
+assert row(ROUNDED)[:2] == [41, 44] and sum(len(v) == 3 and len(set(v)) == 1 for v in ROUNDED.values()) == 10
+assert near(math.sqrt(variance([mean(v) for v in TWENTY.values()]) / 20), 0.0011, 4)
+
+
+__all__ = ["BOTH", "CADMIUM", "CHOICES", "EIGHT", "E_BOTH", "E_IN", "E_OUT", "IN", "IODINE", "KNOWN", "LIMIT_BOTH", "LIMIT_IN", "NINE", "NIST",
            "NIST_U95", "OUT", "PCB", "SCORES", "SIGMA", "S_BOTH", "S_IN", "S_OUT", "TRIALS", "TWENTY", "bottle", "horwitz", "house", "join",
-           "mean", "median", "near", "ordered", "percent", "ph", "six", "split", "stdev", "tint", "without"]
+           "mean", "median", "near", "ordered", "percent", "ph", "row", "six", "split", "stdev", "tint", "without"]

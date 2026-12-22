@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.91pt" height="175.67pt" viewBox="0 0 363.91 175.67">
 <!-- figure f3-11-score from figs/F3/f3-11-score.py, function score; fig:man-score -->
-<metadata id="m3-figure">{"name": "f3-11-score", "source": "figs/F3/f3-11-score.py", "function": "score", "labels": ["fig:man-score"], "sha256": "f85e30f8339ab061aff0dcd270ffb0c1b56013748068a951f1424bc58cc7776c", "kind": "graph", "alt": "Eleven bars that start at zero. L137 goes up to 7.3. L139 and L103 go down to -2.8 and -2.6. The other eight stay between -1 and 2. Lines mark 2 and 3 on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-score", "source": "figs/F3/f3-11-score.py", "function": "score", "labels": ["fig:man-score"], "sha256": "19e10dd7b7f1c19549436033a52613ee1b28872f76a2af44515bedddfd56f999", "kind": "graph", "alt": "Eleven bars that start at zero. L137 goes up to 7.3. L139 and L103 go down to -2.8 and -2.6. The other eight stay between -1 and 2. Lines mark 2 and 3 on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
