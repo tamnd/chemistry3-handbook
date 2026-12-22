@@ -42,7 +42,11 @@ $$ \left(\frac{\partial Q}{\partial B}\right)_A = -2\sum_i x_i\,(y_i - A - Bx_i)
 $$ \begin{aligned} N A + B\sum_i x_i &= \sum_i y_i, \\ A\sum_i x_i + B\sum_i x_i^2 &= \sum_i x_i y_i. \end{aligned} $$ {#eq:var-normal}
 :::
 
-The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and no pencil finds the line then.
+The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$, as in @fig:var-balance. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and no pencil finds the line then.
+
+::: figure fig:var-balance {fig=f1-06-balance width=1}
+The two conditions for the clock. Left: how far each point lies above or below the best line. Right: the same numbers, each multiplied by its $x$. In both graphs the bars add up to zero. Data: [@kerr2019, Table 1], rounded.
+:::
 
 ::: example ex:var-line (Two equations for the clock)
 For the five points $\sum x_i = 459$, $\sum y_i = 626$, $\sum x_i^2 = 51999$ and $\sum x_i y_i = 71704$. The two conditions are
@@ -65,7 +69,11 @@ The same sums of squares on two maps, with lines of equal sum. The walker change
 
 They do not. The slope with $B$ tells you what to do with $B$ *while $A$ is held*. But the valley is long, narrow, and lies aslant. A walker who changes only one number at a time comes down fast to the bed of the valley and then creeps along it with tiny steps. After seven rounds his sum of squares is still 127 s² above the best one.
 
-This is not only about lines. A chemist looks for the best temperature with the time held at one hour. Then she holds this temperature and looks for the best time. Both cuts have their top there, so she stops. If the best temperature is another one for each time, she may be far from the best pair. She has to go round again, or change both together.
+This is not only about lines. In @fig:var-one-at-a-time a chemist holds the time at one hour and finds that 65 °C is best. Then she holds 65 °C and finds that two hours are best. She has tested both, so she stops. But 65 °C was the best temperature *for one hour*. For two hours it is 57.5 °C, and the top lies farther on. She has to go round again, or change both together.
+
+::: figure fig:var-one-at-a-time {fig=f1-06-one-at-a-time width=0.8}
+Lines of equal yield, in percent, in a model with made-up numbers. One round of tests ends beside the top.
+:::
 
 The cure for the line is a better pair of inputs. Give the height $C$ of the line at the mean of the $x$, 91.8 mg, in place of the height at $x = 0$. F3 does this too. Then
 $$ \left(\frac{\partial Q}{\partial C}\right)_B = 10\,(C - 125.2), \qquad \left(\frac{\partial Q}{\partial B}\right)_C = 19725.6\,(B - 1.4435). $$
@@ -96,7 +104,11 @@ If $ac > b^2$, both parts are positive or zero, and they are zero together only 
 
 For the sum of squares over $A$ and $B$, step 1 gives $a = 2N = 10$. The others are $c = 2 \times 51999 = 103998$ and $b = 2 \times 459 = 918$. So $ac = 1.040 \times 10^6$ and $b^2 = 0.843 \times 10^6$. It is a bowl, but $b^2$ is not much smaller, and this is the narrow valley. With $C$ in place of $A$ the mixed number is zero.
 
-There is a trap in it. You may think that it is enough if both cuts bend up. Take $f = x^2 + y^2 - 3xy$. With $y = 0$ it is $x^2$, and with $x = 0$ it is $y^2$, two good valleys. But go along the diagonal, $x = y$, and $f = -x^2$. You fall. Here $a = c = 2$ and $b = -3$, so $ac = 4$ is less than $b^2 = 9$.
+There is a trap in it. You may think that it is enough if both cuts bend up. Take $f = x^2 + y^2 - 3xy$. With $y = 0$ it is $x^2$, and with $x = 0$ it is $y^2$, two good valleys. But go along the diagonal, $x = y$, and $f = -x^2$. You fall. Here $a = c = 2$ and $b = -3$, so $ac = 4$ is less than $b^2 = 9$ (@fig:var-trap).
+
+::: figure fig:var-trap {fig=f1-06-trap width=1}
+The surface $f = x^2 + y^2 - 3xy$. Left: its map, with lines of equal height. Right: the height along the green ways and along the red-brown one.
+:::
 
 Chemistry has its own field in the fog. Move the atoms a little, and their energy changes. A molecule sits in a hollow. A reaction is a way from one hollow into another, and of all ways the lowest one goes over a pass, as in @fig:var-saddle. The top of the hill in Chapter 7 of P2 is the height of this pass. Chemists who compute reactions look for exactly such a point: all slopes zero, down along one way and up along all the others.
 

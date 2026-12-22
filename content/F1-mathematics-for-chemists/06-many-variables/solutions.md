@@ -40,7 +40,7 @@ title: Solutions
 1. The slopes are $2x - 4$ and $2y + 2$, so the point is $(2, -1)$. Here $a = c = 2$ and $b = 0$, and it is a bowl.
 2. The slopes are $y$ and $x$, so the point is $(0, 0)$. Here $a = c = 0$ and $b = 1$. The surface rises along $x = y$ and falls along $x = -y$. It is a pass.
 3. $A = \frac{1}{N}\sum y_i$, the mean of all $y$. If nothing depends on $x$, the best line is level at the height of the mean.
-4. Not surely. Both cuts through this point have their top there. At another temperature another time may be better, and the best pair may lie aslant from here. He has to change both together.
+4. Not surely. Both slopes are zero there, but he has looked in two directions only. The place can be a pass that lies aslant, or the top of a smaller hill. He has to change both together, a little to each side.
 5. No, they are not zero, and the theorem is safe. It speaks of points inside the range. At an edge the surface may go on falling, and only the table ends.
 :::
 
