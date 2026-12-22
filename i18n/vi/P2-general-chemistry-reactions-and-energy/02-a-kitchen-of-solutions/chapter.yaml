@@ -1,11 +1,11 @@
 title: Một căn bếp đầy dung dịch
-budget: 54
+budget: 58
 concepts: [solution, amount-concentration, precipitate, net-ionic-equation, absorbance]
 figures: [p2-02-opening, p2-02-size-ruler, p2-02-three-views-salt, p2-02-water-around-ions, p2-02-hydrated-ion-3d, p2-02-water-share, p2-02-sugar-against-salt, p2-02-conductivity-lamps, p2-02-equal-grams, p2-02-count-in-a-box, p2-02-concentration-ruler, p2-02-why-not-add-a-litre, p2-02-volumetric-steps, p2-02-dilution-boxes, p2-02-serial-dilution, p2-02-dye-limit, p2-02-drop-sizes, p2-02-four-pairs, p2-02-ion-pairs, p2-02-mixing-grid, p2-02-spectators, p2-02-solubility-map, p2-02-solubility-range, p2-02-limiting-ion, p2-02-split, p2-02-titration-setup, p2-02-titration-particles, p2-02-titration-drops, p2-02-titre-chain, p2-02-titration-error, p2-02-light-through-glass, p2-02-phone-colorimeter, p2-02-calibration-line, p2-02-line-bends, p2-02-lab-setup, p2-02-pixel-curve, p2-02-lab-spread, p2-02-dilute-first, p2-02-burette-reading, p2-02-tool-errors, p2-02-grams-to-charge, p2-02-sea-water-balance, p2-02-river-balance, p2-02-misconception-nacl-molecules, p2-02-weak-not-thin, p2-02-summary-three-views, p2-02-problem-three-drawings, p2-02-problem-six-mixtures, p2-02-problem-box-to-equation, p2-02-problem-added-litre, p2-02-problem-lamp, p2-02-problem-meter-range, p2-02-problem-missing-ion, p2-02-problem-five-bottles, p2-02-answer-potassium-sulfate, p2-02-answer-lamp, p2-02-answer-serial-error]
 sims: [mix-ions]
 data: [sea-water-reference, rivers-hem-1985, vinegar-titration]
 sources: [arrhenius1903, atkins2016, cra2018, css2026, dailymed2024, flowers2019, grima2003, hem1985, ioc2010, mancinelli2007, naah2012, noaa2026a, poisoncontrolbattery2026, pubchem2026, un2024, vernier2025, wagman1968, yahyazadeh2025]
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/chapter.yaml
-source_hash: 2d68686e
+source_hash: 38f569cd
 translator: agent:vi-2026-12
 reviewed_by: ""

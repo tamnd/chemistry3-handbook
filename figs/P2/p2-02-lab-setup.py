@@ -54,7 +54,7 @@ def lab_setup(c):
         c.text((x + 0.62, y - 0.42), "?" if v is None else f"{v} mL" if k else "0 mL")
     # the drops
     y = 0.4
-    for k, (one, two) in enumerate((("Epsom", "salt"), ("washing", "soda"), ("baking", "soda"), ("citric", "acid"))):
+    for k, (one, two) in enumerate((("Epsom", "salt"), ("washing", "{}soda"), ("baking", "soda"), ("citric", "acid"))):
         x = 0.2 + 1.75 * k
         glass(c, x, y, 1.1, 0.95, 0.65, fill=CLEAR)
         c.label((x + 0.55, y - 0.42), f"\\text{{\\strut {one}}}", pos="center")
