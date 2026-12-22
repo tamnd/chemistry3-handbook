@@ -20,7 +20,7 @@ where a double line counts as two and a triple line as three.
 A corner with one to four lines, and the hydrogens that it hides. The dotted ends mean that the molecule goes on there. In the lower row one of the lines is double.
 :::
 
-How far can you trust the rule? It has the same limits as the four bonds of carbon. Carbon monoxide breaks it, and so do a few molecules that live for a tiny part of a second, in which a carbon has only three bonds and one lone electron. A careful writer gives such a carbon its letter or its dot. When a drawing shows a bare corner, the rule holds. You can test it with real substances in @lab:ske-hidden, where 36 formulas stand beside the counts of rings and double bonds. That tests the sum over a whole molecule, and not each corner alone.
+How far can you trust the rule? It has the same limits as the four bonds of carbon. Carbon monoxide breaks it, and so do a few molecules that live for a tiny part of a second, in which a carbon has only three bonds and one lone electron. A careful writer gives such a carbon its letter or its dot. When a drawing shows a bare corner, the rule holds. You can test it with real substances in @lab:ske-hidden, where 36 formulas stand beside the counts of rings and double bonds. That tests the sum over a whole molecule, and not each corner.
 
 ::: example ex:ske-caffeine (The ten hydrogens of caffeine)
 *Carbons.* On the skeleton of @fig:ske-count-hidden there are three ends and five corners without a letter. That gives 8 carbons.
