@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f4-11-hands-in-daily-life from figs/F4/f4-11-hands-in-daily-life.py, function daily; fig:han-daily -->
-<metadata id="m3-figure">{"name": "f4-11-hands-in-daily-life", "source": "figs/F4/f4-11-hands-in-daily-life.py", "function": "daily", "labels": ["fig:han-daily"], "sha256": "25be7f3280a203a36232df5849dcd784cb032261080326d0051f1da546173e91", "kind": "drawing", "alt": "Six things, each beside its mirror image. Above, with a hand: a screw, a glove and a spring. Below, with no hand: a nail, a cup and a spoon."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-hands-in-daily-life", "source": "figs/F4/f4-11-hands-in-daily-life.py", "function": "daily", "labels": ["fig:han-daily"], "sha256": "d6dca49b6ce716613853205e466cc53a35a97a3c3c848f5e1e821ff9ed9efcc2", "kind": "drawing", "alt": "Six things, each beside its mirror image. Above, with a hand: a screw, a glove and a spring. Below, with no hand: a nail, a cup and a spoon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
