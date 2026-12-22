@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.38pt" height="86.53pt" viewBox="0 0 362.38 86.53">
 <!-- figure p1-02-mass-share-and-atom-share from figs/P1/p1-02-mass-share-and-atom-share.py, function two_shares; fig:mol-two-shares -->
-<metadata id="m3-figure">{"name": "p1-02-mass-share-and-atom-share", "source": "figs/P1/p1-02-mass-share-and-atom-share.py", "function": "two_shares", "labels": ["fig:mol-two-shares"], "sha256": "f4f434f01e3a4bc51c17d5ae0ab539598feba22ec3018f790c1ab23e626878d0", "kind": "graph", "alt": "Two rings for water. Counted by atoms, hydrogen is 67 percent of the ring and oxygen 33 percent. By mass, hydrogen is 11.2 percent and oxygen 88.8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-mass-share-and-atom-share", "source": "figs/P1/p1-02-mass-share-and-atom-share.py", "function": "two_shares", "labels": ["fig:mol-two-shares"], "sha256": "d2e009618ac7170341d388ebd084615f0851bb434d5b60dd18f618ab532d01a3", "kind": "graph", "alt": "Two rings for water. Counted by atoms, hydrogen is 67 percent of the ring and oxygen 33 percent. By mass, hydrogen is 11.2 percent and oxygen 88.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

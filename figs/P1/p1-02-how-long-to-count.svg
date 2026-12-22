@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="114.07pt" viewBox="0 0 368.75 114.07">
 <!-- figure p1-02-how-long-to-count from figs/P1/p1-02-how-long-to-count.py, function how_long; fig:mol-how-long-to-count -->
-<metadata id="m3-figure">{"name": "p1-02-how-long-to-count", "source": "figs/P1/p1-02-how-long-to-count.py", "function": "how_long", "labels": ["fig:mol-how-long-to-count"], "sha256": "b2018d9ccfb97ea3f1ceb29fc39e30f26cb925f2a486c6737a089c57a7c25d61", "kind": "graph", "alt": "A ruler of numbers from ten to the 10 to ten to the 24, each step a factor of ten. All people together, one thing in each second, reach 8 times ten to the 9 in a second, 7 times ten to the 14 in a day, 3 times ten to the 17 in a year, 2 times ten to the 19 in 80 years, 5 times ten to the 20 in 2026 years, and one mole after 2.3 million years."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-how-long-to-count", "source": "figs/P1/p1-02-how-long-to-count.py", "function": "how_long", "labels": ["fig:mol-how-long-to-count"], "sha256": "a6d42ba1f8c35eb0d899d6d6cc7901a8c3ca104f0c291e35463f39140d7bcf65", "kind": "graph", "alt": "A ruler of numbers from ten to the 10 to ten to the 24, each step a factor of ten. All people together, one thing in each second, reach 8 times ten to the 9 in a second, 7 times ten to the 14 in a day, 3 times ten to the 17 in a year, 2 times ten to the 19 in 80 years, 5 times ten to the 20 in 2026 years, and one mole after 2.3 million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

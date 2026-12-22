@@ -27,3 +27,11 @@ title: Solutions
 5. In 100 g there are $69.9/55.845 = 1.252$ mol of iron and $30.1/15.999 = 1.881$ mol of oxygen. The ratio is $1 : 1.50$, or $2 : 3$. The formula is $\ce{Fe2O3}$.
 6. Carbon: $178 \times 0.409/12.011 = 6.06$ mol. Hydrogen: $178 \times 0.045/1.008 = 7.95$ mol. Oxygen: $178 \times 0.546/15.999 = 6.07$ mol. This is $\ce{C6H8O6}$ in one step. The three numbers are about 1 percent away from whole ones, because 178 is about 1 percent more than 176.12.
 :::
+
+::: answer chk:counting-a-gas
+1. The amount is $5.0/24.79 = 0.202$ mol for both. The helium weighs $5.0 \times 4.0026/24.79 = 0.81$ g and the air $5.0 \times 28.97/24.79 = 5.8$ g. The air outside is seven times as heavy, and that is why the balloon goes up.
+2. One litre has $1/24.79 = 0.0403$ mol, so $M = 1.13/0.0403 = 28.0$ g/mol. Nitrogen, $\ce{N2}$, has 28.014 g/mol. Carbon monoxide, $\ce{CO}$, has 28.010 g/mol, and it is a strong poison. The mass of a litre cannot tell the two from each other.
+3. The hydrogen. One gram of it is $1/2.016 = 0.496$ mol and takes 12.3 L. One gram of carbon dioxide is 0.0227 mol and takes 0.563 L. That is 22 times less, as the molar masses say.
+4. The boxes have 4 $\ce{N2}$ and 12 $\ce{H2}$ before, and 8 molecules of ammonia after. So 8 nitrogen atoms and 24 hydrogen atoms go into 8 molecules. Each has one N and three H, four atoms in all: $\ce{NH3}$.
+5. "Only as a gas, and at 25 °C and \qty{1}{bar} water is a liquid." One mole of liquid water has 18 mL. The molar volume 24.79 L is for gases.
+:::
