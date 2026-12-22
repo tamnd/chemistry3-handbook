@@ -14,7 +14,7 @@ For a mole of atoms, multiply by Avogadro's number. One electronvolt for each at
 The first ionization energies from hydrogen to calcium [@kramida2024]. In each long row the climb is broken twice.
 :::
 
-::: law law:pul-trends (Size and price in the table) {lean="none: an empirical law with exceptions"}
+::: law law:pul-trends (Size and price in the table) {lean="none: an empirical law with exceptions" evidence=lab:pul-saw}
 Along a row, from left to right, atoms of the main groups get smaller, and their first ionization energy rises. Down a column they get larger, and the energy falls. There are exceptions to both, and they have reasons.
 :::
 
