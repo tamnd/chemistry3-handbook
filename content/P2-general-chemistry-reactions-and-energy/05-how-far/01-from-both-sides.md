@@ -99,6 +99,14 @@ The part of tails after each round, simulated, from all heads and from all tails
 
 The coins leave one thing out. A coin turns without help, as a molecule $\ce{N2O4}$ splits. To make ester, two molecules must meet, and to make $\ce{N2O4}$ two brown ones must. Then the chance of a molecule depends on how many others are around. The next section shows what this does to the balance.
 
+::: simulation sim:far-both-ways (Ten thousand coins that turn back) {sim=both-ways}
+The program does the game with the coins, but without rounds. Each molecule is A or B. In each second an A turns into B with a chance that belongs to `-kf`, and a B turns back with one that belongs to `-kb`. The start values are 0.2 and 0.1, so the end is two thirds, as on the table.
+
+- Double both, with `-kf 0.4 -kb 0.2`. What happens to the time, and what to the end?
+- Double only one, with `-kf 0.4`. Guess the new end before you run it.
+- Start from the other side with `-start 1`, or take a crowd of ten with `-n 10`. Which of the two changes the end, and which only the noise?
+:::
+
 ::: check chk:from-both-sides
 1. A mixture of acid and alcohol has reached its end, with 0.67 mol of ester. Somebody adds water that has marked oxygen atoms. Years later, will you find marked oxygen only in the water?
 2. In the settled mixture, which is larger: the rate at which ester forms or the rate at which it breaks? Which is larger: the amount of ester or the amount of acid?
