@@ -34,15 +34,13 @@ The three xylenes. Count the steps from one methyl group to the other along the 
 The words **ortho, meta and para** give the distance of two groups on a benzene ring. *Ortho*: the groups are on neighbouring carbons, places 1 and 2. *Meta*: there is one carbon between them, 1 and 3. *Para*: they are opposite, 1 and 4. In names the words are cut to *o-*, *m-* and *p-*.
 :::
 
-So *o*-xylene is 1,2-dimethylbenzene, *m*-xylene is 1,3-dimethylbenzene and *p*-xylene is 1,4-dimethylbenzene. They boil within seven degrees of each other. When they freeze they are far apart, as @tbl:rin-xylenes shows. The long straight *p*-xylene fits well into a crystal, and this is so for most rings with two groups: the para form melts highest [@wikipediaarene2026].
+So *o*-xylene is 1,2-dimethylbenzene, *m*-xylene is 1,3-dimethylbenzene and *p*-xylene is 1,4-dimethylbenzene. They boil within seven degrees of each other. When they freeze they are far apart, as the table shows [@pubchem2026]. The long straight *p*-xylene fits well into a crystal, and this is so for most rings with two groups: the para form melts highest [@wikipediaarene2026].
 
 | Bottle | Systematic name | Melts at (°C) | Boils at (°C) |
-| --- | --- | ---: | ---: |
+| :------- | :------------------ | --------: | --------: |
 | *o*-xylene | 1,2-dimethylbenzene | −25 | 144 |
 | *m*-xylene | 1,3-dimethylbenzene | −48 | 139 |
 | *p*-xylene | 1,4-dimethylbenzene | 13 | 138 |
-
-: Three substances with the formula $\ce{C8H10}$ [@pubchem2026]. {#tbl:rin-xylenes}
 
 But are there only three? And could two of the three be one molecule in two drawings? A walk through all pairs of corners settles both questions, and @fig:rin-fifteen-pairs has the result.
 
@@ -72,7 +70,7 @@ Two methyl groups on six corners can be placed in $6 \times 5 / 2 = 15$ ways: si
 *Check.* $6 + 6 + 3 = 15$. No drawing is missing. The heaps of @fig:rin-fifteen-pairs have these sizes.
 :::
 
-The numbers of the heaps have a use in the laboratory too. If a machine put a second group on the ring blindly, it would hit an *ortho* place twice as often as the *para* place, because there are two of the first kind and one of the other. Real reactions are not blind, and volume O2 shows which places they prefer.
+The numbers of the heaps have a use in the laboratory too. Think of a machine that puts a second group on the ring blindly. It hits an *ortho* place twice as often as the *para* place, because there are two of the first kind and one of the other. Real reactions are not blind, and volume O2 shows which places they prefer.
 
 Before you go on, try your eye on @fig:rin-turn. One *meta* ring stands there in several positions, and in each of them you should find the same name.
 
@@ -122,10 +120,10 @@ With more groups the count rises fast, as @fig:rin-counts shows.
 How many molecules one benzene ring gives, by the groups on it. X, Y and Z are different groups.
 :::
 
-You can also let the drawings sort themselves. In @fig:rin-builder one group stays at corner 1 and the other one goes round, and drawings of one molecule fall on one heap. The paper lab at the end of the chapter does the same with scissors.
+You can also let the drawings sort themselves. In @fig:rin-builder each new drawing is turned and flipped until it falls on the heap of its molecule, or it begins a heap. The paper lab at the end of the chapter does the same with scissors.
 
 ::: figure fig:rin-builder {fig=f4-10-two-groups-builder width=1 interactive=two-groups-builder}
-One group stays at corner 1. The first three drawings start a heap each. A flip brings the last two onto heaps that are there already.
+Drawings of one molecule fall on one heap. With one group at corner 1 three drawings begin a heap each, and a flip brings the other two onto heaps that are there already.
 :::
 
 ## Rings without double lines {#sec:rin-cyclohexane}

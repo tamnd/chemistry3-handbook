@@ -64,11 +64,11 @@ Where did these names come from? Mostly from the place where somebody first foun
 Four names and the plants behind them.
 :::
 
-Take the first. Some trees of Southeast Asia give a resin that is used in incense. In Arabic it was *lubān jāwī*, frankincense from Java. In Europe the word was worn down to *benzoin* [@wikipediabenzoin2026]. If the resin is heated, an acid comes off, and so it became benzoic acid. This one syllable, *benz*, is now in benzene, benzaldehyde, benzyl and in many names of medicines. Of Java nothing but these four letters is left.
+Take the first. Some trees of Southeast Asia give a resin that is used in incense. In Arabic it was *lubān jāwī*, frankincense from Java. In Europe the word was worn down over the years, and today the resin is called *benzoin* [@wikipediabenzoin2026]. If the resin is heated, an acid comes off, and so it became benzoic acid. This one syllable, *benz*, is now in benzene, benzaldehyde, benzyl and in many names of medicines. Hardly anybody who says it thinks of Java.
 
 *Toluene* took a detour. In 1837 two chemists got it from pine oil and called it rétinnaphte. Four years later another one found it in the balsam of Tolu, a resin that was shipped from the town of Tolú in Colombia, and he called it benzoène. In 1843 Berzelius proposed toluin, after the balsam. In 1850 Cahours got the liquid from wood and wrote toluène, and that name won [@wikipediatoluene2026; @wikipediatolubalsam2026]. One liquid had four names in thirteen years. In the same year Cahours gave a second liquid from wood the name xylène, after the Greek word for wood [@wikipediaxylene2026].
 
-*Aniline* is from *anil*, a plant that gives the blue dye indigo [@wikipediaaniline2026]. The *phen* of phenol and phenyl is from a Greek word for shining, because the first such substances came as side products when gas for lamps was made [@wikipediaphenyl2026]. So an old name tells you a story about the finder. It says nothing about the structure, and you cannot work it out. You look it up, and Section 10.5 shows how.
+Vanillin took its name from the plant that has it, and *vanilla* is from a Spanish word for a little pod [@wikipediavanilla2026]. *Aniline* is from *anil*, a plant that gives the blue dye indigo [@wikipediaaniline2026]. The *phen* of phenol and phenyl is from a Greek word for shining, because the first such substances came as side products when gas for lamps was made [@wikipediaphenyl2026]. So an old name tells you a story about the finder. It says nothing about the structure, and you cannot work it out. You look it up, and Section 10.5 shows how.
 
 One family has grown out of that resin, and you may have all four members of @fig:rin-benzoic at home.
 
