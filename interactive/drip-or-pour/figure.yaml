@@ -1,0 +1,55 @@
+# F2, chapter 6. A reagent goes evenly into 100 g of water, and its reaction gives 10 kJ. What waits is computed with the model
+# of the section: it comes in evenly and is used up with a half-life. The cold flask has the long half-life.
+# The still picture is figs/F2/f2-06-how-much-waits.py.
+inputs:
+  - key: T
+    label: {en: "Time of the addition, min", vi: "Thời gian cho vào, phút"}
+    min: 1
+    max: 120
+    step: 1
+    start: 30
+  - key: h
+    label: {en: "Half-life in the flask, min (colder: longer)", vi: "Chu kỳ bán hủy trong bình, phút (càng lạnh càng dài)"}
+    min: 1
+    max: 60
+    step: 1
+    start: 10
+readout:
+  - key: wait
+    label: {en: "Waits at the end of the addition", vi: "Còn chờ khi cho xong"}
+    unit: "%"
+    digits: 0
+  - key: warm
+    label: {en: "This rest can warm the flask by", vi: "Phần này có thể làm bình nóng thêm"}
+    unit: "K"
+    digits: 1
+  - key: power
+    label: {en: "Heat on average during the addition", vi: "Nhiệt trung bình trong lúc cho vào"}
+    unit: "W"
+    digits: 1
+say:
+  little:
+    en: "Nearly each drop has reacted before the next one comes. If the addition stops, the heat stops too."
+    vi: "Gần như mỗi giọt đã phản ứng xong trước khi giọt sau đến. Ngừng cho vào thì nhiệt cũng ngừng."
+  some:
+    en: "A part of the reagent waits. The addition can stop at any moment, and the heat goes on for a while."
+    vi: "Một phần chất phản ứng còn chờ. Có thể ngừng cho vào bất cứ lúc nào, nhưng nhiệt vẫn còn ra thêm một lúc."
+  much:
+    en: "At least 40 percent waits. The thermometer has been quiet, and the danger is still in the flask."
+    vi: "Ít nhất 40 phần trăm còn chờ. Nhiệt kế vẫn yên, còn mối nguy vẫn nằm trong bình."
+# From a separate program in Python, by the closed form and once more by small steps of time.
+checks:
+  - in: {T: 30, h: 1}
+    out: {wait: 4.808983465151163, warm: 1.1504745131940581, power: 5.288389807491602, say: little}
+  - in: {T: 30, h: 10}
+    out: {wait: 42.07860535926143, warm: 10.06665199982331, power: 3.217855257818809, say: much}
+  - in: {T: 30, h: 60}
+    out: {wait: 84.51111885843477, warm: 20.217971018764302, power: 0.8604933967536237, say: much}
+  - in: {T: 120, h: 10}
+    out: {wait: 12.01952350349997, warm: 2.8754840917464044, power: 1.2219510624513894, say: some}
+  - in: {T: 60, h: 10}
+    out: {wait: 23.669215514584558, warm: 5.662491749900612, power: 2.1202995690393176, say: some}
+  - in: {T: 1, h: 60}
+    out: {wait: 99.42459525976976, warm: 23.785788339657838, power: 0.9590079003837423, say: much}
+  - in: {T: 120, h: 60}
+    out: {wait: 54.10106403333613, warm: 12.942838285487113, power: 0.6374852217592204, say: much}
