@@ -65,11 +65,11 @@ The number of alkanes by the count of their carbons. Each line of the scale is t
 ::: example ex:chn-growth (How fast does it grow?)
 *Two numbers.* There are 75 alkanes with ten carbons and 366,319 with twenty.
 
-*The factor.* $366319 / 75 = 4884$ in ten steps.
+*The factor.* $366{,}319 / 75 = 4884$ in ten steps.
 
 *Per carbon.* A factor $f$ that acts ten times gives $f^{10} = 4884$, so $f = 4884^{1/10} = 2.34$.
 
-*A look at the end.* From 19 to 20 carbons the factor is $366319 / 148284 = 2.47$. So the growth gets a little faster as you go.
+*A look at the end.* From 19 to 20 carbons the factor is $366{,}319 / 148{,}284 = 2.47$. So the growth gets a little faster as you go.
 :::
 
 This settles your guess of the first page. It also tells you why nobody has a shelf with all of them. Most of the 366,319 have never been made, and no one has a reason to make them. Their names exist already. Write down a correct name for one of them and send it to a stranger on another continent. You will both draw the same molecule, though neither of you has seen the substance.
