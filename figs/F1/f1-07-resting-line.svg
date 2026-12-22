@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.73pt" height="191.67pt" viewBox="0 0 375.73 191.67">
 <!-- figure f1-07-resting-line from figs/F1/f1-07-resting-line.py, function resting_line; fig:req-resting-line -->
-<metadata id="m3-figure">{"name": "f1-07-resting-line", "source": "figs/F1/f1-07-resting-line.py", "function": "resting_line", "labels": ["fig:req-resting-line"], "sha256": "800aa3399f1db2084a1a1ded947b1e38b8f079336abe241f28cb5bfc00e6cc77", "kind": "graph", "alt": "A slope field, time from 0 to 90 minutes and temperature from 0 to 90 degrees Celsius. Above 20 degrees the short lines fall, below it they rise, and at 20 degrees they are level. A curve from 85 degrees falls and a curve from 5 degrees rises, both toward the level line."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-resting-line", "source": "figs/F1/f1-07-resting-line.py", "function": "resting_line", "labels": ["fig:req-resting-line"], "sha256": "d2af402feb0b3a2fdc01353cada6e120d72ecf813389b483e4bd4ec792de0ab0", "kind": "graph", "alt": "A slope field, time from 0 to 90 minutes and temperature from 0 to 90 degrees Celsius. Above 20 degrees the short lines fall, below it they rise, and at 20 degrees they are level. A curve from 85 degrees falls and a curve from 5 degrees rises, both toward the level line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.42pt" height="129.16pt" viewBox="0 0 376.42 129.16">
 <!-- figure f1-07-follow-the-field from figs/F1/f1-07-follow-the-field.py, function follow_the_field; fig:req-follow-the-field -->
-<metadata id="m3-figure">{"name": "f1-07-follow-the-field", "source": "figs/F1/f1-07-follow-the-field.py", "function": "follow_the_field", "labels": ["fig:req-follow-the-field"], "sha256": "1886f2b7fa7a7c26bec1b46054732d3f1e586280472ccfc084157bbb17d4ff10", "kind": "graph", "alt": "Three graphs of the technetium from 0 to 6 hours. A walk of one straight step ends at 30.8, a walk of two steps at 42.7 and a walk of six steps at 47.9. The smooth curve ends at 50.0, always above the walk."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-follow-the-field", "source": "figs/F1/f1-07-follow-the-field.py", "function": "follow_the_field", "labels": ["fig:req-follow-the-field"], "sha256": "18d3053878b8ff44c524a21270e68bf648f0b84ad63b5fffe6888a7b0a76d0b0", "kind": "graph", "alt": "Three graphs of the technetium from 0 to 6 hours. A walk of one straight step ends at 30.8, a walk of two steps at 42.7 and a walk of six steps at 47.9. The smooth curve ends at 50.0, always above the walk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

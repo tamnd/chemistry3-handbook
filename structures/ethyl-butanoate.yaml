@@ -1,0 +1,16 @@
+id: ethyl-butanoate
+name: ethyl butanoate
+formula: C6H12O2
+charge: 0
+smiles: "CCCC(=O)OCC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.598, -0.375]
+    - [-1.732, 0.125]
+    - [-0.866, -0.375]
+    - [0, 0.125]
+    - [0, 1.125]
+    - [0.866, -0.375]
+    - [1.732, 0.125]
+    - [2.598, -0.375]

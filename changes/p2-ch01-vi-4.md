@@ -1,0 +1,1 @@
+- Added: the rest of P2 Chapter 1 in Vietnamese: section 8, the problems, the solutions, the summary and the notes.

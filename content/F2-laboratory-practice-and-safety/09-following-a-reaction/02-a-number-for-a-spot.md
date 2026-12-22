@@ -86,7 +86,7 @@ Some of these causes can be named: the paper, the liquid, the air in the glass, 
 
 What saves the method is a trick. Two spots that run side by side on one paper have the same paper, the same liquid, the same air and the same day. Whatever pushes one of them up pushes on the other as well.
 
-::: law law:tlc-same-day (Compare on one plate) {lean="none: a rule of work that rests on experience"}
+::: law law:tlc-same-day (Compare on one plate) {evidence=lab:tlc-colours-walk lean="none: a rule of work that rests on experience"}
 Two retention factors can be compared when the spots ran on one plate, side by side, at one time. A value from a book or from another day tells you where to look, and it does not prove what the spot is.
 :::
 

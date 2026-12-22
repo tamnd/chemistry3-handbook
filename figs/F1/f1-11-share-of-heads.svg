@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.63pt" height="169.23pt" viewBox="0 0 374.63 169.23">
 <!-- figure f1-11-share-of-heads from figs/F1/f1-11-share-of-heads.py, function share_of_heads; fig:cha-share-of-heads -->
-<metadata id="m3-figure">{"name": "f1-11-share-of-heads", "source": "figs/F1/f1-11-share-of-heads.py", "function": "share_of_heads", "labels": ["fig:cha-share-of-heads"], "sha256": "28cf9832798161a79b7cfc1946fa9e32072b4825ad9360d52f5a488ef755aed4", "kind": "graph", "alt": "Two graphs over 0 to 10,000 throws. Left: heads minus half of the throws. The line wanders between 50 above and 70 below, and the band around zero gets wider. Right: the share of heads. The line starts far from one half and runs close to it, and the band gets narrower."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-share-of-heads", "source": "figs/F1/f1-11-share-of-heads.py", "function": "share_of_heads", "labels": ["fig:cha-share-of-heads"], "sha256": "cce2ad016520f64c255775e845b7ce7ee7801393c712daa7b0f53119b0dc9d09", "kind": "graph", "alt": "Two graphs over 0 to 10,000 throws. Left: heads minus half of the throws. The line wanders between 19 above and 70 below, and the band around zero gets wider. Right: the share of heads. The line starts far from one half and runs close to it, and the band gets narrower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

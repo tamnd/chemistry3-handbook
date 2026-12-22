@@ -2,7 +2,7 @@
 title: Five arrows that go wrong
 ---
 
-At the university of Iowa State, 2031 students solved seven problems about arrows in the first week of their physics course [@nguyen2003]. Of those who began the second half of the course with calculus, more than a quarter could not add two arrows in a plane. In the course without calculus it was more than half. These students had half a course of physics behind them. A later test, built on the work of 2067 students, has a whole list of the errors [@barniol2014]. So if you make one of the errors below, many others have made it before you. The five boxes are ours and not taken from these papers. Answer the question in each box before you read on.
+At Iowa State University, 2031 students solved seven problems about arrows in the first week of their physics course [@nguyen2003]. Of those who began the second half of the course with calculus, more than a quarter could not add two arrows in a plane. In the course without calculus it was more than half. These students had half a course of physics behind them. A later test, built on the work of 2067 students, has a whole list of the errors [@barniol2014]. So if you make one of the errors below, many others have made it before you. The five boxes are ours and not taken from these papers. Answer the question in each box before you read on.
 
 ::: misconception mis:vec-sum-of-lengths (The sum is not as long as both together)
 One arrow is 3 cm long and another one 2 cm. How long is their sum?
@@ -29,7 +29,7 @@ Nowhere. It is a number. Its sign tells you about the angle: positive below 90°
 ::: misconception mis:vec-methane-cross (The cross on the paper is a shadow)
 You draw methane as a cross: C in the middle, and H above, below, left and right. The angles in the drawing are 90°. Is the drawing wrong?
 
-The drawing is right, and the reading is wrong. Put methane into its cube and look at the cube from the front (@fig:vec-methane-shadow). The four H are at the four corners of a square, and the bonds are a cross. This is what a camera sees. But two of the H are in front of the page and two are behind it, and the page does not say so. In the list of coordinates the third number holds this. Leave it out, and 109.47° becomes 90°. @sec:vec-four-sticks has the angle with all three numbers.
+The drawing is right, and the reading is wrong. Put methane into its cube and look at the cube from the front (@fig:vec-methane-shadow). The four H are at the four corners of a square, and the bonds are a cross. This is what a camera sees. But two of the H are in front of the page and two are behind it, and the page does not say so. In the list of coordinates the third number holds this. Leave it out, and 109.47° becomes 90°, or 180° for two H at opposite corners. @sec:vec-four-sticks has the angle with all three numbers.
 :::
 
 ::: figure fig:vec-methane-shadow {fig=f1-08-methane-shadow width=1}

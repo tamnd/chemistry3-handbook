@@ -17,7 +17,7 @@ type Species struct {
 	Charge int
 }
 
-// Parse reads a formula such as C2H5OH, Ca(OH)2, Ag+, Cu^2+, C6H5O7^3- or e-.
+// Parse reads a formula such as C2H5OH, Ca(OH)2, K4[Fe(CN)6], Ag+, Cu^2+, C6H5O7^3- or e-.
 func Parse(s string) (Species, error) {
 	sp := Species{Name: s, Atoms: map[string]int{}}
 	bad := func(why string) (Species, error) { return Species{}, fmt.Errorf("formula %q: %s", s, why) }
@@ -65,6 +65,7 @@ func Parse(s string) (Species, error) {
 		return v, err == nil && v > 0
 	}
 	stack := []map[string]int{{}} // one count for each open bracket
+	var closes []byte             // the bracket that must close each of them
 	add := func(el string, n int) {
 		if _, seen := sp.Atoms[el]; !seen {
 			sp.Atoms[el] = 0
@@ -74,13 +75,15 @@ func Parse(s string) (Species, error) {
 	}
 	for i < len(body) {
 		switch ch := body[i]; {
-		case ch == '(':
+		case ch == '(' || ch == '[':
+			closes = append(closes, map[byte]byte{'(': ')', '[': ']'}[ch])
 			stack = append(stack, map[string]int{})
 			i++
-		case ch == ')':
-			if len(stack) == 1 || len(stack[len(stack)-1]) == 0 {
+		case ch == ')' || ch == ']':
+			if len(closes) == 0 || closes[len(closes)-1] != ch || len(stack[len(stack)-1]) == 0 {
 				return bad("a bracket does not fit")
 			}
+			closes = closes[:len(closes)-1]
 			i++
 			n, ok := number()
 			if !ok {

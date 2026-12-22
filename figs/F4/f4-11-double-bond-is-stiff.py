@@ -29,11 +29,11 @@ def scene(c, o, turn, size=1.12):
     t = np.linspace(0, 2 * math.pi, 40)
     for s, theta in ((-1, 0.0), (1, math.radians(turn))):
         core = np.array([s * 0.62, 0, 0])
-        for up in (1, -1):                                   # the two halves of the wave across the plane
+        for up in (1, -1):                                   # above and below the plane, in one colour: the picture says nothing about the sign
             loop = [flat(core + ahead(theta, (0.25 * math.sin(a), up * 0.52 * (1 - math.cos(a)), 0))) for a in t]
             loop2 = [flat(core + ahead(theta, (0, up * 0.52 * (1 - math.cos(a)), 0.25 * math.sin(a)))) for a in t]
             wide = max((loop, loop2), key=lambda ps: np.ptp([p[0][0] for p in ps]))
-            parts.append((np.mean([p[1] for p in wide]), "lobe", [o + size * p[0] for p in wide], "#7C8BD9" if up > 0 else "#D9917C"))
+            parts.append((np.mean([p[1] for p in wide]), "lobe", [o + size * p[0] for p in wide], "#7C8BD9"))
         for z, name in ((1, "CH3"), (-1, "H")):
             end = core + ahead(theta, (s * 0.55, 0, 0.95 * z))
             parts.append((flat(core)[1] / 2 + flat(end)[1] / 2, "line", core, end))
