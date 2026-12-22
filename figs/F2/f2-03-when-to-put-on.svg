@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.7pt" height="139.54pt" viewBox="0 0 374.7 139.54">
 <!-- figure f2-03-when-to-put-on from figs/F2/f2-03-when-to-put-on.py, function when; fig:eha-when-to-put-on -->
-<metadata id="m3-figure">{"name": "f2-03-when-to-put-on", "source": "figs/F2/f2-03-when-to-put-on.py", "function": "when", "labels": ["fig:eha-when-to-put-on"], "sha256": "c1be78a27c0b1e540ccc6d0ddf24ec093e252df47158ff56d861160c6f4b479c", "kind": "drawing", "alt": "A line of 60 minutes with two rows of bars. The upper row is one person: weigh, dissolve, warm up, wait, write, wash up. It has three splash marks, at dissolve, at warm up and at wash up. The lower row is the neighbour: read, dilute, write, transfer, tidy. It has two marks, at dilute and at transfer, and these fall into the first person's minutes of warming up and of writing. A long bar below shows the goggles on from 0 to 60 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-when-to-put-on", "source": "figs/F2/f2-03-when-to-put-on.py", "function": "when", "labels": ["fig:eha-when-to-put-on"], "sha256": "a5e443c733bae5fcec72df573f9422fd7b986c0d2a3b67cc90e2853590d02ae6", "kind": "drawing", "alt": "A line of 60 minutes with two rows of bars. The upper row is one person: weigh, dissolve, warm up, wait, write, wash up. It has three splash marks, at dissolve, at warm up and at wash up. The lower row is the neighbour: read, dilute, write, transfer, tidy. It has two marks, at dilute and at transfer, and these fall into the first person's minutes of warming up and of writing. A long bar below shows the goggles on from 0 to 60 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

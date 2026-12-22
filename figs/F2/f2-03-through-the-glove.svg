@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.54pt" height="182.3pt" viewBox="0 0 369.54 182.3">
 <!-- figure f2-03-through-the-glove from figs/F2/f2-03-through-the-glove.py, function through; fig:eha-through-the-glove -->
-<metadata id="m3-figure">{"name": "f2-03-through-the-glove", "source": "figs/F2/f2-03-through-the-glove.py", "function": "through", "labels": ["fig:eha-through-the-glove"], "sha256": "96add08935d538bf5b4ed3accd41bcb25cd798a58411619aa850248a4ca8e04a", "kind": "particles", "alt": "Three pictures of the same piece of a film, with a liquid above it and air above a hand below it. At first the molecules of the liquid are only in the upper part of the film. Later some of them are in the middle and a few have come far. At the end they are spread from the outside to the inside, and several have come out on the side of the hand."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-through-the-glove", "source": "figs/F2/f2-03-through-the-glove.py", "function": "through", "labels": ["fig:eha-through-the-glove"], "sha256": "86474f4cf8db389bbb93a7b14e6848a6920bf02e7af59ec8879186d517982051", "kind": "particles", "alt": "Three pictures of the same piece of a film, with a liquid above it and air above a hand below it. At first the molecules of the liquid are only in the upper part of the film. Later some of them are in the middle and a few have come far. At the end they are spread from the outside to the inside, and several have come out on the side of the hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

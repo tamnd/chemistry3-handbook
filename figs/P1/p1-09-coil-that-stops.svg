@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.96pt" viewBox="0 0 378.1 126.96">
 <!-- figure p1-09-coil-that-stops from figs/P1/p1-09-coil-that-stops.py, function coil_that_stops; fig:bon-coil-that-stops -->
-<metadata id="m3-figure">{"name": "p1-09-coil-that-stops", "source": "figs/P1/p1-09-coil-that-stops.py", "function": "coil_that_stops", "labels": ["fig:bon-coil-that-stops"], "sha256": "d835beb2545b412fb287a36073cb737331a0f7463dc063256262fe994ed57cbc", "kind": "apparatus", "alt": "Left, a wheel with a coil of copper wire on its rim. Two wires lead from the coil along the axis to a meter. An arrow shows how the wheel turns. Right, a short piece of the wire at the moment when the wheel stops: the copper cores stand still, and the electrons between them still move on in the old direction, with arrows."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-coil-that-stops", "source": "figs/P1/p1-09-coil-that-stops.py", "function": "coil_that_stops", "labels": ["fig:bon-coil-that-stops"], "sha256": "b49a6c7080ac96a8688d9a865cae8d1459acd02cd9d392760e3aeadbf1992d28", "kind": "apparatus", "alt": "Left, a wheel with a coil of copper wire on its rim. Two wires lead from the coil along the axis to a meter. An arrow shows how the wheel turns. Right, a short piece of the wire at the moment when the wheel stops: the copper cores stand still, and the electrons between them still move on in the old direction, with arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

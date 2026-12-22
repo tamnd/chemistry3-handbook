@@ -21,7 +21,7 @@ $$
 @fig:pro-three-views-acid puts the three views side by side. The dye of the cabbage meets the new $\ce{H3O+}$ ions, takes protons from them, and turns red.
 
 ::: figure fig:pro-three-views-acid {fig=p2-08-three-views-acid width=1}
-Vinegar in cabbage juice, in three views. (b) follows one molecule that gives its proton. At any moment most molecules of the acid still have theirs, and Section 4 counts them. A drawing, not to scale.
+Vinegar in cabbage juice, in three views. (b) follows one molecule that gives its proton. At any moment most molecules of the acid still have theirs, and @sec:pro-constant counts them. A drawing, not to scale.
 :::
 
 ## A proton always has a partner {#sec:pro-never-alone}
@@ -62,7 +62,11 @@ It is easy to picture an acid as a loose molecule that drops protons, which then
 
 Take one mole of ethanoic acid as a gas, with nothing around it, and pull each molecule apart into $\ce{H+}$ and $\ce{CH3COO-}$. This takes 1457 kJ, with an error of about 6 [@nistwebbook2026]. That is a great deal. The energy that a molecule has from its thermal motion at room temperature is around $RT = \const[3]{R} \times \qty{298}{K} = \qty{2.48}{kJ/mol}$, some 600 times less. Left to itself, ethanoic acid would keep its proton for ever.
 
-In water the same acid gives protons in every cup. So the proton does not drop off. The lone pair of the water *takes* it. The new bond to oxygen gives back \qty{691}{kJ/mol} [@nistwebbook2026b], a little less than half of the 1457. The rest, \qty{766}{kJ/mol}, comes from all the other water, which crowds round the two ions and pulls on their charges. One water molecule takes the proton, and a crowd of them pays for it. Without a base there is no acid: the two words name the two ends of one event.
+In water the same acid gives protons in every cup. So the proton does not drop off. The lone pair of the water *takes* it. The new bond to oxygen gives back \qty{691}{kJ/mol} [@nistwebbook2026b], a little less than half of the 1457. The rest, \qty{766}{kJ/mol}, comes from all the other water, which crowds round the two ions and pulls on their charges. One water molecule takes the proton, and a crowd of them pays for it (@fig:pro-energy-of-pulling). Without a base there is no acid: the two words name the two ends of one event.
+
+::: figure fig:pro-energy-of-pulling {fig=p2-08-energy-of-pulling width=1}
+Who pays when a proton leaves ethanoic acid, in kJ/mol. The new bond to one molecule of water covers less than half of the cost. The thermal energy of a molecule is the thin line at the bottom.
+:::
 
 ## The arrows show electrons {#sec:pro-arrows}
 

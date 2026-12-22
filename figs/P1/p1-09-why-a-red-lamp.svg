@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.29pt" height="108.07pt" viewBox="0 0 299.29 108.07">
 <!-- figure p1-09-why-a-red-lamp from figs/P1/p1-09-why-a-red-lamp.py, function why_a_red_lamp; fig:bon-why-a-red-lamp -->
-<metadata id="m3-figure">{"name": "p1-09-why-a-red-lamp", "source": "figs/P1/p1-09-why-a-red-lamp.py", "function": "why_a_red_lamp", "labels": ["fig:bon-why-a-red-lamp"], "sha256": "64ef7653705c34c50c6ed337b483d13dc9289f54196736c15cc7effa67ee712d", "kind": "graph", "alt": "Two bars of equal length for the 3 volts of two cells. The red LED takes 1.97 V, and 1.03 V are left for the water. The white LED takes 2.76 V, and only 0.24 V are left."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-why-a-red-lamp", "source": "figs/P1/p1-09-why-a-red-lamp.py", "function": "why_a_red_lamp", "labels": ["fig:bon-why-a-red-lamp"], "sha256": "efc0d5faec3cb0672c45c8264891c82aafe608d1f9c90f542f4d067699717374", "kind": "graph", "alt": "Two bars of equal length for the 3 volts of two cells. The red LED takes 1.97 V, and 1.03 V are left for the water. The white LED takes 2.76 V, and only 0.24 V are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

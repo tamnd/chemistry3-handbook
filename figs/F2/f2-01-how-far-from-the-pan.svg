@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.98pt" height="226.87pt" viewBox="0 0 371.98 226.87">
 <!-- figure f2-01-how-far-from-the-pan from figs/F2/f2-01-how-far-from-the-pan.py, function how_far; fig:rsk-how-far -->
-<metadata id="m3-figure">{"name": "f2-01-how-far-from-the-pan", "source": "figs/F2/f2-01-how-far-from-the-pan.py", "function": "how_far", "labels": ["fig:rsk-how-far"], "sha256": "d13b0b29ff96b96520fc0a74568c4b6d0d966891e07a0099e919bddbd0c08cdb", "kind": "drawing", "alt": "Four pictures of one cooker with a table under them. Now: the handle sticks out, a child stands at the pan and the flame is on, and all five things of the list can happen. With the handle turned in, four are left. With the child led away, three are left. With the heat off, one is left: somebody touches the hot pan."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-how-far-from-the-pan", "source": "figs/F2/f2-01-how-far-from-the-pan.py", "function": "how_far", "labels": ["fig:rsk-how-far"], "sha256": "4889248920183862ae0400a263522152295ecc44c022530658b07791fe1ec201", "kind": "drawing", "alt": "Four pictures of one cooker with a table under them. Now: the handle sticks out, a child stands at the pan and the flame is on, and all five things of the list can happen. With the handle turned in, four are left. With the child led away, three are left. With the heat off, one is left: somebody touches the hot pan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

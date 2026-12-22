@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="204.11pt" viewBox="0 0 378.1 204.11">
 <!-- figure p1-09-walk-in-the-triangle from figs/P1/p1-09-walk-in-the-triangle.py, function walk_in_the_triangle; fig:bon-walk-in-the-triangle -->
-<metadata id="m3-figure">{"name": "p1-09-walk-in-the-triangle", "source": "figs/P1/p1-09-walk-in-the-triangle.py", "function": "walk_in_the_triangle", "labels": ["fig:bon-walk-in-the-triangle"], "sha256": "3018e63d981949877a24271292db020133aa9f9d5a4fb5a53146dd443fd4894c", "kind": "map", "alt": "The triangle of bonding with the elements sodium, copper, silicon, chlorine and oxygen on its base. From sodium a line goes up to the right and from chlorine one goes up to the left. They meet in the ionic region, at sodium chloride. The lines from silicon and oxygen meet in the covalent region, at quartz. Copper has one point on the base."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-walk-in-the-triangle", "source": "figs/P1/p1-09-walk-in-the-triangle.py", "function": "walk_in_the_triangle", "labels": ["fig:bon-walk-in-the-triangle"], "sha256": "96a05478f62e36ff3effad78152d97d795c59cae36665de61eff3b3281379949", "kind": "map", "alt": "The triangle of bonding with the elements sodium, copper, silicon, chlorine and oxygen on its base. From sodium a line goes up to the right and from chlorine one goes up to the left. They meet in the ionic region, at sodium chloride. The lines from silicon and oxygen meet in the covalent region, at quartz. Copper has one point on the base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

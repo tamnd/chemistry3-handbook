@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.97pt" height="175.94pt" viewBox="0 0 175.97 175.94">
 <!-- figure p1-09-problem-slide from figs/P1/p1-09-problem-slide.py, function problem_slide; fig:bon-problem-slide -->
-<metadata id="m3-figure">{"name": "p1-09-problem-slide", "source": "figs/P1/p1-09-problem-slide.py", "function": "problem_slide", "labels": ["fig:bon-problem-slide"], "sha256": "2a3fd7bf010ac8e9fe6ad181ea661d6c43a7de455b3b06712642b2a94efc52a9", "kind": "crystal", "alt": "A square layer of 25 ions seen from above, potassium and bromide in turn. Three arrows start at bromide ions. Arrow 1 goes one ion to the right. Arrow 2 goes along the diagonal to the next bromide ion. Arrow 3 goes half as far along the diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-problem-slide", "source": "figs/P1/p1-09-problem-slide.py", "function": "problem_slide", "labels": ["fig:bon-problem-slide"], "sha256": "6788769e79435735064e80b697e59d46c70f9db0c74d31882dbc4e1e3f1b5f8f", "kind": "crystal", "alt": "A square layer of 25 ions seen from above, potassium and bromide in turn. Three arrows start at bromide ions. Arrow 1 goes one ion to the right. Arrow 2 goes along the diagonal to the next bromide ion. Arrow 3 goes half as far along the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

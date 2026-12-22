@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="160.09pt" viewBox="0 0 302.5 160.09">
 <!-- figure f2-01-drop-under-the-oil from figs/F2/f2-01-drop-under-the-oil.py, function drop_under_oil; fig:rsk-drop-under-the-oil -->
-<metadata id="m3-figure">{"name": "f2-01-drop-under-the-oil", "source": "figs/F2/f2-01-drop-under-the-oil.py", "function": "drop_under_oil", "labels": ["fig:rsk-drop-under-the-oil"], "sha256": "bc7df1794a0aabe0566f66ebf0ce0728fb5c50f875ede7ed94d69114f17fa5e8", "kind": "particles", "alt": "Two boxes with oil. A: twelve water molecules lie close together in a flat drop on the hot ground, under the oil. B: the same twelve molecules are far apart in a large bubble. The bubble lifts the oil to the rim, and drops of oil fly out."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-drop-under-the-oil", "source": "figs/F2/f2-01-drop-under-the-oil.py", "function": "drop_under_oil", "labels": ["fig:rsk-drop-under-the-oil"], "sha256": "2978780d1f48893f3a530dddf288df49f6a0d288a3c8ce9873816be999d296b1", "kind": "particles", "alt": "Two boxes with oil. A: twelve water molecules lie close together in a flat drop on the hot ground, under the oil. B: the same twelve molecules are far apart in a large bubble. The bubble lifts the oil to the rim, and drops of oil fly out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

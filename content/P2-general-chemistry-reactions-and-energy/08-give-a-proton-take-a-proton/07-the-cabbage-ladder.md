@@ -100,9 +100,13 @@ Left: the hue as an angle, and the way of the juice from acid to base. Right: th
 
 1. **Your curve.** Plot the hue against the pH of the paper for cups 1 to 12. Join neighbours by straight lines.
 2. **The unknown.** Find the two cups whose hues have the hue of X between them, and go along the line. In the simulated row these are cup 9 with 196 at pH 8.5 and cup 10 with 126 at pH 9.5. The unknown has 161, half way, so its pH is 9.0.
-3. **How sure?** Two errors meet here. The three pictures show you how much a hue scatters, in our row 4 degrees. The line falls by 70 degrees in one step, so 4 degrees are 0.06 of a step. The paper is read to half a step, so it can be off by 0.25. The paper is the weak part, and no better phone will help. Write your answer as 9.0 ± 0.3.
+3. **How sure?** Two errors meet here. The three pictures show you how much a hue scatters, in our row 4 degrees. The line falls by 70 degrees in one step, so 4 degrees are 0.06 of a step. The paper is read to half a step, so it can be off by 0.25. The paper is the weak part (@fig:pro-hue-two-errors), and no better phone will help. Write your answer as 9.0 ± 0.3.
 4. **The truth.** Now the second person shows the hidden paper. Ours said 8 mL of B and 1 mL of W, which should have a pH between 8.9 and 9.3.
 5. **Where the cabbage is blind.** Look at cups 1 to 4. How many degrees does the hue move for one step of pH? In our row it is about 2, less than the scatter, so all pH values up to 3.5 look the same.
+
+::: figure fig:pro-hue-two-errors {fig=p2-08-hue-two-errors width=1}
+The two errors of step 3 on the axis of the pH. The narrow band comes from the scatter of the hue, and the wide band comes from the pH paper. The row of cups is simulated.
+:::
 
 We did steps 1 and 2 four thousand times with new simulated scatter. For an unknown between pH 5 and 11 the answer was within half a step in 92 of 100 rows. For one between pH 2 and 4 it was only 54 of 100.
 

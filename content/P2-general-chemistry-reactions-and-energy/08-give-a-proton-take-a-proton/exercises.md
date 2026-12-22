@@ -18,7 +18,7 @@ Name the acid and the base in each reaction, and what each of them turns into. I
 You have nitric acid with \qty{0.0050}{mol/L} and sodium hydroxide with \qty{0.0050}{mol/L}. What is the pH of each? Dilute each one a hundred times. Where are they now, and towards which number do both move?
 :::
 
-::: exercise exr:pro-draw-the-box {level=1 kind=estimation}
+::: exercise exr:pro-draw-the-box {level=1 kind=estimation views=true}
 Draw it. Ten molecules of a weak base B are in a box of water, and two of them have taken a proton. Which ions do you draw, and how many? Then add water until the box is three times as large. Draw it again: do more molecules hold a proton now, or fewer? Leave the water out.
 :::
 
@@ -43,7 +43,7 @@ A cola has pH 2.37 [@reddy2016]. How many oxonium ions are in a glass of 250 mL?
 
 ## Two ideas at once
 
-::: exercise exr:pro-unknown-box {level=2 kind=data}
+::: exercise exr:pro-unknown-box {level=2 kind=data views=true}
 @fig:pro-problem-unknown-box shows a bit of a solution. Each particle stands for \qty{0.0010}{mol/L}. Compute $\mathrm{p}K_\mathrm{a}$. Which acid of @fig:pro-pka-ruler could it be? A second sample of the same bottle might have two split molecules, or four. What do you get then, and which acids can you now rule out?
 :::
 
@@ -86,7 +86,11 @@ This is a sum on paper. A solution has pH 3.00. How much acid is in a litre, if 
 :::
 
 ::: exercise exr:pro-aspirin {level=2 kind=context}
-Aspirin is a weak acid. The dataset of IUPAC gives $\mathrm{p}K_\mathrm{a} = 3.38$, measured in a solution with much salt and marked as approximate [@iupac2026]. A cell has a skin of oily molecules. Take this as a model: only a molecule without a charge gets through that skin, and no ion does. Which part of the aspirin is whole at pH 1.7, as in an empty stomach [@dressman1990]? Which part is whole at pH 6.0? At what pH is it half?
+Aspirin is a weak acid. The dataset of IUPAC gives $\mathrm{p}K_\mathrm{a} = 3.38$, measured in a solution with much salt and marked as approximate [@iupac2026]. A cell has a skin of oily molecules. Take this as a model: only a molecule without a charge gets through that skin, and no ion does (@fig:pro-problem-aspirin). Which part of the aspirin is whole at pH 1.7, as in an empty stomach [@dressman1990]? Which part is whole at pH 6.0? At what pH is it half?
+:::
+
+::: figure fig:pro-problem-aspirin {fig=p2-08-problem-aspirin width=1}
+For @exr:pro-aspirin. The model of the skin of a cell, a drawing and not to scale. The whole molecule gets through, and the ion does not.
 :::
 
 ## An evening each

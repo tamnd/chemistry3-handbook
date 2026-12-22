@@ -1,0 +1,2 @@
+- Changed: The handbook uses chb 0.1.6. It finds two faults that stopped the build of the website: a character in `\text{...}` that KaTeX does not take, and two hyphens in the title of a reference.
+- Fixed: The first data set of F2 no longer makes pictures of P1 and P2 stale, because "F2" as the molecule of fluorine is not the folder `data/F2/`.

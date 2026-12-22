@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.05pt" height="242.8pt" viewBox="0 0 367.05 242.8">
 <!-- figure f2-01-pan-seen-by-a-chemist from figs/F2/f2-01-pan-seen-by-a-chemist.py, function pan_seen; fig:rsk-pan-seen -->
-<metadata id="m3-figure">{"name": "f2-01-pan-seen-by-a-chemist", "source": "figs/F2/f2-01-pan-seen-by-a-chemist.py", "function": "pan_seen", "labels": ["fig:rsk-pan-seen"], "sha256": "0e46fba8e4e85df896bdc6a4629f4f7ee3d468cde9dfd5085b776d38d32be3b8", "kind": "drawing", "alt": "The same kitchen with four numbered arrows. One: heat goes from the flame to the oil and to the towel. Two: the oil goes from the pan along the handle down to the child. Three: the water goes from the glass into the pan. Four: the way out goes from the cooker along the floor to the door, and the bag lies in it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-pan-seen-by-a-chemist", "source": "figs/F2/f2-01-pan-seen-by-a-chemist.py", "function": "pan_seen", "labels": ["fig:rsk-pan-seen"], "sha256": "79c602431b75d57b0505d1ac673227cdad3e684ed44606948f629c2bceda7cf7", "kind": "drawing", "alt": "The same kitchen with four numbered arrows. One: heat goes from the flame to the oil and to the towel. Two: the oil goes from the pan along the handle down to the child. Three: the water goes from the glass into the pan. Four: the way out goes from the cooker along the floor to the door, and the bag lies in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

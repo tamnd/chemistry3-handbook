@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.9pt" height="140.47pt" viewBox="0 0 367.9 140.47">
 <!-- figure f2-03-door-handle from figs/F2/f2-03-door-handle.py, function handle; fig:eha-door-handle -->
-<metadata id="m3-figure">{"name": "f2-03-door-handle", "source": "figs/F2/f2-03-door-handle.py", "function": "handle", "labels": ["fig:eha-door-handle"], "sha256": "1aa12cc1fbd9d1159a1b8505dbe80c66553a78b0f019c583fd12ca81203bb0ed", "kind": "drawing", "alt": "Five pictures from left to right with arrows between them: a gloved hand with a drop on it, a pen with a red mark, a telephone with a red mark, a door handle with a red mark, and a bare hand that takes the handle and has the red mark on its finger."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-door-handle", "source": "figs/F2/f2-03-door-handle.py", "function": "handle", "labels": ["fig:eha-door-handle"], "sha256": "d985aad53b23386ad6cd11c4fe09c97e9432521f60a86a8d8cebfbb97bb117e5", "kind": "drawing", "alt": "Five pictures from left to right with arrows between them: a gloved hand with a drop on it, a pen with a red mark, a telephone with a red mark, a door handle with a red mark, and a bare hand that takes the handle and has the red mark on its finger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

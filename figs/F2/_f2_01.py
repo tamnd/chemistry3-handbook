@@ -241,3 +241,81 @@ def hand(c, tip, angle=0.0, size=1.0, cloth=CLOTH[0], glove=None):
 
 def frame(c, x0, y0, x1, y1, colour="light", width=0.8, fill=None):
     c.rounded_rect(x0, y0, x1, y1, 0.12, fill=fill, color=colour, width=width)
+
+
+FIELDS = {"R": (HOT, ["ecognize", "the hazards"]), "A": (OIL, ["ssess", "the risk"]), "M": (CALM, ["inimize it"]), "P": (WATER, ["repare for", "the emergency"]),
+          "W": ("ink", ["Where does it go", "when I am finished?"]), "S": ("ink", ["What would", "make me stop?"])}
+
+
+SHORT = {"R": "ecognize", "A": "ssess", "M": "inimize", "P": "repare", "W": "Where to?", "S": "Stop when"}
+
+
+def sheet_high(head, rows, step=0.38, short=False):
+    """The height of a sheet, which its program needs for the size of the drawing."""
+    return (0.62 if head else 0) + sum(max(len(lines), 2 if len(FIELDS[k][1]) > 1 and not short else 1) * step + 0.24 for k, lines in rows)
+
+
+def sheet(c, x0, x1, top, head, rows, label=3.7, step=0.38, hand=True, show=None, short=False):
+    """The sheet with four questions, from its top edge down. rows is a list of (letter, lines); the letters W and S are the two lines below the
+    fields. Gives the y of the lower edge and the middle of each field."""
+    show = show or {}
+    high = {k: sheet_high(None, [(k, lines)], step, short) for k, lines in rows}
+    low = top - sheet_high(head, rows, step, short)
+    c.polygon([(x0, low), (x1, low), (x1, top), (x0, top)], fill="white", width=1.1)
+    y = top
+    if head:
+        c.polygon([(x0, top - 0.62), (x1, top - 0.62), (x1, top), (x0, top)], fill=tint("ink", 0.9), width=1.1)
+        for x, name, word in head:
+            c.text((x0 + x, top - 0.31), r"\strut " + (r"\textcolor{black!55}{" + name + "} " if name else "") + (r"\textit{" + word + "}" if word else ""), pos="right", gap=0, size="footnotesize")
+        y -= 0.62
+    mid = {}
+    for k, lines in rows:
+        colour, words_of = FIELDS[k] if not short else (FIELDS[k][0], [SHORT[k]])
+        h = high[k]
+        if y < top:
+            c.segment((x0, y), (x1, y), width=0.6)
+        four = k in "RAMP"
+        if four:
+            c.polygon([(x0, y - h), (x0 + 0.52, y - h), (x0 + 0.52, y), (x0, y)], fill=tint(colour, 0.0), color=None)
+            c.text((x0 + 0.26, y - h / 2), r"\textbf{" + k + "}", color="white", gap=0, size="normalsize")
+        v = y - h / 2 + (len(words_of) - 1) * step / 2
+        for i, w in enumerate(words_of):
+            c.text((x0 + (0.66 if four else 0.14), v - i * step), r"\strut " + (k if four and i == 0 else "") + w, pos="right", gap=0, size="footnotesize", color=colour)
+        v = y - h / 2 + (len(lines) - 1) * step / 2
+        for i, w in enumerate(lines):
+            if w:
+                c.text((x0 + label, v - i * step), r"\strut " + (r"\textit{" + w + "}" if hand else w), pos="right", gap=0, size="footnotesize", color=show.get((k, i), "ink"))
+        mid[k] = y - h / 2
+        y -= h
+    c.segment((x0 + label - 0.18, low), (x0 + label - 0.18, top - (0.62 if head else 0)), width=0.6)
+    c.polygon([(x0, low), (x1, low), (x1, top), (x0, top)], width=1.1)
+    return low, mid
+
+
+def slice_(c, x, y, h=2.6, w=0.62, lean=0.55, holes=(), colour=OIL, fill=0.62, patch=()):
+    """One slice of a set, seen from the side and a little from the front. A hole is (part of the width, part of the height, size)."""
+    def p(u, v):
+        return (x + w * (u - 0.5) * 2, y + h * v + lean * (u - 0.5) * 2)
+    c.polygon([p(0, 0), p(1, 0), p(1, 1), p(0, 1)], fill=tint(colour, fill), color=colour, width=1.0)
+    c.polygon([p(1, 0), (p(1, 0)[0] + 0.1, p(1, 0)[1]), (p(1, 1)[0] + 0.1, p(1, 1)[1]), p(1, 1)], fill=tint(colour, 0.2), color=colour, width=0.7)
+    for which, inside in ((holes, "white"), (patch, tint(CALM, 0.25))):
+        for u, v, r in which:
+            q = p(u, v)
+            pts = []
+            for i in range(24):
+                t = 2 * math.pi * i / 24
+                a, b = 0.72 * r * math.cos(t), r * math.sin(t)
+                pts.append((q[0] + a, q[1] + b + lean / w * a))
+            c.path(pts, closed=True, fill=inside, color=colour if inside == "white" else CALM, width=0.8)
+
+
+def bubble(c, x, y, w, h, lines, tip, size="footnotesize", colour="ink", fill="white"):
+    """A speech bubble with its middle at (x, y); tip is the mouth of the speaker."""
+    side = -1 if tip[1] < y else 1
+    b = y + side * h / 2
+    u = min(max(tip[0], x - w / 2 + 0.35), x + w / 2 - 0.35)
+    c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.16, fill=fill, color=colour, width=0.8)
+    c.polygon([(u - 0.14, b - side * 0.03), (u + 0.14, b - side * 0.03), tip], fill=fill, color=None)
+    c.path([(u - 0.14, b), tip, (u + 0.14, b)], color=colour, width=0.8)
+    lines = [lines] if isinstance(lines, str) else lines
+    words(c, x, y + (len(lines) - 1) * 0.19, lines, size=size, step=0.38)

@@ -1,0 +1,45 @@
+# F2, chapter 3. The greasy flask of fig:eha-ladder-of-controls. One person cleans it, and ten people are in the room.
+# Step 1 is the highest: soap and water. Step 2: 10 mL of ethanol. Step 3: 100 mL of acetone in the hood. Steps 4 and 5: 100 mL at the open bench.
+inputs:
+  - key: step
+    label: {en: "Step (1 is the top of the ladder)", vi: "Bậc (1 là bậc trên cùng)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+readout:
+  - key: act
+    label: {en: "People who have to do something right, each time", vi: "Số người phải làm đúng, lần nào cũng vậy"}
+    unit: ""
+    digits: 0
+  - key: air
+    label: {en: "Solvent that can come into the air of the room", vi: "Dung môi có thể bay vào không khí trong phòng"}
+    unit: "mL"
+    digits: 0
+say:
+  s1:
+    en: "Leave it out. Soap and a brush: no solvent and no vapour. Left are wet hands."
+    vi: "Bỏ hẳn. Xà phòng và chổi: không dung môi, không hơi. Chỉ còn đôi tay ướt."
+  s2:
+    en: "Another, or less. 10 mL of ethanol in place of 100 mL of acetone. A little vapour is left, and it burns."
+    vi: "Đổi chất, hoặc dùng ít đi. 10 mL etanol thay cho 100 mL axeton. Vẫn còn một ít hơi, và hơi ấy cháy được."
+  s3:
+    en: "Close it in. The vapour goes up the duct, as long as the sash is low and the hands move slowly."
+    vi: "Nhốt nó lại. Hơi đi lên ống, miễn là cửa kính hạ thấp và tay đưa chậm."
+  s4:
+    en: "Make a rule. No flame in the room: all ten have to keep it, every day, and the vapour is still there."
+    vi: "Đặt quy định. Không có lửa trong phòng: cả mười người phải giữ, ngày nào cũng vậy, mà hơi thì vẫn còn đó."
+  s5:
+    en: "Wear something. Goggles and gloves help only the one who wears them, and the vapour is still there."
+    vi: "Mang đồ bảo hộ. Kính và găng chỉ giúp người đang mang, mà hơi thì vẫn còn đó."
+checks:
+  - in: {step: 1}
+    out: {act: 0, air: 0, say: s1}
+  - in: {step: 2}
+    out: {act: 1, air: 10, say: s2}
+  - in: {step: 3}
+    out: {act: 1, air: 0, say: s3}
+  - in: {step: 4}
+    out: {act: 10, air: 100, say: s4}
+  - in: {step: 5}
+    out: {act: 10, air: 100, say: s5}

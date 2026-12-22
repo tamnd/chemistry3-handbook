@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.26pt" height="176.47pt" viewBox="0 0 333.26 176.47">
 <!-- figure f2-01-one-gram-of-steam from figs/F2/f2-01-one-gram-of-steam.py, function one_gram; fig:rsk-one-gram-of-steam -->
-<metadata id="m3-figure">{"name": "f2-01-one-gram-of-steam", "source": "figs/F2/f2-01-one-gram-of-steam.py", "function": "one_gram", "labels": ["fig:rsk-one-gram-of-steam"], "sha256": "260054ecd8f982327e123b9811a25dbfe0e5c31cffa9549bcf4edbdc3d96ef92", "kind": "graph", "alt": "Three bodies on one scale. A cube of water with an edge of 1 centimetre, 1 gram. A cube of steam with an edge of 11.9 centimetres, 1.7 litres, also 1 gram. A carton of milk of 1 litre, 7 centimetres wide and 20.4 centimetres high, for comparison."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-one-gram-of-steam", "source": "figs/F2/f2-01-one-gram-of-steam.py", "function": "one_gram", "labels": ["fig:rsk-one-gram-of-steam"], "sha256": "c680d0c8bdcc1af9b2b2cc5260ee1c3ee8c49ce39b11b31ae9a061766c9e7c1b", "kind": "graph", "alt": "Three bodies on one scale. A cube of water with an edge of 1 centimetre, 1 gram. A cube of steam with an edge of 11.9 centimetres, 1.7 litres, also 1 gram. A carton of milk of 1 litre, 7 centimetres wide and 20.4 centimetres high, for comparison."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

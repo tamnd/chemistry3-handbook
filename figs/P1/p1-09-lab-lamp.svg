@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="145pt" viewBox="0 0 378.07 145">
 <!-- figure p1-09-lab-lamp from figs/P1/p1-09-lab-lamp.py, function lab_lamp; fig:bon-lab-lamp -->
-<metadata id="m3-figure">{"name": "p1-09-lab-lamp", "source": "figs/P1/p1-09-lab-lamp.py", "function": "lab_lamp", "labels": ["fig:bon-lab-lamp"], "sha256": "afd17239d85a4bb9f919f075a8238acf3e4b2f9d2bcae0b3996f1d2f33b97159", "kind": "apparatus", "alt": "Three drawings of one circuit: two cells in a row, from the plus end a resistor of 100 ohm, then the long leg of a red LED; from its short leg a wire goes to a copper strip, and another wire goes from the minus end to a second strip. First: the strips touch each other and the LED is lit. Second: the strips lie apart in a small heap of dry grains. Third: the strips stand at two opposite walls of an open cup with a solution, far from each other."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-lab-lamp", "source": "figs/P1/p1-09-lab-lamp.py", "function": "lab_lamp", "labels": ["fig:bon-lab-lamp"], "sha256": "2d18110dcd96434505d9133280ceade4d0dd40bc01459621597a9ad63a518bae", "kind": "apparatus", "alt": "Three drawings of one circuit: two cells in a row, from the plus end a resistor of 100 ohm, then the long leg of a red LED; from its short leg a wire goes to a copper strip, and another wire goes from the minus end to a second strip. First: the strips touch each other and the LED is lit. Second: the strips lie apart in a small heap of dry grains. Third: the strips stand at two opposite walls of an open cup with a solution, far from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
