@@ -45,7 +45,7 @@ At the left of @fig:han-read is the drawing of L-alanine from Chapter 6, now wit
 Rank 1 is $\ce{NH2}$, at the bottom. Rank 2 is $\ce{COOH}$, at the upper right. Rank 3 is $\ce{CH3}$, at the upper left. From the bottom to the right and on to the upper left: that is against the clock. L-Alanine is *S*. Its mirror image, D-alanine, is *R*.
 :::
 
-::: figure fig:han-read {fig=f4-11-clockwise-r width=1}
+::: figure fig:han-read {fig=f4-11-clockwise-r width=1 interactive=letter-reader}
 L-Alanine and L-cysteine. All groups are on the same places, and the letters are different.
 :::
 

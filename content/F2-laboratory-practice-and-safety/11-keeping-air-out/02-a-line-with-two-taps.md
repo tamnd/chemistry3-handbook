@@ -109,7 +109,7 @@ How does a flask get in without the air? Through a small room with two doors, th
 The way through the lock. One of the two doors is always closed, and between them the air is taken out and nitrogen comes in, several times.
 :::
 
-You know what happens between the doors. It is the emptying and filling of @sec:air-three-times once more, now with a box in the place of the flask.
+You know what happens between the doors. It is the emptying and filling of @sec:air-three-times once more, now with a small room in the place of the flask. The flask in the picture is open, and this has a reason. A flask that was closed tight would bring its own air along. And with the air inside and nothing outside, its glass could burst.
 
 The weak place is easy to guess. A guide of a university calls the gloves the weakest part of the box, and small holes in them the most common way for air to get in [@mitglovebox2023]. A ring or a sharp edge is enough. The hole works in both directions, so what is in the box can also come out to the hand.
 
@@ -140,10 +140,10 @@ of gas, and ten litres become 6.9 m³.
 
 This gas needs room. Let us be careful and say that it pushes out fresh air first and then mixes with the rest. Then 13.1 m³ of air stay, and the share of the oxygen is
 $$ \frac{\qty{13.1}{m^3}}{\qty{20}{m^3}} \times 0.209 = 0.137 , $$
-or 13.7 percent. If the nitrogen mixes at once, some of it leaves with the air, and the answer is 14.8 percent. The truth lies between the two.
+or 13.7 percent. If the nitrogen mixes at once, some of it leaves with the air, and the answer is 14.8 percent. Both numbers are a mean over the whole room. The cold gas is heavier than the air and stays near the floor at first, so close to the vessel there can be far less oxygen than that.
 :::
 
-What do 14 percent mean for a person? The table of an American safety board says: a person tires quickly, moves badly and judges badly. Below 10 percent people cannot move, and they faint and die [@csbnitrogen2003]. The worst part is that nobody notices it. Nitrogen has no smell, and the body gives no warning when oxygen is missing. @fig:air-room shows how much the size of the room decides.
+What do such numbers mean for a person? An American safety board has a table. Already at 16 percent a person thinks and moves less well. At 14 percent a person tires quickly, moves badly and judges badly. Below 10 percent people cannot move, and they faint and die [@csbnitrogen2003]. The worst part is that nobody notices it. Nitrogen has no smell, and the body gives no warning when oxygen is missing. @fig:air-room shows how much the size of the room decides.
 
 ::: figure fig:air-room {fig=f2-11-nitrogen-in-a-room width=1 interactive=nitrogen-in-a-room}
 The oxygen in four closed rooms after liquid nitrogen has become a gas, counted in the careful way of @ex:air-nitrogen-in-a-room.

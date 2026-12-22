@@ -16,7 +16,7 @@ assert ROWS[0][0] < ROWS[1][0] < A < ROWS[2][0] and ROWS[-1][0] < B
 
 
 @figure("f3-12-lead-of-1914", size=(WIDE, 2.7), aspect="auto", kind="graph",
-        alt="Six atomic weights of lead on an axis from 205.9 to 208.1. Lead from uranium ores has 206.046, 206.08, 206.40 and 206.736, "
+        alt="Six atomic weights of lead on an axis from 205.9 to 208.2. Lead from uranium ores has 206.046, 206.08, 206.40 and 206.736, "
             "ordinary lead 207.190, and lead from a thorium ore 207.74. A band shows the interval of the table, 206.14 to "
             "207.94. The two lowest values lie to the left of it.")
 def lead_of_1914(c):

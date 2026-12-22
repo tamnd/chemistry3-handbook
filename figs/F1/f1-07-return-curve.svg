@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.73pt" height="175.96pt" viewBox="0 0 321.73 175.96">
 <!-- figure f1-07-return-curve from figs/F1/f1-07-return-curve.py, function return_curve; fig:req-return-curve -->
-<metadata id="m3-figure">{"name": "f1-07-return-curve", "source": "figs/F1/f1-07-return-curve.py", "function": "return_curve", "labels": ["fig:req-return-curve"], "sha256": "72b461abc70be594d8cdea43c6f756809bcd0f704b19759b10b3712211c16e05", "kind": "graph", "alt": "The share of B in percent over 90 minutes. One curve rises from 0, one falls from 100, and both come to rest at 40. After 13.9 minutes they are at 20 and at 70, halfway."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-return-curve", "source": "figs/F1/f1-07-return-curve.py", "function": "return_curve", "labels": ["fig:req-return-curve"], "sha256": "9b2712743738cc9e7a2a61ff4f1b87df3c075dc60ec25fde985309e15ad8a76e", "kind": "graph", "alt": "The share of B in percent over 90 minutes. One curve rises from 0, one falls from 100, and both come to rest at 40. After 13.9 minutes they are at 20 and at 70, halfway."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

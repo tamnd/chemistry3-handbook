@@ -1,0 +1,1 @@
+- Fixed: F2 Chapter 13, "The right bottle": a beaker of waste whose bottle nobody knows waits in the fume hood, and the person in charge is told at once. A beaker without a name is not touched.
