@@ -124,7 +124,7 @@
     vi: orbital
   forms:
     en: [orbitals]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [energy-level]
 - id: quantum-number
   term:
@@ -132,35 +132,35 @@
     vi: số lượng tử
   forms:
     en: [quantum numbers]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/05-names-and-shapes
   prerequisites: [orbital]
 - id: wave-function
   term:
     en: wave function
   forms:
     en: [wave functions]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [energy-level]
 - id: electron-density
   term:
     en: electron density
   forms:
     en: [electron densities]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/03-the-cloud
   prerequisites: [wave-function]
 - id: node
   term:
     en: node
   forms:
     en: [nodes]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/05-names-and-shapes
   prerequisites: [wave-function]
 - id: electron-spin
   term:
     en: electron spin
   forms:
     en: [electron spins]
-  home: P1/06-an-electron-is-not-a-planet
+  home: P1/06-an-electron-is-not-a-planet/06-a-fourth-number
   prerequisites: [quantum-number]
 - id: electron-configuration
   term:
