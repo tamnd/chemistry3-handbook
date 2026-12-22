@@ -27,3 +27,11 @@ title: Solutions
 4. The slope gets steeper, because the leak is larger. $\Delta H$ belongs to the reaction and stays. The place where the line meets the axis should stay too, as long as the correction works. With a large leak the cooling is no longer a straight line, and the correction gets worse.
 5. No, 3.3 K again. There is twice the extent and twice the mass.
 :::
+
+::: answer chk:hess
+1. Twice the second equation, so $2 \times (-282.99) = -565.98$ kJ/mol. The reverse reaction has $+565.98$ kJ/mol.
+2. The water is liquid in one place and a gas in the other. These are two rungs, 44.01 kJ apart, so nothing drops out. Turn the second equation around first. Then the liquid water stands on both sides, and the sum is $\ce{H2(g) + 1/2 O2(g) -> H2O(g)}$ with $-285.83 + 44.01 = -241.82$ kJ/mol.
+3. They left before, as heat, when Hess mixed the acid with the water. The acid came to the ammonia from a lower rung.
+4. Take the first equation, and the second one twice and turned around: $\Delta H^\circ = -393.51 + 2 \times 282.99 = +172.47$ kJ/mol. The sign is plus, so the reaction cools the fire. It gives a gas that can burn later.
+5. The way up to the atoms costs more, and the way down from them gives more, by the same amount. The sum of the two is what counts, and it does not change.
+:::

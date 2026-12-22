@@ -1,0 +1,53 @@
+# P2, chapter 3. A round trip from graphite and oxygen to carbon dioxide and back, over two stations that the reader
+# chooses. The enthalpies are the values of formation of NBS Technical Note 270 (thermo/nbs270.yaml), in kJ/mol.
+# The still picture is figs/P2/p2-03-hess-loop.py.
+# The stations, from the top: 1 C(g) + 2 O(g) = 716.68 + 2 * 249.17, 2 C(g) + O2(g), 3 graphite + 2 O(g),
+# 4 CO(g) + O(g) = -110.52 + 249.17, 5 diamond + O2(g), 6 CO(g) + 1/2 O2(g).
+inputs:
+  - key: out
+    label: {en: "Station on the way out, from the top", vi: "Trạm trên đường đi, đếm từ trên"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: back
+    label: {en: "Station on the way back, from the top", vi: "Trạm trên đường về, đếm từ trên"}
+    min: 1
+    max: 6
+    step: 1
+    start: 6
+readout:
+  - key: there
+    label: {en: "The two steps out", vi: "Hai bước đi"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: home
+    label: {en: "The two steps back", vi: "Hai bước về"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: loop
+    label: {en: "All four", vi: "Cả bốn bước"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  start:
+    en: "Out over single carbon atoms, back over carbon monoxide. Choose another station and watch the sums."
+    vi: "Đi qua các nguyên tử carbon rời, về qua carbon monoxide. Hãy chọn trạm khác và xem các tổng."
+  other:
+    en: "The steps change, and the sums do not. Only the start and the end count."
+    vi: "Các bước thay đổi, còn các tổng thì không. Chỉ điểm đầu và điểm cuối là quan trọng."
+  atoms:
+    en: "Everything is taken apart into atoms. The climb is the highest, and the way down gives all of it back."
+    vi: "Mọi thứ bị tách thành nguyên tử. Đoạn leo là cao nhất, và đường xuống trả lại toàn bộ."
+  same:
+    en: "Out and back over the same station. Each step has its reverse, with the other sign."
+    vi: "Đi và về qua cùng một trạm. Mỗi bước có bước ngược của nó, với dấu ngược lại."
+checks:
+  - in: {out: 2, back: 6}
+    out: {there: -393.51, home: 393.51, loop: 0, say: start}
+  - in: {out: 5, back: 3}
+    out: {there: -393.51, home: 393.51, loop: 0, say: other}
+  - in: {out: 1, back: 4}
+    out: {there: -393.51, home: 393.51, loop: 0, say: atoms}
+  - in: {out: 3, back: 3}
+    out: {there: -393.51, home: 393.51, loop: 0, say: same}
