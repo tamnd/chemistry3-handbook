@@ -1,0 +1,9 @@
+key: usgs2011
+type: report
+title: "Change to solubility equations for oxygen in water"
+publisher: U.S. Geological Survey, Office of Water Quality, Technical Memorandum 2011.03
+year: 2011
+url: https://water.usgs.gov/water-resources/memos/documents/WQ.2011.03.pdf
+accessed: 2026-12-22
+open: true
+note: Equation 7 of the attachment, after Benson and Krause, gives 8.26 mg/L for fresh water at 25 C and 1 atm, which is 0.258 mmol/L.

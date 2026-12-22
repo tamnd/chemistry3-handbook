@@ -42,10 +42,10 @@ From 100 kWh of electricity to hydrogen and back. The hydrogen is counted by the
 
 Multiply the shares: $0.61 \times 0.60 = 0.37$. Of 100 kWh on the windy night you get 37 in the evening. A study of power grids gives the same 37 percent for the common case, and 48 percent if both machines are as good as they get [@lu2022]. We did not count the work of pressing the gas into a tank, so a real plant can be worse.
 
-Is that a bad deal? It depends on what you compare it with. If the wind turbine would stand still that night, 37 is more than nothing. And a tank is a simple thing. A plant that stores twice as much needs a larger tank, not more cells. For one night a battery is better, for a dark month the tank may win.
+Is that a bad deal? It depends on what you compare it with. If the wind turbine would otherwise stand still that night, 37 is more than nothing. And a tank is a simple thing. A plant that stores twice as much needs a larger tank, not more cells. For one night a battery is better, for a dark month the tank may win.
 
 There is also a way to use the hydrogen without going back at all. Look at this equation:
-$$ \ce{Fe2O3 + 3H2 -> 2Fe + 3H2O} $$
+$$ \ce{Fe2O3(s) + 3H2(g) -> 2Fe(s) + 3H2O(g)} $$
 At room temperature it is a little uphill, by 56 kJ, but steam is a gas and its entropy is large. In a hot furnace it runs. It takes the oxygen from the ore without any carbon, and the smoke is steam. It is also rust, going home.
 
 That closes the circle of this chapter. Iron falls down to rust by itself, in a drop with two ends. You can slow it with a coat, or give it a metal that falls first. And if you pay, you can go up again. The price has two parts. The first is a count of electrons that nobody can change. The second is the volts, and there is still much to win.
