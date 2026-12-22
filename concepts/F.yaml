@@ -348,13 +348,13 @@
     vi: đại lượng đo
   forms:
     en: [measurands]
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/02-what-exactly-do-you-mean
   prerequisites: []
 - id: resolution
   term:
     en: resolution
     vi: độ phân giải
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/03-reading-a-scale
   prerequisites: []
 - id: standard-uncertainty
   term:
@@ -362,14 +362,14 @@
     vi: độ không đảm bảo đo chuẩn
   forms:
     en: [standard uncertainties]
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/03-reading-a-scale
   prerequisites: [measurand]
 - id: measurement-error
   term:
     en: measurement error
   forms:
     en: [measurement errors]
-  home: F3/01-what-is-a-measurement
+  home: F3/01-what-is-a-measurement/05-a-result-is-a-range
   prerequisites: [measurand]
 - id: base-unit
   term:
