@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.13pt" height="139.95pt" viewBox="0 0 286.13 139.95">
 <!-- figure p1-04-foil-setup from figs/P1/p1-04-foil-setup.py, function foil_setup; fig:nuc-foil-setup -->
-<metadata id="m3-figure">{"name": "p1-04-foil-setup", "source": "figs/P1/p1-04-foil-setup.py", "function": "foil_setup", "labels": ["fig:nuc-foil-setup"], "sha256": "7030a20d9ae3fd9e2b1040adbee3a1b829df4e596173c875fa245bc067d1f219", "kind": "apparatus", "alt": "The apparatus of Geiger and Marsden seen from above. A source in a lead box sends a narrow beam to the right through a hole. The beam meets a thin gold foil in the middle. Most of it goes straight on. One path turns by 50 degrees and hits a small screen in front of a microscope. The microscope can go around the foil on a circle, and a dashed copy stands at 120 degrees, on the side of the source."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-foil-setup", "source": "figs/P1/p1-04-foil-setup.py", "function": "foil_setup", "labels": ["fig:nuc-foil-setup"], "sha256": "4ea3053b0763e66a343e60f77719415009873f4e71830b6a4075dad651a77950", "kind": "apparatus", "alt": "The apparatus of Geiger and Marsden seen from above. A source in a lead box sends a narrow beam to the right through a hole. The beam meets a thin gold foil in the middle. Most of it goes straight on. One path turns by 50 degrees and hits a small screen in front of a microscope. The microscope can go around the foil on a circle, and a dashed copy stands at 120 degrees, on the side of the source."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

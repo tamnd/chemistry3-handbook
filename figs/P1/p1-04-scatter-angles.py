@@ -3,7 +3,7 @@ Table II, multiplied by one number, because the paper gives them for a foil and 
 
 import math
 
-from _p1_04 import FLASHES, FOIL, METAL, NEAR, POS, SPREAD
+from _p1_04 import FLASHES, FOIL, METAL, NEAR, POS, SPREAD, under
 
 from chb.figlib import WIDE, figure
 from chb.figlib import physics as pl
@@ -48,4 +48,4 @@ def scatter_angles(c):
     c.text((2, 3.2), "ball as large as the atom", pos="right", gap=3, color=METAL)
     c.text((40, -2.6), "point, formula of Rutherford", pos="right", gap=3, color=POS)
     c.text((97, -4.4), "flashes counted in 1913", pos="right", gap=3)
-    c.caption = "angle from the straight path, in degrees"
+    under(c, 90, -7, "angle from the straight path, in degrees")

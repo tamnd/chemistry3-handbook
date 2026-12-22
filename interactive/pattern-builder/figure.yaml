@@ -1,0 +1,52 @@
+# P1, chapter 4. The mass spectrum of a molecule with some atoms of chlorine and bromine: the atoms are added one by one, and
+# each one splits every line in two. The still picture is figs/P1/p1-04-pattern-builder.py.
+inputs:
+  - key: cl
+    label: {en: "Atoms of chlorine", vi: "Số nguyên tử clo"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: br
+    label: {en: "Atoms of bromine", vi: "Số nguyên tử brom"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: lines
+    label: {en: "Number of lines", vi: "Số vạch"}
+    digits: 0
+  - key: top
+    label: {en: "Mass number of the highest line", vi: "Số khối của vạch cao nhất"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean mass in u", vi: "Khối lượng trung bình (u)"}
+    digits: 2
+say:
+  none:
+    en: "There is no atom yet. Add one."
+    vi: "Chưa có nguyên tử nào. Hãy thêm một nguyên tử."
+  one:
+    en: "One atom gives two lines. Their heights are the shares of the two isotopes."
+    vi: "Một nguyên tử cho hai vạch. Chiều cao của chúng là tỉ lệ của hai đồng vị."
+  light:
+    en: "{lines} lines. The highest one is the lightest: most of the molecules have only chlorine-35 in them."
+    vi: "{lines} vạch. Vạch cao nhất là vạch nhẹ nhất: phần lớn phân tử chỉ có clo-35."
+  middle:
+    en: "{lines} lines. The highest one, at {top}, is not the lightest. A mixture of light and heavy atoms is now the most common case."
+    vi: "{lines} vạch. Vạch cao nhất, ở {top}, không phải là vạch nhẹ nhất. Giờ đây trường hợp hay gặp nhất là có cả nguyên tử nhẹ và nặng."
+# The values of the checks are computed by a second program (Python) that lists every molecule atom by atom.
+checks:
+  - in: {cl: 0, br: 0}
+    out: {lines: 0, top: 0, mean: 0.0, say: none}
+  - in: {cl: 1, br: 0}
+    out: {lines: 2, top: 35, mean: 35.4521361, say: one}
+  - in: {cl: 2, br: 0}
+    out: {lines: 3, top: 70, mean: 70.9042722, say: light}
+  - in: {cl: 4, br: 0}
+    out: {lines: 5, top: 142, mean: 141.8085444, say: middle}
+  - in: {cl: 1, br: 1}
+    out: {lines: 3, top: 116, mean: 115.356464425, say: middle}
+  - in: {cl: 2, br: 3}
+    out: {lines: 6, top: 311, mean: 310.617257175, say: middle}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.34pt" height="131.55pt" viewBox="0 0 297.34 131.55">
 <!-- figure p1-04-drop-forces from figs/P1/p1-04-drop-forces.py, function drop_forces; fig:nuc-drop-forces -->
-<metadata id="m3-figure">{"name": "p1-04-drop-forces", "source": "figs/P1/p1-04-drop-forces.py", "function": "drop_forces", "labels": ["fig:nuc-drop-forces"], "sha256": "340372754fc5e65d822d606bffd1783da230389b1e80dd3e9cf79ba1d11d8a25", "kind": "drawing", "alt": "Three drops between two plates. With the plates off the drop falls at a steady speed: the weight m g points down, and an equally long arrow of the air points up. With the plates on and a well chosen voltage the drop hangs: the weight points down and the equally long push Q E of the plates points up. With a larger push the drop rises at a steady speed: Q E up is as long as the weight and the arrow of the air together."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-drop-forces", "source": "figs/P1/p1-04-drop-forces.py", "function": "drop_forces", "labels": ["fig:nuc-drop-forces"], "sha256": "9cea86db1d2d047d212a736eebe74082e389a3abc4a076303b72baaf0484bf89", "kind": "drawing", "alt": "Three drops between two plates. With the plates off the drop falls at a steady speed: the weight m g points down, and an equally long arrow of the air points up. With the plates on and a well chosen voltage the drop hangs: the weight points down and the equally long push Q E of the plates points up. With a larger push the drop rises at a steady speed: Q E up is as long as the weight and the arrow of the air together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

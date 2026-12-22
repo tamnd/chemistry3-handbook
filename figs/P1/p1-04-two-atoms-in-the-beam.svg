@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.29pt" height="121.04pt" viewBox="0 0 381.29 121.04">
 <!-- figure p1-04-two-atoms-in-the-beam from figs/P1/p1-04-two-atoms-in-the-beam.py, function two_atoms; fig:nuc-two-atoms-in-the-beam -->
-<metadata id="m3-figure">{"name": "p1-04-two-atoms-in-the-beam", "source": "figs/P1/p1-04-two-atoms-in-the-beam.py", "function": "two_atoms", "labels": ["fig:nuc-two-atoms-in-the-beam"], "sha256": "772af1f51a4b018edf1d4ff1384eed263127d1e3277c1f6bfdc026c6d5a77625", "kind": "particles", "alt": "Three pictures. Left, an atom as a ball of spread positive charge with electrons in it: seven alpha particles cross it on straight lines. Middle, an atom with all its positive charge in a point: seven particles cross it on straight lines too. Right, the middle of the second atom 430 times larger: twelve paths bend away from the centre, and two of the twelve turn back."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-two-atoms-in-the-beam", "source": "figs/P1/p1-04-two-atoms-in-the-beam.py", "function": "two_atoms", "labels": ["fig:nuc-two-atoms-in-the-beam"], "sha256": "3a6a9f2a869f35f1f68f0b0ae09aebc37789f42920e96382b3df87a793da0f30", "kind": "particles", "alt": "Three pictures. Left, an atom as a ball of spread positive charge with electrons in it: seven alpha particles cross it on straight lines. Middle, an atom with all its positive charge in a point: seven particles cross it on straight lines too. Right, the middle of the second atom 430 times larger: twelve paths bend away from the centre, and two of the twelve turn back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

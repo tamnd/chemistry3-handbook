@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.58pt" height="88.18pt" viewBox="0 0 297.58 88.18">
 <!-- figure p1-04-cathode-tube from figs/P1/p1-04-cathode-tube.py, function cathode_tube; fig:nuc-cathode-tube -->
-<metadata id="m3-figure">{"name": "p1-04-cathode-tube", "source": "figs/P1/p1-04-cathode-tube.py", "function": "cathode_tube", "labels": ["fig:nuc-cathode-tube"], "sha256": "c41b5d4758a44adcbc65830c1b328387d2d21ecc59f27cdadc3c4ff8662f4958", "kind": "apparatus", "alt": "A glass tube seen from the side. The cathode, a round plate at the left end, has a minus sign. Straight blue rays run from it to the right. A flat cross stands in their way. The glass at the right end glows green, apart from the part behind the cross. A second drawing shows the right end from the front: a dark cross on a green disc."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-cathode-tube", "source": "figs/P1/p1-04-cathode-tube.py", "function": "cathode_tube", "labels": ["fig:nuc-cathode-tube"], "sha256": "4271ac05107f37910ffb59ceb707ef81567280c1efdf98407a8201b23df71f37", "kind": "apparatus", "alt": "A glass tube seen from the side. The cathode, a round plate at the left end, has a minus sign. Straight blue rays run from it to the right. A flat cross stands in their way. The glass at the right end glows green, apart from the part behind the cross. A second drawing shows the right end from the front: a dark cross on a green disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

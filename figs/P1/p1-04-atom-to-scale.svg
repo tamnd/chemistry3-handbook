@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.55pt" height="157.42pt" viewBox="0 0 288.55 157.42">
 <!-- figure p1-04-atom-to-scale from figs/P1/p1-04-atom-to-scale.py, function atom_to_scale; fig:nuc-atom-to-scale -->
-<metadata id="m3-figure">{"name": "p1-04-atom-to-scale", "source": "figs/P1/p1-04-atom-to-scale.py", "function": "atom_to_scale", "labels": ["fig:nuc-atom-to-scale"], "sha256": "71eabd9fca0fc2cf771579674c3464c61b643880d68c45f4eb21d366dd6b3a1b", "kind": "map", "alt": "A map of a park. A ring with a radius of about 90 metres is the edge of an atom of gold. A football field of 105 by 68 metres fits inside the ring. At the centre an arrow points to a marble that is one centimetre wide, too small to draw. It is the nucleus."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-atom-to-scale", "source": "figs/P1/p1-04-atom-to-scale.py", "function": "atom_to_scale", "labels": ["fig:nuc-atom-to-scale"], "sha256": "2cbcebefe431d6b26ade0661a9f4bf52cdba1d10bdc3e21ad3bf6e567e46f12b", "kind": "map", "alt": "A map of a park. A ring with a radius of about 90 metres is the edge of an atom of gold. A football field of 105 by 68 metres fits inside the ring. At the centre an arrow points to a marble that is one centimetre wide, too small to draw. It is the nucleus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
