@@ -12,7 +12,7 @@ Sugar of lead in three views. The middle panel is a flat sketch. There is no sug
 
 Lead harms the body slowly. The hazard statements for this salt say that it may harm an unborn child, and that it may harm organs when a person takes it in again and again [@pubchem2026]. The sweet taste is no protection. It makes things worse, because nothing tells you to stop. So nobody tastes a chemical to find out what it is. Today every laboratory has this rule. The people who gave this name did not have it.
 
-They were not the first to like the taste. In the first century the Roman writer Pliny tells how grape juice was boiled down until one third was left. The thick syrup was called *sapa*, and it went into wine. For the boiling he gives a piece of advice: take vessels of lead, and not of copper [@pliny1855]. @fig:nam-sapa puts his words into pictures.
+They were not the first to like the taste. In the first century the Roman writer Pliny tells how grape juice was boiled down until one third was left. The thick syrup was called *sapa*, and it went into wine. He writes that the juice should be boiled in vessels of lead and not of copper [@pliny1855]. Today we know that this was bad advice, because lead from the vessel gets into the syrup and is a poison. @fig:nam-sapa puts his words into pictures.
 
 ::: figure fig:nam-sapa {fig=f4-01-sapa-story width=1}
 How lead could get into the wine. Pliny tells of the boiling and of the pans. That the acids of the juice take some lead out of the wall is what we know today.
