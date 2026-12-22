@@ -34,7 +34,7 @@ You drop three fizzy vitamin C tablets, one after the other, into 100 mL of cold
 Everything for the three runs. The tablet waits on the plate beside the cup, so the scale weighs it before and after. Drops that land on the plate are weighed too.
 :::
 
-**First, a cup with no tablet.** Pour 100 mL of the hand-warm water into the cup and put it on the plate, on the scale. Read the mass each minute for 5 minutes. What goes away now is water that evaporates, and the warm water loses the most. Write down the loss per minute. Later you take it off your results, once for each minute of the run.
+**First, a cup with no tablet.** Pour 100 mL of the hand-warm water into the cup and put it on the plate, on the scale. Read the mass each minute for 5 minutes. What goes away now is water that evaporates. Write down the loss per minute. Do the same with 100 mL of the room-warm water. Each number belongs to its own run: later you take it off the results of this run, once for each minute. From the cold run you take nothing off, because cold water loses hardly any.
 
 **One run.**
 
@@ -82,7 +82,7 @@ This is an upper limit. A tablet can hold sodium in other salts, and sodium carb
 
 ## The analysis {#sec:slo-tablet-analysis}
 
-1. **From the film to the curve.** Read the number every 5 seconds. The loss is the mass at the start less the reading. Plot the three runs on one sheet, as in @fig:slo-tablet-data.
+1. **From the film to the curve.** Read the number every 5 seconds; the table above shows only some of the readings. The loss is the mass at the start less the reading. Plot the three runs on one sheet, as in @fig:slo-tablet-data.
 2. **Two slopes for each run.** Take one near the start and one where half of the loss is over. Choose the two readings as in @sec:slo-too-close: 10 seconds apart in warm water, 20 at room temperature, 40 in cold water.
 3. **Divide.** For each slope compute the loss that is still to come at the middle time, and divide the slope by it.
 4. **Compare the temperatures.** By which factor does the first quotient grow from 10 °C to 34 °C? Compare it with @sec:slo-ten-degrees.
@@ -128,7 +128,7 @@ The slope divided by what is left, for the two ideas and for the simulated run a
 
 Can one run decide? Take $\sigma = \qty{0.007}{g}$, which includes the rounding of the display. By @eq:slo-noise a slope from readings 20 seconds apart has an error of 0.5 mg/s. At the start that is 5 percent of the slope. When only a tenth of the gas is left, it is 40 percent. So the bars grow in the place where the two ideas move apart.
 
-In @fig:slo-tablet-two-ideas the points after the half still lie nearer to the level line, as they must, since the program knows no ball. But all of them use the same end. Suppose that you stop the film too early or that water evaporates, and the end is wrong by 0.02 g. The last point has 0.05 g to go. With 0.03 g in its place the quotient rises from 0.03 to 0.05 per second, and the point sits on the curve of the ball. So one run gives a hint, and its weak spot is the end. Three runs at the same temperature tell you more, and you can make them on another day with new tablets.
+In @fig:slo-tablet-two-ideas the points after the half still lie nearer to the level line, as they must, since the program knows no ball. But all of them use the same end. Suppose that you stop the film too early, and the end is too small by 0.02 g. The last point has 0.05 g to go. With 0.03 g in its place the quotient rises from 0.03 to 0.05 per second, and the point sits on the curve of the ball. Water that evaporates makes the end too large and pushes the point the other way. So one run gives a hint, and its weak spot is the end. Three runs at the same temperature tell you more, and you can make them on another day with new tablets.
 
 And your tablet is no ball. It is a flat disc with rough sides that breaks up. We do not know what your last column does, and we would like to.
 
