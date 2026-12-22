@@ -1,0 +1,281 @@
+- id: acetate
+  names:
+    en: acetate
+    iupac: acetate
+    common: [ethanoate]
+    vi: ion acetate
+    vi_old: [axetat, acetat]
+  formula: CH3COO^-
+  kind: ion
+  smiles: "CC(=O)[O-]"
+  inchikey: QTBSBXVTEAMEQO-UHFFFAOYSA-M
+  cas: 71-50-1
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:175, chebi:30089, wikidata:Q9154808]
+- id: acetic-acid
+  names:
+    en: acetic acid
+    iupac: acetic acid
+    common: [ethanoic acid]
+    vi: acetic acid
+    vi_old: [axit axetic, axit acetic]
+  formula: CH3COOH
+  kind: molecular
+  smiles: "CC(=O)O"
+  inchikey: QTBSBXVTEAMEQO-UHFFFAOYSA-N
+  cas: 64-19-7
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 607-002-00-6, signal: danger, pictograms: [GHS02, GHS05], statements: [H226, H314], looked: 2026-12-22}
+  kit: kitchen
+  home: P2
+  sources: [pubchem:176, chebi:15366, wikidata:Q47512]
+- id: acetone
+  names:
+    en: acetone
+    iupac: propan-2-one
+    common: [propanone]
+    vi: acetone
+    vi_old: [axeton, aceton]
+  formula: CH3COCH3
+  kind: molecular
+  smiles: "CC(=O)C"
+  inchikey: CSCPPACGZOOCGX-UHFFFAOYSA-N
+  cas: 67-64-1
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 606-001-00-8, signal: danger, pictograms: [GHS02, GHS07], statements: [H225, H319, H336, EUH066], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:180, chebi:15347, wikidata:Q49546]
+- id: acetylsalicylic-acid
+  names:
+    en: acetylsalicylic acid
+    iupac: 2-(acetyloxy)benzoic acid
+    common: [aspirin]
+    vi: acetylsalicylic acid
+    vi_old: [aspirin]
+  formula: C9H8O4
+  kind: molecular
+  smiles: "CC(=O)OC1=CC=CC=C1C(=O)O"
+  inchikey: BSYNRYMUTXBXSQ-UHFFFAOYSA-N
+  cas: 50-78-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:2244, chebi:15365, wikidata:Q18216]
+- id: aluminium
+  names:
+    en: aluminium
+    iupac: aluminium
+    common: [aluminum]
+    vi: nhôm
+  formula: Al
+  kind: metal
+  smiles: "[Al]"
+  inchikey: XAGFODPZIPBFFR-UHFFFAOYSA-N
+  cod: 9008460
+  cas: 7429-90-5
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:5359268, chebi:33629, wikidata:Q663]
+  differs: {clp: "Annex VI has entries only for the powder: 013-001-00-6 (pyrophoric) and 013-002-00-1 (stabilised)."}
+- id: aluminium-chloride
+  names:
+    en: aluminium chloride
+    iupac: aluminium chloride
+    vi: aluminium chloride
+    vi_old: [nhôm clorua]
+  formula: AlCl3
+  kind: ionic
+  smiles: "[Al](Cl)(Cl)Cl"
+  inchikey: VSCWAEJMTAWNJL-UHFFFAOYSA-K
+  cas: 7446-70-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 013-003-00-7, signal: danger, pictograms: [GHS05], statements: [H314], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24012, chebi:30114, wikidata:Q314036]
+- id: aluminium-hydroxide
+  names:
+    en: aluminium hydroxide
+    iupac: aluminium hydroxide
+    vi: aluminium hydroxide
+    vi_old: [nhôm hydroxit, nhôm hydroxide]
+  formula: Al(OH)3
+  kind: ionic
+  smiles: "[OH-].[OH-].[OH-].[Al+3]"
+  inchikey: WNROFYMDJYEPJX-UHFFFAOYSA-K
+  cas: 21645-51-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:10176082, chebi:33130, wikidata:Q407125]
+- id: aluminium-oxide
+  names:
+    en: aluminium oxide
+    iupac: aluminium oxide
+    common: [alumina, corundum]
+    vi: aluminium oxide
+    vi_old: [nhôm oxit, nhôm oxide]
+  formula: Al2O3
+  kind: ionic
+  smiles: "[O-2].[O-2].[O-2].[Al+3].[Al+3]"
+  inchikey: PNEYBMLMFCGWSK-UHFFFAOYSA-N
+  cas: 1344-28-1
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:9989226, chebi:30187, wikidata:Q177342]
+- id: aluminium-sulfate
+  names:
+    en: aluminium sulfate
+    iupac: dialuminium trisulfate
+    vi: aluminium sulfate
+    vi_old: [nhôm sunfat, nhôm sulfat]
+  formula: Al2(SO4)3
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Al+3].[Al+3]"
+  inchikey: DIZPMCHEQGEION-UHFFFAOYSA-H
+  cas: 10043-01-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24850, chebi:74768, wikidata:Q421857]
+- id: ammonia
+  names:
+    en: ammonia
+    iupac: azane
+    vi: ammonia
+    vi_old: [amoniac]
+  formula: NH3
+  kind: molecular
+  smiles: "N"
+  inchikey: QGZKDVFQNNGYKY-UHFFFAOYSA-N
+  cas: 7664-41-7
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 007-001-00-5, signal: danger, pictograms: [GHS04, GHS05, GHS06, GHS09], statements: [H221, H314, H331, H400], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:222, chebi:16134, wikidata:Q4087]
+- id: ammonium
+  names:
+    en: ammonium
+    iupac: ammonium
+    vi: ion ammonium
+    vi_old: [amoni]
+  formula: NH4^+
+  kind: ion
+  smiles: "[NH4+]"
+  inchikey: QGZKDVFQNNGYKY-UHFFFAOYSA-O
+  cas: 14798-03-9
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:223, chebi:28938, wikidata:Q190901]
+- id: ammonium-chloride
+  names:
+    en: ammonium chloride
+    iupac: ammonium chloride
+    vi: ammonium chloride
+    vi_old: [amoni clorua, amoni chloride]
+  formula: NH4Cl
+  kind: ionic
+  smiles: "[NH4+].[Cl-]"
+  inchikey: NLXLAEXVIDQMFP-UHFFFAOYSA-N
+  cas: 12125-02-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 017-014-00-8, signal: warning, pictograms: [GHS07], statements: [H302, H319], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:25517, chebi:31206, wikidata:Q188543]
+- id: ammonium-sulfate
+  names:
+    en: ammonium sulfate
+    iupac: diammonium sulfate
+    vi: ammonium sulfate
+    vi_old: [amoni sunfat, amoni sulfat]
+  formula: (NH4)2SO4
+  kind: ionic
+  smiles: "[NH4+].[NH4+].[O-]S(=O)(=O)[O-]"
+  inchikey: BFNBIHQBYMNNAN-UHFFFAOYSA-N
+  cas: 7783-20-2
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:6097028, chebi:62946, wikidata:Q191831]
+- id: argon
+  names:
+    en: argon
+    iupac: argon
+    vi: argon
+    vi_old: [agon]
+  formula: Ar
+  kind: molecular
+  smiles: "[Ar]"
+  inchikey: XKRFYHLGVUSROY-UHFFFAOYSA-N
+  cas: 7440-37-1
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23968, chebi:49474, wikidata:Q696]
+- id: arsane
+  names:
+    en: arsane
+    iupac: arsane
+    common: [arsine]
+    vi: arsine
+    vi_old: [arsin]
+  formula: AsH3
+  kind: molecular
+  smiles: "[AsH3]"
+  inchikey: RBFQJDQYXXHULB-UHFFFAOYSA-N
+  cas: 7784-42-1
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 033-006-00-7, signal: danger, pictograms: [GHS02, GHS04, GHS06, GHS08, GHS09], statements: [H220, H330, H373, H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23969, chebi:47217, wikidata:Q334599]
+- id: ascorbic-acid
+  names:
+    en: ascorbic acid
+    iupac: "(5R)-5-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxyfuran-2(5H)-one"
+    common: [vitamin C]
+    vi: ascorbic acid
+    vi_old: [axit ascorbic, vitamin C]
+  formula: C6H8O6
+  kind: molecular
+  smiles: "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O"
+  inchikey: CIWBSHSKHKDKBQ-JLAZNSOCSA-N
+  cas: 50-81-7
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: pharmacy
+  home: P2
+  sources: [pubchem:54670067, chebi:29073, wikidata:Q199678]

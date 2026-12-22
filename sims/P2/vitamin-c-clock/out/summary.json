@@ -1,0 +1,67 @@
+{
+  "Ea_kJ_per_mol": 56,
+  "T_C": 22,
+  "b0_mM": 1.576,
+  "c0_mM": 4.5424,
+  "command": "simulated by: go run ./P2/vitamin-c-clock -c0 4.5424 -b0 1.576 -m0 6.3543 -p0 176.39 -t 22 -ea 56 -scatter 0.1 -runs 2000 -seed 14 -out DIR",
+  "law_2019": {
+    "all_waits_min": 136.2,
+    "formula_s": 478.5,
+    "many_sets": {
+      "Ea_kJ_per_mol": 56.29,
+      "Ea_sd_kJ_per_mol": 4.17,
+      "b0_mM": 1.528,
+      "b0_sd_mM": 0.217,
+      "order_iodide": 1.984,
+      "order_iodide_sd": 0.211,
+      "order_peroxide": -0.004,
+      "order_peroxide_sd": 0.18,
+      "prediction_within_15_percent": 0.963
+    },
+    "one_set": {
+      "Ea_error_kJ_per_mol": 4.1,
+      "Ea_kJ_per_mol": 62.68,
+      "b0_mM": 1.478,
+      "mean_of_three_s": 440,
+      "order_iodide": 2.072,
+      "order_iodide_error": 0.209,
+      "order_peroxide": 0.139,
+      "order_peroxide_error": 0.177,
+      "predicted_s": 394.9
+    },
+    "switch_s": 480.32
+  },
+  "law_2025": {
+    "all_waits_min": 42.1,
+    "formula_s": 149.46,
+    "many_sets": {
+      "Ea_kJ_per_mol": 56.29,
+      "Ea_sd_kJ_per_mol": 4.17,
+      "b0_mM": 1.552,
+      "b0_sd_mM": 0.211,
+      "order_iodide": 0.993,
+      "order_iodide_sd": 0.211,
+      "order_peroxide": 1.008,
+      "order_peroxide_sd": 0.18,
+      "prediction_within_15_percent": 0.965
+    },
+    "one_set": {
+      "Ea_error_kJ_per_mol": 4.1,
+      "Ea_kJ_per_mol": 62.74,
+      "b0_mM": 1.503,
+      "mean_of_three_s": 127.7,
+      "order_iodide": 1.074,
+      "order_iodide_error": 0.209,
+      "order_peroxide": 1.151,
+      "order_peroxide_error": 0.177,
+      "predicted_s": 114.9
+    },
+    "switch_s": 149.64
+  },
+  "m0_mM": 6.3543,
+  "note": "simulated: no glass was mixed",
+  "p0_mM": 176.39,
+  "runs": 2000,
+  "scatter": 0.1,
+  "seed": 14
+}

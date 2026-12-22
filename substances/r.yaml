@@ -1,0 +1,17 @@
+- id: rubidium-chloride
+  names:
+    en: rubidium chloride
+    iupac: rubidium chloride
+    vi: rubidium chloride
+    vi_old: [rubiđi clorua, rubidi chloride]
+  formula: RbCl
+  kind: ionic
+  smiles: "[Cl-].[Rb+]"
+  inchikey: FGDZQCVHDSGLHJ-UHFFFAOYSA-M
+  cas: 7791-11-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:62683, chebi:78672, wikidata:Q418909]

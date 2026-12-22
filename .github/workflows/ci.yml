@@ -16,7 +16,7 @@ concurrency:
 env:
   PANDOC_VERSION: "3.14"
   TECTONIC_VERSION: "0.17.0"
-  # The switch of the chb steps: "1" since tamnd/chemistry3-agent released the version that EDITION pins (v0.0.1).
+  # The switch of the chb steps: "1" since tamnd/chemistry3-agent released the version that EDITION pins (v0.1.0).
   CHB_CHECK: "1"
 
 jobs:

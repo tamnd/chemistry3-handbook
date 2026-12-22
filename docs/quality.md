@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.0.1.
+These checks are in chb 0.1.1.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -26,21 +26,23 @@ These checks are in chb 0.0.1.
 | Web reader | P001, P002 | A page that the reader cannot make |
 | Listings | X001 | A Go listing that is not a copy of its file |
 | Science blocks | K001 to K009 | A law whose evidence does not exist; an experiment without a source; a simulation without a program and a test file; a misconception that nothing settles |
-| Safety | H001 to H003 | A home lab without a safety box; a children's activity with heat, a sharp tool or small parts and no "with an adult"; a thing from the never list |
+| Safety | H001 to H007 | A home lab without a safety box, or a box that does not say how to throw things away and whom to call; a children's activity with heat, a sharp tool or small parts and no "with an adult"; a thing from the never list; a material that `style/materials.yaml` does not allow; missing pictograms; a file that touches `style/restricted.yaml` without a safety review |
+| Formulas and equations | Q001 to Q004 | A formula that does not parse; an equation that does not balance in atoms or in charge; a stated oxidation number that is wrong |
+| Substances and elements | D001 to D008 | A formula that does not fit the structure of the record; a wrong check digit in a CAS number or an InChIKey; a hazard statement without its pictogram; a name that is missing in one language; an atomic weight that is not the one of `elements.yaml` |
+| Structures and mechanisms | M001, M002 | A structure whose electrons, charges or hands do not agree; arrows that do not give the next state of the mechanism |
 
 Some rules in these groups are only planned, as E001 (15 problems in each chapter), F004 (figures for each 1,000 words) and K008 (the test of each simulation passes). The output of `chb rules` marks them.
 
 ### The checks that chemistry adds
 
-None of these is in `chb` yet. The check of the data folders is a script of this repository, `tools/data_check.py`, and CI runs it. For the others, the last column names the milestone of [plan/49-milestones.md](plan/49-milestones.md) that brings it. Until then the second reader does the check by hand.
+These are not in `chb` yet. The check of the data folders is a script of this repository, `tools/data_check.py`, and CI runs it. For the others, the last column names the milestone of [plan/49-milestones.md](plan/49-milestones.md) that brings it. Until then the second reader does the check by hand.
 
 | Check | What fails | Milestone |
 | --- | --- | --- |
-| Equations | A reaction that does not balance in atoms or in charge; a species with no record that is not marked as an intermediate | v0.2.0 |
-| Mechanisms | A step that loses atoms, charge or electrons; arrows that do not give the drawn product; steps that do not add up to the reaction | v0.2.0 |
-| Substances | A name, a formula, a structure or a molar mass that does not fit the record of the substance; a substance with two homes | v0.2.0 |
+| Species | A species in an equation with no record that is not marked as an intermediate | v0.2.0 |
+| Mechanisms | Steps that do not add up to the reaction | v0.2.0 |
+| Substances in the text | A name, a formula or a molar mass in the text that does not fit the record of the substance | v0.2.0 |
 | Tables | An atomic weight or a thermodynamic value typed by hand | v0.2.0 |
-| Materials and restricted subjects | A home lab with a material that `style/materials.yaml` does not allow; a text that touches `style/restricted.yaml` without the safety review | v0.2.0 |
 | Atoms in figures | A figure of a reaction that loses atoms | v0.3.0 |
 | The figure bar | A chapter or a page under the bar of its level ([writing.md](writing.md), section 10): a warning until the volume is released, then a fault | v0.3.0 |
 | Data | A data folder without its script, checksums, licence or citation; an extract over 2 MB; two typings that differ; a `fetch.py --check` that fails | in CI |

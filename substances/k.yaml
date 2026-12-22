@@ -1,0 +1,16 @@
+- id: krypton
+  names:
+    en: krypton
+    iupac: krypton
+    vi: krypton
+  formula: Kr
+  kind: molecular
+  smiles: "[Kr]"
+  inchikey: DNNSSWSSYDEUBZ-UHFFFAOYSA-N
+  cas: 7439-90-9
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5416, chebi:49695, wikidata:Q888]
