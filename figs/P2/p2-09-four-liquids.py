@@ -29,8 +29,8 @@ def four_liquids(c):
             if abs(end - start) > 0.5:
                 c.segment((S * start, y), (S * end, y), color=col, width=2.6, arrow="->")
             else:
-                c.segment((S * start, y), (S * end, y), color=col, width=5.0)
-        c.point((S * start, y), color="ink", r=3.0)
+                c.segment((S * start, y), (S * end, y), color=col, width=9.0)
+        c.point((S * start, y), color="ink", r=3.0 if k < 3 else 1.1)   # a full dot would hide the two short bars
     c.text((S * 4.5, 6.6), "with acid", color=ACID, pos="center")
     c.text((S * 9.5, 6.6), "with base", color=BASE, pos="center")
     c.view(-5.3, 17.6, -0.1, 7.0)

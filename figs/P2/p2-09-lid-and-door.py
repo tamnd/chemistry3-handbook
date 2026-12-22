@@ -31,7 +31,8 @@ def lid_and_door(c):
             c.path([(x, H * s + 0.75), (x + 1.5, H * s + 0.75), (x + 1.5, H * (s + X) + 0.75), (x, H * (s + X) + 0.75)], closed=True, color=ACID,
                    dash="dashed", width=0.9)
             c.arrow((x + 1.6, 1.95), (x + 2.8, 1.95), color=ACID, width=1.2)
-            c.text((x + 0.75, 1.95), "10 left", pos="center", color=ACID)
+            c.text((x + 0.75, 2.25), "10", pos="center", color=ACID)
+            c.text((x + 0.75, 1.65), "gone", pos="center", color=ACID)
         c.text((x0 + 2.2, 6.2), name, pos="center")
         c.label((x0 + 2.2, 5.45), f"\\mathrm{{pH}}\\ {PH[k]:.2f}", pos="center")
     c.view(-0.1, 18.7, -0.95, 6.5)
