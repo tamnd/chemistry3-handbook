@@ -68,7 +68,7 @@ Each line gives the plain meaning of a word and the section that explains it. Th
 | Parallax | The shift of a line when the eye moves | @sec:wei-eye |
 | Permeation | The way of a substance through a glove without a hole | @sec:eha-walk |
 | Peroxide former | A substance that makes peroxides with the air while it is stored | @sec:was-old |
-| Pictogram | One of nine red squares on a point, each for a kind of harm | @sec:lbl-kind-of-harm |
+| Pictogram | One of nine signs, a square on its point with a red frame, each for a kind of harm | @sec:lbl-kind-of-harm |
 | Pipette filler | The tool that draws liquid into a pipette, so that no mouth does it | @sec:wei-pipette |
 | Precautionary statement | A sentence on a label that says what to do, with the letter P | @sec:lbl-what-you-do |
 | Pyrophoric | Said of a substance that can start to burn by itself within five minutes in air | @sec:air-how-fast |

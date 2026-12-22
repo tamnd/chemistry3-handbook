@@ -41,18 +41,18 @@ The signal words and codes are those of the common list of the European Union [@
 | Substance | Word | Statements | Flash point, °C | Boils, °C | Chapters |
 | ---------------- | -------- | ------------------------ | -------- | -------- | ------------ |
 | acetic acid, undiluted | Danger | H226, H314 | 39 | 118 | 1, 2, 3, 6, 9, 13 |
-| acetone | Danger | H225, H319, H336, EUH066 | −18 | 56 | 2, 3, 6, 8, 13 |
+| acetone | Danger | H225, H319, H336, EUH066 | −18 | 56 | 2, 3, 6, 8, 13, 14 |
 | benzoic acid | Danger | H315, H318, H372 |  |  | 7, 10, 13 |
 | copper sulfate, the blue crystals | Danger | H302, H318, H410 |  |  | 2, 13 |
 | dichloromethane | Warning | H351 | none given | 40 | 2, 3, 6, 8, 13 |
 | diethyl ether | Danger | H224, H302, H336, EUH019, EUH066 | −45 | 35 | 2, 6, 8, 9, 11, 13 |
-| ethanol | Danger | H225 | 12 | 78 | 1, 2, 3, 6, 7, 8, 9, 11, 13 |
+| ethanol | Danger | H225 | 12 | 78 | 1, 2, 3, 6, 7, 8, 9, 11, 13, 14 |
 | ethyl acetate | Danger | H225, H319, H336, EUH066 | −4 | 77 | 2, 6, 8, 9, 13 |
 | hexane | Danger | H225, H304, H315, H336, H361f, H372, H411 | −22 | 69 | 2, 6, 8, 9, 13 |
 | hydrogen peroxide | Danger | H271, H302, H314, H332 |  |  | 5, 13 |
 | methanol | Danger | H225, H301, H311, H331, H370 | 9 | 65 | 2, 3, 6, 8, 13 |
 | nitric acid | Danger | H272, H314, H330, EUH071 |  |  | 13 |
-| salicylic acid | Danger | H302, H318, H361d |  |  | 7, 9, 13 |
+| salicylic acid | Danger | H302, H318, H361d |  |  | 7, 9, 10, 13 |
 | silver nitrate | Danger | H272, H314, H410 |  |  | 2, 8, 13 |
 | sodium hydroxide | Danger | H314 |  |  | 2, 3, 4, 5, 13 |
 | sulfuric acid | Danger | H314 |  |  | 1, 2, 3, 5, 13 |
@@ -108,7 +108,7 @@ The second column is the vapour pressure. The third says how much of the air ove
 | ethanol | 5.8 kPa | 5.7 % | 3.3 % to 19 % |
 | acetic acid | 1.5 kPa | 1.5 % | 4.0 % to 19.9 % |
 
-Five of the six reach the lower limit in a room at 20 °C. Undiluted acetic acid does not, and on a hot day it can. Acetone vapour is about twice as dense as air, so it creeps along the table and the floor (@sec:lbl-vapour-travels).
+Five of the six reach the lower limit in a room at 20 °C. Undiluted acetic acid does not. On a hot plate, or in the sun of a hot summer, it can (@sec:when-a-vapour-burns). Acetone vapour is about twice as dense as air, so it creeps along the table and the floor (@sec:lbl-vapour-travels).
 
 ## Protection in numbers {#sec:f2-tab-protection}
 
@@ -154,7 +154,7 @@ This is a plan for whole groups, and it is not a list of pairs that must not mee
 
 ## The accidents in this book {#sec:f2-tab-accidents}
 
-Each of them is told once in full, from a public report or a published letter. We leave out names, and what somebody would need to do the work again. The reports are cited in the sections. The question in the last column is the one to take along.
+These are the accidents that the volume tells at length, from a public report or a published letter. We leave out names, and what somebody would need to do the work again. The reports are cited in the sections. The question in the last column is the one to take along.
 
 | When | What happened | Where it is told | A question to take along |
 | ------------ | ---------------------------- | ------------ | ------------------------ |

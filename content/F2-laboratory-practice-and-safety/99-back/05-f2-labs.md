@@ -13,16 +13,18 @@ The kit is in @sec:f2-kit, with the rules that hold for each of these labs. The 
 | @lab:lbl-label-hunt | Ten closed bottles | K, with an adult | What do ten closed bottles say about themselves? |
 | @lab:eha-gloves-off | The glove comes off | K, P | How much gets onto the skin when a wet glove comes off? |
 | @lab:wei-ten-pours | Ten pours of your own | K, P, M | How far do ten pours with a jug lie apart? |
-| @lab:mak-two-routes | Two routes to one blue | K, P, M | Do two routes to one solution give the same blue? |
+| @lab:mak-two-routes | Two routes to one blue | K, P | Do two routes to one solution give the same blue? |
 | @lab:bat-two-cups | A still cup and a stirred one | K, P, M, with an adult | Is a still cup equally warm at the top and at the ground? |
 | @lab:cry-three-parts | The bowl on your table | K, P, M | Can you part sand, salt and steel, and find all of it again? |
-| @lab:cry-sugar-and-epsom | Two cups and a promise | K, P, M | How much falls out of a solution that holds too much? |
+| @lab:cry-sugar-and-epsom | Two cups and a promise | K, P, M, with an adult | How much falls out of a solution that holds too much? |
 | @lab:dis-which-layer | Which one is the water? | K, P | Which of two layers is the water? |
 | @lab:dis-window-still | Fresh water under a cold lid | K, P | Can water leave its salt behind without boiling? |
 | @lab:tlc-colours-walk | Is the green one colour or two? | K, P | Is a green food colour one substance or two? |
 | @lab:nbk-hand-it-over | Hand it over | K, P, M | Can another person repeat your work from your page? |
 | @lab:was-shelf-map | A map of your own cupboard | K, with an adult | Who stands beside whom in the cupboard? |
-| @lab:was-ten-bowls | Six cups and one drop | K, P, M | Where is the colour when you cannot see it any more? |
+| @lab:was-ten-bowls | Six cups and one drop | K, P | Where is the colour when you cannot see it any more? |
+
+For the warm water of @lab:cry-sugar-and-epsom an adult is there too (@sec:f2-kit).
 
 The milestone of the volume is made from two of them: @lab:cry-three-parts and @lab:nbk-hand-it-over.
 
@@ -52,7 +54,7 @@ You need a spreadsheet, or a pencil and some patience. The files are in the fold
 | @lab:wei-flask-marks | The list of 1959 | How does the limit of error grow with the size of a flask? |
 | @lab:mak-syrup | One mole and a litre of water | Is one mole in a litre of water the same as one mole per litre? |
 | @lab:bat-ten-solvents | Ten solvents and a plate | Which of ten solvents may never come near a hot plate? |
-| @lab:cry-five-curves | Five curves | Which of five salts can be cleaned from water? |
+| @lab:cry-five-curves | Five curves | Which of five solids can be cleaned from water? |
 | @lab:dis-solvents | Ten solvents and a spoon of salt | Which solvent lies above the water, and which below? |
 | @lab:tlc-measure-a-photo | Measure a photograph | What can you measure on a photograph of a plate? |
 | @lab:air-classes | The flame and the sentence | Which substances burn by themselves in air, and how does the label say it? |
