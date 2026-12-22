@@ -8,7 +8,7 @@ The same nine atoms, put together in two ways. The thermometers show where each 
 
 Two bottles stand in a laboratory. Both are filled with a substance of the formula $\ce{C2H6O}$. Each molecule has two carbon atoms, six hydrogen atoms and one oxygen atom, so the molecules of both have the same mass. Neither carries a charge.
 
-In the first bottle is ethanol, the alcohol of wine. It is a clear liquid, and you must heat it to 78.5 °C before it boils. In the second one is dimethyl ether. It is a gas. To see it as a liquid at the pressure of the air, you must cool it below $-24.8$ °C. Between the two lie 103 degrees.
+In the first bottle is ethanol, the alcohol of wine. It is a clear liquid that boils at 78.5 °C. In the second one is dimethyl ether. It is a gas. At the pressure of the air it becomes a liquid only below $-24.8$ °C. Between the two lie 103 degrees.
 
 @fig:sti-opening shows all the difference there is. In ethanol the oxygen sits near the end and holds a hydrogen atom. In dimethyl ether it sits in the middle, between the two carbons. Something holds the ethanol molecules together, and it does not hold the others as well. What is it, if there is no charge?
 

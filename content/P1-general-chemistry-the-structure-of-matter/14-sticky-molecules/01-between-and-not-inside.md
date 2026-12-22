@@ -86,7 +86,7 @@ The rule does not say where the pull comes from. Look at the lower end of the li
 ::: check chk:between-and-not-inside
 1. A friend says: "When water boils, it splits into hydrogen and oxygen. That is why it bubbles." Give him two reasons against it, each with a number.
 2. Draw two molecules of water, and mark one covalent bond and one intermolecular force.
-3. You melt wax and let it become solid again. Which bonds were broken?
+3. Wax melts and becomes solid again. Which bonds were broken?
 4. Two liquids boil at 250 K and at 350 K. Estimate the heat of boiling of one mole for both.
 5. In boiling water $RT$ is 3.1 kJ/mol. How many times does this fit into one O-H bond, and how many times into the heat of boiling? What follows for the molecules?
 :::
