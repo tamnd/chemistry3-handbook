@@ -1,0 +1,69 @@
+# F4 The Language of Chemistry: Names, Formulas and Structures (quantities/README.md)
+#
+# F4 has few quantities. The entries of the whole volume come first, and they have the letters of P1 and P2. The writer of a chapter adds its own.
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F4
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: F4
+- symbol: N
+  name: number of particles
+  dim: 1
+  unit: 1
+  home: F4
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: F4
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: F4
+- symbol: x
+  name: oxidation number of one atom
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: a
+  name: count of charges of the positive ion
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: b
+  name: count of charges of the negative ion
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: N_\mathrm{w}
+  name: number of waters in one formula unit
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: w
+  name: mass fraction
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: n
+  name: number of carbon atoms
+  dim: 1
+  unit: 1
+  home: F4/05-skeletons
+- symbol: h
+  name: number of hydrogen atoms
+  dim: 1
+  unit: 1
+  home: F4/05-skeletons
+- symbol: D
+  name: degree of unsaturation
+  dim: 1
+  unit: 1
+  home: F4/05-skeletons

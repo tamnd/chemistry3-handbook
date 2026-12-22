@@ -24,6 +24,11 @@ conventions:
   - "The letter k alone is the constant of a first-order step, in 1/s, and k_1 and k_2 are the constants of two such steps in a row. The constant of a second-order reaction is k_\\mathrm{II} in F1; P2 writes k_2 for it."
   - "The standard pressure is 100000 Pa (1 bar) and the room temperature is 25 °C (298.15 K), as in P1 and P2."
   - "A theorem of analysis or of algebra is stated in one sentence with what it needs, and its proof is linked in Math 3.0."
+  - "In F4 a formula stands for a substance, and the case of each letter counts: Co is cobalt and CO is carbon monoxide. The charge of an ion has the number first and the sign last, as in Fe^{3+}; an oxidation number has the sign first, as +3, and a name has it as a Roman numeral with no space, as iron(III)."
+  - "In F4 a pair of square brackets round a formula is a complex, and in a line of SMILES it holds one atom. In P2 the same brackets are a concentration."
+  - "In F4 a line in a skeleton is a bond, and each corner and each free end is a carbon with its hydrogens. Benzene is drawn with alternate double lines."
+  - "In F4 a full wedge comes to you, a broken wedge goes away from you, and the narrow end of each is at the centre. A wavy line means not known, or both."
+  - "In F4 the systematic name is the first name, and the everyday name stands beside it at the first use."
 
 symbols:
   # F1 Mathematics for Chemists
@@ -404,4 +409,53 @@ symbols:
     meaning: concentration of hydrogen ions divided by 1 mol/L
     concept: ""
     volume: F1/13-when-algebra-fails
+    local: true
+  # F4 The Language of Chemistry: Names, Formulas and Structures. m, M, n, N and T have the meaning of F1.
+  - latex: x
+    macro: ""
+    meaning: oxidation number of one atom
+    concept: oxidation-number
+    volume: F4/03-ions-and-salts
+    local: true
+  - latex: a
+    macro: ""
+    meaning: count of charges of the positive ion
+    concept: ""
+    volume: F4/03-ions-and-salts
+    local: true
+  - latex: b
+    macro: ""
+    meaning: count of charges of the negative ion
+    concept: ""
+    volume: F4/03-ions-and-salts
+    local: true
+  - latex: N_\mathrm{w}
+    macro: ""
+    meaning: number of waters in one formula unit
+    concept: ""
+    volume: F4/03-ions-and-salts
+    local: true
+  - latex: w
+    macro: ""
+    meaning: mass fraction
+    concept: ""
+    volume: F4/03-ions-and-salts
+    local: true
+  - latex: n
+    macro: ""
+    meaning: number of carbon atoms
+    concept: ""
+    volume: F4/05-skeletons
+    local: true
+  - latex: h
+    macro: ""
+    meaning: number of hydrogen atoms
+    concept: ""
+    volume: F4/05-skeletons
+    local: true
+  - latex: D
+    macro: ""
+    meaning: degree of unsaturation
+    concept: degree-of-unsaturation
+    volume: F4/05-skeletons
     local: true
