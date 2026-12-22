@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.14pt" height="124.61pt" viewBox="0 0 368.14 124.61">
 <!-- figure f3-01-count-of-pieces from figs/F3/f3-01-count-of-pieces.py, function count_of_pieces; fig:val-count-of-pieces -->
-<metadata id="m3-figure">{"name": "f3-01-count-of-pieces", "source": "figs/F3/f3-01-count-of-pieces.py", "function": "count_of_pieces", "labels": ["fig:val-count-of-pieces"], "sha256": "4fb887b92838d78625cc8ef9e8d1d0c729793a03fc3ef2efdceac90b5c8108ab", "kind": "drawing", "alt": "A bar for the stack. Under it a row of twelve whole small blocks and a part of a thirteenth, with the count 12.4. Above it a row of seven whole larger blocks and most of an eighth, with the count 7.8."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-count-of-pieces", "source": "figs/F3/f3-01-count-of-pieces.py", "function": "count_of_pieces", "labels": ["fig:val-count-of-pieces"], "sha256": "660edf6ce3f829b439b7cc29fb3ec1e8fdb515e5824093a7a782337240bffa63", "kind": "drawing", "alt": "A bar for the stack. Under it a row of twelve whole small blocks and a part of a thirteenth, with the count 12.4. Above it a row of seven whole larger blocks and most of an eighth, with the count 7.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.78pt" height="114.65pt" viewBox="0 0 304.78 114.65">
 <!-- figure f3-01-four-digits from figs/F3/f3-01-four-digits.py, function four_digits; fig:val-four-digits -->
-<metadata id="m3-figure">{"name": "f3-01-four-digits", "source": "figs/F3/f3-01-four-digits.py", "function": "four_digits", "labels": ["fig:val-four-digits"], "sha256": "df1105f1223a1f4f79d8ae40a14f5aa7590b41b97b14a7b22b11d4a3b3480704", "kind": "drawing", "alt": "The numbers 0.0775, 0.0785, 0.0760 and 0.0761 under each other, each digit in a cell. In the column of the hundredths of a millimetre all four digits are 7. In the column of the thousandths stand 7, 8, 6 and 6, and in the last column 5, 5, 0 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-four-digits", "source": "figs/F3/f3-01-four-digits.py", "function": "four_digits", "labels": ["fig:val-four-digits"], "sha256": "f81b40b98e8f43771403e9f455467510205de24e4739934da7960e6c253e7b18", "kind": "drawing", "alt": "The numbers 0.0775, 0.0785, 0.0760 and 0.0761 under each other, each digit in a cell. In the column of the hundredths of a millimetre all four digits are 7. In the column of the thousandths stand 7, 8, 6 and 6, and in the last column 5, 5, 0 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

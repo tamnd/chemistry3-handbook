@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.4pt" height="116.97pt" viewBox="0 0 297.4 116.97">
 <!-- figure f3-01-one-length-three-scales from figs/F3/f3-01-one-length-three-scales.py, function one_length_three_scales; fig:val-one-length-three-scales -->
-<metadata id="m3-figure">{"name": "f3-01-one-length-three-scales", "source": "figs/F3/f3-01-one-length-three-scales.py", "function": "one_length_three_scales", "labels": ["fig:val-one-length-three-scales"], "sha256": "ee52d9cee323216aebfc917e7fd2bf6843aab6663055726ed8033ece363bd618", "kind": "drawing", "alt": "A bar for the thickness of one sheet, and under it three scales of the same length. On the first the bar ends at 0.0775 millimetres, on the second at 77.5 micrometres, on the third at 0.00775 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-one-length-three-scales", "source": "figs/F3/f3-01-one-length-three-scales.py", "function": "one_length_three_scales", "labels": ["fig:val-one-length-three-scales"], "sha256": "c09b0c442bce6adbc7ed3e56eea2a7e75a842a91e35df8d8a264200597d72a1e", "kind": "drawing", "alt": "A bar for the thickness of one sheet, and under it three scales of the same length. On the first the bar ends at 0.0775 millimetres, on the second at 77.5 micrometres, on the third at 0.00775 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
