@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.96pt" height="105.71pt" viewBox="0 0 379.96 105.71">
 <!-- figure p2-11-sign-of-the-sum from figs/P2/p2-11-sign-of-the-sum.py, function signs; fig:ele-sign-of-the-sum -->
-<metadata id="m3-figure">{"name": "p2-11-sign-of-the-sum", "source": "figs/P2/p2-11-sign-of-the-sum.py", "function": "signs", "labels": ["fig:ele-sign-of-the-sum"], "sha256": "dcf2c4874200f3e535d63aafd87e4912d49963eeecffa904cb8d54b556dfe2e4", "kind": "graph", "alt": "Three pictures. First, zinc on the left and copper on the right: the right step is 1.10 volts lower for an electron, and the electrons fall to it by themselves. Second, copper on both sides: the steps have the same height, the voltage is zero and nothing happens. Third, copper on the left and zinc on the right: the right step is higher, the voltage is minus 1.10 volts, and the electrons go only if you push them."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-sign-of-the-sum", "source": "figs/P2/p2-11-sign-of-the-sum.py", "function": "signs", "labels": ["fig:ele-sign-of-the-sum"], "sha256": "e9fbc51bee1ebbd54027b1dbda680ff21d841af02e632cf883e15c79a9c1f13e", "kind": "graph", "alt": "Three pictures. First, zinc on the left and copper on the right: the right step is 1.10 volts lower for an electron, and the electrons fall to it by themselves. Second, copper on both sides: the steps have the same height, the voltage is zero and nothing happens. Third, copper on the left and zinc on the right: the right step is higher, the voltage is minus 1.10 volts, and the electrons go only if you push them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

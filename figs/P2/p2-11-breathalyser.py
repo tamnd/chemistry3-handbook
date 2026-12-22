@@ -4,6 +4,8 @@ from _p2_11_cell import ETHANOL_MG
 
 from chb.figlib import BACK, FILL, WIDE, figure, tint
 
+COLOURS = "real"         # metals, solutions and an indicator: no other colours in dark mode
+
 YELLOW = "#E0A100"
 AMOUNTS = (0.0, 0.04, 0.08, 0.12, 0.16)        # mg of ethanol
 

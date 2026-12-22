@@ -5,6 +5,8 @@ from _p2_11_table import E0
 
 from chb.figlib import FULL, figure, tint
 
+COLOURS = "real"         # metals, solutions and an indicator: no other colours in dark mode
+
 CASES = (("Zn", "Cu", "by itself"), ("Cu", "Cu", "nothing happens"), ("Cu", "Zn", "only if you push"))
 
 

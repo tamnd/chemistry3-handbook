@@ -4,6 +4,8 @@ from _p2_11 import glass, liquid, plate
 
 from chb.figlib import WIDE, figure
 
+COLOURS = "real"         # metals, solutions and an indicator: no other colours in dark mode
+
 ORDER = "RPSQ"                                                               # from the best giver to the worst
 SHADE = dict(P="#B9C0C6", Q="#D7B45A", R="#7F8C97", S="#5E6A73")
 COATS = {(x, y) for i, x in enumerate(ORDER) for y in ORDER[i + 1:]}         # strip x, ions y
