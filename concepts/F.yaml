@@ -256,6 +256,13 @@
     en: [risk assessments]
   home: F2/01-what-could-go-wrong/02-hazard-and-risk
   prerequisites: [hazard, exposure]
+- id: layers-of-protection
+  term:
+    en: layers of protection
+  forms:
+    en: [layer of protection]
+  home: F2/01-what-could-go-wrong/04-no-single-cause
+  prerequisites: [risk-assessment]
 - id: ghs-pictogram
   term:
     en: GHS pictogram
@@ -313,6 +320,27 @@
     en: [breakthrough times]
   home: F2/03-eyes-hands-and-air/02-what-a-glove-knows
   prerequisites: [diffusion]
+- id: fume-hood
+  term:
+    en: fume hood
+  forms:
+    en: [fume hoods, hood, hoods]
+  home: F2/03-eyes-hands-and-air/03-a-wall-of-air
+  prerequisites: []
+- id: air-change
+  term:
+    en: air change
+  forms:
+    en: [air changes]
+  home: F2/03-eyes-hands-and-air/03-a-wall-of-air
+  prerequisites: []
+- id: hierarchy-of-controls
+  term:
+    en: hierarchy of controls
+  forms:
+    en: []
+  home: F2/03-eyes-hands-and-air/04-the-ladder
+  prerequisites: [hazard, personal-protective-equipment, fume-hood]
 - id: tare
   term:
     en: tare
@@ -388,8 +416,25 @@
 - id: reflux
   term:
     en: reflux
-  home: F2/06-heat-cold-and-stirring
+  home: F2/06-heat-cold-and-stirring/03-boil-and-lose-nothing
+  prerequisites: [heating-bath]
+- id: heating-bath
+  term:
+    en: heating bath
+  forms:
+    en: [heating baths]
+  home: F2/06-heat-cold-and-stirring/01-heat-comes-from-one-side
   prerequisites: []
+- id: accumulation-of-reagent
+  term:
+    en: accumulation
+  home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
+  prerequisites: []
+- id: scale-up
+  term:
+    en: scale-up
+  home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
+  prerequisites: [accumulation-of-reagent]
 - id: recrystallization
   term:
     en: recrystallization

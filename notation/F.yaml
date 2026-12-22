@@ -423,6 +423,14 @@ symbols:
     volume: F1/13-when-algebra-fails
     local: true
 
+  # F2 Laboratory Practice and Safety
+  - latex: A
+    macro: ""
+    meaning: air changes of a room in an hour, in 1/h
+    concept: air-change
+    volume: F2/03-eyes-hands-and-air
+    local: true
+
   # F3 Measurement and Statistics for Chemists
   - latex: x
     macro: ""

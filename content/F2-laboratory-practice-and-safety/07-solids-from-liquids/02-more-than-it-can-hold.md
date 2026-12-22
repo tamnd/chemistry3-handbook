@@ -20,15 +20,15 @@ The [solubility]{.idx} of a solid is the mass of it that 100 g of water hold at 
 Five solids in 100 g of water [@seidell1919]. For Epsom salt the curve counts only the $\ce{MgSO4}$ and not the water of the crystal. Look at the two scales: the curve of sugar stands far above the others.
 :::
 
-These numbers are old. Atherton Seidell printed them in 1919, and the measurements are older still: the sugar is from 1892, the benzoic acid from 1878. Do they still hold? For sugar, salt, Epsom salt and benzoic acid, the newer values that we found at 20 or 25 °C lie within 2 percent of the old ones. For salicylic acid the old value is about a tenth higher [@pubchem2026]. So trust the shapes, and do not trust a third digit.
+These numbers are old. Atherton Seidell printed them in 1919, and the measurements are older still: the sugar is from 1892, the benzoic acid from 1878. Do they still hold? For sugar, salt, Epsom salt and benzoic acid, the newer values that we found at 20 or 25 °C lie within 2 percent of the old ones. For salicylic acid the old value is about a tenth higher [@pubchemsolubility2026]. So trust the shapes, and do not trust a third digit.
 
 ## What has to come out {#sec:cry-must}
 
 Now cool a solution that is full. The water can hold less than before, and the difference has nowhere to stay.
 
 ::: law law:cry-stays-in-solution (What stays in solution) {lean="none: a balance of mass with a measured number, the subtraction is all there is"}
-A solution has the mass $m$ of a solid in the mass $w$ of water. At the end it is cold, and there 100 g of water hold the mass $S$. If no water is lost and the crystals take none with them, the mass that comes out is at best
-$$ m_\text{out} = m - S \times \frac{w}{\qty{100}{g}}. $$
+A solution has the mass $m$ of a solid in the mass $m_\text{w}$ of water. At the end it is cold, and there 100 g of water hold the mass $m_\text{s}$. If no water is lost and the crystals take none with them, the mass that comes out is at best
+$$ m_\text{out} = m - m_\text{s} \times \frac{m_\text{w}}{\qty{100}{g}}. $$
 If this is less than zero, nothing comes out.
 :::
 
@@ -90,7 +90,7 @@ Sugar molecules drawn as six-sided tiles, with the water left out. (a) Without a
 
 A grain of dust or a scratch in the glass can help in the same way, by holding the first molecules together. So of two jars from the same pot, one can be full of crystals on Monday while the other is clear for a month.
 
-Two things follow. A clear liquid proves nothing about the amount in it. And if no crystals come, that does not mean that you have lost your solid: it may only be waiting. @fig:cry-three-views puts the whole story into three pictures.
+Two things follow. A clear liquid says nothing about the amount in it. And if no crystals come, that does not mean that you have lost your solid: it may only be waiting. @fig:cry-three-views puts the whole story into three pictures.
 
 ::: figure fig:cry-three-views {fig=f2-07-three-views-crystal width=1}
 A crystal of sugar in its syrup. Molecules arrive and leave at the same time. Above the limit more arrive, and at the limit both are equal.

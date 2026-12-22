@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.78pt" height="205.27pt" viewBox="0 0 299.78 205.27">
 <!-- figure f2-03-eye-in-section from figs/F2/f2-03-eye-in-section.py, function eye; fig:eha-eye-in-section -->
-<metadata id="m3-figure">{"name": "f2-03-eye-in-section", "source": "figs/F2/f2-03-eye-in-section.py", "function": "eye", "labels": ["fig:eha-eye-in-section"], "sha256": "5dfd3f1e80c86de8bf13fafc21bcd45675c9cb7d2de77ecd4dd567602a1202fa", "kind": "drawing", "alt": "The front of an eye in section, seen from the side. From the outside to the inside: a drop that comes from the left, a thin film of tears, the clear cornea, a space with water, the iris with its opening, and the lens. The two lids stand above and below, and they are open."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-eye-in-section", "source": "figs/F2/f2-03-eye-in-section.py", "function": "eye", "labels": ["fig:eha-eye-in-section"], "sha256": "69d52f70ff9d1e122cdd48508969980c7d529893c6201b817217880143111179", "kind": "drawing", "alt": "The front of an eye in section, seen from the side. From the outside to the inside: a drop that comes from the left, a thin film of tears, the clear cornea, a space with water, the iris with its opening, and the lens. The two lids stand above and below, and they are open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.2pt" height="120.9pt" viewBox="0 0 285.2 120.9">
 <!-- figure f2-03-still-and-moving from figs/F2/f2-03-still-and-moving.py, function moving; fig:eha-still-and-moving -->
-<metadata id="m3-figure">{"name": "f2-03-still-and-moving", "source": "figs/F2/f2-03-still-and-moving.py", "function": "moving", "labels": ["fig:eha-still-and-moving"], "sha256": "b0fb8c4315d050eea104fd0e7b1f6cc34e021e5948806132eaff8fb6f95a59f9", "kind": "graph", "alt": "Three bars on a line of minutes from 0 to 60. On the test device at rest 60 minutes. A moving latex glove 46 minutes and a moving nitrile glove 41 minutes. The part that is lost is drawn as an open bar."}</metadata>
+<metadata id="m3-figure">{"name": "f2-03-still-and-moving", "source": "figs/F2/f2-03-still-and-moving.py", "function": "moving", "labels": ["fig:eha-still-and-moving"], "sha256": "4200b4a51bff8785b946192196c70720faaa67bb715e78f5982b32a8d4847860", "kind": "graph", "alt": "Three bars on a line of minutes from 0 to 60. On the test device at rest 60 minutes. A moving latex glove 46 minutes and a moving nitrile glove 41 minutes. The part that is lost is drawn as an open bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

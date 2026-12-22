@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.04pt" height="189.26pt" viewBox="0 0 375.04 189.26">
 <!-- figure f2-01-risk-grid from figs/F2/f2-01-risk-grid.py, function risk_grid; fig:rsk-grid -->
-<metadata id="m3-figure">{"name": "f2-01-risk-grid", "source": "figs/F2/f2-01-risk-grid.py", "function": "risk_grid", "labels": ["fig:rsk-grid"], "sha256": "31f63c3a1a3f8530c5420e270050257e8d4bce5affc253c795bad4e749989e95", "kind": "graph", "alt": "A grid of five columns for how bad, from a plaster to death, and five rows for how likely, from once in 1000 years to once in a week. Each field has the product of its two marks in small print. Nine numbered examples stand on it. A small cut, in the corner on the top left, and a gas leak in the night, in the corner on the bottom right, both have the product 5."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-risk-grid", "source": "figs/F2/f2-01-risk-grid.py", "function": "risk_grid", "labels": ["fig:rsk-grid"], "sha256": "b304cf2dcc1e91b9002c6115d859985ae672ccef370c08fddc12c5b2d36da1eb", "kind": "graph", "alt": "A grid of five columns for how bad, from a plaster to death, and five rows for how likely, from once in 1000 years to once in a week. Each field has the product of its two marks in small print. Nine numbered examples stand on it. A small cut, in the corner on the top left, and a gas leak in the night, in the corner on the bottom right, both have the product 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

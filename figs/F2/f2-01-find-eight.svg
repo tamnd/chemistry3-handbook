@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.73pt" height="212.47pt" viewBox="0 0 370.73 212.47">
 <!-- figure f2-01-find-eight from figs/F2/f2-01-find-eight.py, function find_eight; fig:rsk-find-eight -->
-<metadata id="m3-figure">{"name": "f2-01-find-eight", "source": "figs/F2/f2-01-find-eight.py", "function": "find_eight", "labels": ["fig:rsk-find-eight"], "sha256": "debc843effe217c3c938e138e8b8dcea64eb48988f46baec62bac5b1dcea4641", "kind": "drawing", "alt": "A school room with a bench. A large bottle stands half over the edge of a high shelf. On the bench stand a bottle with no label, an open bottle beside a burning candle and a sandwich between the bottles. The cable of a hot plate hangs down where people walk. Water lies on the floor, a bag lies in front of the door, and the safety glasses hang on the wall while a learner bends over the bench."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-find-eight", "source": "figs/F2/f2-01-find-eight.py", "function": "find_eight", "labels": ["fig:rsk-find-eight"], "sha256": "cff69aa8c3cf9673dbf632a7af3d3ec3bee62a4cc6b27d0d78f79cb5282ce53c", "kind": "drawing", "alt": "A school room with a bench. A large bottle stands half over the edge of a high shelf. On the bench stand a bottle with no label, an open bottle beside a burning candle and a sandwich between the bottles. The cable of a hot plate hangs down where people walk. Water lies on the floor, a bag lies in front of the door, and the safety glasses hang on the wall while a learner bends over the bench."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.31 199 L 368.15 199 L 368.15 201 L 2.31 201 Z M 2.31 199 "/>

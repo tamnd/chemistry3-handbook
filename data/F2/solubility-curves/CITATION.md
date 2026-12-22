@@ -21,6 +21,6 @@ The numbers were typed two times from the pictures of the pages, and `typed-agai
 ## Uncertainty
 
 - The source gives no uncertainty. The measurements are from 1878 to 1914.
-- The newer values that we found on the pages of PubChem lie within 2 percent for sugar, table salt and benzoic acid at 25 °C and for magnesium sulfate at 20 °C. For salicylic acid the value of 1914 at 25 °C is about a tenth higher.
+- The newer values that we found on the pages of PubChem (`pubchemsolubility2026`) lie within 2 percent for sugar, table salt and benzoic acid at 25 °C and for magnesium sulfate at 20 °C. For salicylic acid the value of 1914 at 25 °C is about a tenth higher.
 - For table salt the two columns differ by up to 2 percent.
 - The rows of magnesium sulfate come from different hands. The curve has small steps between 25 and 30 °C and between 80 and 83 °C.
