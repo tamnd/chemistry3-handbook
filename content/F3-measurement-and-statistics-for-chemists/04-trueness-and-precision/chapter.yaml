@@ -1,0 +1,7 @@
+title: Trueness and Precision
+budget: 34
+concepts: [trueness, precision, bias, blank]
+figures: [f3-04-opening, f3-04-four-targets, f3-04-targets-without-the-middle, f3-04-three-views-bias, f3-04-two-clocks, f3-04-floor-of-the-bias, f3-04-hidden-coin-sum, f3-04-offset-or-factor, f3-04-blank-bar, f3-04-known-addition, f3-04-roads-that-share, f3-04-ways-to-find-a-bias]
+sims: []
+data: [youden-sp672, rayleigh-1894]
+sources: [youden1984, jcgm2012, rayleigh1894]

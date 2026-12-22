@@ -345,31 +345,31 @@
 - id: trueness
   term:
     en: trueness
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/01-four-targets
   prerequisites: [measurement-error]
 - id: precision
   term:
     en: precision
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/01-four-targets
   prerequisites: [standard-deviation]
 - id: bias
   term:
     en: bias
   forms:
     en: [biases]
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/01-four-targets
   prerequisites: [trueness]
 - id: blank
   term:
     en: blank
   forms:
     en: [blanks]
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/02-how-to-find-a-bias
   prerequisites: [bias]
 - id: repeatability
   term:
     en: repeatability
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/05-the-same-again-or-another
   prerequisites: [precision]
 - id: uncertainty-budget
   term:
