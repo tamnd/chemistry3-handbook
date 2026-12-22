@@ -7,7 +7,7 @@ Light and energy levels are full of words with a second meaning. A level is not 
 ::: misconception mis:lin-each-line-is-a-level (Four lines are not four levels)
 A spectrum has three lines. How many levels do you need at the least?
 
-Three levels can be enough. If they lie at different distances, they make three pairs, and each pair gives one line. The first answer of many people is one level for each line. More than a thousand students at universities were asked such a question, and this answer came so often that the authors wrote about it [@ivanjek2015]. A line has two ends, so ask for both of them (@fig:lin-lines-are-not-levels, in @sec:lin-how-many-levels).
+Three levels can be enough. If they lie at different distances, they make three pairs, and each pair gives one line. It is tempting to draw one level for each line. A line has two ends, so ask for both of them (@fig:lin-lines-are-not-levels, in @sec:lin-how-many-levels).
 :::
 
 ::: misconception mis:lin-electron-on-a-circle (The electron does not run on Bohr's circle)

@@ -54,7 +54,7 @@ Four levels, all the jumps between them, and the lines that they give, in nm. Th
 
 ## How many levels for four lines? {#sec:lin-how-many-levels}
 
-Take out the drawing that you made at the start of the chapter. If you drew four levels, one for each line, you are in large company. In a study, more than a thousand students at universities were asked for the levels behind a spectrum of a few lines [@ivanjek2015]. Many of them gave each line a level of its own, as in drawing A of @fig:lin-lines-are-not-levels.
+Take out the drawing that you made at the start of the chapter. Did you draw four levels, one for each line? Then it looks like drawing A of @fig:lin-lines-are-not-levels. The question is harder than it looks. In a study, more than a thousand students at universities were asked for the levels behind a spectrum of lines, and it gave them serious difficulties [@ivanjek2015].
 
 ::: figure fig:lin-lines-are-not-levels {fig=p1-05-lines-are-not-levels width=1}
 Two answers to the same question. In drawing A, where does an arrow end? It ends on the paper, and not on a level.

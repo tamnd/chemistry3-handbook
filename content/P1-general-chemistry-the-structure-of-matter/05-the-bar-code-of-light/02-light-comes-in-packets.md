@@ -66,7 +66,7 @@ You have met the digits before. The product of $e$ and $N_\mathrm{A}$ is the cha
 So 1 eV for one particle is the same as 96.5 kJ for a mole. This factor will come back in every chapter on atoms and bonds. Remember it as "a little less than a hundred".
 
 ::: example ex:lin-sodium-yellow (The yellow of a street lamp)
-Old street lamps with sodium vapour shine yellow, at 589.0 nm. One photon has 1239.84/589.0 = 2.105 eV. A mole of them has $2.105 \times 96.485 = 203$ kJ.
+Old street lamps with sodium vapour of low pressure shine yellow, at 589.0 nm. One photon has 1239.84/589.0 = 2.105 eV. A mole of them has $2.105 \times 96.485 = 203$ kJ.
 
 Is that much? It takes 243 kJ to split a mole of chlorine molecules into atoms. So no packet of this light can split one, although it is not far from enough.
 :::
