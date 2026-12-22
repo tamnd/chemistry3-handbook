@@ -83,7 +83,7 @@ A laboratory has collected a waste solution with 5.00 g of silver, as ions $\ce{
 :::
 
 ::: exercise exr:lim-petrol-air {level=2 kind=estimation}
-How much air does a car need to burn one litre of petrol? Guess first: a bucket, a bathtub, a small room? Then estimate it. Take petrol as octane, $\ce{C8H18}$, with 750 g in a litre, and air with 21 percent of oxygen molecules. What does your answer say about a car that runs in a closed garage?
+How much air does a car need to burn one litre of petrol? Guess first: a bucket, a bathtub, a small room? Then estimate it. Take petrol as octane, $\ce{C8H18}$, with 750 g in a litre, and air with 21 percent of oxygen molecules. And why is this number the wrong one to trust in a closed garage? Nobody may let an engine run in one, not even for a short time. Its gas holds carbon monoxide, a poison that you cannot smell, and it can kill long before the air is used up.
 :::
 
 ::: exercise exr:lim-more-than-all {level=2 kind=computation}

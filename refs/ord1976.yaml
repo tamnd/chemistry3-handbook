@@ -1,0 +1,9 @@
+key: ord1976
+type: dataset
+title: "Reactions extracted from USPTO patents granted in 1976"
+publisher: Open Reaction Database
+year: 2021
+doi: 10.5281/zenodo.4321713
+accessed: 2026-12-23
+open: true
+note: The data set uspto-grants-1976 with 17,855 reactions, licence CC BY-SA 4.0. We read the file, and the folder data/P1/ord-yields holds its yields. The year is that of the DOI of the whole database.
