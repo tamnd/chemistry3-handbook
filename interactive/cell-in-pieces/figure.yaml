@@ -1,0 +1,70 @@
+# P2, chapter 11. A cell of two half-cells with a lamp of 110 ohm. The reader chooses the two metals, takes the bridge
+# away and lets time pass. The voltage is the difference of the standard potentials at 25 °C, computed from the Gibbs
+# energies of NBS Technical Note 270 (thermo/nbs270.yaml): Zn -0.762, Fe -0.409, Cu +0.339, Ag +0.799 V. All ions have
+# 1 mol/L, and the model keeps the voltage constant. The strips change their thickness far more than real ones.
+# The still picture is figs/P2/p2-11-cell-section.py.
+inputs:
+  - key: left
+    label: {en: "Left metal: 1 zinc, 2 iron, 3 copper, 4 silver", vi: "Kim loại trái: 1 kẽm, 2 sắt, 3 đồng, 4 bạc"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: right
+    label: {en: "Right metal: 1 zinc, 2 iron, 3 copper, 4 silver", vi: "Kim loại phải: 1 kẽm, 2 sắt, 3 đồng, 4 bạc"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: bridge
+    label: {en: "Salt bridge: 1 in, 0 out", vi: "Cầu muối: 1 có, 0 không"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: time
+    label: {en: "Minutes", vi: "Số phút"}
+    min: 0
+    max: 60
+    step: 1
+    start: 0
+readout:
+  - key: volt
+    label: {en: "Right metal against left metal", vi: "Kim loại phải so với kim loại trái"}
+    unit: "V"
+    digits: 2
+  - key: current
+    label: {en: "Current in the lamp", vi: "Dòng điện qua đèn"}
+    unit: "mA"
+    digits: 1
+  - key: lost
+    label: {en: "Metal lost by the giver", vi: "Khối lượng kim loại bên cho bị mất"}
+    unit: "mg"
+    digits: 1
+say:
+  start:
+    en: "Zinc gives electrons and copper ions take them. Move the minutes, then take the bridge out."
+    vi: "Kẽm cho electron và ion đồng nhận chúng. Hãy kéo số phút, rồi bỏ cầu muối ra."
+  out:
+    en: "Without the bridge both beakers have a charge in less than a nanosecond, and no electron can follow. The lamp is dark."
+    vi: "Không có cầu muối, hai cốc tích điện trong chưa đến một nano giây, và không electron nào đi tiếp được. Đèn tắt."
+  same:
+    en: "The same metal on both sides, with the same ions: both pull equally, and nothing moves."
+    vi: "Hai bên cùng kim loại và cùng loại ion: hai bên kéo như nhau, và không có gì chuyển động."
+  right:
+    en: "The electrons go to the right. The left metal gets thinner, and the right one grows."
+    vi: "Electron đi sang phải. Thanh trái mỏng đi, thanh phải dày lên."
+  left:
+    en: "Now the electrons go to the left, and the voltage has a minus sign. The right metal is the giver."
+    vi: "Giờ electron đi sang trái, và điện áp mang dấu trừ. Kim loại phải là bên cho."
+checks:
+  - in: {left: 1, right: 3, bridge: 1, time: 0}
+    out: {volt: 1.1014627577570493, current: 10.013297797791358, lost: 0, say: start}
+  - in: {left: 1, right: 3, bridge: 1, time: 60}
+    out: {volt: 1.1014627577570493, current: 10.013297797791358, lost: 12.213306542487523, say: right}
+  - in: {left: 1, right: 3, bridge: 0, time: 60}
+    out: {volt: 0, current: 0, lost: 0, say: out}
+  - in: {left: 4, right: 2, bridge: 1, time: 30}
+    out: {volt: -1.2080592711753626, current: 10.982357010685114, lost: 5.720856656730334, say: left}
+  - in: {left: 2, right: 2, bridge: 1, time: 5}
+    out: {volt: 0, current: 0, lost: 0, say: same}

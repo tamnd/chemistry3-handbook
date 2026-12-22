@@ -697,6 +697,14 @@
   home: P2/11-who-takes-the-electron/03-the-cell
   prerequisites: [oxidation-number]
   first_met: S19
+- id: cell-voltage
+  term:
+    en: cell voltage
+    vi: suất điện động của pin
+  forms:
+    en: [cell voltages]
+  home: P2/11-who-takes-the-electron/03-the-cell
+  prerequisites: [galvanic-cell]
 - id: electrolysis
   term:
     en: electrolysis

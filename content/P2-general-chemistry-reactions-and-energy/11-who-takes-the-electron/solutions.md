@@ -16,3 +16,10 @@ title: Solutions
 2. The atoms are balanced and the charge is not: $-1 + 8 = +7$ on the left and $+2$ on the right. Five electrons are missing on the left: $\ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}$. The numbers agree, because Mn goes from +7 to +2.
 3. A molecule of $\ce{H2O2}$ has two O atoms, and each goes from −1 to −2. That is one electron for each atom and two for the molecule.
 :::
+
+::: answer chk:the-cell
+1. To the zinc side, because there $\ce{Zn^2+}$ comes in. At the same time potassium ions move to the copper side, where $\ce{Cu^2+}$ goes out. For each two electrons in the wire, ions with two charges cross the bridge, so both beakers stay neutral.
+2. The charge is $5.0 \times 4 = 20$ mA h. The example had 10 mA h and 11.9 mg, so this is twice as much, 24 mg.
+3. The second one. The cathode is the place where electrons are taken. In a cell that runs by itself this is the plus pole. Zinc gives electrons, so it is the anode.
+4. $\ce{Cu} \;|\; \ce{Cu^2+} \;\|\; \ce{Ag+} \;|\; \ce{Ag}$. The electrons go through the wire from copper on the left to silver on the right.
+:::
