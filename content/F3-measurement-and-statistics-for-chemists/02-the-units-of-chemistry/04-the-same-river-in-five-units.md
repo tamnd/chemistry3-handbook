@@ -116,5 +116,5 @@ So the five units are not a bad habit. A bad habit is to give the number and to 
 1. The river has 24 mg/L of chloride, with 35.45 g/mol. Give it in mmol/L and in meq/L.
 2. Ammonium has 18.04 g/mol. By which number do you multiply "ammonium as nitrogen" to get ammonium?
 3. A friend changes 5.0 mmol/L of cholesterol into mg/dL with the factor 18. What is wrong, and how far off is the result?
-4. In which of the units mg/L, mmol/L and meq/L does the order of two ions stay the same if both have one charge and different molar masses?
+4. Two ions have one charge each and different molar masses. Between which two of the units mg/L, mmol/L and meq/L can their order never change?
 :::
