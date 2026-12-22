@@ -23,13 +23,30 @@ In a flask are 500 mL of water at 18 °C. They have to get to 78 °C, and 400 W 
 :::
 
 ::: exercise exr:bat-which-clamp {level=1 kind=context}
-Three stands are on a bench, each with a flask in a clamp.
+Three stands are on a bench, each with a flask and a clamp (@fig:bat-three-stands).
 
 - *Stand A.* The clamp reaches out over the long side of the foot. It holds the neck of the flask, and the plate is on a lifting table.
 - *Stand B.* The clamp reaches out to the back, where the foot is short. It holds the neck of the flask.
 - *Stand C.* The clamp is over the foot. It holds nothing, because the flask stands well on the plate.
 
 Which one would you use? Say of each of the others what will go wrong, and when.
+:::
+
+::: figure fig:bat-three-stands {fig=f2-06-three-clamps-three-faults width=1}
+The three stands of the problem.
+:::
+
+::: exercise exr:bat-find-the-faults {level=1 kind=context}
+Somebody has built the apparatus of @fig:bat-find-the-faults for a liquid that burns. The heat is still off. There are five faults in it.
+
+1. Find them, from the top to the table.
+2. Say for each what would happen after the heat goes on.
+3. Which one would you repair first, and why?
+4. In the drawing the liquid already boils, and the ring stands high. Which of the faults is the reason?
+:::
+
+::: figure fig:bat-find-the-faults {fig=f2-06-find-the-reflux-fault width=1}
+An apparatus with five faults, drawn as if somebody had switched the heat on.
 :::
 
 ::: exercise exr:bat-draw-the-parts {level=1 kind=context views=true}
@@ -139,9 +156,13 @@ In @ex:bat-how-much-waits some shares were given without a derivation. Here it i
 A kettle has 2 kW, and a flask holds 20 mL of water at 20 °C.
 
 1. If all of the 2 kW went into this water, how long would it take until the last drop is gone?
-2. Now ask how the heat gets in. The flask touches the plate with 5 cm² of glass, 2.0 mm thick. Suppose that the glass is 100 K hotter outside than inside. How many watts get through, and how long does it take to evaporate the 20 mL?
+2. Now ask how the heat gets in. The flask touches the plate with 5 cm² of glass, 2.0 mm thick. Suppose that the glass is 100 K hotter outside than inside. How many watts get through (@fig:bat-last-drop), and how long does it take to evaporate the 20 mL?
 3. Which of the two times is closer to what happens on a bench, and why? What would you change to make it faster without a hotter plate?
 4. What happens to the ground of the flask in the minute after the last drop?
+:::
+
+::: figure fig:bat-last-drop {fig=f2-06-problem-last-drop width=1}
+The flask of @exr:bat-last-drop. All of the heat has to go through the small round where the glass touches the plate.
 :::
 
 ::: exercise exr:bat-stay-within-ten {level=3 kind=derivation}

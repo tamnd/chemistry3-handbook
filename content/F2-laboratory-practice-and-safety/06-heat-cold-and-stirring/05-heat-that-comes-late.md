@@ -48,17 +48,33 @@ In each minute 1/30 of the reagent comes in. Of the share $w$ that waits, $w \ti
 *Still colder, half-life one hour.* Now 85 percent wait, with 20 K in them. The thermometer has hardly moved during the whole addition.
 :::
 
-Look at the order of the three. The coldest flask had the quietest thermometer and the most heat in it. Cold does two things at once: it carries heat off, and it slows the reaction down. The first one helps, and the second one saves up the danger.
+Look at the order of the three. The coldest flask had the quietest thermometer and the most heat in it. Cold does two things at once: it carries heat off, and it slows the reaction down. The first one helps, and the second one saves up the danger. In @fig:bat-how-much-waits you see how it builds up.
 
-There is a trap behind this. A flask with much waiting reagent gets a little warmer, for any reason, perhaps because somebody takes the bath away at the end. The reaction gets faster, so it gives more heat, so the flask gets warmer still, and the reaction faster again. The heat feeds itself. If it comes faster than the bath can carry it away, nothing on the bench can stop it. This is called a *runaway*.
+::: figure fig:bat-how-much-waits {fig=f2-06-how-much-waits width=1 interactive=drip-or-pour}
+The share of the whole reagent that has not reacted, for the three flasks of the example. The addition takes 30 minutes in each.
+:::
 
-What protects you is a question: has the reagent that is in the flask already reacted? A sign of heat after the first portion says yes. If there is none, then nobody adds the second one. A chemist waits, looks whether the bar is turning, tests a drop of the mixture (Chapter 9), and warms the flask by a few degrees while there is still little in it. "Nothing happens, so I can add more" has it the wrong way round.
+There is a trap behind this. A flask with much waiting reagent gets a little warmer, for any reason, perhaps because somebody takes the bath away at the end. The reaction gets faster, so it gives more heat, so the flask gets warmer still, and the reaction faster again. The heat feeds itself. If it comes faster than the bath can carry it away, nothing on the bench can stop it. This is called a *runaway*. @fig:bat-late-heat is a computed example of such a flask.
+
+::: figure fig:bat-late-heat {fig=f2-06-late-heat width=1}
+Two flasks with 100 g of water. The same reagent goes in for 30 minutes and gives 30 kJ, three times as much as in the text. Then somebody takes the bath away. In the warm flask nearly everything has reacted, in the cold one 81 percent still waits. The curves are computed: the bath takes 1 W for each kelvin, and the half-life in the cold flask is 60 min at 0 °C and halves with every 10 K.
+:::
+
+What protects you is a question: has the reagent that is in the flask already reacted? A sign of heat after the first portion says yes. If there is none, then nobody adds the second one. A chemist waits, looks whether the bar is turning, tests a drop of the mixture (Chapter 9), and warms the flask by a few degrees while there is still little in it. "Nothing happens, so I can add more" has it the wrong way round. The thermometers in @fig:bat-quiet-is-not-finished do not answer it.
+
+::: figure fig:bat-quiet-is-not-finished {fig=f2-06-quiet-is-not-finished width=1}
+The same amount of both substances is in the two flasks, and both thermometers show the same. In (a) the pairs have formed and the bath has taken the heat. In (b) nothing has happened yet. The particles are not to scale.
+:::
 
 ## Ten times larger {#sec:bat-larger}
 
 An experiment has gone well a dozen times with a small flask. Now more of the product is needed, so somebody takes ten times of everything, in a flask that is ten times as large, with the same bath and the same time. This step is called **scale-up**. Why should it not go well?
 
-The heat is made in the *whole* liquid. It gets out through the *surface*. If you make a thing larger, the two do not grow in the same way. Take a cube of 1 cm and one of 2 cm. The larger one has 8 times the content, and only 4 times the skin.
+The heat is made in the *whole* liquid. It gets out through the *surface*. If you make a thing larger, the two do not grow in the same way. Take a cube of 1 cm and one of 2 cm. The larger one has 8 times the content, and only 4 times the skin. Cut the larger one into small ones, as in @fig:bat-cube-and-eight-cubes, and there is twice as much skin.
+
+::: figure fig:bat-cube-and-eight-cubes {fig=f2-06-cube-and-eight-cubes width=1}
+The same 8 cm³ as one cube and as eight.
+:::
 
 ::: law law:bat-surface-and-size (Surface and size) {lean="none: school geometry, with its derivation in the text"}
 Two flasks have the same shape, and the second one holds $n$ times as much. Then its surface is $n^{2/3}$ times as large, and for each litre it has
@@ -78,13 +94,21 @@ From @eq:bat-surface-and-size: $1/\sqrt[3]{2} = 0.79$, $1/\sqrt[3]{10} = 0.46$ a
 At ten times the size there is ten times the heat, and 4.6 times the surface. Each square centimetre can pass on as much in a minute as before, no more. So the heat must come $10/4.6 = 2.15$ times more slowly. In place of 30 minutes the addition needs 65.
 :::
 
-In a real vessel this is not the whole truth, because the stirring is different and the wall is thicker, and both make it worse. The sum is the best case. You know the good side of the same law, too: a large pot of soup stays warm for hours, and a cup of it is cold in minutes.
+In a real vessel this is not the whole truth, because the stirring is different and the wall is thicker, and both make it worse. The sum is the best case. You know the good side of the same law, too: a large pot of soup stays warm for hours, and a cup of it is cold in minutes. @fig:bat-scale-and-skin has the curve for the flask.
+
+::: figure fig:bat-scale-and-skin {fig=f2-06-scale-and-skin width=1}
+The surface for each litre, compared with that of the small flask. The scale below goes in steps of times two and times five.
+:::
 
 ## Twelve percent more {#sec:bat-twelve-percent}
 
 On 31 January 2006 a reactor exploded in a small factory in Morganton, North Carolina. One worker died, and fourteen people were injured. The Chemical Safety Board of the United States looked into it and published a report [@csb2007]. Everything that this chapter has told you is in it, at the size of a house.
 
-A customer wanted a little more of a product than the factory made in one batch. Two small batches would have taken more time, so the batch was made larger, by 12 percent. This sounds like next to nothing. But the product was made in two steps, a first charge and then a slow addition, and nearly all of the extra went into the first charge. With that and a change of the solvent, the vessel held 45 percent more of the reacting substance than usual at the start, and it was 27 percent stronger. The reaction gave off heat at least 2.3 times as fast as in the normal recipe.
+A customer wanted a little more of a product than the factory made in one batch. Two small batches would have taken more time, so the batch was made larger, by 12 percent. This sounds like next to nothing. But the product was made in two steps, a first charge and then a slow addition, and nearly all of the extra went into the first charge. With that and a change of the solvent, the vessel held 45 percent more of the reacting substance than usual at the start, and it was 27 percent stronger. The reaction gave off heat at least 2.3 times as fast as in the normal recipe. @fig:bat-twelve-percent puts these numbers together.
+
+::: figure fig:bat-twelve-percent {fig=f2-06-twelve-percent width=1}
+The last batch at Morganton, compared with a normal one [@csb2007]. The report gives the heat as at least 2.3 times.
+:::
 
 How did the vessel lose its heat? By reflux. The solvent boiled, a condenser on top turned the vapour back into liquid, and the workers watched the stream in a window of glass. This is a good method, as you know. But a condenser can only do so much. Nobody at the factory had a number for it, and in 30 years its pipes had collected a crust that took away at least a quarter of what it once could do.
 

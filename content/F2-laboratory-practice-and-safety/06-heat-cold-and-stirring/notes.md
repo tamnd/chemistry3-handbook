@@ -11,7 +11,7 @@ His answer was a second tube around the first one, two feet long, of tinned iron
 
 Historians have read Weigel's text in different ways. Some thought that he had an extra tube of metal between the water and the glass. The article that we use here prints the Latin sentences with a translation, so you can judge for yourself.
 
-The stirring magnet is much younger. On 5 October 1942 Arthur Rosinger applied for a patent in the United States, and he got it on 6 June 1944. A horseshoe magnet turns on a motor under the lid of a box, a vessel stands on the box, and in it lies a small rod with a magnet inside, in a shell that does not react. He wrote that one can now watch the experiment without a turning shaft in the way [@rosinger1944].
+The stirring magnet is much younger. On 5 October 1942 Arthur Rosinger applied for a patent in the United States, and he got it on 6 June 1944. A horseshoe magnet turns on a motor under the lid of a box, and a vessel stands on the box. In the vessel lies a small rod with a magnet inside, in a shell that does not react. He wrote that one can now watch the experiment without a turning shaft in the way [@rosinger1944].
 :::
 
 ## Where it is used today

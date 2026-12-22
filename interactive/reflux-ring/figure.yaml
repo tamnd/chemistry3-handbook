@@ -1,0 +1,57 @@
+# F2, chapter 6. Water boils under a condenser. Each centimetre of the condenser takes 10 W, and it is 30 cm long; both
+# numbers are chosen for the figure. The heat of vaporization is 2257 J/g, as in the text.
+# The still picture is figs/F2/f2-06-reflux-ring.py.
+inputs:
+  - key: p
+    label: {en: "Heat for the boiling water, W", vi: "Nhiệt cho nước sôi, W"}
+    min: 10
+    max: 400
+    step: 10
+    start: 90
+readout:
+  - key: up
+    label: {en: "Vapour that goes up in 10 min", vi: "Hơi bay lên trong 10 phút"}
+    unit: "g"
+    digits: 0
+  - key: ring
+    label: {en: "Height of the ring", vi: "Độ cao của vòng ngưng"}
+    unit: "%"
+    digits: 0
+  - key: lost
+    label: {en: "Vapour that leaves in 10 min", vi: "Hơi thoát ra trong 10 phút"}
+    unit: "g"
+    digits: 0
+say:
+  low:
+    en: "So little vapour comes that the ring is hard to see. The liquid may not boil properly."
+    vi: "Hơi ít đến mức khó thấy vòng ngưng. Có thể chất lỏng chưa sôi hẳn."
+  right:
+    en: "The ring stands in the lowest third. Most of the condenser is still free, for the day when more vapour comes."
+    vi: "Vòng ngưng nằm ở một phần ba dưới cùng. Phần lớn ống sinh hàn còn trống, dành cho lúc hơi nhiều hơn."
+  watch:
+    en: "The ring climbs. Water gets no hotter than 100 °C from this, and all the extra heat makes vapour."
+    vi: "Vòng ngưng đi lên. Nước không nóng hơn 100 °C, toàn bộ nhiệt thêm vào đều tạo ra hơi."
+  high:
+    en: "The ring is above the middle. Here a chemist turns the heat down."
+    vi: "Vòng ngưng đã vượt quá nửa ống. Đến đây, nhà hóa học giảm nhiệt."
+  out:
+    en: "The whole condenser is in use, and the rest of the vapour goes into the room. With a liquid that burns this is a fire that waits for a spark."
+    vi: "Cả ống sinh hàn đã dùng hết, phần hơi còn lại bay ra phòng. Với chất lỏng cháy được, chỉ cần một tia lửa là có đám cháy."
+# By hand: P x 600 / 2257, P / 300, and what is more than 300 W.
+checks:
+  - in: {p: 20}
+    out: {up: 5.316792202, ring: 6.666666667, lost: 0, say: low}
+  - in: {p: 90}
+    out: {up: 23.92556491, ring: 30, lost: 0, say: right}
+  - in: {p: 100}
+    out: {up: 26.58396101, ring: 33.33333333, lost: 0, say: right}
+  - in: {p: 110}
+    out: {up: 29.24235711, ring: 36.66666667, lost: 0, say: watch}
+  - in: {p: 150}
+    out: {up: 39.87594152, ring: 50, lost: 0, say: watch}
+  - in: {p: 200}
+    out: {up: 53.16792202, ring: 66.66666667, lost: 0, say: high}
+  - in: {p: 300}
+    out: {up: 79.75188303, ring: 100, lost: 0, say: high}
+  - in: {p: 400}
+    out: {up: 106.335844, ring: 100, lost: 26.58396101, say: out}
