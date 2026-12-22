@@ -1,1 +1,0 @@
-- Added: The website is online at https://chemistry3.tamnd.com, in English and Vietnamese. It has the home page, the map of the volumes and the about page.
