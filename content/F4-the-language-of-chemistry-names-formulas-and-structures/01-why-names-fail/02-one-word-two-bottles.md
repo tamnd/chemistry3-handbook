@@ -75,10 +75,28 @@ Did you predict it? Most of the sodium is in the washing soda, and most of the g
 @fig:nam-story tells of a cook who did not ask. The recipe counts on sour milk to set the gas free, and there is only as much acid as the baking soda needs. Washing soda eats most of this acid before any gas comes. On paper only a fifth of the gas is left. The cake stays low, and nobody should eat it.
 
 ::: figure fig:nam-story {fig=f4-01-wrong-bottle-story width=1}
-A story in four pictures. A flat cake is a small harm. With caustic soda the same mistake would be an accident.
+A story in four pictures. A flat cake is a small harm. With caustic soda the same mistake would hurt somebody.
 :::
 
-What should the cook have done? There is a fixed order of questions, and @fig:nam-ask has it.
+## Two true stories {#sec:nam-true}
+
+We made up the cook. The people in Bradford, in the north of England, were real. In October 1858 a maker of sweets there ran out of "daft". This was a local word for a cheap white powder that went into sweets in place of some of the sugar, and the buyers were not told. It was powdered gypsum. The sweet maker sent a man to a druggist in the next town, to buy more [@wikipediabradford2026].
+
+The druggist was ill in bed. His assistant was new, and somebody had told him that the daft was in a barrel in the attic. In the attic stood two barrels that looked the same.
+
+::: figure fig:nam-barrels {fig=f4-01-label-on-the-base width=1}
+The attic in October 1858. The word on the assistant's mind was on neither barrel, and the word that he needed was where nobody looks.
+:::
+
+@fig:nam-barrels shows what he could see, and what he could not. The other powder was white arsenic, $\ce{As2O3}$, a strong poison. About twenty people died of the sweets, and more than two hundred fell ill. The court found that it was an accident, and nobody was punished.
+
+Listen to the word once more. "Daft" did not say what the powder was, and the sweet makers liked it for that. So the man who came to buy had no word that the assistant could check, and the assistant had no reason to ask.
+
+Is this only an old story? On 15 February 2024 a hospital in the Chinese city of Zhoushan reported six sick men. Eleven people had eaten together on a ship. While the soup was cooking, the salt ran out, and the person who cooked took some "salt-like condiment" from a bag in a corner of the kitchen. It was sodium nitrite, $\ce{NaNO2}$, which is poisonous in such amounts. The six men got the right medicine and went home after four days [@li2025]. This time there was not even a wrong name. "Salt-like" tells how a thing looks, and hundreds of white powders look like salt.
+
+## Ask before you pour {#sec:nam-before}
+
+What should the cook, the assistant and the man on the ship have done? There is a fixed order of questions, and @fig:nam-ask has it.
 
 ::: figure fig:nam-ask {fig=f4-01-ask-before-you-pour width=1}
 Three questions before anybody pours. The name is not one of them, because the name is what we do not trust.

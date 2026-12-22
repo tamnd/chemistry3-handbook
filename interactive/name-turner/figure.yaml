@@ -1,0 +1,38 @@
+# F4, chapter 1. Ten old names, turned into their names of 1787 and of today. Each pair was read on the page of the Methode of
+# 1787 that figs/F4/_f4_old_names.py gives. The still picture is figs/F4/f4-01-what-an-old-name-tells.py.
+inputs:
+  - key: name
+    label: {en: "Which of the ten names", vi: "Tên thứ mấy trong mười tên"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: window
+    label: {en: "Name: 1 old, 2 of 1787, 3 of today", vi: "Tên: 1 cũ, 2 năm 1787, 3 ngày nay"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: parts
+    label: {en: "Parts of the content that the name tells, out of 2", vi: "Số phần của thành phần mà tên cho biết, trên 2"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "This name tells nothing about the content. You have to know it, or look it up."
+    vi: "Tên này không nói gì về thành phần. Bạn phải biết trước, hoặc phải tra."
+  one:
+    en: "This name tells one part, and only to a reader who knows the old words. The other part stays hidden."
+    vi: "Tên này cho biết một phần, và chỉ với người hiểu các từ cũ. Phần kia vẫn bị giấu."
+  both:
+    en: "This name tells both parts. It does not tell how many of each, and it does not warn you."
+    vi: "Tên này cho biết cả hai phần. Nó không nói mỗi phần có bao nhiêu, và nó không cảnh báo bạn."
+# By hand: sucre de saturne tells lead and not acetate, so 1. Sel de Glauber tells nothing, so 0. Every new name tells 2.
+checks:
+  - in: {name: 1, window: 1}
+    out: {parts: 1, say: one}
+  - in: {name: 4, window: 1}
+    out: {parts: 0, say: none}
+  - in: {name: 8, window: 2}
+    out: {parts: 2, say: both}

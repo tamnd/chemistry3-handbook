@@ -1,0 +1,44 @@
+# F4, chapter 1. Sixteen names of salts from four first words and four second words of 1787, with the old name and the formula
+# of today. The pairs were read in the list of the Methode, pages 114 to 143. The still picture is figs/F4/f4-01-two-word-names.py.
+inputs:
+  - key: first
+    label: {en: "First word: 1 sulfate, 2 muriate, 3 nitrate, 4 carbonate", vi: "Từ đầu: 1 sulfate, 2 muriate, 3 nitrate, 4 carbonate"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Second word: 1 soude, 2 potasse, 3 chaux, 4 zinc", vi: "Từ sau: 1 soude, 2 potasse, 3 chaux, 4 zinc"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: plus
+    label: {en: "Positive ions in the formula", vi: "Số ion dương trong công thức"}
+    unit: ""
+    digits: 0
+  - key: minus
+    label: {en: "Negative ions in the formula", vi: "Số ion âm trong công thức"}
+    unit: ""
+    digits: 0
+say:
+  equal:
+    en: "One ion of each. The name has two words, and here the formula has two parts, one for one."
+    vi: "Mỗi loại một ion. Tên có hai từ, và ở đây công thức có hai phần, một đổi một."
+  moreplus:
+    en: "Two positive ions for one negative ion. The name does not say this number. Chapter 3 shows how to find it."
+    vi: "Hai ion dương cho một ion âm. Tên không nói con số này. Chương 3 cho thấy cách tìm nó."
+  moreminus:
+    en: "Two negative ions for one positive ion. The name does not say this number. Chapter 3 shows how to find it."
+    vi: "Hai ion âm cho một ion dương. Tên không nói con số này. Chương 3 cho thấy cách tìm nó."
+# By hand: Na2SO4 has 2 and 1, ZnCl2 has 1 and 2, CaCO3 has 1 and 1, KNO3 has 1 and 1.
+checks:
+  - in: {first: 1, second: 1}
+    out: {plus: 2, minus: 1, say: moreplus}
+  - in: {first: 2, second: 4}
+    out: {plus: 1, minus: 2, say: moreminus}
+  - in: {first: 4, second: 3}
+    out: {plus: 1, minus: 1, say: equal}
+  - in: {first: 3, second: 2}
+    out: {plus: 1, minus: 1, say: equal}
