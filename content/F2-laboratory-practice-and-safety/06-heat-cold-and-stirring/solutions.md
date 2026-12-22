@@ -24,3 +24,17 @@ title: Answers and solutions
 3. Water that comes in at the top runs out at the bottom before the space is full. Behind a part of the wall there is air, and there the vapour is hardly cooled. The condenser can do less than it should, and nobody knows how much less.
 4. Ethanol, with 78 °C, or ethyl acetate, with 77 °C. You would ask whether the solvent takes part in the reaction, whether the substances dissolve in it, and whether two or three degrees matter.
 :::
+
+::: answer chk:cold-that-lasts
+1. Yes. Some of the ice has melted, and this is where the heat of the hour went. The bath can take less from now on than an hour ago.
+2. $\qty{10000}{J} / (\qty{333}{J/g}) = \qty{30}{g}$.
+3. The bottle touches the lumps at a few points, and the rest of it is in air. Some water between the lumps would touch it everywhere. Ice straight from the freezer is colder than 0 °C, but that helps much less than contact does.
+4. A second person who watches, and a box with a low wall, or one that is exchanged before it is nearly empty. An instrument that warns of the gas would help as well.
+:::
+
+::: answer chk:heat-that-comes-late
+1. The reaction gives heat and the bath carries it away, or the reaction has not begun and the reagent is waiting. Stop the addition. Then a chemist can test the mixture for the reagent, or look how the thermometer moves when the bath is taken a little lower. While nothing is known, nothing more goes in.
+2. After 1 minute half of the rest is used up, after 5 minutes 97 percent, after 7 minutes 99 percent. The flask forgives a stop quickly. With a half-life of an hour it would take the whole night.
+3. The heat is 8 times as large, the surface 4 times, and the surface for each litre is half of what it was.
+4. The heat came out at least 2.3 times as fast. Most of the extra did not go into the slow addition but into the first charge, so 45 percent more of the reacting substance was there at the start, and stronger as well. More substance in less solvent gives more heat in each second, and the warmer mixture reacts faster again.
+:::

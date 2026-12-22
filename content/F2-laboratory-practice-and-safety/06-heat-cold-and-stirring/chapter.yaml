@@ -1,7 +1,7 @@
 title: Heat, Cold and Stirring
 budget: 40
-concepts: [heating-bath, reflux]
+concepts: [heating-bath, reflux, accumulation-of-reagent, scale-up]
 figures: [f2-06-soup-and-flask]
 sims: []
 data: []
-sources: [schott2026, iowabath2026, nichols2026baths, nichols2026plates, nichols2026boiling, nichols2026reflux, pubchem2026, weill2018, berkeley2013, bionumbers2026, i2sl2026]
+sources: [schott2026, iowabath2026, nichols2026baths, nichols2026plates, nichols2026boiling, nichols2026reflux, nichols2026cold, pubchem2026, weill2018, berkeley2013, bionumbers2026, i2sl2026, feistel2006, park2023, udel2026, csb2007]
