@@ -35,7 +35,7 @@ $$ u_\mathrm{total} = \sqrt{u^2 + \frac{d^2}{12}} = u\,\sqrt{1 + \frac{1}{12}\le
 5. Take $d = 10\,u$. The root is 3.06. Now the rounding is a larger error than the whole measurement.
 :::
 
-For Rayleigh's mean, $d = 0.0001$ g and $u = 0.00091$ g, so the case is close to step 3. Nothing is lost at the fourth decimal. A fifth one would save four parts in ten thousand of an uncertainty that is itself unknown by 41 percent. @fig:rep-cost-of-rounding has the whole curve.
+For Rayleigh's mean, $d = 0.0001$ g and $u = 0.00091$ g, so the case is close to step 3. Nothing is lost at the fourth decimal. A fifth one would save five parts in ten thousand of an uncertainty that is itself unknown by 41 percent. @fig:rep-cost-of-rounding has the whole curve.
 
 ::: figure fig:rep-cost-of-rounding {fig=f3-07-cost-of-rounding width=0.85}
 How the doubt grows when a value is rounded to steps of $d$. Up to a step as large as $u$ almost nothing happens. Beyond it the rounding takes over. The dots are for Rayleigh's mean with two, three, four and five decimals. The axis of $d/u$ is logarithmic.

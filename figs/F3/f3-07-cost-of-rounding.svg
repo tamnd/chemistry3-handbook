@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="188.71pt" viewBox="0 0 301.37 188.71">
 <!-- figure f3-07-cost-of-rounding from figs/F3/f3-07-cost-of-rounding.py, function cost_of_rounding; fig:rep-cost-of-rounding -->
-<metadata id="m3-figure">{"name": "f3-07-cost-of-rounding", "source": "figs/F3/f3-07-cost-of-rounding.py", "function": "cost_of_rounding", "labels": ["fig:rep-cost-of-rounding"], "sha256": "97ea285f5af6b3e46e056a75c60e43d064b2b6e5e2681089c718768e07ed8405", "kind": "graph", "alt": "A curve of the doubt after rounding against the size of the step, on a logarithmic axis from a hundredth of the doubt to twelve times the doubt. The curve is flat at 1 up to a step as large as the doubt and then climbs steeply. Four dots mark Rayleigh's mean written as 2.30008, 2.3001, 2.300 and 2.30."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-cost-of-rounding", "source": "figs/F3/f3-07-cost-of-rounding.py", "function": "cost_of_rounding", "labels": ["fig:rep-cost-of-rounding"], "sha256": "63d4e6839b396088352992dd1f9e9517587bcc0a48f85c4a02fc3794df17ff80", "kind": "graph", "alt": "A curve of the doubt after rounding against the size of the step, on a logarithmic axis from a hundredth of the doubt to twelve times the doubt. The curve is flat at 1 up to a step as large as the doubt and then climbs steeply. Four dots mark Rayleigh's mean written as 2.30008, 2.3001, 2.300 and 2.30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
