@@ -10,9 +10,9 @@ Two cups have nearly the same pH and the same colour. One of them holds four tim
 
 Write two predictions before you start. The cup with 12 mL of the mixture takes ______ times as much vinegar as the cup with 3 mL. The cup with tap water only takes ______ drops.
 
-::: lab lab:buf-duel (Four cups for each player) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, baking-soda 2.5 g, citric-acid 2.5 g 5 %, water, coffee-filter 1 piece, ph-paper 10 pieces, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:buf-duel (Four cups for each player) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, baking-soda 2.5 g, citric-acid 2.5 g 5 %, water, coffee-filter 1 piece, ph-paper 10 pieces, syringe 4 pieces, gloves 6 pieces, safety-glasses 3 pieces"}
 
-Two people take two hours. A grown-up is one of the two, or a third person who also wears glasses and gloves.
+Two people take two hours. A grown-up is one of the two, or a third person who also wears glasses and gloves. The list counts three pairs of each.
 
 ::: safety {ghs=GHS07}
 
