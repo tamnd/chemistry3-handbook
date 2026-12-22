@@ -1,0 +1,43 @@
+# F4, chapter 1. The sodium inside a mass of one of three sodas, and the carbon dioxide that it gives with enough acid.
+# The reader weighs a powder and compares it with 5.0 g of baking soda. The still picture is figs/F4/f4-01-soda-bars.py.
+inputs:
+  - key: mass
+    label: {en: "Mass of powder, in g", vi: "Khối lượng bột, tính bằng g"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 5
+  - key: kind
+    label: {en: "Powder: 1 baking soda, 2 washing soda, 3 its crystals", vi: "Loại bột: 1 baking soda, 2 soda giặt, 3 tinh thể của nó"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: sodium
+    label: {en: "Sodium inside", vi: "Natri bên trong"}
+    unit: "g"
+    digits: 2
+  - key: gas
+    label: {en: "Carbon dioxide with enough acid", vi: "Carbon dioxide khi đủ axit"}
+    unit: "g"
+    digits: 2
+say:
+  baking:
+    en: "Baking soda gives nearly twice as much gas as it holds sodium. Change the mass: both numbers grow, and their ratio stays."
+    vi: "Baking soda cho lượng khí gần gấp đôi lượng natri trong nó. Hãy đổi khối lượng: cả hai số cùng tăng, còn tỉ số không đổi."
+  washing:
+    en: "Washing soda gives a little less gas than it holds sodium. No change of mass makes it look like baking soda."
+    vi: "Soda giặt cho lượng khí ít hơn một chút so với lượng natri trong nó. Dù đổi khối lượng thế nào, nó cũng không giống baking soda."
+  crystals:
+    en: "The crystals have the same ratio as washing soda, but more than half of their mass is water."
+    vi: "Tinh thể có cùng tỉ số như soda giặt, nhưng hơn một nửa khối lượng của chúng là nước."
+# By hand: 5.0/84.006 x 22.990 = 1.3684; x 44.009 = 2.6194. 5.0/105.988 x 2 x 22.990 = 2.1691; x 44.009 = 2.0761.
+# 10/286.138 x 45.980 = 1.6069; x 44.009 = 1.5380.
+checks:
+  - in: {mass: 5, kind: 1}
+    out: {sodium: 1.368354641335143, gas: 2.619396233602362, say: baking}
+  - in: {mass: 5, kind: 2}
+    out: {sodium: 2.169113484545420, gas: 2.076131260142658, say: washing}
+  - in: {mass: 10, kind: 3}
+    out: {sodium: 1.6069169421747544, gas: 1.5380340954364675, say: crystals}

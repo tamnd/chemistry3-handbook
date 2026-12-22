@@ -538,7 +538,7 @@
     en: trivial name
   forms:
     en: [trivial names]
-  home: F4/01-why-names-fail
+  home: F4/01-why-names-fail/01-one-powder-twelve-names
   prerequisites: [chemical-formula]
 - id: molecular-formula
   term:
