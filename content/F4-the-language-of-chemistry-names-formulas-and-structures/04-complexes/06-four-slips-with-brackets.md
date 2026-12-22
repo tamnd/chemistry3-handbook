@@ -7,7 +7,11 @@ Write down an answer to each of the four questions before you read on. None of t
 ::: misconception mis:cpx-all-apart (Not everything comes apart)
 The salt from the packet, $\ce{K4[Fe(CN)6]}$, dissolves in water. How many ions does one formula unit give: two, five, eleven or seventeen?
 
-It gives five: four $\ce{K+}$ and one $\ce{[Fe(CN)6]^4-}$. For eleven you have to take the cyanides off the iron as well, and for seventeen you break even the cyanides. A complex stays together when its salt dissolves (@def:cpx-bracket, @sec:cpx-two-of-three). That is why the fourth bottle of Section 4.1 hardly conducts.
+It gives five: four $\ce{K+}$ and one $\ce{[Fe(CN)6]^4-}$. For eleven you have to take the cyanides off the iron as well, and for seventeen you break even the cyanides. A complex stays together when its salt dissolves (@def:cpx-bracket, @sec:cpx-two-of-three). That is why the fourth bottle of Section 4.1 hardly conducts. @fig:cpx-five shows the three answers side by side.
+
+::: figure fig:cpx-five {fig=f4-04-five-pieces width=1}
+One formula unit of $\ce{K4[Fe(CN)6]}$ in water, counted in three ways. Each box has the same seventeen atoms. Only the first one shows what happens: six carbons hold on to the iron, and each carbon keeps its nitrogen.
+:::
 
 We found no study that asks this question about a complex. There is one about ions that you know from Chapter 3. In Tennessee, 105 college students wrote an equation for calcium carbonate and water. For 32 of them the carbonate ion fell into smaller pieces, and 8 did the same with the sulfate of potassium sulfate [@naah2012, Table 3]. So look for the group that stays together, and count it as one.
 :::
