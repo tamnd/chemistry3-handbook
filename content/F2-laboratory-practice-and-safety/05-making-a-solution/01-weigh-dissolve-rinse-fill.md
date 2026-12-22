@@ -67,7 +67,7 @@ The beaker is empty. Is it? Hold it against the light. The wall is wet, and ther
 A beaker after the pour. The film on the wall is drawn far too thick. The number is for half a millilitre on the wet part of a beaker of 100 mL.
 :::
 
-You can find out what stays, without any chemistry. Weigh a dry glass. Fill it with water, pour the water out in the normal way, and weigh it again. Let us say that half a gram is still there. That is half a millilitre, and the film is 0.08 mm thick, about as thick as a sheet of paper.
+You can find out what stays, without any chemistry. Somebody weighs a dry beaker on the balance of the laboratory, fills it with water, pours the water out in the normal way, and weighs it again. Let us say that half a gram is still there. That is half a millilitre, and the film is 0.08 mm thick, about as thick as a sheet of paper.
 
 With pure water nobody cares. But the film in our beaker is not water. It is solution, and every millilitre of it has its share of the salt.
 
@@ -116,7 +116,7 @@ Do you then rinse ten times? Look at what the flask can do. A good flask of 100 
 This also tells you when the law fails. It speaks about water that mixes with *all* of the rest. A rinse that runs down one side leaves the other side as it was. So turn the beaker while you rinse it, and let the water run over the rod and down the funnel too.
 
 ::: pitfall pit:mak-rinse-dilutes (Does the rinsing not make it weaker?)
-It seems so: you worked out the salt, and now you pour in extra water. But is it extra? The flask is filled up to the ring in any case. Each millilitre from a rinse takes the place of a millilitre that would have come from the tap or the wash bottle a moment later. The volume at the end is the same, and the salt is the same.
+It seems so: you worked out the salt, and now you pour in extra water. But is it extra? The flask is filled up to the ring in any case. Each millilitre from a rinse takes the place of a millilitre that would have come from the wash bottle a moment later. The volume at the end is the same, and the salt is the same.
 
 Only one thing can go wrong. If you rinse so generously that the liquid passes the ring, there is no way back. So count: 50 mL and three times 10 mL are 80 mL, and in a flask of 100 mL there is still room.
 :::

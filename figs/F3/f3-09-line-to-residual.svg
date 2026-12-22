@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.96pt" height="136.84pt" viewBox="0 0 365.96 136.84">
 <!-- figure f3-09-line-to-residual from figs/F3/f3-09-line-to-residual.py, function line_to_residual; fig:fit-line-to-residual -->
-<metadata id="m3-figure">{"name": "f3-09-line-to-residual", "source": "figs/F3/f3-09-line-to-residual.py", "function": "line_to_residual", "labels": ["fig:fit-line-to-residual"], "sha256": "df6d9c96441a8aa58187d882b18d9bdf7f2f6b941ea4a20b76d3aa7ce1fea273", "kind": "graph", "alt": "Left: seventeen voltages of a silver electrode fall with the temperature from 0.2365 volts at 0 degrees to 0.165 at 95 degrees, close to a straight line. Right: the residuals in millivolts form a smooth bow, from -3.8 at 0 degrees up to 2.1 near 45 degrees and down to -3.2 at 95 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-line-to-residual", "source": "figs/F3/f3-09-line-to-residual.py", "function": "line_to_residual", "labels": ["fig:fit-line-to-residual"], "sha256": "5565d3ebd48f83d04f8204ecbeba36720cf90b5b342bff65028dc94a1e18dabb", "kind": "graph", "alt": "Left: seventeen voltages of a silver electrode fall with the temperature from 0.2365 volts at 0 degrees to 0.165 at 95 degrees, close to a straight line. Right: the residuals in millivolts form a smooth bow, from -3.8 at 0 degrees up to 2.1 near 45 degrees and down to -3.2 at 95 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

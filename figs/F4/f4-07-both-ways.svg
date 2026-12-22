@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure f4-07-both-ways from figs/F4/f4-07-both-ways.py, function both_ways; fig:arr-both-ways -->
-<metadata id="m3-figure">{"name": "f4-07-both-ways", "source": "figs/F4/f4-07-both-ways.py", "function": "both_ways", "labels": ["fig:arr-both-ways"], "sha256": "3a5b235d2988098bddc645c92d1e2696bf8f13c8c9705ecbb5cce3856218762b", "kind": "particles", "alt": "Two boxes with a double arrow of two half arrows between them. Both boxes have 5 molecules N2O4 and 6 molecules NO2. In two pale fields the boxes differ: at the upper left one N2O4 has become two NO2, and at the upper right two NO2 have become one N2O4."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-both-ways", "source": "figs/F4/f4-07-both-ways.py", "function": "both_ways", "labels": ["fig:arr-both-ways"], "sha256": "489a35d62e7e3edc9f06d0b7966cd88c02be21926f46bf3b882d3f6fc6b25156", "kind": "particles", "alt": "Two boxes with a double arrow of two half arrows between them. Both boxes have 5 molecules N2O4 and 6 molecules NO2. In two pale fields the boxes differ: at the upper left one N2O4 has become two NO2, and at the upper right two NO2 have become one N2O4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

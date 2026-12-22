@@ -6,7 +6,7 @@ title: Thirty-one runs with silver
 
 ## The question
 
-In @sec:cor-coulometer four people dissolved silver with a known current and found the Faraday constant to 2 parts in 100,000. Their table has 31 runs, but their final value is not the mean of the table. It is the mean of the nine runs that they trusted most [@craig1960]. Were they right to choose? Would you have come to the same nine?
+In @sec:cor-coulometer four people dissolved silver with a known current and found the Faraday constant to 2 parts in 100,000. Their table has 31 runs, but their final value is not the plain mean of the table. One group of runs came out a little different from the rest, the authors found a reason, and they corrected that group before they took the mean [@craig1960]. Were they right? Would you have left the group out, corrected it, or used it as it stood?
 
 ::: lab lab:cor-silver-1960 (The runs of 1956 to 1958) {kind=data data=craig-1960}
 
@@ -46,21 +46,21 @@ Do your own work first.
 - **The check.** Two runs stand out, 18 with 0.03 C and 27 with 0.05 C. That is up to 14 parts in a million, less than the scatter of the runs. The charges hold small corrections for the start of each run, and the table does not list them. So we do not know if these two are misprints.
 - **The grains.** Without them run 3 would give 81,300 C/mol, a disaster. With them it gives 96,484. In the plot the points show no slope, up to run 3 with grains of a fifth of the dissolved mass. So the weighing of the grains worked.
 - **The five kinds.** @fig:cor-data-five-kinds has them. The 15 runs with hydrogen have the mean 96,487.0 ± 0.5, and the 16 with vacuum 96,485.5 ± 0.4. The difference is 1.5 ± 0.6 C/mol, two and a half standard errors. Chance by itself makes such a difference in about one of 75 cases.
-- **The choice.** The authors saw the difference too, and they had a reason for it. Silver that is heated in hydrogen keeps a trace of the gas. The hydrogen gives electrons as well, and one gram of it gives as many as 108 g of silver. So some electrons go through the wire for which no silver is missing, and $F$ comes out too high. They took the runs with purified silver from vacuum, 18 to 26, which never met the gas. The mean of these nine is 96,485.6 C/mol.
+- **The choice.** The authors saw the difference too, and they had a reason for it. Silver that is heated in hydrogen keeps a trace of the gas. The hydrogen gives electrons as well, and one gram of it gives as many as 108 g of silver. So some electrons go through the wire for which no silver is missing, and $F$ comes out too high. They did not throw these runs away. They corrected them for the hydrogen and then took the mean of all 31, which is 96,485.6 C/mol. Their yardstick was the purified silver from vacuum, runs 18 to 26. It never met the gas, so it needed no correction, and the mean of these nine is 96,485.6 C/mol too.
 
 ::: figure fig:cor-data-five-kinds {fig=p2-12-data-five-kinds width=1}
 The runs in five rows. Each circle is a run, and each bar is the mean of its row with its standard error. Computed from the data of [@craig1960] with 107.8682 g/mol for silver. The line is the value of today, which nobody knew in 1960.
 :::
 
-**May one choose runs?** It is the most dangerous step in the whole work, because one can choose until the answer pleases. Three questions help.
+**Leave out, or correct?** Both are dangerous, because one can go on until the answer pleases. Three questions help.
 
-- *Can the reason be tested in another way?* Here it can. The longer the silver had been in hydrogen, the higher $F$ came out, in each of the three kinds of silver. The authors followed this line back to zero hours, and the 15 runs then gave the same $F$ as the nine, to 1 part in a million.
-- *Does the reason hold for every run of its kind?* They set all 15 aside, also those that look good.
+- *Can the reason be tested in another way?* Here it can. The longer the silver had been in hydrogen, the higher $F$ came out, in each of the three kinds of silver. The authors followed this line back to zero hours. That is their correction, and with it the 15 runs gave the same $F$ as the nine, to 1 part in a million.
+- *Does the reason hold for every run of its kind?* They corrected all 15, also those that looked good before.
 - *Are the other runs printed?* They are, and so you can check them today. The paper even has nine more, which are not in the table of 31. Their silver had been in hydrogen for three days, and it held traces of palladium, a metal that takes up this gas. After a correction for the hydrogen they were still 8 parts in 100,000 away from the final value, more than four times the stated error. The authors gave them a page of their own.
 
 The reason came after they had seen the numbers, and a careful reader keeps that in mind. So try other choices. The 16 runs from vacuum, with the silver of the mint too, give 96,485.5. All 31 give 96,486.2. Both lie within the ±1.6 C/mol that follows from the stated error. That is a good sign for an error bar: it is wide enough for the choices that somebody else could have made.
 
-**Where does the 1.6 come from?** The nine runs have a standard error of 0.7 C/mol, less than half of it. But a standard error covers the true value in only about two of three cases. The authors asked for 19 of 20, and that took 1.0 C/mol. Then they added 0.6 for known sources of error that all runs share. A repeat does not show these, however often one repeats.
+**Where does the 1.6 come from?** The 31 corrected runs have a standard error of 0.5 C/mol, less than a third of it. But a standard error covers the true value in only about two of three cases. The authors asked for 19 of 20, and that took about twice as much, 1.0 C/mol. Then they added 0.6 for known sources of error that all runs share. A repeat does not show these, however often one repeats.
 
 ## Change one thing
 

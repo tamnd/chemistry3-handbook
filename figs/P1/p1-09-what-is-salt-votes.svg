@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.62pt" viewBox="0 0 378.1 98.62">
 <!-- figure p1-09-what-is-salt-votes from figs/P1/p1-09-what-is-salt-votes.py, function what_is_salt_votes; fig:bon-what-is-salt-votes -->
-<metadata id="m3-figure">{"name": "p1-09-what-is-salt-votes", "source": "figs/P1/p1-09-what-is-salt-votes.py", "function": "what_is_salt_votes", "labels": ["fig:bon-what-is-salt-votes"], "sha256": "60a75bea0a2180f666f976d7fe5fd58ededff47627176c60323e76f895085c95", "kind": "particles", "alt": "Four drawings. (a) Pairs of one sodium ion and one chloride ion with wide gaps between the pairs. (b) Rows in which sodium ions and chloride ions take turns, with no gaps. (c) Rows of atoms without a charge, Na and Cl in turn. (d) Ions in no order, with arrows of motion."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-what-is-salt-votes", "source": "figs/P1/p1-09-what-is-salt-votes.py", "function": "what_is_salt_votes", "labels": ["fig:bon-what-is-salt-votes"], "sha256": "6bfb291859b355ec35cf4e014571485e0737771948b2425b38cbc01b2dfefad7", "kind": "particles", "alt": "Four drawings. (a) Pairs of one sodium ion and one chloride ion with wide gaps between the pairs. (b) Rows in which sodium ions and chloride ions take turns, with no gaps. (c) Rows of atoms without a charge, Na and Cl in turn. (d) Ions in no order, with arrows of motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

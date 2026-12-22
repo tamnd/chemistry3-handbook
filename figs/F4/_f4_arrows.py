@@ -81,4 +81,16 @@ def arrow(c, kind, p, length=1.2, colour="ink", width=0.8):
         raise ValueError(f"no arrow {kind!r}")
 
 
-__all__ = ["INK", "PT", "WRONG", "arrow", "backward", "bent", "both", "crossed"]
+def put(c, record, k, x, y, **kw):
+    """The state k of a mechanism with its left side at x and its middle at y. Gives the drawing and the place of an atom."""
+    d = molecules._place(c, x, y, lambda cc, p: molecules.state(cc, record, k, p, **kw))
+    index = record.states[k - 1].index
+    return d, lambda n: d.atom(index[n] + 1)
+
+
+def outer(mol):
+    """The outer electrons of a drawing: those that its atoms bring, and those of its charge."""
+    return sum({"H": 1, "C": 4, "N": 5, "O": 6, "F": 7, "Cl": 7}[s] * n for s, n in mol.counts.items()) - mol.charge
+
+
+__all__ = ["INK", "PT", "WRONG", "arrow", "backward", "bent", "both", "crossed", "outer", "put"]

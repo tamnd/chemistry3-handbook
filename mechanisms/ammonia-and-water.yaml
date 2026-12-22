@@ -1,0 +1,12 @@
+# The lone pair of ammonia takes a proton of a water molecule, and the pair of the O-H bond stays with the oxygen atom.
+id: ammonia-and-water
+name: ammonia and water
+states:
+  - smiles: "[H:1][N:2]([H:3])[H:4].[H:5][O:6][H:7]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-1, 0], 4: [-0.5, -0.866], 5: [2.0, 0], 6: [2.9, 0], 7: [3.4, -0.866]}
+    arrows:
+      - {from: 2, to: 2-5}
+      - {from: 5-6, to: 6}
+    then: "<=>"
+  - smiles: "[H:1][N+:2]([H:3])([H:4])[H:5].[O-:6][H:7]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-1, 0], 4: [0, -1], 5: [1, 0], 6: [2.7, 0], 7: [3.2, -0.866]}

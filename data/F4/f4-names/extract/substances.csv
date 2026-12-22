@@ -1,0 +1,61 @@
+no,name,everyday_name,formula,smiles,inchikey,cas,pubchem,use
+1,water,nan,H2O,O,XLYOFNOQVPJJNP-UHFFFAOYSA-N,7732-18-5,962,solvent in nearly every home and factory
+2,sodium chloride,table salt,NaCl,[Na+].[Cl-],FAPWRFPIFSIZLT-UHFFFAOYSA-M,7647-14-5,5234,"food, and salt against ice on roads"
+3,sodium hydrogencarbonate,baking soda,NaHCO3,C(=O)(O)[O-].[Na+],UIIMBOGNXHQVGW-UHFFFAOYSA-M,144-55-8,516892,buffer and mild cleaning agent
+4,sodium carbonate,washing soda,Na2CO3,C(=O)([O-])[O-].[Na+].[Na+],CDBYLPFSWZWCQE-UHFFFAOYSA-L,497-19-8,10340,nan
+5,calcium carbonate,chalk,CaCO3,C(=O)([O-])[O-].[Ca+2],VTYYLEPIZMXCLO-UHFFFAOYSA-L,471-34-1,10112,in limestone all over the world
+6,magnesium sulfate heptahydrate,Epsom salt,MgSO4*7H2O,O.O.O.O.O.O.O.[O-]S(=O)(=O)[O-].[Mg+2],WRUGWIBCXHJTDG-UHFFFAOYSA-L,10034-99-8,24843,laxative
+7,iron(III) oxide,red oxide,Fe2O3,O=[Fe]O[Fe]=O,JEIPFZHSYJVQDO-UHFFFAOYSA-N,1309-37-1,518696,nan
+8,iron(II) sulfate,nan,FeSO4,[O-]S(=O)(=O)[O-].[Fe+2],BAUYGSIQEAFULO-UHFFFAOYSA-L,7720-78-7,24393,treatment of a lack of iron; water treatment
+9,copper(II) sulfate pentahydrate,nan,CuSO4*5H2O,O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2],JZCCFEFSEZPSOG-UHFFFAOYSA-L,7758-99-8,24463,nan
+10,calcium sulfate dihydrate,gypsum,CaSO4*2H2O,O.O.[O-]S(=O)(=O)[O-].[Ca+2],PASHVRUKOFIRIK-UHFFFAOYSA-L,10101-41-4,24928,in the mineral gypsum
+11,titanium dioxide,white pigment,TiO2,O=[Ti]=O,GWEVSGVZZGPLCZ-UHFFFAOYSA-N,13463-67-7,26042,white pigment
+12,potassium permanganate,nan,KMnO4,[O-][Mn](=O)(=O)=O.[K+],VZJVWSHVAAUDKD-UHFFFAOYSA-N,7722-64-7,516875,disinfectant and oxidant
+13,ammonium chloride,nan,NH4Cl,[NH4+].[Cl-],NLXLAEXVIDQMFP-UHFFFAOYSA-N,12125-02-9,25517,flux for soldering; fertilizer
+14,hydrogen peroxide,nan,H2O2,OO,MHAJPDPJQMAIIY-UHFFFAOYSA-N,7722-84-1,784,bleach for textiles and wood pulp
+15,sodium hypochlorite,in bleach,NaClO,[O-]Cl.[Na+],SUKJFIGYRHOWBL-UHFFFAOYSA-N,7681-52-9,23665760,bleach and disinfectant
+16,potassium iodide,nan,KI,[K+].[I-],NLKNQRATVPKPDG-UHFFFAOYSA-M,7681-11-0,4875,source of iodine in medicine
+17,calcium hydroxide,slaked lime,Ca(OH)2,[OH-].[OH-].[Ca+2],AXCZMVOFGPJBDE-UHFFFAOYSA-L,1305-62-0,6093208,"white powder made from lime, with uses in industry"
+18,sodium fluoride,nan,NaF,[F-].[Na+],PUZPDOWCWNUUKD-UHFFFAOYSA-M,7681-49-4,5235,addition to drinking water; dental care
+19,dinitrogen monoxide,laughing gas,N2O,[N-]=[N+]=O,GQPLMRYTRLFLPF-UHFFFAOYSA-N,10024-97-2,948,anaesthetic; propellant of whipped cream
+20,carbon dioxide,nan,CO2,C(=O)=O,CURLTUGMZLYLDI-UHFFFAOYSA-N,124-38-9,280,used by plants to make sugars
+21,cis-diamminedichloridoplatinum(II),cisplatin,[PtCl2(NH3)2],N.N.Cl[Pt]Cl,LXZZYRPGZAFOLE-UHFFFAOYSA-L,15663-27-1,5702198,medicine against cancer
+22,iron(III) hexacyanidoferrate(II),Prussian blue,Fe4[Fe(CN)6]3,[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[Fe+2].[Fe+2].[Fe+2].[Fe+3].[Fe+3].[Fe+3].[Fe+3],DCYOBGZUOMKFPA-UHFFFAOYSA-N,14038-43-8,2724251,antidote for thallium and radioactive caesium
+23,potassium hexacyanidoferrate(II),E 536,K4[Fe(CN)6],[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[K+].[K+].[K+].[K+].[Fe+2],XOGGUFAVLNCTRS-UHFFFAOYSA-N,13943-58-3,9605257,nan
+24,hexaamminecobalt(III) chloride,nan,[Co(NH3)6]Cl3,N.N.N.N.N.N.[Cl-].[Cl-].[Cl-].[Co+3],JXBGZYGSWFSYFI-UHFFFAOYSA-K,10534-89-1,159295,nan
+25,butane,nan,C4H10,CCCC,IJDNQMDRQITEOD-UHFFFAOYSA-N,106-97-8,7843,fuel in lighters and camping stoves
+26,2-methylpropane,isobutane,C4H10,CC(C)C,NNPPMTNAJDCUHE-UHFFFAOYSA-N,75-28-5,6360,refrigerant and propellant of sprays
+27,"2,2,4-trimethylpentane",isooctane,C8H18,CC(C)CC(C)(C)C,NHTMVDHEPJAVLT-UHFFFAOYSA-N,540-84-1,10907,part of petrol
+28,ethene,ethylene,C2H4,C=C,VGGSQFUCUMXWEO-UHFFFAOYSA-N,74-85-1,6325,making other chemicals
+29,ethanol,nan,C2H6O,CCO,LFQSCWFLJHTTHZ-UHFFFAOYSA-N,64-17-5,702,solvent and disinfectant
+30,propan-2-ol,isopropyl alcohol,C3H8O,CC(C)O,KFZMGEQAYNKOFK-UHFFFAOYSA-N,67-63-0,3776,solvent and disinfectant
+31,"propane-1,2,3-triol",glycerol,C3H8O3,C(C(CO)O)O,PEDCQBHIVMGVHV-UHFFFAOYSA-N,56-81-5,753,solvent and moisturiser in medicines and creams
+32,"(1R,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexan-1-ol",(−)-menthol,C10H20O,C[C@@H]1CC[C@H]([C@@H](C1)O)C(C)C,NOOLISFMXDJSKH-KXUCPTDWSA-N,2216-51-5,16666,peppermint flavour
+33,ethanoic acid,acetic acid,C2H4O2,CC(=O)O,QTBSBXVTEAMEQO-UHFFFAOYSA-N,64-19-7,176,food additive with the smell of vinegar
+34,"2-hydroxypropane-1,2,3-tricarboxylic acid",citric acid,C6H8O7,C(C(=O)O)C(CC(=O)O)(C(=O)O)O,KRKNYBCHXYNGOX-UHFFFAOYSA-N,77-92-9,311,acid of citrus fruits
+35,2-hydroxypropanoic acid,lactic acid,C3H6O3,CC(C(=O)O)O,JVTAAEKCZFNVCJ-UHFFFAOYSA-N,50-21-5,612,cultured dairy products; preservative in food
+36,octadecanoic acid,stearic acid,C18H36O2,CCCCCCCCCCCCCCCCCC(=O)O,QIQXTHQIDYTFRH-UHFFFAOYSA-N,57-11-4,5281,"soaps, cosmetics and candles"
+37,ethyl ethanoate,ethyl acetate,C4H8O2,CCOC(=O)C,XEKOWRVHYACXOJ-UHFFFAOYSA-N,141-78-6,8857,solvent
+38,propan-2-one,acetone,C3H6O,CC(=O)C,CSCPPACGZOOCGX-UHFFFAOYSA-N,67-64-1,180,solvent
+39,4-hydroxy-3-methoxybenzaldehyde,vanillin,C8H8O3,COC1=C(C=CC(=C1)C=O)O,MWOOGOJBHIARFG-UHFFFAOYSA-N,121-33-5,1183,vanilla flavour
+40,(2E)-3-phenylprop-2-enal,cinnamaldehyde,C9H8O,C1=CC=C(C=C1)/C=C/C=O,KJPRLNWUNMBNBZ-QPJJXVBHSA-N,104-55-2,637511,flavour of cinnamon
+41,(4R)-1-methyl-4-(prop-1-en-2-yl)cyclohex-1-ene,(+)-limonene,C10H16,CC1=CC[C@@H](CC1)C(=C)C,XMGQYMWWDOXHJM-JTQLQIEISA-N,5989-27-5,440917,smell of citrus fruits; flavouring
+42,(5R)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one,"(−)-carvone, spearmint",C10H14O,CC1=CC[C@H](CC1=O)C(=C)C,ULDHMXUKGWMISQ-SECBINFHSA-N,6485-40-1,439570,part of the oil of spearmint
+43,(5S)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one,"(+)-carvone, caraway",C10H14O,CC1=CC[C@@H](CC1=O)C(=C)C,ULDHMXUKGWMISQ-VIFPVBQESA-N,2244-16-8,16724,part of the oil of caraway
+44,methylbenzene,toluene,C7H8,CC1=CC=CC=C1,YXFVVABEGXRONW-UHFFFAOYSA-N,108-88-3,1140,solvent in paints and adhesives
+45,naphthalene,nan,C10H8,C1=CC=C2C=CC=CC2=C1,UFWIBTONFRDIAS-UHFFFAOYSA-N,91-20-3,931,mothballs
+46,sodium benzoate,nan,NaC7H5O2,C1=CC=C(C=C1)C(=O)[O-].[Na+],WXMKPNITSTVMEF-UHFFFAOYSA-M,532-32-1,517055,preservative in food
+47,2-hydroxybenzoic acid,salicylic acid,C7H6O3,C1=CC=C(C(=C1)C(=O)O)O,YGSDEFSMJLZEOE-UHFFFAOYSA-N,69-72-7,338,medicine for the skin
+48,2-(acetyloxy)benzoic acid,aspirin,C9H8O4,CC(=O)OC1=CC=CC=C1C(=O)O,BSYNRYMUTXBXSQ-UHFFFAOYSA-N,50-78-2,2244,medicine against pain and fever
+49,N-(4-hydroxyphenyl)acetamide,"paracetamol, acetaminophen",C8H9NO2,CC(=O)NC1=CC=C(C=C1)O,RZVAJINKPMORJF-UHFFFAOYSA-N,103-90-2,1983,medicine against pain and fever
+50,2-[4-(2-methylpropyl)phenyl]propanoic acid,ibuprofen,C13H18O2,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,HEFNNWSXXWATRW-UHFFFAOYSA-N,15687-27-1,3672,medicine against pain and fever
+51,"1,3,7-trimethylpurine-2,6-dione",caffeine,C8H10N4O2,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,RYYVLZVUVIJVGH-UHFFFAOYSA-N,58-08-2,2519,against drowsiness
+52,"3,7-dimethyl-3,7-dihydro-1H-purine-2,6-dione",theobromine,C7H8N4O2,CN1C=NC2=C1C(=O)NC(=O)N2C,YAPQBXQYLJRXSA-UHFFFAOYSA-N,83-67-0,5429,in chocolate
+53,pyridine-3-carboxylic acid,"nicotinic acid, niacin",C6H5NO2,C1=CC(=CN=C1)C(=O)O,PVNIIMVLHYAWGP-UHFFFAOYSA-N,59-67-6,938,B vitamin
+54,β-D-glucopyranose,glucose,C6H12O6,C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)O)O)O)O)O,WQZGKKKJIJFFOK-VFUOTHLCSA-N,492-61-5,64689,in fruits; for infusions
+55,β-D-fructofuranosyl α-D-glucopyranoside,sugar,C12H22O11,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O,CZMRCDWAGMRECN-UGDNZRGBSA-N,57-50-1,5988,food and sweetener
+56,"(5R)-5-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxyfuran-2(5H)-one",vitamin C,C6H8O6,C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O,CIWBSHSKHKDKBQ-JLAZNSOCSA-N,50-81-7,54670067,vitamin; antioxidant in food
+57,(2S)-2-aminopropanoic acid,L-alanine,C3H7NO2,C[C@@H](C(=O)O)N,QNAYBMKLOCPYGJ-REOHCLBHSA-N,56-41-7,5950,"amino acid, a building block of proteins"
+58,sodium (2S)-2-amino-5-hydroxy-5-oxopentanoate,monosodium glutamate,NaC5H8NO4,C(CC(=O)O)[C@@H](C(=O)[O-])N.[Na+],LPUQAYUQRXPFSQ-DFWYDOINSA-M,16177-21-2,23672308,flavouring like meat
+59,"(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohex-1-en-1-yl)nona-2,4,6,8-tetraen-1-ol",vitamin A,C20H30O,CC1=C(C(CCC1)(C)C)/C=C/C(=C/C=C/C(=C/CO)/C)/C,FPIPGXGPPPQFEQ-OVSJKPMPSA-N,68-26-8,445354,vitamin
+60,urea,nan,CH4N2O,C(=O)(N)N,XSQUKJJJFZCRTK-UHFFFAOYSA-N,57-13-6,1176,fertilizer

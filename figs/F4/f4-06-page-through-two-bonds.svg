@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="181.52pt" viewBox="0 0 311.12 181.52">
 <!-- figure f4-06-page-through-two-bonds from figs/F4/f4-06-page-through-two-bonds.py, function page_through_two_bonds; fig:dep-plane -->
-<metadata id="m3-figure">{"name": "f4-06-page-through-two-bonds", "source": "figs/F4/f4-06-page-through-two-bonds.py", "function": "page_through_two_bonds", "labels": ["fig:dep-plane"], "sha256": "0b5058ec5084dcca1543beca3fc09943fa7be584a2fc15d337252c99e8389e2e", "kind": "molecule-3d", "alt": "A clay model on a sheet of paper that goes through the grey centre, the black ball and the red ball. Beside it the same model from the edge of the sheet: the blue ball is on the side of the eye and the white ball on the far side, both at the same angle to the sheet."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-page-through-two-bonds", "source": "figs/F4/f4-06-page-through-two-bonds.py", "function": "page_through_two_bonds", "labels": ["fig:dep-plane"], "sha256": "ef85aad9f5607caacbf71f8248b58a12144df7837aaef559c86d027a8b85ca47", "kind": "molecule-3d", "alt": "A clay model on a sheet of paper that goes through the grey centre, the black ball and the red ball. Beside it the same model from the edge of the sheet: the blue ball is on the side of the eye and the white ball on the far side, both at the same angle to the sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

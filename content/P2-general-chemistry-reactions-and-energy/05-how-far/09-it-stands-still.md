@@ -41,11 +41,19 @@ Both rates of a reaction $\ce{A <=> B}$ that takes in heat. At the dashed line t
 ## What the constant does {#sec:far-wrong-constant}
 
 ::: misconception mis:far-k-shifts (More reactant makes K larger)
-*"With more iodine more $\ce{HI}$ forms, so $K$ goes up."* The mixture changes, and $K$ stays. The third bulb of @sec:far-one-unknown ends with other amounts than the first two, and it gives 55 as well. When iodine is added, $Q_\mathrm{r}$ falls below $K$, and the reaction runs until $Q_\mathrm{r}$ has come back to the *old* $K$. Of all that you can do to a mixture, only another temperature gives another $K$.
+*"With more iodine more $\ce{HI}$ forms, so $K$ goes up."* The mixture changes, and $K$ stays. The third bulb of @sec:far-one-unknown ends with other amounts than the first two, and it gives 55 as well. When iodine is added, $Q_\mathrm{r}$ falls below $K$, and the reaction runs until $Q_\mathrm{r}$ has come back to the *old* $K$ (@fig:far-k-comes-back). Of all that you can do to a mixture, only another temperature gives another $K$.
+:::
+
+::: figure fig:far-k-comes-back {fig=p2-05-k-comes-back width=1}
+The first bulb gets one mole of iodine more. (a) The amounts change and stay changed. (b) The quotient drops to 9.6 and returns to 55. The amounts are computed, and the time has no unit, because the rate is made up.
 :::
 
 ::: misconception mis:far-undone (The mixture undoes what you did to it)
-*"By the principle of Le Chatelier the extra pressure goes away again."* Only a part of it does. When the piston halved the room in @ex:far-piston, the pressure of the brown gas jumped from 0.318 bar to 0.636 bar and fell back to 0.463 bar. It did not get down to 0.318. And in some cases the principle has no answer, or a wrong one (@sec:far-rule-limits).
+*"By the principle of Le Chatelier the extra pressure goes away again."* Only a part of it does. When the piston halved the room in @ex:far-piston, the pressure of the brown gas jumped from 0.318 bar to 0.636 bar and fell back to 0.463 bar. It did not get down to 0.318 (@fig:far-part-undone). And in some cases the principle has no answer, or a wrong one (@sec:far-rule-limits).
+:::
+
+::: figure fig:far-part-undone {fig=p2-05-part-undone width=0.8}
+The pressure of the brown gas when the piston takes half of its room. The three pressures are computed. The time has no unit, because the rate is made up.
 :::
 
 If you forget what a disturbance does, do not try to remember a sentence. Write down $Q_\mathrm{r}$, and see what has become larger in it.

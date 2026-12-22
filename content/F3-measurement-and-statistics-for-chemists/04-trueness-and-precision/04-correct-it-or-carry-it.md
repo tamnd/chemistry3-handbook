@@ -75,7 +75,7 @@ One more warning. A result that does not please you is no reason for a correctio
 
 A bias that you never let in needs no correction. Think of the weighings of the gas once more. A globe of nearly 2 litres pushes 2.2 g of air away, and the gas in it has a mass of about 2.3 g. So the push of the air is as large as the thing itself. And it is never the same for long. When the barometer rises by 1 percent, the push grows by 22 mg. Rayleigh was after tenths of a milligram.
 
-Should he measure the pressure, the temperature and the dampness of the air each day, and correct? He did it in another way, which he had from Regnault. On the other arm of the balance he hung a second globe, empty and closed, with the same outer volume [@rayleigh1893]. He called it the dummy (@fig:tru-dummy-globe).
+Should he measure the pressure, the temperature and the dampness of the air each day, and correct? He did it in another way, which he had from Regnault. On the other arm of the balance he hung a second globe with the same outer volume [@rayleigh1893]. He called it the dummy (@fig:tru-dummy-globe).
 
 ::: figure fig:tru-dummy-globe {fig=f3-04-dummy-globe width=0.8}
 Two globes of the same outer volume on one balance. The air holds both up equally, on a day with a high barometer and on a day with a low one. What is left is the gas in the left globe.

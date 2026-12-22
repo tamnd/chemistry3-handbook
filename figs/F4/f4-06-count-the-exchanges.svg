@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-06-count-the-exchanges from figs/F4/f4-06-count-the-exchanges.py, function count_the_exchanges; fig:dep-count -->
-<metadata id="m3-figure">{"name": "f4-06-count-the-exchanges", "source": "figs/F4/f4-06-count-the-exchanges.py", "function": "count_the_exchanges", "labels": ["fig:dep-count"], "sha256": "9818af0008940381edd22278932f194384b807b97f6cd7e3fafd9007793247d8", "kind": "structure", "alt": "Four drawings in a row. L-alanine. CH3 and NH2 exchanged. Then COOH and CH3 exchanged. Then COOH and H exchanged, which is the drawing of the example. The counts are 0, 1, 2 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-count-the-exchanges", "source": "figs/F4/f4-06-count-the-exchanges.py", "function": "count_the_exchanges", "labels": ["fig:dep-count"], "sha256": "a3e3252155f307f8ca4289c27cc1b50cd6710f099ce5877790c03c78590301d9", "kind": "structure", "alt": "Four drawings in a row. L-alanine. CH3 and NH2 exchanged. Then COOH and CH3 exchanged. Then COOH and H exchanged, which is the drawing of the example. The counts are 0, 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

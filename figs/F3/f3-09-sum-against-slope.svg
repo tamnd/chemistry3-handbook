@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.25pt" height="145.1pt" viewBox="0 0 301.25 145.1">
 <!-- figure f3-09-sum-against-slope from figs/F3/f3-09-sum-against-slope.py, function sum_against_slope; fig:fit-sum-against-slope -->
-<metadata id="m3-figure">{"name": "f3-09-sum-against-slope", "source": "figs/F3/f3-09-sum-against-slope.py", "function": "sum_against_slope", "labels": ["fig:fit-sum-against-slope"], "sha256": "591fb4630caf3478baa9e45356ad54e645cd44d6e0c8e903b1b0579f39860db9", "kind": "graph", "alt": "The sum of the squares against the slope, from 1.1 to 1.8. The curve is a valley with its floor at the slope 1.44, where the sum is 223. At the slopes 1.2 and 1.7 it is more than 800."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-sum-against-slope", "source": "figs/F3/f3-09-sum-against-slope.py", "function": "sum_against_slope", "labels": ["fig:fit-sum-against-slope"], "sha256": "b1c86695e388ee49ad0e9087c10d03369ec69f3ce18c6e5c673bb6d7741660dd", "kind": "graph", "alt": "The sum of the squares against the slope, from 1.1 to 1.8. The curve is a valley with its floor at the slope 1.44, where the sum is 223. At the slopes 1.2 and 1.7 it is more than 800."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

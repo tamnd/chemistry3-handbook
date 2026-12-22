@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.52pt" height="185pt" viewBox="0 0 271.52 185">
 <!-- figure f3-09-order-interval from figs/F3/f3-09-order-interval.py, function order_interval; fig:fit-order-interval -->
-<metadata id="m3-figure">{"name": "f3-09-order-interval", "source": "figs/F3/f3-09-order-interval.py", "function": "order_interval", "labels": ["fig:fit-order-interval"], "sha256": "617e1177bfe74c369ce73c568ed87407b0ea5be97868ad1518cf3f466fa839e5", "kind": "graph", "alt": "Five points that rise, with their best line of slope 2.30. A shaded wedge through the mean point holds all slopes from 1.8 to 2.8. A dashed line of slope 2 lies inside the wedge."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-order-interval", "source": "figs/F3/f3-09-order-interval.py", "function": "order_interval", "labels": ["fig:fit-order-interval"], "sha256": "493a339825022b5071f03a22e89c8e4053e8d1bb48353d064cd26e92ae58fce4", "kind": "graph", "alt": "Five points that rise, with their best line of slope 2.30. A shaded wedge through the mean point holds all slopes from 1.8 to 2.8. A dashed line of slope 2 lies inside the wedge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
