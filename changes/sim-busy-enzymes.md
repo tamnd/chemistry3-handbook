@@ -1,0 +1,1 @@
+- Added: the simulation `busy-enzymes` for P2, Chapter 7, with its block in Section 7.4: single enzymes at work, and a reaction that ends at the same mixture with them and without them.
