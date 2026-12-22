@@ -1,0 +1,3 @@
+# go run ./P1/electron-pairs -n 2 -strong 1 -tries 10 -seed 1957 -out DIR
+point_1,point_2,angle_deg
+1,2,180

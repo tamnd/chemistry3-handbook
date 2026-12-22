@@ -128,6 +128,14 @@ Such a pattern is a fingerprint. In @fig:nuc-pattern-builder chlorine goes down 
 The patterns of three molecules, in percent, over the mass number (computed from the shares in [@iaealivechart2026]). Each atom that is added splits every line in two.
 :::
 
+::: simulation sim:nuc-isotope-pattern (The pattern of any molecule) {sim=isotope-pattern}
+The program takes a formula and lets each line of one atom meet each line of the next, as in the table of @der:nuc-chlorine-pattern. It throws no dice. For Cl₂ it gives 57.5, 36.7 and 5.9 percent. It knows the isotopes of 23 elements.
+
+- Change the formula from Cl₂ to Br₂ and then to BrCl. Say before each run which line will be the highest.
+- Change the shares of the chlorine isotopes. Which mixture gives Cl₂ the shape of Br₂?
+- Put one carbon atom and one hydrogen atom into the molecule. Small lines appear between the large ones. Which isotopes make them?
+:::
+
 What had to go this time? The old belief that all atoms of one element are equal. They have the same number of protons, and this makes them one element. Their masses can differ. For a long time the mean mass looked like a property of the atom, because nearly every bottle of chlorine has the same mixture.
 
 ::: check chk:atoms-of-one-element

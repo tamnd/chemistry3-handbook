@@ -1,0 +1,11 @@
+{
+  "command": "go run ./P1/electron-pairs -n 4 -strong 1 -tries 10 -seed 1957 -out DIR",
+  "energy": 3.674235,
+  "largest_angle_deg": 109.471,
+  "points": 4,
+  "seed": 1957,
+  "smallest_angle_deg": 109.471,
+  "strong": 1,
+  "tries": 10,
+  "tries_with_this_energy": 10
+}

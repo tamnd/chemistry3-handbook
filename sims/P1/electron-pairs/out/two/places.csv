@@ -1,0 +1,4 @@
+# go run ./P1/electron-pairs -n 2 -strong 1 -tries 10 -seed 1957 -out DIR
+point,push,x,y,z
+1,1,0,0,1
+2,1,0,0,-1
