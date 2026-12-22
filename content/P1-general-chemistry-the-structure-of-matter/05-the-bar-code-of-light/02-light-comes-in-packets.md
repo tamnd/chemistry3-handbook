@@ -41,7 +41,11 @@ Light of the frequency $\nu$ gives and takes energy in packets of one size,
 $$ E = h\nu = \frac{hc}{\lambda}. $$ {#eq:lin-photon}
 :::
 
-One such packet is a **photon**. The colour fixes the size of the packet. The strength of the lamp fixes how many come in a second. Those are two separate things, and our two lamps differ in both.
+One such packet is a **photon**. The colour fixes the size of the packet. The strength of the lamp fixes how many come in a second. Those are two separate things, and our two lamps differ in both. @fig:lin-strong-and-weak shows them as piles of packets.
+
+::: figure fig:lin-strong-and-weak {fig=p1-05-strong-and-weak width=1}
+The packets of the two lamps in @fig:lin-photoelectric-setup. The strong lamp has more of them, and each one ends below the price. The pale part of a violet packet, 1.28 eV, is what the fastest electrons take along.
+:::
 
 ::: example ex:lin-packet (One packet of blue green light)
 How much energy has one photon with the wavelength 500 nm?
@@ -101,7 +105,11 @@ $$ N = \frac{\qty{1.0e-3}{J}}{\qty{3.06e-19}{J}} = 3.3\times10^{15}. $$
 That is three thousand million million. On the wall, where the beam makes its spot, your eye sees no gaps between them, as your hand feels no single molecules in the wind. Look only at the spot, and never into the beam.
 :::
 
-One question stays open. A grating works because light is a wave, spread over many slits. The metal answers as if light were grains. Which is it? In 1917 this still troubled Millikan. His own line fitted Einstein's equation, and yet he called the idea behind it "wholly untenable" [@millikan1917, p. 229], because grains could not explain how light and light make dark. Today both facts stand side by side. Light spreads as a wave tells it to, and it is taken up in whole packets. Nothing that you can hold in your hand does this, so no picture from daily life fits it completely. Chapter 6 finds the same double nature in the electron.
+One question stays open. A grating works because light is a wave, spread over many slits. The metal answers as if light were grains. Which is it? In 1917 this still troubled Millikan. His own line fitted Einstein's equation, and yet he called the idea behind it "wholly untenable" [@millikan1917, p. 229], because grains could not explain how light and light make dark. Today both facts stand side by side. Light spreads as a wave tells it to, and it is taken up in whole packets. In @fig:lin-dots-make-bands no one can say where the next dot will come, and yet many dots draw the bands of the wave. Nothing that you can hold in your hand does this, so no picture from daily life fits it completely. Chapter 6 finds the same double nature in the electron.
+
+::: figure fig:lin-dots-make-bands {fig=p1-05-dots-make-bands width=1}
+Light behind two narrow slits, simulated on a computer with chance numbers. Each dot is one packet that a screen took up. The curve gives the brightness that two waves make when they meet, as in @fig:lin-wave-meets-wave.
+:::
 
 For this chapter one sentence is enough: *a colour is an amount of energy*. So go back to hydrogen. Its atoms give away 1.889 eV, 2.550 eV, 2.856 eV or 3.022 eV at a time, and nothing between. Why these four?
 
