@@ -590,7 +590,7 @@
 - id: cis-trans-isomers
   term:
     en: cis-trans isomers
-  home: F4/04-complexes
+  home: F4/04-complexes/04-cis-and-trans
   prerequisites: [coordination-complex]
 - id: skeletal-formula
   term:
