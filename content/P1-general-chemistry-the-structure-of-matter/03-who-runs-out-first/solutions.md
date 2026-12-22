@@ -147,7 +147,6 @@ If less than that is in them, the yield is higher. It cannot be more than 100 pe
 Pure baking soda: $10.00/84.006 \times 44.009 = 5.24$ g. Pure washing soda has 105.988 g/mol: $10.00/105.988 \times 44.009 = 4.15$ g. The mixture lies between the two, at 5.00 g.
 
 Let $w$ be the mass of baking soda in grams. Then
-<!-- chb:allow U003 w is the mass of one part of a mixture here -->
 $$ 0.52388\,w + 0.41523\,(10.00 - w) = 5.00, $$
 so $w = 0.8477/0.10865 = 7.80$ g, or 78 percent.
 
@@ -160,7 +159,7 @@ If the acid ran out first, some of the powder would not react. The gas would be 
 ::: solution exr:lim-submarine
 The canister has $3000/23.947 = 125.3$ mol of $\ce{LiOH}$. It takes half as much $\ce{CO2}$, 62.6 mol, and that is 2.76 kg. One person needs 2.76 days for it. Three persons need $2.76/3 = 0.92$ days, or 22 hours.
 
-As long as there is fresh $\ce{LiOH}$, all the $\ce{CO2}$ that comes is taken away. It is the limiting reactant, and this is what the crew wants. When the $\ce{LiOH}$ has gone, the $\ce{CO2}$ is in excess and stays in the air. So the substance that you want to get rid of must always be the one that runs out.
+As long as there is fresh $\ce{LiOH}$, all the $\ce{CO2}$ that comes is taken away. It is the limiting reactant, and this is what the crew needs. When the $\ce{LiOH}$ has gone, the $\ce{CO2}$ is in excess and stays in the air. So the substance that you want to get rid of must always be the one that runs out.
 :::
 
 ::: answer exr:lim-why-flat

@@ -74,12 +74,12 @@ For @exr:lim-bend-formula. The points are simulated: the computed mass with a ra
 :::
 
 ::: exercise exr:lim-silver-waste {level=2 kind=context}
-A laboratory has collected a waste solution with 5.00 g of silver, as ions $\ce{Ag+}$. It wants all the silver back. With common salt, $\ce{NaCl}$, the silver falls out as white silver chloride, $\ce{AgCl}$.
+A laboratory has collected a waste solution with 5.00 g of silver, as ions $\ce{Ag+}$. It has to get all the silver back. With common salt, $\ce{NaCl}$, the silver falls out as white silver chloride, $\ce{AgCl}$.
 
 1. Which one should be in excess, the silver or the chloride? Why?
 2. How much salt does the silver need? The laboratory takes 20 percent more. How much is that?
 3. How much silver chloride can form?
-4. Another laboratory wants to know how much salt is in a soup, and it uses silver ions for that. Which one must be in excess now?
+4. Another laboratory measures how much salt is in a soup, and it uses silver ions for that. Which one must be in excess now?
 :::
 
 ::: exercise exr:lim-petrol-air {level=2 kind=estimation}

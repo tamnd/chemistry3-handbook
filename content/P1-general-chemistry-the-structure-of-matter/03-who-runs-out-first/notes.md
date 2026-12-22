@@ -16,7 +16,7 @@ So his weighing was good, and his pattern was not in it. People did not take muc
 
 Somebody who makes medicine uses the table of @sec:what-is-left each day, mostly in a computer sheet. The first columns are the substance, the molar mass, the amount, and the *equivalents*. This last word means: how many times the amount of the limiting reactant. The dear substance has 1.0 there, and a cheap one has perhaps 1.5.
 
-People who care about waste look at another column. A reaction can have a yield of 100 percent and still throw away most of its atoms, because they end in a product that nobody wants. In the reaction of aspirin the acetic acid is such a product. For each 180 g of aspirin there are 60 g of it, even when the yield is perfect.
+People who care about waste look at another column. A reaction can have a yield of 100 percent and still throw away most of its atoms, because they end in a product that nobody can sell. In the reaction of aspirin the acetic acid is such a product. For each 180 g of aspirin there are 60 g of it, even when the yield is perfect.
 
 A steel works, a power station and a bakery all do the same count. They choose which reactant runs out, and they measure what is left over to know if the choice still holds.
 
