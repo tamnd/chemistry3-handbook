@@ -28,7 +28,7 @@ The pH of a water falls by 0.1. By which factor does the amount of $\ce{H+}$ gro
 Each box in @fig:sea-problem-three-boxes has a hundred particles with carbon. Which one is the sea near Hawaii in 2023? One of the other two has a lower pH and one a higher pH. Which is which, and how do you know? Then count the minus charges in each box.
 
 ::: figure fig:sea-problem-three-boxes {fig=p2-13-problem-three-boxes width=1}
-A hundred particles in each box: carbon dioxide blue, hydrogencarbonate green, carbonate orange.
+A hundred particles in each box: carbon dioxide blue and without a dash, hydrogencarbonate green with one dash, carbonate orange with two. Each dash is a minus charge.
 :::
 :::
 
