@@ -1,0 +1,1 @@
+- Fixed: F1 Chapter 11, what the study of the pH in single cells measured, and how exactly isotopes are independent.
