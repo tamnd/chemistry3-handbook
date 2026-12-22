@@ -104,6 +104,20 @@ A promise of 60 minutes on the test device, and what is left of it in a moving h
 
 Did you predict that movement makes no difference, because the glove stays the same glove? Many people do. But a chain that is pulled and let go opens more gaps, and a stretched film is thinner. In a test of 30 kinds of thin nitrile gloves movement took between 6 and 33 percent of the time from 28 of them. And between two kinds the amount that came through could differ by a factor of 40, although "nitrile" was printed on every box [@phalen2012].
 
+Now you have three things that turn the clock: the pair, the thickness and the movement. @fig:eha-glove-clock puts them together for one pair, ethanol on the thin nitrile glove of the chart. Guess the last clock before you look: two gloves, and a hand that works.
+
+::: figure fig:eha-glove-clock {fig=f2-03-glove-clock width=1 interactive=glove-clock}
+When the first molecules of ethanol are inside a thin nitrile glove. Each clock starts with the 7 minutes of the chart. A second glove multiplies by 4, a stretch over a knuckle by 0.64, and movement by 0.69.
+:::
+
+The second glove wins back more than the movement takes. But look at the third clock. It is less than half of the first one, and it is the clock of a finger that bends. These are sums from three different tests, so use them to compare and not to plan. What you plan with is the time of the maker, and you change the glove long before it is over.
+
+What would the hand notice of all this? Nothing. @fig:eha-three-views-glove shows the glove at rest in the three views of this book. Its numbers come from another test with ethanol, in which a thin nitrile glove held for 11 minutes and not for 7 [@phalen2014].
+
+::: figure fig:eha-three-views-glove {fig=f2-03-three-views-glove width=1}
+One glove in three views. In (a) nothing happens. In (b) molecules walk through the film. In (c) they are counted: 100 µg of ethanol are $1.3 \times 10^{18}$ molecules, and all of them came through one square centimetre without a hole.
+:::
+
 ## Two jobs, two gloves {#sec:eha-two-jobs}
 
 What do you do with all this at the bench? First you ask which of the two jobs in @fig:eha-splash-and-task the glove has.

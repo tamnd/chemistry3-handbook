@@ -1,1 +1,0 @@
-- Added: P1, Chapter 10 "Dots That Predict": the data lab with eighteen bond lengths, the data folder `data/P1/bond-lengths-18` and a figure; three moving figures (`dot-builder`, `charge-chooser`, `benzene-equal-sides`). Two problems now ask the reader to go from one view to another.

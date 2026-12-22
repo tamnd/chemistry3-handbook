@@ -1,0 +1,46 @@
+# F4, chapter 8. Four chains of six carbons that turn, for the problem with the four models. The text under the picture
+# does not say the name: the reader finds it. The places come from figs/F4/f4-08-problem-models-to-names.py, which also
+# draws the still picture.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Model: 1 a, 2 b, 3 c, 4 d", vi: "Mô hình: 1 a, 2 b, 3 c, 4 d"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 45
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -30
+readout:
+  - key: n
+    label: {en: "Carbons", vi: "Số nguyên tử carbon"}
+    unit: ""
+    digits: 0
+  - key: ends
+    label: {en: "Ends", vi: "Số đầu mạch"}
+    unit: ""
+    digits: 0
+say:
+  work:
+    en: "Turn the model until no ball hides another. Then find the longest way from end to end."
+    vi: "Hãy xoay mô hình đến khi không quả cầu nào che quả cầu khác. Sau đó tìm đường dài nhất từ đầu này đến đầu kia."
+# By hand: an end is a carbon with one neighbour. A chain with one branch has three ends, a chain with two has four.
+checks:
+  - in: {pick: 1}
+    out: {n: 6, ends: 3, say: work}
+  - in: {pick: 2}
+    out: {n: 6, ends: 3, say: work}
+  - in: {pick: 3}
+    out: {n: 6, ends: 3, say: work}
+  - in: {pick: 4}
+    out: {n: 6, ends: 4, say: work}

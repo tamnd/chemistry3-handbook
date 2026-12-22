@@ -1,0 +1,1 @@
+- Fixed: P1 Chapter 12: two solutions print one more digit, so that a reader with a pocket calculator gets the same last digit.

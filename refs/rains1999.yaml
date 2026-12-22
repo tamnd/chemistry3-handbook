@@ -1,0 +1,12 @@
+key: rains1999
+type: article
+authors: [Eric M. Rains, Neil J. A. Sloane]
+title: "On Cayley's Enumeration of Alkanes (or 4-Valent Trees)"
+journal: Journal of Integer Sequences
+volume: 2
+year: 1999
+pages: Article 99.1.1
+url: https://cs.uwaterloo.ca/journals/JIS/cayley.html
+accessed: 2026-12-23
+open: true
+note: Read whole. It explains the method of Cayley in 1875, says where his table is wrong, and gives the right numbers.

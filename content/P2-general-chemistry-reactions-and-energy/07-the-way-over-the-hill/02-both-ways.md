@@ -49,6 +49,12 @@ $$ \frac{k_\mathrm{f} + k_\mathrm{f}'}{k_\mathrm{r} + k_\mathrm{r}'} = \frac{K k
 A catalyst that makes the way there a thousand times faster makes the way back a thousand times faster too.
 :::
 
+@fig:cat-each-path shows a mixture at equilibrium, with one arrow for each molecule that crosses in a short time.
+
+::: figure fig:cat-each-path {fig=p2-07-each-path width=1}
+(a) The old path is balanced, and the new one is balanced too, with three times the traffic. (b) Here the new path carries more one way than back. The amounts would drift away from $K$, and that is the machine of @fig:cat-perpetual-machine.
+:::
+
 There is a shorter way to the same result. $K$ follows from $\Delta G^\circ$, which is a difference between the products and the starting substances. The catalyst is neither. It has no place in the formula.
 
 On the energy profile this is easy to see. @fig:cat-both-barriers-fall has the numbers for hydrogen iodide. In the gas the hill is 184 kJ/mol high, seen from $\ce{HI}$. On a gold wire it is 105, so it is 79 lower. The two valleys stay where they are. Then the hill, seen from the other side, must be 79 lower as well.
@@ -67,7 +73,11 @@ An enzyme is a good test, because it can bring a slow reaction to its end from b
 
 There was one famous exception. In 1907 Dietz let an ester react with water. With an acid as the catalyst, 14.5 percent of the ester had split at the end. With an enzyme from the pancreas it was 25 percent, and he reached both ends from both sides. Two catalysts, two equilibria! Must the second law go?
 
-J. B. S. Haldane looked for the cause 23 years later, and his guess is a lesson in itself [@haldane1930, page 3]. When the ester splits, it gives butyric acid. In the strongly acid mixture this stays whole. The solution with the enzyme is neutral, and there much of the acid gives its proton away and becomes an ion. The ion does not take part in the way back. So the two flasks did not hold the same reaction. Haldane wanted the experiment done again with this in mind.
+J. B. S. Haldane looked for the cause 23 years later, and his guess is a lesson in itself [@haldane1930, page 3]. When the ester splits, it gives butyric acid. In the strongly acid mixture this stays whole. The solution with the enzyme is neutral, and there much of the acid gives its proton away and becomes an ion. The ion does not take part in the way back. So the two flasks did not hold the same reaction (@fig:cat-acid-gives-away). Haldane wanted the experiment done again with this in mind.
+
+::: figure fig:cat-acid-gives-away {fig=p2-07-acid-gives-away width=1}
+What Dietz measured at the end, and the guess of Haldane about the cause. In (b) the acid leaves the balance as an ion, so more of the ester has to split.
+:::
 
 Keep this case for the day when a catalyst seems to move an equilibrium. Ask first what else changed: the acidity, the temperature, or the amount. A catalyst that is there in a large amount can also bind a good part of one substance, and then that substance is missing from the balance.
 
@@ -85,6 +95,12 @@ The third is choice. Often a substance can react in two ways, and a catalyst can
 A substance A turns into B and into C. Without a catalyst 99 percent become B and 1 percent becomes C. A catalyst makes only the way to C a million times faster. How much C do you get [@haldane1930, page 2]? The parts go with the rates, 99 to 1 before and 99 to 1,000,000 after:
 $$ \frac{\qty{1000000}{}}{\qty{1000000}{} + \qty{99}{}} = \qty{0.9999}{}. $$
 Now 99.99 percent is C.
+:::
+
+@fig:cat-choice counts it for 100 molecules.
+
+::: figure fig:cat-choice {fig=p2-07-choice width=0.8}
+What 100 molecules of A become. Rings are B and full dots are C. With the catalyst you would need 10,000 molecules to find one B.
 :::
 
 This is no conflict with what we said before. We stop when A is used up, long before B and C reach their own equilibrium with each other. The end of that long road is still the same. But nobody waits for it, and a living cell least of all. The same sugar becomes alcohol in yeast and lactic acid in a tired muscle, and the enzymes of the two cells make the choice.

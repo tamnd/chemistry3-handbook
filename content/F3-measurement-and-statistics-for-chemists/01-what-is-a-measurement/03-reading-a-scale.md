@@ -67,7 +67,7 @@ $$ u = \frac{\qty{1}{mm}}{\sqrt{12}} = \qty{0.29}{mm}, \qquad \text{and for one 
 She did better. She wrote 12.4 mm, so she guessed the tenths between two marks. If the guess is always the right tenth, the step is 0.1 mm, and the doubt is ten times smaller, \qty{0.00018}{mm} for one sheet.
 :::
 
-With such a doubt her four results should agree to about 0.0002 mm. They do not. The largest and the smallest differ by 0.0025 mm, which is fourteen times as much (@fig:val-step-or-scatter). Perhaps she did not guess the tenths so well. Surely she did not press each stack equally hard, and she opened the book at another place each time. Whatever it was, the marks of the ruler are not her main problem.
+With such a doubt her four results should agree to about 0.0002 mm. They do not. The largest and the smallest differ by 0.0025 mm, which is fourteen times as much (@fig:val-step-or-scatter). Perhaps she did not guess the tenths so well. Youden thinks that this is the more important reason [@youden1984, page 28]. Surely she did not press each stack equally hard, and she opened the book at another place each time. Whatever it was, the marks of the ruler are not her main problem.
 
 ::: figure fig:val-step-or-scatter {fig=f3-01-step-or-scatter width=0.85}
 The four results of B. G. and two doubts from the ruler, both drawn to scale. The step of 0.1 mm is much too small to explain why the results differ. Data: [@youden1984, Table 1].

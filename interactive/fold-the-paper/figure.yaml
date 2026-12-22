@@ -1,0 +1,49 @@
+# F2, chapter 7. A circle of filter paper is folded twice and opened to a cone. Half of the rim is lost in the folds, so the cone
+# opens by 60 degrees for each size of paper. The still picture is figs/F2/f2-07-fold-the-paper.py.
+inputs:
+  - key: step
+    label: {en: "Step: 0 flat, 1 half, 2 quarter, 3 cone, 4 in the funnel", vi: "Bước: 0 phẳng, 1 gập đôi, 2 gập tư, 3 hình nón, 4 trong phễu"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: width
+    label: {en: "Width of the paper, in mm", vi: "Đường kính tờ giấy, tính bằng mm"}
+    min: 90
+    max: 180
+    step: 10
+    start: 110
+readout:
+  - key: angle
+    label: {en: "The cone opens by", vi: "Góc mở của hình nón"}
+    unit: "°"
+    digits: 0
+  - key: high
+    label: {en: "Height of the cone", vi: "Chiều cao hình nón"}
+    unit: "mm"
+    digits: 0
+  - key: holds
+    label: {en: "It holds, full to the edge", vi: "Dung tích khi đầy đến mép"}
+    unit: "mL"
+    digits: 0
+say:
+  s0:
+    en: "A flat circle. Fold it along the dashed line."
+    vi: "Một tờ giấy tròn, phẳng. Gập theo đường nét đứt."
+  s1:
+    en: "Half a circle, two layers. Fold it once more."
+    vi: "Nửa hình tròn, hai lớp giấy. Gập thêm một lần nữa."
+  s2:
+    en: "A quarter, four layers. Three go to one side and one to the other."
+    vi: "Một phần tư hình tròn, bốn lớp giấy. Ba lớp về một bên, một lớp về bên kia."
+  s3:
+    en: "The rim of the cone is half the rim of the circle. Change the width of the paper: the angle stays."
+    vi: "Vành của hình nón bằng nửa vành của tờ giấy tròn. Hãy đổi đường kính tờ giấy: góc mở không đổi."
+  s4:
+    en: "The cone fits the glass. Liquid is poured on the side with three layers, and it stays below the edge."
+    vi: "Hình nón khít với thành phễu. Rót chất lỏng về phía có ba lớp giấy, và giữ mực nước thấp hơn mép giấy."
+checks:
+  - in: {step: 3, width: 110}
+    out: {angle: 59.99999999999999, high: 47.63139720814412, holds: 37.721358653058495, say: s3}
+  - in: {step: 4, width: 180}
+    out: {high: 77.94228634059948, holds: 165.2824670658431, say: s4}

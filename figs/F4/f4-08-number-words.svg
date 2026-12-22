@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure f4-08-number-words from figs/F4/f4-08-number-words.py, function number_words; fig:chn-number-words -->
-<metadata id="m3-figure">{"name": "f4-08-number-words", "source": "figs/F4/f4-08-number-words.py", "function": "number_words", "labels": ["fig:chn-number-words"], "sha256": "fcb186852d15fcb79cdcc8b149d63d31ed5878967209d2273cae6dc6a30bd091", "kind": "drawing", "alt": "Twelve rows, one for each chain. Methane has one carbon and is written CH4. Then come ethane, propane, butane, pentane, hexane, heptane, octane, nonane, decane, undecane and dodecane, each drawn as a zigzag with one carbon more than the row above. The stem of the first four names has another colour than the stem of the others."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-number-words", "source": "figs/F4/f4-08-number-words.py", "function": "number_words", "labels": ["fig:chn-number-words"], "sha256": "32d09dee947b77e7010f387cd3d3892df4ea6aab6b6c8155c1259c771c4697ae", "kind": "drawing", "alt": "Twelve rows, one for each chain. Methane has one carbon and is written CH4. Then come ethane, propane, butane, pentane, hexane, heptane, octane, nonane, decane, undecane and dodecane, each drawn as a zigzag with one carbon more than the row above. The stem of the first four names has another colour than the stem of the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f4-08-ten-chains from figs/F4/f4-08-ten-chains.py, function ten_chains; fig:chn-ten-chains -->
-<metadata id="m3-figure">{"name": "f4-08-ten-chains", "source": "figs/F4/f4-08-ten-chains.py", "function": "ten_chains", "labels": ["fig:chn-ten-chains"], "sha256": "94e3decdaad072f28916d3315e4a8d6f1492d6e722da67c3a59e2296c4861cb0", "kind": "structure", "alt": "Ten skeletons with the letters a to j, bent in many ways. Each has between six and ten carbons."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-ten-chains", "source": "figs/F4/f4-08-ten-chains.py", "function": "ten_chains", "labels": ["fig:chn-ten-chains"], "sha256": "f7783d18c4ea14104839c2bba1d772fba7b9a8463811ee0ca27825b6f2f95b78", "kind": "structure", "alt": "Ten skeletons with the letters a to j, bent in many ways. Each has between six and ten carbons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

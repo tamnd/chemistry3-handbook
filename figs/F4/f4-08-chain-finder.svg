@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-08-chain-finder from figs/F4/f4-08-chain-finder.py, function chain_finder; fig:chn-chain-finder -->
-<metadata id="m3-figure">{"name": "f4-08-chain-finder", "source": "figs/F4/f4-08-chain-finder.py", "function": "chain_finder", "labels": ["fig:chn-chain-finder"], "sha256": "414572f00d5cbf036cac90e6751f397b1a3bfae17cea9247089d9fdeeb8b42f2", "kind": "drawing", "alt": "On the left a skeleton with ten carbons and four ends, A to D. The chain from A to D is on a coloured band. On the right a table of bars with the carbons on each way: A to B 4, A to C 6, A to D 7, B to C 5, B to D 6, C to D 6."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-chain-finder", "source": "figs/F4/f4-08-chain-finder.py", "function": "chain_finder", "labels": ["fig:chn-chain-finder"], "sha256": "62d874af743dfb8f893d5162431cd2e3ed60549019e3cb5fc7bc63b4b034e7d5", "kind": "drawing", "alt": "On the left a skeleton with ten carbons and four ends, A to D. The chain from A to D is on a coloured band. On the right a table of bars with the carbons on each way: A to B 4, A to C 6, A to D 7, B to C 5, B to D 6, C to D 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

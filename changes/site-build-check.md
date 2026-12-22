@@ -1,1 +1,0 @@
-- Added: The full build of the website, with its checks, runs each day on main and before the tag of a patch release. A fault that stops the website now stops the release too.

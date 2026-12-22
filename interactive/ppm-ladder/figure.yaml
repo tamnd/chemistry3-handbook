@@ -1,0 +1,46 @@
+# F3, chapter 2. A sugar cube of 4 g in more and more water, on a ruler of powers of ten. The slider is the power of ten of the whole mass
+# in grams, with the sugar in it. The still picture is figs/F3/f3-02-ppm-ladder.py.
+inputs:
+  - key: k
+    label: {en: "Power of ten of the whole mass in grams", vi: "Số mũ của mười của tổng khối lượng tính bằng gam"}
+    min: 1.6
+    max: 9.6
+    step: 0.1
+    start: 6.6
+readout:
+  - key: mass
+    label: {en: "Whole mass", vi: "Tổng khối lượng"}
+    unit: "kg"
+    digits: 1
+  - key: ppm
+    label: {en: "Milligrams of sugar in a kilogram", vi: "Số miligam đường trong một kilôgam"}
+    unit: "mg/kg"
+    digits: 3
+say:
+  cup:
+    en: "This is a cup or a mug, and percent is the right word here."
+    vi: "Đây là cỡ một cái cốc, và phần trăm là cách nói hợp lý ở đây."
+  pot:
+    en: "This is a pot or a bucket. Of a thousand grams, a few are sugar, or less than one."
+    vi: "Đây là cỡ một cái nồi hay cái xô. Trong một nghìn gam có vài gam đường, hoặc chưa tới một gam."
+  bath:
+    en: "This is a bath. Now it is better to count milligrams in a kilogram, and that is ppm by mass."
+    vi: "Đây là cỡ một bồn tắm. Giờ nên đếm số miligam trong một kilôgam, tức là ppm theo khối lượng."
+  tank:
+    en: "This is a tank for a lorry. At 6.6 on the slider it holds 4 tonnes, and the cube is one part in a million."
+    vi: "Đây là cỡ một bồn chở trên xe tải. Ở vạch 6,6 nó chứa 4 tấn, và viên đường là một phần triệu."
+  pool:
+    en: "This is a swimming pool. A kilogram of it holds a few micrograms of the sugar, or less."
+    vi: "Đây là cỡ một bể bơi. Một kilôgam nước chỉ còn vài chục micrôgam đường hoặc ít hơn."
+# By hand: 4 g in 10^6.6 g = 3.981 t is 1.0048 mg/kg; 4 g in 10^2.6 g = 398.1 g is 10,048 mg/kg.
+checks:
+  - in: {k: 6.6}
+    out: {mass: 3981.0717055349733, ppm: 1.0047545726038318, say: tank}
+  - in: {k: 2.6}
+    out: {mass: 0.3981071705534973, ppm: 10047.545726038318, say: cup}
+  - in: {k: 3.6}
+    out: {mass: 3.981071705534973, ppm: 1004.7545726038318, say: pot}
+  - in: {k: 5.2}
+    out: {mass: 158.48931924611142, ppm: 25.23829377920772, say: bath}
+  - in: {k: 9.4}
+    out: {mass: 2511886.4315095823, ppm: 0.0015924286822139924, say: pool}

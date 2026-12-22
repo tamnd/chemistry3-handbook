@@ -1,0 +1,11 @@
+key: cayley1875
+type: article
+authors: [Arthur Cayley]
+title: "Ueber die analytischen Figuren, welche in der Mathematik Bäume genannt werden und ihre Anwendung auf die Theorie chemischer Verbindungen"
+journal: Berichte der deutschen chemischen Gesellschaft
+volume: 8
+year: 1875
+pages: 1056-1059
+doi: 10.1002/cber.18750080252
+open: true
+note: Read in the scan of the On-Line Encyclopedia of Integer Sequences, https://oeis.org/A000022/a000022.pdf. It draws an alkane as a tree of knots without hydrogens and counts the trees by their centre. The totals for 12 and 13 carbons, 357 and 799, are wrong; the right ones are 355 and 802.

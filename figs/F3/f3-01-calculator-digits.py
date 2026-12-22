@@ -11,7 +11,7 @@ assert (N, READING) == (263, 20.0) and [q for _, q in ROWS] == ["0.0756654", "0.
 
 @figure("f3-01-calculator-digits", size=(WIDE, 1.5), kind="drawing",
         alt="Three rows. 19.9 mm divided by 263 is 0.0756654 mm, 20.0 divided by 263 is 0.0760456, and 20.1 divided by 263 is 0.0764259. "
-            "The first digits 0.07 are the same in each row, and all that follow differ.")
+            "The first digits 0.07 are the same in each row. The next two decimals differ, and the 5 in the sixth decimal is the same by chance.")
 def calculator_digits(c):
     same = 0
     while len({q[same] for _, q in ROWS}) == 1:

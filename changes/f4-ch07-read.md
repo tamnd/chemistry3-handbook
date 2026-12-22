@@ -1,1 +1,0 @@
-- Fixed: F4 Chapter 7 no longer says how common the four kinds of wrong arrow are, because we have no count of them.
