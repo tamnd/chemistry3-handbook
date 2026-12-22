@@ -137,14 +137,14 @@
     vi: tích vô hướng
   forms:
     en: [scalar products]
-  home: F1/08-vectors
+  home: F1/08-vectors/02-length-and-angle
   prerequisites: []
 - id: vector-product
   term:
     en: vector product
   forms:
     en: [vector products]
-  home: F1/08-vectors
+  home: F1/08-vectors/03-planes-and-twists
   prerequisites: [scalar-product]
 - id: dihedral-angle
   term:
@@ -152,12 +152,12 @@
     vi: góc nhị diện
   forms:
     en: [dihedral angles]
-  home: F1/08-vectors
+  home: F1/08-vectors/03-planes-and-twists
   prerequisites: [vector-product]
 - id: fractional-coordinates
   term:
     en: fractional coordinates
-  home: F1/08-vectors
+  home: F1/08-vectors/04-axes-that-lean
   prerequisites: [scalar-product]
 - id: eigenvalue
   term:
