@@ -25,7 +25,7 @@ def two_planes(c):
     for p, sym, name, r in ((ha, "H", "A", 0.26), (oa, "O", "B", 0.34), (ob, "O", "C", 0.34), (hb, "H", "D", 0.26)):
         s.ball(p, sym, r, lift=0.6)
     s.show()
-    for p, name, side, gap in ((ha, "A", "left", 11), (oa, "B", "above right", 11), (ob, "C", "left", 14), (hb, "D", "above", 10)):
+    for p, name, side, gap in ((ha, "A", "below right", 8), (oa, "B", "above right", 11), (ob, "C", "left", 14), (hb, "D", "right", 11)):
         c.text(s.at(p), name, pos=side, gap=gap, color="ink")
     u, v = (np.array([0, h[1], h[2]]) / np.hypot(h[1], h[2]) for h in (ha, hb))
     edge = oa + front

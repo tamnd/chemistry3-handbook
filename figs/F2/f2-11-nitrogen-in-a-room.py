@@ -29,12 +29,14 @@ def at(x, y):
 
 @figure("f2-11-nitrogen-in-a-room", size=(FULL, 2.6), kind="graph",
         alt="A graph with the litres of liquid nitrogen from 0 to 20 across and the percent of oxygen in the air upwards. Four straight lines start at 20.9 percent. In a room of 100 cubic metres the line ends at 18.0 percent, "
-            "in 40 cubic metres at 13.7, and in 20 cubic metres at 6.4. In 4 cubic metres, the size of a lift, it falls to zero before 6 litres. Two bands are marked: under 14 percent a person tires quickly and judges badly, under 10 percent a person faints.")
+            "in 40 cubic metres at 13.7, and in 20 cubic metres at 6.4. In 4 cubic metres, the size of a lift, it falls to zero before 6 litres. A dashed line at 19.5 percent is the limit at work in the United States. Three bands are marked: from 19.5 to 14 percent a person is less alert, under 14 percent a person tires quickly and judges badly, under 10 percent a person faints.")
 def room(c):
     c.view(0, 13.4, 0, 6.57)
     x1 = 20
     c.polygon([at(0, 0), at(x1, 0), at(x1, 10), at(0, 10)], fill="#F3D3CF", color=None)
     c.polygon([at(0, 10), at(x1, 10), at(x1, 14), at(0, 14)], fill="#FBEFD9", color=None)
+    c.polygon([at(0, 14), at(x1, 14), at(x1, 19.5), at(0, 19.5)], fill="#FDF8EC", color=None)
+    c.segment(at(0, 19.5), at(x1, 19.5), color="mutedtext", width=0.8, dash="dashed")
     for y in (0, 5, 10, 14, 20.9):
         c.segment((at(0, y)[0] - 0.12, at(0, y)[1]), at(0, y), width=0.8)
         c.text((at(0, y)[0] - 0.2, at(0, y)[1]), f"{y:g}", pos="left", gap=0)
@@ -55,3 +57,5 @@ def room(c):
     c.circle(at(10, share(10, 20)), 0.12, fill=HOT, color="white", width=0.8)
     c.text((at(10, 0)[0] + 0.22, at(0, 14.75)[1]), "the example", pos="right", gap=0, color=HOT)
     c.text((at(3.4, 0)[0], at(0, 11.7)[1]), r"\strut tired, poor judgement", pos="right", gap=0)
+    c.text((at(1.95, 0)[0], at(0, 15.5)[1]), r"\strut less alert", pos="right", gap=0)
+    c.text((at(x1, 0)[0] - 0.12, at(0, 22.3)[1]), r"\strut dashed: 19.5\,\%, the limit at work in the United States", pos="left", gap=0, color="mutedtext")

@@ -109,7 +109,7 @@ A substance that lets the light pass throws no shadow. Fats and most sugars and 
 One plate, seen in two ways. (a) Under the lamp. (b) After a stain. Neither of the two shows everything.
 :::
 
-No stain works for everything either. In one test with four substances, one gave a colour with a stain and nothing under the lamp, and another one did the opposite [@nichols2022tlc]. So a careful chemist looks in two ways.
+No stain works for everything either. In one test with four substances, one gave a colour with a stain and nothing under the lamp. Another one was dark under the lamp, and the stain hardly showed it [@nichols2022tlc, Section 2.3F]. So a careful chemist looks in two ways.
 
 ## Five bad plates {#sec:tlc-five-bad-plates}
 

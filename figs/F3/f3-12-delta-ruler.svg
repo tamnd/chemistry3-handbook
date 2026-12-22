@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.91pt" height="147.52pt" viewBox="0 0 379.91 147.52">
 <!-- figure f3-12-delta-ruler from figs/F3/f3-12-delta-ruler.py, function delta_ruler; fig:awt-delta-ruler -->
-<metadata id="m3-figure">{"name": "f3-12-delta-ruler", "source": "figs/F3/f3-12-delta-ruler.py", "function": "delta_ruler", "labels": ["fig:awt-delta-ruler"], "sha256": "5fd64c7671a3e48f8a0238d3054fbaa16d73983200b4f5f74c2fcff308ac779e", "kind": "graph", "alt": "Three rulers of the hydrogen delta, one below the other. The upper one runs from minus 1000 to plus 1000 per mill and holds the interval of the table, from minus 905 to plus 819. The middle one runs from minus 250 to plus 50 and holds the rivers of the United States, from minus 198 to plus 12. The lower one runs from minus 30 to plus 30, with tap water at minus 16.8, the standard at 0 and juice at plus 16.2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-delta-ruler", "source": "figs/F3/f3-12-delta-ruler.py", "function": "delta_ruler", "labels": ["fig:awt-delta-ruler"], "sha256": "a84376c6426acbcbb9a5b12efd5be1b081cf02e844e6927c966473def4e15260", "kind": "graph", "alt": "Three rulers of the hydrogen delta, one below the other. The upper one runs from minus 1000 to plus 1000 per mill and holds the interval of the table, from about minus 900 to plus 820. The middle one runs from minus 250 to plus 50 and holds the rivers of the United States, from minus 198 to plus 12. The lower one runs from minus 30 to plus 30, with tap water at minus 16.8, the standard at 0 and juice at plus 16.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

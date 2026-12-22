@@ -28,7 +28,7 @@ The photographer says that it shows a starting substance and the raw mixture of 
 
 You can say something about this reaction although nobody has told you what it is. The spot of S is still in G, and it is dark. Whatever was meant to happen to S, a part of S is left.
 
-Look at the heights too. In lane G each spot stands a little higher than its partner on the left: 0.73 and not 0.72, 0.42 and not 0.40, 0.31 and not 0.30. Are these other substances? The third lane has its spots in between, at 0.71, 0.41 and 0.30, and the line of the front goes up and down by itself. This is what an honest plate looks like. The third digit is worth nothing, and the second one is worth something only within one plate.
+Look at the heights too. In lane G each spot stands a little higher than its partner on the left: 0.73 and not 0.72, 0.42 and not 0.40, 0.31 and not 0.30. Are these other substances? The third lane has 0.71, 0.41 and 0.30. So the numbers jump by a hundredth from lane to lane, and the line of the front goes up and down by itself. This is what an honest plate looks like. The third digit is worth nothing, and the second one is worth something only within one plate.
 
 ## Again and again {#sec:tlc-again-and-again}
 
@@ -80,7 +80,7 @@ Whoever had only the strip with phenol would write: "One spot, so it is pure." I
 One spot, three explanations, and what one can do about each.
 :::
 
-Notice how unequal the two findings are. Two spots mean a mixture, if they were put on as one. One spot is only a test that was passed. It is worth more each time the substance passes another test. That can be another liquid, another way of looking, and at last a method that has nothing to do with climbing. Such a second witness is the melting point, and it is the subject of the next chapter.
+Notice how unequal the two findings are. Two spots mean a mixture, if they were put on as one. The exception is a substance that breaks down on the silica itself, and there are some [@vargas2026]. One spot is only a test that was passed. It is worth more each time the substance passes another test. That can be another liquid, another way of looking, and at last a method that has nothing to do with climbing. Such a second witness is the melting point, and it is the subject of the next chapter.
 
 ## Guess, and then look {#sec:tlc-guess-then-look}
 

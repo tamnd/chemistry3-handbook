@@ -112,9 +112,9 @@ The spread of the counts is 1.92. The root of the mean is 1.97.
 How often an interval had each number of flashes. Bars: counted by Rutherford and Geiger. Dots: @eq:cha-poisson with the mean 3.87, and nothing else put in.
 :::
 
-One number went in, and fifteen came out. An interval without a flash is expected once in 48, and in the 24 intervals of @fig:cha-flashes there is one. The source is healthy. Each atom decays on its own, and the others do not hear of it.
+One number went in, and all the dots of @fig:cha-flash-counts came out. An interval without a flash is expected once in 48, and in the 24 intervals of @fig:cha-flashes there is one. The source is healthy. Each atom decays on its own, and the others do not hear of it.
 
-Is the agreement too rough? At 8 flashes 68 intervals were expected, and 45 were found. But 68 is a count of rare events itself, with a spread of $\sqrt{68} = 8$. A gap of nearly three spreads is rare. The authors knew that some flashes were missed. The other bars miss by about their own root or by less.
+Is the agreement too rough? At 8 flashes 68 intervals were expected, and 45 were found. But 68 is a count of rare events itself, with a spread of $\sqrt{68} = 8$. A gap of nearly three spreads is rare. The authors name one main source of error: a flash can be missed. The other bars miss by about their own root or by less.
 
 ::: pitfall pit:cha-root (The root of what?)
 A counter shows 3,100 flashes in 100 minutes. That is 31 per minute. Is the spread $\sqrt{31} = 5.6$ per minute?
@@ -154,7 +154,7 @@ Six pictures of the same cell, simulated with the seed 2. The number of free ion
 
 The second vote was right. The third one was wrong, although it sounded wise. You would find an empty cell less than once in $10^{12}$ pictures, and one with some hundreds never.
 
-And the fourth vote, "a pH is not a count of ions"? There is much in it. You can put 23 or 34 ions into the formula for the pH and get 7.59 and 7.43, and @fig:cha-ph-snapshots shows fifty such numbers. But no indicator and no enzyme takes a picture. A meter reads many cells for a long time, and it sees the mean. So the pH of 7.5 is a statement about the *mean*, and as such it has a good meaning in a cell of 1.5 fL. It says how often an enzyme meets a free ion in the long run. It does not say how many ions there are now. @fig:cha-cell-three-views keeps the two apart.
+And the fourth vote, "a pH is not a count of ions"? There is much in it. You can put 23 or 34 ions into the formula for the pH and get 7.59 and 7.42, and @fig:cha-ph-snapshots shows fifty such numbers. But no indicator and no enzyme takes a picture. A meter reads many cells for a long time, and it sees the mean. So the pH of 7.5 is a statement about the *mean*, and as such it has a good meaning in a cell of 1.5 fL. It says how often an enzyme meets a free ion in the long run. It does not say how many ions there are now. @fig:cha-cell-three-views keeps the two apart.
 
 ::: figure fig:cha-ph-snapshots {fig=f1-11-ph-snapshots width=1}
 Fifty pictures one after the other, each turned into a pH, simulated with the seed 11. (a) In 1.5 fL, with 29 ions on average. (b) In a volume 100 times as large, with 2,860.

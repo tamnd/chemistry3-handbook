@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="206.1pt" viewBox="0 0 378.1 206.1">
 <!-- figure f1-07-wilhelmy-exponential from figs/F1/f1-07-wilhelmy-exponential.py, function wilhelmy_exponential; fig:req-wilhelmy -->
-<metadata id="m3-figure">{"name": "f1-07-wilhelmy-exponential", "source": "figs/F1/f1-07-wilhelmy-exponential.py", "function": "wilhelmy_exponential", "labels": ["fig:req-wilhelmy"], "sha256": "f2cfab56a108b3e06dd36dbe9f6193392b9b6c39f4fb402178798b04886c0b14", "kind": "graph", "alt": "Above: twenty readings of the sugar that is left, from 100 percent down to 13 percent after 630 minutes, with a falling curve. Between 270 and 570 minutes the readings lie a little below it. Below: the differences, near zero for four hours, down to minus 3.6 at 390 minutes and back to minus 0.7."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-wilhelmy-exponential", "source": "figs/F1/f1-07-wilhelmy-exponential.py", "function": "wilhelmy_exponential", "labels": ["fig:req-wilhelmy"], "sha256": "6ec786526841b49efbf1b80931702116b6ee8bb7863c7bbf2dd8a93fa50d4212", "kind": "graph", "alt": "Above: twenty readings of the sugar that is left, from 100 percent down to 13 percent after 630 minutes, with a falling curve. Between 270 and 570 minutes the readings lie a little below it. Below: the differences, near zero for four hours, down to minus 3.6 at 390 minutes and back to minus 0.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

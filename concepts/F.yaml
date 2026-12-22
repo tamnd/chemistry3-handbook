@@ -164,14 +164,14 @@
     en: eigenvalue
   forms:
     en: [eigenvalues]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [atom-matrix]
 - id: eigenvector
   term:
     en: eigenvector
   forms:
     en: [eigenvectors]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [eigenvalue]
 - id: normal-mode
   term:
@@ -179,7 +179,7 @@
     vi: mode chuẩn
   forms:
     en: [normal modes]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/03-two-pendulums-and-co2
   prerequisites: [eigenvector]
 - id: complex-number
   term:
@@ -387,6 +387,7 @@
 - id: volumetric-flask
   term:
     en: volumetric flask
+    vi: bình định mức
   forms:
     en: [volumetric flasks]
   home: F2/05-making-a-solution/02-up-to-the-ring
@@ -394,6 +395,7 @@
 - id: stock-solution
   term:
     en: stock solution
+    vi: dung dịch gốc
   forms:
     en: [stock solutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -401,6 +403,7 @@
 - id: dilution
   term:
     en: dilution
+    vi: pha loãng
   forms:
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -507,6 +510,12 @@
     en: [melting ranges]
   home: F2/10-is-it-pure/01-a-solid-melts-at-once
   prerequisites: []
+- id: melting-point-depression
+  term:
+    en: lowering of the melting temperature
+    vi: sự hạ nhiệt độ nóng chảy
+  home: F2/10-is-it-pure/02-a-stranger-lowers-it
+  prerequisites: [melting-range]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
@@ -1162,3 +1171,10 @@
     en: secondary containment
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
+- id: peroxide-former
+  term:
+    en: peroxide former
+  forms:
+    en: [peroxide former, peroxide formers]
+  home: F2/13-waste-and-storage/04-who-stands-beside-whom
+  prerequisites: [hazard]

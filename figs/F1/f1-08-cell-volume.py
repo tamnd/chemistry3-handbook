@@ -34,7 +34,7 @@ def cell_volume(c):
     s.show()
     c.right_angle(s.at(foot), s.at(C), s.at(foot + 0.5 * A), s=5)
     c.label(s.at(0.6 * A), r"\mathbf{a}", pos="below", gap=5, color=FIRST)
-    c.label(s.at(B), r"\mathbf{b}", pos="right", gap=6, color=SECOND)
+    c.label(s.at(B), r"\mathbf{b}", pos="below right", gap=8, color=SECOND)
     c.label(s.at(0.6 * C), r"\mathbf{c}", pos="left", gap=5)
     c.label(s.at((C * 0.4 + foot * 0.6)), "h", pos="right", gap=4, color=SUM)
     c.label(s.at(0.46 * NORMAL), r"\mathbf{a}\times\mathbf{b}", pos="left", gap=5, color=SUM)

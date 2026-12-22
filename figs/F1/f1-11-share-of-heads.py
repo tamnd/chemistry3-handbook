@@ -12,7 +12,7 @@ N, STEP = 10000, 50
 
 
 @figure("f1-11-share-of-heads", size=(FULL, 2.4), aspect="auto", panels=2, share=False, kind="graph",
-        alt="Two graphs over 0 to 10,000 throws. Left: heads minus half of the throws. The line wanders between 50 above and 70 below, and the band "
+        alt="Two graphs over 0 to 10,000 throws. Left: heads minus half of the throws. The line wanders between 19 above and 70 below, and the band "
             "around zero gets wider. Right: the share of heads. The line starts far from one half and runs close to it, and the band gets "
             "narrower.")
 def share_of_heads(a, b):

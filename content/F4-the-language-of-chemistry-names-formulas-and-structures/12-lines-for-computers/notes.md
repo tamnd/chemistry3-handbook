@@ -20,7 +20,7 @@ The InChI began in 2000 as a common project of IUPAC and the standards institute
 
 Open the page of any substance in PubChem, and under *Names and Identifiers* you find all four codes together [@pubchem2026]. In Wikipedia they stand in the box at the right side of the page. If you copy the key from there into a search, you find other pages about the same drawing in many languages, for a key has no language.
 
-Names can be turned into lines too. The free program OPSIN reads a systematic name and builds the structure from it. Its makers report that it read about 98 to 99 percent of the names in their tests, and that more than 99.8 percent of the structures were right [@lowe2011]. (We read the abstract.) So the names of Chapters 8 to 11 and the lines of this chapter carry the same message.
+Names can be turned into lines too. The free program OPSIN reads a systematic name and builds the structure from it. Its makers report that it read about 99 percent of the names in their tests, and that more than 99.8 percent of the structures were right [@lowe2011]. (We read the abstract.) So the names of Chapters 8 to 11 and the lines of this chapter carry the same message.
 
 ## Where it goes
 

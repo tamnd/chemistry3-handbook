@@ -27,3 +27,11 @@ title: Solutions
 4. The new throws bring 500, so 1,020 of 2,000, or 51 %. He knows that the share goes to one half, and he thinks that the number must do so too.
 5. $50\ln 50 - 50 = 145.60$. The error is 2.88, a little less than the 3.22 at 100. As a share it is 1.9 %, twice as large as the 0.9 % at 100.
 :::
+
+::: answer chk:sharing-energy
+1. A row of three dots and two bars has $5!/(2!\,3!) = 10$ ways. If the first place is empty, the other two share three packets in 4 ways. The chance is 40 %.
+2. Nothing is special. The place had luck, and the next passes do not know of it. Later it is an average place: empty in half of the looks, with one packet in a quarter of them.
+3. $1/x^3 = 8$ times as many. The share with three or more is $x^3$, also one eighth.
+4. By 1.69, since $\frac{\qty{40000}{J/mol}}{R}\left(\frac{1}{\qty{298.15}{K}} - \frac{1}{\qty{308.15}{K}}\right) = 0.524$ and $\mathrm{e}^{0.524} = 1.69$. For 80 kJ/mol the exponent is twice as large, and the factor is the square of the first one, 2.85.
+5. A magnet of twice the field, 18.8 T, doubles the distance of the levels. Half the temperature, 149 K, does the same for the ratio $E/(k_\mathrm{B}T)$.
+:::

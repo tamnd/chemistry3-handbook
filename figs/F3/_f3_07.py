@@ -74,4 +74,23 @@ def ruler(c, f, ticks, labels=None):
 
 assert [round(grown(r), 4) for r in (0.1, 1, 10)] == [1.0004, 1.0408, 3.0551]
 
-__all__ = ["FOUR", "GOOD", "MEAN", "RANGE", "READ", "SPREAD", "T95", "M", "S", "U", "chance", "deviation", "grown", "inside", "mean", "ruler", "tint"]
+def bell(x, m=0.0, s=1.0):
+    """The height of the bell with the mean m and the standard deviation s; the area is 1."""
+    return math.exp(-((x - m) / s) ** 2 / 2) / (s * math.sqrt(2 * math.pi))
+
+
+def student(t, v):
+    """The height of Student's curve for v degrees of freedom; the area is 1."""
+    return math.gamma((v + 1) / 2) / (math.sqrt(v * math.pi) * math.gamma(v / 2)) * (1 + t * t / v) ** (-(v + 1) / 2)
+
+
+def held(a, v, n=2000):
+    """The share of Student's curve between -a and a, by the rule of Simpson."""
+    h = a / n
+    return 2 * h / 3 * sum((1 if i in (0, n) else 4 if i % 2 else 2) * student(i * h, v) for i in range(n + 1))
+
+
+assert [round(100 * held(2, n - 1)) for n in (2, 3, 4, 5, 10)] == [70, 82, 86, 88, 92]
+assert all(abs(held(t, v) - 0.95) < 0.0006 for v, t in T95.items())
+
+__all__ = ["FOUR", "GOOD", "MEAN", "RANGE", "READ", "SPREAD", "T95", "M", "S", "U", "bell", "chance", "deviation", "grown", "held", "inside", "mean", "ruler", "student", "tint"]

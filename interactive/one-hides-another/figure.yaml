@@ -1,0 +1,37 @@
+# F3, chapter 10. Eight made-up readings in a heap, a ninth at 5.0, and a tenth on the slider. The grey zone goes from the mean to the
+# limit of the test of Grubbs, 2.290 standard deviations for ten readings at 5 percent (figs/F3/_f3_10.py computes it). The still
+# picture is figs/F3/f3-10-one-hides-another.py.
+inputs:
+  - key: x
+    label: {en: "The tenth reading", vi: "Số đọc thứ mười"}
+    min: 3
+    max: 8
+    step: 0.1
+    start: 3.6
+readout:
+  - key: s
+    label: {en: "s", vi: "s"}
+    digits: 2
+  - key: g
+    label: {en: "G of the farthest (limit 2.29)", vi: "G của số xa nhất (giới hạn 2,29)"}
+    digits: 2
+say:
+  one:
+    en: "The test finds the reading at 5.0. It lies outside the grey zone. Move the tenth reading up to it."
+    vi: "Phép thử tìm ra số đọc 5,0. Nó nằm ngoài vùng xám. Hãy dời số đọc thứ mười lên gần nó."
+  hidden:
+    en: "The test finds nothing. The two high readings make s so large that the zone covers both."
+    vi: "Phép thử không thấy gì. Hai số đọc cao làm s lớn đến mức vùng xám che cả hai."
+  other:
+    en: "The test finds the tenth reading, but the one at 5.0 now hides behind it."
+    vi: "Phép thử tìm ra số đọc thứ mười, nhưng số 5,0 giờ nấp sau nó."
+# By hand: the nine add up to 31. With 5.0 the mean is 3.6; the squares are 0.36, 0.25, 0.16, 0.16, 0.09, 0.09, 0.04, 0.01, 1.96 and
+# 1.96, together 5.08, so s = sqrt(5.08/9) = 0.7513 and G = 1.4/0.7513 = 1.86. With 8 the mean is 3.9; the squares are 0.81, 0.64,
+# 0.49, 0.49, 0.36, 0.36, 0.25, 0.16, 1.21 and 16.81, together 21.58, so s = 1.5485 and G = 4.1/1.5485 = 2.65.
+checks:
+  - in: {x: 5}
+    out: {mean: 3.6, s: 0.751, g: 1.86, say: hidden}
+  - in: {x: 8}
+    out: {mean: 3.9, s: 1.548, g: 2.65, say: other}
+  - in: {x: 3.6}
+    out: {mean: 3.46, g: 2.7, say: one}

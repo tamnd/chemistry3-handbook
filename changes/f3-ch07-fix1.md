@@ -1,0 +1,1 @@
+- Changed: F3 Chapter 7, Section 7.1: a fifth decimal for the mean of Rayleigh saves five parts in ten thousand of the uncertainty, not four.
