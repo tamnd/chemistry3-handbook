@@ -72,7 +72,7 @@ The height of the column does not depend on the strips. Its width does. Thin str
 The same way with 5, 10 and 25 strips. The dark boxes are the gap between the low sum and the high sum. On the right of each picture they stand in one column. It keeps its height and gets thinner.
 :::
 
-Test it. The curve rises by 37.35 − 2.01 = 35.35 J/K. Times 50 K this is 1767 J, and times 10 K it is 353 J, as we found. Do you want to know the heat to 1 J? Then the strips must be about 1/35 of a kelvin wide. That is much work, but nothing in it is new, and you know beforehand that it will be enough. For a curve that falls the same holds, with the two sums exchanged. A curve that goes up and down is cut at its tops and its valleys first, so that each piece only climbs or only falls.
+Test it. The curve rises by 37.35 − 2.01 = 35.34 J/K. Times 50 K this is 1767 J, and times 10 K it is 353 J, as we found. Do you want to know the heat to 1 J? Then the strips must be about 1/35 of a kelvin wide. That is much work, but nothing in it is new, and you know beforehand that it will be enough. For a curve that falls the same holds, with the two sums exchanged. A curve that goes up and down is cut at its tops and its valleys first, so that each piece only climbs or only falls.
 
 ## A sign for the sum {#sec:are-integral}
 

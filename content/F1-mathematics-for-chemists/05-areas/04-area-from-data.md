@@ -127,7 +127,7 @@ $$ A = \sqrt{2\pi}\;h\,\sigma \approx 2.507\,h\,\sigma. $$ {#eq:are-gauss}
 
 On paper you do not see $\sigma$. You can measure the width at half the height, $w$. At this place $\mathrm{e}^{-x^2/2} = 1/2$, so $x^2 = 2\ln 2$ and $x = 1.177$ to each side. The width is $w = 2.355\,\sigma$, and with @eq:are-gauss
 $$ A \approx 1.064\,h\,w. $$ {#eq:are-half-width}
-You can check this with your eye. A triangle that has the same height and the same width at half height has the area $h\,w$. It is dashed in @fig:are-gauss-peak. The bell has 6 percent more, mostly at its feet.
+You can check this with your eye. A triangle that has the same height and the same width at half height has the area $h\,w$. It is dashed in @fig:are-gauss-peak. The bell has 6 percent more, mostly on its shoulders, above half the height.
 
 ::: figure fig:are-gauss-peak {fig=f1-05-gauss-peak width=0.85}
 A bell with its height $h$, its $\sigma$, and its width $w$ at half height. The dashed triangle has the area $h\,w$.
