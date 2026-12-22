@@ -6,6 +6,8 @@ from _p2_11 import BLUE, COPPER, ZINC, glass, liquid, plate
 
 from chb.figlib import FULL, MARK, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 W, H = 2.7, 2.9
 
 

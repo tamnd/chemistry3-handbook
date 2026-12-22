@@ -1,0 +1,11 @@
+id: oxygen
+name: oxygen
+vi: oxygen
+formula: O2
+smiles: "O=O"
+layout: {by: hand, xy: [[-0.5, 0], [0.5, 0]]}
+space:
+  source: "NIST Chemistry WebBook, Constants of diatomic molecules, O2, state X: equilibrium distance 1.20752 angstroms"
+  xyz:
+    - [-0.6038, 0, 0]
+    - [0.6038, 0, 0]

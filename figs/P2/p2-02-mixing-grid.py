@@ -4,6 +4,8 @@ from _p2_02 import tint
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 NAMES = ("Epsom salt", "washing soda", "baking soda", "citric acid")
 SOLID_PAIR = {("Epsom salt", "washing soda")}
 GAS_PAIRS = {("washing soda", "citric acid"), ("baking soda", "citric acid")}

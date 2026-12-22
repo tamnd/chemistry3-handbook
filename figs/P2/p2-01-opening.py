@@ -4,6 +4,8 @@ from _p2_01 import ACID, SODA, heap, reading, scale, tumbler
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 ALT = ("Four times the same kitchen scale with a glass of water and two papers. At 0 seconds two heaps of powder lie on "
        "the papers and the scale shows 300.0 g. At 10 seconds the glass foams and the scale shows 298.3 g. At 60 "
        "seconds there are few bubbles and it shows 295.4 g. At 120 seconds the glass is calm and it shows 295.0 g.")

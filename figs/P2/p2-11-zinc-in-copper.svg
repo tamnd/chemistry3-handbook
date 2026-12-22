@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.79pt" height="121.98pt" viewBox="0 0 374.79 121.98">
 <!-- figure p2-11-zinc-in-copper from figs/P2/p2-11-zinc-in-copper.py, function zinc_in_copper; fig:ele-zinc-in-copper -->
-<metadata id="m3-figure">{"name": "p2-11-zinc-in-copper", "source": "figs/P2/p2-11-zinc-in-copper.py", "function": "zinc_in_copper", "labels": ["fig:ele-zinc-in-copper"], "sha256": "69f1530e91b69e1af4fbb37458429a8f72bd48469b9d22930301fe7a36faa5bc", "kind": "drawing", "alt": "Three beakers with the same strip of grey zinc in a blue liquid. At first the strip is grey and the liquid deep blue. Later the part of the strip in the liquid has a thin brown coat and the blue is paler. At the end the coat is thick, brown crumbs lie on the floor of the beaker, and the liquid is almost clear."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-zinc-in-copper", "source": "figs/P2/p2-11-zinc-in-copper.py", "function": "zinc_in_copper", "labels": ["fig:ele-zinc-in-copper"], "sha256": "c3106d254526c0ec0594394989c5c3d4b30effad24cf367ea4bbc7c2873d3b4b", "kind": "drawing", "alt": "Three beakers with the same strip of grey zinc in a blue liquid. At first the strip is grey and the liquid deep blue. Later the part of the strip in the liquid has a thin brown coat and the blue is paler. At the end the coat is thick, brown crumbs lie on the floor of the beaker, and the liquid is almost clear."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

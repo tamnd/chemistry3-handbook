@@ -27,7 +27,11 @@ Each molecule gives two of $\ce{CO2}$ with 44.009 g/mol:
 $$ 2 \times \qty{0.2171}{mol} \times \qty{44.009}{g/mol} = \qty{19.1}{g}. $$
 Each molecule takes three of $\ce{O2}$ with 31.998 g/mol:
 $$ 3 \times \qty{0.2171}{mol} \times \qty{31.998}{g/mol} = \qty{20.8}{g}. $$
-The flame takes twice as many grams from the air as from the bottle.
+The flame takes twice as many grams from the air as from the bottle (@fig:eqp-ten-grams).
+:::
+
+::: figure fig:eqp-ten-grams {fig=p2-01-ten-grams width=1}
+Ten grams of ethanol and what goes with them. Both bars have the same length, 30.8 g. You pay for the first piece only.
 :::
 
 ## One table for the whole reaction {#sec:eqp-composition-matrix}

@@ -1,7 +1,7 @@
 title: The Crowd in the Box
 budget: 32
-concepts: [gas-pressure, thermodynamic-temperature, ideal-gas]
-figures: [p1-13-opening, p1-13-three-views-syringe, p1-13-boyle-tube, p1-13-boyle-table, p1-13-boyle-three-graphs, p1-13-to-absolute-zero, p1-13-balloon-in-the-cold, p1-13-same-box-other-gas, p1-13-four-handles, p1-13-density-of-gases, p1-13-partial-pressures, p1-13-press-the-box, p1-13-one-molecule-two-walls, p1-13-hits-make-a-line, p1-13-same-push-fewer-hits, p1-13-swelling-is-wrong]
+concepts: [gas-pressure, thermodynamic-temperature, ideal-gas, energy-distribution]
+figures: [p1-13-opening, p1-13-three-views-syringe, p1-13-boyle-tube, p1-13-boyle-table, p1-13-boyle-three-graphs, p1-13-to-absolute-zero, p1-13-balloon-in-the-cold, p1-13-same-box-other-gas, p1-13-four-handles, p1-13-density-of-gases, p1-13-partial-pressures, p1-13-press-the-box, p1-13-one-molecule-two-walls, p1-13-hits-make-a-line, p1-13-same-push-fewer-hits, p1-13-swelling-is-wrong, p1-13-two-gases-one-temperature, p1-13-ladder-of-speeds, p1-13-smell-is-slow, p1-13-silver-on-a-turning-plate, p1-13-speeds-by-the-box, p1-13-three-temperatures, p1-13-slotted-disc, p1-13-energy-shares, p1-13-tail-table]
 sims: []
 data: [boyle-1662]
-sources: [boyle1662, randall1902, webbook2026, noaa1976]
+sources: [boyle1662, randall1902, webbook2026, noaa1976, nasaearth2024, stern1920, stern1920a, miller1955]

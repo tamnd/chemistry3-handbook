@@ -24,3 +24,18 @@ title: Solutions
 3. The can keeps its volume, so $\overline{v^2}$ goes with $T$ and becomes four times as large. The speed doubles. The hits are twice as hard and twice as frequent, and the pressure is four times as high.
 4. Each molecule touches the wall only for a moment, and then it is away for a long time. The push looks steady because an enormous number of hits comes in each second.
 :::
+
+::: answer chk:what-temperature-counts
+1. Neither has more. At one temperature the mean energy of flight is the same. The neon atoms are lighter, so they are faster.
+2. The energy goes with $T$ and becomes four times as large. The speed goes with the root of $T$ and doubles.
+3. The masses are 146 and 2.0, so one is about 72 times the other. The root of 72 is 8.5. The molecules of $\ce{SF6}$ are about 8.5 times slower.
+4. In 100 times the time it makes 100 times as many flights. The distance grows with the root, so it is 10 times as far: 10 µm.
+:::
+
+::: answer chk:slow-ones-and-fast-ones
+1. Near the old mark. A fast atom flies for a shorter time, and the plate has moved less when it arrives.
+2. The one with the lower top. Both areas stand for all molecules. The curve of the hot gas is wider, so it must be lower.
+3. From 10 to 21.4 there are 11.4 kJ/mol, twice 5.7. That is two factors of ten: 1.8 percent becomes 0.018 percent.
+4. They have all sorts of speeds, from nearly zero to more than 1000 m/s. The value 517 m/s belongs to the mean of the squares, and it stands for the crowd.
+5. No. It can be fast or slow. The temperature belongs to a crowd with a spread of speeds.
+:::

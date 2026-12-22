@@ -52,6 +52,8 @@ Pictures carry half of the explanation. The bar is a minimum, and `chb check` co
 
 At least one problem in three has a figure, at every level.
 
+The bar of one figure for each page is a mean over the pages of the opening, the sections and the labs. Pages of problems, answers, summary and notes do not count, and a figure there is welcome. A single page of the text may have no figure only if it is a page of the high school level or above whose worked example or derivation goes on from the page before. A school volume below the high school level has no such page in its text.
+
 ## Design for each level
 
 The chapter standard (../40-the-chapter.md) holds for every level. This table adds what changes.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.23pt" height="81.7pt" viewBox="0 0 372.23 81.7">
 <!-- figure p2-02-serial-dilution from figs/P2/p2-02-serial-dilution.py, function serial_dilution; fig:sol-serial-dilution -->
-<metadata id="m3-figure">{"name": "p2-02-serial-dilution", "source": "figs/P2/p2-02-serial-dilution.py", "function": "serial_dilution", "labels": ["fig:sol-serial-dilution"], "sha256": "830e77133803bd62bd3eecc3d73244f560f0ef1e5c2682680ee79df175342755", "kind": "drawing", "alt": "Eight glasses in a row, from strong blue to clear. Under each stands the number of dye molecules in it: 7.6 times ten to the 17 in the first, one power of ten less in each next one, and 7.6 times ten to the 10 in the eighth."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-serial-dilution", "source": "figs/P2/p2-02-serial-dilution.py", "function": "serial_dilution", "labels": ["fig:sol-serial-dilution"], "sha256": "07ca9e85c75efe3b8c3d75a2570487cb75ce1e800564f72e92b49430be1337d4", "kind": "drawing", "alt": "Eight glasses in a row, from strong blue to clear. Under each stands the number of dye molecules in it: 7.6 times ten to the 17 in the first, one power of ten less in each next one, and 7.6 times ten to the 10 in the eighth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

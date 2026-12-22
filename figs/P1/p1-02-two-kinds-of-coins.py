@@ -4,6 +4,8 @@ from _p1_02 import COIN, COIN2, EURO1, EURO2, scale, stack
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 NUMBERS = (1, 6, 24)
 
 

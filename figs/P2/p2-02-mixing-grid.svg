@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.16pt" height="134.35pt" viewBox="0 0 369.16 134.35">
 <!-- figure p2-02-mixing-grid from figs/P2/p2-02-mixing-grid.py, function mixing_grid; fig:sol-mixing-grid -->
-<metadata id="m3-figure">{"name": "p2-02-mixing-grid", "source": "figs/P2/p2-02-mixing-grid.py", "function": "mixing_grid", "labels": ["fig:sol-mixing-grid"], "sha256": "96c47593b16a268ff94040d51097a59c009eba3d0ecabc11484e04b5c6ee3a61", "kind": "drawing", "alt": "A dark plate with four rows and four columns of drops. Rows and columns are Epsom salt, washing soda, baking soda and citric acid. The two drops of Epsom salt with washing soda are white. The four drops of citric acid with washing soda or baking soda have bubbles. The other ten are clear."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-mixing-grid", "source": "figs/P2/p2-02-mixing-grid.py", "function": "mixing_grid", "labels": ["fig:sol-mixing-grid"], "sha256": "07d82d567a3a82a5009263988acd8c3e79a53c7334a67ecd8bec0ba9f3d333ea", "kind": "drawing", "alt": "A dark plate with four rows and four columns of drops. Rows and columns are Epsom salt, washing soda, baking soda and citric acid. The two drops of Epsom salt with washing soda are white. The four drops of citric acid with washing soda or baking soda have bubbles. The other ten are clear."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,6 +4,8 @@ from _p2_02 import MARK, glass, tint
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 # Critical Data Tables 2018, page 165: the volume of syrup from one volume of water at 25 and 26 percent of sugar.
 M, RHO = 342.30, 998.2
 share = 100 * M / (M + RHO)

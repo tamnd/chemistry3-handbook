@@ -33,7 +33,7 @@ Step 2. Now and then the two parts meet in another way, and $\ce{NO3}$ loses an 
 $$ \ce{NO2 + NO3 -> NO2 + NO + O2} $$
 Step 3. The $\ce{NO}$ takes an oxygen atom from another $\ce{NO3}$.
 $$ \ce{NO + NO3 -> 2NO2} $$
-The two directions of step 1 and step 3 were measured each by itself [@atkinson2004, pages 1580, 1589 and 1591]. Harold Johnston, who worked on this gas for years, tells how his group showed that the rate of 1921 is the net effect of four such events, with step 1 counted forth and back [@johnston2001, pages 20 and 21].
+Each step has a hill of its own, so the single hill of @fig:fas-profile-n2o5 stands for the whole chain. The two directions of step 1 and step 3 were measured each by itself [@atkinson2004, pages 1580, 1589 and 1591]. Harold Johnston, who worked on this gas for years, tells how his group showed that the rate of 1921 is the net effect of four such events, with step 1 counted forth and back [@johnston2001, pages 20 and 21].
 :::
 
 @fig:fas-n2o5-first-step shows the first step with its electrons. The bond has two of them, and each part keeps one. A particle with a single electron like this is a [radical]{.idx}, and most radicals react with what they meet.

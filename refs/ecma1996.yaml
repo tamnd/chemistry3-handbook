@@ -1,0 +1,10 @@
+key: ecma1996
+type: report
+title: "Standard ECMA-130: Data interchange on read-only 120 mm optical data disks (CD-ROM)"
+publisher: Ecma International
+address: Geneva
+year: 1996
+url: https://ecma-international.org/publications-and-standards/standards/ecma-130/
+accessed: 2026-12-22
+open: true
+note: Clause 11.3 gives the distance between the turns of the track, 1.6 µm with a margin of 0.1 µm.

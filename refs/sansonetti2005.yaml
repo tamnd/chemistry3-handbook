@@ -1,0 +1,14 @@
+key: sansonetti2005
+type: article
+authors: [J. E. Sansonetti, W. C. Martin]
+title: Handbook of Basic Atomic Spectroscopic Data
+journal: Journal of Physical and Chemical Reference Data
+volume: 34
+number: 4
+year: 2005
+pages: 1559-2259
+doi: 10.1063/1.1800011
+url: https://www.nist.gov/pml/handbook-basic-atomic-spectroscopic-data
+accessed: 2026-12-22
+open: true
+note: The strong lines, the levels and the ionization energies of 99 elements, chosen by NIST. Free to read on the web; the books take only single values from it. Wavelengths from 200 to 2000 nm are in air.

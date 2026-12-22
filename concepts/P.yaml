@@ -103,21 +103,21 @@
     vi: mức năng lượng
   forms:
     en: [energy levels]
-  home: P1/05-the-bar-code-of-light
+  home: P1/05-the-bar-code-of-light/04-from-lines-to-levels
   prerequisites: [atom]
 - id: photon
   term:
     en: photon
   forms:
     en: [photons]
-  home: P1/05-the-bar-code-of-light
+  home: P1/05-the-bar-code-of-light/02-light-comes-in-packets
 - id: emission-spectrum
   term:
     en: emission spectrum
   forms:
     en: [emission spectra]
-  home: P1/05-the-bar-code-of-light
-  prerequisites: [photon]
+  home: P1/05-the-bar-code-of-light/01-light-with-a-ruler
+  prerequisites: [atom]
 - id: orbital
   term:
     en: orbital
@@ -168,7 +168,7 @@
     vi: cấu hình electron
   forms:
     en: [electron configurations]
-  home: P1/07-why-does-the-table-have-this-shape
+  home: P1/07-why-does-the-table-have-this-shape/03-filling-the-rooms
   prerequisites: [orbital, quantum-number]
   first_met: S13
 - id: photoelectron-spectrum
@@ -176,14 +176,14 @@
     en: photoelectron spectrum
   forms:
     en: [photoelectron spectra]
-  home: P1/07-why-does-the-table-have-this-shape
+  home: P1/07-why-does-the-table-have-this-shape/01-electrons-weighed-by-light
   prerequisites: [photon, energy-level]
 - id: subshell
   term:
     en: subshell
   forms:
     en: [subshells]
-  home: P1/07-why-does-the-table-have-this-shape
+  home: P1/07-why-does-the-table-have-this-shape/02-the-mountains
   prerequisites: [orbital, quantum-number]
 - id: effective-nuclear-charge
   term:

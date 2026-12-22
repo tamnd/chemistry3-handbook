@@ -83,7 +83,7 @@ The amounts follow three published kitchen versions [@wright2002a; @kerr2019; @l
 | 11 | 2.4 | 3.0 | 2.1 | 3.0 | room | 480 | 150 | |
 | 12 to 14 | 2.0 | 2.8 | 2.7 | 3.0 | room | 431 | 125 | |
 
-The two simulated columns come from the program `P2/vitamin-c-clock`, for a room of 22 °C. Each takes the law and the constant of one paper, and an activation energy of 56 kJ/mol that we assumed [@sweeney2014]. They differ by a factor of three, so your first glass sets the scale.
+The two simulated columns come from the program `P2/vitamin-c-clock`, for a room of 22 °C. Each takes the law and the constant of one paper, and an activation energy of 56 kJ/mol that we assumed [@sweeney2014]. We took both constants as if the glasses of the papers had been at 40 °C, like their tap water. The papers do not say how warm the glasses were. They differ by a factor of three, so your first glass sets the scale.
 
 :::
 
@@ -131,7 +131,7 @@ The first two graphs, with simulated times and error bars of 10 percent. Left: t
 The rate at 10, 22 and 35 °C, with simulated times and $r$ in mol/(L s). The two laws give lines at different heights with the same slope, so both give 63 ± 4 kJ/mol.
 :::
 
-**What your data rule out.** Two papers disagree about this clock. In 2019 the wait was fitted with $n = 2$, and the peroxide, in large excess, did not appear in the law [@kerr2019]. In 2025 the wait was fitted with $n = 1$ and $p = 1$ over a wide range of peroxide [@alsaleh2025]. Which of the two is more than two standard errors away from your $n$ and your $p$? That one is ruled out for your glasses. The other one is not proved: it has passed one test.
+**What your data rule out.** Two papers fit this clock with different laws. In 2019 the wait was fitted with $n = 2$, and the peroxide, in large excess, did not appear in the law [@kerr2019]. In 2025 the wait was fitted with $n = 1$ and $p = 1$ over a wide range of peroxide [@alsaleh2025]. One mechanism can give both laws, the second one with moderate and the first one with a great deal of it (@sec:fas-back-to-the-glass). Which of the two is more than two standard errors away from your $n$ and your $p$? That one is ruled out for your glasses. The other one is not proved: it has passed one test.
 
 **Errors that a repeat does not show.** The tincture and the tablet can differ from their labels. The peroxide gets weaker with age. A warm glass cools while it waits. A syringe can read too much each time. Which of these changes $n$, and which changes only $k$?
 

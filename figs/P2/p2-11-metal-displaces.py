@@ -7,6 +7,8 @@ from chb.figlib import MARK, WIDE, figure
 from chb.figlib import chem as ch
 from chb.figlib import elements as el
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 METALS = ("Zn", "Fe", "Cu", "Ag")
 IONS = {"Zn": "Zn^2+", "Fe": "Fe^2+", "Cu": "Cu^2+", "Ag": "Ag+"}
 STRIP = {"Zn": ZINC, "Fe": "#5B6470", "Cu": COPPER, "Ag": el.colour("Ag")}

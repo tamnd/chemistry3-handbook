@@ -148,6 +148,24 @@
   unit: 1
   home: P1/05-the-bar-code-of-light
   chapters: [P1/06-an-electron-is-not-a-planet, P1/07-why-does-the-table-have-this-shape, P1/08-pull-and-shield]
+- symbol: c
+  name: speed of light in empty space
+  dim: L T^-1
+  unit: m/s
+  home: P1/05-the-bar-code-of-light
+  chapters: []
+- symbol: d
+  name: distance between the slits of a grating
+  dim: L
+  unit: m
+  home: P1/05-the-bar-code-of-light
+  chapters: []
+- symbol: \theta
+  name: angle of a line of light from the straight way
+  dim: 1
+  unit: rad
+  home: P1/05-the-bar-code-of-light
+  chapters: []
 - symbol: m_\ell
   name: magnetic quantum number
   dim: 1
@@ -160,6 +178,16 @@
   unit: 1
   home: P1/06-an-electron-is-not-a-planet
   chapters: [P1/07-why-does-the-table-have-this-shape, P1/08-pull-and-shield, P1/12-the-magnet-and-the-liquid-oxygen]
+- symbol: E_\mathrm{level}
+  name: depth of a level, the energy that frees one electron from it
+  dim: M L^2 T^-2
+  unit: J
+  home: P1/07-why-does-the-table-have-this-shape
+- symbol: E_\mathrm{photon}
+  name: energy of one photon
+  dim: M L^2 T^-2
+  unit: J
+  home: P1
 # E_i and E_ea belong to one atom, in J or eV. A value in kJ/mol is the energy times N_A.
 # The wave function \psi has no row: the text gives it no unit, and chb reads no unit with a power of -3/2.
 - symbol: E_\mathrm{i}

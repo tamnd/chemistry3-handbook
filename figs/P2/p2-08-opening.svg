@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.35pt" height="80.35pt" viewBox="0 0 370.35 80.35">
 <!-- figure p2-08-opening from figs/P2/p2-08-opening.py, function opening; fig:pro-opening -->
-<metadata id="m3-figure">{"name": "p2-08-opening", "source": "figs/P2/p2-08-opening.py", "function": "opening", "labels": ["fig:pro-opening"], "sha256": "3cc4540446eb023eb182d4433025d4864258302b7d9f90b8ce6a5b192f505517", "kind": "drawing", "alt": "Twelve cups in a row, each with the same amount of juice. From left to right: two red, two pink, three purple, one blue, two green, two yellow. Lemon juice went into the first cup, vinegar into the second, tap water into the sixth, baking soda into the eighth, washing soda into the last."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-opening", "source": "figs/P2/p2-08-opening.py", "function": "opening", "labels": ["fig:pro-opening"], "sha256": "6055fd73ddb09cb3bf77e7103eaccdb3338c656779b39862ed8194dc3db61b96", "kind": "drawing", "alt": "Twelve cups in a row, each with the same amount of juice. From left to right: two red, two pink, three purple, one blue, two green, two yellow. Lemon juice went into the first cup, vinegar into the second, tap water into the sixth, baking soda into the eighth, washing soda into the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

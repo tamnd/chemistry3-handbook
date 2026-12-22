@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="125.32pt" viewBox="0 0 377.76 125.32">
 <!-- figure p2-01-with-and-without-the-gas from figs/P2/p2-01-with-and-without-the-gas.py, function with_and_without_the_gas; fig:eqp-with-and-without-the-gas -->
-<metadata id="m3-figure">{"name": "p2-01-with-and-without-the-gas", "source": "figs/P2/p2-01-with-and-without-the-gas.py", "function": "with_and_without_the_gas", "labels": ["fig:eqp-with-and-without-the-gas"], "sha256": "65707e8183b75312c23e2a85faa84fd67968cf3b25a630737a7f433dfdbdf811", "kind": "drawing", "alt": "Four scales. An open glass: 300.0 g before and 295.0 g after, with dots of gas in the air above the glass. A thick steel vessel with a lid: 5300.0 g before, with the powders on a shelf over the water, and 5300.0 g after, with all the gas inside."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-with-and-without-the-gas", "source": "figs/P2/p2-01-with-and-without-the-gas.py", "function": "with_and_without_the_gas", "labels": ["fig:eqp-with-and-without-the-gas"], "sha256": "00ae43f3fd523fe680868550919a7add07ac1fa7cbce59f3e956fb1145d22936", "kind": "drawing", "alt": "Four scales. An open glass: 300.0 g before and 295.0 g after, with dots of gas in the air above the glass. A thick steel vessel with a lid: 5300.0 g before, with the powders on a shelf over the water, and 5300.0 g after, with all the gas inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

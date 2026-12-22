@@ -7,6 +7,8 @@ from _p2_06 import IODINE, STARCH, VITC
 
 from chb.figlib import FILL, FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 def tap(c, x, y):
     """A tap seen from the side, with its mouth at (x, y)."""

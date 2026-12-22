@@ -1,0 +1,11 @@
+{
+  "balls_highest": 13.0448,
+  "balls_lowest": -8.8745,
+  "charge": 1,
+  "command": "go run ./P1/salt-sum -lattice salt -cubes 10 -balls 8 -charge 1 -distance 282 -out DIR",
+  "distance_pm": 282,
+  "energy_kJ_per_mol": 860.99,
+  "last_cube": 1.747569,
+  "lattice": "salt",
+  "mean_of_two_cubes": 1.747564
+}

@@ -22,7 +22,7 @@ Here is the first row, with $m_0 = \qty{6.87}{mmol/L}$ of iodide in each glass. 
 | 4.351 | 153.0 and 168.1 | 160.6 | 2.71 |
 | 6.526 | 243.7 and 210.9 | 227.3 | 2.87 |
 
-From 3.263 to 6.526 mmol/L the vitamin C doubles. The wait goes from 120 s to 227 s. That is nearly twice as long. In @fig:fas-time-against-vitamin-c the five points lie near a straight line, as @eq:fas-switching-time says. The line meets the axis of $c_0$ at $0.2 \pm 0.2$ mmol/L. This would be $b_0$, so these times show no iodine molecules at the start that we could count.
+From 3.263 to 6.526 mmol/L the vitamin C doubles. The wait goes from 120 s to 227 s. That is nearly twice as long. In @fig:fas-time-against-vitamin-c the five points lie near a straight line, as @eq:fas-switching-time says. The line meets the axis of $c_0$ at $0.2 \pm 0.2$ mmol/L. This would be $b_0$, so these times show no iodine molecules at the start that we could count. That is a surprise, and the notes at the end of the chapter come back to it.
 
 ::: figure fig:fas-time-against-vitamin-c {fig=p2-06-time-against-vitamin-c width=0.8}
 Twice the vitamin C, about twice the wait. Two runs of each mixture of [@kerr2019, Table 1], with the best line through all ten times. The dashed part goes on to zero: the line misses the origin by less than its error.
@@ -131,13 +131,15 @@ The glass of the home lab with the most vitamin C, by calculation. Of its 6.8 mm
 
 Suppose that the full law is $r = k\,[\ce{I-}]^n\,[\ce{H2O2}]^p$. When the peroxide keeps its value, $k\,[\ce{H2O2}]^p$ is one constant number. Call it $k_\mathrm{s}$, and only $r = k_\mathrm{s}\,[\ce{I-}]^n$ is left. Such a $k_\mathrm{s}$ is a [pseudo rate constant]{.idx}. It is handy: too much of one substance lets you study the other one. But it is a constant only for this amount of peroxide, and for this acid.
 
-In 2025 a second paper looked at the clock with less and with more peroxide [@alsaleh2025]. Its law has the order one in iodide and the order one in peroxide. @fig:fas-two-papers shows that the two papers cover some of the same mixtures. They do not agree there.
+In 2025 one of the authors and two colleagues looked again, with less and with more peroxide [@alsaleh2025]. They take the slow step apart. An iodide ion first meets a peroxide molecule, and hypoiodous acid forms, $\ce{HOI}$. Then the $\ce{HOI}$ meets a second iodide ion and gives iodine. With a moderate amount of peroxide the first meeting is the slow one, and it needs one iodide ion and one peroxide molecule. So the law has the order one in both. Only with a great deal of peroxide, they say, does the order in iodide become two and the peroxide drop out of the law, because then the $\ce{HOI}$ often goes back. You will see in @sec:fas-back-to-the-glass how one mechanism can do both. An order belongs to a reaction *under certain conditions*.
+
+Does this make peace between the two papers? Not yet. The law of 2025 with its order one also fits the glasses with much peroxide of the second paper, and @fig:fas-two-papers shows that those are mixtures like the ones of 2019. For the same glass the two laws with their constants give times a factor of three apart.
 
 ::: figure fig:fas-two-papers {fig=p2-06-two-papers width=1}
-The recipes of [@kerr2019], of [@alsaleh2025] and of the home lab on one map. Each violet bar is a range that the paper of 2025 measured. The orders are those in iodide: the papers cover the same mixtures and do not agree. The amount of iodide counts all the iodine atoms.
+The recipes of [@kerr2019], of [@alsaleh2025] and of the home lab on one map. Each violet bar is a range that the paper of 2025 measured. The orders are those in iodide: the papers cover some of the same mixtures and fit them with different orders. The amount of iodide counts all the iodine atoms.
 :::
 
-This is not a mistake of the book. Two careful papers measured one kitchen clock and found two laws. Your glasses can take part. Halve the peroxide: with the law of 2019 as it stands, the wait stays the same, and with the law of 2025 it doubles.
+This is not a mistake of the book. Two careful papers timed one kitchen clock and fitted two laws. Your glasses can take part. Halve the peroxide: with the law of 2019 as it stands, the wait stays the same, and with the law of 2025 it doubles.
 
 ## Say it before you mix it {#sec:fas-foretell}
 

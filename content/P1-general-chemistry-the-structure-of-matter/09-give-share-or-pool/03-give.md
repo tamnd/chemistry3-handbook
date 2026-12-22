@@ -111,6 +111,14 @@ The next cubes give 1.752, 1.747 and 1.748, and then the sum stands still at 1.7
 Two ways to add up the same crystal. (a) In neutral cubes the sum settles after three or four steps. (b) In balls of whole ions it jumps, and larger balls do not help. The scales of the two graphs are different.
 :::
 
+::: simulation sim:bon-salt-sum (Cubes and balls) {sim=salt-sum}
+The program adds up the pull and the push on one ion, in cubes with cut outer ions and in balls of whole ions. It also turns the sum into the energy of one mole of the crystal, as in @ex:bon-salt. Change one thing at a time.
+
+- Make the balls larger. The sum does not calm down.
+- Give each ion two charges and keep the distance. The energy is four times as large.
+- Choose the pattern of caesium chloride, where each ion has eight neighbours. Now the cubes jump between two values, although each one is neutral. Their walls have ions of one kind only. The mean of the two values is right, 1.763, and that is hardly more than for six neighbours.
+:::
+
 ::: example ex:bon-salt (From the bill to the crystal)
 Moving the electron over costs
 $$ \qty{495.8}{kJ/mol} - \qty{348.6}{kJ/mol} = \qty{147.2}{kJ/mol}, $$
