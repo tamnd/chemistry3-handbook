@@ -1,0 +1,43 @@
+name: Fix
+description: Report an error in the text, a number or a unit, a figure, a simulation, a lab, a problem or a solution.
+title: "Fix: <label or place>"
+labels: ["kind/fix"]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The volume, the release or commit, and the place, as "P2 v0.6.0, Example 6.3" or a label.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: What is wrong. Quote the text.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix
+      description: The correct text, if you know it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of error
+      options:
+        - Chemistry
+        - Formula, equation or structure
+        - Mathematics
+        - Number, unit or constant
+        - Typing or language
+        - Translation
+        - Figure
+        - Simulation
+        - Lab or data
+        - Problem or solution
+        - Reference or citation
+        - Build or layout
+    validations:
+      required: true

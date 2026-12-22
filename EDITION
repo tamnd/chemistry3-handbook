@@ -1,0 +1,24 @@
+# The pins of this edition of the handbook (docs/plan/45-architecture.md, docs/lean.md).
+# A change of a pin is its own pull request, with the result of `chb check` against the new pin.
+
+# The formal source: the commit of chemistry3-lean that lean/book.json comes from.
+# lean/book.json is the asset book.json of the release lean_tag of chemistry3-lean.
+lean_repo: tamnd/chemistry3-lean
+lean_commit: 1689eaae782163db51ad8f9eb2afb535fada741a   # main of chemistry3-lean at the tag below
+lean_tag: v0.0.1                 # the tag of chemistry3-lean at that commit
+mathlib_tag: v4.36.0             # commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the lake-manifest of chemistry3-lean
+physlib_commit: 7d983883c51c3b2519026b9fff4a1d9d6bc44ad2   # Physlib tag v4.36.0, from the lake-manifest of chemistry3-lean
+lean_toolchain: leanprover/lean4:v4.36.0
+
+# The mathematics: the commit of math3-handbook whose roadmap.yaml has the Math 3.0 codes of the roadmap (decision P5).
+math3_repo: tamnd/math3-handbook
+math3_commit: 2b0ea2fb185e1d11bf2de9b692627979f52cbe76
+
+# The physics: the commit of physics3-handbook whose roadmap.yaml has the Physics 3.0 codes of the roadmap.
+physics3_repo: tamnd/physics3-handbook
+physics3_commit: ea406a8ccd5b5e726e0b974725e492da66cb64e7
+
+# The tooling. chb warns when its version differs from agent_version.
+agent_repo: tamnd/chemistry3-agent
+agent_version: v0.0.1            # a release tag of chemistry3-agent
+python: "3.14"                   # the Python of the figure environment, from chemistry3-agent

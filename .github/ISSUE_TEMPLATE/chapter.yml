@@ -1,0 +1,49 @@
+name: Chapter
+description: Plan or discuss one chapter of a volume.
+title: "<code> Chapter <n>: <title>"
+labels: ["kind/chapter"]
+body:
+  - type: markdown
+    attributes:
+      value: Open this issue only when a chapter needs discussion. Otherwise the line in the tracking issue of the volume is enough.
+  - type: input
+    id: volume
+    attributes:
+      label: Volume
+      description: The code and the title of the volume, as "P2 General Chemistry: Reactions and Energy".
+    validations:
+      required: true
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter
+      description: The number and the title of the chapter, as in the volume plan.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Plan
+      description: The sections with their budgets, the concepts and quantities whose home is in this chapter, and the main laws and results.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Labs, data and simulations
+      description: The home lab or the data lab with its kit or its data source, and the Go simulation with the known result that its test checks.
+  - type: textarea
+    id: lean
+    attributes:
+      label: Lean
+      description: The Lean boxes of the chapter and their declarations in chemistry3-lean, or what is still to write.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: The works to use, as keys of refs/ where they exist.
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions
+      description: What needs a decision before the writing starts.
