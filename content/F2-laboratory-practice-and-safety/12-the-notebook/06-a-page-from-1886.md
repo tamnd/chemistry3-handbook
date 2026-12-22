@@ -52,7 +52,7 @@ Do your own work first. Here is our sorting. You may differ from it in one line 
 | What I think | 7, 8, 9, 10 | 4 |
 | Date, risk, what I did, numbers | none | 0 |
 
-- **Four of eight fields are filled.** That is better than the first page of this chapter, the one that ended with "worked well". And the student did one thing that many books of today do not do. What was seen and what was concluded have two separate columns, on each page.
+- **Four of eight fields are filled.** That is better than the first page of this chapter, the one that ended with "worked well". And the student did one thing that many books of today do not do. What was seen and what was concluded have a column each.
 - **There is no *what I did*.** This surprised us. "Touch it", "suspend", "observe" are orders. They sound like a teacher or a printed book. So the first column holds the plan, and the page never says that it was done like that. We believe it, because of lines 5 and 6. But we have to guess.
 - **Line 7 stands in the wrong column.** A camera sees a needle that turns. It does not see that steel is *better*. For this one needs a piece of iron that was treated in the same way, and what it did. It may stand on the page before. On this one the thought has slipped in among the observations, and it looks like a fact there.
 - **Line 5 has a word and no number.** How strongly is "strongly"? It would have cost one more nail to write "holds a nail of 1 g, but does not lift one of 5 g". We made these numbers up.

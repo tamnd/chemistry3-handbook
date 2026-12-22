@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.25pt" height="176.47pt" viewBox="0 0 298.25 176.47">
 <!-- figure f3-08-six-ways from figs/F3/f3-08-six-ways.py, function six_ways; fig:two-six-ways -->
-<metadata id="m3-figure">{"name": "f3-08-six-ways", "source": "figs/F3/f3-08-six-ways.py", "function": "six_ways", "labels": ["fig:two-six-ways"], "sha256": "97efde8d08edfc6ce337d18e49cc52238ad64073cce9eafdcfbb753222661a66", "kind": "graph", "alt": "Six rows. Each row has two cards called nitrous oxide, two cards called ammonium nitrite, and a bar for the gap between their means. From top to bottom the gaps are 0.555, 0.355, 0.155, minus 0.155, minus 0.355 and minus 0.555 milligrams. A frame marks the second row, the real one."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-six-ways", "source": "figs/F3/f3-08-six-ways.py", "function": "six_ways", "labels": ["fig:two-six-ways"], "sha256": "43b414717837a97fbccba1cf018ff303b42d58fd060193b0d160d135e91e9208", "kind": "graph", "alt": "Six rows. Each row has two cards called nitrous oxide, two cards called ammonium nitrite, and a bar for the gap between their means. From top to bottom the gaps are 0.555, 0.355, 0.155, minus 0.155, minus 0.355 and minus 0.555 milligrams. A frame marks the second row, the real one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

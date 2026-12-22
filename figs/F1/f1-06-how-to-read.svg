@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.12pt" height="120.29pt" viewBox="0 0 260.12 120.29">
 <!-- figure f1-06-how-to-read from figs/F1/f1-06-how-to-read.py, function how_to_read; fig:var-how-to-read -->
-<metadata id="m3-figure">{"name": "f1-06-how-to-read", "source": "figs/F1/f1-06-how-to-read.py", "function": "how_to_read", "labels": ["fig:var-how-to-read"], "sha256": "8812df649164d1c9509a36272ceced25000c67eccb1ae48e7e6483af55b4bf51", "kind": "drawing", "alt": "The partial derivative of p with respect to T at constant V, equal to 4.16 millibar per kelvin. Four notes point at its parts. The p above is the height that you read. The T below is the input that you move. The V behind the bracket is the input that you hold. The number has the unit of the height over the unit of the input."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-how-to-read", "source": "figs/F1/f1-06-how-to-read.py", "function": "how_to_read", "labels": ["fig:var-how-to-read"], "sha256": "4be0aa3ecdee8545fb0276ec8e368a83c445739e35d1a0f1cf1dd85cb13829f8", "kind": "drawing", "alt": "The partial derivative of p with respect to T at constant V, equal to 4.16 millibar per kelvin. Four notes point at its parts. The p above is the height that you read. The T below is the input that you move. The V behind the bracket is the input that you hold. The number has the unit of the height over the unit of the input."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

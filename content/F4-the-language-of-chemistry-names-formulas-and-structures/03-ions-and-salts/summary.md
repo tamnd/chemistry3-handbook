@@ -14,7 +14,7 @@ Three plans for a name. They differ in one point: who tells you how many atoms o
 - *The Roman numeral.* It is the oxidation number of the metal. You write it when the metal has more than one common ion, and it never counts atoms.
 - *The account of electrons.* Four rules give an oxidation number for each atom, and the sum is the charge of the whole. For an ion of one atom it is the charge. In a molecule or in permanganate it is a number on paper, and still a good one for a name.
 - *Hydrates.* Some crystals hold water in fixed places and in a fixed ratio. The raised dot means "together with", so the water adds to the mass. A loss of mass on heating gives you the count.
-- *Molecules.* No charges fix the ratio of two non-metals, so the name must count: mono, di, tri. You never divide such a formula.
+- *Molecules.* No charges fix the ratio of two nonmetals, so the name must count: mono, di, tri. You never divide such a formula.
 - *Acids.* From -ate comes -ic, from -ite comes -ous, and from -ide comes hydro- with -ic. The charge of the ion is the number of hydrogens.
 
 ## The formulas and their limits

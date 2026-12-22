@@ -1,1 +1,0 @@
-- Fixed: F3 Chapter 9, home lab: a bow in the residuals of the syringe does not come from an eye that is kept at one height. That error changes evenly from mark to mark and hides in the slope. The line now names the barrel, and says what the eye does.

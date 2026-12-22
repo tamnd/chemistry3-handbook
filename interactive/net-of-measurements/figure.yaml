@@ -1,0 +1,49 @@
+# F3, chapter 13. A small adjustment of constants. All numbers are distances from the values of today in parts in a thousand million (ppb).
+# The silicon balls give N_A; four balances give h = -13 with u = 7 (joined from data/F3/bartl-2017). The product N_A h is known, so
+# the change of h is the opposite of the change of N_A, and e goes with the square root of h. The still picture is
+# figs/F3/f3-13-net-of-measurements.py.
+inputs:
+  - key: balls
+    label: {en: "The balls say, parts in a thousand million", vi: "Kết quả từ quả cầu, phần tỉ"}
+    min: -40
+    max: 40
+    step: 1
+    start: -23
+  - key: u
+    label: {en: "Uncertainty of the balls", vi: "Độ không đảm bảo của quả cầu"}
+    min: 2
+    max: 30
+    step: 1
+    start: 9
+readout:
+  - key: na
+    label: {en: "Avogadro constant moves by", vi: "Hằng số Avogadro lệch"}
+    unit: "ppb"
+    digits: 1
+  - key: h
+    label: {en: "Planck constant moves by", vi: "Hằng số Planck lệch"}
+    unit: "ppb"
+    digits: 1
+  - key: e
+    label: {en: "elementary charge moves by", vi: "Điện tích nguyên tố lệch"}
+    unit: "ppb"
+    digits: 1
+say:
+  balls:
+    en: "The balls are surer than the balances, so they have more votes. All three constants follow them."
+    vi: "Quả cầu có độ không đảm bảo nhỏ hơn cân, nên có nhiều phiếu hơn. Cả ba hằng số đi theo quả cầu."
+  balances:
+    en: "The balances are surer, so the rings stay close to what they say."
+    vi: "Cân có độ không đảm bảo nhỏ hơn, nên các vòng tròn ở gần kết quả của cân."
+  even:
+    en: "Balls and balances have the same number of votes. The rings are half-way."
+    vi: "Quả cầu và cân có số phiếu bằng nhau. Các vòng tròn nằm chính giữa."
+# By hand: votes 1/81 and 1/49. N_A = (-23/81 + 13/49) / (1/81 + 1/49) = (-23*49 + 13*81) / 130 = -74/130 = -0.569.
+# With u = 7 the mean of -23 and +13 is -5. With balls = 40 and u = 2: (40/4 + 13/49) / (1/4 + 1/49) = 37.962.
+checks:
+  - in: {balls: -23, u: 9}
+    out: {na: -0.56923076923077, h: 0.56923076923077, e: 0.284615384615385, say: balances}
+  - in: {balls: -23, u: 7}
+    out: {na: -5, h: 5, e: 2.5, say: even}
+  - in: {balls: 40, u: 2}
+    out: {na: 37.96226415094339, h: -37.96226415094339, e: -18.981132075471695, say: balls}

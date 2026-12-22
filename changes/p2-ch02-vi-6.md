@@ -1,0 +1,1 @@
+- Added: the problems, solutions, summary and notes of Chapter 2 of "Reactions and Energy" in Vietnamese. The chapter is now complete in Vietnamese.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.71pt" height="135.88pt" viewBox="0 0 371.71 135.88">
 <!-- figure f3-08-fillings-by-date from figs/F3/f3-08-fillings-by-date.py, function fillings_by_date; fig:two-fillings-by-date -->
-<metadata id="m3-figure">{"name": "f3-08-fillings-by-date", "source": "figs/F3/f3-08-fillings-by-date.py", "function": "fillings_by_date", "labels": ["fig:two-fillings-by-date"], "sha256": "7c725e903d56758ec42c8c15946ab5a84dbc71af67a05ea368f50b81c03adac5", "kind": "graph", "alt": "The masses of fifteen fillings from the end of November 1893 to the first of February 1894. Four fillings from compounds lie near 2.300 grams, then four from air near 2.310, then four from compounds near 2.299, then three from air near 2.310."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-fillings-by-date", "source": "figs/F3/f3-08-fillings-by-date.py", "function": "fillings_by_date", "labels": ["fig:two-fillings-by-date"], "sha256": "af9cb5091911703eec433ab80dcd76ea1c5a8b9a415db3b1ca8d7ae64e3f63cf", "kind": "graph", "alt": "The masses of fifteen fillings from the end of November 1893 to the first of February 1894. Four fillings from compounds lie near 2.300 grams, then four from air near 2.310, then four from compounds near 2.299, then three from air near 2.310."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

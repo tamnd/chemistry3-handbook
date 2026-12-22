@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/exercises.md
-source_hash: 04715e46
+source_hash: 06b39d4a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Bạn ấy đã kiểm tra từng nguyên tử hai lần. Lỗi ở đâu? Hãy 
 :::
 
 ::: exercise exr:eqp-unknown-gas {level=2 kind=data}
-Một cái lọ đã mất nhãn. Trong lọ là một thứ bột trắng, có thể là calcium carbonate (canxi cacbonat), sodium carbonate (natri cacbonat) hoặc potassium carbonate (kali cacbonat). Bạn khuấy từ 1 đến 5 g bột vào 100 mL nước có nhiều acid, và mỗi lần đều ghi lại độ hao khối lượng (@fig:eqp-problem-unknown-gas).
+Một cái lọ trong phòng thí nghiệm đã mất nhãn. Trong lọ là một thứ bột trắng, và danh sách của kệ ghi rằng đó là calcium carbonate (canxi cacbonat), sodium carbonate (natri cacbonat) hoặc potassium carbonate (kali cacbonat). Một nhà hoá học làm việc trong tủ hút, đeo kính bảo hộ và găng tay. Chị khuấy từ 1 đến 5 g bột vào 100 mL nước có nhiều acid, và mỗi lần đều ghi lại độ hao khối lượng (@fig:eqp-problem-unknown-gas). Đây là một bài tính trên giấy. Ở nhà, không bao giờ cho bột không có nhãn gặp acid, vì có những thứ bột trắng khi đó sinh ra khí độc.
 
 | bột (g) | 1,00 | 2,00 | 3,00 | 4,00 | 5,00 |
 | --- | --- | --- | --- | --- | --- |

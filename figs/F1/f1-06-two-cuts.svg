@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.95pt" height="224.03pt" viewBox="0 0 283.95 224.03">
 <!-- figure f1-06-two-cuts from figs/F1/f1-06-two-cuts.py, function two_cuts; fig:var-two-cuts -->
-<metadata id="m3-figure">{"name": "f1-06-two-cuts", "source": "figs/F1/f1-06-two-cuts.py", "function": "two_cuts", "labels": ["fig:var-two-cuts"], "sha256": "2cda76ef35a726f9a71c2165b35642d33759034322fc67504f557bb138daba84", "kind": "graph", "alt": "The sheet of the pressure over temperature and volume, with two upright cuts. The cut at a volume of 20 litres has a straight upper edge that rises with the temperature. The cut at 300 kelvin has a bent upper edge that falls with the volume. The two edges cross at the point 300 kelvin and 20 litres."}</metadata>
+<metadata id="m3-figure">{"name": "f1-06-two-cuts", "source": "figs/F1/f1-06-two-cuts.py", "function": "two_cuts", "labels": ["fig:var-two-cuts"], "sha256": "0689abe3a393171f1d0baa4cc0379d117ce549134d0904dcead3c0b8bf51c12d", "kind": "graph", "alt": "The sheet of the pressure over temperature and volume, with two upright cuts. The cut at a volume of 20 litres has a straight upper edge that rises with the temperature. The cut at 300 kelvin has a bent upper edge that falls with the volume. The two edges cross at the point 300 kelvin and 20 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

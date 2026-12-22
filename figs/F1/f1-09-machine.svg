@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.63pt" height="116.33pt" viewBox="0 0 376.63 116.33">
 <!-- figure f1-09-machine from figs/F1/f1-09-machine.py, function machine; fig:eig-machine -->
-<metadata id="m3-figure">{"name": "f1-09-machine", "source": "figs/F1/f1-09-machine.py", "function": "machine", "labels": ["fig:eig-machine"], "sha256": "c3eee595e0f2d285880d61ab80975ae362b1b831e46b0fd9386d5f3d35e73445", "kind": "drawing", "alt": "Left: squared paper with alpha to the right and beta up. An arrow goes to 100, 50, made of a blue step of 100 and a red-brown step of 50. Middle: a box with the matrix 0.80, 0.11, 0.20, 0.89. Right: the blue step now ends at 80, 20, the red-brown step adds 5.5, 44.5, and the sum is 85.5, 64.5."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-machine", "source": "figs/F1/f1-09-machine.py", "function": "machine", "labels": ["fig:eig-machine"], "sha256": "44c087d0a32bda5e637beb6eca6e00fd6573f8d891c29e35fdab473b50d8b902", "kind": "drawing", "alt": "Left: squared paper with alpha to the right and beta up. An arrow goes to 100, 50, made of a blue step of 100 and a red-brown step of 50. Middle: a box with the matrix 0.80, 0.11, 0.20, 0.89. Right: the blue step now ends at 80, 20, the red-brown step adds 5.5, 44.5, and the sum is 85.5, 64.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

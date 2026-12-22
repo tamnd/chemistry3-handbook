@@ -1,0 +1,43 @@
+# F3, chapter 11. The six values and standard uncertainties of NIST TN 1900, Exhibit 13. The slider adds one extra scatter to each of them,
+# as squares. The still picture is figs/F3/f3-11-extra-scatter.py.
+inputs:
+  - key: extra
+    label: {en: "Extra scatter for each institute", vi: "Độ tản thêm cho mỗi viện"}
+    unit: "µg/kg"
+    min: 0
+    max: 3
+    step: 0.1
+    start: 0
+readout:
+  - key: value
+    label: {en: "weighted mean", vi: "trung bình có trọng số"}
+    unit: "µg/kg"
+    digits: 1
+  - key: sure
+    label: {en: "its uncertainty", vi: "độ không đảm bảo của nó"}
+    unit: "µg/kg"
+    digits: 2
+  - key: chi
+    label: {en: "chi squared (5 is expected)", vi: "khi bình phương (mong đợi 5)"}
+    digits: 1
+  - key: most
+    label: {en: "votes of NIST, of 100", vi: "số phiếu của NIST, trên 100"}
+    digits: 0
+say:
+  short:
+    en: "The bars are too short. The values scatter more than they allow."
+    vi: "Các vạch quá ngắn. Các giá trị tản nhiều hơn mức chúng cho phép."
+  fit:
+    en: "Now the bars fit the scatter of the six values."
+    vi: "Bây giờ các vạch khớp với độ tản của sáu giá trị."
+  long:
+    en: "The bars are longer than they need to be."
+    vi: "Các vạch dài hơn mức cần thiết."
+# By hand. Without extra: the weights 0.943, 2.100, 1.452, 11.891, 6.250 and 6.925 add up to 29.56, the mean is 33.30, 1/sqrt(29.56) =
+# 0.184, chi squared 68.2, and NIST has 11.891/29.56 = 0.40. With 1.4 each square grows by 1.96: the weights add up to 2.555, the
+# uncertainty is 0.626 and chi squared 5.03. With 3 the squares lie between 9.08 and 10.06, and the mean is near the plain one, 33.64.
+checks:
+  - in: {extra: 0}
+    out: {value: 33.3, sure: 0.18, chi: 68.2, most: 40, say: short}
+  - in: {extra: 1.4}
+    out: {value: 33.6, sure: 0.63, chi: 5.0, most: 19, say: fit}

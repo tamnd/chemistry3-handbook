@@ -100,6 +100,58 @@ assert (f"{100 * SHARE:.2f}", f"{100 * U_SHARE:.2f}", f"{100 * IN_AIR:.2f}") == 
 assert f"{(IN_AIR - SHARE) / U_SHARE:.1f}" == "1.9"
 
 
+# ------------------------------------------------------------------------------------------- Student's curve and the F curve
+def _share(a, b, x):
+    """The incomplete beta function, by its continued fraction."""
+    if x <= 0 or x >= 1:
+        return float(x > 0)
+    if x > (a + 1) / (a + b + 2):
+        return 1 - _share(b, a, 1 - x)
+    front = math.exp(math.lgamma(a + b) - math.lgamma(a) - math.lgamma(b) + a * math.log(x) + b * math.log(1 - x)) / a
+    c, d = 1.0, 1 / (1 - (a + b) * x / (a + 1))
+    h = d
+    for m in range(1, 400):
+        for k in (m * (b - m) * x / ((a + 2 * m - 1) * (a + 2 * m)), -(a + m) * (a + b + m) * x / ((a + 2 * m) * (a + 2 * m + 1))):
+            d = 1 / (1 + k * d)
+            c = 1 + k / c
+            h *= c * d
+    return front * h
+
+
+def p_of_t(t, nu):
+    """The chance of a ratio beyond t, to either side, with nu degrees of freedom."""
+    return _share(nu / 2, 0.5, nu / (nu + t * t))
+
+
+def p_of_f(f, top, below):
+    """The chance of a ratio of two squares above f."""
+    return _share(below / 2, top / 2, below / (below + top * f))
+
+
+def limit_of_t(p, nu):
+    """The t that has the chance p."""
+    low, high = 0.0, 1e4
+    for _ in range(80):
+        middle = (low + high) / 2
+        low, high = (middle, high) if p_of_t(middle, nu) > p else (low, middle)
+    return low
+
+
+# The tables of the NIST/SEMATECH e-Handbook (refs/nistttable.yaml, refs/nistftable.yaml).
+for _nu, _row in ((3, "2.353 3.182 4.541 5.841 10.215"), (9, "1.833 2.262 2.821 3.250 4.297"), (18, "1.734 2.101 2.552 2.878 3.610")):
+    assert " ".join(f"{limit_of_t(p, _nu):.3f}" for p in (0.10, 0.05, 0.02, 0.01, 0.002)) == _row
+assert abs(p_of_f(8.260, 7, 6) - 0.01) < 1e-5 and abs(p_of_f(4.207, 7, 6) - 0.05) < 1e-4 and abs(p_of_t(3.250, 9) - 0.01) < 1e-5
+
+
+def freedom(a, b):
+    """The degrees of freedom of Welch and Satterthwaite."""
+    x, y = of_mean(a) ** 2, of_mean(b) ** 2
+    return (x + y) ** 2 / (x * x / (len(a) - 1) + y * y / (len(b) - 1))
+
+
+assert f"{freedom(COMPOUNDS, FROM_AIR):.1f}" == "7.2" and p_of_t(GLOBE_T, freedom(COMPOUNDS, FROM_AIR)) < 1.2e-7
+
+
 # --------------------------------------------------------------------------------------------------------------- drawing
 def globe(c, x, y, r, fill, tap=True):
     """A glass globe with a neck and a tap; (x, y) is the centre of the globe."""

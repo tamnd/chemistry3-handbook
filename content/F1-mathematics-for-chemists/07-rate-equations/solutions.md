@@ -43,3 +43,11 @@ title: Solutions
 4. The slope of B is small compared with the gain and the loss, but it is not zero. B falls together with A, because $[\mathrm{B}] \approx (k_1/k_2)[\mathrm{A}]$. Where the slope is exactly zero, B has its top, and that is one instant.
 5. No. The mean time is the sum $1/k_1 + 1/k_2$, and the sum does not know the order. Even the whole curve of C would not tell her. She has to look at B: with the slow step first there is little of it, and with the slow step last there is much.
 :::
+
+::: answer chk:meet-the-data
+1. The smaller one, because the slower exponential is the last one left. Whether the smaller one is $k_1$ or $k_2$ you cannot say.
+2. $k_1 = 0.05$ and $k_2 = 0.4$ per minute. By @der:req-swap the activity is the same at every time.
+3. A curve can pass far above some points and far below others, and the mean of the differences is still zero. The squares cannot cancel. The mean of the differences tells you something else: whether the curve lies too high or too low as a whole.
+4. Perhaps neither. Six readings that end after five hours do not fix the slow constant, and both pairs lie in the same long valley. They need readings of the late hours, where only the slow exponential is left.
+5. Yes. The amount of B at the top depends on the order. With the slow step first it is small, and with the fast step first it is large. By @eq:req-top and @ex:req-table the ratio of the constants fixes the height.
+:::

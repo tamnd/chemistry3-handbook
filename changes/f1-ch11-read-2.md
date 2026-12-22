@@ -1,1 +1,0 @@
-- Fixed: F1 Chapter 11 has the pH 7.42 for 34 free ions, and says about the missed flashes what the paper of 1910 says.

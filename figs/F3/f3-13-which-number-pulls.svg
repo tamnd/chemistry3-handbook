@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.28pt" height="121.2pt" viewBox="0 0 363.28 121.2">
 <!-- figure f3-13-which-number-pulls from figs/F3/f3-13-which-number-pulls.py, function which_number_pulls; fig:con-which-number-pulls -->
-<metadata id="m3-figure">{"name": "f3-13-which-number-pulls", "source": "figs/F3/f3-13-which-number-pulls.py", "function": "which_number_pulls", "labels": ["fig:con-which-number-pulls"], "sha256": "b85ee2d6910c36fc6c4db8e6ccc26b1dfe445056758583af4cf5ed935cf98020", "kind": "graph", "alt": "Four bars on an axis from minus 3 to plus 3 parts in a million. The width of the ball goes to plus 3, the edge of the cell to minus 3, the mass to minus 1 and the molar mass to plus 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-which-number-pulls", "source": "figs/F3/f3-13-which-number-pulls.py", "function": "which_number_pulls", "labels": ["fig:con-which-number-pulls"], "sha256": "20c52d1841b2ff7724fb858953f7ed51e006afda3d47abe75da14d2ef14786d6", "kind": "graph", "alt": "Four bars on an axis from minus 3 to plus 3 parts in a million. The width of the ball goes to plus 3, the edge of the cell to minus 3, the mass to minus 1 and the molar mass to plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

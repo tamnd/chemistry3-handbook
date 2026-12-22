@@ -1,1 +1,0 @@
-- Added: section 5, the home lab and the data lab of P2 Chapter 1 in Vietnamese.

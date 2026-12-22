@@ -170,7 +170,7 @@ In three minutes you expect 30, and 42 is $12/\sqrt{30} = 2.2$ spreads above. Ad
 ::: solution exr:cha-two-levels
 1. At 300 K $RT$ is 2.494 kJ/mol, and $\mathrm{e}^{-10/2.494} = \mathrm{e}^{-4.01} = 0.018$. At 600 K it is $\mathrm{e}^{-2.005} = 0.135$.
 2. $\sqrt{0.0182} = 0.135$. Twice the temperature halves the exponent, and half the exponent is the square root.
-3. $E/(RT) = \ln 2$ gives $T = 10{,}000/(8.314 \times 0.693) = \qty{1735}{K}$. The ratio comes closer and closer to one when it gets hotter, and it never passes it.
+3. $E/(RT) = \ln 2$ gives $T = 10{,}000/(8.314 \times 0.6931) = \qty{1735}{K}$. The ratio comes closer and closer to one when it gets hotter, and it never passes it.
 4. The number of molecules in the upper shape is not in proportion to $T$. From 300 K to 600 K it grows from 1.8 % to 11.9 % of all, by a factor of nearly seven.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="149.12pt" viewBox="0 0 377.47 149.12">
 <!-- figure f3-08-cards-with-weights from figs/F3/f3-08-cards-with-weights.py, function cards_with_weights; fig:two-cards-with-weights -->
-<metadata id="m3-figure">{"name": "f3-08-cards-with-weights", "source": "figs/F3/f3-08-cards-with-weights.py", "function": "cards_with_weights", "labels": ["fig:two-cards-with-weights"], "sha256": "b601d665adad7cd2fa13fa0a044b0a406b2c71f26eff4aaf256ccad4ba59620c", "kind": "drawing", "alt": "Two rows of fifteen cards, each split into eight cards called compounds and seven cards called air. In the upper row all light cards lie on the left and all heavy cards on the right, and the gap is 10.6 milligrams. In the lower row light and heavy cards are mixed, and the gap is -0.2 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-cards-with-weights", "source": "figs/F3/f3-08-cards-with-weights.py", "function": "cards_with_weights", "labels": ["fig:two-cards-with-weights"], "sha256": "cd4d718ff22f470c37b2b4a594769e141f0988318597b1b0d451fbfab87a1530", "kind": "drawing", "alt": "Two rows of fifteen cards, each split into eight cards called compounds and seven cards called air. In the upper row all light cards lie on the left and all heavy cards on the right, and the gap is 10.6 milligrams. In the lower row light and heavy cards are mixed, and the gap is -0.2 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

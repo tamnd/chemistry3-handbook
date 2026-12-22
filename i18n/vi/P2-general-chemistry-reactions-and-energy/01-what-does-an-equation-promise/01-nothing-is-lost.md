@@ -1,7 +1,7 @@
 ---
 title: Không có gì mất đi
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/01-nothing-is-lost.md
-source_hash: ca84cdbd
+source_hash: 63ea0e15
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Một sự việc, ba cách nhìn. (a) Cái cốc sau 10 s, với số chỉ tí
 :::
 
 ::: check chk:nothing-is-lost
-1. Bạn đốt một cây nến trên cân nhà bếp, và số chỉ giảm. Có phải khối lượng mất đi không? Bạn phải cân thêm những gì để chứng tỏ câu trả lời?
+1. Một cây nến cháy trên cân nhà bếp, và số chỉ giảm. Có phải khối lượng mất đi không? Bạn phải cân thêm những gì để chứng tỏ câu trả lời?
 2. Bạn để một chiếc đinh sắt trong không khí ẩm, và nó gỉ. Chiếc đinh cùng lớp gỉ nặng hơn, nhẹ hơn hay vẫn như trước? Vì sao?
 3. Trong @fig:eqp-before-after-count, mỗi vế có bao nhiêu nguyên tử khi mười $\ce{H+}$ và mười $\ce{HCO3-}$ phản ứng?
 4. Một người bạn lấy 5,0 g baking soda và đủ citric acid. Có bao nhiêu carbon dioxide tạo thành?

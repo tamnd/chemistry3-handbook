@@ -1,7 +1,7 @@
 /* F4, chapter 11: the two hands of carvone. The places are those of structures/carvone-r.yaml, a calculated shape, turned as
    in figs/F4/f4-11-carvone-pair.py and with the middle of the C and O atoms at zero. The right molecule is its mirror image. */
 chbFigure("carvone-pair", (function () {
-  var S = chbSpace, W = 440, H = 224, SCALE = 22;
+  var S = chbSpace, W = 440, H = 224, SCALE = 20;
   var R = { atoms: [
     ["C", 3.189, -1.224, -0.733], ["C", 1.844, -0.755, -0.278], ["C", 1.125, -1.353, 0.686],
     ["C", -0.247, -0.922, 1.12], ["C", -0.943, -0.015, 0.086], ["C", 0.031, 1.079, -0.371],
@@ -55,7 +55,7 @@ chbFigure("carvone-pair", (function () {
       var two = stand(v), out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', o = { turn: 0, tilt: 0, cy: 100, scale: SCALE };
       function name(x, letter) { return '<text class="lab" x="' + x + '" y="' + (H - 8) + '" text-anchor="middle">(<tspan class="it">' + letter + "</tspan>)-carvone</text>"; }
       if (v.show === 3) {
-        o = Object.assign(o, { cx: W / 2, scale: 32 });
+        o = Object.assign(o, { cx: W / 2, cy: H / 2, scale: 27 });
         return out + S.paint(S.molecule(skeleton(two[0]), o, t.f2).concat(S.molecule(skeleton(two[1]), Object.assign({ ghost: true }, o), t.f2)));
       }
       if (v.show === 1) out += '<rect x="217" y="12" width="6" height="184" fill="currentColor" fill-opacity="0.2"/><text class="num" x="220" y="' + (H - 8) + '" text-anchor="middle">' + (t.lang === "vi" ? "gương" : "mirror") + "</text>";

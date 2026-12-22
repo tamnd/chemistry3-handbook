@@ -17,7 +17,7 @@ chbFigure("peroxide-3d", (function () {
     model: function (v) { return { seen: seen(v), say: Math.abs(v.turn) === 90 && v.tilt === 0 ? "along" : "side" }; },
     draw: function (v, m, t) {
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
-        S.paint(S.molecule(MOL, { turn: v.turn, tilt: v.tilt, cx: 200, cy: 118, scale: 84 }, t.f2));
+        S.paint(S.molecule(MOL, { turn: v.turn, tilt: v.tilt, cx: 200, cy: 110, scale: 69 }, t.f2));
     },
   };
 })());
