@@ -949,6 +949,21 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: entropy of mixing
+    vi: entropy trộn lẫn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Gibbs energy of formation
+    vi: năng lượng Gibbs tạo thành
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turning temperature
+    vi: nhiệt độ đổi chiều
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
