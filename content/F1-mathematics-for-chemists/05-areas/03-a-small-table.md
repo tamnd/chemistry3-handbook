@@ -36,7 +36,7 @@ The card of Chapter 4, read backwards. Test each line: the slope of the middle c
 
 Look at the card once more. Which formula has the slope $1/x$? The natural logarithm has it.
 
-::: derivation der:are-log (The area under $1/x$)
+::: derivation der:are-log (The area under $1/x$) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 The slope of $\ln x$ is $1/x$ for each positive $x$. So by @eq:are-ends, for $a$ and $b$ that are both positive,
 $$ \int_a^b \frac{\mathrm{d}x}{x} = \ln b - \ln a. $$
 A difference of logarithms is the logarithm of the quotient:
@@ -69,6 +69,10 @@ $$ w = -\int_{V_1}^{V_2} \frac{nRT}{V}\,\mathrm{d}V. $$
 $$ w = -nRT \int_{V_1}^{V_2} \frac{\mathrm{d}V}{V}. $$
 5. The rest is @eq:are-log:
 $$ w = -nRT \ln\frac{V_2}{V_1}. $$ {#eq:are-work}
+:::
+
+::: lean der:are-work
+**A computer checked this.** Lean checked steps 3 to 5. If $pV = nRT$ at each volume on the way, then the integral has the value of @eq:are-work, also when the gas is pressed together. Steps 1 and 2 went in as they are. If you take the weights off all at once, the pressure outside is not that of the gas, and the statement says nothing about the work.
 :::
 
 ::: example ex:are-work (From 10 L to 20 L)

@@ -22,7 +22,7 @@ The air of Mauna Loa as a trend plus a season. The heights add in each month, an
 
 From May to September 2025 the season by itself falls at 19.3 ppm per year. The trend rises at 2.8 in the same months. Together that is $-19.3 + 2.8 = -16.5$ ppm per year, the slope of the first friend. The two slopes add.
 
-::: derivation der:slo-sum (The slope of a sum)
+::: derivation der:slo-sum (The slope of a sum) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 Let a quantity $s$ be the sum of $f$ and $g$. In a step $\Delta x$ the first part changes by $\Delta f$ and the second by $\Delta g$. The sum changes by both:
 <!-- chb:allow U003 f, g, x and n are any quantities here, not the symbols of physics -->
 $$ \Delta s = \Delta f + \Delta g. $$
@@ -44,7 +44,7 @@ Draw the amount as the area of a rectangle, with $V$ along the ground and $c$ as
 The amount of a dissolved substance is an area. It grows by a strip for the new volume, by a strip for the higher concentration, and by a corner that is much smaller than both when the steps are small.
 :::
 
-::: derivation der:slo-product (The slope of a product)
+::: derivation der:slo-product (The slope of a product) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 The new area minus the old one is
 $$ \Delta n = c\,\Delta V + V\,\Delta c + \Delta c\,\Delta V. $$
 Divide by the step of the time, $\Delta t$:
@@ -84,7 +84,7 @@ One minute moves the angle, and the angle stands for sugar. The two slopes are m
 
 For each minute there are $-0.17$ degrees, and for each degree 1.53 percent. So for each minute there are $-0.17 \times 1.53 = -0.26$ percent of the sugar that was there at the start. The degrees cancel. You do the same when you change money twice.
 
-::: derivation der:slo-chain (A function inside a function)
+::: derivation der:slo-chain (A function inside a function) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 Let $y$ depend on $u$, and let $u$ depend on $x$. For a small step in $x$, write the mean slope with $\Delta u$ below and above the line:
 $$ \frac{\Delta y}{\Delta x} = \frac{\Delta y}{\Delta u} \cdot \frac{\Delta u}{\Delta x}. $$
 This is only a fraction that has been extended. When $\Delta x$ gets small, $\Delta u$ gets small as well, and each factor goes to its own slope:
@@ -114,7 +114,7 @@ With 2 the slope is about 0.69 times the height, and with 3 it is about 1.10 tim
 Three powers with their tangents at the height 1. The dashed line has the slope 1. The curve of $2^x$ is flatter there, the curve of $3^x$ is steeper, and for $\mathrm{e}^x$ the dashed line is the tangent.
 :::
 
-::: derivation der:slo-exp (The slope of $\mathrm{e}^x$)
+::: derivation der:slo-exp (The slope of $\mathrm{e}^x$) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 Write the mean slope and take the common factor out:
 $$ \frac{\mathrm{e}^{x+\Delta x} - \mathrm{e}^x}{\Delta x} = \mathrm{e}^x \cdot \frac{\mathrm{e}^{\Delta x} - 1}{\Delta x}. $$
 The number $\mathrm{e}$ is chosen so that the last factor goes to 1 when $\Delta x$ goes to 0. What stays is
@@ -162,7 +162,7 @@ The logarithm is $\mathrm{e}^x$ read backward. If $y = \ln x$, then $x = \mathrm
 Left: $x = \mathrm{e}^y$ has the slope 2.72 at the height 2.72. Right: the axes are exchanged. The same triangle lies on its side, and the slope of $\ln x$ at 2.72 is $1/2.72$.
 :::
 
-::: derivation der:slo-ln (The slope of $\ln x$)
+::: derivation der:slo-ln (The slope of $\ln x$) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 For $x = \mathrm{e}^y$ the slope against $y$ is the height, by @eq:slo-exp:
 $$ \frac{\mathrm{d}x}{\mathrm{d}y} = \mathrm{e}^y = x. $$
 Exchange the axes, and rise over run becomes run over rise:
@@ -176,6 +176,10 @@ The outer slope is $1/c$, and the inner one is the rate of change of $c$. The ch
 <!-- chb:allow U004 the logarithm takes the pure number of c; the text says why the unit does not matter for the slope -->
 $$ \frac{\mathrm{d}\ln c}{\mathrm{d}t} = \frac{1}{c}\,\frac{\mathrm{d}c}{\mathrm{d}t}. $$ {#eq:slo-relative}
 Inside the logarithm stands the pure number of the concentration, divided by its unit. The unit is a fixed factor. It adds a fixed number to the logarithm and nothing to the slope.
+:::
+
+::: lean der:slo-relative
+**A computer checked this.** Lean checked @eq:slo-relative for each concentration that is above zero and has a slope at the time $t$. It divided the concentration by a unit first, and the unit is gone from the result. At the concentration zero there is no logarithm, and the statement says nothing.
 :::
 
 The right side is the change divided by what is there: the *share* that is lost in each second. So the slope of a logarithm is a relative rate. For the technetium it is $-k$ at all times. The curve of $N$ gets flatter and flatter, while $\ln N$ is a straight line. This is why chemists plot logarithms.

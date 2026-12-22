@@ -36,6 +36,10 @@ Take the root and sort:
 $$ \frac{y}{(1-y)^2} = 0.325\,p\,\sqrt{K}. $$ {#eq:far-ammonia-part}
 :::
 
+::: lean der:far-ammonia
+**A computer checked this.** Lean checked that the part $y$ fits the constant exactly when it fits @eq:far-ammonia-part, with the exact number $\sqrt{27}/16$ in the place of 0.325. It also checked that the left side of this equation grows with $y$. So each pressure has one part $y$ at most, and more pressure gives more ammonia. Lean took the gases as ideal, and it did not check how far they are from it.
+:::
+
 This is a quadratic equation for $y$. At 25 °C and 1 bar the right side is 247, and $y = 0.94$. Nearly all of the gas would become ammonia. At 450 °C and 1 bar it is 0.0044, and $y$ is 0.4 percent. A chemist who heats the two gases at normal pressure finds next to nothing.
 
 How good is the 0.4 percent? In 1923 Alfred Larson and Richard Dodge led the gases over a catalyst at 450 °C until nothing changed, and they came from both sides [@larson1923]. At 10 atm they found 2.04 percent of ammonia. From this $K = 4.2\times10^{-5}$, about four times *smaller* than ours. Here the line of @eq:far-line is too simple. Over 425 degrees $\Delta H^\circ$ does not stay constant, because the heat capacity of ammonia is not that of its elements. With the heat capacities of the table the computed value becomes $3.6\times10^{-5}$, close to the measurement. From here on we use the measured values. The data lab of this chapter works with them. @fig:far-ammonia-share puts three vessels side by side. In the cold one nearly all is ammonia, and in the hot one next to nothing. The third is as hot as the second, but it stands under 200 bar. Keep it in mind.

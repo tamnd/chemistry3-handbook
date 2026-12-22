@@ -90,7 +90,7 @@ Five strips have six readings. If you add up all readings and multiply by the wi
 
 ## The area of a peak {#sec:are-peak}
 
-::: definition def:are-peak-area (Peak area)
+::: definition def:are-peak-area (Peak area) {lean="none: a definition, with nothing to prove"}
 The **peak area** is the area between the signal and the line that the signal would have without the substance. This line is the [baseline]{.idx}.
 :::
 
@@ -127,6 +127,10 @@ $$ A = h\,\sigma \int \mathrm{e}^{-x^2/2}\,\mathrm{d}x. $$
 2. The integral goes over the whole bell. It has no unit, and it is the same number for every bell in the world. By @rem:are-no-formula no formula leads to it from two ends. But you know it already, since the readings of peak A are this bell times 100 mV. Their sum is 250.6 mV, so the number is about 2.506.
 3. For the *whole* bell there is an exact value, $\sqrt{2\pi} = 2.5066$. A proof needs areas over a plane, and volume math3:N2 has it. So
 $$ A = \sqrt{2\pi}\;h\,\sigma \approx 2.507\,h\,\sigma. $$ {#eq:are-gauss}
+:::
+
+::: lean der:are-gauss
+**A computer checked this.** Lean checked the exact value $\sqrt{2\pi}\,h\,\sigma$ for each height, each place of the top and each $\sigma$ above zero. For this chapter it also checked @der:are-trapezoid for a parabola, and @der:are-simpson for each curve up to the third power. That the peak of an instrument has the form of a bell is not a part of the proof.
 :::
 
 On paper you do not see $\sigma$. You can measure the width at half the height, $w$. At this place $\mathrm{e}^{-x^2/2} = 1/2$, so $x^2 = 2\ln 2$ and $x = 1.177$ to each side. The width is $w = 2.355\,\sigma$, and with @eq:are-gauss

@@ -31,6 +31,10 @@ We use only the direction of each difference and not its size.
 $$ P = \frac{2 \cdot 325\,374\,515}{2^{46}} = 9.2\times10^{-6}. $$ {#eq:tru-signs}
 :::
 
+::: lean der:tru-signs
+**A computer checked this.** Lean counted the rows. Of all rows of 46 signs, $2 \cdot 325\,374\,515$ have 8 ups or fewer, or 38 ups or more. This is less than one row in 100 000. That each row is equally likely went in as it is. It is what we mean by "nothing changed", and the count puts it to the test.
+:::
+
 That is about once in 108 000 rods. @fig:tru-forty-six-tosses shows how far out the rod lies. Chance could do it, but nobody would bet on it. So we give up the idea that nothing changed.
 
 ::: figure fig:tru-forty-six-tosses {fig=f3-04-forty-six-tosses width=0.85}
@@ -96,7 +100,7 @@ Do not be annoyed. The second weighing of A is what you needed. If the zero walk
 Weigh A, then B, then A again. The line leads through the two values of A and shows what A would have given at the moment of B. In the moving figure you can change the speed of the drift. The numbers are made up.
 :::
 
-::: derivation der:tru-drift (A, B and A again)
+::: derivation der:tru-drift (A, B and A again) {lean="none: a mean and a difference of three displays"}
 The zero is wrong by $z$ at the first weighing, and it moves by the same step $g$ from each weighing to the next.
 
 1. The three displays are $R_1 = m_\mathrm{A} + z$, then $R_2 = m_\mathrm{B} + z + g$, then $R_3 = m_\mathrm{A} + z + 2g$.

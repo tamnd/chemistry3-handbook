@@ -60,6 +60,10 @@ The right side can be divided by $b'$, so the left side can be too. Since $a'$ s
 $$ p = \frac{b}{g}, \qquad q = \frac{a}{g}. $$ {#eq:sal-cross}
 :::
 
+::: lean der:sal-cross
+**A computer checked this.** Lean checked that a salt is neutral exactly when $p$ and $q$ are the same multiple of $b/g$ and $a/g$. So there is one smallest pair, and each other neutral pair repeats it. The charges of the ions went in as they are. That a formula shows the smallest pair is a rule of the language of chemistry, and not a result.
+:::
+
 When $a$ and $b$ have no common divisor, $g = 1$ and the charges cross over. For aluminium oxide $g = 1$, so $p = 2$ and $q = 3$. For magnesium oxide, with $\ce{Mg^2+}$ and $\ce{O^2-}$, crossing would give $\ce{Mg2O2}$. Here $g = 2$, and one to one is the smallest ratio.
 
 Is it only a habit to divide by $g$? @fig:sal-smallest-ratio shows a part of the crystal of magnesium oxide. Each magnesium ion has six oxide ions around it, all at the same distance. No pair stands apart, and no group of four either. A formula $\ce{Mg2O2}$ would say that there is something with four ions in the crystal. There is not, so the formula gives the ratio and no more.

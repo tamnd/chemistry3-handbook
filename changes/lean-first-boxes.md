@@ -1,2 +1,2 @@
-- Added: The first Lean boxes, in P1 (chapters 1, 3, 4, 7, 9 to 12 and 14) and in P2 (chapters 1, 3, 6 to 11 and 13). Each box says what Lean checked and what it took as given.
-- Changed: Fifteen laws, models, definitions and derivations of P1 and P2 say why they have no Lean statement.
+- Added: The first Lean boxes, in P1 (chapters 1, 3, 4, 6, 7, 9 to 12 and 14), P2 (chapters 1, 3, 5 to 11 and 13), F1 (chapters 4 and 5), F3 (chapters 3, 4 and 9) and F4 (chapter 3). Each box says what Lean checked and what it took as given.
+- Changed: Each law, model, definition and derivation of a finished chapter that has no Lean statement says why.

@@ -37,6 +37,10 @@ Take $N$ points $(x_i, y_i)$ whose $x_i$ are not all equal, and let $X_i = x_i -
 $$ B = \frac{S_{xy}}{S_{xx}} = \frac{\sum X_i\,y_i}{\sum X_i^2}, \qquad A = \bar{y} - B\bar{x}. $$ {#eq:fit-slope}
 :::
 
+::: lean thm:fit-line
+**A computer checked this.** Lean checked the theorem for any number of points. If a line has the smallest sum of squares, it is this one, and this one has it. It also checked how much worse any other line is: its sum is larger by two squares, one for the height at $\bar{x}$ and one for the slope. Nothing about the points went in, only that their $x_i$ are not all equal. So the proof does not say that a straight line is the right curve for them.
+:::
+
 If all $x_i$ are equal, then $S_{xx}$ is zero and the formula asks for a division by zero. It is right to refuse. Points that stand one above the other say nothing about a slope.
 
 No step used the bell curve, and no step asked if the points come from a line at all. You can put any cloud of points into @eq:fit-slope and get a slope. What the slope is worth is the business of the next sections.

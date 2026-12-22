@@ -43,6 +43,10 @@ Take $N$ readings that do not depend on each other. All have the same standard d
 $$ \frac{\sqrt{N}\,s}{N} = \frac{s}{\sqrt{N}}. $$
 :::
 
+::: lean der:sca-mean-of-many
+**A computer checked this.** Lean checked this for any number of readings: if each one scatters by $s$ and no two of them depend on each other, their mean scatters by $s/\sqrt{N}$. It also checked @eq:sca-squares-add for readings that do not scatter alike. That the readings do not depend on each other went in as it is. When a balance drifts, they do, and the statement says nothing.
+:::
+
 ::: law law:sca-mean-of-many (The mean of many readings) {evidence=xp:sca-groups-of-four lean="none: an empirical law for real readings; the step from the assumption to the root is der:sca-mean-of-many"}
 The mean of $N$ readings that do not depend on each other scatters less than one reading, by $\sqrt{N}$. Its standard uncertainty is
 $$ u(\bar{x}) = \frac{s}{\sqrt{N}}, $$ {#eq:sca-mean-of-many}
