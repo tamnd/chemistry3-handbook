@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291pt" height="85pt" viewBox="0 0 291 85">
 <!-- figure f3-02-flight-added-fuel from figs/F3/f3-02-flight-added-fuel.py, function flight_added_fuel; fig:usi-flight-added-fuel -->
-<metadata id="m3-figure">{"name": "f3-02-flight-added-fuel", "source": "figs/F3/f3-02-flight-added-fuel.py", "function": "flight_added_fuel", "labels": ["fig:usi-flight-added-fuel"], "sha256": "f383db235d13ad9b873522c920ca99d64a6d606b00604aba00d1415ee3eb1946", "kind": "drawing", "alt": "Two rows of tiles, each tile 1000 litres. The upper row has 5 tiles: asked for, 5000 litres. The lower has 20 tiles in two lines of ten: missing, about 20,000 litres."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-flight-added-fuel", "source": "figs/F3/f3-02-flight-added-fuel.py", "function": "flight_added_fuel", "labels": ["fig:usi-flight-added-fuel"], "sha256": "181492a7f7eae5dedbe994b13bae527bb34fae7586d190773e5951ef83513c0e", "kind": "drawing", "alt": "Two rows of tiles, each tile 1000 litres. The upper row has 5 tiles: asked for, 5000 litres. The lower has 20 tiles in two lines of ten: missing, about 20,000 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
