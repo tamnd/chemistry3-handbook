@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ iodine trên bàn bếp
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/09-lab.md
-source_hash: 28c17d21
+source_hash: 53a1a77d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bạn trộn hai chất lỏng trong. Nhiều phút liền không có gì xảy 
 
 Hãy viết dự đoán trước khi bắt đầu: khi lượng iodine gấp đôi, thời gian chờ bằng ______ lần, vì ______.
 
-::: lab lab:fas-clock (Đồng hồ iodine) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 10 g, water, warm-water 500 mL, ice 200 g, syringe 4 pieces, gloves 2 pieces, safety-glasses 1 piece"}
+::: lab lab:fas-clock (Đồng hồ iodine) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="iodine-tincture 4.5 mL 2 %, hydrogen-peroxide 41 mL 3 %, vitamin-c 1 tablet, starch 10 g, water, warm-water 500 mL, ice 200 g, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
 
 Bạn pha 14 cốc nhỏ, mỗi lần chỉ thay đổi một thứ. Bài gồm phần an toàn, đồ trên bàn, ba dung dịch gốc và các bước cho một cốc.
 
@@ -22,12 +22,12 @@ Bạn pha 14 cốc nhỏ, mỗi lần chỉ thay đổi một thứ. Bài gồm 
 
 Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đầu tiên đến lúc rửa xong lần cuối. Các hình đồ cảnh báo là ngọn lửa (GHS02), dấu chấm than (GHS07) và môi trường (GHS09), cả ba đều của cồn iodine.
 
-- **Mặc và đeo:** kính bảo hộ và găng tay trong suốt buổi làm, và một chiếc áo cũ. Người dị ứng với iodine không làm bài này.
+- **Mặc và đeo:** mọi người ngồi ở bàn, kể cả người lớn, đeo kính bảo hộ và găng tay trong suốt buổi làm, và mặc áo cũ. Người dị ứng với iodine không làm bài này và không ngồi ở bàn làm bài, kể cả khi đó là người lớn đi cùng.
 - **Chỗ làm:** trên một cái khay, gần cửa sổ mở. Khoảng một nửa cồn iodine là ethanol, nên trong phòng không có lửa và không ai hút thuốc. Đậy chai lại sau mỗi lần dùng. Mọi cốc đều để hở.
 - **Không bao giờ trộn.** Cồn iodine và nước oxy già không bao giờ gặp ammonia, thuốc tẩy hay bất cứ chất tẩy rửa nào khác. Chỉ dùng nước oxy già 3 phần trăm, không dùng loại đặc hơn.
 - **Không dùng cho đồ ăn.** Cốc, thìa và ống tiêm của bài này không quay lại bếp. Không ai uống hỗn hợp. Không ai ăn viên vitamin.
 - **Khi đổ ra ngoài:** rót dung dịch vitamin C lên chỗ đổ đến khi mất màu, rồi lau bằng khăn ướt. Dung dịch này cũng tẩy vết màu trên da.
-- **Đổ bỏ:** gom tất cả các cốc vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già.
+- **Đổ bỏ:** dồn chất lỏng của tất cả các cốc vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** gọi ngay, và không gây nôn [@kasilo1991].
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn.** Ghi số vào đây trước khi bắt đầu: ______
@@ -44,7 +44,7 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 | Tinh bột ngô hoặc khoai tây | 2 thìa cà phê gạt ngang (dưới 10 g) | nước tinh bột |
 | Ống tiêm nhựa không kim | ba ống 5 mL, một ống 10 mL | mỗi ống một chất lỏng |
 | Nước ấm, cao nhất 50 °C, và nước lạnh có đá | mỗi thứ nửa lít, trong một cái bát | cốc 9 và 10 |
-| Kính bảo hộ và găng tay | mỗi thứ một bộ | bạn |
+| Kính bảo hộ và găng tay | mỗi người một kính và một đôi găng | bạn và người lớn |
 
 Bạn còn cần những cốc nhỏ trong suốt, hai lọ có nắp, một cái khay, giấy trắng, một nhiệt kế và một điện thoại có đồng hồ bấm giờ.
 
