@@ -48,7 +48,7 @@ In the text, `\sub{ascorbic-acid}` prints the name, and links to the substance b
 
 ## Constants and atomic weights
 
-- Constants come from CODATA 2022, typed from the paper of the task group (CC BY), not copied from the site of NIST. The version is pinned in `EDITION` and printed in the front matter. The seven defining constants of the SI are exact.
+- Constants come from CODATA 2022, typed from the paper of the task group (CC BY), not copied from the site of NIST. Each entry names its version in the field `version`. The seven defining constants of the SI are exact.
 - Atomic weights are the IUPAC standard atomic weights, table of 2024. Fourteen or so elements have an interval and not one value, because their isotopes vary in nature: carbon has [12.0096, 12.0116]. A record has the interval and the abridged value. The books teach this in P1 and use the abridged values in examples.
 - The gas constant is 8.314 462 618 153 24 J/(mol K), an exact product of two defining constants, and is given to the digits that the level needs. No volume uses 0.082 L atm/(mol K) without its unit and its reason.
 - Standard pressure is 1 bar. A table with 1 atm is converted, and the record says so.

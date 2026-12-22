@@ -36,7 +36,7 @@ m_e:
 | `digits` | optional: the significant digits that `\const{key}` prints at every level, as 3 for g |
 | `note` | optional: a note on the value, as for g, which is a rounded value and not a measured one |
 
-The values of CODATA have the digits of the NIST table of the 2022 adjustment (https://physics.nist.gov/cuu/Constants/Table/allascii.txt). A new adjustment changes the values here, in one pull request, with a change note.
+The values of CODATA have the digits of Table XXXIII in the paper of the task group on the 2022 adjustment (https://arxiv.org/abs/2409.03787, CC BY 4.0). They are typed from the paper and not copied from the site of NIST. Every entry that is in this table was compared with it, digit for digit. The table has no $g_\mathrm{n}$: its value was adopted by the CGPM in 1901. A new adjustment changes the values here, in one pull request, with a change note.
 
 To add a constant, copy an entry, keep the digits of the source, and give the source and the version.
 

@@ -64,6 +64,8 @@ Now read these words aloud: atenolol, propranolol, metoprolol. You hear it at on
 A [stem]{.idx} is a piece of a public name that all medicines of one family share. It mostly stands at the end. It says how the medicine works in the body, or which kind of structure it has.
 :::
 
+In Chapter 8 a stem was the part of a name that counts the carbons. The word is the same, but the thing is another: the stem of a medicine counts nothing, and it tells you the family.
+
 The stem *-olol* belongs to a family of heart medicines, the beta blockers. @fig:wor-stems has seven more.
 
 ::: figure fig:wor-stems {fig=f4-13-stem-table width=1 interactive=stem-reader}

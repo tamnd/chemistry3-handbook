@@ -90,7 +90,7 @@ All of this needs one input: the charge of each ion. For the main groups the per
 The usual charges of the ions of the main groups, and of three metals that nearly always form the same ion: silver, zinc and cadmium. The table leaves the other fields empty, because most of these elements form no simple ion, or more than one. Iron is one of them.
 :::
 
-The reason is in the energies of the electrons, and Chapter 9 of P1 has the account for table salt. There you also find what this chapter uses without a new word: what an ionic bond is, and why no molecule NaCl sits in the crystal. For naming, it is enough that you know the table or can read it.
+The reason is in the energies of the electrons, and Volume P1, Chapter 9, has the account for table salt. There you also find what this chapter uses without a new word: what an ionic bond is, and why no molecule NaCl sits in the crystal. For naming, it is enough that you know the table or can read it.
 
 ::: pitfall
 The number in a formula and the number at an ion say different things. In $\ce{Al2O3}$ the small 2 counts aluminium ions. In $\ce{Al^3+}$ the raised 3 counts charges. A sign, plus or minus, always goes with a charge and never with a count.

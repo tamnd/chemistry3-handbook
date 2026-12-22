@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure f4-09-carbonyl-neighbours from figs/F4/f4-09-carbonyl-neighbours.py, function carbonyl_neighbours; fig:grp-neighbours -->
-<metadata id="m3-figure">{"name": "f4-09-carbonyl-neighbours", "source": "figs/F4/f4-09-carbonyl-neighbours.py", "function": "carbonyl_neighbours", "labels": ["fig:grp-neighbours"], "sha256": "76db43fb96a2a310e71bdcb84da57aeb3a0c4b5ea4cd3671baa2490031e8b55b", "kind": "structure", "alt": "Five drawings in a row with the same CH3 and C=O on the left. The neighbour on the right is, in turn, H, C, OH, O with a chain, and N. Under them stand the names of the groups, aldehyde, ketone, acid, ester and amide, and the names ethanal, propanone, ethanoic acid, methyl ethanoate and ethanamide."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-carbonyl-neighbours", "source": "figs/F4/f4-09-carbonyl-neighbours.py", "function": "carbonyl_neighbours", "labels": ["fig:grp-neighbours"], "sha256": "4f38d4575b4b3ffba080ab9ad21e425129f15717dffdef0c8113a4d4141b2d3e", "kind": "structure", "alt": "Five drawings in a row with the same CH3 and C=O on the left. The neighbour on the right is, in turn, H, C, OH, O with a chain, and NH2. Under them stand the names of the groups, aldehyde, ketone, acid, ester and amide, and the names ethanal, propanone, ethanoic acid, methyl ethanoate and ethanamide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -109,6 +109,9 @@
 <g id="glyph-1-9">
 <path d="M 2.03 -1.09 L 2.03 -2.88 C 2.03 -2.91 2.03 -2.95 2.03 -3 C 2.39 -3.22 2.7 -3.31 2.84 -3.31 C 3.2 -3.31 3.48 -3.14 3.48 -2.64 L 3.48 -1.14 C 3.48 -0.39 3.33 -0.31 2.97 -0.28 C 2.91 -0.23 2.91 -0.03 2.97 0.02 C 3.34 0.02 3.62 0 4.06 0 C 4.48 0 4.77 0.02 5.14 0.02 C 5.2 -0.03 5.2 -0.23 5.14 -0.28 C 4.8 -0.31 4.64 -0.39 4.64 -1.14 L 4.64 -2.53 C 4.64 -2.77 4.62 -2.94 4.61 -3.03 C 4.94 -3.2 5.33 -3.31 5.47 -3.31 C 5.83 -3.31 6.08 -3.14 6.08 -2.64 L 6.08 -1.14 C 6.08 -0.39 5.94 -0.31 5.56 -0.28 C 5.52 -0.23 5.52 -0.03 5.56 0.02 C 5.94 0.02 6.23 0 6.66 0 C 7.16 0 7.55 0.02 7.92 0.02 C 7.98 -0.03 7.98 -0.23 7.92 -0.28 C 7.38 -0.31 7.23 -0.39 7.23 -1.14 L 7.23 -2.53 C 7.23 -3.52 6.88 -3.97 6.11 -3.97 C 5.78 -3.97 5.03 -3.61 4.52 -3.33 C 4.38 -3.7 4.02 -3.97 3.5 -3.97 C 3.17 -3.97 2.53 -3.62 2.02 -3.34 C 2 -3.61 1.97 -3.81 1.97 -3.81 C 1.95 -3.92 1.89 -3.97 1.77 -3.97 C 1.44 -3.88 0.89 -3.75 0.28 -3.67 C 0.27 -3.62 0.28 -3.44 0.3 -3.39 C 0.78 -3.34 0.88 -3.27 0.88 -2.77 L 0.88 -1.09 C 0.88 -0.34 0.78 -0.33 0.23 -0.28 C 0.17 -0.23 0.17 -0.03 0.23 0.02 C 0.61 0.02 0.98 0 1.45 0 C 1.88 0 2.12 0.02 2.5 0.02 C 2.56 -0.03 2.56 -0.23 2.5 -0.28 C 2.12 -0.33 2.03 -0.34 2.03 -1.09 Z M 2.03 -1.09 "/>
 </g>
+<g id="glyph-2-0">
+<path d="M 0.36 -2.8 C 0.36 -2.67 0.48 -2.56 0.61 -2.56 C 0.7 -2.56 0.89 -2.67 0.89 -2.8 C 0.89 -2.84 0.88 -2.89 0.86 -2.92 C 0.84 -2.97 0.81 -3.02 0.81 -3.06 C 0.81 -3.22 0.97 -3.44 1.41 -3.44 C 1.62 -3.44 1.92 -3.28 1.92 -2.7 C 1.92 -2.33 1.78 -2.02 1.44 -1.66 L 0.98 -1.22 C 0.41 -0.62 0.31 -0.34 0.31 0.02 C 0.31 0.02 0.61 0 0.81 0 L 1.84 0 C 2.05 0 2.31 0.02 2.31 0.02 C 2.39 -0.3 2.45 -0.75 2.45 -0.94 C 2.42 -0.97 2.34 -0.97 2.28 -0.97 C 2.19 -0.53 2.08 -0.39 1.88 -0.39 L 0.81 -0.39 C 0.81 -0.67 1.22 -1.08 1.25 -1.11 L 1.84 -1.69 C 2.19 -2.02 2.45 -2.28 2.45 -2.73 C 2.45 -3.38 1.92 -3.64 1.44 -3.64 C 0.78 -3.64 0.36 -3.16 0.36 -2.8 Z M 0.36 -2.8 "/>
+</g>
 </g>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 2.08 L 87 2.08 L 87 134.66 L 1.99 134.66 Z M 1.99 2.08 "/>
@@ -170,7 +173,7 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 334.29 -66.59 L 317.12 -76.17 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 332.91 -66.59 L 332.91 -53.29 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 335.68 -66.59 L 335.68 -53.29 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
-<path fill="#dac8fa" d="M 355.79 78.64 C 355.79 74.96 352.7 71.99 348.89 71.99 C 345.08 71.99 341.99 74.96 341.99 78.64 C 341.99 82.3 345.08 85.28 348.89 85.28 C 352.7 85.28 355.79 82.3 355.79 78.64 Z M 355.79 78.64 "/>
+<path fill="#dac8fa" d="M 361.34 78.64 C 361.34 73.79 357.25 69.87 352.2 69.87 C 347.16 69.87 343.07 73.79 343.07 78.64 C 343.07 83.48 347.16 87.4 352.2 87.4 C 357.25 87.4 361.34 83.48 361.34 78.64 Z M 361.34 78.64 "/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 334.29 -66.59 L 345.92 -73.11 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.648)"/>
 <g fill="#a21caf">
 <use xlink:href="#glyph-0-0" x="23.459" y="18.182"/>
@@ -370,7 +373,11 @@
 <use xlink:href="#glyph-0-6" x="328.615" y="52.146"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-0-24" x="345.766" y="80.821"/>
+<use xlink:href="#glyph-0-24" x="344.175" y="80.821"/>
+<use xlink:href="#glyph-0-7" x="350.427" y="80.821"/>
+</g>
+<g fill="#7c3aed">
+<use xlink:href="#glyph-2-0" x="356.957" y="82.7"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="314.535" y="105.764"/>
