@@ -15,6 +15,8 @@
 //	chbSim.twoBlocks.shares(a, b, q)                             the part of the arrangements for each split of q packets
 //	chbSim.blood.state(base, kpa, acid, open)                    the buffer of the blood after the acid; open is 0 or 1
 //	chbSim.blood.curve(base, kpa, end, count)                    the pH closed and open for count amounts of acid
+//	chbSim.paintedIons.trace(water, layer, swap, seed, minutes)   the painted ions in the water after each minute
+//	chbSim.paintedIons.places(water, layer, swap, seed, minutes)  the ion at each place after the minutes
 //
 // For oneByOne the concentrations are in mmol/L, the constants in L/(mmol s) and the times in s. curve and box give a Float64Array
 // with three numbers (iodide, iodine, vitamin C) for each of count times from 0 to end: concentrations from curve,
@@ -28,8 +30,12 @@
 // For blood the concentrations are in mmol/L and the pressure in kPa. state gives pH, HCO3-, CO2, H3O+, the buffer
 // capacity and the CO2 that has left the water.
 //
+// For paintedIons all ions of the water are painted at the start. trace gives two numbers for each minute from 0: the count
+// of the game, and the mean that the law expects. places gives one number for each place, first those in the water and then
+// those in the layer: 1 for a painted ion, plus 2 if it has never been out of the water, plus 4 if it came in the last minute.
+//
 // The others give a number. A call with bad arguments gives null. The functions run the models in
-// the model folder of each simulation (sims/P2/one-by-one, collide, two-blocks, blood), the code that the tests of those
+// the model folder of each simulation (sims/P2/one-by-one, collide, two-blocks, blood, painted-ions), the code that the tests of those
 // packages check, and web_test.go checks the bundle in Node against the same models run natively.
 //
 // The bundle uses no fmt and no encoding/json, so that it stays small.

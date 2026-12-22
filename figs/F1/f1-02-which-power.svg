@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.26pt" height="105.88pt" viewBox="0 0 372.26 105.88">
 <!-- figure f1-02-which-power from figs/F1/f1-02-which-power.py, function which_power; fig:lgs-which-power -->
-<metadata id="m3-figure">{"name": "f1-02-which-power", "source": "figs/F1/f1-02-which-power.py", "function": "which_power", "labels": ["fig:lgs-which-power"], "sha256": "111698367e053fcfb9956b874965ffa5162f12e1268a371227dd9be8f8ae8920", "kind": "drawing", "alt": "Two rows of five boxes. The upper row has the numbers 0.01, 1, 2, 1,000 and ten to the 9. The lower row has their logarithms, minus 2, 0, 0.301, 3 and 9. An arrow down between the rows says: ten to which power? An arrow up says: ten to this power."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-which-power", "source": "figs/F1/f1-02-which-power.py", "function": "which_power", "labels": ["fig:lgs-which-power"], "sha256": "c4e9967678413fd26cbf482493911256f640521d238e94a4c543b0b3cc43a1c3", "kind": "drawing", "alt": "Two rows of five boxes. The upper row has the numbers 0.01, 1, 2, 1,000 and ten to the 9. The lower row has their logarithms, minus 2, 0, 0.301, 3 and 9. An arrow down between the rows says: ten to which power? An arrow up says: ten to this power."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

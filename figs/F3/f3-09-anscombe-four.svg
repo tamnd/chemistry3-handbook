@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.24pt" height="227.78pt" viewBox="0 0 366.24 227.78">
 <!-- figure f3-09-anscombe-four from figs/F3/f3-09-anscombe-four.py, function anscombe_four; fig:fit-anscombe-four -->
-<metadata id="m3-figure">{"name": "f3-09-anscombe-four", "source": "figs/F3/f3-09-anscombe-four.py", "function": "anscombe_four", "labels": ["fig:fit-anscombe-four"], "sha256": "c8aee2eeed2f369dc3a5dda533a45b374ceaca3f3c40bbdc04bbc72a292f7073", "kind": "graph", "alt": "Four graphs with the same rising line. Set 1: eleven points scatter around it. Set 2: the points lie on a smooth arch that crosses the line twice. Set 3: ten points lie on a flatter straight line and one stands far above. Set 4: ten points stand one above the other at x = 8, and a single one at x = 19 holds the line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-anscombe-four", "source": "figs/F3/f3-09-anscombe-four.py", "function": "anscombe_four", "labels": ["fig:fit-anscombe-four"], "sha256": "7100bf82585486baedd107489265920e995a6d870d114d9fc16ce539c92df46a", "kind": "graph", "alt": "Four graphs with the same rising line. Set 1: eleven points scatter around it. Set 2: the points lie on a smooth arch that crosses the line twice. Set 3: ten points lie on a flatter straight line and one stands far above. Set 4: ten points stand one above the other at x = 8, and a single one at x = 19 holds the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

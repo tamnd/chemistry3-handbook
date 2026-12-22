@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure f4-06-methane-ladder from figs/F4/f4-06-methane-ladder.py, function methane_ladder; fig:dep-methane -->
-<metadata id="m3-figure">{"name": "f4-06-methane-ladder", "source": "figs/F4/f4-06-methane-ladder.py", "function": "methane_ladder", "labels": ["fig:dep-methane"], "sha256": "d5d2e76ad5904431a8c94f55b3e9beb49cb1618b7e985e1d2924cb2aef37585c", "kind": "structure", "alt": "Methane three times. Flat, with four hydrogens at right angles. With two plain lines, a full wedge and a broken wedge. As a model of balls and sticks. Under them: shows the bonds; shows what is near and far; shows the angles and needs a model or a screen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-methane-ladder", "source": "figs/F4/f4-06-methane-ladder.py", "function": "methane_ladder", "labels": ["fig:dep-methane"], "sha256": "60de493a8d39775c1935543a6d188f318d10bbb9ba986cc5d2a039475310e5f1", "kind": "structure", "alt": "Methane three times. Flat, with four hydrogens at right angles. With two plain lines, a full wedge and a broken wedge. As a model of balls and sticks. Under them: shows the bonds; shows what is near and far; shows the angles and needs a model or a screen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

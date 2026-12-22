@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="61.22pt" viewBox="0 0 377.96 61.22">
 <!-- figure f1-02-slide-rule from figs/F1/f1-02-slide-rule.py, function slide_rule; fig:lgs-slide-rule -->
-<metadata id="m3-figure">{"name": "f1-02-slide-rule", "source": "figs/F1/f1-02-slide-rule.py", "function": "slide_rule", "labels": ["fig:lgs-slide-rule"], "sha256": "30ab25c4f5b8a30998ce54d054dd324aa68218c40a0e06593096bd936f97a623", "kind": "apparatus", "alt": "Two strips with marks from 1 to 10. The lower strip is moved to the right, so that its 1 stands under the 2 of the upper one. Then its 2 stands under 4, its 3 under 6, its 4 under 8 and its 5 under 10."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-slide-rule", "source": "figs/F1/f1-02-slide-rule.py", "function": "slide_rule", "labels": ["fig:lgs-slide-rule"], "sha256": "1592a6f5b78ef1799d5ef5ff0955d4fa2bc35da6f31192bec7cb4208ee830c2f", "kind": "apparatus", "alt": "Two strips with marks from 1 to 10. The lower strip is moved to the right, so that its 1 stands under the 2 of the upper one. Then its 2 stands under 4, its 3 under 6, its 4 under 8 and its 5 under 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
