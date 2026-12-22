@@ -243,7 +243,7 @@ Put $p = 2$ and $q = 5$ into $p\,a = q\,b$. What must divide $a$?
 ::: solution exr:sal-five-to-two
 With $p = 2$ and $q = 5$ the law says $2a = 5b$. The right side can be divided by 5, so $a$ must be a multiple of 5, say $a = 5k$. Then $b = 2k$. All pairs have the form $a = 5k$ and $b = 2k$, and the smallest is an ion with five positive charges beside one with two negative charges.
 
-No ion in @fig:sal-ion-charges has more than three positive charges. Nitrogen even stands on the other side, with negative charges. So $\ce{N2O5}$ is not built from two ions of that table. It is a compound of two non-metals, and its name counts: dinitrogen pentoxide. You can still give nitrogen the oxidation number +5, because $2 \times 5 = 5 \times 2$. The account closes with a number on paper, and it needs no nitrogen ion with five charges.
+No ion in @fig:sal-ion-charges has more than three positive charges. Nitrogen even stands on the other side, with negative charges. So $\ce{N2O5}$ is not built from two ions of that table. It is a compound of two nonmetals, and its name counts: dinitrogen pentoxide. You can still give nitrogen the oxidation number +5, because $2 \times 5 = 5 \times 2$. The account closes with a number on paper, and it needs no nitrogen ion with five charges.
 
 A metal can have this number as well. Vanadium(V) oxide is $\ce{V2O5}$, and its name follows the plan of the salts.
 :::

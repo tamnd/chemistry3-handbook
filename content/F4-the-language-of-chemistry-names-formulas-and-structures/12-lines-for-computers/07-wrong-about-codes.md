@@ -9,7 +9,7 @@ Two students hand in a line for propan-2-ol. One wrote `CC(O)C`, the other `OC(C
 
 None. A name such as propan-2-ol is made so that there is only one, and it is easy to expect the same of a line. But the rule of @def:smi-smiles gives a way to write and no place to begin. Propan-2-ol has six lines without needless signs, aspirin has 304.
 
-What is unique is the *canonical* line, and only inside one program (@sec:smi-breaks). So when two lines differ, you know nothing yet. Draw both, or give both to the same program and compare what comes out.
+What is unique is the *canonical* line, and only inside one program (@sec:smi-many). So when two lines differ, you know nothing yet. Draw both, or give both to the same program and compare what comes out.
 :::
 
 ::: misconception mis:smi-key-back (Can a key be read back?)

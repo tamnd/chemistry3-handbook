@@ -79,7 +79,7 @@ For @exr:ske-same. All eight have the formula $\ce{C6H14}$.
 :::
 
 ::: exercise exr:ske-c4h8 {level=2 kind=derivation}
-Draw all skeletons with the formula $\ce{C4H8}$. Show that you have not forgotten one. (One of them can be drawn in two ways that Chapter 6 will tell apart. Count them as one here.)
+Draw all skeletons with the formula $\ce{C4H8}$. Show that you have not forgotten one. (One of them can be drawn in two ways that Chapter 11 will tell apart. Count them as one here.)
 :::
 
 ::: exercise exr:ske-sun-cream {level=2 kind=data}
