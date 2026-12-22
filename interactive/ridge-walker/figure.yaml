@@ -1,0 +1,45 @@
+# P1, chapter 7. The photoelectron spectra of the first eighteen elements, one behind the other. The reader walks from one
+# element to the next: its peaks light up, and the rooms at the right fill. The depths are the measured ones of LEVELS in
+# figs/P1/_p1_07.py, with their sources. The still picture is figs/P1/p1-07-ridge-walker.py.
+inputs:
+  - key: z
+    label: {en: "Element number <var>Z</var>", vi: "Số thứ tự nguyên tố <var>Z</var>"}
+    min: 1
+    max: 18
+    step: 1
+    start: 6
+readout:
+  - key: cheap
+    label: {en: "Depth of the electron that is easiest to take", vi: "Độ sâu của electron dễ lấy nhất"}
+    unit: "eV"
+    digits: 1
+  - key: held
+    label: {en: "Electrons in this peak", vi: "Số electron ở đỉnh này"}
+    unit: ""
+    digits: 0
+  - key: deepest
+    label: {en: "Depth of the 1s electrons", vi: "Độ sâu của các electron 1s"}
+    unit: "eV"
+    digits: 1
+say:
+  start:
+    en: "A new ridge begins here. The new electron sits {cheap} eV deep, above all the others."
+    vi: "Một dãy đỉnh mới bắt đầu ở đây. Electron mới ở độ sâu {cheap} eV, nông hơn mọi electron khác."
+  grow:
+    en: "No new peak: the new electron goes into the last peak, which now holds {held}."
+    vi: "Không có đỉnh mới: electron mới vào đỉnh cuối cùng, đỉnh này giờ có {held} electron."
+  full:
+    en: "The last peak holds {held} electrons now, and it is full. Take one step more and a new ridge begins."
+    vi: "Đỉnh cuối cùng giờ có {held} electron và đã đầy. Đi thêm một bước nữa thì một dãy đỉnh mới bắt đầu."
+# By hand from the table of LEVELS: a ridge begins at 1, 3, 5, 11 and 13 and is full at 2, 4, 10, 12 and 18.
+checks:
+  - in: {z: 1}
+    out: {cheap: 13.598, held: 1, deepest: 13.598, say: start}
+  - in: {z: 6}
+    out: {cheap: 11.26, held: 2, deepest: 284.2, say: grow}
+  - in: {z: 10}
+    out: {cheap: 21.565, held: 6, deepest: 870.2, say: full}
+  - in: {z: 11}
+    out: {cheap: 5.139, held: 1, deepest: 1070.8, say: start}
+  - in: {z: 18}
+    out: {cheap: 15.76, held: 6, deepest: 3205.9, say: full}

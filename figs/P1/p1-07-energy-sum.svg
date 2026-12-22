@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="107.48pt" viewBox="0 0 302.5 107.48">
 <!-- figure p1-07-energy-sum from figs/P1/p1-07-energy-sum.py, function energy_sum; fig:per-energy-sum -->
-<metadata id="m3-figure">{"name": "p1-07-energy-sum", "source": "figs/P1/p1-07-energy-sum.py", "function": "energy_sum", "labels": ["fig:per-energy-sum"], "sha256": "d420a1ed32e37df993e7817d72fd956fc877ecdec9c32756e06f932d67398eef", "kind": "energy-profile", "alt": "A step up and a step down. An electron sits 15.76 eV below the line of a free electron at rest. The light lifts it by 21.22 eV. It ends 5.46 eV above the line, and that is its energy of motion. Drawn to scale."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-energy-sum", "source": "figs/P1/p1-07-energy-sum.py", "function": "energy_sum", "labels": ["fig:per-energy-sum"], "sha256": "fe32f2dd326310d744e30b085a1c415d6edcd6e0fbf782cb5f606de7fff187b2", "kind": "energy-profile", "alt": "A step up and a step down. An electron sits 15.76 eV below the line of a free electron at rest. The light lifts it by 21.22 eV. It ends 5.46 eV above the line, and that is its energy of motion. Drawn to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

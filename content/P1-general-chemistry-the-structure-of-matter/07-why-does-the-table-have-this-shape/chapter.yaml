@@ -1,6 +1,6 @@
 title: Why Does the Table Have This Shape?
 budget: 32
-concepts: [photoelectron-spectrum]
-figures: [p1-07-opening, p1-07-alkali-in-water, p1-07-three-views-sodium, p1-07-pes-setup, p1-07-energy-sum, p1-07-pes-hydrogen-helium, p1-07-pes-lithium]
-sources: [codata2022, kramida2024, pubchem2026]
+concepts: [photoelectron-spectrum, subshell]
+figures: [p1-07-opening, p1-07-alkali-in-water, p1-07-three-views-sodium, p1-07-pes-setup, p1-07-energy-sum, p1-07-pes-hydrogen-helium, p1-07-pes-lithium, p1-07-photoelectron-mountains, p1-07-areas-count-electrons, p1-07-pes-neon, p1-07-deeper-and-deeper, p1-07-ridges-against-z, p1-07-ridge-walker]
+sources: [codata2022, kramida2024, pubchem2026, williams2000]
 data: []

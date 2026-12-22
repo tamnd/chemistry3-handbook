@@ -1,0 +1,10 @@
+key: williams2000
+type: web
+authors: [Gwyn P. Williams]
+title: "Electron Binding Energies (X-Ray Data Booklet, Section 1.1)"
+publisher: Center for X-Ray Optics, Lawrence Berkeley National Laboratory
+year: 2000
+url: https://xdb.lbl.gov/Section1/Sec_1-1.html
+accessed: 2026-12-22
+open: true
+note: The page and Tables 1-1 and 1-2 for the elements H to Ag were read. The year is the one of the page file. The energies are for the elements in their natural forms. They count from the free electron for the noble gases and for H2, N2, O2, F2 and Cl2, from the Fermi level for the metals and from the top of the valence bands for the semiconductors.
