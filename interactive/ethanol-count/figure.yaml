@@ -1,0 +1,48 @@
+# P2, chapter 1. One, two or three molecules of ethanol that turn. The coefficient slider changes the number of
+# molecules, and each molecule keeps its formula. The places of the atoms are those of structures/ethanol.yaml, a
+# calculated shape. The still picture is figs/P2/p2-01-ethanol-3d.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Coefficient", vi: "Hệ số"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 45
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: c
+    label: {en: "Carbon atoms", vi: "Số nguyên tử carbon"}
+    unit: ""
+    digits: 0
+  - key: h
+    label: {en: "Hydrogen atoms", vi: "Số nguyên tử hydrogen"}
+    unit: ""
+    digits: 0
+  - key: o
+    label: {en: "Oxygen atoms", vi: "Số nguyên tử oxygen"}
+    unit: ""
+    digits: 0
+say:
+  one:
+    en: "One molecule. Turn it until you can count two carbon, six hydrogen and one oxygen atom. Then set the coefficient to 2."
+    vi: "Một phân tử. Hãy xoay cho đến khi bạn đếm được hai nguyên tử carbon, sáu nguyên tử hydrogen và một nguyên tử oxygen. Sau đó đặt hệ số bằng 2."
+  more:
+    en: "The coefficient changes the number of molecules. Each molecule still has the same nine atoms, so it is still ethanol."
+    vi: "Hệ số làm thay đổi số phân tử. Mỗi phân tử vẫn có chín nguyên tử như cũ, nên nó vẫn là ethanol."
+checks:
+  - in: {n: 1}
+    out: {c: 2, h: 6, o: 1, say: one}
+  - in: {n: 3}
+    out: {c: 6, h: 18, o: 3, say: more}
