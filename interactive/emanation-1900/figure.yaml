@@ -1,0 +1,41 @@
+# F1, chapter 2. The eight currents that Rutherford printed in 1900 (data/F1/rutherford-1900) on two papers. The reader sets the
+# half-life of the line and a rest current that does not decay. The program chooses the height of the line, so that the points lie
+# evenly round it. The readout is the root mean square of the distances in ln, as a percentage. The still picture is
+# figs/F1/f1-02-emanation-1900.py.
+inputs:
+  - key: half
+    label: {en: "Half-life of the line, s", vi: "Chu kỳ bán rã của đường, s"}
+    min: 40
+    max: 80
+    step: 0.2
+    start: 50
+  - key: rest
+    label: {en: "Rest current that does not decay", vi: "Dòng điện dư không phân rã"}
+    min: 0
+    max: 0.012
+    step: 0.001
+    start: 0
+readout:
+  - key: miss
+    label: {en: "Typical distance of a point from the line", vi: "Khoảng cách thường gặp từ một điểm đến đường"}
+    unit: "%"
+    digits: 1
+say:
+  far:
+    en: "Change the half-life until the distance is as small as it can be. Look at the paper on the right: it shows a wrong slope at once."
+    vi: "Hãy đổi chu kỳ bán rã cho đến khi khoảng cách nhỏ nhất có thể. Nhìn giấy bên phải: nó cho thấy ngay độ dốc sai."
+  best:
+    en: "Without a rest current you cannot come nearer than this. The value of today is 55.8 s. Now try a small rest current."
+    vi: "Không có dòng điện dư thì không thể gần hơn nữa. Giá trị ngày nay là 55,8 s. Bây giờ hãy thử một dòng điện dư nhỏ."
+  rest:
+    en: "With a rest current the best half-life is shorter. More than one pair of numbers fits well, so the points cannot decide between them."
+    vi: "Khi có dòng điện dư, chu kỳ bán rã tốt nhất ngắn hơn. Có nhiều cặp số khớp tốt, nên các điểm không thể quyết định giữa chúng."
+checks:
+  - in: {half: 50, rest: 0}
+    out: {height: 1.334761433895886, miss: 35.87557436314097, say: far}
+  - in: {half: 60.6, rest: 0}
+    out: {height: 0.9263587794127057, miss: 12.818795009940477, say: best}
+  - in: {half: 55.8, rest: 0.006}
+    out: {height: 0.9776711296435482, miss: 8.295514171614293, say: rest}
+  - in: {half: 53, rest: 0.009}
+    out: {height: 1.0167504791293618, miss: 7.052670476292766, say: rest}

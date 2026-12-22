@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.58pt" height="101.83pt" viewBox="0 0 364.58 101.83">
 <!-- figure f1-02-half-lives from figs/F1/f1-02-half-lives.py, function half_lives; fig:lgs-half-lives -->
-<metadata id="m3-figure">{"name": "f1-02-half-lives", "source": "figs/F1/f1-02-half-lives.py", "function": "half_lives", "labels": ["fig:lgs-half-lives"], "sha256": "70da37760338fec313f0f15649fc5d7bbb2871564dda2cd2702311666b115e51", "kind": "drawing", "alt": "Six groups of 32 places, 4 across and 8 high, at 0 to 5 half-lives. The first has 32 full dots, then 16, 8, 4, 2 and 1. The atoms that have decayed are drawn as empty rings."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-half-lives", "source": "figs/F1/f1-02-half-lives.py", "function": "half_lives", "labels": ["fig:lgs-half-lives"], "sha256": "4f0f184ebb74d36181b5e3a2e58134d8795f19f9abc32d187bbe49c1687cf03c", "kind": "drawing", "alt": "Six groups of 32 places, 4 across and 8 high, at 0 to 5 half-lives. The first has 32 full dots, then 16, 8, 4, 2 and 1. The atoms that have decayed are drawn as empty rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
