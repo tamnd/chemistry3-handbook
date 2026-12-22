@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Rubber gloves came into the operating room to protect a hand, and the hand did not belong to the patient. Around 1890 the staff of a hospital in Baltimore cleaned their hands with a solution of mercury chloride. It was good against germs and bad for the skin, and the best nurse of the surgeon William Halsted could hardly go on working. So he sent a cast of her hands to a maker of rubber goods and asked for thin gloves. They helped at once.
+Rubber gloves came into the operating room to protect a hand, and the hand did not belong to the patient. Around 1890 the staff of a hospital in Baltimore cleaned their hands with a solution of mercury chloride. Mercury chloride is a poison. It was good against germs and bad for the skin, and the best nurse of the surgeon William Halsted could hardly go on working. So he sent a cast of her hands to a maker of rubber goods and asked for thin gloves. They helped at once.
 
 About ten years later another surgeon of the house, Joseph Bloodgood, looked at the numbers. Since the staff wore gloves, infections after operations had gone down from 17 to 2 percent [@beasley2026]. Nobody had planned that.
 

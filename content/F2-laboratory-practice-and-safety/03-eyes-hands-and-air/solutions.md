@@ -236,7 +236,7 @@ If you came to another result, that is fine, as long as you have numbers for it.
 :::
 
 ::: answer exr:eha-the-glove-line
-For example: "Thin latex gloves do not hold this liquid back: it is through in 15 seconds or less. Wear a laminate glove, and over it a long, thick glove. After a drop take both gloves off at once, and tell the person in charge. Ask first whether a safer compound will do."
+For example: "Thin latex gloves do not hold this liquid back: it is through in 15 seconds or less. Wear a laminate glove, and over it a long, thick glove. After a drop take both gloves off at once, wash your hands with a lot of water, and see a doctor the same day, even if you feel nothing. Ask first whether a safer compound will do."
 :::
 ::: hint exr:eha-the-glove-line
 @sec:eha-august names four things that a good line has: a material, a thickness, a time, and what happens after a drop. Begin with what would have changed the most.
@@ -244,7 +244,9 @@ For example: "Thin latex gloves do not hold this liquid back: it is through in 1
 ::: solution exr:eha-the-glove-line
 The report has the parts. The thin glove was through in 15 seconds or less, a laminate glove belongs on the skin and a thick one over it, and a safer compound is to be found [@blayney1997]. What would have helped most in 1996? Perhaps the first sentence, because a chemist who wears a glove believes that this is settled. A line that names the glove which does *not* work is worth more than a list of adjectives.
 
-Look at your own words now. "Suitable", "appropriate", "careful" and "if necessary" can go, because nobody can do them. "Laminate", "15 seconds", "at once" and "tell" stay. If your line has a time for changing the gloves, it is better than ours. That time has to come from a test of the maker, and we did not invent one.
+Why does a doctor stand in our line? In the story nothing was felt for about three months. With most substances the skin or the eye gives a sign, and here it gives none. So the line must not wait for one. A doctor who is told the name of the compound can look for it before anybody feels it.
+
+Look at your own words now. "Suitable", "appropriate", "careful" and "if necessary" can go, because nobody can do them. "Laminate", "15 seconds", "at once", "wash" and "the same day" stay. If your line has a time for changing the gloves, it is better than ours. That time has to come from a test of the maker, and we did not invent one.
 
 And your last sentence, or your first one, should be about the top of the ladder.
 :::
