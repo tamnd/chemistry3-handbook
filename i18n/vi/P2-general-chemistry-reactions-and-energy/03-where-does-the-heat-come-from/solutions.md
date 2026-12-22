@@ -222,7 +222,7 @@ Bạn đã đoán mười que, hay năm mươi? Phần lớn chênh lệch đế
 1. Trước tia lửa điện có 4 $\ce{CO}$ và 3 $\ce{O2}$, sau đó có 4 $\ce{CO2}$ và 1 $\ce{O2}$. Một $\ce{O2}$ chỉ đứng nhìn. Vậy 4 $\ce{CO}$ và 2 $\ce{O2}$ đã phản ứng, và các số nguyên nhỏ nhất là 2, 1 và 2.
 2. Giá của các liên kết cũ là $2 \times 1076{,}37 + 498{,}34 = 2651{,}08$ kJ. Các liên kết mới trả $2 \times 1608{,}53 = 3217{,}06$ kJ. Bước đi từ đầu đến cuối là $2651{,}08 - 3217{,}06 = -565{,}98$ kJ/mol, gấp đôi con số $-282{,}99$ của @sec:hess.
 3. Bốn phân tử ứng với 0,400 mol $\ce{CO}$. Phương trình có hai, nên $\xi = 0{,}200$ mol, và $0{,}200 \times 565{,}98 = 113$ kJ đi ra.
-4. Giá cao của liên kết cũ không phải là trở ngại nếu các liên kết mới trả nhiều hơn. $\ce{CO2}$ giữ các nguyên tử của nó bằng 1608,53 kJ/mol, hơn $\ce{CO}$ 532 kJ, và nửa phân tử $\ce{O2}$ chỉ tốn 249 kJ. Nitrogen không có đối tác nào như thế. Với $\ce{N2(g) + O2(g) -> 2NO(g)}$, các liên kết cũ tốn $945{,}40 + 498{,}34 = 1443{,}74$ kJ, còn các liên kết mới chỉ trả $2 \times 631{,}62 = 1263{,}24$ kJ. Phản ứng nhận vào 180,50 kJ, nên một ngọn lửa không thể nhờ nó mà tự giữ nóng.
+4. Giá cao của liên kết cũ không phải là trở ngại nếu các liên kết mới trả nhiều hơn. $\ce{CO2}$ giữ các nguyên tử của nó bằng 1608,53 kJ/mol, hơn $\ce{CO}$ 532 kJ, và nửa phân tử $\ce{O2}$ chỉ tốn 249 kJ. Nitơ không có đối tác nào như thế. Với $\ce{N2(g) + O2(g) -> 2NO(g)}$, các liên kết cũ tốn $945{,}40 + 498{,}34 = 1443{,}74$ kJ, còn các liên kết mới chỉ trả $2 \times 631{,}62 = 1263{,}24$ kJ. Phản ứng nhận vào 180,50 kJ, nên một ngọn lửa không thể nhờ nó mà tự giữ nóng.
 :::
 
 ::: answer exr:hea-real-cold-pack
@@ -290,15 +290,15 @@ Và $\lambda\,t_\mathrm{max} = -\frac{x}{1 - x} \ln x$, nên $\theta_\mathrm{max
 :::
 
 ::: hint exr:hea-hot-flame
-Hãy viết $\Delta H^\circ + C_p\,\Delta T = 0$, trong đó $C_p$ thuộc về toàn bộ khí đi ra khi đốt một mol nhiên liệu. Đó lại là @eq:hea-cup. Trong không khí, bạn phải tính cả nitrogen đã đi vào cùng oxygen.
+Hãy viết $\Delta H^\circ + C_p\,\Delta T = 0$, trong đó $C_p$ thuộc về toàn bộ khí đi ra khi đốt một mol nhiên liệu. Đó lại là @eq:hea-cup. Trong không khí, bạn phải tính cả nitơ đã đi vào cùng oxygen.
 :::
 
 ::: solution exr:hea-hot-flame
 1. Từ $\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)}$ đi ra một $\ce{CO2}$ và hai phân tử nước, với $C_p = 37{,}11 + 2 \times 33{,}58 = 104{,}27$ J/K. Độ tăng là $802\,340/104{,}27 = 7{,}69 \times 10^3$ K.
 2. Từ $\ce{C2H2(g) + 5/2 O2(g) -> 2CO2(g) + H2O(g)}$ có $C_p = 2 \times 37{,}11 + 33{,}58 = 107{,}80$ J/K. Độ tăng là $1\,255\,570/107{,}80 = 1{,}165 \times 10^4$ K.
-3. Mỗi $\ce{O2}$ mang theo $78/21 = 3{,}71$ $\ce{N2}$. Với methane, đó là 7,43 mol có 216,3 J/K, nên $C_p = 320{,}6$ J/K, và độ tăng là 2500 K. Với ethyne, đó là 9,29 mol có 270,4 J/K, $C_p = 378{,}2$ J/K, và 3320 K. Nitrogen không cháy, nhưng vẫn phải làm nóng nó. Nó lấy hai phần ba nhiệt của methane. Vì thế người ta hàn bằng oxygen lấy từ bình.
+3. Mỗi $\ce{O2}$ mang theo $78/21 = 3{,}71$ $\ce{N2}$. Với methane, đó là 7,43 mol có 216,3 J/K, nên $C_p = 320{,}6$ J/K, và độ tăng là 2500 K. Với ethyne, đó là 9,29 mol có 270,4 J/K, $C_p = 378{,}2$ J/K, và 3320 K. Nitơ không cháy, nhưng vẫn phải làm nóng nó. Nó lấy hai phần ba nhiệt của methane. Vì thế người ta hàn bằng oxygen lấy từ bình.
 4. Thứ nhất, $C_p$ không phải là hằng số. Các phân tử nóng còn dao động, và chúng cần nhiều năng lượng hơn cho mỗi kelvin, nên độ tăng thật nhỏ hơn. Thứ hai, ở vài nghìn kelvin các phân tử không còn nguyên vẹn. Một phần $\ce{CO2}$ và $\ce{H2O}$ vỡ ra, và phá các liên kết này lấy lại một phần nhiệt. Ở 7000 K thì hầu như chẳng còn nước nữa. (Một ngọn lửa thật còn phát ánh sáng và nhiệt ra mọi phía.)
-5. Nhiệt độ hỏi xem có bao nhiêu nhiệt cho mỗi phân tử phải làm nóng. Ở cả hai ngọn lửa, một phân tử nhiên liệu tạo ra ba phân tử sản phẩm, và nhiệt dung của chúng gần như nhau, 104 và 108 J/K. Nhưng 1 g methane là 0,0623 mol và tạo ra 0,187 mol sản phẩm. 1 g ethyne chỉ là 0,0384 mol và tạo ra 0,115 mol. Vậy gần cùng một lượng nhiệt đi vào ít phân tử hơn. Trong không khí sự khác biệt nhỏ hơn, vì mỗi phân tử ethyne cần nhiều oxygen hơn, và theo đó có nhiều nitrogen hơn.
+5. Nhiệt độ hỏi xem có bao nhiêu nhiệt cho mỗi phân tử phải làm nóng. Ở cả hai ngọn lửa, một phân tử nhiên liệu tạo ra ba phân tử sản phẩm, và nhiệt dung của chúng gần như nhau, 104 và 108 J/K. Nhưng 1 g methane là 0,0623 mol và tạo ra 0,187 mol sản phẩm. 1 g ethyne chỉ là 0,0384 mol và tạo ra 0,115 mol. Vậy gần cùng một lượng nhiệt đi vào ít phân tử hơn. Trong không khí sự khác biệt nhỏ hơn, vì mỗi phân tử ethyne cần nhiều oxygen hơn, và theo đó có nhiều nitơ hơn.
 :::
 
 ::: answer exr:hea-rossini-joule

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.4pt" height="155.07pt" viewBox="0 0 299.4 155.07">
 <!-- figure p2-03-hess-n2o5 from figs/P2/p2-03-hess-n2o5.py, function hess_n2o5; fig:hea-hess-n2o5 -->
-<metadata id="m3-figure">{"name": "p2-03-hess-n2o5", "source": "figs/P2/p2-03-hess-n2o5.py", "function": "hess_n2o5", "labels": ["fig:hea-hess-n2o5"], "sha256": "426709aecd67d4581e187da8d8698679d823598e18ac54eb04eb5b6ea2d3600b", "kind": "energy-profile", "sidecar": "bbe96b022310d377ebc66bfa6316d6f2b48242f2057b4bd89e20f058dda0dce3", "alt": "A ladder of enthalpy, to scale. The elements, nitrogen and oxygen, are at the bottom. Dinitrogen pentoxide stands 11.3 kilojoules for each mole above them, and two nitrogen dioxide with half an oxygen stand 66.36 above them. One arrow goes straight up by 55.06. Two others go down to the elements and up from there."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-hess-n2o5", "source": "figs/P2/p2-03-hess-n2o5.py", "function": "hess_n2o5", "labels": ["fig:hea-hess-n2o5"], "sha256": "426709aecd67d4581e187da8d8698679d823598e18ac54eb04eb5b6ea2d3600b", "kind": "energy-profile", "sidecar": "beb9d4047b68b77dd7d91e3c1201913d72b651c1c29e98447d434950c1632881", "alt": "A ladder of enthalpy, to scale. The elements, nitrogen and oxygen, are at the bottom. Dinitrogen pentoxide stands 11.3 kilojoules for each mole above them, and two nitrogen dioxide with half an oxygen stand 66.36 above them. One arrow goes straight up by 55.06. Two others go down to the elements and up from there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

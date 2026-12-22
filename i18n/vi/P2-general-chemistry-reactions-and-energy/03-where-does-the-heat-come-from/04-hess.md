@@ -62,7 +62,7 @@ Bằng chứng này có tốt như vẻ ngoài của nó không? Bốn tổng ch
 2. **Nhân một phương trình với một số,** và nhân $\Delta H$ với số ấy.
 3. **Cộng các phương trình,** và cộng các $\Delta H$ của chúng. Một chất có mặt ở cả hai vế thì bỏ đi được, nếu nó ở cùng một thể.
 
-Đây là một ví dụ. Ta biết hai phản ứng tạo oxide của nitrogen từ các đơn chất:
+Đây là một ví dụ. Ta biết hai phản ứng tạo oxide của nitơ từ các đơn chất:
 
 $$ \begin{aligned} &\text{(a)}\quad \ce{N2(g) + 5/2 O2(g) -> N2O5(g)} &\qquad \Delta H^\circ_\mathrm{a} = +\qty{11.3}{kJ/mol} \\ &\text{(b)}\quad \ce{1/2 N2(g) + O2(g) -> NO2(g)} &\qquad \Delta H^\circ_\mathrm{b} = +\qty{33.18}{kJ/mol} \end{aligned} $$
 

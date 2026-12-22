@@ -146,7 +146,7 @@ Một tờ quảng cáo viết: "Lò đun nước sưởi bằng gas của chún
 1. Viết phương trình, với các số nguyên nhỏ nhất.
 2. Liên kết trong $\ce{CO}$ tốn 1076,37 kJ/mol, liên kết trong $\ce{O2}$ tốn 498,34 kJ/mol, và cả hai liên kết của $\ce{CO2}$ cộng lại tốn 1608,53 kJ/mol. Hãy vẽ cho phương trình của bạn một chiếc thang đi qua các nguyên tử rời, có đủ các con số.
 3. Mỗi phân tử trong hình ứng với 0,100 mol. Bao nhiêu nhiệt đi ra?
-4. Liên kết trong $\ce{CO}$ là liên kết bền nhất của chương này. $\ce{N2}$ cũng có một liên kết bền, 945,40 kJ/mol, và nitrogen thì không cháy. "Vậy carbon monoxide cũng không được cháy mới phải." Hãy trả lời câu này. Với $\ce{NO}$, cái giá là 631,62 kJ/mol.
+4. Liên kết trong $\ce{CO}$ là liên kết bền nhất của chương này. $\ce{N2}$ cũng có một liên kết bền, 945,40 kJ/mol, và nitơ thì không cháy. "Vậy carbon monoxide cũng không được cháy mới phải." Hãy trả lời câu này. Với $\ce{NO}$, cái giá là 631,62 kJ/mol.
 :::
 
 ::: figure fig:hea-problem-carbon-monoxide {fig=p2-03-problem-carbon-monoxide width=1}
