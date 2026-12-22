@@ -30,7 +30,7 @@ Read this first. The danger here is small things in small hands.
 - **The bag:** take paper and no plastic bag, because a small child can pull a plastic bag over the head.
 - **Eyes and hands:** safety glasses are not needed, because nothing splashes or flies. Keep the beans dry. Wash your hands at the end.
 - **Throw away:** all beans go into the waste bin, and the bag goes to the waste paper.
-- **If something goes wrong:** when somebody cannot breathe, or may have swallowed a battery, call the emergency number of your country at once. Do not make the person vomit. Write the number here before you start: ______
+- **If something goes wrong:** when somebody cannot breathe, has a bean stuck in the throat, or may have swallowed a battery, call the emergency number of your country at once. Do not make the person vomit. Write the number here before you start: ______
 
 :::
 
