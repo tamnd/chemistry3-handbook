@@ -26,7 +26,7 @@ Water ends up in the shape with the smallest edge that it can have. For a small 
 
 ## Why oil makes drops {#sec:soa-oil-drops}
 
-Pour a spoon of oil into a glass of water and stir. You see many small drops. Stop, and watch. Two drops touch and become one, then the next two. After a minute one large flat drop lies on top (@fig:soa-oil-makes-a-ball).
+Pour a spoon of cooking oil into a glass of water and stir. You see many small drops. Stop, and watch. Two drops touch and become one, then the next two. After a minute one large flat drop lies on top (@fig:soa-oil-makes-a-ball).
 
 ::: figure fig:soa-oil-makes-a-ball {fig=e1-01-oil-makes-a-ball width=1}
 The same oil three times. Many small drops have a long edge with the water, and one large drop has a short edge. Each circle in the left picture has the same area as each other one, and together they have the area of the large circle.

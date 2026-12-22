@@ -7,7 +7,7 @@ Take each one before you read the answer, and say what you think. We looked for 
 ::: misconception mis:soa-soap-eats-fat (Soap eats the fat)
 A pan with fat is washed with soap. Where is the fat a minute later: gone, turned into something else, or in the water?
 
-It is in the water, as fat. @fig:soa-three-steps shows the same fat before and after, in one piece and in many small ones. "Dissolves" is not right either. Salt dissolves, and each ion is then by itself. A drop of fat holds many millions of molecules in one piece, and you can see the drops as a cloud. Let cold dishwater stand, and some of the fat comes back to the top (@sec:soa-off-the-plate).
+It is in the water, as fat. @fig:soa-three-steps shows the same fat before and after, in one piece and in many small ones. "Dissolves" is not right either. Salt dissolves, and each ion is then by itself. A drop of fat holds many millions of molecules in one piece, and you can see the drops as a cloud. When cold dishwater stands, some of the fat comes back to the top (@sec:soa-off-the-plate).
 
 There is one thing that does take fat apart, and that is lye (@sec:soa-not-at-home). For this reason it stands in a factory and not on your sink.
 :::

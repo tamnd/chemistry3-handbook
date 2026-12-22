@@ -86,7 +86,7 @@ Here is an old trick for a rainy afternoon. Somebody shakes pepper on a plate of
 Pepper on water, before and after one touch of soap in the middle. The arrows show the pull on one grain from both sides. Before, the pulls are equal. After, the clean side pulls harder.
 :::
 
-It looks as if the soap pushes. But look at one grain. Clean water pulls at it from the left and from the right with the same 72. Then the soap arrives on one side, and there the pull drops towards 40. The other side still has 72. So the clean surface pulls the grain away, and the soap only gave up pulling. Do it a second time with the same water, and nothing moves. The whole surface has soap on it now, and both sides pull alike.
+It looks as if the soap pushes. But look at one grain. Clean water pulls at it from the left and from the right with the same 72. Then the soap arrives on one side, and there the pull drops towards 40. The other side still has 72. So the clean surface pulls the grain away, and the soap only gave up pulling. When somebody does it a second time with the same water, nothing moves. The whole surface has soap on it now, and both sides pull alike. Pepper and soap both sting in the eye, so the hands are washed afterwards and stay away from the face until then.
 
 ::: check chk:a-molecule-with-two-ends
 1. Which part of $\ce{CH3(CH2)10COO-}$ is the head, and how many carbon atoms has the whole ion?

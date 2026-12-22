@@ -36,7 +36,7 @@ title: Solutions
 1. Yes. Two names of fats with the word sodium stand at the beginning. It is the first of the three.
 2. Three soap ions, one from each tail. The small piece in the middle becomes glycerol and stays in the water.
 3. Hardly. Its surfactants have other heads, and calcium holds them less firmly. If its list also has a *sodium stearate*, there can be a faint ring.
-4. For example: "Lye burns skin at once and can blind you, and it gets hot in water. Buy soap that is ready and only needs to be melted, and colour that."
+4. For example: "Lye burns the skin at once and can blind you, and it gets hot in water. There is soap in shops that is ready and only needs to be melted, and an adult does that, because hot soap burns too."
 :::
 
 ## First steps

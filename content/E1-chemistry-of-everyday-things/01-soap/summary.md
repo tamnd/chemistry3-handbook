@@ -16,7 +16,7 @@ One molecule in four places: at the surface of water, in a ball, round a drop of
 - *Two for one.* A calcium ion takes two soap ions out of the water as scum. So 5 L of hard water with 250 mg/L cost 7.7 g of soap before any lather stays (@law:soa-two-for-one).
 - *Send somebody else.* Carbonate from washing soda takes the calcium first (@sec:soa-washing-soda).
 - *From fat to soap.* A strong base cuts the three tails off a fat. This is work for a factory, because lye burns skin and eyes (@sec:soa-not-at-home).
-- *One product at a time.* Dish soap never meets another cleaner.
+- *One product at a time.* No cleaner ever meets another cleaner.
 
 ## The formulas and their limits
 

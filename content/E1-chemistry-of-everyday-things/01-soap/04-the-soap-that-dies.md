@@ -10,7 +10,7 @@ Two sisters buy the same soap, and each washes a wool pullover in a basin. One l
 The same soap in three waters, after the same shakes. Rain water: foam. Tap water from a town with hard water: grey flakes and no foam. The same tap water with washing soda: foam again. A drawing of what we expect, not a photograph.
 :::
 
-What is in the second water? You cannot see it, and it does no harm to drink. It is a mineral, dissolved, in ions.
+What is in the second water? You cannot see it. It is a mineral, dissolved, in ions.
 
 ::: definition def:soa-hard-water (Hard water) {lean="none: a definition, with nothing to prove"}
 **Hard water** is water with many calcium and magnesium ions, $\ce{Ca^2+}$ and $\ce{Mg^2+}$. Its hardness is given as the mass of calcium carbonate that would hold as many of these ions, in milligrams for a litre.
@@ -78,14 +78,14 @@ Soap that is lost in 5 L of water before a lather stays, computed as in @ex:soa-
 
 People knew a cure long before they knew about ions. They put washing soda into the water and waited, and only then the soap.
 
-Washing soda is sodium carbonate, $\ce{Na2CO3}$. Its carbonate ion, $\ce{CO3^2-}$, has two minus charges, and it holds calcium firmly. The two fall out together as fine chalk (@fig:soa-washing-soda):
+Washing soda is sodium carbonate, $\ce{Na2CO3}$. It irritates the eyes, and its pack carries a warning sign [@clp2026]. It stays closed and out of the reach of children. Its carbonate ion, $\ce{CO3^2-}$, has two minus charges, and it holds calcium firmly. The two fall out together as fine chalk (@fig:soa-washing-soda):
 $$ \ce{Ca^2+(aq) + CO3^2-(aq) -> CaCO3(s)}. $$ {#eq:soa-soda}
 
 ::: figure fig:soa-washing-soda {fig=e1-01-washing-soda-goes-first width=1}
 Carbonate goes first. Left: hard water with carbonate from washing soda. Middle: the calcium is in the chalk. Right: soap comes, and it stays free. The sodium ions are left out.
 :::
 
-One carbonate ion does the work of two soap ions, and it is a much lighter thing. For the basin of @ex:soa-basin you need 0.0125 mol of it, or 1.3 g of dry washing soda, and you save 7.7 g of soap. The powders for the laundry still do this, and Chapter 8 takes them apart. So does a [water softener]{.idx}, in another way. It lets the water run over small beads that hold sodium ions, and they swap them for calcium.
+One carbonate ion does the work of two soap ions, and it is a much lighter thing. For the basin of @ex:soa-basin the sum gives 0.0125 mol of it, or 1.3 g of dry washing soda, and 7.7 g of soap would be saved. This is a sum and not a recipe for your wash: a powder for the laundry has its share in it already. The powders for the laundry still do this, and Chapter 8 takes them apart. So does a [water softener]{.idx}, in another way. It lets the water run over small beads that hold sodium ions, and they swap them for calcium.
 
 And dish liquid? Many of its surfactants have a sulfate head, $\ce{ROSO3-}$, where R is the tail, and calcium holds this head less firmly than the head of a soap. So the second sister gets a foam from her dish liquid and none from the bar. It is a smaller foam than in the hills, because hard water takes some of the lather there too [@dwihardness2026].
 
