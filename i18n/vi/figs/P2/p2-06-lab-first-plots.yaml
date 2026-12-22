@@ -1,9 +1,10 @@
 "2019, measured": "2019, đo thật"
 "simulated": "mô phỏng"
 "glass": "cốc"
-'your $t_\mathrm{s}$': '$t_\mathrm{s}$ của bạn'
+'your $t_\mathrm{s}$': '$t_\mathrm{s}$ đo'
 'your $r$': '$r$ của bạn'
 "law of 2019": "định luật 2019"
 "law of 2025": "định luật 2025"
 "slope 2.07": "độ dốc 2,07"
 "slope 1.07": "độ dốc 1,07"
+"Two graphs with simulated times of the home lab, with error bars of 10 percent, and empty boxes below for your own times. Left: the switch time against the vitamin C, on a line that meets the axis at 1.5 millimoles per litre. The measured times of 2019, in grey, are shorter. Right: the rate against the iodide on two log axes. The law of 2019 gives a line with the slope 2.07, the law of 2025 one with the slope 1.07.": "Hai đồ thị với các thời gian mô phỏng của bài thực hành ở nhà, có thanh sai số 10 phần trăm, và các ô trống bên dưới cho thời gian của bạn. Bên trái: thời gian chờ theo vitamin C, nằm trên một đường thẳng cắt trục ở 1,5 milimol mỗi lít. Các thời gian đo năm 2019, màu xám, ngắn hơn. Bên phải: tốc độ theo iodide trên hai trục logarit. Định luật 2019 cho đường thẳng có độ dốc 2,07, định luật 2025 cho đường có độ dốc 1,07."

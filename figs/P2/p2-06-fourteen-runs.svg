@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.09pt" height="238.65pt" viewBox="0 0 308.09 238.65">
-<!-- figure p2-06-fourteen-runs from figs/P2/p2-06-fourteen-runs.py, function fourteen_runs; no label -->
-<metadata id="m3-figure">{"name": "p2-06-fourteen-runs", "source": "figs/P2/p2-06-fourteen-runs.py", "function": "fourteen_runs", "labels": [], "sha256": "43b6ea53bb30cfade49575486577d3b509fc00bdfd8b339a556b935888d3e865", "kind": "graph", "alt": "Two graphs against the pressure of N2O5 at the start, from 33 to 696 millimetres of mercury. Above, the rate constants of 14 runs on a log axis lie on five level lines, one for each temperature from 25 to 65 degrees Celsius. A dashed line shows how the constant at 35 degrees would grow with order two. Below, each constant against the mean of its temperature: the runs differ by minus 7 to plus 12 percent."}</metadata>
+<!-- figure p2-06-fourteen-runs from figs/P2/p2-06-fourteen-runs.py, function fourteen_runs; fig:fas-fourteen-runs -->
+<metadata id="m3-figure">{"name": "p2-06-fourteen-runs", "source": "figs/P2/p2-06-fourteen-runs.py", "function": "fourteen_runs", "labels": ["fig:fas-fourteen-runs"], "sha256": "43b6ea53bb30cfade49575486577d3b509fc00bdfd8b339a556b935888d3e865", "kind": "graph", "alt": "Two graphs against the pressure of N2O5 at the start, from 33 to 696 millimetres of mercury. Above, the rate constants of 14 runs on a log axis lie on five level lines, one for each temperature from 25 to 65 degrees Celsius. A dashed line shows how the constant at 35 degrees would grow with order two. Below, each constant against the mean of its temperature: the runs differ by minus 7 to plus 12 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -39,7 +39,7 @@ def lab_first_plots(c):
     own_row(c, 0, 12, -5.6, 1.35, (1, 2, 3, 4, 11), ("glass", "your $t_\\mathrm{s}$"))
 
     xt, yt = (4, 6, 8, 12), (2, 5, 10, 20, 50, 100, 200)
-    g = pl.Frame(c, (math.log10(3), math.log10(14.5)), (math.log10(2), math.log10(200)), box=(18, 0, 28, 11))
+    g = pl.Frame(c, (math.log10(3), math.log10(14.5)), (math.log10(2), math.log10(200)), box=(17.2, 0, 27.2, 11))
     g.axes("", "r", yunit=r"\text{µmol/(L\,s)}", xticks=[math.log10(v) for v in xt],
            xticklabels=[str(v) for v in xt], yticks=[math.log10(v) for v in yt], yticklabels=[str(v) for v in yt],
            over=(0.4, 0.6))
@@ -52,6 +52,6 @@ def lab_first_plots(c):
         end = end + (0.2, 0.6 if law == "2025" else -0.4)
         c.text(end, "law of " + law, pos="right", color=IODIDE, gap=2)
         c.text(end - (0, 1.1), f"slope {fit.slope:.2f}", pos="right", color=MARK, gap=2)
-    c.label((28.4, -1.5), r"m_0\ (\mathrm{mmol/L})", pos="left", gap=0)
+    c.label((27.6, -1.5), r"m_0\ (\mathrm{mmol/L})", pos="left", gap=0)
     c.text(g(math.log10(3.15), math.log10(145)), "simulated", pos="right", color=IODIDE, gap=0)
-    own_row(c, 18, 28, -5.6, 1.35, (1, 5, 6, 7, 11), ("glass", "your $r$"))
+    own_row(c, 17.2, 27.2, -5.6, 1.35, (1, 5, 6, 7, 11), ("glass", "your $r$"))

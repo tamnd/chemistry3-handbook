@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.98pt" height="203.44pt" viewBox="0 0 306.98 203.44">
-<!-- figure p2-06-lab-warm-and-cold from figs/P2/p2-06-lab-warm-and-cold.py, function lab_warm_and_cold; no label -->
-<metadata id="m3-figure">{"name": "p2-06-lab-warm-and-cold", "source": "figs/P2/p2-06-lab-warm-and-cold.py", "function": "lab_warm_and_cold", "labels": [], "sha256": "759fe17281c8510f76e46a90b81a7c5a85b901b6cfe8f755cf434a9fb90c467a", "kind": "graph", "sidecar": "6e62af17625f5c0660245e3b85220d237c6f2b0c293076246292d2238d84c71c", "alt": "A graph of the natural logarithm of the rate against 1000 divided by the temperature in kelvin, from simulated times of glasses at 35, 22 and 10 degrees Celsius. The laws of 2019 and 2025 give two parallel lines, the second one higher. Both slopes give an activation energy of 63 plus or minus 4 kilojoules per mole. Below are empty boxes for your own times."}</metadata>
+<!-- figure p2-06-lab-warm-and-cold from figs/P2/p2-06-lab-warm-and-cold.py, function lab_warm_and_cold; fig:fas-lab-warm-and-cold -->
+<metadata id="m3-figure">{"name": "p2-06-lab-warm-and-cold", "source": "figs/P2/p2-06-lab-warm-and-cold.py", "function": "lab_warm_and_cold", "labels": ["fig:fas-lab-warm-and-cold"], "sha256": "759fe17281c8510f76e46a90b81a7c5a85b901b6cfe8f755cf434a9fb90c467a", "kind": "graph", "sidecar": "c8d4ea545b4ccdac66c4c3b949dad81ed9d6b63766fd1934b0319e4c9b7689e2", "alt": "A graph of the natural logarithm of the rate against 1000 divided by the temperature in kelvin, from simulated times of glasses at 35, 22 and 10 degrees Celsius. The laws of 2019 and 2025 give two parallel lines, the second one higher. Both slopes give an activation energy of 63 plus or minus 4 kilojoules per mole. Below are empty boxes for your own times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

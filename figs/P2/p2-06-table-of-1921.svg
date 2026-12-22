@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.54pt" height="206.16pt" viewBox="0 0 366.54 206.16">
-<!-- figure p2-06-table-of-1921 from figs/P2/p2-06-table-of-1921.py, function table_of_1921; no label -->
-<metadata id="m3-figure">{"name": "p2-06-table-of-1921", "source": "figs/P2/p2-06-table-of-1921.py", "function": "table_of_1921", "labels": [], "sha256": "900aa1bf963a0dd6c7be49f042a0764953eb226574ef81288909cfa41a92cbdb", "kind": "drawing", "alt": "A part of a table of 1921, typed again, for run 26 at 55 degrees Celsius. The columns are the time, the pressure, its rise, the N2O5 that has reacted, and 1000 k. Marks show that one k comes from two rows, that the last row gives all the N2O5, 331.3 millimetres of mercury, and that 539.8 at 9 minutes is a misprint: less 331.3 it gives 208.5, but the table has 207.7."}</metadata>
+<!-- figure p2-06-table-of-1921 from figs/P2/p2-06-table-of-1921.py, function table_of_1921; fig:fas-table-of-1921 -->
+<metadata id="m3-figure">{"name": "p2-06-table-of-1921", "source": "figs/P2/p2-06-table-of-1921.py", "function": "table_of_1921", "labels": ["fig:fas-table-of-1921"], "sha256": "900aa1bf963a0dd6c7be49f042a0764953eb226574ef81288909cfa41a92cbdb", "kind": "drawing", "alt": "A part of a table of 1921, typed again, for run 26 at 55 degrees Celsius. The columns are the time, the pressure, its rise, the N2O5 that has reacted, and 1000 k. Marks show that one k comes from two rows, that the last row gives all the N2O5, 331.3 millimetres of mercury, and that 539.8 at 9 minutes is a misprint: less 331.3 it gives 208.5, but the table has 207.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

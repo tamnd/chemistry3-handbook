@@ -25,6 +25,12 @@ Do not make this substance. It is a strong oxidizer, and the brown gas that come
 | 9 | 148.5 | 30 | 22.3 |
 | 10 | 135.6 | 38 | 11.3 |
 
+The paper prints what has reacted, and $c$ is 331.3 mmHg less that number. @fig:fas-table-of-1921 shows how to read its table.
+
+::: figure fig:fas-table-of-1921 {fig=p2-06-table-of-1921 width=1}
+A part of the table for run 26, typed again and not a photograph [@daniels1921, Table II]. Each $k$ comes from two readings, one after the other. The last row gives all the $\ce{N2O5}$ of the start. At 9 minutes the pressure and its rise do not agree; 539.0 mmHg would fit.
+:::
+
 **The 14 runs.** Each run has its pressure at the start and the average rate constant of the authors.
 
 | $\theta$, °C | Start, mmHg | 1000 $k$, 1/min |
@@ -72,10 +78,14 @@ Do your own work first. The program `P2/arrhenius-1921` does the same steps, and
 - **Order.** For run 26 the line of $\ln c$ misses 0.01 percent of the spread of the points, and the line of $1/c$ misses 16 percent. The second one bends. So this run rules out order two.
 - **Rate constant.** All 16 readings give 0.0900 ± 0.0003 per minute, and the first eleven give 0.0912 ± 0.0002. The two differ by more than their errors. The authors have 0.0909, the average of the intervals.
 - **The start.** With 1 mmHg more or less, $k$ becomes 0.0881 or 0.0921. That is 2 percent, and the fit states 0.3 percent. Late in the run little is left, so a small error there counts for much. The authors read the pressure to about 1 mmHg.
-- **Between the runs.** From 33 to 696 mmHg the constant does not grow with the pressure. The highest value belongs to the lowest pressure at 65 °C, and the authors left this run out of their average.
+- **Between the runs.** From 33 to 696 mmHg the constant does not grow with the pressure (@fig:fas-fourteen-runs). The highest value belongs to the lowest pressure at 65 °C, and the authors left this run out of their average.
 - **Activation energy.** The six points give 103.1 ± 0.5 kJ/mol. The authors have 24,700 cal/mol, which is 103.3 kJ/mol. The two agree.
 - **Prediction.** The line of the five upper temperatures gives \qty{7.5e-7}{1/s} at 0 °C, uncertain by 8 percent. The paper has \qty{7.9e-7}{1/s}, which is 5 percent more. The line passed this test, 25 degrees below its last point.
 - **Misprint.** The average of the three printed numbers is 0.00403. With 0.00201, as another table of the paper has it, the average is 0.00203.
+
+::: figure fig:fas-fourteen-runs {fig=p2-06-fourteen-runs width=1}
+The 14 runs of 1921 against the pressure of $\ce{N2O5}$ at the start [@daniels1921, Table II]. Above: each level line is the mean of one temperature. The dashed line shows how the constant at 35 °C would grow with order two. Below: the distance of each run from its mean.
+:::
 
 **Which uncertainty is honest?** The fit of one run states 0.3 percent. The three runs at 35 °C differ by 16 percent from the lowest to the highest. A repeat shows errors that one run hides, as a start that was read wrong or a small leak. So give the scatter between the runs, and say how many runs there were.
 

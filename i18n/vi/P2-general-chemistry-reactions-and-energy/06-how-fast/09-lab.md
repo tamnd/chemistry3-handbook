@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ iodine trên bàn bếp
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/09-lab.md
-source_hash: ae6c409a
+source_hash: 619b4ade
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,12 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 | Kính bảo hộ và găng tay | mỗi thứ một bộ | bạn |
 
 Bạn còn cần những cốc nhỏ trong suốt, hai lọ có nắp, một cái khay, giấy trắng, một nhiệt kế và một điện thoại có đồng hồ bấm giờ.
+
+@fig:fas-lab-setup vẽ tất cả những thứ này.
+
+::: figure fig:fas-lab-setup {fig=p2-06-lab-setup width=1}
+Mọi thứ cho 14 cốc, vẽ cùng một tỉ lệ. Hàng trên: những thứ bạn mua. Hàng giữa: dung dịch gốc V và I, nước tinh bột và hai cái bát. Hàng dưới: cốc A và cốc B, mỗi cốc 7,5 mL, bốn ống tiêm và đồng hồ bấm giờ.
+:::
 
 Các lượng này theo ba phiên bản nhà bếp đã công bố [@wright2002a; @kerr2019; @libretexts2026]. Chúng tôi làm mỗi cốc nhỏ hơn, để 4,5 mL cồn iodine đủ cho cả 14 cốc. Tinh bột để sống, như trong phiên bản thứ ba, nên bạn không phải đun sôi gì cả.
 
@@ -118,6 +124,16 @@ Trước khi đổi màu, hầu hết iodine ở dạng iodide, nên $[\mathrm{I
 | Số đo của bạn | | | |
 
 Chương trình dùng $E_\mathrm{a} = 56$ kJ/mol, và bộ này lệch 1,6 lần sai số chuẩn. Cứ mười bộ thì có một bộ lệch như vậy do ngẫu nhiên.
+
+@fig:fas-lab-first-plots và @fig:fas-lab-warm-and-cold vẽ bộ số này. Hãy ghi số đo của bạn vào các ô trống và vẽ các điểm của bạn bên cạnh các điểm của chúng tôi.
+
+::: figure fig:fas-lab-first-plots {fig=p2-06-lab-first-plots width=1}
+Hai đồ thị đầu tiên, với các thời gian mô phỏng và thanh sai số 10 phần trăm. Bên trái: thời gian theo định luật 2019; đường thẳng cắt trục $c_0$ ở 1,5 mmol/L, gần $b_0$. Bên phải: tốc độ theo cả hai định luật, trên hai trục logarit. Các điểm xám được đo năm 2019 với nước 40 °C, nên phản ứng nhanh hơn [@kerr2019]. $c_0$ của chúng là toàn bộ vitamin C, chưa trừ phần mà các phân tử iodine lúc đầu dùng hết.
+:::
+
+::: figure fig:fas-lab-warm-and-cold {fig=p2-06-lab-warm-and-cold width=1}
+Tốc độ ở 10, 22 và 35 °C, với các thời gian mô phỏng và $r$ tính bằng mol/(L s). Hai định luật cho hai đường thẳng ở độ cao khác nhau nhưng cùng độ dốc, nên cả hai cho 63 ± 4 kJ/mol.
+:::
 
 **Dữ liệu của bạn loại bỏ điều gì.** Hai bài báo không thống nhất về chiếc đồng hồ này. Năm 2019, thời gian chờ được khớp với $n = 2$, còn hydrogen peroxide dư rất nhiều và không có mặt trong định luật [@kerr2019]. Năm 2025, thời gian chờ được khớp với $n = 1$ và $p = 1$ trong một khoảng rộng của hydrogen peroxide [@alsaleh2025]. Định luật nào cách $n$ và $p$ của bạn hơn hai lần sai số chuẩn? Định luật đó bị loại bỏ cho các cốc của bạn. Định luật còn lại chưa được chứng minh: nó đã qua một phép thử.
 

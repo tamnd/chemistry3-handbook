@@ -1,7 +1,7 @@
 ---
 title: Mười bốn lần chạy năm 1921
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/10-data-lab.md
-source_hash: 241cdf03
+source_hash: 6e78dc05
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,12 @@ Không được điều chế chất này. Nó là chất oxi hoá mạnh, và k
 | 8 | 163,3 | 26 | 32,0 |
 | 9 | 148,5 | 30 | 22,3 |
 | 10 | 135,6 | 38 | 11,3 |
+
+Bài báo in lượng đã phản ứng, và $c$ bằng 331,3 mmHg trừ đi số đó. @fig:fas-table-of-1921 cho thấy cách đọc bảng của bài báo.
+
+::: figure fig:fas-table-of-1921 {fig=p2-06-table-of-1921 width=1}
+Một phần của bảng cho lần chạy 26, được gõ lại chứ không phải ảnh chụp [@daniels1921, Table II]. Mỗi $k$ được tính từ hai số đo liền nhau. Hàng cuối cho toàn bộ $\ce{N2O5}$ lúc đầu. Ở phút thứ 9, áp suất và mức tăng của nó không khớp nhau; 539,0 mmHg thì khớp.
+:::
 
 **Mười bốn lần chạy.** Mỗi lần chạy có áp suất lúc đầu và hằng số tốc độ trung bình của các tác giả.
 
@@ -76,10 +82,14 @@ Hãy tự làm trước. Chương trình `P2/arrhenius-1921` làm đúng các b�
 - **Bậc.** Với lần chạy 26, đường thẳng của $\ln c$ bỏ sót 0,01 phần trăm độ phân tán của các điểm, còn đường thẳng của $1/c$ bỏ sót 16 phần trăm. Đường thứ hai bị cong. Vậy lần chạy này loại bỏ bậc hai.
 - **Hằng số tốc độ.** Cả 16 số đo cho 0,0900 ± 0,0003 mỗi phút, còn mười một số đo đầu cho 0,0912 ± 0,0002. Hai kết quả lệch nhau nhiều hơn sai số của chúng. Các tác giả có 0,0909, trung bình của các khoảng thời gian.
 - **Lúc đầu.** Thêm hoặc bớt 1 mmHg, $k$ thành 0,0881 hoặc 0,0921. Đó là 2 phần trăm, trong khi phép khớp nói 0,3 phần trăm. Cuối lần chạy chỉ còn lại ít chất, nên một sai số nhỏ ở đó có ảnh hưởng lớn. Các tác giả đọc áp suất chính xác đến khoảng 1 mmHg.
-- **Giữa các lần chạy.** Từ 33 đến 696 mmHg, hằng số không tăng theo áp suất. Giá trị cao nhất thuộc về áp suất thấp nhất ở 65 °C, và các tác giả đã không tính lần chạy này vào trung bình.
+- **Giữa các lần chạy.** Từ 33 đến 696 mmHg, hằng số không tăng theo áp suất (@fig:fas-fourteen-runs). Giá trị cao nhất thuộc về áp suất thấp nhất ở 65 °C, và các tác giả đã không tính lần chạy này vào trung bình.
 - **Năng lượng hoạt hoá.** Sáu điểm cho 103,1 ± 0,5 kJ/mol. Các tác giả có 24 700 cal/mol, tức là 103,3 kJ/mol. Hai giá trị khớp nhau.
 - **Dự đoán.** Đường thẳng của năm nhiệt độ cao hơn cho \qty{7.5e-7}{1/s} ở 0 °C, với độ bất định 8 phần trăm. Bài báo có \qty{7.9e-7}{1/s}, nhiều hơn 5 phần trăm. Đường thẳng đã qua phép thử này, ở 25 độ dưới điểm cuối của nó.
 - **Lỗi in.** Trung bình của ba số in ra là 0,00403. Với 0,00201, như trong một bảng khác của bài báo, trung bình là 0,00203.
+
+::: figure fig:fas-fourteen-runs {fig=p2-06-fourteen-runs width=1}
+Mười bốn lần chạy năm 1921 theo áp suất của $\ce{N2O5}$ lúc đầu [@daniels1921, Table II]. Phía trên: mỗi đường nằm ngang là trung bình của một nhiệt độ. Đường nét đứt cho thấy hằng số ở 35 °C sẽ tăng thế nào nếu phản ứng có bậc hai. Phía dưới: mỗi lần chạy lệch bao xa khỏi trung bình của nó.
+:::
 
 **Độ bất định nào là trung thực?** Phép khớp của một lần chạy nói 0,3 phần trăm. Ba lần chạy ở 35 °C chênh nhau 16 phần trăm từ thấp nhất đến cao nhất. Việc làm lại cho thấy những sai số mà một lần chạy che đi, như một áp suất lúc đầu đọc sai hoặc một chỗ rò nhỏ. Vì vậy hãy cho độ tản mát giữa các lần chạy, và nói rõ có bao nhiêu lần chạy.
 
