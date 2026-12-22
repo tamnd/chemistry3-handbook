@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="108.07pt" viewBox="0 0 377.96 108.07">
 <!-- figure f3-11-birge-by-eye from figs/F3/f3-11-birge-by-eye.py, function birge_by_eye; fig:man-birge-by-eye -->
-<metadata id="m3-figure">{"name": "f3-11-birge-by-eye", "source": "figs/F3/f3-11-birge-by-eye.py", "function": "birge_by_eye", "labels": ["fig:man-birge-by-eye"], "sha256": "d7a8bf8fa21c51bcf264fedfc93e51140aa928580e166256cad7b043599c7c6a", "kind": "graph", "alt": "Three graphs with six bars each. In the first all dots lie near one level and the bars are much longer than the differences, 0.4. In the second about four of six bars reach the level line, 1.0. In the third most bars miss it by several lengths, 3.7."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-birge-by-eye", "source": "figs/F3/f3-11-birge-by-eye.py", "function": "birge_by_eye", "labels": ["fig:man-birge-by-eye"], "sha256": "208381e97a1b90bdfefaa2cc3e7b4ca48ac03c606200a717ca32f264dae4da4c", "kind": "graph", "alt": "Three graphs with six bars each. In the first all dots lie near one level and the bars are much longer than the differences, 0.4. In the second about four of six bars reach the level line, 1.0. In the third most bars miss it by several lengths, 3.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

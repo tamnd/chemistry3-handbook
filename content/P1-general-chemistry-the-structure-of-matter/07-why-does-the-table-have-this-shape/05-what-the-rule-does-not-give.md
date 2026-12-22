@@ -1,5 +1,5 @@
 ---
-title: What the Rule Does Not Give
+title: What the rule does not give
 ---
 
 A rule that gives the whole table is a good rule. Is it always right? You can ask the atoms one by one. The lines in their light tell which arrangement has the lowest energy, and the answers are collected in a list for the elements 1 to 108 [@kramida2024]. Only for the last few did nobody see such lines. People have made some atoms of them, and from element 104 on the list has the result of a calculation.

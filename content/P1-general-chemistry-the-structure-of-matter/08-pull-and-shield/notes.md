@@ -12,13 +12,13 @@ Linus Pauling chose 4.0 for fluorine by hand, as @sec:pul-too-strong says. We kn
 
 ## One open question
 
-Which end of the bond between hydrogen and astatine is negative? In HF, HCl, HBr and HI it is the halogen. About astatine, the next one down, the scales do not agree. Pauling's table gives both elements 2.2. Allen's has 2.39 for astatine and 2.30 for hydrogen [@pubchem2026]. In 2020 a group at CERN measured for the first time how much energy an astatine atom gives out when it takes an electron. It is 2.416 eV. From the two prices they computed Mulliken's number, and there astatine comes out *below* hydrogen, 5.87 against 7.18 eV. So they expect the hydrogen to be the negative end [@leimbach2020].
+Which end of the bond between hydrogen and astatine is negative? In HF, HCl, HBr and HI it is the halogen. About astatine, the next one down, the scales do not agree. Pauling's table gives both elements 2.2. Allen's has 2.39 for astatine and 2.30 for hydrogen [@pubchem2026]. In 2020 a group at CERN measured for the first time how much energy an astatine atom gives out when it takes an electron. It is 2.416 eV. From the two prices they computed the mean, which Robert Mulliken had proposed as a measure of the pull. On this scale astatine comes out *below* hydrogen, 5.87 against 7.18 eV. So they expect the hydrogen to be the negative end [@leimbach2020].
 
 The work is hard because astatine has to be made. The isotope that doctors would like to use against cancer has lost half of its atoms after about seven hours. For elements that are heavier still, there are even fewer atoms, and they live for a shorter time. For many of them nobody has measured either price. Does the saw go on there? Computations say something about it, and experiments have only begun.
 
 ## Where it goes
 
-In Chapter 9 the bill of 147 kJ/mol gets paid, and electronegativity helps to sort bonds. Chapter 10 returns to the metal corner. Chapter 11 needs the negative and the positive end of a bond, to say which molecules have two poles. The sizes of ions come back in volume I1, where they decide how crystals are built. Volume Q1 gives up the steady average of @mod:pul-effective-charge and computes how the electrons keep out of each other's way.
+In Chapter 9 the bill of 147 kJ/mol gets paid, the metal corner comes back as a pool of electrons, and electronegativity helps to sort bonds. Chapter 11 needs the negative and the positive end of a bond, to say which molecules have two poles. The sizes of ions come back in volume I1, where they decide how crystals are built. Volume Q1 gives up the steady average of @mod:pul-effective-charge and computes how the electrons keep out of each other's way.
 
 ## Other books
 

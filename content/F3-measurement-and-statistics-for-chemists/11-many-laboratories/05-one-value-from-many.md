@@ -103,7 +103,7 @@ The six institutes, before and after. Left: the bars as stated. Right: with an e
 
 With 1.4 µg/kg the common value moves to 33.6 and its uncertainty grows to 0.6. NIST finds the extra scatter by another recipe and reports 33.6 with an uncertainty of 0.75 [@possolo2015, page 43]. The two recipes agree on the value. They differ on the uncertainty, because six laboratories are few to find a scatter from (@sec:sca-scatter-of-s).
 
-Something else happened on the way. Look at the votes. As stated, NIST had 40 of 100 votes. With the extra scatter it has 19, and all six are nearly equal. The more the houses differ, the less it matters how well each one repeats. That is what went wrong with the tablets at the start of this section. There the $s$ of each laboratory knew only the inside, and $s_\mathrm{L}$ was four times as large.
+Something else happened on the way. Look at the votes. As stated, NIST had 40 of 100 votes. With the extra scatter it has 19, and all six are nearly equal. The more the houses differ, the less it matters how well each one repeats. That is what went wrong with the tablets at the start of this section. There the $s$ of each laboratory knew only the inside, and with L137 in the trial $s_\mathrm{L}$ was four times as large.
 
 | What you know about the values | What you take |
 | ------------------------------ | ------------- |

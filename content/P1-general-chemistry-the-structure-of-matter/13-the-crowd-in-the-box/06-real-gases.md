@@ -16,7 +16,7 @@ Near 1 bar both gases keep the law. Then they part. Carbon dioxide drops below t
 
 ## Two things that the forty balls did not have
 
-Go back to the box of section 3. Its balls had two properties that no molecule has. They were points, without size. And they took no notice of each other. @fig:gas-size-and-pull puts both things right.
+Go back to the box of @sec:hits-on-a-wall. Its balls had two properties that no molecule has. They were points, without size. And they took no notice of each other. @fig:gas-size-and-pull puts both things right.
 
 ::: figure fig:gas-size-and-pull {fig=p1-13-size-and-pull width=1 interactive=sticky-balls}
 Not to scale: these balls are far too close for a gas. (a) A ball with a size keeps the centres of the others out of a ring around it. The dashed ball touches the ring's owner and cannot come nearer. (b) A ball that flies to the wall has neighbours behind it and none in front. Their pull slows it down.
@@ -84,7 +84,7 @@ Read the tiles from left to right: more pressure brings the molecules closer, an
 - Near the point where the gas becomes a liquid: expect a pressure lower than the law says.
 - Squeezed hard: expect a pressure higher than the law says.
 
-One debt is left from section 2. Regnault found that carbon dioxide grows a little more than air from ice to boiling water. Now you can say why. In the cold the pull has more effect. At 1 atm carbon dioxide in melting ice takes 0.67 percent less room than the law gives it, and in boiling water only 0.23 percent less. It starts smaller than it should, so it grows by more. The tiny difference in his table was the pull between molecules.
+One debt is left from @sec:one-law-for-all-gases. Regnault found that carbon dioxide grows a little more than air from ice to boiling water. Now you can say why. In the cold the pull has more effect. At 1 atm carbon dioxide in melting ice takes 0.67 percent less room than the law gives it, and in boiling water only 0.23 percent less. It starts smaller than it should, so it grows by more. The tiny difference in his table was the pull between molecules.
 
 And that is the large news of this section. Molecules pull each other. Cool a gas, press it, and the pull wins for good: the crowd falls together and becomes a liquid. But a molecule of carbon dioxide has no charge, and an atom of helium has nothing at all to hold with. What pulls?
 

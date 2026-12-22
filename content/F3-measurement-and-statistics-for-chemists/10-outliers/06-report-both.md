@@ -34,7 +34,9 @@ Give the copper in the flour by four rules, each with its standard uncertainty.
 | without 28.95 and 5.28, mean | 22 | 3.11 | 0.11 |
 | keep all, median | 24 | 3.39 | 0.13 |
 
-The mean of all 24 stands apart. The three others lie much closer together, but they do not say the same. From the lowest to the highest it is 0.27 µg/g, twice as much as the uncertainty of any of them. So part of the doubt about this flour comes from the choice of the rule, and no row of the table shows it (@fig:odd-both-results). If you report only one row, the reader never learns of that part.
+The 0.13 comes from the rule for a bell. This flour is no bell, and in @lab:odd-flour a computer finds 0.19.
+
+The mean of all 24 stands apart. The three others lie much closer together, but they do not say the same. From the lowest to the highest it is 0.27 µg/g, about twice the uncertainty that each of them states. So part of the doubt about this flour comes from the choice of the rule, and no row of the table shows it (@fig:odd-both-results). If you report only one row, the reader never learns of that part.
 :::
 
 ::: figure fig:odd-both-results {fig=f3-10-both-results width=0.95}

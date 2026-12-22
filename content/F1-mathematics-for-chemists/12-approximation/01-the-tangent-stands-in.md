@@ -58,7 +58,7 @@ $$ 0 \;<\; \mathrm{e}^{-kt} - (1 - kt) \;<\; \frac{(kt)^2}{2} \qquad \text{for }
 
 Two things are in this line. It says on which side you are wrong: the straight line is always too low. And it says how much at the most: half of the square of $kt$. You can work this out without a single exponential. For 20 days it is $0.1002^2/2 = 0.0050$, and the table has 0.0049. @fig:apx-gap draws the gap and its bound.
 
-::: figure fig:apx-gap {fig=f1-12-gap width=1}
+::: figure fig:apx-gap {fig=f1-12-gap width=1 interactive=tangent-gap}
 (a) The gap at 40 and at 80 days, as an upright bar between the line and the curve. (b) The bars on their own, enlarged, for every tenth day. The dashed curve is the bound $(kt)^2/2$.
 :::
 

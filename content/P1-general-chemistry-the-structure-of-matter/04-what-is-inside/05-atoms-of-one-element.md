@@ -8,7 +8,7 @@ A scale in the laboratory cannot answer this. It weighs a million million atoms 
 
 ## A scale for single ions {#sec:nuc-a-scale-for-single-ions}
 
-You have met the tools for it in Section 4.1. A voltage can push a charged particle, and a magnet bends its path. Knock an electron off an atom, and you have a positive ion that both can move. @fig:nuc-mass-spectrometer shows one way.
+You have met the tools for it in @sec:a-ray-that-bends. A voltage can push a charged particle, and a magnet bends its path. Knock an electron off an atom, and you have a positive ion that both can move. @fig:nuc-mass-spectrometer shows one way.
 
 ::: figure fig:nuc-mass-spectrometer {fig=p1-04-mass-spectrometer width=0.85}
 One kind of mass spectrometer. With 3000 V and a field of 0.5 T the ions of mass 35 go around a circle with a radius of 9.3 cm. Those of mass 37 need 9.6 cm. The difference is drawn five times too large.

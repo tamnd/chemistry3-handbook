@@ -1,0 +1,29 @@
+code: E1
+title: Chemistry of Everyday Things
+description: >-
+  One drop of soap takes the fat off a plate that a whole bucket of water cannot clean. This volume walks through one house on one ordinary day, from the soap at seven in the morning to the lamp at night, and asks of each thing what is in it and how it works. You learn why hard water kills the lather, what the number on a sunscreen promises, what a tablet is besides its medicine, which cleaners must never meet, and how to read the label of anything. For every curious reader, at home and with no teacher; each idea is told from zero, and no chapter needs the one before it.
+slug: chemistry-of-everyday-things
+level: undergraduate
+year: 1
+budget: 320                      # the plan counts 610; Chapters 1 and 12 are built and counted first (docs/plan/volumes/E1.md, Section 2.3)
+prerequisites: [S20, S22]
+math3: []
+phys3: []
+cas: [46, 62]
+units: SI
+lean_lib: E1
+chapters:
+  - 01-soap
+  - 02-shampoo-and-conditioner
+  - 03-teeth
+  - 04-sun-and-skin
+  - 05-coffee-tea-and-a-cup-of-water
+  - 06-pots-and-pans
+  - 07-baking-powder-bread-and-bubbles
+  - 08-the-laundry
+  - 09-limescale-rust-and-drains
+  - 10-paint-glue-and-plastic
+  - 11-batteries-lamps-and-screens
+  - 12-the-medicine-cabinet
+  - 13-reading-a-label
+  - 14-one-day-one-notebook

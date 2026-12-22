@@ -93,7 +93,7 @@ You can go in the other direction as well. Oxygen takes up one electron and beco
 The distance between the two oxygen nuclei for one to four electrons in $\pi^*$. The first three are free particles [@huberherzberg2026], and the value of $\ce{O2-}$ is known less well. The hollow point is the O-O bond in hydrogen peroxide [@herberth2021], where each oxygen atom also holds a hydrogen atom.
 :::
 
-With four electrons both $\pi^*$ orbitals are full and the order is one. That is the single bond between the oxygen atoms of hydrogen peroxide, the same one that ruled out the second dot drawing in Section 12.1.
+With four electrons both $\pi^*$ orbitals are full and the order is one. That is the single bond between the oxygen atoms of hydrogen peroxide, the same one that ruled out the second dot drawing in @sec:oxygen-stays.
 
 ## Ask the lamp
 
@@ -115,7 +115,7 @@ One comparison is worth a second look. A free oxygen atom holds its electron wit
 
 ## The list again
 
-Section 12.1 ended with four facts that a better picture has to give. Go through them.
+@sec:oxygen-stays ended with four facts that a better picture has to give. Go through them.
 
 1. *One pair holds two hydrogen atoms, and even one electron holds two protons.* Two electrons in $\sigma$ give the order 1, one electron gives ½.
 2. *Two helium atoms form no molecule.* Two down, two up.

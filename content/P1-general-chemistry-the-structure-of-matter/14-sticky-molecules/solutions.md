@@ -170,7 +170,7 @@ A real test needs another measurement, one that sees the bonds and not the heat.
 2. $0.30 \times 72.0 = 21.6$ mJ. The surface of the water at the start is so small beside it that we can leave it out.
 3. At 25 °C 1.00 mL has 0.997 g, or 0.0553 mol. That needs $0.0553 \times 44.0 = 2.43$ kJ. Even a drop of fog has nearly all its molecules inside. One in ten thousand or so lies at the surface, and it has lost only a part of its neighbours. So the fog is cheap to make, in energy, and dear to dry.
 
-*A check with a count.* A molecule at the surface has $\qty{9.66e-20}{m^2}$, so 0.30 m² has $3.1\times10^{18}$ molecules. In 0.0553 mol there are $3.3\times10^{22}$. That is one in 11 000, and each of them costs a tenth of the full price. So the ratio should be near 110 000, and $2430/0.0216$ is 113 000.
+*A check with a count.* A molecule at the surface has $\qty{9.66e-20}{m^2}$, so 0.30 m² has $3.1\times10^{18}$ molecules. In 0.0553 mol there are $3.3\times10^{22}$. That is one in 11,000, and each of them costs a tenth of the full price. So the ratio should be near 110,000, and $2430/0.0216$ is 113 000.
 :::
 
 ::: answer exr:sti-full-bottle
@@ -212,7 +212,7 @@ There is a fifth one for sharp eyes. You do not see steam. The white cloud above
 
 ::: solution exr:sti-gecko-hairs
 1. The weight is $0.050 \times 9.81 = 0.49$ N. Divided by $\qty{40e-6}{N}$ this gives 12 300 hairs.
-2. $12\,300/14\,400 = 0.85$ mm², a dot made with a pen. The root of 14 400 is 120, so there are 120 hairs along each millimetre, and from one to the next there are $1000/120 = 8.3$ µm.
+2. $12\,300/14\,400 = 0.85$ mm², a dot made with a pen. The root of 14,400 is 120, so there are 120 hairs along each millimetre, and from one to the next there are $1000/120 = 8.3$ µm.
 3. The person weighs $70 \times 9.81 = 687$ N and needs $1.7\times10^7$ hairs. They stand on 1190 mm², or 12 cm², and a palm has about 100 cm². So the sum says that one hand is enough! It is the sum that is too kind. It lets each hair touch the wall and pull at its best, all at the same moment. On a stiff pad most hairs would hang in the air above the hills and valleys of a real wall. The load would also sit on one edge and peel the pad off, hair by hair. And at each step you must get the hand off again.
 
 An estimate that says "possible" is not the end of the work. It tells you where to look for the difficulty.

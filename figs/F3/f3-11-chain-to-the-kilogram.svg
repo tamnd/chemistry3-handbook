@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="123.87pt" viewBox="0 0 366.37 123.87">
 <!-- figure f3-11-chain-to-the-kilogram from figs/F3/f3-11-chain-to-the-kilogram.py, function chain; fig:man-chain-to-the-kilogram -->
-<metadata id="m3-figure">{"name": "f3-11-chain-to-the-kilogram", "source": "figs/F3/f3-11-chain-to-the-kilogram.py", "function": "chain", "labels": ["fig:man-chain-to-the-kilogram"], "sha256": "3f1839cbfd7a27585bec8e8e8762b80a857b9958ab7f2f2bc87b7ac65f3d0ed8", "kind": "drawing", "alt": "Eight steps of a stair that goes down from left to right: the Planck constant, the standards of a country, weights of the classes E1, E2, F1, F2 and M1, and a kitchen scale. Beside the weights stand 0.05, 0.16, 0.5, 1.6 and 5 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-chain-to-the-kilogram", "source": "figs/F3/f3-11-chain-to-the-kilogram.py", "function": "chain", "labels": ["fig:man-chain-to-the-kilogram"], "sha256": "24db74ee77e09f83d8737592d7aa0ed1b0d074357c54b628f4913f6bbe9ba8a5", "kind": "drawing", "alt": "Eight steps of a stair that goes down from left to right: the Planck constant, the standards of a country, weights of the classes E1, E2, F1, F2 and M1, and a kitchen scale. Beside the weights stand 0.05, 0.16, 0.5, 1.6 and 5 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

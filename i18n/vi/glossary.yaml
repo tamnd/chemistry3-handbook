@@ -759,6 +759,73 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: system
+    vi: hệ
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surroundings
+    vi: môi trường
+    home: P2
+    source: choice of this project
+    note: of a system. No school or university textbook was opened for this term yet
+  - en: heat
+    vi: nhiệt
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: work
+    vi: công
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: endothermic
+    vi: thu nhiệt
+    home: P2
+    source: GDPT 2018
+  - en: exothermic
+    vi: toả nhiệt
+    home: P2
+    source: GDPT 2018
+  - en: reaction enthalpy
+    vi: biến thiên enthalpy của phản ứng
+    home: P2
+    source: GDPT 2018
+  - en: internal energy
+    vi: nội năng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: state function
+    vi: hàm trạng thái
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard state
+    vi: trạng thái chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: heat capacity
+    vi: nhiệt dung
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: calorimeter
+    vi: nhiệt lượng kế
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bomb calorimeter
+    vi: bom nhiệt lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: enthalpy of atomization
+    vi: enthalpy nguyên tử hoá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: enthalpy of formation
     vi: enthalpy tạo thành
     home: P2
@@ -867,6 +934,66 @@ entries:
     home: P2
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: spontaneous change
+    vi: biến đổi tự diễn biến
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: arrangement
+    vi: cách sắp xếp
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: number of ways
+    vi: số cách
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: packet of energy
+    vi: gói năng lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: second law of thermodynamics
+    vi: định luật thứ hai của nhiệt động lực học
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: third law of thermodynamics
+    vi: định luật thứ ba của nhiệt động lực học
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar heat capacity
+    vi: nhiệt dung mol
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard entropy
+    vi: entropy chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: residual entropy
+    vi: entropy dư
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: entropy of mixing
+    vi: entropy trộn lẫn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Gibbs energy of formation
+    vi: năng lượng Gibbs tạo thành
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turning temperature
+    vi: nhiệt độ đổi chiều
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
@@ -1036,6 +1163,90 @@ entries:
     vi: chất hoạt động bề mặt
     home: E1
     source: university textbooks
+  - en: hard water
+    vi: nước cứng
+    home: E1
+    source: GDPT 2018
+  - en: demineralization
+    vi: sự khử khoáng
+    home: E1
+    source: choice of this project
+    note: 'of a tooth: minerals leave it into the acid water of the mouth. no textbook was opened for this term yet'
+  - en: ultraviolet filter
+    vi: chất lọc tia tử ngoại
+    home: E1
+    source: choice of this project
+    note: 'a label may have the short form "chất lọc tia UV". no textbook was opened for this term yet'
+  - en: sun protection factor
+    vi: chỉ số chống nắng
+    home: E1
+    source: choice of this project
+    note: 'the letters SPF stay. no textbook was opened for this term yet'
+  - en: extraction yield
+    vi: hiệu suất chiết
+    home: E1
+    source: choice of this project
+    note: 'the share of the dry coffee or tea that goes into the cup. no textbook was opened for this term yet'
+  - en: passive layer
+    vi: lớp thụ động
+    home: E1
+    source: choice of this project
+    note: 'the thin oxide that keeps a metal from more corrosion. no textbook was opened for this term yet'
+  - en: contact angle
+    vi: góc tiếp xúc
+    home: E1
+    source: choice of this project
+    note: 'measured through the liquid. no textbook was opened for this term yet'
+  - en: leavening
+    vi: sự làm nở bột
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: fluorescence
+    vi: sự huỳnh quang
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: optical brightener
+    vi: chất tăng trắng quang học
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: film formation
+    vi: sự tạo màng
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: adhesion
+    vi: sự bám dính
+    home: E1
+    source: choice of this project
+    note: 'between two different materials. no textbook was opened for this term yet'
+  - en: lithium-ion cell
+    vi: pin lithium-ion
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: active ingredient
+    vi: hoạt chất
+    home: E1
+    source: choice of this project
+    note: 'of a medicine. no textbook was opened for this term yet'
+  - en: excipient
+    vi: tá dược
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: dosage form
+    vi: dạng bào chế
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: ingredient list
+    vi: danh sách thành phần
+    home: E1
+    source: choice of this project
+    note: 'on a pack also "thành phần". no textbook was opened for this term yet'
   # E2 Environmental Chemistry
   - en: partition coefficient
     vi: hệ số phân bố

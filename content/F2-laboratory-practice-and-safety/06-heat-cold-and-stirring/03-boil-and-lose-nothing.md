@@ -38,7 +38,7 @@ What the wall does is drawn in @fig:bat-vapour-up-drops-down.
 The wall of the condenser, much enlarged. On the left the vapour goes up. At the wall it becomes liquid and runs down, and its heat goes through the glass into the cooling water. The particles are not to scale.
 :::
 
-A thin stream is enough, and more does not help. Even so, a tap that runs all day adds up. A single condenser can take more than 13 000 gallons in a year, about 50 000 L [@i2sl2026]. So many laboratories now use condensers that are cooled by the air of the room, or let the same water go round and round.
+A thin stream is enough, and more does not help. Even so, a tap that runs all day adds up. A single condenser can take more than 13,000 gallons in a year, about 50,000 L [@i2sl2026]. So many laboratories now use condensers that are cooled by the air of the room, or let the same water go round and round.
 
 ## Water in below, water out above {#sec:bat-water-in-below}
 
@@ -50,7 +50,7 @@ Think it through. Water that comes in at the top runs down along one side and le
 The same vapour, twice. In (b) most of the jacket holds air, so the vapour has to go higher before all of it has become liquid. The height of the two rings is drawn and not measured.
 :::
 
-There is a second thing to look at, and it has nothing to do with chemistry. The hoses are pushed on glass and hold by friction. The pressure in the pipes of a building changes during the day, and when it does a hose can come off. In a laboratory in Washington, D.C. a flood of this kind cost 27 000 dollars. At the University of Pennsylvania something like it used to happen with a condenser about every four months [@i2sl2026]. So the hoses are held with a clip or a wire, and somebody looks at the drain once in a while.
+There is a second thing to look at, and it has nothing to do with chemistry. The hoses are pushed on glass and hold by friction. The pressure in the pipes of a building changes during the day, and when it does a hose can come off. In a laboratory in Washington, D.C. a flood of this kind cost 27,000 dollars. At the University of Pennsylvania something like it used to happen with a condenser about every four months [@i2sl2026]. So the hoses are held with a clip or a wire, and somebody looks at the drain once in a while.
 
 ## The ring {#sec:bat-ring}
 

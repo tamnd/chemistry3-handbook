@@ -44,9 +44,9 @@ In this chapter we also say *group* for short. @fig:sha-what-counts-as-a-group c
 The groups round the atom in the middle of $\ce{CO2}$, $\ce{HCN}$, $\ce{H2CO}$ and $\ce{NH3}$. Each band is one group, with two, four or six electrons.
 :::
 
-Now the balloons become a model of a molecule. It is often called VSEPR, for *valence shell electron pair repulsion*. Read its assumptions slowly. Each of them is a little wrong, and in section 6 you will see where it shows.
+Now the balloons become a model of a molecule. It is often called VSEPR, for *valence shell electron pair repulsion*. Read its assumptions slowly. Each of them is a little wrong, and in @sec:where-the-model-fails you will see where it shows.
 
-::: model mod:sha-domains (Groups that keep apart) {lean="none: a model of chemistry; section 5 tests it on forty molecules"}
+::: model mod:sha-domains (Groups that keep apart) {lean="none: a model of chemistry, tested on forty molecules in this chapter"}
 1. The outer electrons round an atom sit in groups, one for each direction.
 2. The groups push each other apart. This is the **electron-pair repulsion**.
 3. All groups are equally large and equally far from the nucleus. The next sections correct this.

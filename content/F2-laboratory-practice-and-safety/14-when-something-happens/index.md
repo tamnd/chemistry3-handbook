@@ -25,7 +25,9 @@ After this chapter you can:
 - say in which order people think when a bottle breaks;
 - name four questions that decide who may wipe up a spill;
 - say when a fire is left to the fire service, and why nobody goes back in;
-- explain why everybody who was in the room is counted outside.
+- explain why everybody who was in the room is counted outside;
+- write a report of a near miss with one repair and without blame;
+- say what a list of accidents can tell, and what it cannot.
 
 ## Are you ready?
 

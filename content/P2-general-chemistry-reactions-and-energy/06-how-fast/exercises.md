@@ -95,8 +95,8 @@ For $\ce{2NO2 + F2 -> 2NO2F}$ the measured law is $r = k\,[\ce{NO2}]\,[\ce{F2}]$
 
 1. One step: $\ce{2NO2 + F2 -> 2NO2F}$.
 2. First $\ce{NO2 + F2 -> NO2F + F}$, slow. Then $\ce{F + NO2 -> NO2F}$, fast.
-3. First $\ce{F2 <=> 2F}$, fast forth and back. Then $\ce{F + NO2 -> NO2F}$, slow.
-4. First $\ce{NO2 + F2 <=> NO2F2}$, fast forth and back. Then $\ce{NO2F2 -> NO2F + F}$, slow. Then $\ce{F + NO2 -> NO2F}$, fast.
+3. First $\ce{F2 <=> 2F}$, fast back and forth. Then $\ce{F + NO2 -> NO2F}$, slow.
+4. First $\ce{NO2 + F2 <=> NO2F2}$, fast back and forth. Then $\ce{NO2F2 -> NO2F + F}$, slow. Then $\ce{F + NO2 -> NO2F}$, fast.
 
 Which ideas does the law rule out? For those that are left, name something that you could look for in the vessel.
 :::

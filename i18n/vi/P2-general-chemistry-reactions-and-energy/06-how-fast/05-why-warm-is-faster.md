@@ -28,10 +28,10 @@ Vậy gần như mọi lần gặp đều không gây ra gì. Các phân tử b�
 
 Khi hai phân tử đến gần nhau, các electron của chúng đẩy nhau. Để một liên kết mới hình thành, các nguyên tử phải đến gần hơn nữa, và một liên kết cũ phải giãn ra trước khi đứt. Tất cả những việc này đều tốn năng lượng, và năng lượng duy nhất mà một lần gặp mang theo là năng lượng của chuyển động.
 
-Không phải toàn bộ chuyển động đều có ích. Hai quả bóng đâm thẳng vào nhau thì ép mạnh vào nhau. Hai quả bóng chỉ sượt qua nhau thì hầu như không ép gì, dù chúng bay nhanh đến đâu. Điều đáng kể là phần chuyển động dọc theo đường nối hai tâm. Trong @fig:fas-two-molecules-meet bạn thấy bốn lần gặp. Ở lần thứ hai, quả bóng bay nhanh nhưng va theo một góc không tốt, và hai quả bóng bật ra.
+Không phải toàn bộ chuyển động đều có ích. Hai quả bóng đâm thẳng vào nhau thì ép mạnh vào nhau. Hai quả bóng chỉ sượt qua nhau thì hầu như không ép gì, dù chúng bay nhanh đến đâu. Quan trọng là phần chuyển động dọc theo đường nối hai tâm. Trong @fig:fas-two-molecules-meet bạn thấy bốn lần gặp. Ở lần thứ hai, quả bóng bay nhanh nhưng va theo một góc không tốt, và hai quả bóng bật ra.
 
 ::: figure fig:fas-two-molecules-meet {fig=p2-06-two-molecules-meet width=1 interactive=two-molecules-meet}
-Hình vẽ của một mô hình với các quả cầu cứng. Chỉ phần năng lượng dọc theo đường nối tâm mới đáng kể, và ở đây nó phải từ 50 kJ/mol trở lên.
+Hình vẽ của một mô hình với các quả cầu cứng. Chỉ phần năng lượng dọc theo đường nối tâm mới có tác dụng, và ở đây nó phải từ 50 kJ/mol trở lên.
 :::
 
 Từ đó ta có một mô hình đơn giản cho phản ứng giữa A và B.

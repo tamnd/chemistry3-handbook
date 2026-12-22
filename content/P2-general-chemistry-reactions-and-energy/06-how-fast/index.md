@@ -33,7 +33,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. You put \qty{5.0}{mL} of a liquid with \qty{0.0400}{mol/L} of vitamin C into a glass and add water up to \qty{25}{mL}. What is the concentration now? Volume P1, Chapter 2, has the dilution.
+1. You put \qty{5.0}{mL} of a liquid with \qty{0.0400}{mol/L} of vitamin C into a glass and add water up to \qty{25}{mL}. What is the concentration now? Chapter 2 has the dilution.
 2. A straight line goes through the points $(2, 10)$ and $(6, 4)$. What is its slope? Volume S14 of the school books has the slope of a graph.
 3. Hydrogen peroxide, $\ce{H2O2}$, turns iodide ions, $\ce{I-}$, into iodine, $\ce{I2}$. Hydrogen ions, $\ce{H+}$, take part, and water forms. Write the equation so that atoms and charge balance. Chapter 1 of this volume shows how.
 4. What is the derivative of $f(t) = 10 - 3t$, and what does it say about the graph? Read math3:N1, Chapter 7, if you need to.

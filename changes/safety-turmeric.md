@@ -1,0 +1,1 @@
+- Safety: Ground turmeric is a material for a home lab from the undergraduate level, up to 1 g for one reader and one run, with its stains, allergies and safety glasses in the note. The safety reader agreed; the author reviews the file before a release.

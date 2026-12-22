@@ -18,8 +18,8 @@ def double_dose(c):
     def bar(x, y, v, colour):
         c.polygon([(x, y), (x + k * v, y), (x + k * v, y + 0.75), (x, y + 0.75)], fill=tint(colour, 0.65), color=colour, width=0.9)
 
-    for i, (name, parts, words) in enumerate((("the tablets", ((TABLETS, PLUS),), "3,000 mg"), ("the cold remedy", ((COLD, COUNT),), "2,600 mg"),
-                                              ("both", ((TABLETS, PLUS), (COLD, COUNT)), "5,600 mg"))):
+    for i, (name, parts, words) in enumerate((("the tablets", ((TABLETS, PLUS),), "3000 mg"), ("the cold remedy", ((COLD, COUNT),), "2600 mg"),
+                                              ("both", ((TABLETS, PLUS), (COLD, COUNT)), "5600 mg"))):
         x, y = left, 3.2 - 1.15 * i
         for v, colour in parts:
             bar(x, y, v, colour)
@@ -29,4 +29,4 @@ def double_dose(c):
     c.segment((left, 0.6), (left, 4.2), color="muted", width=0.8)
     x = left + k * LINE
     c.segment((x, 0.6), (x, 4.4), color=MINUS, width=1.6)
-    c.text((x, 4.75), STRUT + "4,000 mg", color=MINUS)
+    c.text((x, 4.75), STRUT + "4000 mg", color=MINUS)

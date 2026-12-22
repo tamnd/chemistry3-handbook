@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.21pt" height="87.8pt" viewBox="0 0 379.21 87.8">
 <!-- figure f3-11-votes from figs/F3/f3-11-votes.py, function votes; fig:man-votes -->
-<metadata id="m3-figure">{"name": "f3-11-votes", "source": "figs/F3/f3-11-votes.py", "function": "votes", "labels": ["fig:man-votes"], "sha256": "df0f0fc37c5e79eeaef52e9710b5f2d7fe2db660ffc95464299a4c8637996123", "kind": "graph", "alt": "One strip that is cut into six pieces. NIST has 40 of 100 votes, NRC 23, NMIJ 21, KRISS 7, NARL 5 and IRMM 3."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-votes", "source": "figs/F3/f3-11-votes.py", "function": "votes", "labels": ["fig:man-votes"], "sha256": "b8eb7853ea0be729b03c31d672c9ae796da8222210d0fe9575fddae37c067881", "kind": "graph", "alt": "One strip that is cut into six pieces. NIST has 40 of 100 votes, NRC 23, NMIJ 21, KRISS 7, NARL 5 and IRMM 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

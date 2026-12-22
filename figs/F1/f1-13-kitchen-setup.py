@@ -8,7 +8,7 @@ from chb.figlib import BACK, FULL, figure, tint
 
 GLASS, CLOUD, YELLOW, WATER = [(3.0, 0), (3.6, 12.5)], "#6B7280", "#E8D36B", "#2F6DB5"
 UP, LOW = 23.6, 5.6                                    # the two floors, in cm; the drawing has one scale
-STRIP = ("#C0392B", "#DD7A32", "#E3B93A", "#A9B84A", "#5E9A54", "#3B7F78")
+STRIP = ("#C0392B", "#DD7A32", "#E3B93A", "#A9B84A", "#5E9A54", "#3B7F78", "#35658F", "#4E4A86")
 
 
 def vessel(c, x, y, outline, liquid, colour):
@@ -73,9 +73,9 @@ def kitchen_setup(c):
     c.polygon([(x - 3.0, UP), (x - 2.2, UP), (x - 2.2, UP + 8), (x - 3.0, UP + 8)], fill="white", width=0.7)
     c.polygon([(x - 3.0, UP), (x - 2.2, UP), (x - 2.2, UP + 1.8), (x - 3.0, UP + 1.8)], fill=STRIP[2], width=0.7)
     for k, colour in enumerate(STRIP):
-        y = UP + 7.1 - 1.4 * k
-        c.polygon([(x - 0.2, y), (x + 1.4, y), (x + 1.4, y + 1.15), (x - 0.2, y + 1.15)], fill=colour, width=0.5)
-        c.text((x + 2.1, y + 0.55), str(k + 1), pos="right", gap=0)
+        y = UP + 8.9 - 1.25 * k
+        c.polygon([(x - 0.2, y), (x + 1.4, y), (x + 1.4, y + 1.05), (x - 0.2, y + 1.05)], fill=colour, width=0.5)
+        c.text((x + 2.1, y + 0.5), str(k + 1), pos="right", gap=0)
     names(x, UP, "pH paper", "and its scale")
 
     for i, ml in enumerate(STROKES):

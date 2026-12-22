@@ -30,7 +30,7 @@ Which of these have an odd number of electrons: $\ce{SO2}$, $\ce{ClO2}$, $\ce{N2
 
 Boron has three outer electrons. In boron trifluoride, $\ce{BF3}$, it makes three bonds, and then its count is six. All four atoms have the charge zero.
 
-The count of section 1 gives something else: $3 + 3 \times 7 = 24$ electrons for 32 places, so four shared pairs. The fourth would be a second line to one of the fluorine atoms. Now everybody has eight, but there is a plus on fluorine, the strongest puller of all, and a minus on boron. Our rules quarrel. The first one takes this drawing, and the third one shudders at it.
+The count of @sec:lew-how-many-bonds gives something else: $3 + 3 \times 7 = 24$ electrons for 32 places, so four shared pairs. The fourth would be a second line to one of the fluorine atoms. Now everybody has eight, but there is a plus on fluorine, the strongest puller of all, and a minus on boron. Our rules quarrel. The first one takes this drawing, and the third one shudders at it.
 
 What does the molecule say? It has a mixed answer. The bond is short: 130.7 pm, while C-F in $\ce{CH3F}$ has 138.3 pm, although boron is a larger atom than carbon [@nistgeometry2022]. So there is something of a second pair in it. But $\ce{BF3}$ also behaves as if a place were free. It takes the lone pair of ammonia, and the two molecules become one, as in @fig:lew-too-few. In the product the bonds from boron to fluorine are longer than before [@ghosh2004].
 
@@ -83,9 +83,9 @@ Stop and think before you believe a drawing in these cases:
 - the question is about magnets, colours or exact numbers.
 
 ::: misconception mis:lew-law-of-eight (Every atom wants eight electrons)
-*"Atoms react because they want eight electrons, and a molecule without eight cannot exist."* Many students use this as the reason for all of chemistry [@taber1998].
+*"Atoms react because they want eight electrons, and a molecule without eight cannot exist."* Many students use this as the reason for all of chemistry [@taber1998]. For a single atom you have seen two tests of it, in @mis:per-full-shell and in @mis:bon-want-eight. Here is the test for molecules.
 
-Hydrogen stops at two. $\ce{BF3}$ has six round boron, and factories buy it in steel bottles. NO has an odd count, and your own body makes it and uses it. An atom wants nothing. In @sec:lew-gas-or-stone two structures had perfect eights for silicon, and energy decided between them. The rule of eight sums up what is often the lowest energy for a few light elements. It is a result, and not a cause.
+Hydrogen stops at two. $\ce{BF3}$ has six round boron, and factories buy it in steel bottles. NO has an odd count, and your own body makes it and uses it. In @sec:lew-gas-or-stone two structures had perfect eights for silicon, and energy decided between them. The rule of eight sums up what is often the lowest energy for a few light elements. It is a result, and not a cause.
 :::
 
 ::: check chk:where-the-dots-fail

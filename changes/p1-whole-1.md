@@ -1,0 +1,1 @@
+- Changed: P1 Chapters 2 to 6 read as one book. Section numbers typed by hand are links now, the summaries of Chapters 4 and 6 have a table of symbols and six questions like the others, and two stories that were told twice are told once.

@@ -40,6 +40,7 @@ The data labs and some figures use lists and measurements of other people. Each 
 | `methode-1787` | forty old names and the new ones beside them | 1 | [@guyton1787] |
 | `odour-pairs` | pairs of mirror images, and which of them noses can tell | 11 | [@laska1999; @laska2004] |
 | `old-names` | thirty old names that are still in use | 10 | PubChem, of the U.S. National Library of Medicine |
+| `ten-labels` | ten words from lists of ingredients, and what each of them is | 9 | PubChem, of the U.S. National Library of Medicine |
 | `werner-miolati-1894` | how well solutions of complexes carry a current | 4 | [@wernermiolati1894] |
 
 People whom nobody sees keep most of these lists in order. They correct a record of PubChem, send a crystal to an open database, or add the word for lead in their own language. If you find an error in such a list, tell them. It is a good first work for a chemist.

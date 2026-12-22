@@ -10,7 +10,7 @@ At the end he asks questions, and most of them were good ones. Will other elemen
 
 The helium ion has a story of its own, and Bohr told it in his Nobel lecture [@bohr1922, p. 20]. A physicist named Fowler had made the lines of the stars in a tube that held hydrogen and helium. He too took them for lines of hydrogen, since nobody knew that two substances can have spectra so alike. One formula settled the owner. A mixture had misled good observers for years, and for a chemist that is the lesson.
 
-Millikan drew the straight line, and he doubted the packets. In his book of 1917 he says that the equation of Einstein is confirmed by experiment, and one page later that the theory behind it "seems to be wholly untenable" [@millikan1917, pp. 228 to 230]. His first reason was a good one: no one could show how packets make the bright and dark places of @sec:lin-two-waves-meet. He compared the equation with a building that stands after its supports are knocked out. How light can be a wave and come in packets is a matter for Chapter 6.
+@sec:lin-why-light-looks-smooth told of the doubt of Millikan. His book of 1917 has the two halves of it on neighbouring pages: here the equation, which experiment confirms, and there the idea behind it, which he cannot accept [@millikan1917, pp. 228 to 230]. He compared the equation with a building that stands after its supports are knocked out. How light can be a wave and come in packets is a matter for Chapter 6.
 
 ## Small print
 
@@ -27,7 +27,7 @@ A few of them do have a name. In the laboratory the ion $\ce{C60+}$, a football 
 
 ## Where it goes
 
-Chapter 6 asks what an electron in a level does, if it does not run on a circle. Chapter 7 uses light with larger packets to weigh how firmly each electron of an atom is held, and it needs the factor 96.485 from this chapter. In Volume P2, Chapter 2, light that a solution takes away tells you how much of a substance is in it. The volume A5 reads whole molecules by their spectra, and M2 builds things that glow.
+Chapter 6 asks what an electron in a level does, if it does not run on a circle. Chapter 7 uses light with larger packets to weigh how firmly each electron of an atom is held, and it needs the factor 96.485 from this chapter. In volume P2, Chapter 2, light that a solution takes away tells you how much of a substance is in it. The volume A5 reads whole molecules by their spectra, and M2 builds things that glow.
 
 ## Other books
 

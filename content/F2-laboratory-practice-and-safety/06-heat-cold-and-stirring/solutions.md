@@ -245,11 +245,11 @@ In balance, the watts that come in are the watts that go out. For the ten times 
 :::
 
 ::: solution exr:bat-stay-within-ten
-At one moment: $200\,000/4180 = \qty{48}{K}$. During an addition the heat comes in with $200\,000/T$ watts, and at a difference of $\Delta$ kelvins $5.0\,\Delta$ watts go out. In balance the two are equal, and $\Delta = 200\,000/(5.0\,T)$. For 10 K this gives $T = \qty{4000}{s}$.
+At one moment: $200{,}000/4180 = \qty{48}{K}$. During an addition the heat comes in with $200{,}000/T$ watts, and at a difference of $\Delta$ kelvins $5.0\,\Delta$ watts go out. In balance the two are equal, and $\Delta = 200{,}000/(5.0\,T)$. For 10 K this gives $T = \qty{4000}{s}$.
 
 At the beginning the mixture is as cold as the bath and has to be warmed first, so it is always a little below the balance. The time from question 2 is therefore on the safe side. (With the full equation one finds 3965 s, hardly less.)
 
-Ten times the batch gives 2000 kJ. The surface is $10^{2/3} = 4.64$ times as large, so the bath takes 23 W for each kelvin. $2\,000\,000/(23.2 \times 10) = \qty{8600}{s}$.
+Ten times the batch gives 2000 kJ. The surface is $10^{2/3} = 4.64$ times as large, so the bath takes 23 W for each kelvin. $2{,}000{,}000/(23.2 \times 10) = \qty{8600}{s}$.
 
 All of this holds only if the reagent reacts at once. If it waits, the heat comes when the addition is over, and no line of this solution is true any more.
 :::

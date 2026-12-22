@@ -36,7 +36,7 @@ The number of ways of each split, for 4, 20 and 100 particles. Each graph is dra
 
 ::: example ex:why-coins (One hundred coins)
 One hundred coins have $2^{100} = 1.268\times10^{30}$ arrangements. All heads is one of them. The split with 50 heads can happen in
-$$ W = \frac{100!}{50!\;50!} = 1.009\times10^{29} $$
+$$ W = \frac{100!}{50!\;50!} = \qty{1.009e29}{} $$
 ways, and that is 8 of every 100 throws. If you add up the splits from 40 to 60 heads, you have 96 of every 100 throws.
 
 How long must you wait for 100 heads? One throw takes ten seconds. You need about $1.268\times10^{30}$ throws, or $1.268\times10^{31}$ seconds. A year has $3.156\times10^{7}$ seconds, so this is about $4\times10^{23}$ years. Let a billion people help you, each with a throw every second. It still takes them $4\times10^{13}$ years, which is 40 million million.
@@ -68,7 +68,7 @@ At the start the ten dye molecules of the drop sit side by side in ten places, a
 
 ## Energy has arrangements too {#sec:why-packets}
 
-Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and Volume P3 shows where it comes from.
+Hot coffee cools, and nothing moves from the cup to the table but energy. Can we count that? Yes, because an atom in a solid cannot hold any amount of energy that you like. It takes energy in packets of one size. We use this here as a fact, and volume P3 shows where it comes from.
 
 Think of a solid as a row of places, each of which can hold 0, 1, 2 or more packets. Two packets on three places can lie in six ways: 200, 020, 002, 110, 101 and 011.
 

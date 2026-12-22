@@ -20,7 +20,7 @@ The name remembers Luigi Galvani, whose frog legs jumped between two metals. A b
 
 ## At the two metals {#sec:ele-at-the-metals}
 
-Go close to the zinc, to the left side of @fig:ele-cell-zoom. An atom at the surface steps into the water as $\ce{Zn^2+}$ and leaves two electrons in the metal. In the last section they jumped to the nearest copper ion. Now there is none, so they push into the wire. Far away, at the copper strip, two other electrons come out of the wire to the surface. A $\ce{Cu^2+}$ that touches it takes them and stays as an atom.
+Go close to the zinc, to the left side of @fig:ele-cell-zoom. An atom at the surface steps into the water as $\ce{Zn^2+}$ and leaves two electrons in the metal. In the single beaker they jumped to the nearest copper ion. Now there is none, so they push into the wire. Far away, at the copper strip, two other electrons come out of the wire to the surface. A $\ce{Cu^2+}$ that touches it takes them and stays as an atom.
 
 ::: figure fig:ele-cell-zoom {fig=p2-11-cell-zoom width=1}
 The two surfaces, atom by atom. The zinc strip loses atoms and gets thinner. The copper strip gains atoms. No electron enters the water on either side. The atoms are far too large for the strips.

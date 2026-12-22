@@ -1,0 +1,2 @@
+- Fixed: P1 Chapters 11 to 14 after a reading from page to page: section links in place of typed numbers, and three promises about later chapters that were not kept.
+- Changed: P1 Chapter 12 opens as the answer to the riddle of Section 10.5, and the drunken walk of Chapter 13 points back to the coins of Chapter 1.

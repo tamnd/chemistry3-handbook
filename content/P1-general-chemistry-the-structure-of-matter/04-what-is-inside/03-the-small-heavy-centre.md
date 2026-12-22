@@ -20,7 +20,7 @@ So nearly all of the atom is a place that an alpha particle crosses and does not
 
 ## Two atoms in the beam {#sec:nuc-two-atoms-in-the-beam}
 
-Now test the two atoms of Section 4.1. The first has its positive charge in a ball as large as the atom. The second has all of it in a point. Seven particles in @fig:nuc-two-atoms-in-the-beam look the same in both, and you must enlarge the middle of the second atom to see the difference.
+Now test the two atoms of @sec:a-ray-that-bends. The first has its positive charge in a ball as large as the atom. The second has all of it in a point. Seven particles in @fig:nuc-two-atoms-in-the-beam look the same in both, and you must enlarge the middle of the second atom to see the difference.
 
 ::: figure fig:nuc-two-atoms-in-the-beam {fig=p1-04-two-atoms-in-the-beam width=1}
 Alpha particles come from the left. The dots in (a) and (b) are electrons, drawn far too large and too few. The twelve paths in (c) are computed step by step, and the two brown ones turn back. One femtometre (fm) is $10^{-15}$ m.

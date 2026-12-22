@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.08pt" height="132.4pt" viewBox="0 0 323.08 132.4">
 <!-- figure f3-11-ways-to-a-common-value from figs/F3/f3-11-ways-to-a-common-value.py, function ways; fig:man-ways-to-a-common-value -->
-<metadata id="m3-figure">{"name": "f3-11-ways-to-a-common-value", "source": "figs/F3/f3-11-ways-to-a-common-value.py", "function": "ways", "labels": ["fig:man-ways-to-a-common-value"], "sha256": "b4bafc34940eb26dc607014b38de5188bb136f40bbd0ea810abe5b7ff760dd02", "kind": "graph", "alt": "An axis from 100 to 210 with the eleven means as small dots at the bottom. Above them three marks: the median at 131 in the middle of the certified band, the mean at 135, and the mean with votes at 140, outside of the band."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-ways-to-a-common-value", "source": "figs/F3/f3-11-ways-to-a-common-value.py", "function": "ways", "labels": ["fig:man-ways-to-a-common-value"], "sha256": "4b1b471bc90c6e8df9a4c04a127c979412986604ffeb5ee7549d711bb94ec5dc", "kind": "graph", "alt": "An axis from 100 to 210 with the eleven means as small dots at the bottom. Above them three marks: the median at 131 in the middle of the certified band, the mean at 135, and the mean with votes at 140, outside of the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

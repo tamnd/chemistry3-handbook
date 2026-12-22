@@ -1,12 +1,12 @@
 ---
-title: The List Without Names
+title: The list without names
 ---
 
 **A lab on paper.** You need the table below, a sheet of squared paper and a calculator. A program made our results at the end, and no person has done the lab yet.
 
 ## The question
 
-In Section 7.2 the peaks had names and colours, and somebody had put them in order for you. Suppose that nobody had. You get a list of numbers, one row for each element, and no word such as *shell*, *s* or *p*. How much of the building can you find in the list?
+In @sec:the-mountains the peaks had names and colours, and somebody had put them in order for you. Suppose that nobody had. You get a list of numbers, one row for each element, and no word such as *shell*, *s* or *p*. How much of the building can you find in the list?
 
 Write down a guess first. Each new element has one proton more. Will every column of the list grow from top to bottom, without one step back?
 

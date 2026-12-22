@@ -22,7 +22,7 @@ Chỉ riêng cái cổng quyết định bao nhiêu người qua được trong 
 Nếu một giai đoạn của cơ chế chậm đến mức tốc độ của nó quyết định tốc độ của cả phản ứng thì đó là **giai đoạn quyết định tốc độ**.
 :::
 
-Không phải phản ứng nào cũng có một giai đoạn như thế. Khi hai giai đoạn chậm gần như nhau thì cả hai đều đáng kể. Vì vậy ta cần biết chậm hơn bao nhiêu là đủ chậm. Hãy lấy trường hợp đơn giản nhất có câu trả lời.
+Không phải phản ứng nào cũng có một giai đoạn như thế. Khi hai giai đoạn chậm gần như nhau thì cả hai đều góp phần quyết định tốc độ. Vì vậy ta cần biết chậm hơn bao nhiêu là đủ chậm. Hãy lấy trường hợp đơn giản nhất có câu trả lời.
 
 ::: model mod:fas-two-steps (Hai giai đoạn nối tiếp nhau)
 - A biến thành B với tốc độ $k_1\,[\mathrm{A}]$, và B biến thành C với tốc độ $k_2\,[\mathrm{B}]$. Không giai đoạn nào đi ngược lại.

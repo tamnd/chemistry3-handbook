@@ -60,7 +60,7 @@ Follow one molecule of oil that goes into the water. It needs a hole. The molecu
 Left: oil (chains of grey balls) and water stay apart, and only at the border do they touch. Right: ethanol in water. Its $\ce{OH}$ end gives and takes hydrogen bonds (dashed) as water does. The places were chosen by hand.
 :::
 
-The first way costs energy. The second one costs freedom, since the molecules at the hole may no longer turn as they like. At room temperature this second price is the larger one for a small molecule of oil, and Volume P3 will show how to count it. In both cases the reason is the same: water holds water so well. The oil is not pushed out. It is left out.
+The first way costs energy. The second one costs freedom, since the molecules at the hole may no longer turn as they like. At room temperature this second price is the larger one for a small molecule of oil, and volume P3 will show how to count it. In both cases the reason is the same: water holds water so well. The oil is not pushed out. It is left out.
 
 With ethanol there is no such trouble. Its $\ce{OH}$ end offers a hand and two hooks, and the water loses next to nothing. So the two mix in any ratio. Sugar has eight $\ce{OH}$ groups on each molecule, and it dissolves in tea. Hexane and wax have only clouds to offer each other, and they mix well too. This gives the old rule: *like dissolves like*. Read "like" as "held by the same kind of pull".
 

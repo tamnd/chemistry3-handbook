@@ -1,0 +1,132 @@
+# The notation of shelf E, Chemistry of the environment, food and daily life (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. E1 is the first volume of the shelf with symbols here, and it takes the letters of P1, P2 and F1. Later volumes add their own below.
+
+conventions:
+  - "The charge of an ion has the number first and the sign last, as in Ca^{2+}. The number 1 is not written, as in Na^+. In E1 each chapter that uses an ion says in one sentence what an ion is."
+  - "A surfactant is drawn with a round head and a zigzag tail. A head with a minus is blue, a head with a plus is red, a head with no charge is teal, and the sign stands in the head. The tail is grey, and each corner of it is a carbon with its hydrogens."
+  - "The colour of a head, of a tail, of a metal ion, of water and of fat is the same in all of E1. Colour never stands alone: a sign, a letter or a pattern is there too."
+  - "The pH has no unit, and one step is a factor of ten, as in P2."
+  - "The hardness of water is in mg/L as calcium carbonate: 100 mg/L is 1.00 mmol/L of calcium and magnesium ions together. German and French degrees stand in one table only."
+  - "The unit ppm is one milligram in one kilogram. So 1450 ppm is 0.145 percent."
+  - "The letter A is the absorbance and nothing else in E1. An area is written in words. One unit of absorbance is less light by a factor of ten."
+  - "SPF stands in upright capitals and has no unit. It is a ratio of two doses of light, and never a time."
+  - "The contact angle \\theta is measured through the liquid, in degrees, and the sentence says on what the drop lies."
+  - "A percentage is by mass. For a liquid by volume the words are written in full, as 12 percent by volume."
+  - "The unit kWh is 3.6 MJ. A chapter that uses it says so once."
+  - "A result stands first in grams, millilitres or spoons, and then in moles where a chapter counts particles."
+  - "An ingredient has up to four names: the word on the pack, the name in the European list for cosmetics, the name of the chemist and the formula. A chapter uses the word on the pack after the first use."
+
+symbols:
+  # E1 Chemistry of Everyday Things
+  - latex: m
+    macro: ""
+    meaning: mass
+    concept: ""
+    volume: E1
+    local: false
+  - latex: V
+    macro: ""
+    meaning: volume
+    concept: ""
+    volume: E1
+    local: false
+  - latex: n
+    macro: ""
+    meaning: amount of substance
+    concept: ""
+    volume: E1
+    local: false
+  - latex: N
+    macro: ""
+    meaning: number of particles
+    concept: ""
+    volume: E1
+    local: false
+  - latex: M
+    macro: ""
+    meaning: molar mass
+    concept: molar-mass
+    volume: E1
+    local: false
+  - latex: c
+    macro: ""
+    meaning: amount concentration
+    concept: amount-concentration
+    volume: E1
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: E1
+    local: false
+  - latex: w
+    macro: ""
+    meaning: mass fraction
+    concept: mass-fraction
+    volume: E1
+    local: false
+  - latex: t
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: E1
+    local: false
+  - latex: t_{1/2}
+    macro: ""
+    meaning: half-life
+    concept: half-life
+    volume: E1
+    local: false
+  - latex: T
+    macro: ""
+    meaning: thermodynamic temperature
+    concept: ""
+    volume: E1
+    local: false
+  - latex: E
+    macro: ""
+    meaning: energy
+    concept: ""
+    volume: E1
+    local: false
+  - latex: \gamma
+    macro: ""
+    meaning: surface tension
+    concept: surface-tension
+    volume: E1/01-soap
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: E1/04-sun-and-skin
+    local: false
+  - latex: A
+    macro: ""
+    meaning: absorbance
+    concept: absorbance
+    volume: E1/04-sun-and-skin
+    local: false
+  - latex: \mathrm{SPF}
+    macro: ""
+    meaning: sun protection factor
+    concept: sun-protection-factor
+    volume: E1/04-sun-and-skin
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: contact angle
+    concept: contact-angle
+    volume: E1/06-pots-and-pans
+    local: false
