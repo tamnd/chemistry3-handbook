@@ -91,7 +91,7 @@ Physics 3.0 showed in its first weeks where many writers get in each other's way
 | Simulations | `go test ./...` in `sims/`, then WebAssembly | A server |
 | Lean | `lake build` | server3 or server4 only |
 | Books | `chb build` (PDF, EPUB) | A server |
-| Release | `chb release vX.Y.Z --remote server3` | The Mac starts it, server3 builds, the Mac uploads |
+| Release | `git push origin vX.Y.Z` | GitHub Actions builds the books and makes the release (`books.yml`); by hand, `chb release vX.Y.Z --remote server3` |
 | Website | `chb site build` | A server; the deploy waits for approval (46-site.md) |
 
 ## Releases
