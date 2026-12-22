@@ -34,7 +34,7 @@ Turn @eq:hea-cup around for the rise:
 $$ \Delta T = \frac{\xi \times \qty{94.66}{kJ/mol}}{C_p} = \qty{20.0}{K}. $$
 :::
 
-Twenty it is. We used the table before we said where such a table comes from. That is the subject of Section 5.
+Twenty it is. We used the table before we said where such a table comes from. That is the subject of @sec:hea-where-numbers-come-from.
 
 Two hundred is impossible here for a reason that needs no table. Long before that the water would boil, and a calm bottle from the pharmacy would be a boiler. Two would be right for a solution of 0.3 percent.
 
@@ -97,7 +97,7 @@ The same equation works for a cup that gets cold. You can also use it to plan.
 ::: example ex:hea-cold-pack (How much salt is in a cold pack?)
 A pack holds 200 g in all and goes from 20 °C to 5 °C. How much ammonium nitrate must be in it? This is a sum on paper and not a thing to build. The packs come from a factory, and they stay closed.
 
-For \ce{NH4NO3(cr) -> NH4+(aq) + NO3-(aq)} the table gives $\Delta H^\circ = \qty{25.69}{kJ/mol}$. The energy that the salt must take from the motion of the particles is
+For \ce{NH4NO3(s) -> NH4+(aq) + NO3-(aq)} the table gives $\Delta H^\circ = \qty{25.69}{kJ/mol}$. The energy that the salt must take from the motion of the particles is
 $$ \qty{200}{g} \times \qty{4.18}{J/(g K)} \times \qty{15}{K} = \qty{12.5}{kJ}. $$
 This needs the extent $\xi = \qty{12.5}{kJ} / \qty{25.69}{kJ/mol} = \qty{0.487}{mol}$. With \qty{80.04}{g/mol} the mass is
 $$ m = \xi \times \qty{80.04}{g/mol} = \qty{39}{g}. $$

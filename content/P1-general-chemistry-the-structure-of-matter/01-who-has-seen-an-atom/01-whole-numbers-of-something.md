@@ -64,9 +64,9 @@ That is the strength of the argument. Dalton did not know the mass of one atom, 
 An analysis finds 11.88 percent of oxygen in a black oxide of tin, and 21.23 percent in a white one. The rest is tin. Are these numbers what whole atoms would give?
 
 Percentages hide the answer, because the tin is not the same in both. So take 1 g of tin each time. In 100 g of the black oxide there are 11.88 g of oxygen and $100 - 11.88 = 88.12$ g of tin:
-$$ x_1 = \frac{\qty{11.88}{g}}{\qty{88.12}{g}} = 0.1348. $$
+$$ x_1 = \frac{\qty{11.88}{g}}{\qty{88.12}{g}} = \qty{0.1348}{}. $$
 In 100 g of the white oxide there are 21.23 g of oxygen and 78.77 g of tin:
-$$ x_2 = \frac{\qty{21.23}{g}}{\qty{78.77}{g}} = 0.2695. $$
+$$ x_2 = \frac{\qty{21.23}{g}}{\qty{78.77}{g}} = \qty{0.2695}{}. $$
 The ratio is $0.2695 / 0.1348 = 2.00$. The white oxide has twice as much oxygen for the same tin. The formulas are $\ce{SnO}$ and $\ce{SnO2}$.
 :::
 

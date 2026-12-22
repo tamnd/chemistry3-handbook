@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.04pt" height="186.69pt" viewBox="0 0 222.04 186.69">
 <!-- figure f3-08-two-roads from figs/F3/f3-08-two-roads.py, function two_roads; fig:two-two-roads -->
-<metadata id="m3-figure">{"name": "f3-08-two-roads", "source": "figs/F3/f3-08-two-roads.py", "function": "two_roads", "labels": ["fig:two-two-roads"], "sha256": "f629b4595af3ab6fb2fc770d9ff29a1e02a62d113ca6fb48a5f8d684ff4a044d", "kind": "graph", "alt": "A square with the chance from the curve on the lower axis and the chance from the deals on the upright axis, both from 0 to 1. Nine dots lie close to the slanted line of equal values. One dot at 0.63 and 0.87 lies clearly above it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-two-roads", "source": "figs/F3/f3-08-two-roads.py", "function": "two_roads", "labels": ["fig:two-two-roads"], "sha256": "039a52eb30b32e30852807c4dee318871324e016181313ff8c043aa4ed41f8d2", "kind": "graph", "alt": "A square with the chance from the curve on the lower axis and the chance from the deals on the upright axis, both from 0 to 1. Nine dots lie close to the slanted line of equal values. One dot at 0.63 and 0.87 lies clearly above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

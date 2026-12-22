@@ -128,7 +128,7 @@ Now you can read a kettle (@fig:sto-kettle). Cold tap water from a limestone cou
 A kettle as a cave. Gas leaves with the steam, the water gets hot at the heater, and limestone settles there. The two bars have the limestone that a litre can hold before and after.
 :::
 
-A spoon of vinegar or citric acid takes the crust away again, by the leak of Section 4. Do it in a cold kettle with the plug out, because hot vinegar stings in the eyes and the nose. Take no other cleaner with it, and rinse the kettle well before the next tea. This also explains the egg. Hot water does not take the shell, it is the worst water for that. Cold vinegar does.
+A spoon of vinegar or citric acid takes the crust away again, by the leak of @sec:sto-leak. Do it in a cold kettle with the plug out, because hot vinegar stings in the eyes and the nose. Take no other cleaner with it, and rinse the kettle well before the next tea. This also explains the egg. Hot water does not take the shell, it is the worst water for that. Cold vinegar does.
 
 ## One layer in ten seconds {#sec:sto-years}
 

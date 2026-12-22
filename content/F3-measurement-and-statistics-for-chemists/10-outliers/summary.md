@@ -15,6 +15,8 @@ The copper in the flour in three steps. (a) The dots show a heap, and the mean d
 - *What the test cannot see.* Two far values can hide each other. In a small set no value can lie farther than the ceiling (@der:odd-ceiling), and with three readings the test is nearly blind.
 - *The best two of three.* They scatter by 0.80 where all three give 0.58, and they look better than they are (@ex:odd-best-two). When you distrust one of three, take a fourth reading or report the middle one.
 - *The report.* Each value stays in the table. The reader learns what you left out, by which rule, and what the result would be with it.
+- *Between all and nothing.* A limited vote lets a far value pull only up to a limit (@lab:odd-flour). It gives 3.21 µg/g for the flour and no result is struck out.
+- *Two heaps.* Several far values with one cause are a second heap, and no rule for one middle can describe both (@lab:odd-coins).
 - *When the far value is the answer.* The median describes the others. Ask what the number is for before you choose.
 
 And the 28.95? We do not know what happened to it. Without it the flour has 3.21 µg/g of copper with the uncertainty 0.14, and with it 4.28 with 1.08. The first is our result. The second stands beside it, for the reader who does not agree.

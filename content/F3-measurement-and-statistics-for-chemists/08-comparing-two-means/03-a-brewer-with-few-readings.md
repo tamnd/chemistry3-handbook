@@ -70,7 +70,7 @@ Take the ten gaps from @xp:two-empty-gaps, made from the rod of Youden [@youden1
 
 One detail needs a decision. The results come in steps of 0.001 percent, so many deals have exactly the gap of the real one. The curve knows no steps. For this comparison we count such a tie as one half.
 
-For the gap with $t = 2.4$ the curve gives 0.044 and the count gives 0.048. For $t = 1.0$ it is 0.34 and 0.35. In nine of the ten cases the two numbers are at most 0.06 apart. In one case they are not alike at all: 0.63 from the curve and 0.87 from the cards.
+For the gap with $t = 2.39$ the curve gives 0.044 and the count gives 0.048. For $t = 1.01$ it is 0.34 and 0.35. In nine of the ten cases the two numbers are at most 0.06 apart. In one case they are not alike at all: 0.63 from the curve and 0.87 from the cards.
 :::
 
 @fig:two-two-roads has all ten. The odd one is worth a look. In its second group four results lie between 63 and 66, and the fifth is 82. No bell with the scatter of the other four would give such a number. So the one place where the roads part is the place where the readings do not look like a bell. Chapter 10 is about such readings.

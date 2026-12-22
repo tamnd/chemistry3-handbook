@@ -152,6 +152,20 @@ def freedom(a, b):
 assert f"{freedom(COMPOUNDS, FROM_AIR):.1f}" == "7.2" and p_of_t(GLOBE_T, freedom(COMPOUNDS, FROM_AIR)) < 1.2e-7
 
 
+# ----------------------------------------------------------------------------------- the ten patients of Student, in hours
+_sleep = rows("student-1908", "extract", "sleep.csv")
+DRUG_1, DRUG_2 = ([float(r[k]) for r in _sleep] for k in ("dextro_h", "laevo_h"))
+SLEEP = [round(b - a, 1) for a, b in zip(DRUG_1, DRUG_2)]
+assert SLEEP == [float(r["difference_h"]) for r in _sleep] and len(SLEEP) == 10
+assert (f"{mean(SLEEP):.2f}", f"{deviation(SLEEP):.2f}", f"{of_mean(SLEEP):.2f}", f"{mean(SLEEP) / of_mean(SLEEP):.2f}") == ("1.58", "1.23", "0.39", "4.06")
+assert (f"{mean(DRUG_1):.2f}", f"{mean(DRUG_2):.2f}", f"{deviation(DRUG_1):.2f}", f"{deviation(DRUG_2):.2f}") == ("0.75", "2.33", "1.79", "2.00")
+PAIR_RANGE = [mean(SLEEP) + k * limit_of_t(0.05, 9) * of_mean(SLEEP) for k in (-1, 1)]
+LIST_RANGE = [mean(SLEEP) + k * limit_of_t(0.05, freedom(DRUG_1, DRUG_2)) * gap_of(DRUG_1, DRUG_2)[1] for k in (-1, 1)]
+assert [f"{v:.1f}" for v in PAIR_RANGE] == ["0.7", "2.5"] and [f"{v:.1f}" for v in LIST_RANGE] == ["-0.2", "3.4"]
+assert f"{p_of_t(mean(SLEEP) / of_mean(SLEEP), 9):.4f}" == "0.0028" and f"{freedom(DRUG_1, DRUG_2):.1f}" == "17.8"
+assert f"{p_of_t(gap_of(DRUG_1, DRUG_2)[2], freedom(DRUG_1, DRUG_2)):.2f}" == "0.08"
+
+
 # --------------------------------------------------------------------------------------------------------------- drawing
 def globe(c, x, y, r, fill, tap=True):
     """A glass globe with a neck and a tap; (x, y) is the centre of the globe."""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.34pt" height="181.09pt" viewBox="0 0 372.34 181.09">
 <!-- figure f3-08-map-of-p from figs/F3/f3-08-map-of-p.py, function map_of_p; fig:two-map-of-p -->
-<metadata id="m3-figure">{"name": "f3-08-map-of-p", "source": "figs/F3/f3-08-map-of-p.py", "function": "map_of_p", "labels": ["fig:two-map-of-p"], "sha256": "f6e420f7cc5453eea82d0cd64fc8a66c8d7e3511a8c5309f76f52d3b3512944d", "kind": "graph", "alt": "Four curves of the ratio t over the degrees of freedom from 1 to 20, for the chances 0.10, 0.05, 0.01 and 0.002. All fall steeply up to about 5 and then flatten. Ten dots stand above 8 on the axis, one of them just above the curve for 0.05. An arrow at 7 points up to the globe, which has t = 22."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-map-of-p", "source": "figs/F3/f3-08-map-of-p.py", "function": "map_of_p", "labels": ["fig:two-map-of-p"], "sha256": "97d47d713342b044dab04ba2efbc9752d4be3e67cdb623197fbe1bef5d6c26cc", "kind": "graph", "alt": "Four curves of the ratio t over the degrees of freedom from 1 to 20, for the chances 0.10, 0.05, 0.01 and 0.002. All fall steeply up to about 5 and then flatten. Ten dots stand above 8 on the axis, one of them just above the curve for 0.05. An arrow at 7 points up to the globe, which has t = 22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

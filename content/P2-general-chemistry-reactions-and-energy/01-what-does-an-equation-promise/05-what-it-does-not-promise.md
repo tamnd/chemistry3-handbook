@@ -37,12 +37,12 @@ The three curves have only their two ends in common. The start is what you put o
 
 In the last section we let $\xi$ run until something was used up. The glass comes close to that. Many reactions stop much earlier, and waiting does not help.
 
-Vinegar is sour because molecules of acetic acid, $\ce{CH3COOH}$, split into two ions in water:
+Vinegar is sour because molecules of ethanoic acid, $\ce{CH3COOH}$ (acetic acid on many labels), split into two ions in water:
 $$ \ce{CH3COOH -> CH3COO- + H+} $$
-Atoms and charge balance. Put \qty{0.1}{mol} of acetic acid into a litre of water. That is weak vinegar, and by @eq:eqp-xi-max $\xi$ could grow to \qty{0.1}{mol}. How far does it get? From the tables of energies one computes \qty{0.0013}{mol} [@wagman1968, pp. 132, 133]. Of 1000 molecules, 13 are split at any moment and 987 are whole. @fig:eqp-thirteen-in-a-thousand shows them.
+Atoms and charge balance. Put \qty{0.1}{mol} of ethanoic acid into a litre of water. That is weak vinegar, and by @eq:eqp-xi-max $\xi$ could grow to \qty{0.1}{mol}. How far does it get? From the tables of energies one computes \qty{0.0013}{mol} [@wagman1968, pp. 132, 133]. Of 1000 molecules, 13 are split at any moment and 987 are whole. @fig:eqp-thirteen-in-a-thousand shows them.
 
 ::: figure fig:eqp-thirteen-in-a-thousand {fig=p2-01-thirteen-in-a-thousand width=1}
-A thousand molecules of acetic acid in weak vinegar at 25 °C. Each dot is one molecule. The equation is the same for the few that split and for the many that do not.
+A thousand molecules of ethanoic acid in weak vinegar at 25 °C. Each dot is one molecule. The equation is the same for the few that split and for the many that do not.
 :::
 
 And some reactions do not go at all, or so little that nobody notices. The line $\ce{2NaCl -> 2Na + Cl2}$ is balanced too. Your salt shaker holds what stands on its left side, and it has never smelled of chlorine. Chapter 4 finds out why some things happen by themselves and others do not. Chapter 5 computes where a reaction comes to rest, and there you learn to get the number 13 yourself.

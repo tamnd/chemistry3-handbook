@@ -1,0 +1,13 @@
+id: 3-aminopropan-1-ol
+name: 3-aminopropan-1-ol
+formula: C3H9NO
+charge: 0
+smiles: "NCCCO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, 0.2]
+    - [-0.866, -0.3]
+    - [0, 0.2]
+    - [0.866, -0.3]
+    - [1.732, 0.2]

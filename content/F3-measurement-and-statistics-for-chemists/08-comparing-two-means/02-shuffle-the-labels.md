@@ -40,7 +40,7 @@ For the fifteen fillings nobody writes the ways down. We count them first, and a
 
 @fig:two-all-6435-ways has the gaps of all the hands. Two thirds of them lie within 0.0029 g of zero. Only 23 of the 6435 reach 0.0080 g. The real one stands outside, at the end, with nobody near it.
 
-::: figure fig:two-all-6435-ways {fig=f3-08-all-6435-ways width=1}
+::: figure fig:two-all-6435-ways {fig=f3-08-all-6435-ways width=1 interactive=gap-or-more}
 The gap for all 6435 ways to call seven of the fifteen fillings "air". Each bar counts the ways in a step of 0.0005 g. The arrow shows the one way that is Lord Rayleigh's list. Data: [@rayleigh1894].
 :::
 
@@ -56,7 +56,7 @@ This number has a name, and you meet it in nearly every paper that compares two 
 The **p-value** $P$ of a gap is the chance to get a gap at least as large, to either side, if the labels of the readings made no difference.
 :::
 
-The most important word of the definition is "if". You start from a world in which the two groups are the same, and you ask how often this world would show you such a gap. A small $P$ says: in that world my result would be rare. So $P$ is a statement about the cards. It is not the chance that the two gases are the same, because the count took that as given from its first line. The whole of Section 8.6 is about this point.
+The most important word of the definition is "if". You start from a world in which the two groups are the same, and you ask how often this world would show you such a gap. A small $P$ says: in that world my result would be rare. So $P$ is a statement about the cards. It is not the chance that the two gases are the same, because the count took that as given from its first line. The whole of @sec:what-the-chance-does-not-say is about this point.
 
 ## What a shuffle takes for granted {#sec:two-what-shuffle-takes}
 

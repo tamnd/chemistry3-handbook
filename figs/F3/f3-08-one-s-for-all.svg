@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.75pt" height="167.67pt" viewBox="0 0 297.75 167.67">
 <!-- figure f3-08-one-s-for-all from figs/F3/f3-08-one-s-for-all.py, function one_s_for_all; fig:two-one-s-for-all -->
-<metadata id="m3-figure">{"name": "f3-08-one-s-for-all", "source": "figs/F3/f3-08-one-s-for-all.py", "function": "one_s_for_all", "labels": ["fig:two-one-s-for-all"], "sha256": "94b9511d82c38cd67bd69dee83b0babdba8c5971cf72bef388c4fa3a58f53023", "kind": "graph", "alt": "Five pairs of bars. With one common s the false alarms are 32, 23, 5, under 1 and under 1 of 100, as the scatter of the small group goes from ten times to a tenth of that of the large one. With two scatters they are always about 5 or 6."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-one-s-for-all", "source": "figs/F3/f3-08-one-s-for-all.py", "function": "one_s_for_all", "labels": ["fig:two-one-s-for-all"], "sha256": "969b34494b23308fbdd0069658e2969f6acb20fbd378b1403345d99cc18c565d", "kind": "graph", "alt": "Five pairs of bars. With one common s the false alarms are 32, 23, 5, under 1 and under 1 of 100, as the scatter of the small group goes from ten times to a tenth of that of the large one. With two scatters they are always about 5 or 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.5pt" height="132.94pt" viewBox="0 0 264.5 132.94">
 <!-- figure f3-08-squares-of-scatter from figs/F3/f3-08-squares-of-scatter.py, function squares_of_scatter; fig:two-squares-of-scatter -->
-<metadata id="m3-figure">{"name": "f3-08-squares-of-scatter", "source": "figs/F3/f3-08-squares-of-scatter.py", "function": "squares_of_scatter", "labels": ["fig:two-squares-of-scatter"], "sha256": "afbd7588bea989bac0798135b10199e4e7ebc572ace477aeb771cf77c8940b42", "kind": "drawing", "alt": "A large square with the side 1.38 milligrams. To its right a tiny square with the side 0.14 milligrams, inside a dashed square that has about 8 times its area. The large square has 93 times the area of the tiny one."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-squares-of-scatter", "source": "figs/F3/f3-08-squares-of-scatter.py", "function": "squares_of_scatter", "labels": ["fig:two-squares-of-scatter"], "sha256": "873fa66bfce670c09422aa2a6507c7f82e40707c9ec849bea63c5f6dc542b037", "kind": "drawing", "alt": "A large square with the side 1.38 milligrams. To its right a tiny square with the side 0.14 milligrams, inside a dashed square that has about 8 times its area. The large square has 93 times the area of the tiny one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

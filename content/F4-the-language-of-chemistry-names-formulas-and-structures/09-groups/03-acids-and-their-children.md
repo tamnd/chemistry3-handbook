@@ -19,7 +19,7 @@ The family of acetic acid. The frame is the same four times, and each neighbour 
 
 An ion and an ester have the same ending. How do you know which one stands on a label? Look at the first word. In sodium benzoate it is a metal, so this is a salt. In methyl benzoate it ends in *-yl*, so it is a branch, and the substance is an ester. No ion is in it.
 
-The word "family" is about names. It does not say how one substance is made from another, and this chapter never does. That is a story of volume O1.
+The word "family" is about names. It does not say how one substance is made from another, and this chapter never does. That is a story of Volume O1.
 
 ## The acid carbon counts {#sec:grp-acid-carbon}
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="120.56pt" viewBox="0 0 375.7 120.56">
 <!-- figure f3-08-gap-in-two-lights from figs/F3/f3-08-gap-in-two-lights.py, function gap_in_two_lights; fig:two-gap-in-two-lights -->
-<metadata id="m3-figure">{"name": "f3-08-gap-in-two-lights", "source": "figs/F3/f3-08-gap-in-two-lights.py", "function": "gap_in_two_lights", "labels": ["fig:two-gap-in-two-lights"], "sha256": "1a76a38ed09ebd181c0141916675307a0baefbe4961808e3e83b4fbeebe10646", "kind": "graph", "alt": "Two pictures with the same axis from 80 to 120 milligrams. Left: two tight groups of dots at 95 and at 105 milligrams, far apart from each other. Right: two groups with the same means, but the dots are spread so widely that the groups run into each other."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-gap-in-two-lights", "source": "figs/F3/f3-08-gap-in-two-lights.py", "function": "gap_in_two_lights", "labels": ["fig:two-gap-in-two-lights"], "sha256": "c56fe4562203ca97860f8655915edca1dad8de4d13986009260e8fa6c55f469a", "kind": "graph", "alt": "Two pictures with the same axis from 80 to 120 milligrams. Left: two tight groups of dots at 95 and at 105 milligrams, far apart from each other. Right: two groups with the same means, but the dots are spread so widely that the groups run into each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

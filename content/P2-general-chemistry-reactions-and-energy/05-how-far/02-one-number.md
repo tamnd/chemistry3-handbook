@@ -59,7 +59,7 @@ Here $[\ce{A}]$ is the concentration of A divided by 1 mol/L. For a gas one take
 
 The products stand above, the reactants below, and each coefficient becomes a power. $K$ is the **equilibrium constant** of the reaction. Because each concentration is divided by 1 mol/L and each pressure by 1 bar, $K$ is a pure number. A large $K$ means a mixture with much product, and a small one means a mixture with little. For the ester $K = 4$. For the brown gas $K = 0.88$ at 49.7 °C, and at 25 °C it is 0.148. So say the temperature when you give a $K$.
 
-The two rates explain the law for a reaction that goes in one step, as the brown gas does. Most reactions take several steps, and then a rate need not follow the coefficients, as Chapter 6 shows. The law of mass action still holds. Its real reason does not ask for the steps, and it comes in Section 5.4.
+The two rates explain the law for a reaction that goes in one step, as the brown gas does. Most reactions take several steps, and then a rate need not follow the coefficients, as Chapter 6 shows. The law of mass action still holds. Its real reason does not ask for the steps, and it comes in @sec:far-equation.
 
 ## What stays out of the quotient {#sec:far-left-out}
 

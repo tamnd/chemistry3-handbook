@@ -78,7 +78,7 @@ If this is right, then the heat of a fire should follow the oxygen that it uses,
 Heat of burning against the oxygen that is used, both for one mole of fuel, with water as vapour. Computed from [@wagman1968]. The line has the slope 418 kJ for each mole of oxygen, a rule for organic substances [@schmidtrohr2020]. It was not fitted to these points. The full points are the six ordinary carbon compounds of the text.
 :::
 
-Six of the fuels are ordinary carbon compounds: methane, ethane, ethene, methanol, ethanol and acetic acid. They give between 393 and 441 kJ for each mole of \ce{O2}, although their heats for one mole of fuel go from 638 to 1428 kJ. Graphite lies at 394. A chemist who worked it out from bond energies found $418 \pm 12$ kJ for each mole of \ce{O2} in the burning of organic molecules. The title of his paper says that oxygen is the high-energy molecule [@schmidtrohr2020].
+Six of the fuels are ordinary carbon compounds: methane, ethane, ethene, methanol, ethanol and ethanoic acid. They give between 393 and 441 kJ for each mole of \ce{O2}, although their heats for one mole of fuel go from 638 to 1428 kJ. Graphite lies at 394. A chemist who worked it out from bond energies found $418 \pm 12$ kJ for each mole of \ce{O2} in the burning of organic molecules. The title of his paper says that oxygen is the high-energy molecule [@schmidtrohr2020].
 
 Three points lie well above the line, and the bonds say why. Ethyne has a triple bond, and its three pairs cost only 270 kJ/mol each, so this fuel brings cheap pairs of its own. Carbon monoxide has a triple bond too, with 359 kJ/mol for each pair. Hydrogen is different. Its pair is not cheap, but all the pairs that it gets are in O-H bonds, and those pay the most.
 
