@@ -20,7 +20,8 @@ After this chapter you can:
 
 - draw what salt, sugar and a weak acid look like in water, as particles;
 - prepare a solution of a given concentration within three percent;
-- say which pairs of ions fall out of a mixture, and write the net ionic equation.
+- say which pairs of ions fall out of a mixture, and write the net ionic equation;
+- find the ethanoic acid in vinegar from a titration.
 
 ## Are you ready?
 

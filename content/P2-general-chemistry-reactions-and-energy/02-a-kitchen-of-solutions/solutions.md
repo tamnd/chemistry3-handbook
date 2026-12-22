@@ -35,3 +35,11 @@ title: Solutions
 4. Neither. Both have the same amount, and they go one to one, so they run out together.
 5. Two solids fall at the same time, $\ce{BaSO4}$ and $\ce{Mg(OH)2}$. Together they take all four kinds of ions out of the water, and almost nothing is left to carry the current.
 :::
+
+::: answer chk:titration
+1. The titre doubles, to about 83 mL, and you have to fill the burette a second time. The result stays the same, because twice the amount came from twice the volume.
+2. Too high. You added more hydroxide than there was acid, and the calculation takes all of it for acid.
+3. Whole acid molecules, ethanoate ions, sodium ions and water. There are about as many whole molecules as ethanoate ions.
+4. The hydroxide is \qty{3.00}{mmol}. Half of this is acid, \qty{1.50}{mmol} in 20.0 mL, so \qty{0.0750}{mol/L}.
+5. Carbon dioxide from the air. In water it makes a weak acid, which takes the few free hydroxide ions.
+:::
