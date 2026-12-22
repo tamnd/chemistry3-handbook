@@ -41,4 +41,4 @@ The answers are $\ce{2H2 + O2 -> 2H2O}$ and $\ce{CH4 + 2O2 -> CO2 + 2H2O}$; six;
 
 ## Predict
 
-In a blast furnace carbon monoxide takes the oxygen away from iron ore, and iron is left. The equation is $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$. Suppose that 10 g of the iron oxide meet 10 g of carbon monoxide, and that they react as far as they can. Which one is left over at the end? Write down your answer and your reason. @sec:the-smallest-quotient comes back to it.
+In a blast furnace carbon monoxide takes the oxygen away from iron ore, and iron is left. Carbon monoxide has no colour and no smell, and it kills, so this question is for paper only. The equation is $\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$. Suppose that 10 g of the iron oxide meet 10 g of carbon monoxide, and that they react as far as they can. Which one is left over at the end? Write down your answer and your reason. @sec:the-smallest-quotient comes back to it.

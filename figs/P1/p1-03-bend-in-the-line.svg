@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.64pt" height="171.74pt" viewBox="0 0 317.64 171.74">
 <!-- figure p1-03-bend-in-the-line from figs/P1/p1-03-bend-in-the-line.py, function bend_in_the_line; fig:lim-bend -->
-<metadata id="m3-figure">{"name": "p1-03-bend-in-the-line", "source": "figs/P1/p1-03-bend-in-the-line.py", "function": "bend_in_the_line", "labels": ["fig:lim-bend"], "sha256": "27099c4b4b9fa7141264caed905670361342ae616cdd92cbd29a4760685dadf1", "kind": "graph", "alt": "A graph of the computed mass of carbon dioxide against the mass of citric acid from 0 to 3.2 g, for 2.00 g of soda. A straight line rises from zero to 1.048 g at 1.525 g of acid. From there on it is flat. The five glasses are points on it: three on the slope and two on the flat part."}</metadata>
+<metadata id="m3-figure">{"name": "p1-03-bend-in-the-line", "source": "figs/P1/p1-03-bend-in-the-line.py", "function": "bend_in_the_line", "labels": ["fig:lim-bend"], "sha256": "0c238468669cd8949d69849c19751ce2d960e8a3a5c93472a0172bb8367e27b2", "kind": "graph", "alt": "A graph of the computed mass of carbon dioxide against the mass of citric acid from 0 to 3.2 g, for 2.00 g of soda. A straight line rises from zero to 1.048 g at 1.525 g of acid. From there on it is flat. The five glasses are points on it: three on the slope and two on the flat part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,26 +262,26 @@
 <use xlink:href="#glyph-2-11" x="224.548" y="40.014"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-2-12" x="65.742" y="148.689"/>
-<use xlink:href="#glyph-2-13" x="68.571" y="148.689"/>
-<use xlink:href="#glyph-2-14" x="73.388" y="148.689"/>
+<use xlink:href="#glyph-2-12" x="54.76" y="148.689"/>
+<use xlink:href="#glyph-2-13" x="57.589" y="148.689"/>
+<use xlink:href="#glyph-2-14" x="62.406" y="148.689"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-2-0" x="79.628" y="148.689"/>
-<use xlink:href="#glyph-2-1" x="83.719" y="148.689"/>
-<use xlink:href="#glyph-2-2" x="87.551" y="148.689"/>
-<use xlink:href="#glyph-2-3" x="89.977" y="148.689"/>
+<use xlink:href="#glyph-2-0" x="68.646" y="148.689"/>
+<use xlink:href="#glyph-2-1" x="72.737" y="148.689"/>
+<use xlink:href="#glyph-2-2" x="76.569" y="148.689"/>
+<use xlink:href="#glyph-2-3" x="78.996" y="148.689"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-2-15" x="96.746" y="148.689"/>
-<use xlink:href="#glyph-2-16" x="100.076" y="148.689"/>
-<use xlink:href="#glyph-2-17" x="104.83" y="148.689"/>
-<use xlink:href="#glyph-2-18" x="109.683" y="148.689"/>
+<use xlink:href="#glyph-2-15" x="85.764" y="148.689"/>
+<use xlink:href="#glyph-2-16" x="89.094" y="148.689"/>
+<use xlink:href="#glyph-2-17" x="93.848" y="148.689"/>
+<use xlink:href="#glyph-2-18" x="98.701" y="148.689"/>
 </g>
 <g fill="#3f7d20">
-<use xlink:href="#glyph-2-19" x="115.412" y="148.689"/>
-<use xlink:href="#glyph-2-16" x="119.925" y="148.689"/>
-<use xlink:href="#glyph-2-12" x="124.679" y="148.689"/>
+<use xlink:href="#glyph-2-19" x="104.43" y="148.689"/>
+<use xlink:href="#glyph-2-16" x="108.943" y="148.689"/>
+<use xlink:href="#glyph-2-12" x="113.697" y="148.689"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-12" x="135.766" y="96.1"/>

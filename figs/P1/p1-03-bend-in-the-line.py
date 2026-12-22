@@ -24,5 +24,5 @@ def bend_in_the_line(c):
     for k, a in enumerate(ACIDS):
         c.point((a, gas(a)), color=CO2, r=2.2)
         c.text((a, gas(a)), f"{k + 1}", pos="above", color=CO2)
-    c.text((0.6, 0.12), "the acid runs out", color=ACID, pos="right")
+    c.text((0.44, 0.12), "the acid runs out", color=ACID, pos="right")
     c.text((1.62, 0.6), "the soda runs out", color=SODA, pos="right")
