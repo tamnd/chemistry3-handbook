@@ -35,3 +35,11 @@ title: Solutions
 4. The boxes have 4 $\ce{N2}$ and 12 $\ce{H2}$ before, and 8 molecules of ammonia after. So 8 nitrogen atoms and 24 hydrogen atoms go into 8 molecules. Each has one N and three H, four atoms in all: $\ce{NH3}$.
 5. "Only as a gas, and at 25 °C and \qty{1}{bar} water is a liquid." One mole of liquid water has 18 mL. The molar volume 24.79 L is for gases.
 :::
+
+::: answer chk:electrons-that-count-for-us
+1. The charge is $0.100 \times 60 = 6.0$ C. That is $\qty{6.0}{C}/\const[4]{e} = 3.7\times10^{19}$ electrons, and half as many molecules of hydrogen, $1.9\times10^{19}$.
+2. Half the volume. The same electrons make half as many molecules of oxygen as of hydrogen, and equal numbers of molecules have equal volumes. So the tube has about 2.4 mL instead of 4.8 mL.
+3. The bubbles. Lost gas makes the volume too small. The volume stands below the line, so the result is too large. The forgotten vapour makes the volume too large and the result too small.
+4. Nothing that you can see. Without the 0.3 the root is $\sqrt{2.1^2+2.0^2+1.1^2+1.0^2} = 3.3$ percent, as before. The volume and the current decide.
+5. There is one loop, so the same number of electrons passes each point of it in each second. It does not matter where in the loop you count.
+:::

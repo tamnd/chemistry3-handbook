@@ -1,0 +1,22 @@
+# simulated by: go run ./P1/battery-mole -current 60 -fall 0.08 -time 600 -temp 25 -pressure 100 -meter 2 -digit 0.3 -clock 2 -volume 0.1 -kelvin 2 -kpa 1 -water 25 -solubility 0.00078 -slow 300 -wait 300 -tables 10000 -seed 2 -out DIR
+t_s,simulated_reading_mA
+15,62.6
+45,62
+75,61.3
+105,61.6
+135,61
+165,60.3
+195,60.8
+225,60.8
+255,60.7
+285,60.4
+315,60.1
+345,60
+375,59.2
+405,59.1
+435,58.9
+465,57.9
+495,58.5
+525,58.4
+555,58.7
+585,57.5

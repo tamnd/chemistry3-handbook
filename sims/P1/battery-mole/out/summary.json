@@ -1,0 +1,47 @@
+{
+  "after_wait": {
+    "mean_1e23": 6.2349,
+    "off_percent": 3.533,
+    "spread_percent": 3.312
+  },
+  "budget_percent": {
+    "all": 3.272,
+    "current": 2.003,
+    "pressure": 1.033,
+    "temperature": 1.062,
+    "time": 0.333,
+    "volume": 2.095
+  },
+  "careful": {
+    "mean_1e23": 6.0274,
+    "off_percent": 0.088,
+    "spread_percent": 3.265
+  },
+  "command": "simulated by: go run ./P1/battery-mole -current 60 -fall 0.08 -time 600 -temp 25 -pressure 100 -meter 2 -digit 0.3 -clock 2 -volume 0.1 -kelvin 2 -kpa 1 -water 25 -solubility 0.00078 -slow 300 -wait 300 -tables 10000 -seed 2 -out DIR",
+  "exact": {
+    "NA_1e23": 6.02214076,
+    "V_dry_mL": 4.6247,
+    "V_mL": 4.7759,
+    "charge_C": 36,
+    "moles_H2": 0.000186557
+  },
+  "forgot_vapour": {
+    "mean_1e23": 5.8352,
+    "off_percent": -3.104,
+    "spread_percent": 3.151
+  },
+  "log": {
+    "charge_C": 35.994
+  },
+  "lost_percent": {
+    "after_wait": 3.325,
+    "no_wait": 9.038
+  },
+  "no_wait": {
+    "mean_1e23": 6.6269,
+    "off_percent": 10.042,
+    "spread_percent": 3.404
+  },
+  "note": "simulated: no person has done this lab yet",
+  "tables": 10000
+}

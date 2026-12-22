@@ -1,7 +1,7 @@
 title: Counting by Weighing
 budget: 32
 concepts: [amount-of-substance, mole, avogadro-constant, molar-mass, empirical-formula, molar-volume]
-figures: [p1-02-opening, p1-02-coins-on-a-line, p1-02-coin-spread, p1-02-two-kinds-of-coins, p1-02-same-number-of-atoms, p1-02-gram-bridge, p1-02-how-long-to-count, p1-02-one-mole-of-six-things, p1-02-atom-molecule-mole, p1-02-three-views-mole, p1-02-glucose, p1-02-molar-mass-from-formula, p1-02-mole-map, p1-02-mass-share-and-atom-share, p1-02-burn-and-weigh, p1-02-vitamin-c-analysis, p1-02-same-empirical-formula, p1-02-one-litre, p1-02-avogadro-boxes, p1-02-gay-lussac-volumes, p1-02-molar-volume-cube, p1-02-mole-map-builder, p1-02-scale-of-a-breath]
-sims: []
+figures: [p1-02-opening, p1-02-coins-on-a-line, p1-02-coin-spread, p1-02-two-kinds-of-coins, p1-02-same-number-of-atoms, p1-02-gram-bridge, p1-02-how-long-to-count, p1-02-one-mole-of-six-things, p1-02-atom-molecule-mole, p1-02-three-views-mole, p1-02-glucose, p1-02-molar-mass-from-formula, p1-02-mole-map, p1-02-mass-share-and-atom-share, p1-02-burn-and-weigh, p1-02-vitamin-c-analysis, p1-02-same-empirical-formula, p1-02-one-litre, p1-02-avogadro-boxes, p1-02-gay-lussac-volumes, p1-02-molar-volume-cube, p1-02-mole-map-builder, p1-02-scale-of-a-breath, p1-02-current-log, p1-02-electrons-to-hydrogen, p1-02-battery-circuit, p1-02-battery-setup, p1-02-reading-the-scale, p1-02-error-budget, p1-02-ten-thousand-tables, p1-02-volume-against-time]
+sims: [battery-mole]
 data: []
-sources: [shkedy2006, un2024, pubchem2026, cgpm1971, cgpm2018, codata2022, szentgyorgyi1928, pregl1923, nobel1937, kuveke2022, webbook2026, gaylussac1809, avogadro1811, ifab2026, williams2024, west1975]
+sources: [shkedy2006, un2024, pubchem2026, cgpm1971, cgpm2018, codata2022, szentgyorgyi1928, pregl1923, nobel1937, kuveke2022, webbook2026, gaylussac1809, avogadro1811, ifab2026, williams2024, west1975, nistwatervapour2026, nisthydrogenwater2026]
