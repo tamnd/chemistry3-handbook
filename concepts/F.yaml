@@ -1114,6 +1114,13 @@
     en: [inert atmospheres]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
   prerequisites: [hazard]
+- id: cold-trap
+  term:
+    en: cold trap
+  forms:
+    en: [cold traps]
+  home: F2/11-keeping-air-out/02-a-line-with-two-taps
+  prerequisites: [inert-atmosphere]
 - id: hazardous-waste
   term:
     en: hazardous waste

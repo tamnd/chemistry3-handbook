@@ -1,0 +1,33 @@
+# F2, chapter 11. One tap of a double line in three positions. The readout says to which tube the flask is joined: 1 is yes and 0 is no, and it is never 1 for both.
+# An idea to read a drawing with, no order of work. The still picture is figs/F2/f2-11-valve-two-ways.py.
+inputs:
+  - key: tap
+    label: {en: "Tap: 1 to the pump, 2 closed, 3 to the gas", vi: "Khóa: 1 về phía bơm, 2 đóng, 3 về phía khí"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: up
+    label: {en: "Joined to the vacuum tube (1 yes, 0 no)", vi: "Nối với ống chân không (1 có, 0 không)"}
+    digits: 0
+  - key: low
+    label: {en: "Joined to the gas tube (1 yes, 0 no)", vi: "Nối với ống khí (1 có, 0 không)"}
+    digits: 0
+say:
+  vacuum:
+    en: "What was in the flask goes up to the pump. The gas tube is shut off."
+    vi: "Những gì có trong bình đi lên phía bơm. Ống khí bị chặn lại."
+  closed:
+    en: "The flask is joined to nothing. What is in it stays in it."
+    vi: "Bình không nối với ống nào. Trong bình có gì thì giữ nguyên như vậy."
+  gas:
+    en: "Nitrogen or argon fills the flask. The vacuum tube is shut off."
+    vi: "Nitơ hoặc argon tràn vào đầy bình. Ống chân không bị chặn lại."
+checks:
+  - in: {tap: 1}
+    out: {up: 1, low: 0, say: vacuum}
+  - in: {tap: 2}
+    out: {up: 0, low: 0, say: closed}
+  - in: {tap: 3}
+    out: {up: 0, low: 1, say: gas}

@@ -1,0 +1,47 @@
+# F2, chapter 11. law:air-fill-and-empty: a share f is left each time, n steps leave f to the power n. The first oxygen is that of one litre of air, 8.4 mmol or 8.4 million nmol.
+# Only the gas in the space of the flask is counted. The still picture is figs/F2/f2-11-fill-and-empty.py.
+inputs:
+  - key: share
+    label: {en: "Left by the pump each time, in percent", vi: "Phần còn lại sau mỗi lần hút, phần trăm"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+  - key: steps
+    label: {en: "How many times", vi: "Số lần làm"}
+    min: 0
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: one
+    label: {en: "Of the first gas is left: one part in", vi: "Khí ban đầu còn lại: một phần trong"}
+    digits: 0
+  - key: left
+    label: {en: "Oxygen left from one litre of air", vi: "Oxy còn lại từ một lít không khí"}
+    unit: "nmol"
+    digits: 1
+say:
+  air:
+    en: "Nothing is done yet. The flask is full of air."
+    vi: "Chưa làm gì cả. Bình vẫn đầy không khí."
+  some:
+    en: "More than one part in a thousand is left. For a substance that reacts with each trace this can be too much."
+    vi: "Còn hơn một phần nghìn. Với chất phản ứng với từng vết oxy, chừng ấy có thể vẫn là quá nhiều."
+  little:
+    en: "Less than one part in a thousand is left. Each new step multiplies by the same share."
+    vi: "Còn chưa đến một phần nghìn. Mỗi lần làm thêm lại nhân với đúng tỉ lệ ấy."
+  million:
+    en: "One part in a million or less. Now a small leak brings in more than the pump has left."
+    vi: "Còn một phần triệu hoặc ít hơn. Lúc này, một chỗ hở nhỏ đưa vào còn nhiều hơn phần bơm để sót."
+checks:
+  - in: {share: 1, steps: 0}
+    out: {one: 1, left: 8400000, say: air}
+  - in: {share: 1, steps: 3}
+    out: {one: 1000000, left: 8.4, say: million}
+  - in: {share: 5, steps: 2}
+    out: {one: 400, left: 21000, say: some}
+  - in: {share: 5, steps: 3}
+    out: {one: 8000, left: 1050, say: little}
+  - in: {share: 20, steps: 6}
+    out: {one: 15625, left: 537.6, say: little}
