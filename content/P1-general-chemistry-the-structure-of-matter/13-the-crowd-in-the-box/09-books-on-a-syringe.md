@@ -27,7 +27,7 @@ You need a second person. One of you holds the books, and the other one reads. T
 - **At most 2 kg, and the small board counts.** The loads are 0.5, 1, 1.5 and 2 kg, the smallest first. Nobody adds a fifth book, and nobody pushes on the books.
 - **Only air.** Never close a syringe over something that makes gas, such as baking soda with an acid, a fizzy drink or dry ice. Nothing is heated.
 - **No needle.** Take a new plastic syringe that never had one. After the lab nobody uses it for medicine or food.
-- **Wear:** safety glasses, both of you, from the first book to the last. The air inside is pressed to more than twice the pressure of the room, and the syringe can jump out of the clay.
+- **Wear:** safety glasses, both of you, from the moment the tip goes into the clay until the last book is off. The air inside is pressed to more than twice the pressure of the room, and the syringe can jump out of the clay.
 - **The helper keeps both hands at the books,** one at each side, as long as a book lies on the plunger. The hands stop a book that slides. They do not carry it and do not press.
 - **No face above the plunger.** Read from the side.
 - **Feet away.** Work in the middle of a firm table, so that no book can fall on a foot.
@@ -40,7 +40,7 @@ You need a second person. One of you holds the books, and the other one reads. T
 
 **On the table.** @fig:gas-lab-setup shows who does what.
 
-- One plastic syringe of 10 mL, with no needle, and a ruler.
+- One plastic syringe of 10 mL with a rubber ring on the plunger, with no needle, and a ruler.
 - Clay, a lump of 100 g, on a flat board.
 - A small flat board, about 10 cm by 10 cm, to lie on the plunger.
 - Four books of nearly the same size, and a kitchen scale. Choose the first book so that it weighs 500 g together with the small board. The other three weigh about 500 g each. If yours are different, write down what they weigh, and stay below 2 kg in all.
@@ -53,7 +53,7 @@ The first load. The small board and one book lie on the plunger, and the helper 
 
 1. Measure how long the scale of the syringe is, from 0 to 10 mL. This gives you $A$, as in the example.
 2. Press the clay onto the board. Set the plunger to 10.0 mL in open air. Push the tip straight down into the clay, and press the clay against it from all sides. The syringe has to stand upright.
-3. Test the seal. Press the plunger with one finger to 8 mL, wait for ten seconds and let go. It must come back most of the way. If it stays down or you hear air, make a new seal.
+3. Test the seal. Glasses on, and no face above the plunger. Press the plunger with one finger to 8 mL, wait for ten seconds and let go. It must come back to about 9 mL. It does not come back to 10, because the rubber rubs on the wall and holds it. Press and let go once more, and it must stop at the same place. If it stops lower each time, or you hear air, make a new seal.
 4. Lift the syringe out, set it to 10.0 mL once more and seal it again.
 
 **One load.**

@@ -1,0 +1,1 @@
+- Changed: P1, chapter 13, the home lab with the books: safety glasses from the seal on, and what a good seal does in its test.
