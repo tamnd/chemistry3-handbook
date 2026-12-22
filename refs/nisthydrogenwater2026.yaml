@@ -1,0 +1,10 @@
+key: nisthydrogenwater2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Hydrogen, Henry's Law data"
+authors: [Rolf Sander]
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C1333740&Mask=10
+accessed: 2026-12-22
+open: true
+note: How much hydrogen water takes up at 25 °C, 0.00078 mol for each kilogram of water at 1 bar. The year is the year of reading.

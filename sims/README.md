@@ -22,6 +22,7 @@ When a simulation is merged, it gets a row in this table.
 
 | Simulation | Chapter | Method | The tests check |
 | --- | --- | --- | --- |
+| `P1/battery-mole` | P1, counting | the Avogadro constant from a battery, a clock and a tube of hydrogen, in 10,000 virtual kitchens; its readings are simulated | the constant with no error, the vapour pressure of the table, the spread against the error budget, the shift when the vapour is forgotten |
 | `P2/balance` | P2, equations | a chemical equation as a linear system in whole numbers: the table, the row operations and the free numbers | 20 known equations, lists with two free numbers and with none, 2000 random tables |
 | `P2/one-by-one` | P2, rates | the vitamin C clock as rate equations and as random events in a small box | the formula of the switch, the exact mean and variance of the switch time, the mean of many boxes against the curve |
 | `P2/collide` | P2, rates | hard discs in a flat box, from hit to hit, that react when they meet with enough energy | energy and momentum, the law of Maxwell and Boltzmann, the number of hits, the orders, and Ea from the slope of ln k |
