@@ -1,0 +1,10 @@
+key: iapws1992
+type: report
+authors: [IAPWS]
+title: "Revised Supplementary Release on Saturation Properties of Ordinary Water Substance"
+publisher: International Association for the Properties of Water and Steam
+number: SR1-86(1992)
+year: 1992
+url: https://iapws.org/technical-guidance/release/Supp-sat
+open: true
+note: A formula with six coefficients for the vapour pressure of water from the triple point to the critical point, and formulas for the densities of the liquid and the vapour.

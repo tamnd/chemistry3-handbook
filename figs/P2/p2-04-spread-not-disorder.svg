@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.43pt" viewBox="0 0 378.07 114.43">
 <!-- figure p2-04-spread-not-disorder from figs/P2/p2-04-spread-not-disorder.py, function spread; fig:why-spread-not-disorder -->
-<metadata id="m3-figure">{"name": "p2-04-spread-not-disorder", "source": "figs/P2/p2-04-spread-not-disorder.py", "function": "spread", "labels": ["fig:why-spread-not-disorder"], "sha256": "c67785e7175baa3be72397c4821db71483674744247ed7d3709e5519f04684a4", "kind": "drawing", "alt": "Left, a desk with eight sheets of paper in rows and the same desk with the sheets in a heap: nearly the same entropy. Right, a solid of six places with two packets of energy, 21 ways, and with three packets, 56 ways."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-spread-not-disorder", "source": "figs/P2/p2-04-spread-not-disorder.py", "function": "spread", "labels": ["fig:why-spread-not-disorder"], "sha256": "adc6c1625cbd2e0b998f13d1be4f9808c86095f06e03773d883a7d348809eac0", "kind": "drawing", "alt": "Left, a desk with eight sheets of paper in rows and the same desk with the sheets in a heap: nearly the same entropy. Right, a solid of six places with two packets of energy, 21 ways, and with three packets, 56 ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
