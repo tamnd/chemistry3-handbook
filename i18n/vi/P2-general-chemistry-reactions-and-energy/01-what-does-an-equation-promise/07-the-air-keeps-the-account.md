@@ -20,13 +20,13 @@ Không khí ở Mauna Loa theo từng tháng, đo từ các bình mẫu [@scripp
 
 ## Đơn vị "per meg" {#sec:eqp-per-meg}
 
-Trong một triệu phân tử không khí khô có khoảng 420 phân tử $\ce{CO2}$. Đó là 420 [ppm]{.idx}, tức là phần triệu. Thêm một phân tử vào 420 phân tử thì dễ nhận ra. Nhưng trong một triệu ấy có đến 209 500 phân tử $\ce{O2}$, và bớt một phân tử trong số đông như vậy thì khó thấy. @fig:eqp-thousand-of-air vẽ một nghìn phân tử, và bạn có thể tìm $\ce{CO2}$ trong đó. Vì thế, phòng thí nghiệm so oxygen với nitrogen trong cùng một bình, rồi so tỉ số ấy với tỉ số của một bình chứa không khí cũ. Kết quả là một độ thay đổi tương đối rất nhỏ, đếm bằng phần triệu, và tên của nó là [per meg]{.idx}. Giá trị $-400$ per meg nói rằng cứ một triệu phân tử oxygen thì 400 phân tử đã mất.
+Trong một triệu phân tử không khí khô có khoảng 420 phân tử $\ce{CO2}$. Đó là 420 [ppm]{.idx}, tức là phần triệu. Thêm một phân tử vào 420 phân tử thì dễ nhận ra. Nhưng trong một triệu ấy có đến 209 500 phân tử $\ce{O2}$, và bớt một phân tử trong số đông như vậy thì khó thấy. @fig:eqp-thousand-of-air vẽ một nghìn phân tử, và bạn có thể tìm $\ce{CO2}$ trong đó. Vì thế, phòng thí nghiệm so oxygen với nitơ trong cùng một bình, rồi so tỉ số ấy với tỉ số của một bình chứa không khí cũ. Kết quả là một độ thay đổi tương đối rất nhỏ, đếm bằng phần triệu, và tên của nó là [per meg]{.idx}. Giá trị $-400$ per meg nói rằng cứ một triệu phân tử oxygen thì 400 phân tử đã mất.
 
 ::: figure fig:eqp-thousand-of-air {fig=p2-01-thousand-of-air width=1}
 Một nghìn phân tử không khí khô [@noaa1976, Table 3], với lượng $\ce{CO2}$ của ngày nay. Số phân tử $\ce{CO2}$ chưa đến một nửa, chỉ 0,42. Trong chất khí thật, các phân tử cách nhau khoảng mười lần bề rộng của chính chúng.
 :::
 
-Vậy đó là bao nhiêu ppm của không khí? Lửa không đụng đến nitrogen, nên lượng nitrogen giữ nguyên hoặc gần như giữ nguyên. Khi đó tỉ số chỉ thay đổi vì oxygen thay đổi:
+Vậy đó là bao nhiêu ppm của không khí? Lửa không đụng đến nitơ, nên lượng nitơ giữ nguyên hoặc gần như giữ nguyên. Khi đó tỉ số chỉ thay đổi vì oxygen thay đổi:
 
 $$ \frac{\Delta(n_{\mathrm{O_2}}/n_{\mathrm{N_2}})}{n_{\mathrm{O_2}}/n_{\mathrm{N_2}}} = \frac{\Delta n_{\mathrm{O_2}}}{n_{\mathrm{O_2}}} $$ {#eq:eqp-per-meg}
 
