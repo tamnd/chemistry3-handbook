@@ -8,7 +8,7 @@ It is dark in the laboratory. A glass tube lies on the bench, and a pump has tak
 The parts of the tube. The ray itself cannot be seen, and it is drawn here as a blue line. It goes through a hole in the plus plate and hits the glass.
 :::
 
-@fig:ray-tube-parts names the parts. The voltage between the plates is large. Thomson measured about 1800 to 2900 volts, and it depended on the metal [@thomson1897]. A battery for a torch has 1.5 volts. Such a voltage can kill, so this tube is a thing for a laboratory.
+@fig:ray-tube-parts names the parts. The voltage between the plates is large. Thomson measured 1800 volts with aluminium and 2900 volts with iron [@thomson1897]. A battery for a torch has 1.5 volts. Such a voltage can kill, so this tube is a thing for a laboratory.
 
 Why does the pump matter? @fig:ray-less-air shows one tube with less and less air. With much air there is no glow at all. With less air the air itself glows, and it can show bright and dark stripes. With almost no air the stripes fade, and the glass at the end begins to glow green. Something now gets through from one end to the other, because hardly any air is in its way.
 
@@ -43,7 +43,7 @@ Left: no voltage, and the ray goes straight. Middle and right: the ray bends tow
 Look at @fig:ray-plate-pulls, and use the rule yourself. The spot goes to plus. Different charges pull each other. So the ray has a minus charge. This is the first fact about the thing in the ray.
 
 ::: figure fig:ray-steer {fig=s13-01-steer-the-spot width=0.85 interactive=steer-the-spot}
-The place of the spot for three voltages, computed from one line of the table of Thomson: 8 cm for 225 volts. On the web you set the voltage and watch the spot.
+The place of the spot for three voltages. We computed it from the first line in the table of Thomson. For 225 volts the ray leaves its way by 8 mm on each 110 mm. On the web you set the voltage and watch the spot.
 :::
 
 Heinrich Hertz had made this test years before, and the spot did not move. Thomson tried it, and at first it did not move for him either. Then he found the reason. A little air was still in the tube. The ray made this air carry charge, and the charge settled on the plates and hid them from the ray. He pumped more air out. Then the spot moved. An experiment that shows nothing can have two reasons: nothing is there, or something hides it.
@@ -67,6 +67,6 @@ This picture is wrong about the ray in one way. We draw a line, as if it were on
 ::: check chk:a-ray-in-an-empty-tube
 1. The upper plate is minus and the lower plate is plus. Which way does the spot go?
 2. The shadow of the cross is sharp. What does this say about the ray, and what does it not say?
-3. The spot moves 4 cm for 100 volts. How far does it move for 25 volts?
+3. The spot moves 4 mm for 100 volts. How far does it move for 25 volts?
 4. Why did the spot not move when too much air was in the tube?
 :::

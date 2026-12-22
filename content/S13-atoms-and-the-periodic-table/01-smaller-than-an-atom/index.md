@@ -6,7 +6,7 @@ title: Smaller Than an Atom
 Two pictures of one small thing. On the left, bits of paper jump up to a balloon that was rubbed on dry hair. On the right is a glass tube of about 1897. There is almost no air in it, and its far end glows green. Both are drawings, and the bits of paper are drawn too large.
 :::
 
-A girl rubs a balloon on her dry hair. She holds it over a tray with small bits of paper. The bits jump.
+An adult has blown up a balloon. A girl rubs it on her dry hair and holds it over a tray with small bits of paper. The bits jump. (This is the home lab of the chapter, @sec:paper-that-jumps. A balloon can burst, so the lab begins with a safety box.)
 
 Before the rubbing the same balloon did nothing. So the hair gave it something. You see no dust on the balloon, and no scale in the house finds a change in its mass. What went over must be small. How small?
 
