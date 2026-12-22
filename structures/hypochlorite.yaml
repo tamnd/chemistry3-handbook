@@ -1,0 +1,8 @@
+id: hypochlorite
+name: hypochlorite ion
+vi: ion hypochlorite
+formula: ClO
+charge: -1
+smiles: "Cl[O-]"
+pairs: [3, 3]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}

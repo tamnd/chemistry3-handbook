@@ -1,0 +1,55 @@
+# F4, chapter 3. The account of electrons as two rows of bars. Step 1 lays down the known atoms, step 2 fills the rest up
+# to the charge of the whole, and step 3 shares the rest among the unknown atoms. The still picture is
+# figs/F4/f4-03-permanganate-account.py.
+inputs:
+  - key: what
+    label: {en: "1 FeO, 2 Fe₂O₃, 3 Fe₃O₄, 4 Cu₂O, 5 PbO₂, 6 KMnO₄, 7 SO₄²⁻, 8 NH₄⁺", vi: "1 FeO, 2 Fe₂O₃, 3 Fe₃O₄, 4 Cu₂O, 5 PbO₂, 6 KMnO₄, 7 SO₄²⁻, 8 NH₄⁺"}
+    min: 1
+    max: 8
+    step: 1
+    start: 6
+  - key: step
+    label: {en: "Step of the account", vi: "Bước của phép tính"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: known
+    label: {en: "Sum of the known atoms", vi: "Tổng của các nguyên tử đã biết"}
+    unit: ""
+    digits: 0
+  - key: whole
+    label: {en: "Charge of the whole", vi: "Điện tích của cả tiểu phân"}
+    unit: ""
+    digits: 0
+say:
+  known:
+    en: "The known atoms add up to {known}. The charge of the whole is {whole}. What must the other atoms bring?"
+    vi: "Các nguyên tử đã biết có tổng là {known}. Điện tích của cả tiểu phân là {whole}. Các nguyên tử còn lại phải góp bao nhiêu?"
+  rest:
+    en: "The bar with the broken edge brings the sum from {known} to {whole}. Now share it among its atoms."
+    vi: "Thanh viền đứt đưa tổng từ {known} đến {whole}. Bây giờ hãy chia thanh đó cho các nguyên tử của nó."
+  one:
+    en: "One atom has the whole rest. Its oxidation number is done. Try another formula."
+    vi: "Một nguyên tử nhận toàn bộ phần còn lại. Vậy là có số oxi hoá của nó. Hãy thử công thức khác."
+  share:
+    en: "The atoms share the rest in equal parts, and each part is a whole number. Try another formula."
+    vi: "Các nguyên tử chia đều phần còn lại, và mỗi phần là một số nguyên. Hãy thử công thức khác."
+  mean:
+    en: "The share is no whole number, so it is only a mean. There must be more than one kind of iron inside."
+    vi: "Mỗi phần không phải là số nguyên, nên đó chỉ là số trung bình. Bên trong phải có hơn một loại sắt."
+# By hand: Fe2O3 0 + 6 = 2 x 3. Fe3O4 8/3. KMnO4 0 - 1 + 8 = 7. SO4 2-: -2 + 8 = 6. NH4+: 1 - 4 = -3.
+checks:
+  - in: {what: 1, step: 3}
+    out: {known: -2, whole: 0, rest: 2, x: 2, say: one}
+  - in: {what: 2, step: 3}
+    out: {known: -6, whole: 0, rest: 6, x: 3, say: share}
+  - in: {what: 3, step: 3}
+    out: {known: -8, whole: 0, rest: 8, x: 2.6666666666666665, say: mean}
+  - in: {what: 6, step: 3}
+    out: {known: -7, whole: 0, rest: 7, x: 7, say: one}
+  - in: {what: 7, step: 2}
+    out: {known: -8, whole: -2, rest: 6, x: 6, say: rest}
+  - in: {what: 8, step: 1}
+    out: {known: 4, whole: 1, rest: -3, x: -3, say: known}

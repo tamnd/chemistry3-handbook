@@ -1,0 +1,7 @@
+id: carbonic-acid
+name: carbonic acid
+vi: carbonic acid
+formula: CH2O3
+smiles: "OC(=O)O"
+pairs: [2, 0, 2, 2]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0, 1], [0.866, -0.5]]}

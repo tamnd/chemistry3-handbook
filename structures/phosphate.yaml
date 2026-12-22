@@ -1,0 +1,8 @@
+id: phosphate
+name: phosphate ion
+vi: ion phosphate
+formula: O4P
+charge: -3
+smiles: "[O-]P(=O)([O-])[O-]"
+pairs: [3, 0, 2, 3, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [0, 1], [0, -1], [1, 0]]}
