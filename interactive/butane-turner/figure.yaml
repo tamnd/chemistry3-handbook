@@ -9,11 +9,11 @@ inputs:
     start: 60
 readout:
   - key: across
-    label: {en: "Ends apart, across the bond", vi: "Khoảng cách hai đầu theo phương vuông góc với liên kết"}
+    label: {en: "Distance of the ends, across the bond", vi: "Khoảng cách hai đầu theo phương vuông góc với liên kết"}
     unit: "Å"
     digits: 2
   - key: ends
-    label: {en: "Ends apart, in space", vi: "Khoảng cách hai đầu trong không gian"}
+    label: {en: "Distance of the ends, in space", vi: "Khoảng cách hai đầu trong không gian"}
     unit: "Å"
     digits: 2
 say:

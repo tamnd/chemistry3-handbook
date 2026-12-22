@@ -28,7 +28,7 @@ You can also put another pair into the page, as in the last drawing of @fig:dep-
 
 ## One exchange, two exchanges {#sec:dep-exchange}
 
-Now do something that no turn can do. Pull the blue ball and the white ball off the clay model, and put each on the toothpick of the other. On paper this takes an eraser and two seconds: @fig:dep-one. In a real molecule two bonds would have to break.
+Now do something that no turn can do. Imagine that the blue ball and the white ball of the clay model change places. On paper this takes an eraser and two seconds: @fig:dep-one. In a real molecule two bonds would have to break.
 
 ::: figure fig:dep-one {fig=f4-06-one-exchange width=1}
 The groups $\ce{NH2}$ and H have changed places. At the right you see the first molecule above and the second one below, with the page from its edge. The page is a mirror between them.

@@ -22,11 +22,11 @@ inputs:
     start: 15
 readout:
   - key: high
-    label: {en: "The CH₃ carbon stands above corner 1 by", vi: "Carbon của CH₃ cao hơn góc 1"}
+    label: {en: "Height of the CH₃ carbon above corner 1", vi: "Độ cao của carbon CH₃ so với góc 1"}
     unit: "Å"
     digits: 2
   - key: near
-    label: {en: "From the CH₃ carbon to the upper H of corner 3", vi: "Từ carbon của CH₃ đến H phía trên của góc 3"}
+    label: {en: "Distance from the CH₃ carbon to the upper H of corner 3", vi: "Khoảng cách từ carbon của CH₃ đến H phía trên của góc 3"}
     unit: "Å"
     digits: 2
 say:
