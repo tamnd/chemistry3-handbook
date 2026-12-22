@@ -1,0 +1,39 @@
+# S13, chapter 2. The reader turns the screen round the gold foil and reads the count of 1913 at each of the eleven angles.
+# Data: data/S13/geiger-marsden-1913/extract/angles.csv, gold, series 1. The still picture is figs/S13/s13-02-turn-the-screen.py.
+inputs:
+  - key: stop
+    label: {en: "Stop of the screen (1 to 11)", vi: "Vị trí của màn (1 đến 11)"}
+    min: 1
+    max: 11
+    step: 1
+    start: 1
+readout:
+  - key: angle
+    label: {en: "Angle (degrees)", vi: "Góc (độ)"}
+    digits: 1
+  - key: count
+    label: {en: "Count", vi: "Số đếm"}
+    digits: 0
+  - key: less
+    label: {en: "Times fewer than at the first stop", vi: "Ít hơn vị trí đầu bao nhiêu lần"}
+    digits: 0
+say:
+  first:
+    en: "The screen stands close to the beam. Flashes come fast here."
+    vi: "Màn đứng sát chùm hạt. Ở đây các chớp sáng đến dồn dập."
+  through:
+    en: "These particles went through the foil. The farther you turn, the fewer there are."
+    vi: "Các hạt này đi xuyên qua lá vàng. Xoay càng xa, hạt càng ít."
+  back:
+    en: "The screen is on the side of the source now. These particles came back."
+    vi: "Màn đã ở phía của nguồn. Các hạt này đã quay lại."
+# By hand: 132000/7800 = 16.9, 132000/69.5 = 1899, 132000/33.1 = 3988.
+checks:
+  - in: {stop: 1}
+    out: {angle: 15, count: 132000, less: 1, say: first}
+  - in: {stop: 3}
+    out: {angle: 30, count: 7800, less: 17, say: through}
+  - in: {stop: 8}
+    out: {angle: 105, count: 70, less: 1899, say: back}
+  - in: {stop: 11}
+    out: {angle: 150, count: 33, less: 3988, say: back}
