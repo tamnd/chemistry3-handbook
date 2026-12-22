@@ -1074,6 +1074,20 @@
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]
+- id: pyrophoric-substance
+  term:
+    en: pyrophoric substance
+  forms:
+    en: [pyrophoric substances]
+  home: F2/11-keeping-air-out/01-air-is-a-reagent
+  prerequisites: [hazard]
+- id: inert-atmosphere
+  term:
+    en: inert atmosphere
+  forms:
+    en: [inert atmospheres]
+  home: F2/11-keeping-air-out/01-air-is-a-reagent
+  prerequisites: [hazard]
 - id: hazardous-waste
   term:
     en: hazardous waste
