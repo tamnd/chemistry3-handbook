@@ -8,6 +8,8 @@ from _p2_02_acid import PINK, hydroxide_free
 from chb.figlib import FULL, figure
 from chb.figlib import physics as pl
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 READ = (41.50, 41.55, 41.60, 41.65, 41.70)
 LOW, HIGH = 1e-14 / 10 ** -8.5, 1e-14 / 10 ** -9.0          # phenolphthalein: colourless to pH 8.5, deep above 9 (PubChem)
 FREE = [hydroxide_free(v) for v in READ]

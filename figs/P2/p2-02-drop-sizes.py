@@ -6,6 +6,8 @@ from _p2_02 import tint
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 # weight of the drop = length of the rim times surface tension: the PubChem records of water (962) and ethanol (702), at 25 °C, in N/m
 CASES = (("water", 0.07197, 997.0, 4.0), ("water", 0.07197, 997.0, 2.0), ("ethanol", 0.02197, 785.0, 4.0))
 G = 9.81

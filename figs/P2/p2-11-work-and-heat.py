@@ -6,6 +6,8 @@ from _p2_11_gibbs import DG, DH
 from chb.figlib import BACK, FULL, MAIN, figure, tint
 from chb.figlib import physics as pl
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p2-11-work-and-heat", size=(FULL, 3.1), kind="drawing",
         alt="Left: a beaker of blue copper sulfate with grey zinc powder at the bottom and three wavy arrows of heat. "

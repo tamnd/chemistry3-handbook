@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.77pt" height="139.51pt" viewBox="0 0 345.77 139.51">
 <!-- figure p2-01-composition-matrix from figs/P2/p2-01-composition-matrix.py, function composition_matrix; fig:eqp-composition-matrix -->
-<metadata id="m3-figure">{"name": "p2-01-composition-matrix", "source": "figs/P2/p2-01-composition-matrix.py", "function": "composition_matrix", "labels": ["fig:eqp-composition-matrix"], "sha256": "7183c900f6f4fc5b3d8ef7200fb915fb909f9e55eaa45fa7cc774b319c13cc5b", "kind": "drawing", "alt": "A table. The columns are ethanol, oxygen, carbon dioxide and water, each with its molecule on top. The rows are C: 2, 0, 1, 0; H: 6, 0, 0, 2; O: 1, 2, 2, 1. The column of ethanol is framed as one molecule of ethanol, and the row of hydrogen as the hydrogen atoms. To the right stands the sum of each row, which is zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-composition-matrix", "source": "figs/P2/p2-01-composition-matrix.py", "function": "composition_matrix", "labels": ["fig:eqp-composition-matrix"], "sha256": "d608a38a773f9981421c0f1fd4753d37bd6ca77bcefdd79465ba05b2c3846af7", "kind": "drawing", "alt": "A table. The columns are ethanol, oxygen, carbon dioxide and water, each with its molecule on top. The rows are C: 2, 0, 1, 0; H: 6, 0, 0, 2; O: 1, 2, 2, 1. The column of ethanol is framed as one molecule of ethanol, and the row of hydrogen as the hydrogen atoms. To the right stands the sum of each row, which is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

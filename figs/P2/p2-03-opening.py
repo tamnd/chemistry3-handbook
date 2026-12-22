@@ -4,6 +4,8 @@ from _p2_03 import HEAT_IN, HEAT_OUT, ROOM, T_COLD, T_HOT, bag, thermometer
 
 from chb.figlib import FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p2-03-opening", size=(FULL, 2.5), kind="drawing",
         alt="Two plastic bags, each with a thermometer beside it. A dashed line marks the 20 degrees of the room. The bag "

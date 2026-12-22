@@ -4,6 +4,8 @@ from _p1_02 import DENSITY, EURO1, MOLE
 
 from chb.figlib import FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 FILL = {"water": tint("#1D6FB8", 0.72), "salt": "white", "sugar": tint("#B45309", 0.9), "baking soda": tint("ink", 0.93),
         "iron": tint("ink", 0.55), "copper": tint("#B45309", 0.45)}
 SLANT = 0.32                                      # the part of an edge that goes to the right and up

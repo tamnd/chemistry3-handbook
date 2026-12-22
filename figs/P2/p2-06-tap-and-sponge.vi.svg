@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.44pt" height="212.07pt" viewBox="0 0 312.44 212.07">
 <!-- figure p2-06-tap-and-sponge from figs/P2/p2-06-tap-and-sponge.py, function tap_and_sponge; fig:fas-tap-and-sponge -->
-<metadata id="m3-figure">{"name": "p2-06-tap-and-sponge", "source": "figs/P2/p2-06-tap-and-sponge.py", "function": "tap_and_sponge", "labels": ["fig:fas-tap-and-sponge"], "sha256": "c1b64a37d80cd132cf4cea7c37feed958ab36e74ea1523fc9b445f64d78b1098", "kind": "drawing", "sidecar": "9dc7e650004db6b92b766571d19becf2206e17ed1baf8782cea7852ad6d5b370", "alt": "Two drawings. Left: a tap lets drops of iodine fall on a sponge, which is vitamin C, and the table under it stays dry. Right: the sponge is full and a dark blue puddle spreads. Below, the three places where the picture differs from the glass."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-tap-and-sponge", "source": "figs/P2/p2-06-tap-and-sponge.py", "function": "tap_and_sponge", "labels": ["fig:fas-tap-and-sponge"], "sha256": "e9ba6405cece24a9c1648f695b97c993e7463fe6c5cb360049dd9ecd63395d52", "kind": "drawing", "sidecar": "9dc7e650004db6b92b766571d19becf2206e17ed1baf8782cea7852ad6d5b370", "alt": "Two drawings. Left: a tap lets drops of iodine fall on a sponge, which is vitamin C, and the table under it stays dry. Right: the sponge is full and a dark blue puddle spreads. Below, the three places where the picture differs from the glass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

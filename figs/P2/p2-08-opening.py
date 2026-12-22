@@ -4,6 +4,8 @@ from _p2_08 import CABBAGE, juice
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 GROUPS = (("red", 2), ("pink", 2), ("purple", 3), ("blue", 1), ("green", 2), ("yellow", 2))
 W, STEP = 0.72, 1.12
 assert sum(n for _, n in GROUPS) == 12

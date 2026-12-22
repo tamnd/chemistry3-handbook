@@ -1,0 +1,1 @@
+- Fixed: On the site in dark mode, the pictures of glasses, solutions, coins and metals keep their real colours.

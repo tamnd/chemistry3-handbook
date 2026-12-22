@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="110.17pt" viewBox="0 0 377.86 110.17">
 <!-- figure p2-01-diamond-and-foam from figs/P2/p2-01-diamond-and-foam.py, function diamond_and_foam; fig:eqp-diamond-and-foam -->
-<metadata id="m3-figure">{"name": "p2-01-diamond-and-foam", "source": "figs/P2/p2-01-diamond-and-foam.py", "function": "diamond_and_foam", "labels": ["fig:eqp-diamond-and-foam"], "sha256": "1686bcac39b0e429efcd323cadcc17ba59916f0d12102f7988515fabfaf8437c", "kind": "story", "alt": "Four pictures in two pairs. A glass that foams, and two minutes later the same glass, clear and calm. A ring with a diamond, and a hundred years later the same ring with the same diamond."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-diamond-and-foam", "source": "figs/P2/p2-01-diamond-and-foam.py", "function": "diamond_and_foam", "labels": ["fig:eqp-diamond-and-foam"], "sha256": "15ee831e61c7268c9e271545df6960869947ff5d23914078f81ec3eb6fd26a2f", "kind": "story", "alt": "Four pictures in two pairs. A glass that foams, and two minutes later the same glass, clear and calm. A ring with a diamond, and a hundred years later the same ring with the same diamond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

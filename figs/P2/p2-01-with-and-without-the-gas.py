@@ -6,6 +6,8 @@ from _p2_01 import CO2, WATER, heap, reading, scale, tumbler
 
 from chb.figlib import FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 STEEL = 5000.0            # g, what the closed vessel has more than the glass: a round number for a drawing
 ALT = ("Four scales. An open glass: 300.0 g before and 295.0 g after, with dots of gas in the air above the glass. A "
        "thick steel vessel with a lid: 5300.0 g before, with the powders on a shelf over the water, and 5300.0 g "

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="114.58pt" viewBox="0 0 378.07 114.58">
 <!-- figure p2-02-drop-sizes from figs/P2/p2-02-drop-sizes.py, function drop_sizes; fig:sol-drop-sizes -->
-<metadata id="m3-figure">{"name": "p2-02-drop-sizes", "source": "figs/P2/p2-02-drop-sizes.py", "function": "drop_sizes", "labels": ["fig:sol-drop-sizes"], "sha256": "38bc828c73b329cbbe0ff02611fcfb1bb33ae7094c4b0f408927b8fb73390b7e", "kind": "drawing", "alt": "Three drops under the tips of pipettes, to one scale. Water from a tip 4 millimetres wide makes the largest drop, water from a tip of 2 millimetres a drop of half that volume, and ethanol from the wide tip the smallest."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-drop-sizes", "source": "figs/P2/p2-02-drop-sizes.py", "function": "drop_sizes", "labels": ["fig:sol-drop-sizes"], "sha256": "1648f18ba26917ad2517545e7a23a74acf2132c2bf65c7d9ed6ca1cd8526b5af", "kind": "drawing", "alt": "Three drops under the tips of pipettes, to one scale. Water from a tip 4 millimetres wide makes the largest drop, water from a tip of 2 millimetres a drop of half that volume, and ethanol from the wide tip the smallest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

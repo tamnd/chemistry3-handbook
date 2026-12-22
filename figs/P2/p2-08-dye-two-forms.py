@@ -3,6 +3,8 @@
 from chb.figlib import FULL, figure, molecules
 from chb.figlib import chem as ch
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 
 @figure("p2-08-dye-two-forms", size=(FULL, 2.3), kind="structure",
         alt="Two skeletal formulas of cyanidin, three rings each, with an equilibrium arrow between them. The left one has a "

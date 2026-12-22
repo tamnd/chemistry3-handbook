@@ -5,6 +5,8 @@ from _p2_08 import CABBAGE, JUICE
 from chb.figlib import FULL, figure
 from chb.figlib import physics as pl
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 # name, and pieces (from, to, colour, colour at the end). pubchem2026: 8.2 to 9.8, and 5.8 to 7.6.
 DYES = (("phenolphthalein", ((2, 8.2, "#FFFFFF", None), (8.2, 9.8, "#FFFFFF", "#C4387F"), (9.8, 12, "#C4387F", None)),
          ((5, "no colour", "ink"), (10.9, "pink", "white"))),

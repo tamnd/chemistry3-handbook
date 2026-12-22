@@ -7,6 +7,8 @@ from _p2_01_lab import END, INVISIBLE
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 BEFORE = END[1] + INVISIBLE
 ALT = (f"Two times the same cup on the scale after the foam is gone. Left, blue dots of carbon dioxide fill the cup above the water, and the scale "
        f"shows {BEFORE:.2f} g. In the middle an arrow with a hand fan. Right, the dots have left the cup, and the scale shows {END[1]:.2f} g.")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.06pt" height="112.85pt" viewBox="0 0 381.06 112.85">
 <!-- figure p2-08-dye-two-forms from figs/P2/p2-08-dye-two-forms.py, function dye_two_forms; fig:pro-dye-two-forms -->
-<metadata id="m3-figure">{"name": "p2-08-dye-two-forms", "source": "figs/P2/p2-08-dye-two-forms.py", "function": "dye_two_forms", "labels": ["fig:pro-dye-two-forms"], "sha256": "90078e4a6cd9f3609317290809d9beec9ceacc0fab9454808d8e866635938830", "kind": "structure", "alt": "Two skeletal formulas of cyanidin, three rings each, with an equilibrium arrow between them. The left one has a positive charge on the oxygen atom of the middle ring and an OH group at the lower left. The right one has lost the proton of this group: it has C=O there, other double bonds in two of the rings, and no charge."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-dye-two-forms", "source": "figs/P2/p2-08-dye-two-forms.py", "function": "dye_two_forms", "labels": ["fig:pro-dye-two-forms"], "sha256": "da9d4c893b86dd3907c4906f7b422253a86c99d851d40effc5d68efa4245b46f", "kind": "structure", "alt": "Two skeletal formulas of cyanidin, three rings each, with an equilibrium arrow between them. The left one has a positive charge on the oxygen atom of the middle ring and an OH group at the lower left. The right one has lost the proton of this group: it has C=O there, other double bonds in two of the rings, and no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

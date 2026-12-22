@@ -6,6 +6,8 @@ from _p2_04 import DYE, WATER, cube
 
 from chb.figlib import BACK, FULL, figure, tint
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 W, H, STEP = 2.9, 2.6, 3.4
 
 

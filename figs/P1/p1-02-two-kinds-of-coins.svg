@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.58pt" height="138.12pt" viewBox="0 0 373.58 138.12">
 <!-- figure p1-02-two-kinds-of-coins from figs/P1/p1-02-two-kinds-of-coins.py, function two_kinds; fig:mol-two-kinds-of-coins -->
-<metadata id="m3-figure">{"name": "p1-02-two-kinds-of-coins", "source": "figs/P1/p1-02-two-kinds-of-coins.py", "function": "two_kinds", "labels": ["fig:mol-two-kinds-of-coins"], "sha256": "8caca929a70b0bd78332e342ffd75c506bfe8e238367136bc487c708377dd091", "kind": "drawing", "alt": "Two rows of three kitchen scales. The upper row has 1, 6 and 24 coins of one euro, with 7.5, 45.0 and 180.0 g. The lower row has 1, 6 and 24 coins of two euro, with 8.5, 51.0 and 204.0 g. In each column the lower mass divided by the upper one is 1.133."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-two-kinds-of-coins", "source": "figs/P1/p1-02-two-kinds-of-coins.py", "function": "two_kinds", "labels": ["fig:mol-two-kinds-of-coins"], "sha256": "8e816d6c6320df46d4fcc672884ff17e1f1b238c66790e782dd2f97052c5abb7", "kind": "drawing", "alt": "Two rows of three kitchen scales. The upper row has 1, 6 and 24 coins of one euro, with 7.5, 45.0 and 180.0 g. The lower row has 1, 6 and 24 coins of two euro, with 8.5, 51.0 and 204.0 g. In each column the lower mass divided by the upper one is 1.133."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

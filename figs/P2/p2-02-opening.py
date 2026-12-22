@@ -4,6 +4,8 @@ from _p2_02 import GLASSES, dye_colour, glass, tint
 
 from chb.figlib import FULL, figure
 
+COLOURS = "real"   # dark mode of the site keeps them
+
 W, H, STEP = 1.9, 2.7, 2.75
 
 
