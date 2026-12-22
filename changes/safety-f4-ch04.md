@@ -1,1 +1,0 @@
-- Safety: F4, Section 4.1 tells the test with the cobalt salts and silver nitrate as work that a laboratory did, and no longer as steps for the reader.

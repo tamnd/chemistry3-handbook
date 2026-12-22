@@ -1,1 +1,0 @@
-- Fixed: P1, Chapter 1: in the data lab on Perrin's counts the mean squares are 1.63 and 1.07, and the slope strays by 1.6 percent.

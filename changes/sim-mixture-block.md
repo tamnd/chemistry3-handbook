@@ -1,1 +1,0 @@
-- Added: the block of the simulation `mixture` in P2, Section 5.3.

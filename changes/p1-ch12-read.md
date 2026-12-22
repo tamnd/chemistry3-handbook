@@ -1,1 +1,0 @@
-- Fixed: P1, Chapter 12: liquid oxygen boils at −183 °C, not −184 °C.

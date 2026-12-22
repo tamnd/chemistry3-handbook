@@ -1,1 +1,0 @@
-- Safety: "How Fast?" (P2 Chapter 6) tells everybody at the table to wear gloves and glasses in its closing demonstration too, and its Vietnamese lab gives the emergency numbers of Vietnam: 115, and 113 when 115 does not answer.

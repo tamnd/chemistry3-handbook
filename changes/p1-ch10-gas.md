@@ -1,1 +1,0 @@
-- Safety: P1, Chapter 10 says that breathing laughing gas is dangerous, and why.
