@@ -134,7 +134,7 @@ This means something to a chemist. By @eq:why-boltzmann the entropy of these way
 *Look back.* $N\ln2$ is the logarithm of $2^N$, and this is the number of *all* ways, with each possible split. Does the even split have them all? No. For 100 places it has 8 % of them. But $\ln 0.08$ is $-2.5$, and beside $\ln 2^{100} = 69.3$ this is little. For a mole it is nothing that you could measure.
 :::
 
-A chemist who uses the entropy lives on this. He counts the ways of the most likely split only, and it is as good as counting all of them.
+Chemists who use the entropy live on this. They count the ways of the most likely split only, and it is as good as counting all of them.
 
 ::: check chk:big-numbers
 1. You throw a million coins. How far from half do you expect to be, in heads and in percent?
