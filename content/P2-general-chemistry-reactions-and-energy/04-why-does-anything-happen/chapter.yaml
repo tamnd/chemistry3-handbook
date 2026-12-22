@@ -1,7 +1,7 @@
 title: Why Does Anything Happen?
 budget: 32
 concepts: [entropy]
-figures: [p2-04-opening, p2-04-film-backward, p2-04-direction-table, p2-04-three-views-melting, p2-04-four-particles-two-halves, p2-04-ways-against-split, p2-04-gas-expands, p2-04-mixing-dye, p2-04-quanta-in-two-solids, p2-04-ways-of-sharing, p2-04-spread-not-disorder, p2-04-entropy-adds, p2-04-entropy-of-surroundings, p2-04-ice-balance]
+figures: [p2-04-opening, p2-04-film-backward, p2-04-direction-table, p2-04-three-views-melting, p2-04-four-particles-two-halves, p2-04-ways-against-split, p2-04-gas-expands, p2-04-mixing-dye, p2-04-quanta-in-two-solids, p2-04-ways-of-sharing, p2-04-spread-not-disorder, p2-04-entropy-adds, p2-04-entropy-of-surroundings, p2-04-ice-balance, p2-04-ice-heat-capacity, p2-04-cp-over-t, p2-04-entropy-steps, p2-04-residual-entropy, p2-04-standard-entropies]
 sims: [two-blocks]
-data: []
-sources: [wagman1968, feistel2006]
+data: [iapws-ice-water]
+sources: [wagman1968, feistel2006, giauque1936, iapws2009, iapws1992, cox1989]

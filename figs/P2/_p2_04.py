@@ -4,6 +4,7 @@ The system is always teal (the accent), its surroundings are always orange, and 
 Each number that the text of the chapter gives is checked here with an `assert`.
 """
 
+import importlib.util
 import math
 from pathlib import Path
 
@@ -21,7 +22,8 @@ M_WATER = 18.015                                       # g/mol
 DH_FUS = 333.427 * M_WATER                             # J/mol, ice to water at 0 °C (feistel2006, table 19)
 assert round(DH_FUS) == 6007
 T0 = 298.15                                            # K, the temperature of the table
-TABLE = yaml.safe_load((Path(__file__).resolve().parents[2] / "thermo" / "nbs270.yaml").read_text())["species"]    # wagman1968
+ROOT = Path(__file__).resolve().parents[2]
+TABLE = yaml.safe_load((ROOT / "thermo" / "nbs270.yaml").read_text())["species"]    # wagman1968
 
 
 def of(key, *terms):
@@ -116,3 +118,40 @@ def melt(t, steps=1000):
 
 _h, _s = melt(ZERO_C - 10)
 assert f"{_s - _h / (ZERO_C - 10):.2f}" == "-0.81"
+
+
+# ---------------------------------------------------------------------------------------- measuring entropy, Section 4.4
+R = N_A * K_B                                                                             # J/(mol K)
+_spec = importlib.util.spec_from_file_location("iapws_ice_water", ROOT / "data" / "P2" / "iapws-ice-water" / "fetch.py")
+WATER_DATA = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(WATER_DATA)
+MOL = M_WATER / 1000                                                                      # kg/mol
+
+
+def cp_ice(t):
+    """The heat capacity of ice, J/(mol K) (iapws2009)."""
+    return WATER_DATA.cp(t) * MOL
+
+
+def s_ice(t):
+    """The entropy that ice gains from 0 K to t, J/(mol K): the area under C_p/T."""
+    return (WATER_DATA.s(t) - WATER_DATA.s(1e-9)) * MOL if t else 0.0
+
+
+S_KEPT = WATER_DATA.ICE["s0_absolute"].real * MOL                                         # the entropy of ice at 0 K, counted with care
+CP_WATER, CP_STEAM = TABLE["H2O(l)"]["Cp"], TABLE["H2O(g)"]["Cp"]
+S_ICE, S_MELT, S_WARM = s_ice(ZERO_C), DH_FUS / ZERO_C, CP_WATER * math.log(T0 / ZERO_C)
+S_UP = S_ICE + S_MELT + S_WARM                                                            # from ice near 0 K up to water at 25 °C
+assert [f"{x:.2f}" for x in (S_ICE, S_MELT, S_WARM, S_UP, s_ice(15), S_KEPT)] == ["37.95", "21.99", "6.59", "66.53", "0.30", "3.41"]
+_area = sum((cp_ice(a) / a + cp_ice(a + 1) / (a + 1)) / 2 for a in range(1, 273))         # the same area, added up step by step
+assert abs(_area - S_ICE) < 0.03
+_atm = R * math.log(1.01325)
+S_SPECTRUM = 45.101 * 4.184 + _atm                                                        # vapour at 25 °C and 1 bar, Gordon 1934 in feistel2006
+P_VAP = WATER_DATA.p(T0) / 1000                                                           # kPa, the vapour above water at 25 °C (iapws1992)
+S_EXPAND, S_CONDENSE = R * math.log(100 / P_VAP), 1000 * DH_VAP / T0
+S_DOWN = S_SPECTRUM + S_EXPAND - S_CONDENSE                                               # from the vapour down to water at 25 °C
+assert [f"{x:.2f}" for x in (S_SPECTRUM, P_VAP, S_EXPAND, S_CONDENSE, S_DOWN)] == ["188.81", "3.17", "28.70", "147.61", "69.90"]
+assert f"{S_DOWN - S_UP:.2f}" == "3.37" and f"{R * math.log(1.5):.2f}" == "3.37"
+assert f"{10.6 * MOL:.1f}" == "0.2" and f"{189.3 * MOL:.1f}" == "3.4"                     # Haida and others 1974 in feistel2006
+LIME = ((1, "CaO(cr)"), (1, "CO2(g)"), (-1, r"CaCO3(cr, \text{calcite})"))
+assert f"{of('S', *LIME):.1f}" == "160.6"

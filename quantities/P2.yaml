@@ -65,6 +65,11 @@
   dim: M L^2 T^-2 Θ^-1
   unit: J/K
   home: P2/03-where-does-the-heat-come-from
+- symbol: C_{p,\mathrm{m}}
+  name: molar heat capacity at constant pressure
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: P2/04-why-does-anything-happen
 - symbol: U
   name: internal energy of a system
   dim: M L^2 T^-2

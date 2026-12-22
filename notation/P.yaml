@@ -427,6 +427,12 @@ symbols:
     concept: ""
     volume: P2/03-where-does-the-heat-come-from
     local: false
+  - latex: C_{p,\mathrm{m}}
+    macro: ""
+    meaning: molar heat capacity at constant pressure
+    concept: ""
+    volume: P2/04-why-does-anything-happen
+    local: false
   - latex: U
     macro: ""
     meaning: internal energy of a system, the sum of all its energy

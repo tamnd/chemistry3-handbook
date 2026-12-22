@@ -24,3 +24,10 @@ title: Solutions
 3. The law speaks of the water and its surroundings together. The water loses entropy, and it gives out heat. In a cold freezer this heat gives the surroundings more than the water loses.
 4. Below. A colder freezer loses more entropy for the same heat, so the balance is further from zero. The total is $21.99 - 6007/253.15 = 21.99 - 23.73 = -1.74$ J/(mol K).
 :::
+
+::: answer chk:measuring-entropy
+1. $\qty{75.29}{J/(mol K)} \times \ln(373.15/298.15) = \qty{16.89}{J/(mol K)}$.
+2. The zero of the enthalpy is a choice: we give it to the elements at 25 °C. The zero of the entropy is a perfect crystal at 0 K. Iron at 25 °C has taken in heat since then.
+3. Four moles of gas turn into two, so expect a minus sign. $2 \times 192.45 - 191.61 - 3 \times 130.68 = \qty{-198.75}{J/(mol K)}$.
+4. $W = 2^N$, so $S = R\ln 2 = \qty{5.76}{J/(mol K)}$.
+:::
