@@ -6,23 +6,23 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Đây là một bài kiểm tra mất nửa phút. Các nhà máy làm ammonia từ nitrogen và hydrogen:
+Đây là một bài kiểm tra mất nửa phút. Các nhà máy làm ammonia từ nitơ và hydrogen:
 $$ \ce{N2 + 3H2 -> 2NH3} $$
-Hộp đầu tiên trong @fig:eqp-misconception-boxes có hai phân tử nitrogen và sáu phân tử hydrogen. Giả sử tất cả đều phản ứng. Sau đó bạn thấy hộp nào: A, B hay C? Hãy đặt ngón tay lên hộp bạn chọn rồi mới đọc tiếp.
+Hộp đầu tiên trong @fig:eqp-misconception-boxes có hai phân tử nitơ và sáu phân tử hydrogen. Giả sử tất cả đều phản ứng. Sau đó bạn thấy hộp nào: A, B hay C? Hãy đặt ngón tay lên hộp bạn chọn rồi mới đọc tiếp.
 
 ::: figure fig:eqp-misconception-boxes {fig=p2-01-misconception-boxes width=1}
-Một hộp trước phản ứng, và ba lựa chọn cho hộp sau phản ứng. Quả cầu xanh lam có vạch là nitrogen, quả cầu trắng là hydrogen.
+Một hộp trước phản ứng, và ba lựa chọn cho hộp sau phản ứng. Quả cầu xanh lam có vạch là nitơ, quả cầu trắng là hydrogen.
 :::
 
-Đó là hộp B. Hãy tháo nó ra cho chắc: lúc trước có bốn nguyên tử nitrogen và mười hai nguyên tử hydrogen, trong B cũng vậy. Mỗi phân tử có một N và ba H, đúng như công thức nói.
+Đó là hộp B. Hãy tháo nó ra cho chắc: lúc trước có bốn nguyên tử nitơ và mười hai nguyên tử hydrogen, trong B cũng vậy. Mỗi phân tử có một N và ba H, đúng như công thức nói.
 
 Hai hộp sai không hề ngớ ngẩn. Mỗi hộp đến từ một suy nghĩ nghe rất có lí.
 
 ::: misconception mis:eqp-glued (Số 2 đứng trước làm cho phân tử to gấp đôi)
-*"Hai lần $\ce{NH3}$ có hai nguyên tử nitrogen và sáu nguyên tử hydrogen. Vậy tôi vẽ một phân tử có hai N và sáu H."* Như thế ta được hộp A. Đủ mọi nguyên tử mà hộp vẫn sai, vì $\ce{N2H6}$ không phải là ammonia. Số nhỏ là một phần của chất. Số lớn đếm xem có bao nhiêu phân tử như thế. @sec:eqp-small-numbers có cùng lỗi này với ethanol. Trong nghiên cứu của Sanger, những sinh viên lẫn hai loại số ấy cũng làm kém hơn khi phải tính lượng chất [@sanger2005].
+*"Hai lần $\ce{NH3}$ có hai nguyên tử nitơ và sáu nguyên tử hydrogen. Vậy tôi vẽ một phân tử có hai N và sáu H."* Như thế ta được hộp A. Đủ mọi nguyên tử mà hộp vẫn sai, vì $\ce{N2H6}$ không phải là ammonia. Số nhỏ là một phần của chất. Số lớn đếm xem có bao nhiêu phân tử như thế. @sec:eqp-small-numbers có cùng lỗi này với ethanol. Trong nghiên cứu của Sanger, những sinh viên lẫn hai loại số ấy cũng làm kém hơn khi phải tính lượng chất [@sanger2005].
 :::
 
-Ai chọn hộp C thì đã đọc phương trình như bản kê những thứ có trong hộp: nó ghi $\ce{2NH3}$, vậy phải có hai phân tử. Nhưng khi đó trong phép đếm thiếu mất hai phân tử nitrogen và ba phân tử hydrogen. Các số của phương trình là một tỉ lệ. Hộp này có gấp đôi những gì đứng ở vế trái, nên cuối cùng nó có gấp đôi những gì đứng ở vế phải. Một cái bình trong phòng thí nghiệm có số ấy nhân với $10^{22}$.
+Ai chọn hộp C thì đã đọc phương trình như bản kê những thứ có trong hộp: nó ghi $\ce{2NH3}$, vậy phải có hai phân tử. Nhưng khi đó trong phép đếm thiếu mất hai phân tử nitơ và ba phân tử hydrogen. Các số của phương trình là một tỉ lệ. Hộp này có gấp đôi những gì đứng ở vế trái, nên cuối cùng nó có gấp đôi những gì đứng ở vế phải. Một cái bình trong phòng thí nghiệm có số ấy nhân với $10^{22}$.
 
 Bạn có thể đem các hộp này ra thử một người bạn. Đừng hỏi hộp nào đúng. Hãy hỏi vì sao A sai, rồi lắng nghe.
 
