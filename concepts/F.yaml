@@ -164,14 +164,14 @@
     en: eigenvalue
   forms:
     en: [eigenvalues]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [atom-matrix]
 - id: eigenvector
   term:
     en: eigenvector
   forms:
     en: [eigenvectors]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [eigenvalue]
 - id: normal-mode
   term:
@@ -179,7 +179,7 @@
     vi: mode chuẩn
   forms:
     en: [normal modes]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/03-two-pendulums-and-co2
   prerequisites: [eigenvector]
 - id: complex-number
   term:
