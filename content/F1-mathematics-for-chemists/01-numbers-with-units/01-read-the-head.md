@@ -28,7 +28,7 @@ Here is a part of the table again, with a head that follows @eq:uni-number:
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | $D/(10^{-9}\,\mathrm{m^2/s})$ | 1.130 | 2.022 | 2.296 | 3.240 | 4.772 | 6.582 | 8.623 |
 
-The diffusion coefficient of water at normal pressure, measured by A. J. Easteal and others in 1989 and collected with the results of eight other groups in [@dietrich2018].
+The diffusion coefficient of water at normal pressure, measured by A. J. Easteal and others in 1989 and collected with the results of eight other papers in [@dietrich2018].
 
 Read each cell as an equation. On the left stands the head of its row, on the right stands the number:
 $$ \frac{D}{10^{-9}\,\mathrm{m^2/s}} = 2.296. $$

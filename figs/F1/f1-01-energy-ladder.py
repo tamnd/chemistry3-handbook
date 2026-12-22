@@ -19,7 +19,8 @@ def energy_ladder(c):
     c.fixed = 1.0
     x0, k = 2.6, 10.2 / 500
     at = LENGTH / 500
-    c.segment((x0 + k * at, -0.25), (x0 + k * at, 4.75), color=WHOLE, width=1.6)
+    for low, high in ((1.42, 4.75), (0.12, 0.96)):      # the line stops above the words 20000 and 500
+        c.segment((x0 + k * at, low), (x0 + k * at, high), color=WHOLE, width=1.6)
     rows = (("kJ/mol", NUMBER, [(v, str(v)) for v in range(0, 501, 100)]),
             ("eV", NUMBER, [(v * EV, str(v)) for v in range(6)]),
             ("cm$^{-1}$", UNIT, [(v * WAVES, str(v)) for v in range(0, 40001, 10000)]),

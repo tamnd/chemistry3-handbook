@@ -14,7 +14,7 @@ def fraction(c, x, y, half=1.25):
 @figure("f1-01-head-as-equation", size=(FULL, 1.9), kind="drawing",
         alt="Left: a table with the head D divided by ten to the minus nine square metres per second, and the cell 2.296. Middle: the "
             "same as an equation, D divided by the unit equals 2.296. Right: solved for D, which is 2.296 times ten to the minus nine "
-            "square metres per second. An arrow shows that the lower part of the fraction goes to the other side.")
+            "square metres per second. An arrow leads from each part to the next one.")
 def head_as_equation(c):
     assert DIFFUSION[25] == 2.296
     c.fixed = 1.0
