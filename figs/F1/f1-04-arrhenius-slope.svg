@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="158.14pt" viewBox="0 0 376.97 158.14">
 <!-- figure f1-04-arrhenius-slope from figs/F1/f1-04-arrhenius-slope.py, function arrhenius_slope; fig:slo-arrhenius-slope -->
-<metadata id="m3-figure">{"name": "f1-04-arrhenius-slope", "source": "figs/F1/f1-04-arrhenius-slope.py", "function": "arrhenius_slope", "labels": ["fig:slo-arrhenius-slope"], "sha256": "2325650042147dfc63a551b1712e03bff7a99b872df10665faa108e366c45f7d", "kind": "graph", "alt": "Two graphs against the temperature from 15 to 45 degrees Celsius. In the first the rate constant over its value at 25 degrees bends upward, and at 35 degrees it is 1.92 while the touching line has 1.68. In the second the logarithm of the same number is nearly a straight line and lies close to its touching line."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-arrhenius-slope", "source": "figs/F1/f1-04-arrhenius-slope.py", "function": "arrhenius_slope", "labels": ["fig:slo-arrhenius-slope"], "sha256": "32358bbabb51d544612b777609d1ff2510bfe313d3a12c15d366d3afa94d7d8f", "kind": "graph", "alt": "Two graphs against the temperature from 15 to 45 degrees Celsius. In the first the rate constant over its value at 25 degrees bends upward, and at 35 degrees it is 1.92 while the touching line has 1.68. In the second the logarithm of the same number is nearly a straight line and lies close to its touching line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
