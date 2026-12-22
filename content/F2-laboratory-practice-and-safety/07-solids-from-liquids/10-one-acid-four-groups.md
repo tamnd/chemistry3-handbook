@@ -17,6 +17,7 @@ title: One acid, four groups
 - **Hazard: glass under suction.** The trained person looks at the flask for cracks before the pump runs (@sec:cry-suction).
 - **Wear:** everybody in the room wears goggles that close all round, the whole time and also while washing up, with a coat and the gloves that the laboratory names.
 - **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. On the skin: wash it off with water and soap, and tell the trained person.
+- **If somebody has swallowed some:** call the emergency number or the poison centre at once, and tell the trained person.
 - **Throw away:** the mother liquor, the washing water, the papers and the crystals go into the containers that the laboratory names. Nothing goes down the sink, and nothing goes home.
 
 :::
