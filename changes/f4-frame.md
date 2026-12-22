@@ -1,0 +1,2 @@
+- Added: The concepts, the signs and the quantities of volume F4, The Language of Chemistry.
+- Changed: The skeletal formula has its home in F4, Chapter 5, as the concept registry says. O1 gives the practice.
