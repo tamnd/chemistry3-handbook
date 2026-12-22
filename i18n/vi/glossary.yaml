@@ -934,6 +934,66 @@ entries:
     home: P2
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: spontaneous change
+    vi: biến đổi tự diễn biến
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: arrangement
+    vi: cách sắp xếp
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: number of ways
+    vi: số cách
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: packet of energy
+    vi: gói năng lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: second law of thermodynamics
+    vi: định luật thứ hai của nhiệt động lực học
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: third law of thermodynamics
+    vi: định luật thứ ba của nhiệt động lực học
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar heat capacity
+    vi: nhiệt dung mol
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard entropy
+    vi: entropy chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: residual entropy
+    vi: entropy dư
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: entropy of mixing
+    vi: entropy trộn lẫn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Gibbs energy of formation
+    vi: năng lượng Gibbs tạo thành
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turning temperature
+    vi: nhiệt độ đổi chiều
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
