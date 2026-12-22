@@ -42,6 +42,11 @@ Terms that need care from the first day, because everyday Vietnamese or an older
 4. The hazard statements use the official text of the GHS in each language, never a new translation.
 5. Safety boxes are translated first and read twice.
 6. Labels of figures come from sidecar files. A figure is looked at in both languages, because Vietnamese words are longer.
+7. The emergency number in every Vietnamese safety box is 115 first, and 113 if 115 cannot be reached. The line is copied from the home lab of "How Fast?" and not written again:
+
+   > **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
+
+   The reason is Decision 1166/QĐ-TTg of 29 June 2026, which joins 113, 114 and 115 into the one number 113 in two stages, up to 2027 and from 2027 to 2028. The text of the decision was not read. Two government pages that report it were read on 23 December 2026. [Nghệ An province](https://www.nghean.gov.vn/thong-tin-chi-dao-dieu-hanh/trien-khai-de-an-cua-chinh-phu-ve-tich-hop-cac-so-dich-vu-khan-cap-113-114-115-va-to-chuc-he-tho-1031920) (9 July 2026) says that until the law is changed, a call to 113, 114 or 115 is passed on to 113. [The government's page for Ho Chi Minh City](https://tphcm.chinhphu.vn/trien-khai-tich-hop-cac-so-khan-cap-113-114-115-thanh-tong-dai-dung-chung-113-101261104144918941.htm) (4 November 2026) says that people may still use all three numbers during the change. Neither page gives a day on which 115 stops. The number is looked at again before each release of a Vietnamese book, and when 115 stops, 113 takes its place in all safety boxes in one PR.
 
 ## Later languages
 
