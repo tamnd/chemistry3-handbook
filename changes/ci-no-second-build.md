@@ -1,1 +1,0 @@
-- Fixed: The checks of `main` do not build the books a second time. The workflow of the books does it.
