@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.42pt" height="155.7pt" viewBox="0 0 376.42 155.7">
-<!-- figure f1-07-late-constant from figs/F1/f1-07-late-constant.py, function late_constant; no label -->
-<metadata id="m3-figure">{"name": "f1-07-late-constant", "source": "figs/F1/f1-07-late-constant.py", "function": "late_constant", "labels": [], "sha256": "f98c7721ccd06aa5b35e1852268963f3c87c8d0d3c9fe253a6f475204bb9e8fc", "kind": "graph", "alt": "A field of short lines that fall more steeply the higher they are. One curve starts at 100, follows the lines and comes down to 6 after 24 hours. A dashed curve also starts at 100 but levels off at 40, and there it cuts across the lines."}</metadata>
+<!-- figure f1-07-late-constant from figs/F1/f1-07-late-constant.py, function late_constant; fig:req-late-constant -->
+<metadata id="m3-figure">{"name": "f1-07-late-constant", "source": "figs/F1/f1-07-late-constant.py", "function": "late_constant", "labels": ["fig:req-late-constant"], "sha256": "f98c7721ccd06aa5b35e1852268963f3c87c8d0d3c9fe253a6f475204bb9e8fc", "kind": "graph", "alt": "A field of short lines that fall more steeply the higher they are. One curve starts at 100, follows the lines and comes down to 6 after 24 hours. A dashed curve also starts at 100 but levels off at 40, and there it cuts across the lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

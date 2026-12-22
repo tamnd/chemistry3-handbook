@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.73pt" height="156.97pt" viewBox="0 0 375.73 156.97">
-<!-- figure f1-07-compute-now from figs/F1/f1-07-compute-now.py, function compute_now; no label -->
-<metadata id="m3-figure">{"name": "f1-07-compute-now", "source": "figs/F1/f1-07-compute-now.py", "function": "compute_now", "labels": [], "sha256": "40f0df3528e1f901d32a262a187bb85facaf3bbcc0a474d8385709d22af49e44", "kind": "graph", "alt": "The curve of B from 0 up to 19 at 8.1 minutes and down again. Short thick lines touch it at 0, 3, 8.1 and 20 minutes. Their slopes are 6.4, 2.8, 0 and -0.8 per minute."}</metadata>
+<!-- figure f1-07-compute-now from figs/F1/f1-07-compute-now.py, function compute_now; fig:req-compute-now -->
+<metadata id="m3-figure">{"name": "f1-07-compute-now", "source": "figs/F1/f1-07-compute-now.py", "function": "compute_now", "labels": ["fig:req-compute-now"], "sha256": "40f0df3528e1f901d32a262a187bb85facaf3bbcc0a474d8385709d22af49e44", "kind": "graph", "alt": "The curve of B from 0 up to 19 at 8.1 minutes and down again. Short thick lines touch it at 0, 3, 8.1 and 20 minutes. Their slopes are 6.4, 2.8, 0 and -0.8 per minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

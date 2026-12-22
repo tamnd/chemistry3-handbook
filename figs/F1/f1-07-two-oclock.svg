@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="139.23pt" viewBox="0 0 378.1 139.23">
-<!-- figure f1-07-two-oclock from figs/F1/f1-07-two-oclock.py, function two_oclock; no label -->
-<metadata id="m3-figure">{"name": "f1-07-two-oclock", "source": "figs/F1/f1-07-two-oclock.py", "function": "two_oclock", "labels": [], "sha256": "2afa24530e819c1670d9f60852db73a166da82bd3004dd42048e7599ca71326e", "kind": "drawing", "alt": "Three pairs of bars for eight and two o'clock. The molybdenum on the column: 100 and 94. The technetium in the bottle: 100 and 50. The technetium on the column: 0 and a dashed bar with a question mark."}</metadata>
+<!-- figure f1-07-two-oclock from figs/F1/f1-07-two-oclock.py, function two_oclock; fig:req-two-oclock -->
+<metadata id="m3-figure">{"name": "f1-07-two-oclock", "source": "figs/F1/f1-07-two-oclock.py", "function": "two_oclock", "labels": ["fig:req-two-oclock"], "sha256": "2afa24530e819c1670d9f60852db73a166da82bd3004dd42048e7599ca71326e", "kind": "drawing", "alt": "Three pairs of bars for eight and two o'clock. The molybdenum on the column: 100 and 94. The technetium in the bottle: 100 and 50. The technetium on the column: 0 and a dashed bar with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

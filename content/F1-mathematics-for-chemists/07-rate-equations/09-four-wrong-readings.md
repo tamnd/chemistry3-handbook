@@ -25,7 +25,11 @@ In neither. The product waits for both steps, and the slow one has the larger sh
 ::: misconception mis:req-compute-now (The equals sign means "compute now")
 The line says $\mathrm{d}[\mathrm{B}]/\mathrm{d}t = k_1[\mathrm{A}] - k_2[\mathrm{B}]$. A friend puts in the amounts at the start, 64 and 0, with $k_1 = 0.10$ per minute, and gets 6.4. "Good," he says, "the solution is 6.4." Is it?
 
-No. He has found the slope at one moment. One minute later there is less of A and some of B, and the same line gives another number. The solution of the equation is a whole curve, and at each of its points the slope must agree with the right side (@sec:req-answer-is-a-curve). Read the sign as "is equal to, at every time". What he did is still useful. It is the first step of the walk in @sec:req-walk.
+No. He has found the slope at one moment. One minute later there is less of A and some of B, and the same line gives another number, 4.9 (@fig:req-compute-now). The solution of the equation is a whole curve, and at each of its points the slope must agree with the right side (@sec:req-answer-is-a-curve). Read the sign as "is equal to, at every time". What he did is still useful. It is the first step of the walk in @sec:req-walk.
+:::
+
+::: figure fig:req-compute-now {fig=f1-07-compute-now width=1}
+One equation and many slopes. The line gives 6.4 per minute at the start, 2.8 after three minutes, 0 at the top and −0.8 after 20 minutes. The solution is the curve that has the right slope at each of its points.
 :::
 
 ::: misconception mis:req-good-fit (A good fit shows that the mechanism is right)

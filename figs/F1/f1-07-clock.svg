@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.6pt" height="149.2pt" viewBox="0 0 377.6 149.2">
-<!-- figure f1-07-clock from figs/F1/f1-07-clock.py, function clock; no label -->
-<metadata id="m3-figure">{"name": "f1-07-clock", "source": "figs/F1/f1-07-clock.py", "function": "clock", "labels": [], "sha256": "a49c9372e3cffd5c9dbf29d0e3ae2878e0114ab52ecff57d213e4f80536d5f2a", "kind": "drawing", "alt": "A line of time from 10 minutes before the rod comes out to 15 minutes after. The rod is in the gas for the first ten minutes, with the middle at minus 5. Three arrows of 15 minutes start when the rod comes out, in the middle, and when it goes in. The best half-lives are 65, 57 and 49 minutes."}</metadata>
+<!-- figure f1-07-clock from figs/F1/f1-07-clock.py, function clock; fig:req-clock -->
+<metadata id="m3-figure">{"name": "f1-07-clock", "source": "figs/F1/f1-07-clock.py", "function": "clock", "labels": ["fig:req-clock"], "sha256": "a49c9372e3cffd5c9dbf29d0e3ae2878e0114ab52ecff57d213e4f80536d5f2a", "kind": "drawing", "alt": "A line of time from 10 minutes before the rod comes out to 15 minutes after. The rod is in the gas for the first ten minutes, with the middle at minus 5. Three arrows of 15 minutes start when the rod comes out, in the middle, and when it goes in. The best half-lives are 65, 57 and 49 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

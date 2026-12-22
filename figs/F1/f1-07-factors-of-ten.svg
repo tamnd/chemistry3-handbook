@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="105.66pt" viewBox="0 0 378.1 105.66">
-<!-- figure f1-07-factors-of-ten from figs/F1/f1-07-factors-of-ten.py, function factors_of_ten; no label -->
-<metadata id="m3-figure">{"name": "f1-07-factors-of-ten", "source": "figs/F1/f1-07-factors-of-ten.py", "function": "factors_of_ten", "labels": [], "sha256": "d41ced4cba5e4f1f76df17e7e0bb7b8f778bbf7c73cbfb8bc32ec449d00c95aa", "kind": "drawing", "alt": "A scale of time from 0 to 60 hours. Above it are three equal brackets of 20 hours, from 100 percent to 10, from 10 to 1 and from 1 to 0.1 percent. Below it are nine equal steps of 6 hours, one for each half-life."}</metadata>
+<!-- figure f1-07-factors-of-ten from figs/F1/f1-07-factors-of-ten.py, function factors_of_ten; fig:req-factors-of-ten -->
+<metadata id="m3-figure">{"name": "f1-07-factors-of-ten", "source": "figs/F1/f1-07-factors-of-ten.py", "function": "factors_of_ten", "labels": ["fig:req-factors-of-ten"], "sha256": "d41ced4cba5e4f1f76df17e7e0bb7b8f778bbf7c73cbfb8bc32ec449d00c95aa", "kind": "drawing", "alt": "A scale of time from 0 to 60 hours. Above it are three equal brackets of 20 hours, from 100 percent to 10, from 10 to 1 and from 1 to 0.1 percent. Below it are nine equal steps of 6 hours, one for each half-life."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

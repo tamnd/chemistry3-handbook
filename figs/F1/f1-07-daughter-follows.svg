@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="165.64pt" viewBox="0 0 377.9 165.64">
-<!-- figure f1-07-daughter-follows from figs/F1/f1-07-daughter-follows.py, function daughter_follows; no label -->
-<metadata id="m3-figure">{"name": "f1-07-daughter-follows", "source": "figs/F1/f1-07-daughter-follows.py", "function": "daughter_follows", "labels": [], "sha256": "37134e519bd48968c68042cdaae076b9f2e19b70aadc41dd45b020e4c16400b9", "kind": "graph", "alt": "Activity from 5 to 100 percent on an axis of powers of ten, against the time from 0 to 168 hours. The line of the molybdenum falls straight. The curve of the technetium rises steeply, comes close to it from below and runs beside it. A dashed line leaves the curve at 72 hours and falls much more steeply."}</metadata>
+<!-- figure f1-07-daughter-follows from figs/F1/f1-07-daughter-follows.py, function daughter_follows; fig:req-daughter-follows -->
+<metadata id="m3-figure">{"name": "f1-07-daughter-follows", "source": "figs/F1/f1-07-daughter-follows.py", "function": "daughter_follows", "labels": ["fig:req-daughter-follows"], "sha256": "37134e519bd48968c68042cdaae076b9f2e19b70aadc41dd45b020e4c16400b9", "kind": "graph", "alt": "Activity from 5 to 100 percent on an axis of powers of ten, against the time from 0 to 168 hours. The line of the molybdenum falls straight. The curve of the technetium rises steeply, comes close to it from below and runs beside it. A dashed line leaves the curve at 72 hours and falls much more steeply."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

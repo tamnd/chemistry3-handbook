@@ -74,7 +74,7 @@ Write 2 where there is a 1, and 1 where there is a 2. Above the line the two ter
 
 How can this be? Follow one molecule. It waits as A for a time that is decided by chance, with the mean $1/k_1$. Then it waits as B, with the mean $1/k_2$. It arrives after the sum of the two waits, and a sum does not ask what came first:
 $$ \text{mean time to C} = \frac{1}{k_1} + \frac{1}{k_2}. $$ {#eq:req-mean-time}
-For 1 and 10 per hour that is $1 + 0.1 = 1.1$ hours. The slow step has 91 percent of the waiting time, wherever it stands. That is the exact meaning of "the product waits for the slow step".
+For 1 and 10 per hour that is $1 + 0.1 = 1.1$ hours. The slow step has 91 percent of the waiting time, wherever it stands (@fig:req-two-waits). That is the exact meaning of "the product waits for the slow step".
 
 ::: figure fig:req-bottleneck {fig=f1-07-bottleneck width=1}
 Two funnels, one above the other. Left: the narrow neck comes first, and the lower funnel stays nearly empty. Right: the narrow neck comes second, and the lower funnel fills. The narrow neck decides in both cases when the glass is full. A drawing with a limit: water does not leave a funnel by a first-order rule.
@@ -89,6 +89,10 @@ And how much does the fast step matter? Compare the time until half of the start
 | Half of the start is C after, h | 1.678 | 0.798 | 0.703 | 0.693 |
 
 With a ratio of 100 you are 1.4 percent off if you forget the fast step. With a ratio of 10 it is 13 percent, and the time that you give is too short. And with two equal steps no step is *the* slow one, and you may not forget either. In P2 Chapter 6 the slow step got its name, the rate-determining step (@def:fas-rate-determining-step). Here you see how much slower it has to be for the accuracy that you need.
+
+::: figure fig:req-two-waits {fig=f1-07-two-waits width=1}
+The mean time until a molecule is C, as two waits in a row. The two upper rows have the slow step first and last, and they are equally long. In the third row the steps are equal. In the last one the fast step is a thin line that you may forget.
+:::
 
 One warning belongs here. All of this holds for steps that go forward only. If B can go back to A, a molecule may have to wait as A many times, and then the mean time is longer than the sum. The constants of the two forward steps no longer tell you which step the product waits for, because the way back counts too. In the example with $\ce{N2O5}$ in @sec:fas-not-the-first the first step runs 1,300 times for each molecule that gets through. @exr:req-way-back works this out.
 

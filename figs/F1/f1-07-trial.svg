@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.22pt" height="205.27pt" viewBox="0 0 294.22 205.27">
-<!-- figure f1-07-trial from figs/F1/f1-07-trial.py, function trial; no label -->
-<metadata id="m3-figure">{"name": "f1-07-trial", "source": "figs/F1/f1-07-trial.py", "function": "trial", "labels": [], "sha256": "18ab5a1ffe37c2a76f08b8332edc4ef3582c48a797da76b07798008ee3ce762f", "kind": "graph", "alt": "A rising curve of the time of the top against the fast half-life from 40 to 70 minutes. Four guesses are marked: 50, 55, 57 and 60 minutes. A line at 220 minutes meets the curve at 57. A band from 210 to 230 minutes covers half-lives from 53 to 61 minutes."}</metadata>
+<!-- figure f1-07-trial from figs/F1/f1-07-trial.py, function trial; fig:req-trial -->
+<metadata id="m3-figure">{"name": "f1-07-trial", "source": "figs/F1/f1-07-trial.py", "function": "trial", "labels": ["fig:req-trial"], "sha256": "18ab5a1ffe37c2a76f08b8332edc4ef3582c48a797da76b07798008ee3ce762f", "kind": "graph", "alt": "A rising curve of the time of the top against the fast half-life from 40 to 70 minutes. Four guesses are marked: 50, 55, 57 and 60 minutes. A line at 220 minutes meets the curve at 57. A band from 210 to 230 minutes covers half-lives from 53 to 61 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="110.37pt" viewBox="0 0 378.1 110.37">
-<!-- figure f1-07-two-waits from figs/F1/f1-07-two-waits.py, function two_waits; no label -->
-<metadata id="m3-figure">{"name": "f1-07-two-waits", "source": "figs/F1/f1-07-two-waits.py", "function": "two_waits", "labels": [], "sha256": "bec488a7406a1a48d981efc49ed5c5d94b5dd959778952f3e5ccc6f7bf9fa2e0", "kind": "graph", "alt": "Four rows of bars, each with the wait as A and then the wait as B. For 1 and 10 per hour the row is 1 hour and 0.1 hours long, for 10 and 1 it is 0.1 and 1. Both are 1.1 hours. For 1 and 1 it is 2 hours, and for 1 and 100 it is 1.01 hours."}</metadata>
+<!-- figure f1-07-two-waits from figs/F1/f1-07-two-waits.py, function two_waits; fig:req-two-waits -->
+<metadata id="m3-figure">{"name": "f1-07-two-waits", "source": "figs/F1/f1-07-two-waits.py", "function": "two_waits", "labels": ["fig:req-two-waits"], "sha256": "bec488a7406a1a48d981efc49ed5c5d94b5dd959778952f3e5ccc6f7bf9fa2e0", "kind": "graph", "alt": "Four rows of bars, each with the wait as A and then the wait as B. For 1 and 10 per hour the row is 1 hour and 0.1 hours long, for 10 and 1 it is 0.1 and 1. Both are 1.1 hours. For 1 and 1 it is 2 hours, and for 1 and 100 it is 1.01 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

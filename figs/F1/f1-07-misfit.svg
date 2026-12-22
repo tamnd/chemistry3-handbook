@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.89pt" height="151.16pt" viewBox="0 0 377.89 151.16">
-<!-- figure f1-07-misfit from figs/F1/f1-07-misfit.py, function misfits; no label -->
-<metadata id="m3-figure">{"name": "f1-07-misfit", "source": "figs/F1/f1-07-misfit.py", "function": "misfits", "labels": [], "sha256": "edb00b906155a590f3f4236ef9af7f488913db26e70c261595d6a04e5eb301e5", "kind": "graph", "alt": "Three panels with the differences between reading and curve at six times. For 40 minutes the first four differences are negative, down to minus 11 percent. For 56 minutes all are within 2 percent of zero. For 70 minutes the early ones are positive, up to 8 percent. A band shows the misfit: 7.3, 1.1 and 4.8 percent."}</metadata>
+<!-- figure f1-07-misfit from figs/F1/f1-07-misfit.py, function misfits; fig:req-misfit -->
+<metadata id="m3-figure">{"name": "f1-07-misfit", "source": "figs/F1/f1-07-misfit.py", "function": "misfits", "labels": ["fig:req-misfit"], "sha256": "edb00b906155a590f3f4236ef9af7f488913db26e70c261595d6a04e5eb301e5", "kind": "graph", "alt": "Three panels with the differences between reading and curve at six times. For 40 minutes the first four differences are negative, down to minus 11 percent. For 56 minutes all are within 2 percent of zero. For 70 minutes the early ones are positive, up to 8 percent. A band shows the misfit: 7.3, 1.1 and 4.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

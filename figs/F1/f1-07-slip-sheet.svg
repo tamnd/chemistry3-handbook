@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure f1-07-slip-sheet from figs/F1/f1-07-slip-sheet.py, function slip_sheet; no label -->
-<metadata id="m3-figure">{"name": "f1-07-slip-sheet", "source": "figs/F1/f1-07-slip-sheet.py", "function": "slip_sheet", "labels": [], "sha256": "fd83442d2a86dafcd3bc0b9ab6f1cddce6c2f02c58b12dfd9e64f4e28ba96b87", "kind": "drawing", "alt": "Left: a sheet of paper with seven folds in each direction, so 64 fields, each with a dot. Middle: one torn slip with its dot up and one with its dot down. Right: a scale for the sum of three test throws from 60 to 132. The part from 80 to 112 is marked as fair enough, with 96 in the middle."}</metadata>
+<!-- figure f1-07-slip-sheet from figs/F1/f1-07-slip-sheet.py, function slip_sheet; fig:req-slip-sheet -->
+<metadata id="m3-figure">{"name": "f1-07-slip-sheet", "source": "figs/F1/f1-07-slip-sheet.py", "function": "slip_sheet", "labels": ["fig:req-slip-sheet"], "sha256": "fd83442d2a86dafcd3bc0b9ab6f1cddce6c2f02c58b12dfd9e64f4e28ba96b87", "kind": "drawing", "alt": "Left: a sheet of paper with seven folds in each direction, so 64 fields, each with a dot. Middle: one torn slip with its dot up and one with its dot down. Right: a scale for the sum of three test throws from 60 to 132. The part from 80 to 112 is marked as fair enough, with 96 in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
