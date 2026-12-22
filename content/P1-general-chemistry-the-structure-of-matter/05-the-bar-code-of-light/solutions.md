@@ -34,3 +34,19 @@ title: Solutions
 4. With 11.0 eV nothing happens. From level 1 the atom can take 10.199 or 12.088 eV, and no value between them. With 15.0 eV the electron leaves the atom and keeps $15.0 - 13.6 = 1.4$ eV as motion.
 5. $n = 1$, $n = 2$, $n = 5$, and then the free electron at rest.
 :::
+
+::: answer chk:bohrs-circles
+1. $Z^2 = 9$, so $9 \times 13.6 = 122$ eV.
+2. $54.418 \times (1 - 1/4) = 40.81$ eV, and $1239.84/40.81 = 30.4$ nm. It is ultraviolet, four times shorter than the same line of hydrogen.
+3. $4^2 \times 52.9 = 846$ pm, or 0.85 nm.
+4. The 13.598 eV and the 121.57 nm were measured. The 212 pm belong to the picture. No experiment finds an electron on such a circle.
+5. The formula holds for one electron. In the neutral atom there are two, and they repel each other. The formula with $Z = 2$ gives the lines of the ion $\ce{He+}$.
+:::
+
+::: answer chk:every-element-has-its-code
+1. Mercury has the first five, and sodium has the pair near 589 nm. No line is left over.
+2. You cannot tell from this line, because 587.6 and 589 nm both lie in the range. Look for others. Helium has strong lines in the red at 667.8 nm and in the green at 501.6 nm. Sodium has no other strong line that you can see.
+3. The yellow comes from sodium atoms, and both salts contain sodium. The partner does not move the lines.
+4. The jump is the same. In the tube the electrons fall and give light in all directions. In the gas around the sun there is white light behind the atoms, and they take their colour out of it.
+5. The hot grain gives a band with all colours, because its atoms touch. The vapour gives sharp lines, and they are the code of iron.
+:::
