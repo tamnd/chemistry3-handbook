@@ -35,7 +35,7 @@ Hydrochloric acid, with pH 2.00. Phosphoric acid keeps some of its first protons
 ::: misconception mis:pro-neutral-means-seven (Acid plus base is not always pH 7)
 A chemist pours ethanoic acid and sodium hydroxide together, exactly as much of one as of the other. What is the pH?
 
-The word neutralization says 7. But the glass now holds sodium ethanoate, and ethanoate is a base. It takes a few protons back from the water. With \qty{0.10}{mol/L} of ethanoate, $\mathrm{p}K_\mathrm{b} = 14.00 - 4.76 = 9.24$. The oxonium goes down, the hydroxide is $\sqrt{10^{-9.24} \times 0.10} = 7.6\times10^{-6}$ mol/L, and the pH is 8.88 (@sec:strong-is-not-concentrated). You get 7 at 25 °C when both are strong. In Chapter 10 this decides which dye you need for a titration.
+The word neutralization says 7. But the glass now holds sodium ethanoate, and ethanoate is a base. It takes a few protons back from the water. With \qty{0.10}{mol/L} of ethanoate, $\mathrm{p}K_\mathrm{b} = 14.00 - 4.76 = 9.24$. The oxonium goes down, the hydroxide is $\sqrt{10^{-9.24} \times 0.10} = 7.6\times10^{-6}$ mol/L, and the pH is 8.88 (@sec:strong-is-not-concentrated). You get 7 at 25 °C when both are strong. In Chapter 9 this decides which dye you need for a titration.
 :::
 
 ::: misconception mis:pro-half-as-acidic (pH 6 is not half as acidic as pH 3)
