@@ -37,13 +37,13 @@ title: Solutions
 ## Problems
 
 ::: answer exr:uni-four-heads
-(a) and (b) are both $4.5 \times 10^{-3}$ mol/L. (c) says 4,500 mol/L, which is impossible. (d) is 0.0045 mol/L or 4,500 mol/L.
+(a) and (b) are both $4.5 \times 10^{-3}$ mol/L. (c) says 4,500 mol/L, which is impossible. (d) is 4,500 mol/L or 0.0045 mol/L.
 :::
 
 ::: solution exr:uni-four-heads
 1. (a) $c/(\mathrm{mmol/L}) = 4.5$, so $c = 4.5$ mmol/L $= 4.5 \times 10^{-3}$ mol/L. (b) $10^3\,c/(\mathrm{mol/L}) = 4.5$, so $c = 4.5 \times 10^{-3}$ mol/L. (c) $c/(10^3\,\mathrm{mol/L}) = 4.5$, so $c = 4.5 \times 10^{3}$ mol/L. The first two agree.
 2. Column (c). A litre that is full of water has 55 mol in it, and 4,500 mol of anything do not fit. The writer multiplied his values by a thousand and put the thousand on the wrong side of the line. He meant $10^3\,c/(\mathrm{mol/L})$ or $c/(10^{-3}\,\mathrm{mol/L})$.
-3. If the power belongs to $c$, we have $10^3\,c = 4.5$ mol/L and $c = 0.0045$ mol/L. If it belongs to the unit, $c$ is 4,500 mol/L. The head of (a) is the best one, because it has no power at all.
+3. If the power belongs to $c$, we have $10^{-3}\,c = 4.5$ mol/L, so $c$ is 4,500 mol/L. If it belongs to the unit, $c = 4.5 \times 10^{-3}$ mol/L $= 0.0045$ mol/L. The head of (a) is the best one, because it has no power at all.
 :::
 
 ::: answer exr:uni-pump
