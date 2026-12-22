@@ -22,7 +22,7 @@ def edge(f, a, b):
 
 
 ENDS = [edge(f, FLOOR, FLOOR + s * 25) - FLOOR for f in (bond, parabola) for s in (-1, 1)]
-assert [round(x) for x in ENDS] == [-11, 14, -12, 12] and 1.24 < parabola(FLOOR + ENDS[1]) / REST < 1.35
+assert [round(x) for x in ENDS] == [-11, 14, -12, 12] and round(parabola(FLOOR + ENDS[1]) / REST, 2) == 1.33
 
 
 @figure("f1-12-bond-well", size=(FULL, 2.9), kind="graph",
