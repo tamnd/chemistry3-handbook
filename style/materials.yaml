@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, the tea candle, the coin and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, the tea candle, the coin, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -194,7 +194,26 @@ coin:
     middle: {amount: 20 pieces}
   buy: {en: "the purse", vi: "ví tiền"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
-  note: "A small part: not for a child under three years in the room."
+  note: "A small part that can choke: a coin never goes into the mouth and stays away from small children. The coins are counted at the end. Nobody cuts, heats or etches a coin."
+aluminium-foil:
+  name: {en: "aluminium foil", vi: "giấy nhôm"}
+  words: {en: ["aluminium foil", "kitchen foil", "foil"], vi: ["giấy nhôm", "giấy bạc"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 4 pieces}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the metal recycling, or the waste bin", vi: "thùng tái chế kim loại, hoặc thùng rác"}
+  note: "Dry foil, for weighing and measuring only, in sheets of up to 30 cm by 30 cm. Its edge can cut the skin: an adult cuts it with scissors, or the reader wears a glove, and nobody runs a finger along the edge. It never goes into a liquid, into a microwave oven or near a socket or a battery."
+tea-bag:
+  name: {en: "tea bag", vi: "trà túi lọc"}
+  words: {en: ["tea bag", "tea bags"], vi: ["trà túi lọc", "túi trà"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 20 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
 
 # The pharmacy kit: middle and up
 
