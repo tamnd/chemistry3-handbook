@@ -60,7 +60,7 @@ A spreadsheet has both in the function LINEST. This uncertainty knows about the 
 Do your own work first. We found these numbers.
 
 - **The guess.** The current is close to one half at 62 s, and it passes one quarter before 118 s. So the half-life is about one minute. That is also what the paper says.
-- **The other paper.** The logarithms are 0, $-0.37$, $-0.67$, $-1.47$, $-1.97$, $-2.70$, $-3.19$ and $-4.02$. They fall along a line (@fig:lgs-emanation-line). The rests go up to 0.2. That is 20 % of a reading, more than ten times what we saw for the water.
+- **The other paper.** The logarithms are 0, $-0.37$, $-0.67$, $-1.47$, $-1.97$, $-2.70$, $-3.19$ and $-4.02$. They fall along a line (@fig:lgs-emanation-line). The rests go up to 0.2. That is 20 % of a reading, more than ten times what we saw for the water. And they do not jump. The first three are positive, the next four are negative, and the last one is positive again. So the points may lie on a curve that bends upwards a little.
 - **Two points.** They give 62.1 s.
 - **All points.** $k = \qty{0.01145}{1/s}$ with an uncertainty of 0.00042, which is 3.7 %. The half-life is 60.6 s, with an uncertainty of 2.2 s.
 - *Without the last two points* the half-life is 53.8 s, with an uncertainty of 1.3 s. It has moved by three times what the first fit allows. The low points shout.
