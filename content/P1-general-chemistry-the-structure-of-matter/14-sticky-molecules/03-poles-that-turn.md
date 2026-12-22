@@ -16,7 +16,11 @@ To take the two effects apart, compute the pull of two dipoles.
 
 ## Four charges
 
-Put two polar molecules in one line, so that the plus of the first faces the minus of the second. For the sum, each molecule is only a pair of charges, as in @def:sha-dipole. The energy of any two charges is in @eq:bon-coulomb. There are four pairs of charges with one charge from each molecule, so we add four terms.
+Put two polar molecules in one line, so that the plus of the first faces the minus of the second. For the sum, each molecule is only a pair of charges, as in @def:sha-dipole. The energy of any two charges is in @eq:bon-coulomb. There are four pairs of charges with one charge from each molecule, so we add four terms. @fig:sti-four-charges lists them.
+
+::: figure fig:sti-four-charges {fig=p1-14-four-charges width=1}
+Two dipoles in one line, and the four pairs between them. The inner pair is the nearest one, and it pulls. The two pairs that push are a little farther apart, and the outer pair, which pulls again, is the farthest.
+:::
 
 :::: derivation der:sti-two-dipoles (Two dipoles in one line) {lean="none: a sum of four terms and one limit"}
 Each molecule has the charges $-q$ and $+q$ at the distance $d$. The second molecule stands at the distance $r$ from the first. We write $k = 1/(4\pi\varepsilon_0)$.
@@ -32,7 +36,13 @@ $$ E = -\frac{2k\mu^2}{r^3}. $$ {#eq:sti-two-dipoles}
 6. *A test.* If the second molecule is turned round, all four terms change their sign, and so does $E$. Plus now faces plus, and the energy is positive. That is as it should be.
 ::::
 
-See what is left. Four large terms nearly cancel, and the rest falls with the third power of the distance. Two ions at twice the distance still have half of the energy. Two dipoles have an eighth.
+See what is left. Four large terms nearly cancel, and the rest falls with the third power of the distance. Two ions at twice the distance still have half of the energy. Two dipoles have an eighth. The clouds of @sec:clouds-that-lean fall faster still, as @fig:sti-how-far shows.
+
+::: figure fig:sti-how-far {fig=p1-14-how-far-a-pull-reaches width=1}
+What is left of three energies when two particles move apart. They fall with the first, the third and the sixth power of the distance. Each curve is set to 100 percent at the start, so the picture compares how fast they fall and not how strong they are.
+:::
+
+So an ion is felt from far away. A dipole counts for the next neighbours, and a cloud that leans only where molecules nearly touch.
 
 ::: example ex:sti-dipoles (Water and hydrogen chloride)
 From @ex:sha-hcl you know that 4.803 D is one whole charge over 100 pm. And in @sec:bon-what-pays two whole charges at 100 pm have 1389.4 kJ/mol. So measure $\mu$ in units of 4.803 D and $r$ in units of 100 pm.
@@ -78,7 +88,11 @@ Here is the test that decides. In @ex:sha-chloromethanes you replaced the hydrog
 
 Table: Methane with zero to four chlorine atoms. Dipole moments from [@nelson1967], boiling points from [@rossini1952, pp. 585 and 588].
 
-It is the other way round. From the second row to the last the dipole falls to nothing, and the boiling point climbs by 101 degrees. Each chlorine adds 16 electrons and more surface, and this is worth more than the poles. The substance without any dipole moment boils highest of all.
+It is the other way round, as you see in @fig:sti-chloromethanes. From the second row to the last the dipole falls to nothing, and the boiling point climbs by 101 degrees. Each chlorine adds 16 electrons and more surface, and this is worth more than the poles. The substance without any dipole moment boils highest of all.
+
+::: figure fig:sti-chloromethanes {fig=p1-14-chloromethanes width=1}
+Methane with zero to four chlorine atoms. (a) The dipole moment goes up and comes back to zero. (b) The boiling point climbs at each step. The values are those of the table.
+:::
 
 So this is how you rank two molecules, and how sure you may be:
 

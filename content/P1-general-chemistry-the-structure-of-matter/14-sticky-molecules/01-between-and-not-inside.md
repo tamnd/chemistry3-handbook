@@ -26,7 +26,13 @@ Now the boxes. In box A the 18.02 g of one mole of water are spread over three m
 
 The measured number is not 18.0 but 18.3, which is 1.6 percent more. You have met this before. The simple law forgets that molecules pull each other, and in steam that is about to become water they do. They stand a little closer than the law says, and the gas is a little heavier. The small error is a trace of what we are looking for.
 
-So the bubble is full of water. Its molecules are whole, and they are far apart. One millilitre of the boiling liquid makes 1.6 L of steam, and from one molecule to the next it is about twelve times as far as before. @fig:sti-three-views-boiling shows the edge of a bubble.
+So the bubble is full of water. Its molecules are whole, and they are far apart. One millilitre of the boiling liquid makes 1.6 L of steam, and from one molecule to the next it is about twelve times as far as before. @fig:sti-steam-cube has both on one scale.
+
+::: figure fig:sti-steam-cube {fig=p1-14-steam-cube width=1}
+One millilitre of boiling water and the steam that it makes, as two cubes on one scale. The number of molecules is the same in both. The edge grows by a factor of 11.7, and so does the distance between neighbours.
+:::
+
+Now go down to the molecules. @fig:sti-three-views-boiling shows the edge of a bubble.
 
 ::: figure fig:sti-three-views-boiling {fig=p1-14-three-views-boiling width=1}
 A bubble in boiling water. Outside, the molecules touch. Inside, the same molecules fly free. The distances in the bubble are drawn much too short: at the true scale this bubble would most likely hold no molecule at all.

@@ -8,7 +8,13 @@ title: Sixteen boiling points
 
 In @sec:the-hydrogen-bond a ruler said that water should boil at $-93$ °C. The true value lies 193 degrees higher, and we gave the whole gap to the hydrogen bond. Was that fair? A ruler is a guess, and a guess can miss without any hydrogen bond. So before you believe a gap, you have to know how large a miss is when there is *nothing* to find.
 
-This is an old trick of the laboratory. You do the same work once more on a case where you know the answer. Such a case is called a control.
+@fig:sti-read-a-gap shows how the ruler works. Three points make the line, the line makes the guess, and the gap is what is left over.
+
+::: figure fig:sti-read-a-gap {fig=p1-14-how-to-read-a-gap width=1}
+How to read a gap, for a group that does not exist. The three heavier molecules give the line. The gap goes from the guess to the true value, so here it has a plus sign.
+:::
+
+The test for a ruler is an old trick of the laboratory. You do the same work once more on a case where you know the answer. Such a case is called a control.
 
 ::: lab lab:sti-hydrides (Sixteen boiling points) {kind=data data=rossini-1952}
 
