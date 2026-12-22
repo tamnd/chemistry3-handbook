@@ -14,7 +14,7 @@ $$
 $$
 :::
 
-Hai phân tử khí thành năm phân tử, nên áp suất trong bình kín tăng lên. Một áp kế theo dõi áp suất ấy. Từ mỗi số đo, các tác giả tính xem còn lại bao nhiêu $\ce{N2O5}$ (Mục 6.4 cho thấy vì sao việc này cần cẩn thận). Họ ghi lượng đó bằng một áp suất, tức áp suất của riêng khí này khi nó chiếm cả bình mà không có khí nào khác. Dưới đây là sáu trong 16 số đo của lần chạy 26. Đơn vị là milimét thuỷ ngân: \qty{1}{mmHg} bằng 133,322 Pa.
+Hai phân tử khí thành năm phân tử, nên áp suất trong bình kín tăng lên. Một áp kế theo dõi áp suất ấy. Từ mỗi số đo, các tác giả tính xem còn lại bao nhiêu $\ce{N2O5}$ (@sec:fas-gauge cho thấy vì sao việc này cần cẩn thận). Họ ghi lượng đó bằng một áp suất, tức áp suất của riêng khí này khi nó chiếm cả bình mà không có khí nào khác. Dưới đây là sáu trong 16 số đo của lần chạy 26. Đơn vị là milimét thuỷ ngân: \qty{1}{mmHg} bằng 133,322 Pa.
 
 | Thời gian, phút | 3 | 6 | 9 | 12 | 22 | 30 |
 | --- | --- | --- | --- | --- | --- | --- |
