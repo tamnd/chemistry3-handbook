@@ -48,8 +48,8 @@ assert READ == READ_TEXT and WEIGH == WEIGH_TEXT and ONE == ONE_TEXT, (READ, WEI
 @figure("p2-07-lab-foam", size=(FULL, 2.9), kind="graph",
         alt="Two graphs, both simulated. (a) The height of the foam against the time. With 1 gram of yeast it rises to about 3 "
             "centimetres in one minute and falls. With 0.5 gram it rises to about 2.4 centimetres and with 0.25 gram to about 1.7, "
-            "later each time. With boiled yeast there is no foam. (b) The mass that each cup loses against the "
-            "yeast: about 0.33 gram for all three amounts, and 0.05 gram for the boiled yeast.")
+            "later each time. With starch in place of yeast there is no foam. (b) The mass that each cup loses against the "
+            "yeast: about 0.33 gram for all three amounts, and 0.05 gram for the cup with starch and no yeast.")
 def lab_foam(c):
     f = pl.Frame(c, (0, 310), (0, 3.6), box=(0, 0, 3.3, 2.4))
     f.axes("t", r"\mathrm{foam}", "s", "cm", xticks=(0, 60, 120, 180, 240, 300), yticks=(0, 1, 2, 3), over=0.15)
@@ -61,7 +61,7 @@ def lab_foam(c):
         c.segment(f(182, y), f(206, y), color=CUPS[n][2], dash=dash, width=1.2)
         c.text(f(210, y), f"{n}, {CUPS[n][0]:.2f} g", pos="right", color=CUPS[n][2], gap=2)
     c.segment(f(0, 0), f(310, 0), color=PEROXIDE, width=2.2)
-    c.text(f(215, 0), "D, boiled", pos="above", color=PEROXIDE, gap=3)
+    c.text(f(215, 0), "D, starch", pos="above", color=PEROXIDE, gap=3)
     c.text((1.65, -0.62), "(a) foam, simulated")
     g = pl.Frame(c, (0, 1.15), (0, 0.42), box=(4.3, 0, 6.2, 2.4))
     g.axes(r"\mathrm{yeast}", r"\mathrm{loss}", "g", "g", xticks=(0, 0.25, 0.5, 1), yticks=(0, 0.1, 0.2, 0.3, 0.4),
@@ -72,6 +72,6 @@ def lab_foam(c):
     for n, (grams, _, colour) in CUPS.items():
         g.errorbars([grams], [WEIGH[n]], yerr=[0.02], color=colour)
         c.text(g(grams, WEIGH[n]), n, pos="left" if n == "A" else "above", gap=5 if n == "A" else 9, color=colour)
-    g.errorbars([0.5], [WEIGH["D"]], yerr=[0.02], color=PEROXIDE)
-    c.text(g(0.5, WEIGH["D"]), "D, boiled", pos="right", gap=6, color=PEROXIDE)
+    g.errorbars([0], [WEIGH["D"]], yerr=[0.02], color=PEROXIDE)
+    c.text(g(0.12, WEIGH["D"]), "D, starch", pos="right", gap=6, color=PEROXIDE)
     c.text((5.3, -0.62), "(b) loss, simulated")

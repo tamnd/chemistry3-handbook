@@ -7,7 +7,7 @@ from chb.figlib import BACK, FILL, FULL, figure, glass, tint
 WATER, BOTTLE, CLOUD = "#2F6DB5", "#8A5A2B", "#6B7280"
 UP, LOW = 23.4, 4.6                                    # the floors of the two rows, in cm: the drawing has one scale
 CUPS = (("A", 5, 15), ("B", 10, 10), ("C", 20, 0), ("D", 0, 0))   # g of stock and g of water
-assert sum(y for _, y, _ in CUPS) + 10 + 5 + 20 <= 80 and all(y + w == 20 for _, y, w in CUPS[:3])
+assert sum(y for _, y, _ in CUPS) + 5 + 20 + 5 <= 80 and all(y + w == 20 for _, y, w in CUPS[:3])
 TALL = [(0, 0), (3.5, 0), (3.5, 13)]                   # a cup of half a litre, 7 cm wide
 SMALL = [(0, 0), (2.2, 0), (2.8, 5)]
 
@@ -28,9 +28,9 @@ def names(c, x, y, *lines):
 
 @figure("p2-07-lab-setup", size=(FULL, 3.55), kind="apparatus",
         alt="A drawing of the things for the yeast lab. Upper row: a brown bottle with 3 percent peroxide, a bag of dry yeast, "
-            "safety glasses, an open jar with the stock, yeast in water, a pan for the boiled yeast, a pocket scale with a tall and a small cup, "
+            "safety glasses, an open jar with the stock, yeast in water, a bag of starch, a pocket scale with a tall and a small cup, "
             "and a stopwatch. Lower row: four open cups, A to D, each 7 centimetres wide and 13 high, with 20 grams of peroxide and a line "
-            "for the foam. Beside each stands a small cup with 20 grams of yeast and water, and at the end a ruler.")
+            "for the foam. Beside each stands a small cup with 20 grams of yeast and water, at D starch and water, and at the end a ruler.")
 def lab_setup(c):
     for y in (UP, LOW):
         c.segment((0, y), (70, y), color="muted", width=0.8, layer=BACK)
@@ -52,10 +52,9 @@ def lab_setup(c):
     names(c, 23.5, UP, "safety glasses", "for everybody")
     vessel(c, 34.5, UP, [(0, 0), (2.8, 0), (2.8, 8)], 80, YEAST)
     names(c, 34.5, UP, "stock: yeast", "in water")
-    pan = [(0, 0), (4.0, 0), (4.0, 6)]
-    vessel(c, 45, UP, pan, 20, YEAST)
-    c.path([(49, UP + 5.2), (54.5, UP + 5.8)], width=2.4)
-    names(c, 45.6, UP, "boiled yeast", "adult only")
+    c.path([(44, UP), (49, UP), (49, UP + 6.5), (44, UP + 6.5)], closed=True, width=0.9, fill=tint(CLOUD, 0.9))
+    c.segment((44, UP + 5.6), (49, UP + 5.6), width=0.5)
+    names(c, 46.5, UP, "dry starch", "0.5 g")
     c.path([(56.5, UP), (69.5, UP), (69.5, UP + 1.5), (56.5, UP + 1.5)], closed=True, width=0.9, fill="light")
     c.segment((57, UP + 1.8), (69, UP + 1.8), width=1.6, color="muted")
     vessel(c, 60.8, UP + 1.9, TALL, 20, PEROXIDE)
@@ -70,7 +69,7 @@ def lab_setup(c):
         c.text((x, LOW + 9.5), name, pos="center")
         vessel(c, x + 7.0, LOW, SMALL, 20, YEAST if name != "D" else CLOUD)
         if name == "D":
-            names(c, x + 3.0, LOW, "boiled yeast", "up to 20 g")
+            names(c, x + 3.0, LOW, "starch 0.5 g", "water 20 g")
         else:
             names(c, x + 3.0, LOW, f"stock {yeast} g", f"water {water} g" if water else "no water")
     c.path([(66.0, LOW), (68.4, LOW), (68.4, LOW + 13.5), (66.0, LOW + 13.5)], closed=True, width=0.8, fill=tint(YEAST, 0.86))
