@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.27pt" height="121pt" viewBox="0 0 381.27 121">
 <!-- figure f3-10-three-views-outlier from figs/F3/f3-10-three-views-outlier.py, function three_views_outlier; fig:odd-three-views -->
-<metadata id="m3-figure">{"name": "f3-10-three-views-outlier", "source": "figs/F3/f3-10-three-views-outlier.py", "function": "three_views_outlier", "labels": ["fig:odd-three-views"], "sha256": "446618c485716d90f361c52129e3c49c4690c75fa31265454ada4db570586740", "kind": "three-views", "alt": "Three pictures. What could have happened: three flasks with the label flour, and the last one holds a liquid of another colour. What the crowd does: 22 dots in a heap near 3, one dot near 5 and one near 29, on an axis with steps of a factor of 2. What the symbols say: the mean with the far value is 4.28 and without it 3.21, both marked on a line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-three-views-outlier", "source": "figs/F3/f3-10-three-views-outlier.py", "function": "three_views_outlier", "labels": ["fig:odd-three-views"], "sha256": "d4bbf954d994c99ce439836f51597641f63ee91f9c84c8efbd294eaac4cdca86", "kind": "three-views", "alt": "Three pictures. What could have happened: three flasks with the label flour, and the last one holds a liquid of another colour. What the crowd does: 22 dots in a heap near 3, one dot near 5 and one near 29, on an axis with steps of a factor of 2. What the symbols say: the mean with the far value is 4.28 and without it 3.21, both marked on a line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
