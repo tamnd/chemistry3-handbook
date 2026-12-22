@@ -180,6 +180,11 @@
   dim: 1
   unit: 1
   home: P2
+- symbol: \mathrm{pOH}
+  name: pOH
+  dim: 1
+  unit: 1
+  home: P2/08-give-a-proton-take-a-proton
 - symbol: K_\mathrm{a}
   name: acid constant
   dim: 1

@@ -1,0 +1,41 @@
+# P2, chapter 8. A cube with edges of 55 nm, which holds one oxonium ion at pH 5. The reader changes the pH and the number
+# of ions changes with it. The places are chosen at random once and stay. Below one ion the readout says how many such
+# cubes hold one. The still picture is figs/P2/p2-08-factor-of-ten.py.
+inputs:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 2
+    max: 7
+    step: 0.1
+    start: 5
+readout:
+  - key: ions
+    label: {en: "Oxonium ions in the cube", vi: "Số ion oxonium trong khối lập phương"}
+    unit: ""
+    digits: 2
+  - key: conc
+    label: {en: "Millimoles in a litre", vi: "Số milimol trong một lít"}
+    unit: "mmol/L"
+    digits: 4
+say:
+  rare:
+    en: "Most cubes of this size are empty now. The ion that you see is in one cube of many."
+    vi: "Bây giờ hầu hết các khối cỡ này đều trống. Ion bạn thấy nằm ở một trong rất nhiều khối."
+  few:
+    en: "You can count them. Go down by 1 on the scale and count again."
+    vi: "Bạn có thể đếm được. Giảm 1 trên thang đo rồi đếm lại."
+  many:
+    en: "Go down by 0.3 and the number doubles. Go down by 1 and it is ten times as large."
+    vi: "Giảm 0,3 thì số ion tăng gấp đôi. Giảm 1 thì số ion tăng gấp mười."
+  full:
+    en: "A small step of the slider now brings hundreds of new ions. The scale hides that, because it counts powers of ten."
+    vi: "Một bước nhỏ của thanh trượt giờ thêm hàng trăm ion mới. Thang pH che đi điều đó, vì nó đếm lũy thừa của mười."
+checks:
+  - in: {ph: 5}
+    out: {ions: 1, conc: 0.01, say: few}
+  - in: {ph: 2}
+    out: {ions: 1000, conc: 10, say: full}
+  - in: {ph: 3.7}
+    out: {ions: 19.952623149688797, say: many}
+  - in: {ph: 7}
+    out: {ions: 0.01, say: rare}

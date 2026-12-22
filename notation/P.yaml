@@ -559,6 +559,12 @@ symbols:
     concept: ph
     volume: P2/08-give-a-proton-take-a-proton
     local: false
+  - latex: \mathrm{pOH}
+    macro: ""
+    meaning: the same count for the hydroxide ion
+    concept: ph
+    volume: P2/08-give-a-proton-take-a-proton
+    local: false
   - latex: K_\mathrm{a}
     macro: ""
     meaning: acid constant

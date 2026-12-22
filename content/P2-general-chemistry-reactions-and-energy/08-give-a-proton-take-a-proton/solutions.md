@@ -17,3 +17,10 @@ title: Solutions
 3. $\qty{0.250}{L} \times \qty{1.0e-7}{mol/L} = \qty{2.5e-8}{mol}$, and this is $1.5\times10^{16}$ ions. Half of them leave with the water. $K_\mathrm{w}$ is made of concentrations, and these do not change.
 4. As far as before: one place, less than one ångström. Each molecule on the way hands on a proton of its own.
 :::
+
+::: answer chk:ph
+1. The number lies between $10^{-9}$ and $10^{-8}$, so the pH is between 9 and 8. It is 8.40.
+2. The difference is 1.3, and $10^{1.3} = 20$. It brings twenty times as many.
+3. No. The first litre has 1000 µmol of oxonium and the second one 10 µmol. Together this is 1010 µmol in two litres, or $5.05\times10^{-4}$ mol/L, and the pH is 3.30. Add amounts, never pH values.
+4. No. The curve is at 6.35 for 75 °C, so this water is neutral.
+:::
