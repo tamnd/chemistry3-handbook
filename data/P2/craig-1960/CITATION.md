@@ -40,7 +40,7 @@ The table was typed two times from the page image. The second typing was made wi
 
 ## Uncertainty
 
-- The authors give 1.117972 mg/C with an uncertainty of 0.000019 mg/C as their final value. It is the mean of runs 18 to 26, the silver that they purified and melted in vacuum. Silver that was heated in hydrogen gave slightly lower values, and they put this down to hydrogen left in the metal. The mean of all 31 runs is 1.117965 mg/C.
+- The authors give 1.117972 mg/C with an uncertainty of 0.000019 mg/C as their final value (page 396). It is the mean of all 31 runs after a correction. Silver that was heated in hydrogen gave slightly lower values, and they put this down to hydrogen left in the metal. So they corrected these 15 runs back to zero hours in hydrogen. The numbers in `runs.csv` are those before this correction, and their mean is 1.117965 mg/C. Runs 18 to 26, the silver that they purified and melted in vacuum, needed no correction. Their mean is 1.117972 mg/C as well.
 - One run differs from the mean by about 0.00002 mg/C, 2 parts in 100,000. The largest differences are those of run 17 (0.000055 lower) and run 18 (0.000049 higher).
 - The paper turns the equivalent into the Faraday constant with the atomic weight of silver of 1960, on scales that are no longer in use. Take 107.8682 g/mol, the value of today: 1.117972 mg/C is then 96,485.6 C/mol with an uncertainty of 1.6 C/mol.
 
