@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.88pt" height="146.11pt" viewBox="0 0 377.88 146.11">
 <!-- figure f1-13-stiff-pair from figs/F1/f1-13-stiff-pair.py, function stiff_pair; fig:num-stiff-pair -->
-<metadata id="m3-figure">{"name": "f1-13-stiff-pair", "source": "figs/F1/f1-13-stiff-pair.py", "function": "stiff_pair", "labels": ["fig:num-stiff-pair"], "sha256": "f39a14b7c09be6e73bfd6a9be8ca97e2ffebddbc3d9929832d9086e294334b94", "kind": "graph", "alt": "Two plots of the radical, in thousandths of the start of A. Left, the first 0.2 seconds: the true curve rises to 1 and stays there, and the points of forward steps of 0.025 seconds swing around it, further out each time. Right, 20 seconds: the true curve falls slowly from 1 to 0.14, and the points of backward steps of 1 second lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-stiff-pair", "source": "figs/F1/f1-13-stiff-pair.py", "function": "stiff_pair", "labels": ["fig:num-stiff-pair"], "sha256": "bdff6fcbdead61cf85dc2e1e449de78984f1da2f91b3979dc75fea39a99a9660", "kind": "graph", "alt": "Two plots of the radical, in thousandths of the start of A. Left, the first 0.2 seconds: the true curve rises to 1 and stays there, and the points of forward steps of 0.025 seconds swing around it, further out each time. Right, 20 seconds: the true curve falls slowly from 1 to 0.14, and the points of backward steps of 1 second lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

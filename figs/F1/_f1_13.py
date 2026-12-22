@@ -233,3 +233,60 @@ _a, _r, _p = pair_forward(0.025, 40)[-1]               # one second in steps tha
 assert round(_a, 3) == 0.905 and round(_r) == -11068 and round(_p) == 11068 and abs(_a + _r + _p - 1) < 1e-9
 assert [f"{1000 * s[1]:.3f}" for s in pair_backward(1.0, 2)[1:]] == ["0.900", "0.827"]
 assert [f"{1000 * pair_exact(t)[1]:.3f}" for t in (1, 2)] == ["0.906", "0.820"]
+
+
+# ------------------------------------------------------------------------------- the numbers of Section 13.5
+PAIR = 0.50                                            # per minute, for B in shares: two B meet and are gone
+
+
+def meeting(_t, y):
+    """A to B with K1, and then two B to C. All three are shares, and C counts the B that are gone."""
+    a, b, _c = y
+    return -K1 * a, K1 * a - PAIR * b * b, PAIR * b * b
+
+
+def walk(rule, y, dt, n, twice=False):
+    """n steps of Euler, or of Heun, for several substances."""
+    out = [tuple(y)]
+    for _ in range(n):
+        s = rule(0, y)
+        if twice:
+            z = rule(0, tuple(p + dt * q for p, q in zip(y, s)))
+            s = tuple((p + q) / 2 for p, q in zip(s, z))
+        y = tuple(p + dt * q for p, q in zip(y, s))
+        out.append(y)
+    return out
+
+
+def chain_backward(dt, n):
+    out = [(1.0, 0.0, 0.0)]
+    for _ in range(n):
+        a, b, c = out[-1]
+        a = a / (1 + K1 * dt)
+        b = (b + K1 * dt * a) / (1 + K2 * dt)
+        out.append((a, b, c + K2 * dt * b))
+    return out
+
+
+assert [f"{walk(meeting, (1, 0, 0), 4 / 2 ** i, 5 * 2 ** i)[-1][2]:.4f}" for i in range(5)] == ["0.7484", "0.6993", "0.6771", "0.6667", "0.6617"]
+assert f"{walk(meeting, (1, 0, 0), 0.005, 4000, True)[-1][2]:.4f}" == "0.6567"
+assert f"{walk(meeting, (1, 0, 0), 1, 20, True)[-1][2]:.4f}" == "0.6563"
+
+
+def ph_of_juice(per_acid, extra=0.0, pk=CITRIC, c=C_LEMON):
+    """The pH with per_acid moles of sodium for each mole of acid and extra mol/L of other plus charge."""
+    lo, hi = 0.0, 14.0
+    for _ in range(60):
+        m = (lo + hi) / 2
+        h = 10 ** -m
+        lo, hi = (m, hi) if h + per_acid * c + extra > c * charge(h, pk) + KW / h else (lo, m)
+    return m
+
+
+# 100 g of raw lemon juice: 103 mg K, 6 mg Ca, 6 mg Mg (usdafdc2025, record 167747), taken as 100 mL
+POTASSIUM = 103 / 39.098 / 100                         # mol/L
+OTHERS = 2 * (6 / 40.078 + 6 / 24.305) / 100           # mol/L of plus charge
+assert f"{POTASSIUM:.4f}" == "0.0263" and f"{OTHERS:.4f}" == "0.0079"
+OTHER_SETS = ((2.87, 4.35, 5.68), (2.63, 4.11, 5.34), (3.44, 5.02, 6.55))
+assert [round(ph_of_juice(0, x), 2) for x in (0, POTASSIUM, POTASSIUM + OTHERS)] == [1.79, 2.14, 2.23]
+assert [round(ph_of_juice(2, 0, s), 2) for s in OTHER_SETS] == [5.02, 4.73, 5.79]

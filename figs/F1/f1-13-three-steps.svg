@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.45pt" height="134.72pt" viewBox="0 0 375.45 134.72">
 <!-- figure f1-13-three-steps from figs/F1/f1-13-three-steps.py, function three_steps; fig:num-three-steps -->
-<metadata id="m3-figure">{"name": "f1-13-three-steps", "source": "figs/F1/f1-13-three-steps.py", "function": "three_steps", "labels": ["fig:num-three-steps"], "sha256": "443e2cca60881985f3fe13f3d339ba87395c52d7434759f66c2690440eebedbf", "kind": "graph", "alt": "Three plots of the same falling curve. Left, with k times step equal to 0.5, the points lie a little below the curve. In the middle, with 1.5, they jump over zero and back, minus 0.5, 0.25, and come to rest. Right, with 3, they go to minus 2 and then to 4 and leave the plot."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-three-steps", "source": "figs/F1/f1-13-three-steps.py", "function": "three_steps", "labels": ["fig:num-three-steps"], "sha256": "03bd834a1e44503414dd683b6f1bc0b7186dece7eb740be559633a0cb3f29bac", "kind": "graph", "alt": "Three plots of the same falling curve. Left, with k times step equal to 0.5, the points lie a little below the curve. In the middle, with 1.5, they jump over zero and back, minus 0.5, 0.25, and come to rest. Right, with 3, they go to minus 2 and then to 4 and leave the plot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

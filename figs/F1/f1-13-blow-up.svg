@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="206.95pt" viewBox="0 0 378.1 206.95">
 <!-- figure f1-13-blow-up from figs/F1/f1-13-blow-up.py, function blow_up; fig:num-blow-up -->
-<metadata id="m3-figure">{"name": "f1-13-blow-up", "source": "figs/F1/f1-13-blow-up.py", "function": "blow_up", "labels": ["fig:num-blow-up"], "sha256": "94cc508ff50f66618f06f7bc0ee937b09cb46d0497d5a5e9d5de548c3039388a", "kind": "graph", "alt": "The share that is left, on an axis from minus 10 to 18, against the time from 0 to 0.12 seconds. The true curve falls from 1 to nearly 0 in the first 0.05 seconds. The points of the steps jump from 1 to minus 2, to 4, to minus 8 and to 16."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-blow-up", "source": "figs/F1/f1-13-blow-up.py", "function": "blow_up", "labels": ["fig:num-blow-up"], "sha256": "5267c9c4634dd2eb3bbe06bf0689c778937e2347cc4b9f6207cebd9633303a1e", "kind": "graph", "alt": "The share that is left, on an axis from minus 10 to 18, against the time from 0 to 0.12 seconds. The true curve falls from 1 to nearly 0 in the first 0.05 seconds. The points of the steps jump from 1 to minus 2, to 4, to minus 8 and to 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

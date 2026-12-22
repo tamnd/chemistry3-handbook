@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="200.09pt" viewBox="0 0 378.1 200.09">
 <!-- figure f1-13-n2o5-steps from figs/F1/f1-13-n2o5-steps.py, function n2o5_steps; fig:num-n2o5-steps -->
-<metadata id="m3-figure">{"name": "f1-13-n2o5-steps", "source": "figs/F1/f1-13-n2o5-steps.py", "function": "n2o5_steps", "labels": ["fig:num-n2o5-steps"], "sha256": "73484a510378fc88eedb6c5ef1cf93bd97e4ab6cff8060bfce6a75a35f05a4bb", "kind": "graph", "alt": "The pressure of nitrogen pentoxide that is left, in millimetres of mercury, against the time from 0 to 40 minutes. Sixteen measured points fall from 258 at 3 minutes to 11 at 38 minutes and lie on the curve of the formula. A chain of steps of 2 minutes lies a little below them, by 7 of 95 at 14 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-n2o5-steps", "source": "figs/F1/f1-13-n2o5-steps.py", "function": "n2o5_steps", "labels": ["fig:num-n2o5-steps"], "sha256": "5b33d08805bc6af43dae35d4057fb1dc7fb372a06c8efdb9d0a564b5ed089c3c", "kind": "graph", "alt": "The pressure of nitrogen pentoxide that is left, in millimetres of mercury, against the time from 0 to 40 minutes. Sixteen measured points fall from 258 at 3 minutes to 11 at 38 minutes and lie on the curve of the formula. A chain of steps of 2 minutes lies a little below them, by 7 of 95 at 14 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

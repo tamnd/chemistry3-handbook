@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="185.71pt" viewBox="0 0 378.1 185.71">
 <!-- figure f1-13-three-factors from figs/F1/f1-13-three-factors.py, function three_factors; fig:num-three-factors -->
-<metadata id="m3-figure">{"name": "f1-13-three-factors", "source": "figs/F1/f1-13-three-factors.py", "function": "three_factors", "labels": ["fig:num-three-factors"], "sha256": "a81d2b1dded3d20e3cecd8fa02e10e7f06757d1e2d367f95923d737faec21e8f", "kind": "graph", "alt": "The factor of one step against k times step from 0 to 3.4. The true factor falls from 1 toward 0. The factor of the backward step falls more slowly and stays above 0. The factor of the forward step is a straight line that is 0 at 1, minus 1 at 2, and minus 2 at 3. The region below minus 1 is shaded and marked: here it explodes."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-three-factors", "source": "figs/F1/f1-13-three-factors.py", "function": "three_factors", "labels": ["fig:num-three-factors"], "sha256": "aa04f6eaa261f87da65a45e925f920f36dadd2935108b79462a6cd5d06b0a50e", "kind": "graph", "alt": "The factor of one step against k times step from 0 to 3.4. The true factor falls from 1 toward 0. The factor of the backward step falls more slowly and stays above 0. The factor of the forward step is a straight line that is 0 at 1, minus 1 at 2, and minus 2 at 3. The region below minus 1 is shaded and marked: here it explodes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

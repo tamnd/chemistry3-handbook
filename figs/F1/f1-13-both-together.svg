@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="116.29pt" viewBox="0 0 378.1 116.29">
 <!-- figure f1-13-both-together from figs/F1/f1-13-both-together.py, function both_together; fig:num-both-together -->
-<metadata id="m3-figure">{"name": "f1-13-both-together", "source": "figs/F1/f1-13-both-together.py", "function": "both_together", "labels": ["fig:num-both-together"], "sha256": "45a9f0bbeb157233dc0ca5ddb36c425b50ddfd140f1aa4baf2737c85c4ea3b7a", "kind": "drawing", "alt": "Boxes joined by arrows. An interval with a sign change goes to: jump along the tangent. The question is: does it land inside the interval? If yes, take the point. If no, take the middle. Both go to: test the sign, throw away one part. From there an arrow goes back to the start, until the interval is short enough."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-both-together", "source": "figs/F1/f1-13-both-together.py", "function": "both_together", "labels": ["fig:num-both-together"], "sha256": "25f1d94fd772c360a6cc5ab9d1492a7d8814dc859c7ed7db0a1a735116055b55", "kind": "drawing", "alt": "Boxes joined by arrows. An interval with a sign change goes to: jump along the tangent. The question is: does it land inside the interval? If yes, take the point. If no, take the middle. Both go to: test the sign, throw away one part. From there an arrow goes back to the start, until the interval is short enough."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

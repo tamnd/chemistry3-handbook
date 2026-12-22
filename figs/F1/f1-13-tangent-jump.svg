@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.04pt" height="186.2pt" viewBox="0 0 380.04 186.2">
 <!-- figure f1-13-tangent-jump from figs/F1/f1-13-tangent-jump.py, function tangent_jump; fig:num-tangent-jump -->
-<metadata id="m3-figure">{"name": "f1-13-tangent-jump", "source": "figs/F1/f1-13-tangent-jump.py", "function": "tangent_jump", "labels": ["fig:num-tangent-jump"], "sha256": "464e85f09631342e88eb25e77061ec31ba79fe3bb91622569d8bb4fb8bec3bb4", "kind": "graph", "alt": "A curve that rises ever more steeply and crosses the level line at 1.31. From the point of the curve above 3.00 a straight tangent goes down and meets the level line at 1.78. From the point of the curve above 1.78 a second tangent goes down and meets it at 1.37, close to the root."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-tangent-jump", "source": "figs/F1/f1-13-tangent-jump.py", "function": "tangent_jump", "labels": ["fig:num-tangent-jump"], "sha256": "941e7caf725b319cc196519ec061b8b837a9286d6cfe8076dbea76999fb98536", "kind": "graph", "alt": "A curve that rises ever more steeply and crosses the level line at 1.31. From the point of the curve above 3.00 a straight tangent goes down and meets the level line at 1.78. From the point of the curve above 1.78 a second tangent goes down and meets it at 1.37, close to the root."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

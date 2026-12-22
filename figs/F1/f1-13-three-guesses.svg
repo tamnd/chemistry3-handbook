@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.1pt" viewBox="0 0 378.1 133.1">
 <!-- figure f1-13-three-guesses from figs/F1/f1-13-three-guesses.py, function three_guesses; fig:num-three-guesses -->
-<metadata id="m3-figure">{"name": "f1-13-three-guesses", "source": "figs/F1/f1-13-three-guesses.py", "function": "three_guesses", "labels": ["fig:num-three-guesses"], "sha256": "bbc80c46991329e4ce90d05aafcb5b6c14d3c2b1a65377b7d9e9224fea89e025", "kind": "graph", "alt": "Three graphs of pH against moles of soda for each mole of citric acid, from 0 to 3. In A the curve has three steep steps, at 1, 2 and 3. In B it climbs slowly and has one steep step at 3. In C it is a straight ramp with no step."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-three-guesses", "source": "figs/F1/f1-13-three-guesses.py", "function": "three_guesses", "labels": ["fig:num-three-guesses"], "sha256": "0017a06fbd72d2538eb9c327c4f3633e6c848dd66b683ba92a75d29806edf031", "kind": "graph", "alt": "Three graphs of pH against moles of soda for each mole of citric acid, from 0 to 3. In A the curve has three steep steps, at 1, 2 and 3. In B it climbs slowly and has one steep step at 3. In C it is a straight ramp with no step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="186.71pt" viewBox="0 0 376.57 186.71">
 <!-- figure f1-13-backward from figs/F1/f1-13-backward.py, function backward; fig:num-backward -->
-<metadata id="m3-figure">{"name": "f1-13-backward", "source": "figs/F1/f1-13-backward.py", "function": "backward", "labels": ["fig:num-backward"], "sha256": "89d3df630b26929b241153b62778ac7f70398855ff8076295ea284e798323956", "kind": "graph", "alt": "The share that is left against the time. The curve falls from 1. A forward step uses the steep slope of the start and lands at minus 0.5. A backward step starts at the same place, is flatter, and lands at 0.4. A short piece at the landing place has the same slope as the step."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-backward", "source": "figs/F1/f1-13-backward.py", "function": "backward", "labels": ["fig:num-backward"], "sha256": "b59cf22adb9c84020d37a68cc95004df9058f8fcfeae7c9d0ae10dc36147e355", "kind": "graph", "alt": "The share that is left against the time. The curve falls from 1. A forward step uses the steep slope of the start and lands at minus 0.5. A backward step starts at the same place, is flatter, and lands at 0.4. A short piece at the landing place has the same slope as the step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

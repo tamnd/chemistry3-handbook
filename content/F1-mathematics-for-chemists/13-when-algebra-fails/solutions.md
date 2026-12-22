@@ -35,3 +35,11 @@ title: Solutions
 4. The slow one. If there is only the fast decay, you stop looking after a few hundredths of a second, and ten or twenty short steps are enough. It is stiff only if you want to follow something slow for a long time beside it. The unit is missing too: 100 per second is 6000 per minute, and the reaction is the same.
 5. The equation is $y_\text{new} + y_\text{new}^2 = 1$. Its positive root is $(\sqrt{5} - 1)/2 = 0.618$. The formula gives 0.5, so the backward step lands too high, as in @fig:num-three-factors.
 :::
+
+::: answer chk:can-you-trust-it
+1. (a) Half the step. (b) The sum. The known case finds it too. (c) Not the sum and not half the step, because the program does its work well with a wrong constant. The known case does not find it either, if you put the same 0.51 into the formula. Only somebody who reads the constant again, or who does it all in a second way from the source, will see it.
+2. The changes are $-0.040$ and $-0.020$, so they halve, and what still follows is about $-0.020$. The best answer is 2.400. In the second case the changes are $-0.040$ and $-0.039$. They do not get smaller as they should. Do not trust any of the three, and look for a fault.
+3. The amount of A and C together, and the amount of B and C together. Each C holds one A and one B.
+4. Set the second and the third constant to zero, or to something tiny. Then only one proton can leave, and you can compare with ethanoic acid in @ex:num-acetic. You can also give it an acid with three far constants and look at the places where the pH must lie in the middle between two of them.
+5. The rule can be wrong, or a constant. Something can be missing in the model. The rounding of so many steps can add up. The short step answers only one question.
+:::

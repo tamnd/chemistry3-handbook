@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="181.35pt" viewBox="0 0 378.1 181.35">
 <!-- figure f1-13-heun from figs/F1/f1-13-heun.py, function heun_step; fig:num-heun -->
-<metadata id="m3-figure">{"name": "f1-13-heun", "source": "figs/F1/f1-13-heun.py", "function": "heun_step", "labels": ["fig:num-heun"], "sha256": "19e69fb705cd8718c0b0fda07d3e9c213ebe3d41ee4da136637547e7dad2edac", "kind": "graph", "alt": "The same curve and the same step of 5 minutes. A first try with the slope of the start lands at 0.55, below the curve. At this place a short piece shows the new slope, which is flatter. A line with the mean of the two slopes starts again at 1 and lands at 0.651, close to the curve at 0.638."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-heun", "source": "figs/F1/f1-13-heun.py", "function": "heun_step", "labels": ["fig:num-heun"], "sha256": "d144b170727c4d3cabb60a1392047019489d46d014657b25eee89aa64f2edf4c", "kind": "graph", "alt": "The same curve and the same step of 5 minutes. A first try with the slope of the start lands at 0.55, below the curve. At this place a short piece shows the new slope, which is flatter. A line with the mean of the two slopes starts again at 1 and lands at 0.651, close to the curve at 0.638."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

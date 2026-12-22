@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="120.74pt" viewBox="0 0 378.1 120.74">
 <!-- figure f1-13-hare-and-tortoise from figs/F1/f1-13-hare-and-tortoise.py, function hare_and_tortoise; fig:num-hare-and-tortoise -->
-<metadata id="m3-figure">{"name": "f1-13-hare-and-tortoise", "source": "figs/F1/f1-13-hare-and-tortoise.py", "function": "hare_and_tortoise", "labels": ["fig:num-hare-and-tortoise"], "sha256": "3706e45e4375267df5390c63658d1293e035beff447107caaf715b479c4b0e97", "kind": "drawing", "alt": "A scale of times with equal factors, from one second to one year. Bars show the lifetimes in one mechanism: OH radicals live for seconds, peroxy radicals for minutes, other pieces of the molecule propene for hours, and carbon monoxide for weeks or more."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-hare-and-tortoise", "source": "figs/F1/f1-13-hare-and-tortoise.py", "function": "hare_and_tortoise", "labels": ["fig:num-hare-and-tortoise"], "sha256": "91d3a1b01e2d9efb835b02683b1f135f45e771fc7f9dc0b60ae3dcc3c94749b3", "kind": "drawing", "alt": "A scale of times with equal factors, from one second to one year. Bars show the lifetimes in one mechanism: OH radicals live for seconds, peroxy radicals for minutes, other pieces of the molecule propene for hours, and carbon monoxide for weeks or more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

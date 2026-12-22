@@ -150,7 +150,7 @@ Lemon juice with two moles of soda for each mole of acid. (a) The strip shows pH
 100 mL of the juice hold $0.100 \times 0.25 = \qty{0.025}{mol}$ of citric acid. Baking soda is sodium hydrogencarbonate, $\ce{NaHCO3}$, with 84.0 g/mol. One mole of soda for each mole of acid is therefore $0.025 \times 84.0 = \qty{2.1}{g}$, and the pH goes to 3.7. Two moles are 4.2 g, and the pH goes to 5.0. For all three protons the juice needs 6.3 g. The last number of the table, 9.54, is for a solution that has lost all of its $\ce{CO2}$. In a real glass some stays dissolved, and it keeps the pH lower.
 :::
 
-There is still a stain on this table. It says 1.79 for the juice without soda. A list of measured values gives 2.0 to 2.6 for lemon juice [@fda2007]. The halving is not to blame, because more guesses do not move the 1.79. Something is wrong all the same, and it is not the arithmetic. What did we forget to put on the scales? Look at the glass once more, and keep your guess for Section 13.5.
+There is still a stain on this table. It says 1.79 for the juice without soda. A list of measured values gives 2.0 to 2.6 for lemon juice [@fda2007]. The halving is not to blame, because more guesses do not move the 1.79. Something is wrong all the same, and it is not the arithmetic. What did we forget to put on the scales? Look at the glass once more, and keep your guess for @sec:num-potassium.
 
 ::: check chk:too-high-or-too-low
 1. For ethanoic acid with 0.10 mol/L somebody tests pH 3.5 and finds plus 0.00032 and minus 0.0052, in mol/L. Is the pH higher or lower than 3.5?

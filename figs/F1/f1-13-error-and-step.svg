@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="177.13pt" viewBox="0 0 378.1 177.13">
 <!-- figure f1-13-error-and-step from figs/F1/f1-13-error-and-step.py, function error_and_step; fig:num-error-and-step -->
-<metadata id="m3-figure">{"name": "f1-13-error-and-step", "source": "figs/F1/f1-13-error-and-step.py", "function": "error_and_step", "labels": ["fig:num-error-and-step"], "sha256": "ecc6fcffe907428a7f338302e8c92a49c091c912e1e98a0929210993e56722c8", "kind": "graph", "alt": "The error on a scale with powers of ten, from one thousand-millionth to one tenth, against the length of the step, also with equal ratios, 0.25 to 2 minutes. Three straight rows of points. The method of Euler is on top and falls slowly to the left, by 2 for each halving. The method of Heun falls by 4. The method with four slopes lies far below and falls by 16."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-error-and-step", "source": "figs/F1/f1-13-error-and-step.py", "function": "error_and_step", "labels": ["fig:num-error-and-step"], "sha256": "3627aab87fae15a22950795da20e12d962222571ed3a89978fc3fa4b2c92aeb3", "kind": "graph", "alt": "The error on a scale with powers of ten, from one thousand-millionth to one tenth, against the length of the step, also with equal ratios, 0.25 to 2 minutes. Three straight rows of points. The method of Euler is on top and falls slowly to the left, by 2 for each halving. The method of Heun falls by 4. The method with four slopes lies far below and falls by 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

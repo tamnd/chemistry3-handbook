@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.56pt" height="167.56pt" viewBox="0 0 325.56 167.56">
 <!-- figure f1-13-shares from figs/F1/f1-13-shares.py, function shares; fig:num-shares -->
-<metadata id="m3-figure">{"name": "f1-13-shares", "source": "figs/F1/f1-13-shares.py", "function": "shares", "labels": ["fig:num-shares"], "sha256": "6217dcd10b2f11cba46d3ab55301fd975bcde40aa9f89a93fa613b6e4f9a1c06", "kind": "graph", "alt": "Shares of the four forms of citric acid against pH from 0 to 8. The whole acid falls from 1 around pH 3. The ion with one charge has its top of 0.72 at pH 3.7, the ion with two charges its top of 0.69 at pH 5.0, and the ion with three charges rises around pH 5.7. The curves overlap everywhere between pH 2 and 7."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-shares", "source": "figs/F1/f1-13-shares.py", "function": "shares", "labels": ["fig:num-shares"], "sha256": "0638321124ca12fd5bde2731ff3d8bfe74836e00596d01b3541755ca9ae77b3a", "kind": "graph", "alt": "Shares of the four forms of citric acid against pH from 0 to 8. The whole acid falls from 1 around pH 3. The ion with one charge has its top of 0.72 at pH 3.7, the ion with two charges its top of 0.69 at pH 5.0, and the ion with three charges rises around pH 5.7. The curves overlap everywhere between pH 2 and 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

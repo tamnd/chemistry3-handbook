@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.23pt" height="160.07pt" viewBox="0 0 378.23 160.07">
 <!-- figure f1-13-no-steps from figs/F1/f1-13-no-steps.py, function no_steps; fig:num-no-steps -->
-<metadata id="m3-figure">{"name": "f1-13-no-steps", "source": "figs/F1/f1-13-no-steps.py", "function": "no_steps", "labels": ["fig:num-no-steps"], "sha256": "f40567df3011338fffc6d2014a5ac1dc7c0b0b548c760ac0d16c1f701de9754a", "kind": "graph", "alt": "The pH against moles of sodium for each mole of citric acid, from 0 to 3. The curve of citric acid climbs evenly from 1.8 through the points 2.92, 3.67, 4.37, 5.03 and 5.73 and shoots up to 9.54 only at 3. A dashed curve of an invented acid with constants that lie four units apart has clear steps at 1 and at 2 and none at 3."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-no-steps", "source": "figs/F1/f1-13-no-steps.py", "function": "no_steps", "labels": ["fig:num-no-steps"], "sha256": "f8c708e995b9298b308afb7826b144597e9f3a406920611dcab8682c6e0e9710", "kind": "graph", "alt": "The pH against moles of sodium for each mole of citric acid, from 0 to 3. The curve of citric acid climbs evenly from 1.8 through the points 2.92, 3.67, 4.37, 5.03 and 5.73 and shoots up to 9.54 only at 3. A dashed curve of an invented acid with constants that lie four units apart has clear steps at 1 and at 2 and none at 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
