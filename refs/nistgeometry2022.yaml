@@ -1,0 +1,10 @@
+key: nistgeometry2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental geometries and dipole moments"
+publisher: NIST
+year: 2022
+doi: 10.18434/T47C7Z
+url: https://cccbdb.nist.gov/
+accessed: 2026-12-22
+open: true
+note: One page for each small molecule, with its measured bond lengths, angles and dipole moment, and the paper that each number comes from.
