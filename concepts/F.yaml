@@ -256,6 +256,13 @@
     en: [risk assessments]
   home: F2/01-what-could-go-wrong/02-hazard-and-risk
   prerequisites: [hazard, exposure]
+- id: layers-of-protection
+  term:
+    en: layers of protection
+  forms:
+    en: [layer of protection]
+  home: F2/01-what-could-go-wrong/04-no-single-cause
+  prerequisites: [risk-assessment]
 - id: ghs-pictogram
   term:
     en: GHS pictogram

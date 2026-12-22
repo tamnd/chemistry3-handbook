@@ -1,0 +1,44 @@
+# F2, chapter 1. Slices with holes: on each of the 365 days of a year a slice is open in the way of the arrow or shut, by chance and by itself.
+# The still picture is figs/F2/f2-01-slices-with-names.py. The chance numbers are fixed, so each reader sees the same year.
+inputs:
+  - key: slices
+    label: {en: "Number of slices", vi: "Số lát"}
+    min: 1
+    max: 6
+    step: 1
+    start: 6
+  - key: open
+    label: {en: "Days on which a slice is open", vi: "Tỉ lệ ngày mà một lát bị hở"}
+    unit: "%"
+    min: 10
+    max: 80
+    step: 10
+    start: 50
+  - key: day
+    label: {en: "Day of the year", vi: "Ngày trong năm"}
+    min: 1
+    max: 365
+    step: 1
+    start: 3
+readout:
+  - key: through
+    label: {en: "Days of this year on which the arrow gets through", vi: "Số ngày trong năm mà mũi tên lọt qua"}
+    digits: 0
+  - key: expect
+    label: {en: "Expected from the sum", vi: "Số ngày tính được"}
+    digits: 1
+say:
+  held:
+    en: "Today a slice holds. The dark lines below are the days on which none did."
+    vi: "Hôm nay có một lát chặn lại. Các vạch đậm bên dưới là những ngày không lát nào chặn được."
+  through:
+    en: "Today all the holes stand in one line."
+    vi: "Hôm nay mọi lỗ hổng nằm thẳng hàng."
+# By hand: with one slice in two open, six slices let 365/2^6 = 5.7 days pass, and two let 365/4 = 91.25 pass. The count of the year is by the program.
+checks:
+  - in: {slices: 6, open: 50, day: 3}
+    out: {through: 4, expect: 5.703125, say: held}
+  - in: {slices: 6, open: 50, day: 15}
+    out: {through: 4, expect: 5.703125, say: through}
+  - in: {slices: 2, open: 50, day: 1}
+    out: {through: 93, expect: 91.25, say: held}

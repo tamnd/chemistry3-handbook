@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="96.26pt" viewBox="0 0 378.07 96.26">
 <!-- figure f2-01-same-knife-three-places from figs/F2/f2-01-same-knife-three-places.py, function same_knife; fig:rsk-same-knife -->
-<metadata id="m3-figure">{"name": "f2-01-same-knife-three-places", "source": "figs/F2/f2-01-same-knife-three-places.py", "function": "same_knife", "labels": ["fig:rsk-same-knife"], "sha256": "77585c355d18cb8440ec253d979ddb61e33cb0b332c153596b5f343b4754b466", "kind": "drawing", "alt": "One knife three times. A: it stands in a wooden block, only the handle is out. B: a hand holds it and cuts a carrot on a board, and the other hand is near the blade. C: it lies in a bowl with foam on the water, and a hand reaches into the foam."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-same-knife-three-places", "source": "figs/F2/f2-01-same-knife-three-places.py", "function": "same_knife", "labels": ["fig:rsk-same-knife"], "sha256": "56be33352b5ec2001c628a08f2c05bfd9f0fa4f055c57db31f7fa1c2b0d2a848", "kind": "drawing", "alt": "One knife three times. A: it stands in a wooden block, only the handle is out. B: a hand holds it and cuts a carrot on a board, and the other hand is near the blade. C: it lies in a bowl with foam on the water, and a hand reaches into the foam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
