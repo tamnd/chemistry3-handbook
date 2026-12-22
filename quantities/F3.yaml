@@ -192,6 +192,16 @@
   dim: 1
   unit: 1
   home: F3/09-a-line-through-points
+- symbol: S_{xy}
+  name: sum of the products of y with the distance of x from its mean
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
+- symbol: C
+  name: height of a straight line at the mean of x
+  dim: 1
+  unit: 1
+  home: F3/09-a-line-through-points
 - symbol: d
   name: residual of a point
   dim: 1

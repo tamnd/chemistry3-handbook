@@ -1,0 +1,7 @@
+title: A Line through Points
+budget: 42
+concepts: [least-squares, residual]
+figures: [f3-09-opening, f3-09-clock-points, f3-09-three-lines, f3-09-why-vertical, f3-09-squares-on-a-line, f3-09-sum-against-slope, f3-09-move-to-the-middle, f3-09-rectangles-and-squares, f3-09-through-the-mean-point]
+sims: []
+data: [tn1900-so2]
+sources: [possolo2015, kerr2019, casey2015]

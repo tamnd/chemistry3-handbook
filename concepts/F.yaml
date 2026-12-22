@@ -480,21 +480,21 @@
 - id: least-squares
   term:
     en: least squares
-  home: F3/09-a-line-through-points
+  home: F3/09-a-line-through-points/01-what-best-means
   prerequisites: []
 - id: residual
   term:
     en: residual
   forms:
     en: [residuals]
-  home: F3/09-a-line-through-points
+  home: F3/09-a-line-through-points/01-what-best-means
   prerequisites: [least-squares]
 - id: coefficient-of-determination
   term:
     en: coefficient of determination
   forms:
     en: [coefficients of determination]
-  home: F3/09-a-line-through-points
+  home: F3/09-a-line-through-points/06-what-r-squared-says
   prerequisites: [residual]
 - id: outlier
   term:

@@ -1,0 +1,42 @@
+# F3, chapter 9. Five points, a line that the reader turns and lifts, and a square on each residual. The points are the five
+# mean times of the vitamin C clock (Kerr and others 2019, Table 1), rounded to whole numbers: x in mg, y in s. The height is
+# that of the line at the mean of the x, 91.8. The still picture is figs/F3/f3-09-squares-on-a-line.py.
+inputs:
+  - key: slope
+    label: {en: "Slope of the line, in seconds for each milligram", vi: "Độ dốc của đường thẳng, giây trên mỗi miligam"}
+    min: 1.0
+    max: 2.0
+    step: 0.05
+    start: 1.65
+  - key: height
+    label: {en: "Height of the line at the mean of the x, in seconds", vi: "Độ cao của đường thẳng tại trung bình của x, tính bằng giây"}
+    min: 100
+    max: 150
+    step: 5
+    start: 125
+readout:
+  - key: sum
+    label: {en: "Sum of squares", vi: "Tổng các bình phương"}
+    unit: "s²"
+    digits: 0
+say:
+  low:
+    en: "This is the smallest sum that these steps can reach. The best line of all has 223."
+    vi: "Đây là tổng nhỏ nhất mà các bước này đạt được. Đường tốt nhất có tổng 223."
+  near:
+    en: "The squares are small, but one of the two numbers can still be better."
+    vi: "Các hình vuông đã nhỏ, nhưng một trong hai con số vẫn có thể tốt hơn."
+  far:
+    en: "The sum is {times} times the smallest one. Turn the line or lift it."
+    vi: "Tổng gấp {times} lần tổng nhỏ nhất. Hãy xoay hoặc nâng đường thẳng."
+# By hand: the sum is 223.0 + 5 (C - 125.2)^2 + 9862.8 (B - 1.44353)^2.
+# (1.45, 125): 223.0 + 0.2 + 0.4 = 223.7.  (1.65, 125): 223.0 + 0.2 + 420.5 = 643.7.  (1.45, 135): 223.0 + 480.2 + 0.4 = 703.7.
+checks:
+  - in: {slope: 1.45, height: 125}
+    out: {sum: 223.657, say: low}
+  - in: {slope: 1.65, height: 125}
+    out: {sum: 643.713, say: far}
+  - in: {slope: 1.45, height: 135}
+    out: {sum: 703.657, say: far}
+  - in: {slope: 1.5, height: 125}
+    out: {sum: 254.7, say: near}
