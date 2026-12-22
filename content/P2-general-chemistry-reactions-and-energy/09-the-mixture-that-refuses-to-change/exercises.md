@@ -20,7 +20,7 @@ Which of these five are buffers? The amounts are in millimoles, in 100 mL of wat
 5. 4 of $\ce{CH3COONa}$ and 9 of $\ce{HCl}$
 :::
 
-::: exercise exr:buf-draw-base {level=1 kind=estimation}
+::: exercise exr:buf-draw-base {level=1 kind=estimation views=true}
 Draw a box with 8 molecules $\ce{HA}$ and 4 ions $\ce{A-}$. Leave out the water and the sodium ions. Now 3 hydroxide ions come in. Draw the box again. Then start from the first box once more, and let 10 hydroxide ions come. What do you draw now? For the first two boxes, say how far the pH is from the $\mathrm{p}K_\mathrm{a}$.
 :::
 
@@ -44,7 +44,7 @@ A litre of water holds \qty{0.100}{mol} of $\ce{NaH2PO4}$. How many grams of sod
 Vinegar has \qty{0.83}{mol/L} of ethanoic acid, and baking soda is $\ce{NaHCO3}$ with \qty{84.01}{g/mol}. How many grams of baking soda turn 100 mL of vinegar into a buffer with pH 5.00, if all the carbon dioxide leaves? How many litres of gas is that, with \qty{24.8}{L/mol} at 25 °C and 1 bar? The sum also tells you why such a mixture must never be made in a closed bottle. How?
 :::
 
-::: exercise exr:buf-match {level=2 kind=data}
+::: exercise exr:buf-match {level=2 kind=data views=true}
 @fig:buf-problem-match has three titration curves, and three boxes that show what is left when half of the acid is gone. Which box belongs to which curve? One of the three acids cannot be titrated well with a dye. Which one, and how do you see it?
 :::
 
