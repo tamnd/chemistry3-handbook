@@ -1,0 +1,1 @@
+- Safety: An old CD or DVD may be used in a home lab from high school on, one piece and only whole. Nobody cuts, breaks or peels it, and no light of the sun or of a laser falls on it. The diffraction film stays the first choice.

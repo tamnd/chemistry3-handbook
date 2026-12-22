@@ -342,6 +342,16 @@ diffraction-film:
   buy: {en: "a shop for teaching materials", vi: "cửa hàng thiết bị dạy học"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "Never look at the sun through it."
+old-disc:
+  name: {en: "old disc (CD or DVD)", vi: "đĩa CD hoặc DVD cũ"}
+  words: {en: ["old disc", "old discs", "disc", "CD", "DVD"], vi: ["đĩa cũ", "đĩa CD", "đĩa DVD"]}
+  kit: light
+  limits:
+    high: {amount: 1 piece}
+  adult: true
+  buy: {en: "a drawer at home", vi: "ngăn kéo ở nhà"}
+  disposal: {en: "keep it for the next lab, or the waste bin, whole", vi: "giữ lại cho lần sau, hoặc bỏ nguyên chiếc vào thùng rác"}
+  note: "Only whole, and only when there is no diffraction grating film. Nobody cuts, breaks or peels it, because a broken disc has sharp edges. A disc with a crack is not used. Never let the light of the sun or of a laser fall on it, because it throws the light back like a mirror."
 
 # The electric kit: high and up
 
