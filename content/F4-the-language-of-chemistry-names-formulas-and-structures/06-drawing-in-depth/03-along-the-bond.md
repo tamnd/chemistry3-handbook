@@ -54,7 +54,7 @@ For butane the hands are not equal, because one hand at each end is a $\ce{CH3}$
 Four positions of butane, seen along the middle bond. The two ends are in colour. From 180° on, the same pictures come back with left and right exchanged.
 :::
 
-All these are one substance. The bond turns by itself all the time, and no bottle holds only the *anti* form. Chemists call each of the shapes a conformation. Which one the molecules prefer, and what it costs to turn, is the matter of Chapter 5 of O1. Here you learn to draw them and to measure them.
+All these are one substance. The bond turns by itself all the time, and no bottle holds only the *anti* form. Chemists call each of the shapes a conformation. Which one the molecules prefer, and what it costs to turn, is the matter of Volume O1, Chapter 5. Here you learn to draw them and to measure them.
 
 ## How far apart are the ends? {#sec:dep-ends}
 

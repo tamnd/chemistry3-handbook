@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.84pt" height="183.83pt" viewBox="0 0 317.84 183.83">
 <!-- figure f3-05-opening from figs/F3/f3-05-opening.py, function opening; fig:bud-opening -->
-<metadata id="m3-figure">{"name": "f3-05-opening", "source": "figs/F3/f3-05-opening.py", "function": "opening", "labels": ["fig:bud-opening"], "sha256": "43ddc667a28eef3a2209ae1ae8dd521932d534b7b0c6c1c69a7b7c046ade8f41", "kind": "story", "alt": "Left, a syringe above a cup on a kitchen scale; the display shows 50.7 grams after five fills of 10 millilitres. Right, an axis of density from 0.99 to 1.02 grams in a millilitre with two points: 0.998 from the table and 1.015 from the kitchen, 1.7 percent apart."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-opening", "source": "figs/F3/f3-05-opening.py", "function": "opening", "labels": ["fig:bud-opening"], "sha256": "f4ba358a842fad236ee27f37d31c4799d4d98ee5ce46c3564663608e9d8ffb4b", "kind": "story", "alt": "Left, a syringe above a cup on a kitchen scale; the display shows 50.7 grams after five fills of 10 millilitres. Right, an axis of density from 0.99 to 1.02 grams in a millilitre with two points: 0.998 from the table and 1.015 from the kitchen, 1.7 percent apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

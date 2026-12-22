@@ -64,7 +64,7 @@ Open the box, as in @fig:bud-human-error-opened. There is always something else 
 What may be hidden in "human error" when somebody fills a syringe of 10 mL. Each thing has a name, a size in percent of one fill, and a direction or none.
 :::
 
-You read the line half a mark too high, and that is 0.1 mL or 1 percent of one fill. A bubble 5 mm wide sits under the plunger. It takes the place of 0.065 mL of water, 0.7 percent, and always in the same direction. One drop hangs at the tip and does not fall: 0.05 mL, 0.5 percent. Each of these has a name and a size, and for each you can think of a test or of a better way to work.
+Your syringe has a mark every 0.2 mL, and you read the line half a mark too high. That is 0.1 mL, or 1 percent of one fill. A bubble 5 mm wide sits under the plunger. It takes the place of 0.065 mL of water, 0.7 percent, and always in the same direction. One drop hangs at the tip and does not fall: 0.05 mL, 0.5 percent. Each of these has a name and a size, and for each you can think of a test or of a better way to work.
 
 There is one more thing in the box. You lost count and gave only four fills. That is 20 percent of the whole, and it does not belong in a budget. It is a mistake in the sense of @def:val-error. A budget is a list of doubts about work that was done as described. The guide to uncertainty says the same about blunders: measures of uncertainty are not meant to account for them [@jcgm2008, 3.4.7]. Against a mistake you do the work again.
 

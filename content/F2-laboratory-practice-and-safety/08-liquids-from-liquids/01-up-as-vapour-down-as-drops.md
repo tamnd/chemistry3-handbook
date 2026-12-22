@@ -92,7 +92,7 @@ The same volume, and not even a fifth of the heat. The molecules of acetone are 
 
 ## When both of them boil {#sec:dis-two-liquids}
 
-Now the hard case. Two liquids are mixed, one boils at 80 °C and the other at 111 °C. You heat the mixture. What comes over first?
+Now the hard case. Two liquids are mixed, one boils at 80 °C and the other at 111 °C. A laboratory heats the mixture in its distillation. What comes over first?
 
 Nearly everybody says: the one that boils at 80 °C, and when it is finished, the other one. It sounds like a queue. Look at what Sydney Young measured with 100 g of benzene and 100 g of toluene, on the right in @fig:dis-two-flat-lines. Benzene was a common solvent in his days. Today it is known to cause cancer, and no school uses it.
 

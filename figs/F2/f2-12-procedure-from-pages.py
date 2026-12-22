@@ -5,7 +5,7 @@ from _f2_12 import ASK, OK, hand, page, said, title
 from chb.figlib import FULL, figure, tint
 
 HIGH = 5.6
-PAGES = [("p. 23", "14 April", ["a filter leaks", "0.6 g missing"], "fold the paper well"), ("p. 31", "5 May", ["sand on the paper:", "87 min of dripping"], "let the sand settle"),
+PAGES = [("p. 23", "from 14 April", ["a filter leaks", "0.6 g missing"], "fold the paper well"), ("p. 31", "5 May", ["sand on the paper:", "87 min of dripping"], "let the sand settle"),
          ("p. 38", "12 May", ["sand stays in the cup:", "14 min, 0.2 g missing"], "it works; tried twice")]
 
 

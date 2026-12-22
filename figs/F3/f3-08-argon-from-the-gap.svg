@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.03pt" height="98.7pt" viewBox="0 0 278.03 98.7">
 <!-- figure f3-08-argon-from-the-gap from figs/F3/f3-08-argon-from-the-gap.py, function argon_from_the_gap; fig:two-argon-from-the-gap -->
-<metadata id="m3-figure">{"name": "f3-08-argon-from-the-gap", "source": "figs/F3/f3-08-argon-from-the-gap.py", "function": "argon_from_the_gap", "labels": ["fig:two-argon-from-the-gap"], "sha256": "d3dba3527b379aec324099710e0e3ed378443f31f5d50ab714698b6510f774eb", "kind": "graph", "alt": "An axis from 1.00 to 1.25 percent of argon. The value from the weighings is 1.09 with a bar of 0.05 to each side. The value of dry air without oxygen is 1.18, to the right of the bar."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-argon-from-the-gap", "source": "figs/F3/f3-08-argon-from-the-gap.py", "function": "argon_from_the_gap", "labels": ["fig:two-argon-from-the-gap"], "sha256": "fa98fbdbf7f325bcf3ef3f49f9d516eb1ac0ad8d27dd2c79536c4d54cc6950e4", "kind": "graph", "alt": "An axis from 1.00 to 1.25 percent of argon. The value from the weighings is 1.09 with a bar of 0.05 to each side. The value of dry air without oxygen is 1.18, to the right of the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

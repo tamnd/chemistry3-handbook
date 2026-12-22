@@ -82,7 +82,7 @@ Read each one from the outside. The number after the closing bracket is the numb
 The purple salt and the words for its parts. The round brackets inside do their old work: they count whole ammonia molecules.
 :::
 
-Two kinds of brackets now stand side by side. The round one, as in Chapter 3, says that a small number counts a whole group. The square one says who belongs together. In volume P2 a pair of square brackets means a concentration, and that is a third use. A bracket with a metal in it is in most cases a complex.
+Two kinds of brackets now stand side by side. The round one, as in Chapter 3, says that a small number counts a whole group. The square one says who belongs together. In Volume P2 a pair of square brackets means a concentration, and that is a third use. A bracket with a metal in it is in most cases a complex.
 
 The charge follows from the salt. $\ce{[CoCl2(NH3)4]Cl}$ has one $\ce{Cl-}$ outside, so the ion in the brackets has the charge +1. In the purple salt it is +2, and in the orange one +3. The cobalt itself is the same in all three. Only the chlorines inside have used up a part of its charge.
 

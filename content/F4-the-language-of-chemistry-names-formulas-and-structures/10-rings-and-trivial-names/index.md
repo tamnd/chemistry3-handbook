@@ -12,7 +12,7 @@ Three smaller bottles stand beside the tin. They are for the test room, where ne
 
 You know a cousin of the third bottle from the wardrobe. Many mothballs are made of 1,4-dichlorobenzene, and older packets call it *para*. Both names say the same thing about two chlorine atoms on a ring. At the end of the first section you can translate one into the other.
 
-There is more on that shelf than letters, though. "Toluene" has no methyl in it and no benzene. It comes from the name of a town. Nobody can take it to pieces like a systematic name, and yet chemists write it every day, in papers and on bottles. Is that carelessness? Which old names are still good to use, and how can you find out what one means if nobody tells you?
+There is more on that shelf than letters, though. "Toluene" has no methyl in it and no benzene. It comes from the name of a town. Nobody can take it to pieces like a systematic name, and yet chemists write it every day, in papers and on bottles. Is that carelessness? Chapter 1 called such a name trivial, and this chapter also says "old name". Which old names are still good to use, and how can you find out what one means if nobody tells you?
 
 ## Goals
 

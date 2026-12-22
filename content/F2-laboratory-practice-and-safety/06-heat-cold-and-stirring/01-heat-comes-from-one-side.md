@@ -7,7 +7,7 @@ A hot plate has a dial with numbers on it, and the dial says 100. A flask with w
 You cannot know. The number belongs to the plate, or to a sensor somewhere under its surface. Between the sensor and the middle of the liquid the heat has to pass through the top of the plate, a thin gap of air, the glass and a layer of water that hardly moves. It only flows if each of these is hotter on one side than on the other. So a flask on a plate does not have one temperature. It has many, and the highest is where you do not look: outside, at the ground. @fig:bat-one-flask-five-temperatures shows five of them.
 
 ::: figure fig:bat-one-flask-five-temperatures {fig=f2-06-one-flask-five-temperatures width=1}
-Five places of one flask on a bare plate that gives it 300 W. The two numbers for the glass come from the example below. The plate has to be hotter than the outside of the glass, and by how much, nobody can say without measuring.
+Five places of one flask on a bare plate that gives it 300 W. The two numbers for the glass come from the example below, which counts with a flat ground of 50 cm². The plate has to be hotter than the outside of the glass, and by how much, nobody can say without measuring.
 :::
 
 ## A hundred degrees in two millimetres {#sec:bat-through-the-glass}
@@ -92,9 +92,9 @@ At a medical school in New York somebody wanted an oil bath at 100 °C. The prob
 
 The report tells of no injury. Somebody put an aluminium can over the dish, and without air the fire went out. The extinguisher had made it worse, because its jet spread the burning oil inside the hood.
 
-Read the story once more and look for the mistake. No part was broken. The plate worked, and the probe worked. But the probe was in the wrong place, ten centimetres away from the right one, and for ten minutes nobody looked. The university wrote down what would have helped [@weill2018]. The plate should switch off by itself when its probe is not in the bath. The oil should have a flash point at least 50 °C above the working temperature. And whoever does this for the first time does it with somebody who knows the set-up.
+Read the story once more and look for the mistake. No part was broken. The plate worked, and the probe worked. But the probe lay on top of the dish and not in the oil, and for ten minutes or more nobody noticed. The university wrote down what would have helped [@weill2018]. The plate should switch off by itself when its probe is not in the bath. The oil should have a flash point at least 50 °C above the working temperature. And whoever does this for the first time does it with somebody who knows the set-up.
 
-There is a second report, from Berkeley in 2013. A borrowed plate of an older type had a dial that could turn past "off" to the highest step, and there it stood when everybody thought that the plate was off. Half an hour later the oil burned. A person who poured a freezing cold liquid on the hot oil got burns on the hands and the face, because it boiled at once and threw the oil out of the dish [@berkeley2013]. Water does the same in hot oil. For an oil fire a laboratory has a lid, an extinguisher of the right kind, an alarm and a way out, and all four are found *before* the plate goes on.
+There is a second report, from Berkeley in 2013. A borrowed plate of an older type had a dial that could turn past "off" to the highest step, and there it stood when the researcher thought that the plate was off. Half an hour later the oil burned. A person who poured a freezing cold liquid on the hot oil got burns on the hands and the face, because it boiled at once and threw the oil out of the dish [@berkeley2013]. Water does the same in hot oil. For an oil fire a laboratory has a lid, an extinguisher of the right kind, an alarm and a way out, and all four are found *before* the plate goes on.
 
 ## No flame, and still a fire {#sec:bat-no-flame}
 

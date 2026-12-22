@@ -1,0 +1,46 @@
+# F1, chapter 1. A product of powers of a way x (in m) and of a diffusion coefficient D (in m²/s). The reader sets the two powers
+# and looks for a time: the metre must go, and one second must stay on top. The still picture is figs/F1/f1-01-match-powers.py.
+inputs:
+  - key: a
+    label: {en: "Power of the way x", vi: "Số mũ của quãng đường x"}
+    min: -3
+    max: 3
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Power of D", vi: "Số mũ của D"}
+    min: -2
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: metre
+    label: {en: "Power of the metre", vi: "Số mũ của mét"}
+    digits: 0
+  - key: second
+    label: {en: "Power of the second", vi: "Số mũ của giây"}
+    digits: 0
+say:
+  time:
+    en: "The metres have left and one second is on top. This product is a time."
+    vi: "Mét đã mất và còn một giây ở trên. Tích này là một thời gian."
+  metre:
+    en: "One second is on top, but the metres have not left."
+    vi: "Có một giây ở trên, nhưng mét chưa mất."
+  second:
+    en: "The metres have left, but the power of the second is not 1."
+    vi: "Mét đã mất, nhưng số mũ của giây không bằng 1."
+  both:
+    en: "Neither the metre nor the second is right."
+    vi: "Cả mét lẫn giây đều chưa đúng."
+checks:
+  - in: {a: 2, b: -1}
+    out: {metre: 0, second: 1, say: time}
+  - in: {a: 1, b: 1}
+    out: {metre: 3, second: -1, say: both}
+  - in: {a: 1, b: -1}
+    out: {metre: -1, second: 1, say: metre}
+  - in: {a: -2, b: 1}
+    out: {metre: 0, second: -1, say: second}
+  - in: {a: 3, b: 2}
+    out: {metre: 7, second: -2, say: both}

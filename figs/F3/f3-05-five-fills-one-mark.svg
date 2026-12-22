@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.78pt" height="132.3pt" viewBox="0 0 354.78 132.3">
 <!-- figure f3-05-five-fills-one-mark from figs/F3/f3-05-five-fills-one-mark.py, function five_fills_one_mark; fig:bud-five-fills-one-mark -->
-<metadata id="m3-figure">{"name": "f3-05-five-fills-one-mark", "source": "figs/F3/f3-05-five-fills-one-mark.py", "function": "five_fills_one_mark", "labels": ["fig:bud-five-fills-one-mark"], "sha256": "b2172f72352026131f3b1b79df9171cb215521ad3e2bfc84ca16c4f71d15b78a", "kind": "graph", "alt": "Two panels with five points each, the volume of a fill against its number. In the first the points lie round the dashed line of 10 millilitres. In the second they lie in the same pattern round 10.2, all higher by 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-five-fills-one-mark", "source": "figs/F3/f3-05-five-fills-one-mark.py", "function": "five_fills_one_mark", "labels": ["fig:bud-five-fills-one-mark"], "sha256": "45fa28065a2aa7e44d969e4f3bb85af6ce7d75a4918f3884c9c11cc744620090", "kind": "graph", "alt": "Two panels with five points each, the volume of a fill against its number. In the first the points lie round the dashed line of 10 millilitres. In the second they lie in the same pattern round 10.2, all higher by 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

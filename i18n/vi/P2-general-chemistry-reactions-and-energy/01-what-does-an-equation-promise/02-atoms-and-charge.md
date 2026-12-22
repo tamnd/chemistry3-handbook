@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử và điện tích
 source: content/P2-general-chemistry-reactions-and-energy/01-what-does-an-equation-promise/02-atoms-and-charge.md
-source_hash: f859317b
+source_hash: aea2ca4b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,12 @@ $$
 Bạn không tin tự nhiên lại chặt chẽ đến thế? Giả sử dòng thứ nhất của hình là đúng, và nó tạo ra một phần mười gam bạc. Đó là \qty{0.000927}{mol}. Cứ mỗi nguyên tử bạc, trong cốc lại dư một điện tích dương. Một mol điện tích như thế là $\const[4]{F}$, vậy trong cốc dư 89 C. Trên một quả cầu to bằng cái cốc, đường kính 10 cm, 89 C ứng với điện thế hơn $10^{13}$ V. Ổ điện trong nhà không quá 230 V. Nếu chuyện đó xảy ra, bạn đã biết ngay.
 
 Hai vế của phương trình phải có điện tích *bằng nhau*. Điện tích ấy không nhất thiết bằng không. Ở dòng thứ ba của hình, mỗi vế có ba điện tích âm. Các điện tích dương ở đâu? Chúng là các ion sodium của baking soda. Trước và sau phản ứng chúng đều ở trong nước, và không có gì xảy ra với chúng. Một ion như vậy gọi là [ion không tham gia phản ứng]{.idx}. Theo quy tắc của tiểu mục vừa rồi, nó đứng ngoài. Khi bạn thêm ba $\ce{Na+}$ vào cả hai vế, bạn có lại phương trình dài của mục đầu, trong đó mọi chất đều trung hoà về điện.
+
+Giờ ta có thể nói rõ chữ "cân bằng" nghĩa là gì, và nó có hai nửa:
+
+::: definition def:eqp-balanced (Phương trình cân bằng)
+Trong một **phương trình cân bằng**, mỗi nguyên tố có số nguyên tử ở hai vế bằng nhau, và điện tích ở hai vế bằng nhau.
+:::
 
 Giờ bạn đã có một phép thử trọn vẹn cho mọi phương trình, gồm ba câu hỏi:
 

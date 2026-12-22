@@ -76,7 +76,7 @@ Toluene is benzene with a methyl group. Start outside, and the line is `Cc1ccccc
 Do you see why the last `C` hangs on the last ring atom and not on the first? After the digit you still stand on the sixth atom of the ring. The digit adds a bond and does not move you.
 :::
 
-Which rings may have small letters? Benzene rings, and rings such as that of pyridine, `n1ccccc1`, where a nitrogen takes the place of a carbon. For other rings the programs follow a rule about electrons that you meet in volume O2, and they do not all draw the border at the same place. You need not worry about it. Large letters with `=` are correct for every ring, as OpenSMILES says too [@opensmiles2016], so aspirin can be `CC(=O)Oc1ccccc1C(=O)O` or `CC(=O)OC1=CC=CC=C1C(=O)O`.
+Which rings may have small letters? Benzene rings, and rings such as that of pyridine, `n1ccccc1`, where a nitrogen takes the place of a carbon. For other rings the programs follow a rule about electrons that you meet in Volume O2, and they do not all draw the border at the same place. You need not worry about it. Large letters with `=` are correct for every ring, as OpenSMILES says too [@opensmiles2016], so aspirin can be `CC(=O)Oc1ccccc1C(=O)O` or `CC(=O)OC1=CC=CC=C1C(=O)O`.
 
 ::: remark
 Sometimes two benzene rings are joined by a single bond, as in biphenyl. Then two small letters stand next to each other without being in one ring. Here you write the single bond, and it is the only place where you must: `c1ccccc1-c1ccccc1`.

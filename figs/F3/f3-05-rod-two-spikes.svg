@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.38pt" height="138.56pt" viewBox="0 0 299.38 138.56">
 <!-- figure f3-05-rod-two-spikes from figs/F3/f3-05-rod-two-spikes.py, function rod_two_spikes; fig:bud-rod-two-spikes -->
-<metadata id="m3-figure">{"name": "f3-05-rod-two-spikes", "source": "figs/F3/f3-05-rod-two-spikes.py", "function": "rod_two_spikes", "labels": ["fig:bud-rod-two-spikes"], "sha256": "58eb8df49599789984d6ba7675efb595f35764eac36f16bbc7c90476548c3ff5", "kind": "graph", "alt": "Two panels over the same axis of magnesium from 0.066 to 0.070 percent. In the first two thin spikes stand at 0.0667 and 0.0689, and the range of one standard uncertainty is 0.0011 on each side of the middle. In the second a flat block reaches from one to the other, and the range is 0.0006 on each side."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-rod-two-spikes", "source": "figs/F3/f3-05-rod-two-spikes.py", "function": "rod_two_spikes", "labels": ["fig:bud-rod-two-spikes"], "sha256": "4da1f15f27a59b5366dd08905d8fa5f8333fb2c6ddf2685c6efc9226b127a2d1", "kind": "graph", "alt": "Two panels over the same axis of magnesium from 0.066 to 0.070 percent. In the first two thin spikes stand at 0.0667 and 0.0689, and the range of one standard uncertainty is 0.0011 on each side of the middle. In the second a flat block reaches from one to the other, and the range is 0.0006 on each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
