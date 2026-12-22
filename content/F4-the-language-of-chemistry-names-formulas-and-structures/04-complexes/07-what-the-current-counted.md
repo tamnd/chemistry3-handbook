@@ -2,7 +2,7 @@
 title: What the Current Counted
 ---
 
-**A lab on paper.** You need the two tables below, a pencil and graph paper, or a spreadsheet. The numbers are those of Werner and Miolati, from the paper of 1894 that you met in @fig:cpx-page [@wernermiolati1894]. A program typed them two times from the scan of the pages. No person has compared them with the pages yet, and no person has done the lab.
+**A lab on paper.** You need the two tables below, a pencil and graph paper, or a spreadsheet. The numbers are those of Werner and Miolati, from the paper of 1894 that you met in @fig:cpx-page [@wernermiolati1894]. A program typed them two times from the scan of the pages. A second program then compared every number with the pages and found no difference. No person has compared them yet, and no person has done the lab.
 
 ## The question
 
@@ -79,4 +79,4 @@ There is a trap in your own answer too. In step 2 you used d and l, whose bracke
 
 - The second table has a twin in the paper. The same salt was dissolved again, and the first reading was 108.1. Use your curve to say how many seconds later than the first time they may have read the instrument.
 - At 25 °C the first reading of this salt was 273.6, and after twelve hours, in 1000 L, it was 383.8. In which heap of the first table does the end lie? Write the formula of the salt that is in the water then.
-- The paper has a salt with µ = 522.9 and gives no formula for it. How many ions do you expect outside? How sure can you be with one salt?
+- The table of the paper has one more salt, with µ = 522.9 and no formula beside it. How many ions do you expect outside? How sure can you be with one salt? Then compare with a drawing two pages later in the paper, where the salt is $\ce{[Pt(NH3)6]Cl4}$.
