@@ -34,7 +34,7 @@ An equilibrium constant $K$ is a pure number in this book. Each concentration in
 
 ## How to read the table
 
-The energies come from one source, the Technical Note 270 of the National Bureau of Standards [@wagman1968]. One source has an advantage: its values fit one another. Never take one number from this table and its neighbour from another one. @fig:p2-reading-a-table shows five rows.
+The energies come from one source, the Technical Note 270 of the National Bureau of Standards [@wagman1968]. One source has an advantage: its values fit one another. Never take one number from this table and its neighbour from another one. @sec:p2-tables has all rows that the volume uses, and @fig:p2-reading-a-table shows five of them.
 
 ::: figure fig:p2-reading-a-table {fig=p2-00-reading-a-table width=1.0}
 Five rows of the table. The first two columns of numbers are in kJ/mol and the last one is in J/(mol K). Water has two rows, because a gram of steam holds more energy than a gram of water. An element in its usual state has zero twice, because all other substances are counted from the elements. Its entropy is counted from zero kelvin, so it is not zero. The zeros of the hydrogen ion are a choice, because no one can make a glass with one kind of ion.
