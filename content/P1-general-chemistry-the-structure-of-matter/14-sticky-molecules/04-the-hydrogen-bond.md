@@ -63,7 +63,7 @@ Three molecules with 26 electrons each, and the pulls that act between two of a 
 
 ## Two hands and two hooks
 
-Why is water the champion, and not hydrogen fluoride? Fluorine pulls harder than oxygen. Its hydrogen bond should be the stronger one, and it is so strong that many molecules leave the liquid still joined, as you saw in @sec:between-and-not-inside. But strength is not the only number that counts. Count hands and hooks in @fig:sti-hands-and-hooks.
+Why is water the champion, and not hydrogen fluoride? Fluorine pulls harder than oxygen. Its hydrogen bond should be the stronger one, and it is so strong that many molecules leave the liquid still joined, as you saw in @sec:between-and-not-inside. But strength is not the only number that counts. Call each hydrogen to give a hand, and each lone pair a hook. Now count both in @fig:sti-hands-and-hooks.
 
 ::: figure fig:sti-hands-and-hooks {fig=p1-14-hands-and-hooks width=1}
 Hydrogens to give (solid lines) and lone pairs to take one (bumps). Each bond needs one of each. The number below is what a crowd of such molecules can make for one molecule.

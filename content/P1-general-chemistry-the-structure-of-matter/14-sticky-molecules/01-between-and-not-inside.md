@@ -67,7 +67,7 @@ $$ \text{ethanol: } \qty{38.6}{kJ/mol}, \qquad \text{dimethyl ether: } \qty{21.5
 Here ethanol needs 1.8 times as much. The bonds inside are nearly the same, and the pull between is not.
 :::
 
-So the riddle of the bottles is a riddle of intermolecular forces. This also gives us a way to measure them. The heat of boiling is what it costs to take a mole of molecules out of the crowd.
+So the riddle of the bottles is a riddle of intermolecular forces. This also gives us a way to measure them. The heat of boiling is what it costs to take a mole of molecules out of the crowd. Tables call it the heat of vaporization, because water also leaves the liquid below its boiling point.
 
 There is an easier way still. A boiling point needs only a thermometer. Does it say the same as the heat? In @fig:sti-heat-and-boiling there are 43 substances, from helium at 4 K to nonane, a part of petrol, at 424 K.
 
