@@ -38,6 +38,10 @@ With $y = 215$ and $z = 1776$ the factor is $1/1.485 = 0.67$.
 5. *Now put the borate back.* Suppose that $x$ grows by a factor $q^2$ and $y$ stays. Then $K_1K_2 = h^2y/x$ says that $h$ grows by the factor $q$, and $z = K_1x/h$ grows by $q$ too. Borate and hydroxide shrink, but at most by the factor $q$. In sea water $z$ is 1776 and those two are 98 together. The gain is far larger than the loss, so there would be more charge than the gap has room for. To bring the charge down, $h$ must grow more, and then $y = K_1K_2\,x/h^2$ is smaller than before. Again carbonate falls.
 :::
 
+::: lean der:sea-why-carbonate-falls
+**A computer checked this.** Lean checked that carbonate falls, with the borate in the account, and for a change of any size. It needed one condition: at the start, hydrogencarbonate must be at least as much as borate, hydroxide and the free protons together. In the sea it is 18 times as much. Lean did not check the percentages of step 4.
+:::
+
 With borate in the account the factor is 0.62 and not 0.67, because borate takes a part of the protons. So keep one sentence. **1 percent more carbon dioxide in the air gives 0.6 percent less carbonate in the water.** The total carbon grows by 0.10 percent in the same change, and the pH falls by 0.0035.
 
 This decides the vote. Answer 2 said that more carbon means more carbonate. It has the wrong sign. @fig:sea-seesaw shows both curves.

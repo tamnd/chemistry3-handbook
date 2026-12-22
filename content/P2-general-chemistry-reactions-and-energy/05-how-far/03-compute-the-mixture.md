@@ -27,6 +27,10 @@ Both sides are squares. Take the root. All amounts are positive, so we need the 
 $$ \frac{2x}{1 - x} = \sqrt{55} = 7.416, \qquad x = \frac{7.416}{2 + 7.416} = 0.788. $$
 :::
 
+::: lean der:far-ice-table
+**A computer checked this.** Lean took any constant $K$ above zero and any equal amounts $a$ of the two gases. Then $x = a\sqrt{K}/(2 + \sqrt{K})$, and no other $x$ between 0 and $a$ fits. It also checked that a reaction has at most one end for each start, whatever its equation is. Further on in this section comes @eq:far-alpha for the brown gas. Lean checked it too, and that more pressure splits a smaller part. Lean took the gases as ideal.
+:::
+
 So the bulb ends with 0.212 mol of hydrogen, 0.212 mol of iodine and 1.575 mol of hydrogen iodide. Put the numbers back to check them: $1.575^2/0.212^2 = 55$. This last step takes ten seconds, and it finds most mistakes.
 
 Now start from the other side, with 2 mol of $\ce{HI}$ and nothing else. The atoms are the same as before. If $y$ moles of hydrogen form, the last row is $y$, $y$ and $2 - 2y$, and $(2 - 2y)^2/y^2 = 55$ gives $y = 0.212$. The bulb ends as the first one did. @fig:far-ice-table-bars shows both, and a third bulb.

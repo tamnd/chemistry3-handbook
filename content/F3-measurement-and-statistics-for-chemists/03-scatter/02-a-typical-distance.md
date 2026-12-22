@@ -76,6 +76,10 @@ In this world each reading is 0 or 1, and both are equally likely. The true mean
 5. Divide by $N - 1 = 1$ instead: $\frac{1}{4}\left(0 + \frac{1}{2} + \frac{1}{2} + 0\right) = \frac{1}{4}$. This is right.
 :::
 
+::: lean der:sca-n-minus-one
+**A computer checked this.** Lean checked more than this small world. Take two readings or more, all with the same true mean and the same standard deviation $\sigma$, and let no two of them depend on each other. Then the sum of the squares, divided by $N - 1$, is $\sigma^2$ on the average. The form of the scatter does not matter. Lean cannot see whether your own readings depend on each other.
+:::
+
 ::: figure fig:sca-two-value-world {fig=f3-03-two-value-world width=1}
 All four samples of two in the world of 0 and 1. The true mean square is one quarter. Only the last column finds it, on the average.
 :::

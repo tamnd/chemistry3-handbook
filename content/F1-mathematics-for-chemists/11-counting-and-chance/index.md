@@ -6,7 +6,7 @@ title: Counting and Chance
 A bacterium and a millilitre of water, not to one scale. A rod of 1.5 fL that is 0.9 µm wide has a length of 2.7 µm. In the cell you could count the free hydrogen ions on the page.
 :::
 
-The bacterium *Escherichia coli* is a rod with round ends. A cell that has stopped growing has a volume of about 1.5 fL [@volkmer2011, table 1]. One femtolitre is $10^{-15}$ L. In most cells of one study the pH inside was between 7.0 and 7.5 [@martinez2012]. Take 7.5. How many free $\ce{H+}$ ions are in the cell?
+The bacterium *Escherichia coli* is a rod with round ends. A cell that has stopped growing has a volume of about 1.5 fL [@volkmer2011, table 1]. One femtolitre is $10^{-15}$ L. In one study most cells brought the pH inside back to a value between 7.0 and 7.5 after a shock of acid [@martinez2012]. Take 7.5. How many free $\ce{H+}$ ions are in the cell?
 
 You need one line for it. At pH 7.5 a litre has $10^{-7.5}$ mol of them, and so
 
@@ -49,4 +49,4 @@ The answers are 1/36; 158, 160 and 162; 100 and $10^{12}$; $\ln 24$; $6.0\times1
 
 ## Predict
 
-You throw 100 coins and count the heads. You do this ten times. In how many of the ten throws do you see *exactly* 50 heads? Write down a number from 0 to 10, and keep the paper. Section 11.2 comes back to it.
+You throw 100 coins and count the heads. You do this ten times. In how many of the ten throws do you see *exactly* 50 heads? Write down a number from 0 to 10, and keep the paper. @sec:mean-and-spread comes back to it.

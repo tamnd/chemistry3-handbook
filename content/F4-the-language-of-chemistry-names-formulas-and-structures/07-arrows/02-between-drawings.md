@@ -12,7 +12,7 @@ Two drawings and one ion. In acetic acid the two bonds do differ: they are 132 a
 
 ## The sign for two drawings {#sec:arr-two-drawings}
 
-::: definition def:arr-resonance-arrow
+::: definition def:arr-resonance-arrow {lean="none: a definition, with nothing to prove"}
 **The arrow between drawings.** The arrow $\leftrightarrow$, one line with a head at each end, joins two or more Lewis structures of *one* molecule or ion. It says that the real molecule has a single structure, and that no drawing by itself shows it.
 :::
 

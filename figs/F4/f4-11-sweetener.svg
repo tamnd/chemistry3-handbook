@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-11-sweetener from figs/F4/f4-11-sweetener.py, function sweetener; fig:han-aspartame -->
-<metadata id="m3-figure">{"name": "f4-11-sweetener", "source": "figs/F4/f4-11-sweetener.py", "function": "sweetener", "labels": ["fig:han-aspartame"], "sha256": "670203e165338f0781f42ca57c28b93a264d0abb7056933170394dc429ba12e8", "kind": "structure", "alt": "The skeletal formula of aspartame with wedges. A dot marks each of its two centres, and both are S. A line of text says that the molecule turns light to the right in formic acid and to the left in hydrochloric acid."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-sweetener", "source": "figs/F4/f4-11-sweetener.py", "function": "sweetener", "labels": ["fig:han-aspartame"], "sha256": "2f08e0fc9aaeaee0765605d9072d498b68b179c7314abdc5d18741d013684b5e", "kind": "structure", "alt": "The skeletal formula of aspartame with wedges. A dot marks each of its two centres, and both are S. A line of text says that the molecule turns light to the right in formic acid and to the left in hydrochloric acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

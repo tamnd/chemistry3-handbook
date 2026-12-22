@@ -75,6 +75,10 @@ $$ \mathcal{M} = 2\left(1 - \frac12 + \frac13 - \frac14 + \dots\right) = 2\ln 2 
 The sum in the brackets is a well-known series of mathematics, and its value is the natural logarithm of 2.
 :::
 
+::: lean der:bon-row
+**A computer checked this.** Lean checked that the sum goes to $2\ln 2$, and how fast. Stop after $n$ steps, and the error is at most $2/(n+1)$. That is the share of the next two ions, the first ones that you left out. After ten steps the error is less than 0.19. Lean took the ions as points. It did not check that real ions pull like points.
+:::
+
 An ion in the row is held 1.386 times as strongly as an ion in a single pair. So a pair gains when it joins a row. Now put rows side by side and layers on top of each other. That is the crystal, and @fig:bon-count-six-neighbours lets you stand in it.
 
 ::: figure fig:bon-count-six-neighbours {fig=p1-09-count-six-neighbours width=1 interactive=count-six-neighbours}

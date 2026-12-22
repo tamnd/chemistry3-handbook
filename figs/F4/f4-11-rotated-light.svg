@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure f4-11-rotated-light from figs/F4/f4-11-rotated-light.py, function rotated_light; fig:han-light -->
-<metadata id="m3-figure">{"name": "f4-11-rotated-light", "source": "figs/F4/f4-11-rotated-light.py", "function": "rotated_light", "labels": ["fig:han-light"], "sha256": "b88d316f3b6cbc75d7af8e059f1d2eef7afaeecf40d5b4c26d5b6fa007f6c1a2", "kind": "apparatus", "alt": "From left to right: a lamp, a round film, a glass tube with a solution, a second round film, and an eye that looks back to the lamp. Three round dials below show the swing of the light: in every direction after the lamp, upright after the first film, and turned a little with the clock after the tube."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-rotated-light", "source": "figs/F4/f4-11-rotated-light.py", "function": "rotated_light", "labels": ["fig:han-light"], "sha256": "aede1a2315d6998d636b620eeef2199101018b79f3075edb6c9dad9b1544e85e", "kind": "apparatus", "alt": "From left to right: a lamp, a round film, a glass tube with a solution, a second round film, and an eye that looks back to the lamp. Three round dials below show the swing of the light: in every direction after the lamp, upright after the first film, and turned a little with the clock after the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

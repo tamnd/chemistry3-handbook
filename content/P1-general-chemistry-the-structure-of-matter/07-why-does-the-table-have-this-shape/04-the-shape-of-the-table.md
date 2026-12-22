@@ -47,6 +47,10 @@ One box is one room. Each new kind of room has two rooms more than the one befor
 
 For $k = 1$ to 7 the largest value $L$ is 0, 1, 1, 2, 2, 3, 3. The lengths are twice the squares of 1, 2, 2, 3, 3, 4, 4. So @eq:per-lengths gives 2, 8, 8, 18, 18, 32, 32. It also tells why the lengths come in pairs. A new kind of room, p or d or f, joins only at every second row. The first row has no partner, because there is no row 0.
 
+::: lean der:per-lengths
+**A computer checked this.** Lean is a program that checks a proof, step by step. It got the list of all pairs $(n, \ell)$ with $\ell$ smaller than $n$, the order of filling, and the rule that each s subshell begins a row. Out came @eq:per-lengths, for each row number from 1 on, also for rows that no atom has reached. Lean did not check that atoms fill their rooms in this order. That comes from measured energies.
+:::
+
 Test it from another side. Add the lengths one after the other: 2, 10, 18, 36, 54, 86, 118. These are the numbers of the elements at the end of each row. The first six are helium, neon, argon, krypton, xenon and radon, the noble gases. The seventh is oganesson, of which people have made only a few atoms. Nobody told the rule about noble gases.
 
 Now read the names in the building. Each kind of subshell fills a **block** of the table, with 2, 6, 10 or 14 places in a row, as in @fig:per-blocks. The place of an element tells you where its last electron went. Sulfur stands in row 3, fourth place of the p block, so it ends with $3\mathrm{p}^4$. In the d block the number is one less than the row: iron, in row 4, fills 3d.

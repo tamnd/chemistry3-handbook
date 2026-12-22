@@ -8,14 +8,14 @@ from _f3_02 import CE, GOOD, POINT, tint
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
-M = {"Ca^2+": 40.08, "Mg^2+": 24.31, "Na+": 22.99, "K+": 39.10, "HCO3-": 61.02, "SO4^2-": 96.06, "Cl-": 35.45, "F-": 19.00, "NO3-": 62.00}     # g/mol
+M = {"Ca^2+": 40.08, "Mg^2+": 24.305, "Na+": 22.99, "K+": 39.10, "HCO3-": 61.02, "SO4^2-": 96.06, "Cl-": 35.45, "F-": 19.00, "NO3-": 62.00}     # g/mol
 NAME = {"Ca^2+": CE["Ca"], "Mg^2+": CE["Mg"], "Na+": CE["Na"], "K+": r"\mathrm{K^{+}}", "HCO3-": CE["HCO3"], "SO4^2-": CE["SO4"], "Cl-": CE["Cl"],
         "F-": r"\mathrm{F^{-}}", "NO3-": CE["NO3"]}
 RIVERS = ("amazon", "mississippi", "world-1963", "world-1979")
 with (Path(__file__).resolve().parents[2] / "data/P2/rivers-hem-1985/extract/rivers.csv").open(encoding="utf-8") as f:
     ROWS = [r for r in csv.DictReader(f) if r["mg_per_L"] != "nan"]
 OFF = {(r["river"], r["constituent"]): 1000 * (float(r["meq_per_L"]) - float(r["mg_per_L"]) * abs(int(r["charge"])) / M[r["constituent"]]) for r in ROWS}
-BAD = {k: v for k, v in OFF.items() if abs(v) > 0.51}          # 0.5, and 0.002 for the rounded molar mass
+BAD = {k: v for k, v in OFF.items() if abs(v) > 0.5}
 assert len(OFF) == 32 and {k: f"{v:.1f}" for k, v in BAD.items()} == {("world-1963", "SO4^2-"): "10.0", ("world-1963", "NO3-"): "0.9"}
 
 

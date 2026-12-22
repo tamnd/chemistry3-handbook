@@ -69,6 +69,10 @@ $$ f = e^{-E_\mathrm{a}/RT}. $$ {#eq:fas-fraction-above}
 For $E_\mathrm{a} = 0$ it is 1: all the meetings count.
 :::
 
+::: lean der:fas-fraction-above
+**A computer checked this.** Lean checked the integral, for each temperature above zero and each $E_\mathrm{a}$. The shares of the energies went in as they are, $\frac{1}{RT}\,e^{-E/RT}$. That molecules in a gas share their energy in this way is a piece of physics, and Lean did not check it.
+:::
+
 ::: example ex:fas-nine-in-five-billion (Nine meetings out of five billion)
 Take $E_\mathrm{a} = \qty{50}{kJ/mol}$. At 25 °C the part that counts is
 $$ \exp\left(-\frac{\qty{50e3}{J/mol}}{\const[4]{R} \times \qty{298.15}{K}}\right) = \qty{1.74e-9}{}. $$

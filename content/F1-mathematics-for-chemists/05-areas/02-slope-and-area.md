@@ -32,7 +32,7 @@ How steep is the curve of the area? Take a step $\Delta x$ at the end. The old a
 The end moves from $x$ to $x + \Delta x$. The new strip is larger than the green box and smaller than the box with the dashed top.
 :::
 
-::: theorem thm:are-fundamental (The slope of an area is the height)
+::: theorem thm:are-fundamental (The slope of an area is the height) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 Let $A(x)$ be the area under $f$ from a fixed start to $x$, and let $f$ make no jump at $x$. Then
 $$ \frac{\mathrm{d}A}{\mathrm{d}x} = f(x). $$ {#eq:are-fundamental}
 :::
@@ -53,7 +53,7 @@ This theorem is the bridge between Chapter 4 and this one. Volume math3:N1 has t
 
 What is it good for? You have a table of slopes in @sec:slo-card. Read backwards, it is a table of areas.
 
-::: derivation der:are-ends (An area from its two ends)
+::: derivation der:are-ends (An area from its two ends) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 You want the area under $f$ from $a$ to $b$. Suppose that you know some formula $F$ whose slope is $f$. The area function $A$ has the slope $f$ as well, by @thm:are-fundamental. So the difference $A - F$ has the slope zero everywhere, and it never changes. At the start no strip is there yet, so $A(a) = 0$, and the difference is $-F(a)$. At the end it is still the same:
 <!-- chb:allow U003 F is any formula with the slope f here, not the Faraday constant -->
 $$ A(b) - F(b) = -F(a). $$

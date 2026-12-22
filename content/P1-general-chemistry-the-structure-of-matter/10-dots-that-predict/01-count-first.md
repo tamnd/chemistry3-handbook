@@ -45,6 +45,10 @@ Subtract the first line from the second. The lone electrons fall out:
 $$ b = \frac{W - A}{2}. $$ {#eq:lew-bond-count}
 :::
 
+::: lean der:lew-bond-count
+**A computer checked this.** Lean is a program that checks a proof, step by step. It took any drawing with any number of atoms, in which each shared pair lies between two different atoms and each atom has its full count. Then @eq:lew-bond-count holds. For a molecule that breaks the octet rule Lean promises nothing, and the last section of this chapter has such molecules.
+:::
+
 In words: the atoms are short of electrons, and each shared pair makes up for two of them. @fig:lew-wanted-available does the count for three molecules. In nitrogen, $\ce{N2}$, there are 16 places and 10 electrons. Six are missing, so there are three shared pairs. That is the triple bond that costs 945 kJ/mol, by far the strongest of the eleven bonds in @fig:bon-length-and-depth. You have found the number of its pairs by counting.
 
 ::: figure fig:lew-wanted-available {fig=p1-10-wanted-available width=1}

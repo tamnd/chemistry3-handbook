@@ -38,7 +38,7 @@ Look at the two pictures and ask where you would rather search for the top. In (
 
 Is the slope zero at each top? It is, if the curve has a slope there at all.
 
-::: theorem thm:slo-flat (A top is flat)
+::: theorem thm:slo-flat (A top is flat) {lean="none: a rule of calculus that the library Mathlib has, and the proofs of this volume use it"}
 A quantity has its largest value at a point *inside* an interval, and it has a derivative at this point. Then the derivative there is zero. The same holds for the smallest value.
 :::
 
@@ -78,6 +78,10 @@ $$ \frac{1}{h}\left(\frac{y_+ - y_0}{h} - \frac{y_0 - y_-}{h}\right) = \frac{y_+
 The slope of a parabola is a straight line. It arrives at zero when you go from $x_0$ by the slope there divided by its change, with the other sign. So the top lies at
 <!-- chb:allow U003 x_0, h and y are any quantities of a table -->
 $$ x_0 - h\,\frac{y_+ - y_-}{2\,(y_+ - 2y_0 + y_-)}. $$ {#eq:slo-parabola}
+:::
+
+::: lean der:slo-parabola
+**A computer checked this.** Lean took a parabola that opens downward, read it at three places, and checked that @eq:slo-parabola gives its top: at each other place the curve is lower. For a curve that is not a parabola the statement says nothing. The example that follows shows how far off it can be.
 :::
 
 ::: example ex:slo-water (The top of water)

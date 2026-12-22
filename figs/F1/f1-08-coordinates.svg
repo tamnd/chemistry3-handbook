@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.28pt" height="154.12pt" viewBox="0 0 307.28 154.12">
 <!-- figure f1-08-coordinates from figs/F1/f1-08-coordinates.py, function coordinates; fig:vec-coordinates -->
-<metadata id="m3-figure">{"name": "f1-08-coordinates", "source": "figs/F1/f1-08-coordinates.py", "function": "coordinates", "labels": ["fig:vec-coordinates"], "sha256": "5b965334bfc7be2d8e7434324981205c07ae3b9c14d4b74525c1667972b5dca1", "kind": "drawing", "alt": "Squared paper with an x axis and a y axis. The oxygen of water sits a little above the zero, at 0 and 0.1173. The two hydrogens sit below it, at minus 0.7572 and minus 0.4692, and at plus 0.7572 and minus 0.4692 angstrom."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-coordinates", "source": "figs/F1/f1-08-coordinates.py", "function": "coordinates", "labels": ["fig:vec-coordinates"], "sha256": "885bcc24fb59f2574fed914b4d0108fdca19878583152b888847b510985c7574", "kind": "drawing", "alt": "Squared paper with an x axis and a y axis. The oxygen of water sits a little above the zero, at 0 and 0.1173. The two hydrogens sit below it, at minus 0.7572 and minus 0.4692, and at plus 0.7572 and minus 0.4692 angstrom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

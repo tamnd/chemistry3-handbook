@@ -11,3 +11,11 @@ title: Solutions
 4. Right: at a *given* place a ¹³C is rare, about 1 in 94. Wrong: the molecule has 100 such places. The share of the molecules with none is $0.9894^{100} = 0.34$, and about two of three molecules have at least one.
 5. Six ways of filling the four places give this mass, and no other mass has so many.
 :::
+
+::: answer chk:mean-and-spread
+1. $400 \times 0.4935 = 197$. The spread is $\sqrt{400 \times 0.4935 \times 0.5065} = 10.0$. Do not take $\sqrt{197} = 14$ here, because $p$ is not small.
+2. The number is $900 \pm 30$, so you know it to 3.3 %. For 1 % the root must be a hundredth of the count, and this needs 10,000 drops. At the same rate it takes 11 minutes.
+3. "You did not throw these." The spread of 100 coins is 5, and his numbers stray by less than 1. The chance that ten throws all fall between 49 and 51 is about one in two million. Data can be too good.
+4. The root of 31 is 5.6, so 42 is two spreads above the mean. By @eq:cha-poisson a minute with 42 or more comes once in 29 minutes. On a long tape it would be strange if it never came.
+5. $4.4\times10^{-15} \times 10^{-7} \times \const[4]{N_A} = 265$ ions, and $\sigma = 16$. The share is 6 %, against 19 % in the small cell.
+:::

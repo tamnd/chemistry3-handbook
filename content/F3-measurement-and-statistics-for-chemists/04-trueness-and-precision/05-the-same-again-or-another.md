@@ -75,6 +75,10 @@ Each single result scatters with the standard deviation $\sigma$. There are $N$ 
 $$ s = \sqrt{\frac{d_1^2 + d_2^2 + \dots + d_N^2}{2N}}. $$ {#eq:tru-duplicates}
 :::
 
+::: lean der:tru-duplicates
+**A computer checked this.** Lean let the true values of the samples differ as they like, and checked that the sum of the squares of the differences, divided by $2N$, is $\sigma^2$ on the average. Three things went in as they are. Each result scatters by the same $\sigma$. Nothing changed between the first result and the second. And the two results of a pair do not depend on each other. The trap that follows breaks the last one.
+:::
+
 ::: example ex:tru-duplicates (The 50 pairs of the rod)
 We count in thousandths of a percent again. The squares of the 50 differences add up to 896, so
 $$ s = \sqrt{\frac{896}{2 \cdot 50}} = 2.99. $$

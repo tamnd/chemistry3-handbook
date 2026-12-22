@@ -18,7 +18,7 @@ The left picture is smooth, and the right one stumbles. Each slope between neigh
 
 How large is the error of a slope? Say that each reading is off by about $\sigma$ ("sigma"), sometimes up and sometimes down. Chapter 11 of this volume says what "about" means here.
 
-::: derivation der:slo-noise (The error of a slope from two readings)
+::: derivation der:slo-noise (The error of a slope from two readings) {lean="none: a table of all four cases; the general rule is der:sca-sum in volume F3"}
 Make it simple: each reading is wrong by exactly $+\sigma$ or $-\sigma$, and one does not know of the other. There are four cases, all equally likely:
 
 | Error of the first | Error of the second | Error of the difference | Its square |

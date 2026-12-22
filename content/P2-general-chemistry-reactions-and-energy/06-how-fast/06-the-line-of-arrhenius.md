@@ -47,6 +47,10 @@ $$ \ln\frac{k(T_2)}{k(T_1)} = \frac{E_\mathrm{a}}{R}\left(\frac{1}{T_1} - \frac{
 The left side is the logarithm of a ratio, so the unit of $k$ does not matter. It can be per second or per minute, as long as it is the same twice.
 :::
 
+::: lean der:fas-arrhenius-two-point
+**A computer checked this.** Lean checked @eq:fas-arrhenius-two-point and turned it round: two rate constants at two different temperatures give exactly one $E_\mathrm{a}$. It took @eq:fas-arrhenius as true at both temperatures, with $A$ above zero. Two points always lie on a line, so they cannot tell you whether the law holds. Only more points can.
+:::
+
 ::: example ex:fas-ea-two-points (The barrier from two constants)
 At 25 °C the constant is \qty{3.383e-5}{1/s}, at 35 °C it is \qty{1.347e-4}{1/s}. The logarithm of the ratio is $\ln 3.98 = 1.38$. Then
 $$ E_\mathrm{a} = \frac{\const[4]{R} \times \ln(\qty{1.347e-4}{1/s} / \qty{3.383e-5}{1/s})}{1/\qty{298.15}{K} - 1/\qty{308.15}{K}} = \qty{105.5}{kJ/mol}. $$

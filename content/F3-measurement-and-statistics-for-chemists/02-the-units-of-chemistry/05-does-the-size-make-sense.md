@@ -91,7 +91,7 @@ For the second line you do not need a memory full of numbers. Most limits follow
 | the molar mass of a compound | above 1 g/mol, which is one hydrogen atom |
 | the density of a liquid that floats on water | below 1 kg/L |
 | the concentration of something in water | below 55 mol/L |
-| the end temperature of a mixture, without a reaction | between the two at the start |
+| the end temperature when hot and cold water are mixed | between the two at the start |
 
 Now use the two lines on the flight. The fuel to add was 4917 L. *The unit:* kilograms minus something that has no name. *The size:* the aircraft needs 22,300 kg, and a litre of fuel has less than 1 kg. So it needs *more* than 22,300 L in its tanks. It had 7682 L, and with 5000 L more it had 12,682 L. That is far too little, and you know it without the density, without the pound and without a calculator.
 

@@ -5,7 +5,7 @@ from _f2_12 import ASK, OK, hand, number, page, said, strike
 from chb.figlib import FULL, figure
 
 HIGH = 5.0
-SAY = ["You read 16.2 and write it.", "One line. It can still be read.", "The new value beside it.", "Why, when and who."]
+SAY = ["It says 12.6. You write 16.2.", "One line. It can still be read.", "The new value beside it.", "Why, when and who."]
 
 
 @figure("f2-12-strike-do-not-erase", size=(FULL, HIGH / 2.54), kind="drawing",

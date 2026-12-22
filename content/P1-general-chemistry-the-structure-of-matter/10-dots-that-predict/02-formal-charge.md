@@ -40,6 +40,10 @@ $$ \text{sum of all } q = B - (L + 2b). $$
 But $L + 2b$ is the number of electrons in the drawing. So the sum is the number of electrons that the free atoms had, minus the number that are there now. That is the charge of the molecule or ion.
 :::
 
+::: lean der:lew-charge-sum
+**A computer checked this.** Lean checked that the formal charges add up to the charge of the whole, for every way to draw the dots and lines. So the sum is the same in a good drawing and in a bad one. It finds a lost electron. It does not tell you which drawing is the better one.
+:::
+
 So the sum tests your count. For a molecule it must be zero and for $\ce{NH4+}$ it must be $+1$. If it is not, you have lost an electron or found one.
 
 The two counts are quick to write down in the language Go. The number `q` is the fair division, and `count` is the generous one, in which both partners count each shared pair:

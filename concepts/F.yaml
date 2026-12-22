@@ -124,12 +124,12 @@
     en: differential equation
   forms:
     en: [differential equations]
-  home: F1/07-rate-equations
+  home: F1/07-rate-equations/01-a-rule-for-the-slope
   prerequisites: [derivative]
 - id: consecutive-reactions
   term:
     en: consecutive reactions
-  home: F1/07-rate-equations
+  home: F1/07-rate-equations/04-two-steps-in-a-row
   prerequisites: [differential-equation, rate-constant]
 - id: scalar-product
   term:
@@ -499,6 +499,14 @@
     vi: khối lượng không đổi
   home: F2/07-solids-from-liquids/05-dry-is-a-number
   prerequisites: []
+- id: melting-range
+  term:
+    en: melting range
+    vi: khoảng nóng chảy
+  forms:
+    en: [melting ranges]
+  home: F2/10-is-it-pure/01-a-solid-melts-at-once
+  prerequisites: []
 - id: laboratory-notebook
   term:
     en: laboratory notebook
@@ -512,6 +520,13 @@
   forms:
     en: []
   home: F2/12-the-notebook/02-write-it-when-it-happens
+  prerequisites: [laboratory-notebook]
+- id: standard-operating-procedure
+  term:
+    en: standard operating procedure
+  forms:
+    en: [standard operating procedures, SOP]
+  home: F2/12-the-notebook/03-from-a-page-to-a-claim
   prerequisites: [laboratory-notebook]
 - id: distillation
   term:
@@ -540,6 +555,13 @@
   forms:
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
+  prerequisites: [separating-funnel]
+- id: emulsion
+  term:
+    en: emulsion
+  forms:
+    en: [emulsions]
+  home: F2/08-liquids-from-liquids/05-when-the-layers-do-not-part
   prerequisites: [separating-funnel]
 - id: stationary-phase
   term:
@@ -1114,6 +1136,13 @@
     en: [inert atmospheres]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
   prerequisites: [hazard]
+- id: cold-trap
+  term:
+    en: cold trap
+  forms:
+    en: [cold traps]
+  home: F2/11-keeping-air-out/02-a-line-with-two-taps
+  prerequisites: [inert-atmosphere]
 - id: hazardous-waste
   term:
     en: hazardous waste
@@ -1121,3 +1150,15 @@
     en: [hazardous wastes]
   home: F2/13-waste-and-storage/01-plan-the-waste-first
   prerequisites: [hazard]
+- id: incompatible-substances
+  term:
+    en: incompatible substances
+  forms:
+    en: [incompatible, incompatible liquids]
+  home: F2/13-waste-and-storage/03-the-right-bottle
+  prerequisites: [hazard]
+- id: secondary-containment
+  term:
+    en: secondary containment
+  home: F2/13-waste-and-storage/03-the-right-bottle
+  prerequisites: [hazardous-waste]

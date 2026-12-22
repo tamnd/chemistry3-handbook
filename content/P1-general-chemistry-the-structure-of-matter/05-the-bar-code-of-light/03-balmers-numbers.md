@@ -67,7 +67,7 @@ The lines up to $n = 30$, computed. Below, the ultraviolet end is stretched nine
 
 The rule has a 2 in it that never moves. Balmer asked at once whether another number could stand in its place. Put $n_1$ for the 2 and $n_2$ for $n$:
 
-::: law law:lin-rydberg (The lines of hydrogen) {evidence=xp:lin-fifth-line}
+::: law law:lin-rydberg (The lines of hydrogen) {evidence=xp:lin-fifth-line lean="none: an empirical law"}
 The lines of atomic hydrogen in the ultraviolet, the visible and the infrared have the wavelengths in empty space
 $$ \frac{1}{\lambda} = R_\mathrm{H}\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right), $$ {#eq:lin-rydberg}
 where $n_1$ and $n_2$ are whole numbers and $n_2$ is larger than $n_1$.

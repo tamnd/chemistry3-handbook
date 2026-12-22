@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.62pt" height="100.93pt" viewBox="0 0 337.62 100.93">
 <!-- figure f1-08-four-arrows-zero from figs/F1/f1-08-four-arrows-zero.py, function four_arrows_zero; fig:vec-four-arrows -->
-<metadata id="m3-figure">{"name": "f1-08-four-arrows-zero", "source": "figs/F1/f1-08-four-arrows-zero.py", "function": "four_arrows_zero", "labels": ["fig:vec-four-arrows"], "sha256": "e5f7fa22bf6949883761b0c268e3257d146c6c198564214b2bc6c599f7813cf7", "kind": "drawing", "alt": "Left: four arrows from one point to the corners of a tetrahedron. Right: the same four arrows one after the other. The fourth one ends at the start of the first one."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-four-arrows-zero", "source": "figs/F1/f1-08-four-arrows-zero.py", "function": "four_arrows_zero", "labels": ["fig:vec-four-arrows"], "sha256": "2c1de86f4db3a9d0516770580f293026da579edd02ba214ec7831ecc39ea95cb", "kind": "drawing", "alt": "Left: four arrows from one point to the corners of a tetrahedron. Right: the same four arrows one after the other. The fourth one ends at the start of the first one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

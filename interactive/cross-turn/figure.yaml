@@ -1,0 +1,48 @@
+# F1, chapter 8. Two arrows of the lengths 3 and 2 on a floor. The reader turns the second one round and sees the upright
+# arrow a x b grow, vanish and change its side. Both products are in the readout. The still picture is
+# figs/F1/f1-08-cross-product.py.
+uses: space
+inputs:
+  - key: angle
+    label: {en: "Angle from a to b, degrees", vi: "Góc từ a đến b, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: turn
+    label: {en: "Walk round the floor, degrees", vi: "Đi vòng quanh sàn, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -25
+readout:
+  - key: area
+    label: {en: "Upright part of a × b", vi: "Phần thẳng đứng của a × b"}
+    unit: ""
+    digits: 2
+  - key: dot
+    label: {en: "Scalar product a · b", vi: "Tích vô hướng a · b"}
+    unit: ""
+    digits: 2
+say:
+  up:
+    en: "From a to b you turn like a lid that opens. The arrow a × b points up."
+    vi: "Từ a đến b bạn quay như mở nắp. Mũi tên a × b hướng lên."
+  down:
+    en: "From a to b you turn like a lid that closes. The arrow a × b points down."
+    vi: "Từ a đến b bạn quay như đóng nắp. Mũi tên a × b hướng xuống."
+  line:
+    en: "The two arrows lie on one line. There is no area, and a × b is zero."
+    vi: "Hai mũi tên nằm trên một đường thẳng. Không có diện tích, và a × b bằng không."
+  right:
+    en: "A right angle. The area is as large as it can be, and the scalar product is zero."
+    vi: "Góc vuông. Diện tích lớn nhất có thể, và tích vô hướng bằng không."
+checks:
+  - in: {angle: 30, turn: -25}
+    out: {area: 3, dot: 5.196, say: up}
+  - in: {angle: -30, turn: 0}
+    out: {area: -3, dot: 5.196, say: down}
+  - in: {angle: 90, turn: 0}
+    out: {area: 6, dot: 0, say: right}
+  - in: {angle: 180, turn: 0}
+    out: {area: 0, dot: -6, say: line}

@@ -317,6 +317,16 @@
   dim: 1
   unit: 1
   home: F1/11-counting-and-chance
+- symbol: \bar k
+  name: mean of a count
+  dim: 1
+  unit: 1
+  home: F1/11-counting-and-chance
+- symbol: \sigma
+  name: spread of a count, its standard deviation
+  dim: 1
+  unit: 1
+  home: F1/11-counting-and-chance
 - symbol: f
   name: share of an acid that has split
   dim: 1

@@ -29,12 +29,13 @@ def photo(c):
         c.path([(x + 1.5 * math.cos(t), y + 0.95 * math.sin(t)) for t in [i * math.pi / 30 for i in range(60)]], closed=True, fill=tint(STEEL, 0.8), color=STEEL, width=1.0)
         heap(c, x, y, 0.95)
         if good:
-            c.polygon([(x0 + 0.4, 1.0), (x0 + 3.9, 1.0), (x0 + 3.9, 1.5), (x0 + 0.4, 1.5)], fill="#F3E7B8", width=0.8)
-            for i in range(0, 34):
-                u = x0 + 0.5 + 0.1 * i
-                c.segment((u, 1.5), (u, 1.5 - (0.2 if i % 10 == 0 else 0.1)), width=0.5)
-            for i in range(4):
-                said(c, x0 + 0.5 + i + (0.1 if i == 0 else 0), 1.17, str(i), pos="center")
+            c.polygon([(x0 + 0.4, 1.0), (x0 + 4.35, 1.0), (x0 + 4.35, 1.5), (x0 + 0.4, 1.5)], fill="#F3E7B8", width=0.8)
+            for i in range(0, 13):  # half centimetres; the dish is 3.0 wide in the drawing and 6 cm on the ruler
+                u = x0 + 0.5 + 0.25 * i
+                c.segment((u, 1.5), (u, 1.5 - (0.2 if i % 2 == 0 else 0.1)), width=0.5)
+            for i in range(7):
+                said(c, x0 + 0.5 + 0.5 * i + (0.02 if i == 0 else 0), 1.15, str(i), pos="center", size="scriptsize")
+            said(c, x0 + 3.95, 1.15, "cm", pos="center", size="scriptsize")
             c.polygon([(x0 + 4.1, 1.9), (x0 + 6.15, 1.9), (x0 + 6.15, 3.5), (x0 + 4.1, 3.5)], fill="white", width=0.8)
             for i, s in enumerate(("p. 23", "17 April 2026", "salt")):
                 hand(c, x0 + 4.2, 3.2 - 0.48 * i, s, color=INK)

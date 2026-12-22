@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-11-does-it-match from figs/F4/f4-11-does-it-match.py, function does_it_match; fig:han-overlay -->
-<metadata id="m3-figure">{"name": "f4-11-does-it-match", "source": "figs/F4/f4-11-does-it-match.py", "function": "does_it_match", "labels": ["fig:han-overlay"], "sha256": "8c967200f82cd8e4e5ebbcd635c03298b22e0e350dd2fbae569019a321ab0c19", "kind": "molecule-3d", "alt": "Left: a clay model with black above, white at the left, blue at the right and red behind. Middle: its mirror image, in which blue and red have changed places. Right: the second model lies over the first. Black and white fit, and a small red ball lies on the blue one and a small blue ball on the red one."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-does-it-match", "source": "figs/F4/f4-11-does-it-match.py", "function": "does_it_match", "labels": ["fig:han-overlay"], "sha256": "04c50c8c4dbaaa6b9f6e2673370c71ee6d71342d932b14b9743f9e6ed4231a93", "kind": "molecule-3d", "alt": "Left: a clay model with black above, white at the left, blue at the right and red behind. Middle: its mirror image, in which blue and red have changed places. Right: the second model lies over the first. Black and white fit, and a small red ball lies on the blue one and a small blue ball on the red one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

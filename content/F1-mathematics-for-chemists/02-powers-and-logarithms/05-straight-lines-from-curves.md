@@ -19,7 +19,7 @@ This is no accident. In each two hours the same *share* goes away, so the amount
 
 So draw the time on an ordinary axis, and the amount on a ruler of powers of ten.
 
-::: definition def:lgs-paper (Semi-logarithmic plot)
+::: definition def:lgs-paper (Semi-logarithmic plot) {lean="none: a definition, with nothing to prove"}
 A **semi-logarithmic plot** has one ordinary axis, where equal steps are equal differences, and one logarithmic axis, where equal steps are equal factors. An amount that changes by the same factor in each equal time gives a straight line on it.
 :::
 
@@ -51,7 +51,7 @@ The same decay twice, with a band of 1 mg above and below it. On semi-logarithmi
 
 Not every law is a decay. But the trick works for others as well. Take the logarithm, look at what came out, and choose the axes so that it has the form $y = b + mx$.
 
-::: derivation der:lgs-lines (Three curves made straight)
+::: derivation der:lgs-lines (Three curves made straight) {lean="none: three uses of the rules of der:lgs-rules"}
 <!-- chb:allow U004 the letters stand for pure numbers here, except T in kelvin -->
 *The variable is in the exponent*, $y = a\,\mathrm{e}^{bx}$. This is a growth, or a decay when $b$ is negative. The logarithm of the product is a sum:
 <!-- chb:allow U003, U004 the letters stand for pure numbers here, except T in kelvin -->

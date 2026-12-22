@@ -72,6 +72,10 @@ $$ r = k\,\frac{b\,o}{(1+b+o)^2}. $$ {#eq:cat-two-guests}
 Take away the oxygen, and the share with CO is $b/(1+b)$. With $b = [\ce{S}]/K_\mathrm{M}$ this is the busy share of @eq:cat-saturation.
 :::
 
+::: lean der:cat-two-guests
+**A computer checked this.** Lean took the three shares and the product of two of them, and checked @eq:cat-two-guests. It also found the best amount of CO: the rate is highest at $b = 1 + o$ and at no other place. That the guests lie by chance is an assumption. On a real metal, molecules of one kind may prefer to sit together.
+:::
+
 Now add more and more CO and keep the rest. At first $b$ is small, and the rate grows with it. But below the line stands a square. When $b$ is large, the rate goes as $b/b^2 = 1/b$. More CO makes the reaction of CO slower! With $o = 1$ the best is $b = 2$, and at $b = 20$ only a third of that rate is left (@fig:cat-crowding).
 
 ::: figure fig:cat-crowding {fig=p2-07-crowding width=1}

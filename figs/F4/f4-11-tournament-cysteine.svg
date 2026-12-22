@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-11-tournament-cysteine from figs/F4/f4-11-tournament-cysteine.py, function tournament_cysteine; fig:han-cysteine -->
-<metadata id="m3-figure">{"name": "f4-11-tournament-cysteine", "source": "figs/F4/f4-11-tournament-cysteine.py", "function": "tournament_cysteine", "labels": ["fig:han-cysteine"], "sha256": "eac7ad3e82ec33b3b2251bd17dbf0c370c92c5236ad0e62753f5c2113445219d", "kind": "drawing", "alt": "A carbon atom with four groups, and beside it a table with four rows. Nitrogen has rank 1. The two carbon atoms are equal in the first sphere. In the second, CH2SH has S, H, H and rank 2, and COOH has O, O, O and rank 3. Hydrogen has rank 4."}</metadata>
+<metadata id="m3-figure">{"name": "f4-11-tournament-cysteine", "source": "figs/F4/f4-11-tournament-cysteine.py", "function": "tournament_cysteine", "labels": ["fig:han-cysteine"], "sha256": "85f60d1ce36b65737773f1fa56233879aa61b570b490addb963c572534894398", "kind": "drawing", "alt": "A carbon atom with four groups, and beside it a table with four rows. Nitrogen has rank 1. The two carbon atoms are equal in the first sphere. In the second, CH2SH has S, H, H and rank 2, and COOH has O, O, O and rank 3. Hydrogen has rank 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

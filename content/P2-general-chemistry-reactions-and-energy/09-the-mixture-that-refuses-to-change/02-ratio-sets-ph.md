@@ -12,7 +12,7 @@ Three beakers with one ratio. A ball with a small one is \qty{1}{mmol} of the ac
 
 ## Turn the acid constant round {#sec:buf-turn-round}
 
-::: derivation der:buf-ratio (The pH of a buffer)
+::: derivation der:buf-ratio (The pH of a buffer) {lean="none: one equation solved for h, and one logarithm"}
 Take any weak acid $\ce{HA}$ with its base $\ce{A-}$, and write $h$ for $[\ce{H3O+}]$ in mol/L as before.
 
 1. The acid is at equilibrium: $K_\mathrm{a} = h\,[\ce{A-}]/[\ce{HA}]$.

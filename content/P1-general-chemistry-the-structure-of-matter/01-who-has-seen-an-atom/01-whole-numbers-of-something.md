@@ -38,7 +38,7 @@ The oxygen that goes with 1 g of carbon in two gases. The numbers come from the 
 
 Divide the two numbers. $2.664 / 1.332 = 2.000$. Neither number is simple. Their ratio is, and it is again a two.
 
-::: law law:ato-multiple-proportions (Law of multiple proportions) {evidence=xp:ato-wollaston}
+::: law law:ato-multiple-proportions (Law of multiple proportions) {evidence=xp:ato-wollaston lean="none: an empirical law; the derivation der:ato-whole-atoms says what whole atoms have to do with it"}
 Let two elements form more than one compound. Take the same mass of the first element in each compound, and compare the masses of the second. They stand to each other as small whole numbers. This is the **law of multiple proportions**.
 :::
 
@@ -52,6 +52,10 @@ $$ x_1 = \frac{b\,m_2}{a\,m_1}. $$
 In the second compound $d$ atoms of B go with $c$ atoms of A, so $x_2 = d\,m_2 / (c\,m_1)$. Divide:
 $$ \frac{x_1}{x_2} = \frac{b\,m_2}{a\,m_1} \times \frac{c\,m_1}{d\,m_2} = \frac{b\,c}{a\,d}. $$ {#eq:ato-whole-atoms}
 Both masses cancel. What is left are numbers that somebody could count.
+:::
+
+::: lean der:ato-whole-atoms
+**A computer checked this.** Lean is a program that checks a proof, step by step. It took any two masses above zero and any whole numbers of atoms, and it checked @eq:ato-whole-atoms. So whole atoms always give whole numbers. The other way round is not proved: whole numbers do not show that there are atoms. Lean cannot help with that. Experiments have to.
 :::
 
 That is the strength of the argument. Dalton did not know the mass of one atom, and he did not need it. Try it on two solids whose formulas you do not know.

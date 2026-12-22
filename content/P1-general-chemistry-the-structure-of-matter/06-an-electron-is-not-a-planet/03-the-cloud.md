@@ -24,7 +24,7 @@ What makes the chances? A wave again. In the box of @sec:orb-only-some-waves-fit
 
 And how do you get from a wave to a dot? Soon after, Max Born gave the answer. He took over an idea that Einstein had used for light. Where the wave of light is strong there are many photons, and "strong" is measured by the square of the height. So let the square of $\psi$ be the chance to find an electron [@born1954, p. 262].
 
-::: definition def:orb-density (Electron density)
+::: definition def:orb-density (Electron density) {lean="none: a definition, with nothing to prove"}
 The **electron density** at a place is $\psi^2$. It is the chance to find the electron in a small piece of room there, divided by the size of this piece.
 :::
 
