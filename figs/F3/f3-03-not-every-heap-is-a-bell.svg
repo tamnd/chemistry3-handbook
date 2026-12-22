@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.68pt" height="155.13pt" viewBox="0 0 378.68 155.13">
 <!-- figure f3-03-not-every-heap-is-a-bell from figs/F3/f3-03-not-every-heap-is-a-bell.py, function not_every_heap; fig:sca-not-every-heap-is-a-bell -->
-<metadata id="m3-figure">{"name": "f3-03-not-every-heap-is-a-bell", "source": "figs/F3/f3-03-not-every-heap-is-a-bell.py", "function": "not_every_heap", "labels": ["fig:sca-not-every-heap-is-a-bell"], "sha256": "065d0810b53ba14168c6055ce42afc1a37eec1bac8d17fb57683e137ef42eb74", "kind": "graph", "alt": "Three histograms. The digits 0 to 9 have ten bars of equal height. The waiting times are highest at zero and fall off to the right with a long tail; the mean lies to the right of the top. The bottles have two hills, at 500 and at 506 millilitres, and the mean, 503, lies in the valley between them. The means are marked."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-not-every-heap-is-a-bell", "source": "figs/F3/f3-03-not-every-heap-is-a-bell.py", "function": "not_every_heap", "labels": ["fig:sca-not-every-heap-is-a-bell"], "sha256": "48488d9c5b516ad62c1d746e07c8ed6bcc61dddae8b79584be8b6888ccbf8a63", "kind": "graph", "alt": "Three histograms. The digits 0 to 9 have ten bars of equal height. The waiting times are highest at zero and fall off to the right with a long tail; the mean lies to the right of the top. The bottles have two hills, at 500 and at 506 millilitres, and the mean, 503, lies in the valley between them. The means are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

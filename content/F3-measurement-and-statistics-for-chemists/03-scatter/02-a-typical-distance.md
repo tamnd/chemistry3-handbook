@@ -102,7 +102,7 @@ About three quarters within one $s$ and nearly all within two: that is what "typ
 One result in three views. (a) A spot on the metal and the number that the analysis gave. (b) The crowd of the 100 results; each dot is a reading and not a particle. (c) The result, the mean and the standard deviation as numbers, and as a line. The red-brown dot is the same result in all three. The piece of metal is a drawing.
 :::
 
-The five results had $s = 0.0021$ percent, and the hundred have 0.0030. Same rod, same chemist, same method. So $s$ scatters too, and @sec:sca-one-less warned us of that. How far to trust an $s$ from a few readings is a question of its own, and Section 3.5 takes it up.
+The five results had $s = 0.0021$ percent, and the hundred have 0.0030. Same rod, same chemist, same method. So $s$ scatters too, and @sec:sca-one-less warned us of that. How far to trust an $s$ from a few readings is a question of its own, and @sec:how-well-do-you-know-s takes it up.
 
 ::: pitfall pit:sca-s-is-not-the-error (What $s$ does not say)
 A small $s$ says that the readings lie close to each other. It does not say that they lie close to the truth. If the chemist's standard was wrong by a tenth, all 100 results are wrong by a tenth, and $s$ looks as good as before. Chapter 4 is about this.

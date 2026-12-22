@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.11pt" height="225.47pt" viewBox="0 0 303.11 225.47">
 <!-- figure f3-03-means-of-four from figs/F3/f3-03-means-of-four.py, function means_of_four; fig:sca-means-of-four -->
-<metadata id="m3-figure">{"name": "f3-03-means-of-four", "source": "figs/F3/f3-03-means-of-four.py", "function": "means_of_four", "labels": ["fig:sca-means-of-four"], "sha256": "d66571f21ae1457af967c238d872e7278b8b0fe0e4d64455641ece278c5a5474", "kind": "graph", "alt": "Two dot plots with the same scale from 0.062 to 0.082 percent. The 100 single results spread over all of it. The 25 means of four lie between 0.0658 and 0.0700 percent. Bars under the dots show the standard deviations, 0.0030 and 0.0013 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-means-of-four", "source": "figs/F3/f3-03-means-of-four.py", "function": "means_of_four", "labels": ["fig:sca-means-of-four"], "sha256": "74c081bb096979112e2090b91ae9dbc7c3500070c7f27c2b934da8a447bcfabd", "kind": "graph", "alt": "Two dot plots with the same scale from 0.062 to 0.082 percent. The 100 single results spread over all of it. The 25 means of four lie between 0.0658 and 0.0700 percent. Bars under the dots show the standard deviations, 0.0030 and 0.0013 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

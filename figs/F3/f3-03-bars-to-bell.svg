@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.68pt" height="133.23pt" viewBox="0 0 378.68 133.23">
 <!-- figure f3-03-bars-to-bell from figs/F3/f3-03-bars-to-bell.py, function bars_to_bell; fig:sca-bars-to-bell -->
-<metadata id="m3-figure">{"name": "f3-03-bars-to-bell", "source": "figs/F3/f3-03-bars-to-bell.py", "function": "bars_to_bell", "labels": ["fig:sca-bars-to-bell"], "sha256": "aec8ac9e3b13b016ad5a156e2dfcf035b4a173f22a5b36f3f08b70ce1951858f", "kind": "graph", "alt": "Three histograms with the same bell curve over them. Two coins give three wide bars that miss the curve. Ten coins give a staircase that follows it. Fifty coins give narrow bars that the curve nearly covers."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-bars-to-bell", "source": "figs/F3/f3-03-bars-to-bell.py", "function": "bars_to_bell", "labels": ["fig:sca-bars-to-bell"], "sha256": "5470491e2c2d74acebb63fef7a59409b48610f98a17c0d40cfb58a30d31aad69", "kind": "graph", "alt": "Three histograms with the same bell curve over them. Two coins give three wide bars that miss the curve. Ten coins give a staircase that follows it. Fifty coins give narrow bars that the curve nearly covers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

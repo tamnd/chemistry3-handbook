@@ -84,3 +84,9 @@ def groups(n):
 
 FOURS = groups(4)
 assert len(FOURS) == 25 and abs(deviation(FOURS) - 1.27) < 0.005 and abs(S / 2 - 1.52) < 0.005
+
+# The 2000 euro coins of shkedy2006, in grams. The list has no licence, so only the results of our own sums stand here:
+# the standard deviation of all coins, and the means of the eight packages of 250 in the order of the list.
+COINS_M, COINS_S = 7.5212, 0.0344
+PACKAGES = [7.5197, 7.5232, 7.5095, 7.5311, 7.5314, 7.5152, 7.5230, 7.5167]
+assert abs(mean(PACKAGES) - COINS_M) < 0.00005 and abs(deviation(PACKAGES) - 0.0076) < 0.00005

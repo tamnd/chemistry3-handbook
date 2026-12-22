@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="161.24pt" viewBox="0 0 376.94 161.24">
 <!-- figure f3-03-growing-histogram from figs/F3/f3-03-growing-histogram.py, function growing_histogram; fig:sca-growing-histogram -->
-<metadata id="m3-figure">{"name": "f3-03-growing-histogram", "source": "figs/F3/f3-03-growing-histogram.py", "function": "growing_histogram", "labels": ["fig:sca-growing-histogram"], "sha256": "3efd2beb27ea731e612e4894055ea35864de1bbc2de3a5272c977dfa6fd806de", "kind": "graph", "alt": "Three histograms of the magnesium. After 10 results there are six low bars with gaps. After 30 results there is a rough heap with holes. After 100 results there is one hill with its top from 0.067 to 0.069 percent. The last result is marked in each."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-growing-histogram", "source": "figs/F3/f3-03-growing-histogram.py", "function": "growing_histogram", "labels": ["fig:sca-growing-histogram"], "sha256": "246aa7feed4c22dec99c5780f042f0c0524de76759669cb26d97a1bed327d722", "kind": "graph", "alt": "Three histograms of the magnesium. After 10 results there are six low bars with gaps. After 30 results there is a rough heap with holes. After 100 results there is one hill with its top from 0.067 to 0.069 percent. The last result is marked in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

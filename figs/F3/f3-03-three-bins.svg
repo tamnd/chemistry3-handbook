@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.25pt" height="161.51pt" viewBox="0 0 374.25 161.51">
 <!-- figure f3-03-three-bins from figs/F3/f3-03-three-bins.py, function three_bins; fig:sca-three-bins -->
-<metadata id="m3-figure">{"name": "f3-03-three-bins", "source": "figs/F3/f3-03-three-bins.py", "function": "three_bins", "labels": ["fig:sca-three-bins"], "sha256": "de39f8fdfe53d5b346447115733e2511f12d0f4a563f8d05ae07850e2affbabf", "kind": "graph", "alt": "Three histograms of the same 100 results. With bins of 0.001 percent there are fifteen bars, a hill, two gaps, and one lone bar far to the right. With bins of 0.003 the hill has two equal tallest bars of 37. With bins of 0.010 there are only three bars, of 79, 20 and 1, and the hill is gone."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-three-bins", "source": "figs/F3/f3-03-three-bins.py", "function": "three_bins", "labels": ["fig:sca-three-bins"], "sha256": "f19d8a45391779d5250e745b232cf928463f922f97bc79c9ae5248548ffd152d", "kind": "graph", "alt": "Three histograms of the same 100 results. With bins of 0.001 percent there are fifteen bars, a hill, two gaps, and one lone bar far to the right. With bins of 0.003 the hill has two equal tallest bars of 37. With bins of 0.010 there are only three bars, of 79, 20 and 1, and the hill is gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

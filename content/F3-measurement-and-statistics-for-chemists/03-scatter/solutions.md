@@ -31,3 +31,17 @@ title: Solutions
 3. The distance of the difference is $e_1 - e_2$, and its square is $e_1^2 + e_2^2 - 2\,e_1 e_2$. The mean of the product is zero again, so the squares add as before: $\sqrt{0.02^2 + 0.02^2} = 0.028$ g. A difference scatters more than each of its parts, and not less.
 4. The scatter of single readings does not shrink with their number. With 50 readings $s$ is known well, and it is as large as before. What is small is $s/\sqrt{50}$, the scatter of the mean.
 :::
+
+::: answer chk:how-well-do-you-know-s
+1. $1/\sqrt{2(N-1)} = 0.2$ gives $2(N-1) = 25$, so $N$ is 13 or 14.
+2. $s = 0.04$ mL. From five readings it is uncertain by a third, 0.016 mL. The digits after the 4 say nothing.
+3. You cannot tell. Each $s$ is uncertain by half, so 0.02 and 0.04 can come from the same scatter.
+4. Average the squares: $\sqrt{(1^2 + 2^2 + 3^2)/3} = 2.2$ mg. It rests on $3 \times 2 = 6$ free distances, and is uncertain by about 30 percent.
+:::
+
+::: answer chk:what-repeating-cannot-do
+1. About 0.4 °C. The scatter of the mean is only $0.2/\sqrt{100} = 0.02$ °C, and the 0.4 °C is in all readings.
+2. All that was the same on that afternoon: a wrong concentration of the standard, a burette with wrong marks, one person who reads the end point too late. Any two of these will do.
+3. After shuffling, each group has coins from all eight packages. No group has a push of its own any more, so the products of two errors have the mean zero again.
+4. The rolls of one baker share something: the recipe, the hand or the scale. The scatter of the four means is mostly the difference between bakers. More rolls from each baker would not make it smaller, and more bakers would.
+:::
