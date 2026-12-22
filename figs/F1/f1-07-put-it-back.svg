@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="122.19pt" viewBox="0 0 376.25 122.19">
 <!-- figure f1-07-put-it-back from figs/F1/f1-07-put-it-back.py, function put_it_back; fig:req-put-it-back -->
-<metadata id="m3-figure">{"name": "f1-07-put-it-back", "source": "figs/F1/f1-07-put-it-back.py", "function": "put_it_back", "labels": ["fig:req-put-it-back"], "sha256": "c46edf8c9af05d40db7c1cdc3b63753091f3d203a610b4524e73e96134420d2c", "kind": "graph", "alt": "Three graphs over 12 hours, each with a curve from 100 and four short lines on it. In the first, a straight line falls below the axis and the short lines cross it. In the second the short lines are steeper than the curve. In the third the short lines lie along the curve."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-put-it-back", "source": "figs/F1/f1-07-put-it-back.py", "function": "put_it_back", "labels": ["fig:req-put-it-back"], "sha256": "c43c29697943e19f02281b2e49f5e0099a1b34a91e085bcd1901d57df70d442a", "kind": "graph", "alt": "Three graphs over 12 hours, each with a curve from 100 and four short lines on it. In the first, a straight line falls below the axis and the short lines cross it. In the second the short lines are steeper than the curve. In the third the short lines lie along the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

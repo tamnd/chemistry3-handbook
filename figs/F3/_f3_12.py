@@ -125,6 +125,34 @@ def relative_uncertainty(symbol):
     return float(w["uncertainty"]) / float(w["value"])
 
 
+def ends(symbol):
+    """The two ends of the interval of an element; for one number, the value minus and plus its uncertainty."""
+    w = WEIGHT[symbol]
+    if "interval" in w:
+        return tuple(float(v) for v in w["interval"])
+    return float(w["value"]) - float(w["uncertainty"]), float(w["value"]) + float(w["uncertainty"])
+
+
+def value_and_u(symbol):
+    """The middle and the standard uncertainty: the flat shape for an interval, and the uncertainty of the table for one number."""
+    a, b = ends(symbol)
+    return (a + b) / 2, (b - a) / (12 ** 0.5 if "interval" in WEIGHT[symbol] else 2)
+
+
+def molar_mass(formula):
+    """The molar mass in g/mol and its standard uncertainty for a formula such as {"C": 1, "O": 2}. The atoms of one element share
+    their doubt, so it counts as often as the atom, and the elements add as squares."""
+    parts = [(n, *value_and_u(s)) for s, n in formula.items()]
+    return sum(n * m for n, m, _ in parts), sum((n * u) ** 2 for n, _, u in parts) ** 0.5
+
+
+CO2 = molar_mass({"C": 1, "O": 2})
+assert (f"{CO2[0]:.4f}", f"{CO2[1]:.5f}") == ("44.0094", "0.00072")
+assert f"{value_and_u('C')[1]:.5f}" == "0.00058" and f"{value_and_u('O')[1]:.5f}" == "0.00021"
+KHP = molar_mass({"C": 8, "H": 5, "K": 1, "O": 4})
+assert (f"{KHP[0]:.4f}", f"{KHP[1]:.4f}") == ("204.2206", "0.0047") and f"{KHP[1] / KHP[0]:.1e}" == "2.3e-05"
+
+
 def tumbler(c, x, y, w, h, colour, full=0.8):
     """A drinking glass with its foot at (x, y), the middle of its lower edge, w wide at the top."""
     foot = 0.36 * w
@@ -159,6 +187,7 @@ def scatter_dots(n, seed, gap):
     return out
 
 
-__all__ = ["CHLORINE", "COPPER", "DELTA", "H1", "H2", "HEAVY", "INTERVAL", "JUICE", "LEAD_MASS", "LEAD_ORES", "LIGHT", "MEAN", "OTHER", "RANGES", "RIVERS",
-           "R_STANDARD", "SILVER", "STEP", "U_DELTA", "WATER", "WEIGHT", "WIDTH", "bottom_axis", "delta_of", "lead_shares", "lead_weight", "mean_mass",
-           "relative_uncertainty", "scatter_dots", "share", "tint", "tumbler", "weight"]
+__all__ = ["CHLORINE", "CO2", "COPPER", "DELTA", "H1", "H2", "HEAVY", "INTERVAL", "JUICE", "KHP", "LEAD_MASS", "LEAD_ORES", "LIGHT", "MEAN", "OTHER", "RANGES", "RIVERS",
+           "R_STANDARD", "SILVER", "STEP", "U_DELTA", "WATER", "WEIGHT", "WIDTH", "bottom_axis", "delta_of", "ends", "lead_shares", "lead_weight", "mean_mass",
+           "molar_mass", "relative_uncertainty", "scatter_dots", "share", "tint", "tumbler",
+           "value_and_u", "weight"]

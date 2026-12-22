@@ -1,0 +1,18 @@
+pair,smiles,centres,prop_1_en_2_yl_at_a_centre,methyl_across,oxygen_beside_methyl
+alpha-pinene,CC1=CCC2CC1C2(C)C,2,no,no,no
+butan-2-ol,CCC(C)O,1,no,no,no
+fenchone,CC1(C)C2CCC(C)(C2)C1=O,2,no,no,no
+camphor,CC1(C)C2CCC1(C)C(=O)C2,2,no,no,no
+rose oxide,CC1CCOC(C=C(C)C)C1,2,no,no,no
+beta-citronellol,OCCC(C)CCC=C(C)C,1,no,no,no
+menthol,CC1CCC(C(C)C)C(O)C1,3,no,no,no
+alpha-terpineol,CC1=CCC(C(C)(C)O)CC1,1,no,no,no
+limonene,CC1=CCC(C(C)=C)CC1,1,yes,yes,no
+carvone,CC1=CCC(C(C)=C)CC1=O,1,yes,yes,yes
+dihydrocarvone,CC1CCC(C(C)=C)CC1=O,2,yes,yes,yes
+dihydrocarveol,CC1CCC(C(C)=C)CC1O,3,yes,yes,yes
+dihydrocarvyl acetate,CC1CCC(C(C)=C)CC1OC(C)=O,3,yes,yes,yes
+perillyl alcohol,OCC1=CCC(C(C)=C)CC1,1,yes,no,no
+perillaldehyde,O=CC1=CCC(C(C)=C)CC1,1,yes,no,no
+isopulegol,CC1CCC(C(C)=C)C(O)C1,3,yes,yes,no
+limonene oxide,CC12CCC(C(C)=C)CC1O2,3,yes,yes,yes

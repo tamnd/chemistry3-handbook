@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure f1-07-first-three-views from figs/F1/f1-07-first-three-views.py, function first_three_views; fig:req-first-three-views -->
-<metadata id="m3-figure">{"name": "f1-07-first-three-views", "source": "figs/F1/f1-07-first-three-views.py", "function": "first_three_views", "labels": ["fig:req-first-three-views"], "sha256": "4e169fa3009ed7e840667b8d6d1643b61dc481505a376db16b1d0b9e9fbefc27", "kind": "three-views", "alt": "Three views of a bottle with technetium. What you see: the same bottle with a clear liquid at eight in the morning and eighteen hours later. What the particles do: 64 nuclei after 0, 6, 12 and 18 hours, with 64, 33, 19 and 14 left in one simulated run. What the symbols say: N is N0 times e to the minus k t, with its curve."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-first-three-views", "source": "figs/F1/f1-07-first-three-views.py", "function": "first_three_views", "labels": ["fig:req-first-three-views"], "sha256": "606be06ce1bac724fd4171feb83830010a84d7e95b20d76cb58343f16d4dbfc6", "kind": "three-views", "alt": "Three views of a bottle with technetium. What you see: the same bottle with a clear liquid at eight in the morning and eighteen hours later. What the particles do: 64 nuclei after 0, 6, 12 and 18 hours, with 64, 33, 19 and 14 left in one simulated run. What the symbols say: N is N0 times e to the minus k t, with its curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
