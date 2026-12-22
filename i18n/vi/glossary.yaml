@@ -388,6 +388,21 @@ entries:
     home: P2
     source: choice of this project
     note: "giai đoạn, as for an elementary step. No school or university textbook was opened for this term yet"
+  - en: rate law
+    vi: định luật tốc độ
+    home: P2
+    source: choice of this project
+    note: "the equation that gives the rate from the concentrations. No school or university textbook was opened for this term yet"
+  - en: pre-exponential factor
+    vi: thừa số trước hàm mũ
+    home: P2
+    source: choice of this project
+    note: "the A of the equation of Arrhenius, with the same words as in i18n/vi/quantities.yaml. No school or university textbook was opened for this term yet"
+  - en: reaction intermediate
+    vi: chất trung gian
+    home: P2
+    source: choice of this project
+    note: "made in one step of a mechanism and used up in a later one. No school or university textbook was opened for this term yet"
   - en: catalyst
     vi: chất xúc tác
     home: P2

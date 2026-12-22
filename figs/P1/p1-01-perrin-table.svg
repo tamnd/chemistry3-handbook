@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.44pt" height="215.16pt" viewBox="0 0 335.44 215.16">
 <!-- figure p1-01-perrin-table from figs/P1/p1-01-perrin-table.py, function table; fig:ato-perrin-table -->
-<metadata id="m3-figure">{"name": "p1-01-perrin-table", "source": "figs/P1/p1-01-perrin-table.py", "function": "table", "labels": ["fig:ato-perrin-table"], "sha256": "0a3616e51132d979fc5f89d0a494b4119db6bdd8b39a5dbc187fa5fc57f268d3", "kind": "graph", "alt": "Thirteen rows, one for each way to count, with a point on a scale from 5.5 to 8 times ten to the power 23. The points lie between 6.0 and 7.5. A dashed line marks the value of today, 6.022."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-perrin-table", "source": "figs/P1/p1-01-perrin-table.py", "function": "table", "labels": ["fig:ato-perrin-table"], "sha256": "886fc20d8bbf9064bd448441ce2e6f1c7689a5238574d45d15321f7ff15e61b0", "kind": "graph", "alt": "Thirteen rows, one for each way to count, with a point on a scale from 5.5 to 8 times ten to the power 23. The points lie between 6.0 and 7.5. A dashed line marks the value of today, 6.022."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

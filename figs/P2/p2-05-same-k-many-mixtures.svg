@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.61pt" height="177.69pt" viewBox="0 0 290.61 177.69">
 <!-- figure p2-05-same-k-many-mixtures from figs/P2/p2-05-same-k-many-mixtures.py, function same_k_many_mixtures; fig:far-same-k-many-mixtures -->
-<metadata id="m3-figure">{"name": "p2-05-same-k-many-mixtures", "source": "figs/P2/p2-05-same-k-many-mixtures.py", "function": "same_k_many_mixtures", "labels": ["fig:far-same-k-many-mixtures"], "sha256": "877fe2ca64809e649663e7771b7b42fd26874b4153183e35c3c325c594549971", "kind": "graph", "alt": "Moles of ester at the end against the moles of alcohol for one mole of acid, from 0 to 8. The seven measured points from 0.05 to 0.966 mole lie on one curve that rises fast and then bends toward one. The curve has K equal to 4."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-same-k-many-mixtures", "source": "figs/P2/p2-05-same-k-many-mixtures.py", "function": "same_k_many_mixtures", "labels": ["fig:far-same-k-many-mixtures"], "sha256": "9f9a93a67d89faad326fae2f80ce9359f75a785a4fe855478cf5a30d2d310319", "kind": "graph", "alt": "Moles of ester at the end against the moles of alcohol for one mole of acid, from 0 to 8. The seven measured points from 0.05 to 0.966 mole lie on one curve that rises fast and then bends toward one. The curve has K equal to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

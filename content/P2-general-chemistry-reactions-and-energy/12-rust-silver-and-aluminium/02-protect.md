@@ -39,7 +39,7 @@ The same scratch in a coat of tin. The tin stays whole and the iron goes into th
 :::
 
 ::: pitfall pit:cor-noble-coat (A coat of a nobler metal protects better)
-Gold does not rust, so a coat of gold should be the best coat. It is, until the first scratch. A coat of a metal below iron protects only as a wall. A coat of a metal above iron protects as a wall, and when the wall breaks it pays for the iron. Ask of each coat: what happens in the hole?
+Gold does not rust, so a coat of gold should be the best coat. It is, until the first scratch. A coat of a metal below iron protects only as a wall. A coat of a metal above iron protects as a wall, and when the wall breaks it pays for the iron. Ask of each coat: what happens in the hole? In @lab:cor-wool five pieces of steel wool, some with a strip of metal or with oil, use up the air in a glass, and a ruler shows how fast.
 :::
 
 The trick has a name: [cathodic protection]{.idx}. The iron is made into a cathode, and a cathode does not dissolve. It does not even need a coat. In 1822 the British navy asked Humphry Davy why the copper sheets on its wooden ships were eaten by the sea. With Michael Faraday as his assistant he fixed small pieces of zinc or iron to the copper, and in January 1824 he told the Royal Society that the corrosion had stopped [@ackland2024].

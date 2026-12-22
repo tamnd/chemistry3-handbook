@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.47pt" height="138.66pt" viewBox="0 0 301.47 138.66">
 <!-- figure p2-06-steps-and-sum from figs/P2/p2-06-steps-and-sum.py, function steps_and_sum; fig:fas-steps-and-sum -->
-<metadata id="m3-figure">{"name": "p2-06-steps-and-sum", "source": "figs/P2/p2-06-steps-and-sum.py", "function": "steps_and_sum", "labels": ["fig:fas-steps-and-sum"], "sha256": "a0990bffdf7c64e7acdf1c13c2382413e8ff9a29543bf3253449790e2856ffc7", "kind": "drawing", "sidecar": "45ac63bb00ae3f4999660e58794077b938626b05b6c9270fb7b3726fb8832f9f", "alt": "Four lines with reaction steps, one under the other. Step 1 stands twice: N2O5 breaks into NO2 and NO3, and back. Step 2: NO2 and NO3 give NO2, NO and O2. Step 3: NO and NO3 give two NO2. Both NO3, the NO and one NO2 are struck out on both sides. Under a line stands the sum: 2 N2O5 give 4 NO2 and O2."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-steps-and-sum", "source": "figs/P2/p2-06-steps-and-sum.py", "function": "steps_and_sum", "labels": ["fig:fas-steps-and-sum"], "sha256": "a0990bffdf7c64e7acdf1c13c2382413e8ff9a29543bf3253449790e2856ffc7", "kind": "drawing", "sidecar": "ada54d1654ed5ca8bf6a22d714bcad58cd342c5c59b426253a85cd68b4d835e1", "alt": "Four lines with reaction steps, one under the other. Step 1 stands twice: N2O5 breaks into NO2 and NO3, and back. Step 2: NO2 and NO3 give NO2, NO and O2. Step 3: NO and NO3 give two NO2. Both NO3, the NO and one NO2 are struck out on both sides. Under a line stands the sum: 2 N2O5 give 4 NO2 and O2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

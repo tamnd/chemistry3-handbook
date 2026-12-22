@@ -103,3 +103,77 @@ def pair_of_levels(c, x, y, down, up, left="", right="", low="", high="", wide=1
     if names:
         c.label((x + half, y + up), r"\sigma^*", pos="right", gap=3, color=UP)
         c.label((x + half, y - down), r"\sigma", pos="right", gap=3, color=DOWN)
+
+
+# The 2p part of the level diagram of two equal atoms: the name of each level, its height, and how many orbitals it has.
+# From oxygen on the sigma level is below the pi levels, and up to nitrogen it is above them.
+def ladder(electrons, swap):
+    """The levels from low to high as (name, height, orbitals, upper?, arrows), filled one after the other, one electron
+    in each orbital of a level before the second."""
+    rows = [("pi", -0.95, 2, False), ("sigma", -0.45, 1, False)] if swap else [("sigma", -1.15, 1, False),
+                                                                                ("pi", -0.65, 2, False)]
+    rows += [("pi*", 0.65, 2, True), ("sigma*", 1.35, 1, True)]
+    out = []
+    for name, y, k, high in rows:
+        n = min(electrons, 2 * k)
+        electrons -= n
+        first = min(n, k)
+        out.append((name, y, k, high, ["ud"[:1 + (i < n - first)] if i < first else "" for i in range(k)]))
+    assert electrons == 0
+    return out
+
+
+def order(rows):
+    """The bond order and the number of single electrons of a ladder."""
+    low = sum(len(a) for r in rows if not r[3] for a in r[4])
+    high = sum(len(a) for r in rows if r[3] for a in r[4])
+    return (low - high) / 2, sum(len(a) == 1 for r in rows for a in r[4])
+
+
+assert [order(ladder(n, n < 7)) for n in (2, 4, 6, 8, 10, 12)] == [(1, 2), (2, 0), (3, 0), (2, 2), (1, 0), (0, 0)]
+assert order(ladder(5, True))[0] == order(ladder(7, False))[0] == 2.5
+SIGN = {"pi": r"\pi", "sigma": r"\sigma", "pi*": r"\pi^*", "sigma*": r"\sigma^*"}
+
+
+def molecule_levels(c, x, y, rows, half=0.3, gap=0.16, k=1.0, size=0.42, names=True):
+    """Draw a ladder with its middle at (x, y); the two orbitals of a pi level stand side by side."""
+    for name, h, n, high, arrows in rows:
+        col = UP if high else DOWN
+        for i in range(n):
+            level(c, x + (i - (n - 1) / 2) * (2 * half + gap), y + k * h, half, col, arrows[i], size)
+        if names:
+            c.label((x + (n * (2 * half + gap) - gap) / 2, y + k * h), SIGN[name], pos="right", gap=3, color=col,
+                    size="footnotesize")
+
+
+# A 2p wave with the exponent of Slater's rule for oxygen, 4.55/2.
+ZETA = 2.275
+
+
+def p_wave(u, r):
+    """A 2p wave: u is the distance along its own direction and r the distance from the nucleus, in pm."""
+    return u / BOHR * np.exp(-ZETA * r / BOHR)
+
+
+def p_pair(points, d, head_on, sign):
+    """The sum (+1) or the difference (-1) of two 2p waves d pm apart along x, at the points (n, 3). Head on, the sum
+    means that the two sides that face each other have the same sign."""
+    x, y, z = np.asarray(points, float).T
+    left, right = np.sqrt((x + d / 2) ** 2 + y * y + z * z), np.sqrt((x - d / 2) ** 2 + y * y + z * z)
+    if head_on:
+        return p_wave(x + d / 2, left) + sign * p_wave(-(x - d / 2), right)
+    return p_wave(y, left) + sign * p_wave(y, right)
+
+
+def p_dots(d, head_on, sign, count, seed=12, box=230.0):
+    """Places of an electron in a pair of 2p waves, drawn by chance from the square: x, y in pm and the sign."""
+    rng = np.random.default_rng(seed)
+    top = 1.1 * float(np.max(p_pair(np.column_stack([a.ravel() for a in np.meshgrid(
+        np.linspace(-150, 150, 121), np.linspace(-100, 100, 81), [0.0])]), d, head_on, sign) ** 2))
+    out = []
+    while len(out) < count:
+        q = rng.uniform(-box, box, size=(200000, 3))
+        w = p_pair(q, d, head_on, sign)
+        ok = rng.uniform(0, top, size=len(q)) < w * w
+        out += [(a, b, s) for (a, b, _), s in zip(q[ok], w[ok], strict=True)]
+    return out[:count]

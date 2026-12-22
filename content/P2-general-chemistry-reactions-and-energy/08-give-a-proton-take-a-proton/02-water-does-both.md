@@ -50,9 +50,15 @@ A chain of five water molecules and one proton too many. The charge goes from th
 
 The first molecule gives a proton to the second. The second now has three hydrogen atoms, and it gives one to the third. It is a *different* proton. Four steps later the plus sign is eleven ångströms away, and no proton has gone further than one. Compare it with a row of people who pass buckets: the water arrives, and the people stay.
 
+How short is the step of one proton? @fig:pro-hydronium-3d (a) shows an oxonium ion with its nearest neighbours. Each of its three protons points at the oxygen atom of a water molecule. Panel (b) has one of these three lines. The proton sits \qty{1.02}{Å} from its own oxygen atom and \qty{1.54}{Å} from the next one. To belong to the next one it must come as near as 1.02 there. So it moves by $1.54 - 1.02 = \qty{0.52}{Å}$, and the plus sign moves by the whole 2.56. The charge goes five times as far as the proton.
+
+::: figure fig:pro-hydronium-3d {fig=p2-08-hydronium-3d width=1}
+(a) An oxonium ion holds three water molecules. (b) One of its three lines, before and after the proton moves, with the lengths in ångströms. This is our own computation for one group in empty space, and no measurement. In (b) we kept the two oxygen atoms still. In the liquid these lengths change all the time.
+:::
+
 A sodium ion has to push its way through the crowd, with its coat of water around it. That is why protons get through water faster than other ions of their size and charge [@swanson2007].
 
-Look at the last row of the figure again. All the molecules now point the other way. The chain does not work a second time from the left until they turn round. In a real liquid the molecules turn and wander all the time, chains form and break, and the charge often goes back the way that it came. The figure shows one lucky run.
+Look at the last row of @fig:pro-proton-relay again. All the molecules now point the other way. The chain does not work a second time from the left until they turn round. In a real liquid the molecules turn and wander all the time, chains form and break, and the charge often goes back the way that it came. The figure shows one lucky run.
 
 ## One product for all solutions {#sec:pro-product}
 

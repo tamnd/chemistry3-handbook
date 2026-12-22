@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.49pt" height="246.14pt" viewBox="0 0 329.49 246.14">
 <!-- figure p1-01-needle-over-atoms from figs/P1/p1-01-needle-over-atoms.py, function needle; fig:ato-needle -->
-<metadata id="m3-figure">{"name": "p1-01-needle-over-atoms", "source": "figs/P1/p1-01-needle-over-atoms.py", "function": "needle", "labels": ["fig:ato-needle"], "sha256": "b5182a25a4827d25276d35a85902f3c12a588efca933a8d6bfc2ee75fa7cb05f", "kind": "apparatus", "alt": "Two rows of grey balls are the surface. Over them hangs a needle of blue-green balls with one single ball at its lower end. A thick arrow goes from this ball to the surface, and thin dashed arrows from the two balls behind it. A dashed wavy line shows that the tip rises over each atom and sinks between two."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-needle-over-atoms", "source": "figs/P1/p1-01-needle-over-atoms.py", "function": "needle", "labels": ["fig:ato-needle"], "sha256": "5a3620778ebf009ad6a0e5d3b915243debaa4518e029f5c302370bc09e106f2a", "kind": "apparatus", "alt": "Two rows of grey balls are the surface. Over them hangs a needle of blue-green balls with one single ball at its lower end. A thick arrow goes from this ball to the surface, and thin dashed arrows from the two balls behind it. A dashed wavy line shows that the tip rises over each atom and sinks between two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="155.07pt" viewBox="0 0 377.96 155.07">
 <!-- figure p2-05-opening from figs/P2/p2-05-opening.py, function opening; fig:far-opening -->
-<metadata id="m3-figure">{"name": "p2-05-opening", "source": "figs/P2/p2-05-opening.py", "function": "opening", "labels": ["fig:far-opening"], "sha256": "8fcc6311cc6bb93bd692b958fe63a582b4a4c7587bd26e761b820dcc97dc9c19", "kind": "story", "alt": "Three drawings of one sealed glass tube with a gas. In ice water at 0 degrees Celsius the gas is pale. On the table at 25 degrees it is light brown. In hot water at 50 degrees it is dark red-brown."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-opening", "source": "figs/P2/p2-05-opening.py", "function": "opening", "labels": ["fig:far-opening"], "sha256": "cfbc01014dd9a1ce4c33c51c473f2b7cecb08005e31879747ba0b71e441736b5", "kind": "story", "alt": "Three drawings of one sealed glass tube with a gas. In ice water at 0 degrees Celsius the gas is pale. On the table at 25 degrees it is light brown. In hot water at 50 degrees it is dark red-brown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

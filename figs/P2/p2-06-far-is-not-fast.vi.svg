@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="231.88pt" viewBox="0 0 377.56 231.88">
 <!-- figure p2-06-far-is-not-fast from figs/P2/p2-06-far-is-not-fast.py, function far_is_not_fast; fig:fas-far-is-not-fast -->
-<metadata id="m3-figure">{"name": "p2-06-far-is-not-fast", "source": "figs/P2/p2-06-far-is-not-fast.py", "function": "far_is_not_fast", "labels": ["fig:fas-far-is-not-fast"], "sha256": "c33f8401364630d1888115fd7a7c3e45a02574d346984ae346810d9375232d5d", "kind": "graph", "sidecar": "7afcd1ddfe91285ee3c2a22fdf2ce11a3e3a60d1d8c0128efaefc6f7d7833ac6", "alt": "A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes farthest and takes 440 years."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-far-is-not-fast", "source": "figs/P2/p2-06-far-is-not-fast.py", "function": "far_is_not_fast", "labels": ["fig:fas-far-is-not-fast"], "sha256": "c33f8401364630d1888115fd7a7c3e45a02574d346984ae346810d9375232d5d", "kind": "graph", "sidecar": "72c19da290e86c2ecfcaa0d202f34614c133dab52eeeffff9d0a5c475ad007e1", "alt": "A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes farthest and takes 440 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

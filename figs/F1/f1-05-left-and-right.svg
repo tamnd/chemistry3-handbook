@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.43pt" height="188.76pt" viewBox="0 0 357.43 188.76">
 <!-- figure f1-05-left-and-right from figs/F1/f1-05-left-and-right.py, function left_and_right; fig:are-left-and-right -->
-<metadata id="m3-figure">{"name": "f1-05-left-and-right", "source": "figs/F1/f1-05-left-and-right.py", "function": "left_and_right", "labels": ["fig:are-left-and-right"], "sha256": "46857d6ad4f664ef3f30c907184f4416d7715d7b85ea46af6757783d2cf16aa7", "kind": "graph", "alt": "Twice the heat capacity of ice from 20 to 270 kelvin with five strips of 50 kelvin. On the left the strips stay under the curve, and their sum is 4349 joules. On the right they stand above it, and their sum is 6116 joules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-left-and-right", "source": "figs/F1/f1-05-left-and-right.py", "function": "left_and_right", "labels": ["fig:are-left-and-right"], "sha256": "a87f973544da46a97b7dcb1e89128e50cfceeff76b586c92941f33bff7ae3f46", "kind": "graph", "alt": "Twice the heat capacity of ice from 20 to 270 kelvin with five strips of 50 kelvin. On the left the strips stay under the curve, and their sum is 4349 joules. On the right they stand above it, and their sum is 6116 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

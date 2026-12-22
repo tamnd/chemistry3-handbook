@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.58pt" height="195.9pt" viewBox="0 0 376.58 195.9">
 <!-- figure p2-13-lab-fizz-count from figs/P2/p2-13-lab-fizz-count.py, function lab_fizz_count; fig:sea-lab-fizz-count -->
-<metadata id="m3-figure">{"name": "p2-13-lab-fizz-count", "source": "figs/P2/p2-13-lab-fizz-count.py", "function": "lab_fizz_count", "labels": ["fig:sea-lab-fizz-count"], "sha256": "2a0520ed85751b3c1cb86828413ecf524eb0fa951801d457d1a2ca3bb5a129df", "kind": "graph", "alt": "Two graphs. Left: the pH of five cups falls from about 8.3 while sparkling water goes in, fastest with no soda and slowest with 6 mL. A horizontal line at pH 6.9 is the colour of the cup R, and the curves meet it at 1, 5, 8, 15 and 22 g. Right: the grams that were needed against the millilitres of soda water, two simulated readings for each cup, on a rising line that meets the axis a little left of zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-lab-fizz-count", "source": "figs/P2/p2-13-lab-fizz-count.py", "function": "lab_fizz_count", "labels": ["fig:sea-lab-fizz-count"], "sha256": "fa54502b48c31a043edfaff1e67b112f63144867ac2c516ca3645fb50094d082", "kind": "graph", "alt": "Two graphs. Left: the pH of five cups falls from about 8.3 while sparkling water goes in, fastest with no soda and slowest with 6 mL. A horizontal line at pH 6.9 is the colour of the cup R, and the curves meet it at 1, 5, 8, 15 and 22 g. Right: the grams that were needed against the millilitres of soda water, two simulated readings for each cup, on a rising line that meets the axis a little left of zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

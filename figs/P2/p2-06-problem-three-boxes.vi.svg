@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.13pt" viewBox="0 0 378.07 121.13">
 <!-- figure p2-06-problem-three-boxes from figs/P2/p2-06-problem-three-boxes.py, function problem_three_boxes; fig:fas-problem-three-boxes -->
-<metadata id="m3-figure">{"name": "p2-06-problem-three-boxes", "source": "figs/P2/p2-06-problem-three-boxes.py", "function": "problem_three_boxes", "labels": ["fig:fas-problem-three-boxes"], "sha256": "230d9a03517089c462baf3794d3754ad0a3dcda9bc9e56938258f0a7ea0a8747", "kind": "particles", "sidecar": "161923e5625bc673bc1eb93cbcf9c723bf86c8941b01012c980f2ebdf518372c", "alt": "Three boxes of the same size. Box a has 12 green discs A and 2 grey squares B. Box b has 6 A and 6 B. Box c has 3 A and 6 B."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-problem-three-boxes", "source": "figs/P2/p2-06-problem-three-boxes.py", "function": "problem_three_boxes", "labels": ["fig:fas-problem-three-boxes"], "sha256": "230d9a03517089c462baf3794d3754ad0a3dcda9bc9e56938258f0a7ea0a8747", "kind": "particles", "sidecar": "9578f8d24530d42d359384393daca81496494e6b03244f4ac6f44b66a2a4c065", "alt": "Three boxes of the same size. Box a has 12 green discs A and 2 grey squares B. Box b has 6 A and 6 B. Box c has 3 A and 6 B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

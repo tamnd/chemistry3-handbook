@@ -1,0 +1,51 @@
+# F3, chapter 4. Four targets without their rings. More holes show the scatter better and never the bias. The holes are
+# simulated in figure.js with a fixed start of the random numbers. The still picture is
+# figs/F3/f3-04-targets-without-the-middle.py.
+inputs:
+  - key: n
+    label: {en: "Holes in each sheet", vi: "Số lỗ trên mỗi tờ"}
+    min: 5
+    max: 60
+    step: 5
+    start: 5
+  - key: rings
+    label: {en: "Rings (0 = hidden, 1 = shown)", vi: "Vòng (0 = giấu, 1 = hiện)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: one
+    label: {en: "<var>s</var>, sheet 1", vi: "<var>s</var>, tờ 1"}
+    unit: "g"
+    digits: 1
+  - key: two
+    label: {en: "<var>s</var>, sheet 2", vi: "<var>s</var>, tờ 2"}
+    unit: "g"
+    digits: 1
+  - key: three
+    label: {en: "<var>s</var>, sheet 3", vi: "<var>s</var>, tờ 3"}
+    unit: "g"
+    digits: 1
+  - key: four
+    label: {en: "<var>s</var>, sheet 4", vi: "<var>s</var>, tờ 4"}
+    unit: "g"
+    digits: 1
+say:
+  hidden:
+    en: "Two sheets are calm. Which of them is right? Add holes and see if that helps."
+    vi: "Hai tờ có các lỗ nằm sát nhau. Tờ nào đúng? Hãy thêm lỗ và xem có giúp được gì không."
+  more:
+    en: "Now you know the scatter of each sheet well. Of the centre you know as little as before."
+    vi: "Bây giờ bạn biết rõ độ tản mạn của mỗi tờ. Còn về tâm thì bạn vẫn không biết gì hơn trước."
+  shown:
+    en: "Only the rings show it. Sheets 2 and 3 are two rings too far to the right."
+    vi: "Chỉ có các vòng mới cho thấy điều đó. Tờ 2 và tờ 3 lệch sang phải hai vòng."
+# The four values of s were computed a second time with a program in Python that has its own copy of the generator.
+checks:
+  - in: {n: 5, rings: 0}
+    out: {one: 1.5015658765, two: 0.2478041178, three: 1.2549293144, four: 0.3480693141, say: hidden}
+  - in: {n: 30, rings: 0}
+    out: {one: 1.2934696531, two: 0.2918763886, three: 1.3586247656, four: 0.3266021849, say: more}
+  - in: {n: 60, rings: 1}
+    out: {one: 1.2310668435, two: 0.2954230537, three: 1.2915150097, four: 0.3146710596, say: shown}

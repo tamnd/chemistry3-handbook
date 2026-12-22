@@ -1,1 +1,0 @@
-- Added: the block of the simulation `both-ways` in P2, Section 5.1.

@@ -15,7 +15,7 @@ Or somebody finds a shorter way. For that, let us look at how an area grows.
 Go back to the ice. The heat from 20 K to 270 K is an area. So is the heat from 20 K to 170 K, or to any other temperature. Let the end move to the right. The area gets larger, and you can draw it as a curve of its own, as in @fig:are-area-function. We call it the *area function*. It says how much there is up to here.
 
 ::: figure fig:are-area-function {fig=f1-05-area-function width=1 interactive=area-grows}
-Left: the heat capacity of one mole of ice, with the area from 20 K to 170 K. Right: this area for each end temperature. To 170 K it is 2.16 kJ, one point of the new curve.
+Left: the heat capacity of one mole of ice, with the area from 20 K to 170 K. Right: this area for each end temperature. To 170 K it is 2.17 kJ, one point of the new curve.
 :::
 
 Compare the two curves. On the left the height is small at first, so a step to the right adds a low strip, and the curve on the right climbs slowly. Later the height is large. The same step adds a high strip, and the curve on the right gets steep. The *height* on the left is the *steepness* on the right.
@@ -91,7 +91,7 @@ And the way back? Some instruments count the charge and do not show the current.
 
 ## Below the axis {#sec:are-below}
 
-A rechargeable cell drives a small lamp for 30 minutes with 0.40 A. Then the lamp is switched off for ten minutes. After that a charger sends 0.30 A back into the cell for 20 minutes. How much charge has left the cell? In @fig:are-below the current that runs out is above the axis, and the current that runs in is below it.
+A rechargeable cell drives a small lamp for 30 minutes with 0.40 A. Then the lamp is switched off for ten minutes. After that a charger sends 0.30 A back into the cell for 20 minutes. The charger's current counts backwards. How much charge has gone through the cell on balance? In @fig:are-below the current that runs out is above the axis, and the current that runs in is below it.
 
 ::: figure fig:are-below {fig=f1-05-below-the-axis width=1}
 The current out of the cell. While it is charged, the current runs the other way, and its curve lies below the axis. The strips there count with a minus.
@@ -101,7 +101,7 @@ A height below the axis is a negative number. Times a width it is a negative str
 
 $$ Q = \qty{0.40}{A} \times \qty{1800}{s} - \qty{0.30}{A} \times \qty{1200}{s} = \qty{720}{C} - \qty{360}{C} = \qty{360}{C}. $$
 
-The cell has lost 360 C. Another question has another answer. If you ask how much charge has moved through the wire in one way or the other, then you must add the two areas without their signs, and it is 1080 C. The integral answers the first question. For the second one you cut the way at the axis and turn the lower part up.
+On balance 360 C have gone through the cell, and this much is missing before it is full again. The cell has not lost any charge: what goes out at one end comes in at the other. Another question has another answer. If you ask how much charge has moved through the wire in one way or the other, then you must add the two areas without their signs, and it is 1080 C. The integral answers the first question. For the second one you cut the way at the axis and turn the lower part up.
 
 There is a second place where a minus comes from. Let the ice cool from 273 K to 20 K. All steps go to the left now, so each $\Delta T$ is negative, and so is the sum:
 $$ \int_b^a f\,\mathrm{d}x = -\int_a^b f\,\mathrm{d}x. $$ {#eq:are-turned}
@@ -117,7 +117,7 @@ Chemistry lives with an unknown C all the time. No instrument reads the whole en
 
 ::: check chk:slope-and-area
 1. The area under a rate, from 0 to $t$, is the concentration that has reacted. What is the slope of this area function at the time $t$?
-2. A current is 0.50 A for 100 s, and then somebody opens the switch. Draw the charge that has passed, from 0 to 200 s. Where does the curve have no slope, and which condition of @thm:are-fundamental does not hold there?
+2. A current is 0.50 A for 100 s, and then somebody opens the switch. Draw the charge that has passed, from 0 to 200 s. At which moment can you not say what its slope is, and which condition of @thm:are-fundamental does not hold there?
 3. Find the area under $2x$ from 1 to 4 with @eq:are-ends. Then find it again as a figure with straight sides.
 4. Somebody says: "The current is zero now, so no copper is on the net." What has been mixed up?
 :::

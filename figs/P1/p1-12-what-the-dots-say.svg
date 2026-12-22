@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.52pt" height="77.66pt" viewBox="0 0 331.52 77.66">
 <!-- figure p1-12-what-the-dots-say from figs/P1/p1-12-what-the-dots-say.py, function what_the_dots_say; fig:mag-what-the-dots-say -->
-<metadata id="m3-figure">{"name": "p1-12-what-the-dots-say", "source": "figs/P1/p1-12-what-the-dots-say.py", "function": "what_the_dots_say", "labels": ["fig:mag-what-the-dots-say"], "sha256": "1e583cfb5b54348544fa885bdb0a4acef16385362923e1ce74c7b5c83990a5fe", "kind": "drawing", "alt": "Two drawings of the molecule of oxygen. Left: a double bond and two lone pairs on each atom; it passes the test of the length and fails the test of the magnet. Right: a single bond, two lone pairs and one single electron on each atom; it passes the magnet and fails the length."}</metadata>
+<metadata id="m3-figure">{"name": "p1-12-what-the-dots-say", "source": "figs/P1/p1-12-what-the-dots-say.py", "function": "what_the_dots_say", "labels": ["fig:mag-what-the-dots-say"], "sha256": "393612b82628d9d9e80bb5fc067204ff0502a9a740f31468630c83f14c679174", "kind": "drawing", "alt": "Two drawings of the molecule of oxygen. Left: a double bond and two lone pairs on each atom; it passes the test of the length and fails the test of the magnet. Right: a single bond, two lone pairs and one single electron on each atom; it passes the magnet and fails the length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

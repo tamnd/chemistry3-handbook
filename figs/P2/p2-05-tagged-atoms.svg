@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="131.4pt" viewBox="0 0 377.64 131.4">
 <!-- figure p2-05-tagged-atoms from figs/P2/p2-05-tagged-atoms.py, function tagged_atoms; fig:far-tagged-atoms -->
-<metadata id="m3-figure">{"name": "p2-05-tagged-atoms", "source": "figs/P2/p2-05-tagged-atoms.py", "function": "tagged_atoms", "labels": ["fig:far-tagged-atoms"], "sha256": "30c6e1514521e91ccdc10be11d7b87cf11f9ba53d469d8b894b172f6d78a71c1", "kind": "particles", "alt": "Three pictures of one box with four pairs N2O4 and two single molecules NO2 in each. Two nitrogen atoms have a mark. In the first picture both are in single molecules, in the second one is in a pair, in the third both are in pairs."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-tagged-atoms", "source": "figs/P2/p2-05-tagged-atoms.py", "function": "tagged_atoms", "labels": ["fig:far-tagged-atoms"], "sha256": "a1a628bd68f678bb8680c6b76ba21ee6d890018fbf45b980fd9aa09481eafb67", "kind": "particles", "alt": "Three pictures of one box with four pairs N2O4 and two single molecules NO2 in each. Two nitrogen atoms have a mark. In the first picture both are in single molecules, in the second one is in a pair, in the third both are in pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

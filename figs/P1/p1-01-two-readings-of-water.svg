@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.9pt" height="117.34pt" viewBox="0 0 366.9 117.34">
 <!-- figure p1-01-two-readings-of-water from figs/P1/p1-01-two-readings-of-water.py, function two_readings; fig:ato-two-readings-of-water -->
-<metadata id="m3-figure">{"name": "p1-01-two-readings-of-water", "source": "figs/P1/p1-01-two-readings-of-water.py", "function": "two_readings", "labels": ["fig:ato-two-readings-of-water"], "sha256": "da7b597afc461d62f811908943ecdccabb9585e6ac98b3a810351d2ca92fc54f", "kind": "particles", "alt": "Above, the measured fact: 1 g of hydrogen goes with 7.94 g of oxygen. Below on the left the reading of Dalton, one atom of each, so an atom of oxygen is 7.94 times as heavy as one of hydrogen. On the right two atoms of hydrogen for one of oxygen, so an atom of oxygen is 15.9 times as heavy."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-two-readings-of-water", "source": "figs/P1/p1-01-two-readings-of-water.py", "function": "two_readings", "labels": ["fig:ato-two-readings-of-water"], "sha256": "a8623f5c95c5c72906f3e2192d65355738fd0d7c8c143699e45301994d545ef6", "kind": "particles", "alt": "Above, the measured fact: 1 g of hydrogen goes with 7.94 g of oxygen. Below on the left the reading of Dalton, one atom of each, so an atom of oxygen is 7.94 times as heavy as one of hydrogen. On the right two atoms of hydrogen for one of oxygen, so an atom of oxygen is 15.9 times as heavy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

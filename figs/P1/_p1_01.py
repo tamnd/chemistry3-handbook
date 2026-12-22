@@ -8,9 +8,13 @@ The numbers of Perrin come from Les Atomes (1913): COLUMN has the four heights i
 used, 5 um over the floor, with his relative numbers of grains (page 147), and TRACK the middle one of the three tracks
 on page 165, read by us from the printed grid. One square of the grid is 50/16 micrometres, and 30 s go by from one point
 to the next.
+
+coin_rows() is one simulated run of the lab with twenty coins, 20 rows of +1 and -1, and STOPS are the counts of coins after
+which the lab writes down the place.
 """
 
 import math
+import random
 
 from chb.figlib import tint
 
@@ -51,3 +55,16 @@ def mean_square(track, k):
     """The mean square of the distance between points that are k steps apart, in the square of the unit."""
     d = [math.dist(track[i], track[i + k]) ** 2 for i in range(len(track) - k)]
     return sum(d) / len(d)
+
+
+STOPS = (4, 9, 16, 20)
+
+
+def coin_rows(seed=1905, rounds=20):
+    rnd = random.Random(seed)
+    return [[rnd.choice((1, -1)) for _ in range(20)] for _ in range(rounds)]
+
+
+def coin_squares(rows):
+    """The mean square of the place after 4, 9, 16 and 20 coins."""
+    return [sum(sum(r[:k]) ** 2 for r in rows) / len(rows) for k in STOPS]

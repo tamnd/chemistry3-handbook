@@ -46,4 +46,4 @@ The table was typed two times from the page image. The second typing was made wi
 
 ## Misfits
 
-The current times the time gives the printed charge within 0.006 C, but for runs 18 (0.033 C) and 27 (0.050 C). The small corrections of the authors, which the table does not list, can be the reason. The extract has the numbers as they are printed.
+The current times the time gives the printed charge within 0.006 C, but for runs 18 (0.029 C) and 27 (0.050 C). The small corrections of the authors, which the table does not list, can be the reason. The extract has the numbers as they are printed.

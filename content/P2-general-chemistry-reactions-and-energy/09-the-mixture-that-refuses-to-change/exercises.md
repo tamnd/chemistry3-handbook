@@ -49,7 +49,7 @@ Vinegar has \qty{0.83}{mol/L} of ethanoic acid, and baking soda is $\ce{NaHCO3}$
 :::
 
 ::: figure fig:buf-problem-match {fig=p2-09-problem-match width=1}
-For @exr:buf-match. (a) Three acids, each 25 mL with 0.10 mol/L, and sodium hydroxide of the same strength. Computed. (b) Six acid particles are left in each box, with the six ions or molecules that came from the other half. Water and sodium ions are left out.
+For @exr:buf-match. (a) Three acids, each 25 mL with 0.10 mol/L, and sodium hydroxide of the same strength. Computed. (b) Six of twelve acid particles are left in each box. Water and sodium ions are left out, and chloride is drawn in Y only.
 :::
 
 ::: exercise exr:buf-powder {level=2 kind=data}

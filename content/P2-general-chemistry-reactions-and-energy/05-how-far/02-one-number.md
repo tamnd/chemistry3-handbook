@@ -32,7 +32,7 @@ Why this quotient? The last section has the reason. The forward rate goes with a
 
 ## What the 2 in the equation does {#sec:far-power}
 
-For the brown gas there is one kind of molecule on each side, but the equation has a 2. Try the simple ratio first. The brothers Natanson measured the gas at 49.7 °C at five pressures. The gas gets lighter for its volume when pairs split, so its weight tells how many have. From their numbers [@nernst1904, p. 440] follow the pressures that each gas has for itself, its [partial pressure]{.idx} $p(\ce{N2O4})$ and $p(\ce{NO2})$:
+For the brown gas there is one kind of molecule on each side, but the equation has a 2. Try the simple ratio first. The brothers Natanson measured the gas at 49.7 °C at five pressures. The gas gets lighter for its volume when pairs split, so its weight tells how many have. From their numbers [@nernst1904, p. 440] follow the pressures that each gas has for itself, its [partial pressure]{.idx} $p(\ce{N2O4})$ and $p(\ce{NO2})$. The last two columns are computed before rounding:
 
 | $p(\ce{N2O4})$, bar | $p(\ce{NO2})$, bar | $p(\ce{NO2})/p(\ce{N2O4})$ | square of $p(\ce{NO2})$ over $p(\ce{N2O4})$ |
 |--------:|--------:|------------:|--------------------:|

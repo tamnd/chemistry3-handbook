@@ -1,0 +1,69 @@
+# P1, chapter 12. The levels that come from the 2p orbitals of two equal atoms, filled from the lowest one up, one electron in
+# each orbital of a level first. Two boron atoms bring two such electrons, two neon atoms twelve. The bond order is half the
+# difference of the electrons below and above; the filled pair of levels from the 2s orbitals adds nothing to it. The lengths are
+# the measured ones of Huber and Herzberg. The still picture is figs/P1/p1-12-fill-the-molecule.py.
+inputs:
+  - key: particle
+    label: {en: "Step from B₂ to Ne₂", vi: "Bước từ B₂ đến Ne₂"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: electrons
+    label: {en: "Electrons from the 2p orbitals", vi: "Số electron từ các orbital 2p"}
+    digits: 0
+  - key: order
+    label: {en: "Bond order", vi: "Bậc liên kết"}
+    digits: 1
+  - key: singles
+    label: {en: "Single electrons", vi: "Số electron độc thân"}
+    digits: 0
+say:
+  b2:
+    en: "B₂. Two equal π orbitals, two electrons, one in each. A magnet pulls on it."
+    vi: "B₂. Hai orbital π như nhau, hai electron, mỗi orbital một electron. Nam châm hút phân tử này."
+  c2:
+    en: "C₂. Both π orbitals are full, and σ is still empty."
+    vi: "C₂. Cả hai orbital π đã đầy, còn σ vẫn trống."
+  n2plus:
+    en: "N₂⁺. The σ orbital has one electron. One more makes the bond of nitrogen complete."
+    vi: "N₂⁺. Orbital σ có một electron. Thêm một electron nữa là liên kết của nitơ đầy đủ."
+  n2:
+    en: "N₂. All bonding places are taken, and nothing sits above. The shortest bond of the row. From here on each electron must go up."
+    vi: "N₂. Mọi chỗ liên kết đã đầy, phía trên không có gì. Đây là liên kết ngắn nhất của dãy. Từ đây electron mới phải lên trên."
+  o2plus:
+    en: "O₂⁺. The first electron in π*. The σ level has moved below the π levels, but that does not change the count."
+    vi: "O₂⁺. Electron đầu tiên ở π*. Mức σ đã xuống dưới các mức π, nhưng phép đếm không đổi."
+  o2:
+    en: "O₂. Two electrons for two equal π* orbitals: one in each. Order two and a magnet, from one rule."
+    vi: "O₂. Hai electron cho hai orbital π* như nhau: mỗi orbital một electron. Bậc hai và từ tính, từ cùng một quy tắc."
+  o2minus:
+    en: "O₂⁻. A third electron in π*. The bond gets weaker and longer."
+    vi: "O₂⁻. Electron thứ ba ở π*. Liên kết yếu hơn và dài hơn."
+  f2:
+    en: "F₂. Both π* orbitals are full. One pair is left over for the bond."
+    vi: "F₂. Cả hai orbital π* đã đầy. Chỉ còn lại một cặp cho liên kết."
+  ne2:
+    en: "Ne₂. As many above as below. No bond, for the same reason as in He₂."
+    vi: "Ne₂. Trên và dưới bằng nhau. Không có liên kết, cùng lí do như He₂."
+# Counted by hand.
+checks:
+  - in: {particle: 1}
+    out: {electrons: 2, order: 1, singles: 2, say: b2}
+  - in: {particle: 2}
+    out: {electrons: 4, order: 2, singles: 0, say: c2}
+  - in: {particle: 3}
+    out: {electrons: 5, order: 2.5, singles: 1, say: n2plus}
+  - in: {particle: 4}
+    out: {electrons: 6, order: 3, singles: 0, say: n2}
+  - in: {particle: 5}
+    out: {electrons: 7, order: 2.5, singles: 1, say: o2plus}
+  - in: {particle: 6}
+    out: {electrons: 8, order: 2, singles: 2, say: o2}
+  - in: {particle: 7}
+    out: {electrons: 9, order: 1.5, singles: 1, say: o2minus}
+  - in: {particle: 8}
+    out: {electrons: 10, order: 1, singles: 0, say: f2}
+  - in: {particle: 9}
+    out: {electrons: 12, order: 0, singles: 0, say: ne2}

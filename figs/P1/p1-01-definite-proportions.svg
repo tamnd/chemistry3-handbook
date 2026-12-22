@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.52pt" height="113.15pt" viewBox="0 0 366.52 113.15">
 <!-- figure p1-01-definite-proportions from figs/P1/p1-01-definite-proportions.py, function definite; fig:ato-definite-proportions -->
-<metadata id="m3-figure">{"name": "p1-01-definite-proportions", "source": "figs/P1/p1-01-definite-proportions.py", "function": "definite", "labels": ["fig:ato-definite-proportions"], "sha256": "ad069bb6766f399d26e0a1d296c2807ae53284298f73ca65416c436649683161", "kind": "graph", "alt": "Three bars of equal length, each 100 parts of green copper carbonate. The part that stays as black oxide is 69.4 for a powder that Proust made in a glass, 69.7 for malachite from a mine, and 71.9 from the formula of today. The rest is gas and water."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-definite-proportions", "source": "figs/P1/p1-01-definite-proportions.py", "function": "definite", "labels": ["fig:ato-definite-proportions"], "sha256": "4a772c447063b27e808d127cd17f9aa5ebee5140789c0423abd6e3aaec8e9393", "kind": "graph", "alt": "Three bars of equal length, each 100 parts of green copper carbonate. The part that stays as black oxide is 69.4 for a powder that Proust made in a glass, 69.7 for malachite from a mine, and 71.9 from the formula of today. The rest is gas and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

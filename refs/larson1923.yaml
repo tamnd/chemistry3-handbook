@@ -8,5 +8,7 @@ number: 12
 year: 1923
 pages: 2918-2930
 doi: 10.1021/ja01665a017
-open: false
-note: Measured percentages of ammonia at equilibrium, the target of the calculation of P3.
+url: https://archive.org/details/dli.ernet.229538
+accessed: 2026-12-22
+open: true
+note: Measured percentages of ammonia at equilibrium from 325 to 1000 °C and from 10 to 100 atm, reached from both sides. Read in a scan of volume 45 at the Internet Archive.

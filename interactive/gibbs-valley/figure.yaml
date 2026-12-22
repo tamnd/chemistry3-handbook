@@ -1,0 +1,59 @@
+# P2, chapter 5. The Gibbs energy of N2O4 and NO2 under a piston against the part that is split. The values are those of the NBS
+# table (57.20 and 4.73 kJ/mol at 25 °C); the enthalpy of reaction is taken as constant. The slope of the curve at the ball is
+# the Gibbs energy of reaction there. The still picture is figs/P2/p2-05-gibbs-valley.py.
+inputs:
+  - key: part
+    label: {en: "Where the ball lies: part split", vi: "Vị trí viên bi: phần bị tách"}
+    unit: "%"
+    min: 1
+    max: 99
+    step: 1
+    start: 60
+  - key: t
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: -10
+    max: 100
+    step: 1
+    start: 25
+  - key: p
+    label: {en: "Pressure on the piston", vi: "Áp suất lên piston"}
+    unit: bar
+    min: 0.1
+    max: 5
+    step: 0.1
+    start: 1
+readout:
+  - key: k
+    label: {en: "<var>K</var>", vi: "<var>K</var>"}
+    digits: 3
+  - key: dg
+    label: {en: "Δ<var>G</var> at the ball", vi: "Δ<var>G</var> tại viên bi"}
+    unit: kJ/mol
+    digits: 2
+  - key: low
+    label: {en: "Lowest point: part split", vi: "Điểm thấp nhất: phần bị tách"}
+    unit: "%"
+    digits: 1
+say:
+  right:
+    en: "The curve falls to the right here, so more N2O4 splits."
+    vi: "Ở đây đường cong dốc xuống về bên phải, nên thêm N2O4 bị tách."
+  left:
+    en: "The curve falls to the left here, so NO2 joins to N2O4."
+    vi: "Ở đây đường cong dốc xuống về bên trái, nên NO2 ghép lại thành N2O4."
+  rest:
+    en: "The ball lies at the lowest point. Nothing changes any more."
+    vi: "Viên bi nằm ở điểm thấp nhất. Không còn gì thay đổi nữa."
+# From a second program, which also finds the slope of G by two near points and its lowest point by search.
+checks:
+  - in: {part: 60, t: 25, p: 1}
+    out: {k: 0.14836786655872702, dg: 6.740261159969407, low: 18.911731579076758, say: left}
+  - in: {part: 10, t: 25, p: 1}
+    out: {k: 0.14836786655872702, dg: -3.2245405026136984, low: 18.911731579076758, say: right}
+  - in: {part: 19, t: 25, p: 1}
+    out: {k: 0.14836786655872702, dg: 0.023947161170637443, low: 18.911731579076758, say: rest}
+  - in: {part: 50, t: 100, p: 5}
+    out: {k: 15.327719815385935, dg: -2.5829992624166165, low: 65.86898524068006, say: right}
+  - in: {part: 60, t: 0, p: 0.1}
+    out: {k: 0.017954330240935276, dg: 5.7419404335296775, low: 20.72622411749544, say: left}

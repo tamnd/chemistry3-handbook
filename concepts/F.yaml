@@ -234,6 +234,18 @@
     en: [GHS pictograms]
   home: F2/02-reading-the-label
   prerequisites: [hazard]
+- id: tare
+  term:
+    en: tare
+  forms:
+    en: [tares, tared]
+  home: F2/04-weighing-and-volume/01-a-balance-and-its-air
+  prerequisites: []
+- id: weighing-by-difference
+  term:
+    en: weighing by difference
+  home: F2/04-weighing-and-volume/02-by-difference
+  prerequisites: [tare]
 - id: standard-solution
   term:
     en: standard solution
@@ -333,31 +345,31 @@
 - id: trueness
   term:
     en: trueness
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/01-four-targets
   prerequisites: [measurement-error]
 - id: precision
   term:
     en: precision
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/01-four-targets
   prerequisites: [standard-deviation]
 - id: bias
   term:
     en: bias
   forms:
     en: [biases]
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/01-four-targets
   prerequisites: [trueness]
 - id: blank
   term:
     en: blank
   forms:
     en: [blanks]
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/02-how-to-find-a-bias
   prerequisites: [bias]
 - id: repeatability
   term:
     en: repeatability
-  home: F3/04-trueness-and-precision
+  home: F3/04-trueness-and-precision/05-the-same-again-or-another
   prerequisites: [precision]
 - id: uncertainty-budget
   term:
@@ -578,7 +590,7 @@
 - id: cis-trans-isomers
   term:
     en: cis-trans isomers
-  home: F4/04-complexes
+  home: F4/04-complexes/04-cis-and-trans
   prerequisites: [coordination-complex]
 - id: skeletal-formula
   term:

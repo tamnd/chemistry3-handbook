@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.81pt" viewBox="0 0 378.1 169.81">
 <!-- figure p2-06-problem-before-and-after from figs/P2/p2-06-problem-before-and-after.py, function problem_before_and_after; fig:fas-problem-before-and-after -->
-<metadata id="m3-figure">{"name": "p2-06-problem-before-and-after", "source": "figs/P2/p2-06-problem-before-and-after.py", "function": "problem_before_and_after", "labels": ["fig:fas-problem-before-and-after"], "sha256": "cc57a62206977860a00c545cbd43b88c6821e8cb66ffff993ae4d878b14621c5", "kind": "particles", "sidecar": "2caa6f0fe9c0c45c81df9a07f1e6a261a7801788773817d9d081978ff904b95c", "alt": "Two boxes. Ten seconds before the switch: 69 iodide ions, 3 molecules of vitamin C and 30 that are used. Ten seconds after it: 63 iodide ions, 3 iodine molecules and 33 used molecules of vitamin C."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-problem-before-and-after", "source": "figs/P2/p2-06-problem-before-and-after.py", "function": "problem_before_and_after", "labels": ["fig:fas-problem-before-and-after"], "sha256": "cc57a62206977860a00c545cbd43b88c6821e8cb66ffff993ae4d878b14621c5", "kind": "particles", "sidecar": "408caf8b6d4ffd48e426ae66dbf782311fc9c2dbbf9ce00442cc7f66f6b988e9", "alt": "Two boxes. Ten seconds before the switch: 69 iodide ions, 3 molecules of vitamin C and 30 that are used. Ten seconds after it: 63 iodide ions, 3 iodine molecules and 33 used molecules of vitamin C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

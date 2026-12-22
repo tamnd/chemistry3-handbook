@@ -118,7 +118,9 @@
   kit: none
   home: P1
   sources: [pubchem:26042, chebi:32234, wikidata:Q193521]
-  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+  differs:
+    clp: "Annex VI has an entry only for the powder with 1 % or more of particles of 10 μm or less: 022-006-00-2."
+    opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."
 - id: trichloromethane
   names:
     en: trichloromethane

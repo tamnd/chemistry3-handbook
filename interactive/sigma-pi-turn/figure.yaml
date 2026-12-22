@@ -1,0 +1,48 @@
+# P1, chapter 12. You look along the line through the two nuclei of O2 (120.75 pm apart) at the cut halfway between them. The
+# sigma orbital is the sum of two 2p waves that point along the line, the pi orbital the sum of two that point across it, with
+# the exponent of Slater's rule, 4.55/2. A mark stands 40 pm above the line. The molecule turns by the angle; the numbers are
+# the heights of the two waves at the mark against their heights before the turn: 1 for sigma and cos(angle) for pi.
+inputs:
+  - key: angle
+    label: {en: "Turn of the molecule about its line (°)", vi: "Góc quay phân tử quanh trục (°)"}
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+readout:
+  - key: sigma
+    label: {en: "Height of the σ wave at the mark", vi: "Độ cao của sóng σ tại dấu"}
+    unit: ""
+    digits: 2
+  - key: pi
+    label: {en: "Height of the π wave at the mark", vi: "Độ cao của sóng π tại dấu"}
+    unit: ""
+    digits: 2
+say:
+  start:
+    en: "Turn the molecule and watch the mark. Which of the two waves changes there?"
+    vi: "Hãy quay phân tử và nhìn vào dấu. Sóng nào trong hai sóng thay đổi ở đó?"
+  turning:
+    en: "The σ wave looks the same as before. The π wave has turned with the molecule."
+    vi: "Sóng σ trông vẫn như trước. Sóng π đã quay theo phân tử."
+  node:
+    en: "Now the node goes through the mark. The π wave is zero there."
+    vi: "Bây giờ mặt nút đi qua dấu. Sóng π bằng không ở đó."
+  minus:
+    en: "Past 90° the mark is on the other side of the node, and the sign of the π wave has changed."
+    vi: "Quá 90°, dấu nằm ở phía bên kia mặt nút, và sóng π đã đổi dấu."
+  half:
+    en: "Half a turn: the π wave has its old shape with the signs exchanged. The cloud, its square, is the old one."
+    vi: "Nửa vòng: sóng π có hình dạng cũ nhưng đổi dấu. Đám mây, tức bình phương của sóng, vẫn như cũ."
+# By hand: the cosine of 0, 60, 90, 120 and 180 degrees.
+checks:
+  - in: {angle: 0}
+    out: {sigma: 1, pi: 1, say: start}
+  - in: {angle: 60}
+    out: {sigma: 1, pi: 0.5, say: turning}
+  - in: {angle: 90}
+    out: {sigma: 1, pi: 0, say: node}
+  - in: {angle: 120}
+    out: {sigma: 1, pi: -0.5, say: minus}
+  - in: {angle: 180}
+    out: {sigma: 1, pi: -1, say: half}

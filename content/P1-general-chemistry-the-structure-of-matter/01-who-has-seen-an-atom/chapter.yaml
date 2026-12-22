@@ -1,7 +1,7 @@
 title: Who Has Seen an Atom?
-budget: 40
+budget: 50
 concepts: [law-of-multiple-proportions]
-figures: [p1-01-opening, p1-01-three-views-ice, p1-01-wollaston, p1-01-definite-proportions, p1-01-carbon-oxides-bars, p1-01-dalton-plate, p1-01-two-readings-of-water, p1-01-two-explanations, p1-01-brownian-track, p1-01-kicks-on-a-grain, p1-01-coin-walk, p1-01-root-of-time, p1-01-air-and-grains, p1-01-perrin-setup, p1-01-perrin-levels, p1-01-perrin-log-line, p1-01-perrin-table, p1-01-room-of-an-atom, p1-01-mass-and-room, p1-01-halving-foil, p1-01-gold-leaf, p1-01-drop-to-molecule, p1-01-needle-over-atoms, p1-01-graphite-stm, p1-01-brightness-line, p1-01-evidence-time-line, p1-01-one-atom-has-no-colour, p1-01-air-between]
+figures: [p1-01-opening, p1-01-three-views-ice, p1-01-wollaston, p1-01-definite-proportions, p1-01-carbon-oxides-bars, p1-01-dalton-plate, p1-01-two-readings-of-water, p1-01-two-explanations, p1-01-brownian-track, p1-01-kicks-on-a-grain, p1-01-coin-walk, p1-01-root-of-time, p1-01-air-and-grains, p1-01-perrin-setup, p1-01-perrin-levels, p1-01-perrin-log-line, p1-01-perrin-table, p1-01-room-of-an-atom, p1-01-mass-and-room, p1-01-halving-foil, p1-01-gold-leaf, p1-01-drop-to-molecule, p1-01-needle-over-atoms, p1-01-graphite-stm, p1-01-brightness-line, p1-01-evidence-time-line, p1-01-one-atom-has-no-colour, p1-01-air-between, p1-01-lab-sheet, p1-01-lab-walk-results, p1-01-lab-knobs, p1-01-lab-fifty-looks, p1-01-lab-target]
 sims: [random-walk]
-data: []
+data: [perrin-1909]
 sources: [perrin1913, perrin1910, wollaston1808, proust1799, dalton1808, ciaaw2026, pearle2010, williams2024, pubchem2026, swanson1953a, faraday1857, franklin1774, binnig1986, nobel1986, trixler2007, handbookgraphite, eigler1990, benzvi1986, nakhleh1992, harrison1996]

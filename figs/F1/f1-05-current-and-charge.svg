@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.45pt" height="246.96pt" viewBox="0 0 281.45 246.96">
 <!-- figure f1-05-current-and-charge from figs/F1/f1-05-current-and-charge.py, function current_and_charge; fig:are-current-and-charge -->
-<metadata id="m3-figure">{"name": "f1-05-current-and-charge", "source": "figs/F1/f1-05-current-and-charge.py", "function": "current_and_charge", "labels": ["fig:are-current-and-charge"], "sha256": "3f61b36871b1e62127b6ea5aea95a9db73ffde6d73d246d3d2a9dfa8517aa28a", "kind": "graph", "alt": "Two graphs over 40 minutes, one above the other. Above, the current falls from 0.50 to 0.01 ampere. The area of the first ten minutes is green, 190 coulombs. Below, the charge rises from zero towards a dashed line at 300 coulombs. At ten minutes it is 190 coulombs, and the tangent there has the slope 0.18 coulombs in each second."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-current-and-charge", "source": "figs/F1/f1-05-current-and-charge.py", "function": "current_and_charge", "labels": ["fig:are-current-and-charge"], "sha256": "64331601f3407ecc9c616b8d37d76b96d74a4ed1e97a5dc41373260c0f6cb173", "kind": "graph", "alt": "Two graphs over 40 minutes, one above the other. Above, the current falls from 0.50 to 0.01 ampere. The area of the first ten minutes is green, 190 coulombs. Below, the charge rises from zero towards a dashed line at 300 coulombs. At ten minutes it is 190 coulombs, and the tangent there has the slope 0.18 coulombs in each second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

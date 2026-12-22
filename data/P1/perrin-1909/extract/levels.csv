@@ -1,0 +1,14 @@
+series,radius_um,level_um,grains,calculated,page
+gamboge-1,0.14,5,200,201,English text of 1910
+gamboge-1,0.14,30,170,169,English text of 1910
+gamboge-1,0.14,55,146,142,English text of 1910
+gamboge-1,0.14,80,116,119,English text of 1910
+gamboge-1,0.14,105,100,100,English text of 1910
+gamboge-2,0.212,5,100,100,147
+gamboge-2,0.212,35,47,48,147
+gamboge-2,0.212,65,22.6,23,147
+gamboge-2,0.212,95,12,11.1,147
+mastic,0.52,0,1880,1880,148
+mastic,0.52,6,940,995,148
+mastic,0.52,12,530,528,148
+mastic,0.52,18,305,280,148

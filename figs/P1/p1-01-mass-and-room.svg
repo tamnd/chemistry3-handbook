@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.86pt" height="164.69pt" viewBox="0 0 377.86 164.69">
 <!-- figure p1-01-mass-and-room from figs/P1/p1-01-mass-and-room.py, function mass_and_room; fig:ato-mass-and-room -->
-<metadata id="m3-figure">{"name": "p1-01-mass-and-room", "source": "figs/P1/p1-01-mass-and-room.py", "function": "mass_and_room", "labels": ["fig:ato-mass-and-room"], "sha256": "067b3f3e90895e23e600888937f313ac0c5a70f680a8f801919016c82023a570", "kind": "graph", "alt": "Left, three bars: one mole of aluminium weighs 27.0 g, of copper 63.5 g, of gold 197.0 g. Right, three squares with a ball in each, nearly alike: 255, 228 and 257 picometres."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-mass-and-room", "source": "figs/P1/p1-01-mass-and-room.py", "function": "mass_and_room", "labels": ["fig:ato-mass-and-room"], "sha256": "a6c9c279ef15483dffa3599cad6f7390e4f17ac00b24a40995b6fbd597f92b0b", "kind": "graph", "alt": "Left, three bars: one mole of aluminium weighs 27.0 g, of copper 63.5 g, of gold 197.0 g. Right, three squares with a ball in each, nearly alike: 255, 228 and 257 picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

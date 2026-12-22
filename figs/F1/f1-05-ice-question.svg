@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.26pt" height="100.59pt" viewBox="0 0 377.26 100.59">
 <!-- figure f1-05-ice-question from figs/F1/f1-05-ice-question.py, function ice_question; fig:are-ice-question -->
-<metadata id="m3-figure">{"name": "f1-05-ice-question", "source": "figs/F1/f1-05-ice-question.py", "function": "ice_question", "labels": ["fig:are-ice-question"], "sha256": "29edc5800ec1c471b07e059593e43f14377a819c0956c8fc4201e512f2239481", "kind": "drawing", "alt": "On the left a block of ice of 18.0 grams and a thermometer at 20 kelvin. On the right the same block and a thermometer at 273 kelvin. An arrow with the words heat and a question mark leads from one to the other. Below the arrow stand two answers: 9.6 kilojoules and 0.5 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "f1-05-ice-question", "source": "figs/F1/f1-05-ice-question.py", "function": "ice_question", "labels": ["fig:are-ice-question"], "sha256": "c4d20827aa1bde16fda8899098c88f153b7c1c753155864a60d21b032a98442f", "kind": "drawing", "alt": "On the left a block of ice of 18.0 grams and a thermometer at 20 kelvin. On the right the same block and a thermometer at 273 kelvin. An arrow with the words heat and a question mark leads from one to the other. Below the arrow stand two answers: 9.6 kilojoules and 0.5 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

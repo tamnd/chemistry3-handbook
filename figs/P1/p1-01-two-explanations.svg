@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.43pt" height="188.71pt" viewBox="0 0 340.43 188.71">
 <!-- figure p1-01-two-explanations from figs/P1/p1-01-two-explanations.py, function two_explanations; fig:ato-two-explanations -->
-<metadata id="m3-figure">{"name": "p1-01-two-explanations", "source": "figs/P1/p1-01-two-explanations.py", "function": "two_explanations", "labels": ["fig:ato-two-explanations"], "sha256": "46d46a40be6f5302d9aa6a5b756735a49bab74a85a7a11931c81042ed27df919", "kind": "graph", "alt": "Three number lines for the oxygen that goes with a fixed mass of carbon, from 0 to 3. For smooth matter the whole line is shaded. For whole atoms there are places at 1, 2 and 3 with small drawings. What is found: points at 1 and 2 and nothing between them."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-two-explanations", "source": "figs/P1/p1-01-two-explanations.py", "function": "two_explanations", "labels": ["fig:ato-two-explanations"], "sha256": "c51a69da66069d58d872ae0445df27bd77b624473e9286fc2085e794d7831832", "kind": "graph", "alt": "Three number lines for the oxygen that goes with a fixed mass of carbon, from 0 to 3. For smooth matter the whole line is shaded. For whole atoms there are places at 1, 2 and 3 with small drawings. What is found: points at 1 and 2 and nothing between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

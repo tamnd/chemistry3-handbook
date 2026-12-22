@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.09pt" height="97.92pt" viewBox="0 0 347.09 97.92">
 <!-- figure p2-06-peroxide-hides from figs/P2/p2-06-peroxide-hides.py, function peroxide_hides; fig:fas-peroxide-hides -->
-<metadata id="m3-figure">{"name": "p2-06-peroxide-hides", "source": "figs/P2/p2-06-peroxide-hides.py", "function": "peroxide_hides", "labels": ["fig:fas-peroxide-hides"], "sha256": "a011ccf7ef36e589c6c6507cba1cb8da3f4c01462e72a1821dc9144513a1609d", "kind": "graph", "sidecar": "4f2c7d523f6104d527e58659ad328c5a72c3821037af5e57e09e99b7524f67f9", "alt": "Four bars on one scale for one glass of the home lab. Peroxide: 176 mmol/L before the wait and 171 after it, 5.2 less or 3 percent. Vitamin C: 6.8 mmol/L before and nothing after; 1.6 of it went to the iodine of the tincture and 5.2 to the iodine that the peroxide made."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-peroxide-hides", "source": "figs/P2/p2-06-peroxide-hides.py", "function": "peroxide_hides", "labels": ["fig:fas-peroxide-hides"], "sha256": "a011ccf7ef36e589c6c6507cba1cb8da3f4c01462e72a1821dc9144513a1609d", "kind": "graph", "sidecar": "ba6330441fde6e1a0540bcdf8e25ad481c4eecb67c42280a7cd2ae321a783108", "alt": "Four bars on one scale for one glass of the home lab. Peroxide: 176 mmol/L before the wait and 171 after it, 5.2 less or 3 percent. Vitamin C: 6.8 mmol/L before and nothing after; 1.6 of it went to the iodine of the tincture and 5.2 to the iodine that the peroxide made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -341,53 +341,67 @@
 <use xlink:href="#glyph-0-21" x="255.67" y="62.102"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-20" x="128.895" y="74.201"/>
-<use xlink:href="#glyph-0-21" x="133.054" y="74.201"/>
-<use xlink:href="#glyph-0-22" x="135.021" y="74.201"/>
+<use xlink:href="#glyph-0-20" x="128.895" y="74.183"/>
+<use xlink:href="#glyph-0-21" x="133.054" y="74.183"/>
+<use xlink:href="#glyph-0-22" x="135.021" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-14" x="141.415" y="74.201"/>
-<use xlink:href="#glyph-0-0" x="145.243" y="74.201"/>
-<use xlink:href="#glyph-0-4" x="150.054" y="74.201"/>
+<use xlink:href="#glyph-0-14" x="141.415" y="74.183"/>
+<use xlink:href="#glyph-0-0" x="145.243" y="74.183"/>
+<use xlink:href="#glyph-0-4" x="150.054" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-10" x="156.797" y="74.201"/>
-<use xlink:href="#glyph-0-4" x="159.221" y="74.201"/>
+<use xlink:href="#glyph-0-10" x="156.797" y="74.183"/>
+<use xlink:href="#glyph-0-4" x="159.221" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-2" x="163.791" y="74.201"/>
-<use xlink:href="#glyph-0-10" x="168.316" y="74.201"/>
-<use xlink:href="#glyph-0-7" x="170.739" y="74.201"/>
-<use xlink:href="#glyph-0-6" x="175.586" y="74.201"/>
+<use xlink:href="#glyph-0-2" x="163.791" y="74.183"/>
+<use xlink:href="#glyph-0-10" x="168.316" y="74.183"/>
+<use xlink:href="#glyph-0-7" x="170.739" y="74.183"/>
+<use xlink:href="#glyph-0-6" x="175.586" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-2" x="181.82" y="74.201"/>
-<use xlink:href="#glyph-0-4" x="186.345" y="74.201"/>
+<use xlink:href="#glyph-0-2" x="181.82" y="74.183"/>
+<use xlink:href="#glyph-0-4" x="186.345" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-8" x="193.088" y="74.201"/>
+<use xlink:href="#glyph-0-0" x="193.088" y="74.183"/>
+<use xlink:href="#glyph-0-1" x="197.899" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-6" x="197.792" y="74.201"/>
-<use xlink:href="#glyph-0-3" x="201.789" y="74.201"/>
+<use xlink:href="#glyph-0-2" x="202.442" y="74.183"/>
+<use xlink:href="#glyph-0-3" x="206.967" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-4" x="205.053" y="74.201"/>
+<use xlink:href="#glyph-0-4" x="210.222" y="74.183"/>
+<use xlink:href="#glyph-0-5" x="214.73" y="74.183"/>
+<use xlink:href="#glyph-0-6" x="219.201" y="74.183"/>
+<use xlink:href="#glyph-0-7" x="223.199" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-9" x="209.498" y="74.201"/>
-<use xlink:href="#glyph-0-10" x="213.88" y="74.201"/>
-<use xlink:href="#glyph-0-2" x="216.304" y="74.201"/>
-<use xlink:href="#glyph-0-6" x="220.829" y="74.201"/>
+<use xlink:href="#glyph-0-8" x="230.272" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-11" x="227.053" y="74.201"/>
-<use xlink:href="#glyph-0-35" x="229.879" y="74.201"/>
-<use xlink:href="#glyph-0-4" x="233.966" y="74.201"/>
+<use xlink:href="#glyph-0-6" x="234.976" y="74.183"/>
+<use xlink:href="#glyph-0-3" x="238.974" y="74.183"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-3" x="240.709" y="74.201"/>
-<use xlink:href="#glyph-0-16" x="244.036" y="74.201"/>
+<use xlink:href="#glyph-0-4" x="242.238" y="74.183"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-9" x="246.683" y="74.183"/>
+<use xlink:href="#glyph-0-10" x="251.065" y="74.183"/>
+<use xlink:href="#glyph-0-2" x="253.488" y="74.183"/>
+<use xlink:href="#glyph-0-6" x="258.013" y="74.183"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-11" x="264.238" y="74.183"/>
+<use xlink:href="#glyph-0-35" x="267.064" y="74.183"/>
+<use xlink:href="#glyph-0-4" x="271.151" y="74.183"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-3" x="277.894" y="74.183"/>
+<use xlink:href="#glyph-0-16" x="281.22" y="74.183"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-7" x="104.553" y="92.147"/>

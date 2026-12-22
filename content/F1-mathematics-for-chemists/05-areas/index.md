@@ -43,4 +43,4 @@ The answers are \qty{360}{J}, because K cancels; \qty{15}{cm^2} and \qty{7.5}{cm
 
 ## Predict
 
-An instrument that separates mixtures draws a peak for each substance. Peak A is high and narrow. Peak B is only half as high, but it is wider. Which of them stands for more substance? Or can you not say it yet? Write your answer down, with a reason. Section 5.4 comes back to it.
+An instrument that separates mixtures draws a peak for each substance. Peak A is high and narrow. Peak B is only half as high, but it is wider. Which of them stands for more substance? Or can you not say it yet? Write your answer down, with a reason. @sec:area-from-data comes back to it.

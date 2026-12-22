@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.46pt" height="151.57pt" viewBox="0 0 302.46 151.57">
 <!-- figure p2-05-water-in-two-jars from figs/P2/p2-05-water-in-two-jars.py, function water_in_two_jars; fig:far-water-in-two-jars -->
-<metadata id="m3-figure">{"name": "p2-05-water-in-two-jars", "source": "figs/P2/p2-05-water-in-two-jars.py", "function": "water_in_two_jars", "labels": ["fig:far-water-in-two-jars"], "sha256": "8407c13f5bd0fced04382e6ee71512b90d16dce4c492c30bc022eb34a2b6bfe1", "kind": "particles", "alt": "Two closed jars at 25 degrees Celsius. One has little water at the bottom, the other is more than half full. The gas above has the same crowd of water molecules in both, and both gauges read 3.17 kilopascals."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-water-in-two-jars", "source": "figs/P2/p2-05-water-in-two-jars.py", "function": "water_in_two_jars", "labels": ["fig:far-water-in-two-jars"], "sha256": "a3c13ae3ba2e8e5a461b196b8a0dd820036144624638a36ae6cb7cda092c3f4d", "kind": "particles", "alt": "Two closed jars at 25 degrees Celsius. One has little water at the bottom, the other is more than half full. The gas above has the same crowd of water molecules in both, and both gauges read 3.17 kilopascals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

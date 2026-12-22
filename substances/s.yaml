@@ -738,10 +738,11 @@
   cas: 10544-50-0
   molar_mass: computed
   state: solid
-  ghs: {clp: none, looked: 2026-12-22}
+  ghs: {clp: 016-094-00-1, signal: warning, pictograms: [GHS07], statements: [H315], looked: 2026-12-22}
   kit: none
   home: P1
   sources: [pubchem:66348, chebi:29385, wikidata:Q7076759]
+  differs: {clp: "The entry has the name sulfur and the CAS number of the element, 7704-34-9. The record has the number of the molecule S8."}
 - id: sulfur-dioxide
   names:
     en: sulfur dioxide

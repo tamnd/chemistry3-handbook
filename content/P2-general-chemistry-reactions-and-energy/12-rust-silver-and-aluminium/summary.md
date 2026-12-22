@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Why is the ring of rust neither at the rim nor in the middle? You can now answer the question of the first page. At the rim oxygen takes electrons. In the middle iron gives them. The ions come from both ends and meet between them, and there the rust falls. The second half of the chapter drives such a machine in the other direction, as the lower row of @fig:cor-summary-three-views shows.
+Why is the ring of rust neither at the rim nor in the middle? You can now answer the question of the first page. At the rim oxygen takes electrons. In the middle iron gives them. The ions come from both ends and meet between them, and there the rust falls. The second half of the chapter pushes electrons uphill with a source, as the lower row of @fig:cor-summary-three-views shows for water.
 
 ::: figure fig:cor-summary-three-views {fig=p2-12-summary-three-views width=1}
 Two directions. In both, electrons go through the metal and ions through the water. Only the upper one runs without a source.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.97pt" height="171.6pt" viewBox="0 0 361.97 171.6">
 <!-- figure p1-01-brightness-line from figs/P1/p1-01-brightness-line.py, function line; fig:ato-brightness -->
-<metadata id="m3-figure">{"name": "p1-01-brightness-line", "source": "figs/P1/p1-01-brightness-line.py", "function": "line", "labels": ["fig:ato-brightness"], "sha256": "6ef689b7862ebf66300c422ef8226945be027cd692e172968c2618875a60579b", "kind": "graph", "alt": "A wavy line with seven tops at 30, 77, 123, 167, 212, 258 and 305 picture points. The tops have a brightness of about 220 and the valleys of about 55. A line over the tops marks six steps, 275 points together."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-brightness-line", "source": "figs/P1/p1-01-brightness-line.py", "function": "line", "labels": ["fig:ato-brightness"], "sha256": "0218da78bb6b0d676eafe29360f4df7951ad5afe7d8f60dbdd649dda4b02c622", "kind": "graph", "alt": "A wavy line with seven tops at 30, 77, 123, 167, 212, 258 and 305 picture points. The tops have a brightness of about 220 and the valleys of about 55. A line over the tops marks six steps, 275 points together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

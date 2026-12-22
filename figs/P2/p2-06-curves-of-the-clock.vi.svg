@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="200.41pt" viewBox="0 0 297.74 200.41">
 <!-- figure p2-06-curves-of-the-clock from figs/P2/p2-06-curves-of-the-clock.py, function curves_of_the_clock; fig:fas-curves-of-the-clock -->
-<metadata id="m3-figure">{"name": "p2-06-curves-of-the-clock", "source": "figs/P2/p2-06-curves-of-the-clock.py", "function": "curves_of_the_clock", "labels": ["fig:fas-curves-of-the-clock"], "sha256": "3b422a391df16aee17265578ad294e3a0be2a7d7eea75352cd96aab1c5e6b240", "kind": "graph", "sidecar": "6ccf251a0f4bf48d95b76757c937a627b5d070e896754e6454d233be71b1497a", "alt": "A graph of three concentrations against time from 0 to 300 seconds. Iodide stays at 6.9 millimoles per litre, vitamin C falls on a straight line from 3.3 to zero, and iodine stays at zero. At 121 seconds everything changes: the vitamin C is gone, iodine rises and iodide falls."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-curves-of-the-clock", "source": "figs/P2/p2-06-curves-of-the-clock.py", "function": "curves_of_the_clock", "labels": ["fig:fas-curves-of-the-clock"], "sha256": "3b422a391df16aee17265578ad294e3a0be2a7d7eea75352cd96aab1c5e6b240", "kind": "graph", "sidecar": "5346ea19d0181ee9fc2ac1c9a9788caaed6637a55fdc51c21228c2ca971cee9c", "alt": "A graph of three concentrations against time from 0 to 300 seconds. Iodide stays at 6.9 millimoles per litre, vitamin C falls on a straight line from 3.3 to zero, and iodine stays at zero. At 121 seconds everything changes: the vitamin C is gone, iodine rises and iodide falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
