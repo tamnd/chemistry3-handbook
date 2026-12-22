@@ -1,1 +1,0 @@
-- Changed: Chapter 6 of P2 takes no value from the textbook of OpenStax any more. The heights of the N2O5 hill come from NBS Technical Note 270, and the orders come from papers.
