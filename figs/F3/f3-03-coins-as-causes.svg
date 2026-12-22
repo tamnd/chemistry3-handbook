@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.69pt" height="147.29pt" viewBox="0 0 368.69 147.29">
 <!-- figure f3-03-coins-as-causes from figs/F3/f3-03-coins-as-causes.py, function coins_as_causes; fig:sca-coins-as-causes -->
-<metadata id="m3-figure">{"name": "f3-03-coins-as-causes", "source": "figs/F3/f3-03-coins-as-causes.py", "function": "coins_as_causes", "labels": ["fig:sca-coins-as-causes"], "sha256": "0e13d82889b185c272aca864955055850b654af533dd496d059b669d91a2776e", "kind": "drawing", "alt": "Three zigzag lines start at the true value and go up or down by half a step, ten times. They end one step above, two steps below and three steps above the true value. On the right, bars show how many of the 1024 ways end at each height: 1 at five steps up, 252 at the true value, 1 at five steps down."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-coins-as-causes", "source": "figs/F3/f3-03-coins-as-causes.py", "function": "coins_as_causes", "labels": ["fig:sca-coins-as-causes"], "sha256": "6b3d2509b97f7873583f57d89266a05e93669c277b1e80a53291aa02856e2771", "kind": "drawing", "alt": "Three zigzag lines start at the true value and go up or down by half a step, ten times. They end one step above, two steps below and three steps above the true value. On the right, bars show how many of the 1024 ways end at each height: 1 at five steps up, 252 at the true value, 1 at five steps down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

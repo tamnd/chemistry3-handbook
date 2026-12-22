@@ -31,4 +31,5 @@ def three_bins(cs):
                over=(0.5, 0.03 * top))
         bars(f, share(width, start), width=width, first=start)
         c.text(f(60.5, 1.08 * top), "how many", pos="right", gap=0)
+        c.text(f(75, -0.27 * top), "magnesium, percent", gap=0)
         c.caption = f"bins of {percent(width)} percent"

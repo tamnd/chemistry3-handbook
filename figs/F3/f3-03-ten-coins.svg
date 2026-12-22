@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="172.11pt" viewBox="0 0 300.5 172.11">
 <!-- figure f3-03-ten-coins from figs/F3/f3-03-ten-coins.py, function ten_coins; fig:sca-ten-coins -->
-<metadata id="m3-figure">{"name": "f3-03-ten-coins", "source": "figs/F3/f3-03-ten-coins.py", "function": "ten_coins", "labels": ["fig:sca-ten-coins"], "sha256": "706420de0f330ad832e26c3d84cb69855a4c017c30937c1b89c9420c9b43ee50", "kind": "graph", "alt": "Eleven bars for 0 to 10 heads with the heights 1, 10, 45, 120, 210, 252, 210, 120, 45, 10 and 1. The bars for 4, 5 and 6 heads are dark. Two arrows from the middle show one standard deviation, 1.58 heads."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-ten-coins", "source": "figs/F3/f3-03-ten-coins.py", "function": "ten_coins", "labels": ["fig:sca-ten-coins"], "sha256": "33f7482934ffc0e0473c861dc745293938c693e463d7cd1af3e428bef4faeec9", "kind": "graph", "alt": "Eleven bars for 0 to 10 heads with the heights 1, 10, 45, 120, 210, 252, 210, 120, 45, 10 and 1. The bars for 4, 5 and 6 heads are dark. Two arrows from the middle show one standard deviation, 1.58 heads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.33pt" height="157.24pt" viewBox="0 0 306.33 157.24">
 <!-- figure f3-03-counts-of-magnesium from figs/F3/f3-03-counts-of-magnesium.py, function counts_of_magnesium; fig:sca-counts-of-magnesium -->
-<metadata id="m3-figure">{"name": "f3-03-counts-of-magnesium", "source": "figs/F3/f3-03-counts-of-magnesium.py", "function": "counts_of_magnesium", "labels": ["fig:sca-counts-of-magnesium"], "sha256": "1332e72fec9cf329d62fdeff4350100842f6795d652150674563142fbc131782", "kind": "graph", "alt": "The histogram of the 100 results. The five bars from 0.066 to 0.070 percent are dark and hold 65 results. The light bars on their left hold 21, and the light bars on their right hold 14."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-counts-of-magnesium", "source": "figs/F3/f3-03-counts-of-magnesium.py", "function": "counts_of_magnesium", "labels": ["fig:sca-counts-of-magnesium"], "sha256": "8da806f9282576fc5e9272a404cdd09795d5bec919c8a864dd162a6d3987843f", "kind": "graph", "alt": "The histogram of the 100 results. The five bars from 0.066 to 0.070 percent are dark and hold 65 results. The light bars on their left hold 21, and the light bars on their right hold 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

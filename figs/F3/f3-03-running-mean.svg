@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.86pt" height="178.26pt" viewBox="0 0 375.86 178.26">
 <!-- figure f3-03-running-mean from figs/F3/f3-03-running-mean.py, function running_mean; fig:sca-running-mean -->
-<metadata id="m3-figure">{"name": "f3-03-running-mean", "source": "figs/F3/f3-03-running-mean.py", "function": "running_mean", "labels": ["fig:sca-running-mean"], "sha256": "2037d223071e32eb2125de3aaa75aa7ca4c9639a59971b502d60f574b1420bb2", "kind": "graph", "alt": "A line starts at 0.076 percent for the first result, falls to 0.070 after four and to 0.0677 after twenty, and then stays near 0.0678. A band around 0.0678 is wide at the left and gets narrower like one over the root of the number. The line is above the band at the start and mostly inside it later. Small dots are the single results, which scatter as much at the end as at the start; the 74th is the lone 0.082."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-running-mean", "source": "figs/F3/f3-03-running-mean.py", "function": "running_mean", "labels": ["fig:sca-running-mean"], "sha256": "78fbd33325521b1ed9d4c0fefab2924711518365cdeb5bc901e4d0432feb3ec4", "kind": "graph", "alt": "A line starts at 0.076 percent for the first result, falls to 0.070 after four and to 0.0677 after twenty, and then stays near 0.0678. A band around 0.0678 is wide at the left and gets narrower like one over the root of the number. The line is above the band at the start and mostly inside it later. Small dots are the single results, which scatter as much at the end as at the start; the 74th is the lone 0.082."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.33pt" height="178.84pt" viewBox="0 0 306.33 178.84">
 <!-- figure f3-03-magnesium-and-the-bell from figs/F3/f3-03-magnesium-and-the-bell.py, function magnesium_and_the_bell; fig:sca-magnesium-and-the-bell -->
-<metadata id="m3-figure">{"name": "f3-03-magnesium-and-the-bell", "source": "figs/F3/f3-03-magnesium-and-the-bell.py", "function": "magnesium_and_the_bell", "labels": ["fig:sca-magnesium-and-the-bell"], "sha256": "115b4d09140b24c79faafd16bd158c0c2e116964a9857802cdb5e06a05d985b2", "kind": "graph", "alt": "The histogram of the 100 results with a bell curve of the same mean, width and area. The curve follows the bars. The bar at 0.082 percent stands alone where the curve is flat on the axis, 4.7 standard deviations from the mean."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-magnesium-and-the-bell", "source": "figs/F3/f3-03-magnesium-and-the-bell.py", "function": "magnesium_and_the_bell", "labels": ["fig:sca-magnesium-and-the-bell"], "sha256": "3e0f8b2299d72c70500f3c48f0b6c41dd3b2ba8b03a37f77fa6dd3943599740c", "kind": "graph", "alt": "The histogram of the 100 results with a bell curve of the same mean, width and area. The curve follows the bars. The bar at 0.082 percent stands alone where the curve is flat on the axis, 4.7 standard deviations from the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

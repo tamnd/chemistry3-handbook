@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.74pt" height="153.43pt" viewBox="0 0 281.74 153.43">
 <!-- figure f3-03-price-of-a-digit from figs/F3/f3-03-price-of-a-digit.py, function price_of_a_digit; fig:sca-price-of-a-digit -->
-<metadata id="m3-figure">{"name": "f3-03-price-of-a-digit", "source": "figs/F3/f3-03-price-of-a-digit.py", "function": "price_of_a_digit", "labels": ["fig:sca-price-of-a-digit"], "sha256": "ab96f3fca41e8b29c7c19d9ff16604e0980ca76e8a7ae5eafc4896158d27b6ae", "kind": "drawing", "alt": "On the left one small square, one reading, with a bar for its scatter. On the right a field of ten by ten squares, 100 readings, with a bar of a tenth of the length for the scatter of their mean."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-price-of-a-digit", "source": "figs/F3/f3-03-price-of-a-digit.py", "function": "price_of_a_digit", "labels": ["fig:sca-price-of-a-digit"], "sha256": "4c67effbabf3e4f0b9524a36a99ac399ea49fb9d7fad79a2d3b094a07922e6d7", "kind": "drawing", "alt": "On the left one small square, one reading, with a bar for its scatter. On the right a field of ten by ten squares, 100 readings, with a bar of a tenth of the length for the scatter of their mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.83pt" height="185.98pt" viewBox="0 0 299.83 185.98">
 <!-- figure f3-03-root-of-n from figs/F3/f3-03-root-of-n.py, function root_of_n; fig:sca-root-of-n -->
-<metadata id="m3-figure">{"name": "f3-03-root-of-n", "source": "figs/F3/f3-03-root-of-n.py", "function": "root_of_n", "labels": ["fig:sca-root-of-n"], "sha256": "e37fb7017afd8145c0464b003a7b7845b1ec4afc8fa39d1b9ea4e2f35d7db0c5", "kind": "graph", "alt": "A graph with two logarithmic axes. A straight line falls from 0.0030 percent for one reading to 0.0003 percent for 100 readings. Five dots for 1, 2, 4, 5 and 10 readings lie on it or close to it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-root-of-n", "source": "figs/F3/f3-03-root-of-n.py", "function": "root_of_n", "labels": ["fig:sca-root-of-n"], "sha256": "4fd414808c94872829cf8eed93131f015e05131876cf19a40f0a2e23f6f3b13c", "kind": "graph", "alt": "A graph with two logarithmic axes. A straight line falls from 0.0030 percent for one reading to 0.0003 percent for 100 readings. Five dots for 1, 2, 4, 5 and 10 readings lie on it or close to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

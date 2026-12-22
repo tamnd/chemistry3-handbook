@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.68pt" height="138.67pt" viewBox="0 0 378.68 138.67">
 <!-- figure f3-03-areas-of-the-bell from figs/F3/f3-03-areas-of-the-bell.py, function areas_of_the_bell; fig:sca-areas-of-the-bell -->
-<metadata id="m3-figure">{"name": "f3-03-areas-of-the-bell", "source": "figs/F3/f3-03-areas-of-the-bell.py", "function": "areas_of_the_bell", "labels": ["fig:sca-areas-of-the-bell"], "sha256": "8ee0401479719e02dc48dfdb59b42059c75baede7c02a7cceec2e1da01b442a6", "kind": "graph", "alt": "The bell curve three times. The dark area reaches one standard deviation to each side and holds 68 percent. With two standard deviations it holds 95 percent, and with three it holds 99.7 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-areas-of-the-bell", "source": "figs/F3/f3-03-areas-of-the-bell.py", "function": "areas_of_the_bell", "labels": ["fig:sca-areas-of-the-bell"], "sha256": "d533437f1fc033a0729c8993039c01bac8d1eacaf2143d575f4d8676cc407fa3", "kind": "graph", "alt": "The bell curve three times. The dark area reaches one standard deviation to each side and holds 68 percent. With two standard deviations it holds 95 percent, and with three it holds 99.7 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

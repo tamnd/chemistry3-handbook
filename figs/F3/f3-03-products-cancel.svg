@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.35pt" height="134.22pt" viewBox="0 0 295.35 134.22">
 <!-- figure f3-03-products-cancel from figs/F3/f3-03-products-cancel.py, function products_cancel; fig:sca-products-cancel -->
-<metadata id="m3-figure">{"name": "f3-03-products-cancel", "source": "figs/F3/f3-03-products-cancel.py", "function": "products_cancel", "labels": ["fig:sca-products-cancel"], "sha256": "0310ee6565b8927db723ea78be3da68b7245e816da165b1147b807889ebf737e", "kind": "drawing", "alt": "A table with two columns and two rows. The first reading is too high on the left and too low on the right, the second is too high in the upper row and too low in the lower row. The product of the errors is positive in the upper left and the lower right box and negative in the other two."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-products-cancel", "source": "figs/F3/f3-03-products-cancel.py", "function": "products_cancel", "labels": ["fig:sca-products-cancel"], "sha256": "5b64cc44ad2a265e676e243b0ae311e52feccfaa35e9511a9c3c51a59a27ed1c", "kind": "drawing", "alt": "A table with two columns and two rows. The first reading is too high on the left and too low on the right, the second is too high in the upper row and too low in the lower row. The product of the errors is positive in the upper left and the lower right box and negative in the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
