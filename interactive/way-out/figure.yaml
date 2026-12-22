@@ -1,0 +1,47 @@
+# P1, chapter 8. The charge that pulls on one electron of an atom on its way out, and the same after the loosest electron has
+# left. The Go model sims/P1/shells in the bundle of P1 (sims/web/P1) computes the clouds. The still picture is
+# figs/P1/p1-08-way-out.py, which takes the simpler clouds of Slater's rules.
+sim: P1
+inputs:
+  - key: z
+    label: {en: "Protons, <var>Z</var> (3 is Li, 11 is Na, 18 is Ar)", vi: "Số proton, <var>Z</var> (3 là Li, 11 là Na, 18 là Ar)"}
+    min: 3
+    max: 18
+    step: 1
+    start: 11
+  - key: k
+    label: {en: "Orbital of the ion, counted from outside", vi: "Orbital của ion, đếm từ ngoài vào"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: atom
+    label: {en: "Mean charge left, in the atom", vi: "Điện tích còn lại trung bình, trong nguyên tử"}
+    digits: 2
+  - key: ion
+    label: {en: "Mean charge left, in the ion", vi: "Điện tích còn lại trung bình, trong ion"}
+    digits: 2
+  - key: extra
+    label: {en: "More work on the way out of the ion", vi: "Công thêm trên đường ra khỏi ion"}
+    unit: "eV"
+    digits: 1
+say:
+  deep:
+    en: "Where this electron lives, the ion pulls on it as the atom does. The missing electron counts only on the way out."
+    vi: "Ở nơi electron này thường có mặt, ion hút nó mạnh như nguyên tử. Electron đã mất chỉ có ảnh hưởng trên đường ra."
+  shell:
+    en: "The electron that left was in the same shell. It had hidden a part of the nucleus from this one."
+    vi: "Electron đã rời đi ở cùng lớp với electron này. Trước đó nó che một phần hạt nhân đối với electron này."
+# The values are those of the program itself. Its tests compare the energies and levels with the reference values of NIST. By hand:
+# the ion of lithium has two equal clouds, and each hides one half of a proton from the other, so 3 - 1/2 = 2.5 is left.
+# Measured, a 2p electron costs 38.0 eV in Na and 47.3 eV in its ion, so 9.3 eV more.
+checks:
+  - in: {z: 11, k: 1}
+    out: {atom: 5.5444527497, ion: 5.5633722753, extra: 8.6526899073, say: deep}
+  - in: {z: 3, k: 4}
+    out: {atom: 2.4865478833, ion: 2.5, extra: 9.6744060686, say: deep}
+  - in: {z: 17, k: 1}
+    out: {atom: 4.0224297001, ion: 4.6060464654, extra: 21.0644190480, say: shell}
+  - in: {z: 6, k: 1}
+    out: {atom: 2.4744782170, ion: 3.0604656012, extra: 22.1607686552, say: shell}
