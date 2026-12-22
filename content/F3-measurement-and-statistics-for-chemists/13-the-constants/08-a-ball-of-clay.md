@@ -10,24 +10,24 @@ The people with the silicon had a second road, the balance, and it told them som
 
 Write this down before you start. My two volumes will be apart by about ______ of their joint uncertainties. The road that I trust more is ______, because ______.
 
-::: lab lab:con-clay-ball (A ball of clay, measured twice) {kind=home kit=kitchen,models,pharmacy,measuring materials="clay 30 g, water, syringe 1 piece, safety-glasses 1 piece"}
+::: lab lab:con-clay-ball (A ball of clay, measured twice) {kind=home kit=kitchen,models,pharmacy,measuring materials="clay 30 g, water, syringe 1 piece, safety-glasses 2 pieces"}
 
-One person needs about 40 minutes.
+One person needs about 40 minutes. A second person can watch, and wears safety glasses too. Somebody under twelve works together with an adult.
 
 ::: safety
 
 Read this first. The lab uses only clay and cold water, but a few things still need care.
 
-- **Wear:** safety glasses, because a syringe that is pushed hard squirts, and in part two your eye is near the cup. Turn up long sleeves.
+- **Wear:** safety glasses, everybody at the table, because a syringe that is pushed hard squirts, and in part two your eye is near the cup. Turn up long sleeves.
 - **The water:** only cold water from the tap, in a plastic cup. Wipe up drops on the floor at once, because a wet floor is slippery.
 - **The clay:** it is not food, and a small child can choke on a ball of this size. No small child is in the room, and none under six years. Keep the ball away from animals too.
 - **The syringe:** use a new one from the pharmacy that never had a needle. Keep its small cap away from small children, because they can choke on it. After the lab write "lab" on the syringe, and never give medicine or food with it.
 - **Throw away:** the water goes into the sink. Nobody drinks it, because it has been through the lab syringe. Wash the cup and the spoon with soap, and then your hands. The clay goes back into its box.
-- **If something goes wrong:** when somebody chokes, call the emergency number of your country at once. If something hits an eye, let a doctor look at it. Write the number here before you start: ______
+- **If something goes wrong:** when somebody chokes, do not wait, and call the emergency number of your country at once. If something hits an eye, let a doctor look at it. Write the number here before you start: ______
 
 :::
 
-**On the table.** 30 g of modelling clay, of the kind that does not dry and does not go soft in water. 1 plastic syringe of 10 mL, without a needle, and safety glasses. A ruler with millimetres and two thick books of the same kind. A straight clear plastic cup that is a little wider than the ball. A spoon, tape, a cloth, paper and a pencil.
+**On the table.** A piece of modelling clay about as large as a walnut, of the kind that does not dry and does not go soft in water. (It has about 30 g, but you do not have to weigh it.) 1 plastic syringe of 10 mL, without a needle. One pair of safety glasses for each person at the table. A ruler with millimetres and two thick books of the same kind. A straight clear plastic cup that is a little wider than the ball. A spoon, tape, a cloth, paper and a pencil.
 
 **Part one, the width.**
 
@@ -102,6 +102,8 @@ These are the causes that we expect, because nobody has sent us a result yet.
 
 ## Change one thing
 
+The safety rules of the lab hold here too, for each person who takes part.
+
 - Turn the books round, so that other covers touch the ball. If your mean moves by more than its uncertainty, you have found a shared doubt.
 - Make a second ball from the rest of the clay, and measure both. What do the two balls share?
-- Give the ball to somebody else, without telling your result. Is the difference between two people larger than your bar? And why must you not tell?
+- Let another person at the table measure the same ball, without telling your result. Is the difference between two people larger than your bar? And why must you not tell?
