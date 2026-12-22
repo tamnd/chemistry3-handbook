@@ -72,13 +72,13 @@ The weak line of the ten metals as the paper of 1914 prints it. The ring is mang
 
 The long step from palladium to neodymium should make you careful. We divided it by 0.21 and got 14.05. With 0.20 it would be 15, and all places after it would be wrong by one. The other metals of his table lie in between and make the bridge safe.
 
-**Step 4.** Empty are 43, then 61, 65, 67, 69, 70, 71, 72 and 75. Most of them were known, and only their lines are not in the table. Four were unknown: 43, 61, 75 and also 72, which nobody missed at the time. Your line cannot tell the two kinds apart. It says "here is a place", and a chemist must say whether something has been found for it. @fig:nuc-lab-number-the-steps shows this piece of the line.
+**Step 4.** Empty are 43, then 61, 65, 67, 69, 70, 71, 72 and 75. Most of them were known, and only their lines are not in the table. Four were unknown: 43, 61, 75 and also 72, which Moseley's list did not show as empty. Your line cannot tell the two kinds apart. It says "here is a place", and a chemist must say whether something has been found for it. @fig:nuc-lab-number-the-steps shows this piece of the line.
 
 ::: figure fig:nuc-lab-number-the-steps {fig=p1-04-lab-number-the-steps width=1}
 The roots of ten metals over the places of step 3. Rings are places with no line in the table. The large ones belong to elements that were unknown in 1914.
 :::
 
-**Step 5.** The mean roots 7.64, 11.44 and 14.43 give 513 pm, 229 pm and 144 pm. Today the tables have 511.5, 228.2 and 143.3 pm [@nistxray2026]. The three elements are technetium, promethium and rhenium. You were right to half a percent, before anybody had a grain of them.
+**Step 5.** The mean roots 7.64, 11.44 and 14.43 give 513 pm, 229 pm and 144 pm. Today the tables have 511.5, 228.2 and 143.3 pm [@nistxray2026]. The first of these, for technetium, is itself read from a curve between its neighbours, so that line is a forecast to this day. The three elements are technetium, promethium and rhenium. You were right to half a percent, before anybody had a grain of them.
 
 **Step 6.** At 66 stands dysprosium. Moseley had 191.4 pm. This is 0.3 percent longer than the line of dysprosium and 3.7 percent longer than that of holmium. So the metal in the tube was dysprosium, whatever the bottle said. In his list the two names have changed places, as @fig:nuc-lab-names-and-numbers shows. These two metals are so alike in their chemistry that it is easy to take one for the other.
 
