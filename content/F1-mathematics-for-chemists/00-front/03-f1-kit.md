@@ -62,7 +62,7 @@ Each lab has its own safety box, and that box counts. These rules hold in all of
 
 ## Throw away
 
-- **Into the sink, with water:** the water of Chapter 1 and the cups of Chapter 4, one after the other. Then the glasses of Chapter 13, one after another while the water runs, then the rest of the lemon juice, and the rest of the soda solution at the end. It can foam once more. First look that no cleaning product is in the sink.
+- **Into the sink, with water:** first look that no cleaning product is in the sink. Then pour away the water of Chapter 1 and the cups of Chapter 4, one after the other. Then the glasses of Chapter 13, one after another while the water runs, then the rest of the lemon juice, and the rest of the soda solution at the end. It can foam once more.
 - **Into the bin:** the wet strips of filter paper, the pH paper, the lemon peel and the strings. The caps of the syringes go there before the lab begins.
 - **To the waste paper:** the slips of Chapter 7, all 64 of them, the cardboard and the empty paper bags.
 - **Keep:** the coins, counted, and the scales, out of the reach of small children.
