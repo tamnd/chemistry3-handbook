@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="151.27pt" viewBox="0 0 365.8 151.27">
 <!-- figure f2-11-valve-two-ways from figs/F2/f2-11-valve-two-ways.py, function valve; fig:air-valve -->
-<metadata id="m3-figure">{"name": "f2-11-valve-two-ways", "source": "figs/F2/f2-11-valve-two-ways.py", "function": "valve", "labels": ["fig:air-valve"], "sha256": "0d5e9ef154f744b46cd9e93050643e8885ae72d5f6a2f4d40bcacb21b649eacd", "kind": "drawing", "alt": "Three pictures of one tap under two tubes, with a flask below it. Left: the way to the upper tube is open, and arrows go from the flask to the pump. Middle: the tap is closed. Right: the way to the lower tube is open, and arrows go from the gas into the flask."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-valve-two-ways", "source": "figs/F2/f2-11-valve-two-ways.py", "function": "valve", "labels": ["fig:air-valve"], "sha256": "7a415d342d6005322240fc3f3fd2c6d13b36399015cc41c240f93e77b7cba3ce", "kind": "drawing", "alt": "Three pictures of one tap under two tubes, with a flask below it. Left: the way to the upper tube is open, and arrows go from the flask to the pump. Middle: the tap is closed. Right: the way to the lower tube is open, and arrows go from the gas into the flask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

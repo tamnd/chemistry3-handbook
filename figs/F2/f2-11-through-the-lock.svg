@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.92pt" height="122.47pt" viewBox="0 0 360.92 122.47">
 <!-- figure f2-11-through-the-lock from figs/F2/f2-11-through-the-lock.py, function lock; fig:air-lock -->
-<metadata id="m3-figure">{"name": "f2-11-through-the-lock", "source": "figs/F2/f2-11-through-the-lock.py", "function": "lock", "labels": ["fig:air-lock"], "sha256": "36f42af96b54ab1c515587b67a30fd7a657862aeaef846ccbc9448f103f3f487", "kind": "drawing", "alt": "Four pictures of a small room between the outside on the right and the box on the left. 1: the outer door is open, the lock is full of air, and an open flask comes in. 2: both doors are closed and the lock is empty. 3: both doors are closed and the lock is full of nitrogen. 4: the inner door is open, and the flask goes into the box."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-through-the-lock", "source": "figs/F2/f2-11-through-the-lock.py", "function": "lock", "labels": ["fig:air-lock"], "sha256": "3c8ccb3d02243b247bfcee0a3fbf5a16eded4a5c0cadf5731c588c1f96359221", "kind": "drawing", "alt": "Four pictures of a small room between the outside on the right and the box on the left. 1: the outer door is open, the lock is full of air, and an open flask comes in. 2: both doors are closed and the lock is empty. 3: both doors are closed and the lock is full of nitrogen. 4: the inner door is open, and the flask goes into the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

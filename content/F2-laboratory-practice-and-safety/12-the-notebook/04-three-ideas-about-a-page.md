@@ -7,7 +7,7 @@ Who teaches people to keep a notebook? In one study 13 students were asked who w
 ::: misconception mis:nbk-no-mistakes (No mistakes is a good sign)
 A page has thirty numbers and not one of them is struck out. The page beside it has thirty numbers and a line through one of them. Which page was written with more care?
 
-You cannot tell, but the first one should make you curious. Say that a careful person misreads one number in thirty. Then a page of thirty is free of slips with the chance $(29/30)^{30} = 0.36$. That is nothing special. But ten such pages in a row have the chance $(29/30)^{300}$, and this is 0.004 percent. A whole book without a single line through a number was hardly written at the bench. It was copied, or the slips were made and nobody marked them (@sec:nbk-strike).
+You cannot tell. Say that a careful person misreads one number in thirty. Then a page of thirty is free of slips with the chance $(29/30)^{30} = 0.36$. That is nothing special. But ten such pages in a row have the chance $(29/30)^{300}$, and this is 0.004 percent. That should make you curious. A whole book without a single line through a number was hardly written at the bench. It was copied, or the slips were made and nobody marked them (@sec:nbk-strike).
 :::
 
 ::: misconception mis:nbk-any-number-is-raw (Every number in the book is raw)

@@ -260,6 +260,27 @@ tea-bag:
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
 
+spearmint-leaves:
+  name: {en: "dried spearmint leaves", vi: "lá bạc hà lục khô"}
+  words: {en: ["spearmint leaves", "spearmint tea"], vi: ["lá bạc hà lục", "trà bạc hà lục"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 10 g}
+  adult: true
+  buy: {en: "a food shop, as a tea", vi: "cửa hàng thực phẩm, dạng trà"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Only the leaves of a tea, in a closed tea filter or tea bag. Never the oil, which is strong and harms when it is swallowed or gets into an eye. Ask everybody for allergies and asthma first. What was used in a lab is not made into a drink."
+caraway-seeds:
+  name: {en: "caraway seeds", vi: "hạt caraway"}
+  words: {en: ["caraway seeds", "caraway"], vi: ["hạt caraway"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 10 g}
+  adult: true
+  buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "In a closed tea filter, so that no seed gets into a nose or the breath of a small child. Never the oil. Ask everybody for allergies and asthma first. What was used in a lab does not go back to the food."
+
 paper-bag:
   name: {en: "paper bag", vi: "túi giấy"}
   words: {en: ["paper bag", "paper bags"], vi: ["túi giấy"]}

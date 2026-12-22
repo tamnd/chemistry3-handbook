@@ -25,3 +25,11 @@ title: Solutions
 4. In (L/mol)$^{m-1}$/s the power is 2, so $m = 3$.
 5. The exponent $kt$ has no unit, so $k$ has 1/h.
 :::
+
+::: answer chk:numbers-on-the-axes
+1. $p = 0.23 \times 10^5\,\mathrm{Pa} = 2.3 \times 10^4$ Pa.
+2. It is a mass divided by a volume, so a density: 0.79 g/mL. (Ethanol has this value.)
+3. $T = 1000\,\mathrm{K}/3.00 = 333.3$ K, and this is 60.2 °C.
+4. The slope against $1/T$ is $-12.0 \times 10^3$ K. The energy is $12.0 \times 10^3\,\mathrm{K} \times 8.314\,\mathrm{J/(mol\,K)} = 99.8$ kJ/mol.
+5. By 40 K. The factor is $333.15/293.15 = 1.136$, so it grows by 13.6 percent.
+:::

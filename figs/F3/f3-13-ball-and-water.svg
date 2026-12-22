@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.46pt" height="164.37pt" viewBox="0 0 340.46 164.37">
 <!-- figure f3-13-ball-and-water from figs/F3/f3-13-ball-and-water.py, function ball_and_water; fig:con-ball-and-water -->
-<metadata id="m3-figure">{"name": "f3-13-ball-and-water", "source": "figs/F3/f3-13-ball-and-water.py", "function": "ball_and_water", "labels": ["fig:con-ball-and-water"], "sha256": "abadea0b4d72a3f85c31ac12e910c4a7068117dafa760d492f6e30f0dd52d611", "kind": "drawing", "alt": "A shining ball of silicon, 94 millimetres wide, beside a cube of water with edges of 100 millimetres. The ball has 1000.1 grams and the water about 1000 grams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-ball-and-water", "source": "figs/F3/f3-13-ball-and-water.py", "function": "ball_and_water", "labels": ["fig:con-ball-and-water"], "sha256": "a3690ca93c24c76a16e5179ca3edc87dc68c7a7a7a049e541b7222f7dd99ef05", "kind": "drawing", "alt": "A shining ball of silicon, 94 millimetres wide, beside a cube of water with edges of 100 millimetres. The ball has 1000.1 grams and the water about 1000 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
