@@ -69,7 +69,7 @@ Look at @fig:con-net-of-measurements. The balls want a lower $N_\mathrm{A}$. The
 An *adjustment of constants* finds one set of values for many constants at the same time. It takes all good measurements with their uncertainties, and all equations that tie the constants to each other. It chooses the values that make the sum $\chi^2$ of all measurements as small as possible.
 :::
 
-A group called CODATA does this every four years. The adjustment of 2022 joined 133 measured numbers, and its $\chi^2$ came out as it should [@mohr2025]. When you copy a constant from a table, you copy one ring of this net. That is also why you should not mix tables: take all your constants from the same year, or the ties do not fit.
+A group called CODATA does this every four years. The adjustment of 2022 joined 133 measured numbers. At first $\chi^2$ was 109.6 where 54 was expected. So the group did what we did with the seven values: it made the uncertainties of some data larger, until $\chi^2$ was 44.2 [@mohr2025]. When you copy a constant from a table, you copy one ring of this net. That is also why you should not mix tables: take all your constants from the same year, or the ties do not fit.
 
 ## The constant that will not agree {#sec:con-gravity}
 
