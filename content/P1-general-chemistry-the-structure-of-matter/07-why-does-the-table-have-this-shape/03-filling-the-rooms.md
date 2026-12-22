@@ -54,6 +54,26 @@ $$ [\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2\,4\mathrm{p}^4. $$
 The measured configuration is the same. For writing we put 3d before 4s, so that equal numbers $n$ stand together. Other books write in the order of filling. Both mean the same atom.
 :::
 
+The walk along the list is the same for each atom, so you can hand it to a computer. Here is the rule in the language Go:
+
+```go file=examples/P1/fill-the-levels/main.go region=fill
+// fill puts the electrons into the subshells by the rule of n + l.
+func fill(electrons int) (list []string) {
+    for sum := 1; ; sum++ {
+        for l := (sum - 1) / 2; l >= 0; l-- { // smaller n first
+            e := min(electrons, 2*(2*l+1))
+            if e == 0 {
+                return list
+            }
+            list = append(list, fmt.Sprintf("%d%c%d", sum-l, "spdf"[l], e))
+            electrons -= e
+        }
+    }
+}
+```
+
+The outer loop goes through the sums $n + \ell$. The inner loop goes through the values of $\ell$ that fit, and it begins with the largest one, because this has the smallest $n$. Each subshell takes what is left, but not more than it can hold. The whole program is in the folder `examples/P1/fill-the-levels` of the repository of this book. With the number 34 it prints selenium in the order of filling. Without a number it goes through the elements 1 to 108 and names those that do not follow the rule. How many will there be? @sec:per-where-the-rule-fails has the answer.
+
 ## One each, before pairs {#sec:per-one-each}
 
 Carbon has two electrons in 2p, and 2p has three rooms. Do the two share one room, or does each take its own? The configuration $2\mathrm{p}^2$ does not tell. The atom does. @fig:per-one-each-first shows what the lines of carbon's light say.
