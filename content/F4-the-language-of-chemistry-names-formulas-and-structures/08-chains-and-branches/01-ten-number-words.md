@@ -26,7 +26,7 @@ Where do the first four come from? Chemists knew these small groups of carbons b
 Four stems and their sources. The names on the right were in use before the names on the left.
 :::
 
-*Meth* is the oldest. In 1834 the French chemists Dumas and Péligot studied wood spirit, the liquid that comes off when wood is heated without air. They made up the word *méthylène* from the Greek words for wine and for wood [@wikipediaalkane2026]. Today we call the liquid methanol. *Eth* comes from ether, and the name of that light liquid goes back to a Greek word for the clear sky. *Prop* is short for propionic acid, the first of the acids from fat. *But* belongs to butyric acid. It is the acid that you smell in old butter, and the word goes back to the Greek for butter.
+Begin with *meth*. In 1834 the French chemists Dumas and Péligot studied wood spirit, the liquid that comes off when wood is heated without air. They made up the word *méthylène* from the Greek words for wine and for wood [@wikipediaalkane2026]. Today we call the liquid methanol. *Eth* comes from ether, and the name of that light liquid goes back to a Greek word for the clear sky. *Prop* is short for propionic acid, the first of the acids from fat. *But* belongs to butyric acid. It is the acid that you smell in old butter, and the word goes back to the Greek for butter.
 
 So an old name tells you a story, and it does not tell you a number. You have seen in Chapter 1 what happens when all names are like that. Four of them we can carry.
 
