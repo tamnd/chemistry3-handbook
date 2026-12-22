@@ -21,10 +21,11 @@ You prepare five pieces of wool, put them into five glasses and leave the sixth 
 Do this first: an adult stays at the table until the glasses stand in the dish, and again when you take them apart.
 
 - **Wear:** everybody at the table wears safety glasses and gloves, the adult too. Steel wool breaks into fine splinters that go into the skin and the eyes. The edges of the metal strips are sharp. Vinegar stings in the eye.
-- **No flame, no battery.** Steel wool burns, and the poles of a battery can light it. Keep both out of the room. No current from outside is used in this lab.
+- **No flame, no battery.** Steel wool burns, and the poles of a battery can light it. Keep flames and loose batteries out of the room, and lay a phone or a clock away from the wool. No current from outside is used in this lab.
 - **Only plain steel wool.** Wool with soap in it is not for this lab. Never put a cleaning product into the bowl, because some of them give off a poisonous gas with vinegar.
 - **Nothing is closed.** Vinegar on iron or zinc makes a little hydrogen, so the bowl stays open. Rinse the vinegar off before the wool goes into a glass. The upturned glasses are open at the bottom, and nobody closes them with a lid or a plug.
 - **Glass breaks.** Hold a wet glass with two hands. An adult picks up broken glass with a brush. Clear straight cups of hard plastic work as well.
+- **Until the next morning:** the dish stands where no small child and no animal can reach it. It holds glass, sharp strips and steel splinters.
 - **Not for food.** Nobody drinks from the bowls or the dish. The glasses, the bowls and the dish do not go back to the kitchen.
 - **Throw away:** put the wool into the waste bin while it is still wet, in a bag. Wipe the oil up with paper, and put the paper into the bin. Pour the water, the salt water and the vinegar into the sink, one after the other, with much water. Rinse the strips and keep them for another lab.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026]. With a splinter of steel in the eye, do not rub, and see a doctor.
@@ -36,7 +37,7 @@ Do this first: an adult stays at the table until the glasses stand in the dish, 
 
 | Thing | Amount | For |
 | --- | --- | --- |
-| Fine steel wool without soap | 5 pieces of 1 g | glasses B to F |
+| Fine steel wool without soap | 5 equal pieces of about 1 g, without a scale (step 1) | glasses B to F |
 | Six equal glasses, clear and straight, about 0.3 L | 12 cm high inside | the air |
 | A flat dish or tray, about 32 cm by 22 cm, with a rim of 4 cm | water, 2 cm high | the glasses stand in it |
 | Vinegar, 5 percent | 100 mL in a bowl | takes the film off the wool |
@@ -46,7 +47,7 @@ Do this first: an adult stays at the table until the glasses stand in the dish, 
 | Toothpicks | 12 | two under each rim |
 | Safety glasses and gloves | one pair of each for each person | you and the adult |
 
-You also need a ruler, a clock, paper towels and a warm room without sun on the dish.
+You also need a ruler, old scissors, a clock, paper towels and a warm room without sun on the dish.
 
 ::: figure fig:cor-lab-setup {fig=p2-12-lab-setup width=1}
 The six glasses in the dish, and one of them from the side. You read $h$ from the rim up to the water inside. At the start $h$ is about zero, though the water outside stands 2 cm high.
@@ -54,11 +55,12 @@ The six glasses in the dish, and one of them from the side. You read $h$ from th
 
 **The wool.**
 
-1. Pull each gram of wool apart until it is loose and as large as a fist. A tight ball takes the oxygen slowly.
-2. Lay all five pieces into the vinegar for one minute. Vinegar takes off the film that the factory left on the steel. The bowl stays open.
-3. Rinse each piece three times in fresh water. Shake it well.
-4. Turn the piece for glass F in the oil and let it drip. The others get no oil.
-5. Dip all five pieces into the salt water and shake them.
+1. You need no scale. The mass of the wool stands on many packages. Divide it by the number of pads, and you have the mass of one pad. An adult with gloves on unrolls a pad on paper, measures its length and cuts five equal pieces of about 1 g with old scissors. If the package gives no mass, cut five equal pieces, each large enough to fill a fist when it is loose. Equal pieces matter more here than the exact gram.
+2. Pull each piece apart until it is loose and as large as a fist. A tight ball takes the oxygen slowly.
+3. Lay all five pieces into the vinegar for one minute. Vinegar takes off the film that the factory left on the steel. The bowl stays open.
+4. Rinse each piece three times in fresh water. Shake it well.
+5. Turn the piece for glass F in the oil and let it drip. The others get no oil.
+6. Dip all five pieces into the salt water and shake them.
 
 **The glasses.**
 
@@ -110,7 +112,7 @@ The simulated readings of the table. Left: the height. Right: the same readings 
 
 In simulated glass B the water climbed 8 mm in the first 20 minutes. That is about 310 C, and a mean current of 0.26 A, more than twice the current of @ex:cor-copper. Yet no ammeter could show it. The wire and the taker are the same piece of steel, and each electron moves only a few millimetres.
 
-The count of the electrons needs no formula for the rust, but the count of the iron does. If all the rust is $\ce{FeOOH}$, three $\ce{O2}$ stand for four Fe. The 2.5 mmol of $\ce{O2}$ in one glass then take 0.19 g of iron. You put in 1 g, so iron is left over in every glass.
+The count of the electrons needs no formula for the rust, but the count of the iron does. If all the rust is $\ce{FeOOH}$, three $\ce{O2}$ stand for four Fe. The 2.5 mmol of $\ce{O2}$ in one glass then take 0.19 g of iron. You put in about 1 g, so iron is left over in every glass.
 
 **What we expect of zinc and copper.** Our reading of @sec:cor-middle is that oxygen sets how fast the cell runs. The strips do not change the oxygen, and each touches only a small part of the wool. So the water in D and E should climb about as fast as in B. What changes is who pays. Near the zinc the wool should stay grey, for the oxygen takes its electrons from the zinc there. The film of water is thin and a poor bridge, so we expect this only for a few millimetres round the strip. Near the copper nothing protects the iron. This is an expectation, and your six glasses can show that it is wrong.
 
@@ -128,5 +130,5 @@ These are the causes that we expect, because no reader has sent a result yet.
 ## Change one thing
 
 - Dip one piece of wool into tap water and one into salt water. The bridge of @sec:cor-two-halves is poor in the first one. Does it slow the climb by more than your scatter?
-- Take 2 g of wool in one glass and 1 g in another. Which of $k$ and $h_\mathrm{e}$ should change, and which should not?
-- Press one gram of wool into a tight ball and leave another gram loose. Which one starves its own middle, as the drop of @sec:cor-middle does?
+- Take two pieces of wool in one glass and one piece in another. Which of $k$ and $h_\mathrm{e}$ should change, and which should not?
+- Press one piece of wool into a tight ball and leave another piece loose. Which one starves its own middle, as the drop of @sec:cor-middle does?

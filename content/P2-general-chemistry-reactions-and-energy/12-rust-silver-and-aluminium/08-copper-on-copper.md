@@ -66,4 +66,4 @@ A scatter tells you about mistakes that change from run to run. The ammeter made
 
 - Real copper baths have a mistake that our program left out. Acid and the oxygen of the air dissolve a little copper from both plates, also with no current. Which way does this move the gain and the loss? How could you see it in runs with the same charge and different times?
 - A second ammeter in the same loop shows 0.204 A when the first shows 0.200 A. Which of the two is right? What can you say with the copper, and what without it?
-- Put silver plates into a silver bath with the same current for the same time. By which factor do the masses grow, and what does this do to the error of the weighing?
+- Suppose that silver plates hang in a silver bath, with the same current for the same time. By which factor do the masses grow, and what does this do to the error of the weighing?
