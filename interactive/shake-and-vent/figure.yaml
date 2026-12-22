@@ -1,0 +1,60 @@
+# F2, chapter 8. What a trained person does with a separating funnel, and the pressure in it. ex:dis-pressure: a shake fills the gas with the vapour
+# of the solvent, 58.6 kPa for diethyl ether and 9.7 kPa for ethyl acetate at 20 degrees (PubChem). When the tap opens, gas leaves until 101.3 kPa are
+# left, and no air comes in. So the gas of the next shake already holds some vapour, and less is added. The still picture is figs/F2/f2-08-shake-and-vent.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: liquid
+    label: {en: "Solvent: 1 diethyl ether, 2 ethyl acetate", vi: "Dung môi: 1 đietyl ete, 2 etyl axetat"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: over
+    label: {en: "Pressure inside, above that of the room", vi: "Áp suất bên trong cao hơn bên ngoài"}
+    unit: "kPa"
+    digits: 1
+  - key: force
+    label: {en: "Force on a stopper of 2.0 cm", vi: "Lực đẩy lên nút có đường kính 2,0 cm"}
+    unit: "N"
+    digits: 1
+say:
+  s1:
+    en: "Two liquids are in the funnel, and the tap is shut. The stopper goes on now. The gas is still air."
+    vi: "Trong phễu có hai chất lỏng, khoá đang đóng. Bây giờ mới đậy nút. Khí bên trong vẫn là không khí."
+  s2:
+    en: "Turned over once before the first shake, the stem up and away from every face. The tap is opened and shut again."
+    vi: "Trước khi lắc, lật ngược phễu một lần, cuống hướng lên và tránh xa mọi khuôn mặt. Mở khoá rồi đóng lại."
+  shake1:
+    en: "The first shake, with the tap shut. Vapour of the solvent joins the air, and the pressure goes up."
+    vi: "Lắc lần thứ nhất, khoá đóng. Hơi dung môi thêm vào không khí, áp suất tăng lên."
+  shake:
+    en: "Another shake, with the tap shut. Some vapour was in the gas already, so less is added this time."
+    vi: "Lắc tiếp, khoá đóng. Trong khí đã có sẵn một phần hơi nên lần này thêm ít hơn."
+  vent:
+    en: "Turned over, the stem up and away from every face. The tap is open, and the gas leaves with a hiss."
+    vi: "Lật ngược phễu, cuống hướng lên và tránh xa mọi khuôn mặt. Mở khoá, khí xì ra."
+  s9:
+    en: "Back in the ring. The stopper and the tap wait, and the two layers form again."
+    vi: "Đặt lại lên vòng đỡ. Chờ cho hai lớp tách ra."
+  s10:
+    en: "The stopper comes off first. Then the tap is opened, and the lower layer runs into the glass."
+    vi: "Tháo nút trước. Sau đó mở khoá, lớp dưới chảy vào cốc."
+checks:
+  - in: {step: 1, liquid: 1}
+    out: {over: 0, force: 0, say: s1}
+  - in: {step: 3, liquid: 1}
+    out: {over: 58.6, force: 18.4097329565, say: shake1}
+  - in: {step: 5, liquid: 1}
+    out: {over: 21.4756722951, say: shake}
+  - in: {step: 6, liquid: 1}
+    out: {over: 0, say: vent}
+  - in: {step: 3, liquid: 2}
+    out: {over: 9.7, say: shake1}
+  - in: {step: 10, liquid: 1}
+    out: {over: 0, say: s10}
