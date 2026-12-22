@@ -534,6 +534,13 @@
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
   prerequisites: [separating-funnel]
+- id: emulsion
+  term:
+    en: emulsion
+  forms:
+    en: [emulsions]
+  home: F2/08-liquids-from-liquids/05-when-the-layers-do-not-part
+  prerequisites: [separating-funnel]
 - id: stationary-phase
   term:
     en: stationary phase
