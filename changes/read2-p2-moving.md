@@ -1,0 +1,1 @@
+- Fixed: four moving figures of P2 draw their small words filled and small, and the buffer figure says what becomes of the protons after the break.

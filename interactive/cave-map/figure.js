@@ -54,7 +54,7 @@ chbFigure("cave-map", (function () {
         if (w) out.push('<rect x="262" y="' + (y - 9) + '" width="' + t.f2(w) + '" height="18" fill="' + STONE + '" stroke="' + (a ? MARK : LINE) + '" stroke-width="' + (a ? 2.5 : 1) + '"/>');
         out.push('<text class="num" x="' + t.f2(268 + w) + '" y="' + (y + 4) + '">' + Math.round(held[k]) + "</text>");
       }
-      out.push('<text class="tick" x="262" y="' + (PLACE[3][1] + 34) + '">' + (vi ? "đá vôi trong một lít, mg" : "limestone in one litre, mg") + "</text>");
+      out.push('<text class="num" x="262" y="' + (PLACE[3][1] + 34) + '">' + (vi ? "đá vôi trong một lít, mg" : "limestone in one litre, mg") + "</text>");
       k = PLACE[v.at - 1];
       out.push('<path d="M' + k[0] + " " + (k[1] - 13) + "C" + (k[0] + 5) + " " + (k[1] - 4) + " " + (k[0] + 8) + " " + k[1] + " " + (k[0] + 8) + " " + (k[1] + 4) +
         "A8 8 0 0 1 " + (k[0] - 8) + " " + (k[1] + 4) + "C" + (k[0] - 8) + " " + k[1] + " " + (k[0] - 5) + " " + (k[1] - 4) + " " + k[0] + " " + (k[1] - 13) +

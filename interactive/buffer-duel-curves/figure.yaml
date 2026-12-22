@@ -43,8 +43,8 @@ say:
     en: "About a fifth of the base is left, or less. The same portion of acid now changes the ratio by a larger factor."
     vi: "Chỉ còn khoảng một phần năm lượng bazơ, hoặc ít hơn. Cùng một lượng axit giờ làm tỉ số thay đổi nhiều lần hơn."
   broken:
-    en: "The strong acid is as much as the base was, or more. Nobody is left to take the next protons, and the beaker behaves nearly like water."
-    vi: "Lượng axit mạnh đã bằng hoặc vượt lượng bazơ ban đầu. Không còn gì nhận các proton tiếp theo, và cốc này gần giống như nước."
+    en: "The strong acid is as much as the base was, or more. Nobody is left to take the next protons. They stay free, as they do in water."
+    vi: "Lượng axit mạnh đã bằng hoặc vượt lượng bazơ ban đầu. Không còn gì nhận các proton tiếp theo, nên chúng ở dạng tự do, như trong nước."
   nobody:
     en: "There is no base partner here, so there is nothing to catch a strong acid. More of the weak acid does not help."
     vi: "Ở đây không có bazơ của cặp, nên không có gì giữ lại axit mạnh. Thêm axit yếu cũng không giúp được."

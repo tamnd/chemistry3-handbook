@@ -55,7 +55,7 @@ chbFigure("calcite-3d", (function () {
       [[CA, "calcium"], [CARBON, "carbon"], [OXYGEN, "oxygen"]].forEach(function (r, i) {
         out += '<circle cx="352" cy="' + (26 + 24 * i) + '" r="7" fill="' + r[0] + '" stroke="#1a1a1a" stroke-width="0.8"/><text class="lab" x="366" y="' + (30 + 24 * i) + '">' + r[1] + "</text>";
       });
-      return out + '<text class="tick" x="284" y="' + (H - 12) + '">' + (vi ? "lớp cách lớp 142 pm" : "142 pm from layer to layer") + "</text>";
+      return out + '<text class="num" x="284" y="' + (H - 12) + '">' + (vi ? "lớp cách lớp 142 pm" : "142 pm from layer to layer") + "</text>";
     },
   };
 })());
