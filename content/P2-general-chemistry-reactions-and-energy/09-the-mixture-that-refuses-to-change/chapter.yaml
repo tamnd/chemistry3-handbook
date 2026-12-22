@@ -2,6 +2,6 @@ title: The Mixture That Refuses to Change
 budget: 40
 concepts: [buffer-solution, buffer-capacity]
 figures: [p2-09-opening, p2-09-before-after, p2-09-partners-in-a-box, p2-09-three-views-buffer, p2-09-make-a-buffer, p2-09-ratio-line, p2-09-pick-a-partner, p2-09-ratio-fails, p2-09-duel-curves, p2-09-capacity-as-slope, p2-09-capacity-curve, p2-09-titration-weak, p2-09-half-way, p2-09-strong-weak-dyes, p2-09-many-protons, p2-09-blood-open, p2-09-blood-map, p2-09-blood-closed-open]
-sims: []
+sims: [titrate]
 data: []
 sources: [nielsen2022, iupac2026, bates1949, bates1943, pubchem2026, hlaoperm2021, tucker2025, rocktaeschel2003, grocott2009]
