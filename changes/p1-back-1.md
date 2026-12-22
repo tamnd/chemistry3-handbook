@@ -1,0 +1,1 @@
+- Added: the back matter of P1: tables of the first 36 elements and of bonds, the symbols and units, a glossary, and the page on pictures, data and the next volumes.

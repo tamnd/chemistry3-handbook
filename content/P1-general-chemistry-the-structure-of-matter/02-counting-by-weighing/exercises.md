@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas. Three stars can take an evening, and each of them has a hint in the solutions. Guess the power of ten before you compute, and write the guess down. For all gases take 25 °C and \qty{1}{bar}. The atomic masses are in the table of volume S15. Here are the ones that you need often. Light atoms: H 1.008, C 12.011, N 14.007, O 15.999, Na 22.990, Cl 35.45. Metals: Fe 55.845, Cu 63.546, Ag 107.87, Au 196.97, all in u.
+One star is a first step. Two stars need two ideas. Three stars can take an evening, and each of them has a hint in the solutions. Guess the power of ten before you compute, and write the guess down. For all gases take 25 °C and \qty{1}{bar}. The atomic masses are in @sec:p1-tables. Here are the ones that you need often. Light atoms: H 1.008, C 12.011, N 14.007, O 15.999, Na 22.990, Cl 35.45. Metals: Fe 55.845, Cu 63.546, Ag 107.87, Au 196.97, all in u.
 
 ## First steps
 
