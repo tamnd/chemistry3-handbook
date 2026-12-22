@@ -34,6 +34,7 @@ You need a second person. One of you holds the books, and the other one reads. T
 - **Stop when the clay moves.** Stop too when the syringe leans, bends or cracks, or when you hear air. The helper takes the books off, and only then does anybody touch the clay.
 - **Under 14 years:** an adult is the helper.
 - **If something hits an eye:** get medical help at once. Write the emergency number of your country here before you start: ______
+- **The kitchen scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** nothing, if all is whole. Clay and syringe go into a box for the next lab, out of the reach of small children. A cracked syringe goes into the waste bin.
 
 :::
