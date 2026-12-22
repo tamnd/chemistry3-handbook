@@ -12,18 +12,18 @@ Say your guess before you start. The cup with ______ gets lighter by more, becau
 
 ::: lab lab:nam-two-powders (Can a scale read a name?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="vinegar 200 mL 5 %, water, baking-soda 2 g, washing-soda 2 g 2 %, gloves 4 pieces, safety-glasses 2 pieces"}
 
-You need two powders, food vinegar, two wide and light plastic cups of half a litre, paper, a card, a dry plastic spoon and a pocket scale that shows 0.01 g. A cup of glass is too heavy for most pocket scales. The lab takes about forty minutes.
+You need two powders, two wide and light plastic cups of half a litre, paper, a card, two dry plastic spoons and a pocket scale that shows 0.01 g. The vinegar is food vinegar with 5 % of acid or less, not cleaning vinegar and not vinegar essence, because strong ones burn. Write "baking soda" on one spoon and "washing soda" on the other, so that no washing soda gets into a packet of food. A cup of glass is too heavy for most pocket scales. The lab takes about forty minutes.
 
 ::: safety {ghs=GHS07}
 
-- **Read the label first.** The word "soda" is not enough here. The packet of washing soda must say sodium carbonate or $\ce{Na2CO3}$, and the packet of baking soda must say sodium hydrogencarbonate, sodium bicarbonate or $\ce{NaHCO3}$. A packet that says caustic soda, sodium hydroxide or $\ce{NaOH}$ is not for this lab and stays closed, because this substance burns skin and eyes badly. A powder with no label is not for this lab either.
+- **Read the label first.** The word "soda" is not enough here. The packet of washing soda must say sodium carbonate or $\ce{Na2CO3}$, and nothing else may stand in its list. A washing powder or a dishwasher powder with other things in it stays closed, because vinegar can set a poisonous gas free from some of them. The packet of baking soda must say sodium hydrogencarbonate, sodium bicarbonate or $\ce{NaHCO3}$. A packet that says caustic soda, sodium hydroxide or $\ce{NaOH}$ is not for this lab and stays closed, because this substance burns skin and eyes badly. A powder with no label is not for this lab either.
 - **Wear:** safety glasses and gloves for each person at the table, from the first packet to the last rinse. Washing soda irritates the eyes, and drops of vinegar from the foam sting in them. The exclamation mark (GHS07) on the washing soda says so.
 - **Keep each cup open.** One cup makes a little more than half a litre of gas, and a closed vessel can burst. So never do this in a bottle, a jar with a lid or a bag.
 - **Keep your face away from the cup,** because the foam throws small drops and the gas stings in the nose. Open a window.
 - **No cleaning product.** None stands on the table or in the sink. Vinegar can set a poisonous gas free from some of them [@poisoncontrolvinegar2026].
-- **Not for food.** Nobody drinks or tastes what is in the cups. Write "not for drinking" on each cup. Children and pets stay away from the table.
+- **Not for food.** Nobody drinks or tastes what is in the cups. Write "not for drinking" on each cup. Small children and pets stay away from the table.
 - **The battery of the scale:** a pocket scale can have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
-- **Throw away:** empty the cups into a clean sink with plenty of water. Wipe up powder with a wet cloth. The cups and the spoon do not go back to the kitchen. The washing soda stays in its own packet, away from food and out of the reach of children.
+- **Throw away:** empty the cups into a clean sink with plenty of water. Wipe up powder with a wet cloth. The gloves, the cups and the spoons go into the bin and not back to the kitchen. Then everybody washes their hands. Write "lab" on the packet of baking soda, and do not use it for food any more. The washing soda stays in its own packet, away from food and out of the reach of children.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Under 14 years:** an adult stays at the table.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
@@ -39,7 +39,7 @@ You need two powders, food vinegar, two wide and light plastic cups of half a li
 1. Write the name of the powder on a folded paper and on the cup. Weigh 2.00 g of the powder on the paper, and write down the mass to 0.01 g.
 2. Put the cup with 100 g of vinegar on the scale, and the paper with the powder beside it on the same plate. Nothing may touch the table. Write down the mass at the *start*.
 3. Tip the powder into the cup in five small portions. Wait after each one until the foam has gone down. Lay the empty paper back on the plate.
-4. When no more foam comes, lift the cup, swirl it for 10 seconds and put it back. Then fan over it with the card for 10 seconds, because the gas is heavier than air and stays in the cup.
+4. When no more foam comes, lift the cup, swirl it for 10 seconds and put it back. Then fan over it with the card for 10 seconds, away from your face and from other people. The gas is heavier than air and stays in the cup if nobody moves it.
 5. Read the mass at the *end*, 10 minutes after the start.
 6. Take the second cup, with 100 g of fresh vinegar, and do the same with the other powder.
 

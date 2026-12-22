@@ -88,4 +88,4 @@ What can the forty not tell you? We chose them because they are good to read. So
 
 - Take the third name on each of ten pages of the scan and sort those ten. Is "look" still the largest drawer?
 - Choose five names of today from a chemist's shop or a kitchen and sort them into the same six drawers. Which drawer is full now?
-- Invent a bad name for table salt for each of the six drawers. Which one would do the least harm on a bottle?
+- Invent a bad name for table salt for each of the six drawers. Which one would do the least harm on a bottle? This is a game on paper, and no real bottle gets the name.
