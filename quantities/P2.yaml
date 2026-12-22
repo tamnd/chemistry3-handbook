@@ -30,6 +30,11 @@
   dim: 1
   unit: 1
   home: P2
+- symbol: a_{\mathrm{EJ}}
+  name: number of atoms of the element E in one particle of J
+  dim: 1
+  unit: 1
+  home: P2
 - symbol: q
   name: heat
   dim: M L^2 T^-2

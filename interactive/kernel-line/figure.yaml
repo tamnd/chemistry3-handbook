@@ -1,0 +1,69 @@
+# P2, chapter 1. The reader sets the coefficients of ethanol, oxygen and carbon dioxide in the flame of ethanol, and sees
+# the point in space. Water gets three molecules for each ethanol, so that the hydrogen always fits. The balanced
+# equations lie on one line. The picture turns with the pointer. The still picture is figs/P2/p2-01-kernel-line.py.
+inputs:
+  - key: a
+    label: {en: "Ethanol, molecules", vi: "Ethanol, số phân tử"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Oxygen, molecules", vi: "Oxygen, số phân tử"}
+    min: 0
+    max: 10
+    step: 1
+    start: 3
+  - key: c
+    label: {en: "Carbon dioxide, molecules", vi: "Carbon dioxide, số phân tử"}
+    min: 0
+    max: 7
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Góc quay, độ"}
+    min: -80
+    max: -10
+    step: 5
+    start: -30
+readout:
+  - key: ci
+    label: {en: "Carbon atoms in", vi: "Số nguyên tử carbon vào"}
+    digits: 0
+  - key: co
+    label: {en: "out", vi: "ra"}
+    digits: 0
+  - key: oi
+    label: {en: "Oxygen atoms in", vi: "Số nguyên tử oxygen vào"}
+    digits: 0
+  - key: oo
+    label: {en: "out", vi: "ra"}
+    digits: 0
+say:
+  first:
+    en: "Every atom fits, and the point is on the line. This is the equation in the smallest whole numbers."
+    vi: "Mọi nguyên tử đều khớp, và điểm nằm trên đường thẳng. Đây là phương trình với các số nguyên nhỏ nhất."
+  line:
+    en: "Every atom fits, and the point is on the line. It is the same reaction, {a} times."
+    vi: "Mọi nguyên tử đều khớp, và điểm nằm trên đường thẳng. Vẫn là phản ứng đó, {a} lần."
+  carbon:
+    en: "The oxygen fits, but the carbon does not. Change the carbon dioxide, and look at the oxygen again."
+    vi: "Oxygen khớp, nhưng carbon thì không. Hãy đổi số carbon dioxide rồi xem lại oxygen."
+  oxygen:
+    en: "The carbon fits, but the oxygen does not. Only the number of oxygen molecules can repair this."
+    vi: "Carbon khớp, nhưng oxygen thì không. Chỉ có thể sửa bằng số phân tử oxygen."
+  both:
+    en: "Neither the carbon nor the oxygen fits. Begin with the carbon."
+    vi: "Cả carbon lẫn oxygen đều không khớp. Hãy bắt đầu với carbon."
+# By hand: 2 C2H5OH have 4 C and 2 O. With 3 O2 there are 8 O in. 1 CO2 and 6 H2O have 1 C and 8 O.
+checks:
+  - in: {a: 2, b: 3, c: 1, turn: -30}
+    out: {ci: 4, co: 1, oi: 8, oo: 8, say: carbon}
+  - in: {a: 1, b: 3, c: 2, turn: -30}
+    out: {ci: 2, co: 2, oi: 7, oo: 7, say: first}
+  - in: {a: 3, b: 9, c: 6, turn: -80}
+    out: {ci: 6, co: 6, oi: 21, oo: 21, say: line}
+  - in: {a: 2, b: 5, c: 4, turn: -30}
+    out: {ci: 4, co: 4, oi: 12, oo: 14, say: oxygen}
+  - in: {a: 1, b: 0, c: 7, turn: -10}
+    out: {ci: 2, co: 7, oi: 1, oo: 17, say: both}
