@@ -35,3 +35,11 @@ title: Solutions
 4. Take the first equation, and the second one twice and turned around: $\Delta H^\circ = -393.51 + 2 \times 282.99 = +172.47$ kJ/mol. The sign is plus, so the reaction cools the fire. It gives a gas that can burn later.
 5. The way up to the atoms costs more, and the way down from them gives more, by the same amount. The sum of the two is what counts, and it does not change.
 :::
+
+::: answer chk:formation
+1. $\ce{N2(g)}$, $\ce{Fe(s)}$ and $\ce{Br2(l)}$. Ozone, single hydrogen atoms and diamond are not the stable form of their element at 25 °C, so they stand above zero.
+2. $\ce{2C(\text{graphite}) + 3H2(g) + 1/2 O2(g) -> C2H5OH(l)}$. One mole of ethanol stands on the right, and only elements on the left.
+3. $\Delta H^\circ = -635.09 - 393.51 + 1206.92 = +178.32$ kJ/mol. The sign is plus, so the reaction takes in heat, and the fire has to feed it all the time.
+4. It has more oxygen for its weight than ethanol, so expect less heat. $\Delta H^\circ = -393.51 - 2 \times 285.83 + 238.66 = -726.51$ kJ/mol, and with 32.04 g/mol this is 22.7 kJ/g, between ethanol and wood.
+5. The student took reactants minus products. The sign gives it away: a flame is exothermic, so $\Delta H^\circ$ must be negative.
+:::
