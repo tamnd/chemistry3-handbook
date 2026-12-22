@@ -299,6 +299,20 @@
     en: [flash points]
   home: F2/02-reading-the-label/04-when-a-vapour-burns
   prerequisites: [flammable-range]
+- id: personal-protective-equipment
+  term:
+    en: personal protective equipment
+  forms:
+    en: [PPE]
+  home: F2/03-eyes-hands-and-air/01-two-eyes
+  prerequisites: [hazard]
+- id: breakthrough-time
+  term:
+    en: breakthrough time
+  forms:
+    en: [breakthrough times]
+  home: F2/03-eyes-hands-and-air/02-what-a-glove-knows
+  prerequisites: [diffusion]
 - id: tare
   term:
     en: tare
