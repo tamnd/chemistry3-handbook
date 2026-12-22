@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.35pt" height="200.45pt" viewBox="0 0 367.35 200.45">
 <!-- figure p1-14-halogens-line from figs/P1/p1-14-halogens-line.py, function halogens_line; fig:sti-halogens-line -->
-<metadata id="m3-figure">{"name": "p1-14-halogens-line", "source": "figs/P1/p1-14-halogens-line.py", "function": "halogens_line", "labels": ["fig:sti-halogens-line"], "sha256": "5b55659e4ae4ad65bfe67939ae010983793c2db7e2cf1eda2318d9067526cba8", "kind": "graph", "alt": "A graph of the boiling point in kelvin against the number of electrons in one particle. The noble gases rise from helium at 4 K to radon at 211 K. The halogens rise more steeply from fluorine at 85 K, beside argon, over chlorine at 239 and bromine at 332 to iodine at 456 K."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-halogens-line", "source": "figs/P1/p1-14-halogens-line.py", "function": "halogens_line", "labels": ["fig:sti-halogens-line"], "sha256": "444e6168fd1752fcbc781c5700badd26612ac3b265195edc92e74ccbea5eef6c", "kind": "graph", "alt": "A graph of the boiling point in kelvin against the number of electrons in one particle. The noble gases rise from helium at 4 K to radon at 211 K. The halogens rise more steeply from fluorine at 85 K, beside argon, over chlorine at 239 and bromine at 332 to iodine at 456 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

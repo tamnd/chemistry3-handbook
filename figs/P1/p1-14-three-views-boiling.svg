@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure p1-14-three-views-boiling from figs/P1/p1-14-three-views-boiling.py, function three_views_boiling; fig:sti-three-views-boiling -->
-<metadata id="m3-figure">{"name": "p1-14-three-views-boiling", "source": "figs/P1/p1-14-three-views-boiling.py", "function": "three_views_boiling", "labels": ["fig:sti-three-views-boiling"], "sha256": "94ea988c537a8d58191abceff5c5834da91d85c6937336b371f43f81df15d8c2", "kind": "three-views", "alt": "Three views of boiling water. A pot on a hot plate with large bubbles that rise. A look at the edge of one bubble: outside it the water molecules touch, inside it are three whole water molecules far apart. The symbols: liquid water becomes water as a gas, 40.7 kilojoules for one mole, and no O-H bond breaks."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-three-views-boiling", "source": "figs/P1/p1-14-three-views-boiling.py", "function": "three_views_boiling", "labels": ["fig:sti-three-views-boiling"], "sha256": "e7ab0baac675f9a0b7ff123b199b52ec5d57e371b768d3140c676a74f0fa1711", "kind": "three-views", "alt": "Three views of boiling water. A pot on a hot plate with large bubbles that rise. A look at the edge of one bubble: outside it the water molecules touch, inside it are three whole water molecules far apart. The symbols: liquid water becomes water as a gas, 40.7 kilojoules for one mole, and no O-H bond breaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
