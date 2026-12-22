@@ -40,7 +40,11 @@ A straight line has the form $y = b + mx$. Here $y$ is $\ln N$, $x$ is the time,
 But a logarithm takes a pure number, and $N$ has a unit. So $\ln N$ is a short way to write $\ln (N/\qty{1}{mg})$. With grams in place of milligrams every number in the row is smaller by $\ln 1{,}000 = 6.9$. The whole line moves down, and its slope stays as it was. The half-life does not care about your unit.
 
 ::: pitfall pit:lgs-paper (The low points shout)
-Suppose that a balance is wrong by 1 mg. At 100 mg you do not see it: $\ln 101 - \ln 100 = 0.01$. At 2 mg the same error can make 3 mg, and $\ln 3 - \ln 2 = 0.41$. On this paper the last points of a decay jump up and down, although nobody measured them with less care. A line that treats all points alike lets the worst ones pull it. And a reading of zero has no place on the paper at all. No power of ten is zero.
+Suppose that a balance is wrong by 1 mg. At 100 mg you do not see it: $\ln 101 - \ln 100 = 0.01$. At 2 mg the same error can make 3 mg, and $\ln 3 - \ln 2 = 0.41$. On this paper the last points of a decay jump up and down, although nobody measured them with less care (@fig:lgs-low-points). A line that treats all points alike lets the worst ones pull it. And a reading of zero has no place on the paper at all. No power of ten is zero.
+:::
+
+::: figure fig:lgs-low-points {fig=f1-02-low-points width=1}
+The same decay twice, with a band of 1 mg above and below it. On semi-logarithmic paper the band opens towards the end.
 :::
 
 ## Three papers {#sec:lgs-three-papers}
