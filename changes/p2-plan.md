@@ -1,0 +1,1 @@
+- Added: The plan of P2, General Chemistry: Reactions and Energy, in `docs/plan/volumes/P2.md`, with the sample chapter "How Fast?" planned in full.
