@@ -98,7 +98,7 @@ For @exr:pul-wrong-bill. The drawing of the student. It has a mistake.
 :::
 
 ::: exercise exr:pul-volts-for-caesium {level=2 kind=estimation}
-This is a sum on paper. A free electron that passes a voltage of 1 V gains 1 eV. How many volts must it pass to knock the outer electron out of a caesium atom? How many cells of 1.5 V in a row have this voltage? How many would it take for helium? Then explain why the electrons in a copper wire between the ends of the same battery never have this energy.
+This is a sum on paper. A free electron that passes a voltage of 1 V gains 1 eV. How many volts must it pass to knock the outer electron out of a caesium atom? How many cells of 1.5 V in a row have this voltage? How many would it take for helium? Then think of a small lamp that glows on two such cells. Why does no electron in its thin wire ever get the energy of even one cell in one piece?
 :::
 
 ::: exercise exr:pul-three-lists {level=2 kind=data}

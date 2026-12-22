@@ -172,7 +172,7 @@ The pull between the ions pays $1389.4 \times 100/d$, with $d$ in picometres. Fo
 ::: solution exr:pul-volts-for-caesium
 The number of volts is the number of electronvolts, 3.894. Two cells have 3.0 V and are too few, and three have 4.5 V. For helium $24.6/1.5 = 16.4$, so 17 cells.
 
-An electron gains the whole energy only if nothing stops it on its way, as in a glass tube that is pumped nearly empty. In copper it meets something after a tiny piece of its path. Each time it hands on the little that it has gained, and the wire gets warm. The voltage of the battery is spread over the whole wire. So no electron in the wire ever has several electronvolts from the battery at one moment.
+An electron gains the whole energy only if nothing stops it on its way, as in a glass tube that is pumped nearly empty. In the wire of a lamp it meets something after a tiny piece of its path. Each time it hands on the little that it has gained, and the wire gets so hot that it glows. The voltage of the cells is spread over the whole wire, and each tiny piece has only a tiny share. So no electron ever has 1.5 eV from the cells at one moment.
 :::
 
 ::: answer exr:pul-three-lists
@@ -182,7 +182,7 @@ A is metallic, B covalent, C van der Waals. The ratios are 1.22, 1.22 and 1.21.
 ::: solution exr:pul-three-lists
 Chlorine is not a metal, so the table without a value for it is the metallic one. In a bond two clouds run into each other, and side by side they do not. So the small numbers of B are the covalent radii and the large ones of C the van der Waals radii.
 
-With potassium from A and sodium from C, both atoms would have 227 pm, and you would conclude that they are equally large. In each single table potassium is larger, by the factors $227/186 = 1.22$, $203/166 = 1.22$ and $275/227 = 1.21$. The values depend on the rule, by up to 40 percent. The comparison of two atoms hardly does. This is why a table is useful, and why you must stay inside it.
+With potassium from A and sodium from C, both atoms would have 227 pm, and you would conclude that they are equally large. In each single table potassium is larger, by the factors $227/186 = 1.22$, $203/166 = 1.22$ and $275/227 = 1.21$. The values depend on the rule, by about 40 percent for the metals and by 70 percent for chlorine. The comparison of two alkali metals hardly does. This is why a table is useful, and why you must stay inside it.
 :::
 
 ::: answer exr:pul-photocell
@@ -210,7 +210,7 @@ What you see: the current in sulfur begins at 119.7 nm, and in phosphorus only a
 :::
 
 ::: answer exr:pul-radius-from-price
-1. $r \approx 53\ \text{pm} \times n\,\sqrt{13.606\ \text{eV}/E_\mathrm{i}}$.
+1. $r \approx 52.9\ \text{pm} \times n\,\sqrt{13.606\ \text{eV}/E_\mathrm{i}}$.
 2. In pm: Li 168, Na 258, K 375, F 94, Cl 163, Al 239, Ga 319.
 3. Rows and columns come out in the right order, and Ga against Al does not. All values are too large.
 :::
@@ -221,10 +221,10 @@ Solve the first equation for $Z_\mathrm{eff}$, as in @eq:pul-road, and put the r
 
 ::: solution exr:pul-radius-from-price
 1. From the price, $Z_\mathrm{eff} = n\sqrt{E_\mathrm{i}/13.606\ \text{eV}}$. Then
-$$ r \approx 53\ \text{pm} \times \frac{n^2}{Z_\mathrm{eff}} = 53\ \text{pm} \times n\,\sqrt{\frac{13.606\ \text{eV}}{E_\mathrm{i}}}. $$
-Check with hydrogen: $n = 1$ and $E_\mathrm{i} = 13.6$ eV give 53 pm.
+$$ r \approx 52.9\ \text{pm} \times \frac{n^2}{Z_\mathrm{eff}} = 52.9\ \text{pm} \times n\,\sqrt{\frac{13.606\ \text{eV}}{E_\mathrm{i}}}. $$
+Check with hydrogen: $n = 1$ and $E_\mathrm{i} = 13.6$ eV give 52.9 pm.
 
-2. For lithium $53 \times 2 \times \sqrt{13.606/5.392} = 168$ pm. The others follow in the same way. Divide by the covalent radii, and you get a factor of 1.3 for Li. It is about 1.6 for Na, F and Cl, 1.8 for K, 2.0 for Al and 2.6 for Ga.
+2. For lithium $52.9 \times 2 \times \sqrt{13.606/5.392} = 168$ pm. The others follow in the same way. Divide by the covalent radii, and you get a factor of 1.3 for Li. It is about 1.6 for Na, F and Cl, 1.8 for K, 2.0 for Al and 2.6 for Ga.
 
 3. The formula says that a cheap electron sits far out. That is right along the row from lithium to fluorine and from sodium to chlorine, and down from lithium to potassium. It makes gallium a third larger than aluminium, and the table has the two equal. The price is a poor measure of the pull inside the atom, because the electrons that stay behind pay a part of it (@sec:pul-two-roads). The rules of Slater see that the pull in gallium is stronger, 5.00 against 3.50. The price of the first electron hardly shows it. On top of this, @eq:pul-radius is already bad for $n = 4$. And a covalent radius is half a distance in a bond, where the clouds overlap, so all computed values are too large.
 :::
