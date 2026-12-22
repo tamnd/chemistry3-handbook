@@ -57,3 +57,18 @@ LIMIT = root(lambda u: (math.exp(-u) - 1 + u) / math.exp(-u) - 0.01, 0.01, 1)
 assert round(LIMIT, 3) == 0.135 and round(LIMIT / K) == 27
 ATOMS = 1e-3 / 209.98 * 6.02214076e23
 assert f"{ATOMS:.2e}" == "2.87e+18" and round(math.log2(ATOMS), 1) == 61.3 and round(math.log2(ATOMS) * HALF / 365.25) == 23
+
+
+# --- 12.2: more terms ---
+def partial(u, n):
+    """The first n terms of the exponential of -u: 1 - u + u^2/2 - ..."""
+    return sum((-u) ** i / math.factorial(i) for i in range(n))
+
+
+assert [round(partial(100 * K, n), 4) for n in (2, 3, 4, 5)] == [0.4991, 0.6245, 0.6036, 0.6062] and round(curve(100), 4) == 0.6060
+assert [round(partial(1, n), 4) for n in range(1, 7)] == [1, 0, 0.5, 0.3333, 0.375, 0.3667] and round(math.exp(-1), 4) == 0.3679
+assert [round(partial(0.5, n), 4) for n in range(1, 6)] == [1, 0.5, 0.625, 0.6042, 0.6068] and round(math.exp(-0.5), 4) == 0.6065
+# the value lies between each two neighbours, and the miss is smaller than the first term that was left out
+assert all(0 < (-1) ** n * (math.exp(-u) - partial(u, n)) < u ** n / math.factorial(n) for u in (0.1, 0.5, 1, 1.7, 2.6) for n in range(1, 9))
+LIMIT3 = root(lambda u: (partial(u, 3) - math.exp(-u)) / math.exp(-u) - 0.01, 0.01, 1)
+assert round(LIMIT3, 2) == 0.36 and round(LIMIT3 / K) == 71

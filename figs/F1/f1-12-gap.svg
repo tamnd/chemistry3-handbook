@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.56pt" height="157.43pt" viewBox="0 0 371.56 157.43">
 <!-- figure f1-12-gap from figs/F1/f1-12-gap.py, function gap_grows; fig:apx-gap -->
-<metadata id="m3-figure">{"name": "f1-12-gap", "source": "figs/F1/f1-12-gap.py", "function": "gap_grows", "labels": ["fig:apx-gap"], "sha256": "cdfecedacb8c12398cee85b686304bda41c9f5c6475f4b4eff98f253597bed83", "kind": "graph", "alt": "Two graphs. In the first, the exponential and its tangent up to 100 days, with an upright bar between them at 40 days, 0.019 high, and at 80 days, 0.071 high. In the second, the bars alone for every tenth day, enlarged. They grow faster and faster, and a dashed curve, the square, runs a little above their tops."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-gap", "source": "figs/F1/f1-12-gap.py", "function": "gap_grows", "labels": ["fig:apx-gap"], "sha256": "25f97214cc16ea1b8c1063533bec9cbe65c4786cd125fc2d6aa45bf8e549b9b7", "kind": "graph", "alt": "Two graphs. In the first, the exponential and its tangent up to 100 days, with an upright bar between them at 40 days, 0.019 high, and at 80 days, 0.071 high. In the second, the bars alone for every tenth day, enlarged. They grow faster and faster, and a dashed curve, the square, runs a little above their tops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
