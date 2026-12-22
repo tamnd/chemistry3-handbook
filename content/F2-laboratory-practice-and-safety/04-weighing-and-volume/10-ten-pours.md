@@ -22,7 +22,7 @@ Read this first. The lab uses only water, but a syringe, a scale and a wet floor
 - **The jug:** take one of plastic, because wet hands drop things and broken glass cuts.
 - **The syringe:** use a new one from the pharmacy that never had a needle. Keep its small cap away from small children, because they can choke on it. After the lab write "lab" on the syringe, and never give medicine or food with it.
 - **The scale:** use one that runs on a battery, and keep water away from every socket. Wipe up drops on the scale and on the floor at once, because a wet floor is slippery.
-- **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
+- **The battery:** a pocket scale or a kitchen scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it.
 - **Throw away:** the water goes into the sink. Nobody drinks it, because it has been through the lab syringe. Wash the jug and the cup with soap.
 - **If something goes wrong:** when somebody chokes or has swallowed a part or a battery, call the emergency number of your country at once. Do not make the person vomit. Write it here before you start: ______
 
@@ -36,7 +36,7 @@ Read this first. The lab uses only water, but a syringe, a scale and a wet floor
 | Pocket scale | a step of 0.01 g or 0.1 g; it carries 150 g or more |
 | Cup on the scale | plastic, light, and with room for 150 mL |
 | Syringe of 10 mL, without a needle | marks at each 0.2 or 0.5 mL |
-| Bowl with a litre of water | it has stood in the room for an hour |
+| Plastic bowl with a litre of water | it has stood in the room for an hour |
 | Card, half black and half white | as in @fig:wei-card-behind |
 | Paper towels, paper, pencil | the towels lie under everything |
 
@@ -57,7 +57,7 @@ The two ways to the same 100 mL. Left: the jug stands on the table, the card sta
 
 Every pour counts, also one that you do not like. If water runs down the outside of the jug, write that beside the number. Do not compute anything before number ten, because a hand that knows the mean starts to aim at it.
 
-**The syringe, five times.** Draw water in past the mark. Turn the tip up, tap until the air is at the tip, and push slowly until the edge of the plunger stands at 10 mL, as in @fig:wei-syringe. Then empty it into the cup in one steady push. Ten strokes are one run. In the first run read the display after each stroke, so that you can find the mass of each. In the other four runs you only need the last number. Set the scale to zero before each run.
+**The syringe, five times.** Draw water in past the mark. Turn the tip up, away from your face and from everybody else, tap until the air is at the tip. Then push slowly until the edge of the plunger stands at 10 mL, as in @fig:wei-syringe. Now empty it into the cup in one steady push. Ten strokes are one run. In the first run read the display after each stroke, so that you can find the mass of each. In the other four runs you only need the last number. Set the scale to zero before each run.
 
 :::
 
@@ -110,7 +110,7 @@ What did the kitchen scale with whole grams see of all this? The jug, nearly as 
 
 These are the causes that we expect, because nobody has sent us a result yet.
 
-- **The display shows an error, or nothing.** Cup and water are too heavy for the scale. Look on its back for the greatest load, and take a lighter cup.
+- **The display shows an error, or nothing.** Cup and water are too heavy for the scale. Look on its back for the greatest load, and take a lighter cup. An empty battery does the same. Change it where no small child is, close the lid again at once, and take the old battery to a collection point.
 - **The scale switches itself off during a run.** Many pocket scales do this after a minute or two. The zero is lost, so begin the run again. For a syringe you can write down two halves of five strokes.
 - **The mean is far too high, by 5 g or more.** Did you pour in one more time than you wrote down? Or did you read another line, for flour or sugar?
 - **The numbers climb from the first to the last.** The scale is drifting, or your hand is learning. Check the zero with the empty cup after each pour.
@@ -120,4 +120,4 @@ These are the causes that we expect, because nobody has sent us a result yet.
 
 - Fill the jug standing up, without the card, and pour ten times more. Which of the two changes, the spread or the lean?
 - Test the line for 200 mL in two halves, if your scale does not carry so much. Is it wrong by the same number of millilitres, or by the same percent? What would each answer say about the jug?
-- Which is better for 100 mL, ten strokes with the syringe of 10 mL, or a hundred strokes with one of 1 mL? Foretell it first, with the numbers of your own strokes. Think of the lean as well as of the spread.
+- Which is better for 100 mL, ten strokes with the syringe of 10 mL, or a hundred strokes with one of 1 mL? This one needs only paper: work it out with the numbers of your own strokes. Think of the lean as well as of the spread.
