@@ -103,7 +103,7 @@ One more look at the whole table. @fig:pul-metal-corner colours the main groups 
 The first ionization energy in the main groups, dark for high. The thick line is the border between the metals and the rest, as most tables draw it.
 :::
 
-The metals fill the low corner. With a limit of 8 eV you would sort these 42 elements nearly right. You would lose beryllium and polonium, and you would take in germanium. That is no accident. In a metal the outer electrons do not stay with one atom, and atoms with a low price can share them most easily. A single atom is not yet a metal, though, and this number says nothing about how the atoms sit together. Chapter 10 takes up the thread.
+The metals fill the low corner. With a limit of 8 eV you would sort these 42 elements nearly right. You would lose beryllium and polonium, and you would take in germanium. That is no accident. In a metal the outer electrons do not stay with one atom, and atoms with a low price can share them most easily. A single atom is not yet a metal, though, and this number says nothing about how the atoms sit together. Chapter 9 takes up the thread.
 
 ::: check chk:the-price-of-an-electron
 1. Put in the order of the first ionization energy, from low to high: $\ce{Na}$, $\ce{Ne}$, $\ce{K}$, $\ce{Cl}$.

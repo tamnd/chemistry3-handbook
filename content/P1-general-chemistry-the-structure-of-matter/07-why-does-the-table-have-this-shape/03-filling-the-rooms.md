@@ -1,5 +1,5 @@
 ---
-title: Filling the Rooms
+title: Filling the rooms
 ---
 
 You have read the electrons of eighteen elements from their spectra. Now turn the task around. Somebody gives you only the number of electrons, say 34. Can you say where they sit without any instrument?
@@ -36,7 +36,7 @@ Be careful with the word "rule". There is no short proof of it from the laws for
 One electron outside the 18 electrons of argon, for five nuclei. The energies come from the lines in the light of these atoms and ions [@kramida2024]. The level of 4s is drawn at the same height in each column.
 :::
 
-Keep this figure in mind. It comes back in Section 7.5, where iron loses electrons and does it in an order that looks wrong.
+Keep this figure in mind. It comes back in @sec:what-the-rule-does-not-give, where iron loses electrons and does it in an order that looks wrong.
 
 ## Writing it down
 

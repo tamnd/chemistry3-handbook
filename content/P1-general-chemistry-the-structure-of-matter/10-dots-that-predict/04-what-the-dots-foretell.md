@@ -79,7 +79,7 @@ The energy that comes out when one mole of $\ce{XO2}$ forms from atoms, in kJ/mo
 
 @fig:lew-carbon-against-silicon shows the two contests. A double bond between C and O is worth more than two single ones. Between Si and O it is far less, 627 against $2 \times 465$. So carbon dioxide comes in small closed molecules, which hold each other only weakly, and it is a gas. In quartz every atom is tied to the next with a strong single bond, from one side of the grain to the other.
 
-Why is the second pair worth so little for silicon? The dots are silent, and a full answer needs the clouds of Chapter 12. A first hint is the size. Silicon is a larger atom, its partner sits farther away, and the second pair has a poor place between them.
+Why is the second pair worth so little for silicon? The dots are silent. One hint is the size. Silicon is a larger atom, so its partner sits farther away, and the second pair has a poor place between them. Chapter 12 draws the cloud of such a second pair, and there you see that it does not lie on the line between the nuclei.
 
 ::: check chk:what-the-dots-foretell
 1. Order the N-N bonds in $\ce{N2}$ and $\ce{N2H4}$ by length, from the drawings only.

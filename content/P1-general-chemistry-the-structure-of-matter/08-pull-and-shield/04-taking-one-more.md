@@ -66,16 +66,16 @@ So there is a general answer. Between two neutral atoms that are far apart, an e
 ::: misconception mis:pul-give-to-be-stable (The ion with the full shell is more stable)
 *"Sodium loses its electron because $\ce{Na+}$ with its full shell is more stable than the atom."* In the study in Singapore, 64 percent of 979 students held that the atom is less stable than the ion and a free electron. Nearly half, 44 percent, thought that the ion will not take the electron back [@taber2007].
 
-Let the two meet and see what happens. When $\ce{Na+}$ catches an electron, the atom forms again and 5.14 eV come out, as light or as heat. Nothing goes the other way until somebody pays the 5.14 eV. By that measure the *atom* is the stable one. @sec:pul-who-pays shows that even the best partner does not cover the bill from far away.
+You know the price of the way out from @sec:what-the-rule-does-not-give. Now look at the way back. Let the two meet and see what happens. When $\ce{Na+}$ catches an electron, the atom forms again and 5.14 eV come out, as light or as heat. Nothing goes the other way until somebody pays the 5.14 eV. By that measure the *atom* is the stable one. @sec:pul-who-pays shows that even the best partner does not cover the bill from far away.
 
-The full shell does tell you something else: the *next* electron would cost 47 eV. So sodium stops at $\ce{Na+}$. It does not explain why sodium starts.
+The full shell tells you where sodium stops, as in @sec:what-the-rule-does-not-give. It does not explain why sodium starts.
 :::
 
 ## The second one always costs {#sec:pul-second-electron}
 
 Oxygen is $\ce{O^2-}$ in thousands of minerals. Does an oxygen atom take two electrons for the energy that comes out? The first brings 141 kJ/mol. The second meets something new. Now there is an ion with a negative charge, and it pushes the electron away before it is even near.
 
-You can estimate the push. Bring one negative charge up to another one, as close as 140 pm, the radius of the oxide ion. By @law:bon-coulomb this costs about $1389 \times 100/140 = 992$ kJ/mol. A little comes back from the pull inside. Published values for the second electron are 744 kJ/mol [@libretexts2026c] and 844 kJ/mol [@libretexts2026d]. They differ by 100, and @fig:pul-second-electron-costs shows the gap as a band. Nobody can measure this step. A free $\ce{O^2-}$ throws its last electron out, so the number has to be found in a roundabout way, from crystals.
+You can estimate the push. Bring one negative charge up to another one, as close as 140 pm, the radius of the oxide ion. In @mod:lin-bohr two charges $e$ at the distance $r$ had the energy \qty{1.440}{eV.nm} divided by $r$. It was negative there, because the charges were opposite. For two equal charges it is positive, and at 140 pm it is 10.3 eV, or 992 kJ/mol. A little comes back from the pull inside. Published values for the second electron are 744 kJ/mol [@libretexts2026c] and 844 kJ/mol [@libretexts2026d]. They differ by 100, and @fig:pul-second-electron-costs shows the gap as a band. Nobody can measure this step. A free $\ce{O^2-}$ throws its last electron out, so the number has to be found in a roundabout way, from crystals.
 
 ::: figure fig:pul-second-electron-costs {fig=p1-08-second-electron-costs width=0.8}
 An oxygen atom takes two electrons. The first step goes down a little, the second far up. The band spans the two published values.

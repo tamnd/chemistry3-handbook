@@ -1,5 +1,5 @@
 ---
-title: The Mountains
+title: The mountains
 ---
 
 What does a fourth electron do, and a fifth? Do they join the third, or does each new electron open a place of its own? Say what you expect. Then walk through the elements one by one, from hydrogen to argon, and let the instrument answer.

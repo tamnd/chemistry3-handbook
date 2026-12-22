@@ -1,5 +1,5 @@
 ---
-title: The Shape of the Table
+title: The shape of the table
 ---
 
 In 1871 a chemist described an element that nobody had seen. Dmitri Mendeleev had written the known elements in the order of their atomic weights and had started a new row each time the same habits came back. In the column of silicon and tin his order had a hole. He did not close it. He left the place empty and used its neighbours to say what should stand there. In 1886 Clemens Winkler found a new element in a silver ore from Saxony. @fig:per-mendeleev-gap puts the forecast beside the finding [@mendeleev1897].

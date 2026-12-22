@@ -24,7 +24,7 @@ Look at the bill. It costs 5.139 eV to pull the electron out of sodium [@kramida
 
 ::: misconception mis:bon-want-eight (Atoms want eight electrons)
 <!-- chb:allow W006 the wrong idea in the words of the people who hold it -->
-*"Sodium gives its electron away because it wants a full shell of eight."* Pupils in a study explained salt in this way: the atoms desire an octet, and so the electron moves [@coll2003]. Test it with two measured numbers.
+*"Sodium gives its electron away because it wants a full shell of eight."* Pupils in a study explained salt in this way: the atoms desire an octet, and so the electron moves [@coll2003]. Test it with two measured numbers. You know the first one, and the second one is new.
 
 First: sodium does not give the electron. You have to pull it out with 495.8 kJ/mol. Second: offer a sodium atom one electron more. It takes it, and 0.548 eV come out, which is 53 kJ/mol [@linstrom2026]. The ion $\ce{Na-}$ has two electrons in 3s, and that is no shell of eight.
 

@@ -1,5 +1,5 @@
 ---
-title: Between the Corners
+title: Between the corners
 ---
 
 You have met three bonds: a pair that two atoms share, ions that pull on each other, and a pool for all. For each one we chose an example that makes it look simple: $\ce{H2}$, salt, copper.
@@ -14,7 +14,7 @@ Now take hydrogen chloride, $\ce{HCl}$. The two atoms share a pair of electrons,
 The clouds of three molecules, cut through both nuclei. Each line joins places with equal density, and the lines have the same values in all three pictures. Calculated, with the nuclei at their measured distances.
 :::
 
-A bond of this kind is a **polar bond**: the pair is shared, and one side has the larger part of it. That side is a little negative and the other side a little positive. We write $\delta-$ and $\delta+$ for "a little". The small letter delta gives no amount. Can you measure the amount?
+A bond of this kind is a **polar bond**: the pair is shared, and one side has the larger part of it. That side is a little negative and the other side a little positive. We write $\delta^-$ and $\delta^+$ for "a little". The small letter delta gives no amount. Can you measure the amount?
 
 ## How large is the share? {#sec:bon-share}
 

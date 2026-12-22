@@ -1,0 +1,1 @@
+- Fixed: P1 Chapters 7 to 10 after a reading from page to page: section links in place of typed numbers, three promises that pointed to the wrong chapter, one sign for the ends of a polar bond, and the four boxes on "atoms want a full shell" now refer to each other.
