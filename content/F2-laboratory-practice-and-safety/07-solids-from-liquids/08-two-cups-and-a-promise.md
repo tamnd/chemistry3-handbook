@@ -28,12 +28,12 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 
 - **The water:** it comes from the warm tap and is never hotter than 50 °C, because hotter water burns the skin. Look at the thermometer before you pour, and add cold water if you have to. No stove, no kettle and no microwave: hot syrup sticks to the skin and goes on burning.
 - **Wear:** safety glasses, each person at the table, because drops jump when you stir. In an eye: rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
-- **Not for food:** the crystals look like sweets, and Epsom salt is a medicine. Nobody tastes either of them. Write "lab, not food" on both cups. For a week they stand on a high shelf where no child and no pet gets to them.
+- **Not for food:** the crystals look like sweets, and Epsom salt is a medicine. Nobody tastes either of them. Write "lab, not food" on both cups. Until the end they stand on a high shelf where no child and no pet gets to them.
 - **The thermometer:** take a thermometer without mercury. If it has a display, there can be a button battery in it too.
-- **The battery:** a pocket scale can have a button battery in it. A battery that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale and the thermometer go where no small child can reach them. If a child has swallowed one, call the emergency number at once and go to a hospital, and do not make the child vomit. A scale with a plug does not stand near the water.
+- **The battery:** a pocket scale can have a button battery in it. A battery that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after each weighing, and after the lab, the scale and the thermometer go where no small child can reach them. If a child has swallowed one, call the emergency number at once and go to a hospital, and do not make the child vomit. A scale with a plug does not stand near the water.
 - **The table:** cups and bowl of plastic and no glass. Wipe up each spill with a wet cloth at once, because syrup on the floor is slippery.
 - **Never close a cup.** A saucer lies loose on it.
-- **Throw away:** crystals and solutions go into the sink with a lot of water, the cups and the filters into the bin.
+- **Throw away:** crystals and solutions go into the sink with a lot of water, the cups and the filters into the bin. Wash spoons, saucers, bowl and jug well with soap.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -110,9 +110,9 @@ What the curve promises at 20 °C, for more and more water that has left through
 
 These are the causes that we expect, because nobody has sent us a result yet.
 
-- **Much more than the promise.** The crystals are still wet inside. A crust of sugar dries slowly, so break it up with the spoon and wait.
+- **Much more than the promise.** The crystals are still wet inside. A crust of sugar dries slowly, so break it up with the spoon, with your glasses on, and wait.
 - **No crystals of sugar after a week.** Drop in more seeds. Fine sugar has many small faces, and the more faces there are, the faster it goes.
-- **The Epsom salt is one solid block.** The needles have grown into one another and hold the solution like a sponge. Break them up under the solution before you tip the cup.
+- **The Epsom salt is one solid block.** The needles have grown into one another and hold the solution like a sponge. Break them up under the solution before you tip the cup, with your glasses on.
 - **The dry Epsom salt gets lighter each day and turns to powder.** In dry air it gives off water from its crystals (@sec:cry-four-ways-to-dry). Take the weighing at which the crystals no longer stuck together.
 - **The solution has a skin or a smell.** Pour it into the sink with a lot of water and start again.
 
