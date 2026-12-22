@@ -1,0 +1,8 @@
+id: chloroethanoic-acid
+name: chloroethanoic acid
+vi: chloroethanoic acid
+formula: C2H3ClO2
+charge: 0
+smiles: "C(Cl)C(=O)O"
+pairs: [0, 3, 0, 2, 2]
+layout: {by: hand, xy: [[-0.866, -0.5], [-1.732, 0], [0, 0], [0, 1], [0.866, -0.5]]}
