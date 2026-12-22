@@ -15,12 +15,12 @@ A **safety data sheet** is a paper in which the supplier of a chemical describes
 Think of a cabinet with 16 drawers, as in @fig:lbl-sixteen-drawers. In every house where such a cabinet stands, the same things lie in the same drawer. If you have once found the flash point of one liquid, you know where it is for all others.
 
 ::: figure fig:lbl-sixteen-drawers {fig=f2-02-sixteen-drawers width=1}
-The 16 sections, with the titles shortened. The five blue drawers are the ones that you open before you work with a substance.
+The 16 sections, with the titles shortened. The six blue drawers answer the questions that come up before you work with a substance.
 :::
 
 The order has a plan behind it. Sections 1 to 3 say what you have in front of you. Sections 4 to 6 are for the moment when something has gone wrong: first aid, fire, spill. They stand near the front because then nobody has time to turn pages. Sections 7 to 10 are for the daily work. The rest is for later and for other people: long studies of health, water life, waste, transport and the law.
 
-The rules for the text are strict [@reachsds2020, Annex, Part A]. The language has to be simple. Sentences such as "may be dangerous" or "harmless" are not allowed, because the first says too little and the second says too much. No part may be left empty. If the supplier has no value for something, the sheet has to say so.
+The rules for the text are strict [@reachsds2020, Annex, Part A]. The language has to be simple. Sentences such as "may be dangerous" or "harmless" are not allowed, because the first says too little and the second too much. No part may be left empty. If the supplier has no value for something, the sheet has to say so.
 
 The first page has two more things that you should look at. @fig:lbl-sheet-page-one shows them on a sheet that was drawn for this book.
 
@@ -47,10 +47,10 @@ Five questions and the sections that answer them.
 :::
 
 ::: example ex:lbl-five-in-five (Five answers in five minutes)
-The student wants to know the five things about acetone. The answers below are those of the International Chemical Safety Card of acetone, a short sheet of two pages that experts write for the International Labour Organization and the World Health Organization [@pubchem2026, compound 180]. They are put here in the order of the 16 sections.
+The student wants to know the five things about acetone. The answers below are those of the International Chemical Safety Card of acetone, a short sheet of the International Labour Organization and the World Health Organization [@pubchem2026, compound 180]. They are put here in the order of the 16 sections.
 
 | Question | Section | What stands there |
-| --- | --- | --- |
+| ------ | --- | ---------------- |
 | Eye? | 4 | Rinse with plenty of water, take contact lenses out if that is easy, get medical attention |
 | Spill? | 6 | Away with all that can light it; fresh air; the rest is taken up with sand and stored for the waste |
 | Not beside what? | 7 and 10 | A fireproof place, away from strong oxidants; the liquid attacks plastics |
@@ -74,15 +74,15 @@ Two of the marked lines are temperatures and one is a pair of percent numbers. A
 
 ## Two sheets, two numbers {#sec:lbl-two-sheets}
 
-You look up the flash point of ethyl acetate, a solvent in some glues. One sheet says −4 °C, and another says 7.2 °C. Is one of them a mistake?
+You look up the flash point of ethyl acetate, a solvent. One sheet says −4 °C, and another says 7.2 °C. Is one of them a mistake?
 
-Perhaps, but not necessarily. A flash point is not like a melting point. It depends on the apparatus. In a closed cup the vapour stays over the liquid, and in an open cup a part of it drifts away, so the open cup needs a warmer liquid. It depends on how pure the liquid was, too. And numbers get copied from an old book into a new one, sometimes with a slip on the way. @fig:lbl-two-sheets-disagree has the values for five liquids as they stand on one single page of a database for each.
+Perhaps, but not necessarily. A flash point is not like a melting point. It depends on the apparatus. In a closed cup the vapour stays over the liquid, and in an open cup a part of it drifts away, so the open cup needs a warmer liquid. For acetic acid one record has both, 40 °C in the closed cup and 44 °C in the open one. The number depends on how pure the liquid was, too. And numbers get copied from an old book into a new one, sometimes with a slip on the way. @fig:lbl-two-sheets-disagree has the values for five liquids as they stand on one single page of a database for each.
 
 ::: figure fig:lbl-two-sheets-disagree {fig=f2-02-two-sheets-disagree width=1}
 Flash points of five liquids, each from several records [@pubchem2026, compounds 180, 8857, 702, 176 and 753]. Filled: closed cup, or no cup named. Open: open cup. Values in °F were changed into °C.
 :::
 
-For acetone and ethanol the values agree within three degrees. For ethyl acetate they are 11 degrees apart, and the record with the higher value does not say which cup it was.
+For acetone and ethanol the values agree within three degrees. For ethyl acetate they are 12 degrees apart, and the record with the higher value does not say which cup it was.
 
 Which one do you use? Ask what happens if you are wrong. If you take the lower value and the higher one was right, you were a little too careful. If you take the higher value and the lower one was right, you have a fire. So take the lower one, and write down where you found it. This way of choosing works for all numbers in a sheet: choose the one with which a mistake costs less.
 
@@ -102,10 +102,10 @@ There is a trap in the empty places, too. Under "long-term effects" a sheet can 
 1. In which section do you look for each of these: the boiling point, the material of the gloves, how to put out a fire, where the waste goes?
 2. Two bottles have the same name on them and two suppliers. One sheet gives a flash point of 12 °C, the other one of 14 °C. Which do you use for your plan, and why?
 3. You find the paper of @fig:lbl-old-sheet in a drawer beside an old bottle. Name three things in it that tell you to look for a new one.
-4. A sheet says "Mutagenicity: no data available". A friend reads this as "it does not change the genes". What do you answer?
+4. A sheet says "Allergy of the skin: no data available". A friend reads this as "it gives no allergy". What do you answer?
 :::
 
-::: figure fig:lbl-old-sheet {fig=f2-02-old-sheet width=0.75}
+::: figure fig:lbl-old-sheet {fig=f2-02-old-sheet width=0.8}
 A paper from a drawer, for question 3. It was drawn for this book.
 :::
 

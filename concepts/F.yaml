@@ -264,6 +264,27 @@
     en: [hazard statements]
   home: F2/02-reading-the-label/02-words-and-numbers
   prerequisites: [ghs-pictogram]
+- id: safety-data-sheet
+  term:
+    en: safety data sheet
+  forms:
+    en: [safety data sheets]
+  home: F2/02-reading-the-label/03-sixteen-sections
+  prerequisites: [hazard-statement]
+- id: flammable-range
+  term:
+    en: flammable range
+  forms:
+    en: [flammable ranges]
+  home: F2/02-reading-the-label/04-when-a-vapour-burns
+  prerequisites: [safety-data-sheet]
+- id: flash-point
+  term:
+    en: flash point
+  forms:
+    en: [flash points]
+  home: F2/02-reading-the-label/04-when-a-vapour-burns
+  prerequisites: [flammable-range]
 - id: tare
   term:
     en: tare
