@@ -83,7 +83,7 @@ The amounts follow three published kitchen versions [@wright2002a; @kerr2019; @l
 | 11 | 2.4 | 3.0 | 2.1 | 3.0 | room | 480 | 150 | |
 | 12 to 14 | 2.0 | 2.8 | 2.7 | 3.0 | room | 431 | 125 | |
 
-The two simulated columns come from the program `P2/vitamin-c-clock`, for a room of 22 °C. Each takes the law and the constant of one paper, and an activation energy of 56 kJ/mol that we assumed [@sweeney2014]. We took both constants as if the glasses of the papers had been at 40 °C, like their tap water. The papers do not say how warm the glasses were. They differ by a factor of three, so your first glass sets the scale.
+The two simulated columns come from the program `P2/vitamin-c-clock`, for a room of 22 °C. Each takes the law and the constant of one paper, and an activation energy of 56 kJ/mol. That number is our assumption, because neither paper has a second temperature (see @fig:fas-two-clock-models). We took both constants as if the glasses of the papers had been at 40 °C, like their tap water. The papers do not say how warm the glasses were. They differ by a factor of three, so your first glass sets the scale.
 
 :::
 
