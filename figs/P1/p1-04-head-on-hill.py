@@ -1,7 +1,7 @@
 """P1, Chapter 4, fig:nuc-head-on-hill. The energy that it costs to bring an alpha particle to the distance r from a gold
 centre, for a point, for a ball of 60 fm and for a ball as large as the atom (computed)."""
 
-from _p1_04 import ALPHA, CELL, HILL, NEAR, POS
+from _p1_04 import ALPHA, CELL, HILL, NEAR, POS, under
 
 from chb.figlib import WIDE, figure
 from chb.figlib import physics as pl
@@ -35,4 +35,4 @@ def head_on_hill(c):
     c.text((22, 11.2), "point", pos="right", gap=3, color=POS)
     c.text((72, 4.0), "ball with a radius of 60 fm", pos="right", gap=3, color=POS)
     c.text((130, 0.1), "ball as large as the atom", pos="above", gap=2, color=POS)
-    c.caption = "distance from the centre, in fm"
+    under(c, 100, 0, "distance from the centre, in fm")

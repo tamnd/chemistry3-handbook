@@ -125,3 +125,88 @@ SPREAD = math.sqrt(HITS / 6) * KICK     # degrees, the root of the mean square a
 assert round(HITS, -2) == 1200 and f"{KICK / 2:.4f}" == "0.0066" and f"{SPREAD:.2f}" == "0.19"
 assert math.exp(-(1 / SPREAD) ** 2) < 1e-12     # the part that turns by more than one degree
 assert round(math.sqrt(CELL ** 2 / 1560 / 20000) * 1000) == 46                           # fm, from the count of 1909
+
+# ------------------------------------------------------------- the X-ray lines of Moseley
+# moseley1913, Table I: the angles of the two lines in the third order (degrees) and the atomic weight of that time
+PLATE = {"Ca": (20, 36.7, 33.3, 40.09), "Ti": (22, 29.3, 26.6, 48.1), "V": (23, 26.55, 24.05, 51.06),
+         "Cr": (24, 24.1, 21.8, 52.0), "Mn": (25, 22.0, 19.9, 54.93), "Fe": (26, 20.2, 18.25, 55.85),
+         "Co": (27, 18.6, 16.8, 58.97), "Ni": (28, 17.15, 15.5, 58.68), "Cu": (29, 15.95, 14.4, 63.57),
+         "Zn": (30, 14.85, 13.4, 65.37)}
+# moseley1914, Table I and Table II: the wavelength of the strongest line in 100 pm, K series and L series
+K_LINE = {13: 8.364, 14: 7.142, 17: 4.750, 19: 3.759, 20: 3.368, 22: 2.758, 23: 2.519, 24: 2.301, 25: 2.111, 26: 1.946,
+          27: 1.798, 28: 1.662, 29: 1.549, 30: 1.445, 39: 0.838, 40: 0.794, 41: 0.750, 42: 0.721, 44: 0.638, 46: 0.584,
+          47: 0.560}
+L_LINE = {40: 6.091, 41: 5.749, 42: 5.423, 44: 4.861, 45: 4.622, 46: 4.385, 47: 4.170, 57: 2.676, 58: 2.567, 60: 2.382,
+          62: 2.208, 63: 2.130, 64: 2.057, 73: 1.525, 74: 1.486, 76: 1.397, 77: 1.354, 78: 1.316, 79: 1.287}
+LIGHT = 299792458.0
+
+
+def root(wave):
+    """The square root of the frequency in units of 10^8 root(Hz), for a wavelength in 100 pm."""
+    return math.sqrt(LIGHT / (wave * 1e-10)) / 1e8
+
+
+def line_fit(xs, ys):
+    """Slope and the x where the line of least squares meets the axis."""
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    s = sum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=True)) / sum((x - mx) ** 2 for x in xs)
+    return s, mx - my / s
+
+
+K_FIRST = [z for z in K_LINE if z <= 30]
+STEP, SHIFT = line_fit(K_FIRST, [root(K_LINE[z]) for z in K_FIRST])
+assert len(K_FIRST) == 14 and round(STEP, 3) == 0.496 and round(SHIFT, 3) == 0.963 and f"{(STEP * 1e8) ** 2:.3e}" == "2.459e+15"
+assert all(abs(root(K_LINE[z]) / STEP + SHIFT - z) < 0.06 for z in K_FIRST)          # each line reads its own number
+assert f"{root(K_LINE[27]) / STEP + SHIFT:.2f} {root(K_LINE[28]) / STEP + SHIFT:.2f}" == "27.00 28.05"
+assert f"{root(K_LINE[47]) / STEP + SHIFT:.1f}" == "47.6"
+# the angles of 1913 give the wavelengths of 1914: 3 lambda = 2 d sin(angle), with d = 845.4 pm
+assert all(abs(2 * 8.454 * math.sin(math.radians(a)) / 3 - K_LINE[z]) < 0.006 for z, a, _, _ in PLATE.values())
+
+
+def under(c, x, y, words, gap=15):
+    """The name of the lower axis, below its numbers."""
+    c.text((x, y), words, pos="below", gap=gap)
+
+
+# ------------------------------------------------------------- isotopes
+# masses in u (ciaaw2026) and shares of the atoms (iaealivechart2026)
+CL = {35: (34.96885, 0.758), 37: (36.96590, 0.242)}
+BR = {79: (78.91834, 0.5065), 81: (80.91629, 0.4935)}
+CL_MEAN = sum(m * x for m, x in CL.values())
+assert f"{CL_MEAN:.2f}" == "35.45" and f"{sum(m * x for m, x in BR.values()):.2f}" == "79.90"
+
+
+def pattern(atoms):
+    """Mass number and share of each kind of molecule, for a list of tables like CL and BR, one table for each atom."""
+    out = {0: 1.0}
+    for table in atoms:
+        new = {}
+        for a, x in out.items():
+            for b, (_, y) in table.items():
+                new[a + b] = new.get(a + b, 0) + x * y
+        out = new
+    assert abs(sum(out.values()) - 1) < 1e-12
+    return dict(sorted(out.items()))
+
+
+assert [f"{100 * x:.1f}" for x in pattern([CL, CL]).values()] == ["57.5", "36.7", "5.9"]
+
+
+def lines_of(c, table, color=NEG, width=2.4, digits=1, gap=3, size="footnotesize"):
+    """The lines of a mass spectrum with their shares in percent on top."""
+    for a, x in table.items():
+        c.segment((a, 0), (a, 100 * x), color=color, width=width)
+        if digits is not None:
+            c.text((a, 100 * x), f"{100 * x:.{digits}f}", pos="above", gap=gap, size=size)
+
+
+def nucleus(c, at, p, n, r, seed=1):
+    """A nucleus as a heap of p brown and n grey balls with the radius r. Gives the radius of the heap."""
+    grid = sorted((math.hypot(2 * r * (i + j / 2) - 0.6 * r, 2 * r * j * math.sqrt(3) / 2 - 0.4 * r), 2 * r * (i + j / 2) - 0.6 * r,
+                   2 * r * j * math.sqrt(3) / 2 - 0.4 * r) for i in range(-14, 15) for j in range(-14, 15))[:p + n]
+    mx, my = sum(g[1] for g in grid) / len(grid), sum(g[2] for g in grid) / len(grid)
+    kinds = ["p"] * p + ["n"] * n
+    random.Random(seed).shuffle(kinds)
+    for (_, x, y), kind in zip(grid, kinds, strict=True):
+        c.circle((at[0] + x - mx, at[1] + y - my), r * 0.97, color="ink", width=0.4, fill=POS if kind == "p" else tint(METAL, 0.7))
+    return max(math.hypot(g[1] - mx, g[2] - my) for g in grid) + r
