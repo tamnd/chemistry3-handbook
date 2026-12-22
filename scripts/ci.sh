@@ -192,8 +192,12 @@ if [ "$chb" = 1 ]; then
   chb check
 
   if [ "$build" = 1 ]; then
-    step "chb build --all --draft"
-    chb build --all --draft
+    if compgen -G "content/*/*/index.md" >/dev/null; then
+      step "chb build --all --draft"
+      chb build --all --draft
+    else
+      step "chb build: no chapter yet"
+    fi
   fi
 else
   step "chb check"
