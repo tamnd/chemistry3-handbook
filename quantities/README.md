@@ -21,6 +21,7 @@ An entry looks like this:
 | `dim` | the dimension in the seven base dimensions of ISO 80000: L length, M mass, T time, I electric current, Θ temperature, N amount of substance, J luminous intensity; 1 for a pure number |
 | `unit` | the SI unit in the form of `\qty{}{}`, as `mol/m^3` or `J/(mol K)`; 1 or `rad` for a pure number |
 | `home` | the volume that defines the quantity, as `P1`, or a chapter folder of it, as `P2/06-how-fast` |
+| `chapters` | optional: the other chapter folders where an entry of one chapter holds too, as `[P1/06-an-electron-is-not-a-planet]` |
 
 ## How chb finds a symbol
 
