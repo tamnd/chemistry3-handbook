@@ -13,8 +13,7 @@ assert len(OFF) == 14 and sum(abs(v) < 1 for v in OFF.values()) == 6
 
 def shade(v):
     """Pale for a small miss. Blue: the gas takes less room than the law says; orange: more."""
-    k = 0.93 if abs(v) < 1 else 0.7 if abs(v) < 5 else 0.35
-    return tint(AIR if v < 0 else PUSH, k)
+    return tint(AIR if v < 0 else PUSH, 0.95 - 0.6 * min(1, abs(v) / 25))
 
 
 def words(v):

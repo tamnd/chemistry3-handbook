@@ -11,7 +11,7 @@ Stern's experiment, seen from above and not to scale. (a) The frame stands still
 :::
 
 ::: experiment xp:gas-stern (A line of silver that moves)
-The frame turned 25 times in a second, and the wire stood 6 cm from the plate. The line moved by 0.35 to 0.40 mm. When the frame turned the other way, the line moved to the other side. From this Stern found speeds of 560 to 640 m/s, with an error of 10 to 15 percent [@stern1920, p. 54]. For silver atoms at the heat of the wire, about 1200 °C, @eq:gas-kinetic gives 584 m/s.
+The frame turned 25 times in a second, and the wire stood 6 cm from the plate. The slit turned with the frame, so only the last short piece of the way counts, from the slit to the plate. The line moved by 0.35 to 0.40 mm. When the frame turned the other way, the line moved to the other side. From this and the places of wire, slit and plate Stern found speeds of 560 to 640 m/s, with an error of 10 to 15 percent [@stern1920, p. 54]. For silver atoms at the heat of the wire, about 1200 °C, @eq:gas-kinetic gives 584 m/s.
 :::
 
 This looks like a perfect ending, and it was not one. Einstein read the report and saw a flaw. Fast atoms leave a hot surface more often than slow ones, so a beam holds more fast atoms than the gas does. In the beam the speed should be 15 percent higher, 672 m/s. Stern agreed, and he said so in print. By then he had turned the frame faster, up to 45 times in a second, and had found 643 and 675 m/s [@stern1920a].

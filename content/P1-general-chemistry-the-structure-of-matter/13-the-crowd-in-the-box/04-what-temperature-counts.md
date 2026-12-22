@@ -16,7 +16,7 @@ $$ \tfrac13\,Nm\,\overline{v^2} = Nk_\mathrm{B}T. $$
 $$ \tfrac12 m\,\overline{v^2} = \tfrac32\,k_\mathrm{B}T. $$ {#eq:gas-kinetic}
 ::::
 
-Read the right side slowly. It holds a constant and the temperature. There is no pressure in it, no size of the box, and above all *no name of a gas*. At one temperature a molecule of any gas has the same mean energy of flight. This is what a thermometer in a gas counts: the energy with which the molecules fly, averaged over the crowd. In @fig:gas-two-gases-one-temperature five gases show both sides of it.
+Read the right side slowly. It holds a constant and the temperature. There is no pressure in it, no size of the box, and above all *no name of a gas*. At one temperature a molecule of any gas has the same mean energy of flight. This is what a thermometer in a gas counts: the energy with which the molecules fly, averaged over the crowd. The gases may also share one box. Each one then has its own partial pressure, as if it were there by itself, so the same steps hold for each. In @fig:gas-two-gases-one-temperature five gases show both sides of it.
 
 ::: figure fig:gas-two-gases-one-temperature {fig=p1-13-two-gases-one-temperature width=1}
 Five gases at 25 °C. The speeds belong to the mean of $v^2$, and they differ. The energy of flight for each molecule is the same in all five.
@@ -50,7 +50,7 @@ Speeds of hundreds of metres in a second are hard to believe for air that lies s
 Speeds on a ruler where each long mark is ten times the one before. Below the line are molecules at 25 °C. Sound is given for air at 15 °C [@noaa1976, Table III]. A thing that starts from the ground at 11.2 km/s, with no air in its way, leaves the Earth for good [@nasaearth2024].
 :::
 
-Look at the sound. It runs at 340 m/s, a little slower than the molecules of the air. That is no accident. Sound is news about a push, and the only messengers are the molecules. News cannot travel faster than those who carry it. In helium the messengers are fast, and so is the sound. That is why a voice sounds so odd when the throat is full of helium. Do not try it: a lung full of helium holds no oxygen.
+Look at the sound. It runs at 340 m/s, about 0.7 times as fast as the molecules of the air. That is no accident. Sound is news about a push, and the only messengers are the molecules. News cannot travel faster than those who carry it. In helium the messengers are fast, and so is the sound. That is why a voice sounds so odd when the throat is full of helium. Do not try it: a lung full of helium holds no oxygen.
 
 At the right end stands the speed for leaving the Earth. Hydrogen is far below it. But @eq:gas-kinetic gives only a middle value. If a few molecules in a crowd are much faster than the rest, some of them can escape. Remember this when you meet the next section.
 
@@ -76,9 +76,9 @@ The molecule forgets at each hit where it was going. How far does such a drunken
 
 $$ \sqrt{n}\;l. $$ {#eq:gas-walk}
 
-For 400 hits that is $20 \times 66\ \text{nm} = 1.3$ µm. The molecule in the figure did a little better than the mean.
+For 400 hits that is $20 \times 66\ \text{nm} = 1.3$ µm. This holds when all flights have one length. In the figure they differ, as in a real gas. A few long flights then count for much in the squares, the mean of the squares doubles, and the distance is 1.9 µm. The molecule in the figure stayed a little behind that.
 
-For your five metres the molecule needs $\sqrt n = 5\ \text{m}/66\ \text{nm}$, about 75 million. So $n$ is the square of it, $5.7\times10^{15}$ hits, and at 6.9 billion hits a second they take more than nine days. Real flights are not all of one length, and a finer calculation gives half of that time. It is still days. A large molecule of a perfume is even slower.
+For your five metres the molecule needs $\sqrt n = 5\ \text{m}/66\ \text{nm}$, about 75 million. So $n$ is the square of it, $5.7\times10^{15}$ hits, and at 6.9 billion hits a second they take more than nine days. With flights of different lengths the square grows twice as fast, and half of that time is enough. It is still days. A large molecule of a perfume is even slower.
 
 But you smell the perfume within a minute or so. So the molecules did not walk. They rode. The air of a room is never still. Warm air rises from your body and the lamp, and people walk about. A draught of 10 cm in a second is a gentle one, and it carries the whole crowd over five metres in 50 seconds. Molecules do the last short piece on foot. In a closed tube, where the air stands still, the same kind of count gives some ten minutes for 10 cm, and most of a day for one metre.
 
