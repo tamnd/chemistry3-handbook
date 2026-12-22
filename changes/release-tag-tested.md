@@ -1,0 +1,2 @@
+- Fixed: The version 0.1.10 has no PDF and EPUB files, because its build stopped at four pictures of F4 Chapter 13 with an old record. This version has the files again.
+- Changed: The tag of a patch release goes on the commit that CI tested, and no longer on the merge with later pull requests.
