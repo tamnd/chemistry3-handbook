@@ -74,7 +74,13 @@ The pictogram is the exclamation mark. It stands for washing soda and citric aci
 
 ## The analysis
 
-**From the red number to the light.** The red number $v$ is not the light, as @pit:sol-pixel-is-not-light says. This table has the light for some numbers. Between them, draw a curve or use the formula.
+**From the red number to the light.** The red number $v$ is not the light, as @pit:sol-pixel-is-not-light says. @fig:sol-pixel-curve has the rule as a curve, with the two numbers of the pitfall.
+
+::: figure fig:sol-pixel-curve {fig=p2-02-pixel-curve width=1}
+The light that belongs to each number of the picture file. The curve hangs below the line, so dark glasses are darker than their numbers look.
+:::
+
+This table has the light for some numbers. Between them, draw a curve or use the formula.
 
 | $v$ | 100 | 120 | 140 | 160 | 180 | 200 | 220 | 240 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

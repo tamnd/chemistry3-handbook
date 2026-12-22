@@ -59,6 +59,12 @@ $$ m = c_1VM = \qty{5.00}{g}. $$
 The label is right for this bottle. The numbers are those of a model bottle, and yours will differ.
 :::
 
+@fig:sol-titre-chain shows the way in one line. The step in the middle is the only one with chemistry in it. The others are the definition of concentration, used three times, and a molar mass.
+
+::: figure fig:sol-titre-chain {fig=p2-02-titre-chain width=1}
+From a reading of the burette to the label of the bottle. In violet, what the hydroxide does. In brown, what this says about the acid.
+:::
+
 And the 50 mL of water that went into the flask with the vinegar? It is not in the calculation, and that looks like a mistake. It is none. The water makes the acid thinner, but it brings no acid molecule and takes none away. The burette counts molecules, not concentrations. You may rinse the flask in the middle of the work with as much pure water as you like.
 
 ::: pitfall pit:sol-rinse-the-burette (Which glass may be wet?)

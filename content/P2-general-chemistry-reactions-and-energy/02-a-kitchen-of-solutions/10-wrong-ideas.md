@@ -29,7 +29,11 @@ It gives $\ce{Ca^2+}$ and two separate $\ce{Cl-}$. For $\ce{BaBr2}$, 21 of 105 s
 ::: misconception mis:sol-weak-and-thin (Weak is not thin)
 One bottle has 0.10 mol/L of ethanoic acid, a weak acid. Another has 0.010 mol/L of an acid that splits completely. Which one has more hydrogen ions, and which one needs more sodium hydroxide?
 
-The second one has more hydrogen ions, 0.010 mol/L. In the first, one molecule in 75 is split, and that makes 0.0013 mol/L (@sec:sol-ask-a-lamp). But the first one needs ten times as much sodium hydroxide, because hydroxide takes the hydrogen from the whole molecules too (@sec:sol-one-partner). "Weak" is a property of the molecule. "Thin" says how much water you took.
+The second one has more hydrogen ions, 0.010 mol/L. In the first, one molecule in 75 is split, and that makes 0.0013 mol/L (@sec:sol-ask-a-lamp). @fig:sol-weak-not-thin has both. But the first one needs ten times as much sodium hydroxide, because hydroxide takes the hydrogen from the whole molecules too (@sec:sol-one-partner). "Weak" is a property of the molecule. "Thin" says how much water you took.
+:::
+
+::: figure fig:sol-weak-not-thin {fig=p2-02-weak-not-thin width=1}
+The same small volume of each. A small ball with a plus is a free hydrogen ion.
 :::
 
 ::: misconception mis:sol-clear-is-empty (A clear glass is not an empty glass)

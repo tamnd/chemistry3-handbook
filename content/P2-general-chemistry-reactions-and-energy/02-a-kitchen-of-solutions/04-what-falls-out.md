@@ -12,7 +12,13 @@ We know what was in the glasses. Epsom salt is $\ce{MgSO4.7H2O}$, so the first g
 
 Two of the pairs are the salts that you started with. Each of them stayed dissolved in its own glass, and now it has more water than before. So they are not the powder. Two new pairs are left: sodium with sulfate, and magnesium with carbonate.
 
-Now you need one fact about each. Of sodium sulfate, 28 g dissolve in 100 g of water. Of magnesium carbonate it is about 0.01 g [@pubchem2026]. The powder is magnesium carbonate. @fig:sol-ion-pairs shows how it leaves.
+Now you need one fact about each. Of sodium sulfate, 28 g dissolve in 100 g of water. Of magnesium carbonate it is about 0.01 g [@pubchem2026]. The powder is magnesium carbonate. @fig:sol-four-pairs has all four.
+
+::: figure fig:sol-four-pairs {fig=p2-02-four-pairs width=1}
+The four pairs. Two of them were dissolved before the glasses met, and one of the new ones dissolves well. The fourth has to fall out. The solubilities are from PubChem [@pubchem2026].
+:::
+
+@fig:sol-ion-pairs shows how it leaves.
 
 ::: figure fig:sol-ion-pairs {fig=p2-02-ion-pairs width=1}
 Four units of each salt, before and after. Magnesium and carbonate ions meet and stay together. The sodium and sulfate ions go on as before. Count them: nothing was made and nothing was lost.

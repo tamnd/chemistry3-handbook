@@ -8,7 +8,11 @@ A reaction in a glass is like the tongue. Two molecules can react when they meet
 
 ## Grams or molecules? {#sec:sol-grams-or-molecules}
 
-One such number is on many bottles. "3 percent hydrogen peroxide" from the pharmacy means about 30 g in each litre. It is good for buying, and it hides something. Put 1.0 g of vitamin C in one glass and 1.0 g of sugar in another, and fill both to 100 mL. The grams are equal. The molecules are not, because a sugar molecule is almost twice as heavy. The first glass holds almost twice as many.
+One such number is on many bottles. "3 percent hydrogen peroxide" from the pharmacy means about 30 g in each litre. It is good for buying, and it hides something. Put 1.0 g of vitamin C in one glass and 1.0 g of sugar in another, and fill both to 100 mL. The grams are equal. The molecules are not, because a sugar molecule is almost twice as heavy. The first glass holds almost twice as many, as @fig:sol-equal-grams shows.
+
+::: figure fig:sol-equal-grams {fig=p2-02-equal-grams width=1}
+Equal grams, unequal numbers. Each sign stands for a quarter of a millimole. The disc and the pair of rings are signs, and not the shapes of the molecules.
+:::
 
 Reactions go molecule by molecule. In Chapter 6 one molecule of vitamin C takes one molecule of iodine out of the water, whatever the two weigh. So we count molecules, in moles, and divide by the volume.
 
@@ -25,6 +29,12 @@ The same twelve molecules in one litre and in two. The dashed net has the same s
 :::
 
 How crowded is one mole in a litre? A litre is $10^{24}$ cubic nanometres, so \qty{1}{mol/L} means 0.60 particles in each cubic nanometre. A water molecule is about 0.3 nm wide. A solution of \qty{0.001}{mol/L} has one particle in a cube with a side of 12 nm, some 40 water molecules long. You can feel from this why weak solutions react slowly.
+
+The solutions of this chapter lie far apart on this scale, and @fig:sol-concentration-ruler has some of them. Water itself is at the right end: a litre of it holds 55 mol of water molecules. The dye of the opening ends at the left, 14 powers of ten below.
+
+::: figure fig:sol-concentration-ruler {fig=p2-02-concentration-ruler width=1}
+Some concentrations of the chapter. Each step on the axis is a factor of 1000. The points stand at different heights only to make room for the words.
+:::
 
 ## Read the bottle {#sec:sol-read-the-bottle}
 
