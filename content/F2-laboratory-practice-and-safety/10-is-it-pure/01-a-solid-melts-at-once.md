@@ -20,7 +20,7 @@ But what about the molecules at the surface? They have fewer neighbours, and it 
 
 There is a better way to see why the temperature is so sharp, and you need the right side of the figure for it. At the surface there are two traffics. Molecules leave the crystal and go into the melt. Other molecules of the melt hit the crystal, find a free seat and stay. When it gets warmer, the first traffic grows faster than the second one. Below a certain temperature more molecules come back than leave, and the crystal grows. Above it more leave, and the crystal shrinks. At one temperature the two are equal, and crystal and melt can stand side by side for as long as you like. That is the melting point. As long as nothing else is in the melt, it is the same for each crystal in the tube, for the large and the small, for the first and the last.
 
-How sharp is it? In the tables of NIST there are four values, printed between 1951 and 1987, for the temperature at which solid, liquid and vapour of benzoic acid are at rest together. All four say 395.52 K, which is 122.37 °C, and none of them claims to be wrong by more than a hundredth of a kelvin [@linstrom2026]. One of the four is a recommended standard: benzoic acid of this purity is used to test thermometers.
+How sharp is it? In the tables of NIST there are four values, printed between 1951 and 1987, for the temperature at which solid, liquid and vapour of benzoic acid are at rest together. All four say 395.52 K, which is 122.37 °C, and the uncertainty given for each is a hundredth of a kelvin or less [@linstrom2026]. One of the four is a recommended standard: benzoic acid of this purity is used to test thermometers.
 
 While the crystals melt, the heat that goes in does not make them warmer. It moves the molecules out of their seats. For benzoic acid this takes 18.0 kJ/mol [@linstrom2026]. The same heat would warm the solid by about 120 degrees, if it did not melt. So the melting does not run away. The sample stops at one temperature and takes its heat, and only then does it get warmer.
 
@@ -52,7 +52,7 @@ That is as much heat as a single drop of water takes up when it gets one degree 
 A melting point apparatus, cut open. The powder and the bulb of the thermometer are at the same height in the block, so that both have the same temperature.
 :::
 
-In the laboratory the tube is heated quickly at first, and slowly near the end. The rule of the pharmacopoeia is about 3 °C in a minute until 5 °C below the expected value, and from there on 1 °C in a minute [@jp2016, p. 85]. What happens to people who cannot wait is a story for the fourth section.
+In the laboratory the tube is heated quickly at first, and slowly near the end. The rule of the pharmacopoeia is about 3 °C in a minute until 5 °C below the expected value, and from there on 1 °C in a minute [@jp2016, p. 85]. It uses a bath of silicone oil where our picture has a metal block, and the rule is the same for both. What happens to people who cannot wait is a story for the fourth section.
 
 ## Wet first, clear last {#sec:mel-wet-first}
 

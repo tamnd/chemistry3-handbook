@@ -24,7 +24,7 @@ Look at the third tube again. Everything in it came out of the other two. Each o
 
 This is odd, and it is useful. In this chapter you find out why a pure solid melts so sharply, and what a few strangers do to it. You see how a chemist makes one thermometer answer the question of the two bottles. At the end comes a warning, since this number has fooled many people.
 
-Nobody melts a white powder at home, and you should not try it either. A block at 133 °C burns the skin in a moment, and a powder without a label may give off a vapour that nobody knows. The tubes in this chapter stand in laboratories. For your own hands there is a solid that melts in a kitchen, at 0 °C, and it obeys the same law.
+An unknown powder is never melted at home, and neither is a medicine or a cleaning product. You should not try it. A block at 133 °C burns the skin in a moment, and a powder without a label may give off a vapour that nobody knows. The tubes in this chapter stand in laboratories. For your own hands there is a solid that melts in a kitchen, at 0 °C, and it obeys the same law.
 
 ## Goals
 
