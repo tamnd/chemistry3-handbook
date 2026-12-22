@@ -44,7 +44,7 @@ The best possible mass of a product was 2.50 g. A student weighs 2.80 g and is p
 400 g of sugar with 2 g of a dirt that dissolves well are dissolved in 160 g of hot water. The solution cools to 20 °C, and the crystals are filtered. Then 40 g of water leave the mother liquor through the air, and at 20 °C a second crop is filtered, as in @fig:cry-problem-liquor. How much sugar is in each crop? What share of the second mother liquor is dirt, and what share was it in the first? What does this mean for the second crop?
 :::
 
-::: figure fig:cry-problem-liquor {fig=f2-07-problem-mother-liquor width=0.9}
+::: figure fig:cry-problem-liquor {fig=f2-07-problem-mother-liquor width=1}
 For @exr:cry-second-crop. Where the 400 g of sugar are at each stage. Your part is the numbers.
 :::
 

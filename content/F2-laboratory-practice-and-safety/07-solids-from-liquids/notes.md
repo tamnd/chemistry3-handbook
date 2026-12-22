@@ -18,7 +18,7 @@ When will the first crystal come? The curve cannot tell, and at present nobody c
 
 ## Where it goes
 
-Chapter 8 parts liquids from liquids, and it says how a salt can dry them. Chapter 10 tests whether your crystals are clean, with their melting point, and there the mother liquor between them shows itself as a few degrees. In Chapter 12 a page of your notebook has to stand the question of this one: where did each gram go? Why a solid dissolves better in the heat, and what sets the height of its curve, is a matter for P2, @law:sto-product and what comes before it.
+Chapter 8 parts liquids from liquids, and it says how a salt can dry them. Chapter 10 tests whether your crystals are clean, with their melting point, and there the mother liquor between them shows itself as a few degrees. In Chapter 12 a page of your notebook has to stand the question of this one: where did each gram go? Why a solid dissolves better in the heat, and what sets the height of its curve, is a matter for P2, @law:sto-ksp and what comes before it.
 
 ## Other books
 

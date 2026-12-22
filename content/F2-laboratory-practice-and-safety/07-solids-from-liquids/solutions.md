@@ -115,7 +115,7 @@ All of the 2 g of dirt stay in the liquid. The first mother liquor weighs $160 +
 :::
 
 ::: answer exr:cry-find-the-loss
-0.290 g, two times 0.029 g and 0.03 g. The yield is 81 percent. Each change alone gives 88 percent, and both together 93.
+0.290 g, two times 0.029 g and 0.03 g. The yield is 81 percent. Each change by itself gives 88 percent, and both together 93.
 :::
 ::: solution exr:cry-find-the-loss
 The mother liquor is 100 g of water at 20 °C and keeps 0.290 g. A wash with 10 g of water takes 0.029 g. With the 0.03 g on the paper the sum is 0.378 g, so 1.62 g are left, 81 percent.
@@ -136,7 +136,7 @@ At 80 °C Q dissolves worse than P, and still it is the one that stays in the li
 Compare with @fig:cry-funnel-and-rod and @fig:cry-filter-from-near. The line is: above, $\ce{SiO2(s)}$, $\ce{Na+(aq)}$ and $\ce{Cl-(aq)}$; below, only $\ce{Na+(aq)}$ and $\ce{Cl-(aq)}$.
 :::
 ::: solution exr:cry-draw-the-filter
-Look for five things in your first picture. The paper ends below the rim of the glass. The liquid stands below the edge of the paper. The rod touches the side with three layers. The stem touches the wall of the beaker. The funnel sits in a ring and not on the beaker alone. In the second picture the hole is much larger than the ions, and the grain is larger than the hole. In the third one nothing has reacted, and so there is no arrow with new substances. A filter changes the place of things and not their names.
+Look for five things in your first picture. The paper ends below the rim of the glass. The liquid stands below the edge of the paper. The rod touches the side with three layers. The stem touches the wall of the beaker. The funnel sits in a ring and does not stand on the beaker. In the second picture the hole is much larger than the ions, and the grain is larger than the hole. In the third one nothing has reacted, and so there is no arrow with new substances. A filter changes the place of things and not their names.
 :::
 
 ::: answer exr:cry-until-pure
@@ -150,7 +150,7 @@ For example: "The crystals were washed on the suction filter with two portions o
 90 percent before the first crystal, and 99 percent for nine tenths of the salt. Cooling does not work.
 :::
 ::: solution exr:cry-salt-works
-The first crystal comes when 3.6 g of salt are in as much water as holds just 3.6 g: $\qty{3.6}{g} \times 100/35.9 = \qty{10.0}{g}$. So 90 of the 100 g of water have to go. When 90 percent of the salt is out, 0.36 g are still dissolved, and this needs 1.0 g of water. So 99 g have gone. From each litre of water in the sea the sun has to take 0.9 L before it makes a grain of salt.
+The first crystal comes when 3.6 g of salt are in as much water as can hold 3.6 g and no more: $\qty{3.6}{g} \times 100/35.9 = \qty{10.0}{g}$. So 90 of the 100 g of water have to go. When 90 percent of the salt is out, 0.36 g are still dissolved, and this needs 1.0 g of water. So 99 g have gone. From each litre of water in the sea the sun has to take 0.9 L before it makes a grain of salt.
 
 Cooling: at 0 °C 100 g of water still hold 35.6 g. The sea water is ten times under this limit, and no crystal comes. (Below zero ice forms, and that is another way to take water away.)
 :::
@@ -170,7 +170,7 @@ The product that dissolves is at most the solubility times $W$, and there is no 
 :::
 
 ::: hint exr:cry-equal-twins
-B stays in solution as long as its 0.50 g are under the limit at 0 °C. This gives the water. Then use @law:cry-stays-in-solution for A alone.
+B stays in solution as long as its 0.50 g are under the limit at 0 °C. This gives the water. Then use @law:cry-stays-in-solution for A by itself.
 :::
 ::: answer exr:cry-equal-twins
 294 g of water. 9.0 g of pure A come back, 95 percent of it.

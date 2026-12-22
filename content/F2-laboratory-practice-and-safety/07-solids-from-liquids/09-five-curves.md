@@ -42,7 +42,7 @@ Do your own work first.
 Four solids, each one as a share of what water of 80 °C can hold. What lies between the end of a line and 100 percent comes out when the solution cools from there. Data: [@seidell1919].
 :::
 
-- **Yield and water**, for 10 g of each solid:
+- **Yield and water.** For 10 g of each solid:
 
 | Solid | Water of 80 °C, g | Comes back at 20 °C, g | Share |
 | --- | --- | --- | --- |
