@@ -40,7 +40,7 @@ Why are the closest two worse than a blind pair? To choose the pair, you look at
 Twenty simulated sets of three readings, with the truth in the middle. The open ring is the reading that would be struck out. The bar marks the mean of the closest two and the small triangle the mean of all three.
 :::
 
-The loss is not the worst part. The pair also looks good. If you compute $s$ from the two that you kept, you get about 0.42 where the truth is 1 (@fig:odd-looks-better). The uncertainty of the mean comes out as $0.42/\sqrt{2} = 0.29$, and the answer scatters by 0.80. So you report a value that is worse than it could be, with an uncertainty that is much too small, and nobody can see it from your report.
+The loss is not the worst part. The pair also looks good. Compute $s$ from the two that you kept, in many sets, and take the root of the mean of $s^2$. You get 0.42 where the truth is 1 (@fig:odd-looks-better). In the same way the uncertainty of the mean comes out as $0.42/\sqrt{2} = 0.29$, and the answer scatters by 0.80. So you report a value that is worse than it could be, with an uncertainty that is much too small, and nobody can see it from your report.
 
 ::: figure fig:odd-looks-better {fig=f3-10-looks-better width=1}
 What the report says and what is true, for the two closest of three readings. The scatter of one reading is 1.
@@ -60,7 +60,7 @@ Suppose that in one run out of 20 something goes wrong and shifts the reading by
 | mean of the closest two | 0.80 | 0.88 |
 | the median | 0.67 | 0.77 |
 
-The mean of all three gets much worse, as you expect, and it is now as bad as the closest two. With larger mishaps the closest two win. But look at the last line. The median is not the best when all is well, and it is the best of the three when things go wrong now and then. It needs no decision from you. If you distrust one of three readings and have no time for a fourth, report the middle one, and say so (@fig:odd-three-answers).
+The mean of all three gets much worse, as you expect, and it is now as bad as the closest two. With larger mishaps the closest two do better than the mean. But look at the last line. The median is not the best when all is well, and it is the best of the three when things go wrong now and then. It needs no decision from you. If you distrust one of three readings and have no time for a fourth, report the middle one, and say so (@fig:odd-three-answers).
 
 ::: figure fig:odd-three-answers {fig=f3-10-three-answers width=0.9}
 Three answers from three readings, simulated, and how far they scatter around the truth. Left: all readings are honest. Right: 1 run in 20 is off by five times the scatter. Low is good.
