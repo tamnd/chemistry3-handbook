@@ -5,11 +5,20 @@ The wavelengths are single values from the NIST Handbook of Basic Atomic Spectro
 
 import math
 
+from _s13_lines import Scale
+
 from chb.figlib import FILL, tint
 
 HC = 1239.84                    # eV nm; the text says 1240
 FLAME = {"Li": "#E11D48", "Na": "#F59E0B", "K": "#A78BDA", "Ca": "#EA580C", "Sr": "#DC2626", "Ba": "#7FB58A", "Cu": "#22A35A",
          "gas": "#3B82F6"}      # colours for a drawing, close to those of the photographs
+LINES = {"H": (656.28, 486.13, 434.05, 410.17),
+         "He": (706.52, 667.82, 587.56, 501.57, 492.19, 471.31, 447.15, 402.62),
+         "Li": (670.78, 610.35, 460.28),
+         "Ne": (703.24, 692.95, 659.90, 650.65, 640.22, 638.30, 633.44, 626.65, 621.73, 616.36, 614.31, 607.43, 603.00, 588.19, 585.25, 540.06),
+         "Na": (589.59, 589.00),
+         "Hg": (579.07, 576.96, 546.07, 435.83, 404.66)}
+NAMES = {"H": "hydrogen", "He": "helium", "Li": "lithium", "Ne": "neon", "Na": "sodium", "Hg": "mercury"}
 
 
 def flame(c, x, y, h, colour, w=None, layer=FILL):
@@ -42,4 +51,13 @@ def ripple(c, a, b, colour, waves=5, high=0.12, width=1.3):
     c.arrow(e, b, color=colour, width=width)
 
 
-__all__ = ["FLAME", "HC", "burner", "flame", "ripple"]
+def strip(c, x0, x1, y, h, el, lo=390, hi=720, width=1.6):
+    """A dark strip with the lines of one or more elements. It gives the scale back, for an axis under it."""
+    s = Scale(c, (x0, y, x1, y + h), lo, hi, dark=True)
+    for e in el if isinstance(el, (list, tuple)) else (el,):
+        for w in LINES[e] if isinstance(e, str) else (e,):
+            s.line(w, width=width)
+    return s
+
+
+__all__ = ["FLAME", "HC", "LINES", "NAMES", "burner", "flame", "ripple", "strip"]

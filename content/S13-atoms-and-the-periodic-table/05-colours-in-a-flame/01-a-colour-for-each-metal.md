@@ -38,12 +38,12 @@ Now the flames can have their names. They stand in @fig:fla-flames-with-names.
 The flames of the opening, with the metal in each salt. The first six salts are chlorides, and the last one is copper sulfate.
 :::
 
-Learn five of them: lithium, sodium, potassium, calcium and copper. Two pairs are hard to tell apart. Lithium and strontium are both red. Barium and copper are both green. The eye is not good enough here, and Section 5.2 has a better tool.
+Learn five of them: lithium, sodium, potassium, calcium and copper. Two pairs are hard to tell apart. Lithium and strontium are both red, so for a red flame your answer is: lithium or strontium. Barium and copper are both green. The eye is not good enough here, and Section 5.2 has a better tool.
 
-There is one more trap. Sodium is nearly everywhere: in sweat, in dust, in the air at the sea. Kirchhoff and Bunsen saw it in the air of a room with less than a millionth of a milligram in the flame [@kirchhoff1860]. The strong yellow covers a weak colour. So a yellow flame tells you that *some* sodium is there. It does not tell you that nothing else is.
+There is one more trap. Sodium is nearly everywhere: in sweat, in dust, in the air at the sea. Kirchhoff and Bunsen spread a little of a sodium salt in the air of a room. Less than a millionth of a milligram of sodium in the flame was enough to see it [@kirchhoff1860]. The strong yellow covers a weak colour. So a yellow flame tells you that *some* sodium is there. It does not tell you that nothing else is.
 
 ::: pitfall pit:fla-copper-with-chlorine (The partner can have a say)
-Copper sulfate and copper chloride have the same metal, but their flames in @fig:fla-one-metal-two-colours are not the same. Tables of flame colours have two lines for copper, one with chlorine and one without [@wikipediaflametest2026]. So "the colour goes with the metal" is a good first rule and not a law. It holds best for lithium, sodium and potassium. When you have only the colour, say "this may be copper".
+Copper sulfate and copper chloride have the same metal, but their flames in @fig:fla-one-metal-two-colours are not the same. Tables of flame colours have two lines for copper, one with chlorine and one without [@wikipediaflametest2026]. So "the colour goes with the metal" is a good first rule and not a law. It holds best for lithium, sodium and potassium. In the flames of calcium, strontium and barium it is mostly small molecules with the metal in them that shine [@bulewicz1956]. Section 5.2 shows how you can tell. When you have only the colour, say "this may be copper".
 :::
 
 ::: figure fig:fla-one-metal-two-colours {fig=s13-05-one-metal-two-colours width=0.5}
@@ -58,7 +58,7 @@ Does the salt burn in the flame? It looks so. But a thing that burns joins with 
 What happens to a grain of table salt in a gas flame. The atoms are drawn far too large. This picture is wrong about their number too: there are many millions of them, and the hot gas around them is not shown.
 :::
 
-The gas burns, and the fire is hot. The grain melts and becomes vapour. In the hot gas some of the sodium turns into single atoms. Molecules of the hot gas hit them all the time. A hit can give energy to an atom, and the atom gives it back as light. Then the next hit comes, and the next light.
+The gas burns, and the fire is hot. The grain melts and becomes vapour. In the hot gas some of the sodium ions get back the electron that they had lost. Now they are single atoms of sodium. Molecules of the hot gas hit them all the time. A hit can give energy to an atom, and the atom gives it back as light. Then the next hit comes, and the next light.
 
 So the fire pays, and the sodium shines. The sodium atom is not used up when it shines. It can do it again and again, until it leaves the flame.
 
@@ -80,7 +80,7 @@ These photographs are here so that you do not need to make them. Coloured flames
 A bench in a school. Four things make it safer than a kitchen.
 :::
 
-There are three reasons to leave it there. Hot grains can jump out of the flame. Some of the salts are poisons, and those of barium are among them. And the worst accidents came from shows in which a liquid that burns, methanol, stood near the flame. In the autumn of 2014 children and adults were hurt in three such shows in the United States, within seven weeks [@csb2014]. The office that studies such accidents then wrote its advice for all shows with fire. Its first points are: no large bottle of a liquid that burns, a teacher with training, and a screen or a safe distance [@csbbulletin2014].
+There are three reasons to leave it there. Hot grains can jump out of the flame. Some of the salts are poisons, and those of barium are among them. And bad accidents came from shows in which a large bottle of methanol, a liquid that burns, stood near the flame. In the autumn of 2014 children and adults were hurt in three such shows in the United States, within seven weeks [@csb2014]. The office that studies such accidents then wrote its advice for all shows with fire. Its first points are: no large bottle of a liquid that burns, a teacher with training, and a screen, or at least a distance that was planned before [@csbbulletin2014]. In one of the three shows the visitors sat almost five metres away, with no screen, and that was not enough.
 
 So look at the photographs, and look at lamps. With two groups of drawings you found what two men in Heidelberg found with a burner. The thinking is the same.
 

@@ -43,5 +43,5 @@ def bench(c):
             c.segment(p, to, color="muted", width=0.6)
         c.circle(p, 0.25, color="ink", fill="white", width=0.8)
         c.label(p, str(n), pos="center", size="footnotesize")
-    for k, t in enumerate(("1: a clear screen", "2: safety glasses", "3: no bottle on the bench", "4: a distance of some metres")):
+    for k, t in enumerate(("1: a clear screen", "2: safety glasses", "3: no bottle on the bench", "4: distance as well")):
         c.text((8.6, 6.55 - 0.48 * k), r"\strut " + t, pos="right", gap=0)
