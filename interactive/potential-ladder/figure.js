@@ -2,7 +2,7 @@
    electron falls. The reader chooses a left half and a right half. The rows are: taker, its charge, giver, its charge,
    the electrons of the half and the potential in volts, computed from thermo/nbs270.yaml. */
 chbFigure("potential-ladder", (function () {
-  var W = 420, H = 300, TEAL = "#0F6868", X0 = 112, X1 = 308;
+  var W = 420, H = 312, TEAL = "#0F6868", X0 = 112, X1 = 308;
   var ROWS = [
     ["Na", "+", "Na", "", 1, -2.7145], ["Mg", "2+", "Mg", "", 2, -2.3568], ["Al", "3+", "Al", "", 3, -1.6756],
     ["Zn", "2+", "Zn", "", 2, -0.7621], ["Fe", "2+", "Fe", "", 2, -0.4089], ["Pb", "2+", "Pb", "", 2, -0.1266],
@@ -36,7 +36,7 @@ chbFigure("potential-ladder", (function () {
       var out = [], i, a = ROWS[v.left - 1], b = ROWS[v.right - 1], ya = y(a[5]), yb = y(b[5]), vi = t.lang === "vi";
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       for (i = -3; i <= 3; i++) out.push(line(X0 - 4, y(i), X0, y(i), "currentColor", 1), line(X1, y(i), X1 + 4, y(i), "currentColor", 1));
-      out.push(line(X0, 8, X0, 294, "currentColor", 1.2), line(X1, 8, X1, 294, "currentColor", 1.2));
+      out.push(line(X0, 8, X0, 306, "currentColor", 1.2), line(X1, 8, X1, 306, "currentColor", 1.2));
       for (i = 0; i < 20; i++) out.push('<line x1="' + X0 + '" y1="' + y(ROWS[i][5]).toFixed(1) + '" x2="' + X1 + '" y2="' + y(ROWS[i][5]).toFixed(1) + '" stroke="currentColor" stroke-width="' + (i === 6 ? 1.6 : 0.7) + '" stroke-opacity="' + (i === 6 ? 0.8 : 0.35) + '"/>');
       out.push(line(X0, ya, X0 + 84, ya, "currentColor", 4), line(X1 - 84, yb, X1, yb, "currentColor", 4));
       out.push(text("lab", X0 - 10, ya + 4, chem(a[0], a[1]) + " / " + chem(a[2], a[3]), "end"), text("lab", X1 + 10, yb + 4, chem(b[0], b[1]) + " / " + chem(b[2], b[3]), "start"));

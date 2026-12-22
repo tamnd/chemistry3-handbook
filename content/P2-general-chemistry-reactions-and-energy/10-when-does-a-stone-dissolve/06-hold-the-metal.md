@@ -2,9 +2,9 @@
 title: Hold the metal
 ---
 
-There is a riddle left from Section 3. Silver chloride in strong salt water dissolves better than in pure water. Both ions of the product are there, chloride even in great excess, and by the law nearly all the silver should fall. More than 99.99 percent of the silver that is dissolved in that water breaks the rule. Or does it?
+There is a riddle left from @sec:sto-common. Silver chloride in strong salt water dissolves better than in pure water. Both ions of the product are there, chloride even in great excess, and by the law nearly all the silver should fall. More than 99.99 percent of the silver that is dissolved in that water breaks the rule. Or does it?
 
-The law speaks of $[\ce{Ag+}]$, of free silver ions with only water around them. It does not say how much silver there is in all. If something in the water takes free silver ions and holds them, the product falls. Fewer ions come back to the solid than leave it, and it goes on dissolving. We know this leak. In Section 4 a proton caught the carbonate. Now something catches the *metal*.
+The law speaks of $[\ce{Ag+}]$, of free silver ions with only water around them. It does not say how much silver there is in all. If something in the water takes free silver ions and holds them, the product falls. Fewer ions come back to the solid than leave it, and it goes on dissolving. We know this leak. In @sec:sto-leak a proton caught the carbonate. Now something catches the *metal*.
 
 ## Two chlorides on one silver {#sec:sto-chloride}
 

@@ -80,6 +80,8 @@ The program computes each point from the numbers of the text. The `assert` stops
 
 When you change a record that many figures share (a file of `structures/` or `data/`, or a helper), rebase on main, run `chb figs` for all volumes, commit each picture that changes, and look for open pull requests with a figure that reads the same record. Two pull requests can each be green, and main still fails F003 after both are merged.
 
+When only the hash of a picture is old and its program still draws the same picture, `chb check` gives the warning F010 and not a fault. It stops no pull request and no release, and you have nothing to do: the workflow [records.yml](../.github/workflows/records.yml) opens one pull request each day with the new hashes. `chb figs --renew` writes them by hand. F003 means that the program draws another picture now, or that chb could not draw it.
+
 The text uses a figure with a figure block, as in [content-format.md](content-format.md): `::: figure fig:fas-half-life {fig=p2-06-half-life width=1}`. The PDF and the web pages take the picture from the cache, and `chb figs` keeps the cache current: a figure is drawn again only when its program, its helpers, the library, or a file of `data/` or `sims/` that the program reads changes.
 
 `chb figs --where fig:fas-half-life` prints the program of a figure and each place that uses it.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.37pt" height="131.3pt" viewBox="0 0 300.37 131.3">
 <!-- figure f3-08-unequal-scatter from figs/F3/f3-08-unequal-scatter.py, function unequal_scatter; fig:two-unequal-scatter -->
-<metadata id="m3-figure">{"name": "f3-08-unequal-scatter", "source": "figs/F3/f3-08-unequal-scatter.py", "function": "unequal_scatter", "labels": ["fig:two-unequal-scatter"], "sha256": "c7b8bcf7572d51321a6e149b0be215b5d7a3d8377ecaf78a46f3ad149d6b05a4", "kind": "graph", "alt": "Four dots spread widely and twelve dots close together, on one axis. Below them two bars for the uncertainty of the gap. The bar from the two scatters by themselves is about twice as long as the bar from one common s."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-unequal-scatter", "source": "figs/F3/f3-08-unequal-scatter.py", "function": "unequal_scatter", "labels": ["fig:two-unequal-scatter"], "sha256": "84e262a7588b65a106b62f7b2c818c2036fb1dd72b74313a2c94fce4da7397bf", "kind": "graph", "alt": "Four dots spread widely and twelve dots close together, on one axis. Below them two bars for the uncertainty of the gap. The bar from the two scatters by themselves is about twice as long as the bar from one common s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,7 +25,7 @@ $$
 ::: example ex:sto-shell (How much vinegar for one gram of shell?)
 One gram of shell has 0.95 g of calcite. With \qty{100.09}{g/mol} this is 9.5 mmol. Each unit needs two protons, so 19 mmol.
 
-The vinegar of Chapter 2 had \qty{0.83}{mol/L} of acetic acid. So the least volume is $19/0.83 = 23$ mL. It is a weak acid, and at any moment nearly all its protons are still at home. But each proton that the carbonate takes is replaced by a new one, and so all of them count.
+The vinegar of Chapter 2 had \qty{0.83}{mol/L} of ethanoic acid. So the least volume is $19/0.83 = 23$ mL. It is a weak acid, and at any moment nearly all its protons are still at home. But each proton that the carbonate takes is replaced by a new one, and so all of them count.
 
 The gas is 9.5 mmol too, or 0.42 g. At 25 °C and 1 bar it fills 0.24 L, a whole glass from a piece of shell that fits on a spoon.
 :::
@@ -72,7 +72,7 @@ Nearly six hundred times more. The acid of a stomach is far below pH 9, so there
 
 ## Water takes some, too {#sec:sto-pure}
 
-One more look at pure water, because we made a mistake there. Section 2 gave $s = \sqrt{3.3 \times 10^{-9}} = 5.8 \times 10^{-5}$ for calcite, about 6 mg in a litre. That counts each carbonate ion as it left the stone. But carbonate is a base, and water itself can give it a proton:
+One more look at pure water, because we made a mistake there. @sec:sto-map gave $s = \sqrt{3.3 \times 10^{-9}} = 5.8 \times 10^{-5}$ for calcite, about 6 mg in a litre. That counts each carbonate ion as it left the stone. But carbonate is a base, and water itself can give it a proton:
 $$ \ce{CO3^2-(aq) + H2O(l) <=> HCO3-(aq) + OH-(aq)}. $$
 Its constant is $K_\mathrm{w}/K_\mathrm{a2} = 10^{-14.00 + 10.33} = 2.1 \times 10^{-4}$, which is larger than the concentrations here. So most of the carbonate takes the offer.
 

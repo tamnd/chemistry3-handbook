@@ -30,7 +30,7 @@ The answers for two $\ce{KMnO4}$, with the peroxide to the right and the oxygen 
 
 This is no accident. If two columns both give zero in the table, their difference gives $0 - 0 = 0$, so it is balanced too. The two free numbers of the last section now have a face. One counts how often the permanganate reacts. The other counts how often peroxide falls apart beside it, without the help of any permanganate.
 
-::: derivation der:bal-permanganate (All equations of the violet flask) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:bal-permanganate (All equations of the violet flask)
 Let $s$ be the number of $\ce{K2SO4}$ and $h$ the number of $\ce{H2O2}$ that go in. We follow the elements one by one, and each needs one line.
 
 Potassium: each $\ce{K2SO4}$ needs two $\ce{KMnO4}$, so $2s$ of them go in. Manganese: they give $2s$ of $\ce{MnSO4}$. Sulfur: the products hold $s + 2s = 3s$ sulfur atoms, so $3s$ of $\ce{H2SO4}$ go in.
@@ -54,7 +54,7 @@ First: the oxygen gas is made from the peroxide and from nothing else. A molecul
 
 So we can write two half-reactions, one for each. A half-reaction has electrons in it, and an electron fits into our table with no trouble. It is a particle with no atoms and with the charge $-1$.
 
-::: derivation der:bal-electrons (Five electrons and two) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:bal-electrons (Five electrons and two)
 Write the table for the manganese, with a column for the electron, $\ce{e-}$:
 
 | | $\ce{MnO4-}$ | $\ce{H+}$ | $\ce{e-}$ | $\ce{Mn^2+}$ | $\ce{H2O}$ |
@@ -73,6 +73,10 @@ No electrons are lying about in the flask at the end. Those that the peroxide gi
 
 ::: figure fig:bal-electron-count {fig=f1-03-electron-count width=1}
 Five peroxide molecules give two electrons each. Two permanganate ions take five each. Ten are given and ten are taken.
+:::
+
+::: lean der:bal-electrons
+**A computer checked this.** Lean checked that no electron is left over exactly when the first half-reaction runs $2m$ times and the second one $5m$ times, for a whole number $m$. So two and five are the smallest numbers. It also checked that @eq:bal-permanganate holds every balanced equation of the violet flask. The two half-reactions went in as they are. That the oxygen gas comes from the peroxide is chemistry, and no proof can show it.
 :::
 
 So two permanganates use up five peroxides. Add the two half-reactions, twice the first and five times the second. The electrons go out, and ten of the sixteen $\ce{H+}$ go out as well:

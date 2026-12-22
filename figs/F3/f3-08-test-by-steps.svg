@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.9pt" height="190.44pt" viewBox="0 0 290.9 190.44">
 <!-- figure f3-08-test-by-steps from figs/F3/f3-08-test-by-steps.py, function test_by_steps; fig:two-test-by-steps -->
-<metadata id="m3-figure">{"name": "f3-08-test-by-steps", "source": "figs/F3/f3-08-test-by-steps.py", "function": "test_by_steps", "labels": ["fig:two-test-by-steps"], "sha256": "080cedd4015c0f15b62b7badf2cb8ba665d31fdda74677bb96515213b6a655ea", "kind": "drawing", "alt": "Boxes joined by arrows. Top: the compounds with N 8 and s 1.38 milligrams, and the air with N 7 and s 0.14 milligrams. Below: the two uncertainties 0.488 and 0.054, and the gap 10.64 milligrams. Then the uncertainty of the gap 0.491, the ratio 21.7 and the degrees of freedom 7.2. At the bottom P, below 0.001."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-test-by-steps", "source": "figs/F3/f3-08-test-by-steps.py", "function": "test_by_steps", "labels": ["fig:two-test-by-steps"], "sha256": "d02b4b8b0cfd539003147f3b2ab9dffc7833ecd409ead5991a715b383d763ae9", "kind": "drawing", "alt": "Boxes joined by arrows. Top: the compounds with N 8 and s 1.38 milligrams, and the air with N 7 and s 0.14 milligrams. Below: the two uncertainties 0.488 and 0.054, and the gap 10.64 milligrams. Then the uncertainty of the gap 0.491, the ratio 21.7 and the degrees of freedom 7.2. At the bottom P, below 0.001."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

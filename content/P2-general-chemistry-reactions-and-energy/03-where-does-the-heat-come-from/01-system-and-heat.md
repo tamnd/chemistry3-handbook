@@ -14,7 +14,7 @@ So the pack did not get cold because heat went away. No heat left it. What did t
 Ammonium nitrate dissolves, in three views. (b) has the same particles above and below: four ions with +, four with −, and nine water molecules. The arrows stand for speed, and their change is drawn much too large. From 20.0 °C to 12.3 °C the mean speed falls by only 1.3 percent. (c) gives the energy that you must put in to get the solution at the temperature of the start, for each mole of the salt [@wagman1968]. Not to scale.
 :::
 
-In the thermos the total energy of the pack stays the same. A part of it changes its form, from motion to the places of the particles. In the hot pack the change goes the other way. There the water pulls the ions so strongly that energy is left over, and the particles move faster. Section 6 of this chapter counts such costs and gains, bond by bond.
+In the thermos the total energy of the pack stays the same. A part of it changes its form, from motion to the places of the particles. In the hot pack the change goes the other way. There the water pulls the ions so strongly that energy is left over, and the particles move faster. @sec:hea-atoms-as-station counts such costs and gains, bond by bond.
 
 ## Draw the border first {#sec:hea-border}
 

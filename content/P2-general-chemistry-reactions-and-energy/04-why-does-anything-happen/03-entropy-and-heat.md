@@ -2,11 +2,11 @@
 title: Entropy and heat
 ---
 
-How many arrangements has a mole of water, a sip of 18 grams? The number has about $2.2\times10^{24}$ digits. We do not mean that the number is $10^{24}$. We mean that you need $10^{24}$ digits to write it down. Section 4.4 shows how a thermometer finds it. Nobody can work with such numbers, so we take their logarithm.
+How many arrangements has a mole of water, a sip of 18 grams? The number has about $2.2\times10^{24}$ digits. We do not mean that the number is $10^{24}$. We mean that you need $10^{24}$ digits to write it down. @sec:why-from-zero shows how a thermometer finds it. Nobody can work with such numbers, so we take their logarithm.
 
 ## A logarithm for the count {#sec:why-log-of-ways}
 
-Section 4.2 left a hint. When two solids stand side by side, each way of A goes with each way of B, and the numbers of ways multiply: $W = W_\mathrm{A} W_\mathrm{B}$. A logarithm turns the product into a sum, $\ln W = \ln W_\mathrm{A} + \ln W_\mathrm{B}$. So $\ln W$ behaves like mass or energy: two bodies together have the sum of what each has. This quantity, in the units of heat and temperature, is the **entropy** $S$.
+@sec:why-packets left a hint. When two solids stand side by side, each way of A goes with each way of B, and the numbers of ways multiply: $W = W_\mathrm{A} W_\mathrm{B}$. A logarithm turns the product into a sum, $\ln W = \ln W_\mathrm{A} + \ln W_\mathrm{B}$. So $\ln W$ behaves like mass or energy: two bodies together have the sum of what each has. This quantity, in the units of heat and temperature, is the **entropy** $S$.
 
 ::: model mod:why-boltzmann (Entropy counts the ways) {lean="none: a definition that ties a count to a unit of measurement"}
 A system with $W$ arrangements, all equally likely, has the entropy
@@ -22,7 +22,7 @@ $$ \Delta S = R \ln 2 = \qty{5.76}{J/(mol K)}. $$
 The factor is a number with $1.8\times10^{23}$ digits. The entropy is a number that fits on a label.
 :::
 
-In Section 4.2 a system goes from few ways to many, and with a large number of particles it does not come back. In the new words this is a law.
+In @sec:why-narrow-peak a system goes from few ways to many, and with a large number of particles it does not come back. In the new words this is a law.
 
 ::: law law:why-second-law (The second law of thermodynamics) {lean="none: a law of nature"}
 When nothing enters or leaves a system, its entropy goes up or stays the same. It does not go down.
@@ -57,7 +57,7 @@ One packet has moved, and the number of ways has nearly doubled. The packet is t
 The entropy of two solids of 25 places that share 50 packets, for each split. The short lines are slopes. When A has 40 packets, its curve is much flatter than the one of B. At 25 the two slopes are the same, and the sum is at its top.
 :::
 
-The slope of such a curve says how much entropy a body gains for each joule that it takes in. It is large for a cold body and small for a hot one. The scale of the thermometer is made so that this slope is 1 divided by the temperature in kelvin. Two bodies have the same temperature when their slopes are equal. This also holds for two different substances with packets of different sizes, because the slope counts joules and not packets. It is the better measure that Section 4.2 asked for.
+The slope of such a curve says how much entropy a body gains for each joule that it takes in. It is large for a cold body and small for a hot one. The scale of the thermometer is made so that this slope is 1 divided by the temperature in kelvin. Two bodies have the same temperature when their slopes are equal. This also holds for two different substances with packets of different sizes, because the slope counts joules and not packets. It is the better measure that @sec:why-equal-temperature asked for.
 
 So a body with the temperature $T$ that takes in a little heat $q$ gains the entropy
 
@@ -67,7 +67,7 @@ $$ \Delta S = \frac{q}{T}. $$ {#eq:why-heat-over-t}
 The heat must be so small that $T$ stays nearly the same, or the body must be so large. And the body must do nothing else at the same time, such as fill a second flask. If a body gives heat away, $q$ is negative and it loses entropy.
 
 ::: example ex:why-coffee-odds (The odds of the coffee that heats itself)
-The coffee of Section 4.1 has \qty{60}{°C}, and the room has \qty{20}{°C}. The coffee gives \qty{836}{J} to the room and cools by one kelvin, so its temperature on the way is \qty{332.65}{K} on average. The room gains and the coffee loses:
+The coffee of @sec:why-energy-forbids-nothing has \qty{60}{°C}, and the room has \qty{20}{°C}. The coffee gives \qty{836}{J} to the room and cools by one kelvin, so its temperature on the way is \qty{332.65}{K} on average. The room gains and the coffee loses:
 $$ \frac{\qty{836}{J}}{\qty{293.15}{K}} - \frac{\qty{836}{J}}{\qty{332.65}{K}} = \qty{2.852}{J/K} - \qty{2.513}{J/K} = \qty{0.339}{J/K}. $$
 The false film has to lose this entropy again. With @eq:why-boltzmann the number of ways falls by the factor
 $$ e^{(\qty{0.339}{J/K})/k_\mathrm{B}} = e^{2.5\times10^{22}}, $$

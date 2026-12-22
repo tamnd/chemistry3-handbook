@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.73pt" height="98.81pt" viewBox="0 0 296.73 98.81">
 <!-- figure f3-08-squares-of-two-means from figs/F3/f3-08-squares-of-two-means.py, function squares_of_two_means; fig:two-squares-of-two-means -->
-<metadata id="m3-figure">{"name": "f3-08-squares-of-two-means", "source": "figs/F3/f3-08-squares-of-two-means.py", "function": "squares_of_two_means", "labels": ["fig:two-squares-of-two-means"], "sha256": "2cafd9c43c7bd10830e4d1186a0896c7843589ac86c67af9f3464bb668cc9cf5", "kind": "drawing", "alt": "A long and flat right triangle. Its long side is 0.49 milligrams, the uncertainty of the mean of the compounds. Its short side is 0.05 milligrams, that of the mean from air. The slanted side is the uncertainty of the gap, 0.49 milligrams. Below, a bar of 10.6 milligrams for the gap runs far beyond a small piece of 0.49 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-squares-of-two-means", "source": "figs/F3/f3-08-squares-of-two-means.py", "function": "squares_of_two_means", "labels": ["fig:two-squares-of-two-means"], "sha256": "0573c8de9b7be1d4ea49cdab7929d9f6585c72e000de4c6e26b5f375a50cd44e", "kind": "drawing", "alt": "A long and flat right triangle. Its long side is 0.49 milligrams, the uncertainty of the mean of the compounds. Its short side is 0.05 milligrams, that of the mean from air. The slanted side is the uncertainty of the gap, 0.49 milligrams. Below, a bar of 10.6 milligrams for the gap runs far beyond a small piece of 0.49 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

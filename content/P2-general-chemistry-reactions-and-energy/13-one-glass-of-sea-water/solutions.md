@@ -119,7 +119,7 @@ The slope is $3.6 \pm 0.6$ µatm for a year. It is larger than the slope of the 
 ::: solution exr:sea-last-ten
 1. The middle of the years is 2018.5 and the mean is 383.96. The sum of (year less 2018.5) times $p$ is 300.3, and $S_{xx} = 82.5$. So the slope is $300.3/82.5 = 3.64$. The points lie 5.23 from the line, and $5.23/\sqrt{82.5} = 0.58$.
 2. In moist air 2.44 ppm are 2.4 µatm. The difference to 3.64 is 1.2, and this is twice the error. Pure chance makes such a difference about once in fifteen times, and more often if you picked these ten years because they looked steep. And the sentence of the friend mixes two things. If the pressure in the water grows faster than in the air, the step from the air down to the sea gets smaller, and the water takes up *less*.
-3. More years. Section 5 has the same trap: the slope of the pH from 2015 on is twice the slope of the whole record. It would also help to look at a second place in the sea.
+3. More years. @sec:sea-line has the same trap: the slope of the pH from 2015 on is twice the slope of the whole record. It would also help to look at a second place in the sea.
 :::
 
 ::: answer exr:sea-top-metre
