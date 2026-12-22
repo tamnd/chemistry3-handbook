@@ -45,7 +45,7 @@ The list writes magnesium hydroxide with the acid that dissolves it, and we turn
 
 A fixed product is a curve. Put the calcium on one axis and the carbonate on the other, as in @fig:sto-hyperbola. Every glass of water that has both ions is a point of this map.
 
-::: figure fig:sto-hyperbola {fig=p2-10-ksp-hyperbola width=1}
+::: figure fig:sto-hyperbola {fig=p2-10-ksp-hyperbola width=1 interactive=ksp-hyperbola}
 The map of calcium and carbonate at 25 °C, for calcite. On the curve the product is $K_\mathrm{sp}$. Below it limestone dissolves, above it limestone forms. When it does, both ions change by the same amount, so the glass moves along a line at 45 degrees.
 :::
 

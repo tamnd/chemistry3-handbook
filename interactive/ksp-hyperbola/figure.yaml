@@ -1,0 +1,53 @@
+# P2, chapter 10. The map of calcium and carbonate with the curve of calcite at 25 degrees. The reader pours calcium and
+# carbonate into water with a stone, and the point goes along a line at 45 degrees to the curve. Ksp is 10^-8.48 (Ball and
+# Nordstrom 1991). Nothing else takes the ions. The still picture is figs/P2/p2-10-ksp-hyperbola.py.
+inputs:
+  - key: ca
+    label: {en: "Calcium poured in (µmol/L)", vi: "Lượng calcium cho vào (µmol/L)"}
+    min: 0
+    max: 400
+    step: 10
+    start: 260
+  - key: co
+    label: {en: "Carbonate poured in (µmol/L)", vi: "Lượng carbonate cho vào (µmol/L)"}
+    min: 0
+    max: 160
+    step: 5
+    start: 120
+readout:
+  - key: omega
+    label: {en: "Ω before the stone answers", vi: "Ω khi đá chưa kịp phản ứng"}
+    unit: ""
+    digits: 2
+  - key: cae
+    label: {en: "Calcium at the end", vi: "Calcium lúc cuối"}
+    unit: "µmol/L"
+    digits: 0
+  - key: coe
+    label: {en: "Carbonate at the end", vi: "Carbonate lúc cuối"}
+    unit: "µmol/L"
+    digits: 0
+  - key: stone
+    label: {en: "Limestone that forms (minus: that dissolves)", vi: "Đá vôi tạo thành (dấu trừ: tan ra)"}
+    unit: "mg/L"
+    digits: 1
+say:
+  pure:
+    en: "You poured in nothing. The ions come from the stone alone, so there are as many of the one as of the other."
+    vi: "Bạn chưa cho gì vào. Mọi ion đều đến từ đá, nên hai loại ion có số lượng bằng nhau."
+  thin:
+    en: "Below the curve. The stone gives off both ions, one for one, until the point is on the curve."
+    vi: "Điểm nằm dưới đường cong. Đá nhả ra hai loại ion với số lượng bằng nhau, cho đến khi điểm nằm trên đường cong."
+  near:
+    en: "The point is almost on the curve, and hardly any stone forms or dissolves."
+    vi: "Điểm gần như nằm trên đường cong, và hầu như không có đá tạo thành hay tan ra."
+  full:
+    en: "Above the curve. Stone takes both ions out, one for one, until the point is on the curve."
+    vi: "Điểm nằm trên đường cong. Đá lấy đi hai loại ion với số lượng bằng nhau, cho đến khi điểm rơi xuống đường cong."
+checks:
+  - in: {ca: 260, co: 120}
+    out: {omega: 9.422249367654299, cae: 160.61628559384846, coe: 20.61628559384846, stone: 9.947315974911708, say: full}
+  - in: {ca: 0, co: 0}
+    out: {omega: 0, cae: 57.543993733715666, coe: 57.543993733715666, stone: -5.759578332807601, say: pure}
+  - in: {ca: 60, co: 10}
+    out: {omega: 0.18119710322412114, stone: -2.776499483390516, say: thin}
