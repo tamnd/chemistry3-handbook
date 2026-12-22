@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-10-naphthalene-places from figs/F4/f4-10-naphthalene-places.py, function naphthalene; fig:rin-naphthalene -->
-<metadata id="m3-figure">{"name": "f4-10-naphthalene-places", "source": "figs/F4/f4-10-naphthalene-places.py", "function": "naphthalene", "labels": ["fig:rin-naphthalene"], "sha256": "c07933b525426212903f9ad3835d7a3552af17eedcaac08efdb2b4278d8d6b8f", "kind": "structure", "alt": "Naphthalene with numbers round the outside. 1, 4, 5 and 8 stand in round marks: they are next to a shared atom. 2, 3, 6 and 7 stand in square marks. The two shared atoms are 4a and 8a. On the right the two alcohols, naphthalen-1-ol and naphthalen-2-ol."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-naphthalene-places", "source": "figs/F4/f4-10-naphthalene-places.py", "function": "naphthalene", "labels": ["fig:rin-naphthalene"], "sha256": "ae393a5244d93b666d353ee13ed1475a6ccf72ed8a693c186132a65c9e2edc14", "kind": "structure", "alt": "Naphthalene with numbers round the outside. 1, 4, 5 and 8 stand in round marks: they are next to a shared atom. 2, 3, 6 and 7 stand in square marks. The two shared atoms are 4a and 8a. On the right the two alcohols, naphthalen-1-ol and naphthalen-2-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

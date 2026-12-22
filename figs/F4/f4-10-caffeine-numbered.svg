@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="203.12pt" viewBox="0 0 310.41 203.12">
 <!-- figure f4-10-caffeine-numbered from figs/F4/f4-10-caffeine-numbered.py, function caffeine; fig:rin-caffeine -->
-<metadata id="m3-figure">{"name": "f4-10-caffeine-numbered", "source": "figs/F4/f4-10-caffeine-numbered.py", "function": "caffeine", "labels": ["fig:rin-caffeine"], "sha256": "ad36f87b3fd007c1552dd124545ee19a0545a6660416d44f597d9d1ecbc22378", "kind": "structure", "alt": "Caffeine, with the places 1 to 9 of its two rings. Methyl groups are at the nitrogen atoms 1, 3 and 7. Double-bonded oxygen is at carbon 2 and carbon 6. Below, the name in parts: 1,3,7-trimethyl, purine, and 2,6-dione."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-caffeine-numbered", "source": "figs/F4/f4-10-caffeine-numbered.py", "function": "caffeine", "labels": ["fig:rin-caffeine"], "sha256": "8958261f9e571396c9715ab1edeef4b8638917e5233dc5b2cce4852b2fbe7225", "kind": "structure", "alt": "Caffeine, with the places 1 to 9 of its two rings. Methyl groups are at the nitrogen atoms 1, 3 and 7. Double-bonded oxygen is at carbon 2 and carbon 6. Below, the name in parts: 1,3,7-trimethyl, purine, and 2,6-dione."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

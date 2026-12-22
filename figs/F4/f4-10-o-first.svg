@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-10-o-first from figs/F4/f4-10-o-first.py, function o_first; fig:rin-o-first -->
-<metadata id="m3-figure">{"name": "f4-10-o-first", "source": "figs/F4/f4-10-o-first.py", "function": "o_first", "labels": ["fig:rin-o-first"], "sha256": "d4917b1ef1a06c1de37c41ea2cfa80ecefdd1789e0b4ba46f8cd2c4750fddb59", "kind": "structure", "alt": "On the left the order from top to bottom: oxygen, oxa; sulfur, thia; nitrogen, aza. Beside it three rings. In 1,4-oxathiane oxygen is 1 and sulfur is 4. In 1,3-thiazole sulfur is 1 and nitrogen is 3. In 1,4-oxazinane, which is morpholine, oxygen is 1 and nitrogen is 4."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-o-first", "source": "figs/F4/f4-10-o-first.py", "function": "o_first", "labels": ["fig:rin-o-first"], "sha256": "88f05f794f1f4fb1e009aeac17b7fb0a7a64404a8856a76b10e82ceae36c7f8b", "kind": "structure", "alt": "On the left the order from top to bottom: oxygen, oxa; sulfur, thia; nitrogen, aza. Beside it three rings. In 1,4-oxathiane oxygen is 1 and sulfur is 4. In 1,3-thiazole sulfur is 1 and nitrogen is 3. In 1,4-oxazinane, which is morpholine, oxygen is 1 and nitrogen is 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

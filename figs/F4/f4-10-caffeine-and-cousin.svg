@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure f4-10-caffeine-and-cousin from figs/F4/f4-10-caffeine-and-cousin.py, function cousin; fig:rin-cousin -->
-<metadata id="m3-figure">{"name": "f4-10-caffeine-and-cousin", "source": "figs/F4/f4-10-caffeine-and-cousin.py", "function": "cousin", "labels": ["fig:rin-cousin"], "sha256": "93daae93f607af8c740248bfc0044e3261a21095b4b68e3fd560a11c0c9000ca", "kind": "structure", "alt": "Caffeine and theobromine in the same position. At place 1, on a shaded disc, caffeine has a methyl group on the nitrogen and theobromine has a hydrogen. All else is equal. Caffeine is C8H10N4O2, 194.194 grams per mole. Theobromine is C7H8N4O2, 180.167."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-caffeine-and-cousin", "source": "figs/F4/f4-10-caffeine-and-cousin.py", "function": "cousin", "labels": ["fig:rin-cousin"], "sha256": "66f207b30c17cd3b9b76200b1172ae9b18387bf7b39b34517db3040cc7f7f361", "kind": "structure", "alt": "Caffeine and theobromine in the same position. At place 1, on a shaded disc, caffeine has a methyl group on the nitrogen and theobromine has a hydrogen. All else is equal. Caffeine is C8H10N4O2, 194.194 grams per mole. Theobromine is C7H8N4O2, 180.167."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

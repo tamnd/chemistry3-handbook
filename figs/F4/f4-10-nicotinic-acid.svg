@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-10-nicotinic-acid from figs/F4/f4-10-nicotinic-acid.py, function nicotinic; fig:rin-nicotinic -->
-<metadata id="m3-figure">{"name": "f4-10-nicotinic-acid", "source": "figs/F4/f4-10-nicotinic-acid.py", "function": "nicotinic", "labels": ["fig:rin-nicotinic"], "sha256": "12503509b4d32b4e0116b3e905990bcad3a3abd9cf8226c39ad5e9e0d7f2d326", "kind": "structure", "alt": "Three pyridine rings with nitrogen at the bottom, number 1. The COOH group is at place 2 in the first, at place 3 in the second and at place 4 in the third. The second one stands on a coloured ground and is vitamin B3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-nicotinic-acid", "source": "figs/F4/f4-10-nicotinic-acid.py", "function": "nicotinic", "labels": ["fig:rin-nicotinic"], "sha256": "d00ce78ead7797122cacddea8d48d397b31c65f1949380a782ea27e4627a7ede", "kind": "structure", "alt": "Three pyridine rings with nitrogen at the bottom, number 1. The COOH group is at place 2 in the first, at place 3 in the second and at place 4 in the third. The second one stands on a coloured ground and is vitamin B3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

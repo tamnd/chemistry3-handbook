@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-10-five-rings from figs/F4/f4-10-five-rings.py, function five_rings; fig:rin-five -->
-<metadata id="m3-figure">{"name": "f4-10-five-rings", "source": "figs/F4/f4-10-five-rings.py", "function": "five_rings", "labels": ["fig:rin-five"], "sha256": "c3993e39572b343555e5200c5aee8c77e61c4bfcf15c6a2dc8c6c7cafe47adb0", "kind": "structure", "alt": "Five rings with numbers. Furan, five corners, oxygen at 1. Thiophene, five corners, sulfur at 1. Pyrrole, five corners, NH at 1. Imidazole, five corners, NH at 1 and nitrogen at 3. Pyridine, six corners, nitrogen at 1."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-five-rings", "source": "figs/F4/f4-10-five-rings.py", "function": "five_rings", "labels": ["fig:rin-five"], "sha256": "872ed2565cd86bfc492279aa56a7515e3738e2267cf023be371105db9e9d0636", "kind": "structure", "alt": "Five rings with numbers. Furan, five corners, oxygen at 1. Thiophene, five corners, sulfur at 1. Pyrrole, five corners, NH at 1. Imidazole, five corners, NH at 1 and nitrogen at 3. Pyridine, six corners, nitrogen at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

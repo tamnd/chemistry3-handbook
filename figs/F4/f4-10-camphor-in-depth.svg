@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f4-10-camphor-in-depth from figs/F4/f4-10-camphor-in-depth.py, function camphor; fig:rin-camphor -->
-<metadata id="m3-figure">{"name": "f4-10-camphor-in-depth", "source": "figs/F4/f4-10-camphor-in-depth.py", "function": "camphor", "labels": ["fig:rin-camphor"], "sha256": "454212a9ead6a23c954fed99277edb80303b1784ca5f090e2cdcfabe6c83afd3", "kind": "molecule-3d", "alt": "Camphor two times. On the left a model of balls and sticks without its hydrogens. Seven balls of the frame are orange, three methyl groups are grey, and the oxygen is red. On the right the flat drawing with the numbers 1 to 7 at the same seven atoms."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-camphor-in-depth", "source": "figs/F4/f4-10-camphor-in-depth.py", "function": "camphor", "labels": ["fig:rin-camphor"], "sha256": "f96eae5212e4e204214945ffa4cbf905a9717456fa490bf31fc1edccb884e1b8", "kind": "molecule-3d", "alt": "Camphor two times. On the left a model of balls and sticks without its hydrogens. Seven balls of the frame are orange, three methyl groups are grey, and the oxygen is red. On the right the flat drawing with the numbers 1 to 7 at the same seven atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

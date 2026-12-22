@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-10-bridge-count from figs/F4/f4-10-bridge-count.py, function bridge_count; fig:rin-bridges -->
-<metadata id="m3-figure">{"name": "f4-10-bridge-count", "source": "figs/F4/f4-10-bridge-count.py", "function": "bridge_count", "labels": ["fig:rin-bridges"], "sha256": "ee3448b9049fc6f03e8b8b981233b12cecd24354ea80304e321df5981e9df126", "kind": "structure", "alt": "A cage of seven carbon atoms. The heads, 1 on the left and 4 on the right, have a dot. Three bridges join them: 2 and 3 below, 5 and 6 in the middle, and 7 on top. On the right the name bicyclo[2.2.1]heptane in tags, and the sum 2 plus 2 plus 1 plus 2 is 7."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-bridge-count", "source": "figs/F4/f4-10-bridge-count.py", "function": "bridge_count", "labels": ["fig:rin-bridges"], "sha256": "b17934bd0896b7be538d9104368ea4d0d0742dc96b0cdaed0495310472f359d4", "kind": "structure", "alt": "A cage of seven carbon atoms. The heads, 1 on the left and 4 on the right, have a dot. Three bridges join them: 2 and 3 below, 5 and 6 in the middle, and 7 on top. On the right the name bicyclo[2.2.1]heptane in tags, and the sum 2 plus 2 plus 1 plus 2 is 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

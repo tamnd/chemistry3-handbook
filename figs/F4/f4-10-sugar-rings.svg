@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure f4-10-sugar-rings from figs/F4/f4-10-sugar-rings.py, function sugar_rings; fig:rin-sugar -->
-<metadata id="m3-figure">{"name": "f4-10-sugar-rings", "source": "figs/F4/f4-10-sugar-rings.py", "function": "sugar_rings", "labels": ["fig:rin-sugar"], "sha256": "da057870cbd9644b23b13a927d73f8f4f8853480caf496b62f7f01aa363dfa36", "kind": "structure", "alt": "On the left oxane, a ring of six with one oxygen, and oxolane, a ring of five with one oxygen. In the middle glucose with a ring of six like oxane. On the right sucrose, where a ring of six and a ring of five are joined by an oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-sugar-rings", "source": "figs/F4/f4-10-sugar-rings.py", "function": "sugar_rings", "labels": ["fig:rin-sugar"], "sha256": "8105856f83d4d04fd185ba2229c8f11ed5363aa91d993132a7c29d78a84236a5", "kind": "structure", "alt": "On the left oxane, a ring of six with one oxygen, and oxolane, a ring of five with one oxygen. In the middle glucose with a ring of six like oxane. On the right sucrose, where a ring of six and a ring of five are joined by an oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

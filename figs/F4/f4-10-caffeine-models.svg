@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure f4-10-caffeine-models from figs/F4/f4-10-caffeine-models.py, function caffeine_models; fig:rin-models -->
-<metadata id="m3-figure">{"name": "f4-10-caffeine-models", "source": "figs/F4/f4-10-caffeine-models.py", "function": "caffeine_models", "labels": ["fig:rin-models"], "sha256": "5edd4c84a57cd2b81955917520391667b78848041152501553d567a261adc073", "kind": "molecule-3d", "alt": "Caffeine and theobromine as balls and sticks, in the same position. A shaded disc marks the place where caffeine has a methyl group and theobromine a hydrogen. Below, both are seen from the side: all atoms lie on one line, and only hydrogen atoms stand above and below it."}</metadata>
+<metadata id="m3-figure">{"name": "f4-10-caffeine-models", "source": "figs/F4/f4-10-caffeine-models.py", "function": "caffeine_models", "labels": ["fig:rin-models"], "sha256": "56275dfa5c051e8bd682fa507df74004bc37f0d319b9498fe4dd0f548d602c7c", "kind": "molecule-3d", "alt": "Caffeine and theobromine as balls and sticks, in the same position. A shaded disc marks the place where caffeine has a methyl group and theobromine a hydrogen. Below, both are seen from the side: all atoms lie on one line, and only hydrogen atoms stand above and below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

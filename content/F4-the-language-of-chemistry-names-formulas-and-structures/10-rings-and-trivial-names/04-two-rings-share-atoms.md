@@ -48,7 +48,7 @@ The molecule of camphor has two rings too, but they share more than one side. No
 In a molecule with two rings, two atoms are the *bridgeheads*. Three ways lead from one to the other, and these ways are the *bridges*. The **bicyclic name** has *bicyclo*, then the number of atoms in each bridge, in brackets and from large to small, and then the chain with as many carbons as the rings have together. The heads are not in the brackets.
 :::
 
-@fig:rin-bridges shows the smallest name of this kind that you will meet often.
+@fig:rin-bridges counts the bridges of one such molecule.
 
 ::: figure fig:rin-bridges {fig=f4-10-bridge-count width=1}
 Bicyclo[2.2.1]heptane. Two heads, and three bridges with two atoms, two atoms and one atom.
