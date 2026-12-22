@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 6, the paper chair says why its flat paper is longer than a flat ring of the molecule would be.
