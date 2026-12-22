@@ -251,6 +251,11 @@
   dim: M L^2 T^-2
   unit: J
   home: P1/12-the-magnet-and-the-liquid-oxygen
+- symbol: S
+  name: overlap of two waves
+  dim: 1
+  unit: 1
+  home: P1/12-the-magnet-and-the-liquid-oxygen
 - symbol: a
   name: edge of the unit cell of a crystal
   dim: L
