@@ -43,7 +43,7 @@ Is that slow? The gas starts with 331.3 mmHg, which is $\qty{331.3}{mmHg} / (\co
 
 ## The rate at one moment {#sec:fas-rate-at-a-moment}
 
-How fast is the reaction at 9 minutes, and not over some interval around it? Make the interval shorter. The table stops you at one minute, so use the curve that fits all 16 readings.
+How fast is the reaction at 9 minutes, and not over some interval around it? Make the interval shorter. The readings are a minute or more apart, so use the curve that fits all 16 of them.
 
 | Interval | Its length, min | Slope, mmHg/min |
 | --- | --- | --- |
