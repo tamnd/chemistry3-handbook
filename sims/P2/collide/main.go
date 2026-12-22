@@ -11,6 +11,7 @@ import (
 	"sync"
 
 	"github.com/tamnd/chemistry3-handbook/sims/P2/collide/model"
+	"github.com/tamnd/chemistry3-handbook/sims/chem/discs"
 	"github.com/tamnd/chemistry3-handbook/sims/chem/out"
 	"github.com/tamnd/chemistry3-handbook/sims/chem/stat"
 )
@@ -94,7 +95,7 @@ func speeds(d *out.Dir, m model.Mix, seed uint64) error {
 	part := make([][3]float64, bins)
 	n := m.A + m.B
 	for r := range boxes {
-		b, err := model.New(n, m.Side(), m.Radius, m.Mass, m.T, seed, uint64(1000+r))
+		b, err := discs.New(n, m.Side(), m.Radius, m.Mass, m.T, seed, uint64(1000+r))
 		if err != nil {
 			return err
 		}

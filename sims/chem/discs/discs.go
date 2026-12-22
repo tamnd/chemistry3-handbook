@@ -1,10 +1,10 @@
-// Package model is a crowd of hard discs in a box that react when they meet with enough energy. The command
-// sims/P2/collide and the WebAssembly bundle of P2 run it.
+// Package discs is a crowd of hard discs in a flat box. sims/P2/collide lets them react, and sims/P1/gas-box counts their
+// hits on the walls.
 //
 // The motion is event-driven, as in sims/M1/collide of Physics 3.0: the discs move in straight lines to the next contact
-// of a pair, and the pair bounces like smooth elastic balls. There is no time step. The box wraps around, so there are
-// no walls. This version keeps a queue of the next events and a grid of cells, so the work for one collision does not
-// grow with the number of discs.
+// of a pair, and the pair bounces like smooth elastic balls. There is no time step. A box of New wraps around, so it has no
+// walls, and a box of NewWalls has four smooth walls. A queue holds the next events and a grid of cells limits the search,
+// so the work for one collision does not grow with the number of discs.
 //
 // The units are nm, ps and u (1/1000 kg/mol), and then 1 u nm^2/ps^2 is 1 kJ/mol for one mole of discs.
 //
@@ -12,7 +12,7 @@
 // Go may join x*y + z into one step on some processors, and it does not do so when the product is written float64(x*y).
 // So each product here is written in that way, and the path uses only + - * / and the square root. Then a seed gives the
 // same path on each machine and in the page.
-package model
+package discs
 
 import (
 	"errors"
@@ -30,7 +30,9 @@ var errArgs = errors.New("bad arguments")
 // Box is a crowd of N equal discs.
 type Box struct {
 	N      int
-	L      float64 // side of the box, nm
+	L      float64 // side of the box along x, nm
+	H      float64 // side of the box along y, nm
+	Walls  bool    // four walls, or a box that wraps around
 	Radius float64 // nm
 	Mass   float64 // u
 	T      float64 // the temperature in K that the energy of the crowd belongs to
@@ -40,14 +42,14 @@ type Box struct {
 	at           []float64 // the time of x and y of each disc
 	turn         []uint32  // counts the collisions of a disc, so that old events in the queue can be known
 
-	cells  int // the grid has cells x cells cells
-	width  float64
+	nx, ny int // the grid has nx x ny cells
+	wx, wy float64
 	cx, cy []int
 	in     [][]int32 // the discs of each cell
 	queue  []event
 }
 
-// event is a contact of i and j at the time t, or, with j < 0, the step of i into the next cell.
+// event is a contact of i and j at the time t, or, with j < 0, the step of i into the next cell or its hit on a wall.
 type event struct {
 	t      float64
 	i, j   int32
@@ -62,42 +64,76 @@ const (
 	toBottom
 )
 
-// New puts n discs at random places that do not overlap. All start with the same speed in random directions, the total
-// momentum is zero, and the kinetic energy is that of a gas at the temperature T, (n - 1) R T for a mole of such boxes: the
-// collisions make the distribution of the speeds. Call Warm before you measure.
+// The walls, as J of a Hit.
+const (
+	Right = -5 - iota
+	Left
+	Top
+	Bottom
+)
+
+// New puts n discs at random places of a square box that wraps around, so that they do not overlap. All start with the same
+// speed in random directions, the total momentum is zero, and the kinetic energy is that of a gas at the temperature T,
+// (n - 1) R T for a mole of such boxes: the collisions make the distribution of the speeds. Call Warm before you measure.
 func New(n int, side, radius, mass, T float64, seed, run uint64) (*Box, error) {
-	if n < 2 || !(side > 0 && radius > 0 && mass > 0 && T > 0) || math.IsInf(side+radius+mass+T, 0) {
+	if !(side >= 6.01*radius) {
 		return nil, errArgs
 	}
-	if Cover(n, side, radius) > 0.4 || side < 6.01*radius {
-		return nil, errors.New("the box is too full")
+	cells := min(int(side/(2*radius)), max(3, int(math.Sqrt(float64(n)))))
+	b := &Box{N: n, L: side, H: side, Radius: radius, Mass: mass, T: T, nx: cells, ny: cells}
+	return b, b.start(seed, run)
+}
+
+// NewWalls puts n discs in a box with walls, of the length l along x and the height h along y. The walls take up momentum
+// and no energy, so the total momentum is not kept, and the kinetic energy is n R T for a mole of such boxes.
+func NewWalls(n int, l, h, radius, mass, T float64, seed, run uint64) (*Box, error) {
+	if !(l >= 4*radius && h >= 4*radius) {
+		return nil, errArgs
 	}
-	b := &Box{N: n, L: side, Radius: radius, Mass: mass, T: T}
-	b.cells = min(int(side/(2*radius)), max(3, int(math.Sqrt(float64(n)))))
-	b.width = side / float64(b.cells)
-	b.in = make([][]int32, b.cells*b.cells)
+	grid := func(side, other float64) int {
+		return max(1, min(int(side/(2*radius)), int(math.Sqrt(float64(n)*side/other))))
+	}
+	b := &Box{N: n, L: l, H: h, Walls: true, Radius: radius, Mass: mass, T: T, nx: grid(l, h), ny: grid(h, l)}
+	return b, b.start(seed, run)
+}
+
+func (b *Box) start(seed, run uint64) error {
+	n, r := b.N, b.Radius
+	if n < 2 || !(r > 0 && b.Mass > 0 && b.T > 0) || math.IsInf(b.L+b.H+r+b.Mass+b.T, 0) {
+		return errArgs
+	}
+	if float64(n)*math.Pi*r*r/(b.L*b.H) > 0.4 {
+		return errors.New("the box is too full")
+	}
+	b.wx, b.wy = b.L/float64(b.nx), b.H/float64(b.ny)
+	b.in = make([][]int32, b.nx*b.ny)
 	b.turn, b.at = make([]uint32, n), make([]float64, n)
 	rng := stat.Rand(seed, run)
 	for tries := 0; len(b.x) < n; tries++ {
 		if tries > 10000*n {
-			return nil, errors.New("no room for the discs")
+			return errors.New("no room for the discs")
 		}
-		x, y := float64(side*rng.Float64()), float64(side*rng.Float64())
-		cx, cy := min(int(x/b.width), b.cells-1), min(int(y/b.width), b.cells-1)
+		var x, y float64
+		if b.Walls {
+			x, y = r+float64((b.L-2*r)*rng.Float64()), r+float64((b.H-2*r)*rng.Float64())
+		} else {
+			x, y = float64(b.L*rng.Float64()), float64(b.H*rng.Float64())
+		}
+		cx, cy := min(int(x/b.wx), b.nx-1), min(int(y/b.wy), b.ny-1)
 		if b.free(x, y, cx, cy) {
 			i := len(b.x)
 			b.x, b.y, b.cx, b.cy = append(b.x, x), append(b.y, y), append(b.cx, cx), append(b.cy, cy)
-			b.in[cy*b.cells+cx] = append(b.in[cy*b.cells+cx], int32(i))
+			b.in[cy*b.nx+cx] = append(b.in[cy*b.nx+cx], int32(i))
 		}
 	}
 	b.aim(rng)
 	for i := range n {
 		b.predict(i, 0, 0)
 	}
-	return b, nil
+	return nil
 }
 
-// Cover is the part of the area of the box under the discs.
+// Cover is the part of the area of a square box under the discs.
 func Cover(n int, side, radius float64) float64 {
 	return float64(n) * math.Pi * radius * radius / (side * side)
 }
@@ -106,6 +142,9 @@ func (b *Box) free(x, y float64, cx, cy int) bool {
 	for dy := -1; dy <= 1; dy++ {
 		for dx := -1; dx <= 1; dx++ {
 			c, sx, sy := b.cell(cx+dx, cy+dy)
+			if c < 0 {
+				continue
+			}
 			for _, j := range b.in[c] {
 				rx, ry := b.x[j]+sx-x, b.y[j]+sy-y
 				if float64(rx*rx)+float64(ry*ry) < float64(4*b.Radius*b.Radius) {
@@ -117,19 +156,23 @@ func (b *Box) free(x, y float64, cx, cy int) bool {
 	return true
 }
 
-// cell gives the number of a cell and the shift of its discs when the cell is on the other side of the box.
+// cell gives the number of a cell and the shift of its discs when the cell is on the other side of the box, or -1 for a cell
+// behind a wall.
 func (b *Box) cell(cx, cy int) (c int, sx, sy float64) {
+	if b.Walls && (cx < 0 || cx >= b.nx || cy < 0 || cy >= b.ny) {
+		return -1, 0, 0
+	}
 	if cx < 0 {
-		cx, sx = cx+b.cells, -b.L
-	} else if cx >= b.cells {
-		cx, sx = cx-b.cells, b.L
+		cx, sx = cx+b.nx, -b.L
+	} else if cx >= b.nx {
+		cx, sx = cx-b.nx, b.L
 	}
 	if cy < 0 {
-		cy, sy = cy+b.cells, -b.L
-	} else if cy >= b.cells {
-		cy, sy = cy-b.cells, b.L
+		cy, sy = cy+b.ny, -b.H
+	} else if cy >= b.ny {
+		cy, sy = cy-b.ny, b.H
 	}
-	return cy*b.cells + cx, sx, sy
+	return cy*b.nx + cx, sx, sy
 }
 
 func (b *Box) aim(rng *rand.Rand) {
@@ -146,6 +189,9 @@ func (b *Box) aim(rng *rand.Rand) {
 		mx += b.vx[len(b.vx)-1]
 		my += b.vy[len(b.vy)-1]
 	}
+	if b.Walls {
+		mx, my = 0, 0
+	}
 	sum := 0.0
 	for i := range b.vx {
 		b.vx[i] -= mx / float64(b.N)
@@ -159,8 +205,15 @@ func (b *Box) aim(rng *rand.Rand) {
 	}
 }
 
-// want is the kinetic energy of the crowd in kJ/mol: R T/2 for each of the 2n - 2 free directions.
-func (b *Box) want() float64 { return float64(float64(b.N-1) * float64(R*b.T)) }
+// want is the kinetic energy of the crowd in kJ/mol: R T/2 for each free direction. There are 2n of them in a box with
+// walls, and 2n - 2 when the total momentum stays zero.
+func (b *Box) want() float64 {
+	n := b.N - 1
+	if b.Walls {
+		n = b.N
+	}
+	return float64(float64(n) * float64(R*b.T))
+}
 
 // Energy is the kinetic energy of all the discs now, in kJ/mol, and Momentum is their total momentum, in u nm/ps.
 func (b *Box) Energy() float64 {
@@ -188,10 +241,17 @@ func (b *Box) Speeds() []float64 {
 	return out
 }
 
-// Place gives the place of disc i now, from 0 to L.
+// Velocity gives the velocity of disc i now, in nm/ps.
+func (b *Box) Velocity(i int) (vx, vy float64) { return b.vx[i], b.vy[i] }
+
+// Place gives the place of disc i now, from 0 to L and from 0 to H.
 func (b *Box) Place(i int) (x, y float64) {
 	d := b.Now - b.at[i]
-	return wrap(b.x[i]+float64(b.vx[i]*d), b.L), wrap(b.y[i]+float64(b.vy[i]*d), b.L)
+	x, y = b.x[i]+float64(b.vx[i]*d), b.y[i]+float64(b.vy[i]*d)
+	if b.Walls {
+		return x, y
+	}
+	return wrap(x, b.L), wrap(y, b.H)
 }
 
 func wrap(x, side float64) float64 {
@@ -212,7 +272,10 @@ func (b *Box) Closest() float64 {
 		for j := range i {
 			xj, yj := b.Place(j)
 			dx, dy := math.Abs(xi-xj), math.Abs(yi-yj)
-			least = math.Min(least, math.Hypot(math.Min(dx, b.L-dx), math.Min(dy, b.L-dy)))
+			if !b.Walls {
+				dx, dy = math.Min(dx, b.L-dx), math.Min(dy, b.H-dy)
+			}
+			least = math.Min(least, math.Hypot(dx, dy))
 		}
 	}
 	return least
@@ -254,6 +317,9 @@ func (b *Box) predict(i, dx, dy int) {
 				continue
 			}
 			c, ox, oy := b.cell(b.cx[i]+sx, b.cy[i]+sy)
+			if c < 0 {
+				continue
+			}
 			for _, k := range b.in[c] {
 				j := int(k)
 				if j == i {
@@ -274,29 +340,47 @@ func (b *Box) predict(i, dx, dy int) {
 		}
 	}
 	if vx > 0 {
-		try((float64(float64(b.cx[i]+1)*b.width)-x)/vx, toRight)
+		if b.Walls && b.cx[i] == b.nx-1 {
+			try((b.L-b.Radius-x)/vx, Right)
+		} else {
+			try((float64(float64(b.cx[i]+1)*b.wx)-x)/vx, toRight)
+		}
 	} else if vx < 0 {
-		try((float64(float64(b.cx[i])*b.width)-x)/vx, toLeft)
+		if b.Walls && b.cx[i] == 0 {
+			try((b.Radius-x)/vx, Left)
+		} else {
+			try((float64(float64(b.cx[i])*b.wx)-x)/vx, toLeft)
+		}
 	}
 	if vy > 0 {
-		try((float64(float64(b.cy[i]+1)*b.width)-y)/vy, toTop)
+		if b.Walls && b.cy[i] == b.ny-1 {
+			try((b.H-b.Radius-y)/vy, Top)
+		} else {
+			try((float64(float64(b.cy[i]+1)*b.wy)-y)/vy, toTop)
+		}
 	} else if vy < 0 {
-		try((float64(float64(b.cy[i])*b.width)-y)/vy, toBottom)
+		if b.Walls && b.cy[i] == 0 {
+			try((b.Radius-y)/vy, Bottom)
+		} else {
+			try((float64(float64(b.cy[i])*b.wy)-y)/vy, toBottom)
+		}
 	}
 	if to != 0 {
 		b.push(event{now + t, int32(i), to, b.turn[i], 0})
 	}
 }
 
-// Hit is a collision: the two discs, and the energy along the line of centres, m v^2/4 for the speed v at which they come
-// together, in kJ/mol.
+// Hit is a collision of two discs, or of disc I with a wall when J is Right, Left, Top or Bottom. Energy is the energy along
+// the line of centres of two discs, m v^2/4 for the speed v at which they come together, in kJ/mol. Push is the momentum
+// that a wall gets, 2 m v for the speed v at right angles to the wall, in u nm/ps.
 type Hit struct {
 	I, J   int
 	Energy float64
+	Push   float64
 }
 
-// Next runs to the next collision and makes it. When there is none up to the time end, the box stops at end and ok is
-// false.
+// Next runs to the next collision, with a disc or with a wall, and makes it. When there is none up to the time end, the box
+// stops at end and ok is false.
 func (b *Box) Next(end float64) (h Hit, ok bool) {
 	for {
 		if len(b.queue) == 0 || b.queue[0].t > end {
@@ -310,6 +394,12 @@ func (b *Box) Next(end float64) (h Hit, ok bool) {
 		}
 		b.Now = math.Max(b.Now, e.t)
 		b.move(i, b.Now)
+		if e.j <= Right {
+			push := b.wall(i, int(e.j))
+			b.turn[i]++
+			b.predict(i, 0, 0)
+			return Hit{I: i, J: int(e.j), Push: push}, true
+		}
 		if e.j < 0 {
 			b.step(i, int(e.j))
 			continue
@@ -321,13 +411,16 @@ func (b *Box) Next(end float64) (h Hit, ok bool) {
 		b.turn[j]++
 		b.predict(i, 0, 0)
 		b.predict(j, 0, 0)
-		return Hit{i, j, energy}, true
+		return Hit{I: i, J: j, Energy: energy}, true
 	}
 }
 
 // bounce changes the velocities: equal discs exchange the parts of their velocities along the line of centres.
 func (b *Box) bounce(i, j int) float64 {
-	rx, ry := near(b.x[j]-b.x[i], b.L), near(b.y[j]-b.y[i], b.L)
+	rx, ry := b.x[j]-b.x[i], b.y[j]-b.y[i]
+	if !b.Walls {
+		rx, ry = near(rx, b.L), near(ry, b.H)
+	}
 	r := math.Sqrt(float64(rx*rx) + float64(ry*ry))
 	rx, ry = rx/r, ry/r
 	v := float64(rx*(b.vx[j]-b.vx[i])) + float64(ry*(b.vy[j]-b.vy[i]))
@@ -336,6 +429,23 @@ func (b *Box) bounce(i, j int) float64 {
 	b.vx[j] -= float64(v * rx)
 	b.vy[j] -= float64(v * ry)
 	return b.Mass * float64(v*v) / 4
+}
+
+// wall turns disc i back at a smooth wall and gives the momentum that the wall gets.
+func (b *Box) wall(i, at int) float64 {
+	v := &b.vx[i]
+	switch at {
+	case Right:
+		b.x[i] = b.L - b.Radius
+	case Left:
+		b.x[i] = b.Radius
+	case Top:
+		b.y[i], v = b.H-b.Radius, &b.vy[i]
+	case Bottom:
+		b.y[i], v = b.Radius, &b.vy[i]
+	}
+	*v = -*v
+	return float64(2 * b.Mass * math.Abs(*v))
 }
 
 func near(d, side float64) float64 {
@@ -350,7 +460,7 @@ func near(d, side float64) float64 {
 
 // step moves disc i into the next cell.
 func (b *Box) step(i, way int) {
-	old := b.cy[i]*b.cells + b.cx[i]
+	old := b.cy[i]*b.nx + b.cx[i]
 	list := b.in[old]
 	for k, d := range list {
 		if int(d) == i {
@@ -364,42 +474,47 @@ func (b *Box) step(i, way int) {
 	case toRight:
 		dx = 1
 		b.cx[i]++
-		b.x[i] = float64(float64(b.cx[i]) * b.width)
-		if b.cx[i] == b.cells {
+		b.x[i] = float64(float64(b.cx[i]) * b.wx)
+		if b.cx[i] == b.nx {
 			b.cx[i], b.x[i] = 0, 0
 		}
 	case toLeft:
 		dx = -1
-		b.x[i] = float64(float64(b.cx[i]) * b.width)
+		b.x[i] = float64(float64(b.cx[i]) * b.wx)
 		b.cx[i]--
 		if b.cx[i] < 0 {
-			b.cx[i], b.x[i] = b.cells-1, b.L
+			b.cx[i], b.x[i] = b.nx-1, b.L
 		}
 	case toTop:
 		dy = 1
 		b.cy[i]++
-		b.y[i] = float64(float64(b.cy[i]) * b.width)
-		if b.cy[i] == b.cells {
+		b.y[i] = float64(float64(b.cy[i]) * b.wy)
+		if b.cy[i] == b.ny {
 			b.cy[i], b.y[i] = 0, 0
 		}
 	case toBottom:
 		dy = -1
-		b.y[i] = float64(float64(b.cy[i]) * b.width)
+		b.y[i] = float64(float64(b.cy[i]) * b.wy)
 		b.cy[i]--
 		if b.cy[i] < 0 {
-			b.cy[i], b.y[i] = b.cells-1, b.L
+			b.cy[i], b.y[i] = b.ny-1, b.H
 		}
 	}
-	c := b.cy[i]*b.cells + b.cx[i]
+	c := b.cy[i]*b.nx + b.cx[i]
 	b.in[c] = append(b.in[c], int32(i))
 	b.predict(i, dx, dy)
 }
 
-// Warm makes a number of collisions for each disc, so that the crowd forgets its start, and then sets the clock to 0.
+// Warm makes a number of collisions with other discs for each disc, so that the crowd forgets its start, and then sets the
+// clock to 0.
 func (b *Box) Warm(each int) {
-	for range each * b.N / 2 { // one collision has two discs
-		if _, ok := b.Next(math.Inf(1)); !ok {
+	for k := 0; k < each*b.N/2; { // one collision has two discs
+		h, ok := b.Next(math.Inf(1))
+		if !ok {
 			break
+		}
+		if h.J >= 0 {
+			k++
 		}
 	}
 	for i := range b.at {

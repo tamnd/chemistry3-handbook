@@ -1,0 +1,2 @@
+- Added: The simulation `P1/gas-box`: a crowd of balls in a box with a piston and a counter for the hits. Nobody writes a law of a gas into it, and the count gives the law pV = N k_B T, the pushes at two temperatures and the effect of the size of the balls.
+- Changed: The motion of the crowd of discs is a shared package, `sims/chem/discs`, for `P1/gas-box` and `P2/collide`. The output of `P2/collide` stays as it was.

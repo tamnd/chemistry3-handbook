@@ -36,6 +36,7 @@ import (
 	collide "github.com/tamnd/chemistry3-handbook/sims/P2/collide/model"
 	clock "github.com/tamnd/chemistry3-handbook/sims/P2/one-by-one/model"
 	blocks "github.com/tamnd/chemistry3-handbook/sims/P2/two-blocks/model"
+	"github.com/tamnd/chemistry3-handbook/sims/chem/discs"
 )
 
 // The most that one call may take, so that a page does not stop for long: times, molecules of vitamin C, discs,
@@ -118,7 +119,7 @@ func crowdFrames(a, b int, side, T, ea float64, seed, run int, end float64, coun
 	if err != nil {
 		return nil, err
 	}
-	z := collide.MeetRate(collide.Radius, collide.Mass, T, collide.Cover(c.N, side, collide.Radius))
+	z := collide.MeetRate(collide.Radius, collide.Mass, T, discs.Cover(c.N, side, collide.Radius))
 	if !(z*float64(c.N*c.N)/(2*side*side)*end < mostHits) {
 		return nil, errArgs
 	}
@@ -138,7 +139,7 @@ func crowdK(n int, side, T, ea float64) (float64, error) {
 	if n < 2 || !(side > 0 && T > 0 && ea >= 0) {
 		return 0, errArgs
 	}
-	phi := collide.Cover(n, side, collide.Radius)
+	phi := discs.Cover(n, side, collide.Radius)
 	if !(phi < 0.4) {
 		return 0, errArgs
 	}
