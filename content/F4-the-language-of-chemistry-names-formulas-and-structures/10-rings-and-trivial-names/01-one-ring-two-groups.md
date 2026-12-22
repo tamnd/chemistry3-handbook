@@ -88,7 +88,7 @@ Two chlorine atoms at places 1 and 4 make 1,4-dichlorobenzene, or *p*-dichlorobe
 A mothball, its molecules and their formula. Each molecule is flat, and in the solid the flat molecules lie close together.
 :::
 
-Moths are not the only ones that the vapour can harm. The European Union has forbidden the substance in mothballs since 2008, because it may cause cancer [@wikipediadcb2026]. If you have an old packet, the small print says which substance is in it: this one, naphthalene (Section 10.4) or camphor, which comes in the same section.
+Moths are not the only ones that the vapour can harm. The European Union has forbidden the substance in mothballs since 2008, because it may cause cancer [@wikipediadcb2026]. The small print on a packet says which substance is in it: this one, naphthalene (Section 10.4) or camphor, which comes in the same section. A packet stays closed while somebody reads it, and it belongs where no child can reach it. Mothballs are poisonous when they are swallowed, and small children take them for sweets. One of them can do serious harm to a small child [@npicmothballs].
 
 The two other forms exist as well. 1,2- and 1,3-dichlorobenzene are liquids at room temperature. They melt at −17 °C and −25 °C, and the 1,4-form at 53 °C [@pubchem2026]. You could not make a ball of them. One step on the ring decides between a solid and a liquid.
 

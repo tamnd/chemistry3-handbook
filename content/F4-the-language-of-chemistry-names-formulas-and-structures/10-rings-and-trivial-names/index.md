@@ -6,9 +6,9 @@ title: Rings and Trivial Names
 A shelf in a shop for paints. The tin has an old name, and the three bottles have one formula and three letters.
 :::
 
-Ask for methylbenzene in a shop for paints, and you may get a puzzled look. Ask for toluene, and you get a tin. It is the same clear liquid, and it thins paint under either name. @fig:rin-opening shows the shelf where it stands.
+Somebody who asks for methylbenzene in a shop for paints may get a puzzled look. Somebody who asks for toluene gets a tin. It is the same clear and flammable liquid, and it thins paint under either name. @fig:rin-opening shows the shelf where it stands.
 
-Three smaller bottles stand beside the tin. They are for the test room, where new paints are mixed. All three say *xylene*, all three hold a clear liquid with the formula $\ce{C8H10}$, and in front of the name there is a small letter: *o*, *m* or *p*. Does the letter matter? Put the bottles outside on a winter day at 0 °C. The one with *p* freezes solid. The other two stay liquid, and *m* would stay so down to −48 °C [@pubchem2026]. So these are three substances.
+Three smaller bottles stand beside the tin. They are for the test room, where new paints are mixed. All three say *xylene*, all three hold a clear liquid with the formula $\ce{C8H10}$, and in front of the name there is a small letter: *o*, *m* or *p*. Does the letter matter? On a winter day at 0 °C, in a store without heating, the one with *p* freezes solid. The other two stay liquid, and *m* would stay so down to −48 °C [@pubchem2026]. So these are three substances.
 
 You know a cousin of the third bottle from the wardrobe. Many mothballs are made of 1,4-dichlorobenzene, and older packets call it *para*. Both names say the same thing about two chlorine atoms on a ring. At the end of the first section you can translate one into the other.
 
