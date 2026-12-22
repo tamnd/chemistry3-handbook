@@ -6,7 +6,7 @@ title: Waste and Storage
 Five o'clock. The crystals are dry, and the bench is almost empty.
 :::
 
-The work is done, and the yield is good. A dish with blue crystals of copper sulfate stands on the bench in @fig:was-three-beakers, and it will get a mark. Beside it stand three beakers that nobody will mark. One has a blue liquid in it. The other two look like water. The sink is one step away, the tap already drips, and the bus leaves in ten minutes.
+The work is done, and the yield is good. A dish with blue crystals of copper sulfate stands on the bench in @fig:was-three-beakers, and it will get a mark. Beside it stand three beakers that nobody will mark. One has a blue liquid in it. At a quick look, the other two are water. The sink is one step away, the tap already drips, and the bus leaves in ten minutes.
 
 What is in the three beakers? The person who filled them this afternoon knows it, or knew it at three o'clock. One of the two clear ones is water from the bath in which the flask was cooled. The other is acetone, with which the crystals were rinsed. No label says which is which.
 
