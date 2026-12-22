@@ -120,7 +120,7 @@ The first choice for a splash glove is nitrile. Latex, which is natural rubber, 
 
 ## Off without a touch {#sec:eha-off}
 
-The outside of a used glove is dirty. That is what it is for. So how do you take it off with ten clean fingers? Try it with a clean pair, and look at the five pictures of @fig:eha-glove-off while you do it.
+The outside of a used glove is dirty. That is what it is for. So how do you take it off with ten clean fingers? Try it with a clean pair of nitrile gloves, and look at the five pictures of @fig:eha-glove-off while you do it.
 
 ::: figure fig:eha-glove-off {fig=f2-03-glove-off-in-five width=1}
 Glove touches glove, and skin touches skin. The outside of the gloves is dark here, and the inside is light.

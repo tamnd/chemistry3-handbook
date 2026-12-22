@@ -2,7 +2,7 @@
 title: Two eyes
 ---
 
-Clap your hands in front of a friend who knows that you will do it. The friend blinks, and there is nothing to be done about it. But look at the order. First comes the clap, and then comes the blink. A lid answers. It does not see what is coming.
+Clap your hands at arm's length in front of a friend who knows that you will do it. The friend blinks, and there is nothing to be done about it. But look at the order. First comes the clap, and then comes the blink. A lid answers. It does not see what is coming.
 
 How much time does it have? Think of a beaker 30 cm from a face, and of a hot liquid in it that spits. A drop that could jump 45 cm high leaves the glass at 3 m/s, and at this speed it needs one tenth of a second for the 30 cm. Nobody turns the head in this time. So what stands between the drop and the eye has to be there already.
 
