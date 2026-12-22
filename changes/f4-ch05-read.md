@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 5, the word "caffeine" in the graph of the 36 substances stands at its own point, and no longer beside the point of paracetamol.

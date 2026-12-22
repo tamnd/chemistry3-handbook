@@ -10,7 +10,7 @@ How well can a phone measure a concentration? You make seven glasses that you kn
 
 Write your guess before you start: my answer will be right within ______ percent of the true value, because ______.
 
-::: lab lab:sol-colour-meter (The colour meter, and sixteen drops) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, epsom-salt 2.5 g, washing-soda 2.5 g 5 %, baking-soda 2.5 g, citric-acid 2.5 g 5 %, water, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:sol-colour-meter (The colour meter, and sixteen drops) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, epsom-salt 2.5 g, washing-soda 2.5 g 5 %, baking-soda 2.5 g, citric-acid 2.5 g 5 %, water, syringe 4 pieces, gloves 4 pieces, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
 The lab has two parts. The colours take about an hour, and the drops take half an hour. @fig:sol-lab-setup shows what stands on the table.
 

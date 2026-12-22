@@ -8,19 +8,19 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.5.
+These checks are in chb 0.1.6.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
-| Structure | S001 to S015 | A block, a front matter or a Markdown form that is not in [content-format.md](content-format.md); a chapter without its parts; a math command that KaTeX or LaTeX does not know |
-| Labels and references | R001 to R011 | A label given twice; a reference or a citation to nothing; a figure before the text refers to it |
+| Structure | S001 to S015 | A block, a front matter or a Markdown form that is not in [content-format.md](content-format.md); a chapter without its parts; a math command or a character in math that KaTeX or LaTeX does not take |
+| Labels and references | R001 to R011 | A label given twice; a reference or a citation to nothing; a figure before the text refers to it; a dash or two hyphens in a printed field of a record of `refs/` |
 | Concepts and notation | C001 to C009 | A bold term without an entry in `concepts/`; a concept with two homes; a symbol with two meanings |
 | Units and constants | U001 to U008 | Sides of an equation with different dimensions; exp or ln of a quantity with a unit; a constant typed by hand |
 | Computed examples | N001 to N008 | A printed result that differs from the result computed from its inputs; a printed ΔH°, ΔS°, ΔG° or K that is not the one of the thermodynamic table; a fault in a table |
 | Lean | L001 to L006 | A Lean box without a tie; an incomplete proof at school or undergraduate level |
 | Problems | E001 to E007 | A problem without its answer, solution or hint; a `sim=` that names no simulation; a chapter with fewer than two problems that change the view (E007, a warning) |
 | Figures | F001 to F009 | A chapter with fewer figures, moving figures or kinds than its level asks for; a program without a kind; a figure without its program; a picture older than its program; missing alt text; a label that prints too small; a photograph with no record, or with a record that has a fault |
-| Style | W001 to W008 | A dash of the wrong kind; a word of the banned list; a long sentence |
+| Style | W001 to W008 | A dash of the wrong kind, or two hyphens in prose; a word of the banned list; a long sentence |
 | Budgets | B001, B002 | A chapter or a volume over its page budget: a warning at 10 percent, a fault at 25 percent |
 | Translations | I001 to I008 | A translation whose structure differs from its English file |
 | Web reader | P001, P002 | A page that the reader cannot make |

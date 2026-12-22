@@ -40,7 +40,7 @@ $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#
 The change of the Gibbs energy for the splitting of $\ce{N2O4}$ at 25 °C, for each quotient. The two coloured dots are the mixtures of @ex:far-which-way. At a quotient of 1 the value is $\Delta G^\circ$.
 :::
 
-This answers two old questions. Section 5.2 took the odd form of $Q_\mathrm{r}$, with its product and its powers, from experiments. Now you see where it comes from. Each molecule counts its places, logarithms add up, and the coefficients become powers. And Section 4.5 asked what the small circle hides. It hides the term $RT\ln Q_\mathrm{r}$, which is zero only if all substances are at 1 bar or 1 mol/L.
+The equation answers two old questions. Section 5.2 took the odd form of $Q_\mathrm{r}$, with its product and its powers, from experiments. Now you see where it comes from. Each molecule counts its places, logarithms add up, and the coefficients become powers. And Section 4.5 asked what the small circle hides. It hides the term $RT\ln Q_\mathrm{r}$, which is zero only if all substances are at 1 bar or 1 mol/L.
 
 ::: example ex:far-n2o4 (The brown gas from a table)
 For the reaction

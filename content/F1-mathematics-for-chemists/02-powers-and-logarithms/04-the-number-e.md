@@ -85,7 +85,7 @@ The **natural logarithm** of a positive number $x$ is the exponent that turns $\
 $$ y = \ln x \qquad\text{means}\qquad \mathrm{e}^y = x. $$
 :::
 
-So $\ln \mathrm{e} = 1$, $\ln 1 = 0$, and $\ln \mathrm{e}^{-3} = -3$. You have to learn no new rules. The three rules of Section 2 came from "exponents add", and that holds for every base. Read $\ln$ in place of $\log_{10}$, and they are true again.
+So $\ln \mathrm{e} = 1$, $\ln 1 = 0$, and $\ln \mathrm{e}^{-3} = -3$. You have to learn no new rules. The three rules of @sec:lgs-rules came from "exponents add", and that holds for every base. Read $\ln$ in place of $\log_{10}$, and they are true again.
 
 You also have to buy no second ruler. The two kinds of logarithm are the same ruler with two sorts of marks, like a ruler with inches along one edge and centimetres along the other (@fig:lgs-two-bases).
 

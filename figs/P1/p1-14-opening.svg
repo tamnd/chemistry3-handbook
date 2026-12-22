@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.25pt" height="163.86pt" viewBox="0 0 383.25 163.86">
 <!-- figure p1-14-opening from figs/P1/p1-14-opening.py, function opening; fig:sti-opening -->
-<metadata id="m3-figure">{"name": "p1-14-opening", "source": "figs/P1/p1-14-opening.py", "function": "opening", "labels": ["fig:sti-opening"], "sha256": "7a1c7e59cf36b2e6867ebe37d466f87ced2e3212cb32bb06dff302b2ceb54caa", "kind": "molecule-3d", "alt": "Two models of molecules, each with two carbon, six hydrogen and one oxygen. In ethanol the oxygen is at the end and holds a hydrogen. In dimethyl ether it is in the middle between the two carbons. A thermometer beside each shows the boiling point: 78.5 and minus 24.8 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p1-14-opening", "source": "figs/P1/p1-14-opening.py", "function": "opening", "labels": ["fig:sti-opening"], "sha256": "3eaa71fe2f9b655d8f020300af1903838669ca72246277a9fa13478835d5ba23", "kind": "molecule-3d", "alt": "Two models of molecules, each with two carbon, six hydrogen and one oxygen. In ethanol the oxygen is at the end and holds a hydrogen. In dimethyl ether it is in the middle between the two carbons. A thermometer beside each shows the boiling point: 78.5 and minus 24.8 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

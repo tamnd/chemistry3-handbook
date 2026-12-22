@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="133.99pt" viewBox="0 0 378.07 133.99">
 <!-- figure p1-09-why-salt-breaks from figs/P1/p1-09-why-salt-breaks.py, function why_salt_breaks; fig:bon-why-salt-breaks -->
-<metadata id="m3-figure">{"name": "p1-09-why-salt-breaks", "source": "figs/P1/p1-09-why-salt-breaks.py", "function": "why_salt_breaks", "labels": ["fig:bon-why-salt-breaks"], "sha256": "b3771c0b5a575c126ed4eca86af47efecc682e0cd05f1a0235f2e553bf0230b0", "kind": "crystal", "alt": "Four rows of ions in three moments. Before the blow each ion of the upper half stands over an ion of the other sign. Then the upper half has moved to the right by one ion: sodium stands over sodium and chloride over chloride, and arrows between the halves push apart. In the last picture the two halves are apart, with flat faces."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-why-salt-breaks", "source": "figs/P1/p1-09-why-salt-breaks.py", "function": "why_salt_breaks", "labels": ["fig:bon-why-salt-breaks"], "sha256": "3d37b5daa467bc14af63a92f3ad77e16678c2591fe86f33d683d4a58c3eb580c", "kind": "crystal", "alt": "Four rows of ions in three moments. Before the blow each ion of the upper half stands over an ion of the other sign. Then the upper half has moved to the right by one ion: sodium stands over sodium and chloride over chloride, and arrows between the halves push apart. In the last picture the two halves are apart, with flat faces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

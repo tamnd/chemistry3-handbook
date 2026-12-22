@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.39pt" height="191.13pt" viewBox="0 0 371.39 191.13">
 <!-- figure f1-02-same-curve from figs/F1/f1-02-same-curve.py, function same_curve; fig:lgs-same-curve -->
-<metadata id="m3-figure">{"name": "f1-02-same-curve", "source": "figs/F1/f1-02-same-curve.py", "function": "same_curve", "labels": ["fig:lgs-same-curve"], "sha256": "e93fc46802484791f421157edc4e53edb3bea26303362b253c3cd2917ef5c6ba", "kind": "graph", "alt": "A falling curve from 1 at the start to 0.1 at 10 hours. Three points are marked: one half at 3.01 hours, 0.37 at 4.34 hours and 0.1 at 10 hours. Each point has the form of the curve with the base one half, e or ten."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-same-curve", "source": "figs/F1/f1-02-same-curve.py", "function": "same_curve", "labels": ["fig:lgs-same-curve"], "sha256": "4f0328e68ce7fd87569484366eddada86e51db031e614247b9a923d931ff1226", "kind": "graph", "alt": "A falling curve from 1 at the start to 0.1 at 10 hours. Three points are marked: one half at 3.01 hours, 0.37 at 4.34 hours and 0.1 at 10 hours. Each point has the form of the curve with the base one half, e or ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

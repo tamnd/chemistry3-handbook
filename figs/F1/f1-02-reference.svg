@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.96pt" height="99.58pt" viewBox="0 0 368.96 99.58">
 <!-- figure f1-02-reference from figs/F1/f1-02-reference.py, function reference; fig:lgs-reference -->
-<metadata id="m3-figure">{"name": "f1-02-reference", "source": "figs/F1/f1-02-reference.py", "function": "reference", "labels": ["fig:lgs-reference"], "sha256": "d7381eaaa7f5cfb8a1d8a9fccec1536b3a1aeb0f4cfa50418f473cd81bfdc9a7", "kind": "drawing", "alt": "Three boxes in a row. In the first, 0.001 mol per litre stands over 1 mol per litre, and both units are struck out. An arrow divide leads to the second box, the bare number 0.001. An arrow ten to which power leads to minus 3, and with the sign turned the pH is 3."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-reference", "source": "figs/F1/f1-02-reference.py", "function": "reference", "labels": ["fig:lgs-reference"], "sha256": "abca93edf743f433ef1dac27ac62e50b10fd470a15f3548739b625c9d7f80548", "kind": "drawing", "alt": "Three boxes in a row. In the first, 0.001 mol per litre stands over 1 mol per litre, and both units are struck out. An arrow divide leads to the second box, the bare number 0.001. An arrow ten to which power leads to minus 3, and with the sign turned the pH is 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

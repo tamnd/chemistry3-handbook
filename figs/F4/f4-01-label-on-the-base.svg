@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure f4-01-label-on-the-base from figs/F4/f4-01-label-on-the-base.py, function label_on_the_base; fig:nam-barrels -->
-<metadata id="m3-figure">{"name": "f4-01-label-on-the-base", "source": "figs/F4/f4-01-label-on-the-base.py", "function": "label_on_the_base", "labels": ["fig:nam-barrels"], "sha256": "bffab946c72685ba0f4ae70512b7d61c6fb510b297e73e58cf59cace33658648", "kind": "story", "alt": "On the left are two barrels that look the same. Somebody asks for daft, and nothing on the barrels answers. On the right is the base of one barrel, with a label that says arsenic. The other barrel held gypsum."}</metadata>
+<metadata id="m3-figure">{"name": "f4-01-label-on-the-base", "source": "figs/F4/f4-01-label-on-the-base.py", "function": "label_on_the_base", "labels": ["fig:nam-barrels"], "sha256": "0796bb5415918ecf8606ea985739f3bb9c9df97495e713f9a00564e19eb7683f", "kind": "story", "alt": "On the left are two barrels that look the same. Somebody asks for daft, and nothing on the barrels answers. On the right is the base of one barrel, with a label that says arsenic. The other barrel held gypsum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

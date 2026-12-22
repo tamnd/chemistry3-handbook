@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-06-chain-closes from figs/F4/f4-06-chain-closes.py, function chain_closes; fig:dep-closes -->
-<metadata id="m3-figure">{"name": "f4-06-chain-closes", "source": "figs/F4/f4-06-chain-closes.py", "function": "chain_closes", "labels": ["fig:dep-closes"], "sha256": "57bc1509754be2a95c9acf1662e39ff0966b9b41a616da85e94835569990e577", "kind": "structure", "alt": "At the left the bent chain of D-glucose. Carbon 1, with H and a double bond to O, stands near the OH of carbon 5. A dashed line joins them. At the right the closed ring of beta-D-glucose: the O of carbon 5 is bonded to carbon 1, and the old double-bond O is now an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-chain-closes", "source": "figs/F4/f4-06-chain-closes.py", "function": "chain_closes", "labels": ["fig:dep-closes"], "sha256": "bac61fda4d52ea33d63fbedce49ec97bb1cab733abf6c6ae92ea9289258bd999", "kind": "structure", "alt": "At the left the bent chain of D-glucose. Carbon 1, with H and a double bond to O, stands near the OH of carbon 5. A dashed line joins them. At the right the closed ring of beta-D-glucose: the O of carbon 5 is bonded to carbon 1, and the old double-bond O is now an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

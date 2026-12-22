@@ -9,7 +9,7 @@ from chb.figlib import WIDE, figure, tint
 
 COLOURS = "real"
 S = math.sqrt
-PLACES = {"CH3": (-S(2 / 3), -S(1 / 3), 0.0), "COOH": (S(2 / 3), -S(1 / 3), 0.0), "NH2": (0.0, S(1 / 3), S(2 / 3)), "H": (0.0, S(1 / 3), -S(2 / 3))}
+PLACES = {"COOH": (-S(2 / 3), -S(1 / 3), 0.0), "CH3": (S(2 / 3), -S(1 / 3), 0.0), "NH2": (0.0, S(1 / 3), S(2 / 3)), "H": (0.0, S(1 / 3), -S(2 / 3))}
 
 
 @figure("f4-06-page-through-two-bonds", size=(WIDE, 2.45), aspect="auto", kind="molecule-3d",
@@ -32,7 +32,7 @@ def page_through_two_bonds(c):
     x, y = 6.1, 3.3
     c.path([(x - 0.26, y), (x, y + 0.16), (x + 0.26, y), (x, y - 0.16)], closed=True, width=0.8, fill="white")
     c.circle((x + 0.08, y), 0.09, n=24, fill="ink", color=None)
-    balls(c, o, {k: (v[2] * -1, v[1], 0.0) if k in ("NH2", "H") else (0.0, v[1], 0.5 if k == "COOH" else -0.5) for k, v in PLACES.items()
-                 if k != "CH3"}, scale=s)
+    balls(c, o, {k: (v[2] * -1, v[1], 0.0) if k in ("NH2", "H") else (0.0, v[1], 0.5 if k == "CH3" else -0.5) for k, v in PLACES.items()
+                 if k != "COOH"}, scale=s)
     c.text((8.5, 0.55), "the same, from the edge", color="mutedtext")
     assert len(CLAY) == 4

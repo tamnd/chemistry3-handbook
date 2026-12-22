@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure f4-06-ethane-side-and-end from figs/F4/f4-06-ethane-side-and-end.py, function ethane_side_and_end; fig:dep-ethane -->
-<metadata id="m3-figure">{"name": "f4-06-ethane-side-and-end", "source": "figs/F4/f4-06-ethane-side-and-end.py", "function": "ethane_side_and_end", "labels": ["fig:dep-ethane"], "sha256": "02b4649128d3feb3cc8766f2811d9e3b2696f7a5ea8093a607b18536f4a6431e", "kind": "drawing", "alt": "Ethane twice. Staggered: from the side one plain bond points up at the left carbon and one down at the right one; from the end the six hydrogens are spread evenly. Eclipsed: both plain bonds point up, and from the end each back hydrogen is behind a front one."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-ethane-side-and-end", "source": "figs/F4/f4-06-ethane-side-and-end.py", "function": "ethane_side_and_end", "labels": ["fig:dep-ethane"], "sha256": "760542c70d145daf871dcabb0d96c6e4c2f8d1c5b1fba510ef619713795741e9", "kind": "drawing", "alt": "Ethane twice. Staggered: from the side one plain bond points up at the left carbon and one down at the right one; from the end the six hydrogens are spread evenly. Eclipsed: both plain bonds point up, and from the end each back hydrogen is behind a front one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

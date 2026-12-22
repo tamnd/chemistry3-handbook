@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f4-06-fischer-from-model from figs/F4/f4-06-fischer-from-model.py, function fischer_from_model; fig:dep-hoop -->
-<metadata id="m3-figure">{"name": "f4-06-fischer-from-model", "source": "figs/F4/f4-06-fischer-from-model.py", "function": "fischer_from_model", "labels": ["fig:dep-hoop"], "sha256": "182d022173869e423af6cb1c64c1c24c15585fd4a37286b7d056b46be280127d", "kind": "molecule-3d", "alt": "At the left a model of erythrose, a sugar with four carbons, from the side. The chain bends away from an eye at the right, and H and OH of the two inner carbons point toward the eye. In the middle what the eye sees. At the right the cross with two rungs: CHO above, CH2OH below, both OH at the right."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-fischer-from-model", "source": "figs/F4/f4-06-fischer-from-model.py", "function": "fischer_from_model", "labels": ["fig:dep-hoop"], "sha256": "dd640555c6405f347911c5dacd0bffffbd118ff010ac8afdaebe0344a81840e6", "kind": "molecule-3d", "alt": "At the left a model of erythrose, a sugar with four carbons, from the side. The chain bends away from an eye at the right, and H and OH of the two inner carbons point toward the eye. In the middle what the eye sees. At the right the cross with two rungs: CHO above, CH2OH below, both OH at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

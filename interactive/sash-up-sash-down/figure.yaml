@@ -1,0 +1,51 @@
+# F2, chapter 3. The hood of ex:eha-hood-flow: an opening 1.5 m wide, and 0.51 m/s when the sash stands at 45 cm.
+# Kind 1: the fan always moves the same air. Kind 2: a controller holds the speed. The still picture is figs/F2/f2-03-sash-up-sash-down.py.
+inputs:
+  - key: sash
+    label: {en: "Opening under the sash, in cm", vi: "Khe hở dưới cửa kính, tính bằng cm"}
+    min: 10
+    max: 65
+    step: 5
+    start: 45
+  - key: kind
+    label: {en: "Hood: 1 the fan moves the same air, 2 a controller holds the speed", vi: "Tủ hút: 1 quạt luôn hút cùng lượng khí, 2 có bộ giữ tốc độ"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: speed
+    label: {en: "Face speed", vi: "Tốc độ khí ở cửa tủ"}
+    unit: "m/s"
+    digits: 2
+  - key: flow
+    label: {en: "Air that goes up the duct in an hour", vi: "Lượng khí ra ống trong một giờ"}
+    unit: "m³"
+    digits: 0
+say:
+  weak:
+    en: "The wall is slower than 0.4 m/s. An arm breaks it easily."
+    vi: "Bức tường khí chậm hơn 0,4 m/s. Chỉ một cánh tay cũng phá được nó."
+  good:
+    en: "Between 0.4 and 0.6 m/s. This is what many laboratories want."
+    vi: "Trong khoảng 0,4 đến 0,6 m/s. Đây là mức nhiều phòng thí nghiệm muốn có."
+  strong:
+    en: "A small opening and a fast wall. The glass stands before the face."
+    vi: "Khe nhỏ, tường khí nhanh. Tấm kính che trước mặt."
+  fast:
+    en: "Faster than 0.76 m/s. The wall is strong here, but at a hood that runs like this all day somebody takes a second look."
+    vi: "Nhanh hơn 0,76 m/s. Chỗ này tường khí mạnh, nhưng tủ nào chạy thế này cả ngày thì phải có người xem lại."
+  held:
+    en: "The controller holds the speed. Half the opening takes half the air, and half the heat of the room."
+    vi: "Bộ điều khiển giữ nguyên tốc độ. Khe hẹp một nửa thì tốn một nửa khí, và một nửa nhiệt của phòng."
+checks:
+  - in: {sash: 45, kind: 1}
+    out: {speed: 0.51, flow: 1239.3, say: good}
+  - in: {sash: 15, kind: 1}
+    out: {speed: 1.53, flow: 1239.3, say: fast}
+  - in: {sash: 65, kind: 1}
+    out: {speed: 0.353076923076923, flow: 1239.3, say: weak}
+  - in: {sash: 35, kind: 1}
+    out: {speed: 0.655714285714286, flow: 1239.3, say: strong}
+  - in: {sash: 30, kind: 2}
+    out: {speed: 0.51, flow: 826.2, say: held}

@@ -6,4 +6,4 @@ year: 2026
 url: https://www.lnhb.fr/home/nuclear-data/nuclear-data-table/
 accessed: 2026-12-22
 open: true
-note: One file for each nuclide, with the half-life, its uncertainty and the measurements behind it. We read the files of Po-210, Mo-99, Tc-99m, Ra-224, Th-228, Pb-212, Bi-212 and Rn-222. The year is the year of reading.
+note: One file for each nuclide, with the half-life, its uncertainty and the measurements behind it. We read the files of Po-210, Mo-99, Tc-99m, Ra-224, Th-228, Pb-212, Bi-212, Rn-220 and Rn-222. The year is the year of reading.

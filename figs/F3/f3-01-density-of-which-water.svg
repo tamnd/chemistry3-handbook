@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.97pt" height="174.38pt" viewBox="0 0 296.97 174.38">
 <!-- figure f3-01-density-of-which-water from figs/F3/f3-01-density-of-which-water.py, function density_of_which_water; fig:val-density-of-which-water -->
-<metadata id="m3-figure">{"name": "f3-01-density-of-which-water", "source": "figs/F3/f3-01-density-of-which-water.py", "function": "density_of_which_water", "labels": ["fig:val-density-of-which-water"], "sha256": "f38ff6a4fe198730142c685383fb612b24b15fede19e24789c1ad5bc871943bf", "kind": "graph", "alt": "A curve of the density of water against the temperature. It is flat with its top near 4 degrees Celsius and then falls faster and faster. Three points are marked: 0.99970 grams per millilitre at 10 degrees, 0.99821 at 20 and 0.99565 at 30."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-density-of-which-water", "source": "figs/F3/f3-01-density-of-which-water.py", "function": "density_of_which_water", "labels": ["fig:val-density-of-which-water"], "sha256": "1fbd2ec666186aa71149eaf6fe73234f0d893cfe50149fdb3bd1edface3624fc", "kind": "graph", "alt": "A curve of the density of water against the temperature. It is flat with its top near 4 degrees Celsius and then falls faster and faster. Three points are marked: 0.99970 grams per millilitre at 10 degrees, 0.99821 at 20 and 0.99565 at 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

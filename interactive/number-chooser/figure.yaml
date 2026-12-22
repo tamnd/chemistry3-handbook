@@ -1,0 +1,42 @@
+# F4, chapter 2. The number in front of the symbol of oxygen and the small number behind it. The front number says how many
+# particles stand in the box, the small number how many atoms are in each. The still picture is figs/F4/f4-02-front-or-foot.py.
+inputs:
+  - key: front
+    label: {en: "Number in front", vi: "Số đứng trước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: foot
+    label: {en: "Small number behind the O", vi: "Số nhỏ sau chữ O"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+readout:
+  - key: pieces
+    label: {en: "Separate particles", vi: "Số hạt riêng rẽ"}
+    unit: ""
+    digits: 0
+  - key: atoms
+    label: {en: "Atoms of oxygen", vi: "Số nguyên tử oxygen"}
+    unit: ""
+    digits: 0
+say:
+  one:
+    en: "Single atoms of oxygen. They do not stay single for long: they join up."
+    vi: "Các nguyên tử oxygen riêng lẻ. Chúng không ở riêng lâu: chúng sẽ kết hợp lại."
+  two:
+    en: "Oxygen, the gas that you breathe. A new front number gives you more or less of it, and it stays oxygen."
+    vi: "Oxygen, khí mà bạn thở. Đổi số đứng trước thì có nhiều hơn hoặc ít hơn, nhưng vẫn là oxygen."
+  three:
+    en: "Ozone. The small number has changed, and it is another substance."
+    vi: "Ozone. Số nhỏ đã đổi, và đây là một chất khác."
+# By hand: 2 O2 has 2 pieces and 4 atoms; 3 O3 has 3 and 9; 4 O has 4 and 4.
+checks:
+  - in: {front: 2, foot: 2}
+    out: {pieces: 2, atoms: 4, say: two}
+  - in: {front: 3, foot: 3}
+    out: {pieces: 3, atoms: 9, say: three}
+  - in: {front: 4, foot: 1}
+    out: {pieces: 4, atoms: 4, say: one}

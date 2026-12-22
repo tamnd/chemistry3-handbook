@@ -44,7 +44,7 @@ The same water without and with a card. You can make one from a white card and a
 
 Before the chapter began you had to guess what an eye 20 degrees too high does to a reading of 100 mL. Look at the three eyes in @fig:wei-eye.
 
-::: figure fig:wei-eye {fig=f2-04-eye-and-meniscus width=1}
+::: figure fig:wei-eye {fig=f2-04-eye-and-meniscus width=1 interactive=eye-at-the-glass}
 One surface and three eyes. The scale is on the front wall and the lowest point is in the middle, so each eye finds it at another line. Below the surface the light bends as it leaves the water, and the drawing takes this into account.
 :::
 

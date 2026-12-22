@@ -20,7 +20,7 @@ Write your guess before you start: a piece of shell in vinegar is half gone afte
 Upper row: the eggs, the shell, the tools, and the two large cups. Lower row: five small cups with vinegar, one for each time, and the paper on which the pieces dry. No cup has a lid. Not to one scale.
 :::
 
-::: lab lab:sto-shell (Seven cups and a shell) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="egg 2 pieces, vinegar 100 mL 5 %, sparkling-water 100 mL, water, safety-glasses 2 pieces"}
+::: lab lab:sto-shell (Seven cups and a shell) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="egg 2 pieces, vinegar 100 mL 5 %, sparkling-water 100 mL, water, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
 Start in the morning. You come back after 1, 2, 4, 8 and 24 hours, for a few minutes each time.
 

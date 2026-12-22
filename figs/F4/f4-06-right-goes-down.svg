@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure f4-06-right-goes-down from figs/F4/f4-06-right-goes-down.py, function right_goes_down; fig:dep-right-down -->
-<metadata id="m3-figure">{"name": "f4-06-right-goes-down", "source": "figs/F4/f4-06-right-goes-down.py", "function": "right_goes_down", "labels": ["fig:dep-right-down"], "sha256": "ae7b9438db773fb561b23deb1fbb251c5b5f2d2a4c117870b12a1d39cabed24d", "kind": "drawing", "alt": "At the left the ladder of D-glucose with OH right, left, right at rungs 2, 3 and 4. At the right the ring: OH down at carbon 2, up at carbon 3, down at carbon 4, and CH2OH up at carbon 5. The OH groups at the right are in one colour in both drawings, and the one at the left in another."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-right-goes-down", "source": "figs/F4/f4-06-right-goes-down.py", "function": "right_goes_down", "labels": ["fig:dep-right-down"], "sha256": "41e721dc94194cbe34355f3cc82de37f166ccc140f9f4338b37a45a1cd53f393", "kind": "drawing", "alt": "At the left the ladder of D-glucose with OH right, left, right at rungs 2, 3 and 4. At the right the ring: OH down at carbon 2, up at carbon 3, down at carbon 4, and CH2OH up at carbon 5. The OH groups at the right are in one colour in both drawings, and the one at the left in another."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

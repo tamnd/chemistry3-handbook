@@ -35,7 +35,7 @@ We will often say *skeleton* for short. And we say *line* for the drawing and *b
 You may think that the zigzag is only a trick for counting. It is more than that. @fig:ske-why-zigzag shows a model of hexane from the side.
 
 ::: figure fig:ske-why-zigzag {fig=f4-05-why-zigzag width=1}
-A model of hexane, computed for its stretched form. The angle at each carbon of the chain is about 111°. Leave out the hydrogens and the balls, and the zigzag remains.
+A model of hexane, computed for its stretched form. The angle between the two bonds of the chain at a carbon is about 111°. That number comes from the calculation and not from a measurement. Leave out the hydrogens and the balls, and the zigzag remains.
 :::
 
 Four bonds at a carbon point into space as far from each other as they can. In methane the angle between any two of them is 109.5°. In a chain it is a little larger, about 111° in this model. So a chain of carbons cannot be straight. When you look at it from the side, it goes up and down, and the drawing keeps this and forgets the rest.

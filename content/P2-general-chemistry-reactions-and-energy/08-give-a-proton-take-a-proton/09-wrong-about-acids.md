@@ -29,7 +29,11 @@ Drain cleaner is a base, often sodium hydroxide, and its warning is "causes seve
 ::: misconception mis:pro-count-the-h (More H in the formula is not more acid)
 $\ce{H3PO4}$ has three acid protons and $\ce{HCl}$ has one. You have a solution of each, both with \qty{0.010}{mol/L}. Which has the lower pH?
 
-Hydrochloric acid, with pH 2.00. Phosphoric acid keeps some of its first protons, and its second and third are a hundred thousand times and more behind. With $\mathrm{p}K_\mathrm{a1} = 2.15$ its pH is 2.25 (@sec:the-weak-acid). What the three protons do tell you is how much base the acid takes in the end. How many protons there are, and how easily the first one goes, are two different facts. (Of this idea we looked up no study.)
+Hydrochloric acid, with pH 2.00. Phosphoric acid keeps some of its first protons, and its second and third are a hundred thousand times and more behind. With $\mathrm{p}K_\mathrm{a1} = 2.15$ its pH is 2.25 (@sec:the-weak-acid). What the three protons do tell you is how much base the acid takes in the end (@fig:pro-misconception-count-h). How many protons there are, and how easily the first one goes, are two different facts. (Of this idea we looked up no study.)
+:::
+
+::: figure fig:pro-misconception-count-h {fig=p2-08-misconception-count-h width=1}
+Two facts about the same two solutions, each with 0.010 mol/L of acid. Hydrochloric acid has more oxonium now. Phosphoric acid takes more hydroxide until all its protons are gone.
 :::
 
 ::: misconception mis:pro-neutral-means-seven (Acid plus base is not always pH 7)
@@ -41,5 +45,9 @@ The word neutralization says 7. But the glass now holds sodium ethanoate, and et
 ::: misconception mis:pro-half-as-acidic (pH 6 is not half as acidic as pH 3)
 Say a shampoo has pH 6, and a cleaner for the bath has pH 3. How many times more oxonium does the cleaner have?
 
-A thousand times. The numbers are exponents, and three steps are three factors of ten (@sec:pro-factor). For the same reason you never take the mean of two pH values. A litre of strong acid at pH 3 and a litre at pH 5 make two litres at 3.30, not at 4.
+A thousand times. The numbers are exponents, and three steps are three factors of ten (@fig:pro-half-or-thousand, @sec:pro-factor). For the same reason you never take the mean of two pH values. A litre of strong acid at pH 3 and a litre at pH 5 make two litres at 3.30, not at 4.
+:::
+
+::: figure fig:pro-half-or-thousand {fig=p2-08-half-or-thousand width=1}
+The two numbers on the labels, and the two amounts of oxonium. The bar of the shampoo below is drawn to scale, and it is as thin as a line.
 :::

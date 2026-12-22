@@ -11,7 +11,7 @@ Baking soda can. It takes protons, one for each unit of $\ce{NaHCO3}$. In our th
 The pH counts the protons that sit on water *now*. It does not see the ones that are still at home on their acid. @fig:pro-same-ph-two-bottles shows a sample of each bottle, with the water left out.
 
 ::: figure fig:pro-same-ph-two-bottles {fig=p2-08-same-ph-two-bottles width=1}
-Two solutions with the same pH. For each oxonium ion the vinegar has 218 molecules of ethanoic acid that are still whole. The hydrochloric acid has none. Water is left out. The numbers are from Section 5.
+Two solutions with the same pH. For each oxonium ion the vinegar has 218 molecules of ethanoic acid that are still whole. The hydrochloric acid has none. Water is left out. The numbers are from @sec:pro-by-hand.
 :::
 
 In both boxes there is one oxonium ion. In the left box this is all there is, with the chloride ion that it left. In the right box it stands in a crowd of whole molecules, each with its proton. Take the one free proton away, and one of the molecules gives another. So the baking soda empties the crowd in the end, and the pH paper never knew that the crowd was there.
@@ -46,7 +46,11 @@ $$ K_\mathrm{a} = \frac{[\ce{H3O+}]\,[\ce{A-}]}{[\ce{HA}]}, \qquad \mathrm{p}K_\
 with each concentration divided by \qty{1}{mol/L}. It depends on the acid and on the temperature, and hardly on how much acid there is.
 :::
 
-Test it on the weak acid of the figure. Count in units of one particle for each box. The concentrated box has $5 \times 5/20 = 1.25$, and the dilute box $2 \times 2/3 = 1.33$. With whole particles you cannot come nearer. The part that is split doubled, and the constant stayed.
+Test it on the weak acid of @fig:pro-strong-weak-grid. In @fig:pro-count-the-constant its particles stand in the formula. Count in units of one particle for each box. The concentrated box has $5 \times 5/20 = 1.25$, and the dilute box $2 \times 2/3 = 1.33$. With whole particles you cannot come nearer. The part that is split doubled, and the constant stayed.
+
+::: figure fig:pro-count-the-constant {fig=p2-08-count-the-constant width=1}
+The acid constant, counted with the particles of the two boxes. Above the line are the oxonium ions and the ions of the base, and below it are the whole molecules.
+:::
 
 Ethanoic acid has $\mathrm{p}K_\mathrm{a} = 4.76$ at 25 °C [@iupac2026], so
 $$ K_\mathrm{a} = 10^{-4.76} = 1.74\times10^{-5}. $$
@@ -67,7 +71,11 @@ The water was forgotten. It brings about ten times more oxonium than this acid d
 $$ h = c + \frac{K_\mathrm{w}}{h} \quad\Rightarrow\quad h^2 - c\,h - K_\mathrm{w} = 0. $$
 The positive root is
 $$ h = \frac{c + \sqrt{c^2 + 4K_\mathrm{w}}}{2} = \frac{1.0\times10^{-8} + \sqrt{(1.0\times10^{-8})^2 + 4 \times 1.0\times10^{-14}}}{2} = 1.05\times10^{-7}, $$
-and the pH is 6.98. This is a hair under 7, as it should be for a trace of acid. The water matters when $c$ is below about \qty{1e-6}{mol/L}. Above that you can leave it out.
+and the pH is 6.98. This is a hair under 7, as it should be for a trace of acid. The water matters when $c$ is below about \qty{1e-6}{mol/L}. Above that you can leave it out. @fig:pro-very-dilute shows where the acid hands over to the water.
+:::
+
+::: figure fig:pro-very-dilute {fig=p2-08-very-dilute width=1}
+The pH of hydrochloric acid that is made more and more dilute, computed at 25 °C. Without the ions of the water the line would run on into the bases. The two dots belong to @ex:pro-very-dilute.
 :::
 
 ## The prediction settled {#sec:pro-settled}
@@ -82,7 +90,11 @@ $$ \frac{0.83}{0.0038} = 218, $$
 or about 220. The hydrochloric acid holds less than a hundredth of what the vinegar holds, and in fact less than a two-hundredth. Did you choose this answer at the start of the chapter? Most people who miss it think that the pH says how much acid is in the bottle.
 :::
 
-The masses of baking soda at the top come from here. Its molar mass is \qty{84.0}{g/mol}. The first bottle needs $\qty{0.0038}{mol} \times \qty{84.0}{g/mol} = \qty{0.32}{g}$, and the second one $\qty{0.83}{mol} \times \qty{84.0}{g/mol} = \qty{70}{g}$.
+The masses of baking soda at the top come from here. Its molar mass is \qty{84.0}{g/mol}. The first bottle needs $\qty{0.0038}{mol} \times \qty{84.0}{g/mol} = \qty{0.32}{g}$, and the second one $\qty{0.83}{mol} \times \qty{84.0}{g/mol} = \qty{70}{g}$ (@fig:pro-soda-for-two).
+
+::: figure fig:pro-soda-for-two {fig=p2-08-soda-for-two width=1}
+One litre of each solution, and the baking soda that uses up all of its acid. The areas of the two squares are in the ratio of the masses.
+:::
 
 Which of the two would harm your skin more? They have the same pH, and neither does much harm in a moment. What makes the bottle from the chemist dangerous is a third thing. It is strong *and* concentrated, with a few thousand times more acid in each litre than our bottle has. And *weak* is no promise either. Hydrofluoric acid is weak, and it can kill through the skin (@sec:pro-halogens). A label that says "acid" tells you nothing about all this. Read which acid it is, the warnings, and the concentration.
 

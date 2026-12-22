@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-06-axial-and-equatorial from figs/F4/f4-06-axial-and-equatorial.py, function axial_and_equatorial; fig:dep-two-kinds -->
-<metadata id="m3-figure">{"name": "f4-06-axial-and-equatorial", "source": "figs/F4/f4-06-axial-and-equatorial.py", "function": "axial_and_equatorial", "labels": ["fig:dep-two-kinds"], "sha256": "943d0a8ce57226da96971e52b62ad6257ef6284fcc85afbfaed0f546422af781", "kind": "drawing", "alt": "Two chairs. In the first, six hydrogens stand upright, three up and three down by turns: axial. In the second, six hydrogens point outward round the ring: equatorial."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-axial-and-equatorial", "source": "figs/F4/f4-06-axial-and-equatorial.py", "function": "axial_and_equatorial", "labels": ["fig:dep-two-kinds"], "sha256": "aca281efa2295297f28fd229edd22b31331a4a727b1701fababdfd45b9d890d6", "kind": "drawing", "alt": "Two chairs. In the first, six hydrogens stand upright, three up and three down by turns: axial. In the second, six hydrogens point outward round the ring: equatorial."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

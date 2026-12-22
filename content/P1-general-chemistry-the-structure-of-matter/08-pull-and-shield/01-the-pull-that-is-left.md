@@ -144,6 +144,31 @@ Read the results as a story. From one element to the next in a row, a proton pul
 Sodium and magnesium by the rules of Slater. The numbers in the discs count the electrons in each shell. Below, there is one box for each proton: brown boxes are hidden from the outer electron, and green ones are left. The pale strip in magnesium is the 0.35 that the second electron of the same shell hides. The discs are not to scale.
 :::
 
+The table of Slater is short enough for a few lines of code. Here they are in the language Go:
+
+```go file=examples/P1/slater/main.go region=charge
+// charge gives the protons that an outer electron still feels.
+func charge(protons int, shells []int) float64 {
+    hidden := 0.0
+    outer := len(shells) - 1
+    for n, e := range shells {
+        switch {
+        case n == outer && n == 0:
+            hidden += 0.30 * float64(e-1) // the two in 1s
+        case n == outer:
+            hidden += 0.35 * float64(e-1) // no electron hides itself
+        case n == outer-1:
+            hidden += 0.85 * float64(e)
+        default:
+            hidden += 1.00 * float64(e)
+        }
+    }
+    return float64(protons) - hidden
+}
+```
+
+The whole program is in the folder `examples/P1/slater` of the repository of this book. Use it for a question that takes some time by hand. From manganese to iron one proton is added, and the new electron goes into 3d, not into the outer shell. The shells of manganese have 2, 8, 13 and 2 electrons, and those of iron 2, 8, 14 and 2. The rules give 3.60 and 3.75. The step is 0.15 and not 0.65, because an electron one shell deeper hides 0.85 of the new proton. So the outer electrons of these two metals are held almost equally.
+
 ## Two roads, two numbers {#sec:pul-two-roads}
 
 Now compare. For sodium the first road gave 1.84 and the second 2.20. For chlorine the price of 12.97 eV gives 2.93, and the rules give 6.10. That is no small difference. @fig:pul-two-roads-zeff has all elements up to calcium. At the start of each row the two roads agree fairly well, and at its end they are far apart. Is one of them wrong?

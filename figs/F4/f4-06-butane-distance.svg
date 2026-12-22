@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.72pt" height="176.47pt" viewBox="0 0 366.72 176.47">
 <!-- figure f4-06-butane-distance from figs/F4/f4-06-butane-distance.py, function butane_distance; fig:dep-distance -->
-<metadata id="m3-figure">{"name": "f4-06-butane-distance", "source": "figs/F4/f4-06-butane-distance.py", "function": "butane_distance", "labels": ["fig:dep-distance"], "sha256": "d3ebfd2dcfd4dfbdc17a4991503e359bd330b0946a1b2d66bb21086d3088eb10", "kind": "graph", "alt": "The distance of the end carbons against the turn angle from 0 to 360 degrees. It is 2.55 angstroms at 0, 2.93 at 60, 3.85 at 180, 2.93 at 300 and 2.55 at 360. The curve is flat near its top and near its lowest points."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-butane-distance", "source": "figs/F4/f4-06-butane-distance.py", "function": "butane_distance", "labels": ["fig:dep-distance"], "sha256": "7c9806797fd7a9a284201aa0074af6ad2ac986145af45f55ad75ee2c1bc96922", "kind": "graph", "alt": "The distance of the end carbons against the turn angle from 0 to 360 degrees. It is 2.55 angstroms at 0, 2.93 at 60, 3.85 at 180, 2.93 at 300 and 2.55 at 360. The curve is flat near its top and near its lowest points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
