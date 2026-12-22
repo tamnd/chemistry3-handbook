@@ -112,7 +112,7 @@ You can now climb a ladder that began in Chapter 8. @fig:sti-water-ladder has th
 From one atom to a boiling point. Each step follows from the one below it.
 :::
 
-Oxygen lacks two electrons, so it takes two hydrogens and keeps two lone pairs. Four groups stand as a tetrahedron, so the molecule is bent. It is bent and its bonds are polar, so it has a plus side and a minus side. The plus side is hydrogen without inner electrons, and the minus side is two lone pairs, so molecules can join hands, two and two. Two bonds for each molecule are too many for the heat of a summer day to break. So there is a sea.
+Oxygen has six outer electrons and room for two more, so it makes two bonds and keeps two lone pairs. Four groups stand as a tetrahedron, so the molecule is bent. It is bent and its bonds are polar, so it has a plus side and a minus side. The plus side is hydrogen without inner electrons, and the minus side is two lone pairs, so molecules can join hands, two and two. Two bonds for each molecule are too many for the heat of a summer day to break. So there is a sea.
 
 ::: check chk:the-hydrogen-bond
 1. In which of these pure liquids are there hydrogen bonds by our rule: $\ce{CH3OH}$, $\ce{CH3F}$, $\ce{N2H4}$, $\ce{(CH3)3N}$, $\ce{H2S}$?

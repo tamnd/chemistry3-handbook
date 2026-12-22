@@ -41,7 +41,7 @@ What does the neighbour do? Look at @fig:sti-clouds-lean, and cover the right at
 Three moments of two atoms without charge. The black dot is the nucleus, and the disc is the cloud of electrons. The leans are drawn far too large. When one cloud leans, the other one leans with it, and the arrows show the pull.
 :::
 
-And if the left cloud leans to the other side? Then its negative side faces the neighbour and pushes the electrons there away. The neighbour leans to the right, and again plus faces minus. The direction of the lean does not matter. A lean by chance would push as often as it pulls if the neighbour stood still. But the neighbour follows, and so every lean ends in a pull.
+And if the left cloud leans to the other side? Then its negative side faces the neighbour and pushes the electrons there away. The neighbour leans to the right, and again plus faces minus. The direction of the lean does not matter. If the two clouds leaned without regard to each other, they would push as often as they pull. But the neighbour follows, and so every lean ends in a pull.
 
 The distance enters twice. The push of a small dipole on a cloud becomes eight times weaker at twice the distance. So the neighbour leans eight times less. Then this lean must act back over the same distance, and that costs a factor of eight once more. The energy falls by $8 \times 8 = 64 = 2^6$. This is where the sixth power in @eq:sti-well comes from.
 
