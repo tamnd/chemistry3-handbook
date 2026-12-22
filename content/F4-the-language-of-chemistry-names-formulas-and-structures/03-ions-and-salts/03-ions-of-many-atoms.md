@@ -4,6 +4,8 @@ title: Ions of Many Atoms
 
 Two bottles stand on a shelf. One label says sodium hypochlorite, the other says sodium chlorate. Both salts are made of sodium, chlorine and oxygen. The first one, in much water, is the bleach of the laundry. The second one gives off oxygen when it gets hot, and with it a small fire becomes a large one. A few letters are all that stands between them on the label.
 
+One warning goes with the first bottle. Bleach must never meet another cleaner, above all not one with an acid or with ammonia, because poisonous gases form.
+
 Neither name fits the plan of Section 3.2. There is no -ide at the end, and the formula has three elements. So you need a few more words, and a way to read their endings.
 
 ## Ten ions that stay together {#sec:sal-ten}

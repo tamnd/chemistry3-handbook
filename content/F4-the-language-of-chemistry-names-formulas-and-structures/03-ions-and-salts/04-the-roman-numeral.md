@@ -52,7 +52,7 @@ Let $x$ be the oxidation number of iron. Oxygen has −2 in all three.
 
 Now you can check your prediction from the start of the chapter. In one mole of iron(II) oxide, 71.844 g, there are 55.845 g of iron. That is 77.7 percent. In one mole of iron(III) oxide, 159.687 g, there are $2 \times 55.845 = 111.690$ g, or 69.9 percent. So the dish with the *smaller* numeral holds more iron, 0.777 g against 0.699 g. A larger numeral brings more oxygen along, and oxygen has a mass too.
 
-When a salt has an ion of several atoms, you can put the whole ion into the account. In $\ce{Fe2(SO4)3}$ each sulfate has two negative charges, so $2x + 3(-2) = 0$ and $x = +3$: iron(III) sulfate. The account inside of sulfate is not needed.
+When a salt has an ion of several atoms, you can put the whole ion into the account. In $\ce{Fe2(SO4)3}$ each sulfate has two negative charges, so $2x + 3(-2) = 0$ and $x = +3$: iron(III) sulfate. The account inside of sulfate is not needed. @fig:sal-permanganate-account goes the other way and opens a group: potassium permanganate, atom by atom.
 
 ::: figure fig:sal-permanganate-account {fig=f4-03-permanganate-account width=1 interactive=charge-finder}
 The account of potassium permanganate, $\ce{KMnO4}$, as two rows of bars. Potassium and oxygen are known, and manganese must fill the rest of the upper row. In the moving figure you choose other formulas.
