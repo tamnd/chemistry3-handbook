@@ -96,3 +96,10 @@ Water at 25 °C, three times. The glass shows nothing. The molecule wanders. The
 ::: remark rem:uni-digits (How many digits?)
 Nothing in this chapter says how many digits of a result are worth writing. We keep enough of them that you can check our steps. The rule comes in @sec:digits-follow-the-doubt.
 :::
+
+::: check chk:read-the-head
+1. The head of a column is $\eta/(\text{µPa s})$, and in a cell stands 890.0. What is $\eta$ in Pa s?
+2. A head says $10^3\,c/(\mathrm{mol/L})$, and a cell has 2.5. What is $c$?
+3. You have $c = 0.00042$ mol/L and want a 4.2 in the cell. Which two heads can you write, one with the power beside the $c$ and one with the power beside the unit?
+4. How many cubic micrometres are in a cubic millimetre?
+:::

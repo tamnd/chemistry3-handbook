@@ -113,3 +113,10 @@ One energy on four scales. Three of them grow together: kilojoules per mole, ele
 :::
 
 Spectra use waves per centimetre, the *wavenumber* $\tilde\nu = 1/\lambda$. One electronvolt for each molecule is 96.485 kJ/mol, or 8,065.5 waves per centimetre. You will not need the four numbers by heart. You need to know that the first two scales differ by a factor equal to one, and that the last two need the law of Planck.
+
+::: check chk:factors-equal-to-one
+1. A pressure is 2.50 bar. Change it to torr with one factor that is equal to one.
+2. A speed is 340 m/s. Write the chain that changes it to km/h, and strike the units.
+3. Somebody changes 5.0 kJ to calories and gets 21 kcal. Which way up did the factor stand, and what is the right result?
+4. Which of these factors are equal to one: 1000 g / 1 kg, 44.01 g / 1 mol for $\ce{CO2}$, 60 s / 1 min, 1.2 g / 1 mL for a salt solution?
+:::
