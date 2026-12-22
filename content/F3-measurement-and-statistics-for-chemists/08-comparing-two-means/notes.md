@@ -14,7 +14,7 @@ The wrong names of the drugs have a history of their own. Ronald Fisher copied S
 
 ## One open question
 
-Why do the four fillings from nitric oxide scatter by 1.8 mg, when all the others scatter by a few tenths? It was the same man and the same globe. Was a rest of another gas in some of them, and which one? Rayleigh gives the dates and the masses, but we do not know of anybody who has made nitrogen in his way again and looked into it with a modern instrument.
+Why do the four fillings from nitric oxide scatter by 1.8 mg, when the other groups without electricity scatter by a few tenths? It was the same man and the same globe. Was a rest of another gas in some of them, and which one? Rayleigh gives the dates and the masses, but we do not know of anybody who has made nitrogen in his way again and looked into it with a modern instrument.
 
 ## Where it goes
 

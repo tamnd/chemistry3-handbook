@@ -50,6 +50,7 @@ Do your own work first.
 The table is a lesson in itself. The largest $t$, in (d), has the largest $P$, because two readings in each group leave almost no degrees of freedom. Its range goes from $-3$ to $+6$ mg, so (d) tells us nothing. And (b) is below 0.05. Would you print it?
 
 - **The smallest of four.** If nothing were there and the four tests knew nothing of each other, one or more of them would fall below 0.05 in $1 - 0.95^4 = 0.19$, or 19 of 100 cases (@sec:two-twenty-tests). A safer limit for each of the four is $0.05/4 = 0.0125$, and 0.04 does not reach it. So (b) is a hint. It is also a small thing: 0.2 mg beside 10.6.
+- **Two names for one question.** All five fillings with hot copper are the five of 1892, and all four with hot iron are from the winter of 1893. So (b) cannot tell the metal from the year, and (a) and (b) share five readings. Another way to calculate does not help here. Only new fillings would, with both metals in one winter.
 - **1 January.** The filling has 2.31163 g. It lies 1.5 mg above the mean of the seven, and this is 11 of their $s$. @fig:two-data-doubtful-filling shows it. The mean of all the air moves only from 2.31012 to 2.31023 g when you take it in, but $s$ goes from 0.21 to 0.45 mg.
 
 ::: figure fig:two-data-doubtful-filling {fig=f3-08-data-doubtful-filling width=1}
@@ -59,7 +60,7 @@ All fourteen fillings with nitrogen from air. The open circle is the filling of 
 - **All of them.** With all 24 the gap is 10.52 mg, $u = 0.43$ mg and $t = 24.3$. Without 1 January it is 10.41 mg, $u = 0.42$ mg and $t = 24.8$.
 - **The cards.** Only one of the 6435 hands reaches the gap, and it is Rayleigh's own. So of a hundred readers who deal a thousand times, about 14 see a hit, and the others see none. A thousand deals without a hit do not say that $P$ is zero. They say that it is below about 0.003.
 
-Whichever fillings you take, the gap stays between 10.4 and 10.8 mg. This is a better answer to the reader than any single $P$. A result that lives through all the reasonable choices does not hang on one of them.
+In all these choices the gap stays between 10.4 and 10.7 mg. This is a better answer to the reader than any single $P$. A result that lives through all the reasonable choices does not hang on one of them.
 
 ## Go on
 

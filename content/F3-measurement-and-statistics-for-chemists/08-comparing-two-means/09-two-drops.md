@@ -40,7 +40,7 @@ Read this first. The lab uses only water, but water, a scale and a syringe can e
 | Clock that shows seconds, a coin | the coin decides the order in each pair |
 | Paper, pencil | a table with ten rows: order, slow, fast, remarks |
 
-Switch the scale on and wait five minutes. Practise both speeds over the glass until you can keep them. The tip stays at one height above the cup, a hand's width, and it points straight down.
+Switch the scale on and wait five minutes. Practise both speeds over the glass until you can keep them. The tip stays at one height, a little below the rim of the cup, and it points straight down. It must not touch the cup.
 
 **One half of a pair.** @fig:two-lab-drops has the picture.
 

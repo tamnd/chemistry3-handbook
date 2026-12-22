@@ -36,7 +36,7 @@ title: Solutions
 1. Eight pairs. Each coin is on both balances, so its mass drops out of the difference. There are eight differences with one mean, and $\nu = 7$.
 2. The mean is 0.40 mg, $s = 0.179$ mg, $u = 0.179/\sqrt{6} = 0.073$ mg and $t = 5.5$. In the row for 5 this lies between 4.03 and 5.89, so $P$ is between 0.01 and 0.002.
 3. Six coins that all show the same side: $2/2^6 = 1/32$, or 0.03. The count of signs forgets how large the differences are, so it is less sharp here.
-4. The scatter between the partners is as large as that of one measurement. Then $s_p^2 + s_e^2 = 2 s_e^2$, and the pairing takes away as much as the second error adds. You have gained nothing, and you have lost degrees of freedom.
+4. That the pairs differ from each other as much as one measurement scatters: $s_p^2 + s_e^2 = 2 s_e^2$, so $s_p = s_e$. Two groups of $N$ have $u^2 = 4 s_e^2/N$, and $N$ pairs have $u^2 = 2 s_e^2/N$. The pairing has made $u$ smaller by a factor of 1.4, as twice the readings would do. It gains nothing when $s_p = 0$, and then the differences scatter 1.4 times as much as each list.
 :::
 
 ::: answer chk:what-the-chance-does-not-say
