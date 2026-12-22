@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.57pt" height="103.53pt" viewBox="0 0 284.57 103.53">
 <!-- figure f3-12-table-changes from figs/F3/f3-12-table-changes.py, function table_changes; fig:awt-table-changes -->
-<metadata id="m3-figure">{"name": "f3-12-table-changes", "source": "figs/F3/f3-12-table-changes.py", "function": "table_changes", "labels": ["fig:awt-table-changes"], "sha256": "ecc80009b66366bfeb3799ac7b151aad787dd5a8b94fb8a342185a1f285580b4", "kind": "graph", "alt": "Five bars of equal length, one for the interval of today of hydrogen, carbon, chlorine, argon and lead. On each a short dark block shows the older entry with its plus and minus: half of the bar for hydrogen, most of it for carbon, a third for chlorine, a thin line for argon and a ninth for lead."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-table-changes", "source": "figs/F3/f3-12-table-changes.py", "function": "table_changes", "labels": ["fig:awt-table-changes"], "sha256": "5d75adce8f2f01f2a24e04f3dacf7543784b4bd30bfb0682bb6773a3b0f2a5ed", "kind": "graph", "alt": "Five bars of equal length, one for the interval of today of hydrogen, carbon, chlorine, argon and lead. On each a short dark block shows the older entry with its plus and minus: half of the bar for hydrogen, most of it for carbon, a third for chlorine, a thin line for argon and a ninth for lead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

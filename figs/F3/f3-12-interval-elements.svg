@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.9pt" height="179.53pt" viewBox="0 0 328.9 179.53">
 <!-- figure f3-12-interval-elements from figs/F3/f3-12-interval-elements.py, function interval_elements; fig:awt-interval-elements -->
-<metadata id="m3-figure">{"name": "f3-12-interval-elements", "source": "figs/F3/f3-12-interval-elements.py", "function": "interval_elements", "labels": ["fig:awt-interval-elements"], "sha256": "09e5dd2eb485d195e79ee3f94b34a86dcd023a996cc7a9534074f1b59d9fce57", "kind": "periodic-table", "alt": "The periodic table. Fourteen elements are violet, and their atomic weight is an interval: hydrogen, lithium, boron, carbon, nitrogen, oxygen, magnesium, silicon, sulfur, chlorine, argon, bromine, thallium and lead. Seventy elements are pale blue, with one number. The others are white."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-interval-elements", "source": "figs/F3/f3-12-interval-elements.py", "function": "interval_elements", "labels": ["fig:awt-interval-elements"], "sha256": "dbebe0e48bfd18d5f4aa04a2ecf3c9462b242afb7c5719b6036d6c894b931d60", "kind": "periodic-table", "alt": "The periodic table. Fourteen elements are violet, and their atomic weight is an interval: hydrogen, lithium, boron, carbon, nitrogen, oxygen, magnesium, silicon, sulfur, chlorine, argon, bromine, thallium and lead. Seventy elements are pale blue, with one number. The others are white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -19,7 +19,7 @@ So today the box has two numbers, [1.00784, 1.00811]. They are the ends of the r
 ::: definition def:awt-standard (What the table promises) {lean="none: a convention for a table, with nothing to prove"}
 The **standard atomic weight** of an element belongs to all its *normal materials* and not to one sample. When it is an interval, it says: take a normal material, and the atomic weight of the element in it lies between these two ends.
 
-It is not the uncertainty of a measurement. It has no best value in the middle. And it does not speak of materials that were changed on purpose or by a rare accident of nature.
+It is not the uncertainty of a measurement. It has no best value in the middle. And it makes no promise for materials that were changed on purpose or by a rare accident of nature.
 :::
 
 What is normal? The commission that makes the table has a sentence for it. A normal material comes from the Earth and "is a reasonably possible source for this element or its compounds in commerce, for industry or science". It is not studied for "some extraordinary anomaly". And its isotopes were not changed much "in a geologically brief period" [@possolo2015, example E33]. Sea water is normal, and so are the juice and the gas in the cylinder. Heavy water from a factory is not. No table can protect you from a bottle that somebody has sorted atom by atom.

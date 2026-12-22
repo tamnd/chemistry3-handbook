@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.68pt" height="141.41pt" viewBox="0 0 369.68 141.41">
 <!-- figure f3-12-ratio-against-a-standard from figs/F3/f3-12-ratio-against-a-standard.py, function ratio_against_a_standard; fig:awt-ratio-against-a-standard -->
-<metadata id="m3-figure">{"name": "f3-12-ratio-against-a-standard", "source": "figs/F3/f3-12-ratio-against-a-standard.py", "function": "ratio_against_a_standard", "labels": ["fig:awt-ratio-against-a-standard"], "sha256": "2bc62419b363748deacfad4d502fab4a666319a9c575c2a8f2abcdf8b922c0cb", "kind": "drawing", "alt": "Two rows. A glass of juice with the ratio 158.28 and a glass of standard water with 155.76 go into the same box, a machine that shows 1.088 times too much. The readings are 172.20 and 169.45. On the right the two quotients, of the readings and of the true ratios, are both 1.0162."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-ratio-against-a-standard", "source": "figs/F3/f3-12-ratio-against-a-standard.py", "function": "ratio_against_a_standard", "labels": ["fig:awt-ratio-against-a-standard"], "sha256": "7d6c130e08c6c70fb0507d0ae20534290a218a0887ae2b45c5c61dd71ba8d474", "kind": "drawing", "alt": "Two rows. A glass of juice with the ratio 158.28 and a glass of standard water with 155.76 go into the same box, a machine that shows 1.088 times too much. The readings are 172.20 and 169.45. On the right the two quotients, of the readings and of the true ratios, are both 1.0162."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
