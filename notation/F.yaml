@@ -430,6 +430,12 @@ symbols:
     concept: air-change
     volume: F2/03-eyes-hands-and-air
     local: true
+  - latex: R_\mathrm{f}
+    macro: ""
+    meaning: "retention factor: the way of the middle of a spot divided by the way of the front, from 0 to 1, with two digits"
+    concept: retention-factor
+    volume: F2/09-following-a-reaction
+    local: true
 
   # F3 Measurement and Statistics for Chemists
   - latex: x
