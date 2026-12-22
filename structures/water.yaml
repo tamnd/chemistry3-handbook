@@ -1,0 +1,6 @@
+id: water
+name: water
+vi: nước
+formula: H2O
+smiles: "O"
+layout: {by: hand, xy: [[0, 0]]}

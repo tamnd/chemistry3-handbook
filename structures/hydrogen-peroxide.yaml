@@ -1,0 +1,6 @@
+id: hydrogen-peroxide
+name: hydrogen peroxide
+vi: hydrogen peroxide
+formula: H2O2
+smiles: "OO"
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
