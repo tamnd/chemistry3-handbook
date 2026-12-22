@@ -47,7 +47,7 @@ title: Solutions
 ## First steps
 
 ::: answer exr:sti-who-can
-Mixtures 1, 3 and 4: yes, yes, no. Mixture 2: no. Of the pure substances ammonia and water can do it.
+Mixtures 1 and 3: yes. Mixtures 2 and 4: no. Of the pure substances ammonia and water can do it.
 :::
 
 ::: solution exr:sti-who-can
