@@ -23,7 +23,7 @@ chbFigure("letter-reader", (function () {
       return { angle: off, say: off <= BEHIND ? (c ? "back-r" : "back-s") : off >= 180 - BEHIND ? (c ? "front-s" : "front-r") : "side" };
     },
     draw: function (v, m, t) {
-      var p = look(v), vi = t.lang === "vi", s = 72, o = [130, 108], all = [], model = MODELS[v.pick - 1], back = m.say.slice(0, 4) === "back";
+      var p = look(v), vi = t.lang === "vi", s = 72, o = [130, 115], all = [], model = MODELS[v.pick - 1], back = m.say.slice(0, 4) === "back";
       all.push({ z: 0, svg: '<circle class="atom" cx="' + o[0] + '" cy="' + o[1] + '" r="15" fill="#43474D"/><text x="' + o[0] + '" y="' + (o[1] + 4.5) + '" text-anchor="middle" font-size="13" fill="#FFFFFF">C</text>' });
       p.forEach(function (q, i) {
         var x = o[0] + s * q[0], y = o[1] - s * q[1];
