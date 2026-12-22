@@ -10,6 +10,16 @@
   dim: N L^-3
   unit: mol/m^3
   home: P2
+- symbol: f
+  name: dilution factor
+  dim: 1
+  unit: 1
+  home: P2/02-a-kitchen-of-solutions
+- symbol: s
+  name: number of dilution steps
+  dim: 1
+  unit: 1
+  home: P2/02-a-kitchen-of-solutions
 - symbol: \xi
   name: extent of reaction
   dim: N

@@ -19,3 +19,11 @@ title: Solutions
 4. Smaller. The amount is one mole, but the solution takes a little more room than the litre of water.
 5. $n = \qty{1.000}{g}/\qty{176.12}{g/mol} = \qty{0.005678}{mol}$, and in \qty{0.100}{L} this is $c = \qty{0.0568}{mol/L}$. Chapter 6 uses this stock for its clock.
 :::
+
+::: answer chk:dilution
+1. $V_1 = c_2V_2/c_1 = 0.10 \times \qty{50}{mL}/0.88 = \qty{5.7}{mL}$. Fill up to 50 mL.
+2. Three. The final volume is four cups.
+3. Both are one tenth. The glasses have the same volume, so amount and concentration go together here.
+4. Ten, because $2^{10} = 1024$.
+5. Glass 4 and all later ones have too little dye. Glass 3 itself keeps too much. Glasses 1 and 2 are right.
+:::

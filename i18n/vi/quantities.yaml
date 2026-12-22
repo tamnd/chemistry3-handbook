@@ -33,6 +33,8 @@ speed of a particle: tốc độ của một hạt
 
 amount concentration: nồng độ mol
 amount concentration at the start: nồng độ mol ban đầu
+dilution factor: hệ số pha loãng
+number of dilution steps: số bước pha loãng
 extent of reaction: độ tiến triển của phản ứng
 heat: nhiệt lượng
 heat capacity at constant pressure: nhiệt dung đẳng áp
