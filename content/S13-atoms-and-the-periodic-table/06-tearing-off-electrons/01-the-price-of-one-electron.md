@@ -37,7 +37,7 @@ Lift a stone, and you pay energy at each step upward. It is the same with an ele
 The energy that is paid on the way out. The curve is computed for one electron and one plus charge, with a start that fits the price of sodium. A real electron has no starting point like this one.
 :::
 
-The curve only climbs. This is true for each atom that was ever measured. No element in the list lets its first electron go for nothing. The cheapest one is caesium, and it asks for 3.89 eV [@kramida2024].
+The curve only climbs. This is true for each atom that was ever measured. No element in the list lets its first electron go for nothing. Even the cheapest one of all asks for 3.89 eV [@kramida2024].
 
 ::: misconception mis:tea-gives-it-away (Sodium gives its electron away, and energy comes out)
 *"Sodium has one electron too many. It is glad to lose it, and this sets energy free."* The measurement says the opposite. A sodium atom by itself keeps its electron for as long as you like. Somebody has to pay 5.139 eV first.

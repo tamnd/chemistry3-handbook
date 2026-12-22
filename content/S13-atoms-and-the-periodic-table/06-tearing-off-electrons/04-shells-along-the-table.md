@@ -73,9 +73,13 @@ Both have the shells 2, 8. The next electron costs 21.6 eV from neon and 47.3 eV
 ::: misconception mis:tea-full-shell (An atom gives electrons away to get a full shell)
 *"Sodium loses its electron because it wants a full shell."* In several studies many students gave full shells as the reason, and so did future teachers [@taber2003; @tan2009].
 
-Look at the bill. After the loss the shell is full, and still 5.139 eV had to be paid. Magnesium is a harder test. From $\ce{Mg+}$ to $\ce{Mg^2+}$ the last outer electron goes, and a full shell is left. If a full shell were a reward, this step should be cheap. It costs 15.0 eV, twice as much as the first step.
+Look at the bill in @fig:tea-misconception-wants-eight. After the loss the shell is full, and still 5.139 eV had to be paid. Magnesium is a harder test. From $\ce{Mg+}$ to $\ce{Mg^2+}$ the last outer electron goes, and a full shell is left. If a full shell were a reward, this step should be cheap. It costs 15.0 eV, twice as much as the first step.
 
 "Full" is a fact about a count. The reason is in the three questions of @sec:tea-three-questions: the plus, the distance, and the electrons between.
+:::
+
+::: figure fig:tea-misconception-wants-eight {fig=s13-06-misconception-wants-eight width=1}
+The step to a full shell has a price. In a glass tube it is the light that pays.
 :::
 
 You may still use the word "full". Say it as you say it of a bus: there is no seat left, so the next one has to wait for another bus. The bus does not want anything.
