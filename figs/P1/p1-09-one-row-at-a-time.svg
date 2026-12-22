@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="84.08pt" viewBox="0 0 378.07 84.08">
 <!-- figure p1-09-one-row-at-a-time from figs/P1/p1-09-one-row-at-a-time.py, function one_row_at_a_time; fig:bon-one-row-at-a-time -->
-<metadata id="m3-figure">{"name": "p1-09-one-row-at-a-time", "source": "figs/P1/p1-09-one-row-at-a-time.py", "function": "one_row_at_a_time", "labels": ["fig:bon-one-row-at-a-time"], "sha256": "c24af04df0119751b490583163462aa900711e93d90c95f9bc63e1cca1e83e37", "kind": "crystal", "alt": "Six rows of copper atoms in three moments. First: the whole piece, with an arrow to the right at its upper half. Second: the three upper rows have moved by one atom on the left side only. In the middle a few atoms of the two rows that touch do not fit on each other, and they are marked. Third: the whole upper half has moved by one atom, and the pattern is the same as at the start."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-one-row-at-a-time", "source": "figs/P1/p1-09-one-row-at-a-time.py", "function": "one_row_at_a_time", "labels": ["fig:bon-one-row-at-a-time"], "sha256": "128eb688effe04c74f7b4f472a76d2191c9b3e9656f30bb17d11472d8b3bbd1e", "kind": "crystal", "alt": "Six rows of copper atoms in three moments. First: the whole piece, with an arrow to the right at its upper half. Second: the three upper rows have moved by one atom on the left side only. In the middle a few atoms of the two rows that touch do not fit on each other, and they are marked. Third: the whole upper half has moved by one atom, and the pattern is the same as at the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

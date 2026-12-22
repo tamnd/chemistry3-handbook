@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.88pt" height="222.55pt" viewBox="0 0 378.88 222.55">
 <!-- figure p1-09-valley-of-two-atoms from figs/P1/p1-09-valley-of-two-atoms.py, function valley; fig:bon-valley-of-two-atoms -->
-<metadata id="m3-figure">{"name": "p1-09-valley-of-two-atoms", "source": "figs/P1/p1-09-valley-of-two-atoms.py", "function": "valley", "labels": ["fig:bon-valley-of-two-atoms"], "sha256": "d96fccc70d7e18f52c97ebae4a13731d1b83c20bd2b5828159eb3f6c31370b39", "kind": "graph", "alt": "A curve of energy against the distance of two hydrogen nuclei, from 0 to 340 pm. It comes down a steep wall on the left, has its lowest point, minus 458 kJ/mol, at 74 pm, and rises to zero on the right. Dots mark 50, 74 and 200 pm, each with a picture of the two atoms. An arrow from each dot up to zero gives the energy that parts the pair from there: 274, 458 and 58 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-valley-of-two-atoms", "source": "figs/P1/p1-09-valley-of-two-atoms.py", "function": "valley", "labels": ["fig:bon-valley-of-two-atoms"], "sha256": "550665dd9a615fe82fa60621658403bb8f9377109a2d8df5494e0f25dfe12766", "kind": "graph", "alt": "A curve of energy against the distance of two hydrogen nuclei, from 0 to 340 pm. It comes down a steep wall on the left, has its lowest point, minus 458 kJ/mol, at 74 pm, and rises to zero on the right. Dots mark 50, 74 and 200 pm, each with a picture of the two atoms. An arrow from each dot up to zero gives the energy that parts the pair from there: 274, 458 and 58 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

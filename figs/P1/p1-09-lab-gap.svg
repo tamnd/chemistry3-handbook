@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.77pt" height="208.37pt" viewBox="0 0 370.77 208.37">
 <!-- figure p1-09-lab-gap from figs/P1/p1-09-lab-gap.py, function lab_gap; fig:bon-lab-gap -->
-<metadata id="m3-figure">{"name": "p1-09-lab-gap", "source": "figs/P1/p1-09-lab-gap.py", "function": "lab_gap", "labels": ["fig:bon-lab-gap"], "sha256": "c8f7d9215ff34ae94b7016662cf0dceaf471e9cf7351774f0eb240c1435c404d", "kind": "graph", "alt": "A graph of the band gap from 0 to 14 electronvolts against the higher of two electronegativities from 0.6 to 4. Six metals lie at zero, from caesium at 0.77 to aluminium at 1.64. From silicon at 1.98 on the points climb, over diamond at 5.5 and salt at 9, to lithium fluoride at 13.6. Iodine lies far below the rest. A grey strip from 1.64 to 1.78 parts the metals from the others, and a dashed line stands at 2.10."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-lab-gap", "source": "figs/P1/p1-09-lab-gap.py", "function": "lab_gap", "labels": ["fig:bon-lab-gap"], "sha256": "275222eba418849b34c7d3d76528088e13dbd71dbd87e8f92026ea4adc6ba1b2", "kind": "graph", "alt": "A graph of the band gap from 0 to 14 electronvolts against the higher of two electronegativities from 0.6 to 4. Six metals lie at zero, from caesium at 0.77 to aluminium at 1.64. From silicon at 1.98 on the points climb, over diamond at 5.5 and salt at 9, to lithium fluoride at 13.6. Iodine lies far below the rest. A grey strip from 1.64 to 1.78 parts the metals from the others, and a dashed line stands at 2.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
