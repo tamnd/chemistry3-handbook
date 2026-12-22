@@ -76,9 +76,9 @@ For a value that follows the bell (@mod:sca-bell) and lies $z$ standard deviatio
 | 2.5 | 98.76 | 1.24 | 81 |
 | 3 | 99.73 | 0.27 | 370 |
 | 3.5 | 99.953 | 0.047 | 2149 |
-| 4 | 99.9937 | 0.0063 | 15787 |
+| 4 | 99.9937 | 0.0063 | 15,787 |
 
-These shares agree with Table A-1 of the same handbook [@natrella1963]. The last rows are a promise of the model and not of your balance. Real crowds have more far readings than the bell, because now and then something goes wrong.
+Up to $z = 3$ these shares agree with Table A-1 of the same handbook [@natrella1963]. The printed table ends at 3.49, so the last two rows are only computed. The last rows are a promise of the model and not of your balance. Real crowds have more far readings than the bell, because now and then something goes wrong.
 
 ## The symbols of the volume
 

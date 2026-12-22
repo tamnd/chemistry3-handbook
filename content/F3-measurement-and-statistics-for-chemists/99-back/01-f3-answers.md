@@ -6,7 +6,7 @@ These are the answers to the twelve questions of @sec:f3-are-you-ready. The answ
 
 1. Chlorine, because the number of protons names the element. The mass number is $17 + 18 = 35$.
 2. $(76 \times 35 + 24 \times 37)/100 = 35.48$. No single atom has this mass. The value for chlorine in the table is 35.45, because the masses and the shares there are not rounded.
-3. 50 000. One grain has 0.020 g, and 1000 g divided by 0.020 g is 50 000. Would another hundred grains give the same? Chapter 3 begins there.
+3. 50,000. One grain has 0.020 g, and 1000 g divided by 0.020 g is 50,000. Would another hundred grains give the same? Chapter 3 begins there.
 4. $\qty{45}{g} / \qty{18.0}{g/mol} = \qty{2.5}{mol}$.
 5. $\qty{0.500}{L} \times \qty{0.200}{mol/L} = \qty{0.100}{mol}$, and that is 5.84 g.
 6. By 3.4 percent. At a constant volume the pressure goes with the temperature in kelvin, and $303/293 = 1.034$.
