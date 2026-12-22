@@ -19,7 +19,7 @@ func TestOutput(t *testing.T) {
 	if err := run([]string{"-out", dir}, io.Discard); err != nil {
 		t.Fatal(err)
 	}
-	for _, name := range []string{"arrhenius.csv", "decay.csv", "orders.csv", "speeds.csv", "summary.json"} {
+	for _, name := range []string{"arrhenius.csv", "decay.csv", "orders.csv", "small-box.csv", "speeds.csv", "summary.json"} {
 		got, err := os.ReadFile(filepath.Join(dir, name))
 		if err != nil {
 			t.Fatal(err)
