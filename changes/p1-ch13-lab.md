@@ -1,0 +1,1 @@
+- Added: P1, chapter 13, the home lab with books on a syringe, at most 2 kg, with three figures. The plan has the new loads.
