@@ -25,7 +25,7 @@ What about the energy? @fig:lew-length-and-price has both numbers for carbon.
 Two carbon atoms with $n$ shared pairs, one, two and three. Left, the length [@nistgeometry2022]; benzene stands at one and a half. Right, the bond energy, from the heats of formation in [@wagman1968] and the C-H bond of methane, as in Chapter 9. The dashed line is what you would get if every pair were worth the same.
 :::
 
-More pairs hold better: 331, 590 and 811 kJ/mol. But the second pair does not double the energy. It adds 259 kJ/mol to the 331 of the first one, and the third adds 221. This small difference has large results. A molecule with a double bond gains energy when it trades the second pair for two new single bonds. That is why hydrogen can be added to ethene, and why many ethene molecules can join into the long chains of a plastic bag.
+More pairs hold better: 331, 590 and 811 kJ/mol. But the second pair does not double the energy. It adds 259 kJ/mol to the 331 of the first one, and the third adds 221. This small difference has large results. A molecule with a double bond gives off energy when it trades the second pair for two new single bonds. That is why hydrogen can be added to ethene, and why many ethene molecules can join into the long chains of a plastic bag.
 
 Carbon is not a model for all, though. The single bond in hydrazine, $\ce{N2H4}$, is worth about 160 kJ/mol, and the triple bond in $\ce{N2}$ has 945 kJ/mol, nearly six times as much [@linstrom2026; @cox1989]. So with nitrogen the later pairs are the good ones, and the count of the pairs does not tell you that.
 
@@ -70,7 +70,7 @@ $$ \qty{450.0}{kJ/mol} + 2 \times \qty{249.18}{kJ/mol} + \qty{305.4}{kJ/mol} = \
 *Silicon, four single bonds.* Quartz has $-910.7$ kJ/mol [@cox1989]:
 $$ \qty{450.0}{kJ/mol} + 2 \times \qty{249.18}{kJ/mol} + \qty{910.7}{kJ/mol} = \qty{1859.1}{kJ/mol}. $$
 
-*Compare.* Carbon gains 299 kJ/mol more with the double bonds. Silicon gains 605 kJ/mol more with the single ones.
+*Compare.* For carbon the double bonds give 299 kJ/mol more. For silicon the single ones give 605 kJ/mol more.
 :::
 
 ::: figure fig:lew-carbon-against-silicon {fig=p1-10-carbon-against-silicon width=1}
