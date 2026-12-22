@@ -1171,3 +1171,10 @@
     en: secondary containment
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
+- id: peroxide-former
+  term:
+    en: peroxide former
+  forms:
+    en: [peroxide former, peroxide formers]
+  home: F2/13-waste-and-storage/04-who-stands-beside-whom
+  prerequisites: [hazard]
