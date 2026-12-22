@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-06-ring-flip from figs/F4/f4-06-ring-flip.py, function ring_flip; fig:dep-ring-flip -->
-<metadata id="m3-figure">{"name": "f4-06-ring-flip", "source": "figs/F4/f4-06-ring-flip.py", "function": "ring_flip", "labels": ["fig:dep-ring-flip"], "sha256": "124620247340cd0ace3a5a9397d6e81fa80feec8ef0fe7776d18a98355f8bba7", "kind": "drawing", "alt": "Two chairs with an arrow in both directions between them. At corner 1 of the first a CH3 group is upright and up, and H is outward and down. In the second chair the CH3 at corner 1 is outward and still up, and H is upright and down."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-ring-flip", "source": "figs/F4/f4-06-ring-flip.py", "function": "ring_flip", "labels": ["fig:dep-ring-flip"], "sha256": "45b788ee2c885ce323f7a14c084eac1e16baa8c74caa2b71bb6a7fc919a1b4a8", "kind": "drawing", "alt": "Two chairs with an arrow in both directions between them. At corner 1 of the first a CH3 group is upright and up, and H is outward and down. In the second chair the CH3 at corner 1 is outward and still up, and H is upright and down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

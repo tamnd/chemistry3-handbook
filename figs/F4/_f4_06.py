@@ -454,3 +454,43 @@ def haworth(c, o, groups, size=1.05, reach=0.72, shape=SIX, oxygen=0, numbers=()
         m = p[k] + ((0.2 * s, 0.2 * t) if t else (0.34 * s, 0))
         c.text(m, words, color="mutedtext")
     return p
+
+
+# ------------------------------------------------------------------------------------------------ five models for a problem
+# Each model: the direction (in degrees) half way between the two balls in the page, those two, the front one, the back one.
+FIVE_MODELS = ((90, "CH3", "NH2", "H", "COOH", "L"), (-90, "COOH", "CH3", "NH2", "H", "D"), (180, "H", "COOH", "CH3", "NH2", "L"),
+               (0, "CH3", "NH2", "COOH", "H", "D"), (90, "H", "COOH", "NH2", "CH3", "D"))
+
+
+def model_places(middle, one, two, front, back, want):
+    """The four balls of a model in space, checked against the hand that is said."""
+    near, far = polar(middle, math.sqrt(1 / 3)), polar(middle + 90, math.sqrt(2 / 3))
+    out = {one: (*(near + far), 0.0), two: (*(near - far), 0.0), front: (*-near, math.sqrt(2 / 3)), back: (*-near, -math.sqrt(2 / 3))}
+    if sign(ALANINE, out) != (L_ALANINE if want == "L" else -L_ALANINE):
+        raise ValueError(f"the model {one}, {two}, {front}, {back} has the other hand")
+    return out
+
+
+# ------------------------------------------------------------------------------------------------ six moves of a cross
+LACTIC = ("OH", "COOH", "CH3", "H")
+UP, DOWN, LEFT, RIGHT = (0, 1, -0.6), (0, -1, -0.6), (-1, 0, 0.6), (1, 0, 0.6)
+START = ("COOH", "H", "CH3", "OH")                  # above, right, below, left: the cross of L-lactic acid
+MOVES = (("COOH", "CH3", "OH", "H"), ("OH", "COOH", "H", "CH3"), ("CH3", "OH", "COOH", "H"), ("COOH", "OH", "CH3", "H"),
+         ("H", "COOH", "OH", "CH3"), ("CH3", "H", "COOH", "OH"))
+
+
+def cross_hand(four, names=LACTIC):
+    """The hand of a cross with the groups above, right, below and left."""
+    return sign(names, dict(zip(four, (UP, RIGHT, DOWN, LEFT))))
+
+
+def exchanges(four, start=START):
+    """The smallest number of exchanges from the start to these four places: four less the number of closed rounds."""
+    left, rounds = set(range(4)), 0
+    while left:
+        k = left.pop()
+        rounds, j = rounds + 1, start.index(four[k])
+        while j != k:
+            left.discard(j)
+            j = start.index(four[j])
+    return 4 - rounds

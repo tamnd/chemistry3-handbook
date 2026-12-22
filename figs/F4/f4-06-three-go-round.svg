@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-06-three-go-round from figs/F4/f4-06-three-go-round.py, function three_go_round; fig:dep-three-round -->
-<metadata id="m3-figure">{"name": "f4-06-three-go-round", "source": "figs/F4/f4-06-three-go-round.py", "function": "three_go_round", "labels": ["fig:dep-three-round"], "sha256": "d4f579a74c810e05f6f3d609a0ca59a9c48a337a29459706d3f90b442dac1291", "kind": "drawing", "alt": "Three crosses of L-alanine with COOH above. The other three groups move round by one place each time: H, CH3 and NH2 at the right, below and at the left; then NH2, H and CH3; then CH3, NH2 and H."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-three-go-round", "source": "figs/F4/f4-06-three-go-round.py", "function": "three_go_round", "labels": ["fig:dep-three-round"], "sha256": "379cc4a4072dc72c834239cb40713815ad76a1de09effe23b81897b878f44d31", "kind": "drawing", "alt": "Three crosses of L-alanine with COOH above. The other three groups move round by one place each time: H, CH3 and NH2 at the right, below and at the left; then NH2, H and CH3; then CH3, NH2 and H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

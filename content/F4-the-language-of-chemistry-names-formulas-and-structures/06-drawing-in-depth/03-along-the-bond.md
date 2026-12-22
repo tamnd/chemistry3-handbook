@@ -48,7 +48,7 @@ You can go from the wedges to the circle without a model. Take the first drawing
 
 Do this for both carbons. The left one is in front. Its plain line points up, to twelve o'clock. Its full wedge points down and out of the page, so it goes to four o'clock, and its broken wedge goes to eight. The right carbon is the one at the back. Its plain line points down, to six o'clock, and its wedges go to two and to ten. Six hands, one every 60°: staggered.
 
-For butane the hands are not equal, because one hand at each end is a $\ce{CH3}$ group. Now it matters where the two groups stand, and the positions have names of their own. @fig:dep-names shows them. At 180° the ends are on opposite sides, and this is *anti*. At 60° they are neighbours, and this is *gauche*, the French word for left or awkward. At 0° one end hides the other.
+For butane the hands are not equal, because one hand at each end is a $\ce{CH3}$ group. Now it matters where the two groups stand, and the positions have names of their own. @fig:dep-names shows them. At 180° the ends are on opposite sides, and this is *anti*. At 60° they are neighbours, and this is *gauche*, the French word for left or awkward. At 0° one end hides the other, and this is *syn*.
 
 ::: figure fig:dep-names {fig=f4-06-four-names-of-angle width=1}
 Four positions of butane, seen along the middle bond. The two ends are in colour. From 180° on, the same pictures come back with left and right exchanged.

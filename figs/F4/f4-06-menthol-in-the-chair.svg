@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure f4-06-menthol-in-the-chair from figs/F4/f4-06-menthol-in-the-chair.py, function menthol_in_the_chair; fig:dep-menthol -->
-<metadata id="m3-figure">{"name": "f4-06-menthol-in-the-chair", "source": "figs/F4/f4-06-menthol-in-the-chair.py", "function": "menthol_in_the_chair", "labels": ["fig:dep-menthol"], "sha256": "f05310374c47065731d29b3a3b256db1868a1b3958d658b78aa03dfb6523734b", "kind": "structure", "alt": "The two chairs of menthol, C10H20O. In the first, OH, methyl and propan-2-yl all point outward, and the hydrogens beside them are upright. In the second, after the flip, all three groups are upright and crowd."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-menthol-in-the-chair", "source": "figs/F4/f4-06-menthol-in-the-chair.py", "function": "menthol_in_the_chair", "labels": ["fig:dep-menthol"], "sha256": "039dcac92932781e54d9dee36c4e5b46c678804e8df1e147d181489fd38271e4", "kind": "structure", "alt": "The two chairs of menthol, C10H20O. In the first, OH, methyl and propan-2-yl all point outward, and the hydrogens beside them are upright. In the second, after the flip, all three groups are upright and crowd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

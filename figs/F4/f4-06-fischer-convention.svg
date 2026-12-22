@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-06-fischer-convention from figs/F4/f4-06-fischer-convention.py, function fischer_convention; fig:dep-fischer-rule -->
-<metadata id="m3-figure">{"name": "f4-06-fischer-convention", "source": "figs/F4/f4-06-fischer-convention.py", "function": "fischer_convention", "labels": ["fig:dep-fischer-rule"], "sha256": "a0b70086a1484af1b0b453ae474f44c9fce0684d978cc4dad88da2c91a6a0877", "kind": "drawing", "alt": "A plain cross with COOH above, CH3 below, NH2 left and H right. Beside it the same cross with its meaning: the two lines to the sides are full wedges, and the lines up and down are broken wedges."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-fischer-convention", "source": "figs/F4/f4-06-fischer-convention.py", "function": "fischer_convention", "labels": ["fig:dep-fischer-rule"], "sha256": "29e461f8fc26a9618750743111577e4605c564b97702792f116a746c06f5b78a", "kind": "drawing", "alt": "A plain cross with COOH above, CH3 below, NH2 left and H right. Beside it the same cross with its meaning: the two lines to the sides are full wedges, and the lines up and down are broken wedges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

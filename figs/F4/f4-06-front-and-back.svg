@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="110.23pt" viewBox="0 0 386.72 110.23">
 <!-- figure f4-06-front-and-back from figs/F4/f4-06-front-and-back.py, function front_and_back; fig:dep-front-back -->
-<metadata id="m3-figure">{"name": "f4-06-front-and-back", "source": "figs/F4/f4-06-front-and-back.py", "function": "front_and_back", "labels": ["fig:dep-front-back"], "sha256": "914e59e8be24a276981de061791e090d862dae852c677d9c3aa98afc708b29bd", "kind": "drawing", "alt": "Three drawings. The front carbon is a dot where three lines meet. The back carbon is a circle with three lines that begin at its rim. Put together they are the drawing of Newman, with the front lines over the circle."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-front-and-back", "source": "figs/F4/f4-06-front-and-back.py", "function": "front_and_back", "labels": ["fig:dep-front-back"], "sha256": "bae464d62c08b4723167143a04f54ac286babeaa72d59d9929a5be9b41643c5e", "kind": "drawing", "alt": "Three drawings. The front carbon is a dot where three lines meet. The back carbon is a circle with three lines that begin at its rim. Put together they are the drawing of Newman, with the front lines over the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

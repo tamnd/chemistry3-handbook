@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure f4-06-glucose-as-ladder from figs/F4/f4-06-glucose-as-ladder.py, function glucose_as_ladder; fig:dep-ladder -->
-<metadata id="m3-figure">{"name": "f4-06-glucose-as-ladder", "source": "figs/F4/f4-06-glucose-as-ladder.py", "function": "glucose_as_ladder", "labels": ["fig:dep-ladder"], "sha256": "2a249c092ba3f3e395bdf753f3a1c1557bb781ec68fe2f767a7ed3c8ea7497a8", "kind": "structure", "alt": "The open form of D-glucose, C6H12O6. At the left the skeleton with four wedges. At the right the cross with four rungs, numbered 2 to 5 from above: OH right, left, right, right, with CHO above and CH2OH below."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-glucose-as-ladder", "source": "figs/F4/f4-06-glucose-as-ladder.py", "function": "glucose_as_ladder", "labels": ["fig:dep-ladder"], "sha256": "a997c84e03c03d0c6e0999fab9838e8630ecb34b158dec69c450753f3e3cf86c", "kind": "structure", "alt": "The open form of D-glucose, C6H12O6. At the left the skeleton with four wedges. At the right the cross with four rungs, numbered 2 to 5 from above: OH right, left, right, right, with CHO above and CH2OH below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

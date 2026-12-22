@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-06-haworth-and-chair from figs/F4/f4-06-haworth-and-chair.py, function haworth_and_chair; fig:dep-hw-chair -->
-<metadata id="m3-figure">{"name": "f4-06-haworth-and-chair", "source": "figs/F4/f4-06-haworth-and-chair.py", "function": "haworth_and_chair", "labels": ["fig:dep-hw-chair"], "sha256": "c3377f683d0c274989aafbc0b6b3a70b7861a7ff41fd83397694b03a9e2a82f0", "kind": "structure", "alt": "Beta-D-glucose, C6H12O6, twice. As the ring of Haworth: OH up, down, up, down at carbons 1 to 4 and CH2OH up at carbon 5. As a chair with the same words up and down: all five large groups point outward."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-haworth-and-chair", "source": "figs/F4/f4-06-haworth-and-chair.py", "function": "haworth_and_chair", "labels": ["fig:dep-hw-chair"], "sha256": "de8c7ab3047c93838a0b5758f9befdca0beab090e480d118dcab5cb309935a3e", "kind": "structure", "alt": "Beta-D-glucose, C6H12O6, twice. As the ring of Haworth: OH up, down, up, down at carbons 1 to 4 and CH2OH up at carbon 5. As a chair with the same words up and down: all five large groups point outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

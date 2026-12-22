@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-06-four-names-of-angle from figs/F4/f4-06-four-names-of-angle.py, function four_names_of_angle; fig:dep-names -->
-<metadata id="m3-figure">{"name": "f4-06-four-names-of-angle", "source": "figs/F4/f4-06-four-names-of-angle.py", "function": "four_names_of_angle", "labels": ["fig:dep-names"], "sha256": "b47b29338c25b24f904ce00e81c93f0334cf7546d46a8d391e4dc38da704111c", "kind": "drawing", "alt": "Four circles for butane. At 0 degrees the two CH3 groups are one behind the other: eclipsed, syn. At 60 degrees they are neighbours: staggered, gauche. At 120 degrees a CH3 covers an H: eclipsed. At 180 degrees they are opposite: staggered, anti."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-four-names-of-angle", "source": "figs/F4/f4-06-four-names-of-angle.py", "function": "four_names_of_angle", "labels": ["fig:dep-names"], "sha256": "3c6f7a8801277bbb7f977f6364bdc08cd0c43e6740602a9f0b3e153367003006", "kind": "drawing", "alt": "Four circles for butane. At 0 degrees the two CH3 groups are one behind the other: eclipsed, syn. At 60 degrees they are neighbours: staggered, gauche. At 120 degrees a CH3 covers an H: eclipsed. At 180 degrees they are opposite: staggered, anti."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

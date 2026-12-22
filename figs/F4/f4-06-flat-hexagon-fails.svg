@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure f4-06-flat-hexagon-fails from figs/F4/f4-06-flat-hexagon-fails.py, function flat_hexagon_fails; fig:dep-flat-ring -->
-<metadata id="m3-figure">{"name": "f4-06-flat-hexagon-fails", "source": "figs/F4/f4-06-flat-hexagon-fails.py", "function": "flat_hexagon_fails", "labels": ["fig:dep-flat-ring"], "sha256": "70d6baad5b0974375fba4ac63d2f64c91bcfd5af69f2df717ba0a11699e845dc", "kind": "drawing", "alt": "At the left a flat hexagon with the angle 120 degrees at one corner. In the middle two bonds of a carbon with the angle 109.5 degrees. At the right the view along one bond of the flat ring: the two neighbours in the ring are one behind the other, and so are the hydrogens."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-flat-hexagon-fails", "source": "figs/F4/f4-06-flat-hexagon-fails.py", "function": "flat_hexagon_fails", "labels": ["fig:dep-flat-ring"], "sha256": "e5a6156f8af6d2d02decda0183e89cdbd5340382dc44a6f9c61672ecec3cad14", "kind": "drawing", "alt": "At the left a flat hexagon with the angle 120 degrees at one corner. In the middle two bonds of a carbon with the angle 109.5 degrees. At the right the view along one bond of the flat ring: the two neighbours in the ring are one behind the other, and so are the hydrogens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
