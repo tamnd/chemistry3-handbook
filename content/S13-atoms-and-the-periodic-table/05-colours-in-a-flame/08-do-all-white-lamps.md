@@ -22,10 +22,10 @@ Read this box to its end before the first step. No chemical is used here, so the
 - **No lamp from near.** Stay two metres away. Choose lamps with a white cover. Do not look into a bare LED or into the small white lamp on the back of a phone.
 - **Lamps stay closed.** Nobody opens a lamp or touches a socket. A lamp with a hot wire burns your fingers. Take no fluorescent tube and no old energy saving lamp, because a broken one lets out mercury.
 - **No flame.** The box is paper, so no candle belongs to this lab.
-- **Cutting.** An adult cuts all holes in the box.
+- **Cutting.** An adult cuts all holes in the box, on a board and away from the hand that holds it. Then the adult puts the knife away.
 - **A disc only if you have no film, and only whole.** Nobody cuts, breaks or peels it, because its pieces have edges like a knife. A disc with a crack is not used.
 - **The street lamp.** Look at it from inside, through a closed window.
-- **Afterwards:** keep the box and the film. Nothing goes down the sink.
+- **Afterwards:** write on the box: *Never at the Sun, never at a laser.* Keep the box and the film where small children cannot reach them. Nothing goes down the sink.
 - **If something goes wrong:** press a clean cloth on a cut. If an eye still sees spots after some minutes, a doctor must look at it. Write the emergency number of your country here before you start: ______
 
 :::
@@ -51,11 +51,12 @@ The box and its slit wall. The lengths are to scale, but the slit is drawn too w
 
 **The measurement.**
 
-1. Leave one weak lamp on behind you. It lights the scale.
+1. Leave one weak LED lamp on behind you, an arm's length away. It lights the scale.
 2. Point the slit at the first lamp, from two metres away. Look through the film. The colours stand on the right, under the scale.
-3. Give each colour of the table a mark from 0 to 3. The mark 0 is dark, and 3 is the brightest part of this lamp.
-4. Do the same with the other lamps. Look at the screen when it shows an empty white page.
-5. Is there a yellow street lamp far down your street? Look at it from inside.
+3. If you have a phone, hold its camera at the film and take a picture. The light on the phone stays off.
+4. Give each colour of the table a mark from 0 to 3. The mark 0 is dark, and 3 is the brightest part of this lamp.
+5. Do the same with the other lamps. Look at the screen when it shows an empty white page.
+6. Is there a yellow street lamp far down your street? Look at it from inside.
 
 | Colour | Place on the scale | Lamp 1 | Lamp 2 | Screen | Street lamp |
 | -------------- | ---------- | ------ | ------ | ------ | ------ |
@@ -97,7 +98,7 @@ The lamp with a hot wire has all colours and no gap. The white LED lamp has a st
 - **The colours stand above the slit.** The film is turned by a quarter. Turn it.
 - **The colours run into each other.** The slit is too wide.
 - **The red is off the scale.** The film has 1000 lines in a millimetre. Take one with 500.
-- **The scale is dark.** Bring the weak lamp a little closer behind you.
+- **The scale is dark.** Bring the weak LED lamp a little closer, but do not let it touch you or the box.
 
 What do your marks *not* tell? They say how bright a colour looks to you, and your eye is best in the green. An instrument would give other heights. The gap in the blue green stays a gap.
 

@@ -13,12 +13,13 @@ title: Five flames and a spectroscope
 ::: safety {ghs=GHS05,GHS07,GHS09}
 
 - **Hazard:** a gas flame, hot sticks and hot grains that can jump out of the flame.
-- **Hazard:** the salts. Those of copper and lithium are harmful if swallowed. Copper chloride can damage the eyes for good, and in rivers and lakes it kills small living things. Calcium chloride irritates the eyes [@pubchem2026].
+- **Hazard:** the salts. Those of copper and lithium are harmful if swallowed. Copper chloride and strontium chloride can damage the eyes for good. In rivers and lakes copper chloride kills small living things. Calcium chloride irritates the eyes [@pubchem2026].
 - **No barium.** Barium chloride is a poison when somebody swallows it [@pubchem2026]. Its flame stays a photograph, in @fig:fla-flames-with-names.
 - **No liquid that burns is in the room.** People were burned in shows with methanol and flames, as you read in @sec:fla-why-not-at-home.
 - **Wear:** safety glasses, all persons and the whole time. Long hair is tied back.
 - **Air:** the teacher works under a hood or in a room with good air.
 - **On a burn:** hold it under cool running water for 20 minutes, and tell the teacher at once [@nhsburns2026].
+- **On salt in an eye:** rinse it at once with much water, for at least 15 minutes, call the teacher, and get medical help [@poisoncontrol2026].
 - **Throw away:** the school collects the sticks and the salts. Nothing with copper goes down the sink.
 
 :::
