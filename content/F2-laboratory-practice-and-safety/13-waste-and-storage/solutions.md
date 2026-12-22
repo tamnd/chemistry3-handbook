@@ -185,7 +185,7 @@ The large bottle on top of the cabinet, the acid and the base in one tray, the e
 
 **The ether** is a peroxide former, and the lines for its two dates are empty. Nobody can say how old it is. You do not move it and do not open it. You ask the person in charge, who can look into the list of what was bought.
 
-**In the fridge** stands acetone, a liquid that burns, in a closed box with a lamp and a switch. It goes into the cabinet for liquids that burn. The sandwich is a fault too, even without the acetone: food and chemicals never share a fridge. So you may count four faults or five.
+**In the fridge** stands acetone, a liquid that burns, in a closed box with a lamp and a switch. It goes into the cabinet for liquids that burn. The sandwich is a fault too, even without the acetone: food and chemicals never share a fridge. And the ether stands on the floor, where a foot finds it. So you may count more than four.
 :::
 
 ::: answer exr:was-two-groups

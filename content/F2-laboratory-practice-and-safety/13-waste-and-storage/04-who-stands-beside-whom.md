@@ -54,7 +54,7 @@ A cabinet and a person. What slips from the top of the cabinet comes down past t
 
 Height is more than a matter of reach. The energy with which a bottle meets the floor grows in step with the height of its board. From 1.5 m it is five times as large as from 0.3 m. And whoever takes a bottle from above the eyes sees neither the label nor the drop that hangs at its neck.
 
-What about the fridge in the corridor? It is cold and has room, and it looks like a good home for a bottle of ether. But an ordinary fridge, on the left in @fig:was-fridge, has a lamp, and a switch that turns it off when the door shuts. Both sit inside the closed box, where a vapour can collect for a whole night. So no liquid that burns stands in it, not even a little one. A laboratory buys a special fridge that has nothing inside that could light a vapour [@ucsdfridge2023]. And no fridge holds samples and somebody's lunch at the same time.
+What about the fridge in the corridor? It is cold and has room, and it looks like a good home for a bottle of ether. But an ordinary fridge, on the left in @fig:was-fridge, has a lamp, and a switch that turns it off when the door shuts. Both sit inside the closed box, where a vapour can collect for a whole night. So no liquid that burns stands in it, not even in a small bottle. A laboratory buys a special fridge that has nothing inside that could light a vapour [@ucsdfridge2023]. And no fridge holds samples and somebody's lunch at the same time.
 
 ::: figure fig:was-fridge {fig=f2-13-fridge width=0.9}
 Two cold boxes. On the left are the lamp, the switch, a flask and a lunch. On the right is a fridge that was built for the laboratory.
@@ -94,8 +94,8 @@ The third sign looks harmless beside the other two. But a bottle that nobody can
 
 One store is in nearly every home. It has no map on its door, and it is often the cupboard under the sink. @fig:was-kitchen shows what a stranger can read there without opening anything.
 
-::: figure fig:was-kitchen {fig=f2-13-kitchen-cupboard width=0.88}
-Cleaning products behind a door with a lock. The bleach has a box of its own, away from everything else.
+::: figure fig:was-kitchen {fig=f2-13-kitchen-cupboard width=1}
+Cleaning products behind doors with locks. The bleach has a cupboard of its own, away from everything else.
 :::
 
 The label on some of these products says in the European Union: "Warning! Do not use together with other products. May release dangerous gases (chlorine)" [@clp2026]. Bleach never meets another cleaner, above all not an acid or ammonia, and that holds for the shelf, the bucket and the drain. It is the rule of @sec:was-never-meet, only with names that everybody has at home.
