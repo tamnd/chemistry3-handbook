@@ -1,0 +1,2 @@
+- Added: the opening and sections 1 and 2 of P2 Chapter 4 in Vietnamese.
+- Added: Vietnamese words for nine terms of entropy in the glossary.

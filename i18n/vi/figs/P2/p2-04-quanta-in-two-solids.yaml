@@ -1,0 +1,6 @@
+"at the start": "lúc đầu"
+"after 1000 steps": "sau 1000 bước"
+"packets in solid A": "số gói trong vật rắn A"
+"(a)~one dot is one packet": "(a)~mỗi chấm là một gói"
+"(b)~steps": "(b)~số bước"
+"Left, two solids drawn as grids of 25 places with dots for packets of energy: at the start 40 packets in solid A and 10 in solid B, after 1000 steps 27 and 23. Right, the packets in solid A against the steps for three runs: they fall from 40 and then go up and down around 25.": "Bên trái, hai vật rắn được vẽ thành những lưới 25 chỗ, với các chấm chỉ gói năng lượng: lúc đầu có 40 gói ở vật rắn A và 10 gói ở vật rắn B, sau 1000 bước là 27 và 23. Bên phải, số gói trong vật rắn A theo số bước ở ba lần chạy: chúng giảm từ 40 rồi lên xuống quanh 25."
