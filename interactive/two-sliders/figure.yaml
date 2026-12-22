@@ -1,0 +1,47 @@
+# F3, chapter 11. Six simulated laboratories, three results each, from fixed random errors of the width 1. The sliders are the true
+# standard deviations. The readout is what a person finds from the 18 results with the two formulas of Section 11.2; where the
+# formula for the laboratories falls below zero, the figure writes 0. The still picture is figs/F3/f3-11-two-sliders.py.
+inputs:
+  - key: repeat
+    label: {en: "Scatter inside a laboratory", vi: "Độ tản trong một phòng thí nghiệm"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 5
+  - key: house
+    label: {en: "Scatter between laboratories", vi: "Độ tản giữa các phòng thí nghiệm"}
+    min: 0
+    max: 10
+    step: 0.5
+    start: 5
+readout:
+  - key: inside
+    label: {en: "s inside, from the dots", vi: "s bên trong, tính từ các chấm"}
+    digits: 1
+  - key: means
+    label: {en: "s of the six means", vi: "s của sáu trung bình"}
+    digits: 1
+  - key: between
+    label: {en: "s between, from the formula", vi: "s giữa các phòng, từ công thức"}
+    digits: 1
+say:
+  equal:
+    en: "All six laboratories are equal, and their means still differ. This comes from the repeats."
+    vi: "Cả sáu phòng thí nghiệm đều như nhau, mà các trung bình vẫn khác nhau. Đó là do các lần đo lặp."
+  repeats:
+    en: "Most of the scatter comes from the repeats. More repeats would help."
+    vi: "Phần lớn độ tản đến từ các lần đo lặp. Đo lặp thêm sẽ có ích."
+  houses:
+    en: "Most of the scatter comes from the laboratories. More repeats would hardly help."
+    vi: "Phần lớn độ tản đến từ các phòng thí nghiệm. Đo lặp thêm hầu như không giúp được gì."
+# By hand. The three errors of the repeats have the variances 0.43, 3.203, 1.563, 0.463, 0.09 and 0.27, mean 1.003, so s inside is
+# 1.002 times the first slider. Their means are 0.3, -0.233, 0.333, 0.233, -0.8 and -1.0, with the standard deviation 0.587. With
+# equal laboratories and 4 inside: 4.007 and 2.348, and 5.511 - 16.05/3 = 0.163 has the root 0.404. With 1 and 8 the s of the means
+# is 8.980, and 80.643 - 1.003/3 = 80.309 has the root 8.962. With 8 and 1: 20.704 - 64.213/3 is below zero, so 0.
+checks:
+  - in: {repeat: 4, house: 0}
+    out: {inside: 4.01, means: 2.35, between: 0.4, say: equal}
+  - in: {repeat: 1, house: 8}
+    out: {inside: 1.0, means: 8.98, between: 8.96, say: houses}
+  - in: {repeat: 8, house: 1}
+    out: {inside: 8.01, means: 4.55, between: 0, say: repeats}

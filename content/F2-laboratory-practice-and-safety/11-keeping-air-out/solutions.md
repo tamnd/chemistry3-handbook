@@ -25,5 +25,5 @@ title: Answers and solutions
 2. For example: practice makes errors fewer, and it does not end them. The coat is for the one that is left, and nobody knows on which day it comes.
 3. It is not allowed. The clothes under the coat are of cotton or another cloth that is not synthetic, because polyester melts and sticks to the skin, and a mixed cloth does this too.
 4. Twice, because $60/30 = 2$.
-5. You look for the agreement itself and read the date on it, July 2012. If you cannot find it, you look for two sources that do not copy from each other.
+5. You look for the agreement itself and read the month on it, July 2012. If you cannot find it, you look for two sources that do not copy from each other.
 :::

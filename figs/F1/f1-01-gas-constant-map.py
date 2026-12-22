@@ -21,7 +21,7 @@ def factor(c, x, y, top, low, w=1.0):
 
 
 @figure("f1-01-gas-constant-map", size=(FULL, 2.6), kind="map",
-        alt="Four cards. 8.314 joules per mole and kelvin in the middle. An arrow with the factor 1 litre bar over 100 joules goes right to "
+        alt="Four cards. 8.314 joules per mole and kelvin at the lower left. An arrow with the factor 1 litre bar over 100 joules goes right to "
             "0.08314 litre bar per mole and kelvin. From there an arrow with 750.06 torr over 1 bar goes up to 62.36 litre torr per mole "
             "and kelvin. An arrow with 1 calorie over 4.184 joules goes from the first card to 1.987 calories per mole and kelvin.")
 def gas_constant_map(c):

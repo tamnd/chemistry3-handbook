@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="105.49pt" viewBox="0 0 358.56 105.49">
 <!-- figure f3-05-flat-and-triangle from figs/F3/f3-05-flat-and-triangle.py, function flat_and_triangle; fig:bud-flat-and-triangle -->
-<metadata id="m3-figure">{"name": "f3-05-flat-and-triangle", "source": "figs/F3/f3-05-flat-and-triangle.py", "function": "flat_and_triangle", "labels": ["fig:bud-flat-and-triangle"], "sha256": "95035409cea4b45584bca71e9c87cdba8c19fc9b27d2fb2c9473d0cb4159ccf5", "kind": "drawing", "alt": "Three shapes over the range from minus a to plus a. A flat block, whose standard uncertainty is 0.58 a. A triangle with its top in the middle, 0.41 a. Two thin spikes at the edges with nothing between them, a."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-flat-and-triangle", "source": "figs/F3/f3-05-flat-and-triangle.py", "function": "flat_and_triangle", "labels": ["fig:bud-flat-and-triangle"], "sha256": "64e1dfeac93c549b0ccb64124bb31e3da0fb1055f72917fcc5b73be567ea8d93", "kind": "drawing", "alt": "Three shapes over the range from minus a to plus a. A flat block, whose standard uncertainty is 0.58 a. A triangle with its top in the middle, 0.41 a. Two thin spikes at the edges with nothing between them, a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -24,3 +24,24 @@ title: Solutions
 3. $u = 0.12/\sqrt{5} = 0.054$ mmol/L. With $t_{95} = 2.78$ the range is 7.42 ± 0.15 mmol/L.
 4. The recipe fails, because the display rounds. Its step of 0.01 has a doubt of $0.01/\sqrt{12} = 0.003$ for each reading, and it is shared by both, so the mean is no better. The doubt of the buffers and of the electrode comes on top, and it is probably larger.
 :::
+
+::: answer chk:round-once
+1. The uncertainty begins with a 2 and keeps two digits, so the result is 20.870 ± 0.025 mL, or 20.870(25) mL, with the standard uncertainty. From the rounded 0.06 one gets $0.06/\sqrt{5} = 0.027$ mL. That is a small harm, but it was free to avoid.
+2. It should be 7.3. The number 7.3449 lies below 7.35. Each of the three roundings was done by the rules, and only the chain is wrong.
+3. One rounding leaves $0.1/\sqrt{12} = 0.029$ g. For 48 of them the squares add, and $0.029\,\sqrt{48} = 0.20$ g. In the worst case each one is off by 0.05 g to the same side, and that makes 2.4 g.
+4. In the file and in the notebook the digits are welcome. In a report the reader needs to know how many of them mean something, and eleven digits do not tell. Give the result rounded, with its uncertainty, and the raw readings in a list beside it.
+:::
+
+::: answer chk:tables-and-graphs
+1. $m = 48.2$ mg, and $c = 1.75 \times 10^{-3}$ mol/L. For the second one, $10^3\,c$ divided by mol/L is 1.75, so $c$ is a thousand times smaller than 1.75 mol/L.
+2. $0.00000000052/1.67262192595 = 3.1 \times 10^{-10}$, so to about 3 parts.
+3. The means lie 0.9 apart, which is $3u$. The bars of $\pm u$ touch at $2u = 0.6$, so they do not overlap. The bars of $\pm 2u$ touch at $4u = 1.2$, so they do. The difference is clear, since 0.9 is more than $2.83\,u = 0.85$. It is a narrow case.
+4. The axis starts at 95 percent. Then the columns have the heights 1 and 3.
+:::
+
+::: answer chk:close-to-nothing
+1. The first one is less than one standard uncertainty below zero, and there is nothing wrong with it. The second one is four of them below. Something happened there, for example a blank with dirt in it, and somebody should look for it.
+2. From −0.8 to 0.4 mg/L. You can say that the test speaks against more than 1 mg/L, because this lies four standard uncertainties above the result.
+3. "How much would you have found?" You need the value with its uncertainty, or at least the limit of the method.
+4. The mean of all is 0.05 mg/L. With two zeros it is 0.15, and without the two negative ones it is 0.30 mg/L.
+:::

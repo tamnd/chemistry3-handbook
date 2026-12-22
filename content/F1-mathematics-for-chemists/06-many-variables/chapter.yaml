@@ -1,0 +1,6 @@
+title: Many Variables
+budget: 44
+concepts: [partial-derivative]
+figures: [f1-06-full-bottle, f1-06-surface, f1-06-two-cuts, f1-06-cuts-flat, f1-06-gas-three-views, f1-06-how-to-read, f1-06-contour-map]
+data: [nist-water]
+sources: [nistfluid2026, codata2022, atkins2016]

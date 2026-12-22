@@ -67,7 +67,7 @@ Diamond stands above graphite, and no ring has ever turned grey. The table says 
 
 ## Where the numbers come from {#sec:hea-where-numbers-come-from}
 
-Graphite and hydrogen do not turn into methane in a calorimeter at 25 °C. So the $-74.81$ has to be found the other way round. You burn the methane, measure the heat, and solve @eq:hea-formation for the one number that you do not know. So our example of the gas flame went in a circle: we took out what somebody had put in.
+Graphite and hydrogen do not turn into methane in a calorimeter at 25 °C. So the $-74.81$ has to be found the other way round. A laboratory burns the methane and measures the heat, and then you solve @eq:hea-formation for the one number that you do not know. So our example of the gas flame went in a circle: we took out what somebody had put in.
 
 The gain comes with the reactions that nobody has measured. A table with 100 substances has 100 numbers, and thousands of balanced equations can be written with them. This is what the many heats since Hess have bought. Behind each row stands a chain of measurements. The makers of our table went back to the first papers and used the same helping values in all chains [@wagman1968, Introduction]. A sum then does not depend on the path that you take through the table.
 

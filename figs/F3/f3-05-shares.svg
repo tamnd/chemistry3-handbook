@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.74pt" height="67.04pt" viewBox="0 0 331.74 67.04">
 <!-- figure f3-05-shares from figs/F3/f3-05-shares.py, function shares; fig:bud-shares -->
-<metadata id="m3-figure">{"name": "f3-05-shares", "source": "figs/F3/f3-05-shares.py", "function": "shares", "labels": ["fig:bud-shares"], "sha256": "f3879811945df367a0daa5b9ce4d1836b74291d27f7c76bb9c20cd3230a61abd", "kind": "graph", "alt": "Two bars of equal length, each divided into the lines of the budget. The upper bar has the uncertainties: marks 58 percent of the length, scale 29, hand 11, steps and temperature 3 together. The lower bar has the squares: marks 78 percent, scale 19, hand 3, and the last two cannot be seen."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-shares", "source": "figs/F3/f3-05-shares.py", "function": "shares", "labels": ["fig:bud-shares"], "sha256": "0b9dfe4281f7f6613335df34df64eb11560817a63fce390a196637d1958bcab7", "kind": "graph", "alt": "Two bars of equal length, each divided into the lines of the budget. The upper bar has the uncertainties: marks 58 percent of the length, scale 29, hand 11, steps and temperature 3 together. The lower bar has the squares: marks 78 percent, scale 19, hand 3, and the last two cannot be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -84,7 +84,7 @@ How near was your number? The factor of the prediction is 1.85. The four funnels
 
 If three are better than one, are thirty better than three? They are, and @fig:dis-limit shows by how little. Two parts save much. From five to ten parts the rest only goes from 11.5 to 9.2 percent, and for this somebody has to shake ten times and wait ten times. With endless parts there would still be 6.7 percent in the water. That is $e^{-2.7}$, and no skill gets below it with 90 mL.
 
-::: figure fig:dis-limit {fig=f2-08-limit-of-portions width=0.8}
+::: figure fig:dis-limit {fig=f2-08-limit-of-portions width=0.8 interactive=once-or-thrice}
 What stays in the water when 90 mL of solvent are used in equal parts, with $K = 3$ and 100 mL of water.
 :::
 
