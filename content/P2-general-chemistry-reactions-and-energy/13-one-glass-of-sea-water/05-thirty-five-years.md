@@ -93,7 +93,9 @@ Now the strictest test. Forget the carbon that the ships measured. Take only the
 Dots: the yearly means of the total carbon, all brought to salinity 35. Line: computed from the air of Mauna Loa, for water that stays at 25.0 °C and an alkalinity of 2304 µmol/kg. One number comes from the sea, the mean distance of 24 between air and sea. It sets the height of the line and hardly touches its slope.
 :::
 
-The air asks for 1.23 µmol/kg more each year. The ships found $1.10 \pm 0.07$. (The error is smaller than in the table, because at one fixed salinity the wet and the dry years no longer count.) The small rest has a reason: the water also got warmer, by 0.02 °C a year, and warm water holds less. With this in the account the air asks for 1.07. Look at the dots too. Sometimes they leave the line for five years, and then they come back. The line knows the air and not the currents.
+The air asks for 1.23 µmol/kg more each year. The ships found $1.10 \pm 0.07$. (The error is smaller than in the table, because at one fixed salinity the wet and the dry years no longer count.) The small rest has a reason: the water also got warmer, by 0.02 °C a year, and warm water holds less. With this in the account the air asks for 1.07.
+
+Look at the dots too. Sometimes they leave the line for five years, and then they come back. The line knows the air and not the currents.
 
 In Chapter 1 a part of the carbon dioxide was missing. The oxygen of the air told how much was burned, and tens of ppm of the gas were not there (@fig:eqp-scripps-missing). Here is some of it. All the seas together took up $2.3 \pm 0.7$ billion tonnes of carbon a year from 2000 to 2009 [@ciais2013]. One ppm of the air is 2.12 billion tonnes of carbon, so this is 1.1 ppm a year. If it went on like this from 2000 to 2024, the sea took 26 ppm, give or take 8. The rest went into the plants and the soils of the land.
 
