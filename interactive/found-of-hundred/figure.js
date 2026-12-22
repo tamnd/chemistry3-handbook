@@ -46,8 +46,8 @@ chbFigure("found-of-hundred", (function () {
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
-      var p = found(v.n, v.gap);
-      return { found: Math.round(100 * p), all: 2 * v.n, say: v.gap === 0 ? "nothing" : p < 0.5 ? "miss" : p < 0.8 ? "risky" : p < 0.95 ? "enough" : "plenty" };
+      var n = Math.round(100 * found(v.n, v.gap));
+      return { found: n, all: 2 * v.n, say: v.gap === 0 ? "nothing" : n < 50 ? "miss" : n < 80 ? "risky" : n < 95 ? "enough" : "plenty" };
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, g, path = "", hit;

@@ -21,8 +21,8 @@ say:
     en: "All patients are alike. Now the two lists see the gap as well as the pairs do, or better."
     vi: "Mọi bệnh nhân như nhau. Khi đó hai danh sách thấy khoảng cách rõ không kém các cặp, thậm chí rõ hơn."
   both:
-    en: "The patients differ little, and both ways see the gap."
-    vi: "Các bệnh nhân ít khác nhau, và cả hai cách đều thấy khoảng cách."
+    en: "The patients differ less than the real ones, and both ways see the gap."
+    vi: "Các bệnh nhân khác nhau ít hơn các bệnh nhân thật, và cả hai cách đều thấy khoảng cách."
   pairs:
     en: "The patients differ so much that the lists lose the gap. The pairs do not notice the patients."
     vi: "Các bệnh nhân khác nhau nhiều đến mức hai danh sách không còn thấy khoảng cách. Các cặp thì không bị ảnh hưởng."

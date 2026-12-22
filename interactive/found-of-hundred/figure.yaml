@@ -52,5 +52,7 @@ checks:
     out: {found: 79, all: 10, say: risky}
   - in: {gap: 0.25, n: 100}
     out: {found: 42, all: 200, say: miss}
+  - in: {gap: 0.5, n: 63}
+    out: {found: 80, all: 126, say: enough}
   - in: {gap: 1, n: 30}
     out: {found: 97, all: 60, say: plenty}
