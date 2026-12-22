@@ -45,7 +45,7 @@ reviewed_by: ""
 
 ## 4. The glossary
 
-`i18n/vi/glossary.yaml` fixes one Vietnamese term for each chemistry term, so that a term has the same name in every volume. This is the file that `chb` reads today. [plan/47-languages.md](plan/47-languages.md) plans one file for each shelf, `i18n/glossary/<shelf>.yaml`; until `chb` reads that form, use the one file. Neither exists in the repository yet. Each entry has:
+`i18n/vi/glossary.yaml` fixes one Vietnamese term for each chemistry term, so that a term has the same name in every volume. This is the file that `chb` reads today. [plan/47-languages.md](plan/47-languages.md) plans one file for each shelf, `i18n/glossary/<shelf>.yaml`; until `chb` reads that form, use the one file. Each entry has:
 
 | Field | Example |
 | --- | --- |
@@ -85,6 +85,7 @@ These terms need care from the first day, because everyday Vietnamese or an olde
 | solubility | độ tan |
 | reducing agent | chất khử |
 | oxidizing agent | chất oxi hoá |
+| slope, of a line and of a curve at a point | độ dốc (school mathematics and Math 3.0 also write hệ số góc; this handbook has one word for both) |
 
 ## 5. The names of elements and compounds
 
@@ -102,7 +103,18 @@ Two styles live side by side in Vietnam. Older books, the pharmacy and the marke
 | Formulas and symbols are the same in both languages | NaCl |
 | The spelling follows the programme | hoá học, thuỷ ngân |
 
-So the element is natri and its salt is sodium chloride. Where the textbooks differ from the programme, the glossary says which one the books follow.
+Iodine shows the rules at work, because its names differ most between the shop and the school:
+
+| English | Vietnamese in the text | Older name, once at first use |
+| --- | --- | --- |
+| iodine, the element and the molecule $\mathrm{I_2}$ | iodine | iot, iốt |
+| iodide, the ion $\mathrm{I^-}$ | iodide, ion iodide | iotua |
+| sodium iodide | sodium iodide | natri iotua |
+| iodine tincture, in the pharmacy | cồn iodine | cồn i-ốt |
+
+So iodine is never short for iodide: in the iodine clock both are in the glass, and iodide alone does not make starch blue.
+
+The element is natri and its salt is sodium chloride. Where the textbooks differ from the programme, the glossary says which one the books follow.
 
 The registries hold the names. An element in `elements.yaml` has the fields `name_en`, `name_vi_element`, `name_vi_compound` and `name_vi_old`. A substance in `substances/` has `vi` and `vi_old` in its `names` ([content-format.md](content-format.md), section 2). Take the name from there. Until `\sub{}` works (v0.2.0), write both names by hand in the text, as the record has them.
 

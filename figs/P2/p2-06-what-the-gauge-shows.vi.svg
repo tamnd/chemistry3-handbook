@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="202.89pt" viewBox="0 0 300.5 202.89">
 <!-- figure p2-06-what-the-gauge-shows from figs/P2/p2-06-what-the-gauge-shows.py, function what_the_gauge_shows; fig:fas-what-the-gauge-shows -->
-<metadata id="m3-figure">{"name": "p2-06-what-the-gauge-shows", "source": "figs/P2/p2-06-what-the-gauge-shows.py", "function": "what_the_gauge_shows", "labels": ["fig:fas-what-the-gauge-shows"], "sha256": "360706318f70f14415d3da249f92789528a5c806b4e3f897350a6f9ee603f197", "kind": "graph", "sidecar": "38f0b573d04e1701717430e09976cda2d1f19bd521d4965607dbfc27c9ea2aa7", "alt": "Four stacked bars for run 26: at the start 331 mmHg, all of it N2O5; at 8 minutes 525; at 18 minutes 616; at the end 674, with no N2O5. In each bar the part of N2O5 shrinks, and the parts of oxygen and of NO2 with N2O4 grow."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-what-the-gauge-shows", "source": "figs/P2/p2-06-what-the-gauge-shows.py", "function": "what_the_gauge_shows", "labels": ["fig:fas-what-the-gauge-shows"], "sha256": "360706318f70f14415d3da249f92789528a5c806b4e3f897350a6f9ee603f197", "kind": "graph", "sidecar": "802a0bb8f674dd07ee9ac149331a4bc6dfcfd6e2f7848c4b368dcd4b27fcf3a5", "alt": "Four stacked bars for run 26: at the start 331 mmHg, all of it N2O5; at 8 minutes 525; at 18 minutes 616; at the end 674, with no N2O5. In each bar the part of N2O5 shrinks, and the parts of oxygen and of NO2 with N2O4 grow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

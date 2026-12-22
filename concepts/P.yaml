@@ -596,6 +596,7 @@
 - id: rate-law
   term:
     en: rate law
+    vi: định luật tốc độ
   forms:
     en: [rate laws]
   home: P2/06-how-fast/03-how-an-order-is-found
@@ -637,6 +638,7 @@
 - id: pre-exponential-factor
   term:
     en: pre-exponential factor
+    vi: thừa số trước hàm mũ
   forms:
     en: [pre-exponential factors]
   home: P2/06-how-fast/06-the-line-of-arrhenius
@@ -652,6 +654,7 @@
 - id: elementary-step
   term:
     en: elementary step
+    vi: giai đoạn sơ cấp
   forms:
     en: [elementary steps]
   home: P2/06-how-fast/07-what-a-mechanism-is
@@ -659,6 +662,7 @@
 - id: reaction-intermediate
   term:
     en: reaction intermediate
+    vi: chất trung gian
   forms:
     en: [reaction intermediates, intermediate, intermediates]
   home: P2/06-how-fast/07-what-a-mechanism-is
@@ -666,6 +670,7 @@
 - id: rate-determining-step
   term:
     en: rate-determining step
+    vi: giai đoạn quyết định tốc độ
   forms:
     en: [rate-determining steps]
   home: P2/06-how-fast/08-the-slowest-step

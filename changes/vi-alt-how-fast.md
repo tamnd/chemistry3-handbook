@@ -1,0 +1,3 @@
+- Added: The Vietnamese alt texts of the 54 figures of P2 Chapter 6 that had none, and the Vietnamese terms of rate law, pre-exponential factor, reaction intermediate, elementary step and rate-determining step in the concept registry.
+- Changed: [docs/languages.md](docs/languages.md) gives the Vietnamese words for slope, iodine and iodide.
+- Fixed: The record of sulfur has its entry of the CLP Regulation (H315, warning), and the record of titanium dioxide names the entry for the fine powder.

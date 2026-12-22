@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.95pt" height="190.64pt" viewBox="0 0 376.95 190.64">
 <!-- figure p2-06-blind-prediction from figs/P2/p2-06-blind-prediction.py, function blind_prediction; fig:fas-blind-prediction -->
-<metadata id="m3-figure">{"name": "p2-06-blind-prediction", "source": "figs/P2/p2-06-blind-prediction.py", "function": "blind_prediction", "labels": ["fig:fas-blind-prediction"], "sha256": "065aa81848413f38a24a0550741d841baa56fe963491969f7ced3d58850ae107", "kind": "graph", "sidecar": "0ef16364e3bd351cbb603fda779cdc729f3e48ebcf9413358acad2548b9c3f9d", "alt": "Two graphs. Left: five points between 25 and 65 degrees on a falling line, which goes on as a dashed line to 0 degrees, where a sixth point lies on it. Right: the rate constant at 0 degrees, 7.5 foretold with its error bar and 7.9 measured, inside the bar."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-blind-prediction", "source": "figs/P2/p2-06-blind-prediction.py", "function": "blind_prediction", "labels": ["fig:fas-blind-prediction"], "sha256": "065aa81848413f38a24a0550741d841baa56fe963491969f7ced3d58850ae107", "kind": "graph", "sidecar": "0fd75e570c593eb02064e2c2e099657e26a7a23d96507995dd4c16f48bcf8be2", "alt": "Two graphs. Left: five points between 25 and 65 degrees on a falling line, which goes on as a dashed line to 0 degrees, where a sixth point lies on it. Right: the rate constant at 0 degrees, 7.5 foretold with its error bar and 7.9 measured, inside the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

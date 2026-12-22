@@ -3,3 +3,4 @@
 "order 2": "bậc 2"
 "(a)~two curves": "(a)~hai đường cong"
 "(b)~log axis: one is straight": "(b)~trục log: chỉ một đường thẳng"
+"Two graphs of a reaction of order 1 and one of order 2 with the same start and the same first half-life of 7.7 minutes. Left, the concentration: both curves go through the same half, then order 1 falls faster. Right, the same on a log axis: only order 1 is a straight line.": "Hai đồ thị của một phản ứng bậc 1 và một phản ứng bậc 2 có cùng nồng độ đầu và cùng chu kỳ bán huỷ đầu tiên 7,7 phút. Bên trái là nồng độ: hai đường cong cùng đi qua điểm còn một nửa, sau đó bậc 1 giảm nhanh hơn. Bên phải vẽ lại trên trục logarit: chỉ bậc 1 là đường thẳng."
