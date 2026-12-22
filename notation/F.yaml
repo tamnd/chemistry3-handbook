@@ -428,6 +428,18 @@ symbols:
     concept: ""
     volume: F1/11-counting-and-chance
     local: true
+  - latex: \bar k
+    macro: ""
+    meaning: mean of a count
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: \sigma
+    macro: ""
+    meaning: spread of a count, its standard deviation when all chances are known
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
   - latex: f
     macro: ""
     meaning: share of an acid that has split
