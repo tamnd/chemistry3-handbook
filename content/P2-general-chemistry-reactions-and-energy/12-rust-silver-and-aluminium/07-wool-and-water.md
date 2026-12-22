@@ -24,7 +24,7 @@ Do this first: an adult stays at the table until the glasses stand in the dish, 
 - **No flame, no battery.** Steel wool burns, and the poles of a battery can light it. Keep flames and loose batteries out of the room, and lay a phone or a clock away from the wool. No current from outside is used in this lab.
 - **Only plain steel wool.** Wool with soap in it is not for this lab. Never put a cleaning product into the bowl, because some of them give off a poisonous gas with vinegar.
 - **Nothing is closed.** Vinegar on iron or zinc makes a little hydrogen, so the bowl stays open. Rinse the vinegar off before the wool goes into a glass. The upturned glasses are open at the bottom, and nobody closes them with a lid or a plug.
-- **Glass breaks.** Hold a wet glass with two hands. An adult picks up broken glass with a brush. Clear straight cups of hard plastic work as well.
+- **Glass breaks.** Hold a wet glass with two hands. An adult picks up broken glass with a brush. Do not take plastic cups in place of the glasses. They are so light that they float or tip over in 2 cm of water.
 - **Until the next morning:** the dish stands where no small child and no animal can reach it. It holds glass, sharp strips and steel splinters.
 - **Not for food.** Nobody drinks from the bowls or the dish. The glasses, the bowls and the dish do not go back to the kitchen.
 - **Throw away:** put the wool into the waste bin while it is still wet, in a bag. Wipe the oil up with paper, and put the paper into the bin. Pour the water, the salt water and the vinegar into the sink, one after the other, with much water. Rinse the strips and keep them for another lab.
