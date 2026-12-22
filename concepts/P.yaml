@@ -386,34 +386,34 @@
     vi: khí lí tưởng
   forms:
     en: [ideal gases]
-  home: P1/13-the-crowd-in-the-box
+  home: P1/13-the-crowd-in-the-box/02-one-law-for-all-gases
   prerequisites: [amount-of-substance]
   first_met: S16
 - id: gas-pressure
   term:
     en: gas pressure
-  home: P1/13-the-crowd-in-the-box
+  home: P1/13-the-crowd-in-the-box/01-the-spring-of-the-air
   prerequisites: [particle-model]
 - id: thermodynamic-temperature
   term:
     en: thermodynamic temperature
   forms:
     en: [thermodynamic temperatures, absolute temperature]
-  home: P1/13-the-crowd-in-the-box
+  home: P1/13-the-crowd-in-the-box/02-one-law-for-all-gases
   prerequisites: [particle-model]
 - id: energy-distribution
   term:
     en: energy distribution
   forms:
     en: [energy distributions]
-  home: P1/13-the-crowd-in-the-box
+  home: P1/13-the-crowd-in-the-box/05-slow-ones-and-fast-ones
   prerequisites: [thermodynamic-temperature]
 - id: real-gas
   term:
     en: real gas
   forms:
     en: [real gases]
-  home: P1/13-the-crowd-in-the-box
+  home: P1/13-the-crowd-in-the-box/06-real-gases
   prerequisites: [ideal-gas]
 - id: intermolecular-force
   term:
