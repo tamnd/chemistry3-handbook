@@ -1,0 +1,263 @@
+id,name,kind,entry,signal,pictograms,statements
+acetate,acetate,ion,none,,,
+acetic-acid,acetic acid,molecular,607-002-00-6,danger,GHS02 GHS05,H226 H314
+acetone,acetone,molecular,606-001-00-8,danger,GHS02 GHS07,H225 H319 H336 EUH066
+acetylsalicylic-acid,acetylsalicylic acid,molecular,none,,,
+aluminium,aluminium,metal,none,,,
+aluminium-chloride,aluminium chloride,ionic,013-003-00-7,danger,GHS05,H314
+aluminium-hydroxide,aluminium hydroxide,ionic,none,,,
+aluminium-oxide,aluminium oxide,ionic,none,,,
+aluminium-sulfate,aluminium sulfate,ionic,none,,,
+ammonia,ammonia,molecular,007-001-00-5,danger,GHS04 GHS05 GHS06 GHS09,H221 H314 H331 H400
+ammonium,ammonium,ion,none,,,
+ammonium-chloride,ammonium chloride,ionic,017-014-00-8,warning,GHS07,H302 H319
+ammonium-sulfate,ammonium sulfate,ionic,none,,,
+argon,argon,molecular,none,,,
+arsane,arsane,molecular,033-006-00-7,danger,GHS02 GHS04 GHS06 GHS08 GHS09,H220 H330 H373 H410
+ascorbic-acid,ascorbic acid,molecular,none,,,
+barium-carbonate,barium carbonate,ionic,056-003-00-2,warning,GHS07,H302
+barium-chloride,barium chloride,ionic,056-004-00-8,danger,GHS06,H301 H332
+barium-hydroxide,barium hydroxide,ionic,056-002-00-7,warning,GHS07,H302 H332
+barium-sulfate,barium sulfate,ionic,none,,,
+benzene,benzene,molecular,601-020-00-8,danger,GHS02 GHS07 GHS08,H225 H304 H315 H319 H340 H350 H372
+benzoic-acid,benzoic acid,molecular,607-705-00-8,danger,GHS05 GHS08,H315 H318 H372
+beryllium-chloride,beryllium chloride,network,004-002-00-2,danger,GHS06 GHS08 GHS09,H301 H315 H317 H319 H330 H335 H350i H372 H411
+boric-acid,boric acid,molecular,005-007-00-2,danger,GHS08,H360FD
+boron,boron,network,none,,,
+boron-trifluoride,boron trifluoride,molecular,005-001-00-X,danger,GHS04 GHS05 GHS06,H314 H330 EUH014
+bromine,bromine,molecular,035-001-00-5,danger,GHS05 GHS06 GHS09,H314 H330 H400
+bromine-pentafluoride,bromine pentafluoride,molecular,none,,,
+butane,butane,molecular,601-004-00-0,danger,GHS02 GHS04,H220
+caesium,caesium,metal,none,,,
+caesium-auride,caesium auride,ionic,none,,,
+caesium-chloride,caesium chloride,ionic,none,,,
+caesium-fluoride,caesium fluoride,ionic,none,,,
+calcium,calcium,metal,020-001-00-X,danger,GHS02,H261
+calcium-carbonate,calcium carbonate,ionic,none,,,
+calcium-chloride,calcium chloride,ionic,017-013-00-2,warning,GHS07,H319
+calcium-fluoride,calcium fluoride,ionic,none,,,
+calcium-hydrogencarbonate,calcium hydrogencarbonate,ionic,none,,,
+calcium-hydroxide,calcium hydroxide,ionic,none,,,
+calcium-ion,calcium ion,ion,none,,,
+calcium-oxalate,calcium oxalate,ionic,607-007-00-3,warning,GHS07,H302 H312
+calcium-oxide,calcium oxide,ionic,none,,,
+calcium-phosphate,calcium phosphate,ionic,none,,,
+calcium-sulfate,calcium sulfate,ionic,none,,,
+calcium-sulfate-dihydrate,calcium sulfate dihydrate,ionic,none,,,
+carbon-dioxide,carbon dioxide,molecular,none,,,
+carbon-disulfide,carbon disulfide,molecular,006-003-00-3,danger,GHS02 GHS07 GHS08,H225 H315 H319 H361fd H372
+carbon-monoxide,carbon monoxide,molecular,006-001-00-2,danger,GHS02 GHS04 GHS06 GHS08,H220 H331 H360D H372
+carbonate,carbonate,ion,none,,,
+carbonic-acid,carbonic acid,molecular,none,,,
+carbonyl-sulfide,carbonyl sulfide,molecular,none,,,
+chloride,chloride,ion,none,,,
+chlorine,chlorine,molecular,017-001-00-7,danger,GHS03 GHS04 GHS06 GHS09,H270 H315 H319 H331 H335 H400
+chlorine-trifluoride,chlorine trifluoride,molecular,none,,,
+chloromethane,chloromethane,molecular,602-001-00-7,danger,GHS02 GHS04 GHS08,H220 H351 H373
+citric-acid,citric acid,molecular,607-750-00-3,warning,GHS07,H319 H335
+cobalt-ii-chloride,cobalt(II) chloride,ionic,027-004-00-5,danger,GHS07 GHS08 GHS09,H302 H317 H334 H341 H350i H360F H410
+copper,copper,metal,none,,,
+copper-i-chloride,copper(I) chloride,ionic,029-001-00-4,warning,GHS07 GHS09,H302 H400 H410
+copper-i-oxide,copper(I) oxide,ionic,029-002-00-X,danger,GHS05 GHS07 GHS09,H302 H318 H332 H410
+copper-ii-carbonate,copper(II) carbonate,ionic,none,,,
+copper-ii-chloride,copper(II) chloride,ionic,none,,,
+copper-ii-hydroxide,copper(II) hydroxide,ionic,029-021-00-3,danger,GHS05 GHS06 GHS09,H302 H318 H330 H410
+copper-ii-ion,copper(II) ion,ion,none,,,
+copper-ii-nitrate,copper(II) nitrate,ionic,none,,,
+copper-ii-oxide,copper(II) oxide,ionic,029-016-00-6,warning,GHS09,H410
+copper-ii-sulfate,copper(II) sulfate,ionic,029-004-00-0,warning,GHS07 GHS09,H302 H315 H319 H410
+copper-ii-sulfate-pentahydrate,copper(II) sulfate pentahydrate,ionic,029-023-00-4,danger,GHS05 GHS07 GHS09,H302 H318 H410
+copper-ii-sulfide,copper(II) sulfide,ionic,none,,,
+cyanide,cyanide,ion,none,,,
+dehydroascorbic-acid,dehydroascorbic acid,molecular,none,,,
+deuterium,deuterium,molecular,none,,,
+diamminesilver-ion,diamminesilver ion,ion,none,,,
+diamond,diamond,network,none,,,
+dichloromethane,dichloromethane,molecular,602-004-00-3,warning,GHS08,H351
+diethyl-ether,diethyl ether,molecular,603-022-00-4,danger,GHS02 GHS07,H224 H302 H336 EUH019 EUH066
+dimethyl-ether,dimethyl ether,molecular,603-019-00-8,danger,GHS02 GHS04,H220
+dimethylpropane,"2,2-dimethylpropane",molecular,601-005-00-6,danger,GHS02 GHS04 GHS09,H220 H411
+dinitrogen-monoxide,dinitrogen monoxide,molecular,none,,,
+dinitrogen-pentoxide,dinitrogen pentoxide,molecular,none,,,
+dinitrogen-tetroxide,dinitrogen tetroxide,molecular,007-002-00-0,danger,GHS03 GHS04 GHS05 GHS06,H270 H314 H330
+disodium-hydrogenphosphate,disodium hydrogenphosphate,ionic,none,,,
+ethane,ethane,molecular,601-002-00-X,danger,GHS02 GHS04,H220
+ethanol,ethanol,molecular,603-002-00-5,danger,GHS02,H225
+ethene,ethene,molecular,601-010-00-3,danger,GHS02 GHS04 GHS07,H220 H336
+ethyl-acetate,ethyl acetate,molecular,607-022-00-5,danger,GHS02 GHS07,H225 H319 H336 EUH066
+ethylene-glycol,"ethane-1,2-diol",molecular,603-027-00-1,warning,GHS07,H302
+ethyne,ethyne,molecular,601-015-00-0,danger,GHS02 GHS04,H220
+fluorine,fluorine,molecular,009-001-00-0,danger,GHS03 GHS04 GHS05 GHS06,H270 H314 H330
+formaldehyde,formaldehyde,molecular,605-001-00-5,danger,GHS05 GHS06 GHS08,H302 H314 H317 H330 H341 H350 EUH071
+formic-acid,formic acid,molecular,607-001-00-0,danger,GHS02 GHS05 GHS06,H226 H290 H302 H314 H331 EUH071
+gallium,gallium,metal,none,,,
+gallium-arsenide,gallium arsenide,network,031-001-00-4,danger,GHS08,H350 H360F H372
+germane,germane,molecular,none,,,
+glucose,glucose,molecular,none,,,
+glycerol,glycerol,molecular,none,,,
+gold,gold,metal,none,,,
+graphite,graphite,network,none,,,
+helium,helium,molecular,none,,,
+hexane,hexane,molecular,601-037-00-0,danger,GHS02 GHS07 GHS08 GHS09,H225 H304 H315 H336 H361f H372 H411
+hydrogen,hydrogen,molecular,001-001-00-9,danger,GHS02 GHS04,H220
+hydrogen-bromide,hydrogen bromide,molecular,035-002-00-0,danger,GHS04 GHS05 GHS07,H314 H335
+hydrogen-chloride,hydrogen chloride,molecular,017-002-00-2,danger,GHS04 GHS05 GHS06,H314 H331
+hydrogen-cyanide,hydrogen cyanide,molecular,006-006-00-X,danger,GHS02 GHS06 GHS09,H224 H330 H410
+hydrogen-fluoride,hydrogen fluoride,molecular,009-002-00-6,danger,GHS05 GHS06,H300 H310 H314 H330
+hydrogen-iodide,hydrogen iodide,molecular,053-002-00-9,danger,GHS04 GHS05,H314
+hydrogen-peroxide,hydrogen peroxide,molecular,008-003-00-9,danger,GHS03 GHS05 GHS07,H271 H302 H314 H332
+hydrogen-selenide,hydrogen selenide,molecular,034-002-00-8,danger,GHS06 GHS08 GHS09,H301 H331 H373 H410
+hydrogen-sulfide,hydrogen sulfide,molecular,016-001-00-4,danger,GHS02 GHS06 GHS09,H220 H330 H400
+hydrogen-telluride,hydrogen telluride,molecular,none,,,
+hydrogencarbonate,hydrogencarbonate,ion,none,,,
+hydron,hydrogen ion,ion,none,,,
+hydroxide,hydroxide,ion,none,,,
+hypochlorous-acid,hypochlorous acid,molecular,none,,,
+iodide,iodide,ion,none,,,
+iodine,iodine,molecular,053-001-00-3,warning,GHS07 GHS09,H312 H332 H400
+iodine-heptafluoride,iodine heptafluoride,molecular,none,,,
+iodine-monochloride,iodine monochloride,molecular,none,,,
+iron,iron,metal,none,,,
+iron-ii-chloride,iron(II) chloride,ionic,none,,,
+iron-ii-hydroxide,iron(II) hydroxide,ionic,none,,,
+iron-ii-sulfate,iron(II) sulfate,ionic,026-003-00-7,warning,GHS07,H302 H315 H319
+iron-ii-sulfide,iron(II) sulfide,ionic,none,,,
+iron-iii-chloride,iron(III) chloride,ionic,none,,,
+iron-iii-hydroxide,iron(III) hydroxide,ionic,none,,,
+iron-iii-oxide,iron(III) oxide,ionic,none,,,
+krypton,krypton,molecular,none,,,
+lactic-acid,lactic acid,molecular,none,,,
+lead,lead,metal,082-014-00-7,danger,GHS08 GHS09,H360FD H362 H410
+lead-ii-iodide,lead(II) iodide,ionic,082-001-00-6,danger,GHS07 GHS08 GHS09,H302 H332 H360Df H373 H410
+lead-ii-oxide,lead(II) oxide,ionic,082-001-00-6,danger,GHS07 GHS08 GHS09,H302 H332 H360Df H373 H410
+lithium,lithium,metal,003-001-00-4,danger,GHS02 GHS05,H260 H314 EUH014
+lithium-carbonate,lithium carbonate,ionic,none,,,
+lithium-chloride,lithium chloride,ionic,none,,,
+lithium-fluoride,lithium fluoride,ionic,none,,,
+lithium-hydroxide,lithium hydroxide,ionic,none,,,
+magnesium,magnesium,metal,none,,,
+magnesium-carbonate,magnesium carbonate,ionic,none,,,
+magnesium-chloride,magnesium chloride,ionic,none,,,
+magnesium-fluoride,magnesium fluoride,ionic,none,,,
+magnesium-hydroxide,magnesium hydroxide,ionic,none,,,
+magnesium-ion,magnesium ion,ion,none,,,
+magnesium-oxide,magnesium oxide,ionic,none,,,
+magnesium-silicide,magnesium silicide,network,none,,,
+magnesium-sulfate,magnesium sulfate,ionic,none,,,
+magnesium-sulfate-heptahydrate,magnesium sulfate heptahydrate,ionic,none,,,
+malic-acid,malic acid,molecular,none,,,
+manganese-dioxide,manganese dioxide,ionic,025-001-00-3,warning,GHS07,H302 H332
+mercury,mercury,metal,080-001-00-0,danger,GHS06 GHS08 GHS09,H330 H360D H372 H410
+methane,methane,molecular,601-001-00-4,danger,GHS02 GHS04,H220
+methanol,methanol,molecular,603-001-00-X,danger,GHS02 GHS06 GHS08,H225 H301 H311 H331 H370
+methylamine,methanamine,molecular,612-001-00-9,danger,GHS02 GHS04 GHS05 GHS07,H220 H315 H318 H332 H335
+methylbutane,2-methylbutane,molecular,601-085-00-2,danger,GHS02 GHS07 GHS08 GHS09,H224 H304 H336 H411 EUH066
+naphthalene,naphthalene,molecular,601-052-00-2,warning,GHS07 GHS08 GHS09,H302 H351 H410
+neon,neon,molecular,none,,,
+nickel,nickel,metal,028-002-00-7,danger,GHS07 GHS08,H317 H351 H372
+nickel-ii-chloride,nickel(II) chloride,ionic,028-011-00-6,danger,GHS06 GHS08 GHS09,H301 H315 H317 H331 H334 H341 H350i H360D H372 H410
+nitrate,nitrate,ion,none,,,
+nitric-acid,nitric acid,molecular,007-004-00-1,danger,GHS03 GHS05 GHS06,H272 H314 H330 EUH071
+nitrite,nitrite,ion,none,,,
+nitrogen,nitrogen,molecular,none,,,
+nitrogen-dioxide,nitrogen dioxide,molecular,007-002-00-0,danger,GHS03 GHS04 GHS05 GHS06,H270 H314 H330
+nitrogen-monoxide,nitrogen monoxide,molecular,none,,,
+nitrogen-trifluoride,nitrogen trifluoride,molecular,none,,,
+octane,octane,molecular,601-009-00-8,danger,GHS02 GHS07 GHS08 GHS09,H225 H304 H315 H336 H410
+oxalic-acid,oxalic acid,molecular,607-006-00-8,warning,GHS07,H302 H312
+oxonium,oxonium,ion,none,,,
+oxygen,oxygen,molecular,008-001-00-8,danger,GHS03 GHS04,H270
+ozone,ozone,molecular,none,,,
+pentane,pentane,molecular,601-006-00-1,danger,GHS02 GHS07 GHS08 GHS09,H225 H304 H336 H411 EUH066
+phosphane,phosphane,molecular,015-181-00-1,danger,GHS02 GHS04 GHS05 GHS06 GHS09,H220 H314 H330 H400
+phosphate,phosphate,ion,none,,,
+phosphoric-acid,phosphoric acid,molecular,015-011-00-6,danger,GHS05,H314
+phosphorus-pentafluoride,phosphorus pentafluoride,molecular,none,,,
+phosphorus-pentoxide,tetraphosphorus decaoxide,molecular,015-010-00-0,danger,GHS05,H314
+phosphorus-trifluoride,phosphorus trifluoride,molecular,none,,,
+platinum,platinum,metal,none,,,
+potassium,potassium,metal,019-001-00-2,danger,GHS02 GHS05,H260 H314 EUH014
+potassium-bromide,potassium bromide,ionic,none,,,
+potassium-carbonate,potassium carbonate,ionic,none,,,
+potassium-chloride,potassium chloride,ionic,none,,,
+potassium-hydroxide,potassium hydroxide,ionic,019-002-00-8,danger,GHS05 GHS07,H302 H314
+potassium-iodide,potassium iodide,ionic,none,,,
+potassium-permanganate,potassium permanganate,ionic,025-002-00-9,danger,GHS03 GHS07 GHS08 GHS09,H272 H302 H361d H410
+potassium-sulfate,potassium sulfate,ionic,none,,,
+propan-2-ol,propan-2-ol,molecular,603-117-00-0,danger,GHS02 GHS07,H225 H319 H336
+propane,propane,molecular,601-003-00-5,danger,GHS02 GHS04,H220
+propanoic-acid,propanoic acid,molecular,607-089-00-0,danger,GHS05,H314
+pyridine,pyridine,molecular,613-002-00-7,danger,GHS02 GHS07,H225 H302 H312 H332
+rubidium,rubidium,metal,none,,,
+rubidium-chloride,rubidium chloride,ionic,none,,,
+salicylic-acid,salicylic acid,molecular,607-732-00-5,danger,GHS05 GHS07 GHS08,H302 H318 H361d
+silane,silane,molecular,none,,,
+silicon,silicon,network,none,,,
+silicon-carbide,silicon carbide,network,none,,,
+silicon-dioxide,silicon dioxide,network,none,,,
+silicon-tetrachloride,silicon tetrachloride,molecular,014-002-00-4,warning,GHS07,H315 H319 H335 EUH014
+silver,silver,metal,047-004-00-9,warning,GHS08,H361f H373
+silver-bromide,silver bromide,ionic,none,,,
+silver-chloride,silver chloride,ionic,none,,,
+silver-iodide,silver iodide,ionic,none,,,
+silver-ion,silver ion,ion,none,,,
+silver-nitrate,silver nitrate,ionic,047-001-00-2,danger,GHS03 GHS05 GHS09,H272 H314 H410
+silver-oxide,silver oxide,ionic,none,,,
+silver-sulfide,silver sulfide,ionic,none,,,
+sodium,sodium,metal,011-001-00-0,danger,GHS02 GHS05,H260 H314 EUH014
+sodium-acetate,sodium acetate,ionic,none,,,
+sodium-ascorbate,sodium ascorbate,ionic,none,,,
+sodium-bromide,sodium bromide,ionic,none,,,
+sodium-carbonate,sodium carbonate,ionic,011-005-00-2,warning,GHS07,H319
+sodium-carbonate-decahydrate,sodium carbonate decahydrate,ionic,none,,,
+sodium-chloride,sodium chloride,ionic,none,,,
+sodium-dihydrogenphosphate,sodium dihydrogenphosphate,ionic,none,,,
+sodium-fluoride,sodium fluoride,ionic,009-004-00-7,danger,GHS06,H301 H315 H319 EUH032
+sodium-hydrogencarbonate,sodium hydrogencarbonate,ionic,none,,,
+sodium-hydrogensulfate,sodium hydrogensulfate,ionic,016-046-00-X,danger,GHS05,H318
+sodium-hydroxide,sodium hydroxide,ionic,011-002-00-6,danger,GHS05,H314
+sodium-hypochlorite,sodium hypochlorite,ionic,017-011-00-1,danger,GHS05 GHS09,H314 H410 EUH031
+sodium-iodide,sodium iodide,ionic,none,,,
+sodium-ion,sodium ion,ion,none,,,
+sodium-nitrate,sodium nitrate,ionic,none,,,
+sodium-oxide,sodium oxide,ionic,none,,,
+sodium-sulfate,sodium sulfate,ionic,none,,,
+sodium-sulfide,sodium sulfide,ionic,016-009-00-8,danger,GHS05 GHS06 GHS09,H302 H311 H314 H400
+sodium-sulfite,sodium sulfite,ionic,none,,,
+sodium-thiosulfate,sodium thiosulfate,ionic,none,,,
+stannane,stannane,molecular,none,,,
+starch,starch,polymer,none,,,
+stibane,stibane,molecular,051-003-00-9,warning,GHS07 GHS09,H302 H332 H411
+strontium-carbonate,strontium carbonate,ionic,none,,,
+strontium-chloride,strontium chloride,ionic,none,,,
+sucrose,sucrose,molecular,none,,,
+sulfate,sulfate,ion,none,,,
+sulfur,sulfur,molecular,016-094-00-1,warning,GHS07,H315
+sulfur-dioxide,sulfur dioxide,molecular,016-011-00-9,danger,GHS04 GHS05 GHS06 GHS08,H314 H331 H370
+sulfur-hexafluoride,sulfur hexafluoride,molecular,none,,,
+sulfur-tetrafluoride,sulfur tetrafluoride,molecular,none,,,
+sulfur-trioxide,sulfur trioxide,molecular,none,,,
+sulfuric-acid,sulfuric acid,molecular,016-020-00-8,danger,GHS05,H314
+tartaric-acid,tartaric acid,molecular,none,,,
+tetrachloromethane,tetrachloromethane,molecular,602-008-00-5,danger,GHS06 GHS08,H301 H311 H331 H351 H372 H412 H420
+thiocyanate,thiocyanate,ion,none,,,
+tin,tin,metal,none,,,
+tin-ii-oxide,tin(II) oxide,ionic,none,,,
+tin-iv-oxide,tin(IV) oxide,ionic,none,,,
+titanium-dioxide,titanium dioxide,ionic,none,,,
+trichloromethane,trichloromethane,molecular,602-006-00-4,danger,GHS06 GHS08,H302 H315 H319 H331 H351 H361d H372
+triiodide,triiodide,ion,none,,,
+trisodium-citrate,sodium citrate,ionic,none,,,
+trisodium-phosphate,sodium phosphate,ionic,none,,,
+urea,urea,molecular,none,,,
+water,water,molecular,none,,,
+white-phosphorus,white phosphorus,molecular,015-001-00-1,danger,GHS02 GHS05 GHS06 GHS09,H250 H300 H314 H330 H400
+xenon,xenon,molecular,none,,,
+xenon-difluoride,xenon difluoride,molecular,none,,,
+xenon-tetrafluoride,xenon tetrafluoride,molecular,none,,,
+zinc,zinc,metal,none,,,
+zinc-chloride,zinc chloride,ionic,030-003-00-2,danger,GHS05 GHS07 GHS09,H302 H314 H410
+zinc-ion,zinc ion,ion,none,,,
+zinc-oxide,zinc oxide,ionic,030-013-00-7,warning,GHS09,H410
+zinc-sulfate,zinc sulfate,ionic,030-006-00-9,danger,GHS05 GHS07 GHS09,H302 H318 H410
+zinc-sulfide,zinc sulfide,ionic,none,,,
