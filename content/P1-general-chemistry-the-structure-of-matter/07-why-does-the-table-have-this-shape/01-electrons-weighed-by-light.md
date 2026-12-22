@@ -67,7 +67,7 @@ This is the first clue of the chapter, and it is a big one. *Two electrons fill 
 It is also the first half of an answer to the three metals in the water. What water takes from lithium is the electron in 2s, the cheap one. The pair in 1s stays with the nucleus.
 
 ::: misconception mis:per-one-price (All electrons of an atom are held equally)
-*"The ionization energy of lithium is 5.4 eV, so 5.4 eV is the energy that frees an electron of lithium."* The number belongs to one electron of the three, the cheapest. The two others cost 64.4 eV, as @sec:per-one-peak-two-peaks shows. When you meet a table with one number for each element, ask which electron it speaks about. It is nearly always the one that is easiest to take.
+*"The ionization energy of lithium is 5.4 eV, so 5.4 eV is the energy that frees an electron of lithium."* The number belongs to one electron of the three, the cheapest. The two others cost 64.4 eV each, if it is the first to go, as @sec:per-one-peak-two-peaks shows. When you meet a table with one number for each element, ask which electron it speaks about. It is nearly always the one that is easiest to take.
 :::
 
 ::: check chk:electrons-weighed-by-light
