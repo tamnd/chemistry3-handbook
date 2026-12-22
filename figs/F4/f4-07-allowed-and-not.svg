@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure f4-07-allowed-and-not from figs/F4/f4-07-allowed-and-not.py, function allowed_and_not; fig:arr-allowed-and-not -->
-<metadata id="m3-figure">{"name": "f4-07-allowed-and-not", "source": "figs/F4/f4-07-allowed-and-not.py", "function": "allowed_and_not", "labels": ["fig:arr-allowed-and-not"], "sha256": "39b70367ee3b84188331f6f105d865127a5f0afcd124b4ee670a4188b5c63b29", "kind": "structure", "alt": "Four pairs of drawings. Allowed: the two drawings of the acetate ion, 24 outer electrons in each, and the two of ozone, 18 in each. Not allowed: hydrogen cyanide HCN and hydrogen isocyanide CNH, 10 in each, where a hydrogen atom has moved. Not allowed: the nitrite ion with 18 outer electrons and nitrogen dioxide with 17."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-allowed-and-not", "source": "figs/F4/f4-07-allowed-and-not.py", "function": "allowed_and_not", "labels": ["fig:arr-allowed-and-not"], "sha256": "7818237bdee21c67ec27bc209c1fc4b1759c575c213e4db5ad645b2a4614446e", "kind": "structure", "alt": "Four pairs of drawings. Allowed: the two drawings of the acetate ion, 24 outer electrons in each, and the two of ozone, 18 in each. Not allowed: hydrogen cyanide HCN and hydrogen isocyanide CNH, 10 in each, where a hydrogen atom has moved. Not allowed: the nitrite ion with 18 outer electrons and nitrogen dioxide with 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
