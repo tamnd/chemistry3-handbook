@@ -10,7 +10,7 @@ At the start of this chapter you made a prediction. You take twice as much soda 
 
 Write it down once more before you start: with 5 g of acid, the loss stops growing at ______ g of soda, because ______.
 
-::: lab lab:eqp-lost-mass (The lost mass) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="baking-soda 36 g, citric-acid 30 g 5 %, water, safety-glasses 2 pieces"}
+::: lab lab:eqp-lost-mass (The lost mass) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="baking-soda 36 g, citric-acid 30 g 5 %, water, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
 You fill six cups, one after the other. Each has the same acid, and each gets another amount of soda. For each one you write down the mass before and the mass after.
 
