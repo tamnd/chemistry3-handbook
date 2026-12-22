@@ -76,7 +76,7 @@ A staircase is good, and a straight line is better. A straight line you can cont
 
 First he turned the wavelength into a frequency. The *frequency* $f$ is the number of waves that pass in one second. A short wave has a high frequency. For X-rays the frequency is huge, so we count it in billions of billions for each second. In a billionth of a billionth of a second light goes 0.2998 nm. As many waves pass in this time as fit into this length. So divide 0.2998 by the wavelength in nm, and you have $f$.
 
-Then he took the square root. @fig:mos-from-line-to-number does the two steps for you, for all ten metals. You do not have to do them again in this chapter.
+Then he took the square root. @fig:mos-from-line-to-number does the two steps for you, for all ten metals. You only read them here. In @lab:mos-measure-the-staircase you do them on your own numbers.
 
 ::: figure fig:mos-from-line-to-number {fig=s13-09-from-line-to-number width=1}
 From the measured wavelength to the frequency, and from there to its root. Compare the last column line by line. How large is the step from one metal to the next?
