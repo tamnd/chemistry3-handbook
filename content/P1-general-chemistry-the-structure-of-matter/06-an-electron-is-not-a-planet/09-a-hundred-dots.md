@@ -17,7 +17,7 @@ You need a washable felt pen with a soft tip, two sheets of paper, a pair of com
 ::: safety {}
 
 - **Wear safety glasses.** A pen that lands on its tip can jump up, and a drop of ink can fly. Lean back, so that your face is never over the sheet.
-- **Only a felt pen with a soft tip falls here.** A pencil, a ball pen, a pair of compasses or a dart has a hard point, which can go into a hand or a foot. So close the compasses and put them away before the first drop.
+- **Only a felt pen with a soft tip falls here.** A pencil, a ball pen, a pair of compasses or a dart has a hard point, which can go into a hand or a foot. So close the compasses and put them away before each round of drops.
 - **Let the pen go, and do not throw it.** The tip starts 20 cm above the sheet and no higher, because a pen that falls farther jumps farther. Your other hand lies in your lap. If the pen rolls off the table, let it fall and pick it up afterwards.
 - **The cap of the pen can stick in the throat of a small child.** So do the lab where no child under six years is in the room, and keep the cap in your pocket. At the end put the cap on the pen, and put the pen where a small child cannot reach it.
 - **Ink:** the newspaper protects the table. Do not eat or drink here, and wash your hands at the end.
@@ -35,8 +35,8 @@ You need a washable felt pen with a soft tip, two sheets of paper, a pair of com
 
 3. Hold the pen at its upper end between two fingers, with the tip down and 20 cm above the middle of the sheet, as in @fig:orb-lab-darts-setup. Check the height with the ruler, then put the ruler aside. Aim at the point, lean back and let go.
 4. A pen that falls over draws a tail. Only the thick end of the mark counts, where the tip came down.
-5. Try ten drops on the other sheet first, with a point in its middle. If seven or more of them lie within 2 cm of the point, you aim too well for these rings. Then draw your rings 0.5 cm wide.
-6. Now drop the pen a hundred times on the sheet with the rings. Aim at the point each time, also when the last drop went wrong. Each drop counts, and one that misses the rings goes into the row "outside".
+5. Lay the other sheet, with a point in its middle, on the newspaper and try ten drops there first. If seven or more of them lie within 2 cm of the point, you aim too well for these rings. Then draw your rings 0.5 cm wide. Put the compasses away again before the next drop.
+6. Now lay the sheet with the rings on the newspaper again and drop the pen on it a hundred times. Aim at the point each time, also when the last drop went wrong. Each drop counts, and one that misses the rings goes into the row "outside".
 
 ::: figure fig:orb-lab-darts-setup {fig=p1-06-lab-darts-setup width=1}
 The table from the side, and one mark enlarged. The drawing is not to scale.
@@ -104,7 +104,7 @@ The pen is a poor electron in one point. It has a path. You saw it fall, and wit
 No reader has sent a result yet. These are the causes that we expect.
 
 - **Nearly all dots lie in rings 1 and 2.** You aim well. Draw rings of 0.5 cm.
-- **The crowd lies beside the point.** Perhaps your hand always lets the pen go a little to one side. Find the middle of the crowd by eye, draw new rings around it, and say so in your notes.
+- **The crowd lies beside the point.** Perhaps your hand always lets the pen go a little to one side. Find the middle of the crowd by eye, draw new rings around it, and say so in your notes. Put the compasses away again before you drop anything more.
 - **The marks are lines, and no end is thicker.** The pen came down on its side. Hold it at the last centimetre of the shaft, and wait until it hangs straight before you let go. The height stays 20 cm.
 
 ## Change one thing
