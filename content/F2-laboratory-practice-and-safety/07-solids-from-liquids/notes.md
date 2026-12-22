@@ -14,7 +14,7 @@ When you type his rows into a spreadsheet, you are the next in this line. And yo
 
 ## One open question
 
-When will the first crystal come? The curve cannot tell, and at present nobody can tell for certain. The first moment of a crystal takes place among a few molecules, for a tiny part of a second. A review of computer simulations from 2016 says that the usual theory has been called into question again and again, and it lists what is still open [@sosso2016]. In your kitchen you can see the question itself: prepare two equal cups, and they will not begin on the same day.
+When will the first crystal come? The curve cannot tell, and at present nobody can tell for certain. The first moment of a crystal takes place among a few molecules, for a tiny part of a second. A review of computer simulations from 2016 says that the usual theory has been called into question again and again, and it lists what is still open [@sosso2016]. You can see the question itself: make the cup of sugar of @lab:cry-sugar-and-epsom twice, by its safety box. The two equal cups will hardly begin on the same day.
 
 ## Where it goes
 
@@ -30,4 +30,4 @@ Chapter 8 parts liquids from liquids, and it says how a salt can dry them. Chapt
 2. For an exam a student writes "yield 85 percent" and leaves out that the crystals were still wet. Is that a lie, a mistake, or bad luck? Does the answer change if it is about a medicine?
 3. A salt works by the sea and a cook who makes stock from bones both take water away. Who of the two should care about what stays in the last liquid?
 
-And one thing to show. Give somebody a glass of clear salt water and a coffee filter, and ask for the salt. Say nothing while they pour. How long does it take until the filter lies on the table, and what do they ask for then?
+And one thing to show. Give somebody clear salt water in a plastic cup with "lab, not food" on it, and a coffee filter, and ask for the salt. Say nothing while they pour. What do they ask for when the filter does not help? The safety box of @lab:cry-three-parts holds here too, with safety glasses for everybody at the table. Nobody drinks the water, and afterwards it goes into the sink.
