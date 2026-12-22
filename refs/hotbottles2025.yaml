@@ -1,0 +1,10 @@
+key: hotbottles2025
+type: dataset
+authors: [Angelicque E. White, David M. Karl]
+title: "Hawaii Ocean Time-series bottle data"
+publisher: Biological and Chemical Oceanography Data Management Office
+year: 2025
+doi: 10.26008/1912/bco-dmo.3773.3
+accessed: 2026-12-22
+open: true
+note: The water from each bottle of each cruise, at all depths. We use the fifteen bottles of cruise 348 with total carbon and alkalinity. Licence CC BY 4.0.
