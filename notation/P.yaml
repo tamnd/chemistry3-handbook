@@ -22,6 +22,10 @@ conventions:
   - "An equilibrium constant is a pure number. Each concentration in it is divided by the standard concentration 1 mol/L."
   - "The rate of a reaction is the change of concentration divided by the coefficient of the substance in the equation, so that all substances give the same rate."
   - "An electrode potential is a reduction potential, against the standard hydrogen electrode."
+  - "An energy of attraction is negative, and zero means far apart and at rest. So a bond energy is positive: it is the energy that parts the atoms."
+  - "P1 has a pressure of 1 bar and a temperature of 25 °C (298.15 K) as its room conditions."
+  - "The energies E_\\mathrm{i} and E_\\mathrm{ea} belong to one atom, in J or eV. A value in kJ/mol is this energy times the Avogadro constant. An electron affinity is positive when the atom gives energy out as it takes the electron."
+  - "The dipole moment is a vector from the negative end to the positive end, as IUPAC has it."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -151,6 +155,222 @@ symbols:
     meaning: speed of a particle
     concept: ""
     volume: P1/13-the-crowd-in-the-box
+    local: true
+  - latex: v
+    macro: ""
+    meaning: speed of a particle
+    concept: ""
+    volume: P1/06-an-electron-is-not-a-planet
+    local: true
+  - latex: y
+    macro: ""
+    meaning: height in a column of grains
+    concept: ""
+    volume: P1/01-who-has-seen-an-atom
+    local: true
+  - latex: A
+    macro: ""
+    meaning: mass number
+    concept: mass-number
+    volume: P1/04-what-is-inside
+    local: true
+  - latex: E_\mathrm{k}
+    macro: ""
+    meaning: kinetic energy
+    concept: ""
+    volume: P1/04-what-is-inside
+    local: false
+  - latex: R_\mathrm{H}
+    macro: ""
+    meaning: Rydberg constant of hydrogen
+    concept: ""
+    volume: P1/05-the-bar-code-of-light
+    local: false
+  - latex: n
+    macro: ""
+    meaning: principal quantum number
+    concept: quantum-number
+    volume: P1/05-the-bar-code-of-light
+    local: true
+  - latex: n
+    macro: ""
+    meaning: principal quantum number
+    concept: quantum-number
+    volume: P1/06-an-electron-is-not-a-planet
+    local: true
+  - latex: n
+    macro: ""
+    meaning: principal quantum number
+    concept: quantum-number
+    volume: P1/07-why-does-the-table-have-this-shape
+    local: true
+  - latex: n
+    macro: ""
+    meaning: principal quantum number
+    concept: quantum-number
+    volume: P1/08-pull-and-shield
+    local: true
+  - latex: m_\ell
+    macro: ""
+    meaning: magnetic quantum number
+    concept: quantum-number
+    volume: P1/06-an-electron-is-not-a-planet
+    local: true
+  - latex: m_\ell
+    macro: ""
+    meaning: magnetic quantum number
+    concept: quantum-number
+    volume: P1/07-why-does-the-table-have-this-shape
+    local: true
+  - latex: m_\ell
+    macro: ""
+    meaning: magnetic quantum number
+    concept: quantum-number
+    volume: P1/08-pull-and-shield
+    local: true
+  - latex: m_\ell
+    macro: ""
+    meaning: magnetic quantum number
+    concept: quantum-number
+    volume: P1/12-the-magnet-and-the-liquid-oxygen
+    local: true
+  - latex: m_s
+    macro: ""
+    meaning: spin quantum number
+    concept: quantum-number
+    volume: P1/06-an-electron-is-not-a-planet
+    local: true
+  - latex: m_s
+    macro: ""
+    meaning: spin quantum number
+    concept: quantum-number
+    volume: P1/07-why-does-the-table-have-this-shape
+    local: true
+  - latex: m_s
+    macro: ""
+    meaning: spin quantum number
+    concept: quantum-number
+    volume: P1/08-pull-and-shield
+    local: true
+  - latex: m_s
+    macro: ""
+    meaning: spin quantum number
+    concept: quantum-number
+    volume: P1/12-the-magnet-and-the-liquid-oxygen
+    local: true
+  - latex: \psi
+    macro: ""
+    meaning: wave function of an electron
+    concept: wave-function
+    volume: P1/06-an-electron-is-not-a-planet
+    local: true
+  - latex: \psi
+    macro: ""
+    meaning: wave function of an electron
+    concept: wave-function
+    volume: P1/07-why-does-the-table-have-this-shape
+    local: true
+  - latex: \psi
+    macro: ""
+    meaning: wave function of an electron
+    concept: wave-function
+    volume: P1/08-pull-and-shield
+    local: true
+  - latex: \psi
+    macro: ""
+    meaning: wave function of an electron
+    concept: wave-function
+    volume: P1/09-give-share-or-pool
+    local: true
+  - latex: \psi
+    macro: ""
+    meaning: wave function of an electron
+    concept: wave-function
+    volume: P1/12-the-magnet-and-the-liquid-oxygen
+    local: true
+  - latex: E_\mathrm{i}
+    macro: ""
+    meaning: ionization energy
+    concept: ionization-energy
+    volume: P1/07-why-does-the-table-have-this-shape
+    local: false
+  - latex: E_\mathrm{ea}
+    macro: ""
+    meaning: electron affinity
+    concept: electron-affinity
+    volume: P1/08-pull-and-shield
+    local: false
+  - latex: \sigma
+    macro: ""
+    meaning: shielding constant
+    concept: shielding
+    volume: P1/08-pull-and-shield
+    local: true
+  - latex: \chi
+    macro: ""
+    meaning: electronegativity
+    concept: electronegativity
+    volume: P1/08-pull-and-shield
+    local: false
+  - latex: d
+    macro: ""
+    meaning: distance between two nuclei
+    concept: bond-length
+    volume: P1/09-give-share-or-pool
+    local: false
+  - latex: D
+    macro: ""
+    meaning: bond energy
+    concept: bond-energy
+    volume: P1/09-give-share-or-pool
+    local: false
+  - latex: q
+    macro: ""
+    meaning: charge of an ion
+    concept: ""
+    volume: P1/09-give-share-or-pool
+    local: true
+  - latex: \theta
+    macro: ""
+    meaning: bond angle
+    concept: ""
+    volume: P1/11-why-is-water-bent
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: energy of one atomic level
+    concept: ""
+    volume: P1/12-the-magnet-and-the-liquid-oxygen
+    local: true
+  - latex: \beta
+    macro: ""
+    meaning: coupling of two atomic levels
+    concept: ""
+    volume: P1/12-the-magnet-and-the-liquid-oxygen
+    local: true
+  - latex: a
+    macro: ""
+    meaning: van der Waals constant of the attraction
+    concept: real-gas
+    volume: P1/13-the-crowd-in-the-box
+    local: true
+  - latex: b
+    macro: ""
+    meaning: van der Waals constant of the size
+    concept: real-gas
+    volume: P1/13-the-crowd-in-the-box
+    local: true
+  - latex: \varepsilon
+    macro: ""
+    meaning: depth of the energy well between two molecules
+    concept: ""
+    volume: P1/14-sticky-molecules
+    local: true
+  - latex: \mu
+    macro: ""
+    meaning: dipole moment
+    concept: dipole-moment
+    volume: P1/14-sticky-molecules
     local: true
   # P2 General Chemistry: Reactions and Energy
   - latex: c

@@ -1,0 +1,29 @@
+code: P1
+title: "General Chemistry: The Structure of Matter"
+description: >-
+  Nobody has seen an atom with the eyes alone, so why does anybody believe in atoms? This volume starts with that doubt and answers it with experiments. You count atoms with a battery and a clock, you read the light of hydrogen like a bar code, and you find out what holds salt, water and copper together. Then you take a formula, foretell the shape of the molecule and its pull on its neighbours, and check your answer against what other people measured. At each step the question is the same: how do we know?
+slug: general-chemistry-the-structure-of-matter
+level: undergraduate
+year: 1
+budget: 460
+prerequisites: [S18]
+math3: []
+phys3: []
+cas: [65, 78]
+units: SI
+lean_lib: P1
+chapters:
+  - 01-who-has-seen-an-atom
+  - 02-counting-by-weighing
+  - 03-who-runs-out-first
+  - 04-what-is-inside
+  - 05-the-bar-code-of-light
+  - 06-an-electron-is-not-a-planet
+  - 07-why-does-the-table-have-this-shape
+  - 08-pull-and-shield
+  - 09-give-share-or-pool
+  - 10-dots-that-predict
+  - 11-why-is-water-bent
+  - 12-the-magnet-and-the-liquid-oxygen
+  - 13-the-crowd-in-the-box
+  - 14-sticky-molecules

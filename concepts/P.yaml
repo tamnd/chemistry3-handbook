@@ -37,11 +37,31 @@
   home: P1/02-counting-by-weighing
   prerequisites: [mole]
   first_met: S15
+- id: avogadro-constant
+  term:
+    en: Avogadro constant
+  home: P1/02-counting-by-weighing
+  prerequisites: [mole]
+  first_met: S15
+- id: molar-volume
+  term:
+    en: molar volume
+  forms:
+    en: [molar volumes]
+  home: P1/02-counting-by-weighing
+  prerequisites: [mole]
+- id: empirical-formula
+  term:
+    en: empirical formula
+  forms:
+    en: [empirical formulas]
+  home: P1/02-counting-by-weighing
+  prerequisites: [mole, chemical-formula]
 - id: limiting-reagent
   term:
     en: limiting reagent
   forms:
-    en: [limiting reagents]
+    en: [limiting reagents, limiting reactant, limiting reactants]
   home: P1/03-who-runs-out-first
   prerequisites: [mole, chemical-equation]
   first_met: S15
@@ -63,6 +83,20 @@
   home: P1/04-what-is-inside
   prerequisites: [atomic-nucleus]
   first_met: S13
+- id: mass-number
+  term:
+    en: mass number
+  forms:
+    en: [mass numbers]
+  home: P1/04-what-is-inside
+  prerequisites: [atomic-nucleus, proton-number]
+- id: mass-spectrum
+  term:
+    en: mass spectrum
+  forms:
+    en: [mass spectra]
+  home: P1/04-what-is-inside
+  prerequisites: [isotope, ion]
 - id: energy-level
   term:
     en: energy level
@@ -71,6 +105,19 @@
     en: [energy levels]
   home: P1/05-the-bar-code-of-light
   prerequisites: [atom]
+- id: photon
+  term:
+    en: photon
+  forms:
+    en: [photons]
+  home: P1/05-the-bar-code-of-light
+- id: emission-spectrum
+  term:
+    en: emission spectrum
+  forms:
+    en: [emission spectra]
+  home: P1/05-the-bar-code-of-light
+  prerequisites: [photon]
 - id: orbital
   term:
     en: orbital
@@ -87,6 +134,34 @@
     en: [quantum numbers]
   home: P1/06-an-electron-is-not-a-planet
   prerequisites: [orbital]
+- id: wave-function
+  term:
+    en: wave function
+  forms:
+    en: [wave functions]
+  home: P1/06-an-electron-is-not-a-planet
+  prerequisites: [energy-level]
+- id: electron-density
+  term:
+    en: electron density
+  forms:
+    en: [electron densities]
+  home: P1/06-an-electron-is-not-a-planet
+  prerequisites: [wave-function]
+- id: node
+  term:
+    en: node
+  forms:
+    en: [nodes]
+  home: P1/06-an-electron-is-not-a-planet
+  prerequisites: [wave-function]
+- id: electron-spin
+  term:
+    en: electron spin
+  forms:
+    en: [electron spins]
+  home: P1/06-an-electron-is-not-a-planet
+  prerequisites: [quantum-number]
 - id: electron-configuration
   term:
     en: electron configuration
@@ -96,6 +171,20 @@
   home: P1/07-why-does-the-table-have-this-shape
   prerequisites: [orbital, quantum-number]
   first_met: S13
+- id: photoelectron-spectrum
+  term:
+    en: photoelectron spectrum
+  forms:
+    en: [photoelectron spectra]
+  home: P1/07-why-does-the-table-have-this-shape
+  prerequisites: [photon, energy-level]
+- id: subshell
+  term:
+    en: subshell
+  forms:
+    en: [subshells]
+  home: P1/07-why-does-the-table-have-this-shape
+  prerequisites: [orbital, quantum-number]
 - id: effective-nuclear-charge
   term:
     en: effective nuclear charge
@@ -122,6 +211,25 @@
   home: P1/08-pull-and-shield
   prerequisites: [effective-nuclear-charge]
   first_met: S14
+- id: shielding
+  term:
+    en: shielding
+  home: P1/08-pull-and-shield
+  prerequisites: [electron-configuration]
+- id: atomic-radius
+  term:
+    en: atomic radius
+  forms:
+    en: [atomic radii]
+  home: P1/08-pull-and-shield
+  prerequisites: [effective-nuclear-charge]
+- id: electron-affinity
+  term:
+    en: electron affinity
+  forms:
+    en: [electron affinities]
+  home: P1/08-pull-and-shield
+  prerequisites: [electron-configuration, ion]
 - id: ionic-bond
   term:
     en: ionic bond
@@ -149,6 +257,29 @@
   home: P1/09-give-share-or-pool
   prerequisites: [orbital]
   first_met: S14
+- id: bond-energy
+  term:
+    en: bond energy
+  forms:
+    en: [bond energies]
+  home: P1/09-give-share-or-pool
+  prerequisites: [covalent-bond]
+- id: bond-length
+  term:
+    en: bond length
+  forms:
+    en: [bond lengths]
+  home: P1/09-give-share-or-pool
+  prerequisites: [covalent-bond]
+  first_met: S14
+- id: polar-bond
+  term:
+    en: polar bond
+  forms:
+    en: [polar bonds]
+  home: P1/09-give-share-or-pool
+  prerequisites: [covalent-bond, electronegativity]
+  first_met: S14
 - id: lewis-structure
   term:
     en: Lewis structure
@@ -172,6 +303,17 @@
     vi: cộng hưởng
   home: P1/10-dots-that-predict
   prerequisites: [lewis-structure]
+- id: octet-rule
+  term:
+    en: octet rule
+  home: P1/10-dots-that-predict
+  prerequisites: [lewis-structure]
+  first_met: S14
+- id: delocalization
+  term:
+    en: delocalization
+  home: P1/10-dots-that-predict
+  prerequisites: [resonance]
 - id: electron-pair-repulsion
   term:
     en: electron-pair repulsion
@@ -186,6 +328,21 @@
     en: [dipole moments]
   home: P1/11-why-is-water-bent
   prerequisites: [electronegativity]
+- id: electron-domain
+  term:
+    en: electron domain
+  forms:
+    en: [electron domains]
+  home: P1/11-why-is-water-bent
+  prerequisites: [lewis-structure]
+- id: polar-molecule
+  term:
+    en: polar molecule
+  forms:
+    en: [polar molecules]
+  home: P1/11-why-is-water-bent
+  prerequisites: [dipole-moment, polar-bond]
+  first_met: S14
 - id: hybrid-orbital
   term:
     en: hybrid orbital
@@ -202,6 +359,27 @@
     en: [molecular orbitals]
   home: P1/12-the-magnet-and-the-liquid-oxygen
   prerequisites: [orbital, covalent-bond]
+- id: antibonding-orbital
+  term:
+    en: antibonding orbital
+  forms:
+    en: [antibonding orbitals]
+  home: P1/12-the-magnet-and-the-liquid-oxygen
+  prerequisites: [molecular-orbital]
+- id: bond-order
+  term:
+    en: bond order
+  forms:
+    en: [bond orders]
+  home: P1/12-the-magnet-and-the-liquid-oxygen
+  prerequisites: [molecular-orbital]
+- id: paramagnetism
+  term:
+    en: paramagnetism
+  forms:
+    en: [paramagnetic]
+  home: P1/12-the-magnet-and-the-liquid-oxygen
+  prerequisites: [electron-spin]
 - id: ideal-gas
   term:
     en: ideal gas
@@ -211,6 +389,32 @@
   home: P1/13-the-crowd-in-the-box
   prerequisites: [amount-of-substance]
   first_met: S16
+- id: gas-pressure
+  term:
+    en: gas pressure
+  home: P1/13-the-crowd-in-the-box
+  prerequisites: [particle-model]
+- id: thermodynamic-temperature
+  term:
+    en: thermodynamic temperature
+  forms:
+    en: [thermodynamic temperatures, absolute temperature]
+  home: P1/13-the-crowd-in-the-box
+  prerequisites: [particle-model]
+- id: energy-distribution
+  term:
+    en: energy distribution
+  forms:
+    en: [energy distributions]
+  home: P1/13-the-crowd-in-the-box
+  prerequisites: [thermodynamic-temperature]
+- id: real-gas
+  term:
+    en: real gas
+  forms:
+    en: [real gases]
+  home: P1/13-the-crowd-in-the-box
+  prerequisites: [ideal-gas]
 - id: intermolecular-force
   term:
     en: intermolecular force
@@ -229,6 +433,25 @@
   home: P1/14-sticky-molecules
   prerequisites: [intermolecular-force]
   first_met: S14
+- id: dispersion-force
+  term:
+    en: dispersion force
+  forms:
+    en: [dispersion forces]
+  home: P1/14-sticky-molecules
+  prerequisites: [intermolecular-force]
+- id: dipole-dipole-force
+  term:
+    en: dipole-dipole force
+  forms:
+    en: [dipole-dipole forces]
+  home: P1/14-sticky-molecules
+  prerequisites: [intermolecular-force, dipole-moment]
+- id: surface-tension
+  term:
+    en: surface tension
+  home: P1/14-sticky-molecules
+  prerequisites: [intermolecular-force]
 
 # P2 General Chemistry: Reactions and Energy
 - id: solution
