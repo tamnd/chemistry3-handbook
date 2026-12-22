@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.87pt" height="200.31pt" viewBox="0 0 296.87 200.31">
 <!-- figure p2-07-same-end-faster from figs/P2/p2-07-same-end-faster.py, function same_end_faster; fig:cat-same-end-faster -->
-<metadata id="m3-figure">{"name": "p2-07-same-end-faster", "source": "figs/P2/p2-07-same-end-faster.py", "function": "same_end_faster", "labels": ["fig:cat-same-end-faster"], "sha256": "2db5ceaf491d060f4a01e8bb2f739098f781bd585826412d329c16e57ce3515f", "kind": "graph", "alt": "A graph of the volume of oxygen against time. With one part of yeast the curve rises to half of 210 millilitres in 20 seconds, with two parts in 10 seconds. Both level off at 210 millilitres. Without yeast the line stays at zero."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-same-end-faster", "source": "figs/P2/p2-07-same-end-faster.py", "function": "same_end_faster", "labels": ["fig:cat-same-end-faster"], "sha256": "3328184e2a1a5cde08dd080b541171891f3c11f53584e10a80add068b590e51e", "kind": "graph", "alt": "A graph of the volume of oxygen against time. With one part of yeast the curve rises to half of 210 millilitres in 20 seconds, with two parts in 10 seconds. Both level off at 210 millilitres. Without yeast the line stays at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

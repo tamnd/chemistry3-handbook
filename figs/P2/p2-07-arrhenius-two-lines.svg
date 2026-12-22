@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.08pt" height="214.94pt" viewBox="0 0 298.08 214.94">
 <!-- figure p2-07-arrhenius-two-lines from figs/P2/p2-07-arrhenius-two-lines.py, function arrhenius_two_lines; fig:cat-arrhenius-two-lines -->
-<metadata id="m3-figure">{"name": "p2-07-arrhenius-two-lines", "source": "figs/P2/p2-07-arrhenius-two-lines.py", "function": "arrhenius_two_lines", "labels": ["fig:cat-arrhenius-two-lines"], "sha256": "ca23a890bc7e5229c8c164e7a5b19d909d01a8eb4ce015778f09061474372ffe", "kind": "graph", "alt": "A graph of the rate constant on a log axis against 1000 divided by the temperature in kelvin. A flat line belongs to steel and has a thick part from 280 to 100 degrees Celsius, where it was measured. A steep dashed line belongs to the molecules that break by themselves. The two lines cross at the left, near 660 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-arrhenius-two-lines", "source": "figs/P2/p2-07-arrhenius-two-lines.py", "function": "arrhenius_two_lines", "labels": ["fig:cat-arrhenius-two-lines"], "sha256": "61c79d85846d256b62af912afee5a1cf3d0c1536867a0754353283f5cafce4f6", "kind": "graph", "alt": "A graph of the rate constant on a log axis against 1000 divided by the temperature in kelvin. A flat line belongs to steel and has a thick part from 280 to 100 degrees Celsius, where it was measured. A steep dashed line belongs to the molecules that break by themselves. The two lines cross at the left, near 660 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

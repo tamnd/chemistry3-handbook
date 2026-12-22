@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.07pt" height="102.22pt" viewBox="0 0 374.07 102.22">
 <!-- figure p2-07-crowding from figs/P2/p2-07-crowding.py, function crowding; fig:cat-crowding -->
-<metadata id="m3-figure">{"name": "p2-07-crowding", "source": "figs/P2/p2-07-crowding.py", "function": "crowding", "labels": ["fig:cat-crowding"], "sha256": "b8c52fd667144fb00ae839a73414aa753e21cb1a41896e9c3b1fc2d8c7428b1f", "kind": "particles", "alt": "Left: a graph of the rate against the amount of carbon monoxide. It rises steeply, has a peak at 2, and falls slowly; at 20 it is a third of the peak. Right: three surfaces from above with 64 places. Few: 6 with CO and 29 with oxygen. Best: 32 with CO and 16 with oxygen. Crowded: 58 with CO and 3 with oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-crowding", "source": "figs/P2/p2-07-crowding.py", "function": "crowding", "labels": ["fig:cat-crowding"], "sha256": "3a9fc122efe7c19ef57bf85a76252b74aa4a265c12892ac866fb372cd98ca9a9", "kind": "particles", "alt": "Left: a graph of the rate against the amount of carbon monoxide. It rises steeply, has a peak at 2, and falls slowly; at 20 it is a third of the peak. Right: three surfaces from above with 64 places. Few: 6 with CO and 29 with oxygen. Best: 32 with CO and 16 with oxygen. Crowded: 58 with CO and 3 with oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

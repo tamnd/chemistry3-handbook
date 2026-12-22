@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.51pt" height="207.33pt" viewBox="0 0 285.51 207.33">
 <!-- figure p2-07-volcano from figs/P2/p2-07-volcano.py, function volcano; fig:cat-volcano -->
-<metadata id="m3-figure">{"name": "p2-07-volcano", "source": "figs/P2/p2-07-volcano.py", "function": "volcano", "labels": ["fig:cat-volcano"], "sha256": "a334c6b90e1945ad8bf0541fa4c57efff42a2afa0913238aba053a30283778b4", "kind": "graph", "alt": "Twelve metals in a graph with the temperature growing downward. Gold and silver are low at the left, platinum and iridium at the top near 320 kilojoule per mole, and ruthenium, copper, nickel, cobalt, iron and tungsten go down to the right. Two straight lines through the two sides make the shape of a mountain."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-volcano", "source": "figs/P2/p2-07-volcano.py", "function": "volcano", "labels": ["fig:cat-volcano"], "sha256": "ab888f206b6f5cc1939786459ecc3579d59e5bad0ba6d7cfc7e56882698e02d4", "kind": "graph", "alt": "Twelve metals in a graph with the temperature growing downward. Gold and silver are low at the left, platinum and iridium at the top near 320 kilojoule per mole, and ruthenium, copper, nickel, cobalt, iron and tungsten go down to the right. Two straight lines through the two sides make the shape of a mountain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
