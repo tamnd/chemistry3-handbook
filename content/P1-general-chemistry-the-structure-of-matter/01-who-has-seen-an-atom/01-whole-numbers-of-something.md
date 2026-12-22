@@ -30,7 +30,7 @@ Compare this with a cook. You can put one spoon of salt in a pot of water, or tw
 
 ## Twice, and not one and a half
 
-Now take two compounds of the *same* elements. Carbon that burns with too little air gives carbon monoxide, a poisonous gas that burns with a blue flame. With plenty of air it gives carbon dioxide, the gas in your breath and in Wollaston's tube. Both are made of carbon and oxygen and nothing else. How much oxygen goes with 1 g of carbon in each? The two bars in @fig:ato-carbon-oxides-bars have the answer.
+Now take two compounds of the *same* elements. Carbon that burns with too little air gives carbon monoxide. This gas has no colour and no smell, and it kills [@pubchem2026]. That is why charcoal never burns inside a house, a garage or a tent. With plenty of air it gives carbon dioxide, the gas in your breath and in Wollaston's tube. Both are made of carbon and oxygen and nothing else. How much oxygen goes with 1 g of carbon in each? The two bars in @fig:ato-carbon-oxides-bars have the answer.
 
 ::: figure fig:ato-carbon-oxides-bars {fig=p1-01-carbon-oxides-bars width=1}
 The oxygen that goes with 1 g of carbon in two gases. The numbers come from the atomic masses of today [@ciaaw2026], which rest on many careful analyses.

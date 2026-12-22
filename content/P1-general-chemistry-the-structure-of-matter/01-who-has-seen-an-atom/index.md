@@ -6,9 +6,9 @@ title: Who Has Seen an Atom?
 A strip of kitchen foil, cut in half eight times. The dashed half is put away each time, and the other half is cut again. A drawing to the scale of its ruler.
 :::
 
-Cut a strip of kitchen foil in half. Put one half away and cut the other one again. Then once more. The strip in @fig:ato-opening began with 10 cm. After eight cuts the piece is 0.39 mm long, and your fingers give up.
+Take scissors and cut a strip of kitchen foil in half. Put one half away and cut the other one again. Then once more. The strip in @fig:ato-opening began with 10 cm. After eight cuts the piece would be 0.39 mm long. Long before that the scissors and your fingers give up.
 
-Think on where your fingers stop. A sharper knife and a microscope would help you to go further. Is there a cut after which it is over, because the piece in front of you can no longer be cut and still be aluminium? Or can the cutting go on for ever? And if there is an end, how would you know that you have reached it?
+Think on where the scissors stop. A laboratory with a finer tool and a microscope could go further. Is there a cut after which it is over, because the piece in front of you can no longer be cut and still be aluminium? Or can the cutting go on for ever? And if there is an end, how would you know that you have reached it?
 
 People argued about this for more than two thousand years, and nobody could settle it by thinking. You have been told the answer since you were a child: things are made of atoms. But who has seen one? Suppose a friend says, "I do not believe it. Show me." What do you show?
 
