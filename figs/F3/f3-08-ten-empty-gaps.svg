@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="99.32pt" viewBox="0 0 376.2 99.32">
 <!-- figure f3-08-ten-empty-gaps from figs/F3/f3-08-ten-empty-gaps.py, function ten_empty_gaps; fig:two-ten-empty-gaps -->
-<metadata id="m3-figure">{"name": "f3-08-ten-empty-gaps", "source": "figs/F3/f3-08-ten-empty-gaps.py", "function": "ten_empty_gaps", "labels": ["fig:two-ten-empty-gaps"], "sha256": "f7ae09549f248d4d9de58bfb2b7ad5f547005bdad65b2af85c055d1bc0031248", "kind": "graph", "alt": "An axis from 0 to 24 uncertainties, with a grey zone from 0 to 2. Ten dots for the rod lie between 0.2 and 2.4, most of them in the grey zone. One dot for the globe lies far to the right at 22."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-ten-empty-gaps", "source": "figs/F3/f3-08-ten-empty-gaps.py", "function": "ten_empty_gaps", "labels": ["fig:two-ten-empty-gaps"], "sha256": "1e05aa1d634810ca1b91f4bd48f432e73b20c90066369ce67863ddb7668aa74f", "kind": "graph", "alt": "An axis from 0 to 24 uncertainties, with a grey zone from 0 to 2. Ten dots for the rod lie between 0.2 and 2.4, most of them in the grey zone. One dot for the globe lies far to the right at 22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
