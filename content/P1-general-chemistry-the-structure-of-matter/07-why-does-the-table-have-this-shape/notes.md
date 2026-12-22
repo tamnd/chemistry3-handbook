@@ -15,7 +15,11 @@ Each of these questions has two good sides. Take one to a friend, and change sid
 
 A table with empty places is brave. What does its maker do when something is found for which there is *no* empty place?
 
-It happened to Mendeleev. In 1894 Rayleigh and Ramsay found a new gas in the air and called it argon. It would not react with anything. The way sound travels in it said that its molecule is one single atom, and then the atomic weight had to be near 40. In an appendix to his book Mendeleev looks for a place near chlorine with 35.5, potassium with 39 and calcium with 40. He finds none: "all the positions above potassium in the periodic system are occupied" [@mendeleev1897, p. 497].
+It happened to Mendeleev. In 1894 Rayleigh and Ramsay found a new gas in the air and called it argon. It would not react with anything. The way sound travels in it said that its molecule is one single atom, and then the atomic weight had to be near 40. In an appendix to his book Mendeleev looks for a place near chlorine with 35.5, potassium with 39 and calcium with 40. He finds none: "all the positions above potassium in the periodic system are occupied" [@mendeleev1897, p. 497]. @fig:per-argon-no-place shows his trouble.
+
+::: figure fig:per-argon-no-place {fig=p1-07-argon-no-place width=0.85}
+The same four elements twice. By weight there was no gap for argon (its sign was A then). The count of protons leaves exactly one place, 18, between 17 and 19. The weights of 1895 are those of Mendeleev [@mendeleev1897, p. 497].
+:::
 
 So he looked for a way out. Perhaps argon was no new element. Oxygen has a second form with three atoms in the molecule, ozone. Could argon be nitrogen with three atoms, N₃? The weight would be 42, near enough. It was not a foolish idea, and he said that it was only a proposal, to be tested. He asked for better measurements.
 
@@ -25,7 +29,7 @@ There was a second trouble. Argon weighs a little more than potassium and has to
 
 ## Where is zero? {#sec:per-where-is-zero}
 
-A height needs a sea level. For the depth of an electron we took the free electron at rest as zero, because for a single atom it is the natural choice. In a solid it is not so easy. A piece of metal has a surface, and to get out through it costs an extra price that depends on the surface. So people who measure metals count from the highest level that is filled inside, the Fermi level. For semiconductors the table of this chapter takes the top of the filled band, and for a few gases the free electron [@williams2000].
+A height needs a sea level. For the depth of an electron we took the free electron at rest as zero, because for a single atom it is the natural choice. In a solid it is not so easy. A piece of metal has a surface, and to get out through it costs an extra price that depends on the surface. So people who measure metals count from the highest level that is filled inside, the Fermi level. @fig:per-where-is-zero shows both ways for the 1s electrons of lithium. For semiconductors the table of this chapter takes the top of the filled band, and for a few gases the free electron [@williams2000].
 
 This is why one table has three zeros, and why we starred the numbers in @lab:per-core-levels. The difference is a few electronvolts. For the 1s electrons of argon it is nothing, and for a valence electron it is everything. When you compare two numbers from two tables, first ask both for their zero.
 
