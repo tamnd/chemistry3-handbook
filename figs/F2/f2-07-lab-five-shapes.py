@@ -10,7 +10,7 @@ SHARES = {name: 100 * at(rows, 20) / at(rows, 80) for name, (rows, _) in SOLIDS.
 assert {k: round(100 - v) for k, v in SHARES.items()} == {"sugar": 44, "table salt": 6, "benzoic acid": 89, "salicylic acid": 91}
 
 
-@figure("f2-07-lab-five-shapes", size=(WIDE, 2.7), kind="graph",
+@figure("f2-07-lab-five-shapes", size=(WIDE, 2.4), kind="graph",
         alt="Share of the solubility at 80 degrees, in percent, against temperature from 0 to 80 degrees. All four lines end at 100 percent. Table salt starts at 94 and sugar at 49. "
             "Benzoic and salicylic acid start near 6 and stay close together, below 30 percent until 50 degrees.")
 def shapes(c):
