@@ -39,12 +39,16 @@ Batsanov gives iron, copper, gold and arsenic two values each, one for a lower a
 **Your work.**
 
 1. **The map.** Compute the mean and the difference of the two values on scale B for all 30 substances, and plot them. For an element with itself the difference is zero. Fill the points of the six metals. Write the gap beside each point that has one.
-2. **Your border.** All substances with the same *higher* value lie on one straight line. Show this: if the higher value is $m$, the difference is $2(m - \text{mean})$. Now choose the $m$ that parts the metals best from the rest. In which range may it lie?
+2. **Your border.** All substances with the same *higher* value lie on one straight line. Show this: if the higher value is $m$, the difference is $2(m - \text{mean})$. @fig:bon-lab-one-line has one such line as a pattern. Now choose the $m$ that parts the metals best from the rest. In which range may it lie?
 3. **The border of the book.** Draw the line for 2.10 too. Which points does it put on the wrong side? Why would somebody choose this line?
 4. **The gap.** Plot the gap against the mean, then against the difference, then against the higher value. Which plot has the least scatter?
 5. **Ions or shared pairs.** Chemists call the second group ionic, and ZnS, GaAs, SiC, SiO₂, BN and all the molecules covalent. Look for a border on the *lower* value that parts the two groups. Leave out the metals, $\ce{Mg2Si}$ and CsAu, which belong to neither group. How many stay on the wrong side at best?
 6. **The other scale.** Do steps 1, 2 and 5 again with scale T. Which substances changed their place in the order?
 
+:::
+
+::: figure fig:bon-lab-one-line {fig=p1-09-lab-one-line width=1}
+One line of step 2. In the three substances on it the higher value is that of chlorine, $m = 2.98$. When the mean goes down by 0.5, the difference goes up by 1. Your border is a line with the same slope at another place.
 :::
 
 ## The formula that you need

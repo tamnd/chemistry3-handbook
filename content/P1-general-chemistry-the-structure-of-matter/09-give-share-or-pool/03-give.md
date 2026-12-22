@@ -88,7 +88,11 @@ Try to find the partner of the ion in the middle. There are six ions that could 
 
 The crystal answers. If there were pairs in it, then one of the six distances around each ion would be shorter. X-rays find six equal distances. An ion also carries no label that says which atom had its electron before. @sec:bon-row explains why: a charge pulls on all the others.
 
-NaCl molecules do exist. You find them in the hot vapour over melted salt, where few ions meet. There the distance is 236 pm, and in the solid it is 282 pm. If the solid were a heap of such molecules, you would find both numbers in it: 236 pm inside a molecule and a longer one between two molecules.
+NaCl molecules do exist. You find them in the hot vapour over melted salt, where few ions meet. There the distance is 236 pm, and in the solid it is 282 pm. If the solid were a heap of such molecules, you would find both numbers in it: 236 pm inside a molecule and a longer one between two molecules, as in part (a) of @fig:bon-salt-is-not-pairs.
+:::
+
+::: figure fig:bon-salt-is-not-pairs {fig=p1-09-salt-is-not-pairs width=1}
+Two answers that X-rays could give, for sodium (small) and chlorine (large). (a) A heap of molecules has a short and a long distance. (b) In salt every neighbour is equally far away, to the right, upwards and to the front. The balls are drawn small, so that you see the distances.
 :::
 
 Then what does the formula NaCl say? It says one to one. For each sodium ion there is one chloride ion, in a grain or in a block as big as a house. In a formula of this kind the word "molecule" has no place. We say [formula unit]{.idx}.
@@ -137,7 +141,11 @@ $$ \qty{1389.4}{kJ/mol} \times \frac{100}{282.0} = \qty{492.7}{kJ/mol}. $$
 Each ion feels 1.7476 times as much. One mole of salt has two moles of ions, and each energy belongs to two ions, so the 2 and the ½ cancel:
 $$ 1.7476 \times \qty{492.7}{kJ/mol} = \qty{861}{kJ/mol}. $$
 
-The neighbours in the crystal are farther away than the partner in the gas, and still the crystal pays much more. Many neighbours at a fair distance win against one that is close.
+The neighbours in the crystal are farther away than the partner in the gas, and still the crystal pays much more. Many neighbours at a fair distance win against one that is close. @fig:bon-pair-against-crystal has these numbers side by side.
+:::
+
+::: figure fig:bon-pair-against-crystal {fig=p1-09-pair-against-crystal width=1}
+The bill and the ways to pay it, in kJ for one mole of NaCl. The pair at 282 pm pays less than the pair in the gas. All the neighbours together multiply it by 1.7476. The last bar is the measured value of the next paragraph.
 :::
 
 How good is 861? The next figure has the measured way from the elements to the crystal, in five steps. Sodium metal turns into single atoms, chlorine molecules split, the electron moves over in two steps, and then the ions meet. The last step cannot be measured in one piece. It follows from the others and from the heat of formation, and it pays 787 kJ/mol.
