@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.73pt" height="124.24pt" viewBox="0 0 357.73 124.24">
-<!-- figure p1-11-problem-three-bottles from figs/P1/p1-11-problem-three-bottles.py, function problem_three_bottles; no label -->
-<metadata id="m3-figure">{"name": "p1-11-problem-three-bottles", "source": "figs/P1/p1-11-problem-three-bottles.py", "function": "problem_three_bottles", "labels": [], "sha256": "4e07d1a56e8ee3a3c162474bf09d639e41d9452a94be44dcead7f7635993c963", "kind": "structure", "alt": "Three flat rings of six C, each with two Cl and four H. In (a) the two Cl are on neighbouring carbons, in (b) one carbon lies between them, in (c) they are across from each other."}</metadata>
+<!-- figure p1-11-problem-three-bottles from figs/P1/p1-11-problem-three-bottles.py, function problem_three_bottles; fig:sha-problem-three-bottles -->
+<metadata id="m3-figure">{"name": "p1-11-problem-three-bottles", "source": "figs/P1/p1-11-problem-three-bottles.py", "function": "problem_three_bottles", "labels": ["fig:sha-problem-three-bottles"], "sha256": "4e07d1a56e8ee3a3c162474bf09d639e41d9452a94be44dcead7f7635993c963", "kind": "structure", "alt": "Three flat rings of six C, each with two Cl and four H. In (a) the two Cl are on neighbouring carbons, in (b) one carbon lies between them, in (c) they are across from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

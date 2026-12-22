@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.75pt" height="94.39pt" viewBox="0 0 336.75 94.39">
-<!-- figure p1-11-problem-count from figs/P1/p1-11-problem-count.py, function problem_count; no label -->
-<metadata id="m3-figure">{"name": "p1-11-problem-count", "source": "figs/P1/p1-11-problem-count.py", "function": "problem_count", "labels": [], "sha256": "24f11692f23dabe93990c7980b9a1a4f5e14773095454fe5c021f9524d7bc188", "kind": "molecule-3d", "alt": "Three models with an atom A and six numbered places round it: (a) an octahedron, (b) a prism with a triangle above and the same triangle below, (c) a flat hexagon."}</metadata>
+<!-- figure p1-11-problem-count from figs/P1/p1-11-problem-count.py, function problem_count; fig:sha-problem-count -->
+<metadata id="m3-figure">{"name": "p1-11-problem-count", "source": "figs/P1/p1-11-problem-count.py", "function": "problem_count", "labels": ["fig:sha-problem-count"], "sha256": "24f11692f23dabe93990c7980b9a1a4f5e14773095454fe5c021f9524d7bc188", "kind": "molecule-3d", "alt": "Three models with an atom A and six numbered places round it: (a) an octahedron, (b) a prism with a triangle above and the same triangle below, (c) a flat hexagon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

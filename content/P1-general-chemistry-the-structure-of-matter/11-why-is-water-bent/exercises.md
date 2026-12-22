@@ -36,7 +36,7 @@ This is a question for paper. Only food belongs in the oven.
 :::
 
 ::: exercise exr:sha-straight-water {level=1 kind=estimation}
-In @fig:sha-if-water-were-straight three substances have no dipole moment: methane with 16.0 g/mol becomes a gas at 111 K, carbon dioxide with 44.0 g/mol at 195 K, and carbon disulfide with 76.1 g/mol at 319 K. Suppose that water, with 18.0 g/mol, had no polar sides and followed these three. At which temperature would it boil? Compare with 373 K. Then give two reasons why your number is a guess.
+In @fig:sha-if-water-were-straight three substances have no dipole moment. Methane with 16.0 g/mol becomes a gas at 111 K. Carbon dioxide with 44.0 g/mol does so at 195 K, and carbon disulfide with 76.1 g/mol at 319 K. Suppose that water, with 18.0 g/mol, had no polar sides and followed these three. At which temperature would it boil? Compare with 373 K. Then give two reasons why your number is a guess.
 :::
 
 ::: exercise exr:sha-moment-zero {level=1 kind=derivation}
@@ -54,7 +54,7 @@ Somebody hands you a gas with the formula $\ce{AX4}$. Its dipole moment is zero.
 
 1. How many groups has each of the five marked atoms? Which angle do you expect there?
 2. Which atoms must lie in the plane of the ring, and which one of the five marked atoms can never lie in one plane with all of its neighbours?
-3. A small molecule, methyl methanoate, has an oxygen that is bound just as the atom (c): one neighbour is a carbon with a double bond to another oxygen. Its measured angle is 114.8° [@nistgeometry2022, methyl formate]. Is this on the side that the model expects?
+3. A small molecule, methyl methanoate, has an oxygen that is bound like the atom (c): one neighbour is a carbon with a double bond to another oxygen. Its measured angle is 114.8° [@nistgeometry2022, methyl formate]. Is this on the side that the model expects?
 :::
 
 ::: figure fig:sha-problem-aspirin {fig=p1-11-problem-aspirin width=0.85}

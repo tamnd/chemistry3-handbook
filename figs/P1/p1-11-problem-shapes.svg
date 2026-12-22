@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.97pt" height="141.49pt" viewBox="0 0 276.97 141.49">
-<!-- figure p1-11-problem-shapes from figs/P1/p1-11-problem-shapes.py, function problem_shapes; no label -->
-<metadata id="m3-figure">{"name": "p1-11-problem-shapes", "source": "figs/P1/p1-11-problem-shapes.py", "function": "problem_shapes", "labels": [], "sha256": "6b36fed9a2ebaa0ac92a48da1642d38bf4825f04e201786a013f79acee863ca8", "kind": "molecule-3d", "alt": "Six models with a grey ball A in the middle and white balls X. (a) Three X form a low pyramid with A. (b) Four X at the corners of a flat square. (c) Three X as a letter T. (d) Four X on a square and one above it. (e) Two X almost in one line and two more on one side. (f) Two X at an angle."}</metadata>
+<!-- figure p1-11-problem-shapes from figs/P1/p1-11-problem-shapes.py, function problem_shapes; fig:sha-problem-shapes -->
+<metadata id="m3-figure">{"name": "p1-11-problem-shapes", "source": "figs/P1/p1-11-problem-shapes.py", "function": "problem_shapes", "labels": ["fig:sha-problem-shapes"], "sha256": "6b36fed9a2ebaa0ac92a48da1642d38bf4825f04e201786a013f79acee863ca8", "kind": "molecule-3d", "alt": "Six models with a grey ball A in the middle and white balls X. (a) Three X form a low pyramid with A. (b) Four X at the corners of a flat square. (c) Three X as a letter T. (d) Four X on a square and one above it. (e) Two X almost in one line and two more on one side. (f) Two X at an angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

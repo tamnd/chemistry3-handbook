@@ -27,7 +27,7 @@ Three molecules without a lone pair on the carbon. Each arrow points from the ne
 ::: misconception mis:sha-no-atom-no-room (No atom there does not mean nothing there)
 A friend builds water from three balls and two sticks. He asks: "What stops the two H from moving apart until they are across from each other? There is nothing in the way." What do you show him?
 
-Show him the two lone pairs. His model has balls for atoms, and nobody sells a ball for a pair of electrons. So the thing that bends the molecule is the thing that the model leaves out. The same happens in the name: water is called "bent", and the word says nothing about the reason. When a model of balls and sticks surprises you, ask what stands where you see nothing. The authors of the study see the same gap. They write that it can help students when a drawing shows the pairs on the atom in the middle [@uyulgan2016].
+Show him the two lone pairs. They need room as much as the bonds do, and a little more (@sec:lone-pairs-take-room). His model has balls for atoms, and nobody sells a ball for a pair of electrons. So the thing that bends the molecule is the thing that the model leaves out. The same happens in the name: water is called "bent", and the word says nothing about the reason. When a model of balls and sticks surprises you, ask what stands where you see nothing. The authors of the study see the same gap. They write that it can help students when a drawing shows the pairs on the atom in the middle [@uyulgan2016].
 :::
 
 ::: misconception mis:sha-atoms-push (It is not first of all the atoms that push)

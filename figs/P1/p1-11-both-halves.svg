@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.02pt" height="106.85pt" viewBox="0 0 353.02 106.85">
-<!-- figure p1-11-both-halves from figs/P1/p1-11-both-halves.py, function both_halves; no label -->
-<metadata id="m3-figure">{"name": "p1-11-both-halves", "source": "figs/P1/p1-11-both-halves.py", "function": "both_halves", "labels": [], "sha256": "d6a223f4ea955350aa328a743b6fc5818cfbd35404198191448b86a3d59d67db", "kind": "molecule-3d", "alt": "Three tetrahedral molecules without a lone pair on the carbon, with an arrow at each bond. In methane four short arrows cancel, in tetrachloromethane four long arrows cancel. In trichloromethane three long arrows and one short arrow all point toward the side of the hydrogen, and the molecule has 1.01 debye."}</metadata>
+<!-- figure p1-11-both-halves from figs/P1/p1-11-both-halves.py, function both_halves; fig:sha-both-halves -->
+<metadata id="m3-figure">{"name": "p1-11-both-halves", "source": "figs/P1/p1-11-both-halves.py", "function": "both_halves", "labels": ["fig:sha-both-halves"], "sha256": "d6a223f4ea955350aa328a743b6fc5818cfbd35404198191448b86a3d59d67db", "kind": "molecule-3d", "alt": "Three tetrahedral molecules without a lone pair on the carbon, with an arrow at each bond. In methane four short arrows cancel, in tetrachloromethane four long arrows cancel. In trichloromethane three long arrows and one short arrow all point toward the side of the hydrogen, and the molecule has 1.01 debye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

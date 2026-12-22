@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330pt" height="195.14pt" viewBox="0 0 330 195.14">
-<!-- figure p1-11-three-times-three from figs/P1/p1-11-three-times-three.py, function three_times_three; no label -->
-<metadata id="m3-figure">{"name": "p1-11-three-times-three", "source": "figs/P1/p1-11-three-times-three.py", "function": "three_times_three", "labels": [], "sha256": "d414cf4c90f2fc058d20599cefc92e6046e91994ab4f40157b922f770b4bdfec", "kind": "molecule-3d", "alt": "Above, BF3, NH3 and ClF3 as they are written fast on paper: one letter in the middle and three round it, three times the same star. Below, the models: boron trifluoride is a flat triangle, ammonia a low pyramid with one lone pair, and chlorine trifluoride a T with two lone pairs."}</metadata>
+<!-- figure p1-11-three-times-three from figs/P1/p1-11-three-times-three.py, function three_times_three; fig:sha-three-times-three -->
+<metadata id="m3-figure">{"name": "p1-11-three-times-three", "source": "figs/P1/p1-11-three-times-three.py", "function": "three_times_three", "labels": ["fig:sha-three-times-three"], "sha256": "d414cf4c90f2fc058d20599cefc92e6046e91994ab4f40157b922f770b4bdfec", "kind": "molecule-3d", "alt": "Above, BF3, NH3 and ClF3 as they are written fast on paper: one letter in the middle and three round it, three times the same star. Below, the models: boron trifluoride is a flat triangle, ammonia a low pyramid with one lone pair, and chlorine trifluoride a T with two lone pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

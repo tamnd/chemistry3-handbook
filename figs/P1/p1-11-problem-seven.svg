@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.58pt" height="99.46pt" viewBox="0 0 297.58 99.46">
-<!-- figure p1-11-problem-seven from figs/P1/p1-11-problem-seven.py, function problem_seven; no label -->
-<metadata id="m3-figure">{"name": "p1-11-problem-seven", "source": "figs/P1/p1-11-problem-seven.py", "function": "problem_seven", "labels": [], "sha256": "29d5bb954a4f3ee610a79afc8a2bad23a8b2a761980473816d0a9e712207a35c", "kind": "molecule-3d", "alt": "Left an atom A with one X above, one below and five on a flat ring round it. Right an atom A with seven X at seven of the eight corners of a cube; one corner in front is empty."}</metadata>
+<!-- figure p1-11-problem-seven from figs/P1/p1-11-problem-seven.py, function problem_seven; fig:sha-problem-seven -->
+<metadata id="m3-figure">{"name": "p1-11-problem-seven", "source": "figs/P1/p1-11-problem-seven.py", "function": "problem_seven", "labels": ["fig:sha-problem-seven"], "sha256": "29d5bb954a4f3ee610a79afc8a2bad23a8b2a761980473816d0a9e712207a35c", "kind": "molecule-3d", "alt": "Left an atom A with one X above, one below and five on a flat ring round it. Right an atom A with seven X at seven of the eight corners of a cube; one corner in front is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

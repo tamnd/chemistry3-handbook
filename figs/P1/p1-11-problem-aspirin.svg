@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.32pt" height="194.21pt" viewBox="0 0 161.32 194.21">
-<!-- figure p1-11-problem-aspirin from figs/P1/p1-11-problem-aspirin.py, function problem_aspirin; no label -->
-<metadata id="m3-figure">{"name": "p1-11-problem-aspirin", "source": "figs/P1/p1-11-problem-aspirin.py", "function": "problem_aspirin", "labels": [], "sha256": "16dc28a0847513d9034a3515ac57e992b65720794ca7c2fb07de5dbb69466f9a", "kind": "structure", "alt": "The molecule of aspirin with all its atoms and bonds, drawn flat. Five atoms have a circle: (a) the carbon of the methyl group, (b) the carbon between two oxygens beside it, (c) the oxygen between this carbon and the ring, (d) a carbon of the ring that holds an H, and (e) the oxygen of the acid group that holds an H."}</metadata>
+<!-- figure p1-11-problem-aspirin from figs/P1/p1-11-problem-aspirin.py, function problem_aspirin; fig:sha-problem-aspirin -->
+<metadata id="m3-figure">{"name": "p1-11-problem-aspirin", "source": "figs/P1/p1-11-problem-aspirin.py", "function": "problem_aspirin", "labels": ["fig:sha-problem-aspirin"], "sha256": "16dc28a0847513d9034a3515ac57e992b65720794ca7c2fb07de5dbb69466f9a", "kind": "structure", "alt": "The molecule of aspirin with all its atoms and bonds, drawn flat. Five atoms have a circle: (a) the carbon of the methyl group, (b) the carbon between two oxygens beside it, (c) the oxygen between this carbon and the ring, (d) a carbon of the ring that holds an H, and (e) the oxygen of the acid group that holds an H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

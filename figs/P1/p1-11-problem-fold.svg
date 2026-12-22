@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.39pt" height="71.21pt" viewBox="0 0 241.39 71.21">
-<!-- figure p1-11-problem-fold from figs/P1/p1-11-problem-fold.py, function problem_fold; no label -->
-<metadata id="m3-figure">{"name": "p1-11-problem-fold", "source": "figs/P1/p1-11-problem-fold.py", "function": "problem_fold", "labels": [], "sha256": "5ad0cc001bbdffc0072749ba17a8eeae021fd061ea9212c9619a5cab1bfeb95b", "kind": "molecule-3d", "alt": "Left an atom A with four X in one plane, at the corners of a square. Right the same four X after a fold: two opposite ones stand an angle phi above the plane, the two others as far below it."}</metadata>
+<!-- figure p1-11-problem-fold from figs/P1/p1-11-problem-fold.py, function problem_fold; fig:sha-problem-fold -->
+<metadata id="m3-figure">{"name": "p1-11-problem-fold", "source": "figs/P1/p1-11-problem-fold.py", "function": "problem_fold", "labels": ["fig:sha-problem-fold"], "sha256": "5ad0cc001bbdffc0072749ba17a8eeae021fd061ea9212c9619a5cab1bfeb95b", "kind": "molecule-3d", "alt": "Left an atom A with four X in one plane, at the corners of a square. Right the same four X after a fold: two opposite ones stand an angle phi above the plane, the two others as far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
