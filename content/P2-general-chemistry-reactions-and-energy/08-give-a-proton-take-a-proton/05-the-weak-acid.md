@@ -139,7 +139,7 @@ The pOH is 2.88 and the pH is $14.00 - 2.88 = 11.12$. Did you see 2.88 before? I
 You tell the program what you put into the water, and it finds the pH from the balances of this section, with nothing left out. You give a family as its name, its concentration, the charge of the form that has all its protons, and its $\mathrm{p}K_\mathrm{a}$. For vinegar that is `-acid ethanoic:0.83:0:4.76`.
 
 - Go down to $10^{-7}$ mol/L with `-acid ethanoic:1e-7:0:4.76`. What does the short formula say, and what does the program say? Where does the rest of the oxonium come from?
-- Mix as much ammonia as ethanoic acid, with `-acid ethanoic:0.10:0:4.76 -acid ammonia:0.10:1:9.25`. Guess the pH before you look. How much of the acid is still whole?
+- Let the program mix as much ammonia as ethanoic acid, with `-acid ethanoic:0.10:0:4.76 -acid ammonia:0.10:1:9.25`. Guess the pH before you look. How much of the acid is still whole?
 - Take the phosphate glass from above, with `-acid phosphate:0.050:0:2.15,7.198,12.34 -strong 0.075`. The last number is the charge of the potassium and sodium ions. Then add `-activity`, which counts the crowd of ions. Which of the two answers is nearer to the measured 6.86?
 :::
 

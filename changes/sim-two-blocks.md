@@ -1,1 +1,2 @@
 - Added: the blocks of two simulations that were on main without one: `gas-box` in P1, Section 13.6, and `ph-solver` in P2, Section 8.5.
+- Changed: two tasks of simulation blocks in P2, Sections 8.5 and 9.3, now say that the program does the mixing.
