@@ -1,0 +1,1 @@
+- Added: The content format says how to write the blocks `reaction`, `mechanism` and `substance`, which come with v0.2.0 of `chb`.

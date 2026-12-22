@@ -349,17 +349,17 @@ The label is the tie. In chemistry3-lean the declaration carries `@[book "der:fa
 
 A translated file under `i18n/<lang>/` uses this format, with the extra front matter fields `source`, `source_hash`, `translator` and `reviewed_by`. It has the same blocks, labels, attributes, display math, references and citations as its English file, in the same order ([languages.md](languages.md)).
 
-## 12. What chemistry adds (planned for v0.2.0)
+## 12. What chemistry adds (v0.2.0 of chb)
 
-`chb` does not read any form of this section today. An unknown block is S004 and an unknown command is S013. The section says what will come, so that a writer can plan a chapter. The names can still change. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
+The `chb` that `EDITION` pins, v0.1.0, does not read any form of this section. An unknown block is S004 and an unknown command is S013. Use the forms when `EDITION` pins v0.2.0. The section says what comes, so that a writer can plan a chapter. The plan is in [plan/45-architecture.md](plan/45-architecture.md) and [plan/44-numbers-and-data.md](plan/44-numbers-and-data.md).
 
 | Form | What it will do | Until then |
 | --- | --- | --- |
 | `\ce{...}` | Formulas and equations with charges and states, one parser for the PDF, the EPUB, the web and the checks | `\mathrm`, as `$\mathrm{SO_4^{2-}}$` |
-| `\sub{...}` | The name or the formula of a substance, with a link to its record | The name in words |
-| Block `reaction` | An equation with a number, its conditions and its data | A display with a label |
-| Block `mechanism` | Steps with arrows, checked against the bonds that change | No mechanism with drawn arrows; name the steps in words |
-| Block `substance` | A card made from the record of a substance | A short paragraph |
+| `\sub{...}` | The name or the formula of a substance, with a link to its record. Not made yet | The name in words |
+| Block `reaction`, label `rxn:` | An equation with a number, its conditions and its data | A display with a label |
+| Block `mechanism`, label `mech:` | Steps with arrows, checked against the equation of the reaction | No mechanism with drawn arrows; name the steps in words |
+| Block `substance`, label `sub:` | A card made from the record of a substance | A short paragraph |
 | Checks of `substances/` and `elements.yaml` | The structure of a substance against its formula, its name and its key; the mass from the atomic weights | `python tools/elements.py check`, and the format of section 2 |
 | A check of each equation | Atoms and charge on both sides; oxidation numbers | Two people count |
 | A check of each thermodynamic value | Compares the text with the tables | A citation for each value |
@@ -370,5 +370,27 @@ An equation today is a display, with the arrow in LaTeX:
 ```markdown
 $$ \mathrm{2\,N_2O_5 \rightarrow 4\,NO_2 + O_2} $$ {#eq:fas-n2o5}
 ```
+
+The three blocks have a number from the counter of the statements, as Reaction 6.4:
+
+```markdown
+::: reaction rxn:hydrogen-chlorine (Hydrogen and chlorine)
+$$
+\ce{H2(g) + Cl2(g) -> 2HCl(g)}
+$$
+:::
+
+::: mechanism mech:hydrogen-chlorine (The chain) {reaction=rxn:hydrogen-chlorine record=hydrogen-chlorine}
+The text says what each step does and cites the evidence [@rodebush1933].
+:::
+
+::: substance sub:chlorine
+One or two sentences on the substance.
+:::
+```
+
+- **A reaction** has an equation with an arrow (K010). Each species has a record in `substances/` with the same atoms and charge (K011). A species that nobody can keep in a bottle has no record: name it with `intermediates="Cl, H"`.
+- **A mechanism** names its reaction with `reaction=`. Its steps are the record that `record=` names in `mechanisms/`, or the equations in its text, or both. The steps, each one taken as often as needed, add up to the equation of the reaction (K012). The check counts atoms and charge, so it does not see that a step gives the wrong isomer. The text cites the evidence for the mechanism, or refers to an experiment or a lab (K013).
+- **A substance** takes its record from the name in its label, or from `record=` (K014). The card shows the name, the formula, the molar mass, the CAS number, the state and the hazards of the record. Do not write these again in the text.
 
 When `\ce` works, one pull request for each chapter converts its formulas. So keep them simple: `\mathrm`, `_`, `^`, `+`, `\rightarrow` and `\rightleftharpoons`, and nothing else.
