@@ -22,6 +22,8 @@ You can draw two Lewis structures for ethanoate, with the minus on one oxygen at
 
 A charge that is spread has a lower energy than the same charge in one place, because the electrons that make it push each other away. The water sees this too. The $\mathrm{p}K_\mathrm{a}$ of ethanol is 15.9 [@pubchem2026]. Against 4.76 this is a factor of $10^{11.1}$, more than a hundred billion. In a glass of wine the proton of the alcohol does not count.
 
+Is the spreading the whole story? No. The second oxygen atom also pulls electrons toward itself, and this makes the acid stronger too. How much each of the two does has been argued about for decades. One study with calculations gives the spreading less than half of the gain in the gas, and about two thirds in water [@exner2001].
+
 ## A pull from the side {#sec:pro-pull}
 
 Can you make ethanoic acid stronger and keep its acid group as it is? Yes. Put a chlorine atom in place of a hydrogen atom at the other end. @fig:pro-chloro-ethanoic shows what one, two and three of them do.
@@ -41,7 +43,7 @@ So far one rule did all the work: the better the charge sits, the stronger the a
 It is the weakest. Hydrofluoric acid has $\mathrm{p}K_\mathrm{a}$ 3.16, a weak acid like the one in vinegar, and the other three are strong. @fig:pro-down-the-halogens has the numbers.
 
 ::: figure fig:pro-down-the-halogens {fig=p2-08-down-the-halogens width=1}
-Four acids. (a) The energy that breaks the bond into two atoms. (b) The Gibbs energy that is released when the gas gives its proton to water. Computed from a table of CODATA [@cox1989], at 25 °C and 1 bar.
+Four acids. (a) The energy that breaks the bond into two atoms. (b) The Gibbs energy that is released when the acid, as a gas, goes into water and gives its proton there. Computed from a table of CODATA [@cox1989], at 25 °C and 1 bar.
 :::
 
 The rule did not lie. It left something out. Before the charge can sit anywhere, the bond must break, and the bond of $\ce{HF}$ is almost twice as strong as that of $\ce{HI}$.
@@ -54,10 +56,12 @@ The first stage costs \qty{571}{kJ/mol} for $\ce{HF}$ and \qty{298}{kJ/mol} for 
 - from $\ce{F(g)}$ to $\ce{F-(aq)}$: $-335.35 - 79.38 = -414.73$, in kJ/mol,
 - from $\ce{I(g)}$ to $\ce{I-(aq)}$: $-56.78 - 106.76 = -163.54$, in kJ/mol.
 
-So fluorine gets \qty{251}{kJ/mol} back. The charge does sit best on fluoride, and water helps it there. But 272 is more than 251, and the bond wins by \qty{21}{kJ/mol}.
+So fluorine gets \qty{251}{kJ/mol} back. The charge does sit best on fluoride, but the atom has little to do with it. It takes the electron with 328 and iodine with \qty{295}{kJ/mol} [@nistwebbook2026c; @nistwebbook2026d], only 33 apart. The other 218 come from the water, which can get closer to the small fluoride ion. Now compare: 272 is more than 251, and the bond wins by \qty{21}{kJ/mol}.
 
 In @fig:pro-down-the-halogens (b) the two acids are 47 apart. The other 26 is entropy, $T\Delta S$ from Chapter 4. The small fluoride ion ties down more water around itself than iodide does.
 :::
+
+The figure starts from the gas, and there $\ce{HF}$ still comes out ahead by 6. Why is it then weak in water? Because its whole molecule is at home there as well. Water holds $\ce{HF}$ by hydrogen bonds, and it has to let go of it before the molecule can split. From this start the step costs \qty{18}{kJ/mol}, and that is the $\mathrm{p}K_\mathrm{a}$ of 3.16.
 
 It is a close vote, and it is good to know which side wins where. Along a row of the periodic table the bonds are not so different, and the charge decides. Water at 14.00 is a weaker acid than $\ce{HF}$ at 3.16, and methane gives no proton to water at all. Down a column the bond gets weak fast, and the bond decides.
 
@@ -87,7 +91,7 @@ Read the graph from right to left, and you see what happens to a spoon of washin
 
 ## The pH of rain {#sec:pro-rain}
 
-A drop of rain falls through a kilometre of air. Air is nitrogen, oxygen and argon, and none of these touches the pH. But of every 2,352 molecules of dry air one is $\ce{CO2}$, 425 in a million [@lan2026]. Is that enough to matter?
+A drop of rain falls through a kilometre of air. Air is nitrogen, oxygen and argon, and none of these touches the pH. But of about 2,350 molecules of dry air one is $\ce{CO2}$, or 425 in a million [@lan2026]. Is that enough to matter?
 
 ::: example ex:pro-rain (Clean rain is not neutral)
 First, how much $\ce{CO2}$ goes into the drop? The gas and the water have an equilibrium too, $\ce{CO2(g) <=> CO2(aq)}$. The Gibbs energies of formation of the two are $-394.36$ and \qty{-385.98}{kJ/mol} [@wagman1968], so before rounding $\Delta_\mathrm{r}G^\circ = \qty{8.374}{kJ/mol}$ and $K = \mathrm{e}^{-8374/(8.314 \times 298.15)} = 0.0341$. At 1 bar of air the pressure of $\ce{CO2}$ is $4.25\times10^{-4}$ bar, and
@@ -102,7 +106,7 @@ The pH is 5.60. This looks like the short formula, but here it is not a short cu
 So the cleanest rain is at 5.6, and it has 25 times the oxonium of pure water. The Environmental Protection Agency of the United States gives the same number for normal rain [@epa2026]. It calls rain acid when more than carbon dioxide is in it. Fuel with sulfur in it, and hot engines, put sulfur dioxide and nitrogen oxides into the air. They end as sulfuric and nitric acid, and the rain comes down at 4.2 to 4.4. @fig:pro-rain shows where this lies.
 
 ::: figure fig:pro-rain {fig=p2-08-rain width=1}
-Rain and its carbon dioxide. Left, one molecule in 2,352 of dry air. The middle shows what it becomes in a drop. Right, the pH of normal rain computed in @ex:pro-rain, and the range that the EPA gives for acid rain [@epa2026].
+Rain and its carbon dioxide. Left, one molecule in about 2,350 of dry air. The middle shows what it becomes in a drop. Right, the pH of normal rain computed in @ex:pro-rain, and the range that the EPA gives for acid rain [@epa2026].
 :::
 
 ::: check chk:why-this-proton

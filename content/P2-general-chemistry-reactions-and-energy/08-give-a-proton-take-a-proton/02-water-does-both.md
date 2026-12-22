@@ -96,4 +96,4 @@ A solution is [acidic]{.idx} when it has more $\ce{H3O+}$ than $\ce{OH-}$, [basi
 4. In @fig:pro-proton-relay, how far would the marked proton go if the charge ran along a chain of a hundred molecules?
 :::
 
-We now write 0.010 for one bottle, $1.0\times10^{-7}$ for the next and $1.0\times10^{-12}$ for a third. The exponent does all the work. Why not keep the exponent, and drop the rest?
+We now write 0.010 for one bottle, $1.0\times10^{-7}$ for the next and $1.0\times10^{-12}$ for a third. The exponent does all the work. So we keep the exponent and drop the rest.
