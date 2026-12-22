@@ -292,6 +292,11 @@
   dim: 1
   unit: 1
   home: F1/09-matrices-and-eigenvalues
+- symbol: \kappa
+  name: strength of the coupling of two pendulums
+  dim: T^-2
+  unit: 1/s^2
+  home: F1/09-matrices-and-eigenvalues
 - symbol: \varphi
   name: phase angle
   dim: 1

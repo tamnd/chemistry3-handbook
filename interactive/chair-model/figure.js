@@ -28,7 +28,7 @@ chbFigure("chair-model", (function () {
     },
     draw: function (v, m, t) {
       /* the second chair starts from the other side, as in the still picture, so that no corner hides another */
-      var o = { turn: v.turn + (v.chair === 2 ? 30 : 0), tilt: v.tilt, cx: 168, cy: 118, scale: 43 }, r = ring(v.chair), all = [], vi = t.lang === "vi";
+      var o = { turn: v.turn + (v.chair === 2 ? 30 : 0), tilt: v.tilt, cx: 168, cy: 119, scale: 35 }, r = ring(v.chair), all = [], vi = t.lang === "vi";
       function ln(p, q, color, w, r1, r2) {                          /* from the edge of one ball to the edge of the other */
         var len = apart(p, q), cut = function (s) { return S.place([0, 1, 2].map(function (i) { return p[i] + s * (q[i] - p[i]); }), o); };
         var a = cut(r1 / o.scale / len), b = cut(1 - r2 / o.scale / len);
