@@ -44,8 +44,12 @@ Do your own work first.
 
 - **Signs.** 38 positive, 8 negative and 4 zeros. The chance is $9.2\times10^{-6}$. With half of the zeros on each side, as Youden counts, it is 40 against 10 and $2.4\times10^{-5}$.
 - **Sizes.** The mean is 2.20, the standard deviation 3.65 and the uncertainty 0.516. The mean lies 4.3 uncertainties from zero. (@ex:tru-order has 4.2, because it uses the rounded 0.52.)
-- **Bar by bar.** The means are 3.1, 3.3, 0.0, 2.5 and 2.1 for the bars 1, 5, 20, 50 and 85. A mean of ten differences scatters by $3.65/\sqrt{10} = 1.2$, and these five scatter by 1.3. So bar 20 needs no story. Chance is enough.
+- **Bar by bar.** The means are 3.1, 3.3, 0.0, 2.5 and 2.1 for the bars 1, 5, 20, 50 and 85. A mean of ten differences scatters by $3.65/\sqrt{10} = 1.2$, and these five scatter by 1.3. So bar 20 needs no story, although it looks odd in @fig:tru-lab-by-bar. Chance is enough.
 - **Spot by spot.** @fig:tru-lab-by-spot is our picture. The means are 5.2, 4.6, 3.2, 3.2, 1.8, 2.8, −0.8, 1.4, 1.2 and −0.6.
+
+::: figure fig:tru-lab-by-bar {fig=f3-04-lab-by-bar width=0.85}
+The difference between the two rounds in the five bars. Small dots: the ten differences of each bar. Large dots: their means, and the bar through each shows how far a mean of ten scatters. Data: [@youden1984, Table 6].
+:::
 
 ::: figure fig:tru-lab-by-spot {fig=f3-04-lab-by-spot width=0.85}
 The difference between the two rounds against the number of the spot. Each dot is the mean of five differences, one from each bar, and the bar shows how far such a mean scatters. The dashed line is the mean of all 50. Data: [@youden1984, Table 6].

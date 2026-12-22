@@ -9,7 +9,11 @@ Two students find the acid in the same bottle of apple juice, in grams per litre
 | Ana | 6.41, 6.43, 6.42, 6.40, 6.44 | 6.42 | 0.016 |
 | Ben | 6.36, 6.47, 6.42, 6.31, 6.49 | 6.41 | 0.075 |
 
-Ana's scatter is nearly five times smaller. Does she work better than Ben? Ask first how they did it. Ana made her base solution on Monday and did five titrations with it before lunch. Ben did one titration on each day of the week, and he made a new base solution each morning. The balance and the flask for this solution have small errors of their own, and in Ben's results they are new each day. Ana has only one solution. Whatever is wrong with it is in all five of her results, and @sec:sca-shared-push told us that $s$ does not contain it.
+Ana's scatter is nearly five times smaller. Does she work better than Ben? Ask first how they did it. Ana made her base solution on Monday and did five titrations with it before lunch. Ben did one titration on each day of the week, and he made a new base solution each morning. The balance and the flask for this solution have small errors of their own, and in Ben's results they are new each day. Ana has only one solution. Whatever is wrong with it is in all five of her results, and @sec:sca-shared-push told us that $s$ does not contain it. @fig:tru-one-flask-or-five draws the two plans.
+
+::: figure fig:tru-one-flask-or-five {fig=f3-04-one-flask-or-five width=0.85}
+What the five results have in common. All results of Ana, in g/L, hang on one flask of base solution. Each result of Ben has a flask of its own.
+:::
 
 So both numbers are right, and they answer different questions. Ana's $s$ says how well a titration repeats itself within one morning. Ben's $s$ says how well the whole method repeats itself from day to day.
 
@@ -65,7 +69,7 @@ Many laboratories analyse each sample two times. One such pair, a [duplicate]{.i
 Each single result scatters with the standard deviation $\sigma$. There are $N$ pairs, and $d$ is the first result of a pair minus the second.
 
 1. In $d$ the true value of the sample cancels. What is left is the difference of two errors.
-2. The two errors do not know of each other, so their squares add (@eq:sca-squares-add), also in a difference. So $d$ has the standard deviation $\sqrt{\sigma^2 + \sigma^2} = \sqrt{2}\,\sigma$.
+2. The two errors do not know of each other, so by @eq:sca-squares-add their squares add, also in a difference. So $d$ has the standard deviation $\sqrt{\sigma^2 + \sigma^2} = \sqrt{2}\,\sigma$.
 3. If nothing changed between the first and the second result, the mean of $d$ is zero. Then the mean of $d^2$ is $2\sigma^2$.
 4. From $N$ pairs our best value for $\sigma$ is
 $$ s = \sqrt{\frac{d_1^2 + d_2^2 + \dots + d_N^2}{2N}}. $$ {#eq:tru-duplicates}
