@@ -24,4 +24,5 @@ def moseley_line(c):
     c.text((9.5, 1.6), "0.96", pos="right", gap=2)
     c.text((27, 8.0), "a step of 0.496", pos="right", gap=2, color=NEG)
     c.text((27, 6.4), "for each place", pos="right", gap=2, color=NEG)
+    c.label((0, 25), r"\sqrt{\nu}\ /\ (10^8\,\sqrt{\mathrm{Hz}})", pos="above right", gap=3)
     under(c, 25, 0, "place in the row of elements")

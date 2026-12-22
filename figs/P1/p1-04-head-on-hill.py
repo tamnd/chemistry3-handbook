@@ -35,4 +35,5 @@ def head_on_hill(c):
     c.text((22, 11.2), "point", pos="right", gap=3, color=POS)
     c.text((72, 4.0), "ball with a radius of 60 fm", pos="right", gap=3, color=POS)
     c.text((130, 0.1), "ball as large as the atom", pos="above", gap=2, color=POS)
+    c.text((0, 12), "energy, in MeV", pos="above right", gap=3)
     under(c, 100, 0, "distance from the centre, in fm")

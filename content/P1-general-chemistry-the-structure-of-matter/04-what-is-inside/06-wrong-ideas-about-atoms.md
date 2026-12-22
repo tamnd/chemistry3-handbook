@@ -35,5 +35,5 @@ No. In a Greek study 179 of 421 students between 13 and 17 had a wrong idea here
 ::: misconception mis:nuc-isotope-danger (Isotope is not another word for radioactive)
 You sprinkle a little salt on an egg. Are there isotopes in it?
 
-Yes, and nothing but isotopes. Each atom belongs to some isotope, as each person has some age. Of the chlorine atoms in the salt one in four is ³⁷Cl. In 10 g of salt that makes $2.5\times10^{22}$ of them, and they have been sitting there quietly since the salt formed (@fig:nuc-chlorine-two-peaks). Some isotopes are not stable, such as ³H in @fig:nuc-isotope-row, and their radiation can do harm. To know which kind you have, ask how long it lives, and not if it is an isotope (@sec:nuc-what-makes-them-different). (For this last idea we looked up no study.)
+Yes, and nothing but isotopes. Each atom belongs to some isotope, as each person has some age. Of the chlorine atoms in the salt one in four is ³⁷Cl. In 1 g of salt that makes $2.5\times10^{21}$ of them, and they have been sitting there quietly since the salt formed (@fig:nuc-chlorine-two-peaks). Some isotopes are not stable, such as ³H in @fig:nuc-isotope-row, and their radiation can do harm. To know which kind you have, ask how long it lives, and not if it is an isotope (@sec:nuc-what-makes-them-different). (For this last idea we looked up no study.)
 :::

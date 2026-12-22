@@ -48,4 +48,5 @@ def scatter_angles(c):
     c.text((2, 3.2), "ball as large as the atom", pos="right", gap=3, color=METAL)
     c.text((40, -2.6), "point, formula of Rutherford", pos="right", gap=3, color=POS)
     c.text((97, -4.4), "flashes counted in 1913", pos="right", gap=3)
+    c.text((0, 5), "part of all particles for each unit of solid angle", pos="above right", gap=3)
     under(c, 90, -7, "angle from the straight path, in degrees")

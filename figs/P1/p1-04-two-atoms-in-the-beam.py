@@ -33,17 +33,18 @@ for p in MISS:
     PATHS.append([(x / 100, y / 100) for x, y in q])
 assert sum(p[-1][0] < 0 for p in PATHS) == 2
 VIEW = 3.0                      # hundreds of fm, half of the width of the picture on the right
-assert round(CELL * 500 / (VIEW * 100), -1) == 430
+WIDTH = 1.45                    # radii of the atom, half of the width of the two pictures on the left
+assert round(WIDTH * CELL * 500 / (VIEW * 100), -1) == 620
 
 
 @figure("p1-04-two-atoms-in-the-beam", size=(FULL, 2.35), panels=3, share=False, kind="particles",
         alt="Three pictures. Left, an atom as a ball of spread positive charge with electrons in it: seven alpha particles "
             "cross it on straight lines. Middle, an atom with all its positive charge in a point: seven particles cross it "
-            "on straight lines too. Right, the middle of the second atom 430 times larger: twelve paths bend away "
+            "on straight lines too. Right, the middle of the second atom 620 times larger: twelve paths bend away "
             "from the centre, and two of the twelve turn back.")
 def two_atoms(a, b, d):
     for c, spread in ((a, True), (b, False)):
-        c.view(-1.45, 1.45, -1.3, 1.3)
+        c.view(-WIDTH, WIDTH, -1.3, 1.3)
         c.circle((0, 0), 1.0, color="muted", width=0.6, fill=tint(POS, 0.72) if spread else tint(NEG, 0.9), layer=BACK)
         for q in dots_in_circle(26, 0.97, 5, 0.17):
             c.circle(q, 0.032, color=None, fill=NEG)
@@ -62,4 +63,4 @@ def two_atoms(a, b, d):
     d.circle((0, 0), 0.07, color=None, fill=POS)
     d.segment((-2.7, -2.4), (-1.7, -2.4), color="ink", width=1.4)
     d.text((-2.2, -2.4), "100 fm", pos="above", gap=2, size="footnotesize")
-    a.caption, b.caption, d.caption = "charge in a ball", "charge in a point", "its middle, 430 times larger"
+    a.caption, b.caption, d.caption = "charge in a ball", "charge in a point", "its middle, 620 times larger"

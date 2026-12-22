@@ -20,7 +20,7 @@ Before you look at the plates, make a guess. Ten metals from calcium to zinc hav
 The two lines of ten metals, drawn at the angles in [@moseley1913, Table I]. Scandium is in the row, but he had no plate of it.
 :::
 
-These lines know nothing of colour or melting point. They go down a staircase, and each element has the same two lines as its neighbour, one step further. Between calcium and titanium the step is twice as wide, because one element is missing there.
+These lines know nothing of colour or melting point. They go down a staircase, and each element has the same two lines as its neighbour, one step further. Between calcium and titanium the lines jump over two steps at once, because one element is missing there.
 
 ## A line that counts {#sec:nuc-a-line-that-counts}
 
