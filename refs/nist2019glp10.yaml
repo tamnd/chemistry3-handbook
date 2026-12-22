@@ -1,0 +1,10 @@
+key: nist2019glp10
+type: report
+title: "Good Laboratory Practice 10: Purity of Water"
+publisher: National Institute of Standards and Technology
+year: 2019
+number: NIST IR 7383-2019, GLP 10
+url: https://www.nist.gov/system/files/documents/2019/05/14/glp-10-purity-water-20190507.pdf
+accessed: 2026-12-23
+open: true
+note: The formula of Tanaka and others for the density of water from 0 to 40 °C, with the correction for dissolved air, and a table with four values, 0.99820426 g/mL at 20 °C for water with air in it.

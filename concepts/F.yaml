@@ -300,13 +300,27 @@
     en: buoyancy correction
   home: F2/04-weighing-and-volume/06-water-is-the-judge
   prerequisites: []
+- id: quantitative-transfer
+  term:
+    en: quantitative transfer
+  forms:
+    en: [quantitative transfers]
+  home: F2/05-making-a-solution/01-weigh-dissolve-rinse-fill
+  prerequisites: [solution]
+- id: volumetric-flask
+  term:
+    en: volumetric flask
+  forms:
+    en: [volumetric flasks]
+  home: F2/05-making-a-solution/02-up-to-the-ring
+  prerequisites: [solution]
 - id: standard-solution
   term:
     en: standard solution
     vi: dung dịch chuẩn
   forms:
     en: [standard solutions]
-  home: F2/05-making-a-solution
+  home: F2/05-making-a-solution/04-a-bottle-that-can-be-trusted
   prerequisites: [solution]
 - id: reflux
   term:
