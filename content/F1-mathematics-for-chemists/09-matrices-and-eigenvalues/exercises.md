@@ -43,7 +43,7 @@ Write both steps as a matrix for (A, B). Multiply them in both orders, and start
 :::
 
 ::: exercise exr:eig-slowest {level=1 kind=estimation}
-In a chain A → B → C → D the rate constants are 2.0, 0.030 and 0.50 per minute. Nobody measures anything before the end. After what time are 99 % of the molecules D? Estimate it in one line, and say which part of the chain you left out.
+In a chain A → B → C → D the rate constants are 2.0, 0.030 and 0.50 per minute. After what time are 99 % of the molecules D? Estimate it in one line, and say which part of the chain you left out.
 :::
 
 ::: exercise exr:eig-four-pictures {level=1 kind=data}

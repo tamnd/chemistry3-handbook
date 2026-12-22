@@ -5,9 +5,9 @@ title: Five ideas that go wrong
 A trap in this chapter hides behind a correct calculation. The determinant is right, the two numbers are right, and then somebody says what they *mean*. The five boxes below are such sentences. They are mistakes that the chapter invites, and not a list from a study. Read the first lines of each box and give your answer before you go on.
 
 ::: misconception mis:eig-line-per-bond (Not one line for each bond)
-"Carbon dioxide has two bonds, so its infrared spectrum has two lines for stretching, one for each bond."
+"Carbon dioxide has two bonds, so a table lists two wavenumbers for stretching, one for each bond."
 
-The number is right by accident, and the reason is wrong. Light of 2,349 cm⁻¹ shakes both bonds at once, and so does 1,333. A line belongs to a *motion of the whole molecule*. Try the sentence on the line at 667. @fig:eig-each-bond has that motion too. No bond gets longer there, and all three atoms take part. What tables call "the stretch of the C=O bond" is a motion where most of the swing sits in one bond. This works when the neighbours swing at other wavenumbers, because then the coupling does little (@sec:eig-unequal). Two equal bonds at one atom never work like this (@sec:eig-co2).
+The count of two is right, and the reason is wrong. In the motion at 2,349 cm⁻¹ both bonds swing at once, and in the motion at 1,333 they do so too. A wavenumber belongs to a *motion of the whole molecule*. You see it in the infrared spectrum as well. It has only one line for stretching, at 2,349, because light cannot drive the symmetric stretch (@sec:eig-infrared). With a line for each bond, two equal bonds would give the same line twice. Try the sentence on the 667. @fig:eig-each-bond has that motion too. No bond gets longer there, and all three atoms take part. What tables call "the stretch of the C=O bond" is a motion where most of the swing sits in one bond. This works when the neighbours swing at other wavenumbers, because then the coupling does little (@sec:eig-unequal). Two equal bonds at one atom never work like this (@sec:eig-co2).
 :::
 
 ::: figure fig:eig-each-bond {fig=f1-09-each-bond-its-tone width=1}
@@ -25,9 +25,9 @@ The shares in both levels for a gap of three couplings. Each column has 100 perc
 :::
 
 ::: misconception mis:eig-diagonal (The eigenvalues do not stand on the diagonal)
-"The matrix has 4 and 3 on its diagonal, so the eigenvalues are 4 and 3."
+"The matrix has the rows (4, 1) and (1, 3), so the eigenvalues are 4 and 3."
 
-This works for the chain A → B → C, and there you may have got used to it. It works because all numbers above the diagonal are zero. If the numbers on both sides are different from zero, the eigenvalues move. With a coupling the upper one goes up and the lower one goes down (@sec:eig-levels). The sum is the same as on the diagonal, so a check with the sum does not find this mistake. The product finds it.
+This works for the chain A → B → C, and there you may have got used to it. It works because all numbers above the diagonal are zero. If the numbers on both sides are different from zero, the eigenvalues move. With a coupling the upper one goes up and the lower one goes down (@sec:eig-levels). The sum is 7 both times, so a check with the sum does not find this mistake. The product finds it: the determinant is 11 and not 12. The eigenvalues are 4.62 and 2.38.
 :::
 
 ::: misconception mis:eig-fast-rules (The fast step does not rule the end)

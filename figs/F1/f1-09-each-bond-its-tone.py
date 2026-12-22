@@ -22,7 +22,7 @@ def each_bond(*cs):
         a.arrow((x, y + 0.45), (x - 0.42, y + 0.45), color=k, width=1.4)
         a.text((2.0, y), "?", pos="right", gap=0, color=k)
     a.view(-2.1, 2.6, -0.65, 2.9)
-    a.caption = "the idea: a line for each bond"
+    a.caption = "the idea: a number for each bond"
     for y, moves, n in ((2.2, (-1, 0, 1), SYM), (1.1, (-0.55, -0.55 * CARBON, -0.55), ANTI)):
         co2(b, 0, y, (0, 0, 0), gap=1.45, scale=0.9)
         for x, v in zip((-1.45, 0, 1.45), moves, strict=True):
@@ -39,4 +39,4 @@ def each_bond(*cs):
         b.arrow((x, -0.1 + w), (x, -0.1 + w + v), color="muted", width=1.4)
     b.text((2.0, -0.1), f"{BEND}", pos="right", gap=0, color="muted")
     b.view(-2.1, 3.0, -0.75, 2.9)
-    b.caption = "the molecule: a line for each motion (cm⁻¹)"
+    b.caption = "the molecule: a number for each motion (cm⁻¹)"

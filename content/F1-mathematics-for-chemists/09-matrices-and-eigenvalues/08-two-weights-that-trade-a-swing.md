@@ -65,4 +65,4 @@ The safety rules of the lab hold here too. If a chair moves when you pull the st
 
 - Pull the string tighter, so that the knots hang only 5 cm down. The coupling is weaker, and @fig:eig-lab-expect says 37 s. Look at the band before you trust your own prediction.
 - Take five coins out of each bag. Which of your three times should change? (None. A bag of half the mass is pulled with half the force, by the earth and by the string.)
-- Two bonds of carbon dioxide are such a pair, and the carbon atom is their string. But there the two modes differ by nearly a factor of two. How many swings would one exchange take? (About one. $1/(2349 - 1333)$ is less than two swings of the slower mode, so nobody would call it an exchange.)
+- Two bonds of carbon dioxide are such a pair, and the carbon atom is their string. But there the two modes differ by nearly a factor of two. How many swings would one exchange take? (About one. The slower mode makes $1333/(2349 - 1333) = 1.3$ swings until the faster one is a whole swing ahead, so nobody would call it an exchange.)
