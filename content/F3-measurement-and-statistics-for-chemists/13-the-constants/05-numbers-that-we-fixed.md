@@ -31,7 +31,7 @@ $$ m = \frac{8\,V\,M}{N_\mathrm{A}\,a_\mathrm{Si}^3}. $$ {#eq:con-ball-backwards
 Now everything on the right is a length, a molar mass or an exact number. Whoever measures the ball knows its mass, and no cylinder near Paris is needed. Once the kilogram gave us the number of atoms. Now the number of atoms gives us the kilogram.
 
 ::: figure fig:con-before-and-after-2019 {fig=f3-13-before-and-after-2019 width=1}
-What was exact and what had to be measured, before 20 May 2019 and since. Six quantities became exact, and three stopped being exact.
+What was exact and what had to be measured, before 20 May 2019 and since. Six quantities became exact, and four stopped being exact.
 :::
 
 Two constants in @fig:con-before-and-after-2019 were never voted on, and still they became exact.
@@ -58,6 +58,8 @@ The first two pairs are what you would expect. The Boltzmann constant had been m
 
 But look at the third pair. The Avogadro constant was uncertain by 10 parts in a thousand million, and the molar mass of carbon-12 took over only 0.45. The rest is gone. How can that be? The answer is in @sec:many-roads-one-number. The product $N_\mathrm{A}h$ had long been known far better than either of its factors. Between them they had only *one* large doubt, and it is the doubt of the kilogram. When both were fixed, this doubt went to the cylinder, where it belongs. What was left for carbon-12 is the small doubt of the product.
 
+The fourth pair is of the same kind. The magnetic constant stands in the formula for the force between two wires with a current. It was exact until 2019, and now it is measured, and its uncertainty is more than 20 times smaller than the one that the charge of the electron had before. @exr:con-epsilon has its twin, the electric constant.
+
 ::: example ex:con-where-it-went (Is a mole of carbon-12 still 12 grams?)
 Until 2019 the molar mass constant $M_\mathrm{u}$ was exactly 1 g/mol, and carbon-12 had exactly 12 g/mol. How far is it from that now, and how well does the newest value agree with the one before?
 
@@ -71,7 +73,7 @@ $$ \frac{0.00000000140}{0.00000000030} = 4.7. $$
 *Look back.* For your balance this is nothing; @ex:usi-mole-2019 has the sum. For the people who made the table of 2018 it is much. With honest bars, a step of 4.7 should almost never happen.
 :::
 
-So it happened again, only four years after the great vote. The main cause is one constant of the net, the fine-structure constant, which moved by 4.4 of its uncertainties. New measurements had come in, and they did not agree with each other. The group made the uncertainties of these data 2.5 times larger [@mohr2025]. You know this tool from @sec:con-seven-values. People are still too sure, and the best that one can do is to say so in the next table.
+So it happened again, only four years after the great vote. The main cause is one constant of the net, the fine-structure constant, which moved by 4.5 of its uncertainties. New measurements had come in, and they did not agree with each other. The group made the uncertainties of these data 2.5 times larger [@mohr2025]. You know this tool from @sec:con-seven-values. People are still too sure, and the best that one can do is to say so in the next table.
 
 ## Exact in the book, not in your hand {#sec:con-not-in-your-hand}
 

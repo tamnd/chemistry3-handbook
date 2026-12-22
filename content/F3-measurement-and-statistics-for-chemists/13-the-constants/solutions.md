@@ -105,13 +105,13 @@ Do it again in a month with ten other quantities, and keep both sheets.
 :::
 
 ::: answer exr:con-second-ball
-$2.1525641\times10^{25}$ atoms, $2.1\times10^{22}$ fewer than the first ball. $N_\mathrm{A} = 6.02214054\times10^{23}\ \mathrm{mol^{-1}}$. This is 2.6 uncertainties below the fixed value.
+$2.1525641\times10^{25}$ atoms, $2.1\times10^{21}$ fewer than the first ball. $N_\mathrm{A} = 6.02214054\times10^{23}\ \mathrm{mol^{-1}}$. This is 2.6 uncertainties below the fixed value.
 :::
 
 ::: solution exr:con-second-ball
 With @eq:con-atoms, $a_\mathrm{Si}^3 = (\qty{5.430996166e-8}{cm})^3 = \qty{1.60191139e-22}{cm^3}$, and
 $$ N = \frac{8\times431.0271095}{1.60191139\times10^{-22}} = 2.1525641\times10^{25}. $$
-The first ball has $2.1527754\times10^{25}$. The difference is $2.1\times10^{22}$, or 0.035 mol. This is the 0.1 g by which the second ball is lighter.
+The first ball has $2.1527754\times10^{25}$. The difference is $2.1\times10^{21}$, or 0.0035 mol. This is the 0.1 g by which the second ball is lighter.
 
 The amount is $\qty{1000.012550}{g}/\qty{27.976942644}{g/mol} = \qty{35.744168}{mol}$. The quotient, with all digits of the calculator, is 6.022140540. The paper has 6.022140539(84). The fixed value is higher by 0.000000221, and
 $$ \frac{0.000000221}{0.000000084} = 2.6. $$
@@ -226,65 +226,31 @@ The line that is no instrument is the expectation: on Friday the person knew the
 :::
 
 ::: hint exr:con-fifteen-bars
-Think of one list, such as the first two bars hold and the other thirteen do not. What is its chance? How many such lists are there, if any two may hold?
+Think of one list, such as the first two bars hold and the other thirteen do not. What is its chance? How many such lists are there, if any two may hold? The number of ways to choose 2 of 15 is $15\times14/2$.
+
+For (d), think of the extreme case. If all fifteen shared one instrument and nothing else, either all would hold or none, and "none" would happen in 32 of 100 cases. What does this do to the ends of the figure?
 :::
 
 ::: answer exr:con-fifteen-bars
-(a) $3.3\times10^{-8}$, $1.1\times10^{-6}$ and $1.6\times10^{-5}$. (b) Together $1.7\times10^{-5}$, once in 58,000 lists. (c) From 8 or 9 to 12, for example. (d) More likely.
-:::
-
-::: solution exr:con-fifteen-bars
-(a) A certain list with $k$ bars that hold and $15-k$ that do not has the chance $p^k(1-p)^{15-k}$. The number of such lists is the number of ways to choose $k$ out of 15. So
-$$ P(k) = \binom{15}{k}\,p^k\,(1-p)^{15-k}. $$
-For $k = 0$ it is $0.317^{15} = 3.3\times10^{-8}$. For $k = 1$ there are 15 lists, and it is $15\times0.683\times0.317^{14} = 1.1\times10^{-6}$. For $k = 2$ there are $15\times14/2 = 105$ lists, and it is $105\times0.683^2\times0.317^{13} = 1.6\times10^{-5}$.
-
-(b) The sum is $1.7\times10^{-5}$. One over this is 58,000. The text says "about once in 50,000".
-
-(c) The bars for 9, 10, 11 and 12 add up to 73 percent, and with 8 it is 83 percent. All of these are nothing special. With 6 or fewer, which is 2 percent, you may ask a question.
-
-(d) Suppose that all fifteen shared one instrument and nothing else. Then either all would hold, or none, and "none" would happen in 32 of 100 cases. So sharing makes the ends of the list likelier. Two of fifteen is then less of a wonder, but it is no better news. It means that the fifteen bars were not fifteen tests.
+(a) $3.3\times10^{-8}$, $1.1\times10^{-6}$ and $1.6\times10^{-5}$. (b) Together $1.7\times10^{-5}$, once in 58,000 lists. (c) From 8 or 9 to 12, for example. (d) More likely, but this is no better news: then the fifteen bars were not fifteen tests.
 :::
 
 ::: hint exr:con-kibble
-For (a), solve both equations for $BL$. For (b) you need the voltage formula twice: once for the moving coil, and once for the voltage over the resistance through which the current $I$ flows.
+For (a), solve both equations for $BL$. Nobody has to know the magnet or the length of the wire. They only have to stay the same from one half to the other. On both sides of your result stands a power.
+
+For (b) you need the voltage formula twice: once for the moving coil, and once for the voltage over the resistance through which the current $I$ flows.
 :::
 
 ::: answer exr:con-kibble
 (a) $mgv = UI$. (b) $m = \dfrac{h\,f_1f_2\,i}{4\,g\,v}$, and $e$ has cancelled. (c) $g$, $v$ and the whole number $i$. The first two are found with a clock and a laser.
 :::
 
-::: solution exr:con-kibble
-(a) From the first half $BL = mg/I$, and from the second $BL = U/v$. So $mg/I = U/v$, or
-$$ mgv = UI. $$
-Nobody has to know the magnet or the length of the wire, and these are the two things that are hard to measure. They only have to stay the same from one half to the other. On both sides stands a power: the left one is mechanical, and the right one is electrical.
-
-(b) The voltage of the moving coil is $U = f_1h/(2e)$. The current flows through a resistance $R = h/(i\,e^2)$ and makes the voltage $f_2h/(2e)$ there. So
-$$ I = \frac{f_2h}{2e}\times\frac{i\,e^2}{h} = \frac{i\,e\,f_2}{2}. $$
-Now $h$ has gone from the current. Put both into $mgv = UI$:
-$$ mgv = \frac{f_1h}{2e}\times\frac{i\,e\,f_2}{2} = \frac{h\,f_1f_2\,i}{4}, \qquad m = \frac{h\,f_1f_2\,i}{4\,g\,v}. $$
-The voltage has one $e$ below the line and the current has one on top.
-
-(c) The speed $v$ is a length and a time, so it needs a laser and a clock. The same two give $g$, from a body that falls in a vacuum near the balance. The whole number $i$ is a count.
-
-*Look back.* Test the units. $h$ has J s, and two frequencies have 1/s². So on top stands J/s, a power. Below stands m²/s³. The quotient is $\mathrm{(kg\,m^2/s^3)/(m^2/s^3) = kg}$.
-:::
-
 ::: hint exr:con-faraday-half
 Suppose that $h$ goes up by 2 parts in a million. What does $N_\mathrm{A}$ do if the product $N_\mathrm{A}h$ stays? What does $e$ do if $e^2/h$ stays? And then $F$?
+
+A sum of squares is only for doubts that are independent. When two inputs share a doubt, go back to the thing that they share, and put *that* into the formula. For (c), do the same with $N_\mathrm{A}e^2$ and look where $h$ goes.
 :::
 
 ::: answer exr:con-faraday-half
-(a) 13.7. (b) $N_\mathrm{A}$ goes with $1/h$ and $e$ with $\sqrt{h}$, so $F$ goes with $1/\sqrt{h}$ and has half the relative uncertainty of $h$. (c) Less than 1 part in a thousand million.
-:::
-
-::: solution exr:con-faraday-half
-(a) $\sqrt{12.3^2+6.1^2} = 13.7$. This would be right if the two doubts had nothing to do with each other.
-
-(b) They have everything to do with each other. Since $N_\mathrm{A}h$ was known far better than $h$, $N_\mathrm{A} = \text{number}/h$. Since $e^2/h$ was known far better than $h$, $e = \text{number}\times\sqrt{h}$. So
-$$ F = N_\mathrm{A}e = \text{number}\times\frac{\sqrt{h}}{h} = \frac{\text{number}}{\sqrt{h}}. $$
-If $h$ is too large by 12.2 parts, $N_\mathrm{A}$ is too small by 12.2 and $e$ is too large by 6.1. In the product a half of the error cancels, and 6.1 is left. This is what the table has.
-
-(c) $N_\mathrm{A}e^2 = \text{number}\times\frac{1}{h}\times h$, so $h$ is gone. Only the small doubts of the two ties remain, and both are below 1 part in a thousand million.
-
-*Look back.* A sum of squares is only for doubts that are independent. When two inputs share a doubt, go back to the thing that they share and put *that* into the formula. In the second ball the shared doubt made the result worse than expected, and here it makes it better. That is one more reason to take all constants from one table, and to copy $F$ itself rather than a product with the wrong uncertainty.
+(a) 13.7. (b) $N_\mathrm{A}$ goes with $1/h$ and $e$ with $\sqrt{h}$, so $F$ goes with $1/\sqrt{h}$ and has half the relative uncertainty of $h$. (c) Less than 1 part in a thousand million. A shared doubt can make a result worse, as with the second ball, or better, as here. So copy $F$ itself from the table.
 :::

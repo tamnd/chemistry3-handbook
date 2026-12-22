@@ -30,7 +30,7 @@ Write the line with the zero down all the same. It shows that you have thought o
 An exact number can still bring an error into your result: the one that you make when you cut it. $R$ cut to 8 is wrong by 4 percent. Cut to 8.3 it is wrong by 0.17 percent, and then each digit makes it better (@fig:con-which-digits).
 
 ::: figure fig:con-which-digits {fig=f3-13-which-digits width=1}
-What it costs to cut the gas constant. Compare the end of each bar with the line for your kind of work. Each step of the scale is a factor of ten.
+What it costs to cut the gas constant. Look at the line for your kind of work. A cut is good enough when its bar ends a whole step to the left of this line. Each step of the scale is a factor of ten.
 :::
 
 This error is not like the others. It does not scatter. It pushes every result of the day in the same direction, and no mean takes it away. So it should be so small that nobody has to think of it.

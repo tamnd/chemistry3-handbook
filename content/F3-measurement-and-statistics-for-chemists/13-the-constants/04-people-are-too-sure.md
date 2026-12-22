@@ -13,7 +13,7 @@ The limits of a result go one standard uncertainty to each side. How many of fif
 
 *Found.* Two. If the limits were honest, two or fewer would come about once in 50,000 such lists.
 
-*How much too short?* Give the distance from the true length in half widths of the bar, as in @fig:con-limits-that-fail. If you put the fifteen numbers in order, the tenth is 4.6. So all the bars would have to be 4.6 times as long, and then ten of them would hold.
+*How much too short?* Give the distance from the true length in half widths of the bar, as in @fig:con-limits-that-fail. If you put the fifteen numbers in order, the tenth is 4.6, and so is the eleventh. So all the bars would have to be 4.6 times as long, and then eleven of them would hold.
 
 *Look back.* We needed the true value for this test. For most quantities in chemistry nobody has it. That is what makes this old table so useful.
 :::
@@ -36,9 +36,9 @@ What honest limits would do, if they go one standard uncertainty to each side, a
 The results became better, but the limits shrank much faster. Computed from [@youden1984, Table 16].
 :::
 
-*The distance to the Sun has changed.* Three groups measured it in 1961. Two of them found 92.960 and 92.956 million miles, and the third found 92.813, some 230,000 km less. The Sun cannot do that in one year.
+*The distance to the Sun has changed.* The list has three results of 1961. Two of them are 92.960 and 92.956 million miles, and the third is 92.813, some 230,000 km less. The Sun cannot do that in one year.
 
-So the third answer is left. Everybody wrote down what they had thought of, and the trouble came from something else. What was it? For two of the fifteen results we know the story.
+So the third answer is left. Everybody wrote down what they had thought of, and the trouble came from something else. What was it? For three of the fifteen results we know the story.
 
 ## An echo that was not there {#sec:con-an-echo}
 
@@ -54,7 +54,9 @@ The next chance came in September 1959, and a second group tried it at Jodrell B
 
 But their equipment could not search everywhere. They had to tell it where to look, and they chose the value of 1958. They had something that looked like an echo but could have been noise. Visitors were expected, and there was great pressure to have a result. They decided that it was an echo [@butrica1996, p. 35]. So the second result was no new road at all. It shared something with the first one, and it was not an instrument. It was the *expected answer*.
 
-Two years later three groups had stronger radar. Now the echo was clear, and the three agreed with each other. The same two laboratories were among them, and both published a new value beside their old one.
+In 1961 three groups had better radar: one in California, and again those of Millstone Hill and Jodrell Bank. Now the echo was clear. The three first results lay within 3000 km of each other, and more than 130,000 km above the old value [@butrica1996, pp. 42 to 44].
+
+A fourth group, in the Soviet Union, did not agree. In May 1961 its value stood in the newspapers, 149,457,000 km, close to the false one of 1958. (The number in our list is lower still, and we do not know why.) Later Vladimir Kotelnikov, who had led the work, gave the reason: random noise had been taken for the echo. The group went through its tapes again and found 149,598,000 km, like the others [@butrica1996, pp. 45 and 46].
 
 ::: remark rem:con-not-fools (These were not bad scientists)
 It would be easy to laugh. But the people of 1958 did what nobody had done before, with a signal that hardly stood out of the noise. And we know the story only because they checked their own tapes again and told how it had been. In most laboratories such a story is never told.

@@ -22,7 +22,7 @@ At first they did not. From 1998 on, balls of ordinary silicon and balances were
 
 ## Seven values {#sec:con-seven-values}
 
-By 2017 there were seven good values of $N_\mathrm{A}$, three from balls and four from balances. They agree in the first six digits, so we write only what comes after 6.02214. In this short form 0.76 means 6.02214076.
+We take seven values of $N_\mathrm{A}$ that were known in 2017, three from balls and four from balances. We leave out a ball value of 2011. Its two balls were polished and measured again for the value of 2015 [@azuma2015]. The seven agree in the first six digits, so we write only what comes after 6.02214. In this short form 0.76 means 6.02214076.
 
 ::: figure fig:con-seven-values {fig=f3-13-seven-values width=1}
 Seven values of the Avogadro constant, each with one standard uncertainty. Blue: from balls. Brown: from balances. The grey band is their mean with votes. Data: [@bartl2017].

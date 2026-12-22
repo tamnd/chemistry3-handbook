@@ -22,7 +22,7 @@ Write down your guess first. Join the fifteen distances to the Sun with votes, a
 
 **Part two, two roads.**
 
-4. **Join each road.** Take the seven values of `avogadro.csv`, without the row of CODATA. Compute the mean with votes, $\chi^2$ and $R_\mathrm{B}$ for the three balls, and then the same for the four balances.
+4. **Join each road.** The file `avogadro.csv` has nine rows. Leave out the row of CODATA, because it is no measurement of its own. Leave out the ball value of 2011 too, because the same two balls were polished and measured again for the value of 2015. Seven values are left. Compute the mean with votes, $\chi^2$ and $R_\mathrm{B}$ for the three balls, and then the same for the four balances.
 5. **Compare the roads.** How many joint uncertainties are the two means apart? And how many, after you have made each uncertainty wider by its own Birge ratio?
 
 **Part three, the Sun.**
@@ -43,16 +43,16 @@ Do your own work first.
 
 **One ball, two laboratories.** The molar mass, the cell and the empty places belong to the crystal. They were measured once and used by both. The surface, the volume and the mass were measured in each laboratory. (We treat them as fully separate, and the paper has more to say about it.) With only these three lines, Japan has 21.9 and Germany 12.0, so the joint uncertainty is 25. The two values are 1 apart. If you had compared them with the full bars, you would have allowed 27. That is not much more here. But when most of a bar is shared, it is the difference between a test and a compliment.
 
-**The two roads.** In the short form after 6.02214, the balls give 0.621(56), with $\chi^2 = 5.3$ where 2 was expected. The balances give 0.835(45), with $\chi^2 = 7.8$ where 3 was expected. Both have $R_\mathrm{B} = 1.6$. So even inside one road the bars are too short. The means are 3.0 joint uncertainties apart, and 1.8 after the widening (@fig:con-data-two-roads).
+**The two roads.** In the short form after 6.02214, the balls give 0.621(56), with $\chi^2 = 5.3$ where 2 was expected. The balances give 0.835(45), with $\chi^2 = 7.8$ where 3 was expected. Both have $R_\mathrm{B} = 1.6$. So even inside one road the bars are too short. The means are 3.0 joint uncertainties apart, and 1.8 after the widening (@fig:con-data-two-roads). (If your balls give 0.654(54), the value of 2011 is still in your list.)
 
 ::: figure fig:con-data-two-roads {fig=f3-13-data-two-roads width=1}
 The two roads, each joined with votes. The thick bars are the uncertainties as computed, and the thin ones are wider by the Birge ratio. The fixed number lies between the two. Computed from the data of [@bartl2017].
 :::
 
-**The Sun.** @fig:con-data-sun-with-votes shows the mean as it grew. For a long time it does well. From 1931 to the first result of 1950 the truth lies inside the widened bar. After the seven results up to 1941, for example, the mean is 92.938(21), with a Birge ratio of 3.8. Then comes the radar of 1958. The mean falls to 92.878(6), and the truth is now 14 widened uncertainties away. At the end, with all fifteen, it is 92.915(12), and the truth is 3.4 away. The Birge ratio is 19.
+**The Sun.** @fig:con-data-sun-with-votes shows the mean as it grew. For a long time it does well. The truth lies inside the widened bar after 1901, when this bar is 15 times as long as at the end, and then from 1931 to the first result of 1950. After the seven results up to 1941, for example, the mean is 92.938(21), with a Birge ratio of 3.8. Then comes the radar of 1958. The mean falls to 92.878(6), and the truth is now 14 widened uncertainties away. At the end, with all fifteen, it is 92.915(12), and the truth is 3.4 away. The Birge ratio is 19.
 
 ::: figure fig:con-data-sun-with-votes {fig=f3-13-data-sun-with-votes width=1}
-The mean with votes of all results up to each year. Each bar has been made wider by the Birge ratio. One result, that of Millstone Hill, pulls the mean away. Computed from [@youden1984, Table 16].
+The mean with votes of all results up to each year, from the third result on. (The bar after two results is too long for the page.) Each bar has been made wider by the Birge ratio. One result, that of Millstone Hill, pulls the mean away. Computed from [@youden1984, Table 16].
 :::
 
 **The strongest voter.** Millstone Hill gave limits of 0.001 million miles, and so it has a million votes. The nine results before it have 91,000 together. They had no chance. And this is the result with the wishful thinking (@sec:con-an-echo).
