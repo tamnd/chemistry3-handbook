@@ -84,7 +84,7 @@ A simulated way of one molecule of air. It has 400 hits behind it and has flown 
 A slice of air, 3.45 nm thick, with the molecules and the gaps to one scale. The places are simulated. The lane is as wide as two molecules, because it is closed for the middle of any other one. Molecules that lie in front of the lane or behind it are left out.
 :::
 
-The molecule forgets at each hit where it was going. How far does such a drunken walk lead? Say each flight has the length $l$. After one flight the distance is $l$. The next flight goes in any direction: sometimes away from the start, sometimes back. Think of the square of the distance. A flight adds $l^2$ to it, and also a term that is as often positive as negative. In the mean this term is zero, and only $l^2$ stays. After $n$ flights the square of the distance is $nl^2$, and the distance is
+The molecule forgets at each hit where it was going. How far does such a drunken walk lead? It is the walk of the coins from @sec:grains-that-never-rest, now in all directions. Say each flight has the length $l$. After one flight the distance is $l$. The next flight goes in any direction: sometimes away from the start, sometimes back. Think of the square of the distance. A flight adds $l^2$ to it, and also a term that is as often positive as negative. In the mean this term is zero, and only $l^2$ stays. After $n$ flights the square of the distance is $nl^2$, and the distance is
 
 $$ \sqrt{n}\;l. $$ {#eq:gas-walk}
 
