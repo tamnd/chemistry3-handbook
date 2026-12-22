@@ -19,7 +19,7 @@ Burning carbon to the monoxide gives 28 percent of the heat of a full fire. The 
 
 ## A law, and what it stands on {#sec:hea-hess-law}
 
-We took for granted that the two routes give the same sum. Section 2 gave the reason. At constant pressure the heat is the change of the enthalpy, and the enthalpy depends on the state and not on the way. Germain Henri Hess found the rule in 1840, from heats.
+We took for granted that the two routes give the same sum. @sec:hea-constant-pressure gave the reason. At constant pressure the heat is the change of the enthalpy, and the enthalpy depends on the state and not on the way. Germain Henri Hess found the rule in 1840, from heats.
 
 ::: law law:hea-hess (Hess's law) {evidence=xp:hea-hess-1840 lean="none: a law of nature; its evidence is the experiment"}
 A reaction that goes from the same start to the same end has the same $\Delta H$, in one step or in many. This is **Hess's law**. For steps that add up to the reaction,

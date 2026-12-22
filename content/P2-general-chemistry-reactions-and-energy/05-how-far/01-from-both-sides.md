@@ -23,7 +23,7 @@ Ester in a mixture at room temperature, from both sides. The dots are the measur
 So the reaction @eq:far-ester can run in both directions, and from both sides it comes to the same mixture. The brown tube does the same, only faster. For a reaction that we look at from both sides, we write a double arrow:
 $$ \ce{N2O4(g) <=> 2NO2(g)}. $$ {#eq:far-split}
 
-@fig:far-three-views-n2o4 shows what the tube at 25 °C holds once it has settled. Of each 16 molecules $\ce{N2O4}$ that it would have in the cold, 13 are whole and 3 are split. We compute this in Section 5.4.
+@fig:far-three-views-n2o4 shows what the tube at 25 °C holds once it has settled. Of each 16 molecules $\ce{N2O4}$ that it would have in the cold, 13 are whole and 3 are split. We compute this in @sec:far-equation.
 
 ::: figure fig:far-three-views-n2o4 {fig=p2-05-three-views-n2o4 width=1}
 The settled tube at 25 °C and 1 bar. The box in the middle holds 13 pairs and 6 single molecules. Nitrogen is blue, oxygen is red. The real gas has much more room between its molecules.

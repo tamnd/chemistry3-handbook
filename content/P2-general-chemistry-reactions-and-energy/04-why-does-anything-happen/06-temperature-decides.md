@@ -34,7 +34,7 @@ The reaction is
 $$ \ce{CaCO3(cr, \text{calcite}) -> CaO(cr) + CO2(g)}. $$
 With the table of 25 °C [@wagman1968],
 $$ \Delta H^\circ = (-635.09 - 393.51 + 1206.92)\ \unit{kJ/mol} = \qty{178.32}{kJ/mol}, $$
-and Section 4.4 found $\Delta S^\circ = \qty{160.6}{J/(mol K)}$. On the hill at 25 °C
+and @sec:why-standard-entropies found $\Delta S^\circ = \qty{160.6}{J/(mol K)}$. For the limestone on its hill, at 25 °C,
 $$ \Delta G^\circ = \qty{178.32}{kJ/mol} - \qty{298.15}{K} \times \qty{0.1606}{kJ/(mol K)} = \qty{130.4}{kJ/mol}. $$
 The limestone stays. The answer turns at
 $$ T = \frac{\qty{178.32}{kJ/mol}}{\qty{0.1606}{kJ/(mol K)}} = \qty{1110}{K}, $$

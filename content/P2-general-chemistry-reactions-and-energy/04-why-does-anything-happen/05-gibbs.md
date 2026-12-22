@@ -2,7 +2,7 @@
 title: One number for two ledgers
 ---
 
-Take a cold pack in your hand. To know if its salt can dissolve, you need two entropies. The first belongs to the salt and its water, and the table of Section 4.4 has it. The second belongs to everything around the bag: your hand, the air, the table under it. No table has the entropy of your hand. In this section you see that you do not need it.
+Take a cold pack in your hand. To know if its salt can dissolve, you need two entropies. The first belongs to the salt and its water, and the table of @sec:why-standard-entropies has it. The second belongs to everything around the bag: your hand, the air, the table under it. No table has the entropy of your hand. In this section you see that you do not need it.
 
 ## What the surroundings notice {#sec:why-gibbs-energy}
 
@@ -30,7 +30,7 @@ Try it on the ice. It takes in \qty{6007}{J/mol} and gains \qty{21.99}{J/(mol K)
 One mole of ice that melts. The enthalpy change is a level line, and $T\,\Delta S$ rises with the temperature. The gap between them is $\Delta G$. Left of the crossing at 0 °C it is positive, and right of it negative. Both $\Delta H$ and $\Delta S$ are taken as constant.
 :::
 
-These are the results of Section 4.3 in another unit. There the total at 25 °C was +1.84 J/(mol K). Multiply it by $-T$, and you are back at −550 J/mol. If you ever doubt a sign of $\Delta G$, go back to the two entropies.
+These are the results of @sec:why-surroundings in another unit. There the total at 25 °C was +1.84 J/(mol K). Multiply it by $-T$, and you are back at −550 J/mol. If you ever doubt a sign of $\Delta G$, go back to the two entropies.
 
 The name can lead you to a wrong picture. $\Delta G$ is not a second heat that you could measure with a thermometer in the bag. That heat is $\Delta H$. The Gibbs energy is the entropy of everything, written in joules and with the sign turned around.
 
@@ -40,7 +40,7 @@ A small circle on $\Delta G^\circ$ has the same meaning as on $\Delta H^\circ$. 
 
 ::: example ex:why-cold-pack (A salt that dissolves and cools)
 Ammonium nitrate dissolves in water:
-$$ \ce{NH4NO3(cr) -> NH4+(aq) + NO3-(aq)}. $$
+$$ \ce{NH4NO3(s) -> NH4+(aq) + NO3-(aq)}. $$
 The enthalpies of formation in [@wagman1968] give
 $$ \Delta H^\circ = (-132.51 - 207.36 + 365.56)\ \unit{kJ/mol} = \qty{25.69}{kJ/mol}, $$
 and the entropies give

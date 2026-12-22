@@ -42,7 +42,7 @@ So ask two questions, in this order. Which way does the thermometer go because o
 *"Endothermic reactions do not run by themselves. You have to supply the heat."* The cold pack runs at room temperature, in seconds, and nobody heats it. It takes the energy from the motion of its own particles (@sec:hea-packs-again). What is true: some reactions that take in heat do need a hot oven. Limestone in a kiln is one. But that is not because of the sign, and Chapter 4 shows what the heat of the kiln is for.
 :::
 
-There is a twin to this one: "a reaction that gives heat runs by itself." Hydrogen and oxygen can stand in one bottle for years, and then one spark is enough and the bottle explodes. A diamond in the ring stays a diamond. The table of heats tells you neither the direction nor the speed.
+There is a twin to this one: "a reaction that gives heat runs by itself." Hydrogen and oxygen can stand in one bottle for years, and then one spark is enough and the bottle explodes. The table of heats tells you neither the direction nor the speed.
 
 ## Hotter is not more {#sec:hea-hotter-is-not-more}
 
