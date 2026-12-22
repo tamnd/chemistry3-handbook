@@ -4,7 +4,7 @@ title: Ions that commute
 
 Your phone is at 100 percent in the morning and at 15 percent in the evening. It looks as if something ran out of it, like water out of a tank. Most people think of a battery in this way, and most of our words help them: a battery is *full*, it is *empty*, and we *fill it up* at night.
 
-But nothing runs out. Put the phone on a good scale in the morning and again in the evening, and it weighs the same. So what is it that changes?
+But nothing runs out. A good scale shows the same weight in the morning and in the evening. So what is it that changes?
 
 ::: remark rem:led-from-zero (From zero: ions and electrons)
 An ion is an atom or a group of atoms with an electric charge, plus or minus. A lithium atom that has lost one electron is the lithium ion, $\ce{Li+}$.
@@ -115,13 +115,13 @@ So does the full battery weigh more? On the carbon side it does, by one gram, an
 
 ## Why lithium? {#sec:led-why-lithium}
 
-A traveller should have little luggage. @fig:led-why-lithium shows how many grams of a metal must move to bring the same number of electrons to work. For lithium it is 6.9 g, for zinc 33 g and for lead 104 g. No other metal gives so many electrons for its weight. Lithium also gives them away easily, so each electron brings much energy with it.
+A traveller should have little luggage. @fig:led-why-lithium shows how many grams of a metal must move to bring the same number of electrons to work. For lithium it is 6.9 g, for zinc 33 g and for lead 104 g. None of the other three comes near it. Lithium also gives its electrons away easily, so each electron brings much energy with it.
 
 ::: figure fig:led-why-lithium {fig=e1-11-why-lithium width=1}
 Grams of metal for one mole of electrons. Zinc and lead atoms give two electrons each, so their atomic mass is divided by two.
 :::
 
-This has a price. Lithium metal reacts with water and with air, and so both must stay outside for the whole life of the cell [@nobelchemistry2019background]. The liquid in it is no water, and it burns.
+This has a price. Lithium metal reacts with water and with air, and so both must stay outside for the whole life of the cell [@nobelchemistry2019background]. The liquid in it is no water either.
 
 Other batteries work differently. @fig:led-old-cell-new-cell compares three. In a plain zinc cell the zinc itself is used up. In the lead battery of a car both sides turn into the same new solid, and the charger turns them back. In a lithium-ion cell no solid is used up. The ions move in and out, and the rooms stay.
 

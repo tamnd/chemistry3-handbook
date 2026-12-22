@@ -10,7 +10,7 @@ The room is dark. Your finger moves the switch, and before the finger has stoppe
 
 Some of these lamps have clear glass, so you can see the part that shines. Look at one while it is off (@fig:led-lamp-off-lamp-on, left). Yellow sticks stand in it, as yellow as the yolk of an egg. Now the light goes on, and it is white, or white with a little gold. Nobody has painted the light. So how does a yellow thing make white light?
 
-The next puzzle is in your pocket. Open an empty page on your phone, and the screen is white. Come very near with a strong lens, and the white is gone. You find red points, green points and blue points, with black between them. No white is there at all.
+The next puzzle is in your pocket. An empty page on the screen of your phone is white. Under a strong lens the white is gone. There are red points, green points and blue points, with black between them, and no white at all.
 
 A white light that comes from something yellow, and a white page without any white in it: these two belong together. And there is a third thing that you do not see. The phone made its light far from any socket. Something in it moved from one side to the other, about one gram of it, and tonight you will send it back.
 
