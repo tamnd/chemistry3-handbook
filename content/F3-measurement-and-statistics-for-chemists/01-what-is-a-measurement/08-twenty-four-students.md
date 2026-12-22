@@ -41,7 +41,7 @@ Do your own work first.
 
 **The odd one.** It is the last result of student U, 0.0466 mm. All the others lie between 0.0655 and 0.0864 mm.
 
-**Within and between.** The range within one student goes from 0.0013 mm (U, without the odd one) to 0.0099 mm (J). The mean of the 24 ranges is 0.0047 mm. The means of the students go from 0.0699 mm (D) to 0.0817 mm (P). Before rounding they are 0.0117 mm apart. @fig:val-lab-rows has all of it.
+**Within and between.** The range within one student goes from 0.0013 mm (U, without the odd one) to 0.0099 mm (J). The mean of the 24 ranges is 0.0047 mm. The means of the students go from 0.0700 mm (D) to 0.0817 mm (P), and that is 0.0117 mm. @fig:val-lab-rows has all of it.
 
 ::: figure fig:val-lab-rows {fig=f3-01-lab-rows width=1}
 The class in the order of the means. Dots: single results. Short lines: the mean of each student. Data: [@youden1984, Table 2].
@@ -60,7 +60,7 @@ So chance is a poor explanation for the class. It looks as if students do differ
 **One result.** The mean of the 24 means is 0.0771 mm. They have a standard deviation of 0.0032 mm, and divided by $\sqrt{24}$ this gives 0.0006 mm. With the 95 results it would be $0.0038/\sqrt{95} = 0.0004$ mm. That is too hopeful. The recipe is made for results that know nothing of each other, and the four results of one student share her habits. There are 95 numbers, but only 24 people. So we write
 $$ \qty{0.0771}{mm} \pm \qty{0.0006}{mm}. $$
 
-Now look at what B. G. had by herself: $0.0770 \pm 0.0006$ mm. It is the same, with one twenty-fourth of the work. Was the class a waste of time, then? Student D followed the same recipe and got a mean of 0.0699 mm. From inside, she had no way to know that she was not B. G.
+Now look at what B. G. had by herself: $0.0770 \pm 0.0006$ mm. It is the same, with one twenty-fourth of the work. Was the class a waste of time, then? Student D followed the same recipe and got a mean of 0.0700 mm. From inside, she had no way to know that she was not B. G.
 
 And what do the 24 not know? If all their rulers were a little too short, the class agreed and was wrong together. More students would not help. That is the subject of Chapter 4.
 
