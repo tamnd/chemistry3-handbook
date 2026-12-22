@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.97pt" height="132.49pt" viewBox="0 0 364.97 132.49">
 <!-- figure p2-04-water-ledger from figs/P2/p2-04-water-ledger.py, function water_ledger; fig:why-water-ledger -->
-<metadata id="m3-figure">{"name": "p2-04-water-ledger", "source": "figs/P2/p2-04-water-ledger.py", "function": "water_ledger", "labels": ["fig:why-water-ledger"], "sha256": "94afcec5b4ce2f8883d907347b2f570ecb57072b8d23646e9ec1e34d1fb48dd9", "kind": "graph", "alt": "Two long bars of the same length, 285.83 kilojoules for each mole of water. In a flame the whole bar is heat. In the best machine 237.13 is work and 48.70 is heat for the surroundings."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-water-ledger", "source": "figs/P2/p2-04-water-ledger.py", "function": "water_ledger", "labels": ["fig:why-water-ledger"], "sha256": "d3e88b4340bd68c90ea380e14280670b4de11a04b8833509ea660543bc4314be", "kind": "graph", "alt": "Two long bars of the same length, 285.83 kilojoules for each mole of water. In a flame the whole bar is heat. In the best machine 237.13 is work and 48.70 is heat for the surroundings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

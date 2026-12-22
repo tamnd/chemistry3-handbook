@@ -38,3 +38,10 @@ title: Solutions
 3. The heat. Water that freezes has $\Delta H < 0$, and in the freezer $\Delta H$ lies further below zero than $T\,\Delta S$. So $\Delta G = -6007 + 5787 = \qty{-220}{J/mol}$.
 4. The battery takes in heat from the room. Its entropy goes up, $T\,\Delta S = \Delta H - \Delta G = \qty{20}{kJ/mol}$, and this heat is the extra work.
 :::
+
+::: answer chk:temperature-decides
+1. Below $50\,000/100 = \qty{500}{K}$. Both signs are negative, so the cold side is the one that runs.
+2. There is no temperature where the answer turns, because kelvin has no negative numbers. With $\Delta H < 0$ and $\Delta S > 0$ the reaction can run at each temperature.
+3. At $92\,220/198.75 = \qty{464}{K}$, which is 191 °C, for gases at 1 bar. Below it the ammonia is favoured. A hot reactor is faster, so a factory has to choose between far and fast. Chapter 5 does this sum.
+4. Below. Carbon dioxide that spreads in much air has more room, and so more ways, than carbon dioxide at 1 bar.
+:::
