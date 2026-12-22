@@ -22,7 +22,7 @@ You have met the bracket on a packet of salt, on a jar of food, in a hospital an
 
 ## Where it goes
 
-Why is one salt orange and its neighbour purple? Why do some complexes follow a magnet? How firmly does a metal hold its ligands? Volume I2 takes these questions up. The mirror image that you met with $\ce{[MA2B2C2]}$ comes back in Chapter 7. There, carbon does with four neighbours what cobalt does with six. Volume F7 has the turns and mirrors of this chapter as a subject of its own. The two platinum complexes return in Chapter 12, where a line of letters must tell them apart.
+Why is one salt orange and its neighbour purple? Why do some complexes follow a magnet? How firmly does a metal hold its ligands? Volume I2 takes these questions up. The mirror image that you met with $\ce{[MA2B2C2]}$ comes back in Chapter 11. There, carbon does with four neighbours what cobalt does with six. Volume F7 has the turns and mirrors of this chapter as a subject of its own. The two platinum complexes return in Chapter 12, where a line of letters must tell them apart.
 
 ## Other books
 

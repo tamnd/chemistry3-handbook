@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 4 sends the reader to Chapter 11 for mirror images, and not to the chapter about arrows.
