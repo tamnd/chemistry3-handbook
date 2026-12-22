@@ -37,7 +37,7 @@ The same labels are in the four repositories.
 | chb: the copy of phb | chemistry3-agent | `kind/tool` | A named release of `phb` copied; the package, the command, the variables and the docs carry the new name; all tests pass on a server; `docs/ports.md` |
 | CI of chb | chemistry3-agent | `kind/ci` | Lint and tests on each pull request, pinned actions |
 | chemistry3-lean skeleton | chemistry3-lean | `kind/lean` | Mathlib and Physlib pinned as in physics3-lean; `Chemistry3/Core` with the attribute book; the scripts; `lake build` passes on server3 |
-| The site shell | chemistry3 | `kind/web` | The home page with the 12 shelves, the about page and the 404 page in two languages, built and looked at in light and dark, on a phone and a desktop width; not deployed until Q1 of 51-open-questions.md is answered |
+| The site shell | chemistry3 | `kind/web` | The home page with the 12 shelves, the about page and the 404 page in two languages, built and looked at in light and dark, on a phone and a desktop width; online at chemistry3.tamnd.com (51-open-questions.md, A5) |
 
 ## Milestone v0.2.0 Chemistry checks in chb
 
