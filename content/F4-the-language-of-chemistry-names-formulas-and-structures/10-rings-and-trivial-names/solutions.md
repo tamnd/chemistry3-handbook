@@ -133,7 +133,7 @@ Five. A, D and H are one molecule, B and F are one, and C and I are one. E and G
 :::
 
 ::: solution exr:rin-same-nine
-You could cut out all nine and lay them on each other. A name is faster. OH makes the ring a phenol, so its corner is 1 in every drawing, and you only have to find the numbers of Cl and $\ce{CH3}$.
+You could cut out all nine and lay them on each other. A name is faster. OH makes the ring a phenol, so its corner is 1 in every drawing, and you only have to find the numbers of Cl and $\ce{CH3}$. In @fig:rin-answer-same this corner is on top.
 
 ::: figure fig:rin-answer-same {fig=f4-10-answer-same-ring width=1}
 For @exr:rin-same-nine. The five molecules with OH on top.

@@ -9,7 +9,7 @@ title: Notes
 :::
 
 ::: note {for=history}
-How could Körner know which substance is which? He counted. @exr:rin-koerner has the idea: put one more group on, and see how many substances come out. The sources that we read do not agree on one detail. Jensen, and one page of the encyclopedia, say that Körner tied the words to places [@jensen2006; @wikipediaarene2026]. Another page says that in 1867 he only told three series apart with them, and that Carl Gräbe first gave them fixed places, on naphthalene in 1869 [@wikipediabenzene2026]. We have not read the old papers, which are in French, Italian and German. If you read one of these languages, you could settle it.
+How could Körner know which substance is which? He counted. @exr:rin-koerner has the idea: one more group goes on the ring, and the chemist counts the substances that come out. The sources that we read do not agree on one detail. Jensen, and one page of the encyclopedia, say that Körner tied the words to places [@jensen2006; @wikipediaarene2026]. Another page says that in 1867 he only told three series apart with them, and that Carl Gräbe first gave them fixed places, on naphthalene in 1869 [@wikipediabenzene2026]. We have not read the old papers, which are in French, Italian and German. If you read one of these languages, you could settle it.
 :::
 
 ::: note {for=history}
@@ -33,5 +33,5 @@ The rules of 2013 for organic names fill a thick book of their own. We have read
 ## Talk about it
 
 1. Should a school teach *toluene* or *methylbenzene* first? Find one reason for each.
-2. The maker of a cream may write *methylparaben* or *methyl 4-hydroxybenzoate* on the tube. Which one helps a customer, and which one helps a customer with an allergy who wants to compare two tubes?
+2. The maker of a cream may write *methylparaben* or *methyl 4-hydroxybenzoate* on the tube. Which one helps a customer, and which one helps a customer with an allergy who has to compare two tubes?
 3. You find a new substance in the bark of a tree in your street and may give it an old-fashioned name. What would you call it, and what would the name tell people in a hundred years?

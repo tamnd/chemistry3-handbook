@@ -27,7 +27,7 @@ A name in four steps. Both ways round give the set 1, 3, 5, so the ending decide
 | one group on pyridine | 3 | the group is on a carbon |
 | atoms of a cage with two rings | $a + b + c + 2$ | *bicyclo* with three numbers |
 
-The counts can be proved. The rules for numbers and parents are of another kind, since people agreed on them. And nothing at all proves that toluene is called toluene. For that you need a source.
+The counts can be proved. The rules for numbers and parents are of another kind, since people agreed on them. That toluene is called toluene follows from no count at all. For that you need a source.
 
 ## Five questions for tomorrow
 

@@ -134,7 +134,7 @@ A hexagon has 12 movements that bring it onto itself: six turns, if you count th
 :::
 
 ::: exercise exr:rin-koerner {level=3 kind=derivation}
-You have three bottles. Each contains a benzene with two equal groups X, one is the ortho form, one the meta form and one the para form, and the labels are gone. In the laboratory you can put one group X more on the ring, at every place where there is still a hydrogen, and then count how many different substances with three X you got.
+You have three bottles. Each contains a benzene with two equal groups X, one is the ortho form, one the meta form and one the para form, and the labels are gone. In the laboratory a chemist can put one group X more on the ring, at every place where there is still a hydrogen, and then count how many different substances with three X came out.
 
 1. Show that the three counts are different, so that you can write the labels again.
 2. In which bottle do you expect each of the three substances with three groups?
