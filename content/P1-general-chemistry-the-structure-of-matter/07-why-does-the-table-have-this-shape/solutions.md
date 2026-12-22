@@ -35,3 +35,11 @@ title: Answers
 4. Shell 3 has 18 places. Row 3 has 8 elements, because 4s fills before 3d and opens a new row.
 5. By $n$ only. The lengths are 2, 8, 18 and 32, the full sizes of the shells 1 to 4.
 :::
+
+::: answer chk:what-the-rule-does-not-give
+1. Copper is $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^1$. Take the 4s electron and then one from 3d: $[\ce{Ar}]\,3\mathrm{d}^9$.
+2. Five. The atom is $[\ce{Ar}]\,3\mathrm{d}^5\,4\mathrm{s}^2$, and the ion has lost the two in 4s.
+3. The electron moves from 4s to 3d. Both subshells belong to row 4, and at krypton both are full.
+4. Yes, $[\ce{Ar}]\,3\mathrm{d}^{10}$ with 28 electrons. The levels are not at the same depth, because the nuclei have 30 and 29 protons.
+5. Each electron costs energy, and the third costs more than the first. No atom gives anything gladly. The arrangement $3\mathrm{d}^5$ is right.
+:::
