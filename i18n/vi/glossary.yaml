@@ -616,6 +616,31 @@ entries:
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: empirical formula
+    vi: công thức đơn giản nhất
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet; the name công thức thực nghiệm is also in use
+  - en: Avogadro's law
+    vi: định luật Avogadro
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: error budget
+    vi: bảng kê sai số
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mass spectrometer
+    vi: máy đo phổ khối lượng
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: X-rays
+    vi: tia X
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P2 General Chemistry: Reactions and Energy
   - en: solution
     vi: dung dịch

@@ -126,7 +126,7 @@ You can do the analysis without the kit. A program made these ten runs with the 
 | 10 | 53.2 | 602 | 4.2 | 22 | 97.6 |
 
 Here is the first one. The charge is $0.0751 \times 479 = 36.0$ C, and it makes $1.123\times10^{20}$ molecules of hydrogen. At 21 °C the vapour has 2.49 kPa. So
-$$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{100.0 - 2.49}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
+$$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{\qty{100.0}{} - \qty{2.49}{}}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
 That is $1.794\times10^{-4}$ mol, and the quotient is $6.26\times10^{23}$.
 
 Do two others, and then compare with @fig:mol-ten-runs. Our ten results have the mean $6.10\times10^{23}$ and a spread of 0.19, which is 3.1 percent. Three of the bars miss the true value. That is no scandal. A bar of this sort should catch it in about two runs out of three.
