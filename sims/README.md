@@ -23,6 +23,7 @@ When a simulation is merged, it gets a row in this table.
 | Simulation | Chapter | Method | The tests check |
 | --- | --- | --- | --- |
 | `P2/one-by-one` | P2, rates | the vitamin C clock as rate equations and as random events in a small box | the formula of the switch, the exact mean and variance of the switch time, the mean of many boxes against the curve |
+| `P2/collide` | P2, rates | hard discs in a flat box, from hit to hit, that react when they meet with enough energy | energy and momentum, the law of Maxwell and Boltzmann, the number of hits, the orders, and Ea from the slope of ln k |
 
 `P2/vitamin-c-clock` and `P2/arrhenius-1921` come next, with the sample chapter of P2.
 

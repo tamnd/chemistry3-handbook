@@ -7,12 +7,22 @@
 //	chbSim.oneByOne.switch(c0, m0, k0, k1)                       the switching time of the curve
 //	chbSim.oneByOne.box(c0, m0, k0, k1, n, seed, run, end, count)  one box with n molecules of vitamin C
 //	chbSim.oneByOne.boxSwitch(c0, m0, k0, k1, n, seed, run)      the switching time of that box
+//	chbSim.collide.frames(a, b, side, T, ea, seed, run, end, count)  a crowd of a discs of A and b of B
+//	chbSim.collide.k(n, side, T, ea)                             the constant of collision theory for n discs, nm^2/ps
+//	chbSim.collide.left(a, b, side, k, end, count)               the discs of A left by the smooth rate law
 //
-// The concentrations are in mmol/L, the constants in L/(mmol s) and the times in s. curve and box give a Float64Array
+// For oneByOne the concentrations are in mmol/L, the constants in L/(mmol s) and the times in s. curve and box give a Float64Array
 // with three numbers (iodide, iodine, vitamin C) for each of count times from 0 to end: concentrations from curve,
-// and whole numbers of molecules from box. The others give a number. A call with bad arguments gives null. The
-// functions run the model of sims/P2/one-by-one/model, the code that the tests of that package check, and web_test.go
-// checks the bundle in Node against the same model run natively.
+// and whole numbers of molecules from box.
+//
+// For collide the side is in nm, T in K, ea in kJ/mol and the times in ps. frames gives a Float64Array with 4 + 3(a + b)
+// numbers for each of count times from 0 to end: the collisions so far, those of A with B, those with enough energy, and
+// the discs of A that are left, and then x, y and the kind of each disc (0 A, 1 B, 2 C, 3 D). left gives one number for
+// each time.
+//
+// The others give a number. A call with bad arguments gives null. The functions run the models of
+// sims/P2/one-by-one/model and sims/P2/collide/model, the code that the tests of those packages check, and web_test.go
+// checks the bundle in Node against the same models run natively.
 //
 // The bundle uses no fmt and no encoding/json, so that it stays small.
 package main
@@ -20,13 +30,17 @@ package main
 import (
 	"errors"
 
+	collide "github.com/tamnd/chemistry3-handbook/sims/P2/collide/model"
 	clock "github.com/tamnd/chemistry3-handbook/sims/P2/one-by-one/model"
 )
 
-// The most times, and the most molecules of vitamin C, that one call may take, so that a page does not stop for long.
+// The most that one call may take, so that a page does not stop for long: times, molecules of vitamin C, discs, and
+// collisions that the theory expects in a run.
 const (
 	mostTimes     = 5000
 	mostMolecules = 5000
+	mostDiscs     = 500
+	mostHits      = 200000
 )
 
 var errArgs = errors.New("bad arguments")
@@ -86,4 +100,52 @@ func clockBoxSwitch(c clock.Clock, n, seed, run int) (float64, error) {
 		return 0, errArgs
 	}
 	return c.RunSwitch(n, uint64(seed), uint64(run))
+}
+
+func crowdFrames(a, b int, side, T, ea float64, seed, run int, end float64, count int) ([]float64, error) {
+	ts, err := times(end, count)
+	if err != nil || a < 0 || b < 0 || a > mostDiscs || b > mostDiscs || a+b > mostDiscs || seed < 0 || run < 0 {
+		return nil, errArgs
+	}
+	c, err := collide.NewCrowd(a, b, 0, side, collide.Radius, collide.Mass, T, ea, uint64(seed), uint64(run))
+	if err != nil {
+		return nil, err
+	}
+	z := collide.MeetRate(collide.Radius, collide.Mass, T, collide.Cover(c.N, side, collide.Radius))
+	if !(z*float64(c.N*c.N)/(2*side*side)*end < mostHits) {
+		return nil, errArgs
+	}
+	out := make([]float64, 0, count*(4+3*c.N))
+	for _, t := range ts {
+		c.Run(t)
+		out = append(out, float64(c.Hits), float64(c.Meetings), float64(c.Reactions), float64(c.Count[collide.A]))
+		for i, kind := range c.Kind {
+			x, y := c.Place(i)
+			out = append(out, x, y, float64(kind))
+		}
+	}
+	return out, nil
+}
+
+func crowdK(n int, side, T, ea float64) (float64, error) {
+	if n < 2 || !(side > 0 && T > 0 && ea >= 0) {
+		return 0, errArgs
+	}
+	phi := collide.Cover(n, side, collide.Radius)
+	if !(phi < 0.4) {
+		return 0, errArgs
+	}
+	return collide.MeetRate(collide.Radius, collide.Mass, T, phi) * collide.Share(ea, T), nil
+}
+
+func crowdLeft(a, b int, side, k, end float64, count int) ([]float64, error) {
+	ts, err := times(end, count)
+	if err != nil || a < 1 || b < 1 || !(side > 0 && k >= 0) {
+		return nil, errArgs
+	}
+	out := make([]float64, count)
+	for i, t := range ts {
+		out[i] = collide.Left(float64(a), float64(b), k/(side*side), t)
+	}
+	return out, nil
 }

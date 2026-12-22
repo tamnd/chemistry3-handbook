@@ -1,0 +1,62 @@
+# P2, chapter 6. A crowd of hard discs in a flat box: A and B react when they meet with the energy Ea or more along the
+# line of centres. The box is one run of the Go simulation sims/P2/collide in the WebAssembly bundle of P2 (sims/web/P2),
+# with 25 discs of A and 25 of B in a square of 8 nm. The flask and the smooth curve follow the rate law for a large crowd
+# with the constant of collision theory. The gas is made up: discs with the radius 0.2 nm and the mass 45 u. A box of 50
+# discs reacts a little more slowly on average than the smooth curve (sims/P2/collide/README.md).
+sim: P2
+inputs:
+  - key: t
+    label: {en: "Time, <var>t</var> (ps)", vi: "Thời gian, <var>t</var> (ps)"}
+    min: 0
+    max: 200
+    step: 0.5
+    start: 40
+  - key: T
+    label: {en: "Temperature, <var>T</var> (K)", vi: "Nhiệt độ, <var>T</var> (K)"}
+    min: 200
+    max: 600
+    step: 50
+    start: 400
+  - key: ea
+    label: {en: "Energy that a reaction needs, <var>E</var><sub>a</sub> (kJ/mol)", vi: "Năng lượng cần để phản ứng, <var>E</var><sub>a</sub> (kJ/mol)"}
+    min: 5
+    max: 15
+    step: 1
+    start: 10
+readout:
+  - key: met
+    label: {en: "Hits of A with B", vi: "Số lần A va chạm với B"}
+    digits: 0
+  - key: done
+    label: {en: "With enough energy", vi: "Đủ năng lượng"}
+    digits: 0
+  - key: share
+    label: {en: "Expected share, exp(−<var>E</var><sub>a</sub>/<var>RT</var>)", vi: "Tỉ lệ kì vọng, exp(−<var>E</var><sub>a</sub>/<var>RT</var>)"}
+    unit: "%"
+    digits: 2
+say:
+  start:
+    en: "The box has 25 discs of A and 25 of B, and the gas A has a colour. Move the time."
+    vi: "Hộp có 25 đĩa A và 25 đĩa B, và khí A có màu. Hãy kéo thời gian."
+  none:
+    en: "Hits of A with B so far: {met}. None had enough energy, and the discs bounced apart."
+    vi: "Số lần A va chạm với B đến lúc này: {met}. Chưa lần nào đủ năng lượng, và các đĩa đều bật ra."
+  some:
+    en: "Hits of A with B so far: {met}. Hits with enough energy: {done}. In all the other hits the discs bounced apart. Discs of A left: {left}."
+    vi: "Số lần A va chạm với B đến lúc này: {met}. Số lần đủ năng lượng: {done}. Ở mọi lần khác, hai đĩa bật ra. Số đĩa A còn lại: {left}."
+  all:
+    en: "All 25 discs of A have reacted, after {met} hits of A with B."
+    vi: "Cả 25 đĩa A đã phản ứng, sau {met} lần A va chạm với B."
+# The share is exp(-Ea/RT) by hand: 10/(0.0083144626 x 400) = 3.00681, and exp(-3.00681) = 4.94 %. The smooth law is
+# 25/(1 + 25 k t/64) with k = 0.0224313 nm^2/ps.
+checks:
+  - in: {t: 0, T: 400, ea: 10}
+    out: {met: 0, done: 0, left: 25, law: 25, share: 4.944922585865803, k: 0.022431300516513947, say: start}
+  - in: {t: 40, T: 400, ea: 10}
+    out: {met: 134, done: 7, left: 18, law: 18.511812161085057, say: some}
+  - in: {t: 40, T: 200, ea: 15}
+    out: {met: 149, done: 0, left: 25, share: 0.012091452968462828, say: none}
+  - in: {t: 200, T: 600, ea: 10}
+    out: {met: 156, done: 24, left: 1, law: 3.650967141672909, say: some}
+  - in: {t: 200, T: 600, ea: 5}
+    out: {met: 88, done: 25, left: 0, share: 36.70454394575175, say: all}

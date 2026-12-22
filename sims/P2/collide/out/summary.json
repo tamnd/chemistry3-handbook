@@ -1,0 +1,23 @@
+{
+  "Ea_steady_error_kJ_mol": 0.079,
+  "Ea_steady_kJ_mol": 9.882,
+  "Ea_used_up_error_kJ_mol": 0.114,
+  "Ea_used_up_kJ_mol": 9.712,
+  "barrier_kJ_mol": 10,
+  "command": "go run ./P2/collide -n 1000 -ea 10 -t 400 -radius 0.2 -mass 45 -cover 0.05 -events 3000 -seed 1921 -out DIR",
+  "cover": 0.05,
+  "discs_of_A": 1000,
+  "discs_of_B": 1000,
+  "events": 3000,
+  "k_nm2_ps": 0.0190062,
+  "k_theory_nm2_ps": 0.0206591,
+  "mass_u": 45,
+  "order_A": 1.006,
+  "order_A_error": 0.019,
+  "order_B": 0.992,
+  "order_B_error": 0.019,
+  "radius_nm": 0.2,
+  "seed": 1921,
+  "side_nm": 70.8982,
+  "temperature_K": 400
+}

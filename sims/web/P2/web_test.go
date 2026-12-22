@@ -62,6 +62,22 @@ func gate(t *testing.T) ([]call, [][]float64) {
 	add("oneByOne", "box", with(5001, 1, 1, 300, 61), nil)
 	add("oneByOne", "boxSwitch", with(2.5, 1, 1), nil)
 	add("oneByOne", "formula", []float64{1, 0, 1}, nil)
+	for run := range 3 {
+		add("collide", "frames", []float64{25, 25, 8, 400, 10, 1921, float64(run), 200, 101}, many(crowdFrames(25, 25, 8, 400, 10, 1921, run, 200, 101)))
+	}
+	add("collide", "frames", []float64{100, 200, 25, 600, 5, 1, 1, 300, 11}, many(crowdFrames(100, 200, 25, 600, 5, 1, 1, 300, 11)))
+	add("collide", "k", []float64{50, 8, 400, 10}, one(crowdK(50, 8, 400, 10)))
+	add("collide", "left", []float64{25, 30, 8, 0.02, 200, 101}, many(crowdLeft(25, 30, 8, 0.02, 200, 101)))
+	// Null: too many discs, a box that is too full, half a disc, a temperature of 0, a barrier below 0, a time that is
+	// too long, and a box with no side.
+	add("collide", "frames", []float64{300, 300, 60, 400, 10, 1, 1, 200, 101}, nil)
+	add("collide", "frames", []float64{250, 250, 8, 400, 10, 1, 1, 200, 101}, nil)
+	add("collide", "frames", []float64{2.5, 25, 8, 400, 10, 1, 1, 200, 101}, nil)
+	add("collide", "frames", []float64{25, 25, 8, 0, 10, 1, 1, 200, 101}, nil)
+	add("collide", "frames", []float64{25, 25, 8, 400, -1, 1, 1, 200, 101}, nil)
+	add("collide", "frames", []float64{25, 25, 8, 400, 10, 1, 1, 1e7, 101}, nil)
+	add("collide", "k", []float64{50, 0, 400, 10}, nil)
+	add("collide", "left", []float64{0, 25, 8, 0.02, 200, 101}, nil)
 	return calls, want
 }
 
