@@ -1,6 +1,6 @@
 # Citation
 
-Lord Rayleigh, "On the Densities of the Principal Gases", *Proceedings of the Royal Society of London* 53, 134 (1893), <https://doi.org/10.1098/rspl.1893.0017>. Read in *Scientific Papers*, volume 4, Cambridge 1903, pages 46 and 47, as pictures of the page on the Internet Archive, <https://archive.org/details/scientificpapers04rayliala>.
+Lord Rayleigh, "On the Densities of the Principal Gases", *Proceedings of the Royal Society of London* 53, 134 (1893), <https://doi.org/10.1098/rspl.1893.0017>. Read in *Scientific Papers*, volume 4, Cambridge 1903, pages 40, 46 and 47, as pictures of the page on the Internet Archive, <https://archive.org/details/scientificpapers04rayliala>.
 
 ## File
 
@@ -8,7 +8,7 @@ Lord Rayleigh, "On the Densities of the Principal Gases", *Proceedings of the Ro
 
 - `date`: the day of the weighing.
 - `state`: "empty" or "full" (of air, filled at 0 °C up to a fixed pressure).
-- `weight_g`: the weights in g that lay on the side of the globe to reach the balance. A heavier globe needs fewer weights. On the other side of the balance hung a closed globe of the same volume.
+- `weight_g`: the weights in g that lay on the side of the globe to reach the balance. A heavier globe needs fewer weights. On the other side of the balance hung a dummy globe of the same external volume (page 40).
 - `corrected_g`: the same number, and for a full globe corrected for the temperature of the manometer to 15 °C.
 
 Between 4 and 7 October the tap of the globe was greased again. The mass of the air is the empty weight minus the full weight. Rayleigh takes the mean of the empty weighing before and the one after each filling. For 15 October there is only the one before.
