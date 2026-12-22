@@ -1,0 +1,46 @@
+# F1, chapter 9. One arrow and its image under a matrix. The reader turns the arrow and looks for the directions that stay. Matrix 1 is the
+# quarter of an hour of the glucose, matrix 2 has the rows (2, 1) and (1, 2), and matrix 3 is a turn by 30 degrees. The still picture is
+# figs/F1/f1-09-arrows-that-stay.py.
+inputs:
+  - key: angle
+    label: {en: "Direction of the arrow, degrees", vi: "Hướng của mũi tên, độ"}
+    min: 0
+    max: 180
+    step: 1
+    start: 0
+  - key: which
+    label: {en: "Matrix: 1 glucose, 2 rows (2, 1) and (1, 2), 3 a turn by 30°", vi: "Ma trận: 1 glucose, 2 các hàng (2, 1) và (1, 2), 3 phép quay 30°"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: turned
+    label: {en: "The matrix turns it by", vi: "Ma trận quay nó đi"}
+    unit: "°"
+    digits: 1
+  - key: factor
+    label: {en: "Its length is multiplied by", vi: "Độ dài được nhân với"}
+    unit: ""
+    digits: 2
+say:
+  turns:
+    en: "The arrow has a new direction. Go on until the turn is zero."
+    vi: "Mũi tên có hướng mới. Hãy tiếp tục cho đến khi góc quay bằng không."
+  stays:
+    en: "This direction stays. The matrix only multiplies the arrow by a number."
+    vi: "Hướng này giữ nguyên. Ma trận chỉ nhân mũi tên với một số."
+  never:
+    en: "This matrix turns every arrow by the same angle. You will find no direction that stays."
+    vi: "Ma trận này quay mọi mũi tên đi cùng một góc. Bạn sẽ không tìm được hướng nào giữ nguyên."
+checks:
+  - in: {angle: 0, which: 1}
+    out: {turned: 14.036, factor: 0.8246, say: turns}
+  - in: {angle: 61, which: 1}
+    out: {turned: 0.059, factor: 1.0003, say: stays}
+  - in: {angle: 135, which: 1}
+    out: {turned: 0, factor: 0.69, say: stays}
+  - in: {angle: 45, which: 2}
+    out: {turned: 0, factor: 3, say: stays}
+  - in: {angle: 100, which: 3}
+    out: {turned: 30, factor: 1, say: never}

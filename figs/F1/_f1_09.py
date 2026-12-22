@@ -93,3 +93,25 @@ def co2(c, x, y, moves, gap=1.5, scale=1.0, arrows=True):
     for p, s in zip(px, "OCO", strict=True):
         elements.atom(c, (p, y), s, 0.3 * scale, "symbol")
     return px
+
+# ------------------------------------------------------------------- the directions that the glucose matrix keeps
+REST = np.array([11.0, 20.0]) / 31                     # the shares at rest from the rounded matrix
+SWAP = np.array([1.0, -1.0])
+assert np.allclose(M @ (11, 20), (11, 20)) and np.allclose(M @ SWAP, 0.69 * SWAP) and np.allclose(M @ (10, -10), (6.9, -6.9))
+assert np.array_equal(np.round(100 * REST, 1), (35.5, 64.5)) and round(100 * (1 - BETA), 1) == 35.2
+assert np.allclose(np.roots([1, -1.69, 0.69]), (1, 0.69)) and round(float(np.linalg.det(M)), 9) == 0.69
+
+
+def walk(start, n):
+    """The mixture after 0, 1, ..., n quarters of an hour."""
+    out = [np.array(start, float)]
+    for _ in range(n):
+        out.append(M @ out[-1])
+    return out
+
+
+assert [tuple(np.round(p, 1)) for p in walk((100, 0), 4)[1:]] == [(80, 20), (66.2, 33.8), (56.7, 43.3), (50.1, 49.9)]
+assert [tuple(np.round(p, 1)) for p in walk((0, 100), 2)[1:]] == [(11, 89), (18.6, 81.4)]
+assert all(np.allclose(p, 100 * REST + 100 * REST[1] * 0.69**k * SWAP) for k, p in enumerate(walk((100, 0), 16)))
+assert round(100 * REST[1] * 0.69**16, 2) == 0.17 and round(100 * REST[1] * 0.69**4, 1) == 14.6
+assert round(15 * math.log(2) / -math.log(0.69)) == 28 and round(math.log(2) / SUM_K) == 29
