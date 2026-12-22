@@ -5,7 +5,7 @@ title: One hundred analyses
 A table with 100 numbers is hard to look at. You read a few, and by the third row you have forgotten the first. So do what you would do with a heap of coins: sort them, and pile up the equal ones. @fig:sca-dots-and-bars (a) has one dot for each result of the rod. Equal results stand on each other.
 
 ::: figure fig:sca-dots-and-bars {fig=f3-03-dots-and-bars width=1}
-The same 100 results, two times. (a) Each dot is one analysis. (b) Each bar is as high as its pile of dots, and the number over it is the count. Data: [@youden1984, Table 6].
+The same 100 results, two times. (a) Each dot is one analysis. (b) Each bar is as high as its pile of dots, and the number over it is the count. Bins of 0.001 percent. Data: [@youden1984, Table 6].
 :::
 
 Now there is something to see. The results are not spread evenly from the lowest to the highest. They crowd round 0.068 percent and get rarer on both sides. One stands apart.
@@ -23,7 +23,7 @@ The definition speaks of equal widths. With unequal ones a wide bin would catch 
 You can count with the bars. In @fig:sca-counts-of-magnesium the five dark ones, from 0.066 to 0.070 percent, hold 65 of the 100 results. On their left are 21 and on their right 14. Since all bars are equally wide, the dark area is also 65 percent of the whole area. In a histogram a share of the readings is a share of the area.
 
 ::: figure fig:sca-counts-of-magnesium {fig=f3-03-counts-of-magnesium width=0.8}
-Two thirds of the results lie in a narrow range. The five dark bars, from 0.066 to 0.070 percent, hold 65 results. Data: [@youden1984, Table 6].
+Two thirds of the results lie in a narrow range. The five dark bars, from 0.066 to 0.070 percent, hold 65 results. Bins of 0.001 percent. Data: [@youden1984, Table 6].
 :::
 
 This share is worth more than the most frequent value. Suppose that the chemist does one more analysis of this rod, in the same way. Nobody can tell the result. But you can bet: about two times out of three it will lie from 0.066 to 0.070 percent. That is a statement about the crowd, and the crowd is steady, though no single result is.
@@ -31,7 +31,7 @@ This share is worth more than the most frequent value. Suppose that the chemist 
 How many results do you need before the crowd shows itself? @fig:sca-growing-histogram piles them up one after the other. After ten results there is hardly a shape. Four values lead with two results each. After 30 there is a rough heap, and it has two hills. You might start to look for a reason for the second hill, near 0.071. After 100 it is gone.
 
 ::: figure fig:sca-growing-histogram {fig=f3-03-growing-histogram width=1 interactive=growing-histogram}
-A shape that comes slowly. The results are added spot after spot, with both results of a spot together, and the red-brown box is the last one that came. The scale at the side changes from picture to picture. Data: [@youden1984, Table 6].
+A shape that comes slowly. The results are added spot after spot, with both results of a spot together, and the red-brown box is the last one that came. The scale at the side changes from picture to picture. Bins of 0.001 percent. Data: [@youden1984, Table 6].
 :::
 
 Keep this in mind when you look at a histogram of your own. Bumps and holes come free with small numbers. A hill that rests on five readings can be gone after the next fifty.
@@ -54,7 +54,7 @@ So three rules are enough for this book.
 - Try two or three widths, and shift the edges once. Believe only what stays.
 - Say in the caption how wide the bins are.
 
-What stays in our case? One hill, near 0.068 percent. It falls off on both sides within about 0.006 percent. And one result lies far out at 0.082, whatever the bins. Youden thinks that the chemist misread the instrument there, for the other result at this spot is 0.072 [@youden1984, page 43]. Nobody can check that today. Chapter 10 is about such lone values, and until then we keep this one in every sum.
+What stays in our case? One hill, near 0.068 percent. It falls off on both sides within about 0.006 percent. And one result lies far out at 0.082, whatever the bins. The other result at this spot is 0.072, and Youden thinks it more likely that the chemist misread the instrument than that this one spot is rich in magnesium [@youden1984, page 43]. Nobody can check that today. Chapter 10 is about such lone values, and until then we keep this one in every sum.
 
 ::: check chk:one-hundred-analyses
 1. How many of the 100 results are 0.064 percent or lower? Use the numbers in @fig:sca-dots-and-bars.
