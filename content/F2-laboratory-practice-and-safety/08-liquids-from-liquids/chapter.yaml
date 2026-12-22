@@ -1,7 +1,7 @@
 title: Liquids from Liquids
 budget: 42
-concepts: [distillate, distillation]
-figures: [f2-08-colour-stays-behind, f2-08-vapour-path, f2-08-still-with-numbers, f2-08-bulb-at-the-arm, f2-08-flat-line, f2-08-two-flat-lines, f2-08-vapour-is-a-mixture, f2-08-check-first-drops, f2-08-when-simple-is-enough, f2-08-still-in-pieces, f2-08-clamps-in-order, f2-08-never-closed, f2-08-never-to-dryness, f2-08-receiver-in-the-cold, f2-08-stop-in-order, f2-08-liebig-and-before, f2-08-six-faults]
+concepts: [distillate, distillation, extraction, separating-funnel]
+figures: [f2-08-colour-stays-behind, f2-08-vapour-path, f2-08-still-with-numbers, f2-08-bulb-at-the-arm, f2-08-flat-line, f2-08-two-flat-lines, f2-08-vapour-is-a-mixture, f2-08-check-first-drops, f2-08-when-simple-is-enough, f2-08-still-in-pieces, f2-08-clamps-in-order, f2-08-never-closed, f2-08-never-to-dryness, f2-08-receiver-in-the-cold, f2-08-stop-in-order, f2-08-liebig-and-before, f2-08-six-faults, f2-08-oil-water-colour, f2-08-why-two-layers, f2-08-densities-on-a-line, f2-08-separating-funnel, f2-08-shake-and-vent, f2-08-where-the-stem-points, f2-08-stopper-off, f2-08-last-millimetre, f2-08-one-drop-tells, f2-08-keep-both, f2-08-check-layers, f2-08-partage-1872, f2-08-shares-in-two-layers, f2-08-three-views-extraction, f2-08-three-funnels, f2-08-limit-of-portions, f2-08-once-or-thrice, f2-08-each-portion]
 sims: []
 data: []
-sources: [austin2026peroxides, poeti2021, pubchem2026, young1903]
+sources: [austin2026peroxides, berthelot1872, nichols2024extraction, pittextraction2026, poeti2021, pubchem2026, young1903]

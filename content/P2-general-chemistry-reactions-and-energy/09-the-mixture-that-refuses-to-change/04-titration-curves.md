@@ -32,6 +32,12 @@ A drop is 0.05 mL. What is the pH one drop before the equivalence point, and one
 Two drops, and two and a half steps. Now go back to the middle of the curve. There two drops, from 12.45 to 12.55 mL, change the pH by $\log_{10}\frac{12.55}{12.45} - \log_{10}\frac{12.45}{12.55} = 0.007$. The same drops, and more than 300 times less effect.
 :::
 
+@fig:buf-two-drops puts the two places side by side.
+
+::: figure fig:buf-two-drops {fig=p2-09-two-drops width=1}
+The same two drops at two places of the curve, computed. Both graphs have the same scales. The grey band is the volume of the two drops, 0.10 mL.
+:::
+
 ## Half the way tells you which acid it is {#sec:buf-half-way}
 
 The jump tells you *how much* acid there was. The flat part tells you *which* acid, or at least it gives a strong hint. @fig:buf-half-way shows how to read both.

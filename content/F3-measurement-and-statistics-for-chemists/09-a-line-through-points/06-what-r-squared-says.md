@@ -2,7 +2,7 @@
 title: What r squared says
 ---
 
-Ask a spreadsheet to draw a line through your points, and it offers to write a number beside it. For the clock this is $r^2 = 0.989$. For the gas standards it is 0.999985. The number looks like a mark, and a mark near 1 looks like a pass. Laboratory reports often give it and nothing else. What does it measure?
+Ask a spreadsheet to draw a line through your points, and it offers to write a number beside it. For the clock, with the rounded numbers, this is $r^2 = 0.989$. For the gas standards it is 0.999985. The number looks like a mark, and a mark near 1 looks like a pass. Laboratory reports often give it and nothing else. What does it measure?
 
 ## Line or no line {#sec:fit-line-or-none}
 
@@ -28,7 +28,7 @@ $$ \sum (y_i - \bar{y})^2 = S_{xx} B^2 + \sum d_i^2. $$ {#eq:fit-total}
 3. Both parts are zero or positive. So the rest is never larger than the total, and $r^2$ lies between 0 and 1.
 :::
 
-For the clock, $S_{xx}B^2 = 9862.8 \times 1.4435^2 = 20552$, and $20552 + 223 = 20775$.
+For the clock, $S_{xx}B^2 = S_{xy}^2/S_{xx} = 14237.2^2/9862.8 = 20552$, and $20552 + 223 = 20775$.
 
 The letter $r$ itself, without the square, is the [correlation coefficient]{.idx}. It has the sign of the slope. For points on a line it does not tell you more than $r^2$ and the slope together.
 

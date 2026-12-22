@@ -95,11 +95,11 @@ At 20 °C this is about 210 mL of gas. The yeast is not in the equation.
 **The speed.** At the start hardly any bubble has broken yet, and the peroxide is still nearly all there. So the time to 1 cm of foam is a clock for the rate at the start: half the time means twice the rate. Compute $1/t$ for each cup. The simulated cups give 0.024, 0.053 and 0.11 per second. Plot $1/t$ against the yeast, as in @fig:cat-lab-rate.
 
 ::: figure fig:cat-lab-rate {fig=p2-07-lab-rate width=0.8}
-**Simulated.** The clock of the first centimetre. Each bar is one second of doubt. The dashed line goes through zero: no yeast, no foam. Cup A lies lowest beside it, because in 42 s some of its bubbles have broken again.
+**Simulated.** The clock of the first centimetre. Each bar is one second of doubt. The dashed line goes through zero: no yeast, no foam. Cups B and C lie a little above it. Cup A needs 42 s for its centimetre, and in that time some of its bubbles have broken again.
 :::
 
 ::: figure fig:cat-lab-foam {fig=p2-07-lab-foam width=1}
-**Simulated.** (a) The foam in the four cups. (b) What each cup loses in 15 minutes. The dashed line shows what would happen if four times the yeast gave four times the oxygen. Draw your own points beside ours.
+**Simulated.** (a) The foam in the four cups. (b) What each cup loses in 15 minutes. The solid line is the oxygen that the label promises, with 0.05 g of water that dries off. The dashed line shows what would happen if four times the yeast gave four times the oxygen. Draw your own points beside ours.
 :::
 
 **The uncertainty.** A pocket scale reads to 0.01 g, and you need four readings for one result, two for the cup and two for cup D. That makes 0.02 g. You see the foam at the line to about one second. That is 2 percent for cup A and 11 percent for cup C. A slow start or a crooked pour can add more. If you have the time, do cups A and C again. The stock and the peroxide of the list are enough.

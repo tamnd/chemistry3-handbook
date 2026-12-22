@@ -152,8 +152,8 @@ You may wonder about the first numbers. The *first* electron of nitrogen costs m
 :::
 
 ::: solution exr:mag-share-in-ethene
-1. $\cos 117.6° = -0.4633$, and $w = 0.4633/1.4633 = 0.317$.
-2. $1 - 2 \times 0.317 = 0.367$.
+1. $\cos 117.6° = -0.4633$, and $w = 0.4633/1.4633 = 0.3166$.
+2. $1 - 2 \times 0.3166 = 0.367$.
 3. $w_1/(1-w_1) = 0.463$ and $w_2/(1-w_2) = 0.579$. The root of their product is 0.518, and $\theta = 121.2°$. The three angles in the plane add up to 360°, so each of the two must be $(360 - 117.6)/2 = 121.2°$. This fits, and it must: three mixes of one s and two p in a plane always do. More s in the C-C bond means less p there, and then the two C-H bonds move closer to each other.
 :::
 
@@ -198,7 +198,7 @@ From the first line, $c_2/c_1 = (E-a)/\beta$. From the second, $c_2/c_1 = \beta/
 ::: solution exr:mag-unequal-levels
 1. Set the two expressions of the hint equal: $(E-a)(E-b) = \beta^2$. That is the equation, and the formula for a square equation gives the answer.
 2. For $a = b$ you get $a \pm \beta$, the equal partners of @der:mag-two-levels, with half and half: a shared pair. For small $\beta$ the root is nearly $(b-a)/2$, and the energies are nearly $a$ and $b$. The lower orbital is then almost only at one atom: the pair is given away, and you have ions.
-3. The middle is −12.45 and half the difference is 1.15. The root is $\sqrt{1.15^2 + 3.0^2} = 3.21$. So $E = -15.66$ and $-9.24$ eV. For the lower one $c_2/c_1 = (-15.66 + 13.6)/(-3.0) = 0.688$. The share of oxygen is $1/(1 + 0.688^2) = 0.68$.
+3. The middle is −12.45 and half the difference is 1.15. The root is $\sqrt{1.15^2 + 3.0^2} = 3.21$. So $E = -15.66$ and $-9.24$ eV. For the lower one $c_2/c_1 = (-15.663 + 13.6)/(-3.0) = 0.688$. The share of oxygen is $1/(1 + 0.688^2) = 0.68$.
 4. Call the two energies $E_1$ and $E_2$. Their sum is $a + b$, so $E_2 - a = b - E_1$. For the lower orbital the hint gives $c_2/c_1 = \beta/(E_1 - b)$. For the higher one it gives $c_2/c_1 = (E_2 - a)/\beta = -(E_1 - b)/\beta$. This is the reverse of the first with the other sign. So if the first has the amounts $(p, q)$, the second has $(-q, p)$. The shares have changed places.
 :::
 

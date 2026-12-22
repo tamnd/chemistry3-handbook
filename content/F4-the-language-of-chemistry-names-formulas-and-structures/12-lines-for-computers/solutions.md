@@ -17,3 +17,17 @@ title: Answers
 4. A charge needs square brackets, and inside them nothing is added. So the four hydrogens must be written too: `[NH4+]`.
 5. It is a line that a program can read, but it says that there is a bond from the sodium to the chlorine, as in a molecule. In the salt there are ions: `[Na+].[Cl-]`.
 :::
+
+::: answer chk:cuts
+1. One. The walk goes along 10 bonds, and one is left for the cut: menthol has one ring.
+2. A ring of six carbons with one double bond, cyclohexene. Two carbons have one hydrogen each, the other four have two, so the formula is $\ce{C6H10}$.
+3. It is methylcyclohexane, $\ce{C7H14}$. Toluene is $\ce{C7H8}$, so the molecule gained six hydrogens.
+4. Yes. Both have a ring of three carbons with a chain of two carbons on it, which is ethylcyclopropane. In the first line the digit closes the ring at the third atom, and the walk goes on from there.
+:::
+
+::: answer chk:hands
+1. D-alanine. The order is $\ce{NH2}$, H, $\ce{CH3}$, COOH, as in the third row of the table, and the sign is the other one.
+2. Three: the ring carbons that carry the $\ce{CH3}$ group, the OH group and the group of three carbons. Each has four different neighbours. The other atoms of the ring carry two hydrogens, and the outer carbon that carries two $\ce{CH3}$ groups has two equal neighbours.
+3. Yes. You go up to the double bond and down after it, so both parts are below: the *Z* form. PubChem gives for its smell *characteristic odor of freshly cut grass* [@pubchem2026].
+4. `C(/C)=C\C`. The first methyl group comes later than its carbon and is higher. The other one must be lower than its carbon, so the second stroke goes down.
+:::

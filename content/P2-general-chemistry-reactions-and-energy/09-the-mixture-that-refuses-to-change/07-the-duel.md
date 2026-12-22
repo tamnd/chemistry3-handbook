@@ -89,11 +89,15 @@ The line in the figure climbs by 0.23 mL of vinegar for each millilitre of M. Ca
 
 *What M holds.* 24 mL of C with 2.5 g in 50 mL are 1.2 g of citric acid, and $1.2/192.12 = \qty{6.2}{mmol}$. They sit in $24 + 29.4 = 53.4$ mL, so each millilitre has \qty{0.117}{mmol}.
 
-*What it takes.* From pH 6.3 to the 4.9 of cup R, each citrate takes 0.90 of a proton on average. (We got this from the three constants of citric acid.) That is $0.117 \times 0.90 = \qty{0.105}{mmol}$ for a millilitre of M.
+*What it takes.* From pH 6.3 to the 4.9 of cup R, each citrate takes 0.90 of a proton on average. (We got this from the three constants of citric acid, @fig:buf-citrate-protons.) That is $0.117 \times 0.90 = \qty{0.105}{mmol}$ for a millilitre of M.
 
 *What the vinegar gives.* At pH 4.9 the ratio of ethanoate to acid is $10^{4.9-4.76} = 1.38$. So only $1.38/2.38 = 58$ percent of the molecules have given their proton. You need $0.105/0.58 = \qty{0.18}{mmol}$ of ethanoic acid, and with \qty{0.83}{mol/L} this is 0.22 mL.
 
 Your own slope can lie between 0.1 and 0.3. Some shops sell citric acid with water in its crystals, and pH paper does not tell 6.0 from 6.5 well.
+:::
+
+::: figure fig:buf-citrate-protons {fig=p2-09-citrate-protons width=1}
+How many of its three acid protons a citrate holds, on average. Computed from the three constants [@iupac2026]. On the way from M to the colour of R each citrate takes in 0.90 of a proton.
 :::
 
 **What your data rule out.** Many people think that the pH tells how much acid a liquid can take. Look at the strips and the colours at the start. The cups with 3, 6 and 12 mL have a pH from 6.5 to 6.4, which paper cannot tell apart. Then compare what they took. The pH says where you stand. The stock says how far you can go.
