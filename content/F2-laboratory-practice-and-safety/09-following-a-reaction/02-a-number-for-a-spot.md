@@ -48,7 +48,7 @@ The ruler promises 0.012. It assumes that you know where the spot is. A real spo
 One spot with a tail and three opinions. The front is at 52 mm.
 :::
 
-Ann takes the darkest place, at 36 mm. Ben takes the middle between the upper end and the lower end of all the colour, at 32 mm. Cem looks where the tail begins to be pale, and takes 34 mm. Their numbers are 0.69, 0.62 and 0.65. The difference between Ann and Ben is six times the 0.012 of the ruler.
+Ann takes the darkest place, at 36 mm. Ben takes the middle between the upper end and the lower end of all the colour, at 32 mm. Cem looks where the tail begins to be pale, and takes 34 mm. Their numbers are 0.69, 0.62 and 0.65. The difference between Ann and Ben is about six times the 0.012 of the ruler.
 
 None of them has read the ruler badly. They measured three different things. The cure is an agreement, made before the measurement and written down: this book takes the middle of the darkest part. The better cure is a small spot with little in it. A tail is often a sign that there was too much substance on the paper.
 

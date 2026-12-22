@@ -124,7 +124,7 @@ Dissolve a pinch of salt, and the water between the fibres is full of ions. They
 1. In @fig:tlc-five-lanes, which of the lanes 1 to 5 hold one colour and which hold more than one?
 2. Which of the colours of lanes 1 to 3 are in lane 4? And what is in lane 5 that is in none of the others?
 3. A molecule was in the water for 6 seconds in every 10. The front has climbed 80 mm. How far has the spot climbed in the simplest model?
-4. Somebody draws the start line with a ballpoint pen and lets the strip hang down to the bottom of the glass, so that the line is under water. What goes wrong with the line, and what with the spots?
+4. Somebody draws the start line with a felt pen and lets the strip hang down to the bottom of the glass, so that the line is under water. What goes wrong with the line, and what with the spots?
 :::
 
 ::: figure fig:tlc-five-lanes {fig=f2-09-check-which-is-mixed width=0.78}
