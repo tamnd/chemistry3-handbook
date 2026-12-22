@@ -1,1 +1,0 @@
-- Safety: Every Vietnamese safety box gives 115 as the emergency number, and 113 if 115 cannot be reached. The plan for the languages says why, with two pages of the government.

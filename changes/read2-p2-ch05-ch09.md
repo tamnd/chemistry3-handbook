@@ -1,1 +1,0 @@
-- Fixed: P2 Chapter 5 gives the constant of ammonia at 450 °C for pressures in bar, and says where the three valleys have their zero. The data lab of Chapter 9 has 7.728 for the simple equation at 38 °C, and ten millimoles of acid lower the pH of blood by 0.23 (9.5).

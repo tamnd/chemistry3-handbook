@@ -1,1 +1,0 @@
-- Fixed: The bell of a peak has more area than the triangle on its shoulders, and not at its feet (F1 5.4), and two rounded numbers in F1 Chapter 5 agree with the steps before them.

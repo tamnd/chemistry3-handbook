@@ -1,1 +1,0 @@
-- Fixed: P1, Chapter 10: three sentences on energy and length say plainly which way they go.

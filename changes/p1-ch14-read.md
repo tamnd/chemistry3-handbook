@@ -1,1 +1,0 @@
-- Fixed: P1, Chapter 14: three sentences on leaning clouds, the bonds of oxygen and sweat say what happens, without wishes of atoms.

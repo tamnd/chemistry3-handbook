@@ -1,1 +1,0 @@
-- Fixed: P1, chapter 1: the problem on dust says that the air is damp, because a droplet of 1 µm dries up at once in the air of a room.

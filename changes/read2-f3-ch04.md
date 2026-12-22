@@ -1,1 +1,0 @@
-- Fixed: F3 Chapter 4 names the right pairs in the order ABBABAAB, gives the true size of the walk of the empty globe, and gives the reason of Rayleigh for wiping both globes.

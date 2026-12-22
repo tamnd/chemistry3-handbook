@@ -1,1 +1,0 @@
-- Added: the simulation `blood` in P2, Section 9.5, with its block and a moving figure: the same acid in a closed bottle and in blood that breathes.

@@ -1,3 +1,0 @@
-- Changed: The handbook uses chb 0.1.5. It takes the words of stress from the language of the text, accepts **yield** as a term, and finds more entries of the CLP Regulation for the substance records.
-- Added: `views=true` marks a problem that gives one view (what you see, the particles, the symbols) and asks for another ([docs/writing.md](docs/writing.md), section 9). `chb check` warns when a chapter has fewer than two.
-- Fixed: The README and [docs/figures.md](docs/figures.md) install the release of chb that `EDITION` names.
