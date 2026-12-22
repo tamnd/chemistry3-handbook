@@ -1,1 +1,0 @@
-- Fixed: F3 Chapter 9: in the picture of the squares only the square of the last point grows much, not both at the ends.

@@ -30,8 +30,8 @@ assert WIDTHS == [0.0056, 0.0073, 0.0086, 0.0117, 0.0074, 0.0049, 0.0070, 0.0068
 
 
 @figure("f3-01-lab-shuffled-class", size=(WIDE, 2.5), aspect="auto", kind="graph",
-        alt="Four rows of 24 dots on one axis from 0.069 to 0.083 millimetres. The dots of the class spread from 0.070 to 0.082. The dots of the three "
-            "shuffles stand closer together around 0.077.")
+        alt="Four rows of 24 short strokes on one axis from 0.069 to 0.083 millimetres. The strokes of the class spread from 0.070 to 0.082. "
+            "The strokes of the three shuffles stand closer together around 0.077.")
 def lab_shuffled_class(c):
     f = ph.Frame(c, (0.0655, 0.083), (0.4, 4.7))
     c.segment(f(0.069, 0.4), f(0.083, 0.4), width=0.9)

@@ -1,0 +1,47 @@
+# F4, chapter 13. The temporary name of an element from the three digits of its atomic number, with the two rules for letters
+# that fall out. The still picture is figs/F4/f4-13-number-roots.py, with the same ten roots.
+inputs:
+  - key: a
+    label: {en: "First digit"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Second digit"}
+    min: 0
+    max: 9
+    step: 1
+    start: 1
+  - key: c
+    label: {en: "Third digit"}
+    min: 0
+    max: 9
+    step: 1
+    start: 9
+readout:
+  - key: z
+    label: {en: "Atomic number"}
+    digits: 0
+say:
+  named:
+    en: "This element has a name of its own now. The name in the picture is the one that it had, or would have had, before."
+  plain:
+    en: "Nobody has made this element yet. Three roots and the ending stand side by side, and no letter falls out."
+  nn:
+    en: "The root enn meets the root nil. One n of three falls out."
+  ii:
+    en: "The last root ends in i, and the ending begins with i. One of the two falls out."
+  both:
+    en: "Both rules are at work: one n falls out in the middle and one i at the end."
+checks:
+  - in: {a: 1, b: 1, c: 7}
+    out: {z: 117, say: named}
+  - in: {a: 1, b: 1, c: 9}
+    out: {z: 119, say: plain}
+  - in: {a: 1, b: 2, c: 3}
+    out: {z: 123, say: ii}
+  - in: {a: 1, b: 9, c: 0}
+    out: {z: 190, say: nn}
+  - in: {a: 9, b: 0, c: 2}
+    out: {z: 902, say: both}

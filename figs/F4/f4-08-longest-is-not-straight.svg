@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-08-longest-is-not-straight from figs/F4/f4-08-longest-is-not-straight.py, function longest_is_not_straight; fig:chn-not-straight -->
-<metadata id="m3-figure">{"name": "f4-08-longest-is-not-straight", "source": "figs/F4/f4-08-longest-is-not-straight.py", "function": "longest_is_not_straight", "labels": ["fig:chn-not-straight"], "sha256": "7bf8b9673e252338ac6500e5e5cc09a60fa6967a6c8a1f24a4214b0cc79ced32", "kind": "structure", "alt": "Three drawings of 3-methylhexane with the longest chain, six carbons, on a coloured band. In the first the chain is a level zigzag. In the second a level zigzag has five carbons, and the chain of six turns off downwards. In the third the chain winds."}</metadata>
+<metadata id="m3-figure">{"name": "f4-08-longest-is-not-straight", "source": "figs/F4/f4-08-longest-is-not-straight.py", "function": "longest_is_not_straight", "labels": ["fig:chn-not-straight"], "sha256": "e1619fa92256810d327e974739831db6afb7f96631ae89e3a72260177fb6b877", "kind": "structure", "alt": "Three drawings of 3-methylhexane with the longest chain, six carbons, on a coloured band. In the first the chain is a level zigzag. In the second a level zigzag has five carbons, and the chain of six turns off downwards. In the third the chain winds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

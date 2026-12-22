@@ -1,0 +1,42 @@
+# F4, chapter 2. Two molecules with the formula C2H6O that turn together. The places of the atoms are those of
+# structures/ethanol.yaml and structures/dimethyl-ether.yaml, two calculated shapes. The still picture is
+# figs/F4/f4-02-one-formula-two-models.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: atoms
+    label: {en: "Atoms in each model", vi: "Số nguyên tử trong mỗi mô hình"}
+    unit: ""
+    digits: 0
+  - key: left
+    label: {en: "Hydrogens on the oxygen, left", vi: "Số hydrogen gắn với oxygen, bên trái"}
+    unit: ""
+    digits: 0
+  - key: right
+    label: {en: "Hydrogens on the oxygen, right", vi: "Số hydrogen gắn với oxygen, bên phải"}
+    unit: ""
+    digits: 0
+say:
+  front:
+    en: "Count the balls on each side: two carbon, six hydrogen, one oxygen. Now find the oxygen. What does it hold on the left, and what on the right?"
+    vi: "Hãy đếm các quả cầu ở mỗi bên: hai carbon, sáu hydrogen, một oxygen. Rồi hãy tìm oxygen. Bên trái nó gắn với gì, và bên phải nó gắn với gì?"
+  other:
+    en: "The models look different from this side, and the bonds are the same as before. No turn makes one molecule into the other."
+    vi: "Nhìn từ phía này, hai mô hình trông khác đi, còn các liên kết vẫn như cũ. Không có cách xoay nào biến phân tử này thành phân tử kia."
+checks:
+  - in: {turn: 25, tilt: 20}
+    out: {atoms: 9, left: 1, right: 0, say: front}
+  - in: {turn: 120, tilt: -30}
+    out: {atoms: 9, left: 1, right: 0, say: other}

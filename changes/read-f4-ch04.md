@@ -1,2 +1,0 @@
-- Fixed: F4 Chapter 4: the data lab said that the paper of Werner and Miolati has no formula for the salt with four ions outside. It is on page 510, and the lab and the data set now have it.
-- Fixed: F4 Chapter 4: the notes now point to Chapter 11 for mirror images.
