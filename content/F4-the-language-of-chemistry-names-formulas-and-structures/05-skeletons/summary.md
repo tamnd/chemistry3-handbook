@@ -21,7 +21,7 @@ Vanillin in four rounds. The last line is the test: the formula asks for five, a
 
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
-| hidden H $= 4 -$ lines | @eq:ske-hidden | a carbon without a letter, a charge or a lone electron |
+| $\text{hidden H} = 4 - \text{lines}$ | @eq:ske-hidden | a carbon without a letter, a charge or a lone electron |
 | $\frac12(2C + 2 + N - H - X)$ | @eq:ske-unsaturation | one molecule without a charge, all atoms with their usual bonds |
 
 The first is a fact about carbon, written as a rule for reading. The second follows from it and from the bonds of the other atoms by counting. The way of drawing is of another kind: people agreed on it. That is why a book can draw benzene with a circle and still be right.

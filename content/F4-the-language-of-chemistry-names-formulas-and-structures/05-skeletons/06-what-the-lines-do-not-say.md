@@ -29,7 +29,7 @@ The test is a list of neighbours. If each atom has the same neighbours in both d
 ::: misconception mis:ske-photograph (A drawing is not a photograph)
 *"The molecule is flat, and it has the angles of the drawing."*
 
-The corners of a skeleton have 120° because that is easy to draw. In the model of @fig:ske-why-zigzag it is about 111°, and the hydrogens stand in front of the paper and behind it. A skeleton says who is bonded to whom, and nothing about places in space.
+The corners of a skeleton have 120° because that is easy to draw. In the model of @fig:ske-why-zigzag it is about 111°, and the hydrogens stand in front of the paper and behind it. A skeleton says who is bonded to whom, and nothing about places in space (@sec:ske-zigzag).
 
 The warning is as old as the drawings. Alexander Crum Brown wrote in 1865 that his formulas did not mean "to indicate the physical, but merely the chemical position of the atoms" [@crumbrown1865, p. 232]. He saw that somebody would take them for pictures of real places if nobody explained it, and he thought that this could easily be prevented.
 :::

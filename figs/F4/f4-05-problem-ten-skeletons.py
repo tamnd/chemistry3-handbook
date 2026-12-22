@@ -9,7 +9,7 @@ S = molecules.structure
 TEN = (S("structures/propan-2-ol.yaml"), S("structures/acetone.yaml"), S("structures/ethyl-acetate.yaml"), S("structures/urea.yaml"),
        S("structures/lactic-acid.yaml"), S("structures/toluene.yaml"), S("structures/nicotinic-acid.yaml"), S("structures/glycerol.yaml"),
        S("structures/thymol.yaml"), S("structures/2-2-4-trimethylpentane.yaml"))
-X = (1.4, 4.0, 6.75, 9.4, 12.05, 1.2, 3.75, 6.95, 9.7, 12.1)
+X = (1.4, 4.0, 6.75, 9.4, 12.05, 1.05, 3.55, 6.5, 9.58, 12.18)
 assert [m.formula for m in TEN] == ["C3H8O", "C3H6O", "C4H8O2", "CH4N2O", "C3H6O3", "C7H8", "C6H5NO2", "C3H8O3", "C10H14O", "C8H18"]
 
 
@@ -22,5 +22,5 @@ def problem_ten_skeletons(c):
     page(c, FULL, 2.75)
     for k, mol in enumerate(TEN):
         x, y = X[k], 5.35 if k < 5 else 1.95
-        skeleton(c, mol, (x, y), bond=0.72)
+        skeleton(c, mol, (x, y), bond=0.64)
         c.text((x, y - 1.6), rf"\strut \textbf{{{k + 1}}}", color=MARK)

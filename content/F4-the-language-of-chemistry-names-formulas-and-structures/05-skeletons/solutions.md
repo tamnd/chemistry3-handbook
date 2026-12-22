@@ -72,11 +72,13 @@ In urea all four hydrogens are on nitrogen, so they are written. Its carbon has 
 The drawings are 1 to 5 in @fig:ske-answer-drawings. They hide 12, 6, 8, 8 and 10 hydrogens.
 :::
 
+::: solution exr:ske-five-chains
+Compare your drawings with @fig:ske-answer-drawings.
+
 ::: figure fig:ske-answer-drawings {fig=f4-05-answer-drawings width=1}
 Numbers 1 to 5 belong to @exr:ske-five-chains, and number 6 to @exr:ske-spheres.
 :::
 
-::: solution exr:ske-five-chains
 1. A group in brackets is a branch at the carbon before it. The longest chain has four carbons, and the branch sits on the second one. All 12 hydrogens are hidden.
 2. The chain is O, C, C, C, O. Six hydrogens are hidden, and two are written in HO and OH.
 3. In the line $\ce{COCH3}$ the O has no neighbour after it, since the C needs two more bonds. So it is C=O, and the next carbon hangs on the C. Eight are hidden.
@@ -105,11 +107,13 @@ The second group is the more dangerous one. A drawing that shows nothing makes t
 The twelve skeletons are in @fig:ske-answer-speed.
 :::
 
+::: solution exr:ske-speed
+The twelve skeletons stand in @fig:ske-answer-speed, in the order of the page.
+
 ::: figure fig:ske-answer-speed {fig=f4-05-answer-speed-page width=1}
 The answers to @exr:ske-speed, in the order of the page.
 :::
 
-::: solution exr:ske-speed
 Compare drawing by drawing. A chain that goes up first where ours goes down first is right as well, and so is HO on the left where we have OH on the right.
 
 Three places need care. In numbers 4 and 5 the O after a C has a double line, because the C would otherwise have only three bonds. Number 6 has a corner with four lines. Number 12 begins with $\ce{C6H5}$, a benzene ring with one neighbour, and the O stands between the ring and the last carbon.
@@ -162,7 +166,7 @@ The number for $\ce{C10H16O}$ is $(20 + 2 - 16)/2 = 3$.
 | D | 1 ring, 3 double lines | 4 | $\ce{C10H14O}$ |
 | E | 2 double lines | 2 | $\ce{C10H18O}$ |
 
-You do not have to count hydrogens. All five have ten carbons and one oxygen, so the number alone decides how many hydrogens there are. In A take care with the rings: you must cut two lines before no ring is left.
+You do not have to count hydrogens. All five have ten carbons and one oxygen, so the number decides how many hydrogens there are. In A take care with the rings: you must cut two lines before no ring is left.
 
 A is camphor, B menthol, C geranial, D carvone and E geraniol. A and C have the same formula, one with two rings and the other with none, and a nose can tell them apart. PubChem gives camphor a strong smell of its own, and geranial is a part of the smell of lemons [@pubchem2026].
 :::
@@ -185,12 +189,12 @@ The model shows only how much room the atoms take. A double bond is a little sho
 Four: A and D; B, F and H; C and G; E.
 :::
 
+::: solution exr:ske-same
+Look for the longest chain in each drawing, also round a corner and upright. Then ask where the branches sit, and count from the end that is nearer. @fig:ske-answer-same has the chains in colour.
+
 ::: figure fig:ske-answer-same {fig=f4-05-answer-same-molecule width=1}
 The answer to @exr:ske-same. The longest chain of each skeleton is in colour.
 :::
-
-::: solution exr:ske-same
-Look for the longest chain in each drawing, also round a corner and upright. Then ask where the branches sit, and count from the end that is nearer. @fig:ske-answer-same has the chains in colour.
 
 - A and D have a chain of six and no branch. D has a bend in the other direction, and that is no difference (@sec:ske-zigzag).
 - B, F and H have a chain of five and a branch at the second carbon.
@@ -204,10 +208,6 @@ A second test needs no chain. Write for each carbon how many lines it has, and l
 Five, see @fig:ske-answer-c4h8.
 :::
 
-::: figure fig:ske-answer-c4h8 {fig=f4-05-answer-c4h8 width=0.9}
-The five skeletons for @exr:ske-c4h8.
-:::
-
 ::: solution exr:ske-c4h8
 The number is $(8 + 2 - 8)/2 = 1$. So there is one double line and no ring, or one ring and no double line, and nothing else is possible.
 
@@ -215,7 +215,13 @@ The number is $(8 + 2 - 8)/2 = 1$. So there is one double line and no ring, or o
 
 *One ring.* It can have four corners, or three corners with the fourth carbon outside. All corners of a ring of three are equal, so there is one drawing for each. That makes two.
 
-$3 + 2 = 5$. The chain with the double line in the middle is the one that Chapter 6 divides: its two ends can lie on the same side of the double line or on opposite sides.
+$3 + 2 = 5$, and @fig:ske-answer-c4h8 has them all.
+
+::: figure fig:ske-answer-c4h8 {fig=f4-05-answer-c4h8 width=0.9}
+The five skeletons for @exr:ske-c4h8.
+:::
+
+The chain with the double line in the middle is the one that Chapter 6 divides: its two ends can lie on the same side of the double line or on opposite sides.
 :::
 
 ::: answer exr:ske-sun-cream
@@ -276,7 +282,7 @@ One mole has a mass of 151.165 g, so multiply it with each part and divide by th
 
 The formula is $\ce{C8H9NO2}$, and the number is $(16 + 2 + 1 - 9)/2 = 5$. In @fig:ske-pairs you find one ring, three double lines in it and one C=O. The five are complete.
 
-An analysis alone cannot say that the powder is paracetamol, since other molecules have this formula too. It says that paracetamol is possible.
+An analysis cannot say that the powder is paracetamol, since other molecules have this formula too. It says that paracetamol is possible.
 :::
 
 ## An evening's work
@@ -327,7 +333,7 @@ You have the length of one molecule from @ex:ske-zigzag. How many molecules are 
 :::
 
 ::: solution exr:ske-candle
-*How many.* $50/284.48 = 0.176$ mol, and with $6.022 \times 10^{23}$ in one mole that is $1.06 \times 10^{23}$ molecules.
+*How many.* $50/284.48 = 0.176$ mol, and with the Avogadro constant that is $1.06 \times 10^{23}$ molecules.
 
 *How long.* The chain of 18 carbons is 21.2 Å long, or $2.1 \times 10^{-9}$ m. We leave out the two ends, which add a little.
 
