@@ -1,1 +1,0 @@
-- Added: P2 Chapter 7, twelve small figures beside the numbers of the text, from four half-lives on one line to the atoms at the surface of a metal grain.

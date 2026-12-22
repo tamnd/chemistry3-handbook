@@ -1,1 +1,0 @@
-- Fixed: F3 Chapter 9 after the second reading of Sections 9.5 to 9.8: which $r^2$ belongs to the rounded clock, how wide the range of the label is, and a label that said more than the source.

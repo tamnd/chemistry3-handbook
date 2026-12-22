@@ -1,1 +1,0 @@
-- Fixed: The handbook uses chb 0.1.7. `chb check` is fast again, and the check of the Vietnamese figure labels no longer takes a fault from a branch with other data.

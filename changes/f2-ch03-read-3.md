@@ -1,1 +1,0 @@
-- Fixed: F2 Chapter 3, the rule for gloves and mixtures now says that it is a rule of thumb, as its source does. The data lab on what people wear names the cases between 2 and 3 uncertainties, and two sentences in the solutions are clearer.

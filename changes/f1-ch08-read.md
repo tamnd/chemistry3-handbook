@@ -1,1 +1,0 @@
-- Fixed: a label in the figure of the bond angle in F1 Chapter 8 says that one arrow, not one tail, goes in.
