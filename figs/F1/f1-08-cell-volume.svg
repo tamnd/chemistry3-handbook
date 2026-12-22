@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.87pt" height="130.16pt" viewBox="0 0 214.87 130.16">
 <!-- figure f1-08-cell-volume from figs/F1/f1-08-cell-volume.py, function cell_volume; fig:vec-cell-volume -->
-<metadata id="m3-figure">{"name": "f1-08-cell-volume", "source": "figs/F1/f1-08-cell-volume.py", "function": "cell_volume", "labels": ["fig:vec-cell-volume"], "sha256": "3742ae8aa1f167ac430bff2d1fd33626833ab46bdec021a1c73518c28a946b60", "kind": "drawing", "alt": "A box whose edge c leans to the right. The floor between the edges a and b is grey. The arrow a times b stands upright on the floor. The dashed height h goes from the upper corner straight down to the floor and is shorter than c."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-cell-volume", "source": "figs/F1/f1-08-cell-volume.py", "function": "cell_volume", "labels": ["fig:vec-cell-volume"], "sha256": "9f7ad00aa0dadc1a76032881a2bf8ea734d5d818bb38ee31778e7758586c236e", "kind": "drawing", "alt": "A box whose edge c leans to the right. The floor between the edges a and b is grey. The arrow a times b stands upright on the floor. The dashed height h goes from the upper corner straight down to the floor and is shorter than c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,7 +174,7 @@
 <use xlink:href="#glyph-0-0" x="85.068" y="125.773"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-1" x="88.047" y="88.712"/>
+<use xlink:href="#glyph-0-1" x="87.709" y="99.167"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="37.864" y="63.795"/>
