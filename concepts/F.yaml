@@ -783,26 +783,26 @@
     vi: tên hệ thống
   forms:
     en: [systematic names]
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [chemical-formula]
 - id: parent-chain
   term:
     en: parent chain
   forms:
     en: [parent chains]
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [systematic-name]
 - id: locant
   term:
     en: locant
   forms:
     en: [locants]
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/03-count-from-the-right-end
   prerequisites: [parent-chain]
 - id: constitutional-isomers
   term:
     en: constitutional isomers
-  home: F4/08-chains-and-branches
+  home: F4/08-chains-and-branches/02-the-longest-chain
   prerequisites: [molecular-formula]
 - id: suffix-of-a-name
   term:

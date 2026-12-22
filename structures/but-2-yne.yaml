@@ -1,0 +1,25 @@
+id: but-2-yne
+name: but-2-yne
+formula: C4H6
+charge: 0
+smiles: "CC#CC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.5, 0]
+    - [-0.5, 0]
+    - [0.5, 0]
+    - [1.5, 0]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [2.064, 0, 0]
+    - [0.601, 0, 0]
+    - [-0.601, 0, 0]
+    - [-2.064, 0, 0]
+    - [2.453, -0.626, -0.809]
+    - [2.453, -0.388, 0.946]
+    - [2.453, 1.013, -0.137]
+    - [-2.453, -0.385, 0.947]
+    - [-2.453, -0.628, -0.807]
+    - [-2.453, 1.013, -0.14]
