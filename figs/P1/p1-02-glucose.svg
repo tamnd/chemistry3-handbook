@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.81pt" height="141.1pt" viewBox="0 0 198.81 141.1">
 <!-- figure p1-02-glucose from figs/P1/p1-02-glucose.py, function glucose; fig:mol-glucose -->
-<metadata id="m3-figure">{"name": "p1-02-glucose", "source": "figs/P1/p1-02-glucose.py", "function": "glucose", "labels": ["fig:mol-glucose"], "sha256": "b1afea579e6ea2b731f306791656c3545cf783c0c74e9842f1badc80bc1a8910", "kind": "molecule-3d", "text": "ticks", "alt": "One molecule of glucose as balls and sticks. Five carbon atoms and one oxygen atom make a ring. The sixth carbon atom stands outside. Five more oxygen atoms and twelve hydrogen atoms are around the ring."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-glucose", "source": "figs/P1/p1-02-glucose.py", "function": "glucose", "labels": ["fig:mol-glucose"], "sha256": "fbe1ed0a5c4478785cdbdd823cda63fec5c7c53bda221026b1c29354126fcd4f", "kind": "molecule-3d", "text": "ticks", "alt": "One molecule of glucose as balls and sticks. Five carbon atoms and one oxygen atom make a ring. The sixth carbon atom stands outside. Five more oxygen atoms and twelve hydrogen atoms are around the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

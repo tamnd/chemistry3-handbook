@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.46pt" height="238.96pt" viewBox="0 0 365.46 238.96">
 <!-- figure p1-02-same-number-of-atoms from figs/P1/p1-02-same-number-of-atoms.py, function same_number; fig:mol-same-number-of-atoms -->
-<metadata id="m3-figure">{"name": "p1-02-same-number-of-atoms", "source": "figs/P1/p1-02-same-number-of-atoms.py", "function": "same_number", "labels": ["fig:mol-same-number-of-atoms"], "sha256": "3117cf61fc8269e66a2cdc62ebacaa66f2b260d334e268ec7a84b00a1d681302", "kind": "particles", "alt": "Two rows of three boxes. The upper boxes have 1, 4 and 25 hydrogen atoms, with the masses 1.008, 4.032 and 25.200 u. The lower boxes have 1, 4 and 25 carbon atoms, with 12.011, 48.044 and 300.275 u. In each column the lower mass is 11.92 times the upper one."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-same-number-of-atoms", "source": "figs/P1/p1-02-same-number-of-atoms.py", "function": "same_number", "labels": ["fig:mol-same-number-of-atoms"], "sha256": "7f6cd1ee29c2be530bb121ab0a3b3101f01eb98a06570b7a6e13f14235d1ce97", "kind": "particles", "alt": "Two rows of three boxes. The upper boxes have 1, 4 and 25 hydrogen atoms, with the masses 1.008, 4.032 and 25.200 u. The lower boxes have 1, 4 and 25 carbon atoms, with 12.011, 48.044 and 300.275 u. In each column the lower mass is 11.92 times the upper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.54pt" height="163.19pt" viewBox="0 0 301.54 163.19">
 <!-- figure p1-02-coin-spread from figs/P1/p1-02-coin-spread.py, function coin_spread; fig:mol-coin-spread -->
-<metadata id="m3-figure">{"name": "p1-02-coin-spread", "source": "figs/P1/p1-02-coin-spread.py", "function": "coin_spread", "labels": ["fig:mol-coin-spread"], "sha256": "f255211143aab1e0c077c905ffaded50536e011eba6f73f65f8c2b2cd008b690", "kind": "graph", "alt": "A bar chart of the masses of 2000 coins, in steps of 0.02 g from 7.36 to 7.68 g. The bars rise to 459 coins near 7.51 g and fall on both sides. A dashed line marks the mean at 7.521 g and a second one the official mass, 7.500 g, on its left."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-coin-spread", "source": "figs/P1/p1-02-coin-spread.py", "function": "coin_spread", "labels": ["fig:mol-coin-spread"], "sha256": "472c0d998ad3392869334afbf268f80b1a59ce111f42857aad00026f890ea72d", "kind": "graph", "alt": "A bar chart of the masses of 2000 coins, in steps of 0.02 g from 7.36 to 7.68 g. The bars rise to 459 coins near 7.51 g and fall on both sides. A dashed line marks the mean at 7.521 g and a second one the official mass, 7.500 g, on its left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

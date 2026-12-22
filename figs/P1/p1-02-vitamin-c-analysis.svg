@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="122.7pt" viewBox="0 0 377.67 122.7">
 <!-- figure p1-02-vitamin-c-analysis from figs/P1/p1-02-vitamin-c-analysis.py, function analysis; fig:mol-vitamin-c -->
-<metadata id="m3-figure">{"name": "p1-02-vitamin-c-analysis", "source": "figs/P1/p1-02-vitamin-c-analysis.py", "function": "analysis", "labels": ["fig:mol-vitamin-c"], "sha256": "597927f0e271d519145bad81ae1c9815497eba7ae1e3cfe6563429f00574efde", "kind": "graph", "alt": "Three groups of bars for carbon, hydrogen and oxygen. Mass in 100 g: 40.9, 4.5 and 54.6 g. Amount in 100 g: 3.41, 4.46 and 3.41 mol. Divided by the smallest and times three: 3.00, 3.93 and 3.01."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-vitamin-c-analysis", "source": "figs/P1/p1-02-vitamin-c-analysis.py", "function": "analysis", "labels": ["fig:mol-vitamin-c"], "sha256": "96439da91d254ae924b4c8d354b95f97a9e9915272665a55820a2cb4f635bc0c", "kind": "graph", "alt": "Three groups of bars for carbon, hydrogen and oxygen. Mass in 100 g: 40.9, 4.5 and 54.6 g. Amount in 100 g: 3.41, 4.46 and 3.41 mol. Divided by the smallest and times three: 3.00, 3.93 and 3.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.42pt" height="124.5pt" viewBox="0 0 375.42 124.5">
 <!-- figure p1-02-gram-bridge from figs/P1/p1-02-gram-bridge.py, function gram_bridge; fig:mol-gram-bridge -->
-<metadata id="m3-figure">{"name": "p1-02-gram-bridge", "source": "figs/P1/p1-02-gram-bridge.py", "function": "gram_bridge", "labels": ["fig:mol-gram-bridge"], "sha256": "3d6bdd96695a83db204d2173bc07dd4e6fcd2fad8ef117475f74c8335ca2ded0", "kind": "graph", "alt": "A ruler of masses from 1 u to a thousand grams, where each step to the right is a factor of ten. Three arrows start at the mass of one atom: hydrogen 1.008 u, carbon 12.011 u, copper 63.546 u. All three are equally long, a factor of 6.022 times ten to the 23, and end at 1.008 g, 12.011 g and 63.546 g."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-gram-bridge", "source": "figs/P1/p1-02-gram-bridge.py", "function": "gram_bridge", "labels": ["fig:mol-gram-bridge"], "sha256": "56f7dbe31c53f6c1e04feca923923f90feb5471075662ff989f36d3f1d98bedd", "kind": "graph", "alt": "A ruler of masses from 1 u to a thousand grams, where each step to the right is a factor of ten. Three arrows start at the mass of one atom: hydrogen 1.008 u, carbon 12.011 u, copper 63.546 u. All three are equally long, a factor of 6.022 times ten to the 23, and end at 1.008 g, 12.011 g and 63.546 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
