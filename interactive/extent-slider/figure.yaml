@@ -1,0 +1,59 @@
+# P2, chapter 1. The reader weighs baking soda and citric acid and moves the extent. The bars are the amounts in mmol.
+# Past the largest extent a reactant falls below zero, and the figure says that this cannot be.
+# The still picture is figs/P2/p2-01-extent-slider.py.
+inputs:
+  - key: xi
+    label: {en: "Extent, mmol", vi: "Mức độ phản ứng, mmol"}
+    min: 0
+    max: 40
+    step: 1
+    start: 10
+  - key: soda
+    label: {en: "Baking soda, g", vi: "Baking soda, g"}
+    min: 1
+    max: 10
+    step: 1
+    start: 5
+  - key: acid
+    label: {en: "Citric acid, g", vi: "Citric acid, g"}
+    min: 1
+    max: 8
+    step: 1
+    start: 5
+readout:
+  - key: max
+    label: {en: "Largest extent, mmol", vi: "Mức độ lớn nhất, mmol"}
+    digits: 1
+  - key: gas
+    label: {en: "CO₂ now, g", vi: "CO₂ lúc này, g"}
+    digits: 2
+say:
+  start:
+    en: "Nothing has happened yet. Only the two powders are there."
+    vi: "Chưa có gì xảy ra. Chỉ có hai loại bột."
+  runs:
+    en: "Each step takes three of soda for one of acid, and both reactants are still there."
+    vi: "Mỗi bước dùng ba soda cho một acid, và cả hai chất phản ứng vẫn còn."
+  soda:
+    en: "The next step is impossible: there is too little soda left. The soda decides."
+    vi: "Không thể có bước tiếp theo: soda còn lại quá ít. Soda quyết định."
+  acid:
+    en: "The next step is impossible: there is too little acid left. The acid decides."
+    vi: "Không thể có bước tiếp theo: acid còn lại quá ít. Acid quyết định."
+  beyond:
+    en: "This cannot be. An amount would be less than zero. Go back until all bars stand above the line."
+    vi: "Điều này không thể xảy ra. Một lượng chất sẽ nhỏ hơn không. Hãy lùi lại đến khi mọi cột nằm trên đường."
+# By hand: 5 g / 84.006 g/mol = 59.52 mmol of soda, 5 g / 192.123 g/mol = 26.02 mmol of acid, 59.52 / 3 = 19.84.
+# CO2 at 10 mmol: 30 mmol * 44.009 g/mol = 1.320 g. At 19 mmol: 57 mmol = 2.509 g. The next step, 20, is past 19.84.
+# 10 g of soda allow 39.68 mmol, and 2 g of acid allow 10.41 mmol. At 40 mmol: 120 mmol = 5.281 g.
+checks:
+  - in: {xi: 0, soda: 5, acid: 5}
+    out: {max: 19.83985270893349, gas: 0, say: start}
+  - in: {xi: 10, soda: 5, acid: 5}
+    out: {max: 19.83985270893349, gas: 1.32027, say: runs}
+  - in: {xi: 19, soda: 5, acid: 5}
+    out: {max: 19.83985270893349, gas: 2.508513, say: soda}
+  - in: {xi: 10, soda: 10, acid: 2}
+    out: {max: 10.409997761850482, gas: 1.32027, say: acid}
+  - in: {xi: 40, soda: 10, acid: 8}
+    out: {max: 39.67970541786698, gas: 5.28108, say: beyond}

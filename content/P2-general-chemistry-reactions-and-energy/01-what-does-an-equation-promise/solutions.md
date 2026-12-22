@@ -27,3 +27,11 @@ title: Solutions
 4. Three: Cu, Ag and the charge. They say $\nu_1 + \nu_3 = 0$, $\nu_2 + \nu_4 = 0$ and $\nu_2 + 2\nu_3 = 0$. One number is free. With $\nu_1 = -1$ the solution is $(-1, -2, 1, 2)$.
 5. Second minus first, as numbers with signs: $4\,\ce{H2O2}$, $-2\,\ce{O2}$ and $-4\,\ce{H2O}$. Read it the other way round and you have $\ce{2H2O2 -> 2H2O + O2}$, twice. Peroxide falls apart into water and oxygen, also with no permanganate in the glass. This is the second reaction that hides in the count.
 :::
+
+::: answer chk:one-number-runs-it
+1. 0.5 mol of $\ce{N2}$, 0.5 mol of $\ce{H2}$ and 1.0 mol of $\ce{NH3}$. The hydrogen allows $2.0/3 = 0.67$ mol and the nitrogen 1.0 mol, so $\xi$ cannot pass 0.67 mol.
+2. The slopes are $-3$ and $+3$, so one falls as fast as the other rises. The soda starts at 119 mmol and the gas ends there. They meet at one half of it, when $\xi$ is one half of its largest value.
+3. The third glass, with 5 g of each, because there the soda is the shorter bar. The acid allows 26.0 mmol, so the glass can use $3 \times \qty{26.0}{mmol}$ of soda, which is 6.56 g. That is 1.56 g more.
+4. She has one octane in each happening, so her $\xi$ is 8.754 mol, twice ours. Each happening gives 8 $\ce{CO2}$ and not 16. The mass is the same 3.08 kg.
+5. Yes. Then the reaction has run from right to left, and each such happening counts $-1$. Products are used up and reactants form. Whether a reaction does this is a question for Chapter 5.
+:::
