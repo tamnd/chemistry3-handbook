@@ -31,7 +31,7 @@ The pictogram is the exclamation mark. It stands for two powders, washing soda a
 
 :::
 
-@fig:pro-lab-setup shows what stands on the table. You also need a jar for the juice, small clear cups, white paper, a white card and a phone.
+@fig:pro-lab-setup shows what stands on the table. You also need a jar for the juice, thirteen clear cups that hold 200 mL each, white paper, a white card and a phone.
 
 ::: figure fig:pro-lab-setup {fig=p2-08-lab-setup width=1}
 Everything for the ladder, on one scale. Upper row: what you bring. Middle row: the three stocks, and what you measure with. Lower row: the twelve cups and the unknown cup X in front of white paper. The colours of the juice are our drawing and no photograph.

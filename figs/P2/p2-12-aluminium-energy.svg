@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.99pt" height="96.05pt" viewBox="0 0 376.99 96.05">
 <!-- figure p2-12-aluminium-energy from figs/P2/p2-12-aluminium-energy.py, function bar; fig:cor-aluminium-energy -->
-<metadata id="m3-figure">{"name": "p2-12-aluminium-energy", "source": "figs/P2/p2-12-aluminium-energy.py", "function": "bar", "labels": ["fig:cor-aluminium-energy"], "sha256": "1959dae1ecc66d6fee63270b70c2258826a20ecf209c06e76efb63703d51b3dc", "kind": "graph", "alt": "One long bar for the 4.6 volts of an aluminium cell, cut into five pieces: reaction 1.20, getting across the surfaces 0.60, bath 1.75, carbon above and below 0.75, and wires 0.30. A second scale gives the energy for one kilogram, 13.7 kilowatt hours in all, of which the reaction takes 3.6."}</metadata>
+<metadata id="m3-figure">{"name": "p2-12-aluminium-energy", "source": "figs/P2/p2-12-aluminium-energy.py", "function": "bar", "labels": ["fig:cor-aluminium-energy"], "sha256": "e7c35ce7aa762510fbfc595622004a21a21b48a5c974d228414a3497f5b76aad", "kind": "graph", "alt": "One long bar for the 4.6 volts of an aluminium cell, cut into five pieces: reaction 1.20, getting across the surfaces 0.60, bath 1.75, carbon above and below 0.75, and wires 0.30. A second scale gives the energy for one kilogram, 13.7 kilowatt hours in all, of which the reaction takes 3.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

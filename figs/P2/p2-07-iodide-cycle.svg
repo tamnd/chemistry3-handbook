@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="183.12pt" viewBox="0 0 368.18 183.12">
 <!-- figure p2-07-iodide-cycle from figs/P2/p2-07-iodide-cycle.py, function iodide_cycle; fig:cat-iodide-cycle -->
-<metadata id="m3-figure">{"name": "p2-07-iodide-cycle", "source": "figs/P2/p2-07-iodide-cycle.py", "function": "iodide_cycle", "labels": ["fig:cat-iodide-cycle"], "sha256": "9a7caf3b5166a936d6c32cdedec36f48f1ad3859cbe6bb06c56fe513d21dd439", "kind": "mechanism", "alt": "A circle with the iodide ion at the top and the hypoiodite ion, IO minus, at the bottom. On the right, step 1: a hydrogen peroxide molecule goes in and a water molecule comes out. On the left, step 2: a second hydrogen peroxide molecule goes in, and a water molecule and an oxygen molecule come out. The circle closes at iodide."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-iodide-cycle", "source": "figs/P2/p2-07-iodide-cycle.py", "function": "iodide_cycle", "labels": ["fig:cat-iodide-cycle"], "sha256": "ad58cdd1d73cf6362f0372a211bc09a4820ea6c8667029162e14eeb3a72f73f6", "kind": "mechanism", "alt": "A circle with the iodide ion at the top and the hypoiodite ion, IO minus, at the bottom. On the right, step 1: a hydrogen peroxide molecule goes in and a water molecule comes out. On the left, step 2: a second hydrogen peroxide molecule goes in, and a water molecule and an oxygen molecule come out. The circle closes at iodide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

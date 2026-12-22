@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.57pt" height="188.9pt" viewBox="0 0 287.57 188.9">
 <!-- figure p2-07-pass-and-tunnel from figs/P2/p2-07-pass-and-tunnel.py, function pass_and_tunnel; fig:cat-pass-and-tunnel -->
-<metadata id="m3-figure">{"name": "p2-07-pass-and-tunnel", "source": "figs/P2/p2-07-pass-and-tunnel.py", "function": "pass_and_tunnel", "labels": ["fig:cat-pass-and-tunnel"], "sha256": "5b8ea457525f80c3eb5eb5ab52b32a9476467474a3dd6375a32df7e489485e43", "kind": "drawing", "alt": "A mountain with a village at its left foot and a second village lower down at its right foot. A road goes over the pass. A second road goes through a short tunnel far below the pass. Both roads join the same villages, and the road over the pass is still open."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-pass-and-tunnel", "source": "figs/P2/p2-07-pass-and-tunnel.py", "function": "pass_and_tunnel", "labels": ["fig:cat-pass-and-tunnel"], "sha256": "10037e43e14ca48cadb8b7bfe659d4135029557e547e8ab5ff0a6be9bc1ff918", "kind": "drawing", "alt": "A mountain with a village at its left foot and a second village lower down at its right foot. A road goes over the pass. A second road goes through a short tunnel far below the pass. Both roads join the same villages, and the road over the pass is still open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

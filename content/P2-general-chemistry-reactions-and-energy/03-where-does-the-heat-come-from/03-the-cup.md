@@ -127,7 +127,7 @@ One difference is left. The bomb has a fixed volume, so its heat is $\Delta U$ a
 
 ::: check chk:the-cup
 1. A powder dissolves in 150 g of water, and the thermometer falls by 2.0 K. Is $\Delta H$ positive or negative? How large is the heat that would bring the cup back to the start?
-2. You take \qty{200}{g} of the peroxide solution in place of 100 g, in a larger cup. How large is $\Delta T$ now, with no leak?
+2. A sum on paper: suppose that the cup held \qty{200}{g} of the peroxide solution in place of 100 g. How large is $\Delta T$ now, with no leak?
 3. A friend draws the line through the readings from 60 s to 150 s. Why is that wrong?
 4. Someone forgets the lid. Which of the three changes: $\Delta H$ of the reaction, the slope of the line at the end, the place where the line meets the axis?
 5. In @ex:hea-neutral you use 100 mL of each solution. Does the mixture get warmer than before?

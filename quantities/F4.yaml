@@ -42,6 +42,21 @@
   dim: 1
   unit: 1
   home: F4/03-ions-and-salts
+- symbol: p
+  name: number of positive ions in one formula unit
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: q
+  name: number of negative ions in one formula unit
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: g
+  name: greatest common divisor of two charges
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
 - symbol: N_\mathrm{w}
   name: number of waters in one formula unit
   dim: 1

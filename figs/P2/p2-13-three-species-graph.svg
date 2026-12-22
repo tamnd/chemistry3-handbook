@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.91pt" height="200.35pt" viewBox="0 0 377.91 200.35">
 <!-- figure p2-13-three-species-graph from figs/P2/p2-13-three-species-graph.py, function three_species_graph; fig:sea-three-species-graph -->
-<metadata id="m3-figure">{"name": "p2-13-three-species-graph", "source": "figs/P2/p2-13-three-species-graph.py", "function": "three_species_graph", "labels": ["fig:sea-three-species-graph"], "sha256": "2573153c80babc4930567599cc6b8129fcb070a3e0bfb8ad79d931c2fa40182f", "kind": "graph", "alt": "The shares of the carbon against the pH from 4 to 12. In sea water carbon dioxide falls through one half at pH 5.84 and carbonate rises through one half at 8.95. A narrow band marks pH 8.04 to 8.11: 88 percent hydrogencarbonate, 11 percent carbonate, less than 1 percent carbon dioxide. Thin dashed curves for pure water lie farther right, with 6.37 and 10.33."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-three-species-graph", "source": "figs/P2/p2-13-three-species-graph.py", "function": "three_species_graph", "labels": ["fig:sea-three-species-graph"], "sha256": "cc27e8d47402929768abfcb6c45f113139cbe29feafd89d59a360a24f21991f3", "kind": "graph", "alt": "The shares of the carbon against the pH from 4 to 12. In sea water carbon dioxide falls through one half at pH 5.84 and carbonate rises through one half at 8.95. A narrow band marks pH 8.04 to 8.11: 88 percent hydrogencarbonate, 11 percent carbonate, less than 1 percent carbon dioxide. Thin dashed curves for pure water lie farther right, with 6.37 and 10.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

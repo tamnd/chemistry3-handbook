@@ -307,28 +307,28 @@
     en: histogram
   forms:
     en: [histograms]
-  home: F3/03-scatter
+  home: F3/03-scatter/01-one-hundred-analyses
   prerequisites: []
 - id: standard-deviation
   term:
     en: standard deviation
   forms:
     en: [standard deviations]
-  home: F3/03-scatter
+  home: F3/03-scatter/02-a-typical-distance
   prerequisites: []
 - id: standard-deviation-of-the-mean
   term:
     en: standard deviation of the mean
   forms:
     en: [standard deviations of the mean]
-  home: F3/03-scatter
+  home: F3/03-scatter/04-the-mean-of-many
   prerequisites: [standard-deviation]
 - id: normal-distribution
   term:
     en: normal distribution
   forms:
     en: [normal distributions]
-  home: F3/03-scatter
+  home: F3/03-scatter/03-where-the-bell-comes-from
   prerequisites: [histogram, standard-deviation]
 - id: trueness
   term:
@@ -566,14 +566,14 @@
     en: hydrate
   forms:
     en: [hydrates]
-  home: F4/03-ions-and-salts
+  home: F4/03-ions-and-salts/05-water-in-the-crystal
   prerequisites: [formula-unit]
 - id: stock-name
   term:
     en: Stock name
   forms:
     en: [Stock names]
-  home: F4/03-ions-and-salts
+  home: F4/03-ions-and-salts/04-the-roman-numeral
   prerequisites: [ion, chemical-formula]
 - id: cis-trans-isomers
   term:

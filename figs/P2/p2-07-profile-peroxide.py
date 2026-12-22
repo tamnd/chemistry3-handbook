@@ -14,7 +14,7 @@ LOW, HIGH = round(HEAT), WATER_EA
             "with catalase only 13.")
 def profile_peroxide(c):
     kw = {"height": 6.2, "step": 3.6, "half": 0.9, "low": LOW, "high": HIGH}
-    p = ch.profile(c, (0, WATER_EA, LOW), source="petersson2026, sweeney2014, milek2018, wagman1968", color=PEROXIDE, **kw)
+    p = ch.profile(c, (0, WATER_EA, LOW), source="petersson2026, dolhun2012, milek2018, wagman1968", color=PEROXIDE, **kw)
     q = ch.profile(c, (0, IODIDE_EA, LOW), axes=False, color=IODIDE, dash="dashed", **kw)
     s = ch.profile(c, (0, round(CATALASE_EA), LOW), axes=False, color=YEAST, dash="dotted", **kw)
     c.text(p.at(1), "breaks alone: 210", pos="above", color=PEROXIDE, gap=4)

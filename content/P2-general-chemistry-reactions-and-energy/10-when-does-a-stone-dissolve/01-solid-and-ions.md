@@ -36,7 +36,7 @@ A game can explain a fact and still be wrong. The two answers differ in one thin
 
 The mark came out of a failure. In 1911 Ernest Rutherford had several hundred kilograms of lead with a radioactive substance in it, called radium D. He told the young George de Hevesy to separate the two. Hevesy tried for almost two years. In Vienna Fritz Paneth had tried too. Nothing worked, because radium D *is* lead, a radioactive form of it. So they turned the failure around. What cannot be separated from lead is a perfect label for lead. It goes where lead goes, and you can count it in amounts that no scale would feel [@hevesy1944].
 
-Now take lead sulfate, a white solid that hardly dissolves, and shake it with its own saturated solution, in which some of the lead is marked. On balance nothing dissolves and nothing falls. But the marks go from the water into the solid. In his Nobel lecture Hevesy calls this a "constant kinetic exchange" between the solution and the surface of the solid.
+Now lead sulfate, a white solid that hardly dissolves, is shaken with its own saturated solution, in which some of the lead is marked. (Lead is a poison and the marks are radioactive, so this was work for their laboratory.) On balance nothing dissolves and nothing falls. But the marks go from the water into the solid. In his Nobel lecture Hevesy calls this a "constant kinetic exchange" between the solution and the surface of the solid.
 
 It goes on until the marks are spread evenly: the ratio of marked to unmarked lead is then the same on the surface as in the water. @fig:sto-tagged-crystal plays it for a small case.
 

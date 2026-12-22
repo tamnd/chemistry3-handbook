@@ -25,7 +25,7 @@ assert place("Zn", 0) > place("Fe", 0) and place("Zn", 1) < place("Fe", 1)
 # The names over one place or between two, with a small move to the side where names would touch.
 TOP = ((("Cs",), 0), (("Na",), 0), (("Mg", "Fe"), -0.25), (("Cu",), -0.08), (("Al", "Zn"), 0), (("Au", "Ga"), 0.32), (("Si",), 0.35), (("As",), 0), (("C",), 0),
        (("S",), 0), (("O",), 0), (("F",), 0))
-LOW = ((("Cs",), 0), (("Na",), -0.12), (("Zn", "Fe"), -0.18), (("Mg", "Ga"), 0.15), (("Al",), 0.3), (("Au", "Si"), -0.2), (("Cu",), 0.25), (("As", "C"), 0),
+LOW = ((("Cs",), 0), (("Na",), -0.12), (("Zn", "Fe"), -0.18), (("Mg", "Ga"), 0.15), (("Al",), 0.3), (("Au",), -0.42), (("Si",), -0.02), (("Cu",), 0.25), (("As", "C"), 0),
        (("S",), 0), (("O",), 0), (("F",), 0))
 
 

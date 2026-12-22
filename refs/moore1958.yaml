@@ -1,0 +1,11 @@
+key: moore1958
+type: report
+authors: [Charlotte E. Moore]
+title: "Atomic Energy Levels as Derived from the Analyses of Optical Spectra, Volume III"
+publisher: U.S. National Bureau of Standards
+number: Circular 467
+year: 1958
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular467v3.pdf
+accessed: 2026-12-22
+open: true
+note: Table 34, pages XXXIV and XXXV, has the first and second ionization potentials of the elements in volts, and says that it replaces the tables of Volume I (1949) and Volume II (1952). A work of the government of the United States. The wave numbers were changed to volts with the factor 0.00012395 of Birge, which is 0.028 percent smaller than the one of today.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.58pt" height="124pt" viewBox="0 0 372.58 124">
 <!-- figure p2-13-charge-gap from figs/P2/p2-13-charge-gap.py, function charge_gap; fig:sea-charge-gap -->
-<metadata id="m3-figure">{"name": "p2-13-charge-gap", "source": "figs/P2/p2-13-charge-gap.py", "function": "charge_gap", "labels": ["fig:sea-charge-gap"], "sha256": "f66f829fcb9036745606046a87c640f9bd0ff5dd991881317ddcdc37dcb1ef57", "kind": "graph", "alt": "Two long level bars. Plus: 605.55 millimoles of charge from sodium, magnesium, calcium, potassium and strontium. Minus: 603.25 from chloride, sulfate, bromide and fluoride. The gap at the right end, 2.30, is drawn large below: hydrogencarbonate 1.72, carbonate 0.48, borate 0.10, and a line for hydroxide."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-charge-gap", "source": "figs/P2/p2-13-charge-gap.py", "function": "charge_gap", "labels": ["fig:sea-charge-gap"], "sha256": "c68608e430d833260d1e1fd57e120a7dd180cf3510fc391b227a8db87e5b6ecb", "kind": "graph", "alt": "Two long level bars. Plus: 605.55 millimoles of charge from sodium, magnesium, calcium, potassium and strontium. Minus: 603.25 from chloride, sulfate, bromide and fluoride. The gap at the right end, 2.30, is drawn large below: hydrogencarbonate 1.72, carbonate 0.48, borate 0.10, and a line for hydroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

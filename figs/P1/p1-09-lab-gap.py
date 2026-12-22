@@ -14,8 +14,8 @@ OTHERS = [CHI[r["second"]] for r in ROWS if r["kind"] != "metal"]
 # Every border between these two values parts the thirty substances with no mistake.
 LOW, HIGH = max(METALS.values()), min(OTHERS)
 assert (len(GAPS), len(METALS), LOW, HIGH) == (17, 6, 1.64, 1.78)
-NAMES = {"CaF2": "CaF_2", "Al2O3": "Al_2O_3", "SiO2": "SiO_2", "Mg2Si": "Mg_2Si", "I2": "I_2", "S8": "S_8"}
-SIDE = {"CsF": "left", "CaF2": "below", "LiF": "left", "BN": "left", "KBr": "below", "NaCl": "right", "MgO": "right", "SiO2": "right", "Al2O3": "right",
+NAMES = {"CsF": "CsF, CaF_2", "Al2O3": "Al_2O_3", "SiO2": "SiO_2", "Mg2Si": "Mg_2Si", "I2": "I_2", "S8": "S_8"}
+SIDE = {"CsF": "above", "LiF": "left", "BN": "left", "KBr": "below", "NaCl": "right", "MgO": "right", "SiO2": "right", "Al2O3": "right",
         "Mg2Si": "right", "Si": "above", "GaAs": "right", "SiC": "right", "C": "above", "S8": "above", "ZnS": "left", "I2": "right"}
 
 
@@ -35,6 +35,9 @@ def lab_gap(c):
     for x in METALS.values():
         f.point(x, 0, color=METAL)
     c.text(f(1.15, 0), "six metals", pos="above", gap=5, color=METAL)
+    assert GAPS["CsF"] == GAPS["CaF2"]  # one circle with two names
     for name, (x, y) in GAPS.items():
         c.point(f(x, y), r=2.4, color="ink", hollow=True)
+        if name == "CaF2":
+            continue
         c.label(f(x, y), f"\\mathrm{{{NAMES.get(name, name)}}}", pos=SIDE[name], gap=4, size="footnotesize")

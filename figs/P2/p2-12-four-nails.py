@@ -15,10 +15,10 @@ def nail(c, x, y, colour, length=2.5):
 
 @figure("p2-12-four-nails", size=(FULL, 2.75), kind="drawing",
         alt="Four jars with an iron nail in each. In salt water the nail is brown and much rust lies on the floor. In tap "
-            "water it is brown with less rust. In vinegar the nail is thinner but bright, and gas bubbles rise from it. In "
+            "water it is brown with less rust. In vinegar the nail is thinner without a brown crust, and gas bubbles rise from it. In "
             "boiled water under a layer of oil the nail is bright.")
 def nails(c):
-    jars = (("salt water", "most rust"), ("tap water", "rust"), ("vinegar", "bright, but thinner"),
+    jars = (("salt water", "most rust"), ("tap water", "rust"), ("vinegar", "thinner, no crust"),
             ("boiled, under oil", "nearly as before"))
     for n, (name, end) in enumerate(jars):
         x = 3.7 * n

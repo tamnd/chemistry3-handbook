@@ -29,7 +29,7 @@ The table gives \qty{-0.762}{V} for zinc and \qty{-0.409}{V} for iron. The elect
 $$ \qty{-0.409}{V} - (\qty{-0.762}{V}) = \qty{0.353}{V}. $$
 The value holds for \qty{1}{mol/L} of both ions. The rainwater on a bucket has far less of them. But if both are small by the same factor, the Nernst equation adds the same term to both halves, since both ions have the charge 2+. The difference stays \qty{0.35}{V}.
 
-Is this much? Every \qty{0.0296}{V} is a factor of ten for a half with two electrons. So iron in touch with zinc would stop to dissolve when there is only one $\ce{Fe^2+}$ for $10^{0.353/0.0296} = 10^{12}$ of $\ce{Zn^2+}$. In any real drop that means: the zinc goes and the iron stays.
+Is this much? Every \qty{0.0296}{V} is a factor of ten for a half with two electrons. So iron in touch with zinc would stop dissolving when there is only one $\ce{Fe^2+}$ for $10^{0.353/0.0296} = 10^{12}$ of $\ce{Zn^2+}$. In any real drop that means: the zinc goes and the iron stays.
 :::
 
 Now make the same coat of tin, as on a food can. Tin itself hardly corrodes, and a whole coat of it is a good coat. But tin stands *below* iron. In the scratch the iron gives, the electrons run into the tin, and the whole wide surface of the tin offers them to oxygen. @fig:cor-coat-scratched-tin has a large taker and a tiny giver, and the pit grows down quickly. At this one spot iron goes faster than it would without any tin, because it now pays for all of the surface around it.
@@ -52,10 +52,10 @@ If zinc gives more easily than iron, a coat of it should be gone sooner than the
 
 The ladder says *who* gives when two metals touch. It does not say how fast a metal goes when it touches no other metal. Rust falls beside the pit as crumbs. The solid that forms on zinc in air is dense and sticks to the metal, and oxygen and water pass it slowly. A usual coat on a steel beam is a tenth of a millimetre thick. At 0.7 to 2.1 micrometres in a year it lasts between 47 and 143 years.
 
-And if the iron itself is the higher metal of the two? You can see that on a large scale. The Statue of Liberty is a skin of copper on a frame of iron, in the salt air of a harbour. Her builders knew that the two metals must not touch, and put asbestos with shellac between them. In about a century the shellac fell apart, the asbestos took up salt and moisture, and the layer that should part the two metals became the bridge between them [@nist2017]. @fig:cor-boats-and-bridges shows such a joint. The iron paid. In the 1980s most of the frame was replaced by stainless steel.
+And if the iron itself is the higher metal of the two? You can see that on a large scale. The Statue of Liberty is a skin of copper on a frame of iron, in the salt air of a harbour. Her builders knew that the two metals must not touch, and put asbestos with shellac between them. In about a century the shellac fell apart, the asbestos took up salt and moisture, and the layer that should part the two metals became the bridge between them [@nist2017]. Where it had worn away the iron touched the copper again, and that was the wire. @fig:cor-boats-and-bridges shows such a joint. The iron paid. In the 1980s most of the frame was replaced by stainless steel.
 
 ::: figure fig:cor-boats-and-bridges {fig=p2-12-boats-and-bridges width=1}
-A joint between the iron frame and the copper skin, as built and about a hundred years later. Drawn after the description in [@nist2017], not to scale.
+A joint between the iron frame and the copper skin, as built and about a hundred years later. The electrons cross where the two metals touch, at the left end of the bar. Drawn after the description in [@nist2017], not to scale.
 :::
 
 ## The metal that should not last a day {#sec:cor-skin}

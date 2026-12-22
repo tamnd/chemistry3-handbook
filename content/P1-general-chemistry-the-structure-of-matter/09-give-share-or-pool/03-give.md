@@ -156,7 +156,7 @@ Why salt breaks along flat faces. A blow moves the upper half by one ion. Now eq
 
 So a crystal of ions is firm and brittle for one and the same reason. The charges stand in a strict pattern. As long as the pattern holds, it holds firmly, and a small shift turns the pull into a push.
 
-The same picture foretells what a lamp in a circuit does. An electric current needs charges that can move. In solid salt there are many charges, and each one is locked in its place. Melt the salt, or dissolve it, and the ions can walk. @fig:bon-ions-that-can-walk shows the three cases. Notice what moves in the last two. In a wire it is electrons, and here it is whole ions, in both directions.
+The same picture foretells what a lamp in a circuit does. An electric current needs charges that can move. In solid salt there are many charges, and each one is locked in its place. In melted salt, and in salt water, the ions can walk. @fig:bon-ions-that-can-walk shows the three cases. Notice what moves in the last two. In a wire it is electrons, and here it is whole ions, in both directions.
 
 ::: figure fig:bon-ions-that-can-walk {fig=p1-09-ions-that-can-walk width=1}
 Solid salt, melted salt and salt in water between two plates. The lamp shines when ions can move. Do not try this with table salt at home: a cell in salt water can make chlorine, a poisonous gas. The home lab of this chapter uses another salt.

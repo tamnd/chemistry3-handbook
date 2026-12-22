@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.78pt" height="74.25pt" viewBox="0 0 351.78 74.25">
 <!-- figure p2-13-rod-bends from figs/P2/p2-13-rod-bends.py, function rod_bends; fig:sea-rod-bends -->
-<metadata id="m3-figure">{"name": "p2-13-rod-bends", "source": "figs/P2/p2-13-rod-bends.py", "function": "rod_bends", "labels": ["fig:sea-rod-bends"], "sha256": "0fed7c68dc7686eff4e0230dc2faae4b7eea950714026f051e1eb623de30277f", "kind": "structure", "alt": "Structural formulas. Left, carbon dioxide, a straight rod with 180 degrees at the carbon atom, and a water molecule. An arrow, with 19 seconds for one half. Right, hydrogencarbonate, a flat ion with three oxygen atoms around the carbon atom and 120 degrees between them, and a hydrogen ion."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-rod-bends", "source": "figs/P2/p2-13-rod-bends.py", "function": "rod_bends", "labels": ["fig:sea-rod-bends"], "sha256": "76231db0a61cc6a30cc210aad49e51397e3c46a8680b502cd49e9e595f202a19", "kind": "structure", "alt": "Structural formulas. Left, carbon dioxide, a straight rod with 180 degrees at the carbon atom, and a water molecule. An arrow, with 19 seconds for one half. Right, hydrogencarbonate, a flat ion with three oxygen atoms around the carbon atom and 120 degrees between them, and a hydrogen ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

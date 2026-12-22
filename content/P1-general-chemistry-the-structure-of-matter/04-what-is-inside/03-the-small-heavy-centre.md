@@ -26,7 +26,7 @@ Now test the two atoms of Section 4.1. The first has its positive charge in a ba
 Alpha particles come from the left. The dots in (a) and (b) are electrons, drawn far too large and too few. The twelve paths in (c) are computed step by step, and the two brown ones turn back. One femtometre (fm) is $10^{-15}$ m.
 :::
 
-Take the ball first. With 79 charges in a ball as large as the atom, one atom turns the particle by 0.007° at the most. (Outside such a ball there is no push, because the charge of the electrons cancels that of the ball.) The particle crosses about 1,200 atoms, but their small pushes come from all sides and mostly cancel. After the whole foil it is off its path by about 0.2°. A turn of only 1° would be rarer than one in a million million, and no particle would ever come back.
+Take the ball first. With 79 charges in a ball as large as the atom, one atom turns the particle by 0.007° at the most. Outside such a ball there is no push, because the charge of the electrons cancels that of the ball. The particle crosses about 1,200 atoms, but their small pushes come from all sides and mostly cancel. After the whole foil it is off its path by about 0.2°. A turn of only 1° would be rarer than one in a million million, and no particle would ever come back.
 
 With the charge in a point the answer is another one. In 1911 Rutherford found a formula for it from the push between two charges, and it says that one particle in 61,600 turns by more than 90°. That is about a third of the count of 1909, which was a rough one, with 90° as an average. So one rough count cannot test the law. The counts of 1913 can, because they compare many angles with each other, as in @fig:nuc-scatter-angles.
 

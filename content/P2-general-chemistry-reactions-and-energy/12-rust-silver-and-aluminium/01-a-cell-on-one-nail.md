@@ -18,11 +18,11 @@ So a nail with all its rust still on it is heavier than before. Brush it, and it
 
 Iron that goes from 0 to +3 loses electrons, and the first two go together:
 
-$$ \ce{Fe -> Fe^2+ + 2e-} $$
+$$ \ce{Fe(s) -> Fe^2+(aq) + 2e-} $$
 
 Who takes them? In Chapter 11 it was a copper ion. In a drop of salt water there is no copper. There are $\ce{Na+}$ ions, but sodium stands far above iron on the ladder of Chapter 11, so its ions take nothing from iron. There is the $\ce{H+}$ of the water. At pH 7 its half stands at −0.414 V, so close to iron that the electrons fall almost nowhere. And there is the oxygen that dissolved from the air:
 
-$$ \ce{O2 + 2H2O + 4e- -> 4OH-} $$
+$$ \ce{O2(aq) + 2H2O(l) + 4e- -> 4OH-(aq)} $$
 
 At pH 7 this half stands at 0.815 V. From iron the electrons fall $0.815 - (-0.409) = 1.22$ V. That is nearly as much as in a torch battery. So oxygen is the taker, and water takes part in the reaction. Without water iron and oxygen can sit side by side for years, as in a dry cupboard.
 
@@ -38,7 +38,7 @@ Damage to a metal by a reaction with what is around it is called **corrosion**. 
 
 At the start the drop is the same everywhere. Iron could give electrons at any place and oxygen could take them at any place. Why do the two halves move apart?
 
-Because oxygen has a long way to go. Little of it dissolves in water. From the table of Chapter 11 one computes 0.28 mmol in a litre, when the water stands under air at 25 °C, and in salt water it is somewhat less. The metal soon uses up what is near it. New oxygen must come from the surface of the drop, and molecules in water that nobody stirs only wander about.
+Because oxygen has a long way to go. Little of it dissolves in water. From the table of Chapter 11 one computes 0.28 mmol in a litre, when the water stands under air at 25 °C. Measurements give 0.26 mmol [@usgs2011], and in salt water it is less again. The metal soon uses up what is near it. New oxygen must come from the surface of the drop, and molecules in water that nobody stirs only wander about.
 
 How long does the way take? A molecule that wanders needs a time of about $h^2/2D$ for the distance $h$. For oxygen in water at 25 °C the constant $D$ is $\qty{2.0e-9}{m^2/s}$ [@han1996]. For 0.1 mm this gives 2.5 seconds, and for 1 mm it gives 250 seconds. Ten times the distance takes a hundred times as long, because a wanderer goes back as often as forward.
 
@@ -69,11 +69,11 @@ This sentence mixes two places. More oxygen for the whole nail does mean more da
 
 $\ce{Fe^2+}$ is nearly without colour and stays dissolved. So the middle is clean. The ions wander outward. From the rim $\ce{OH-}$ ions wander inward. Somewhere between them the two meet, as in @fig:cor-drop-section, and a solid falls out:
 
-$$ \ce{Fe^2+ + 2OH- -> Fe(OH)2} $$
+$$ \ce{Fe^2+(aq) + 2OH-(aq) -> Fe(OH)2(s)} $$
 
 There is enough oxygen at this place to take one more electron from each iron, and the solid turns brown:
 
-$$ \ce{4Fe(OH)2 + O2 -> 4FeOOH + 2H2O} $$
+$$ \ce{4Fe(OH)2(s) + O2(aq) -> 4FeOOH(s) + 2H2O(l)} $$
 
 ::: figure fig:cor-drop-section {fig=p2-12-drop-section width=1}
 The whole cell. Iron ions and hydroxide ions come from two places and meet between them, and there the rust falls. The drop is drawn too high, and the pit too large.
@@ -81,7 +81,7 @@ The whole cell. Iron ions and hydroxide ions come from two places and meet betwe
 
 Now add up all steps. The $\ce{OH-}$ and the $\ce{Fe^2+}$ cancel, and what is left is
 
-$$ \ce{4Fe + 3O2 + 2H2O -> 4FeOOH}. $$
+$$ \ce{4Fe(s) + 3O2(aq) + 2H2O(l) -> 4FeOOH(s)}. $$
 
 Count it: four iron, eight oxygen and four hydrogen on both sides, and twelve electrons that went from iron to oxygen. The sum has no trace of the rim, the middle and the ring. It tells how much, and only the halves tell where.
 
@@ -95,9 +95,11 @@ The iron in section after the drop has gone. The dashed line is the old surface.
 Let a sheet of steel be under a film of still water, 1 mm thick, and let the iron use all oxygen that comes through. The oxygen falls from $\qty{0.28}{mol/m^3}$ to zero over $\qty{1.0e-3}{m}$, so the flow of oxygen to the metal is
 $$ \frac{\qty{2.0e-9}{m^2/s} \times \qty{0.28}{mol/m^3}}{\qty{1.0e-3}{m}} = \qty{5.6e-7}{mol/(m^2 s)}. $$
 Each $\ce{O2}$ takes two Fe into the water. From one square metre that is \qty{1.12e-6}{mol} or \qty{6.3e-5}{g} of iron in each second, and \qty{2.0}{kg} in a year of $\qty{3.16e7}{s}$. A layer of one square metre with this mass is \qty{0.25}{mm} thick, because a cubic metre of iron has \qty{7870}{kg}.
+
+Here the iron goes only as far as $\ce{Fe^2+}$. If all of it becomes $\ce{FeOOH}$ inside the film, three $\ce{O2}$ serve four iron atoms and not six. Then the layer is \qty{0.17}{mm} thick.
 :::
 
-Is a quarter of a millimetre in a year right? Steel in the air of a city loses between 25 and 50 thousandths of a millimetre in a year, and in the worst air at a coast or in industry 80 to 200 [@galvanizers2026]. So our number is the right size and somewhat too large. That is as it should be. The street is not wet all year, and old rust slows the oxygen down.
+Is a quarter of a millimetre in a year right? Steel in the air of a city loses between 25 and 50 thousandths of a millimetre in a year, and in the aggressive air of a coast or of heavy industry 80 to 200 [@galvanizers2026]. So our 250 is five to ten times the loss in the city, and a little above the range for the coast. Two reasons are easy to see. The street is not wet all year, and old rust slows the oxygen down.
 
 ## Four jars {#sec:cor-four-jars}
 
@@ -113,9 +115,9 @@ Boiling drives the dissolved air out of the water, and oil slows its way back. A
 
 And vinegar? Here the acid itself is a taker. Vinegar has a pH of about 2.4, and there the half of $\ce{H+}$ stands at −0.14 V, well below iron. Iron goes into the water and hydrogen bubbles off:
 
-$$ \ce{Fe + 2H+ -> Fe^2+ + H2} $$
+$$ \ce{Fe(s) + 2H+(aq) -> Fe^2+(aq) + H2(g)} $$
 
-No rust falls, because an acid has no $\ce{OH-}$ to spare. The nail stays bright and gets thinner. If you wrote "vinegar: no rust, so it is safe", you met the trap in the question. Rust is what you see. The damage is the iron that has gone.
+An acid has no $\ce{OH-}$ to spare, so we expect no brown crust on the nail. It gets thinner. The jar is open, and oxygen from the air can take a third electron from the dissolved iron, so the liquid may turn yellow or brown after some days. We have not tested this. If you wrote "vinegar: no rust, so it is safe", you met the trap in the question. Rust is what you see. The damage is the iron that has gone.
 
 How much water does rust need? A wet film too thin to see is enough. The chemist W. H. J. Vernon hung steel in air with a fixed humidity and let a little sulfur dioxide in, as from the chimney of a coal fire. A thesis from Maryland reports his results [@park2004], and @fig:cor-rust-against-humidity has them. In clean air there was little corrosion below 100 percent relative humidity. With one hundredth of a percent of sulfur dioxide it began at 60 percent.
 

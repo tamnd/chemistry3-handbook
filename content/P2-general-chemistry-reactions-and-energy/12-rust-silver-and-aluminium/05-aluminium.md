@@ -6,7 +6,7 @@ On 6 December 1884 the last stone of the Washington Monument got its tip, a pyra
 
 It was not that somebody found more of it. Aluminium is in clay and in most rocks. In the crust of the Earth only oxygen and silicon are more common. But it is always tied to oxygen, and the trouble is to get it out. The best ore is bauxite. From 5.1 kg of it a plant washes out 1.9 kg of clean aluminium oxide, and in this there is 1 kg of metal [@doe2007].
 
-You know how iron comes out of its ore. Hot carbon takes the oxygen. With aluminium oxide this works only near 2,000 °C, because this oxide holds its oxygen so firmly. A current should do it, then. But we cannot use water. On the ladder of @fig:cor-ladder-of-protection aluminium stands far below hydrogen, so the water would take every electron, and we would get gas. This is the case of sodium in @sec:cor-who-first. There must be no water, only a melt. And the pure oxide, called [alumina]{.idx}, melts only above 2,000 °C [@doe2007].
+You know how iron comes out of its ore. Hot carbon takes the oxygen. With aluminium oxide this works only near 2,000 °C, because this oxide holds its oxygen so firmly. A current should do it, then. But we cannot use water. On the ladder of Chapter 11 aluminium stands far above hydrogen, so the water would take every electron, and we would get gas. This is the case of sodium in @sec:cor-who-first. There must be no water, only a melt. And the pure oxide, called [alumina]{.idx}, melts only above 2,000 °C [@doe2007].
 
 The way out is a salt. Cryolite, $\ce{Na3AlF6}$, melts much lower, and the melt dissolves alumina as water dissolves sugar. In February 1886 Charles Martin Hall, fresh from college, put a current through such a melt and found metal. Two months later Paul Héroult did the same in France [@nps2026]. All new aluminium is still made in their way, in cells like the one of @fig:cor-aluminium-cell.
 
@@ -15,7 +15,9 @@ A cut through a cell for aluminium. The gap between carbon and metal is 4 to 5 c
 :::
 
 Read the drawing from below. Electrons come in through the floor. They reach a lake of melted aluminium, and this lake is the cathode. At its surface aluminium in the bath takes three electrons for each atom and joins the lake. The metal is heavier than the bath, so it stays at the bottom, where the air cannot reach it. Once in a while a pipe sucks some of it out. At the top the anodes are blocks of carbon. There oxygen leaves the bath, but not as oxygen gas. It takes the carbon with it:
-$$ \ce{2Al2O3 + 3C -> 4Al + 3CO2} $$
+$$ \ce{2Al2O3(sln) + 3C(s) -> 4Al(l) + 3CO2(g)} $$
+
+Here (sln) says that the oxide is dissolved in the melt. It is not (aq), because no water is there.
 
 So the anode is eaten, slowly, and workers put in a new one every four weeks.
 
@@ -25,8 +27,8 @@ That looks like waste. A block of metal would last. But look at what the carbon 
 
 | Reaction, at 25 °C | $\Delta G$ for 4 mol Al | Least voltage |
 |:--|--:|--:|
-| $\ce{2Al2O3 -> 4Al + 3O2}$ | 3165 kJ | 2.73 V |
-| $\ce{2Al2O3 + 3C -> 4Al + 3CO2}$ | 1982 kJ | 1.71 V |
+| $\ce{2Al2O3(s) -> 4Al(s) + 3O2(g)}$ | 3165 kJ | 2.73 V |
+| $\ce{2Al2O3(s) + 3C(s) -> 4Al(s) + 3CO2(g)}$ | 1982 kJ | 1.71 V |
 
 Carbon that becomes $\ce{CO2}$ goes far downhill. Its way down pays for a part of the way up of the aluminium, and that saves a volt. The heat helps too:
 
@@ -49,15 +51,15 @@ One kilogram is $1000/26.98 = \qty{37.1}{mol}$. Each atom takes three electrons,
 $$ Q = 3 \times \qty{37.1}{mol} \times \const[5]{F} = \qty{1.07e7}{C}. $$
 Divide by the 3600 seconds of an hour, and it is 2,980 A h. This is fixed, whatever the voltage is. The energy is charge times voltage, and one kilowatt hour (kWh) is 3.6 MJ. At the least voltage it would be
 $$ \qty{2980}{A.h} \times \qty{1.20}{V} = 3.6\ \mathrm{kWh}. $$
-A real cell runs at about 4.6 V, and then it is 13.7 kWh.
+A real cell runs at about 4.6 V, and then it is 13.7 kWh, if no electron is lost.
 :::
 
-Two things make this number large, and you have met both. One mole of aluminium is light, and it takes three electrons. One kilogram of copper needs only 840 A h. So a cell for aluminium needs a huge current. The largest cells take 500,000 A. By our law that is 4,030 kg in a day, and the engineers count on 4,000. Nearly no electron is lost.
+Two things make this number large, and you have met both. One mole of aluminium is light, and it takes three electrons. One kilogram of copper needs only 840 A h. So a cell for aluminium needs a huge current. The largest cells take 500,000 A. By our law that is 4,030 kg in a day. But some of the new metal meets the $\ce{CO2}$ in the bath and becomes oxide again. Of 100 electrons about 95 make metal that stays, so the cell gives 3,830 kg. For the same reason a kilogram takes $13.7/0.95 = 14.4$ kWh in a real cell [@doe2007].
 
 And the voltage? @fig:cor-aluminium-energy shows where it goes. The reaction takes a quarter of it. The largest piece is the bath, the few centimetres of melted salt between carbon and metal.
 
 ::: figure fig:cor-aluminium-energy {fig=p2-12-aluminium-energy width=1}
-The 4.6 volts of a typical cell, and the same bar in kWh for one kilogram. Only the blue part is the reaction. The numbers are from [@doe2007], and we put some small pieces together.
+The 4.6 volts of a typical cell, and the same bar in kWh for one kilogram when no electron is lost. Only the blue part is the reaction. The numbers are from [@doe2007], and we put some small pieces together.
 :::
 
 Why does nobody push the carbon closer to the metal? People try. But the lake of metal is not still, the large current makes it move, and if it touches the carbon the current runs through without making anything. And the loss has a use. Nothing else heats this cell. The bath stays liquid because it resists the current.
@@ -66,7 +68,7 @@ If you count the heat that must go in anyway, the least is not 3.6 but 6.0 kWh f
 
 ## An old can {#sec:cor-can-again}
 
-Take an empty can. It weighs perhaps 14 g, but put yours on a scale. New aluminium for it took $0.014 \times 13.7 = 0.19$ kWh in the cell, and that is a lamp of 10 W for 19 hours. A recycling plant melts the can in a furnace, at more than 660 °C, with filters for the smoke of the paint. What has to happen there? The metal must become hot and melt, and nothing more. There is no oxygen to take away, no reaction, no electron to lift. The least for that is 0.39 kWh for a kilogram, down from 6.0. @fig:cor-can-again has the real numbers.
+Take an empty can. It weighs perhaps 14 g, but put yours on a scale. New aluminium for it took $0.014 \times 14.4 = 0.20$ kWh in the cell, and that is a lamp of 10 W for 20 hours. A recycling plant melts the can in a furnace, at more than 660 °C, with filters for the smoke of the paint. What has to happen there? The metal must become hot and melt, and nothing more. There is no oxygen to take away, no reaction, no electron to lift. The least for that is 0.39 kWh for a kilogram, down from 6.0. @fig:cor-can-again has the real numbers.
 
 ::: figure fig:cor-can-again {fig=p2-12-can-again width=0.85}
 One kilogram of aluminium in the United States in 2003. The grey bars also count the fuel of the power plants and the carbon of the anodes. The upper pair is the whole way from the ore. Data from [@doe2007].
@@ -74,7 +76,7 @@ One kilogram of aluminium in the United States in 2003. The grey bars also count
 
 A furnace loses much of its heat, but the old can still wins by a factor of ten. If you count the coal and gas behind the electricity, the factor is above twenty. In a can lies the work of 2,980 A h for each kilogram, already done. That is why somebody will pay you for a bag of them. In the United States in 2024 more than four of every five kilograms of the aluminium that was made came from scrap [@usgs2025].
 
-The can has a second secret. Aluminium stands so low on the ladder that it should burn away in air and water, and the skin of @sec:cor-skin stops it. So the same firm hold on oxygen that makes the metal expensive also keeps it for the next can.
+The can has a second secret. Aluminium stands so high on the ladder that it should burn away in air and water, and the skin of @sec:cor-skin stops it. So the same firm hold on oxygen that makes the metal expensive also keeps it for the next can.
 
 ::: check chk:aluminium
 1. In the cell, is the lake of metal the anode or the cathode? Into which part do the electrons go first, coming from the source?

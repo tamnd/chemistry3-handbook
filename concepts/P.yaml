@@ -712,15 +712,29 @@
     en: [acid constants]
   home: P2/08-give-a-proton-take-a-proton/04-strong-is-not-concentrated
   prerequisites: [acid, equilibrium-constant]
+- id: alkalinity
+  term:
+    en: alkalinity
+    vi: độ kiềm
+  home: P2/13-one-glass-of-sea-water/03-two-numbers
+  prerequisites: [acid, base, ph]
 - id: buffer-solution
   term:
     en: buffer solution
     vi: dung dịch đệm
   forms:
     en: [buffer solutions]
-  home: P2/09-the-mixture-that-refuses-to-change
+  home: P2/09-the-mixture-that-refuses-to-change/01-both-partners
   prerequisites: [ph, chemical-equilibrium]
   first_met: S18
+- id: buffer-capacity
+  term:
+    en: buffer capacity
+    vi: dung lượng đệm
+  forms:
+    en: [buffer capacities]
+  home: P2/09-the-mixture-that-refuses-to-change/03-how-much
+  prerequisites: [buffer-solution]
 - id: solubility-product
   term:
     en: solubility product

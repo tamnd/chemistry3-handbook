@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.45pt" height="207.6pt" viewBox="0 0 297.45 207.6">
 <!-- figure p2-07-fraction-over from figs/P2/p2-07-fraction-over.py, function fraction_over; fig:cat-fraction-over -->
-<metadata id="m3-figure">{"name": "p2-07-fraction-over", "source": "figs/P2/p2-07-fraction-over.py", "function": "fraction_over", "labels": ["fig:cat-fraction-over"], "sha256": "ecdf7fcb800398488300f86db4dd83e038fb34c8eb36464debe57ed3ddcd0296", "kind": "graph", "alt": "A graph with a log axis. The part of the meetings that have at least a given energy falls along a straight line from 1 at zero energy to 10 to the minus 18 near 100 kJ/mol. At 50 kJ/mol the line is at 1.7 times 10 to the minus 9, at 80 kJ/mol at 9.6 times 10 to the minus 15."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-fraction-over", "source": "figs/P2/p2-07-fraction-over.py", "function": "fraction_over", "labels": ["fig:cat-fraction-over"], "sha256": "dbf659344525f6d2daa992b34de3cc4e251bef3ee10b986f4d94ca3d89afdf41", "kind": "graph", "alt": "A graph with a log axis. The part of the meetings that have at least a given energy falls along a straight line from 1 at zero energy to 10 to the minus 18 near 100 kJ/mol. At 50 kJ/mol the line is at 1.7 times 10 to the minus 9, at 80 kJ/mol at 9.6 times 10 to the minus 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

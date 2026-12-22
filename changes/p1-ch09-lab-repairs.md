@@ -1,0 +1,2 @@
+- Fixed: The data lab of P1 Chapter 9 asks about tungsten with the value of its lower charge, as for the other metals, and says which of two values it takes for iron, copper, gold and arsenic.
+- Changed: The same lab calls the trend of the band gap a hint, and shows by drawing the 17 substances again how weak it is.

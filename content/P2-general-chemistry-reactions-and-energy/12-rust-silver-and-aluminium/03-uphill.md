@@ -10,7 +10,7 @@ The one with the higher voltage. If the battery has 0.8 V, the electrons still g
 Left, the cell runs by itself. Right, a battery with more than 1.10 V pushes the electrons back, and each arrow is turned round. On the site you choose the voltage of the source. The current there comes from a simple model with a resistance of 10 ohm.
 :::
 
-Look at the right side of the figure. Zinc ions come out of the water and sit down on the zinc. Copper atoms leave the strip. The reaction $\ce{Cu + Zn^2+ -> Cu^2+ + Zn}$ is one that never runs by itself, and it runs. We answered the question of the last section: the ions do come back if you push.
+Look at the right side of the figure. Zinc ions come out of the water and sit down on the zinc. Copper atoms leave the strip. The reaction $\ce{Cu(s) + Zn^2+(aq) -> Cu^2+(aq) + Zn(s)}$ is one that never runs by itself, and it runs. We answered the question of the last section: the ions do come back if you push.
 
 ::: definition def:cor-electrolysis (Electrolysis) {lean="none: a definition, with nothing to prove"}
 **Electrolysis** is a redox reaction that does not run by itself and is driven by an electric current from outside.
@@ -45,7 +45,7 @@ Nobody gets this part back. It ends as heat.
 ::: example ex:cor-water (What does water cost?)
 How much work do you need to split two moles of water, 36 g, into hydrogen and oxygen?
 
-The equation is $\ce{2H2O -> 2H2 + O2}$ and it moves four electrons. The Gibbs energy is \qty{+474}{kJ} for these two moles. That is the reaction from "Are you ready?", which cannot run by itself. The least voltage is
+The equation is $\ce{2H2O(l) -> 2H2(g) + O2(g)}$ and it moves four electrons. The Gibbs energy is \qty{+474}{kJ} for these two moles. That is the reaction from "Are you ready?", which cannot run by itself. The least voltage is
 $$ E = \frac{\Delta G}{zF} = \frac{\qty{474000}{J/mol}}{4 \times \const[5]{F}} = \qty{1.23}{V}. $$
 You know this number. It is the distance between the rung of oxygen and the rung of hydrogen.
 :::
@@ -69,11 +69,11 @@ Water between two strips of platinum. The gas over the cathode has twice the vol
 This is an experiment for a teacher or with one, and with a source of low voltage. Hydrogen burns, and together with oxygen it explodes. The tubes must be small, no flame may be near, and the two gases must never run into one tube. Table salt must not take the place of the sodium sulfate. With salt the anode can give chlorine, which is poisonous.
 
 At the cathode water takes electrons, and at the anode water gives them:
-$$ \ce{2H2O + 2e- -> H2 + 2OH-} \qquad \ce{2H2O -> O2 + 4H+ + 4e-} $$
+$$ \ce{2H2O(l) + 2e- -> H2(g) + 2OH-(aq)} \qquad \ce{2H2O(l) -> O2(g) + 4H+(aq) + 4e-} $$
 
 The same electrons go through both strips. One molecule of $\ce{O2}$ gives away four of them, and with four you can make two molecules of $\ce{H2}$. So there are two volumes of hydrogen for one of oxygen. The tubes count electrons for you.
 
-The equations say one more thing. The water at the cathode becomes basic and the water at the anode becomes acidic. A drop of an indicator shows two colours before the tubes are full. You met the first half in @fig:cor-where-the-metal-goes, or nearly: there oxygen took the electrons, and the water became basic as well.
+The equations say one more thing. The water at the cathode becomes basic and the water at the anode becomes acidic. A drop of an indicator shows two colours before the tubes are full. You met the first half in @fig:cor-three-views-rust, or nearly: there oxygen took the electrons, and the water became basic as well.
 
 What does the sodium sulfate do? Look for it in the equations. It is not there. Its ions carry the charge through the water, as the bridge does, and at the end there is as much of it as before.
 
@@ -85,7 +85,7 @@ In that water there are also sodium ions. Why do they not take the electrons and
 Salt water between two strips. The two rungs of water are drawn for pH 7, the two others for 1 mol/L. Each arrow is one pair, with the least voltage that it needs.
 :::
 
-A source must lift electrons from one of the lower rungs to one of the upper ones. Turn up the voltage slowly, and the shortest way opens first. It goes from oxygen to hydrogen and needs 1.23 V. Chlorine and hydrogen need 1.77 V. Chlorine and sodium need 4.07 V, and long before that the water has taken all the electrons. That is why nobody gets sodium metal out of salt water. If you want sodium, there must be no water: you melt the salt.
+A source must lift electrons from one of the lower rungs to one of the upper ones. When the voltage goes up slowly, the shortest way opens first. It goes from oxygen to hydrogen and needs 1.23 V. Chlorine and hydrogen need 1.77 V. Chlorine and sodium need 4.07 V, and long before that the water has taken all the electrons. That is why nobody gets sodium metal out of salt water. Sodium is made without water, from melted salt.
 
 ::: pitfall pit:cor-ions-present (The products are the ions of the salt)
 "Sodium chloride is in the beaker, so electrolysis gives sodium and chlorine." Water is in the beaker too, and there is far more of it. Before you name a product, write down *everything* that can take electrons and everything that can give them. Then ask for the shortest climb.

@@ -18,7 +18,7 @@ A second one is smaller, and you can open it yourself. Our mixture of two phosph
 
 ## Where it goes
 
-A weak acid and its base in one glass hold the pH still, and that is Chapter 9. Chapter 10 adds a base drop by drop and draws the curve. In Chapter 13 the carbon dioxide of the air meets the sea. Volume O1 draws curved arrows on each page, and in O2 you will guess the $\mathrm{p}K_\mathrm{a}$ of a molecule that you have never seen.
+A weak acid and its base in one glass hold the pH still, and that is Chapter 9. The same chapter adds a base drop by drop and draws the curve. In Chapter 13 the carbon dioxide of the air meets the sea. Volume O1 draws curved arrows on each page, and in O2 you will guess the $\mathrm{p}K_\mathrm{a}$ of a molecule that you have never seen.
 
 ## Other books
 

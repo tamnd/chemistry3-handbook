@@ -6,13 +6,13 @@ Somebody hands you a table with the names of metals and one number for each. Thr
 
 You can try it on the table that Moseley printed in 1914. All three are in it.
 
-**A lab on paper.** You need the tables below, a calculator with a root key, squared paper and a ruler. A spreadsheet does the same work faster. The numbers were typed from pictures of the printed pages, and a small program computed our results. No person has done the lab yet.
+**A lab on paper.** You need the tables below, a calculator that takes roots, squared paper and a ruler. A spreadsheet does the same work faster. The numbers were typed from pictures of the printed pages, and a small program computed our results. No person has done the lab yet.
 
 ## Do it yourself {#sec:nuc-lab-do-it}
 
-The wavelengths are so short that we give them in picometres. Then one key does the work:
-$$ \sqrt{\nu} = \frac{173.1}{\sqrt{\lambda}} \quad \text{in } 10^8\,\sqrt{\text{Hz}}, \text{ with } \lambda \text{ in pm}. $$ {#eq:nuc-lab-root}
-This is $\nu = c/\lambda$ under a root. For calcium it is $173.1/\sqrt{336.8} = 9.43$, as in @sec:nuc-a-line-that-counts. Two digits after the point are enough.
+The wavelengths are so short that we give them in picometres. The root of the frequency is
+$$ \sqrt{\nu} = \sqrt{\frac{c}{\lambda}}. $$
+With $\lambda$ in pm and the root in $10^8\,\sqrt{\text{Hz}}$, this is $173.1/\sqrt{\lambda}$. For calcium it gives $173.1/\sqrt{336.8} = 9.43$, as in @sec:nuc-a-line-that-counts. Two digits after the point are enough.
 
 ::: lab lab:nuc-moseley (Check the work of a famous man) {kind=data data=moseley-1914}
 
@@ -68,17 +68,17 @@ How far each metal misses the line from calcium to zinc, in $10^8\,\sqrt{\text{H
 The weak line of the ten metals as the paper of 1914 prints it. The ring is manganese with the wavelength of the paper of 1913.
 :::
 
-**Step 3.** The roots are 7.22, 7.43, 7.85, 8.05, 8.27, 11.22, 11.65, 11.86, 12.07, 12.51, 12.94, 14.02, 14.20, 14.65 and 14.88. The steps are close to 1, 2, 1, 1, 14, 2, 1, 1, 2, 2, 5, 1, 2 and 1 places. The one from tantalum to tungsten is the worst: 0.86 of a place. So the metals have the places 41, 42, 44, 45, 46, then 60, 62, 63, 64, 66, 68, and 73, 74, 76, 77.
+**Step 3.** The first column has the roots 7.22, 7.43, 7.85, 8.05 and 8.27. The second has 11.22, 11.65, 11.86, 12.07 and 12.51. The third has 12.94, 14.02, 14.20, 14.65 and 14.88. The steps are close to 1, 2, 1, 1, 14, 2, 1, 1, 2, 2, 5, 1, 2 and 1 places. The one from tantalum to tungsten is the worst: 0.86 of a place. So the first five metals have the places 41, 42, 44, 45 and 46. Then come 60, 62, 63, 64, 66 and 68, and at the end 73, 74, 76 and 77.
 
 The long step from palladium to neodymium should make you careful. We divided it by 0.21 and got 14.05. With 0.20 it would be 15, and all places after it would be wrong by one. The other metals of his table lie in between and make the bridge safe.
 
-**Step 4.** Empty are 43, then 61, 65, 67, 69, 70, 71, 72 and 75. Most of them were known, and only their lines are not in the table. Four were unknown: 43, 61, 75 and also 72, which nobody missed at the time. Your line cannot tell the two kinds apart. It says "here is a place", and a chemist must say whether something has been found for it. @fig:nuc-lab-number-the-steps shows this piece of the line.
+**Step 4.** Empty are 43, then 61, 65, 67, 69, 70, 71, 72 and 75. Most of them were known, and only their lines are not in the table. Four were unknown: 43, 61, 75 and also 72, which Moseley's list did not show as empty. Your line cannot tell the two kinds apart. It says "here is a place", and a chemist must say whether something has been found for it. @fig:nuc-lab-number-the-steps shows this piece of the line.
 
 ::: figure fig:nuc-lab-number-the-steps {fig=p1-04-lab-number-the-steps width=1}
 The roots of ten metals over the places of step 3. Rings are places with no line in the table. The large ones belong to elements that were unknown in 1914.
 :::
 
-**Step 5.** The mean roots 7.64, 11.44 and 14.43 give 513 pm, 229 pm and 144 pm. Today the tables have 511.5, 228.2 and 143.3 pm [@nistxray2026]. The three elements are technetium, promethium and rhenium. You were right to half a percent, before anybody had a grain of them.
+**Step 5.** The mean roots 7.64, 11.44 and 14.43 give 513 pm, 229 pm and 144 pm. Today the tables have 511.5, 228.2 and 143.3 pm [@nistxray2026]. The first of these, for technetium, is itself read from a curve between its neighbours, so that line is a forecast to this day. The three elements are technetium, promethium and rhenium. You were right to half a percent, before anybody had a grain of them.
 
 **Step 6.** At 66 stands dysprosium. Moseley had 191.4 pm. This is 0.3 percent longer than the line of dysprosium and 3.7 percent longer than that of holmium. So the metal in the tube was dysprosium, whatever the bottle said. In his list the two names have changed places, as @fig:nuc-lab-names-and-numbers shows. These two metals are so alike in their chemistry that it is easy to take one for the other.
 

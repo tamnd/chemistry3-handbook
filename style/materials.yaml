@@ -215,6 +215,16 @@ tea-bag:
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "Dry bags, for weighing. Only bags that were weighed on a kitchen scale with a clean sheet of paper under them may be used as tea. All others go into the waste, because nobody knows what the pan has touched."
 
+paper-bag:
+  name: {en: "paper bag", vi: "túi giấy"}
+  words: {en: ["paper bag", "paper bags"], vi: ["túi giấy"]}
+  kit: kitchen
+  limits:
+    elementary: {amount: 10 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste paper", vi: "thùng giấy vụn"}
+  note: "Small bags of paper, for sandwiches or fruit. Never a plastic bag in its place, because it can stop the breath of a child."
+
 # The pharmacy kit: middle and up
 
 vitamin-c:
@@ -318,17 +328,19 @@ gloves:
   words: {en: ["gloves"], vi: ["găng tay"]}
   kit: pharmacy
   limits:
-    middle: {amount: 2 pieces}
+    middle: {amount: any}
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "Protection has no upper limit. The materials of a lab name enough for each person who takes part, the adult and the helper too: 2 pieces for each."
 safety-glasses:
   name: {en: "safety glasses", vi: "kính bảo hộ"}
   words: {en: ["safety glasses"], vi: ["kính bảo hộ"]}
   kit: pharmacy
   limits:
-    middle: {amount: 1 piece}
+    middle: {amount: any}
   buy: {en: "a hardware shop", vi: "cửa hàng kim khí"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Protection has no upper limit. The materials of a lab name enough for each person who takes part, the adult and the helper too: 1 piece for each."
 
 # The measuring kit: middle and up
 
@@ -353,14 +365,14 @@ syringe:
 # The light kit: high and up
 
 led:
-  name: {en: "white LED, 3 V", vi: "đèn LED trắng 3 V"}
-  words: {en: ["LED", "LEDs", "white LED"], vi: ["đèn LED", "LED"]}
+  name: {en: "LED, white of 3 V or red of 2 V", vi: "đèn LED, loại trắng 3 V hoặc loại đỏ 2 V"}
+  words: {en: ["LED", "LEDs", "white LED", "red LED"], vi: ["đèn LED", "LED", "đèn LED đỏ"]}
   kit: light
   limits:
     high: {amount: 5 pieces}
   buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
   disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
-  note: "Nobody looks into the light from near."
+  note: "Nobody looks into the light from near. A red LED always has a resistor of 100 ohm or more in its circuit, because without it nothing limits the current. A small part: keep it away from small children."
 diffraction-film:
   name: {en: "diffraction grating film", vi: "phim cách tử nhiễu xạ"}
   words: {en: ["diffraction grating", "diffraction grating film"], vi: ["cách tử nhiễu xạ", "phim cách tử"]}
@@ -400,7 +412,16 @@ battery-9-v:
     high: {amount: 1 piece}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the collection of old batteries", vi: "điểm thu gom pin cũ"}
-  note: "Never joined pole to pole. Electrolysis only in water with washing soda or Epsom salt, never in salt water, in an open vessel with the window open and no flame."
+  note: "Never joined pole to pole. Electrolysis only in water with washing soda or Epsom salt, never in salt water, in an open vessel with the window open and no flame. Two 1.5 V cells in a row for 5 seconds, with a resistor of 100 ohm and an LED in the circuit, are inside this rule."
+resistor:
+  name: {en: "resistor, 100 ohm", vi: "điện trở 100 ôm"}
+  words: {en: ["resistor", "resistors"], vi: ["điện trở"]}
+  kit: electric
+  limits:
+    high: {amount: 5 pieces}
+  buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
+  disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
+  note: "Only with the 1.5 V batteries of this kit, at most two in a row. A small part: keep it away from small children."
 pencil-lead:
   name: {en: "pencil lead", vi: "ruột bút chì"}
   words: {en: ["pencil lead", "pencil leads"], vi: ["ruột bút chì", "ruột chì"]}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="131.29pt" viewBox="0 0 377.96 131.29">
 <!-- figure p2-13-gas-exchange from figs/P2/p2-13-gas-exchange.py, function gas_exchange; fig:sea-gas-exchange -->
-<metadata id="m3-figure">{"name": "p2-13-gas-exchange", "source": "figs/P2/p2-13-gas-exchange.py", "function": "gas_exchange", "labels": ["fig:sea-gas-exchange"], "sha256": "97033375312e1f33eee8f9359b342bab16951e36d60d90bf3026d7a87b571695", "kind": "particles", "alt": "Two boxes, each with air above and water below. Left, the air has just got more carbon dioxide: four arrows go down through the surface and one goes up. Right, later: three arrows go down and three go up, and there is more carbon dioxide in the water."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-gas-exchange", "source": "figs/P2/p2-13-gas-exchange.py", "function": "gas_exchange", "labels": ["fig:sea-gas-exchange"], "sha256": "bcda882dde74af2b4f1191a9dc7c2c81a97021f3203888ab82059eac461f21aa", "kind": "particles", "alt": "Two boxes, each with air above and water below. Left, the air has just got more carbon dioxide: four arrows go down through the surface and one goes up. Right, later: three arrows go down and three go up, and there is more carbon dioxide in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

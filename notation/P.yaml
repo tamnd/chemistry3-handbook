@@ -643,3 +643,21 @@ symbols:
     concept: ""
     volume: P2/07-the-way-over-the-hill
     local: false
+  - latex: A_\mathrm{T}
+    macro: ""
+    meaning: alkalinity of a kilogram of sea water
+    concept: alkalinity
+    volume: P2/13-one-glass-of-sea-water
+    local: true
+  - latex: C_\mathrm{T}
+    macro: ""
+    meaning: total carbon of a kilogram of sea water
+    concept: ""
+    volume: P2/13-one-glass-of-sea-water
+    local: true
+  - latex: \Omega
+    macro: ""
+    meaning: saturation of a water with a solid
+    concept: ""
+    volume: P2/13-one-glass-of-sea-water
+    local: true

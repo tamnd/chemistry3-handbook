@@ -56,10 +56,10 @@ Hydrogen peroxide, with the places of the atoms from spectra of the gas [@herber
 
 We draw no arrows for step 2. Several ways have been proposed for how two oxygen atoms find each other there, and we have no measurement that decides between them.
 
-The profile of the circle has two hills, with $\ce{IO-}$ in the valley between them (@fig:cat-cycle-profile). Step 1 is the slow one, so its hill counts, and the measured 56 kJ/mol belong to it. The second hill was not measured. We only know that $\ce{IO-}$ does not pile up, so the way out of the valley must be fast.
+The profile of the circle has two hills, with $\ce{IO-}$ in the valley between them (@fig:cat-cycle-profile). Step 1 is the slow one, so its hill counts, and the 56 kJ/mol of @sec:another-path belong to it. For the second hill we have no number. We only know that $\ce{IO-}$ does not pile up, so the way out of the valley must be fast.
 
 ::: figure fig:cat-cycle-profile {fig=p2-07-cycle-profile width=1}
-One turn of the cycle as an energy profile, in kJ/mol. The first height was measured. The depth of the valley and the second hill are drawn, not measured.
+One turn of the cycle as an energy profile, in kJ/mol. The first height is the 56 kJ/mol of @sec:another-path. The depth of the valley and the second hill are only drawn.
 :::
 
 One profile shows one turn. At its end stands $\ce{I-}$ again, 189 kJ lower for the 2 mol of peroxide, and the next turn begins there.
@@ -92,7 +92,7 @@ So "catalyst" is not the name of a kind of substance, like "salt" or "metal". It
 
 Real catalysts do wear out. Suppose a side step spoils one part in ten thousand of a catalyst each hour. In an afternoon nobody notices. After a year in a factory, 8760 hours, $e^{-0.876} = 0.42$ is left, and less than half of the catalyst works.
 
-How fast does a cycle turn? In this glass at room temperature an iodide ion waits about a minute for a meeting that works. One molecule of catalase in yeast does the same job millions of times in a second. The circle is nearly the same. What does the enzyme do better?
+How fast does a cycle turn? In this glass each iodide ion goes round 15 times in about an hour, once in four minutes. It goes faster at the start, when there is much peroxide, and slower at the end. A molecule of catalase does the same job much faster. At their best, the catalases of 16 living things turned 54,000 to 833,000 molecules of peroxide in a second [@switala2002, abstract]. The circle is nearly the same. What does the enzyme do better?
 
 ::: check chk:a-cycle
 1. High in the air a chlorine atom meets ozone: Cl + O₃ → ClO + O₂. Then ClO + O → Cl + ?. Complete the second step, add the two, and name the catalyst and the intermediate.

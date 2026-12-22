@@ -1,0 +1,7 @@
+title: Scatter
+budget: 38
+concepts: [histogram, standard-deviation]
+figures: [f3-03-opening, f3-03-dots-and-bars, f3-03-counts-of-magnesium, f3-03-growing-histogram, f3-03-three-bins, f3-03-balance-point, f3-03-distances, f3-03-squares-of-distances, f3-03-two-value-world, f3-03-sample-mean-is-too-near, f3-03-three-views-scatter]
+sims: []
+data: [youden-sp672]
+sources: [youden1984, jcgm2008]

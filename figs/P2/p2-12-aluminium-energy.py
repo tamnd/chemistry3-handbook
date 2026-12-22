@@ -1,10 +1,13 @@
 """P2, Chapter 12, fig:cor-aluminium-energy. Where the 4.6 volts of a cell go, after the report of 2007."""
 
-from _p2_12_metal import PARTS, kwh
+from _p2_12_metal import PARTS, Q_AL, kwh
 
 from chb.figlib import BACK, FULL, figure, tint
 
 COLOUR = (("#2F6DB5", 0.45), ("#C2571A", 0.45), ("#C2571A", 0.6), ("#C2571A", 0.72), ("#C2571A", 0.85))
+# in a real cell 95 of 100 electrons make metal that stays (doe2007): kg in a day, kWh for 1 kg, a can of 14 g
+assert round(0.95 * 500e3 * 86400 / Q_AL, -1) == 3830 and round(kwh(4.60) / 0.95, 1) == 14.4
+assert round(0.014 * 14.4, 2) == 0.20
 
 
 @figure("p2-12-aluminium-energy", size=(FULL, 2.0), kind="graph",

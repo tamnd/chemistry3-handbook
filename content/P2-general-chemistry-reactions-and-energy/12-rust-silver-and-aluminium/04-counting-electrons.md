@@ -120,10 +120,10 @@ The Faraday constant from each of the 31 runs, computed from the data of [@craig
 
 If you open the paper, you will find another number, 96,490.0 on one scale and 96,516.5 on another. Nothing is wrong. In 1960 chemists and physicists had two different scales for the mass of an atom, and we use neither of them now. A number like this is only as good as the molar mass that stands beside it.
 
-Silver does not measure $F$ any more. Later values came from many different experiments that were fitted together, and @fig:cor-faraday-through-time shows how the doubt became smaller [@nist2026f]. In 2019 it became zero. Since then the charge of one electron and the number of particles in a mole have fixed values by agreement. Their product is fixed too: $F = \const[10]{F}$, with more digits that follow from the two [@codata2022].
+Silver does not measure $F$ any more. Later values came from many different experiments that were fitted together, and @fig:cor-faraday-through-time shows the doubt [@nist2026f]. It became smaller, but not at every step: the value of 2002 has twice the doubt of 1998. In 2019 it became zero. Since then the charge of one electron and the number of particles in a mole have fixed values by agreement. Their product is fixed too: $F = \const[10]{F}$, with more digits that follow from the two [@codata2022].
 
 ::: figure fig:cor-faraday-through-time {fig=p2-12-faraday-through-time width=0.8}
-How well the Faraday constant was known. Each step of the scale is a factor of ten. After 2019 there is nothing left to draw.
+How well the Faraday constant was known. Each step of the scale is a factor of ten. The point of 1960 stands for ±2.4 C/mol, the doubt that the authors printed. It also counts how well the molar mass of silver was known then, and our ±1.6 does not. After 2019 there is nothing left to draw.
 :::
 
 So the experiment of 1960 has changed its meaning. If somebody did it again today, it would not test $F$. It would test the balance, the clock, the ammeter and the purity of the silver.

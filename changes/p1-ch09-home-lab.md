@@ -1,0 +1,2 @@
+- Added: The home lab of P1 Chapter 9: a scratch, a press and a lamp for salt, sugar, wax, copper and Epsom salt.
+- Safety: The list of materials has the red LED of 2 V and a resistor of 100 ohm, with their limits, and it says when two 1.5 V cells may stand in a solution of Epsom salt.

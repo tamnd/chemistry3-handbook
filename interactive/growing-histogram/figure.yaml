@@ -1,0 +1,40 @@
+# F3, chapter 3. The histogram of the magnesium in a rod grows result by result. The 100 results are those of data/F3/
+# youden-sp672 (Youden 1984, Table 6), in the order of the table: spot after spot, first and second result of each spot.
+# They are typed into figure.js in thousandths of a percent. The still picture is figs/F3/f3-03-growing-histogram.py.
+inputs:
+  - key: n
+    label: {en: "Results so far", vi: "Số kết quả đã có"}
+    min: 1
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: last
+    label: {en: "Last result", vi: "Kết quả mới nhất"}
+    unit: "%"
+    digits: 3
+  - key: mean
+    label: {en: "Mean so far", vi: "Trung bình đến lúc này"}
+    unit: "%"
+    digits: 4
+say:
+  few:
+    en: "With {n} results there is hardly a shape. Add more."
+    vi: "Mới có {n} kết quả nên chưa thấy rõ hình dạng. Hãy thêm nữa."
+  rough:
+    en: "{n} results: a rough heap with bumps and holes. Which of them will stay?"
+    vi: "{n} kết quả: một đống gồ ghề, có chỗ nhô, chỗ trống. Chỗ nào sẽ còn lại?"
+  hill:
+    en: "{n} results: one hill, with its top from 0.067 to 0.069 percent."
+    vi: "{n} kết quả: một ngọn đồi, đỉnh ở khoảng từ 0.067 đến 0.069 phần trăm."
+# By hand: the first ten results are 76, 67, 71, 66, 70, 65, 67, 66, 71 and 65 thousandths. Their sum is 684, so the mean is
+# 0.0684. The sum of all 100 is 6776 thousandths, so the last mean is 0.06776.
+checks:
+  - in: {n: 1}
+    out: {last: 0.076, mean: 0.076, say: few}
+  - in: {n: 10}
+    out: {last: 0.065, mean: 0.0684, say: few}
+  - in: {n: 30}
+    out: {last: 0.065, mean: 0.06743333333333333, say: rough}
+  - in: {n: 100}
+    out: {last: 0.069, mean: 0.06776, say: hill}
