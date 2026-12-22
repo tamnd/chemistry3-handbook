@@ -1,0 +1,407 @@
+# The notation of shelf F, Foundations and methods (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. F1 fixes the symbols of the shelf, and it takes the letters of P1 and P2 wherever it can; later volumes add their own below. The symbols follow the Green Book of IUPAC (Quantities, Units and Symbols in Physical Chemistry).
+
+conventions:
+  - "A calculation carries its units on every line, and the last line has the unit of the answer."
+  - "The argument of \\ln, \\log_{10}, \\exp and the sines is a pure number, as in \\ln(p/p^\\circ). \"log\" with no base is never written."
+  - "An axis and the head of a table have the name of the quantity and its unit in brackets, as \"Time (min)\", the form of P1 and P2."
+  - "\\Delta X = X_\\text{final} - X_\\text{initial} for every quantity X, as in P2. The d of a derivative and of an integral is upright."
+  - "A derivative is written \\frac{\\mathrm{d}c}{\\mathrm{d}t}. A partial derivative always shows what is held, as \\left(\\frac{\\partial p}{\\partial T}\\right)_V."
+  - "The slope of a graph and the area under a graph are quantities with units: the unit of y divided by the unit of x, and the product of the two. A figure that shows one prints its unit."
+  - "Energy that enters the system is positive, as heat q and as work w."
+  - "The number e, the base of the natural logarithm, and the imaginary unit i are upright. The charge of the proton is written in words in F1."
+  - "A matrix is a sans-serif capital, as \\mathsf{A}, so that it is not the absorbance A. An arrow is bold and upright, as \\mathbf{r}."
+  - "The letter k alone is the constant of a first-order step, in 1/s, and k_1 and k_2 are the constants of two such steps in a row. The constant of a second-order reaction is k_\\mathrm{II} in F1; P2 writes k_2 for it."
+  - "The standard pressure is 100000 Pa (1 bar) and the room temperature is 25 °C (298.15 K), as in P1 and P2."
+  - "A theorem of analysis or of algebra is stated in one sentence with what it needs, and its proof is linked in Math 3.0."
+
+symbols:
+  # F1 Mathematics for Chemists
+  - latex: m
+    macro: ""
+    meaning: mass
+    concept: ""
+    volume: F1
+    local: false
+  - latex: n
+    macro: ""
+    meaning: amount of substance
+    concept: amount-of-substance
+    volume: F1
+    local: false
+  - latex: N
+    macro: ""
+    meaning: number of particles
+    concept: ""
+    volume: F1
+    local: false
+  - latex: M
+    macro: ""
+    meaning: molar mass
+    concept: molar-mass
+    volume: F1
+    local: false
+  - latex: V
+    macro: ""
+    meaning: volume
+    concept: ""
+    volume: F1
+    local: false
+  - latex: V_\mathrm{m}
+    macro: ""
+    meaning: molar volume
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: F1
+    local: false
+  - latex: p
+    macro: ""
+    meaning: pressure
+    concept: ""
+    volume: F1
+    local: false
+  - latex: T
+    macro: ""
+    meaning: thermodynamic temperature
+    concept: ""
+    volume: F1
+    local: false
+  - latex: t
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: F1
+    local: false
+  - latex: c
+    macro: ""
+    meaning: amount concentration
+    concept: concentration
+    volume: F1
+    local: false
+  - latex: c_0
+    macro: ""
+    meaning: amount concentration at the start
+    concept: ""
+    volume: F1
+    local: false
+  - latex: r
+    macro: ""
+    meaning: rate of reaction
+    concept: rate-of-reaction
+    volume: F1
+    local: false
+  - latex: k
+    macro: ""
+    meaning: rate constant of a first-order step
+    concept: rate-constant
+    volume: F1
+    local: false
+  - latex: t_{1/2}
+    macro: ""
+    meaning: half-life
+    concept: half-life
+    volume: F1
+    local: false
+  - latex: \tau
+    macro: ""
+    meaning: time constant of a decay
+    concept: mean-life
+    volume: F1
+    local: false
+  - latex: E
+    macro: ""
+    meaning: energy
+    concept: ""
+    volume: F1
+    local: false
+  - latex: E_\mathrm{a}
+    macro: ""
+    meaning: activation energy
+    concept: activation-energy
+    volume: F1
+    local: false
+  - latex: q
+    macro: ""
+    meaning: heat
+    concept: ""
+    volume: F1
+    local: false
+  - latex: w
+    macro: ""
+    meaning: work
+    concept: ""
+    volume: F1
+    local: false
+  - latex: U
+    macro: ""
+    meaning: internal energy
+    concept: ""
+    volume: F1
+    local: false
+  - latex: H
+    macro: ""
+    meaning: molar enthalpy
+    concept: ""
+    volume: F1
+    local: false
+  - latex: S
+    macro: ""
+    meaning: molar entropy
+    concept: ""
+    volume: F1
+    local: false
+  - latex: G
+    macro: ""
+    meaning: molar Gibbs energy
+    concept: ""
+    volume: F1
+    local: false
+  - latex: C_p
+    macro: ""
+    meaning: heat capacity at constant pressure
+    concept: ""
+    volume: F1
+    local: false
+  - latex: C_{p,\mathrm{m}}
+    macro: ""
+    meaning: molar heat capacity at constant pressure
+    concept: ""
+    volume: F1
+    local: false
+  - latex: C_V
+    macro: ""
+    meaning: heat capacity at constant volume
+    concept: ""
+    volume: F1
+    local: false
+  - latex: C_{V,\mathrm{m}}
+    macro: ""
+    meaning: molar heat capacity at constant volume
+    concept: ""
+    volume: F1
+    local: false
+  - latex: K
+    macro: ""
+    meaning: equilibrium constant
+    concept: equilibrium-constant
+    volume: F1
+    local: false
+  - latex: K_\mathrm{a}
+    macro: ""
+    meaning: acid constant
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \mathrm{pH}
+    macro: ""
+    meaning: pH
+    concept: ""
+    volume: F1
+    local: false
+  - latex: I
+    macro: ""
+    meaning: electric current
+    concept: ""
+    volume: F1
+    local: false
+  - latex: Q
+    macro: ""
+    meaning: electric charge
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \nu
+    macro: ""
+    meaning: frequency
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \omega
+    macro: ""
+    meaning: angular frequency
+    concept: ""
+    volume: F1
+    local: false
+  - latex: d
+    macro: ""
+    meaning: distance
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: angle
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \mathrm{i}
+    macro: ""
+    meaning: imaginary unit
+    concept: ""
+    volume: F1
+    local: false
+  - latex: \xi
+    macro: ""
+    meaning: extent of reaction
+    concept: extent-of-reaction
+    volume: F1
+    local: false
+  - latex: \mathsf{A}
+    macro: ""
+    meaning: atom matrix
+    concept: atom-matrix
+    volume: F1/03-balancing-as-algebra
+    local: true
+  - latex: \boldsymbol{\nu}
+    macro: ""
+    meaning: column of stoichiometric numbers
+    concept: ""
+    volume: F1/03-balancing-as-algebra
+    local: true
+  - latex: \mathsf{N}
+    macro: ""
+    meaning: matrix of the reactions
+    concept: ""
+    volume: F1/03-balancing-as-algebra
+    local: true
+  - latex: \alpha_V
+    macro: ""
+    meaning: expansion coefficient
+    concept: ""
+    volume: F1/06-many-variables
+    local: true
+  - latex: \kappa_T
+    macro: ""
+    meaning: compressibility at constant temperature
+    concept: ""
+    volume: F1/06-many-variables
+    local: true
+  - latex: k_1
+    macro: ""
+    meaning: rate constant of the first of two steps
+    concept: ""
+    volume: F1
+    local: false
+  - latex: k_2
+    macro: ""
+    meaning: rate constant of the second of two steps
+    concept: ""
+    volume: F1
+    local: false
+  - latex: k_\mathrm{II}
+    macro: ""
+    meaning: rate constant of a second-order reaction
+    concept: ""
+    volume: F1/07-rate-equations
+    local: true
+  - latex: \mathbf{r}
+    macro: ""
+    meaning: position
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \mathbf{a}
+    macro: ""
+    meaning: edge of a cell as an arrow
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: a
+    macro: ""
+    meaning: length of a cell edge
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: b
+    macro: ""
+    meaning: length of a second cell edge
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: c
+    macro: ""
+    meaning: length of a third cell edge
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \alpha
+    macro: ""
+    meaning: angle of a cell
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \beta
+    macro: ""
+    meaning: second angle of a cell
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \gamma
+    macro: ""
+    meaning: third angle of a cell
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \mathsf{R}
+    macro: ""
+    meaning: matrix of a rotation
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \mathsf{G}
+    macro: ""
+    meaning: metric of a cell
+    concept: ""
+    volume: F1/08-vectors
+    local: true
+  - latex: \lambda
+    macro: ""
+    meaning: eigenvalue of a matrix of pure numbers
+    concept: eigenvalue
+    volume: F1/09-matrices-and-eigenvalues
+    local: true
+  - latex: \varphi
+    macro: ""
+    meaning: phase angle
+    concept: ""
+    volume: F1/10-waves-and-complex-numbers
+    local: true
+  - latex: W
+    macro: ""
+    meaning: number of ways
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: P
+    macro: ""
+    meaning: probability
+    concept: ""
+    volume: F1/11-counting-and-chance
+    local: true
+  - latex: f
+    macro: ""
+    meaning: share of an acid that has split
+    concept: ""
+    volume: F1/12-approximation
+    local: true
+  - latex: h
+    macro: ""
+    meaning: concentration of hydrogen ions divided by 1 mol/L
+    concept: ""
+    volume: F1/13-when-algebra-fails
+    local: true

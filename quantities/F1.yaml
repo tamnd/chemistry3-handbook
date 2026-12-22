@@ -1,0 +1,314 @@
+# F1 Mathematics for Chemists (quantities/README.md)
+#
+# F1 is read beside P1 and P2 and takes their letters. The entries of the whole volume come first, so that a chapter of F1 does not depend on another shelf. A standard deviation and a mean have the unit of what is counted or measured, so Chapter 11 adds them with their dimension.
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F1
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: F1
+- symbol: N
+  name: number of particles
+  dim: 1
+  unit: 1
+  home: F1
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: F1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F1
+- symbol: V_\mathrm{m}
+  name: molar volume
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: F1
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: F1
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F1
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: F1
+- symbol: c_0
+  name: amount concentration at the start
+  dim: N L^-3
+  unit: mol/m^3
+  home: F1
+- symbol: r
+  name: rate of reaction
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: F1
+- symbol: k
+  name: rate constant of a first-order step
+  dim: T^-1
+  unit: 1/s
+  home: F1
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: F1
+- symbol: \tau
+  name: time constant of a decay
+  dim: T
+  unit: s
+  home: F1
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F1
+- symbol: E_\mathrm{a}
+  name: activation energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: F1
+- symbol: q
+  name: heat
+  dim: M L^2 T^-2
+  unit: J
+  home: F1
+- symbol: w
+  name: work
+  dim: M L^2 T^-2
+  unit: J
+  home: F1
+- symbol: U
+  name: internal energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F1
+- symbol: H
+  name: molar enthalpy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: F1
+- symbol: S
+  name: molar entropy
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: F1
+- symbol: G
+  name: molar Gibbs energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: F1
+- symbol: C_p
+  name: heat capacity at constant pressure
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: F1
+- symbol: C_{p,\mathrm{m}}
+  name: molar heat capacity at constant pressure
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: F1
+- symbol: C_V
+  name: heat capacity at constant volume
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: F1
+- symbol: C_{V,\mathrm{m}}
+  name: molar heat capacity at constant volume
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: F1
+- symbol: K
+  name: equilibrium constant
+  dim: 1
+  unit: 1
+  home: F1
+- symbol: K_\mathrm{a}
+  name: acid constant
+  dim: 1
+  unit: 1
+  home: F1
+- symbol: \mathrm{pH}
+  name: pH
+  dim: 1
+  unit: 1
+  home: F1
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F1
+- symbol: Q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: F1
+- symbol: \nu
+  name: frequency
+  dim: T^-1
+  unit: 1/s
+  home: F1
+- symbol: \omega
+  name: angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: F1
+- symbol: d
+  name: distance
+  dim: L
+  unit: m
+  home: F1
+- symbol: \theta
+  name: angle
+  dim: 1
+  unit: rad
+  home: F1
+- symbol: \mathrm{i}
+  name: imaginary unit
+  dim: 1
+  unit: 1
+  home: F1
+- symbol: \xi
+  name: extent of reaction
+  dim: N
+  unit: mol
+  home: F1
+- symbol: \mathsf{A}
+  name: atom matrix
+  dim: 1
+  unit: 1
+  home: F1/03-balancing-as-algebra
+- symbol: \boldsymbol{\nu}
+  name: column of stoichiometric numbers
+  dim: 1
+  unit: 1
+  home: F1/03-balancing-as-algebra
+- symbol: \mathsf{N}
+  name: matrix of the reactions
+  dim: 1
+  unit: 1
+  home: F1/03-balancing-as-algebra
+- symbol: \alpha_V
+  name: expansion coefficient
+  dim: Θ^-1
+  unit: 1/K
+  home: F1/06-many-variables
+- symbol: \kappa_T
+  name: compressibility at constant temperature
+  dim: M^-1 L T^2
+  unit: 1/Pa
+  home: F1/06-many-variables
+- symbol: k_1
+  name: rate constant of the first of two steps
+  dim: T^-1
+  unit: 1/s
+  home: F1
+- symbol: k_2
+  name: rate constant of the second of two steps
+  dim: T^-1
+  unit: 1/s
+  home: F1
+- symbol: k_\mathrm{II}
+  name: rate constant of a second-order reaction
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: F1/07-rate-equations
+- symbol: \mathbf{r}
+  name: position
+  dim: L
+  unit: m
+  home: F1/08-vectors
+- symbol: a
+  name: length of a cell edge
+  dim: L
+  unit: m
+  home: F1/08-vectors
+- symbol: b
+  name: length of a second cell edge
+  dim: L
+  unit: m
+  home: F1/08-vectors
+- symbol: c
+  name: length of a third cell edge
+  dim: L
+  unit: m
+  home: F1/08-vectors
+- symbol: \alpha
+  name: angle of a cell
+  dim: 1
+  unit: rad
+  home: F1/08-vectors
+- symbol: \beta
+  name: second angle of a cell
+  dim: 1
+  unit: rad
+  home: F1/08-vectors
+- symbol: \gamma
+  name: third angle of a cell
+  dim: 1
+  unit: rad
+  home: F1/08-vectors
+- symbol: \mathsf{R}
+  name: matrix of a rotation
+  dim: 1
+  unit: 1
+  home: F1/08-vectors
+- symbol: \mathsf{G}
+  name: metric of a cell
+  dim: L^2
+  unit: m^2
+  home: F1/08-vectors
+- symbol: \lambda
+  name: eigenvalue of a matrix of pure numbers
+  dim: 1
+  unit: 1
+  home: F1/09-matrices-and-eigenvalues
+- symbol: \varphi
+  name: phase angle
+  dim: 1
+  unit: rad
+  home: F1/10-waves-and-complex-numbers
+- symbol: W
+  name: number of ways
+  dim: 1
+  unit: 1
+  home: F1/11-counting-and-chance
+- symbol: P
+  name: probability
+  dim: 1
+  unit: 1
+  home: F1/11-counting-and-chance
+- symbol: f
+  name: share of an acid that has split
+  dim: 1
+  unit: 1
+  home: F1/12-approximation
+- symbol: h
+  name: concentration of hydrogen ions divided by 1 mol/L
+  dim: 1
+  unit: 1
+  home: F1/13-when-algebra-fails

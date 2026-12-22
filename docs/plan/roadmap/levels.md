@@ -30,6 +30,8 @@ Three readers stand for the others. The second reading (../48-quality.md) reads 
 | graduate | Master's and the first years of a PhD | The undergraduate volumes of the area | 320 to 550 | 8 to 14 | Real spectra, structures, kinetics and trajectories from open data; simulations that reproduce published results | Lean boxes where Mathlib or Physlib has the tools |
 | research | A PhD student who enters a field, or a researcher from another field | The graduate volumes of the area | 300 to 500 | 8 to 12 | Reproductions of published results from open data and open code | What Lean can state; the rest with a written reason |
 
+The ranges of pages are a guess until the drafts of a volume are built; after that the budget comes from the drafts (D17), so F1 has 604 pages.
+
 The year field of an undergraduate volume says when a student usually reads it. Inside the undergraduate level, a prerequisite never has a larger year than the volume.
 
 - Year 1, the core: P1 and P2 General Chemistry, O1 Organic Chemistry I, F1 Mathematics for Chemists, F2 Laboratory Practice and Safety, F3 Measurement and Statistics, F4 The Language of Chemistry, and E1 Chemistry of Everyday Things as the first elective.
