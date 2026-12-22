@@ -19,7 +19,7 @@ Take a pencil and a sheet of paper, or print @fig:sha-score-sheet. Each molecule
 
 Now look it up. The angle is 84.8° [@nistgeometry2022, bromine pentafluoride], and the dipole moment is 1.51 D [@nelson1967]. That is three points.
 
-*Dinitrogen monoxide,* $\ce{N2O}$. The atoms stand in the order N, N, O, and the middle one is a nitrogen. In each good Lewis structure it has two bonds, double or triple, and no lone pair. That makes two groups, so the molecule is straight, like $\ce{CO2}$. Is it polar? $\ce{CO2}$ has two equal ends, but here one end is N and the other one is O. The two arrows are not equal, so they do not cancel. The molecule is polar.
+*Dinitrogen monoxide,* $\ce{N2O}$. The atoms stand in the order N, N, O, and the middle one is a nitrogen. In each good Lewis structure it has two neighbours and no lone pair, with four shared pairs in all: two double bonds, or a triple and a single one. That makes two groups, so the molecule is straight, like $\ce{CO2}$. Is it polar? $\ce{CO2}$ has two equal ends, but here one end is N and the other one is O. The two arrows are not equal, so they do not cancel. The molecule is polar.
 
 The measured angle is 180°. The dipole moment is 0.167 D [@nelson1967]. That is tiny, but it is not zero, so you get the point. The question was *if*, and not *how much*.
 :::
