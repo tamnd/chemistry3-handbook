@@ -4,7 +4,7 @@ The numbers are those of `elements.yaml` at the root of the repository. A progra
 CIAAW, Standard Atomic Weights 2024, on 2026-12-22.
 
 usage:
-  python3 -I fetch.py           compare extract/intervals.csv with elements.yaml, and check SHA256SUMS (no network)
+  python3 -I fetch.py --check   compare extract/intervals.csv with elements.yaml, and check SHA256SUMS (no network)
   python3 -I fetch.py --write   write extract/intervals.csv from elements.yaml
 """
 
@@ -31,11 +31,11 @@ def from_the_book():
 
 
 def main(args):
-    if args not in ([], ["--write"]):
+    if args not in (["--check"], ["--write"]):
         print(__doc__)
         return 2
     want = from_the_book()
-    if args:
+    if args == ["--write"]:
         with TABLE.open("w", encoding="utf-8", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows([FIELDS, *want])
         return 0
@@ -43,7 +43,7 @@ def main(args):
         have = [tuple(r) for r in csv.reader(f)][1:]
     bad = [r for r in have if not float(r[3]) < float(r[4])]
     digest = hashlib.sha256(TABLE.read_bytes()).hexdigest()
-    same = digest == (HERE / "SHA256SUMS").read_text(encoding="utf-8").split()[0]
+    same = f"{digest}  extract/intervals.csv" in (HERE / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
     print(f"{len(have)} elements; the same as in elements.yaml: {have == want}; SHA256SUMS: {same}")
     return 0 if have == want and same and not bad else 1
 
