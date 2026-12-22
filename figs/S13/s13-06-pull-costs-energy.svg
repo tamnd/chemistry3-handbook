@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.57pt" height="178.54pt" viewBox="0 0 374.57 178.54">
 <!-- figure s13-06-pull-costs-energy from figs/S13/s13-06-pull-costs-energy.py, function paid_graph; fig:tea-pull-costs-energy -->
-<metadata id="m3-figure">{"name": "s13-06-pull-costs-energy", "source": "figs/S13/s13-06-pull-costs-energy.py", "function": "paid_graph", "labels": ["fig:tea-pull-costs-energy"], "sha256": "51c4cd4601e2ed739b3be1bdcace71b8ee6450329e4184acbea3b3021a15d54f", "kind": "graph", "alt": "The energy that has been paid, against the distance of the electron from the middle of the atom. The curve starts at zero at 0.28 nanometres, climbs steeply and then bends over. At twice the distance half of the price is paid. Far away the curve comes close to a dashed line at 5.139 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-pull-costs-energy", "source": "figs/S13/s13-06-pull-costs-energy.py", "function": "paid_graph", "labels": ["fig:tea-pull-costs-energy"], "sha256": "e594e165b5aa2e9597e9f1d733e2404cde23720f46f4facc492579385008ce59", "kind": "graph", "alt": "The energy that has been paid, against the distance of the electron from the middle of the atom. The curve starts at zero at 0.28 nanometres, climbs steeply and then bends over. At twice the distance half of the price is paid. Far away the curve comes close to a dashed line at 5.139 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

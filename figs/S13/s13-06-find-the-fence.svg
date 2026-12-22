@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure s13-06-find-the-fence from figs/S13/s13-06-find-the-fence.py, function find; fig:tea-find-the-fence -->
-<metadata id="m3-figure">{"name": "s13-06-find-the-fence", "source": "figs/S13/s13-06-find-the-fence.py", "function": "find", "labels": ["fig:tea-find-the-fence"], "sha256": "849e245aa7c5744436bde1d0479930d8de881d7bf53e695fcc36c21424d87097", "kind": "graph", "alt": "Two graphs with the same six prices of an atom without a name: 11.3, 24.4, 47.9, 64.5, 392 and 490 electronvolts. On the left the fence stands after the second bar, and the price grows only 2.0 times there. On the right it stands after the fourth bar, and the price grows 6.1 times."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-find-the-fence", "source": "figs/S13/s13-06-find-the-fence.py", "function": "find", "labels": ["fig:tea-find-the-fence"], "sha256": "56c507ed6732b14dba9bf8e32922e9e1d25ee75b6737733d631dd51f29e7304e", "kind": "graph", "alt": "Two graphs with the same six prices of an atom without a name: 11.3, 24.4, 47.9, 64.5, 392 and 490 electronvolts. On the left the fence stands after the second bar, and the price grows only 2.0 times there. On the right it stands after the fourth bar, and the price grows 6.1 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

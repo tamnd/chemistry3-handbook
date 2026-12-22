@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-full-shell-is-a-count from figs/S13/s13-06-full-shell-is-a-count.py, function full; fig:tea-full-shell-is-a-count -->
-<metadata id="m3-figure">{"name": "s13-06-full-shell-is-a-count", "source": "figs/S13/s13-06-full-shell-is-a-count.py", "function": "full", "labels": ["fig:tea-full-shell-is-a-count"], "sha256": "c0bed2a708643105bb950f97eb480d09d1aa21e6fc76b0744e9d52d17462992f", "kind": "drawing", "alt": "Left, a neon atom, right, a sodium ion with the charge plus 1. Both have a ring with 2 and a ring with 8 electrons. The nucleus of neon has 10 plus and that of sodium 11 plus. The next electron costs 21.6 electronvolts from neon and 47.3 from the sodium ion. Under the ion stands a bill: 5.14 electronvolts were paid from outside to make it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-full-shell-is-a-count", "source": "figs/S13/s13-06-full-shell-is-a-count.py", "function": "full", "labels": ["fig:tea-full-shell-is-a-count"], "sha256": "68c74aa11dd0c68d52d27674fd26b896bda636d95434af4639840235da35fe8b", "kind": "drawing", "alt": "Left, a neon atom, right, a sodium ion with the charge plus 1. Both have a ring with 2 and a ring with 8 electrons. The nucleus of neon has 10 plus and that of sodium 11 plus. The next electron costs 21.6 electronvolts from neon and 47.3 from the sodium ion. Under the ion stands a bill: 5.14 electronvolts were paid from outside to make it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

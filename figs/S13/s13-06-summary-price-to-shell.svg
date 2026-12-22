@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s13-06-summary-price-to-shell from figs/S13/s13-06-summary-price-to-shell.py, function way; fig:tea-summary-price-to-shell -->
-<metadata id="m3-figure">{"name": "s13-06-summary-price-to-shell", "source": "figs/S13/s13-06-summary-price-to-shell.py", "function": "way", "labels": ["fig:tea-summary-price-to-shell"], "sha256": "714763120b452bc32c7317659041e143ecaef2ddad166d46ae8820130a7d9318", "kind": "map", "alt": "Four boxes in a row with arrows from left to right: the prices, one after another; the leap, where the price grows many times; the fence, which makes groups; the shells, for example 2, 8, 1. Under the first box stands measured, and under the last one concluded. A box under the leap has the three questions: plus, distance, electrons between."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-summary-price-to-shell", "source": "figs/S13/s13-06-summary-price-to-shell.py", "function": "way", "labels": ["fig:tea-summary-price-to-shell"], "sha256": "a40529f88e4268e3eddf3c9ec15f96d069774021fbbe2fea94388a2d90563277", "kind": "map", "alt": "Four boxes in a row with arrows from left to right: the prices, one after another; the leap, where the price grows many times; the fence, which makes groups; the shells, for example 2, 8, 1. Under the first box stands measured, and under the last one concluded. A box under the leap has the three questions: plus, distance, electrons between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

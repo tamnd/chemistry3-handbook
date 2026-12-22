@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-jumps-as-ratios from figs/S13/s13-06-jumps-as-ratios.py, function ratios; fig:tea-jumps-as-ratios -->
-<metadata id="m3-figure">{"name": "s13-06-jumps-as-ratios", "source": "figs/S13/s13-06-jumps-as-ratios.py", "function": "ratios", "labels": ["fig:tea-jumps-as-ratios"], "sha256": "7d6bfc2e51177e58e82730c4c8b0166c00c05844c1c92dceb4ba5751633de72e", "kind": "graph", "alt": "Each price of sodium divided by the price before it. Two needles stand out: 9.2 from the first to the second electron, and 4.9 from the ninth to the tenth. All the other steps lie between 1.1 and 1.5. A dashed line at 1 means no change."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-jumps-as-ratios", "source": "figs/S13/s13-06-jumps-as-ratios.py", "function": "ratios", "labels": ["fig:tea-jumps-as-ratios"], "sha256": "db0b8fa410b8e522a40cad9727c9871a7679aa10864f9ea5a40ecfeb99a99379", "kind": "graph", "alt": "Each price of sodium divided by the price before it. Two needles stand out: 9.2 from the first to the second electron, and 4.9 from the ninth to the tenth. All the other steps lie between 1.1 and 1.5. A dashed line at 1 means no change."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

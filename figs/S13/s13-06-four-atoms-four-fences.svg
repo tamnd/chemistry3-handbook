@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="190.87pt" viewBox="0 0 369.74 190.87">
 <!-- figure s13-06-four-atoms-four-fences from figs/S13/s13-06-four-atoms-four-fences.py, function four; fig:tea-four-atoms-four-fences -->
-<metadata id="m3-figure">{"name": "s13-06-four-atoms-four-fences", "source": "figs/S13/s13-06-four-atoms-four-fences.py", "function": "four", "labels": ["fig:tea-four-atoms-four-fences"], "sha256": "fc43eda023577eafda44d0b689d5d507b7054be1e393c76f116eebc30199e8ec", "kind": "graph", "alt": "Four small graphs with the first six prices of sodium, magnesium, aluminium and silicon, all on the same scale. The fence stands after 1 bar in sodium, after 2 in magnesium, after 3 in aluminium and after 4 in silicon. The price grows there 9.2, 5.3, 4.2 and 3.7 times."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-four-atoms-four-fences", "source": "figs/S13/s13-06-four-atoms-four-fences.py", "function": "four", "labels": ["fig:tea-four-atoms-four-fences"], "sha256": "a21c4a6c1a21808d6a18fefec3d16128167ba62138f687bb41cfd31a33c02e7e", "kind": "graph", "alt": "Four small graphs with the first six prices of sodium, magnesium, aluminium and silicon, all on the same scale. The fence stands after 1 bar in sodium, after 2 in magnesium, after 3 in aluminium and after 4 in silicon. The price grows there 9.2, 5.3, 4.2 and 3.7 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-06-misconception-wants-eight from figs/S13/s13-06-misconception-wants-eight.py, function bill; fig:tea-misconception-wants-eight -->
-<metadata id="m3-figure">{"name": "s13-06-misconception-wants-eight", "source": "figs/S13/s13-06-misconception-wants-eight.py", "function": "bill", "labels": ["fig:tea-misconception-wants-eight"], "sha256": "0474bad049ed29e647cfa99cb4b6778538ba44e48957372f4029e575b4e00fe0", "kind": "drawing", "alt": "Left, a sodium atom with the shells 2, 8, 1. Right, the sodium ion with 2, 8 and one electron far away. Between them lies a bill: one electron, 5.139 electronvolts, to pay before it goes. Under it stands: a full shell pays nothing."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-misconception-wants-eight", "source": "figs/S13/s13-06-misconception-wants-eight.py", "function": "bill", "labels": ["fig:tea-misconception-wants-eight"], "sha256": "ec80f1d7f79ab8dd97ee2108176daef37f99402ac4857a738ab5535d5f483148", "kind": "drawing", "alt": "Left, a sodium atom with the shells 2, 8, 1. Right, the sodium ion with 2, 8 and one electron far away. Between them lies a bill: one electron, 5.139 electronvolts, to pay before it goes. Under it stands: a full shell pays nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

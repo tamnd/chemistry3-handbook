@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure s13-06-neon-to-sodium from figs/S13/s13-06-neon-to-sodium.py, function ne_na; fig:tea-neon-to-sodium -->
-<metadata id="m3-figure">{"name": "s13-06-neon-to-sodium", "source": "figs/S13/s13-06-neon-to-sodium.py", "function": "ne_na", "labels": ["fig:tea-neon-to-sodium"], "sha256": "d5505994d538fa5999ff28b9006bf12dcde3b4478607b159f3a6990b4ca85039", "kind": "drawing", "alt": "Left, neon: a nucleus with 10 plus, a ring with 2 and a ring with 8 electrons, first price 21.6 electronvolts. Right, sodium: a nucleus with 11 plus, the same two rings, and one new electron on a third ring, first price 5.14 electronvolts. The new electron is farther out, and ten electrons stand between."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-neon-to-sodium", "source": "figs/S13/s13-06-neon-to-sodium.py", "function": "ne_na", "labels": ["fig:tea-neon-to-sodium"], "sha256": "ef85921ebe5cd0cde164d2a5690f2efe79d767eaf14739d47ee839d4cfbd1ef7", "kind": "drawing", "alt": "Left, neon: a nucleus with 10 plus, a ring with 2 and a ring with 8 electrons, first price 21.6 electronvolts. Right, sodium: a nucleus with 11 plus, the same two rings, and one new electron on a third ring, first price 5.14 electronvolts. The new electron is farther out, and ten electrons stand between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

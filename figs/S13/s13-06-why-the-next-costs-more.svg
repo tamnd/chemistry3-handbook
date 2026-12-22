@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s13-06-why-the-next-costs-more from figs/S13/s13-06-why-the-next-costs-more.py, function next_one; fig:tea-why-the-next-costs-more -->
-<metadata id="m3-figure">{"name": "s13-06-why-the-next-costs-more", "source": "figs/S13/s13-06-why-the-next-costs-more.py", "function": "next_one", "labels": ["fig:tea-why-the-next-costs-more"], "sha256": "8237581d3c4ce76d15ed8b6c1ebb427f59dbd59f1150b63e45cbeebde15025d4", "kind": "particles", "alt": "Three pictures side by side. In each one the nucleus has 11 plus and one electron leaves. In the first, ten electrons stay and the charge that is left is plus 1. In the second, nine stay and plus 2 is left. In the third, eight stay and plus 3 is left. The prices are 5.14, 47.3 and 71.6 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-why-the-next-costs-more", "source": "figs/S13/s13-06-why-the-next-costs-more.py", "function": "next_one", "labels": ["fig:tea-why-the-next-costs-more"], "sha256": "705871b4a1a0273c03ad1d5d5641574807abcad22ae4b4d9a1604c5bc6aaa115", "kind": "particles", "alt": "Three pictures side by side. In each one the nucleus has 11 plus and one electron leaves. In the first, ten electrons stay and the charge that is left is plus 1. In the second, nine stay and plus 2 is left. In the third, eight stay and plus 3 is left. The prices are 5.14, 47.3 and 71.6 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

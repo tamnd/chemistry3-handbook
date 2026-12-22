@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-potassium-starts-a-new-one from figs/S13/s13-06-potassium-starts-a-new-one.py, function potassium; fig:tea-potassium-starts-a-new-one -->
-<metadata id="m3-figure">{"name": "s13-06-potassium-starts-a-new-one", "source": "figs/S13/s13-06-potassium-starts-a-new-one.py", "function": "potassium", "labels": ["fig:tea-potassium-starts-a-new-one"], "sha256": "77cc28aac1903d0ea957cc7290a6a48ed799094915d9c866997e848aeb8f73c1", "kind": "graph", "alt": "Bars for the first price of five elements in electronvolts: Li 5.39, Ne 21.6, Na 5.14, Ar 15.8 and K 4.34. Beside potassium a dashed bar with a question mark is a little higher than argon: so high would the price be if the new electron joined the third shell."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-potassium-starts-a-new-one", "source": "figs/S13/s13-06-potassium-starts-a-new-one.py", "function": "potassium", "labels": ["fig:tea-potassium-starts-a-new-one"], "sha256": "8c0e06cff50959444cdb4309cc0e4daba1d68ceb1b8685c920d0844906dc00dd", "kind": "graph", "alt": "Bars for the first price of five elements in electronvolts: Li 5.39, Ne 21.6, Na 5.14, Ar 15.8 and K 4.34. Beside potassium a dashed bar with a question mark is a little higher than argon: so high would the price be if the new electron joined the third shell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

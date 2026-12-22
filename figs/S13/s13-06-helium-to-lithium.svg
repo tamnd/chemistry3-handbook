@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-06-helium-to-lithium from figs/S13/s13-06-helium-to-lithium.py, function he_li; fig:tea-helium-to-lithium -->
-<metadata id="m3-figure">{"name": "s13-06-helium-to-lithium", "source": "figs/S13/s13-06-helium-to-lithium.py", "function": "he_li", "labels": ["fig:tea-helium-to-lithium"], "sha256": "4f6a88d8859981e499b3c3dbe803837ef6984061a5feb8d4e25fdaa0d7ef099e", "kind": "drawing", "alt": "Left, helium: a nucleus with 2 plus and one ring with 2 electrons, first price 24.6 electronvolts. Right, lithium: a nucleus with 3 plus, the same ring with 2 electrons, and one new electron on a second ring, first price 5.39 electronvolts. The new electron is farther out, and two electrons stand between."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-helium-to-lithium", "source": "figs/S13/s13-06-helium-to-lithium.py", "function": "he_li", "labels": ["fig:tea-helium-to-lithium"], "sha256": "2f270b2d6bddc77c92547053e6009481e98918003c8eecf5cdc0ef40bcaf5c7d", "kind": "drawing", "alt": "Left, helium: a nucleus with 2 plus and one ring with 2 electrons, first price 24.6 electronvolts. Right, lithium: a nucleus with 3 plus, the same ring with 2 electrons, and one new electron on a second ring, first price 5.39 electronvolts. The new electron is farther out, and two electrons stand between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

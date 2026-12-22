@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s13-06-saw-of-36 from figs/S13/s13-06-saw-of-36.py, function saw; fig:tea-saw-of-36 -->
-<metadata id="m3-figure">{"name": "s13-06-saw-of-36", "source": "figs/S13/s13-06-saw-of-36.py", "function": "saw", "labels": ["fig:tea-saw-of-36"], "sha256": "170f1b70973d5c823c5f9279c8a56f1391a70f705c6d5a4c2aebf759c63c1cc9", "kind": "graph", "alt": "The price of the first electron against the proton number from 1 to 36. The line goes up and falls again like a saw. It falls from 24.6 at helium to 5.4 at lithium, climbs to 21.6 at neon, falls to 5.1 at sodium, climbs to 15.8 at argon and falls to 4.3 at potassium. After that it stays low for ten elements and climbs to 14.0 at krypton."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-saw-of-36", "source": "figs/S13/s13-06-saw-of-36.py", "function": "saw", "labels": ["fig:tea-saw-of-36"], "sha256": "c772bf56feedf3c64dd666c68619ffd71f570e6ebe96c62e0a4735428d369edb", "kind": "graph", "alt": "The price of the first electron against the proton number from 1 to 36. The line goes up and falls again like a saw. It falls from 24.6 at helium to 5.4 at lithium, climbs to 21.6 at neon, falls to 5.1 at sodium, climbs to 15.8 at argon and falls to 4.3 at potassium. After that it stays low for ten elements and climbs to 14.0 at krypton."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

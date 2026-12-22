@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-problem-two-strangers from figs/S13/s13-06-problem-two-strangers.py, function two; fig:tea-problem-two-strangers -->
-<metadata id="m3-figure">{"name": "s13-06-problem-two-strangers", "source": "figs/S13/s13-06-problem-two-strangers.py", "function": "two", "labels": ["fig:tea-problem-two-strangers"], "sha256": "00b1806ef7df875744986da73943c3e0ee5b3b919009c4fed5efcfa55eecefe3", "kind": "graph", "alt": "Two graphs. Atom A has the prices 10.5, 19.8, 30.2, 51.4, 65.0, 220 and 264 electronvolts. Atom B has the prices 8.30, 25.2, 37.9, 25.9 and 340 electronvolts. The bars have the heights of these numbers."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-problem-two-strangers", "source": "figs/S13/s13-06-problem-two-strangers.py", "function": "two", "labels": ["fig:tea-problem-two-strangers"], "sha256": "96b5cfcda30449d7b616b43328fc76e9efcb7ba2c70d387fcd4ec078b51877bb", "kind": "graph", "alt": "Two graphs. Atom A has the prices 10.5, 19.8, 30.2, 51.4, 65.0, 220 and 264 electronvolts. Atom B has the prices 8.30, 25.2, 37.9, 25.9 and 340 electronvolts. The bars have the heights of these numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

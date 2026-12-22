@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure s13-06-price-tag from figs/S13/s13-06-price-tag.py, function tag; fig:tea-price-tag -->
-<metadata id="m3-figure">{"name": "s13-06-price-tag", "source": "figs/S13/s13-06-price-tag.py", "function": "tag", "labels": ["fig:tea-price-tag"], "sha256": "95831a8b2303d709333db62489706910b6b216c64cbc83038f0f8b324f571057", "kind": "drawing", "alt": "On the left a sodium atom: a nucleus with 11 plus and ten electrons around it. A dashed ring marks the place of the eleventh electron. A long arrow leads from there to an electron on the far right. A price tag hangs on the arrow and says 5.139 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-price-tag", "source": "figs/S13/s13-06-price-tag.py", "function": "tag", "labels": ["fig:tea-price-tag"], "sha256": "bc50469137fa5b55a2d3460f09a380c35a56d3aa1d1cb027fbae0bfb0f7f0d50", "kind": "drawing", "alt": "On the left a sodium atom: a nucleus with 11 plus and ten electrons around it. A dashed ring marks the place of the eleventh electron. A long arrow leads from there to an electron on the far right. A price tag hangs on the arrow and says 5.139 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

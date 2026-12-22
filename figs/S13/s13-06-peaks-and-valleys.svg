@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s13-06-peaks-and-valleys from figs/S13/s13-06-peaks-and-valleys.py, function tops; fig:tea-peaks-and-valleys -->
-<metadata id="m3-figure">{"name": "s13-06-peaks-and-valleys", "source": "figs/S13/s13-06-peaks-and-valleys.py", "function": "tops", "labels": ["fig:tea-peaks-and-valleys"], "sha256": "4189b031cf5c898b29684ca303c0b58d5388cbbe1f7a34e29f3bfa78c595d36a", "kind": "graph", "alt": "The saw of the first prices with its tops and valleys marked. The tops are helium, neon, argon and krypton, with the proton numbers 2, 10, 18 and 36. The valleys right after them are lithium, sodium and potassium. From top to top it is 8, 8 and 18 steps. Bands of two shades show where each new shell begins."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-peaks-and-valleys", "source": "figs/S13/s13-06-peaks-and-valleys.py", "function": "tops", "labels": ["fig:tea-peaks-and-valleys"], "sha256": "0d2ee42a1717f45156f273a432f748cc7b085bf36ddb1d97a6fbfe4bb33173af", "kind": "graph", "alt": "The saw of the first prices with its tops and valleys marked. The tops are helium, neon, argon and krypton, with the proton numbers 2, 10, 18 and 36. The valleys right after them are lithium, sodium and potassium. From top to top it is 8, 8 and 18 steps. Bands of two shades show where each new shell begins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

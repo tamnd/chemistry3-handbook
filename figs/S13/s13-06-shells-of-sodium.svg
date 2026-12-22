@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure s13-06-shells-of-sodium from figs/S13/s13-06-shells-of-sodium.py, function rings; fig:tea-shells-of-sodium -->
-<metadata id="m3-figure">{"name": "s13-06-shells-of-sodium", "source": "figs/S13/s13-06-shells-of-sodium.py", "function": "rings", "labels": ["fig:tea-shells-of-sodium"], "sha256": "b9e0128fff05db3ef46bf70778231b02967a08b8ab4b0cb69c95d6b731a03930", "kind": "particles", "alt": "Left, the eleven bars of sodium on a scale of tens, with two fences that leave groups of 1, 8 and 2. Right, a nucleus with 11 plus and three dashed rings around it. The inner ring carries 2 electrons, the middle one 8 and the outer one 1. Under the rings stands: a count, not a path."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-shells-of-sodium", "source": "figs/S13/s13-06-shells-of-sodium.py", "function": "rings", "labels": ["fig:tea-shells-of-sodium"], "sha256": "f9e37f119a435655295cad6db8ef2632cab82d19e1752c45f2d2d11751ea6457", "kind": "particles", "alt": "Left, the eleven bars of sodium on a scale of tens, with two fences that leave groups of 1, 8 and 2. Right, a nucleus with 11 plus and three dashed rings around it. The inner ring carries 2 electrons, the middle one 8 and the outer one 1. Under the rings stands: a count, not a path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

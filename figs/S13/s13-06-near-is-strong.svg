@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-near-is-strong from figs/S13/s13-06-near-is-strong.py, function near; fig:tea-near-is-strong -->
-<metadata id="m3-figure">{"name": "s13-06-near-is-strong", "source": "figs/S13/s13-06-near-is-strong.py", "function": "near", "labels": ["fig:tea-near-is-strong"], "sha256": "c093bb92c5f57c29a55188e36797aa9be88a7c4b226a84b7fed48590ca54b062", "kind": "graph", "alt": "The pull on an electron against its distance from the nucleus. At distance 1 the pull is 1. At distance 2 it is one quarter, at 3 one ninth and at 4 one sixteenth. Under the axis electrons stand at the four distances from a nucleus."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-near-is-strong", "source": "figs/S13/s13-06-near-is-strong.py", "function": "near", "labels": ["fig:tea-near-is-strong"], "sha256": "ba9861e8945e37d1a1858181e92aef82b4b9879df852d34a406cd8351f205d1e", "kind": "graph", "alt": "The pull on an electron against its distance from the nucleus. At distance 1 the pull is 1. At distance 2 it is one quarter, at 3 one ninth and at 4 one sixteenth. Under the axis electrons stand at the four distances from a nucleus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

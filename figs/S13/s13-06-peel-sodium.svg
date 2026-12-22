@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-peel-sodium from figs/S13/s13-06-peel-sodium.py, function peel; fig:tea-peel-sodium -->
-<metadata id="m3-figure">{"name": "s13-06-peel-sodium", "source": "figs/S13/s13-06-peel-sodium.py", "function": "peel", "labels": ["fig:tea-peel-sodium"], "sha256": "1f0931c3f6380461c33786c63c5a760dfc3037a074e4565b2e4006d609311a04", "kind": "drawing", "alt": "On the left a nucleus with 11 plus and eight electrons around it. The ion has the charge 3 plus. In the middle lie the three electrons that were taken. On the right stand three bars for their prices: 5.14, 47.3 and 71.6 electronvolts. A dashed place waits for the fourth price."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-peel-sodium", "source": "figs/S13/s13-06-peel-sodium.py", "function": "peel", "labels": ["fig:tea-peel-sodium"], "sha256": "20d0eba77dc54118accd3b37b81dc49851ddb830cc530171147e3b975210ee78", "kind": "drawing", "alt": "On the left a nucleus with 11 plus and eight electrons around it. The ion has the charge 3 plus. In the middle lie the three electrons that were taken. On the right stand three bars for their prices: 5.14, 47.3 and 71.6 electronvolts. A dashed place waits for the fourth price."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

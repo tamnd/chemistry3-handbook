@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-06-lab-nine-strangers-graph from figs/S13/s13-06-lab-nine-strangers-graph.py, function two; fig:tea-lab-nine-strangers-graph -->
-<metadata id="m3-figure">{"name": "s13-06-lab-nine-strangers-graph", "source": "figs/S13/s13-06-lab-nine-strangers-graph.py", "function": "two", "labels": ["fig:tea-lab-nine-strangers-graph"], "sha256": "d568b25b6335fa78af7c1dba93d81c0799074dd3c21193ca3de1a961147c0891", "kind": "graph", "alt": "Two graphs with eight bars each, on the same scale. Strip 7 goes from 5.14 to 264 electronvolts and strip 2 from 4.34 to 155. In both a fence stands after the first bar. Each bar of strip 2 is lower than the same bar of strip 7."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-lab-nine-strangers-graph", "source": "figs/S13/s13-06-lab-nine-strangers-graph.py", "function": "two", "labels": ["fig:tea-lab-nine-strangers-graph"], "sha256": "2b5a1546a898aa16bff7882c6cbb7c569337a829edf7375c79558645ce39e21f", "kind": "graph", "alt": "Two graphs with eight bars each, on the same scale. Strip 7 goes from 5.14 to 264 electronvolts and strip 2 from 4.34 to 155. In both a fence stands after the first bar. Each bar of strip 2 is lower than the same bar of strip 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

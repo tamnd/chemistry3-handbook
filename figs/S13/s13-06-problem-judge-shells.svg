@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s13-06-problem-judge-shells from figs/S13/s13-06-problem-judge-shells.py, function judge; fig:tea-problem-judge-shells -->
-<metadata id="m3-figure">{"name": "s13-06-problem-judge-shells", "source": "figs/S13/s13-06-problem-judge-shells.py", "function": "judge", "labels": ["fig:tea-problem-judge-shells"], "sha256": "742b4f55364d2d005c89f98f3cdb44491f935281ee932179610b680fbc24895f", "kind": "particles", "alt": "Three drawings with dashed rings around a nucleus with 16 plus. Drawing A has 2, 8 and 6 electrons from the inside to the outside. Drawing B has 2, 6 and 8. Drawing C has 2, 8 and 8."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-problem-judge-shells", "source": "figs/S13/s13-06-problem-judge-shells.py", "function": "judge", "labels": ["fig:tea-problem-judge-shells"], "sha256": "d4586e015c22aae4b1f0a2339adb703ff8e0a819bfe98ff0de18b0d3ef241657", "kind": "particles", "alt": "Three drawings with dashed rings around a nucleus with 16 plus. Drawing A has 2, 8 and 6 electrons from the inside to the outside. Drawing B has 2, 6 and 8. Drawing C has 2, 8 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

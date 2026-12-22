@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure s13-06-sodium-prices-tens from figs/S13/s13-06-sodium-prices-tens.py, function tens; fig:tea-sodium-prices-tens -->
-<metadata id="m3-figure">{"name": "s13-06-sodium-prices-tens", "source": "figs/S13/s13-06-sodium-prices-tens.py", "function": "tens", "labels": ["fig:tea-sodium-prices-tens"], "sha256": "f3b54eb2f9613c0b9dbd36bcebad602578de2852fec18954729205b76cc70d11", "kind": "graph", "alt": "The eleven prices of sodium as points on a scale where each step upward is ten times as much: 1, 10, 100, 1000 electronvolts. The first point lies at 5. A leap leads to 47, and eight points climb slowly to 300. A second leap leads to the last two at 1465 and 1649."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-sodium-prices-tens", "source": "figs/S13/s13-06-sodium-prices-tens.py", "function": "tens", "labels": ["fig:tea-sodium-prices-tens"], "sha256": "03723fe72f17c83723bc33d982a8a98bf07eac89112a9937d22faf8367b5c301", "kind": "graph", "alt": "The eleven prices of sodium as points on a scale where each step upward is ten times as much: 1, 10, 100, 1000 electronvolts. The first point lies at 5. A leap leads to 47, and eight points climb slowly to 300. A second leap leads to the last two at 1465 and 1649."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

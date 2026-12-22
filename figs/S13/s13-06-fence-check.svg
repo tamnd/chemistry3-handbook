@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-06-fence-check from figs/S13/s13-06-fence-check.py, function check; fig:tea-fence-check -->
-<metadata id="m3-figure">{"name": "s13-06-fence-check", "source": "figs/S13/s13-06-fence-check.py", "function": "check", "labels": ["fig:tea-fence-check"], "sha256": "c1e0ace6283313929c747c220a71ac3f4ace233000f300700b558ae5e1c3bafa", "kind": "graph", "alt": "Seven bars for all the prices of an atom without a name, in electronvolts: 14.5, 29.6, 47.4, 77.5, 97.9, 552 and 667. There is no fence in the picture."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-fence-check", "source": "figs/S13/s13-06-fence-check.py", "function": "check", "labels": ["fig:tea-fence-check"], "sha256": "e6cf01360fb30ac0e7c2aa0aeced162a64908f0778994177a18e5ddec9ce65ac", "kind": "graph", "alt": "Seven bars for all the prices of an atom without a name, in electronvolts: 14.5, 29.6, 47.4, 77.5, 97.9, 552 and 667. There is no fence in the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

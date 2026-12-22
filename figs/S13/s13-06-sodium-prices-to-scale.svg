@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s13-06-sodium-prices-to-scale from figs/S13/s13-06-sodium-prices-to-scale.py, function scale; fig:tea-sodium-prices-to-scale -->
-<metadata id="m3-figure">{"name": "s13-06-sodium-prices-to-scale", "source": "figs/S13/s13-06-sodium-prices-to-scale.py", "function": "scale", "labels": ["fig:tea-sodium-prices-to-scale"], "sha256": "7082f9a46ea3a3d163afd4e43fcf893c967ab9ce9f3c3fe62d1430252255a3d2", "kind": "graph", "alt": "The eleven prices of sodium as bars on an even scale, in electronvolts: 5.14, then 47.3, 71.6, 98.9, 138, 172, 209, 264 and 300, and at the end 1465 and 1649. The first bar is only a line on the ground."}</metadata>
+<metadata id="m3-figure">{"name": "s13-06-sodium-prices-to-scale", "source": "figs/S13/s13-06-sodium-prices-to-scale.py", "function": "scale", "labels": ["fig:tea-sodium-prices-to-scale"], "sha256": "dc1c815cf05c595b6c63179aa790cc5953b34b69d2b05b6bc73b6074b7d79489", "kind": "graph", "alt": "The eleven prices of sodium as bars on an even scale, in electronvolts: 5.14, then 47.3, 71.6, 98.9, 138, 172, 209, 264 and 300, and at the end 1465 and 1649. The first bar is only a line on the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
