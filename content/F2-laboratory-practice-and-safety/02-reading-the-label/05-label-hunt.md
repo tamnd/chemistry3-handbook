@@ -19,7 +19,7 @@ This is a lab for the eyes. Ten products stay closed and stay where they are, an
 - **Nothing is opened.** Nobody unscrews a lid, sprays, pours, smells or tastes. If a label can only be read by opening the product, leave it out.
 - **Nothing is put together.** Each product stays in its own place. You look at one, and then you go to the next. Two cleaning products never meet, and above all bleach never meets an acid or ammonia.
 - **An adult is beside you the whole time,** and looks into the cupboard first. When the text is on the back, the adult turns that one product, closed and upright, on its place.
-- **Leave out:** a bottle that leaks or is sticky, one that is swollen or dented, and one with no label. Do not touch it. Step back and tell the adult, who closes the cupboard and opens a window if something leaks.
+- **Leave out:** a bottle that leaks or is sticky, one that is swollen or dented, and one with no label. Do not touch it. Step back and tell the adult, who closes the cupboard and opens a window. If there is a strong smell, or if it stings in the nose or the eyes, leave everything as it is, go out into fresh air together, and call.
 - **Wear:** safety glasses at the cupboard, you and the adult. Nothing should splash, but a bottle can fall and break.
 - **For small children:** they stay out of the room while the cupboard is open. Close it after each look, and also when somebody calls you away.
 - **Throw away:** nothing. An empty or old product is not part of this lab, and its label says where it goes. Wash your hands with soap at the end.
