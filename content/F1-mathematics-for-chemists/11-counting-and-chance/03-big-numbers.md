@@ -50,7 +50,7 @@ Air at 25 °C and 1 bar, cut into 16 cubes with an edge of 10 nm. The numbers ar
 
 Nobody would say that all cubes have the same pressure. Yet they are pieces of one calm gas. Where does the calm begin? Use @eq:cha-relative.
 
-| Edge of the cube | Molecules | Share of the spread |
+| Edge of the cube | Molecules | Spread as a share |
 | :-- | --: | --: |
 | 10 nm | 24 | 20 % |
 | 100 nm | 24,000 | 0.6 % |
@@ -87,11 +87,13 @@ Ten heads at the start, and then what is expected. (a) The surplus of heads over
 
 Could all the air of this room go to the other half, and leave you with nothing? You know the count from @fig:why-four-particles. One molecule is on the left side with the chance ½. For $N$ of them, which do not care about each other, it is $(\tfrac12)^N$.
 
+@fig:cha-half-empty-room has three such boxes.
+
 ::: figure fig:cha-half-empty-room {fig=f1-11-half-empty-room width=1}
 Molecules in a box, simulated with the seed 6, and the chance that all of them are in the left half at one moment.
 :::
 
-@fig:cha-half-empty-room has three boxes. With 20 molecules it is one in a million. If the arrangement changed a thousand million times in a second, you would see it a thousand times in a second. With 100 molecules it is one in $1.3\times10^{30}$, and at the same speed you would wait for $4\times10^{13}$ years. So the empty half is lost somewhere between 20 molecules and 100. A litre of air has $2.4\times10^{22}$.
+With 20 molecules it is one in a million. If the arrangement changed a thousand million times in a second, you would see it a thousand times in a second. With 100 molecules it is one in $1.3\times10^{30}$, and at the same speed you would wait for $4\times10^{13}$ years. So the empty half is lost somewhere between 20 molecules and 100. A litre of air has $2.4\times10^{22}$.
 
 Molecules do not fill the empty half *because* it is empty. No molecule knows that there is a free place. They move as they move, and nearly all the ways to be in the box are spread over both halves.
 

@@ -10,7 +10,7 @@ The two carvones in three views. The dashed line between the models is a mirror 
 
 Is that a real difference, or can you turn one model until it looks like the other? Try it with your eyes in @fig:han-pair. The two models stand face to face with a mirror between them. Take the right one and turn it round, so that its oxygen atom points to the right like that of the left one. Now what was in front is behind. One thing or another is always wrong.
 
-::: figure fig:han-pair {fig=f4-11-carvone-pair width=0.85}
+::: figure fig:han-pair {fig=f4-11-carvone-pair width=0.85 interactive=carvone-pair}
 (*R*)-Carvone and its mirror image, (*S*)-carvone. The oxygen atom is red and the hydrogen atoms are white.
 :::
 
@@ -20,7 +20,7 @@ A smaller model shows it better. @fig:han-overlay takes the clay model of Chapte
 A model and its mirror image. In the last picture the balls of the mirror image are the small ones.
 :::
 
-A thing like this is called *chiral*: it does not match its mirror image. The home of this word is Chapter 6 of O1, which tells where the hands of molecules come from and what a reaction does to them. In this chapter we want to give each hand its name.
+A thing like this is called *chiral*: it does not match its mirror image. You met the word in Chapter 6. Volume O1, Chapter 6, tells where the hands of molecules come from and what a reaction does to them. In this chapter we want to give each hand its name.
 
 You know many chiral things. A glove is one, and so is a screw, as @fig:han-daily shows. Look at the thread of the first screw: on the side that you see, it rises to the right. In the mirror it rises to the left, and no turn of the screw changes that. A nail has no thread and no hand. The mirror image of a cup has its handle on the other side. Turn it round, and it is the same cup.
 

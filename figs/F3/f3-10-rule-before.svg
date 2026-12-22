@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="201.61pt" viewBox="0 0 377.76 201.61">
 <!-- figure f3-10-rule-before from figs/F3/f3-10-rule-before.py, function rule_before; fig:odd-rule-before -->
-<metadata id="m3-figure">{"name": "f3-10-rule-before", "source": "figs/F3/f3-10-rule-before.py", "function": "rule_before", "labels": ["fig:odd-rule-before"], "sha256": "a53125913331489ecf5aa5d0fcd4e4575422cc5132b41b371a02ed66f9e938c4", "kind": "drawing", "alt": "Two pages with the same six volumes: 24.15, 24.20, 24.60, 24.10, 24.15 and 24.35 millilitres. Runs 3 and 5 had a bubble. On the left page the rule stands at the top: a run with a bubble does not count. Runs 3 and 5 are struck out. On the right page there is no rule. Only run 3, with 24.60, is struck out."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-rule-before", "source": "figs/F3/f3-10-rule-before.py", "function": "rule_before", "labels": ["fig:odd-rule-before"], "sha256": "7e545ac7c3791267211410bf46fb232dd054910696ea06d00cac2999936a756b", "kind": "drawing", "alt": "Two pages with the same six volumes: 24.15, 24.20, 24.60, 24.10, 24.15 and 24.35 millilitres. Runs 3 and 5 had a bubble. On the left page the rule stands at the top: a run with a bubble does not count. Runs 3 and 5 are struck out. On the right page there is no rule. Only run 3, with 24.60, is struck out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

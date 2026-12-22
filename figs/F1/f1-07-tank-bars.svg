@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.3pt" viewBox="0 0 378.1 137.3">
 <!-- figure f1-07-tank-bars from figs/F1/f1-07-tank-bars.py, function tank_bars; fig:req-tank-bars -->
-<metadata id="m3-figure">{"name": "f1-07-tank-bars", "source": "figs/F1/f1-07-tank-bars.py", "function": "tank_bars", "labels": ["fig:req-tank-bars"], "sha256": "20acdd9f58696d111a754512b80af8ae2e82c52ba964bd0e9716f2504f33d359", "kind": "graph", "alt": "Three groups of bars in moles per minute. In each group 2.5 comes in. At the start nothing goes out or is used and 2.5 stays in the tank. After 10 minutes 0.79 goes out, 0.79 is used and 0.92 stays. At rest 1.25 goes out, 1.25 is used and nothing stays."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-tank-bars", "source": "figs/F1/f1-07-tank-bars.py", "function": "tank_bars", "labels": ["fig:req-tank-bars"], "sha256": "defd7f94f9ba33108ce875f6b0217b5df329906db57538ec1ea1a943e3d33e9d", "kind": "graph", "alt": "Three groups of bars in moles per minute. In each group 2.5 comes in. At the start nothing goes out or is used and 2.5 stays in the tank. After 10 minutes 0.79 goes out, 0.79 is used and 0.92 stays. At rest 1.25 goes out, 1.25 is used and nothing stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

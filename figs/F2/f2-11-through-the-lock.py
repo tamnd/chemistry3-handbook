@@ -10,7 +10,7 @@ STEPS = [("in from the room", AIR, True, False), ("the air is out", FILL["vacuum
 
 
 @figure("f2-11-through-the-lock", size=(FULL, 1.75), kind="drawing",
-        alt="Four pictures of a small room between the outside on the right and the box on the left. 1: the outer door is open, the lock is full of air, and a flask comes in. 2: both doors are closed and the lock is empty. "
+        alt="Four pictures of a small room between the outside on the right and the box on the left. 1: the outer door is open, the lock is full of air, and an open flask comes in. 2: both doors are closed and the lock is empty. "
             "3: both doors are closed and the lock is full of nitrogen. 4: the inner door is open, and the flask goes into the box.")
 def lock(c):
     c.view(0, 13.4, 0, 4.42)
@@ -28,7 +28,7 @@ def lock(c):
             up = 1.4 if is_open else 0.0
             c.rounded_rect(d - 0.09, 1.45 + up, d + 0.09, 3.05 + up, 0.04, fill=tint(STEEL, 0.15), color="ink", width=0.8)
         fx = {0: x + 2.45, 3: x + 0.8}.get(i, x + 1.58)
-        bulb(c, (fx, 2.0), 0.36, "vacuum" if i == 1 else "air" if i == 0 else "gas")
+        bulb(c, (fx, 2.0), 0.36, "vacuum" if i == 1 else "air" if i == 0 else "gas", stopper=False)
         if i in (0, 3):
             c.segment((fx - 0.5, 2.0), (fx - 1.05 if i == 0 else fx - 0.8, 2.0), color="ink", width=1.1, arrow="->")
         c.text((x + 0.02, 4.1), str(i + 1), pos="right", gap=0, color="mutedtext")

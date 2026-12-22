@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.25pt" height="174.31pt" viewBox="0 0 300.25 174.31">
 <!-- figure f3-07-one-digit-or-two from figs/F3/f3-07-one-digit-or-two.py, function one_digit_or_two; fig:rep-one-digit-or-two -->
-<metadata id="m3-figure">{"name": "f3-07-one-digit-or-two", "source": "figs/F3/f3-07-one-digit-or-two.py", "function": "one_digit_or_two", "labels": ["fig:rep-one-digit-or-two"], "sha256": "6d3bd596c3b852412b7f860c1aa7475766f1b0c8e350c97347e1c76cce6e940e", "kind": "graph", "alt": "A graph of how much an uncertainty changes when it is rounded, against the uncertainty from 1 to 10. The line for one digit has teeth: 33 percent near 1.5, 20 near 2.5, 14 near 3.5, and then less and less. The line for the rule stays below 5 percent up to 3 and joins the other one after that."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-one-digit-or-two", "source": "figs/F3/f3-07-one-digit-or-two.py", "function": "one_digit_or_two", "labels": ["fig:rep-one-digit-or-two"], "sha256": "27b525e7700646f1c4824795ebe159868b4757b9d1f518aceaf62d18b803546a", "kind": "graph", "alt": "A graph of how much an uncertainty changes when it is rounded, against the uncertainty from 1 to 10. The line for one digit has teeth: 33 percent near 1.5, 20 near 2.5, 14 near 3.5, and then less and less. The line for the rule stays below 5 percent up to 3 and joins the other one after that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

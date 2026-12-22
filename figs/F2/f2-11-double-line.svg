@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="223.27pt" viewBox="0 0 371.92 223.27">
 <!-- figure f2-11-double-line from figs/F2/f2-11-double-line.py, function line; fig:air-double-line -->
-<metadata id="m3-figure">{"name": "f2-11-double-line", "source": "figs/F2/f2-11-double-line.py", "function": "line", "labels": ["fig:air-double-line"], "sha256": "fde18079b67cf6d0c612e7ac9105456418de436d73a55c9fbece8e55417b4993", "kind": "drawing", "alt": "A double line. On the left a gas bottle (1) feeds the lower of two long tubes (2). The upper tube (3) goes on the right through a cold trap (6) in a vessel to a pump (7). Below the tubes hang three flasks (5), each with one tap (4). The first flask is joined to the gas, the second to nothing, the third to the vacuum. At the left end of the gas tube hangs a bubbler (8), and bubbles leave it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-11-double-line", "source": "figs/F2/f2-11-double-line.py", "function": "line", "labels": ["fig:air-double-line"], "sha256": "dfba888d1c1a1b87b64081c7898d9e05c966e146a7c0ca73611504c3256167c1", "kind": "drawing", "alt": "A double line. On the left a gas bottle (1) feeds the lower of two long tubes (2). The upper tube (3) goes on the right through a cold trap (6) in a vessel to a pump (7). Below the tubes hang three flasks (5), each with one tap (4). The first flask is joined to the gas, the second to nothing, the third to the vacuum. At the left end of the gas tube hangs a bubbler (8), and bubbles leave it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

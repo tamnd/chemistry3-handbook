@@ -40,7 +40,7 @@ The text does not wait for Lean. A section gives each step of a derivation with 
 
 **Mathlib** gives analysis, linear algebra, group representations, combinatorics and probability. chemistry3-lean pins the version that physics3-lean pins, so that a name means the same in the three projects, and the projects change it together. **Physlib** gives units, statistical mechanics and quantum mechanics. It is a Lake package at a fixed commit. A statement that Physlib has is cited, not proved again. Its thermodynamics is still a start, with no laws and no potentials, and it has no amount of substance ready to use, so the mole is the first thing that `Core` adds.
 
-chemistry3-lean depends on these two and on nothing else. A lemma from another library is copied with credit where the licence allows it. "Proved in Lean" is said only after our own build on a server and a look at the axioms.
+chemistry3-lean depends on these two and on nothing else. A lemma from another library is copied with credit where the licence allows it. "Proved in Lean" is said after a build of every file on a clean machine (the CI of GitHub or a server) at the commit of the release, with the look at the axioms.
 
 **Chemistry in Lean before this project.** 01-research-2026.md gives the state with sources: adsorption and gas laws (Bobbin and co-workers, 2024), LeanLJ for the Lennard-Jones potential (2025), LeanBET for the analysis of adsorption data (2026), the Ripple framework for reaction networks (2026) and the FormalChem repository. chemistry3-lean does not copy from a repository without a licence that allows it, it cites what it uses, and it reads a statement before it trusts a count of theorems: a theorem that only gives a name to a number proves nothing about chemistry.
 

@@ -100,7 +100,7 @@ So the high spot has the larger uncertainty and yet the better number: 1.5 perce
 Mixture (b). From (a) you go to more ethyl acetate, and from (c) to less.
 :::
 ::: solution exr:tlc-three-solvents
-The retention factors are 0.10 and 0.15 in (a), 0.35 and 0.60 in (b), 0.85 and 0.90 in (c). The distances are 3 mm, 13 mm and 3 mm. In (a) and in (c) two spots of 2 or 3 mm in width touch, and in (b) there is room between them.
+The retention factors are 0.10 and 0.15 in (a), 0.35 and 0.60 in (b), 0.85 and 0.90 in (c). The distances are 3 mm, 13 mm and 3 mm. In (a) and in (c) two spots of 2 or 3 mm in width touch or nearly touch, and in (b) there is room between them.
 
 In (a) the wall wins. More ethyl acetate brings both spots up. In (c) the liquid wins, and more hexane brings them down. On both sides you move towards (b).
 
