@@ -3,6 +3,7 @@ Part of #N.
 ## Changes
 
 - ...
+- A change note in `changes/`
 
 ## Checks
 

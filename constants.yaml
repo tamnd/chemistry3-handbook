@@ -17,7 +17,7 @@
 #   digits:      the significant digits that \const{key} prints at every level, as 3 for g
 #   note:        a note on the value, as for g, a rounded value and not a measured one
 #
-# The values of CODATA are those of the NIST table of the 2022 adjustment (https://physics.nist.gov/cuu/Constants/Table/allascii.txt), copied with their digits. A new adjustment changes the values here, in one pull request, with a note in the CHANGELOG.
+# The values of CODATA are those of the NIST table of the 2022 adjustment (https://physics.nist.gov/cuu/Constants/Table/allascii.txt), copied with their digits. A new adjustment changes the values here, in one pull request, with a change note.
 #
 # To add a constant: copy an entry, keep the digits of the source, and give the source and the version.
 

@@ -16,8 +16,9 @@
 #   PHYSICS3_ROADMAP  the same for physics3-handbook, at physics3_commit of EDITION
 #   SIMS_CHECK=0    the same as --no-go
 #   GO              the go command (default: go on PATH)
+#   CHANGES_BASE    the commit that the pull request starts from, as origin/main; then the check asks for a change note
 #
-# Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the roadmap (roadmap.yaml is
+# Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the change notes, check the roadmap (roadmap.yaml is
 # current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, run
 # gofmt, go vet and go test in sims/ and examples/, run `chb check`, and on request `chb build --all --draft`.
 set -euo pipefail
@@ -106,6 +107,10 @@ if [ "$chb" = 1 ]; then
 fi
 
 py() { uv run --no-project --python "$python_version" "$@"; }
+
+step "change notes"
+py python tools/test_changes.py
+py python tools/changes.py check ${CHANGES_BASE:+--base "$CHANGES_BASE"}
 
 step "roadmap.yaml is current"
 py --with pyyaml python tools/roadmap_export.py check

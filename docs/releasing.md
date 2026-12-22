@@ -33,7 +33,13 @@ These parts are not there yet. Make them once:
 ## Steps
 
 1. Pick the version. Read the last tag with `git tag --sort=-v:refname | head -1`.
-2. Open a pull request that moves the entries of `## Unreleased` in `CHANGELOG.md` to a new section `## [X.Y.Z] - YYYY-MM-DD`. Name the merged pull requests in words for readers. Merge it.
+2. Make a branch from main, join the change notes, and open a pull request with the result:
+
+   ```sh
+   python tools/changes.py join X.Y.Z
+   ```
+
+   The script writes the section `## [X.Y.Z] - YYYY-MM-DD` at the top of the releases in `CHANGELOG.md`, with one heading for each kind of change, and removes the files of `changes/`. Give another day with `--date YYYY-MM-DD`. Read the section as a reader would, and correct its words in the pull request. A note that is merged to main while the pull request is open stays in `changes/`, and CI asks for it: reset the branch to main and join again, or leave the merge for after the release. Merge the pull request.
 3. When the release needs a new chb, release chemistry3-agent first. Then open a pull request that changes `agent_version` in `EDITION`, with the result of `chb check` against the new pin. Merge it.
 4. On your computer, in a checkout of chemistry3-agent at the tag that `EDITION` pins, run:
 
@@ -46,7 +52,7 @@ These parts are not there yet. Make them once:
 6. Run the same command without `--dry-run`. It uploads the files with `gh release create`. The notes come from the section of `CHANGELOG.md`, the table of the volumes (pages, figures and problems), the written chapters and the open issues with the label `doubt`.
 7. Look at the release page. Check that each file is there and opens.
 
-**Change notes.** In the plan, each pull request adds a small file `changes/<number or branch>.md` and nobody edits `CHANGELOG.md` by hand, so that many writers can work at the same time (D22). `chb release` does not join these files yet. Until it does, the person who releases copies the notes into `CHANGELOG.md` in step 2.
+**Change notes.** Each pull request adds a small file `changes/<number or branch>.md` with one line for each change, and nobody edits `CHANGELOG.md` by hand, so that many writers can work at the same time (D22). [changes/README.md](../changes/README.md) has the form. `tools/changes.py check` runs in CI and fails on a pull request with no note. `chb release` reads only `CHANGELOG.md`, so the notes are joined in step 2, before it runs.
 
 ## Rules
 
