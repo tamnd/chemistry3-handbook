@@ -26,7 +26,7 @@ How small is that? Think of a row of sodium atoms with the radius \qty{166}{pm},
 The atoms of the main groups, true to one another. The numbers are radii in picometres. Groups 3 to 12 are left out. The values of helium and neon are estimates.
 :::
 
-Read this map along each row and down each column. The two walks of @sec:tre-along-or-down are both there. The largest circle of the map is at the lower left, and the smallest are at the upper right.
+Read this map along each row and down each column. The two walks of @sec:tre-along-or-down are both there. The largest circle of the map is at the lower left, and the smallest are at the upper right. Hydrogen stands at the left and is small all the same, because it has only one shell.
 
 If your letter in the Predict was C, you were right. From lithium to fluorine the radius falls from 128 to \qty{57}{pm}, although each atom has one electron more than the one before.
 

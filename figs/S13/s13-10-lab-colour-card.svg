@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.09pt" height="86.47pt" viewBox="0 0 350.09 86.47">
 <!-- figure s13-10-lab-colour-card from figs/S13/s13-10-lab-colour-card.py, function card; fig:tre-lab-colour-card -->
-<metadata id="m3-figure">{"name": "s13-10-lab-colour-card", "source": "figs/S13/s13-10-lab-colour-card.py", "function": "card", "labels": ["fig:tre-lab-colour-card"], "sha256": "8185ec98dc8a2eae7e8a85de04e11d34dbbc9b0cbb6207e03894900991c3a08d", "kind": "drawing", "alt": "Eight coloured fields in a row with the numbers 1 to 8. 1 red, 2 pink, 3 pink-violet, 4 violet, 5 blue, 6 blue-green, 7 green, 8 yellow. An arrow to the left says: more acid. An arrow to the right says: more base."}</metadata>
+<metadata id="m3-figure">{"name": "s13-10-lab-colour-card", "source": "figs/S13/s13-10-lab-colour-card.py", "function": "card", "labels": ["fig:tre-lab-colour-card"], "sha256": "ef3a12ee4a2e315b142bcb8d71885e21cf46ac9c8756836a691f4d52e095cca9", "kind": "drawing", "alt": "Eight coloured fields in a row with the numbers 1 to 8. 1 red, 2 pink, 3 pink-violet, 4 violet, 5 blue, 6 blue-green, 7 green, 8 yellow. Under 4 and 5 stands: water. An arrow from field 3 to the left says: acid. An arrow from field 6 to the right says: base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -104,12 +104,12 @@
 <path fill="#2b6b62" stroke-width="0.996" stroke="#ffffff" stroke-miterlimit="10" d="M 231.76 -46.77 L 272.78 -46.77 L 272.78 -18.57 L 231.76 -18.57 Z M 231.76 -46.77 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
 <path fill="#3c9250" stroke-width="0.996" stroke="#ffffff" stroke-miterlimit="10" d="M 272.78 -46.77 L 313.77 -46.77 L 313.77 -18.57 L 272.78 -18.57 Z M 272.78 -46.77 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
 <path fill="#ddb11e" stroke-width="0.996" stroke="#ffffff" stroke-miterlimit="10" d="M 313.77 -46.77 L 354.79 -46.77 L 354.79 -18.57 L 313.77 -18.57 Z M 313.77 -46.77 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 156.7 -72.4 L 34.08 -72.4 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 113.13 -72.4 L 34.08 -72.4 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
 <path fill="#1f2328" d="M 17.1 74.5 L 19.39 75.34 L 18.62 74.5 L 19.39 73.66 Z M 17.1 74.5 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.84 L 2.15 0 L 1.37 -0.85 Z M 3.68 0 " transform="matrix(-0.994, 0, 0, 0.994, 20.755, 74.497)"/>
 </g>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 223.32 -72.4 L 345.94 -72.4 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 269.44 -72.4 L 345.94 -72.4 " transform="matrix(0.994, 0, 0, -0.994, -15.042, 2.541)"/>
 <path fill="#1f2328" d="M 330.52 74.5 L 328.22 73.66 L 329 74.5 L 328.22 75.34 Z M 330.52 74.5 "/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.68 0 " transform="matrix(0.994, 0, 0, -0.994, 326.863, 74.497)"/>
@@ -222,15 +222,22 @@
 <use xlink:href="#glyph-0-24" x="322.685" y="60.109"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-25" x="149.656" y="76.676"/>
-<use xlink:href="#glyph-0-26" x="153.729" y="76.676"/>
-<use xlink:href="#glyph-0-6" x="157.543" y="76.676"/>
-<use xlink:href="#glyph-0-3" x="159.958" y="76.676"/>
+<use xlink:href="#glyph-0-25" x="105.085" y="76.676"/>
+<use xlink:href="#glyph-0-26" x="109.157" y="76.676"/>
+<use xlink:href="#glyph-0-6" x="112.972" y="76.676"/>
+<use xlink:href="#glyph-0-3" x="115.387" y="76.676"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="182.035" y="76.676"/>
-<use xlink:href="#glyph-0-25" x="186.429" y="76.676"/>
-<use xlink:href="#glyph-0-27" x="190.502" y="76.676"/>
-<use xlink:href="#glyph-0-2" x="193.977" y="76.676"/>
+<use xlink:href="#glyph-0-17" x="229.143" y="76.676"/>
+<use xlink:href="#glyph-0-25" x="233.536" y="76.676"/>
+<use xlink:href="#glyph-0-27" x="237.609" y="76.676"/>
+<use xlink:href="#glyph-0-2" x="241.085" y="76.676"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-24" x="164.147" y="76.676"/>
+<use xlink:href="#glyph-0-25" x="170.804" y="76.676"/>
+<use xlink:href="#glyph-0-14" x="174.877" y="76.676"/>
+<use xlink:href="#glyph-0-2" x="177.693" y="76.676"/>
+<use xlink:href="#glyph-0-1" x="181.676" y="76.676"/>
 </g>
 </svg>

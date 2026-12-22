@@ -36,6 +36,9 @@ say:
   unsure:
     en: "Right, but one of these pairs you cannot know from the three questions: lithium and aluminium. There the table decides."
     vi: "Đúng, nhưng có một cặp mà ba câu hỏi không cho biết được: liti và nhôm. Ở đó bảng số liệu quyết định."
+  almost:
+    en: "Potassium is the largest, that is right. The other two are lithium and aluminium. The three questions cannot order this pair; only the table can, and it says 128 and 121 pm."
+    vi: "Kali lớn nhất, điều đó đúng. Còn lại là liti và nhôm. Ba câu hỏi không xếp được cặp này; chỉ bảng số liệu xếp được, và bảng ghi 128 và 121 pm."
 # By hand: K 203, Na 166, Cl 102; Mg 141, Al 121, S 105; Br 120, Cl 102, F 57; K 203, Li 128, Al 121; Ca 176, Be 96, O 66.
 checks:
   - in: {set: 1, order: 1, look: 0}
@@ -50,5 +53,7 @@ checks:
     out: {pairs: 3, say: right}
   - in: {set: 4, order: 5, look: 1}
     out: {pairs: 3, say: unsure}
+  - in: {set: 4, order: 6, look: 1}
+    out: {pairs: 2, say: almost}
   - in: {set: 5, order: 1, look: 1}
     out: {pairs: 3, say: right}

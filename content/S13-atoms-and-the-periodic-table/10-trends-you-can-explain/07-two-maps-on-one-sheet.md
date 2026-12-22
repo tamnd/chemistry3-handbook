@@ -48,7 +48,7 @@ The 26 elements. On the curve the radius times the price is 1040. The three open
 
 - **The form.** The points follow a curve and no straight line. It falls fast at the left and slowly at the right. Twice the radius means about half the price.
 - **The number.** The products lie between 690 and 1675, and their mean is about 1040. So you can make a guess for any atom of the main groups: divide 1040 by its radius in picometres, and you have its price in electronvolts. For selenium that gives $1040/120 = 8.67$, and measured are 9.75.
-- **The three farthest.** They are argon with 1675, krypton with 1624 and bromine with 1416. All three stand at the end of a row, and all three are too dear for their size.
+- **The three farthest.** They are argon with 1675, krypton with 1624 and bromine with 1416. All three stand at the end of a row or next to it, and all three are too dear for their size.
 - **A reason.** Go along row 3 from sodium to argon. The radius falls from 166 to \qty{106}{pm}, by a factor of 1.57. The price rises from 5.14 to \qty{15.8}{eV}, by a factor of 3.07. So the price gains more from the growing plus than the size does. The product climbs along each row, and at the end of the row it is the largest.
 
 Is the size of argon to blame? It is hardly known, as you saw in @sec:tre-a-map-of-sizes. But its bar is only 10 pm long to each side. That can change the product by a tenth, and argon is too high by more than a half. So no, the reason must be another one.

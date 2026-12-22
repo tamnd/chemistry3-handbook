@@ -2,10 +2,10 @@
 title: Three ideas that break
 ---
 
-You have met the first one at the start of this chapter. All three sound right, and each of them breaks at one number.
+You have met the first one at the start of this chapter. All three sound right, and each of them breaks when you look at what was measured.
 
 ::: misconception mis:tre-more-electrons (More electrons make a larger atom)
-This is the coin of the bet. In @fig:tre-misconception-more-is-larger you see what it foretells for row 2, and what has been measured.
+This is the wrong reason of the bet. In @fig:tre-misconception-more-is-larger you see what it foretells for row 2, and what has been measured.
 
 The idea is not silly, because down a column it gives the right answer. There each step opens a new shell. Along a row it fails each time, as @sec:tre-along-or-down explains. The electrons come with an equal number of plus charges, and these pull the same shell in.
 

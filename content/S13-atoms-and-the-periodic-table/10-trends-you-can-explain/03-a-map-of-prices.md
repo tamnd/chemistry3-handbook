@@ -12,7 +12,7 @@ Chapter 6 has the price of the first electron: the *first ionization energy* $E_
 The first ionization energy, from pale for a low price to dark for a high one. Which corner is the cheap one?
 :::
 
-The dear corner is at the upper right. Helium is at the top of all, with \qty{24.6}{eV}. The cheap corner is at the lower left, where caesium asks for only \qty{3.9}{eV} [@moore1958]. That is about a sixth of the price of helium.
+The dear corner is at the upper right. Helium is at the top of all, with \qty{24.6}{eV}. The cheap corner is at the lower left, where caesium asks for only \qty{3.9}{eV} [@moore1958]. That is about a sixth of the price of helium. Hydrogen stands at the left edge and is dear all the same, with \qty{13.6}{eV}, because its electron is in the first shell with nothing between.
 
 Lay the map of sizes beside this one. The large atoms are cheap, and the small atoms are dear. @fig:tre-opposite-arrows says it with two arrows.
 
@@ -51,10 +51,10 @@ Aluminium has 13 plus charges, and magnesium has 12. A friend says: "So aluminiu
 A piece of metal conducts electricity because some of its electrons can move from atom to atom. That works best when the atoms do not hold their outer electrons tightly. So where in the table do you expect the metals? Think first, and then look at @fig:tre-metal-corner.
 
 ::: figure fig:tre-metal-corner {fig=s13-10-metal-corner width=1}
-The first ionization energies of the main groups, in electronvolts, with the metals marked. The number of each element is on its card.
+The first ionization energies of the main groups, in electronvolts, with the metals marked.
 :::
 
-The metals are in the cheap corner, at the left and at the bottom. In the rows shown here no metal asks for more than \qty{9.3}{eV}. The non-metals are in the dear corner, and none of them asks for less than \qty{9.7}{eV}. Along the border stand silicon, germanium and a few others. They conduct a little, and they are neither one nor the other.
+The metals are in the cheap corner, at the left and at the bottom. In the rows shown here no metal asks for more than \qty{9.3}{eV}. The non-metals are in the dear corner, with hydrogen as the one exception by its place, and none of them asks for less than \qty{9.7}{eV}. Along the border stand silicon, germanium and a few others. They conduct a little, and they are neither one nor the other.
 
 The border is a stair, because the two walks pull against each other. One step to the right makes the electron dearer, and one step down makes it cheaper. So you stay near the border when you go one step right and one step down.
 

@@ -15,7 +15,7 @@ chbFigure("order-the-circles", (function () {
       if (three[0][1] > three[1][1]) n++;
       if (three[1][1] > three[2][1]) n++;
       if (three[0][1] > three[2][1]) n++;
-      return { three: three, pairs: v.look ? n : 0, say: !v.look ? "hidden" : n < 3 ? "wrong" : v.set === 4 ? "unsure" : "right" };
+      return { three: three, pairs: v.look ? n : 0, say: !v.look ? "hidden" : v.set === 4 && v.order === 6 ? "almost" : n < 3 ? "wrong" : v.set === 4 ? "unsure" : "right" };
     },
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", words = vi ? ["lớn nhất", "ở giữa", "nhỏ nhất"] : ["largest", "middle", "smallest"], i, x, ok;

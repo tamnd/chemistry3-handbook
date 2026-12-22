@@ -19,7 +19,7 @@ def arrows(c):
         for i, s in enumerate(names):
             x, y = x0 + w * i, y0 - h * (n - 2)
             c.path([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2), (x - w / 2, y + h / 2)], closed=True, color="muted", width=0.5)
-            c.label((x, y), rf"\mathrm{{{s}}}", pos="center")
+            c.label((x, y), rf"\mathrm{{\vphantom{{Mg}}{s}}}", pos="center")
     c.arrow((x0 + 7 * w, 1.72), (x0 - 0.5, 1.72), color=DOWN, width=2.2)
     c.arrow((1.7, y0 + 0.4), (1.7, 2.2), color=DOWN, width=2.2)
     c.text((x0 + 3.4 * w, 1.25), "larger atom", color=DOWN)

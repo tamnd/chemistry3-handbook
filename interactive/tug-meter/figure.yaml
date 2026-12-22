@@ -41,8 +41,8 @@ say:
     en: "The same plus comes through. The distance decides: {who} is larger."
     vi: "Điện tích lọt qua như nhau. Khoảng cách quyết định: {who} lớn hơn."
   both:
-    en: "Fewer shells and more plus that comes through: two reasons for one answer. {who} is larger."
-    vi: "Ít lớp hơn và điện tích lọt qua nhiều hơn: hai lí do cho một câu trả lời. {who} lớn hơn."
+    en: "The larger atom has more shells, and less plus comes through to its outer electrons: two reasons for one answer. {who} is larger."
+    vi: "Nguyên tử lớn hơn có nhiều lớp hơn, và ít điện tích dương lọt tới electron lớp ngoài hơn: hai lí do cho một câu trả lời. {who} lớn hơn."
   open:
     en: "More shells, but also more plus that comes through. The questions do not decide. The table says: {who} is larger."
     vi: "Nhiều lớp hơn, nhưng điện tích lọt qua cũng nhiều hơn. Ba câu hỏi không quyết định được. Bảng số liệu cho biết: {who} lớn hơn."

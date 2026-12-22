@@ -11,8 +11,8 @@ CARD = ((JUICE[1], "red"), (JUICE[3], "pink"), ("#A8488F", "pink-violet"), ("#6F
 
 
 @figure("s13-10-lab-colour-card", size=(FULL, 1.25), kind="drawing",
-        alt="Eight coloured fields in a row with the numbers 1 to 8. 1 red, 2 pink, 3 pink-violet, 4 violet, 5 blue, 6 blue-green, 7 green, 8 yellow. An arrow to the left "
-            "says: more acid. An arrow to the right says: more base.")
+        alt="Eight coloured fields in a row with the numbers 1 to 8. 1 red, 2 pink, 3 pink-violet, 4 violet, 5 blue, 6 blue-green, 7 green, 8 yellow. Under 4 and 5 stands: "
+            "water. An arrow from field 3 to the left says: acid. An arrow from field 6 to the right says: base.")
 def card(c):
     page(c, FULL, 1.25)
     w = 1.6
@@ -21,7 +21,8 @@ def card(c):
         c.path([(x, 1.35), (x + w, 1.35), (x + w, 2.45), (x, 2.45)], closed=True, color="white", width=1.0, fill=colour)
         c.text((x + w / 2, 2.8), str(i + 1), pos="center")
         c.text((x + w / 2, 1.0), r"\strut " + name, pos="center", size="footnotesize")
-    c.arrow((5.4, 0.35), (0.5, 0.35), color="ink", width=0.9)
-    c.arrow((8.0, 0.35), (12.9, 0.35), color="ink", width=0.9)
-    c.text((5.6, 0.35), r"\strut acid", pos="right")
-    c.text((7.8, 0.35), r"\strut base", pos="left")
+    c.arrow((3.7, 0.35), (0.5, 0.35), color="ink", width=0.9)
+    c.arrow((9.8, 0.35), (12.9, 0.35), color="ink", width=0.9)
+    c.text((3.85, 0.35), r"\strut acid", pos="right")
+    c.text((9.65, 0.35), r"\strut base", pos="left")
+    c.text((0.33 + 4 * w, 0.35), r"\strut water", pos="center")

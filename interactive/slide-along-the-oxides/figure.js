@@ -19,7 +19,7 @@ chbFigure("slide-along-the-oxides", (function () {
       return { outer: v.k, ratio: OXYGEN[v.k - 1][1] / OXYGEN[v.k - 1][0], say: ROW[v.k - 1][4] };
     },
     draw: function (v, m, t) {
-      var out = [], here = ROW[v.k - 1], i, x, vi = t.lang === "vi" ? "vi" : "en";
+      var out = [], here = ROW[v.k - 1], i, n, x, vi = t.lang === "vi" ? "vi" : "en";
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       for (i = 0; i < 7; i++) {
         x = 30 + 50 * i;
@@ -29,7 +29,8 @@ chbFigure("slide-along-the-oxides", (function () {
       x = 50 * v.k;
       out.push('<path d="M' + (x - 7) + " 72 L" + x + " 60 L" + (x + 7) + ' 72 Z" ' + ink("fill", here[1]) + "/>");
       out.push('<path d="M41 122 L99 122 L93 190 L47 190 Z" fill="' + here[3] + '"/>');
-      if (v.k === 3 || v.k === 4) for (i = 0; i < 6; i++) out.push('<circle cx="' + (53 + 7 * i) + '" cy="186" r="3.4" fill="#ffffff" stroke="#6B7280"/>');
+      n = v.k === 2 ? 3 : v.k === 3 || v.k === 4 ? 6 : 0;
+      for (i = 0; i < n; i++) out.push('<circle cx="' + (70 + 7 * (i - (n - 1) / 2)) + '" cy="186" r="3.4" fill="#ffffff" stroke="#6B7280"/>');
       out.push('<path d="M37 92 L47 190 L93 190 L103 92" fill="none" stroke-width="2" ' + ink("stroke", "#374151") + "/>");
       out.push(text("lab", 132, 128, here[2], "start"));
       out.push(text("num", 132, 158, WORDS[vi][here[4]], "start"));

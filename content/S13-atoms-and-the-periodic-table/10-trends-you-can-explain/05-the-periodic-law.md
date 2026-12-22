@@ -14,7 +14,7 @@ When the elements stand in the order of their proton number, their properties co
 
 Think of the days of the week. The date grows from 1 to 31 and never comes back. But Monday comes back. The proton number is the date, and the number of outer electrons is the day of the week. Atoms react with their outer electrons, so elements with the same "day" behave alike.
 
-This picture is wrong about one thing. A week always has seven days, but the rows of the table have 2, 8, 8, 18, 18 and 32 places.
+This picture is wrong about one thing. A week always has seven days, but the rows of the table have 2, 8, 8, 18, 18, 32 and 32 places.
 
 ## From the place to the property, and back {#sec:tre-from-place-to-property}
 
@@ -48,7 +48,7 @@ The radius down two columns. Three steps lead down each column. One of the six s
 
 From aluminium to gallium the radius grows by \qty{1}{pm} only. Potassium is larger than sodium by \qty{37}{pm}. What is different?
 
-Between potassium and gallium stand ten elements more, from scandium to zinc. Their ten electrons go into 3d orbitals, in the shell *under* the outer one. Ten more electrons between, and ten more plus: that should cancel. But 3d electrons are poor at standing between. They leave a part of the ten new plus charges uncovered. So the outer electrons of gallium are pulled harder than you would think, and the atom is small.
+Between calcium and gallium stand ten elements more, from scandium to zinc. Their ten electrons go into 3d orbitals, in the shell *under* the outer one. Ten more electrons between, and ten more plus: that should cancel. But 3d electrons are poor at standing between. They leave a part of the ten new plus charges uncovered. So the outer electrons of gallium are pulled harder than you would think, and the atom is small.
 
 So the three questions still work. The third one only needs a closer look: *how well* do the electrons between do their work? Volume P1 gives that a number.
 
