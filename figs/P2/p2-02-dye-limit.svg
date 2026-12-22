@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.11pt" height="184.98pt" viewBox="0 0 370.11 184.98">
 <!-- figure p2-02-dye-limit from figs/P2/p2-02-dye-limit.py, function dye_limit; fig:sol-dye-limit -->
-<metadata id="m3-figure">{"name": "p2-02-dye-limit", "source": "figs/P2/p2-02-dye-limit.py", "function": "dye_limit", "labels": ["fig:sol-dye-limit"], "sha256": "5f78329b3ce07da558cbceb2633703c3e413aaa841d739d3fb86a20ff5fa26fb", "kind": "graph", "alt": "A graph with a log axis. The number of dye molecules falls on a straight line from 7.6 times ten to the 17 in glass 1 to 0.076 in glass 20. A line where the eye gives up crosses it between glass 3 and glass 4. A line at one molecule crosses it just before glass 19."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-dye-limit", "source": "figs/P2/p2-02-dye-limit.py", "function": "dye_limit", "labels": ["fig:sol-dye-limit"], "sha256": "4641c2f68a61d8ebd622a44273c396de8336ecead7c4b8dd051c6c08bbff6f98", "kind": "graph", "alt": "A graph with a log axis. The number of dye molecules falls on a straight line from 7.6 times ten to the 17 in glass 1 to 0.076 in glass 20. A line where the eye gives up crosses it between glass 3 and glass 4. A line at one molecule crosses it just before glass 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

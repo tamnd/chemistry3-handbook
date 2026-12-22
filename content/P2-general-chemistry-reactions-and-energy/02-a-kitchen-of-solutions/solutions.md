@@ -27,3 +27,11 @@ title: Solutions
 4. Ten, because $2^{10} = 1024$.
 5. Glass 4 and all later ones have too little dye. Glass 3 itself keeps too much. Glasses 1 and 2 are right.
 :::
+
+::: answer chk:what-falls-out
+1. Barium sulfate: $\ce{Ba^2+(aq) + SO4^2-(aq) -> BaSO4(s)}$. Nitrate and potassium are spectators.
+2. Nothing falls out. All four pairs dissolve, so all four ions are spectators, and no equation is left.
+3. Calcium, or magnesium. Both make a carbonate that does not dissolve. Water with much of them is called hard.
+4. Neither. Both have the same amount, and they go one to one, so they run out together.
+5. Two solids fall at the same time, $\ce{BaSO4}$ and $\ce{Mg(OH)2}$. Together they take all four kinds of ions out of the water, and almost nothing is left to carry the current.
+:::

@@ -85,6 +85,22 @@
   kit: none
   home: P2
   sources: [pubchem:73981, chebi:6637, wikidata:Q407548]
+- id: magnesium-ion
+  names:
+    en: magnesium ion
+    iupac: magnesium(2+)
+    vi: ion magnesium
+  formula: Mg^2+
+  kind: ion
+  smiles: "[Mg+2]"
+  inchikey: JLVVSXFLKOJNIY-UHFFFAOYSA-N
+  cas: 22537-22-0
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:888, chebi:18420, wikidata:Q26987404]
 - id: magnesium-oxide
   names:
     en: magnesium oxide

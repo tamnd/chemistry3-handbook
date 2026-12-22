@@ -69,7 +69,7 @@ It is a mean. If a thousand people make the row, about half of them have at leas
 
 ## A drop is not a unit {#sec:sol-a-drop}
 
-"One drop" started this chapter, and it is a poor measure. A drop falls when its weight is more than the surface of the liquid can carry. The surface holds it along a circle, the edge of the tip, and the force is the length of this circle times the surface tension. For water at 25 °C the surface tension is \qty{72.0}{mN/m} and for ethanol \qty{22.0}{mN/m} [@flowers2019, Table 10.3].
+"One drop" started this chapter, and it is a poor measure. A drop falls when its weight is more than the surface of the liquid can carry. The surface holds it along a circle, the edge of the tip, and the force is the length of this circle times the surface tension. For water at 25 °C the surface tension is \qty{72.0}{mN/m} and for ethanol \qty{22.0}{mN/m} [@pubchem2026].
 
 So the same pipette gives small drops of alcohol and large drops of water, and a wide tip gives larger drops than a narrow one, as in @fig:sol-drop-sizes. Count drops only when tip and liquid stay the same. Otherwise use a syringe with a scale.
 

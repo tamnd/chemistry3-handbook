@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="103.3pt" viewBox="0 0 377.96 103.3">
 <!-- figure p2-02-opening from figs/P2/p2-02-opening.py, function opening; fig:sol-opening -->
-<metadata id="m3-figure">{"name": "p2-02-opening", "source": "figs/P2/p2-02-opening.py", "function": "opening", "labels": ["fig:sol-opening"], "sha256": "c0d4601af2bd3193a5ddc457cb83beef444dddc2c0a0487b24b8816007779017", "kind": "drawing", "alt": "Eight glasses in a row. A drop of blue food colour falls into the first glass, which is strongly blue. The second glass is light blue, the third has a trace of blue, and from the fourth glass on the water looks clear. A curved arrow from each glass to the next is marked one tenth."}</metadata>
+<metadata id="m3-figure">{"name": "p2-02-opening", "source": "figs/P2/p2-02-opening.py", "function": "opening", "labels": ["fig:sol-opening"], "sha256": "b3eaafc4a4fd148f5c85a739f959b75738f1dd843376c1118a96a7b008c03d71", "kind": "drawing", "alt": "Eight glasses in a row. A drop of blue food colour falls into the first glass, which is strongly blue. The second glass is light blue, the third has a trace of blue, and from the fourth glass on the water looks clear. A curved arrow from each glass to the next is marked one tenth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
