@@ -10,7 +10,7 @@ Somebody looks at a skeleton and passes on nothing but the formula. How much of 
 
 ::: lab lab:ske-relay (From drawing to formula and back) {kind=home kit=kitchen materials=none}
 
-Take half an hour and two others, if you can find them. With two people the first player is also the judge, and if you are on your own there is a way at the end. You need this page, a sheet of paper to cover it, ten strips of paper, pens, and a clock that shows seconds.
+Take half an hour and two others, if you can find them. With two people the first player is also the judge, and if you are on your own there is a way at the end. You need this page, a sheet of paper to cover it, ten strips of paper, pens, and a clock that shows seconds. Fold a sheet and tear it along the folds, and you have the strips without scissors.
 
 ::: safety
 

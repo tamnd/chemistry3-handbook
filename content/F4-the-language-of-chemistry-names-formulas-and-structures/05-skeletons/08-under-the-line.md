@@ -79,4 +79,4 @@ What did the graph give you that the equation did not? With one look you see tha
 
 - Put $C$ on one axis and $(2C + 2 + N - H - X)/2$ on the other, with the sodium counted as a hydrogen. Who leaves the bottom of the graph now?
 - Draw the line on which cyclohexane, menthol and stearic acid lie. How far is it from the first one, and why can a chain and a ring lie on the same line?
-- Take ten formulas from the labels in your kitchen or your bathroom, from the pages of PubChem. Do they stay below the line?
+- Read ten names of substances on labels in your kitchen or your bathroom, and look up their formulas on the pages of PubChem. Do they stay below the line? You need only the labels, so every packet and bottle stays closed. If you are a child, leave cleaning products and medicines to an adult.
