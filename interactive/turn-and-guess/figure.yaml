@@ -1,0 +1,85 @@
+# P1, chapter 11. Eight molecules without a name: turn one, count, decide, and then look at the answer. The still picture is
+# figs/P1/p1-11-turn-and-guess.py, molecule 1 from three sides.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Molecule", vi: "Phân tử số"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: show
+    label: {en: "Show the answer (0 or 1)", vi: "Hiện câu trả lời (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 88
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 0
+readout:
+  - key: bonds
+    label: {en: "Bonds of the middle atom", vi: "Số liên kết của nguyên tử giữa"}
+    unit: ""
+    digits: 0
+  - key: angle
+    label: {en: "Smallest angle between two bonds", vi: "Góc nhỏ nhất giữa hai liên kết"}
+    unit: "°"
+    digits: 1
+say:
+  hidden:
+    en: "Turn it. How many bonds, how many lone pairs on the middle atom, which shape? Is it polar? Then set the answer to 1."
+    vi: "Hãy xoay. Có mấy liên kết, nguyên tử giữa có mấy cặp electron tự do, hình gì? Có phân cực không? Rồi đặt câu trả lời thành 1."
+  tee:
+    en: "Five groups, two of them lone pairs: the letter T. The arrow of the bond in the middle has no partner across, so it is polar."
+    vi: "Năm nhóm, trong đó hai cặp electron tự do: chữ T. Mũi tên của liên kết giữa không có đối diện, nên phân tử phân cực."
+  twotwo:
+    en: "Four groups, no lone pair: a tetrahedron with two kinds of corners. It is polar from whichever side you look."
+    vi: "Bốn nhóm, không có cặp electron tự do: tứ diện với hai loại đỉnh. Nhìn từ phía nào nó cũng phân cực."
+  square:
+    en: "Six groups, two of them lone pairs, across from each other: a flat square. All arrows cancel, so it is not polar."
+    vi: "Sáu nhóm, trong đó hai cặp electron tự do đối diện nhau: hình vuông phẳng. Mọi mũi tên triệt tiêu, nên không phân cực."
+  pyramid:
+    en: "Four groups, one of them a lone pair: a low pyramid. It has a top and a base, so it is polar."
+    vi: "Bốn nhóm, trong đó một cặp electron tự do: hình tháp thấp. Nó có đỉnh và đáy, nên phân cực."
+  seesaw:
+    en: "Five groups, one of them a lone pair: a seesaw. The lone pair has no partner across, so it is polar."
+    vi: "Năm nhóm, trong đó một cặp electron tự do: hình bập bênh. Cặp electron tự do không có đối diện, nên phân cực."
+  pyramid4:
+    en: "Six groups, one of them a lone pair: a pyramid on a square. It has a top and a base, so it is polar."
+    vi: "Sáu nhóm, trong đó một cặp electron tự do: hình tháp đáy vuông. Nó có đỉnh và đáy, nên phân cực."
+  line:
+    en: "Five groups, three of them lone pairs: a straight line. The two arrows cancel, so it is not polar."
+    vi: "Năm nhóm, trong đó ba cặp electron tự do: một đường thẳng. Hai mũi tên triệt tiêu, nên không phân cực."
+  triangle:
+    en: "Three groups, no lone pair: a flat triangle. Did you give the middle atom a lone pair? It has only three electrons outside. The arrows cancel, so it is not polar."
+    vi: "Ba nhóm, không có cặp electron tự do: tam giác phẳng. Bạn có cho nguyên tử giữa một cặp electron tự do không? Nó chỉ có ba electron lớp ngoài. Các mũi tên triệt tiêu, nên không phân cực."
+# The angles come from a separate program that uses the places of figure.js; they agree with the records to 0.02 degrees.
+checks:
+  - in: {n: 1, show: 0}
+    out: {bonds: 3, angle: 87.49827897641958, say: hidden}
+  - in: {n: 1, show: 1}
+    out: {bonds: 3, angle: 87.49827897641958, say: tee}
+  - in: {n: 2, show: 1}
+    out: {bonds: 4, angle: 108.14591811834468, say: twotwo}
+  - in: {n: 3, show: 1}
+    out: {bonds: 4, angle: 90.0, say: square}
+  - in: {n: 4, show: 1}
+    out: {bonds: 3, angle: 97.68051799803393, say: pyramid}
+  - in: {n: 5, show: 1}
+    out: {bonds: 4, angle: 87.80943252775491, say: seesaw}
+  - in: {n: 6, show: 1}
+    out: {bonds: 5, angle: 84.80030864429483, say: pyramid4}
+  - in: {n: 7, show: 1}
+    out: {bonds: 2, angle: 180.0, say: line}
+  - in: {n: 8, show: 1}
+    out: {bonds: 3, angle: 119.99770312799322, say: triangle}

@@ -16,7 +16,7 @@ You cannot look at methane and see that it is not flat. Chemists knew it long be
 
 Take dichloromethane, $\ce{CH2Cl2}$. If the molecule were a flat cross, its two Cl could stand beside each other or across from each other. These would be two different molecules. They would be two substances, with two boiling points, and you could keep them in two bottles. There is only one. Nobody has ever found a second dichloromethane.
 
-Jacobus van 't Hoff put this kind of argument into a small Dutch pamphlet in September 1874. In a later book he takes this same molecule. In a plane it "ought to offer a case of isomerism", he writes, that is, two substances with one formula. He sees only one way out: the four groups "occupy the angles of a regular tetrahedron" with the carbon in the centre [@vanthoff1891, pages 22 and 23].
+Jacobus van 't Hoff put this kind of argument into a small Dutch pamphlet in September 1874. Two months later J. A. Le Bel printed ideas of the same kind in Paris [@vanthoff1891]. In a later book he takes this same molecule. In a plane it "ought to offer a case of isomerism", he writes, that is, two substances with one formula. He sees only one way out: the four groups "occupy the angles of a regular tetrahedron" with the carbon in the centre [@vanthoff1891, pages 22 and 23].
 
 Look at @fig:sha-not-two-forms and convince yourself. Each flat drawing has its place. But they are two views of *one* molecule. Turn it, and the first becomes the second.
 

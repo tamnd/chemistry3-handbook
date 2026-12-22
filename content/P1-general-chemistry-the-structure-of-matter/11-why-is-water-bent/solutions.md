@@ -31,3 +31,17 @@ title: Solutions
 3. The shape. The four bonds point to the corners of a tetrahedron, and four equal arrows to these corners add up to zero.
 4. No. The sum is zero for two arrows of any length, as long as they are equal and opposite. You need another kind of measurement.
 :::
+
+::: answer chk:forty-molecules
+1. $\ce{SeF6}$: six bonds, no lone pair, six groups, an octahedron, near 90°, and not polar. $\ce{NCl3}$: three bonds and one lone pair, four groups, a low pyramid, below 109.5°, and polar. The size of its dipole moment you cannot tell.
+2. In the one that is not polar, A has no lone pair, and the molecule is a flat triangle like $\ce{BF3}$. In the polar one A has a lone pair (a low pyramid like $\ce{NH3}$) or two of them (a T like $\ce{ClF3}$).
+3. In $\ce{C2H2}$ both halves are alike, so for each arrow there is an equal one against it. In $\ce{HCN}$ the two ends are different, and nothing cancels the sum.
+4. The size. The test asked only for the side of the angle. Nine of the forty angles miss the ideal value by more than 6°.
+:::
+
+::: answer chk:where-the-model-fails
+1. The measured angles come close to 90° and stop there, and the points go on below it. Two p clouds at right angles explain why 90° is special.
+2. The three corners of any triangle add up to 180°. In a ring of three equal sides each corner has 60°, and no push can change that.
+3. $\ce{SiF4}$ and $\ce{SeF6}$. They have no lone pair, and all places are alike. For $\ce{PBr3}$ and $\ce{SbH3}$ the middle atom is in row 3 or lower and has a lone pair, so trust only the shape and the side.
+4. The model gives the right shape of $\ce{H2S}$, bent, and the right side of the angle. It fails for the size. A map without the height of the hills is still good for finding the road. Forget it only when you ask for the height.
+:::
