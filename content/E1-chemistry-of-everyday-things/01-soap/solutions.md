@@ -46,7 +46,7 @@ The second and the fourth are surfactants. The first has no head, and the third 
 :::
 
 ::: solution exr:soa-four-molecules
-1. Dodecane is all tail. It is an oil and goes to the edge of nothing: it makes drops of its own.
+1. Dodecane is all tail. It is an oil, and in water it makes drops of its own.
 2. Dodecyl sulfate has a tail of 12 carbon atoms and a head with a minus. It is a surfactant.
 3. Glycerol has three groups that hold to water, and only three carbon atoms. It is all head, in a way, and it mixes with water in each amount.
 4. The last one has a tail of 16 carbon atoms and a head with a plus. It is a surfactant too. The definition asks for a head that water holds well, and a plus does this as well as a minus. Such molecules are in hair conditioners.

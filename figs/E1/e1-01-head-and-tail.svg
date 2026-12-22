@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure e1-01-head-and-tail from figs/E1/e1-01-head-and-tail.py, function head_and_tail; fig:soa-head-and-tail -->
-<metadata id="m3-figure">{"name": "e1-01-head-and-tail", "source": "figs/E1/e1-01-head-and-tail.py", "function": "head_and_tail", "labels": ["fig:soa-head-and-tail"], "sha256": "e2c0f22af5d54452ca1d9e2fcb9667b35f8b695cdedc1ee42450a36cead88794", "kind": "structure", "alt": "Three rows. Top: the formula of sodium stearate, a zigzag of 17 carbon atoms that ends in a group with two oxygen atoms and a minus, and a sodium ion beside it. Middle: the same with the end marked blue and called head, and the zigzag marked grey and called tail. Bottom: the sign of this volume, a blue ball with a minus and a grey zigzag, with a purple ball for the sodium ion."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-head-and-tail", "source": "figs/E1/e1-01-head-and-tail.py", "function": "head_and_tail", "labels": ["fig:soa-head-and-tail"], "sha256": "e04c79b0bfa9de9a82b814a1829f4e7233148d53b25834af418f5dcf29071274", "kind": "structure", "alt": "Three rows. Top: the formula of sodium stearate, a zigzag of 17 carbon atoms that ends in a group with two oxygen atoms and a minus, and a sodium ion beside it. Middle: the same with the end marked blue and called head, and the zigzag marked grey and called tail. Bottom: the sign of this volume, a blue ball with a minus and a grey zigzag, with a purple ball for the sodium ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

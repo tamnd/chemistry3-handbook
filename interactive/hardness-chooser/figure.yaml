@@ -1,0 +1,44 @@
+# E1, chapter 1. The soap that a volume of hard water takes before a lather stays: two stearate ions for each calcium ion.
+# Molar masses 306.47 g/mol for sodium stearate and 100.09 g/mol for calcium carbonate, as in the chapter. The still picture is
+# figs/E1/e1-01-soap-lost-in-a-basin.py.
+inputs:
+  - key: hard
+    label: {en: "Hardness, mg/L as calcium carbonate", vi: "Độ cứng, mg/L tính theo calcium carbonate"}
+    min: 0
+    max: 400
+    step: 10
+    start: 250
+  - key: litres
+    label: {en: "Water, L", vi: "Nước, L"}
+    min: 1
+    max: 120
+    step: 1
+    start: 5
+readout:
+  - key: soap
+    label: {en: "Soap lost", vi: "Xà phòng bị mất"}
+    unit: "g"
+    digits: 1
+  - key: bars
+    label: {en: "In bars of 100 g", vi: "Tính bằng bánh 100 g"}
+    unit: ""
+    digits: 2
+say:
+  none:
+    en: "No calcium, no scum. Nothing is lost, as in rain water."
+    vi: "Không có calcium, không có cặn. Không mất gì cả, như với nước mưa."
+  little:
+    en: "The water takes less than 10 g of soap. A wash with a bar can still win."
+    vi: "Nước lấy đi chưa tới 10 g xà phòng. Một lần giặt bằng bánh xà phòng vẫn có thể thắng."
+  much:
+    en: "The water takes more than 10 g. You would rub for a long time before a foam stays."
+    vi: "Nước lấy đi hơn 10 g. Bạn phải xát rất lâu thì bọt mới đứng được."
+# By hand: 5 L of 250 mg/L hold 1.25 g, 0.0124888 mol; twice that and 306.47 g/mol give 7.655 g. 120 L of 210 mg/L hold 25.2 g
+# and take 154.3 g, as town B in the lab of the chapter.
+checks:
+  - in: {hard: 250, litres: 5}
+    out: {soap: 7.654860625437106, bars: 0.07654860625437106, say: little}
+  - in: {hard: 210, litres: 120}
+    out: {soap: 154.32199020881207, bars: 1.5432199020881207, say: much}
+  - in: {hard: 0, litres: 5}
+    out: {soap: 0, bars: 0, say: none}

@@ -1,0 +1,42 @@
+# E1, chapter 1. The stearate ion of soap, which turns. The places of the atoms are those of structures/octadecanoate.yaml, a
+# calculated shape with a stretched chain. The still picture is figs/E1/e1-01-soap-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -15
+readout:
+  - key: c
+    label: {en: "Carbon atoms (grey)", vi: "Nguyên tử carbon (xám)"}
+    unit: ""
+    digits: 0
+  - key: h
+    label: {en: "Hydrogen atoms (white)", vi: "Nguyên tử hydrogen (trắng)"}
+    unit: ""
+    digits: 0
+  - key: o
+    label: {en: "Oxygen atoms (red)", vi: "Nguyên tử oxygen (đỏ)"}
+    unit: ""
+    digits: 0
+say:
+  side:
+    en: "From the side: a long tail of carbon with its hydrogens, and a small head with two oxygen atoms. Turn it until you look along the tail."
+    vi: "Nhìn từ bên cạnh: một đuôi carbon dài có hydrogen bám quanh, và một đầu nhỏ với hai nguyên tử oxygen. Hãy xoay cho đến khi nhìn dọc theo đuôi."
+  end:
+    en: "Along the tail: this end is all that one molecule takes of a crowded surface, about 0.2 square nanometres."
+    vi: "Nhìn dọc theo đuôi: một phân tử chỉ chiếm chừng này trên một bề mặt chật kín, khoảng 0.2 nanomét vuông."
+# By hand: C17H35COO- has 17 + 1 = 18 carbon, 35 hydrogen and 2 oxygen atoms. cos 25 degrees is 0.91, cos 90 degrees is 0.
+checks:
+  - in: {turn: -25}
+    out: {c: 18, h: 35, o: 2, say: side}
+  - in: {turn: 90}
+    out: {c: 18, h: 35, o: 2, say: end}

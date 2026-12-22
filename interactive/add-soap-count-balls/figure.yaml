@@ -1,0 +1,38 @@
+# E1, chapter 1. Surfactant goes into water: up to 8.2 thousandths of a mole in a litre all molecules stay single, and each
+# further one goes into a ball. The model is that of two straight lines. The value is that of sodium dodecyl sulfate at 25 °C,
+# data/E1/sds-cmc. One drawn molecule stands for a thousandth of a mole in a litre, and all molecules beyond
+# the 8 single ones are drawn in one ball. The still picture is figs/E1/e1-01-add-soap-count-balls.py.
+inputs:
+  - key: add
+    label: {en: "Surfactant added, thousandths of a mole in a litre", vi: "Lượng chất hoạt động bề mặt thêm vào, phần nghìn mol mỗi lít"}
+    min: 0
+    max: 24
+    step: 1
+    start: 4
+readout:
+  - key: single
+    label: {en: "Single molecules", vi: "Phân tử đơn lẻ"}
+    unit: "mmol/L"
+    digits: 1
+  - key: balls
+    label: {en: "Molecules in balls", vi: "Phân tử nằm trong các quả cầu"}
+    unit: "mmol/L"
+    digits: 1
+say:
+  none:
+    en: "Clean water. Add some surfactant."
+    vi: "Nước sạch. Hãy thêm một ít chất hoạt động bề mặt."
+  few:
+    en: "All molecules are single. No ball yet. Add more."
+    vi: "Mọi phân tử đều đơn lẻ, chưa có quả cầu nào. Hãy thêm nữa."
+  many:
+    en: "The number of single molecules stands still at 8.2. Each further molecule goes into a ball."
+    vi: "Số phân tử đơn lẻ dừng ở 8.2. Mỗi phân tử thêm vào đều đi vào một quả cầu."
+# By hand: 20 - 8.2 = 11.8.
+checks:
+  - in: {add: 0}
+    out: {single: 0, balls: 0, say: none}
+  - in: {add: 8}
+    out: {single: 8, balls: 0, say: few}
+  - in: {add: 20}
+    out: {single: 8.2, balls: 11.8, say: many}

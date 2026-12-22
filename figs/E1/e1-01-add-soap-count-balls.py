@@ -3,7 +3,7 @@
 The model of two straight lines: up to 8.2 thousandths of a mole in a litre each molecule stays single, and above it each further
 one goes into a ball. In the frames one molecule stands for a thousandth of a mole in a litre."""
 
-from _e1 import MINUS, TAIL, page, surfactant, water
+from _e1 import MINUS, page, surfactant, water
 from _e1_01 import STRUT
 from _e1_tails import ball
 
@@ -36,8 +36,7 @@ def add_soap(c):
     c.path([f(0, 0), f(CMC, 0), f(LAST, in_balls(LAST))], color="#B45309", width=1.6, dash="dashed")
     c.text(f(13.2, 9.7), STRUT + "single molecules", color=MINUS)
     c.text(f(14.7, 3.3), STRUT + "in balls", color="#B45309")
-    c.text((6.8, 0.3), STRUT + "surfactant added, in thousandths of a mole in a litre")
-    c.text((0.45, 2.65), STRUT + "in the water", color=TAIL, turn=90)
+    c.text((6.8, 0.3), STRUT + "to the right: surfactant added; up: where it is; both in thousandths of a mole in a litre")
     for x0, amount in zip((0.3, 4.75, 9.2), FRAMES, strict=True):
         water(c, x0, 5.5, x0 + 4.0, 8.65, skin=False)
         n = round(single(amount))

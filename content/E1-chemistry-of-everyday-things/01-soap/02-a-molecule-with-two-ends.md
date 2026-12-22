@@ -64,12 +64,16 @@ $$ 2.0\times10^{19} \times \qty{0.20}{nm^2} = \qty{4.0}{m^2}. $$
 A dinner plate has about 0.10 m² on both sides together. So the surfactant in one drop of dish soap could cover forty plates, one molecule thick. And it covers the 3.4 m² of edge that the fat of the whole dinner makes when it is broken into fine drops (@est:soa-fat-edge).
 :::
 
-So little can do so much because it does not have to be everywhere. It is needed at the edge only, and there it lies one molecule thick.
+So little can do so much because it does not have to be everywhere (@fig:soa-forty-plates). It is needed at the edge only, and there it lies one molecule thick.
+
+::: figure fig:soa-forty-plates {fig=e1-01-forty-plates width=1}
+What the hundredth of a gram of surfactant in one drop could cover, as in @est:soa-one-drop.
+:::
 
 What does the surface gain? The edge of water is now covered with tails, and the water molecules have heads to hold on to. The edge got cheaper. You can measure this as a pull. A water surface pulls at whatever borders on it, and the pull for each metre of border is called the [surface tension]{.idx}. Clean water at 25 °C has 72 millinewtons for a metre. A strip of surface ten centimetres wide then pulls as hard as a weight of 0.73 g. @fig:soa-surface-weakens shows what a surfactant does to the pull.
 
-::: figure fig:soa-surface-weakens {fig=e1-01-surface-weakens width=0.9}
-The pull of a water surface with more and more sodium dodecyl sulfate, a surfactant of many cleaners with a tail of 12 carbons. The points are read from a figure in a collection of the National Bureau of Standards [@mukerjee1971, Figure 6]. The value of clean water is the one at 25 °C [@pubchem2026]. The two lines are drawn through the points by us.
+::: figure fig:soa-surface-weakens {fig=e1-01-surface-weakens width=1}
+The pull of a water surface with more and more sodium dodecyl sulfate, a surfactant of many cleaners with a tail of 12 carbons. The points are read from a figure in a collection of the National Bureau of Standards [@mukerjee1971, Figure 6]. The value of clean water is the one at 25 °C [@pubchem2026]. The two lines are drawn through the points by us, and the dashed part has no points.
 :::
 
 The pull falls from 72 to about 40, and then it stops falling. Something new happens at the bend, and the next section is about it.

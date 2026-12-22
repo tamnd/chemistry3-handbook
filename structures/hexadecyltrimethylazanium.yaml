@@ -1,0 +1,28 @@
+id: hexadecyltrimethylazanium
+name: hexadecyltrimethylazanium ion
+formula: C19H42N
+charge: 1
+smiles: "CCCCCCCCCCCCCCCC[N+](C)(C)C"
+layout:
+  by: hand, a stretched chain with bonds of length 1; atoms and formula read with rdkit 2026.09.3
+  xy:
+    - [-8.011, -0.138]
+    - [-7.145, 0.362]
+    - [-6.279, -0.138]
+    - [-5.413, 0.362]
+    - [-4.547, -0.138]
+    - [-3.681, 0.362]
+    - [-2.815, -0.138]
+    - [-1.949, 0.362]
+    - [-1.083, -0.138]
+    - [-0.217, 0.362]
+    - [0.650, -0.138]
+    - [1.516, 0.362]
+    - [2.382, -0.138]
+    - [3.248, 0.362]
+    - [4.114, -0.138]
+    - [4.980, 0.362]
+    - [5.846, -0.138]
+    - [6.712, 0.362]
+    - [6.346, -1.004]
+    - [5.346, -1.004]
