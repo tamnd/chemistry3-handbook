@@ -80,7 +80,7 @@ $$ D > 2\,\sqrt{2}\,u = 2.83\,u. $$ {#eq:rep-clear}
 
 Neither bar parts at the right place. Between $2u$ and $2.83u$ the thin bars are apart, and still the difference is not clear. Between $2.83u$ and $4u$ the wide bars overlap, and the difference is clear all the same. Only outside these two zones do both rules give the right answer. @fig:rep-bars-overlap has a pair of means in each of the three.
 
-::: figure fig:rep-bars-overlap {fig=f3-07-bars-overlap width=1}
+::: figure fig:rep-bars-overlap {fig=f3-07-bars-overlap interactive=bars-overlap width=1}
 Three pairs of means, at distances of 2.4, 3.4 and 4.4 standard uncertainties. The thick part of a bar is ± $u$ and the thin part is ± $2u$. The words below say whether the difference is clear.
 :::
 
