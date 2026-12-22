@@ -58,7 +58,7 @@ You could test it if you had many bottles in many refrigerators. We have a compu
 Ten thousand simulated bottles. (a) What goes in: three bells. (b) What comes out: a heap that leans to the left and has a long tail to the right. Two thirds of all bottles lie between the dashed lines.
 :::
 
-Put the answers in order and count. One sixth of the bottles last less than 206 days, and one sixth last more than 449 days. The one in the middle has 300 days. So two thirds of them lie between 206 and 449 days. Our rough way gave 202 and 442.
+Put the answers in order and count. One sixth of the bottles last less than 209 days, and one sixth last more than 443 days. The one in the middle has 300 days. So two thirds of them lie between 209 and 443 days. Our rough way gave 202 and 442.
 
 No slope was needed, no square and no rule. Each bottle went through the true formula, however much it bends. If two inputs share a cause, one draw serves for both, and that is all. The price is that you get numbers and no insight. The crowd does not tell you which input rules. The bars do.
 

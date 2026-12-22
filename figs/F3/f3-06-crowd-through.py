@@ -10,8 +10,8 @@ from chb.figlib import physics as ph
 G = Random(1)
 CROWD = [(G.gauss(30, 2), G.gauss(80, 10), G.gauss(5, 2)) for _ in range(10000)]
 OUT = sorted(lasts(*b) for b in CROWD)
-LOW, MIDDLE, HIGH = OUT[1587], OUT[5000], OUT[8413]
-assert f"{LOW:.0f} {MIDDLE:.0f} {HIGH:.0f}" == "206 300 449"
+LOW, MIDDLE, HIGH = OUT[1667], OUT[5000], OUT[8333]
+assert f"{LOW:.0f} {MIDDLE:.0f} {HIGH:.0f}" == "209 300 443"
 
 
 def heap(values, lo, hi, n):
@@ -24,7 +24,7 @@ def heap(values, lo, hi, n):
 
 @figure("f3-06-crowd-through", size=(FULL, 2.7), panels=2, cols=2, aspect="auto", kind="graph",
         alt="Left, three small heaps with the form of a bell: time around 30 days, energy around 80 kilojoules per mole, temperature around 5 degrees. Right, "
-            "one heap of the results with its top near 260 days and a long tail to the right. Dashed lines stand at 206 and 449 days, a full line at 300.")
+            "one heap of the results with its top near 260 days and a long tail to the right. Dashed lines stand at 209 and 443 days, a full line at 300.")
 def crowd_through(cs):
     f = ph.Frame(cs[0], (0, 10), (0, 3.3))
     names = ("days at 25 °C", "energy, in kJ/mol", "temperature, in °C")

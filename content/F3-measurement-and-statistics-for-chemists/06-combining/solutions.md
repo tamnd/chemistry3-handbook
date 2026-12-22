@@ -134,7 +134,7 @@ The two readings in the middle are gone. If $r_1$ is too high, the first volume 
 :::
 
 ::: solution exr:prp-light-that-comes-through
-For $T = 0.90$, $A$ is 0.0458, and the steps are 0.0024 on both sides: 5.3 percent. For $T = 0.37$, $A$ is 0.432 and the steps are 0.0059: 1.4 percent. For $T = 0.02$, $A$ is 1.70. One step is 0.125 and the other is 0.097, so take half of the distance between the ends, 0.111: 6.5 percent. If nearly all the light comes out, $A$ is so small that the step is large beside it. If nearly none comes out, the step is large itself. In between is a wide valley. Make the solution, say, four times weaker, so that a good third of the light comes through. The factor 4 brings a new line of its own into the budget, but a pipette and a flask are much better than 6 percent.
+For $T = 0.90$, $A$ is 0.0458, and the steps are 0.0024 on both sides: 5.3 percent. For $T = 0.37$, $A$ is 0.432 and the steps are 0.0059: 1.4 percent. For $T = 0.02$, $A$ is 1.70. One step is 0.125 and the other is 0.097. They differ by a little more than a fifth, so the honest form is 1.70, between 1.60 and 1.82. For the comparison we take half of the distance between the ends, 0.111: 6.5 percent. If nearly all the light comes out, $A$ is so small that the step is large beside it. If nearly none comes out, the step is large itself. In between is a wide valley. Make the solution, say, four times weaker, so that a good third of the light comes through. The factor 4 brings a new line of its own into the budget, but a pipette and a flask are much better than 6 percent.
 :::
 
 ::: answer exr:prp-which-gas
@@ -186,7 +186,7 @@ Write the square of the uncertainty of the difference. Then ask what one filling
 :::
 
 ::: answer exr:prp-members-that-cannot-be
-The middle one is 6.9 h, and the ends are 4.9 and 11.5 h, close to the 5.0 and 11.6 h of the two steps. These three hardly move. The mean and the standard deviation jump. In four runs of ours the mean was 8.0, 7.2, 16.8 and 6.4 h, and the standard deviation was between 129 and 895 h.
+The middle one is 6.9 h, and the ends are 5.0 and 11.1 h, close to the 5.0 and 11.6 h of the two steps. These three hardly move. The mean and the standard deviation jump. In four runs of ours the mean was 8.0, 7.2, 16.8 and 6.4 h, and the standard deviation was between 129 and 895 h.
 
 The reason is in the bell. Zero is only 2.5 standard uncertainties below the middle, and about 60 of the 10 000 members have a rate below zero. No reaction has such a rate. Others are nearly zero, and their half-life is a year. One such member moves the mean of all. Counting from both ends does not care how far out a member lies.
 

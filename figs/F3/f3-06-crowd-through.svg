@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.47pt" height="191.13pt" viewBox="0 0 376.47 191.13">
 <!-- figure f3-06-crowd-through from figs/F3/f3-06-crowd-through.py, function crowd_through; fig:prp-crowd-through -->
-<metadata id="m3-figure">{"name": "f3-06-crowd-through", "source": "figs/F3/f3-06-crowd-through.py", "function": "crowd_through", "labels": ["fig:prp-crowd-through"], "sha256": "4dda039335e7b96761bbc1a73fac83985b4c30e52d10aa929e2a654ccd33fc4e", "kind": "graph", "alt": "Left, three small heaps with the form of a bell: time around 30 days, energy around 80 kilojoules per mole, temperature around 5 degrees. Right, one heap of the results with its top near 260 days and a long tail to the right. Dashed lines stand at 206 and 449 days, a full line at 300."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-crowd-through", "source": "figs/F3/f3-06-crowd-through.py", "function": "crowd_through", "labels": ["fig:prp-crowd-through"], "sha256": "c9ebb603200a8f45763d851199af4f06264bf687486eb6b0ab078acdad9db02f", "kind": "graph", "alt": "Left, three small heaps with the form of a bell: time around 30 days, energy around 80 kilojoules per mole, temperature around 5 degrees. Right, one heap of the results with its top near 260 days and a long tail to the right. Dashed lines stand at 209 and 443 days, a full line at 300."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -404,9 +404,9 @@
 <path fill="#e6e2ee" stroke-width="0.399" stroke="#5b3e8c" stroke-miterlimit="10" d="M 357.79 -136.66 L 361.03 -136.66 L 361.03 -135.86 L 357.79 -135.86 Z M 357.79 -136.66 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
 <path fill="#e6e2ee" stroke-width="0.399" stroke="#5b3e8c" stroke-miterlimit="10" d="M 361.03 -136.66 L 364.26 -136.66 L 364.26 -136.04 L 361.03 -136.04 Z M 361.03 -136.66 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
 <path fill="#e6e2ee" stroke-width="0.399" stroke="#5b3e8c" stroke-miterlimit="10" d="M 364.26 -136.66 L 367.49 -136.66 L 367.49 -135.86 L 364.26 -135.86 Z M 364.26 -136.66 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
-<path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 239.25 -136.66 L 239.25 -4.9 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
+<path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 239.64 -136.66 L 239.64 -4.9 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
 <path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-miterlimit="10" d="M 254.41 -136.66 L 254.41 -4.9 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
-<path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 278.45 -136.66 L 278.45 -4.9 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
+<path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 277.43 -136.66 L 277.43 -4.9 " transform="matrix(0.995, 0, 0, -0.995, -1.32, 2.227)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="201.786" y="147.39"/>
 </g>
@@ -437,9 +437,9 @@
 <use xlink:href="#glyph-1-0" x="368.193" y="147.39"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-0" x="220.787" y="13.427"/>
-<use xlink:href="#glyph-0-3" x="224.937" y="13.427"/>
-<use xlink:href="#glyph-0-1" x="229.088" y="13.427"/>
+<use xlink:href="#glyph-0-0" x="221.154" y="13.418"/>
+<use xlink:href="#glyph-0-3" x="225.304" y="13.418"/>
+<use xlink:href="#glyph-0-27" x="229.455" y="13.418"/>
 </g>
 <g fill="#b3471b">
 <use xlink:href="#glyph-0-2" x="255.545" y="13.427"/>
@@ -447,9 +447,9 @@
 <use xlink:href="#glyph-0-3" x="263.846" y="13.427"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-4" x="279.502" y="13.418"/>
-<use xlink:href="#glyph-0-4" x="283.653" y="13.418"/>
-<use xlink:href="#glyph-0-27" x="287.803" y="13.418"/>
+<use xlink:href="#glyph-0-4" x="278.458" y="13.427"/>
+<use xlink:href="#glyph-0-4" x="282.609" y="13.427"/>
+<use xlink:href="#glyph-0-2" x="286.759" y="13.427"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="241.844" y="165.83"/>
