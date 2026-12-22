@@ -1,0 +1,12 @@
+key: atkinson2004
+type: article
+authors: [R. Atkinson, D. L. Baulch, R. A. Cox, J. N. Crowley, R. F. Hampson, R. G. Hynes, M. E. Jenkin, M. J. Rossi, J. Troe]
+title: "Evaluated kinetic and photochemical data for atmospheric chemistry: Volume I - gas phase reactions of Ox, HOx, NOx and SOx species"
+journal: Atmospheric Chemistry and Physics
+volume: 4
+number: 6
+year: 2004
+pages: 1461-1738
+doi: 10.5194/acp-4-1461-2004
+open: true
+note: Rate constants of gases, compared and judged by a group of IUPAC. We read the pages on N2O4 (1586 and 1587) and the introduction to the falloff curves.

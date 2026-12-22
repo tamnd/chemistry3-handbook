@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="230.89pt" viewBox="0 0 377.56 230.89">
 <!-- figure p2-06-far-is-not-fast from figs/P2/p2-06-far-is-not-fast.py, function far_is_not_fast; no label -->
-<metadata id="m3-figure">{"name": "p2-06-far-is-not-fast", "source": "figs/P2/p2-06-far-is-not-fast.py", "function": "far_is_not_fast", "labels": [], "sha256": "2fc37c1ce81f85e32584d9a69075aa221edbd29dcc786da048185c33157f3d04", "kind": "graph", "alt": "A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes farthest and takes 440 years."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-far-is-not-fast", "source": "figs/P2/p2-06-far-is-not-fast.py", "function": "far_is_not_fast", "labels": [], "sha256": "82ff714a386bad5c9b449cf0585954eb48ae47ecd9d8a80f33e039b7709d02e7", "kind": "graph", "alt": "A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes farthest and takes 440 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,7 +182,7 @@
 <path fill="none" stroke-width="0.996" stroke="#0f6868" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 233.32 -195.48 L 229.3 -57.43 " transform="matrix(0.999, 0, 0, -0.999, -1.969, 1.556)"/>
 <path fill="#0f6868" d="M 233.67 196.81 C 233.67 195.38 232.51 194.22 231.08 194.22 C 229.65 194.22 228.5 195.38 228.5 196.81 C 228.5 198.24 229.65 199.39 231.08 199.39 C 232.51 199.39 233.67 198.24 233.67 196.81 Z M 233.67 196.81 "/>
 <path fill="#1f2328" d="M 174.1 102.52 C 174.1 101.09 172.94 99.93 171.51 99.93 C 170.08 99.93 168.92 101.09 168.92 102.52 C 168.92 103.95 170.08 105.11 171.51 105.11 C 172.94 105.11 174.1 103.95 174.1 102.52 Z M 174.1 102.52 "/>
-<path fill="#b3471b" d="M 52.35 84.77 C 52.35 83.34 51.19 82.18 49.76 82.18 C 48.33 82.18 47.17 83.34 47.17 84.77 C 47.17 86.2 48.33 87.36 49.76 87.36 C 51.19 87.36 52.35 86.2 52.35 84.77 Z M 52.35 84.77 "/>
+<path fill="#b3471b" d="M 56.77 84.77 C 56.77 83.34 55.61 82.18 54.18 82.18 C 52.75 82.18 51.59 83.34 51.59 84.77 C 51.59 86.2 52.75 87.36 54.18 87.36 C 55.61 87.36 56.77 86.2 56.77 84.77 Z M 56.77 84.77 "/>
 <path fill="#4c7391" d="M 229.65 58.92 C 229.65 57.49 228.49 56.33 227.06 56.33 C 225.63 56.33 224.47 57.49 224.47 58.92 C 224.47 60.35 225.63 61.51 227.06 61.51 C 228.49 61.51 229.65 60.35 229.65 58.92 Z M 229.65 58.92 "/>
 <path fill="#d9730d" d="M 213.43 75.31 C 213.43 73.88 212.27 72.73 210.84 72.73 C 209.41 72.73 208.25 73.88 208.25 75.31 C 208.25 76.74 209.41 77.9 210.84 77.9 C 212.27 77.9 213.43 76.74 213.43 75.31 Z M 213.43 75.31 "/>
 <path fill="#d9730d" d="M 336.22 38 C 336.22 36.57 335.06 35.41 333.63 35.41 C 332.21 35.41 331.05 36.57 331.05 38 C 331.05 39.43 332.21 40.58 333.63 40.58 C 335.06 40.58 336.22 39.43 336.22 38 Z M 336.22 38 "/>
@@ -363,29 +363,29 @@
 <use xlink:href="#glyph-3-1" x="162.579" y="106.38"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-24" x="55.444" y="86.77"/>
+<use xlink:href="#glyph-1-24" x="59.861" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-3-0" x="61.704" y="88.651"/>
+<use xlink:href="#glyph-3-0" x="66.121" y="88.651"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-23" x="64.978" y="86.77"/>
+<use xlink:href="#glyph-1-23" x="69.395" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-3-2" x="71.265" y="88.651"/>
+<use xlink:href="#glyph-3-2" x="75.682" y="88.651"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-2-1" x="77.027" y="86.77"/>
+<use xlink:href="#glyph-2-1" x="81.444" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-18" x="87.683" y="86.77"/>
+<use xlink:href="#glyph-1-18" x="92.099" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-24" x="93.334" y="86.77"/>
-<use xlink:href="#glyph-1-23" x="99.594" y="86.77"/>
+<use xlink:href="#glyph-1-24" x="97.751" y="86.77"/>
+<use xlink:href="#glyph-1-23" x="104.011" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-3-0" x="105.887" y="88.651"/>
+<use xlink:href="#glyph-3-0" x="110.304" y="88.651"/>
 </g>
 <g fill="#4c7391">
 <use xlink:href="#glyph-1-24" x="186.507" y="46.976"/>

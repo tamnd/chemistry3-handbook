@@ -1,0 +1,2 @@
+- Added: Four figures of chapter 6 of P2: three halves of run 26 in equal times, its line of logarithms, the curve of one over the pressure, and the six rate constants of 1921 on one line.
+- Fixed: The half-life of N2O4 in `p2-06-far-is-not-fast` is the one in nitrogen of 1 bar, 7 µs, from the evaluated data of IUPAC.
