@@ -2,7 +2,7 @@
    steps go up to the line at four fifths, and the bottle beside them shows the last day that fits. See figure.yaml. */
 chbFigure("waste-bottle-fills", (function () {
   var W = 400, H = 250, HOT = "#B5441A", WATER = "#3B78A8", INK = "#5A6470";
-  var WORDS = { en: ["L in the bottle", "days", "four fifths"], vi: ["L trong chai", "ngày", "bốn phần năm"] };
+  var WORDS = { en: ["L in the bottle", "days"], vi: ["L trong chai", "ngày"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   /* A round step for the axis of the days: 1, 2, 5, 10, 20 ... with at most eight marks. */

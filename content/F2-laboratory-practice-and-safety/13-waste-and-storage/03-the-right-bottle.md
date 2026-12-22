@@ -16,7 +16,7 @@ Think of the way afterwards first. A company fetches the bottle, and in the end 
 
 Now the student takes the wrong bottle. A little dichloromethane goes into the 2 L of clean solvents, and nothing is to be seen. But nobody can take it out again. From this moment on, all of the 2 L are waste with halogen. It is the bucket of @sec:was-less once more: the smallest part decides for the whole.
 
-And if you do not know where a beaker belongs? Then it belongs nowhere yet. It stays closed or covered in its tray, with its name on it, until the person in charge has decided. A wrong bottle cannot be undone, and a beaker that waits until tomorrow does no harm.
+And if you do not know where a beaker belongs? Then it belongs nowhere yet. It stays in its tray with its name on it, and with a cover if it is quiet, until the person in charge has decided. A wrong bottle cannot be undone, and a beaker that waits until tomorrow does no harm.
 
 ## What must never meet {#sec:was-never-meet}
 
