@@ -139,5 +139,5 @@ In @sec:molar-mass-and-formula two formulas fitted the crystals of Szent-György
 1. Compute the percentages of C, H and O for both. Which element tells the two apart best, and by how much do they differ in it?
 2. A laboratory gives hydrogen as a percentage of the sample, with an error by chance. How small must this error be, so that you can trust the choice? Say what you mean by trust.
 3. In the study of 2022 only 3 of 146 results for hydrogen were off by more than 0.4 percent of the sample [@kuveke2022]. Is that good enough for this question?
-4. You may burn the sample again, ten times. When does this help, and when does it not? What did Szent-Györgyi do instead?
+4. The laboratory may burn the sample again, ten times. When does this help, and when does it not? What did Szent-Györgyi do instead?
 :::
