@@ -1,5 +1,5 @@
 ---
-title: Electrons Weighed by Light
+title: Electrons weighed by light
 ---
 
 <!-- chb:allow W006 the depth of a level is an energy in eV -->
