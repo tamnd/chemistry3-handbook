@@ -161,7 +161,7 @@ The substance that makes chillies hot has the name (6*E*)-*N*-[(4-hydroxy-3-meth
 1. Make a plan first. Write the pieces of the name in the order in which you will draw them.
 2. Draw the skeleton. (The sign 6*E* belongs to Chapter 11. It says that the chain goes on in a zigzag at the double bond.)
 3. Derive the formula from the name and nothing else, step by step, and compare it with your drawing.
-4. What do you see when you cut a chilli, what is there among the cells on the scale of molecules, and what does the skeleton show? Make the three pictures. Which one did the name give you?
+4. What do you see when you cut a chilli, what is there among the cells on the scale of molecules, and what does the skeleton show? Make the three pictures. Which one did the name give you? (Draw the chilli from memory or from a photograph. You need not cut one.)
 :::
 
 ::: exercise exr:grp-two-books {level=3 kind=context}
