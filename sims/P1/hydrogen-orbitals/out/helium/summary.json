@@ -1,0 +1,17 @@
+{
+  "charge": 2,
+  "command": "go run ./P1/hydrogen-orbitals -n 1 -l 0 -m 0 -charge 2 -mass 7294.29954171 -soft 0 -top 4 -points 4000 -dots 1000 -seed 1926 -out DIR",
+  "dots": 1000,
+  "energy_ev": -54.4153,
+  "half_inside_pm": 35.3811,
+  "inside_bohr_radius": 0.76182,
+  "m": 0,
+  "mean_pm": 39.6937,
+  "ninety_inside_pm": 70.4212,
+  "nodes": 0,
+  "nucleus_mass": 7294.29954171,
+  "orbital": "1s",
+  "peak_pm": 26.4624,
+  "seed": 1926,
+  "soft_pm": 0
+}
