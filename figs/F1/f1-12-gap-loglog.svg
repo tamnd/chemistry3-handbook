@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.63pt" height="206.53pt" viewBox="0 0 268.63 206.53">
 <!-- figure f1-12-gap-loglog from figs/F1/f1-12-gap-loglog.py, function gap_loglog; fig:apx-gap-loglog -->
-<metadata id="m3-figure">{"name": "f1-12-gap-loglog", "source": "figs/F1/f1-12-gap-loglog.py", "function": "gap_loglog", "labels": ["fig:apx-gap-loglog"], "sha256": "d414a53f702bf7e9b9a745084937b59b8840a8495a68822bfad094140acbea28", "kind": "graph", "alt": "The gap against the time, both with powers of ten on the axes. From 1 day to 100 days the gap climbs along a straight line from about 0.00001 to 0.1, two steps up for one step to the right. The dashed bound lies on it and passes a little above it at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-gap-loglog", "source": "figs/F1/f1-12-gap-loglog.py", "function": "gap_loglog", "labels": ["fig:apx-gap-loglog"], "sha256": "2fa9dba2c1a590e1e10dcbb191a6ba456afa2c65f89e269464897dd62e6b5f54", "kind": "graph", "alt": "The gap against the time, both with powers of ten on the axes. From 1 day to 100 days the gap climbs along a straight line from about 0.00001 to 0.1, two steps up for one step to the right. The dashed bound lies on it and passes a little above it at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
