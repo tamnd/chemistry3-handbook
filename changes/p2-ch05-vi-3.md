@@ -1,0 +1,2 @@
+- Added: sections 5 and 6 of P2 Chapter 5 in Vietnamese.
+- Fixed: the text for screen readers of the figure with ln K against 1/T in P2 Section 5.5 gave wrong values at the ends of the two lines.
