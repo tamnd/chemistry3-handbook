@@ -71,3 +71,23 @@ func TestRand(t *testing.T) {
 		t.Error("the seed and the run do not fix the numbers")
 	}
 }
+
+// The closed forms for 1, 2, 3 and 4 degrees of freedom, the bell as the limit, and the values of t95 that every table
+// has.
+func TestStudent(t *testing.T) {
+	for x := 0.0; x < 20; x += 0.37 {
+		near(t, "1 degree", Student(x, 1), 2/math.Pi*math.Atan(x), 1e-14)
+		near(t, "2 degrees", Student(x, 2), x/math.Sqrt(2+x*x), 1e-14)
+		near(t, "3 degrees", Student(x, 3), 2/math.Pi*(math.Atan(x/math.Sqrt(3))+math.Sqrt(3)*x/(3+x*x)), 1e-14)
+		near(t, "4 degrees", Student(x, 4), x*(6+x*x)/math.Pow(4+x*x, 1.5), 1e-14)
+	}
+	near(t, "the bell", Student(1.96, 100000), math.Erf(1.96/math.Sqrt2), 1e-5)
+	for free, want := range map[int]float64{1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 9: 2.262, 19: 2.093, 30: 2.042} {
+		near(t, "t95", StudentFactor(0.95, free), want, 0.0006)
+	}
+	for _, bad := range []float64{Student(1, 0), StudentFactor(0, 3), StudentFactor(1, 3), StudentFactor(0.5, 0)} {
+		if !math.IsNaN(bad) {
+			t.Errorf("got %g, want no number", bad)
+		}
+	}
+}
