@@ -90,7 +90,7 @@ And how much does the fast step matter? Compare the time until half of the start
 
 With a ratio of 100 you are 1.4 percent off if you forget the fast step. With a ratio of 10 it is 13 percent, and the time that you give is too short. And with two equal steps no step is *the* slow one, and you may not forget either. In P2 Chapter 6 the slow step got its name, the rate-determining step (@def:fas-rate-determining-step). Here you see how much slower it has to be for the accuracy that you need.
 
-One warning belongs here. All of this holds for steps that go forward only. If B can go back to A, a molecule may have to wait as A many times, and then the mean time is longer than the sum. The constants of the two forward steps no longer tell you which step the product waits for, because the way back counts too. In the example with $\ce{N2O5}$ in @sec:fas-not-the-first the first step runs 1,300 times for each molecule that gets through. The problem @exr:req-way-back works this out.
+One warning belongs here. All of this holds for steps that go forward only. If B can go back to A, a molecule may have to wait as A many times, and then the mean time is longer than the sum. The constants of the two forward steps no longer tell you which step the product waits for, because the way back counts too. In the example with $\ce{N2O5}$ in @sec:fas-not-the-first the first step runs 1,300 times for each molecule that gets through. @exr:req-way-back works this out.
 
 ## A substance that nearly hides {#sec:req-steady}
 

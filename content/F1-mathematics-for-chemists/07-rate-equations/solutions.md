@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:four-wrong-readings
-(a) is wrong. At the top the gain equals the loss, $k_1[\mathrm{A}] = k_2[\mathrm{B}]$, and the amounts are equal only if the constants are. (b) is right. (c) is wrong. C is the same curve for both orders. She has to measure B, or prepare B and watch it by itself. (d) is wrong. At the start B loses nothing, but it gains $k_1[\mathrm{A}]_0$, and at no later time does it rise as fast.
+*(a)* is wrong. At the top the gain equals the loss, $k_1[\mathrm{A}] = k_2[\mathrm{B}]$, and the amounts are equal only if the constants are. (b) is right. (c) is wrong. C is the same curve for both orders. She has to measure B, or prepare B and watch it by itself. (d) is wrong. At the start B loses nothing, but it gains $k_1[\mathrm{A}]_0$, and at no later time does it rise as fast.
 :::
 
 ## Problems
@@ -109,13 +109,13 @@ When clean water comes in, only the supply changes. The new resting value is zer
 :::
 
 ::: answer exr:req-boxes
-(a) Two arrows leave A, one to B and one to C, and $[\mathrm{A}] + [\mathrm{B}] + [\mathrm{C}]$ stays. (b) A → B → C with a third arrow from B back to A, and the same sum stays. (c) One arrow from A to B, and $[\mathrm{A}] + 2[\mathrm{B}]$ stays.
+*(a)* Two arrows leave A, one to B and one to C, and $[\mathrm{A}] + [\mathrm{B}] + [\mathrm{C}]$ stays. (b) A → B → C with a third arrow from B back to A, and the same sum stays. (c) One arrow from A to B, and $[\mathrm{A}] + 2[\mathrm{B}]$ stays.
 :::
 
 ::: solution exr:req-boxes
 Look for the terms that appear twice, with a minus in one line and a plus in another. Each pair is one arrow, from the minus to the plus.
 
-(a) $k_1[\mathrm{A}]$ goes from A to B, and $k_2[\mathrm{A}]$ goes from A to C. These two run side by side and not one after the other. (b) $k_1[\mathrm{A}]$ goes from A to B, $k_\mathrm{r}[\mathrm{B}]$ from B to A and $k_2[\mathrm{B}]$ from B to C. (c) The two terms are not equal. A loses twice what B gains, so two A make one B: 2 A → B. One B holds two units of A and counts twice in the sum, as in @sec:what-never-changes. *Check:* $-k_\mathrm{II}[\mathrm{A}]^2 + 2 \cdot \tfrac12 k_\mathrm{II}[\mathrm{A}]^2 = 0$.
+*(a)* $k_1[\mathrm{A}]$ goes from A to B, and $k_2[\mathrm{A}]$ goes from A to C. These two run side by side and not one after the other. (b) $k_1[\mathrm{A}]$ goes from A to B, $k_\mathrm{r}[\mathrm{B}]$ from B to A and $k_2[\mathrm{B}]$ from B to C. (c) The two terms are not equal. A loses twice what B gains, so two A make one B: 2 A → B. One B holds two units of A and counts twice in the sum, as in @sec:what-never-changes. *Check:* $-k_\mathrm{II}[\mathrm{A}]^2 + 2 \cdot \tfrac12 k_\mathrm{II}[\mathrm{A}]^2 = 0$.
 :::
 
 ::: answer exr:req-ninety
@@ -159,7 +159,7 @@ The friend halves the wrong number. Let him go on: after 115 minutes his tea wou
 :::
 
 ::: answer exr:req-milk
-Milk first gives 58.3 °C after ten minutes, and milk last gives 57.6 °C. Milk of 20 °C makes no difference. If the fuller cup has a smaller $k$, milk first wins more clearly.
+Milk first gives 58.3 °C after ten minutes, and milk last gives 57.6 °C. Milk of 20 °C makes no difference. If the fuller cup has a smaller $k$, milk first wins by a larger margin.
 :::
 
 ::: solution exr:req-milk
@@ -171,7 +171,7 @@ The hot tea loses more heat to the room. But the difference is only 0.6 degrees,
 
 *Milk at room temperature* does something simple to the distance from the room: it multiplies it by $200/240$. The cooling multiplies it by $\mathrm{e}^{-0.30}$. The order of two multiplications does not matter, so both ways give 60.1 °C. The cold milk is different, because it stands 15 degrees *below* the room. If you leave it in the refrigerator until the end, nothing warms it. If it is in the cup, the room does a little of the work.
 
-*The fuller cup.* It holds more, and loses heat through nearly the same surface. If $k$ falls in proportion to the volume, it is $0.030 \times 200/240 = 0.025$ per minute, and milk first gives $20 + 51.7\,\mathrm{e}^{-0.25} = 60.2$ °C. Now it is 2.6 degrees warmer than milk last. This point, which the first calculation left out, counts more than the rest.
+*The fuller cup.* It holds more, and loses heat through nearly the same surface. If $k$ falls in proportion to the volume, it is $0.030 \times 200/240 = 0.025$ per minute, and milk first gives $20 + 51.67\,\mathrm{e}^{-0.25} = 60.2$ °C. Now it is 2.6 degrees warmer than milk last. This point, which the first calculation left out, counts more than the rest.
 :::
 
 ::: answer exr:req-wrong-separation
@@ -199,19 +199,19 @@ Each further step means adding up once more, so the power goes up by one: $\tfra
 :::
 
 ::: answer exr:req-lead
-(a) After 33 days. (b) 13.9 and 82.3 percent. (c) After a year the short way is good within 1 percent, and after 30 days it is nearly a third too high. (d) That of the polonium, by 1.7 percent.
+*(a)* After 33 days. (b) 13.9 and 82.3 percent. (c) After a year the short way is good within 1 percent, and after 30 days it is nearly a third too high. (d) That of the polonium, by 1.7 percent.
 :::
 
 ::: solution exr:req-lead
 The constants are $k_1 = 8.537 \times 10^{-5}$ for lead, 0.1383 for bismuth and 0.005009 for polonium, all per day.
 
-(a) The bracket of @eq:req-activity is 0.99 when $\mathrm{e}^{-(k_2 - k_1)t} = 0.01$, so after $4.605/0.1382 = 33$ days. The lead has lost only 0.3 percent in this time. For the bismuth the supply is as good as steady.
+*(a)* The bracket of @eq:req-activity is 0.99 when $\mathrm{e}^{-(k_2 - k_1)t} = 0.01$, so after $4.605/0.1382 = 33$ days. The lead has lost only 0.3 percent in this time. For the bismuth the supply is as good as steady.
 
-(b) Without the bismuth it is a chain of two steps, with 0.005009 as the second constant. The activity in percent of the lead at the start is $100\,\frac{k_2}{k_2 - k_1}(\mathrm{e}^{-k_1t} - \mathrm{e}^{-k_2t})$. After 30 days this is $101.7 \times (0.9974 - 0.8605) = 13.9$, and after 365 days it is $101.7 \times (0.9693 - 0.1607) = 82.3$.
+*(b)* Without the bismuth it is a chain of two steps, with 0.005009 as the second constant. The activity in percent of the lead at the start is $100\,\frac{k_2}{k_2 - k_1}(\mathrm{e}^{-k_1t} - \mathrm{e}^{-k_2t})$. After 30 days this is $101.73 \times (0.9974 - 0.8605) = 13.9$, and after 365 days it is $101.73 \times (0.9693 - 0.1607) = 82.3$.
 
-(c) On average a nucleus stays bismuth for $5.012/\ln 2 = 7.2$ days. The polonium runs behind by about this time. In the first month that is much. After a year the curve is flat, and a week makes no difference. So you may leave out a fast step when you ask for times that are long compared with its mean life.
+*(c)* On average a nucleus stays bismuth for $5.012/\ln 2 = 7.2$ days. The polonium runs behind by about this time. In the first month that is much. After a year the curve is flat, and a week makes no difference. So you may leave out a fast step when you ask for times that are long compared with its mean life.
 
-(d) The quotient of the activities rests at $k_2/(k_2 - k_1) = 1.017$. The polonium is a little more active than the lead that feeds it, for the reason of @sec:req-follows: it still remembers a time when there was more lead. After five years both have about 86 percent of the first activity of the lead.
+*(d)* The quotient of the activities rests at $k_2/(k_2 - k_1) = 1.017$. The polonium is a little more active than the lead that feeds it, for the reason of @sec:req-follows: it still remembers a time when there was more lead. After five years both have about 86 percent of the first activity of the lead.
 :::
 
 ::: answer exr:req-two-tanks
@@ -253,13 +253,13 @@ With the clock at the start of the exposure the misfit is 5.2 percent of the top
 :::
 
 ::: solution exr:req-exposure
-(a) In each short time $\mathrm{d}x$ the same amount of A comes. The part of age $t + x$ has an activity proportional to $\mathrm{e}^{-k_1(t+x)} - \mathrm{e}^{-k_2(t+x)}$, by @eq:req-signal. Add up over $x$:
+*(a)* In each short time $\mathrm{d}x$ the same amount of A comes. The part of age $t + x$ has an activity proportional to $\mathrm{e}^{-k_1(t+x)} - \mathrm{e}^{-k_2(t+x)}$, by @eq:req-signal. Add up over $x$:
 $$ \int_0^\theta \mathrm{e}^{-k(t + x)}\,\mathrm{d}x = \mathrm{e}^{-kt}\,\frac{1 - \mathrm{e}^{-k\theta}}{k} = g\,\mathrm{e}^{-kt}, $$
 once for each constant.
 
-(b) For small $k\theta$ the bracket $1 - \mathrm{e}^{-k\theta}$ is nearly $k\theta - \tfrac12(k\theta)^2$. So $g \approx \theta\,(1 - \tfrac12k\theta) \approx \theta\,\mathrm{e}^{-k\theta/2}$, and $g\,\mathrm{e}^{-kt} \approx \theta\,\mathrm{e}^{-k(t + \theta/2)}$. The factor $\theta$ is the same for both constants. What remains is the old curve, five minutes later on its way. On average the deposit is five minutes old when the rod comes out. For the ten minutes of the rod the two formulas differ by less than 0.1 percent of the top.
+*(b)* For small $k\theta$ the bracket $1 - \mathrm{e}^{-k\theta}$ is nearly $k\theta - \tfrac12(k\theta)^2$. So $g \approx \theta\,(1 - \tfrac12k\theta) \approx \theta\,\mathrm{e}^{-k\theta/2}$, and $g\,\mathrm{e}^{-kt} \approx \theta\,\mathrm{e}^{-k(t + \theta/2)}$. The factor $\theta$ is the same for both constants. What remains is the old curve, five minutes later on its way. On average the deposit is five minutes old when the rod comes out. For the ten minutes of the rod the two formulas differ by less than 0.1 percent of the top.
 
-(c) The shares of the top are
+*(c)* The shares of the top are
 
 | Time, min | 15 | 30 | 60 | 120 | 220 | 305 | Misfit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,25 +276,25 @@ Put the two exponentials into the two rules and cancel $\mathrm{e}^{-\lambda t}$
 :::
 
 ::: answer exr:req-way-back
-(b) $\lambda^2 - (k_1 + k_2 + k_\mathrm{r})\,\lambda + k_1k_2 = 0$. (c) $\lambda = 1$ and 6 per hour, $[\mathrm{B}] = 0.4\,[\mathrm{A}]_0(\mathrm{e}^{-t} - \mathrm{e}^{-6t})$ with $t$ in hours, and the top is at 0.36 h with 23 percent. (d) The mean time is 1.17 h, against 0.83 h without the way back. (e) No.
+*(b)* $\lambda^2 - (k_1 + k_2 + k_\mathrm{r})\,\lambda + k_1k_2 = 0$. (c) $\lambda = 1$ and 6 per hour, $[\mathrm{B}] = 0.4\,[\mathrm{A}]_0(\mathrm{e}^{-t} - \mathrm{e}^{-6t})$ with $t$ in hours, and the top is at 0.36 h with 23 percent. (d) The mean time is 1.17 h, against 0.83 h without the way back. (e) No.
 :::
 
 ::: solution exr:req-way-back
-(a) $\mathrm{d}[\mathrm{A}]/\mathrm{d}t = -k_1[\mathrm{A}] + k_\mathrm{r}[\mathrm{B}]$ and $\mathrm{d}[\mathrm{B}]/\mathrm{d}t = k_1[\mathrm{A}] - (k_\mathrm{r} + k_2)[\mathrm{B}]$.
+*(a)* $\mathrm{d}[\mathrm{A}]/\mathrm{d}t = -k_1[\mathrm{A}] + k_\mathrm{r}[\mathrm{B}]$ and $\mathrm{d}[\mathrm{B}]/\mathrm{d}t = k_1[\mathrm{A}] - (k_\mathrm{r} + k_2)[\mathrm{B}]$.
 
-(b) The slope of $a\,\mathrm{e}^{-\lambda t}$ is $-\lambda$ times the function. So the rules give $(k_1 - \lambda)\,a = k_\mathrm{r}\,b$ and $(k_\mathrm{r} + k_2 - \lambda)\,b = k_1\,a$. Multiply the left sides and the right sides, and $a\,b$ cancels:
+*(b)* The slope of $a\,\mathrm{e}^{-\lambda t}$ is $-\lambda$ times the function. So the rules give $(k_1 - \lambda)\,a = k_\mathrm{r}\,b$ and $(k_\mathrm{r} + k_2 - \lambda)\,b = k_1\,a$. Multiply the left sides and the right sides, and $a\,b$ cancels:
 $$ (k_1 - \lambda)(k_\mathrm{r} + k_2 - \lambda) = k_1k_\mathrm{r}. $$
 Multiply out, and the two terms $k_1k_\mathrm{r}$ cancel. What is left is the equation of the answer.
 
-(c) $\lambda^2 - 7\lambda + 6 = 0$ has the solutions 1 and 6. For $\lambda = 1$ the first condition says $b = \tfrac12a$, and for $\lambda = 6$ it says $b = -2a$. At the start A is 1 and B is 0, so the two parts of A are $\tfrac45$ and $\tfrac15$:
+*(c)* $\lambda^2 - 7\lambda + 6 = 0$ has the solutions 1 and 6. For $\lambda = 1$ the first condition says $b = \tfrac12a$, and for $\lambda = 6$ it says $b = -2a$. At the start A is 1 and B is 0, so the two parts of A are $\tfrac45$ and $\tfrac15$:
 $$ [\mathrm{A}] = [\mathrm{A}]_0\left(\tfrac45\,\mathrm{e}^{-t} + \tfrac15\,\mathrm{e}^{-6t}\right), \qquad [\mathrm{B}] = [\mathrm{A}]_0\,\tfrac25\left(\mathrm{e}^{-t} - \mathrm{e}^{-6t}\right). $$
 The top is at $\ln 6/5 = 0.358$ h. There A is 0.582 and B is 0.233. The gain is $2 \times 0.582 = 1.16$ and the loss $5 \times 0.233 = 1.16$. Look at the two values of $\lambda$. Neither of them is a constant of a step. Somebody who fits two exponentials finds 1 and 6 per hour and has not found $k_1$ or $k_2$.
 
-(d) From B a molecule goes on to C with the chance $p = k_2/(k_\mathrm{r} + k_2)$, and otherwise it goes back. On average it needs $1/p$ rounds, as you need six throws of a die for one six. Each round lasts $1/k_1$ in A and $1/(k_\mathrm{r} + k_2)$ in B. So
+*(d)* From B a molecule goes on to C with the chance $p = k_2/(k_\mathrm{r} + k_2)$, and otherwise it goes back. On average it needs $1/p$ rounds, as you need six throws of a die for one six. Each round lasts $1/k_1$ in A and $1/(k_\mathrm{r} + k_2)$ in B. So
 $$ \frac{k_\mathrm{r} + k_2}{k_2}\left(\frac{1}{k_1} + \frac{1}{k_\mathrm{r} + k_2}\right) = \frac{k_\mathrm{r} + k_2}{k_1k_2} + \frac{1}{k_2} = \frac{1}{k_1} + \frac{1}{k_2} + \frac{k_\mathrm{r}}{k_1k_2}. $$
-With the numbers it is $0.50 + 0.33 + 0.33 = 1.17$ hours. The last term is the price of the way back. If $k_\mathrm{r}$ is much larger than $k_2$, this term is the largest of the three. That is the case of @sec:fas-not-the-first. There the forward steps and their two constants do not tell you how long it takes.
+With the numbers it is $\tfrac12 + \tfrac13 + \tfrac13 = 1.17$ hours. The last term is the price of the way back. If $k_\mathrm{r}$ is much larger than $k_2$, this term is the largest of the three. That is the case of @sec:fas-not-the-first. There the forward steps and their two constants do not tell you how long it takes.
 
-(e) The sum $k_1 + k_2 + k_\mathrm{r}$ and the product $k_1k_2$ stay, so both $\lambda$ stay. The slope of C is $k_2[\mathrm{B}]$, and with the general form of (c) this is $[\mathrm{A}]_0\,k_1k_2\,(\mathrm{e}^{-\lambda_1t} - \mathrm{e}^{-\lambda_2t})/(\lambda_2 - \lambda_1)$, where $\lambda_1$ is the smaller one. So C is blind to the exchange here too, as long as $k_\mathrm{r}$ stays the same.
+*(e)* The sum $k_1 + k_2 + k_\mathrm{r}$ and the product $k_1k_2$ stay, so both $\lambda$ stay. The slope of C is $k_2[\mathrm{B}]$, and with the general form of (c) this is $[\mathrm{A}]_0\,k_1k_2\,(\mathrm{e}^{-\lambda_1t} - \mathrm{e}^{-\lambda_2t})/(\lambda_2 - \lambda_1)$, where $\lambda_1$ is the smaller one. So C is blind to the exchange here too, as long as $k_\mathrm{r}$ stays the same.
 :::
 
 ::: hint exr:req-drug
@@ -302,15 +302,15 @@ The late part of B always belongs to the smaller of the two constants, whichever
 :::
 
 ::: answer exr:req-drug
-(a) After 1.9 h, 82 percent. (b) After 13.9 h, 25 percent. (c) 6.9 h for the quick tablet and 13.9 h for the slow one. The second is the half-life of the tablet and not of the body.
+*(a)* After 1.9 h, 82 percent. (b) After 13.9 h, 25 percent. (c) 6.9 h for the quick tablet and 13.9 h for the slow one. The second is the half-life of the tablet and not of the body.
 :::
 
 ::: solution exr:req-drug
-(a) $t_\mathrm{max} = \ln(1.5/0.10)/1.4 = 2.708/1.4 = 1.9$ h. A is then $\mathrm{e}^{-1.5 \times 1.934} = 0.055$, and B is $0.055 \times 1.5/0.10 = 0.82$. (b) $t_\mathrm{max} = \ln 2/0.05 = 13.9$ h. A is 0.50 and B is $0.50 \times 0.05/0.10 = 0.25$. The slow tablet never gives a high value, but it lasts: after 36 hours there is 14 percent in the blood, against 3 percent from the quick one.
+*(a)* $t_\mathrm{max} = \ln(1.5/0.10)/1.4 = 2.708/1.4 = 1.9$ h. A is then $\mathrm{e}^{-1.5 \times 1.934} = 0.055$, and B is $0.055 \times 1.5/0.10 = 0.82$. (b) $t_\mathrm{max} = \ln 2/0.05 = 13.9$ h. A is 0.50 and B is $0.50 \times 0.05/0.10 = 0.25$. The slow tablet never gives a high value, but it lasts: after 36 hours there is 14 percent in the blood, against 3 percent from the quick one.
 
-(c) The slower exponential is left at the end. For the quick tablet it is $k_\mathrm{e}$, with $\ln 2/0.10 = 6.9$ h. For the slow one it is $k_\mathrm{a}$, with $\ln 2/0.05 = 13.9$ h. The body removes the substance as fast as before. But it can only remove what has arrived, and the tablet sets the pace. The person has measured the tablet.
+*(c)* The slower exponential is left at the end. For the quick tablet it is $k_\mathrm{e}$, with $\ln 2/0.10 = 6.9$ h. For the slow one it is $k_\mathrm{a}$, with $\ln 2/0.05 = 13.9$ h. The body removes the substance as fast as before. But it can only remove what has arrived, and the tablet sets the pace. The person has measured the tablet.
 
-(d) Put the substance into the blood directly, without a tablet, as a hospital does with a drip or an injection. Then there is no first step, and the curve falls with $k_\mathrm{e}$ from the start. Another tablet with a faster release would do as well: if the late half-life changes, it belonged to the tablet. The shape of one curve cannot decide it (@sec:req-swap). The height could, but only if the whole dose reaches the blood, and nobody may take that for granted. This is a problem about curves. It has no advice about a medicine in it.
+*(d)* Put the substance into the blood directly, without a tablet, as a hospital does with a drip or an injection. Then there is no first step, and the curve falls with $k_\mathrm{e}$ from the start. Another tablet with a faster release would do as well: if the late half-life changes, it belonged to the tablet. The shape of one curve cannot decide it (@sec:req-swap). The height could, but only if the whole dose reaches the blood, and nobody may take that for granted. This is a problem about curves. It has no advice about a medicine in it.
 :::
 
 ::: hint exr:req-fifty-or-hundred
@@ -332,9 +332,9 @@ The exact values, in percent of the start:
 | B, ratio 100 | 0.85 | 0.95 | 0.91 | 0.83 | 0.61 | 0.37 |
 | Difference | 0.40 | 0.82 | 0.92 | 0.84 | 0.63 | 0.38 |
 
-(a) and (b) Measure at about a tenth of $1/k_1$. To tell two values apart that differ by 0.9, the error should be about a third of that, 0.3 percent of the start. For C the two values are 7.2 and 8.1 there, so you compare two numbers that are nearly equal. For B you compare 1.8 with 0.9, and one is twice the other.
+*(a)* and (b) Measure at about a tenth of $1/k_1$. To tell two values apart that differ by 0.9, the error should be about a third of that, 0.3 percent of the start. For C the two values are 7.2 and 8.1 there, so you compare two numbers that are nearly equal. For B you compare 1.8 with 0.9, and one is twice the other.
 
-(c) The one for B. Its error of 0.2 is less than a fourth of the difference. The error of 0.5 of the other one is more than half of it. With many readings the second instrument may still do it, but only if its error is chance and not a fault in its scale.
+*(c)* The one for B. Its error of 0.2 is less than a fourth of the difference. The error of 0.5 of the other one is more than half of it. With many readings the second instrument may still do it, but only if its error is chance and not a fault in its scale.
 
-(d) Little. If $k_1$ is free, a value that is 3 percent smaller lets the curve for the ratio 100 follow the curve for the ratio 50. For all times after a tenth of $1/k_1$ the two then agree within 0.7 percent of the start, and after a half of it within 0.2 percent. Only the first readings still know the difference, for C begins as a parabola. With B you have no such trouble. Nobody confuses a factor of two in the height with 3 percent in $k_1$. *Measure the substance that differs, and not the one that is easy to see.*
+*(d)* Little. If $k_1$ is free, a value that is 3 percent smaller lets the curve for the ratio 100 follow the curve for the ratio 50. For all times after a tenth of $1/k_1$ the two then agree within 0.7 percent of the start, and after a half of it within 0.2 percent. Only the first readings still know the difference, for C begins as a parabola. With B you have no such trouble. Nobody confuses a factor of two in the height with 3 percent in $k_1$. *Measure the substance that differs, and not the one that is easy to see.*
 :::

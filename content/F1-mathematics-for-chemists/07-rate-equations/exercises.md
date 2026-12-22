@@ -101,15 +101,15 @@ The column of @sec:req-generator is washed at eight in the morning. The hospital
 ::: exercise exr:req-exposure {level=3 kind=data}
 In @sec:req-decide one suspect was left: the rod stood in the gas for ten minutes, and our formula lets the whole deposit come at one moment. Do it properly. Let the gas put A on the rod at a steady rate during the time $\theta$. Let $t$ be the time after the rod has come out.
 
-(a) Add up the contributions of all moments and show that the activity is proportional to $g_1\,\mathrm{e}^{-k_1t} - g_2\,\mathrm{e}^{-k_2t}$, with $g = (1 - \mathrm{e}^{-k\theta})/k$ for each constant. (b) Show that for small $k\theta$ this is the old curve with $t + \theta/2$ in the place of $t$. (c) Take the half-lives of today, 637.8 and 60.54 min. Calculate the six shares for a clock that starts when the rod goes in, and for one that starts when it comes out. Find the misfit with the readings of @ex:req-misfit in both cases. Is the suspect guilty?
+*(a)* Add up the contributions of all moments and show that the activity is proportional to $g_1\,\mathrm{e}^{-k_1t} - g_2\,\mathrm{e}^{-k_2t}$, with $g = (1 - \mathrm{e}^{-k\theta})/k$ for each constant. (b) Show that for small $k\theta$ this is the old curve with $t + \theta/2$ in the place of $t$. (c) Take the half-lives of today, 637.8 and 60.54 min. Calculate the six shares for a clock that starts when the rod goes in, and for one that starts when it comes out. Find the misfit with the readings of @ex:req-misfit in both cases. Is the suspect guilty?
 :::
 
 ::: exercise exr:req-way-back {level=3 kind=derivation}
 Let B go back to A as well: A → B with $k_1$, B → A with $k_\mathrm{r}$, and B → C with $k_2$. At the start there is only A.
 
-(a) Write the rules for A and B. (b) Try $[\mathrm{A}] = a\,\mathrm{e}^{-\lambda t}$ and $[\mathrm{B}] = b\,\mathrm{e}^{-\lambda t}$ with the same $\lambda$ in both. Which quadratic equation must $\lambda$ obey? (c) Solve it for $k_1 = 2$, $k_2 = 3$ and $k_\mathrm{r} = 2$ per hour, and find the curve of B. When is its top? Test it with gain and loss. (d) Use the waiting times of @sec:req-bottleneck to show that the mean time to C is
+*(a)* Write the rules for A and B. (b) Try $[\mathrm{A}] = a\,\mathrm{e}^{-\lambda t}$ and $[\mathrm{B}] = b\,\mathrm{e}^{-\lambda t}$ with the same $\lambda$ in both. Which quadratic equation must $\lambda$ obey? (c) Solve it for $k_1 = 2$, $k_2 = 3$ and $k_\mathrm{r} = 2$ per hour, and find the curve of B. When is its top? Test it with gain and loss. (d) Use the waiting times of @sec:req-bottleneck to show that the mean time to C is
 $$ \frac{1}{k_1} + \frac{1}{k_2} + \frac{k_\mathrm{r}}{k_1k_2}. $$
-(e) Exchange $k_1$ and $k_2$. Does C notice?
+*(e)* Exchange $k_1$ and $k_2$. Does C notice?
 :::
 
 ::: exercise exr:req-drug {level=3 kind=context}
