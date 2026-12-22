@@ -4,9 +4,9 @@ title: The shell
 
 The shell has waited long enough. Its surface is a crowd of $\ce{Ca^2+}$ and $\ce{CO3^2-}$. All the time some of them leave and others arrive. Which stream is ahead?
 
-What leaves does not depend on the water. What arrives does: a new bit of solid needs both ions, so the stream grows with the product of the two. When the streams are equal, this product has a fixed value, the [[solubility-product>|solubility product]] $K_\mathrm{sp}$ of Chapter 10. The number that compares the water with it is
+What leaves does not depend on the water. What arrives does: a new bit of solid needs both ions, so the stream grows with the product of the two. When the streams are equal, this product has a fixed value, the [[solubility-product|solubility product]] $K_\mathrm{sp}$ of @law:sto-ksp. The number that compares the water with it is
 $$ \Omega = \frac{[\ce{Ca^2+}]\,[\ce{CO3^2-}]}{K_\mathrm{sp}}. $$ {#eq:sea-omega}
-It is called the [saturation]{.idx} of the water. Above 1 the solid can grow. Below 1 it dissolves (@fig:sea-pitted-shell).
+This is the saturation ratio of @sec:sto-will-it-fall. For short we call it the [saturation]{.idx} of the water. Above 1 the solid can grow. Below 1 it dissolves (@fig:sea-pitted-shell).
 
 ::: figure fig:sea-pitted-shell {fig=p2-13-pitted-shell width=1}
 Green arrows are ions that arrive, red ones are ions that leave. The thicker arrow wins. A drawing, not a photograph.
@@ -46,7 +46,7 @@ This decides the vote. Answer 2 said that more carbon means more carbonate. It h
 Carbon dioxide and carbonate when the total carbon grows and the alkalinity stays at 2305 µmol/kg. One goes up when the other goes down. Computed for 25.75 °C.
 :::
 
-There is a short way to remember it. Take the sum $A = z + 2y$ and subtract $C_\mathrm{T} = x + y + z$. What is left is $y - x = A - C_\mathrm{T}$. The gas raises $C_\mathrm{T}$ and leaves $A$, so the lead of carbonate over carbon dioxide shrinks. In the figure the two curves come closer.
+There is a short way to remember it. Take the sum $A = z + 2y$ and subtract $C_\mathrm{T} = x + y + z$. What is left is $y - x = A - C_\mathrm{T}$. (Here $A$ is the part of the alkalinity that belongs to the carbon. In the example it is 2206 and not 2305, because borate and hydroxide have the other 98. So the lead is $2206 - 2002 = 204$.) The gas raises $C_\mathrm{T}$. It leaves $A$ as it is, or with borate in the water raises it by less than a third as much. So the lead of carbonate over carbon dioxide shrinks. In the figure the two curves come closer.
 
 ## How far down? {#sec:sea-how-far-down}
 
@@ -68,21 +68,23 @@ The saturation of warm sea water against the carbon dioxide above it, computed a
 
 The curve says two things. The first calms: in warm water the air would need more than four times its carbon dioxide of today before the shell dissolves. The second does not: from 1800 to 2023 the saturation went from 4.2 to 3.3, so one fifth of it has gone. (The real water of 2023 was a little warmer than 25 °C, and this is why the example above has 3.4.)
 
-And warm water is the best case. Cold water holds more gas. Put the same water at 0 °C under the air of today, and the model gives $\Omega = 1.3$. This is what ships find: in many places near the poles the surface is below 1.5 [@jiang2015]. There the margin is small.
+And warm water is the best case. Cold water holds more gas. Put the same water at 2 °C under the air of today, and the model gives $\Omega = 1.4$. This is what ships find: in many places near the poles the surface is below 1.5 [@jiang2015]. There the margin is small.
 
 ## What does a shell do near 1? {#sec:sea-near-one}
 
 Near the Antarctic there are sea butterflies, small snails that swim. The young ones are 0.3 mm long. Their shells are of aragonite. Researchers put living ones into waters with different saturation and looked at the shells after 14 days [@bednarsek2014]. @fig:sea-shell-loss has the result.
 
 ::: figure fig:sea-shell-loss {fig=p2-13-shell-loss width=1}
-How much of the shell was gone after 14 days. The bars show one standard deviation. Data of the second table of Bednaršek and others [@bednarsek2014].
+How much of the shell was gone after 14 days, as the authors estimate it. The bars show one standard deviation. Data of the second table of Bednaršek and others [@bednarsek2014].
 :::
 
-Look at the middle column. At a saturation of about 1 our rule says that nothing happens. But 7 percent of the shell was gone, with an error of 4. The rule speaks of the whole water and a clean crystal. A living shell has weak spots, and the water between its layers is not the water of the bottle. The rule tells you where to look. It does not tell you everything about an animal. To build is also more work in such a water, and nothing of this is in $\Omega$.
+Nobody can weigh what such a small shell has lost. The researchers looked at it with an electron microscope and measured how much of its surface was damaged. The loss is computed from this area, with a depth that they assumed.
+
+Look at the middle column. At a saturation of about 1 our rule says that nothing happens. But 7 percent of the shell was gone, with an error of 4. A part of this may come from the water, because its saturation went up and down, $1.06 \pm 0.2$, and at times it was below 1. The authors see another part. The rule speaks of the whole water and a clean crystal. A living shell has weak spots, and the water between its layers is not the water of the bottle. The rule tells you where to look. It does not tell you everything about an animal. To build is also more work in such a water, and nothing of this is in $\Omega$.
 
 ## The place where it dissolves already {#sec:sea-deep}
 
-You do not have to wait for another century to see a shell dissolve. You can let it sink. On 28 December 2023 the ship closed its bottles at 15 depths, down to the bottom [@hotbottles2025]. From the two counts of each bottle we compute $\Omega$. This time the constants also need the pressure [@orr2015]. @fig:sea-depth-profile is the way down.
+You do not have to wait for another century to see a shell dissolve. You can let it sink. On 28 and 29 December 2023 the ship closed its bottles at 15 depths, down to the bottom [@hotbottles2025]. From the two counts of each bottle we compute $\Omega$. This time the constants also need the pressure [@orr2015]. @fig:sea-depth-profile is the way down.
 
 ::: figure fig:sea-depth-profile {fig=p2-13-depth-profile width=1}
 The saturation of aragonite under the ship of cruise 348 [@hotbottles2025]. Left the upper kilometre, right the whole way down. In the red strip aragonite dissolves. One dbar of the instrument is taken as one metre.
@@ -90,7 +92,13 @@ The saturation of aragonite under the ship of cruise 348 [@hotbottles2025]. Left
 
 Down to 100 metres the water is well mixed, and all is as at the surface. Then the saturation falls, and it passes 1 at about 460 metres. From there on down it is about 0.6. A shell that sinks past this depth is in water that takes it apart.
 
-Why is it so different down there? Two causes work together. Everything that dies above sinks and is eaten on the way, and those who eat it breathe out carbon dioxide, which stays there. It is the same main reaction, driven by breath and not by chimneys. The rest is pressure: dissolved ions take less space than the solid with its water around, so the high pressure helps the solid to dissolve. At 4,500 metres this makes $K_\mathrm{sp}$ more than twice as large.
+Why is it so different down there? Three causes work together. Follow the bottle from 600 metres. At 25 °C under the air of the year 1800, this water would have $\Omega = 4.2$.
+
+*Cold.* The water has 5.5 °C, and cold water took in more gas when it was last at the surface. Under the same old air this brings $\Omega$ down to 2.2.
+
+*Breath.* Everything that dies above sinks and is eaten on the way, and those who eat it breathe out carbon dioxide, which stays there. It is the same main reaction, driven by breath and not by chimneys. With the carbon that the ship found in the bottle, $\Omega$ is 0.7.
+
+*Pressure.* Dissolved ions take less space than the solid with its water around, so a high pressure helps the solid to dissolve. At 600 metres this does little, from 0.69 to 0.61. At 4,500 metres it decides: without the pressure $\Omega$ would be 1.2 there, and with it, it is 0.5.
 
 So the sea has a floor for shells, a depth below which they do not last. When more gas goes in from above, this floor comes up.
 

@@ -69,7 +69,7 @@ Each step cuts the space in half, as you see on the right of @fig:sea-solver-ste
 The hunt for the pH. Left: the curve is the right side of @eq:sea-balance, and the dots are steps 1 to 4 of the table. Right: the space that is left before each step.
 :::
 
-Is the result true? One can test it. On 244 of the cruises somebody also measured the pH in a second way, with a dye that changes its colour. The mean difference between dye and calculation is 0.0003. A single pair differs by 0.007, as a rule. So two different ways end at the same place.
+Is the result true? One can test it. On 244 of the cruises somebody also measured the pH in a second way, with a dye that changes its colour. The people who keep the record also computed the pH from the two counts, and the mean difference between their two values is 0.0003. With the constants of this chapter it is 0.0013. A single pair differs by 0.007, as a rule. So two different ways end at the same place.
 
 ## What if you forget something? {#sec:sea-forget}
 
