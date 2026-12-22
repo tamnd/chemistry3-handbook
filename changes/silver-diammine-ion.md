@@ -1,1 +1,1 @@
-- Added: The ion Ag(NH3)2+ has a substance record. Its hazards in Annex VI of the CLP Regulation are not looked up yet, and the record says so.
+- Added: The ion Ag(NH3)2+ has a substance record. Annex VI of the CLP Regulation has no entry for it.
