@@ -114,7 +114,7 @@
   cas: 13463-67-7
   molar_mass: computed
   state: solid
-  ghs: {clp: none, looked: 2026-12-23}
+  ghs: {clp: none, looked: 2026-12-22}
   kit: none
   home: P1
   sources: [pubchem:26042, chebi:32234, wikidata:Q193521]
