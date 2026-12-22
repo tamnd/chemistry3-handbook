@@ -71,9 +71,25 @@ Their theory also says how the line bends: put $\sqrt{m}/(1+\sqrt{m})$ on the ax
 
 ## Change one thing
 
-Our own answers stand at the end of the solutions of this chapter. Do your work first.
-
 - Do steps 3 and 5 at 0 °C, where the factor is 0.10840 V in place of 0.11832 V. The authors have 0.23655 V.
 - At 60 °C the factor is 0.13221 V, and the authors have 0.19649 V. Which of the three temperatures gives you the best value?
 - At 10 °C the factor is 0.11237 V, and one voltage of the paper is a misprint. In the order of our table the paper has 0.57019, 0.53701, 0.49351, 0.46091, 0.42853, 0.38636, 0.37089 and 0.35444 V. Which one is wrong, and what should it be? A hint: subtract each from the value at 25 °C. The difference should change evenly with $\log m$.
 - Leave out the thinnest acid. It is the hardest one to measure, because a trace of dirt counts most there. How far does your value move?
+
+## Our answers
+
+Do your own work first, here too.
+
+**Three temperatures.** A line through the four thinnest acids gives these values.
+
+| | 0 °C | 25 °C | 60 °C |
+| --- | --- | --- | --- |
+| $\sqrt{m}$ on the axis, V | 0.23678 | 0.22263 | 0.19687 |
+| $\sqrt{m}/(1+\sqrt{m})$ on the axis, V | 0.23662 | 0.22245 | 0.19666 |
+| Bates and Bower, V | 0.23655 | 0.22234 | 0.19649 |
+
+The best value is the one at 0 °C, by a little. With the first axis you end 0.2, 0.3 and 0.4 mV too high, and with the second one 0.1, 0.1 and 0.2 mV. The curve is steeper in warm water, so the last step to the axis is larger there.
+
+**The misprint at 10 °C.** It is 0.42853 V at 0.02 mol/kg, and 0.42863 V fits. The voltage at 25 °C less the one at 10 °C is 3.21 mV at 0.01 mol/kg and −0.57 mV at 0.05. On a smooth way between them it should be close to 1.56 mV, and the printed value gives 1.66.
+
+**Without the thinnest acid.** A line through the next three, from 0.002 to 0.01 mol/kg, gives 0.2227 V with $\sqrt{m}$ and 0.2225 V with the bent axis. The value moves up by 0.1 mV or less. So the result does not hang on the one acid that is hardest to measure.

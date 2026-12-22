@@ -28,7 +28,7 @@ Add the first one to two of the second, and all the $\ce{OH-}$ disappears from t
 
 ## One loose end
 
-In @sec:ele-coins we said that $\ce{H+}$ takes the electrons at the copper face of the wet coins. The size of the voltage fits, but we guessed two concentrations to get it. One fit with two guesses is weak evidence. A better test changes the acid. If $\ce{H+}$ sets the voltage, each unit of pH must move it by 59 mV, and salt water without vinegar must give about 0.2 V less. If a trace of dissolved copper or slow oxygen sets the voltage, the numbers need not follow this rule. @lab:ele-four-cups is that test, and nobody has done it yet.
+In @sec:ele-coins we said that $\ce{H+}$ takes the electrons at the copper face of the wet coins. The size of the voltage fits, but we guessed two concentrations to get it. One fit with two guesses is weak evidence. A better test changes the acid. If $\ce{H+}$ sets the voltage, each unit of pH must move it by 59 mV, and neutral salt water must give 0.24 V less than a card of pH 3. If a trace of dissolved copper or slow oxygen sets the voltage, the numbers need not follow this rule. @lab:ele-four-cups is that test, and nobody has done it yet.
 
 ## Where it goes
 
