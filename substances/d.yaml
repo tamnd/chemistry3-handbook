@@ -46,12 +46,11 @@
   cas: 16972-61-5
   molar_mass: computed
   state: aqueous
-  # chb:allow D001 nobody has looked for this ion in Annex VI of the CLP Regulation yet, see the note
-  ghs:
+  ghs: {clp: none, looked: 2026-12-23}
   kit: none
   home: P2
   sources: [pubchem:3082113, chebi:33049, wikidata:Q19832299]
-  note: "Nobody has looked for this ion in Annex VI of the CLP Regulation, so the field ghs is empty. An empty field does not mean that Annex VI has no entry, and it does not mean that the ion is harmless."
+  note: "Annex VI has entries for silver and for silver nitrate, but none for this ion."
 - id: diamond
   names:
     en: diamond
