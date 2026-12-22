@@ -15,7 +15,7 @@ A solid with 2 percent of strangers shows its first drop. Draw the tube as the l
 :::
 
 ::: exercise exr:mel-three-blocks {level=1 kind=context}
-In three blocks stand three tubes each: solid P, solid Q, and both ground together. The first block shows 88 to 89, 88 to 89 and 88 to 89 °C. The second block shows 88 to 89, 88 to 89 and 70 to 81 °C. The third one shows 88 to 89, 88 to 89 and 86.5 to 88 °C. What do you conclude in each case? In which case do you want one more tube, and what goes into it?
+In three blocks stand three tubes each: solid P, solid Q, and both ground together. The first block shows 88 to 89, 88 to 89 and 88 to 89 °C. The second block shows 88 to 89, 88 to 89 and 70 to 81 °C. The third one shows 88 to 89, 88 to 89 and 86.5 to 88 °C. What do you conclude in each case? In which case do you want more tubes, and what goes into them?
 :::
 
 ::: exercise exr:mel-mp-ok {level=1 kind=context}
@@ -41,7 +41,7 @@ A white solid is clear at 122 °C after a range of one degree. @fig:mel-problem-
 :::
 
 ::: figure fig:mel-problem-which {fig=f2-10-problem-which-of-three width=0.9}
-For @exr:mel-which-of-three. The printed melting points of three white solids in an open collection, without the values that its authors marked as bad and without two of 134 °C for mandelic acid [@bradley2014]. The band is the range of the unknown solid.
+For @exr:mel-which-of-three. The printed melting points of three white solids in an open collection, without the values that its authors marked as bad and without two of 134 °C for mandelic acid [@bradley2014]. The values are rounded to half degrees. The band is the range of the unknown solid.
 :::
 
 ::: exercise exr:mel-how-wet {level=2 kind=computation}

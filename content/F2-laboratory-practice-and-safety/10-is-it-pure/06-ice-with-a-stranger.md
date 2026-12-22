@@ -50,13 +50,13 @@ Three cups hold the same ice and the same water, and two of them get salt. A the
 | Ice, 450 g | small cubes, 150 g for each cup |
 | Table salt, 15 g | fine salt |
 | Cold water, 150 g | from the tap |
-| Scale | steps of 1 g |
+| Pocket scale | steps of 0.1 g, for 500 g |
 | Electronic kitchen thermometer, no glass one | it shows tenths, and it goes down to −15 °C or lower |
 | Long spoon, sieve of plastic, one more cup | |
 | Dry cloth, towels, a clock, paper and pencil | |
 
 ::: figure fig:mel-lab-ice {fig=f2-10-lab-three-cups width=1}
-The three cups at the start. Each one holds 150 g of ice and 50 g of water. The cups differ in the salt and in nothing else.
+The three cups, each at the moment when its own turn begins. Each one gets 150 g of ice and 50 g of water. The cups differ in the salt and in nothing else.
 :::
 
 **First the pure one.**
@@ -68,7 +68,7 @@ The three cups at the start. Each one holds 150 g of ice and 50 g of water. The 
 
 3. Put 150 g of ice and 50 g of water into cup 5 and stir for a minute. Add 5 g of salt, and look at the clock.
 4. Stir all the time, slowly. Write down the temperature at each full minute, for ten minutes.
-5. Now find out how much of it is liquid. Set the scale to zero with the empty cup on it. Pour the liquid through the sieve into this cup, and write down its mass. The ice stays in the sieve and then goes into the sink.
+5. Now find out how much of it is liquid. Set the scale to zero with the empty cup on it. Pour the liquid through the sieve into this cup, let the sieve drip for half a minute, and write down the mass. The ice stays in the sieve and then goes into the sink.
 6. Rinse spoon, sieve and thermometer. Do steps 3 to 5 again with cup 10 and 10 g of salt.
 
 :::
@@ -104,15 +104,15 @@ Computed curves for the three cups. We let 10 W of heat come in from the room, a
 | Cup 5: lowest, °C | −5.2 | |
 | Cup 5: after ten minutes, °C | −4.1 | |
 | Cup 5: liquid, g | 80 | |
-| Cup 5: $x$ of the ions | 0.039 | |
+| Cup 5: $x$ of the ions | 0.0395 | |
 | Cup 5: $\qty{103}{K}\times x$, K | 4.1 | |
 | Cup 10: lowest, °C | −9.0 | |
 | Cup 10: after ten minutes, °C | −7.4 | |
 | Cup 10: liquid, g | 91 | |
-| Cup 10: $x$ of the ions | 0.071 | |
+| Cup 10: $x$ of the ions | 0.0707 | |
 | Cup 10: $\qty{103}{K}\times x$, K | 7.3 | |
 
-The straight law misses the full one by a tenth of a degree here, and your thermometer will hardly see that. The scale matters more. With steps of 1 g the 5 g of salt are uncertain by 0.4 g, and this makes 8 percent of the fall, about 0.3 °C.
+The straight law misses the full one by a tenth of a degree here, and your thermometer will hardly see that. The sieve matters more. Some salt water stays on the ice in it. If 5 g of the liquid of cup 5 are missing in this way, you compute an $x$ that is 7 percent too large, and that makes 0.3 °C.
 
 ## It did not work?
 
@@ -130,4 +130,4 @@ The safety box of the lab holds for each of these as well: the adult, the glasse
 
 - Take 10 g of sugar in place of the salt, with new ice and new water. A molecule of sugar weighs 342 g/mol and does not fall apart. We foretell only −1 °C. Which of the two reasons does more, the weight or the falling apart?
 - Take 200 g of ice and 50 g of water with 5 g of salt. Is the first reading lower? The law speaks about the liquid and not about the ice. Say what you expect before you try it.
-- A jug of sea water holds about 35 g of salt in a kilogram. At what temperature does it begin to freeze? This one needs only paper.
+- A jug of sea water holds about 35 g of salt in a kilogram. At what temperature does it begin to freeze? This one needs only paper: @eq:mel-ice gives −2.3 °C.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="176.44pt" viewBox="0 0 374.36 176.44">
 <!-- figure f2-10-lab-five-tubes from figs/F2/f2-10-lab-five-tubes.py, function five; fig:mel-lab-five-tubes -->
-<metadata id="m3-figure">{"name": "f2-10-lab-five-tubes", "source": "figs/F2/f2-10-lab-five-tubes.py", "function": "five", "labels": ["fig:mel-lab-five-tubes"], "sha256": "12767567fa70d3d38cc0fdc871d34d3fbffa7e83cf1347deee99e2cf43b70046", "kind": "drawing", "alt": "Five thin tubes in a row at 133 degrees Celsius. Tubes 1, 2 and 3, with real aspirin, the solid of the student and a mix of both, are dry. Tube 4, the solid before the second crystallization, and tube 5, aspirin with salicylic acid, are clear liquids. Under each tube stands the question that it answers."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-lab-five-tubes", "source": "figs/F2/f2-10-lab-five-tubes.py", "function": "five", "labels": ["fig:mel-lab-five-tubes"], "sha256": "3c24f2cf1cad39bd19788437ce5a5c93265f40411ab72d9a0a3f5c33237fbe76", "kind": "drawing", "alt": "Five thin tubes in a row at 132 degrees Celsius. Tubes 1, 2 and 3, with real aspirin, the solid of the student and a mix of both, are dry. Tube 4, the solid before the second crystallization, and tube 5, aspirin with salicylic acid, are clear liquids. Under each tube stands the question that it answers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

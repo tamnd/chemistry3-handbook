@@ -1,4 +1,4 @@
-"""F2, Chapter 10, fig:mel-lab-five-tubes. The five tubes of the supervised page, as they look at 133 °C, and the question that each of them answers."""
+"""F2, Chapter 10, fig:mel-lab-five-tubes. The five tubes of the supervised page, as they look at 132 °C, and the question that each of them answers."""
 
 from _f2_04 import STEEL
 from _f2_10 import MELT, STRANGER, tint, tube
@@ -12,7 +12,7 @@ TUBES = (("dry", ("real", "aspirin"), "how hot is right?", STEEL), ("dry", ("the
 
 
 @figure("f2-10-lab-five-tubes", size=(FULL, 2.9), kind="drawing",
-        alt="Five thin tubes in a row at 133 degrees Celsius. Tubes 1, 2 and 3, with real aspirin, the solid of the student and a mix of both, are dry. Tube 4, the solid before the "
+        alt="Five thin tubes in a row at 132 degrees Celsius. Tubes 1, 2 and 3, with real aspirin, the solid of the student and a mix of both, are dry. Tube 4, the solid before the "
             "second crystallization, and tube 5, aspirin with salicylic acid, are clear liquids. Under each tube stands the question that it answers.")
 def five(c):
     c.view(0, 25, 0, 11.6)

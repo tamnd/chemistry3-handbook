@@ -39,10 +39,10 @@ Do your own work first.
 - **The order.** Benzoic acid and cinnamic acid spread over 2 degrees, urea and salicylic acid over 4, aspirin over 7, and sucrose over 28. @fig:mel-lab-six-solids has the picture.
 
 ::: figure fig:mel-lab-six-solids {fig=f2-10-lab-six-solids width=1}
-75 printed values of six solids. A dot is a single number and a bar is a printed range. Equal values are stacked. Data: [@bradley2014; @pubchem2026].
+75 printed values of six solids. A dot is a single number and a bar is a printed range. The values are rounded to whole degrees, and equal ones are stacked. Data: [@bradley2014; @pubchem2026].
 :::
 
-- **Two that break.** Aspirin and sucrose both fall apart at the temperature at which they melt. The rows for sucrose say "decomposes", and one row for aspirin says "rapid heating". What such a source prints depends on how fast somebody has heated.
+- **Two that break.** Aspirin and sucrose both fall apart at the temperature at which they melt. Three rows for sucrose say "decomposes", and one row for aspirin says "rapid heating". What such a source prints depends on how fast somebody has heated.
 - **The majority.** Thirteen votes are not thirteen measurements. Two of the sources name the Merck Index, a handbook of chemists, and others are databases, which take their values from somewhere as well. Nobody can tell from the table how many people have melted aspirin themselves. The five higher values are not mistakes for this reason. The maker of an instrument measured a start of the melting at 138.5 °C, with 7 °C in a minute [@netzsch135].
 - **275 °F.** $135.0 \times 1.8 + 32 = 275.0$, without a remainder. It is the number 135 °C once more in another coat. A person who counts sources would have counted it three times.
 - **Your own tube.** Your thermometer may read a degree too low, and the values in the table themselves go from 157 to 161 °C. A tube with salicylic acid from a good bottle in the same block, and a third one with the mix, decide it.
