@@ -87,7 +87,7 @@ A piece of ice. Large balls are oxygen, small ones hydrogen, and dashed lines ar
 ::::
 
 ::: lean der:sti-ice-count
-**A computer checked this.** Lean took any number of molecules in which each one is bonded to exactly four others, and it counted two bonds for each molecule. A real piece of ice has a surface, and the molecules there have fewer neighbours. In a crystal that you can see, they are a very small part.
+**A computer checked this.** Lean took any number of molecules in which each one is bonded to exactly four others, and it counted two bonds for each molecule. A real piece of ice has a surface, and the molecules there have fewer neighbours. In a crystal that you can see, they are a tiny part.
 :::
 
 ::: example ex:sti-ice-bond (The price of one hydrogen bond)
