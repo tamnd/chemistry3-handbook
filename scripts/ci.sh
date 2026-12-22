@@ -22,7 +22,7 @@
 # elements.yaml, check the roadmap (roadmap.yaml is current, catalogue.py check and coverage, regen.py --check), check the text for
 # em and en dashes, run
 # gofmt, go vet and go test in sims/ and examples/, run `chb check` for the English and
-# the Vietnamese text, and on request `chb build --all --draft`.
+# the Vietnamese text, and on request `chb build --all --draft`. The Go tests and the two runs of `chb check` run side by side.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -174,10 +174,21 @@ elif [ "$rc" != 1 ]; then
 fi
 echo "none"
 
-if [ "$sims" = 1 ]; then
+# A picture with an old hash in its record is drawn again and compared (F010, or F003), which needs Tectonic and
+# pdftocairo. A runner of GitHub gets them only when there is such a picture.
+if [ "$chb" = 1 ] && [ "${GITHUB_ACTIONS:-}" = true ]; then
+  step "pictures with an old record"
+  old="$(chb figs --old)"
+  echo "${old:-none}"
+  if [ -n "$old" ]; then scripts/drawing-tools.sh; fi
+fi
+
+# The three slow parts run side by side, each with its own log: the Go tests, chb check, and chb check for the Vietnamese
+# text. The logs are printed one after the other at the end, and one part that fails makes the whole script fail.
+go_part() {
   # The Go modules of the handbook: the simulations of sims/ (github.com/tamnd/chemistry3-handbook/sims, sims/README.md)
   # and the code of the worked examples of examples/ (github.com/tamnd/chemistry3-handbook/examples).
-  go="${GO:-go}"
+  local go="${GO:-go}" gofmt mod unformatted
   command -v "$go" >/dev/null || { echo "ci: Go is not installed; install it, set GO, or run with --no-go" >&2; exit 1; }
   gofmt="$("$go" env GOROOT)/bin/gofmt"
   for mod in sims examples; do
@@ -194,41 +205,69 @@ if [ "$sims" = 1 ]; then
       echo "$unformatted" >&2
       exit 1
     fi
-    (cd "$mod" && "$go" vet ./... && "$go" test ./...)
+    cd "$mod"
+    "$go" vet ./...
+    "$go" test ./...
+    cd ..
   done
-else
-  step "go"
-  echo "off: SIMS_CHECK=0 or --no-go"
-fi
+}
 
-if [ "$chb" = 1 ]; then
-  # A picture with an old hash in its record is drawn again and compared (F010, or F003), which needs Tectonic and
-  # pdftocairo. A runner of GitHub gets them only when there is such a picture.
-  if [ "${GITHUB_ACTIONS:-}" = true ]; then
-    step "pictures with an old record"
-    old="$(chb figs --old)"
-    echo "${old:-none}"
-    if [ -n "$old" ]; then scripts/drawing-tools.sh; fi
-  fi
-
+english_part() {
   step "chb check"
   chb check
+}
 
-  # The Vietnamese text. --no-web leaves out the dry run of the web reader (P001), to save time.
+# --no-web leaves out the dry run of the web reader (P001), to save time.
+vietnamese_part() {
   step "chb check --lang vi"
   chb check --lang vi --no-web
+}
 
-  if [ "$build" = 1 ]; then
-    if compgen -G "content/*/*/index.md" >/dev/null; then
-      step "chb build --all --draft"
-      chb build --all --draft
-    else
-      step "chb build: no chapter yet"
-    fi
-  fi
-else
+# A pull request that changes no file which the Go tests read does not run them. A push to main and a release always do.
+if [ "$sims" = 1 ] && [ -n "${CHANGES_BASE:-}" ] \
+  && git diff --quiet "$CHANGES_BASE" HEAD -- sims examples data scripts .github EDITION; then
+  sims=unchanged
+fi
+
+parts=()
+if [ "$sims" = 1 ]; then parts+=(go_part); fi
+if [ "$chb" = 1 ]; then parts+=(english_part vietnamese_part); fi
+
+pids=()
+for part in ${parts[@]+"${parts[@]}"}; do
+  ("$part") >"${tmp}/${part}.log" 2>&1 &
+  pids+=("$!")
+done
+bad=""
+n=0
+for part in ${parts[@]+"${parts[@]}"}; do
+  rc=0
+  wait "${pids[$n]}" || rc=$?
+  cat "${tmp}/${part}.log"
+  [ "$rc" = 0 ] || bad="${bad} ${part}"
+  n=$((n + 1))
+done
+if [ -n "$bad" ]; then
+  echo "ci: these parts failed:${bad}" >&2
+  exit 1
+fi
+
+case "$sims" in
+  1) ;;
+  unchanged) step "go"; echo "not run: the pull request changes no file that the Go tests read" ;;
+  *) step "go"; echo "off: SIMS_CHECK=0 or --no-go" ;;
+esac
+
+if [ "$chb" != 1 ]; then
   step "chb check"
   echo "off: CHB_CHECK=0 or --no-chb (the switch is in .github/workflows/ci.yml)"
+elif [ "$build" = 1 ]; then
+  if compgen -G "content/*/*/index.md" >/dev/null; then
+    step "chb build --all --draft"
+    chb build --all --draft
+  else
+    step "chb build: no chapter yet"
+  fi
 fi
 
 printf '\nci: all checks passed\n'

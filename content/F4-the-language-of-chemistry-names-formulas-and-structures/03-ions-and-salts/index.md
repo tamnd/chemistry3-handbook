@@ -26,7 +26,7 @@ After this chapter you can:
 - say when a name needs a Roman numeral, and find the numeral;
 - find an oxidation number with four rules, and say what it is not;
 - read a hydrate, and find its water from a loss of mass;
-- name a molecule of two non-metals and four common acids.
+- name a molecule of two nonmetals and four common acids.
 
 ## Are you ready?
 

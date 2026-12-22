@@ -1,1 +1,0 @@
-- Fixed: Volume P2, two sentences that read as an instruction to boil water on a stove and to dilute vinegar without safety glasses are now descriptions (Chapters 3 and 8).

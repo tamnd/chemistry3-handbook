@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.64pt" height="137.97pt" viewBox="0 0 345.64 137.97">
 <!-- figure f1-09-arrows-that-stay from figs/F1/f1-09-arrows-that-stay.py, function arrows_that_stay; fig:eig-arrows-that-stay -->
-<metadata id="m3-figure">{"name": "f1-09-arrows-that-stay", "source": "figs/F1/f1-09-arrows-that-stay.py", "function": "arrows_that_stay", "labels": ["fig:eig-arrows-that-stay"], "sha256": "74dee37d4e659b904edebdeeab0ef80ddb142d08519bd28ef9fbed94c62f346c", "kind": "drawing", "alt": "Left: ten arrows of equal length from one point, and beside each a coloured arrow, where the matrix sends it. Most of them are turned a little toward one line. Right: two arrows of the fan. The green one, up and to the right, is its own image. The violet one, down and to the right, becomes shorter by a factor of 0.69 and keeps its direction."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-arrows-that-stay", "source": "figs/F1/f1-09-arrows-that-stay.py", "function": "arrows_that_stay", "labels": ["fig:eig-arrows-that-stay"], "sha256": "fd2cd2949cb916b1587a650654a518d7a47eab52ffc530101dcfc8119383b159", "kind": "drawing", "alt": "Left: ten arrows of equal length from one point, and beside each a coloured arrow, where the matrix sends it. Most of them are turned a little toward one line. Right: two arrows of the fan. The green one, up and to the right, is its own image. The violet one, down and to the right, becomes shorter by a factor of 0.69 and keeps its direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

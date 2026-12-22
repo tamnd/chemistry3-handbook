@@ -2,7 +2,7 @@
 title: One law for all gases
 ---
 
-Blow up a balloon, tie it, and put it into the freezer. An hour later it is smaller and a little soft. Leave it on the table, and it fills out again. The knot was closed all the time, so no air came or went.
+An adult blows up a balloon, ties it and puts it into the freezer. An hour later it is smaller and a little soft. On the table it fills out again. The knot was closed all the time, so no air came or went.
 
 By how much did it shrink? Say a number before you read on. The freezer has −18 °C and the kitchen 22 °C. A half, a third, a tenth?
 
@@ -48,7 +48,7 @@ $$ \frac{V_2}{V_1} = \frac{T_2}{T_1} = \qty{0.864}{}. $$
 The balloon loses 14 percent of its volume. Its width goes with the cube root of the volume, and $\sqrt[3]{0.864} = 0.952$. A balloon of 25 cm shrinks to 23.8 cm.
 :::
 
-Were you far off? @fig:gas-balloon-in-the-cold has the two sizes side by side. The difference is about the width of a finger. If you try it, use a tape around the balloon, because the eye misses it. You may find a bit more, since the damp of your breath turns to water and ice in the cold.
+Were you far off? @fig:gas-balloon-in-the-cold has the two sizes side by side. The difference is about the width of a finger. If you try it, do it with an adult, and read the safety box of @lab:sha-balloons first. A piece of a balloon can choke a child, and some people are allergic to latex. Those balloons are no larger than 15 cm across, so yours loses only 7 mm. Put a tape around it, because the eye misses the change. You may find a bit more, since the damp of your breath turns to water and ice in the cold.
 
 ::: figure fig:gas-balloon-in-the-cold {fig=p1-13-balloon-in-the-cold width=0.8}
 The same balloon at the table and fresh from the freezer, to one scale. Calculated for dry air.

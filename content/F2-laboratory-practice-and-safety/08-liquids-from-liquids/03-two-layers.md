@@ -64,7 +64,7 @@ Not through the tap. The stem is wet with the lower layer, and the upper one wou
 
 In the ring nothing much happens. The two layers touch on an area like the palm of a hand, and a dye or an acid needs hours to find its way across. A trained person shakes the funnel, and the one border becomes the surface of a thousand drops. @fig:dis-shake-and-vent shows how that is done. Look at the tap in each picture.
 
-::: figure fig:dis-shake-and-vent {fig=f2-08-shake-and-vent width=1}
+::: figure fig:dis-shake-and-vent {fig=f2-08-shake-and-vent width=1 interactive=shake-and-vent}
 How a trained person shakes a separating funnel in a hood. The tap is opened when the stem points up, so that gas can leave and the layers stay inside. Then it is shut before the next shake, and (c) and (d) go on in turns until no gas comes any more.
 :::
 
@@ -123,10 +123,12 @@ The same test works outside the funnel: a few drops of a layer go into a small g
 One mistake at the funnel cannot be repaired, and it is made with the hands and not with the head. The bench is full, one of the flasks holds "only the water", and the waste bottle is near. In @fig:dis-keep-both somebody has seen this moment coming.
 
 ::: figure fig:dis-keep-both {fig=f2-08-keep-both width=0.8}
-The labels say what is certain. "Lower layer" is a fact, and "the water" is an opinion.
+The labels say what is certain. "Lower layer" is a fact, and "the water" is an opinion. A watch glass lies on each mouth, and the flasks wait in the hood.
 :::
 
-If the wrong layer goes on through the next steps, you lose an hour. If it is in the waste, you lose the substance. So both layers get a flask and a label at once, and both stay on the bench until the substance has been weighed [@nichols2024extraction]. Look at the words on the labels. They say where the layer was. What it is may turn out later.
+If the wrong layer goes on through the next steps, you lose an hour. If it is in the waste, you lose the substance. So both layers get a flask and a label at once, and both are kept until the substance has been weighed [@nichols2024extraction]. Look at the words on the labels. They say where the layer was. What it is may turn out later.
+
+The waiting has its own rules, because the solvent does not stop giving vapour. A glass lies loosely over the mouth of each flask. A tight stopper would be wrong, because after a wash with hydrogencarbonate gas may still come. The flask with the solvent waits in the hood, far from anything hot. When the substance has been weighed, each layer goes into its own waste bottle on the same day.
 
 ::: check chk:dis-two-layers
 1. The funnels of @fig:dis-check-layers hold water and a solvent, without colours. In which layer is the water in (a), (b) and (c)? In two of them you see the same picture. What would you do if the caption were missing?

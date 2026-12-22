@@ -1,0 +1,14 @@
+key: bradley2014
+type: dataset
+authors:
+  - Jean-Claude Bradley
+  - Antony Williams
+  - Andrew Lang
+title: Jean-Claude Bradley Open Melting Point Dataset
+publisher: figshare
+year: 2014
+doi: 10.6084/m9.figshare.1031637.v2
+url: https://doi.org/10.6084/m9.figshare.1031637.v2
+accessed: 2026-12-23
+open: true
+note: An open collection of 28 645 printed melting points, in the public domain (CC0). Used for the many values of aspirin and other white solids, and for the count of substances that melt near 133 °C.

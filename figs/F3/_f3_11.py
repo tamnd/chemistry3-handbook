@@ -28,10 +28,10 @@ def near(value, printed, digits):
     return abs(value - printed) <= 0.5000001 * 10.0 ** -digits
 
 
-def trial(folder, name, sample):
+def trial(path, sample):
     """{laboratory: [results]} for one sample, in the order of the table, without empty cells and results like <0.010."""
     out = {}
-    with open(os.path.join(ROOT, "data", "F3", folder, "extract", name), newline="", encoding="utf-8") as fh:
+    with open(os.path.join(ROOT, path), newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             v = [float(r[k]) for k in ("a_mg_per_kg", "b_mg_per_kg", "c_mg_per_kg") if r[k] != "nan" and "<" not in r[k]]
             if r["sample"] == sample and v:
@@ -59,7 +59,7 @@ def ordered(t):
 
 
 # ------------------------------------------------------------------------------------------ iodine in the tablets
-IODINE = trial("nist-iodine-2016", "iodine.csv", "tablets")
+IODINE = trial("data/F3/nist-iodine-2016/extract/iodine.csv", "tablets")
 NINE = {k: v for k, v in IODINE.items() if len(v) == 3}
 assert len(IODINE) == 11 and sum(map(len, IODINE.values())) == 30 and len(NINE) == 9
 assert set(IODINE) - set(NINE) == {"L103", "L152"}
@@ -77,7 +77,7 @@ assert (round(LIMIT_IN), round(LIMIT_BOTH)) == (19, 41)
 assert sum(abs(v[i] - v[j]) > LIMIT_IN for v in EIGHT.values() for i, j in ((0, 1), (0, 2), (1, 2))) == 2
 
 # ------------------------------------------------------------------------------------------ cadmium in the chocolate
-CADMIUM = trial("nist-cadmium-2020", "cadmium.csv", "chocolate")
+CADMIUM = trial("data/F3/nist-cadmium-2020/extract/cadmium.csv", "chocolate")
 TWENTY = without(CADMIUM, "D019")
 assert len(CADMIUM) == 21 and near(mean(mean(v) for v in TWENTY.values()), 0.0704, 4)
 assert [round(1000 * x, 1) for x in split(TWENTY)] == [3.2, 5.0, 4.7, 5.6]
@@ -112,6 +112,49 @@ def bottle(c, x, y, w, h, fill, label="", size="footnotesize"):
         c.text((x, y + 0.3 * h), label, pos="center", size=size)
 
 
-__all__ = ["BOTH", "CADMIUM", "EIGHT", "E_BOTH", "E_IN", "E_OUT", "IN", "IODINE", "KNOWN", "LIMIT_BOTH", "LIMIT_IN", "NINE", "NIST", "NIST_U95", "OUT",
-           "S_BOTH", "S_IN", "S_OUT", "TWENTY", "bottle", "house", "mean", "median", "near", "ordered", "ph", "six", "split", "stdev", "tint",
-           "without"]
+# ------------------------------------------------------------------------------------------ the rule of Horwitz, and four trials
+def horwitz(fraction):
+    """The scatter between laboratories in percent, 2^(1 - 0.5 log C)."""
+    return 2.0 ** (1 - 0.5 * math.log10(fraction))
+
+
+assert [round(horwitz(x)) for x in (1, 1e-2, 1e-6, 1e-9)] == [2, 4, 16, 45] and round(horwitz(7e-8)) == 24 and near(horwitz(130e-6), 7.7, 1)
+
+
+def percent(t):
+    """(mass fraction, s_R in percent of the mean of the means) of a trial in mg/kg."""
+    m = mean(mean(v) for v in t.values())
+    return m * 1e-6, 100 * split(t)[3] / m
+
+
+CAT = without(trial("data/F3/nist-iodine-2016/extract/iodine.csv", "cat-food"), "L137", "L179")
+PEANUT = without(trial("data/F3/nist-cadmium-2020/extract/cadmium.csv", "peanut-butter"), "D019")
+TRIALS = {"iodine, tablets": percent(EIGHT), "iodine, cat food": percent(CAT), "cadmium, chocolate": percent(TWENTY), "cadmium, peanut butter": percent(PEANUT)}
+assert near(TRIALS["cadmium, chocolate"][1], 8.0, 1) and round(TRIALS["iodine, tablets"][1]) == 11 and round(percent(NINE)[1]) == 21
+
+# ------------------------------------------------------------------------------------------ six institutes and PCB 28
+# NIST TN 1900, Exhibit 13, page 44: (institute, value, standard uncertainty) in micrograms per kilogram.
+PCB = [("IRMM", 34.30, 1.03), ("KRISS", 32.90, 0.69), ("NARL", 34.53, 0.83), ("NIST", 32.42, 0.29), ("NMIJ", 31.90, 0.40), ("NRC", 35.80, 0.38)]
+
+
+def join(values, extra=0.0):
+    """(weighted mean, its uncertainty, chi squared, shares) for (name, x, u) with a common extra scatter."""
+    w = [1 / (u * u + extra * extra) for _, _, u in values]
+    m = sum(a * x for a, (_, x, _) in zip(w, values, strict=True)) / sum(w)
+    return m, sum(w) ** -0.5, sum(a * (x - m) ** 2 for a, (_, x, _) in zip(w, values, strict=True)), [a / sum(w) for a in w]
+
+
+assert near(join(PCB)[0], 33.30, 2) and near(join(PCB)[1], 0.18, 2) and round(join(PCB)[2]) == 68 and near(math.sqrt(join(PCB)[2] / 5), 3.7, 1)
+assert near(join(PCB, 1.4)[0], 33.6, 1) and near(join(PCB, 1.4)[1], 0.6, 1) and round(join(PCB, 1.4)[2]) == 5
+assert round(100 * join(PCB)[3][3]) == 40 and round(100 * join(PCB, 1.4)[3][3]) == 19
+
+# ------------------------------------------------------------------------------------------ the scores
+SIGMA = 10
+SCORES = {k: (mean(v) - NIST) / SIGMA for k, v in IODINE.items()}
+assert near(SCORES["L137"], 7.3, 1) and near(SCORES["L139"], -2.8, 1) and near(SCORES["L103"], -2.6, 1)
+assert sum(abs(z) < 2 for z in SCORES.values()) == 8
+
+
+__all__ = ["BOTH", "CADMIUM", "EIGHT", "E_BOTH", "E_IN", "E_OUT", "IN", "IODINE", "KNOWN", "LIMIT_BOTH", "LIMIT_IN", "NINE", "NIST",
+           "NIST_U95", "OUT", "PCB", "SCORES", "SIGMA", "S_BOTH", "S_IN", "S_OUT", "TRIALS", "TWENTY", "bottle", "horwitz", "house", "join",
+           "mean", "median", "near", "ordered", "percent", "ph", "six", "split", "stdev", "tint", "without"]

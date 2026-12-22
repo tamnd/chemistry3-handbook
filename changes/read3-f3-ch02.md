@@ -1,1 +1,0 @@
-- Fixed: F3 Chapter 2, after a second reading: with the molar mass that the table lab gives for magnesium a third row fell out of the band, the Ottawa sum was one kilogram off, the slider of the sugar cube started at 0.0 kg and named too little sugar for the pool, and the lab now says which rounding the band stands for and what Hem allows for a balance of charges.

@@ -34,7 +34,7 @@ chbFigure("calcite-3d", (function () {
         say: v.n === 1 ? "one" : v.tilt >= 60 && v.n >= 4 ? "above" : "flat" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 158, cy: H / 2, scale: 22 }, all = [], vi = t.lang === "vi", k;
+      var o = { turn: v.turn, tilt: v.tilt, cx: 158, cy: H / 2, scale: 21 }, all = [], vi = t.lang === "vi", k;
       function ball(p, r, fill) {
         var q = S.place(p, o, true);
         all.push({ z: q.z, svg: '<circle cx="' + t.f2(q.x) + '" cy="' + t.f2(q.y) + '" r="' + t.f2(o.scale * q.f * r) + '" fill="' + fill + '" stroke="#1a1a1a" stroke-width="0.8"/>' });

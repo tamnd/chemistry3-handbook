@@ -2,7 +2,7 @@
    first slider changes only the place that has another number of carbon atoms. The places are those of structures/caffeine.yaml
    and structures/theobromine.yaml, calculated shapes; each molecule is turned as a whole. */
 chbFigure("caffeine-models", (function () {
-  var S = chbSpace, W = 420, H = 230, SCALE = 25;
+  var S = chbSpace, W = 420, H = 230, SCALE = 23;
   var CAFFEINE = { atoms: [["C", 2.083, 2.442, 0.0], ["N", 1.573, 1.094, 0.0], ["C", 2.32, -0.054, 0.0], ["N", 1.559, -1.129, 0.0],
       ["C", 0.286, -0.644, 0.0], ["C", 0.26, 0.718, 0.0], ["C", -0.943, 1.474, 0.0], ["O", -0.955, 2.701,
       0.0], ["N", -2.087, 0.671, 0.0], ["C", -3.381, 1.325, 0.0], ["C", -2.102, -0.74, 0.0], ["O", -3.167,

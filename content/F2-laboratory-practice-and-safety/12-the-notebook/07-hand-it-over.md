@@ -24,7 +24,7 @@ The work at the table is @lab:cry-three-parts in Chapter 7, once by you and once
 - **The battery:** a pocket scale can have a button battery in it. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after each weighing the scale goes where no small child can reach it.
 - **Swallowed?** When somebody has swallowed a clip, a magnet or a battery, or perhaps has, call the emergency number of your country at once and go to a hospital. Do not wait for pain, and do not make the person vomit.
 - **The sand:** pour it slowly and near the bowl, because its dust is bad for the lungs. Do not blow at it, and wipe up what falls with a wet cloth.
-- **Not for food:** nobody tastes the salt. Write "lab, not food" on the plates.
+- **Not for food:** nobody tastes the salt. Write "lab, not food" on the plates. What touched the sand does not go back to the kitchen.
 - **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **The table:** take plastic and no glass, and wipe up water at once. The plates dry in open air, with no oven, no stove and no hair dryer.
 - **Throw away:** the sand and the paper go into the bin and never into the sink. The salt goes into the sink with water.
@@ -72,6 +72,8 @@ Only the first one of these belongs into *what I saw*. Look at how the two of yo
 | Choices that the page left open | 3 | |
 | Came back in the first run | 31.4 of 32.0 g, 98.1 % | |
 | Came back in the second run | 31.2 of 32.1 g, 97.2 % | |
+
+Our invented scale has steps of 0.1 g. The lab of Chapter 7 asks for steps of 0.01 g, so write the second decimal too.
 
 1. **Sort the questions.** Put each one into the field that should have answered it, as in @ex:nbk-count-the-gaps. Which field failed most?
 2. **Did the repair work?** Our invented page went from 7 questions to 2. Did yours fall as well? A question that comes a second time was repaired in the wrong way.

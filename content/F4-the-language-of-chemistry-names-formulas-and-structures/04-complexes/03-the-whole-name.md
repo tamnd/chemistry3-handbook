@@ -10,7 +10,7 @@ Take a pencil and cut the word where a new piece begins. @fig:cpx-name does it f
 The name of the green salt, cut into its pieces. Each colour in the name is the same colour in the drawing.
 :::
 
-The ion in the bracket comes first, because it is the positive one. A space follows, and then the ion outside. That is the plan of every salt since Section 3.1, and only the first word has grown. Inside of that word the ligands come first, then the metal, then a numeral.
+The ion in the bracket comes first, because it is the positive one. A space follows, and then the ion outside. That is the plan of every salt since Section 3.2, and only the first word has grown. Inside of that word the ligands come first, then the metal, then a numeral.
 
 ## Which ligand first? {#sec:cpx-letters}
 

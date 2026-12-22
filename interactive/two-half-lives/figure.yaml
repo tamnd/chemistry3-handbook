@@ -1,0 +1,52 @@
+# F1, chapter 7. The chain A to B to C with two half-lives, against the six readings of the brass rod in Rutherford's book of 1905.
+# The misfit is the root of the mean square of the distances, in percent of the top. The still picture is figs/F1/f1-07-fit-valley.py.
+inputs:
+  - key: one
+    label: {en: "Half-life of the first step, min", vi: "Chu kỳ bán rã của bước đầu, phút"}
+    min: 20
+    max: 1000
+    step: 5
+    start: 300
+  - key: two
+    label: {en: "Half-life of the second step, min", vi: "Chu kỳ bán rã của bước sau, phút"}
+    min: 20
+    max: 1000
+    step: 5
+    start: 200
+readout:
+  - key: misfit
+    label: {en: "Misfit, in percent of the top", vi: "Độ lệch, phần trăm của đỉnh"}
+    unit: "%"
+    digits: 1
+  - key: top
+    label: {en: "Highest activity after", vi: "Độ phóng xạ cao nhất sau"}
+    unit: "min"
+    digits: 0
+say:
+  slow:
+    en: "The curve meets the six readings, with the slow step first. The misfit is {misfit} percent. Now exchange the two half-lives."
+    vi: "Đường cong khớp sáu số đo, với bước chậm đi trước. Độ lệch là {misfit} phần trăm. Bây giờ hãy đổi chỗ hai chu kỳ bán rã."
+  fast:
+    en: "The curve meets the six readings, with the fast step first. The misfit is {misfit} percent. Now exchange the two half-lives."
+    vi: "Đường cong khớp sáu số đo, với bước nhanh đi trước. Độ lệch là {misfit} phần trăm. Bây giờ hãy đổi chỗ hai chu kỳ bán rã."
+  band:
+    en: "You are in the light band. The curve comes close to the readings, and the misfit is {misfit} percent."
+    vi: "Bạn đang ở dải nhạt. Đường cong đi gần các số đo, và độ lệch là {misfit} phần trăm."
+  early:
+    en: "The curve misses the readings. Its top comes after {top} minutes, too early."
+    vi: "Đường cong lệch khỏi các số đo. Đỉnh của nó đến sau {top} phút, quá sớm."
+  late:
+    en: "The curve misses the readings. Its top comes after {top} minutes, too late."
+    vi: "Đường cong lệch khỏi các số đo. Đỉnh của nó đến sau {top} phút, quá muộn."
+# Worked out in a script of its own from the same formula, and the misfit of 660 and 55 min by hand in the text of the section: 1.1 percent.
+checks:
+  - in: {one: 660, two: 55}
+    out: {misfit: 1.1302208927343764, top: 215.0977500432694, say: slow}
+  - in: {one: 55, two: 660}
+    out: {misfit: 1.1302208927343733, top: 215.0977500432694, say: fast}
+  - in: {one: 300, two: 200}
+    out: {misfit: 16.545265752558073, top: 350.97750043269366, say: late}
+  - in: {one: 140, two: 140}
+    out: {misfit: 3.263358164335233, top: 201.97730572445488, say: band}
+  - in: {one: 100, two: 50}
+    out: {misfit: 29.969867226208454, top: 100.0, say: early}

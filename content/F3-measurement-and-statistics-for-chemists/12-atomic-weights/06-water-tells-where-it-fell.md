@@ -19,10 +19,10 @@ One cloud and four rains, computed. Above each cloud: the part of the water that
 ::: derivation der:awt-rain (What one rain does to a cloud) {lean="none: a balance of heavy atoms with one division; the content is the model"}
 Let the cloud have the ratio $R$ of heavy to light atoms before the rain. A part $f$ of its water stays as vapour, with the new ratio $R'$. The rest falls. The vapour is lighter than the rain by 100 ‰, so the rain has $R'/0.9$. Heavy atoms are so few that we may count water by its light atoms. No heavy atom gets lost, and so
 $$ R = f R' + (1 - f)\,\frac{R'}{0.9}, \qquad \frac{R'}{R} = \frac{1}{f + (1-f)/0.9}. $$ {#eq:awt-rain}
-With $f = 0.8$ this is 0.978. Each such rain multiplies the ratio by 0.978, both in the cloud and in the rain that follows.
+With $f = 0.8$ this is 0.9783. Each such rain multiplies the ratio by 0.9783, both in the cloud and in the rain that follows.
 :::
 
-The first rain has $0.978 - 1$, or $-22$ ‰. The second has $0.978^2 - 1$, or $-43$ ‰, and the fourth has $-84$ ‰. After eight rains the cloud has 17 percent of its water left, and the rain is at $-161$ ‰.
+The first rain has $0.9783 - 1$, or $-22$ ‰. The second has $0.9783^2 - 1$, or $-43$ ‰, and the fourth has $-84$ ‰. After eight rains the cloud has 17 percent of its water left, and the rain is at $-161$ ‰.
 
 This is a poor cloud. It keeps one temperature from the beach to the mountain, and it takes up no new water on the way. But it foretells three things that you can look for. Rain should become lighter towards the inside of a continent. It should become lighter up a mountain, because rising air cools and loses water. And it should become lighter towards the poles, where the air has a long and cold way behind it. The report on the ranges of the elements names the same three: distance from the coast, altitude and latitude. On the side of a mountain that faces the wind, 100 m of height bring 1.5 to 4 ‰ [@usgsranges2002, p. 5].
 

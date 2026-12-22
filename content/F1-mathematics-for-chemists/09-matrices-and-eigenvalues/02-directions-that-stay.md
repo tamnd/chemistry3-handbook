@@ -108,7 +108,7 @@ $$ \lambda = \frac{s}{2} \pm \sqrt{\left(\frac{s}{2}\right)^2 - p}. $$
 Why? Move $p$ to the right and add $(s/2)^2$ on both sides. Then the left side is the square $(\lambda - s/2)^2$, and you take the root. The two answers have the sum $s$ and the product $p$. So you can sometimes guess them: which two numbers have the sum 7 and the product 10? They are 2 and 5. For the glucose the sum is 1.69 and the product is 0.69.
 :::
 
-The remark has a present in it. *The two eigenvalues have the sum $a + d$ and the product $ad - bc$.* This test takes a moment, and it finds most slips. It also explains why the glucose has the eigenvalue 1. Each column of its matrix has the sum 1, so no molecules are lost, and a closed glass must have a state of rest.
+The remark has a present in it. *The two eigenvalues have the sum $a + d$ and the product $ad - bc$.* This test takes a moment, and it finds most slips. It also explains why the glucose has the eigenvalue 1. Each column of its matrix has the sum 1, so $c = 1 - a$ and $b = 1 - d$. Put this into the determinant, and it becomes $a + d - 1$. Two numbers with the sum $a + d$ and the product $a + d - 1$ are 1 and $a + d - 1$. So every closed glass that is changed by such a matrix has a state of rest.
 
 ## The whole way, once {#sec:eig-way}
 
@@ -124,9 +124,9 @@ Take a matrix without chemistry. You will meet it again, since two equal pendulu
 *Check.* The rows give (2 + 1, 1 + 2) = 3 (1, 1), and (2 − 1, 1 − 2) = 1 (1, −1).
 :::
 
-In the example both rows said the same. This is no accident. At an eigenvalue the two equations are multiples of each other, because the area is zero. If your two rows disagree, the number $\lambda$ is wrong, and you know it before you write anything else.
+In the example both rows said the same. This is no accident. At an eigenvalue the two equations are multiples of each other, because the area is zero. If your two rows disagree by more than the rounding, the number $\lambda$ is wrong, and you know it before you write anything else.
 
-How many directions can stay? The quadratic equation has two answers, or one, or none, and @fig:eig-how-many has a matrix for each case. A turn by 30° keeps no direction. Its equation is $\lambda^2 - 1.73\,\lambda + 1 = 0$, and under the root you find a negative number. Chapter 10 has numbers that solve even this one, and they are made for turning things.
+How many directions can stay? The quadratic equation has two answers, or one, or none, and @fig:eig-how-many has a matrix for each case. (With one answer it can also happen that every direction stays. A matrix that doubles all arrows is an example.) A turn by 30° keeps no direction. Its equation is $\lambda^2 - 1.73\,\lambda + 1 = 0$, and under the root you find a negative number. Chapter 10 has numbers that solve even this one, and they are made for turning things.
 
 ::: figure fig:eig-how-many {fig=f1-09-how-many width=1}
 Grey arrows go in. Red ones are turned, and green and violet ones keep their line. The violet pair in the last picture has a negative factor: the arrow up goes down, and the arrow down goes up.

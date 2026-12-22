@@ -1,7 +1,7 @@
 /* P1, chapter 2: a molecule of glucose that turns. The slider picks one element, and the atoms of the others fade. The
    places are those of structures/beta-d-glucose.yaml, a calculated shape; `chb model beta-d-glucose` prints them. */
 chbFigure("glucose-turn", (function () {
-  var S = chbSpace, W = 420, H = 230;
+  var S = chbSpace, W = 420, H = 262;
   var GLUCOSE = { atoms: [["C", 2.437, 1.103, -0.293], ["C", 1.071, 0.623, 0.218], ["C", 0.758, -0.796, -0.289], ["C", -0.626, -1.223,
       0.203], ["C", -1.67, -0.182, -0.191], ["C", -1.223, 1.205, 0.3], ["O", 0.057, 1.545, -0.211], ["O", -2.162,
       2.158, -0.179], ["O", -2.939, -0.552, 0.369], ["O", -0.95, -2.502, -0.362], ["O", 1.739, -1.737, 0.161], ["O",
@@ -26,7 +26,7 @@ chbFigure("glucose-turn", (function () {
       return { n: n, g: g, share: 100 * g / WHOLE, say: ["all", "c", "h", "o"][v.pick] };
     },
     draw: function (v, m, t) {
-      var parts = S.molecule(GLUCOSE, { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 34 }, t.f2);
+      var parts = S.molecule(GLUCOSE, { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 32 }, t.f2);
       var first = GLUCOSE.bonds.length;                       // each bond is single, so the atoms begin here
       parts = parts.map(function (p, i) {
         var fade = v.pick && (i < first || GLUCOSE.atoms[i - first][0] !== ELEMENTS[v.pick - 1][0]);

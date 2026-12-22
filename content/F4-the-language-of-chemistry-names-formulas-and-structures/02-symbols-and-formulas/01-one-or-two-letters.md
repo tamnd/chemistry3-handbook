@@ -8,7 +8,7 @@ People had this problem long before there were lessons in chemistry. Their first
 
 ## Signs that had to be drawn {#sec:sym-drawn}
 
-Seven metals were known in old times, and seven bodies that wander across the sky. The alchemists gave each metal to one of them [@giunta2026]. So a metal had the sign of its planet, and you see the seven in @fig:sym-old-signs.
+Seven metals were known in old times, and seven bodies that wander across the sky. As you read in Chapter 1, the alchemists gave each metal to one of them [@giunta2026]. So a metal had the sign of its planet, and you see the seven in @fig:sym-old-signs.
 
 ::: figure fig:sym-old-signs {fig=f4-02-signs-alchemy width=1}
 Seven metals with the signs of seven bodies of the sky. Three of the signs look like a ring with something on it. How quickly could you learn a hundred such signs?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.27pt" height="189.47pt" viewBox="0 0 353.27 189.47">
 <!-- figure f1-01-up-and-down from figs/F1/f1-01-up-and-down.py, function up_and_down; fig:uni-up-and-down -->
-<metadata id="m3-figure">{"name": "f1-01-up-and-down", "source": "figs/F1/f1-01-up-and-down.py", "function": "up_and_down", "labels": ["fig:uni-up-and-down"], "sha256": "05e2ba461a54d7f47965c4bbc0f08c26d367bad61ab693a92cbbd344efda4c75", "kind": "graph", "alt": "A graph over the temperature from 0 to 100 degrees Celsius. The vertical axis is logarithmic and goes from one eighth to eight. All three rows of points begin at one. The diffusion coefficient goes up to 7.6. The viscosity goes down to 0.16. The length stays near one and ends at 1.14."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-up-and-down", "source": "figs/F1/f1-01-up-and-down.py", "function": "up_and_down", "labels": ["fig:uni-up-and-down"], "sha256": "d79e447f4c98547df5e9031095093938f86c6798cd01d90403ec84bcad39d2b5", "kind": "graph", "alt": "A graph over the temperature from 0 to 100 degrees Celsius. The vertical axis is logarithmic and goes from one eighth to eight. All three rows of points begin at one. The diffusion coefficient goes up to 7.6. The viscosity goes down to 0.16. The length stays near one and ends at 1.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,1 @@
+- Added: the back matter of P2: tables of energies, entropies and acid constants, the symbols and units, a glossary, and the page on pictures, data and the next volumes.

@@ -1,0 +1,1 @@
+- Added: Sections 7 and 8 of Chapter 2 of "Reactions and Energy" in Vietnamese: the home lab with the colour meter, and the titration of vinegar.
