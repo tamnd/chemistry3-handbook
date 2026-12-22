@@ -19,13 +19,21 @@ Cadmium in one peanut butter, 18 laboratories with three results each. Four more
 ::: misconception mis:tru-more-digits (More digits on the display do not make it truer)
 A scale in the kitchen shows 150 g for an apple, and another one shows 153.27 g. Which one is nearer to the truth?
 
-You cannot say. The digits show how finely a scale divides its answer. The maker decides about them, and they cost little. If the zero of the second scale is off by 3 g, then all its fine digits are fine digits of a wrong number. What more digits do give you is a better chance to *see* a bias, once you put a known mass on the pan (@sec:tru-known-value).
+You cannot say. In both pictures of @fig:tru-more-digits the scales show the same, and each time another one is right. The digits show how finely a scale divides its answer. The maker decides about them, and they cost little. If the zero of the second scale is off by 3 g, then all its fine digits are fine digits of a wrong number. What more digits do give you is a better chance to *see* a bias, once you put a known mass on the pan (@sec:tru-known-value).
+:::
+
+::: figure fig:tru-more-digits {fig=f3-04-more-digits width=1}
+Two scales and one apple. The box is the display with few digits, and the thin line is the one with many. The dashed line is the mass of the apple, which you do not see. In (a) the scale with few digits is right, and in (b) the other one. The numbers are made up.
 :::
 
 ::: misconception mis:tru-calibrated (Calibrated does not mean exact)
 "This thermometer has been calibrated." So may you trust each number that it shows?
 
-Ask when, where on the scale, and how well. A calibration compares an instrument with known values, at a few points and on one day. Between two points you assume that nothing strange happens, and since that day the instrument may have drifted. The known values have an uncertainty of their own, and so has the correction that comes out (@sec:tru-doubt-of-correction). A good certificate says all this. "Calibrated" by itself says only that somebody looked.
+Ask when, where on the scale, and how well. A calibration compares an instrument with known values, at a few points and on one day. Between two points you assume that nothing strange happens, and since that day the instrument may have drifted (@fig:tru-calibrated-at-points). The known values have an uncertainty of their own, and so has the correction that comes out (@sec:tru-doubt-of-correction). A good certificate says all this. "Calibrated" by itself says only that somebody looked.
+:::
+
+::: figure fig:tru-calibrated-at-points {fig=f3-04-calibrated-at-points width=0.85}
+The error of a thermometer that was checked at three points (dots). The certificate gives the dots, and the user joins them with straight lines. The two curves are the real error, on the day of the check and one year later. The numbers are made up.
 :::
 
 ::: misconception mis:tru-blank-waste (A blank is not a wasted sample)
