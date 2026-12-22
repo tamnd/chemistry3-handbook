@@ -10,15 +10,15 @@ title: Six cups and one drop
 
 Write down two guesses. The last cup in which another person sees colour is number ______. If all cups are poured together, the water will look like cup number ______.
 
-::: lab lab:was-ten-bowls (Six cups and one drop) {kind=home kit=kitchen,measuring materials="water, food-colour 1 mL, coin 1 piece, safety-glasses 2 pieces"}
+::: lab lab:was-ten-bowls (Six cups and one drop) {kind=home kit=kitchen,pharmacy,measuring materials="water, food-colour 1 mL, coin 1 piece, safety-glasses 2 pieces"}
 
-You carry a tenth of the colour from cup to cup, then another person looks for the colour, and at the end all of it comes back into one bowl. Six cups are enough for this. The lab takes about an hour, and you need a second person.
+You carry a tenth of the colour from cup to cup, then another person looks for the colour, and at the end all of it comes back into one bowl, as in @fig:was-lab-six-cups. Six cups are enough for this. The lab takes about an hour, and you need a second person.
 
 ::: safety
 
 - **Wear:** safety glasses, both of you, because a drop of food colour can jump when a bottle is pressed. Wear old clothes, because the colour stains cloth and skin.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
-- **Cups and bowls** are of plastic and not of glass, because wet hands drop things.
+- **Cups and bowls:** they are of plastic and not of glass, because wet hands drop things.
 - **The floor:** wipe up each spill at once, because a wet floor is slippery.
 - **Only water and food colour.** No cleaning product comes near the cups, and nothing else from the house is tried in this row.
 - **Not for food.** Nobody drinks from the cups or tastes the water. Cups, bowls and spoon of this lab do not go back to the kitchen.
@@ -49,7 +49,7 @@ The row of cups and the two bowls. The scale stands under the cup that receives,
 
 1. Fill cups 2 to 6 and cup W with 180 g of water each. Put 200 g into cup 1. Set the scale to zero for each empty cup first.
 2. Let one drop of colour fall into cup 1. Stir until the water has no stripes.
-3. Put cup 2 on the scale and set it to zero. Pour from cup 1 until the display shows about 20 g. Write down what it really shows. It does not have to be 20.
+3. Put cup 2 on the scale and set it to zero. Pour from cup 1 until the display shows about 20 g. Write down what it shows. It does not have to be 20.
 4. Rinse the spoon in the sink and stir cup 2. Carry about 20 g from cup 2 into cup 3 in the same way, and go on to cup 6. Nothing is carried out of cup 6.
 
 **Where does the colour end?** Your helper has not seen the pouring.
@@ -68,7 +68,7 @@ A person who guesses is right five times out of five in only 1 of 32 rounds. So 
 
 **You see:** a strong colour, a pale one, and then water. In the bowl the colour is back.
 
-**The particles:** each pour takes about a tenth of the dye molecules along, together with a tenth of the water that they swim in. No molecule is destroyed by it. In cup 6 there are still very many of them, too few in each drop of water for an eye.
+**The particles:** each pour takes about a tenth of the dye molecules along, together with a tenth of the water that they swim in. No molecule is destroyed by it. In cup 6 there are still more of them than anybody could count, and yet too few in each drop of water for an eye.
 
 **The symbols:** let $m_k$ be the mass that you carried out of cup $k$, and $M_k$ the mass that was in the cup before. The cup passes on the share $m_k/M_k$ of what it got, and it keeps the rest. For a perfect hand the shares that stay are
 

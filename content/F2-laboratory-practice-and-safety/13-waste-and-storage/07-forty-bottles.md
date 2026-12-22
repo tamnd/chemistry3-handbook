@@ -92,7 +92,7 @@ If you put the diol to the solvents or the hypochlorite to the bases, you have a
 
 **The alphabet once more.** Without the five, 35 bottles are left, with 34 gaps. In 22 gaps the table says "apart", in 3 "ask" and in 9 "together". What would closed eyes give? Among the 35 bottles there are $35 \times 34/2 = 595$ pairs, and 461 of them should part, which is 77 percent. So a shelf without any order has about 26 bad gaps of 34. The alphabet has 22. It does a little better because some names begin with the metal, and salts of one metal stand side by side.
 
-**What can you conclude?** For these 40 substances the label is not enough to find the group, and the name with Section 10 of the data sheet is. The number 13 of 40 belongs to our choice of substances. With more solvents in the table it would be larger. What does not depend on the choice is the reason: a code says what a substance can do to you or to a fire, and a store asks what it does to the bottle beside it.
+**What can you conclude?** For these 40 substances the label is not enough to find the group, and the name with Section 10 of the data sheet is. The number 13 of 40 belongs to our choice of substances. With more solvents in the table it would be larger. The reason does not depend on the choice. A code says what a substance can do to you or to a fire, and a store asks what it does to the bottle beside it.
 
 ## Change one thing
 
