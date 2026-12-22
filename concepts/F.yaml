@@ -691,35 +691,35 @@
     en: wedge drawing
   forms:
     en: [wedge drawings]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/01-wedges
   prerequisites: [skeletal-formula]
 - id: newman-projection
   term:
     en: Newman projection
   forms:
     en: [Newman projections]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/03-along-the-bond
   prerequisites: [wedge-drawing]
 - id: chair-form
   term:
     en: chair form
   forms:
     en: [chair forms]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/04-the-chair
   prerequisites: [wedge-drawing]
 - id: fischer-projection
   term:
     en: Fischer projection
   forms:
     en: [Fischer projections]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/05-fischer
   prerequisites: [wedge-drawing]
 - id: haworth-projection
   term:
     en: Haworth projection
   forms:
     en: [Haworth projections]
-  home: F4/06-drawing-in-depth
+  home: F4/06-drawing-in-depth/06-rings-of-sugar
   prerequisites: [fischer-projection]
 - id: fishhook-arrow
   term:

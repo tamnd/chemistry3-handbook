@@ -1,0 +1,11 @@
+key: brecher2006
+type: article
+authors: [Jonathan Brecher]
+title: "Graphical representation of stereochemical configuration (IUPAC Recommendations 2006)"
+journal: Pure and Applied Chemistry
+volume: 78
+number: 10
+year: 2006
+doi: 10.1351/pac200678101897
+open: true
+note: Only the abstract was read, in the record of Crossref. It asks for solid wedges for bonds above the plane of the paper, hashed wedges for bonds below it, and the narrow end at the stereogenic centre. It asks not to use Fischer and Haworth projections when a computer has to read the structure.
