@@ -134,6 +134,12 @@ That is why the first thing in the set-up is not the heat but the clamp. It hold
 The weight of the flask pulls straight down. In (a) the arrow meets the foot. In (b) it goes past the foot, and the stand tips.
 :::
 
+The clamp has two joints, and each has its own screw. The *boss* is the block that holds the arm on the rod. At the other end of the arm two jaws hold the neck of the flask. They have a soft layer, because steel on glass gives scratches, and a scratch is where glass breaks. A chemist checks both screws, since the flask falls if one of the two is loose (@fig:bat-clamp-anatomy).
+
+::: figure fig:bat-clamp-anatomy {fig=f2-06-clamp-anatomy width=1}
+A clamp from above. The left screw holds the block on the rod, and the right one closes the jaws.
+:::
+
 The flask is filled to half at most, because a boiling liquid needs room. The level of the bath is about the level of the liquid. If the bath reaches higher, it heats a dry wall, and what dries there can burn like the soup (@fig:bat-bath-below-the-level).
 
 ::: figure fig:bat-bath-below-the-level {fig=f2-06-bath-below-the-level width=1}

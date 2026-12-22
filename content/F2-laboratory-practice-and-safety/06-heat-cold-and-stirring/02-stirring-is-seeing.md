@@ -38,6 +38,12 @@ Heat from below and a reagent from above. There are as many dots in (a) as in (b
 
 In a flask with a bath around it there is no room for a spoon. Under the top of the hot plate a motor turns a magnet, and in the flask lies a second one, a small bar with a coat of plastic. It follows. Nothing goes through the wall of the flask, and nothing can leak.
 
+The shape of the bar has to go with the ground of the vessel. Lay a straight bar of 3 cm into a round flask of about 100 mL, and it stands on its two ends. Under its middle there are almost 4 mm of nothing. An oval bar lies in the curve. On a flat ground the straight one is good, and many have a small ring around the middle, on which they turn (@fig:bat-stir-bar-shapes).
+
+::: figure fig:bat-stir-bar-shapes {fig=f2-06-stir-bar-shapes width=1}
+The same circle in (a) and (b), with a radius of 3.2 cm. The gap in (a) is computed from the circle and the length of the bar.
+:::
+
 That is a pretty idea with one weak point. The two magnets hold each other only through a distance, through the plate, the bath and the glass. If the motor turns too fast, or if a thick layer of solid lies in the way, the bar lets go. It then lies there and trembles, or it jumps about at the wall. The motor turns on. The dial for the stirring says the same number as before, and there is even a noise. Compare the two dials in @fig:bat-bar-that-lost-its-grip.
 
 ::: figure fig:bat-bar-that-lost-its-grip {fig=f2-06-bar-that-lost-its-grip width=1}

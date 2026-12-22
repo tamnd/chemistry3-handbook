@@ -10,6 +10,16 @@ A cup of warm water stands in ice water. How much faster does it get cold if som
 
 Write down your guess before you start. The still cup needs ______ times as long as the stirred one to get to 20 °C. In the still cup the warmest place is (at the top, at the ground, nowhere) ______.
 
+@fig:bat-cups-table shows the things on the table, and @fig:bat-three-runs the three runs. Read the safety box before you take out the first one.
+
+::: figure fig:bat-cups-table {fig=f2-06-two-cups-table width=1}
+The table from the side. The cup is drawn for 250 mL, with 150 mL in it, and it stands on the ground of the bowl.
+:::
+
+::: figure fig:bat-three-runs {fig=f2-06-three-runs width=1}
+One cup, three runs. The bowl is left out here. In each run the water starts at the same temperature.
+:::
+
 ::: lab lab:bat-two-cups (A still cup and a stirred one) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 450 mL, ice 500 g, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
 You let 150 g of warm water get cold in ice water, three times, always in the same cup. Two times it stands still, and the thermometer is once at the top and once at the ground. The third time you stir. Two people do this lab, you and an adult. Plan one hour.
