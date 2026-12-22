@@ -39,4 +39,4 @@ If you come here without Chapter 8, learn the first six stems: meth, eth, prop, 
 
 ## Predict
 
-A molecule with a smell of butter is called 3-hydroxybutan-2-one [@pubchem2026]. The name says that there are two places with oxygen in it, an OH and a C=O. Which of the two made the ending of the name? Why is the other one at the front, and could it be the other way round? Write your answer down. You can judge it later in this chapter.
+A molecule with a smell of butter is called 3-hydroxybutan-2-one [@pubchem2026]. The name says that there are two places with oxygen in it, an OH and a C=O. Which of the two made the ending of the name? Why is the other one at the front, and could it be the other way round? Write your answer down. You can judge it in @sec:grp-order.

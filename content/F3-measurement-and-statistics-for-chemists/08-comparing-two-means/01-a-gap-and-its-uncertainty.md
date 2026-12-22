@@ -77,14 +77,16 @@ Look at the last sentence of the law again. If you find a gap of $1.3\,u$, you k
 
 ## What the uncertainty leaves out {#sec:two-what-u-leaves-out}
 
-The $u$ of a gap comes from the scatter within the two groups. An error that sits in both groups drops out of the difference. If Rayleigh's balance showed 1 mg too much each day, both means are 1 mg too high, and the gap is right. This is why he used one globe for everything.
+The $u$ of a gap comes from the scatter within the two groups. An error that sits in both groups drops out of the difference. If Rayleigh's balance showed 1 mg too much each day, both means are 1 mg too high, and the gap is right. This is what one globe for everything is good for.
 
-But an error that sits in one group only goes straight into the gap, and $u$ does not contain it. The number 22 says that the two gases do not weigh the same. It does not say why. A trace of oxygen left in the gas from the air would make it heavier too, and Rayleigh had to rule this out by other tests (@sec:tru-second-method). A gap that is certain is the beginning of the chemistry and not its end.
+But an error that sits in one group only goes straight into the gap, and $u$ does not contain it. The number 22 says that the two gases do not weigh the same. It does not say why. Oxygen left in the gas from the air would make it heavier too. It would take 3 percent of oxygen to make this gap, and Rayleigh had to rule that out by other tests (@sec:tru-second-method). A gap that is certain is the beginning of the chemistry and not its end.
 
-There is a second riddle in the numbers. The fillings from compounds scatter ten times as much as those from the air (@fig:two-scatter-of-two-sources). It was the same globe on the same balance in the same winter. So the extra scatter has to come from the gas or from the way it was made. The numbers cannot tell us more than that.
+There is a second riddle in the numbers. The fillings from compounds scatter ten times as much as those from the air. It was the same globe on the same balance in the same winter. So the extra scatter has to come from the gas or from the way it was made.
+
+Rayleigh's page tells more, because it names the compound of each filling. The first four in the row are nitrogen from nitric oxide, and they scatter by 1.8 mg. The other four are from two other compounds, and they scatter by 0.4 mg (@fig:two-scatter-of-two-sources). With four fillings each this is a hint and no proof. But it says where to look first. It is also a good reason to write down where each sample came from, even when you think that it does not matter.
 
 ::: figure fig:two-scatter-of-two-sources {fig=f3-08-scatter-of-two-sources width=0.8}
-The standard deviations of the two kinds of fillings, in milligrams. Data: [@rayleigh1894].
+The standard deviations of the fillings, in milligrams, by the source of the nitrogen. Data: [@rayleigh1894].
 :::
 
 ## From the gap to the gas {#sec:two-from-gap-to-gas}

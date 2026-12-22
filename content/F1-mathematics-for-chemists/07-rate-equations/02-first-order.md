@@ -127,7 +127,7 @@ A curve from two hours foretells eight more, and it is never wrong by more than 
 
 What is missing? Look for the step that is not true. In step 3 we took $k$ out of the integral, and this is only allowed if $k$ stays the same all day. The tube was at 15.5 °C in the morning, at 18 °C after five and a half hours and at 14.5 °C in the evening. Without this step the derivation still works. It gives
 $$ \ln\frac{c}{c_0} = -\int_0^t k\,\mathrm{d}t'. $$ {#eq:req-k-varies}
-So the logarithm keeps count of the *area* under $k$. Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature. Wilhelmy says so himself: he explains the small deviations by the irregularities of the temperature [@wilhelmy1850].
+So the logarithm keeps count of the *area* under $k$. Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature. Wilhelmy says so himself: he explains the small deviations by the irregularities of the temperature [@wilhelmy1850; @leicester1952].
 
 This is a good habit: when a solution does not fit, do not throw the equation away at once. Go through the derivation and ask of each step what it needed.
 

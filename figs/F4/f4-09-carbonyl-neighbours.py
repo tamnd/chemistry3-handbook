@@ -8,13 +8,13 @@ FIVE = ((molecules.structure("structures/ethanal.yaml"), "aldehyde", "H", "ethan
         (molecules.structure("structures/acetone.yaml"), "ketone", "C", "propan-2-one", "one"),
         (molecules.structure("structures/ethanoic-acid.yaml"), "acid", "OH", "ethanoic acid", "oic acid"),
         (molecules.structure("structures/methyl-ethanoate.yaml"), "ester", "O", "methyl ethanoate", "oate"),
-        (molecules.structure("structures/acetamide.yaml"), "amide", "N", "ethanamide", "amide"))
+        (molecules.structure("structures/acetamide.yaml"), "amide", "NH$_2$", "ethanamide", "amide"))
 SAY = {"aldehyde": "a hydrogen", "ketone": "a carbon", "acid": "an OH", "ester": "an O with a chain", "amide": "a nitrogen"}
 
 
 @figure("f4-09-carbonyl-neighbours", size=(FULL, 1.95), aspect="auto", kind="structure",
         alt="Five drawings in a row with the same CH3 and C=O on the left. The neighbour on the right is, in turn, H, C, OH, "
-            "O with a chain, and N. Under them stand the names of the groups, aldehyde, ketone, acid, ester and amide, and "
+            "O with a chain, and NH2. Under them stand the names of the groups, aldehyde, ketone, acid, ester and amide, and "
             "the names ethanal, propanone, ethanoic acid, methyl ethanoate and ethanamide.")
 def carbonyl_neighbours(c):
     page(c, FULL, 1.95)
@@ -30,9 +30,9 @@ def carbonyl_neighbours(c):
         for s in (-0.05, 0.05):
             c.segment((mid[0] + s, mid[1]), (mid[0] + s, mid[1] + 0.5), width=0.9)
         c.text(top, r"\strut O", color="#B91C1C")
-        c.circle((right[0], right[1]), 0.25, fill=tint(colour, 0.72), color=None)
+        c.circle((right[0] + (0.12 if kind == "amide" else 0), right[1]), 0.33 if kind == "amide" else 0.25, fill=tint(colour, 0.72), color=None)
         c.segment(mid, (mid[0] + 0.42, mid[1] - 0.245), width=0.9)
-        c.text(right, rf"\strut {side}", color=colour)
+        c.text((right[0] + (0.12 if kind == "amide" else 0), right[1]), rf"\strut {side}", color=colour)
         if kind == "ester":
             c.segment((right[0] + 0.18, right[1] + 0.1), (right[0] + 0.55, right[1] + 0.32), width=0.9)
         ending(c, (x, 1.15), name, tail, kind, size="footnotesize")

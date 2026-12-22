@@ -5,6 +5,7 @@ that the text gives for them is checked here with an `assert`.
 """
 
 import csv
+import itertools
 import math
 import os
 
@@ -58,6 +59,23 @@ GLOBE_GAP, GLOBE_U, GLOBE_T = gap_of(COMPOUNDS, FROM_AIR)
 assert (f"{GLOBE_GAP:.4f}", f"{GLOBE_U:.5f}", f"{GLOBE_T:.0f}") == ("0.0106", "0.00049", "22")
 assert f"{1000 * (max(COMPOUNDS) - min(COMPOUNDS)):.1f}" == "3.7" and 0.46 < 100 * GLOBE_GAP / M_MADE < 0.47
 assert 9 < of_mean(COMPOUNDS) / of_mean(FROM_AIR) < 9.1 and 9.6 < deviation(COMPOUNDS) / deviation(FROM_AIR) < 9.7
+
+# By the compound: the first four are from nitric oxide, the next two from nitrous oxide, the last two from ammonium nitrite.
+_kinds = [g for d, g, e, m in sorted(WEIGHINGS) if g != "air" and not e]
+assert _kinds == ["nitric oxide"] * 4 + ["nitrous oxide"] * 2 + ["ammonium nitrite"] * 2
+FROM_NO, FROM_OTHERS = COMPOUNDS[:4], COMPOUNDS[4:]
+assert (f"{1000 * deviation(FROM_NO):.1f}", f"{1000 * deviation(FROM_OTHERS):.1f}") == ("1.8", "0.4")
+assert 3.2 < 100 * GLOBE_GAP / M_MADE * 28.013 / (31.998 - 28.013) < 3.3      # percent of oxygen that would make the gap
+
+
+def deals(a, b):
+    """The gap mean(second) - mean(first) for each way to put the labels on the readings, in the units of the readings.
+    It works with whole numbers of 0.00001, so that no gap is large or small by rounding."""
+    v = [round(1e5 * x) for x in a + b]
+    n, m, total = len(a), len(b), sum(round(1e5 * x) for x in a + b)
+    sums = (sum(c) for c in itertools.combinations(v, m))
+    return [(s * n - (total - s) * m) / (n * m) / 1e5 for s in sums]
+
 
 # ------------------------------------------------------------------------------------------------ the gaps inside the rod
 _rod = rows("youden-sp672", "extract", "rod.csv")

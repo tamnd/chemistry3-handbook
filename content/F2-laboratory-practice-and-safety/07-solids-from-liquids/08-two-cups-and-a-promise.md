@@ -120,5 +120,5 @@ These are the causes that we expect, because nobody has sent us a result yet.
 ## Change one thing
 
 - Make the cup of sugar twice, and give seeds to only one of them. How many days is the other one late?
-- Take the drained solution of the Epsom salt and let it stand open. What the curve would not give you, the air does. How much do you expect, all in all?
+- Take the drained solution of the Epsom salt and let it stand open. Its cup is marked "lab, not food" too, and it stands where no small child can reach it. What the curve would not give you, the air does. How much do you expect, all in all?
 - Foretell the sugar for 45 g of water in place of 40 g, and for 50 g. In one of the two you would wait forever. Which one?

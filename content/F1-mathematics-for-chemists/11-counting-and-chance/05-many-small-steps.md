@@ -45,7 +45,7 @@ How good is it for 100 coins? The table has the chances in percent.
 ::: example ex:cha-friend (The friend with 10,000 coins)
 In @sec:big-numbers somebody threw 10,000 coins and had 5,036 heads. How likely is exactly this number, and how likely is exactly 5,000?
 
-No calculator gives $10{,}000!$. The bell does it in one line. With $\sigma = 50$ the top is $1/(50\sqrt{2\pi}) = 0.80\,\%$. At $j = 36$ the factor is $\mathrm{e}^{-36^2/(2 \cdot 50^2)} = 0.77$, and the chance is 0.62 %.
+No pocket calculator gives $10{,}000!$. The bell does it in one line. With $\sigma = 50$ the top is $1/(50\sqrt{2\pi}) = 0.80\,\%$. At $j = 36$ the factor is $\mathrm{e}^{-36^2/(2 \cdot 50^2)} = 0.77$, and the chance is 0.62 %.
 
 *Look back.* The result of the friend is nearly as likely as the best one. For 5,500 heads the exponent is $-50$, and the factor is $2\times10^{-22}$.
 :::
@@ -82,7 +82,7 @@ Back to the strip of paper. Two dyes start in one spot. The blue one swims for h
 - A molecule that swims goes one step with the liquid.
 :::
 
-The way of a molecule is then a count, with the mean $Np$ and the spread $\sqrt{Np(1-p)}$. @fig:cha-column follows seventy molecules of each dye.
+The way of a molecule is then a count, with the mean $Np$ and the spread $\sqrt{Np(1-p)}$. @fig:cha-column shows seventy molecules of each dye.
 
 ::: figure fig:cha-column {fig=f1-11-column width=1}
 Two dyes on a strip after 25, 100 and 400 pieces of time, simulated with the seed 2. A small mark under the strip shows the mean of each colour. The height in the strip has no meaning.
@@ -118,7 +118,7 @@ The bell with the right mean and the right spread. (a) The flashes of 1910, with
 
 For the flashes it even gives a chance to less than none. It promises 76 empty intervals, and there were 57. The worst place is far out. Eleven or more flashes came 6 times. @eq:cha-poisson says 5.8 times, and the bell says 0.9. For the cell the bell is good near the middle, to 10 % between 22 and 39 ions. As a rule, trust it when the mean of a rare count is above about 25, and not many spreads away from the middle.
 
-The model can fail in another way too. If a strip gets too much dye, the molecules take the places from each other. Then one depends on the others, and the spot drags a tail. A peak that leans is a message: something here is not a sum of independent steps.
+The model can fail in another way too. If a strip gets too much dye, the molecules take the places from each other. Then one depends on the others, and the spot drags a tail. A peak that leans is a message: either the steps are few, or they are not independent.
 
 ::: check chk:many-small-steps
 1. You throw 400 coins. How likely are exactly 200 heads? And exactly 220?

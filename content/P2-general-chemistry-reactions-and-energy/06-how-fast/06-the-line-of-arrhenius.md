@@ -20,10 +20,15 @@ $$ k = A\,e^{-E_\mathrm{a}/RT}. $$ {#eq:fas-arrhenius}
 Here $R$ is the gas constant and $T$ the temperature in kelvin. $A$ is the **pre-exponential factor**. It has the unit of $k$.
 :::
 
-The model gave us the idea, and it does not prove the law. For $\ce{N2O5}$, which has the order one, the model does not even apply. Only the measured points can say whether the law holds. So we make it a straight line. Take the logarithm of both sides, with $k$ and $A$ divided by their unit:
-$$ \ln k = \ln A - \frac{E_\mathrm{a}}{R}\,\frac{1}{T}. $$ {#eq:fas-arrhenius-line}
+The model gave us the idea, and it does not prove the law. For $\ce{N2O5}$, which has the order one, the model does not even apply. Only the measured points can say whether the law holds. So we make it a straight line.
 
-On the horizontal axis stands $1/T$, on the vertical axis $\ln k$. The slope is $-E_\mathrm{a}/R$. A steep line belongs to a high activation energy. @fig:fas-arrhenius-1921 is the test.
+::: derivation der:fas-arrhenius-line (The line of Arrhenius)
+Take the logarithm of both sides of @eq:fas-arrhenius, with $k$ and $A$ divided by their unit:
+$$ \ln k = \ln A - \frac{E_\mathrm{a}}{R}\,\frac{1}{T}. $$ {#eq:fas-arrhenius-line}
+Plot $\ln k$ against $1/T$. This is a straight line with the slope $-E_\mathrm{a}/R$. And if the points of $\ln k$ lie on such a line, the exponential function takes you back to @eq:fas-arrhenius. When $E_\mathrm{a}$ is above zero, a higher $T$ makes $1/T$ smaller, so it makes $k$ larger: warm is faster.
+:::
+
+A steep line belongs to a high activation energy. @fig:fas-arrhenius-1921 is the test.
 
 ::: figure fig:fas-arrhenius-1921 {fig=p2-06-arrhenius-1921 width=0.8}
 Six rate constants over a factor of 6000 lie on one line, which gives an activation energy of 103.1 ± 0.5 kJ/mol. The vertical axis is logarithmic. The point at 0 °C comes from one run with solid $\ce{N2O5}$ [@daniels1921, Table VI].
@@ -48,7 +53,7 @@ The left side is the logarithm of a ratio, so the unit of $k$ does not matter. I
 :::
 
 ::: lean der:fas-arrhenius-two-point
-**A computer checked this.** Lean checked @eq:fas-arrhenius-two-point and turned it round: two rate constants at two different temperatures give exactly one $E_\mathrm{a}$. It took @eq:fas-arrhenius as true at both temperatures, with $A$ above zero. Two points always lie on a line, so they cannot tell you whether the law holds. Only more points can.
+**A computer checked this.** Lean checked the straight line of @der:fas-arrhenius-line, in both directions. It checked @eq:fas-arrhenius-two-point and turned it round: two rate constants at two different temperatures give exactly one $E_\mathrm{a}$. It took @eq:fas-arrhenius as true at both temperatures, with $A$ above zero. Two points always lie on a line, so they cannot tell you whether the law holds. Only more points can.
 :::
 
 ::: example ex:fas-ea-two-points (The barrier from two constants)

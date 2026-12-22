@@ -1,0 +1,36 @@
+# F1, chapter 1. The energy of light in four units. The reader drags the wavelength, and the energy of a photon (or of a mole of
+# photons) is shown on scales of kJ/mol, eV and waves per centimetre: E = hc/λ. The bond between two chlorine atoms, 242.6 kJ/mol
+# [cox1989], stands as a mark. The still picture is figs/F1/f1-01-energy-ladder.py.
+inputs:
+  - key: lam
+    label: {en: "Wavelength (nm)", vi: "Bước sóng (nm)"}
+    min: 240
+    max: 1200
+    step: 10
+    start: 500
+readout:
+  - key: mole
+    label: {en: "Energy for a mole of photons (kJ/mol)", vi: "Năng lượng của một mol photon (kJ/mol)"}
+    digits: 0
+  - key: ev
+    label: {en: "Energy of one photon (eV)", vi: "Năng lượng của một photon (eV)"}
+    digits: 2
+  - key: waves
+    label: {en: "Waves per centimetre", vi: "Số sóng trên một xentimet"}
+    digits: 0
+say:
+  less:
+    en: "This is less than the energy that breaks a mole of bonds between chlorine atoms."
+    vi: "Mức này nhỏ hơn năng lượng làm đứt một mol liên kết giữa các nguyên tử clo."
+  more:
+    en: "This is more than the energy that breaks a mole of bonds between chlorine atoms."
+    vi: "Mức này lớn hơn năng lượng làm đứt một mol liên kết giữa các nguyên tử clo."
+checks:
+  - in: {lam: 500}
+    out: {mole: 239, ev: 2.48, waves: 20000, say: less}
+  - in: {lam: 490}
+    out: {mole: 244, ev: 2.53, waves: 20408, say: more}
+  - in: {lam: 1000}
+    out: {mole: 120, ev: 1.24, waves: 10000, say: less}
+  - in: {lam: 250}
+    out: {mole: 479, ev: 4.96, waves: 40000, say: more}

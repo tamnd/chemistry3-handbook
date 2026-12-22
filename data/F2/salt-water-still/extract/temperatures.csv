@@ -1,0 +1,10 @@
+# SIMULATED temperatures of a distillation, made by fetch.py. Nobody measured them.
+collected_g,liquid_C,arm_C
+0,100.9,100.1
+20,101.0,100.0
+40,101.1,100.0
+60,101.2,99.9
+80,101.5,100.0
+100,101.9,100.0
+120,102.4,100.0
+140,103.3,100.0

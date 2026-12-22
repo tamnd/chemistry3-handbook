@@ -63,13 +63,13 @@ You see that a shape is a sentence about what you know. If you cannot say the se
 ## Two doubts of one flask {#sec:bud-flask}
 
 ::: example ex:bud-flask (A flask in a cool room)
-A flask of 100 mL has been made for 20 °C, and the maker allows an error of 0.08 mL [@hughes1959]. You fill it up to the line with water in a room between 17 and 23 °C. How well do you know the volume of the water, if all of it had 20 °C?
+A flask of 100 mL has been made for 20 °C, and the maker allows an error of 0.08 mL [@hughes1959]. You fill it up to the line with water in a room between 17 and 23 °C. Which volume would this water have at 20 °C, and how well do you know it?
 
 *The maker.* We know a limit, and the maker aims at the middle. We take the triangle: $0.08/\sqrt{6} = 0.033$ mL.
 
 *The temperature.* Between 17 and 23 °C the volume of the same water changes by 0.12 percent, so $a = 0.062$ mL. All temperatures between are equally likely for us, and the flat shape gives $0.062/\sqrt{3} = 0.036$ mL. The glass grows too, but far less than the water, and we leave it out.
 
-*Together.* The two do not know of each other: $\sqrt{0.033^2 + 0.036^2} = 0.048$ mL.
+*Together.* The two do not know of each other: $\sqrt{0.033^2 + 0.036^2} = 0.048$ mL. The middle of both ranges is our best value, so the water has $100.00 \pm 0.05$ mL.
 :::
 
 The room counts as much as the maker (@fig:bud-flask-between-two-temperatures). A better flask would help little. A thermometer would help more, and it costs less.

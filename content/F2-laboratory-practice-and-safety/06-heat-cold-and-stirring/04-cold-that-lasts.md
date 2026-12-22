@@ -54,7 +54,7 @@ In (a) the flask touches a few lumps, and the rest of its wall is in air. In (b)
 
 ## Colder than ice {#sec:bat-colder}
 
-Zero degrees is not cold for a chemist. Some reactions run only without trouble at −78 °C, and there are glass traps that hang in something at −196 °C. What can hold such temperatures?
+Zero degrees is not cold for a chemist. Some reactions run without trouble only at −78 °C, and there are glass traps that hang in something at −196 °C. What can hold such temperatures?
 
 The same trick once more: something that changes its state. Dry ice is solid carbon dioxide. It does not melt at normal pressure but goes straight into the gas, at −78.5 °C. Liquid nitrogen boils at −196 °C [@pubchem2026, compounds 280 and 947]. As long as there is solid in the first bath and liquid in the second one, the temperature stays. A trained person puts the dry ice into a liquid that does not freeze, for the same reason that you put water between the lumps. @fig:bat-cold-ladder has them on one scale.
 

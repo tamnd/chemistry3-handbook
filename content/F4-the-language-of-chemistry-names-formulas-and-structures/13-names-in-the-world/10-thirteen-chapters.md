@@ -28,7 +28,7 @@ There are thirteen questions, one from each chapter. Take a sheet of paper, clos
 3. Write the formulas of iron(III) sulfate and of magnesium chloride hexahydrate.
 4. Name $\ce{[Co(NH3)4Cl2]Cl}$. How many chloride ions does one unit of it give in water? How many forms does the complex have?
 5. A skeleton has a ring of six corners with three double bonds. On one corner hangs a chain of two more corners, and at its end stands OH. Give the molecular formula. How many rings and double bonds does it have together?
-6. A molecule has one carbon atom with four different neighbours. Somebody copies the drawing and makes a dash out of the wedge and a wedge out of the dash. Which molecule is it now? And what is it when she leaves the wedges as they are, lays the first drawing on the table and turns it by a half turn?
+6. A molecule has one carbon atom with four different neighbours. Somebody copies the drawing and makes a broken wedge out of the full one and a full wedge out of the broken one. Which molecule is it now? And what is it when she leaves the wedges as they are, lays the first drawing on the table and turns it by a half turn?
 7. Which arrow belongs between the two sides when some molecules of an acid in water are split and are always being made again? Which arrow belongs between two drawings of one ozone molecule? In the step $\ce{H2O + HCl -> H3O+ + Cl-}$, where do the two curved arrows start?
 8. Name $\ce{CH3-CH2-CH(CH3)-CH2-CH2-CH(CH3)-CH3}$.
 9. Name $\ce{HO-CH2-CH2-COOH}$. Then name the ester of methanol and butanoic acid.
