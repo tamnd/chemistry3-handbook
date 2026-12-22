@@ -22,7 +22,7 @@ title: Solutions
 1. Different materials were found to have different atomic weights. In each of them the value is known far better than the interval is wide.
 2. The atomic weights go from 1.007951 to 1.007984. That is 0.000033 out of 0.00027, or 12 percent.
 3. No. Somebody has changed this boron on purpose, so it is no normal material. The label or a measurement must give you the atomic weight.
-4. The measurement in your bottle. It gives your atomic weight about 1700 times better than the interval does. The interval would hardly change if all its materials were measured again.
+4. The measurement in your bottle. The standard uncertainty is 0.000078 from the interval and $1.6\times 10^{-7}$ from a delta that is good to 1 ‰, so the measurement is about 500 times better. (@fig:awt-measure-or-nature has 1700, because it compares the *whole width* of the interval.) The interval would hardly change if all its materials were measured again.
 :::
 
 ::: answer chk:the-sure-and-the-unsure
@@ -36,7 +36,7 @@ title: Solutions
 1. They share their doubt, so it counts twelve times: $12\times 0.00008 = 0.0010$ g/mol. (With the unrounded 0.000078 it is 0.0009.)
 2. The scatter of the burette and of the weighing becomes smaller, by $\sqrt{10}$. The purity, the molar mass and a wrong mark on the burette stay as they are, for they are the same in all ten.
 3. The balance has 0.0001 as a part of the value. The table has 0.02 in 81.38, and that is 0.00025. So the table is weaker. This begins at 0.41 g.
-4. The part of boron. From one end to the other the molar mass changes by 0.015 in 61.8, or 0.024 percent. The boron itself changes by 0.14 percent, and 0.82 of the mass of the acid is not boron, so the part changes by 0.115 percent.
+4. The part of boron. From one end to the other the molar mass changes by 0.015 in 61.8, or 0.024 percent. The boron itself changes by 0.14 percent, and 0.825 of the mass of the acid is not boron, so the part changes by 0.115 percent.
 :::
 
 ::: answer chk:water-tells-where-it-fell
@@ -71,7 +71,7 @@ A, C and E have one stable isotope: aluminium, manganese and rhodium. B is coppe
 ::: solution exr:awt-five-elements
 In A all atoms are equal. E has one line. C is the hidden one: an entry with eight digits is possible only if nobody had to count isotopes. B has two lines, and D has an interval, which one isotope cannot have.
 
-The missing views of copper are a crowd with about 7 light discs among 10, and the entry 63.546 with an uncertainty in the last digit. For lithium draw a crowd with one light disc among twenty, and a spectrum with a short line at 6 and a tall one at 7. If your lithium came from a plant that took out the light atoms, draw one light disc among fifty.
+The missing views of copper are a crowd with about 7 light discs among 10, and the entry 63.546 with an uncertainty in the last digit. For lithium draw a crowd with one or two light discs among twenty, and a spectrum with a short line at 6 and a tall one at 7. If your lithium came from a plant that took out the light atoms, draw one light disc among fifty.
 :::
 
 ::: answer exr:awt-lithium-share
@@ -115,7 +115,7 @@ By 3 parts in a million. That is 400 times less than the uncertainty of the conc
 :::
 
 ::: solution exr:awt-old-table
-The old molar mass is $8\times 12.0107 + 5\times 1.00794 + 39.0983 + 4\times 15.9994 = 204.2212$ g/mol. The new one is 204.2206. The old table makes the concentration smaller by 0.0006 in 204, and that is 3 parts in a million. The concentration is known to 0.0012 of its value. So the fifth digit of 0.09994 does not move.
+The old molar mass is $8\times 12.0107 + 5\times 1.00794 + 39.0983 + 4\times 15.9994 = 204.2212$ g/mol. The new one is 204.2206. The old table makes the concentration smaller by 0.0006 in 204, and that is 3 parts in a million. The concentration is known to 0.0012 of its value. So the last digit of 0.09994 does not move.
 
 Nobody has to compute such old results again. This is what the old uncertainties were for: the new molar mass lies well inside $204.2212 \pm 0.0065$. It would be another matter if the old table had given a wrong value with a small uncertainty.
 :::
@@ -127,7 +127,7 @@ Florida, Ohio and Michigan are out. Colorado, Montana and Alaska stay. Californi
 ::: solution exr:awt-bottle-without-label
 Florida ends at $-19$ ‰, Ohio at $-54$ and Michigan at $-86$. These are tens of per mill away. Colorado reaches down to $-129$, Montana goes from $-117$ to $-137$, and Alaska from $-113$ to $-168$, so the bottle fits in each of them.
 
-The lowest mean of Nevada is $-120$. If you think only of the 1 ‰ of the laboratory, 5 ‰ are too much, and Nevada is out. But the bottle is one sample and the dot is a mean. One sample in three lies more than 6 ‰ away from its mean. So Nevada stays. The lowest place of California is at $-115$, and 10 ‰ happen now and then, so this state is unlikely and not impossible. And the map has only 83 places. A river that nobody sampled may be lower.
+The lowest mean of Nevada is $-120$. If you think only of the 1 ‰ of the laboratory, 5 ‰ are too much, and Nevada is out. But the bottle is one sample and the dot is a mean. One sample in three lies more than 6 ‰ away from its mean. So Nevada stays. The lowest place of California is at $-115$, and 10 ‰ happen now and then, so this state is unlikely and not impossible. And the figure has only 83 places. A river that nobody sampled may be lower.
 :::
 
 ::: answer exr:awt-is-it-straight
@@ -193,7 +193,7 @@ Compare the largest effect that you hope for with each doubt in the test, one af
 ::: solution exr:awt-seller-of-lithium
 The molar mass is 73.88 g/mol at the lower end and 74.00 g/mol at the upper end. So 2.000 g are 27.07 or 27.03 mmol, and they take twice as many hydrogen ions, 54.14 or 54.05 mmol. The volumes differ by 0.09 mL, or 0.16 percent. This is four times the 0.02 mL of the burette.
 
-But 0.5 percent of the salt may be something else. A bit of water or of sodium carbonate in it changes the volume by up to 0.27 mL, and that is three times the effect. The acid has to be known to better than 0.1 percent as well. So a wrong volume does not accuse the seller, and a right one does not clear him.
+But 0.5 percent of the salt may be something else. If all of it is water, 0.27 mL of acid are missing, and that is three times the effect. If it is sodium carbonate, only 0.08 mL are missing, because this salt uses up acid itself. That is still as much as the effect. The acid has to be known to better than 0.1 percent as well. So a wrong volume does not accuse the seller, and a right one does not clear him.
 
 A better way asks for a ratio of the two isotopes, because no impurity without lithium can change it. A laboratory with a mass spectrometer measures the delta against a standard. The largest delta that was found in a bottle is $+3013$ ‰ (@sec:awt-two-more-reasons), and there you need no second look. The cheap way is a letter: ask the seller for the isotopes of this batch.
 :::
@@ -238,7 +238,7 @@ Think of the kinds of doubt in the table of @sec:awt-two-more-reasons.
 :::
 
 ::: solution exr:awt-old-book
-*First belief:* an element has one atomic weight, everywhere. This is true for gold and fluorine, and lead from two mines speaks against it. *Second belief:* nature mixes the isotopes so well that one number is good for all purposes. This is nearly so for silver. It fails for hydrogen in the seventh digit, and for argon from some rocks in the third. *Third belief:* there is a doubt, but it is smaller than the last digit, so nobody has to print it. This may have been careful work. It is right if the author rounded enough, and wrong for the lithium that is sold today, because nobody knew of it then.
+*First belief:* an element has one atomic weight, everywhere. This is true for gold and fluorine, and lead from two mines speaks against it. *Second belief:* nature mixes the isotopes so well that one number is good for all purposes. This is nearly so for silver. It fails for hydrogen in the fifth digit, and for argon from some rocks in the third. *Third belief:* there is a doubt, but it is smaller than the last digit, so nobody has to print it. This may have been careful work. It is right if the author rounded enough, and wrong for the lithium that is sold today, because nobody knew of it then.
 
 A note for today could say: "These numbers are for normal materials. Where two numbers stand in brackets, your sample lies somewhere between them, and only a measurement can say where."
 :::
