@@ -112,6 +112,8 @@ Faults that any science text can have also count: a law without evidence, a mode
 
 ## 4. Definition of done
 
+**The text of a chapter is done when** the points 1 to 4 and 6 below hold. The writer computes each printed number again, and gets the main result of each section in a second way: a limit, a known case or a published value. The second reader does the same from the printed page. The text does not wait for the simulation, for Lean or for the Vietnamese text.
+
 **A chapter is done when:**
 
 1. all machine checks pass;
@@ -119,7 +121,8 @@ Faults that any science text can have also count: a law without evidence, a mode
 3. each home lab carries its mark, "tested" or "not yet tested by a person", and each reading made by a program carries the word "simulated";
 4. each data lab runs from the extract on a clean checkout on a server;
 5. the Vietnamese text exists and passes `chb check --lang vi`;
-6. the figure bar of its level is met, each figure was looked at as a picture, and no `doubt` or `safety` issue on the chapter is open.
+6. the figure bar of its level is met, each figure was looked at as a picture, and no `doubt` or `safety` issue on the chapter is open;
+7. its simulation is on main with a green test, and its Lean box is there when the plan has one.
 
 **A volume is done when:**
 

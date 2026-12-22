@@ -66,7 +66,7 @@ The still picture for the PDF is one frame of the same program. A moving figure 
 - **Go is the language.** Each simulation is a program in `sims/<code>/<name>/` with a `main.go`, a test and a short README, on the standard library and gonum. The same source runs on the command line and, as WebAssembly, in the page.
 - **Each simulation has a test** against a known result: an exact solution, a conserved quantity, a limit, or a published number. The plan of each volume names the check.
 - **The reader changes it.** The text names two or three things to change and what to look for.
-- **The output feeds the figures.** The build runs the simulation, then the figure.
+- **The text does not wait for it.** The text, its figures and its numbers are complete without the simulation. A figure computes its own curve and compares it with an exact result or a published number. A picture with chance has a fixed seed and carries the word "simulated". The simulation comes later, and its numbers must agree with the text.
 - **The method is named**, with its error: Euler, Runge-Kutta, implicit steps for stiff rates, velocity Verlet, Monte Carlo, Gillespie, self-consistent field. F5 is the home of the methods for chemists.
 
 The shared packages keep the simulations small:
