@@ -16,7 +16,7 @@ So ask a better question. Do not ask how many nuclei go in an hour. That changes
 
 The usual way to write this down takes five steps. It has the name [separation of variables]{.idx}, and it works for a concentration $c$ in the same way as for the nuclei.
 
-::: derivation der:req-first (First order in five steps) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-first (First order in five steps)
 1. *Write the rule and the start.*
 $$ \frac{\mathrm{d}c}{\mathrm{d}t} = -k\,c, \qquad c = c_0 \text{ at } t = 0. $$
 2. *Separate.* Bring everything with $c$ to the left and everything with $t$ to the right. Divide by $c$ and multiply by $\mathrm{d}t$:
@@ -40,16 +40,20 @@ $$ \frac{1}{c}\,\frac{\mathrm{d}c}{\mathrm{d}t} = -k, $$
 and now add up both sides over the *time*. The left side is the slope of $\ln c$, so its area is the change of $\ln c$. That is the left side of step 4. The chain rule stands behind the shorthand, and it always holds as long as you do not divide by zero.
 
 ::: pitfall pit:req-constant (The constant that came too late)
-Suppose that you do the integrals without ends. You get $\ln c = -kt$, then $c = \mathrm{e}^{-kt}$. Now you remember the constant, and you write $c = \mathrm{e}^{-kt} + C$. Put it back. The slope is $-k\,\mathrm{e}^{-kt}$, and the rule asks for $-k\,(\mathrm{e}^{-kt} + C)$. It fails for each $C$ but zero.
+Suppose that you do the integrals without ends. You get $\ln c = -kt$, then $c = \mathrm{e}^{-kt}$. Now you remember the constant, and you write $c = \mathrm{e}^{-kt} + C$. Put it back. The slope is $-k\,\mathrm{e}^{-kt}$, and the rule asks for $-k\,(\mathrm{e}^{-kt} + C)$. It fails for each $C$ but zero, and @fig:req-late-constant shows how.
 
 The constant comes in when you integrate, and there it must stand: $\ln c = -kt + C$. Then the power turns the sum into a product, $c = \mathrm{e}^{C}\,\mathrm{e}^{-kt}$. The factor in front is the start $c_0$. If you write the ends on the integrals from the beginning, this cannot go wrong.
+:::
+
+::: figure fig:req-late-constant {fig=f1-07-late-constant width=1}
+Both curves start at 100. The lower one has the constant in its place, and it follows the short lines of the rule. The dashed one got 40 at the end, and it cuts across them. After 12 hours it is at 55 and falls by 1.7 per hour, and the rule asks for 6.3.
 :::
 
 ## One start, one curve {#sec:req-one-curve}
 
 Now to the friend. We do not know her formula, and we do not need it. We test *every* formula that obeys the rule, all at once.
 
-::: derivation der:req-one-solution (Why there is no second curve) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:req-one-solution (Why there is no second curve)
 <!-- chb:allow U003, U004 the letters stand for any quantity that obeys the rule -->
 Let $y$ be any function of the time that obeys $\mathrm{d}y/\mathrm{d}t = -k\,y$ and starts at $c_0$. Compare it with our curve by dividing. If $y$ is another curve, the quotient must change at some time.
 
@@ -61,6 +65,10 @@ $$ \frac{\mathrm{d}q}{\mathrm{d}t} = -k\,y\,\mathrm{e}^{kt} + k\,y\,\mathrm{e}^{
 <!-- chb:allow U003, U004 the letters stand for any quantity that obeys the rule -->
 The slope of $q$ is zero at all times. A function that never has a slope keeps its first value, and this is $q = c_0$. So $y\,\mathrm{e}^{kt} = c_0$, and
 $$ y = c_0\,\mathrm{e}^{-kt}. $$
+:::
+
+::: lean der:req-one-solution
+**A computer checked this.** Lean checked that two quantities with the same rule $\mathrm{d}y/\mathrm{d}t = -k\,y$ and the same start are equal at every later time. It also checked that @eq:req-exp obeys the rule. One thing went in as it is: the rule holds at every moment from the start on, with the same $k$. That technetium obeys it is not a part of the proof. Only a measurement can show that.
 :::
 
 The friend may write it in any way. If her formula starts at 100 and obeys the rule, it gives 50 at two o'clock. If it gives 62, she has made a mistake, and you know it before you have seen the paper.
@@ -92,12 +100,16 @@ That is four o'clock in the next morning. *Check:* three half-lives are 18 h and
 *And at eight the next morning?* After 24 h the share is $\mathrm{e}^{-0.1154 \times 24} = 0.063$, so 6.3 percent are left. The bottle of yesterday is of no use, and the column has to be washed again.
 :::
 
-Only the quotient counts, and each further factor of ten costs the same time.
+Only the quotient counts, and each further factor of ten costs the same time (@fig:req-factors-of-ten).
 
 | Share that is left | 1/2 | 1/e | 1/10 | 1/100 | 1/1,000 |
 | --- | --- | --- | --- | --- | --- |
 | Time in units of $1/k$ | 0.693 | 1 | 2.303 | 4.605 | 6.908 |
 | For the bottle | 6.0 h | 8.7 h | 20.0 h | 39.9 h | 59.9 h |
+
+::: figure fig:req-factors-of-ten {fig=f1-07-factors-of-ten width=1}
+The bottle on a scale of time. Each part of 20 hours takes away nine tenths of what is there. Below are the half-lives. A factor of ten is 3.32 of them.
+:::
 
 What would you see, if you could look at the bottle for a day? Nothing at all. @fig:req-first-three-views tells it in three views.
 
@@ -127,7 +139,11 @@ A curve from two hours foretells eight more, and it is never wrong by more than 
 
 What is missing? Look for the step that is not true. In step 3 we took $k$ out of the integral, and this is only allowed if $k$ stays the same all day. The tube was at 15.5 °C in the morning, at 18 °C after five and a half hours and at 14.5 °C in the evening. Without this step the derivation still works. It gives
 $$ \ln\frac{c}{c_0} = -\int_0^t k\,\mathrm{d}t'. $$ {#eq:req-k-varies}
-So the logarithm keeps count of the *area* under $k$. Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature. Wilhelmy says so himself: he explains the small deviations by the irregularities of the temperature [@wilhelmy1850; @leicester1952].
+So the logarithm keeps count of the *area* under $k$ (@fig:req-area-under-k). Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature. Wilhelmy says so himself: he explains the small deviations by the irregularities of the temperature [@wilhelmy1850; @leicester1952].
+
+::: figure fig:req-area-under-k {fig=f1-07-area-under-k width=1}
+The constant in five parts of the day, from the readings of 1850. The area of all blocks together is 2.03, and this is $\ln(100/13.1)$. The dashed line is the constant of the first two hours. The three temperatures are those that Wilhelmy gives [@wilhelmy1850].
+:::
 
 This is a good habit: when a solution does not fit, do not throw the equation away at once. Go through the derivation and ask of each step what it needed.
 

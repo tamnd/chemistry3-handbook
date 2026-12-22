@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure f1-13-lemon-three-views from figs/F1/f1-13-lemon-three-views.py, function lemon_three_views; fig:num-lemon-three-views -->
-<metadata id="m3-figure">{"name": "f1-13-lemon-three-views", "source": "figs/F1/f1-13-lemon-three-views.py", "function": "lemon_three_views", "labels": ["fig:num-lemon-three-views"], "sha256": "f2f3b2460a6f2a79fc3c66f0b29abe0048891e3c23cd9c0b14695446fc54c848", "kind": "three-views", "alt": "Three panels. What you see: a glass of yellow juice without foam and a strip of paper that shows pH 5. What the particles do: 50 citrate ions, 8 with one charge, 34 with two and 8 with three, among 100 sodium ions. What the symbols say: h plus 0.50 equals 0.25 times the mean charge, so the mean charge is 2.00 and the pH 5.03."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-lemon-three-views", "source": "figs/F1/f1-13-lemon-three-views.py", "function": "lemon_three_views", "labels": ["fig:num-lemon-three-views"], "sha256": "07ead832b1986ffadfeaad2970d84dc30e736ecb9049bccef342828f9b43e1af", "kind": "three-views", "alt": "Three panels. What you see: a glass of yellow juice without foam and a strip of paper that shows pH 5. What the particles do: 50 citrate ions, 8 with one charge, 34 with two and 8 with three, among 100 sodium ions. What the symbols say: h plus 0.50 equals 0.25 times the mean charge, so the mean charge is 2.00 and the pH 5.03."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

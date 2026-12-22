@@ -22,7 +22,7 @@ The same four vinegars. Every question from above has its answer in the table or
 
 Compare it with @fig:rep-good-table, line by line. The caption tells the method. The number of titrations has a column of its own. For the broken flask it says "n. m.", and a note tells what that means. Each column has one number of decimals, so the points stand below each other and the eye finds the larger number by its length. The rule of Chapter 1 would give the vinegars A and C one digit of uncertainty and vinegar B two. In a column you use two for all of them.
 
-The units are in the head, behind a slash: "$V$ / mL". Read it as a division. The volume is 20.87 mL. Divide it by one millilitre, and the pure number 20.87 is left. That number stands in the column. So the head says exactly what was done, and the same writing works at the axis of a graph.
+The units are in the head, behind a slash: "$V$ / mL". Read it as a division (@sec:uni-head-equation). The volume is 20.87 mL. Divide it by one millilitre, and the pure number 20.87 is left. That number stands in the column. So the head says exactly what was done, and the same writing works at the axis of a graph.
 
 What about the title "acid"? It could mean the acetic acid or all the acids, for each litre or for each 100 g. The good table has a symbol, a unit, and a caption where the symbol is explained.
 
@@ -57,7 +57,11 @@ Do the two samples differ? If the bars are standard deviations from 9 readings, 
 
 Three authors wrote a list of rules for such bars, for readers of a journal of cell biology. The first one asks you to say in the legend what they show, since without it they are "meaningless, or misleading" [@cumming2007]. Another one is about small numbers. If you have only three readings, do not draw a bar at all. Draw the three points. This is what we did with Rayleigh's four weighings at the beginning of the chapter, and nobody could misread the dots.
 
-Some other habits help the reader of a graph. The axis carries the name and the unit, as the head of a column does. Measured values are points, and a line through them is a statement that needs a reason, for example a law that was fitted. When you use columns instead of points, their axis has to start at zero, because the eye takes the length of a column as the number.
+Some other habits help the reader of a graph. The axis carries the name and the unit, as the head of a column does. Measured values are points, and a line through them is a statement that needs a reason, for example a law that was fitted. When you use columns instead of points, their axis has to start at zero, because the eye takes the length of a column as the number (@fig:rep-columns-from-zero).
+
+::: figure fig:rep-columns-from-zero {fig=f3-07-columns-from-zero width=1}
+The same two yields, 71 and 74 percent, drawn three times. (a) The axis begins at 70, and the second column is four times as high. (b) The axis begins at zero. (c) Points with bars may use a short axis, because nobody reads them by their length. The bars are one standard uncertainty, 1 percent.
+:::
 
 ## When the bars overlap {#sec:rep-overlap}
 
@@ -76,7 +80,7 @@ $$ D > 2\,\sqrt{2}\,u = 2.83\,u. $$ {#eq:rep-clear}
 
 Neither bar parts at the right place. Between $2u$ and $2.83u$ the thin bars are apart, and still the difference is not clear. Between $2.83u$ and $4u$ the wide bars overlap, and the difference is clear all the same. Only outside these two zones do both rules give the right answer. @fig:rep-bars-overlap has a pair of means in each of the three.
 
-::: figure fig:rep-bars-overlap {fig=f3-07-bars-overlap width=1}
+::: figure fig:rep-bars-overlap {fig=f3-07-bars-overlap interactive=bars-overlap width=1}
 Three pairs of means, at distances of 2.4, 3.4 and 4.4 standard uncertainties. The thick part of a bar is ± $u$ and the thin part is ± $2u$. The words below say whether the difference is clear.
 :::
 
