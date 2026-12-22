@@ -101,7 +101,7 @@ The contents are not in full words, no hazard is ticked, and nobody knows whose 
 ::: solution exr:was-two-trays
 (a) Propan-2-ol and ethyl acetate are liquids that burn, and they stand together. The two solutions are bases, and they stand together too. The table in @fig:was-matrix says "apart" for a liquid that burns and a base.
 
-(b) In neither of them. The table says "apart" for nitric acid and every other line. It waits in a third tray in another place, and the person in charge decides where that is. Two trays were enough for two groups, and now there are three.
+(b) In neither of them. The table says "apart" for nitric acid and every other line. It needs a third tray in another place, and the person in charge says where that is before the bottle comes. Two trays were enough for two groups, and now there are three.
 
 (c) Inside a tray, gladly. Between the trays the group comes first. By the alphabet ethyl acetate would stand beside potassium hydroxide.
 :::
@@ -213,7 +213,7 @@ Twelve groups make 180 mL of blue liquid and 120 mL of acetone. In each bottle t
 
 **Is there room?** Four fifths of 1 L are 800 mL, and 500 mL are in each bottle already. So 300 mL are free. The blue liquid takes 180 mL of them, and 120 mL are left. The acetone takes 120 mL, and 180 mL are left. A second class of the same size would still find room for its acetone, and not for its blue liquid. So the teacher tells the person in charge now that the bottle for metals has to be collected soon.
 
-**Labels.** Each group gets two beakers with the names written on them before the start: "copper sulfate in water" and "acetone, a little copper sulfate". The bottles have the same words in their list of contents.
+**Labels.** Each group gets two beakers with the names written on them before the start: "copper sulfate in water" and "acetone, a little copper sulfate". The bottles have the same words in their list of contents. The day before, the teacher checks one more thing: does the list of the solvent bottle allow a little copper in the acetone? If not, the person in charge says where it goes.
 
 **The day before.** The teacher looks at both bottles. Can their labels be read? Is there anything in them that must not meet the new waste? Do they stand in a tray? And is there room in the bag for solids?
 
@@ -263,7 +263,7 @@ Make three columns: what is done, who does it, who decides. You will find that y
 :::
 
 ::: answer exr:was-no-label
-You leave the bottle where it is, keep others away and tell the person in charge. Everything after that is decided by this person and done by trained people. A walk along 120 bottles once a year takes about one hour.
+You do not touch the bottle, leave the room with the others and call the person in charge. Everything after that is decided by this person and done by trained people. A walk along 120 bottles once a year takes about one hour.
 :::
 
 ::: solution exr:was-no-label
@@ -271,9 +271,9 @@ This is one good page. Yours may have other words, but the second column should 
 
 | Step | Who does it | Who decides |
 | --- | --- | --- |
-| Leave the bottle as it stands. Look from where you are: is it swollen, are there crystals? If so, everybody leaves the room. | you | you, at once |
-| Tell the person in charge the place and what you saw. Write it down with the date. | you | you |
-| Close the shelf or the room for others, with a note at the door. | person in charge | person in charge |
+| Do not touch the bottle. Leave the room and take the others with you. | you | you, at once |
+| Call the person in charge, or the emergency number where there is nobody. Tell the place and what you saw from where you stood: no label, and perhaps crystals or a swollen side. | you | you |
+| Keep the room closed for others, with a note at the door. | person in charge | person in charge |
 | Ask who used the shelf, and look for the gap in the list: which of the 120 names has no bottle? | person in charge, with your help | person in charge |
 | Find out what is in it, if that is needed at all. | a trained person | person in charge |
 | Take it away, as an unknown substance or by its name. | the company for the waste | person in charge and company |

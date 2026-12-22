@@ -42,7 +42,7 @@ The other one is nitric acid. It is an acid, and it is an oxidizer too, so it fi
 The same ten bottles, by group. In the moving figure seven of them stand by the alphabet again, and you move them until no pair lights up.
 :::
 
-Move the seven bottles before you read on. How few places are enough? Acetone, the ammonia solution, copper sulfate, hydrogen peroxide and nitric acid come from different corners of the matrix, and each of them must part from the other four. So no trick can do it with fewer than five. Acetic acid may join the acetone, and sodium chloride joins the copper sulfate.
+In the moving figure, move the seven bottles before you read on. How few places are enough? Acetone, the ammonia solution, copper sulfate, hydrogen peroxide and nitric acid come from different corners of the matrix, and each of them must part from the other four. So no trick can do it with fewer than five. Acetic acid may join the acetone, and sodium chloride joins the copper sulfate.
 
 ## Low, high and cold {#sec:was-height}
 
@@ -100,7 +100,7 @@ Cleaning products behind a door with a lock. The bleach has a box of its own, aw
 
 The label on some of these products says in the European Union: "Warning! Do not use together with other products. May release dangerous gases (chlorine)" [@clp2026]. Bleach never meets another cleaner, above all not an acid or ammonia, and that holds for the shelf, the bucket and the drain. It is the rule of @sec:was-never-meet, only with names that everybody has at home.
 
-One rule turns round on the way from the laboratory to the kitchen. In the laboratory a liquid stands low, for the sake of the person who drops it. A home may have a small child in it, who opens each door that can be opened. One of the most dangerous places for cleaning products is a low cupboard without a lock [@poisoncontrolcleaning2026]. So a lock or a child-proof latch comes first here.
+One rule turns round on the way from the laboratory to the kitchen. In the laboratory a liquid stands low, for the sake of the person who drops it. A home may have a small child in it, who opens each door that can be opened. One of the most dangerous places for cleaning products is a low cupboard without a lock [@poisoncontrolcleaning2026]. So a lock or a child-proof latch comes first here, also when the cupboard is high up, because children climb.
 
 ::: check chk:who-stands-beside-whom
 1. Hexane and hydrogen peroxide stand side by side on a shelf from A to Z. Both bottles are whole and closed. Why is it still a wrong place?
