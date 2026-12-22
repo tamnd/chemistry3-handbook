@@ -12,10 +12,17 @@ title: Answers and solutions
 :::
 
 ::: answer chk:water-does-not-take-away
-1. Salt in water (1) and blue food colour in water (5): sink. Copper sulfate (2): the bottle for metals. Acetone (3): the bottle for solvents. Cold frying oil (4): the bin, or the place where the town collects it. The sixth has no name, and nobody can decide by looking. It stays where it is, gets a note with "unknown" and the date, and the person in charge is told. Look at (2) and (5) once more: without their names nobody could tell them apart either.
+1. Salt in water (1) and blue food colour in water (5): at home the sink, and in a laboratory the sink only if its list says so. Copper sulfate (2): the bottle for metals. Acetone (3): the bottle for solvents. Cold frying oil (4): the bin, or the place where the town collects it. The sixth has no name, and nobody can decide by looking. It stays where it is, gets a note with "unknown" and the date, and the person in charge is told. Look at (2) and (5) once more: without their names nobody could tell them apart either.
 2. One step of pH is a factor of ten, so 2.0 L. Before: $\qty{0.20}{L} \times \qty{0.010}{mol/L} = \qty{0.0020}{mol}$. After: $\qty{2.0}{L} \times \qty{0.0010}{mol/L} = \qty{0.0020}{mol}$.
 3. The last two. The ninth bowl got $(1/2)^8$ and kept half of it, $(1/2)^9$. The other half, $(1/2)^9$, went into the tenth, and it stayed there.
 4. Microorganisms eat the sugar, and it becomes mostly carbon dioxide and water. Copper is an element and stays copper. It goes through to the river, or it ends in the sludge.
+:::
+
+::: answer chk:the-right-bottle
+1. All of it, 3.02 L. The 20 mL cannot be taken out again.
+2. You do not pour. Without the names of what is inside, the first two questions of @fig:was-ask have no answer. Your beaker stays covered, with its name on it, and the person in charge decides about the bottle.
+3. One day makes $15 \times \qty{40}{mL} = \qty{600}{mL}$, and four fifths of 2.5 L are 2000 mL. That is 3.3 days, so three days fit.
+4. No. Nobody opens it and nobody moves it. You leave together, keep others out, and call the person in charge, or the emergency number where nobody is in charge.
 :::
 
 ## Solutions
@@ -48,6 +55,38 @@ From pH 2 to pH 4 are two steps, and each is a factor of ten. The concentration 
 (b) At the start $\qty{0.50}{L} \times \qty{0.010}{mol/L} = \qty{0.0050}{mol}$, and at the end $\qty{50}{L} \times \qty{0.00010}{mol/L} = \qty{0.0050}{mol}$. If your two numbers differ, there is a mistake in the volume.
 :::
 
+::: answer exr:was-which-bottle
+(a) Solvents without halogen. (b) Solvents with halogen. (c) The bag for solids. (d) Acids in water. (e) The lists give two bottles, so you ask. (f) None.
+:::
+
+::: solution exr:was-which-bottle
+(a) Ethanol has no halogen in it: bottle 1.
+
+(b) A little is enough. The whole beaker goes into bottle 2.
+
+(c) The paper and the crystals are solid. They go into the bag for solids with metals, and not into the bin.
+
+(d) Bottle 3.
+
+(e) The acid says bottle 3, and the copper says bottle 5. In many laboratories the metal decides, because it stays when everything else is dealt with. But the list on the wall has to say so. If it does not, the person in charge does.
+
+(f) It is not finished. It stays open in the fume hood, and the person in charge decides when it may go, and where.
+:::
+
+::: answer exr:was-three-gaps
+The contents are not in full words, no hazard is ticked, and nobody knows whose it is. The empty line "Full since" is right.
+:::
+
+::: solution exr:was-three-gaps
+**What is inside.** "EtOAc" is a short form, and "org. rest" says nothing at all. It should be "ethyl acetate, hexane", each with its share, and the names of what is in the rest. If nobody remembers them, the person in charge has to know that.
+
+**Hazards.** No box is ticked. Ethyl acetate and hexane both burn easily, so at least "ignitable" belongs there. The data sheets say if there is more.
+
+**Who and where.** The line is empty. A question about the bottle would find nobody.
+
+**Right as it is.** "Full since" stays empty, because the bottle is half full. The date comes on the day on which nothing more goes in.
+:::
+
 ::: answer exr:was-half-the-table
 From 310 mL to 130 mL, which is 42 percent. The 100 mL from the filter stay.
 :::
@@ -71,7 +110,7 @@ The total was $\qty{150}{mL} + \qty{60}{mL} + \qty{100}{mL} = \qty{310}{mL}$, an
 
 (b) The volume is $\qty{10.0}{L} + \qty{0.250}{L} = \qty{10.25}{L}$, and $\qty{0.125}{mol}/(\qty{10.25}{L}) = \qty{0.0122}{mol/L}$. That is about a fortieth of the concentration in the beaker. The number of grams did not change.
 
-(c) Acetic acid is made of carbon, hydrogen and oxygen. The microorganisms of the plant can eat it, and it ends as carbon dioxide and water. The other beaker held 0.125 mol of copper, 7.9 g. Copper has no parts that could be eaten, so it goes to the river or into the sludge. This does not make the sink right for the first beaker. The list of the laboratory decides that.
+(c) Acetic acid is made of carbon, hydrogen and oxygen. The microorganisms of the plant can eat it, and it ends mostly as carbon dioxide and water. The other beaker held 0.125 mol of copper, 7.9 g. Copper has no parts that could be eaten, so it goes to the river or into the sludge. This does not make the sink right for the first beaker. The list of the laboratory decides that.
 :::
 
 ::: answer exr:was-draw-the-dots
@@ -86,6 +125,34 @@ The total was $\qty{150}{mL} + \qty{60}{mL} + \qty{100}{mL} = \qty{310}{mL}$, an
 (c) Beaker: $c_1 = \qty{0.050}{mol/L}$, $V_1 = \qty{1}{L}$, $n = \qty{0.050}{mol}$. Bucket: $V_2 = \qty{5}{L}$, the same $n$, and so $c_2 = \qty{0.050}{mol}/(\qty{5}{L}) = \qty{0.010}{mol/L}$.
 
 (d) The amount belongs to the whole vessel, and a window shows a piece of it. Twenty dots in both windows would mean that the concentration did not change. To draw the same number of dots, you have to draw the whole beaker and the whole bucket.
+:::
+
+::: answer exr:was-warm-day
+(b) 49 dots. (c) $\Delta V = \qty{0.080}{L}$, and the mass stays the same. (d) There is no room for 80 mL.
+:::
+
+::: solution exr:was-warm-day
+(a) In the afternoon the level stands a little higher. In a bottle of 5 L it goes from 4.0 L to 4.08 L.
+
+(b) The same particles share a volume that is 1.02 times as large. A window of the same size has $50/1.02 = 49$ of them. The particles did not grow. They move faster, and each keeps a little more room around it.
+
+(c) $V = \qty{4.0}{L}$, $\Delta T = \qty{20}{K}$, and
+$$ \Delta V = \qty{4.0}{L} \times \frac{1}{1000} \times 20 = \qty{0.080}{L} . $$
+No particle came and none left, so the mass is the same. It is spread over more litres, and the density falls by 2 percent.
+
+(d) The liquid needs 80 mL that are not there. It goes out at the cap, or the glass gives way. The liquid is the same in both bottles. The difference is the air above it.
+:::
+
+::: answer exr:was-week-of-litres
+(a) 1.6, 2.5, 2.8, 3.9 and 4.5 L. (b) On Thursday evening, or on Friday before the first pour. (c) 0.66 L. Yes, but with little to spare.
+:::
+
+::: solution exr:was-week-of-litres
+(a) Add day by day: $1.2 + 0.4 = 1.6$, then 2.5, 2.8, 3.9 and 4.5, all in litres.
+
+(b) The line stands at 4.0 L. On Thursday evening 3.9 L are in the bottle, and only 0.1 L is free. Friday brings 0.6 L. So the bottle gets its date on Thursday evening and a new one takes its place. A bottle of 5 L would hold the 4.5 L of Friday, but then the room at the top is gone.
+
+(c) The five days bring $0.4 + 0.9 + 0.3 + 1.1 + 0.6 = 3.3$, so 3.3 L in all, and the mean is $3.3/5 = 0.66$, so 0.66 L for a day. An empty bottle takes 4.0 L up to its line. A week fits, with 0.7 L to spare. One busy day more, like Thursday, would already be too much.
 :::
 
 ::: hint exr:was-class-plan
@@ -126,4 +193,22 @@ Each power of $f$ stands there once with a plus and once with a minus. Only the 
 (c) The bowl with the number $k$ gets $1.2 \times 10^{18} \times 10^{-(k-1)}$ molecules. For $k = 19$ this is 1.2, and for $k = 20$ it is 0.12. There are no tenths of a molecule. The number 0.12 is a mean over many rows: in about nine rows out of ten, bowl 20 gets none at all.
 
 So here is water that has nothing of the dye in it. Was the dye taken away by the water, then? No. All of the molecules sit in the bowls before it, nine tenths of them in the first. To get one clean bowl, you made nineteen others that are not.
+:::
+
+::: hint exr:was-acetone-of-a-country
+Go from the people to the students, from these to the ones with a chemistry course at the bench, and then to afternoons and millilitres.
+:::
+
+::: answer exr:was-acetone-of-a-country
+With the numbers of the solution, about 40 000 L in a year. Your own result may well be ten times smaller or larger.
+:::
+
+::: solution exr:was-acetone-of-a-country
+(a) All the numbers here are estimates, for a country with 100 million people. Perhaps 2 in 100 of them study at a university: 2 million. Perhaps 1 in 20 of these has a laboratory course in chemistry in this year: a hundred thousand. A course has about 20 afternoons, and on each of them a student rinses with 20 mL. The number of people is well known. The number of courses is the weakest, and it may be wrong by a factor of three to either side. Some courses use no acetone at all.
+
+(b) The product is
+$$ 10^{5} \times 20 \times \qty{0.020}{L} = \qty{40000}{L} . $$
+That is about one large road tanker. It is also 10 000 bottles of 5 L, each filled to its line.
+
+(c) Two rinses of 5 mL need 10 mL in place of 20 mL. That is half: 20 000 L in a year would not be bought, not be fetched and not be burned. In no single beaker would you see the difference.
 :::
