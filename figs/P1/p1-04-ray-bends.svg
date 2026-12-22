@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.45pt" height="90.19pt" viewBox="0 0 368.45 90.19">
 <!-- figure p1-04-ray-bends from figs/P1/p1-04-ray-bends.py, function ray_bends; fig:nuc-ray-bends -->
-<metadata id="m3-figure">{"name": "p1-04-ray-bends", "source": "figs/P1/p1-04-ray-bends.py", "function": "ray_bends", "labels": ["fig:nuc-ray-bends"], "sha256": "ec41dc9d9c5ed60b9851cda5d6a5a54abd3f99f45991671220be84ad2c34ac7c", "kind": "apparatus", "alt": "Three tubes. In each one a blue ray comes from the cathode at the left, passes through two slits and between two metal plates, and makes a green spot on the glass at the right. With no voltage the spot is in the middle. With the upper plate negative the ray bends down. With the upper plate positive it bends up by the same amount."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-ray-bends", "source": "figs/P1/p1-04-ray-bends.py", "function": "ray_bends", "labels": ["fig:nuc-ray-bends"], "sha256": "9ad33157d9ebf10b9a77ae67a15276cc1fd6a0c07fb147bfcf41bda9e6d6a503", "kind": "apparatus", "alt": "Three tubes. In each one a blue ray comes from the cathode at the left, passes through two slits and between two metal plates, and makes a green spot on the glass at the right. With no voltage the spot is in the middle. With the upper plate negative the ray bends down. With the upper plate positive it bends up by the same amount."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

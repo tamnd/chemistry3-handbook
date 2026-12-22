@@ -106,3 +106,22 @@ def misfit(u):
 BEST = min((misfit(k / 1000), k / 1000) for k in range(2200, 12001))
 assert round(BEST[1], 2) == 4.91 and round(BEST[0], 2) == 0.04
 assert min(misfit(k / 100) for k in range(520, 1201)) > 0.24
+
+# ------------------------------------------------------------- the foil of gold
+CUBE = 407.825                          # pm, the edge of the cube of gold with four atoms (cod9008463)
+CELL = (CUBE ** 3 / 4) ** (1 / 3)       # pm, the side of a cube with the room of one atom
+ALPHA = 7.68682                         # MeV, the alpha particles of polonium-214, the RaC' of 1913 (iaealivechart2026)
+HILL = 2 * 79 * 1.4399645               # MeV fm: the energy at the distance r from a gold centre is HILL/r
+NEAR = HILL / ALPHA                     # fm, where a head-on particle turns back
+NUCLEUS = 5.4371 * math.sqrt(5 / 3)     # fm, the radius of an even ball with the measured charge radius of gold-197
+assert round(CELL) == 257 and round(4e5 / CELL, -1) == 1560 and f"{NEAR:.1f}" == "29.6"
+assert round(CELL ** 2 * 1e6 / (math.pi * NEAR ** 2 / 4) * CELL / 4e5, -2) == 61600      # one in 61,600 beyond 90 degrees
+assert round(1000 * 1.5 * HILL / (CELL * 500), 1) == 2.7 and round(1.5 * NEAR) == 44     # keV for the fat ball; fm
+assert round(NUCLEUS, 1) == 7.0 and round(CELL * 500 / NUCLEUS, -2) == 18300
+FOIL = 4e5 / CELL ** 3                  # atoms in each pm^2 of a foil of 0.4 micrometres
+HITS = FOIL * math.pi * (CELL / 2) ** 2  # fat atoms on the way of one particle
+KICK = math.degrees(NEAR / (CELL * 500))  # twice the largest turn by one fat atom; the mean of the squares is KICK^2/6
+SPREAD = math.sqrt(HITS / 6) * KICK     # degrees, the root of the mean square after the foil
+assert round(HITS, -2) == 1200 and f"{KICK / 2:.4f}" == "0.0066" and f"{SPREAD:.2f}" == "0.19"
+assert math.exp(-(1 / SPREAD) ** 2) < 1e-12     # the part that turns by more than one degree
+assert round(math.sqrt(CELL ** 2 / 1560 / 20000) * 1000) == 46                           # fm, from the count of 1909

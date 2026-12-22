@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.66pt" height="128.05pt" viewBox="0 0 292.66 128.05">
 <!-- figure p1-04-oil-drop-setup from figs/P1/p1-04-oil-drop-setup.py, function oil_drop_setup; fig:nuc-oil-drop-setup -->
-<metadata id="m3-figure">{"name": "p1-04-oil-drop-setup", "source": "figs/P1/p1-04-oil-drop-setup.py", "function": "oil_drop_setup", "labels": ["fig:nuc-oil-drop-setup"], "sha256": "f5117f542b5987ee5399a6f97ea535c69443621a0ab36d8c42df292096f3e381", "kind": "apparatus", "alt": "A box seen in section. An atomizer blows small drops of oil into the upper chamber. One drop has fallen through a small hole in the upper of two metal plates and hangs between the plates, which are 16 millimetres apart. A lamp lights the drop from the left, and a telescope looks at it from the right. A battery of several thousand volts and a switch are connected to the two plates."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-oil-drop-setup", "source": "figs/P1/p1-04-oil-drop-setup.py", "function": "oil_drop_setup", "labels": ["fig:nuc-oil-drop-setup"], "sha256": "ef4f44ea080af9609620012673b10db813bdc5bc9ac1f004e74a0be6fe669001", "kind": "apparatus", "alt": "A box seen in section. An atomizer blows small drops of oil into the upper chamber. One drop has fallen through a small hole in the upper of two metal plates and hangs between the plates, which are 16 millimetres apart. A lamp lights the drop from the left, and a telescope looks at it from the right. A battery of several thousand volts and a switch are connected to the two plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
