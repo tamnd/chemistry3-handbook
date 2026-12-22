@@ -28,10 +28,10 @@ readout:
 say:
   gas:
     en: "First divide by {M} to get {n} mol. From there one road goes to the molecules and one to the volume. Now take hydrogen, with the same mass."
-    vi: "Trước hết chia cho {M} để có {n} mol. Từ đó một đường dẫn tới số phân tử, một đường dẫn tới thể tích. Bây giờ hãy chọn hydro, với cùng khối lượng."
+    vi: "Trước hết chia cho {M} để có {n} mol. Từ đó một đường dẫn tới số phân tử, một đường dẫn tới thể tích. Bây giờ hãy chọn hydrogen, với cùng khối lượng."
   light:
     en: "Hydrogen has the lightest molecules, so the same mass has the most of them, and the largest volume."
-    vi: "Phân tử hydro nhẹ nhất, nên cùng một khối lượng thì hydro có nhiều phân tử nhất và thể tích lớn nhất."
+    vi: "Phân tử hydrogen nhẹ nhất, nên cùng một khối lượng thì hydrogen có nhiều phân tử nhất và thể tích lớn nhất."
   solid:
     en: "This is a solid. The road to the gas volume is closed, because 24.79 L/mol is for gases. The other roads stay open."
     vi: "Đây là chất rắn. Đường tới thể tích khí bị đóng, vì 24,79 L/mol chỉ dùng cho chất khí. Các đường khác vẫn mở."
