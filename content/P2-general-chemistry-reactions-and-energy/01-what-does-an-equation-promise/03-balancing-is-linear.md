@@ -69,7 +69,7 @@ The balanced points stand on one straight line through the corner. The first poi
 
 ## How a program does it {#sec:eqp-row-reduction}
 
-With seven substances the head gives up, and a program does not. It uses the same idea with a fixed order of steps. Three moves change the table and leave its solutions as they are. You may swap two rows. You may multiply a row by a number that is not zero. And you may add to a row a multiple of another one, because zero plus zero is zero. In this way you make zeros, one column after another, until each row has only two numbers left. @fig:eqp-row-reduction-steps does it for the flame.
+With seven substances the head gives up, and a program does not. It uses the same idea with a fixed order of steps. Three moves change the table and leave its solutions as they are. You may swap two rows. You may multiply a row by a number that is not zero. And you may add to a row a multiple of another one, because zero plus zero is zero. In this way you make zeros, one column after another, until each row has only two numbers left (or a few more, if more than one number is free). @fig:eqp-row-reduction-steps does it for the flame.
 
 ::: figure fig:eqp-row-reduction-steps {fig=p2-01-row-reduction-steps width=1}
 The table of the ethanol flame on its way to the answer. $R_2$ is the second row, and the arrow says what becomes of a row. The zeros are shaded. All numbers stay whole at each step.
@@ -88,13 +88,15 @@ The free number decides everything. In the ethanol flame there was one. Can ther
 
 And can there be two? Burn charcoal with too little air. Carbon monoxide forms, the poisonous gas of a bad stove, and carbon dioxide as well. There are four substances and only two elements, so there are two rows for four unknown numbers. Two of the numbers are free, and in @fig:eqp-two-free-numbers they are the two directions of the page.
 
+So here is the rule. Count the substances, and take away the rows that say something new. What is left is how many numbers are free. Why "something new"? In a lime kiln $\ce{CaCO3}$ gives $\ce{CaO}$ and $\ce{CO2}$. There are three substances and three rows, and still one number is free. Each oxygen atom sits beside a calcium atom or, in twos, beside a carbon atom. So the row of oxygen is the row of calcium plus twice the row of carbon, and it tells you nothing that the other two have not said.
+
 ::: figure fig:eqp-two-free-numbers {fig=p2-01-two-free-numbers width=1}
 Carbon that burns to both gases. You may choose the number of $\ce{CO}$ and the number of $\ce{CO2}$ as you like, and the carbon and oxygen follow. All filled points are balanced with whole numbers. Open points need half a molecule of $\ce{O2}$. The straight line holds all points with two $\ce{CO}$ for each $\ce{CO2}$.
 :::
 
 The balanced equations fill a plane, and no point is better than another. This is no failure of the method. Two reactions run in the stove at the same time, and the air supply decides how much of each. A single equation for "charcoal burns to $\ce{CO}$ and $\ce{CO2}$" does not exist. Write two.
 
-Sometimes the second free number hides. Drop hydrogen peroxide into a violet solution of permanganate with some acid. The colour goes, and oxygen bubbles up. There are four rows (Mn, O, H and charge) for six substances, so two numbers are free. Here are two equations. Count them:
+Sometimes the second free number hides. Drop hydrogen peroxide into a violet solution of permanganate with some acid. The colour goes, and oxygen bubbles up. There are four rows (Mn, O, H and charge) for six substances, and each row says something new, so two numbers are free. Here are two equations. Count them:
 $$ \ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 5O2 + 8H2O} $$
 $$ \ce{2MnO4- + H2O2 + 6H+ -> 2Mn^2+ + 3O2 + 4H2O} $$
 

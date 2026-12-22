@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.68pt" height="144.74pt" viewBox="0 0 370.68 144.74">
 <!-- figure p2-01-who-stops-first from figs/P2/p2-01-who-stops-first.py, function who_stops_first; fig:eqp-who-stops-first -->
-<metadata id="m3-figure">{"name": "p2-01-who-stops-first", "source": "figs/P2/p2-01-who-stops-first.py", "function": "who_stops_first", "labels": ["fig:eqp-who-stops-first"], "sha256": "e350e8a81749ccf341cc92b26bd4da66cd9c6c29701f6c0604e2b25e493e4534", "kind": "graph", "alt": "Three pairs of bars on one axis of the extent in mmol. First glass, 10 g of soda and 7.62 g of acid: both bars end at 39.7. Second glass, 20 g of soda and 7.62 g of acid: soda 79.4, acid 39.7. Third glass, 5 g of each: soda 19.8, acid 26.0. A dashed line stands at the shorter bar of each pair."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-who-stops-first", "source": "figs/P2/p2-01-who-stops-first.py", "function": "who_stops_first", "labels": ["fig:eqp-who-stops-first"], "sha256": "7a06a615989f1e6aa3f3751831bce7508c419b6bfe1ef687d57d3e376c1b91c6", "kind": "graph", "alt": "Three pairs of bars on one axis of the extent in mmol. First glass, 10 g of soda and 7.62 g of acid: both bars end at 39.7. Second glass, 20 g of soda and 7.62 g of acid: soda 79.4, acid 39.7. Third glass, 5 g of each: soda 19.8, acid 26.0. A dashed line stands at the shorter bar of each pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

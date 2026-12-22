@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.88pt" height="251.57pt" viewBox="0 0 370.88 251.57">
 <!-- figure p2-01-scripps-co2-o2 from figs/P2/p2-01-scripps-co2-o2.py, function scripps_co2_o2; fig:eqp-scripps-co2-o2 -->
-<metadata id="m3-figure">{"name": "p2-01-scripps-co2-o2", "source": "figs/P2/p2-01-scripps-co2-o2.py", "function": "scripps_co2_o2", "labels": ["fig:eqp-scripps-co2-o2"], "sha256": "5493a06e9f9052c094c2886e6c405984c552026c5379b65ccefd3e1c4c0701ec", "kind": "graph", "alt": "Two graphs over the years 1991 to 2025, both in ppm of the air and counted from the mean of the year 2000. Above, carbon dioxide rises in small teeth from about minus 15 to plus 58. Below, oxygen falls in larger teeth from about plus 30 to minus 125. The same height means the same number of molecules in both graphs, so the lower one is much steeper."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-scripps-co2-o2", "source": "figs/P2/p2-01-scripps-co2-o2.py", "function": "scripps_co2_o2", "labels": ["fig:eqp-scripps-co2-o2"], "sha256": "038364ccc62b0b2511ed37333988a477ccc4ea96b46e7d53bf354bce97109b76", "kind": "graph", "alt": "Two graphs over the years 1991 to 2025, both in ppm of the air and counted from the mean of the year 2000. Above, carbon dioxide rises in small teeth from about minus 15 to plus 58. Below, oxygen falls in larger teeth from about plus 30 to minus 125. The same height means the same number of molecules in both graphs, so the lower one is much steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

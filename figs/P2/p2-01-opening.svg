@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="107.58pt" viewBox="0 0 377.76 107.58">
 <!-- figure p2-01-opening from figs/P2/p2-01-opening.py, function opening; fig:eqp-opening -->
-<metadata id="m3-figure">{"name": "p2-01-opening", "source": "figs/P2/p2-01-opening.py", "function": "opening", "labels": ["fig:eqp-opening"], "sha256": "176da1fd946a6125b7a57f631ed56b5d027070c948069c05d27f7202c2eec2fa", "kind": "story", "alt": "Four times the same kitchen scale with a glass of water and two papers. At 0 seconds two heaps of powder lie on the papers and the scale shows 300.0 g. At 10 seconds the glass foams and the scale shows 298.3 g. At 60 seconds there are few bubbles and it shows 295.4 g. At 120 seconds the glass is calm and it shows 295.0 g."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-opening", "source": "figs/P2/p2-01-opening.py", "function": "opening", "labels": ["fig:eqp-opening"], "sha256": "6060b9713f5738f7592abd3a3a73ec02ec4ac73f7ffd5773256bf227c378567b", "kind": "story", "alt": "Four times the same kitchen scale with a glass of water and two papers. At 0 seconds two heaps of powder lie on the papers and the scale shows 300.0 g. At 10 seconds the glass foams and the scale shows 298.3 g. At 60 seconds there are few bubbles and it shows 295.4 g. At 120 seconds the glass is calm and it shows 295.0 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

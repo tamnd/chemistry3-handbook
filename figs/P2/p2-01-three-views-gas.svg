@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="127.52pt" viewBox="0 0 378.07 127.52">
 <!-- figure p2-01-three-views-gas from figs/P2/p2-01-three-views-gas.py, function three_views_gas; fig:eqp-three-views-gas -->
-<metadata id="m3-figure">{"name": "p2-01-three-views-gas", "source": "figs/P2/p2-01-three-views-gas.py", "function": "three_views_gas", "labels": ["fig:eqp-three-views-gas"], "sha256": "aee354304bfebff1635f848d1f852aa3f646fda9a7b1126389cc4f235177d737", "kind": "three-views", "alt": "Three panels. What you see: a foaming glass on a scale. What the particles do: hydrogen ions and hydrogencarbonate ions in the water, and carbon dioxide molecules that rise. What the symbols say: 3 NaHCO3 10.00 g and C6H8O7 7.62 g make 17.62 g; 3 CO2 5.24 g, 3 H2O 2.14 g and Na3C6H5O7 10.24 g make 17.62 g."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-three-views-gas", "source": "figs/P2/p2-01-three-views-gas.py", "function": "three_views_gas", "labels": ["fig:eqp-three-views-gas"], "sha256": "c7801766d627da1a1fddfca90e38783596e75ac935cd5b2fa9ec12748e25810d", "kind": "three-views", "alt": "Three panels. What you see: a foaming glass on a scale. What the particles do: hydrogen ions and hydrogencarbonate ions in the water, and carbon dioxide molecules that rise. What the symbols say: 3 NaHCO3 10.00 g and C6H8O7 7.62 g make 17.62 g; 3 CO2 5.24 g, 3 H2O 2.14 g and Na3C6H5O7 10.24 g make 17.62 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

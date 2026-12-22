@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="109.75pt" viewBox="0 0 377.76 109.75">
 <!-- figure p2-01-station-loop from figs/P2/p2-01-station-loop.py, function station_loop; fig:eqp-station-loop -->
-<metadata id="m3-figure">{"name": "p2-01-station-loop", "source": "figs/P2/p2-01-station-loop.py", "function": "station_loop", "labels": ["fig:eqp-station-loop"], "sha256": "cb50e64a3fc28940cbde4d6887d9624be179accd58ed174e18e5bcba01501c4e", "kind": "particles", "alt": "Two boxes. The first has 2 carbon dioxide and 4 hydrogen molecules. After the arrow the second has 2 water, 1 methane and 1 carbon dioxide. Water goes back to be split. Methane and carbon dioxide are lost."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-station-loop", "source": "figs/P2/p2-01-station-loop.py", "function": "station_loop", "labels": ["fig:eqp-station-loop"], "sha256": "cdfd17d9a23727540f3af43bc91f0376c3680561907ca7fb8a4afa680d189376", "kind": "particles", "alt": "Two boxes. The first has 2 carbon dioxide and 4 hydrogen molecules. After the arrow the second has 2 water, 1 methane and 1 carbon dioxide. Water goes back to be split. Methane and carbon dioxide are lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

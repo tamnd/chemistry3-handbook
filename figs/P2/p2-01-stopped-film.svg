@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.84pt" height="113.71pt" viewBox="0 0 373.84 113.71">
 <!-- figure p2-01-stopped-film from figs/P2/p2-01-stopped-film.py, function stopped_film; fig:eqp-stopped-film -->
-<metadata id="m3-figure">{"name": "p2-01-stopped-film", "source": "figs/P2/p2-01-stopped-film.py", "function": "stopped_film", "labels": ["fig:eqp-stopped-film"], "sha256": "a78582031b0f5c632ec16a7ae23eac37fc3ab10aaf2421e992fcec7b3af4e6da", "kind": "drawing", "alt": "On the left the foaming glass on a scale that shows 297.0 g. On the right five bars: baking soda 4.3 g of 10.0, citric acid 3.3 g of 7.6, citrate 5.9 g, water 1.2 g, carbon dioxide 3.0 g, which has left the glass."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-stopped-film", "source": "figs/P2/p2-01-stopped-film.py", "function": "stopped_film", "labels": ["fig:eqp-stopped-film"], "sha256": "99978a316c53d49e33bf85538ce5a69c60b460bc0348040bd10f56d89c22bb35", "kind": "drawing", "alt": "On the left the foaming glass on a scale that shows 297.0 g. On the right five bars: baking soda 4.3 g of 10.0, citric acid 3.3 g of 7.6, citrate 5.9 g, water 1.2 g, carbon dioxide 3.0 g, which has left the glass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

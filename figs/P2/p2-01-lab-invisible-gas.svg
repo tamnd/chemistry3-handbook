@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.41pt" height="139.79pt" viewBox="0 0 372.41 139.79">
 <!-- figure p2-01-lab-invisible-gas from figs/P2/p2-01-lab-invisible-gas.py, function invisible_gas; fig:eqp-lab-invisible-gas -->
-<metadata id="m3-figure">{"name": "p2-01-lab-invisible-gas", "source": "figs/P2/p2-01-lab-invisible-gas.py", "function": "invisible_gas", "labels": ["fig:eqp-lab-invisible-gas"], "sha256": "9a059b57f2d0f655144875603a9576dd83568f33c187d49e055be9f2158acd97", "kind": "drawing", "alt": "Two times the same cup on the scale after the foam is gone. Left, blue dots of carbon dioxide fill the cup above the water, and the scale shows 124.99 g. In the middle an arrow with a hand fan. Right, the dots have left the cup, and the scale shows 124.75 g."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-lab-invisible-gas", "source": "figs/P2/p2-01-lab-invisible-gas.py", "function": "invisible_gas", "labels": ["fig:eqp-lab-invisible-gas"], "sha256": "fc7069ac63c463ee0b381dcfa5653876f1b6b0abf907fe13cb39eb33133e2759", "kind": "drawing", "alt": "Two times the same cup on the scale after the foam is gone. Left, blue dots of carbon dioxide fill the cup above the water, and the scale shows 124.99 g. In the middle an arrow with a hand fan. Right, the dots have left the cup, and the scale shows 124.75 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

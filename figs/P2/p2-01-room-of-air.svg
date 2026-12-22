@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.72pt" height="177.37pt" viewBox="0 0 271.72 177.37">
 <!-- figure p2-01-room-of-air from figs/P2/p2-01-room-of-air.py, function room_of_air; fig:eqp-room-of-air -->
-<metadata id="m3-figure">{"name": "p2-01-room-of-air", "source": "figs/P2/p2-01-room-of-air.py", "function": "room_of_air", "labels": ["fig:eqp-room-of-air"], "sha256": "26ca35e2ef527f0b6965851653bc1fbcda16af7cf426b3a16e54fe0f8486167d", "kind": "drawing", "alt": "A small room, 4 m wide, 3 m deep and 2.5 m high, with a door in the back wall. On its floor stands a stack of 35 bags of flour of 1 kg each. The words say that the air in the room has a mass of 35 kg."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-room-of-air", "source": "figs/P2/p2-01-room-of-air.py", "function": "room_of_air", "labels": ["fig:eqp-room-of-air"], "sha256": "59e3b24c617dfc44191737ded3d384267a328143dec5eabffe0588707994b0e3", "kind": "drawing", "alt": "A small room, 4 m wide, 3 m deep and 2.5 m high, with a door in the back wall. On its floor stands a stack of 35 bags of flour of 1 kg each. The words say that the air in the room has a mass of 35 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

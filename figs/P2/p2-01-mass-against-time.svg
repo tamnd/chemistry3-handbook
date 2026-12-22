@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.87pt" height="157.34pt" viewBox="0 0 296.87 157.34">
 <!-- figure p2-01-mass-against-time from figs/P2/p2-01-mass-against-time.py, function mass_against_time; fig:eqp-mass-against-time -->
-<metadata id="m3-figure">{"name": "p2-01-mass-against-time", "source": "figs/P2/p2-01-mass-against-time.py", "function": "mass_against_time", "labels": ["fig:eqp-mass-against-time"], "sha256": "7d2be4acd4a0bfee1464a819a54bc13cf8c2d90daa97abd1833b7de7235bfc60", "kind": "graph", "alt": "A graph of the reading of the scale against time, from 0 to 180 seconds. The curve starts at 300.0 g, falls steeply in the first 30 seconds, and then runs level at 295 g. An arrow marks the gap of 5 g."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-mass-against-time", "source": "figs/P2/p2-01-mass-against-time.py", "function": "mass_against_time", "labels": ["fig:eqp-mass-against-time"], "sha256": "6895bc5a636522ab2710462caf67adbb2c3c9e2866fff1030cbed4854db4bb68", "kind": "graph", "alt": "A graph of the reading of the scale against time, from 0 to 180 seconds. The curve starts at 300.0 g, falls steeply in the first 30 seconds, and then runs level at 295 g. An arrow marks the gap of 5 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

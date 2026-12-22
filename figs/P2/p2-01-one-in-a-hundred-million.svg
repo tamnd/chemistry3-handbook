@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.88pt" height="82.22pt" viewBox="0 0 377.88 82.22">
 <!-- figure p2-01-one-in-a-hundred-million from figs/P2/p2-01-one-in-a-hundred-million.py, function one_in_a_hundred_million; fig:eqp-one-in-a-hundred-million -->
-<metadata id="m3-figure">{"name": "p2-01-one-in-a-hundred-million", "source": "figs/P2/p2-01-one-in-a-hundred-million.py", "function": "one_in_a_hundred_million", "labels": ["fig:eqp-one-in-a-hundred-million"], "sha256": "50351192de2aed114119a4f15323c7073db2b64e216f26ce98e96d4241767115", "kind": "graph", "alt": "A horizontal line of masses in powers of ten, from 0.1 microgram to 1 kilogram. Marks from right to left: the glass vessel with its liquids, 109 g; the last digit of a kitchen scale, 0.1 g; a grain of table salt, 0.06 mg; the scatter of the readings, 0.006 mg; the change that was found, 0.0007 mg."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-one-in-a-hundred-million", "source": "figs/P2/p2-01-one-in-a-hundred-million.py", "function": "one_in_a_hundred_million", "labels": ["fig:eqp-one-in-a-hundred-million"], "sha256": "b23c229318c356cba6989d17c658bc011a456d77c1c61979c32a863799803a42", "kind": "graph", "alt": "A horizontal line of masses in powers of ten, from 0.1 microgram to 1 kilogram. Marks from right to left: the glass vessel with its liquids, 109 g; the last digit of a kitchen scale, 0.1 g; a grain of table salt, 0.06 mg; the scatter of the readings, 0.006 mg; the change that was found, 0.0007 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

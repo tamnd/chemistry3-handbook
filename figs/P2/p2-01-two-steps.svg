@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="121.63pt" viewBox="0 0 377.76 121.63">
 <!-- figure p2-01-two-steps from figs/P2/p2-01-two-steps.py, function two_steps; fig:eqp-two-steps -->
-<metadata id="m3-figure">{"name": "p2-01-two-steps", "source": "figs/P2/p2-01-two-steps.py", "function": "two_steps", "labels": ["fig:eqp-two-steps"], "sha256": "594e74d836699d72035de969bb68538f97c21184e64da012ee2dec286ba23f1e", "kind": "particles", "alt": "Three boxes with 2 carbon and 4 oxygen atoms each. Start: 2 C and 2 O2. Middle: 2 CO and 1 O2. End: 2 CO2. Above, an arrow runs from the start to the end and carries the equation C + O2 to CO2."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-two-steps", "source": "figs/P2/p2-01-two-steps.py", "function": "two_steps", "labels": ["fig:eqp-two-steps"], "sha256": "7f9a215888c515005a7386e5782145cdc0ef81f96b4ad68133ead4e390fac9e5", "kind": "particles", "alt": "Three boxes with 2 carbon and 4 oxygen atoms each. Start: 2 C and 2 O2. Middle: 2 CO and 1 O2. End: 2 CO2. Above, an arrow runs from the start to the end and carries the equation C + O2 to CO2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

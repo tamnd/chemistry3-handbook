@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.97pt" height="200.31pt" viewBox="0 0 378.97 200.31">
 <!-- figure p2-01-xi-max from figs/P2/p2-01-xi-max.py, function xi_max; fig:eqp-xi-max -->
-<metadata id="m3-figure">{"name": "p2-01-xi-max", "source": "figs/P2/p2-01-xi-max.py", "function": "xi_max", "labels": ["fig:eqp-xi-max"], "sha256": "2b3a2072819cc4796a0ef98035b91e41badf65efbb21a83b61fe94df1ab1971c", "kind": "graph", "alt": "A graph of two amounts in mmol against the extent. Baking soda falls from 59.5 and meets zero at 19.8 mmol. Citric acid falls from 26.0 and is still at 6.2 there. Both lines go on dotted, below zero in a grey region marked as impossible."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-xi-max", "source": "figs/P2/p2-01-xi-max.py", "function": "xi_max", "labels": ["fig:eqp-xi-max"], "sha256": "c7a805545ec7e68edcea49cc293a110ad397f24c2961d3f267967f30d904d55d", "kind": "graph", "alt": "A graph of two amounts in mmol against the extent. Baking soda falls from 59.5 and meets zero at 19.8 mmol. Citric acid falls from 26.0 and is still at 6.2 there. Both lines go on dotted, below zero in a grey region marked as impossible."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

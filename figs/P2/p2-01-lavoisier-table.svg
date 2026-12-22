@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.71pt" height="81.36pt" viewBox="0 0 363.71 81.36">
 <!-- figure p2-01-lavoisier-table from figs/P2/p2-01-lavoisier-table.py, function lavoisier_table; fig:eqp-lavoisier-table -->
-<metadata id="m3-figure">{"name": "p2-01-lavoisier-table", "source": "figs/P2/p2-01-lavoisier-table.py", "function": "lavoisier_table", "labels": ["fig:eqp-lavoisier-table"], "sha256": "ccba9fd280aff0498aaacf6772e111fb7fabf1a31c1a2fda72013850b3a7578b", "kind": "graph", "alt": "Bars in pounds, for 95.9 pounds of sugar that ferment. Carbon dioxide: 35.3 by Lavoisier's table and 49.3 by the equation of today. Alcohol: 57.7 by his table and 51.6 by the equation."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-lavoisier-table", "source": "figs/P2/p2-01-lavoisier-table.py", "function": "lavoisier_table", "labels": ["fig:eqp-lavoisier-table"], "sha256": "2210ba07db3b0dc17429504468f539009dcdc009e11922a26aa881fabe0e2f00", "kind": "graph", "alt": "Bars in pounds, for 95.9 pounds of sugar that ferment. Carbon dioxide: 35.3 by Lavoisier's table and 49.3 by the equation of today. Alcohol: 57.7 by his table and 51.6 by the equation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

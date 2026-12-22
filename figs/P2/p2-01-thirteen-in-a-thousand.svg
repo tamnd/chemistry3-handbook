@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.41pt" height="172.08pt" viewBox="0 0 377.41 172.08">
 <!-- figure p2-01-thirteen-in-a-thousand from figs/P2/p2-01-thirteen-in-a-thousand.py, function thirteen; fig:eqp-thirteen-in-a-thousand -->
-<metadata id="m3-figure">{"name": "p2-01-thirteen-in-a-thousand", "source": "figs/P2/p2-01-thirteen-in-a-thousand.py", "function": "thirteen", "labels": ["fig:eqp-thirteen-in-a-thousand"], "sha256": "cbc72cc64d453c2c8b28f947a40fa74a37ed45279606278e2c785ce1e176f963", "kind": "particles", "alt": "A field of 1000 small dots, 50 in a row and 20 rows. Thirteen of them, spread over the field, are large and dark. The other 987 are pale."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-thirteen-in-a-thousand", "source": "figs/P2/p2-01-thirteen-in-a-thousand.py", "function": "thirteen", "labels": ["fig:eqp-thirteen-in-a-thousand"], "sha256": "1fbb507809e5e1b032f81eca8be4923352183bf3d93d1855fb6f709ed70fc023", "kind": "particles", "alt": "A field of 1000 small dots, 50 in a row and 20 rows. Thirteen of them, spread over the field, are large and dark. The other 987 are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
