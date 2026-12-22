@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="230.89pt" viewBox="0 0 377.56 230.89">
 <!-- figure p2-06-far-is-not-fast from figs/P2/p2-06-far-is-not-fast.py, function far_is_not_fast; no label -->
-<metadata id="m3-figure">{"name": "p2-06-far-is-not-fast", "source": "figs/P2/p2-06-far-is-not-fast.py", "function": "far_is_not_fast", "labels": [], "sha256": "250a16006bd948152fdf5289be807894a736da49bdeb9b2c193f6f9cb5a33642", "alt": "A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes farthest and takes 440 years."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-far-is-not-fast", "source": "figs/P2/p2-06-far-is-not-fast.py", "function": "far_is_not_fast", "labels": [], "sha256": "6bed2e3e55cc5e2e0b0317f31b34d5a1bda0c079e5c5953e33d6dba11f2b991a", "alt": "A chart of six reactions: the logarithm of the equilibrium constant against the half-life on a log axis, from a microsecond to a thousand years. The points show no pattern. N2O5 and water have nearly the same half-life, some hours, but log K is 2 for one and minus 14 for the other. Sucrose with water goes farthest and takes 440 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,10 +179,10 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.83 -76.11 L 23.84 -76.11 " transform="matrix(0.999, 0, 0, -0.999, -1.969, 1.556)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.83 -33.48 L 23.84 -33.48 " transform="matrix(0.999, 0, 0, -0.999, -1.969, 1.556)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 22.34 -76.11 L 369.95 -76.11 " transform="matrix(0.999, 0, 0, -0.999, -1.969, 1.556)"/>
-<path fill="none" stroke-width="0.996" stroke="#0f6868" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 231.11 -195.48 L 231.11 -57.43 " transform="matrix(0.999, 0, 0, -0.999, -1.969, 1.556)"/>
+<path fill="none" stroke-width="0.996" stroke="#0f6868" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 233.32 -195.48 L 229.3 -57.43 " transform="matrix(0.999, 0, 0, -0.999, -1.969, 1.556)"/>
 <path fill="#0f6868" d="M 233.67 196.81 C 233.67 195.38 232.51 194.22 231.08 194.22 C 229.65 194.22 228.5 195.38 228.5 196.81 C 228.5 198.24 229.65 199.39 231.08 199.39 C 232.51 199.39 233.67 198.24 233.67 196.81 Z M 233.67 196.81 "/>
 <path fill="#1f2328" d="M 174.1 102.52 C 174.1 101.09 172.94 99.93 171.51 99.93 C 170.08 99.93 168.92 101.09 168.92 102.52 C 168.92 103.95 170.08 105.11 171.51 105.11 C 172.94 105.11 174.1 103.95 174.1 102.52 Z M 174.1 102.52 "/>
-<path fill="#b3471b" d="M 52.35 81.74 C 52.35 80.31 51.19 79.15 49.76 79.15 C 48.33 79.15 47.17 80.31 47.17 81.74 C 47.17 83.17 48.33 84.33 49.76 84.33 C 51.19 84.33 52.35 83.17 52.35 81.74 Z M 52.35 81.74 "/>
+<path fill="#b3471b" d="M 52.35 84.77 C 52.35 83.34 51.19 82.18 49.76 82.18 C 48.33 82.18 47.17 83.34 47.17 84.77 C 47.17 86.2 48.33 87.36 49.76 87.36 C 51.19 87.36 52.35 86.2 52.35 84.77 Z M 52.35 84.77 "/>
 <path fill="#4c7391" d="M 229.65 58.92 C 229.65 57.49 228.49 56.33 227.06 56.33 C 225.63 56.33 224.47 57.49 224.47 58.92 C 224.47 60.35 225.63 61.51 227.06 61.51 C 228.49 61.51 229.65 60.35 229.65 58.92 Z M 229.65 58.92 "/>
 <path fill="#d9730d" d="M 213.43 75.31 C 213.43 73.88 212.27 72.73 210.84 72.73 C 209.41 72.73 208.25 73.88 208.25 75.31 C 208.25 76.74 209.41 77.9 210.84 77.9 C 212.27 77.9 213.43 76.74 213.43 75.31 Z M 213.43 75.31 "/>
 <path fill="#d9730d" d="M 336.22 38 C 336.22 36.57 335.06 35.41 333.63 35.41 C 332.21 35.41 331.05 36.57 331.05 38 C 331.05 39.43 332.21 40.58 333.63 40.58 C 335.06 40.58 336.22 39.43 336.22 38 Z M 336.22 38 "/>
@@ -363,29 +363,29 @@
 <use xlink:href="#glyph-3-1" x="162.579" y="106.38"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-24" x="54.283" y="92.156"/>
+<use xlink:href="#glyph-1-24" x="55.444" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-3-0" x="60.543" y="94.037"/>
+<use xlink:href="#glyph-3-0" x="61.704" y="88.651"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-23" x="63.817" y="92.156"/>
+<use xlink:href="#glyph-1-23" x="64.978" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-3-2" x="70.104" y="94.037"/>
+<use xlink:href="#glyph-3-2" x="71.265" y="88.651"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-2-1" x="75.866" y="92.156"/>
+<use xlink:href="#glyph-2-1" x="77.027" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-18" x="86.522" y="92.156"/>
+<use xlink:href="#glyph-1-18" x="87.683" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-1-24" x="92.173" y="92.156"/>
-<use xlink:href="#glyph-1-23" x="98.433" y="92.156"/>
+<use xlink:href="#glyph-1-24" x="93.334" y="86.77"/>
+<use xlink:href="#glyph-1-23" x="99.594" y="86.77"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-3-0" x="104.726" y="94.037"/>
+<use xlink:href="#glyph-3-0" x="105.887" y="88.651"/>
 </g>
 <g fill="#4c7391">
 <use xlink:href="#glyph-1-24" x="186.507" y="46.976"/>

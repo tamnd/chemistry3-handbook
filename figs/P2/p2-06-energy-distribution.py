@@ -38,4 +38,6 @@ def energy_distribution(a, b):
     a.text((1.8, share(1.8, WARM)), "25 °C and 35 °C", pos="above right", gap=3)
     b.segment((EA_50, 0), (EA_50, 27), width=0.9)
     b.label((EA_50, 27), r"E_\mathrm{a}", pos="above right", gap=1)
+    a.text((0, 0.45), "share per kJ/mol", pos="above right", gap=5)
+    b.text((44, 30), "share per kJ/mol", pos="above right", gap=5)
     a.caption, b.caption = "share of the meetings", r"the far tail, $10^{10}$ times enlarged"

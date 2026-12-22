@@ -49,4 +49,5 @@ def fraction_above(a, b):
                   xticks=(3.0, 3.2, 3.4, 3.6), yticks=[k * math.log(10) for k in ks],
                   yticklabels=[f"10^{{{k}}}" for k in ks])
     b.curve([(x, -EA_50 * x / (1000 * R)) for x in (3.0, 3.7)], color="muted", width=1.0)
+    a.text((0, 0.42), "share per kJ/mol", pos="above right", gap=5)
     a.caption, b.caption = "share of the meetings", r"the part beyond $E_\mathrm{a}$"

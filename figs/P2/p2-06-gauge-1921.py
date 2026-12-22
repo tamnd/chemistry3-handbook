@@ -79,6 +79,6 @@ def gauge(c):
     c.text((31.4, 28.3), "galvanometer", pos="above", gap=2)
     for y, p, words in ((21.4, (36.0, 20.0), "air"), (18.35, (35.1, 18.35), "knob"),
                         (15.6, (35.65, 16.9), "thin glass with platinum"), (8, (35.4, 8), "the gas"),
-                        (3, (41.5, 3), "water of one temperature")):
+                        (3, (41.5, 3), "water at a constant temperature")):
         c.segment((44.2, y), p, color="muted", width=0.5)
         c.text((44.2, y), words, pos="right", gap=2)

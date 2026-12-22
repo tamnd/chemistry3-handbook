@@ -19,6 +19,6 @@ def profile_n2o5(c):
                    color=MARK)
     c.label(p.at(0), r"\mathrm{N_2O_5}", pos="above", color=N2O5, gap=4)
     c.label(p.at(2), r"\mathrm{2\,NO_2 + \tfrac{1}{2}\,O_2}", pos="below", color=NO2, gap=4)
-    c.text((4.3, p.at(1)[1]), "the shape is drawn", pos="right", color="muted", gap=0)
+    c.text((4.3, p.at(1)[1]), "only the two heights are measured", pos="right", color="muted", gap=0)
     p.rise(0, 1, r"E_\mathrm{a}", x=1.45, pos="left", at=0.72)
     p.rise(0, 2, r"\Delta H", x=7.6, pos="right", at=0.45)
