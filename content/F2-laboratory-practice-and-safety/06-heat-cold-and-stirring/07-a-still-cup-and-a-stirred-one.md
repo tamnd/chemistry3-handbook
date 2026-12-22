@@ -47,7 +47,7 @@ You let 150 g of warm water get cold in ice water, three times, always in the sa
 
 1. The adult fills 150 mL of water of 45 °C into the cup. Write down the temperature.
 2. Put the cup into the bowl. This is the time zero.
-3. Hold the tip of the thermometer about 1 cm below the surface, in the middle. Read each 30 seconds, for 6 minutes. Do not move the tip and do not touch the bowl.
+3. Hold the tip of the thermometer about 1 cm below the surface, in the middle. Read each 30 seconds, for 6 minutes. If it is still above 20 °C after 6 minutes, go on and read once a minute until it is there. Do not move the tip and do not touch the bowl.
 
 **Run 2, still, at the ground.** The same with new warm water of the same temperature. The tip is now a little above the ground of the cup, and it goes in before the time zero.
 
