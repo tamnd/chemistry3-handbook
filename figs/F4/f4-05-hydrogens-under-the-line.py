@@ -47,7 +47,7 @@ def hydrogens_under_the_line(c):
         if no in WORDS:
             words, side = WORDS[no]
             d = 0.35 if side == "right" else -0.35
-            c.text((n["C"] + d, n["H"] - (1.2 if side == "right" else -0.6)), rf"\strut {words}", pos=side, gap=0,
+            c.text((n["C"] + d, n["H"] + (1.0 if no == 51 else -1.2 if side == "right" else 0.6)), rf"\strut {words}", pos=side, gap=0,
                    color=COUNT if (n["C"], n["H"]) in OTHER else "ink")
     c.point((14.3, 5.4), color=COUNT, r=2.1)
     c.text((14.65, 5.4), r"\strut with nitrogen or sodium", pos="right", gap=0, color=COUNT)
