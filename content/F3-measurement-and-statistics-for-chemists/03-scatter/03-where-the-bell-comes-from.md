@@ -68,7 +68,11 @@ The factor in front makes the whole area 1. This book draws the curve and uses t
 The 100 results and the bell curve with the same mean, 0.0678 percent, and the same standard deviation, 0.0030 percent. The curve has the same area as the bars. Data: [@youden1984, Table 6].
 :::
 
-One result does not fit. The lone 0.082 lies 4.7 standard deviations above the mean. On a bell, one reading in 370,000 lies this far out or farther. The chemist made 100. So it is hard to believe that this result came from the same small causes as the others. More likely some larger cause acted here, and then the second assumption of the model is broken. The bell cannot say which cause it was.
+One result does not fit. The lone 0.082 lies 4.7 standard deviations above the mean. On a bell, one reading in 370,000 lies this far out or farther. The chemist made 100. @fig:sca-how-rare-far-out shows how fast the share falls with the distance. So it is hard to believe that this result came from the same small causes as the others. More likely some larger cause acted here, and then the second assumption of the model is broken. The bell cannot say which cause it was.
+
+::: figure fig:sca-how-rare-far-out {fig=f3-03-how-rare-far-out width=0.85}
+The share of the readings of a bell that lie farther from the mean than a given distance, to both sides together. Each step up the axis is a factor of 100. Where the curve meets the dashed line, 100 readings have about one that lies as far out or farther. The red dot is the lone 0.082 of the rod. Data: [@youden1984, Table 6].
+:::
 
 ## Not every heap is a bell {#sec:sca-not-a-bell}
 

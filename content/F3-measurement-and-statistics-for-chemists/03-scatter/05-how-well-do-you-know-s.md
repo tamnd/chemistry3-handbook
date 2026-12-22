@@ -8,7 +8,11 @@ Most chemists do not take a hundred readings. They take three. So let us give th
 |---|---|---|---|---|---|---|---|---|---|---|
 | $s$ | 4.5 | 2.6 | 2.6 | 1.2 | 2.3 | 2.1 | 0.6 | 4.5 | 2.5 | 0.6 |
 
-One rod, one method, one laboratory. All 100 results together gave 3.0. In groups of three the largest $s$ is nearly eight times the smallest.
+One rod, one method, one laboratory. All 100 results together gave 3.0. In groups of three the largest $s$ is nearly eight times the smallest. @fig:sca-ten-groups-of-three has the results behind the table.
+
+::: figure fig:sca-ten-groups-of-three {fig=f3-03-ten-groups-of-three width=0.85}
+The first ten groups of three results. The dots are the results, and the bar beside them reaches one $s$ to each side of their mean. Data: [@youden1984, Table 6].
+:::
 
 If ten students had handed in these numbers, you might praise number 7 for careful work and send number 1 back to the bench. Both would be unfair. Number 7 had three results that fell close together, and number 1 did not.
 
@@ -65,7 +69,11 @@ The second settles a comparison from the last section. The means of four in @fig
 
 What is the smallest sample that has an $s$ at all? Two readings. Many laboratories work in pairs, and a pair that agrees feels good. "Both gave 0.066 percent, so the scatter is zero."
 
-The rod can test this feeling. Each of its 50 spots was analysed twice. At four of the 50 the two results are the same to the last digit, and $s$ is 0.000. Nobody would say that the method is perfect at these four spots and poor at the other 46. The results come in steps of 0.001 percent and scatter by three steps. Then two results fall on the same step about one time in eleven, by chance.
+The rod can test this feeling. Each of its 50 spots was analysed twice, and @fig:sca-pairs-that-agree counts how far apart the two results are. At four of the 50 the two results are the same to the last digit, and $s$ is 0.000. Nobody would say that the method is perfect at these four spots and poor at the other 46. The results come in steps of 0.001 percent and scatter by three steps. Then two results fall on the same step about one time in eleven, by chance.
+
+::: figure fig:sca-pairs-that-agree {fig=f3-03-pairs-that-agree width=0.85}
+The gap between the two results of a spot, for the 50 spots of the rod. The four pairs that agree are the left end of a wide heap. Data: [@youden1984, Table 6].
+:::
 
 So two equal readings do not say that a method has no scatter. They say that you have two readings.
 

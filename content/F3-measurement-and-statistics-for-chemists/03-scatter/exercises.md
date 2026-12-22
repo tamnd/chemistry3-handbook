@@ -52,7 +52,7 @@ Build the next larger world. Each reading is 0, 1 or 2, and all three are equall
 A machine in a factory weighs ten tablets at a time and prints only their mean. The printed means scatter by 1.5 mg. By how much does a single tablet scatter? Which assumption did you make, and what could be wrong with it in a factory?
 :::
 
-::: exercise exr:sca-range-of-ten {level=2 kind=estimation}
+::: exercise exr:sca-range-of-ten {level=2 kind=estimation views=true}
 @fig:sca-problem-range-of-ten shows ten results of the rod. Estimate their standard deviation with a ruler and no calculator. (For ten readings from a bell, the distance from the lowest to the highest is about three standard deviations.) Then compute $s$ from the numbers and compare. They are the first ten, at the start of the chapter.
 :::
 
@@ -60,7 +60,7 @@ A machine in a factory weighs ten tablets at a time and prints only their mean. 
 For @exr:sca-range-of-ten. The ten results of bar 1 from the first round. Data: [@youden1984, Table 6].
 :::
 
-::: exercise exr:sca-which-crowd {level=2 kind=data}
+::: exercise exr:sca-which-crowd {level=2 kind=data views=true}
 A paper says "the volume was 5.0 ± 0.1 mL, from 20 readings", and it does not explain the ±. @fig:sca-problem-which-crowd has three crowds of 20 readings. Which one belongs to the paper if the 0.1 mL is the standard deviation $s$? Which one belongs to it if the 0.1 mL is $s/\sqrt{N}$? What should the paper have written?
 :::
 

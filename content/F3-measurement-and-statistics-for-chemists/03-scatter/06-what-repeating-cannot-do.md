@@ -68,7 +68,13 @@ Even without knowing the cause you can plan for it. You may weigh 80 coins and w
 $$ \sqrt{(\qty{0.0073}{g})^2 + \frac{(\qty{0.0344}{g})^2}{80}} = \qty{0.0083}{g}. $$
 Take ten from each of the eight packages instead. Then all eight pushes are in your mean, each with the same share as in the mean of all 2000, so they cannot move one away from the other. Only the single coins still scatter:
 $$ \frac{\qty{0.0344}{g}}{\sqrt{80}} = \qty{0.0038}{g}. $$
-The work is the same, and the mean is more than twice as good. Ask a wider question, and part of the push is back. For all the coins that the mint makes, your eight packages are only a sample of many, and the mean of their pushes is uncertain too:
+The work is the same, and the mean is more than twice as good (@fig:sca-eighty-coins).
+
+::: figure fig:sca-eighty-coins {fig=f3-03-eighty-coins width=0.85}
+Two ways to take 80 of the 2000 coins, and the uncertainty of the mean that each way gives. Top: all from one package. Bottom: ten from each of the eight. The two values are computed from the scatter that we found for the coins. Data: [@shkedy2006].
+:::
+
+Ask a wider question, and part of the push is back. For all the coins that the mint makes, your eight packages are only a sample of many, and the mean of their pushes is uncertain too:
 $$ \sqrt{\frac{(\qty{0.0073}{g})^2}{8} + \frac{(\qty{0.0344}{g})^2}{80}} = \qty{0.0046}{g}. $$
 A chemist who takes soil from a field or water from a lake has the same choice, and Chapter 11 is about it.
 
