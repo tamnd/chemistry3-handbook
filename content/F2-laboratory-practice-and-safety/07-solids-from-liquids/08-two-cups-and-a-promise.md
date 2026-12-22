@@ -15,7 +15,7 @@ Write down your guess before you start: after a week I find ______ g of sugar an
 | Task, date, who, who is near | Two cups and a promise; ______ ; ______ ; ______ |
 | Recognize: what can do harm? | warm water; a sticky floor; crystals that look like sweets; the battery in the scale |
 | Assess: how bad, how likely? | a child or a pet that eats from the cup is the worst; a spill is the most likely |
-| Minimize: what makes it safer? | tap water of 50 °C at most, plastic cups, glasses, a high shelf |
+| Minimize: what makes it safer? | tap water of 50 °C at most, plastic cups, safety glasses, a high shelf |
 | Prepare: what if it goes wrong? | a tap is near, and the number of the poison centre is written down |
 | Where does it go when I am finished? | into the sink with a lot of water |
 | What would make me stop? | a small child at the table, or water that is too hot for the hand |
@@ -56,7 +56,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 2. Fill the jug with 500 mL of warm water, 50 °C at most.
 3. Put the cup with the sugar on the scale and add 40 g of the water. Give the Epsom salt 50 g. Pour the rest into the bowl and set both cups in it.
 4. Stir both for ten minutes, by turns. Some grains may stay at the bottom. Leave them. They count as crystals from the start, and the law does not ask when a crystal was made.
-5. Take the cups out and dry them on the outside. Weigh each cup with all that is in it, and with its spoon. Lay the saucers on.
+5. Take the cups out and dry them on the outside. Weigh each cup with all that is in it, and with its spoon. What is missing against the sum of steps 1 and 3 has gone into the air already. Write it down too, and lay the saucers on.
 
 **The wait.** When the cups are as cool as the room, look. If a solution is clear to the bottom, drop its seeds in, three or four grains, and do not stir. Then leave both where they are. Look once a day and write down what you see, but do not shake them.
 
@@ -64,7 +64,7 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 
 6. Measure the temperature of the room. Weigh the cup with all in it, without the saucer, and with the spoon once more. What is missing since step 5 is water that went into the air.
 7. Tip the cup over a second one and let the solution run out from between the crystals for an hour. Hold the crystals back with the spoon.
-8. Weigh the cup with the wet crystals. Then lay a coffee filter over it against the dust, and let it dry on its shelf until two weighings, a day apart, agree within 0.2 g.
+8. Put the spoon back into the cup and weigh it with the wet crystals. Lay a coffee filter over it against the dust, and let it dry on its shelf. Weigh it once a day, always with the spoon, until two weighings agree within 0.2 g. If your scale has steps of 1 g, they show the same number. At the end subtract the mass of the empty cup with its spoon from step 1.
 
 ::: figure fig:cry-lab-cups {fig=f2-07-lab-two-cups width=1}
 (a) The cups stand in warm water and are stirred. (b) A few grains of the same solid fall into the clear, cool solution. (c) After the wait the solution runs off for an hour. (d) The wet crystals dry in open air.
@@ -89,15 +89,16 @@ You make two solutions that hold more than they can keep, wait, and weigh what f
 | Sugar, g | 19.5 | 18.4 | 17.2 | 15.4 |
 | Epsom salt, g | 44.5 | 42 | 41 | 39 |
 
-2. **The water that left.** Add two masses: what the cup lost while it stood (step 6), and what the wet crystals lost while they dried (step 8). The film on the wet crystals was solution too, and its solid dried onto them.
+2. **The water that left.** Add three masses: what the cup lost while you stirred (step 5), what it lost while it stood (step 6), and what the wet crystals lost while they dried (step 8). The film on the wet crystals was solution too, and its solid dried onto them.
 3. **The corrected promise.** For each gram of this water add 2.0 g of sugar or 1.2 g of Epsom salt.
 4. Compare it with your dry crystals, and find your two points in @fig:cry-lab-promise.
 
 | Example, 20 °C | Sugar | Epsom salt | Yours, sugar | Yours, Epsom salt |
 | --- | --- | --- | --- | --- |
-| Lost while it stood, g | 1.5 | 0.8 | | |
+| Lost while you stirred, g | 0.6 | 0.5 | | |
+| Lost while it stood, g | 0.9 | 0.3 | | |
 | Lost while it dried, g | 2.1 | 6.0 | | |
-| Promised, corrected, g | 25.7 | 50.0 | | |
+| Promised, corrected, g | 25.6 | 50.2 | | |
 | Dry crystals, g | 22.9 | 49.1 | | |
 
 ::: figure fig:cry-lab-promise {fig=f2-07-lab-promise width=0.9}
