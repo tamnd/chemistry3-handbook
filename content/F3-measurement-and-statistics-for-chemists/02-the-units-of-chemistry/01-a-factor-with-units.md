@@ -61,7 +61,7 @@ The inquiry found 20,036 L, because it divided by 2.2 where 2.2046 is closer. Th
 Fuel that was asked for in Montreal, and fuel that was missing. One tile is 1000 L.
 :::
 
-Then the same thing happened again. On the stop in Ottawa the fuel was measured a second time, as a check. The tanks had 11,430 L, somebody gave the factor as 1.78, and the product of a little over 20,000 was what everybody expected [@lockwood1985, page 43]. A check that repeats the same step repeats the same mistake. You know this from Chapter 4: an error that is the same each time does not show when you do the work again.
+Then the same thing happened again. On the stop in Ottawa the fuel was measured a second time, as a check. The tanks had 11,430 L, somebody gave the factor as 1.78, and the product of a little over 20,000 was what everybody expected [@lockwood1985, page 43]. A check that repeats the same step repeats the same mistake. An error that is the same each time does not show when you do the work again. Chapter 4 is about errors of this kind.
 
 ## Two sorts of factor {#sec:usi-two-sorts}
 
