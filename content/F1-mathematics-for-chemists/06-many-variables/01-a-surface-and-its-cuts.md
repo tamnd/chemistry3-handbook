@@ -68,7 +68,7 @@ $$ \left(\frac{\partial p}{\partial V}\right)_T = -\frac{nRT}{V^2} = -\frac{p}{V
 A kelvin more adds 4.16 mbar. A litre more takes 62.4 mbar away.
 :::
 
-Compare this with the table. The row gave 4.15 mbar/K, which is the same number with one digit less, because the edge of this cut is a straight line. The column gave −63 mbar/L and not −62.4. The step of 4 L is a chord, and the curve bends. You know this error from @sec:the-slope-at-a-point, and it gets smaller with a smaller step.
+Compare this with the table. The edge of the first cut is a straight line, so the row should give the same slope, and it does. It gave 4.15 mbar/K only because the pressures in the table are rounded to 1 mbar. The column gave −63 mbar/L and not −62.4. The step of 4 L is a chord, and the curve bends. You know this error from @sec:the-slope-at-a-point, and it gets smaller with a smaller step.
 
 ## What the gas does {#sec:var-gas-does}
 
