@@ -1,0 +1,8 @@
+# One of the drawings of this molecule: the unpaired electron is on an oxygen atom, which has 7 electrons round it.
+id: nitrogen-trioxide
+name: nitrogen trioxide
+vi: nitrogen trioxide
+formula: NO3
+smiles: "[O][N+](=O)[O-]"
+open: [1]
+layout: {by: hand, xy: [[0, 0], [0.866, -0.5], [1.732, 0], [0.866, -1.5]]}
