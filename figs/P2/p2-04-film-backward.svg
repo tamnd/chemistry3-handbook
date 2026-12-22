@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.84pt" height="180.35pt" viewBox="0 0 368.84 180.35">
 <!-- figure p2-04-film-backward from figs/P2/p2-04-film-backward.py, function film_backward; fig:why-film-backward -->
-<metadata id="m3-figure">{"name": "p2-04-film-backward", "source": "figs/P2/p2-04-film-backward.py", "function": "film_backward", "labels": ["fig:why-film-backward"], "sha256": "94c333c704b1bf984dfa51f8454a4ff903bee08231a167784e66534c0ef4a61d", "kind": "story", "alt": "Four films, each with a first and a last picture. Film A: a glass of coloured water, then clear water with one drop of dye. Film B: an ice cube, then a puddle. Film C: a ball on a thread at the left, then at the right. Film D: broken pieces, then a whole cup."}</metadata>
+<metadata id="m3-figure">{"name": "p2-04-film-backward", "source": "figs/P2/p2-04-film-backward.py", "function": "film_backward", "labels": ["fig:why-film-backward"], "sha256": "345ad15d071c0899266fb79ce499bf96d6743f99f9d3388c8e2f7161babfa12a", "kind": "story", "alt": "Four films, each with a first and a last picture. Film A: a glass of coloured water, then clear water with one drop of dye. Film B: an ice cube, then a puddle. Film C: a ball on a thread at the left, then at the right. Film D: broken pieces, then a whole cup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

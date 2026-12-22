@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.32pt" height="173.65pt" viewBox="0 0 297.32 173.65">
 <!-- figure p2-11-breathalyser from figs/P2/p2-11-breathalyser.py, function breath; fig:ele-breathalyser -->
-<metadata id="m3-figure">{"name": "p2-11-breathalyser", "source": "figs/P2/p2-11-breathalyser.py", "function": "breath", "labels": ["fig:ele-breathalyser"], "sha256": "8066a475302424366ee19937aae9796f9a748345edb4c99e02c5978ba2e30f1b", "kind": "graph", "alt": "Five sealed glass tubes with a liquid that goes from strong yellow at the left to nearly colourless at the right. Under them bars show the dichromate that is left: 100, 77, 55, 32 and 9 percent for 0, 0.04, 0.08, 0.12 and 0.16 milligrams of ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-breathalyser", "source": "figs/P2/p2-11-breathalyser.py", "function": "breath", "labels": ["fig:ele-breathalyser"], "sha256": "3bbbc40bc7e26aafdab242633792a932aafaf9cfd478f68dde2d14d674f6511d", "kind": "graph", "alt": "Five sealed glass tubes with a liquid that goes from strong yellow at the left to nearly colourless at the right. Under them bars show the dichromate that is left: 100, 77, 55, 32 and 9 percent for 0, 0.04, 0.08, 0.12 and 0.16 milligrams of ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

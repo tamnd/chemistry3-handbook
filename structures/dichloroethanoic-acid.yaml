@@ -1,0 +1,8 @@
+id: dichloroethanoic-acid
+name: dichloroethanoic acid
+vi: dichloroethanoic acid
+formula: C2H2Cl2O2
+charge: 0
+smiles: "C(Cl)(Cl)C(=O)O"
+pairs: [0, 3, 3, 0, 2, 2]
+layout: {by: hand, xy: [[-0.866, -0.5], [-1.732, 0], [-0.866, -1.5], [0, 0], [0, 1], [0.866, -0.5]]}

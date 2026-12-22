@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.3pt" height="232.8pt" viewBox="0 0 384.3 232.8">
 <!-- figure p2-01-scripps-ratio from figs/P2/p2-01-scripps-ratio.py, function scripps_ratio; fig:eqp-scripps-ratio -->
-<metadata id="m3-figure">{"name": "p2-01-scripps-ratio", "source": "figs/P2/p2-01-scripps-ratio.py", "function": "scripps_ratio", "labels": ["fig:eqp-scripps-ratio"], "sha256": "89fe0862cfdc20bfb799e9f3a83f87e2e76b713d54524fc9eb7fee38b26826ce", "kind": "graph", "alt": "A graph of the change of oxygen against the change of carbon dioxide, both in ppm of the air since 2000. Three lines start at zero and fall: carbon with slope minus 1, petrol with minus 1.56, methane with minus 2. The 13 yearly means of Mauna Loa lie on a line of slope minus 2.18, below all three. In 2024 they are at 55 and minus 118."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-scripps-ratio", "source": "figs/P2/p2-01-scripps-ratio.py", "function": "scripps_ratio", "labels": ["fig:eqp-scripps-ratio"], "sha256": "7d0f1fa91259c39a9752258e85a15fe6ea11fedd7b2c47b462249765d3358432", "kind": "graph", "alt": "A graph of the change of oxygen against the change of carbon dioxide, both in ppm of the air since 2000. Three lines start at zero and fall: carbon with slope minus 1, petrol with minus 1.56, methane with minus 2. The 13 yearly means of Mauna Loa lie on a line of slope minus 2.18, below all three. In 2024 they are at 55 and minus 118."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

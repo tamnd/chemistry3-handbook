@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="184.01pt" viewBox="0 0 378.1 184.01">
 <!-- figure p1-07-opening from figs/P1/p1-07-opening.py, function opening; fig:per-opening -->
-<metadata id="m3-figure">{"name": "p1-07-opening", "source": "figs/P1/p1-07-opening.py", "function": "opening", "labels": ["fig:per-opening"], "sha256": "865b44c58a3b93b6e18d0b3f5099eea8737937ae5accb49870c9c3e9d52c5497", "kind": "periodic-table", "alt": "The periodic table as empty cells. At the right of the seven rows stand the numbers of places: 2, 8, 8, 18, 18, 32 and 32. In the last two rows 14 of the 32 places stand below the table."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-opening", "source": "figs/P1/p1-07-opening.py", "function": "opening", "labels": ["fig:per-opening"], "sha256": "f3b318db22e8af4d2374a9a261a0ff8beebf11ac48c5e179c34d9cff9f4f20a1", "kind": "periodic-table", "alt": "The periodic table as empty cells. At the right of the seven rows stand the numbers of places: 2, 8, 8, 18, 18, 32 and 32. In the last two rows 14 of the 32 places stand below the table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

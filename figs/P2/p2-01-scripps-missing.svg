@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.43pt" height="132.94pt" viewBox="0 0 352.43 132.94">
 <!-- figure p2-01-scripps-missing from figs/P2/p2-01-scripps-missing.py, function scripps_missing; fig:eqp-scripps-missing -->
-<metadata id="m3-figure">{"name": "p2-01-scripps-missing", "source": "figs/P2/p2-01-scripps-missing.py", "function": "scripps_missing", "labels": ["fig:eqp-scripps-missing"], "sha256": "cd4e73e0fefa6e718ae8751171ee430dad5771fadf83de6372ff4260a0802ec2", "kind": "graph", "alt": "Three bars for the carbon dioxide that 118 ppm of oxygen make. With carbon it is 118.2 ppm, with petrol 75.7 and with methane 59.1. In each bar the first 54.7 ppm are full, because they stayed in the air. The rest, 63.5, 21.0 or 4.4 ppm, is empty with a dashed edge."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-scripps-missing", "source": "figs/P2/p2-01-scripps-missing.py", "function": "scripps_missing", "labels": ["fig:eqp-scripps-missing"], "sha256": "02e69a41ab4406d265f4e3f6c896625cd9f9f3c537c3cc360ddb755a912156c8", "kind": "graph", "alt": "Three bars for the carbon dioxide that 118 ppm of oxygen make. With carbon it is 118.2 ppm, with petrol 75.7 and with methane 59.1. In each bar the first 54.7 ppm are full, because they stayed in the air. The rest, 63.5, 21.0 or 4.4 ppm, is empty with a dashed edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

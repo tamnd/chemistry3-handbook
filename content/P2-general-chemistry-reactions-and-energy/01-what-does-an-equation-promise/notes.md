@@ -6,7 +6,7 @@ title: Talk about it, and notes
 
 Nobody has the last word on these. Say what you think, then try to defend the other side.
 
-1. When the products weigh less or more than what went in, wrote Lavoisier, "it proceeds from error, and the experiment must be repeated until a satisfactory result be procured" [@lavoisier1790]. Is this good practice? When does it become cheating?
+1. When the products weigh less or more than what went in, wrote Lavoisier, "it proceeds from error, and the experiment must be repeated until a satisfactory result be procured, which ought not to differ more than six or eight grains in the pound" [@lavoisier1790]. Is this good practice? What would change if he had left out the last part of the sentence? When does it become cheating?
 2. A lime kiln makes $\ce{CaO}$, and it makes $\ce{CO2}$. The equation gives both the same rank. Who decides which of the two is the product and which one is the waste?
 3. Suppose that the mass always stayed the same, but iron could turn into copper now and then. Which parts of this chapter would survive?
 
@@ -30,11 +30,11 @@ How can the total be perfect and the parts be wrong? Go through his tables with 
 
 One more thing in these pages is worth your time. In earlier papers he had taught that water breaks up when sugar ferments. Here he takes it back in print, and he does not hide that it was hard: "it must have cost me a good deal to abandon my first notions".
 
-How well did he know the law? In another chapter he allows an error of six or eight grains in the pound. A pound had 9216 grains, so this is a little less than one part in a thousand. Manley's vessels in @sec:eqp-weigh-the-gas came more than a hundred years later, and they went more than ten thousand times deeper [@manley1913].
+How well did he know the law? The sentence of the first question above, from a chapter on his instruments, has the answer. He allows an error of six or eight grains in the pound, and he says so before the experiment. A pound had 9216 grains, so this is a little less than one part in a thousand. Manley's vessels in @sec:eqp-weigh-the-gas came more than a hundred years later, and they went more than ten thousand times deeper [@manley1913].
 
 ## Half of a breath {#sec:eqp-station}
 
-On the International Space Station nobody can open a window. Oxygen is made from water, with electricity: $\ce{2H2O -> 2H2 + O2}$. The crew breathes the oxygen in and carbon dioxide out. A reactor lets this gas react with the hydrogen that is left from the water:
+On the International Space Station nobody can open a window. Oxygen is made from water, with electricity: $\ce{2H2O -> 2H2 + O2}$. The crew breathes the oxygen in and carbon dioxide out. A reactor was built for the station in which this gas reacts with the hydrogen that is left from the water:
 $$ \ce{CO2 + 4H2 -> CH4 + 2H2O} $$
 So water comes back, and from it oxygen. How much? A NASA report of 2016 gives 50 percent at best, because half of the hydrogen leaves the station as methane [@hintze2016]. You can check this with a pencil. Take two $\ce{O2}$, and to keep it simple let two $\ce{CO2}$ come from them. The two $\ce{O2}$ were made from four $\ce{H2O}$, so there are four $\ce{H2}$. @fig:eqp-station-loop shows what they can do.
 

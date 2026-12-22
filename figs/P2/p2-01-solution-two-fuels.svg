@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.48pt" height="117.9pt" viewBox="0 0 372.48 117.9">
 <!-- figure p2-01-solution-two-fuels from figs/P2/p2-01-solution-two-fuels.py, function solution_two_fuels; fig:eqp-solution-two-fuels -->
-<metadata id="m3-figure">{"name": "p2-01-solution-two-fuels", "source": "figs/P2/p2-01-solution-two-fuels.py", "function": "solution_two_fuels", "labels": ["fig:eqp-solution-two-fuels"], "sha256": "9b54e847ebed5884287281461e9b530dc606e4045bea233440bf3381e42fa2f4", "kind": "graph", "alt": "Two pairs of bars in kilograms. Ethanol: 0.52 fuel and 1.09 oxygen give 1.00 carbon dioxide and 0.61 water. Octane: 0.32 fuel and 1.14 oxygen give 1.00 carbon dioxide and 0.46 water."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-solution-two-fuels", "source": "figs/P2/p2-01-solution-two-fuels.py", "function": "solution_two_fuels", "labels": ["fig:eqp-solution-two-fuels"], "sha256": "45bd1aceb69fae0c1880e46b746b1df809fe86e028d3e9e8a226f30bb0c0a261", "kind": "graph", "alt": "Two pairs of bars in kilograms. Ethanol: 0.52 fuel and 1.09 oxygen give 1.00 carbon dioxide and 0.61 water. Octane: 0.32 fuel and 1.14 oxygen give 1.00 carbon dioxide and 0.46 water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,9 @@
+key: nistxray2026
+type: web
+title: "X-ray Transition Energies Database (Standard Reference Database 128)"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://physics.nist.gov/PhysRefData/XrayTrans/Html/search.html
+accessed: 2026-12-22
+open: true
+note: Read as single values, the K-L3 lines of scandium (3.030854 Å, measured) and of technetium (0.675017 Å, computed). The year is the year of reading.

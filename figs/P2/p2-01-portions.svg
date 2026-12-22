@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.06pt" height="101.74pt" viewBox="0 0 365.06 101.74">
 <!-- figure p2-01-portions from figs/P2/p2-01-portions.py, function portions; fig:eqp-portions -->
-<metadata id="m3-figure">{"name": "p2-01-portions", "source": "figs/P2/p2-01-portions.py", "function": "portions", "labels": ["fig:eqp-portions"], "sha256": "2920112512dedc67cb9d164dcce3471ac7930ca3a9456603255e81e34a49f569", "kind": "graph", "alt": "Two strips. The strip of soda is 6.0 g long and is cut into portions of 1.91 g: three whole ones and a small rest, 3.14 portions. The strip of acid is 5.0 g long and is cut into portions of 1.46 g: three whole ones and a larger rest, 3.44 portions. The longer strip has fewer portions."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-portions", "source": "figs/P2/p2-01-portions.py", "function": "portions", "labels": ["fig:eqp-portions"], "sha256": "457e66f6fb5cf1b4c5fe8000480236b41693c2318418458467b37a3e31e4cf98", "kind": "graph", "alt": "Two strips. The strip of soda is 6.0 g long and is cut into portions of 1.91 g: three whole ones and a small rest, 3.14 portions. The strip of acid is 5.0 g long and is cut into portions of 1.46 g: three whole ones and a larger rest, 3.44 portions. The longer strip has fewer portions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

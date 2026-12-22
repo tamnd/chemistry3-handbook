@@ -17,6 +17,7 @@ title: Solutions
 3. $\cos\theta = -\frac12$, so 120°. That is the flat triangle.
 4. Near 109.5° at the carbon with three H, and near 120° at the carbon with the two O.
 :::
+<<<<<<< HEAD
 
 ::: answer chk:lone-pairs-take-room
 1. $\ce{PF3}$ is a low pyramid on a triangle, $\ce{H2Se}$ is bent, $\ce{BrF5}$ is a pyramid on a square, and $\ce{XeF2}$ is a straight line.
@@ -24,3 +25,5 @@ title: Solutions
 3. Smaller. One of the three groups is a lone pair. The measured angle is 116.8°.
 4. The *groups* round the oxygen have the arrangement of a tetrahedron. The *shape* is the name for the places of the atoms, and three atoms cannot make a tetrahedron. Water is bent.
 :::
+=======
+>>>>>>> origin/main

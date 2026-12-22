@@ -97,7 +97,7 @@ Start with the volume. The barrel stands on its head, so its numbers grow downwa
 The surface of the water in the barrel. Its lowest point is at 4.8 mL. The shaded band is 0.1 mL up and down.
 :::
 
-Do the same with the other readings. We let the meter be wrong by 2 percent, the clock by 2 s in 600 s, and the pressure by 1 kPa. A temperature that is wrong by 2 K does harm twice: it changes the volume of the gas by 0.7 percent, and it makes you take off the wrong vapour pressure, which is another 0.4. The first five bars of @fig:mol-error-budget are the answers.
+Do the same with the other readings. We let the meter be wrong by 2 percent, the clock by 2 s in 600 s, and the pressure by 1 kPa. A temperature that is wrong by 2 K does harm twice. It changes the volume of the gas by 0.7 percent. And you take off the wrong vapour pressure, which is another 0.4. The first five bars of @fig:mol-error-budget are the answers.
 
 ::: figure fig:mol-error-budget {fig=p1-02-error-budget width=1}
 The error budget of the run. Each bar says how far the result moves when one reading is wrong by the amount beside it. The last bar has all of them together.

@@ -5,6 +5,8 @@ from _p2_11 import BLUE, COPPER, ELECTRON, ZINC, electron, plate
 from chb.figlib import BACK, FULL, figure, tint
 from chb.figlib import elements as el
 
+COLOURS = "real"         # metals, solutions and an indicator: no other colours in dark mode
+
 
 @figure("p2-11-circuit-of-charge", size=(FULL, 2.7), kind="drawing",
         alt="A closed loop. In the upper half, the wire, electrons go to the right. In the lower half, the liquid, "

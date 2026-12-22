@@ -1,0 +1,5 @@
+# go run ./P1/isotope-pattern -formula 'Cl2' -least 0.01 -out DIR
+mass_number,mean_mass_u,percent_of_all,percent_of_highest
+70,69.93771,57.4564,100
+72,71.93476,36.6872,63.8522
+74,73.93181,5.8564,10.1928

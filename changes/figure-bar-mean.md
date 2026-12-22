@@ -1,1 +1,0 @@
-- Changed: The mean of the figure bar counts the opening, the sections and the labs, and leaves out problems, answers, summary and notes.

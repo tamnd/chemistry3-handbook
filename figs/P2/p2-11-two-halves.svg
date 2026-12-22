@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="189.83pt" viewBox="0 0 368.41 189.83">
 <!-- figure p2-11-two-halves from figs/P2/p2-11-two-halves.py, function halves; fig:ele-two-halves -->
-<metadata id="m3-figure">{"name": "p2-11-two-halves", "source": "figs/P2/p2-11-two-halves.py", "function": "halves", "labels": ["fig:ele-two-halves"], "sha256": "3832a209374ae379b916397a5b56cda216bf104474e5b9e9af1fafbd6a7f5a12", "kind": "drawing", "alt": "Above, a piece with a copper atom that becomes a copper ion has two pins, each with an electron, and one piece with a silver ion has one hole: one pin stays free, and they do not fit. Below, the copper piece is joined to two silver pieces, and both pins sit in a hole."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-two-halves", "source": "figs/P2/p2-11-two-halves.py", "function": "halves", "labels": ["fig:ele-two-halves"], "sha256": "d4ac34b08ba77d83f1140c3c9e7c1c571d6d145dd92fbcc6e756836c7a1b9bd8", "kind": "drawing", "alt": "Above, a piece with a copper atom that becomes a copper ion has two pins, each with an electron, and one piece with a silver ion has one hole: one pin stays free, and they do not fit. Below, the copper piece is joined to two silver pieces, and both pins sit in a hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

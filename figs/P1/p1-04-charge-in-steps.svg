@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="173.66pt" viewBox="0 0 376.53 173.66">
 <!-- figure p1-04-charge-in-steps from figs/P1/p1-04-charge-in-steps.py, function charge_in_steps; fig:nuc-charge-in-steps -->
-<metadata id="m3-figure">{"name": "p1-04-charge-in-steps", "source": "figs/P1/p1-04-charge-in-steps.py", "function": "charge_in_steps", "labels": ["fig:nuc-charge-in-steps"], "sha256": "81493c84e33cdd5738e5db0aa424c592fbe5accbee466b29a550cce50535e985", "kind": "graph", "alt": "A graph of the charge of one drop of oil at eighteen rises, one after the other, in units of one charge. The dots sit on the lines of whole numbers: 11, 16, 16, 11, 11, 11, 10, 10, 10, 16, 17, 17, 8, 14, 14, 10, 9 and 8. No dot is between two lines. The time of the rise is written at some dots: 46.2 seconds at 11, 17.9 seconds at 16 and 730 seconds at 8."}</metadata>
+<metadata id="m3-figure">{"name": "p1-04-charge-in-steps", "source": "figs/P1/p1-04-charge-in-steps.py", "function": "charge_in_steps", "labels": ["fig:nuc-charge-in-steps"], "sha256": "ef68515edbf57e7f8cecdde87155394d212da04daa1daa3f31891ff1d93368a1", "kind": "graph", "alt": "A graph of the charge of one drop of oil at eighteen rises, one after the other, in units of one charge. The dots sit on the lines of whole numbers: 11, 16, 16, 11, 11, 11, 10, 10, 10, 16, 17, 17, 8, 14, 14, 10, 9 and 8. No dot is between two lines. The time of the rise is written at some dots: 46.2 seconds at 11, 17.9 seconds at 16 and 730 seconds at 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

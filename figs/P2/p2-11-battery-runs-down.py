@@ -8,6 +8,8 @@ from _p2_11_nernst import CU, DAYS, VOLTS, at
 from chb.figlib import FULL, figure
 from chb.figlib import physics as pl
 
+COLOURS = "real"         # metals, solutions and an indicator: no other colours in dark mode
+
 SHOWN = ((0, 0), (4, 4), (8, 8), (11, 10.55), (12, 12.25))                      # day, place of its beaker
 
 

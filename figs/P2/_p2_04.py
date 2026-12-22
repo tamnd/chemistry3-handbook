@@ -6,11 +6,13 @@ Each number that the text of the chapter gives is checked here with an `assert`.
 
 import importlib.util
 import math
+import random
 from pathlib import Path
 
 import yaml
 
 from chb.figlib import BACK, tint
+from chb.figlib import chem as ch
 
 SURR = "#B45309"         # the surroundings, and the heat that goes to them
 WATER = "#2B6CB0"        # ice and water
@@ -195,3 +197,114 @@ T_STERN = 1100 + 100 * STERN[1100] / (STERN[1100] - STERN[1200])
 T_JOHNSTON = 898 + ZERO_C                                                              # K, at one atmosphere (emley1913, page 12)
 KILN = (1000 + ZERO_C, 1425 + ZERO_C)                                                   # K, inside the kilns (emley1913)
 assert (round(T_STERN), round(T_JOHNSTON), round(100 * (1 - turn(LIME) / T_JOHNSTON))) == (1158, 1171, 5)
+
+
+# ---------------------------------------------------------------------------------------- ice in a flat drawing
+STEP = 1.42                 # the step between two neighbours in the drawn layer of ice
+R_OXYGEN = 0.42                 # the radius of an oxygen atom
+
+
+def sites(rings=3):
+    """Hexagons in a row, three of them with 14 places. Each place has two or three neighbours, as in a layer of ice."""
+    w = STEP * math.sqrt(3) / 2
+    out = set()
+    for k in range(rings):
+        for i in range(6):
+            a = math.radians(30 + 60 * i)
+            out.add((round(2 * w * k + STEP * math.cos(a), 6), round(STEP * math.sin(a), 6)))
+    assert len(out) == 4 * rings + 2
+    return sorted(out)
+
+
+def hydrogens(places, seed=3, up_want=2):
+    """The angles of the two hydrogen atoms of each molecule. Each one points along a line of the net, and no line has
+    two. The net has room for 26 of the 28, so two molecules point one hydrogen at the reader (None)."""
+    rnd = random.Random(seed)
+    for _ in range(100000):
+        used, out, up = set(), [], 0
+        for x, y in places:
+            near = {round(math.degrees(math.atan2(q - y, p - x))) % 360: frozenset(((x, y), (p, q)))
+                    for p, q in places if 0 < math.hypot(p - x, q - y) < 1.1 * STEP}
+            rays = [a for a in (min(near) % 120 + 120 * k for k in range(3)) if near.get(a, 0) not in used]
+            rnd.shuffle(rays)
+            rays = rays[:2]
+            up += 2 - len(rays)
+            if not rays or up > up_want:
+                break
+            used |= {near[a] for a in rays if a in near}
+            out.append(sorted(rays) if len(rays) == 2 else [rays[0], None])
+        else:
+            if up == up_want:
+                return out
+    raise RuntimeError("no arrangement found")
+
+
+def in_the_net(c, p, angles):
+    """One molecule of the net: hydrogen atoms that point at neighbours, or at the reader."""
+    r = 0.62 * R_OXYGEN
+    for a in angles:
+        if a is not None:
+            ch.atom(c, (p[0] + 1.18 * R_OXYGEN * math.cos(math.radians(a)), p[1] + 1.18 * R_OXYGEN * math.sin(math.radians(a))),
+                    "H", r=r, show="mark")
+    ch.atom(c, p, "O", r=R_OXYGEN, show="mark")
+    if None in angles:
+        ch.atom(c, p, "H", r=r, show="mark")
+
+
+# ------------------------------------------------------------------- wrong ideas, problems, summary and notes of the chapter
+SLAKE = ((1, "Ca(OH)2(cr)"), (-1, "CaO(cr)"), (-1, "H2O(l)"))
+RUST = ((2, "Fe2O3(cr)"), (-4, "Fe(cr)"), (-3, "O2(g)"))
+STOVE = ((2, "CO(g)"), (-1, r"C(cr, \text{graphite})"), (-1, "CO2(g)"))
+
+
+def around(terms, t=T0):
+    """What the surroundings gain in J/K when the heat of a reaction goes to them at t."""
+    return -1000 * of("dfH", *terms) / t
+
+
+assert [(f"{of('S', *r):.2f}", f"{around(r):.2f}") for r in (SLAKE, AMMONIA, FORM)] == [
+    ("-26.27", "218.58"), ("-198.75", "309.31"), ("-163.34", "958.68")]
+assert [f"{x:.1f}" for x in (*gibbs(RUST), of("dfG", *RUST))] == ["-1648.4", "-163.9", "-1484.5", "-1484.4"]
+assert [f"{x:.2f}" for x in gibbs(STOVE)] == ["172.47", "52.43", "120.04"] and round(turn(STOVE)) == 981
+assert f"{gibbs(AMMONIA)[2]:.2f} {of('dfG', *AMMONIA):.2f}" == "-32.96 -32.90"
+assert f"{math.comb(64, 16):.1e}" == "4.9e+14" and [ways(*p) for p in ((4, 4), (6, 3), (3, 5))] == [35, 56, 21]
+_dcp = CP_STEAM - CP_WATER                                                               # water that boils, with the change of C_p
+_hb, _sb = 1000 * DH_VAP + 75 * _dcp, of("S", *VAPORIZE) + _dcp * math.log(373.15 / T0)
+assert (f"{turn(VAPORIZE):.1f}", f"{_hb / 1000:.2f}", f"{_sb:.2f}", f"{_hb / _sb:.1f}") == ("370.1", "40.88", "109.55", "373.2")
+assert [f"{100 * math.exp(-1000 * g / R / T0):.2f}" for g in (8.56, gibbs(VAPORIZE)[2])] == ["3.16", "3.17"]   # kPa, vapour above water
+_n = 40000 / 24.8                                                                         # mol of air in a room of 40 m³
+assert f"{_n * N_A:.1e} {_n * N_A * math.log10(2):.1e} {1e9 * (10 * 0.0248 / N_A) ** (1 / 3):.1f}" == "9.7e+26 2.9e+26 7.4"
+WORK_FRIDGE = 100 * (293.15 / 277.15 - 1)                                                 # kJ, the least work for 100 kJ of heat
+assert f"{WORK_FRIDGE:.1f} {100 / 293.15 - 100 / 277.15:.4f}" == "5.8 -0.0197"
+_hot, _cold = (4180 * math.log(323.15 / t) for t in (353.15, 293.15))
+assert (round(_hot), round(_cold), round(_hot + _cold)) == (-371, 407, 36)
+_air = -R * (0.21 * math.log(0.21) + 0.79 * math.log(0.79))
+assert f"{_air:.2f} {_air * T0 / 1000:.2f}" == "4.27 1.27"
+assert [f"{math.comb(n, n // 2) / 2 ** n:.4f}" for n in (4, 16, 64)] == ["0.3750", "0.1964", "0.0993"]
+
+
+def sheet_of_ice(n):
+    """The number of patterns with two atoms near and two far at each molecule of a flat sheet of n by n, without edges.
+    The bits of `up` say for the lines between two rows if the atom sits at the lower end."""
+    total = 0
+    for first in range(2 ** n):
+        front = {first: 1}
+        for _ in range(n):
+            new = {}
+            for up, many in front.items():
+                for side in range(2 ** n):                                                # the lines inside the row
+                    down = 0
+                    for i in range(n):
+                        near = (up >> i & 1) + (side >> i & 1) + 1 - (side >> (i + 1) % n & 1)
+                        if near not in (1, 2):
+                            break
+                        down |= (near - 1) << i                                           # near = 2 leaves nothing for the line below
+                    else:
+                        new[down] = new.get(down, 0) + many
+            front = new
+        total += front.get(first, 0)
+    return total
+
+
+assert (sheet_of_ice(2), sheet_of_ice(4)) == (18, 2970)
+assert f"{18 ** 0.25:.2f} {2970 ** (1 / 16):.3f} {(4 / 3) ** 1.5:.3f} {R * 1.5 * math.log(4 / 3):.2f}" == "2.06 1.648 1.540 3.59"

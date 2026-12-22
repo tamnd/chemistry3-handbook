@@ -1,0 +1,45 @@
+# P1, chapter 13. Carbon dioxide at 300 K: the simple law, five measured points, and the equation of van der Waals with the two
+# constants of the reader. No program of sims/ runs here. The still picture is figs/P1/p1-13-ideal-against-real.py.
+inputs:
+  - key: a
+    label: {en: "Pull, <var>a</var> (L² bar/mol²)", vi: "Lực hút, <var>a</var> (L² bar/mol²)"}
+    min: 0
+    max: 5
+    step: 0.02
+    start: 3.66
+  - key: b
+    label: {en: "Size, <var>b</var> (L/mol)", vi: "Kích thước, <var>b</var> (L/mol)"}
+    min: 0
+    max: 0.08
+    step: 0.0004
+    start: 0.0428
+readout:
+  - key: p40
+    label: {en: "Pressure at the third point, measured 40 bar", vi: "Áp suất tại điểm thứ ba, đo được 40 bar"}
+    unit: bar
+    digits: 1
+  - key: worst
+    label: {en: "Largest miss of the five points", vi: "Sai lệch lớn nhất của năm điểm"}
+    unit: bar
+    digits: 1
+say:
+  law:
+    en: "With both constants at zero you are back at the simple law. At the smallest volume it is far too high."
+    vi: "Khi cả hai hằng số bằng không, bạn trở về định luật đơn giản. Ở thể tích nhỏ nhất, nó cao hơn thực tế rất nhiều."
+  high:
+    en: "The curve goes too high. More pull brings it down, and more size lifts it up."
+    vi: "Đường cong quá cao. Tăng lực hút thì nó hạ xuống, tăng kích thước thì nó đi lên."
+  low:
+    en: "The curve goes too low. Less pull or more size lifts it up."
+    vi: "Đường cong quá thấp. Giảm lực hút hoặc tăng kích thước thì nó đi lên."
+  fit:
+    en: "All five points are within 1 bar. Two constants are enough for this gas at this temperature."
+    vi: "Cả năm điểm lệch không quá 1 bar. Với khí này ở nhiệt độ này, hai hằng số là đủ."
+# By hand at 0.47855 L/mol: 24.9434/0.47855 = 52.123, and 24.9434/0.43575 - 3.66/0.229010 = 57.242 - 15.982 = 41.260.
+checks:
+  - in: {a: 3.66, b: 0.0428}
+    out: {p40: 41.26059996245824, worst: 2.7893283749274786, say: high}
+  - in: {a: 0, b: 0}
+    out: {p40: 52.12284579345882, worst: 43.328035851117306, say: law}
+  - in: {a: 3.66, b: 0.0368}
+    out: {p40: 40.48311367840111, worst: -0.8938420666178502, say: fit}

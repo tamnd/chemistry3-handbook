@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="170.08pt" viewBox="0 0 377.17 170.08">
 <!-- figure p2-01-octane-to-co2 from figs/P2/p2-01-octane-to-co2.py, function octane_to_co2; fig:eqp-octane-to-co2 -->
-<metadata id="m3-figure">{"name": "p2-01-octane-to-co2", "source": "figs/P2/p2-01-octane-to-co2.py", "function": "octane_to_co2", "labels": ["fig:eqp-octane-to-co2"], "sha256": "a715d97a832f1b88d762e86f6eb2a907c56b7e819b90ba91ffdb7be196137ea3", "kind": "drawing", "alt": "Two bars of equal length, 4.50 kg. In: octane 1.00 kg and oxygen from the air 3.50 kg. Out: carbon dioxide 3.08 kg and water 1.42 kg. Below, a small bottle with 1.4 litres of fuel beside a cube of gas with edges of 1.2 metres."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-octane-to-co2", "source": "figs/P2/p2-01-octane-to-co2.py", "function": "octane_to_co2", "labels": ["fig:eqp-octane-to-co2"], "sha256": "d783f76acbaa6e45d9547b02de92c9358c6f29d475e51337ab9df9ca857bb139", "kind": "drawing", "alt": "Two bars of equal length, 4.50 kg. In: octane 1.00 kg and oxygen from the air 3.50 kg. Out: carbon dioxide 3.08 kg and water 1.42 kg. Below, a small bottle with 1.4 litres of fuel beside a cube of gas with edges of 1.2 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

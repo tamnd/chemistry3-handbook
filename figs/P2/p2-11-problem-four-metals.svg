@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.31pt" height="216.85pt" viewBox="0 0 297.31 216.85">
 <!-- figure p2-11-problem-four-metals from figs/P2/p2-11-problem-four-metals.py, function four_metals; fig:ele-problem-four-metals -->
-<metadata id="m3-figure">{"name": "p2-11-problem-four-metals", "source": "figs/P2/p2-11-problem-four-metals.py", "function": "four_metals", "labels": ["fig:ele-problem-four-metals"], "sha256": "9f49e8555cc9dc5969f36a92579ad8603ead3ff48506220ab33455b989d451df", "kind": "drawing", "alt": "A grid of sixteen glasses. The rows are strips of the metals P, Q, R and S, the columns are solutions of the ions of the same four metals. Coats grow on P in the solutions of Q and S, on R in those of P, Q and S, and on S in that of Q. Strip Q never gets a coat."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-problem-four-metals", "source": "figs/P2/p2-11-problem-four-metals.py", "function": "four_metals", "labels": ["fig:ele-problem-four-metals"], "sha256": "9531a65a174a57f5b9edf66079e9b26906b2cb0e6798e758e0b3d2bbd13c958c", "kind": "drawing", "alt": "A grid of sixteen glasses. The rows are strips of the metals P, Q, R and S, the columns are solutions of the ions of the same four metals. Coats grow on P in the solutions of Q and S, on R in those of P, Q and S, and on S in that of Q. Strip Q never gets a coat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

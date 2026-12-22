@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="132.7pt" viewBox="0 0 378.07 132.7">
 <!-- figure p1-07-alkali-in-water from figs/P1/p1-07-alkali-in-water.py, function alkali_in_water; fig:per-alkali-in-water -->
-<metadata id="m3-figure">{"name": "p1-07-alkali-in-water", "source": "figs/P1/p1-07-alkali-in-water.py", "function": "alkali_in_water", "labels": ["fig:per-alkali-in-water"], "sha256": "11b0de406965152d562e0626a7ab98770a2ebdb54326903bf93351ebb8a9f385", "kind": "drawing", "alt": "Three dishes with water, side by side. Lithium: a grey lump floats and bubbles rise round it. Sodium: a shiny ball with a wake of bubbles behind it runs over the water. Potassium: a ball with a violet flame over it."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-alkali-in-water", "source": "figs/P1/p1-07-alkali-in-water.py", "function": "alkali_in_water", "labels": ["fig:per-alkali-in-water"], "sha256": "ac76fa63d88bea9962754ade26585576405db576e1be147e96f0f677e8f2174f", "kind": "drawing", "alt": "Three dishes with water, side by side. Lithium: a grey lump floats and bubbles rise round it. Sodium: a shiny ball with a wake of bubbles behind it runs over the water. Potassium: a ball with a violet flame over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -127,6 +127,16 @@
   dim: L
   unit: m
   home: P1/04-what-is-inside
+- symbol: x_1
+  name: share of the atoms with the first mass
+  dim: 1
+  unit: 1
+  home: P1/04-what-is-inside
+- symbol: x_2
+  name: share of the atoms with the second mass
+  dim: 1
+  unit: 1
+  home: P1/04-what-is-inside
 - symbol: A
   name: mass number
   dim: 1
@@ -153,7 +163,7 @@
   dim: L T^-1
   unit: m/s
   home: P1/05-the-bar-code-of-light
-  chapters: []
+  chapters: [P1/04-what-is-inside]
 - symbol: d
   name: distance between the slits of a grating
   dim: L
@@ -205,6 +215,7 @@
   dim: 1
   unit: 1
   home: P1/08-pull-and-shield
+  chapters: [P1/04-what-is-inside, P1/08-pull-and-shield]
 - symbol: \chi
   name: electronegativity
   dim: 1

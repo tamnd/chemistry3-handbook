@@ -74,7 +74,7 @@ Now think of a second cup, with the same leak and a reaction that takes no time.
 So draw the line through the late readings, and follow it back to $t = 0$. The temperature there is that of a cup with no leak.
 :::
 
-@fig:hea-drawn-back-line does it with the 19 readings from 180 s on. The line falls by 0.38 K in each minute and meets the axis at 39.5 °C, with a standard error of 0.1 K. This is a rise of 19.5 K, and @eq:hea-cup gives $\Delta H = -95.5$ kJ/mol. The error is now 1 percent, and it no longer has a fixed direction.
+@fig:hea-drawn-back-line does it with the 19 readings from 180 s on. The line falls by 0.38 K in each minute and meets the axis at 39.5 °C, with a standard error of 0.1 K. This is a rise of 19.5 K, and @eq:hea-cup gives $\Delta H = -95.5$ kJ/mol. The error is now 1 percent, and most of it is chance, from the scatter of the thermometer. The method also has small errors of its own, and @exr:hea-slow-reaction finds them.
 
 ::: figure fig:hea-drawn-back-line {fig=p2-03-drawn-back-line width=1}
 The upper part of @fig:hea-cup-curve, and the line through the readings from 180 s to 360 s. The highest reading is 1.1 K too low. **Simulated.**

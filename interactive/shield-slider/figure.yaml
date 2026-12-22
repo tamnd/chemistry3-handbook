@@ -1,0 +1,54 @@
+# P1, chapter 8. An atom or ion with Z protons: what is hidden from an outer electron and what is left, by the rules of
+# Slater for s and p electrons. The still picture is figs/P1/p1-08-shield-slider.py. The shells are drawn as discs that
+# are not to scale.
+inputs:
+  - key: z
+    label: {en: "Protons, <var>Z</var>", vi: "Số proton, <var>Z</var>"}
+    min: 1
+    max: 20
+    step: 1
+    start: 11
+  - key: q
+    label: {en: "Charge of the atom", vi: "Điện tích của nguyên tử"}
+    min: -1
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: hidden
+    label: {en: "Hidden by the other electrons, <var>σ</var>", vi: "Bị các electron khác che, <var>σ</var>"}
+    unit: ""
+    digits: 2
+  - key: left
+    label: {en: "Left for the outer electron, <var>Z</var><sub>eff</sub>", vi: "Còn lại cho electron ngoài, <var>Z</var><sub>eff</sub>"}
+    unit: ""
+    digits: 2
+say:
+  none:
+    en: "No electron is left, so there is nobody to feel the pull."
+    vi: "Không còn electron nào, nên không có gì chịu lực hút."
+  one:
+    en: "One electron and no other. Nothing hides the nucleus, and the electron feels all {z} of it."
+    vi: "Chỉ có một electron. Không có gì che hạt nhân, và electron chịu trọn lực hút của {z}."
+  first:
+    en: "The first electron of a new shell. The {inner} electrons deeper down hide most of the nucleus."
+    vi: "Electron đầu tiên của một lớp mới. {inner} electron ở sâu hơn che gần hết hạt nhân."
+  same:
+    en: "{k} electrons share this shell. They hide little of the nucleus from each other, so much of the pull is left."
+    vi: "{k} electron cùng ở lớp này. Chúng che hạt nhân cho nhau rất ít, nên lực hút còn lại nhiều."
+# By hand: Na 11 - 8*0.85 - 2 = 2.20; Cl 17 - 6*0.35 - 8*0.85 - 2 = 6.10; F- 9 - 7*0.35 - 2*0.85 = 4.85; K 19 - 8*0.85 - 10.
+checks:
+  - in: {z: 11, q: 0}
+    out: {hidden: 8.8, left: 2.2, inner: 10, k: 1, say: first}
+  - in: {z: 17, q: 0}
+    out: {hidden: 10.9, left: 6.1, inner: 10, k: 7, say: same}
+  - in: {z: 9, q: -1}
+    out: {hidden: 4.15, left: 4.85, inner: 2, k: 8, say: same}
+  - in: {z: 11, q: 1}
+    out: {hidden: 4.15, left: 6.85, inner: 2, k: 8, say: same}
+  - in: {z: 19, q: 0}
+    out: {hidden: 16.8, left: 2.2, inner: 18, k: 1, say: first}
+  - in: {z: 2, q: 1}
+    out: {hidden: 0, left: 2, inner: 0, k: 1, say: one}
+  - in: {z: 1, q: 1}
+    out: {hidden: 0, left: 0, inner: 0, k: 0, say: none}

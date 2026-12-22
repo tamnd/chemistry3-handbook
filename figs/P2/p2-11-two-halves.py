@@ -6,6 +6,8 @@ from chb.figlib import BACK, FULL, MARK, figure, tint
 from chb.figlib import chem as ch
 from chb.figlib import elements as el
 
+COLOURS = "real"         # metals, solutions and an indicator: no other colours in dark mode
+
 W, H, PIN = 4.1, 0.95, 0.62
 
 

@@ -76,14 +76,15 @@ class Larger:
 
 
 # ------------------------------------------------------------------------------- things on the kitchen table, in cm
-def scale(c, x, y, words, w=2.9):
+def scale(c, x, y, words, w=2.9, display=0.78, tall=1.0):
     """A kitchen scale with the middle of its foot at (x, y). Gives the height of its pan."""
-    c.path([(x - w / 2 + 0.25, y), (x + w / 2 - 0.25, y), (x + w / 2 - 0.1, y + 0.62), (x - w / 2 + 0.1, y + 0.62)],
+    foot = 0.62 * tall
+    c.path([(x - w / 2 + 0.25, y), (x + w / 2 - 0.25, y), (x + w / 2 - 0.1, y + foot), (x - w / 2 + 0.1, y + foot)],
            closed=True, fill=tint("ink", 0.86), width=0.8)
-    c.rounded_rect(x - w / 2, y + 0.62, x + w / 2, y + 0.76, 0.05, width=0.8, fill=tint("ink", 0.7))
-    c.rounded_rect(x - 0.78, y + 0.1, x + 0.78, y + 0.52, 0.06, width=0.5, fill="white")
-    c.text((x, y + 0.31), words)
-    return y + 0.76
+    c.rounded_rect(x - w / 2, y + foot, x + w / 2, y + foot + 0.14, 0.05, width=0.8, fill=tint("ink", 0.7))
+    c.rounded_rect(x - display, y + 0.1, x + display, y + foot - 0.1, 0.06, width=0.5, fill="white")
+    c.text((x, y + foot / 2), words)
+    return y + foot + 0.14
 
 
 def tumbler(c, x, y, w=1.7, h=2.3, level=0.45, foam=0.0, bubbles=0, seed=1):

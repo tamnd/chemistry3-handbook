@@ -21,9 +21,8 @@ def summary_three_views(see, do, symbols):
     ch.three_views(see, do, symbols, height=9.6)
     for x, words, t, bubbles in ((2.4, "before", 0, 0), (7.6, "after", 120, 0)):
         big = Larger(see, 1.5, (x, 1.9))
-        tumbler(big, 0, scale(big, 0, 0, ""), w=1.7, bubbles=bubbles)
+        tumbler(big, 0, scale(big, 0, 0, f"{reading(t):.1f} g", display=1.1, tall=1.4), w=1.7, bubbles=bubbles)
         see.text((x, 7.6), words)
-        see.text((x, 1.2), f"{reading(t):.1f} g")
 
     ch.fill(do, Vessel((0.3, 5.3, 9.7, 9.4)), BEFORE, r=0.42, seed=6, shapes=SHAPES, gap=0.2)
     ch.fill(do, Vessel((0.3, 0.2, 9.7, 4.0)), AFTER, r=0.42, seed=4, gap=0.2)

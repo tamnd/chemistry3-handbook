@@ -9,7 +9,7 @@ title: Solutions
 2. More. The iron takes oxygen and water from the air into the rust, and nothing leaves.
 3. 60 atoms: 10 C, 30 O and 20 H.
 4. 5.0 g of soda is 0.0595 mol. The same amount of $\ce{CO2}$ forms, which is 2.6 g, half of the 5.24 g of the example.
-5. 20.0 g, because nothing leaves the bag. A good balance shows a little less. The larger bag pushes more air aside, and the air carries a part of its weight. The mass is the same.
+5. The mass is still 20.0 g, because nothing leaves the bag. But the scale shows about 19.9 g. The larger bag pushes 0.10 L more air aside, and this air weighs about 0.12 g. The air carries just that much of the bag, as water carries a swimmer. With 10 g of soda the gas would need 3 L, and the scale would go down by about 3.4 g although nothing is lost. So a bag is a bad test of the law, and it is also a dangerous one: it can burst. Keep this question on paper. A steel vessel does not swell, so its reading stays.
 :::
 
 ::: answer chk:atoms-and-charge
@@ -205,8 +205,8 @@ The mass of a molecule is the sum of the masses of its atoms. If each kind of at
 :::
 
 ::: solution exr:eqp-mass-from-atoms
-Let $A_{e\mathrm{J}}$ be the number of atoms of the element $e$ in the substance J, as in @sec:eqp-composition-matrix, and $M_e$ the molar mass of the element. A molar mass is the sum over the atoms, $M_\mathrm{J} = \sum_e A_{e\mathrm{J}} M_e$. Put this in and change the order of the two sums:
-$$ \sum_\mathrm{J} \nu_\mathrm{J} M_\mathrm{J} = \sum_e M_e \sum_\mathrm{J} A_{e\mathrm{J}}\, \nu_\mathrm{J} = 0, $$
+Let $a_{\mathrm{EJ}}$ be the number of atoms of the element E in the substance J, as in @sec:eqp-composition-matrix, and $M_\mathrm{E}$ the molar mass of the element. A molar mass is the sum over the atoms, $M_\mathrm{J} = \sum_\mathrm{E} a_{\mathrm{EJ}} M_\mathrm{E}$. Put this in and change the order of the two sums:
+$$ \sum_\mathrm{J} \nu_\mathrm{J} M_\mathrm{J} = \sum_\mathrm{E} M_\mathrm{E} \sum_\mathrm{J} a_{\mathrm{EJ}}\, \nu_\mathrm{J} = 0, $$
 because the inner sum is the balance of one element, and that is zero. Now use $n_\mathrm{J} = n_{\mathrm{J},0} + \nu_\mathrm{J}\,\xi$:
 $$ \sum_\mathrm{J} n_\mathrm{J} M_\mathrm{J} = \sum_\mathrm{J} n_{\mathrm{J},0} M_\mathrm{J} + \xi \sum_\mathrm{J} \nu_\mathrm{J} M_\mathrm{J}. $$
 The last sum is zero, so $\xi$ drops out. For ions the electrons count too. They have a mass, and the balance of the charge takes care of them.
@@ -221,7 +221,7 @@ Take one solution $v$ in whole numbers and divide out the largest common divisor
 :::
 
 ::: answer exr:eqp-how-many-gauges
-Two, for example the $\ce{CO2}$ and the soot. The water is no help.
+Two, for example the $\ce{CO2}$ and the soot. The water is no help. Let $E$, $X$ and $S$ be the amounts of ethanol burned, of $\ce{CO2}$ and of soot. Then the carbon gives $2E - X - S$ for the $\ce{CO}$, the hydrogen gives $3E$ for the water, and the oxygen gives $2E + \tfrac{1}{2}X - \tfrac{1}{2}S$ for the $\ce{O2}$ used. Test it with $X = 2E$ and $S = 0$: no $\ce{CO}$, and three $\ce{O2}$ for each ethanol, as in the clean flame.
 :::
 
 ::: hint exr:eqp-how-many-gauges
@@ -229,7 +229,7 @@ There are six substances: ethanol, oxygen, $\ce{CO2}$, $\ce{CO}$, water and carb
 :::
 
 ::: answer exr:eqp-windows
-$-1.96$, $-2.19$, $-2.10$ and $-2.07$. The mean is $-2.08 \pm 0.05$.
+$-1.96$, $-2.19$, $-2.10$ and $-2.07$. The mean is $-2.08 \pm 0.05$. One line through all 32 years gives $-2.16$. The difference is no mistake. A short line does not see the steps from one window to the next, and the middles of the four windows lie on a line with a slope of $-2.16$ too. The $\pm 0.05$ holds the scatter of the four windows. It does not hold what changes when you change the method, so write down the method next to the number.
 :::
 
 ::: hint exr:eqp-windows

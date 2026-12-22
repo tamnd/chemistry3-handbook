@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.48pt" height="165.56pt" viewBox="0 0 373.48 165.56">
 <!-- figure p2-11-battery-runs-down from figs/P2/p2-11-battery-runs-down.py, function runs_down; fig:ele-battery-runs-down -->
-<metadata id="m3-figure">{"name": "p2-11-battery-runs-down", "source": "figs/P2/p2-11-battery-runs-down.py", "function": "runs_down", "labels": ["fig:ele-battery-runs-down"], "sha256": "0dbec8f386ee0d56ecbaeb0cb2b9a741369dd90c1e4dc1dfacd25353d8bfb23c", "kind": "graph", "alt": "Top: the copper beaker on day 0, 4, 8, 11 and 12. The solution goes from deep blue to nearly colourless, and the copper strip gets thicker. Below: the simulated voltage against time in days. It starts at 1.10 volts, is 1.05 volts on day 11, and falls straight down to zero after 11.3 days."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-battery-runs-down", "source": "figs/P2/p2-11-battery-runs-down.py", "function": "runs_down", "labels": ["fig:ele-battery-runs-down"], "sha256": "2b5f1a68b9506169b5bdf3d045a675913c324b1b251ab05a99af0a6578f54eda", "kind": "graph", "alt": "Top: the copper beaker on day 0, 4, 8, 11 and 12. The solution goes from deep blue to nearly colourless, and the copper strip gets thicker. Below: the simulated voltage against time in days. It starts at 1.10 volts, is 1.05 volts on day 11, and falls straight down to zero after 11.3 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

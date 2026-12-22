@@ -1,0 +1,9 @@
+{
+  "command": "go run ./P1/isotope-pattern -formula 'Cl2' -least 0.01 -out DIR",
+  "formula": "Cl2",
+  "highest": 70,
+  "mean_mass_u": 70.90428,
+  "peaks": 3,
+  "peaks_shown": 3,
+  "percent_not_shown": 0
+}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.04pt" height="171.61pt" viewBox="0 0 362.04 171.61">
 <!-- figure p2-01-lab-setup from figs/P2/p2-01-lab-setup.py, function lab_setup; fig:eqp-lab-setup -->
-<metadata id="m3-figure">{"name": "p2-01-lab-setup", "source": "figs/P2/p2-01-lab-setup.py", "function": "lab_setup", "labels": ["fig:eqp-lab-setup"], "sha256": "d1bb5373e0d36930cca5e5c610c232f0dfe0ad6be7a3594f84b177a29e767399", "kind": "apparatus", "alt": "A drawing of the things for the lab. Upper row: a bag of baking soda with 36 g, a bag of citric acid with 30 g, a teaspoon, a measuring cup with 100 millilitres of water and safety glasses. Lower row: a pocket scale with a light plate on it. On the plate stand a wide open cup with the acid in water and a folded paper with the soda. Beside it a phone films the number of the scale."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-lab-setup", "source": "figs/P2/p2-01-lab-setup.py", "function": "lab_setup", "labels": ["fig:eqp-lab-setup"], "sha256": "ef3a790c37e8b4b6b99e82e1c7447573da5da0fc4222b30f10d3f8d84934afc3", "kind": "apparatus", "alt": "A drawing of the things for the lab. Upper row: a bag of baking soda with 36 g, a bag of citric acid with 30 g, a teaspoon, a measuring cup with 100 millilitres of water and safety glasses. Lower row: a pocket scale with a light plate on it. On the plate stand a wide open cup with the acid in water and a folded paper with the soda. Beside it a phone films the number of the scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

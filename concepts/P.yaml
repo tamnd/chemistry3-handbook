@@ -191,7 +191,7 @@
     vi: điện tích hạt nhân hiệu dụng
   forms:
     en: [effective nuclear charges]
-  home: P1/08-pull-and-shield
+  home: P1/08-pull-and-shield/01-the-pull-that-is-left
   prerequisites: [electron-configuration]
 - id: ionization-energy
   term:
@@ -199,7 +199,7 @@
     vi: năng lượng ion hoá
   forms:
     en: [ionization energies]
-  home: P1/08-pull-and-shield
+  home: P1/08-pull-and-shield/03-the-price-of-an-electron
   prerequisites: [electron-configuration, ion]
   first_met: S13
 - id: electronegativity
@@ -208,27 +208,27 @@
     vi: độ âm điện
   forms:
     en: [electronegativities]
-  home: P1/08-pull-and-shield
+  home: P1/08-pull-and-shield/05-one-number-for-pull
   prerequisites: [effective-nuclear-charge]
   first_met: S14
 - id: shielding
   term:
     en: shielding
-  home: P1/08-pull-and-shield
+  home: P1/08-pull-and-shield/01-the-pull-that-is-left
   prerequisites: [electron-configuration]
 - id: atomic-radius
   term:
     en: atomic radius
   forms:
     en: [atomic radii]
-  home: P1/08-pull-and-shield
+  home: P1/08-pull-and-shield/02-how-large-is-an-atom
   prerequisites: [effective-nuclear-charge]
 - id: electron-affinity
   term:
     en: electron affinity
   forms:
     en: [electron affinities]
-  home: P1/08-pull-and-shield
+  home: P1/08-pull-and-shield/04-taking-one-more
   prerequisites: [electron-configuration, ion]
 - id: ionic-bond
   term:
@@ -662,7 +662,7 @@
     vi: chất xúc tác
   forms:
     en: [catalysts]
-  home: P2/07-the-way-over-the-hill
+  home: P2/07-the-way-over-the-hill/01-another-path
   prerequisites: [activation-energy]
   first_met: S17
 - id: acid

@@ -1,2 +1,0 @@
-- Added: The 24 problems of "How Fast?" with answers, solutions and hints, and four pictures for them.
-- Changed: The budget of Chapter 6 of P2 is 74 pages, counted from the built chapter. The first plan had 52.

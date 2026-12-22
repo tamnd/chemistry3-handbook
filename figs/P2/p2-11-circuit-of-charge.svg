@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.7pt" height="137.75pt" viewBox="0 0 360.7 137.75">
 <!-- figure p2-11-circuit-of-charge from figs/P2/p2-11-circuit-of-charge.py, function loop; fig:ele-circuit-of-charge -->
-<metadata id="m3-figure">{"name": "p2-11-circuit-of-charge", "source": "figs/P2/p2-11-circuit-of-charge.py", "function": "loop", "labels": ["fig:ele-circuit-of-charge"], "sha256": "f060ccb71045c900badb0f0ccd9293dab907c95a372165f773ebb6b79223a65f", "kind": "drawing", "alt": "A closed loop. In the upper half, the wire, electrons go to the right. In the lower half, the liquid, plus ions go to the right and minus ions to the left. On the left at the zinc, and on the right at the copper, the carrier changes. The current, counted as plus charge, goes round the loop: to the left in the wire and to the right in the liquid. A note says that each second the same charge goes through every cut."}</metadata>
+<metadata id="m3-figure">{"name": "p2-11-circuit-of-charge", "source": "figs/P2/p2-11-circuit-of-charge.py", "function": "loop", "labels": ["fig:ele-circuit-of-charge"], "sha256": "c6e6114d5a5f209fd9d17d95e58689b64d1252fe761ba3b1431be76050bce4d5", "kind": "drawing", "alt": "A closed loop. In the upper half, the wire, electrons go to the right. In the lower half, the liquid, plus ions go to the right and minus ions to the left. On the left at the zinc, and on the right at the copper, the carrier changes. The current, counted as plus charge, goes round the loop: to the left in the wire and to the right in the liquid. A note says that each second the same charge goes through every cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

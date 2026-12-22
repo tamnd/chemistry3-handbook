@@ -18,7 +18,7 @@ Do not let the gas go. Take a strong steel vessel with a lid that is screwed tig
 The same reaction, open and closed. The open glass gets lighter. The closed vessel does not, because all the gas is still in it. A drawing. We took 5000 g more for the steel.
 :::
 
-Do not try this at home with a bottle or a jar. The gas of 10 g of soda would fill 3 litres. In a jar of half a litre it pushes about six times as hard as the air around you, and glass breaks into flying pieces. In this book your glass is always open.
+Do not try this at home, not with a bottle, not with a jar and not with a bag. The gas of 10 g of soda would fill 3 litres. In a jar of half a litre it pushes about six times as hard as the air around you, and glass breaks into flying pieces. A closed bag swells until it bursts, and then acid foam flies into your face. In this book your glass is always open.
 
 So who has done it? Many people, for a long time, and with great care. In Berlin, Hans Landolt weighed sealed glass vessels before and after a reaction, for 17 years. Then J. J. Manley in Oxford repeated one of the experiments with still more care [@manley1913].
 
@@ -35,6 +35,8 @@ Masses in the experiment of [@manley1913, p. 260]. Each step of the line is ten 
 ::: law law:eqp-conservation (Atoms and charge are conserved) {evidence=xp:eqp-sealed-vessel lean="none: a law of nature; its evidence is an experiment, and the count of atoms that follows from it comes later in the chapter"}
 In a chemical reaction no atom appears, vanishes or turns into an atom of another element. The total electric charge does not change either. So the mass of everything that goes in equals the mass of everything that comes out.
 :::
+
+Manley weighed, so his vessel supports only the last sentence of the law, the one about the mass. That each atom stays what it is, and that the charge does not change, rests on other experiments.
 
 Is a law of nature ever exact? This one has a small print. A reaction that gives off heat also loses the mass that belongs to this heat, by Einstein's $E = mc^2$. When 12 g of carbon burn, this is about 4 billionths of a gram. That is far too little for a balance, so in chemistry we leave it out. In a nuclear reactor atoms do turn into other atoms, and there the law of atoms fails. That is physics, and not a glass of soda.
 
@@ -100,7 +102,7 @@ One event in three views. (a) The glass after 10 s, with a calculated reading. (
 2. You leave an iron nail in the damp air, and it rusts. Does the nail with its rust weigh more, less or the same as before? Why?
 3. In @fig:eqp-before-after-count, how many atoms are there on each side when ten $\ce{H+}$ and ten $\ce{HCO3-}$ react?
 4. Your friend takes 5.0 g of baking soda and enough citric acid. How much carbon dioxide forms?
-5. A sealed bag of 20.0 g holds a reaction that makes a gas, and the bag swells a little. What is the mass of the bag and all that is in it after the reaction?
+5. This one is for paper only, never for the kitchen. A closed bag holds a reaction that makes a gas. The bag and all that is in it have a mass of 20.0 g. The bag swells by 0.10 L and stays closed. What is its mass now? Why does a scale show a little less?
 :::
 
 The whole account hangs on the numbers 3, 1, 3, 3 and 1 in front of the formulas. We took them as given. Where do they come from?

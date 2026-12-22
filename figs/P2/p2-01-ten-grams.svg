@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="65.03pt" viewBox="0 0 377.22 65.03">
 <!-- figure p2-01-ten-grams from figs/P2/p2-01-ten-grams.py, function ten_grams; fig:eqp-ten-grams -->
-<metadata id="m3-figure">{"name": "p2-01-ten-grams", "source": "figs/P2/p2-01-ten-grams.py", "function": "ten_grams", "labels": ["fig:eqp-ten-grams"], "sha256": "8169ae0cf3e4048113da4f58a5fb13691bf9367a32f9001a3e4fc5698beed2d6", "kind": "graph", "alt": "Two bars of the same length, 30.8 g. In: ethanol 10.0 g and oxygen from the air 20.8 g. Out: carbon dioxide 19.1 g and water 11.7 g."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-ten-grams", "source": "figs/P2/p2-01-ten-grams.py", "function": "ten_grams", "labels": ["fig:eqp-ten-grams"], "sha256": "44bb1e40aad1252903b85170090618d855146a2d99a8c55ea39bf12621f44e78", "kind": "graph", "alt": "Two bars of the same length, 30.8 g. In: ethanol 10.0 g and oxygen from the air 20.8 g. Out: carbon dioxide 19.1 g and water 11.7 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
