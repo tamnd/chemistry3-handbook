@@ -1,0 +1,1 @@
+- Added: moving figures of the cis and trans forms of the green and violet cobalt ion and of the two platinum complexes, in Section 4.4 of F4.

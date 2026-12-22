@@ -17,6 +17,7 @@ Catalysis in three views. The two glasses hold the same peroxide and give the sa
 - *Surfaces.* The atoms at the surface of a metal hold molecules, and some bonds break there. Two molecules must both find a place. If one kind takes all the places, the rate falls.
 - *Not too tight.* The best metal holds the molecules neither too weakly nor too strongly (@sec:cat-not-too-tight).
 - *Wear.* A catalyst is not used up by the reaction, but it can still die: from heat, from its own substrate, from a guest that never leaves, or because the grains grow together.
+- *The lab with foam.* Four times the yeast makes the foam climb about four times as fast, and each cup loses the same oxygen (@lab:cat-yeast).
 - *The lab on paper.* The samples of 1913 give the two numbers of invertase, and two fair ways to read them do not agree (@lab:cat-invertase).
 
 ## The formulas and their limits

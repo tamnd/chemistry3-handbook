@@ -104,7 +104,7 @@ A label cannot fade. It has classes, and a class has a border. For acetic acid t
 
 @fig:lbl-strength-of-vinegar shows four bottles between the kitchen and the laboratory. One thing in it does not follow from the table: the flame. Whether a mixture of acid and water gets the flame is decided by the flash point of that mixture, and somebody has to measure it. So the picture shows the flame only where the list has it, on the undiluted acid.
 
-::: figure fig:lbl-strength-of-vinegar {fig=f2-02-strength-of-vinegar width=1}
+::: figure fig:lbl-strength-of-vinegar {fig=f2-02-strength-of-vinegar width=1 interactive=strength-of-vinegar}
 One acid at four strengths. The words are shortened. For the two mixtures in the middle nothing is said about fire here, because the list has no flash point for them.
 :::
 

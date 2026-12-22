@@ -12,7 +12,11 @@ Take the packets of three lines of hydrogen, with wavelengths measured in empty 
 
 Add the first two energies. The sum is 12.088 eV, the third.
 
-Think of a stair with uneven steps. You come down from the third step to the first. You can take it in one jump, or stand on the second step for a moment and take two. The height that you lose is the same. The packets of hydrogen add up as if the electron came down a stair like that.
+Think of a stair with uneven steps. You come down from the third step to the first. You can take it in one jump, or stand on the second step for a moment and take two. The height that you lose is the same. The packets of hydrogen add up as if the electron came down a stair like that, and @fig:lin-uneven-stair has its steps.
+
+::: figure fig:lin-uneven-stair {fig=p1-05-uneven-stair width=1}
+One stair, taken in two ways. The heights are the three energies of the table, to scale. The height here is energy, and the atom has no stair in it.
+:::
 
 ## A line is a difference {#sec:lin-a-line-is-a-difference}
 
@@ -38,7 +42,11 @@ Each whole number has one level:
 $$ E_n = -\frac{\qty{13.598}{eV}}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:lin-ladder}
 :::
 
-One thing in this step was a choice. You can add the same energy to all levels, and no line moves, because the lines know only differences. We chose zero for the level with $n$ without end. You will soon see what that zero means.
+One thing in this step was a choice. You can add the same energy to all levels, and no line moves, because the lines know only differences (@fig:lin-shift-the-zero). We chose zero for the level with $n$ without end. You will soon see what that zero means.
+
+::: figure fig:lin-shift-the-zero {fig=p1-05-shift-the-zero width=0.85}
+One ladder with two choices of the zero. All four numbers beside the levels are different. The arrows are the same, and only the arrows can be measured with a grating.
+:::
 
 The first six levels are $-13.598$, $-3.400$, $-1.511$, $-0.850$, $-0.544$ and $-0.378$ eV. The minus signs make it easy to go wrong. $-1.511$ is *more* than $-3.400$, as 2 degrees below zero is warmer than 3. @fig:lin-lines-over-levels hangs the four lines that you can see over their jumps.
 

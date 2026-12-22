@@ -172,7 +172,7 @@ Whoever buys "soda" by the kilogram may be paying for water: it is 63 percent of
 ::: solution exr:nam-old-recipe
 1. *Muriate* is the old word for chloride, so muriate of soda is table salt.
 2. Sodium salt: $4.0 / 84.006 = 0.04762$ mol, and this gives $0.04762 \times 44.009 = 2.10$ g. Potassium salt: $4.0 / 100.114 = 0.0400$ mol, and this gives 1.76 g. The second is 84 percent of the first. The bread is a little lower, and nobody is hurt. Here one name for two things is a small nuisance.
-3. $9.0 / 188.177 = 0.0478$ mol of $\ce{H+}$. This is more than 0.0476 and more than 0.0400, so the acid is enough in both cases. For the sodium salt the exact mass would be 8.96 g, and for the potassium salt 7.5 g. The recipe has 9.0 g, so its writer had the sodium salt on the scale, or copied from a person who had. This is a good guess and no proof.
+3. $9.0 / 188.176 = 0.0478$ mol of $\ce{H+}$. This is more than 0.0476 and more than 0.0400, so the acid is enough in both cases. For the sodium salt the exact mass would be 8.96 g, and for the potassium salt 7.5 g. The recipe has 9.0 g, so its writer had the sodium salt on the scale, or copied from a person who had. This is a good guess and no proof.
 :::
 
 ::: answer exr:nam-three-jars

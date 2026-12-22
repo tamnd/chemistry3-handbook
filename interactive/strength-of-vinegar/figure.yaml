@@ -1,0 +1,46 @@
+# F2, chapter 2. The label of acetic acid in water changes at 10 % and at 25 %, and the flame is there only on the acid itself.
+# The borders are those of entry 607-002-00-6, Annex VI of Regulation (EC) No 1272/2008. The still picture is
+# figs/F2/f2-02-strength-of-vinegar.py.
+inputs:
+  - key: w
+    label: {en: "Mass fraction of acetic acid, %", vi: "Phần trăm khối lượng acetic acid, %"}
+    min: 1
+    max: 100
+    step: 1
+    start: 5
+readout:
+  - key: acid
+    label: {en: "Acid in 100 g", vi: "Acid trong 100 g"}
+    unit: "g"
+    digits: 0
+  - key: water
+    label: {en: "Water in 100 g", vi: "Nước trong 100 g"}
+    unit: "g"
+    digits: 0
+say:
+  none:
+    en: "Below 10 % the acid gives the label no picture and no word. In an eye the liquid still stings."
+    vi: "Dưới 10 %, acid không đưa hình hay từ nào lên nhãn. Vào mắt, chất lỏng vẫn gây xót."
+  irritant:
+    en: "From 10 % to below 25 % the label says Warning. The liquid did not change suddenly at the border. The label did."
+    vi: "Từ 10 % đến dưới 25 %, nhãn ghi Cảnh báo. Ở mốc này chất lỏng không đổi đột ngột. Nhãn thì có."
+  corrosive:
+    en: "From 25 % the label says Danger. The list has no flash point for the mixtures, so nothing is said here about fire."
+    vi: "Từ 25 %, nhãn ghi Nguy hiểm. Danh mục không có điểm chớp cháy của hỗn hợp, nên ở đây không nói gì về cháy."
+  pure:
+    en: "The acid itself burns too, so a second picture comes in. Two pictures are two kinds of harm."
+    vi: "Bản thân acid cũng cháy được, nên có thêm hình thứ hai. Hai hình là hai loại tác hại."
+# By hand from the table of the section: none below 10, H315 and H319 from 10 to below 25, H314 from 25, H226 for the acid itself.
+checks:
+  - in: {w: 5}
+    out: {acid: 5, water: 95, pictures: 0, say: none}
+  - in: {w: 9}
+    out: {pictures: 0, say: none}
+  - in: {w: 10}
+    out: {pictures: 1, say: irritant}
+  - in: {w: 24}
+    out: {pictures: 1, say: irritant}
+  - in: {w: 25}
+    out: {water: 75, pictures: 1, say: corrosive}
+  - in: {w: 100}
+    out: {water: 0, pictures: 2, say: pure}

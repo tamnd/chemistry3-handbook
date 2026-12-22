@@ -28,7 +28,7 @@ You can also put another pair into the page, as in the last drawing of @fig:dep-
 
 ## One exchange, two exchanges {#sec:dep-exchange}
 
-Now do something that no turn can do. Pull the blue ball and the white ball off the clay model, and put each on the toothpick of the other. On paper this takes an eraser and two seconds: @fig:dep-one. In a real molecule two bonds would have to break.
+Now do something that no turn can do. Imagine that the blue ball and the white ball of the clay model change places. On paper this takes an eraser and two seconds: @fig:dep-one. In a real molecule two bonds would have to break.
 
 ::: figure fig:dep-one {fig=f4-06-one-exchange width=1}
 The groups $\ce{NH2}$ and H have changed places. At the right you see the first molecule above and the second one below, with the page from its edge. The page is a mirror between them.
@@ -49,7 +49,7 @@ A second exchange, of any pair, makes the mirror image of the mirror image. This
 
 @fig:dep-two shows two exchanges in a row. After the second, all four groups are in new places. Nothing about the drawing looks like the start. Still it is L-alanine: compare it with the third drawing of @fig:dep-free.
 
-::: figure fig:dep-two {fig=f4-06-two-exchanges width=1}
+::: figure fig:dep-two {fig=f4-06-two-exchanges width=1 interactive=exchange-counter}
 Two exchanges. The discs show which two groups change places next.
 :::
 

@@ -1,0 +1,3 @@
+- Added: the Vietnamese text of P2 Chapter 6, "How Fast?": problems, solutions, summary and notes. The chapter is complete in Vietnamese, and nobody who teaches in Vietnamese has read it yet.
+- Safety: the home lab of the iodine clock says that the jars and the thermometer do not go back to the kitchen, where the rest of the iodine stock goes, and that the bottles are kept away from children.
+- Fixed: one slope in the solutions of P2 Chapter 6 is about -2.75 and not -2.7.

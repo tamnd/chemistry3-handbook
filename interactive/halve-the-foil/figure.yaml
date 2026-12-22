@@ -1,0 +1,45 @@
+# P1, chapter 1. Ten centimetres of kitchen foil, cut in half up to 29 times. The room of one atom of aluminium has an edge of 255 pm.
+# The still picture is figs/P1/p1-01-halving-foil.py.
+inputs:
+  - key: cuts
+    label: {en: "Number of cuts", vi: "Số lần cắt"}
+    min: 0
+    max: 29
+    step: 1
+    start: 0
+readout:
+  - key: nm
+    label: {en: "Length of the piece", vi: "Chiều dài mảnh"}
+    unit: nm
+    digits: 2
+  - key: atoms
+    label: {en: "Atoms from end to end", vi: "Số nguyên tử từ đầu này đến đầu kia"}
+    digits: 1
+say:
+  eye:
+    en: "You can still see the piece with your eyes. How many cuts do you expect until one atom is left?"
+    vi: "Mắt bạn còn nhìn thấy mảnh này. Bạn đoán cần bao nhiêu lần cắt nữa để còn một nguyên tử?"
+  lens:
+    en: "Now you need a microscope to see the piece."
+    vi: "Bây giờ phải có kính hiển vi mới thấy mảnh này."
+  light:
+    en: "The piece is shorter than a wave of light. No lens can show it."
+    vi: "Mảnh này ngắn hơn một bước sóng ánh sáng. Không thấu kính nào cho thấy nó."
+  atoms:
+    en: "The atoms can be counted now. Each circle has the room of one atom of aluminium."
+    vi: "Bây giờ có thể đếm các nguyên tử. Mỗi hình tròn có chỗ của một nguyên tử nhôm."
+  over:
+    en: "The piece is shorter than one atom. What is left would not be aluminium: the foil is over after 28 cuts."
+    vi: "Mảnh này ngắn hơn một nguyên tử. Phần còn lại không phải là nhôm nữa: sau 28 lần cắt là hết lá nhôm."
+# By hand: 0.1 m / 2^28 = 0.3725 nm, and 0.3725/0.2551 = 1.46. One more half is 0.186 nm, 0.73 of an atom.
+checks:
+  - in: {cuts: 0}
+    out: {nm: 100000000, atoms: 392003136.02508825, say: eye}
+  - in: {cuts: 14}
+    out: {nm: 6103.515625, atoms: 23925.972657781265, say: lens}
+  - in: {cuts: 24}
+    out: {nm: 5.9604644775390625, atoms: 23.365207673614517, say: atoms}
+  - in: {cuts: 28}
+    out: {nm: 0.3725290298461914, atoms: 1.4603254796009073, say: atoms}
+  - in: {cuts: 29}
+    out: {nm: 0.1862645149230957, atoms: 0.7301627398004537, say: over}

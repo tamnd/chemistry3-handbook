@@ -12,7 +12,7 @@ What moves along each arrow. In the lower field nothing moves, and these are the
 - *Over the arrow.* Heat, light, a solvent or a catalyst stands there and is not counted. When a line does not balance, look there for a reactant that the writer put away.
 - *Between drawings.* $\leftrightarrow$ joins drawings of one molecule (@def:arr-resonance-arrow). All atoms stay in their places, the number of electrons is the same, and no time passes.
 - *The curved arrow.* It moves one pair, from the place where the pair is to the place where it will be (@law:arr-pair-moves). It never starts at a proton, because a proton has no pair.
-- *Three questions.* Is there a pair at the tail? Is there room at the head? Do the electrons and the charge agree? They find nearly all wrong arrows.
+- *Three questions.* Is there a pair at the tail? Is there room at the head? Do the electrons and the charge agree? They find the four kinds of wrong arrow of this chapter.
 - *The hook.* Half a head moves one electron (@def:arr-hook). Hooks come in pairs, because a bond has two electrons.
 - *Backward.* $\Rightarrow$ asks from what a molecule could be made. The reaction runs the other way.
 - *Charge.* The arrow of a dipole points to plus in this series and to minus, with a cross at its tail, in many other books. $\ce{HCl}$ tells you which habit a book has. An arrow from ammonia to a metal shows who gave the pair.

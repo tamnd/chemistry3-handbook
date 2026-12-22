@@ -118,13 +118,17 @@ If you chose (a), you are not the only one: @mis:bon-salt-molecules has the stud
 Arrow 1 puts equal signs over each other, and the layers push apart. Arrow 2 puts opposite signs over each other, and they hold as before. After arrow 3 each ion lies over the middle of two positive and two negative ions, and the four cancel. Choose the direction of arrows 2 and 3.
 :::
 
-::: solution exr:bon-slide-a-layer
+:::: solution exr:bon-slide-a-layer
 At the start each $\ce{K+}$ of the top layer lies over a $\ce{Br-}$. One ion to the right the next ion is a $\ce{K+}$, so arrow 1 brings $\ce{K+}$ over $\ce{K+}$. That is the blow of @fig:bon-why-salt-breaks.
 
-Along the diagonal the next ion is of the same kind as the first one. So arrow 2 brings $\ce{K+}$ over the next $\ce{Br-}$, and the pattern is whole again. Arrow 3 is the worst place on this way. There the four nearest ions below are two $\ce{K+}$ and two $\ce{Br-}$ at equal distances. They pull and push equally.
+Along the diagonal the next ion is of the same kind as the first one. So arrow 2 brings $\ce{K+}$ over the next $\ce{Br-}$, and the pattern is whole again. Arrow 3 is the worst place on this way. There the four nearest ions below are two $\ce{K+}$ and two $\ce{Br-}$ at equal distances. They pull and push equally. @fig:bon-solution-slide shows the three ends.
 
 So on the diagonal the layers lose their hold for a moment, and they never push each other apart. A crystal of ions can slip in some directions and not in others. In copper every direction in the layer is a good one or nearly so, because there is only one kind of core.
+
+::: figure fig:bon-solution-slide {fig=p1-09-solution-slide width=1}
+The large pale balls are the layer below, violet for $\ce{K+}$ and brown for $\ce{Br-}$. The small balls are four ions of the layer above, after the push. One ion that started over the corner is marked by its arrow.
 :::
+::::
 
 ::: answer exr:bon-magnesium-oxide
 About 5.4 times: 4610 kJ/mol against 861 kJ/mol.
@@ -186,14 +190,18 @@ A liquid fits $\ce{SiCl4}$. If its shared pairs went on through the whole piece,
 The largest slope is 4.48 kJ/mol for each picometre, at about 114 pm. For one molecule this is $7.4 \times 10^{-9}$ N.
 :::
 
-::: solution exr:bon-force-of-a-bond
+:::: solution exr:bon-force-of-a-bond
 Divide each step in the energy by the step in the distance. The six slopes are 4.08, 4.32, 4.45, 4.48, 4.44 and 4.35 kJ/mol for each pm. The largest one belongs to the step from 111.13 to 116.42 pm, with its middle at 114 pm. For one molecule
 $$ \frac{4.48 \times 10^{3}\ \text{J/mol}}{\const[4]{N_A} \times 10^{-12}\ \text{m}} = 7.4 \times 10^{-9}\ \text{N}. $$
 
 A cube of salt with 0.07 mm on each side has a mass of $0.74$ µg, and its weight is $7.3 \times 10^{-9}$ N. So a grain that you can barely see is about as heavy as one bond is strong.
 
-At the floor the slope is zero. Then the curve gets steeper up to 114 pm, and after that it bends over to the flat end. So a molecule that you have pulled past this point needs less force with each further step, and it tears.
+@fig:bon-solution-force shows the slope for the whole way out. At the floor it is zero. Then the curve gets steeper up to 114 pm, and after that it bends over to the flat end. So a molecule that you have pulled past this point needs less force with each further step, and it tears.
+
+::: figure fig:bon-solution-force {fig=p1-09-solution-force width=0.8}
+The slope of the curve of two hydrogen atoms. The dots are the six steps of the table, each at its middle. The line is calculated from the whole curve [@pachucki2010].
 :::
+::::
 
 ::: answer exr:bon-row-by-hand
 1. Between 1.2913 and 1.4913.
@@ -205,13 +213,17 @@ At the floor the slope is zero. Then the curve gets steeper up to 114 pm, and af
 The steps are $2, -1, +\frac23, -\frac12, +\frac25$ and so on. For the last part draw the sums as points from left to right, join them by a zigzag, and mark the middle of each line.
 :::
 
-::: solution exr:bon-row-by-hand
+:::: solution exr:bon-row-by-hand
 1. The sums are 2, 1, 1.6667, 1.1667, 1.5667, 1.2333, 1.5190, 1.2690, 1.4913 and 1.2913. Each step is shorter than the one before and goes the other way. So the end lies between the last two sums.
 2. $(1.4913 + 1.2913)/2 = 1.3913$. Step 11 adds $2/11 = 0.1818$, so the sum is 1.4731 and the mean of steps 10 and 11 is 1.3822. The mean of 1.3913 and 1.3822 is 1.3868.
-3. In the zigzag each line crosses the level of the end near its middle, because one step is hardly longer than the next. The middle points form a zigzag of their own, much flatter, and you can play the same game with it.
+3. In the zigzag of @fig:bon-solution-zigzag each line crosses the level of the end near its middle, because one step is hardly longer than the next. The middle points form a zigzag of their own, much flatter, and you can play the same game with it.
 
 The balls lack both conditions. Their steps do not get shorter, since a larger ball adds more ions, and the signs do not take turns in a regular way. A mean of two such sums is only the mean of two bad values. There you must change the way of counting, as in @sec:bon-adding-up.
+
+::: figure fig:bon-solution-zigzag {fig=p1-09-solution-zigzag width=1}
+The sums after each step and the middle points of the lines between them. The middles make a much flatter zigzag around the same level.
 :::
+::::
 
 ::: answer exr:bon-why-not-nacl2
 1. 4361 kJ/mol for sodium and 1491 kJ/mol for magnesium.

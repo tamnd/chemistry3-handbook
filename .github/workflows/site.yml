@@ -1,0 +1,62 @@
+name: Site
+
+# The full build of the website with its checks, and no deploy: each figure, each page of the reader in each language, the mathematics with KaTeX, then
+# the links, the anchors, the text rules and the Content-Security-Policy (check_site.py and csp.py of chb). `chb check` does not see all of these faults.
+#   Each day on main, so that a fault shows before the release of the day.
+#   By hand at a branch or a tag: scripts/patch-release.sh runs it on the commit of a release before the tag.
+#   A pull request that changes this file.
+# `chb site deploy` puts the website online from a workstation (docs/releasing.md).
+
+on:
+  schedule:
+    - cron: "43 9 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: [.github/workflows/site.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: true
+
+env:
+  PANDOC_VERSION: "3.14"
+  TECTONIC_VERSION: "0.17.0"
+
+jobs:
+  site:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: handbook
+          persist-credentials: false
+          fetch-depth: 0 # the version on the pages comes from the tags
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: tamnd/chemistry3 # the shell of the website
+          path: site
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: false
+      - name: Install pandoc, Tectonic and poppler
+        run: |
+          curl -fsSL --retry 3 -o /tmp/pandoc.tar.gz "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
+          sudo tar -xzf /tmp/pandoc.tar.gz -C /usr/local --strip-components 1
+          curl -fsSL --retry 3 -o /tmp/tectonic.tar.gz "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%40${TECTONIC_VERSION}/tectonic-${TECTONIC_VERSION}-x86_64-unknown-linux-musl.tar.gz"
+          sudo tar -xzf /tmp/tectonic.tar.gz -C /usr/local/bin
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+      - name: Install chb at the version that EDITION pins
+        working-directory: handbook
+        run: |
+          pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
+          uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
+          uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Build the website and check it
+        run: chb site sync --root handbook --site site

@@ -23,20 +23,20 @@ inputs:
     start: 1
 readout:
   - key: h1
-    label: {en: "First half-life", vi: "Chu kỳ bán huỷ thứ nhất"}
+    label: {en: "First half-life", vi: "Chu kì bán huỷ thứ nhất"}
     unit: "min"
     digits: 1
   - key: h2
-    label: {en: "Second half-life", vi: "Chu kỳ bán huỷ thứ hai"}
+    label: {en: "Second half-life", vi: "Chu kì bán huỷ thứ hai"}
     unit: "min"
     digits: 1
 say:
   first:
     en: "Order 1: each half takes the same time, {h1} min. Change the start: the half-life stays. The graph of ln <i>c</i> is a straight line."
-    vi: "Bậc 1: mỗi lần giảm một nửa mất thời gian như nhau, {h1} min. Hãy đổi nồng độ đầu: chu kỳ bán huỷ không đổi. Đồ thị của ln c là đường thẳng."
+    vi: "Bậc 1: mỗi lần giảm một nửa mất thời gian như nhau, {h1} min. Hãy đổi nồng độ đầu: chu kì bán huỷ không đổi. Đồ thị của ln c là đường thẳng."
   second:
     en: "Order 2: the second half takes twice as long as the first. With half the start, the first half-life is twice as long. The graph of 1/c is a straight line."
-    vi: "Bậc 2: lần giảm một nửa thứ hai lâu gấp đôi lần thứ nhất. Nếu nồng độ đầu còn một nửa, chu kỳ bán huỷ thứ nhất dài gấp đôi. Đồ thị của 1/c là đường thẳng."
+    vi: "Bậc 2: lần giảm một nửa thứ hai lâu gấp đôi lần thứ nhất. Nếu nồng độ đầu còn một nửa, chu kì bán huỷ thứ nhất dài gấp đôi. Đồ thị của 1/c là đường thẳng."
 checks:
   - in: {order: 1, c0: 10, speed: 1}
     out: {h1: 7.699581172576313, h2: 7.699581172576313, say: first}

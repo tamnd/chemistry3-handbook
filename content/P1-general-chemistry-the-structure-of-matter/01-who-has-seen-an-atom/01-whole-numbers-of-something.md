@@ -70,7 +70,11 @@ Wollaston's half has the same reason. In today's symbols the powder is $\ce{NaHC
 
 $$ \ce{2 NaHCO3 -> Na2CO3 + CO2 + H2O} $$
 
-Count the atoms of carbon. There are two on the left. One of them leaves with the gas, and one stays in the solid. One of two is exactly a half, and no third choice lies near it.
+Count the atoms of carbon, in the equation or in @fig:ato-half-of-the-gas. There are two on the left. One of them leaves with the gas, and one stays in the solid. One of two is exactly a half, and no third choice lies near it.
+
+::: figure fig:ato-half-of-the-gas {fig=p1-01-half-of-the-gas width=1}
+Two portions of baking soda in the fire. A ring marks each atom of carbon. No atom is lost: count sodium, hydrogen, carbon and oxygen on both sides. The drawing shows which atoms belong together, and not how they lie in the powder.
+:::
 
 ## A right idea with wrong numbers
 

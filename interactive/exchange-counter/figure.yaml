@@ -1,0 +1,54 @@
+# F4, chapter 6. The reader exchanges two neighbours of the carbon of L-alanine, up to three times, and reads the hand of each
+# drawing. The still picture is figs/F4/f4-06-two-exchanges.py: NH2 and H, then CH3 and COOH.
+inputs:
+  - key: one
+    label: {en: "First exchange, number from the list (0: none)", vi: "Lần đổi thứ nhất, số trong danh sách (0: không đổi)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 6
+  - key: two
+    label: {en: "Second exchange", vi: "Lần đổi thứ hai"}
+    min: 0
+    max: 6
+    step: 1
+    start: 1
+  - key: three
+    label: {en: "Third exchange", vi: "Lần đổi thứ ba"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: count
+    label: {en: "Exchanges", vi: "Số lần đổi"}
+    digits: 0
+  - key: moved
+    label: {en: "Groups in a new place at the end", vi: "Số nhóm ở vị trí mới khi kết thúc"}
+    digits: 0
+say:
+  start:
+    en: "No exchange yet. Take a number from the list for one of the three exchanges."
+    vi: "Chưa đổi lần nào. Hãy chọn một số trong danh sách cho một trong ba lần đổi."
+  odd:
+    en: "The count is odd, and the last drawing shows the mirror image, D-alanine. Can you find two exchanges that do this?"
+    vi: "Số lần đổi là số lẻ, và hình cuối cùng là ảnh gương, D-alanine. Bạn có tìm được hai lần đổi cho kết quả này không?"
+  even:
+    en: "The count is even. The groups stand in new places, and it is still L-alanine, seen from another side."
+    vi: "Số lần đổi là số chẵn. Các nhóm nằm ở vị trí mới, nhưng đó vẫn là L-alanine, nhìn từ một phía khác."
+  back:
+    en: "The same exchange twice. Each group is back in its old place."
+    vi: "Cùng một lần đổi được làm hai lần. Mỗi nhóm trở về vị trí cũ."
+# By hand: two pairs with no common group move four groups; two pairs with one common group move three. The example of the text
+# (NH2 and CH3, CH3 and COOH, COOH and H) puts all four groups in new places.
+checks:
+  - in: {one: 6, two: 1, three: 0}
+    out: {count: 2, moved: 4, say: even}
+  - in: {one: 6, two: 0, three: 0}
+    out: {count: 1, moved: 2, say: odd}
+  - in: {one: 2, two: 1, three: 5}
+    out: {count: 3, moved: 4, say: odd}
+  - in: {one: 1, two: 2, three: 0}
+    out: {count: 2, moved: 3, say: even}
+  - in: {one: 3, two: 0, three: 3}
+    out: {count: 2, moved: 0, say: back}
