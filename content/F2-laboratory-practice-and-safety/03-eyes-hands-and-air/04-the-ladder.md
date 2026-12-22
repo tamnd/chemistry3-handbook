@@ -76,7 +76,7 @@ At universities 61 percent said that they wear eye protection, and in industry 8
 
 Go back one last time to August 1996. There was a glove, and there was a hood. The hood did its work. The glove was on the lowest step, and it was not what it seemed. The people who wrote the report gave good advice about gloves. But their last sentence was about the top of the ladder: is there not a safer compound for this measurement [@blayney1997]?
 
-In this book you stand on the top steps already. The home labs work with water, salt, sugar, vinegar and food colour, and what does not belong on a kitchen table was left out before you came. That is why a pair of glasses is enough for you there. It was never the glasses that made it safe.
+In this book you stand on the top steps already. Most home labs work with water, salt, sugar, vinegar and food colour, and what does not belong on a kitchen table was left out before you came. That is why a pair of safety glasses is enough for you there. It was never the glasses that made it safe, and you wear them all the same.
 
 ::: check chk:the-ladder
 1. Here are five measures: a sign "No open flames", a lid on a beaker, and a face shield. A solution bought ready, in place of a powder that raises dust. A step of the method that is left out, because nobody needs it. On which step of the ladder does each one stand?

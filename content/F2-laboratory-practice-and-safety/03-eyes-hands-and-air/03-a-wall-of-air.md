@@ -2,7 +2,7 @@
 title: A wall of air
 ---
 
-On a cold day open the door between a warm room and a cold hall by a hand's width, and hold a strip of tissue paper in the gap near the floor. The strip leans into the warm room. You cannot see the air, but the paper tells you where it goes.
+On a cold day open the door between a warm room and a cold hall by a hand's width. Put a shoe or a book in front of it, so that the draught cannot close it on your fingers. Now hold a strip of tissue paper in the gap near the floor. The strip leans into the warm room. You cannot see the air, but the paper tells you where it goes.
 
 A chemist who works with a smelling liquid stands behind a wall of this kind. It is not made of glass, and one can put both arms through it. How can such a wall hold anything back?
 
