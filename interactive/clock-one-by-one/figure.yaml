@@ -1,0 +1,67 @@
+# P2, chapter 6. The vitamin C clock in three views: the glass, a very small box with 42 iodine atoms and n molecules of
+# vitamin C, and the curves. The glass and the curves follow the rate equations; the box is one run with random events.
+# The mixture is the third row of Table 1 of Kerr, Thomson and Smith (2019) at n = 20, with their constant 0.57 L/(mol
+# s) for the slow step; the fast step is 10000 times faster, which is a choice of the simulation. The numbers come from
+# the Go simulation sims/P2/one-by-one in the WebAssembly bundle of P2 (sims/web/P2).
+sim: P2
+inputs:
+  - key: t
+    label: {en: "Time, <var>t</var> (s)", vi: "Thời gian, <var>t</var> (s)"}
+    min: 0
+    max: 300
+    step: 2
+    start: 60
+  - key: n
+    label: {en: "Vitamin C molecules in the box", vi: "Số phân tử vitamin C trong hộp"}
+    min: 10
+    max: 40
+    step: 5
+    start: 20
+  - key: run
+    label: {en: "Box number", vi: "Hộp số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: c0
+    label: {en: "Vitamin C at the start", vi: "Vitamin C lúc đầu"}
+    unit: "mmol/L"
+    digits: 2
+  - key: at
+    label: {en: "The glass turns blue at", vi: "Cốc chuyển xanh lúc"}
+    unit: "s"
+    digits: 0
+  - key: mine
+    label: {en: "This box switches at", vi: "Hộp này chuyển lúc"}
+    unit: "s"
+    digits: 0
+say:
+  start:
+    en: "The box has {n} molecules of vitamin C and 42 iodide ions. Move the time."
+    vi: "Hộp có {n} phân tử vitamin C và 42 ion iodide. Hãy kéo thời gian."
+  clear:
+    en: "The slow step makes iodine, one molecule at a time, and vitamin C takes each one at once. The glass stays clear. Vitamin C left in the box: {vc}."
+    vi: "Bước chậm tạo ra iodine, từng phân tử một, và vitamin C khử ngay mỗi phân tử đó. Cốc vẫn trong. Số phân tử vitamin C còn trong hộp: {vc}."
+  early:
+    en: "Chance used up the vitamin C of this box early. The glass has so many molecules that chance averages out, and it is still clear."
+    vi: "Do ngẫu nhiên, vitamin C trong hộp này hết sớm. Cốc có nhiều phân tử đến mức các dao động ngẫu nhiên bù trừ nhau, và cốc vẫn trong."
+  late:
+    en: "The glass is blue. This box is late by chance. Vitamin C left in it: {vc}."
+    vi: "Cốc đã xanh. Hộp này chậm hơn do ngẫu nhiên. Số phân tử vitamin C còn lại trong hộp: {vc}."
+  blue:
+    en: "The vitamin C is gone, so new iodine stays, and the starch in the glass is blue. Iodine molecules in the box: {i2}."
+    vi: "Vitamin C đã hết nên iodine mới sinh ra ở lại, và hồ tinh bột trong cốc có màu xanh. Số phân tử iodine trong hộp: {i2}."
+# At n = 20 the smooth clock switches at 121.65 s (the test of the model compares it with c0/(k0 m0^2) = 121.23 s). Box 1
+# is early, at 97.5 s, and box 3 is late, at 171.0 s.
+checks:
+  - in: {t: 0, n: 20, run: 1}
+    out: {c0: 3.263, at: 121.64509281098468, mine: 97.51398178034354, vc: 20, i2: 0, say: start}
+  - in: {t: 60, n: 20, run: 1}
+    out: {vc: 7, i2: 0, say: clear}
+  - in: {t: 100, n: 20, run: 1}
+    out: {vc: 0, say: early}
+  - in: {t: 130, n: 20, run: 3}
+    out: {mine: 171.0372772596477, i2: 0, vc: 7, say: late}
+  - in: {t: 120, n: 10, run: 3}
+    out: {c0: 1.6315, at: 60.96057295038956, mine: 88.92238370972414, i2: 3, vc: 0, say: blue}

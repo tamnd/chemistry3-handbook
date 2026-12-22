@@ -1,0 +1,73 @@
+package stat
+
+import (
+	"math"
+	"testing"
+)
+
+func near(t *testing.T, what string, got, want, tol float64) {
+	t.Helper()
+	if math.Abs(got-want) > tol {
+		t.Errorf("%s = %.12g, want %.12g", what, got, want)
+	}
+}
+
+func TestSample(t *testing.T) {
+	var s Sample
+	for _, x := range []float64{2, 4, 4, 4, 5, 5, 7, 9} {
+		s.Add(1e9 + x) // a large offset takes the digits of a naive sum of squares
+	}
+	near(t, "mean", s.Mean()-1e9, 5, 1e-6)
+	near(t, "variance", s.Var(), 32.0/7, 1e-6)
+	near(t, "standard error", s.Err(), math.Sqrt(32.0/7/8), 1e-7)
+}
+
+// The points (0, 1), (1, 3), (2, 4), (3, 4) by hand: B = 5/5 = 1, A = 1.5, chi^2 = 1, so ErrB = sqrt(0.5/5) and
+// ErrA = sqrt(0.5 (1/4 + 9/4/5)).
+func TestFit(t *testing.T) {
+	x, y := []float64{0, 1, 2, 3}, []float64{1, 3, 4, 4}
+	l, err := Fit(x, y, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	near(t, "B", l.B, 1, 1e-14)
+	near(t, "A", l.A, 1.5, 1e-14)
+	near(t, "chi^2", l.Chi2, 1, 1e-14)
+	near(t, "ErrB", l.ErrB, math.Sqrt(0.1), 1e-14)
+	near(t, "ErrA", l.ErrA, math.Sqrt(0.35), 1e-14)
+	w, err := Fit(x, y, []float64{1, 1, 1, 1})
+	if err != nil {
+		t.Fatal(err)
+	}
+	near(t, "ErrB with bars", w.ErrB, math.Sqrt(1.0/5), 1e-14)
+	// Two points with a very small bar fix the line.
+	w, _ = Fit(x, y, []float64{1e-6, 1e-6, 1, 1})
+	near(t, "B of the first two points", w.B, 2, 1e-9)
+	for _, bad := range [][2][]float64{{{1, 2}, {1, 2}}, {{1, 1, 1}, {1, 2, 3}}, {{1, 2, 3}, {1, 2}}} {
+		if _, err := Fit(bad[0], bad[1], nil); err == nil {
+			t.Errorf("%v: no error", bad)
+		}
+	}
+}
+
+func TestChiSquare(t *testing.T) {
+	// The groups are {10}, {6 + 5} and {7}: chi^2 = 4/10 + 1/11 + 0, and the rest 1 of 2 goes to the last group.
+	chi2, n := ChiSquare([]int{12, 6, 4, 7, 1}, []float64{10, 4, 7, 7, 2})
+	near(t, "groups", float64(n), 3, 0)
+	near(t, "chi^2", chi2, 4.0/10+1.0/11+1.0/9, 1e-12)
+}
+
+// The generator gives the exponential and the uniform law, and two runs of one seed differ.
+func TestRand(t *testing.T) {
+	r := Rand(1, 0)
+	var e, u Sample
+	for range 200000 {
+		e.Add(r.ExpFloat64())
+		u.Add(r.Float64())
+	}
+	near(t, "mean of the exponential law", e.Mean(), 1, 4/math.Sqrt(200000))
+	near(t, "variance of the uniform law", u.Var(), 1.0/12, 4*math.Sqrt(1.0/180/200000))
+	if Rand(1, 0).Uint64() != Rand(1, 0).Uint64() || Rand(1, 0).Uint64() == Rand(1, 1).Uint64() {
+		t.Error("the seed and the run do not fix the numbers")
+	}
+}

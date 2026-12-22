@@ -18,7 +18,27 @@ go test ./...
 
 `scripts/ci.sh` runs the same steps. A chapter names a simulation in a `simulation` block with `sim=<name>` (docs/content-format.md), and `chb check` (K003) checks that `sims/<code>/<name>/` has `main.go`, a test and a `README.md`. A figure program reads the output with `ph.read_table(path)` of the drawing kit of chb (docs/figures.md). Commit the output that a figure reads, and run the command again when the program changes, because the cache of the figures does not follow the data files.
 
-When a simulation is merged, it gets a row in a table here with its chapter, its method and what its tests check. The first simulations come with the sample chapter of P2: `P2/vitamin-c-clock`, `P2/one-by-one` and `P2/arrhenius-1921`.
+When a simulation is merged, it gets a row in this table.
+
+| Simulation | Chapter | Method | The tests check |
+| --- | --- | --- | --- |
+| `P2/one-by-one` | P2, rates | the vitamin C clock as rate equations and as random events in a small box | the formula of the switch, the exact mean and variance of the switch time, the mean of many boxes against the curve |
+
+`P2/vitamin-c-clock` and `P2/arrhenius-1921` come next, with the sample chapter of P2.
+
+## Shared packages
+
+The packages in `sims/chem/` are for all the volumes. Use them before you write your own.
+
+| Package | What it gives | The tests check |
+| --- | --- | --- |
+| `chem/kin` | A network of reactions from lines such as `2 A + B -> C`. `Solve` follows the rate equations with a stiff solver (Radau IIA, order 5). `NewCounts` follows single molecules with the direct method of Gillespie. | seven networks with an exact solution, the order of the method, the problem of Robertson; the mean, the variance and the whole law of the counts for five networks |
+| `chem/stat` | Random numbers with a seed, the mean and its error, a weighted fit of a line, chi^2. | known answers |
+| `chem/out` | CSV and JSON files, with the command that wrote them in the first line. | the text of the files |
+
+In `chem/kin` a rate counts events: for `2 A -> B` with the constant k the rate is k[A]^2, and A falls by 2k[A]^2. Say this in the text when a source counts in the other way. Give a program its seed as a flag, and use one run number for each run, so that each run can be made again.
+
+The compiler of Go may join a product and a sum into one step on some processors, and the last digit then differs. Write `float64(x*y) + z` where a model is chaotic, or round the output, so that the committed files are the same on each machine.
 
 ## WebAssembly
 
