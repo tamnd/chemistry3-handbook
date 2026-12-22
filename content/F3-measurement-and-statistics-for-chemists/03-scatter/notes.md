@@ -12,7 +12,7 @@ Learners were studied too. In 1996 Fred Lubben and Robin Millar wrote about "Chi
 
 ## One open question
 
-Why do the eight packages of coins differ? In @sec:sca-condition-that-failed we had two answers. The coins of a package can come from one batch of metal, or the balance can have moved a little from one package to the next. The authors of the list found out late that the packages were there, and the list has no day and no hour in it [@shkedy2006]. So the 2000 numbers cannot decide. We do not know of anybody who has weighed the packages again in a mixed order.
+Why do the eight packages of coins differ? In @sec:sca-condition-that-failed we had two answers. The coins of a package can come from one batch of metal, or the balance can have moved a little from one package to the next. The authors of the list found out late that the packages were there, and they name no cause [@shkedy2006]. The 2000 numbers cannot decide, though @lab:sca-euro gets more out of them than we did here. We do not know of anybody who has weighed the packages again in a mixed order.
 
 ## Where it goes
 

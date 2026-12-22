@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.33pt" height="176.73pt" viewBox="0 0 376.33 176.73">
 <!-- figure f3-03-summary-map from figs/F3/f3-03-summary-map.py, function summary_map; fig:sca-summary-map -->
-<metadata id="m3-figure">{"name": "f3-03-summary-map", "source": "figs/F3/f3-03-summary-map.py", "function": "summary_map", "labels": ["fig:sca-summary-map"], "sha256": "bb1fcc053c0081b67835c7549846e791054fd359f6eeccb281f4e62ce0c22e70", "kind": "graph", "alt": "Three panels with the same scale. Left, the histogram of the 100 results with its mean at 0.0678 percent and a bar s of 0.0030 percent. Middle, a narrow curve at the same mean with the width 0.0003 percent. Right, the pale histogram and the narrow curve stand together, a dashed line with a question mark stands to the left of them, and an arrow b leads from it to the curve."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-summary-map", "source": "figs/F3/f3-03-summary-map.py", "function": "summary_map", "labels": ["fig:sca-summary-map"], "sha256": "3bfdc159e3589fd44e3647b892aad93122ac48e70312f26e52df9421882af15b", "kind": "graph", "alt": "Three panels with the same scale. Left, the histogram of 99 of the 100 results (the lone 0.082 is off the scale) with its mean at 0.0678 percent and a bar s of 0.0030 percent. Middle, a narrow curve at the same mean with the width 0.0003 percent. Right, the pale histogram and the narrow curve stand together, a dashed line with a question mark stands to the left of them, and an arrow b leads from it to the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
