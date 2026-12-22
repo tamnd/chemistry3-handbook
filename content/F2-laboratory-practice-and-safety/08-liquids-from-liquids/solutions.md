@@ -98,9 +98,9 @@ In the liquid the reading is 104 °C. It is a good number for another question: 
 19.8 percent after two, 14.3 percent after four. Two more shakings bring 5.4 percent together. The floor is 8.2 percent.
 :::
 ::: solution exr:dis-two-or-four
-$KV/W = 2.5$. With two portions the share is $(1 + 1.25)^{-2} = 0.198$, and with four $(1 + 0.625)^{-4} = 0.143$. The difference is 5.4 percent of the whole for two extra shakings, so 2.7 percent for each on average, or a little more than half a percent for each minute.
+$KV/W = 2.5$. With two portions the share is $(1 + 1.25)^{-2} = 0.198$, and with four $(1 + 0.625)^{-4} = 0.143$. The difference is 5.4 percent of the whole for two extra shakings, so 2.7 percent for each on average, or a little more than half a percent for each minute. They are not alike: three portions leave 16.2 percent, so the first extra shaking brings 3.5 percent and the second only 1.9.
 
-With endless portions $e^{-2.5} = 0.082$ stays. So more than half of the 14.3 percent cannot be reached with this volume of this solvent, whatever anybody does. If that is too much, a second 100 mL helps, and a fifth portion does not.
+With endless portions $e^{-2.5} = 0.082$ stays. So more than half of the 14.3 percent cannot be reached with this volume of this solvent, whatever anybody does. If that is too much, a second 100 mL helps, and a fifth portion hardly does.
 :::
 
 ::: answer exr:dis-fourth-portion
@@ -174,7 +174,7 @@ The next shake brings the vapour back to 58.6 kPa. The total is 122.8 kPa, so th
 
 So the funnel did not get used to anything. Each opening lets air out, and only the air counts, because the vapour comes back to the same 58.6 kPa each time. In the end there are 42.7 kPa of air and 58.6 kPa of vapour, and nothing pushes any more. That is why the hiss gets weaker, and why a silent tap is a good sign.
 
-It is a good sign only while nothing changes. If the hands warm the funnel, the vapour pressure rises again. If fresh solvent and fresh air come in, the count starts from the beginning. And if a gas is being made in the liquid, as with an acid and a carbonate, this sum does not hold at all. The colleague who skips the tap is right by luck.
+It is a good sign only while nothing changes. If the hands warm the funnel, the vapour pressure rises again. If fresh solvent and fresh air come in, the count starts from the beginning. And if a gas is being made in the liquid, as with an acid and a carbonate, this sum does not hold at all. The colleague who stops opening the tap leaves 10.3 kPa in the funnel, and each of these three things comes on top of it. The tap is opened after each shake, also when nothing is heard.
 :::
 
 ::: answer exr:dis-150-watts
@@ -185,7 +185,7 @@ It is a good sign only while nothing changes. If the hands warm the funnel, the 
 
 In one minute $150 \times 60 = 9000$ J arrive in the condenser. 500 g of water take $500 \times 4.18 = 2090$ J for each degree, so the water gets $9000/2090 = 4.3$ °C warmer.
 
-The heat is the same, but there is more vapour: nearly six times as many millilitres of liquid each minute. And acetone turns liquid only on a wall that is colder than 56 °C, and gives off its heat more slowly when the wall is not much colder than that. With water vapour at 100 °C the wall at 20 °C is 80 °C colder, and with acetone only 36 °C. So the same tube catches less heat from acetone. What helps is less heat at the flask.
+The heat is the same, but there is more vapour, about 1.4 times as many litres, and it has to become nearly six times as many millilitres of liquid each minute. And acetone turns liquid only on a wall that is colder than 56 °C, and gives off its heat more slowly when the wall is not much colder than that. With water vapour at 100 °C the wall at 20 °C is 80 °C colder, and with acetone only 36 °C. So the same tube catches less heat from acetone. What helps is less heat at the flask.
 :::
 
 ::: answer exr:dis-derive-n
@@ -207,7 +207,7 @@ Each bracket gets larger when $n$ grows, and with a larger $n$ there are more te
 
 *The floor.* For $n$ without end all the brackets go to 1, and the sum becomes $1 + a + a^2/2 + a^3/6 + \dots = e^{a}$. For every finite $n$ the sum is smaller than that. So the rest is always larger than $e^{-a} = e^{-KV/W}$.
 
-Look at the three parts once more. The first is about sharing, the second about fairness, and the third about a limit. The same limit stands behind the money that grows with interest in a bank, where the year is cut into more and more parts.
+The last part is about a limit. The same limit stands behind the money that grows with interest in a bank, where the year is cut into more and more parts.
 :::
 
 ::: answer exr:dis-washing-machine

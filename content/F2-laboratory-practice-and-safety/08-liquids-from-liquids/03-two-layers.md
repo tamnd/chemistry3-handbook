@@ -65,7 +65,7 @@ Not through the tap. The stem is wet with the lower layer, and the upper one wou
 In the ring nothing much happens. The two layers touch on an area like the palm of a hand, and a dye or an acid needs hours to find its way across. A trained person shakes the funnel, and the one border becomes the surface of a thousand drops. @fig:dis-shake-and-vent shows how that is done. Look at the tap in each picture.
 
 ::: figure fig:dis-shake-and-vent {fig=f2-08-shake-and-vent width=1}
-How a trained person shakes a separating funnel in a hood. The tap is opened when the stem points up, so that gas can leave and no liquid does. Then it is shut before the next shake, and (c) and (d) go on in turns until no gas comes any more.
+How a trained person shakes a separating funnel in a hood. The tap is opened when the stem points up, so that gas can leave and the layers stay inside. Then it is shut before the next shake, and (c) and (d) go on in turns until no gas comes any more.
 :::
 
 Why is the tap opened at all? When it opens for the first time after a shake, there is a short hiss, and with ether it is loud [@nichols2024extraction]. The hiss has a cause that you can compute.
