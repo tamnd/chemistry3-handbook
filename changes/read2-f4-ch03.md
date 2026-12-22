@@ -1,0 +1,1 @@
+- Fixed: F4 Chapter 3 counts three labels that keep water to themselves, and not two.
