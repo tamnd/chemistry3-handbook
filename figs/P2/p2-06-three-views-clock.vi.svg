@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.96pt" height="249.98pt" viewBox="0 0 328.96 249.98">
-<!-- figure p2-06-three-views-clock from figs/P2/p2-06-three-views-clock.py, function three_views_clock; no label -->
-<metadata id="m3-figure">{"name": "p2-06-three-views-clock", "source": "figs/P2/p2-06-three-views-clock.py", "function": "three_views_clock", "labels": [], "sha256": "55807590d1f881c2ecdc73e89bab04264a0b400492861fd417391c7d56b6cb04", "sidecar": "b3bf2b80f985cd5fafbaf9bdee4aade8596993a455d2eb6c35131d4b1377fb63", "alt": "Two rows of three pictures. Before the switch: a clear glass; a box with iodide ions and two molecules of vitamin C that are left; the equation that makes iodine and the equation that takes it away. After the switch: a dark blue glass; the vitamin C is used and one iodine molecule stays; the second equation is struck out."}</metadata>
+<!-- figure p2-06-three-views-clock from figs/P2/p2-06-three-views-clock.py, function three_views_clock; fig:fas-three-views-clock -->
+<metadata id="m3-figure">{"name": "p2-06-three-views-clock", "source": "figs/P2/p2-06-three-views-clock.py", "function": "three_views_clock", "labels": ["fig:fas-three-views-clock"], "sha256": "55807590d1f881c2ecdc73e89bab04264a0b400492861fd417391c7d56b6cb04", "sidecar": "b3bf2b80f985cd5fafbaf9bdee4aade8596993a455d2eb6c35131d4b1377fb63", "alt": "Two rows of three pictures. Before the switch: a clear glass; a box with iodide ions and two molecules of vitamin C that are left; the equation that makes iodine and the equation that takes it away. After the switch: a dark blue glass; the vitamin C is used and one iodine molecule stays; the second equation is struck out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,8 +2,13 @@
 title: What a rate is
 ---
 
-The clock shows you one moment and hides everything before it. So we start with a reaction that shows its whole course. In 1921 Farrington Daniels and Elmer Johnston filled a glass vessel with a gas, dinitrogen pentoxide, $\ce{N2O5}$, and kept it at \qty{55}{°C} in a water bath [@daniels1921]. The gas falls apart into nitrogen dioxide and oxygen:
-$$ \ce{2N2O5 -> 4NO2 + O2} $$ {#eq:fas-n2o5}
+The clock shows you one moment and hides everything before it. So we start with a reaction that shows its whole course. In 1921 Farrington Daniels and Elmer Johnston filled a glass vessel with a gas, dinitrogen pentoxide, $\ce{N2O5}$, and kept it at \qty{55}{°C} in a water bath [@daniels1921]. The gas falls apart into nitrogen dioxide and oxygen.
+
+::: reaction rxn:fas-n2o5 (Dinitrogen pentoxide falls apart)
+$$
+\ce{2N2O5(g) -> 4NO2(g) + O2(g)}
+$$
+:::
 
 Two molecules of gas become five, so the pressure in the closed vessel rises. A gauge follows it. From each reading the authors computed how much $\ce{N2O5}$ was left. They gave it as a pressure, the pressure that this gas has when it fills the vessel with nothing else in it. Here are six of the 16 readings of their run 26. The unit is the millimetre of mercury: \qty{1}{mmHg} is 133.322 Pa.
 
@@ -63,7 +68,7 @@ The minus sign says that $\ce{N2O5}$ goes away. It says nothing about the reacti
 
 There is a problem. Ask the same question about $\ce{NO2}$ and you get another number. Each time two $\ce{N2O5}$ vanish, four $\ce{NO2}$ appear. So $\ce{NO2}$ rises twice as fast as $\ce{N2O5}$ falls, and $\ce{O2}$ rises half as fast. One reaction has three slopes. Which one is the rate?
 
-The equation settles it. Give each substance J its [stoichiometric number]{.idx} $\nu_\mathrm{J}$. This is its coefficient, with a minus sign if J is used up. In @eq:fas-n2o5 the numbers are $-2$ for $\ce{N2O5}$, $+4$ for $\ce{NO2}$ and $+1$ for $\ce{O2}$. Divide each slope by its number, and the three agree, as in @fig:fas-one-rate-three-slopes. We write $[\mathrm{J}]$ for the concentration of J.
+The equation settles it. Give each substance J its [stoichiometric number]{.idx} $\nu_\mathrm{J}$. This is its coefficient, with a minus sign if J is used up. In @rxn:fas-n2o5 the numbers are $-2$ for $\ce{N2O5}$, $+4$ for $\ce{NO2}$ and $+1$ for $\ce{O2}$. Divide each slope by its number, and the three agree, as in @fig:fas-one-rate-three-slopes. We write $[\mathrm{J}]$ for the concentration of J.
 
 ::: figure fig:fas-one-rate-three-slopes {fig=p2-06-one-rate-three-slopes width=1}
 Three slopes, one rate. Calculated for 10 mmol/L of $\ce{N2O5}$ at the start, with the speed of run 26. (a) At 5 min the three slopes differ. (b) Divide each by its stoichiometric number, and they are the same.
@@ -88,7 +93,7 @@ The right side has no J in it. So each substance gives the same number, and it i
 The derivation uses two things, and each can fail.
 
 - **The volume is constant.** In a balloon or a piston it is not. Then a concentration also changes because the gas spreads out, and @eq:fas-rate no longer counts only the reaction.
-- **One equation describes everything.** When a substance in between piles up, $\ce{N2O5}$ can vanish before $\ce{O2}$ appears. For a while no single $r$ exists. In @sec:what-the-clock-measures this happens in front of your eyes.
+- **One equation describes everything.** When a substance in between piles up, $\ce{N2O5}$ can vanish before $\ce{O2}$ appears. For a while no single $r$ exists. In the clock two reactions run side by side, and each of them has its own rate.
 
 ::: pitfall pit:fas-half-an-equation (A rate belongs to an equation)
 You may also write $\ce{N2O5 -> 2NO2 + 1/2 O2}$. The gas in the vessel does the same as before. But now the number of $\ce{N2O5}$ is $-1$, so the rate is twice as large. Always give the equation beside the rate, and look for it when you take a rate from a table. Daniels and Johnston count each molecule of $\ce{N2O5}$, as in the second equation. From here on, we do so too.
@@ -99,7 +104,7 @@ A last word on the arrow. Products can meet and turn back, as in Chapter 5 of th
 ::: check chk:what-a-rate-is
 1. A closed vessel holds 10 mmol/L of $\ce{N2O5}$. While it falls apart, one curve climbs toward 20 mmol/L and one toward 5 mmol/L. Which one is $\ce{O2}$?
 2. The concentration of $\ce{N2O5}$ falls all the time. Why is the rate of the reaction still a positive number?
-3. At some moment $\ce{NO2}$ rises by 1.2 mmol/L in a minute. How fast does $\ce{O2}$ rise and how fast does $\ce{N2O5}$ fall? What is $r$ for @eq:fas-n2o5?
+3. At some moment $\ce{NO2}$ rises by 1.2 mmol/L in a minute. How fast does $\ce{O2}$ rise and how fast does $\ce{N2O5}$ fall? What is $r$ for @rxn:fas-n2o5?
 4. A table gives a rate of a gas reaction in mmHg/min. By what do you divide to get mol/(L min)?
 :::
 

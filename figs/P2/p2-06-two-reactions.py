@@ -24,10 +24,10 @@ def two_reactions(c):
     y = 5.2
     c.text((-0.2, y + 0.75), "the slow step makes iodine", pos="right", gap=0, color="muted")
     words(1.75, y, r"2\,\mathrm{I^-}", IODIDE)
-    words(2.55, y, r"+\ \mathrm{H_2O_2} + 2\,\mathrm{H^+}")
-    molecules.reaction_arrow(c, (5.75, y), "->", 1.5)
+    words(2.42, y, r"+\ \mathrm{H_2O_2} + 2\,\mathrm{H^+}")
+    molecules.reaction_arrow(c, (5.55, y), "->", 1.4)
     words(7.5, y, r"\mathrm{I_2}", IODINE)
-    words(8.25, y, r"+\ 2\,\mathrm{H_2O}")
+    words(8.0, y, r"+\ 2\,\mathrm{H_2O}")
 
     y = 1.6
     c.text((-0.2, 3.95), "the fast step takes it away", pos="right", gap=0, color="muted")

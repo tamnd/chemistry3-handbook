@@ -39,4 +39,4 @@ The answers are \qty{0.0080}{mol/L}; $-1.5$; $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}
 
 ## Predict
 
-Write down your answers to these two questions before you read on, each with a reason. You mix the glass again with twice the vitamin C. Is the wait half as long, the same, or twice as long? Then you go back to the first recipe and take twice the iodine. Is the wait the same, half as long, or a quarter? @sec:how-an-order-is-found answers both with measured times.
+Write down your answers to these two questions before you read on, each with a reason. You mix the glass again with twice the vitamin C. Is the wait half as long, the same, or twice as long? Then you go back to the first recipe and take twice the iodine. Is the wait the same, half as long, or a quarter? Keep the paper. This chapter answers both with measured times.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.25pt" height="196.04pt" viewBox="0 0 384.25 196.04">
-<!-- figure p2-06-two-reactions from figs/P2/p2-06-two-reactions.py, function two_reactions; no label -->
-<metadata id="m3-figure">{"name": "p2-06-two-reactions", "source": "figs/P2/p2-06-two-reactions.py", "function": "two_reactions", "labels": [], "sha256": "6859f05cf13af587c211c2d273c735531cdded2958f747036998471206f65d80", "alt": "Above, the slow step: hydrogen peroxide with two hydrogen ions and two iodide ions gives an iodine molecule and two water molecules. Below, the fast step: the iodine molecule and the skeletal formula of vitamin C, with two OH groups marked, give two iodide ions, two hydrogen ions and dehydroascorbic acid, where C=O groups stand at the two marked places."}</metadata>
+<!-- figure p2-06-two-reactions from figs/P2/p2-06-two-reactions.py, function two_reactions; fig:fas-two-reactions -->
+<metadata id="m3-figure">{"name": "p2-06-two-reactions", "source": "figs/P2/p2-06-two-reactions.py", "function": "two_reactions", "labels": ["fig:fas-two-reactions"], "sha256": "e0fb8eba862e758675bc97ee4fe6834f108b258368d92f5375170e89a458ac2a", "alt": "Above, the slow step: hydrogen peroxide with two hydrogen ions and two iodide ions gives an iodine molecule and two water molecules. Below, the fast step: the iodine molecule and the skeletal formula of vitamin C, with two OH groups marked, give two iodide ions, two hydrogen ions and dehydroascorbic acid, where C=O groups stand at the two marked places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,8 +106,8 @@
 <path fill="#cfe1e1" d="M 115.86 158.46 C 115.86 155.81 113.71 153.66 111.06 153.66 C 108.41 153.66 106.27 155.81 106.27 158.46 C 106.27 161.11 108.41 163.25 111.06 163.25 C 113.71 163.25 115.86 161.11 115.86 158.46 Z M 115.86 158.46 "/>
 <path fill="#cfe1e1" d="M 351.4 158.46 C 351.4 155.81 349.25 153.66 346.61 153.66 C 343.96 153.66 341.81 155.81 341.81 158.46 C 341.81 161.11 343.96 163.25 346.61 163.25 C 349.25 163.25 351.4 161.11 351.4 158.46 Z M 351.4 158.46 "/>
 <path fill="#cfe1e1" d="M 380.96 125.62 C 380.96 122.98 378.82 120.83 376.17 120.83 C 373.52 120.83 371.38 122.98 371.38 125.62 C 371.38 128.27 373.52 130.42 376.17 130.42 C 378.82 130.42 380.96 128.27 380.96 125.62 Z M 380.96 125.62 "/>
-<path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 169.23 -27.47 L 209 -27.47 " transform="matrix(0.995, 0, 0, -0.995, 1.783, 1.45)"/>
-<path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.15 0.85 L 1.94 0 L 1.15 -0.85 Z M 3.48 0 " transform="matrix(0.995, 0, 0, -0.995, 208.011, 28.784)"/>
+<path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 163.56 -27.47 L 200.49 -27.47 " transform="matrix(0.995, 0, 0, -0.995, 1.783, 1.45)"/>
+<path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.48 0 " transform="matrix(0.995, 0, 0, -0.995, 199.548, 28.784)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 51.59 -129.52 L 69.25 -139.72 " transform="matrix(0.995, 0, 0, -0.995, 1.783, 1.45)"/>
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 86.94 -129.52 L 70.3 -141.54 L 68.2 -137.91 Z M 86.94 -129.52 " transform="matrix(0.995, 0, 0, -0.995, 1.783, 1.45)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 86.94 -129.52 L 105.56 -137.82 " transform="matrix(0.995, 0, 0, -0.995, 1.783, 1.45)"/>
@@ -189,31 +189,31 @@
 <use xlink:href="#glyph-2-0" x="67.326" y="28.315"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="81.607" y="31.112"/>
+<use xlink:href="#glyph-1-1" x="77.94" y="31.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="89.619" y="31.112"/>
+<use xlink:href="#glyph-0-15" x="85.952" y="31.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="96.133" y="32.986"/>
+<use xlink:href="#glyph-3-0" x="92.466" y="32.986"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="99.395" y="31.112"/>
+<use xlink:href="#glyph-0-16" x="95.727" y="31.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="105.658" y="32.986"/>
+<use xlink:href="#glyph-3-0" x="101.991" y="32.986"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="110.903" y="31.112"/>
+<use xlink:href="#glyph-1-1" x="107.236" y="31.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="118.666" y="31.112"/>
+<use xlink:href="#glyph-1-0" x="114.999" y="31.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="124.304" y="31.112"/>
+<use xlink:href="#glyph-0-15" x="120.637" y="31.112"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="130.818" y="27.765"/>
+<use xlink:href="#glyph-2-1" x="127.151" y="27.765"/>
 </g>
 <g fill="#7a3e12">
 <use xlink:href="#glyph-0-14" x="221.24" y="30.728"/>
@@ -222,19 +222,19 @@
 <use xlink:href="#glyph-3-0" x="223.89" y="32.602"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="242.396" y="30.777"/>
+<use xlink:href="#glyph-1-1" x="235.344" y="30.777"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="250.409" y="30.777"/>
+<use xlink:href="#glyph-1-0" x="243.357" y="30.777"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="256.045" y="30.777"/>
+<use xlink:href="#glyph-0-15" x="248.993" y="30.777"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="262.559" y="32.651"/>
+<use xlink:href="#glyph-3-0" x="255.506" y="32.651"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="265.82" y="30.777"/>
+<use xlink:href="#glyph-0-16" x="258.768" y="30.777"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="4.033" y="66.115"/>
