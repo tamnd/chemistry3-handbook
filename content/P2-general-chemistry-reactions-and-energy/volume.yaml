@@ -12,6 +12,7 @@ phys3: []
 cas: [65, 68, 69]
 units: SI
 lean_lib: P2
+thermo: nbs270
 chapters:
   - 01-what-does-an-equation-promise
   - 02-a-kitchen-of-solutions
