@@ -85,7 +85,7 @@ There is a sequel. When a hydrogen ion joins the nitrogen, the ion turns into th
 The word "formal" is a warning. The fair division of each pair, one electron to each side, is a way to keep accounts. In Chapter 9 you saw that a real shared pair is seldom shared fairly.
 
 ::: example ex:lew-carbon-monoxide (The odd charges of carbon monoxide)
-Draw CO and compute its formal charges. Compare them with the measured dipole moment of 0.112 D [@nelson1967].
+Carbon monoxide is a gas without colour or smell, and it is a poison that kills when it is breathed in [@kinoshita2020]. Here it is only a drawing. Draw CO and compute its formal charges. Compare them with the measured dipole moment of 0.112 D [@nelson1967].
 
 *Count.* $4 + 6 = 10$ electrons and 16 places, so $(16 - 10)/2 = 3$ shared pairs. The four electrons that are left make one lone pair on each atom.
 
