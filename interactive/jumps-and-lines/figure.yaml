@@ -1,0 +1,48 @@
+# P1, chapter 5. The levels of hydrogen are E(n) = -13.598433 eV / n^2 (R_H = 10967758 1/m, computed for one electron
+# and one proton). A jump from the upper level to the lower one gives one photon with the difference of the energies.
+inputs:
+  - key: up
+    label: {en: "The electron starts on level", vi: "Electron bắt đầu ở mức"}
+    min: 2
+    max: 7
+    step: 1
+    start: 3
+  - key: low
+    label: {en: "The electron ends on level", vi: "Electron kết thúc ở mức"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: energy
+    label: {en: "Energy of the photon", vi: "Năng lượng của photon"}
+    unit: "eV"
+    digits: 3
+  - key: w
+    label: {en: "Wavelength", vi: "Bước sóng"}
+    unit: "nm"
+    digits: 1
+say:
+  visible:
+    en: "Your eye sees this line. Look at the lower level: which number do all the visible lines share?"
+    vi: "Mắt bạn thấy vạch này. Hãy nhìn mức dưới: mọi vạch nhìn thấy có chung số nào?"
+  uv:
+    en: "This line is ultraviolet, so the eye does not see it. Which jumps give a photon with less energy?"
+    vi: "Vạch này là tử ngoại nên mắt không thấy. Những bước nhảy nào cho photon có ít năng lượng hơn?"
+  ir:
+    en: "This line is infrared, so the eye does not see it. The two levels lie close together."
+    vi: "Vạch này là hồng ngoại nên mắt không thấy. Hai mức nằm gần nhau."
+  none:
+    en: "This is no way down, so no light comes out. Choose a lower level for the end."
+    vi: "Đây không phải là đường đi xuống nên không có ánh sáng phát ra. Hãy chọn mức cuối thấp hơn."
+# By hand: 3 to 2 is 13.598433 x 5/36 = 1.888671 eV; 2 to 1 is 13.598433 x 3/4 = 10.198825 eV;
+# 4 to 3 is 13.598433 x 7/144 = 0.661035 eV. The wavelength is 1/(10967758 x the same fraction).
+checks:
+  - in: {up: 3, low: 2}
+    out: {energy: 1.88867125, w: 656.4696267, say: visible}
+  - in: {up: 2, low: 1}
+    out: {energy: 10.19882475, w: 121.5684494, say: uv}
+  - in: {up: 4, low: 3}
+    out: {energy: 0.6610349375, w: 1875.6275049, say: ir}
+  - in: {up: 3, low: 5}
+    out: {energy: 0, say: none}

@@ -26,3 +26,11 @@ title: Solutions
 3. No. 102.57 nm is the line with $n_2 = 3$, and there is no whole number between 3 and 4. The other series lie at longer waves.
 4. The fractions were chosen so that they fit the four lines. Nobody could choose anything for the fifth. A wrong rule would have missed it.
 :::
+
+::: answer chk:from-lines-to-levels
+1. $-0.850 - (-13.598) = 12.748$ eV. Then the atoms can use all pairs of the levels 1 to 4, and that is six lines.
+2. $-5.0 - (-9.0) = 4.0$ eV, $-3.0 - (-5.0) = 2.0$ eV, and $-3.0 - (-9.0) = 6.0$ eV. The last one is the sum of the other two.
+3. Nothing. Each line is a difference, and the shift falls out of it.
+4. With 11.0 eV nothing happens. From level 1 the atom can take 10.199 or 12.088 eV, and no value between them. With 15.0 eV the electron leaves the atom and keeps $15.0 - 13.6 = 1.4$ eV as motion.
+5. $n = 1$, $n = 2$, $n = 5$, and then the free electron at rest.
+:::

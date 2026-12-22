@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="131.9pt" viewBox="0 0 377.22 131.9">
 <!-- figure p1-05-photoelectric-setup from figs/P1/p1-05-photoelectric-setup.py, function photoelectric_setup; fig:lin-photoelectric-setup -->
-<metadata id="m3-figure">{"name": "p1-05-photoelectric-setup", "source": "figs/P1/p1-05-photoelectric-setup.py", "function": "photoelectric_setup", "labels": ["fig:lin-photoelectric-setup"], "sha256": "651201aa21974b1696fc20b8494a8733d9188feaf4bf16b3adc117952ff5b54e", "kind": "apparatus", "alt": "Two glass bulbs without air. In each a plate of sodium stands opposite a wire net, and a meter joins the two. On the left a strong lamp sends much light of 720 nanometres to the plate, no electron comes out, and the meter shows zero. On the right a weak lamp sends a little light of 400 nanometres, electrons leave the plate for the net, and the meter shows a current."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-photoelectric-setup", "source": "figs/P1/p1-05-photoelectric-setup.py", "function": "photoelectric_setup", "labels": ["fig:lin-photoelectric-setup"], "sha256": "1802d29ac29af25724da414afb6671265f7efa7e4f86774b7c46f019baef515c", "kind": "apparatus", "alt": "Two glass bulbs without air. In each a plate of sodium stands opposite a wire net, and a meter joins the two. On the left a strong lamp sends much light of 720 nanometres to the plate, no electron comes out, and the meter shows zero. On the right a weak lamp sends a little light of 400 nanometres, electrons leave the plate for the net, and the meter shows a current."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

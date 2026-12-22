@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.12pt" height="94.76pt" viewBox="0 0 376.12 94.76">
 <!-- figure p1-05-balmer-puzzle from figs/P1/p1-05-balmer-puzzle.py, function balmer_puzzle; fig:lin-balmer-puzzle -->
-<metadata id="m3-figure">{"name": "p1-05-balmer-puzzle", "source": "figs/P1/p1-05-balmer-puzzle.py", "function": "balmer_puzzle", "labels": ["fig:lin-balmer-puzzle"], "sha256": "50b1d470343f75170b5cae88a2710889e5541c1a033469135a1aabf4c74e3672", "kind": "drawing", "alt": "A table with four columns, one for each line of hydrogen. The first row has the wavelengths 656.210, 486.074, 434.01 and 410.12 nanometres. The second row has the fractions nine fifths, four thirds, twenty-five twenty-firsts and nine eighths. The third row is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p1-05-balmer-puzzle", "source": "figs/P1/p1-05-balmer-puzzle.py", "function": "balmer_puzzle", "labels": ["fig:lin-balmer-puzzle"], "sha256": "664a859637bb9ce9e0302e3ca0b22584eda072aeea3410712ad68164f756bde5", "kind": "drawing", "alt": "A table with four columns, one for each line of hydrogen. The first row has the wavelengths 656.210, 486.074, 434.01 and 410.12 nanometres. The second row has the fractions nine fifths, four thirds, twenty-five twenty-firsts and nine eighths. The third row is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
