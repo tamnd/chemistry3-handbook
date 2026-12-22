@@ -44,11 +44,11 @@ A chemist who recrystallizes follows four words. You can read all four from one 
 2.00 g of benzoic acid in 50 g of water [@seidell1919]. The way begins at the right, where the water boils. Each word is a piece of the way.
 :::
 
-**Hot**, because the far end of the curve is high. All of the solid has to dissolve, and what stays solid keeps its dirt.
+*Hot*, because the far end of the curve is high. All of the solid has to dissolve, and what stays solid keeps its dirt.
 
-**Cold** at the end, because the near end is low. What is still dissolved when the crystals are filtered goes away with the mother liquor. So the flask stands in ice at last.
+*Cold* at the end, because the near end is low. What is still dissolved when the crystals are filtered goes away with the mother liquor. So the flask stands in ice at last.
 
-**Little** liquid, because each gram of it keeps its share. That is easy to forget while you stand before a flask in which the last grains do not want to dissolve.
+*Little* liquid, because each gram of it keeps its share. That is easy to forget while you stand before a flask in which the last grains do not want to dissolve.
 
 ::: example ex:cry-benzoic (How much water?)
 100 g of water hold 5.875 g of benzoic acid at 100 °C, 0.290 g at 20 °C and 0.170 g at 0 °C. How much boiling water do 2.00 g need, and how much of the acid can come back from ice?
@@ -58,15 +58,15 @@ $$ m_\text{out} = \qty{2.00}{g} - \qty{0.170}{g} \times \frac{50}{100} = \qty{1.
 and that is 96 percent. With 100 g of water it would be 92 percent, and with 200 g it would be 83.
 :::
 
-@fig:cry-too-much-water goes on from there. The loss grows with the water in a straight line, and at the end of the line stands a flask of clear water with 2.00 g of product in it and not a single crystal.
+@fig:cry-too-much-water goes on from there. The loss grows with the water in a straight line. At the end of the line stands a flask of clear water, with 2.00 g of product in it and not a single crystal.
 
 ::: figure fig:cry-too-much-water {fig=f2-07-too-much-water width=0.8}
 What can come back of 2.00 g of benzoic acid. In ice the line is less steep than at 20 °C, so the ice forgives a little too much water.
 :::
 
-Why not take the 34 g exactly? Because such a solution is full, and it drops crystals as soon as it cools by a degree. That happens in the funnel, if there is still something to filter. With less than 34 g there is another surprise. Above about 90 °C the wet acid is no longer a solid but an oil under the water [@pubchemsolubility2026], and drops of oil take dirt in much more easily than a crystal does.
+Why not take the 34 g exactly? Because such a solution is full, and it drops crystals as soon as it cools by a degree. That happens in the funnel, if there is still something to filter. With less than 34 g there is another surprise. Above about 90 °C the wet acid is an oil under the water and not a solid [@pubchemsolubility2026], and dirt often dissolves better in the oil than in the water [@nichols2026crystals].
 
-**Slow** is the word that is not in the numbers. The curve gives the same mass for a flask that is put into ice at once and for one that cools on the bench. But a crystal can be choosy only if it has time. When the solution is far over its limit, molecules arrive so fast that a stranger is covered before it can leave, and whole pockets of mother liquor are closed in, as in @fig:cry-dirt-inside.
+*Slow* is the word that is not in the numbers. The curve gives the same mass for a flask that is put into ice at once and for one that cools on the bench. But a crystal can be choosy only if it has time. When the solution is far over its limit, molecules arrive so fast that a stranger is covered before it can leave, and whole pockets of mother liquor are closed in, as in @fig:cry-dirt-inside.
 
 ::: figure fig:cry-dirt-inside {fig=f2-07-dirt-inside width=1}
 The same molecules and the same dirt. (a) Grown slowly. (b) Grown fast: there are strangers in the rows, and a pocket of liquid is shut in where no rinse will reach it.
@@ -90,7 +90,7 @@ There are two filtrations, and they want opposite things. In (c) the dirt is the
 
 What does it cost? Hot solution meets a cold funnel. @fig:cry-hot-filtration shows the result, and the way to avoid it: a warm funnel with hardly any stem, and a paper with many folds that is quick. Suction is no help here, since hot water would boil in the flask.
 
-::: figure fig:cry-hot-filtration {fig=f2-07-hot-filtration width=0.9}
+::: figure fig:cry-hot-filtration {fig=f2-07-hot-filtration width=1}
 The hot filtration. (a) A cold funnel with a long stem: the product crystallizes in the paper and plugs the stem. (b) A warm funnel without a stem over a hot flask: everything stays dissolved.
 :::
 
@@ -102,17 +102,17 @@ Offer it a start. @fig:cry-scratch-the-glass has three ways, and the oldest is a
 Three ways to begin. (a) Scratch the glass under the liquid. (b) Drop in a grain that was kept back. (c) Dip a rod, let it dry, and put it back with its crust.
 :::
 
-If the seed disappears, the solution was under its limit. Then some of the water has to boil away, and nothing is lost but time.
+If the seed disappears, the solution was under its limit. Then some of the water has to boil away, and the cooling begins again.
 
 ## Which liquid? {#sec:cry-which-liquid}
 
 Water is not always right. A solvent for a recrystallization needs a steep curve for the product: much in the heat, little in the cold. @fig:cry-solvent-that-fits has four liquids for one solid, and the numbers are invented. Which one would you take?
 
 ::: figure fig:cry-solvent-that-fits {fig=f2-07-solvent-that-fits width=0.9}
-One solid in four liquids, with invented numbers. One of the four fits.
+One solid in four liquids, with invented numbers. Look at both ends of each curve.
 :::
 
-A holds the solid in the cold just as well, and B does not even take it when hot. D gives back something, but half of the product stays in it. C fits.
+A holds the solid in the cold nearly as well as in the heat, and B does not even take it when hot. D gives back something, but half of the product stays in it. C fits.
 
 A real case is benzoic acid in ethanol. One gram dissolves in 1.5 mL of boiling ethanol, and cold it still dissolves in 2.3 mL [@pubchemsolubility2026]. So from the 1.5 mL only a third comes back. Ethanol dissolves this acid far better than water does, and *for that reason* it is the wrong liquid. The best solvent for dissolving is seldom the best for crystals.
 
@@ -123,5 +123,5 @@ The curve is the first question, and there are three more. Does the liquid leave
 2. 1.50 g of benzoic acid are dissolved in 60 g of boiling water. How much can come back at 0 °C, and how much at 20 °C?
 3. A student wants to save time and puts the boiling flask into ice. The mass of the product is as good as that of the neighbour. What is worse?
 4. In which of the two filtrations is the product in the filtrate? What happens to it if the funnel is cold?
-5. The dirt dissolves in cold water exactly as badly as the product, and there is a tenth as much of it. Does it stay behind in the mother liquor? Think of the limit of each.
+5. In 50 g of hot water there are 2.00 g of the product and 0.05 g of a dirt. At 0 °C each of the two dissolves up to 0.170 g in 100 g of water. Does the dirt come out? And if there are 0.20 g of it?
 :::

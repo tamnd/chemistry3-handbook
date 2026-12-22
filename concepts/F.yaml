@@ -485,6 +485,14 @@
     en: [seed crystals]
   home: F2/07-solids-from-liquids/02-more-than-it-can-hold
   prerequisites: [supersaturation]
+- id: mother-liquor
+  term:
+    en: mother liquor
+    vi: nước cái
+  forms:
+    en: [mother liquors]
+  home: F2/07-solids-from-liquids/03-dissolve-to-clean
+  prerequisites: [recrystallization]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
