@@ -1,0 +1,27 @@
+code: S13
+title: Atoms and the Periodic Table
+description: >-
+  In 1871 a man described a metal that nobody had seen: its mass, its density, its oxide. Fifteen years later it was found. This volume shows how a table can know such things. You start with a balloon and bits of paper, look into the atom, count its parts, read the light of a lamp and the price of each electron. At the end you cover one element of the table with a coin and foretell it from its neighbours. For readers of 14 to 16, at school or at home, with home labs, many pictures, and no other book needed first.
+slug: atoms-and-the-periodic-table
+level: high
+grades: [9, 10]
+budget: 414
+prerequisites: [S10, S11]
+math3: []
+phys3: [S9]
+cas: []
+units: SI
+lean_lib: S13
+chapters:
+  - 01-smaller-than-an-atom
+  - 02-the-shell-that-came-back
+  - 03-the-number-that-names
+  - 04-atoms-on-a-scale
+  - 05-colours-in-a-flame
+  - 06-tearing-off-electrons
+  - 07-rooms-and-floors
+  - 08-mendeleevs-cards
+  - 09-moseleys-straight-line
+  - 10-trends-you-can-explain
+  - 11-families
+  - 12-unstable-hearts

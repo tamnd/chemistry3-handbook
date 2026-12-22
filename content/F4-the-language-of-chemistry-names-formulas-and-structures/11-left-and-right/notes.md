@@ -9,7 +9,7 @@ The paper of 1966 on the ranking has 31 pages [@cahn1966]. That seems much for "
 :::
 
 ::: note {for=history}
-Prelog shared the Nobel Prize in Chemistry of 1975 with John Cornforth. The speaker told how Cornforth had followed the way in which living things make a substance called squalene. There are 14 steps, and at each an enzyme must take one of two hydrogen atoms, "the right one or the left one". That gives $2^{14} = 16384$ ways, and only one of them leads to squalene [@nobel1975]. You know the power of two from @eq:han-two-to-the-n. The enzyme does not need to try all the ways. At each step it holds the molecule so that only one of the two atoms is within reach.
+Prelog shared the Nobel Prize in Chemistry of 1975 with John Cornforth. The speaker told how Cornforth had followed the way in which living things make a substance called squalene. There are 14 steps, and at each an enzyme must take one of two hydrogen atoms, "the right one or the left one". That gives $2^{14} = 16{,}384$ ways, and only one of them leads to squalene [@nobel1975]. You know the power of two from @eq:han-two-to-the-n. The enzyme does not need to try all the ways. At each step it holds the molecule so that only one of the two atoms is within reach.
 :::
 
 ::: note {for=history}

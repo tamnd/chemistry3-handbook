@@ -6,7 +6,7 @@ title: A shell against the clock
 
 ## The question
 
-Section 4 says how much shell an acid can take. It does not say how fast. Nor does it say in what way the shell goes: quick at first and then slower, or at an even speed until it is gone? @fig:sto-two-guesses has both.
+@sec:sto-leak says how much shell an acid can take. It does not say how fast. Nor does it say in what way the shell goes: quick at first and then slower, or at an even speed until it is gone? @fig:sto-two-guesses has both.
 
 ::: figure fig:sto-two-guesses {fig=p2-10-two-guesses width=1}
 Two guesses for one piece of shell in much vinegar. The place at which half is gone tells them apart. These are shapes, not measurements.
@@ -74,11 +74,11 @@ The chemistry of this chapter gives the ends and not the times. To simulate the 
 
 ## The analysis
 
-1. **The two large cups.** How much could they take at most? With outside air 100 mL of pure water hold 0.005 g of calcite, and under 1 bar of carbon dioxide 0.065 g (Section 5). One step of your scale is 0.01 g. Tap water can even be full already. So the loss in A lies under your scale. It is not zero, it is "less than you can see". In B you can see it if the gas stays long enough. In the left part of @fig:sto-lab-mass-loss the three liquids stand side by side.
+1. **The two large cups.** How much could they take at most? With outside air 100 mL of pure water hold 0.005 g of calcite, and under 1 bar of carbon dioxide 0.065 g (@sec:sto-cube). One step of your scale is 0.01 g. Tap water can even be full already. So the loss in A lies under your scale. It is not zero, it is "less than you can see". In B you can see it if the gas stays long enough. In the left part of @fig:sto-lab-mass-loss the three liquids stand side by side.
 2. **The vinegar, on paper.** Plot the mass against the time, for 0, 1, 2, 4 and 8 h. Is it a line, or a curve that gets flatter?
 
 ::: figure fig:sto-lab-mass-loss {fig=p2-10-lab-mass-loss width=1}
-Left, the most calcite that 100 mL of each liquid can take, computed in Sections 4 and 5. Right, the simulated readings of the five small cups, with the line from which they were made. Nobody measured these points.
+Left, the most calcite that 100 mL of each liquid can take, computed in @sec:sto-pure and @sec:sto-cube. Right, the simulated readings of the five small cups, with the line from which they were made. Nobody measured these points.
 :::
 
 3. **Why a line?** A flat piece dissolves from its two faces. It becomes thinner, and its faces keep their size nearly to the end. So the stone always shows the acid the same area. If each square millimetre loses the same mass in each hour, the mass falls along a straight line.
@@ -100,6 +100,6 @@ These are the causes that we expect, because no reader has sent a result yet.
 
 ## Change one thing
 
-- Pour the water off B each hour, five times, and take fresh sparkling water from the bottle. How much shell is gone now? The table of Section 5 gives you the most that you can expect. You need 500 mL more of sparkling water for it.
+- Pour the water off B each hour, five times, and take fresh sparkling water from the bottle. How much shell is gone now? The table of @sec:sto-cube gives you the most that you can expect. You need 500 mL more of sparkling water for it.
 - Crush the shell of one vinegar cup to a powder. The end is the same. What happens to the time, and to the straight line?
 - Mix 10 mL of vinegar with 10 mL of water in a sixth cup. There is still enough acid. Does the shell need twice the time? For this cup you need 10 mL more vinegar than the list has.

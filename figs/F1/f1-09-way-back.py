@@ -10,7 +10,7 @@ from chb.figlib import physics as ph
 
 @figure("f1-09-way-back", size=(FULL, 2.4), kind="graph",
         alt="Left: boxes A, B and C, with an arrow of 0.20 from A to B, one of 0.10 back, and one of 0.050 from B to C. Right: A falls from "
-            "100 and B climbs to about 50 in the first 60 minutes. After about 10 minutes B lies on a dashed line that starts at 70 "
+            "100. B climbs to 49 in 8 minutes and falls to 11 after 60 minutes. After about 10 minutes B lies on a dashed line that starts at 70 "
             "and is halved every 22 minutes.")
 def way_back_figure(c):
     for x, s, k in ((0, "A", FIRST), (2.6, "B", SECOND), (5.2, "C", THIRD)):

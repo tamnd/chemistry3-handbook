@@ -1,5 +1,5 @@
 ---
-title: Cards Without Names
+title: Cards without names
 ---
 
 **Not yet tested by a person.** We laid the cards with a program. No person has cut and ordered them yet.

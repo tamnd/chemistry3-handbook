@@ -19,7 +19,7 @@ Which of these sets $(n, \ell, m_\ell, m_s)$ can belong to an electron? Repair e
 :::
 
 ::: exercise exr:orb-places-in-four {level=1 kind=computation}
-List the subshells of the level $n = 4$ with the number of orbitals in each. How many electrons find a place there? Then say without a list how many places the level $n = 6$ has. Which subshells does it have that $n = 4$ does not?
+Which kinds of orbitals, 4s and so on, has the level $n = 4$, and how many are there of each kind? How many electrons find a place there? Then say without a list how many places the level $n = 6$ has. Which kinds does it have that $n = 4$ does not?
 :::
 
 ::: exercise exr:orb-half-a-radius {level=1 kind=computation}

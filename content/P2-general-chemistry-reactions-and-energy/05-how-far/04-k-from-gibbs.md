@@ -44,7 +44,7 @@ $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#
 The change of the Gibbs energy for the splitting of $\ce{N2O4}$ at 25 °C, for each quotient. The two coloured dots are the mixtures of @ex:far-which-way. At a quotient of 1 the value is $\Delta G^\circ$.
 :::
 
-The equation answers two old questions. Section 5.2 took the odd form of $Q_\mathrm{r}$, with its product and its powers, from experiments. Now you see where it comes from. Each molecule counts its places, logarithms add up, and the coefficients become powers. And Section 4.5 asked what the small circle hides. It hides the term $RT\ln Q_\mathrm{r}$, which is zero only if all substances are at 1 bar or 1 mol/L.
+The equation answers two old questions. @sec:far-power took the odd form of $Q_\mathrm{r}$, with its product and its powers, from experiments. Now you see where it comes from. Each molecule counts its places, logarithms add up, and the coefficients become powers. And @sec:why-gibbs-limits asked what the small circle hides. It hides the term $RT\ln Q_\mathrm{r}$, which is zero only if all substances are at 1 bar or 1 mol/L.
 
 ::: example ex:far-n2o4 (The brown gas from a table)
 For the reaction
@@ -72,7 +72,7 @@ The table has 1.70 kJ/mol for $\ce{HI}$ and 19.33 kJ/mol for $\ce{I2(g)}$, and h
 $$ \Delta G^\circ = (2 \times 1.70 - 19.33)\ \unit{kJ/mol} = \qty{-15.93}{kJ/mol}, $$
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.05 kJ/mol away -->
 $$ K = \mathrm{e}^{15.93/2.479} = 618. $$
-From one mole of each the way of @sec:far-one-unknown leads to $x = 0.926$, which is 1.85 mol of $\ce{HI}$. At 700 K the end was 1.58 mol. So $K$ changes with the temperature, and Section 5.5 finds out how. At 25 °C the result is one on paper, because the reaction is far too slow there. Months are needed even at 265 °C [@nernst1904, p. 435].
+From one mole of each the way of @sec:far-one-unknown leads to $x = 0.926$, which is 1.85 mol of $\ce{HI}$. At 700 K the end was 1.58 mol. So $K$ changes with the temperature, and @sec:far-heat finds out how. At 25 °C the result is one on paper, because the reaction is far too slow there. Months are needed even at 265 °C [@nernst1904, p. 435].
 :::
 
 @fig:far-k-against-gibbs is worth a minute, because the scale of $K$ goes by factors of ten. Some kilojoules decide between a reaction that goes halfway and one that goes to the end. A weak attraction between two molecules can be as large as that. It is also a warning: an error of 1 kJ/mol in the table changes $K$ by the factor $\mathrm{e}^{1/2.479} = 1.5$.

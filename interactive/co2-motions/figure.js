@@ -18,6 +18,7 @@ chbFigure("co2-motions", (function () {
       var p = parts(v.time, v.which), o = -p[1] / (1 + CARBON), x = [-GAP + DRAW * (o - p[0]), -DRAW * CARBON * o, GAP + DRAW * (o + p[0])];
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', j, k, i, a, b, y, path, colour;
       for (j = -1; j <= 1; j++) out += '<line class="grid" x1="' + (210 + j * GAP) + '" y1="16" x2="' + (210 + j * GAP) + '" y2="114"/>';
+      out += '<text class="num" x="410" y="12" text-anchor="end">' + (t.lang === "vi" ? "bước vẽ lớn gấp 3 lần" : "steps drawn 3 times too large") + "</text>";
       for (j = 0; j < 2; j++) {
         a = 210 + x[j] + 20; b = 210 + x[j + 1] - 20;
         path = "M" + t.f2(a) + " 65";

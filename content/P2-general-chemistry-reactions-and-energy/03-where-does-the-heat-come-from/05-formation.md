@@ -62,7 +62,7 @@ Twenty enthalpies of formation at 25 °C [@wagman1968]. Some common substances d
 Ethyne is the gas of the welding torch. When it burns, its carbon and hydrogen give what they would give as elements, and the 227 kJ that somebody put in when it was made come out on top. This is one reason why its flame is so hot.
 
 ::: pitfall pit:hea-above-zero (Above zero does not mean that it falls apart)
-Diamond stands above graphite, and no ring has ever turned grey. The table says how far down the elements are. It does not say how fast a substance gets there, or if it goes there at all. In the same way, a low place does not make a substance dull: ethanol stands at $-278$ kJ/mol and burns well, because carbon dioxide and water are lower still.
+Diamond stands above graphite, and it stays diamond. The table says how far down the elements are. It does not say how fast a substance gets there, or if it goes there at all. In the same way, a low place does not make a substance dull: ethanol stands at $-278$ kJ/mol and burns well, because carbon dioxide and water are lower still.
 :::
 
 ## Where the numbers come from {#sec:hea-where-numbers-come-from}

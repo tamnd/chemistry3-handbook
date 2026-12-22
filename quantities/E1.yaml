@@ -1,0 +1,89 @@
+# E1 Chemistry of Everyday Things (quantities/README.md)
+#
+# E1 has few quantities, because its reader has not seen a formula for years: most results stand in words with their units. The hardness of water has no letter. The writer of a chapter adds its own.
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: E1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: E1
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: E1
+- symbol: N
+  name: number of particles
+  dim: 1
+  unit: 1
+  home: E1
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: E1
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: E1
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: E1
+- symbol: w
+  name: mass fraction
+  dim: 1
+  unit: 1
+  home: E1
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: E1
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: E1
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: E1
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: E1
+- symbol: \gamma
+  name: surface tension
+  dim: M T^-2
+  unit: N/m
+  home: E1/01-soap
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: E1/04-sun-and-skin
+- symbol: A
+  name: absorbance
+  dim: 1
+  unit: 1
+  home: E1/04-sun-and-skin
+- symbol: \mathrm{SPF}
+  name: sun protection factor
+  dim: 1
+  unit: 1
+  home: E1/04-sun-and-skin
+- symbol: \theta
+  name: contact angle
+  dim: 1
+  unit: rad
+  home: E1/06-pots-and-pans

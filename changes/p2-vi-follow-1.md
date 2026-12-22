@@ -1,0 +1,2 @@
+- Fixed: Chapters 1 and 6 of P2 in Vietnamese call the element "nitơ", as the glossary does.
+- Changed: Chapters 1, 2 and 6 of P2 in Vietnamese follow the last changes of the English, and a few sentences read better.

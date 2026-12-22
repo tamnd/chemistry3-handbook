@@ -74,7 +74,7 @@ For hydrogen the model is right to a part in ten thousand. For the next atom in 
 
 The trouble goes deeper than a wrong number. An electron in an atom has no path. The question where it is at this moment and where it will be next has no answer, and Chapter 6 has the experiment that shows it. So the word "orbit" goes out with the circles.
 
-What remains? Go back to what was measured. The *levels* remain, because they follow from the lines and not from the circles. The jump from one level to another remains, and so does the photon that carries away the difference. They were there in Section 5.4, before we drew any circle.
+What remains? Go back to what was measured. The *levels* remain, because they follow from the lines and not from the circles. The jump from one level to another remains, and so does the photon that carries away the difference. They were there in @sec:from-lines-to-levels, before we drew any circle.
 
 How can a wrong picture give the right numbers? For one electron, the theory that replaced it has the same formula for the energies, and it has no circles in it. Bohr had a true part, the levels, inside a false one. Remember this when a model fits its data. A right number supports the picture behind it, and it does not make the picture true.
 

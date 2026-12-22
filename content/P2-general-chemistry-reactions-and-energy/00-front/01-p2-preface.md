@@ -43,7 +43,7 @@ You should know who made what you read. One author plans and leads this book. AI
 - A program counts the atoms and the charges on both sides of each marked equation, and it compares the energies of the text with a published table.
 - A program draws each figure from the same formula or the same data that the text uses.
 - The data come from papers and tables with their names. The files are in the repository of the book, with the script that made them.
-- A sentence on safety or on first aid was read once more by a reader who does only that.
+- Another AI agent, which does only this, read the sentences on safety and on first aid once more. No person with training in safety has read them yet.
 
 Some things are not done yet, and you should know them too. No person has read this volume from its first page to its last. No person has done its thirteen home labs: each one says "Not yet tested by a person", and each reading that it prints has the word "simulated". No person has yet reviewed the list of the amounts and strengths that the labs may use. If you do one of the labs, you may be the first. Your readings are worth more than ours, so send them.
 

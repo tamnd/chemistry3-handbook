@@ -14,7 +14,7 @@ You met this gas in Chapter 4. The brown part is $\ce{NO2}$. Two of its molecule
 
 Look at the pale tube. Its $\ce{N2O4}$ falls apart by itself and makes brown gas. Then why does it stop at light brown, with most of the pairs still whole? And look at the dark tube. Its molecules join by themselves. Why do they not all join? Chapter 4 gave one direction for each temperature: up to 52 °C the pairs win. This tube takes neither side. It goes part of the way from both ends, and stops at the same place.
 
-This chapter finds that place. In the first half you learn to compute it from one number. In the second half the number comes out of a table, and you see what moves it. Section 5.6 uses both for the gas that feeds about half of the people on Earth.
+This chapter finds that place. In the first half you learn to compute it from one number. In the second half the number comes out of a table, and you see what moves it. @sec:far-cold-far uses both for the gas that feeds about half of the people on Earth.
 
 ## Goals
 
@@ -42,7 +42,7 @@ Write down your answers before you read on.
 
 First, the tube has come to rest at 25 °C and its brown does not change any more. Do its molecules still split and join, or has all of it stopped?
 
-Second, a laboratory has the same gas in a glass cylinder under a piston, and a machine pushes the piston down to half the volume (@fig:far-piston-question). A camera looks at the gas from the side. After a second, when all has settled, is the gas darker than before the push, paler than before, or the same? Section 5.1 answers the first question. The second one has to wait for Section 5.5, and most people who guess get it wrong.
+Second, a laboratory has the same gas in a glass cylinder under a piston, and a machine pushes the piston down to half the volume (@fig:far-piston-question). A camera looks at the gas from the side. After a second, when all has settled, is the gas darker than before the push, paler than before, or the same? @sec:far-two-thirds answers the first question. The second one has to wait for @sec:far-piston, and most people who guess get it wrong.
 
 ::: figure fig:far-piston-question {fig=p2-05-piston-question width=0.8}
 The brown gas at rest in the cylinder, and the cylinder after the push. What colour belongs in the empty room? Draw it, or write one word.

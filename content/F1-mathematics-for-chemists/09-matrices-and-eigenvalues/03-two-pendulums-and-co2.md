@@ -5,14 +5,14 @@ title: Two pendulums and carbon dioxide
 Two equal pendulums hang on a slack string between two chairs. Somebody pulls the first one to the side and lets it go. It swings, and the other one hangs still. After a few swings the second one has begun to move. Its swing grows, and the swing of the first one shrinks. After about half a minute the first pendulum *stands still* for a moment, and the second one has all of the motion (@fig:eig-pendulums). Then everything goes back.
 
 ::: figure fig:eig-pendulums {fig=f1-09-pendulums-on-a-string width=1}
-Two pendulums on one slack string, at the start and half a minute later. The string carries the motion from one to the other.
+Two pendulums on one slack string, at the start and half a minute later. The string carries the motion from one to the other. The swings are drawn along the string, so that you can see them. In the lab the bags swing across it.
 :::
 
 Why does the first pendulum stop, when nobody holds it? As long as you follow one pendulum, the motion is hard to understand. The glass of glucose was like this too, before we split it in two parts. Here as well there are two better things to look at.
 
 ## Look at the sum and at the difference {#sec:eig-sum}
 
-One fact about swinging comes first. A pendulum that is a little out of its place, by $x$, is pulled back, and the pull is proportional to $x$. So its acceleration, the slope of the slope, is $-\omega_0^2\,x$. The motion that belongs to this rule is a steady swing with the period $2\pi/\omega_0$, and the size of the swing does not matter. Chapter 10 shows why. What counts is the number $\omega_0^2$. A strong pull or a small mass makes it large, and the swing is fast.
+One fact about swinging comes first. A pendulum that is a little out of its place, by $x$, is pulled back, and the pull is proportional to $x$. So its acceleration, the slope of the slope, is $-\omega_0^2\,x$. The motion that belongs to this rule is a steady swing with the period $2\pi/\omega_0$, and the size of the swing does not matter. Chapter 10 shows why. What counts is the number $\omega_0^2$. A strong pull or a small mass makes it large, and the swing is fast. (For a pendulum the mass drops out, because the pull of the earth grows with it.)
 
 Now the string. When both pendulums are out by the same amount, it does nothing. When one is farther out than the other, it pulls the two together. For equal pendulums the pull depends on the difference $x_1 - x_2$:
 $$ \frac{\mathrm{d}^2 x_1}{\mathrm{d}t^2} = -\omega_0^2\,x_1 - \kappa\,(x_1 - x_2), \qquad \frac{\mathrm{d}^2 x_2}{\mathrm{d}t^2} = -\omega_0^2\,x_2 - \kappa\,(x_2 - x_1). $$ {#eq:eig-pendulums}
@@ -138,4 +138,4 @@ Which of them takes something out of infrared light? The field of the light pull
 5. Carbon disulfide, S=C=S, has the same shape as $\ce{CO2}$. How large should the ratio of its two stretching wavenumbers be in our model? The atom of ³²S has the mass 31.97 u.
 :::
 
-The pendulums and the molecule had a symmetry. Two equal partners made (1, 1) and (1, −1) nearly free of charge. A chain of reactions has no such partners. Its matrix is lopsided, and its eigenvectors are too.
+The pendulums and the molecule had a symmetry. Two equal partners gave us (1, 1) and (1, −1) almost without work. A chain of reactions has no such partners. Its matrix is lopsided, and its eigenvectors are too.

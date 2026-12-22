@@ -105,12 +105,16 @@ A molecule has two shapes, and the second one costs 10 kJ/mol more. Each shape i
 :::
 
 ::: exercise exr:cha-class-titres {level=2 kind=data}
-One hundred students titrate the same solution. Each writes the volume to the next 0.05 mL. The mean is 24.30 mL, and the spread is 0.10 mL.
+One hundred students titrate the same solution. Each writes the volume to the next 0.05 mL. @fig:cha-prob-titres has their results. Without the red one the mean is 24.30 mL, and the spread is 0.10 mL.
 
-1. Many small causes make the results scatter. How many students do you expect to write exactly 24.30? The bar of the bell is its height times 0.05 mL.
+1. Many small causes make the results scatter. How many students do you expect to write exactly 24.30? The bar of the bell is its height times 0.05 mL. Compare with the figure.
 2. How far may this number stray from class to class?
-3. How many write 24.55 or more?
+3. How many do you expect at 24.55 or more?
 4. One student writes 24.90. Is this chance? What do you do with the value?
+:::
+
+::: figure fig:cha-prob-titres {fig=f1-11-prob-titres width=0.8}
+For @exr:cha-class-titres. The titres of 100 students. The blue ones are simulated with the seed 4, and we added the red one.
 :::
 
 ## Longer ones

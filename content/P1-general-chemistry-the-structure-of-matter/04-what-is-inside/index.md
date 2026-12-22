@@ -15,7 +15,7 @@ Ernest Rutherford chose this picture when he looked back on his work in a lectur
 
 You can see in @fig:nuc-opening what was so strange. When an alpha particle hits a screen of zinc sulfide, there is a small flash, and a person in a dark room can count the flashes one by one. Nearly all of them are where you expect them, close to the straight path. At 60° you wait for a long time. And at 150°, on the side of the foil from which the particles come, there is still one now and then.
 
-Think of the atom on a school poster: a fat ball in the middle, and electrons that circle close around it. This picture will not help you here. A charge that is spread over so fat a ball pushes far too softly to send a fast alpha particle back, and Section 4.3 has the numbers for it. Yet some come back. The count is small, but it is not zero, and it tells you about the inside.
+Think of the atom on a school poster: a fat ball in the middle, and electrons that circle close around it. This picture will not help you here. A charge that is spread over so fat a ball pushes far too softly to send a fast alpha particle back, and @sec:the-small-heavy-centre has the numbers for it. Yet some come back. The count is small, but it is not zero, and it tells you about the inside.
 
 This chapter follows five experiments. Each one gave a number that people could not fit into the atom they had, and each time they had to give something up.
 
@@ -40,6 +40,6 @@ The answers are: they push each other, and with one negative ball they pull; it 
 
 ## Predict
 
-Alpha particles hit a gold foil that is 0.0004 mm thick. Somebody counts all the particles that turn through about a right angle or more. Is it one in 20, one in 1000, or one in 20,000? Write down your guess, and one sentence about why you believe it. Section 4.3 gives the answer that was measured.
+Alpha particles hit a gold foil that is 0.0004 mm thick. Somebody counts all the particles that turn through about a right angle or more. Is it one in 20, one in 1000, or one in 20,000? Write down your guess, and one sentence about why you believe it. @sec:the-small-heavy-centre gives the answer that was measured.
 
 Then a second one, for the next page. A thin ray crosses a glass tube from which nearly all the air is gone. A charged metal plate is above it. What does the ray do if it is light? What does it do if it is a stream of charged particles?

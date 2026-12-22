@@ -1,0 +1,40 @@
+# F3, chapter 7. Two means with the same standard uncertainty u, at a distance that the reader chooses. Do the bars overlap, and
+# is the difference clear? The still picture is figs/F3/f3-07-bars-overlap.py.
+inputs:
+  - key: d
+    label: {en: "Distance of the means, in <var>u</var>", vi: "Khoảng cách hai trung bình, tính bằng <var>u</var>"}
+    min: 0
+    max: 5
+    step: 0.1
+    start: 2.4
+readout:
+  - key: ratio
+    label: {en: "Distance, in uncertainties of the difference", vi: "Khoảng cách, tính bằng độ không đảm bảo của hiệu"}
+    digits: 2
+say:
+  none:
+    en: "Both kinds of bar overlap, and the difference is not clear."
+    vi: "Cả hai loại thanh đều chồng nhau, và khác biệt chưa rõ."
+  apart:
+    en: "The bars of ± u are apart, and still the difference is not clear."
+    vi: "Hai thanh ± u đã tách rời, nhưng khác biệt vẫn chưa rõ."
+  overlap:
+    en: "The bars of ± 2u still overlap, but the difference is clear."
+    vi: "Hai thanh ± 2u vẫn chồng nhau, nhưng khác biệt đã rõ."
+  both:
+    en: "Both kinds of bar are apart, and the difference is clear."
+    vi: "Cả hai loại thanh đều tách rời, và khác biệt đã rõ."
+# By hand: the uncertainty of the difference is 1.41421 u, so 2.4 u is 1.69706 of it and 3.4 u is 2.40416. Clear is more than 2.
+checks:
+  - in: {d: 1}
+    out: {ratio: 0.7071067811865475, say: none}
+  - in: {d: 2.4}
+    out: {ratio: 1.697056274847714, say: apart}
+  - in: {d: 2.8}
+    out: {ratio: 1.979898987322333, say: apart}
+  - in: {d: 2.9}
+    out: {ratio: 2.0506096654409878, say: overlap}
+  - in: {d: 3.4}
+    out: {ratio: 2.404163056034262, say: overlap}
+  - in: {d: 4.4}
+    out: {ratio: 3.1112698372208096, say: both}

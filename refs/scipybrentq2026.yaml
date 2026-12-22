@@ -1,0 +1,9 @@
+key: scipybrentq2026
+type: web
+title: "scipy.optimize.brentq, SciPy 1.18.0 manual"
+publisher: The SciPy community
+year: 2026
+url: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html
+accessed: 2026-12-22
+open: true
+note: The page of a root finder that mixes halving with a faster method and asks for an interval with a change of sign.

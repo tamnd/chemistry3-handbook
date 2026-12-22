@@ -100,7 +100,7 @@ Endings that rhyme have a price. Look at @fig:wor-look-alike, quickly, and then 
 Two medicines, and the only difference in their names is two letters. In the lower line the end of each name is in capitals, a way of printing that helps to prevent a mix-up [@wikipediatallman2026].
 :::
 
-This is more than a puzzle. In the United States one of every four medication errors that were reported was a mix-up of two names. So wrote Bruce Lambert and his co-authors in 1999. They took 1,127 pairs of names that people had confused, and 1,127 other pairs. A computer measured in 22 ways how alike the two names of each pair were. By every one of the 22 measures the confused pairs were more alike [@lambert1999]. (We read the abstract only.)
+This is more than a puzzle. In the United States one of every four medication errors that were reported was a mix-up of two names. So wrote Bruce Lambert and his co-authors in 1999. They took 1127 pairs of names that people had confused, and 1127 other pairs. A computer measured in 22 ways how alike the two names of each pair were. By every one of the 22 measures the confused pairs were more alike [@lambert1999]. (We read the abstract only.)
 
 That is worth knowing also outside a hospital. You met the same trouble in Chapter 3 with *sulfite* and *sulfate*, and in Chapter 8 with *-ane* and *-ene*. A system that builds its names from a few pieces makes them easy to learn, and also easy to mix up.
 
@@ -117,13 +117,13 @@ The numbers in the next example come from a real label for the tablets and from 
 ::: example ex:wor-two-packages (Adding over two packages)
 *The label of the tablets says: 500 mg of acetaminophen in each, not more than 6 tablets in 24 hours, unless directed by a doctor* [@dailymedacetaminophen2024]. *An invented cold remedy has 325 mg of APAP in each tablet, and its label allows 8 tablets a day. A person thinks that these are two different medicines and takes the most that each label allows. How much is it?*
 
-*Solution.* From the tablets: $6 \times 500 = 3{,}000$ mg. From the cold remedy: $8 \times 325 = 2{,}600$ mg. Together: $3{,}000 + 2{,}600 = 5{,}600$ mg.
+*Solution.* From the tablets: $6 \times 500 = 3000$ mg. From the cold remedy: $8 \times 325 = 2600$ mg. Together: $3000 + 2600 = 5600$ mg.
 
-*Check.* The label of the tablets warns that severe damage to the liver may occur above 4,000 mg in 24 hours. Each package by itself stays below this number, and the two together are 1,600 mg above it. In @fig:wor-double-dose you see it as bars.
+*Check.* The label of the tablets warns that severe damage to the liver may occur above 4000 mg in 24 hours. Each package by itself stays below this number, and the two together are 1600 mg above it. In @fig:wor-double-dose you see it as bars.
 :::
 
 ::: figure fig:wor-double-dose {fig=f4-13-double-dose width=0.8}
-Each of the first two bars stays under the line. The line is the amount in the warning on the label [@dailymedacetaminophen2024]. Nobody should come near it, and this is why the label itself stops at 3,000 mg.
+Each of the first two bars stays under the line. The line is the amount in the warning on the label [@dailymedacetaminophen2024]. Nobody should come near it, and this is why the label itself stops at 3000 mg.
 :::
 
 Does this happen to real people? Michael Wolf and his co-authors gave packages to 500 adults in Chicago and Atlanta and asked them to show how they would take the medicines in one day. When there were two products with acetaminophen, 45.6 % of the people showed a day with too much [@wolf2012]. They did nothing foolish. They saw two different packages and thought of two different things.

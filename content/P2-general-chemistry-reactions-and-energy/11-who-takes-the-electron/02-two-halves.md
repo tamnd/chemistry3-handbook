@@ -7,7 +7,7 @@ In a school laboratory a copper wire hangs in a solution of silver nitrate. In a
 <!-- chb:allow Q003 the text shows an equation whose charge is not balanced yet -->
 $$ \ce{Cu + Ag+ -> Cu^2+ + Ag} \qquad \text{(wrong)} $$
 
-One copper atom and one silver atom stand on each side, so the atoms are in order. Look at the charge. There is one plus on the left and there are two on the right. A plus came from nowhere. The equation breaks a law that is as strict as the law for atoms (Section 1.2 of this volume): charge is conserved.
+One copper atom and one silver atom stand on each side, so the atoms are in order. Look at the charge. There is one plus on the left and there are two on the right. A plus came from nowhere. The equation breaks a law that is as strict as the law for atoms (@sec:eqp-charge of this volume): charge is conserved.
 
 The mistake is easy to see when you ask one metal at a time. A copper atom that becomes $\ce{Cu^2+}$ gives *two* electrons. A silver ion needs only *one* to become an atom. In @fig:ele-two-halves the two pieces do not fit, and a second silver ion repairs it.
 
@@ -68,7 +68,7 @@ When the vitamin C is gone, nobody loads the ferry any more. It stays on the far
 In 1954 Robert Borkenstein of Indianapolis asked for a patent on a box for the police [@borkenstein1958]. A driver blew into it. The last part of the breath, from the bottom of the lungs, went through a small glass tube with a yellow liquid, and the more alcohol was in the breath, the paler the liquid became. The yellow is the dichromate ion, $\ce{Cr2O7^2-}$. It takes electrons from the alcohol and becomes $\ce{Cr^3+}$. Dichromate is poisonous and can cause cancer, so this is a thing to read about and not to try.
 
 ::: example ex:ele-breath-tester (How much alcohol can the tube count?)
-Alcohol is ethanol, $\ce{CH3CH2OH}$, and hot dichromate in acid turns it into acetic acid, $\ce{CH3COOH}$. According to the patent the liquid in the tube holds \qty{0.75}{mg} of potassium dichromate, $\ce{K2Cr2O7}$. How much ethanol uses all of it up?
+Alcohol is ethanol, $\ce{CH3CH2OH}$, and hot dichromate in acid turns it into ethanoic acid, $\ce{CH3COOH}$. According to the patent the liquid in the tube holds \qty{0.75}{mg} of potassium dichromate, $\ce{K2Cr2O7}$. How much ethanol uses all of it up?
 
 *The dichromate half.* Balance Cr, then O with seven $\ce{H2O}$, then H with $\ce{14H+}$. The charge is $14 - 2 = +12$ on the left and $2 \times 3 = +6$ on the right, so six electrons go to the left:
 $$ \ce{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O} $$

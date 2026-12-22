@@ -2,7 +2,7 @@
 title: What ice keeps at zero kelvin
 ---
 
-**A lab on paper.** In Section 4.4 a sum was short by \qty{3.37}{J/(mol K)}, and you had to believe our sum. Here you make it yourself, from 29 numbers. A calculator is enough for the wide strips. For the narrow ones a spreadsheet saves you half an hour.
+**A lab on paper.** In @sec:why-ice-keeps a sum was short by \qty{3.37}{J/(mol K)}, and you had to believe our sum. Here you make it yourself, from 29 numbers. A calculator is enough for the wide strips. For the narrow ones a spreadsheet saves you half an hour.
 
 ## Guess first {#sec:why-guess-the-heat}
 
@@ -51,7 +51,7 @@ The area under $C_{p,\mathrm{m}}/T$ of ice, cut into six strips and into 28. The
 
 How narrow must a strip be? Steps of 20 K give about 38.0, so from there to 10 K the sum moves by less than 0.1. That is small beside 3.37. The first ten kelvin are the weakest place of the table. A straight top gives 0.135 there, and the law $T^3$ gives 0.09. This cannot close the gap either.
 
-**The three legs.** @fig:why-shares-of-heat has the answer to your guesses. The coldest leg takes 14 percent of the heat and brings 34 percent of the entropy. Section 4.3 said that heat counts more in the cold, and here you see how much: a joule at 50 K adds five times the entropy of a joule at 250 K.
+**The three legs.** @fig:why-shares-of-heat has the answer to your guesses. The coldest leg takes 14 percent of the heat and brings 34 percent of the entropy. @sec:why-cold-counts-more said that heat counts more in the cold, and here you see how much: a joule at 50 K adds five times the entropy of a joule at 250 K.
 
 ::: figure fig:why-shares-of-heat {fig=p2-04-shares-of-heat width=1}
 One mole of ice on its way from 0 K to 273.15 K. Upper bar: the heat of each leg, 5.38 kJ in all. Lower bar: the entropy of each leg, 37.95 J/K in all.
@@ -69,6 +69,6 @@ If each molecule could choose between two positions, $w$ would be 2, and the ban
 
 ## What this sum cannot tell you {#sec:why-lab-limits}
 
-A smooth column of numbers hides its history. The release says that the measured values between 60 K and 100 K scatter more than the laboratories had expected. The tallest strips of your table are in this range, so a new experiment should begin there. The formula also knew a table value for the entropy of water when it was fitted, as Section 4.4 says. For a clean test you want the readings of one laboratory. The table of 1936 is in a paper that is not open, and we have not seen it.
+A smooth column of numbers hides its history. The release says that the measured values between 60 K and 100 K scatter more than the laboratories had expected. The tallest strips of your table are in this range, so a new experiment should begin there. The formula also knew a table value for the entropy of water when it was fitted, as @sec:why-ice-keeps says. For a clean test you want the readings of one laboratory. The table of 1936 is in a paper that is not open, and we have not seen it.
 
 And the band is wide. The simple count gives 3.37 and the better one 3.41, and both are inside. This experiment can tell 3/2 from 2. It cannot tell 1.500 from 1.507.

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas. Three stars can take an evening, and each of them has a hint in the solutions. Guess the power of ten before you compute, and write the guess down. For all gases take 25 °C and \qty{1}{bar}. The atomic masses are in the table of volume S15. Here are the ones that you need often. Light atoms: H 1.008, C 12.011, N 14.007, O 15.999, Na 22.990, Cl 35.45. Metals: Fe 55.845, Cu 63.546, Ag 107.87, Au 196.97, all in u.
+One star is a first step. Two stars need two ideas. Three stars can take an evening, and each of them has a hint in the solutions. Guess the power of ten before you compute, and write the guess down. For all gases take 25 °C and \qty{1}{bar}. The atomic masses are in @sec:p1-tables. Here are the ones that you need often. Light atoms: H 1.008, C 12.011, N 14.007, O 15.999, Na 22.990, Cl 35.45. Metals: Fe 55.845, Cu 63.546, Ag 107.87, Au 196.97, all in u.
 
 ## First steps
 
@@ -102,8 +102,8 @@ Show with @eq:mol-battery what a mistake does to the result.
 
 ::: exercise exr:mol-room-of-one {level=2 kind=derivation}
 Imagine a solid or a liquid cut into equal small cubes, one for each molecule. Show that the edge of such a cube is
-$$ a = \left(\frac{M}{\varrho\,N_\mathrm{A}}\right)^{1/3}, $$
-where $\varrho$ is the density. Compute it for water, with $\varrho = 0.997$ g/cm³, and for iron, with 7.87 g/cm³. What does the formula become for a gas, and what do you get at 25 °C and \qty{1}{bar}? What do the three numbers tell you about the two kinds of matter?
+$$ a = \left(\frac{M}{\rho\,N_\mathrm{A}}\right)^{1/3}, $$
+where $\rho$ is the density. Compute it for water, with $\rho = 0.997$ g/cm³, and for iron, with 7.87 g/cm³. What does the formula become for a gas, and what do you get at 25 °C and \qty{1}{bar}? What do the three numbers tell you about the two kinds of matter?
 :::
 
 ## For a long evening

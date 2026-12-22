@@ -40,4 +40,4 @@ The answers are: 1.4 m/s; $\tfrac{5}{36}$; 9 times as large, because the energy 
 
 Hydrogen has four lines that you can see. Suppose that the electron in the atom can stand on certain steps of energy, and that light comes out when it falls from one step to another. How many steps do you draw for four lines? Make the drawing, and mark on it what gives each line.
 
-Keep the drawing. Section 5.4 comes back to it, and to the answer that more than a thousand students were asked for.
+Keep the drawing. @sec:from-lines-to-levels comes back to it, and to the answer that more than a thousand students were asked for.

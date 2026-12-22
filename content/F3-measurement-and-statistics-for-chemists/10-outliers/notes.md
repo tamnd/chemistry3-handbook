@@ -8,7 +8,7 @@ title: Notes
 In 1805 Legendre advised his readers to drop a point when its residual comes out too large. How large is too large, he did not say [@farebrother2023]. A hundred and fifty years later people at the National Bureau of Standards in Washington worked on it from several sides. In 1952 Lieblein computed what the best two of three are worth, after Youden had asked [@lieblein1952]. In 1963 the bureau printed a handbook for laboratories with a whole chapter on far values. It has a warning in it: the only sure way to avoid publishing any "bad" results is to throw away all results [@natrella1963, page 17-2].
 :::
 
-The test of this chapter is from a paper by Frank Grubbs of 1950. We did not read that paper. We took the formula and the numbers that we compared with from two pages of NIST [@nistgrubbs]. Of the survey among chemistry students we read only the summary [@johansen2020].
+The test of this chapter is from a paper by Frank Grubbs of 1950. We did not read that paper. We took the formula and the numbers that we compared with from two pages of NIST [@nistgrubbs]. For the limited vote of @lab:odd-flour we followed the description of NIST and wrote our own program. We did not read the paper of the committee or the book of Huber. Of the survey among chemistry students we read only the summary [@johansen2020].
 
 ## One open question
 
@@ -18,7 +18,7 @@ A larger question has no single answer. An instrument that measures every second
 
 ## Where it goes
 
-Chapter 9 has a rogue in a line, and all that you learned here holds for its residuals too. In Chapter 11 the readings are whole laboratories, and one of them stands far from the others. There the question returns: is it wrong, or is it the only one that is right? Volume F8 treats methods in which each value has a vote that shrinks when it lies far out. NIST used one of them for the flour (@sec:odd-four-ways).
+Chapter 9 has a rogue in a line, and all that you learned here holds for its residuals too. In Chapter 11 the readings are whole laboratories, and one of them stands far from the others. There the question returns: is it wrong, or is it the only one that is right? Volume F8 treats methods in which each value has a vote that shrinks when it lies far out. NIST used one of them for the flour, and you can do it by hand in @lab:odd-flour.
 
 ## Other books
 

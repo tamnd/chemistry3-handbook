@@ -1,0 +1,52 @@
+# F3, chapter 7. A hundred chemists with N readings each, and their ranges "mean ± k standard uncertainties". The readings are
+# simulated in figure.js, and each game has other luck. The still picture is figs/F3/f3-07-hundred-intervals.py, another game
+# with N = 2 and k = 2.
+inputs:
+  - key: n
+    label: {en: "Readings of each chemist, <var>N</var>", vi: "Số lần đo của mỗi người, <var>N</var>"}
+    min: 2
+    max: 10
+    step: 1
+    start: 2
+  - key: k
+    label: {en: "Factor before the standard uncertainty", vi: "Hệ số nhân với độ không đảm bảo chuẩn"}
+    min: 1
+    max: 13
+    step: 0.1
+    start: 2
+  - key: game
+    label: {en: "Number of the game", vi: "Ván số"}
+    min: 1
+    max: 30
+    step: 1
+    start: 3
+readout:
+  - key: miss
+    label: {en: "Ranges that miss the true value", vi: "Số khoảng trượt giá trị đúng"}
+    digits: 0
+  - key: average
+    label: {en: "Average over all games", vi: "Trung bình của mọi ván"}
+    digits: 1
+say:
+  many:
+    en: "Too many miss. These ranges promise more than they hold."
+    vi: "Quá nhiều khoảng trượt. Những khoảng này hứa nhiều hơn điều chúng giữ được."
+  fair:
+    en: "On average about 5 of 100 miss. This is what a range for 95 percent promises."
+    vi: "Trung bình khoảng 5 trong 100 khoảng trượt. Đó đúng là điều một khoảng 95 phần trăm hứa."
+  wide:
+    en: "Fewer than 4 of 100 miss, and the ranges are wider than they need to be."
+    vi: "Chưa đến 4 trong 100 khoảng trượt, và các khoảng rộng hơn mức cần thiết."
+# The averages by hand: for N = 2 the share outside is 1 - (2/pi) arctan k, and for N = 3 it is 1 - k/sqrt(2 + k^2). For N = 10
+# it is the integral of Student's curve, computed in Python.
+checks:
+  - in: {n: 2, k: 2}
+    out: {average: 29.51672353008664, say: many}
+  - in: {n: 2, k: 12.7}
+    out: {average: 5.002432768934417, say: fair}
+  - in: {n: 3, k: 4.3}
+    out: {average: 5.005715411709155, say: fair}
+  - in: {n: 10, k: 2.3}
+    out: {average: 4.69993889218655, say: fair}
+  - in: {n: 10, k: 4}
+    out: {say: wide}

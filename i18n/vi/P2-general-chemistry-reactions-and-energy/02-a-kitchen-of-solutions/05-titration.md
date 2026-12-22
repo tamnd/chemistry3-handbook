@@ -1,7 +1,7 @@
 ---
 title: Chuẩn độ
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/05-titration.md
-source_hash: 697b37bb
+source_hash: 3e62c8bf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Những giọt cuối cùng, tính cho 5,00 mL giấm trong 50 mL nước, với
 ## Từ burette về đến chai giấm {#sec:sol-titre-to-vinegar}
 
 ::: derivation der:sol-titration (Thể tích chuẩn độ nói gì) {lean="none: hai lượng chất bằng nhau, và một phép chia"}
-Gọi $V_1$ là thể tích dung dịch acid và $c_1$ là nồng độ của nó, tức điều ta muốn biết. Gọi $V_2$ là thể tích chuẩn độ và $c_2$ là nồng độ đã biết của base. Trong bình có lượng acid $c_1V_1$, và burette đã cho lượng hydroxide $c_2V_2$. Tại điểm tương đương, mỗi phân tử acid đã nhận một ion hydroxide, nên hai lượng bằng nhau:
+Gọi $V_1$ là thể tích dung dịch acid và $c_1$ là nồng độ của nó, tức điều ta muốn biết. Gọi $V_2$ là thể tích chuẩn độ và $c_2$ là nồng độ đã biết của hydroxide. Trong bình có lượng acid $c_1V_1$, và burette đã cho lượng hydroxide $c_2V_2$. Tại điểm tương đương, mỗi phân tử acid đã nhận một ion hydroxide, nên hai lượng bằng nhau:
 $$ c_1V_1 = c_2V_2, \qquad c_1 = \frac{c_2V_2}{V_1}. $$ {#eq:sol-titration}
 :::
 

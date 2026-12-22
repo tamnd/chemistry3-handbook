@@ -1,0 +1,1 @@
+- Added: the detailed plan of O1, Organic Chemistry I: 14 chapters with their sections, 612 figures, labs, problems, data and sources, and shared tables so that twelve chapters can start at once. The entry of O1 in the roadmap now says that the paper of 1935 has five authors.

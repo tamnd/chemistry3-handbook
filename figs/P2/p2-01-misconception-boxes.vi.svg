@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="108.34pt" viewBox="0 0 377.76 108.34">
 <!-- figure p2-01-misconception-boxes from figs/P2/p2-01-misconception-boxes.py, function misconception_boxes; fig:eqp-misconception-boxes -->
-<metadata id="m3-figure">{"name": "p2-01-misconception-boxes", "source": "figs/P2/p2-01-misconception-boxes.py", "function": "misconception_boxes", "labels": ["fig:eqp-misconception-boxes"], "sha256": "4f05645daf0ee61abbc1f99bc7e078c7dfdaaacf6905212d8c8702cba7029a53", "kind": "particles", "sidecar": "027bd049363d4eb5e01ef29c3b1115267f49ab190c2f6ac807b8d66684398e8d", "alt": "Four boxes. The first is the start: two nitrogen molecules and six hydrogen molecules. Box A has two large molecules, each with two nitrogen atoms and six hydrogen atoms. Box B has four ammonia molecules, each with one nitrogen atom and three hydrogen atoms. Box C has two ammonia molecules."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-misconception-boxes", "source": "figs/P2/p2-01-misconception-boxes.py", "function": "misconception_boxes", "labels": ["fig:eqp-misconception-boxes"], "sha256": "4f05645daf0ee61abbc1f99bc7e078c7dfdaaacf6905212d8c8702cba7029a53", "kind": "particles", "sidecar": "f5d45b06cce974a4e9f4227e2bc0e9d42e3d9d80ed3394037812b8df1435d936", "alt": "Four boxes. The first is the start: two nitrogen molecules and six hydrogen molecules. Box A has two large molecules, each with two nitrogen atoms and six hydrogen atoms. Box B has four ammonia molecules, each with one nitrogen atom and three hydrogen atoms. Box C has two ammonia molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,9 +6,9 @@ title: Notes
 
 In 1775 the Swede Torbern Bergman gave each pair of substances a number for the strength of its bond. If B holds A more strongly than C does, he said, then B drives C out of its compound with A, and it does so completely [@nernst1904, p. 432]. The rule leaves no room for a half-way house. It also leaves no room for the question *how much B?*
 
-Claude Louis Berthollet put that question in 1801. For him the amounts count as well as the strengths. He had an answer for the reactions that do go to the end. There a product leaves the mixture, as crystals or as a gas, so the way back is closed [@nernst1904, p. 432]. This is the lime kiln with its chimney in Section 5.5. He had no equation for the amounts.
+Claude Louis Berthollet put that question in 1801. For him the amounts count as well as the strengths. He had an answer for the reactions that do go to the end. There a product leaves the mixture, as crystals or as a gas, so the way back is closed [@nernst1904, p. 432]. This is the lime kiln with its chimney in @sec:far-more-of-one. He had no equation for the amounts.
 
-The equation came from two Norwegians, Cato Guldberg and Peter Waage. Their book appeared in 1867 in Christiania, the Oslo of today, with a French title. Hardly anybody noticed it. Jellet in 1873 and van 't Hoff in 1877 found the same law again without knowing of them [@nernst1904, p. 433]. Then Gibbs, Horstmann and van 't Hoff tied it to heat and entropy, and that is the road that Section 5.4 takes.
+The equation came from two Norwegians, Cato Guldberg and Peter Waage. Their book appeared in 1867 in Christiania, the Oslo of today, with a French title. Hardly anybody noticed it. Jellet in 1873 and van 't Hoff in 1877 found the same law again without knowing of them [@nernst1904, p. 433]. Then Gibbs, Horstmann and van 't Hoff tied it to heat and entropy, and that is the road that @sec:far-equation takes.
 
 ## Two rates are not a proof {#sec:far-note-rates}
 
@@ -22,7 +22,7 @@ There is a small thing to find in the same book. Next to the measured amounts of
 
 In 1906 two of the best chemists of Germany did not agree on a number. Walther Nernst had a new formula that predicts an equilibrium from heats. For ammonia it did not give what Fritz Haber had measured. Both went back to work. Nernst had the gas measured under pressure, where there is more ammonia to measure. Haber and Robert Le Rossignol repeated their tests at normal pressure with more care than before, and went on at 30 atm. Haber says that the difference came from a constant for hydrogen in the formula, which had the wrong value at that time [@haber1920, p. 336].
 
-At normal pressure this was a dispute about traces. In the middle of the work, in 1908, Haber took up again a problem that he had given up three years before: ammonia from the air, in an amount that pays. Now he had a $K$ that he could trust, and from it he could compute what each pressure would give. Section 5.6 tells the rest. The numbers of Larson and Dodge there are fifteen years younger.
+At normal pressure this was a dispute about traces. In the middle of the work, in 1908, Haber took up again a problem that he had given up three years before: ammonia from the air, in an amount that pays. Now he had a $K$ that he could trust, and from it he could compute what each pressure would give. @sec:far-cold-far tells the rest. The numbers of Larson and Dodge there are fifteen years younger.
 
 ## Talk about it
 

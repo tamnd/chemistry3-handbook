@@ -4,7 +4,7 @@ Chemistry 3.0 is a handbook of all of chemistry, from the first spoon of salt th
 
 The second promise is pictures. Chemistry happens at a scale that nobody sees, and most of the trouble that learners have comes from there. So every main idea is drawn three times: what you see, what the particles do, and what the symbols say. A school or undergraduate volume has at least one figure for each page as a mean, and roadmap/levels.md says which pages may have none.
 
-The map has 248 volumes and about 99,900 pages of budget on 12 shelves: 25 school volumes from age 5 to 18, 48 undergraduate volumes, 85 graduate volumes and 90 research volumes. The list of all volumes is [roadmap/volumes.md](roadmap/volumes.md). The plan of each volume is in its shelf file.
+The map has 248 volumes and about 100,000 pages of budget on 12 shelves: 25 school volumes from age 5 to 18, 48 undergraduate volumes, 85 graduate volumes and 90 research volumes. The list of all volumes is [roadmap/volumes.md](roadmap/volumes.md). The plan of each volume is in its shelf file.
 
 ## The files of this plan
 
@@ -27,6 +27,9 @@ The map has 248 volumes and about 99,900 pages of budget on 12 shelves: 25 schoo
 | [volumes/F2.md](volumes/F2.md) | The detailed plan of F2, the hands and the habits of the laboratory: 14 chapters, twelve of which can start at once, with one table of hazards for all of them, the two tasks of the milestone, and fifteen decisions for a safety reviewer |
 | [volumes/F3.md](volumes/F3.md) | The detailed plan of F3, the volume on uncertainty: 13 chapters that do not wait for each other, eight shared statements, and the points where P1, P2 and F3 agree |
 | [volumes/F4.md](volumes/F4.md) | The detailed plan of F4, names, formulas and structures: 13 chapters, eleven of which can start at once, with the 60 substances of the milestone and the simulations and the Lean statements after the text |
+| [volumes/O1.md](volumes/O1.md) | The detailed plan of O1, the first course of organic chemistry: 14 chapters, twelve of which can start at once, with the shared tables of numbers, the milestone of 1935 and the simulations and the Lean statements after the text |
+| [volumes/S13.md](volumes/S13.md) | The detailed plan of S13, the first school volume, on atoms and the periodic table: 12 chapters, ten of which can start at once, with home labs for a reader of 14, and the ideas of S10 and S11 explained from zero |
+| [volumes/E1.md](volumes/E1.md) | The detailed plan of E1, one house on one ordinary day: 14 chapters, thirteen of which can start at once, with the ideas that each chapter tells from zero, the products that must never meet and a list of what is not checked |
 | [40-the-chapter.md](40-the-chapter.md) | The chapter standard: the parts of a chapter, the voice, the three views, the forms of the text |
 | [41-experiments.md](41-experiments.md) | Kitchen labs, phone labs, supervised labs, real data labs, the kits |
 | [42-figures-and-code.md](42-figures-and-code.md) | Figures as programs, molecules in 3D, photographs, simulations in Go, the checks on all of them |

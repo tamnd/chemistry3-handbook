@@ -48,7 +48,7 @@ A book that asks "how do you know?" on each page has to answer the question abou
 - A program draws each figure from the same formula or the same data that the text uses.
 - A program counts the atoms and the charges on both sides of each marked equation.
 - The computer programs of the volume have tests, and each one is compared with a result that is known in another way.
-- A sentence on safety or on first aid was read once more by a reader who does only that.
+- Another AI agent, which does only this, read the sentences on safety and on first aid once more. No person with training in safety has read them yet.
 
 Some things are not done yet. No person has read this volume from its first page to its last. No person has done its fourteen home labs, and the readings that the labs print have the word "simulated". No person has yet reviewed the list of the amounts and strengths that the labs may use. If you do a lab, write to us what your clock and your scale said, also when it went wrong. That is evidence, and ours is only a calculation.
 

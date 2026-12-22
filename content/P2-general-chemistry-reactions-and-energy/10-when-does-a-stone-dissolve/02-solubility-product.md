@@ -53,7 +53,7 @@ The map of calcium and carbonate at 25 °C, for calcite. On the curve the produc
 - A point *below* the curve can take more stone. If there is stone, it dissolves until the point reaches the curve or the stone is gone.
 - A point *above* the curve has too much. Stone can form until the point is back on the curve.
 
-One point of the curve is special. If the ions come from the stone and from nowhere else, there are as many of the one as of the other, and the point lies on the diagonal. This is the glass of pure water with a stone in it, if nothing else takes the ions. For calcite both would be $\sqrt{3.3 \times 10^{-9}} = 5.8 \times 10^{-5}$, about 6 mg of stone in a litre. Section 4 comes back to that "if".
+One point of the curve is special. If the ions come from the stone and from nowhere else, there are as many of the one as of the other, and the point lies on the diagonal. This is the glass of pure water with a stone in it, if nothing else takes the ions. For calcite both would be $\sqrt{3.3 \times 10^{-9}} = 5.8 \times 10^{-5}$, about 6 mg of stone in a litre. @sec:sto-pure comes back to that "if".
 
 ## From the product to the grams {#sec:sto-to-grams}
 

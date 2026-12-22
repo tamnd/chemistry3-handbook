@@ -58,6 +58,10 @@ Four moments of one step, with the two pairs in colour. The distances are chosen
 **The count.** In each step the number of electrons is the same before and after, and so is the total charge. An arrow takes a pair from one place and puts it down in another place, and no pair is lost.
 :::
 
+::: lean law:arr-count
+**A computer checked this.** Lean let an arrow do one thing only: it takes electrons from their places and puts them at another place. Then it counted the charge atom by atom, with one half of a shared pair for each of the two atoms. It checked that the sum of these charges is the same after any number of arrows. So if your two sides do not agree, an arrow is missing or wrong. If they do agree, the arrows may still be bad ones, and @sec:arr-mistakes shows how.
+:::
+
 ::: example ex:arr-proton-step
 **Hydroxide and acetic acid.** *Check the step of @fig:arr-proton-step by counting its outer electrons and its charges.*
 

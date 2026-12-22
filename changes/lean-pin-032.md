@@ -1,0 +1,2 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.2.
+- Added: Lean checks the ten derivations of F1 Chapter 7, and Sections 7.2 to 7.6 have a Lean box each.

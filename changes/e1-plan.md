@@ -1,0 +1,1 @@
+- Added: the plan of volume E1, Chemistry of Everyday Things, with fourteen chapters, the ideas that each chapter tells from zero, the products that must never meet, the labs with their limits, and what is not checked.

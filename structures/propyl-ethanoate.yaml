@@ -1,0 +1,15 @@
+id: propyl-ethanoate
+name: propyl ethanoate
+formula: C5H10O2
+charge: 0
+smiles: "CCCOC(C)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.351, 0.071]
+    - [1.485, -0.429]
+    - [0.619, 0.071]
+    - [-0.247, -0.429]
+    - [-1.113, 0.071]
+    - [-1.979, -0.429]
+    - [-1.113, 1.071]

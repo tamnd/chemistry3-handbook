@@ -89,7 +89,7 @@ Three series of hydrogen, computed for empty space. The number beside each name 
 
 How far does the rule reach? It holds for the hydrogen *atom*, from the ultraviolet through the visible to the infrared. (One famous radio line of hydrogen, at 21 cm, has another cause, and the formula does not give it.) It does not hold for the hydrogen molecule, which has thousands of other lines. It does not hold for helium, sodium or any other neutral atom. Something about one electron and one nucleus makes it simple.
 
-A formula is not yet a reason. But look at its shape. Each line is a difference of two terms, and each term has one whole number in it. And you know from Section 5.2 what $1/\lambda$ is. It is an energy, apart from the factor $hc$. What has an energy with a whole number in it, and gives away a difference?
+A formula is not yet a reason. But look at its shape. Each line is a difference of two terms, and each term has one whole number in it. And you know from @sec:light-comes-in-packets what $1/\lambda$ is. It is an energy, apart from the factor $hc$. What has an energy with a whole number in it, and gives away a difference?
 
 ::: check chk:balmers-numbers
 1. Compute the line with $n = 8$ from 364.60 nm. Can you see it?

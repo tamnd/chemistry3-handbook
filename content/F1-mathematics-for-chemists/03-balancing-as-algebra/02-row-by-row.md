@@ -34,7 +34,7 @@ The three moves on the rows of carbon and hydrogen of the propane flame. Red: th
 
 The aim is a table where the first columns have a single 1 and zeros elsewhere. Then each row says what one of the numbers is.
 
-::: derivation der:bal-propane (The propane flame with no guessing) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:bal-propane (The propane flame with no guessing)
 Follow the steps in @fig:bal-row-steps. Write $R_1$, $R_2$, $R_3$ for the rows as they are at that moment.
 
 From (a) to (b): divide $R_1$ by 3, so that it begins with a 1. It becomes $1, 0, \tfrac13, 0$.
@@ -61,6 +61,10 @@ From the atom table to the answer. The red rows are the ones that the step has c
 :::
 
 Nobody has guessed anything here. And we have found more than the equation. @eq:bal-propane-t holds every balanced equation that can be written with these four substances: choose a $t$, and you have one. There are no others, because no move has lost an answer.
+
+::: lean der:bal-propane
+**A computer checked this.** Lean checked @eq:bal-propane-t both ways. Each $t$ gives four numbers that balance the table of the flame, and any four numbers that balance it come from one $t$. If all four are whole, they are a whole multiple of $(-1, -5, 3, 4)$. The atom table went in as it is. That propane burns to carbon dioxide and water, and not to soot, is not a part of the proof.
+:::
 
 All these answers together are called the **kernel** of the table. The word is the same as in @sec:eqp-composition-matrix. For the flame the kernel is a straight line. In @fig:bal-ratio-line you see two of its four directions, the propane and the oxygen.
 

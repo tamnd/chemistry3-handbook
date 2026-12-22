@@ -43,4 +43,4 @@ The answers are $4.5 \times 10^{-19}$ J; three, and two in each, with opposite s
 
 ## Predict
 
-An atom of potassium has 19 electrons. You take one of them away and pay as little energy as you can. From which orbital do you take it: from 1s, from 3p, from 3d or from 4s? Write down your answer and how sure you are, in percent. One of the four is a trap. Section 7.3 comes back to it.
+An atom of potassium has 19 electrons. You take one of them away and pay as little energy as you can. From which orbital do you take it: from 1s, from 3p, from 3d or from 4s? Write down your answer and how sure you are, in percent. One of the four is a trap. @sec:filling-the-rooms comes back to it.

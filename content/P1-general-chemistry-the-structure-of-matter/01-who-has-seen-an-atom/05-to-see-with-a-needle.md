@@ -42,7 +42,7 @@ There they are. Each bright spot is the place of one atom of carbon. They stand 
 We laid a ruler on the file of the picture. The bar of 0.5 nm is 92 picture points long. @fig:ato-brightness shows the brightness along a line that goes through seven spots in a row. The first is at 30 points and the seventh at 305 points. How far apart are the spots?
 
 Seven spots have six steps between them, so one step is $(305 - 30)/6 = 45.8$ points. In nanometres:
-$$ 45.8 \times \frac{0.5\ \text{nm}}{92} = 0.249\ \text{nm}. $$
+$$ \qty{45.8}{} \times \frac{\qty{0.5}{}\ \text{nm}}{92} = \qty{0.249}{}\ \text{nm}. $$
 
 X-rays give 0.2464 nm for the same distance in graphite [@handbookgraphite]. The difference is 1 percent.
 :::
@@ -58,7 +58,7 @@ You can do the same on the paper with a ruler. Take a long row and divide by the
 Is it a trick, that only every second atom shows? It sounds like an excuse. We can test it with the balance, by the method of the last section.
 
 The densest pieces of graphite have 2.23 g/cm³, and the layers are 0.336 nm apart [@handbookgraphite]. One atom of carbon has the room $12.011/(2.23 \times 6.022\times10^{23}) = 8.94\times10^{-24}$ cm³, or 0.00894 nm³. The room is as high as one layer. So on the surface each atom has an area of
-$$ \frac{0.00894\ \text{nm}^3}{0.336\ \text{nm}} = 0.0266\ \text{nm}^2. $$
+$$ \frac{\qty{0.00894}{}\ \text{nm}^3}{\qty{0.336}{}\ \text{nm}} = \qty{0.0266}{}\ \text{nm}^2. $$
 
 Now the picture, with our own 0.249 nm. In a row there is a spot every 0.249 nm. Three neighbours make a triangle with equal sides, so the rows are $0.249 \times \frac{\sqrt3}{2} = 0.216$ nm apart. Each spot has the area $0.249 \times 0.216 = 0.0538$ nm². That is 2.02 times as much. There are two atoms for each bright spot, and one of them stays dark. @fig:ato-two-atoms-for-each-spot has the count as a drawing.
 

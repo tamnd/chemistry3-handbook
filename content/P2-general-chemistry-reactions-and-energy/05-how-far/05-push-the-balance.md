@@ -47,7 +47,7 @@ Pressure and amounts change $Q_\mathrm{r}$. Only the temperature changes $K$. We
 ::: derivation der:far-van-t-hoff (The constant at another temperature)
 Put $\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ$ into @eq:far-gibbs-constant and divide by $RT$:
 $$ \ln K = -\frac{\Delta H^\circ}{R}\,\frac{1}{T} + \frac{\Delta S^\circ}{R}. $$ {#eq:far-line}
-Take $\Delta H^\circ$ and $\Delta S^\circ$ as constant, as in Section 4.6. Then $\ln K$ against $1/T$ is a straight line with the slope $-\Delta H^\circ/R$. Write it down for two temperatures and subtract. The entropy drops out:
+Take $\Delta H^\circ$ and $\Delta S^\circ$ as constant, as in @sec:why-turning-point. Then $\ln K$ against $1/T$ is a straight line with the slope $-\Delta H^\circ/R$. Write it down for two temperatures and subtract. The entropy drops out:
 $$ \ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right). $$ {#eq:far-van-t-hoff}
 :::
 

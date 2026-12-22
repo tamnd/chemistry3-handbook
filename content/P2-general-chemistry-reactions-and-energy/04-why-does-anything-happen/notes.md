@@ -10,7 +10,7 @@ The count came twelve years later. In 1877 Ludwig Boltzmann tied entropy to prob
 
 ## The principle that was nearly right {#sec:why-note-berthelot}
 
-In 1879 Marcellin Berthelot published two thick volumes on heat in chemistry. One of his three principles says that a chemical change without energy from outside goes toward the substances that give out the most heat [@berthelot1879, volume 1, page XXIX]. You know this rule. It is the first guess that everybody makes, and Section 4.1 broke it with an ice cube.
+In 1879 Marcellin Berthelot published two thick volumes on heat in chemistry. One of his three principles says that a chemical change without energy from outside goes toward the substances that give out the most heat [@berthelot1879, volume 1, page XXIX]. You know this rule. It is the first guess that everybody makes, and @sec:why-downhill broke it with an ice cube.
 
 Berthelot knew the cases that did not fit. He wrote about cold mixtures, and about glowing carbon that turns carbon dioxide into carbon monoxide. That reaction is easy to carry out, he says, and it takes in about 21 kilocalories, counted for 28 g of the product [@berthelot1879, volume 2, page 452]. The table of today gives 20.6. To save the principle he said that the heat of the surroundings takes the carbon dioxide apart first, and that chemistry does the second step with the oxygen. Each exception got a story of its own.
 
@@ -36,5 +36,5 @@ Something to show a friend: throw ten coins, note the number of heads, and do it
 
 ## Where to read more
 
-- Rainer Feistel and Wolfgang Wagner compare in Section 3 of their paper the ways in which the entropy that ice keeps was counted and measured [@feistel2006]. You can follow it with Section 4.4. The paper is free to read at NIST.
+- Rainer Feistel and Wolfgang Wagner compare in Section 3 of their paper the ways in which the entropy that ice keeps was counted and measured [@feistel2006]. You can follow it with @sec:why-ice-keeps. The paper is free to read at NIST.
 - The memoir of Clausius is old and still clear. On pages 357 and 358 he lists what a body has, and on page 365 he states the two laws [@clausius1867].

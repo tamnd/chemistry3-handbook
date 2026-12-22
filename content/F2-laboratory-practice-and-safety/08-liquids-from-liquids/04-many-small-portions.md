@@ -56,7 +56,7 @@ $$ \frac{(m - x)/V}{x/W} = K, \qquad\text{so}\qquad \frac{x}{m} = \frac{1}{1 + K
 
 If the solvent is cut into $n$ equal portions, each one has the volume $V/n$, and each one leaves the same share of what it found.
 
-::: law law:dis-many-portions (What an extraction leaves) {evidence=xp:dis-partage lean="none: one division, and then a product of equal factors"}
+::: law law:dis-many-portions (What an extraction leaves) {evidence=xp:dis-partage}
 A substance is taken out of the volume $W$ of water with the volume $V$ of a solvent in $n$ equal portions, and its ratio $K$ is the same in each step. Then the share that stays in the water is
 $$ \left( 1 + \frac{KV}{nW} \right)^{-n} $$ {#eq:dis-many-portions}
 of what was in it at the start.
@@ -83,6 +83,10 @@ How near was your number? The factor of the prediction is 1.85. The four funnels
 ## Where it stops {#sec:dis-where-it-stops}
 
 If three are better than one, are thirty better than three? They are, and @fig:dis-limit shows by how little. Two parts save much. From five to ten parts the rest only goes from 11.5 to 9.2 percent, and for this somebody has to shake ten times and wait ten times. With endless parts there would still be 6.7 percent in the water. That is $e^{-2.7}$, and no skill gets below it with 90 mL.
+
+::: lean law:dis-many-portions
+**A computer checked this.** Lean checked @eq:dis-many-portions, and three things about it for each $K$, $V$ and $W$ above zero. One portion more, with the same solvent, always leaves less. What stays is always more than the share $e^{-KV/W}$. And with more and more portions it comes as near to this floor as you like. Three things went in as they are: $K$ is the same in each step, the layers come to rest each time, and the two liquids keep their volumes. Real layers dissolve a little in each other, and no proof sees that.
+:::
 
 ::: figure fig:dis-limit {fig=f2-08-limit-of-portions width=0.8 interactive=once-or-thrice}
 What stays in the water when 90 mL of solvent are used in equal parts, with $K = 3$ and 100 mL of water.
