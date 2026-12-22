@@ -1,1 +1,0 @@
-- Added: P2, Chapter 9: sixteen figures for the pages that had none.

@@ -1,1 +1,0 @@
-- Fixed: two figures of P2 Chapter 9. The two short bars of the buffer are no longer hidden by a dot, and the carbon dioxide that has left the blood has the word "gone".
