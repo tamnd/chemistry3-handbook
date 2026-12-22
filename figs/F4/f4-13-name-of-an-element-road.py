@@ -4,15 +4,15 @@ from _f4_world import COUNT, MARK, STRUT, page, tint
 
 from chb.figlib import FULL, figure
 
-STEPS = (("a claim", ("some atoms", "were made"), "2003, 2004"), ("a check", ("two unions read", "all the papers"), "December 2015"),
+STEPS = (("a claim", ("some atoms", "were made"), "2003, 2004"), ("a check", ("two unions", "read the papers"), "December 2015"),
          ("a proposal", ("the discoverers", "choose a name"), "June 2016"), ("a discussion", ("everybody can", "object"), "five months"),
-         ("a decision", ("IUPAC fixes name", "and symbol"), "28 November 2016"))
+         ("a decision", ("IUPAC fixes", "the name"), "28 November 2016"))
 
 
 @figure("f4-13-name-of-an-element-road", size=(FULL, 1.6), aspect="auto", kind="map",
-        alt="Five steps from left to right. A claim: some atoms were made, 2003 and 2004. A check: two unions read all the papers, "
+        alt="Five steps from left to right. A claim: some atoms were made, 2003 and 2004. A check: two unions read the papers, "
             "December 2015. A proposal: the discoverers choose a name, June 2016. A discussion: everybody can object, five months. A "
-            "decision: IUPAC fixes name and symbol, 28 November 2016.")
+            "decision: IUPAC fixes the name, 28 November 2016.")
 def name_of_an_element_road(c):
     page(c, FULL, 1.6)
     w, gap = 2.32, 0.42

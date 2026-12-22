@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f4-13-number-roots from figs/F4/f4-13-number-roots.py, function number_roots; fig:wor-roots -->
-<metadata id="m3-figure">{"name": "f4-13-number-roots", "source": "figs/F4/f4-13-number-roots.py", "function": "number_roots", "labels": ["fig:wor-roots"], "sha256": "a4a04412eac308de425fb73fb1c0d4bd969410788f7a8b55a0dc178e3462fe56", "kind": "drawing", "alt": "Ten digits and their roots: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex, 7 sept, 8 oct, 9 enn. Below, element 117: un, un, sept and the ending ium make ununseptium, symbol Uus."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-number-roots", "source": "figs/F4/f4-13-number-roots.py", "function": "number_roots", "labels": ["fig:wor-roots"], "sha256": "d141251f06127732021e5573943be6f37bf7137fcc1dadd3aecd4473684b63a0", "kind": "drawing", "alt": "Ten digits and their roots: 0 nil, 1 un, 2 bi, 3 tri, 4 quad, 5 pent, 6 hex, 7 sept, 8 oct, 9 enn. Below, element 117: un, un, sept and the ending ium make ununseptium, symbol Uus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -242,13 +242,13 @@
 <use xlink:href="#glyph-0-26" x="350.489" y="21.605"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="7.014" y="88.761"/>
-<use xlink:href="#glyph-0-2" x="11.013" y="88.761"/>
-<use xlink:href="#glyph-0-16" x="13.374" y="88.761"/>
-<use xlink:href="#glyph-0-27" x="17.373" y="88.761"/>
-<use xlink:href="#glyph-0-16" x="24.439" y="88.761"/>
-<use xlink:href="#glyph-0-0" x="28.438" y="88.761"/>
-<use xlink:href="#glyph-0-8" x="33.286" y="88.761"/>
+<use xlink:href="#glyph-0-16" x="7.014" y="91.165"/>
+<use xlink:href="#glyph-0-2" x="11.013" y="91.165"/>
+<use xlink:href="#glyph-0-16" x="13.374" y="91.165"/>
+<use xlink:href="#glyph-0-27" x="17.373" y="91.165"/>
+<use xlink:href="#glyph-0-16" x="24.439" y="91.165"/>
+<use xlink:href="#glyph-0-0" x="28.438" y="91.165"/>
+<use xlink:href="#glyph-0-8" x="33.286" y="91.165"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-5" x="70.974" y="75.909"/>

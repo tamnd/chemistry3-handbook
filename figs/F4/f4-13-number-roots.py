@@ -15,7 +15,7 @@ def number_roots(c):
         x = 0.1 + d * 1.327
         tag(c, x, 4.0, root, 1.24, MARK if str(d) in "117" else None)
         c.text((x + 0.62, 4.98), str(d), color=COUNT)
-    c.text((0.1, 2.45), STRUT + "element", pos="right", gap=0)
+    c.text((0.1, 2.36), STRUT + "element", pos="right", gap=0)
     for i, d in enumerate("117"):
         c.text((2.55 + 1.4 * i, 2.95), d, color=COUNT)
     word(c, 1.85, 2.05, [("un", 1.4, MARK, "u"), ("un", 1.4, MARK, "u"), ("sept", 1.4, MARK, "s"), ("ium", 1.2, None, "ending")])

@@ -10,8 +10,8 @@ Take the first two words of the opening, paracetamol and acetaminophen. They sou
 Two names cut out of one chemical name. The letters that stay are in colour.
 :::
 
-::: example ex:wor-paracetamol
-**One word, cut twice.** *Around 1955 chemists called the substance* para-acetylaminophenol. *Find both medicine names in this word.*
+::: example ex:wor-paracetamol (One word, cut twice)
+*Around 1955 chemists called the substance* para-acetylaminophenol. *Find both medicine names in this word.*
 
 *Solution.* Write it in pieces: *para - acetyl - amino - phenol*. Take *par* from the first piece, *acet* from the second, *am* from the third and *ol* from the last. This makes *par-acet-am-ol*.
 
@@ -38,11 +38,11 @@ The *systematic name* says what is inside. It is too long for a label and too lo
 
 Between the two stands the public name. Since 1953 the World Health Organization has chosen one for each new medicine [@wikipediainn2026].
 
-::: definition def:wor-inn
-**The public name of a medicine.** A [nonproprietary name]{.idx} is the name of the substance that makes a medicine work. It belongs to nobody, so every company, doctor and patient may use it. When the World Health Organization has chosen it, it is an [international nonproprietary name]{.idx}, in short INN.
+::: definition def:wor-inn (The public name of a medicine) {lean="none: a definition of a kind of word"}
+A **nonproprietary name** is the name of the substance that makes a medicine work. It belongs to nobody, so every company, doctor and patient may use it. When the World Health Organization has chosen it, it is an [international nonproprietary name]{.idx}, in short INN.
 :::
 
-*Paracetamol* is an INN. *Acetaminophen* is a public name too, but of another office, the one of the United States. Canada and Japan use it as well [@wikipediaparacetamol2026]. The two names are older than the habit of asking each other first. For most medicines the lists agree now.
+*Paracetamol* is an INN. *Acetaminophen* is a public name too, but of another office, the one of the United States. Canada and Japan use it as well [@wikipediaparacetamol2026]. The two names are older than the habit of asking each other first. In those years a public name was often cut from the chemical name, as here. The names of new medicines are chosen together now, so that the lists agree as far as possible [@wikipediadrugnames2026].
 
 You can see the difference in print. In English a public name begins with a small letter and a brand with a capital [@wikipediadrugnames2026]. @fig:wor-package shows where to look on a package.
 
@@ -50,7 +50,7 @@ You can see the difference in print. In English a public name begins with a smal
 Two packages with invented brands. The large word is the brand. The word that matters is the smaller one next to the milligrams.
 :::
 
-The World Health Organization chooses names that are easy to say and to write in many languages. That is why the spelling is simple (@fig:wor-spelling): *f* and not *ph*, *t* and not *th*, *e* and not *ae* or *oe*, *i* and not *y* [@wikipediainn2026]. If you write *amfetamine* or *sulfa-*, you follow this rule.
+The World Health Organization chooses names that are easy to say and to write in many languages. That is why the spelling is simple (@fig:wor-spelling): *f* and not *ph*, *t* and not *th*, *e* and not *ae* or *oe*, *i* and not *y* [@wikipediainn2026]. So the older *oestradiol* is *estradiol* in the list, and *acyclovir* is *aciclovir*.
 
 ::: figure fig:wor-spelling {fig=f4-13-spelling-inn width=0.8}
 Sounds that are written in one way only. The words on the left are older English spellings.
@@ -58,22 +58,22 @@ Sounds that are written in one way only. The words on the left are older English
 
 ## The end of the word {#sec:wor-stem}
 
-Now read these four words aloud: atenolol, propranolol, bisoprolol, metoprolol. You hear it at once.
+Now read these words aloud: atenolol, propranolol, metoprolol. You hear it at once.
 
-::: definition def:wor-stem
-**The stem of a medicine's name.** A [stem]{.idx} is a piece of a public name that all medicines of one family share. It mostly stands at the end. It says how the medicine works in the body, or which kind of structure it has.
+::: definition def:wor-stem (The stem of a medicine's name) {lean="none: a definition of a kind of word"}
+A [stem]{.idx} is a piece of a public name that all medicines of one family share. It mostly stands at the end. It says how the medicine works in the body, or which kind of structure it has.
 :::
 
 The stem *-olol* belongs to a family of heart medicines, the beta blockers. @fig:wor-stems has seven more.
 
 ::: figure fig:wor-stems {fig=f4-13-stem-table width=1 interactive=stem-reader}
-Eight stems with one medicine each [@wikipediainn2026; @wikipediadrugnames2026]. In the moving figure you choose a medicine, and its ending lights up.
+Eight stems with one medicine each [@wikipediainn2026; @wikipediadrugnames2026]. In the moving figure you choose a medicine and move the cut until a stem stands behind it.
 :::
 
 The World Health Organization publishes the complete book of stems. We have not read it. These eight come from two articles that quote it.
 
-::: example ex:wor-stems
-**Two kinds of endings.** *Menthol and atenolol both end in* -ol. *Does the ending say the same in both? And what are captopril, losartan, simvastatin and procaine?*
+::: example ex:wor-stems (Two kinds of endings)
+*Menthol and atenolol both end in* -ol. *Does the ending say the same in both? And what are captopril, losartan, simvastatin and procaine?*
 
 *Solution.* In *menthol* the ending is the *-ol* of Chapter 9: the molecule has a group $\ce{-OH}$ on a carbon atom. In *atenolol* you must cut two letters earlier, at *-olol*. This is a stem, and it says "beta blocker".
 
@@ -95,7 +95,7 @@ A company may not put a stem into a brand when it does not belong there. A brand
 Endings that rhyme have a price. Look at @fig:wor-look-alike, quickly, and then look away. Which of the two words was on the left?
 
 ::: figure fig:wor-look-alike {fig=f4-13-look-alike width=0.8}
-Two medicines, and the only difference in their names is two letters. In the lower line the names are printed as some hospitals do it, with capitals in the part that differs.
+Two medicines, and the only difference in their names is two letters. In the lower line the part that differs is in capitals, as some lists print it to prevent a mix-up.
 :::
 
 This is more than a puzzle. In the United States one of every four medication errors that were reported was a mix-up of two names. So wrote Bruce Lambert and his co-authors in 1999. They took 1,127 pairs of names that people had confused, and 1,127 other pairs. A computer measured in 22 ways how alike the two names of each pair were. By every one of the 22 measures the confused pairs were more alike [@lambert1999]. (We read the abstract only.)
@@ -104,18 +104,24 @@ That is worth knowing also outside a hospital. You met the same trouble in Chapt
 
 ## One substance, twice {#sec:wor-double}
 
-Back to the traveller with her three packages. The numbers in the next example come from a real label for the tablets and from an invented one for the cold remedy.
+Back to the traveller with her three packages. The tablets have two shapes, two colours of paper and two words. In @fig:wor-three-views you see what the words hide.
 
-::: example ex:wor-two-packages
-**Adding over two packages.** *The label of the tablets says: 500 mg of acetaminophen in each, not more than 6 tablets in 24 hours, unless directed by a doctor* [@dailymedacetaminophen2024]. *An invented cold remedy has 325 mg of APAP in each tablet, and its label allows 8 tablets a day. A person thinks that these are two different medicines and takes the most that each label allows. How much is it?*
+::: figure fig:wor-three-views {fig=f4-13-three-views-tablet width=1}
+Two tablets in three views. The shape and the word are chosen by a company. The molecule is the same on both sides of the line. (A real tablet also holds other substances that keep it together.)
+:::
+
+The numbers in the next example come from a real label for the tablets and from an invented one for the cold remedy.
+
+::: example ex:wor-two-packages (Adding over two packages)
+*The label of the tablets says: 500 mg of acetaminophen in each, not more than 6 tablets in 24 hours, unless directed by a doctor* [@dailymedacetaminophen2024]. *An invented cold remedy has 325 mg of APAP in each tablet, and its label allows 8 tablets a day. A person thinks that these are two different medicines and takes the most that each label allows. How much is it?*
 
 *Solution.* From the tablets: $6 \times 500 = 3{,}000$ mg. From the cold remedy: $8 \times 325 = 2{,}600$ mg. Together: $3{,}000 + 2{,}600 = 5{,}600$ mg.
 
-*Check.* The label of the tablets warns that severe damage to the liver may occur above 4,000 mg in 24 hours. Each package alone stays below this number, and the two together are 1,600 mg above it. In @fig:wor-double-dose you see it as bars.
+*Check.* The label of the tablets warns that severe damage to the liver may occur above 4,000 mg in 24 hours. Each package by itself stays below this number, and the two together are 1,600 mg above it. In @fig:wor-double-dose you see it as bars.
 :::
 
 ::: figure fig:wor-double-dose {fig=f4-13-double-dose width=0.8}
-Each bar alone stays under the line. The line is the amount in the warning on the label [@dailymedacetaminophen2024]. Nobody should come near it, and this is why the label itself stops at 3,000 mg.
+Each of the first two bars stays under the line. The line is the amount in the warning on the label [@dailymedacetaminophen2024]. Nobody should come near it, and this is why the label itself stops at 3,000 mg.
 :::
 
 Does this happen to real people? Michael Wolf and his co-authors gave packages to 500 adults in Chicago and Atlanta and asked them to show how they would take the medicines in one day. When there were two products with acetaminophen, 45.6 % of the people showed a day with too much [@wolf2012]. They did nothing foolish. They saw two different packages and thought of two different things.

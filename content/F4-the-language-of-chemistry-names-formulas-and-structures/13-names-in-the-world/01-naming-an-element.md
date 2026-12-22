@@ -34,24 +34,24 @@ The ending for a new element by its column, after the rule of 2016. Older names 
 
 For thirteen years element 113 was known and had no name of its own. How do you print a table with it?
 
-You could write the number, and most scientists did just that. They said "element 117" when they spoke [@wikipediatennessine2026]. For a table and for the index of a book, IUPAC made something else in 1978: a name that is only the number, spelled out. Each digit has a root (@fig:wor-roots).
+You could write the number, and most scientists did that. They said "element 117" when they spoke [@wikipediatennessine2026]. For a table and for the index of a book, IUPAC made something else in 1978: a name that is only the number, spelled out. Each digit has a root (@fig:wor-roots).
 
 ::: figure fig:wor-roots {fig=f4-13-number-roots width=1 interactive=temporary-name-maker}
 Ten roots for ten digits, and how 117 is built from them. In the moving figure you choose the three digits yourself.
 :::
 
-::: definition def:wor-temporary-names
-**The temporary name of an element.** Take the digits of its atomic number from left to right. Write the root for each digit, and put *-ium* at the end. The symbol is made of the first letters of the three roots, with a capital in front.
+::: definition def:wor-temporary-names (The temporary name of an element) {lean="none: a rule for making words, with nothing to prove"}
+Take the digits of its atomic number from left to right. Write the root for each digit, and put *-ium* at the end. The symbol is made of the first letters of the three roots, with a capital in front.
 
 An *n* is left out where three would stand together: *enn* and *nil* make *ennil*. An *i* is left out where two would meet: *bi* and *ium* make *bium*, and *tri* and *ium* make *trium* [@wikipediatemporary2026].
 :::
 
 The roots come from Latin and from Greek, mixed. This looks untidy, and there is a reason for it. In pure Latin, six and seven would be *sex* and *sept*, and both begin with *s*. In pure Greek, six and seven are *hex* and *hept*. The mixture gives ten roots with ten different first letters, and so the symbol can never mean two numbers.
 
-Such a name is called a [systematic element name]{.idx}. It is the only name of an element that you can work out without a book.
+Such a name is called a **systematic element name**. It is the only name of an element that you can work out without a book.
 
-::: example ex:wor-element-119
-**An element that nobody has made.** *What will stand in the box of element 119 on the day when somebody finds it? What did elements 117 and 118 have in their boxes before 2016?*
+::: example ex:wor-element-119 (An element that nobody has made)
+*What will stand in the box of element 119 on the day when somebody finds it? What did elements 117 and 118 have in their boxes before 2016?*
 
 *Solution.* The digits of 119 are 1, 1 and 9, with the roots *un*, *un* and *enn*. With the ending this makes *un-un-enn-ium*: ununennium, with the symbol Uue.
 
@@ -87,6 +87,6 @@ What does the map leave out? There is no mark in Africa and none in South Americ
 ::: check chk:naming
 1. Give the temporary name and the symbol of element 120.
 2. Which element has the symbol Ubt?
-3. Somebody finds element 119 tomorrow and wants to call it *vietnamine*. Element 119 would stand in column 1. What would IUPAC say about the ending?
+3. Somebody finds element 119 tomorrow and proposes the name *vietnamine*. Element 119 would stand in column 1. What would IUPAC say about the ending?
 4. Name one element for each: a place, a person, a colour, a planet.
 :::

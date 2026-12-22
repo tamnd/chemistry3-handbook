@@ -967,12 +967,12 @@
     en: nonproprietary name
   forms:
     en: [nonproprietary names]
-  home: F4/13-names-in-the-world
+  home: F4/13-names-in-the-world/02-names-of-medicines
   prerequisites: [trivial-name]
 - id: systematic-element-name
   term:
     en: systematic element name
   forms:
     en: [systematic element names]
-  home: F4/13-names-in-the-world
+  home: F4/13-names-in-the-world/01-naming-an-element
   prerequisites: [proton-number]

@@ -47,7 +47,7 @@ assert len({temporary(z)[0] for z in range(101, 1000)}) == len({temporary(z)[1] 
 # stem, what the family does, one medicine
 STEMS = (("olol", "beta blocker, for the heart", "atenolol"), ("pril", "lowers the blood pressure", "captopril"),
          ("sartan", "lowers it in another way", "losartan"), ("vastatin", "lowers cholesterol", "simvastatin"),
-         ("prazole", "less acid in the stomach", "omeprazole"), ("cillin", "kills bacteria", "amoxicillin"),
+         ("prazole", "less acid in the stomach", "omeprazole"), ("cillin", "antibiotic, against bacteria", "amoxicillin"),
          ("vir", "acts against a virus", "aciclovir"), ("caine", "makes one place numb", "procaine"))
 assert all(m.endswith(s) for s, _, m in STEMS)
 

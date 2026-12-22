@@ -15,6 +15,6 @@ HUE = {**dict.fromkeys(range(1, 17), PLUS), 17: COUNT, 18: MINUS}
 def endings_by_group(c):
     ptable(c, colours={s: pale(HUE[group(s) or 3], 0.82) for s in el.SYMBOLS})
     x, y = cell("Ti")
-    c.text((x + 3.0, -1.0), "columns 1 to 16: \\emph{-ium}", color=PLUS)
-    c.text((x + 3.0, -1.95), "column 17: \\emph{-ine}", color=COUNT)
-    c.text((x + 3.0, -2.9), "column 18: \\emph{-on}", color=MINUS)
+    c.text((x + 3.0, -0.5), "columns 1 to 16: \\emph{-ium}", color=PLUS)
+    c.text((x + 3.0, -1.3), "column 17: \\emph{-ine}", color=COUNT)
+    c.text((x + 3.0, -2.1), "column 18: \\emph{-on}", color=MINUS)

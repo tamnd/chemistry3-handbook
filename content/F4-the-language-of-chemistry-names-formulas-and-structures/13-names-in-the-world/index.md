@@ -3,16 +3,16 @@ title: Names in the World
 ---
 
 ::: figure fig:wor-opening {fig=f4-13-opening-four-packages width=1}
-Three packages from a journey and a bottle from a laboratory. The brands are invented. In the middle is the molecule that all four words mean.
+Three packages from two cities and a bottle from a laboratory. The brands are invented. In the middle is the molecule that all four words mean.
 :::
 
 A traveller has a headache. In London she buys a packet with the word *paracetamol*. Two weeks later, in Chicago, her head hurts again, and the pharmacist sells her *acetaminophen*. Then she catches a cold. The label of the cold remedy lists three things, and one of them is *APAP*.
 
-That evening she counts the words on her three packages. Paracetamol, acetaminophen, APAP: three medicines, she thinks, for three troubles. How many are there really?
+That evening she counts the words on her three packages. Paracetamol, acetaminophen, APAP: three medicines, she thinks, for three troubles. How many are there?
 
 There is one. @fig:wor-opening has its drawing in the middle. If she takes the second packet and the cold remedy on the same day, she takes the same substance twice. A label from the United States warns of this in plain words. It says that too much acetaminophen in one day can badly hurt the liver, and that it must not be taken with any other drug that contains it [@dailymedacetaminophen2024].
 
-In Chapter 1 a spoon of white powder had twelve names, and that was mostly a nuisance. You have learned a lot of rules since then. With them you can give one name to one salt, one complex or one carbon compound, so that everybody who knows the rules finds the same structure. But look at the packages again. Nobody writes *N*-(4-hydroxyphenyl)acetamide on a packet for a headache, although it is the only one of the four names that tells you what is inside.
+In Chapter 1 a spoon of white powder had twelve names, and that was mostly a nuisance. You have learned many rules since then. With them you can give one name to one salt, one complex or one carbon compound, so that everybody who knows the rules finds the same structure. But look at the packages again. Nobody writes *N*-(4-hydroxyphenyl)acetamide on a packet for a headache, although it is the only one of the four names that tells you what is inside.
 
 So this last chapter goes outside, with everything that you have learned. It looks at names that are chosen and not built: for a new element, for a medicine, for a powder in a biscuit, for a plastic cup. Somebody chose each of them, and for a purpose. The chapter also shows how to find a substance when you cannot read the language on the label. At the end sixty substances are waiting for you, and they will show how far you have come in this volume.
 
