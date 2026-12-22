@@ -36,3 +36,29 @@ No two electrons in an atom share all four numbers. So one orbital holds two ele
 - The share of the dots of 1s within the distance $r = x\,a_0$ is $1 - \mathrm{e}^{-2x}(1 + 2x + 2x^2)$.
 
 **What stays open.** We know the places for the electrons, and we do not know the prices. In hydrogen 2s and 2p cost the same. In all other atoms they do not, and this small difference gives the periodic table its shape. Chapter 7 measures the prices.
+
+## Symbols
+
+| Symbol | Meaning and unit | Where |
+| ------------ | -------------------------------------------- | ------------ |
+| $\lambda$ | wavelength of a moving thing, m or pm | @eq:orb-de-broglie |
+| $L$ | length of the room, nm | @mod:orb-box |
+| $j$ | number of half waves in the room | @eq:orb-half-waves |
+| $E_j$ | levels of an electron in a room, J or eV | @eq:orb-box |
+| $\psi$ | the wave of the electron, also called the orbital | @sec:orb-the-wave-and-its-square |
+| $\psi^2$ | density of the dots, 1/pm³ | @def:orb-density |
+| $r$ | distance from the nucleus, pm | @eq:orb-one-s |
+| $a_0$ | the Bohr radius, 53 pm | @eq:orb-one-s |
+| $n$, $\ell$, $m_\ell$ | the three numbers of an orbital | @sec:orb-three-numbers |
+| $m_s$ | the number of the spin, $+\tfrac12$ or $-\tfrac12$ | @sec:orb-the-spin |
+
+## Six questions for tomorrow
+
+Close the book, and answer them tomorrow. If one does not come, go to the section in brackets.
+
+1. One electron makes one dot. Where do the stripes come from? (@sec:orb-one-dot)
+2. Why does a thrown ball make no stripes? (@sec:orb-why-a-ball)
+3. The nucleus pulls the electron. Why does the electron not fall in? (@sec:orb-why-no-collapse)
+4. The dots are densest at the nucleus, and still the most common distance is 53 pm. How do both fit together? (@sec:orb-dots-in-a-shell)
+5. What do the numbers in the name 3p say about the wave? (@sec:orb-three-numbers)
+6. How many electrons find a place in the level $n = 3$, and which rule gives the number? (@sec:orb-two-in-one)
