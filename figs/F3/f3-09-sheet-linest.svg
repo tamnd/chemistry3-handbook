@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.15pt" height="71.74pt" viewBox="0 0 342.15 71.74">
 <!-- figure f3-09-sheet-linest from figs/F3/f3-09-sheet-linest.py, function sheet; fig:fit-sheet-linest -->
-<metadata id="m3-figure">{"name": "f3-09-sheet-linest", "source": "figs/F3/f3-09-sheet-linest.py", "function": "sheet", "labels": ["fig:fit-sheet-linest"], "sha256": "a3fd10661c16eee5e4d9e447569870bf4857c605267fa7f97ecd685cadb10bff", "kind": "drawing", "alt": "A piece of a spreadsheet. Columns A and B hold the five pairs of milligrams and seconds. Columns D and E hold the block of five rows from LINEST: 1.448 and -7.7, 0.079 and 8.1, 0.991 and 7.9, then the number 334 and 3, then two sums of squares. Names stand beside the block."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-sheet-linest", "source": "figs/F3/f3-09-sheet-linest.py", "function": "sheet", "labels": ["fig:fit-sheet-linest"], "sha256": "7aff20d1c6562126eb934d84d6b91cb54995699d29d6623d2a6a0334d5991f3d", "kind": "drawing", "alt": "A piece of a spreadsheet. Columns A and B hold the five pairs of milligrams and seconds. Columns D and E hold the block of five rows from LINEST: 1.448 and -7.7, 0.079 and 8.1, 0.991 and 7.9, then the number 334 and 3, then two sums of squares. Names stand beside the block."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

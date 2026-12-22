@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.98pt" height="158.67pt" viewBox="0 0 303.98 158.67">
 <!-- figure f3-09-clock-points from figs/F3/f3-09-clock-points.py, function clock_points; fig:fit-clock-points -->
-<metadata id="m3-figure">{"name": "f3-09-clock-points", "source": "figs/F3/f3-09-clock-points.py", "function": "clock_points", "labels": ["fig:fit-clock-points"], "sha256": "de5dad3cffbc9798d7515aea7e5be7cb4c80798f409d5910b83dad85c11d33a4", "kind": "graph", "alt": "A graph of the time until the mixture turns blue, from 0 to 250 seconds, against the vitamin C in it, from 0 to 180 milligrams. Five filled dots rise from 46 seconds at 42 milligrams to 227 seconds at 167. Two small rings at each amount show the two runs. They are close together on the left and 33 seconds apart on the right."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-clock-points", "source": "figs/F3/f3-09-clock-points.py", "function": "clock_points", "labels": ["fig:fit-clock-points"], "sha256": "cf7be9fe84425714db55c3fe1da1816dffa6f0cdb8b54509cb849422aad1403c", "kind": "graph", "alt": "A graph of the time until the mixture turns blue, from 0 to 250 seconds, against the vitamin C in it, from 0 to 180 milligrams. Five filled dots rise from 46 seconds at 42 milligrams to 227 seconds at 167. Two small rings at each amount show the two runs. They are close together on the left and 33 seconds apart on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

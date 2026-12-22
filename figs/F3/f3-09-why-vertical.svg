@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.64pt" height="144.68pt" viewBox="0 0 300.64 144.68">
 <!-- figure f3-09-why-vertical from figs/F3/f3-09-why-vertical.py, function why_vertical; fig:fit-why-vertical -->
-<metadata id="m3-figure">{"name": "f3-09-why-vertical", "source": "figs/F3/f3-09-why-vertical.py", "function": "why_vertical", "labels": ["fig:fit-why-vertical"], "sha256": "68beaf8db7f2ce2931b0da88a0e29a443f9062ea8827eb604dffafd4eedd194f", "kind": "graph", "alt": "One line and one point above it, drawn on two graphs of the same width. On the left graph the time axis is tall, on the right it is half as tall. The vertical distance ends at the same place of the line in both. The shortest way over the paper ends farther to the right in the tall graph than in the flat one."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-why-vertical", "source": "figs/F3/f3-09-why-vertical.py", "function": "why_vertical", "labels": ["fig:fit-why-vertical"], "sha256": "c5086328f0a38da901eb3505c9c6c66c06ba8265dfb8bad8d3042afc681d5747", "kind": "graph", "alt": "One line and one point above it, drawn on two graphs of the same width. On the left graph the time axis is tall, on the right it is half as tall. The vertical distance ends at the same place of the line in both. The shortest way over the paper ends farther to the right in the tall graph than in the flat one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

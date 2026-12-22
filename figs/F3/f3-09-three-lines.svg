@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="174.42pt" viewBox="0 0 377.67 174.42">
 <!-- figure f3-09-three-lines from figs/F3/f3-09-three-lines.py, function three_lines; fig:fit-three-lines -->
-<metadata id="m3-figure">{"name": "f3-09-three-lines", "source": "figs/F3/f3-09-three-lines.py", "function": "three_lines", "labels": ["fig:fit-three-lines"], "sha256": "9d10497fc47408a0c3f767661f8f1180ec6b51c50be4b99f9dba14d59cb81ca6", "kind": "graph", "alt": "The same five points three times, each time with another rising line, and below each graph the distances of the points from the line, enlarged. (a) The line meets the first and the last point; the distances are 0, 6, 15, 15 and 0, all upwards. (b) The line starts at zero; the first two and the last point lie below it, the first by 13. (c) The line runs between the points, and no distance is more than 8."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-three-lines", "source": "figs/F3/f3-09-three-lines.py", "function": "three_lines", "labels": ["fig:fit-three-lines"], "sha256": "ae5fe0ad87faa5d692f4b47188b7e17610ae1a800738aa3a065316556622343d", "kind": "graph", "alt": "The same five points three times, each time with another rising line, and below each graph the distances of the points from the line, enlarged. (a) The line meets the first and the last point; the distances are 0, 6, 15, 15 and 0, all upwards. (b) The line starts at zero; the first two and the last point lie below it, the first by 13. (c) The line runs between the points, and no distance is more than 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

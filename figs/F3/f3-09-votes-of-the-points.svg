@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.17pt" height="146.55pt" viewBox="0 0 302.17 146.55">
 <!-- figure f3-09-votes-of-the-points from figs/F3/f3-09-votes-of-the-points.py, function votes; fig:fit-votes-of-the-points -->
-<metadata id="m3-figure">{"name": "f3-09-votes-of-the-points", "source": "figs/F3/f3-09-votes-of-the-points.py", "function": "votes", "labels": ["fig:fit-votes-of-the-points"], "sha256": "804fe04095889698a70114ed09eec5828b470c0faa594fde253bce6e68bacd19", "kind": "graph", "alt": "A level beam on a knife edge at 91.8, with five points at 42, 56, 83, 111 and 167. An arrow at each point shows what one second more at this point does to the slope: long arrows down at 42 and 56, a tiny one down at 83, a short one up at 111 and the longest one up at 167."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-votes-of-the-points", "source": "figs/F3/f3-09-votes-of-the-points.py", "function": "votes", "labels": ["fig:fit-votes-of-the-points"], "sha256": "d5a71eec599513c7426e1ebbc6aa472dca73d3b154b33e8021ccca91307e384c", "kind": "graph", "alt": "A level beam on a knife edge at 91.8, with five points at 42, 56, 83, 111 and 167. An arrow at each point shows what one second more at this point does to the slope: long arrows down at 42 and 56, a tiny one down at 83, a short one up at 111 and the longest one up at 167."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

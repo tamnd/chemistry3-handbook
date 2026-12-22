@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.8pt" height="189.84pt" viewBox="0 0 343.8 189.84">
 <!-- figure f3-09-rectangles-and-squares from figs/F3/f3-09-rectangles-and-squares.py, function rectangles_and_squares; fig:fit-rectangles-and-squares -->
-<metadata id="m3-figure">{"name": "f3-09-rectangles-and-squares", "source": "figs/F3/f3-09-rectangles-and-squares.py", "function": "rectangles_and_squares", "labels": ["fig:fit-rectangles-and-squares"], "sha256": "2712d10c7dfd3ce2cb08a07238f042421d30d678bc8a2f596136807189858475", "kind": "drawing", "alt": "Two pictures with their middle at the mean of the five points. Left, a rectangle reaches from the middle to each point; the largest, for the last point, is 75 wide and 102 high. All five rectangles lie to the upper right or to the lower left. Right, the same widths carry squares. The rectangles are together 1.44 times as large."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-rectangles-and-squares", "source": "figs/F3/f3-09-rectangles-and-squares.py", "function": "rectangles_and_squares", "labels": ["fig:fit-rectangles-and-squares"], "sha256": "b56a1166e4df29c29c5e0a94cc6ed7094f2ce6442de0701b76012976b75d6f81", "kind": "drawing", "alt": "Two pictures with their middle at the mean of the five points. Left, a rectangle reaches from the middle to each point; the largest, for the last point, is 75 wide and 102 high. All five rectangles lie to the upper right or to the lower left. Right, the same widths carry squares. The rectangles are together 1.44 times as large."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
