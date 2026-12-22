@@ -91,7 +91,7 @@ The oxygen in $\ce{C3H8 + 4O2 -> 3CO2 + 4H2O}$ is wrong by two atoms. It is temp
 
 ## A row for the charge {#sec:bal-charge-row}
 
-Put a piece of aluminium into a solution with copper ions, and copper metal grows on it. Aluminium goes into the water as $\ce{Al^3+}$. The columns are $\ce{Al}$, $\ce{Cu^2+}$, $\ce{Al^3+}$ and $\ce{Cu}$. Count the atoms first:
+When a chemist puts a piece of aluminium into a solution with copper ions, copper metal grows on it. Aluminium goes into the water as $\ce{Al^3+}$. The columns are $\ce{Al}$, $\ce{Cu^2+}$, $\ce{Al^3+}$ and $\ce{Cu}$. Count the atoms first:
 
 | | $\ce{Al}$ | $\ce{Cu^2+}$ | $\ce{Al^3+}$ | $\ce{Cu}$ |
 | --- | --- | --- | --- | --- |
