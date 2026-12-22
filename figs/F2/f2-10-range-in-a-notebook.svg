@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.94pt" viewBox="0 0 378.1 122.94">
 <!-- figure f2-10-range-in-a-notebook from figs/F2/f2-10-range-in-a-notebook.py, function notebook; fig:mel-notebook -->
-<metadata id="m3-figure">{"name": "f2-10-range-in-a-notebook", "source": "figs/F2/f2-10-range-in-a-notebook.py", "function": "notebook", "labels": ["fig:mel-notebook"], "sha256": "6b870b63c8c65f441eff079030f2d7a371f020f313713fcb7261ba8c64e9b1b7", "kind": "drawing", "alt": "Two notebook pages. The first says: benzoic acid, melting point 122. The second says: benzoic acid, tube 2, first wet 121.8 degrees Celsius, clear 122.4 degrees Celsius, heated by 1 degree per minute near the end, the melt has no colour, melting range 121.8 to 122.4 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-range-in-a-notebook", "source": "figs/F2/f2-10-range-in-a-notebook.py", "function": "notebook", "labels": ["fig:mel-notebook"], "sha256": "df449c283e870ab13c933388512a928bbada4ca18ae462fcea6b00c7b6e893fc", "kind": "drawing", "alt": "Two notebook pages. The first says: benzoic acid, melting point 122. The second says: benzoic acid, tube 2, first wet 121.8 degrees Celsius, clear 122.4 degrees Celsius, heated by 1 degree per minute near the end, the melt has no colour, melting range 121.8 to 122.4 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="110.13pt" viewBox="0 0 378.1 110.13">
 <!-- figure f2-10-salt-on-ice-cousin from figs/F2/f2-10-salt-on-ice-cousin.py, function road; fig:mel-road -->
-<metadata id="m3-figure">{"name": "f2-10-salt-on-ice-cousin", "source": "figs/F2/f2-10-salt-on-ice-cousin.py", "function": "road", "labels": ["fig:mel-road"], "sha256": "506fad1114310dd0ad2565da3dfb0b62c0f642b22073a338d001d64834055221", "kind": "drawing", "alt": "Two pictures of a wheel on a road, cut open, beside a thermometer at minus 3 degrees Celsius. In the first a layer of ice lies between the wheel and the road. In the second there are grains of salt, the ice is gone, and a thin layer of salt water lies on the road."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-salt-on-ice-cousin", "source": "figs/F2/f2-10-salt-on-ice-cousin.py", "function": "road", "labels": ["fig:mel-road"], "sha256": "d5ca2f39f018bd0417455461da28b8c5d4786f8002d68b9449311a7153ba990b", "kind": "drawing", "alt": "Two pictures of a wheel on a road, cut open, beside a thermometer at minus 3 degrees Celsius. In the first a layer of ice lies between the wheel and the road. In the second there are grains of salt, the ice is gone, and a thin layer of salt water lies on the road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

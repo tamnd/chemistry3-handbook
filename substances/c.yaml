@@ -455,6 +455,23 @@
   kit: none
   home: P1
   sources: [pubchem:6327, chebi:36014, wikidata:Q422709]
+- id: cinnamic-acid
+  names:
+    en: cinnamic acid
+    iupac: "(2E)-3-phenylprop-2-enoic acid"
+    vi: cinnamic acid
+    vi_old: [axit xinamic]
+  formula: C9H8O2
+  kind: molecular
+  smiles: "C1=CC=C(C=C1)/C=C/C(=O)O"
+  inchikey: WBYWAXJHAXSJNI-VOTSOKGWSA-N
+  cas: 140-10-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-23}
+  kit: none
+  home: F2
+  sources: [pubchem:444539, chebi:35697, wikidata:Q164785]
 - id: citric-acid
   names:
     en: citric acid

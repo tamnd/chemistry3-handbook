@@ -1,0 +1,58 @@
+# F2, chapter 10. The temperature at which a mix of two powders is clear, by the simplest law of Section 10.2 with the logarithm: each solid melts under a
+# melt in which the other one is the stranger, and the higher of the two ends counts. Urea 406.0 K and 14.6 kJ/mol, cinnamic acid 406.1 K and 22.6 kJ/mol,
+# benzoic acid 395.52 K and 18.0 kJ/mol. The still picture is figs/F2/f2-10-mix-and-melt.py.
+inputs:
+  - key: pair
+    label: {en: "Pair of powders (1, 2, 3)", vi: "Cặp bột (1, 2, 3)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: share
+    label: {en: "Share of the second powder, %", vi: "Phần của bột thứ hai, %"}
+    min: 0
+    max: 100
+    step: 1
+    start: 10
+readout:
+  - key: t
+    label: {en: "The mix is clear at", vi: "Hỗn hợp trong suốt ở"}
+    unit: "°C"
+    digits: 1
+  - key: fall
+    label: {en: "Below the lower pure solid by", vi: "Thấp hơn chất tinh khiết dễ chảy hơn"}
+    unit: "°C"
+    digits: 1
+say:
+  same:
+    en: "One substance from two bottles. No share changes the temperature."
+    vi: "Một chất từ hai lọ. Tỉ lệ nào cũng không làm đổi nhiệt độ."
+  pure:
+    en: "Only one powder is in the tube. Move the share."
+    vi: "Trong ống chỉ có một loại bột. Hãy kéo thanh tỉ lệ."
+  near:
+    en: "A small fall. A thermometer that is wrong by two degrees could hide it, a tube beside it cannot."
+    vi: "Giảm ít. Nhiệt kế sai hai độ có thể che mất nó, một ống đặt cạnh thì không."
+  between:
+    en: "The last crystal goes between the two pure points. The first drop came far below both of them."
+    vi: "Tinh thể cuối tan ở giữa hai điểm nóng chảy tinh khiết. Giọt đầu tiên đã đến ở thấp hơn nhiều so với cả hai."
+  far:
+    en: "Far below both pure solids. These are two substances."
+    vi: "Thấp hơn nhiều so với cả hai chất tinh khiết. Đây là hai chất khác nhau."
+checks:
+  - in: {pair: 1, share: 40}
+    out: {t: 132.8500000, fall: 0.0000000, say: same}
+  - in: {pair: 2, share: 0}
+    out: {t: 132.8500000, fall: 0.0000000, say: pure}
+  - in: {pair: 2, share: 3}
+    out: {t: 130.0107463, fall: 2.83925371414648, say: near}
+  - in: {pair: 2, share: 10}
+    out: {t: 123.1948621, fall: 9.655137944823252, say: far}
+  - in: {pair: 2, share: 50}
+    out: {t: 94.8414897, fall: 38.00851025950561, say: far}
+  - in: {pair: 3, share: 50}
+    out: {t: 94.8414897, fall: 27.528510259505595, say: far}
+  - in: {pair: 3, share: 95}
+    out: {t: 129.8615765, fall: 0.0000000, say: between}
+  - in: {pair: 3, share: 100}
+    out: {t: 132.9500000, fall: 0.0000000, say: pure}
