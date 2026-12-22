@@ -32,7 +32,7 @@ The last row needs a word. Ten makers do not put their marks in the wrong place 
 
 Two rows of the table end at nearly the same place. One needs a balance that you do not have, and the other needs ten coins.
 
-Ten new coins of one euro have a mass of 75.2 g (@sec:what-repeating-cannot-do). The 2000 coins of that section scatter by 0.03 g each, so ten of them are good to 0.1 g, or 0.14 percent. The steps of the display add 0.05 percent. Together that is 0.15 percent. This beats our guess of ±2 percent by far.
+Ten new coins of one euro have a mass of 75.2 g (@sec:what-repeating-cannot-do). The 2000 coins of that section scatter by 0.034 g each, so ten of them are good to 0.11 g, or 0.14 percent. The steps of the display add 0.05 percent. Together that is 0.15 percent. This beats our guess of ±2 percent by far.
 
 Now they go on the scale. In our simulated run it shows 76.3 g (@fig:bud-ten-coins). That is more than it should show, by the factor
 $$ \frac{76.3}{75.21} = 1.0145. $$
@@ -69,7 +69,7 @@ $$ \rho_\mathrm{salt} = \frac{52.5}{50.7} \times \qty{0.9982}{g/mL} = \qty{1.034
 
 *The budget.* One cup has the hand with 0.43 percent and the steps with 0.08, together 0.44. There are two cups, and the squares add: $\sqrt{2} \times 0.44 = 0.62$ percent, or 0.006 g/mL. The marks do not appear.
 
-*The test.* Measured values for salt water exist in long tables. Between two lines of such a table we find 1.0340 g/mL for this solution at 20 °C [@pitzer1984, Table A-15]. That we hit it so well is luck. With this budget we could have been off by 0.006.
+*The test.* Measured values for salt water exist in long tables. Between two columns of such a table we find 1.0340 g/mL for this solution at 20 °C [@pitzer1984, Table A-15]. That we hit it so well is luck. With this budget we could have been off by 0.006.
 :::
 
 From 2.62 to 0.62 percent, with the same syringe, the same scale and a pinch of salt (@fig:bud-before-and-after). No row of the table above comes near this.

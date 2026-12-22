@@ -19,7 +19,7 @@ They would, if all five always pushed the same way. No input of @mod:bud-inputs 
 ::: misconception mis:bud-better-scale (A better instrument makes a better result)
 *"With a laboratory balance my density would be right to four digits."*
 
-The display would have four digits, and the density would be known to 2.3 percent. The scale was the second line. Look at @fig:bud-better-scale-nothing. Even a perfect balance cannot take away more than its own square. An instrument helps when it stands behind the largest line, and otherwise it only makes the table look more expensive (@sec:where-to-spend-an-afternoon).
+The display would have four digits, and the density would be known to 2.35 percent. The scale was the second line. Look at @fig:bud-better-scale-nothing. Even a perfect balance cannot take away more than its own square. An instrument helps when it stands behind the largest line, and otherwise it only makes the table look more expensive (@sec:where-to-spend-an-afternoon).
 :::
 
 ::: figure fig:bud-better-scale-nothing {fig=f3-05-better-scale-nothing width=0.85}

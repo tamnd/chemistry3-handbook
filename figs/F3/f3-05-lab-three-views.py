@@ -30,6 +30,6 @@ def lab_three_views(cs):
             crowd.point((1.2 + 1.05 * i + 0.5 * (j % 2) + r.uniform(-0.15, 0.15), 1.6 + 0.98 * j + r.uniform(-0.12, 0.12)),
                         color=MEAN if j == 4 else READ, r=3.6)
     crowd.text((5, 6.7), "a little more of the same", color=MEAN)
-    says.label((5.0, 5.6), r"\rho = \frac{D - J}{V}", pos="center")
+    says.label((5.0, 5.6), r"\rho = \frac{D - J}{V} \times 1.00105", pos="center")
     says.text((5.0, 3.4), "above: 1.6" + r"\% too much", color=MEAN)
     says.text((5.0, 2.2), "below: still 500 mL", color=READ)

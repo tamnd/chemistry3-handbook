@@ -179,7 +179,7 @@ Which lines cancel if you measure water in the same vessel? Then ask how much th
 :::
 
 ::: answer exr:bud-two-budgets
-Mai has $0.03/\sqrt{3} = 0.017$ mL. Jonas has $\sqrt{0.012^2 + 0.02^2 + 0.01^2} = 0.025$ mL. An answer could be: "Your measurements are equally good, since you use the same tool in the same way. Your numbers differ because your lists differ. Mai has only the ring on the glass, and her hand and the temperature are missing. Jonas has taken the triangle for the maker, and he should say why. The larger number is the more honest one here." Ask Mai how much her fills scatter, and ask Jonas where his 0.02 mL come from.
+Mai has $0.03/\sqrt{3} = 0.017$ mL. Jonas has $\sqrt{0.012^2 + 0.02^2 + 0.01^2} = 0.025$ mL. An answer could be: "Your measurements are equally good, since you use the same tool in the same way. Your numbers differ because your lists differ. Mai has only the ring on the glass, and her hand and the temperature are missing. Jonas has taken the triangle for the maker, and he should say why. The larger number is the more honest one here." Ask Mai how much her fills scatter, and ask Jonas if his 0.02 mL is the scatter of one fill or of the mean of ten.
 :::
 
 ::: hint exr:bud-two-budgets

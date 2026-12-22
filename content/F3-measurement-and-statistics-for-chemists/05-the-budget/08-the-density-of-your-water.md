@@ -86,7 +86,7 @@ Three views of the last spoon of water. The surface stands one millimetre too hi
 ## The analysis
 
 We foretell what will come out, before anybody has done it. The height of the water and the steps change from filling to filling. Together they give 0.91 percent, or 4.6 g. So the ten masses should scatter by about 4.6 g. The mean of ten makes this smaller by $\sqrt{10}$, and all other lines stay. The total for the mean is then
-$$ \sqrt{1.15^2 + 0.29^2 + 1.15^2 + 0.03^2 + 0.04^2} = 1.66 \text{ percent}. $$
+$$ \sqrt{1.155^2 + 0.29^2 + 1.155^2 + 0.03^2 + 0.04^2} = 1.66 \text{ percent}. $$
 
 Ten times the work took the total from 1.87 to 1.66 percent.
 
