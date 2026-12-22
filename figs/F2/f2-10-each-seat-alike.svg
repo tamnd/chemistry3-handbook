@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="148.48pt" viewBox="0 0 378.1 148.48">
 <!-- figure f2-10-each-seat-alike from figs/F2/f2-10-each-seat-alike.py, function seats; fig:mel-seats -->
-<metadata id="m3-figure">{"name": "f2-10-each-seat-alike", "source": "figs/F2/f2-10-each-seat-alike.py", "function": "seats", "labels": ["fig:mel-seats"], "sha256": "57e66e07bfe9bab269cfb9e04cc055cf56da94c8251efe87b7d0e77d59ccb1bc", "kind": "particles", "alt": "Two pictures of molecules as flat ovals. In the first they stand in regular rows; two of them are dark, and each of the two has six neighbours at the same distances. In the second the rows end under a liquid in which the molecules lie in no order. One arrow goes from the rows into the liquid, and one goes back."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-each-seat-alike", "source": "figs/F2/f2-10-each-seat-alike.py", "function": "seats", "labels": ["fig:mel-seats"], "sha256": "73babf9325d556b4abfbad7f2e5359eb8d83ff5ac709f12dc7b455bc9132f2d1", "kind": "particles", "alt": "Two pictures of molecules as flat ovals. In the first they stand in regular rows; two of them are dark, and each of the two has six neighbours at the same distances. In the second the rows end under a liquid in which the molecules lie in no order. One arrow goes from the rows into the liquid, and one goes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

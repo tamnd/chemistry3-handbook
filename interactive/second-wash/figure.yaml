@@ -1,0 +1,42 @@
+# F1, chapter 7. A column washed empty at eight, a second time h hours later, and again at eight on the next morning. Computed from the
+# half-lives of lnhb (2.7479 d and 6.0067 h), with washes that take out everything. The still picture is figs/F1/f1-07-generator-curve.py.
+inputs:
+  - key: h
+    label: {en: "Hours from the first wash to the second", vi: "Số giờ từ lần rửa đầu đến lần hai"}
+    min: 1
+    max: 23
+    step: 1
+    start: 6
+readout:
+  - key: one
+    label: {en: "The second wash gives", vi: "Lần rửa hai cho"}
+    unit: "%"
+    digits: 0
+  - key: two
+    label: {en: "The next morning gives", vi: "Sáng hôm sau cho"}
+    unit: "%"
+    digits: 0
+  - key: sum
+    label: {en: "Both together", vi: "Cả hai lần"}
+    unit: "%"
+    digits: 0
+say:
+  early:
+    en: "The second wash comes early. It finds {one} percent, and the next morning still has {two}."
+    vi: "Lần rửa hai đến sớm. Nó lấy được {one} phần trăm, và sáng hôm sau vẫn có {two}."
+  middle:
+    en: "Both washes find more than half. Together they give {sum} percent, against 100 for one wash a day."
+    vi: "Cả hai lần đều lấy được hơn một nửa. Tổng cộng là {sum} phần trăm, so với 100 khi chỉ rửa một lần mỗi ngày."
+  late:
+    en: "The second wash comes late. It finds {one} percent, but only {two} percent have come back by the morning."
+    vi: "Lần rửa hai đến muộn. Nó lấy được {one} phần trăm, nhưng đến sáng chỉ có lại {two} phần trăm."
+# Worked out again in a script by small steps: after 6 h 61.3 percent, and 18 h later 0.9389 times 98.2 percent.
+checks:
+  - in: {h: 6}
+    out: {one: 61.33608443938494, two: 92.23796653345694, sum: 153.5740509728419, say: middle}
+  - in: {h: 1}
+    out: {one: 13.782293624590723, two: 98.95302981204907, sum: 112.73532343663979, say: early}
+  - in: {h: 12}
+    out: {one: 88.27933477611394, two: 77.81879427805349, sum: 166.09812905416743, say: middle}
+  - in: {h: 22}
+    out: {one: 99.95522093901202, two: 20.567821077416294, sum: 120.52304201642832, say: late}

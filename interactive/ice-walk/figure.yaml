@@ -1,0 +1,52 @@
+# F1, chapter 8. The oxygen atoms of ice Ih around one of them, up to a distance that the reader sets. The places are made from the
+# one line O1 of data/F1/cod-1538173-ice by the moves of the space group. The still picture is figs/F1/f1-08-second-ring.py.
+uses: space
+inputs:
+  - key: reach
+    label: {en: "Show all oxygen atoms up to this distance, in Å", vi: "Hiện mọi nguyên tử oxy trong khoảng cách này, tính bằng Å"}
+    min: 2.5
+    max: 5.5
+    step: 0.05
+    start: 2.8
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: count
+    label: {en: "Oxygen atoms up to this distance", vi: "Số nguyên tử oxy trong khoảng cách này"}
+    unit: ""
+    digits: 0
+  - key: last
+    label: {en: "Distance of the last one, in Å", vi: "Khoảng cách của nguyên tử xa nhất, tính bằng Å"}
+    unit: ""
+    digits: 2
+say:
+  none:
+    en: "No other oxygen atom is so near."
+    vi: "Không có nguyên tử oxy nào khác ở gần đến thế."
+  four:
+    en: "Four neighbours. Between 2.77 and 4.50 Å no new one comes."
+    vi: "Bốn nguyên tử lân cận. Từ 2,77 đến 4,50 Å không có thêm nguyên tử nào."
+  more:
+    en: "The neighbours of the neighbours. A line joins two oxygen atoms at 2.76 Å."
+    vi: "Các lân cận của lân cận. Mỗi đoạn thẳng nối hai nguyên tử oxy cách nhau 2,76 Å."
+checks:
+  - in: {reach: 2.5, turn: 0, tilt: 0}
+    out: {count: 0, last: 0, say: none}
+  - in: {reach: 2.8, turn: 25, tilt: 15}
+    out: {count: 4, last: 2.77, say: four}
+  - in: {reach: 4.4, turn: 25, tilt: 15}
+    out: {count: 4, last: 2.77, say: four}
+  - in: {reach: 4.55, turn: 25, tilt: 15}
+    out: {count: 16, last: 4.51, say: more}
+  - in: {reach: 4.6, turn: 0, tilt: 0}
+    out: {count: 17, last: 4.58, say: more}

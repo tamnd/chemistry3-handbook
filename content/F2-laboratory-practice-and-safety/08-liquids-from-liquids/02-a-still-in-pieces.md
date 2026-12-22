@@ -76,7 +76,7 @@ So a trained person decides *before* the start how much stays behind. And if the
 
 Diethyl ether boils at 34.6 °C. The condenser turns it into a liquid, but this liquid now sits in a warm room, only 15 °C below its boiling point. At 20 °C its vapour has a pressure of 58.6 kPa [@pubchem2026], more than half of the pressure of the air. The receiver gives back to the room what the condenser has caught.
 
-The answer is ice, as in @fig:dis-receiver-in-the-cold. At 0 °C the pressure of the vapour is less than half as large, about 26 kPa. The rest still has to go somewhere, and it must not run over the edge of the bench to the next hot plate. So the end gets a collar with a side tube, and a hose takes the vapour away into the draught of the hood. Notice the side tube. Even here, where every drop counts, the still has its open end. It only moved.
+The answer is ice, as in @fig:dis-receiver-in-the-cold. At 0 °C the pressure of the vapour is less than half as large, about 24 kPa. (We computed this from two other values of the same source.) The rest still has to go somewhere, and it must not run over the edge of the bench to the next hot plate. So the end gets a collar with a side tube, and a hose takes the vapour away into the draught of the hood. Notice the side tube. Even here, where every drop counts, the still has its open end. It only moved.
 
 ::: figure fig:dis-receiver-in-the-cold {fig=f2-08-receiver-in-the-cold width=0.8}
 The lower end of a still for a liquid that boils low. The vapour that ice cannot hold goes into the hood through a side tube, and the still stays open.

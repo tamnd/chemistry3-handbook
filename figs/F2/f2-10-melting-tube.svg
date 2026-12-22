@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.07pt" height="190.87pt" viewBox="0 0 271.07 190.87">
 <!-- figure f2-10-melting-tube from figs/F2/f2-10-melting-tube.py, function melting_tube; fig:mel-tube -->
-<metadata id="m3-figure">{"name": "f2-10-melting-tube", "source": "figs/F2/f2-10-melting-tube.py", "function": "melting_tube", "labels": ["fig:mel-tube"], "sha256": "2db31bc84f8dce7ca4db9f4d27361235462f8278df7770ef977e54bc29e6cdbb", "kind": "drawing", "alt": "A thin glass tube, closed at its lower end, stands beside the bulb of a thermometer. It is 1 millimetre wide inside, and 3 millimetres of white powder lie at its end, at the height of the middle of the bulb. A match beside it is thicker than the tube."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-melting-tube", "source": "figs/F2/f2-10-melting-tube.py", "function": "melting_tube", "labels": ["fig:mel-tube"], "sha256": "86a69a9268a25439d5a203ada8fa8d218c7b144c5a4389f756b43b7b29e8ea99", "kind": "drawing", "alt": "A thin glass tube, closed at its lower end, stands beside the bulb of a thermometer. It is 1 millimetre wide inside, and 3 millimetres of white powder lie at its end, at the height of the middle of the bulb. A match beside it is thicker than the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

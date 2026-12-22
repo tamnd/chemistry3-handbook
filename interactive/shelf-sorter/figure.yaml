@@ -1,0 +1,73 @@
+# F2, chapter 13. Seven bottles of a store on five numbered places: which pairs must part, and how few places are enough?
+# The rule is the table fig:was-matrix. The figure names no effect of a pair. The still picture is figs/F2/f2-13-storage-map.py.
+inputs:
+  - key: acetic
+    label: {en: "Acetic acid: place", vi: "Axit axetic: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: acetone
+    label: {en: "Acetone: place", vi: "Axeton: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: ammonia
+    label: {en: "Ammonia solution: place", vi: "Dung dịch amoniac: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: copper
+    label: {en: "Copper sulfate: place", vi: "Đồng sunfat: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: peroxide
+    label: {en: "Hydrogen peroxide: place", vi: "Hydro peroxit: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: nitric
+    label: {en: "Nitric acid: place", vi: "Axit nitric: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: salt
+    label: {en: "Sodium chloride: place", vi: "Natri clorua: chỗ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 4
+readout:
+  - key: pairs
+    label: {en: "Pairs that must part", vi: "Số cặp phải tách ra"}
+    digits: 0
+  - key: places
+    label: {en: "Places in use", vi: "Số chỗ đang dùng"}
+    digits: 0
+say:
+  many:
+    en: "Three pairs or more must part. Take the bottle with the most lines and give it a place of its own."
+    vi: "Còn ít nhất ba cặp phải tách ra. Hãy chọn chai có nhiều đường nối nhất và cho nó một chỗ riêng."
+  near:
+    en: "Nearly done. One move may bring two others together, so look at the whole shelf after it."
+    vi: "Gần xong rồi. Một lần chuyển có thể làm hai chai khác gặp nhau, nên hãy nhìn lại cả kệ."
+  good:
+    en: "Every bottle has neighbours it can stand with. Could it be done with one place less?"
+    vi: "Chai nào cũng có chai bên cạnh phù hợp. Hãy thử dùng ít hơn một chỗ."
+# By hand: at the start the places 2 (base, salt) and 3 (oxidizer, nitric acid) hold one bad pair each. With all seven on place 1 there are
+# 21 pairs; acetic acid with acetone and the two salts may stay, so 19 must part.
+checks:
+  - in: {acetic: 1, acetone: 1, ammonia: 2, copper: 2, peroxide: 3, nitric: 3, salt: 4}
+    out: {pairs: 2, places: 4, say: near}
+  - in: {acetic: 1, acetone: 1, ammonia: 1, copper: 1, peroxide: 1, nitric: 1, salt: 1}
+    out: {pairs: 19, places: 1, say: many}
+  - in: {acetic: 1, acetone: 1, ammonia: 2, copper: 3, peroxide: 4, nitric: 5, salt: 3}
+    out: {pairs: 0, places: 5, say: good}
+  - in: {acetic: 1, acetone: 2, ammonia: 2, copper: 3, peroxide: 4, nitric: 1, salt: 3}
+    out: {pairs: 2, places: 4, say: near}

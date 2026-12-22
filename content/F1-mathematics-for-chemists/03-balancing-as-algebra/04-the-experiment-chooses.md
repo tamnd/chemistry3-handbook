@@ -14,9 +14,13 @@ Start with something that looks like play. Take the second equation of @fig:bal-
 | first | −2 | −1 | −3 | 1 | 2 | 3 | 4 |
 | difference | 0 | −2 | 0 | 0 | 0 | 1 | 2 |
 
-The potassium, the manganese and the sulfur are gone. What is left is a reaction on its own:
+The potassium, the manganese and the sulfur are gone. What is left is a reaction on its own (@fig:bal-what-differs):
 
 $$ \ce{2H2O2 -> O2 + 2H2O}. $$
+
+::: figure fig:bal-what-differs {fig=f1-03-what-differs width=1}
+The three substances whose numbers are not the same in the first and in the second equation. In the frames stands what the second one has more: two $\ce{H2O2}$ in, one $\ce{O2}$ and two $\ce{H2O}$ out.
+:::
 
 Hydrogen peroxide does this in its own bottle, without any permanganate. It falls apart into oxygen and water, slowly in the dark and fast with a catalyst. The third equation minus the second gives the same, and so does the fourth minus the third (@fig:bal-family).
 
@@ -109,6 +113,12 @@ Laboratories measure hydrogen peroxide in this way as a routine, with five for t
 
 A real flask can also give a number between the points. The peroxide may fall apart a little on its own, for example because of dust or of a trace of iron. Then more peroxide is used than five for two, and the ratio comes out as 5.1 or 5.3. The table allows this too. That is what the second free number is for.
 
+Now we can draw both free numbers at once. In @fig:bal-plane each point is a balanced equation. How much permanganate goes in is read across, and how much peroxide is read upwards. The table allows every point. The burette measures a ratio, five to two, and a ratio is a straight line through zero. So the experiment picks one line out of the plane. Which point of it you write down is again a matter of taste, and the smallest whole numbers are two and five.
+
+::: figure fig:bal-plane {fig=f1-03-plane-of-answers width=1 interactive=plane-of-answers}
+The balanced equations of the violet flask. Open points have half a molecule of $\ce{O2}$. On the green line each $\ce{O2}$ was one $\ce{H2O2}$. The four equations of the opening are marked, and only the third is on the line.
+:::
+
 ## Reactions add up {#sec:bal-hess}
 
 If columns can be added, then everything that belongs to a column can be added too. The heat of a reaction is such a thing.
@@ -118,7 +128,11 @@ Carbon burns to carbon monoxide. How much heat comes with one mole of carbon? In
 $$ \ce{C + O2 -> CO2}, \quad \qty{-393.5}{kJ/mol}; \qquad \ce{2CO + O2 -> 2CO2}, \quad \qty{-283.0}{kJ/mol}. $$
 Write the columns for one mole, in the order $\ce{C}$, $\ce{O2}$, $\ce{CO}$, $\ce{CO2}$. The burning of carbon is $(-1, -1, 0, 1)$. The burning of $\ce{CO}$ is $(0, -\tfrac12, -1, 1)$. Subtract:
 $$ (-1, -1, 0, 1) - (0, -\tfrac12, -1, 1) = (-1, -\tfrac12, 1, 0). $$
-That is the reaction that we want: one C and half an $\ce{O2}$ give one $\ce{CO}$, all counted in moles. The $\ce{CO2}$ in the middle has gone out. So subtract the heats in the same way: $-393.5 - (-283.0) = \qty{-110.5}{kJ/mol}$.
+That is the reaction that we want: one C and half an $\ce{O2}$ give one $\ce{CO}$, all counted in moles. The $\ce{CO2}$ in the middle has gone out. So subtract the heats in the same way: $-393.5 - (-283.0) = \qty{-110.5}{kJ/mol}$ (@fig:bal-heat-steps).
+:::
+
+::: figure fig:bal-heat-steps {fig=f1-03-heat-steps width=1}
+From carbon to carbon dioxide by one arrow or by two. Both ways end at the same level, so the arrow that nobody can measure directly is the difference of the other two.
 :::
 
 ::: figure fig:bal-adding-reactions {fig=f1-03-adding-reactions width=1}

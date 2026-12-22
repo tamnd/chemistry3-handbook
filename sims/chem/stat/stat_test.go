@@ -1,7 +1,10 @@
 package stat
 
 import (
+	"fmt"
 	"math"
+	"os"
+	"strings"
 	"testing"
 )
 
@@ -69,5 +72,64 @@ func TestRand(t *testing.T) {
 	near(t, "variance of the uniform law", u.Var(), 1.0/12, 4*math.Sqrt(1.0/180/200000))
 	if Rand(1, 0).Uint64() != Rand(1, 0).Uint64() || Rand(1, 0).Uint64() == Rand(1, 1).Uint64() {
 		t.Error("the seed and the run do not fix the numbers")
+	}
+}
+
+// The closed forms for 1, 2, 3 and 4 degrees of freedom, the bell as the limit, and the values of t95 that every table
+// has.
+func TestStudent(t *testing.T) {
+	for x := 0.0; x < 20; x += 0.37 {
+		near(t, "1 degree", Student(x, 1), 2/math.Pi*math.Atan(x), 1e-14)
+		near(t, "2 degrees", Student(x, 2), x/math.Sqrt(2+x*x), 1e-14)
+		near(t, "3 degrees", Student(x, 3), 2/math.Pi*(math.Atan(x/math.Sqrt(3))+math.Sqrt(3)*x/(3+x*x)), 1e-14)
+		near(t, "4 degrees", Student(x, 4), x*(6+x*x)/math.Pow(4+x*x, 1.5), 1e-14)
+	}
+	near(t, "the bell", Student(1.96, 100000), math.Erf(1.96/math.Sqrt2), 1e-5)
+	for free, want := range map[int]float64{1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 9: 2.262, 19: 2.093, 30: 2.042} {
+		near(t, "t95", StudentFactor(0.95, free), want, 0.0006)
+	}
+	for _, bad := range []float64{Student(1, 0), StudentFactor(0, 3), StudentFactor(1, 3), StudentFactor(0.5, 0)} {
+		if !math.IsNaN(bad) {
+			t.Errorf("got %g, want no number", bad)
+		}
+	}
+}
+
+// The 36 pairs of the reference set Norris against the line that NIST certifies. The pairs are under copyright and are not
+// in this repository, so the test needs the file Norris.dat from https://www.itl.nist.gov/div898/strd/lls/data/Norris.shtml
+// and its path in the variable NORRIS. Without it the test is skipped.
+func TestNorris(t *testing.T) {
+	path := os.Getenv("NORRIS")
+	if path == "" {
+		t.Skip("no file in NORRIS")
+	}
+	b, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var x, y []float64
+	for _, l := range strings.Split(string(b), "\n")[60:] {
+		var u, v float64
+		if n, _ := fmt.Sscan(l, &v, &u); n == 2 {
+			x, y = append(x, u), append(y, v)
+		}
+	}
+	if len(x) != 36 {
+		t.Fatalf("read %d pairs, want 36", len(x))
+	}
+	l, err := Fit(x, y, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, c := range []struct {
+		what      string
+		got, want float64
+	}{
+		{"A", l.A, -0.262323073774029}, {"B", l.B, 1.00211681802045},
+		{"ErrA", l.ErrA, 0.232818234301152}, {"ErrB", l.ErrB, 0.429796848199937e-3},
+		{"the scatter", math.Sqrt(l.Chi2 / 34), 0.884796396144373},
+	} {
+		near(t, c.what, c.got/c.want, 1, 1e-11)
+		t.Logf("%s: %.15g, certified %.15g", c.what, c.got, c.want)
 	}
 }

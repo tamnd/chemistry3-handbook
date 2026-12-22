@@ -164,14 +164,14 @@
     en: eigenvalue
   forms:
     en: [eigenvalues]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [atom-matrix]
 - id: eigenvector
   term:
     en: eigenvector
   forms:
     en: [eigenvectors]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/02-directions-that-stay
   prerequisites: [eigenvalue]
 - id: normal-mode
   term:
@@ -179,7 +179,7 @@
     vi: mode chuẩn
   forms:
     en: [normal modes]
-  home: F1/09-matrices-and-eigenvalues
+  home: F1/09-matrices-and-eigenvalues/03-two-pendulums-and-co2
   prerequisites: [eigenvector]
 - id: complex-number
   term:
@@ -387,6 +387,7 @@
 - id: volumetric-flask
   term:
     en: volumetric flask
+    vi: bình định mức
   forms:
     en: [volumetric flasks]
   home: F2/05-making-a-solution/02-up-to-the-ring
@@ -394,6 +395,7 @@
 - id: stock-solution
   term:
     en: stock solution
+    vi: dung dịch gốc
   forms:
     en: [stock solutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -401,6 +403,7 @@
 - id: dilution
   term:
     en: dilution
+    vi: pha loãng
   forms:
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
@@ -507,6 +510,12 @@
     en: [melting ranges]
   home: F2/10-is-it-pure/01-a-solid-melts-at-once
   prerequisites: []
+- id: melting-point-depression
+  term:
+    en: lowering of the melting temperature
+    vi: sự hạ nhiệt độ nóng chảy
+  home: F2/10-is-it-pure/02-a-stranger-lowers-it
+  prerequisites: [melting-range]
 - id: laboratory-notebook
   term:
     en: laboratory notebook
@@ -709,7 +718,7 @@
     vi: bảng thành phần độ không đảm bảo đo
   forms:
     en: [uncertainty budgets]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/04-the-largest-line-rules
   prerequisites: []
 - id: type-a-evaluation
   term:
@@ -717,7 +726,7 @@
     vi: đánh giá loại A của độ không đảm bảo đo
   forms:
     en: [type A evaluations]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/02-two-ways-to-know
   prerequisites: [standard-uncertainty, standard-deviation-of-the-mean]
 - id: type-b-evaluation
   term:
@@ -725,7 +734,7 @@
     vi: đánh giá loại B của độ không đảm bảo đo
   forms:
     en: [type B evaluations]
-  home: F3/05-the-budget
+  home: F3/05-the-budget/02-two-ways-to-know
   prerequisites: [standard-uncertainty]
 - id: propagation-of-uncertainty
   term:
@@ -743,14 +752,14 @@
     vi: hệ số phủ
   forms:
     en: [coverage factors]
-  home: F3/07-reporting
+  home: F3/07-reporting/02-four-meanings-of-plus-minus
   prerequisites: [standard-uncertainty]
 - id: confidence-interval
   term:
     en: confidence interval
   forms:
     en: [confidence intervals]
-  home: F3/07-reporting
+  home: F3/07-reporting/03-how-sure-with-few-readings
   prerequisites: [coverage-factor]
 - id: significant-digits
   term:
@@ -758,7 +767,7 @@
     vi: chữ số có nghĩa
   forms:
     en: [significant digit]
-  home: F3/07-reporting
+  home: F3/07-reporting/01-digits-follow-the-doubt
   prerequisites: []
 - id: t-test
   term:
@@ -807,7 +816,7 @@
     vi: giá trị bất thường
   forms:
     en: [outliers]
-  home: F3/10-outliers
+  home: F3/10-outliers/01-look-for-the-cause
   prerequisites: [standard-deviation]
 - id: median
   term:
@@ -815,14 +824,14 @@
     vi: trung vị
   forms:
     en: [medians]
-  home: F3/10-outliers
+  home: F3/10-outliers/02-the-value-in-the-middle
   prerequisites: []
 - id: median-absolute-deviation
   term:
     en: median absolute deviation
   forms:
     en: [median absolute deviations]
-  home: F3/10-outliers
+  home: F3/10-outliers/02-the-value-in-the-middle
   prerequisites: [median]
 - id: reproducibility
   term:
@@ -1162,3 +1171,10 @@
     en: secondary containment
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
+- id: peroxide-former
+  term:
+    en: peroxide former
+  forms:
+    en: [peroxide former, peroxide formers]
+  home: F2/13-waste-and-storage/04-who-stands-beside-whom
+  prerequisites: [hazard]

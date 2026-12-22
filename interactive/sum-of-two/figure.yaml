@@ -1,0 +1,45 @@
+# F1, chapter 8. Two arrows of 3 and 2 cm, tip to tail, and the length of their sum at each angle. The still picture is
+# figs/F1/f1-08-sum-lengths.py.
+inputs:
+  - key: angle
+    label: {en: "Angle between the arrows, degrees", vi: "Góc giữa hai mũi tên, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 60
+  - key: second
+    label: {en: "Length of the second arrow, cm", vi: "Độ dài của mũi tên thứ hai, cm"}
+    min: 1
+    max: 4
+    step: 0.5
+    start: 2
+readout:
+  - key: sum
+    label: {en: "Length of the sum, in cm", vi: "Độ dài của tổng, tính bằng cm"}
+    unit: ""
+    digits: 2
+  - key: plain
+    label: {en: "The two lengths added, in cm", vi: "Hai độ dài cộng lại, tính bằng cm"}
+    unit: ""
+    digits: 1
+say:
+  same:
+    en: "Same direction. This is the one angle at which the lengths add."
+    vi: "Cùng hướng. Đây là góc duy nhất mà hai độ dài cộng được với nhau."
+  shorter:
+    en: "The sum is shorter than the two lengths together."
+    vi: "Tổng ngắn hơn hai độ dài cộng lại."
+  against:
+    en: "Opposite directions. The sum has the difference of the two lengths."
+    vi: "Ngược hướng. Tổng có độ dài bằng hiệu của hai độ dài."
+checks:
+  - in: {angle: 0, second: 2}
+    out: {sum: 5, plain: 5, say: same}
+  - in: {angle: 60, second: 2}
+    out: {sum: 4.359, plain: 5, say: shorter}
+  - in: {angle: 120, second: 2}
+    out: {sum: 2.646, plain: 5, say: shorter}
+  - in: {angle: 180, second: 2}
+    out: {sum: 1, plain: 5, say: against}
+  - in: {angle: 180, second: 3}
+    out: {sum: 0, plain: 6, say: against}

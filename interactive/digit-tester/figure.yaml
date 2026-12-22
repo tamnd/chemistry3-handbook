@@ -1,0 +1,62 @@
+# F4, chapter 12. The reader makes a slip in a right CAS number and sees whether the check digit finds it. The still picture is
+# figs/F4/f4-12-check-digit-wheel.py: the sum for 58-08-2 on a wheel of ten.
+inputs:
+  - key: bottle
+    label: {en: "Bottle (1 caffeine, 2 aspirin, 3 vanillin, 4 salicylic acid)", vi: "Lọ (1 caffeine, 2 aspirin, 3 vanillin, 4 salicylic acid)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: place
+    label: {en: "Digit typed wrong, from the left (0: none)", vi: "Chữ số gõ sai, đếm từ bên trái (0: không có)"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: digit
+    label: {en: "What was typed there", vi: "Chữ số được gõ ở đó"}
+    min: 0
+    max: 9
+    step: 1
+    start: 3
+  - key: swap
+    label: {en: "Digit exchanged with the next one, from the left (0: none)", vi: "Chữ số bị đổi chỗ với chữ số kế tiếp, đếm từ bên trái (0: không có)"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: sum
+    label: {en: "Sum", vi: "Tổng"}
+    digits: 0
+  - key: last
+    label: {en: "Last digit of the sum", vi: "Chữ số cuối của tổng"}
+    digits: 0
+  - key: check
+    label: {en: "Check digit as typed", vi: "Chữ số kiểm tra được gõ"}
+    digits: 0
+say:
+  right:
+    en: "This is the right number, and the test is passed. Now make a slip."
+    vi: "Đây là số đúng, và phép kiểm tra đạt. Bây giờ hãy thử gõ sai."
+  found:
+    en: "The last digit of the sum is not the check digit. The slip is found."
+    vi: "Chữ số cuối của tổng khác chữ số kiểm tra. Lỗi gõ đã bị phát hiện."
+  missed:
+    en: "The number is wrong, and it passes the test. Look at the digits that you changed. Why does the sum not notice?"
+    vi: "Số này sai mà vẫn qua được phép kiểm tra. Hãy nhìn các chữ số bạn đã thay đổi. Vì sao tổng không cho thấy điều đó?"
+# By hand. 58-08-2: 8 + 0 + 24 + 20 = 52. 53-08-2: 8 + 0 + 9 + 20 = 37. 69-77-2: 7 + 14 + 27 + 24 = 72. 58-03-2: 3 + 0 + 24 + 20 = 47.
+# 50-87-2: 7 + 16 + 0 + 20 = 43. 171-33-5: 3 + 6 + 3 + 28 + 5 = 45. 121-33-5: 3 + 6 + 3 + 8 + 5 = 25.
+checks:
+  - in: {bottle: 1, place: 0, digit: 3, swap: 0}
+    out: {sum: 52, last: 2, check: 2, say: right}
+  - in: {bottle: 1, place: 2, digit: 3, swap: 0}
+    out: {sum: 37, last: 7, check: 2, say: found}
+  - in: {bottle: 1, place: 4, digit: 3, swap: 0}
+    out: {sum: 47, last: 7, check: 2, say: found}
+  - in: {bottle: 2, place: 0, digit: 3, swap: 3}
+    out: {sum: 43, last: 3, check: 2, say: found}
+  - in: {bottle: 3, place: 2, digit: 7, swap: 0}
+    out: {sum: 45, last: 5, check: 5, say: missed}
+  - in: {bottle: 4, place: 0, digit: 3, swap: 4}
+    out: {sum: 72, last: 2, check: 2, say: missed}

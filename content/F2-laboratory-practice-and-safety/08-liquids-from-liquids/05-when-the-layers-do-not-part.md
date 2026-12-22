@@ -11,7 +11,7 @@ This section is about the three things that go wrong after a good extraction: th
 What is in the white band? @fig:dis-emulsion shows it from near. It is not a third liquid. It is the first and the second one, cut into such small drops that light is thrown about on millions of borders, and so it looks white. Milk is white for the same reason.
 
 ::: figure fig:dis-emulsion {fig=f2-08-emulsion width=1}
-Left, the band between the layers. Right, two of its drops, much enlarged. The skins stop them from running together.
+(a) The band between the layers. (b) Two of its drops, much enlarged. The skins stop them from running together.
 :::
 
 ::: definition def:dis-emulsion (Emulsion) {lean="none: a definition, with nothing to prove"}
@@ -76,7 +76,7 @@ Why not test it and go on? Trained people do test, and always before a distillat
 
 And if there are crystals in the bottle, or round its cap? Then there is no test, no move and no opened cap. You do not touch the bottle, you leave the room, and you call the person who is responsible for it. This is the one place in the chapter where a chemist does nothing at all, and it is the right thing.
 
-## What went into the sink {#sec:dis-sink}
+## What went into the waste {#sec:dis-sink}
 
 The last fault makes no noise and no foam. @fig:dis-lost tells it in three pictures.
 

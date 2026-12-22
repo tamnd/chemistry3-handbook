@@ -136,7 +136,7 @@ Menthol, numbered the right way and the wrong way round. The OH group has the en
 
 OH outranks the other two, so the count starts there. One way round, the branches are at 2 and 5. The other way they are at 3 and 6. The first set is lower at the first place where they differ, and the name is 5-methyl-2-(propan-2-yl)cyclohexan-1-ol. The brackets keep the inner 2 of propan-2-yl apart from the 2 of the ring.
 
-Two warnings belong here. The words *ortho*, *meta* and *para* are for rings like benzene, and nobody calls menthol a para compound. And with single bonds a count such as "three forms" is too small, since a group on this ring can stand above it or below. Chapter 11 counts these forms.
+Two warnings belong here. The words *ortho*, *meta* and *para* are for rings like benzene, so do not use them for the ring of menthol. And with single bonds a count such as "three forms" is too small, since a group on this ring can stand above it or below. Chapter 11 counts these forms.
 
 ## Is the ring the parent or a branch? {#sec:rin-parent}
 

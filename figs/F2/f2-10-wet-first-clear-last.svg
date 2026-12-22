@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.4pt" viewBox="0 0 378.1 115.4">
 <!-- figure f2-10-wet-first-clear-last from figs/F2/f2-10-wet-first-clear-last.py, function stages; fig:mel-stages -->
-<metadata id="m3-figure">{"name": "f2-10-wet-first-clear-last", "source": "figs/F2/f2-10-wet-first-clear-last.py", "function": "stages", "labels": ["fig:mel-stages"], "sha256": "caf2844352af3fadcee8eb940999cee49c544a4094febcecbf7a8d3b10dec81d", "kind": "story", "alt": "The same thin tube five times. First a dry powder. Then small drops at the wall. Then the powder has come off the wall and sinks into a liquid. Then one crystal is left in a clear liquid. At the end there is only clear liquid, half as high as the powder was."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-wet-first-clear-last", "source": "figs/F2/f2-10-wet-first-clear-last.py", "function": "stages", "labels": ["fig:mel-stages"], "sha256": "4eaa82314fe574561acd65ff590d02bc3183802e5e8637cdc79d924b7b324b2b", "kind": "story", "alt": "The same thin tube five times. First a dry powder. Then small drops at the wall. Then the powder has come off the wall and sinks into a liquid. Then one crystal is left in a clear liquid. At the end there is only clear liquid, half as high as the powder was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

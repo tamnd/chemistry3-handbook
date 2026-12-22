@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ iodine đo cái gì
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/02-what-the-clock-measures.md
-source_hash: bfa1663f
+source_hash: 1c150488
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,10 @@ $$ c - b = c_0 - b_0 - r\,t. $$
 Cốc chuyển màu khi vitamin C đã hết, lúc $c - b$ về đến không. Điều này xảy ra ở thời điểm
 $$ t_\mathrm{s} = \frac{c_0 - b_0}{r}. $$ {#eq:fas-switching-time}
 Đơn vị là (mol/L) chia cho mol/(L s), tức là s.
+:::
+
+::: lean der:fas-switching-time
+**Máy tính đã kiểm tra điều này.** Phần suy ra nói rằng iodine giữ "gần bằng không". Lean thay chỗ đó bằng một con số: cho đến lúc chuyển màu, $b$ không bao giờ vượt quá một giá trị $\beta$ nào đó. Với giai đoạn chậm, nó lấy tốc độ $k_0\,(m_0 - 2b)^2$, nên $r = k_0 m_0^2$ khi không có iodine. Số mũ hai là bậc hai của [@kerr2019], và @sec:how-an-order-is-found đem nó ra thử. Khi đó cốc không chuyển màu trước thời điểm của @eq:fas-switching-time, và cũng không muộn hơn thời điểm này nhân với $m_0^2/(m_0 - 2\beta)^2$. Nếu $\beta$ bằng một phần trăm của $m_0$ thì đó là 4 phần trăm. Lean không kiểm tra rằng iodine đúng là ít đến thế. Đó là việc của giai đoạn nhanh.
 :::
 
 Hãy xem công thức nói gì. Thời gian chờ là một lượng chia cho một tốc độ. Giai đoạn nhanh nhanh đến mức nào không quan trọng, miễn là nó nhanh. Và vitamin C giảm theo một đường thẳng, không theo một đường cong như của $\ce{N2O5}$. Giai đoạn chậm quyết định phần vitamin C mất đi, mà giai đoạn chậm không cảm nhận được có bao nhiêu vitamin C.

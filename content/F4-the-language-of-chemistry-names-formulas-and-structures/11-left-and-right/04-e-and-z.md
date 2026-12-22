@@ -81,7 +81,7 @@ Retinol in @fig:han-retinol has five double bonds. Four are in the chain, and ea
 Retinol, one of the forms of vitamin A. Each double bond of the chain has its letter.
 :::
 
-Do you see how much one skeleton says? A long name with four letters and four numbers is a set of instructions. If you draw a chain as a zigzag, you have already written every *E*, whether you wanted it or not. So take care when you draw a double bond: a drawing always has a letter, even if you do not know it. Section 11.6 shows how to draw that you do not know.
+Do you see how much one skeleton says? A long name with four letters and four numbers is a set of instructions. If you draw a chain as a zigzag, you have already chosen a letter for each double bond, whether you wanted it or not. So take care when you draw a double bond: a drawing always has a letter, even if you do not know it. Section 11.6 shows how to draw that you do not know.
 
 ::: check chk:han-double
 1. Has the double bond of but-1-ene, $\ce{CH2=CH-CH2-CH3}$, a letter?

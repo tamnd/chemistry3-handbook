@@ -1,0 +1,54 @@
+# F3, chapter 5. Change three lines of the budget and see the total. The still picture is figs/F3/f3-05-drag-a-line.py.
+inputs:
+  - key: marks
+    label: {en: "Marks of the syringe", vi: "Các vạch của ống tiêm"}
+    unit: "%"
+    min: 0
+    max: 4
+    step: 0.01
+    start: 2.31
+  - key: scale
+    label: {en: "Factor of the scale", vi: "Hệ số của cân"}
+    unit: "%"
+    min: 0
+    max: 4
+    step: 0.01
+    start: 1.15
+  - key: hand
+    label: {en: "Hand, five fills", vi: "Tay, năm lần bơm"}
+    unit: "%"
+    min: 0
+    max: 2
+    step: 0.01
+    start: 0.43
+readout:
+  - key: total
+    label: {en: "Together", vi: "Tất cả"}
+    unit: "%"
+    digits: 2
+  - key: share
+    label: {en: "Share of the largest line", vi: "Phần của dòng lớn nhất"}
+    unit: "%"
+    digits: 0
+say:
+  marks:
+    en: "The marks rule. The dotted frames show the budget of the chapter."
+    vi: "Các vạch quyết định. Khung chấm là bảng của chương này."
+  scale:
+    en: "The scale rules. The dotted frames show the budget of the chapter."
+    vi: "Cân quyết định. Khung chấm là bảng của chương này."
+  hand:
+    en: "The hand rules. The dotted frames show the budget of the chapter."
+    vi: "Tay quyết định. Khung chấm là bảng của chương này."
+  tie:
+    en: "Two or three lines are equally large, and none of them rules."
+    vi: "Hai hoặc ba dòng lớn bằng nhau, không dòng nào quyết định."
+checks:
+  - in: {marks: 2.31, scale: 1.15, hand: 0.43}
+    out: {total: 2.617537010244554, share: 77.88221557323214, say: marks}
+  - in: {marks: 2.31, scale: 1.15, hand: 0}
+    out: {total: 2.581975987494849, share: 80.04230042300424, say: marks}
+  - in: {marks: 0, scale: 1.15, hand: 0.43}
+    out: {total: 1.2310158406779337, share: 87.2706876072324, say: scale}
+  - in: {marks: 1, scale: 1, hand: 1}
+    out: {total: 1.734358671094304, share: 33.244680851063826, say: tie}

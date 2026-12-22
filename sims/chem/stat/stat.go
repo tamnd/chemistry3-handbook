@@ -109,3 +109,46 @@ func ChiSquare(got []int, want []float64) (chi2 float64, groups int) {
 	}
 	return chi2, groups
 }
+
+// Student gives the part of the cases in which the t of Student with that many degrees of freedom lies between -t and t.
+// For whole degrees of freedom it is a finite sum in the angle atan(t/sqrt(free)).
+func Student(t float64, free int) float64 {
+	if free < 1 {
+		return math.NaN()
+	}
+	sin, cos := math.Sincos(math.Atan(t / math.Sqrt(float64(free))))
+	if free%2 == 1 {
+		sum, term := 0.0, cos
+		for k := 3; k <= free; k += 2 {
+			sum += term
+			term *= cos * cos * float64(k-1) / float64(k)
+		}
+		return 2 / math.Pi * (math.Atan(t/math.Sqrt(float64(free))) + sin*sum)
+	}
+	sum, term := 0.0, 1.0
+	for k := 2; k <= free; k += 2 {
+		sum += term
+		term *= cos * cos * float64(k-1) / float64(k)
+	}
+	return sin * sum
+}
+
+// StudentFactor gives the t that holds the part p of the cases, for 0 < p < 1. For p = 0.95 it is the t95 of the tables.
+func StudentFactor(p float64, free int) float64 {
+	if free < 1 || !(p > 0 && p < 1) {
+		return math.NaN()
+	}
+	low, high := 0.0, 1.0
+	for Student(high, free) < p {
+		low, high = high, 2*high
+	}
+	for range 100 {
+		mid := (low + high) / 2
+		if Student(mid, free) < p {
+			low = mid
+		} else {
+			high = mid
+		}
+	}
+	return (low + high) / 2
+}

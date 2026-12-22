@@ -61,7 +61,7 @@ For @exr:dis-k-from-three. Three glasses after shaking. The numbers are invented
 :::
 
 ::: exercise exr:dis-why-it-spits {level=2 kind=computation}
-In @ex:dis-pressure the first shake of a funnel with ether adds 58.6 kPa. The tap is opened, and gas leaves until the pressure is 101.3 kPa again. What leaves is a mixture of air and vapour, and both get thinner by the same factor. Then the tap is shut, and the next shake fills the gas with vapour again. How large is the surplus now? And after one more round? A colleague vents once, hears nothing at the third shake, and says that the funnel is "used to it". What has changed in truth?
+In @ex:dis-pressure the first shake of a funnel with ether adds 58.6 kPa. The tap is opened, and gas leaves until the pressure is 101.3 kPa again. What leaves is a mixture of air and vapour, and both get thinner by the same factor. Then the tap is shut, and the next shake fills the gas with vapour again. How large is the surplus now? And after one more round? A colleague opens the tap after each shake, hears hardly anything at the third one, says that the funnel is "used to it", and does not open it any more. What has changed in truth?
 :::
 
 ::: exercise exr:dis-150-watts {level=2 kind=computation}
