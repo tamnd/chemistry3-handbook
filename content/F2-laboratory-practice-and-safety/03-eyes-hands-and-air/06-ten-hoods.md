@@ -12,7 +12,7 @@ Write down your guess before you start: I will judge ______ of the ten hoods rig
 
 ::: lab lab:eha-hood-on-paper (Ten hoods) {kind=activity materials=none}
 
-The hoods of @fig:eha-lab-hoods-one and @fig:eha-lab-hoods-two are all drawn from the side, with the room on the left. The red dots are a vapour that nobody should breathe. If nothing else is said, the fan runs.
+The hoods of @fig:eha-lab-hoods-one and @fig:eha-lab-hoods-two are all drawn from the side, with the room on the left. The red dots are a vapour that nobody should breathe. They look the same in each picture, so they do not tell you where the vapour goes. If nothing else is said, the fan runs.
 
 ::: figure fig:eha-lab-hoods-one {fig=f2-03-lab-hoods-one width=1}
 The first six hoods. In E the large box stands on blocks.
@@ -32,8 +32,8 @@ The other four. In G somebody walks past at 1.4 m/s. In H a strip of tissue hang
 
 ## Compare
 
-| Hood | Vapour at the face? | What happens, and what repairs it |
-| --- | --- | --- |
+| Hood | At the face? | What happens, and what repairs it |
+| ------ | ------------ | ------------------------------------------------------------------ |
 | A | yes | The beaker stands at the edge, in the air that curls in front of the chest. It goes 15 cm behind the opening. |
 | B | no | Nothing is wrong. The sash is low, the beaker stands deep inside, and both slots are free. |
 | C | yes | The bottles block the lower slot, and the air turns round in front of them. They go back to their cupboard. |

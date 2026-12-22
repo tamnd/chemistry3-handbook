@@ -25,7 +25,7 @@ Read this first. The liquid is water with food colour, and that is all it ever i
 - **Not for drinking.** Write "not for drinking" on the cup with the colour. Cup, bowl and spoon of this lab do not go back to the kitchen.
 - **The floor:** lay old newspapers under the table and the chair, and wipe up drops at once, because a wet floor is slippery.
 - **Throw away:** each pair goes into the household bin as soon as it has been looked at, and the bin goes where no child can reach it. The coloured water goes down the sink with more water. No glove is used twice.
-- **In an eye:** rinse at once with a lot of running water, call the poison centre while you rinse, and do not stop until they tell you to.
+- **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **If something goes wrong:** if somebody cannot breathe, or if a face swells, call the emergency number of your country at once. Write both numbers here before you start: ______
 
 :::
@@ -33,7 +33,7 @@ Read this first. The liquid is water with food colour, and that is all it ever i
 Before a chemist starts, the four steps of F2, Chapter 1, stand on a sheet of paper. Here is the sheet for this lab. Fill in the open places.
 
 | Line | For this lab |
-| --- | --- |
+| ------------------ | ------------------------------------------------------------ |
 | Task, date | five times out of wet gloves; date: ______ |
 | Who does it, who is near | ______ |
 | Recognize | coloured drops that fly; an allergy to gloves; gloves within reach of a small child; a wet floor |
@@ -46,7 +46,7 @@ Before a chemist starts, the four steps of F2, Chapter 1, stand on a sheet of pa
 **On the table.** @fig:eha-lab-gloves-setup shows where the things stand.
 
 | Thing | What to look for |
-| --- | --- |
+| ------------------------------ | ------------------------------------------------ |
 | Six pairs of thin nitrile gloves | five for you and one for the helper; they fit, and they are not too tight |
 | Cup with 50 mL of water and 20 drops of food colour | a strong colour, red or blue; 20 drops are about 1 mL |
 | Plastic spoon | a teaspoon, only for this lab |
@@ -55,7 +55,7 @@ Before a chemist starts, the four steps of F2, Chapter 1, stand on a sheet of pa
 | Pen, soap, towel | the pen marks old stains |
 
 ::: figure fig:eha-lab-gloves-setup {fig=f2-03-lab-gloves-setup width=1}
-The table before the first try. The helper sits on the other side, with glasses and gloves too.
+The table in the first try, seen from above. The helper sits on the other side, outside the picture, with glasses and gloves too.
 :::
 
 **One try.**
@@ -79,7 +79,7 @@ Do this five times, each time with new gloves. At the end the helper takes the l
 
 **The particles:** a spot 2 mm wide with a film of water 0.02 mm thick is 0.06 µL. It has about $2 \times 10^{18}$ molecules of water. You see it only because of the colour. With a liquid without a colour the count on your sheet would be zero, and the molecules would be there.
 
-**The symbols:** you count rare things, and such a count has a spread of its own. If a hand like yours gets $N$ spots as a mean, the single tries spread by about $\sqrt{N}$. So a count of 8 is 8 ± 3, and a count of 3 is 3 ± 2.
+**The symbols:** you count rare things, and such a count has a spread of its own. If a hand like yours gets $N$ spots as a mean, the single counts spread by about $\sqrt{N}$. So a count of 8 is 8 ± 3, and a count of 3 is 3 ± 2.
 
 ## The analysis
 
@@ -89,7 +89,7 @@ We foretell that the count falls from try to try, and that it does not get to ze
 2. **Do you learn?** Add the first two counts and call the sum $N_1$. Add the last two and call it $N_2$. The gap $N_1 - N_2$ is uncertain by about $\sqrt{N_1 + N_2}$. Divide the one by the other. With 1 or less you have seen nothing. From 3 on it is not chance.
 3. **Where?** Lay the five sheets with the hands side by side. This is worth more than all the counts. Spots at the wrist of the first hand come from step 1: you pinched too near the skin. Spots on the bare fingers come from step 4: a finger slid under the edge and met the outside.
 4. **The door.** Look at the five prints. On which sheet do you no longer see any colour? So many things would have got something from your glove.
-5. **Compare.** In how many of your five tries was there at least one spot?
+5. **Compare.** How many of your five sheets with hands have at least one spot?
 
 ::: figure fig:eha-lab-gloves-result {fig=f2-03-lab-gloves-result width=0.8}
 A simulated result, with a fixed start of the random numbers. Each bar has the length of the root of its count to both sides.
@@ -114,10 +114,10 @@ These are the causes that we expect, because nobody has sent us a result yet.
 - **The fingertips are coloured under the glove.** The glove had a hole, or water ran in at the cuff. This try does not count for the five steps, but write it down. In a laboratory it would have counted.
 - **The glove tears at step 1.** It is too small, or a fingernail caught it. Pinch with the soft part of the finger.
 - **The glove does not slide off.** The hand was still damp when it went in. Dry your hands longer.
-- **You cannot tell old spots from new ones.** Draw the circles again before each try, or do the last tries on another day.
+- **You cannot tell old spots from new ones.** Draw the circles again before each try, or go on another day.
 
 ## Change one thing
 
-- Take the gloves off in your own way, without the five steps, three times. In the hospital 44 percent of the people had the liquid on the skin that way, and 24 percent with the steps. Is your gap as large? Could five tries show it at all?
+- Take the gloves off in your own way, without the five steps, three times. In the hospital 44 percent of the people had the liquid on the skin that way, and 24 percent with the steps. Is your gap as large? Could a count of five times show it at all?
 - Do the lab with somebody who has never read this chapter. Read the safety box together first. Then only show the pictures. With a third person only read the words aloud. Which of the two teaches better?
 - After the wash, look at the towel. Is there colour on it? Where would you hang such a towel in a laboratory, or what would you take in its place?

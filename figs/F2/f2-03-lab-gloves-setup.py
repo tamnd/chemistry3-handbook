@@ -12,7 +12,7 @@ def oval(x, y, a, b, n=48):
 
 
 @figure("f2-03-lab-gloves-setup", size=(FULL, 3.0), kind="drawing",
-        alt="A table from above, covered with newspaper. In the middle stands a wide bowl, and two gloved hands are over it. On the left lie five pairs of folded gloves and two "
+        alt="A table from above, covered with newspaper. In the middle stands a wide bowl, and two gloved hands are over it. On the left lie four pairs of folded gloves and two "
             "pairs of safety glasses. On the right stand a cup with red water, marked not for drinking, with a spoon beside it, and ten sheets of white paper with a pen. "
             "Under the table edge on the right there is a bin with a lid.")
 def table(c):
@@ -22,11 +22,11 @@ def table(c):
         for k in range(5):
             c.segment((x, y + 0.55 * k + 0.2), (x + 3.2, y + 0.55 * k + 0.2), color="light", width=0.5)
     # gloves
-    for k in range(5):
+    for k in range(4):
         x, y = 0.75, 6.0 - 0.72 * k
         for d in (0.0, 0.18):
             c.rounded_rect(x + d, y - d * 0.5, x + 1.5 + d, y + 0.42 - d * 0.5, 0.1, fill=tint(GLOVE, 0.45), color=GLOVE, width=0.8)
-    c.text((0.75, 6.95), "five pairs of gloves", pos="right", gap=0)
+    c.text((0.75, 6.95), "four more pairs", pos="right", gap=0)
     # two pairs of glasses
     for y in (1.75, 0.95):
         for x in (0.95, 1.65):
