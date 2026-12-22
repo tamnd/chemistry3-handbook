@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.79pt" height="186.09pt" viewBox="0 0 300.79 186.09">
-<!-- figure p2-06-time-against-vitamin-c from figs/P2/p2-06-time-against-vitamin-c.py, function time_against_vitamin_c; no label -->
-<metadata id="m3-figure">{"name": "p2-06-time-against-vitamin-c", "source": "figs/P2/p2-06-time-against-vitamin-c.py", "function": "time_against_vitamin_c", "labels": [], "sha256": "8cb6aa433cdf7af8644a85c9e99dd00483c7a747c71cc5d506eda1484ef8a521", "kind": "graph", "sidecar": "10dc46fd6f9ed1175c0007c8e9270bee1221ff74a60c5bd5e544f24604834884", "alt": "A graph of the switch time against the vitamin C at the start. Two measured times stand above each of five concentrations, from about 46 seconds at 1.6 millimoles per litre to 227 seconds at 6.5. They lie near a straight line with a slope of 37.0 plus or minus 2.1 seconds for each millimole per litre. Extended, the line passes near zero."}</metadata>
+<!-- figure p2-06-time-against-vitamin-c from figs/P2/p2-06-time-against-vitamin-c.py, function time_against_vitamin_c; fig:fas-time-against-vitamin-c -->
+<metadata id="m3-figure">{"name": "p2-06-time-against-vitamin-c", "source": "figs/P2/p2-06-time-against-vitamin-c.py", "function": "time_against_vitamin_c", "labels": ["fig:fas-time-against-vitamin-c"], "sha256": "8cb6aa433cdf7af8644a85c9e99dd00483c7a747c71cc5d506eda1484ef8a521", "kind": "graph", "sidecar": "10dc46fd6f9ed1175c0007c8e9270bee1221ff74a60c5bd5e544f24604834884", "alt": "A graph of the switch time against the vitamin C at the start. Two measured times stand above each of five concentrations, from about 46 seconds at 1.6 millimoles per litre to 227 seconds at 6.5. They lie near a straight line with a slope of 37.0 plus or minus 2.1 seconds for each millimole per litre. Extended, the line passes near zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

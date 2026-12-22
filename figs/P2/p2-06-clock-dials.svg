@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.04pt" height="184.87pt" viewBox="0 0 374.04 184.87">
-<!-- figure p2-06-clock-dials from figs/P2/p2-06-clock-dials.py, function clock_dials; no label -->
-<metadata id="m3-figure">{"name": "p2-06-clock-dials", "source": "figs/P2/p2-06-clock-dials.py", "function": "clock_dials", "labels": [], "sha256": "8d9bafee54d48ee8eb6f4aee61a1152a351403fad4db9c8280969a31c442be66", "kind": "graph", "alt": "Above, six glasses, one for each minute from 0 to 300 seconds: the glasses at 0, 60 and 120 seconds are clear, those at 180, 240 and 300 are blue. Below, on the same time axis, vitamin C falls in a straight line to zero at 121 seconds, and from then on iodine rises."}</metadata>
+<!-- figure p2-06-clock-dials from figs/P2/p2-06-clock-dials.py, function clock_dials; fig:fas-clock-dials -->
+<metadata id="m3-figure">{"name": "p2-06-clock-dials", "source": "figs/P2/p2-06-clock-dials.py", "function": "clock_dials", "labels": ["fig:fas-clock-dials"], "sha256": "8d9bafee54d48ee8eb6f4aee61a1152a351403fad4db9c8280969a31c442be66", "kind": "graph", "alt": "Above, six glasses, one for each minute from 0 to 300 seconds: the glasses at 0, 60 and 120 seconds are clear, those at 180, 240 and 300 are blue. Below, on the same time axis, vitamin C falls in a straight line to zero at 121 seconds, and from then on iodine rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

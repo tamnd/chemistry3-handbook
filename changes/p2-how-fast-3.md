@@ -1,0 +1,1 @@
+- Added: Section 3 of "How Fast?", How an order is found: the rate law, the order as a slope with its error, and a clock that you foretell.

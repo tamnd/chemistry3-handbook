@@ -1,7 +1,7 @@
 title: How Fast?
 budget: 52
-concepts: [rate-of-reaction]
-figures: [p2-06-opening, p2-06-shrinking-boxes, p2-06-two-averages, p2-06-tangent-on-curve, p2-06-one-rate-three-slopes, p2-06-two-reactions, p2-06-three-views-clock, p2-06-tap-and-sponge, p2-06-curves-of-the-clock, p2-06-the-clock-is-a-rate-meter, p2-06-why-so-sudden]
+concepts: [rate-of-reaction, rate-law, rate-constant, order-of-reaction]
+figures: [p2-06-opening, p2-06-shrinking-boxes, p2-06-two-averages, p2-06-tangent-on-curve, p2-06-one-rate-three-slopes, p2-06-two-reactions, p2-06-three-views-clock, p2-06-tap-and-sponge, p2-06-curves-of-the-clock, p2-06-the-clock-is-a-rate-meter, p2-06-why-so-sudden, p2-06-one-change-grid, p2-06-time-against-vitamin-c, p2-06-time-against-iodine, p2-06-log-log-iodine, p2-06-orders-overlaid, p2-06-peroxide-hides, p2-06-two-papers, p2-06-clock-dials]
 sims: [vitamin-c-clock, arrhenius-1921]
 data: [kerr-2019, daniels-johnston-1921]
 sources: [kerr2019, alsaleh2025, daniels1921, wright2002a, libretexts2026, dailymed2023, sweeney2014, medlineplus2025, poisoncontrol2026]

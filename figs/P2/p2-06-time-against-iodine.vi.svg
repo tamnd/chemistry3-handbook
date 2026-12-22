@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.07pt" height="186.05pt" viewBox="0 0 304.07 186.05">
-<!-- figure p2-06-time-against-iodine from figs/P2/p2-06-time-against-iodine.py, function time_against_iodine; no label -->
-<metadata id="m3-figure">{"name": "p2-06-time-against-iodine", "source": "figs/P2/p2-06-time-against-iodine.py", "function": "time_against_iodine", "labels": [], "sha256": "f3c992dbcb7360236ca684d5f65a91bd61d06a46238d026fce4d88f767145109", "kind": "graph", "sidecar": "9ea60fd25d189f10d27b9def92e71fe216ce1bad8e66274a7a401fb4de513ad0", "alt": "A graph of the switch time against the iodide in the glass. Two measured times stand above each of five concentrations. The means fall from 461 seconds at 3.5 millimoles per litre to 266, 120, 50 and 21 seconds at 13.3. The fall is steep at first and then flat. No line is drawn."}</metadata>
+<!-- figure p2-06-time-against-iodine from figs/P2/p2-06-time-against-iodine.py, function time_against_iodine; fig:fas-time-against-iodine -->
+<metadata id="m3-figure">{"name": "p2-06-time-against-iodine", "source": "figs/P2/p2-06-time-against-iodine.py", "function": "time_against_iodine", "labels": ["fig:fas-time-against-iodine"], "sha256": "f3c992dbcb7360236ca684d5f65a91bd61d06a46238d026fce4d88f767145109", "kind": "graph", "sidecar": "9ea60fd25d189f10d27b9def92e71fe216ce1bad8e66274a7a401fb4de513ad0", "alt": "A graph of the switch time against the iodide in the glass. Two measured times stand above each of five concentrations. The means fall from 461 seconds at 3.5 millimoles per litre to 266, 120, 50 and 21 seconds at 13.3. The fall is steep at first and then flat. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

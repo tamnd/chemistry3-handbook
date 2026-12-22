@@ -17,3 +17,10 @@ title: Solutions
 3. No. The wait uses 3.3 of about 91 mmol/L. The vitamin C is gone, and the peroxide goes on.
 4. The rate is \qty{0.0020}{mol/L} divided by \qty{80}{s}, so $\qty{2.5e-5}{mol/(L s)}$. With 0.0010 mol/L of vitamin C the wait is 40 s, because the slow step does not know how much vitamin C there is.
 :::
+
+::: answer chk:how-an-order-is-found
+1. Order two, because $3^2 = 9$. If nothing changes, the order is zero, because $3^0 = 1$.
+2. The rate also grows with the temperature. The slope then mixes the two effects, and it comes out too large.
+3. The line of order one is less steep than the points. The line of order three is steeper than they are.
+4. The overall order is three. For $r$ in mol/(L s) the constant has the unit $\mathrm{L^2/(mol^2\,s)}$.
+:::
