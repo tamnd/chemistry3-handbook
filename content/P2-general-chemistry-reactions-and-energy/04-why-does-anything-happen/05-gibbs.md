@@ -100,7 +100,7 @@ A person who eats 8400 kJ in a day and keeps the same mass. The heat gives the r
 
 ## What the sign does not tell you {#sec:why-gibbs-limits}
 
-You can keep hydrogen and oxygen together in a flask at room temperature, and you see no water form. A value of −237 kJ/mol does not set the gases on fire. $\Delta G$ compares the end with the start, and it says nothing about the way between them or how long it takes. That is why the list says "can run". Chapter 6 is about the time.
+Hydrogen and oxygen can stand together in a flask of a laboratory at room temperature, and nobody sees water form. The mixture still explodes with one spark, so this is not a flask for a home. A value of −237 kJ/mol does not set the gases on fire. $\Delta G$ compares the end with the start, and it says nothing about the way between them or how long it takes. That is why the list says "can run". Chapter 6 is about the time.
 
 The second limit is the small circle. $\Delta G^\circ$ belongs to pure substances, to gases at 1 bar and to 1 mole in a litre. The water in your cold pack starts with no ions in it, and air holds much less water vapour than 1 bar of it. Then $\Delta G$ differs from $\Delta G^\circ$, and near zero even the sign can change. Chapter 5 has the correction.
 

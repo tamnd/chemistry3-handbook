@@ -70,7 +70,7 @@ Rubber gets warm when you stretch it, and cool when it gets short. At twice the 
 
 1. Now let the band get short slowly, so that it keeps the temperature of the room. It takes in heat from the air. Is its entropy larger when it is long or when it is short? Use @eq:why-heat-over-t.
 2. @fig:why-problem-rubber-band shows a model: a chain of ten links, and each link points to the left or to the right. In how many ways can the chain be ten links long to the right? In how many ways can its ends meet? Where have you seen this count before?
-3. A weight hangs from a rubber band. Suppose that you warm the band with a hair dryer. The model says that something unexpected happens. What?
+3. This part is for paper only. A small weight hangs from a rubber band, and the air around the band gets warmer. The model says that something unexpected happens. What?
 
 ::: figure fig:why-problem-rubber-band {fig=p2-04-problem-rubber-band width=1}
 A rubber band, and a chain of ten links as a model of one of its molecules. The links of the short chain are drawn a little above each other so that you can see them.
@@ -124,7 +124,7 @@ The heat flows of a fridge. The widths of the arrows are to scale for the best p
 :::
 
 ::: exercise exr:why-two-waters {level=2 kind=computation}
-You pour one kilogram of water at 80 °C into one kilogram at 20 °C, and no heat gets out. Each of them takes 4.18 kJ to warm by one kelvin.
+One kilogram of water at 80 °C flows into one kilogram at 20 °C, and no heat gets out. Each of them takes 4.18 kJ to warm by one kelvin.
 
 1. What is the temperature at the end? How much does the entropy of the hot water change, and how much that of the cold water?
 2. Show with the numbers that the two kilograms do not go back to 80 °C and 20 °C.

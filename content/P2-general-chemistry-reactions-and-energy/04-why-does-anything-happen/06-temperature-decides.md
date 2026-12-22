@@ -41,7 +41,7 @@ $$ T = \frac{\qty{178.32}{kJ/mol}}{\qty{0.1606}{kJ/(mol K)}} = \qty{1110}{K}, $$
 which is about 840 °C.
 :::
 
-How good is this? We used values of 25 °C for a red-hot kiln. People have also measured the heat capacities of the three substances up to high temperatures, and a table made with them has $\Delta G^\circ$ at 1100 K and at 1200 K [@stern1969]. Between the two it crosses zero near 1158 K. And there is a direct test: heat limestone in a closed vessel and read the pressure of the gas. It reaches one atmosphere at 898 °C, or 1171 K, in the measurements of Johnston, as a report on kilns gives them [@emley1913, page 12].
+How good is this? We used values of 25 °C for a red-hot kiln. People have also measured the heat capacities of the three substances up to high temperatures, and a table made with them has $\Delta G^\circ$ at 1100 K and at 1200 K [@stern1969]. Between the two it crosses zero near 1158 K. And there is a direct test: a laboratory heats limestone in a closed vessel that is built for this, and reads the pressure of the gas. It reaches one atmosphere at 898 °C, or 1171 K, in the measurements of Johnston, as a report on kilns gives them [@emley1913, page 12].
 
 So the estimate from two numbers for room temperature is 5 percent too low. For a first look that is good enough, and @fig:why-limestone-turn shows why. The points of the better table lie almost on our straight line. They leave it slowly, because $\Delta H$ and $\Delta S$ both change a little and the two changes partly cancel in $\Delta G$.
 
@@ -87,5 +87,5 @@ Diamond lies 2.90 kJ/mol above graphite at 25 °C and 1 bar. The table knows the
 1. A reaction has $\Delta H = \qty{-50}{kJ/mol}$ and $\Delta S = \qty{-100}{J/(mol K)}$. At which temperatures can it run by itself?
 2. For hydrogen peroxide a friend computes a turning temperature of −1559 K. What does this number say about the reaction?
 3. Ammonia forms with $\Delta H^\circ = \qty{-92.22}{kJ/mol}$ and $\Delta S^\circ = \qty{-198.75}{J/(mol K)}$ for two moles. Where does the answer turn? Why would a factory still like a hot reactor?
-4. You heat limestone in the open air, which has little carbon dioxide in it. Does it begin to fall apart below or above 1171 K?
+4. A kiln heats limestone in the open air, which has little carbon dioxide in it. Does it begin to fall apart below or above 1171 K?
 :::
