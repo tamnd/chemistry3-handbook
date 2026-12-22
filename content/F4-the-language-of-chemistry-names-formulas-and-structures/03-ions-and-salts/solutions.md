@@ -32,3 +32,18 @@ title: Answers
 4. The 2 counts iron ions, and the numeral gives the charge. Three oxides carry six negative charges, and two irons share them: three each. It is iron(III) oxide.
 5. In copper(I) oxide, $\ce{Cu2O}$, with 88.8 percent copper. Copper(II) oxide, $\ce{CuO}$, has 79.9 percent. The smaller charge needs less oxygen for each copper ion, as with iron.
 :::
+
+::: answer chk:water-in-the-crystal
+1. Cobalt(II) chloride hexahydrate; $\ce{Na2CO3*10H2O}$.
+2. Eleven: four in the sulfate ion and one in each of the seven water molecules.
+3. Gypsum is 20.93 percent water, so $5.00 \times 0.2093 = 1.05$ g.
+4. Right: without the water the salt is white, so the colour has to do with the water. Wrong: "wet" is water between the grains, in any amount. This water has fixed places in the crystal, five molecules for each copper ion.
+5. The one without water. Its share of iron is 36.8 percent and the other one has 20.1 percent, so it has 1.8 times as much.
+:::
+
+::: answer chk:molecules-and-acids
+1. Sulfur tetrafluoride, dinitrogen pentoxide, sodium oxide. The last one is a salt. The charges of $\ce{Na+}$ and $\ce{O^2-}$ fix the count, so the name does not say it.
+2. $\ce{BCl3}$, $\ce{N2F4}$ and $\ce{FeBr3}$.
+3. Nitrate gives nitric acid, $\ce{HNO3}$, and nitrite gives nitrous acid, $\ce{HNO2}$. Both ions have one charge, so there is one hydrogen.
+4. The name counts the atoms of one molecule: four phosphorus and ten oxygen, $\ce{P4O10}$. The formula $\ce{P2O5}$ gives the right ratio, and you will find it in old books, but no molecule in this solid has two phosphorus atoms.
+:::
