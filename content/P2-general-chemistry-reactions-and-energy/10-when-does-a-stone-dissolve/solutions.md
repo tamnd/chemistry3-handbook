@@ -192,7 +192,7 @@ With $\ce{X-}$ there first, $s = K_\mathrm{sp}/y^2$. With $\ce{M^2+}$ there firs
 ::: solution exr:sto-which-ion
 The law is $[\ce{M^2+}]\,[\ce{X-}]^2 = K_\mathrm{sp}$. With $y$ of $\ce{X-}$, the salt adds $s$ of $\ce{M^2+}$ and hardly changes $\ce{X-}$: $s\,y^2 = K_\mathrm{sp}$. With $y$ of $\ce{M^2+}$, the salt adds $2s$ of $\ce{X-}$: $y\,(2s)^2 = K_\mathrm{sp}$.
 
-For $K_\mathrm{sp} = 2.5 \times 10^{-11}$ and $y = 0.010$ the first gives $s = 2.5 \times 10^{-7}$ and the second $s = 2.5 \times 10^{-5}$. In pure water it was $1.8 \times 10^{-4}$. Is $y$ large enough? The fluoride from the salt is $5.0 \times 10^{-7}$ in the first case and $5.0 \times 10^{-5}$ in the second, and the calcium is $2.5 \times 10^{-5}$ in the second. All of it is far below 0.010. The ion with the square works harder, as long as $y$ is larger than the solubility in pure water.
+For $K_\mathrm{sp} = 2.5 \times 10^{-11}$ and $y = 0.010$ the first gives $s = 2.5 \times 10^{-7}$ and the second $s = 2.5 \times 10^{-5}$. In pure water it was $1.8 \times 10^{-4}$. Is $y$ large enough? The fluoride from the salt is $5.0 \times 10^{-7}$ in the first case and $5.0 \times 10^{-5}$ in the second, and the calcium is $2.5 \times 10^{-5}$ in the second. All of it is far below 0.010. The ion with the square works harder at every $y$. To see it, count both ions in full. With $\ce{X-}$ there first the law is $s\,(y + 2s)^2 = K_\mathrm{sp}$, and with $\ce{M^2+}$ there first it is $(s + y)\,(2s)^2 = K_\mathrm{sp}$. For the same $s$ the first left side is larger by $s\,y^2$, so there a smaller $s$ is enough. When $y$ is small, the difference is small too, and the short formulas do not hold.
 :::
 
 ::: hint exr:sto-middle-of-the-line
@@ -208,7 +208,7 @@ At the end the share of marked silver is the same in the water and at the surfac
 :::
 
 ::: answer exr:sto-count-the-surface
-The water has $1.3 \times 10^{-6}$ mol of silver. The surface has 49 times as much, $6.5 \times 10^{-5}$ mol. The powder has $7.0 \times 10^{-3}$ mol, so 0.93 percent of it lies outside. For cubes the skin is $6 \times 0.28/a$ of the volume, and $a$ is about 180 nm. This counts only the uppermost layer, and it takes the grains as whole cubes without cracks.
+The water has $1.3 \times 10^{-6}$ mol of silver. The surface has 49 times as much, $6.4 \times 10^{-5}$ mol. The powder has $7.0 \times 10^{-3}$ mol, so 0.9 percent of it lies outside. For cubes the skin is $6 \times 0.28/a$ of the volume, and $a$ is about 180 nm. This counts only the uppermost layer, and it takes the grains as whole cubes without cracks.
 :::
 
 ::: hint exr:sto-flake-and-ball
