@@ -100,7 +100,7 @@ $$ r = \frac{c_0}{t_\mathrm{s}} = \qty{2.73e-5}{mol/(L s)}. $$
 How much of the peroxide does this use? The authors take 15 mL of 3 percent peroxide in 145 mL. With 30 g in a litre and 34.01 g/mol this is \qty{0.091}{mol/L}. The slow step takes one peroxide for each vitamin C, so it uses $\qty{3.263e-3}{mol/L} / \qty{0.091}{mol/L} = \qty{0.036}{}$ of it, less than 4 percent. "Large excess" is a fair name here.
 :::
 
-This is about twice the rate of the gas in @ex:fas-two-averages, although one reaction runs in a warm drink and the other in a vessel at 55 °C.
+This is about twice the rate of the gas in @ex:fas-two-averages, although one reaction runs in a glass on a table and the other in a sealed vessel at 55 °C.
 
 ## Why so sudden? {#sec:fas-why-so-sudden}
 

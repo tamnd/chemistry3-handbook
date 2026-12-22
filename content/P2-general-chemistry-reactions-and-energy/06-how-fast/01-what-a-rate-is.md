@@ -59,7 +59,7 @@ How fast is the reaction at 9 minutes, and not over some interval around it? Mak
 The slopes settle down. The straight line through the two points turns into the [tangent]{.idx}, the line that touches the curve at 9 minutes and has its direction there. Its slope is the derivative $\mathrm{d}p/\mathrm{d}t$ of math3:N1, Chapter 7: $-13.4$ mmHg/min at this moment. In @fig:fas-tangent-on-curve you see the line turn.
 
 ::: figure fig:fas-tangent-on-curve {fig=p2-06-tangent-on-curve width=1 interactive=tangent-on-curve}
-The slope at one time. The line through two points 12 min apart falls by 14.1 mmHg per minute, the curve at 9 min by 13.4. Bring the points together. The dots are readings of run 26 [@daniels1921], the curve is the fit to them.
+The slope at one time. The line through two points 12 min apart falls by 14.1 mmHg per minute, the curve at 9 min by 13.4. The closer the two points, the nearer the two slopes. The dots are readings of run 26 [@daniels1921], the curve is the fit to them.
 :::
 
 The minus sign says that $\ce{N2O5}$ goes away. It says nothing about the reaction running backward.
