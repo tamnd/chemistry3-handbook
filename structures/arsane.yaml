@@ -1,0 +1,14 @@
+id: arsane
+name: arsane
+vi: arsine
+formula: AsH3
+smiles: "[AsH3]"
+pairs: [1]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Hellwege and Hellwege, "Landolt-Bornstein", group II, volume 7, 1976'
+  xyz:
+    - [0, 0.07, 0]
+    - [1.2558, -0.77, 0]
+    - [-0.6279, -0.77, 1.0875]
+    - [-0.6279, -0.77, -1.0875]

@@ -1,0 +1,14 @@
+id: chlorine-trifluoride
+name: chlorine trifluoride
+vi: chlorine trifluoride
+formula: ClF3
+smiles: "F[Cl](F)F"
+pairs: [3, 2, 3, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [0, -1], [1, 0]]}
+space:
+  source: "Harmony and co-authors, J. Phys. Chem. Ref. Data 8, 619 (1979), page 633, 10.1063/1.555605, from D. F. Smith 1953: Cl-F 1.598 and 1.698 angstroms, F-Cl-F 87.5 degrees"
+  xyz:
+    - [0, 1.598, 0]
+    - [0, 0, 0]
+    - [1.6964, 0.0741, 0]
+    - [-1.6964, 0.0741, 0]

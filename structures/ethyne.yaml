@@ -1,0 +1,14 @@
+id: ethyne
+name: ethyne
+vi: ethyne
+formula: C2H2
+smiles: "C#C"
+pairs: [0, 0]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Kuchitsu, "Structure of Free Polyatomic Molecules", 1998, 10.1007/978-3-642-45748-7 and of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0.6013, 0, 0]
+    - [-0.6013, 0, 0]
+    - [1.6644, 0, 0]
+    - [-1.6644, 0, 0]

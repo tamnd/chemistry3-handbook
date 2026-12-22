@@ -4,3 +4,9 @@ vi: carbon dioxide
 formula: CO2
 smiles: "O=C=O"
 layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [1.1621, 0, 0]
+    - [0, 0, 0]
+    - [-1.1621, 0, 0]

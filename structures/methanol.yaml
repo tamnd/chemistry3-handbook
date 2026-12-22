@@ -1,0 +1,16 @@
+id: methanol
+name: methanol
+vi: methanol
+formula: CH4O
+smiles: "CO"
+pairs: [0, 2]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Venkateswarlu and Gordy 1955, 10.1063/1.1742240"
+  xyz:
+    - [0, -0.0503, 0.6685]
+    - [0, -0.0503, -0.7585]
+    - [0, -1.0807, 1.0417]
+    - [0.8924, 0.465, 1.0417]
+    - [-0.8924, 0.465, 1.0417]
+    - [0, 0.8544, -1.0677]

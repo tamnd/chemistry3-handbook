@@ -1,0 +1,16 @@
+id: ethene
+name: ethene
+vi: ethene
+formula: C2H4
+smiles: "C=C"
+pairs: [0, 0]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0.6695, 0, 0]
+    - [-0.6695, 0, 0]
+    - [1.2321, 0, 0.9289]
+    - [1.2321, 0, -0.9289]
+    - [-1.2321, 0, 0.9289]
+    - [-1.2321, 0, -0.9289]

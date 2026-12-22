@@ -1,0 +1,13 @@
+id: carbonyl-sulfide
+name: carbonyl sulfide
+vi: carbonyl sulfide
+formula: COS
+smiles: "O=C=S"
+pairs: [2, 0, 2]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [1.16, 0, 0]
+    - [0, 0, 0]
+    - [-1.56, 0, 0]

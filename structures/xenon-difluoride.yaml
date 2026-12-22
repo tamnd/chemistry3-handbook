@@ -1,0 +1,13 @@
+id: xenon-difluoride
+name: xenon difluoride
+vi: xenon difluoride
+formula: F2Xe
+smiles: "F[Xe]F"
+pairs: [3, 3, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Bürger and Ma 1993, 10.1006/jmsp.1993.1043"
+  xyz:
+    - [1.9744, 0, 0]
+    - [0, 0, 0]
+    - [-1.9744, 0, 0]

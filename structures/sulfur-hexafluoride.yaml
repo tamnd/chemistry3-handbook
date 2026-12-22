@@ -1,0 +1,17 @@
+id: sulfur-hexafluoride
+name: sulfur hexafluoride
+vi: sulfur hexafluoride
+formula: F6S
+smiles: "FS(F)(F)(F)(F)F"
+pairs: [3, 0, 3, 3, 3, 3, 3]
+layout: {by: hand, xy: [[0, 1], [0, 0], [0.866, 0.5], [0.866, -0.5], [0, -1], [-0.866, -0.5], [-0.866, 0.5]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Kuchitsu, "Structure of Free Polyatomic Molecules", 1998, 10.1007/978-3-642-45748-7'
+  xyz:
+    - [0, 1.5607, 0]
+    - [0, 0, 0]
+    - [1.5607, 0, 0]
+    - [0, 0, 1.5607]
+    - [-1.5607, 0, 0]
+    - [0, 0, -1.5607]
+    - [0, -1.5607, 0]

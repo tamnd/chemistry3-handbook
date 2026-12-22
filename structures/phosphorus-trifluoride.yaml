@@ -1,0 +1,14 @@
+id: phosphorus-trifluoride
+name: phosphorus trifluoride
+vi: phosphorus trifluoride
+formula: F3P
+smiles: "FP(F)F"
+pairs: [3, 1, 3, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [0, -1], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Kuchitsu, "Structure of Free Polyatomic Molecules", 1998, 10.1007/978-3-642-45748-7. The places are computed from the lengths and the angles of the page, because its table of places does not agree with them'
+  xyz:
+    - [1.3573, -0.7711, 0]
+    - [0, 0, 0]
+    - [-0.6786, -0.7711, 1.1754]
+    - [-0.6786, -0.7711, -1.1754]

@@ -1,0 +1,15 @@
+id: xenon-tetrafluoride
+name: xenon tetrafluoride
+vi: xenon tetrafluoride
+formula: F4Xe
+smiles: "F[Xe](F)(F)F"
+pairs: [3, 2, 3, 3, 3]
+layout: {by: hand, xy: [[0, 1], [0, 0], [1, 0], [0, -1], [-1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Bürger and co-authors 1996, 10.1063/1.471266"
+  xyz:
+    - [1.9349, 0, 0]
+    - [0, 0, 0]
+    - [0, 0, 1.9349]
+    - [-1.9349, 0, 0]
+    - [0, 0, -1.9349]

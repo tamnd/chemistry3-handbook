@@ -1,0 +1,13 @@
+id: beryllium-chloride
+name: beryllium chloride
+vi: beryllium chloride
+formula: BeCl2
+smiles: "Cl[Be]Cl"
+pairs: [3, 0, 3]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Gurvich, Veyts and Alcock, "Thermodynamic Properties of Individual Substances", 4th edition, 1989'
+  xyz:
+    - [1.75, 0, 0]
+    - [0, 0, 0]
+    - [-1.75, 0, 0]

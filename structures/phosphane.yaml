@@ -1,0 +1,14 @@
+id: phosphane
+name: phosphane
+vi: phosphine
+formula: H3P
+smiles: "P"
+pairs: [1]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0, 0, 0]
+    - [-1.1932, -0.7717, 0]
+    - [0.5966, -0.7717, 1.0333]
+    - [0.5966, -0.7717, -1.0333]

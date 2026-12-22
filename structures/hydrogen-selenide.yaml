@@ -1,0 +1,13 @@
+id: hydrogen-selenide
+name: hydrogen selenide
+vi: hydrogen selenide
+formula: H2Se
+smiles: "[SeH2]"
+pairs: [2]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Kuchitsu, "Structure of Free Polyatomic Molecules", 1998, 10.1007/978-3-642-45748-7'
+  xyz:
+    - [0, 0.0569, 0]
+    - [1.0405, -0.9673, 0]
+    - [-1.0405, -0.9673, 0]

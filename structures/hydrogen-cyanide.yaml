@@ -1,0 +1,13 @@
+id: hydrogen-cyanide
+name: hydrogen cyanide
+vi: hydrogen cyanide
+formula: CHN
+smiles: "C#N"
+pairs: [0, 1]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0, 0, 0]
+    - [-1.156, 0, 0]
+    - [1.064, 0, 0]

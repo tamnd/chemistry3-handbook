@@ -1,0 +1,13 @@
+id: hydrogen-sulfide
+name: hydrogen sulfide
+vi: hydrogen sulfide
+formula: H2S
+smiles: "S"
+pairs: [2]
+layout: {by: hand, xy: [[0, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Cook, De Lucia and Helminger 1975"
+  xyz:
+    - [0, 0.103, 0]
+    - [0.9616, -0.8239, 0]
+    - [-0.9616, -0.8239, 0]

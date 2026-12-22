@@ -1,0 +1,15 @@
+id: trichloromethane
+name: trichloromethane
+vi: trichloromethane
+formula: CHCl3
+smiles: "C(Cl)(Cl)Cl"
+pairs: [0, 3, 3, 3]
+layout: {by: hand, xy: [[0, 0], [1, 0], [0, -1], [-1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Ghosh, Trambarulo and Gordy 1952 and of Wolfe 1956, 10.1063/1.1743153. The places are computed from the lengths and the angles of the page, because its table of places does not agree with them"
+  xyz:
+    - [0, 0, 0]
+    - [1.6759, -0.5439, 0]
+    - [-0.838, -0.5439, 1.4514]
+    - [-0.838, -0.5439, -1.4514]
+    - [0, 1.073, 0]
