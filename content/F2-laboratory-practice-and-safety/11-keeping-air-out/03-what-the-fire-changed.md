@@ -25,7 +25,7 @@ You know this from F2, Chapter 1: there is no single cause. At each point of the
 The person wore a sweatshirt of synthetic cloth. Why does the report care about a sweatshirt? @fig:air-coat has the answer on its right side.
 
 ::: figure fig:air-coat {fig=f2-11-coat-that-was-not-there width=1}
-What was worn on that day, what the agreement asks for, and what a flame does to three kinds of cloth.
+What was worn on that day, what the agreement asks for, and what a flame does to three kinds of cloth. The report believes that there were safety glasses, but nobody found them.
 :::
 
 Nylon, polyester and other synthetic threads melt. The melted cloth sticks to the skin and goes on giving heat to it, and this makes a burn worse. It can happen even when the cloth does not lie on the skin itself, and a mixed cloth is no better. This is why people in the United States who work near electric arcs may not wear it [@cfrarcclothing2026].
@@ -48,7 +48,7 @@ Most people who hear of this fire speak of the coat. In Chapter 3 the coat stand
 The five steps of Chapter 3 and what the report says about each one. A cross is a step that was missing, and a bar one that was there in part.
 :::
 
-Start at the bottom and go up. The coat was missing. Was there a rule? Yes, a coat was the rule. But a rule that nobody looks after is a sentence on paper. There was no written plan for this work that everybody had read and signed. There was no paper that showed a training either. Some people said that there had been one. The record cannot say when it was, who gave it and what was in it. And nobody stood beside the person and watched the work.
+Start at the bottom and go up. The coat was missing. Was there a rule? Yes, a coat was the rule. But a rule that nobody looks after is a sentence on paper. There was no written plan for this work that everybody had read and signed. There was no paper that showed a training either. The head of the group said that a colleague had given one. The colleague could not remember what he had shown, if anything. And nobody stood beside the person and watched the work.
 
 One step higher there was a hood, and this was right. But it was so full of apparatus that the work was done at its front edge. Higher still: the batch was larger than the one before, and no written plan asked what this changes. And whether the work could have been done without this liquid, the report does not say.
 
@@ -56,7 +56,7 @@ At the end the report comes to a hard sentence. With a written plan, a real trai
 
 ## What the agreement asks {#sec:air-agreement-asks}
 
-In December 2011 the public prosecutor of the county brought charges against the university. In July 2012 the two sides made an agreement. The university took the responsibility for the conditions in the laboratory, and the charges were dropped. For four years it had to do what @fig:air-agreement shows, in the chemistry laboratories of all its ten campuses.
+In December 2011 the public prosecutor of the county brought charges against the university. In July 2012 the two sides made an agreement. The university took the responsibility for the conditions in the laboratory, and the charges against the university were dropped. For four years it had to do what @fig:air-agreement shows, in the chemistry laboratories of all its ten campuses.
 
 ::: figure fig:air-agreement {fig=f2-11-what-the-agreement-asks width=1}
 Some of the points of the agreement. It has 38 pages.
@@ -64,7 +64,7 @@ Some of the points of the agreement. It has 38 pages.
 
 Look for something new in this table, a better machine or a better glove. There is none. The five things are paper, time, cloth, a second pair of eyes and somebody who comes to look.
 
-Did it change anything? One of the campuses gave two new coats and two pairs of eye protection to each of about 2000 people, and a flame-resistant coat to those who needed it [@ucsbcoats2014]. The university counted 24 million dollars for the whole of it. When its own people then went through the laboratories of eight campuses for practice, they still found some without coat or glasses [@wong2017]. An agreement can buy coats in a year. That everybody closes the buttons every morning takes longer.
+Did it change anything? One of the campuses gave two new coats and two pairs of eye protection to each of about 2000 people, and a flame-resistant coat to those who needed it [@ucsbcoats2014]. The head office of the university counted 24 million dollars, and the ten campuses had costs of their own on top. When its own people then went through the laboratories of eight campuses for practice, they still found some without coat or glasses [@wong2017]. An agreement can buy coats in a year. That everybody closes the buttons every morning takes longer.
 
 ## The record and the page {#sec:air-record-page}
 
