@@ -13,10 +13,11 @@ title: How strong is the vinegar?
 ::: safety {ghs=GHS05}
 
 - **Hazard:** sodium hydroxide, solid or in water. It is worst for the eyes. The pictogram, corrosion, is that of the solid and of strong solutions.
+- **Hazard:** phenolphthalein. Most companies that report it in the EU label the pure substance H350 (may cause cancer), H341 (suspected of causing genetic defects) and H361 (suspected of damaging fertility or the unborn child) [@pubchem2026]. Its pictogram is health hazard (GHS08). You use a few drops of a thin solution. Keep it off your skin, and do not taste it. The solution contains alcohol, which burns, so keep the bottle away from flames.
 - **Wear:** safety glasses or goggles the whole time, and the gloves that your laboratory names. Fill the burette below the height of your eyes, through a funnel.
 - **Use a pipette filler.** Nobody sucks at a pipette.
 - **In an eye:** rinse at once with plenty of water, take out contact lenses if that is easy, and get a doctor [@pubchem2026]. **On the skin:** take off wet clothes and rinse for at least 15 minutes [@pubchem2026].
-- **Throw away:** as your laboratory says.
+- **Throw away:** the laboratory collects the waste. Nothing with phenolphthalein goes down the sink.
 
 :::
 
