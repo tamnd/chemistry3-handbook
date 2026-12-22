@@ -2,7 +2,7 @@
 title: The Magnet and the Liquid Oxygen
 ---
 
-London, 1893. A journalist sits in the laboratory of the Royal Institution and watches Professor James Dewar at work with a liquid that boils at −184 °C. It is oxygen, the gas that you breathe, made so cold that it runs like water. He pours some of it into a flat cup of rock salt and puts the cup between the poles of an electromagnet, the same one that Michael Faraday used. Then he closes the circuit. The journalist writes down what he sees [@dam1893, page 530]:
+London, 1893. A journalist sits in the laboratory of the Royal Institution and watches Professor James Dewar at work with a liquid that boils at −183 °C. It is oxygen, the gas that you breathe, made so cold that it runs like water. He pours some of it into a flat cup of rock salt and puts the cup between the poles of an electromagnet, the same one that Michael Faraday used. Then he closes the circuit. The journalist writes down what he sees [@dam1893, page 530]:
 
 > The boiling liquid, the moment that the circuit was completed, flew to the two terminals en masse and clung there, still boiling away rapidly on the two points.
 
