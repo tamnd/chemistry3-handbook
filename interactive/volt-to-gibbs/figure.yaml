@@ -1,0 +1,50 @@
+# P2, chapter 11. Three scales for one fact: the standard voltage, the standard Gibbs energy and log K at 25 °C. The
+# reader moves the voltage and the number of electrons. The model is dG = -z F E and log K = z F E / (R T ln 10), with
+# F = 96485.33212 C/mol, R = 8.314462618 J/(mol K) and T = 298.15 K, as in figs/P2/_p2_11_gibbs.py.
+# The still picture is figs/P2/p2-11-volt-to-gibbs.py.
+inputs:
+  - key: volt
+    label: {en: "Standard voltage", vi: "Điện áp chuẩn"}
+    unit: "V"
+    min: -1.2
+    max: 1.6
+    step: 0.01
+    start: 1.1
+  - key: z
+    label: {en: "Electrons in the equation", vi: "Số electron trong phương trình"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: gibbs
+    label: {en: "Standard Gibbs energy", vi: "Năng lượng Gibbs chuẩn"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: logk
+    label: {en: "log K", vi: "log K"}
+    digits: 1
+say:
+  start:
+    en: "Zinc and copper. Change only the number of electrons: the voltage stays, the energy and log K do not."
+    vi: "Kẽm và đồng. Hãy chỉ đổi số electron: điện áp giữ nguyên, còn năng lượng và log K thì thay đổi."
+  far:
+    en: "K is above a thousand. The reaction runs almost to the end."
+    vi: "K lớn hơn một nghìn. Phản ứng xảy ra gần như hoàn toàn."
+  between:
+    en: "K lies between a thousandth and a thousand. At equilibrium you find some of everything."
+    vi: "K nằm giữa một phần nghìn và một nghìn. Ở cân bằng có mặt tất cả các chất."
+  back:
+    en: "K is below a thousandth. Almost nothing happens, and the opposite reaction runs."
+    vi: "K nhỏ hơn một phần nghìn. Hầu như không có gì xảy ra, và phản ứng ngược lại sẽ chạy."
+checks:
+  - in: {volt: 1.1, z: 2}
+    out: {gibbs: -212.27, logk: 37.19, say: start}
+  - in: {volt: 0.46, z: 2}
+    out: {gibbs: -88.77, logk: 15.55, say: far}
+  - in: {volt: 0.05, z: 1}
+    out: {gibbs: -4.82, logk: 0.85, say: between}
+  - in: {volt: 0, z: 3}
+    out: {gibbs: 0, logk: 0, say: between}
+  - in: {volt: -0.34, z: 2}
+    out: {gibbs: 65.61, logk: -11.49, say: back}
