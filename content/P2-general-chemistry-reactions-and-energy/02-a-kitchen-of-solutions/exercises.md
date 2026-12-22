@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a graph. Three stars can take an evening, and each of them has a hint in the solutions. Guess the answer before you compute it, and write the guess down. For everything that dissolves or does not, use the map of @fig:sol-solubility-map.
+One star is a first step. Two stars need two ideas, or a graph. Three stars can take an evening, and each of them has a hint in the solutions. Guess the answer before you compute it, and write the guess down. For everything that dissolves or does not, use the map of @fig:sol-solubility-map and @mod:sol-solubility-rules.
 
 ## First steps
 

@@ -23,7 +23,7 @@ def syringe(c, x, y, length, r, words):
 
 @figure("p2-02-lab-setup", size=(FULL, 3.6), kind="apparatus",
         alt="Three rows. Top: a bottle of blue food colour, a glass with the stock, a 10 millilitre syringe, a kitchen "
-            "scale with a glass on it, a phone and safety glasses. Middle: seven glasses from clear to blue, marked 0, 2, "
+            "scale with a glass on it, a small pocket scale, a phone and safety glasses. Middle: seven glasses from clear to blue, marked 0, 2, "
             "4, 6, 8, 10 and 12 millilitres, and an eighth with a question mark. Bottom: four cups with Epsom salt, "
             "washing soda, baking soda and citric acid, three small syringes, and a dark plate with sixteen empty places.")
 def lab_setup(c):
@@ -60,7 +60,10 @@ def lab_setup(c):
         c.label((x + 0.55, y - 0.42), f"\\text{{\\strut {one}}}", pos="center")
         c.label((x + 0.55, y - 0.92), f"\\text{{\\strut {two}}}", pos="center")
     for k in range(3):
-        syringe(c, 8.2, y + 0.05 + 0.5 * k, 1.5, 0.13, "1 mL" if not k else "")
+        syringe(c, 8.2, y - 0.1 + 0.4 * k, 1.5, 0.13, "1 mL" if not k else "")
+    c.rounded_rect(8.2, y + 1.3, 10.2, y + 1.62, 0.08, width=0.9, fill=tint("#5A6470", 0.7))
+    c.segment((8.4, y + 1.7), (10.0, y + 1.7), width=1.2)
+    c.text((9.2, y + 2.05), "pocket scale")
     c.rounded_rect(12.0, y - 0.25, 16.6, y + 1.75, 0.15, color=None, fill=PLATE)
     for i in range(4):
         for j in range(4):

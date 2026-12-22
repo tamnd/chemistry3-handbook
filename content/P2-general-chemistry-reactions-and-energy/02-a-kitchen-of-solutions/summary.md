@@ -43,7 +43,7 @@ Two lines of the table look the same and are not. In a dilution, one solution ha
 | ------------ | ------------------------------------------ | ------------ |
 | $c$, $[\ce{Na+}]$ | concentration of a substance or an ion | mol/L |
 | $n$, $V$ | amount of the solute; volume of the solution | mol; L |
-| $f$, $s$ | factor of one step of dilution; number of steps | no unit |
+| $f$, $s$ | factor of one step of dilution; number of steps. In @lab:sol-colour-meter $s$ is the scatter of the points round the line | no unit |
 | $I_0$, $I$ | intensity of the light before and after the liquid | W/m² |
 | $A$ | absorbance | no unit |
 | $\varepsilon$ | molar absorption coefficient | L/(mol cm) |

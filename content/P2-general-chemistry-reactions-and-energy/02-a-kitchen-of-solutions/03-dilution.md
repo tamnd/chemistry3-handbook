@@ -2,9 +2,9 @@
 title: Dilution
 ---
 
-The vitamin C stands in its bottle, one tablet in 100 mL, \qty{0.0568}{mol/L}. The clock of Chapter 6 needs a liquid ten times weaker, and only half a glass of it. Must you start again with a tenth of a tablet?
+The vitamin C stands in its bottle, one tablet in 100 mL, \qty{0.0568}{mol/L}. The clock of Chapter 6 needs a liquid ten times thinner, and only half a glass of it. Must you start again with a tenth of a tablet?
 
-You need no scale for this. Take a little of the strong liquid and give it more room.
+You need no scale for this. Take a little of what you have and give it more room.
 
 ## The count stays {#sec:sol-the-count-stays}
 
@@ -25,10 +25,10 @@ $$ c_2 = c_1\,\frac{V_1}{V_2} = \qty{0.0568}{mol/L} \times \frac{\qty{5.00}{mL}}
 The volumes stand in a fraction, so you can leave them in millilitres.
 :::
 
-This is how laboratories work. One strong solution is weighed with care and stands on the shelf, the [stock solution]{.idx}. The weak ones are made from it with a pipette when they are needed. It is easier to measure 5 mL well than to weigh 100 mg well.
+This is how laboratories work. One concentrated solution is weighed with care and stands on the shelf, the [stock solution]{.idx}. The thin ones are made from it with a pipette when they are needed. It is easier to measure 5 mL well than to weigh 100 mg well.
 
 ::: pitfall pit:sol-ten-parts (Ten parts of water are one too many)
-"Make it ten times weaker." You take one spoon of juice and ten spoons of water, and it is wrong. That is eleven spoons in the end, so the juice is eleven times weaker. Ten times needs one spoon and nine of water. The rule has the final volume in it, and not the volume of water that went in.
+"Make it ten times thinner." You take one spoon of juice and ten spoons of water, and it is wrong. That is eleven spoons in the end, so the juice is eleven times thinner. Ten times needs one spoon and nine of water. The rule has the final volume in it, and not the volume of water that went in.
 :::
 
 @eq:sol-dilution counts one kind of particle and asks that none is made or lost. Ethanoic acid breaks this in a quiet way. Dilute it, and a larger share of its molecules splits into ions. The rule still holds for whole and split molecules together. For the ion by itself it is wrong, and Chapter 8 says by how much.
@@ -43,7 +43,7 @@ $$ c_s = \frac{c_0}{f^s}. $$ {#eq:sol-serial}
 For tenths, $f = 10$ and $c_s = c_0/10^s$.
 :::
 
-Why seven small steps, and not one large one? Seven steps of ten make the dye ten million times weaker. To do this at once with a full glass of 200 mL, you need two million litres of water. That is a swimming pool 50 m long, 25 m wide and 1.6 m deep. The row of glasses does it with less than two litres.
+Why seven small steps, and not one large one? Seven steps of ten make the dye ten million times thinner. To do this at once with a full glass of 200 mL, you need two million litres of water. That is a swimming pool 50 m long, 25 m wide and 1.6 m deep. The row of glasses does it with less than two litres.
 
 Now we can count. A molecule of the dye is Brilliant Blue FCF, with \qty{792.8}{g/mol} [@pubchem2026]. We do not know how much of it is in one drop of your bottle, because the label does not say. Take 1 mg, a guess that makes a first glass with a strong colour. Then the first glass has
 $$ N = \frac{\qty{0.001}{g}}{\qty{792.8}{g/mol}} \times \const{N_A} = 7.6 \times 10^{17} $$
@@ -57,7 +57,7 @@ That is 76 billion, and the Earth has about 8.2 billion people [@un2024]. So the
 
 ## Two ends {#sec:sol-two-ends}
 
-A colour in the row ends twice. The first end is in your eye. In @fig:sol-dye-limit it comes between glass three and glass four, for an eye that can see when 2 percent of the red light is missing. Glass four still has $7.6 \times 10^{14}$ molecules in it. Section 2.6 has the rule that gives this line.
+A colour in the row ends twice. The first end is in your eye. In @fig:sol-dye-limit it comes between glass three and glass four, for an eye that can see when 2 percent of the red light is missing. Glass four still has $7.6 \times 10^{14}$ molecules in it. @sec:sol-half-of-a-half has the rule that gives this line.
 
 ::: figure fig:sol-dye-limit {fig=p2-02-dye-limit width=1}
 Computed for one milligram of dye and glasses of 200 mL. The upper line is where an eye gives up, if it can see that 2 percent of the red light is missing. The lower line is one molecule.
@@ -80,9 +80,9 @@ Three drops at the moment when they fall, to scale, computed from weight and sur
 How do you find the size of your own drop? Let 50 of them fall into a cup on a kitchen scale, and divide by 50. If the scale shows whole grams, take 200.
 
 ::: check chk:dilution
-1. You have \qty{0.88}{mol/L} hydrogen peroxide and want 50 mL with \qty{0.10}{mol/L}. How much of the strong one do you take?
-2. To make a syrup four times weaker, how many cups of water go with one cup of syrup?
+1. You have \qty{0.88}{mol/L} hydrogen peroxide and want 50 mL with \qty{0.10}{mol/L}. How much of the first solution do you take?
+2. To make a syrup four times thinner, how many cups of water go with one cup of syrup?
 3. You pour a tenth of glass 1 into glass 2 and fill up with water to the same level. What is $c_2/c_1$, and what is $n_2/n_1$?
-4. In a row with $f = 2$, how many steps make the liquid about a thousand times weaker?
+4. In a row with $f = 2$, how many steps make the liquid about a thousand times thinner?
 5. A friend forgot to stir the third glass and took the tenth from the top, where the water was clearer. Which glasses now have the wrong count?
 :::

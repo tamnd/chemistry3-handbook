@@ -143,7 +143,7 @@ The volume is 1.1 L, and the concentration is 0.045 mol/L. He must add 11 mL of 
 :::
 
 ::: solution exr:sol-added-litre
-100 mL of stock have 0.050 mol. They are now in 1.100 L, and $0.050/1.100 = 0.0455$ mol/L. That is eleven times weaker and not ten (@pit:sol-ten-parts). He should have filled up to one litre.
+100 mL of stock have 0.050 mol. They are now in 1.100 L, and $0.050/1.100 = 0.0455$ mol/L. That is eleven times thinner and not ten (@pit:sol-ten-parts). He should have filled up to one litre.
 
 To repair it, add $x$ litres of stock. The amount is then $0.050 + 0.50\,x$, the volume is $1.100 + x$, and their ratio must be 0.050. This gives $0.45\,x = 0.005$ and $x = 0.0111$ L. He now has 1.11 L of the right solution, a little more than he needs.
 :::
@@ -204,7 +204,7 @@ Two things are not true in this picture. The sea needs a long time to mix. And w
 :::
 
 ::: answer exr:sol-two-strengths
-$c = \dfrac{c_1V_1 + c_2V_2}{V_1 + V_2}$. The mixture has 0.18 mol/L. For 0.20 mol/L take 1 part of the strong and 3 parts of the weak one.
+$c = \dfrac{c_1V_1 + c_2V_2}{V_1 + V_2}$. The mixture has 0.18 mol/L. For 0.20 mol/L take 1 part of the first and 3 parts of the second.
 :::
 
 ::: solution exr:sol-two-strengths
@@ -232,7 +232,7 @@ Three times the scatter is a distance that chance seldom makes. For the stray li
 :::
 
 ::: answer exr:sol-meter-range
-Up to 20 percent of the stock, where $A$ is 0.98. At 25 percent the point lies 0.05 below the line, six times the scatter. The fault always has the same sign, and it grows, so it is not chance. For 40 percent the line foretells $0.004 + 0.0490 \times 40 = 1.964$, and the light would be $10^{-1.964} = 0.0109$. The phone saw $10^{-1.71} = 0.0195$. With a stray part $s$ on top of both glasses, $(0.0109 + s)/(1 + s) = 0.0195$, so $s = 0.0088$, about 0.9 percent. (The program had put in 1 percent.) So the rule "between 0.1 and 1" of @sec:sol-too-dark fits this meter.
+Up to 20 percent of the stock, where $A$ is 0.98. At 25 percent the point lies 0.05 below the line, six times the scatter. The fault always has the same sign, and it grows, so it is not chance. For 40 percent the line foretells $0.004 + 0.0490 \times 40 = 1.964$, and the light would be $10^{-1.964} = 0.0109$. The phone saw $10^{-1.71} = 0.0195$. With a stray part $x$ on top of both glasses, $(0.0109 + x)/(1 + x) = 0.0195$, so $x = 0.0088$, about 0.9 percent. (The program had put in 1 percent.) So the rule "between 0.1 and 1" of @sec:sol-too-dark fits this meter.
 :::
 
 ::: hint exr:sol-missing-ion

@@ -15,7 +15,7 @@ Write your guess before you start: my answer will be right within ______ percent
 The lab has two parts. The colours take about an hour, and the drops take half an hour. @fig:sol-lab-setup shows what stands on the table.
 
 ::: figure fig:sol-lab-setup {fig=p2-02-lab-setup width=1}
-Upper row: the food colour, the stock, and the tools. Middle row: the seven known glasses with their stock, and the unknown one. Lower row: the four powders, three small syringes and the plate for the drops. Not to one scale.
+Upper row: the food colour, the stock, and the tools. Middle row: the seven known glasses with their stock, and the unknown one. Lower row: the four powders, the pocket scale, three small syringes and the plate for the drops. Not to one scale.
 :::
 
 ::: safety {ghs=GHS07}
@@ -40,7 +40,7 @@ The pictogram is the exclamation mark. It stands for washing soda and citric aci
 2. **The known glasses.** Put 2.0, 4.0, 6.0, 8.0, 10.0 and 12.0 mL of stock into six glasses. Set each glass on the scale and add water until the liquid has 100 g. A seventh glass gets 100 g of plain water.
 3. **The unknown.** Leave the room. The second person puts between 3 and 11 mL of stock into the last glass, fills it to 100 g and writes the number on a hidden paper.
 4. **The place.** Stand the white paper in front of a window with no direct sun, or build the box of @fig:sol-phone-colorimeter with a battery lamp. Fix the phone, for example between books. Switch off the flash. A filter must be off too.
-5. **The pictures.** Put the plain glass on the left and another glass on the right. Take a picture. Change the right glass only, until all seven others have had their turn. Then take two glasses of plain water, for a picture that should show no difference.
+5. **The pictures.** Put the plain glass on the left and another glass on the right. Take a picture. Change the right glass only, until all seven others have had their turn. Last, empty one of the blue glasses, rinse it and give it 100 g of plain water. Stand it next to the plain glass, for a picture that should show no difference.
 6. **The numbers.** Open each picture in a program that shows the red number of a point. Read it at five points in the middle of each glass, and take the mean.
 
 | Stock, mL | Simulated red, plain glass | Simulated red, blue glass | $A$ | Your red, plain | Your red, blue | Your $A$ |
@@ -54,9 +54,9 @@ The pictogram is the exclamation mark. It stands for washing soda and citric aci
 | 12.0 | 231 | 126 | 0.58 | | | |
 | the unknown | 231 | 162 | 0.35 | | | |
 
-**Part two: the drops.** Rinse the syringe. It serves for the Epsom salt now, and the three small ones for the other liquids.
+**Part two: the drops.** Rinse the syringe. It serves for the Epsom salt now, and the three small ones for the other liquids. You also need the pocket scale of the Measuring kit, with steps of 0.01 g, because a kitchen scale is too coarse for 2.5 g.
 
-1. Weigh 2.5 g of each powder into its own cup with 50 mL of water. Stir until the water is clear. Write the name on the cup and on its syringe.
+1. On the pocket scale, weigh 2.5 g of each powder into its own cup with 50 mL of water. Stir until the water is clear. Write the name on the cup and on its syringe.
 2. Put a sheet of dark paper under a plate of clear plastic, or take a dark plate. Mark four rows and four columns, and give them the four names in the same order.
 3. In a notebook, draw the sixteen places. Write "white", "bubbles" or "nothing" in each one, from the rules of @mod:sol-solubility-rules. Do this before the first drop.
 4. Put two drops of the liquid of its row in each place. Then add two drops of the liquid of its column. The drops fall from above, and the syringe never touches the liquid.
@@ -66,7 +66,7 @@ The pictogram is the exclamation mark. It stands for washing soda and citric aci
 
 ## What you see, what the particles do, what the symbols say
 
-**You see:** a row of blues from pale to strong. On the plate one pair turns white and two pairs make bubbles, each of them twice.
+**You see:** a row of blues from pale to dark. On the plate one pair turns white and two pairs make bubbles, each of them twice.
 
 **The particles:** more dye molecules stand in the way of the red light, and the camera gets less of it. On the plate magnesium ions meet carbonate ions and leave the water together. Citric acid gives hydrogen ions to carbonate and to hydrogen carbonate, and carbon dioxide goes off as gas.
 
@@ -74,7 +74,13 @@ The pictogram is the exclamation mark. It stands for washing soda and citric aci
 
 ## The analysis
 
-**From the red number to the light.** The red number $v$ is not the light, as @pit:sol-pixel-is-not-light says. This table has the light for some numbers. Between them, draw a curve or use the formula.
+**From the red number to the light.** The red number $v$ is not the light, as @pit:sol-pixel-is-not-light says. @fig:sol-pixel-curve has the rule as a curve, with the two numbers of the pitfall.
+
+::: figure fig:sol-pixel-curve {fig=p2-02-pixel-curve width=1}
+The light that belongs to each number of the picture file. The curve hangs below the line, so dark glasses are darker than their numbers look.
+:::
+
+This table has the light for some numbers. Between them, draw a curve or use the formula.
 
 | $v$ | 100 | 120 | 140 | 160 | 180 | 200 | 220 | 240 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
