@@ -76,9 +76,9 @@ It is a close vote, and it is good to know which side wins where. Along a row of
 ## One acid, two protons {#sec:pro-two-steps}
 
 Carbon dioxide has no hydrogen atom. How can it be an acid? It borrows the proton from the water that it joins:
-$$ \ce{CO2(aq) + 2H2O(l) <=> H3O+(aq) + HCO3-(aq)}, \qquad \mathrm{p}K_\mathrm{a1} = 6.37. $$
+$$ \ce{CO2(aq) + 2H2O(l) <=> H3O+(aq) + HCO3-(aq)}, \qquad \mathrm{p}K_\mathrm{a1} = \qty{6.37}{}. $$
 On the way some of it is [carbonic acid]{.idx}, $\ce{H2CO3}$. Most of the dissolved gas stays $\ce{CO2}$, and the constant counts both together. The ion that is made has one more proton to give:
-$$ \ce{HCO3-(aq) + H2O(l) <=> H3O+(aq) + CO3^2-(aq)}, \qquad \mathrm{p}K_\mathrm{a2} = 10.33. $$
+$$ \ce{HCO3-(aq) + H2O(l) <=> H3O+(aq) + CO3^2-(aq)}, \qquad \mathrm{p}K_\mathrm{a2} = \qty{10.33}{}. $$
 @fig:pro-carbonic-two-steps shows the two as a stair.
 
 ::: figure fig:pro-carbonic-two-steps {fig=p2-08-carbonic-two-steps width=0.95}
@@ -103,11 +103,11 @@ A drop of rain falls through a kilometre of air. Air is nitrogen, oxygen and arg
 
 ::: example ex:pro-rain (Clean rain is not neutral)
 First, how much $\ce{CO2}$ goes into the drop? The gas and the water have an equilibrium too, $\ce{CO2(g) <=> CO2(aq)}$. The Gibbs energies of formation of the two are $-394.36$ and \qty{-385.98}{kJ/mol} [@wagman1968], so before rounding $\Delta_\mathrm{r}G^\circ = \qty{8.374}{kJ/mol}$ and $K = \mathrm{e}^{-8374/(8.314 \times 298.15)} = 0.0341$. At 1 bar of air the pressure of $\ce{CO2}$ is $4.25\times10^{-4}$ bar, and
-$$ [\ce{CO2}] = 0.0341 \times 4.25\times10^{-4} = 1.45\times10^{-5} $$
+$$ [\ce{CO2}] = \qty{0.0341}{} \times \qty{4.25e-4}{} = \qty{1.45e-5}{} $$
 in mol/L.
 
 Now the acid. In the drop the only minus charge that counts is hydrogencarbonate, so $[\ce{HCO3-}] = h$. Put this into @eq:pro-share, with $K_\mathrm{a1} = 10^{-6.37} = 4.27\times10^{-7}$:
-$$ h^2 = K_\mathrm{a1}\,[\ce{CO2}], \qquad h = \sqrt{4.27\times10^{-7} \times 1.45\times10^{-5}} = 2.49\times10^{-6}. $$
+$$ h^2 = K_\mathrm{a1}\,[\ce{CO2}], \qquad h = \sqrt{\qty{4.27e-7}{} \times \qty{1.45e-5}{}} = \qty{2.49e-6}{}. $$
 The pH is 5.60. This looks like the short formula, but here it is not a short cut. When some of the $\ce{CO2}$ splits, the air sends more into the drop, so $[\ce{CO2}]$ stays as it is. And the hydroxide, $4\times10^{-9}$, can be left out.
 :::
 

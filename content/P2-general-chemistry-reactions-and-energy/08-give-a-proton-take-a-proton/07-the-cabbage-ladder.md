@@ -90,7 +90,7 @@ Red sits where the ring closes. If a red cup gives you less than 20, add 360, or
 
 ::: example ex:pro-hue (One cup under a yellow lamp)
 A blue cup reads 57, 83, 110, and the card reads 245, 215, 160. Then $r = 57/245 = 0.233$, $g = 83/215 = 0.386$ and $b = 110/160 = 0.688$. Blue is the largest, and $d = 0.688 - 0.233 = 0.455$, so
-$$ h = 60\left(4 + \frac{0.233 - 0.386}{0.455}\right) = 220. $$
+$$ h = 60\left(4 + \frac{\qty{0.233}{} - \qty{0.386}{}}{\qty{0.455}{}}\right) = 220. $$
 Without the card you would get 211. The yellow of the lamp moves the hue by nine degrees.
 :::
 
