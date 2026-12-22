@@ -17,7 +17,7 @@ One of them knows gases. Ten kelvin more on 298 K are 3 percent, he says, so the
 3. Many times 1 bar.
 4. We must know more before we can say it.
 
-The tables say 69.8 bar [@nistfluid2026]. The weight of 700 metres of water would press as hard. The water needs 3.0 mL more, and the steel does not give them. So the walls have to press until the water fits, and water is hard to press together.
+The tables say about 70 bar [@nistfluid2026]. The weight of 700 metres of water would press as hard. The water needs 3.0 mL more, and the steel does not give them. So the walls have to press until the water fits, and water is hard to press together.
 
 Now think of an open glass beside the bottle. It holds the same water, and the sun warms it by the same ten kelvin. There the water takes its 3.0 mL, the level rises a little, and the pressure does not change at all.
 
