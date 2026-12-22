@@ -33,7 +33,7 @@ chbFigure("hand-of-alanine", (function () {
       return { first: clean(a[0]), triple: clean(T), say: T > 0 ? "plus" : "minus" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 205, cy: 150, scale: 54 }, mol = form(v.form), pieces = S.molecule(mol, o, t.f2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: 205, cy: 150, scale: 47 }, mol = form(v.form), pieces = S.molecule(mol, o, t.f2);
       var p = mol.atoms[MID].slice(1);
       ENDS.forEach(function (i, n) {
         var q = mol.atoms[i].slice(1), d = Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]);
