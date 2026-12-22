@@ -12,7 +12,11 @@ Take the packets of three lines of hydrogen, with wavelengths measured in empty 
 
 Add the first two energies. The sum is 12.088 eV, the third.
 
-Think of a stair with uneven steps. You come down from the third step to the first. You can take it in one jump, or stand on the second step for a moment and take two. The height that you lose is the same. The packets of hydrogen add up as if the electron came down a stair like that.
+Think of a stair with uneven steps. You come down from the third step to the first. You can take it in one jump, or stand on the second step for a moment and take two. The height that you lose is the same. The packets of hydrogen add up as if the electron came down a stair like that, and @fig:lin-uneven-stair has its steps.
+
+::: figure fig:lin-uneven-stair {fig=p1-05-uneven-stair width=1}
+One stair, taken in two ways. The heights are the three energies of the table, to scale. The height here is energy, and the atom has no stair in it.
+:::
 
 ## A line is a difference {#sec:lin-a-line-is-a-difference}
 

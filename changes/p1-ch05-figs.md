@@ -1,1 +1,1 @@
-- Added: P1 Chapter 5: seven figures: the packets of two lamps, dots that make bands, the choice of the zero, the falling electron, the lines of the helium ion over those of hydrogen, levels that spread into bands, and the rule beside its rival.
+- Added: P1 Chapter 5: eight figures: the packets of two lamps, dots that make bands, a stair with uneven steps, the choice of the zero, the falling electron, the lines of the helium ion over those of hydrogen, levels that spread into bands, and the rule beside its rival.
