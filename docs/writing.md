@@ -186,6 +186,7 @@ When you are not sure, the detail stays out, and the author decides. Do not keep
 
 - **Each chapter has at least 15 problems** and problems of all five kinds that `chb` knows: `estimation`, `derivation`, `computation`, `data`, and `context` for problems from the world.
 - **Each chapter also has at least five of the seven chemistry forms:** draw it, explain it, compute it, read the data, judge three drawings, find the mistake, from the world. The form is in the text of the problem; it is not an attribute.
+- **At least two problems of each chapter change the view.** They give what you see, the particles or the symbols, and ask for another of the three. For example, the reader sees a picture of the particles before and after, and writes the equation. Mark such a problem with `views=true` beside its kind ([content-format.md](content-format.md#problems)). `chb check` counts the marks (E007). It does not read the problem, so the second reader looks if the view really changes.
 - **A computation problem changes or writes a Go program.** A data problem analyses a real data set.
 - **A research volume sets projects:** reproduce a figure of a paper from open data, compare two methods, or estimate what a coming experiment will measure.
 - **No answer in the text of a problem.**

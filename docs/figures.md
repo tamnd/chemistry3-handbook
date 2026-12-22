@@ -71,7 +71,7 @@ The program computes each point from the numbers of the text. The `assert` stops
 
 ## Set up
 
-1. Install `chb` from the main branch of chemistry3-agent: `uv tool install --force --python 3.14 "git+https://github.com/tamnd/chemistry3-agent@main"`.
+1. Install the release of `chb` that `EDITION` names, and not the main branch, because CI draws and checks the figures with that release. The command is in the [README](../README.md#check-and-build).
 2. Put the program in `figs/<code>/`. Name the figure `<code lower case>-<chapter>-<name>`, for example `p2-06-half-life`. A helper shared by the programs of one chapter goes in a file whose name starts with `_`, such as `figs/P2/_p2_06.py`.
 3. Run `chb figs --volume P2`. It draws the figures that changed into `.cache/figs/P2/` for the build, and writes `figs/P2/<name>.svg` beside each program. `--only NAME` draws one figure.
 4. Look at the picture, at print size and on a phone. Fix labels that overlap, wrong scales and wrong numbers. The checks cannot see a wrong molecule that has the right atoms. A wrong figure is worse than no figure.
