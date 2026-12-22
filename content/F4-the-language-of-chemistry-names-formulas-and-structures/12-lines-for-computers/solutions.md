@@ -279,16 +279,16 @@ The number of numberings is $n \times (n - 1) \times \cdots \times 1$, as in @se
 :::
 
 ::: answer exr:smi-time
-Ethanol: 6 millionths of a second. Aspirin: a little under two hours. Caffeine: one day. Twenty atoms: about 77 000 years.
+Ethanol: 6 millionths of a second. Aspirin: a little under two hours. Caffeine: one day. Twenty atoms: about 77,000 years.
 :::
 
 ::: solution exr:smi-time
 | Atoms | Numberings | Time |
 | ------ | ------------------ | ------------------ |
 | 3 | 6 | 0.000006 s |
-| 13 | 6 227 020 800 | 6227 s, or 1.7 h |
+| 13 | 6,227,020,800 | 6227 s, or 1.7 h |
 | 14 | $8.7 \times 10^{10}$ | 24 h |
-| 20 | $2.4 \times 10^{18}$ | $2.4 \times 10^{12}$ s, or 77 000 years |
+| 20 | $2.4 \times 10^{18}$ | $2.4 \times 10^{12}$ s, or 77,000 years |
 
 One atom more, and the time grows fourteen times. A computer that is a thousand times faster helps with two or three more atoms and no further. So the program cannot try everything. It has to sort the atoms first by what makes them different, such as the element and the number of neighbours. After that only a few numberings are left to compare, as in the ethanol of @sec:smi-pick.
 :::

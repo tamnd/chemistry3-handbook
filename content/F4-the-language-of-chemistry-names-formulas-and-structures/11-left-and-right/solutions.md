@@ -293,9 +293,9 @@ How many pairs can you choose from four forms?
 :::
 
 ::: solution exr:han-smell-lab
-1. 3,000 pairs at one a day are 3,000 working days, and $3000 / 250 = 12$ years.
+1. 3000 pairs at one a day are 3000 working days, and $3000 / 250 = 12$ years.
 2. Two centres give four forms. From four you can choose $4 \times 3 / 2 = 6$ pairs. Six times as long: 72 years.
-3. The program needs three seconds for 3,000 centres. But the letter is a name. Whether the two hands smell alike has to be found out with a nose, pair by pair. In the case of carvone they smell different, and for other substances nobody can tell from the letter.
+3. The program needs three seconds for 3000 centres. But the letter is a name. Whether the two hands smell alike has to be found out with a nose, pair by pair. In the case of carvone they smell different, and for other substances nobody can tell from the letter.
 
 The estimate leaves out that people differ. One tester is not enough to say what a substance smells like, so the real work is several times larger.
 :::
