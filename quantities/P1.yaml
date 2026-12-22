@@ -293,3 +293,51 @@
   unit: m
   home: P1/06-an-electron-is-not-a-planet
   chapters: []
+- symbol: A
+  name: outer electrons that are there
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: W
+  name: places for outer electrons
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: B
+  name: outer electrons that the free atoms bring
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: L
+  name: electrons in lone pairs of a molecule
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: b
+  name: shared pairs, or bonds of one atom
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: v
+  name: outer electrons of the free atom
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: l
+  name: lone electrons of one atom
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
+- symbol: q
+  name: formal charge, in electron charges
+  dim: 1
+  unit: 1
+  home: P1/10-dots-that-predict
+  chapters: [P1/10-dots-that-predict]
