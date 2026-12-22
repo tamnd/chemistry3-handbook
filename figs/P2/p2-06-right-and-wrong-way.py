@@ -16,7 +16,7 @@ def balls(c, at, molecules, r=0.8):
 def right_and_wrong_way(c):
     ch.conserved({"NO": 1, "O3": 1}, {"NO2": 1, "O2": 1})
     for y, turn, after, words, end in (
-            (5.2, 180, (("NO2", 0.4, 0.31, 0), ("O2", 5.4, 0.3, 25)), "the N in front", "a new N–O bond"),
+            (5.2, 180, (("NO2", 0.4, 0.31, 0), ("O2", 5.4, 0.3, 25)), "the N in front", "a new N-O bond"),
             (0, 0, (("NO", -0.6, -0.1, -25), ("O3", 5.4, 0.31, 15)), "the O in front", "they bounce more often")):
         balls(c, 0, (("NO", 0, y, turn), ("O3", 5.6, y + 0.31, 0)))
         c.arrow((1.9, y), (3.6, y), color="accent", width=1.2)
