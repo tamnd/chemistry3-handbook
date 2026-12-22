@@ -22,7 +22,8 @@ def valley(c):
     f.curve((ds, [energy_at(d) for d in ds]), color=MARK)
     for d, (*at, start) in DOTS.items():
         e = energy_at(d)
-        c.path([f(d, start), f(*at)], color="muted", width=0.5)
+        end = f(*at) + ((-1.2, -0.63) if d == 200 else (0, 0))      # the foot of the left atom, or behind the pair
+        c.path([f(d, start), end], color="muted", width=0.5)
         two_atoms(c, *f(*at), d)
         c.arrow(f(d, e), f(d, 0), width=1.1)
         f.point(d, e)
@@ -30,4 +31,4 @@ def valley(c):
     c.text(f(94, 112) + (0.95, 0), "50 pm", pos="right", gap=1)
     c.text(f(166, -435) + (1.15, 0), "74 pm", pos="right", gap=1)
     c.text(f(232, 112) + (1.9, 0), "200 pm", pos="right", gap=1)
-    c.text(f(322, 0), "far apart: zero", pos="below left", gap=3)
+    c.text(f(338, 0), "far apart: zero", pos="above left", gap=3)

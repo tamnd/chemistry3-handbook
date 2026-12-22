@@ -57,6 +57,8 @@ So we need two numbers for a pair of elements:
 
 Put the mean to the right and the difference upwards, as in @fig:bon-walk-in-the-triangle. All pairs of elements then fall inside a triangle, with caesium and fluorine at the two ends of the base, and caesium fluoride at the top. The figure shows how to find a place without a calculation. Start on the base at the two elements. From the lower one walk up to the right, from the higher one up to the left, each parallel to a side of the triangle. The substance stands where you meet.
 
+One warning before you look. This map uses another scale than @fig:bon-ionic-share, so its numbers are different: the difference for salt was 1.35 there and is 2.09 here. Both are right on their own scale. Never mix two scales.
+
 ::: figure fig:bon-walk-in-the-triangle {fig=p1-09-walk-in-the-triangle width=1 interactive=walk-in-the-triangle}
 Three walks in the triangle: salt, quartz and copper. An element has only one starting point, so it stays on the base. The dashed lines are the borders of @mod:bon-triangle.
 :::
@@ -68,10 +70,10 @@ Two elements bond in one of three ways, and their electronegativities $\chi$ sho
 - One is low and one is high: ions, the *ionic* corner.
 - Both are high: shared pairs, the *covalent* corner.
 
-On the scale of this section "low" means below 2.10 at the metallic border, and below 1.64 at the ionic border. The borders are zones and not lines, about 0.4 wide.
+On the scale of this section "low" means below 2.10 at the metallic border, and below 1.64 at the ionic border. The borders are zones and not lines, about 0.4 wide. The metallic one is the sharper of the two.
 :::
 
-Where do 2.10 and 1.64 come from? Not from a theory. Gordon Sproul took 358 compounds whose bond was known and looked for the two lines that sort them best [@sproul2020]. A few stand on the wrong side of any line, so take the borders as a warning zone. The electronegativities are those of Stepan Batsanov [@batsanov2022], and Sproul drew these two lines for an earlier scale of the same author. The table has no value for hydrogen, so water and $\ce{HCl}$ are missing on our map, @fig:bon-bond-triangle.
+Where do 2.10 and 1.64 come from? Not from a theory. Gordon Sproul took 358 compounds whose bond was known and drew two lines between the groups [@sproul2020]. He did this for 14 scales. The two borders are not equally good. Metals stand apart from the rest on nearly every scale: there is an empty strip, and 2.10 is its middle here. Ions and shared pairs overlap on every scale, and 7 to 21 of the compounds stand on the wrong side of the line. So 1.64 is the middle of a zone of doubt. The electronegativities are those of Stepan Batsanov [@batsanov2022], and Sproul drew these two lines for an earlier scale of the same author. The table has no value for hydrogen, so water and $\ce{HCl}$ are missing on our map, @fig:bon-bond-triangle.
 
 ::: figure fig:bon-bond-triangle {fig=p1-09-bond-triangle width=1}
 Thirty substances on the map. Filled points are metals. C is diamond. Three open points stand in the metallic corner and are not metals: silicon, $\ce{Mg2Si}$ and CsAu.
