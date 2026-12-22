@@ -277,3 +277,68 @@
   dim: 1
   unit: 1
   home: P2/10-when-does-a-stone-dissolve
+- symbol: A_\mathrm{T}
+  name: alkalinity of a kilogram of sea water, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: C_\mathrm{T}
+  name: total carbon of a kilogram of sea water, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: \Omega
+  name: saturation of a water with a solid
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: h
+  name: amount of free protons for a kilogram of sea water, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: K_1
+  name: first acid constant of carbon dioxide in sea water
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: K_2
+  name: second acid constant of carbon dioxide in sea water
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: K_\mathrm{B}
+  name: acid constant of boric acid in sea water
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: K_\mathrm{W}
+  name: ion product of water in sea water
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: B_\mathrm{T}
+  name: total boron of a kilogram of sea water, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: x
+  name: amount of carbon dioxide for a kilogram, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: y
+  name: amount of carbonate for a kilogram, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: z
+  name: amount of hydrogencarbonate for a kilogram, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
+- symbol: A
+  name: alkalinity without borate and the ions of water, divided by 1 mol/kg
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water

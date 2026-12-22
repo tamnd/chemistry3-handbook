@@ -169,3 +169,27 @@ def bar(c, x0, y0, x1, y1, colour, k=0.45, words="", size="", math=True, text="i
     c.path([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], closed=True, color="ink", width=0.4, fill=tint(colour, k))
     if words:
         (c.label if math else c.text)(((x0 + x1) / 2, (y0 + y1) / 2), words, pos="center", color=text, **({"size": size} if size else {}))
+
+
+# ------------------------------------------------------------------------------------------- the deep sea, after orr2015
+PRESSED = {1: (-25.5, 0.1271, 0, -3.08e-3, 0.877e-4), 2: (-15.82, -0.0219, 0, 1.13e-3, -1.475e-4),
+           3: (-29.48, 0.1622, -2.608e-3, -2.84e-3, 0), 4: (-20.02, 0.1119, -1.409e-3, -5.13e-3, 0.794e-4),
+           "aragonite": (-45.96, 0.5304, 0, -11.76e-3, 3.692e-4)}
+
+
+def pressed(name, t, bar_):
+    """The factor by which a constant grows under a pressure of bar_ above that of the air."""
+    a0, a1, a2, b0, b1 = PRESSED[name]
+    return math.exp((-(a0 + a1 * t + a2 * t * t) * bar_ + 0.5 * (b0 + b1 * t) * bar_ ** 2) / (83.14 * (t + 273.15)))
+
+
+def deep():
+    """Pressure in dbar, pH, carbonate in umol/kg and saturation of aragonite for the 15 bottles of cruise 348."""
+    out = []
+    for r in table("hot-carbon", "profile.csv"):
+        p, t, s, c, a = (float(r[n]) for n in ("pressure_dbar", "temperature_c", "salinity", "total_carbon", "alkalinity"))
+        k = [v * (pressed(i, t, p / 10) if i in PRESSED else 1) for i, v in enumerate(constants(t, s))]
+        h = find_ph(a * 1e-6, c * 1e-6, k)
+        y = shares(h, k)[2] * c
+        out.append((p, h, y, omega(y * 1e-6, t, s) / pressed("aragonite", t, p / 10)))
+    return out

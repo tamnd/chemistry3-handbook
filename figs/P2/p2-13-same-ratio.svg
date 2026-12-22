@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.72pt" height="121.96pt" viewBox="0 0 385.72 121.96">
 <!-- figure p2-13-same-ratio from figs/P2/p2-13-same-ratio.py, function same_ratio; fig:sea-same-ratio -->
-<metadata id="m3-figure">{"name": "p2-13-same-ratio", "source": "figs/P2/p2-13-same-ratio.py", "function": "same_ratio", "labels": ["fig:sea-same-ratio"], "sha256": "9adb5edb66c6b47a073a30ad91c2ec08c133aa043abdf47e8f7ea24cf88890e5", "kind": "drawing", "alt": "Three glasses. After rain a kilogram of water holds 30 g of salt, in the open sea 35 g, after sun and wind 40 g. Beside each glass a bar of its salt: the bars differ in height, and in each one chloride is 55 percent, sodium 31, sulfate 8 and all others 6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-same-ratio", "source": "figs/P2/p2-13-same-ratio.py", "function": "same_ratio", "labels": ["fig:sea-same-ratio"], "sha256": "4221f278e995d518049d1dab5317eaf563ed4b6adebf8e9f309492a316685828", "kind": "drawing", "alt": "Three glasses. After rain a kilogram of water holds 30 g of salt, in the open sea 35 g, after sun and wind 40 g. Beside each glass a bar of its salt: the bars differ in height, and in each one chloride is 55 percent, sodium 31, sulfate 8 and all others 6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
