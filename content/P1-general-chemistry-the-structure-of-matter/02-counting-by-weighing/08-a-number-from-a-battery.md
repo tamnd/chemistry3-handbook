@@ -41,17 +41,18 @@ A young reader does this lab with an adult beside them, from the first step to t
 - One plastic syringe of 10 mL, with no needle. Its barrel is the tube with the scale.
 - Clay: a small lump closes the tip, and two larger ones hold the pencils.
 - Safety glasses and a pair of gloves for each person.
-- A wide open bowl with 500 mL of water, a multimeter and three wires with clips.
+- An open bowl about 11 cm wide, so that 500 mL of water stand 5 cm deep in it.
+- A multimeter and three wires with clips.
 - A clock, a thermometer and a ruler.
 
 **Get ready.** The battery stays in its box until step 7.
 
 1. Open the window. Put out each flame. Put on the glasses and the gloves.
-2. Pull the plunger out of the barrel. Put it in a drawer: you do not need it today.
+2. Pull the plunger out of the barrel. Put it in a drawer: you do not need it today. The tip of the barrel lies above the zero of the scale. Close it with a finger, tip down, and count the drops of water that fill it up to the zero. About 20 drops are 1 mL. Write this volume down.
 3. Stir 5 g of washing soda into 500 mL of water in the bowl. Write down the temperature of the water. Write down the pressure of the air at your place, from a weather service. If it gives the pressure at sea level, take off 0.12 kPa for each 10 m of height.
 4. Lay each pencil on a slant, with one point in the water and one point dry. Hold it with a ball of clay. The two pencils stand at the two ends of the bowl.
 5. Hold the barrel under the water with its tip up until no air is left. Close the tip with clay. Raise the barrel, but keep its wide end under the water. It is now full of water, and its scale starts at the top.
-6. Stand the barrel beside the negative pencil, not over it.
+6. Stand the barrel beside the negative pencil, not over it. One person holds it from now on. The other one reads the meter and the clock.
 
 ::: figure fig:mol-lab-one-pencil {fig=p1-02-lab-one-pencil width=1}
 Where the tube stands. Left: only the negative pencil is under the open tube, and the positive one is at least 5 cm from it. Right, with the cross: never both pencils under one tube, because hydrogen and oxygen together can explode.
@@ -66,10 +67,10 @@ Where the tube stands. Left: only the negative pencil is under the open tube, an
 
 **One run.**
 
-11. Move the wide end of the barrel over pencil B, and only over pencil B. Start the clock.
+11. Move the wide end of the barrel over pencil B, and only over pencil B. The whole black point must be under the mouth, because the gas comes only from the graphite. When no bubble rises outside, start the clock.
 12. Read the current after 15 s, and then every 30 s. Stop after 10 minutes, or earlier when the gas is at 5 mL. Write down the time.
 13. Take the battery off. Tap the barrel, so that bubbles on its wall rise.
-14. Move the barrel until the water stands equally high inside and outside. Read the volume at the lowest point of the curved surface.
+14. Move the barrel until the water stands equally high inside and outside. Read the volume at the lowest point of the curved surface. If the water stands 1 cm higher inside, the gas is under 0.1 kPa less than the air. That changes the result by only 0.1 percent.
 15. Lift the barrel at the open window and take off the clay. The hydrogen goes out.
 16. Fill the barrel with water again and do a second run. Stop when the current has run for 25 minutes in all, also when the tube is not full.
 
@@ -92,7 +93,7 @@ How long does a run take? With 25 °C and 100 kPa we compute 12.1 minutes for 4.
 
 ## The analysis
 
-You need the mean current $I$ in ampere, the time $t$ in seconds and the volume $V$ in litres. You also need the pressure $p$ of the air and the temperature. The vapour pressure $p_\mathrm{w}$ of the water is in this table [@nistwatervapour2026].
+You need the mean current $I$ in ampere, the time $t$ in seconds and the volume $V$ in litres. This $V$ is the volume that you read, and the volume of the tip added to it. You also need the pressure $p$ of the air and the temperature. The vapour pressure $p_\mathrm{w}$ of the water is in this table [@nistwatervapour2026].
 
 | Water, °C | 15 | 18 | 20 | 22 | 25 | 28 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -109,7 +110,7 @@ You have reached the goal with two things: a value from 5.4 to 6.6 times $10^{23
 
 ## No meter? Ten kitchens for you
 
-You can do the analysis without the kit. A program made these ten runs with the errors of our budget. They are simulated. No person has read them on a real table.
+You can do the analysis without the kit. A program made these ten runs with the errors of our budget. They are simulated. No person has read them on a real table. The tip is already in their volumes.
 
 | Run | Current, mA | Time, s | Volume, mL | Water, °C | Air, kPa |
 | --- | --- | --- | --- | --- | --- |
@@ -138,12 +139,13 @@ Ten simulated runs and what the analysis gives for each. Every bar is 3.3 percen
 
 These are the causes that we expect, because no reader has sent a result yet.
 
-- **Your number is 7 or 8 times $10^{23}$.** Gas is missing. Look first for bubbles that rise beside the tube. Then look at the clay on the tip.
+- **Your number is near 6.2 or 6.3 times $10^{23}$.** Part of this can be the hydrogen that the water keeps. It goes to the same side in each run, so it is not in the budget.
+- **Your number is 7 or 8 times $10^{23}$.** Gas is missing. Look first for bubbles that rise beside the tube. Then look at the clay on the tip. Did you leave out the five minutes at the start?
 - **Your number is about 12 times $10^{23}$.** The wires are exchanged, and the tube has oxygen, half as much gas. Take the battery off, empty the tube at the window, and join the wires as in step 7.
 - **The meter shows nothing.** A clip does not touch the graphite, or the fuse of the meter is gone. Put the plug back into the 10 A socket and look if a current flows.
 
 ## Change one thing
 
-- The tip of the barrel lies above the zero of the scale, so its gas is not counted. When all is dry, hold the barrel with its tip down and close the tip with your finger. Fill it with drops of water up to the zero. About 20 drops are 1 mL. Which way does this correction move your number?
+- Leave the volume of the tip out of the analysis. Which way does your number move, and by how much?
 - Run at 80 mA and then at 50 mA, on two days. Does the current change your number, or only the time?
 - Leave out the first five minutes once. How much gas does the fresh water take?

@@ -23,7 +23,7 @@ K, STEP = 9.0, 0.56
         alt="Two number lines. The upper one goes from 5.6 to 7.2: the value of 1910 is far to the right at 7.05, and "
             "the battery is at 5.99 with a wide bar over the dashed line of today's number. The lower line is a tiny "
             "piece of it, magnified 640,000 times. The bars of 1998, 2006 and 2010 lie to the right of the dashed "
-            "line, and that of 2014 ends close to it. The bars of 2002, 2011 and 2015 cross it. The bars become shorter with time.")
+            "line, and that of 2014 ends just beside it. The bars of 2002, 2011 and 2015 cross it. The bars become shorter with time.")
 def number_through_time(c):
     top = 6.6
     boxes = []

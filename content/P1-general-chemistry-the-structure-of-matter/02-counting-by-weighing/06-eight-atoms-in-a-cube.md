@@ -59,7 +59,7 @@ Four questions to one ball, and the answers. The numbers belong to the first of 
 Each of the four had a difficulty that a school table does not show.
 
 - *The width.* Laser light measured it. For the first ball this was done in 1450 directions.
-- *The skin.* Silicon in air covers itself with oxide. The skin here is only about 2 nm thick, but it has a mass too. It is 78 millionths of a gram, and people know it to 10 millionths. In a ball of 1 kg this is one part in a hundred million, and so it touches the eighth digit.
+- *The skin.* Silicon in air covers itself with oxide, and a film of water and dirt lies on top. This skin is only about 2 nm thick, but it has a mass too. It is 78 millionths of a gram, and people know it to 10 millionths. In a ball of 1 kg this is one part in a hundred million, and so it touches the eighth digit.
 - *The cell.* A crystal is never perfect. Here and there an atom is missing, or a carbon atom sits where silicon should be. Each fault changes the mass or the size of its cell a little. The faults were counted, and the result was corrected for them.
 - *The atom.* Natural silicon has atoms of three masses, about 28, 29 and 30 u. Chapter 4 tells why. The mixture is not the same in every stone, so tables can only say that $M$ lies between 28.084 and 28.086 g/mol. For these balls nearly all of the heavier atoms were taken out beforehand. Such silicon has $M = 27.976\,970\,09$ g/mol.
 
@@ -134,7 +134,7 @@ What about the vote at the start of this section? The answer was the size of the
 The number in one mole. Above: Perrin's value of 1910 from small grains in water [@perrin1910], and our battery. Below: a tiny piece of the same line. "All methods" are the values that a committee took from all good measurements of its time [@codata2022]. The bars are the stated errors [@azuma2015; @andreas2011]. The dashed line is the number of today.
 :::
 
-Look at the bars of 1998, 2006 and 2010. They do not reach the dashed line. The people were careful, and still the true value lay outside their error. A stated error of this sort is meant to hold in about two cases out of three. It also holds only what its authors have thought of.
+Look at the bars of 1998, 2006, 2010 and 2014. They do not reach the dashed line, and all four miss it on the same side. The people were careful, and still the true value lay outside their error. A stated error of this sort is meant to hold in about two cases out of three. It also holds only what its authors have thought of.
 
 And what is a ball of silicon good for, now that the number is fixed? It works the other way round. Count its atoms with a ruler and X-rays, multiply by the mass of one, and you know its mass without another weight to compare it with. In this chapter you counted by weighing. This ball is weighed by counting.
 

@@ -27,7 +27,7 @@ SPREAD = math.sqrt(sum((x - MEAN) ** 2 for x in FOUND) / 9)
 assert f"{MEAN:.2f}" == "6.10" and f"{SPREAD:.2f}" == "0.19", (MEAN, SPREAD)
 INSIDE = sum(abs(x / (NA / 1e23) - 1) < 0.033 for x in FOUND)
 assert INSIDE == 7, INSIDE
-K = 7.6
+K = 6.5
 
 
 @figure("p1-02-ten-runs", size=(FULL, 2.5), kind="graph",
@@ -36,14 +36,14 @@ K = 7.6
 def ten_runs(c):
     def at(v):
         return K * (v - 5.4)
-    c.polygon([(at(5.4), 0), (at(6.6), 0), (at(6.6), 5.5), (at(5.4), 5.5)], color="muted", width=0.6, fill="white")
+    c.polygon([(at(5.4), 0), (at(6.8), 0), (at(6.8), 5.5), (at(5.4), 5.5)], color="muted", width=0.6, fill="white")
     c.segment((at(NA / 1e23), 0), (at(NA / 1e23), 5.5), color="ink", width=0.8, dash="dashed")
     for i, v in enumerate(FOUND):
         y = 5.0 - 0.5 * i
         c.segment((at(v * 0.967), y), (at(v * 1.033), y), color=EURO1, width=1.4)
         c.circle((at(v), y), 0.1, fill=EURO1, color=EURO1, width=0.5)
         c.text((-0.15, y), f"{i + 1}", pos="left", gap=0, size="footnotesize")
-    for m in ("5.4", "5.6", "5.8", "6.0", "6.2", "6.4", "6.6"):
+    for m in ("5.4", "5.6", "5.8", "6.0", "6.2", "6.4", "6.6", "6.8"):
         c.segment((at(float(m)), 0), (at(float(m)), -0.1), width=0.6)
         c.text((at(float(m)), -0.12), m, pos="below", gap=0.03, size="footnotesize")
     c.text((-1.0, 2.75), "run", pos="left", gap=0)
