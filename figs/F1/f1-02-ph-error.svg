@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.73pt" height="200.43pt" viewBox="0 0 346.73 200.43">
 <!-- figure f1-02-ph-error from figs/F1/f1-02-ph-error.py, function ph_error; fig:lgs-ph-error -->
-<metadata id="m3-figure">{"name": "f1-02-ph-error", "source": "figs/F1/f1-02-ph-error.py", "function": "ph_error", "labels": ["fig:lgs-ph-error"], "sha256": "323c93c88ccebbd0076adb69507728b5e64fdfe753339e000bab51ad9c960d17", "kind": "graph", "alt": "The concentration of hydrogen ions falls steeply with the pH. A band from pH 3.1 to 3.3 becomes a tall band from 0.50 to 0.79 millimole per litre. A band of the same width from pH 4.1 to 4.3 becomes a thin band from 0.050 to 0.079."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-ph-error", "source": "figs/F1/f1-02-ph-error.py", "function": "ph_error", "labels": ["fig:lgs-ph-error"], "sha256": "2893b0cb2ee810713e72a8684cb184fda0dcd4292f8363664640b05e903d242a", "kind": "graph", "alt": "The concentration of hydrogen ions falls steeply with the pH. A band from pH 3.1 to 3.3 becomes a tall band from 0.50 to 0.79 millimole per litre. A band of the same width from pH 4.1 to 4.3 becomes a thin band from 0.050 to 0.079."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

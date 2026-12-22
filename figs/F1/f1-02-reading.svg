@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.43pt" height="61.65pt" viewBox="0 0 374.43 61.65">
 <!-- figure f1-02-reading from figs/F1/f1-02-reading.py, function reading; fig:lgs-reading -->
-<metadata id="m3-figure">{"name": "f1-02-reading", "source": "figs/F1/f1-02-reading.py", "function": "reading", "labels": ["fig:lgs-reading"], "sha256": "9952c59ec64cd9a7750fc46c480d2f79ec2da1d7cddcae9c2f4418898b4312df", "kind": "graph", "alt": "An axis with the marks 1, 10, 100, 1,000 and 10,000 at equal distances, and eight short marks between each two of them. Arrow A points at the third short mark after 1. Arrow B points at 10. Arrow C points at the first short mark after 100. Arrow D points at the third short mark after 1,000."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-reading", "source": "figs/F1/f1-02-reading.py", "function": "reading", "labels": ["fig:lgs-reading"], "sha256": "efd39fc98c651047c99978f065b28d5fbc338e9c109bd05946dd37173d1c8d9e", "kind": "graph", "alt": "An axis with the marks 1, 10, 100, 1,000 and 10,000 at equal distances, and eight short marks between each two of them. Arrow A points at the third short mark after 1. Arrow B points at 10. Arrow C points at the first short mark after 100. Arrow D points at the third short mark after 1,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

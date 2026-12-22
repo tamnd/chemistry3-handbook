@@ -35,3 +35,12 @@ title: Solutions
 4. $\mathrm{e}^{0.40} = 1.49$, so by 49 %. The extra 9 % is the growth of the cells that were not there at the start of the hour.
 5. A quarter is left. The person took away the same *amount* twice, one half of the first amount and then another half of the first amount. In the second half-life only half of what is *still there* goes.
 :::
+
+
+::: answer chk:straight-lines-from-curves
+1. (a) $\ln y$ against $\ln x$, with the slope 2. (b) $\ln y$ against $x$, with the slope $\ln 2$. (c) It is a straight line already, on ordinary axes.
+2. From 80 to 40, to 20, to 10: three halvings in 12 hours, so 4 hours.
+3. $3/2$. The law is $y = a\,x^{1.5}$.
+4. The bottom edge is not zero. It is some small number, for example 1 mg or 0.1 mg, and it depends on where the paper ends. Zero lies below every edge. A reading of zero says only that the amount was smaller than the instrument can see.
+5. The second one. The rests are negative at the ends and positive in the middle, so the points lie on a curve. The first set changes its sign almost every time, as chance does.
+:::
