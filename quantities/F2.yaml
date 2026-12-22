@@ -10,3 +10,8 @@
   dim: L
   unit: m
   home: F2
+- symbol: A
+  name: air changes of a room per time
+  dim: T^-1
+  unit: 1/s
+  home: F2/03-eyes-hands-and-air
