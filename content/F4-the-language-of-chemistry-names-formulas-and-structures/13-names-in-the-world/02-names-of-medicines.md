@@ -126,6 +126,8 @@ The numbers in the next example come from a real label for the tablets and from 
 Each of the first two bars stays under the line. The line is the amount in the warning on the label [@dailymedacetaminophen2024]. Nobody should come near it, and this is why the label itself stops at 3,000 mg.
 :::
 
+If somebody has already taken more than the label allows, do not wait for signs. The label says to get medical help or to call a poison centre right away, even when nobody notices anything wrong [@dailymedacetaminophen2024].
+
 Does this happen to real people? Michael Wolf and his co-authors gave packages to 500 adults in Chicago and Atlanta and asked them to show how they would take the medicines in one day. When there were two products with acetaminophen, 45.6 % of the people showed a day with too much [@wolf2012]. They did nothing foolish. They saw two different packages and thought of two different things.
 
 The same label has the right sentence for this, and it helps with every medicine. If you are not sure whether a product contains the substance, ask a doctor or a pharmacist. You know now what to ask: "What is the public name of what is in here, and is it in any of my other packages?"

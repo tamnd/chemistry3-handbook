@@ -1,0 +1,1 @@
+- Safety: F4 was read as a whole for safety and against its kit list. Chapter 13 says what to do when somebody has taken too much of a medicine, the clay chain of Chapter 6 says when to call the emergency number at once, and a child cuts with an adult beside it in two more paper labs.
