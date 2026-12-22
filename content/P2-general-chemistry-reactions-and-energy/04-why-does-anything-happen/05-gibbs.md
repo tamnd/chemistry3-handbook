@@ -42,9 +42,9 @@ A small circle on $\Delta G^\circ$ has the same meaning as on $\Delta H^\circ$. 
 Ammonium nitrate dissolves in water:
 $$ \ce{NH4NO3(s) -> NH4+(aq) + NO3-(aq)}. $$
 The enthalpies of formation in [@wagman1968] give
-$$ \Delta H^\circ = (-132.51 - 207.36 + 365.56)\ \unit{kJ/mol} = \qty{25.69}{kJ/mol}, $$
+$$ \Delta H^\circ = (\qty{-132.51}{} - \qty{207.36}{} + \qty{365.56}{})\ \unit{kJ/mol} = \qty{25.69}{kJ/mol}, $$
 and the entropies give
-$$ \Delta S^\circ = (113.4 + 146.4 - 151.08)\ \unit{J/(mol K)} = \qty{108.7}{J/(mol K)}. $$
+$$ \Delta S^\circ = (\qty{113.4}{} + \qty{146.4}{} - \qty{151.08}{})\ \unit{J/(mol K)} = \qty{108.7}{J/(mol K)}. $$
 Change the joules to kilojoules before you subtract. At 25 °C
 $$ T\,\Delta S^\circ = \qty{298.15}{K} \times \qty{0.1087}{kJ/(mol K)} = \qty{32.41}{kJ/mol}, $$
 $$ \Delta G^\circ = \qty{25.69}{kJ/mol} - \qty{32.41}{kJ/mol} = \qty{-6.72}{kJ/mol}. $$
@@ -65,7 +65,7 @@ Tables also give $\Delta_\mathrm{f}G^\circ$, the Gibbs energy of formation from 
 Hydrogen and oxygen form water:
 $$ \ce{H2(g) + 1/2 O2(g) -> H2O(l)}. $$
 First road: $\Delta H^\circ = \qty{-285.83}{kJ/mol}$, and the entropies give
-$$ \Delta S^\circ = (69.91 - 130.68 - 102.57)\ \unit{J/(mol K)} = \qty{-163.34}{J/(mol K)}. $$
+$$ \Delta S^\circ = (\qty{69.91}{} - \qty{130.68}{} - \qty{102.57}{})\ \unit{J/(mol K)} = \qty{-163.34}{J/(mol K)}. $$
 Gas disappears, so the system loses entropy. At 25 °C
 $$ T\,\Delta S^\circ = \qty{298.15}{K} \times \qty{-0.16334}{kJ/(mol K)} = \qty{-48.70}{kJ/mol}, $$
 $$ \Delta G^\circ = \qty{-285.83}{kJ/mol} + \qty{48.70}{kJ/mol} = \qty{-237.13}{kJ/mol}. $$

@@ -49,11 +49,11 @@ In each table the order is a topological order inside the phase, with more depen
 | 3 | F1 Mathematics for Chemists | 604 | 196 | S17 |
 | 4 | F4 The Language of Chemistry: Names, Formulas and Structures | 300 | 147 | S21 |
 | 5 | O1 Organic Chemistry I | 500 | 146 | F4, P1 |
-| 6 | F3 Measurement and Statistics for Chemists | 536 | 66 | S23 |
-| 7 | F2 Laboratory Practice and Safety | 555 | 36 | S23 |
+| 6 | F3 Measurement and Statistics for Chemists | 554 | 66 | S23 |
+| 7 | F2 Laboratory Practice and Safety | 565 | 36 | S23 |
 | 8 | E1 Chemistry of Everyday Things | 320 | 0 | S20, S22 |
 
-Total: 8 volumes, 3,735 pages.
+Total: 8 volumes, 3,763 pages.
 
 ### Phase 4: year 2
 

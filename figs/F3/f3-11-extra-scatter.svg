@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.78pt" height="156.21pt" viewBox="0 0 376.78 156.21">
 <!-- figure f3-11-extra-scatter from figs/F3/f3-11-extra-scatter.py, function extra_scatter; fig:man-extra-scatter -->
-<metadata id="m3-figure">{"name": "f3-11-extra-scatter", "source": "figs/F3/f3-11-extra-scatter.py", "function": "extra_scatter", "labels": ["fig:man-extra-scatter"], "sha256": "c310e37a9efa9c4f0baad90b6d336dd8e64518b2de641154e4ee2cc606e212d6", "kind": "graph", "alt": "Two graphs with the six institutes. On the left the bars are as stated and chi squared is 68. On the right each bar has grown to about 1.5 to each side, the level line has moved from 33.3 to 33.6 with a wider band, and all bars reach it or come close; chi squared is 5."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-extra-scatter", "source": "figs/F3/f3-11-extra-scatter.py", "function": "extra_scatter", "labels": ["fig:man-extra-scatter"], "sha256": "3be828593dbd34a531869661a0aa962618da949b9fce5fb307133bbf6e4e79b6", "kind": "graph", "alt": "Two graphs with the six institutes. On the left the bars are as stated and chi squared is 68. On the right each bar has grown to about 1.5 to each side, the level line has moved from 33.3 to 33.6 with a wider band, and all bars reach it or come close; chi squared is 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

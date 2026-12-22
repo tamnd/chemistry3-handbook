@@ -184,6 +184,68 @@ entries:
     vi: bảng tuần hoàn
     home: S13
     source: GDPT 2018
+  - en: electron
+    vi: electron
+    home: S13
+    source: GDPT 2018
+  - en: alpha particle
+    vi: hạt alpha
+    home: S13
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: proton
+    vi: proton
+    home: S13
+    source: GDPT 2018
+  - en: neutron
+    vi: neutron
+    home: S13
+    source: GDPT 2018
+  - en: symbol of an atom
+    vi: kí hiệu nguyên tử
+    home: S13
+    source: GDPT 2018
+    note: "the symbol with the mass number and the atomic number"
+  - en: relative atomic mass
+    vi: nguyên tử khối
+    home: S13
+    source: GDPT 2018
+  - en: share of an isotope
+    vi: phần trăm số nguyên tử của đồng vị
+    home: S13
+    source: choice of this project
+    note: "the share of the atoms, and not of the mass. No school textbook was opened for this term yet"
+  - en: group
+    vi: nhóm
+    home: S13
+    source: GDPT 2018
+    note: "a column of the periodic table"
+  - en: period
+    vi: chu kì
+    home: S13
+    source: GDPT 2018
+    note: "a row of the periodic table"
+  - en: periodic law
+    vi: định luật tuần hoàn
+    home: S13
+    source: GDPT 2018
+  - en: noble gas
+    vi: khí hiếm
+    home: S13
+    source: GDPT 2018
+  - en: alkali metal
+    vi: kim loại kiềm
+    home: S13
+    source: GDPT 2018
+  - en: halogen
+    vi: halogen
+    home: S13
+    source: GDPT 2018
+  - en: radioactive decay
+    vi: phân rã phóng xạ
+    home: S13
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
@@ -616,6 +678,31 @@ entries:
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: empirical formula
+    vi: công thức đơn giản nhất
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet; the name công thức thực nghiệm is also in use
+  - en: Avogadro's law
+    vi: định luật Avogadro
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: error budget
+    vi: bảng kê sai số
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mass spectrometer
+    vi: máy đo phổ khối lượng
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: X-rays
+    vi: tia X
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P2 General Chemistry: Reactions and Energy
   - en: solution
     vi: dung dịch
@@ -759,6 +846,73 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: system
+    vi: hệ
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surroundings
+    vi: môi trường
+    home: P2
+    source: choice of this project
+    note: of a system. No school or university textbook was opened for this term yet
+  - en: heat
+    vi: nhiệt
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: work
+    vi: công
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: endothermic
+    vi: thu nhiệt
+    home: P2
+    source: GDPT 2018
+  - en: exothermic
+    vi: toả nhiệt
+    home: P2
+    source: GDPT 2018
+  - en: reaction enthalpy
+    vi: biến thiên enthalpy của phản ứng
+    home: P2
+    source: GDPT 2018
+  - en: internal energy
+    vi: nội năng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: state function
+    vi: hàm trạng thái
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard state
+    vi: trạng thái chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: heat capacity
+    vi: nhiệt dung
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: calorimeter
+    vi: nhiệt lượng kế
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bomb calorimeter
+    vi: bom nhiệt lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: enthalpy of atomization
+    vi: enthalpy nguyên tử hoá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: enthalpy of formation
     vi: enthalpy tạo thành
     home: P2
@@ -867,6 +1021,66 @@ entries:
     home: P2
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: spontaneous change
+    vi: biến đổi tự diễn biến
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: arrangement
+    vi: cách sắp xếp
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: number of ways
+    vi: số cách
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: packet of energy
+    vi: gói năng lượng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: second law of thermodynamics
+    vi: định luật thứ hai của nhiệt động lực học
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: third law of thermodynamics
+    vi: định luật thứ ba của nhiệt động lực học
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar heat capacity
+    vi: nhiệt dung mol
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard entropy
+    vi: entropy chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: residual entropy
+    vi: entropy dư
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: entropy of mixing
+    vi: entropy trộn lẫn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Gibbs energy of formation
+    vi: năng lượng Gibbs tạo thành
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turning temperature
+    vi: nhiệt độ đổi chiều
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học

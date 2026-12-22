@@ -39,8 +39,8 @@ S23|The School Chemistry Laboratory|high|10,11,12|280|S15|S22|S23|
 S24|Olympiad Chemistry: Physical and Inorganic|high|11,12|400|S20|S24||
 S25|Olympiad Chemistry: Organic, Analytical and Biological|high|12|400|S22,S23,S24|||
 F1|Mathematics for Chemists|undergraduate|1|604|S17|N1,A1||65
-F2|Laboratory Practice and Safety|undergraduate|1|555|S23|||47
-F3|Measurement and Statistics for Chemists|undergraduate|1|536|S23|P1|F2|79,80
+F2|Laboratory Practice and Safety|undergraduate|1|565|S23|||47
+F3|Measurement and Statistics for Chemists|undergraduate|1|554|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
 F5|Programming and Data for Chemists|undergraduate|2|380|F1,F3|C1||65
 F6|History of Chemistry to 1945|undergraduate|2|400|S20,S21||F7|20

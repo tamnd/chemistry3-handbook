@@ -24,7 +24,7 @@ A young reader does this lab with an adult beside them, from the first step to t
 - **Only the negative pencil stands under the tube.** The other pencil makes oxygen. Hydrogen and oxygen in one tube can explode. The positive pencil stays at least 5 cm from the mouth of the tube, and its gas goes into the air (@fig:mol-lab-one-pencil).
 - **The tube is open at the bottom, always.** The plunger stays out of the barrel for the whole lab. The wide end of the barrel stays open and under water. So the gas can push the water out, and no pressure builds up.
 - **Only washing soda. Never table salt.** Salt water with a current makes chlorine, which hurts the lungs. If salt got into the bowl, or if you smell a swimming pool, take the battery off, leave the room and let the air change. Then pour the water away.
-- **The battery.** Its poles never touch each other, a coin or another piece of metal. If a wire or a pencil gets warm, take the battery off.
+- **The battery.** Its poles never touch each other, a coin or another piece of metal. If a wire or a pencil gets warm, take the battery off. No child under six is at the table. The battery, the clay and the sharp pencils stay out of the reach of small children and pets.
 - **A spill:** take the battery off, then wipe the table with a wet cloth.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, drink one or two glasses of water, and call the poison centre at once [@pubchem2026].
@@ -126,7 +126,7 @@ You can do the analysis without the kit. A program made these ten runs with the 
 | 10 | 53.2 | 602 | 4.2 | 22 | 97.6 |
 
 Here is the first one. The charge is $0.0751 \times 479 = 36.0$ C, and it makes $1.123\times10^{20}$ molecules of hydrogen. At 21 °C the vapour has 2.49 kPa. So
-$$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{100.0 - 2.49}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
+$$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{\qty{100.0}{} - \qty{2.49}{}}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
 That is $1.794\times10^{-4}$ mol, and the quotient is $6.26\times10^{23}$.
 
 Do two others, and then compare with @fig:mol-ten-runs. Our ten results have the mean $6.10\times10^{23}$ and a spread of 0.19, which is 3.1 percent. Three of the bars miss the true value. That is no scandal. A bar of this sort should catch it in about two runs out of three.

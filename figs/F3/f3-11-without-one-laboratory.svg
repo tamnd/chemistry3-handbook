@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.8pt" height="162.5pt" viewBox="0 0 292.8 162.5">
 <!-- figure f3-11-without-one-laboratory from figs/F3/f3-11-without-one-laboratory.py, function without_one; fig:man-without-one-laboratory -->
-<metadata id="m3-figure">{"name": "f3-11-without-one-laboratory", "source": "figs/F3/f3-11-without-one-laboratory.py", "function": "without_one", "labels": ["fig:man-without-one-laboratory"], "sha256": "01de0a7da95b71a6ca6dd833ad6700213393d5663ebccac39ad5a009f622f4ce", "kind": "graph", "alt": "Nine bars. Without L107, L115, L118, L123, L139, L160, L179 or L182 the scatter between the laboratories is between 26 and 30. Without L137 it is 12.9. A line marks 27.6, the value with all nine."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-without-one-laboratory", "source": "figs/F3/f3-11-without-one-laboratory.py", "function": "without_one", "labels": ["fig:man-without-one-laboratory"], "sha256": "b56f6772c6dee65f1db1c3633aaa60e79cacd9352891d7ba1f90146647aecbc4", "kind": "graph", "alt": "Nine bars. Without L107, L115, L118, L123, L139, L160, L179 or L182 the scatter between the laboratories is between 26 and 30. Without L137 it is 12.9. A line marks 27.6, the value with all nine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -47,7 +47,7 @@ title: Solutions
 2. At least one of them is a repeat, because there are three. Give each drawing its name, and you will find it.
 3. $2n + 2 = 30$ gives $n = 14$. The count of hydrogens is the same with branches and without. You need to know only that there is no ring and no double bond.
 4. 2,2-Dimethylbutane has the lowest boiling point, 49.7 °C, so the first vapour is richest in it. But the others evaporate too, even below their own boiling points. The vapour is a mixture from the beginning.
-5. $10359 \times 2.4 = 24862$. The true number is higher by 32, about 0.1 percent.
+5. $10{,}359 \times 2.4 = 24{,}862$. The true number is higher by 32, about 0.1 percent.
 :::
 
 ## First steps
@@ -330,7 +330,7 @@ Ask first how many times larger the number has to become.
 :::
 
 ::: solution exr:chn-everybody
-1. $8 \times 10^{9} / 366319 = 21839$. With a factor of 2.5 this takes $\ln 21839 / \ln 2.5 = 9.99 / 0.916 = 10.9$ steps. So eleven carbons more are enough: 31.
-2. The factor grew by 0.019 and then by 0.020. If it grows by 0.020 again, it is 2.490, and $366319 \times 2.490 = 912134$. The true number is 910,726. The difference is 1408, or 0.15 percent.
+1. $8 \times 10^{9} / 366{,}319 = 21{,}839$. With a factor of 2.5 this takes $\ln 21{,}839 / \ln 2.5 = 9.99 / 0.916 = 10.9$ steps. So eleven carbons more are enough: 31.
+2. The factor grew by 0.019 and then by 0.020. If it grows by 0.020 again, it is 2.490, and $366{,}319 \times 2.490 = 912{,}134$. The true number is 910,726. The difference is 1408, or 0.15 percent.
 3. The factor passes 2.5 soon after 21 carbons and goes on growing. So the true numbers rise faster than those of part 1. Our program gives 4,111,846,763 alkanes for 30 carbons and 10,660,307,791 for 31. With 30, only every second person would get one.
 :::

@@ -36,7 +36,7 @@ The number of ways of each split, for 4, 20 and 100 particles. Each graph is dra
 
 ::: example ex:why-coins (One hundred coins)
 One hundred coins have $2^{100} = 1.268\times10^{30}$ arrangements. All heads is one of them. The split with 50 heads can happen in
-$$ W = \frac{100!}{50!\;50!} = 1.009\times10^{29} $$
+$$ W = \frac{100!}{50!\;50!} = \qty{1.009e29}{} $$
 ways, and that is 8 of every 100 throws. If you add up the splits from 40 to 60 heads, you have 96 of every 100 throws.
 
 How long must you wait for 100 heads? One throw takes ten seconds. You need about $1.268\times10^{30}$ throws, or $1.268\times10^{31}$ seconds. A year has $3.156\times10^{7}$ seconds, so this is about $4\times10^{23}$ years. Let a billion people help you, each with a throw every second. It still takes them $4\times10^{13}$ years, which is 40 million million.

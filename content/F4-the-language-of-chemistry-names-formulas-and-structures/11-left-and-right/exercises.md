@@ -120,7 +120,7 @@ The oil of caraway has (*S*)-carvone and (*R*)-limonene in it [@krajewska2026]. 
 A sugar chain has $\ce{CHO}$ at one end, $\ce{CH2OH}$ at the other end, and a $\ce{CH(OH)}$ at every place between.
 
 1. How many forms are there for a chain of 6 carbon atoms, and how many for 9? How many of the forms with 9 are D-sugars?
-2. How long must the chain be for more than 1,000 forms?
+2. How long must the chain be for more than 1000 forms?
 3. You draw one ladder in half a minute. How long do you need for all the forms with 9 carbon atoms?
 :::
 
@@ -143,7 +143,7 @@ When both ends of the open chain of glucose are changed to $\ce{COOH}$, you get 
 :::
 
 ::: exercise exr:han-smell-lab {level=3 kind=estimation}
-A perfume maker has a collection of 3,000 substances with one centre each. For all of them the smell of only one hand is known. A tester can compare one pair in a day, because the nose gets tired.
+A perfume maker has a collection of 3000 substances with one centre each. For all of them the smell of only one hand is known. A tester can compare one pair in a day, because the nose gets tired.
 
 1. How long does the collection take for one tester who works 250 days a year?
 2. How long would it take if each substance had two centres and two different ends, and every form had to be compared with every other form of the same substance?

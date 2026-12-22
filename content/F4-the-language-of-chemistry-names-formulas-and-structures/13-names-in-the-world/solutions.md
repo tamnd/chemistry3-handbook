@@ -379,11 +379,11 @@ Which elements did people have words for before there was chemistry, or in every
 :::
 
 ::: answer exr:wor-all-the-words
-About 12,000, and surely between 8,000 and 18,000.
+About 12,000, and surely between 8000 and 18,000.
 :::
 
 ::: solution exr:wor-all-the-words
-1. Sodium, oxygen, hydrogen and lead are known outside the laboratory. Many languages made words of their own for them, or have several scripts and spellings. On average they have $(109 + 178 + 173 + 152)/4 = 153$ words. Hafnium was found in 1923 and flerovium was named in 2012. Nearly everybody borrowed these two, and they have 72 and 73. Say that about 40 elements are of the first kind, and 78 of the second: $40 \times 153 + 78 \times 73 = 6{,}120 + 5{,}694$, about 12,000.
-2. If all were like hafnium, there would be $118 \times 72 = 8{,}500$. If all were like the first four, there would be $118 \times 153 = 18{,}000$. The true number must lie between the two, unless the six records are far from the usual.
+1. Sodium, oxygen, hydrogen and lead are known outside the laboratory. Many languages made words of their own for them, or have several scripts and spellings. On average they have $(109 + 178 + 173 + 152)/4 = 153$ words. Hafnium was found in 1923 and flerovium was named in 2012. Nearly everybody borrowed these two, and they have 72 and 73. Say that about 40 elements are of the first kind, and 78 of the second: $40 \times 153 + 78 \times 73 = 6120 + 5694$, about 12,000.
+2. If all were like hafnium, there would be $118 \times 72 \approx 8500$. If all were like the first four, there would be $118 \times 153 \approx 18{,}000$. The true number must lie between the two, unless the six records are far from the usual.
 3. It depends on the question. *Natrium* and *натрий* are one word in two scripts, so the count is too high if you look for ideas. It is too low if you look for languages, because *sodio* serves several. Say what you count before you count it.
 :::

@@ -1,0 +1,1 @@
+- Fixed: The plan of S13 names the three empty places that Moseley gave in 1914 and the one that he missed, puts strontium hydroxide into the red flame, and gives the vitamin lab its amounts.

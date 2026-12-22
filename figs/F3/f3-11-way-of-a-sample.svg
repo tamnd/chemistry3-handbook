@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="129.6pt" viewBox="0 0 377.76 129.6">
 <!-- figure f3-11-way-of-a-sample from figs/F3/f3-11-way-of-a-sample.py, function way_of_a_sample; fig:man-way-of-a-sample -->
-<metadata id="m3-figure">{"name": "f3-11-way-of-a-sample", "source": "figs/F3/f3-11-way-of-a-sample.py", "function": "way_of_a_sample", "labels": ["fig:man-way-of-a-sample"], "sha256": "3876169d581c2976958ccef2b0269eb888287d7210c71360fc00c3d7211a4cb9", "kind": "drawing", "alt": "Five pictures in a row with arrows between them: a heap, bottles filled from it, a parcel, a house with a flask, and a sheet with a number. Under the arrows stands what can go wrong: badly mixed, bottles differ, a bottle gets damp, the laboratory has its own error, a slip of the pen."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-way-of-a-sample", "source": "figs/F3/f3-11-way-of-a-sample.py", "function": "way_of_a_sample", "labels": ["fig:man-way-of-a-sample"], "sha256": "49d052f6d4111ca96aafa5513d455c8db46c07c377553ba9eb0d54b1de87d6b5", "kind": "drawing", "alt": "Five pictures in a row with arrows between them: a heap, bottles filled from it, a parcel, a house with a flask, and a sheet with a number. Under the arrows stands what can go wrong: badly mixed, bottles differ, a bottle gets damp, the laboratory has its own error, a slip of the pen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

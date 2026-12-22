@@ -228,7 +228,7 @@ Two molecules with one formula. At room temperature one is a liquid and the othe
 :::
 
 ::: answer exr:nam-your-town
-There is no single right number. For a town with 50 000 people a fair answer is some ten thousand people, and only a small part of them in danger.
+There is no single right number. For a town with 50,000 people a fair answer is some ten thousand people, and only a small part of them in danger.
 :::
 
 ::: hint exr:nam-your-town
@@ -240,10 +240,10 @@ Here is one chain, with a low, a middle and a high guess. All the numbers are ou
 
 | Step | low | middle | high |
 | ---------------------------------------- | ------ | ------ | ------ |
-| people in the town | 50 000 | 50 000 | 50 000 |
+| people in the town | 50,000 | 50,000 | 50,000 |
 | share who cooked, cleaned or bought today | 0.4 | 0.6 | 0.8 |
 | share of these who used such a word | 0.2 | 0.5 | 0.9 |
-| people who used one | 4 000 | 15 000 | 36 000 |
+| people who used one | 4000 | 15,000 | 36,000 |
 | share with two such things within reach and no label in sight | 0.0001 | 0.001 | 0.01 |
 | people in danger | 0.4 | 15 | 360 |
 

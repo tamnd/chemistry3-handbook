@@ -37,7 +37,7 @@ $\ce{[Cr(NH3)6]Cl3}$, $\ce{[CrCl(NH3)5]Cl2}$, $\ce{K[PtCl3(NH3)]}$, $\ce{[PtCl4(
 One of them has chlorine and a negative ion outside, and still gives no silver chloride. Which one?
 :::
 
-::: exercise exr:cpx-ions-in-water {level=1 kind=computation}
+::: exercise exr:cpx-ions-in-water {level=1 kind=computation views=true}
 The same number of formula units of each of these goes into the same amount of water: $\ce{[PtCl(NH3)3]Cl}$, $\ce{K4[Fe(CN)6]}$, $\ce{[Co(NO2)3(NH3)3]}$, $\ce{K2[PtCl6]}$ and $\ce{[Co(NH3)6]Cl3}$. Put them in order, from the solution that conducts least to the one that conducts best. Write the number of ions beside each.
 :::
 
@@ -62,7 +62,7 @@ For @exr:cpx-same-or-other. A full wedge comes to the front, and a broken one go
 
 ## Two ideas at once
 
-::: exercise exr:cpx-white-solid {level=2 kind=data}
+::: exercise exr:cpx-white-solid {level=2 kind=data views=true}
 One formula, $\ce{CrCl3*6H2O}$, belongs to more than one solid. In his Nobel lecture Werner told how he found the reason for a blue one and a green one: water and chlorine can change places at the chromium [@nobel1913]. @fig:cpx-problem-white shows what the silver test must give for three salts with this formula.
 
 1. What is the slope of each line, in g of silver chloride for 1 g of the salt? How many chlorides are free in each?
