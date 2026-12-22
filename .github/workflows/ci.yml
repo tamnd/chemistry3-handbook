@@ -10,9 +10,9 @@ permissions:
   contents: read
 
 concurrency:
-  # A new push stops the old run of a pull request. Each commit of main has its own run, and no later commit stops it.
-  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
-  cancel-in-progress: true
+  # A new push stops the old run of a pull request. On main one run works and one waits: a newer commit takes the place of the one that waits, and nothing stops the run that works. A run that a release starts has its own group.
+  group: ci-${{ github.event_name == 'workflow_dispatch' && github.sha || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
   PANDOC_VERSION: "3.14"
