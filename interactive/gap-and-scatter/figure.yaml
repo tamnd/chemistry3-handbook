@@ -1,0 +1,51 @@
+# F3, chapter 8. Two groups of eight made-up readings, as in figs/F3/f3-08-gap-in-two-lights.py. The first slider makes the errors of all
+# readings larger or smaller, and the second moves the groups apart. The start is the left picture of the still figure.
+inputs:
+  - key: scatter
+    label: {en: "Scatter, compared with the picture on the left", vi: "Độ tản, so với hình bên trái"}
+    unit: "×"
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: gap
+    label: {en: "Gap between the means", vi: "Khoảng cách giữa hai trung bình"}
+    unit: "mg"
+    min: 0
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: u
+    label: {en: "uncertainty of the gap, <var>u</var>", vi: "độ không đảm bảo của khoảng cách, <var>u</var>"}
+    unit: "mg"
+    digits: 2
+  - key: t
+    label: {en: "gap divided by <var>u</var>", vi: "khoảng cách chia cho <var>u</var>"}
+    digits: 1
+say:
+  none:
+    en: "There is no gap to judge."
+    vi: "Không có khoảng cách nào để xét."
+  chance:
+    en: "The gap is less than two uncertainties wide. Scatter can make it."
+    vi: "Khoảng cách chưa bằng hai lần độ không đảm bảo. Độ tản có thể tạo ra nó."
+  doubt:
+    en: "The gap is two to three uncertainties wide. Scatter seldom makes one like this."
+    vi: "Khoảng cách bằng hai đến ba lần độ không đảm bảo. Độ tản hiếm khi tạo ra một khoảng như vậy."
+  real:
+    en: "The gap is more than three uncertainties wide. Scatter is a poor explanation."
+    vi: "Khoảng cách lớn hơn ba lần độ không đảm bảo. Độ tản khó mà giải thích được."
+# By hand, with ten times the scatter: the squares of the errors add up to 612 and 700, so the squares of the scatters are 87.4 and 100.
+# u = sqrt(187.4/8) = 4.84 mg. A gap of 10 mg has 2.1 of them, one of 20 mg has 4.1, and one of 5 mg has 1.0.
+checks:
+  - in: {scatter: 1, gap: 10}
+    out: {u: 0.48, t: 20.7, say: real}
+  - in: {scatter: 10, gap: 10}
+    out: {u: 4.84, t: 2.1, say: doubt}
+  - in: {scatter: 10, gap: 5}
+    out: {u: 4.84, t: 1, say: chance}
+  - in: {scatter: 10, gap: 20}
+    out: {u: 4.84, t: 4.1, say: real}
+  - in: {scatter: 3, gap: 0}
+    out: {u: 1.45, t: 0, say: none}

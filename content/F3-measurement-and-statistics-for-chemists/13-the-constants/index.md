@@ -23,7 +23,7 @@ For once we can say who was right. The length that they all looked for is called
 2. The distance to the Sun has changed.
 3. Everybody wrote down what they had thought of. The trouble came from something else.
 
-Choose one before you read on. The fourth section comes back to it. The question is about us as well. In this volume you have put an uncertainty beside each number. What is it worth if fifteen experts can miss like that?
+Choose one before you read on. @sec:people-are-too-sure comes back to it. The question is about us as well. In this volume you have put an uncertainty beside each number. What is it worth if fifteen experts can miss like that?
 
 Chemistry has such numbers too. One of them is behind every weighing in this book, because it leads from grams to atoms: $N_\mathrm{A}$ = \const{N_A}. A table gives it with nine digits and *no* uncertainty at all. Did somebody measure it without any error?
 

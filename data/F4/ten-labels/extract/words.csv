@@ -1,0 +1,11 @@
+no,word,name,formula,smiles,pubchem,tells
+1,glycerin,"propane-1,2,3-triol",C3H8O3,C(C(CO)O)O,753,nothing
+2,cetyl alcohol,hexadecan-1-ol,C16H34O,CCCCCCCCCCCCCCCCO,2682,true
+3,phenoxyethanol,2-phenoxyethanol,C8H10O2,C1=CC=C(C=C1)OCCO,31236,true
+4,methylparaben,methyl 4-hydroxybenzoate,C8H8O3,COC(=O)C1=CC=C(C=C1)O,7456,nothing
+5,tocopheryl acetate,"[2,5,7,8-tetramethyl-2-(4,8,12-trimethyltridecyl)-3,4-dihydrochromen-6-yl] acetate",C31H52O3,CC1=C(C(=C(C2=C1OC(CC2)(C)CCCC(C)CCCC(C)CCCC(C)C)C)OC(=O)C)C,2117,true
+6,eucalyptol,"1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",C10H18O,CC1(C2CCC(O1)(CC2)C)C,2758,false
+7,vanillin,4-hydroxy-3-methoxybenzaldehyde,C8H8O3,COC1=C(C=CC(=C1)C=O)O,1183,nothing
+8,avobenzone,"1-(4-tert-butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione",C20H22O3,CC(C)(C)C1=CC=C(C=C1)C(=O)CC(=O)C2=CC=C(C=C2)OC,51040,true
+9,BHT,"2,6-di-tert-butyl-4-methylphenol",C15H24O,CC1=CC(=C(C(=C1)C(C)(C)C)O)C(C)(C)C,31404,nothing
+10,citric acid,"2-hydroxypropane-1,2,3-tricarboxylic acid",C6H8O7,C(C(=O)O)C(CC(=O)O)(C(=O)O)O,311,true

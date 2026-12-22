@@ -67,14 +67,14 @@ The water carries a part of the grain, so only the difference of the densities p
 $$ m = V \Delta\rho = \qty{3.99e-14}{cm^3} \times \qty{0.2067}{g/cm^3} = \qty{8.25e-15}{g}. $$
 
 *The comparison.* The air halves in 5.9 km, which is $5.9\times10^9$ µm, and the grains halve in 29.3 µm. The air has the longer half height by the factor
-$$ \frac{5.9\times10^9}{29.3} = 2.01\times10^8, $$
+$$ \frac{\qty{5.9}{}\times10^9}{\qty{29.3}{}} = \qty{2.01}{}\times10^8, $$
 so its molecule is lighter by this factor. It weighs $8.25\times10^{-15}\ \text{g} / (2.01\times10^8) = 4.1\times10^{-23}$ g.
 :::
 
 Read that once more. A yellow resin, a microscope with a screw, much patience, and there is the mass of a thing that nobody can see: $4.1\times10^{-23}$ g.
 
 Now one more step. Chemists knew the mass of one *mole* of a gas long before they knew the mass of a molecule. A mole is a fixed large number of things, and @sec:the-mole makes that precise. One mole of air weighs 28.97 g [@williams2024]. So the number of molecules in it is
-$$ \frac{28.97\ \text{g}}{4.1\times10^{-23}\ \text{g}} = 7.1\times10^{23}. $$
+$$ \frac{\qty{28.97}{}\ \text{g}}{\qty{4.1e-23}{}\ \text{g}} = \qty{7.1e23}{}. $$
 Perrin proposed to name this number after Amedeo Avogadro [@perrin1910]. It is written $N_\mathrm{A}$.
 
 ## The law in one line

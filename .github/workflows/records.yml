@@ -1,0 +1,48 @@
+name: Records
+
+# Each picture has a record with the hash of its program, its helpers and its data. When a helper changes for another figure, the hash is old and the
+# picture is still right. `chb check` gives the warning F010 for it, which stops nothing. This workflow draws these pictures again each day, writes the
+# new hashes and opens one pull request with them (scripts/renew-records.sh, docs/figures.md). On a day with no old record it does nothing.
+
+on:
+  schedule:
+    - cron: "13 9 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: records
+  cancel-in-progress: false
+
+jobs:
+  renew:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write # the branch with the new records
+      pull-requests: write # its pull request
+      statuses: write # the result of CI on its commit
+      actions: write # starts CI: a pull request made with this token starts no workflow by itself
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      CHB_REDRAW_SECONDS: "1200"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true # it pushes the branch
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: false
+      - name: Install chb at the version that EDITION pins
+        run: |
+          pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
+          uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
+          uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Renew the records
+        run: |
+          if [ -n "$(chb figs --old)" ]; then scripts/drawing-tools.sh; fi
+          scripts/renew-records.sh

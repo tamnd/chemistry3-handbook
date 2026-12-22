@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.21pt" height="119.23pt" viewBox="0 0 293.21 119.23">
 <!-- figure f3-08-student-and-bell from figs/F3/f3-08-student-and-bell.py, function student_and_bell; fig:two-student-and-bell -->
-<metadata id="m3-figure">{"name": "f3-08-student-and-bell", "source": "figs/F3/f3-08-student-and-bell.py", "function": "student_and_bell", "labels": ["fig:two-student-and-bell"], "sha256": "bbac61c79a7ba5d92202b5ddc71750dde4c5524698a4f79521a73f9d85075f3f", "kind": "graph", "alt": "Two sets of three bars. Beyond 2: 139 cases in 1000 with three free distances, 77 with nine, 46 for the bell. Beyond 3: 58, 15 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-student-and-bell", "source": "figs/F3/f3-08-student-and-bell.py", "function": "student_and_bell", "labels": ["fig:two-student-and-bell"], "sha256": "dc9e4016b75dddfac8117880e49efc3b2591e1b458cccb94f0edad3331681dee", "kind": "graph", "alt": "Two sets of three bars. Beyond 2: 139 cases in 1000 with three free distances, 77 with nine, 46 for the bell. Beyond 3: 58, 15 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

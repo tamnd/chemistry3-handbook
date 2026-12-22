@@ -211,7 +211,7 @@ The constants are $k_1 = 8.537 \times 10^{-5}$ for lead, 0.1383 for bismuth and 
 
 *(c)* On average a nucleus stays bismuth for $5.012/\ln 2 = 7.2$ days. The polonium runs behind by about this time. In the first month that is much. After a year the curve is flat, and a week makes no difference. So you may leave out a fast step when you ask for times that are long compared with its mean life.
 
-*(d)* The quotient of the activities rests at $k_2/(k_2 - k_1) = 1.017$. The polonium is a little more active than the lead that feeds it, for the reason of @sec:req-follows: it still remembers a time when there was more lead. After five years both have about 86 percent of the first activity of the lead.
+*(d)* The quotient of the activities rests at $k_2/(k_2 - k_1) = 1.017$. The polonium is a little more active than the lead that feeds it, for the reason of @sec:req-follows: it still remembers a time when there was more lead. After five years the lead has 86 percent of its first activity, and the polonium has 87 percent of the same number.
 :::
 
 ::: answer exr:req-two-tanks
@@ -241,7 +241,7 @@ After $h$ hours the second wash finds the share $f(h)$ of @ex:req-generator, and
 | Next morning, % | 92.2 | 86.2 | 79.7 | 77.8 | 70.6 |
 | Together, % | 153.6 | 163.9 | 166.3 | 166.1 | 163.5 |
 
-It is not twice as much, because the column does not get a full day either time. In half a day it fills to 88 percent. So two washes find more than one, for the technetium that is taken out early cannot decay in the column, but it is less than double. The best place is near the middle of the day and a little before it, since the molybdenum gets weaker. At five in the afternoon you lose 2 percent of 166. Again the top is flat, and the working day may decide.
+It is not twice as much, because the column does not get a full day either time. In half a day it fills to 88 percent. So two washes find more than one, for the technetium that is taken out early cannot decay in the column, but it is less than double. The best place is near the middle of the day and a little before it, since the molybdenum gets weaker. At five in the afternoon you get 164 in the place of 166. Again the top is flat, and the working day may decide.
 :::
 
 ::: hint exr:req-exposure
@@ -268,7 +268,7 @@ once for each constant.
 | Clock starts when the rod comes out | 0.258 | 0.414 | 0.646 | 0.897 | 1.000 | 0.969 | 2.3 % |
 | Plain formula | 0.200 | 0.366 | 0.614 | 0.883 | 1.000 | 0.972 | 1.8 % |
 
-The readings lie between the second and the third line of numbers. A shift of about 2 minutes would bring the curve to them, and an exposure of ten minutes gives a shift of $+5$ or of $-5$. So the exposure is a real effect, and it has to go into a good calculation. But by itself it is not the reason. Something else is there that the book does not tell. Perhaps the gas did not come and go at once, or the instrument needed some time. We cannot know.
+The first three readings, on the way up, lie between the second and the third line of numbers. A shift of about 2 minutes would bring the curve near them, and an exposure of ten minutes gives a shift of $+5$ or of $-5$. So the exposure is a real effect, and it has to go into a good calculation. But by itself it is not the reason. Something else is there that the book does not tell. Perhaps the gas did not come and go at once, or the instrument needed some time. We cannot know.
 :::
 
 ::: hint exr:req-way-back
@@ -302,7 +302,7 @@ The late part of B always belongs to the smaller of the two constants, whichever
 :::
 
 ::: answer exr:req-drug
-*(a)* After 1.9 h, 82 percent. (b) After 13.9 h, 25 percent. (c) 6.9 h for the quick tablet and 13.9 h for the slow one. The second is the half-life of the tablet and not of the body.
+*(a)* After 1.9 h, 82 percent. (b) After 13.9 h, 25 percent. (c) 6.9 h for the quick tablet and 13.9 h for the slow one. The second is the half-life of the tablet and not of the body. (d) A measurement without the tablet, with the substance given straight into the blood in a hospital. The late half-life then belongs to the body.
 :::
 
 ::: solution exr:req-drug
@@ -310,7 +310,7 @@ The late part of B always belongs to the smaller of the two constants, whichever
 
 *(c)* The slower exponential is left at the end. For the quick tablet it is $k_\mathrm{e}$, with $\ln 2/0.10 = 6.9$ h. For the slow one it is $k_\mathrm{a}$, with $\ln 2/0.05 = 13.9$ h. The body removes the substance as fast as before. But it can only remove what has arrived, and the tablet sets the pace. The person has measured the tablet.
 
-*(d)* Put the substance into the blood directly, without a tablet, as a hospital does with a drip or an injection. Then there is no first step, and the curve falls with $k_\mathrm{e}$ from the start. Another tablet with a faster release would do as well: if the late half-life changes, it belonged to the tablet. The shape of one curve cannot decide it (@sec:req-swap). The height could, but only if the whole dose reaches the blood, and nobody may take that for granted. This is a problem about curves. It has no advice about a medicine in it.
+*(d)* A measurement without a tablet. In a hospital the substance can go straight into the blood, from a drip. Then there is no first step, and the curve falls with $k_\mathrm{e}$ from the start. Another tablet with a faster release would do as well: if the late half-life changes, it belonged to the tablet. The shape of one curve cannot decide it (@sec:req-swap). The height could, but only if the whole dose reaches the blood, and nobody may take that for granted. This is a problem about curves. It has no advice about a medicine in it.
 :::
 
 ::: hint exr:req-fifty-or-hundred
@@ -332,9 +332,9 @@ The exact values, in percent of the start:
 | B, ratio 100 | 0.85 | 0.95 | 0.91 | 0.83 | 0.61 | 0.37 |
 | Difference | 0.40 | 0.82 | 0.92 | 0.84 | 0.63 | 0.38 |
 
-*(a)* and (b) Measure at about a tenth of $1/k_1$. To tell two values apart that differ by 0.9, the error should be about a third of that, 0.3 percent of the start. For C the two values are 7.2 and 8.1 there, so you compare two numbers that are nearly equal. For B you compare 1.8 with 0.9, and one is twice the other.
+*(a)* and (b) Measure at about a tenth of $1/k_1$. To tell two values apart that differ by 0.9, the error should be about a third of that, 0.3 percent of the start. For C the two values are 7.7 and 8.6 there, so you compare two numbers that are nearly equal. For B you compare 1.8 with 0.9, and one is twice the other.
 
 *(c)* The one for B. Its error of 0.2 is less than a fourth of the difference. The error of 0.5 of the other one is more than half of it. With many readings the second instrument may still do it, but only if its error is chance and not a fault in its scale.
 
-*(d)* Little. If $k_1$ is free, a value that is 3 percent smaller lets the curve for the ratio 100 follow the curve for the ratio 50. For all times after a tenth of $1/k_1$ the two then agree within 0.7 percent of the start, and after a half of it within 0.2 percent. Only the first readings still know the difference, for C begins as a parabola. With B you have no such trouble. Nobody confuses a factor of two in the height with 3 percent in $k_1$. *Measure the substance that differs, and not the one that is easy to see.*
+*(d)* Little. If $k_1$ is free, a value that is 1 percent smaller moves the curve for the ratio 100 toward the curve for the ratio 50. At half of $1/k_1$ the two then differ by 0.32 percent of the start in the place of 0.63, and at $1/k_1$ by almost nothing. So the late readings do not help any more. Only the early ones still know the difference, for C begins as a parabola: at a tenth of $1/k_1$ there is still 0.83 percent between the two. But an error of a hundredth of $1/k_1$ in the start of the clock changes C there by 0.9 percent, and hides this too. With B you have no such trouble. Nobody confuses a factor of two in the height with 1 percent in $k_1$. *Measure the substance that differs, and not the one that is easy to see.*
 :::

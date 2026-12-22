@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.63pt" height="102.06pt" viewBox="0 0 301.63 102.06">
 <!-- figure f3-08-two-ranges from figs/F3/f3-08-two-ranges.py, function two_ranges; fig:two-two-ranges -->
-<metadata id="m3-figure">{"name": "f3-08-two-ranges", "source": "figs/F3/f3-08-two-ranges.py", "function": "two_ranges", "labels": ["fig:two-two-ranges"], "sha256": "91878053a9362e5a321b1dc1cade825ff4eb622aefe1d2595afef30a6115ea5d", "kind": "graph", "alt": "An axis from minus 2 to 13 milligrams with a line at zero. The upper range, air against compounds, goes from 9.5 to 11.8. The lower one, air against the air of 1892, is a tiny bar just below zero."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-two-ranges", "source": "figs/F3/f3-08-two-ranges.py", "function": "two_ranges", "labels": ["fig:two-two-ranges"], "sha256": "d5c01c6c7cdbefb6aa25ba1f725044e42cca7fa1ba4fb58cad8a19e3a89a837b", "kind": "graph", "alt": "An axis from minus 2 to 13 milligrams with a line at zero. The upper range, air against compounds, goes from 9.5 to 11.8. The lower one, air against the air of 1892, is a tiny bar just below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

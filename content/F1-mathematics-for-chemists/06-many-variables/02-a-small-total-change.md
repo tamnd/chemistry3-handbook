@@ -62,7 +62,7 @@ $$ \left(\frac{\partial p}{\partial T}\right)_V \left(\frac{\partial T}{\partial
 
 @fig:var-three-slopes has the numbers of our gas. Test @eq:var-third-slope with them. Minus 4.157 mbar/K over −62.36 mbar/L makes 0.0667 L/K, the same number that we read from the line on the map in @sec:var-contour.
 
-@eq:var-cyclic looks like a mistake in print. Do the $\partial p$, the $\partial T$ and the $\partial V$ not cancel, and leave +1? They would if they were numbers. But the $\partial p$ of the first slope belongs to a step with the volume held, and that of the last one to a step with the temperature held. They are two different changes. The minus sign has a plain reason in the gas. Warming raises the pressure, and more room lowers it. So to keep the pressure, the volume must go *up* with the temperature. One of the three slopes has to be negative, and here it is that of $V$ with $p$.
+@eq:var-cyclic looks like a mistake in print. Do the $\partial p$, the $\partial T$ and the $\partial V$ not cancel, and leave +1? They would if they were numbers. But the $\partial p$ of the first slope belongs to a step with the volume held, and that of the last one to a step with the temperature held. They are two different changes. The minus sign has a plain reason in the gas. Warming raises the pressure, and more room lowers it. So to keep the pressure, the volume must go *up* with the temperature. At least one of the three slopes has to be negative, and in a gas it is that of $V$ with $p$.
 
 ::: figure fig:var-three-slopes {fig=f1-06-three-slopes width=0.85}
 The three slopes of one mole of gas at 300 K and 20 L, in a ring. Each arrow goes from the input to the output, and its colour says what is held. Multiply the three numbers.
@@ -119,7 +119,7 @@ $$ \qty{1}{bar} \times \frac{\qty{30}{mL}}{\qty{27.06}{mL}} \times \frac{\qty{30
 A bubble of 30 mL turns 70 bar into 1.15 bar. Air gives way more than twenty thousand times as easily as water, since a gas at 1 bar loses a whole percent of its volume for each hundredth of a bar.
 
 ::: figure fig:var-bubble-saves {fig=f1-06-bubble-saves width=1}
-Two bottles at 35 °C. A little air in the neck takes up what the water needs. The small amount of water vapour and the air that dissolves are left out here.
+Two bottles at 35 °C. A little air in the neck takes up what the water needs. The step of the level is drawn too large. The small amount of water vapour and the air that dissolves are left out here.
 :::
 
 ::: check chk:a-small-total-change

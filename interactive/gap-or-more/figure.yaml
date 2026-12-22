@@ -1,0 +1,44 @@
+# F3, chapter 8. All 6435 ways to call seven of Lord Rayleigh's fifteen fillings "air" (data/F3/rayleigh-1894, without the older series and
+# the gases that went through a discharge). The slider asks how many of them have a gap at least as large. The still picture is
+# figs/F3/f3-08-all-6435-ways.py.
+inputs:
+  - key: size
+    label: {en: "A gap of this size or more, to either side", vi: "Khoảng cách từ mức này trở lên, về cả hai phía"}
+    unit: "mg"
+    min: 0
+    max: 10.5
+    step: 0.5
+    start: 10.5
+readout:
+  - key: ways
+    label: {en: "ways to deal, of 6435", vi: "số cách chia, trên 6435"}
+    digits: 0
+  - key: percent
+    label: {en: "the chance <var>P</var>", vi: "khả năng <var>P</var>"}
+    unit: "%"
+    digits: 2
+say:
+  often:
+    en: "Labels without a meaning make such a gap often."
+    vi: "Những nhãn không có ý nghĩa gì cũng thường tạo ra khoảng cách như vậy."
+  seldom:
+    en: "Labels without a meaning make such a gap in fewer than 5 of 100 deals."
+    vi: "Những nhãn không có ý nghĩa gì tạo ra khoảng cách như vậy trong chưa đến 5 trên 100 lần chia."
+  one:
+    en: "Only one way is left: the list that Rayleigh wrote down."
+    vi: "Chỉ còn một cách: chính bảng mà Rayleigh đã ghi lại."
+# A program outside this page went through the 6435 hands: 6435 have a gap of 0 or more, 3261 one of 2 mg or more, 23 one of 8 mg or more, and one has
+# 10.5 mg or more. 23/6435 = 0.36 percent, and 1/6435 = 0.016 percent.
+checks:
+  - in: {size: 0}
+    out: {ways: 6435, percent: 100, say: often}
+  - in: {size: 2}
+    out: {ways: 3261, percent: 50.68, say: often}
+  - in: {size: 5}
+    out: {ways: 534, percent: 8.3, say: often}
+  - in: {size: 5.5}
+    out: {ways: 305, percent: 4.74, say: seldom}
+  - in: {size: 8}
+    out: {ways: 23, percent: 0.36, say: seldom}
+  - in: {size: 10.5}
+    out: {ways: 1, percent: 0.02, say: one}

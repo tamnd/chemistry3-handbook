@@ -1,0 +1,2 @@
+- Added: The detailed plan of S13, "Atoms and the Periodic Table", the first school volume: 12 chapters with their sections, worked numbers, figures, labs, problems and sources, and the milestone with germanium. Ten chapters can start at once.
+- Changed: S13 has a budget of 414 pages, counted from its sections. Its labs use 20 coins and a ball of clay, no longer 100 coins and marbles.

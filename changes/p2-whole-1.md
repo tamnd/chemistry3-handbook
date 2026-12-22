@@ -1,0 +1,3 @@
+- Fixed: P2 now uses one name for each of these things in all chapters: limiting reactant, ethanoic acid (with acetic acid named once), and (s) for a solid.
+- Fixed: section numbers of P2 that were typed by hand are links now, so they stay right when a section moves.
+- Changed: P2 Chapter 3 tells the story of the diamond ring once.

@@ -30,7 +30,11 @@ You cannot write down endless digits, and you do not have to. @eq:rep-rounding s
 
 $$ u_\mathrm{total} = u\,\sqrt{1 + \frac{k}{12}\left(\frac{d}{u}\right)^2}. $$ {#eq:rep-many-roundings}
 
-Take a step of a tenth of the uncertainty, $d = u/10$. Twelve roundings make the doubt larger by half a percent. A hundred of them make it larger by 4 percent. So one digit more than the final result will get is enough for nearly any computation by hand, and with two you can forget the matter.
+Take a step of a tenth of the uncertainty, $d = u/10$. Twelve roundings make the doubt larger by half a percent. A hundred of them make it larger by 4 percent. So one digit more than the final result will get is enough for nearly any computation by hand, and with two you can forget the matter (@fig:rep-cost-of-many).
+
+::: figure fig:rep-cost-of-many {fig=f3-07-cost-of-many width=0.85}
+How much larger the doubt becomes after many roundings on the way, for steps as large as $u$, half of $u$, and a tenth of $u$. With a hundredth of $u$ the line could not be told from the axis.
+:::
 
 But this holds only if the errors of rounding do not know of each other. When the same rounded number is used again and again, as the edge of the cube was, its error comes back each time with the same sign. Then the costs themselves add, and not their squares. A number that you use often, such as a molar mass or the factor of a solution, deserves its two spare digits most of all.
 

@@ -25,9 +25,13 @@ There is no chemical in this lab.
 
 :::
 
-**Make the slips.** Fold the sheet in half three times in one direction and open it again. Do the same in the other direction. Now it has $8 \times 8 = 64$ fields. Mark each field with a dot on the same side of the sheet. Then tear it along the folds.
+**Make the slips.** Fold the sheet in half three times in one direction and open it again. Do the same in the other direction. Now it has $8 \times 8 = 64$ fields (@fig:req-slip-sheet). Mark each field with a dot on the same side of the sheet. Then tear it along the folds.
 
 **Test them.** Shake all 64 slips in the closed box, tip them out on the table and count the dots that you see. Do this three times and add the three numbers. If the sum is between 80 and 112, the slips are fair enough. If not, press them flat under a heavy book and test them again.
+
+::: figure fig:req-slip-sheet {fig=f1-07-slip-sheet width=1}
+The sheet with its folds and its 64 dots, a slip with the dot up and one with the dot down, and the test. In three throws of 64 fair slips you see 96 dots on average, and 98 of 100 tests lie between 80 and 112.
+:::
 
 **The rules.** Put three sheets or plates on the table and call them A, B and C. All 64 slips start on A. One round goes like this (@fig:req-slip-rules):
 

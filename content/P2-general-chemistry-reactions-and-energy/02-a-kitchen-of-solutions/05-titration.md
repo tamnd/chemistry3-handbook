@@ -45,7 +45,7 @@ The point where the colour stays is the [end point]{.idx}. It is where you stop,
 ## From the titre to the vinegar {#sec:sol-titre-to-vinegar}
 
 ::: derivation der:sol-titration (What a titre says) {lean="none: two amounts that are equal, and one division"}
-Let $V_1$ be the volume of the acid solution and $c_1$ its concentration, which we want. Let $V_2$ be the titre and $c_2$ the known concentration of the base. The flask had the amount $c_1V_1$ of acid, and the burette gave the amount $c_2V_2$ of hydroxide. At the equivalence point each acid molecule has had one hydroxide ion, so the two amounts are equal:
+Let $V_1$ be the volume of the acid solution and $c_1$ its concentration, which we want. Let $V_2$ be the titre and $c_2$ the known concentration of the hydroxide. The flask had the amount $c_1V_1$ of acid, and the burette gave the amount $c_2V_2$ of hydroxide. At the equivalence point each acid molecule has had one hydroxide ion, so the two amounts are equal:
 $$ c_1V_1 = c_2V_2, \qquad c_1 = \frac{c_2V_2}{V_1}. $$ {#eq:sol-titration}
 :::
 

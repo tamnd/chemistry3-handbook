@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.58pt" height="119.3pt" viewBox="0 0 289.58 119.3">
 <!-- figure f3-08-few-samples from figs/F3/f3-08-few-samples.py, function few_samples; fig:two-few-samples -->
-<metadata id="m3-figure">{"name": "f3-08-few-samples", "source": "figs/F3/f3-08-few-samples.py", "function": "few_samples", "labels": ["fig:two-few-samples"], "sha256": "a1a57a67a0eea9fbf3ed65599bc3f05b390100426521cb8c9a0a9411d607f700", "kind": "graph", "alt": "Five rows of dots. Seed dried in a kiln has eleven, a sleeping drug ten, hard and soft wheat six, two manures four, and large and small seed two."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-few-samples", "source": "figs/F3/f3-08-few-samples.py", "function": "few_samples", "labels": ["fig:two-few-samples"], "sha256": "1c1483c5e4dbd0fb3f2c3ada6a1c4ff19ce0fd02a4b491b806ebe618724b9eb3", "kind": "graph", "alt": "Five rows of dots. Seed dried in a kiln has eleven, a sleeping drug ten, hard and soft wheat six, two manures four, and large and small seed two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

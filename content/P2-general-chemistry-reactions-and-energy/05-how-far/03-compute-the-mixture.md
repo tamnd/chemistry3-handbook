@@ -84,7 +84,7 @@ The split part of $\ce{N2O4}$, computed with $K = 0.148$ at 25 °C and $K = 0.88
 
 ## A shortcut, and its check {#sec:far-shortcut}
 
-In Chapter 1 there was a box with a thousand molecules of acetic acid, also called ethanoic acid, and 13 of them were split. Now you can get this number. The acid splits in water by
+In Chapter 1 there was a box with a thousand molecules of ethanoic acid, and 13 of them were split. Now you can get this number. The acid splits in water by
 $$ \ce{CH3COOH(aq) <=> CH3COO-(aq) + H+(aq)}, \qquad K = 1.74\times10^{-5} $$ {#eq:far-acid}
 at 25 °C [@iupac2026]. A litre of weak vinegar has 0.1 mol of it. The last row of the table is $0.1 - x$, $x$ and $x$, so
 $$ \frac{x^2}{0.1 - x} = 1.74\times10^{-5}. $$

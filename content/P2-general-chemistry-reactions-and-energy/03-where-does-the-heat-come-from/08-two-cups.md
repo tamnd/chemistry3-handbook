@@ -80,7 +80,7 @@ The table has each third reading. The program took the enthalpies that you find 
 **The particles:** in the soda cup the crystal comes apart into ions. Then a hydrogen ion from the acid meets a hydrogencarbonate ion, and water and carbon dioxide leave together. In the peroxide cup two peroxide molecules turn into two of water and one of oxygen. The yeast has an enzyme that makes this fast. It is not used up.
 
 **The symbols:** the soda and the peroxide are the short ones, so they set the extent. For one mole of soda and one mole of peroxide the equations are
-$$ \ce{NaHCO3(cr) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)}, $$
+$$ \ce{NaHCO3(s) + H+(aq) -> Na+(aq) + CO2(g) + H2O(l)}, $$
 $$ \ce{H2O2(aq) -> H2O(l) + 1/2 O2(g)}. $$
 Both cups follow @eq:hea-cup, $\Delta H = -C_p\,\Delta T/\xi$.
 

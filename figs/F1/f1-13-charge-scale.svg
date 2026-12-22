@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.64pt" viewBox="0 0 378.1 162.64">
 <!-- figure f1-13-charge-scale from figs/F1/f1-13-charge-scale.py, function charge_scale; fig:num-charge-scale -->
-<metadata id="m3-figure">{"name": "f1-13-charge-scale", "source": "figs/F1/f1-13-charge-scale.py", "function": "charge_scale", "labels": ["fig:num-charge-scale"], "sha256": "afc61cd85d0a1a04ead1249a3beddc1e9da81d622443ca362963c469d2561617", "kind": "drawing", "alt": "Three pair scales, one for each guess of the pH. At pH 4 the pan with the plus charge, 0.500, is lower than the pan with the minus charge, 0.307. At pH 5.03 both have 0.500 and the beam is level. At pH 6 the minus pan, 0.666, is lower."}</metadata>
+<metadata id="m3-figure">{"name": "f1-13-charge-scale", "source": "figs/F1/f1-13-charge-scale.py", "function": "charge_scale", "labels": ["fig:num-charge-scale"], "sha256": "ac86e5fd6b6fb900ae4af9c14d573c29fe30cfd14f44502ab0a5810a0d54e056", "kind": "drawing", "alt": "Three pair scales, one for each guess of the pH. At pH 4 the pan with the plus charge, 0.500, is lower than the pan with the minus charge, 0.307. At pH 5.03 both have 0.500 and the beam is level. At pH 6 the minus pan, 0.666, is lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

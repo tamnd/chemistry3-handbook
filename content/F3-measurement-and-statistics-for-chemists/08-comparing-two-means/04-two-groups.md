@@ -12,7 +12,7 @@ A **t-test** divides a gap between means by its own uncertainty and reads from S
 
 For two groups with their own scatter, the degrees of freedom are
 $$ \nu = \frac{\left(u_1^2 + u_2^2\right)^2}{\dfrac{u_1^4}{N_1 - 1} + \dfrac{u_2^4}{N_2 - 1}}, \qquad u_1 = \frac{s_1}{\sqrt{N_1}}, \quad u_2 = \frac{s_2}{\sqrt{N_2}}. $$ {#eq:two-welch}
-The formula carries the names of Welch and Satterthwaite. We take it from the handbook of NIST and do not derive it [@nistttest]. But you can see what it does. If both groups have the same $N$ and the same $s$, it gives $N_1 + N_2 - 2$, as before. If all the doubt comes from one group, it gives the $N - 1$ of that group. All other cases lie between.
+The formula carries the names of Welch and Satterthwaite. We take it from the handbook of NIST and do not derive it [@nistttest]. But you can see what it does. If both groups have the same $N$ and the same $s$, it gives $N_1 + N_2 - 2$, as before. If all the doubt comes from one group, it gives the $N - 1$ of that group. It is never below the smaller $N - 1$ and never above $N_1 + N_2 - 2$.
 
 ::: example ex:two-globe-test (The test for the globe)
 Are the two kinds of nitrogen of the same weight? Use the table of @ex:two-rayleigh, and keep all the digits until the end (@fig:two-test-by-steps).
@@ -40,21 +40,21 @@ The chance $P$ answers a question that is rather poor: could it be nothing? More
 $$ \bar{x}_2 - \bar{x}_1 \pm t_{95}\,u, $$ {#eq:two-range}
 with $t_{95}$ from the column $P = 0.05$. For the globe it is $10.64 \pm 2.36 \cdot 0.491$, or $10.6 \pm 1.2$ mg with 95 percent. The true gap lies between 9.5 and 11.8 mg, unless this is one of the 5 cases in 100.
 
-::: example ex:two-air-of-two-winters (The air of two winters)
-In 1892 Rayleigh had weighed five other fillings with nitrogen from air. They are the older series from the start of this chapter. The five have the mean 2.31025 g and $s = 0.08$ mg. Those of the later winter are lighter by 0.14 mg. Did the air change, or the work?
+::: example ex:two-air-of-two-years (The air of two years)
+In the summer of 1892 Rayleigh had weighed five other fillings with nitrogen from air. They are the older series from the start of this chapter. The five have the mean 2.31025 g and $s = 0.08$ mg. Those of the winter of 1893 are lighter by 0.14 mg. Did the air change, or the work?
 
 1. $u_1 = 0.083/\sqrt{5} = 0.037$ mg, and $u_2 = 0.054$ mg as before. Together $u = 0.065$ mg.
 2. $t = -0.139/0.065 = -2.1$.
 3. @eq:two-welch gives $\nu = 9.7$, so we use the row for 9. There 2.1 lies between 1.83 and 2.26, and $P$ is between 0.10 and 0.05. A computer has 0.06.
 4. The range is $-0.139 \pm 2.26 \cdot 0.065$, or from $-0.29$ to $+0.01$ mg.
 
-Zero lies in the range, near its end. The weighings of the two winters may agree, or they may differ by up to 0.3 mg. Whatever it is, it is small beside the 10.6 mg that we want to explain.
+Zero lies in the range, near its end. The weighings of the two years may agree, or they may differ by up to 0.3 mg. If they do, the test cannot say why. In 1892 hot copper took the oxygen out of the air, and later it was hot iron or a compound of iron. So the work had changed too. Whatever it is, it is small beside the 10.6 mg that we want to explain.
 :::
 
 @fig:two-two-ranges has both ranges on one axis. Compare step 3 with step 4. $P$ is above 0.05, and zero is inside the range. This is no accident, for both use the same $u$ and the same $t_{95}$. The range tells you all that the test tells you, and it also tells you how large the gap can be.
 
 ::: figure fig:two-two-ranges {fig=f3-08-two-ranges width=0.95}
-Two gaps with their ranges for 95 percent. Top: air against compounds. Bottom: the air of the winter of 1893 against that of 1892. The bar at the bottom is not much longer than its dot. Data: [@rayleigh1894].
+Two gaps with their ranges for 95 percent. Top: air against compounds. Bottom: the air of the winter of 1893 against that of the summer of 1892. The bar at the bottom is not much longer than its dot. Data: [@rayleigh1894].
 :::
 
 ## Do not mix the scatters {#sec:two-do-not-mix}

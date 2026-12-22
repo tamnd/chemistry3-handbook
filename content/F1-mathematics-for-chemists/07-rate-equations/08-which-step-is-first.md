@@ -60,13 +60,17 @@ Do your own work first. We found these numbers.
 
 - **The lowest point** is at 57.0 min (@fig:req-lab-parabola, the middle curve). The misfit there is 1.1 percent of the top.
 - **The exchange.** At 60 min the curve has 0.634 in both orders, and the top is at 217 min in both. Nothing has changed. But at the top B is 7.1 percent of the start when the slow step is first, and 79 percent when it is second.
-- **The clock.** With $t + 5$ min the parabola has its lowest point near 64 min, and with $t - 5$ min near 47 min. These points lie at the edge of the three guesses or outside, where the parabola is only a sketch. With finer guesses you find 65 and 49 min.
+- **The clock** (@fig:req-clock). With $t + 5$ min the parabola has its lowest point near 64 min, and with $t - 5$ min near 47 min. These points lie at the edge of the three guesses or outside, where the parabola is only a sketch. With finer guesses you find 65 and 49 min.
 
 ::: figure fig:req-lab-parabola {fig=f1-07-lab-parabola width=1}
 Left: the logarithms of the first table and the best line. Right: the sum $Q$ for each guess of the fast half-life. The three curves belong to three beginnings of the clock. The vertical line is the half-life of today.
 :::
 
 **How sure is it?** The scatter of the six readings leaves some room. For all values from 54 to 59 min the misfit stays below 1.5 percent. But the clock does more. Five minutes in the time move the half-life by about eight minutes.
+
+::: figure fig:req-clock {fig=f1-07-clock width=1}
+Three beginnings of the clock, and the first reading 15 minutes after each of them. The deposit is on average as old as the time since the dashed line, the middle of the ten minutes in the gas. So the age is $t + 5$, $t$ or $t - 5$ minutes, and each clock has its own best half-life.
+:::
 
 Does the fit notice? A little. With its best half-life the misfit is 1.1 percent for the clock as it stands, 1.9 percent for $t + 5$ min and 2.9 percent for $t - 5$ min. In @fig:req-lab-parabola the three curves have their floors at three heights. So the plain clock fits best and the early start fits worst. But a shift of one or two minutes does not show in six readings with two decimals.
 

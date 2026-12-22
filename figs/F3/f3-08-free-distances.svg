@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.46pt" height="120.46pt" viewBox="0 0 276.46 120.46">
 <!-- figure f3-08-free-distances from figs/F3/f3-08-free-distances.py, function free_distances; fig:two-free-distances -->
-<metadata id="m3-figure">{"name": "f3-08-free-distances", "source": "figs/F3/f3-08-free-distances.py", "function": "free_distances", "labels": ["fig:two-free-distances"], "sha256": "4066cdfc760e8c261e9e4fd361a9e68b86225d0fa51b8d1029e6fd86f98d90b3", "kind": "drawing", "alt": "Two rows of five results with their distances from the mean below. In each row four boxes are filled and the fifth is open. At the right end stands four free, and four free, and below them eight together."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-free-distances", "source": "figs/F3/f3-08-free-distances.py", "function": "free_distances", "labels": ["fig:two-free-distances"], "sha256": "fcebbb13cbcf32fab67a3bf3a7e1d595b3f096360092355bbc339edc8c144c8f", "kind": "drawing", "alt": "Two rows of five results with their distances from the mean below. In each row four boxes are filled and the fifth is open. At the right end stands four free, and four free, and below them eight together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

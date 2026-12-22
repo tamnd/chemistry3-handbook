@@ -8,7 +8,7 @@ Two cylinders stand side by side. In each is one mole of argon at 1 bar and 25 Â
 The same gas and the same ten kelvin, with another heat. The dashed line is the place of the piston before. It has moved by a thirtieth of its height, and the picture shows more.
 :::
 
-It is the same gas, and at the end it is equally warm. Has the second heater lost 83.1 J? "How much heat does argon need for one kelvin?" is a question like the one about the bottle. It has no answer until you say what is held.
+It is the same gas, and at the end it is equally warm. Has the second heater lost about 83 J? "How much heat does argon need for one kelvin?" is a question like the one about the bottle. It has no answer until you say what is held.
 
 ## Two heat capacities {#sec:var-two-capacities}
 
@@ -35,7 +35,7 @@ $$ C_p = C_V + p\left(\frac{\partial V}{\partial T}\right)_p. $$
 $$ C_p - C_V = nR. $$ {#eq:var-cp-cv}
 :::
 
-Whatever the ideal gas is, and whatever its pressure, one mole needs 8.31 J more for each kelvin if it may push a piston. These joules are not lost. They have lifted the piston.
+Whatever the ideal gas is, and whatever its pressure, one mole needs 8.31 J more for each kelvin if it may push a piston. These joules are not lost. They have lifted the piston and pushed back the air above it.
 
 ::: example ex:var-heating (Ten kelvin for one mole of argon)
 An atom of argon can store energy only by flying faster. Then the kinetic theory of gases, which P3 derives, gives $U = \frac{3}{2}nRT$, and so $C_V = \frac{3}{2}nR$.

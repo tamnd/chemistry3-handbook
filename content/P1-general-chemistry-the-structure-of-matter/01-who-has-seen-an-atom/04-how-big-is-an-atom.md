@@ -86,7 +86,7 @@ Gold leaf from the side. On the left the whole leaf of 88 nm, in stripes of ten 
 There are about 340 layers. This is thin, but the end is still far off. Oil goes further.
 
 In 1774 Benjamin Franklin told what he had seen on a windy day at the pond of Clapham, now a part of London. He dropped a little oil on the rough water, "not more than a tea spoonful". The waves went flat at once around it, and the calm grew until it covered "perhaps half an acre", which was "as smooth as a looking-glass" [@franklin1774]. How thick the oil was he does not say. We can say it, because we know what to divide. A teaspoon holds about 5 mL, and half an acre is about 2000 m². So the oil lay
-$$ \frac{5\times10^{-6}\ \text{m}^3}{2000\ \text{m}^2} = 2.5\times10^{-9}\ \text{m} = 2.5\ \text{nm} $$
+$$ \frac{5\times10^{-6}\ \text{m}^3}{2000\ \text{m}^2} = \qty{2.5e-9}{}\ \text{m} = \qty{2.5}{}\ \text{nm} $$
 thick. That is as thick as ten atoms of gold. Molecules of oil have long chains, with about 18 atoms of carbon in a row, and such a chain is some 2 nm long. So the oil had spread until it was about one molecule thick, as in @fig:ato-oil-on-a-pond. The spoon, the edge of the calm and the evenness of the layer are all rough. The order of size is right, and it lay on a pond in 1774.
 
 ::: figure fig:ato-oil-on-a-pond {fig=p1-01-oil-on-a-pond width=1}
@@ -104,7 +104,7 @@ Water has a density too, so @eq:ato-room works for its molecules. One mole of wa
 ::: example ex:ato-drop (The molecules in a drop)
 A drop from a tap is about 0.050 mL. It weighs 0.050 g. How many molecules does it have?
 
-$$ N = \frac{\qty{0.050}{g}}{\qty{18.02}{g/mol}} \times \const[4]{N_A} = 1.67\times10^{21}. $$
+$$ N = \frac{\qty{0.050}{g}}{\qty{18.02}{g/mol}} \times \const[4]{N_A} = \qty{1.67e21}{}. $$
 :::
 
 Nobody can feel a number like $1.67\times10^{21}$. Try it by size. @fig:ato-drop-to-molecule goes into the drop, and each picture shows a hundredth of the width of the one before.

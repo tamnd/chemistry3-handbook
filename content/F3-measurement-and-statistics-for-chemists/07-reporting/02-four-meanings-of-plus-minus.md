@@ -41,11 +41,15 @@ Find the standard uncertainty behind each of the three lines at the beginning of
 
 1. *The flask, 100 mL ± 0.10 mL.* It is a limit of $a = 0.10$ mL to each side. If any value between the limits is equally likely, then the flask is like a scale with a step as wide as the whole range, $d = 2a$, and @eq:val-step gives
 $$ u = \frac{2a}{\sqrt{12}} = \frac{a}{\sqrt{3}} = \qty{0.058}{mL}. $$
-A maker who aims at the middle produces more flasks near it than at the edge. If you believe that, a triangle is the better picture, and it gives $a/\sqrt{6} = 0.041$ mL. There is no proof for either choice. Say which one you took.
+A maker who aims at the middle produces more flasks near it than at the edge. If you believe that, a triangle is the better picture, and it gives $a/\sqrt{6} = 0.041$ mL. @fig:rep-flat-or-triangle has the two shapes. There is no proof for either choice. Say which one you took.
 2. *The certificate, 2.4 ± 0.4 mg/kg.* On its next page it says "expanded uncertainty, $k = 2$". So $u = 0.4/2 = 0.2$ mg/kg.
 3. *The paper, 5.3 ± 0.3 mmol/L.* Below the table stands "mean ± standard deviation, $N = 9$". So 0.3 is the scatter of single results, and the mean has $u = 0.3/\sqrt{9} = 0.1$ mmol/L.
 
 Not one of the three numbers could be used as it stood.
+:::
+
+::: figure fig:rep-flat-or-triangle {fig=f3-07-flat-or-triangle width=1}
+Two beliefs about the same flask of 100 mL ± 0.10 mL, over a scale in mL. (a) Each volume between the limits is equally likely, and one standard uncertainty is 0.058 mL. (b) Most flasks lie near the middle, and it is 0.041 mL. The coloured part goes one standard uncertainty to each side.
 :::
 
 ::: figure fig:rep-back-to-u {fig=f3-07-back-to-u width=1}

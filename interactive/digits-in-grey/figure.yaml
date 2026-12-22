@@ -1,0 +1,40 @@
+# F3, chapter 7. The mean 2.3000775 g of Rayleigh's nitrogen, each digit as dark as the chance that the true value, rounded
+# at this place, gives the same number. The mean and s = 0.0018192 g are kept, and N changes the uncertainty s/sqrt(N).
+# The still picture is figs/F3/f3-07-digits-in-grey.py, with N = 4.
+inputs:
+  - key: n
+    label: {en: "Number of weighings, <var>N</var>", vi: "Số lần cân, <var>N</var>"}
+    min: 1
+    max: 400
+    step: 1
+    start: 4
+readout:
+  - key: u
+    label: {en: "Standard uncertainty of the mean", vi: "Độ không đảm bảo chuẩn của trung bình"}
+    unit: "g"
+    digits: 5
+  - key: third
+    label: {en: "Chance for the third decimal", vi: "Khả năng đúng của chữ số thập phân thứ ba"}
+    unit: "%"
+    digits: 0
+  - key: fourth
+    label: {en: "Chance for the fourth decimal", vi: "Khả năng đúng của chữ số thập phân thứ tư"}
+    unit: "%"
+    digits: 0
+say:
+  few:
+    en: "The third decimal is still in doubt."
+    vi: "Chữ số thập phân thứ ba vẫn còn đáng ngờ."
+  third:
+    en: "The third decimal stands. The fourth stays grey, also after 400 weighings."
+    vi: "Chữ số thập phân thứ ba đã chắc. Chữ số thứ tư vẫn xám, kể cả sau 400 lần cân."
+# Computed a second way, with the error function of Python and not with the rule of Simpson in figure.js.
+checks:
+  - in: {n: 1}
+    out: {third: 21.637397627056476, say: few}
+  - in: {n: 4}
+    out: {u: 0.0009096, third: 41.610297229136336, fourth: 4.382361633502086, say: few}
+  - in: {n: 60}
+    out: {third: 95.70201424248197, fourth: 16.78306912050414, say: third}
+  - in: {n: 400}
+    out: {u: 0.00009096, fourth: 40.609007251706466, say: third}

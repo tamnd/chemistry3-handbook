@@ -1,0 +1,6 @@
+"coins": "đồng xu"
+"the row": "hàng"
+"place": "vị trí"
+"H": "N"
+"T": "S"
+"A row of twenty coins, each with H or T. Below it a line goes up one step for each H and down one step for each T. Circles mark the place after 4, 9, 16 and 20 coins: 4, 3, 6 and 6.": "Một hàng hai mươi đồng xu, mỗi đồng mang chữ N (ngửa) hoặc S (sấp). Bên dưới, một vạch đi lên một bậc với mỗi chữ N và đi xuống một bậc với mỗi chữ S. Các vòng tròn đánh dấu vị trí sau 4, 9, 16 và 20 đồng xu: 4, 3, 6 và 6."

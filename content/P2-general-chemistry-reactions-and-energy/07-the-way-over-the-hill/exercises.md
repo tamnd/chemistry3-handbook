@@ -122,7 +122,7 @@ Gelatine is a protein, and it makes a jelly set. Pineapple has an enzyme that sp
 ::: exercise exr:cat-water-in-the-bottle {level=2 kind=derivation}
 Acetic acid and ethanol react to an ester and water:
 $$ \ce{CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O}, \qquad K = 4.0. $$
-A laboratory fills two flasks with 1.00 mol of acetic acid and 1.00 mol of ethanol each. Flask 1 gets a trace of a dry catalyst. Flask 2 gets another catalyst, which comes dissolved in 2.00 mol of water. At the end flask 1 holds 0.667 mol of ester and flask 2 holds 0.465 mol. A student writes: "For flask 2, $K = 0.465^2/0.535^2 = 0.75$. So the second catalyst moved the equilibrium." Find the mistake, and show that both flasks have the same $K$.
+A laboratory fills two flasks with 1.00 mol of ethanoic acid and 1.00 mol of ethanol each. Flask 1 gets a trace of a dry catalyst. Flask 2 gets another catalyst, which comes dissolved in 2.00 mol of water. At the end flask 1 holds 0.667 mol of ester and flask 2 holds 0.465 mol. A student writes: "For flask 2, $K = 0.465^2/0.535^2 = 0.75$. So the second catalyst moved the equilibrium." Find the mistake, and show that both flasks have the same $K$.
 :::
 
 ::: exercise exr:cat-one-car {level=2 kind=estimation}

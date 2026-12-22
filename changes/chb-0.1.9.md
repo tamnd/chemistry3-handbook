@@ -1,0 +1,1 @@
+- Changed: The handbook uses chb 0.1.9. When only the hash in the record of a picture is old, `chb check` draws the picture again and gives the warning F010, which stops no pull request and no release. The workflow Records opens one pull request each day with the new hashes.

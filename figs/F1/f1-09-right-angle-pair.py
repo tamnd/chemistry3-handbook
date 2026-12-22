@@ -18,7 +18,7 @@ assert np.allclose(AB @ u, -0.20 * u) and np.allclose(AB @ v, -0.050 * v) and ro
         alt="Left: a dashed circle and a blue ellipse that is long and leans to the left. A violet line and a green line stand at a right "
             "angle to each other and lie along the two axes of the ellipse. Right: a dashed circle and a blue ellipse that leans to the "
             "left. The two thick lines, one upright and one down to the right, have an angle of 37 degrees, and neither is an axis of "
-            "the ellipse.")
+            "the ellipse, which is drawn about seven times too large against its circle.")
 def right_angle_pair(*cs):
     t = np.linspace(0, 2 * math.pi, 181)
     ring = np.array((np.cos(t), np.sin(t)))

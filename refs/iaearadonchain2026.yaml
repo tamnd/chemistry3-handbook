@@ -1,0 +1,9 @@
+key: iaearadonchain2026
+type: web
+title: "Live Chart of Nuclides, the data service: ground states of polonium-218, lead-214, bismuth-214, polonium-214 and lead-210"
+publisher: International Atomic Energy Agency, Nuclear Data Section
+year: 2026
+url: https://www-nds.iaea.org/relnsd/v1/data?fields=ground_states&nuclides=214pb
+accessed: 2026-12-23
+open: true
+note: Half-lives 3.097, 27.06 and 19.71 minutes, 163.46 microseconds and 22.20 years. The year is the year of reading.
