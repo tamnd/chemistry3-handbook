@@ -79,4 +79,14 @@ def two_atoms(c, x, y, d, scale=0.012, force=0.0, r=53.0):
             c.arrow((x + s * half, y), (x + s * (half - force), y), color=PULL if force > 0 else PUSH, width=1.6)
 
 
-__all__ = ["COPPER", "ENERGY", "LENGTH", "MARK", "PULL", "PUSH", "SALT", "energy_at", "table", "tint", "two_atoms"]
+# ------------------------------------------------------------------------------- the account of the bonds, section 9.2
+METHANE = -74.81                                       # kJ/mol, NBS Technical Note 270-3, page 107
+COST = {"4 C-H": 716.68 + 4 * ATOMS["H"] - METHANE, "2 O2": 4 * ATOMS["O"]}
+PAY = {"CO2": 716.68 + 2 * ATOMS["O"] + 393.51, "2 H2O": 2 * (2 * ATOMS["H"] + ATOMS["O"] + 241.826)}
+assert [round(v + 1e-9, 1) for v in (*COST.values(), *PAY.values())] == [1663.5, 996.7, 1608.6, 1854.0]
+UP, DOWN = sum(COST.values()), sum(PAY.values())
+assert (round(UP, 1), round(DOWN, 1), round(DOWN - UP, 1)) == (2660.2, 3462.6, 802.4)
+
+
+__all__ = ["COPPER", "COST", "DOWN", "ENERGY", "LENGTH", "MARK", "PAY", "PULL", "PUSH", "SALT", "UP", "energy_at", "table",
+           "tint", "two_atoms"]
