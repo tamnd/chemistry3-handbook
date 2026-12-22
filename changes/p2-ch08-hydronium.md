@@ -1,0 +1,1 @@
+- Added: A figure in Chapter 8 of P2 shows the oxonium ion with three water molecules, and how short the way of one proton is beside the way of the charge.
