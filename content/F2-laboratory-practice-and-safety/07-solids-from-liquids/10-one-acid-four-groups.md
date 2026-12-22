@@ -2,7 +2,7 @@
 title: One acid, four groups
 ---
 
-**For a school or university laboratory only.** Benzoic acid can damage an eye for good, and here it stands in boiling water. This page tells you what the experiment shows, what a chemist sees at each step, and how to judge the crystals afterwards. It leaves out amounts, settings and times. The working instructions and the safety plan come from your laboratory. We invented the four groups and their numbers, and no person has tested this page yet.
+**For a school or university laboratory only.** Benzoic acid can damage an eye for good, and here it stands in boiling water. This page tells you what the experiment shows, what a chemist sees at each step, and how to judge the crystals afterwards. The amounts, the working instructions and the safety plan come from your laboratory. We invented the four groups and their numbers, and no person has tested this page yet.
 
 ::: lab lab:cry-benzoic (Four groups clean one acid) {kind=supervised data=benzoic-plates}
 
@@ -57,7 +57,7 @@ title: One acid, four groups
 Do your own work first.
 
 - **The best.** B has four times the water, so 29 percent stay in it. The raw solid has 90 percent of the acid. So the most is $90 - 7 = 83$ percent for A, $90 - 29 = 61$ for B, and $90 - 4 = 86$ for C.
-- **Below the best.** A and B both lack 3 percent. They are in the washing water, on the two papers, on the glass, and a little went off with the steam. So the two groups were equally careful. All of the difference between them is in the water that B added.
+- **Below the best.** In @fig:cry-lab-benzoic A and B both lack 3 percent. They are in the washing water, on the papers, on the glass, and a little went off with the steam. So the two groups were equally careful. All of the difference between them is in the water that B added.
 - **C has too much.** 88 percent is more than the 86 that pure acid can give. At least 2 of the 88 percent are dirt or water. If C has lost as much on its way as A, it is 5. The melting point agrees: it begins 7 degrees too low. The powder grew so fast that it closed the dirt in, as in @fig:cry-dirt-inside, and washing cannot reach it.
 - **B fought with sand.** The grains were not the acid, and no water dissolves them. A hot filtration would have taken them away. The plate of B is as clean as that of A, and it holds a quarter less.
 - **D knows nothing yet.** 112 percent is a wet cake. The low and wide melting may come from the water or from dirt, and nobody can tell which. First dry it to constant mass, and then melt it again.
@@ -68,10 +68,9 @@ The four invented plates. Left: the dry mass, and the most that pure acid can gi
 
 **What can you conclude?** No single number is enough. By its mass C looks like the best group, and by its melting point it is the worst of the three dry ones. By its melting point B is perfect, and it has lost more than a third of its acid. A chemist writes both numbers beside each other, with the word "dry" only when it is true.
 
-What we advise: A is done. C dissolves its powder once more and lets it cool on the bench. B can let water go from its mother liquor and take a second crop, and keep it apart from the first. For a measurement we would take the plate of A or of B. If every gram counts, it is still the plate of A, as the next lines show.
+What we advise: C dissolves its powder once more and lets it cool on the bench. B takes a second crop from its mother liquor and keeps it apart from the first. For a measurement we would take the plate of A or of B, and if every gram counts, that of A.
 
 ## Change one thing
 
 - C has 88 percent on its plate, with 5 of dirt in it, and goes through the whole work again, this time like A. How much clean acid will it have? We get about 74 percent. The haste has cost more than it saved.
 - Suppose that the dirt dissolves as badly as the acid itself. Would the way of A still work? Compare with @exr:cry-equal-twins.
-- The raw solid has 20 percent of dirt and not 10. Which of the best values change, and is one round enough?
