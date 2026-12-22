@@ -1,0 +1,1 @@
+- Changed: CI also checks the Vietnamese text, with `chb check --lang vi --no-web`. A fault there stops a merge.

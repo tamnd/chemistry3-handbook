@@ -5,7 +5,7 @@
 # Usage: scripts/ci.sh [--build] [--no-install] [--no-chb] [--no-go]
 #   --build        also build a draft of every volume with `chb build --all --draft` (or CHB_BUILD=1)
 #   --no-install   use the `chb` on PATH as it is, and do not install the pinned release
-#   --no-chb       skip the chb steps: install, `chb check` and the build (or CHB_CHECK=0)
+#   --no-chb       skip the chb steps: install, both runs of `chb check` and the build (or CHB_CHECK=0)
 #   --no-go        skip the Go steps of sims/ and examples/ (or SIMS_CHECK=0)
 #
 # Environment:
@@ -21,7 +21,8 @@
 # Steps: read the pins in EDITION, install chb at the pinned tag with uv, check the change notes, the data folders and
 # elements.yaml, check the roadmap (roadmap.yaml is current, catalogue.py check and coverage, regen.py --check), check the text for
 # em and en dashes, run
-# gofmt, go vet and go test in sims/ and examples/, run `chb check`, and on request `chb build --all --draft`.
+# gofmt, go vet and go test in sims/ and examples/, run `chb check` for the English and
+# the Vietnamese text, and on request `chb build --all --draft`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -203,6 +204,10 @@ fi
 if [ "$chb" = 1 ]; then
   step "chb check"
   chb check
+
+  # The Vietnamese text. --no-web leaves out the dry run of the web reader (P001), to save time.
+  step "chb check --lang vi"
+  chb check --lang vi --no-web
 
   if [ "$build" = 1 ]; then
     if compgen -G "content/*/*/index.md" >/dev/null; then
