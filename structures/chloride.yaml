@@ -1,0 +1,8 @@
+id: chloride
+name: chloride ion
+vi: ion chloride
+formula: Cl
+charge: -1
+smiles: "[Cl-]"
+pairs: [4]
+layout: {by: hand, xy: [[0, 0]]}

@@ -1,0 +1,8 @@
+id: hydrogencarbonate
+name: hydrogencarbonate ion
+vi: ion hydrogencarbonate
+formula: CHO3
+charge: -1
+smiles: "OC(=O)[O-]"
+pairs: [2, 0, 2, 3]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0, 1], [0.866, -0.5]]}
