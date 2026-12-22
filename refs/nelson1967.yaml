@@ -1,0 +1,11 @@
+key: nelson1967
+type: report
+authors: [Ralph D. Nelson, David R. Lide, Arthur A. Maryott]
+title: Selected values of electric dipole moments for molecules in the gas phase
+publisher: National Bureau of Standards
+number: NSRDS-NBS 10
+year: 1967
+doi: 10.6028/NBS.NSRDS.10
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds10.pdf
+open: true
+note: The authors read the measurements up to 1965 and choose one value for each molecule, with a letter for its accuracy, from A (within 1 percent) to D (within 10 percent). Section 4 defines the dipole moment as a vector.

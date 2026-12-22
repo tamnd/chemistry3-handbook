@@ -66,7 +66,7 @@ A lone pair pushes harder than a bond, so it pays for each unit of its own sum m
 
 In short: the groups that push hardest get the places with the fewest neighbours at 90°. The measured shape agrees [@nistgeometry2022, sulfur tetrafluoride]. The two F above and below stand almost in one line, but they lean away from the lone pair, at 173°. Our points with the push 1.25 lean the same way, to 169°.
 
-The two other F make an angle of 101.6°, and here the points go wrong. They would *open* this angle, from 120° to 124°. A lone pair is a wide cloud and not a point, and it leans on the bonds at its sides as well. So trust the model for the place of the lone pair, and do not ask it for each angle.
+The two other F make an angle of 101.6°, and here the points go wrong. They would *open* this angle, from 120° to 124°. A stronger lone pair does not help. With a push of 1.5 the points open it to 129°, still farther from the measured value. A lone pair is a wide cloud and not a point, and it leans on the bonds at its sides as well. So the model shows the pattern: the lone pair takes a place on the triangle, and the top and the bottom bend away from it. It does not give each angle. Section 6 comes back to this.
 
 A second and a third lone pair go to the triangle as well. That leaves the shape of a T for $\ce{ClF3}$ and a straight line for $\ce{XeF2}$. With six groups the first lone pair may sit anywhere, and the second one goes across from it, as far away as it can. So $\ce{XeF4}$ is a flat square.
 
@@ -96,7 +96,7 @@ So you can predict the *direction* in which an angle leaves the ideal value:
 Measured angles of twenty molecules. The upper seven have three groups round the central atom, the lower thirteen have four. A full dot means that the central atom has a lone pair or, in $\ce{NO2}$, a single electron.
 :::
 
-Read it slowly. Every molecule with a lone pair on its central atom lies on the left of its line. No one lies on the wrong side, and the only full dot on the right is $\ce{NO2}$ with its single electron. That is a success. But look at the lower left corner. Ammonia is 3° from its line, and phosphane, $\ce{PH3}$, is 16° away. The model has a reason for the side, and none for this size. Keep these molecules in mind until section 6.
+Read it slowly. Every molecule with a lone pair on its central atom lies on the left of its line. None of them lies on the wrong side, and the only full dot on the right is $\ce{NO2}$ with its single electron. That is a success. But look at the lower left corner. Ammonia is 3° from its line, and phosphane, $\ce{PH3}$, is 16° away. The model has a reason for the side, and none for this size. Keep these molecules in mind until section 6.
 
 ::: check chk:lone-pairs-take-room
 1. Name the shape of $\ce{PF3}$, $\ce{H2Se}$, $\ce{BrF5}$ and $\ce{XeF2}$.

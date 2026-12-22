@@ -27,6 +27,7 @@ def relaxed(w):
 
 # The text: with the push 1.25 the points give 169 and 124 degrees, and the measured angles are 173.1 and 101.6.
 assert [round(x) for x in relaxed(1.0)] == [180, 120] and [round(x) for x in relaxed(1.25)] == [169, 124]
+assert [round(x) for x in relaxed(1.5)] == [157, 129]                # a harder push opens the second angle still more
 
 
 @figure("p1-11-five-where-does-it-sit", size=(FULL, 2.1), panels=3, share=False, kind="molecule-3d",

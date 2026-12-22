@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.22pt" height="105.02pt" viewBox="0 0 361.22 105.02">
 <!-- figure p1-11-five-where-does-it-sit from figs/P1/p1-11-five-where-does-it-sit.py, function five_where_does_it_sit; fig:sha-five-where-does-it-sit -->
-<metadata id="m3-figure">{"name": "p1-11-five-where-does-it-sit", "source": "figs/P1/p1-11-five-where-does-it-sit.py", "function": "five_where_does_it_sit", "labels": ["fig:sha-five-where-does-it-sit"], "sha256": "57ac9fe1f072cf2d00dcbb8f7ff000af1da577a4c8092ec8346601a8c6eccf09", "kind": "molecule-3d", "alt": "An atom A with four X and a lone pair, twice. Left the lone pair is on top and has three neighbours at 90 degrees. In the middle it is on the triangle and has two neighbours at 90 degrees. Right the measured model of sulfur tetrafluoride: the lone pair is on the triangle, and two F are almost in one line."}</metadata>
+<metadata id="m3-figure">{"name": "p1-11-five-where-does-it-sit", "source": "figs/P1/p1-11-five-where-does-it-sit.py", "function": "five_where_does_it_sit", "labels": ["fig:sha-five-where-does-it-sit"], "sha256": "f7d533788084b83b4e32293d1c207c5b112e4010e49466155711dd164811c506", "kind": "molecule-3d", "alt": "An atom A with four X and a lone pair, twice. Left the lone pair is on top and has three neighbours at 90 degrees. In the middle it is on the triangle and has two neighbours at 90 degrees. Right the measured model of sulfur tetrafluoride: the lone pair is on the triangle, and two F are almost in one line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
