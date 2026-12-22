@@ -145,7 +145,7 @@ Table: The six values [@webbook2026; @rossini1952].
 ::: solution exr:sti-sweat
 1. $500/18.02 = 27.7$ mol, and $27.7 \times 43.6 = 1210$ kJ.
 2. One degree costs $70 \times 4.2 = 294$ kJ. So the body would become $1210/294 = 4.1$ degrees warmer in this hour. From 37 °C that leads to 41 °C, a dangerous fever.
-3. It goes into the pulls between the molecules. Each molecule that leaves the skin has to get away from its neighbours, and the fastest ones manage it. The slower ones stay, and the skin is cooler. The molecules of the vapour carry the energy away, because their pulls are no longer satisfied. They give it back where they come together again as drops.
+3. It goes into the pulls between the molecules. Each molecule that leaves the skin has to get away from its neighbours, and the fastest ones manage it. The slower ones stay, and the skin is cooler. The vapour carries this energy away, as the energy of molecules that have been pulled apart. They give it back where they come together again as drops.
 4. A drop that falls has taken no molecule out of the crowd, so it takes no heat of vaporization with it. On a damp day many molecules of water are in the air already, and they hit the skin and stay. The sweat evaporates more slowly.
 :::
 
