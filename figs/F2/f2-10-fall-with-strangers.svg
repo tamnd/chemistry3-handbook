@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.38pt" height="200.4pt" viewBox="0 0 290.38 200.4">
 <!-- figure f2-10-fall-with-strangers from figs/F2/f2-10-fall-with-strangers.py, function fall; fig:mel-fall -->
-<metadata id="m3-figure">{"name": "f2-10-fall-with-strangers", "source": "figs/F2/f2-10-fall-with-strangers.py", "function": "fall", "labels": ["fig:mel-fall"], "sha256": "d23394ce3ade7a625de8a1bbf44e6b2a681d5c19c9360837106539c5d3d028a2", "kind": "graph", "alt": "The temperature at which the last crystal of benzoic acid goes, against the share of strangers from 0 to 10 percent. The curve falls almost straight from 122.4 degrees Celsius: 121.6 at 1 percent, 120.9 at 2, 118.7 at 5 and 114.9 at 10 percent. A dashed straight line runs close above it."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-fall-with-strangers", "source": "figs/F2/f2-10-fall-with-strangers.py", "function": "fall", "labels": ["fig:mel-fall"], "sha256": "3fc47a402b71208c950f45a5698beef0bfcb56d49775ce1fac28e1fe00e03b4f", "kind": "graph", "alt": "The temperature at which the last crystal of benzoic acid goes, against the share of strangers from 0 to 10 percent. The curve falls almost straight from 122.4 degrees Celsius: 121.6 at 1 percent, 120.9 at 2, 118.7 at 5 and 114.9 at 10 percent. A dashed straight line runs close above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

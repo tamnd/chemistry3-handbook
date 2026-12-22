@@ -12,6 +12,7 @@ MELT = "#3B78A8"         # what is liquid
 CRYSTAL = "#8C969E"      # what is solid
 STRANGER = "#B3471B"     # a molecule of another kind
 HOT = "#C0392B"          # the thread of a thermometer
+GOOD = "#3F7D4E"         # an answer that is settled
 GAS = 8.314462618        # J/(mol K)
 ZERO = 273.15
 
