@@ -33,7 +33,7 @@ def chain(c, at, n, r, turn=0.0, end=False):
         ch.atom(c, z, "H", r=0.55 * r, show="none")
     last = None
     if end:
-        last = q(step * n + 0.95 * r, 0.45 * r * (-1) ** n - 0.55 * r)
+        last = q(step * n + 0.95 * r, 0.45 * r * (-1) ** n + 0.75 * r)
         ch.atom(c, last, "H", r=0.55 * r, show="none")
     for i, z in enumerate(zig):
         ch.atom(c, z, "O" if end and i == n else "C", r=0.92 * r, show="none")
@@ -64,7 +64,7 @@ def silica_surface(c):
     n = 6
     a, b = tops[2], o
     for j in range(1, n):
-        t = 0.2 + 0.52 * j / n
+        t = 0.12 + 0.66 * j / n
         c.circle((a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t), 0.03, fill="ink", color=None)
     c.text((1.35, 4.35), "ethanol, held", gap=0, pos="right", size="footnotesize")
     chain(c, (6.35, 4.85), 6, 0.3, turn=0)
