@@ -1,0 +1,59 @@
+# P2, chapter 9. The same strong acid in a bottle with a lid and in blood that breathes. The numbers come from the Go model
+# sims/P2/blood in the bundle of P2 (sims/web/P2): pK 6.105 and 0.0307 mmol/L of CO2 for each mmHg, for plasma at 37 °C.
+# The still picture is figs/P2/p2-09-blood-closed-open.py. Proteins and the kidneys are left out.
+sim: P2
+inputs:
+  - key: acid
+    label: {en: "Strong acid added (mmol/L)", vi: "Axit mạnh thêm vào (mmol/L)"}
+    min: 0
+    max: 30
+    step: 0.5
+    start: 10
+  - key: kpa
+    label: {en: "Pressure of CO₂ before the acid (kPa)", vi: "Áp suất CO₂ trước khi thêm axit (kPa)"}
+    min: 1.33
+    max: 10.33
+    step: 0.1
+    start: 5.33
+  - key: base
+    label: {en: "HCO₃⁻ at the start (mmol/L)", vi: "HCO₃⁻ lúc đầu (mmol/L)"}
+    min: 4
+    max: 40
+    step: 1
+    start: 24
+readout:
+  - key: closed
+    label: {en: "pH with a lid", vi: "pH khi có nắp"}
+    digits: 2
+  - key: open
+    label: {en: "pH open", vi: "pH khi mở"}
+    digits: 2
+say:
+  start:
+    en: "No acid yet, and the two vessels are the same. Add some acid."
+    vi: "Chưa có axit, và hai bình giống nhau. Hãy thêm axit."
+  healthy:
+    en: "The open blood is between 7.35 and 7.45, as in a healthy person. What does the bottle say?"
+    vi: "Máu mở nằm giữa 7,35 và 7,45, như ở người khoẻ mạnh. Còn trong bình có nắp thì sao?"
+  some:
+    en: "Each proton has turned one HCO₃⁻ into CO₂. The bottle keeps this gas, and the open blood lets it go."
+    vi: "Mỗi proton đã biến một HCO₃⁻ thành CO₂. Bình có nắp giữ khí này lại, còn máu mở để nó thoát ra."
+  used:
+    en: "There is as much acid as base, or more. The store is empty, and no open door helps."
+    vi: "Axit đã bằng hoặc nhiều hơn bazơ. Kho dự trữ đã cạn, và mở cửa cũng không giúp được nữa."
+# By another way: the balance of the charges halved on the pH, in Python, with the constants of the section.
+checks:
+  - in: {acid: 0, kpa: 5.33, base: 24}
+    out: {closed: 7.39624748, open: 7.39624748, stay: 1.2273368236, left: 24, say: start}
+  - in: {acid: 10, kpa: 5.33, base: 24}
+    out: {closed: 6.20093135, open: 7.16217288, stay: 11.2261881, gone: 9.99972242, left: 14.0002775812, say: some}
+  - in: {acid: 1, kpa: 5.33, base: 24}
+    out: {closed: 7.1190099, open: 7.37776457, stay: 2.22701908, gone: 0.999973364, say: healthy}
+  - in: {acid: 5, kpa: 8.03, base: 24}
+    out: {closed: 6.54816843, open: 7.11680375, stay: 6.84853038, left: 19.0000985257, say: some}
+  - in: {acid: 5, kpa: 1.73, base: 8}
+    out: {closed: 5.85030227, open: 6.98190353, stay: 5.39639741, left: 3.00044855, say: some}
+  - in: {acid: 26, kpa: 5.33, base: 24}
+    out: {closed: 2.69695569, open: 2.69898636, stay: 25.2174818, gone: 23.9995181, say: used}
+  - in: {acid: 30, kpa: 10.33, base: 40}
+    out: {closed: 5.59491125, open: 6.72868594, stay: 32.3756856, left: 10.0005253576, say: some}

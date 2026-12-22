@@ -55,7 +55,7 @@ Now find the rowers of the first page. In six minutes the lactate in their blood
 
 What would a closed bottle of the same liquid have done? The \qty{14.0}{mmol/L} would have stayed in as $\ce{CO2}$. The base falls from 25.2 to 11.2, the acid partner grows from 1.2 to 15.2, and the pH is $6.105 + \log_{10}(11.2/15.2) = 5.97$. The rowers had 7.17. @fig:buf-blood-closed-open shows the same for a person at rest.
 
-::: figure fig:buf-blood-closed-open {fig=p2-09-blood-closed-open width=1}
+::: figure fig:buf-blood-closed-open {fig=p2-09-blood-closed-open width=1 interactive=blood-two-doors}
 Strong acid goes into a liquid with \qty{24}{mmol/L} of $\ce{HCO3-}$ and \qty{1.23}{mmol/L} of $\ce{CO2}$, computed. Dashed: a bottle with a lid. Solid: the $\ce{CO2}$ leaves until its concentration is the old one. Proteins and other buffers are left out.
 :::
 
@@ -74,6 +74,14 @@ $$ \beta = -\frac{K_\mathrm{a}s}{h^2}\times(-h\ln 10) = \ln 10\,\frac{K_\mathrm{
 With our numbers the open buffer has $\beta = 2.303 \times 24 = \qty{55}{mmol/L}$, and the closed one has \qty{2.7}{mmol/L}. The factor is $25.23/1.23 = 20.5$. There is no hill any more. The weak side of the closed buffer was the scarce acid partner, which grew by a large factor with each small portion of acid. The open door takes that weakness away, and what counts is the store of base.
 
 Test it with the figure. Ten millimoles of acid should lower the pH by about $10/55 = 0.18$. The curve falls by 0.23, a little more, because the store gets smaller on the way.
+
+::: simulation sim:buf-blood (The same acid behind a lid and in the open) {sim=blood}
+The program computes the two curves. You give it the hydrogencarbonate in mmol/L, the pressure of $\ce{CO2}$ in kPa and the strong acid in mmol/L, and it gives the pH and the capacity of both liquids before and after. Without any change it takes the person at rest and \qty{10}{mmol/L} of acid.
+
+- Let it take the store of a climber, with `-base 8 -pressure 1.77`. The pH at the start is 7.40 again. Guess first: how far does the same acid bring the open blood now, and why does the door not help?
+- Give it the numbers of the rowers, `-base 25.2 -acid 14.0`. The open blood of the program ends lower than their 7.17, because it keeps the pressure exactly. What must the rowers have done with the pressure? Find the one that gives 7.17.
+- What the program leaves out is large in a real body: the proteins, the red cells and the kidneys. Which of them would make the curve flatter within a minute?
+:::
 
 ::: check chk:blood
 1. The $\ce{CO2}$ pressure in somebody's blood doubles, and the hydrogencarbonate stays the same. By how much does the pH fall? You need no constant.
