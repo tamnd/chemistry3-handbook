@@ -21,7 +21,7 @@ assert np.cos(np.radians(HELD)).mean() > 0.7 and abs(np.cos(np.radians(FREE)).me
 
 @figure("p1-11-in-an-electric-field", size=(WIDE, 2.1), panels=2, kind="particles",
         alt="Nine water molecules between two metal plates. Without a voltage they point in all directions. With a voltage "
-            "the hydrogen side of most of them points to the negative plate and the oxygen side to the positive plate.")
+            "the hydrogen side of most of them points to the negative plate and the oxygen side to the positive plate. An arrow on each molecule shows its direction.")
 def in_an_electric_field(off, on):
     for c, angles, signs in ((off, FREE, ("", "")), (on, HELD, ("+", "-"))):
         c.view(-0.8, 6.8, -0.1, 4.7)
@@ -31,6 +31,8 @@ def in_an_electric_field(off, on):
                 c.label((x, y), s, pos="left" if x == 0 else "right", gap=4)
         for (x, y), a in zip(PLACES, angles, strict=True):
             ch.molecule(c, (x, y), "H2O", r=0.35, turn=a + TURN, show="none")
+            dx, dy = np.cos(np.radians(a)), np.sin(np.radians(a))
+            c.arrow((x - 0.55 * dx, y - 0.55 * dy), (x + 0.75 * dx, y + 0.75 * dy), color="accent", width=1.4)
     off.caption = "no voltage"
     on.caption = "with a voltage (simulated, not to scale)"
 

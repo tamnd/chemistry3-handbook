@@ -10,13 +10,13 @@ THREE = [("BF_3", "structures/boron-trifluoride.yaml", 120.0), ("SO_3", "structu
          ("SO_2", "structures/sulfur-dioxide.yaml", 119.5), ("O_3", "structures/ozone.yaml", 116.8),
          ("NO_2", "structures/nitrogen-dioxide.yaml", 134.1)]
 FOUR = [("CH_4", "structures/methane.yaml", 109.5), ("SiH_4", "structures/silane.yaml", 109.5),
-        ("CCl_4", "structures/tetrachloromethane.yaml", 109.5), ("CH_2Cl_2", "structures/dichloromethane.yaml", 112.2),
+        ("CCl_4", "structures/tetrachloromethane.yaml", 109.5), ("C_2H_6", "structures/ethane.yaml", 108.0),
+        ("CH_2Cl_2", "structures/dichloromethane.yaml", 112.2),
         ("CHCl_3", "structures/trichloromethane.yaml", 110.9), ("NH_3", "structures/ammonia.yaml", 106.7),
         ("NF_3", "structures/nitrogen-trifluoride.yaml", 102.4), ("PF_3", "structures/phosphorus-trifluoride.yaml", 97.7),
         ("PH_3", "structures/phosphane.yaml", 93.3), ("AsH_3", "structures/arsane.yaml", 92.1),
-        ("H_2O", "structures/water.yaml", 104.5), ("H_2S", "structures/hydrogen-sulfide.yaml", 92.1),
-        ("H_2Se", "structures/hydrogen-selenide.yaml", 90.9)]
-PAIRS = {"SO_2": 1, "O_3": 1, "NO_2": 0.5, "NH_3": 1, "NF_3": 1, "PF_3": 1, "PH_3": 1, "AsH_3": 1, "H_2O": 2, "H_2S": 2, "H_2Se": 2}
+        ("H_2O", "structures/water.yaml", 104.5), ("H_2Se", "structures/hydrogen-selenide.yaml", 90.9)]
+PAIRS = {"SO_2": 1, "O_3": 1, "NO_2": 0.5, "NH_3": 1, "NF_3": 1, "PF_3": 1, "PH_3": 1, "AsH_3": 1, "H_2O": 2, "H_2Se": 2}
 
 
 def ends(record, value):
@@ -38,7 +38,7 @@ assert len(THREE + FOUR) == 20
 @figure("p1-11-angle-ladder", size=(FULL, 3.3), aspect="auto", kind="graph",
         alt="A dot plot of the measured angles of 20 molecules, from 90 to 135 degrees, with lines at 109.5 and 120 "
             "degrees. Molecules without a lone pair lie on or close to their line. Those with lone pairs lie on the left "
-            "of it, phosphane, arsane, hydrogen sulfide and hydrogen selenide far on the left, near 90. Nitrogen dioxide "
+            "of it, phosphane, arsane and hydrogen selenide far on the left, near 90. Nitrogen dioxide "
             "lies on the right of 120.")
 def angle_ladder(c):
     rows = THREE + FOUR

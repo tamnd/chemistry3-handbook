@@ -1,5 +1,5 @@
-# P2, chapter 7. Hydrogen peroxide, to turn. The places of the atoms are those of structures/hydrogen-peroxide.yaml (NIST CCCBDB,
-# measured in the gas). The readout is the angle between the two O-H bonds as they look in this view; along the O-O bond it is
+# P2, chapter 7. Hydrogen peroxide, to turn. The places of the atoms are those of structures/hydrogen-peroxide.yaml (Herberth,
+# Giesen and Yamada 2021). The readout is the angle between the two O-H bonds as they look in this view; along the O-O bond it is
 # the angle of the twist. The still picture is figs/P2/p2-07-peroxide-3d.py.
 uses: space
 inputs:
@@ -22,13 +22,13 @@ readout:
     digits: 0
 say:
   along:
-    en: "You look along the O-O bond. The two O-H bonds stand 120 degrees apart."
-    vi: "Bạn đang nhìn dọc theo liên kết O-O. Hai liên kết O-H lệch nhau 120 độ."
+    en: "You look along the O-O bond. The two O-H bonds stand 114 degrees apart."
+    vi: "Bạn đang nhìn dọc theo liên kết O-O. Hai liên kết O-H lệch nhau 114 độ."
   side:
     en: "From here one cannot see the twist well. Turn to 90 degrees, with no tilt, to look along the O-O bond."
     vi: "Từ đây khó thấy độ xoắn. Hãy xoay tới 90 độ, không nghiêng, để nhìn dọc theo liên kết O-O."
 checks:
   - in: {turn: 90, tilt: 0}
-    out: {seen: 119.80, say: along}
+    out: {seen: 113.70, say: along}
   - in: {turn: 20, tilt: 15}
-    out: {seen: 81.69, say: side}
+    out: {seen: 85.29, say: side}
