@@ -18,3 +18,11 @@ title: Solutions
 4. No. The stiffness is the bend at the bottom of the well. The energy to break the bond is the height of the wall far outside. Two wells can have the same bend and different depths.
 5. No. The curve of a perfect spring is the same on both sides, so the atoms swing equally far in and out. The mean stays where it is. Only the missing term, which makes the well steeper inside, moves the mean outwards.
 :::
+
+::: answer chk:which-term-may-go
+1. In the first equation $0.001x$ may go. Then $x = 2$, and the dropped term is 0.002 beside 4. In the second one $x^2$ may go. Then $x = 0.004$, and the dropped term is 0.000016 beside 4. The number in front does not decide this. The sizes of the terms at the solution do.
+2. The short formula is about half of 6 percent too high, so 3 percent (exactly 3.1). In the pH this is 0.013.
+3. Yes, if the water does not count. The short value $s$ is always higher than $h$, so $h/c$ is below 0.02.
+4. The equation becomes $h^2 = 0$. The acid would give no oxonium at all, and the solution would be neutral like pure water. $K_\mathrm{a}$ is a factor there, so it has no larger term beside it.
+5. The values jump from side to side, so the answer lies between 0.0297 and 0.0299. The jump got about seven times smaller, so the next value will be close to 0.0299.
+:::
