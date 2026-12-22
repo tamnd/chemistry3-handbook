@@ -39,6 +39,7 @@ When a simulation is merged, it gets a row in this table.
 | `P2/run-down` | P2, who takes the electron | a cell of two metals runs through a resistor until it is flat: the Nernst equation with steps of the fourth order (Runge and Kutta); its curve is simulated | Q = K and a voltage of zero at the end, the charge in the wire against the metal in the solution, the time against an integral over the charge, the order of the method |
 | `P2/ph-solver` | P2, acids and bases | the pH and all species of any mix of weak acids, weak bases and strong ions, by halving the balance of the charges, with or without activities | known pH values, the cubic of one weak acid, the balance of 400 random mixes to 1e-15 mol/L, a phosphate mixture that the NBS measured |
 | `P2/both-ways` | P2, how far | molecules that change from A to B and back, one by one, by the direct method of Gillespie; its output is simulated | the ratio kf/kb and the variance of the binomial law within four standard errors, as many changes one way as the other at rest |
+| `P2/mixture` | P2, how far | the mixture at which reactions stop, from K and the amounts at the start, by bisection on the extent (`chem/eq`) | the part of N2O4 that splits to 1 part in 10⁹ from both sides, HI and ammonia against formulas, two reactions, a solid |
 
 ## Shared packages
 
@@ -48,6 +49,7 @@ The packages in `sims/chem/` are for all the volumes. Use them before you write 
 | --- | --- | --- |
 | `chem/kin` | A network of reactions from lines such as `2 A + B -> C`. `Solve` follows the rate equations with a stiff solver (Radau IIA, order 5). `NewCounts` follows single molecules with the direct method of Gillespie. | seven networks with an exact solution, the order of the method, the problem of Robertson; the mean, the variance and the whole law of the counts for five networks |
 | `chem/discs` | A crowd of equal hard discs, from hit to hit, in a box that wraps around or in a box with four walls. `Next` gives each hit: the energy along the line of centres of two discs, or the push on a wall. | one hit by hand, the next hit against a search over all pairs, energy and momentum, the speeds |
+| `chem/eq` | The mixture at which reactions stop, from their constants K: bisection on the extent, for gases at a fixed pressure or volume, solutes and pure solids. Several reactions go in turn, with steps of Newton for all together. For the pH of a solution use the model of `P2/ph-solver`. | formulas for one and two reactions, a solid that is used up, 3000 random mixes with Qr = K and the lowest Gibbs energy |
 | `chem/stat` | Random numbers with a seed, the mean and its error, a weighted fit of a line, chi^2. | known answers |
 | `chem/out` | CSV and JSON files, with the command that wrote them in the first line. | the text of the files |
 
