@@ -1,0 +1,1 @@
+- Fixed: F3 Chapter 4: the dummy globe of Rayleigh had the same outer volume. The source does not say that it was empty.
