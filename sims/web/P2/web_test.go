@@ -100,6 +100,16 @@ func gate(t *testing.T) ([]call, [][]float64) {
 	add("blood", "state", []float64{24, 5.33, -1, 0}, nil)
 	add("blood", "state", []float64{24, 5.33, 10, 2}, nil)
 	add("blood", "curve", []float64{24, 5.33, 30, 1}, nil)
+	for seed := range 3 {
+		add("paintedIons", "trace", []float64{100, 300, 10, float64(seed), 60}, many(paintedTrace(100, 300, 10, seed, 60)))
+		add("paintedIons", "places", []float64{100, 300, 10, float64(seed), 60}, many(paintedPlaces(100, 300, 10, seed, 60)))
+	}
+	add("paintedIons", "places", []float64{100, 200, 5, 1, 0}, many(paintedPlaces(100, 200, 5, 1, 0)))
+	// Null: no layer, too many ions, more to swap than there are, time that goes back.
+	add("paintedIons", "trace", []float64{100, 0, 10, 1, 60}, nil)
+	add("paintedIons", "trace", []float64{100, 2001, 10, 1, 60}, nil)
+	add("paintedIons", "places", []float64{100, 300, 101, 1, 60}, nil)
+	add("paintedIons", "places", []float64{100, 300, 10, 1, -1}, nil)
 	return calls, want
 }
 
