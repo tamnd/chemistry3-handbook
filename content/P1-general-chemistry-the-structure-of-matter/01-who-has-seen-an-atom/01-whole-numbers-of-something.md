@@ -38,7 +38,7 @@ The oxygen that goes with 1 g of carbon in two gases. The numbers come from the 
 
 Divide the two numbers. $2.664 / 1.332 = 2.000$. Neither number is simple. Their ratio is, and it is again a two.
 
-::: law law:ato-multiple-proportions (Law of multiple proportions) {evidence=xp:ato-wollaston}
+::: law law:ato-multiple-proportions (Law of multiple proportions) {evidence=xp:ato-wollaston lean="none: an empirical law; the derivation der:ato-whole-atoms says what whole atoms have to do with it"}
 Let two elements form more than one compound. Take the same mass of the first element in each compound, and compare the masses of the second. They stand to each other as small whole numbers. This is the **law of multiple proportions**.
 :::
 

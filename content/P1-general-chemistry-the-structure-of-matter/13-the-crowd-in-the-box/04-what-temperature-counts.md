@@ -8,7 +8,7 @@ $$ pV = Nk_\mathrm{B}T \qquad\text{and}\qquad pV = \tfrac13\,Nm\,\overline{v^2}.
 
 The left sides are the same. The first law knows the temperature and nothing of molecules that fly. The second knows how the molecules fly and nothing of temperature. If both describe the same gas, one must be a translation of the other.
 
-:::: derivation der:gas-temperature (What a thermometer shows)
+:::: derivation der:gas-temperature (What a thermometer shows) {lean="none: two expressions for one product are set equal"}
 1. *The same box.* Both right sides are equal to $pV$, so they are equal to each other. This is @eq:gas-ideal-count beside @eq:gas-hits:
 $$ \tfrac13\,Nm\,\overline{v^2} = Nk_\mathrm{B}T. $$
 2. *One molecule.* The number $N$ stands on both sides. Divide by it. What is left speaks of one molecule: $\tfrac13 m\,\overline{v^2} = k_\mathrm{B}T$.

@@ -21,7 +21,7 @@ A lamp sends light into a gas, and all photons of the lamp have the same energy.
 
 Let $E_\mathrm{photon}$ be the energy of one photon and $E_\mathrm{k}$ the kinetic energy of the free electron. The energy that is missing was needed to get the electron out.
 
-::: law law:per-photoelectron (The depth of an electron) {evidence=lab:per-core-levels}
+::: law law:per-photoelectron (The depth of an electron) {evidence=lab:per-core-levels lean="none: an empirical law, a balance of energy"}
 A photon frees one electron from an atom that is at rest. The electron sat at the depth
 $$ E_\mathrm{level} = E_\mathrm{photon} - E_\mathrm{k} $$ {#eq:per-photoelectron}
 below the energy of an electron that is free and at rest. The atom becomes a positive ion.
