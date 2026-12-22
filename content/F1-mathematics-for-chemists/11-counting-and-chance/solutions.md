@@ -170,7 +170,7 @@ In three minutes you expect 30, and 42 is $12/\sqrt{30} = 2.2$ spreads above. Ad
 ::: solution exr:cha-two-levels
 1. At 300 K $RT$ is 2.494 kJ/mol, and $\mathrm{e}^{-10/2.494} = \mathrm{e}^{-4.01} = 0.018$. At 600 K it is $\mathrm{e}^{-2.005} = 0.135$.
 2. $\sqrt{0.0182} = 0.135$. Twice the temperature halves the exponent, and half the exponent is the square root.
-3. $E/(RT) = \ln 2$ gives $T = 10{,}000/(8.314 \times 0.693) = \qty{1735}{K}$. The ratio comes closer and closer to one when it gets hotter, and it never passes it.
+3. $E/(RT) = \ln 2$ gives $T = 10{,}000/(8.314 \times 0.6931) = \qty{1735}{K}$. The ratio comes closer and closer to one when it gets hotter, and it never passes it.
 4. The number of molecules in the upper shape is not in proportion to $T$. From 300 K to 600 K it grows from 1.8 % to 11.9 % of all, by a factor of nearly seven.
 :::
 
@@ -179,10 +179,10 @@ In three minutes you expect 30, and 42 is $12/\sqrt{30} = 2.2$ spreads above. Ad
 :::
 
 ::: solution exr:cha-class-titres
-1. The top of the bell is $1/(\sigma\sqrt{2\pi}) = 1/(0.10 \times 2.507) = 3.99$ for each mL. Times 0.05 mL this is 0.199, so 20 of 100.
-2. The number in one bar is a count too: $\sqrt{100 \times 0.2 \times 0.8} = 4$. So 14 or 25 students would be no surprise.
-3. The bars at 24.55, 24.60 and 24.65 lie 2.5, 3 and 3.5 $\sigma$ from the mean. The top has 19.9 %. The factors are $\mathrm{e}^{-2.5^2/2} = 0.044$, 0.011 and 0.002, and so the bars have 0.88, 0.22 and 0.04 %. Together this is one student.
-4. The bell gives about 1 in $10^9$ for a value six spreads away. Do not trust this number itself, since the bell is poor so far out. But the message is clear: this value has a cause of its own, such as a misread burette. Ask the student and look at the notes. Write down what you did with the value and why.
+1. The top of the bell is $1/(\sigma\sqrt{2\pi}) = 1/(0.10 \times 2.507) = 3.99$ for each mL. Times 0.05 mL this is 0.199, so 20 of 100. The figure has 24.
+2. The number in one bar is a count too: $\sqrt{100 \times 0.2 \times 0.8} = 4$. So the 24 of the figure are one spread off, and 14 would be no surprise either.
+3. The bars at 24.55, 24.60 and 24.65 lie 2.5, 3 and 3.5 $\sigma$ from the mean. The top has 19.9 %. The factors are $\mathrm{e}^{-2.5^2/2} = 0.044$, 0.011 and 0.002, and so the bars have 0.88, 0.22 and 0.04 %. Together this is one student. This class has none, apart from the red one.
+4. The bell gives about 1 in $10^9$ for a value six spreads away. Do not trust this number itself, since the bell is poor so far out. But the message is clear: this value has a cause of its own, such as a misread burette. It also counts for much: with it the spread of the class is 0.11 mL and not 0.10. Ask the student and look at the notes. Write down what you did with the value and why.
 :::
 
 ::: answer exr:cha-three-on-four

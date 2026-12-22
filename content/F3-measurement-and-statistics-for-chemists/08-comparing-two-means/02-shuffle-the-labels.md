@@ -70,7 +70,7 @@ The fifteen fillings by the day of the weighing. The mass follows the source, up
 
 It is better still to draw lots for the order before you begin. Then the shuffle is no longer a story that you tell about your readings. It is what you did (@ex:tru-order).
 
-One more thing is taken for granted. The cards test the whole label and not only the mean. The two sources differ in their scatter too, by a factor of ten, as you saw in @sec:two-what-u-leaves-out. For the globe this does not matter, because no hand comes near the real one. For a smaller gap you should compare the means with a test that lets each group have its own scatter, and it comes in Section 8.4.
+One more thing is taken for granted. The cards test the whole label and not only the mean. The two sources differ in their scatter too, by a factor of ten, as you saw in @sec:two-what-u-leaves-out. For the globe this does not matter, because no hand comes near the real one. For a smaller gap you should compare the means with a test that lets each group have its own scatter, and it comes in @sec:two-groups.
 
 ::: check chk:shuffle-the-labels
 1. Two groups have three readings each. In how many ways can the labels be dealt? What is the smallest $P$, for a gap to either side?

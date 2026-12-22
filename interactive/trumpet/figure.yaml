@@ -1,0 +1,38 @@
+# F3, chapter 11. The rule of Horwitz, 2^(1 - 0.5 log C) percent, with C = 10^(-less). The readout gives the scatter of one laboratory
+# around the true value and the reports one scatter below and above a true value of 100. The still picture is figs/F3/f3-11-trumpet.py.
+inputs:
+  - key: less
+    label: {en: "Times ten less than the pure substance", vi: "Số lần ít đi mười lần so với chất tinh khiết"}
+    min: 0
+    max: 9
+    step: 0.5
+    start: 4
+readout:
+  - key: scatter
+    label: {en: "scatter between laboratories", vi: "độ tản giữa các phòng thí nghiệm"}
+    unit: "%"
+    digits: 1
+  - key: low
+    label: {en: "true value 100: a common low report", vi: "giá trị thật 100: một báo cáo thấp thường gặp"}
+    digits: 0
+  - key: high
+    label: {en: "true value 100: a common high report", vi: "giá trị thật 100: một báo cáo cao thường gặp"}
+    digits: 0
+say:
+  much:
+    en: "Much of the substance. Good laboratories agree within some percent."
+    vi: "Có nhiều chất. Các phòng thí nghiệm tốt khớp nhau trong vài phần trăm."
+  little:
+    en: "A small amount, as a vitamin in a tablet. The laboratories differ by some percent more."
+    vi: "Một lượng nhỏ, như vitamin trong viên thuốc. Các phòng thí nghiệm lệch nhau thêm vài phần trăm."
+  trace:
+    en: "A trace. The last digits of such a report say next to nothing."
+    vi: "Một lượng vết. Các chữ số cuối của báo cáo như vậy hầu như không nói lên điều gì."
+# By hand: 2^1 = 2. With 6 steps 2^4 = 16. With 9 steps 2^5.5 = 45.25.
+checks:
+  - in: {less: 0}
+    out: {scatter: 2.0, low: 98, high: 102, say: much}
+  - in: {less: 6}
+    out: {scatter: 16.0, low: 84, high: 116, say: trace}
+  - in: {less: 9}
+    out: {scatter: 45.3, low: 55, high: 145, say: trace}

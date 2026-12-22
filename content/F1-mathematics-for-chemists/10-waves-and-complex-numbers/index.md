@@ -10,7 +10,7 @@ A thin glass tube with a little ethanol in heavy water stands in the middle of a
 
 @fig:wav-hum shows this fading hum. It is not a measurement. We computed it, with 16,384 readings in 3.4 s, from the numbers that a database lists for ethanol [@bmse000297]. How fast it fades is our choice.
 
-Does anything in this curve look like a molecule? Yet a chemist puts it through one calculation, and out comes @fig:wav-hum-to-lines: a group of four sharp lines and a group of three, and between them long stretches of nothing. The group of three belongs to the three hydrogen atoms at one carbon of ethanol, the group of four to the two hydrogen atoms at the other. Ethanol has a sixth hydrogen atom, at its oxygen. Heavy water contains deuterium, the heavy kind of hydrogen, and the sixth atom changes places with it. So it gives no line of its own [@wikipediahnmr2026].
+Does anything in this curve look like a molecule? Yet a chemist puts it through one calculation, and out comes @fig:wav-hum-to-lines: a group of four sharp lines and a group of three, and between them long stretches of nothing. The group of three belongs to the three hydrogen atoms at one carbon of ethanol, the group of four to the two hydrogen atoms at the other. Ethanol has a sixth hydrogen atom, at its oxygen. The hydrogen of heavy water is deuterium, a heavier atom, and the sixth atom changes places with it. So it gives no line of its own [@wikipediahnmr2026].
 
 ::: figure fig:wav-hum-to-lines {fig=f1-10-hum-to-lines width=1}
 The same numbers twice. Left: the hum, against the time. Right: what the calculation of this chapter makes of it, against the frequency. The gap in the axis is empty.

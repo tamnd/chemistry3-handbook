@@ -1,1 +1,0 @@
-- Fixed: F4 Chapter 11: a zigzag drawing fixes a letter for each double bond, a pair of groups in which the heavier one loses, and the name of vitamin C as PubChem writes it.

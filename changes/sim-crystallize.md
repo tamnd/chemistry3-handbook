@@ -1,0 +1,1 @@
+- Added: the simulation `crystallize` in F2, Section 7.4, with its block.

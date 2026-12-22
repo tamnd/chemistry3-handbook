@@ -1,0 +1,3 @@
+"$\\text{share of the stock}\\;(\\mathrm{\\%})$": "$\\text{tỉ lệ dung dịch gốc}\\;(\\mathrm{\\%})$"
+"$\\text{distance from the line}$": "$\\text{lệch khỏi đường thẳng}$"
+"The distance of ten points from a line, against the share of the stock. Up to 20 percent the points lie within 0.01 of zero, above and below. Then they fall: 0.05 below at 25 percent, 0.09 at 30 and 0.25 at 40 percent.": "Khoảng lệch của mười điểm so với một đường thẳng, theo tỉ lệ dung dịch gốc. Đến 20 phần trăm, các điểm nằm cách số không chưa đến 0,01, khi trên khi dưới. Sau đó chúng tụt xuống: thấp hơn 0,05 ở 25 phần trăm, 0,09 ở 30 và 0,25 ở 40 phần trăm."

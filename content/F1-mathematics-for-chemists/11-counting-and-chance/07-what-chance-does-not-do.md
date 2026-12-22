@@ -7,7 +7,7 @@ Chance is hard to feel. Our heads look for causes, and they find one behind each
 ::: misconception mis:cha-small-sample (A small sample need not look like the whole)
 Ten groups throw 10 coins each. Most of them expect 5 heads, or 4 or 6. How many groups get 3 or fewer, or 7 or more?
 
-About a third of them: the chance for it is 34 %. In @fig:cha-small-samples it happened to five groups of ten. Does this group have bad coins? No, it has *few* coins. With 100 coins the spread is only 5 of 100, and the groups look alike (@sec:cha-hundred-coins). In 1971 Amos Tversky and Daniel Kahneman gave the mistake a name in the title of a paper, "Belief in the law of small numbers" [@tversky1971]. (We saw only the title.) In a laboratory it looks like this: two readings agree, and somebody writes that the method is precise.
+About a third of them: the chance for it is 34 %. In @fig:cha-small-samples it happened to five groups of ten. Do these groups have bad coins? No, they have *few* coins. With 100 coins the spread is only 5 of 100, and the groups look nearly alike (@sec:cha-hundred-coins). One of them has only 37 heads, and this is chance too: about one set of ten groups in nine has such a stray. In 1971 Amos Tversky and Daniel Kahneman gave the mistake a name in the title of a paper, "Belief in the law of small numbers" [@tversky1971]. (We saw only the title.) In a laboratory it looks like this: two readings agree, and somebody writes that the method is precise.
 :::
 
 ::: figure fig:cha-small-samples {fig=f1-11-small-samples width=1}

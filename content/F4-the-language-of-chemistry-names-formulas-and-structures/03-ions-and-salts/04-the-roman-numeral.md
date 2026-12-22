@@ -75,7 +75,7 @@ The permanganate ion. The whole ion has one negative charge, and that can be mea
 
 So why keep a number that is not a charge? Because it names things without a quarrel. Two chemists may argue for a day about how the electrons lie in this ion, and still both find +7. For a name, this is worth more than a true picture.
 
-You now have two numbers with a sign for one ion, and Chapter 7 will add a third. @fig:sal-three-charges puts them side by side for sulfate, so that you can see how each is written.
+You now have two numbers with a sign for one ion. A third is the formal charge, which you know from the dots and lines of Volume P1, Chapter 10. @fig:sal-three-charges puts them side by side for sulfate, so that you can see how each is written.
 
 ::: figure fig:sal-three-charges {fig=f4-03-three-kinds-of-charge width=1}
 Three numbers for sulfate. The first one belongs to the whole ion and is real. The second one follows from the four rules. The third one depends on how you draw the bonds, and you do not need it for a name.

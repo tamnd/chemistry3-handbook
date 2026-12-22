@@ -1,0 +1,46 @@
+# F1, chapter 9. Two levels with a coupling. The reader changes the gap between the two orbitals and the strength of the coupling, and sees the
+# two new levels and the shares in the lower one. All numbers are in one unit of energy. The still picture is figs/F1/f1-09-unequal-levels.py.
+inputs:
+  - key: gap
+    label: {en: "Gap: orbital 2 minus orbital 1", vi: "Khoảng cách: orbital 2 trừ orbital 1"}
+    min: -6
+    max: 6
+    step: 0.1
+    start: 3
+  - key: beta
+    label: {en: "Size of the coupling", vi: "Độ lớn của tương tác"}
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: split
+    label: {en: "Gap between the new levels", vi: "Khoảng cách giữa hai mức mới"}
+    unit: ""
+    digits: 2
+  - key: share
+    label: {en: "Share of orbital 1 in the lower level", vi: "Phần của orbital 1 trong mức thấp"}
+    unit: "%"
+    digits: 0
+say:
+  cross:
+    en: "There is no coupling. The two levels cross, and each stays with its own orbital."
+    vi: "Không có tương tác. Hai mức cắt nhau và mỗi mức vẫn thuộc orbital của nó."
+  half:
+    en: "The orbitals are equally high. Any coupling mixes them half and half."
+    vi: "Hai orbital cao bằng nhau. Tương tác nào cũng trộn chúng nửa này nửa kia."
+  mixed:
+    en: "Both orbitals have a real share in the lower level."
+    vi: "Cả hai orbital đều có phần đáng kể trong mức thấp."
+  apart:
+    en: "The gap is large. The lower level belongs almost to one orbital only."
+    vi: "Khoảng cách lớn. Mức thấp gần như chỉ thuộc một orbital."
+checks:
+  - in: {gap: 3, beta: 1}
+    out: {split: 3.6056, share: 91.6025, say: mixed}
+  - in: {gap: 0, beta: 0.5}
+    out: {split: 1, share: 50, say: half}
+  - in: {gap: -6, beta: 1}
+    out: {split: 6.3246, share: 2.5658, say: apart}
+  - in: {gap: 2, beta: 0}
+    out: {split: 2, share: 100, say: cross}

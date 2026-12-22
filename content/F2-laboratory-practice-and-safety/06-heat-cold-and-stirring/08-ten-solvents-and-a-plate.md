@@ -43,7 +43,11 @@ Finish your own counts first.
 
 **The first count.** Nine of the ten have a flash point, and a plate at 200 °C is hotter than all nine. So is a plate at 60 °C. So is the table: all nine flash points are below 20 °C. The count is right, and it does not help you to choose a plate. A flash point below the temperature of the room says that there is enough vapour over the open liquid *already now*, and that any spark will do.
 
-**The second count.** Here the plates differ. At 200 °C there is one, diethyl ether. At 350 °C there are three, with hexane and cyclohexane. At 550 °C there are nine, and dichloromethane is only 6 degrees away in one of the two sources. So the second column answers the question about the plate, and the first one answers the question about the spark. A chemist needs both.
+**The second count.** Here the plates differ. At 200 °C there is one, diethyl ether. At 350 °C there are three, with hexane and cyclohexane. At 550 °C there are nine, and dichloromethane is only 6 degrees away in one of the two sources. @fig:bat-count-against-plate has all the steps between. So the second column answers the question about the plate, and the first one answers the question about the spark. A chemist needs both.
+
+::: figure fig:bat-count-against-plate {fig=f2-06-count-against-plate width=0.92}
+The second count for every temperature, with the lower of the two values for each solvent. The lowest step is at 160 °C, far above a water bath. A hot plate under the bath is a surface of its own, and it counts too.
+:::
 
 Did you see how far the two sources are apart? For 2-propanol it is 456 °C on the card and 399 °C in the other collection. For ethanol it is 400 °C and 363 °C. Nobody should plan with the higher one, and nobody should go near the lower one either.
 
@@ -69,7 +73,11 @@ Did you see how far the two sources are apart? For 2-propanol it is 456 °C on t
 | diethyl ether | 210 |
 | hexane | 233 |
 
-With the same heat nine times as much hexane goes up as water. The heat that the condenser has to take is the same for all, 94 W. But if a joint is open, the leak of hexane is nine times as large. And a flask of hexane that was forgotten is dry in a ninth of the time. The values for the heat belong to 25 °C or 30 °C and not to the boiling point, so the real numbers are a little larger.
+With the same heat nine times as much hexane goes up as water (@fig:bat-same-heat-more-vapour). The heat that the condenser has to take is the same for all, 94 W. But if a joint is open, the leak of hexane is nine times as large. And a flask of hexane that was forgotten is dry in a ninth of the time. The values for the heat belong to 25 °C or 30 °C and not to the boiling point, so the real numbers are a little larger.
+
+::: figure fig:bat-same-heat-more-vapour {fig=f2-06-same-heat-more-vapour width=1}
+The table as bars. The heat is the same in all eleven rows.
+:::
 
 ## Change one thing
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure f3-08-three-views-gap from figs/F3/f3-08-three-views-gap.py, function three_views_gap; fig:two-three-views-gap -->
-<metadata id="m3-figure">{"name": "f3-08-three-views-gap", "source": "figs/F3/f3-08-three-views-gap.py", "function": "three_views_gap", "labels": ["fig:two-three-views-gap"], "sha256": "6cbf5431cb91bc8beac3a47bc3b22dbfef4b48ea4fee723cf9b48ba20d4de354", "kind": "three-views", "alt": "Three pictures of one gap. What you see: a glass globe with the masses 2.29947 and 2.31011 grams. What the particles do: about a hundred molecules of nitrogen as pairs of balls, and one single larger atom of argon. What the symbols say: the two means, the gap of 0.0106 grams and its uncertainty of 0.0005 grams."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-three-views-gap", "source": "figs/F3/f3-08-three-views-gap.py", "function": "three_views_gap", "labels": ["fig:two-three-views-gap"], "sha256": "71ce9782b7376e5d16c19972fe89633e6ca3e4e287974c9f44dab612a57b08b6", "kind": "three-views", "alt": "Three pictures of one gap. What you see: a glass globe with the masses 2.29947 and 2.31011 grams. What the particles do: about a hundred molecules of nitrogen as pairs of balls, and one single larger atom of argon. What the symbols say: the two means, the gap of 0.0106 grams and its uncertainty of 0.0005 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

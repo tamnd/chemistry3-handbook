@@ -292,6 +292,11 @@
   dim: 1
   unit: 1
   home: F1/09-matrices-and-eigenvalues
+- symbol: \kappa
+  name: strength of the coupling of two pendulums
+  dim: T^-2
+  unit: 1/s^2
+  home: F1/09-matrices-and-eigenvalues
 - symbol: \varphi
   name: phase angle
   dim: 1
@@ -311,6 +316,26 @@
   name: complex number
   dim: 1
   unit: 1
+  home: F1/10-waves-and-complex-numbers
+- symbol: S
+  name: spectrum, the Fourier transform of a signal
+  dim: M L^2 T^-2 I^-1
+  unit: V s
+  home: F1/10-waves-and-complex-numbers
+- symbol: t_\mathrm{r}
+  name: length of a record
+  dim: T
+  unit: s
+  home: F1/10-waves-and-complex-numbers
+- symbol: \delta
+  name: difference of two frequencies
+  dim: T^-1
+  unit: Hz
+  home: F1/10-waves-and-complex-numbers
+- symbol: \nu_0
+  name: frequency of a tone
+  dim: T^-1
+  unit: Hz
   home: F1/10-waves-and-complex-numbers
 - symbol: W
   name: number of ways

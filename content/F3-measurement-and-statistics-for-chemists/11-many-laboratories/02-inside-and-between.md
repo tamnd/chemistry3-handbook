@@ -80,7 +80,7 @@ The scatter between the laboratories, computed nine times, each time without one
 Eight laboratories change next to nothing when they go. One of them makes more than half of the whole scatter. The standard deviation squares the distances, so the one at 204 shouts louder than all others together. You know this from Chapter 10, and its advice holds here too. First look for a cause, then decide, and write down both results. We have no cause for L137. So we say: *with all nine laboratories $s_\mathrm{L} = 27.6$ mg/kg, and without L137 it is 12.9 mg/kg.*
 
 ::: pitfall pit:man-mean-as-proof (The laboratory with the smallest scatter)
-L118 has the smallest $s$ of all, 1.0 mg/kg, and its mean lies 10 mg/kg above the certified value. L123 has $s = 10.7$ and hits it. That is luck to some degree, but the lesson is general. A small $s$ inside one laboratory says that the person repeats the same steps well. It says nothing about the steps.
+L118 has the smallest $s$ of all, 1.0 mg/kg, and its mean lies 10 mg/kg above the certified value. L123 has $s = 10.7$ and hits it within 0.4. That is luck, because with this $s$ a mean of three results scatters by 6. But the lesson is general. A small $s$ inside one laboratory says that the person repeats the same steps well. It says nothing about the steps.
 :::
 
 ::: check chk:inside-and-between

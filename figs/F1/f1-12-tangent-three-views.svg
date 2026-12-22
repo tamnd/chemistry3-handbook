@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.77pt" height="129.17pt" viewBox="0 0 376.77 129.17">
 <!-- figure f1-12-tangent-three-views from figs/F1/f1-12-tangent-three-views.py, function tangent_three_views; fig:apx-three-views -->
-<metadata id="m3-figure">{"name": "f1-12-tangent-three-views", "source": "figs/F1/f1-12-tangent-three-views.py", "function": "tangent_three_views", "labels": ["fig:apx-three-views"], "sha256": "6758dfd7950d5b8e41961b0a3334199e0c575eb99833d0308ea429f3e28edb9a", "kind": "three-views", "alt": "Three views of a polonium source. What you see: a closed steel box with a small disc in it, today and after 100 days, and nothing looks different. What the particles do: a hundred atoms, of which 61 are still polonium after 100 days and 39 have become lead. What the symbols say: the exponential gives 0.61 and the straight line 0.50."}</metadata>
+<metadata id="m3-figure">{"name": "f1-12-tangent-three-views", "source": "figs/F1/f1-12-tangent-three-views.py", "function": "tangent_three_views", "labels": ["fig:apx-three-views"], "sha256": "6b2d49f790892f0189120b9cd0ba49c8c1dbf63235910200d720acca7678b9d0", "kind": "three-views", "alt": "Three views of a polonium source. What you see: a closed steel box with a small disc in it, today and after 100 days, and nothing looks different. What the particles do: a hundred atoms, of which 61 are still polonium after 100 days and 39 have become lead. What the symbols say: the exponential gives 0.61 and the straight line 0.50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

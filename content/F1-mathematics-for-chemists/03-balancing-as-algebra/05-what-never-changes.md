@@ -33,13 +33,13 @@ Count the enzyme. It is free, or it is in ES. When reaction 1 runs once, E goes 
 
 In the table you see this at a glance. Add the row of E and the row of ES, column by column: $-1 + 1 = 0$ and $1 - 1 = 0$. The sum of the two rows is a row of zeros.
 
-::: definition def:bal-conserved (Conserved quantity) {lean="none: a planned statement that is not checked yet"}
+::: definition def:bal-conserved (Conserved quantity) {lean="none: a definition, with nothing to prove"}
 A **conserved quantity** of a set of reactions is a sum of amounts, each multiplied by a fixed number, that none of the reactions changes. You find it from the table $N$: the rows, multiplied by the same numbers and added, give a row of zeros.
 :::
 
 Is there a second one? We can guess it from the picture: the molecule is S, or it is in ES, or it is P. But we have a method, so why guess?
 
-::: derivation der:bal-enzyme (The two sums of the enzyme) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:bal-enzyme (The two sums of the enzyme)
 Give each substance an unknown factor, $w_\mathrm{E}$, $w_\mathrm{S}$, $w_\mathrm{ES}$ and $w_\mathrm{P}$. Each reaction must leave the sum as it is. This is one equation for each column of $N$:
 $$ -w_\mathrm{E} - w_\mathrm{S} + w_\mathrm{ES} = 0, \qquad w_\mathrm{E} - w_\mathrm{ES} + w_\mathrm{P} = 0. $$
 The first says $w_\mathrm{ES} = w_\mathrm{E} + w_\mathrm{S}$. Put it into the second: $w_\mathrm{P} = w_\mathrm{ES} - w_\mathrm{E} = w_\mathrm{S}$. So $w_\mathrm{E}$ and $w_\mathrm{S}$ are free, and there are two sums.
@@ -52,6 +52,10 @@ Every other conserved sum is a mixture of these two.
 :::
 
 The first is the total enzyme. The second is the total of the molecule that is changed. Nobody has said how fast the reactions are, and the two lines hold at every moment (@fig:bal-enzyme-totals).
+
+::: lean der:bal-enzyme
+**A computer checked this.** Lean let the two reactions run with any speeds, also with speeds that change from moment to moment. It checked that both sums have at each later time the value of the start, and that each other sum that neither reaction can change is a mixture of the two. Two things went in as they are: the volume does not change, and there are only these two reactions. If ES falls apart in a third way, the statement says nothing.
+:::
 
 ::: figure fig:bal-enzyme-totals {fig=f1-03-enzyme-totals width=1}
 Four concentrations that change, computed with speeds that we have made up. The dashed lines are the two sums. They are flat from the first moment to the last. The unit is the total enzyme.

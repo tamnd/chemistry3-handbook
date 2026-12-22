@@ -22,7 +22,7 @@ The row of oxygen was not wrong. It had nothing new to say. In these three subst
 
 So do not count the rows of the first table. Count the rows that are left at the end of the steps, when the rows of zeros are gone. This number is called the [rank]{.idx} of the table.
 
-::: derivation der:bal-rank (Free numbers = substances minus rank) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:bal-rank (Free numbers = substances minus rank) {lean="none: the theorem of rank and nullity, and Mathlib has it"}
 Take any atom table with $n$ columns, one for each substance. Do the steps until they end. Let $r$ rows be left that are not all zeros.
 
 Each of these rows begins with a 1, and in the column of this 1 all other rows have a zero. So the $r$ ones stand in $r$ different columns. We call these columns fixed and the other $n - r$ columns free.
@@ -84,7 +84,7 @@ This third equation is right, and it brings nothing new. It is the first plus th
 Three equations for five gases. Go along two sides of the triangle, or go straight: it is the same change. Two of the three are enough to build the third.
 :::
 
-::: definition def:bal-independent (Independent reactions) {lean="none: a planned statement that is not checked yet"}
+::: definition def:bal-independent (Independent reactions) {lean="none: a definition, with nothing to prove"}
 Reactions are **independent reactions** if none of them can be made from the others by multiplying them with numbers and adding them up. The largest number of independent reactions between $n$ substances is $n - r$, where $r$ is the rank of the atom table.
 :::
 

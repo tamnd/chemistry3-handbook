@@ -1,0 +1,2 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.1. Each statement of P2 in Lean now points to a label that the text has.
+- Added: Lean boxes in F1 Chapters 2 and 3, F2 Chapters 5 and 8, F3 Chapter 9, and F4 Chapters 6 and 7. F1, Section 2.3 has a new derivation, the pH of an equal mixture.

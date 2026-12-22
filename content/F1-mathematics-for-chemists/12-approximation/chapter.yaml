@@ -1,5 +1,6 @@
 title: Approximation
 budget: 38
 concepts: [linear-approximation]
-figures: [f1-12-first-month, f1-12-polonium, f1-12-tangent-three-views, f1-12-gap, f1-12-gap-loglog, f1-12-tangent-table, f1-12-range-strips]
-sources: [lnhb]
+figures: [f1-12-first-month, f1-12-polonium, f1-12-tangent-three-views, f1-12-gap, f1-12-gap-loglog, f1-12-tangent-table, f1-12-range-strips, f1-12-terms, f1-12-zigzag, f1-12-repair, f1-12-bond-well, f1-12-spring, f1-12-pendulum, f1-12-three-terms, f1-12-acid-bars, f1-12-short-too-high, f1-12-test-after, f1-12-from-both-sides, f1-12-loop-of-steps, f1-12-where-it-holds, f1-12-crucible, f1-12-bad-difference, f1-12-two-forms, f1-12-difference-quotient, f1-12-three-errors, f1-12-proportional-to-all, f1-12-small-means-zero, f1-12-digit-sheet, f1-12-dying-nines]
+data: [pachucki-2010]
+sources: [iupac2026, lnhb, pachucki2010, vandooren2003]

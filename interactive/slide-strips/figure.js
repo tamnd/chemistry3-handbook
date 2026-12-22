@@ -16,13 +16,13 @@ chbFigure("slide-strips", (function () {
       return { factor: a, product: p, lengths: v.s + 10 * Math.log10(v.m), say: p > 10.02 ? "past" : v.s < 0.01 ? "same" : "reads" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", x1 = X0 + CM * v.s, k, xm = x1 + CM * 10 * Math.log10(v.m);
+      var vi = t.lang === "vi", x1 = X0 + CM * v.s, k, xm = x1 + CM * 10 * Math.log10(v.m), xw = m.say === "past" ? Math.min(xm, W - 66) : xm;
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>',
         '<rect class="box" x="' + (X0 - 10) + '" y="' + (Y - T) + '" width="' + (CM * 10 + 20) + '" height="' + T + '"/>',
         '<rect class="box" x="' + t.f2(x1 - 10) + '" y="' + Y + '" width="' + (CM * 10 + 20) + '" height="' + T + '"/>'];
       for (k = 1; k <= 10; k++) out.push(mark(X0 + CM * 10 * Math.log10(k), k, true, false), mark(x1 + CM * 10 * Math.log10(k), k, false, false));
       out.push('<path class="path" d="M' + t.f2(xm) + " " + (Y - T - 14) + "V" + (Y - T) + "M" + t.f2(xm) + " " + (Y - 15) + "V" + (Y + 15) + "M" + t.f2(xm) + " " + (Y + T) + "V" + (Y + T + 14) + '"/>',
-        '<text class="lab" x="' + t.f2(xm) + '" y="' + (Y - T - 20) + '" text-anchor="middle">' +
+        '<text class="lab" x="' + t.f2(xw) + '" y="' + (Y - T - 20) + '" text-anchor="middle">' +
           (m.say === "past" ? (vi ? "ngoài thước trên" : "past the upper strip") : t.num(m.product, 2)) + "</text>",
         '<text class="lab" x="' + t.f2(xm) + '" y="' + (Y + T + 30) + '" text-anchor="middle">' + t.num(v.m, 1) + "</text>");
       return out.join("");

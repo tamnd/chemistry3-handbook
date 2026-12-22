@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.59pt" height="154.87pt" viewBox="0 0 370.59 154.87">
 <!-- figure f3-13-width-from-gaps from figs/F3/f3-13-width-from-gaps.py, function width_from_gaps; fig:con-width-from-gaps -->
-<metadata id="m3-figure">{"name": "f3-13-width-from-gaps", "source": "figs/F3/f3-13-width-from-gaps.py", "function": "width_from_gaps", "labels": ["fig:con-width-from-gaps"], "sha256": "b8af1699f36ef67e35edbba7c35426e2a9c860859d0737612cb9384eb3b7bfc0", "kind": "apparatus", "alt": "A ball between two glass plates that stand upright. Above, a long arrow L goes from plate to plate. Below, two short arrows: d1 for the gap on the left and d2 for the gap on the right. The width D of the ball is L minus d1 minus d2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-width-from-gaps", "source": "figs/F3/f3-13-width-from-gaps.py", "function": "width_from_gaps", "labels": ["fig:con-width-from-gaps"], "sha256": "5df5034decbe9770e4ce4c8dc2a3b67c8cdca47adea38d0d9e41cbe3b299c9e2", "kind": "apparatus", "alt": "A ball between two glass plates that stand upright. Above, a long arrow L goes from plate to plate. Below, two short arrows: d1 for the gap on the left and d2 for the gap on the right. The width D of the ball is L minus d1 minus d2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

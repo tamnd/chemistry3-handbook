@@ -33,8 +33,8 @@ chbFigure("one-formula-two-models", (function () {
     },
     draw: function (v, m, t) {
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
-      out += S.paint(S.molecule(ETHANOL, { turn: v.turn, tilt: v.tilt, cx: 105, cy: 88, scale: 40 }, t.f2));
-      out += S.paint(S.molecule(ETHER, { turn: v.turn, tilt: v.tilt, cx: 315, cy: 88, scale: 40 }, t.f2));
+      out += S.paint(S.molecule(ETHANOL, { turn: v.turn, tilt: v.tilt, cx: 105, cy: 96, scale: 38 }, t.f2));
+      out += S.paint(S.molecule(ETHER, { turn: v.turn, tilt: v.tilt, cx: 315, cy: 96, scale: 38 }, t.f2));
       return out + name(105, "ethanol") + name(315, "dimethyl ether");
     },
   };

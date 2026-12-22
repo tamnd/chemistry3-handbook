@@ -1,0 +1,9 @@
+key: aitken2021
+type: preprint
+authors: [F. Aitken, F. Volino]
+title: "A New Single Equation of State to describe the Dynamic Viscosity and Self-Diffusion Coefficient for all Fluid Phases of Water from 200 K to 1800 K based on a New Original Microscopic Model"
+year: 2021
+arxiv: "2108.10666"
+url: https://arxiv.org/abs/2108.10666
+open: true
+note: A long paper that compares many measurements of the viscosity and the diffusion of water. We use only what it says about the relation of Stokes and Einstein. The number in front is 6π when the liquid sticks to a large ball and 4π when it slips along a small one, and a group that measured from 4 to 60 °C found a radius of 1.42 Å for the molecule of water with 4π.

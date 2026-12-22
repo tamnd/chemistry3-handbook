@@ -27,7 +27,7 @@ assert all(abs((b - a) / S * EDGE - LAYER) < 0.01 for a, b in zip(COLUMNS, COLUM
 
 @figure("f3-13-silicon-cell", size=(FULL, 2.75), panels=2, kind="crystal",
         alt="Two pictures of one block of 64 silicon atoms. Eight of them are red and belong to one cell. Left: seen from any side, the "
-            "atoms look like a cloud. Right: the block has been turned by a quarter of a right angle more, and all atoms stand in "
+            "atoms look like a cloud. Right: the block has been turned by 28 degrees more, and all atoms stand in "
             "upright rows. The distance between two rows is 192 picometres.")
 def silicon_cell(cs):
     for c, turn, tilt, words in zip(cs, (17, 45), (13, 0), ("seen from anywhere", "turned to 45°"), strict=True):
