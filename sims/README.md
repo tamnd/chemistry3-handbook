@@ -32,6 +32,7 @@ When a simulation is merged, it gets a row in this table.
 | `P2/two-blocks` | P2, why | two solids that share packets of energy: at each step a packet moves between two places taken at random | the numbers of ways by listing every arrangement, the number of packets, the split of many runs against the exact shares (chi^2), each arrangement as often as any other |
 | `P2/coffee-cup` | P2, heat | the temperature in a cup with a reaction and a leak, by steps of the fourth order (Runge and Kutta), and the line drawn back to the time of mixing; its readings are simulated | the rise with no loss, energy in the cup and in the room to 1 in 10^6, the exact solution, the enthalpy from the line within 2 percent for a fast reaction |
 | `P2/run-down` | P2, who takes the electron | a cell of two metals runs through a resistor until it is flat: the Nernst equation with steps of the fourth order (Runge and Kutta); its curve is simulated | Q = K and a voltage of zero at the end, the charge in the wire against the metal in the solution, the time against an integral over the charge, the order of the method |
+| `P2/ph-solver` | P2, acids and bases | the pH and all species of any mix of weak acids, weak bases and strong ions, by halving the balance of the charges, with or without activities | known pH values, the cubic of one weak acid, the balance of 400 random mixes to 1e-15 mol/L, a phosphate mixture that the NBS measured |
 
 ## Shared packages
 

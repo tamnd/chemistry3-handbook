@@ -1,0 +1,1 @@
+- Added: the simulation `ph-solver`, the pH and the species of any mix of weak acids, weak bases and strong ions.
