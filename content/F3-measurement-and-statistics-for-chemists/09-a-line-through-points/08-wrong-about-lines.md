@@ -17,9 +17,13 @@ The ammonium ion from 0 to 50 °C. Left: the values and their best line, with $r
 ::: misconception mis:fit-must-start-at-zero (The line need not go through zero)
 No sulfur dioxide, no glow. So must the line of the gas standards go through zero?
 
-In one task of Casey's study, 8 of the 33 students made their line go through the corner of the graph, and two of them said that graphs start there [@casey2015]. A chemist has a better reason, and it can still go wrong. An instrument may show a little when nothing is there, and a line may bend on the long way down to zero, where no standard stands. The five standards of NIST give the constant $-0.0068 \pm 0.0022$. That is three uncertainties below zero, and with five points even this does not settle it. If you force the line through zero, the residuals run from $-20$ to $+14$ in units of $10^{-4}$, and the free line leaves only $-5$ to $+10$. For C05, in the middle, the forced line gives 49.51 and does no harm. For a ratio of 0.8 it gives 39.94 in place of 40.01, and that is nearly three times the uncertainty of the free line there (@sec:fit-trumpet).
+In one task of Casey's study, 8 of the 33 students made their line go through the corner of the graph, and two of them said that graphs start there [@casey2015]. A chemist has a better reason, and it can still go wrong. An instrument may show a little when nothing is there, and a line may bend on the long way down to zero, where no standard stands. The five standards of NIST give the constant $-0.0068 \pm 0.0022$. That is three uncertainties below zero, and with five points even this does not settle it. If you force the line through zero, the residuals run from $-20$ to $+14$ in units of $10^{-4}$, and the free line leaves only $-5$ to $+10$ (@fig:fit-forced-through-zero). For C05, in the middle, the forced line gives 49.51 and does no harm. For a ratio of 0.8 it gives 39.94 in place of 40.01, and that is nearly three times the uncertainty of the free line there (@sec:fit-trumpet).
 
 If you know what the instrument shows with nothing in it, measure this and use it as one more point. Then the point can speak for itself.
+:::
+
+::: figure fig:fit-forced-through-zero {fig=f3-09-forced-through-zero width=1}
+The residuals of the five gas standards, in ten-thousandths of the ratio. Left: the free line leaves no order. Right: the forced line is not steep enough, so its residuals rise from left to right. Dashed: the free line, seen from the forced one. Data: [@possolo2015, example E18].
 :::
 
 ::: misconception mis:fit-hit-the-points (A good line may miss every point)
