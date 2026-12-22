@@ -6,7 +6,7 @@ title: Forty numbers from 1967
 
 ## The question
 
-In @sec:arrows-that-add you gave each bond an arrow, and you saw the arrows of chlorine get shorter. That was one family. Is it a rule? Here are forty molecules from one report, and most of them have not been used in this chapter for a sum. You want to know three things. When may you carry an arrow from one molecule to another? What can you learn from a zero? And how much is a printed number worth?
+In @sec:arrows-that-add you gave each bond an arrow, and you saw the arrows of chlorine get shorter. That was one family. Is it a rule? Here are forty molecules from one report, and you have used only a few of them for a sum so far. You want to know three things. When may you carry an arrow from one molecule to another? What can you learn from a zero? And how much is a printed number worth?
 
 You also get a task for a detective. The report has a misprint in the one line that nobody checks.
 
