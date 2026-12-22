@@ -54,6 +54,10 @@ If the unknown is read $M$ times, and each reading is as good as one point of th
 $$ u(x_0) = \frac{u}{B}\sqrt{\frac{1}{M} + \frac{1}{N} + \frac{(x_0 - \bar{x})^2}{S_{xx}}}. $$ {#eq:fit-read-back}
 With $M = 1$ this is the formula that volume P2 used for its blue glass (@eq:sol-read-back).
 
+::: lean der:fit-read-back
+**A computer checked this.** Lean checked how small errors of $y_0$, $\bar{y}$ and $B$ move $x_0$, and that the squares of their pieces add up to @eq:fit-read-back. These things went in as they are: the $x$ of the standards have no error, each reading has the same uncertainty $u$, and no two readings depend on each other. The formula is for small errors. If the slope itself is hardly known, it is too kind, and the statement says nothing about that case.
+:::
+
 For C05 we take the pieces one by one, because its 21 readings have their own scatter, 0.0015.
 
 - *The reading.* $u(y_0) = 0.0015/\sqrt{21} = 0.00033$, and divided by $B$ it is 0.016 µmol/mol.

@@ -52,7 +52,7 @@ Where do the numbers 2, 2 and 1 in that sum come from? They are the oxygen atoms
 The atom table of the propane flame. The blue column is one molecule of propane: 3 C, 8 H and no O. The red row is one element: it says where oxygen can be.
 :::
 
-::: definition def:bal-atom-matrix (Atom matrix) {lean="none: a planned statement that is not checked yet"}
+::: definition def:bal-atom-matrix (Atom matrix) {lean="none: a definition, with nothing to prove"}
 The **atom matrix** $A$ of a reaction has one row for each element and one column for each substance. The number in the row of an element and the column of a substance is how many atoms of the element are in one particle of the substance. If ions take part, one more row holds the charge of each particle.
 :::
 

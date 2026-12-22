@@ -51,7 +51,7 @@ The whole puzzle as a table. Red: a row that meets one product only. Begin with 
 | S | $m + k$ | $\ce{H2SO4}$: $s = \tfrac12(3m - 73g)$ |
 | H | $\tfrac12(96g + 2s)$ | $\ce{H2O}$: $48g + s$ |
 
-::: derivation der:bal-long (The last row) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:bal-long (The last row)
 The oxygen that goes in is $24g + 4m + 4s$. The oxygen that comes out is $7 \times 3.5g + 4m + 2 \times 42g + 3 \times 66g + 4k + (48g + s)$. The $4m$ stands on both sides and goes out. The multiples of $g$ on the right are $24.5 + 84 + 198 + 48 = 354.5$, so
 $$ 24g + 4s = 354.5g + 4k + s. $$
 The sulfur row says $k = s - m$. Put it in, and collect: $4m = 330.5g + s$. Now use $s = 1.5m - 36.5g$:
@@ -69,6 +69,10 @@ The oxygen atoms of the long equation, substance by substance. The two bars have
 :::
 
 We did the puzzle a second time with a program that does row steps with fractions. It gives the same nine numbers.
+
+::: lean der:bal-long
+**A computer checked this.** Lean checked that nine whole numbers balance the table in @fig:bal-long-table exactly when they are a whole multiple of the nine numbers in @eq:bal-long. So no smaller whole numbers do it. The table went in as it is. That somebody has counted the atoms of G in the right way, and that such a reaction runs, is not a part of the proof.
+:::
 
 How near was your guess for $\ce{H2SO4}$? Most people think that the numbers in an equation stay small. They do, as long as the formulas are small.
 

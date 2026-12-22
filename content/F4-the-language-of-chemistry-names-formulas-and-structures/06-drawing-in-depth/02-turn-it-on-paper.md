@@ -47,6 +47,10 @@ A second exchange, of any pair, makes the mirror image of the mirror image. This
 - an even number of exchanges gives the molecule itself.
 :::
 
+::: lean der:dep-exchange
+**A computer checked this.** Lean checked the rule for four bonds in space with the same angle between each two of them, and for any number of exchanges. One exchange does the same as a mirror. After an even number a turn brings the four groups to their new places. After an odd number only the mirror image fits, and no turn brings the groups there. The equal angles went in as they are. In a real molecule the angles differ a little, and the rule still holds, because no turn makes a left hand into a right one. But this is not a part of the proof.
+:::
+
 @fig:dep-two shows two exchanges in a row. After the second, all four groups are in new places. Nothing about the drawing looks like the start. Still it is L-alanine: compare it with the third drawing of @fig:dep-free.
 
 ::: figure fig:dep-two {fig=f4-06-two-exchanges width=1 interactive=exchange-counter}
