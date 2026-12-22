@@ -18,3 +18,6 @@ __pycache__/
 # Go test and build output
 *.test
 *.wasm
+
+# Working copies of the writers
+/tmp/
