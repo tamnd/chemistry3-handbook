@@ -1,0 +1,53 @@
+# P1, chapter 5. Two waves of one colour leave two neighbouring slits (or tracks of a disc) that are 1600 nm apart, and
+# meet far away in the direction theta. The extra way of the second is 1600 nm x sin(theta). The sum of two waves with the
+# height 1 has the height 2 |cos(pi x extra way / wavelength)|, and the brightness goes with the square of the height.
+inputs:
+  - key: angle
+    label: {en: "Direction, angle from the straight way (degrees)", vi: "Hướng, góc so với đường thẳng (độ)"}
+    min: 0
+    max: 40
+    step: 0.1
+    start: 0
+  - key: w
+    label: {en: "Wavelength (nm)", vi: "Bước sóng (nm)"}
+    min: 400
+    max: 700
+    step: 5
+    start: 650
+readout:
+  - key: way
+    label: {en: "Extra way", vi: "Đoạn đường dài thêm"}
+    unit: "nm"
+    digits: 0
+  - key: waves
+    label: {en: "Extra way in wavelengths", vi: "Đoạn dài thêm tính theo bước sóng"}
+    unit: ""
+    digits: 2
+  - key: bright
+    label: {en: "Brightness, the largest is 100", vi: "Độ sáng, lớn nhất là 100"}
+    unit: "%"
+    digits: 0
+say:
+  straight:
+    en: "Straight on, both ways are equally long, for every colour. Hill comes on hill."
+    vi: "Theo hướng thẳng, hai đường dài bằng nhau với mọi màu. Đỉnh sóng gặp đỉnh sóng."
+  bright:
+    en: "The extra way is close to a whole number of wavelengths, and hill comes on hill again. Now change the wavelength and find the new angle."
+    vi: "Đoạn dài thêm gần bằng một số nguyên lần bước sóng, đỉnh lại gặp đỉnh. Hãy đổi bước sóng và tìm góc mới."
+  dark:
+    en: "Hill comes on valley, and the two waves cancel."
+    vi: "Đỉnh sóng gặp đáy sóng và hai sóng triệt tiêu nhau."
+  between:
+    en: "The hills do not meet, and the sum is between dark and bright. A third and a fourth slit would make this place darker."
+    vi: "Các đỉnh không trùng nhau, tổng nằm giữa tối và sáng. Khe thứ ba, thứ tư sẽ làm chỗ này tối hơn."
+# By hand: at 30 degrees the extra way is 800 nm, which is 2 wavelengths of 400 nm (bright) and 1.6 of 500 nm:
+# cos(1.6 pi)^2 = 0.0955. At 11.7 degrees it is 324.46 nm, 0.4992 wavelengths of 650 nm.
+checks:
+  - in: {angle: 0, w: 650}
+    out: {way: 0, waves: 0, bright: 100, say: straight}
+  - in: {angle: 30, w: 400}
+    out: {way: 800, waves: 2, bright: 100, say: bright}
+  - in: {angle: 30, w: 500}
+    out: {way: 800, waves: 1.6, bright: 9.549150281252627, say: between}
+  - in: {angle: 11.7, w: 650}
+    out: {say: dark}

@@ -103,21 +103,21 @@
     vi: mức năng lượng
   forms:
     en: [energy levels]
-  home: P1/05-the-bar-code-of-light
+  home: P1/05-the-bar-code-of-light/04-from-lines-to-levels
   prerequisites: [atom]
 - id: photon
   term:
     en: photon
   forms:
     en: [photons]
-  home: P1/05-the-bar-code-of-light
+  home: P1/05-the-bar-code-of-light/02-light-comes-in-packets
 - id: emission-spectrum
   term:
     en: emission spectrum
   forms:
     en: [emission spectra]
-  home: P1/05-the-bar-code-of-light
-  prerequisites: [photon]
+  home: P1/05-the-bar-code-of-light/01-light-with-a-ruler
+  prerequisites: [atom]
 - id: orbital
   term:
     en: orbital
