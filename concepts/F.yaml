@@ -521,6 +521,13 @@
     en: []
   home: F2/12-the-notebook/02-write-it-when-it-happens
   prerequisites: [laboratory-notebook]
+- id: standard-operating-procedure
+  term:
+    en: standard operating procedure
+  forms:
+    en: [standard operating procedures, SOP]
+  home: F2/12-the-notebook/03-from-a-page-to-a-claim
+  prerequisites: [laboratory-notebook]
 - id: distillation
   term:
     en: distillation
