@@ -23,3 +23,10 @@ title: Solutions
 3. The second one. The cathode is the place where electrons are taken. In a cell that runs by itself this is the plus pole. Zinc gives electrons, so it is the anode.
 4. $\ce{Cu} \;|\; \ce{Cu^2+} \;\|\; \ce{Ag+} \;|\; \ce{Ag}$. The electrons go through the wire from copper on the left to silver on the right.
 :::
+
+::: answer chk:the-potential-table
+1. $E^\circ = 0.799 - (-2.357) = 3.156$ V, so 3.16 V. Magnesium gives electrons and gets thinner.
+2. Zinc and iron. They stand above hydrogen on the ladder, so $\ce{H+}$ can take their electrons. Copper and silver stand below it.
+3. Yes. Chlorine stands lower than bromine and takes the electrons of the bromide ions: $\ce{Cl2 + 2Br- -> 2Cl- + Br2}$, with $E^\circ = 1.36 - 1.08 = 0.28$ V.
+4. Each potential goes down by 0.339 V, so zinc gets $-1.101$ V and silver gets $+0.460$ V. The voltage of the cell is still 1.561 V, because a difference does not care about the zero.
+:::
