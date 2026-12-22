@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s13-05-up-first-then-down from figs/S13/s13-05-up-first-then-down.py, function three; fig:fla-up-first-then-down -->
-<metadata id="m3-figure">{"name": "s13-05-up-first-then-down", "source": "figs/S13/s13-05-up-first-then-down.py", "function": "three", "labels": ["fig:fla-up-first-then-down"], "sha256": "28cac82296ba7cafdc9d9f72db156d32a04edd983bf6ce5e8db1ca410938ef98", "kind": "drawing", "alt": "Three pictures of the same two steps. One: the electron is on the lower step, and a fast grey molecule comes from the left. Two: the electron is on the upper step, and the molecule leaves more slowly. Three: the electron drops, and a yellow packet of light leaves to the right."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-up-first-then-down", "source": "figs/S13/s13-05-up-first-then-down.py", "function": "three", "labels": ["fig:fla-up-first-then-down"], "sha256": "dcb43c65ffe892244d050adb5e516f8990fdde5d35ccf5b089e1ee9852d32f1f", "kind": "drawing", "alt": "Three pictures of the same two steps. One: the electron is on the lower step, and a fast grey molecule comes from the left. Two: the electron is on the upper step, and the molecule leaves more slowly. Three: the electron drops, and a yellow packet of light leaves to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

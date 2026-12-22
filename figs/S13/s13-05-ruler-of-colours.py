@@ -19,7 +19,7 @@ def ruler(c):
         c.segment((s(v), 1.2), (s(v), 1.14), color="ink", width=0.4)
     for nm, name in ((412, "violet"), (460, "blue"), (530, "green"), (578, "yellow"), (606, "orange"), (665, "red")):
         c.text((s(nm), 3.2), rf"\strut {name}", gap=0)
-    for nm in (436, 495, 566, 590, 622):
+    for nm in (430, 495, 566, 590, 622):
         c.segment((s(nm), 2.9), (s(nm), 3.35), color="muted", width=0.5)
     c.text((0.4, 3.75), "the waves are short", pos="right", gap=0, size="footnotesize")
     c.text((13.1, 3.75), "the waves are long", pos="left", gap=0, size="footnotesize")

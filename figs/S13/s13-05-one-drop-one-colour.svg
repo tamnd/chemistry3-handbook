@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure s13-05-one-drop-one-colour from figs/S13/s13-05-one-drop-one-colour.py, function drop; fig:fla-one-drop-one-colour -->
-<metadata id="m3-figure">{"name": "s13-05-one-drop-one-colour", "source": "figs/S13/s13-05-one-drop-one-colour.py", "function": "drop", "labels": ["fig:fla-one-drop-one-colour"], "sha256": "9bc5e0edeb0148c193373b6a2051adbe8b7fe5ec578cf3fc2e69c886b834bd51", "kind": "energy-profile", "alt": "On the left two steps of a sodium atom, 2.11 electronvolts apart. An electron drops from the upper to the lower one. A short yellow wave leaves the atom and goes to a dark strip on the right, on which one yellow line stands at 589 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-one-drop-one-colour", "source": "figs/S13/s13-05-one-drop-one-colour.py", "function": "drop", "labels": ["fig:fla-one-drop-one-colour"], "sha256": "78abc2bd6a57d90a981b7e90da21a9be095c919215a2d730831fd73eca8aaf06", "kind": "energy-profile", "alt": "On the left two steps of a sodium atom, 2.11 electronvolts apart. An electron drops from the upper to the lower one. A short yellow wave leaves the atom and goes to a dark strip on the right, on which one yellow line stands at 589 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

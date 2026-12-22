@@ -68,6 +68,10 @@ def packet(nm):
 INK = {"yellow": "#B7791F", "red": "#DC2626", "blue": "#2563EB", "green": "#15803D", "violet": "#7C3AED"}   # light as ink on white paper
 
 
+HYDROGEN = (-13.6, -3.40, -1.51, -0.85, -0.54, -0.38)     # the steps 1 to 6 of the hydrogen atom in eV
+SEEN = {3: 656, 4: 486, 5: 434, 6: 410}                    # the drops to step 2 with their wavelengths in nm
+
+
 def step(c, x0, x1, y, label="", side="right", color="ink", width=1.6):
     """A step of the ladder of one atom: a level line with its words beside it. A height is an energy, and no place."""
     c.segment((x0, y), (x1, y), color=color, width=width)
@@ -75,4 +79,4 @@ def step(c, x0, x1, y, label="", side="right", color="ink", width=1.6):
         c.text((x1 + 0.12, y) if side == "right" else (x0 - 0.12, y), label, pos=side, gap=0, size="small")
 
 
-__all__ = ["FLAME", "HC", "INK", "LINES", "NAMES", "burner", "flame", "packet", "ripple", "step", "strip"]
+__all__ = ["FLAME", "HC", "HYDROGEN", "INK", "LINES", "NAMES", "SEEN", "burner", "flame", "packet", "ripple", "step", "strip"]

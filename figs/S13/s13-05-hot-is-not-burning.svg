@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s13-05-hot-is-not-burning from figs/S13/s13-05-hot-is-not-burning.py, function vapour; fig:fla-hot-is-not-burning -->
-<metadata id="m3-figure">{"name": "s13-05-hot-is-not-burning", "source": "figs/S13/s13-05-hot-is-not-burning.py", "function": "vapour", "labels": ["fig:fla-hot-is-not-burning"], "sha256": "0301688dcf0edc7d1b716b8faa3c608bc039b78e847d339d07fb9015ddb03d46", "kind": "drawing", "alt": "A burner with a tall flame, and three steps beside it. One: a grain of salt melts on the rod and turns into vapour. Two: single sodium atoms rise in the hot gas. Hits from hot molecules give them energy, and they give it away as yellow light. Three: the atoms leave the flame at the top and are still sodium. At the foot, the gas burns with oxygen and gives the heat."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-hot-is-not-burning", "source": "figs/S13/s13-05-hot-is-not-burning.py", "function": "vapour", "labels": ["fig:fla-hot-is-not-burning"], "sha256": "47882ecf08acf6947c4fa7a113de03109b1c0fc897f4fee4665832698e3f0384", "kind": "drawing", "alt": "A burner with a tall flame, and three steps beside it. One: a grain of salt melts on the rod and turns into vapour. Two: single sodium atoms rise in the hot gas. Hits from hot molecules give them energy, and they give it away as yellow light. Three: the atoms leave the flame at the top and are still sodium. At the foot, the gas burns with oxygen and gives the heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure s13-05-ruler-of-colours from figs/S13/s13-05-ruler-of-colours.py, function ruler; fig:fla-ruler-of-colours -->
-<metadata id="m3-figure">{"name": "s13-05-ruler-of-colours", "source": "figs/S13/s13-05-ruler-of-colours.py", "function": "ruler", "labels": ["fig:fla-ruler-of-colours"], "sha256": "c4d8cf15e19a6571184daea8cabf5957728dbf99baf6643d670f86c658f583f9", "kind": "spectrum", "alt": "A band of all colours over an axis from 390 to 720 nanometres. From left to right the names violet, blue, green, yellow, orange and red stand over it."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-ruler-of-colours", "source": "figs/S13/s13-05-ruler-of-colours.py", "function": "ruler", "labels": ["fig:fla-ruler-of-colours"], "sha256": "c4c7c8823ca97c6ef10c6702d760d24d4e7a37b2b646c31fc427f3d9653dea6f", "kind": "spectrum", "alt": "A band of all colours over an axis from 390 to 720 nanometres. From left to right the names violet, blue, green, yellow, orange and red stand over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,7 +197,7 @@
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 345.95 -78.61 L 345.95 -80.19 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 356.6 -78.61 L 356.6 -80.19 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
 <path fill="none" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 367.26 -78.61 L 367.26 -80.19 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 64.46 -33.93 L 64.46 -22.11 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 58.05 -33.93 L 58.05 -22.11 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 127.36 -33.93 L 127.36 -22.11 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 203.05 -33.93 L 203.05 -22.11 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 228.65 -33.93 L 228.65 -22.11 " transform="matrix(0.994, 0, 0, -0.994, -0.996, 2.54)"/>

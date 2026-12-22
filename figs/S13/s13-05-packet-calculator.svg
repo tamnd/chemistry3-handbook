@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="193.15pt" viewBox="0 0 376.25 193.15">
 <!-- figure s13-05-packet-calculator from figs/S13/s13-05-packet-calculator.py, function curve; fig:fla-packet-calculator -->
-<metadata id="m3-figure">{"name": "s13-05-packet-calculator", "source": "figs/S13/s13-05-packet-calculator.py", "function": "curve", "labels": ["fig:fla-packet-calculator"], "sha256": "6c99d0dba864b104490a5f1e710d8a3902927f66b3885e9c935097fb92ca6517", "kind": "graph", "alt": "A curve that falls from 3.18 electronvolts at 390 nanometres to 1.72 at 720. Its colour goes from violet to red. Five points stand on it: 405 nanometres with 3.06, 486 with 2.55, 546 with 2.27, 589 with 2.11 and 671 with 1.85 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-packet-calculator", "source": "figs/S13/s13-05-packet-calculator.py", "function": "curve", "labels": ["fig:fla-packet-calculator"], "sha256": "2bd1049f9920048fa031ab37f3f207c37d5c5bbe4f1b381d678684f92838e781", "kind": "graph", "alt": "A curve that falls from 3.18 electronvolts at 390 nanometres to 1.72 at 720. Its colour goes from violet to red. Five points stand on it: 405 nanometres with 3.06, 486 with 2.55, 546 with 2.27, 589 with 2.11 and 671 with 1.85 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

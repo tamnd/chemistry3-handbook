@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure s13-05-three-views-yellow-flame from figs/S13/s13-05-three-views-yellow-flame.py, function views; fig:fla-three-views-yellow-flame -->
-<metadata id="m3-figure">{"name": "s13-05-three-views-yellow-flame", "source": "figs/S13/s13-05-three-views-yellow-flame.py", "function": "views", "labels": ["fig:fla-three-views-yellow-flame"], "sha256": "a109fe6616bd3a9d9f904a88aa300cc00d219b26e34ab97ff208ea3eb05fab2e", "kind": "three-views", "alt": "Three pictures. What you see: a burner with a yellow flame. What the particles do: atoms of sodium in the hot gas; in one of them an electron drops from an upper to a lower step, and a yellow packet leaves. What the symbols say: the wavelength is 589 nanometres, the energy is 1240 divided by 589, which is 2.11 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-three-views-yellow-flame", "source": "figs/S13/s13-05-three-views-yellow-flame.py", "function": "views", "labels": ["fig:fla-three-views-yellow-flame"], "sha256": "cc551ee735e68623044271a8d6ae15f705e73fe5006c0b69ca947c6cc0891b41", "kind": "three-views", "alt": "Three pictures. What you see: a burner with a yellow flame. What the particles do: atoms of sodium in the hot gas; in one of them an electron drops from an upper to a lower step, and a yellow packet leaves. What the symbols say: the wavelength is 589 nanometres, the energy is 1240 divided by 589, which is 2.11 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -82,7 +82,7 @@ A bench in a school. Four things make it safer than a kitchen.
 
 There are three reasons to leave it there. Hot grains can jump out of the flame. Some of the salts are poisons, and those of barium are among them. And bad accidents came from shows in which a large bottle of methanol, a liquid that burns, stood near the flame. In the autumn of 2014 children and adults were hurt in three such shows in the United States, within seven weeks [@csb2014]. The office that studies such accidents then wrote its advice for all shows with fire. Its first points are: no large bottle of a liquid that burns, a teacher with training, and a screen, or at least a distance that was planned before [@csbbulletin2014]. In one of the three shows the visitors sat almost five metres away, with no screen, and that was not enough.
 
-So look at the photographs, and look at lamps. With two groups of drawings you found what two men in Heidelberg found with a burner. The thinking is the same.
+So look at the photographs, and at lamps from some metres away. Never look at the Sun or into a laser. With two groups of drawings you found what two men in Heidelberg found with a burner. The thinking is the same.
 
 ::: check chk:fla-unknown-white
 A teacher holds a white solid in a flame, and the flame is lilac. The label on the bottle says "sodium chloride". What do you tell the teacher?

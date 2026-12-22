@@ -20,7 +20,7 @@ This picture is wrong about one thing that matters. A step of an atom is an *ene
 
 ## Light comes in packets {#sec:fla-light-comes-in-packets}
 
-What does the energy turn into when an electron drops? Into light, and always into one whole packet of it. @fig:fla-one-drop-one-colour has the electron of sodium that makes the yellow.
+What does the energy turn into when an electron drops? Into light, and then always into one whole packet of it. @fig:fla-one-drop-one-colour has the electron of sodium that makes the yellow.
 
 ::: figure fig:fla-one-drop-one-colour {fig=s13-05-one-drop-one-colour width=1}
 Two steps of a sodium atom. The electron drops, and the packet has the energy between the two steps. This picture is wrong about the size: the wave of the packet is more than a thousand times longer than the atom.
@@ -38,7 +38,7 @@ $$ E = \frac{1240}{\lambda}. $$ {#eq:fla-packet}
 Here $E$ is counted in eV and $\lambda$ in nm.
 :::
 
-How do we know? Light can knock electrons out of a metal. Robert Millikan sent light of one colour after another on a piece of sodium metal and measured the energy of the electrons that came out. The shorter the wave, the more energy they had, and the numbers followed this rule [@millikan1917, pp. 221 to 228].
+How do we know? Light can knock electrons out of a metal. Robert Millikan sent light of one colour after another on a piece of sodium metal and measured the energy of the electrons that came out. Each electron had the energy of one packet, less a fixed amount: the price for leaving the metal. The shorter the wave, the more was left over, and it grew as this rule says [@millikan1917, pp. 221 to 228].
 
 ::: example ex:fla-sodium-packet (One packet of sodium light)
 The line of sodium is at 589 nm. How much energy has one packet?
@@ -74,11 +74,13 @@ In a glass tube with a current there is no fire. There, fast electrons of the cu
 
 ::: model mod:fla-steps (The steps of an atom) {lean="none: a model with assumptions, not a statement to prove"}
 1. An electron in an atom can have only some energies, the steps. Each element has steps of its own.
-2. When an electron drops from one step to a lower one, one packet of light leaves. Its energy is the difference of the two steps.
+2. When an electron drops from one step to a lower one and gives light, it gives one packet. The energy of the packet is the difference of the two steps.
 3. To go up, the electron must get the whole difference, from a hit or from one packet of light.
 
-This picture is wrong about a drop: it is no fall through space, and nobody has seen an electron between two steps.
+This picture is wrong about a drop: it is no fall through space. The drawing shows only the energy before and the energy after.
 :::
+
+In a crowded gas a hit can also take the energy back, and then there is no light.
 
 These rules are for single atoms, such as those of sodium in a flame or of neon in a tube. The bands of $\ce{SrOH}$ in the red flame of strontium come from molecules. Molecules have steps too, but so many and so close together that their lines run into one another.
 

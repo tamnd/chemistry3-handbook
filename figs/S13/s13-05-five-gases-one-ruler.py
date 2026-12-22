@@ -9,7 +9,7 @@ COLOURS = "real"
 
 
 @figure("s13-05-five-gases-one-ruler", size=(FULL, 2.85), kind="spectrum", aspect="auto",
-        alt="Five dark strips over one axis from 390 to 720 nanometres. Hydrogen has four lines: red, blue green and two violet. Helium has eight lines from violet to red. "
+        alt="Five dark strips over one axis from 390 to 720 nanometres. Hydrogen has four lines: red, blue green, blue and violet. Helium has eight lines from violet to red. "
             "Neon has sixteen, and fifteen of them are yellow, orange or red. Sodium has two yellow lines that almost touch. Mercury has two yellow lines, a green, a blue and a violet one.")
 def five(c):
     page(c, FULL, 2.85)

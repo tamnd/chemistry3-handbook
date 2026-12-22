@@ -18,7 +18,7 @@ chbFigure("packet-calculator", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var w = v.wave;
-      return { energy: 1240 / w, say: w < 436 ? "violet" : w < 495 ? "blue" : w < 566 ? "green" : w < 590 ? "yellow" : w < 622 ? "orange" : "red" };
+      return { energy: 1240 / w, say: w < 430 ? "violet" : w < 495 ? "blue" : w < 566 ? "green" : w < 590 ? "yellow" : w < 622 ? "orange" : "red" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, d = "";

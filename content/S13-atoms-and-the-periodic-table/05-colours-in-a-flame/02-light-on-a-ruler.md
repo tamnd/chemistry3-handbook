@@ -2,7 +2,7 @@
 title: Light on a ruler
 ---
 
-Lithium and strontium both give a red flame. A friend looks at the two and says: "The first is more like a raspberry." Does that help you on the phone? You need a number for a colour.
+Lithium and strontium both give a red flame. A friend describes them to you on the phone: "The first is more like a raspberry." Does that help? You need a number for a colour.
 
 A table has such a number, its length. Light has one too.
 
@@ -16,7 +16,7 @@ Three colours of light as waves, on one ruler. This picture is wrong about the s
 
 The way from hill to hill is the *wavelength*. Its sign is $\lambda$, a Greek letter with the name lambda. Blue light has a short one, and red light has a long one.
 
-Look at the unit on the ruler. A *nanometre*, 1 nm, is a millionth of a millimetre. The yellow light of sodium has $\lambda = \qty{589}{nm}$. Is that short? Take a thin hair, 0.1 mm thick. That is 100,000 nm, so about 170 of these yellow waves lie side by side across one hair.
+Look at the unit on the ruler. A *nanometre*, 1 nm, is a millionth of a millimetre. The yellow light of sodium has $\lambda = \qty{589}{nm}$. Is that short? Take a thick hair, 0.1 mm across. That is 100,000 nm, so about 170 of these yellow waves lie side by side across one hair.
 
 Now put all the colours on the ruler. @fig:fla-ruler-of-colours goes from violet, where the waves are short, to red, where they are long.
 
@@ -47,6 +47,8 @@ Above, the light of a wire that glows white. Below, the light of a sodium lamp.
 :::
 
 Why are they so different? The wire is a solid, and its atoms touch. Atoms that touch disturb each other, and together they shine in all colours. In the lamp and in the flame the sodium is a thin gas. Its atoms are far apart, each one for itself. A single atom shines in a few colours only.
+
+There is a second kind of sodium lamp, with a golden light. Its gas is not thin but under pressure, and the atoms push each other all the time. This lamp shows a broad band, with a dark place at the yellow [@geens2003]. So C is the answer for the lamp with thin gas.
 
 ::: definition def:fla-line-spectrum (Line spectrum) {lean="none: a definition, with nothing to prove"}
 Light that is sorted by its wavelength is called a *spectrum*. A thin gas of single atoms that glows has a *line spectrum*: a few thin bright lines, each at its own wavelength, and dark between them. In P1, Chapter 5, it has the name emission spectrum.
@@ -91,5 +93,5 @@ The lamp has lines at 405, 436 and 546 nm, and two close together near 578 nm. W
 Look at what the example did. One line that fits said little, because lines of two elements can stand close together by accident. One strong line that is *missing* said much more. So ask two questions each time. Are all the strong lines of the element there? Is a line left with no owner?
 
 ::: check chk:fla-sodium-or-helium
-A yellow lamp has a line between the marks 585 and 590 on your scale. Is it sodium or helium? What do you look for next?
+A lamp has a line between the marks 585 and 590 on your scale. Is it sodium or helium? What do you look for next?
 :::

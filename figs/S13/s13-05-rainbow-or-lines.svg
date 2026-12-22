@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure s13-05-rainbow-or-lines from figs/S13/s13-05-rainbow-or-lines.py, function two; fig:fla-rainbow-or-lines -->
-<metadata id="m3-figure">{"name": "s13-05-rainbow-or-lines", "source": "figs/S13/s13-05-rainbow-or-lines.py", "function": "two", "labels": ["fig:fla-rainbow-or-lines"], "sha256": "9af332ec9f15748c7e60407479e39a649f6aa8b01df487eb60f416d75c1b73b2", "kind": "spectrum", "alt": "Two strips over one axis from 390 to 720 nanometres. The upper strip, a lamp with a hot wire, has all colours without a gap. The lower strip, a sodium lamp, is dark with one thin yellow line at 589."}</metadata>
+<metadata id="m3-figure">{"name": "s13-05-rainbow-or-lines", "source": "figs/S13/s13-05-rainbow-or-lines.py", "function": "two", "labels": ["fig:fla-rainbow-or-lines"], "sha256": "9f1b255ce19e4ee02efa817b5b4900bdca3e3ab3fdb3dae758a03cd279c415bc", "kind": "spectrum", "alt": "Two strips over one axis from 390 to 720 nanometres. The upper strip, a lamp with a hot wire, has all colours without a gap. The lower strip, a sodium lamp, is dark with one thin yellow line at 589."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

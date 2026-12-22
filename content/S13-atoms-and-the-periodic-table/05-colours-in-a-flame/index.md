@@ -36,7 +36,9 @@ The answers are: electrons, and their charge is negative; +1, because 11 plus ch
 
 ## Predict
 
-Many streets had lamps with a strong yellow light, and some still have them. There is sodium in these lamps. There is also a thin plastic film that splits light into its colours, as a prism does. You look at a sodium lamp through this film. What will you see?
+Many streets had lamps with a strong yellow light, and some still have them. There is a thin gas of sodium in these lamps. There is also a thin plastic film that splits light into its colours, as a prism does. You look at a sodium lamp far down the street through this film. What will you see?
+
+**Never look at the Sun or at a laser through such a film.** It does not make the light weak enough, and your eye can be harmed for good.
 
 - A: a rainbow, from red to violet.
 - B: a broad yellow band.
