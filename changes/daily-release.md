@@ -1,2 +1,0 @@
-- Added: A workflow makes a patch release each day when the text, the figures or the data of a book changed.
-- Fixed: A merge no longer stops the build of the draft books that is running.
