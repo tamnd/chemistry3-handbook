@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="137.27pt" viewBox="0 0 378.1 137.27">
 <!-- figure p1-09-lab-two-scales from figs/P1/p1-09-lab-two-scales.py, function two_scales; fig:bon-lab-two-scales -->
-<metadata id="m3-figure">{"name": "p1-09-lab-two-scales", "source": "figs/P1/p1-09-lab-two-scales.py", "function": "two_scales", "labels": ["fig:bon-lab-two-scales"], "sha256": "5b67b63189ddbcfe756784b4fdf8490e1cbac688f630a071d0359691c8c4caf7", "kind": "graph", "alt": "Two level lines, one above the other, each from caesium to fluorine. The upper one is scale B, the lower one scale T. A line joins the two places of each of fifteen elements. The line of copper crosses those of aluminium, gold, gallium and silicon. The line of zinc goes the other way and crosses those of iron and magnesium, and the line of gallium crosses that of aluminium. The lines of the nonmetals hardly cross."}</metadata>
+<metadata id="m3-figure">{"name": "p1-09-lab-two-scales", "source": "figs/P1/p1-09-lab-two-scales.py", "function": "two_scales", "labels": ["fig:bon-lab-two-scales"], "sha256": "40c37ba6eba96805209e849158d302d19f5e1e09d0164111ad6161e830ae6ae3", "kind": "graph", "alt": "Two level lines, one above the other, each from caesium to fluorine. The upper one is scale B, the lower one scale T. A line joins the two places of each of fifteen elements. The line of copper crosses those of aluminium, gold, gallium and silicon. The line of zinc goes the other way and crosses those of iron and magnesium, and the line of gallium crosses that of aluminium. The lines of the nonmetals hardly cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -252,16 +252,15 @@
 <use xlink:href="#glyph-0-12" x="126.779" y="124.963"/>
 <use xlink:href="#glyph-0-13" x="132.978" y="124.963"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="152.361" y="124.607"/>
+<g fill="#b8693d">
+<use xlink:href="#glyph-0-12" x="150.61" y="124.607"/>
+</g>
+<g fill="#b8693d">
+<use xlink:href="#glyph-0-11" x="156.514" y="124.607"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="158.265" y="124.607"/>
-<use xlink:href="#glyph-0-8" x="163.001" y="124.607"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="167.184" y="124.607"/>
-<use xlink:href="#glyph-0-18" x="171.51" y="124.607"/>
+<use xlink:href="#glyph-0-17" x="165.835" y="124.607"/>
+<use xlink:href="#glyph-0-18" x="170.16" y="124.607"/>
 </g>
 <g fill="#b8693d">
 <use xlink:href="#glyph-0-2" x="178.168" y="124.607"/>
