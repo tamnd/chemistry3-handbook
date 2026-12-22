@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure p2-05-three-views-n2o4 from figs/P2/p2-05-three-views-n2o4.py, function three_views_n2o4; fig:far-three-views-n2o4 -->
-<metadata id="m3-figure">{"name": "p2-05-three-views-n2o4", "source": "figs/P2/p2-05-three-views-n2o4.py", "function": "three_views_n2o4", "labels": ["fig:far-three-views-n2o4"], "sha256": "50b92b3dec4804449b8762965ef38ca79cc0f909a4581061c838e38d5915ab63", "kind": "three-views", "alt": "Three views of the tube at 25 degrees Celsius. What you see: a sealed tube with a light brown gas. What the particles do: 13 pairs N2O4 and 6 single molecules NO2 in one box. What the symbols say: N2O4 and 2 NO2 with an arrow in each direction."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-three-views-n2o4", "source": "figs/P2/p2-05-three-views-n2o4.py", "function": "three_views_n2o4", "labels": ["fig:far-three-views-n2o4"], "sha256": "e232345781b0f99340681e3fbbe5b9f009d731075d75d53bd3a8de149d7e351c", "kind": "three-views", "alt": "Three views of the tube at 25 degrees Celsius. What you see: a sealed tube with a light brown gas. What the particles do: 13 pairs N2O4 and 6 single molecules NO2 in one box. What the symbols say: N2O4 and 2 NO2 with an arrow in each direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

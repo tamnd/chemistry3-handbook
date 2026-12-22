@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.2pt" viewBox="0 0 378.1 158.2">
 <!-- figure p2-05-q-against-k from figs/P2/p2-05-q-against-k.py, function q_against_k; fig:far-q-against-k -->
-<metadata id="m3-figure">{"name": "p2-05-q-against-k", "source": "figs/P2/p2-05-q-against-k.py", "function": "q_against_k", "labels": ["fig:far-q-against-k"], "sha256": "470e3f768981c8c8d6ff5ec7fb850ab7301933ecde86a808ce7b0207170ce00e", "kind": "graph", "alt": "Three number lines from 0.001 to 100 on a log scale, with K at 0.148 marked on each. In the first the quotient is 0.011 and an arrow goes right to K: more NO2 forms. In the second it is at K and nothing changes. In the third it is 8.1 and an arrow goes left to K: more N2O4 forms."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-q-against-k", "source": "figs/P2/p2-05-q-against-k.py", "function": "q_against_k", "labels": ["fig:far-q-against-k"], "sha256": "c557d3d36990a13cad4b139baeb8eee80fa1333ca66688c454e075a54f34c5a7", "kind": "graph", "alt": "Three number lines from 0.001 to 100 on a log scale, with K at 0.148 marked on each. In the first the quotient is 0.011 and an arrow goes right to K: more NO2 forms. In the second it is at K and nothing changes. In the third it is 8.1 and an arrow goes left to K: more N2O4 forms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.99pt" height="182.62pt" viewBox="0 0 368.99 182.62">
 <!-- figure p2-05-crowd-fluctuates from figs/P2/p2-05-crowd-fluctuates.py, function crowd_fluctuates; fig:far-crowd-fluctuates -->
-<metadata id="m3-figure">{"name": "p2-05-crowd-fluctuates", "source": "figs/P2/p2-05-crowd-fluctuates.py", "function": "crowd_fluctuates", "labels": ["fig:far-crowd-fluctuates"], "sha256": "02fc6093bc17f541d8e65c51bb385f9ff159caa6c73753269d143a3f5dc561e4", "kind": "graph", "alt": "Two graphs of the part of tails against the round, from 0 to 40, simulated. One run starts with heads only and one with tails only. With 24 coins both lines jump up and down around two thirds. With 10000 coins both are smooth and stay at two thirds after ten rounds."}</metadata>
+<metadata id="m3-figure">{"name": "p2-05-crowd-fluctuates", "source": "figs/P2/p2-05-crowd-fluctuates.py", "function": "crowd_fluctuates", "labels": ["fig:far-crowd-fluctuates"], "sha256": "3325a2d4b4c2ada70c6ba1505becfba3ec233987e7598e57b23b0064e9a59bcc", "kind": "graph", "alt": "Two graphs of the part of tails against the round, from 0 to 40, simulated. One run starts with heads only and one with tails only. With 24 coins both lines jump up and down around two thirds. With 10000 coins both are smooth and stay at two thirds after ten rounds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

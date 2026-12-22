@@ -32,7 +32,7 @@ The settled tube at 25 °C and 1 bar. The box in the middle holds 13 pairs and 6
 The shape of the molecule in @fig:far-n2o4-3d tells why it opens so easily. The two halves of $\ce{N2O4}$ hang together by one bond between the nitrogen atoms. It is 178 pm long [@nistgeometry2022]. The same kind of bond in hydrazine, $\ce{N2H4}$, has 145 pm. A long bond is a weak one: to open a mole of these takes 57 kJ, and most bonds need several hundred.
 
 ::: figure fig:far-n2o4-3d {fig=p2-05-n2o4-3d width=0.8 interactive=n2o4-3d}
-$\ce{N2O4}$ is flat, and it opens in the middle. Each half is a molecule $\ce{NO2}$ and hardly has to change its shape. The places of the atoms were measured in the gas.
+$\ce{N2O4}$ is flat, and it opens in the middle. Each half is a molecule $\ce{NO2}$ and hardly has to change its shape. The places of the atoms were measured in the gas. In each half the two bonds to oxygen are equally long, although a formula with lines draws one single and one double.
 :::
 
 ## Does it stop, or does it run on? {#sec:far-runs-on}
@@ -42,7 +42,7 @@ The colour stands still. The amount of ester stands still. There are two ways to
 - All is over. Each molecule stays what it is.
 - Pairs still split and single molecules still join, and both happen equally often.
 
-You cannot see the difference by looking at amounts. In both cases nothing changes in the flask. You need a way to know one molecule from another. George de Hevesy had one. He used lead atoms that are radioactive, and otherwise like all other lead atoms. He could follow them with an instrument. When he shook solid lead sulfate with water that was already full of it, the amounts did not change any more. Yet marked atoms from the water turned up in the surface of the solid, and others came out in their place. He calls it a constant exchange [@hevesy1944, p. 11]. So the second way is right. A solution at rest is busy.
+You cannot see the difference by looking at amounts. In both cases nothing changes in the flask. You need a way to know one molecule from another. George de Hevesy had one. He used lead atoms that are radioactive, and otherwise like all other lead atoms. He could follow them with an instrument. When he shook solid lead sulfate with water that was already full of it, the amounts did not change any more. Yet marked atoms from the water turned up in the surface of the solid, and others came out in their place. He calls it a constant exchange [@hevesy1944, p. 11]. So for this salt the second way is right. A solution at rest is busy. The test gives the same answer for a chemical reaction. When marked lead metal and lead chloride are molten together, the marked atoms change places with those of the salt [@hevesy1944, p. 16]. Each time an atom of the metal goes into the compound, another one comes out.
 
 @fig:far-tagged-atoms shows what this means for the brown gas. In each box there are four pairs and two single molecules. The amounts do not change, but the two marked atoms wander: now in a pair, now free.
 
@@ -58,7 +58,7 @@ This is the state that the chapter is about.
 A closed mixture at one temperature is in **chemical equilibrium** when the forward and the backward reaction run at the same rate. The amounts then stay constant, and one reaches the same mixture from both sides.
 :::
 
-The word [equilibrium]{.idx} means a balance. Do not think of a pair of scales that hangs still. Think of a town where each day as many people move in as move out.
+The word [equilibrium]{.idx} means a balance, and because both reactions go on, one also says [dynamic equilibrium]{.idx}. Do not think of a pair of scales that hangs still. Think of a town where each day as many people move in as move out.
 
 ## Where the two rates meet {#sec:far-rates-meet}
 
