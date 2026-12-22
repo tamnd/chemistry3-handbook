@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.12pt" height="207.74pt" viewBox="0 0 301.12 207.74">
 <!-- figure p2-06-two-papers from figs/P2/p2-06-two-papers.py, function two_papers; no label -->
-<metadata id="m3-figure">{"name": "p2-06-two-papers", "source": "figs/P2/p2-06-two-papers.py", "function": "two_papers", "labels": [], "sha256": "4e74b040802b86f61eec0afdb5a131ae96f36d9e617638ea6b45aebd9af6ffee", "sidecar": "8b506c1c5601f6e1b65bce98c23868f0883f68a8d1a0e264944c46f49d02059e", "alt": "A map with two log axes: peroxide against iodine at the start. The recipes of 2019, where order 2 fits, lie in the same part of the map as one half of the recipes of 2025, where order 1 fits. The other half of 2025 has as much peroxide as iodine. The home lab is just above the recipes of 2019."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-two-papers", "source": "figs/P2/p2-06-two-papers.py", "function": "two_papers", "labels": [], "sha256": "b0f4210848e45bb642868e8bf9d72f0708a7ddf0fa4ccc717e14b7a9afef9802", "sidecar": "51fe38e5b0c37a4b2904f312bca27d44dbe10c60654c78346be5a14c507fc3b9", "alt": "A map with two log axes: peroxide against iodide at the start. The recipes of 2019, where order 2 fits, lie in the same part of the map as one half of the recipes of 2025, where order 1 fits. The other half of 2025 has as much peroxide as iodide. The home lab is just above the recipes of 2019."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,8 +296,8 @@
 <g fill="#4b5563">
 <use xlink:href="#glyph-3-9" x="270.245" y="148.794"/>
 <use xlink:href="#glyph-3-8" x="274.768" y="148.794"/>
-<use xlink:href="#glyph-3-10" x="277.191" y="148.794"/>
-<use xlink:href="#glyph-3-5" x="282.037" y="148.794"/>
+<use xlink:href="#glyph-3-9" x="277.191" y="148.794"/>
+<use xlink:href="#glyph-3-5" x="281.715" y="148.794"/>
 </g>
 <g fill="#7a3e12">
 <use xlink:href="#glyph-3-17" x="191.709" y="71.581"/>

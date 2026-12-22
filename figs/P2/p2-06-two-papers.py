@@ -23,9 +23,9 @@ def log(x, y):
 
 
 @figure("p2-06-two-papers", size=(WIDE, 3.0), aspect="auto",
-        alt="A map with two log axes: peroxide against iodine at the start. The recipes of 2019, where order 2 fits, "
+        alt="A map with two log axes: peroxide against iodide at the start. The recipes of 2019, where order 2 fits, "
             "lie in the same part of the map as one half of the recipes of 2025, where order 1 fits. The other half of "
-            "2025 has as much peroxide as iodine. The home lab is just above the recipes of 2019.")
+            "2025 has as much peroxide as iodide. The home lab is just above the recipes of 2019.")
 def two_papers(c):
     xt, yt = (3, 5, 10, 20), (3, 10, 30, 100, 300)
     pl.plot_frame(c, math.log10(2.5), math.log10(22), math.log10(3), math.log10(350), x="m_0", y="p_0",
@@ -33,7 +33,7 @@ def two_papers(c):
                   yticks=[math.log10(v) for v in yt], xticklabels=[str(v) for v in xt],
                   yticklabels=[str(v) for v in yt])
     c.curve([log(3e-3, 3e-3), log(2.2e-2, 2.2e-2)], color="muted", width=0.6, dash="dashed")
-    c.text(log(1.35e-2, 1.35e-2), "as much peroxide as iodine", pos="below right", color="muted", gap=2)
+    c.text(log(1.35e-2, 1.35e-2), "as much peroxide as iodide", pos="below right", color="muted", gap=2)
     for m, p in SERIES:
         c.curve([log(m[0], p[0]), log(m[1], p[1])], color=NEW, width=3.0)
     lugol = [KERR["lugol_mL"][list(KERR["m0_mol_per_L"]).index(m)] for m in nine()[0]]

@@ -25,7 +25,7 @@ assert (LEFT, FREE) == (7, 0)
             "vitamin C, of which 7 are left. A graph shows vitamin C in steps for the box and as a straight line for "
             "the glass; the box is lower than the line at 60 seconds. Iodine stays at zero until about 120 seconds.")
 def clock_one_by_one(c):
-    for x, words in ((2.0, "what you see"), (9.2, "what the particles do"), (20.4, "what we write")):
+    for x, words in ((2.0, "what you see"), (9.2, "what the particles do"), (20.4, "what the symbols say")):
         c.text((x, 11.3), words)
     c.path([(0, 6.4), (0, 1.8), (4, 1.8), (4, 6.4)], color=None, fill=tint("muted", 0.92), closed=True, layer=BACK)
     c.segment((0, 6.4), (4, 6.4), color="muted", width=0.5)

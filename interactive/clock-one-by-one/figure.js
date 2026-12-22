@@ -82,7 +82,7 @@ chbFigure("clock-one-by-one", (function () {
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       out.push(text("lab", 48, 18, vi ? "điều ta thấy" : "what you see"));
       out.push(text("lab", 149, 18, vi ? "điều các hạt làm" : "what the particles do"));
-      out.push(text("lab", 311, 18, vi ? "điều ta viết" : "what we write"));
+      out.push(text("lab", 311, 18, vi ? "điều ta viết" : "what the symbols say"));
 
       // the glass: the starch turns blue at the switch, and a small excess of iodine is enough
       var more = s[3 * v.t + 1] - s[3 * v.t + 2], deep = more > 0 ? 0.3 + 0.62 * (1 - Math.exp(-more / 0.08)) : 0;

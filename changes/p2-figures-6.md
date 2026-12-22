@@ -1,0 +1,1 @@
+- Fixed: Corrections in 14 figures of chapter 6 of P2: the equilibrium of N2O4 is the measured one, the bars for negative slopes go to the left, the axes of the energy have names, and the violet bars are called iodide in each figure.

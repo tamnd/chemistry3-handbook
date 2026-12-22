@@ -59,7 +59,7 @@ chbFigure("collide-crowd", (function () {
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       out.push(text("lab", 46, 18, vi ? "điều ta thấy" : "what you see"));
       out.push(text("lab", BX + BOX / 2, 18, vi ? "điều các hạt làm" : "what the particles do"));
-      out.push(text("lab", 317, 18, vi ? "điều ta viết" : "what we write"));
+      out.push(text("lab", 317, 18, vi ? "điều ta viết" : "what the symbols say"));
 
       // the flask: the colour of A
       var flask = "M39,42 L39,69 A33,33 0 1 0 53,69 L53,42 z";
