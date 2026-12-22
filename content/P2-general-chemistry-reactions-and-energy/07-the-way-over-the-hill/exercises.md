@@ -42,7 +42,7 @@ A game on paper: 90 beans lie on plate A, and plate B is empty. In each round 1/
 The invertase of 1913 has $K_\mathrm{M}$ = 16.7 mmol/L. How much sugar is needed for 80 percent of the highest rate, and how much for 99 percent? Give the second amount in grams for one litre. One mole of cane sugar has 342.3 g. Would you trust the law there?
 :::
 
-::: exercise exr:cat-three-surfaces {level=1 kind=data}
+::: exercise exr:cat-three-surfaces {level=1 kind=data views=true}
 A converter at 90 °C gets gas with much CO and little oxygen, and it converts almost nothing. When there is less CO in the gas for a while, the reaction gets faster. Which drawing of @fig:cat-problem-surfaces fits both observations? Say for each of the other two which observation it cannot explain.
 :::
 
@@ -60,7 +60,7 @@ Your little sister sees a picture of yeast in peroxide and says: "The yeast ate 
 
 ## Two ideas at once
 
-::: exercise exr:cat-six-curves {level=2 kind=data}
+::: exercise exr:cat-six-curves {level=2 kind=data views=true}
 @fig:cat-problem-curves shows the amounts of six substances in one flask. The reaction has two steps.
 
 1. Which curve is the catalyst, and which is the intermediate?
