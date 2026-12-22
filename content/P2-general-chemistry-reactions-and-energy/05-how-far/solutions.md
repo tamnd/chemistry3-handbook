@@ -142,9 +142,9 @@ The reaction runs backward, because there is no iodine at the start. Let $y$ mol
 
 ::: solution exr:far-three-moles
 1. The last row is $3 - 2y$ for $\ce{HI}$, $0.50 + y$ for $\ce{H2}$ and $y$ for $\ce{I2}$, so
-$$ \frac{(3 - 2y)^2}{(0.50 + y)\,y} = 55. $$
+$$ \frac{(3 - 2y)^2}{(\qty{0.50}{} + y)\,y} = 55. $$
 2. Multiply and collect: $51y^2 + 39.5y - 9 = 0$. The formula gives
-$$ y = \frac{-39.5 \pm \sqrt{39.5^2 + 4 \times 51 \times 9}}{102} = \frac{-39.5 \pm 58.28}{102}, $$
+$$ y = \frac{\qty{-39.5}{} \pm \sqrt{\qty{39.5}{}^2 + 4 \times 51 \times 9}}{102} = \frac{\qty{-39.5}{} \pm \qty{58.28}{}}{102}, $$
 which is 0.184 or −0.96. There cannot be −0.96 mol of iodine, so $y = 0.184$.
 3. $2.632^2/(0.684 \times 0.184) = 55$.
 :::
@@ -188,7 +188,7 @@ Solve @eq:far-ammonia-part for $\sqrt{K}$. The constant that belongs to −92.2 
 ::: solution exr:far-two-temperatures
 1. At 400 °C $\sqrt{K} = \dfrac{0.0385}{0.9615^2 \times 0.325 \times 10} = 0.0128$. At 500 °C it is $\dfrac{0.0120}{0.9880^2 \times 0.325 \times 10} = 0.00378$, or 0.00379 with more digits of the 0.325.
 2. The ratio of the roots is 3.38, so the ratio of the constants is $3.38^2 = 11.4$. The difference of $1/T$ is $1.921\times10^{-4}$ per kelvin:
-$$ \Delta H^\circ = -\frac{8.314 \times \ln 11.4}{1.921\times10^{-4}}\ \unit{J/mol} = \qty{-105}{kJ/mol}. $$
+$$ \Delta H^\circ = -\frac{\qty{8.314}{} \times \ln \qty{11.4}{}}{\qty{1.921e-4}{}}\ \unit{J/mol} = \qty{-105}{kJ/mol}. $$
 It is no mistake. The value of the table is for 25 °C. Two molecules of ammonia have a smaller heat capacity than the four molecules that they are made from, so at 450 °C the reaction gives out more heat.
 3. On the line of $\ln\sqrt{K}$ against $1/T$ the value for 450 °C is 0.0067. The right side of @eq:far-ammonia-part is then 0.0217, and $y$ is 2.08 percent. The measurement gave 2.04.
 :::
