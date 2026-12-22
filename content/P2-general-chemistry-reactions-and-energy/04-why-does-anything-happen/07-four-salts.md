@@ -18,10 +18,12 @@ You dissolve one powder at a time in 50 g of water and read the thermometer. Eac
 
 - **Wear:** safety glasses from the first powder to the last rinse, and gloves for the washing soda. Its powder and its solution irritate the eyes and the skin. That is what the exclamation mark (GHS07) on the pack says.
 - **One salt in one cup, never two together.** Take pure washing soda, not a washing powder with other things in it. Nothing else from the cleaning cupboard comes near the cups.
+- **No old thermometer with mercury in it.** When the glass breaks, the vapour is poisonous.
 - **Do not blow or shake the powders.** Pour them from a folded paper, close to the water.
 - **Not for food.** Nobody tastes a powder or a solution. Epsom salt is a medicine too. Cups and spoons of this lab do not go back to the kitchen.
 - **Throw away:** pour each cup down the sink with water before you fill the next one.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
+- **On the skin:** wash it off with much water. **Swallowed:** rinse the mouth, and call the poison centre [@pubchem2026].
 - **Under 14 years:** an adult stays at the table.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
@@ -33,7 +35,7 @@ You dissolve one powder at a time in 50 g of water and read the thermometer. Eac
 
 1. Weigh 50.0 g of water from the jug into the inner cup.
 2. Fold a paper and weigh the powder on it: 5.00 g of table salt, Epsom salt or washing soda, and 3.00 g of baking soda. Take less of the baking soda, because it dissolves slowly.
-3. Stir the water for a minute. Write down the temperature at the *start*.
+3. Stir the water for a minute, with the spoon and not with the thermometer, whose thin end breaks easily. Write down the temperature at the *start*.
 4. Pour in the powder and go on stirring. Add the washing soda in small portions, because it can cake into a hard lump.
 5. Read the thermometer each 15 seconds for 3 minutes. Write down the reading that is *farthest* from the start.
 6. Look at the bottom. If powder is left, write that down too.
@@ -51,7 +53,7 @@ Everything for the lab, on one scale. The powders and the jug of water stand on 
 | Washing soda, dry, $\ce{Na2CO3}$ | 5.00 | 22.1 to 27.5; 22.2 to 27.4; 22.4 to 27.7 | +5.3 | |
 | or its crystals, $\ce{Na2CO3.10H2O}$ | 5.00 | 22.3 to 17.8; 22.3 to 17.8; 22.1 to 17.5 | −4.5 | |
 
-The program took each enthalpy from a table, let 3 percent of the heat leak, and added a random scatter of 0.1 K to each reading. Two kinds of washing soda are in the shops, and you have one of them. Your thermometer will tell you which.
+The program took each enthalpy from a table, let 3 percent of the heat leak, and added a random scatter of 0.1 K to each reading. Two kinds of washing soda are in the shops, and your thermometer tells you which one you have. If its cup gets warm, you have the dry powder. If its cup gets cold, you have the crystals. Then use the row and the molar mass of the crystals from here on.
 
 :::
 
@@ -75,8 +77,8 @@ You read a thermometer, and you learn how much the entropy must have grown, at t
 The change of the temperature in three runs for each powder. **Simulated.** Put your own points beside them.
 :::
 
-1. **The answer to the question.** For each powder compute the mean of the three changes. One reading is good to about 0.1 K, so a change is good to 0.14 K and the mean of three to 0.08 K. Is one cup colder at the end, by more than its uncertainty? One such cup is enough to say no to the question.
-2. **The heat for one mole.** The cup itself takes 15 J/K, by the estimate of Chapter 3. So for 5 g in 50 g of water $C_p = 55\ \text{g} \times 4.18\ \text{J/(g K)} + 15\ \text{J/K} = 245\ \text{J/K}$. The molar masses are 58.44, 246.47, 84.01, 105.99 and 286.14 g/mol, in the order of the table. Use $\Delta H = -C_p\,\Delta T/n$.
+1. **The answer to the question.** For each powder compute the mean of the three changes. One reading is good to about 0.1 K, so a change is good to 0.14 K and the mean of three to 0.08 K. Is one cup colder by more than its uncertainty? One such cup is enough to say no.
+2. **The heat for one mole.** The cup itself takes 15 J/K, by the estimate of Chapter 3. So for 5 g in 50 g of water $C_p = 55\ \text{g} \times 4.18\ \text{J/(g K)} + 15\ \text{J/K} = 245\ \text{J/K}$. For the 3 g of baking soda it is 237 J/K. The molar masses in g/mol: table salt 58.44, Epsom salt 246.47, baking soda 84.01, dry washing soda 105.99, its crystals 286.14. Use $\Delta H = -C_p\,\Delta T/n$.
 3. **The least entropy.** Divide each $\Delta H$ by 298 K. By @eq:why-lab-bound, $\Delta S$ is larger than the result.
 
 | Powder | $\Delta H$ of the simulated set, kJ/mol | $\Delta H$ from the table, kJ/mol | $\Delta S$ is more than, J/(mol K) | Your $\Delta H$, kJ/mol |
@@ -87,7 +89,7 @@ The change of the temperature in three runs for each powder. **Simulated.** Put 
 | Washing soda, dry | −27.5 ± 0.4 | −28.3 | −92 | |
 | or its crystals | 63.5 ± 1.1 | 66.7 | 213 | |
 
-The third column holds for the strength of *your* solution [@wagman1968, parts 6 and 8]. It is worth a look. With much more water Epsom salt has 11.8 kJ/mol, and in your cup it has 17.0. In a strong solution the ions still feel each other, and ions with two charges feel each other most. A good cup can see this difference, as @fig:why-lab-enthalpy-compare shows.
+The third column holds for the strength of *your* solution [@wagman1968, parts 6 and 8]. With much more water Epsom salt has 11.8 kJ/mol, and in your cup it has 17.0. In a strong solution the ions still feel each other, and ions with two charges feel each other most. A good cup can see this difference, as @fig:why-lab-enthalpy-compare shows.
 
 ::: figure fig:why-lab-enthalpy-compare {fig=p2-04-lab-enthalpy-compare width=0.8}
 The enthalpy from the cup against the one from the table. On the line the two agree. The filled points take the table for the strength of the solution in the cup. The open circle is Epsom salt with the value for much water, and it misses the line. **Simulated**; the bars for one standard error are hardly larger than the points.
