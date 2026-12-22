@@ -9,7 +9,7 @@ A friend looks at the file of a spectrometer. It has two columns, "real" and "im
 
 He loses the sign of each frequency. Both columns are voltages that the instrument has read. They are the two shadows of one arrow, and the names are only names (@sec:wav-which-way). The number $\mathrm{i}$ says "a quarter turn", as in @fig:wav-ghost. Without the second column a line at $-422$ Hz cannot be told from one at $+422$ Hz.
 
-People once said similar things about negative numbers. You cannot hold $-3$ apples, but you can owe three. For $\mathrm{i}$ you need a plane where a line was enough before.
+With negative numbers you had the same trouble once. You cannot hold $-3$ apples, but you can owe three. For $\mathrm{i}$ you need a plane where a line was enough before.
 :::
 
 ::: figure fig:wav-ghost {fig=f1-10-imaginary-is-nothing width=1}
