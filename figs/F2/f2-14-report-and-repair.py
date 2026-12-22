@@ -5,16 +5,16 @@ from _f2_14 import BAD, GOOD, SPILL, STEEL, WATER, words
 from chb.figlib import FULL, figure
 
 FIELDS = [
-    (STEEL, ["What happened"], ["Tuesday, 3 p.m., room 12. A full bottle of acetone fell from the edge", "of the bench by the window and broke. Nobody was hurt."]),
+    (STEEL, ["What happened"], ["Tuesday, 3 p.m., room 12. A full bottle of acetone fell", "from the edge of the bench and broke. Nobody was hurt."]),
     (BAD, ["What could have", "happened"], ["Two metres further on a hot plate was switched on.", "With the window shut, the vapour could have caught fire."]),
-    (SPILL, ["Why it had", "looked normal"], ["Bottles stand at the edge every day, because the shelf is full of empty", "boxes. The same bottle was caught a week ago, and nobody told it."]),
-    (GOOD, ["What is repaired"], ["The boxes go to the cellar by Friday. The shelf is for bottles only.", "On Monday somebody looks."]),
-    (WATER, ["Who is told"], ["The group on Wednesday, the rooms next door, the safety office."]),
+    (SPILL, ["Why it had", "looked normal"], ["Bottles stand at the edge: the shelf is full of empty boxes.", "One was caught a week ago, and nobody was told."]),
+    (GOOD, ["What is repaired"], ["The boxes go to the cellar by Friday.", "The shelf is for bottles only. On Monday somebody looks."]),
+    (WATER, ["Who is told"], ["The group, the rooms next door, the safety office."]),
 ]
 
 
 @figure("f2-14-report-and-repair", size=(FULL, 2.7), kind="drawing",
-        alt="A page with five fields. What happened: a full bottle of acetone fell from the edge of the bench and broke, nobody was hurt. What could have happened: a hot plate two metres away was switched on. Why it had looked normal: bottles stand at the edge every day, because the shelf is full of empty boxes. What is repaired: the boxes go to the cellar by Friday, and on Monday somebody looks. Who is told: the group, the rooms next door, the safety office.")
+        alt="A page with five fields. What happened: a full bottle of acetone fell from the edge of the bench and broke, nobody was hurt. What could have happened: a hot plate two metres away was switched on. Why it had looked normal: bottles stand at the edge, because the shelf is full of empty boxes; one was caught a week ago, and nobody was told. What is repaired: the boxes go to the cellar by Friday, and on Monday somebody looks. Who is told: the group, the rooms next door, the safety office.")
 def report(c):
     c.view(0, 13.4, 0, 6.83)
     x0, x1, top, h = 0.15, 13.25, 6.7, 1.18
