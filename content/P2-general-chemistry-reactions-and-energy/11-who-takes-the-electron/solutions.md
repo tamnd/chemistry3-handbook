@@ -37,3 +37,10 @@ title: Solutions
 3. The areas are $2 \times 0.695$ and $2 \times 1.763$. Their sum, 4.916, spread over four electrons gives 1.229 V. This is the value of the rung of oxygen and water. Here the two steps are equally wide, so the result is the plain mean.
 4. Heat is not work. All the energy that leaves the cell is $-\Delta H$, and it may be more than $-\Delta G$. The work is at most $-\Delta G$. Each bit of work that is lost, for example inside the cell, comes out as more heat.
 :::
+
+::: answer chk:while-it-runs
+1. The quotient is $1.0/0.10^2 = 100$, with a square because two silver ions take part. So $E = 0.460 - 0.0296 \times 2 = 0.401$ V.
+2. No. You miss 0.90 V, and each factor of ten gives 0.0296 V. That makes 30 factors of ten, and a beaker with $10^{-30}$ mol/L has no zinc ion at all. Put two cells in a row.
+3. The ratio is 100 again, so the voltage is 59 mV, as in the example. Only the ratio counts. The strip in 0.10 mol/L gets heavier, because there the ions land.
+4. Yes, and in the same time as many zinc ions become atoms. At equilibrium both directions run at the same rate, as in Chapter 5. The wire sees only the difference, and that is zero.
+:::
