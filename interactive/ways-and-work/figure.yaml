@@ -1,0 +1,50 @@
+# F1, chapter 6. One mole of gas from 10 L to 20 L, at 25 °C at both ends. The still picture is figs/F1/f1-06-work-areas.py. The
+# dashed curve is way A, on which a bath keeps the gas at 25 °C.
+inputs:
+  - key: press
+    label: {en: "Pressure under which the gas grows", vi: "Áp suất khi khí nở ra"}
+    unit: "bar"
+    min: 1.24
+    max: 2.48
+    step: 0.04
+    start: 2.48
+  - key: go
+    label: {en: "How far on the way", vi: "Đã đi được bao xa"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: volume
+    label: {en: "Volume", vi: "Thể tích"}
+    unit: "L"
+    digits: 1
+  - key: kelvin
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    digits: 0
+  - key: work
+    label: {en: "Work that the gas has given", vi: "Công mà khí đã sinh ra"}
+    unit: "J"
+    digits: 0
+say:
+  locked:
+    en: "The piston is locked. The pressure and the temperature change, and the gas gives no work."
+    vi: "Pít-tông bị khoá. Áp suất và nhiệt độ thay đổi, còn khí không sinh công."
+  moves:
+    en: "The gas lifts the piston under a constant pressure. The green field grows with each litre."
+    vi: "Khí nâng pít-tông dưới áp suất không đổi. Vùng màu xanh lục lớn lên theo từng lít."
+  end:
+    en: "At the end the gas has 20 L and 298 K, whatever pressure you set. The work depends on the pressure."
+    vi: "Ở cuối đường, khí có 20 L và 298 K, dù bạn đặt áp suất nào. Công thì phụ thuộc vào áp suất."
+# By hand: the work is 100 J for each bar and litre, so 10 L under 2.00 bar give 2000 J. In the middle of the way the gas has 15 L.
+checks:
+  - in: {press: 2.48, go: 100}
+    out: {volume: 20, kelvin: 298.15, work: 2478.9570295567, say: end}
+  - in: {press: 1.24, go: 100}
+    out: {volume: 20, kelvin: 298.15, work: 1239.4785147784, say: end}
+  - in: {press: 2.0, go: 50}
+    out: {volume: 15, kelvin: 360.8170651348, work: 1000, say: moves}
+  - in: {press: 2.0, go: 25}
+    out: {volume: 10, kelvin: 240.5447100899, work: 0, say: locked}

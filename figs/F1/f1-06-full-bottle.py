@@ -2,21 +2,9 @@
 
 import math
 
-from _f1_06 import HOLD_V
+from _f1_06 import HOLD_V, bottle
 
 from chb.figlib import BACK, FULL, figure, tint
-
-WATER = "#8FB8D6"
-STEEL = "#8A9199"
-
-
-def bottle(c, x):
-    """A bottle with thick walls, cut open, and water up to the cap. Its middle is at x."""
-    out = [(-1.25, 0.0), (-1.25, 3.0), (-0.95, 3.6), (-0.52, 3.95), (-0.52, 4.7), (0.52, 4.7), (0.52, 3.95), (0.95, 3.6), (1.25, 3.0), (1.25, 0.0)]
-    into = [(-0.97, 0.28), (-0.97, 2.92), (-0.72, 3.4), (-0.28, 3.77), (-0.28, 4.7), (0.28, 4.7), (0.28, 3.77), (0.72, 3.4), (0.97, 2.92), (0.97, 0.28)]
-    c.polygon([(x + a, b) for a, b in out], fill=tint(STEEL, 0.35), color="ink", width=0.9, layer=BACK)
-    c.polygon([(x + a, b) for a, b in into], fill=tint(WATER, 0.4), color="ink", width=0.7)
-    c.polygon([(x - 0.68, 4.45), (x + 0.68, 4.45), (x + 0.68, 5.1), (x - 0.68, 5.1)], fill=STEEL, color="ink", width=0.9)
 
 
 def thermometer(c, x, y, celsius):
