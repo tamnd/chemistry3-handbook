@@ -1,0 +1,248 @@
+- id: magnesium
+  names:
+    en: magnesium
+    iupac: magnesium
+    vi: magnesium
+    vi_old: [magie]
+  formula: Mg
+  kind: metal
+  smiles: "[Mg]"
+  inchikey: FYYHWMGAXLPEAU-UHFFFAOYSA-N
+  cod: 9008506
+  cas: 7439-95-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5462224, chebi:25107, wikidata:Q660]
+  differs: {clp: "Annex VI has entries only for the powder and the turnings: 012-001-00-3 (pyrophoric) and 012-002-00-9."}
+- id: magnesium-carbonate
+  names:
+    en: magnesium carbonate
+    iupac: magnesium carbonate
+    vi: magnesium carbonate
+    vi_old: [magie cacbonat, magnesi carbonat]
+  formula: MgCO3
+  kind: ionic
+  smiles: "C(=O)([O-])[O-].[Mg+2]"
+  inchikey: ZLNQQNXFFQJAID-UHFFFAOYSA-L
+  cas: 546-93-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:11029, chebi:31793, wikidata:Q407931]
+- id: magnesium-chloride
+  names:
+    en: magnesium chloride
+    iupac: magnesium chloride
+    vi: magnesium chloride
+    vi_old: [magie clorua, magnesi chloride]
+  formula: MgCl2
+  kind: ionic
+  smiles: "[Mg+2].[Cl-].[Cl-]"
+  inchikey: TWRXJAOTZQYOKJ-UHFFFAOYSA-L
+  cas: 7786-30-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:5360315, chebi:6636, wikidata:Q265414]
+- id: magnesium-fluoride
+  names:
+    en: magnesium fluoride
+    iupac: magnesium fluoride
+    vi: magnesium fluoride
+    vi_old: [magie florua]
+  formula: MgF2
+  kind: ionic
+  smiles: "[F-].[F-].[Mg+2]"
+  inchikey: ORUIBWPALBXDOA-UHFFFAOYSA-L
+  cas: 7783-40-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24546, wikidata:Q411752]
+- id: magnesium-hydroxide
+  names:
+    en: magnesium hydroxide
+    iupac: magnesium hydroxide
+    vi: magnesium hydroxide
+    vi_old: [magie hydroxit]
+  formula: Mg(OH)2
+  kind: ionic
+  smiles: "[OH-].[OH-].[Mg+2]"
+  inchikey: VTHJTEIRLNZDEV-UHFFFAOYSA-L
+  cas: 1309-42-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:73981, chebi:6637, wikidata:Q407548]
+- id: magnesium-oxide
+  names:
+    en: magnesium oxide
+    iupac: magnesium oxide
+    vi: magnesium oxide
+    vi_old: [magie oxit, magnesi oxide]
+  formula: MgO
+  kind: ionic
+  smiles: "O=[Mg]"
+  inchikey: CPLXHLVBOLITMK-UHFFFAOYSA-N
+  cas: 1309-48-4
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:14792, chebi:31794, wikidata:Q214769]
+  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+- id: magnesium-sulfate
+  names:
+    en: magnesium sulfate
+    iupac: magnesium sulfate
+    vi: magnesium sulfate
+    vi_old: [magie sunfat, magnesi sulfat]
+  formula: MgSO4
+  kind: ionic
+  smiles: "[O-]S(=O)(=O)[O-].[Mg+2]"
+  inchikey: CSNNHWWHGAXBCP-UHFFFAOYSA-L
+  cas: 7487-88-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24083, chebi:32599, wikidata:Q288266]
+- id: magnesium-sulfate-heptahydrate
+  names:
+    en: magnesium sulfate heptahydrate
+    iupac: magnesium sulfate heptahydrate
+    common: [Epsom salt]
+    vi: magnesium sulfate heptahydrate
+    vi_old: [muối Epsom]
+  formula: MgSO4.7H2O
+  kind: ionic
+  smiles: "O.O.O.O.O.O.O.[O-]S(=O)(=O)[O-].[Mg+2]"
+  inchikey: WRUGWIBCXHJTDG-UHFFFAOYSA-L
+  cas: 10034-99-8
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: pharmacy
+  home: P2
+  sources: [pubchem:24843, chebi:31795, wikidata:Q15628528]
+- id: malic-acid
+  names:
+    en: malic acid
+    iupac: (2S)-2-hydroxybutanedioic acid
+    vi: malic acid
+    vi_old: [axit malic]
+  formula: C4H6O5
+  kind: molecular
+  smiles: "C([C@@H](C(=O)O)O)C(=O)O"
+  inchikey: BJEPYKJPYRNKOW-REOHCLBHSA-N
+  cas: 97-67-6
+  molar_mass: computed
+  state: solid
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:222656, chebi:30797, wikidata:Q27104150]
+- id: manganese-dioxide
+  names:
+    en: manganese dioxide
+    iupac: manganese(IV) oxide
+    vi: manganese dioxide
+    vi_old: [mangan đioxit, mangan(IV) oxit, mangan dioxide]
+  formula: MnO2
+  kind: ionic
+  smiles: "O=[Mn]=O"
+  inchikey: NUJOXMJBOLGQSY-UHFFFAOYSA-N
+  cas: 1313-13-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 025-001-00-3, signal: warning, pictograms: [GHS07], statements: [H302, H332], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:14801, chebi:136511, wikidata:Q407674]
+  differs: {opsin: "OPSIN reads the ions, and the record has the bonds that PubChem and Wikidata draw. The substance is the same."}
+- id: mercury
+  names:
+    en: mercury
+    iupac: mercury
+    common: [quicksilver]
+    vi: thuỷ ngân
+    vi_old: [thủy ngân]
+  formula: Hg
+  kind: metal
+  smiles: "[Hg]"
+  inchikey: QSHDDOUJBYECFT-UHFFFAOYSA-N
+  cod: 1541226
+  cas: 7439-97-6
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 080-001-00-0, signal: danger, pictograms: [GHS06, GHS08, GHS09], statements: [H330, H360D, H372, H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23931, chebi:16170, wikidata:Q925]
+  note: "The crystal structure is that of the solid, far below room temperature."
+- id: methane
+  names:
+    en: methane
+    iupac: methane
+    vi: methane
+    vi_old: [metan]
+  formula: CH4
+  kind: molecular
+  smiles: "C"
+  inchikey: VNWKTOKETHGBQD-UHFFFAOYSA-N
+  cas: 74-82-8
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 601-001-00-4, signal: danger, pictograms: [GHS02, GHS04], statements: [H220], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:297, chebi:16183, wikidata:Q37129]
+- id: methanol
+  names:
+    en: methanol
+    iupac: methanol
+    common: [methyl alcohol]
+    vi: methanol
+    vi_old: [metanol]
+  formula: CH3OH
+  kind: molecular
+  smiles: "CO"
+  inchikey: OKKJLVBELUTLKV-UHFFFAOYSA-N
+  cas: 67-56-1
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 603-001-00-X, signal: danger, pictograms: [GHS02, GHS06, GHS08], statements: [H225, H301, H311, H331, H370], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:887, chebi:17790, wikidata:Q14982]
+- id: methylamine
+  names:
+    en: methanamine
+    iupac: methanamine
+    common: [methylamine]
+    vi: methanamine
+    vi_old: [metylamin]
+  formula: CH3NH2
+  kind: molecular
+  smiles: "CN"
+  inchikey: BAVYZALUXZFZLV-UHFFFAOYSA-N
+  cas: 74-89-5
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 612-001-00-9, signal: danger, pictograms: [GHS02, GHS04, GHS05, GHS07], statements: [H220, H315, H318, H332, H335], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:6329, chebi:16830, wikidata:Q409304]

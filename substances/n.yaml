@@ -1,0 +1,171 @@
+- id: naphthalene
+  names:
+    en: naphthalene
+    iupac: naphthalene
+    vi: naphthalene
+    vi_old: [naphtalen]
+  formula: C10H8
+  kind: molecular
+  smiles: "C1=CC=C2C=CC=CC2=C1"
+  inchikey: UFWIBTONFRDIAS-UHFFFAOYSA-N
+  cas: 91-20-3
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 601-052-00-2, signal: warning, pictograms: [GHS07, GHS08, GHS09], statements: [H302, H351, H410], looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:931, chebi:16482, wikidata:Q179724]
+- id: neon
+  names:
+    en: neon
+    iupac: neon
+    vi: neon
+  formula: Ne
+  kind: molecular
+  smiles: "[Ne]"
+  inchikey: GKAOGPIIYCISHV-UHFFFAOYSA-N
+  cas: 7440-01-9
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:23935, chebi:49993, wikidata:Q654]
+- id: nickel
+  names:
+    en: nickel
+    iupac: nickel
+    vi: nickel
+    vi_old: [niken]
+  formula: Ni
+  kind: metal
+  smiles: "[Ni]"
+  inchikey: PXHVJJICTQNCMI-UHFFFAOYSA-N
+  cod: 9008476
+  cas: 7440-02-0
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 028-002-00-7, signal: danger, pictograms: [GHS07, GHS08], statements: [H317, H351, H372], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:935, chebi:28112, wikidata:Q744]
+  note: "The entry is for the metal. The powder has 028-002-01-4, with H412 too."
+- id: nickel-ii-chloride
+  names:
+    en: nickel(II) chloride
+    iupac: nickel(II) chloride
+    vi: nickel(II) chloride
+    vi_old: [niken(II) clorua]
+  formula: NiCl2
+  kind: ionic
+  smiles: "Cl[Ni]Cl"
+  inchikey: QMMRZOWCJAIUJA-UHFFFAOYSA-L
+  cas: 7718-54-9
+  molar_mass: computed
+  state: solid
+  ghs: {clp: 028-011-00-6, signal: danger, pictograms: [GHS06, GHS08, GHS09], statements: [H301, H315, H317, H331, H334, H341, H350i, H360D, H372, H410], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:24385, chebi:34887, wikidata:Q29397]
+- id: nitrate
+  names:
+    en: nitrate
+    iupac: nitrate
+    vi: ion nitrate
+    vi_old: [nitrat]
+  formula: NO3^-
+  kind: ion
+  smiles: "[N+](=O)([O-])[O-]"
+  inchikey: NHNBFGGVMKEFGY-UHFFFAOYSA-N
+  cas: 14797-55-8
+  molar_mass: computed
+  state: aqueous
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:943, chebi:17632, wikidata:Q182168]
+- id: nitric-acid
+  names:
+    en: nitric acid
+    iupac: nitric acid
+    vi: nitric acid
+    vi_old: [axit nitric]
+  formula: HNO3
+  kind: molecular
+  smiles: "[N+](=O)(O)[O-]"
+  inchikey: GRYLNZFGIOXLOG-UHFFFAOYSA-N
+  cas: 7697-37-2
+  molar_mass: computed
+  state: liquid
+  ghs: {clp: 007-004-00-1, signal: danger, pictograms: [GHS03, GHS05, GHS06], statements: [H272, H314, H330, EUH071], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:944, chebi:48107, wikidata:Q83320]
+  note: The entry is for more than 70 percent. The weaker acid has 007-030-00-3.
+- id: nitrogen
+  names:
+    en: nitrogen
+    iupac: dinitrogen
+    vi: nitơ
+  formula: N2
+  kind: molecular
+  smiles: "N#N"
+  inchikey: IJGRMHOSHXDMSA-UHFFFAOYSA-N
+  cas: 7727-37-9
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:947, chebi:17997, wikidata:Q2370426]
+- id: nitrogen-dioxide
+  names:
+    en: nitrogen dioxide
+    iupac: nitrogen dioxide
+    vi: nitrogen dioxide
+    vi_old: [nitơ đioxit]
+  formula: NO2
+  kind: molecular
+  smiles: "N(=O)[O]"
+  inchikey: JCXJVPUVTGWSNB-UHFFFAOYSA-N
+  cas: 10102-44-0
+  molar_mass: computed
+  state: gas
+  ghs: {clp: 007-002-00-0, signal: danger, pictograms: [GHS03, GHS04, GHS05, GHS06], statements: [H270, H314, H330], looked: 2026-12-22}
+  kit: none
+  home: P2
+  sources: [pubchem:3032552, chebi:33101, wikidata:Q207895]
+- id: nitrogen-monoxide
+  names:
+    en: nitrogen monoxide
+    iupac: nitrogen monoxide
+    common: [nitric oxide]
+    vi: nitrogen monoxide
+    vi_old: [nitơ monoxit]
+  formula: "NO"
+  kind: molecular
+  smiles: "[N]=O"
+  inchikey: MWUXSHHQAYIFBG-UHFFFAOYSA-N
+  cas: 10102-43-9
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:145068, chebi:16480, wikidata:Q207843]
+- id: nitrogen-trifluoride
+  names:
+    en: nitrogen trifluoride
+    iupac: nitrogen trifluoride
+    vi: nitrogen trifluoride
+  formula: NF3
+  kind: molecular
+  smiles: "N(F)(F)F"
+  inchikey: GVGCUCJTUSOZKP-UHFFFAOYSA-N
+  cas: 7783-54-2
+  molar_mass: computed
+  state: gas
+  ghs: {clp: none, looked: 2026-12-22}
+  kit: none
+  home: P1
+  sources: [pubchem:24553, chebi:30231, wikidata:Q413835]
