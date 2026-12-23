@@ -3,7 +3,7 @@
 chbFigure("snack-planner", (function () {
   var W = 440, H = 225, X0 = 40, X1 = 424, Y0 = 180, Y1 = 34, END = 300, RED = "#BE123C", INK = "#5A6470";
   var BELOW = 12 - 7 * (1 - Math.sqrt(1 - 1.5 / 1.9));
-  var WORDS = { en: ["hours after the first sweet", "pH in the film"], vi: ["số giờ sau viên kẹo đầu tiên", "pH trong mảng bám"] };
+  var WORDS = { en: ["hours after the first sweet", "pH in the film"], vi: ["số giờ sau viên kẹo đầu tiên", "pH trong lớp màng"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   function dip(t) {

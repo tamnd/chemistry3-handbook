@@ -6,12 +6,12 @@ from chb.figlib import FULL, figure
 
 HOME = ((("ask", "sample"), ((1, "question and sample"),)), (("prepare", "separate"), ((2, "solution and neighbours"),)),
         (("measure",), ((5, "acid"), (7, "metals"), (8, "redox"), (9, "solids"), (10, "colour"), (12, "electrodes"))),
-        (("compare",), ((3, "standards"), (4, "species"), (6, "activity"), (11, "calibration"), (13, "budget"))), (("tell",), ((14, "quality"),)))
+        (("compare",), ((3, "standards"), (4, "species"), (6, "activity"), (11, "calibration"))), (("tell",), ((13, "budget"), (14, "quality"))))
 assert sorted(n for _, v in HOME for n, _ in v) == list(range(1, 15))
 
 
 @figure("a1-14-map-of-the-volume", size=(FULL, 2.5), aspect="auto", kind="drawing",
-        alt="The strip of the seven verbs. Below ask and sample is Chapter 1, below prepare and separate 2, below measure 5, 7, 8, 9, 10 and 12, below compare 3, 4, 6, 11 and 13, below tell 14. An arrow above the strip goes "
+        alt="The strip of the seven verbs. Below ask and sample is Chapter 1, below prepare and separate 2, below measure 5, 7, 8, 9, 10 and 12, below compare 3, 4, 6 and 11, below tell 13 and 14. An arrow above the strip goes "
             "from tell back to ask with the words: and after the rain?")
 def atlas(c):
     page(c, FULL, 2.5)

@@ -1,0 +1,5 @@
+"$\\text{beans in one draw}$": "$\\text{số hạt mỗi lần lấy}$"
+"$\\text{mean mass of a bean}\\;(\\mathrm{mg})$": "$\\text{khối lượng trung bình một hạt}\\;(\\mathrm{mg})$"
+"computed: 118 mg": "tính được: 118 mg"
+"simulated": "mô phỏng"
+"A simulated run. Along the bottom the number of beans in a draw, 5, 10, 20 and 40; upward the mean mass from 60 to 160 mg. A dashed line stands at 118 mg. The three dots for 5 beans lie at 86, 90 and 140. The others lie nearer to the line, but one dot for 40 beans lies at 102.": "Một lần chạy mô phỏng. Trục dưới là số hạt đậu mỗi lần lấy, 5, 10, 20 và 40; trục đứng là khối lượng trung bình từ 60 đến 160 mg. Một vạch đứt nằm ở 118 mg. Ba chấm của 5 hạt nằm ở 86, 90 và 140. Các chấm khác nằm gần vạch hơn, nhưng một chấm của 40 hạt nằm ở 102."
