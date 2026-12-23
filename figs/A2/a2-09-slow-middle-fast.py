@@ -8,7 +8,7 @@ assert round(math.pi * 60 / math.sqrt(2)) == 133
 
 @figure("a2-09-slow-middle-fast", size=(FULL, 3.5), aspect="auto", kind="graph",
         alt="Five curves above each other. At 5 jumps a second two sharp lines stand 60 Hz apart. At 40 they are broad and closer together. At 133 there is one flat "
-            "hill. At 1000 there is one line in the middle, still broad, and at 20 000 one sharp line in the middle.")
+            "hill. At 1000 there is one line in the middle, still broad, and at 20,000 one sharp line in the middle.")
 def five(c):
     page(c, FULL, 3.5)
     x0, x1, span = 3.0, 10.6, 75
@@ -20,7 +20,7 @@ def five(c):
         c.segment((x0, y), (x1, y), color="ink", width=0.5)
         melted(c, (x0, x1, y, y + 1.25), 60, k, 1.0, span)
         c.text((0.2, y + 0.5), STRUT + words, pos="right", gap=0)
-        c.text((x1 + 0.3, y + 0.5), STRUT + (f"{k} per second" if k < 9999 else r"20\,000 per second"), pos="right", gap=0)
+        c.text((x1 + 0.3, y + 0.5), STRUT + (f"{k} per second" if k < 9999 else "20,000 per second"), pos="right", gap=0)
     y = 1.05
     for hz in (60, 30, 0, -30, -60):
         x = x0 + (span - hz) / (2 * span) * (x1 - x0)
