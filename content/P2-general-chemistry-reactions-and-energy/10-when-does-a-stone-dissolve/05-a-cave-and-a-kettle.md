@@ -79,7 +79,7 @@ The error always goes that way. The simple model lets each ion feel no other, an
 ## Eight times the gas, twice the stone {#sec:sto-cube}
 
 A table of guesses gives a number and hides the pattern. Look at the drop at pH 7.26 again. Nearly all of the plus is calcium, and nearly all of the minus is hydrogencarbonate. So $[\ce{HCO3-}] = 2[\ce{Ca^2+}]$, as @rxn:sto-cave says. Its constant is
-$$ K = \frac{[\ce{Ca^2+}]\,[\ce{HCO3-}]^2}{p} = \frac{K_\mathrm{sp}\,K_\mathrm{a1}\,K_\mathrm{H}}{K_\mathrm{a2}} = 10^{-5.97} = 1.07 \times 10^{-6}. $$
+$$ K = \frac{[\ce{Ca^2+}]\,[\ce{HCO3-}]^2}{p} = \frac{K_\mathrm{sp}\,K_\mathrm{a1}\,K_\mathrm{H}}{K_\mathrm{a2}} = 10^{-\qty{5.97}{}} = \qty{1.07}{} \times 10^{-6}. $$
 One ion and twice another, squared: this is the count of calcium fluoride once more. It gives
 $$ [\ce{Ca^2+}] = \sqrt[3]{\frac{K p}{4}}. $$ {#eq:sto-cube}
 For $p = 0.010$ the root is $1.39 \times 10^{-3}$, the same as from the table.

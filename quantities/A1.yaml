@@ -1,0 +1,94 @@
+# A1 Quantitative Analysis (quantities/README.md)
+#
+# A1 takes the letters of P2 and F3. The entries here are the signs that are new in A1 or that have another meaning than in P2 and F3. A calibration line and a detection limit have the dimension of the signal and of the concentration of their page, so Chapter 11 adds them with the units that it uses. The slope of an electrode comes with Chapter 12. The writer of a chapter adds its own.
+
+- symbol: N
+  name: number of readings, grains or beans
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: p
+  name: share of the pieces that are of one sort
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
+- symbol: s_\mathrm{samp}
+  name: scatter of the sampling
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: s_\mathrm{meth}
+  name: scatter of the method
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: s
+  name: relative scatter of a result
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: A1
+- symbol: K_\mathrm{s}
+  name: sampling constant
+  dim: M
+  unit: kg
+  home: A1/01-the-question-before-the-balance
+- symbol: R
+  name: relative scatter of the sampling
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
+- symbol: R
+  name: recovery
+  dim: 1
+  unit: 1
+  home: A1/02-from-the-sample-to-the-clear-solution
+- symbol: \alpha
+  name: share of one form of a substance
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: \bar z
+  name: mean charge given up by one molecule
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: A1
+- symbol: I
+  name: ionic strength
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1
+- symbol: \gamma
+  name: activity coefficient
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: a
+  name: activity
+  dim: 1
+  unit: 1
+  home: A1
+- symbol: 'K'''
+  name: conditional constant
+  dim: 1
+  unit: 1
+  home: A1/07-complexes-and-hard-water
+- symbol: G
+  name: gravimetric factor
+  dim: 1
+  unit: 1
+  home: A1/09-precipitates-and-gravimetry
+- symbol: T
+  name: transmittance
+  dim: 1
+  unit: 1
+  home: A1/10-colour-and-concentration

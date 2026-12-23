@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.87pt" height="140.47pt" viewBox="0 0 345.87 140.47">
 <!-- figure e1-06-copper-with-a-lining from figs/E1/e1-06-copper-with-a-lining.py, function copper; fig:pan-copper -->
-<metadata id="m3-figure">{"name": "e1-06-copper-with-a-lining", "source": "figs/E1/e1-06-copper-with-a-lining.py", "function": "copper", "labels": ["fig:pan-copper"], "sha256": "98078ccd489462d489f3515acd82814205bd0fb33db2b182e1bb6081f5d1dba3", "kind": "drawing", "alt": "The floor and the walls of a copper pan, cut open. The copper is thick and brown. A thin grey lining covers it on the inside, and red sauce lies on the lining. Two flames burn below, and arrows show the heat that runs sideways in the copper."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-copper-with-a-lining", "source": "figs/E1/e1-06-copper-with-a-lining.py", "function": "copper", "labels": ["fig:pan-copper"], "sha256": "1d554db64f0ec22fcaf56a92bdcf18dc75d59bc012b38e577ef13b208184d608", "kind": "drawing", "alt": "The floor and the walls of a copper pan, cut open. The copper is thick and brown. A thin grey lining covers it on the inside, and red sauce lies on the lining. Two flames burn below, and arrows show the heat that runs sideways in the copper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

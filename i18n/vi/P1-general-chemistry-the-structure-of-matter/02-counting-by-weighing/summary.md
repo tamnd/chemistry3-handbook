@@ -21,7 +21,7 @@ Ba cách đếm những thứ bạn không nhìn thấy. Trên: muối, theo kh�
 - *Chất khí.* Ở cùng nhiệt độ và áp suất, những thể tích bằng nhau có số phân tử bằng nhau. Một mol chiếm 24,79 L ở 25 °C và \qty{1}{bar}.
 - *Electron.* Dòng điện nhân thời gian là điện tích, và điện tích chia cho $e$ là số electron. Hai electron làm ra một phân tử hydrogen. Vậy một viên pin và một cái ống đo được số hạt trong một mol, chính xác đến chừng 3 phần trăm.
 - *Tinh thể.* Một ô mạng silicon có tám nguyên tử. Cạnh ô mạng và khối lượng riêng cho số hạt trong một mol, và những phép đo tốt nhất cho đến tám chữ số.
-- *Sai số.* Cho mỗi số đọc một sai số, tìm xem nó làm kết quả xê dịch bao nhiêu, rồi cộng các bình phương. Phần lớn nhất cho biết bạn nên bỏ công vào đâu.
+- *Sai số.* Cho mỗi số đo một sai số, tìm xem nó làm kết quả xê dịch bao nhiêu, rồi cộng các bình phương. Phần lớn nhất cho biết bạn nên bỏ công vào đâu.
 - *Năm 2019.* Số hạt trong một mol bây giờ được ấn định bằng một thoả thuận. Thứ phải đo là khối lượng của một nguyên tử tính bằng gam.
 
 ## Các công thức và giới hạn của chúng

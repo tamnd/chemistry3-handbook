@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.12.
+These checks are in chb 0.1.13.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -46,6 +46,8 @@ These are not in `chb` yet. The check of the data folders is a script of this re
 | Atoms in figures | A figure of a reaction that loses atoms | v0.3.0 |
 | The figure bar | A chapter or a page under the bar of its level ([writing.md](writing.md), section 10): a warning until the volume is released, then a fault | v0.3.0 |
 | Data | A data folder without its script, checksums, licence or citation; an extract over 2 MB; two typings that differ; a `fetch.py --check` that fails | in CI |
+
+GitHub does not check a pull request or a push. The writer runs the checks of the changed volume on a computer before the merge and writes the commit and the result in the pull request. The release of the day runs the full check once.
 
 `scripts/ci.sh` is the script that CI runs: the roadmap checks, the dash check, the Go tests, and `chb check` and `chb check --lang vi --no-web` with the version that `EDITION` pins. In a pull request `chb check` has the option `--changed-since`: a fault that main has too, in a volume that the pull request does not change, is printed as "already on main" and does not make the pull request red. On main and before a release every fault counts. The figures and the books build on a server (D21).
 

@@ -1,0 +1,13 @@
+id: butyloxonium
+name: the oxonium ion of butan-1-ol
+formula: C4H11O
+charge: 1
+smiles: "CCCC[OH2+]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.2]
+    - [-0.866, 0.3]
+    - [0, -0.2]
+    - [0.866, 0.3]
+    - [1.732, -0.2]

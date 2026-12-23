@@ -24,11 +24,11 @@ Cisplatin có trước khi người ta biết dùng nó. Năm 1844, Michele Peyr
 
 Bạn đã gặp ngoặc vuông trên một gói muối ăn, trên một lọ thực phẩm, trong bệnh viện và trong một chất màu. Người dược sĩ cần thấy chữ *cis* trên hộp thuốc. Người làm nhãn thực phẩm thì giấu ngoặc vuông sau E 536 hoặc E385. Nếu muốn xem một phức chất với mọi cái tên của nó, hãy tìm *cisplatin* trong PubChem [@pubchem2026]. Trang ấy liệt kê hàng chục tên cho một chất, có tên cũ và tên mới, và bây giờ bạn đọc được nhiều tên trong số đó. Sau đó hãy tìm dạng trans, và so sánh những từ đầu tiên.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Vì sao muối này màu cam mà muối bên cạnh lại màu tía? Vì sao có những phức chất bị nam châm hút? Kim loại giữ các phối tử của nó chặt đến đâu? Tập I2 trả lời những câu hỏi ấy. Ảnh trong gương mà bạn gặp ở $\ce{[MA2B2C2]}$ sẽ trở lại trong Chương 11. Ở đó, carbon với bốn láng giềng làm được điều mà cobalt làm với sáu. Tập F7 lấy chính các phép xoay và phép soi gương của chương này làm chủ đề. Hai phức chất platinum trở lại trong Chương 12, nơi một dòng chữ cái phải phân biệt được chúng.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Cuốn sách mở của Flowers và các tác giả khác có một chương về các kim loại chuyển tiếp, ở đó nói về phức chất cùng với tên, các dạng và màu của chúng [@flowers2019]. *Chemical Principles* của Atkins, Jones và Laverman cũng nói về những điều ấy trong phần về khối d [@atkins2016]. Chúng tôi không lấy bài tập nào từ hai cuốn này. Bài giảng Nobel của Werner đọc được miễn phí bằng tiếng Anh [@nobel1913]. Sau chương này, bạn theo dõi được một phần lớn bài giảng ấy, và các hình vẽ trong đó trông giống hình trong sách này.
 

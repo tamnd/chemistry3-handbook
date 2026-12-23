@@ -1,0 +1,171 @@
+# The notation of shelf A, Analytical chemistry and measurement (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. A1 is the first volume of the shelf. It takes the letters of P2 and F3, and only the new signs stand here (docs/plan/volumes/A1.md, Section 1). Later volumes add their own below.
+
+conventions:
+  - "One analysis has seven verbs: ask, sample, prepare, separate, measure, compare, tell. The strip with the seven fields stands at the top of each chapter of A1, with the field of the chapter in colour (figs/A1/_a1.py)."
+  - "The equivalence point is a property of the reaction and nobody sees it. The end point is what somebody sees. No page uses one word for the other."
+  - "The sign ± gives one standard uncertainty, as in F3. A value of a certificate has its expanded uncertainty U and its coverage factor k in words."
+  - "A page that uses a constant at another ionic strength or temperature than its table says so. The shared constants of A1 are in figs/A1/_a1_numbers.py."
+  - "A strong acid gives all its protons to water. A solution with much in it is called concentrated and never strong."
+  - "The analyte is blue, the titrant orange, the product green, the indicator violet and the matrix grey, on every page of A1. A letter or a pattern repeats each colour. Where the real colour is the message, the caption says that the colours are real."
+  - "An invented number has the word invented beside it, in the text, in the table and in the caption. A real reading has a source."
+  - "A supervised page has no amounts, no times, no temperatures and no steps."
+  - "The letter I is the ionic strength, and no page of A1 with an ionic strength uses an electric current."
+  - "The absorbance is A, so the calibration line is y = b_0 + b_1 x. F3 writes the same line as A + Bx."
+
+symbols:
+  # A1 Quantitative Analysis
+  - latex: N
+    macro: ""
+    meaning: "number of readings, grains or beans"
+    concept: ""
+    volume: A1/01-the-question-before-the-balance
+    local: true
+  - latex: 's_\mathrm{samp}'
+    macro: ""
+    meaning: "scatter that comes from the sampling, as a standard deviation"
+    concept: sampling-error
+    volume: A1
+    local: false
+  - latex: 's_\mathrm{meth}'
+    macro: ""
+    meaning: "scatter that comes from the method, as a standard deviation"
+    concept: ""
+    volume: A1
+    local: false
+  - latex: 'K_\mathrm{s}'
+    macro: ""
+    meaning: "sampling constant, the mass of a portion for a relative scatter of 1 percent"
+    concept: sampling-constant
+    volume: A1/01-the-question-before-the-balance
+    local: true
+  - latex: R
+    macro: ""
+    meaning: "relative scatter of the sampling, in percent"
+    concept: sampling-error
+    volume: A1/01-the-question-before-the-balance
+    local: true
+  - latex: R
+    macro: ""
+    meaning: "recovery"
+    concept: recovery
+    volume: A1/02-from-the-sample-to-the-clear-solution
+    local: true
+  - latex: 'c_\mathrm{T}'
+    macro: ""
+    meaning: "total concentration of all forms of a substance"
+    concept: speciation
+    volume: A1
+    local: false
+  - latex: \alpha_i
+    macro: ""
+    meaning: "share of the form of an acid that has lost i protons"
+    concept: speciation
+    volume: A1
+    local: false
+  - latex: '\bar{z}'
+    macro: ""
+    meaning: "mean charge that a molecule of an acid has given up"
+    concept: mean-charge
+    volume: A1
+    local: false
+  - latex: 'V_\mathrm{e}'
+    macro: ""
+    meaning: "volume of titrant at the equivalence point"
+    concept: equivalence-point
+    volume: A1
+    local: false
+  - latex: I
+    macro: ""
+    meaning: "ionic strength, in mol/L"
+    concept: ionic-strength
+    volume: A1
+    local: false
+  - latex: \gamma
+    macro: ""
+    meaning: "activity coefficient of an ion"
+    concept: activity-coefficient
+    volume: A1
+    local: false
+  - latex: \gamma_\pm
+    macro: ""
+    meaning: "mean activity coefficient of a salt"
+    concept: mean-activity-coefficient
+    volume: A1
+    local: false
+  - latex: a
+    macro: ""
+    meaning: "activity"
+    concept: activity
+    volume: A1
+    local: false
+  - latex: 'K'''
+    macro: ""
+    meaning: "conditional constant, valid for the pH and the partners that the page names"
+    concept: conditional-constant
+    volume: A1/07-complexes-and-hard-water
+    local: true
+  - latex: '\mathrm{pM}'
+    macro: ""
+    meaning: "minus the decimal logarithm of the concentration of the free metal ion"
+    concept: edta
+    volume: A1
+    local: false
+  - latex: 'E^{\circ\prime}'
+    macro: ""
+    meaning: "formal potential, in the medium that the page names"
+    concept: formal-potential
+    volume: A1
+    local: false
+  - latex: G
+    macro: ""
+    meaning: "gravimetric factor, the grams of analyte in one gram of the weighed form"
+    concept: gravimetric-factor
+    volume: A1/09-precipitates-and-gravimetry
+    local: true
+  - latex: T
+    macro: ""
+    meaning: "transmittance"
+    concept: transmittance
+    volume: A1/10-colour-and-concentration
+    local: true
+  - latex: b_0
+    macro: ""
+    meaning: "signal of the calibration line at zero concentration"
+    concept: calibration-line
+    volume: A1
+    local: false
+  - latex: b_1
+    macro: ""
+    meaning: "slope of the calibration line"
+    concept: calibration-line
+    volume: A1
+    local: false
+  - latex: 'x_\mathrm{LOD}'
+    macro: ""
+    meaning: "detection limit"
+    concept: detection-limit
+    volume: A1/11-calibration
+    local: true
+  - latex: 'x_\mathrm{LOQ}'
+    macro: ""
+    meaning: "limit of quantification"
+    concept: detection-limit
+    volume: A1/11-calibration
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "slope of an electrode, in mV for one unit of pH or pM"
+    concept: ""
+    volume: A1/12-electrodes-in-use
+    local: true

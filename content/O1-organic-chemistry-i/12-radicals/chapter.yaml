@@ -1,0 +1,30 @@
+title: Radicals
+budget: 44
+concepts: [homolysis, radical, chain-reaction]
+figures:
+  - o1-12-opening-two-bands
+  - o1-12-three-views-crack
+  - o1-12-even-and-uneven
+  - o1-12-bond-energy-map
+  - o1-12-ch-energies
+  - o1-12-weakest-bond-finder
+  - o1-12-gomberg-1900
+  - o1-12-crowd-keeps-it-alive
+  - o1-12-check-weakest-bond
+  - o1-12-light-splits-chlorine
+  - o1-12-chain-as-a-wheel
+  - o1-12-turn-the-wheel
+  - o1-12-three-ways-to-end
+  - o1-12-account-of-a-turn
+  - o1-12-four-chlorines-in-turn
+  - o1-12-check-which-kind-of-step
+  - o1-12-inside-and-outside
+  - o1-12-chance-chlorine-bromine
+  - o1-12-share-from-hydrogens
+  - o1-12-early-chlorine-late-bromine
+  - o1-12-radical-lies-lower
+  - o1-12-a-printed-exchange
+  - o1-12-check-main-bromide
+sims: []
+data: [O1/halogen-shares, O1/halogen-heats]
+sources: [godfrey2017, wikipediarubber2026, blanksby2003, wikipediatrityl2026, gomberg1900, reusch2023, malik2026, liu2021, openstaxhalogenation2024, clark2024, morsch2019, potsdamradicals2026, njchlorine2015, njbromine2017, wikipediachloromethane2026]

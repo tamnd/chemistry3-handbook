@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-09-n-is-a-place from figs/F4/f4-09-n-is-a-place.py, function n_is_a_place; fig:grp-n-place -->
-<metadata id="m3-figure">{"name": "f4-09-n-is-a-place", "source": "figs/F4/f4-09-n-is-a-place.py", "function": "n_is_a_place", "labels": ["fig:grp-n-place"], "sha256": "99ee47d399f1eee0e87a3e7e0ab978077523b7d8488b62bb10952ed7a2972c40", "kind": "drawing", "alt": "Two amides of the formula C4H9NO. In N-methylpropanamide a dashed circle marks the CH3 at the nitrogen. In 2-methylpropanamide a dashed circle marks a CH3 at carbon 2 of the chain, and the nitrogen has two hydrogens."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-n-is-a-place", "source": "figs/F4/f4-09-n-is-a-place.py", "function": "n_is_a_place", "labels": ["fig:grp-n-place"], "sha256": "b9f6e7a5d911167902f50c63581a03539b3e98b4e685b1e5d06b825b9108194b", "kind": "drawing", "alt": "Two amides of the formula C4H9NO. In N-methylpropanamide a dashed circle marks the CH3 at the nitrogen. In 2-methylpropanamide a dashed circle marks a CH3 at carbon 2 of the chain, and the nitrogen has two hydrogens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

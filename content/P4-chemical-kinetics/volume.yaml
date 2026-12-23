@@ -1,0 +1,32 @@
+code: P4
+title: Chemical Kinetics
+description: >-
+  A tablet fizzes in a cup on a kitchen scale, and the number falls. This is a rate, and the scale hides the first half minute of it. From this cup the volume goes to a table of 1907 in which the product of a reaction is its own brake, and to a colour that comes and goes every six seconds while nobody touches the glass. You learn to take a sheet of numbers against time and to find in it the steps that molecules take: how sure a constant is, why warm is fast, how a substance that nobody sees leaves its mark, how often molecules meet, and what the fastest reaction in water is. And you learn the hard lesson of the subject: numbers can end a story, but they never prove one. In the last chapter you go back to a clock in your kitchen and decide between two published answers with an experiment that you planned.
+slug: chemical-kinetics
+level: undergraduate
+year: 2
+budget: 400
+prerequisites: [P2, F1]
+math3: [N4]
+phys3: []
+cas: [67]
+units: SI
+lean_lib: P4
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-what-is-a-rate
+  - 02-the-shape-of-a-fading-line
+  - 03-honest-fits
+  - 04-one-step-or-many
+  - 05-why-warm-is-fast
+  - 06-the-ingredient-that-you-never-see
+  - 07-counting-collisions
+  - 08-over-the-pass
+  - 09-a-molecule-alone
+  - 10-chains
+  - 11-helpers
+  - 12-in-a-crowd
+  - 13-faster-than-mixing
+  - 14-back-and-forth
+  - 15-the-clock-again

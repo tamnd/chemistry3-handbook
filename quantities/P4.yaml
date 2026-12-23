@@ -1,0 +1,164 @@
+# P4 Chemical Kinetics (quantities/README.md)
+#
+# The letters of P2 hold here too: c, r, n, k, k', E_a, A and t_{1/2}. In P4 the figure of a rate constant is the number of the step, so k_1 and k_2 stand here again. A step in which two partners meet has the dimension of a second-order constant, and the chapter that needs it adds its own row. The concentrations x and y of Chapter 14 have no unit. The writer of a chapter adds its own.
+
+- symbol: S
+  name: signal of an instrument
+  dim: 1
+  unit: 1
+  home: P4/01-what-is-a-rate
+- symbol: r_0
+  name: initial rate
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P4
+- symbol: \tau
+  name: time after which the distance from the end has fallen to 1/e
+  dim: T
+  unit: s
+  home: P4
+- symbol: k_1
+  name: rate constant of step 1, first order
+  dim: T^-1
+  unit: s^-1
+  home: P4
+- symbol: k_{-1}
+  name: rate constant of the way back of step 1, first order
+  dim: T^-1
+  unit: s^-1
+  home: P4
+- symbol: k_2
+  name: rate constant of step 2, first order
+  dim: T^-1
+  unit: s^-1
+  home: P4
+- symbol: E_0
+  name: lowest molar energy that is enough
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P4
+- symbol: z
+  name: meetings of one molecule in a unit of time
+  dim: T^-1
+  unit: s^-1
+  home: P4/07-counting-collisions
+- symbol: Z
+  name: meetings of all molecules in a volume and a unit of time
+  dim: L^-3 T^-1
+  unit: m^-3 s^-1
+  home: P4/07-counting-collisions
+- symbol: \sigma
+  name: cross section of a meeting
+  dim: L^2
+  unit: m^2
+  home: P4/07-counting-collisions
+- symbol: d
+  name: distance at which two partners touch
+  dim: L
+  unit: m
+  home: P4
+- symbol: m_\mathrm{r}
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: P4/07-counting-collisions
+- symbol: P
+  name: steric factor
+  dim: 1
+  unit: 1
+  home: P4/07-counting-collisions
+- symbol: \Delta G^\ddagger
+  name: molar Gibbs energy of activation
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P4
+- symbol: \Delta H^\ddagger
+  name: molar enthalpy of activation
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P4
+- symbol: \Delta S^\ddagger
+  name: molar entropy of activation
+  dim: M L^2 T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: P4
+- symbol: \kappa
+  name: share of the molecules that pass and do not come back
+  dim: 1
+  unit: 1
+  home: P4/08-over-the-pass
+- symbol: k_0
+  name: low limit of the constant of a unimolecular reaction, divided by the concentration of the partners
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P4/09-a-molecule-alone
+- symbol: k_\infty
+  name: high limit of the constant of a unimolecular reaction
+  dim: T^-1
+  unit: s^-1
+  home: P4/09-a-molecule-alone
+- symbol: s
+  name: number of springs
+  dim: 1
+  unit: 1
+  home: P4/09-a-molecule-alone
+- symbol: N_\mathrm{c}
+  name: turns of a chain for each start
+  dim: 1
+  unit: 1
+  home: P4/10-chains
+- symbol: \varphi
+  name: branches minus ends of a chain in a unit of time
+  dim: T^-1
+  unit: s^-1
+  home: P4/10-chains
+- symbol: k_\mathrm{H}
+  name: rate constant of the way with acid
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P4/11-helpers
+- symbol: k_\mathrm{OH}
+  name: rate constant of the way with base
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P4/11-helpers
+- symbol: \theta
+  name: share of the places of a surface that are taken
+  dim: 1
+  unit: 1
+  home: P4/11-helpers
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: P4/12-in-a-crowd
+- symbol: \eta
+  name: viscosity
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: P4/12-in-a-crowd
+- symbol: k_\mathrm{D}
+  name: speed limit of a reaction by diffusion
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P4/12-in-a-crowd
+- symbol: k_\mathrm{act}
+  name: rate constant when the partners are together
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P4/12-in-a-crowd
+- symbol: I
+  name: ionic strength
+  dim: N L^-3
+  unit: mol/m^3
+  home: P4/12-in-a-crowd
+- symbol: x
+  name: first concentration of a model that oscillates, without a unit
+  dim: 1
+  unit: 1
+  home: P4/14-back-and-forth
+- symbol: y
+  name: second concentration of a model that oscillates, without a unit
+  dim: 1
+  unit: 1
+  home: P4/14-back-and-forth

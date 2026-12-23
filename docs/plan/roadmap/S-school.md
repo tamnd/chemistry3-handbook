@@ -54,7 +54,7 @@ Take the first row that you cannot do with confidence. An adult who starts again
 
 | Code | Title | Level | Grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| S1 | What Things Are Made Of | elementary | 1, 2 | none | 130 | Choose the best material for a job with a fair test |
+| S1 | What Things Are Made Of | elementary | 1, 2 | none | 200 | Choose the best material for a job with a fair test |
 | S2 | Water, Ice and Steam | elementary | 1, 2 | none | 130 | Tell the journey of a drop, and show each step at home |
 | S3 | Mixing and Separating | elementary | 2, 3 | S1, S2 | 140 | Unmix salt, sand, paper clips and water |
 | S4 | Cooking, Rusting and Burning | elementary | 3, 4 | S3 | 150 | Say with evidence when a new substance has formed |
@@ -66,7 +66,7 @@ Take the first row that you cannot do with confidence. An adult who starts again
 | S10 | Acids, Bases and Salts | middle | 8 | S9 | 220 | A home pH scale, and an acid measured in drops |
 | S11 | Metals and Materials | middle | 8 | S9 | 230 | Rank metals by reactivity, and explain how each is won |
 | S12 | Chemistry of Life and the Environment | middle | 8 | S10 | 240 | Follow one carbon atom through air, leaf, bread and breath |
-| S13 | Atoms and the Periodic Table | high | 9, 10 | S10, S11 | 414 | Predict a missing element as Mendeleev did |
+| S13 | Atoms and the Periodic Table | high | 9, 10 | S10, S11 | 514 | Predict a missing element as Mendeleev did |
 | S14 | Bonding and Structure | high | 10 | S13 | 441 | From formula to shape to boiling point |
 | S15 | Moles and Equations | high | 10 | S13 | 300 | Predict the mass of gas from a fizz within 10 percent |
 | S16 | Gases, Solutions and States of Matter | high | 10, 11 | S14, S15 | 300 | Weigh a gas at home and find its molar mass |
@@ -95,7 +95,7 @@ prereqs: []
 math3: []
 phys3: []
 cas: []
-pages: 130
+pages: 200
 status: planned
 ```
 
@@ -543,7 +543,7 @@ prereqs: [S10, S11]
 math3: []
 phys3: [physics3:S9]
 cas: []
-pages: 414
+pages: 514
 status: planned
 ```
 

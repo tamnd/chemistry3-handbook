@@ -135,11 +135,11 @@ Tổng là 1,000. Hai vạch đầu gần bằng nhau, và đó là dấu hiệu
 :::
 
 ::: answer exr:nuc-three-pairs
-Theo khối lượng thì potassium đứng trước argon, nickel trước cobalt, và iodine trước tellurium. Khối lượng xếp sai, vì có những nguyên tố nhiều neutron hơn nguyên tố ngay bên phải nó.
+Theo khối lượng thì kali đứng trước argon, nickel trước cobalt, và iodine trước tellurium. Khối lượng xếp sai, vì có những nguyên tố nhiều neutron hơn nguyên tố ngay bên phải nó.
 :::
 
 ::: solution exr:nuc-three-pairs
-Nếu xếp theo khối lượng, kim loại potassium, thứ bốc cháy trên nước, sẽ nằm dưới neon giữa các chất khí không phản ứng với gì cả, còn argon thì nằm dưới sodium (natri). Không nhà hoá học nào chấp nhận điều đó. Bây giờ hãy đếm neutron. ⁴⁰Ar có $40 - 18 = 22$, còn ³⁹K có $39 - 19 = 20$. Thêm một proton mà bớt hai neutron thì potassium nhẹ hơn. ¹²⁷I có 74 neutron, còn các nguyên tử tellurium phổ biến có 76 và 78. Với cobalt và nickel, bạn đã thấy các con số ở @sec:nuc-what-makes-them-different. Mỗi lần sang nguyên tố kế tiếp, số proton tăng một. Số neutron không theo quy tắc nào như thế, mà khối lượng trung bình lại phụ thuộc vào chúng.
+Nếu xếp theo khối lượng, kim loại kali, thứ bốc cháy trên nước, sẽ nằm dưới neon giữa các chất khí không phản ứng với gì cả, còn argon thì nằm dưới natri (sodium). Không nhà hoá học nào chấp nhận điều đó. Bây giờ hãy đếm neutron. ⁴⁰Ar có $40 - 18 = 22$, còn ³⁹K có $39 - 19 = 20$. Thêm một proton mà bớt hai neutron thì kali nhẹ hơn. ¹²⁷I có 74 neutron, còn các nguyên tử tellurium phổ biến có 76 và 78. Với cobalt và nickel, bạn đã thấy các con số ở @sec:nuc-what-makes-them-different. Mỗi lần sang nguyên tố kế tiếp, số proton tăng một. Số neutron không theo quy tắc nào như thế, mà khối lượng trung bình lại phụ thuộc vào chúng.
 :::
 
 ::: answer exr:nuc-draw-paths
@@ -183,13 +183,13 @@ Hãy tìm năng lượng trong @eq:nuc-closest-approach. Với (b), nhớ rằng
 :::
 
 ::: solution exr:nuc-double-energy
-(a) Trong @eq:nuc-closest-approach, năng lượng nằm ở dưới gạch phân số, và không có gì khác thay đổi. Năng lượng gấp đôi cho khoảng cách bằng một nửa: 14,8 fm với 15,4 MeV.
+(a) Trong @eq:nuc-closest-approach, năng lượng nằm ở mẫu số, và không có gì khác thay đổi. Năng lượng gấp đôi cho khoảng cách bằng một nửa: 14,8 fm với 15,4 MeV.
 
 (b) Một cái đĩa rộng bằng nửa có diện tích bằng một phần tư, và số lần bị bắn trúng cũng bằng một phần tư. Vậy số đếm tỉ lệ với $1/E_\mathrm{k}^2$. Năng lượng tỉ lệ với $v^2$, nên đó là $1/v^4$.
 
 (c) Nếu quy tắc đúng thì số đếm chia cho $1/v^4$ phải như nhau ở mọi cột. Bạn được 24,7; 24,0; 22,3; 23,0; 28,5; 23,4 và 27,7. Bản thân số đếm tăng hơn mười lần từ cột đầu đến cột cuối, còn thương thì chỉ lệch trong khoảng 15 phần trăm quanh trung bình của nó, 24,8. Hạt chậm bị lệch thường xuyên hơn, và nhiều hơn đúng như quy tắc nói. Ở cột cuối, năng lượng chỉ bằng một phần ba cột đầu, vì $\sqrt{9{,}22} = 3{,}04$.
 
-(d) Chúng chạm nhau khi khoảng cách là $7{,}0 + 2{,}2 = 9{,}2$ fm. Khoảng này nhỏ hơn 29,6 fm 3,2 lần, nên cần năng lượng gấp 3,2 lần: $7{,}69 \times 29{,}6/9{,}2 = 24{,}7$ MeV. Không hạt alpha nào từ radium có nhiều đến thế. Và khi đã chạm nhau thì ngoài lực đẩy điện còn có thứ khác lên tiếng.
+(d) Chúng chạm nhau khi khoảng cách là $7{,}0 + 2{,}2 = 9{,}2$ fm. Khoảng này nhỏ hơn 29,6 fm 3,2 lần, nên cần năng lượng gấp 3,2 lần: $7{,}69 \times 29{,}6/9{,}2 = 24{,}7$ MeV. Không hạt alpha nào từ radium có nhiều đến thế. Và khi đã chạm nhau thì ngoài lực đẩy điện còn có một lực khác tác dụng.
 :::
 
 ::: answer exr:nuc-aluminium

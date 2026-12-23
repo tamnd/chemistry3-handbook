@@ -9,10 +9,10 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Nghệ thuật của chương này có một cái tên dài, tiếng Anh là *stoichiometry*, ta gọi là phép tính theo phương trình hoá học. Cái tên ấy lấy từ nhan đề một bộ sách của Jeremias Benjamin Richter, ra mắt từ năm 1792. Ông là một trong những người đầu tiên cân xem một acid cần bao nhiêu base để không chất nào còn dư, và ông thấy rằng những khối lượng như thế có thể thay thế cho nhau [@britannica1911].
+Cách tính của chương này có một cái tên dài, tiếng Anh là *stoichiometry*, ta gọi là phép tính theo phương trình hoá học. Cái tên ấy lấy từ nhan đề một bộ sách của Jeremias Benjamin Richter, ra mắt từ năm 1792. Ông là một trong những người đầu tiên cân xem một acid cần bao nhiêu base để không chất nào còn dư, và ông thấy rằng những khối lượng như thế có thể thay thế cho nhau [@britannica1911].
 :::
 
-Richter muốn nhiều hơn những công thức pha chế. Ông tin chắc hoá học là một phần của toán học, nên đi tìm một định luật trong các con số của mình. Ông cho rằng khối lượng các base tăng theo những bước cộng bằng nhau, còn khối lượng các acid tăng theo những lần nhân bằng nhau [@britannica1911]. Không có định luật nào như thế. Các con số ấy sinh ra từ khối lượng nguyên tử, mà thời đó chưa ai biết khối lượng nguyên tử.
+Richter muốn nhiều hơn những công thức pha chế. Ông tin chắc hoá học là một phần của toán học, nên đi tìm một định luật trong các con số của mình. Ông cho rằng khối lượng các base tăng theo cấp số cộng, còn khối lượng các acid tăng theo cấp số nhân [@britannica1911]. Không có định luật nào như thế. Các con số ấy sinh ra từ khối lượng nguyên tử, mà thời đó chưa ai biết khối lượng nguyên tử.
 
 Vậy ông cân thì đúng, còn quy luật ông nghĩ ra thì không nằm trong các con số. Suốt một thời gian dài, người ta chẳng mấy để ý đến cả hai. Nên nhớ chuyện này khi bạn tìm thấy một quy luật đẹp trong năm con số. Hãy hỏi muốn có quy luật ấy thì điều gì phải đúng, rồi cân thêm lần thứ sáu.
 

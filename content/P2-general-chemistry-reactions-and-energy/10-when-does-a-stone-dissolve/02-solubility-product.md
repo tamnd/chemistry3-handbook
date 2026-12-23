@@ -75,13 +75,13 @@ Four units of each salt, dissolved in the same volume. The solubility $s$ is the
 
 ::: example ex:sto-agcl (Silver chloride)
 $K_\mathrm{sp} = 1.8 \times 10^{-10}$, one to one:
-$$ s = \sqrt{1.8 \times 10^{-10}} = 1.3 \times 10^{-5}. $$
+$$ s = \sqrt{\qty{1.8}{} \times 10^{-10}} = \qty{1.3}{} \times 10^{-5}. $$
 So \qty{1.3e-5}{mol/L}. One mole of $\ce{AgCl}$ has 143.32 g, so a litre of water holds 1.9 mg. Chapter 2 gave the same mass and did not say where it came from. Chapter 11 finds this $K_\mathrm{sp}$ with a voltmeter.
 :::
 
 ::: example ex:sto-caf2 (Calcium fluoride)
 $K_\mathrm{sp} = 2.5 \times 10^{-11}$, one to two:
-$$ s = \sqrt[3]{\frac{2.5 \times 10^{-11}}{4}} = 1.8 \times 10^{-4}. $$
+$$ s = \sqrt[3]{\frac{\qty{2.5}{} \times 10^{-11}}{4}} = \qty{1.8}{} \times 10^{-4}. $$
 With \qty{78.07}{g/mol} this is 14 mg in a litre. Test it: $[\ce{Ca^2+}] = 1.84 \times 10^{-4}$ and $[\ce{F-}] = 3.68 \times 10^{-4}$, and $1.84 \times 10^{-4} \times (3.68 \times 10^{-4})^2 = 2.5 \times 10^{-11}$.
 :::
 
