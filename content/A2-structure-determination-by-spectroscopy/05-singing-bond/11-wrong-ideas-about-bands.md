@@ -29,7 +29,7 @@ A study with learners of the grades 6 to 12 found wrong ideas about these two ki
 ::: misconception mis:ifr-line-by-line (Each valley is one bond)
 *"The spectrum has nineteen valleys, so I must find nineteen bonds."*
 
-At the left end and in the middle this nearly works. There a bond is much stiffer than its neighbours or has a light ball, hydrogen,, and so it swings by itself. In the forest it fails. There many bonds swing together, and one valley belongs to all of them. The other way round it fails, too: $\ce{NH2}$ has two valleys for two equal bonds, and none of the two belongs to the left or to the right N-H. A molecule with 21 atoms has $3 \times 21 - 6 = 57$ ways to swing, and nobody has ever needed a name for each one.
+At the left end and in the middle this nearly works. There a bond is much stiffer than its neighbours or has a light ball, hydrogen, and so it swings by itself. In the forest it fails. There many bonds swing together, and one valley belongs to all of them. The other way round it fails, too: $\ce{NH2}$ has two valleys for two equal bonds, and none of the two belongs to the left or to the right N-H. A molecule with 21 atoms has $3 \times 21 - 6 = 57$ ways to swing, and nobody has ever needed a name for each one.
 
 One study followed the eyes of students who had to say how the drawings of small molecules and their infrared spectra belong together, and asked what ideas stood behind their answers [@cullipher2015]. We have read only the abstract.
 
