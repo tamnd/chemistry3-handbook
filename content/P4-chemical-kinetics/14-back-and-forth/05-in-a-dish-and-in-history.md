@@ -26,7 +26,7 @@ Now back to the teacher of 1950. She was in good company.
 Six decades. The names are those of papers and people that this chapter cites.
 :::
 
-*Bray.* In 1921 William Bray published "A periodic reaction in homogeneous solution and its relation to catalysis" [@bray1921]. He had seen it with hydrogen peroxide and iodate. A historian of chemistry writes that the paper met general indifference and some opposition, because it seemed to contradict the second law. Bray died in 1946, and the study of such reactions became intense only in the middle of the 1960s [@cervellati2021].
+*Bray.* In 1921 William Bray published "A periodic reaction in homogeneous solution and its relation to catalysis" [@bray1921]. He had seen it with hydrogen peroxide and iodate [@wikipediabriggsrauscher2026]. A historian of chemistry writes that the paper met general indifference and some opposition, because it seemed to contradict the second law. Bray died in 1946, and the study of such reactions became intense only in the middle of the 1960s [@cervellati2021].
 
 *Belousov.* In 1951 Boris Belousov was looking for something else, a simple model of a cycle of reactions in living cells. He saw his liquid change between colourless and yellow, again and again. He sent it to journals, and twice it came back, because he could not explain the result to the satisfaction of the editors [@wikipediabz2026]. In 1959 he printed it in a collection that nobody reviewed. For years few people knew of it.
 
@@ -38,7 +38,7 @@ We left out some well-known details of the story of Belousov, because we found n
 
 ## Were they fools? {#sec:osc-were-they-fools}
 
-You may want to laugh at the editors. Be fair to them. They had a law that had never failed, and a report that seemed to break it. Most such reports *are* mistakes. A bubble on a wire, dust, a wall that takes part, a light that flickers: all this makes swings too, and until the middle of the 1960s people put the swings down to such causes [@zhabotinsky2007].
+You may want to laugh at the editors. Be fair to them. They had a law that had never failed, and a report that seemed to break it. Most such reports *are* mistakes. A bubble on a wire, dust, a wall that takes part, a light that flickers: all this makes swings too. An iron wire in an acid was known to swing long before, and until the middle of the 1960s people put the swings down to such causes [@zhabotinsky2007].
 
 The editors read the law one word too far. They took "the mixture never comes back" for "nothing in the mixture ever comes back". You know the difference now.
 

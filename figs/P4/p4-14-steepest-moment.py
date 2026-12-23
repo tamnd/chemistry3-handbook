@@ -11,7 +11,7 @@ from chb.figlib import figure
 def hill(c):
     page(c, WIDE, 2.3)
     f = frame(c, (0, 1), (0, 0.3), (1.6, 1.0, 9.9, 5.0))
-    f.axes("\\text{part that has reacted}", "v", "", "k\\,a_0^2", xticks=(0, 0.5, 1), yticks=(0, 0.1, 0.2, 0.3), over=0.2)
+    f.axes("\\text{part that has reacted}", "r", "", "k\\,a_0^2", xticks=(0, 0.5, 1), yticks=(0, 0.1, 0.2, 0.3), over=0.2)
     f.curve(lambda x: 0.25 * (1 - x), 0, 1, color=GREY, dash="dashed")
     f.curve(lambda x: (1 - x) * (0.001 + x), 0, 1, color=FORMED, width=1.8)
     c.segment(f(0.5, 0), f(0.5, 0.25), color="muted", width=0.7, dash="dashed")

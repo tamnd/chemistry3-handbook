@@ -9,7 +9,7 @@ title: Five runs, one mixture
 @fig:osc-opening showed twelve seconds. Here are thirty from the same cell.
 
 ::: figure fig:osc-record {fig=p4-14-record-of-a-cell width=1}
-Run 1 from 600 to 630 seconds: the voltage between two electrodes, one mean for each fifth of a second. The voltage soars, falls, rests for a moment on a shoulder near 610 mV, and falls on.
+Run 1 from 600 to 630 seconds: the voltage between two electrodes, one mean for each fifth of a second. The voltage soars and falls. On its way up again it rests for a moment on a shoulder near 610 mV, and then it jumps.
 :::
 
 How long is a round? You must say what a round is before you can count one. The top is a poor mark, because it is flat and it drifts. A level is better. Draw a line at 650 mV and count each place where the curve goes *up* through it.
@@ -55,7 +55,7 @@ All the work here is with numbers. The page does not say how the mixture is made
 **Your work.**
 
 1. **Count.** Take @fig:osc-lab-period. Draw a level at 650 mV, count the crossings upwards, and read the first and the last time. Compute the period of run 5 in this minute.
-2. **A bad level.** Now draw the level at 630 mV. What happens at some of the shoulders, and what period would a careless program print?
+2. **A bad level.** Now draw the level at 628 mV. What happens at some of the shoulders, and what period would a careless program print?
 3. **The age of a run.** Plot the six numbers of each run against the time. In which part is each run fastest? By how many percent is the first part slower than the fastest?
 4. **Between the runs.** Compute the mean and the standard deviation of the five numbers in the last column. Compare with the scatter in one run, which is about 0.2 s round its slow drift.
 5. **The odd one.** Leave out run 5 and do step 4 again. How many of these new standard deviations is run 5 away from the other four? May you throw it away?
@@ -72,7 +72,7 @@ For steps 1 and 2. One minute of run 5, with a line for each 5 seconds.
 Do your own work first. These are our numbers.
 
 - **Count:** ten crossings, from 601.1 to 655.0 s. Nine rounds in 53.9 s give 5.99 s.
-- **A bad level:** at 630 mV the curve goes up through the level eleven times, because one shoulder has a small rise of its own. The program would print 5.37 s, ten percent too short, and it would not blush.
+- **A bad level:** at 628 mV the curve goes up through the level eleven times, because one shoulder, at 630 s, has a small rise of its own. The program would print 5.36 s, ten percent too short, and it would not blush.
 - **The age of a run:** four runs are fastest between 600 and 750 s, and run 4 is fastest between 450 and 600 s. The first part is slower by 26, 21, 17, 28 and 22 percent.
 - **Between the runs:** 5.66 ± 0.36 s for one run. In one run the rounds scatter by 0.2 s, and the median of some 150 rounds is far better known than that. So the difference between the runs is no scatter of the clock. Something was not the same.
 - **The odd one:** the other four have the mean 5.51 s and the standard deviation 0.17 s. Run 5 is 4.5 of these away. But a standard deviation from four runs is itself poorly known, and nobody has named a fault in run 5. It stays.
@@ -80,4 +80,4 @@ Do your own work first. These are our numbers.
 
 The record does not tell us *why* the runs differ. A little warmth, an older bottle, another way of filling the cell: each could do it. We compared the numbers, and we were not there.
 
-One more thing is not in the record. It holds a voltage and no colour, no amounts of fuel and no push. So it cannot show that the swing is a limit cycle. It is consistent with one: five fillings gave swings of nearly the same height and pace.
+One more thing is not in the record. It holds a voltage and no colour, no amounts of fuel and no push. So it cannot show that the swing is a limit cycle. It is consistent with one: five fillings gave swings of similar height and pace.

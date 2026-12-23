@@ -10,7 +10,7 @@ assert f"{WAY[13][0]:.2f} {WAY[13][1]:.2f}" == "2.01 1.03"
 
 
 @figure("p4-14-by-hand-ten-steps", size=(FULL, 2.9), kind="graph",
-        alt="Left, a small table with the steps 0 to 5 and the values of x and y. Right, a map with x and y as axes. Fourteen numbered dots with lines "
+        alt="Left, a small table with the steps 0 to 8 and the values of x and y. Right, a map with x and y as axes. Fourteen numbered dots with lines "
             "between them go round against the clock, from (2, 1) up, left, down and back. The last dot lies nearly on the first. A grey smooth "
             "loop runs close to the dots.")
 def hand(c):

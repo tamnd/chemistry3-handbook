@@ -23,7 +23,7 @@ say:
     vi: "Quá gần các đáy. Thiếu mất một vòng trong phút này."
   peaks:
     en: "Too near the peaks. Only the highest ones count, and the period is wrong."
-    vi: "Quá gần các đỉnh. Chỉ những đỉnh cao nhất được đếm, và chu kỳ sai."
+    vi: "Quá gần các đỉnh. Chỉ những đỉnh cao nhất được đếm, và chu kì sai."
   none:
     en: "The curve never goes up through this level."
     vi: "Đường ghi không lần nào đi lên qua mức này."

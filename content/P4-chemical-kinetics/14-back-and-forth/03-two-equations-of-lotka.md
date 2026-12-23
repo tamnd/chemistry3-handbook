@@ -2,7 +2,7 @@
 title: Two equations of Lotka
 ---
 
-One substance that helps itself gives one steep rise and then an end. For a swing something must take the helper away again, and it must come late. The oldest model of this has two substances. Alfred Lotka wrote on periodic reactions in 1910, and in 1920 he published "Undamped oscillations derived from the law of mass action" [@lotka1910; @lotka1920].
+One substance that helps itself gives one steep rise and then an end. For a swing something must take the helper away again, and it must come late. An early model of this has two substances. Alfred Lotka wrote on periodic reactions in 1910, and in 1920 he published "Undamped oscillations derived from the law of mass action" [@lotka1910; @lotka1920].
 
 ## One feeds on the other {#sec:osc-one-feeds}
 

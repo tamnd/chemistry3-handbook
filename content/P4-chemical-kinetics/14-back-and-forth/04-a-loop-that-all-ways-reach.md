@@ -37,7 +37,7 @@ Here $x$ is the helper and $z$ the signal, both as pure numbers, and $\tau$ is a
 - $\varepsilon$ is small, so $x$ changes fast and $z$ slowly.
 - $f$ says how much new brake the signal makes. This is the number to play with.
 
-We take $\varepsilon = 0.04$ and $q = 8\times10^{-4}$, as numbers of the model. The helper then runs through nearly three powers of ten.
+We take $\varepsilon = 0.04$ and $q = 8\times10^{-4}$, as numbers of the model. The helper then runs through about three powers of ten.
 
 ::: figure fig:osc-model-time {fig=p4-14-model-against-time width=1}
 Two rounds of the model with $f = 1$, on a scale of powers of ten. Follow the brake down its slope. When it goes through 1, the helper starts, and in about half a unit it has grown four hundred times.

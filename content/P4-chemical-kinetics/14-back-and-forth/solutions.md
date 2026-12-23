@@ -138,7 +138,7 @@ $b = a_0 - \varphi/k$. For $\varphi > ka_0$ all B is washed out.
 ::: solution exr:osc-fed-tank
 B is made by the reaction and carried off by the flow: $\mathrm{d}b/\mathrm{d}t = k\,a\,b - \varphi\,b = b\,(ka-\varphi)$. It is zero when $b = 0$ or when $a = \varphi/k$. In the second case $b = a_0 - \varphi/k$. This is positive only for $\varphi < ka_0$. With a faster flow the B in the tank is carried off faster than it can make itself, and only the empty answer is left.
 
-In a river a tiny plant that doubles in a day stays only where the water needs longer than about a day to pass. The kitchen has the same thing: a culture for bread lives if you take out no more than it can grow again.
+In a river a tiny plant that doubles in a day stays only where the water needs longer than about a day and a half to pass, because $1/\ln 2 = 1.4$. The kitchen has the same thing: a culture for bread lives if you take out no more than it can grow again.
 :::
 
 ::: answer exr:osc-how-far-from-rest
