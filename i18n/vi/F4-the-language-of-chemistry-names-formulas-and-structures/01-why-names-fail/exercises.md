@@ -103,7 +103,7 @@ Một viện bảo tàng có ba lọ đóng kín với nhãn cũ. Một phòng t
 :::
 
 ::: figure fig:nam-problem-jars {fig=f4-01-problem-three-jars width=1}
-Dùng cho @exr:nam-three-jars. Các tên lấy từ danh sách năm 1787, còn kết quả tìm ion là tự đặt ra.
+Dùng cho @exr:nam-three-jars. Các tên lấy từ danh sách năm 1787, còn kết quả tìm ion là do chúng tôi đặt ra.
 :::
 
 ## Cho một buổi tối dài

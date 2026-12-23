@@ -42,6 +42,10 @@ $$ \left(\frac{\partial Q}{\partial B}\right)_A = -2\sum_i x_i\,(y_i - A - Bx_i)
 $$ \begin{aligned} N A + B\sum_i x_i &= \sum_i y_i, \\ A\sum_i x_i + B\sum_i x_i^2 &= \sum_i x_i y_i. \end{aligned} $$ {#eq:var-normal}
 :::
 
+::: lean der:var-least-squares
+**A computer checked this.** Lean checked that a line satisfies @eq:var-normal exactly when no other line has a smaller sum of squares. So the flat point of this surface is always its lowest point. When the points do not all stand at the same $x$, there is one such line and no second one. Whether a straight line is the right picture for the data is a question that the proof does not answer.
+:::
+
 The first condition says that the distances of the points from the line add up to zero. The second says the same after each distance has been multiplied by its $x$, as in @fig:var-balance. Squares have gone in, and two equations of the simplest kind have come out. This is one good reason to square the distances. With fourth powers you would get cubes, and the two equations would be much harder to solve.
 
 ::: figure fig:var-balance {fig=f1-06-balance width=1}

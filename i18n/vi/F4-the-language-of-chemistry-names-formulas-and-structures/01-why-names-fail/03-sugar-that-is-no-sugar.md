@@ -62,7 +62,7 @@ Ngăn thứ tư cần một quyển từ điển, may là rất mỏng. Suốt m
 Các cặp hành tinh và kim loại thời xưa [@giunta2026], năm cặp có kèm một tên trong danh sách năm 1787. Hồi ấy Mặt Trời và Mặt Trăng cũng được tính là hành tinh.
 :::
 
-Bây giờ bạn đọc được các câu đố. *Cristaux de lune*, tinh thể Mặt Trăng, chứa bạc. *Safran de mars*, nghệ tây của Sao Hoả, chứa sắt và có màu của thứ gia vị ấy. Và trong bảy kim loại, có một cái còn giữ tên hành tinh đến tận hôm nay: thuỷ ngân. Tiếng Anh gọi cả kim loại lẫn Sao Thuỷ bằng một chữ *mercury*. Trong tiếng Việt, hai tên cùng có chữ thuỷ.
+Bây giờ bạn đọc được các câu đố. *Cristaux de lune*, tinh thể Mặt Trăng, chứa bạc. *Safran de mars*, nghệ tây của Sao Hoả, chứa sắt và có màu của thứ gia vị ấy. Và trong bảy kim loại, có một kim loại còn giữ tên hành tinh đến tận hôm nay: thuỷ ngân. Tiếng Anh gọi cả kim loại lẫn Sao Thuỷ bằng một chữ *mercury*. Trong tiếng Việt, hai tên cùng có chữ thuỷ.
 
 ## Bạn còn đọc được những gì? {#sec:nam-read}
 

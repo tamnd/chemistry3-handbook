@@ -14,7 +14,7 @@ Trên bàn bếp có một thìa bột trắng. "Baking soda đấy," một ngư
 
 Mười hai tên cho một thứ bột thì phiền thật. Bạn phải học từng tên, và có khi tìm hai lần cùng một món đồ. Nhưng không ai bị đau. Hỏi mua bằng tên nào trong số đó, bạn cũng nhận về đúng thứ bột ấy.
 
-Bây giờ hãy lật ngược lại. Một công thức làm bánh cũ ghi "một thìa soda". Trong nhà có hai gói mang chữ này. Một gói để làm bánh. Gói kia để giặt quần áo, và bột của nó có thể làm hại mắt. Lại còn thứ thứ ba cũng gọi là soda: caustic soda, tức xút, làm bỏng da và mắt rất nặng. Người viết công thức muốn nói thứ nào?
+Bây giờ hãy lật ngược lại. Một công thức làm bánh cũ ghi "một thìa soda". Trong nhà có hai gói mang chữ này. Một gói để làm bánh. Gói kia để giặt quần áo, và bột của nó có thể làm hại mắt. Lại còn một thứ nữa cũng gọi là soda: caustic soda, tức xút, làm bỏng da và mắt rất nặng. Người viết công thức muốn nói thứ nào?
 
 Vậy cái tên có thể làm ta nhầm theo hai cách. Một chất có nhiều tên, và ta mất thời gian. Một tên dùng cho nhiều chất, và có người có thể mất đôi mắt.
 

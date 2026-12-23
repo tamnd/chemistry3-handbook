@@ -21,12 +21,12 @@ After this chapter you can:
 - say what a cloud of dots means, and what it does not mean;
 - recognise a cloud of the form s and one of the form p;
 - count the rooms in a shell, and the electrons that fit into it;
-- write the arrangement of the electrons for the first 36 elements, and read the row and the group from it.
+- write the arrangement of the electrons for the first 36 elements, and read the row and the column of the element from it.
 
 ## Are you ready?
 
 1. Chlorine has 17 electrons. How many are in each shell? Chapter 6 found the numbers.
-2. A tube of hydrogen glows red, and the red light always has the same colour. What does the electron do when an atom sends out this light? Chapter 5 has the answer.
+2. In the pink light of a tube of hydrogen there is a red line, always at the same place. What does the electron do when an atom sends out this red light? Chapter 5 has the answer.
 3. Which electron of an atom costs the least to take away, one from the outer shell or one from an inner shell?
 
 The answers are: 2, 8, 7; it goes from a higher energy step to a lower one, and the light carries the difference; one from the outer shell.

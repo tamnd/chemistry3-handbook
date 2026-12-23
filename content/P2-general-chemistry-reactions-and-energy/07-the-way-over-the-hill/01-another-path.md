@@ -12,7 +12,7 @@ For a molecule of peroxide to fall apart by itself, its two oxygen atoms have to
 
 ::: estimate est:cat-alone (How long would it last?)
 We need a pre-exponential factor. For one molecule that breaks in two we take the value of $\ce{N2O5}$ from Chapter 6, about $\qty{4e13}{1/s}$. This is a guess. At 25 °C,
-$$ k = \qty{4e13}{1/s} \times e^{-210/2.479} = \qty{6e-24}{1/s}, $$
+$$ k = \qty{4e13}{1/s} \times e^{-210/\qty{2.479}{}} = \qty{6e-24}{1/s}, $$
 and the half-life $\ln 2/k$ is about $\qty{1e23}{s}$, or $3 \times 10^{15}$ years. The guess may be wrong by a factor of a thousand. The answer stays the same: no bottle has ever lost its peroxide in this way.
 :::
 

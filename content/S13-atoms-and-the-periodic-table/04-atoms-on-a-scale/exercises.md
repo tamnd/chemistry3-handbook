@@ -81,11 +81,11 @@ Magnesium has isotopes with 23.985, 24.986 and 25.983 u, and the wall says 24.30
 :::
 
 ::: exercise exr:iso-beans-for-one-percent {level=3 kind=estimation}
-You take 40 beans from a large sack, as in @lab:iso-beans. Their mean misses the true one by about 10 percent. That is the usual error, and a single draw can do better or worse. Four times as many beans make the usual error half as large. How many beans from a large sack do you need until the usual error is 1 percent? What is the mass of so many beans, if the mean bean has 118 mg? Now think of 1 mg of table salt. It has about $10^{19}$ atoms of chlorine. What do you conclude for the number on the wall?
+You take 40 beans from a large sack, of the two sorts of @lab:iso-beans. Their mean misses the true one by about 10 percent. That is the usual error, and a single draw can do better or worse. Four times as many beans make the usual error half as large. How many beans from a large sack do you need until the usual error is 1 percent? What is the mass of so many beans, if the mean bean has 118 mg? Now think of 1 mg of table salt. It has about $10^{19}$ atoms of chlorine. What do you conclude for the number on the wall?
 :::
 
 ::: exercise exr:iso-ring-atom-by-atom {level=3 kind=estimation}
-A gold ring has a mass of 5 g. Suppose that it loses one atom each second. How long until the ring is gone? Guess first: a year, a human life, or longer than the Earth exists, which is 4.5 thousand million years? Then compute. Now suppose that a worn ring has lost a tenth of its mass in 50 years. How many atoms did it lose each second?
+A gold ring has a mass of 5 g. Suppose that it loses one atom each second. How long until the ring is gone? Guess first: a year, a human life, or longer than the Earth exists, which is 4.5 billion years? Then compute. Now suppose that a worn ring has lost a tenth of its mass in 50 years. How many atoms did it lose each second?
 :::
 
 ::: exercise exr:iso-chlorine-36 {level=3 kind=context}

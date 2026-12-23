@@ -14,7 +14,7 @@ Light travels as a wave. Look at the three waves in @fig:fla-one-wave-on-a-ruler
 Three colours of light as waves, on one ruler. This picture is wrong about the shape: light is no string that goes up and down. Only the length from hill to hill is meant.
 :::
 
-The way from hill to hill is the *wavelength*. Its sign is $\lambda$, a Greek letter with the name lambda. Blue light has a short one, and red light has a long one.
+The way from hill to hill is the *[wavelength]{.idx}*. Its sign is $\lambda$, a Greek letter with the name lambda. Blue light has a short one, and red light has a long one.
 
 Look at the unit on the ruler. A *nanometre*, 1 nm, is a millionth of a millimetre. The yellow light of sodium has $\lambda = \qty{589}{nm}$. Is that short? Take a thick hair, 0.1 mm across. That is 100,000 nm, so about 170 of these yellow waves lie side by side across one hair.
 
@@ -24,7 +24,7 @@ Now put all the colours on the ruler. @fig:fla-ruler-of-colours goes from violet
 The ruler of this chapter. The borders between the names are soft, and two people do not draw them in the same place. This picture is wrong about the colours at both ends: paper and screens cannot show them.
 :::
 
-How do you put light on a ruler? A prism can do it, and so can a clear film with some hundred fine lines in each millimetre. Both send each colour in a direction of its own. So one place on a wall, or on a paper scale, belongs to one wavelength. An instrument that does this is called a *spectroscope*, and at the end of the chapter you build one from a box.
+How do you put light on a ruler? A prism can do it, and so can a clear film with some hundred fine lines in each millimetre. Both send each colour in a direction of its own. So one place on a wall, or on a paper scale, belongs to one wavelength. An instrument that does this is called a *[spectroscope]{.idx}*, and at the end of the chapter you build one from a box.
 
 ::: check chk:fla-longer-wave
 One lamp gives light with 436 nm and another gives light with 671 nm. Which colours do you see? Which wave is longer?
@@ -51,7 +51,7 @@ Why are they so different? The wire is a solid, and its atoms touch. Atoms that 
 There is a second kind of sodium lamp, with a golden light. Its gas is not thin but under pressure, and the atoms push each other all the time. This lamp shows a broad band, with a dark place at the yellow [@geens2003]. So C is the answer for the lamp with thin gas.
 
 ::: definition def:fla-line-spectrum (Line spectrum) {lean="none: a definition, with nothing to prove"}
-Light that is sorted by its wavelength is called a *spectrum*. A thin gas of single atoms that glows has a *line spectrum*: a few thin bright lines, each at its own wavelength, and dark between them. In P1, Chapter 5, it has the name emission spectrum.
+Light that is sorted by its wavelength is called a *[spectrum]{.idx}*. A thin gas of single atoms that glows has a *[line spectrum]{.idx}*: a few thin bright lines, each at its own wavelength, and dark between them. In P1, Chapter 5, it has the name emission spectrum.
 :::
 
 ## Each gas has its own lines {#sec:fla-each-gas-has-its-own-lines}
