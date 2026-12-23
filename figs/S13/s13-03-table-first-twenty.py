@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("s13-03-table-first-twenty", size=(FULL, 2.85), kind="periodic-table",
-        alt=("The first twenty elements in the places of the table, each with its atomic number and its name. Row 1: 1 hydrogen and "
+        alt=("The first twenty elements in the places of the table, each with its proton number and its name. Row 1: 1 hydrogen and "
              "2 helium. Row 2: from 3 lithium to 10 neon. Row 3: from 11 sodium to 18 argon. Row 4: 19 potassium and 20 calcium."))
 def table(c):
     page(c, FULL, 2.85)

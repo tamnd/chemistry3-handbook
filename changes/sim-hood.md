@@ -1,1 +1,0 @@
-- Added: the simulation `hood` in F2, Section 3.3, with its block.

@@ -146,7 +146,7 @@ Hãy nhìn các thanh của năm 1998, 2006, 2010 và 2014. Chúng không chạm
 
 Con số đã được ấn định rồi thì quả cầu silicon còn dùng làm gì? Bây giờ người ta dùng nó theo chiều ngược lại. Hãy đếm nguyên tử của nó bằng thước và tia X, nhân với khối lượng một nguyên tử, và bạn biết khối lượng của nó mà không cần một quả cân nào khác để so. Trong chương này bạn đếm bằng cách cân. Quả cầu này thì được cân bằng cách đếm.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Muối ăn có bốn cặp ion trong mỗi ô mạng, và ô mạng là một khối lập phương. Khối lượng riêng của nó là 2,17 g/cm³ [@pubchem2026]. Hãy đảo @eq:mol-silicon để tìm cạnh của ô mạng. Kết quả phải ra chừng 0,56 nm. Bạn vừa đo một thứ mà không kính hiển vi quang học nào cho thấy được.
 - Giả sử cứ một trăm triệu nguyên tử thì tinh thể thiếu một. Nếu không ai hiệu chỉnh, chữ số nào của $N_\mathrm{A}$ nhận ra điều đó?

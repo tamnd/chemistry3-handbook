@@ -61,7 +61,7 @@ Bạn có thể làm như vậy trên giấy bằng một cây thước. Hãy l�
 
 Chỉ thấy được một nửa số nguyên tử, phải chăng là một trò lấp liếm? Nghe cứ như lời bào chữa. Ta kiểm tra được bằng cái cân, theo cách của mục trước.
 
-Những mẩu than chì đặc nhất có khối lượng riêng 2,23 g/cm³, và các lớp cách nhau 0,336 nm [@handbookgraphite]. Chỗ của một nguyên tử carbon là $12{,}011/(2{,}23 \times 6{,}022\times10^{23}) = 8{,}94\times10^{-24}$ cm³, tức 0,00894 nm³. Chỗ ấy cao bằng một lớp. Vậy trên bề mặt, mỗi nguyên tử có diện tích
+Loại than chì có khối lượng riêng lớn nhất đạt 2,23 g/cm³, và các lớp cách nhau 0,336 nm [@handbookgraphite]. Chỗ của một nguyên tử carbon là $12{,}011/(2{,}23 \times 6{,}022\times10^{23}) = 8{,}94\times10^{-24}$ cm³, tức 0,00894 nm³. Chỗ ấy cao bằng một lớp. Vậy trên bề mặt, mỗi nguyên tử có diện tích
 $$ \frac{\qty{0.00894}{}\ \text{nm}^3}{\qty{0.336}{}\ \text{nm}} = \qty{0.0266}{}\ \text{nm}^2. $$
 
 Bây giờ đến bức ảnh, với con số 0,249 nm của chính chúng ta. Trong một hàng, cứ 0,249 nm có một đốm. Ba đốm cạnh nhau tạo thành tam giác đều, nên các hàng cách nhau $0{,}249 \times \frac{\sqrt3}{2} = 0{,}216$ nm. Mỗi đốm có diện tích $0{,}249 \times 0{,}216 = 0{,}0538$ nm². Diện tích này gấp 2,02 lần. Vậy mỗi đốm sáng ứng với hai nguyên tử, và một trong hai không hiện lên. @fig:ato-two-atoms-for-each-spot vẽ phép đếm ấy.

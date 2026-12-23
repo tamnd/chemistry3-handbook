@@ -11,7 +11,7 @@ Six nuclei, and only their plus is drawn. The step from one element to the next 
 So the plus comes in portions, and all portions are alike. One portion is called a **proton**. The nucleus of the lightest hydrogen atom is one single proton.
 
 ::: definition def:zed-proton-number (The number of protons) {lean="none: a name for a count, with nothing to prove"}
-The **atomic number** $Z$ of an atom is the number of protons in its nucleus. All atoms with the same $Z$ belong to the same element.
+The **proton number** $Z$ of an atom is the number of protons in its nucleus. Many books call it the *atomic number*. All atoms with the same $Z$ belong to the same element.
 :::
 
 This is the reason that counts. Cards A and B both have six protons, so both atoms are carbon. Card C has seven, so it is nitrogen, although it has as many electrons as the other two.
@@ -37,7 +37,7 @@ Can you change $Z$ at home, to make gold out of lead? No flame and no acid can d
 Put the elements in a line and let $Z$ grow by one each time. @fig:zed-table-first-twenty shows the first twenty. There is no gap and no element with a number between two others. If somebody tells you that a new element was found between carbon and nitrogen, you can say no without an experiment.
 
 ::: figure fig:zed-table-first-twenty {fig=s13-03-table-first-twenty width=1}
-The first twenty elements with their atomic numbers. Z grows by one from box to box.
+The first twenty elements with their proton numbers. Z grows by one from box to box.
 :::
 
 A table on a classroom wall is full of numbers. Which one is $Z$? @fig:zed-z-on-the-wall gives you a test. Look at three boxes side by side. The whole number that grows by exactly one each time is $Z$. The other number has digits after the point, and it grows in uneven steps. Chapter 4 is about that one.
