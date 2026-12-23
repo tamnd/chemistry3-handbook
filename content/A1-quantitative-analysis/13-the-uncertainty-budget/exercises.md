@@ -84,7 +84,7 @@ The vitamin C in a juice is measured with a calibration line. The slope is $B = 
 (d) A friend measures ten boxes with *your* line and finds that they scatter by 1.8 percent. He takes this 1.8 and adds the line of (a) once more. What is wrong?
 :::
 
-::: exercise exr:ubg-story-to-bones {level=2 kind=views views=true}
+::: exercise exr:ubg-story-to-bones {level=2 kind=context views=true}
 Here is a story. "On a Sunday in July I took one bottle of water from the well of my aunt. It stood in the car until Tuesday. Then I took 10 mL of it with a pipette and added the powder from the packet. The liquid got pink, and the instrument compared the pink with four glasses that I had made from a tablet with nitrate. I read it twice: 41 and 43 mg/L. So the well has 42 ± 1 mg/L."
 
 (a) *Draw* the strip of seven verbs, and hang each thing of the story under its verb.

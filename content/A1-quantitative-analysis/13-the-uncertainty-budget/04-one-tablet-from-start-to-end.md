@@ -103,7 +103,7 @@ The result with its expanded uncertainty, and the label. The five open points ar
 
 **The temptation.** $496.0/0.993 = 499.3$ mg. This is almost exactly the label. Tempting? Three things would have to be true.
 
-- The recovery must be *known*. It is one run. If such runs scatter by 0.5 percent, the recovery is 99.3 ± 0.6 percent, and 100 is not far away. You would repair something that may not be broken. So several recoveries come first.
+- The recovery must be *known*. It is one run. If such runs scatter by 0.5 percent, one of them says 99.3 ± 1.0 percent with $k = 2$, and 100 lies inside. You would repair something that may not be broken. So several recoveries come first.
 - The powder must behave like the vitamin in the tablet. Pure powder dissolves in a moment. The vitamin in a tablet sits between starch and other fillers, and more of it may stay behind (@sec:sep-witness).
 - What is lost must be a *part* and not a fixed amount. If each run loses 3.3 mg, whatever is in it, you must add and not divide.
 

@@ -20,7 +20,7 @@ The 0.60 percent of the end point is a judgment, and we say so. It stands on a s
 
 All sums, the dice and the curve of the acid come from small programs. Nobody has yet worked through the page of the tablet or the page of the lemon as a reader.
 
-The Volume E1 has a home version of the vitamin with iodine from the pharmacy (@lab:day-orange), with its own safety text.
+Volume E1 has a home version of the vitamin with iodine from the pharmacy (@lab:day-orange), with its own safety text.
 
 ## Where it goes
 

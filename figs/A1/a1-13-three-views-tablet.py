@@ -24,13 +24,13 @@ def views(c):
     flask(c, 1.85, 1.75, 2.1, 0.62, "#EDF4F7")
     tablet(c, 1.85, 2.12, 0.95)
     xy = np.asarray(C6.xy, float)
-    bond = 0.56
+    bond = 0.53
     for y in (4.75, 2.25):
-        at = np.array([5.55, y]) - bond * ((xy.min(0) + xy.max(0)) / 2 - xy[0])
+        at = np.array([5.6, y]) - bond * ((xy.min(0) + xy.max(0)) / 2 - xy[0])
         molecules.skeletal(c, C6, at=at, bond=bond)
-        iodine(c, 7.95, y, 0.24, 0.6)
-    c.text((7.95, 5.4), STRUT + "iodine", size=SMALL, color="mutedtext")
-    c.text((7.75, 1.25), STRUT + "vitamin C", size=SMALL, color="mutedtext", pos="left")
+        iodine(c, 8.02, y, 0.24, 0.6)
+    c.text((8.02, 5.4), STRUT + "iodine", size=SMALL, color="mutedtext")
+    c.text((8.6, 1.2), STRUT + "vitamin C", size=SMALL, color="mutedtext", pos="left")
     x, ys = 10.85, (5.6, 4.25, 2.9, 1.55)
     for k, ((f, words), y) in enumerate(zip(CHAIN, ys, strict=True)):
         c.text((x - 0.15, y), ce(f), pos="left")

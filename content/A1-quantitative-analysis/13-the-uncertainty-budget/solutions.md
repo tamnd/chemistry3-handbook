@@ -125,7 +125,7 @@ The two differences with their own bars for $k = 2$. A dashed line stands at zer
 
 (c) From the two readings. They are 2 mg/L apart, so $s = 1.4$ mg/L, and their mean has 1.0 mg/L or 2.4 percent. A second number that you can defend is the pipette, for example ±0.05 mL of 10 mL as a limit, which gives 0.3 percent. A third one can be got from the line with @eq:cal-read-back, if the four readings are in the notebook. The bottle and the car get a question mark. "Not known" is right, and "0" would be wrong.
 
-(d) What happened before the bottle came to the table: the place and the day, and the two days in the car. And the nitrate tablet, which is the same for all readings. For these you need a second bottle, a cold bag, and a standard from another shop.
+(d) What happened before the bottle came to the table: the place and the day, and the two days in the car. And the nitrate tablet, which is the same for all readings. For these you need a second bottle, a cold bag, and a standard from another shop. And if you ask whether a real well is fit to drink from, a kit at home cannot decide it. A recognised laboratory tests the water.
 
 ::: figure fig:ubg-answer-bones {fig=a1-13-answer-story-to-bones width=1}
 The bones of the story. Two of them have a number and four have a question mark.
