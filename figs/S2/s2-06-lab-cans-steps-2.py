@@ -1,6 +1,6 @@
 """S2, Chapter 6, fig:dew-lab-cans-steps-2. Steps 4 to 7 of the lab: wait, touch, wipe, look at the paper."""
 
-from _s2 import Art, clock, page, person, strip
+from _s2 import INK, PEOPLE, Art, clock, page, person, strip, tube
 from _s2_06 import paper, reach
 from _s2_can import can
 
@@ -12,7 +12,8 @@ COLOURS = "real"
 @figure("s2-06-lab-cans-steps-2", size=(FULL, 2.6), kind="drawing",
         alt=("Four pictures. One: the two cans stand on their white papers, and a clock shows that a quarter of an hour is over. One can "
              "has drops. Two: Mai touches the side of the can with the drops with one finger. Three: she wipes its side with a new piece of "
-             "white paper. Four: two pieces of paper lie on the table, one with a wet spot that is clear and one that is dry."))
+             "white paper, and the hand of the grandfather holds the can at its foot. Four: two pieces of paper lie on the table, one with "
+             "a wet spot that is clear and one that is dry."))
 def lab_cans_steps_2(c):
     page(c, FULL, 2.6)
     hold = []
@@ -41,6 +42,9 @@ def lab_cans_steps_2(c):
         else:
             Art(c, (x + 0.32, y + 1.6), 0.55, turn=80).shape([(-0.9, -0.35), (0.9, -0.4), (0.95, 0.35), (-0.85, 0.4)], "#FFFFFF", "#9AA3AF", 1.1)
             reach(hold[k], "mai", 1, (x + 0.62, y + 1.7))
+            a = Art(c)                                      # the hand of the grandfather holds the can at its foot
+            a.shape(tube([(x + 0.95, y + 0.7), (x + 0.5, y + 0.85), (x + 0.2, y + 0.95)], 0.28, 0.22), PEOPLE["grandfather"]["skin"], INK, 1.1)
+            a.shape([(box[2] - 0.02, y + 0.42), (box[2] - 0.02, y + 0.86), (x + 0.86, y + 0.92), (x + 0.78, y + 0.55)], PEOPLE["grandfather"]["top"], INK, 1.1)
     x, y = (last[0] + last[2]) / 2, last[1]
     paper(Art(c, (x, y + 1.95), 1.1), wet="#DDF2FC", dry=False)
     paper(Art(c, (x, y + 0.8), 1.2))

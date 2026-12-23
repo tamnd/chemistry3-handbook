@@ -14,10 +14,10 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
 - **Stay:** you are in arm's reach from the first step to the last. No child under six is in the room.
-- **The cans** are new, closed and without a dent. One of them stands in the refrigerator for a night. **Nobody puts a closed can into a freezer**, because the drink needs more room when it freezes, and the can can burst.
+- **The cans** are new, closed and without a dent. The dark drink is one that children may have, no beer and no energy drink. One of them stands in the refrigerator for a night. **Nobody puts a closed can into a freezer**, because the drink needs more room when it freezes, and the can can burst.
 - **Only you carry the cans,** because a can that falls can spurt or hurt a foot. They stand in the middle of the table. Nobody shakes, rolls, opens or pierces them, and the child does not lift them.
 - **The top:** the child touches only the side of a can, because the edge of the top can be sharp.
-- **When a can falls or hisses,** keep the child away from it. Set it into the sink with the top away from your face, and do not use it for the lab.
+- **When a can falls or hisses,** keep the child away from it. Set it into the sink with the top away from your face, and do not use it for the lab. Open it only the next day, over the sink, because it can still spurt.
 - **The place** is away from sockets, lamps, phones and heaters, because water and electricity together are a danger.
 - **The floor:** wipe up each drop on the floor at once, because a wet floor is slippery.
 - **Safety glasses:** nobody needs them, because the cans stay closed and nobody shakes them.
@@ -38,7 +38,7 @@ Carry, wipe dry, set on white paper.
 
 4. Wait a quarter of an hour. Play or read.
 5. Touch the side of each can with one finger. Which one is wet?
-6. Take a new piece of paper for each can. Wipe its side. The can stays where it stands.
+6. Take a new piece of paper for each can. Wipe its side. The grown-up holds the can at its foot.
 7. Look at the papers. Is one wet? Is one brown?
 
 ::: figure fig:dew-lab-cans-steps-2 {fig=s2-06-lab-cans-steps-2 width=1}
