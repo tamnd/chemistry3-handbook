@@ -1,0 +1,57 @@
+# P4, chapter 15. An invented reaction A + B -> C + D and the six questions of the chapter. The reader goes through the questions, and chooses
+# a run for the last one. The still picture is figs/P4/p4-15-unknown-reaction.py: question 3.
+inputs:
+  - key: step
+    label: {en: "Question", vi: "Câu hỏi"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+  - key: b
+    label: {en: "Your run: B, mmol/L", vi: "Lần chạy của bạn: B, mmol/L"}
+    min: 50
+    max: 500
+    step: 50
+    start: 100
+  - key: c
+    label: {en: "Your run: C, mmol/L", vi: "Lần chạy của bạn: C, mmol/L"}
+    min: 0
+    max: 200
+    step: 50
+    start: 100
+readout:
+  - key: list
+    label: {en: "<var>k</var>′ of your run by the fork, in 1/s", vi: "<var>k</var>′ của lần chạy theo ngã rẽ, tính bằng 1/s"}
+    digits: 4
+  - key: side
+    label: {en: "The same with a side road, in 1/s", vi: "Cũng thế khi có đường phụ, tính bằng 1/s"}
+    digits: 4
+say:
+  s1:
+    en: "The blue belongs to A, and it grows in proportion to A."
+    vi: "Màu xanh là của A, và nó tăng tỉ lệ với A."
+  s2:
+    en: "The logarithm falls on a straight line. The order in A is one."
+    vi: "Lôgarit giảm theo một đường thẳng. Bậc theo A là một."
+  s3:
+    en: "With no C, the partner B does nothing. With C it helps, and C is a brake."
+    vi: "Khi không có C, chất B không làm gì. Khi có C thì B giúp, và C là cái phanh."
+  s4:
+    en: "A opens first and gives C and a hidden I. Then I goes back with C or on with B."
+    vi: "A tách ra trước, cho C và một chất ẩn I. Rồi I quay lại với C hoặc đi tiếp với B."
+  s5:
+    en: "The list must pass more tests. Only one box is filled so far."
+    vi: "Danh sách còn phải qua nhiều phép thử nữa. Đến giờ mới có một ô được tô."
+  s6:
+    en: "A rival: a side road where B meets A. Much B and much C part the two best."
+    vi: "Một đối thủ: đường phụ, ở đó B gặp A. Càng nhiều B và C, hai câu chuyện càng tách xa nhau."
+# The numbers come from the formula of the chapter, computed in Python. The table and the side road are invented.
+checks:
+  - in: {step: 3, b: 100, c: 100}
+    out: {list: 0.006666666666666667, side: 0.008666666666666666, say: s3}
+  - in: {step: 6, b: 500, c: 0}
+    out: {list: 0.02, side: 0.03, say: s6}
+  - in: {step: 1, b: 100, c: 200}
+    out: {list: 0.004, side: 0.006, say: s1}
+  - in: {step: 4, b: 400, c: 100}
+    out: {list: 0.013333333333333334, side: 0.021333333333333336, say: s4}

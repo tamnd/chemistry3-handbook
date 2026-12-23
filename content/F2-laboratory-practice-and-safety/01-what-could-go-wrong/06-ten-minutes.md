@@ -29,7 +29,7 @@ Suppose that you found 11 things and the other person found 9, and that 6 stand 
 Look at your own 11 through the eyes of the other person. They saw 6 of them, so they see about 6 of 11 things that are there. And they found 9 in all. If 9 is 6 parts in 11 of everything, then everything is
 
 <!-- chb:allow U003 n_1, n_2, b and N count things, and the check reads other meanings of the letters -->
-$$ N = \frac{n_1\,n_2}{b} = \frac{11 \times 9}{6} = 16.5. $$ {#eq:rsk-two-lists}
+$$ N = \frac{n_1\,n_2}{b} = \frac{11 \times 9}{6} = \qty{16.5}{}. $$ {#eq:rsk-two-lists}
 
 About 16 or 17 things, and 14 are on paper. Two or three are still sitting there, seen by nobody, as in @fig:rsk-lab-two-lists. The same trick counts the fish in a lake, with a net and a second net.
 

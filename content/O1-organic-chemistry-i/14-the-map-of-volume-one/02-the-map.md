@@ -27,7 +27,7 @@ The map of the volume. The colour of an arrow says from which family it starts. 
 | 5 | alkene | water and an acid | alcohol | the better cation decides | 10 |
 | 6 | alkene | borane, then a peroxide | alcohol | O-H at the other end, H and OH from one side | 10 |
 | 7 | alkene | an oxidant that brings two O atoms | two O-H groups | from one side | 10 |
-| 8 | alkene | a peroxy acid | epoxide | the form of the alkene stays | 13 |
+| 8 | alkene | bromine and water, then a base | epoxide | the form of the alkene stays | 10, 13 |
 | 9 | alkene | hydrogen on a metal | alkane | from one side | 10 |
 | 10 | alkene | ozone | two C=O groups | the chain is cut | 10 |
 | 11 | haloalkane | a base, or a wait for the cation | alkene | H and halogen on opposite sides | 9 |
@@ -51,7 +51,9 @@ So there are 26 ways, and "about 25" was the right guess at the start of the cha
 
 You can count more on this sheet. Nine of the 26 ways start at the alkene. Seven end at the haloalkane. These two are the great crossings of the volume, and a plan that is stuck will often come free if you go through one of them. Only one way leaves the alkane, so a plan from an alkane must begin with way 1. And look at the ether and at the C=O box. In this volume no way leaves them. The ether is quiet with nearly all partners, and that is why chemists use it as a solvent. Quiet is not harmless. The vapour of many ethers catches fire easily, and with the oxygen of the air many of them slowly form peroxides that can explode (Chapter 13). For the C=O group it is the other way round: so much happens there that it fills volume O2.
 
-**The map is made for paper.** Several partners in the table are dangerous: ozone, peroxy acids, bromine, sodium, cyanide. A number on the map says that a reaction exists. It says nothing about how to do it, and it does not invite you to.
+**What the sheet leaves out.** Three reactions of the volume have no number, because the sheet would get too full. Hydrogen bromide and bromine add to an alkyne too, once or twice, and give molecules with one, two or four bromine atoms (Chapter 11). And if you stop way 8 before the base comes, you have a molecule with bromine and an O-H group on two neighbours. If you like, draw these arrows with a pencil.
+
+**The map is made for paper.** Several partners in the table are dangerous: ozone, bromine, sodium, cyanide. A number on the map says that a reaction exists. It says nothing about how to do it, and it does not invite you to.
 
 ## Walk from an alkane to an epoxide {#sec:map-walk}
 
@@ -70,7 +72,7 @@ Now with real molecules, forwards.
 
 1. Way 1. Bromine is choosy, so it takes the place of the one hydrogen atom on the middle carbon atom. You get 2-bromo-2-methylpropane.
 2. Way 11. A base takes a hydrogen atom from a neighbour, and bromide leaves. All nine hydrogen atoms are alike, so there is one alkene, 2-methylpropene.
-3. Way 8. The peroxy acid gives one oxygen atom to both carbon atoms of the double bond. You get 2,2-dimethyloxirane.
+3. Way 8. Bromine and water put an O-H group on the branched carbon atom and bromine at the end (Chapter 10). A base takes the proton of the O-H group, and the pair on oxygen pushes bromide out from behind (Chapter 13). You get 2,2-dimethyloxirane.
 
 *Check.* Four carbon atoms at each station: $\ce{C4H10}$, $\ce{C4H9Br}$, $\ce{C4H8}$, $\ce{C4H8O}$. No way of the three touches the skeleton, so this is right.
 :::
@@ -85,7 +87,7 @@ Twenty-six is a small number. There is a smaller one. Ask of each way what the e
 The same 26 ways, coloured by what the electrons do. There are six kinds of steps.
 :::
 
-*A pair comes and a group goes* is the largest kind, with eight ways: 12, 13, 14, 15, 20, 22, 25 and 26. The epoxide belongs here too, for its ring is a leaving group that stays tied to the molecule. *A hydrogen and a group go* has three: 11, 23 and 24. Does 24 surprise you? In an oxidation the group sits on the oxygen atom and not on carbon, and the new double bond is a C=O. *A cloud takes a proton or bromine* has five: 2, 4, 5, 19 and 21. *One electron at a time* has three: 1, 3 and 17. In four ways, 6, 7, 8 and 10, *one partner makes both bonds* and does it from one side. And three ways, 9, 16 and 18, happen *on a metal*. Our curved arrows are not much help there, and we said so.
+*A pair comes and a group goes* is the largest kind, with nine ways: 8, 12, 13, 14, 15, 20, 22, 25 and 26. The epoxide belongs here twice. When its ring closes, the pair and the leaving group sit in one molecule, and when it opens, the leaving group stays tied to the molecule. *A hydrogen and a group go* has three: 11, 23 and 24. Does 24 surprise you? In an oxidation the group sits on the oxygen atom and not on carbon, and the new double bond is a C=O. *A cloud takes a proton or bromine* has five: 2, 4, 5, 19 and 21. *One electron at a time* has three: 1, 3 and 17. In three ways, 6, 7 and 10, *one partner makes both bonds* and does it from one side. And three ways, 9, 16 and 18, happen *on a metal*. Our curved arrows are not much help there, and we said so.
 
 What is this good for? Suppose you meet a new partner next year, one that is not in the table. You will not find its number. But you can ask which of the six kinds it could belong to. If it brings a rich pair, it can come where a group goes. If it brings a proton, a cloud can take it. So you have a first guess for a reaction that you have never seen, and the five gates will tell you if the guess is any good.
 
