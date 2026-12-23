@@ -22,7 +22,7 @@ Trong bệnh viện, một cái máy nhỏ đọc sodium, potassium, calcium, ch
 
 ## Chương này dẫn đến đâu
 
-Chương 13 lập một bảng cân đối cho một con số từ điện cực. Chương 14 nhìn lại sự trôi, với những biểu đồ cho cả nhiều tháng. Tập A7 mở điện cực so sánh và bức vách của màng ra xem, và cố ý cho một dòng điện chạy qua. Vì sao độ dốc là $RT \ln 10 / F$ thì P7, Chương 5 kể. Còn cách đặt đường thẳng tốt nhất qua các điểm, với trọng số cho những điểm tốt, thì ở F3, Chương 9.
+Chương 13 lập một bảng thành phần cho một con số từ điện cực. Chương 14 nhìn lại sự trôi, với những biểu đồ cho cả nhiều tháng. Tập A7 mở điện cực so sánh và bức vách của màng ra xem, và cố ý cho một dòng điện chạy qua. Vì sao độ dốc là $RT \ln 10 / F$ thì P7, Chương 5 kể. Còn cách đặt đường thẳng tốt nhất qua các điểm, với trọng số cho những điểm tốt, thì ở F3, Chương 9.
 
 ## Những cuốn sách khác
 
