@@ -18,7 +18,7 @@ That is the whole answer to the question about the nose. The molecules in your n
 
 ## Crystals under a lens {#sec:mir-pasteur}
 
-In 1848 Louis Pasteur, 26 years old, had a riddle on his table. There were two acids from the making of wine, with the same formula. One turned light and the other, called racemic acid, did not. He let a salt of the second one crystallise and looked at the crystals through a lens. They had small extra faces on their edges, and these faces sat on some crystals to the right and on others to the left. The crystals had hands [@flack2009].
+In 1848 Louis Pasteur, a chemist of 25 years, had a riddle on his table. There were two acids from the making of wine, with the same formula. One turned light and the other, called racemic acid, did not. He let a salt of the second one crystallise and looked at the crystals through a lens. They had small extra faces on their edges, and these faces sat on some crystals to the right and on others to the left. The crystals had hands [@flack2009].
 
 ::: figure fig:mir-crystals {fig=o1-06-pasteur-crystals width=1}
 Two crystals that are mirror images, drawn in a simple way. The real crystals of this salt have more faces, and the small ones are hard to see.
@@ -33,14 +33,14 @@ From one heap to two heaps, and from the heaps to the polarimeter.
 Pasteur was a careful observer, and he was also lucky. Most racemates do not do this. They crystallise with left and right molecules side by side in each crystal, as in the racemate of tartaric acid that you met in @sec:mir-what-differs. Then every crystal is the same, and no lens helps.
 
 ::: figure fig:mir-bottle {fig=o1-06-bottle-of-left-tartrate width=0.75}
-A glass with crystals of the left-turning ammonium tartrate, from the Pasteur Museum in Paris. The French label says that it was made from the racemate by fermentation. Photograph by Marie-Lan Taÿ Pamart, CC BY 4.0.
+A bottle with crystals of the left-turning ammonium tartrate, from the Pasteur Museum in Paris. The French label says that it was made from the racemate by fermentation. Photograph by Marie-Lan Taÿ Pamart, CC BY 4.0, unchanged.
 :::
 
 ## Apart with a helper {#sec:mir-helper}
 
 Most mixtures need another way. Pasteur found two more, and both use a third hand.
 
-*A helper with one hand.* Take a mixture of two hands of an acid, and call them L and D here. Let each molecule form a salt with a base that has one hand only, for example quinine from a tree. Now there are two salts, L with quinine and D with quinine. Their relation is that of a left and a right hand in the same glove. They are diastereomers, so one may dissolve less well than the other and crystallise first. After that the quinine is taken away again, and one hand of the acid is left. Pasteur did it in 1853 [@flack2009].
+*A helper with one hand.* Take a mixture of two hands of an acid, and call them L and D here. Let each molecule form a salt with a base that has one hand only, for example quinine from a tree. Now there are two salts, L with quinine and D with quinine. Their relation is that of a left and a right hand in the same glove. They are diastereomers, so one may dissolve less well than the other and crystallise first. After that the quinine is taken away again, and one hand of the acid is left. Pasteur showed in 1853 that this way works [@flack2009].
 
 ::: figure fig:mir-helper {fig=o1-06-apart-with-a-helper width=1}
 A mirror pair cannot be sorted. With one hand of a helper it becomes two different salts, and these can.
@@ -52,10 +52,10 @@ Today a chemist who asks for the shares of a mixture lets it flow through a long
 
 ## Three points of a pocket {#sec:mir-pocket}
 
-How does a protein know the hand of a small molecule? In a simple picture the protein has a pocket with three places that fit three groups. @fig:mir-pocket has the two hands of ibuprofen and such a pocket. If you turn the one hand, all three groups come to their places. If you turn the other, you get two of them right and never the third.
+How does a protein know the hand of a small molecule? In a simple picture the protein has a pocket with three places that fit three groups. @fig:mir-pocket has the two hands of ibuprofen and such a pocket. If you turn the one hand, all three groups come to their places. If you turn the other in all ways, you get two of them right at best, and never the third.
 
 ::: figure fig:mir-pocket {fig=o1-06-two-hands-one-pocket width=0.95 interactive=two-hands-one-pocket}
-Two hands of ibuprofen above a pocket with three places. The pocket is invented and simple. A real one is a crowd of hundreds of atoms that move.
+The two hands of ibuprofen on a pocket with three places, seen from above. The pocket is invented and simple. A real one is a crowd of hundreds of atoms that move.
 :::
 
 One place or two would not be enough. With two points you can turn both hands so that they fit. Only with the third point does the pocket ask for a hand.
@@ -74,7 +74,7 @@ It is tempting to say now that one hand is good and the other is bad. Two well-k
 Ibuprofen changes one way in the body, from *R* to *S*. Thalidomide changes both ways.
 :::
 
-*Ibuprofen.* The *S* form is the one that works against pain. But the *R* form is not lost. An enzyme of the body changes a large part of it into *S*, on average about 63 percent of a dose [@choi2023]. In another study the range is 35 to 70 percent [@portoles2025].
+*Ibuprofen.* The *S* form is the one that works against pain. But the *R* form is not lost. An enzyme of the body changes a large part of it into *S*, on average about 63 percent of a dose of *R* [@choi2023]. In another study the range is 35 to 70 percent [@portoles2025].
 
 *Thalidomide.* In the late 1950s it was sold as a racemate for sleep and against sickness, also to women who were pregnant. Many children were born with badly formed arms and legs. In 1979 a study with animals found that only the *S* form did this. So one often reads that the harm would not have happened with the pure *R* form. But the two forms turn into each other. In serum, the clear part of blood, half of the way to the mixture is done in about one hour [@tokunaga2018]. Whoever takes one hand soon has both in the body. Why the animals with *R* were spared is still studied.
 

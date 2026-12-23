@@ -3,7 +3,7 @@ title: Left and Right
 ---
 
 ::: figure fig:mir-opening {fig=o1-06-opening-three-looks width=1}
-The same screen, three times, seen through the same sunglasses. Between the second look and the first only a glass of sugar water has changed place. This is a drawing and not a photograph.
+The same screen, three times, seen through the same sunglasses. From the first look to the second only one thing is new, a glass of sugar water. For the third look the glasses are turned further. This is a drawing and not a photograph.
 :::
 
 A computer screen shows a plain green field. Somebody looks at it through polarising sunglasses and turns the glasses slowly in front of one eye. At one position the screen goes black. It is still on, and to everybody else in the room it is as bright as before.

@@ -13,7 +13,7 @@ Two molecules with one formula, and the questions that sort them.
 - *A specific rotation* belongs to a substance in one solvent, at one temperature, with light of one colour. Without them it is half a number.
 - *Half and half.* A racemate has equal parts and turns nothing. The excess $e$ is the share of one hand minus the share of the other. The larger share is $(100 + e)/2$.
 - *More centres.* With $k$ centres there are at most $2^k$ forms. Each form with a hand has one enantiomer. All others are its diastereomers.
-- *What differs.* Two enantiomers agree in everything that has no hand: melting, boiling, dissolving in water. They differ when they meet something with a hand. Diastereomers differ in everything.
+- *What differs.* Two enantiomers agree in everything that has no hand: melting, boiling, dissolving in water. They differ when they meet something with a hand. Diastereomers can differ in every property.
 - *Taking apart.* A lens and tweezers in rare cases, one hand of a helper, or a living thing. Each time the third thing has a hand, even if it is only the eye of the chemist.
 - *From no hand to no hand.* If nothing in the flask has a hand, a new centre comes out half *R* and half *S*.
 

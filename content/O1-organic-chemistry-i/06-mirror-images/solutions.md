@@ -134,7 +134,7 @@ a. $66.5 \times 1.0 \times 0.100 = +6.65$°. b. One mole of table sugar has 342.
 :::
 
 ::: answer exr:mir-chlorides-1937
-With 53.8° the excesses are 21.6, 63.2, 66.0, 72.9 and 87.6 %. With 60° each of them gets smaller.
+With 53.8° the excesses are 21.6, 63.2, 66.0, 72.9 and 87.5 %. With 60° each of them gets smaller.
 :::
 
 ::: solution exr:mir-chlorides-1937
@@ -146,9 +146,9 @@ With 53.8° as the pure hand:
 | −34.0° | 63.2 % | 81.6 and 18.4 |
 | +35.5° | 66.0 % | 83.0 and 17.0 |
 | −39.2° | 72.9 % | 86.4 and 13.6 |
-| −47.1° | 87.6 % | 93.8 and 6.2 |
+| −47.1° | 87.5 % | 93.8 and 6.2 |
 
-For the third sample the right-turning hand is in excess, and for the others the left-turning one. If the pure hand has 60°, you divide by a larger number, and each excess gets smaller. The best one falls from 87.6 % to 78.5 %.
+For the third sample the right-turning hand is in excess, and for the others the left-turning one. If the pure hand has 60°, you divide by a larger number, and each excess gets smaller. The best one falls from 87.5 % to 78.5 %.
 :::
 
 ## Three stars
@@ -182,7 +182,7 @@ Look for mirror planes that stand upright on the ring.
 :::
 
 ::: answer exr:mir-ring-count
-There are six forms, and @fig:mir-answer-rings has them all. 1,1: one form, no hand. 1,2: three forms. The *cis* form has a plane between the two groups and no hand, and the *trans* form has two hands. 1,3: two forms, *cis* and *trans*, and neither has a hand. A plane goes through both corners with the groups. At such a corner the two ways round the ring are equal, so the four groups are not all different. An exchange still gives another molecule, and that is why there are two forms. But the two are diastereomers and not mirror images.
+There are six forms, and @fig:mir-answer-rings has them all. 1,1: one form, no hand. 1,2: three forms. The *cis* form has a plane between the two groups and no hand, and the *trans* form has two hands. 1,3: two forms, *cis* and *trans*, and neither has a hand. A plane goes through both corners with the groups. At such a corner the two ways round the ring are equal, so the four groups are not all different. But @def:mir-stereocentre asks for less: an exchange must give another molecule. Here it turns *cis* into *trans*, so these corners count, and there are two forms. But the two are diastereomers and not mirror images.
 
 ::: figure fig:mir-answer-rings {fig=o1-06-answer-ring-count width=1}
 Six forms of dimethylcyclobutane. Two of them have a hand.

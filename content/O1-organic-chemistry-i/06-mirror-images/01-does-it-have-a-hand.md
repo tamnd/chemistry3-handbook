@@ -63,7 +63,7 @@ In 2-bromopropane the marked carbon atom has $\ce{Br}$, $\ce{H}$, $\ce{CH3}$ and
 In 2-bromobutane the four neighbours are $\ce{Br}$, $\ce{H}$, $\ce{CH3}$ and $\ce{CH2CH3}$. Each exchange of two of them gives a different molecule. There are two of them, (*R*)-2-bromobutane and (*S*)-2-bromobutane.
 
 ::: definition def:mir-stereocentre (Stereocentre) {lean="none: a definition in words"}
-An atom is a **stereocentre** if an exchange of two of its groups gives a molecule that no turn brings back onto the first one. In this chapter it is always a carbon atom with four single bonds and four different groups, and we say *centre* for short.
+An atom is a **stereocentre** if an exchange of two of its groups gives a molecule that no turn brings back onto the first one. In this chapter it is nearly always a carbon atom with four single bonds and four different groups, and we say *centre* for short.
 :::
 
 You can try both molecules in @fig:mir-onto-itself. The large balls are the molecule and the small ones its mirror image. The number tells how far apart like atoms are on average. For 2-bromopropane one turn brings it to zero. For 2-bromobutane it never gets there.
@@ -101,13 +101,15 @@ So the two tests help each other. The table shows which answers are safe.
 | two centres or more | may have a hand | look for a mirror plane, or compare the two ends |
 | no centre and no plane | has a hand in rare cases | build the model and its image |
 
+"No plane" is a sign and not yet a proof. There is a second and rarer way to be without a hand: a point in the middle, through which each atom has a partner on the other side. So if you find no plane, compare the molecule with its image.
+
 The last line is rare in this volume. When you see a carbon atom between two double bonds, or a crowded molecule that is wound like a screw, build it from clay and toothpicks, as in @lab:han-mirror-models.
 
 ## A molecule that bends has many shapes {#sec:mir-bends}
 
 Hold on. Chapter 5 is about molecules that turn about their single bonds. Butane has a bent shape in which its chain is wound a little to the right, and another one in which it is wound to the left. These two shapes are mirror images, and they do not match. Does butane have a hand after all?
 
-For a short time a single molecule does. But at room temperature it turns from one shape into the other many millions of times in a second. In a bottle there are as many of one as of the other at each moment, and nobody can keep them apart. So we agree on this: a *substance* has a hand if its molecules cannot get from one hand to the other by turns about single bonds only. For this question you may put the molecule into any shape that it can reach. If one of these shapes has a mirror plane, the substance has no hand.
+For a short time a single molecule does. But at room temperature it turns from one shape into the other billions of times in a second. In a bottle there are as many of one as of the other at each moment, and nobody can keep them apart. So we agree on this: a *substance* has a hand if its molecules cannot get from one hand to the other by turns about single bonds only. For this question you may put the molecule into any shape that it can reach. If one of these shapes has a mirror plane, the substance has no hand.
 
 With 2-bromobutane no turn about a bond helps. To make (*S*) from (*R*) you must break a bond at the centre. That is why the bottle keeps its hand for years, and why it can tell us in Chapter 8 which bond was broken, and from which side.
 

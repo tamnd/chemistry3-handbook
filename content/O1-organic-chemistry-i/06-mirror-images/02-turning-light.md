@@ -31,7 +31,7 @@ The parts of a polarimeter. The two arrows on the dials show the swing of the li
 The person at the eyepiece looks *into* the light, toward the lamp. If the film must be turned in the direction of the hands of a clock, the angle $\alpha$ is positive, and the substance gets the sign (+). Against the clock, $\alpha$ is negative and the sign is (−). A mirror image turns the light by the same angle the other way.
 
 ::: figure fig:mir-old-polarimeter {fig=o1-06-old-polarimeter width=0.75}
-A polarimeter in the Museum of Science and Technology in Belgrade. The tube with the solution lies in the trough, and the scale is the round disc. Photograph by Miloš Jurišić, CC BY-SA 3.0, unchanged.
+A polarimeter in the Museum of Science and Technology in Belgrade. The solution has its place in the middle, between the two brass tubes, and the scale is on the round disc at the right. Photograph by Miloš Jurišić, CC BY-SA 3.0, unchanged.
 :::
 
 ## Why does a crowd of molecules turn light? {#sec:mir-crowd}
@@ -91,7 +91,7 @@ For table sugar in water $[\alpha]_\mathrm{D}^{20}$ is +66.5. The tables of 1918
 
 *The data.* $\rho = 100/200 = 0.50$ g/mL, and $l = 10$ cm = 1.0 dm.
 
-*The angle.* $\alpha = 66.5 \times 1.0 \times 0.50 = 33.25$, so about +33°. The film must be turned by a third of a right angle, with the clock.
+*The angle.* $\alpha = 66.5 \times 1.0 \times 0.50 = 33.25$, so about +33°. The film must be turned by a little more than a third of a right angle, with the clock.
 
 *Half the depth.* At 5 cm, $l = 0.50$ dm, and the angle is half as large, about +17°.
 

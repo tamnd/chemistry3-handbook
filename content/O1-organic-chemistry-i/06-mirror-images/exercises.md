@@ -65,7 +65,7 @@ Draw (*R*)-2-bromobutane with one full and one broken wedge. Now look along the 
 ::: exercise exr:mir-four-reactions {level=2 kind=context}
 Four plans on paper. Which of them can give a product with an excess of one hand? Give a reason for each.
 
-a. Propanal and hydrogen cyanide give $\ce{CH3CH2-CH(OH)-CN}$, in water, with a little base. b. The same, with an enzyme from almonds in the water. c. (*S*)-Butan-2-ol is changed into its ester with acetic acid, and no bond at the centre is broken. d. (*R*)-2-Bromobutane loses HBr and becomes but-2-ene.
+a. Propanal and hydrogen cyanide give $\ce{CH3CH2-CH(OH)-CN}$, and nothing with a hand takes part. b. The same, with an enzyme from almonds. c. (*S*)-Butan-2-ol is changed into its ester with acetic acid, and no bond at the centre is broken. d. (*R*)-2-Bromobutane loses HBr and becomes but-2-ene.
 :::
 
 ::: exercise exr:mir-zero {level=2 kind=context}
@@ -77,13 +77,13 @@ A clear syrup is made of table sugar and water only. 15 mL of it are filled up w
 :::
 
 ::: exercise exr:mir-honey {level=2 kind=data}
-Table sugar in water with a little acid falls apart into two smaller sugars: $\ce{C12H22O11 + H2O -> C6H12O6 + C6H12O6}$. One is glucose with +52.6, the other fructose with −89.4 [@nbs1918].
+Table sugar in water with a little acid falls apart into two smaller sugars: $\ce{C12H22O11 + H2O -> C6H12O6 + C6H12O6}$. One is glucose with +52.6, the other fructose with −89.4 [@nbs1918]. These two values are for solutions with about 5 percent of the sugar, as here. In stronger solutions they are a little different.
 
 a. A solution has 10.0 g of table sugar in 100 mL. Calculate its angle in a tube of 10 cm. b. Now all of the sugar has fallen apart, and the volume is still 100 mL. What is the angle? c. The product is called *invert sugar*. Where does the name come from? d. Honey is mostly glucose and fructose. To which side do you expect it to turn light, and what must you know to be sure?
 :::
 
 ::: exercise exr:mir-chlorides-1937 {level=2 kind=data}
-@fig:mir-problem-1937 has the angles of five samples of 1-phenylethyl chloride, which three chemists used in 1937 [@hughes1937phenyl]. They did not know the pure hand. The best sample that anybody had made turned light by 53.8° in the same tube. Read the five angles and calculate the excess and the shares, as if 53.8° were the pure hand. Then suppose that the pure hand has 60°. Do your excesses get larger or smaller?
+@fig:mir-problem-1937 has the angles of five samples of (1-chloroethyl)benzene, called 1-phenylethyl chloride in the paper, which three chemists used in 1937 [@hughes1937phenyl]. They did not know the pure hand. The best sample that anybody had made turned light by 53.8° in the same tube. Read the five angles and calculate the excess and the shares, as if 53.8° were the pure hand. Then suppose that the pure hand has 60°. Do your excesses get larger or smaller?
 :::
 
 ::: figure fig:mir-problem-1937 {fig=o1-06-problem-angles-1937 width=0.95}

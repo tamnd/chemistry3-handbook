@@ -48,7 +48,7 @@ Write down a guess. In the halides, the excess of one hand is about ______ %.
 
 - **A and B.** Both were made with hydrogen bromide, and yet A kept 96 percent of the excess and B only 78. So the name of a reaction does not tell how clean it is. The table has no column that explains the difference. Do you have an idea? Write it down. You can test it in Chapter 8.
 - **The signs.** In each sample the sign changed. Does that mean that the molecules were turned inside out? You cannot say so from this table. An alcohol and a bromide are two substances, and the sign belongs to a substance, not to a shape (@sec:mir-three-things). To answer the question you need a further reaction whose way at the centre is known. In Chapter 8 the same three chemists find one.
-- **The uncertain 33.8.** With 35.1 the excess is 84.8 % for A and 69.9 % for B. So the last digit in your table means nothing, and the first one can be trusted. The *ratio* of A to B stays the same, whatever the pure hand is.
+- **The uncertain 33.8.** With 35.1 the excess is 84.8 % for A and 69.9 % for B. So the excess is known to about three percent, and the digit after the point means nothing. The *ratio* of A to B stays the same, whatever the pure hand is.
 
 Keep your table. You will need sample B again.
 
@@ -56,3 +56,5 @@ Keep your table. You will need sample B again.
 
 - In another experiment they used a bromide with −30.28. What are its shares?
 - The paper gives the angles with two digits after the point. How large is the error of an excess if the angle is wrong by 0.05 and the pure hand is certain? Which of the two uncertainties is more important?
+
+Compare your numbers. The bromide with −30.28 has an excess of 89.6 %, so its shares are 94.8 and 5.2 %. An angle that is wrong by 0.05 changes an excess by $100 \times 0.05/33.8 = 0.15$ percent. The pure hand is known to about four percent only, so that is the uncertainty to work on.
