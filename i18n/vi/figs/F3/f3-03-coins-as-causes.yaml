@@ -1,0 +1,4 @@
+"push number": "lần đẩy thứ"
+"true value": "giá trị thật"
+"ways that end here": "số cách kết thúc ở đây"
+"Three zigzag lines start at the true value and go up or down by half a step, ten times. They end one step above, two steps below and three steps above the true value. On the right, bars show how many of the 1024 ways end at each height: 1 at five steps up, 252 at the true value, 1 at five steps down.": "Ba đường gấp khúc bắt đầu ở giá trị thật và lên hoặc xuống nửa bậc, mười lần. Chúng kết thúc cao hơn giá trị thật một bậc, thấp hơn hai bậc và cao hơn ba bậc. Bên phải, các thanh cho biết có bao nhiêu trong 1024 cách kết thúc ở mỗi độ cao: 1 cách ở năm bậc phía trên, 252 cách ở giá trị thật, 1 cách ở năm bậc phía dưới."
