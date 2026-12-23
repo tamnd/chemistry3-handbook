@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o1-03-move-the-chlorine from figs/O1/o1-03-move-the-chlorine.py, function move; fig:whe-move -->
-<metadata id="m3-figure">{"name": "o1-03-move-the-chlorine", "source": "figs/O1/o1-03-move-the-chlorine.py", "function": "move", "labels": ["fig:whe-move"], "sha256": "cf74c352f8aa1fd59911d2ba65c959a4dcfc70442142d13f2275f0c5aa53986e", "kind": "graph", "alt": "Three skeletal formulas with one chlorine atom each and three bars. In 2-chloropropanoic acid the chlorine is on the carbon beside the acid group and lowers the pKa by 1.99. In 3-chlorobutanoic acid it is one carbon farther and lowers it by 0.6. In 4-chloropentanoic acid it is two carbons farther and lowers it by 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-move-the-chlorine", "source": "figs/O1/o1-03-move-the-chlorine.py", "function": "move", "labels": ["fig:whe-move"], "sha256": "a7777b1482956b5072ff2c9a46e2326c6c464b12668c5e3750b6bd981d31e15d", "kind": "graph", "alt": "Three skeletal formulas with one chlorine atom each and three bars. In 2-chloropropanoic acid the chlorine is on the carbon beside the acid group and lowers the pKa by 1.99. In 3-chlorobutanoic acid it is one carbon farther and lowers it by 0.6. In 4-chloropentanoic acid it is two carbons farther and lowers it by 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,3 +7,8 @@ layout:
   by: hand
   xy:
     - [0, 0]
+space:
+  source: "calculated: the places with the least energy with B3LYP/def2-SVPD, PySCF 2.15.1, data/O1/charges-o1"
+  xyz:
+    - [0, 0, 0]
+    - [-1.4292, 0, -0]

@@ -93,11 +93,12 @@ def _area(line):
     return 0.5 * np.sum(p[:, 0] * np.roll(p[:, 1], -1) - np.roll(p[:, 0], -1) * p[:, 1])
 
 
-def chargemap(c, mol, charges, at=(0.0, 0.0), turn=0.0, tilt=0.0, scale=0.5, xyz=None, balls=True, signs=(), cell=0.045):
+def chargemap(c, mol, charges, at=(0.0, 0.0), turn=0.0, tilt=0.0, scale=0.5, xyz=None, balls=True, signs=(), cell=0.045, steps=STEPS):
     """The map of one molecule with its middle at `at`. charges is {number of the atom: charge in e} for the atoms of the
     solid record, numbered from 1; an atom that is not there has no charge. The sum must be the charge of the molecule. balls
     draws the sticks and balls through the skin. signs is a list of (number of an atom, "+" or "-"): the sign stands on the skin, on the outer side of that atom.
-    Gives the places of the atoms on the page."""
+    steps are for ions only: the whole skin of an ion is far beyond the last step of the molecules, so ions have a scale of their own,
+    and the caption must say so. Gives the places of the atoms on the page."""
     full, places = mo.solid(mol)
     places = np.asarray(places if xyz is None else xyz, float)
     q = np.array([charges.get(i + 1, 0.0) for i in range(len(full.atoms))])
@@ -128,7 +129,7 @@ def chargemap(c, mol, charges, at=(0.0, 0.0), turn=0.0, tilt=0.0, scale=0.5, xyz
 
     fill(inside, "#F6F6F4")
     for sign, ink in ((-1, RICH), (1, POOR)):
-        for k, s in enumerate(STEPS):
+        for k, s in enumerate(steps):
             fill(np.minimum(sign * V - s, 0.4 * inside), tint(ink, 0.86 - 0.15 * k))
     for line in _contours(x, y, inside):
         c.path(at + scale * np.asarray(line), color="muted", width=0.7, closed=True)
@@ -148,6 +149,9 @@ def chargemap(c, mol, charges, at=(0.0, 0.0), turn=0.0, tilt=0.0, scale=0.5, xyz
     return spots
 
 
+IONS = (0.20, 0.25, 0.30, 0.35, 0.40)     # the steps for ions with the charge -1, for all ions of the volume
+
+
 def strip(c, x, y, w, h=0.28, words=("rich", "poor")):
     """The scale of all the maps, with its left lower corner at (x, y): red with a minus to blue with a plus."""
     n = 2 * len(STEPS) + 1
@@ -161,4 +165,4 @@ def strip(c, x, y, w, h=0.28, words=("rich", "poor")):
     c.text((x + w, y + h / 2), r"\strut $+$ " + words[1], pos="right", color=POOR, gap=3)
 
 
-__all__ = ["RADIUS", "STEPS", "chargemap", "charges", "places", "strip"]
+__all__ = ["IONS", "RADIUS", "STEPS", "chargemap", "charges", "places", "strip"]
