@@ -40,7 +40,7 @@ def walk(rows=WELL, totals=TOTALS, cap=1.0, start=-7.0, most=60):
         with np.errstate(over="ignore", invalid="ignore"):
             c = 10 ** (k + a @ x)
             f = a.T @ c - t
-            misses.append(float(np.max(np.abs(f) / np.maximum(np.abs(t), 1e-30))))
+            misses.append(float(np.max(np.abs(f) / (np.abs(a).T @ c + np.abs(t)))))         # the same rule as in table.go
         if misses[-1] < 1e-9 or not np.all(np.isfinite(c)):
             break
         d = np.linalg.solve(math.log(10) * (a.T * c) @ a, -f)
@@ -161,10 +161,22 @@ def bottle(c, x, y, w, h, fill="#DCEBFA", level=0.78, edge="ink"):
     box(c, x - 1.35 * n, y + h, x + 1.35 * n, y + 1.07 * h, RAW, edge)
 
 
+SHORT = ("H^+", "Ca^{2+}", "CO_3^{2-}", "PO_4^{3-}", "NH_3")
+SHADES = ("#F1EFE8", "#D9ECD9", "#DCE6F7", "#FBE3C2", "#E9DDF3")       # one light tint for each stone, always with its formula
+
+
+def tile(c, x, y, k, w=1.15, h=0.72, minus=False, size=""):
+    """A building stone as a tile with its formula. (x, y) is its middle. minus: the stone is taken away."""
+    box(c, x - w / 2, y - h / 2, x + w / 2, y + h / 2, "white" if minus else SHADES[k], LOST if minus else "ink", 1.0)
+    c.text((x, y), STRUT + nice(SHORT[k]), size=size, color=LOST if minus else "ink")
+    if minus:
+        c.segment((x - w / 2, y - h / 2), (x + w / 2, y + h / 2), color=LOST, width=1.1)
+
+
 X, AMOUNTS, MISSES = well()
 assert abs(X[0] + 7.601) < 5e-4 and len(MISSES) == 15 and abs(100 * bound(AMOUNTS) - 7.76) < 0.01
 assert abs(AMOUNTS["HCO3-"] - 3.862) < 5e-4 and abs(AMOUNTS["CO2"] - 0.2176) < 5e-5
 
-__all__ = ["AMOUNTS", "BAD", "CHARGE", "CHOSEN", "FINE", "GOOD", "LOST", "MISSES", "PAPER", "PITCH", "RAW", "STONES", "STRUT", "TEX", "TOTALS",
+__all__ = ["AMOUNTS", "BAD", "CHARGE", "CHOSEN", "FINE", "GOOD", "LOST", "MISSES", "PAPER", "PITCH", "RAW", "SHADES", "SHORT", "STONES", "STRUT", "TEX", "TOTALS",
            "WELL", "X", "Plot", "amount", "bottle", "bound", "box", "card", "changed", "code", "cross", "end", "lines", "nice", "page",
-           "power", "row", "say", "table", "tick", "tint", "tt", "walk"]
+           "power", "row", "say", "table", "tick", "tile", "tint", "tt", "walk"]

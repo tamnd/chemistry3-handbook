@@ -92,7 +92,7 @@ In acid there is hardly any $\ce{OH-}$. Then both balances say the same, and $\c
 $$ f = 10^{x} + 10^{\,4.757 + 2x} - 0.10. $$
 *First step.* Guess $x = -3$. Then $\ce{H+}$ is 0.00100 and $\ce{HAc}$ is $10^{-1.243} = 0.05715$. The sum is 0.05815, too small by 0.04185. The slope is $2.303 \times (0.00100 + 2 \times 0.05715) = 0.2655$. The factor 2 is there because $x$ stands twice in $\ce{HAc}$. The step is $0.04185/0.2655 = +0.158$, and the new guess is $x = -2.842$.
 
-*Second step.* $\ce{H+}$ is 0.00144 and $\ce{HAc}$ is $10^{-0.928} = 0.1181$. The sum is 0.1195, now too large by 0.0195. The slope is 0.547, the step is $-0.036$, and $x = -2.878$.
+*Second step.* $\ce{H+}$ is 0.00144 and $\ce{HAc}$ is $10^{-0.927} = 0.1183$. The sum is 0.1197, now too large by 0.0197. The slope is 0.548, the step is $-0.036$, and $x = -2.878$.
 
 The pH is 2.88. A third step changes it by 0.003.
 :::
