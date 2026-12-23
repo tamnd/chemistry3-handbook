@@ -1,0 +1,45 @@
+# Q1, chapter 3. The spread of the place is set by hand; the spread of the momentum follows, for a bell and for level 1 of a box.
+# By hand, bell with 0.1 nm: 1/(2 x 0.1) = 5 hbar/nm, product 0.5, energy of motion 0.0381 x 25 = 0.95 eV. For the box the product is 0.568.
+# The checks were computed a second time in Python, by the area under the square of the slope. The still picture is figs/Q1/q1-03-squeeze-one-widen-other.py.
+inputs:
+  - key: s
+    label: {en: "Spread of the place, nm", vi: "Độ tản của vị trí, nm"}
+    min: 0.05
+    max: 0.3
+    step: 0.01
+    start: 0.2
+  - key: box
+    label: {en: "Shape (0 bell, 1 level 1 of a box)", vi: "Hình dạng (0 chuông, 1 mức 1 của hộp)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: dp
+    label: {en: "Spread of the momentum", vi: "Độ tản của động lượng"}
+    unit: "ħ/nm"
+    digits: 2
+  - key: product
+    label: {en: "Product of the two spreads", vi: "Tích hai độ tản"}
+    unit: "ħ"
+    digits: 3
+  - key: energy
+    label: {en: "Average energy of motion", vi: "Động năng trung bình"}
+    unit: "eV"
+    digits: 2
+say:
+  bell:
+    en: "The bell has the smallest product that there is, one half, at each width."
+    vi: "Hình chuông có tích nhỏ nhất có thể, một phần hai, ở mọi bề rộng."
+  box:
+    en: "The box has a little more than one half, and the same number at each width."
+    vi: "Hộp có tích hơi lớn hơn một phần hai, và cùng một số ở mọi bề rộng."
+checks:
+  - in: {s: 0.1, box: 0}
+    out: {dp: 5, product: 0.5, energy: 0.9524950000000001, say: bell}
+  - in: {s: 0.2, box: 0}
+    out: {dp: 2.5, product: 0.5, energy: 0.23812375000000002, say: bell}
+  - in: {s: 0.1, box: 1}
+    out: {dp: 5.678618083866118, product: 0.5678618083866118, energy: 1.228592948005202, say: box}
+  - in: {s: 0.05, box: 0}
+    out: {dp: 10, product: 0.5, energy: 3.8099800000000004, say: bell}

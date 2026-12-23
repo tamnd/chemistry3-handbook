@@ -1,0 +1,60 @@
+# Q1, chapter 5. The nine shapes of the angle for s, p and d, to turn with a finger. The length of an arm is the size of the function in that direction, blue is plus and orange is minus.
+# Each function is divided by its largest size. The still picture is figs/Q1/q1-05-turn-the-shape.py.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape (1 s; 2 to 4 p along x, y, z; 5 to 9 d: xy, xz, yz, x²−y², z²)", vi: "Hình (1 s; 2 đến 4 p theo x, y, z; 5 đến 9 d: xy, xz, yz, x²−y², z²)"}
+    min: 1
+    max: 9
+    step: 1
+    start: 9
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: value
+    label: {en: "Function in the direction of your eye, the largest size is 1", vi: "Giá trị của hàm theo hướng mắt bạn, độ lớn nhất là 1"}
+    digits: 2
+  - key: nodes
+    label: {en: "Surfaces through the nucleus where the sign changes", vi: "Số mặt đi qua hạt nhân mà tại đó dấu thay đổi"}
+    digits: 0
+say:
+  ball:
+    en: "The same value in each direction. You can turn as you like and see no change."
+    vi: "Giá trị như nhau theo mọi hướng. Bạn xoay thế nào cũng không thấy gì thay đổi."
+  node:
+    en: "You look along a node. In this direction the function is zero, at each distance from the nucleus."
+    vi: "Bạn đang nhìn dọc theo một nút. Theo hướng này hàm bằng không, ở mọi khoảng cách tới hạt nhân."
+  plus:
+    en: "A blue part points at you more or less. Turn until the number is zero: then you look along a node."
+    vi: "Một phần màu xanh đang hướng về phía bạn. Hãy xoay đến khi con số bằng không: lúc ấy bạn nhìn dọc theo một nút."
+  minus:
+    en: "An orange part points at you more or less. Turn until the number is zero: then you look along a node."
+    vi: "Một phần màu cam đang hướng về phía bạn. Hãy xoay đến khi con số bằng không: lúc ấy bạn nhìn dọc theo một nút."
+# The direction of the eye is (cos b cos a, -cos b sin a, sin b) for the turn a and the tilt b.
+checks:
+  - in: {shape: 1, turn: 40, tilt: 10}
+    out: {value: 1, nodes: 0, say: ball}
+  - in: {shape: 4, turn: 0, tilt: 30}
+    out: {value: 0.5, nodes: 1, say: plus}
+  - in: {shape: 4, turn: 70, tilt: 0}
+    out: {value: 0, nodes: 1, say: node}
+  - in: {shape: 9, turn: 70, tilt: 0}
+    out: {value: -0.5, nodes: 2, say: minus}
+  - in: {shape: 9, turn: 0, tilt: 90}
+    out: {value: 1, nodes: 2, say: plus}
+  - in: {shape: 8, turn: 90, tilt: 0}
+    out: {value: -1, nodes: 2, say: minus}
+  - in: {shape: 5, turn: -45, tilt: 0}
+    out: {value: 1, nodes: 2, say: plus}
+  - in: {shape: 6, turn: 180, tilt: 45}
+    out: {value: -1, nodes: 2, say: minus}

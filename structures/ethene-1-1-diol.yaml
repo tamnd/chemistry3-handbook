@@ -1,0 +1,12 @@
+id: ethene-1-1-diol
+name: ethene-1-1-diol
+formula: C2H4O2
+charge: 0
+smiles: "C=C(O)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, -0.5]
+    - [0, 1]

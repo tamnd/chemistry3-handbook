@@ -81,7 +81,7 @@ Each main idea appears in three views, side by side in one figure (D7). This is 
 - **A curved arrow starts at electrons:** at a lone pair or a bond, never at a proton. Each step of a mechanism keeps atoms, charge and electrons.
 - **An energy has its basis.** Write ΔH° or ΔG° with the temperature, the standard pressure of 1 bar and "per mole of reaction as written". Never use ΔG° for a mixture that is not at standard conditions: there, ΔG and the reaction quotient decide.
 - **Names follow IUPAC,** with the common name at first use: ethanoic acid (acetic acid).
-- **Mathematics comes from Math 3.0 and physics from Physics 3.0 (D5).** Do not teach again what they teach. Remind in one sentence and link to the home, as `math3:N1`.
+- **Mathematics comes from Math 3.0 and physics from Physics 3.0 (D5).** Do not teach again what they teach. Remind in one sentence and name the home by its code, as math3:N1, with no backquotes. The reader gets "Volume N1 of Mathematics 3.0" ([content-format.md](content-format.md), section 8).
 - **Mathematical results.** A result that the volume proves itself uses the `theorem` and `proof` blocks of Math 3.0, with hypotheses first.
 - **Labels.** Each law, model, definition, derivation and statement has a label, unique in the book. The slug starts with the three letters that the plan of the volume gives to the chapter, as `fas` for "How Fast?" of P2: `der:fas-first-order` (D22). A label never changes after a release.
 
@@ -238,7 +238,7 @@ A Lean box shows the Lean statement of a main result. The writer writes only the
 ## 12. Cross references, history and names
 
 - **A reference uses a label.** `chb` prints the number. A reference to another volume prints its code, as "P2, Section 6.2".
-- **A code that mixes the projects** is `chemistry3:O1`, `physics3:Q2` or `math3:N4`.
+- **A code that mixes the projects** is `chemistry3:O1`, `physics3:Q2` or `math3:N4`. In a chapter write math3: and physics3: codes with no backquotes: `chb` prints them in words.
 - **A name and a date only where the source is certain.** Otherwise describe the result without a name.
 - **No history myths.** The dream of Kekulé and the lone genius of Lavoisier are told only with their sources and the doubt about them.
 - **Each name of a person in the notes has a year and a source.**
