@@ -21,11 +21,11 @@ Two tablets in water, at the start, after one minute and after two hours. The ri
 ::: remark rem:pil-read-first (What this chapter does not do)
 This box stands at the start of the chapter and again after its summary.
 
-- **The chapter tells what a tablet is. It never tells you what to take.** The leaflet, the pharmacist and the doctor do that.
+- **The chapter tells what a tablet is. It never tells you what to take, and never what to stop taking.** The leaflet, the pharmacist and the doctor do that.
 - No number here is a dose for a person. For this chapter no tablet leaves its pack, and nobody crushes, cuts, opens, mixes or tastes one.
 - **One substance has many names and is in many products.** The poison centre says it like this: "Do NOT take more than one product containing acetaminophen at a time" [@poisoncontrolacetaminophen2026]. In many countries acetaminophen is called paracetamol.
 - The product stays in its first bottle with its label, locked away or out of sight and reach of children, and never in a cup or a drink bottle.
-- **Has somebody swallowed a medicine by mistake, or too much of one, or perhaps?** Call the poison centre or the emergency number of your country at once. Do not wait until something shows, and do not make the person throw up.
+- **Has somebody swallowed a medicine by mistake, or too much of one, or perhaps?** Call the poison centre or the emergency number of your country at once. Do not wait until something shows, and do not make the person throw up. A person who is hard to wake, who breathes badly or who has a fit needs the emergency number at once.
 :::
 
 ## Goals

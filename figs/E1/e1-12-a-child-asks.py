@@ -10,7 +10,7 @@ COLOURS = "real"
 
 @figure("e1-12-a-child-asks", size=(FULL, 2.9), kind="story",
         alt="Left: the head and chest of a man, with a mark on his forehead. From his mouth one arrow, A, goes up to the forehead, and one, B, goes down "
-            "to the stomach. Middle: a table with one tablet and a glass of water. Right: a small girl who asks: How does the tablet know that it must go to "
+            "to the stomach. Middle: the tablet in his open hand, and a table with a glass of water. Right: a small girl who asks: How does the tablet know that it must go to "
             "your head?")
 def child_asks(c):
     page(c, FULL, 2.9)
@@ -38,7 +38,9 @@ def child_asks(c):
     for q in (6.05, 8.5):
         block(c, q, 0.1, q + 0.15, 1.55, color="ink", width=0.7, fill="#C8A46E")
     glass(c, 7.55, 1.75, 1.0, 1.7, 1.25)
-    tablet(c, (6.6, 1.96), 0.8, 0.36)
+    c.path([(4.75, 1.55), (5.05, 2.05), (5.95, 2.92), (6.2, 2.6), (5.3, 1.45)], closed=True, color="muted", width=0.9, fill="#BFD0E3")   # his arm
+    c.path(ellipse((6.5, 2.83), 0.52, 0.17), closed=True, color="muted", width=0.9, fill=SKIN)
+    tablet(c, (6.55, 3.14), 0.7, 0.32)
     person(c, (10.9, 0.1), 0.47, dress="#E8B84A")
     c.circle((10.78, 3.52), 0.03, fill="ink", color="ink")
     c.circle((11.02, 3.52), 0.03, fill="ink", color="ink")

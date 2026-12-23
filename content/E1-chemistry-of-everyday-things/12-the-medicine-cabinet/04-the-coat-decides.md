@@ -34,7 +34,7 @@ The same amount of the same substance in three tablets: a plain one, one that wa
 
 ## Why some tablets must not be broken {#sec:pil-do-not-break}
 
-A slow tablet has to last for a whole day, so it can hold the amount of several plain ones. That is safe as long as the net is whole. And if somebody crushes it, or chews it because it is so large?
+A slow tablet has to last for a whole day, so it can hold the amount of several plain ones. That is planned, and it holds as long as the net is whole. And if somebody crushes it, or chews it because it is so large?
 
 The net is gone, and everything comes out at once. The pharmacists of the health service in England write for their colleagues that this can mean higher levels in the blood and a risk of poisoning [@spscrushing2025]. With a coat that waits, the crushed tablet lets the acid in, and the substance may not work any more. @fig:pil-do-not-break is the reason for a short line in many leaflets.
 

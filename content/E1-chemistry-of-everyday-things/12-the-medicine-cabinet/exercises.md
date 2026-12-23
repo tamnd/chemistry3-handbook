@@ -64,7 +64,7 @@ Three tablets with the same substance are tested in glass vessels, first for two
 
 1. Which of the curves belongs to a plain tablet, which to one with a coat that waits, and which to one that lets go slowly?
 2. Which tablets pass the test with the acid (@sec:pil-coat-waits)?
-3. Somebody crushes each of the three first. Draw the new curves.
+3. On paper: somebody crushes each of the three first. Draw the new curves.
 :::
 
 ::: figure fig:pil-problem-three-liquids {fig=e1-12-problem-three-liquids width=1}

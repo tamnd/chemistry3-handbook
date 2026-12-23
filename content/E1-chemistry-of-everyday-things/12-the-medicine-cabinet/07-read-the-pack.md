@@ -10,7 +10,7 @@ Write two predictions first. I find the active ingredient of a new pack in _____
 
 ::: lab lab:pil-pack (Three packs, and one of yours) {kind=activity materials=none}
 
-**No tablet leaves its pack in this lab.** Everything that you need is printed on the outside. A child does it together with an adult, and the adult holds the real pack.
+**No tablet leaves its pack in this lab.** Everything that you need is printed on the outside. A child does it together with an adult, and the adult holds the real pack. The adult takes the pack out, stays with it, and puts it back into its place at once afterwards. No child under six years is in the room.
 
 The packs of @fig:pil-three-packs are invented, and so are their names. The letters A, B and C stand for active ingredients.
 
@@ -62,4 +62,8 @@ And for a headache only? The second active ingredient comes along, with its own 
 
 ## Change one thing
 
-Put your own packs in a row, all closed, and write only the active ingredients on a sheet of paper. Is one of them there twice? Hang the sheet inside the door of the cabinet, beside the number of the poison centre. When you ask in a pharmacy whether a new product fits, bring this sheet with you.
+An adult puts the packs of the house in a row, all closed, and stays with them the whole time. No child under six years is in the room. Write only the active ingredients on a sheet of paper, and then the adult puts the packs back at once.
+
+Is one of them there twice? If somebody has taken both, call the poison centre at once, also when the person feels well (@pit:pil-same-substance-twice). If nobody has, ask in the pharmacy before the next tablet. Nobody stops a medicine from the doctor without asking.
+
+Hang the sheet inside the door of the cabinet, beside the number of the poison centre. When you ask in a pharmacy whether a new product fits, bring this sheet with you.

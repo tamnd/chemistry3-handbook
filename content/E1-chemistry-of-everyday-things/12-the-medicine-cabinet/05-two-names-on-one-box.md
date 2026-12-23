@@ -23,7 +23,7 @@ Two invented names, two colours, two promises, and one substance. If both are ta
 For the body there is no lightning and no snow. There are molecules, and they add up. With one substance this happens more often than with any other. Acetaminophen, which is called paracetamol in many countries, is "found in hundreds of preparations", says the poison centre [@poisoncontrolacetaminophen2026]. It helps when it is used as the label says. Too much of it damages the liver, and at first the person feels nothing. The rule of the poison centre is one sentence: "Do NOT take more than one product containing acetaminophen at a time." The health service of England says the same for paracetamol [@nhsparacetamol2026]. So does the authority of the United States [@fdaacetaminophen2025].
 
 ::: pitfall pit:pil-same-substance-twice (Too much, or the same substance twice)
-Call the poison centre or the emergency number of your country at once, also when the person feels well. "Don't wait to see if symptoms develop" [@poisoncontrolacetaminophen2026]. Do not make the person throw up. Have the packs in your hand when you call.
+Call the poison centre or the emergency number of your country at once, also when the person feels well. "Don't wait to see if symptoms develop" [@poisoncontrolacetaminophen2026]. Do not make the person throw up. Have the packs in your hand when you call. A person who is hard to wake, who breathes badly or who has a fit needs the emergency number at once.
 :::
 
 People do not find the double by themselves, and they are not stupid. In a study in two cities of the United States, 500 adults showed with real packs what they would take. Many went over the limit on the label, and many would have taken two products with the same substance together [@wolf2012]. The pack makes it hard: the name is large and the substance is small. @fig:pil-find-the-double is a trial for your eyes.
@@ -68,7 +68,7 @@ The other danger has small hands. For a child a tablet looks like a sweet. The p
 High, dry, locked, and each thing in its first pack with its leaflet. On the inside of the door is the number of the poison centre.
 :::
 
-And the old ones? After its date nobody promises that a medicine works or that it is still safe [@fdaexpired2024]. The best way out is a place that takes medicines back, often the pharmacy [@fdadisposal2024]. How this is done is not the same in all countries, so ask there (@fig:pil-old). What goes down the drain comes out in a river, and what lies in an open bin can be found by a child.
+And the old ones? After its date nobody promises that a medicine works or that it is still safe, so nobody takes it [@fdaexpired2024]. The best way out is a place that takes medicines back, often the pharmacy [@fdadisposal2024]. How this is done is not the same in all countries, so ask there (@fig:pil-old). What goes down the drain comes out in a river, and what lies in an open bin can be found by a child.
 
 ::: figure fig:pil-old {fig=e1-12-old-tablets-go-where width=1}
 What to do with old medicines. The first way is the best one nearly everywhere, and for the rest the rule of your own country counts.

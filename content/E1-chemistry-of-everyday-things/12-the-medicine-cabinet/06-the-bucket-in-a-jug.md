@@ -87,7 +87,7 @@ What they do not show is that a body works like this. For that, people had to me
 
 These are the causes that we expect, because no reader has sent a result yet.
 
-- **All cups look the same.** The colour is too strong. Begin again with 10 drops, and with 5 new drops in each round. All the numbers are then half as large.
+- **All cups look the same.** The colour is too strong. On another day, begin with 10 drops, and add 5 new drops in each round. All the numbers are then half as large.
 - **The last cups look like water.** Put them on white paper and look down through the whole height.
 - **The second run gets darker than cup 20.** Were your drops larger at the end, or did the jug not go down to 200 mL?
 
