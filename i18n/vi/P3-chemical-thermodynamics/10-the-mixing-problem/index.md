@@ -1,7 +1,7 @@
 ---
 title: Rắc rối khi trộn
 source: content/P3-chemical-thermodynamics/10-the-mixing-problem/index.md
-source_hash: 2324da94
+source_hash: 7da3c01b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Cùng một cái chai trước và sau khi mở nắp. Đây là hình vẽ, không phải ảnh chụp. Chất lỏng ở bên phải chính là chất lỏng ở bên trái, một giây sau đó.
 :::
 
-Một chai nước có gas đứng trên bàn, nắp còn đóng. Hãy giơ nó lên trước ánh sáng. Nước trong veo, không có một bọt nào, và nó có thể đứng yên như thế hàng tháng. Bây giờ cái nắp xoay. Có một tiếng xì, và ngay giây sau bọt nổi lên từ khắp nơi (@fig:mix-opening).
+Một chai nước có gas đứng trên bàn, nắp còn đóng. Hãy giơ nó trước một ngọn đèn hay một bức tường sáng, không bao giờ về phía mặt trời. Nước trong veo, không có một bọt nào, và nó có thể đứng yên như thế hàng tháng. Bây giờ cái nắp xoay. Có một tiếng xì, và ngay giây sau bọt nổi lên từ khắp nơi (@fig:mix-opening).
 
 Không ai chạm vào nước. Không ai làm nó nóng lên, cũng không ai cho thêm gì vào. Chất lỏng sau tiếng xì vẫn là chất lỏng trước đó, với chừng ấy carbon dioxide ở trong. Vậy mà trước đó, chất khí yên phận ở trong nước hàng tháng trời, còn bây giờ nó vội vã ra đi. Thế thì lí do không nằm trong chất lỏng. Cái gì đã thay đổi?
 
