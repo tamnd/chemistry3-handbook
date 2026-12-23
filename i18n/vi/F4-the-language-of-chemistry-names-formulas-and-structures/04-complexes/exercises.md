@@ -69,7 +69,7 @@ Dùng cho @exr:cpx-same-or-other. Nét nêm đậm đi về phía trước, nét
 ::: exercise exr:cpx-white-solid {level=2 kind=data views=true}
 Cùng một công thức $\ce{CrCl3*6H2O}$ mà có nhiều hơn một chất rắn. Trong bài giảng Nobel, Werner kể ông đã tìm ra vì sao có một chất màu xanh lam và một chất màu lục: nước và chlorine có thể đổi chỗ cho nhau ở chromium (crom) [@nobel1913]. @fig:cpx-problem-white cho thấy phép thử bằng silver phải cho kết quả gì với ba muối cùng có công thức này.
 
-1. Mỗi đường thẳng dốc bao nhiêu, tính bằng số gam silver chloride cho 1 g muối? Mỗi muối có bao nhiêu chloride tự do?
+1. Mỗi đường thẳng dốc bao nhiêu, tính bằng số gam silver chloride thu được từ 1 g muối? Mỗi muối có bao nhiêu chloride tự do?
 2. Chromium có sáu láng giềng. Hãy viết ba công thức có ngoặc vuông, và đặt phần nước còn lại ra ngoài, như ở một muối ngậm nước.
 3. Muối màu xanh lam chỉ có nước ở chromium. Nó là đường thẳng nào, và ion của nó tên là gì?
 4. Giả sử một chất khí khô chỉ lấy đi phần nước nằm ngoài ngoặc vuông. Mỗi muối sẽ mất bao nhiêu phần trăm khối lượng?

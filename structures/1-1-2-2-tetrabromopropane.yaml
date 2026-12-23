@@ -1,0 +1,15 @@
+id: 1-1-2-2-tetrabromopropane
+name: 1,1,2,2-tetrabromopropane
+formula: C3H4Br4
+charge: 0
+smiles: "CC(Br)(Br)C(Br)Br"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.237, -0.714]
+    - [-0.371, -0.214]
+    - [0.129, -1.08]
+    - [-0.871, 0.652]
+    - [0.495, 0.286]
+    - [0.495, 1.286]
+    - [1.361, -0.214]

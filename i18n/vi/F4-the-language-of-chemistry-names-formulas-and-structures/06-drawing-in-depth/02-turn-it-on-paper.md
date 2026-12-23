@@ -97,7 +97,7 @@ Vật nào không trùng với ảnh của nó trong gương thì gọi là *chi
 
 Khi hai trong bốn láng giềng giống nhau thì câu chuyện khác đi. Hãy lấy dichloromethane (điclometan), $\ce{CH2Cl2}$, và đổi chỗ hai nguyên tử hydrogen. Theo quy tắc, bạn được ảnh trong gương. Nhưng bạn cũng được đúng cái bạn đang có, vì hai nguyên tử ấy như nhau. Vậy phân tử này trùng với ảnh của nó trong gương, và chỉ có một chất dichloromethane. Với một tâm như thế, nét nêm cho thấy hình dạng, nhưng không phải để phân biệt hai chất.
 
-Quy tắc nói về một tâm. Phân tử có hai tâm trở lên thì bạn đếm cho từng tâm. Ảnh trong gương của cả phân tử có số lần đổi chỗ lẻ ở mọi tâm. Nếu lẻ ở tâm này mà chẵn ở tâm kia thì đó không phải phân tử ban đầu, cũng không phải ảnh của nó. Đó là một chất thứ ba. Các đường ở Mục 6.5 khác nhau theo kiểu này.
+Quy tắc nói về một tâm. Phân tử có hai tâm trở lên thì bạn đếm cho từng tâm. Ảnh trong gương của cả phân tử có số lần đổi chỗ lẻ ở mọi tâm. Nếu lẻ ở tâm này mà chẵn ở tâm kia thì đó không phải phân tử ban đầu, cũng không phải ảnh của nó. Đó là một chất thứ ba. Các loại đường ở Mục 6.5 khác nhau theo kiểu này.
 
 Bây giờ đến lượt bạn đếm. @fig:dep-same-or-mirror có năm hình vẽ cho câu hỏi đầu tiên dưới đây.
 

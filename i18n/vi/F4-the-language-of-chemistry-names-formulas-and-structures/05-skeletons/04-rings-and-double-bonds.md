@@ -22,7 +22,7 @@ Vòng sáu rất dễ vẽ đẹp khi bạn biết bí quyết: có hai cạnh d
 
 ## Vạch đôi làm thay đổi điều gì {#sec:ske-double}
 
-Giữa hai carbon, vạch đôi là hai liên kết. Mỗi nguyên tử trong hai nguyên tử ấy dành thêm một liên kết cho bạn cặp của mình và bớt một hydrogen. @fig:ske-limonene cho thấy điều đó ở limonene (limonen), phần chính làm nên mùi của cam, chanh [@pubchem2026].
+Giữa hai carbon, vạch đôi là hai liên kết. Mỗi nguyên tử trong hai nguyên tử ấy dành thêm một liên kết cho nguyên tử kia, nên bớt một hydrogen. @fig:ske-limonene cho thấy điều đó ở limonene (limonen), phần chính làm nên mùi của cam, chanh [@pubchem2026].
 
 ::: figure fig:ske-limonene {fig=f4-05-double-bond-places width=0.9}
 Limonene. Hai vạch đôi của nó nằm trong vòng và ở nhánh ngắn. Các con số bên phải là số hydrogen ẩn, tổng của chúng là 16.
@@ -56,7 +56,7 @@ Bây giờ hãy vẽ một vòng sáu với vạch đôi và vạch đơn xen k�
 Hai hình vẽ của benzene, và một phân tử duy nhất mà cả hai cùng chỉ. Độ dài được đo ở thể khí [@nistgeometry2022].
 :::
 
-Nếu các hình vẽ là ảnh chụp thì vòng phải có ba cạnh ngắn và ba cạnh dài, vì hai cặp electron dùng chung kéo hai carbon lại gần nhau hơn một cặp. Trong ethane, liên kết dài 153,6 pm, còn trong ethene (eten, hay etilen), với một liên kết đôi, là 133,9 pm. Trong benzene, cả sáu cạnh đều đo được 139,7 pm [@nistgeometry2022]. Chỉ có một độ dài, nằm giữa hai độ dài kia. Vậy chỉ có một benzene, và nếu hiểu đúng từng nét thì hình nào trong hai hình cũng nói sai một điều về nó.
+Nếu các hình vẽ là ảnh chụp thì vòng phải có ba cạnh ngắn và ba cạnh dài, vì hai cặp electron dùng chung kéo hai carbon lại gần nhau hơn một cặp. Trong ethane, liên kết dài 153,6 pm, còn trong ethene (eten, hay etilen), với một liên kết đôi, là 133,9 pm. Trong benzene, cả sáu cạnh đều đo được 139,7 pm [@nistgeometry2022]. Chỉ có một độ dài, nằm giữa hai độ dài kia. Vậy chỉ có một benzene, và nếu hiểu theo từng nét vẽ thì cả hai hình đều nói sai một điều về nó.
 
 Thế sao ta vẫn giữ những hình như vậy? Vì các vạch đếm electron rất đúng. Ba vạch đôi là ba cặp thứ hai, tức 6 electron, và đúng là như thế. Điều mà một vạch không vẽ ra được là những electron ấy thuộc về cả vòng. Đây là một trường hợp của sự [[resonance>|cộng hưởng]], như bạn đã biết ở Tập P1, Chương 10.
 

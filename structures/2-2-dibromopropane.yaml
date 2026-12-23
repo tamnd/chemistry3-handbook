@@ -1,0 +1,13 @@
+id: 2-2-dibromopropane
+name: 2,2-dibromopropane
+formula: C3H6Br2
+charge: 0
+smiles: "CC(Br)(Br)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.5, -0.866]
+    - [-0.5, 0.866]
+    - [0.866, 0.5]

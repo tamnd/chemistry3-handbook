@@ -657,6 +657,11 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: fishhook arrow
+    vi: mũi tên nửa đầu
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -1642,6 +1647,76 @@ entries:
     vi: đường chuẩn
     home: A1
     source: university textbooks
+  # I1 Main Group Chemistry
+  - en: Born-Haber cycle
+    vi: chu trình Born-Haber
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lattice enthalpy
+    vi: năng lượng mạng lưới
+    home: I1
+    source: GDPT 2018
+  - en: Madelung constant
+    vi: hằng số Madelung
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Latimer diagram
+    vi: giản đồ Latimer
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Frost diagram
+    vi: giản đồ Frost
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: disproportionation
+    vi: sự tự oxi hoá khử
+    home: I1
+    source: choice of this project
+    note: "the school books of 2018 write about a reaction in which one element is both the oxidizing and the reducing agent; no textbook was opened for the noun yet"
+  - en: hydride
+    vi: hydride
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: solvated electron
+    vi: electron solvate hoá
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: superoxide
+    vi: superoxide
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: three-centre bond
+    vi: liên kết ba tâm
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron-deficient
+    vi: thiếu electron
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: silicate
+    vi: silicate
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: inert pair effect
+    vi: hiệu ứng cặp electron trơ
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: amalgam
+    vi: hỗn hống
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # I2 Coordination Chemistry
   - en: coordination complex
     vi: phức chất
@@ -1829,8 +1904,38 @@ entries:
     home: O1
     source: choice of this project
     note: "the carbon skeleton or a hydrogen moves. No textbook was opened for this term yet"
+  - en: alkyne
+    vi: alkyne
+    home: O1
+    source: choice of this project
+    note: "a hydrocarbon with a triple bond. No textbook was opened for this term yet"
+  - en: enol
+    vi: enol
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diene
+    vi: diene
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   - en: conjugation
     vi: sự liên hợp
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: allylic
+    vi: ở vị trí allyl
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "1,2-addition"
+    vi: "cộng 1,2"
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "1,4-addition"
+    vi: "cộng 1,4"
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -1922,10 +2027,6 @@ entries:
   # M2 Solid State Chemistry
   - en: unit cell
     vi: ô mạng cơ sở
-    home: M2
-    source: GDPT 2018
-  - en: lattice enthalpy
-    vi: năng lượng mạng lưới
     home: M2
     source: GDPT 2018
   # E1 Chemistry of Everyday Things

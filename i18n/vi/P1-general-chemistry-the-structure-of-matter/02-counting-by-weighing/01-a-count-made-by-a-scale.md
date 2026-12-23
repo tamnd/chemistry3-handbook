@@ -28,7 +28,7 @@ Khối lượng $m$ của $N$ đồng xu đầu tiên trong túi, theo số đo 
 
 ## Khi đếm lệch một đồng
 
-Khối lượng chính thức của đồng xu là 7,5 g. Ngân hàng đã công bố sẵn, vậy cân 20 đồng làm gì? Hãy thử: $1879{,}9/7{,}5 = 250{,}7$, và số nguyên gần nhất là 251. Con số chính thức cho kết quả đếm sai.
+Khối lượng chính thức của đồng xu là 7,5 g. Ngân hàng đã công bố sẵn, vậy cân 20 đồng làm gì? Hãy thử: $1879{,}9/7{,}5 = 250{,}7$, và số nguyên gần nhất là 251. Dùng con số chính thức thì đếm sai.
 
 Nguyên nhân rất nhỏ, nhưng nó lớn dần. 2000 đồng xu có khối lượng trung bình 7,521 g, hơn con số chính thức chừng 0,3 phần trăm. Với mười đồng, chỗ chênh ấy là 0,2 g, chẳng ai để ý. Với 250 đồng, nó thành 5 g. Chừng đó đã hơn nửa đồng xu, nên kết quả nhảy sang số kế tiếp. Nếu cộng từng đồng trong túi thì cách đếm với 7,5 g bắt đầu sai ở đồng thứ 182. Trong @fig:mol-count-goes-wrong, đó là chỗ sai số vượt ra khỏi dải nửa đồng xu. Còn trung bình của chính 20 đồng xu bạn có thì ở trong dải suốt cả túi.
 
@@ -42,12 +42,12 @@ Còn chuyện thứ hai. Các đồng xu không bằng nhau. Đồng này hơn k
 Trong 2000 đồng xu, có bao nhiêu đồng mang khối lượng nào, chia theo từng bậc 0,02 g [@shkedy2006]. $N$ là số xu trong một bậc. Hai đồng, 7,201 g và 7,752 g, nằm ngoài hình. Trung bình lớn hơn khối lượng chính thức 0,021 g.
 :::
 
-Như thế có làm hỏng phép đếm không? Ít hơn bạn sợ. Trong một đống lớn, đồng thì hơi nặng, đồng thì hơi nhẹ, và phần lớn các chênh lệch triệt tiêu nhau. Thứ không triệt tiêu là sai số của khối lượng *trung bình*. Vậy muốn đếm bằng cân thì cần hai điều:
+Như thế có làm hỏng phép đếm không? Không đến mức bạn sợ. Trong một đống lớn, đồng thì hơi nặng, đồng thì hơi nhẹ, và phần lớn các chênh lệch triệt tiêu nhau. Thứ không triệt tiêu là sai số của khối lượng *trung bình*. Vậy muốn đếm bằng cân thì cần hai điều:
 
 - các vật phải cùng loại, thì khối lượng trung bình mới có nghĩa;
 - bạn phải biết khối lượng trung bình ấy đủ chính xác so với số vật muốn đếm.
 
-Điều thứ hai có một quy tắc ước chừng. Muốn đếm $N$ đồng xu mà không nhầm, trung bình phải đúng đến khoảng nửa phần của $N$ phần. Với 250 đồng, nửa phần của 250 phần là 0,2 phần trăm. Con số chính thức lệch 0,3 phần trăm.
+Điều thứ hai có một quy tắc ước chừng. Muốn đếm $N$ đồng xu mà không nhầm, khối lượng trung bình chỉ được sai chừng một nửa của một phần $N$. Với 250 đồng, đó là một nửa của một phần 250, tức 0,2 phần trăm. Con số chính thức lệch 0,3 phần trăm.
 
 ## Hai đống có cùng số đồng xu
 
@@ -71,7 +71,7 @@ Lấy 1,008 g hydrogen và 12,011 g carbon. Tỉ số hai khối lượng là 11
 Số nguyên tử hydrogen và số nguyên tử carbon bằng nhau. Ở cột nào carbon cũng nặng gấp 11,92 lần hydrogen. Khối lượng tính bằng u, đơn vị dành cho từng nguyên tử. Kích thước các vòng tròn không theo tỉ lệ. Khí hydrogen gồm những cặp nguyên tử, và hình bỏ qua chuyện đó.
 :::
 
-Cứ thế mà đi tiếp. Lấy 15,999 g oxygen hay 55,845 g sắt: đúng con số trong bảng, đọc ra gam. Đống nào cũng có số nguyên tử bằng 12,011 g carbon. Vậy bảng nguyên tử khối là danh sách những đống có cùng một số đếm. Số đếm ấy có tên, và mục sau sẽ gọi tên nó.
+Cứ thế mà đi tiếp. Lấy 15,999 g oxygen hay 55,845 g sắt: đúng con số trong bảng, nhưng tính bằng gam. Đống nào cũng có số nguyên tử bằng 12,011 g carbon. Vậy bảng nguyên tử khối là danh sách những đống có cùng một số đếm. Số đếm ấy có tên, và mục sau sẽ gọi tên nó.
 
 ::: pitfall pit:mol-equal-masses (Khối lượng bằng nhau không phải là số lượng bằng nhau)
 Mười gam hydrogen và mười gam carbon trông như một cặp công bằng. Không phải đâu. Bên hydrogen có gần gấp 12 lần số nguyên tử, vì mỗi nguyên tử của nó nhẹ hơn gần 12 lần. Một kilôgam xu một euro cũng có nhiều đồng hơn một kilôgam xu hai euro. Phản ứng ghép các nguyên tử theo số lượng, nên nhà hoá học phải đổi khối lượng ra số lượng trước đã.

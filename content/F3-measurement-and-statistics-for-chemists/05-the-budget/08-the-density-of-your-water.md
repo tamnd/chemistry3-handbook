@@ -42,7 +42,7 @@ The same millimetre in two vessels. In a jug that is 10 cm wide it holds 7.9 mL,
 :::
 
 | Line | What we know | How do we know? | $u_i$, percent | Changes each time? |
-| --------------------- | --------- | ------------------- | ----- | ----- |
+| ------------------- | --------- | ------------------ | ------- | -------- |
 | mark of the jug | ±10 mL | our guess | 1.15 | no |
 | height of the water | ±1 mm, 7.9 mL | the eye, our guess | 0.91 | yes |
 | factor of the scale | ±2 percent | our guess | 1.15 | no |

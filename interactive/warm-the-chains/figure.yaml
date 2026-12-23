@@ -1,0 +1,55 @@
+# E1, chapter 10. Six plastics are warmed. The two points of each are the guide values of the source kunststoffprofi2026,
+# as in the still picture figs/E1/e1-10-warm-the-chains.py. PET and PLA are drawn with few crystals, as in thin clear cups.
+inputs:
+  - key: k
+    label: {en: "Plastic (1 PET, 2 HDPE, 3 PVC, 4 PP, 5 PS, 6 PLA)", vi: "Nhựa (1 PET, 2 HDPE, 3 PVC, 4 PP, 5 PS, 6 PLA)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 6
+  - key: t
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: -120
+    max: 260
+    step: 5
+    start: 20
+readout:
+  - key: over
+    label: {en: "Above the point where the tangle gets soft", vi: "Cao hơn điểm búi rối mềm ra"}
+    unit: "°C"
+    digits: 0
+say:
+  frozen:
+    en: "The tangle is frozen. The chains tremble, but they do not change places, and the cup is stiff."
+    vi: "Búi rối bị đông cứng. Các mạch chỉ rung chứ không đổi chỗ, nên chiếc cốc cứng."
+  held:
+    en: "The tangle is soft, but the crystals hold it. The cup keeps its shape and is tough."
+    vi: "Búi rối đã mềm, nhưng các tinh thể giữ nó lại. Chiếc cốc giữ được hình dạng và dai."
+  bends:
+    en: "The tangle is soft, and there are too few crystals or none to hold it. The cup loses its shape."
+    vi: "Búi rối đã mềm, mà có quá ít hoặc không có tinh thể để giữ nó lại. Chiếc cốc mất hình dạng."
+  melts:
+    en: "The crystals have melted too. The plastic flows."
+    vi: "Các tinh thể cũng đã chảy. Nhựa thành chất lỏng."
+  breaks:
+    en: "So hot, PVC does not only get soft. Its chains can fall apart, and they give off a harmful gas, hydrogen chloride. Nobody heats plastic at home to try this."
+    vi: "Ở nhiệt độ này PVC không chỉ mềm ra. Các mạch có thể đứt gãy và thải ra khí độc hại là hiđro clorua. Không ai đun nóng nhựa ở nhà để thử điều này."
+# PVC: above about 150 °C its chains can begin to lose hydrogen chloride (tomaszewska2021).
+# By hand, from the table of the source: PLA 62 and 160, HDPE minus 110 and 128, PP minus 20 and 163, PS 100, PET 75 and 253.
+checks:
+  - in: {k: 6, t: 20}
+    out: {over: -42, say: frozen}
+  - in: {k: 6, t: 80}
+    out: {over: 18, say: bends}
+  - in: {k: 4, t: 80}
+    out: {over: 100, say: held}
+  - in: {k: 2, t: 130}
+    out: {over: 240, say: melts}
+  - in: {k: 5, t: 95}
+    out: {over: -5, say: frozen}
+  - in: {k: 3, t: 150}
+    out: {over: 70, say: bends}
+  - in: {k: 3, t: 155}
+    out: {over: 75, say: breaks}
+  - in: {k: 5, t: 260}
+    out: {over: 160, say: bends}

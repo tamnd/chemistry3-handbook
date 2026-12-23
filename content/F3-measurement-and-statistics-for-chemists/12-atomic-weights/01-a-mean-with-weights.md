@@ -15,8 +15,8 @@ The two kinds are not equally common. Of 100 chlorine atoms 76 are light and 24 
 ::: definition def:awt-isotopic-abundance (Isotopic abundance and atomic weight) {lean="none: a definition, with nothing to prove"}
 Take the atoms of one element in a sample. The **isotopic abundance** of an isotope is its share $x$ of these atoms: the number of its atoms, divided by the number of all atoms of the element. The shares of all isotopes add up to 1.
 
-The *atomic weight* $A_\mathrm{r}$ of the element in the sample is the mean mass $\overline{m}$ of its atoms, divided by the unit u, which is one twelfth of the mass of a carbon-12 atom. For two isotopes with the masses $m_1$ and $m_2$ it is
-$$ A_\mathrm{r} = \frac{\overline{m}}{\qty{1}{u}}, \qquad \overline{m} = x_1 m_1 + x_2 m_2. $$ {#eq:awt-weight}
+The *atomic weight* $A_\mathrm{r}$ of the element in the sample is the mean mass $\bar{m}$ of its atoms, divided by the unit u, which is one twelfth of the mass of a carbon-12 atom. For two isotopes with the masses $m_1$ and $m_2$ it is
+$$ A_\mathrm{r} = \frac{\bar{m}}{\qty{1}{u}}, \qquad \bar{m} = x_1 m_1 + x_2 m_2. $$ {#eq:awt-weight}
 With more isotopes there are more terms.
 :::
 
@@ -42,11 +42,11 @@ You can also ask the other way round. If you know the balance point, how many at
 
 ::: derivation der:awt-two-isotopes (The share from the atomic weight) {lean="none: one linear equation, solved in the text"}
 Let $x_2$ be the share of the heavy isotope. The light one has the rest, $x_1 = 1 - x_2$. So the mean mass in @eq:awt-weight is
-$$ \overline{m} = (1-x_2)\,m_1 + x_2 m_2 = m_1 + x_2\,(m_2 - m_1). $$
+$$ \bar{m} = (1-x_2)\,m_1 + x_2 m_2 = m_1 + x_2\,(m_2 - m_1). $$
 In words: start at the light mass and go the part $x_2$ of the way to the heavy one. Solve for the share:
-$$ x_2 = \frac{\overline{m} - m_1}{m_2 - m_1}. $$ {#eq:awt-share}
-How sure is it? The masses of isotopes are known to eight digits and more, so in practice the whole doubt sits in the atomic weight. If $\overline{m}$ is off by a small amount, then $x_2$ is off by this amount divided by $m_2 - m_1$. With $u$ for a standard uncertainty, and not for the unit of mass, this is
-$$ u(x_2) = \frac{u(\overline{m})}{m_2 - m_1}. $$ {#eq:awt-share-uncertainty}
+$$ x_2 = \frac{\bar{m} - m_1}{m_2 - m_1}. $$ {#eq:awt-share}
+How sure is it? The masses of isotopes are known to eight digits and more, so in practice the whole doubt sits in the atomic weight. If $\bar{m}$ is off by a small amount, then $x_2$ is off by this amount divided by $m_2 - m_1$. With $u$ for a standard uncertainty, and not for the unit of mass, this is
+$$ u(x_2) = \frac{u(\bar{m})}{m_2 - m_1}. $$ {#eq:awt-share-uncertainty}
 :::
 
 ::: example ex:awt-silver (The votes in a silver spoon)

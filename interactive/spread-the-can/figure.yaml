@@ -1,0 +1,48 @@
+# E1, chapter 10. A can of the paint of ex:glu-wall (40 percent of its volume is solid, 0.60 g of water in each cubic
+# centimetre) on a chosen area of wall. The still picture is figs/E1/e1-10-spread-the-can.py.
+inputs:
+  - key: l
+    label: {en: "Litres of paint", vi: "Số lít sơn"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 10
+  - key: a
+    label: {en: "Square metres of wall", vi: "Số mét vuông tường"}
+    min: 25
+    max: 200
+    step: 5
+    start: 100
+readout:
+  - key: wet
+    label: {en: "The wet film", vi: "Màng sơn ướt"}
+    unit: "µm"
+    digits: 0
+  - key: dry
+    label: {en: "The dry film", vi: "Màng sơn khô"}
+    unit: "µm"
+    digits: 0
+  - key: water
+    label: {en: "Water that leaves each square metre", vi: "Lượng nước bay đi từ mỗi mét vuông"}
+    unit: "g"
+    digits: 0
+say:
+  thin:
+    en: "Thinner than the can promises. The old colour may look through."
+    vi: "Mỏng hơn mức ghi trên thùng. Màu cũ có thể lộ ra."
+  right:
+    en: "Close to what the can promises, and still thinner than a hair."
+    vi: "Gần đúng mức ghi trên thùng, và vẫn mỏng hơn sợi tóc."
+  thick:
+    en: "Thicker than the can promises. More water must leave, and the can is soon empty."
+    vi: "Dày hơn mức ghi trên thùng. Nhiều nước hơn phải bay đi, và thùng sơn mau hết."
+# By hand: 10 L on 100 m2 are 0.010 / 100 m = 100 µm wet, 40 percent of it are 40 µm, and 100 cm3 hold 60 g of water.
+checks:
+  - in: {l: 10, a: 100}
+    out: {wet: 100, dry: 40, water: 60, say: right}
+  - in: {l: 10, a: 160}
+    out: {wet: 62.5, dry: 25, water: 37.5, say: thin}
+  - in: {l: 5, a: 25}
+    out: {wet: 200, dry: 80, water: 120, say: thick}
+  - in: {l: 1, a: 200}
+    out: {wet: 5, dry: 2, water: 3, say: thin}
