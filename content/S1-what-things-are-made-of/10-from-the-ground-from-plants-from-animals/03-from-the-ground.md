@@ -5,10 +5,10 @@ title: From the ground
 Now the glass. Was it in a tree, on a sheep or in the sand?
 
 ::: figure fig:frm-sand-to-glass {fig=s1-10-sand-to-glass width=1}
-Sand, a very hot oven, a glass.
+Sand, a hot oven, a glass.
 :::
 
-Glass begins with sand. Workers mix it with other powders and melt it in a very hot oven. Then they give it a shape.
+Glass begins with sand. Workers mix it with other powders and melt it in an oven. That oven is far hotter than the one at home. Then they give it a shape.
 
 A cup can begin with clay. Clay is soft, wet earth.
 
@@ -21,7 +21,7 @@ The clay cup goes into a hot oven. There it gets hard, and it stays hard.
 And a metal spoon? It begins with a rock.
 
 ::: figure fig:frm-rock-to-spoon {fig=s1-10-rock-to-spoon width=1}
-A red rock, a very hot oven, a spoon.
+A red rock, a hot oven, a spoon.
 :::
 
 This rock has iron in it. In the great heat the iron comes out of the rock.

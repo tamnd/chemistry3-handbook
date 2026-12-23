@@ -18,9 +18,10 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 - **Buttons:** pull at each button before the lab. Leave out a piece with a loose button or loose beads, because small parts block the throat of a child.
 - **Covers:** take off every thin plastic cover and put it away before the child comes, because it can stop the breath.
 - **The wardrobe:** you fetch the clothes. The child does not climb into or onto a wardrobe or a drawer, because it can tip over.
-- **The cards:** draw three cards before the lab, or copy them from the picture: a cotton bush, a sheep and an oil pump. Cut them out yourself, and put the scissors away.
+- **The cards:** draw three cards before the lab, or copy them from the picture: a cotton bush, a sheep and a pump. Cut them out yourself, and put the scissors away.
 - **The labels:** the labels stay in the clothes. Nobody cuts them out, because the scissors are away and the label shows how to wash.
 - **Safety glasses:** nobody needs them, because nothing is cut, poured or heated in this lab.
+- **Throw away:** the sheet and the cards go into the waste paper when you are done.
 - **At the end:** the child gives you the clothes, and you put them away. Everybody washes the hands.
 
 :::
@@ -42,7 +43,7 @@ This list helps the grown-up.
 |---|---|
 | cotton | the cotton bush |
 | wool | the sheep |
-| polyester, polyamide (nylon), acrylic, elastane | the oil pump |
+| polyester, polyamide (nylon), acrylic, elastane | the pump |
 
 :::
 
