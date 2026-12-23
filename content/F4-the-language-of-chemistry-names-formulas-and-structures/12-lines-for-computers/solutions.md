@@ -269,7 +269,7 @@ About 50 pairs. Ten letters are not enough.
 ::: solution exr:smi-short-key
 There are $26^{10} = 1.4 \times 10^{14}$ texts of ten letters. The compounds form $7.1 \times 10^{15}$ pairs, and each pair agrees with a chance of 1 in $1.4 \times 10^{14}$:
 
-$$\frac{7.1 \times 10^{15}}{1.4 \times 10^{14}} \approx 50$$
+$$\frac{\qty{7.1e15}{}}{\qty{1.4e14}{}} \approx 50$$
 
 Fifty pairs among 119 million compounds do not sound bad. But nobody knows which fifty, so you could trust no search without a look at the structure. With 14 letters the expected number falls far below one.
 :::

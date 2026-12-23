@@ -1116,6 +1116,7 @@
 - id: molecular-graph
   term:
     en: molecular graph
+    vi: đồ thị phân tử
   forms:
     en: [molecular graphs]
   home: F4/12-lines-for-computers/01-a-molecule-as-a-list
@@ -1123,6 +1124,7 @@
 - id: line-notation
   term:
     en: line notation
+    vi: cách viết một dòng
   forms:
     en: [line notations]
   home: F4/12-lines-for-computers/02-walk-and-write
@@ -1130,6 +1132,7 @@
 - id: inchi
   term:
     en: InChI
+    vi: InChI
   forms:
     en: [InChIs]
   home: F4/12-lines-for-computers/05-inchi-in-layers
@@ -1137,6 +1140,7 @@
 - id: inchikey
   term:
     en: InChIKey
+    vi: InChIKey
   forms:
     en: [InChIKeys]
   home: F4/12-lines-for-computers/06-numbers-that-find-a-bottle
@@ -1144,6 +1148,7 @@
 - id: cas-number
   term:
     en: CAS number
+    vi: số CAS
   forms:
     en: [CAS numbers]
   home: F4/12-lines-for-computers/06-numbers-that-find-a-bottle
