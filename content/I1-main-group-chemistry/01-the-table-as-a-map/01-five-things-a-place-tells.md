@@ -14,7 +14,7 @@ One square and the five things that it tells. The marks say how sure each one is
 
 **The outer electrons.** This one is a count. In the main groups the number of the group gives it: the number itself in groups 1 and 2, and the number minus ten from group 13 on. Sulfur in group 16 has six.
 
-**The oxidation numbers.** The highest is the number of outer electrons, if all of them are given or shared away. For sulfur it is +6. The lowest is that number minus eight, and for sulfur it is −2. In between, the usual numbers go in steps of two, for electrons leave in pairs: +6, +4, −2. This is a good rule with known holes. Oxygen never gets to +6, and fluorine never gets above zero.
+**The oxidation numbers.** The highest is the number of outer electrons, if all of them are given or shared away. For sulfur it is +6. The lowest is that number minus eight, and for sulfur it is −2. This half of the rule is for the non-metals and half-metals from group 14 on. Metals give electrons and take none, so they stop at 0. In between, the usual numbers go in steps of two, for electrons leave in pairs. For sulfur they are +6, +4 and −2. This is a good rule with known holes. Oxygen never gets to +6, and fluorine never gets above zero.
 
 **The size and the price of an electron.** Here the square gives you a comparison and no number. One step to the right the atom is smaller, and its first electron costs more. One step down the atom is larger, and the electron is cheaper. The reasons are in P1 (@law:pul-trends): along a row the pull grows, and down a column the distance does.
 

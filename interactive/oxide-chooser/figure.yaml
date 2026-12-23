@@ -31,7 +31,7 @@ say:
   none:
     en: "White: there is no such oxide, or we have no source for it."
     vi: "Ô trắng: không có oxide như vậy, hoặc chúng tôi không có nguồn cho nó."
-# From a second program (Python): group 13 goes acid, both, both, base, both.
+# From a second program (Python): group 13 goes acid, and then both four times. Indium oxide does it only slightly.
 checks:
   - in: {col: 3, row: 2}
     out: {partners: 1, say: acid}
@@ -40,7 +40,7 @@ checks:
   - in: {col: 3, row: 4}
     out: {partners: 2, say: both}
   - in: {col: 3, row: 5}
-    out: {partners: 1, say: base}
+    out: {partners: 2, say: both}
   - in: {col: 3, row: 6}
     out: {partners: 2, say: both}
   - in: {col: 1, row: 4}

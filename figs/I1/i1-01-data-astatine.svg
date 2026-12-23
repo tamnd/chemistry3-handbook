@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="183.67pt" viewBox="0 0 332.69 183.67">
 <!-- figure i1-01-data-astatine from figs/I1/i1-01-where-the-map-ends.py, function astatine; fig:trd-astatine -->
-<metadata id="m3-figure">{"name": "i1-01-data-astatine", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "astatine", "labels": ["fig:trd-astatine"], "sha256": "38ea3fcd9b00b29a3e18ce8b680c3fc4c25b4ae213ba777acbf0c83b253679b4", "kind": "graph", "alt": "First ionization energies of F, Cl, Br and I against the row. A dashed line through bromine and iodine reaches 877 kJ/mol in row 6. A bar from 875 to 951 shows the window, and the measured point 899 lies inside it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-data-astatine", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "astatine", "labels": ["fig:trd-astatine"], "sha256": "610303ea3bb20fb97153210aeb4ea86b8a6b3ed7474eee84a62faa25ef85d1f0", "kind": "graph", "alt": "First ionization energies of F, Cl, Br and I against the row. A dashed line through bromine and iodine reaches 877 kJ/mol in row 6. A bar from 875 to 951 shows the window, and the measured point 899 lies inside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

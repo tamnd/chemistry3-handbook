@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.71pt" height="162.07pt" viewBox="0 0 348.71 162.07">
 <!-- figure i1-01-electrons-shared-or-not from figs/I1/i1-01-same-column-other-character.py, function resist; fig:trd-shared-or-not -->
-<metadata id="m3-figure">{"name": "i1-01-electrons-shared-or-not", "source": "figs/I1/i1-01-same-column-other-character.py", "function": "resist", "labels": ["fig:trd-shared-or-not"], "sha256": "c2f81b0cf08fa101302ac8963ab3a3e85cc3bffbf2b77ad1e90ee86a48456c92", "kind": "graph", "alt": "Bars on an axis from ten to the minus eight to ten to the twelve ohm metres. Diamond reaches ten to the twelve, silicon 2300, germanium 0.46, tin and lead about ten to the minus seven, and graphite along its sheets about three times ten to the minus six."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-electrons-shared-or-not", "source": "figs/I1/i1-01-same-column-other-character.py", "function": "resist", "labels": ["fig:trd-shared-or-not"], "sha256": "fd84f55a71a35a7f6257c3d7c00d015b064b0dd5e856a329043caa68a3360427", "kind": "graph", "alt": "Bars on an axis from ten to the minus eight to ten to the twelve ohm metres. Diamond reaches ten to the twelve, silicon 2300, germanium 0.46, tin and lead about ten to the minus seven, and graphite along its sheets about three times ten to the minus six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

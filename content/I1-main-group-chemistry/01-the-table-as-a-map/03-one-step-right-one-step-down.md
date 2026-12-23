@@ -2,7 +2,7 @@
 title: One step right, one step down
 ---
 
-When a piece of lithium has been cut and lies in damp air, its bright face goes black. Some of the black skin is a nitride, $\ce{Li3N}$: the metal has taken nitrogen out of the air [@wikipedialithium2026]. That is odd, for nitrogen is the lazy part of the air. Sodium does not do it. Potassium does not, and no other alkali metal has a stable nitride at all [@wikipedialithiumnitride2026]. But there is a metal that does the same, and it stands in the wrong column. It is magnesium.
+When a piece of lithium has been cut and lies in damp air, its bright face goes black. Some of the black skin is a nitride, $\ce{Li3N}$: the metal has taken nitrogen out of the air [@wikipedialithium2026]. That is odd, for nitrogen is the lazy part of the air. Sodium does not do it. Potassium does not, and no other alkali metal has a stable nitride at all [@wikipedialithiumnitride2026]. But there is another metal that takes nitrogen, and it stands in the wrong column. When magnesium burns in air, a part of it becomes nitride too [@wikipediamagnesiumnitride2026].
 
 ## Three pairs {#sec:trd-three-pairs}
 

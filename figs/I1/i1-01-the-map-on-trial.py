@@ -9,7 +9,7 @@ COLOURS = "real"   # the same colours as the map of Section 2
 
 @figure("i1-01-lab-strips", size=(FULL, 2.5), kind="drawing",
         alt="A paper strip three times, with five squares from top to bottom: 84, 121, 122, 142, 145. First with all numbers. Then a flap covers the second "
-            "number, and arrows from 84 and 122 lead to the forecast 103. Then the flap is folded to the side and shows 121: 18 too low, no hit.")
+            "number, and arrows from 84 and 122 lead to the forecast 103. Then the flap lies beside the strip, and the square shows 121: 18 too low, no hit.")
 def strips(c):
     page(c, FULL, 2.5)
     numbers = (84, 121, 122, 142, 145)
@@ -30,7 +30,7 @@ def strips(c):
         c.path([(x + w + 0.1, y), (x + w + 0.75, y), (x + w + 0.75, top - 1.5 * h + (0.25 if y > top - 1.5 * h else -0.25))], color=MARK, width=1.4)
     words(c, x + w + 0.3, top - 1.5 * h, f"mean {(84 + 122) // 2}", pos="right", color=MARK)
     x = 9.4
-    c.polygon([(x, top - 2 * h), (x, top - h), (x - 0.95, top - h + 0.28), (x - 0.95, top - 2 * h + 0.28)], fill="#F0CF7A", width=1.1)
+    c.polygon([(x - 0.2, top - 2 * h - 0.1), (x - 0.12, top - h - 0.14), (x - 1.29, top - h + 0.02), (x - 1.37, top - 2 * h + 0.06)], fill="#F0CF7A", width=1.1)
     words(c, x + w + 0.2, top - 1.5 * h, "18 too low", pos="right", color=WRONG)
     words(c, x + w + 0.2, top - 2.05 * h, "no hit", pos="right", color=WRONG)
 

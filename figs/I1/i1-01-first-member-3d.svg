@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="163.52pt" viewBox="0 0 348.56 163.52">
 <!-- figure i1-01-first-member-3d from figs/I1/i1-01-where-the-map-ends.py, function both_models; fig:trd-first-member-3d -->
-<metadata id="m3-figure">{"name": "i1-01-first-member-3d", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "both_models", "labels": ["fig:trd-first-member-3d"], "sha256": "38ea3fcd9b00b29a3e18ce8b680c3fc4c25b4ae213ba777acbf0c83b253679b4", "kind": "molecule-3d", "alt": "Models of two molecules at one scale. Tetrafluoromethane has a dark carbon atom with four fluorine atoms at the corners of a tetrahedron. Sulfur hexafluoride has a yellow sulfur atom with six, one at each corner of an octahedron."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-first-member-3d", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "both_models", "labels": ["fig:trd-first-member-3d"], "sha256": "610303ea3bb20fb97153210aeb4ea86b8a6b3ed7474eee84a62faa25ef85d1f0", "kind": "molecule-3d", "alt": "Models of two molecules at one scale. Tetrafluoromethane has a dark carbon atom with four fluorine atoms at the corners of a tetrahedron. Sulfur hexafluoride has a yellow sulfur atom with six, one at each corner of an octahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

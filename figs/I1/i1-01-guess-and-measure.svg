@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.77pt" height="248.47pt" viewBox="0 0 336.77 248.47">
 <!-- figure i1-01-guess-and-measure from figs/I1/i1-01-where-the-map-ends.py, function guess; fig:trd-guess-and-measure -->
-<metadata id="m3-figure">{"name": "i1-01-guess-and-measure", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "guess", "labels": ["fig:trd-guess-and-measure"], "sha256": "80917f938b41279809db30ab47b44eeed54b83bb9a2c5747d4dc08b85ea7acad", "kind": "graph", "alt": "Forecast against measured price of the first electron, 400 to 1700 kJ/mol, with a line where both are equal and a band of 5 percent. 15 of 24 points lie in the band. Seven of the nine misses are orange triangles, row 3: aluminium to argon lie above the band, sodium a little below. Potassium and calcium lie above."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-guess-and-measure", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "guess", "labels": ["fig:trd-guess-and-measure"], "sha256": "610303ea3bb20fb97153210aeb4ea86b8a6b3ed7474eee84a62faa25ef85d1f0", "kind": "graph", "alt": "Forecast against measured price of the first electron, 400 to 1700 kJ/mol, with a line where both are equal and a band of 5 percent. 15 of 24 points lie in the band. Seven of the nine misses are orange triangles, row 3: aluminium to argon lie above the band, sodium a little below. Potassium and calcium lie above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

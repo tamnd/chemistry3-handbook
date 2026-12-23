@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-01-lab-strips from figs/I1/i1-01-the-map-on-trial.py, function strips; fig:trd-lab-strips -->
-<metadata id="m3-figure">{"name": "i1-01-lab-strips", "source": "figs/I1/i1-01-the-map-on-trial.py", "function": "strips", "labels": ["fig:trd-lab-strips"], "sha256": "2380abda08ad87e9eda9c9f10e71404661202b3d4cd9e41e309fbf1f8262f83a", "kind": "drawing", "alt": "A paper strip three times, with five squares from top to bottom: 84, 121, 122, 142, 145. First with all numbers. Then a flap covers the second number, and arrows from 84 and 122 lead to the forecast 103. Then the flap is folded to the side and shows 121: 18 too low, no hit."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-lab-strips", "source": "figs/I1/i1-01-the-map-on-trial.py", "function": "strips", "labels": ["fig:trd-lab-strips"], "sha256": "7178014de8e2defd1d22481c8d0fc6e48011ac9f1c913569c0ca2f6c47cc2822", "kind": "drawing", "alt": "A paper strip three times, with five squares from top to bottom: 84, 121, 122, 142, 145. First with all numbers. Then a flap covers the second number, and arrows from 84 and 122 lead to the forecast 103. Then the flap lies beside the strip, and the square shows 121: 18 too low, no hit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,7 +90,7 @@
 <path fill="#f0cf7a" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 128.98 -68 L 160.56 -68 L 160.56 -43.71 L 128.98 -43.71 Z M 128.98 -68 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="1.395" stroke="#0f6868" stroke-miterlimit="10" d="M 164.33 -29.39 L 181.87 -29.39 L 181.87 -49.1 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="1.395" stroke="#0f6868" stroke-miterlimit="10" d="M 164.33 -82.29 L 181.87 -82.29 L 181.87 -62.59 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
-<path fill="#f0cf7a" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 262.83 -69.08 L 262.83 -42.63 L 237.18 -35.06 L 237.18 -61.51 Z M 262.83 -69.08 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
+<path fill="#f0cf7a" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 257.42 -71.78 L 259.6 -46.4 L 228.02 -42.09 L 225.87 -67.47 Z M 257.42 -71.78 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="42.374" y="34.538"/>
 <use xlink:href="#glyph-0-1" x="46.531" y="34.538"/>

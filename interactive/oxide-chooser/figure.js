@@ -18,7 +18,7 @@ chbFigure("oxide-chooser", (function () {
     }); });
     return out.join("") + chosen;
   }
-  var KIND = { base: "Li Na K Rb Cs Mg Ca Sr Ba In", both: "Be Al Ga Tl Ge Sn Pb Sb Bi Te", acid: "B C N Si P S Cl As Se" };
+  var KIND = { base: "Li Na K Rb Cs Mg Ca Sr Ba", both: "Be Al Ga In Tl Ge Sn Pb Sb Bi Te", acid: "B C N Si P S Cl As Se" };
   var WORDS = {
     en: { acid: "an acid", base: "a strong base", yes: "reacts", no: "does not react", none: "not on our map", of: "oxide of " },
     vi: { acid: "acid", base: "base mạnh", yes: "phản ứng", no: "không phản ứng", none: "không có trên bản đồ", of: "oxide của " },

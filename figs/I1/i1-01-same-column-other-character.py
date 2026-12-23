@@ -8,7 +8,7 @@ from _i1_01 import ACID, BASE, BOTH, HALF, HALVES, MARK, METAL, METALS, OTHER, S
 
 COLOURS = "real"   # the photographs keep their colours in the dark mode of the site
 
-OXIDES = {"base": "Li Na K Rb Cs Mg Ca Sr Ba In", "both": "Be Al Ga Tl Ge Sn Pb Sb Bi Te", "acid": "B C N Si P S Cl As Se"}
+OXIDES = {"base": "Li Na K Rb Cs Mg Ca Sr Ba", "both": "Be Al Ga In Tl Ge Sn Pb Sb Bi Te", "acid": "B C N Si P S Cl As Se"}
 KIND = {s: k for k, line in OXIDES.items() for s in line.split()}
 
 
@@ -63,7 +63,7 @@ def stairs(c):
 
 
 @figure("i1-01-oxide-colours", size=(FULL, 3.0), kind="periodic-table",
-        alt="The map of the main groups coloured by the highest usual oxide. Base: groups 1 and 2 without beryllium, and indium. Both: Be, Al, Ga, Ge, Sn, Sb, Te, Tl, "
+        alt="The map of the main groups coloured by the highest usual oxide. Base: groups 1 and 2 without beryllium. Both: Be, Al, Ga, In, Ge, Sn, Sb, Te, Tl, "
             "Pb and Bi, a band that goes down to the right. Acid: B, C, N, Si, P, S, Cl, As and Se. The other squares are white.")
 def oxides(c):
     page(c, FULL, 3.0)

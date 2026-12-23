@@ -79,7 +79,7 @@ def pays(c):
 
 
 def forecasts():
-    """(row, symbol, forecast, measured) for the 24 elements that have a neighbour above and below in the main groups."""
+    """(row, symbol, forecast, measured) for the 24 elements of rows 3 to 5."""
     out = []
     for row in range(2, 6):
         for i, s in enumerate(ROWS[row].split()):

@@ -48,10 +48,10 @@ The law says "odd", but odd compared to what? Four of five members of each group
 
 ## How good is a guess? {#sec:trd-guess-and-measure}
 
-Now we can count how often the map is right. Take an element, look at its neighbour above and its neighbour below, and forecast the price of its first electron as the mean of the two. @fig:trd-guess-and-measure does this for all 24 elements that have both neighbours in the main groups.
+Now we can count how often the map is right. Take an element, look at its neighbour above and its neighbour below, and forecast the price of its first electron as the mean of the two. @fig:trd-guess-and-measure does this for the 24 elements of rows 3 to 5.
 
 ::: figure fig:trd-guess-and-measure {fig=i1-01-guess-and-measure width=0.9}
-Forecast against measured value for 24 elements. The band is 5 percent wide on each side. Row 3 has its own mark. Data: [@kramida2024].
+Forecast against measured value for the 24 elements of rows 3 to 5. The band is 5 percent wide on each side. Row 3 has its own mark. Data: [@kramida2024].
 :::
 
 Fifteen of the 24 lie within 5 percent. That is good for a method that needs a pencil and no laboratory. But look at who misses. The seven worst are the elements of row 3 from aluminium to argon and calcium, and at each of row 3 the neighbour above is a first member. The map is not wrong here and there by chance. It is wrong in *known places*, and this is the best thing that you can say about a map.

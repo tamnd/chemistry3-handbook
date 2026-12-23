@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.24pt" height="176.47pt" viewBox="0 0 350.24 176.47">
 <!-- figure i1-01-more-room-around from figs/I1/i1-01-where-the-map-ends.py, function room; fig:trd-more-room -->
-<metadata id="m3-figure">{"name": "i1-01-more-room-around", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "room", "labels": ["fig:trd-more-room"], "sha256": "38ea3fcd9b00b29a3e18ce8b680c3fc4c25b4ae213ba777acbf0c83b253679b4", "kind": "molecule-3d", "alt": "Two groups of balls at one scale. Left, a small carbon atom with four fluorine atoms that nearly touch each other. Right, a larger silicon atom with six fluorine atoms around it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-more-room-around", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "room", "labels": ["fig:trd-more-room"], "sha256": "610303ea3bb20fb97153210aeb4ea86b8a6b3ed7474eee84a62faa25ef85d1f0", "kind": "molecule-3d", "alt": "Two groups of balls at one scale. Left, a small carbon atom with four fluorine atoms that nearly touch each other. Right, a larger silicon atom with six fluorine atoms around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

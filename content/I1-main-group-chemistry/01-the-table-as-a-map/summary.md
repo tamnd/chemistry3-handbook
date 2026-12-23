@@ -22,7 +22,7 @@ The map is wrong in known places. That is why you can use it.
 
 | Formula | What it is good for | When it fails |
 | ------------------------ | ------------------------ | ------------------------ |
-| highest oxidation number = outer electrons, lowest = that number − 8 | formulas of oxides and hydrides | oxygen, fluorine; the heavy members below row 5, which prefer two less |
+| highest oxidation number = outer electrons, lowest = that number − 8 for non-metals and half-metals from group 14 on, 0 for metals | formulas of oxides and hydrides | oxygen, fluorine; the heavy members below row 5, which prefer two less |
 | $(x_1 + x_3)/2$ | forecast from the neighbours above and below | beside a first member, at row 4 and at row 6 |
 | $T = \Delta H/\Delta S$ | the direction in which two carbonates differ | as an instruction for a furnace: the salts melt first, and both values change |
 | $r \propto n^{*2}/Z_\mathrm{eff}$ | why a larger shell need not make a larger atom | for exact radii |

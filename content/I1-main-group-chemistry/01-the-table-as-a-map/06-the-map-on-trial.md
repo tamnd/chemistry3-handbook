@@ -6,26 +6,26 @@ title: The map on trial
 
 ## Six strips, eighteen forecasts {#sec:trd-map-on-trial}
 
-**Not yet tested by a person.** The numbers of this lab were checked by a program. Nobody has cut and folded the strips for us yet.
+**Not yet tested by a person.** The numbers of this lab were checked by a program. Nobody has cut the strips for us yet.
 
 **The question.** You cover a number in a column of the table and forecast it from the number above and the number below. How often do you hit it? Before you begin, write down a guess: ______ hits out of 18.
 
-@fig:trd-lab-strips shows how a strip is made and folded.
+@fig:trd-lab-strips shows how a strip is made and used.
 
 ::: figure fig:trd-lab-strips {fig=i1-01-lab-strips width=1}
-A strip with five windows. Three of them have a flap. Fold it down, make your forecast, and look.
+A strip with five squares. Lay a flap on a number, make your forecast, and lift the flap.
 :::
 
 ::: lab lab:trd-map-with-walls (A map with five walls) {kind=home kit=kitchen adult=true materials="paper 3 pieces"}
 
-You need 3 sheets of paper, scissors, a ruler, a pencil and one coloured pencil. No substance is used. The lab takes about 40 minutes. With two people it is more fun: one folds, the other forecasts.
+You need 3 sheets of paper, scissors, a ruler, a pencil and one coloured pencil. No substance is used. The lab takes about 40 minutes. With two people it is more fun: one covers, the other forecasts.
 
 ::: safety
 
 Read this first. The danger here is the scissors.
 
 - **The scissors:** when a child does the lab, an adult cuts, or sits beside the child while it cuts. Scissors lie closed on the table when nobody uses them.
-- **The paper:** use clean writing paper. The edge of a new sheet can cut a finger, so fold slowly. No paper goes into the mouth. Keep all of it away from flames and heaters.
+- **The paper:** use clean writing paper. The edge of a new sheet can cut a finger, so handle it slowly. No paper goes into the mouth. Keep all of it away from flames and heaters.
 - **Eyes and hands:** safety glasses are not needed, because nothing splashes and nothing flies. Wash your hands at the end.
 - **Small children:** do the lab where no child under six years can reach the scissors or the strips.
 - **Throw away:** the paper goes to the paper recycling.
@@ -85,7 +85,7 @@ The mean of two neighbours is right when the property changes evenly. So a miss 
 A finished map with five walls. Yours can look different, but the walls should stand in the same places.
 :::
 
-**Where the paper is not a proof.** Eighteen numbers are few, and we chose them. Six other strips give another count: with the first ionization energies of all groups, 15 of 24 forecasts are hits (@sec:trd-guess-and-measure). And "5 of 100" is our limit. For strip D, 5 percent are 17 kelvin, which is much for a metal that melts in your room and little for one that melts in a furnace.
+**Where the paper is not a proof.** Eighteen numbers are few, and we chose them. Six other strips give another count: with the first ionization energies of rows 3 to 5 in all groups, 15 of 24 forecasts are hits (@sec:trd-guess-and-measure). And "5 of 100" is our limit. For strip D, 5 percent are 17 kelvin, which is much for a metal that melts in your room and little for one that melts in a furnace.
 
 **It did not work?**
 

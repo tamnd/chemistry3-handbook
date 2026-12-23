@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure i1-01-first-members-are-odd from figs/I1/i1-01-where-the-map-ends.py, function odd; fig:trd-first-members -->
-<metadata id="m3-figure">{"name": "i1-01-first-members-are-odd", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "odd", "labels": ["fig:trd-first-members"], "sha256": "38ea3fcd9b00b29a3e18ce8b680c3fc4c25b4ae213ba777acbf0c83b253679b4", "kind": "drawing", "alt": "Two bands with three columns. Upper band, row 2: nitrogen, N2, a gas, at most NF3, single bond 158; oxygen, O2, a gas, OF2, 144; fluorine, F2, a gas, one atom F, 158. Lower band, row 3: phosphorus, P4, a solid, PF5, 200; sulfur, S8, a solid, SF6, 266; chlorine, Cl2, a gas, ClF5, 243."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-first-members-are-odd", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "odd", "labels": ["fig:trd-first-members"], "sha256": "610303ea3bb20fb97153210aeb4ea86b8a6b3ed7474eee84a62faa25ef85d1f0", "kind": "drawing", "alt": "Two bands with three columns. Upper band, row 2: nitrogen, N2, a gas, at most NF3, single bond 158; oxygen, O2, a gas, OF2, 144; fluorine, F2, a gas, one atom F, 158. Lower band, row 3: phosphorus, P4, a solid, PF5, 200; sulfur, S8, a solid, SF6, 266; chlorine, Cl2, a gas, ClF5, 243."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

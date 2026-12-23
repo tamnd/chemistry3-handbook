@@ -74,7 +74,7 @@ The price of all outer electrons in groups 13, 14 and 15. The rings mark the row
 
 In group 14 germanium costs 9997 kJ/mol and silicon 9951. That is a step back, but a small one. Lead costs 337 more than tin. In group 15 arsenic is cheaper than phosphorus, by 703. The step still goes down, only it is short: the next one, to antimony, is −1957. And bismuth costs 41 more than antimony.
 
-So the honest rule is not "at row 4 it always turns round". It is this: at row 4 and at row 6 the elements are smaller, and their electrons dearer, than the way down makes you expect. The effect is largest in group 13, right behind the ten squares, and it fades to the right. Behind the fourteen f electrons it also reaches other blocks. Mercury costs more than cadmium, 1007 against 868. Francium, the first alkali metal behind them, costs a little more than caesium, 393 against 376. There the f electrons are only a part of the reason. In heavy atoms the inner electrons move so fast that they need the theory of relativity. Chapter 13 has that story.
+So the honest rule is not "at row 4 it always turns round". It is this: at row 4 and at row 6 the elements are smaller, and their electrons dearer, than the way down makes you expect. The effect is largest in group 13, right behind the ten squares, and it fades to the right. Behind the fourteen f electrons it also reaches other blocks. Look at the first electron. Mercury costs more than cadmium, 1007 against 868. Francium, the first alkali metal behind them, costs a little more than caesium, 393 against 376. There the f electrons are only a part of the reason. In heavy atoms the inner electrons move so fast that they need the theory of relativity. Chapter 13 has that story.
 
 ## The ion that nobody could make {#sec:trd-perbromate}
 
@@ -112,7 +112,7 @@ For the check: the price of the *second* electron in group 13. The names of the 
 1. In @fig:trd-check-find-the-step the five points stand in the order of the rows. At which rows is a step back, and what came in shortly before each of them?
 2. Why does nobody find a step back at indium, although ten d electrons came in there too?
 3. The sum for scandium is lower than the one for aluminium, and the sum for gallium is higher. What have the three elements in common, and what has gallium that scandium has not?
-4. Lead costs more than tin at the first electron, 716 against 709. A friend says that this is an error of measurement, for NIST gives five digits. What do you say?
+4. Lead costs more than tin at the first electron, 716 against 709. A friend says that such a small difference is only an error of measurement. The database gives at least five digits. What do you say?
 :::
 
 Two walls are marked now, at row 4 and at row 6. A third one stands so high up that we have walked past it several times. The step from boron to aluminium was −1748, four times as long as any other. Why is the first step so long?

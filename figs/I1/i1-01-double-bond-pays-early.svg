@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure i1-01-double-bond-pays-early from figs/I1/i1-01-where-the-map-ends.py, function pays; fig:trd-double-bond -->
-<metadata id="m3-figure">{"name": "i1-01-double-bond-pays-early", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "pays", "labels": ["fig:trd-double-bond"], "sha256": "38ea3fcd9b00b29a3e18ce8b680c3fc4c25b4ae213ba777acbf0c83b253679b4", "kind": "graph", "alt": "Four pairs of bars in kJ/mol. Nitrogen: one triple bond 945, three single bonds 474. Phosphorus: 485 against 600. Oxygen: one double bond 498, two single bonds 288. Sulfur: 429 against 532. In row 2 the multiple bond is the taller bar, in row 3 the single bonds are."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-double-bond-pays-early", "source": "figs/I1/i1-01-where-the-map-ends.py", "function": "pays", "labels": ["fig:trd-double-bond"], "sha256": "610303ea3bb20fb97153210aeb4ea86b8a6b3ed7474eee84a62faa25ef85d1f0", "kind": "graph", "alt": "Four pairs of bars in kJ/mol. Nitrogen: one triple bond 945, three single bonds 474. Phosphorus: 485 against 600. Oxygen: one double bond 498, two single bonds 288. Sulfur: 429 against 532. In row 2 the multiple bond is the taller bar, in row 3 the single bonds are."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

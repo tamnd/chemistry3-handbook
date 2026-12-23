@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure i1-01-summary-map from figs/I1/i1-01-the-map-on-trial.py, function summary; fig:trd-summary-map -->
-<metadata id="m3-figure">{"name": "i1-01-summary-map", "source": "figs/I1/i1-01-the-map-on-trial.py", "function": "summary", "labels": ["fig:trd-summary-map"], "sha256": "2380abda08ad87e9eda9c9f10e71404661202b3d4cd9e41e309fbf1f8262f83a", "kind": "periodic-table", "alt": "The map of the main groups in three colours for metals, half-metals and non-metals, with the stair as a thick line. Three arrows show the diagonal pairs Li and Mg, Be and Al, B and Si. Red lines with the numbers 1 to 5 are the walls. Outside the map an arrow to the right says smaller, dearer, and an arrow down says larger, cheaper."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-summary-map", "source": "figs/I1/i1-01-the-map-on-trial.py", "function": "summary", "labels": ["fig:trd-summary-map"], "sha256": "7178014de8e2defd1d22481c8d0fc6e48011ac9f1c913569c0ca2f6c47cc2822", "kind": "periodic-table", "alt": "The map of the main groups in three colours for metals, half-metals and non-metals, with the stair as a thick line. Three arrows show the diagonal pairs Li and Mg, Be and Al, B and Si. Red lines with the numbers 1 to 5 are the walls. Outside the map an arrow to the right says smaller, dearer, and an arrow down says larger, cheaper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

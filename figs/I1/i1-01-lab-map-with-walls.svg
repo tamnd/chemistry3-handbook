@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure i1-01-lab-map-with-walls from figs/I1/i1-01-the-map-on-trial.py, function lab_map; fig:trd-lab-map -->
-<metadata id="m3-figure">{"name": "i1-01-lab-map-with-walls", "source": "figs/I1/i1-01-the-map-on-trial.py", "function": "lab_map", "labels": ["fig:trd-lab-map"], "sha256": "2380abda08ad87e9eda9c9f10e71404661202b3d4cd9e41e309fbf1f8262f83a", "kind": "periodic-table", "alt": "A hand made map of the main groups with five thick red lines: around hydrogen, over boron to fluorine, over gallium to bromine, over thallium to astatine, and over the whole bottom row. Beside it the reasons: no family, small and little room, ten d electrons, fourteen f electrons, only computed."}</metadata>
+<metadata id="m3-figure">{"name": "i1-01-lab-map-with-walls", "source": "figs/I1/i1-01-the-map-on-trial.py", "function": "lab_map", "labels": ["fig:trd-lab-map"], "sha256": "7178014de8e2defd1d22481c8d0fc6e48011ac9f1c913569c0ca2f6c47cc2822", "kind": "periodic-table", "alt": "A hand made map of the main groups with five thick red lines: around hydrogen, over boron to fluorine, over gallium to bromine, over thallium to astatine, and over the whole bottom row. Beside it the reasons: no family, small and little room, ten d electrons, fourteen f electrons, only computed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

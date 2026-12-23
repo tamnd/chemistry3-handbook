@@ -2,7 +2,7 @@
 title: Same column, other character
 ---
 
-Boron is a black, brittle solid that is almost as hard as diamond [@wikipediaboron2026]. Thallium is a grey metal, so soft that a knife goes through it [@wikipediathallium2026]. (Nobody should try. Thallium and its salts are poisons, and the piece in the picture is sealed in glass.) The two stand in one column of the table. Both atoms have three outer electrons. What is the column good for, if it holds such a pair?
+Boron is a black, brittle solid and extremely hard [@wikipediaboron2026]. Thallium is a grey metal, so soft that a knife goes through it [@wikipediathallium2026]. (Nobody should try. Thallium and its salts are poisons, and the piece in the picture is sealed in glass.) The two stand in one column of the table. Both atoms have three outer electrons. What is the column good for, if it holds such a pair?
 
 ::: figure fig:trd-boron-to-thallium {fig=i1-01-boron-to-thallium width=1}
 Group 13 from top to bottom: boron, aluminium, gallium, indium, thallium. Not at one scale. Photographs: see the list of pictures.
@@ -44,7 +44,7 @@ The oxides follow the same slope. You know the row: sodium oxide is a base, alum
 What the oxide with the usual highest oxidation number does: a base, an acid, or both. White squares have no such oxide, or we have no source. After [@libretextsoxides2026; @wikipediaamphoterism2026; @wikipediaindium2026; @wikipediathallium2026].
 :::
 
-In group 13 boron oxide is an acid. The oxides of aluminium and gallium react with acids and with strong bases. Indium oxide is mostly a base. Thallium has two oxides. $\ce{Tl2O3}$ does both, and $\ce{Tl2O}$, with the oxidation number +1 that is more common at thallium, is a base [@wikipediathallium2026]. So the column begins with an acid and ends with a base.
+In group 13 boron oxide is an acid. The oxides of aluminium and gallium react with acids and with strong bases. Indium oxide leans to the base, and it does the other thing only slightly [@wikipediaindium2026]. Thallium has two oxides. $\ce{Tl2O3}$ does both, and $\ce{Tl2O}$, with the oxidation number +1 that is more common at thallium, is a base [@wikipediathallium2026]. So the column begins with an acid, does both from aluminium on, and ends with a base when thallium has little oxygen.
 
 Thallium adds a rule of its own. If one element has two oxides, the one with *less* oxygen is the more basic one. A thallium ion with one charge holds its oxide ions weakly. With three charges it would pull hard on them, and the oxide would no longer give them away to water.
 
