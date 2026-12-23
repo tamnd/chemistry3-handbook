@@ -1,0 +1,16 @@
+key: saielli2009
+type: article
+authors: [Giacomo Saielli, Alessandro Bagno]
+title: "Can Two Molecules Have the Same NMR Spectrum? Hexacyclinol Revisited"
+journal: Organic Letters
+volume: 11
+number: 6
+pages: "1409-1412"
+year: 2009
+doi: 10.1021/ol900164a
+url: https://doi.org/10.1021/ol900164a
+open: false
+accessed: 2026-12-23
+note: "Known only from the abstract. The paper was not opened."
+uses:
+  A2/13: "The second computation for both structures."

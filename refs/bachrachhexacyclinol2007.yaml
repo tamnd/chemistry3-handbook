@@ -1,0 +1,12 @@
+key: bachrachhexacyclinol2007
+type: web
+authors: [Steven Bachrach]
+title: "Predicting the Structure of Hexacyclinol"
+journal: Computational Organic Chemistry, a blog
+year: 2007
+url: https://comporgchem.com/blog/archives/category/molecules/hexacyclinol/
+open: true
+accessed: 2026-12-23
+note: "We read the posts of 18 July 2007 and 18 March 2009. They give the mean and largest deviations of the paper of Rychnovsky."
+uses:
+  A2/13: "The deviations of the two computed carbon lists of hexacyclinol."

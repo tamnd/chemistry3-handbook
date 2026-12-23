@@ -1,0 +1,5 @@
+"turns": "lượt"
+"acid, 1 for a turn": "acid, mỗi lượt 1"
+"soda, 3 for a turn": "muối nở, mỗi lượt 3"
+"gas, 3 for a turn": "khí, mỗi lượt 3"
+"Five columns for 0, 1, 2, 3 and 4 turns of the equation. A counter on top shows the number of turns. Below it are four rows, each with one square for the acid and three dots for the soda. Each turn changes one row into three brown dots of carbon dioxide. The numbers below go 4, 3, 2, 1, 0 for the acid, 12, 9, 6, 3, 0 for the soda and 0, 3, 6, 9, 12 for the gas.": "Năm cột cho 0, 1, 2, 3 và 4 lượt của phương trình. Một bộ đếm ở trên cho biết số lượt. Bên dưới là bốn hàng, mỗi hàng có một ô vuông cho acid và ba chấm cho muối nở. Mỗi lượt đổi một hàng thành ba chấm nâu carbon dioxide. Các con số bên dưới là 4, 3, 2, 1, 0 cho acid, 12, 9, 6, 3, 0 cho muối nở và 0, 3, 6, 9, 12 cho khí."
