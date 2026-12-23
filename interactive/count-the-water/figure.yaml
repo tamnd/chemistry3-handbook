@@ -1,0 +1,38 @@
+# F5, chapter 1. The three views of blue vitriol. The reader counts the water molecules of one unit, and the sum grows with each. The
+# crystal stays as it is, for counting does not change it. The still picture is figs/F5/f5-01-bytes.py (f5-01-count-the-water).
+inputs:
+  - key: n
+    label: {en: "Water molecules counted", vi: "Số phân tử nước đã đếm"}
+    min: 0
+    max: 5
+    step: 1
+    start: 5
+readout:
+  - key: mass
+    label: {en: "Sum so far", vi: "Tổng đến lúc này"}
+    unit: "g/mol"
+    digits: 3
+  - key: share
+    label: {en: "Share of water in the sum", vi: "Phần của nước trong tổng"}
+    unit: "%"
+    digits: 1
+say:
+  none:
+    en: "Only the salt is counted. The water stands behind the dot and is still to come."
+    vi: "Mới chỉ tính phần muối. Nước đứng sau dấu chấm và chưa được tính."
+  some:
+    en: "Counted: {n} of 5. The crystal has five for each copper ion, so the sum is still too small."
+    vi: "Đã đếm: {n} trên 5. Tinh thể có năm phân tử nước cho mỗi ion đồng, nên tổng vẫn còn nhỏ."
+  all:
+    en: "All five are counted. The dot is no sign for times: the water is added."
+    vi: "Đã đếm đủ năm phân tử. Dấu chấm không phải là dấu nhân: phần nước được cộng vào."
+# By hand: 63.546 + 32.06 + 4 x 15.999 = 159.602; water 18.015; 5 x 18.015 = 90.075; 90.075/249.677 = 36.07661 %.
+checks:
+  - in: {n: 5}
+    out: {mass: 249.677, share: 36.07661098, say: all}
+  - in: {n: 0}
+    out: {mass: 159.602, share: 0, say: none}
+  - in: {n: 1}
+    out: {mass: 177.617, share: 10.14261022, say: some}
+  - in: {n: 4}
+    out: {mass: 231.662, share: 31.10566256, say: some}

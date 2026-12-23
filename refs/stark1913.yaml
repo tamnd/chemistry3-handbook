@@ -1,0 +1,14 @@
+key: stark1913
+type: article
+authors: [Johannes Stark]
+title: Observation of the Separation of Spectral Lines by an Electric Field
+journal: Nature
+volume: 92
+number: 2301
+year: 1913
+pages: "401"
+doi: 10.1038/092401b0
+open: false
+note: Letter of 4 December 1913. We read the abstract page of the journal, with the first sentences of the letter.
+uses:
+  Q1/09: Two lines of hydrogen are resolved by the electric field into five components, with the direction in which the light swings.

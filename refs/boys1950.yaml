@@ -10,3 +10,5 @@ pages: 542-554
 doi: 10.1098/rspa.1950.0036
 open: false
 note: "Bell curves as the functions of a molecule, because their integrals have formulas. We read the abstract."
+uses:
+  Q1/13: "The first paper on bell curves as the functions of a molecule."

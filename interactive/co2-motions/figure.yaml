@@ -26,13 +26,13 @@ readout:
 say:
   both:
     en: "The symmetric stretch. The carbon stays where it is, and the motion repeats after 25 fs."
-    vi: "Dao động giãn đối xứng. Carbon đứng yên và chuyển động lặp lại sau 25 fs."
+    vi: "Dao động kéo dãn đối xứng. Carbon đứng yên, và chuyển động lặp lại sau 25 fs."
   against:
     en: "The antisymmetric stretch. The carbon goes to and fro, and the motion repeats after 14 fs."
-    vi: "Dao động giãn phản đối xứng. Carbon đi qua đi lại và chuyển động lặp lại sau 14 fs."
+    vi: "Dao động kéo dãn phản đối xứng. Carbon đi qua đi lại, và chuyển động lặp lại sau 14 fs."
   sum:
     en: "One stretched bond is the sum of the two modes. The second bond starts to move at once, and no bond has a frequency of its own."
-    vi: "Một liên kết bị kéo dài là tổng của hai mode. Liên kết thứ hai chuyển động ngay và không liên kết nào có tần số riêng."
+    vi: "Một liên kết bị kéo dài là tổng của hai mode. Liên kết thứ hai chuyển động ngay, và không liên kết nào có tần số riêng."
 checks:
   - in: {which: 1, time: 0}
     out: {one: 10, two: 10, say: both}
