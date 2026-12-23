@@ -1,5 +1,5 @@
 ---
-title: Hình, số liệu và đi tiếp đến đâu
+title: Hình, dữ liệu và đi tiếp đến đâu
 source: content/F3-measurement-and-statistics-for-chemists/99-back/04-f3-credits.md
 source_hash: 9c2edcb4
 translator: agent:vi-2026-12
@@ -12,9 +12,9 @@ Mọi hình trong tập này do các chương trình của cuốn sách vẽ ra,
 
 Phần chữ của sách có giấy phép CC BY-NC-SA 4.0: bạn được chia sẻ và sửa đổi, với điều kiện ghi rõ nguồn, không bán, và khi đưa cho người khác thì giữ nguyên các điều kiện này.
 
-## Số liệu
+## Dữ liệu
 
-Các bài thực hành với số liệu và nhiều hình dùng số đo của người khác. Mỗi bộ nằm trong `data/F3`, kèm nguồn, giấy phép mà chúng tôi đã đọc, và một ghi chú về các lỗi của nó. Có bộ do một chương trình lấy về. Có bộ được gõ lại từ trang sách, rồi một chương trình so với lần đọc thứ hai của chính trang ấy. Chưa có người nào so chúng với bản giấy.
+Các bài thực hành với dữ liệu và nhiều hình dùng số đo của người khác. Mỗi bộ nằm trong `data/F3`, kèm nguồn, giấy phép mà chúng tôi đã đọc, và một ghi chú về các lỗi của nó. Có bộ do một chương trình lấy về. Có bộ được gõ lại từ trang sách, rồi một chương trình so với lần đọc thứ hai của chính trang ấy. Chưa có người nào so chúng với bản giấy.
 
 | Thư mục | Đã đo cái gì, và nguồn |
 | :------------------------ | :------------------------------------------------------- |
@@ -40,8 +40,8 @@ Tập P2 cho mượn bảng nước sông của Chương 2 [@hem1985].
 - *Guide to the Expression of Uncertainty in Measurement*, gọi tắt là GUM, là văn bản mà phần lớn các phòng thí nghiệm cùng theo [@jcgm2008]. Nó khô khan, và nó miễn phí. Sau Chương 7, bạn đọc được nó.
 - Tài liệu hướng dẫn năm 2015 của NIST có 35 trường hợp làm đến nơi đến chốn, nhiều trường hợp là của hoá học [@possolo2015].
 - Youden viết cuốn sách nhỏ của ông năm 1961 cho bạn đọc biết toán phổ thông, và đến nay nó vẫn là bạn tốt cho một buổi tối [@youden1984]. Ví dụ dài của nó là độ dày tờ giấy của một quyển sách.
-- Sổ tay điện tử của NIST có các phép thử của tập này, kèm công thức và số liệu [@nistgrubbs].
+- Sổ tay điện tử của NIST có các phép thử của tập này, kèm công thức và dữ liệu [@nistgrubbs].
 
 ## Trong bộ sách này
 
-Tập A1 đưa bảng thành phần vào phòng thí nghiệm phân tích, cùng với việc hiệu chuẩn và lượng nhỏ nhất mà một phương pháp tìm thấy được. Tập F5 có các chương trình cho những bộ số liệu lớn hơn. Toán học của sự ngẫu nhiên thì ở math3:P1, còn sai số trong vật lí thì ở physics3:F2. Vài cuốn trong số đó chưa viết xong.
+Tập A1 đưa bảng thành phần vào phòng thí nghiệm phân tích, cùng với việc hiệu chuẩn và lượng nhỏ nhất mà một phương pháp tìm thấy được. Tập F5 có các chương trình cho những bộ dữ liệu lớn hơn. Toán học của sự ngẫu nhiên thì ở math3:P1, còn sai số trong vật lí thì ở physics3:F2. Vài cuốn trong số đó chưa viết xong.
