@@ -18,7 +18,7 @@ In 1912 an English translation of a book of 1556 came out in London. The book is
 
 What is it? A printed book for people who own mines or work in them. What was seen? A table, trays, tubs, and who sat there; a picture shows it too. What was thought? In these lines, almost nothing. What is not said? What these people were paid, how old the boys were, and what the dust did to them. How did it come to us? Agricola wrote in Latin. We read the English of Lou Henry Hoover and Herbert Clark Hoover, in a copy that somebody typed for the web. If a word is wrong in our quotation, there are three places where it can have happened.
 
-One page has shown that women and boys worked with ore in the sixteenth century, and it did so in half a sentence and by the way. Things that a writer says by the way are often the best evidence. He had no reason to make them up.
+One page is good evidence that women and boys worked with ore in the sixteenth century, and it gives this in one sentence and by the way. Things that a writer says by the way are often the best evidence. He had no reason to make them up.
 
 ## What a source cannot do
 
