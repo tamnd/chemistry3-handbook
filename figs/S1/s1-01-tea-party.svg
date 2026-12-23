@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s1-01-tea-party from figs/S1/s1-01-tea-party.py, function tea_party; fig:cho-tea-party -->
-<metadata id="m3-figure">{"name": "s1-01-tea-party", "source": "figs/S1/s1-01-tea-party.py", "function": "tea_party", "labels": ["fig:cho-tea-party"], "sha256": "5140cc1659f8d0666afef34aea345a13f8e612e3e002d22795263f73fee8f23a", "kind": "story", "alt": "A kitchen. Four teapots stand on a table: one of brown chocolate, one of white paper, one of pink wool, one of clear ice. Teddy stands behind them in a cook's hat, with his arms wide. Mai and Sam look at the pots with open mouths. The grandfather comes with a steel pot full of hot tea."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-tea-party", "source": "figs/S1/s1-01-tea-party.py", "function": "tea_party", "labels": ["fig:cho-tea-party"], "sha256": "a1632e6abb0b0793c80486b15f73c350951b21b130ac6fc0a4b718130cb6723a", "kind": "story", "alt": "A kitchen. Four teapots stand on a table: one of brown chocolate, one of white paper, one of pink wool, one of clear ice. Teddy stands behind them in a cook's hat, with his arms wide. Mai and Sam look at the pots with open mouths. The grandfather comes with a steel pot full of hot tea."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 2.15 L 371 2.15 L 371 253 L 2 253 Z M 2 2.15 "/>
