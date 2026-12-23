@@ -10,7 +10,7 @@ A primary amine and a secondary amine at the same step. Both iminium ions have a
 
 The first four frames are the same as before. The pair of nitrogen adds, protons move, and water leaves. Then you stand in front of the ion on the right side of @fig:imi-one-less. It has a plus sign and no proton on nitrogen that could go. Does it have to stay like this?
 
-Look at the neighbour of the poor carbon atom. There are three hydrogen atoms on it. In Chapter 1 the proton beside a C=O was the one that a base can take, because the pair that is left finds a place on oxygen. In an iminium ion the pull is even stronger, because nitrogen has a full plus sign. So the base takes a proton from *carbon*. This is move H.
+Look at the neighbour of the poor carbon atom. There are three hydrogen atoms on it. In Chapter 1 the proton beside a C=O was the one that a base can take, because the pair that is left finds a place on oxygen. In an iminium ion the pull is even stronger, because nitrogen has a full plus sign. So the base takes a proton from *carbon*. This is move H, and you see it in @fig:imi-enamine-frames.
 
 ::: figure fig:imi-enamine-frames {fig=o2-03-enamine-frame width=1}
 The last step for acetone with morpholine. A base takes the proton from the neighbour carbon atom, the pair becomes a new C=C, and nitrogen gets its lone pair back.
@@ -47,6 +47,12 @@ The third line needs a word. A tertiary amine such as triethylamine has a lone p
 :::
 
 Aniline is poisonous, also through the skin, and it is suspected of causing cancer [@pubchemamines2026]. In this book it is a drawing.
+
+::: figure fig:imi-builder {fig=o2-03-imine-builder width=1 interactive=imine-builder}
+The count at work, for acetone with morpholine. Under each molecule stands the number that decides, and under the product stand the moves.
+:::
+
+@fig:imi-builder has three carbonyl compounds and four amines, so there are twelve pairs. For each one, say the product first and look at it after that. One pair with morpholine gives nothing that lasts. Which one is it, and which hydrogen atom is missing?
 
 What if an amine has two hydrogen atoms on N and the ketone has some on its neighbour carbon atom? Then both ways are open at the last step. A proton can leave from N or from C. You get an imine or an enamine with an N-H, and the two can turn into each other by moving one proton. They are the nitrogen twins of a ketone and its enol. We name the product after its C=N form, since a primary amine gives an imine [@wikipediaenamine2026]. We have no measured share of the two forms for our examples, so this number stays open.
 

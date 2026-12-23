@@ -5,7 +5,7 @@ title: The Same Bond Elsewhere
 An amine and a C=O group are nothing rare. Every protein has amines, at the ends of its lysines. Every sugar has a C=O group, at least in a small part of its molecules. So the imine turns up in places that seem to have nothing in common. Here are four of them. In each one look for the same two things first: who brings the nitrogen, and who brings the carbonyl group?
 
 ::: figure fig:imi-onion {fig=o2-03-onion-goes-brown width=1}
-Onions before and after. On the left sliced red onions, on the right fried onions from a supermarket. Look for what is the same in both.
+Onions before and after. On the left are sliced red onions, with a few pieces of tomato under them. On the right are fried onions from a supermarket. Photographs by Mainty kely, cropped by JopkeB, and by Daniel Naber.
 :::
 
 ## A pan of onions {#sec:imi-brown}
@@ -18,7 +18,7 @@ The first step is yours. A sugar such as glucose is a ring most of the time. In 
 The first step has a name and two letters. After it the ways part, and at the end there are hundreds of substances. Nobody has drawn all of them.
 :::
 
-After that it gets wild. The C=N moves along the chain, more water goes out, pieces break off and meet new amines. Some products smell of bread, some of roast, and some are large and brown. In 1953 John Hodge put the known ways in order, in one scheme [@wikipediamaillard2026]. Even today many of the products have no name and no drawing.
+After that it gets wild (@fig:imi-sugar-brown). The C=N moves along the chain, more water goes out, pieces break off and meet new amines. Some products smell of bread, some of roast, and some are large and brown. In 1953 John Hodge put the known ways in order, in one scheme [@wikipediamaillard2026]. Even today many of the products have no name and no drawing.
 
 Not all that turns brown in a pan is of this kind. Pure sugar turns brown too when it gets hot enough. This is called *caramelisation*, and there is no nitrogen in it [@wikipediacaramelization2026]. In a pan both can go on at the same time. And among the many products there are some that nobody wants. One is acrylamide, which is called a possible human carcinogen [@wikipediamaillard2026]. A brown colour tells you that the reaction has run. It does not tell you that the food is good for you.
 
@@ -39,10 +39,10 @@ This knot has a second use for you. The amine and the aldehyde are both side cha
 Your body needs nitrogen in its molecules, and much of it goes in and out through one door. The door is glutamate, an amino acid. An enzyme joins ammonia to 2-oxoglutarate, a molecule with a ketone group. It is called glutamate dehydrogenase.
 
 ::: figure fig:imi-glutamate {fig=o2-03-cell-makes-glutamate width=1}
-2-Oxoglutarate becomes glutamate, in the pocket of an enzyme. The first two letters are those of this chapter. In the last step a hydrogen atom comes with a pair of electrons from the coenzyme NADPH. R is the chain with the second acid group.
+2-Oxoglutarate becomes glutamate, in the pocket of an enzyme. The first two letters are those of this chapter. In the last step a hydrogen atom comes with a pair of electrons from the coenzyme NADPH. R is the chain with the second acid group, and the wavy line is the long rest of the coenzyme.
 :::
 
-The first part is an imine from a ketone and ammonia, A L. The enzyme was caught with this imine in its pocket [@tomita2017]. Then something new comes. The imine has a poor carbon atom, as the ketone had, and a partner adds to it. The partner is a *hydride*, a hydrogen atom that brings a pair of electrons. A bare hydride ion does not swim about in a cell. The coenzyme NADPH carries it and hands it over from carbon to carbon. This is move A once more. At the end nitrogen sits on carbon by a single bond, and there is an amino acid.
+The first part of @fig:imi-glutamate is an imine from a ketone and ammonia, A L. The enzyme was caught with this imine in its pocket [@tomita2017]. Then something new comes. The imine has a poor carbon atom, as the ketone had, and a partner adds to it. The partner is a *hydride*, a hydrogen atom that brings a pair of electrons. A bare hydride ion does not swim about in a cell. The coenzyme NADPH carries it and hands it over from carbon to carbon. This is move A once more. At the end nitrogen sits on carbon by a single bond, and there is an amino acid.
 
 All steps can go both ways, and the enzyme works in both directions. In the cells of mammals it mostly runs the other way: it takes nitrogen off glutamate and sets ammonia free [@wikipediaglutamatedehydrogenase2026].
 

@@ -16,8 +16,8 @@ inputs:
     start: 0
   - key: tilt
     label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
-    min: -45
-    max: 45
+    min: -30
+    max: 30
     step: 5
     start: 0
 readout:
@@ -41,7 +41,7 @@ say:
 checks:
   - in: {pick: 1, turn: 0, tilt: 0}
     out: {length: 1.326329144669603, say: bond}
-  - in: {pick: 1, turn: 90, tilt: 45}
+  - in: {pick: 1, turn: 90, tilt: 30}
     out: {length: 1.326329144669603, say: bond}
   - in: {pick: 2, turn: 0, tilt: 0}
     out: {length: 3.448773985056138, say: salt}

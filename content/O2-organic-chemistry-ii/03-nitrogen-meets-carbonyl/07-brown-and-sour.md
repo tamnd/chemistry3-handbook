@@ -32,7 +32,7 @@ Fructose and the amino acid histidine stood together in hot water. There were ei
 Do your own work first. @fig:imi-lab-brown has the graphs.
 
 ::: figure fig:imi-lab-brown {fig=o2-03-browning-and-ph width=1}
-Left, the measured colour against the pH at the start [@liu2018browning]. Right, the model of the first step and the free part of the amine, both as parts of their own largest value and on a scale of powers of ten.
+Left, the measured colour against the pH at the start [@liu2018browning]. The thin lines show how far three experiments differ. Right, the model of the first step and the free part of the amine, both as parts of their own largest value and on a scale of powers of ten.
 :::
 
 - **The points.** The colour grows from each pH to the next. There is no top between 3 and 10. The steepest pieces are from 4 to 6 and from 8 to 9.
@@ -45,7 +45,7 @@ Left, the measured colour against the pH at the start [@liu2018browning]. Right,
 
 So the data do not refute the model, and they do not support it. They ask another question. This happens often, and it is worth more than a graph that fits by chance.
 
-**How good are the numbers?** Reading from the picture costs about ±0.003. Another thing is larger. The same paper has the same mixture in other rows of tests, with other values. So compare the numbers *within* this row, and do not carry them to another one.
+**How good are the numbers?** Reading from the picture costs about ±0.003. The five chemists did each experiment three times, and the thin lines in @fig:imi-lab-brown show how far the three differ: ±0.004 at pH 3 and ±0.065 at pH 10. So between pH 9 and pH 10 the growth is not sure. Another thing is larger still. The same paper has the same mixture in other rows of tests, with other values. So compare the numbers *within* this row, and do not carry them to another one.
 
 ## Change one thing
 

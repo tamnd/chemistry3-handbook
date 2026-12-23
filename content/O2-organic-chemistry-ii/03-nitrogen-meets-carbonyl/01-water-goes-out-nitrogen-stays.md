@@ -84,7 +84,7 @@ The second mistake is about the group that leaves. In frame 3 there is an OH on 
 
 ## An imine has two sides {#sec:imi-sides}
 
-The nitrogen atom of an imine has a lone pair, a single bond and a double bond. These are three regions, so the group is bent at N, and the double bond does not turn easily. You know what follows from this. There are two forms.
+The nitrogen atom of an imine has a lone pair, a single bond and a double bond. These are three regions, so the group is bent at N, and the double bond does not turn easily. You know what follows from this. There are two forms, and @fig:imi-two-sides has both.
 
 ::: figure fig:imi-two-sides {fig=o2-03-imine-has-two-sides width=1}
 The two forms of the imine from ethanal and propan-1-amine. The lone pair counts as the lowest neighbour. In *E* the two chains are on different sides.

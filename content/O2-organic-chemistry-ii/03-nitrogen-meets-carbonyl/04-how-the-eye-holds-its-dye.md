@@ -45,7 +45,7 @@ Why does a proton do this? The nitrogen atom with a plus sign pulls at the pairs
 - 440 nm: 272 kJ/mol;
 - 498 nm: 240 kJ/mol.
 
-The proton is worth 43 kJ/mol, and the pocket of the protein another 32 kJ/mol.
+The proton is worth 43 kJ/mol, and the pocket of the protein another 32 kJ/mol. The two differences stand as brackets in @fig:imi-less-energy.
 
 *Check.* The energy must fall as the wavelength grows, by the same factor. $498/380 = 1.31$, and $315/240 = 1.31$.
 :::
@@ -72,7 +72,7 @@ A C=C does not turn in the dark (@sec:eli-e-or-z). In ethene the hill for a turn
 The chain before and after the light, seen from the side. In the pocket the bent form is twisted, by 41 degrees at the bond 11-12. You can turn the bond in small steps and watch the distance between the two ends.
 :::
 
-Look at the place of the lysine. The nitrogen atom is fixed at one end of the dye, and the ring sits firmly at the other end. When the chain stretches, one of the two has to give way, and it pushes on the protein. This push is the signal. It is a small thing: from the carbon atom at the ring to the last one of the chain it is 10.0 Å in the bent form of the crystal. If only this one bond turns to *trans* and all the rest stays as it is, it becomes 11.1 Å.
+Look at the place of the lysine. The nitrogen atom is fixed at one end of the dye, and the ring sits firmly at the other end. When the chain stretches, one of the two has to give way, and it pushes on the protein. This push is the signal. It is a small thing: from the carbon atom at the ring to the last one of the chain it is 10.0 Å in the bent form of the crystal. If only this one bond turns to *trans* and all the rest stays as it is, it becomes 11.1 Å (@fig:imi-retinal-turns).
 
 ::: misconception mis:imi-light-breaks
 "The light breaks the bond between the dye and the protein." No, not in this step. The light turns the C=C at atoms 11 and 12, and the C=N to the lysine is still closed. It opens later, in the dark, and what opens it is water. The two steps have different places in the molecule and different causes.
@@ -86,7 +86,7 @@ After the push the molecule is of no use for the next particle of light. It must
 The round of the dye. Light does one step, and all the others go in the dark. The two steps at the bond C=N are the ones of this chapter, forward and back.
 :::
 
-After the light, the ion of the imine loses its proton, and the band jumps back to 380 nm. The red protein becomes yellow, and later it has no colour [@hong2023]. The pocket opens a little, and water comes in. It does what it always does with an imine: it adds, and the amine leaves. The straight retinal goes out, and the lysine is free. In other proteins of the eye the retinal is bent again, in several steps. Then a fresh bent molecule comes into the pocket, and the lysine takes it. Without the water that opens the bond, each molecule of rhodopsin could work only once [@hong2023].
+After the light, the ion of the imine loses its proton, and the band jumps back to 380 nm. The red protein becomes yellow, and later it has no colour [@hong2023]. The pocket opens a little, and water comes in. It does what it always does with an imine: it adds, and the amine leaves. The straight retinal goes out, and the lysine is free. In other proteins of the eye the retinal is bent again, in several steps. Then a fresh bent molecule comes into the pocket, and the lysine takes it. Now the round of @fig:imi-cycle is closed. Without the water that opens the bond, each molecule of rhodopsin could work only once [@hong2023].
 
 Here is a bond that must hold in the dark, may open after the light, and must close again. An amide would hold for years. A hydrogen bond would not hold for a second. The imine is between them, and what decides is whether water can come near.
 

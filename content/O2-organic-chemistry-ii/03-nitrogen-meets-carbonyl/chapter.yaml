@@ -1,7 +1,44 @@
 title: Nitrogen Meets Carbonyl
 budget: 40
 concepts: [imine, enamine]
-figures: []
-sources: []
+figures:
+  - o2-03-opening-star-and-eye
+  - o2-03-three-views-imine
+  - o2-03-imine-frame-by-frame
+  - o2-03-which-atom-goes-out
+  - o2-03-error-nitrogen-books
+  - o2-03-imine-has-two-sides
+  - o2-03-check-name-partners
+  - o2-03-two-needs
+  - o2-03-bell-of-the-ph
+  - o2-03-ph-of-an-imine
+  - o2-03-slow-step-changes
+  - o2-03-check-three-glasses
+  - o2-03-one-hydrogen-less
+  - o2-03-enamine-frame
+  - o2-03-imine-builder
+  - o2-03-enamine-gives-at-carbon
+  - o2-03-check-imine-or-enamine
+  - o2-03-retinal-bent-and-straight
+  - o2-03-retinal-on-lysine
+  - o2-03-three-wavelengths
+  - o2-03-less-energy-longer-wave
+  - o2-03-retinal-turns
+  - o2-03-cycle-of-the-eye
+  - o2-03-check-which-form
+  - o2-03-onion-goes-brown
+  - o2-03-from-sugar-to-brown
+  - o2-03-cell-makes-glutamate
+  - o2-03-imine-carries-a-group
+  - o2-03-check-find-the-imine
+  - o2-03-cards-with-nitrogen
+  - o2-03-browning-and-ph
+  - o2-03-summary-three-nitrogens
+  - o2-03-error-iminium-with-minus
+  - o2-03-problem-spectra-of-a-dye
+  - o2-03-problem-hydrolysis
+  - o2-03-problem-ring
+  - o2-03-answer-hydrolysis
 sims: []
 data: [O2/browning-ph]
+sources: [andruniow2004, devine2013, flynn2017, hong2023, hudson2018, iupac2026, keel2026, kolmel2017, liu2018browning, pdb1u19, penniston2008, popova2018b, pubchemamines2026, sakmar1989, steinberg1993, tinsley2016, tomita2017, tvaroska2024, wikipediaapparentmagnitude2026, wikipediacaramelization2026, wikipediaenamine2026, wikipediaglutamatedehydrogenase2026, wikipediahypervitaminosisa2026, wikipediaimine2026, wikipediamaillard2026, wikipediamegavitaminb62026, wikipediapyridoxalphosphate2026, wikipediapyrrolinecarboxylicacid2026, wikipediaretinal2026, wikipediaschiffbase2026, wikipediatransamination2026, wikipediatrimethylamine2026, zhukovsky1991]
