@@ -13,7 +13,7 @@ $$ \ce{2Zn + O2 -> 2ZnO}, \qquad \ce{4/3 Al + O2 -> 2/3 Al2O3}, \qquad \ce{Sn + 
 The fractions look odd, but they do one good thing. Take any two of these equations and subtract one from the other. The oxygen drops out each time, with nothing to multiply first.
 
 ::: definition def:cou-ellingham (Ellingham diagram) {lean="none: a definition, with nothing to prove"}
-An **Ellingham diagram** shows $\Delta G^\circ$ against the temperature for reactions that each take 1 mol of $\ce{O2}$. Every element has its line. All gases have the pressure \const{p_std}.
+An **Ellingham diagram** shows $\Delta G^\circ$ against the temperature for reactions that each take 1 mol of $\ce{O2}$. Every element has its line. All gases have the pressure \const{p_std}, which is 1 bar.
 :::
 
 Here are the numbers, computed from a report of the Geological Survey of the United States [@robie1995].

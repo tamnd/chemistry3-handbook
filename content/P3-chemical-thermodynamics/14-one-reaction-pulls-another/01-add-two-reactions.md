@@ -96,12 +96,14 @@ One coupling in three views: what you would see in the fire, how an oxygen atom 
 $\Delta G^\circ$ against the temperature, for 1 mol of $\ce{O2}$. Splitting the ore, burning carbon to $\ce{CO}$, and the sum of both, for tin. The sum is zero at 916 K.
 :::
 
-::: check chk:add-two-reactions
-1. At one temperature reaction 1 has $K_1 = 0.02$ and reaction 2 has $K_2 = 300$. What is $K$ of their sum? What is $K$ of reaction 1 turned round plus reaction 2?
-2. @fig:cou-check-coupled has four pairs of reactions. Which pairs can pull each other? Name the shared substance.
-3. A friend heats tin ore in an open dish over a charcoal fire, and the dish keeps the two apart. She says: "The fire gives 400 kJ and the ore needs 367, so it must work." What is wrong?
-:::
+@fig:cou-check-coupled has four pairs of reactions, and the second question asks about them.
 
 ::: figure fig:cou-check-coupled {fig=p3-14-check-coupled width=1}
 For the questions. Four pairs of reactions, each with the vessels in which they run.
+:::
+
+::: check chk:add-two-reactions
+1. At one temperature reaction 1 has $K_1 = 0.02$ and reaction 2 has $K_2 = 300$. What is $K$ of their sum? What is $K$ of reaction 1 turned round plus reaction 2?
+2. Look at the four pairs of @fig:cou-check-coupled. Which pairs can pull each other? Name the shared substance.
+3. A friend heats tin ore in an open dish over a charcoal fire, and the dish keeps the two apart. She says: "The fire gives 400 kJ and the ore needs 367, so it must work." What is wrong?
 :::
