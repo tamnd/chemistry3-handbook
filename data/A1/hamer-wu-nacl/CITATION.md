@@ -14,7 +14,7 @@ The columns are the molality in mol for each kilogram of water, and the mean act
 
 ## Two typings
 
-The file of the paper is a picture without text. The numbers were typed from pictures of the three pages, and a second time without a look at the first; `typed-again/` has this second typing. The same reader, a computer program, did both. No person has compared the tables with the pages yet.
+The file of the paper is a picture without text. It is `hamerwu.pdf` in `SHA256SUMS`, with 54 pages and 4,510,413 bytes, and it is not in this folder. The numbers were typed from pictures of the three pages, and a second time without a look at the first; `typed-again/` has this second typing. The same reader, a computer program, did both. No person has compared the tables with the pages yet.
 
 There is a third test. The paper gives the equation behind each table: log10 gamma = -A sqrt(m)/(1 + B sqrt(m)) + beta m + C m^2 + D m^3 and so on, with A = 0.5108. `fetch.py` computes each value again from it. The largest distance is 0.52 of the last printed digit, so each typed number is the rounded number of the equation.
 
