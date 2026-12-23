@@ -11,7 +11,7 @@ Most people take the first. A person whose results agree has worked with care, a
 :::
 
 ::: figure fig:man-which-report {fig=f3-11-which-report width=1}
-The same six results two times. Left: all that you have in your hand. Right: the long line is the certified value, and the short lines are the two means. Data: [@phillips2016, Table 2].
+The same six results two times. Left: all that you have in your hand. Right: the long line is the certified value, and the short lines are the two means. Data: [@phillips2016, Table 2 and page 6].
 :::
 
 ::: misconception mis:man-mean-is-truth (The mean of many laboratories is not always the truth)

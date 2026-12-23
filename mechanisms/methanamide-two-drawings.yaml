@@ -1,0 +1,12 @@
+# Two drawings of one molecule: the pair of nitrogen moves in, and the second line of C=O goes to the oxygen atom. All counts are full in both.
+id: methanamide-two-drawings
+name: two drawings of methanamide
+states:
+  - smiles: "[O:1]=[CH:2][NH2:3]"
+    xy: {1: [-0.866, 0.5], 2: [0, 0], 3: [0.866, 0.5]}
+    arrows:
+      - {from: 3, to: 2-3}
+      - {from: 1-2, to: 1}
+    then: "<->"
+  - smiles: "[O-:1][CH:2]=[NH2+:3]"
+    xy: {1: [-0.866, 0.5], 2: [0, 0], 3: [0.866, 0.5]}
