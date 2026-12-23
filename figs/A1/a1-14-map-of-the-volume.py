@@ -16,10 +16,10 @@ def atlas(c):
     page(c, FULL, 2.5)
     at = strip(c, 0.1, 13.1, 4.6, lit=("ask", "sample", "prepare", "separate", "measure", "compare", "tell"), h=0.75)
     for verb, chapters in HOME.items():
+        c.polygon([(at[verb] - 0.92, 4.05), (at[verb] + 0.92, 4.05), (at[verb] + 0.92, 3.32 - 0.6 * (len(chapters) - 1)), (at[verb] - 0.92, 3.32 - 0.6 * (len(chapters) - 1))], fill=tint(ANALYTE, 0.93), color=None)
         for k, (n, name) in enumerate(chapters):
-            y = 3.65 - 0.72 * k
-            c.rounded_rect(at[verb] - 0.9, y - 0.29, at[verb] + 0.9, y + 0.29, 0.1, fill=tint(ANALYTE, 0.93), color="light", width=0.8)
-            words(c, (at[verb], y), rf"\textbf{{{n}}} {name}")
+            y = 3.68 - 0.6 * k
+            words(c, (at[verb], y), rf"\textbf{{{n}}} {name}", size="footnotesize")
     c.path([(at["tell"], 5.1), (at["tell"], 5.65), (at["ask"], 5.65)], color="ink", width=1.4)
     c.arrow((at["ask"], 5.65), (at["ask"], 5.08), color="ink", width=1.4)
     words(c, ((at["ask"] + at["tell"]) / 2, 5.95), "``And after the rain?''")

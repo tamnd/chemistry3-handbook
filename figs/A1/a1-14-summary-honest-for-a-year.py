@@ -4,21 +4,21 @@ from _a1_14 import ANALYTE, INDICATOR, PRODUCT, TITRANT, Chart, card, lines, pag
 
 from chb.figlib import FULL, figure
 
-PARTS = ((0.1, "1. Test", "before the first day", "finds: a method that does", "not fit the question", ANALYTE), (3.45, "2. Chart", "every day", "finds: that today is not", "like before", TITRANT),
-         (6.8, "3. Compare", "a few times a year", "finds: that you are wrong", "every day", INDICATOR), (10.15, "4. Tell", "each time", "finds: that the answer is", "for another question", PRODUCT))
+PARTS = ((0.1, "1. Test", "before the first day", "a method that does", "not fit the question", ANALYTE), (3.45, "2. Chart", "every day", "that today is", "not like before", TITRANT),
+         (6.8, "3. Compare", "a few times a year", "that you are", "wrong every day", INDICATOR), (10.15, "4. Tell", "each time", "an answer to", "another question", PRODUCT))
 
 
 @figure("a1-14-summary-honest-for-a-year", size=(FULL, 2.6), aspect="auto", kind="drawing",
         alt="Four fields with arrows from one to the next and an arrow back below. Test, before the first day: finds a method that does not fit the question. Chart, every day: finds that today is not like before. Compare, a few times a "
-            "year: finds that you are wrong every day. Tell, each time: finds that the answer is for another question.")
+            "year: finds that you are wrong every day. Tell, each time: finds an answer to another question.")
 def year(c):
     page(c, FULL, 2.6)
     for k, (x, head, when, a, b, ink) in enumerate(PARTS):
         card(c, x, 1.35, x + 3.2, 6.45, colour=ink, strong=True)
         words(c, (x + 1.6, 6.05), r"\textbf{" + head + "}", colour=ink)
         words(c, (x + 1.6, 5.55), when, colour="mutedtext")
-        words(c, (x + 1.6, 2.25), a, size="footnotesize")
-        words(c, (x + 1.6, 1.8), b, size="footnotesize")
+        for y, t in ((2.42, "finds:"), (2.02, a), (1.62, b)):
+            words(c, (x + 1.6, y), t, size="footnotesize", colour="mutedtext" if t == "finds:" else "ink")
         c.polygon([(x + 0.2, 2.75), (x + 3.0, 2.75), (x + 3.0, 5.15), (x + 0.2, 5.15)], fill="white", color=None)
         if k < 3:
             c.arrow((x + 3.0, 3.95), (x + 3.6, 3.95), color="ink", width=1.4)

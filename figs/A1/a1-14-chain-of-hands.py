@@ -5,12 +5,12 @@ from _a1_14 import ANALYTE, LIMIT, RIGHT, cross, hook, lines, page, tint, words
 from chb.figlib import FULL, figure
 
 LINKS = (("the well", ("Anna", "4 May, 9:10", "filled, closed")), ("the car", ("Anna", "4 May, 9:30", "in a cool box")), ("the desk", ("?", "", "nothing written")),
-         ("the fridge", ("Ben", "4 May, 16:00", "put in, 4 °C")), ("the lab", ("Chris", "5 May, 8:15", "opened, measured")))
+         ("the fridge", ("Ben", "4 May, 16:00", "put in, 4 °C")), ("the lab", ("Chris", "5 May, 8:15", "opened")))
 
 
 @figure("a1-14-chain-of-hands", size=(FULL, 1.85), aspect="auto", kind="drawing",
         alt="Five fields joined by the rings of a chain. The well: Anna, 4 May, 9:10, filled and closed. The car: Anna, 9:30, in a cool box. The desk: a question mark, nothing written, and the chain is broken there. The fridge: "
-            "Ben, 16:00. The lab: Chris, 5 May, 8:15, opened and measured.")
+            "Ben, 16:00. The lab: Chris, 5 May, 8:15, opened.")
 def chain(c):
     page(c, FULL, 1.85)
     for k, (place, rows) in enumerate(LINKS):

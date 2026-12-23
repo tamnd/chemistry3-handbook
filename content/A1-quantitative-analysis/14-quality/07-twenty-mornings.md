@@ -67,7 +67,7 @@ Read this first. The danger is a small coin and a small battery on a table for t
 @fig:qua-lab-chart has an example that we computed, with a scatter of 0.012 g and a strip on day 15. Yours will look different.
 
 ::: figure fig:qua-lab-chart {fig=a1-14-lab-morning-chart width=1}
-An example with invented numbers: the bottle on twenty mornings, minus the middle of the first ten. The strip of 0.04 g comes on day 15. The empty part below is for your own points.
+An example with invented numbers: the bottle on twenty mornings, minus the middle of the first ten. The strip of 0.04 g comes on day 15 and stays. The empty part below is for your own points.
 :::
 
 **Your scatter.** Is it 0.00 g for the coin, with the same number on each day? Then the last digit of the scale hides the scatter, and the lines of @eq:qua-limits lie on top of each other. This is no perfect scale. It is a scale with coarse steps. Take one step, 0.01 g, as your $s$, and set the lines by hand.
