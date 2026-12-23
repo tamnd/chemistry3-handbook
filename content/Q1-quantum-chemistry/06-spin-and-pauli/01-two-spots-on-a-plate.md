@@ -64,7 +64,7 @@ The chance is $\cos^2 30° = 3/4$. So about 600 go up and 200 go down. The avera
 
 In @fig:spi-turn-the-magnet you can turn the magnet yourself. Watch the two arrows. The one in the room goes twice as fast as the one on the paper.
 
-::: figure fig:spi-turn-the-magnet {fig=q1-06-turn-the-magnet width=1}
+::: figure fig:spi-turn-the-magnet {fig=q1-06-turn-the-magnet width=1 interactive=turn-the-magnet}
 Left: the direction of the second magnet in the room. Middle: the state on paper, at half the angle. Right: the shares of up and down. The printed page shows 60°.
 :::
 

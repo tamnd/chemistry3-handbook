@@ -47,7 +47,7 @@ The plus function is large on the diagonal, near the two ends. The minus functio
 
 In @fig:spi-exchange-is-a-mirror you can do the exchange step by step.
 
-::: figure fig:spi-exchange-is-a-mirror {fig=q1-06-exchange-is-a-mirror width=1}
+::: figure fig:spi-exchange-is-a-mirror {fig=q1-06-exchange-is-a-mirror width=1 interactive=exchange-is-a-mirror}
 An exchange is a mirror at the diagonal. First the function, then its mirror image, then the two compared. The plus kind lies on itself. The minus kind comes back with its colours exchanged. The printed page shows all steps.
 :::
 

@@ -16,7 +16,7 @@ With the minus sign there is a hole around the first electron. The chance is zer
 
 Move the first electron in @fig:spi-hold-one-electron, and the hole moves with it. It is not a place in the box. It belongs to the pair.
 
-::: figure fig:spi-hold-one-electron {fig=q1-06-hold-one-electron width=1}
+::: figure fig:spi-hold-one-electron {fig=q1-06-hold-one-electron width=1 interactive=hold-one-electron}
 You move the first electron, and the curve of the second one follows. The minus kind is always zero where the first electron is. The printed page shows three positions.
 :::
 

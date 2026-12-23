@@ -56,7 +56,7 @@ For lithium we choose the states 1s↑, 1s↓ and 2s↑. The top row is $1s(1){\
 
 Choose the states yourself in @fig:spi-fill-the-determinant.
 
-::: figure fig:spi-fill-the-determinant {fig=q1-06-fill-the-determinant width=1}
+::: figure fig:spi-fill-the-determinant {fig=q1-06-fill-the-determinant width=1 interactive=fill-the-determinant}
 You choose a state for each of three electrons. The determinant is computed at three fixed places. As soon as two columns are equal, it is zero. The printed page shows one choice that works and one that does not.
 :::
 

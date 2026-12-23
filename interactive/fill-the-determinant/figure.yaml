@@ -1,0 +1,47 @@
+# Q1, chapter 6. Three electrons with spin up at three fixed places of a flat box (0.2, 0.45, 0.7 of its length). The reader chooses a state for each column.
+# The number is the determinant without the factor in front. The still picture is figs/Q1/q1-06-fill-the-determinant.py.
+inputs:
+  - key: a
+    label: {en: "State in column 1", vi: "Trạng thái ở cột 1"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "State in column 2", vi: "Trạng thái ở cột 2"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: c
+    label: {en: "State in column 3", vi: "Trạng thái ở cột 3"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+readout:
+  - key: value
+    label: {en: "Determinant", vi: "Định thức"}
+    digits: 2
+  - key: energy
+    label: {en: "Energy, in units of level 1", vi: "Năng lượng, tính theo mức 1"}
+    digits: 0
+say:
+  zero:
+    en: "Two columns are equal, so the determinant is zero, at these places and at all others. There is no such state."
+    vi: "Hai cột bằng nhau, nên định thức bằng không, ở các chỗ này và ở mọi chỗ khác. Không có trạng thái như vậy."
+  row:
+    en: "Three different columns. The determinant is not zero, and this state exists."
+    vi: "Ba cột khác nhau. Định thức khác không, và trạng thái này tồn tại."
+  order:
+    en: "The same three states in another order. Only the sign can change, and the chances stay the same."
+    vi: "Vẫn ba trạng thái ấy, theo thứ tự khác. Chỉ có dấu là có thể đổi, còn xác suất vẫn như cũ."
+checks:
+  - in: {a: 1, b: 2, c: 3}
+    out: {value: -7.2094606743, energy: 14, say: row}
+  - in: {a: 1, b: 2, c: 2}
+    out: {value: 0, energy: 9, say: zero}
+  - in: {a: 2, b: 1, c: 3}
+    out: {value: 7.2094606743, energy: 14, say: order}
+  - in: {a: 1, b: 2, c: 4}
+    out: {value: -5.4455393365, energy: 21, say: row}
