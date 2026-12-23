@@ -22,7 +22,7 @@ Two rules give a place. The place has neighbours, and the neighbours give a fore
 | Rule | Where | It holds when |
 | ------------------------------ | ------------ | ---------------------------------- |
 | chlorides 1, 2, 3, 4, 3, 2, 1 | @mod:men-chlorides | from lithium to calcium, for the simplest chloride; not for the metals in the middle, and poorly for heavy elements |
-| highest oxides $\ce{R2O}$, $\ce{RO}$, $\ce{R2O3}$, $\ce{RO2}$, $\ce{R2O5}$, $\ce{RO3}$, $\ce{R2O7}$ | @sec:men-ask-with-oxygen | in the main groups; oxygen, fluorine and bromine do not follow, nor do the gases of group 18 |
+| highest oxides $\ce{R2O}$, $\ce{RO}$, $\ce{R2O3}$, $\ce{RO2}$, $\ce{R2O5}$, $\ce{RO3}$, $\ce{R2O7}$ | @sec:men-ask-with-oxygen | in the main groups; oxygen and fluorine do not follow, nor do the gases of group 18; for bromine, iodine and bismuth this oxide is not known |
 | forecast = mean of the neighbours | @ex:men-germanium-mass | the neighbours are known, and the steps on both sides are about equal |
 
 All three were read from experience. None of them says *why*. The reason is in the electrons (Chapters 6 and 7) and in the protons (Chapter 9).

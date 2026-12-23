@@ -18,7 +18,7 @@ You need four sheets of paper, a pen, scissors and a free table. Take one hour. 
 
 - **Scissors:** sit down while you cut. Keep the points away from you and from others. Put the scissors away before you sort.
 - **Eyes:** paper needs no safety glasses. They are for every lab in which something can splash or break.
-- **Throw away:** the snippets go into the waste paper, and so do the cards when you are done.
+- **Throw away:** the cards and all other paper go into the waste paper when you are done.
 - **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call an adult, or the emergency number of your country.
 
 :::
@@ -78,7 +78,7 @@ Three things you must know about the cards, or it would not be fair.
 4. Look at the two cards where oxide and chloride disagree. Which of the two do you trust, and why?
 5. One pair of cards stands in the wrong order, though the masses are right. Find it and exchange the two. Write down what made you do it.
 6. Find the three holes. In each of them the formulas jump over a step.
-7. Take the two empty cards and one snippet, and write a forecast for each hole. For the mass take the mean of the cards on the left and on the right. If one of them is missing, take the cards above and below. For the density always take the cards above and below. For the look and the formulas, look up and down the column.
+7. Take the two empty cards and a piece of scrap paper, and write a forecast for each hole. For the mass take the mean of the cards on the left and on the right. If one of them is missing, take the cards above and below. For the density always take the cards above and below. For the look and the formulas, look up and down the column.
 
 Do not look at a table before all three forecasts stand in ink.
 

@@ -5,7 +5,7 @@ title: Answers
 ## Check yourself
 
 ::: answer chk:sixty-three-and-no-order
-1. Between. It shines like a metal, but it breaks, and it conducts only a little. Silicon and antimony behave like this.
+1. Between. It shines like a metal, but it breaks, and it conducts only a little. Silicon behaves like this.
 2. It passes the first, because it shines. It fails the hammer and the current, so it is a non-metal.
 3. $(35.45 + 126.90)/2 = 81.18$ u. Bromine has 79.90 u, so the forecast is 1.6 percent too high.
 4. The mass of the atom, and the habits of the element. The proton number was missing.
@@ -20,7 +20,7 @@ title: Answers
 
 ::: answer chk:leave-a-gap
 1. Only with two free places does arsenic stand under phosphorus, and both make $\ce{R2O5}$. With the same move selenium and bromine come to their families too.
-2. The rule along the row is about the mass, which grows. The rule down the column is about the formula, which stays.
+2. The rule down the column is broken: silicon makes $\ce{RO2}$, and the highest oxide of arsenic is $\ce{As2O5}$. The rule along the row still holds, because the mass grows from zinc to arsenic and on to selenium.
 3. $(35.45 + 126.90 + 78.97 + 83.80)/4 = 81.28$ u. The measured value is 79.90 u.
 4. An element with a mass between 65 and 75 whose highest oxide is not $\ce{RO2}$ and not $\ce{R2O3}$ would have been a bad blow. If nobody had found anything after a long search, the hole would have lost its worth too.
 :::
@@ -160,7 +160,7 @@ and one of them weighs half of it, 27.0 u. The table has aluminium with 26.98 u.
 
 ::: solution exr:men-indium-of-1869
 1. In $\ce{InO}$ one indium atom goes with one oxygen atom, so 75.6 g with 16 g gives the mass 75.6. In $\ce{In2O3}$ two indium atoms go with three oxygen atoms. For one oxygen there are only $2/3$ of an indium atom, and they weigh 75.6. So one atom weighs $75.6 \times 3/2 = 113.4$.
-2. RO is the oxide of the second column. Around 75.6 this column has zinc with 65 and strontium with 87, one after the other. There is no hole between them. Mendeleev says it with the same two elements: both places were already taken [@mendeleev1897, p. 26].
+2. RO is the oxide of the second column. Around 75.6 this column has zinc with 65 and strontium with 87, one after the other. There is no hole between them. Mendeleev says it with the same two elements: both places were already taken [@mendeleev1897, pp. 26-27].
 3. Cadmium has 112 and tin 118 in his list. So 113 stands between them. The third column has $\ce{R2O3}$, and so formula and place agree. Today indium has 114.82 u.
 
 *Look at what happened.* The balance was right all the time, with 75.6 g for 16 g of oxygen. The *formula* was wrong, and the table found it.
@@ -175,7 +175,7 @@ After zinc the formulas jump over two steps, and that shows two holes. Between c
 
 *Now the formulas.* Zinc makes $\ce{RO}$ and arsenic $\ce{R2O5}$. For two atoms this is 2 oxygen and then 5. The steps 3 and 4 are missing, so two cards are missing, and we even know their formulas. Chlorine makes $\ce{R2O7}$ and potassium $\ce{R2O}$. After 7 comes 1, as always. No step is missing.
 
-Neon and argon make no oxide at all. They would stand on a step "0" between 7 and 1, and nobody had ever seen this step. If only one gas of this column had been known, its place would have been a riddle, and then the others would have been holes. That is what happened after 1894, when argon was found [@mendeleev1897, pp. 491-497].
+Neon and argon make no oxide at all. They would stand on a step "0" between 7 and 1, and nobody had ever seen this step. If only one gas of this column had been known, its place would have been a riddle, and then the others would have been holes. The riddle came in 1894, when argon was found [@mendeleev1897, pp. 491-497].
 :::
 
 ::: answer exr:men-failed-method
@@ -185,7 +185,7 @@ Both are partly wrong. The method works where a place has known neighbours, and 
 ::: solution exr:men-failed-method
 Three sentences that would do:
 
-*A forecast from neighbours worked for gallium, scandium and germanium, with a mass, a density and formulas, and that is too much for luck. It failed for the two light gases, because they stood outside the table and had no neighbours to ask. But it failed once inside the table too, under cadmium, so a good place makes a forecast likely and not certain.*
+*A forecast from neighbours worked for gallium, scandium and germanium, with a mass, a density and formulas, and that is too much for luck. It failed for the two light gases, because their places at the edge had no known element above or on the left. It failed inside the table too, under cadmium, because there the row does not follow the staircase, so a good place makes a forecast likely and not certain.*
 
 The fair judge has to count how many forecasts were made in all, and how many of them came true. Whoever counts only the three hits can make any prophet look good. The judge also asks how sharp the forecast was. "A new metal will be found" is easy. "Its density is 5.5" is not.
 :::
@@ -213,7 +213,7 @@ Element 118 ends a row. What does the next element begin? Then ask which of the 
 :::
 
 ::: answer exr:men-element-119
-It begins period 8, in group 1, under francium. Rather to be trusted: the oxide $\ce{E2O}$ and the chloride $\ce{ECl}$, because all six metals over it have them. Not to be trusted: the density and the melting point. They belong to a piece, and nobody has ever seen a piece of francium. Only the neighbour above is known. Element 118 comes before it, but it stands at the far end of the row above. Element 120 on the right has not been made, and below there is nothing. And a doubt stays for the formulas too, because the staircase of the chlorides is poor for heavy elements (@mod:men-chlorides).
+It begins period 8, in group 1, under francium. Rather to be trusted: the oxide $\ce{E2O}$ and the chloride $\ce{ECl}$, because the five metals from lithium to caesium have them. Not to be trusted: the density and the melting point. They belong to a piece, and nobody has ever seen a piece of francium. Only the neighbour above is known. Element 118 comes before it, but it stands at the far end of the row above. Element 120 on the right has not been made, and below there is nothing. And a doubt stays for the formulas too, because the staircase of the chlorides is poor for heavy elements (@mod:men-chlorides).
 :::
 
 ::: hint exr:men-how-many-lost

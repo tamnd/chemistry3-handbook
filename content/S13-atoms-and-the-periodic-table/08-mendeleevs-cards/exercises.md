@@ -82,7 +82,7 @@ In 100 g of an oxide there are 52.9 g of an element R and 47.1 g of oxygen. The 
 On the sheet of 1869 indium has a question mark and the mass 75.6. This number came from weighing: in its oxide 75.6 g of indium go with 16 g of oxygen. People took the formula to be $\ce{InO}$.
 
 1. What is the mass of one atom of indium if the formula is $\ce{In2O3}$?
-2. Mendeleev argued for $\ce{In2O3}$ with his table [@mendeleev1897, p. 26]. Look at the cards near the mass 75.6 in @fig:men-hole-under-silicon. Why is there no place for an element with the oxide RO and this mass?
+2. Mendeleev argued for $\ce{In2O3}$ with his table [@mendeleev1897, pp. 26-27]. Look at the cards near the mass 75.6 in @fig:men-hole-under-silicon. Why is there no place for an element with the oxide RO and this mass?
 3. Where does the new mass put indium? Is that the right column?
 :::
 
@@ -90,7 +90,7 @@ On the sheet of 1869 indium has a question mark and the mass 75.6. This number c
 Helium, neon, argon, krypton and xenon were all unknown as cards in 1869. Mendeleev left holes for gallium and germanium, and none for these five. @fig:men-problem-nobody-missed shows the steps of the mass in two rows. Why did he see the one and not the other? Use the formulas in your answer, and not only the masses.
 
 ::: figure fig:men-problem-nobody-missed {fig=s13-08-problem-nobody-missed width=1}
-The step of the mass from one known element to the next. Red: here an element was missing.
+The step of the mass from one known element to the next. Red: at least one element was missing here.
 :::
 :::
 

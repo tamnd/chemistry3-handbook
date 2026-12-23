@@ -50,7 +50,7 @@ Here are eight numbers that he foretold in 1871, with what was found some years 
 How far each forecast of 1871 was off, in percent. Full bars: against the number found in his time [@mendeleev1897]. Open bars: against the mass of today [@ciaaw2026].
 :::
 
-**His numbers.** The errors are −0.4, +0.6, −0.1 and +0.7 percent for germanium, −1.1 and 0.0 percent for gallium, and −0.1 percent for scandium. So all seven are off by little more than 1 percent at most.
+**His numbers.** The errors are −0.4, +0.6, −0.1 and +0.7 percent for germanium, −1.1 and 0.0 percent for gallium, and −0.1 percent for scandium. So all seven are off by little more than 1 percent at most. On another page of the book he gives 68 for gallium [@mendeleev1897, p. 26], and with that number the error is −2.6 percent.
 
 **The boiling point.** It is off by 4 degrees. A percent of 86 °C would say 5 percent. But a thermometer in Fahrenheit shows 194 against 187, and that is 4 percent. The same liquid and the same mistake give two answers, because the zero of both scales was chosen by people. A mass has a true zero, and a density has one too.
 

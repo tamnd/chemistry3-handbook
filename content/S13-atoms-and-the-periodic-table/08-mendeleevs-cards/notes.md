@@ -33,11 +33,15 @@ In 1860 chemists from many countries met in Karlsruhe to agree. They did not agr
 
 No one was the first at everything. Mendeleev names the people whose work on families he used: Dumas, Gladstone, Pettenkofer, Kremers and Lenssen. He says that he did not know of two others, De Chancourtois in France and Newlands in England, who had put *all* elements into an order by mass [@mendeleev1897, pp. 17-18]. Newlands spoke of octaves, as in music, because each eighth element was like the first.
 
-Then why does the table carry the name of Mendeleev? You can test an answer with this chapter. In the octaves of Newlands two elements sometimes share one place, such as cobalt and nickel. Every place was full. Mendeleev himself writes that the others "merely wanted the boldness" [@mendeleev1897, p. 475]. "Wanted" is old English for "lacked". They had the beat, but they did not foretell an element, and they did not say that a mass in the books was wrong.
+Then why does the table carry the name of Mendeleev? You can test an answer with this chapter. Mendeleev writes that the others "merely wanted the boldness" [@mendeleev1897, p. 475]. "Wanted" is old English for "lacked". None of them, he says, dared to foretell an element [@mendeleev1897, p. 26].
+
+For Newlands that is only half true. In 1864 he wrote that the middle between silicon and tin is missing, and he gave it the mass 73 [@newlands1864]. That is germanium, seven years before the forecast of Mendeleev! But a year earlier he had expected a metal with the mass 163 in the family of lithium, and it does not exist [@newlands1863]. Both numbers came from families of three or from sums, as in @sec:men-three-in-a-row. In his octaves of 1865 and 1866 the hole was gone again. No place was left free, and nickel and cobalt shared one.
+
+So compare what the two men gave. Newlands gave one number from one family. Mendeleev gave a whole list, with densities, formulas and boiling points, from a table with neighbours on four sides.
 
 That is what *he* says, and he is no neutral witness. In Germany Lothar Meyer worked on the same law, and Mendeleev complains that many call Meyer its founder. We have read only one side of this quarrel. Read the lines above as the view of a man who was in it.
 
-One of his sentences is fair to all. A law of nature is never found all at once, he writes. Many hints come before it, and it counts only when experiments have confirmed it. So he called the men who found and measured the new elements the true founders of the law [@mendeleev1897, p. 18].
+One of his sentences is fair to all. A law of nature is never found all at once, he writes. Many hints come before it, and it counts only when experiments have confirmed it. So he called the men who found the new elements, or measured the old ones again, the true founders of the law [@mendeleev1897, p. 18].
 
 The three elements have the names of countries: *gallium* for France, whose old name is Gaul, *scandium* for Scandinavia, and *germanium* for Germany. Mendeleev notes it with some pleasure [@mendeleev1897, p. 26].
 
