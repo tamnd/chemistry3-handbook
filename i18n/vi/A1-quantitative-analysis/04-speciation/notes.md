@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ## Ngày nay người ta dùng ở đâu
 
-Một phòng thí nghiệm kiểm tra nước lập cân bằng điện tích cho từng mẫu trước khi gửi báo cáo đi. Việc này không tốn gì, vì mọi con số đã có sẵn. Cuốn sách năm 1985 của Hem giải thích phép kiểm tra ấy, và nó cũng cho thấy một thứ nước không khớp chút nào và vì sao [@hem1985].
+Một phòng thí nghiệm kiểm tra nước lập cân bằng điện tích cho từng mẫu trước khi gửi báo cáo đi. Việc này không tốn gì, vì mọi con số đã có sẵn. Cuốn sách năm 1985 của Hem giải thích phép kiểm tra ấy, và nó cũng cho thấy một thứ nước khớp kém và vì sao [@hem1985].
 
 Một máy tính giải dòng của @sec:spc-line cho một trăm chất cùng một lúc. Nó làm đúng việc bạn đã làm: nó viết một cân bằng cho mỗi chất, một cân bằng điện tích, rồi tìm điểm không. Nếu bạn đưa cho nó một hằng số sai, nó tìm ra điểm không sai cũng nhanh như thế.
 
