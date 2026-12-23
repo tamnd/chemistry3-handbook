@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-09-problem-spheres from figs/F4/f4-09-problem-spheres.py, function problem_spheres; fig:grp-problem-models -->
-<metadata id="m3-figure">{"name": "f4-09-problem-spheres", "source": "figs/F4/f4-09-problem-spheres.py", "function": "problem_spheres", "labels": ["fig:grp-problem-models"], "sha256": "da8bffcb794bfead23a4d7dd825131e2c1d8e1b8d0493c6a65ad6d17f6f0bb65", "kind": "molecule-3d", "alt": "Two flat molecules as models with full balls. In a, five dark carbons and two red oxygens: a chain of three carbons, an oxygen on the third, a second oxygen between it and two more carbons. In b, three carbons, one red oxygen and one blue nitrogen: a chain of two carbons, an oxygen on the second, then the nitrogen with one hydrogen and a last carbon. Under them a legend for the four colours."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-problem-spheres", "source": "figs/F4/f4-09-problem-spheres.py", "function": "problem_spheres", "labels": ["fig:grp-problem-models"], "sha256": "aa4a21e4bf0fea7d512faa63503074eefca95adf3fd18ad623bc41a09f18b9f7", "kind": "molecule-3d", "alt": "Two flat molecules as models with full balls. In a, five dark carbons and two red oxygens: a chain of three carbons, an oxygen on the third, a second oxygen between it and two more carbons. In b, three carbons, one red oxygen and one blue nitrogen: a chain of two carbons, an oxygen on the second, then the nitrogen with one hydrogen and a last carbon. Under them a legend for the four colours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

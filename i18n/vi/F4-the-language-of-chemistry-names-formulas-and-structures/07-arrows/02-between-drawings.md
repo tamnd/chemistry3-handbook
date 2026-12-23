@@ -44,7 +44,7 @@ Bên trái: một ống bắt đầu với 100 phân tử $\ce{N2O4}$. Các con 
 
 Bên trái là hai loại phân tử, một loại màu nâu và một loại không màu. Trong ống lạnh, hầu hết là $\ce{N2O4}$, còn trong ống nóng, hầu hết là $\ce{NO2}$. Bên phải chỉ có một đường nằm ngang. Bạn không thể đổ đầy một cái chai chỉ bằng hình vẽ thứ nhất, và làm lạnh cũng chẳng giúp được gì.
 
-Hay là ảnh tia X chụp quá chậm, nên chỉ cho thấy trung bình của một cú nhảy rất nhanh? Câu hỏi này hay, vì chụp một ảnh như thế thường mất nhiều giờ. Trung bình của hai độ dài trong acid là 127 pm, gần với con số đo được, nên tinh thể này không phân định được. Ozone thì được. Các vạch trong phổ của nó hợp với một loại phân tử duy nhất, có hai liên kết bằng nhau. Các con số nằm ở Tập P1. Muốn có một hình ảnh để dễ nghĩ, bạn hãy lấy một hộp đồ hộp trên kệ và nhìn @fig:arr-one-can.
+Hay là ảnh tia X chụp quá chậm, nên chỉ cho thấy trung bình của một cú nhảy rất nhanh? Câu hỏi này hay, vì chụp một ảnh như thế thường mất nhiều giờ. Trung bình của hai độ dài trong acid là 127 pm, gần với con số đo được, nên chỉ với tinh thể này thì chưa biết được. Ozone thì được. Các vạch trong phổ của nó hợp với một loại phân tử duy nhất, có hai liên kết bằng nhau. Các con số nằm ở Tập P1. Muốn có một hình ảnh để dễ nghĩ, bạn hãy lấy một lon đồ hộp trên kệ và nhìn @fig:arr-one-can.
 
 ::: figure fig:arr-one-can {fig=f4-07-one-can width=1}
 Một chiếc hộp không biến từ hình tròn thành hình chữ nhật. Tờ giấy phẳng, nên một hình vẽ là không đủ.

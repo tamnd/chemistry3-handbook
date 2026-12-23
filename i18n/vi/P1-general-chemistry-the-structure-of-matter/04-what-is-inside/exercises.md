@@ -59,7 +59,7 @@ Chloroform có công thức CHCl₃. Giả sử phân tử mất một electron 
 :::
 
 ::: exercise exr:nuc-three-pairs {level=2 kind=context}
-Argon có khối lượng trung bình 39,95 u, potassium (kali) 39,10 u. Cobalt có 58,93 u, nickel 58,69 u. Tellurium có 127,60 u, iodine 126,90 u. Hãy xếp mỗi cặp theo khối lượng. Với cặp thứ nhất, điều gì trở nên vô lí về mặt hoá học? Rồi giải thích bằng những dữ kiện này: 99,6 phần trăm argon là ⁴⁰Ar, 93 phần trăm potassium là ³⁹K, toàn bộ iodine tự nhiên là ¹²⁷I, và cứ ba nguyên tử tellurium thì hai là ¹²⁸Te hoặc ¹³⁰Te [@iaealivechart2026].
+Argon có khối lượng trung bình 39,95 u, kali (potassium) 39,10 u. Cobalt có 58,93 u, nickel 58,69 u. Tellurium có 127,60 u, iodine 126,90 u. Hãy xếp mỗi cặp theo khối lượng. Với cặp thứ nhất, điều gì trở nên vô lí về mặt hoá học? Rồi giải thích bằng những dữ kiện này: 99,6 phần trăm argon là ⁴⁰Ar, 93 phần trăm kali là ³⁹K, toàn bộ iodine tự nhiên là ¹²⁷I, và cứ ba nguyên tử tellurium thì hai là ¹²⁸Te hoặc ¹³⁰Te [@iaealivechart2026].
 :::
 
 ::: exercise exr:nuc-draw-paths {level=2 kind=context}
@@ -75,13 +75,13 @@ Cứ 6420 nguyên tử hydrogen trong nước biển thì có một là ²H [@ci
 :::
 
 ::: exercise exr:nuc-two-circles {level=3 kind=derivation}
-Hãy suy dẫn bán kính vòng tròn trong máy đo phổ khối lượng ở @fig:nuc-mass-spectrometer. Một ion khối lượng $m$, điện tích $e$, bắt đầu từ trạng thái đứng yên và nhận năng lượng của điện áp $U$. Sau đó nam châm đẩy nó sang bên với lực $evB$. Vật đi trên vòng tròn có gia tốc $v^2/r$. Hãy chứng tỏ rằng
+Hãy lập công thức cho bán kính vòng tròn trong máy đo phổ khối lượng ở @fig:nuc-mass-spectrometer. Một ion khối lượng $m$, điện tích $e$, bắt đầu từ trạng thái đứng yên và nhận năng lượng của điện áp $U$. Sau đó nam châm đẩy nó sang bên với lực $evB$. Vật đi trên vòng tròn có gia tốc $v^2/r$. Hãy chứng tỏ rằng
 $$ r = \frac{1}{B}\sqrt{\frac{2mU}{e}}, $$
 rồi tìm $r$ cho ³⁵Cl⁺ và ³⁷Cl⁺ với 3000 V và 0,5 T. Hai dòng ion đến nơi cách nhau bao xa? Phải thay đổi gì để đưa Cl₂⁺ đến đúng chỗ mà Cl⁺ đã đến?
 :::
 
 ::: exercise exr:nuc-double-energy {level=3 kind=derivation}
-(a) Hãy chứng tỏ rằng một hạt bay thẳng vào giữa với năng lượng gấp đôi thì đến gần gấp đôi. (b) Cái bia làm hạt lệch quá một góc nào đó là một đĩa nhỏ, và bề rộng của nó tỉ lệ với khoảng cách này. Vậy số chớp sáng đếm được thay đổi thế nào theo năng lượng, và thế nào theo tốc độ? (c) Geiger và Marsden dùng các tấm mica làm chậm hạt lại, rồi đếm ở một góc [@geiger1913, Table VII]. Hãy thử quy tắc của bạn:
+(a) Hãy chứng tỏ rằng một hạt bay thẳng vào giữa, khi năng lượng gấp đôi thì khoảng cách gần nhất chỉ còn một nửa. (b) Cái bia làm hạt lệch quá một góc nào đó là một đĩa nhỏ, và bề rộng của nó tỉ lệ với khoảng cách này. Vậy số chớp sáng đếm được thay đổi thế nào theo năng lượng, và thế nào theo tốc độ? (c) Geiger và Marsden dùng các tấm mica làm chậm hạt lại, rồi đếm ở một góc [@geiger1913, Table VII]. Hãy thử quy tắc của bạn:
 
 | $1/v^4$, lấy số đầu tiên làm đơn vị | 1 | 1,21 | 1,50 | 1,91 | 2,84 | 4,32 | 9,22 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

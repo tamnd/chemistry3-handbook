@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-09-three-kitchen-acids from figs/F4/f4-09-three-kitchen-acids.py, function three_kitchen_acids; fig:grp-kitchen-acids -->
-<metadata id="m3-figure">{"name": "f4-09-three-kitchen-acids", "source": "figs/F4/f4-09-three-kitchen-acids.py", "function": "three_kitchen_acids", "labels": ["fig:grp-kitchen-acids"], "sha256": "53e882ec7a197e5d016c658898355c291466111842485c7dbb41850c80c92e4d", "kind": "structure", "alt": "Three skeletons. Lactic acid from yoghurt has one acid group and one OH, and is 2-hydroxypropanoic acid. Malic acid from apples has two acid groups and one OH, and is 2-hydroxybutanedioic acid. Citric acid from lemons has three acid groups and one OH, and is 2-hydroxypropane-1,2,3-tricarboxylic acid. The acid groups have red bands and the OH groups blue ones."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-three-kitchen-acids", "source": "figs/F4/f4-09-three-kitchen-acids.py", "function": "three_kitchen_acids", "labels": ["fig:grp-kitchen-acids"], "sha256": "779b655a49359b81c85346e3313327ea06477bde722837f388107f6d35467ff8", "kind": "structure", "alt": "Three skeletons. Lactic acid from yoghurt has one acid group and one OH, and is 2-hydroxypropanoic acid. Malic acid from apples has two acid groups and one OH, and is 2-hydroxybutanedioic acid. Citric acid from lemons has three acid groups and one OH, and is 2-hydroxypropane-1,2,3-tricarboxylic acid. The acid groups have red bands and the OH groups blue ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

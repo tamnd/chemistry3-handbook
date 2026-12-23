@@ -1,0 +1,1 @@
+- Added: ten new things (jar, glass, book, plate, bucket, ball, stone, towel, shirt, sheet) and a hand lens for the pictures of S1, in `figs/S1/_s1.py`, with their list in Section 2.8 of the plan.

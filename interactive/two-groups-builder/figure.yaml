@@ -9,27 +9,27 @@ inputs:
     start: 0
 readout:
   - key: ortho
-    label: {en: "In the heap ortho", vi: "Trong nhóm ortho"}
+    label: {en: "In the heap ortho", vi: "Trong chồng ortho"}
     digits: 0
   - key: meta
-    label: {en: "In the heap meta", vi: "Trong nhóm meta"}
+    label: {en: "In the heap meta", vi: "Trong chồng meta"}
     digits: 0
   - key: para
-    label: {en: "In the heap para", vi: "Trong nhóm para"}
+    label: {en: "In the heap para", vi: "Trong chồng para"}
     digits: 0
 say:
   start:
     en: "Two equal groups go onto six corners. How many heaps will there be? Go on step by step."
-    vi: "Đặt hai nhóm giống nhau lên sáu đỉnh. Sẽ có bao nhiêu nhóm hình? Hãy đi từng bước."
+    vi: "Đặt hai nhóm giống nhau lên sáu đỉnh. Sẽ có bao nhiêu chồng? Hãy đi từng bước."
   first:
     en: "No turn and no flip brings this drawing onto an earlier one. It starts a new heap."
-    vi: "Không phép xoay hay lật nào đưa hình này về một hình trước đó. Nó mở một nhóm mới."
+    vi: "Không phép xoay hay lật nào đưa hình này về một hình trước đó. Nó mở một chồng mới."
   again:
     en: "Turn or flip the ring, and this drawing is one that you have. It goes onto that heap."
-    vi: "Xoay hoặc lật vòng, hình này trùng với một hình đã có. Nó vào nhóm đó."
+    vi: "Xoay hoặc lật vòng, hình này trùng với một hình đã có. Nó vào chồng ấy."
   done:
     en: "All 15 drawings are done, and there are three heaps: 6, 6 and 3. So there are three molecules."
-    vi: "Đã đủ 15 hình, và có ba nhóm: 6, 6 và 3. Vậy có ba phân tử."
+    vi: "Đã đủ 15 hình, và có ba chồng: 6, 6 và 3. Vậy có ba phân tử."
 # By hand: corner 1 with 2, 3, 4, 5, 6 gives ortho, meta, para, meta, ortho; 6 sides, 6 short and 3 long diagonals.
 checks:
   - in: {k: 0}

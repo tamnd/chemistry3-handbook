@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure f4-09-name-one-group from figs/F4/f4-09-name-one-group.py, function name_one_group; fig:grp-four-steps -->
-<metadata id="m3-figure">{"name": "f4-09-name-one-group", "source": "figs/F4/f4-09-name-one-group.py", "function": "name_one_group", "labels": ["fig:grp-four-steps"], "sha256": "9dc1a215f684d149ce3f89273662ff4832376d6d153ee1183a239572b8b20e6f", "kind": "map", "alt": "Four frames with the same skeleton. In the first the OH has a band: which group, minus ol. In the second dots mark the chain of four carbons that carries the OH: butan. In the third the numbers 1 to 4 start at the OH. In the fourth the branch at carbon 3 is marked, and the whole name is 3-methylbutan-1-ol."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-name-one-group", "source": "figs/F4/f4-09-name-one-group.py", "function": "name_one_group", "labels": ["fig:grp-four-steps"], "sha256": "499343570851ac38a48ada93d5ae6864acaf4e274b69bce4bb2263c5faac8f8d", "kind": "map", "alt": "Four frames with the same skeleton. In the first the OH has a band: which group, minus ol. In the second dots mark the chain of four carbons that carries the OH: butan. In the third the numbers 1 to 4 start at the OH. In the fourth the branch at carbon 3 is marked, and the whole name is 3-methylbutan-1-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

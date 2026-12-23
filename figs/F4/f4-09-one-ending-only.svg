@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-09-one-ending-only from figs/F4/f4-09-one-ending-only.py, function one_ending_only; fig:grp-one-ending -->
-<metadata id="m3-figure">{"name": "f4-09-one-ending-only", "source": "figs/F4/f4-09-one-ending-only.py", "function": "one_ending_only", "labels": ["fig:grp-one-ending"], "sha256": "34b9302b39d5eaf2165b059492c42f6f6d073e4c9af0bbb7de442b3c3fd84c2a", "kind": "drawing", "alt": "The skeleton of 3-hydroxybutan-2-one with the numbers 1 to 4. The C=O at carbon 2 has a green band and an arrow to the end of the name, -2-one. The OH at carbon 3 has a blue band and an arrow to the front of the name, 3-hydroxy."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-one-ending-only", "source": "figs/F4/f4-09-one-ending-only.py", "function": "one_ending_only", "labels": ["fig:grp-one-ending"], "sha256": "372bde39a15cbbd96b96cb38ab90a440a104b668397037d2dbcf0cc728ca8fee", "kind": "drawing", "alt": "The skeleton of 3-hydroxybutan-2-one with the numbers 1 to 4. The C=O at carbon 2 has a green band and an arrow to the end of the name, -2-one. The OH at carbon 3 has a blue band and an arrow to the front of the name, 3-hydroxy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -103,7 +103,7 @@ a 3-methylbut-1-ene, b 2-methylbut-2-ene, c 4-methylpent-1-ene, d hexa-1,5-diene
 ::: solution exr:chn-seven-names
 Liên kết đôi hoặc liên kết ba quyết định bạn bắt đầu từ đầu nào, và nhánh nhận số còn lại. Vì thế a là 3-methylbut-1-ene, dù nhánh có thể được số 2 nếu đếm từ đầu kia. Ở b và e, đếm từ đầu nào liên kết đôi cũng nhận số 2. Ở b, khi ấy nhánh quyết định, còn ở e thì ngay cả các nhánh cũng ngang nhau.
 
-Các công thức: a và b là $\ce{C5H10}$, c và e là $\ce{C6H12}$, còn f là $\ce{C5H8}$. Ở d, hai liên kết đôi giá bốn hydrogen, và ở g, một liên kết ba cũng giá bốn. Vậy cả hai đều là $\ce{C6H10}$, một diene và một alkyne.
+Các công thức: a và b là $\ce{C5H10}$, c và e là $\ce{C6H12}$, còn f là $\ce{C5H8}$. Ở d, hai liên kết đôi làm mất bốn hydrogen, và ở g, một liên kết ba cũng làm mất bốn. Vậy cả hai đều là $\ce{C6H10}$, một diene và một alkyne.
 :::
 
 ::: answer exr:chn-old-words

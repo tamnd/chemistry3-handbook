@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Năm 1860, ở góc một căn phòng lớn, Gustav Kirchhoff và Robert Bunsen làm cho 3 mg một muối sodium bay vào không khí thành khói mịn. Ở đầu kia căn phòng, một ngọn lửa đèn khí cháy trước một lăng kính. Sau vài phút, vạch vàng của sodium hiện lên trong quang phổ. Nó ở lại mười phút, cho đến khi không khí sạch trở lại. Từ thể tích căn phòng, họ tính ra lượng muối có trong ngọn lửa tại một thời điểm. Con mắt đã nhìn thấy chưa đến một phần ba của một phần *triệu* miligam [@kirchhoff1860].
+Năm 1860, ở góc một căn phòng lớn, Gustav Kirchhoff và Robert Bunsen làm cho 3 mg một muối natri bay vào không khí thành khói mịn. Ở đầu kia căn phòng, một ngọn lửa đèn khí cháy trước một lăng kính. Sau vài phút, vạch vàng của natri hiện lên trong quang phổ. Nó ở lại mười phút, cho đến khi không khí sạch trở lại. Từ thể tích căn phòng, họ tính ra lượng muối có trong ngọn lửa tại một thời điểm. Con mắt đã nhìn thấy chưa đến một phần ba của một phần *triệu* miligam [@kirchhoff1860].
 
 Không chiếc cân nào trên đời làm được việc ấy. Sao ánh sáng lại nhận ra một nguyên tố chắc chắn đến thế?
 
@@ -19,7 +19,7 @@ Kirchhoff và Bunsen đã kiểm tra điều này bằng một công việc dài
 @fig:lin-element-codes ghi các vạch mắt thấy được của sáu nguyên tố. Đây chính là mã vạch trong tên chương.
 
 ::: figure fig:lin-element-codes {fig=p1-05-element-codes width=1}
-Những vạch nhìn thấy mạnh của sáu nguyên tố, ở đúng vị trí đo được [@sansonetti2005]. Vạch của sodium là một cặp, ở 589,00 và 589,59 nm. Khí nào trong số này dùng làm biển hiệu màu đỏ?
+Những vạch nhìn thấy mạnh của sáu nguyên tố, ở đúng vị trí đo được [@sansonetti2005]. Vạch của natri là một cặp, ở 589,00 và 589,59 nm. Khí nào trong số này dùng làm biển hiệu màu đỏ?
 :::
 
 Dòng điện là một cách để nâng electron lên. Ngọn lửa nóng là một cách khác. Khi một hạt muối rơi vào ngọn lửa đèn khí, một phần của nó biến thành các nguyên tử tự do, và ngọn lửa mang một màu. @fig:lin-flame-colours vẽ bốn kim loại. Đây là việc của phòng thí nghiệm ở trường, nơi thầy cô có thể cho bạn xem ba ngọn lửa đầu khi mọi người đeo kính bảo hộ, và không phải việc của căn bếp: các muối ấy có thể gây hại cho bạn, và những hạt nóng bắn ra.
@@ -28,10 +28,10 @@ Dòng điện là một cách để nâng electron lên. Ngọn lửa nóng là 
 Hình vẽ bốn ngọn lửa, và các vạch đứng sau màu của chúng. Màu của ngọn lửa ở đây chỉ gần giống màu thật. Vị trí các vạch là số đo.
 :::
 
-Mắt chỉ nhận được một màu từ cả ngọn lửa. Lăng kính thì nhận được từng phần. Kirchhoff và Bunsen trộn một phần muối lithium vào một nghìn phần các muối khác. Ngọn lửa vàng vì sodium, và không ai thấy một chút đỏ nào. Trong lăng kính, vạch đỏ của lithium đứng bên cạnh vạch vàng, mảnh và rõ. Rồi trong một muối, họ thấy hai vạch lam không thuộc về nguyên tố nào đã biết. Họ viết rằng hẳn phải có một kim loại thứ tư giống lithium, sodium và potassium [@kirchhoff1860]. Đó là caesium, và ngọn lửa cuối cùng trong hình cho thấy các vạch của nó, ở 455,5 và 459,3 nm.
+Mắt chỉ nhận được một màu từ cả ngọn lửa. Lăng kính thì nhận được từng phần. Kirchhoff và Bunsen trộn một phần muối lithium vào một nghìn phần các muối khác. Ngọn lửa vàng vì natri, và không ai thấy một chút đỏ nào. Trong lăng kính, vạch đỏ của lithium đứng bên cạnh vạch vàng, mảnh và rõ. Rồi trong một muối, họ thấy hai vạch lam không thuộc về nguyên tố nào đã biết. Họ viết rằng hẳn phải có một kim loại thứ tư giống lithium, natri và kali [@kirchhoff1860]. Đó là caesium, và ngọn lửa cuối cùng trong hình cho thấy các vạch của nó, ở 455,5 và 459,3 nm.
 
-::: pitfall pit:lin-yellow-is-not-sodium (Màu vàng chưa phải là sodium)
-"Nến cháy màu vàng, vậy trong nến có sodium." Hãy nhìn ngọn nến qua một cách tử, và bạn thấy một dải không có khoảng trống. Màu vàng ấy là của những hạt muội nhỏ xíu đang nóng. Muội là chất rắn, và nó sáng với đủ mọi màu. Màu của ngọn lửa là một gợi ý. Vạch mới là bằng chứng.
+::: pitfall pit:lin-yellow-is-not-sodium (Màu vàng chưa phải là natri)
+"Nến cháy màu vàng, vậy trong nến có natri." Hãy nhìn ngọn nến qua một cách tử, và bạn thấy một dải không có khoảng trống. Màu vàng ấy là của những hạt muội nhỏ xíu đang nóng. Muội là chất rắn, và nó sáng với đủ mọi màu. Màu của ngọn lửa là một gợi ý. Vạch mới là bằng chứng.
 :::
 
 ## Hoá học của mặt trời {#sec:lin-chemistry-of-the-sun}
@@ -42,7 +42,7 @@ Mắt chỉ nhận được một màu từ cả ngọn lửa. Lăng kính thì 
 Tám vạch tối của mặt trời đặt trên các vạch sáng của ba nguyên tố. Quang phổ thật có nhiều vạch hơn hẳn. Hai vạch ở 393 và 397 nm thuộc về ion $\ce{Ca+}$, còn vạch ở 423 nm thuộc về nguyên tử calcium.
 :::
 
-Nhờ thế hoá học với tới những nơi không ai ngờ. Bạn có thể phân tích một thứ mà bạn sẽ không bao giờ chạm vào. Năm 1868, người ta thấy một vạch vàng trong ánh sáng của lớp ngoài mặt trời, ở 587,6 nm. Nó gần cặp vạch của sodium nhưng không trùng, và không nguyên tố nào đã biết có vạch ấy. Nguyên tố này được đặt tên là helium, từ chữ Hy Lạp nghĩa là mặt trời. Mãi về sau, cũng vạch ấy mới hiện ra từ một chất khí trên Trái Đất, thoát ra từ những khoáng vật có chứa uranium [@ramsay1897]. Đó là một nguyên tố được tìm thấy ở mặt trời trước.
+Nhờ thế hoá học với tới những nơi không ai ngờ. Bạn có thể phân tích một thứ mà bạn sẽ không bao giờ chạm vào. Năm 1868, người ta thấy một vạch vàng trong ánh sáng của lớp ngoài mặt trời, ở 587,6 nm. Nó gần cặp vạch của natri nhưng không trùng, và không nguyên tố nào đã biết có vạch ấy. Nguyên tố này được đặt tên là helium, từ chữ Hy Lạp nghĩa là mặt trời. Mãi về sau, cũng vạch ấy mới hiện ra từ một chất khí trên Trái Đất, thoát ra từ những khoáng vật có chứa uranium [@ramsay1897]. Đó là một nguyên tố được tìm thấy ở mặt trời trước.
 
 ## Đọc một hỗn hợp {#sec:lin-read-a-mixture}
 
@@ -78,7 +78,7 @@ Lớp bột có biến được ánh sáng vàng thành ánh sáng lam không? B
 
 ::: check chk:every-element-has-its-code
 1. Một ngọn đèn đường có các vạch ở 404,7; 435,8; 546,1; 577,0; 579,1 và 589 nm. Trong đèn có những nguyên tố nào?
-2. Tấm phim cách tử cho bạn một vạch vàng, ở đâu đó giữa 583 và 593 nm. Sodium hay helium? Tiếp theo bạn tìm gì?
+2. Tấm phim cách tử cho bạn một vạch vàng, ở đâu đó giữa 583 và 593 nm. Natri hay helium? Tiếp theo bạn tìm gì?
 3. Muối ăn và baking soda cho cùng một ngọn lửa vàng. Vì sao?
 4. Vạch ở 656,28 nm sáng trong ống chứa hydrogen và tối trong ánh sáng mặt trời. Có gì khác nhau?
 5. Trong xưởng, một hạt sắt nóng trắng. Trong phòng thí nghiệm, một tia lửa điện làm hơi sắt phát sáng. Trong mỗi trường hợp, lăng kính cho thấy gì?

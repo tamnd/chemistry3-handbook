@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-11-check-colour-or-not from figs/O1/o1-11-check-colour-or-not.py, function colour; fig:cjg-check-colour -->
-<metadata id="m3-figure">{"name": "o1-11-check-colour-or-not", "source": "figs/O1/o1-11-check-colour-or-not.py", "function": "colour", "labels": ["fig:cjg-check-colour"], "sha256": "f128a0727d7030e69e98943dc3e03b1f850ae1ad540bdf2c5cb65ac51ff4f6df", "kind": "structure", "alt": "Four skeletons. A: buta-1,3-diene, two double bonds. B: retinol, five double bonds in a row. C: lycopene, thirteen double bonds, eleven of them in a row. D: squalene, six double bonds that are all apart."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-check-colour-or-not", "source": "figs/O1/o1-11-check-colour-or-not.py", "function": "colour", "labels": ["fig:cjg-check-colour"], "sha256": "bcc7aa86e287aea5b860a343b139d0fbbd1b520d1dbbd6a593781cb751180c72", "kind": "structure", "alt": "Four skeletons. A: buta-1,3-diene, two double bonds. B: retinol, five double bonds in a row. C: lycopene, thirteen double bonds, eleven of them in a row. D: squalene, six double bonds that are all apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

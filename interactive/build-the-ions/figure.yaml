@@ -1,0 +1,52 @@
+# S14, chapter 2. Four pairs of elements with their outer electrons. The reader moves one electron at a time, and reads the
+# charges. The sum stays zero at each step. The still picture is figs/S14/s14-02-four-ways-to-give.py.
+inputs:
+  - key: pair
+    label: {en: "Atoms: 1 Na and Cl, 2 Mg and O, 3 Ca and two F, 4 two K and O", vi: "Nguyên tử: 1 Na và Cl, 2 Mg và O, 3 Ca và hai F, 4 hai K và O"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: moved
+    label: {en: "Electrons moved", vi: "Số electron đã chuyển"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: metal
+    label: {en: "Charge of the metal side", vi: "Điện tích phía kim loại"}
+    unit: ""
+    digits: 0
+  - key: other
+    label: {en: "Charge of the other side", vi: "Điện tích phía phi kim"}
+    unit: ""
+    digits: 0
+  - key: sum
+    label: {en: "Sum of all charges", vi: "Tổng mọi điện tích"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "Atoms only: every charge is zero. Count the electrons in the outer rings, and count the free places. Then move one electron."
+    vi: "Chỉ có nguyên tử: mọi điện tích bằng không. Hãy đếm electron ở vòng ngoài và đếm số chỗ trống. Rồi chuyển một electron."
+  half:
+    en: "One electron has moved, and one more is still in an outer ring of the metal. The sum is zero, but no salt has these ions."
+    vi: "Một electron đã chuyển, còn một electron nữa ở vòng ngoài của kim loại. Tổng bằng không, nhưng không muối nào có các ion này."
+  done:
+    en: "All the outer electrons of the metal have arrived, and no place is free. These are the ions of the salt. The sum is still zero."
+    vi: "Mọi electron ngoài của kim loại đã tới nơi và không còn chỗ trống. Đây là các ion của muối. Tổng vẫn bằng không."
+# By hand: one electron for NaCl, two for MgO, CaF2 and K2O. A step past the last electron changes nothing.
+checks:
+  - in: {pair: 1, moved: 0}
+    out: {metal: 0, other: 0, sum: 0, say: start}
+  - in: {pair: 1, moved: 1}
+    out: {metal: 1, other: -1, sum: 0, say: done}
+  - in: {pair: 1, moved: 2}
+    out: {metal: 1, other: -1, sum: 0, say: done}
+  - in: {pair: 2, moved: 1}
+    out: {metal: 1, other: -1, sum: 0, say: half}
+  - in: {pair: 3, moved: 2}
+    out: {metal: 2, other: -2, sum: 0, say: done}
+  - in: {pair: 4, moved: 2}
+    out: {metal: 2, other: -2, sum: 0, say: done}

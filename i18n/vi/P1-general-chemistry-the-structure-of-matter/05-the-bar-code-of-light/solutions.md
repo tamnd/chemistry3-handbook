@@ -28,7 +28,7 @@ reviewed_by: ""
 1. Phân số là $64/60 = 16/15$, và $364{,}60 \times 16/15 = 388{,}91$ nm. Vạch này ở rìa của màu tím, và phần lớn mọi người không nhìn thấy nó.
 2. $n_1 = 3$ và $n_2 = 4$. Khi đó $1/\lambda = 1{,}09678\times10^7 \times (1/9 - 1/16) = 5{,}3316\times10^5$ cho mỗi mét, và bước sóng là 1875,6 nm, trong vùng hồng ngoại.
 3. Không. 102,57 nm là vạch có $n_2 = 3$, và giữa 3 và 4 không có số nguyên nào. Các dãy khác nằm ở những sóng dài hơn.
-4. Các phân số được chọn sao cho hợp với bốn vạch. Với vạch thứ năm thì không ai chọn được gì nữa. Một quy tắc sai thì đã đoán trật vạch ấy.
+4. Các phân số được chọn sao cho hợp với bốn vạch. Với vạch thứ năm thì không ai chọn được gì nữa. Một quy tắc sai thì đã đoán sai vạch ấy.
 :::
 
 ::: answer chk:from-lines-to-levels
@@ -48,9 +48,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:every-element-has-its-code
-1. Thuỷ ngân có năm vạch đầu, và sodium có cặp vạch gần 589 nm. Không còn vạch nào thừa.
-2. Chỉ từ vạch này thì không nói được, vì 587,6 và 589 nm đều nằm trong khoảng ấy. Hãy tìm vạch khác. Helium có vạch mạnh trong vùng đỏ ở 667,8 nm và trong vùng lục ở 501,6 nm. Sodium không có vạch mạnh nào khác mà bạn nhìn thấy được.
-3. Màu vàng đến từ các nguyên tử sodium, và cả hai muối đều có sodium. Phần đi cùng không làm các vạch dời chỗ.
+1. Thuỷ ngân có năm vạch đầu, và natri có cặp vạch gần 589 nm. Không còn vạch nào thừa.
+2. Chỉ từ vạch này thì không nói được, vì 587,6 và 589 nm đều nằm trong khoảng ấy. Hãy tìm vạch khác. Helium có vạch mạnh trong vùng đỏ ở 667,8 nm và trong vùng lục ở 501,6 nm. Natri không có vạch mạnh nào khác mà bạn nhìn thấy được.
+3. Màu vàng đến từ các nguyên tử natri, và cả hai muối đều có natri. Phần đi cùng không làm các vạch dời chỗ.
 4. Bước nhảy thì như nhau. Trong ống, electron rơi xuống và phát ánh sáng về mọi phía. Trong chất khí quanh mặt trời, phía sau các nguyên tử có ánh sáng trắng, và chúng lấy màu của mình ra khỏi đó.
 5. Hạt sắt nóng cho một dải đủ mọi màu, vì các nguyên tử của nó chạm vào nhau. Hơi sắt cho những vạch sắc nét, và đó là bộ mã của sắt.
 :::
@@ -137,20 +137,20 @@ Lấy 555 nm, ở giữa các màu. Một photon có $\const[4]{h} \times \const
 
 ::: answer exr:lin-mixed-lamp
 1. Hydrogen (410, 434, 486, 656 nm) và thuỷ ngân (405, 436, 546, 577, 579 nm).
-2. Không. Cặp vạch của sodium nằm ở 589 nm.
+2. Không. Cặp vạch của natri nằm ở 589 nm.
 3. Bảy vạch. Vẫn gọi được tên cả hai nguyên tố.
 :::
 
 ::: solution exr:lin-mixed-lamp
-Đặt bộ mã của hydrogen dưới dải này thì cả bốn vạch của nó đều có mặt. Năm vạch còn lại là của thuỷ ngân, và không vạch nào không có chủ. Cặp vạch vàng ở 577 và 579 nm cách cặp vạch của sodium 10 nm, mà sai số của dụng cụ là 1 nm. Dụng cụ rẻ gộp 434 với 436 và 577 với 579. Trong bảng chính xác, hai vạch ở 405 và 410 nm cách nhau 5,5 nm, nên nó chỉ vừa đủ sức tách chúng ra. Vạch đỏ ở 656 nm cho biết có hydrogen, và vạch lục ở 546 nm cho biết có thuỷ ngân. Muốn trả lời chắc chắn, bạn cần hơn một vạch cho mỗi nguyên tố: 486 nm cho hydrogen, và cặp vạch vàng cho thuỷ ngân.
+Đặt bộ mã của hydrogen dưới dải này thì cả bốn vạch của nó đều có mặt. Năm vạch còn lại là của thuỷ ngân, và không vạch nào không có chủ. Cặp vạch vàng ở 577 và 579 nm cách cặp vạch của natri 10 nm, mà sai số của dụng cụ là 1 nm. Dụng cụ rẻ gộp 434 với 436 và 577 với 579. Trong bảng chính xác, hai vạch ở 405 và 410 nm cách nhau 5,5 nm, nên nó chỉ vừa đủ sức tách chúng ra. Vạch đỏ ở 656 nm cho biết có hydrogen, và vạch lục ở 546 nm cho biết có thuỷ ngân. Muốn trả lời chắc chắn, bạn cần hơn một vạch cho mỗi nguyên tố: 486 nm cho hydrogen, và cặp vạch vàng cho thuỷ ngân.
 :::
 
 ::: answer exr:lin-far-galaxy
-Hydrogen. Mọi bước sóng đều dài ra 1,05 lần. Cặp vạch vàng của sodium sẽ ở gần 619 nm.
+Hydrogen. Mọi bước sóng đều dài ra 1,05 lần. Cặp vạch vàng của natri sẽ ở gần 619 nm.
 :::
 
 ::: solution exr:lin-far-galaxy
-Các thương là 455,8/430,7 = 1,058, 510,4/455,8 = 1,120 và 689,1/510,4 = 1,350. Với các vạch 410,17; 434,05; 486,13 và 656,28 nm của hydrogen, bạn được đúng ba số ấy. Vậy đây là bộ vạch của hydrogen, và mỗi vạch được nhân với 689,1/656,28 = 1,050. Các nguyên tử vẫn là nguyên tử thường, còn ánh sáng thì bị kéo dài trên đường đi: một thiên hà như vậy chuyển động ra xa ta, và mỗi sóng khi đến nơi thì dài hơn lúc ra đi. Với sodium, $589{,}3 \times 1{,}05 = 619$ nm. Vạch ấy không còn màu vàng mà có màu cam. Bộ mã nằm trong các thương, và chúng giữ nguyên suốt quãng đường qua không gian.
+Các thương là 455,8/430,7 = 1,058, 510,4/455,8 = 1,120 và 689,1/510,4 = 1,350. Với các vạch 410,17; 434,05; 486,13 và 656,28 nm của hydrogen, bạn được đúng ba số ấy. Vậy đây là bộ vạch của hydrogen, và mỗi vạch được nhân với 689,1/656,28 = 1,050. Các nguyên tử vẫn là nguyên tử thường, còn ánh sáng thì bị kéo dài trên đường đi: một thiên hà như vậy chuyển động ra xa ta, và mỗi sóng khi đến nơi thì dài hơn lúc ra đi. Với natri, $589{,}3 \times 1{,}05 = 619$ nm. Vạch ấy không còn màu vàng mà có màu cam. Bộ mã nằm trong các thương, và chúng giữ nguyên suốt quãng đường qua không gian.
 :::
 
 ::: answer exr:lin-closer-tracks
@@ -158,11 +158,11 @@ Các thương là 455,8/430,7 = 1,058, 510,4/455,8 = 1,120 và 689,1/510,4 = 1,3
 :::
 
 ::: solution exr:lin-closer-tracks
-Với vạch thứ nhất, $\tan\theta = 196/300 = 0{,}6533$, nên $\theta = 33{,}16^\circ$, và @eq:lin-grating cho $d = 404{,}66/\sin 33{,}16^\circ = 739{,}8$ nm. Nếu giữ nhiều chữ số hơn ở góc thì được 739,9 nm. Hai góc kia là $36{,}13^\circ$ và $47{,}47^\circ$. Đọc lệch 2 mm thì ba kết quả thay đổi 5, 4 và 2 nm. Vạch lục có góc lớn nhất, và ở đó 2 mm là phần nhỏ nhất của cả độ dài. Với trung bình 740 nm, thương là 1600/740 = 2,16. Với những rãnh sít như vậy, vạch đỏ của hydrogen sẽ nằm ở góc 62°, còn ánh sáng dài hơn 740 nm sẽ không có dải sáng nào cả.
+Với vạch thứ nhất, $\tan\theta = 196/300 = 0{,}6533$, nên $\theta = 33{,}16^\circ$, và @eq:lin-grating cho $d = 404{,}66/\sin 33{,}16^\circ = 739{,}8$ nm. Nếu giữ nhiều chữ số hơn ở góc thì được 739,9 nm. Hai góc kia là $36{,}13^\circ$ và $47{,}47^\circ$. Đọc lệch 2 mm thì ba kết quả thay đổi 5, 4 và 2 nm. Vạch lục có góc lớn nhất, và ở đó 2 mm là phần nhỏ nhất của cả độ dài. Với trung bình 740 nm, thương là 1600/740 = 2,16. Với những rãnh sít như vậy, vạch đỏ của hydrogen sẽ nằm ở góc 62°, còn ánh sáng có bước sóng dài hơn 740 nm sẽ không có dải sáng nào cả.
 :::
 
 ::: answer exr:lin-atoms-in-the-flame
-Khoảng $3 \times 10^{12}$ nguyên tử sodium, tức ba triệu triệu. Ngọn lửa cho thấy một lượng nhỏ hơn 300 000 lần so với chiếc cân.
+Khoảng $3 \times 10^{12}$ nguyên tử natri, tức ba nghìn tỉ. Ngọn lửa cho thấy một lượng nhỏ hơn 300 000 lần so với chiếc cân.
 :::
 
 ::: solution exr:lin-atoms-in-the-flame
@@ -182,7 +182,7 @@ Bảy vạch, từ $n = 3$ đến 9, và tất cả đều kết thúc ở mức
 :::
 
 ::: solution exr:lin-only-one-series
-Vạch *dài nhất* kết thúc ở mức 1 là 121,57 nm. Mọi vạch khác của dãy này đều ngắn hơn, nên không vạch nào nhìn thấy được. Vạch *ngắn nhất* kết thúc ở mức 3 là giới hạn, 820,6 nm. Với mức 4, giới hạn nằm ở $16 \times 91{,}18 = 1459$ nm, và với các mức cao hơn thì còn xa hơn nữa. Vậy chỉ còn mức 2. Các vạch của nó đi từ 656 nm xuống đến 364,7 nm. @eq:lin-rydberg cho 383,6 nm khi $n = 9$ và 379,9 nm khi $n = 10$, vừa lọt ra ngoài một chút xíu. Như thế là bảy vạch, $n = 3$ đến 9. Các vạch từ 7, 8 và 9 nằm ở 397, 389 và 384 nm. Chúng yếu, mà ở đó mắt cũng kém. Vì vậy người ta nói là bốn.
+Vạch *dài nhất* kết thúc ở mức 1 là 121,57 nm. Mọi vạch khác của dãy này đều ngắn hơn, nên không vạch nào nhìn thấy được. Vạch *ngắn nhất* kết thúc ở mức 3 là giới hạn, 820,6 nm. Với mức 4, giới hạn nằm ở $16 \times 91{,}18 = 1459$ nm, và với các mức cao hơn thì còn xa hơn nữa. Vậy chỉ còn mức 2. Các vạch của nó đi từ 656 nm xuống đến 364,7 nm. @eq:lin-rydberg cho 383,6 nm khi $n = 9$ và 379,9 nm khi $n = 10$, vừa lọt ra ngoài. Như thế là bảy vạch, $n = 3$ đến 9. Các vạch từ 7, 8 và 9 nằm ở 397, 389 và 384 nm. Chúng yếu, mà ở đó mắt cũng kém. Vì vậy người ta nói là bốn.
 :::
 
 ::: answer exr:lin-draw-three-strips

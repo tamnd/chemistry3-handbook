@@ -50,7 +50,7 @@ Mạch của Ana, của Bảo và của Chidi có cùng những nguyên tử nh�
 
 Công thức phân tử không phân biệt được các đồng phân. Tên hệ thống phải làm việc đó, và nó làm được, vì nó nói ai nối với ai.
 
-## Mạch đi đường của mạch {#sec:chn-chain}
+## Mạch rẽ đi đâu cũng được {#sec:chn-chain}
 
 Bây giờ hãy lắp một cái tên. Câu hỏi đầu tiên lúc nào cũng là: bạn đếm mạch nào?
 

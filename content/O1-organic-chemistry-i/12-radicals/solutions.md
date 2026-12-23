@@ -24,3 +24,17 @@ title: Solutions
 3. For the first one. Bromine takes the tertiary hydrogen of 2-methylpropane nearly every time. The second chemist can use chlorine, and then about 65 % of the product with one chlorine atom is the right one, but 35 % is not, and somebody has to separate them.
 4. A step that goes so far down has a pass near its start, so fluorine hardly feels which hydrogen it takes. Expect shares near pure chance, 75 % and 25 %.
 :::
+
+::: answer chk:rad-which-hbr
+1. A gives 2-bromo-2-methylpropane, B gives 1-bromo-2-methylpropane and C gives 2-bromobutane. D gives 2-chloropropane, for a peroxide does not turn hydrogen chloride round.
+2. C. Both carbon atoms of its double bond have the same neighbours, so there is only one product.
+3. The fast way used up the alkene before the slow way could make much. The two ways ran side by side all the time, and the share follows from their rates.
+4. A catalyst comes out of a reaction as it went in. The peroxide is used up, and it only starts the chains. It does not push the bromine either. In the wheel a bromine atom comes first, and it joins the end where the better radical is left.
+:::
+
+::: answer chk:rad-stop-chain
+1. BHT and ascorbic acid. Both have an O−H group beside a ring or a double bond. Its hydrogen goes easily, and the radical that is left is spread out and quiet. Decane has only C−H bonds that cost more than 400 kJ/mol. The O−H group of menthol sits on an ordinary carbon atom, so its hydrogen costs much more, and its radical would be of the hasty kind RO•.
+2. It gives its hydrogen to one peroxyl radical, and then its own radical joins a second one.
+3. First the vitamin E of the oil catches the radicals, until it is used up. Then peroxides collect, and each peroxide that breaks makes two new starts.
+4. The dark cupboard makes few starts, but the open bowl lets in as much oxygen as the oil can take. The closed and full bottle has little oxygen, but the light makes many starts. The best place is a closed, full bottle in the dark.
+:::

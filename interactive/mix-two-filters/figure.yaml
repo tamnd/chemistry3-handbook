@@ -1,0 +1,57 @@
+# E1, chapter 4. Two sunscreen filters in one liquid, in a glass cell that is 1 cm wide. At each wavelength their absorbances add up. The two
+# curves are those of data/E1/uv-filters (Stelz and co-authors 2022), each with its peak as 1; the peak of 1 mg in a litre is 0.0340 for
+# octocrylene and 0.110 for avobenzone, from the same data. It is a liquid in a laboratory and no recipe for a cream. The still picture is
+# figs/E1/e1-04-mix-two-filters.py.
+inputs:
+  - key: o
+    label: {en: "Octocrylene", vi: "Octocrylene"}
+    unit: "mg/L"
+    min: 0
+    max: 30
+    step: 1
+    start: 20
+  - key: a
+    label: {en: "Avobenzone", vi: "Avobenzone"}
+    unit: "mg/L"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 0
+readout:
+  - key: b
+    label: {en: "Absorbance at 310 nm, in the UVB", vi: "Độ hấp thụ ở 310 nm, vùng UVB"}
+    unit: ""
+    digits: 2
+  - key: u
+    label: {en: "Absorbance at 360 nm, in the UVA", vi: "Độ hấp thụ ở 360 nm, vùng UVA"}
+    unit: ""
+    digits: 2
+  - key: low
+    label: {en: "Lowest between 290 and 370 nm", vi: "Thấp nhất từ 290 đến 370 nm"}
+    unit: ""
+    digits: 2
+  - key: thru
+    label: {en: "Light that gets through there", vi: "Ánh sáng đi qua ở chỗ đó"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "No filter is in the liquid, and all light gets through."
+    vi: "Không có chất lọc trong chất lỏng, và mọi ánh sáng đi qua."
+  gap:
+    en: "There is a gap at {at} nm. Of 100 parts of this light {thru} get through."
+    vi: "Có một khe hở ở {at} nm. Trong 100 phần ánh sáng này, {thru} phần đi qua."
+  closed:
+    en: "The gap is closed: from 290 to 370 nm at least half of the light is stopped everywhere. The weakest place is at {at} nm."
+    vi: "Khe hở đã đóng: từ 290 đến 370 nm, ở đâu ít nhất một nửa ánh sáng cũng bị chặn. Chỗ yếu nhất là {at} nm."
+# By hand: 20 mg/L of octocrylene has 0.68 at its peak; at 310 nm 0.963 x 0.68 = 0.65484, at 360 nm 0.085 x 0.68 = 0.0578, at 370 nm
+# 0.045 x 0.68 = 0.0306, and 10^-0.0306 = 0.932. 6 mg/L of avobenzone has 0.66 at its peak; at 370 nm 0.768 x 0.66 = 0.50688.
+checks:
+  - in: {o: 20, a: 0}
+    out: {b: 0.65484, u: 0.05780000000000001, low: 0.030600000000000002, thru: 93.19658525658421, at: 370, say: gap}
+  - in: {o: 20, a: 6}
+    out: {b: 0.8409599999999999, u: 0.70856, low: 0.53748, thru: 29.00814783074777, at: 370, say: closed}
+  - in: {o: 0, a: 6}
+    out: {b: 0.18611999999999998, u: 0.65076, low: 0.15774, thru: 69.54405338494686, at: 300, say: gap}
+  - in: {o: 0, a: 0}
+    out: {b: 0.0, u: 0.0, low: 0.0, thru: 100.0, at: 290, say: none}

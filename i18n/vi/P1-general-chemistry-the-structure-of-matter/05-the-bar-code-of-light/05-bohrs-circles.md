@@ -29,7 +29,7 @@ Hai điện tích trái dấu $e$ cách nhau một khoảng $r$ có năng lượ
 $$ E_n = -\frac{\qty{1.440}{eV.nm}}{2\,n^2 a_0} = -\frac{\qty{1.440}{eV.nm}}{2 \times \qty{0.0529}{nm}} \cdot \frac{1}{n^2} = -\frac{\qty{13.6}{eV}}{n^2}. $$ {#eq:lin-bohr}
 :::
 
-Cái thang hiện ra, với đúng con số đứng trước. @fig:lin-bohr-model vẽ các vòng tròn và cho biết chúng đáng giá bao nhiêu.
+Cái thang hiện ra, với đúng con số đứng trước. @fig:lin-bohr-model vẽ các vòng tròn và cho biết năng lượng ứng với mỗi vòng.
 
 ::: figure fig:lin-bohr-model {fig=p1-05-bohr-model width=1}
 Ba vòng tròn đầu tiên của Bohr, vẽ đúng tỉ lệ. Không nguyên tử nào trông giống hình bên trái.
@@ -74,7 +74,7 @@ Bây giờ hãy trả lại electron thứ hai. Nguyên tử helium có hai elec
 Đúng hai lần, rồi sai 18 phần trăm. Điều duy nhất thay đổi là số electron.
 :::
 
-Với hydrogen, mô hình đúng đến một phần vạn. Với ngay nguyên tử tiếp theo trong bảng, nó sai 18 phần trăm, và không cách chọn vòng tròn nào khéo hơn sửa được nó. Mà phần lớn hoá học là chuyện của những nguyên tử nhiều electron, nên hoá học không thể đứng trên những vòng tròn này.
+Với hydrogen, mô hình đúng đến một phần vạn. Với ngay nguyên tử tiếp theo trong bảng, nó sai 18 phần trăm, và chọn vòng tròn khéo đến đâu cũng không sửa được. Mà phần lớn hoá học là chuyện của những nguyên tử nhiều electron, nên hoá học không thể đứng trên những vòng tròn này.
 
 Rắc rối còn sâu hơn một con số sai. Electron trong nguyên tử không có đường đi. Câu hỏi lúc này nó ở đâu và lát nữa nó sẽ ở đâu không có câu trả lời, và Chương 6 có thí nghiệm cho thấy điều đó. Vì vậy từ "quỹ đạo", hiểu là một đường chạy, cũng ra đi cùng với các vòng tròn.
 

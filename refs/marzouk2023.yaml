@@ -1,0 +1,12 @@
+key: marzouk2023
+type: article
+authors: [Osama A. Marzouk]
+title: "Adiabatic Flame Temperatures for Oxy-Methane, Oxy-Hydrogen, Air-Methane, and Air-Hydrogen Stoichiometric Combustion using the NASA CEARUN Tool, GRI-Mech 3.0 Reaction Mechanism, and Cantera Python Package"
+journal: "Engineering, Technology & Applied Science Research"
+volume: 13
+number: 4
+year: 2023
+pages: 11437-11444
+doi: 10.48084/etasr.6132
+open: true
+note: "The highest temperature of four flames, computed in two ways: with products that do not break, and with all products in balance. For methane in air 2326 K and 2224 K."
