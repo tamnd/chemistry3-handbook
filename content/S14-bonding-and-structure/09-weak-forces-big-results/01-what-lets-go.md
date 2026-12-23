@@ -14,7 +14,7 @@ It is not air. The air that was in the water left early, in small bubbles. The l
 Boiling in three views. The molecules in the vapour are the same as in the liquid. The formula is the same on both sides, and only the letter in brackets changes.
 :::
 
-You can decide without a microscope. Think of a lid on the pot. Drops of water hang under it after a minute. If the bubbles were hydrogen and oxygen, the lid would stay dry, because these two gases do not become water again on a cool lid. They need a flame for that, and then they explode. The steam of a kettle can hurt your skin, but it never burns with a flame. Steam is water.
+You can decide without a microscope. Think of a lid on the pot. Drops of water hang under it after a minute. If the bubbles were hydrogen and oxygen, the lid would stay dry, because these two gases do not become water again on a cool lid. They need a flame for that, and then they explode. The steam of a kettle scalds skin badly, but it never burns with a flame. Steam is water.
 
 ::: figure fig:gec-lid {fig=s14-09-misconception-bonds-break-in-boiling width=1}
 Two ideas about the bubbles, and what the lid says. (a) If the bonds broke, two gases would leave, and the lid would stay dry. (b) If whole molecules leave, they gather again on the cool lid.

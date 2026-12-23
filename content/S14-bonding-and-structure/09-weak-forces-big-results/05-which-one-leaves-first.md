@@ -24,13 +24,15 @@ You do this with an adult. The adult pours the alcohol and stays until the cloth
 - **The adult pours,** 5 mL and no more, and closes the bottle at once. The adult puts it away, out of reach of everybody, before the first reading.
 - **Wear:** safety glasses, both of you, from the moment the bottle opens until the cup and the cloth are rinsed. Rubbing alcohol hurts the eye (GHS07).
 - **Nobody drinks it and nobody smells at the cup.** Rubbing alcohol is a poison when it is swallowed, and a small amount can harm a small child. The vapour can make you sleepy. Write *alcohol, poison* on the cup.
-- **No small children and no pets** in the room, from the first step to the last.
+- **No child under six years and no pets** in the room, from the first step to the last.
+- **Nobody holds the cloth that is wet with alcohol.** It is tied to the probe before it gets wet, and the adult takes it off under the running tap.
 - **The cloth goes on the probe and never on skin.** Do not cool a person with alcohol. It goes through the skin and into the lungs.
 - **A thermometer with a probe of metal,** and not one of glass. Its button battery stays inside, and its lid stays closed. A small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. If this happens, call the emergency number at once, and do not make the child vomit.
 - **Mix nothing.** No cleaning product comes near the alcohol. The second liquid of this lab is water from the tap.
 - **After the lab:** the adult pours the rest of the alcohol down the sink with much water, and rinses the cup, the probe and the cloth under the tap. Then the cloth dries outside, where nobody smokes and no grill is lit. The cup is not used for food again. The probe is washed with soap. Wash your hands.
 - **In an eye:** take out contact lenses, and rinse at once with running water for at least 15 to 20 minutes. Call the poison centre while you rinse [@poisoncontrol2026].
-- **Swallowed, or somebody feels sleepy or sick:** go into fresh air, and call the poison centre at once. If a person does not wake up or has trouble breathing, call the emergency number. Write both numbers here before you start: ______
+- **Swallowed:** call the poison centre at once, and do not make the person vomit.
+- **Somebody feels sleepy or sick from the vapour:** go into fresh air, and call the poison centre at once. If a person does not wake up or has trouble breathing, call the emergency number. Write both numbers here before you start: ______
 
 :::
 
@@ -41,6 +43,7 @@ You do this with an adult. The adult pours the alcohol and stays until the cloth
 - Two small cups with a name on each, *water* and *alcohol, poison*. One empty cup, wide and heavy, as a stand.
 - Water, which has stood in the room for an hour in its cup. The closed bottle of alcohol has stood beside it.
 - Safety glasses for both of you.
+- The bottle: rubbing alcohol from the pharmacy, 70 %, in its own bottle with its label. The adult reads the label first. No stronger alcohol, no burning spirit and no bottle without a label will do.
 
 ::: figure fig:gec-lab-cloth {fig=s14-09-lab-cooling-cloth width=1}
 The cloth is wrapped once around the tip of the probe. The probe lies across an empty cup, so that air can reach the cloth from all sides. The bottle is closed and far away.
@@ -107,5 +110,5 @@ A curve that falls fast tells you how many molecules leave. It does not tell you
 
 ## Change one thing {#sec:gec-cloth-change}
 
-- Do the part with *water* again, and fan the cloth with a sheet of paper. What do you foretell for the fall, and why? Use water only: with alcohol the fan would blow the vapour through the room.
+- Do the part with *water* again, with the bottle of alcohol closed and away, and fan the cloth with a sheet of paper. What do you foretell for the fall, and why? Use water only: with alcohol the fan would blow the vapour through the room.
 - Do the part with water on a dry day and on a rainy day. What does the difference tell you about the air?
