@@ -25,7 +25,7 @@ A ball of this size is 6.9 nm wide.
 A chain is neither stretched nor pressed into a ball. It lies about like a thread that fell on the floor (@fig:glu-chain-to-scale), and its loops reach through those of many others. Pull one, and you pull at all.
 
 ::: figure fig:glu-chain-to-scale {fig=e1-10-chain-to-scale width=1}
-One chain with 3565 units in three forms, all drawn at the same scale. The loose one is computed as a path with random turns, and it is about 34 nm across.
+One chain with 3565 units in three forms, all drawn at the same scale. The loose one is computed as a path with random turns, and it is about 34 nm across. The frame shows it and the ball again, ten times larger.
 :::
 
 That a molecule can be so long was hard to believe a hundred years ago. In the early 1920s Hermann Staudinger said that small molecules can join to long chains, and many of his colleagues did not agree. In 1953 he got the Nobel Prize for it [@nobelstaudinger2026].
