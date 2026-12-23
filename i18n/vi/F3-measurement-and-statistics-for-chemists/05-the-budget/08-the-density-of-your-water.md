@@ -1,7 +1,7 @@
 ---
 title: Khối lượng riêng của nước nhà bạn
 source: content/F3-measurement-and-statistics-for-chemists/05-the-budget/08-the-density-of-your-water.md
-source_hash: 15996669
+source_hash: 5d0fda17
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Một cái ca nhà bếp có vạch 500 mL. Bạn biết khối lượng riêng của nước đong bằng cái ca ấy chính xác đến đâu? Câu hỏi không phải là nước, vì khối lượng riêng của nước đã có trong bảng tra. Câu hỏi là phần ± của bạn. Bạn viết nó ra *trước* lần đọc đầu tiên, rồi nước sẽ cho bạn biết danh sách của bạn có đủ hay không.
+Một cái ca nhà bếp có vạch 500 mL. Bạn biết khối lượng riêng của nước đong bằng cái ca ấy chính xác đến đâu? Điều cần hỏi không phải là nước, vì khối lượng riêng của nước đã có trong bảng tra. Điều cần hỏi là phần ± của bạn. Bạn viết nó ra *trước* lần đọc đầu tiên, rồi nước sẽ cho bạn biết danh sách của bạn có đủ hay không.
 
 Hãy viết phỏng đoán của bạn trước khi bắt đầu: khối lượng riêng của tôi sẽ lệch so với bảng tra ít hơn ______ phần trăm, vì ______.
 
 ::: lab lab:bud-density (Khối lượng riêng của nước nhà bạn) {kind=home kit=kitchen,pharmacy,measuring materials="water, salt 50 g, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
-Bạn đổ đầy một cái ca mười lần bằng nước và năm lần bằng nước muối. Bài này mất khoảng một giờ. Trẻ từ sáu tuổi trở lên có thể làm cùng một người lớn.
+Bạn đổ đầy một cái ca mười lần bằng nước và năm lần bằng nước muối. Bài này mất khoảng một giờ. Trẻ từ sáu tuổi trở lên có thể cùng làm với một người lớn.
 
 ::: safety
 
@@ -37,12 +37,12 @@ Hãy đọc phần này trước. Bài thực hành dùng nước và muối ăn
 
 **Phần một, bảng thành phần.** Bạn cần bút chì, thước kẻ và cái ca không.
 
-1. Đo bề rộng bên trong của ca, ở độ cao của vạch. Với bề rộng $w$, mỗi milimét chiều cao chứa $\pi w^2/4 \times 0{,}1$ cm nước. Với $w = 10$ cm, đó là 7,9 mL (@fig:bud-lab-parallax-jug).
+1. Đo bề rộng bên trong của ca, ở độ cao của vạch. Với bề rộng $w$ tính bằng xentimét, mỗi milimét chiều cao chứa $\pi w^2/4 \times 0{,}1$ xentimét khối nước, tức chừng ấy mililít. Với $w = 10$ cm, đó là 7,9 mL (@fig:bud-lab-parallax-jug).
 2. Chép lại bảng dưới đây nhưng bỏ các con số của chúng tôi, và điền điều bạn biết về mỗi dòng. Đổi mỗi giới hạn thành $u_i$ bằng @eq:bud-flat, và ghi nó theo phần trăm của 500 mL hoặc 500 g.
 3. Tính tổng. Đánh dấu những dòng thay đổi từ lần đổ này sang lần đổ khác.
 
 ::: figure fig:bud-lab-parallax-jug {fig=f3-05-lab-parallax-jug width=0.9}
-Cùng một milimét trong hai dụng cụ. Trong cái ca rộng 10 cm, nó chứa 7,9 mL, tức 1,6 phần trăm của 500 mL. Trong cái ống hẹp của Chương 4, rộng 1,5 cm, nó chứa 0,18 mL.
+Cùng một milimét trong hai dụng cụ. Trong cái ca rộng 10 cm, nó chứa 7,9 mL, tức 1,6 phần trăm của 500 mL. Trong thân ống tiêm hẹp của Chương 4, rộng 1,5 cm, nó chứa 0,18 mL.
 :::
 
 | Dòng | Ta biết gì | Vì sao ta biết? | $u_i$, phần trăm | Mỗi lần một khác? |
@@ -62,7 +62,7 @@ Cùng một milimét trong hai dụng cụ. Trong cái ca rộng 10 cm, nó ch�
 2. Mang ca đến bồn rửa. Đổ nước đến gần vạch, đặt ca ở chỗ bằng phẳng, và đưa mắt ngang với mặt nước. Thêm chỗ nước cuối cùng bằng thìa cà phê cho đến khi mặt nước đứng ở vạch. Đọc ở chỗ thấp nhất của mặt nước.
 3. Lau khô mặt ngoài của ca rồi cân. Ghi số hiện $D$. Khối lượng của nước là $D - J$.
 4. Đổ nước vào cái tô thứ nhất để dùng lại. Không cần lau khô bên trong. Những giọt còn bám trên thành ca được tính vào lần đổ sau, còn $J$ là khối lượng của ca khô.
-5. Làm như thế mười lần. Trước mỗi lần đổ, hãy xem cân không có gì có hiện số không hay không. Đừng tính trung bình trong lúc đang làm.
+5. Làm như thế mười lần. Trước mỗi lần đổ, hãy xem cân lúc để trống có chỉ 0 không. Đừng tính trung bình trong lúc đang làm.
 
 ::: figure fig:bud-lab-setup {fig=f3-05-lab-setup width=1}
 Hành trình của cái ca: đổ đầy ở bồn rửa, lau khô mặt ngoài, rồi mới cân. Các số hiện là số mô phỏng.
@@ -76,7 +76,7 @@ Hành trình của cái ca: đổ đầy ở bồn rửa, lau khô mặt ngoài,
 
 **Bạn thấy:** mười con số chênh nhau vài gam, dù vạch trên ca lần nào cũng là vạch ấy. Nước muối trông giống nước, và nó nặng hơn.
 
-**Các hạt:** một gam nước có $3{,}3\times10^{22}$ phân tử. Khi lệch vạch một milimét, bạn đã thêm vào hoặc bỏ mất khoảng $2{,}6\times10^{23}$ phân tử. Trong nước muối, một phần nước đã nhường chỗ cho các ion natri và chloride (clorua). So với chỗ mà chúng chiếm, các ion này có khối lượng lớn hơn.
+**Các hạt:** một gam nước có $3{,}3\times10^{22}$ phân tử. Khi lệch vạch một milimét, bạn đã thêm vào hoặc bỏ mất khoảng $2{,}6\times10^{23}$ phân tử. Trong nước muối, một phần nước đã nhường chỗ cho các ion sodium và chloride (natri và clorua). So với chỗ mà chúng chiếm, các ion này có khối lượng lớn hơn.
 
 **Các kí hiệu:** với hệ số cho không khí của @eq:tru-air,
 <!-- chb:allow U003 the factor has no unit -->
