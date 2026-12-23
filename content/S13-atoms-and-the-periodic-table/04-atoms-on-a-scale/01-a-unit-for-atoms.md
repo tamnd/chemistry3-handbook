@@ -47,16 +47,16 @@ In a study with more than 3000 students of the upper school years, many wrong an
 ## Back to the gram {#sec:iso-back-to-the-gram}
 
 How large is 1 u in grams? This has been measured with great care [@codata2022]:
-$$ \qty{1}{u} = 1.66 \times 10^{-27}\ \text{kg} = 1.66 \times 10^{-24}\ \text{g}. $$
+$$ \qty{1}{u} = \qty{1.66}{} \times 10^{-27}\ \text{kg} = \qty{1.66}{} \times 10^{-24}\ \text{g}. $$
 With this one number you can go from an atom to things that you hold in your hand.
 
 ::: example ex:iso-unit (How many atoms are in a copper coin?)
 A coin of pure copper has a mass of 5 g. The mean mass of a copper atom is 63.546 u. How many atoms are in the coin?
 
 First write the mass of one atom in grams:
-$$ 63.546 \times 1.6605 \times 10^{-24}\ \text{g} = 1.055 \times 10^{-22}\ \text{g}. $$
+$$ \qty{63.546}{} \times \qty{1.6605}{} \times 10^{-24}\ \text{g} = \qty{1.055}{} \times 10^{-22}\ \text{g}. $$
 Then see how often it fits into 5 g:
-$$ \frac{\qty{5}{g}}{1.055 \times 10^{-22}\ \text{g}} = 4.7 \times 10^{22}. $$
+$$ \frac{\qty{5}{g}}{\qty{1.055}{} \times 10^{-22}\ \text{g}} = \qty{4.7}{} \times 10^{22}. $$
 That is 47 thousand billion billion atoms. A billion is a thousand millions. Suppose that you count one atom each second and never sleep. You need 1.5 million billion years. The whole universe is a hundred thousand times younger.
 :::
 

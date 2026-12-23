@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: solution exr:iso-bromine-mean
-$$ 0.5065 \times 78.918 + 0.4935 \times 80.916 = 39.972 + 39.932 = 79.904. $$
+$$ \qty{0.5065}{} \times \qty{78.918}{} + \qty{0.4935}{} \times \qty{80.916}{} = \qty{39.972}{} + \qty{39.932}{} = \qty{79.904}{}. $$
 The plain mean is (78.918 + 80.916)/2 = 79.917. The two shares are nearly equal, so the weights hardly matter. In chlorine one isotope has three times the share of the other. There the weights move the mean by half a unit.
 :::
 
