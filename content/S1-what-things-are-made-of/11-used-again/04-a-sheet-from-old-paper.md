@@ -15,7 +15,7 @@ This box is for the adult. No person has tested this lab yet, so do it first wit
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here: ______. A child who chokes, or who coughs after the face was in the water, needs the emergency number at once.
 - **Stay:** you are in arm's reach from the first step to the last, because a small child can drown in a little water. When the phone or the door rings, take the child with you. No child under six is in the room.
 - **The bowl:** it is of plastic and stands on a towel on the table. The child has both feet on the floor. You pour the water, lift the sieve and empty the bowl.
-- **The hour of waiting:** the bowl stands covered at the back of a worktop, and the child is in this room only with you.
+- **The hour of waiting:** the bowl stands covered at the back of a worktop, and the child is in this room only with you. No younger child comes to it.
 - **The paper:** two sheets of newspaper or used writing paper. Take no staples, no till receipt, no glossy paper and no envelope with a window.
 - **The ink:** it gets into the water. The bowl, the sieve and the spoon do not go back to the kitchen. Wash your hands and the hands of the child.
 - **Mouth:** nobody tastes the mash, because a lump of it can choke.

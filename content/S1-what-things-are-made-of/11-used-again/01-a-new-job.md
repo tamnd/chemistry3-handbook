@@ -29,7 +29,7 @@ One day the cloth has many holes. Then grandfather puts it into Teddy's old pill
 The job is new each time. What is the same each time?
 
 ::: note {for=parents}
-Ask: What else could it be? Do not say: It is only rubbish. Never give a new job to a bottle or a box that held a cleaning product, a medicine or paint. The lid of a jar is a small part, so you put it away, and only you cut.
+Ask: What else could it be? Do not say: It is only rubbish. Never give a new job to a bottle or a box that held a cleaning product, a medicine or paint. The lid of a jar is a small part, so you put it away, and only you cut. Draw the eye of the sock, because a button is a small part.
 :::
 
 ::: check chk:a-new-job
