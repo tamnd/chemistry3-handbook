@@ -20,7 +20,7 @@ def f(c):
     bar(c, X(NEED), 1.55, X(HAVE), 2.35, BUILDS, dash=True)
     c.text((X(NEED + LEFT / 2), 2.68), STRUT + "0.98 mol left over")
     c.text((2.8, 3.25), STRUT + "the need", pos="left")
-    c.text((2.8, 1.95), STRUT + "the have", pos="left")
+    c.text((2.8, 1.95), STRUT + "is there", pos="left")
     c.arrow((X(0), 1.2), (X(2.18), 1.2), width=1.0)
     for k in range(5):
         c.segment((X(k / 2), 1.12), (X(k / 2), 1.28), width=0.8)

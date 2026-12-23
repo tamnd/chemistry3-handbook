@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 
 ACID = (("Na+", 1.15, 4.45), ("Na+", 5.0, 2.55), ("CH3COO-", 2.55, 4.65), ("CH3COO-", 3.35, 2.35), ("CH3COOH", 4.6, 4.25), ("CH3COOH", 1.65, 3.2))
-SODA = (("Na+", 0.95, 4.55), ("Na+", 5.55, 4.6), ("Na+", 1.75, 2.4), ("Na+", 4.8, 2.4), ("CH3COO-", 2.35, 4.6), ("CH3COO-", 3.2, 2.35), ("HCO3-", 4.35, 4.5), ("HCO3-", 3.1, 3.5))
+SODA = (("Na+", 0.95, 4.55), ("Na+", 5.55, 4.6), ("Na+", 1.75, 2.4), ("Na+", 4.8, 2.4), ("CH3COO-", 2.35, 4.6), ("CH3COO-", 3.2, 2.35), ("HCO3-", 4.35, 4.5), ("HCO3-", 1.6, 3.4))
 
 
 @figure("s15-07-left-and-right-of-the-corner", size=(FULL, 2.5), kind="drawing",

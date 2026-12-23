@@ -50,7 +50,7 @@ $$ n(\mathrm{H_2}) = \frac{\qty{4.00}{g}}{\qty{2.016}{g/mol}} = \qty{1.98}{mol},
 :::
 
 ::: figure fig:run-need-bars {fig=s15-07-need-and-have width=1}
-The need beside the have. The oxygen needs 1.00 mol of H₂, and 1.98 mol are there. The dashed part of the bar is what is left over.
+What the oxygen needs, and what is there. It needs 1.00 mol of H₂, and 1.98 mol are there. The striped part of the bar is what is left over.
 :::
 
 The hydrogen had the smaller mass, and it is left over. Nearly half of it finds no partner. Bình made his slip in the first sentence. He compared grams.

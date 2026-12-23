@@ -24,10 +24,10 @@ def f(c):
         if k:
             c.arrow((x - 0.4, 4.1), (x - 0.05, 4.1), color=MARK, width=1.3)
         if n["H2"]:
-            group(c, x + 0.75, 5.2, "H2", n["H2"], 0.2, 2, 0.12, 0.5)
+            group(c, x + 0.7, 5.2, "H2", n["H2"], 0.2, 2, 0.12, 0.5)
         else:
             runs_out(c, x + 0.15, 4.45, x + 1.35, 5.9)
-        group(c, x + 2.2, 5.2, "O2", n["O2"], 0.2, 1 if n["O2"] < 4 else 2, 0.08, 0.55)
+        group(c, x + (2.2 if n["O2"] < 4 else 2.08), 5.2, "O2", n["O2"], 0.2, 1 if n["O2"] < 4 else 2, 0.08, 0.55)
         if n["H2O"]:
             group(c, x + 1.475, 3.2, "H2O", n["H2O"], 0.22, 3, 0.12, 0.85)
         for j, (s, name) in enumerate((("H2", r"H$_2$"), ("O2", r"O$_2$"), ("H2O", r"H$_2$O"))):

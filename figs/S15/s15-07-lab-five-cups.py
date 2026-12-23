@@ -24,13 +24,13 @@ def f(c):
     c.segment((0.2, 1.05), (13.25, 1.05), color="muted", width=0.8)
     pocket_scale(c, 1.55, 1.05, "0.00 g", 2.6)
     for k in range(5):
-        x, h = 4.0 + 1.05 * k, 0.1 + 0.07 * k
+        x, h = 3.75 + 1.0 * k, 0.1 + 0.07 * k
         c.path([(x - 0.27, 1.05), (x + 0.27, 1.05), (x + 0.38, 1.85), (x - 0.38, 1.85)], closed=True, width=0.8, fill="white")
         c.path([(x - 0.26, 1.85), (x - 0.1, 1.85 + h), (x + 0.12, 1.85 + h), (x + 0.26, 1.85)], closed=True, width=0.6, fill=tint("ink", 0.9))
         c.text((x, 0.7), STRUT + f"{k + 1} g")
-    spoon(c, 9.5, 1.3, 1.6, full=False)
-    glasses(c, 12.0, 1.45)
+    spoon(c, 8.95, 1.3, 1.6, full=False)
+    glasses(c, 11.9, 1.45)
     c.text((1.55, 0.7), STRUT + "scale")
-    c.text((9.9, 0.7), STRUT + "dry spoon")
-    c.text((12.0, 0.7), STRUT + "glasses")
-    c.text((6.1, 0.2), STRUT + "soda in paper cups")
+    c.text((9.6, 0.7), STRUT + "dry spoon")
+    c.text((11.9, 0.7), STRUT + "glasses")
+    c.text((5.75, 0.2), STRUT + "soda in paper cups")

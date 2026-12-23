@@ -31,6 +31,6 @@ def f(c):
     for k in range(11):
         wheel(c, 0.75 + 0.98 * (k % 6) + (0.49 if k > 5 else 0), 3.75 - 1.3 * (k // 6))
     for k in range(7):
-        frame(c, 7.8 + 1.68 * (k % 4) + (0.84 if k > 3 else 0), 3.75 - 1.35 * (k // 4), 0.9)
+        frame(c, 7.45 + 1.62 * (k % 4) + (0.81 if k > 3 else 0), 3.75 - 1.35 * (k // 4), 0.9)
     c.text((3.2, 0.9), STRUT + "11 wheels")
-    c.text((10.3, 0.9), STRUT + "7 frames")
+    c.text((9.9, 0.9), STRUT + "7 frames")

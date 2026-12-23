@@ -12,7 +12,7 @@ from chb.figlib import FULL, figure
 def f(c):
     page(c, FULL, 3.05)
     for k, name in enumerate("ABCD"):
-        x, y = 0.75 + 6.65 * (k % 2), 4.45 - 3.9 * (k // 2)
+        x, y = 1.9 + 6.2 * (k % 2), 4.45 - 3.9 * (k // 2)
         hcl, h2 = AFTER[name]
         after_box(c, x, y, hcl, h2)
         c.text((x - 0.35, y + 1.4), STRUT + name, color=MARK, size="large")
