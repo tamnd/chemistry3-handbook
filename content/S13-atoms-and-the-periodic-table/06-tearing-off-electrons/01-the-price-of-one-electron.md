@@ -13,7 +13,7 @@ The middle picture shows what happens. The light has pulled one electron out of 
 Pulling costs energy, because the nucleus holds the electron. The size of this price can be measured.
 
 ::: informal (In this book we say)
-The *ionization energy* is the energy that takes one electron out of a single atom in a gas and brings it far away. We call it the *price* of the electron. The price of the first electron is $E_1$, the price of the second is $E_2$, and so on.
+The *[ionization energy]{.idx}* is the energy that takes one electron out of a single atom in a gas and brings it far away. We call it the *price* of the electron. The price of the first electron is $E_1$, the price of the second is $E_2$, and so on.
 :::
 
 For sodium we write it like this. The (g) says that the atoms are in a gas, each one by itself.

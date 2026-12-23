@@ -8,7 +8,7 @@ from chb.figlib import physics as ph
 
 
 @figure("s13-03-stable-map", size=(FULL, 3.3), aspect="auto", kind="graph",
-        alt=("A map with the atomic number Z from 0 to 20 to the right and the number of neutrons N from 0 to 28 upward. 45 full "
+        alt=("A map with the proton number Z from 0 to 20 to the right and the number of neutrons N from 0 to 28 upward. 45 full "
              "dots lie in a narrow band. 13 of them are on the line N equals Z, the last one at 20. Two dots are below the line. Two "
              "rings, at Z 19 with N 21 and at Z 20 with N 28, decay slowly."))
 def stable(c):

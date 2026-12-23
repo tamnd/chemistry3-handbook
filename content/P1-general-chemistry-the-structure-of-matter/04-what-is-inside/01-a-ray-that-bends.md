@@ -40,7 +40,7 @@ $$ v = \frac{\mathcal{E}}{B} = \frac{\qty{15000}{V/m}}{\qty{5.5e-4}{T}} = \qty{2
 That is about one tenth of the speed of light.
 
 *The bend.* Now the coils are off. The particle is between the plates for the time $l/v$. All this time the force $Q\mathcal{E}$ gives it the sideways acceleration $Q\mathcal{E}/m$, so it leaves with the sideways speed $Q\mathcal{E}l/(mv)$. The angle is the sideways speed divided by the forward speed, $\theta = Q\mathcal{E}l/(mv^2)$. Solve for the charge divided by the mass:
-$$ \frac{Q}{m} = \frac{\theta\,v^2}{\mathcal{E}\,l} = \frac{0.0727 \times (\qty{2.73e7}{m/s})^2}{\qty{15000}{V/m} \times \qty{0.05}{m}} = \qty{7.2e10}{C/kg}. $$
+$$ \frac{Q}{m} = \frac{\theta\,v^2}{\mathcal{E}\,l} = \frac{\qty{0.0727}{} \times (\qty{2.73e7}{m/s})^2}{\qty{15000}{V/m} \times \qty{0.05}{m}} = \qty{7.2e10}{C/kg}. $$
 One kilogram of these particles would carry 72 billion coulombs.
 :::
 

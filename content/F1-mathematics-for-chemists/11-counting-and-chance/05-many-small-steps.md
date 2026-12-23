@@ -31,6 +31,10 @@ $$ \ln P = \ln P_0 - \frac{2j^2}{N}. $$
 $$ P \approx \frac{1}{\sigma\sqrt{2\pi}}\;\mathrm{e}^{-j^2/(2\sigma^2)}. $$ {#eq:cha-bell}
 :::
 
+::: lean der:cha-gauss
+**A computer checked this.** Lean took $N = 2n$ coins, where $n$ can be any number, and did not leave out the 1. The chance of $n+j$ heads is a share of the chance of $n$ heads. For every $j$ below $n$ this share lies between $\mathrm{e}^{-j^2/(n-j)}$ and $\mathrm{e}^{-j^2/(n+j)}$. The bell has $\mathrm{e}^{-j^2/n}$, which lies between the two. So it is good near the middle and rough far away from it. Lean also checked the height. The chance in the middle, times $\sigma\sqrt{2\pi}$, comes to 1 when the number of coins grows. The proof is about coins with two equal sides.
+:::
+
 It is the bell curve, which F3 draws from its own coins and uses for the scatter of readings (@sec:sca-more-causes). Here you see where its formula comes from. It holds for lopsided coins too. If a place is chosen with the chance $p$, the same steps lead to the same curve around the mean $Np$, with $\sigma^2 = Np(1-p)$.
 
 How good is it for 100 coins? The table has the chances in percent.

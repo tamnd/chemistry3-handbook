@@ -48,7 +48,7 @@ A picture from the inside. The curve shows the share of fluorine-18 that has not
 
 Why fluorine-18? Its half-life is 110 minutes. That is long enough to make the sugar and to take the picture. And it is short enough to be over the next day: after 24 hours about 1 atom of 10,000 is left. This person was contaminated on purpose, with a tiny amount, because the picture is worth it.
 
-How much is too much? Doctors count the *dose* in millisievert (mSv). It says how much harm radiation can do in a body. In the United States the mean is 6.2 mSv for each person in a year. About half of it comes from medicine [@epadose2026]. After 100 mSv at one time, about 1 person in 100 would get a cancer from it [@epafacts2026]. So a dose is never good for you. It is a price, and you pay it when the picture tells more than it costs.
+How much is too much? Doctors count the *[dose]{.idx}* in millisievert (mSv). It says how much harm radiation can do in a body. In the United States the mean is 6.2 mSv for each person in a year. About half of it comes from medicine [@epadose2026]. After 100 mSv at one time, about 1 person in 100 would get a cancer from it [@epafacts2026]. So a dose is never good for you. It is a price, and you pay it when the picture tells more than it costs.
 
 ## You are radioactive too {#sec:dec-you}
 
