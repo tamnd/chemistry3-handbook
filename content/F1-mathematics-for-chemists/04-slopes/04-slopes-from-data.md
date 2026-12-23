@@ -100,7 +100,7 @@ The end is at $-18.54$ degrees. At 60 minutes the angle is 35.75 degrees, so it 
 | 240 | −0.113 | 30.04° | −0.0037 |
 | 450 | −0.044 | 14.04° | −0.0031 |
 
-The slope falls to less than a quarter. The last column stays nearly the same.
+The slope falls to less than a quarter. The last column stays nearly the same. It was computed before the slopes were rounded, so your last digit may differ by one.
 :::
 
 In each minute about 0.3 percent of the sugar *that is still there* reacts, in the morning and in the evening. By @eq:slo-relative the last column is the slope of a logarithm, and a constant value means an exponential curve. Nobody put the formula in. It came out of the readings. @fig:slo-wilhelmy-relative shows it for all nineteen pairs of neighbours.

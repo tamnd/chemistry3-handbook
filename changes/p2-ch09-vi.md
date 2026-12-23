@@ -1,0 +1,2 @@
+- Added: Chapter 9 of volume P2 in Vietnamese, "Hỗn hợp không chịu thay đổi": the opening, Sections 9.1 to 9.8 with the home lab of the duel, the problems and solutions, the summary, the notes, and the Vietnamese words of its 46 figures.
+- Changed: decimals in the displayed equations of P2 Chapter 9 are written so that each language prints its own decimal sign.

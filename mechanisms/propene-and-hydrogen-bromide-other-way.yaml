@@ -1,0 +1,15 @@
+# The way that is not taken: the proton goes to the middle carbon atom, and the plus sign stays at the end.
+id: propene-and-hydrogen-bromide-other-way
+name: propene and hydrogen bromide, the other way
+states:
+  - smiles: "[CH3:1][CH:2]=[CH2:3].[H:4][Br:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [0, 1.0], 5: [1.0, 1.0]}
+    arrows:
+      - {from: 2-3, to: 2-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[CH3:1][CH:2]([H:4])[CH2+:3].[Br-:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [0, 1.0], 5: [2.3, 0.4]}
+    arrows:
+      - {from: 5, to: 3-5}
+  - smiles: "[CH3:1][CH:2]([H:4])[CH2:3][Br:5]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0.866, -0.5], 4: [0, 1.0], 5: [1.732, 0]}

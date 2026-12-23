@@ -1,0 +1,37 @@
+# O1, chapter 6. A tube with table sugar in water, and the swing of yellow light before and behind it. The still pictures are
+# figs/O1/o1-06-light-turns-in-the-tube.py and figs/O1/o1-06-angle-against-depth.py. The specific rotation of sucrose is 66.5 (20 degrees, yellow light).
+inputs:
+  - key: length
+    label: {en: "Length of the tube (cm)", vi: "Chiều dài ống (cm)"}
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+  - key: sugar
+    label: {en: "Sugar in each millilitre (g/mL)", vi: "Đường trong mỗi mililit (g/mL)"}
+    min: 0
+    max: 0.6
+    step: 0.05
+    start: 0.25
+readout:
+  - key: angle
+    label: {en: "The light is turned by", vi: "Ánh sáng quay đi"}
+    unit: "°"
+    digits: 1
+say:
+  water:
+    en: "Plain water. The light comes out as it went in, in a tube of any length."
+    vi: "Chỉ có nước. Ánh sáng đi ra giống như lúc đi vào, dù ống dài bao nhiêu."
+  turned:
+    en: "Double the length, or double the sugar: the angle doubles both times. What happens if you double the one and halve the other?"
+    vi: "Tăng gấp đôi chiều dài, hoặc gấp đôi lượng đường: cả hai lần góc đều tăng gấp đôi. Nếu tăng gấp đôi cái này và giảm một nửa cái kia thì sao?"
+# By hand with alpha = 66.5 x (length in dm) x (g/mL): 66.5 x 1.0 x 0.25 = 16.625, 66.5 x 2.0 x 0.5 = 66.5, 66.5 x 0.5 x 0.5 = 16.625.
+checks:
+  - in: {length: 10, sugar: 0.25}
+    out: {angle: 16.625, say: turned}
+  - in: {length: 20, sugar: 0.5}
+    out: {angle: 66.5, say: turned}
+  - in: {length: 5, sugar: 0.5}
+    out: {angle: 16.625, say: turned}
+  - in: {length: 15, sugar: 0}
+    out: {angle: 0, say: water}

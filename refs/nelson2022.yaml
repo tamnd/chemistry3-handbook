@@ -1,0 +1,11 @@
+key: nelson2022
+type: report
+authors: [Michael A. Nelson, Brian E. Lang, Jerome Mulloor, Blaza Toman, Masaaki Ishikawa, Yoshiro Kondo]
+title: "Certification of Standard Reference Material 17g: Sucrose Optical Rotation"
+publisher: National Institute of Standards and Technology
+number: NIST Special Publication 260-217
+year: 2022
+doi: 10.6028/NIST.SP.260-217
+url: https://doi.org/10.6028/NIST.SP.260-217
+open: true
+note: Table 12 has the rotation of a solution of 26.016 g of sucrose in 100 mL at 20 °C in a tube of 100 mm, for four wavelengths. The value at 882.60 nm is calculated from the one at 546 nm.

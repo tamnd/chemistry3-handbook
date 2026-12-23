@@ -1,0 +1,48 @@
+# O1, chapter 7. The height of a hill and the temperature give the half-life of a reaction of one molecule, with the rule of P4,
+# chapter 8: k = (kB T/h) exp(-height/RT). The still picture is figs/O1/o1-07-ladder-of-half-lives.py.
+inputs:
+  - key: h
+    label: {en: "Height of the hill", vi: "Độ cao của đồi"}
+    unit: "kJ/mol"
+    min: 40
+    max: 150
+    step: 1
+    start: 80
+  - key: c
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: -80
+    max: 200
+    step: 5
+    start: 25
+readout:
+  - key: log
+    label: {en: "Half-life in seconds, as a power of ten", vi: "Chu kì bán huỷ tính bằng giây, dưới dạng luỹ thừa của mười"}
+    digits: 1
+  - key: ten
+    label: {en: "A hill 10 kJ/mol lower is faster by the factor", vi: "Đồi thấp hơn 10 kJ/mol thì nhanh hơn số lần là"}
+    digits: 0
+say:
+  gone:
+    en: "Too fast to watch: half of it is over in less than a second."
+    vi: "Quá nhanh để theo dõi: một nửa đã phản ứng trong chưa đầy một giây."
+  watch:
+    en: "A person can watch this one, from seconds to a day."
+    vi: "Con người có thể theo dõi phản ứng này, từ vài giây đến một ngày."
+  wait:
+    en: "Here one has to wait for days or years. More heat brings it back into a day."
+    vi: "Ở đây phải chờ nhiều ngày hoặc nhiều năm. Đun nóng hơn sẽ đưa nó về trong vòng một ngày."
+  stays:
+    en: "Nobody will see this one happen. At this temperature the molecule stays as it is."
+    vi: "Không ai thấy được phản ứng này. Ở nhiệt độ này phân tử giữ nguyên như cũ."
+# By hand, with kB T/h = 6.2124e12 /s and RT = 2.47896 kJ/mol at 25 °C: ln 2/6.2124e12 * exp(80/2.47896) = 11.56 s, and its logarithm
+# is 1.063. For 120: 1.063 + 40/(2.47896 * 2.302585) = 8.071. exp(10/2.47896) = 56.5.
+checks:
+  - in: {h: 80, c: 25}
+    out: {log: 1.0629570203, ten: 56.4838385861, say: watch}
+  - in: {h: 120, c: 25}
+    out: {log: 8.07065383339, ten: 56.4838385861, say: wait}
+  - in: {h: 60, c: 25}
+    out: {log: -2.44089138625, ten: 56.4838385861, say: gone}
+  - in: {h: 150, c: 25}
+    out: {log: 13.3264264432, ten: 56.4838385861, say: stays}

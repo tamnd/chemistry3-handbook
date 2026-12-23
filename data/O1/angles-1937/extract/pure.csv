@@ -1,0 +1,13 @@
+page,substance,quantity,value,celsius,how_known
+1198,octan-2-ol,specific rotation,9.9,17,given
+1199,2-bromooctane,specific rotation,33.8,20,calculated by the authors
+1199,2-chlorooctane,specific rotation,38.3,20,calculated by the authors
+1199,2-ethoxyoctane,specific rotation,17.1,20,ether made from pure alcohol
+1204,1-phenylethyl chloride,specific rotation,50.6,20,highest known value
+1204,1-phenylethyl chloride,angle at 10 cm,53.8,20,highest known value
+1204,1-phenylethanol,specific rotation,43.4,20,given
+1204,1-phenylethanol,angle at 10 cm,44.0,20,given
+1204,1-methoxy-1-phenylethane,angle at 10 cm,63.6,20,highest value of the authors
+1204,1-ethoxy-1-phenylethane,angle at 10 cm,74.1,20,value of Kenyon and Phillips
+1204,1-phenylethan-1-amine,specific rotation,39.5,20,given
+1204,1-phenylethan-1-amine,angle at 10 cm,37.6,20,given

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="253.52pt" viewBox="0 0 386.72 253.52">
 <!-- figure f4-13-sixty-drawings from figs/F4/f4-13-sixty-drawings.py, function sixty_drawings; fig:wor-sixty-drawings -->
-<metadata id="m3-figure">{"name": "f4-13-sixty-drawings", "source": "figs/F4/f4-13-sixty-drawings.py", "function": "sixty_drawings", "labels": ["fig:wor-sixty-drawings"], "sha256": "d3203f46ccd3e4fad5693473f91a83692cdd5e96f3e78db29ed844ec3796ff60", "kind": "structure", "alt": "Fifteen panels with skeletal formulas, for the rows 14, 19, 21, 26, 32, 37, 39, 41, 42, 45, 51, 54, 55, 56 and 59. There are small molecules, a square complex of platinum with two Cl on one side and two NH3 on the other, rings with side groups, wedges at the centres, two sugars and one long chain with double bonds."}</metadata>
+<metadata id="m3-figure">{"name": "f4-13-sixty-drawings", "source": "figs/F4/f4-13-sixty-drawings.py", "function": "sixty_drawings", "labels": ["fig:wor-sixty-drawings"], "sha256": "301b3784e24f0fb62b5891a9570abb4fc0b789b6bed8830ea4a55abd48764914", "kind": "structure", "alt": "Fifteen panels with skeletal formulas, for the rows 14, 19, 21, 26, 32, 37, 39, 41, 42, 45, 51, 54, 55, 56 and 59. There are small molecules, a square complex of platinum with two Cl on one side and two NH3 on the other, rings with side groups, wedges at the centres, two sugars and one long chain with double bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

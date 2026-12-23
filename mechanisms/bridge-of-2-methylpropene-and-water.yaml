@@ -1,0 +1,17 @@
+# Water opens the bridge at the carbon atom with two groups, from the side away from bromine. A second molecule of water takes the
+# proton that is left over.
+id: bridge-of-2-methylpropene-and-water
+name: the bridged ion of 2-methylpropene and bromine, and water
+states:
+  - smiles: "[CH3:1][C:2]1([CH3:3])[CH2:4][Br+:5]1.[H:6][O:7][H:8].[H:9][O:10][H:11]"
+    xy: {1: [-1.45, 0.2], 2: [-0.5, 0], 3: [-1.1, -0.85], 4: [0.55, 0], 5: [0.1, 0.95], 6: [-0.8, -2.5], 7: [0.0, -1.9], 8: [0.8, -2.5], 9: [1.7, -1.6], 10: [2.4, -0.9], 11: [3.1, -1.6]}
+    arrows:
+      - {from: 7, to: 2-7}
+      - {from: 2-5, to: 5}
+  - smiles: "[CH3:1][C:2]([O+:7]([H:6])[H:8])([CH3:3])[CH2:4][Br:5].[H:9][O:10][H:11]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0, 1], 4: [0.95, 0.3], 5: [1.5, 1.166], 7: [0, -1.1], 6: [-0.8, -1.7], 8: [0.95, -1.4], 9: [2.1, -2.35], 10: [2.6, -1.5], 11: [3.6, -1.5]}
+    arrows:
+      - {from: 10, to: 8-10}
+      - {from: 7-8, to: 7}
+  - smiles: "[CH3:1][C:2]([O:7][H:6])([CH3:3])[CH2:4][Br:5].[H:8][O+:10]([H:9])[H:11]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0, 1], 4: [0.95, 0.3], 5: [1.5, 1.166], 7: [0, -1], 6: [-0.8, -1.6], 8: [1.7, -1.2], 10: [2.7, -1.2], 9: [3.2, -0.334], 11: [3.2, -2.066]}

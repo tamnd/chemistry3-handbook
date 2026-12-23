@@ -1,0 +1,11 @@
+title: "Hỗn hợp không chịu thay đổi"
+budget: 52
+concepts: [buffer-solution, buffer-capacity]
+figures: [p2-09-opening, p2-09-before-after, p2-09-partners-in-a-box, p2-09-four-liquids, p2-09-three-views-buffer, p2-09-make-a-buffer, p2-09-left-over, p2-09-three-beakers, p2-09-ratio-line, p2-09-pick-a-partner, p2-09-ratio-fails, p2-09-five-millimoles, p2-09-duel-curves, p2-09-capacity-as-slope, p2-09-capacity-curve, p2-09-plan-strength, p2-09-one-step-down, p2-09-titration-weak, p2-09-two-drops, p2-09-half-way, p2-09-strong-weak-dyes, p2-09-many-protons, p2-09-two-days, p2-09-blood-open, p2-09-pressure-to-gas, p2-09-blood-ratios, p2-09-blood-map, p2-09-blood-closed-open, p2-09-lid-and-door, p2-09-phosphate-pk2, p2-09-ion-cloud, p2-09-phosphate-crowd, p2-09-count-the-crowd, p2-09-recipe-test, p2-09-lab-setup, p2-09-lab-drops, p2-09-citrate-protons, p2-09-misconception-steps, p2-09-misconception-any-pair, p2-09-same-protons, p2-09-summary-two-knobs, p2-09-problem-match, p2-09-problem-powder, p2-09-problem-lakes, p2-09-solution-box, p2-09-solution-wide-buffer]
+sims: [titrate, blood]
+data: [phosphate-buffers-nbs]
+sources: [nielsen2022, iupac2026, bates1949, bates1943, pubchem2026, hlaoperm2021, tucker2025, rocktaeschel2003, grocott2009, orgill2008, henderson1908, vanslyke1922, atkins2016, britton1931, bower1961, poisoncontrol2026, poisoncontrolbattery2026]
+source: content/P2-general-chemistry-reactions-and-energy/09-the-mixture-that-refuses-to-change/chapter.yaml
+source_hash: cef6c75a
+translator: agent:vi-2026-12
+reviewed_by: ""
