@@ -6,10 +6,10 @@ title: The kit and the safety rules
 
 ## What to buy, and what is there
 
-@fig:s14-kit-matrix shows which thing belongs to the home lab of which chapter. The lab of Chapter 7 needs only paper, a pencil and scissors. If you have a kitchen, clay, coins, sticky tape and a magnet from the door of a fridge, you can begin with the labs of Chapters 1, 4, 7 and 8.
+@fig:s14-kit-matrix shows which thing belongs to the home lab of which chapter. The lab of Chapter 7 needs only paper, a pencil and scissors. If you have a kitchen, clay, toothpicks, coins, paper clips, sticky tape and a magnet from the door of a fridge, you can begin with the labs of Chapters 1, 4, 7 and 8.
 
 ::: figure fig:s14-kit-matrix {fig=s14-00-kit width=1}
-What the home labs need. The numbers on top are the chapters, and a large dot says that the lab of this chapter uses the thing. The column on the right is the amount for the whole book. Cups, spoons, water and paper are not in the list.
+What the home labs need. The numbers on top are the chapters, and a large dot says that the lab of this chapter uses the thing. The column on the right is the amount for the whole book. Cups, spoons, water, paper and sticky tape are not in the list. The labs of Chapters 2, 3, 5, 11 and 12 use tape.
 :::
 
 Safety glasses for two, Epsom salt and rubbing alcohol cost about 15 US dollars. A thermometer with a metal tip costs about 15. The film, the LED, the resistor, the cells and their holder cost about 20, and the magnet, the clay, the toothpicks and the balloons about 10. These are our estimates, and prices differ from place to place. All together it is about 60 dollars, and a class can share the thermometer and the film.

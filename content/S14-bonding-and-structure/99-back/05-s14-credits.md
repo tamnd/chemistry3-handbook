@@ -45,7 +45,7 @@ You can compute with all of them. Each set stands in the folder `data` with its 
 | `P1/dipoles-1967` | dipole moments [@nelson1967] |
 | `P1/rossini-1952` | boiling points and heats [@rossini1952] |
 | `S14/eight-salts` | the unit cells of eight salts [@swanson1953; @swanson1953a; @swanson1955] and their melting points [@robie1995; @schneider1963] |
-| `S14/twenty-metals` | melting points and densities [@robie1995], heat [@narayana2024] and current [@wikipediaresistivity2026] |
+| `S14/twenty-metals` | melting points [@robie1995; @narayana2024], densities [@robie1995], heat [@ho1972] and current [@wikipediaresistivity2026] |
 | `S14/thirty-substances` | melting and boiling points for Chapter 12, most of them from [@pubchem2026] |
 | `F1/cod-1538173-ice` | where the atoms of ice are [@goto1990] |
 | `F3/nist-water-density` | the density of water near 4 °C [@nistfluid2026] |

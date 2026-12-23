@@ -5,7 +5,7 @@ title: Preface
 You breathe out a gas, and it is gone. You knock on a wall of sandstone, and your hand hurts. The formulas of the two substances look like sisters: $\ce{CO2}$ and $\ce{SiO2}$. Carbon and silicon even stand in one column of the periodic table. Why is one of them a gas and the other a stone?
 
 ::: figure fig:s14-gas-and-wall {fig=s14-00-gas-and-wall width=1}
-Two formulas and what they stand for. On the left are eight molecules, and nearly nothing holds them together. On the right is a piece of one net that goes on to the end of the grain. Between two silicon atoms there is always one oxygen atom. The net of quartz is not flat like this drawing.
+Two formulas and what they stand for. On the left are eight molecules, and nearly nothing holds them together. On the right is a piece of one net that goes on to the end of the grain. Between two silicon atoms there is always one oxygen atom. The net of quartz is not flat like this drawing: each silicon atom has a fourth oxygen atom, which is left out here.
 :::
 
 The formula does not tell you. @fig:s14-gas-and-wall does: it shows what holds what. A molecule of carbon dioxide is held together strongly inside, and weakly to the next one. In quartz the strong hold never ends. So the question of this book is short. *What holds the particles together, and what has to let go?*

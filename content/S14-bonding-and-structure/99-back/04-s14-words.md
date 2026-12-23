@@ -9,7 +9,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | core | an atom without its outer electrons | @sec:met-clouds-run-together | |
-| outer electrons | the electrons of the last shell, which make the bonds; other books say *valence electrons* | @sec:tie-first-guess | electron hoá trị |
+| outer electrons | the electrons of the last shell, which make the bonds; other books say *valence electrons* | @sec:giv-valence | electron hoá trị |
 | bond length | the distance between two nuclei where the energy is lowest | @sec:tie-two-numbers | độ dài liên kết |
 | bond energy, price | the energy that you put in to part two joined atoms | @sec:tie-two-numbers | năng lượng liên kết |
 | ionic bond | ions pull on all their neighbours of the other sign | @sec:giv-the-pull-pays | liên kết ion |
@@ -26,14 +26,14 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | sigma bond, σ | the first pair, on the line between the two nuclei | @sec:shr-two-kinds-of-pairs | liên kết sigma |
 | pi bond, π | the second or third pair, beside that line | @sec:shr-two-kinds-of-pairs | liên kết pi |
 | dative bond | a shared pair that came from one of the two atoms | @sec:both-from-one | liên kết cho nhận |
-| radical | a particle with an electron that has no partner | @sec:shr-odd-number | |
+| radical | a particle with an electron that has no partner | @sec:shr-odd-number | gốc tự do |
 
 ## The molecule and its ends {#sec:s14-words-molecules}
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | electronegativity | a number for how strongly an atom pulls on shared electrons | @sec:a-number-for-the-pull | độ âm điện |
-| polar bond | a shared pair that is nearer to one of its two atoms | @sec:une-a-little-plus | liên kết cộng hoá trị phân cực |
+| polar bond | a shared pair that is nearer to one of its two atoms | @sec:a-pair-that-leans | liên kết cộng hoá trị phân cực |
 | dipole moment | a number for how strongly a particle has two ends | @sec:une-how-much-has-moved | moment lưỡng cực |
 | polar molecule | plus and minus have their middles at two different places | @sec:une-arrows | phân tử phân cực |
 | electron group | one lone pair, or all pairs of one bond together | @sec:shp-count-groups | |
