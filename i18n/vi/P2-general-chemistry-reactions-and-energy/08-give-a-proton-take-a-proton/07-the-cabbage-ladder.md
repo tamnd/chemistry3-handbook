@@ -1,7 +1,7 @@
 ---
 title: Thang bắp cải
 source: content/P2-general-chemistry-reactions-and-energy/08-give-a-proton-take-a-proton/07-the-cabbage-ladder.md
-source_hash: bf4ba179
+source_hash: 3ff0157c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

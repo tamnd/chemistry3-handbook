@@ -1,0 +1,7 @@
+"$time$": "$\\text{thời gian}$"
+"$amount, mol$": "$\\text{lượng chất, mol}$"
+"C: 0.264 mol": "C: 0,264 mol"
+"B: 0.368 mol": "B: 0,368 mol"
+"A: 0.368 mol": "A: 0,368 mol"
+"at time 1:": "ở thời điểm 1:"
+"A graph of the amount against time with three layers that always fill the height of 1 mol. The layer of A shrinks from all to almost nothing. The layer of B grows and shrinks again. The layer of C grows to almost all. At time 1 a line marks 0.368, 0.368 and 0.264.": "Đồ thị lượng chất theo thời gian có ba lớp, lúc nào cũng lấp đầy độ cao 1 mol. Lớp A co lại từ toàn bộ đến gần như không còn gì. Lớp B lớn lên rồi co lại. Lớp C lớn lên đến gần như toàn bộ. Ở thời điểm 1 có một đường đánh dấu 0,368; 0,368 và 0,264."

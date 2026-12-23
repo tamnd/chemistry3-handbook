@@ -17,7 +17,7 @@ Each constant that ends in `_1e5` is the printed number, which is 100,000 times 
 - `extract/strong-base-55.csv`: page 2107. Bromides with sodium ethoxide in ethanol at 55 °C. "small" and "~100" are the words and signs of the paper.
 - `extract/primary.csv`: page 2104. The constant of E2 for six primary bromides with ethoxide in ethanol at 55 °C.
 - `extract/temperature.csv` and `extract/arrhenius.csv`: Tables II and I, page 2050. The share of alkene from the reaction with a base at several temperatures, and the constants of the Arrhenius equation of both ways, in kcal/mol.
-- `extract/no-base.csv`: page 2109. The share of alkene in the solvent by itself.
+- `extract/no-base.csv`: pages 2108 and 2109. The share of alkene in the solvent by itself, from bromides, chlorides and the ions of sulfur with the same carbon group.
 - `extract/menthyl.csv`: page 2118. The two alkenes from menthyl and from neomenthyl chloride. The paper quotes them from W. Hückel, W. Tappe and G. Legutke and prints them as about 75, 25, 70 and 30 %.
 
 ## Two typings

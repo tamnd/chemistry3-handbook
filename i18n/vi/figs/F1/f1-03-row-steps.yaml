@@ -1,0 +1,7 @@
+"(a) the start": "(a) lúc đầu"
+"(b) row 1 divided by 3": "(b) hàng 1 chia cho 3"
+"(c) row 2 minus 8 times row 1": "(c) hàng 2 trừ 8 lần hàng 1"
+"(d) rows 2 and 3 change places": "(d) đổi chỗ hàng 2 và hàng 3"
+"(e) rows 2 and 3 divided": "(e) chia hàng 2 và hàng 3"
+"(f) clean the third column": "(f) dọn cột thứ ba"
+"Six tables of three rows and four columns. The start is 3 0 1 0, 8 0 0 2, 0 2 2 1. The end is 1 0 0 1/4, 0 1 0 5/4, 0 0 1 -3/4: each of the first three columns has a single 1. The rows that a step changes are marked.": "Sáu cái bảng ba hàng bốn cột. Lúc đầu là 3 0 1 0, 8 0 0 2, 0 2 2 1. Cuối cùng là 1 0 0 1/4, 0 1 0 5/4, 0 0 1 -3/4: mỗi cột trong ba cột đầu chỉ có một số 1. Các hàng mà một bước làm thay đổi được đánh dấu."
