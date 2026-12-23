@@ -68,5 +68,5 @@ Look at the spoon and the bowl in @fig:flo-bowl-floats-spoon-sinks. What is the 
 :::
 
 ::: exercise exr:flo-your-question {level=2 kind=context}
-What do you want to know about floating? Make a question for grandfather.
+What do you want to know about floating? Make a question for Grandfather.
 :::

@@ -1,0 +1,45 @@
+# P4, chapter 12. The test for the way and the act: one over k is a straight line in the viscosity. It starts at one over the constant of
+# the act, and its slope is the way. 25 °C, two balls of one size. The still picture is figs/P4/p4-12-viscosity-test.py.
+inputs:
+  - key: act
+    label: {en: "Constant of the act in L/(mol s), as a power of ten", vi: "Hằng số của bước phản ứng theo L/(mol s), viết dưới dạng số mũ của mười"}
+    min: 8
+    max: 11
+    step: 0.1
+    start: 9
+  - key: eta
+    label: {en: "Viscosity <var>η</var>", vi: "Độ nhớt <var>η</var>"}
+    unit: "mPa s"
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 0.9
+readout:
+  - key: k
+    label: {en: "Whole constant <var>k</var>, in billions", vi: "Hằng số chung <var>k</var>, tính theo tỉ"}
+    unit: "L/(mol s)"
+    digits: 2
+  - key: share
+    label: {en: "Share of the way in the resistance", vi: "Phần của quãng đường trong toàn bộ sự cản trở"}
+    unit: "%"
+    digits: 0
+say:
+  act:
+    en: "The act makes up nearly the whole height. Make the liquid thicker, and little happens."
+    vi: "Bước phản ứng chiếm gần hết chiều cao. Làm chất lỏng đặc hơn cũng hầu như không đổi gì."
+  both:
+    en: "Both count. A thicker liquid makes the reaction slower, but not in proportion."
+    vi: "Cả hai đều quan trọng. Chất lỏng đặc hơn làm phản ứng chậm đi, nhưng không theo tỉ lệ."
+  way:
+    en: "The way makes up nearly the whole height. Twice the viscosity gives about half the constant."
+    vi: "Quãng đường chiếm gần hết chiều cao. Độ nhớt gấp đôi thì hằng số còn khoảng một nửa."
+# From the functions of the figure programs in Python (figs/P4/_p4_12.py).
+checks:
+  - in: {act: 9, eta: 0.9}
+    out: {k: 0.8801685960559033, share: 11.983140394409675, say: act}
+  - in: {act: 11, eta: 0.9}
+    out: {k: 6.8424741775875315, share: 93.15752582241247, say: way}
+  - in: {act: 10, eta: 5}
+    out: {k: 1.167724361637405, share: 88.32275638362596, say: way}
+  - in: {act: 8, eta: 5}
+    out: {k: 0.09296819720244387, share: 7.03180279755613, say: act}

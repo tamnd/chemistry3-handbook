@@ -7,3 +7,5 @@ url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ecea1ab-66c8-4eb0
 accessed: 2026-12-22
 open: true
 note: The text of the label is of March 2017. An adult drinks 150 to 750 mL, which hold 87 to 435 g of barium sulfate, and only an amount without any effect is absorbed. It must not be given when the wall of the gut may have a hole.
+uses:
+  I1/06: The dose of barium sulfate before an X-ray, and when doctors do not use it.
