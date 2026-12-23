@@ -38,7 +38,9 @@ title: Solutions
 
 ::: answer exr:cla-in-order
 a) For example: Aqua, Helianthus Annuus Seed Oil, Glycerin, Urea, Cetearyl Alcohol, Glyceryl Stearate, Phenoxyethanol, Panthenol, Parfum, Linalool.
+
 b) The first six are fixed, and the last four may change places.
+
 c) 24.
 :::
 
@@ -60,7 +62,9 @@ A has a range in place of a list in falling order, and this is how a cleaner nam
 
 ::: answer exr:cla-sixth-of-ten
 a) From nearly 0 to 8 percent.
+
 b) 84 percent.
+
 c) 28.5 percent.
 :::
 
@@ -82,7 +86,9 @@ A: the mass of olive oil in 100 g of soap. (Ask how it was counted, because the 
 
 ::: answer exr:cla-three-signal-words
 a) The descaler.
+
 b) Hazard signs belong to the law for cleaners. A hand soap is a cosmetic.
+
 c) All three.
 :::
 
@@ -106,7 +112,9 @@ The square of tap water has 100 blue fields (its salts would not fill one of the
 
 ::: answer exr:cla-forty-five-of-fifty
 a) 90 percent, and 14 points to each side.
+
 b) The upper end, 104 percent.
+
 c) 400 people.
 :::
 
@@ -132,7 +140,9 @@ c) For example: "50 people washed with it for four weeks. Two had red skin. With
 
 ::: answer exr:cla-cut-axis
 a) 3.5 times.
+
 b) 1.06 times.
+
 c) 10 points. There is no winner.
 :::
 
@@ -160,7 +170,9 @@ A drain cleaner in a locked cupboard is a thing that can do much and is not like
 
 ::: answer exr:cla-perfume-year
 a) About 2.9 g.
+
 b) About 146 kg.
+
 c) At most 29 g in a year.
 :::
 
@@ -187,7 +199,9 @@ Suppose that the tenth name were more than 10 percent. What would you know about
 :::
 
 ::: answer exr:cla-tenth-name
+
 b) At most $100/n$ percent.
+
 c) Weaker after the line; it can be wrong from place 101 on.
 :::
 
@@ -205,7 +219,9 @@ Add the numbers over the bars. For d) ask how many more heads than half you need
 
 ::: answer exr:cla-hundred-tests
 a) In 14 tests.
+
 b) In 15 tests.
+
 c) "15 of 20 users say: smoother."
 :::
 

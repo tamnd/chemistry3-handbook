@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e1-11-problem-four-spectra from figs/E1/e1-11-problem-four-spectra.py, function four; fig:led-problem-four-spectra -->
-<metadata id="m3-figure">{"name": "e1-11-problem-four-spectra", "source": "figs/E1/e1-11-problem-four-spectra.py", "function": "four", "labels": ["fig:led-problem-four-spectra"], "sha256": "1b10b9b1327f403f5dffbdd2f82000f192f8ddaffc2a0dab00a38b1cedd342d3", "kind": "spectrum", "alt": "Four curves of light from 400 to 700 nanometres. A climbs from blue to red without a break. B has a high narrow peak at 450 and a low broad hill. C is one narrow peak near 635. D has a low narrow peak at 450 and a high broad hill with its top near 600."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-problem-four-spectra", "source": "figs/E1/e1-11-problem-four-spectra.py", "function": "four", "labels": ["fig:led-problem-four-spectra"], "sha256": "db53f5eada9f14c93e5698ab175404d8f6076f90b50b3bcee08aac69f44e9425", "kind": "spectrum", "alt": "Four curves of light from 400 to 700 nanometres. A climbs from blue to red without a break. B has a high narrow peak at 450 and a low broad hill. C is one narrow peak near 635. D has a low narrow peak at 450 and a high broad hill with its top near 600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

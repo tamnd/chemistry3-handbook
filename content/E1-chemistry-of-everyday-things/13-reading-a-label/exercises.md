@@ -10,7 +10,9 @@ One star is a first step. Two stars need two ideas, or a graph. Three stars can 
 A maker has weighed these things into 100 g of a cream, in this order: Panthenol 0.5 g, Aqua 71.28 g, Helianthus Annuus Seed Oil 9 g, Parfum 0.3 g, Glycerin 6 g, Phenoxyethanol 0.9 g, Urea 5 g, Linalool 0.02 g, Cetearyl Alcohol 4.5 g, Glyceryl Stearate 2.5 g.
 
 a) Write a list for the pack that follows the law of the European Union.
+
 b) Which names have a fixed place, and which may change places?
+
 c) How many different lists would the law allow?
 :::
 
@@ -26,7 +28,9 @@ For @exr:cla-three-lists.
 A foot cream has ten names in its list and no colour. The front says "with 8 % urea", and urea stands in the third place. Phenoxyethanol stands in the eighth.
 
 a) How much can the sixth name be, at least and at most?
+
 b) How much can the first name be at most?
+
 c) And how much at least?
 :::
 
@@ -42,7 +46,9 @@ For @exr:cla-four-claims.
 A bathroom has three bottles. The descaler has the sign with the hand and the metal and the word "Danger". The window cleaner has the exclamation mark and the word "Warning". The liquid hand soap has neither.
 
 a) Which one can do the most?
+
 b) A guest says: "The soap has no sign, so nothing can happen with it." What has the guest mixed up?
+
 c) Which of the three stay out of reach of a small child?
 :::
 
@@ -64,7 +70,9 @@ A lotion is "98 percent natural", and 88 percent of it is water. Draw it as a sq
 A maker of toothpaste prints the graph of @fig:cla-exr-cut-axis. For each of the four products 100 people were asked.
 
 a) How many times as high as the bar of A is the bar "ours"?
+
 b) Draw the four bars again on an axis from 0 to 100. How many times as high is it now? What do the numbers say?
+
 c) By the rule of thumb, how far can each number be off? What do you say about the winner?
 :::
 
@@ -80,7 +88,9 @@ Two cans of the same hair spray, both with the sign of the flame. Can A stands b
 A shower gel has 0.1 percent of one scent in it. A person uses 8 g of the gel each day.
 
 a) How many grams of the scent go down the drain in a year?
+
 b) How many kilograms is this for a town of 50 000 people who all do the same?
+
 c) The number 0.1 percent does not stand on the pack. The scent stands after phenoxyethanol. What could you say if you had only the list?
 :::
 
@@ -91,8 +101,12 @@ How many *different* names stand on all the packs of your bathroom together? Gue
 ## An evening each
 
 ::: exercise exr:cla-tenth-name {level=3 kind=derivation}
+The order of a list sets a ceiling for each place.
+
 a) Show that the tenth name of a list cannot be more than 10 percent of the product, whatever the product is.
+
 b) What is the rule for the name in the place $n$?
+
 c) From which place on is your rule weaker than the one about the line at 1 percent, and from which place on can it even be wrong?
 :::
 
@@ -100,8 +114,11 @@ c) From which place on is your rule weaker than the one about the line at 1 perc
 A computer has tested a cream that does nothing on twenty people, a hundred times (@fig:cla-exr-hundred).
 
 a) In how many of the tests did 13 or more people say "smoother"? Compare this with the 13 percent of the text.
+
 b) In how many did 7 or fewer say so? Why do you never read about these?
+
 c) Which sentence could a maker print who has done all hundred tests?
+
 d) With 100 people in each test, 65 percent or more would come from nothing in about 2 of 1000 tests. Explain in words why this is so much less.
 :::
 

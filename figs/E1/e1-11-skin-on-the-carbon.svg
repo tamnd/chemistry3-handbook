@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-11-skin-on-the-carbon from figs/E1/e1-11-skin-on-the-carbon.py, function skin; fig:led-skin-on-the-carbon -->
-<metadata id="m3-figure">{"name": "e1-11-skin-on-the-carbon", "source": "figs/E1/e1-11-skin-on-the-carbon.py", "function": "skin", "labels": ["fig:led-skin-on-the-carbon"], "sha256": "6a8af5625e7a4e9d720e0cc08013e179191780d8ece04773fb56272709c6837f", "kind": "particles", "alt": "Two pictures of the edge of the carbon side. New cell: a thin brown skin with one lithium ion caught in it, seven ions in the carbon and one that crosses. Old cell: a thick skin with four ions caught in it, only four in the carbon, and one that crosses."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-skin-on-the-carbon", "source": "figs/E1/e1-11-skin-on-the-carbon.py", "function": "skin", "labels": ["fig:led-skin-on-the-carbon"], "sha256": "41a85d8d9bccc9bcfac81abdf34ab89143edb611c2fffa32d0610b51736b314d", "kind": "particles", "alt": "Two pictures of the edge of the carbon side. New cell: a thin brown skin with one lithium ion caught in it, seven ions in the carbon and one that crosses. Old cell: a thick skin with four ions caught in it, only four in the carbon, and one that crosses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

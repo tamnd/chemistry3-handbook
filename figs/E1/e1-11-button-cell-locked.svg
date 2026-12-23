@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-11-button-cell-locked from figs/E1/e1-11-button-cell-locked.py, function button; fig:led-button-cell-locked -->
-<metadata id="m3-figure">{"name": "e1-11-button-cell-locked", "source": "figs/E1/e1-11-button-cell-locked.py", "function": "button", "labels": ["fig:led-button-cell-locked"], "sha256": "07d8f1c3fcb6656eef7ee12ee27576e3aa63596443be573df325aa4d840bcd11", "kind": "drawing", "alt": "Four pictures of a round battery. Loose in an open drawer: red cross. A remote control whose lid opens without a screw: red cross. A remote control whose lid has a screw: green tick. A closed jar on a high shelf: green tick."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-button-cell-locked", "source": "figs/E1/e1-11-button-cell-locked.py", "function": "button", "labels": ["fig:led-button-cell-locked"], "sha256": "f23254f78795f2f82c7f43eeffc112f94129d9b74dc5546e1b7bc419ebe715ef", "kind": "drawing", "alt": "Four pictures of a round battery. Loose in an open drawer: red cross. A remote control whose lid opens without a screw: red cross. A remote control whose lid has a screw: green tick. A closed jar on a high shelf: green tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

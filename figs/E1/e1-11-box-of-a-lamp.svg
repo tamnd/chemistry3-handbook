@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-11-box-of-a-lamp from figs/E1/e1-11-box-of-a-lamp.py, function label; fig:led-box-of-a-lamp -->
-<metadata id="m3-figure">{"name": "e1-11-box-of-a-lamp", "source": "figs/E1/e1-11-box-of-a-lamp.py", "function": "label", "labels": ["fig:led-box-of-a-lamp"], "sha256": "ad807f338ebb1cc76fcab16c680e715e5059a2751aa21b352685f45c9604e7d3", "kind": "drawing", "alt": "A box with the word example and a drawing of a lamp. On its side are four numbers: 1100 lm, 9 W, 2700 K and 15,000 h. A line goes from each to its meaning: how bright, energy in each second, tint, how long it should last."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-box-of-a-lamp", "source": "figs/E1/e1-11-box-of-a-lamp.py", "function": "label", "labels": ["fig:led-box-of-a-lamp"], "sha256": "8441aff544293c8cfb32c61e208e47d9600ce83b8457ec6ab2726d960ad2b45d", "kind": "drawing", "alt": "A box with the word example and a drawing of a lamp. On its side are four numbers: 1100 lm, 9 W, 2700 K and 15,000 h. A line goes from each to its meaning: how bright, energy in each second, tint, how long it should last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

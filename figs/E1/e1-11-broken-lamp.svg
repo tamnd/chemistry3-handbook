@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure e1-11-broken-lamp from figs/E1/e1-11-broken-lamp.py, function broken; fig:led-broken-lamp -->
-<metadata id="m3-figure">{"name": "e1-11-broken-lamp", "source": "figs/E1/e1-11-broken-lamp.py", "function": "broken", "labels": ["fig:led-broken-lamp"], "sha256": "e854a06f6fc5b76c1b456707ed7cc1b11e5a07c78e06120621702dad6d8a027e", "kind": "story", "alt": "Four pictures in order. 1: a person goes out of a door. 2: an open window. 3: a clock that shows 15 minutes. 4: a sheet of stiff paper pushes pieces of glass, beside a jar with a lid."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-broken-lamp", "source": "figs/E1/e1-11-broken-lamp.py", "function": "broken", "labels": ["fig:led-broken-lamp"], "sha256": "f0e495a0f5ea2ced8ad702d0eea7635bb87156259c8326946a25bb7a9fc5d804", "kind": "story", "alt": "Four pictures in order. 1: a person goes out of a door. 2: an open window. 3: a clock that shows 15 minutes. 4: a sheet of stiff paper pushes pieces of glass, beside a jar with a lid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
