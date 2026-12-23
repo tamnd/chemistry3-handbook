@@ -1398,6 +1398,51 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: unit test
+    vi: bài kiểm thử đơn vị
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: set of tests
+    vi: bộ kiểm thử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: test file
+    vi: tệp kiểm thử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wanted answer
+    vi: đáp án mong muốn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: edge (of the allowed input)
+    vi: biên
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: to plant a mistake
+    vi: cài lỗi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surviving mistake
+    vi: lỗi sống sót
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: rounding error
+    vi: sai số làm tròn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: spreadsheet
+    vi: bảng tính
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
