@@ -1,0 +1,52 @@
+# E1, chapter 11. Eight drawn ions stand for all the lithium that moves in the battery of ex:led-phone (4 Ah). The still
+# picture is figs/E1/e1-11-commuting-ions.py. Grams: 4 x 3600 / 96485.33212 mol of electrons, times 6.94 g for each mol.
+inputs:
+  - key: n
+    label: {en: "Ions on the oxide side", vi: "Số ion ở phía oxide"}
+    min: 0
+    max: 8
+    step: 1
+    start: 2
+  - key: d
+    label: {en: "0: the phone is in use, 1: it is on the charger", vi: "0: máy đang dùng, 1: máy đang sạc"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: percent
+    label: {en: "The phone shows", vi: "Máy báo"}
+    unit: "%"
+    digits: 0
+  - key: grams
+    label: {en: "Lithium on the carbon side that can move", vi: "Lithium có thể di chuyển ở phía carbon"}
+    unit: "g"
+    digits: 2
+say:
+  full:
+    en: "Full. All eight ions sit in the carbon. Move one to the oxide, and one electron goes through the phone."
+    vi: "Pin đầy. Cả tám ion nằm trong carbon. Cho một ion sang phía oxide thì có một electron đi qua máy."
+  use:
+    en: "In use. An ion goes through the liquid, and an electron goes through the phone. The two arrive together."
+    vi: "Đang dùng. Một ion đi qua chất lỏng, một electron đi qua máy. Cả hai đến nơi cùng lúc."
+  empty:
+    en: "Empty. No ion and no electron is lost. All of them are on the side with less energy."
+    vi: "Hết pin. Không mất ion hay electron nào. Tất cả đang ở phía có năng lượng thấp hơn."
+  charge:
+    en: "On the charger. It pushes the electrons back through the wire, and the ions follow through the liquid."
+    vi: "Đang sạc. Bộ sạc đẩy electron trở lại qua dây, và ion đi theo qua chất lỏng."
+  filled:
+    en: "Charged. The ions are back in the carbon, and the charger has nothing more to push."
+    vi: "Đã sạc xong. Các ion đã về lại carbon, bộ sạc không còn gì để đẩy."
+# By hand: 4 x 3600 / 96485.33212 = 0.149245 mol; times 6.94 = 1.035764 g; six of eight parts are 0.776823 g.
+checks:
+  - in: {n: 0, d: 0}
+    out: {left: 8, percent: 100, grams: 1.0357636524037495, say: full}
+  - in: {n: 2, d: 0}
+    out: {left: 6, right: 2, percent: 75, grams: 0.776822739302812, say: use}
+  - in: {n: 8, d: 0}
+    out: {left: 0, percent: 0, grams: 0, say: empty}
+  - in: {n: 8, d: 1}
+    out: {percent: 0, say: charge}
+  - in: {n: 0, d: 1}
+    out: {percent: 100, say: filled}

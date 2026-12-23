@@ -42,7 +42,7 @@ On such a screen black is never fully black, since the lamp behind it is on. You
 
 The newer way has no lamp behind it. Each point is a small lamp itself (@fig:led-points-that-glow). It is a thin layer of carbon compounds between two electrodes, and it shines when a voltage lies on it. The Nobel Prize in Chemistry of 2000 was for plastics that carry a current, and its papers already foresaw flat screens from such layers [@nobelchemistry2000]. A black point is off and takes no energy. So on such a phone a dark page can save a little of your battery.
 
-::: figure fig:led-points-that-glow {fig=e1-11-points-that-glow width=1}
+::: figure fig:led-points-that-glow {fig=e1-11-points-that-glow width=1 interactive=three-points}
 The same four places of a picture on the two kinds of screen. Left: a lamp behind, gates in front. Right: each point makes its own light, and a black point is off.
 :::
 
