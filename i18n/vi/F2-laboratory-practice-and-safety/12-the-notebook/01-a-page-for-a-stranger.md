@@ -117,7 +117,7 @@ Sáu từ mà mỗi người đọc hiểu một cách. Cột bên phải cho th
 
 Hãy nhìn cột bên phải. Không dụng cụ nào trong đó là đặc biệt: cái ca, đồng hồ, thước kẻ, nhiệt kế, cái cân. Đằng nào chúng cũng ở trên bàn rồi.
 
-"Cho đến khi khô" là mẹo hay nhất trong sáu từ. Bạn không nhìn thấy chút nước cuối cùng trong một đống muối. Nhưng nước có khối lượng. Nếu thứ Năm và thứ Sáu cái đĩa nặng như nhau, thì giữa hai hôm ấy không có gì đo được đã rời khỏi nó. Người làm hoá học gọi đó là *khô đến khối lượng không đổi*, và cách ấy biến một cảm giác thành hai con số.
+"Cho khô" là mẹo hay nhất trong sáu từ. Bạn không nhìn thấy chút nước cuối cùng trong một đống muối. Nhưng nước có khối lượng. Nếu thứ Năm và thứ Sáu cái đĩa nặng như nhau, thì giữa hai hôm ấy không có gì đo được đã rời khỏi nó. Người làm hoá học gọi đó là *khô đến khối lượng không đổi*, và cách ấy biến một cảm giác thành hai con số.
 
 Đôi khi không có dụng cụ, chẳng hạn cho một mùi, một màu hay một tiếng động. Khi đó hãy so với thứ mà ai cũng biết: "vàng như trà loãng" thì tốt hơn "hơi vàng".
 
