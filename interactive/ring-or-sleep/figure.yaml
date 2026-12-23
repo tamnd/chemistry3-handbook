@@ -1,0 +1,50 @@
+# A1, chapter 14. The mean number of days until a control chart rings: 1/P, where P is the part of the bell outside the two limits. The grey line
+# is a method without a fault, and the red one is the same method after a shift. One result a day, independent of each other. The still picture is
+# figs/A1/a1-14-ring-or-sleep.py.
+inputs:
+  - key: limit
+    label: {en: "Limits at", vi: "Giới hạn ở"}
+    unit: "s"
+    min: 1.5
+    max: 4
+    step: 0.1
+    start: 3
+  - key: shift
+    label: {en: "Shift of the method", vi: "Phương pháp bị lệch"}
+    unit: "s"
+    min: 0
+    max: 3
+    step: 0.25
+    start: 1
+readout:
+  - key: rest
+    label: {en: "Days until a false alarm", vi: "Số ngày đến một báo động giả"}
+    unit: ""
+    digits: 0
+  - key: fault
+    label: {en: "Days until the shift is seen", vi: "Số ngày đến khi thấy sai lệch"}
+    unit: ""
+    digits: 1
+say:
+  same:
+    en: "There is no shift. Each alarm is a false one."
+    vi: "Không có sai lệch nào. Mọi báo động đều là giả."
+  rings:
+    en: "The limits are narrow. The chart sees the shift early, and it also rings often for nothing."
+    vi: "Giới hạn hẹp. Biểu đồ thấy sai lệch sớm, nhưng cũng hay báo động vô cớ."
+  middle:
+    en: "Near three standard deviations a false alarm comes about once in one or two years of work."
+    vi: "Ở gần ba độ lệch chuẩn, khoảng một hai năm làm việc mới có một báo động giả."
+  sleeps:
+    en: "The limits are wide. The chart is quiet, and a true shift can hide for a long time."
+    vi: "Giới hạn rộng. Biểu đồ im lặng, và một sai lệch thật có thể ẩn nấp rất lâu."
+# By hand: outside 3 s lies 0.0026998 of the bell, and 1/0.0026998 = 370.4. After a shift of 1 s it is 0.0227501 + 0.0000317, so 43.9 days.
+checks:
+  - in: {limit: 3, shift: 1}
+    out: {rest: 370.39834734495855, fault: 43.89468171853953, say: middle}
+  - in: {limit: 2, shift: 1}
+    out: {rest: 21.977894507992822, fault: 6.249798757921857, say: rings}
+  - in: {limit: 4, shift: 0.5}
+    out: {rest: 15787.192767323977, fault: 4236.807865411079, say: sleeps}
+  - in: {limit: 3, shift: 0}
+    out: {rest: 370.39834734495855, fault: 370.39834734495855, say: same}

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Mưa sạch có pH 5,6, và Chương 8 đã cho biết vì sao: trong nước mưa có một ít carbon dioxide của không khí. Đó là một acid loãng. Với số proton ấy, một lít nước mưa lấy được khoảng một phần mười miligam đá vôi. Vậy mà nước đã khoét trong núi những cái hang đặt vừa cả một nhà thờ. Bao nhiêu acid đó ở đâu ra?
+Mưa sạch có pH 5,6, và Chương 8 đã cho biết vì sao: trong nước mưa có một ít carbon dioxide của không khí. Đó là một acid loãng. Với số proton ấy, một lít nước mưa lấy được khoảng một phần mười miligam đá vôi. Vậy mà nước đã khoét trong núi những cái hang chứa vừa cả một nhà thờ. Bao nhiêu acid đó ở đâu ra?
 
 Nó đến từ đất. Rễ cây thở, và những sinh vật nhỏ ăn lá mục cũng thở. Carbon dioxide của chúng không thoát nhanh qua các kẽ đất được. Vì vậy không khí trong đất có thể chứa 1 phần trăm khí này, hơn hai mươi lần so với không khí phía trên ngọn cỏ. Nước mưa đi xuống qua lớp không khí ấy thì lấy khí vào, rồi gặp đá vôi ở bên dưới.
 
@@ -136,7 +136,7 @@ Một thìa giấm hoặc citric acid lấy lớp cặn ấy đi, nhờ chỗ r�
 
 ## Mười giây một lớp {#sec:sto-years}
 
-Trong nhiều hang động mở cho khách tham quan có những nhũ đá dài một mét. Nó bao nhiêu tuổi? Lí thuyết về hình dạng của nhũ đá có các con số của một nhũ đá điển hình [@short2004]. Mỗi thế kỉ nó dài thêm khoảng 1 cm, và bán kính của nó chừng 5 cm. Mỗi giờ có khoảng \qty{40}{cm^3} nước chảy qua nó.
+Trong nhiều hang động mở cho khách tham quan có những nhũ đá dài một mét. Một nhũ đá như thế bao nhiêu tuổi? Lí thuyết về hình dạng của nhũ đá có các con số của một nhũ đá điển hình [@short2004]. Mỗi thế kỉ nó dài thêm khoảng 1 cm, và bán kính của nó chừng 5 cm. Mỗi giờ có khoảng \qty{40}{cm^3} nước chảy qua nó.
 
 ::: example ex:sto-stalactite (Giọt nước để lại bao nhiêu)
 *Phần đá mới.* Một hình trụ bán kính 5 cm, cao 1 cm, có thể tích $3{,}14 \times 5^2 \times 1 = \qty{79}{cm^3}$. Calcite có khối lượng riêng \qty{2.71}{g/cm^3}, vậy đó là 0,21 kg trong một thế kỉ.

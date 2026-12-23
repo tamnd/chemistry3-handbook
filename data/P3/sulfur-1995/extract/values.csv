@@ -1,0 +1,8 @@
+what,value,uncertainty,unit,page
+volume of graphite,5.298,0.001,cm3/mol,5
+volume of diamond,3.417,0.001,cm3/mol,5
+volume of rhombic sulfur,15.511,0.005,cm3/mol,8
+entropy of graphite,5.74,0.10,J/(mol K),5
+entropy of diamond,2.38,0.20,J/(mol K),5
+Gibbs energy of formation of diamond,2.9,0.1,kJ/mol,5
+heat of melting of monoclinic sulfur,1.72,,kJ/mol,104

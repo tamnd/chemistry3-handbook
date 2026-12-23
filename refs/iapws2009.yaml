@@ -10,3 +10,4 @@ open: true
 note: The formula of Feistel and Wagner for ice with corrected coefficients. Table 6 gives the heat capacity and other properties at the melting point, Table 5 their uncertainties.
 uses:
   P3/05: "The entropy and the melting of ice in the stairs of water."
+  P3/09: The entropy and the volume of ice at 0 °C.

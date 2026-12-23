@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy tra các năng lượng Gibbs tạo thành cho phản ứng tách của $\ce{N2O4}$. Bạn được $\Delta G^\circ = \qty{+4.73}{kJ/mol}$. Chương 4 nói rằng một biến đổi có $\Delta G$ dương thì không tự xảy ra. Vậy mà một ống nạp đầy $\ce{N2O4}$ không màu lại tự hoá nâu, chỉ trong một cái chớp mắt. Bảng sai, hay quy tắc sai? Không cái nào sai. Vòng tròn nhỏ đã chờ mục này từ lâu.
+Hãy tra các năng lượng Gibbs tạo thành cho phản ứng tách của $\ce{N2O4}$. Bạn được $\Delta G^\circ = \qty{+4.73}{kJ/mol}$. Chương 4 nói rằng một biến đổi có $\Delta G$ dương thì không tự xảy ra. Vậy mà một ống nạp đầy $\ce{N2O4}$ không màu lại tự hoá nâu, chỉ trong một cái chớp mắt. Bảng sai, hay quy tắc sai? Không cái nào sai. Vòng tròn nhỏ trong $\Delta G^\circ$ đã chờ mục này từ lâu.
 
 ## Thêm chỗ thì khí thay đổi thế nào {#sec:far-more-room}
 
@@ -39,7 +39,7 @@ $$ \Delta G^\circ = -RT \ln K, \qquad K = \mathrm{e}^{-\Delta G^\circ/RT}. $$ {#
 :::
 
 ::: lean der:far-k-gibbs
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra @eq:far-gibbs-quotient cho số chất bất kì. Nó cũng kiểm tra bước cuối theo cả hai chiều: $\Delta G$ bằng không đúng khi $Q_\mathrm{r} = K$, nhỏ hơn không đúng khi $Q_\mathrm{r}$ nhỏ hơn, và lớn hơn không đúng khi nó lớn hơn. Việc mỗi chất mang theo số hạng $RT\ln p$ được đưa vào như một điều cho trước. Khí lí tưởng làm đúng như thế, còn khí thật làm gần như thế.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra @eq:far-gibbs-quotient cho số chất bất kì. Nó cũng kiểm tra bước cuối theo cả hai chiều: $\Delta G$ bằng không khi và chỉ khi $Q_\mathrm{r} = K$, âm khi và chỉ khi $Q_\mathrm{r}$ nhỏ hơn $K$, và dương khi và chỉ khi nó lớn hơn $K$. Việc mỗi chất mang theo số hạng $RT\ln p$ được đưa vào như một điều cho trước. Khí lí tưởng làm đúng như thế, còn khí thật làm gần như thế.
 :::
 
 @fig:far-downhill-line là đường thẳng @eq:far-gibbs-quotient cho khí nâu. Hãy tìm $K$ trên đó: nó là chỗ đường thẳng đi qua số không.
@@ -79,7 +79,7 @@ $$ K = \mathrm{e}^{\qty{15.93}{}/\qty{2.479}{}} = 618. $$
 Bắt đầu với mỗi khí một mol, cách làm ở @sec:far-one-unknown dẫn đến $x = 0{,}926$, tức là 1,85 mol $\ce{HI}$. Ở 700 K, lúc cuối là 1,58 mol. Vậy $K$ thay đổi theo nhiệt độ, và @sec:far-heat tìm ra nó thay đổi thế nào. Ở 25 °C, kết quả này chỉ có trên giấy, vì ở đó phản ứng quá chậm. Ngay ở 265 °C cũng cần nhiều tháng [@nernst1904, p. 435].
 :::
 
-@fig:far-k-against-gibbs đáng để bạn nhìn một phút, vì thang của $K$ nhân mười ở mỗi vạch. Vài kilôjun quyết định một phản ứng đi nửa đường hay đi đến cùng. Một lực hút yếu giữa hai phân tử cũng có thể lớn cỡ ấy. Đó cũng là một lời nhắc: sai 1 kJ/mol trong bảng thì $K$ thay đổi $\mathrm{e}^{1/2{,}479} = 1{,}5$ lần.
+@fig:far-k-against-gibbs đáng để bạn nhìn một phút, vì thang của $K$ nhân mười ở mỗi vạch. Vài kJ/mol quyết định một phản ứng đi nửa đường hay đi đến cùng. Một lực hút yếu giữa hai phân tử cũng có thể lớn cỡ ấy. Đó cũng là một lời nhắc: sai 1 kJ/mol trong bảng thì $K$ thay đổi $\mathrm{e}^{1/2{,}479} = 1{,}5$ lần.
 
 ::: figure fig:far-k-against-gibbs {fig=p2-05-k-against-gibbs width=0.8}
 @eq:far-gibbs-constant vẽ thành một đường thẳng. Ở 25 °C, cứ thêm 5,7 kJ/mol thì $K$ nhỏ đi mười lần. Các chấm là những phản ứng của chương này.

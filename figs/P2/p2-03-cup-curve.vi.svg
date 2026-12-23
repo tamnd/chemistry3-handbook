@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.31pt" height="178.81pt" viewBox="0 0 297.31 178.81">
 <!-- figure p2-03-cup-curve from figs/P2/p2-03-cup-curve.py, function cup_curve; fig:hea-cup-curve -->
-<metadata id="m3-figure">{"name": "p2-03-cup-curve", "source": "figs/P2/p2-03-cup-curve.py", "function": "cup_curve", "labels": ["fig:hea-cup-curve"], "sha256": "26623638be554c3d5a4b3e86512ba05e87fa555a46514fa87114fe098b860fd0", "kind": "graph", "sidecar": "41f40dd6c711cfe6bcadd141225ee7d74540eb193ff56d342ba8bd60469cf853", "alt": "Temperature against time for the peroxide cup, 37 simulated readings. They climb from 20 to 38.4 degrees in about two and a half minutes and then fall slowly to 37.2 degrees at six minutes. A dashed line at 39.3 degrees shows a cup that loses nothing; the readings stay below it."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-cup-curve", "source": "figs/P2/p2-03-cup-curve.py", "function": "cup_curve", "labels": ["fig:hea-cup-curve"], "sha256": "26623638be554c3d5a4b3e86512ba05e87fa555a46514fa87114fe098b860fd0", "kind": "graph", "sidecar": "45551edb3d94ebe9fbc0b5d9572d34d705a4cc4132d156651e34e575280b09e9", "alt": "Temperature against time for the peroxide cup, 37 simulated readings. They climb from 20 to 38.4 degrees in about two and a half minutes and then fall slowly to 37.2 degrees at six minutes. A dashed line at 39.3 degrees shows a cup that loses nothing; the readings stay below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
