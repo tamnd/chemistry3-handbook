@@ -1,0 +1,53 @@
+# A2, chapter 14. The first case, one step after another: the pieces that are found and the suspects that are left. The still picture is figs/A2/a2-14-case-board.py.
+inputs:
+  - key: step
+    label: {en: "Step of the seven", vi: "Bước trong bảy bước"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+readout:
+  - key: open
+    label: {en: "Atoms that are in no piece yet", vi: "Số nguyên tử chưa thuộc mảnh nào"}
+    digits: 0
+  - key: left
+    label: {en: "Suspects on the board", vi: "Số nghi phạm trên bảng"}
+    digits: 0
+say:
+  one:
+    en: "The mass gives the formula: 9 carbon, 10 hydrogen and 3 oxygen atoms, 22 together. The board is empty."
+    vi: "Khối lượng cho ra công thức: 9 nguyên tử carbon, 10 hydrogen và 3 oxygen, tổng cộng 22. Bảng còn trống."
+  two:
+    en: "Five rings and double bonds: enough for a ring of benzene and one more. The board is still empty."
+    vi: "Năm vòng và liên kết đôi: đủ cho một vòng benzene và thêm một nữa. Bảng vẫn còn trống."
+  three:
+    en: "The infrared shows an OH and a C=O. The loss of 42 says that the C=O belongs to an ethanoate."
+    vi: "Phổ hồng ngoại cho thấy một nhóm OH và một nhóm C=O. Phần mất đi 42 cho biết C=O thuộc về một nhóm ethanoate."
+  four:
+    en: "Nine lines for nine atoms: a ring with three CH, and a CH₃ that was still missing. Each atom is in a piece now."
+    vi: "Chín vạch cho chín nguyên tử: một vòng có ba CH, và một CH₃ còn thiếu. Giờ nguyên tử nào cũng đã thuộc một mảnh."
+  five:
+    en: "The proton pieces agree, and neither CH₃ has a neighbour. Three different groups can sit on the ring in ten ways."
+    vi: "Các mảnh từ phổ proton đều khớp, và cả hai CH₃ đều không có hàng xóm. Ba nhóm khác nhau có mười cách ngồi trên vòng."
+  six:
+    en: "No step of 8 Hz stands on the sheet. Nine patterns have two hydrogen atoms side by side, and they fall."
+    vi: "Trên phiếu không có bước 8 Hz nào. Chín kiểu có hai nguyên tử hydrogen cạnh nhau, và chúng bị loại."
+  seven:
+    en: "The test: each line has its atom, and only two pairs of lines may change places. One suspect is left."
+    vi: "Kiểm tra: vạch nào cũng có nguyên tử của nó, chỉ có hai cặp vạch có thể đổi chỗ cho nhau. Còn lại một nghi phạm."
+# Counted by hand: 22 atoms; OH has 2 and the ethanoate 7; the ring with three H has 9 and the CH3 has 4.
+checks:
+  - in: {step: 1}
+    out: {open: 22, left: 0, say: one}
+  - in: {step: 2}
+    out: {open: 22, left: 0, say: two}
+  - in: {step: 3}
+    out: {open: 13, left: 0, say: three}
+  - in: {step: 4}
+    out: {open: 0, left: 0, say: four}
+  - in: {step: 5}
+    out: {open: 0, left: 10, say: five}
+  - in: {step: 6}
+    out: {open: 0, left: 1, say: six}
+  - in: {step: 7}
+    out: {open: 0, left: 1, say: seven}

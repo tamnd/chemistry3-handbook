@@ -1,0 +1,16 @@
+key: smithgoodman2010
+type: article
+authors: [Steven G. Smith, Jonathan M. Goodman]
+title: "Assigning Stereochemistry to Single Diastereoisomers by GIAO NMR Calculation: The DP4 Probability"
+journal: Journal of the American Chemical Society
+volume: 132
+number: 37
+pages: "12946-12959"
+year: 2010
+doi: 10.1021/ja105035r
+url: https://doi.org/10.1021/ja105035r
+open: false
+accessed: 2026-12-23
+note: "Known only from the abstract. The paper was not opened."
+uses:
+  A2/13: "The probability among suspects that has the name DP4."
