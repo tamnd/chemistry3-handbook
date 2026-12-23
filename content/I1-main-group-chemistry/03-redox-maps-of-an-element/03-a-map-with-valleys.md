@@ -72,7 +72,7 @@ $$ s\,z_2 + (1 - s)\,z_1 = z. $$
 The height of the mixture is the same mean of the heights, $s\,h_2 + (1 - s)\,h_1$. Both means have the same weights, so the mixture lies on the straight line between the two points, above the place $z$ on the axis. The energy that comes out is the height of the point over this line, times $F$.
 ::::
 
-::: rule rule:fro-convexity (Hill or valley) {lean="none: a rule from the derivation, with its limits in the text"}
+::: law law:fro-convexity (Hill or valley) {lean="none: a rule from the derivation, with its limits in the text"}
 A species whose point lies *above* the straight line between two others can disproportionate into them. If it lies *below* the line, the two others can react and make it. This holds for standard conditions and for the pH of the map. It says nothing about the time that it takes.
 :::
 
@@ -109,7 +109,7 @@ The same care is needed for the lowest point of a map.
 ::: misconception mis:fro-lowest (The lowest point is the most stable substance)
 *"In acid $\ce{Fe^2+}$ is lowest on the map of iron. So $\ce{Fe^2+}$ is the most stable form of iron."* Many textbooks say it like this, and two chemists showed in 2021 why it is wrong [@dutton2021].
 
-The height counts the energy with electrons that come from *hydrogen*, since the zero of all potentials is the hydrogen electrode. Take another partner and the whole map tilts. In @fig:fro-lowest the electrons go to the oxygen of the air. Now $\ce{Fe^3+}$ is lowest. The lowest point tells you where an element ends up with *one* partner at *one* pH. What does not change with the partner is hill and valley, because a tilt keeps every straight line straight. That is why @rule:fro-convexity is the safer tool (@sec:fro-hills).
+The height counts the energy with electrons that come from *hydrogen*, since the zero of all potentials is the hydrogen electrode. Take another partner and the whole map tilts. In @fig:fro-lowest the electrons go to the oxygen of the air. Now $\ce{Fe^3+}$ is lowest. The lowest point tells you where an element ends up with *one* partner at *one* pH. What does not change with the partner is hill and valley, because a tilt keeps every straight line straight. That is why @law:fro-convexity is the safer tool (@sec:fro-hills).
 :::
 
 ::: figure fig:fro-lowest {fig=i1-03-misconception-lowest-is-best width=1}

@@ -37,6 +37,7 @@ Between the two maps lies the water that people drink and swim in. There the ste
 $$ \ce{HClO <=> H+ + ClO-}. $$
 
 ::: example ex:fro-half-and-half (The pH where both are equal)
+<!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
 The Gibbs energies of formation are −79.9 kJ/mol for $\ce{HClO}$ and −36.8 for $\ce{ClO-}$ [@wagman1982]. So $\Delta G^\circ = \qty{43.1}{kJ/mol}$. One unit of pH is worth $RT\ln 10 = \qty{5.708}{kJ/mol}$, and
 $$ \mathrm{p}K_\mathrm{a} = \frac{43.1}{5.708} = 7.55. $$
 At pH 7.55 there is as much acid as ion. For any other pH, the share of the acid is

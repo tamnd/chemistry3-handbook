@@ -35,7 +35,7 @@ Read this first. There is no substance in this lab. What is left is one piece of
 1. Draw the axis for the oxidation number along the paper, 2 cm for each unit. Draw the height upwards, 2 cm for each volt. @fig:fro-lab-paper shows the first sheet.
 2. Sheet 1: chlorine in acid. Take the three points at −1, 0 and +1 from the table in @sec:fro-height.
 3. Sheet 2: chlorine in base, the same three numbers.
-4. Sheet 3: oxygen in acid. $\ce{O2}$ at 0 and 0 V, $\ce{H2O2}$ at −1 and −0.70 V, water at −2 and −2.46 V.
+4. Sheet 3: oxygen in acid. $\ce{O2}$ at 0 and 0 V, $\ce{H2O2}$ at −1 and −0.70 V, $\ce{H2O}$ at −2 and −2.46 V.
 5. Sheet 4: nitrogen in acid, from @ex:fro-nitrogen, with 1 cm for each volt.
 
 **The thread.**

@@ -10,7 +10,7 @@ How to read a redox map in four steps, on the map of oxygen in acid.
 
 1. *Find the numbers.* The oxidation number stands on the axis to the right. The height is the Gibbs energy of making the species from the element, for one atom, in volts (@def:fro-frost-diagram). A line of Latimer has the same content as a row of potentials (@def:fro-latimer-diagram).
 2. *Read the slope.* Between any two points it is the reduction potential of the step (@eq:fro-slope). If you skip a species, take the mean with the electrons as weights (@law:fro-skipped-step). Never add volts.
-3. *Look for hills.* A point above the straight line between two others can fall apart into them, and a point below it can be made from them (@rule:fro-convexity). Say each time which two. The lowest point is where an element ends with *one* partner, at one pH (@mis:fro-lowest).
+3. *Look for hills.* A point above the straight line between two others can fall apart into them, and a point below it can be made from them (@law:fro-convexity). Say each time which two. The lowest point is where an element ends with *one* partner, at one pH (@mis:fro-lowest).
 4. *Ask for the pH.* Each step that needs $\ce{H+}$ gets weaker when the water becomes basic, and the map tilts. Chlorine lies in a valley at pH 0 and on a hill at pH 14 (@ex:fro-chlorine-in-base). This is why an acid brings the gas back out of bleach, and why the two never meet (@pit:fro-never-mix).
 
 And then stop. The map says which way and how far. It does not say how fast. Perchlorate stands higher than anything else on the map of chlorine and lies quietly in the soil of Mars (@sec:fro-quiet). Peroxide has one depth and several hills (@sec:fro-two-hills).

@@ -203,7 +203,7 @@ About $3 \times 10^{11}$. That is near a million times a million, and still it i
 ::: solution exr:fro-tap-water
 For the ratio you need only the constant, $K = \qty{4.58e-4}{}$:
 $$ \frac{[\ce{Cl2}]}{[\ce{HClO}]} = \frac{[\ce{H+}][\ce{Cl-}]}{K} = \frac{10^{-7} \times 10^{-3}}{4.58 \times 10^{-4}} = \qty{2.2e-7}{}. $$
-One milligram of $\ce{Cl2}$ is $\qty{1.41e-5}{mol}$. At pH 7.0 78 percent of the chlorine is $\ce{HClO}$, so $\qty{1.1e-5}{mol/L}$. Then $\ce{Cl2}$ has $\qty{2.4e-12}{mol/L}$. The glass has $0.2 \times 2.4 \times 10^{-12} = \qty{4.8e-13}{mol}$, and with $N_\mathrm{A}$ this is $\num{2.9e11}$ molecules.
+One milligram of $\ce{Cl2}$ is $\qty{1.41e-5}{mol}$. At pH 7.0 78 percent of the chlorine is $\ce{HClO}$, so $\qty{1.1e-5}{mol/L}$. Then $\ce{Cl2}$ has $\qty{2.4e-12}{mol/L}$. The glass has $0.2 \times 2.4 \times 10^{-12} = \qty{4.8e-13}{mol}$, and with $N_\mathrm{A}$ this is $\qty{2.9e11}{}$ molecules.
 
 A large number and a tiny share: of five million parts of $\ce{HClO}$ there is about one of $\ce{Cl2}$. "Chlorine in tap water" is a way to speak. Your result may differ by a factor of ten if your water has more chloride, and the story stays the same.
 :::
