@@ -186,13 +186,13 @@ The standard uncertainty of the salt is $0.0076/2.04$ percent. Take this part of
 :::
 
 ::: answer exr:std-last-figure
-1. 0.011 mg; it must show 0.01 mg. 2. 4.0 g. 3. 0.17 mg, 15 times the allowed doubt. 4. No.
+1. 0.011 mg; it must show 0.01 mg. 2. 4.0 g. 3. 0.17 mg, nearly 16 times the allowed doubt. 4. No.
 :::
 
 ::: solution exr:std-last-figure
 1. $0.0076/2.04 = 0.0037$ percent, and of 300 mg this is 0.011 mg. So the balance must show at least 0.01 mg and must be right in it.
 2. $0.15 \text{ mg}/0.000037 = 4.0$ g.
-3. 0.058 percent of 300 mg is 0.17 mg. It is 15 times what the mass may be in doubt. If you forget the air, the finest balance in the world does not help.
+3. 0.058 percent of 300 mg is 0.17 mg. It is nearly 16 times what the mass may be in doubt. If you forget the air, the finest balance in the world does not help.
 4. The burette has 0.116 percent, and the salt has 0.0037. If the weighing gets ten times better, the total falls from 0.144 to 0.141 percent. The quality of this salt is there for those who weigh their solutions or count electrons. For a burette, a good weighing on an ordinary balance is enough.
 :::
 
