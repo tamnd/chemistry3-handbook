@@ -12,7 +12,7 @@ How badly a liquid runs is its viscosity, $\eta$, which you met with the glass i
 The viscosity of liquid sulfur. One step up is a factor of ten. The points are measured. Between 159 and 163 °C the table has none, so the line there is a dotted guess.
 :::
 
-Read it from left to right. From 116 to 154 °C the viscosity falls from 0.012 to 0.0066 Pa s. At 163 °C it is 12, and at 188 °C it is 93 Pa s, fourteen thousand times the lowest value. Then it falls again, and at 316 °C it is 1.8. The colour changes too, from yellow to orange and to a dark red.
+Read it from left to right. From 116 to 154 °C the viscosity falls from 0.012 to 0.0066 Pa s. At 163 °C it is 12, and at 188 °C it is 93 Pa s, fourteen thousand times the lowest value. Then it falls again, and at 316 °C it is 1.8. The colour changes too, from yellow over orange to a deep red.
 
 What could a molecule do to make a liquid stiff? Think of a bowl of peas, and then of a bowl of long noodles.
 
@@ -33,14 +33,14 @@ And yet these chains come from few openings. At this temperature about one sixth
 ## Why heat makes chains {#sec:sul-entropy}
 
 Heat breaks things. That a hot liquid *builds* molecules of a million atoms sounds wrong. To see why it does, write down one step:
-$$ \text{chain of } n \text{ rings} + \ce{S8} \ce{<=>} \text{chain of } n + 1 \text{ rings}. $$ {#eq:sul-one-more}
+$$ \text{chain of } n \text{ rings} + \ce{S8} \rightleftharpoons \text{chain of } n + 1 \text{ rings}. $$ {#eq:sul-one-more}
 
 Count the bonds. One bond of the ring opens, and one new bond closes at the end of the chain. The number stays the same. So the energy of this step is small, and the table of lengths tells you how small: about 16 kJ for one mole of rings, uphill. It is a rough number. Other pairs of rows from the same table give 15 to 18.
 
 And the entropy? A closed ring has few shapes. In a chain each bond can twist, and the eight atoms can lie in many more ways. So the entropy rises. Energy says ring, entropy says chain, and the temperature decides, as with the two tins in @sec:sil-tin-balance.
 
 ::: model mod:sul-ring-chain (Rings and chains in balance) {lean="none: a model for an estimate"}
-Taking one more ring into a chain costs the enthalpy $\Delta H$ and brings the entropy $\Delta S$, both for one mole of rings and both the same for every length. There is a **floor temperature** $T_\mathrm{f} = \Delta H/\Delta S$. Below it chains stay few and short. Above it they grow until the share of sulfur that is left in rings is
+Taking one more ring into a chain costs the enthalpy $\Delta H$ and brings the entropy $\Delta S$, both for one mole of rings and both the same for every length. There is a *floor temperature* $T_\mathrm{f} = \Delta H/\Delta S$. Below it chains stay few and short. Above it they grow until the share of sulfur that is left in rings is
 $$ r = \mathrm{e}^{\,\Delta G/(RT)}, \qquad \Delta G = \Delta H - T\,\Delta S. $$ {#eq:sul-ring-share}
 **What we leave out.** All rings have eight atoms here, and short chains are not counted. $\Delta H$ and $\Delta S$ do not change with temperature.
 :::
@@ -67,7 +67,7 @@ Such a floor is a strange thing. Most long molecules that you know, those of a p
 
 Above 188 °C the share in chains still grows, and yet the liquid gets thinner. Look at the length. To open the first bond of a ring costs a great deal, much more than one step of @eq:sul-one-more, so heat helps here most of all. The hotter it is, the more rings open by themselves. More beginnings mean more chains, and each gets fewer rings. The table has 113,900 rings in a chain at 450 K, 46,000 at 490 K and 5,750 at 580 K. Short noodles slide.
 
-With the chains come small pieces of three, four and five atoms. The red colour of the hot liquid comes from them [@theilig1982].
+With the chains come small pieces of three, four and five atoms. The red colour of the hot liquid comes from them [@theilig1982]. In pure sulfur you see it only above 250 °C. Most sulfur has traces of other substances in it, and these make it brown and dark much earlier.
 
 ::: figure fig:sul-red {fig=i1-10-who-makes-it-red width=0.95}
 What is in the liquid and what you see. Rings are yellow. The small pieces $\ce{S3}$, $\ce{S4}$ and $\ce{S5}$ take away the other colours, and the liquid looks red. The drawing shows who is there and not how many.
@@ -92,11 +92,11 @@ What melting does. Left, the wrong picture: a liquid of single atoms. Right, the
 A word of honesty about the yellow liquid. Older work says that at least 94 percent of its atoms sit in whole rings of eight. In 2026 three physicists read it from X-rays and found about 67 percent near the melting point, with an error of 9, and the rest in open pieces of about five atoms [@benmore2026]. If they are right, our picture of the thin liquid needs a repair. The stiff part stays as it is. Nobody has settled it yet.
 
 ::: figure fig:sul-check-tube {fig=i1-10-check-hold-the-tube width=0.95}
-For the check: four closed tubes, half a second after they were turned over in a laboratory. Drawn.
+For the check: four closed tubes, ten seconds after they were turned over in a laboratory. Drawn.
 :::
 
 ::: check chk:the-liquid-that-stiffens
-1. The tubes in @fig:sul-check-tube have 130, 170, 188 and 310 °C, in another order. Which is which? For two of them you need the colour as well.
+1. The tubes in @fig:sul-check-tube have 130, 170, 188 and 310 °C, in another order. Which is which? For two of them you need the colour.
 2. Why does one step of @eq:sul-one-more cost only 16 kJ/mol, when a bond between two sulfur atoms costs 266?
 3. At 440 K the model gives 8 percent in chains. At 430 K it gives none. What happens to the viscosity between the two?
 4. Somebody adds a little of a substance that closes the free ends of chains. Will the hot liquid be stiffer or thinner?

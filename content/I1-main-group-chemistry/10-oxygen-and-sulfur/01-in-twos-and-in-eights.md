@@ -8,7 +8,7 @@ Take a breath. A fifth of it is oxygen, and each molecule has two atoms. Now loo
 A hole in the ground on Vulcano, an island near Sicily, about 2 cm wide. Hot gas comes out, and sulfur grows round the edge. The gases of such a hole harm the lungs, so the picture is the best place to see it. Photograph: see the list of pictures.
 :::
 
-@fig:sul-three-views puts the crystal, the molecule and the symbol side by side. Do not let the symbol fool you. We write S in most equations, because S₈ would make them long. In the crystal there is not one single S that stands alone.
+@fig:sul-three-views puts the crystal, the molecule and the symbol side by side. Do not let the symbol fool you. We write S in most equations, because S₈ would make them long. In the crystal there is not one S without neighbours to which it is bound.
 
 ::: figure fig:sul-three-views {fig=i1-10-three-views-sulfur width=1}
 Sulfur in three views: a yellow crystal, the rings of eight in it, and the symbol. The rings lie beside each other and hold together weakly, as molecules do.
@@ -16,7 +16,7 @@ Sulfur in three views: a yellow crystal, the rings of eight in it, and the symbo
 
 ## One strong or two plain {#sec:sul-two-or-eight}
 
-An atom of group 16 has six outer electrons and room for two more. So it wants two shared pairs, and it has two ways to get them. It can share both with *one* neighbour, a double bond. Or it can share one with each of *two* neighbours. The first way makes a pair of atoms. The second makes a row, and a row can close to a ring.
+An atom of group 16 has six outer electrons and room for two more. So it can have two shared pairs, and there are two ways to get them. It can share both with *one* neighbour, a double bond. Or it can share one with each of *two* neighbours. The first way makes a pair of atoms. The second makes a row, and a row can close to a ring.
 
 You had this choice for carbon and silicon in @sec:sil-two-bills. Again the prices decide. Here are four of them, from one table of heats [@wagman1968], in kJ/mol:
 
@@ -72,10 +72,10 @@ Why eight and not six or seven? Such rings exist. The table has them all as gase
 Here are the words for it.
 
 ::: definition def:sul-ring-and-chain (Ring and chain) {lean="none: a definition, with nothing to prove"}
-A **ring** of sulfur is a closed row of atoms, in which each atom has two neighbours. A **chain** is an open row. Its two ends have one neighbour each, and a single electron that has no partner.
+A *ring* of sulfur is a closed row of atoms, in which each atom has two neighbours. A *chain* is an open row. Its two ends have one neighbour each, and a single electron that has no partner.
 :::
 
-A chain has the same number of bonds as a ring for each atom, except at the ends. One bond is missing there, and one bond costs 266 kJ/mol. So a cold crystal has no chains.
+A chain has the same number of bonds as a ring for each atom, except at the ends. One bond is missing there, and that is expensive. So a cold crystal has no chains.
 
 ::: figure fig:sul-check-selenium {fig=i1-10-check-selenium width=0.8}
 For the check: the prices of selenium, the element below sulfur. Data: [@wagman1968; @yannopoulos2020].
@@ -83,7 +83,7 @@ For the check: the prices of selenium, the element below sulfur. Data: [@wagman1
 
 ::: check chk:in-twos-and-in-eights
 1. Use @fig:sul-check-selenium. Does selenium come in pairs, or in rings and chains?
-2. In a very hot vapour of sulfur there are many molecules $\ce{S2}$, although the ring wins by 412 kJ/mol. Which other quantity must be at work?
+2. In the vapour of sulfur near 900 °C there are many molecules $\ce{S2}$, although the ring wins by 412 kJ/mol. Which other quantity must be at work?
 3. A classmate says: "Oxygen makes double bonds because it is a gas." Turn the sentence round so that it becomes right.
 4. How many bonds are in a ring of 8 atoms, and how many in an open chain of 8?
 :::

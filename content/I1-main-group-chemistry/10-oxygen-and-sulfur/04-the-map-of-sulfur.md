@@ -8,9 +8,9 @@ A rotten egg, a volcano, a glass of wine, a curl of hair and a bag of plaster ha
 
 Two of the points on the map are gases, and you should know what they do before you know their equations.
 
-**Hydrogen sulfide**, $\ce{H2S}$, smells of rotten eggs. It can stop a person's breathing. And it has a trap: after a short time the nose gets tired and no longer reports it [@nioshh2s]. So a smell that goes away is no sign that the gas has gone. The gas comes from volcanoes, from hot springs and from dead plants and animals where air is missing, as in a sewer, and it is heavier than air, so it collects in low places [@atsdrh2s2024]. If a drain, a shaft or a pit smells strongly of rotten eggs, go out into fresh air, take the others with you, and call for help from there. Nobody climbs down to fetch somebody else. Trained people with their own air do that.
+*Hydrogen sulfide*, $\ce{H2S}$, smells of rotten eggs. It can stop a person's breathing. And it has a trap: after a short time the nose gets tired and no longer reports it [@nioshh2s]. So a smell that goes away is no sign that the gas has gone. The gas comes from volcanoes, from hot springs and from dead plants and animals where air is missing, as in a sewer, and it is heavier than air, so it collects in low places [@atsdrh2s2024]. If a drain, a shaft or a pit smells strongly of rotten eggs, go out into fresh air, take the others with you, and call for help from there. Nobody climbs down to fetch somebody else. Trained people with their own air do that.
 
-**Sulfur dioxide**, $\ce{SO2}$, has a sharp smell. It harms the lungs and makes breathing hard, and people with asthma are the most sensitive to it, children above all [@epaso22026]. It comes from burning sulfur, from coal and oil with sulfur in them, and from volcanoes.
+*Sulfur dioxide*, $\ce{SO2}$, has a sharp smell. It harms the lungs and makes breathing hard, and people with asthma are the most sensitive to it, children above all [@epaso22026]. It comes from burning sulfur, from coal and oil with sulfur in them, and from volcanoes.
 
 ## The map {#sec:sul-map}
 
@@ -43,6 +43,7 @@ Why does the sulfur grow at the edge and not deep down? For @eq:sul-two-gases, w
 <!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
 $$ \Delta H^\circ = \qty{-145.6}{kJ/mol}, \qquad \Delta G^\circ = \qty{-89.9}{kJ/mol}. $$
 Three moles of gas become two, so the entropy falls:
+<!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
 $$ \Delta S^\circ = \frac{-145600 + 89900}{298} = \qty{-187}{J/(mol K)}. $$
 At a temperature of $145600/187 = \qty{779}{K}$, near 500 °C, the push is gone. Deep down it is hot, and the two gases can live beside each other. On the way up they cool, and the crystals appear.
 :::

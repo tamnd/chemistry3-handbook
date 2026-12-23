@@ -79,5 +79,5 @@ More of it dissolves, and it is the stronger acid of the two. This is why rain g
 
 - *FIZZ was never pinker.* The water was flat, or it holds much hydrogencarbonate. Look for this word on the label. This ion takes up the hydrogen ions that the gas brings.
 - *FIZZ is still pink in the morning.* A narrow cup lets the gas out slowly. Give it a second night in the same place.
-- *FIZZ is more blue than STILL in the morning.* Again the label: when the gas has gone, the hydrogencarbonate is left alone, and it is a weak base.
+- *FIZZ is more blue than STILL in the morning.* Again the label: when the gas has gone, only the hydrogencarbonate is left, and it is a weak base.
 - *STILL has changed too.* Then something other than the gas has changed the dye. The air of a night can do it. Say so, and compare the two cups with each other and not with the evening.

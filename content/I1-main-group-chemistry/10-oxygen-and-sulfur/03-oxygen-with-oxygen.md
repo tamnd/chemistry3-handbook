@@ -27,20 +27,20 @@ Ozone: two drawings that differ only in the places of the pairs, and the measure
 So the row is a row of falling counts: two pairs, one and a half, one and a half, one. The count puts them in the right order and does not tell you everything. Ozone and superoxide have the same count, and there are 7 pm between them. The ion has a negative charge on both atoms, and the extra electron makes them swell. Take the count as a first guess and the length as the fact.
 
 ::: definition def:sul-peroxide-bond (Peroxide bond) {lean="none: a definition, with nothing to prove"}
-A **peroxide bond** is a single bond between two oxygen atoms. Oxygen has the oxidation number −1 there. The two atoms are about 145 pm apart, and the bond is one of the weakest between two atoms of the second row.
+A *peroxide bond* is a single bond between two oxygen atoms. Oxygen has the oxidation number −1 there. The two atoms are about 145 pm apart, and the bond is one of the weakest between two atoms of the second row.
 :::
 
 If you read "peroxide" or "peroxy" on a label, this bond is in the bottle. A label like this also has a hazard symbol in most cases, and then the rules of the label come before the chemistry. An old bottle is not opened at all (@sec:was-old).
 
 ## Bent twice {#sec:sul-bent-twice}
 
-How does a molecule with such a bond look? The two lone pairs on each oxygen atom would like to keep away from those on the other. So $\ce{H2O2}$ is not flat. Put it into a half open book, as in @fig:sul-peroxide-shape. The two oxygen atoms lie on the spine. Each hydrogen atom lies on one page, and the pages stand at 114° to each other. The angle at each oxygen atom is 100° [@herberth2021].
+How does a molecule with such a bond look? The two lone pairs on each oxygen atom and those on the other push each other away. So $\ce{H2O2}$ is not flat. Put it into a half open book, as in @fig:sul-peroxide-shape. The two oxygen atoms lie on the spine. Each hydrogen atom lies on one page, and the pages stand at 114° to each other. The angle at each oxygen atom is 100° [@herberth2021].
 
 ::: figure fig:sul-peroxide-shape {fig=i1-10-peroxide-bent-twice width=0.9 interactive=turn-the-book}
 Hydrogen peroxide in a half open book, drawn from the measured lengths and angles.
 :::
 
-The ring $\ce{S8}$ has the same habit. Go along three of its bonds, and the first and the third stand at 98.9° to each other, for the same reason. Atoms with two bonds and two lone pairs like a twist. This is why sulfur makes crowns and spirals and no flat rings.
+The ring $\ce{S8}$ has the same habit. Go along three of its bonds, and the first and the third stand at 98.9° to each other, for the same reason. Atoms with two bonds and two lone pairs lie lowest with a twist. This is why sulfur makes crowns and spirals and no flat rings.
 
 ## A long way down, a high hill {#sec:sul-peroxide-hill}
 

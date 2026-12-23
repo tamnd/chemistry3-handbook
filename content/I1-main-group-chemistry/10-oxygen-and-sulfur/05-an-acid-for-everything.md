@@ -86,7 +86,7 @@ Three gases against carbon dioxide: how strongly one kilogram warms over 100 yea
 Six bonds round one sulfur atom, twelve electrons. Oxygen never does this. For a long time books had an explanation: sulfur is in the third row, it has empty 3d orbitals, and it uses two of them.
 
 ::: definition def:sul-hypervalent (Hypervalent) {lean="none: a definition, with nothing to prove"}
-A molecule is called **hypervalent** if an atom of the main groups in it has more neighbours than its count of eight electrons has pairs for. $\ce{SF4}$, $\ce{SF6}$ and $\ce{PF5}$ are the usual examples. The word says what you count. It does not say why.
+A molecule is called *hypervalent* if an atom of the main groups in it has more neighbours than its count of eight electrons has pairs for. $\ce{SF4}$, $\ce{SF6}$ and $\ce{PF5}$ are the usual examples. The word says what you count. It does not say why.
 :::
 
 The explanation did not survive the computers. In calculations the 3d orbitals of sulfur lie too high and take almost no part [@normanpringle2022]. So how do the electrons hold six neighbours? Look at $\ce{SF4}$ first, for it shows its secret on a ruler. Two of its bonds have 154.5 pm. The other two, which lie nearly on one line, have 164.6 pm [@nistgeometry2022]. Why should two bonds be longer?
@@ -102,7 +102,7 @@ The old story and the new one. Left, six pairs in six orbitals, two of them 3d. 
 ::: misconception mis:sul-d-orbitals (Sulfur needs its d orbitals)
 *"Sulfur can have six bonds because it has d orbitals, and oxygen cannot because it has none."* This was in the textbooks for decades, so you may have to unlearn it from a good book. A paper for teachers from 2020 puts drawings with an octet in its place [@jackson2020].
 
-The right half of the sentence is a fact, and it has another cause. Six fluorine atoms at 156 pm have room round sulfur. Round oxygen, with bonds near 140 pm, they would lie on top of each other. It is size and a hungry neighbour that make @sec:sul-hyper possible, and not an extra orbital.
+The right half of the sentence is a fact, and it has another cause. Six fluorine atoms at 156 pm have room round sulfur. Round oxygen, with bonds near 140 pm, they would lie on top of each other. It is size, and a neighbour that pulls hard at electrons, that make @sec:sul-hyper possible, and not an extra orbital.
 :::
 
 ::: figure fig:sul-misconception-d {fig=i1-10-misconception-d-orbitals width=0.95}

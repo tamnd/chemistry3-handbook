@@ -65,7 +65,7 @@ Read this first. The danger here is the scissors.
 **What the atoms do.** If a layer of the yellow liquid slides over the next one, rings pass each other. Each ring takes eight atoms along and no more. In the stiff liquid one end of a molecule lies in one layer and the other end far away in another. Nobody can move one part without the rest, and the rest lies under other chains.
 
 **What the symbols say.** In step 5 you opened a bond, and in step 6 you closed one:
-$$ \text{chain of } n \text{ rings} + \ce{S8} \ce{<=>} \text{chain of } n + 1 \text{ rings}. $$
+$$ \text{chain of } n \text{ rings} + \ce{S8} \rightleftharpoons \text{chain of } n + 1 \text{ rings}. $$
 This is @eq:sul-one-more. Count the glued places before and after, and you see why the step costs so little energy.
 
 **Where the paper is not a proof.** You opened the rings with scissors. In the liquid the heat does it, and it also closes them again, all the time. The paper has 24 links in a chain and the liquid at 177 °C about 911,000 atoms. With links of your size, 3 cm each, that chain would be 27 km long. And a count of links is no viscosity. It tells you who has to move along, and not how fast.
