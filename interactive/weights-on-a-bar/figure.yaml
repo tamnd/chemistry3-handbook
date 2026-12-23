@@ -16,16 +16,16 @@ readout:
 say:
   start:
     en: "The chlorine of nature: 76 light atoms and 24 heavy ones. The foot stands at 35.45."
-    vi: "Clo trong tự nhiên: 76 nguyên tử nhẹ và 24 nguyên tử nặng. Điểm tựa ở 35,45."
+    vi: "Chlorine trong thiên nhiên: 76 nguyên tử nhẹ và 24 nguyên tử nặng. Chân đỡ đứng ở 35,45."
   light:
     en: "{light} light atoms and {n} heavy ones. The foot stands nearer to the light heap."
-    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm tựa gần đống nhẹ hơn."
+    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Chân đỡ đứng gần phía đống nguyên tử nhẹ."
   heavy:
     en: "{light} light atoms and {n} heavy ones. The foot stands nearer to the heavy heap."
-    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Điểm tựa gần đống nặng hơn."
+    vi: "{light} nguyên tử nhẹ và {n} nguyên tử nặng. Chân đỡ đứng gần phía đống nguyên tử nặng."
   even:
     en: "Fifty and fifty. Only now does the foot stand in the middle, at the plain mean."
-    vi: "Năm mươi và năm mươi. Chỉ lúc này điểm tựa mới ở chính giữa."
+    vi: "Năm mươi và năm mươi. Chỉ lúc này chân đỡ mới đứng ở chính giữa, tại trung bình cộng."
   one:
     en: "Only one sort of atom is left. The mean is the mass of each atom."
     vi: "Chỉ còn một loại nguyên tử. Trung bình chính là khối lượng của mỗi nguyên tử."
