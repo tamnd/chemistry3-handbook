@@ -97,7 +97,7 @@ $$ -\frac{\mathrm{d}[\ce{N2O5}]}{\mathrm{d}t} = \frac{2k_1k_2}{k_{-1} + 2k_2}\,[
 Order one, with three steps and four constants, and $k_3$ is not among those that are left.
 :::
 
-This is @eq:nev-whole again, with $2k_2$ in the place of $k_2$. The 2 is there because each $\ce{NO3}$ that goes the third way sends an $\ce{NO}$ after a second one. And look at $\ce{NO2}$. It helps the closing and it helps step 2 by the same factor, so it cancels. You may add as much $\ce{NO2}$ as you like, and the law says that the rate stays.
+This is @eq:nev-whole again, with $2k_2$ in the place of $k_2$. The 2 is there because each $\ce{NO3}$ that goes the third way sends an $\ce{NO}$ after a second one. And look at $\ce{NO2}$. It helps the closing and it helps step 2 by the same factor, so it cancels. More $\ce{NO2}$ does not change the rate, says the law.
 
 ::: example ex:nev-n2o5 (Is a steady state fair for this gas?)
 At 25 °C the measured constant for $\ce{N2O5 -> 2NO2 + 1/2 O2}$ is $\qty{3.38e-5}{1/s}$ [@daniels1921]. The opening has $k_1$ = 0.044 per second in nitrogen at 1 bar, computed from [@atkinson2004, page 1591]. *Which end of the law is this, and is $\ce{NO3}$ small enough?*

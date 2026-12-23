@@ -30,7 +30,7 @@ How can a catcher fool you? By eating something else as well, or by opening a ne
 
 ## Mark it {#sec:nev-mark}
 
-Atoms of one element can have different masses. Nitrogen has a common kind with the mass 14 and a rare one with 15, and an instrument that weighs molecules tells them apart. So let us do an experiment in our heads. Put plain $\ce{N2O5}$ into a bulb together with $\ce{NO2}$ that has the heavy nitrogen, and wait for a minute.
+Atoms of one element can have different masses. Nitrogen has a common kind with the mass 14 and a rare one with 15, and an instrument that weighs molecules tells them apart. So let us do an experiment in our heads. It stays in the head, because $\ce{NO2}$ damages the lungs (P2, Chapter 6). Think of a bulb with plain $\ce{N2O5}$ and with $\ce{NO2}$ that has the heavy nitrogen, a minute after the two have met.
 
 ::: figure fig:nev-marked-atoms {fig=p4-06-marked-atoms width=1}
 A plain $\ce{N2O5}$ opens. Its $\ce{NO3}$ meets a marked $\ce{NO2}$ and closes with it. The new $\ce{N2O5}$ has one heavy nitrogen. An experiment in the head.
