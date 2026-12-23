@@ -37,8 +37,8 @@ Bài này chỉ dùng giấy. Không cần chất khí nào và không cần ch�
 - **Chỉ trên giấy:** các tấm thẻ kể về chất khí, và trong đó có khí cháy, có khí nổ, có khí độc. Đừng tạo ra chúng, và đừng cho chúng gặp nhau. Ở nhà, không ai trộn hydrogen với một chất khí khác.
 - **Mắt:** không cần kính bảo hộ, vì ở đây không có gì bắn lên hay vỡ ra.
 - **Kéo:** cắt theo hướng ra xa các ngón tay, và khi xong thì đặt kéo nằm trên bàn.
-- **Sau đó:** giữ các tấm thẻ cho một người bạn, hoặc bỏ chúng cùng với giấy vụn.
-- **Nếu có chuyện không ổn:** đưa vết đứt nhỏ vào dưới vòi nước sạch đang chảy, rồi dán băng cá nhân. Vết đứt sâu thì cần một người lớn ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Số cấp cứu của nước bạn là ______, và số của trung tâm chống độc là ______ .
+- **Sau đó:** giữ các tấm thẻ cho một người bạn, hoặc bỏ chúng vào thùng rác cùng với giấy vụn.
+- **Nếu có chuyện không ổn:** đưa vết đứt nhỏ vào dưới vòi sạch đang chảy, rồi dán băng cá nhân. Vết đứt sâu thì cần một người lớn ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Số cấp cứu của quốc gia bạn là ______, và số của trung tâm chống độc là ______ .
 
 :::
 
@@ -51,16 +51,16 @@ Bài này chỉ dùng giấy. Không cần chất khí nào và không cần ch�
 
 **Phần 2: các tấm thẻ của thể tích.**
 
-5. Làm thêm hai tấm thẻ, và vẽ lên đó các ô cho số lít.
+5. Làm thêm hai tấm thẻ, và vẽ lên đó các ô cho số lít. Hơi trên thẻ B là hơi của chất ở tấm thẻ đầu tiên.
 
 | Thẻ | Ống đong nói gì |
 | ------- | -------------------------------------------------------------------- |
 | A | 1 L hydrogen và 1 L chlorine cho 2 L hydrogen chloride |
-| B | 2 L hydrogen và 1 L oxygen cho 2 L hơi nước |
+| B | 2 L hydrogen và 1 L oxygen cho 2 L hơi |
 
 6. Cho bốn phân tử vào mỗi lít, và vẽ chúng ra. Hãy coi @law:kar-avogadro là đúng.
 7. Viết một câu: thẻ A nói gì về hydrogen?
-8. Viết một câu: khi đã biết câu trên, thẻ B nói gì về hơi nước?
+8. Viết một câu: khi đã biết câu trên, thẻ B nói gì về hơi ấy?
 9. Bây giờ hãy phân xử: phải bỏ danh sách nào? Tấm thẻ nào quyết định?
 
 :::
