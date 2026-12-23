@@ -27,7 +27,7 @@ def draw(c):
         total = total + z
         c.path([top(x, y) for x, y in zip(ph, z)], color=GROUPS["plus" if plus else "minus"], width=1.5)
     assert np.allclose(total, [charge(PEPTIDE, x) for x in ph])
-    for x, y, words, pos, colour in ((10.55, 0.55, "Lys", "right", "plus"), (8.62, 0.33, "amino end", "right", "plus"),
+    for x, y, words, pos, colour in ((10.55, 0.55, "Lys", "right", "plus"), (7.95, 0.62, "amino end", "right", "plus"),
                                      (6.35, 0.55, "His", "left", "plus"), (4.55, -0.55, "Glu", "right", "minus"), (3.35, -0.45, "acid end", "left", "minus")):
         c.text(top(x, y), STRUT + words, pos=pos, color=GROUPS[colour], gap=3)
     c.path([low(x, y) for x, y in zip(ph, total)], color="accent", width=2.0)

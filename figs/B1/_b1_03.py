@@ -248,12 +248,16 @@ def balls(c, atoms, bonds, x, y, turn=0.0, tilt=0.0, scale=0.55, letters=True, r
     for _, kind, what in sorted(parts, key=lambda t: t[0]):
         if kind == "bond":
             i, j, order = what
-            d = at[j] - at[i]
+            m = np.stack([u, v, z], axis=1)                # the bond stops at the surface of each ball
+            far = np.linalg.norm(m[j] - m[i])
+            ends = [m[i] + (m[j] - m[i]) * size[i] / scale / f[i] / far, m[j] - (m[j] - m[i]) * size[j] / scale / f[j] / far]
+            p1, p2 = (np.array([x + scale * 14.0 / (14.0 - e[2]) * e[0], y + scale * 14.0 / (14.0 - e[2]) * e[1]]) for e in ends)
+            d = p2 - p1
             length = np.linalg.norm(d) or 1.0
             n = np.array([-d[1], d[0]]) / length * 0.08 * scale
             for k in range(order):
                 s = (2 * k - order + 1) * n
-                c.segment(at[i] + s, at[j] + s, color="ink", width=1.2)
+                c.segment(p1 + s, p2 + s, color="ink", width=1.2)
         else:
             i = what
             if shade and i in shade:

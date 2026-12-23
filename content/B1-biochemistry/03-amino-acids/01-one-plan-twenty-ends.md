@@ -27,7 +27,7 @@ How to draw an amino acid in four steps. A carbon atom. Its four partners. The p
 So here is your way to draw any of the twenty (@fig:ami-build). Draw the α carbon. Write $\ce{H3N+}$ on its left and $\ce{COO-}$ on its right. Put the H below it and the side chain above. You never have to learn a whole amino acid again. You learn a side chain, and the smallest of them is one single atom.
 
 ::: figure fig:ami-pick {fig=b1-03-pick-a-side-chain width=0.8 interactive=pick-a-side-chain}
-One amino acid in space, with its α carbon in the middle. In the reader you change the side chain step by step and turn the molecule. In print, @fig:ami-build shows the same plan on paper.
+One amino acid in space, with its α carbon in the middle. The places are the ideal ones of the Chemical Component Dictionary, one shape of many [@wwpdbccd2026]. In the reader you change the side chain step by step and turn the molecule. In print, @fig:ami-build shows the same plan on paper.
 :::
 
 ## Two charges at once {#sec:ami-two-charges}
