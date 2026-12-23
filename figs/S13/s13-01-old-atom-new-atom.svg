@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure s13-01-old-atom-new-atom from figs/S13/s13-01-old-atom-new-atom.py, function oldnew; fig:ray-old-new -->
-<metadata id="m3-figure">{"name": "s13-01-old-atom-new-atom", "source": "figs/S13/s13-01-old-atom-new-atom.py", "function": "oldnew", "labels": ["fig:ray-old-new"], "sha256": "5717e684eb9dd1b8800e43cb87a73f68dd1e9de839775074440ec8fac0dd9457", "kind": "drawing", "alt": "Left: a full grey ball, named before 1897. Right: a circle with a dashed line that holds three electrons and a large question mark, named after 1897. An arrow goes from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-old-atom-new-atom", "source": "figs/S13/s13-01-old-atom-new-atom.py", "function": "oldnew", "labels": ["fig:ray-old-new"], "sha256": "6b2d55cf772b566dd0a5b30cb4ade65aaca7f0fb8d63257ba443a12d6217dfca", "kind": "drawing", "alt": "Left: a full grey ball, named before 1897. Right: a circle with a dashed line that holds three electrons and a large question mark, named after 1897. An arrow goes from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

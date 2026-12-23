@@ -36,7 +36,7 @@ def measure_or_nature(c):
         c.point(f(log(a), y), color=LIGHT, r=3.0)
         c.point(f(log(b), y), color=HEAVY, r=3.0)
         t = TIMES[s]
-        c.text(f((log(a) + log(b)) / 2, y + 0.27), f"{round(t, -2) if t > 150 else round(t):,.0f} times", size="footnotesize")
+        c.text(f((log(a) + log(b)) / 2, y + 0.27), f"{round(t, -2) if t > 150 else round(t):.0f} times", size="footnotesize")
     c.text(f(-6.9, n + 0.4), "one measurement", pos="right", gap=0, color=LIGHT)
     c.text(f(-3.5, n + 0.4), "width in nature", pos="right", gap=0, color=HEAVY)
     c.text(f(-3.5, -1.15), "in units of the atomic weight")

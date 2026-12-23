@@ -48,7 +48,7 @@ Two inputs whose errors go up and down together have **correlated uncertainties*
 Two inputs with $u = 1$ g each. With separate causes the sum and the difference are equally uncertain. With one cause the sum gets it twice, and the difference gets nothing.
 :::
 
-The guide to uncertainty has an example with ten resistors. All are compared with one standard of 1000 Ω, whose uncertainty is 0.1 Ω. In a row they have 10 000 Ω with an uncertainty of 1 Ω. Whoever adds the squares gets 0.32 Ω, and the guide calls this incorrect [@jcgm2008, 5.2.2].
+The guide to uncertainty has an example with ten resistors. All are compared with one standard of 1000 Ω, whose uncertainty is 0.1 Ω. In a row they have 10,000 Ω with an uncertainty of 1 Ω. Whoever adds the squares gets 0.32 Ω, and the guide calls this incorrect [@jcgm2008, 5.2.2].
 
 ## Each cause gets one cell {#sec:prp-one-cell}
 

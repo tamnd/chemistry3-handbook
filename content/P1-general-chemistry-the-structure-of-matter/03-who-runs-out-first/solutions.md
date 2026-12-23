@@ -147,7 +147,7 @@ If less than that is in them, the yield is higher. It cannot be more than 100 pe
 Pure baking soda: $10.00/84.006 \times 44.009 = 5.24$ g. Pure washing soda has 105.988 g/mol: $10.00/105.988 \times 44.009 = 4.15$ g. The mixture lies between the two, at 5.00 g.
 
 Let $w$ be the mass of baking soda in grams. Then
-$$ 0.52388\,w + 0.41523\,(10.00 - w) = 5.00, $$
+$$ \qty{0.52388}{}\,w + \qty{0.41523}{}\,(\qty{10.00}{} - w) = \qty{5.00}{}, $$
 so $w = 0.8477/0.10865 = 7.80$ g, or 78 percent.
 
 If the acid ran out first, some of the powder would not react. The gas would be too little, and you would think that there is more washing soda than there is. At less than 4.15 g you would notice it, because no mixture gives so little. A test is easy: when the glass is calm, a bit more acid must not make it foam again.

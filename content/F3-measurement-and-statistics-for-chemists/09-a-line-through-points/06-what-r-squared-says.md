@@ -6,7 +6,7 @@ Ask a spreadsheet to draw a line through your points, and it offers to write a n
 
 ## Line or no line {#sec:fit-line-or-none}
 
-Suppose that you know the five times of the clock, but not how much vitamin C was in the glass. Someone asks how long the next run will take. The best that you can say is the mean, 125 s. You will often be wrong by a minute or more: the squares of the distances from the mean add up to 20775.
+Suppose that you know the five times of the clock, but not how much vitamin C was in the glass. Someone asks how long the next run will take. The best that you can say is the mean, 125 s. You will often be wrong by a minute or more: the squares of the distances from the mean add up to 20,775.
 
 Now you are told the vitamin C, and you use the line. The squares that are left add up to 223. The line has taken away nearly everything (@fig:fit-total-and-rest).
 
@@ -28,7 +28,7 @@ $$ \sum (y_i - \bar{y})^2 = S_{xx} B^2 + \sum d_i^2. $$ {#eq:fit-total}
 3. Both parts are zero or positive. So the rest is never larger than the total, and $r^2$ lies between 0 and 1.
 :::
 
-For the clock, $S_{xx}B^2 = S_{xy}^2/S_{xx} = 14237.2^2/9862.8 = 20552$, and $20552 + 223 = 20775$.
+For the clock, $S_{xx}B^2 = S_{xy}^2/S_{xx} = 14{,}237.2^2/9862.8 = 20{,}552$, and $20{,}552 + 223 = 20{,}775$.
 
 ::: lean der:fit-r2
 **A computer checked this.** Lean checked @eq:fit-total for any number of points, and that $r^2$ lies between 0 and 1. The $x$ must not all be equal, and the $y$ must not all be equal, because then $r^2$ would be a division by zero. Nothing else about the points went in. So the proof is as true for a curve as for a line, and it cannot tell you which of the two you have.

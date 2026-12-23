@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-falls. Hard water before and after it gets hot: the gas leaves and the stone stays."""
+"""E1, Chapter 9, fig:scl-falls-out. Hard water before and after it gets hot: the gas leaves and the stone stays."""
 
 from _e1 import page, water
 from _e1_09 import bicarbonate, calcium, crystal, gas, quad

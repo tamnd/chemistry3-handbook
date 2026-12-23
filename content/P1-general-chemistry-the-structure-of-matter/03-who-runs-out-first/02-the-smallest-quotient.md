@@ -65,7 +65,7 @@ For the last row, take the smaller quotient three times, because each run makes 
 
 ::: example ex:lim-soda-acid (Two glasses with the same soda)
 Glass 2 has 2.00 g of soda and 1.00 g of acid. The quotients are
-$$ \frac{0.02381}{3}\ \unit{mol} = \qty{0.00794}{mol} \text{ for the soda}, \qquad \frac{1.00}{192.123}\ \unit{mol} = \qty{0.00520}{mol} \text{ for the acid}. $$
+$$ \frac{\qty{0.02381}{}}{3}\ \unit{mol} = \qty{0.00794}{mol} \text{ for the soda}, \qquad \frac{\qty{1.00}{}}{\qty{192.123}{}}\ \unit{mol} = \qty{0.00520}{mol} \text{ for the acid}. $$
 The acid is smaller, so it runs out. The gas is $3 \times 0.005205 = 0.015615$ mol, and it weighs $0.015615 \times 44.009 = 0.687$ g.
 
 Glass 5 has the same soda and 3.00 g of acid. The acid now has $3.00/192.123 = 0.0156$ mol, about twice the quotient of the soda. The soda runs out. The gas is $3 \times 0.007936 = 0.02381$ mol, and it weighs 1.048 g. Three times the acid gave about one and a half times the gas.

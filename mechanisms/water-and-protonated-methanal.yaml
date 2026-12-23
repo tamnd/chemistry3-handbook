@@ -1,0 +1,11 @@
+# A lone pair of water makes a bond to the poor carbon atom of protonated methanal, and the second line of C=O goes to oxygen.
+id: water-and-protonated-methanal
+name: water and protonated methanal
+states:
+  - smiles: "[H:1][O:2][H:3].[CH2:4]=[O+:5][H:6]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-0.5, -0.866], 4: [1.9, 0], 5: [2.9, 0], 6: [3.4, 0.866]}
+    arrows:
+      - {from: 2, to: 2-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[H:1][O+:2]([H:3])[CH2:4][O:5][H:6]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-0.5, -0.866], 4: [1.1, 0], 5: [2.2, 0], 6: [2.7, 0.866]}
