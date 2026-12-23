@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="248.47pt" viewBox="0 0 320.84 248.47">
 <!-- figure p3-03-answer-cp-lines from figs/P3/p3-03-answer-cp-lines.py, function answer; fig:tab-answer-cp -->
-<metadata id="m3-figure">{"name": "p3-03-answer-cp-lines", "source": "figs/P3/p3-03-answer-cp-lines.py", "function": "answer", "labels": ["fig:tab-answer-cp"], "sha256": "0a896f883530005533180932b57f5487d234ce89572b49151e1bc753f6ffacc6", "kind": "graph", "alt": "Above, the two lines of heat capacity that cross at 600 K. Below, the heat of the reaction: it falls from minus 50, steepest at 300 K, is flat at 600 K, and climbs back to minus 50 at 900 K."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-answer-cp-lines", "source": "figs/P3/p3-03-answer-cp-lines.py", "function": "answer", "labels": ["fig:tab-answer-cp"], "sha256": "5dfd431ed86deaf716389623227af5a73a39a4fa1a9091f6e2f380466abc79aa", "kind": "graph", "alt": "Above, the two lines of heat capacity that cross at 600 K. Below, the heat of the reaction: it falls from minus 50, steepest at 300 K, is flat at 600 K, and climbs back to minus 50 at 900 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -213,17 +213,17 @@
 <use xlink:href="#glyph-1-8" x="33.407" y="133.046"/>
 </g>
 <g fill="#374151">
-<use xlink:href="#glyph-0-11" x="159.883" y="188.939"/>
-<use xlink:href="#glyph-0-2" x="164.715" y="188.939"/>
-<use xlink:href="#glyph-0-4" x="168.804" y="188.939"/>
+<use xlink:href="#glyph-0-11" x="194.223" y="209.051"/>
+<use xlink:href="#glyph-0-2" x="199.055" y="209.051"/>
+<use xlink:href="#glyph-0-4" x="203.143" y="209.051"/>
 </g>
 <g fill="#374151">
-<use xlink:href="#glyph-0-12" x="173.868" y="188.939"/>
-<use xlink:href="#glyph-0-1" x="178.681" y="188.939"/>
-<use xlink:href="#glyph-0-0" x="182.681" y="188.939"/>
+<use xlink:href="#glyph-0-12" x="208.208" y="209.051"/>
+<use xlink:href="#glyph-0-1" x="213.021" y="209.051"/>
+<use xlink:href="#glyph-0-0" x="217.021" y="209.051"/>
 </g>
 <g fill="#374151">
-<use xlink:href="#glyph-0-1" x="185.947" y="188.939"/>
+<use xlink:href="#glyph-0-1" x="220.286" y="209.051"/>
 </g>
 <g fill="#374151">
 <use xlink:href="#glyph-0-6" x="97.318" y="143.426"/>

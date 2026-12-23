@@ -29,7 +29,7 @@ def answer(c):
     g.axes("", "", "", "", xticks=(300, 600, 900), yticks=(-54, -52, -50, -48))
     c.path([tuple(g(t, heat(t))) for t in np.linspace(300, 900, 90)], color=STOCK, width=2.2)
     c.segment(tuple(g(600, -56)), tuple(f(600, 80)), color="muted", width=0.8, dash="dotted")
-    words(c, *g(600, -53.3), "flat here", STOCK)
+    words(c, *g(690, -55.2), "flat here", STOCK)
     words(c, *g(490, -49), "steepest at the start", STOCK, pos="center")
     c.text((0.3, 8.5), r"$C_p$", color="mutedtext", pos="right", gap=0)
     c.text((1.75, 4.55), r"$\Delta H$ \strut in kJ/mol", color="mutedtext", pos="right", gap=0)

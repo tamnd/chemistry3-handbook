@@ -30,7 +30,7 @@ We need 802.3. That is 12.0 above the first line, and the step between the lines
 *How sure?* A paper that computes the same case has 2326 K [@marzouk2023].
 :::
 
-Look at the column of nitrogen. It takes 64 percent of the heat, and it does nothing for it. What if you leave it out? With pure oxygen the same account gives 5210 K. This is the reason why a welder has a bottle of oxygen and not only one of gas.
+Look at the column of nitrogen. It takes 64 percent of the heat, and it does nothing for it. What if you leave it out? With pure oxygen the same account gives 5210 K. (The paper has 5170 K for this case, less than one percent below us.) This is the reason why a welder has a bottle of oxygen and not only one of gas.
 
 ::: figure fig:tab-nitrogen {fig=p3-03-nitrogen-is-a-load width=1}
 What one molecule of methane has to warm. In air there are more than ten molecules at the end, and in oxygen only three.
@@ -40,7 +40,7 @@ What one molecule of methane has to warm. In air there are more than ten molecul
 
 There is no methane flame of 5210 K. What is wrong with our account? We assumed that carbon dioxide and water stay whole. Above 2000 K some of them break:
 $$ \ce{CO2 -> CO + 1/2 O2}, \qquad \ce{H2O -> H2 + 1/2 O2}. $$
-Breaking takes heat back. At 2000 K it is 278 kJ for a mole of carbon dioxide and 252 kJ for a mole of water. @fig:tab-falls has the share that is broken. At 2000 K it is one or two percent. At 3000 K almost half of the carbon dioxide is gone.
+Breaking takes heat back. At 2000 K it is 278 kJ for a mole of carbon dioxide and 252 kJ for a mole of water. @fig:tab-falls has the share that is broken. At 2000 K it is one or two percent of the carbon dioxide and half a percent of the water. At 3000 K almost half of the carbon dioxide is gone.
 
 ::: figure fig:tab-falls {fig=p3-03-falls-apart width=0.95}
 The share of each gas that is broken, if the gas is pure and at 1 bar. In Chapter 12 you will compute such curves. Here they come from the equilibrium constants of [@janaf1998].

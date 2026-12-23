@@ -48,7 +48,7 @@ $\Delta U$ and $\Delta H$ for the five reactions. On this scale the two bars of 
 We left out $pV$ of the solids and liquids. Is that honest? Compute one. A mole of water has 18 mL. At 1 bar its $pV$ is $\qty{1.0e5}{Pa} \times \qty{1.8e-5}{m^3} = \qty{1.8}{J}$. A mole of gas has 2479 J. @fig:tab-condensed has one more, a stone. The mistake is one part in a thousand of a correction that is small already.
 
 ::: figure fig:tab-condensed {fig=p3-03-condensed-hardly-matters width=0.95}
-$pV$ of one mole at 1 bar and 25 °C. The gas has more than a hundred times as much as the water or the stone. Volumes from [@robie1995].
+$pV$ of one mole at 1 bar and 25 °C. The gas has many hundred times as much as the water or the stone. Volumes from [@robie1995].
 :::
 
 So you may drop them at pressures around that of the air. At the bottom of the sea, or in the factory of Chapter 13, you would look again.

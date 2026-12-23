@@ -92,7 +92,7 @@ The answer to @exr:tab-cp-lines. The slope of the lower curve is the gap of the 
 :::
 
 ::: solution exr:tab-sugar-rise
-In the head: 16,000 J into 14,000 J/K is a bit more than 1 K. With all digits: $16{,}510/14{,}305 = 1.15$ K. For 3 K you take $3 \times 14{,}305/16{,}510 = 2.6$ g.
+In the head: 16,000 J into 14,000 J/K is a bit more than 1 K. With all digits: $16{,}510/14{,}305 = 1.15$ K. For 3 K you would need $3 \times 14{,}305/16{,}510 = 2.6$ g. That is on paper only. If the instructions of the vessel allow less, you take less and live with a smaller rise.
 
 With 20 g the first reason is the danger. The steel vessel is built for one or two grams of sample. A larger sample gives more heat and more pressure than the wall is made for, and the vessel can burst. The largest sample stands in the instructions of the vessel, and a trained person keeps to it.
 

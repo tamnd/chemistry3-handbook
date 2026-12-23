@@ -19,7 +19,7 @@ def check(c):
     lo, hi = (lambda t: YA + X * S1 * (t - TA)), (lambda t: YB + X * S2 * (t - TB))
     low, high = YA + S1 * (TM - TA), YB + S2 * (TM - TB)
     assert abs(low - 0.45) < 1e-9 and abs(high - 3.25) < 1e-9
-    knots = [(TA, lo(TA)), (5.0, 0.62), (5.6, 1.4), (6.3, 2.5), (7.3, 3.3), (8.5, 3.62), (10.0, 3.52), (TB, YB)]
+    knots = [(TA, lo(TA)), (5.0, 0.62), (5.6, 1.4), (6.3, 2.5), (7.3, 3.3), (8.5, 3.60), (10.0, 3.46), (TB, YB)]
     pts = _smooth(knots)
     c.path([tuple(f(0, lo(0))), *[tuple(f(*p)) for p in pts], tuple(f(16, hi(16)))], color=STOCK, width=1.8)
     c.segment(tuple(f(TA, lo(TA))), tuple(f(TM + 1, lo(TM + 1))), color=STOCK, width=1.0, dash="dashed")

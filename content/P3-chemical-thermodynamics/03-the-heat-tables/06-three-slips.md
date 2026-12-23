@@ -25,7 +25,7 @@ Two researchers in Sweden asked students at two universities what enthalpy is, i
 :::
 
 ::: misconception mis:tab-one-number (The heat of a reaction is not one number for all temperatures)
-"The heat of the ammonia reaction is −92 kJ/mol. That is a property of the reaction." In which sentence is the word missing that makes it true?
+"The heat of the ammonia reaction is −92 kJ/mol. That is a property of the reaction." Which words are missing in the first sentence?
 
-It should say "at 25 °C". At 450 °C the same reaction gives 106 kJ (@sec:tab-two-ways), because hot reactants and hot products do not carry the same heat. For many reactions the change is small, and near room temperature you may forget it. It gets large when the number of gas molecules changes, when the way is long, or when something boils. We found no study that counts this slip.
+The words "at 25 °C" are missing. At 450 °C the same reaction gives 106 kJ (@sec:tab-two-ways), because hot reactants and hot products do not carry the same heat. For many reactions the change is small, and near room temperature you may forget it. It gets large when the number of gas molecules changes, when the way is long, or when something boils. We found no study that counts this slip.
 :::

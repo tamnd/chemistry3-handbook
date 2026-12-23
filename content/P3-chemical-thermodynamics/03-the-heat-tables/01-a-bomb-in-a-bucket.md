@@ -36,9 +36,9 @@ His thermometer was a platinum wire. Its electric resistance grows when it gets 
 The readings of 27 January 1913. The heater was on for 300 seconds. Lower row: the parts before and after, with the scale made larger. In the moving figure you slide the moment of the step until the two grey areas are equal. Data: [@dickinson1915, page 228].
 :::
 
-Look at the lower row first. Before the heater is switched on, the thermometer is already moving. It climbs by 0.0105 K in each minute. Why? The jacket around the bucket is kept a few degrees warmer than the water, so heat leaks in, and the stirrer adds a little work. After the heating the water is about as warm as the jacket. Now the thermometer falls, by 0.001 K in a minute.
+Look at the lower row first. Before the heater is switched on, the thermometer is already moving. It climbs by 0.0105 K in each minute. Why? The jacket around the bucket is kept a few degrees warmer than the water, so heat leaks in, and the stirrer adds a little work. After the heating the water is nearly as warm as the jacket, so hardly any heat comes from there. Now the thermometer even falls, by 0.001 K in a minute. The paper gives the numbers, but on this page it does not say where the small loss goes.
 
-So there is never a moment with "the temperature before" and "the temperature after". The last reading before the heater is 0.087 K above the first one. Which one do you take?
+So there is never a moment with "the temperature before" and "the temperature after". The last reading before the heater is 0.089 K above the first one. Which one do you take?
 
 ## Two lines and one moment {#sec:tab-room}
 
