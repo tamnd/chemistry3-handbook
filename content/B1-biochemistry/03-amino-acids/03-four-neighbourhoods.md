@@ -6,7 +6,7 @@ You have the plan. Now come the twenty ends. If you try to learn them in the ord
 
 ## A map with two directions {#sec:ami-map}
 
-Ask each side chain two questions. *How large are you?* And: *would you sooner be in water or out of it?* (A molecule has no wish. The question is short for: where is its energy lower?) The first answer is a volume. For the second one Jack Kyte and Russell Doolittle made a scale in 1982, which goes from $-4.5$ for the side chain that water holds best to $+4.5$ for the one that leaves water most easily [@wikipediaaminoacid2026].
+Ask each side chain two questions. *How large are you?* And: *would you sooner be in water or out of it?* (A molecule has no wish. The question is short for: where is its energy lower?) The first answer is a volume. For the second one Jack Kyte and Russell Doolittle made a scale in 1982. It goes from $-4.5$ for the side chain that water holds best to $+4.5$ for the one that leaves water most easily [@wikipediaaminoacid2026].
 
 With two answers each side chain has a place on a map (@fig:ami-map). Take a minute and walk around in it. Do not learn a name yet. Look only at the colours and the signs. Which of them share a corner?
 

@@ -10,7 +10,7 @@ Two proteins, taken apart and counted. The bars give the share of each kind of p
 
 The same twenty kinds of parts are on both lists. In the first list almost half of all parts are of *one* kind, the smallest of the twenty, and hardly a part has a charge. In the second list no kind is in front, and one part in five has a charge. *Which list is the thread, and which one is the tool?* Make your guess now. In @sec:ami-two-lists you can give the reason.
 
-Many people meet the twenty amino acids as twenty names to learn by heart, and a week later the names are gone. This chapter does something else. It draws one plan once, hangs twenty different ends on it, and sorts the ends by a single question: *what does water do with this one?* After that you need no names to say what a part does. You need its place on a map.
+Many people meet the twenty amino acids as twenty names to learn by heart, and a week later the names are gone. This chapter does something else. It draws one plan once and hangs twenty different ends on it. Then it sorts the ends by a single question: *what does water do with this one?* After that you need no names to say what a part does. You need its place on a map.
 
 ::: figure fig:ami-three-views {fig=b1-03-three-views-glycine width=1}
 Glycine, the smallest amino acid, in three views. White crystals in a dish. One molecule of it in water at pH 7, with a plus at one end and a minus at the other. The formula, and the shares of the two charges.

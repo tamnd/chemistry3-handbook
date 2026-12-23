@@ -43,4 +43,6 @@ The charge of lysozyme against the pH, computed from its letters in three ways. 
 
 *Step 6.* The new value for arginine moves the zero from 10.7 to 10.8 only. At this pH arginine has lost only one proton in forty, so its value hardly matters. Without the tyrosines the zero goes to 11.5, a little *beyond* the measured value. So "tyrosine keeps its proton longer than in a short chain" is a good suspect. It is not a proof. A lysine with a minus neighbour would hold its proton longer, too, and it would also raise the zero.
 
-This is how such a model is used in earnest. *It gives a number that is good to about half a unit, and the rest is a question to the structure.* For most proteins that is enough to say on which side of pH 7 the zero lies, and in which direction the protein moves between two plates.
+This is how such a model is used in earnest. It gives a number that is *good to about half a unit*. The rest is a question to the structure.
+
+For most proteins that is enough to say on which side of pH 7 the zero lies, and in which direction the protein moves between two plates.

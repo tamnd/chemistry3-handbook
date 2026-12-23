@@ -181,7 +181,7 @@ By @eq:ami-pi-two the isoelectric point is $\Delta/2$ away from both values. For
 
 *(b)* Each group has the slope $-\ln(10)\,\theta(1 - \theta)$. With $\theta = s$ for one and $\theta = 1 - s$ for the other, both products are $s(1 - s)$. The two slopes add.
 
-*(c)* $\Delta/2 = 3.715$, so $s = 1/(1 + 5188) = 1.9 \times 10^{-4}$. The slope is $-2 \times 2.303 \times 1.9 \times 10^{-4} = -8.9 \times 10^{-4}$. Over one unit of pH the curve bends a little, and the change is about 0.001.
+*(c)* $\Delta/2 = 3.715$, so $s = 1/(1 + 5188) = 1.93 \times 10^{-4}$. The slope is $-2 \times 2.303 \times 1.93 \times 10^{-4} = -8.9 \times 10^{-4}$. Over one unit of pH the curve bends a little, and the change is about 0.001.
 
 *(d)* One could look for the pH at which glycine stands still between two plates. But at pH 5.6 and at pH 6.6 it has less than a thousandth of a charge, and it stands still there too, as far as an eye can see. The number 6.065 comes from the *two values*, which are measured well, and from the mean. If each of them is good to 0.02, the mean is good to about the same.
 :::
@@ -235,5 +235,5 @@ For (c), put a mark under each G and count the steps between the marks.
 
 *(c)* G P M, G P S, G P R, G L P: the chain is made of triplets, and each one begins with glycine. A third is 33.3 percent. The list has 33.6, so nearly all of the glycine is in this row.
 
-*(d)* A place where only glycine fits must be so tight that even the $\ce{CH3}$ of alanine is too large. Three chains wind around each other in this thread, and each third part points into the middle, where there is no room. The thread is *collagen*, which holds your skin and your bones together. Lists of parts can say a lot.
+*(d)* A place where only glycine fits must be so tight that even the $\ce{CH3}$ of alanine is too large. Three chains wind around each other in this thread, and each third part points into the middle, where there is no room. The thread is *collagen*, which holds your skin and your bones together. A list of parts can say much about a shape.
 :::

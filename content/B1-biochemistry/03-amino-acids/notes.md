@@ -30,4 +30,4 @@ The two tables of $\mathrm{p}K_\mathrm{a}$ values in this chapter differ by up t
 2. Two scales put tyrosine in different places. How would you find out which one is better, and better for what?
 3. Is it good to learn the twenty names by heart in the first week? What would you learn by heart in their place?
 
-And one thing to show: write four side chains on four sheets, $\ce{CH2OH}$, $\ce{CH2COO-}$, $\ce{CH2CH(CH3)2}$ and $\ce{CH2CH2CH2CH2NH3+}$, and lay a long strip of paper on the table with "in the water" at one end and "out of the water" at the other. Ask people to lay the sheets down in order, and to say why. It needs only paper and pencil.
+And one thing to show: write four side chains on four sheets, $\ce{CH2OH}$, $\ce{CH2COO-}$, $\ce{CH2CH(CH3)2}$ and $\ce{CH2CH2CH2CH2NH3+}$, and lay a long strip of paper on the table. One end is "in the water" and the other is "out of the water". Ask people to lay the sheets down in order, and to say why. It needs only paper and pencil.

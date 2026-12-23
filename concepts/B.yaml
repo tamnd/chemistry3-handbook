@@ -11,7 +11,7 @@
     vi: amino acid
   forms:
     en: [amino acids]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [functional-group]
 - id: peptide-bond
   term:
@@ -79,7 +79,7 @@
     vi: ion lưỡng cực
   forms:
     en: [zwitterions]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [amino-acid]
 - id: side-chain
   term:
@@ -87,7 +87,7 @@
     vi: mạch bên
   forms:
     en: [side chains]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [amino-acid]
 - id: isoelectric-point
   term:
@@ -95,7 +95,7 @@
     vi: điểm đẳng điện
   forms:
     en: [isoelectric points]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/04-charge-and-ph
   prerequisites: [zwitterion, acid-constant]
 - id: amino-acid-residue
   term:

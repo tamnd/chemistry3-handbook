@@ -21,7 +21,7 @@ pH 7 is neutral, and at the isoelectric point the molecule is neutral. So the is
 
 The word *neutral* has two meanings here. For *water* it says that there are as many $\ce{H+}$ as $\ce{OH-}$. For a *molecule* it says that it has as many plus as minus charges. The first is a property of water, and the second depends on the groups of the molecule. Aspartic acid is neutral at 2.77, glycine at 6.06, lysine at 9.74 (@ex:ami-asp-lys) and lysozyme at about 11.
 
-Not even an amino acid with "one acid and one base" has its zero at 7. The two values, 2.35 and 9.78, are not equally far from 7. The acid group is stronger than the base is, so the zero lies on the sour side.
+Not even an amino acid with "one acid and one base" has its zero at 7. The two values, 2.35 and 9.78, are not equally far from 7. The acid group is stronger than the base is, so the zero lies on the sour side (@sec:charge-and-ph).
 :::
 
 Both ideas come from leaving out one word. The first leaves out *at which pH*, and the second leaves out *neutral for whom*. When a sentence about a charge sounds strange to you, put the missing word in.

@@ -11,7 +11,9 @@ $$ z = \sum_{\text{plus}} \frac{1}{1 + 10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}}
 
 The first sum runs over the amino end, Lys, Arg and His. The second one runs over the acid end, Asp, Glu, Cys and Tyr. No single molecule has a charge of 0.17. A molecule has a whole number of charges at each moment, and $z$ is the mean over many molecules, or over a long time for one.
 
-Which $\mathrm{p}K_\mathrm{a}$ do you put in? Here is a trap that has caught many tables, and the first plan of this volume too. *A group in a free amino acid is not the same as the group in a chain.* In free glycine the acid group sits beside an $\ce{NH3+}$, which helps the proton to leave, and it has 2.35. At the end of a chain this neighbour is gone. There the measured value is 3.67. So there are two sets of numbers, and one sum takes all its numbers from *one* set.
+Which $\mathrm{p}K_\mathrm{a}$ do you put in? Here is a trap that has caught many tables.
+
+*A group in a free amino acid is not the same as the group in a chain.* In free glycine the acid group sits beside an $\ce{NH3+}$, which helps the proton to leave, and it has 2.35. At the end of a chain this neighbour is gone. There the measured value is 3.67. So there are two sets of numbers, and one sum takes all its numbers from *one* set.
 
 | Group | In a chain | Free amino acid |
 | ------------------- | ---------- | -------------------------------------- |
