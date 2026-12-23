@@ -1,0 +1,8 @@
+"Two ovals that overlap. The left one is your list with 11 things, the right one is the list of the other person with 9 things. Six dots lie in both, five only in yours, three only in the other. Outside of both ovals are three empty rings, one of them broken: the two or three things that nobody has seen.": "Hai hình bầu dục chồng lên nhau một phần. Hình bên trái là danh sách của bạn có 11 thứ, hình bên phải là danh sách của người kia có 9 thứ. Sáu chấm nằm trong cả hai, năm chấm chỉ có ở hình của bạn, ba chấm chỉ có ở hình kia. Bên ngoài cả hai hình có ba vòng rỗng, một vòng vẽ nét đứt: hai hoặc ba thứ mà chưa ai thấy."
+"your list: $n_1 = 11$": "danh sách của bạn: $n_1 = 11$"
+"the other list: $n_2 = 9$": "danh sách kia: $n_2 = 9$"
+"on both: $b = 6$": "trên cả hai: $b = 6$"
+"on paper: 14": "trên giấy: 14"
+"in all: about 16.5": "tất cả: khoảng 16,5"
+"seen by nobody:": "chưa ai thấy:"
+"2 or 3": "2 hoặc 3"

@@ -192,7 +192,7 @@ For the wine this is 0.14 mg/L.
 (d) If the limit is half of what is allowed, then the allowed value lies three widths above the line. The method would miss it once in 740 times. Two readings of two samples are better still.
 :::
 
-## Longer problems
+## An evening each
 
 ::: hint exr:cal-volume-grows
 Count the amount and the volume apart, and only then divide.
