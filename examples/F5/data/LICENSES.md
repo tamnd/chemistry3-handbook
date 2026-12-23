@@ -16,3 +16,5 @@ The licence of all files in this table is CC BY 4.0, as for the text of the book
 | `03-slipped.csv` | 3 | invented | nine temperatures that stand one line too low beside their times; the heater went on at 3.0 min |
 | `03-sample-first.csv` | 3 | computed | 0.62 exp(-((x-520)/45)^2) + 0.31 exp(-((x-610)/30)^2) + 0.04 at x = 420 to 700 nm in steps of 20 nm, with three decimals |
 | `03-sample-second.csv` | 3 | computed | each number of `03-sample-first.csv` times 0.5 and plus 0.020, with three decimals |
+| `05-cup.csv` | 5 | computed | a cup in a room of 21 °C: 21 + u/(1 - u/60) + 3 exp(-t/1.5) with u = 16.1 exp(-0.014 t), t in minutes, with one decimal; nobody measured it |
+| `05-run-26.csv` | 5 | computed | a copy of the 16 readings of run 26 in `data/P2/daniels-johnston-1921`; the last line of that file has the word `inf` and is left out, no number is changed |
