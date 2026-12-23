@@ -52,12 +52,15 @@ def floor(c, b, y, under=FLOOR):
     c.path(box(*b, 0.3), closed=True, color="#C9B99C", width=1.0, layer=MAIN)
 
 
-def yard(c, b, y, sun=None):
-    """A yard under the sky in the box b, with the edge of the yard y centimetres above its foot, and the Sun at `sun`."""
+def yard(c, b, y, sun=None, n=None):
+    """A yard under the sky in the box b, with the edge of the yard y centimetres above its foot, the Sun at `sun`, and the
+    number n of the picture again, because the sky covers it."""
     a = ground(c, *b, floor=b[1] + y, wall=SKY, under=YARD)
     if sun:
         the_sun(Art(c, sun, 0.55))
     c.path(box(*b, 0.3), closed=True, color="#C9B99C", width=1.0, layer=MAIN)
+    if n:
+        number(c, (b[0] + 0.5, b[3] - 0.5), n)
     return a
 
 
@@ -131,11 +134,11 @@ def star(a, wet=1.0, color=WATER):
     """A star that a wet finger painted, one unit from the middle to a tip. `wet` from 1 to 0: the middle stays longest."""
     tips = [(math.cos(math.radians(90 + 144 * k)), 0.62 * math.sin(math.radians(90 + 144 * k))) for k in range(6)]
     for p, q in zip(tips, tips[1:], strict=False):
-        n = 26
-        for i in range(n):
-            u, v = ((p[0] + (q[0] - p[0]) * s, p[1] + (q[1] - p[1]) * s) for s in (i / n, (i + 1) / n))
-            if math.hypot((u[0] + v[0]) / 2, (u[1] + v[1]) / 1.24) <= wet * 1.02:
-                a.stroke([u, v], color, 5.6 * (0.55 + 0.45 * wet) * a.size)
+        s = np.linspace(0, 1, 60)[:, None]
+        r = np.asarray(p) + s * (np.asarray(q) - np.asarray(p))
+        r = r[np.hypot(r[:, 0], r[:, 1] / 0.62) <= wet * 1.02]
+        if len(r) > 1:
+            a.stroke(r, color, 5.0 * (0.55 + 0.45 * wet) * a.size, soft=False)
 
 
 def tray(a, w=2.0, h=0.85):
