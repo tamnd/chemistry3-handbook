@@ -83,19 +83,19 @@
 - id: speciation
   term:
     en: speciation
-  home: A1/04-speciation
+  home: A1/04-speciation/01-one-name-four-forms
   prerequisites: [chemical-equilibrium]
 - id: proton-balance
   term:
     en: proton balance
   forms:
     en: [proton balances]
-  home: A1/04-speciation
+  home: A1/04-speciation/03-nothing-is-lost-nothing-is-charged
   prerequisites: [speciation, acid]
 - id: mean-charge
   term:
     en: mean charge
-  home: A1/04-speciation
+  home: A1/04-speciation/02-the-shares
   prerequisites: [speciation]
 - id: titration
   term:

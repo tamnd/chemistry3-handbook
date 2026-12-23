@@ -1,0 +1,47 @@
+# A1, chapter 4. A hundred molecules of an acid at the pH of the slider. The digit in a dot is the number of protons that it
+# has lost. The constants are those of figs/A1/_a1_numbers.py. The still picture is figs/A1/a1-04-ph-slider-crowd.py.
+inputs:
+  - key: acid
+    label: {en: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 carbon dioxide in water, 5 ethanoic", vi: "Axit: 1 citric, 2 phosphoric, 3 tartaric, 4 carbon dioxide trong nước, 5 ethanoic"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 0
+    max: 14
+    step: 0.1
+    start: 3
+readout:
+  - key: best
+    label: {en: "Protons lost by the most common form", vi: "Số proton đã mất của dạng nhiều nhất"}
+    unit: ""
+    digits: 0
+  - key: top
+    label: {en: "Its share", vi: "Tỉ lệ của dạng đó"}
+    unit: "%"
+    digits: 1
+  - key: z
+    label: {en: "Mean charge given up", vi: "Điện tích trung bình đã cho đi"}
+    unit: ""
+    digits: 2
+say:
+  alone:
+    en: "Nearly the whole crowd is one form. Here you may write one formula and mean it."
+    vi: "Gần như cả đám là một dạng. Ở đây bạn có thể viết một công thức và hiểu đúng như vậy."
+  mostly:
+    en: "One form leads, and its neighbour is there too."
+    vi: "Một dạng chiếm phần lớn, và dạng bên cạnh cũng có mặt."
+  mixed:
+    en: "No form has a clear majority. You are near a constant, where neighbours are equal."
+    vi: "Không dạng nào chiếm đa số rõ rệt. Bạn đang ở gần một hằng số, nơi hai dạng kề nhau bằng nhau."
+# By hand, citric acid at pH 5: the rungs are 10^1.872, 10^0.239 and 10^-1.396, the terms 1, 74.473, 129.12 and 5.1880,
+# the sum 209.78, so 61.55 percent have lost two and the mean is (74.473 + 258.24 + 15.564) / 209.78 = 1.6602.
+checks:
+  - in: {acid: 1, ph: 5}
+    out: {best: 2, top: 61.550197268926524, z: 1.6601957523832542, say: mostly}
+  - in: {acid: 2, ph: 4.7}
+    out: {best: 1, top: 99.40604874226574, say: alone}
+  - in: {acid: 5, ph: 4.8}
+    out: {best: 1, top: 52.47325881546474, say: mixed}
