@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure a1-07-two-runs-two-metals from figs/A1/a1-07-two-runs-two-metals.py, function runs; fig:edt-two-runs -->
-<metadata id="m3-figure">{"name": "a1-07-two-runs-two-metals", "source": "figs/A1/a1-07-two-runs-two-metals.py", "function": "runs", "labels": ["fig:edt-two-runs"], "sha256": "cf33f650b9653c6456dea293439e11f57794b23c7162b2334d06fb24870bb97f", "kind": "graph", "alt": "Two bars on a scale of millilitres of EDTA. The run at pH 10 needs 12.50 mL for calcium and magnesium together. The run at pH 12 needs 8.00 mL for calcium. The difference is 4.50 mL, or 0.90 mmol/L of magnesium."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-two-runs-two-metals", "source": "figs/A1/a1-07-two-runs-two-metals.py", "function": "runs", "labels": ["fig:edt-two-runs"], "sha256": "b1202ed3e611ca0f113c09f56cf809d7944dfe6ea215a30d0ac32c0aa741af9c", "kind": "graph", "alt": "Two bars on a scale of millilitres of EDTA. The run at pH 10 needs 12.50 mL for calcium and magnesium together. The run at pH 12 needs 8.00 mL for calcium. The difference is 4.50 mL, or 0.90 mmol/L of magnesium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

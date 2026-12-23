@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="167.12pt" viewBox="0 0 386.72 167.12">
 <!-- figure a1-07-check-count-the-bonds from figs/A1/a1-07-check-count-the-bonds.py, function bonds; fig:edt-check-bonds -->
-<metadata id="m3-figure">{"name": "a1-07-check-count-the-bonds", "source": "figs/A1/a1-07-check-count-the-bonds.py", "function": "bonds", "labels": ["fig:edt-check-bonds"], "sha256": "4835df06b4a1ada9a76cdd5ee89b721f5213901b2843ceb18fc5221645729ddd", "kind": "structure", "alt": "Four skeletal formulas. EDTA, C10H16N2O8, has two nitrogens and four acid groups. Nitrilotriacetic acid, C6H9NO6, has one nitrogen and three acid groups. Glycine has one nitrogen and one acid group, and ethane-1,2-diamine has two nitrogens."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-check-count-the-bonds", "source": "figs/A1/a1-07-check-count-the-bonds.py", "function": "bonds", "labels": ["fig:edt-check-bonds"], "sha256": "36914816c8e9018d25c3ef2fcfcc06c869a7938cf73bad067eb8f496d3987f4a", "kind": "structure", "alt": "Four skeletal formulas. EDTA, C10H16N2O8, has two nitrogens and four acid groups. Nitrilotriacetic acid, C6H9NO6, has one nitrogen and three acid groups. Glycine has one nitrogen and one acid group, and ethane-1,2-diamine has two nitrogens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

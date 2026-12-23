@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.28pt" height="198.07pt" viewBox="0 0 364.28 198.07">
 <!-- figure a1-07-ladder-of-grips from figs/A1/a1-07-ladder-of-grips.py, function grips; fig:edt-grips -->
-<metadata id="m3-figure">{"name": "a1-07-ladder-of-grips", "source": "figs/A1/a1-07-ladder-of-grips.py", "function": "grips", "labels": ["fig:edt-grips"], "sha256": "951f6be2a3c97aaaa61531d9073f7db984fec12410362c60da9eec672b171f08", "kind": "graph", "alt": "Two ladders from 3 to 11 in powers of ten. For magnesium EDTA stands at 8.35 and calmagite at 5.69. For calcium EDTA stands at 10.25 and calmagite at 3.64."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-ladder-of-grips", "source": "figs/A1/a1-07-ladder-of-grips.py", "function": "grips", "labels": ["fig:edt-grips"], "sha256": "7b949ec7a6cbf4139258026b75518dbfa1e32cea40195b0efed75bc5c540cef8", "kind": "graph", "alt": "Two ladders from 3 to 11 in powers of ten. For magnesium EDTA stands at 8.35 and calmagite at 5.69. For calcium EDTA stands at 10.25 and calmagite at 3.64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

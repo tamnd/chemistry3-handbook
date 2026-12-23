@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-07-share-of-y4 from figs/A1/a1-07-share-of-y4.py, function share; fig:edt-share -->
-<metadata id="m3-figure">{"name": "a1-07-share-of-y4", "source": "figs/A1/a1-07-share-of-y4.py", "function": "share", "labels": ["fig:edt-share"], "sha256": "48d7c74a9c800971eb30d618708b7e45e265fb23ba13c6842d5de48a0247e08f", "kind": "graph", "alt": "The share of Y4- against the pH, two times. On the axis in powers of ten it rises from about ten to the minus 13 at pH 2 over 3.8 in a thousand million at pH 4 to 0.365 at pH 10 and then to one. On the ordinary axis the curve lies on zero up to pH 8 and rises to one between pH 9 and 12."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-share-of-y4", "source": "figs/A1/a1-07-share-of-y4.py", "function": "share", "labels": ["fig:edt-share"], "sha256": "861a6b33a69a8c36b599bc4867fb6fdb1e7b0428cc6da653b8f049db6d4e01eb", "kind": "graph", "alt": "The share of Y4- against the pH, two times. On the axis in powers of ten it rises from about ten to the minus 13 at pH 2 over 3.8 in a thousand million at pH 4 to 0.365 at pH 10 and then to one. On the ordinary axis the curve lies on zero up to pH 8 and rises to one between pH 9 and 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-07-check-lowest-ph from figs/A1/a1-07-check-lowest-ph.py, function check; fig:edt-check-ph -->
-<metadata id="m3-figure">{"name": "a1-07-check-lowest-ph", "source": "figs/A1/a1-07-check-lowest-ph.py", "function": "check", "labels": ["fig:edt-check-ph"], "sha256": "47186888054774e77ff0910babd376229ca2b17de0a2081b64d13e34759384e5", "kind": "graph", "alt": "The logarithm of the conditional constant against the pH. The curve of the metal X crosses the dashed line at 8 near pH 3, reaches 14 at pH 6 and ends at 18.6. Calcium crosses the line at pH 7.6 and ends at 10.7."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-check-lowest-ph", "source": "figs/A1/a1-07-check-lowest-ph.py", "function": "check", "labels": ["fig:edt-check-ph"], "sha256": "7ce8d7a367555616de56888c010b4590774b8e571d2596ce9ce598458cc22368", "kind": "graph", "alt": "The logarithm of the conditional constant against the pH. The curve of the metal X crosses the dashed line at 8 near pH 3, reaches 14 at pH 6 and ends at 18.6. Calcium crosses the line at pH 7.6 and ends at 10.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

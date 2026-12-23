@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.27pt" viewBox="0 0 378.1 180.27">
 <!-- figure a1-07-proton-and-metal-compete from figs/A1/a1-07-proton-and-metal-compete.py, function compete; fig:edt-compete -->
-<metadata id="m3-figure">{"name": "a1-07-proton-and-metal-compete", "source": "figs/A1/a1-07-proton-and-metal-compete.py", "function": "compete", "labels": ["fig:edt-compete"], "sha256": "0c9b30ee426e96aafd7ff29c1cf0ed21fa0d390cb0e8a7813372128d016da7d5", "kind": "particles", "alt": "Two panels with twenty claws each. At pH 5, 19 of the free claws hold two protons and one holds one. With calcium 17 claws are closed, and 3 claws and 3 calcium ions stay free. At pH 10, 13 claws hold one proton and 7 have none. With calcium all 20 are closed."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-proton-and-metal-compete", "source": "figs/A1/a1-07-proton-and-metal-compete.py", "function": "compete", "labels": ["fig:edt-compete"], "sha256": "4e0aaf0106def38d6f4f0fa44c3ae7144d1d768c13a730b545322396b3865d26", "kind": "particles", "alt": "Two panels with twenty claws each. At pH 5, 19 of the free claws hold two protons and one holds one. With calcium 17 claws are closed, and 3 claws and 3 calcium ions stay free. At pH 10, 13 claws hold one proton and 7 have none. With calcium all 20 are closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

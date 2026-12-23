@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a1-07-dye-holds-then-lets-go from figs/A1/a1-07-dye-holds-then-lets-go.py, function lets_go; fig:edt-dye-lets-go -->
-<metadata id="m3-figure">{"name": "a1-07-dye-holds-then-lets-go", "source": "figs/A1/a1-07-dye-holds-then-lets-go.py", "function": "lets_go", "labels": ["fig:edt-dye-lets-go"], "sha256": "4673ed3968d9e0333acf8498a689894e943347a52eee61b9e0e77e00b02b2611", "kind": "particles", "alt": "Three flasks with a crowd under each. Before the end the flask is red: 2 magnesium ions are free, 2 sit in claws and 4 on the dye. Near the end it is violet: 6 are in claws, and 2 of the 4 dye molecules still hold one. At the end it is blue: all 8 are in claws and the 4 dye molecules are free."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-dye-holds-then-lets-go", "source": "figs/A1/a1-07-dye-holds-then-lets-go.py", "function": "lets_go", "labels": ["fig:edt-dye-lets-go"], "sha256": "ba2209c9ff61d72611e2575decb343e7baa08282ffa24de8a8705316a63a5d4d", "kind": "particles", "alt": "Three flasks with a crowd under each. Before the end the flask is red: 2 magnesium ions are free, 2 sit in claws and 4 on the dye. Near the end it is violet: 6 are in claws, and 2 of the 4 dye molecules still hold one. At the end it is blue: all 8 are in claws and the 4 dye molecules are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

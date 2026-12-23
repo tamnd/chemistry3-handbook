@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-07-three-ph-three-cliffs from figs/A1/a1-07-three-ph-three-cliffs.py, function cliffs; fig:edt-three-cliffs -->
-<metadata id="m3-figure">{"name": "a1-07-three-ph-three-cliffs", "source": "figs/A1/a1-07-three-ph-three-cliffs.py", "function": "cliffs", "labels": ["fig:edt-three-cliffs"], "sha256": "b62465d60e4defd349211c911829e01f330c189cc49b908ab0ab589bf4ad1003", "kind": "graph", "alt": "pCa against the volume of EDTA at pH 10, 7 and 5. All curves start at 2.6 and lie on each other up to 11 mL at pH 10 and 7. The jump at 12.50 mL is 3.4 units at pH 10, 0.7 at pH 7 and 0.02 at pH 5. At 25 mL they stand at 10.25, 7.39 and 4.26."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-three-ph-three-cliffs", "source": "figs/A1/a1-07-three-ph-three-cliffs.py", "function": "cliffs", "labels": ["fig:edt-three-cliffs"], "sha256": "4174080ce4e6e56dcca4821c6c61e910a0e5b462321798d601288674ef64bc6b", "kind": "graph", "alt": "pCa against the volume of EDTA at pH 10, 7 and 5. All curves start at 2.6 and lie on each other up to 11 mL at pH 10 and 7. The jump at 12.50 mL is 3.4 units at pH 10, 0.7 at pH 7 and 0.02 at pH 5. At 25 mL they stand at 10.25, 7.39 and 4.26."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

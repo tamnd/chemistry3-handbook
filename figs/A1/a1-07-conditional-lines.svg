@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-07-conditional-lines from figs/A1/a1-07-conditional-lines.py, function lines; fig:edt-lines -->
-<metadata id="m3-figure">{"name": "a1-07-conditional-lines", "source": "figs/A1/a1-07-conditional-lines.py", "function": "lines", "labels": ["fig:edt-lines"], "sha256": "31895de62f49a88b1c5ba4f600dfc66245f594f1791fecdac5319504cfd084b6", "kind": "graph", "alt": "The logarithm of the conditional constant against the pH from 0 to 14, for iron(III), zinc, calcium and magnesium. Four curves with the same shape, one above the other. They end at 25.1, 16.5, 10.7 and 8.8. The dashed line at 8 is crossed at pH 1.1 by iron, 4.0 by zinc, 7.6 by calcium and 9.5 by magnesium."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-conditional-lines", "source": "figs/A1/a1-07-conditional-lines.py", "function": "lines", "labels": ["fig:edt-lines"], "sha256": "9d2a0725842511fd7c8579cab1814f17cd1b3f399f0b1fadb740294d34f51570", "kind": "graph", "alt": "The logarithm of the conditional constant against the pH from 0 to 14, for iron(III), zinc, calcium and magnesium. Four curves with the same shape, one above the other. They end at 25.1, 16.5, 10.7 and 8.8. The dashed line at 8 is crossed at pH 1.1 by iron, 4.0 by zinc, 7.6 by calcium and 9.5 by magnesium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

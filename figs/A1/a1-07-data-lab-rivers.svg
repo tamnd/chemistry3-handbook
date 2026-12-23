@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a1-07-data-lab-rivers from figs/A1/a1-07-data-lab-rivers.py, function forty; fig:edt-rivers -->
-<metadata id="m3-figure">{"name": "a1-07-data-lab-rivers", "source": "figs/A1/a1-07-data-lab-rivers.py", "function": "forty", "labels": ["fig:edt-rivers"], "sha256": "b93acf334d361e8f9878f4df8e74bf0b0500dba1ade254c36f64947a98017dbf", "kind": "graph", "alt": "Forty points on axes in powers of ten, calcium from 0.05 to 10 mmol/L to the right and hardness upwards. All points lie on the line of calcium or above it. The Derwent, the Nile, the Bengo and above all the Jordan lie far above the line. The Oder, the Amazon and the Pecos lie near it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-data-lab-rivers", "source": "figs/A1/a1-07-data-lab-rivers.py", "function": "forty", "labels": ["fig:edt-rivers"], "sha256": "29c42a591f0d42bae20abb0c80cc85713f10687e866416f1b75d5570ab2c8dcb", "kind": "graph", "alt": "Forty points on axes in powers of ten, calcium from 0.05 to 10 mmol/L to the right and hardness upwards. All points lie on the line of calcium or above it. The Derwent, the Nile, the Bengo and above all the Jordan lie far above the line. The Oder, the Amazon and the Pecos lie near it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

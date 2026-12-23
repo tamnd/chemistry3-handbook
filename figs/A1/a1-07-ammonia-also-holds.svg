@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.88pt" height="176.67pt" viewBox="0 0 366.88 176.67">
 <!-- figure a1-07-ammonia-also-holds from figs/A1/a1-07-ammonia-also-holds.py, function ammonia; fig:edt-ammonia -->
-<metadata id="m3-figure">{"name": "a1-07-ammonia-also-holds", "source": "figs/A1/a1-07-ammonia-also-holds.py", "function": "ammonia", "labels": ["fig:edt-ammonia"], "sha256": "81302fca3db189bfc1a9d9d1ba609c0284e8dfcc0af177e958ad807dfd27f479", "kind": "graph", "alt": "Bars for the logarithm of the constant. Zinc: 16.50 in the table, 16.06 at pH 10, 10.63 at pH 10 with ammonia. Calcium: 10.69, 10.25 and 10.23."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-ammonia-also-holds", "source": "figs/A1/a1-07-ammonia-also-holds.py", "function": "ammonia", "labels": ["fig:edt-ammonia"], "sha256": "14f65a34a929a5833bede1e60a0b4d6734572bfcf816fbc442f1bbfaa0f52fca", "kind": "graph", "alt": "Bars for the logarithm of the constant. Zinc: 16.50 in the table, 16.06 at pH 10, 10.63 at pH 10 with ammonia. Calcium: 10.69, 10.25 and 10.23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

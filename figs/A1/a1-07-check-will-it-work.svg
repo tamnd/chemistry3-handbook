@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-07-check-will-it-work from figs/A1/a1-07-check-will-it-work.py, function works; fig:edt-check-works -->
-<metadata id="m3-figure">{"name": "a1-07-check-will-it-work", "source": "figs/A1/a1-07-check-will-it-work.py", "function": "works", "labels": ["fig:edt-check-works"], "sha256": "e6a70e88778edd155aaff10b520c40b5df6d04343e1107396ae2591f7ee44f6b", "kind": "graph", "alt": "Three curves of pMg against the volume of EDTA. At 25 mL curve A stands at 7.5, curve B at 8.4 and curve C at 5.5. B has the highest cliff at 12.5 mL, and C has nearly none."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-check-will-it-work", "source": "figs/A1/a1-07-check-will-it-work.py", "function": "works", "labels": ["fig:edt-check-works"], "sha256": "027996c7ff41a8bd72461d474fbb0a4e69db935a6cb89379b6a11eba7f06b8ca", "kind": "graph", "alt": "Three curves of pMg against the volume of EDTA. At 25 mL curve A stands at 7.5, curve B at 8.4 and curve C at 5.5. B has the highest cliff at 12.5 mL, and C has nearly none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

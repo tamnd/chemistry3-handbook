@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure a1-07-check-which-colour from figs/A1/a1-07-check-which-colour.py, function glasses; fig:edt-check-colour -->
-<metadata id="m3-figure">{"name": "a1-07-check-which-colour", "source": "figs/A1/a1-07-check-which-colour.py", "function": "glasses", "labels": ["fig:edt-check-colour"], "sha256": "5ea72338f3c84585f95f6a4f6fc4b75c9fb8179876c126179bd17333096eb761", "kind": "drawing", "alt": "Four flasks with numbers. Glass 1 is blue, glass 2 is wine red, glass 3 is violet and glass 4 is yellow."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-check-which-colour", "source": "figs/A1/a1-07-check-which-colour.py", "function": "glasses", "labels": ["fig:edt-check-colour"], "sha256": "ac1e212cd960ef0fa65ef1444e0f257b6788769a3fe5176f17375204f2961e99", "kind": "drawing", "alt": "Four flasks with numbers. Glass 1 is blue, glass 2 is wine red, glass 3 is violet and glass 4 is yellow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

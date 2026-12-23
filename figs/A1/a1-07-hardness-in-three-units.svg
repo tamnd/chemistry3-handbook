@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="162.27pt" viewBox="0 0 378.07 162.27">
 <!-- figure a1-07-hardness-in-three-units from figs/A1/a1-07-hardness-in-three-units.py, function units; fig:edt-three-units -->
-<metadata id="m3-figure">{"name": "a1-07-hardness-in-three-units", "source": "figs/A1/a1-07-hardness-in-three-units.py", "function": "units", "labels": ["fig:edt-three-units"], "sha256": "e7ff106ba11c745ee8f6d6bd97b00abb67cce69e29cf4417d1e8cc46bbc9fb8b", "kind": "graph", "alt": "Three parallel scales from soft to hard: millimoles per litre from 0 to 4, milligrams of calcium carbonate per litre from 0 to 400, and German degrees from 0 to 22. The upper village stands at 0.30, 30 and 1.7, the lower one at 2.50, 250 and 14.0. The Amazon is at 0.16, the Danube at 1.50, the Volga at 2.92 and the Colorado at 3.42 mmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-hardness-in-three-units", "source": "figs/A1/a1-07-hardness-in-three-units.py", "function": "units", "labels": ["fig:edt-three-units"], "sha256": "eba420ea25acc28e29535d157d4642a667ac9433613a373e62b04d9b30bc323a", "kind": "graph", "alt": "Three parallel scales from soft to hard: millimoles per litre from 0 to 4, milligrams of calcium carbonate per litre from 0 to 400, and German degrees from 0 to 22. The upper village stands at 0.30, 30 and 1.7, the lower one at 2.50, 250 and 14.0. The Amazon is at 0.16, the Danube at 1.50, the Volga at 2.92 and the Colorado at 3.42 mmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

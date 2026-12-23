@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-07-what-swims-at-each-part from figs/A1/a1-07-what-swims-at-each-part.py, function crowd; fig:edt-crowd -->
-<metadata id="m3-figure">{"name": "a1-07-what-swims-at-each-part", "source": "figs/A1/a1-07-what-swims-at-each-part.py", "function": "crowd", "labels": ["fig:edt-crowd"], "sha256": "de439b76c83cf268954288c0d3aa81fdad0cf2e6c3f73f5eb7de8631b03fa1ae", "kind": "particles", "alt": "Three boxes. Half way: 10 free calcium ions and 10 closed claws. At the end: 20 closed claws and nothing else. At one and a half times the end: 20 closed claws and 10 free ones."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-what-swims-at-each-part", "source": "figs/A1/a1-07-what-swims-at-each-part.py", "function": "crowd", "labels": ["fig:edt-crowd"], "sha256": "ce8602f3b89bfee6e9587b09f98d9b4021bffaeb76d47f5991dbcfcbff5db2b7", "kind": "particles", "alt": "Three boxes. Half way: 10 free calcium ions and 10 closed claws. At the end: 20 closed claws and nothing else. At one and a half times the end: 20 closed claws and 10 free ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

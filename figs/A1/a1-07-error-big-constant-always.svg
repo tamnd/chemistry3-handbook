@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-07-error-big-constant-always from figs/A1/a1-07-error-big-constant-always.py, function error; fig:edt-error-constant -->
-<metadata id="m3-figure">{"name": "a1-07-error-big-constant-always", "source": "figs/A1/a1-07-error-big-constant-always.py", "function": "error", "labels": ["fig:edt-error-constant"], "sha256": "4e54dde76b12ba5b682f0c36c980c4cecac6c9fa8ad19343ad41ec8c5feeaf58", "kind": "graph", "alt": "Two curves of pCa against the volume of EDTA. The dashed curve that the friend expects jumps at 12.5 mL and comes to 10.7. The real curve at pH 5 rises slowly from 2.6 to 4.3 and has no jump."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-error-big-constant-always", "source": "figs/A1/a1-07-error-big-constant-always.py", "function": "error", "labels": ["fig:edt-error-constant"], "sha256": "e29c106f253384f95b27da6577ebb59707c2cdfa1081a0293701ee01f9bde887", "kind": "graph", "alt": "Two curves of pCa against the volume of EDTA. The dashed curve that the friend expects jumps at 12.5 mL and comes to 10.7. The real curve at pH 5 rises slowly from 2.6 to 4.3 and has no jump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

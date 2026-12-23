@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure a1-07-summary-who-holds-what from figs/A1/a1-07-summary-who-holds-what.py, function who; fig:edt-summary -->
-<metadata id="m3-figure">{"name": "a1-07-summary-who-holds-what", "source": "figs/A1/a1-07-summary-who-holds-what.py", "function": "who", "labels": ["fig:edt-summary"], "sha256": "3e68af867f16142422781c8d0b4a61533ad02d107af10cfe5497d916c32ab18f", "kind": "drawing", "alt": "A claw with six empty hands in the middle. An arrow brings a calcium ion into it. Protons sit in it at a low pH. A dye with magnesium stands to the right. A metal in a mask stands below on the right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-summary-who-holds-what", "source": "figs/A1/a1-07-summary-who-holds-what.py", "function": "who", "labels": ["fig:edt-summary"], "sha256": "7f0f44f10de1be49ef1f262ea32ce23f662004176688e8fb2f9b3cf08dbe6121", "kind": "drawing", "alt": "A claw with six empty hands in the middle. An arrow brings a calcium ion into it. Protons sit in it at a low pH. A dye with magnesium stands to the right. A metal in a mask stands below on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a1-07-trace-of-magnesium from figs/A1/a1-07-trace-of-magnesium.py, function trace; fig:edt-trace -->
-<metadata id="m3-figure">{"name": "a1-07-trace-of-magnesium", "source": "figs/A1/a1-07-trace-of-magnesium.py", "function": "trace", "labels": ["fig:edt-trace"], "sha256": "5e1fb7242a4d804fb0aea5b8983d67eb4f631b4e97c0bfb3993d04b578769cf0", "kind": "graph", "alt": "The share of the red dye against the volume of EDTA from 0 to 15 mL. With only calcium it falls slowly from 0.92 and is one half at 11.1 mL. With one percent of magnesium it stays above 0.9 up to 11.6 mL and is one half at 12.47 mL. With the water of the lower village it falls at 12.4 to 12.6 mL. Three strips of colour below show the same."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-trace-of-magnesium", "source": "figs/A1/a1-07-trace-of-magnesium.py", "function": "trace", "labels": ["fig:edt-trace"], "sha256": "cda8c9077df3c82eb56ae61f36520783b2bf36e4a76fb32c4baf0e83f7ae02f3", "kind": "graph", "alt": "The share of the red dye against the volume of EDTA from 0 to 15 mL. With only calcium it falls slowly from 0.92 and is one half at 11.1 mL. With one percent of magnesium it stays above 0.9 up to 11.6 mL and is one half at 12.47 mL. With the water of the lower village it falls at 12.4 to 12.6 mL. Three strips of colour below show the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

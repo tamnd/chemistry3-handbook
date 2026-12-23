@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-07-claw-in-the-shampoo from figs/A1/a1-07-claw-in-the-shampoo.py, function labels; fig:edt-shampoo -->
-<metadata id="m3-figure">{"name": "a1-07-claw-in-the-shampoo", "source": "figs/A1/a1-07-claw-in-the-shampoo.py", "function": "labels", "labels": ["fig:edt-shampoo"], "sha256": "ef4110a6e77a48ef7948328339cb30cec2e01caf672dc12b535f2f1730377fda", "kind": "drawing", "alt": "Three things with a label. A jar of salad dressing with E385: it holds traces of metals that spoil the colour. A bottle of detergent with EDTA: it keeps calcium away from the soap. A tube for blood with EDTA: it takes the calcium, and no clot forms."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-claw-in-the-shampoo", "source": "figs/A1/a1-07-claw-in-the-shampoo.py", "function": "labels", "labels": ["fig:edt-shampoo"], "sha256": "2f59c4a6fa651f2bcb3e11dcb7b7a68296e2722af081a5847dabea59fafb6d99", "kind": "drawing", "alt": "Three things with a label. A jar of salad dressing with E385: it holds traces of metals that spoil the colour. A bottle of detergent with EDTA: it keeps calcium away from the soap. A tube for blood with EDTA: it takes the calcium, and no clot forms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

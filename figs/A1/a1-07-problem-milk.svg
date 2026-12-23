@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="183.67pt" viewBox="0 0 302.5 183.67">
 <!-- figure a1-07-problem-milk from figs/A1/a1-07-problem-milk.py, function milk; fig:edt-milk -->
-<metadata id="m3-figure">{"name": "a1-07-problem-milk", "source": "figs/A1/a1-07-problem-milk.py", "function": "milk", "labels": ["fig:edt-milk"], "sha256": "c2e249afe0905da7182e06b6b74a70216e68d460582ff0dd8d868737a2947bd0", "kind": "graph", "alt": "Five points on a falling straight line: 22.0 mL with 2 mL of milk, 19.1 with 4, 15.9 with 6, 13.0 with 8 and 10.1 with 10. The line is not drawn."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-problem-milk", "source": "figs/A1/a1-07-problem-milk.py", "function": "milk", "labels": ["fig:edt-milk"], "sha256": "6d60138b7b22183866210063c8356dd25b1aac8056099fd689d8f8f0f560aaea", "kind": "graph", "alt": "Five points on a falling straight line: 22.0 mL with 2 mL of milk, 19.1 with 4, 15.9 with 6, 13.0 with 8 and 10.1 with 10. The line is not drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

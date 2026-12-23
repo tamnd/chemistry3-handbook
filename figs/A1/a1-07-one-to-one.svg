@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure a1-07-one-to-one from figs/A1/a1-07-one-to-one.py, function one; fig:edt-one-to-one -->
-<metadata id="m3-figure">{"name": "a1-07-one-to-one", "source": "figs/A1/a1-07-one-to-one.py", "function": "one", "labels": ["fig:edt-one-to-one"], "sha256": "f9f9b8b90d8566ebcb997759593d5b7cc7c5e161c184723562b20a44454d0a3a", "kind": "particles", "alt": "Calcium and zinc with two charges, aluminium with three and thorium with four. Each one sits in one claw. The complexes have two minus charges, two minus charges, one minus charge and none."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-one-to-one", "source": "figs/A1/a1-07-one-to-one.py", "function": "one", "labels": ["fig:edt-one-to-one"], "sha256": "265755fb5e8ec3c4a36e7073c90f050e40132692bf6137b1fdbfa73cf84e0832", "kind": "particles", "alt": "Calcium and zinc with two charges, aluminium with three and thorium with four. Each one sits in one claw. The complexes have two minus charges, two minus charges, one minus charge and none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

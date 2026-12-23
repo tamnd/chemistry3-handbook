@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-07-same-cliff-as-acid from figs/A1/a1-07-same-cliff-as-acid.py, function same; fig:edt-same-cliff -->
-<metadata id="m3-figure">{"name": "a1-07-same-cliff-as-acid", "source": "figs/A1/a1-07-same-cliff-as-acid.py", "function": "same", "labels": ["fig:edt-same-cliff"], "sha256": "6b72c8f8c88c57d5439d02d2753dfaa966ed7288852b9fba9e45bd17f152f35f", "kind": "graph", "alt": "Two curves against the volume, counted in ends. Acetic acid with a strong base has its mark at one half of the end, where pH is 4.76. Calcium with EDTA has its mark at twice the end, where pCa is 10.25. Both have the cliff at 1."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-same-cliff-as-acid", "source": "figs/A1/a1-07-same-cliff-as-acid.py", "function": "same", "labels": ["fig:edt-same-cliff"], "sha256": "2fa80c036aad73b4ebcb89c4e1ce8a3e7ad551d4f572f983d21b7b09fb6c5dfa", "kind": "graph", "alt": "Two curves against the volume, counted in ends. Acetic acid with a strong base has its mark at one half of the end, where pH is 4.76. Calcium with EDTA has its mark at twice the end, where pCa is 10.25. Both have the cliff at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

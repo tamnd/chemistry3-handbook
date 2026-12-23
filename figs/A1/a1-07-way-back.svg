@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-07-way-back from figs/A1/a1-07-way-back.py, function way_back; fig:edt-way-back -->
-<metadata id="m3-figure">{"name": "a1-07-way-back", "source": "figs/A1/a1-07-way-back.py", "function": "way_back", "labels": ["fig:edt-way-back"], "sha256": "59fb2ca08862f9a91d31b73f64585e2b6444a111bfe43a72b5ae79eddae643b4", "kind": "particles", "alt": "Three bars. All the EDTA that went in, 0.2500 mmol, as 25 open claws. The part that zinc finds again, 0.0935 mmol, as 9 claws with zinc. The difference, 0.1565 mmol, as 16 claws with aluminium that stay closed."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-way-back", "source": "figs/A1/a1-07-way-back.py", "function": "way_back", "labels": ["fig:edt-way-back"], "sha256": "44549f27cf5a3211e73d6066c6858ad7a5e49944ca025c54a98bed61783eef40", "kind": "particles", "alt": "Three bars. All the EDTA that went in, 0.2500 mmol, as 25 open claws. The part that zinc finds again, 0.0935 mmol, as 9 claws with zinc. The difference, 0.1565 mmol, as 16 claws with aluminium that stay closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

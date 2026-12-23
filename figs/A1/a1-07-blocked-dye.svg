@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="162.07pt" viewBox="0 0 365.4 162.07">
 <!-- figure a1-07-blocked-dye from figs/A1/a1-07-blocked-dye.py, function blocked; fig:edt-blocked -->
-<metadata id="m3-figure">{"name": "a1-07-blocked-dye", "source": "figs/A1/a1-07-blocked-dye.py", "function": "blocked", "labels": ["fig:edt-blocked"], "sha256": "e89ab3ad49e67f5a34c427bbbafd889a885c701743dcbf87a69fe64d0b669d69", "kind": "particles", "alt": "Two flasks after the end. Left, a blue flask: six closed claws, four free claws and three molecules of dye without a metal. Right, a red flask: six closed claws, four free claws, and three molecules of dye that hold another metal."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-blocked-dye", "source": "figs/A1/a1-07-blocked-dye.py", "function": "blocked", "labels": ["fig:edt-blocked"], "sha256": "8e86fb57d5602a491b72ba0c6ccc19d177fa0578ec5827e61d3ec4cb5d17c3f5", "kind": "particles", "alt": "Two flasks after the end. Left, a blue flask: six closed claws, four free claws and three molecules of dye without a metal. Right, a red flask: six closed claws, four free claws, and three molecules of dye that hold another metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

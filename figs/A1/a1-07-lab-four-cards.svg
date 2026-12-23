@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure a1-07-lab-four-cards from figs/A1/a1-07-lab-four-cards.py, function cards; fig:edt-lab-cards -->
-<metadata id="m3-figure">{"name": "a1-07-lab-four-cards", "source": "figs/A1/a1-07-lab-four-cards.py", "function": "cards", "labels": ["fig:edt-lab-cards"], "sha256": "e5cd04282249d03f9c007950f7f847ac9b506ffa2fbc66c6e077869ce9d93309", "kind": "drawing", "alt": "Four cards. Calcium: minus 2.8 at pH 2, 4.3 at pH 5, 10.3 at pH 10, 10.7 at pH 12. Zinc: 3.0 at pH 2, 10.1 at pH 5, with ammonia at pH 10, not used at pH 12. The third card says pH 5. The fourth card says: mask that hides aluminium."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-lab-four-cards", "source": "figs/A1/a1-07-lab-four-cards.py", "function": "cards", "labels": ["fig:edt-lab-cards"], "sha256": "c5dc19c459cb010846de7ab902ff21483c6934f10b8a7ac079abceca0c722520", "kind": "drawing", "alt": "Four cards. Calcium: minus 2.8 at pH 2, 4.3 at pH 5, 10.3 at pH 10, 10.7 at pH 12. Zinc: 3.0 at pH 2, 10.1 at pH 5, with ammonia at pH 10, not used at pH 12. The third card says pH 5. The fourth card says: mask that hides aluminium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

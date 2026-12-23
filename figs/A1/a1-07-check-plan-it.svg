@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-07-check-plan-it from figs/A1/a1-07-check-plan-it.py, function plan; fig:edt-check-plan -->
-<metadata id="m3-figure">{"name": "a1-07-check-plan-it", "source": "figs/A1/a1-07-check-plan-it.py", "function": "plan", "labels": ["fig:edt-check-plan"], "sha256": "648e0e33b0d7f6e3643703ae16b670211d5fd8174de7c6562a4194b2c94b2543", "kind": "drawing", "alt": "Left, three mixtures. P has zinc and magnesium, zinc is wanted. Q has calcium and magnesium, calcium is wanted. R has aluminium and magnesium, aluminium is wanted. Right, four plans: 1, pH 12, EDTA directly. 2, pH 5, EDTA directly. 3, pH 5, too much EDTA, zinc back. 4, pH 10, EDTA directly."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-check-plan-it", "source": "figs/A1/a1-07-check-plan-it.py", "function": "plan", "labels": ["fig:edt-check-plan"], "sha256": "35c4e060780721de582848d76cdfc6439f141fe806ab6e25ab2e8bbf9c5c5970", "kind": "drawing", "alt": "Left, three mixtures. P has zinc and magnesium, zinc is wanted. Q has calcium and magnesium, calcium is wanted. R has aluminium and magnesium, aluminium is wanted. Right, four plans: 1, pH 12, EDTA directly. 2, pH 5, EDTA directly. 3, pH 5, too much EDTA, zinc back. 4, pH 10, EDTA directly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

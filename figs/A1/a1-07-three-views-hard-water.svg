@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-07-three-views-hard-water from figs/A1/a1-07-three-views-hard-water.py, function views; fig:edt-three-views -->
-<metadata id="m3-figure">{"name": "a1-07-three-views-hard-water", "source": "figs/A1/a1-07-three-views-hard-water.py", "function": "views", "labels": ["fig:edt-three-views"], "sha256": "969a61df70f6d54094d841c0a914d72c54b984c22f838f76175b53b2553eaa95", "kind": "three-views", "alt": "Three views. What you see: a glass of clear water. What swims in it: four calcium ions and eight hydrogencarbonate ions. What a chemist writes: 2.50 millimoles per litre of calcium, pCa 2.60, and one calcium ion on 22,000 water molecules."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-three-views-hard-water", "source": "figs/A1/a1-07-three-views-hard-water.py", "function": "views", "labels": ["fig:edt-three-views"], "sha256": "ad96b4bb944094a7441e3c52687714b64a0b6b6e4e0f7c07089757ea6d04b3c9", "kind": "three-views", "alt": "Three views. What you see: a glass of clear water. What swims in it: four calcium ions and eight hydrogencarbonate ions. What a chemist writes: 2.50 millimoles per litre of calcium, pCa 2.60, and one calcium ion on 22,000 water molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

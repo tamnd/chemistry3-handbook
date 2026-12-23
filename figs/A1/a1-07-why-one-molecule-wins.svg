@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-07-why-one-molecule-wins from figs/A1/a1-07-why-one-molecule-wins.py, function wins; fig:edt-why-one -->
-<metadata id="m3-figure">{"name": "a1-07-why-one-molecule-wins", "source": "figs/A1/a1-07-why-one-molecule-wins.py", "function": "wins", "labels": ["fig:edt-why-one"], "sha256": "e390a4ac86d0f03a9d55411faa0adbbed0725230b7b14ed6c22066a109d96776", "kind": "particles", "alt": "Two boxes with one metal ion each, and two nitrogens and four oxygens. Left, the six are separate partners that drift away from the ion in different directions. Right, they hang on one chain. One of them has slipped, and it is still beside the ion."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-why-one-molecule-wins", "source": "figs/A1/a1-07-why-one-molecule-wins.py", "function": "wins", "labels": ["fig:edt-why-one"], "sha256": "7a6bba54ce8c56e1a7ffb8d2522e4fe737129547496db5f3d4dc410196f750cf", "kind": "particles", "alt": "Two boxes with one metal ion each, and two nitrogens and four oxygens. Left, the six are separate partners that drift away from the ion in different directions. Right, they hang on one chain. One of them has slipped, and it is still beside the ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

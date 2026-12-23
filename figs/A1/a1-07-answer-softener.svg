@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure a1-07-answer-softener from figs/A1/a1-07-answer-softener.py, function answer; fig:edt-softener-answer -->
-<metadata id="m3-figure">{"name": "a1-07-answer-softener", "source": "figs/A1/a1-07-answer-softener.py", "function": "answer", "labels": ["fig:edt-softener-answer"], "sha256": "7201bb0853b05222c0eb54f64434082a791419825609ff12b6b576d9776e655a", "kind": "particles", "alt": "Two boxes with a softener between them. In front of it 16 calcium ions and 9 magnesium ions, 50 plus charges. Behind it 50 sodium ions, 50 plus charges."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-answer-softener", "source": "figs/A1/a1-07-answer-softener.py", "function": "answer", "labels": ["fig:edt-softener-answer"], "sha256": "e39e0818a3c76d51a2f44fe11ef494f659d0572dcf274058346c05d14a490fcb", "kind": "particles", "alt": "Two boxes with a softener between them. In front of it 16 calcium ions and 9 magnesium ions, 50 plus charges. Behind it 50 sodium ions, 50 plus charges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

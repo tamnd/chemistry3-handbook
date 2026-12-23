@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a1-07-labels-in-triangle from figs/A1/a1-07-labels-in-triangle.py, function triangle; fig:edt-triangle -->
-<metadata id="m3-figure">{"name": "a1-07-labels-in-triangle", "source": "figs/A1/a1-07-labels-in-triangle.py", "function": "triangle", "labels": ["fig:edt-triangle"], "sha256": "1104139c36b94bfb122e2172608e3c4f2d4a6e7aafcefe15f81b49a3b8cc3b4c", "kind": "graph", "alt": "A triangle with calcium at the top, magnesium at the lower left and sodium with potassium at the lower right. In 22 of the forty rivers calcium has more than half of the plus charges. The Pecos and the Danube lie high. The Derwent and the Bengo lie near the middle. The Jordan and the La Plata lie on the side of sodium. No river lies near the corner of magnesium."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-labels-in-triangle", "source": "figs/A1/a1-07-labels-in-triangle.py", "function": "triangle", "labels": ["fig:edt-triangle"], "sha256": "4a8d63d3dd24fe54e513545923fe079fc8e44d53b31e4763e9cc7629b86402b1", "kind": "graph", "alt": "A triangle with calcium at the top, magnesium at the lower left and sodium with potassium at the lower right. In 22 of the forty rivers calcium has more than half of the plus charges. The Pecos and the Danube lie high. The Derwent and the Bengo lie near the middle. The Jordan and the La Plata lie on the side of sodium. No river lies near the corner of magnesium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
