@@ -1204,6 +1204,21 @@ entries:
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: bond order
+    vi: bậc liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: antibonding orbital
+    vi: orbital phản liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nonbonding orbital
+    vi: orbital không liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: dispersion force
     vi: lực phân tán
     home: P1
