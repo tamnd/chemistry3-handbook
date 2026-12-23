@@ -33,7 +33,7 @@ You need a pencil and a sheet of paper. The lab takes about 40 minutes, and noth
 2. Put a small arrow down beside your number when a lone pair or a double bond should make the angle smaller.
 3. When all twenty are done, take the cover away. Subtract your ideal angle from the measured one. Write the difference with its sign.
 4. Count the forecasts that miss by 5° or less.
-5. Look at your arrows. In how many of these cases is the measured angle really smaller?
+5. Look at your arrows. In how many of these cases is the measured angle smaller?
 6. Find the three largest misses. What do these three molecules have in common?
 
 :::
@@ -73,7 +73,7 @@ The twenty forecasts. Across, the ideal angle. Up, the measured one. A point on 
 
 **How good is the arrow?** There are eleven arrows, and all eleven are right. So the two small rules never point the wrong way here. They do not tell you how far to go.
 
-**The three worst** are $\ce{H2Se}$, $\ce{H2S}$ and $\ce{PH3}$. All three have an atom of row 3 or 4 in the middle, with lone pairs, and hydrogen around it. A lone pair alone does not make a large miss, as you see in ammonia. A heavy atom alone does not either, as you see in $\ce{SO2}$ and $\ce{SF6}$.
+**The three worst** are $\ce{H2Se}$, $\ce{H2S}$ and $\ce{PH3}$. All three have an atom of row 3 or 4 in the middle, with lone pairs, and hydrogen around it. A lone pair by itself does not make a large miss, as you see in ammonia. A heavy atom by itself does not either, as you see in $\ce{SO2}$ and $\ce{SF6}$.
 
 **Is sixteen of twenty a good score?** Be strict. Six of the twenty have equal atoms on all sides and no lone pair: $\ce{CO2}$, $\ce{BF3}$, $\ce{SO3}$, $\ce{CH4}$, $\ce{CCl4}$ and $\ce{SF6}$. Once you know that all bonds stand in the same way, the angle cannot be anything else. The other fourteen are the real test, and there the score is ten of fourteen.
 

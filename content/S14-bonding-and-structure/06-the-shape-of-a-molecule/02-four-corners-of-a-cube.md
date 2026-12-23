@@ -49,9 +49,9 @@ Take a cube with edges of length 1. The carbon is in the middle, and H stands at
 
 *From C to H.* This is half of the long way through the cube, from a corner to the opposite corner. The long way is $\sqrt{1^2 + 1^2 + 1^2} = 1.732$, and half of it is 0.866.
 
-*The triangle.* So C and two H make a triangle with the sides 0.866, 0.866 and 1.414. Cut it in half through C. In each half a right angle appears. The side across from half the angle is 0.707, and the longest side is 0.866:
-$$ \sin\left(\text{half the angle}\right) = \frac{0.707}{0.866} = 0.816 . $$
-Half the angle is 54.7°, and the whole angle is 109.5°.
+*The triangle.* So C and two H make a triangle with the sides 0.866, 0.866 and 1.414. Call the angle at C $\theta$ (say "theta"), and cut the triangle in half through C. In each half a right angle appears. The side across from half the angle is 0.707, and the longest side is 0.866:
+$$ \sin\left(\frac{\theta}{2}\right) = \frac{0.707}{0.866} = 0.816 . $$
+So half the angle is 54.7°, and the whole angle is $\theta = 109.5°$.
 
 *Check without a calculator.* For a right angle at C, the two H would have to be $0.866 \times 1.414 = 1.22$ apart. They are 1.41 apart. That is more, so the angle must be larger than 90°. Good.
 :::
@@ -105,7 +105,7 @@ One molecule of dichloromethane, seen from two sides. Flattened on paper, the fi
 A Dutch chemist, Jacobus van 't Hoff, used this argument in the 1870s. Nobody could see a molecule or measure an angle then. He counted substances, and he took the corners of a tetrahedron as the way out [@vanthoff1891, pages 22 and 23]. A bottle that is not there told him the shape.
 
 ::: misconception mis:shp-the-drawing-is-the-shape (The Lewis structure shows the shape)
-*"In the drawing the angle is 90°, so it is 90° in the molecule."* The drawing on the left of @fig:shp-misconception-flat-cross is a good Lewis structure. It says that C shares a pair with each H. It says nothing about angles, as a map of the underground railway says nothing about the distances. Studies have shown that many students can draw such structures, and still cannot tell from them what a substance is like [@cooper2010]. So after each Lewis structure take one more step: count the groups, and let them part.
+*"In the drawing the angle is 90°, so it is 90° in the molecule."* The drawing on the left of @fig:shp-misconception-flat-cross is a good Lewis structure. It says that C shares a pair with each H. It says nothing about angles, as a map of the underground railway says nothing about the distances. Studies have shown that many students can draw such structures, and still cannot tell from them what a substance is like [@cooper2010]. So after each Lewis structure take one more step: count the groups, and let them part (@sec:shp-count-groups).
 :::
 
 ::: figure fig:shp-misconception-flat-cross {fig=s14-06-misconception-flat-cross width=1}

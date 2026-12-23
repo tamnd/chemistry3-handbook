@@ -39,9 +39,9 @@ One molecule from three sides. In the first view it could be a flat cross. The o
 :::
 
 ::: misconception mis:shp-the-stick-model (The model is the molecule)
-A model has balls with colours and sticks between them. *"So a molecule has sticks, and carbon is black."* In interviews many students of grades 8 to 10 liked best the models that look like solid things, and the younger ones found it hard to keep the model and the thing apart [@harrison1996].
+A model has balls with colours and sticks between them. *"So a molecule has sticks, and carbon is black."* In interviews many students of grades 8 to 10 liked best the models that look like solid things. Most of the younger ones found it hard to keep the model and the thing apart [@harrison1996].
 
-No molecule has a stick. The stick stands for a shared pair, which is a cloud of negative charge between two nuclei. The gap between two balls is not empty either. A model with sticks is good for one question: *where do the atoms stand?* Do not ask it how large a molecule is, or what holds it together.
+No molecule has a stick. The stick stands for a shared pair, which is a cloud of negative charge between two nuclei. The gap between two balls is not empty either. A model with sticks is good for one question: *where do the atoms stand?* Do not ask it how large a molecule is, or what holds it together. @sec:shp-wedges has three models of one molecule, and each of them hides something.
 :::
 
 ## Do the arrows cancel? {#sec:shp-do-the-arrows-cancel}

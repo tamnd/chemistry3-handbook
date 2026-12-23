@@ -81,10 +81,10 @@ Three gauges of paper. A corner of a sheet has 90°. The triangle of the lab has
 
 ## What to expect
 
-- **Two** should lie on a line. A bend of some degrees is likely, because the necks are thick.
-- **Three** should have angles that add up to 360° on the paper. If one is 130° and another 110°, look at the sizes: a fat balloon takes more room. That is what a lone pair does in a molecule.
-- **Four** should not stay flat. Seen along one balloon, the other three make a star with three rays. If all six pairs fit the gauge more or less, the balloons have found the tetrahedron.
-- **Pressed flat,** four balloons can lie as a cross as long as you hold them. When you let go, they should jump back.
+- *Two* should lie on a line. A bend of some degrees is likely, because the necks are thick.
+- *Three* should have angles that add up to 360° on the paper. If one is 130° and another 110°, look at the sizes: a fat balloon takes more room. That is what a lone pair does in a molecule.
+- *Four* should not stay flat. Seen along one balloon, the other three make a star with three rays. If all six pairs fit the gauge more or less, the balloons have found the tetrahedron.
+- *Pressed flat,* four balloons can lie as a cross as long as you hold them. When you let go, they should jump back.
 
 It did not work? If the four stay in a plane, the necks are too long. The balloons then do not touch, and nothing pushes. One more twist close to the knots should help.
 

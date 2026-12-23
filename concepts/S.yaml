@@ -415,7 +415,7 @@
     vi: dạng tứ diện
   forms:
     en: [tetrahedral shapes]
-  home: S14/06-the-shape-of-a-molecule
+  home: S14/06-the-shape-of-a-molecule/02-four-corners-of-a-cube
   prerequisites: [electron-pair-repulsion]
 - id: giant-covalent-structure
   term:

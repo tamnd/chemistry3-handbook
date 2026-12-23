@@ -95,7 +95,17 @@ For @exr:shp-xenon-difluoride. Five groups, with two F and three lone pairs, in 
 :::
 
 ::: exercise exr:shp-a-little-less {level=3 kind=data}
-"With lone pairs, say a little less than 109.5°." Ten molecules with four groups and with lone pairs have these measured angles: $\ce{NH3}$ 106.7°, $\ce{NF3}$ 102.4°, $\ce{PH3}$ 93.3°, $\ce{PF3}$ 97.7°, $\ce{AsH3}$ 92.1°, $\ce{H2O}$ 104.5°, $\ce{H2S}$ 92.1°, $\ce{H2Se}$ 90.9°, $\ce{CH3OH}$ 108.9° (at O), $\ce{C2H5OH}$ 105.4° (at O) [@nistgeometry2022]. For how many is "a little less" a fair description, if a little means 5° or less? Sort the ten by the row of the middle atom in the periodic table. Make a better rule with two numbers. How would you test your rule in a fair way?
+"With lone pairs, say a little less than 109.5°." The table has ten molecules with four groups and with lone pairs, and their measured angles [@nistgeometry2022].
+
+| Molecule | Angle | Molecule | Angle |
+| ------------ | ------------ | ------------ | ------------ |
+| $\ce{NH3}$ | 106.7° | $\ce{H2O}$ | 104.5° |
+| $\ce{NF3}$ | 102.4° | $\ce{H2S}$ | 92.1° |
+| $\ce{PH3}$ | 93.3° | $\ce{H2Se}$ | 90.9° |
+| $\ce{PF3}$ | 97.7° | $\ce{CH3OH}$ | 108.9° (at O) |
+| $\ce{AsH3}$ | 92.1° | $\ce{C2H5OH}$ | 105.4° (at O) |
+
+For how many is "a little less" a fair description, if a little means 5° or less? Sort the ten by the row of the middle atom in the periodic table. Make a better rule with two numbers. How would you test your rule in a fair way?
 :::
 
 ::: exercise exr:shp-in-the-mirror {level=3 kind=derivation views=true}

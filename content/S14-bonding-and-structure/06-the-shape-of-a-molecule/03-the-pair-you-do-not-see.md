@@ -57,7 +57,7 @@ Four groups each time, and three names. The groups decide where everything stand
 ::: misconception mis:shp-half-of-the-groups (Only the bonds count, or only the lone pairs)
 Three atoms around one: *"That is always a flat triangle."* In a Turkish study some students gave this answer for $\ce{BF3}$, $\ce{NH3}$ and $\ce{ICl3}$ alike [@uyulgan2016]. They counted bonds and forgot the lone pairs. Others say the opposite: *"The shape comes from the push of the lone pairs."* Then methane, which has none, could have any shape at all.
 
-Both halves are needed. A written test for 243 students of grades 11 and 12 looked for wrong ideas about bonds, and the shape of molecules was one of its six topics [@peterson1989]. The cure is a short sentence: *all groups push, and all groups count.*
+Both halves are needed. A written test for 243 students of grades 11 and 12 looked for wrong ideas about bonds, and the shape of molecules was one of its six topics [@peterson1989]. The cure is a short sentence: *all groups push, and all groups count.* @sec:shp-hide-the-pairs shows how to use it.
 :::
 
 ## Where it misses {#sec:shp-where-it-misses}

@@ -71,10 +71,10 @@ A $\ce{SiCl4}$, B $\ce{CS2}$, C $\ce{PH3}$, D $\ce{SF6}$, E $\ce{SO2}$, F $\ce{B
 | $\ce{SF6}$ | 6 | 0 | octahedron | D |
 
 E and H are both bent. To tell them apart you need the angle. Three groups give nearly 120°, and four give less than 109.5°. So the wider one, E, is $\ce{SO2}$. @fig:shp-solution-eight-shapes shows the same eight with their lone pairs. Now E and H do not look alike any more.
-:::
 
 ::: figure fig:shp-solution-eight-shapes {fig=s14-06-solution-eight-shapes width=1}
 The answer to @exr:shp-match-eight. The same eight molecules with the lone pairs of the middle atom.
+:::
 :::
 
 ::: answer exr:shp-three-nets
@@ -191,7 +191,7 @@ In $\ce{SO3}$ all three groups are alike, so the angles must be equal. In $\ce{S
 :::
 
 ::: solution exr:shp-two-oxides
-Three equal angles in one plane share the full turn of 360°. So each one is exactly 120°. This follows from the balance alone, and no measurement can move it.
+Three equal angles in one plane share the full turn of 360°. So each one is exactly 120°. This follows from the balance, and no measurement can move it.
 
 In $\ce{SO2}$ one of the three groups is a lone pair, and it needs more room than a single bond. But the two bonds to O are not single bonds. In the two good Lewis structures there are three or four pairs in them, so they are wide too. They push each other away, and the two O with their negative charge do the same. The two effects nearly cancel, and 119.5° is left.
 
