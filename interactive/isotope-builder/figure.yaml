@@ -1,0 +1,37 @@
+# S13, chapter 3. The reader gives a nucleus with ten protons its neutrons. The shares in the air are from the LiveChart of
+# Nuclides (refs/iaealivechart2026.yaml): neon-20 90.48 %, neon-21 0.27 %, neon-22 9.25 %.
+# The still picture is figs/S13/s13-03-isotope-builder.py.
+inputs:
+  - key: n
+    label: {en: "Neutrons beside the ten protons", vi: "Số neutron bên cạnh mười proton"}
+    min: 8
+    max: 14
+    step: 1
+    start: 10
+readout:
+  - key: a
+    label: {en: "Mass number A", vi: "Số khối A"}
+    digits: 0
+  - key: share
+    label: {en: "Share of the neon in the air", vi: "Tỉ lệ trong neon của không khí"}
+    unit: "%"
+    digits: 2
+say:
+  air:
+    en: "This is neon-{a}. It is stable, and it is in the air around you: {share} percent of all neon atoms."
+    vi: "Đây là neon-{a}. Nó bền và có trong không khí quanh bạn: {share} phần trăm số nguyên tử neon."
+  gone:
+    en: "It would still be neon, neon-{a}. But this nucleus does not last, and you do not find it in the neon of the air."
+    vi: "Đây vẫn là neon, neon-{a}. Nhưng hạt nhân này không bền, và bạn không tìm thấy nó trong neon của không khí."
+# By hand: A = 10 + n; the three shares add up to 100.
+checks:
+  - in: {n: 10}
+    out: {a: 20, share: 90.48, say: air}
+  - in: {n: 11}
+    out: {a: 21, share: 0.27, say: air}
+  - in: {n: 12}
+    out: {a: 22, share: 9.25, say: air}
+  - in: {n: 13}
+    out: {a: 23, share: 0, say: gone}
+  - in: {n: 8}
+    out: {a: 18, share: 0, say: gone}
