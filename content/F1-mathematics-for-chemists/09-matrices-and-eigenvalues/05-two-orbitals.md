@@ -96,7 +96,7 @@ Two levels against the gap between them. The dashed lines are the levels without
 
 ## Two lines that share one motion {#sec:eig-fermi}
 
-One promise is open. Carbon dioxide has no line at 1,333 cm⁻¹, and light that is scattered by it shows two, at 1,285 and 1,388. The table says that the symmetric stretch couples with a double step of the bend [@nistco2vib2026]. A wavenumber is an energy divided by $hc$. So this is a pair of levels, and this time we know the *result*: the two lines in the middle of @fig:eig-fermi-pair. Can we go back to the table?
+One promise is open. Carbon dioxide has no line at 1333 cm⁻¹, and light that is scattered by it shows two, at 1285 and 1388. The table says that the symmetric stretch couples with a double step of the bend [@nistco2vib2026]. A wavenumber is an energy divided by $hc$. So this is a pair of levels, and this time we know the *result*: the two lines in the middle of @fig:eig-fermi-pair. Can we go back to the table?
 
 ::: example ex:eig-fermi (From the lines back to the coupling)
 The measured levels are 1285.40 and 1388.15 cm⁻¹, and for the stretch by itself the source gives 1333 cm⁻¹.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.38pt" height="140.85pt" viewBox="0 0 370.38 140.85">
 <!-- figure f1-02-dilution-row from figs/F1/f1-02-dilution-row.py, function dilution_row; fig:lgs-dilution-row -->
-<metadata id="m3-figure">{"name": "f1-02-dilution-row", "source": "figs/F1/f1-02-dilution-row.py", "function": "dilution_row", "labels": ["fig:lgs-dilution-row"], "sha256": "41a53fcbe0e01458739b0d749455c6e94d2edcc9a4e4fd531cc0e26c9e130cd6", "kind": "drawing", "alt": "A row of glasses with a drop below each. After 0, 1 and 2 steps a drop holds 3 times ten to the 19, 18 and 17 sugar molecules. Then comes a gap. After 17 steps the drop holds 300 molecules, after 18 it holds 30, after 19 it holds 3, and after 20 steps 0.3 on average, so the drop in the picture is empty."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-dilution-row", "source": "figs/F1/f1-02-dilution-row.py", "function": "dilution_row", "labels": ["fig:lgs-dilution-row"], "sha256": "429c27fc20c9c440e65342309fab32568ab497c1c99a591a936035b2c42c7097", "kind": "drawing", "alt": "A row of glasses with a drop below each. After 0, 1 and 2 steps a drop holds 3 times ten to the 19, 18 and 17 sugar molecules. Then comes a gap. After 17 steps the drop holds 300 molecules, after 18 it holds 30, after 19 it holds 3, and after 20 steps 0.3 on average, so the drop in the picture is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

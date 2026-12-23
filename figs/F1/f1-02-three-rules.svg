@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="152.68pt" viewBox="0 0 376.25 152.68">
 <!-- figure f1-02-three-rules from figs/F1/f1-02-three-rules.py, function three_rules; fig:lgs-three-rules -->
-<metadata id="m3-figure">{"name": "f1-02-three-rules", "source": "figs/F1/f1-02-three-rules.py", "function": "three_rules", "labels": ["fig:lgs-three-rules"], "sha256": "4936df0f138201113c1cd4a83fcaaa65fef5c2655215fbbab44610ced1d7db08", "kind": "graph", "alt": "Three rows of bars above a ruler from 1 to 10. In the first the length of 2, 0.30, and the length of 3, 0.48, together reach to 6, at 0.78. In the second the length of 2 is taken away from the length of 10, and what is left, 0.70, ends at 5. In the third the length of 2 stands three times and reaches to 8, at 0.90."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-three-rules", "source": "figs/F1/f1-02-three-rules.py", "function": "three_rules", "labels": ["fig:lgs-three-rules"], "sha256": "785e828d6dbd2189304c67cd1b0b195cb767319f2b9c38bc15928fd1e2f6d83c", "kind": "graph", "alt": "Three rows of bars above a ruler from 1 to 10. In the first the length of 2, 0.30, and the length of 3, 0.48, together reach to 6, at 0.78. In the second the length of 2 is taken away from the length of 10, and what is left, 0.70, ends at 5. In the third the length of 2 stands three times and reaches to 8, at 0.90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

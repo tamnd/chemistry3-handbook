@@ -22,8 +22,8 @@ def power(k):
 
 
 def comma(n):
-    """A whole number with commas, for a label in math."""
-    return f"{n:,}".replace(",", "{,}")
+    """A whole number for a label in math, with commas from 10,000 on."""
+    return f"{n:,}".replace(",", "{,}") if n >= 10_000 else str(n)
 
 
 def ruler(c, x0, y, unit, lo, hi, color="ink", minor=True, every=1, names=None, side="below", length=5.0):

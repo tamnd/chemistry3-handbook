@@ -10,8 +10,8 @@ from chb.figlib import physics as ph
 
 
 @figure("f1-09-prob-four-boxes", size=(WIDE, 2.7), kind="graph",
-        alt="Four curves against the time from 0 to 180 minutes. P starts at 1,000 and is gone after 20 minutes. Q climbs to about 750 at 11 "
-            "minutes and falls. R climbs to about 320 at 40 minutes and falls. S starts flat, climbs, and comes near to 1,000.")
+        alt="Four curves against the time from 0 to 180 minutes. P starts at 1000 and is gone after 20 minutes. Q climbs to about 750 at 11 "
+            "minutes and falls. R climbs to about 320 at 40 minutes and falls. S starts flat, climbs, and comes near to 1000.")
 def prob_four_boxes(c):
     f = ph.Frame(c, (0, 185), (0, 1060), box=(0, 0, 8.2, 4.8))
     for y in (250, 500, 750, 1000):

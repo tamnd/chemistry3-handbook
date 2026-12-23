@@ -117,9 +117,9 @@ One number went in, and all the dots of @fig:cha-flash-counts came out. An inter
 Is the agreement too rough? At 8 flashes 68 intervals were expected, and 45 were found. But 68 is a count of rare events itself, with a spread of $\sqrt{68} = 8$. A gap of nearly three spreads is rare. The authors name one main source of error: a flash can be missed. The other bars miss by about their own root or by less.
 
 ::: pitfall pit:cha-root (The root of what?)
-A counter shows 3,100 flashes in 100 minutes. That is 31 per minute. Is the spread $\sqrt{31} = 5.6$ per minute?
+A counter shows 3100 flashes in 100 minutes. That is 31 per minute. Is the spread $\sqrt{31} = 5.6$ per minute?
 
-No. The rule is about the number that you *counted*, and you counted 3,100. Its root is 56. So you know the number as $3100 \pm 56$, and the rate as $31.0 \pm 0.6$ per minute. If you had stopped after one minute, 5.6 would be right. The other 99 minutes were not for nothing.
+No. The rule is about the number that you *counted*, and you counted 3100. Its root is 56. So you know the number as $3100 \pm 56$, and the rate as $31.0 \pm 0.6$ per minute. If you had stopped after one minute, 5.6 would be right. The other 99 minutes were not for nothing.
 
 Never take the root of a rate, of a percentage or of a mass. Go back to the count first.
 :::
@@ -157,7 +157,7 @@ The second vote was right. The third one was wrong, although it sounded wise. Yo
 And the fourth vote, "a pH is not a count of ions"? There is much in it. You can put 23 or 34 ions into the formula for the pH and get 7.59 and 7.42, and @fig:cha-ph-snapshots shows fifty such numbers. But no indicator and no enzyme takes a picture. A meter reads many cells for a long time, and it sees the mean. So the pH of 7.5 is a statement about the *mean*, and as such it has a good meaning in a cell of 1.5 fL. It says how often an enzyme meets a free ion in the long run. It does not say how many ions there are now. @fig:cha-cell-three-views keeps the two apart.
 
 ::: figure fig:cha-ph-snapshots {fig=f1-11-ph-snapshots width=1}
-Fifty pictures one after the other, each turned into a pH, simulated with the seed 11. (a) In 1.5 fL, with 29 ions on average. (b) In a volume 100 times as large, with 2,860.
+Fifty pictures one after the other, each turned into a pH, simulated with the seed 11. (a) In 1.5 fL, with 29 ions on average. (b) In a volume 100 times as large, with 2860.
 :::
 
 ::: figure fig:cha-cell-three-views {fig=f1-11-cell-three-views width=1}
