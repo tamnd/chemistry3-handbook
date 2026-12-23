@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-04-through-and-stopped from figs/E1/e1-04-through-and-stopped.py, function through; fig:sun-through -->
-<metadata id="m3-figure">{"name": "e1-04-through-and-stopped", "source": "figs/E1/e1-04-through-and-stopped.py", "function": "through", "labels": ["fig:sun-through"], "sha256": "5e962251b390427063b980cd3a07570ef3e5331183794ecbe9787ada1ff630d5", "kind": "graph", "alt": "Five lying bars of 100 percent. Through a film for 6 pass 16.7 percent of the reddening light, for 15 pass 6.7, for 30 pass 3.3, for 50 pass 2.0, for 100 passes 1.0 percent. The rest is stopped."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-through-and-stopped", "source": "figs/E1/e1-04-through-and-stopped.py", "function": "through", "labels": ["fig:sun-through"], "sha256": "36dfd75a0c38e7eabca5dadd89b7da8f95002c0198380da7db4f33afa30cc11f", "kind": "graph", "alt": "Five lying bars of 100 percent. Through a film for 6 pass 16.7 percent of the reddening light, for 15 pass 6.7, for 30 pass 3.3, for 50 pass 2.0, for 100 passes 1.0 percent. The rest is stopped."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.97pt" height="205.47pt" viewBox="0 0 365.97 205.47">
 <!-- figure e1-03-ph-of-ten-drinks from figs/E1/e1-03-ph-of-ten-drinks.py, function drinks; fig:tee-drinks -->
-<metadata id="m3-figure">{"name": "e1-03-ph-of-ten-drinks", "source": "figs/E1/e1-03-ph-of-ten-drinks.py", "function": "drinks", "labels": ["fig:tee-drinks"], "sha256": "341cf7bfe0628e91c9d8d448435a25bbb129162d3c1e95a39cf7673028e035fe", "kind": "graph", "alt": "Ten drinks on a line of pH from 2 to 7. Cola, light cola and soda lie near 2.5, a sports drink, apple juice and an energy drink near 3.3, fruit water, orange juice and a yoghurt drink between 3.6 and 3.9, and barley tea at 6.1. A grey band lies from 5.0 to 5.7."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-ph-of-ten-drinks", "source": "figs/E1/e1-03-ph-of-ten-drinks.py", "function": "drinks", "labels": ["fig:tee-drinks"], "sha256": "fb88ca3876562f9e138f58838e415107b1ad0bfb9b5152a96fa0f3b48cb97a89", "kind": "graph", "alt": "Ten drinks on a line of pH from 2 to 7. Cola, light cola and soda lie near 2.5, a sports drink, apple juice and an energy drink near 3.3, fruit water, orange juice and a yoghurt drink between 3.6 and 3.9, and barley tea at 6.1. A grey band lies from 5.0 to 5.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

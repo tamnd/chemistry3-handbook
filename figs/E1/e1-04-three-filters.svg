@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure e1-04-three-filters from figs/E1/e1-04-three-filters.py, function three; fig:sun-three -->
-<metadata id="m3-figure">{"name": "e1-04-three-filters", "source": "figs/E1/e1-04-three-filters.py", "function": "three", "labels": ["fig:sun-three"], "sha256": "562e21fdd00b0bb794789dd114d19e487de83ef05f5e225162512dcf698ad21b", "kind": "structure", "alt": "The skeletal formulas of avobenzone, octinoxate and octocrylene. In each one the atoms at the row of double bonds are marked: two rings and a bridge in avobenzone, one ring and a short bridge in octinoxate, two rings and a bridge in octocrylene. The rest is a chain or a branched end that takes no light."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-three-filters", "source": "figs/E1/e1-04-three-filters.py", "function": "three", "labels": ["fig:sun-three"], "sha256": "38f98358263f824997fe8a87065a2835e15040e123ed75d55066733e6b48110a", "kind": "structure", "alt": "The skeletal formulas of avobenzone, octinoxate and octocrylene. In each one the atoms at the row of double bonds are marked: two rings and a bridge in avobenzone, one ring and a short bridge in octinoxate, two rings and a bridge in octocrylene. The rest is a chain or a branched end that takes no light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

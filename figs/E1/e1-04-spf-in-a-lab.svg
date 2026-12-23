@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.29pt" height="185.03pt" viewBox="0 0 358.29 185.03">
 <!-- figure e1-04-spf-in-a-lab from figs/E1/e1-04-spf-in-a-lab.py, function lab; fig:sun-lab -->
-<metadata id="m3-figure">{"name": "e1-04-spf-in-a-lab", "source": "figs/E1/e1-04-spf-in-a-lab.py", "function": "lab", "labels": ["fig:sun-lab"], "sha256": "280324296553636b995dc5fef206aa2a5bd7c7688dc615d9c72a4cb730e6f77b", "kind": "drawing", "alt": "Two strips of skin. The upper one is bare and has six small fields, lit with 0.64 to 1.95 units of light. From the third one on, with 1 unit, the fields are red. The lower one has a film of cream, and its fields got 19 to 59 units. From the third one on, with 30 units, they are red. 30 divided by 1 is 30."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-spf-in-a-lab", "source": "figs/E1/e1-04-spf-in-a-lab.py", "function": "lab", "labels": ["fig:sun-lab"], "sha256": "3de104d0953862f37cae361b97817a5f4cc1099a7cd2839930cec70e479edbb5", "kind": "drawing", "alt": "Two strips of skin. The upper one is bare and has six small fields, lit with 0.64 to 1.95 units of light. From the third one on, with 1 unit, the fields are red. The lower one has a film of cream, and its fields got 19 to 59 units. From the third one on, with 30 units, they are red. 30 divided by 1 is 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
