@@ -15,7 +15,7 @@ title: Solutions
 1. It keeps the liquid away from the carbon, so the liquid does not go on breaking down. It is built with lithium, and this lithium does not travel any more.
 2. In the old one lithium is lost for ever. In the cold one all of it is there, but the ions are slow, and warmth brings the phone back.
 3. It holds 92 percent. It lost more in the first hundred charges, 5 percent, and in the second hundred 3 percent.
-4. You do not charge it, press it or prick it. You put it in a cool place away from things that burn and ask the maker, the shop or the waste office. If it smokes or burns, you leave the place and call the emergency number.
+4. You do not charge it, press it or prick it. If it is cool, an adult puts it in a cool place away from things that burn, and asks the maker, the shop or the waste office. If it is hot, hisses, smells, leaks, smokes or burns, nobody picks it up. Everybody goes out, and you call the emergency number.
 :::
 
 ::: answer chk:light-from-a-crystal

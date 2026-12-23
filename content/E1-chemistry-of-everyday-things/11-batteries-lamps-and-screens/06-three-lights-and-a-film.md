@@ -20,11 +20,12 @@ No chemical is used here, so there is no pictogram. The dangers are strong light
 
 - **Never the sun, and never a laser.** Not through the film, and also not for a moment. Such light can harm your eyes for life. Work after sunset, with the curtains closed.
 - **The lamp.** Use a room lamp with a white cover, half a metre away. Do not look from near into a lamp without a cover or into the light of a phone. Nobody opens a lamp or touches its wires. Take no fluorescent tube and no old energy saving lamp, because a broken one lets out mercury.
-- **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a metal lid and a cup of water beside it. You sit one metre away. The card, the paper and the film stay with you, and they never come near the flame. No curtain and no rubbing alcohol are near it. Tie long hair back.
-- **No water on burning wax.** Nobody pours water on it, because the water throws hot wax about [@humberside2019]. If the candle burns too high, the adult puts the metal lid over it, as one does with burning fat in a pan [@fdnypassover2026]. The water is only for paper that burns.
+- **The candle.** An adult lights it and stays with it until it is out. It stands on a plate, with a metal lid and a cup of water beside it. You sit one metre away. The card, the books and all paper are away from the table before the candle is lit, and the film stays with you. No curtain and no rubbing alcohol are near it. Tie long hair back.
+- **Small children and pets.** No child under six years and no animal is in the room while the candle burns, and until the wax is hard.
+- **No water on burning wax.** Nobody pours water on it, because the water throws hot wax about [@humberside2019]. If the candle burns too high, the adult puts the metal lid over it, as one does with burning fat in a pan [@fdnypassover2026]. The water is only for other things that catch fire, such as cloth.
 - **Scissors:** sit down while you cut, and keep the points away from you.
 - **A burn:** hold it under cool running water for 20 minutes. A large burn, or a burn in the face, needs a doctor at once [@nhsburns2026].
-- **Afterwards:** the adult puts the candle out with the lid. Let the wax get hard before you move the plate. Keep the film. The card goes into the waste paper, and nothing goes down the sink.
+- **Afterwards:** the adult puts the candle out with the lid. Let the wax get hard before you move the plate. Write "never the sun" on the packet of the film before you keep it. The card goes into the waste paper, and nothing goes down the sink.
 - **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______
 
 :::
@@ -50,8 +51,8 @@ The lab in four frames. The film stays before your eye, and the light stays far 
 2. Switch off the other lights. Hold the film before one eye and look at the slit. The white slit is in the middle. To its left and right lie bands of colour, about 10 to 20 cm away. If they lie above and below, turn the film by a quarter.
 3. Draw the band on the right side into the first row of the page. Write where it is brightest, and where there is a dark place.
 4. Put the lamp out. Stand the screen half a metre away, with the white strip on it. The strip does the work of the slit, so you need no card here. Draw its bands, then those of the red strip, then those of the yellow one.
-5. Put the card and the paper away. The adult lights the candle, one metre from you. The flame is narrow, so it needs no slit. Look at it through the film and draw the last row.
-6. The adult puts the candle out.
+5. Put the card, the books and all paper away. The adult lights the candle, one metre from you. The flame is narrow, so it needs no slit. Look at it through the film for as long as you need, and keep the band in your mind.
+6. The adult puts the candle out with the lid and switches a room lamp on. Now take the page again, and draw the last row from memory.
 
 :::
 

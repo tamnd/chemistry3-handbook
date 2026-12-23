@@ -40,7 +40,7 @@ This is no reason to warm your phone. The cells in the table worked day and nigh
 
 ## Dark in the snow {#sec:led-cold-pocket}
 
-A phone that goes dark in winter has another trouble, and that one passes. The liquid gets thick in the cold, and ions move through it more slowly. At −20 °C the usual liquid carries them only about a third as well as in a warm room [@tan2021]. The phone asks for its current, the ions cannot come fast enough, and the voltage falls below the edge of @fig:led-volts-while-it-empties. The phone switches itself off (@fig:led-cold-phone).
+A phone that goes dark in winter has another trouble, and that one passes. The liquid gets thick in the cold, and ions move through it more slowly. At −20 °C the usual liquid carries them only about a third as well as in a warm room [@tan2021]. The phone asks for its current, the ions cannot come fast enough, and the voltage falls below the edge of @fig:led-volts-while-it-empties. The phone switches itself off (@fig:led-cold-phone). It gets warm by itself in the room, not on a heater and not with hot air.
 
 ::: figure fig:led-cold-phone {fig=e1-11-cold-phone width=1}
 How well the liquid of a cell carries ions in a warm room and at −20 °C [@tan2021], and what the phone makes of it.
@@ -70,7 +70,7 @@ A flat battery and a swollen one, seen from the side. The right one is not charg
 :::
 
 ::: pitfall pit:led-swollen (A battery that is thick, hot, leaking or smells)
-A battery that changes its shape or its colour, that gets hot, leaks, smells or makes a noise is damaged, and it can catch fire. Nobody uses or charges it any more [@usfabattery2026]. Nobody presses it, and nobody pricks it to let something out. It lies in a cool place, away from people and from things that burn, and you ask the maker, the shop or the waste office of your town what comes next [@epabatteryfaq2026]. If it burns or smokes, do not try to put it out. Everybody leaves, and you call the emergency number of your country [@usfabatterycommunity2026].
+A battery that changes its shape or its colour, that gets hot, leaks, smells or makes a noise is damaged, and it can catch fire. Nobody uses or charges it any more [@usfabattery2026]. Nobody presses it, and nobody pricks it to let something out. If it is hot, hisses, smells or leaks, nobody picks it up: everybody goes out, and you call the emergency number. A cool, thick one is moved only by an adult. It lies in a cool place, away from people and from things that burn, and you ask the maker, the shop or the waste office of your town what comes next [@epabatteryfaq2026]. If it burns or smokes, do not try to put it out. Everybody leaves, and you call the emergency number of your country [@usfabatterycommunity2026].
 :::
 
 And an ordinary old battery, thin and quiet? It does not go into the household waste, and not into the bin for paper and plastic either. There it is crushed between other things, and it still has enough energy to start a fire. Tape over its ends or a small plastic bag for each one keeps the metal ends from touching. Then it goes to a place that collects batteries [@epabattery2026] (@fig:led-where-batteries-go).
