@@ -1,6 +1,6 @@
 """Q1, Chapter 2, fig:box-curvature-by-finger. A curve with the circle that fits a hill and the one that fits a valley, and a straight place between."""
 
-from _q1_02 import FULL, INK, KINETIC, MOST, PLUS, POTENTIAL, frame, math, page, text
+from _q1_02 import INK, KINETIC, MOST, PLUS, POTENTIAL, frame, math, page, text
 
 from chb.figlib import figure
 
@@ -47,4 +47,3 @@ def bends(c):
     c.circle(p, 0.07, n=30, color=INK, fill=INK)
     text(c, p[0] + 0.55, p[1] + 1.1, "straight: bend zero", INK, "right", gap=3)
     c.segment((p[0] + 0.62, p[1] + 1.0), (p[0] + 0.12, p[1] + 0.16), color=INK, width=0.4)
-    assert FULL

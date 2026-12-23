@@ -1,6 +1,6 @@
 """Q1, Chapter 2, fig:box-box-functions-1-to-4. The first four functions of a box of 1 nm on their levels, with the nodes as dots."""
 
-from _q1_02 import FULL, INK, TOTAL, WIDE, frame, hard, level, math, np, page, text, upright, wave
+from _q1_02 import INK, TOTAL, WIDE, frame, hard, level, math, np, page, text, upright, wave
 
 from chb.figlib import figure
 
@@ -27,4 +27,3 @@ def functions(c):
     for x in (0, 1):
         text(c, *f(x, 0), str(x), INK, "below", gap=4)
     text(c, *f(0.5, 0), "place in nm", INK, "below", gap=4)
-    assert FULL

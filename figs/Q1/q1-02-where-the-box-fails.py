@@ -1,6 +1,6 @@
 """Q1, Chapter 2, fig:box-where-the-box-fails. The computed wavelength minus the measured one, for the box of Kuhn and for one that is 95 pm longer."""
 
-from _q1_02 import DYES, INK, KINETIC, MOST, POTENTIAL, frame, kuhn, page, text
+from _q1_02 import DYES, KINETIC, MOST, POTENTIAL, frame, kuhn, page, text
 
 from chb.figlib import figure
 
@@ -23,4 +23,3 @@ def fails(c):
             c.point(f(n, y), color=col, r=2.8, hollow=hollow)
     text(c, *f(12.2, LONGER[-1]), "95 pm longer", POTENTIAL, "right", gap=3)
     text(c, *f(12.2, BARE[-1]), "the box of Kuhn", KINETIC, "right", gap=3)
-    assert INK

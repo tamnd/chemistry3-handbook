@@ -1,6 +1,6 @@
 """Q1, Chapter 2, fig:box-chain-of-a-cyanine. The four chains with their electrons, and the box that reaches one bond farther on each side."""
 
-from _q1_02 import DYES, FULL, GREY, INK, PLUS, SEEN, WALL, chain, math, page, text
+from _q1_02 import DYES, FULL, GREY, INK, SEEN, WALL, chain, math, page, text
 
 from chb.figlib import figure
 
@@ -25,4 +25,3 @@ def chains(c):
         c.circle((0.65, y), 0.2, n=50, color=GREY, fill=SEEN[i], width=0.6)
         text(c, 8.35, y + 0.18, f"{n - 3} C and 2 N: ${n - 3} + 3 = {n}$ electrons", INK, "right", gap=0)
         text(c, 8.35, y - 0.3, f"{n} bonds, {n * 0.139:.2f} nm", WALL, "right", gap=0)
-    assert PLUS

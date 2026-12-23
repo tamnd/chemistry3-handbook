@@ -15,8 +15,8 @@ assert round(FACTOR, 2) == 1.58
             "reaches 2.5, is 1.")
 def area_one(c):
     page(c, FULL, H)
-    for x0, k, words, size in ((0.75, 1.0, "before", "0.4"), (7.0, FACTOR, "after", "1")):
-        f = frame(c, (0, L), (0, 2.7), (x0, 0.95, x0 + 4.9, 5.2))
+    for x0, k, words, size in ((0.75, 1.0, "before", "0.4"), (7.15, FACTOR, "after", "1")):
+        f = frame(c, (0, L), (0, 2.7), (x0, 0.95, x0 + 4.65, 5.2))
         f.axes("x", "", r"\mathrm{nm}", "", xticks=(0, 0.4, 0.8), yticks=(0, 1, 2), over=0.25)
         g = lambda x: k * math.sin(math.pi * x / L)
         under(c, f, lambda x: g(x) ** 2, 0, L)

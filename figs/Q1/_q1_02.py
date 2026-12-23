@@ -103,6 +103,12 @@ def pair(c, x, y, n=2, h=0.3, gap=0.13):
         c.arrow((x + d, y - s * h), (x + d, y + s * h), color=TOTAL, width=1.0)
 
 
+def cross(c, x0, y0, x1, y1):
+    """A wrong picture is crossed out, as in the other volumes."""
+    c.segment((x0, y0), (x1, y1), color=KINETIC, width=2.2)
+    c.segment((x0, y1), (x1, y0), color=KINETIC, width=2.2)
+
+
 def upright(c, f, ticks, words=r"\mathrm{energy}", unit=r"\mathrm{eV}", grid=True, at=None, over=0.3):
     """The axis of the energy at the left of a frame, with its ticks and with light lines across."""
     (x0, x1), (y0, y1) = f.xr, f.yr
@@ -185,6 +191,18 @@ def soft(width, high, number):
     return e, lambda x: f(x) / norm
 
 
+def pencil(energy, x1=1.0, s=0.05, width=1.0, high=5.0):
+    """The rule of the pencil (eq:box-pencil-rule) from the middle of a soft well, where the curve is flat: places and heights."""
+    v = lambda x: 0.0 if x < width / 2 - 1e-9 else high if x > width / 2 + 1e-9 else high / 2
+    k = 26.25 * s * s                                              # 2 m/hbar^2 as the text has it
+    xs, ys, change = [0.0], [1.0], 0.0
+    for i in range(round(x1 / s)):
+        change += (0.5 if i == 0 else 1.0) * k * (v(i * s) - energy) * ys[-1]
+        xs.append((i + 1) * s)
+        ys.append(ys[-1] + change)
+    return xs, ys
+
+
 SOFT = [e for e, _ in soft_levels(1.0, 5.0)]
 assert [round(e, 3) for e in SOFT] == [0.272, 1.077, 2.379, 4.059]
 
@@ -255,5 +273,5 @@ def glass(c, x, y, w, h, colour, full=0.78):
 
 
 __all__ = ["BACK", "BOX", "DYES", "FILL", "FULL", "GREY", "HBAR2", "HC", "INK", "KINETIC", "LOOKS", "MINUS", "MOST", "NIGHT", "PLUS", "POTENTIAL", "ROOT",
-           "SEEN", "SMALL", "SOFT", "SQUARE", "TOTAL", "WALL", "WIDE", "area", "block", "chain", "chance", "electron", "frame", "glass", "hard", "kuhn", "level",
-           "light", "math", "np", "page", "pair", "pl", "psi", "read", "shoot", "soft", "soft_levels", "text", "tint", "under", "upright", "wave"]
+           "SEEN", "SMALL", "SOFT", "SQUARE", "TOTAL", "WALL", "WIDE", "area", "block", "chain", "chance", "cross", "electron", "frame", "glass", "hard", "kuhn", "level",
+           "light", "math", "np", "page", "pair", "pencil", "pl", "psi", "read", "shoot", "soft", "soft_levels", "text", "tint", "under", "upright", "wave"]

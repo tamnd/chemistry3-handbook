@@ -42,7 +42,7 @@ How much smaller? The chance goes with the square of the height, so it falls as 
 
 | Thickness, nm | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Share behind the wall | 0.30 | 0.042 | 0.0055 | 0.00070 | 0.000091 |
+| Share behind the wall | 0.30 | 0.042 | 0.0055 | 0.00071 | 0.000091 |
 
 From the second step on the factor is 7.7 to 7.8. In front of it stands a number that depends on the edges of the wall. For a quick estimate the exponential is enough.
 
