@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.63pt" height="218.35pt" viewBox="0 0 377.63 218.35">
 <!-- figure i1-02-small-and-charged from figs/I1/i1-02-a-guess-from-sizes.py, function small_and_charged; fig:cyc-small-and-charged -->
-<metadata id="m3-figure">{"name": "i1-02-small-and-charged", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "small_and_charged", "labels": ["fig:cyc-small-and-charged"], "sha256": "2999a7f6526697052f1ea8f304e1e99f2d8c8cd9e8310c531971165ae1581a2e", "kind": "graph", "alt": "Lattice enthalpy against the distance of the neighbours. The halides of the alkali metals lie on a low curve, from caesium iodide at 396 pm and 608 kJ/mol to lithium fluoride at 201 pm and 1046. The fluorides of magnesium, calcium, strontium and barium lie on a high curve between 2961 and 2357 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-small-and-charged", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "small_and_charged", "labels": ["fig:cyc-small-and-charged"], "sha256": "6f71fd031ba472a7899025c0cc7c2c82315c2a388513b42c7e333d35bf505242", "kind": "graph", "alt": "Lattice enthalpy against the distance of the neighbours. The halides of the alkali metals lie on a low curve, from caesium iodide at 396 pm and 608 kJ/mol to lithium fluoride at 201 pm and 1046. The fluorides of magnesium, calcium, strontium and barium lie on a high curve between 2961 and 2357 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -292,21 +292,21 @@
 <use xlink:href="#glyph-3-15" x="59.076" y="126.934"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-14" x="136.32" y="138.196"/>
-<use xlink:href="#glyph-3-5" x="141.041" y="138.196"/>
-<use xlink:href="#glyph-3-16" x="143.463" y="138.196"/>
-<use xlink:href="#glyph-3-2" x="149.238" y="138.196"/>
+<use xlink:href="#glyph-3-14" x="124.167" y="137.037"/>
+<use xlink:href="#glyph-3-5" x="128.887" y="137.037"/>
+<use xlink:href="#glyph-3-16" x="131.309" y="137.037"/>
+<use xlink:href="#glyph-3-2" x="137.085" y="137.037"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-17" x="169.671" y="142.238"/>
-<use xlink:href="#glyph-3-3" x="175.919" y="142.238"/>
-<use xlink:href="#glyph-3-16" x="180.005" y="142.238"/>
-<use xlink:href="#glyph-3-2" x="185.78" y="142.238"/>
+<use xlink:href="#glyph-3-17" x="155.949" y="141.079"/>
+<use xlink:href="#glyph-3-3" x="162.198" y="141.079"/>
+<use xlink:href="#glyph-3-16" x="166.283" y="141.079"/>
+<use xlink:href="#glyph-3-2" x="172.058" y="141.079"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-18" x="213.167" y="146.053"/>
-<use xlink:href="#glyph-3-16" x="218.861" y="146.053"/>
-<use xlink:href="#glyph-3-2" x="224.637" y="146.053"/>
+<use xlink:href="#glyph-3-18" x="201.765" y="144.894"/>
+<use xlink:href="#glyph-3-16" x="207.46" y="144.894"/>
+<use xlink:href="#glyph-3-2" x="213.235" y="144.894"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-3-16" x="310.572" y="150.829"/>

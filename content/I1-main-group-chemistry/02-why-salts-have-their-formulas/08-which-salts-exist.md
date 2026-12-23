@@ -65,7 +65,7 @@ Do not turn the page before you have written your twelve verdicts.
 @fig:cyc-milestone-verdict has all eighteen on one scale.
 
 ::: figure fig:cyc-milestone-verdict {fig=i1-02-milestone-verdict width=1}
-Eighteen formulas and their heats of formation. Full points are measured salts. Open points have a lattice on loan, and the bar shows 10 percent more or less. Above the line the elements are better off.
+Eighteen formulas and their heats of formation. Full points are measured salts. Open points have a lattice on loan, and the bar shows 10 percent more or less. To the right of the thick line the elements are better off.
 :::
 
 **Test 1.** Nine fail. $\ce{LiF2}$ is worst with +4518, then come $\ce{MgCl3}$ with +3900, $\ce{NaCl2}$ with +2187, $\ce{NeF}$ with +904, $\ce{KCl2}$ with +851, $\ce{ArCl}$ with +576, $\ce{H^+Cl^-}$ with +442, $\ce{XeCl}$ with +275 and $\ce{XeF}$ with +165. In the first three an electron would have to come from behind the wall. Potassium has the same wall, but a lower one, since its inner electrons are farther from the nucleus. In a noble gas the wall stands before the first electron.
@@ -90,7 +90,7 @@ It is worth a moment to see that the *same* error of 10 percent means nothing in
 
 A fair judge says what was not looked at.
 
-1. *Heat is not Gibbs energy.* Half a mole of chlorine gas brings 33 kJ/mol of $T\Delta S$ against each salt, and $\ce{MgCl3}$ needs three such halves. This moves the open points in @fig:cyc-milestone-verdict up by some tens of kilojoules, and by about 100 at most. No verdict of test 1 changes.
+1. *Heat is not Gibbs energy.* Half a mole of chlorine gas brings 33 kJ/mol of $T\Delta S$ against each salt, and $\ce{MgCl3}$ needs three such halves. This moves the points in @fig:cyc-milestone-verdict to the right by some tens of kilojoules, and by about 100 at most. No verdict of test 1 changes.
 2. *A salt that is not the lowest can live.* Test 2 says where the way leads and not how long it takes.
 3. *Only the pressure of the air.* At some hundred thousand times that pressure other formulas win (Section 2.2).
 4. *Only ions.* The candidate before this one was $\ce{HCl}$.

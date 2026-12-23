@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="160.81pt" viewBox="0 0 378.1 160.81">
 <!-- figure i1-02-chlorides-touch from figs/I1/i1-02-a-guess-from-sizes.py, function chlorides_touch; fig:cyc-chlorides-touch -->
-<metadata id="m3-figure">{"name": "i1-02-chlorides-touch", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "chlorides_touch", "labels": ["fig:cyc-chlorides-touch"], "sha256": "2999a7f6526697052f1ea8f304e1e99f2d8c8cd9e8310c531971165ae1581a2e", "kind": "crystal", "alt": "One layer of potassium chloride and one of lithium chloride, drawn to one scale. In the first each chloride touches four potassium ions, and the chlorides stand apart. In the second the chlorides nearly touch each other, and a small lithium ion stands in each hole with free space around it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-chlorides-touch", "source": "figs/I1/i1-02-a-guess-from-sizes.py", "function": "chlorides_touch", "labels": ["fig:cyc-chlorides-touch"], "sha256": "6f71fd031ba472a7899025c0cc7c2c82315c2a388513b42c7e333d35bf505242", "kind": "crystal", "alt": "One layer of potassium chloride and one of lithium chloride, drawn to one scale. In the first each chloride touches four potassium ions, and the chlorides stand apart. In the second the chlorides nearly touch each other, and a small lithium ion stands in each hole with free space around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
