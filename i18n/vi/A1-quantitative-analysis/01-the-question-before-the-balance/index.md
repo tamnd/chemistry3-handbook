@@ -10,7 +10,7 @@ reviewed_by: ""
 Một con tàu, một xe tải, một cái túi và phần mẫu cho vào bình, mỗi thứ kèm khối lượng ngô của nó. Từ thứ đầu đến thứ cuối, khối lượng nhỏ đi 500 triệu lần. Hình không vẽ theo tỉ lệ.
 :::
 
-Một con tàu nằm ở cầu cảng với 25 000 tấn ngô. Ngô vàng, khô, và không có mùi gì đặc biệt. Nhưng mùa hè vừa rồi nóng, và ở vài cánh đồng có một loại nấm mốc mọc trên bắp ngô. Nấm mốc ấy tạo ra một chất độc làm hại gan, gọi là aflatoxin. Luật chỉ cho phép thức ăn có một lượng vết của nó. Ở Hoa Kì, giới hạn là 20 µg trong mỗi kilôgam [@cheng2021].
+Một con tàu nằm ở cầu cảng với 25 000 tấn ngô. Ngô vàng, khô, và không có mùi gì đặc biệt. Nhưng mùa hè vừa rồi nóng, và ở vài cánh đồng có một loại nấm mốc mọc trên bắp ngô. Nấm mốc ấy tạo ra một chất độc làm hại gan, gọi là aflatoxin. Luật chỉ cho phép thức ăn có một lượng vết của nó. Ở Hoa Kỳ, giới hạn là 20 µg trong mỗi kilôgam [@cheng2021].
 
 Phải có ai đó nói con tàu có được dỡ hàng hay không. Phòng thí nghiệm trong thành phố có một thiết bị tốt, tìm ra được cả những lượng nhỏ hơn giới hạn rất nhiều. Bạn được mang đến đó một cái túi, và túi đựng được 5 kg. Từ túi này, 50 g sẽ vào bình.
 

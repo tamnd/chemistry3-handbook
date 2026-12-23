@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Ba tờ giấy có một con số {#sec:qst-spoon-question}
 
-Mẫu chuẩn là một thứ bột hoặc một chất lỏng mà hàm lượng đã được biết (@def:man-reference-material). Nó đến trong một cái lọ nhỏ kèm theo giấy chứng nhận. Trong bài thực hành này bạn đọc ba giấy chứng nhận của NIST, viện đo lường quốc gia của Hoa Kì. Bạn cần bút chì và máy tính bỏ túi, và không chạm vào chất nào. Một câu hỏi dẫn đường cho bạn: *thìa của tôi được phép nhỏ đến đâu?*
+Mẫu chuẩn là một thứ bột hoặc một chất lỏng mà hàm lượng đã được biết (@def:man-reference-material). Nó đến trong một cái lọ nhỏ kèm theo giấy chứng nhận. Trong bài thực hành này bạn đọc ba giấy chứng nhận của NIST, viện đo lường quốc gia của Hoa Kỳ. Bạn cần bút chì và máy tính bỏ túi, và không chạm vào chất nào. Một câu hỏi dẫn đường cho bạn: *thìa của tôi được phép nhỏ đến đâu?*
 
 ::: lab lab:qst-the-smallest-spoon (Cái thìa nhỏ nhất) {kind=data data=srm-certificates}
 

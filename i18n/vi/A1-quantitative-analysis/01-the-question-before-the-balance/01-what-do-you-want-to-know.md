@@ -12,7 +12,7 @@ Trên bàn có một cốc nước. Nước này có tốt không? Còn tuỳ ai
 Một cốc nước và bốn người hỏi nó có tốt không. Mỗi người hỏi một điều khác.
 :::
 
-Người mẹ có con nhỏ hỏi về vi khuẩn và nitrate. Người nấu bia hỏi về calcium, vì nó làm vị bia thay đổi. Người làm vườn hỏi về muối, vì đậu không mọc được khi có nhiều muối. Còn vị thẩm phán chỉ hỏi về một chất, chất mà một nhà máy có thể đã thải ra sông, và hỏi thêm phòng thí nghiệm chắc chắn đến đâu. Lần nào cũng là thứ nước ấy. Trên đời không có thiết bị nào mang thang đo từ "xấu" đến "tốt".
+Người mẹ có con nhỏ hỏi về vi trùng và nitrate. Người nấu bia hỏi về calcium, vì nó làm vị bia thay đổi. Người làm vườn hỏi về muối, vì đậu không mọc được khi có nhiều muối. Còn vị thẩm phán chỉ hỏi về một chất, chất mà một nhà máy có thể đã thải ra sông, và hỏi thêm phòng thí nghiệm chắc chắn đến đâu. Lần nào cũng là thứ nước ấy. Trên đời không có thiết bị nào mang thang đo từ "xấu" đến "tốt".
 
 Vậy công việc đầu tiên làm bằng lời. Có người đến với một mối lo, và bạn phải biến nó thành một điều mà cái cân trả lời được.
 
