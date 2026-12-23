@@ -14,7 +14,7 @@ The third shell of the elements after calcium has a story of its own. Chapter 7 
 
 Chemistry books often give the ionization energy for a whole mole of atoms. A mole is a fixed and huge number of atoms. Then 1 eV for one atom becomes 96.5 kJ for a mole. So the first price of sodium is
 
-$$ 5.139 \times 96.5 = 496 $$
+$$ \qty{5.139}{} \times \qty{96.5}{} = 496 $$
 
 in kJ/mol. It is the same price, only for many atoms. If you meet a table with numbers of some hundreds or thousands, divide by 96.5 and you are back in this chapter. The fences do not move, because each price is divided by the same number.
 

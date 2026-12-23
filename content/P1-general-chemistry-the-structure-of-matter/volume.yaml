@@ -5,7 +5,7 @@ description: >-
 slug: general-chemistry-the-structure-of-matter
 level: undergraduate
 year: 1
-budget: 832
+budget: 808                      # the pages of the built draft: chapters 694, front matter, back matter and index 44, solutions 70
 prerequisites: [S18]
 math3: []
 phys3: []
