@@ -5,7 +5,7 @@ title: From steps to equations
 In F1, Chapter 3, you kept a table for a school kitchen: a column for each dish, a row for each ingredient, and in each box how much of it the dish needs. The same table works for steps. One column is one step. One row is one substance. In the box stands how many of this substance one event makes, with a minus sign for what it uses.
 
 Take a short list that you will meet again in Chapter 6. A changes into I and back, and now and then a B takes the I away:
-$$ (1)\;\; \ce{A -> I}, \qquad (-1)\;\; \ce{I -> A}, \qquad (2)\;\; \ce{I + B -> P}. $$
+$$ (1)\;\; \mathrm{A} \longrightarrow \mathrm{I}, \qquad (-1)\;\; \mathrm{I} \longrightarrow \mathrm{A}, \qquad (2)\;\; \mathrm{I} + \mathrm{B} \longrightarrow \mathrm{P}. $$
 The way back is a step of its own here, with the number $-1$.
 
 ::: figure fig:ste-table {fig=p4-04-table-of-steps width=1}
