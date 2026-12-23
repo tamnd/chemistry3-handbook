@@ -63,7 +63,7 @@ The compressibility of water at 25 °C. Beyond 101 bar we have no reading here, 
 :::
 
 At 190 bar the line gives $\qty{4.30e-5}{bar^{-1}}$. The eight shares add up to 0.01668, so the pressure at 65 °C is
-$$ \qty{1}{bar} + \frac{0.01668}{\qty{4.30e-5}{bar^{-1}}} = \qty{389}{bar}. $$
+$$ \qty{1}{bar} + \frac{\qty{0.01668}{}}{\qty{4.30e-5}{bar^{-1}}} = \qty{389}{bar}. $$
 Now 5 bar are missing and not 24. If you make the correction in each step, you get the upper curve in @fig:var-prediction.
 
 ::: figure fig:var-prediction {fig=f1-06-prediction width=0.8}
