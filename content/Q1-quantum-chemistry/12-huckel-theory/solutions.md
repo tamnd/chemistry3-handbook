@@ -169,7 +169,7 @@ For two different atoms with a star the full sum $\sum_j c_{jr}c_{js}$ is 0. In 
 
 *(c)* Butadiene: the filled levels become 1.152 and 0.535, the sum is 3.375, and two double bonds have 3.200. The gain is 0.175. For benzene it is $5.867 - 4.800 = 1.067$. The ratio was 4.2, and now it is 6.1.
 
-*(d)* It goes too far. The heats have the ratio $150.4/17.0 = 8.8$. With the overlap $\beta'$ is 141 kJ/mol from benzene and 98 from butadiene. They have come closer, a factor of 1.4 in place of 2.1, but they do not agree. The frame and the lengths of the bonds are still missing.
+*(d)* It goes too far. The heats have the ratio $150.3/17.0 = 8.8$. With the overlap $\beta'$ is 141 kJ/mol from benzene and 98 from butadiene. They have come closer, a factor of 1.4 in place of 2.1, but they do not agree. The frame and the lengths of the bonds are still missing.
 :::
 
 ::: solution exr:huc-gap-that-stays

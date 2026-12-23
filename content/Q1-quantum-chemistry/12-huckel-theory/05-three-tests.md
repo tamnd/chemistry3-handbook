@@ -6,17 +6,17 @@ A model with one free number can be tested in a simple way. Measure the number t
 
 ## Heat {#sec:huc-heat}
 
-Add hydrogen to a double bond, and heat comes out. Add it to three double bonds that do not notice each other, and you get three times as much. Benzene gives less, because it has already spent a part. The missing heat is the gain of the cloud, and you may set it equal to a number of $\beta$.
+Add hydrogen to a double bond, and heat comes out. Add it to three double bonds that do not notice each other, and you get three times as much. Benzene gives less, because it has already spent a part. The missing heat is the gain of the cloud, and you may count it in units of $\beta$.
 
 ::: example ex:huc-beta-from-heat (β from two heats)
 *Which β do benzene and butadiene give?*
 
-*Benzene.* Benzene with three $\ce{H2}$ gives 206.0 kJ/mol, computed from the heats of formation [@linstrom2026]. Cyclohexene, with one double bond in the same ring, gives 118.8 kJ/mol, and three times that is 356.4. The missing part is 150.4 kJ/mol. In the model it is $2\beta$. So the size of $\beta$ is 75 kJ/mol.
+*Benzene.* Benzene with three $\ce{H2}$ gives 206.0 kJ/mol, computed from the heats of formation [@linstrom2026]. Cyclohexene, with one double bond in the same ring, gives 118.8 kJ/mol, and three times the exact value is 356.3. The missing part is 150.3 kJ/mol. In the model it is $2\beta$. So the size of $\beta$ is 75 kJ/mol.
 
-*Butadiene.* Butadiene with two $\ce{H2}$ gives 235.9 kJ/mol. 1-butene gives 126.5, and twice that is 252.9. The missing part is 17.0 kJ/mol. In the model it is $0.472\beta$. So the size of $\beta$ is 36 kJ/mol.
+*Butadiene.* Butadiene with two $\ce{H2}$ gives 235.9 kJ/mol. 1-butene gives 126.5, and twice the exact value is 252.9. The missing part is 17.0 kJ/mol. In the model it is $0.472\beta$. So the size of $\beta$ is 36 kJ/mol.
 :::
 
-Two molecules, one letter, and a factor of two (@fig:huc-heats-of-six). The error is not in the measurements. O1 has the same heat with a better value for butane and finds 15.6 kJ/mol in place of 17.1 (@ex:cjg-fifteen). This would make $\beta$ smaller still, 33 kJ/mol. In the lab at the end of the chapter you compute all of this yourself and look for the reason (@lab:huc-what-is-beta).
+Two molecules, one letter, and a factor of two (@fig:huc-heats-of-six). The error is not in the measurements. O1 has the same heat with a better value for butane and finds 15.6 kJ/mol in place of 17.0 (@ex:cjg-fifteen). This would make $\beta$ smaller still, 33 kJ/mol. In the lab at the end of the chapter you compute all of this yourself and look for the reason (@lab:huc-what-is-beta).
 
 ::: figure fig:huc-heats-of-six {fig=q1-12-heats-of-six width=1}
 Heat that comes out when hydrogen is added, for four molecules. The pale part is missing against separate double bonds. Heats of formation of the gases from @linstrom2026.
@@ -60,7 +60,7 @@ Energy of the light that is taken in, against the gap at the border in units of 
 
 ## What the letter hides {#sec:huc-what-beta-hides}
 
-$\beta$ is not a number of nature like the charge of the electron. It is a *place* where the model puts all that it does not say: the push of the electrons, the frame that gives way, the length of the bonds, the overlap. A heat compares two molecules in their lowest states, and in the difference much of this cancels. Light compares two states of one molecule. There two electrons leave one common function and go to two different ones, and the push changes a lot. So other things go into the letter, and another number comes out.
+$\beta$ is not a constant of nature like the charge of the electron. It is a *place* where the model puts all that it does not say: the push of the electrons, the frame that gives way, the length of the bonds, the overlap. A heat compares two molecules in their lowest states, and in the difference much of this cancels. Light compares two states of one molecule. There two electrons leave one common function and go to two different ones, and the push changes a lot. So other things go into the letter, and another number comes out.
 
 This does not make the letter useless. Take $\beta$ from one kind of measurement, and use it for the same kind and for similar molecules. The heat of naphthalene gives a $\beta$ of 71 kJ/mol, close to the 75 of benzene [@linstrom2026]. For the colour of naphthalene both are worth nothing. @fig:huc-check-beta asks you to choose.
 

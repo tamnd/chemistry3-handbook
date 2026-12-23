@@ -42,7 +42,7 @@ The five heats of hydrogenation, each beside the heat that separate double bonds
 :::
 
 - **The steps.** Benzene 206.0, cyclohexadiene 227.7, cyclohexene 118.8, butadiene 235.9 and 1-butene 126.5 kJ/mol. Did you see it? Benzene with *three* double bonds gives less heat than cyclohexadiene with *two*. To put the first hydrogen into benzene costs energy.
-- **The gains.** Benzene 150.4, cyclohexadiene 9.9, butadiene 17.0 kJ/mol.
+- **The gains.** Benzene 150.3, cyclohexadiene 9.9, butadiene 17.0 kJ/mol.
 - **The letter.** 75, 21 and 36 kJ/mol.
 - **The errors.** For butadiene the gain is $2 \cdot H(\text{1-butene}) - H(\text{butadiene}) - H(\text{butane})$, where $H$ is the heat of formation. The worst case is $2 \cdot 0.79 + 0.79 + 0.67 = 3.0$ kJ/mol. This moves $\beta$ between 30 and 43 kJ/mol. It does not reach 75.
 

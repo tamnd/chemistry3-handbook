@@ -43,7 +43,7 @@ The first four functions of hexatriene. The bars are the coefficients at the six
 @fig:huc-levels-of-chains has the chains from two to ten atoms. Three things can be read there. All levels stay between $\alpha + 2\beta$ and $\alpha - 2\beta$, however long the chain is. The levels lie in pairs, one above and one below $\alpha$ at the same distance. And the step from the highest filled level to the lowest empty one gets smaller. These two levels have names that you will meet in each paper on this subject: [HOMO]{.idx} for the highest occupied molecular orbital and [LUMO]{.idx} for the lowest unoccupied one. We call the two together the *border*.
 
 ::: figure fig:huc-levels-of-chains {fig=q1-12-levels-of-chains width=1}
-Levels of the chains with two to ten atoms. Blue lines are filled with two electrons, orange ones are empty, and a chain with an odd number has one level in the middle with one electron. Computed from @eq:huc-chain.
+Levels of the chains with two to ten atoms. Dark lines are filled with two electrons and pale ones are empty. A chain with an odd number of atoms has one more level in the middle, with one electron. Computed from @eq:huc-chain.
 :::
 
 ## A ring is a compass {#sec:huc-ring}

@@ -55,7 +55,7 @@ Naphthalene is white and smells of old moth balls. Azulene has the same formula,
 In naphthalene the same sum gives exactly 1 for every atom (@fig:huc-charge-map-of-azulene). In the last section you will learn why, and you will see it without a computer.
 
 ::: figure fig:huc-charge-map-of-azulene {fig=q1-12-charge-map-of-azulene width=1}
-Electrons of the cloud at each atom. In naphthalene every atom has one. In azulene the ring of five has more and the ring of seven less. Blue is a surplus of electrons, orange is a lack.
+Electrons of the cloud at each atom. In naphthalene every atom has one. In azulene the ring of five has more and the ring of seven less. Violet discs mean more than one electron and red ones less, and a larger disc is a larger difference.
 :::
 
 So azulene should have a plus end and a minus end, and it has. A molecule of only carbon and hydrogen has a dipole moment of 1.08 debye, more than half of that of water. Naphthalene has zero [@wikipediaazulene2026]. Now do not cheer too early. With the charges above and flat regular rings you compute 6.5 debye. The direction is right and the size is wrong by a factor of six. The model lets charge pile up at no cost, for its electrons do not push each other.
@@ -66,7 +66,7 @@ And the blue? Light lifts an electron from the highest filled level to the lowes
 The two border functions of naphthalene and of azulene, as squares: how much of the electron is at each atom. In naphthalene the two maps are the same. In azulene the empty function sits mainly where the filled one is nearly zero.
 :::
 
-After the light there is one electron in the lower function $h$ and one in the upper function $l$. How often are the two at the *same* atom, if their spins are opposite? The model has an exact answer: with the probability $2\sum_r h_r^2 l_r^2$. For naphthalene this is 0.30, and for azulene it is 0.05. Two electrons at one atom push each other strongly. In azulene they have a way to keep apart, and so the state is cheap. A cheap state takes light of a long wave. Azulene takes the red out of white light, and blue comes back [@michl1976; @dunlop2023].
+After the light there is one electron in the lower function $h$ and one in the upper function $l$. How often are the two at the *same* atom, if their spins still make a pair? The model has an exact answer: with the probability $2\sum_r h_r^2 l_r^2$. For naphthalene this is 0.30, and for azulene it is 0.05. Two electrons at one atom push each other strongly. In azulene they have a way to keep apart, and so the state is cheap. A cheap state takes light of a long wave. Azulene takes the red out of white light, and blue comes back [@michl1976; @dunlop2023].
 
 Notice what the model did here. It said nothing about the push, since it does not know it. But it gave the two functions, and with them *you* could say where the push is small. The numbers of Hückel are rough. His maps are much better.
 

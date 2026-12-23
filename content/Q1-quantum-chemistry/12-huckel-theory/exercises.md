@@ -112,7 +112,7 @@ The ball $\ce{C60}$ in @fig:huc-problem-fullerene has 60 atoms with three neighb
 :::
 
 ::: figure fig:huc-problem-fullerene {fig=q1-12-problem-fullerene width=0.9}
-For @exr:huc-fullerene. The ball of 60 carbon atoms. Orange lines are bonds between two hexagons, and grey ones belong to a pentagon.
+For @exr:huc-fullerene. The ball of 60 carbon atoms. Dark green lines are bonds between two hexagons, and grey ones belong to a pentagon.
 :::
 
 ## Problems for an evening
