@@ -24,22 +24,22 @@ readout:
     unit: ""
     digits: 2
 say:
-  metal_start:
+  metal-start:
     en: "The core in the ring has another core below it, and electrons of the pool near it. Push the upper half to the right."
     vi: "Lõi trong vòng có một lõi khác ở dưới và các electron của bể ở gần. Hãy đẩy nửa trên sang phải."
-  metal_way:
+  metal-way:
     en: "The layer slides. The cores have moved, but an electron is as near as before. The pool holds all the time."
     vi: "Lớp đang trượt. Các lõi đã dời, nhưng một electron vẫn ở gần như trước. Bể electron giữ suốt."
-  metal_end:
+  metal-end:
     en: "One place farther, and both numbers are those of the start. Nothing has changed for the core. The metal has bent."
     vi: "Đã dời một chỗ, và cả hai số bằng lúc đầu. Với lõi này không có gì thay đổi. Kim loại đã cong."
-  salt_start:
+  salt-start:
     en: "The plus in the ring stands above a minus, which pulls it. The next plus is farther away. Push the upper half to the right."
     vi: "Ion dương trong vòng nằm trên một ion âm, và ion âm kéo nó. Ion dương gần nhất ở xa hơn. Hãy đẩy nửa trên sang phải."
-  salt_way:
+  salt-way:
     en: "The minus below gets farther away, and a plus comes nearer. The pull gets weaker, and the push gets stronger."
     vi: "Ion âm ở dưới xa dần, và một ion dương lại gần. Lực kéo yếu đi, lực đẩy mạnh lên."
-  salt_end:
+  salt-end:
     en: "Now plus stands above plus. The push has won, and it is the same along the whole layer. The salt splits here."
     vi: "Bây giờ dương nằm trên dương. Lực đẩy thắng, và cả lớp đều như vậy. Muối tách ra ở đây."
 # By hand: straight below is 1 step, and one place to the side is the square root of 2, 1.414. Half way both are the square root
@@ -47,12 +47,12 @@ say:
 # 0.50 steps to the left and 0.05 below, and that is 0.5025.
 checks:
   - in: {solid: 2, push: 0}
-    out: {other: 1.0, same: 1.4142, say: salt_start}
+    out: {other: 1.0, same: 1.4142135623730951, say: salt-start}
   - in: {solid: 2, push: 50}
-    out: {other: 1.118, same: 1.118, say: salt_way}
+    out: {other: 1.118033988749895, same: 1.118033988749895, say: salt-way}
   - in: {solid: 2, push: 100}
-    out: {other: 1.4142, same: 1.0, say: salt_end}
+    out: {other: 1.4142135623730951, same: 1.0, say: salt-end}
   - in: {solid: 1, push: 0}
-    out: {other: 0.5025, same: 1.0, say: metal_start}
+    out: {other: 0.5024937810560445, same: 1.0, say: metal-start}
   - in: {solid: 1, push: 100}
-    out: {other: 0.5025, same: 1.0, say: metal_end}
+    out: {other: 0.5024937810560445, same: 1.0, say: metal-end}

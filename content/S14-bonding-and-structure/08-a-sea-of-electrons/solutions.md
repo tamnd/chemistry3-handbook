@@ -74,13 +74,13 @@ The copper has $4.5 \times 8.93 = \qty{40.2}{g}$, and the tin has $0.5 \times 7.
 B bends, and A breaks.
 :::
 
-::: solution exr:met-two-layers
+:::: solution exr:met-two-layers
 @fig:met-solution-two-layers shows both after the push. In A plus stands above plus and minus above minus, so the layers push each other apart. In B a core stands above cores as before, with the pool between them.
-:::
 
 ::: figure fig:met-solution-two-layers {fig=s14-08-solution-two-layers width=1}
 For @exr:met-two-layers. After the push the ion in A has neighbours with its own sign. The core in B has the same neighbours as before.
 :::
+::::
 
 ## Two ideas at once
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.04pt" height="213.76pt" viewBox="0 0 373.04 213.76">
 <!-- figure s14-08-wire-and-crystal from figs/S14/s14-08-wire-and-crystal.py, function wire_and_crystal; fig:met-wire-and-crystal -->
-<metadata id="m3-figure">{"name": "s14-08-wire-and-crystal", "source": "figs/S14/s14-08-wire-and-crystal.py", "function": "wire_and_crystal", "labels": ["fig:met-wire-and-crystal"], "sha256": "2ff33bc2e808045cc780f58a9afc05a668bf17dc6b2a5f5ac65a1178935c23d2", "kind": "photograph", "alt": "Two photographs. On the left a red-brown copper wire that somebody bent into tight waves; it has no break. On the right a grey block of rock salt with flat faces and steps that meet at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-wire-and-crystal", "source": "figs/S14/s14-08-wire-and-crystal.py", "function": "wire_and_crystal", "labels": ["fig:met-wire-and-crystal"], "sha256": "b23381903b4cb61cdf0d6bc1bd452f073a03840513bd6eba3ca13e7d1fcef6d0", "kind": "photograph", "alt": "Two photographs. On the left a red-brown copper wire with one tight turn and a soft bend; it has no break. On the right a grey block of rock salt with flat faces and steps that meet at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

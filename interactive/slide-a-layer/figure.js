@@ -34,7 +34,7 @@ chbFigure("slide-a-layer", (function () {
           other = Math.min(other, Math.hypot(e[0] + (i > 1 ? s : 0) - 2 - s, e[1] - 2));
         }
       }
-      return { other: other, same: same, say: (v.solid === 1 ? "metal" : "salt") + (v.push === 0 ? "_start" : v.push === 100 ? "_end" : "_way") };
+      return { other: other, same: same, say: (v.solid === 1 ? "metal" : "salt") + (v.push === 0 ? "-start" : v.push === 100 ? "-end" : "-way") };
     },
     draw: function (v, m, t) {
       var s = v.push / 100, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], f2 = t.f2, vi = t.lang === "vi", metal = v.solid === 1;

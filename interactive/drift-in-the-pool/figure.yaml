@@ -45,7 +45,7 @@ checks:
   - in: {battery: 0, steps: 24}
     out: {nearer: 0, drift: 0, say: back}
   - in: {battery: 0, steps: 1}
-    out: {nearer: 0.819, drift: 0, say: none}
+    out: {nearer: 0.8191520442889918, drift: 0, say: none}
   - in: {battery: 3, steps: 24}
     out: {nearer: 7.2, drift: 7.2, say: far}
   - in: {battery: 1, steps: 24}

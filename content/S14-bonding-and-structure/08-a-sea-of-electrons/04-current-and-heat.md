@@ -27,9 +27,7 @@ Take a wire with a cross-section of 1 mm² and a current of 1 ampere. This is wh
 
 *How many are there?* In @ex:met-electrons-in-a-gram one cubic centimetre had $8.47 \times 10^{22}$ electrons in its pool. One cubic millimetre has a thousandth of it, $8.47 \times 10^{19}$.
 
-*How much wire do they fill?*
-The first number divided by the second is 0.0737, so they fill 0.0737 mm³.
-The wire has 1 mm² for each millimetre of its length. So this is a piece of 0.0737 mm. In one second the pool moves on by 0.0737 mm.
+*How much wire do they fill?* The first number divided by the second is 0.0737, so they fill 0.0737 mm³. The wire has 1 mm² for each millimetre of its length. So this is a piece of 0.0737 mm. In one second the pool moves on by 0.0737 mm.
 
 *One metre.* A metre is 1000 mm.
 $$ \frac{1000\ \mathrm{mm}}{0.0737\ \mathrm{mm/s}} = 13{,}600\ \mathrm{s} $$

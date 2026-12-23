@@ -33,7 +33,7 @@ You need three things: the layer of salt from Chapter 2, the shells of atoms fro
 2. The shells of sodium, magnesium and aluminium are 2, 8, 1 and 2, 8, 2 and 2, 8, 3. Take the outer electrons away from each atom. What charge is left?
 3. A cube of metal has an edge of 2.0 cm and a mass of 71.4 g. Is it aluminium (2.70 g/cm³), iron (7.87 g/cm³) or copper (8.93 g/cm³)?
 
-The answers are: ions with the same sign stand above each other, and the layers push apart; 1+, 2+ and 3+; copper, because 71.4 g in 8.0 cm³ are 8.93 g for each cubic centimetre.
+The first answer is that ions with the same sign stand above each other, and the layers push apart. The second is 1+, 2+ and 3+. The third is copper, because 71.4 g in 8.0 cm³ are 8.93 g for each cubic centimetre.
 
 If the first question was hard, look again at @fig:giv-slide-and-snap.
 
