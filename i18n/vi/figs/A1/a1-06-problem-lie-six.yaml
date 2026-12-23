@@ -1,0 +1,8 @@
+"ion": "ion"
+"mol/L": "mol/L"
+"charge": "điện tích"
+"charges: plus $0.040$, minus $0.040$. They balance.": "điện tích: dương $0{,}040$, âm $0{,}040$. Cân bằng."
+"$I = \\frac{1}{2}(0.010 + 0.020 + 0.020 + 0.010) = 0.030$ mol/L": "$I = \\frac{1}{2}(0{,}010 + 0{,}020 + 0{,}020 + 0{,}010) = 0{,}030$ mol/L"
+"Davies for $\\mathrm{Mg^{2+}}$: $\\gamma = 0.522$": "Davies cho $\\mathrm{Mg^{2+}}$: $\\gamma = 0{,}522$"
+"so I divide by $0.522$": "vậy tôi chia cho $0{,}522$"
+"A page of a notebook. Magnesium 0.010, chloride 0.020, sodium 0.020 and sulfate 0.010 mol/L, with their charges. The charges balance: 0.040 and 0.040. The ionic strength is half of the sum of 0.010, 0.020, 0.020 and 0.010, 0.030 mol/L. The coefficient of magnesium is 0.522.": "Một trang sổ ghi. Magnesium 0,010, chloride 0,020, sodium 0,020 và sulfate 0,010 mol/L, cùng điện tích của chúng. Các điện tích cân bằng: 0,040 và 0,040. Lực ion là một nửa tổng của 0,010; 0,020; 0,020 và 0,010, tức 0,030 mol/L. Hệ số của magnesium là 0,522."

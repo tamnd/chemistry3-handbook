@@ -1,0 +1,17 @@
+id: 2-methylbenzaldehyde
+name: "2-methylbenzaldehyde"
+formula: C8H8O
+charge: 0
+smiles: "Cc1ccccc1C=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.033, -1.681]
+    - [0.272, -0.729]
+    - [1.249, -0.516]
+    - [1.554, 0.436]
+    - [0.882, 1.176]
+    - [-0.096, 0.964]
+    - [-0.4, 0.012]
+    - [-1.378, -0.201]
+    - [-2.05, 0.539]

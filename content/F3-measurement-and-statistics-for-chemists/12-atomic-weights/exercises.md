@@ -58,7 +58,7 @@ For @exr:awt-bottle-without-label. Each dot is the mean of one place on a river.
 
 ::: exercise exr:awt-is-it-straight {level=2 kind=derivation}
 @fig:awt-delta-to-weight draws a straight line. But step 2 of @der:awt-from-delta divides by $1 + R$, so the line must be bent a little. Show that the atomic weight of hydrogen grows from the standard water to the delta $\delta$ by
-$$ 1.0062768\times\frac{R_\mathrm{std}\,\delta}{(1 + R_\mathrm{std})(1 + R_\mathrm{std} + R_\mathrm{std}\,\delta)}. $$
+$$ \qty{1.0062768}{}\times\frac{R_\mathrm{std}\,\delta}{(1 + R_\mathrm{std})(1 + R_\mathrm{std} + R_\mathrm{std}\,\delta)}. $$
 How large is the bend at $\delta = +1000$ ‰, as a part of the whole step? Does anybody have to care?
 :::
 

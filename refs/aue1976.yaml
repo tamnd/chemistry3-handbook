@@ -1,0 +1,17 @@
+key: aue1976
+type: article
+authors:
+  - "Walter P. Aue"
+  - "Enrico Bartholdi"
+  - "Richard R. Ernst"
+title: "Two-dimensional spectroscopy. Application to nuclear magnetic resonance"
+journal: "Journal of Chemical Physics"
+volume: "64"
+number: "5"
+year: 1976
+pages: "2229-2246"
+doi: "10.1063/1.432450"
+open: false
+note: "Only the abstract was read, at Crossref."
+uses:
+  A2/10: "The first published spectra with two dimensions and their use. The abstract only."

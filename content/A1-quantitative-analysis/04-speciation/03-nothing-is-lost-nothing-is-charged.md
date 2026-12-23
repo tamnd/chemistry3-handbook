@@ -13,7 +13,7 @@ Two accounts for one glass. The left one asks where the material went, the right
 ## The account of the material {#sec:spc-mass}
 
 The first account is about atoms. Whatever the citric acid does in the water, each molecule is still there in one of its four forms:
-$$ [\mathrm{H_3Cit}] + [\mathrm{H_2Cit^-}] + [\mathrm{HCit^{2-}}] + [\mathrm{Cit^{3-}}] = 0.050 . $$ {#eq:spc-mass-citric}
+$$ [\mathrm{H_3Cit}] + [\mathrm{H_2Cit^-}] + [\mathrm{HCit^{2-}}] + [\mathrm{Cit^{3-}}] = \qty{0.050}{} . $$ {#eq:spc-mass-citric}
 Sodium has only one form, so its line is short: $[\ce{Na+}] = 0.020$. A line of this kind is called a *balance of mass*, although it counts moles.
 
 And the carbon of the soda? You would like to write $[\ce{CO2}] + [\ce{HCO3-}] + [\ce{CO3^2-}] = 0.020$. But you heard it fizz. Some of the $\ce{CO2}$ is in the kitchen by now, and nobody weighed it. An account closes only if you know of every door. For this line there is an open window, and the honest thing is to say that you do not know the total. We shall see in a moment that it does no harm here.
@@ -52,7 +52,7 @@ Is the balance only roughly true? Suppose that a litre of solution had one milli
 
 ::: derivation der:spc-fourteen-million (The voltage of a spare nanomole) {lean="none: an estimate on paper"}
 A ball of radius $r$ that carries the charge $Q$ has the voltage $U = Q/(4\pi\varepsilon_0 r)$. A litre is $10^{-3}$ m³, so $r = (3 \times 10^{-3}/4\pi)^{1/3} = 0.062$ m. With $1/(4\pi\varepsilon_0) = 8.99 \times 10^{9}$ V m/C,
-$$ U = \frac{8.99 \times 10^{9} \times 9.65 \times 10^{-5}}{0.062} = 1.4 \times 10^{7}\ \text{V}. $$ {#eq:spc-volts}
+$$ U = \frac{\qty{8.99}{} \times 10^{9} \times \qty{9.65}{} \times 10^{-5}}{\qty{0.062}{}} = \qty{1.4}{} \times 10^{7}\ \text{V}. $$ {#eq:spc-volts}
 :::
 
 So the plus and the minus in a glass are equal to more digits than we shall ever write down. This is the most exact equation in the chapter. The constants have an uncertainty, the weighed mass has one, and the balance of charge has practically none.
