@@ -69,7 +69,7 @@ For calcium $\log_{10} K = 10.69$ [@harveyformation2026].
 @fig:edt-lines has this for four metals. All curves have the same shape, because all of them wait for the same claw. A metal with a larger constant is only lifted higher.
 
 ::: figure fig:edt-lines {fig=a1-07-conditional-lines interactive=ph-slider-metals width=1}
-The conditional constant against the pH, for four metals. Above the dashed line at 8 a titration works. Iron(III) crosses it at pH 1, magnesium only near pH 10. In the web edition you move the pH, and the metals above the line light up.
+The conditional constant against the pH, for four metals. Above the dashed line at 8 a titration works. Iron(III) crosses it at pH 1, magnesium only near pH 9.5. In the web edition you move the pH, and the metals above the line light up.
 :::
 
 ## The protons have to go somewhere {#sec:edt-buffer}

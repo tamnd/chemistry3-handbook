@@ -199,7 +199,7 @@ Count all the EDTA and all the metal, and take the difference. In (b) write the 
 $$ 2\sqrt{\frac{c}{K'}}\,\sinh u = f c , \qquad \sinh u = \frac{f\sqrt{K'c}}{2} . $$
 Then $\mathrm{pM} = \tfrac{1}{2}\log_{10}(K'/c) + u/\ln 10$. Before the end $f$ changes its sign and so does $u$. The jump is $2u/\ln 10$.
 
-(c) For $K'c = 10^4$ the argument is 0.05 and the jump 0.043. For $10^6$ it is 0.5, and $0.868 \times 0.481 = 0.42$. For $10^8$ it is 5, and $0.868 \times 2.312 = 2.01$.
+(c) For $K'c = 10^4$ the argument is 0.05 and the jump 0.043. For $10^6$ it is 0.5, and $0.869 \times 0.481 = 0.42$. For $10^8$ it is 5, and $0.869 \times 2.312 = 2.01$.
 
 (d) For a large $x$, $\operatorname{arsinh} x$ is close to $\ln 2x$. Then $\Delta\mathrm{pM} = 2\log_{10}(f\sqrt{K'c}) = \log_{10}(K'c) + 2\log_{10} f$, and with $f = 0.001$ this is $\log_{10}(K'c) - 6$. For $10^7$ it gives 1.00, and the exact value is 1.08. For $10^6$ it gives nothing at all, and the exact value is 0.42.
 :::
@@ -233,7 +233,7 @@ Start with one person and one day: drinking, washing, toilet, dishes. One claw f
 
 (b) $6.5 \times 10^6 \times 0.00250 = 1.6 \times 10^4$ mol, and $1.6 \times 10^4 \times 0.372 = 6.0 \times 10^3$ kg. That is six tonnes, a small lorry each day.
 
-(c) $6.5 \times 10^6 \times 0.0016 \times 0.0401 = 420$ kg of calcium. The claw weighs fourteen times as much as the ion that it carries.
+(c) $6.5 \times 10^6 \times 0.0016 \times 0.0401 = 420$ kg of calcium. One claw weighs nine times as much as the calcium ion that it carries, and a part of the claws is needed for the magnesium.
 
 (d) The calcium does not leave the water. It only sits in a claw, and people would drink the claw with it. And all six tonnes go down the drain every day and have to be taken out again, because a claw in a river takes hold of other metals. A softener keeps the metal on its resin. A small amount of salt makes the resin ready again, and the same resin works for years.
 

@@ -62,10 +62,10 @@ And aluminium with no neighbour at all? Even then it is difficult. It reacts slo
 In a **back titration** one adds a known amount of the reagent that is surely too much. When it has reacted, one titrates what is left over. The difference has gone into the sample.
 :::
 
-Now the slowness does no harm, for the claws get all the time they need, and a laboratory warms the flask to help them. When every aluminium ion has its claw, a solution of zinc comes out of the burette. Zinc is quick. It takes the free claws one by one, and when they are gone, the first zinc ion that finds none turns the dye. The dye never meets a free aluminium ion (@fig:edt-way-back).
+Now the slowness does no harm, for the claws get all the time they need, and a laboratory warms the flask to help them. When every aluminium ion has its claw, a solution of zinc comes out of the burette. Zinc is quick. It takes the free claws one by one. Could it not steal a claw from the aluminium, with a constant that is as large? In a long time it could. But a claw that closes slowly and holds firmly opens more slowly still, and the titration is over before. When the free claws are gone, the first zinc ion that finds none turns the dye. The dye never meets a free aluminium ion (@fig:edt-way-back).
 
 ::: figure fig:edt-way-back {fig=a1-07-way-back width=1}
-The way back, as three bars of the same scale. All the EDTA that went in, the part that zinc finds again, and the difference. The difference is the aluminium.
+The way back, as three bars of the same scale. All the EDTA that went in, the part that zinc finds again, and the difference. The difference is the aluminium, and its claws stay closed while the zinc comes.
 :::
 
 ::: example ex:edt-back (Aluminium in a tablet)

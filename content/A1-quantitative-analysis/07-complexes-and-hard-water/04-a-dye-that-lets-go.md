@@ -20,7 +20,7 @@ Here In is the dye. On the left it is red, and on the right it is blue.
 The dye before, near and at the end. The red belongs to the pair of dye and magnesium. The blue belongs to the dye without a metal. In between both are there, and the flask is violet.
 :::
 
-The dye has to do two things that do not go together well. It must hold the metal firmly enough to be red while there is some. And it must let go the moment EDTA asks for it. So its hand has to be weaker than that of EDTA, but not much too weak. @fig:edt-grips compares them. The constants for the dye are from two teachers who measured them with a spectrophotometer, at pH 10 [@yappert1997].
+The dye has to do two things that do not go together well. It must hold the metal firmly enough to be red while there is some. And it must let go the moment EDTA asks for it. So its hand has to be weaker than that of EDTA, but not much too weak. @fig:edt-grips compares them. The constants for the dye, at pH 10, are from a paper by two teachers, who took them from an older measurement [@yappert1997].
 
 ::: figure fig:edt-grips {fig=a1-07-ladder-of-grips width=1}
 Who holds how firmly, at pH 10. Each step is a power of ten in the constant. EDTA stands above the dye for both metals. But the dye holds calcium much more weakly than magnesium.
