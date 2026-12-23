@@ -41,10 +41,10 @@ How did Linh get exactly 250 mL? She did not take 250 mL of water. @fig:mlr-fill
 Four steps to 250 mL of a solution. The water comes twice: first a part of it, and at the end as much as is needed.
 :::
 
-1. **Weigh** the salt.
-2. **Dissolve** it in a part of the water, about half.
-3. **Fill up** with water until the liquid stands at the mark.
-4. **Mix**, so that each drop has the same share.
+1. *Weigh* the salt.
+2. *Dissolve* it in a part of the water, about half.
+3. *Fill up* with water until the liquid stands at the mark.
+4. *Mix*, so that each drop has the same share.
 
 Nobody measures how much water went in. It does not matter, because $V$ is the volume of the solution. A laboratory has a glass for this work. It is a flask with a long thin neck and one ring round it, as in @fig:mlr-flask-with-a-mark. In a thin neck one drop too many shows at once.
 

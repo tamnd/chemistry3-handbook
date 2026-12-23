@@ -10,7 +10,7 @@ You make a red colour ten times weaker, and then ten times weaker again. After h
 
 Write down your guess before you start. The last cup in which I still see red is number ______. At the end you find out how many parts in a million your eye can see.
 
-::: lab lab:mlr-until-it-is-clear (Six cups, and each a tenth) {kind=home kit=kitchen,measuring materials="water, food-colour 5 mL, syringe 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:mlr-until-it-is-clear (Six cups, and each a tenth) {kind=home kit=kitchen,measuring,pharmacy materials="water, food-colour 5 mL, syringe 2 pieces, safety-glasses 2 pieces"}
 
 You need a second person for the test at the end, and about half an hour. Read the safety box to its end first.
 

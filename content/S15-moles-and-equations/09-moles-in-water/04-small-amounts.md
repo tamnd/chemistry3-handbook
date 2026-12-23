@@ -7,7 +7,7 @@ title: Small amounts
 ## One part in a million {#sec:mlr-one-in-a-million}
 
 ::: definition def:mlr-ppm (Parts per million) {lean="none: a definition, with nothing to prove"}
-One percent is one part in a hundred. One **part per million**, 1 ppm, is one part in a million. One gram in a million grams is 1 ppm. So 1 ppm is also 1 mg in each kilogram.
+One percent is one part in a hundred. In the same way we count in **parts per million**, ppm. One of them, 1 ppm, is one part in a million. One gram in a million grams is 1 ppm. So 1 ppm is also 1 mg in each kilogram.
 :::
 
 A litre of clean water has a mass of about 1 kg. So for water you may read it in a third way: 1 ppm is nearly the same as 1 mg in each litre. This holds for drinking water, and not for syrup.

@@ -10,7 +10,7 @@ Three dishes stand on a table, and each one has a white powder in it. You may lo
 
 Your eyes cannot tell. So somebody has sent a crumb of each powder to a laboratory. A few days later three slips of paper come back, as in @fig:pct-three-powders. The slip for dish A has three numbers: C 40.0 %, H 6.7 %, O 53.3 %. There is no name on it and no formula.
 
-Can you say what is in dish A? Take a pencil and write down the first formula that comes to your mind. Many people write $\ce{C6HO8}$, because the numbers are near 40, 7 and 53. Keep your paper. In @sec:from-percent-to-formula you will see what is wrong with this formula, and in @sec:from-formula-to-molecule you will find the powder.
+Can you say what is in dish A? Take a pencil and write down the first formula that comes to your mind. Many people write $\ce{C6HO8}$, because the numbers are near 40, 7 and 53. Keep your paper. In @sec:percent-to-formula you will see what is wrong with this formula, and in @sec:from-formula-to-molecule you will find the powder.
 
 This chapter goes along a road in both directions. From a formula you can work out the slip. That needs one sum. From a slip you can work out the formula. That needs four small steps, and then you can read the message of any laboratory.
 

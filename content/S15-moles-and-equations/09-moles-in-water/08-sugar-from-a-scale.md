@@ -4,7 +4,7 @@ title: Sugar from a scale
 
 Sugar water is heavier than water. So a scale and a measuring flask can tell you how much sugar is in a drink. This lab is on paper. The densities are real, and the three bottles are ours.
 
-::: lab lab:mlr-sugar-by-density (Three bottles without a label) {kind=data}
+::: lab lab:mlr-sugar-by-density (Three bottles without a label) {kind=data data=F2/sugar-densities}
 
 **The data.** @fig:mlr-data-lab-sugar has the density of sugar water at 20 °C, for each 5 % of sugar. The numbers were measured around the year 1900 and were printed in 1914 [@nbs1914].
 
@@ -37,9 +37,9 @@ The density of sugar water against its percent of sugar. The scale at the left d
 
 ## Compare {#sec:mlr-compare-bottles}
 
-- **A** has 1.0380 g/mL and 10 % of sugar. The flask has $0.10 \times 259.5 = 26$ g of sugar. That is 0.076 mol in 0.250 L, so 0.30 mol/L.
-- **B** has 1.0180 g/mL and 5 % of sugar, about 13 g.
-- **C** has 0.9984 g/mL. It is water, as far as this scale can tell. A drink with a sweetener tastes sweet, too, but it needs so little of it that a scale does not notice.
+- *A* has 1.0380 g/mL and 10 % of sugar. The flask has $0.10 \times 259.5 = 26$ g of sugar. That is 0.076 mol in 0.250 L, so 0.30 mol/L.
+- *B* has 1.0180 g/mL and 5 % of sugar, about 13 g.
+- *C* has 0.9984 g/mL. It is water, as far as this scale can tell. A drink with a sweetener tastes sweet, too, but it needs so little of it that a scale does not notice.
 
 **How good is this?** Suppose the scale is wrong by 0.5 g. Then the density is wrong by 0.002 g/mL. On the line this is half a percent of sugar. So for A you may say "between 9.5 % and 10.5 %".
 

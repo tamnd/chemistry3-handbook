@@ -10,7 +10,7 @@ Clear crystals of washing soda look like dry pieces of glass. But their formula 
 
 How much of a dry crystal is water that can leave by itself? Write down a guess before you start. My 10 g will end at ______ g.
 
-::: lab lab:pct-washing-soda (Water leaves a crystal) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="washing-soda 10 g, pocket-scale 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:pct-washing-soda (Water leaves a crystal) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="washing-soda 10 g 5 %, water, pocket-scale 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
 
 An adult is beside you each time, whatever your age. You need about 20 minutes on the first day and 5 minutes on each later day. Read the safety box to its end with the adult first.
 
@@ -23,7 +23,7 @@ An adult is beside you each time, whatever your age. You need about 20 minutes o
 - **Who is there.** No child under six and no pet is in the room while the plate or the scale is on the table.
 - **The scale** may have a button battery. One that sticks in the throat can do severe damage in two hours [@poisoncontrolbattery2026]. Its lid stays closed, and the scale goes out of reach after each weighing.
 - **Nothing is mixed or heated.** The powder never goes into a cup with vinegar.
-- **Throw away:** the adult keeps glasses and gloves on and rinses the plate and the spoon over the drain with plenty of water. After that the gloves go into the bin, and everybody washes their hands. The plate and the spoon are old ones, and nobody uses them for food again. Nothing of the powder is used for food. The packet is closed as soon as the crystals are on the plate, and it goes back out of the reach of children.
+- **Throw away:** the adult keeps glasses and gloves on and lays the plate and the spoon in a bowl with at least 250 mL of cold water. When the powder is dissolved, the solution is weaker than 5 %. It goes down the drain with plenty of water. After that the gloves go into the bin, and everybody washes their hands. The plate, the spoon and the bowl are old ones, and nobody uses them for food again. Nothing of the powder is used for food. The packet is closed as soon as the crystals are on the plate, and it goes back out of the reach of children.
 - **In an eye:** rinse at once with running water. Take contact lenses out after that, and rinse on. Somebody calls the poison centre while you rinse, until they say stop. If nobody can call, rinse for 15 to 20 minutes first [@poisoncontrol2026].
 - **On the skin:** rinse with water. **Swallowed:** rinse the mouth, do not make the person vomit, and call the poison centre at once.
 - **Emergency number:** call it at once when somebody collapses, has a seizure, has trouble breathing or cannot be woken [@poisoncontrolfirstaid2026], or has swallowed a battery. Write both numbers here before you start: ______ and ______

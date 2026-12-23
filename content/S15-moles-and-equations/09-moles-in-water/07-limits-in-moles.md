@@ -4,7 +4,7 @@ title: Limits in moles
 
 A list of limits speaks in milligrams. But a harmful atom acts as an atom, and not as a milligram. Which entry on the list allows the fewest particles? This lab needs only paper.
 
-::: lab lab:mlr-limits (Which limit allows the fewest particles?) {kind=data}
+::: lab lab:mlr-limits (Which limit allows the fewest particles?) {kind=data data=drinking-water-limits}
 
 **The data.** @fig:mlr-data-lab-limits has eight lines from the list of the environment agency of the United States [@epadrinking2026]. The numbers for lead and copper are action levels. Above them a water supplier must do something. The others are limits. Your own country has its own list, and its numbers may be different.
 
