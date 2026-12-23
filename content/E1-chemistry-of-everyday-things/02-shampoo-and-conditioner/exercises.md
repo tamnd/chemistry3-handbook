@@ -76,14 +76,14 @@ We said that 5.9 mg are *one* layer. Test it.
 :::
 
 ::: exercise exr:hai-three-waters {level=3 kind=data}
-Somebody shakes three waters with drops of soap solution, and three more jars of the same waters with drops of an unknown washing liquid. The numbers are invented.
+Somebody shakes three waters with drops of soap solution, and three more jars of the same waters with drops of an unknown washing liquid. The numbers are invented. The two hard waters have a hardness of 250 mg/L, counted as calcium carbonate.
 
-| Drops until a foam stays | rain water | hard tap water | water of 250 mg/L with 10 g of table salt in a litre |
+| Drops until a foam stays | rain water | hard tap water | hard tap water with 10 g of table salt in a litre |
 | --- | --- | --- | --- |
 | soap | 3 | 42 | 45 |
 | unknown liquid | 3 | 4 | 3 |
 
-1. The hard tap water has 250 mg/L too. How many drops of the soap does the calcium take?
+1. How many drops of the soap does the calcium take?
 2. What kind of head has the unknown liquid? Could it have a plus?
 3. A sailor asks for a washing liquid for a lake with hard water. What do you say, and which line of the table do you show?
 4. One person counted, one time. What can you not say about 3, 4 and 3?

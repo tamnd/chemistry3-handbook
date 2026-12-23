@@ -34,7 +34,7 @@ One step of pH is a factor of ten, and here are four steps. So the soap solution
 
 What does a hair do with so few hydrogen ions around it? It swells, and the scales stand up a little [@gavazzonidias2015]. It also gets more minus charge, and the next section shows what that means for a comb.
 
-Is a shampoo with a low pH a good one, then? Not every seller tells you the number. A study with 123 shampoos found pH values from 3.5 to 9.0, and only 38 of 100 were at 5.5 or below [@gavazzonidias2014]. Many of the labels praise how mild the product is. The authors used paper strips, which can be wrong by half a step.
+Is a shampoo with a low pH a good one, then? Not every seller tells you the number. A study with 123 shampoos found pH values from 3.5 to 9.0, and only 38 of 100 were at 5.5 or below [@gavazzonidias2014]. The authors used paper strips, which can be wrong by half a step.
 
 ## Other heads {#sec:hai-heads}
 
@@ -44,7 +44,7 @@ Both faults sit in the head of the soap, so chemists changed the head. @fig:hai-
 Three heads of shampoos. Lauryl sulfate has its minus next to the tail. Laureth sulfate has a short chain with oxygen between them. A betaine has a plus and a minus in one molecule, so its charge as a whole is zero. We drew two links of the short chain, and a real bottle has a mixture of lengths.
 :::
 
-A sulfate head comes from a strong acid, so its solution is no base, and calcium holds it less firmly than it holds soap. That cures both faults. The first of the three, *Sodium Lauryl Sulfate*, has its charge close to the tail. In the second one a few links with oxygen stand between the two. Its name on the bottle is *Sodium Laureth Sulfate*, and a paper from the making of shampoo praises it for cleaning well and being mild to the skin [@wattsmoore2025]. The names differ by two letters, and the molecules by a piece as long as half a tail. Read such names slowly in a shop.
+A sulfate head comes from a strong acid, so its solution is no base, and calcium holds it less firmly than it holds soap. That cures both faults. The first of the three, *Sodium Lauryl Sulfate*, has its charge close to the tail. In the second one a few links with oxygen stand between the two. Its name on the bottle is *Sodium Laureth Sulfate*, and a paper from the making of shampoo praises it for cleaning well and being mild to the skin [@wattsmoore2025]. The names differ only at the end of one word, and the molecules by a piece as long as half a tail. Read such names slowly in a shop.
 
 The third one, *Cocamidopropyl Betaine*, is there to help the others. Minus heads push each other away, so they cannot stand close. A betaine sits between two of them, with its plus near their minus, and the crowd can move together (@fig:hai-pack).
 

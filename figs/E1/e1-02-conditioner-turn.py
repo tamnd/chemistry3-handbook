@@ -20,7 +20,7 @@ def conditioner_turn(c):
     n = next(i for i, a in enumerate(ION.atoms) if "N" in str(a).split("'"))
     far = 1 if places[n, 0] > places[:, 0].mean() else -1
     places = places * [far, far, 1]                     # the head to the right: a half turn about the third axis
-    models.molecule(c, ION, turn=0, tilt=25, scale=0.3, at=(5.15, 2.6), xyz=places - places.mean(0))
+    models.molecule(c, ION, turn=0, tilt=25, scale=0.29, at=(5.2, 2.6), xyz=places - places.mean(0))
     models.molecule(c, ION, turn=-72, tilt=14, scale=0.42, at=(12.1, 2.35), xyz=places - places[n])
     c.text((5.1, 0.75), STRUT + "from the side")
     c.text((11.8, 0.75), STRUT + "from the head")

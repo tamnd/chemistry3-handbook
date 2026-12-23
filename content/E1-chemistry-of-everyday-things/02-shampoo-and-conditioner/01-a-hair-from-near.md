@@ -30,7 +30,7 @@ One hair, five looks. Each frame shows a small part of the frame before it, and 
 
 First comes the whole fibre. Human hairs are 20 to 180 micrometres wide, and the hairs of twelve people in one study were 30 to 74 micrometres on average [@yang2014]. We take 70 in this chapter. Then comes the coat of scales. Under it lie long dead cells, side by side along the hair, like straws in a bundle. Each cell is packed with thin threads, about 9 nanometres from one to the next. And each thread is a rope, twisted from protein chains that are wound round each other.
 
-At the end of the walk stands one bond between two atoms of sulfur. It is 0.21 nanometres long, and it ties one chain to its neighbour. It will be the hero of the last section.
+At the end of the walk stands one bond between two atoms of sulfur. It is 0.21 nanometres long, and it ties one chain to its neighbour. It will be the hero of @sec:hai-strong.
 
 ::: figure fig:hai-zoom {fig=e1-02-zoom-down-a-hair width=1 interactive=zoom-down-a-hair}
 From the hair to one bond on a scale where each mark is ten times smaller than the last. On the website you walk down it.
@@ -46,7 +46,7 @@ A polymer is a long molecule made of many equal small parts. A protein is a long
 An acid gives hydrogen ions to water, a base takes them away; one step of pH is a factor of ten. Pure water has pH 7. Below 7 there are more hydrogen ions, and above 7 there are fewer.
 :::
 
-The protein of hair is called *keratin*. So are the proteins of nails, wool, feathers and horns, with small differences. @fig:hai-protein shows a short piece of a chain. The chain itself is the same in all proteins. The groups at its side make the difference, and three of them do nearly everything in this chapter.
+The protein of hair is called *keratin*. So are the proteins of nails, wool and horns, with small differences. @fig:hai-protein shows a short piece of a chain. The chain itself is the same in all proteins. The groups at its side make the difference, and three of them do nearly everything in this chapter.
 
 ::: figure fig:hai-protein {fig=e1-02-protein-rope width=1}
 A piece of a protein chain with three of its amino acids. The grey band is the chain, and it goes on at both ends. The groups that hang from it are named with what they carry in water.

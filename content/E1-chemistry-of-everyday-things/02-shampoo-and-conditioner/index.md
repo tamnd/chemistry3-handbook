@@ -33,7 +33,7 @@ You need one picture from @sec:soap: a molecule with two ends, a head that water
 2. A micrometre is a thousandth of a millimetre. A hair is 0.070 mm thick. How many micrometres is that?
 3. One hair is $4.4\times10^{-5}$ m² large. How large are 100,000 of them?
 
-The answers are: they push, and a plus and a minus pull; 70 micrometres; 4.4 m². If the third one was hard, write 100,000 as $10^5$ and add the two small numbers.
+The answers are: they push, and a plus and a minus pull; 70 micrometres; 4.4 m². If the third one was hard, write 100,000 as $10^5$ and add the two exponents, −5 and 5.
 
 ## Predict
 

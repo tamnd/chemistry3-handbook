@@ -47,7 +47,7 @@ def five_looks(c):
             c.segment((a + u + 0.14, Y + v + j * 0.14), (b - 0.42 * R, Y + j * 0.905 * R), color="#BE123C", width=0.6)
     for x in XS:
         c.circle((x, Y), R, color="ink", width=1.1)
-    words = (("a hair", "70 µm"), ("its scales", "4 µm"), ("dead cells", "4 µm"), ("threads", "9 nm"), ("sulfur bridge", "0.21 nm"))
+    words = (("a hair", "70 µm"), ("coat of scales", "4 µm"), ("dead cells", "4 µm"), ("threads", "9 nm"), ("sulfur bridge", "0.21 nm"))
     for k, (x, (name, wide)) in enumerate(zip(XS, words, strict=True)):
         c.text((x, 4.75), STRUT + str(k + 1), color="mutedtext")
         c.text((x, 1.3), STRUT + name)
