@@ -36,11 +36,11 @@ Trò chơi này không dùng hoá chất nào. Thứ nguy hiểm là những đ�
 2. Đặt xuống những đồng xu mà các nguyên tử đem đến, không thêm đồng nào khác. Nếu cuối cùng trong tay bạn còn một đồng thì bàn ấy không tính.
 3. Đồng xu nằm thành từng cặp. Một cặp nằm *giữa* hai chữ cái được tính cho cả hai nguyên tử. Một cặp nằm ở phía khác của một chữ cái chỉ được tính cho nguyên tử ấy.
 4. Hai nguyên tử cạnh nhau phải dùng chung ít nhất một cặp. Bàn là bàn đủ khi H đếm được hai và mọi nguyên tử khác đếm được tám.
-5. Một nước đi là chuyển một cặp sang chỗ mới. Hãy bắt đầu với một cặp giữa mỗi hai nguyên tử cạnh nhau, rồi chia phần còn lại càng đều càng tốt.
+5. Một lượt đi là chuyển một cặp sang chỗ mới. Hãy bắt đầu với một cặp giữa mỗi hai nguyên tử cạnh nhau, rồi chia phần còn lại càng đều càng tốt.
 
-**Đến lượt bạn.** Trước mỗi ván, hãy ghi ra bạn đoán có bao nhiêu cặp nằm giữa các chữ cái. Rồi chơi, và đếm số nước đi. Khi bàn đã đủ, hãy tìm một bàn đủ *khác* với cùng những đồng xu ấy. Hai bàn là khác nhau nếu giữa hai chữ cái nào đó có số cặp khác nhau.
+**Đến lượt bạn.** Trước mỗi ván, hãy ghi ra bạn đoán có bao nhiêu cặp nằm giữa các chữ cái. Rồi chơi, và đếm số lượt đi. Khi bàn đã đủ, hãy tìm một bàn đủ *khác* với cùng những đồng xu ấy. Hai bàn là khác nhau nếu giữa hai chữ cái nào đó có số cặp khác nhau.
 
-| Phân tử | Thứ tự | Số đồng xu | Số cặp giữa các chữ cái, đoán trước | Tìm được | Số nước đi | Số bàn đủ khác nhau |
+| Phân tử | Thứ tự | Số đồng xu | Số cặp giữa các chữ cái, đoán trước | Tìm được | Số lượt đi | Số bàn đủ khác nhau |
 | --- | --- | --- | --- | --- | --- | --- |
 | $\ce{H2O}$ | H O H | 8 | | | | |
 | $\ce{NH3}$ | N, có H ở ba phía | 8 | | | | |
@@ -53,7 +53,7 @@ Trò chơi này không dùng hoá chất nào. Thứ nguy hiểm là những đ�
 @fig:lew-lab-coins cho thấy ván chơi với nitơ. Từ bàn đầu đến bàn cuối vẫn là mười đồng xu ấy. Chỉ chỗ của chúng thay đổi, và các số đếm tăng từ 6 và 6 lên 8 và 8.
 
 ::: figure fig:lew-lab-coins {fig=p1-10-lab-coins width=1}
-Nitơ trong hai nước đi. Mỗi nước đi lấy một cặp chỉ được tính cho một nguyên tử, rồi đặt nó vào chỗ được tính cho cả hai.
+Nitơ trong hai lượt đi. Mỗi lượt đi lấy một cặp chỉ được tính cho một nguyên tử, rồi đặt nó vào chỗ được tính cho cả hai.
 :::
 
 ## So sánh
@@ -68,7 +68,7 @@ Hãy chơi trước. Rồi mới xem phần này.
 
 ## Thay đổi một điều
 
-- Hãy chơi với nitrogen monoxide, N O, có 11 đồng xu. Chứng tỏ rằng không có bàn đủ nào. Đồng xu nào cho bạn biết điều đó trước cả nước đi đầu tiên?
+- Hãy chơi với nitrogen monoxide, N O, có 11 đồng xu. Chứng tỏ rằng không có bàn đủ nào. Đồng xu nào cho bạn biết điều đó trước cả lượt đi đầu tiên?
 - Hãy chơi với ozone, O O O, có 18 đồng xu. Bạn tìm được bao nhiêu bàn đủ, và @sec:lew-two-drawings đã rút ra điều gì từ chúng?
 - Viết ba chữ cái của ozone thành một vòng, để chữ O đầu và chữ O cuối cũng cạnh nhau. Bây giờ có thêm một bàn đủ nữa. @exr:lew-ring-of-ozone hỏi vì sao thiên nhiên không dùng nó.
 - Lấy đi hai đồng xu khỏi bàn đủ của $\ce{N2}$. Số đếm nào thay đổi nếu bạn lấy một cặp ở giữa, và số đếm nào thay đổi nếu bạn lấy một cặp ở bên cạnh?
