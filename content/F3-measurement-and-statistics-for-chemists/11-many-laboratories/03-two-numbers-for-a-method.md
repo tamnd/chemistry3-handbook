@@ -25,7 +25,7 @@ $$ 1.96\,\sqrt{2}\,s = 2.8\,s. $$ {#eq:man-limit}
 :::
 
 ::: lean der:man-limit
-**A computer checked this.** Lean checked the $\sqrt{2}$ of step 1. It also checked step 3 for any factor $k$ in the place of 1.96: the share of the pairs that lie closer together than $k\sqrt{2}\,s$ is the share of the bell within $k$ standard deviations of its middle. That this share is 95 of 100 for 1.96 is a fact about the bell that you find in a table. It is not in the proof.
+**A computer checked this.** Lean checked the $\sqrt{2}$ of step 1. It also checked step 3 for any factor $k$ in the place of 1.96: the share of the pairs that lie closer together than $k\sqrt{2}\,s$ is the share of the bell within $k$ standard deviations of its middle. Two things went in as they are: the errors follow the bell, and the two results do not depend on each other. That this share is 95 of 100 for 1.96 is a fact about the bell that you find in a table. It is not in the proof.
 :::
 
 ::: example ex:man-two-reports (The shop and the magazine)

@@ -37,7 +37,7 @@ $$ \text{rings} + \text{extra bonds} = \frac{2C + 2 + N - H - X}{2}. $$ {#eq:ske
 :::
 
 ::: lean der:ske-unsaturation
-**A computer checked this.** Lean checked @eq:ske-unsaturation for every molecule in which each atom has the number of bonds named here. It counted the rings as the bonds that you must cut until no ring is left and the molecule is still in one piece. Charges, and atoms with another number of bonds, are not in the proof.
+**A computer checked this.** Lean checked @eq:ske-unsaturation for every molecule in which each atom has the number of bonds named here. It counted the rings as the lines that you must cut until no ring is left and the molecule is still in one piece. Charges, and atoms with another number of bonds, are not in the proof.
 :::
 
 Oxygen does not appear in the result. This looks like an error at first, and step 2 is the reason why it is none. Sulfur with two bonds behaves in the same way.

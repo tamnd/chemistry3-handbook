@@ -1,7 +1,7 @@
 ---
 title: Đếm trước khi vẽ
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/05-skeletons/05-count-before-you-draw.md
-source_hash: 31f1dde4
+source_hash: 921bd50f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ \text{số vòng} + \text{số liên kết thêm} = \frac{2C + 2 + N - H - X}
 :::
 
 ::: lean der:ske-unsaturation
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:ske-unsaturation cho mọi phân tử mà mỗi nguyên tử có đúng số liên kết nêu ở đây. Số vòng được đếm là số liên kết phải cắt cho đến khi không còn vòng nào mà phân tử vẫn là một khối liền. Điện tích, và các nguyên tử có số liên kết khác, không nằm trong chứng minh.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:ske-unsaturation cho mọi phân tử mà mỗi nguyên tử có đúng số liên kết nêu ở đây. Số vòng được đếm là số vạch phải cắt cho đến khi không còn vòng nào mà phân tử vẫn là một khối liền. Điện tích, và các nguyên tử có số liên kết khác, không nằm trong chứng minh.
 :::
 
 Oxygen không có mặt trong kết quả. Thoạt nhìn tưởng là sai, nhưng bước 2 là lí do vì sao không sai. Lưu huỳnh có hai liên kết cũng vậy.
