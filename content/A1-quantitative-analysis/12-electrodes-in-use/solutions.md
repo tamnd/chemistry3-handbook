@@ -143,13 +143,15 @@ Borax. Phthalate forgives most. The meter reports 104 percent, and the lake show
 
 ## An evening each
 
+::: hint exr:elc-derive-gran
+Count amounts first, and divide by the volume at the end.
+:::
+
 ::: answer exr:elc-derive-gran
 For a strong acid $(V_0 + V)\,10^{-\mathrm{pH}}$ falls on a line, and after the end point $(V_0 + V)\,10^{+\mathrm{pH}}$ rises on one.
 :::
 
 ::: solution exr:elc-derive-gran
-*Hint:* count amounts first, and divide by the volume at the very end.
-
 1. The acid had the amount $c_\mathrm{b} V_\mathrm{e}$, because this is what the end point means. The base has turned $c_\mathrm{b} V$ of it. So
 $$ [\ce{A-}] = \frac{c_\mathrm{b} V}{V_0 + V}, \qquad [\ce{HA}] = \frac{c_\mathrm{b}(V_\mathrm{e} - V)}{V_0 + V}. $$
 2. In the ratio $[\ce{HA}]/[\ce{A-}]$ both $c_\mathrm{b}$ and $V_0 + V$ stand above and below. What remains is $(V_\mathrm{e} - V)/V$. Put it into $10^{-\mathrm{pH}} = K_\mathrm{a} [\ce{HA}]/[\ce{A-}]$ and multiply by $V$.
@@ -157,17 +159,23 @@ $$ [\ce{A-}] = \frac{c_\mathrm{b} V}{V_0 + V}, \qquad [\ce{HA}] = \frac{c_\mathr
 4. After the end point $[\ce{OH-}] = c_\mathrm{b}(V - V_\mathrm{e})/(V_0 + V)$, and $10^{\mathrm{pH}} = [\ce{OH-}]/K_\mathrm{w}$. So $(V_0 + V)\,10^{\mathrm{pH}} = (c_\mathrm{b}/K_\mathrm{w})(V - V_\mathrm{e})$. This line starts at zero at the end point and rises. With both lines on one sheet you see the end from two sides.
 :::
 
+::: hint exr:elc-derive-error
+Write the line twice, once with $\delta$ and once without, and subtract.
+:::
+
 ::: answer exr:elc-derive-error
 The number is $100 \ln 10/59.16 = 3.9$. The rule holds to a tenth up to about 5 mV for one charge.
 :::
 
 ::: solution exr:elc-derive-error
-*Hint:* write the line twice, once with $\delta$ and once without, and subtract.
-
 1. From $E = \mathrm{const} + (S/z)\log_{10} a$ follows $\log_{10} a = z(E - \mathrm{const})/S$. With $E + \delta$ the logarithm grows by $z\delta/S$, so $a$ gets the factor $10^{z\delta/S}$. The activity itself is not in the factor.
 2. $10^{x} = \mathrm{e}^{x \ln 10}$, and for a small exponent this is about $1 + x \ln 10$. So the relative error is $z\delta \ln 10/S = z\delta \times 2.303/59.16 = 0.0389\,z\delta$ with $\delta$ in mV. That is 3.9 percent.
 3. Write $y = z\delta \ln 10/S$. The true error is $\mathrm{e}^{y} - 1 \approx y + y^2/2$. The rule forgets $y^2/2$, and this is a tenth of the error when $y \approx 0.2$. So $z\delta \approx 0.2/0.0389 = 5$ mV. For calcium it is half of that.
 4. A balance adds: 1 mg more, whatever lies on it. In percent this is little for a large portion. An electrode has its error in the logarithm, and there adding means multiplying. So it has the same percentage everywhere, which is good for tiny amounts and bad for large ones.
+:::
+
+::: hint exr:elc-how-many
+A ball with the width $D$ has the area $\pi D^2$.
 :::
 
 ::: answer exr:elc-how-many
@@ -175,30 +183,35 @@ About $2 \times 10^{8}$ ions, or $4 \times 10^{-16}$ mol. No balance feels them.
 :::
 
 ::: solution exr:elc-how-many
-*Hint:* a ball with the width $D$ has the area $\pi D^2$.
-
 1. $A = 3.14 \times (1.0\ \mathrm{cm})^2 = 3.1 \times 10^{-4}\ \mathrm{m^2}$. $C = 6 \times 10^{-11} \times 3.1 \times 10^{-4} / (50 \times 10^{-6}) = 3.8 \times 10^{-10}$ F. $Q = 3.8 \times 10^{-10} \times 0.100 = 3.8 \times 10^{-11}$ C.
 2. One charge is $1.6 \times 10^{-19}$ C, so $2.4 \times 10^{8}$ ions. Divided by $6.0 \times 10^{23}$ this is $4 \times 10^{-16}$ mol.
 3. The drop holds $0.05 \times 10^{-3} \times 0.1 = 5 \times 10^{-6}$ mol of sodium and as much chloride, $10^{-5}$ mol together. That is more by a factor of $2.6 \times 10^{10}$, some ten thousand million.
 4. The sample does not notice it. With 23 g/mol for sodium the ions weigh $9 \times 10^{-15}$ g. A good laboratory balance shows $10^{-4}$ g. So the electrode feels what no balance feels, because it feels charge. (The model is rough. The two skins are more than two plates. But a factor of ten changes nothing in the answer.)
 :::
 
+::: hint exr:elc-fluoride
+On the axis with powers of ten the line is straight. Work with the logarithm of the concentration.
+:::
+
 ::: answer exr:elc-fluoride
 Slope $-57.5$ mV; $7.6 \times 10^{-4}$ mol/L; 1450 mg/kg, between 1390 and 1510.
 :::
 
-::: solution exr:elc-fluoride
-*Hint:* on the axis with powers of ten the line is straight. Work with the logarithm of the concentration.
-
+:::: solution exr:elc-fluoride
 1. Over three powers of ten the voltage falls by $175.1 - 2.7 = 172.4$ mV, so $-57.5$ mV for each. It is negative, as it must be for a minus ion, and has 97 percent of the perfect size.
 2. In @fig:elc-answer-fluoride the level of 67.0 mV meets the line a little left of $10^{-3}$. In numbers: from the third standard the voltage is higher by 6.8 mV, which is $6.8/57.5 = 0.118$ powers of ten to the left. $10^{-3.118} = 7.6 \times 10^{-4}$ mol/L.
-3. In 100 mL there are $7.6 \times 10^{-5}$ mol, times 19.00 g/mol is 1.45 mg. It came from 1.00 g of paste. So 1450 mg in 1 kg.
-4. $10^{1/57.5} = 1.041$. The result lies between 1390 and 1510 mg/kg.
-5. A millivolt cannot explain it: 1100 in place of 1450 would be 7 mV. But the electrode sees only free fluoride. The paste may hold a part of it bound to phosphorus, in sodium monofluorophosphate. Or a part sits on the chalk of the paste as calcium fluoride and did not go into the water. The label counts all of it.
-:::
 
 ::: figure fig:elc-answer-fluoride {fig=a1-12-answer-fluoride width=0.98}
 For @exr:elc-fluoride. The way from the voltage to the line and down to the concentration. The shaded strip is ± 1 mV.
+:::
+
+3. In 100 mL there are $7.6 \times 10^{-5}$ mol, times 19.00 g/mol is 1.45 mg. It came from 1.00 g of paste. So 1450 mg in 1 kg.
+4. $10^{1/57.5} = 1.041$. The result lies between 1390 and 1510 mg/kg.
+5. A millivolt cannot explain it: 1100 in place of 1450 would be 7 mV. But the electrode sees only free fluoride. The paste may hold a part of it bound to phosphorus, in sodium monofluorophosphate. Or a part sits on the chalk of the paste as calcium fluoride and did not go into the water. The label counts all of it.
+::::
+
+::: hint exr:elc-calcium-addition
+First the factor from the voltage, then a balance of the calcium in mmol.
 :::
 
 ::: answer exr:elc-calcium-addition
@@ -206,12 +219,14 @@ $9.85 \times 10^{-4}$ mol/L, or 39.5 mg/L; 2 percent; between 0.85 and 1.16 mmol
 :::
 
 ::: solution exr:elc-calcium-addition
-*Hint:* first the factor from the voltage, then a balance of the calcium in mmol.
-
 1. $k = 10^{8.7/29.0} = 1.995$. In the balance $100.0\,c + 0.100 = 101.0\,k\,c$, with amounts in mmol. So $c = 0.100/(101.0 \times 1.995 - 100.0) = 9.85 \times 10^{-4}$ mol/L. Times 40.08 g/mol this is 39.5 mg/L.
 2. Then $c = 0.100/(100.0 \times 0.995) = 1.005 \times 10^{-3}$, which is 2 percent too much.
 3. With 9.7 mV it is $0.85 \times 10^{-3}$, with 7.7 mV it is $1.16 \times 10^{-3}$ mol/L. So minus 14 and plus 18 percent for one millivolt.
 4. Without the change of the volume $c = \Delta/(k - 1)$, where $\Delta$ is the added concentration. If $k$ is wrong by the part $\varepsilon$, then $k - 1$ is wrong by $\varepsilon k$, and $c$ by the part $\varepsilon\,k/(k-1)$. For $k = 2$ this is $2\,\varepsilon$, for $k = 10$ it is $1.1\,\varepsilon$, and it never gets below $\varepsilon$, about 8 percent for each millivolt. So a larger addition helps up to a factor of about ten. Beyond that you only change the crowd in the solution and use the line farther away.
+:::
+
+::: hint exr:elc-distilled
+Count how many ions there are in each glass that could carry a message.
 :::
 
 ::: answer exr:elc-distilled
@@ -219,11 +234,9 @@ The meter is healthy, and the water is near 5.6 to 6. There is too little in thi
 :::
 
 ::: solution exr:elc-distilled
-*Hint:* count how many ions there are in each glass that could carry a message.
-
 1. You see a number that does not come to rest. In the box of the buffer there are ten ions, and pairs of acid and base that catch each stray proton. In a box of the water, drawn to the same scale, there is not even one ion. One would come in a thousand such boxes.
 2. $10^{-5.6} = 2.5 \times 10^{-6}$ mol/L. The buffer has 0.05 mol/L, twenty thousand times more.
 3. *The plug.* The strong potassium chloride meets nearly pure water, and the small voltage there goes with each stir. *The drop.* One drop of 0.05 mL from a buffer of 0.05 mol/L in 50 mL of water makes $5 \times 10^{-5}$ mol/L of buffer. This is twenty times more than the hydronium, and it decides the pH. Carbon dioxide from the air and from your breath comes in as well.
-4. To the first: two fresh buffers read well before and after, so the meter is right where there is something to read. To the second: pure water has 7.0, but water that stood in the air is a very thin acid.
+4. To the first: two fresh buffers read well before and after, so the meter is right where there is something to read. To the second: pure water has 7.0, but water that stood in the air is a thin acid.
 5. It could add a little of a pure idle salt, for example potassium chloride, so that the plug finds its own ions in the sample. It could rinse the stick several times with the same water, let the water flow past the ball in a closed vessel without air, and wait. And it would write down only one digit after the point.
 :::

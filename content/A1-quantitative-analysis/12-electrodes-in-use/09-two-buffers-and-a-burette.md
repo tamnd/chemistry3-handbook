@@ -4,7 +4,7 @@ title: Two Buffers and a Burette
 
 **For a school or university laboratory only.** This is a page to read. It tells what one sees when a meter is set and used in a titration. It leaves out the amounts, the times and the steps, and it is not enough to do the work. Nobody has done this lab for the book. The working instructions and the safety plan come from your laboratory.
 
-::: lab lab:elc-two-buffers (Two buffers and a burette) {kind=supervised}
+::: lab lab:elc-two-buffers (Two buffers and a burette) {kind=supervised data=clark-lubs-1955}
 
 **What it shows.** A meter knows nothing before it has met two buffers. After that it follows a weak acid through its whole curve, and shows an end that a dye would have shown with one drop.
 

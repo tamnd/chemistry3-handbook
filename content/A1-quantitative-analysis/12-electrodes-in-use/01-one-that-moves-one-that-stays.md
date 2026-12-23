@@ -64,7 +64,7 @@ Ordinary glass is a net of silicon and oxygen with sodium ions in its holes. The
 The ball of glass, three views. You see a wet ball. At its skin protons sit on places in the glass, more of them outside than inside. The line has a voltage for this difference.
 :::
 
-The same happens inside, where the acid never changes. So there are two skins with different numbers of protons, and between them lies a voltage. No proton goes through the glass. No electron does either. Very few ions have to move until the voltage is there, some hundred million (@exr:elc-how-many). In one drop of thin salt water there are ten thousand million times more. Then everything stands still, and the meter can read.
+The same happens inside, where the acid never changes. So there are two skins with different numbers of protons, and between them lies a voltage. No proton goes through the glass. No electron does either. Only a few ions have to move until the voltage is there, some hundred million (@exr:elc-how-many). In one drop of thin salt water there are ten thousand million times more. Then everything stands still, and the meter can read.
 
 Can it? The glass is thin, but it is glass. Its resistance is tens to hundreds of megohms [@wu1988]. A common voltmeter would draw so much current that the voltage broke down. That is why a pH meter is an electronic box and no needle on a spring.
 
