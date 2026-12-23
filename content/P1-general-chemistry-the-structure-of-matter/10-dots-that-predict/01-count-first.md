@@ -108,7 +108,7 @@ In nature water is bent, with one angle and no other. To find the angle you need
 ::: misconception mis:lew-photograph (A Lewis structure is a picture of the molecule)
 *"The dots show where the electrons are, and the lines show how the molecule looks."* Then the three drawings of water would be three molecules. There is only one kind of water.
 
-A Lewis structure is nearer to the map of an underground railway. It shows which station is next to which. It does not show the curves of the tunnel, and nobody measures distances on it. A study looked at students from first courses to advanced ones [@cooper2010]. Many learn the rules of drawing. They still do not connect the drawing with what it is good for, the properties of the substance. So after each drawing ask one question more: what does it foretell? You have a first answer already, the number of bonds from @sec:lew-how-many-bonds.
+A Lewis structure is nearer to the map of an underground railway. It shows which station is next to which. It does not show the curves of the tunnel, and nobody measures distances on it. A study looked at how students at all levels draw these structures, and at what use they see in them [@cooper2010]. Students still have trouble with the drawing, and many do not connect it with the reasons for learning it. One good reason is that the drawing leads to the properties of the substance. So after each drawing ask one question more: what does it foretell? You have a first answer already, the number of bonds from @sec:lew-how-many-bonds.
 :::
 
 ::: check chk:count-first

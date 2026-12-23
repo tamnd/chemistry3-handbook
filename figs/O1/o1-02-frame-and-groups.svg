@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-02-frame-and-groups from figs/O1/o1-02-frame-and-groups.py, function frame_and_groups; fig:drw-frame-and-groups -->
-<metadata id="m3-figure">{"name": "o1-02-frame-and-groups", "source": "figs/O1/o1-02-frame-and-groups.py", "function": "frame_and_groups", "labels": ["fig:drw-frame-and-groups"], "sha256": "da205dfe5b491a624eb73a41ef1065ed8f4a10b2d644d64ccd420d46a2e000ae", "kind": "structure", "alt": "The skeleton of atenolol two times. Above, all lines look the same. Below, bands of colour lie under four places: amine, alcohol, ether and amide. All the rest is a flat ring and short pieces of chain."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-frame-and-groups", "source": "figs/O1/o1-02-frame-and-groups.py", "function": "frame_and_groups", "labels": ["fig:drw-frame-and-groups"], "sha256": "9599f87e8d4f5893101d9ef25c34cfa2a3c8585ffaf4d69d44c4460eb03a66a0", "kind": "structure", "alt": "The skeleton of atenolol two times. Above, all lines look the same. Below, bands of colour lie under four places: amine, alcohol, ether and amide. All the rest is a flat ring and short pieces of chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

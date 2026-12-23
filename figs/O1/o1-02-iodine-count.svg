@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-02-iodine-count from figs/O1/o1-02-iodine-count.py, function iodine_count; fig:drw-iodine -->
-<metadata id="m3-figure">{"name": "o1-02-iodine-count", "source": "figs/O1/o1-02-iodine-count.py", "function": "iodine_count", "labels": ["fig:drw-iodine"], "sha256": "7d961e2177b5ccf021fb9fdb5707909f90f6aa3df6807a890508809cd1cb8342", "kind": "drawing", "alt": "An account in four boxes. One molecule of triolein has three double bonds. Three molecules of iodine go to them. In grams: 885.5 of triolein and 761.4 of iodine. So 100 grams of triolein take up 86.0 grams."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-iodine-count", "source": "figs/O1/o1-02-iodine-count.py", "function": "iodine_count", "labels": ["fig:drw-iodine"], "sha256": "3dd21ed213122bad483911168262d284eacf89599b440121e9f0457545d49f95", "kind": "drawing", "alt": "An account in four boxes. One molecule of triolein has three double bonds. Three molecules of iodine go to them. In grams: 885.5 of triolein and 761.4 of iodine. So 100 grams of triolein take up 86.0 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

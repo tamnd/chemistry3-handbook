@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-11-problem-five-skeletons from figs/O1/o1-11-problem-five-skeletons.py, function five; fig:cjg-problem-five -->
-<metadata id="m3-figure">{"name": "o1-11-problem-five-skeletons", "source": "figs/O1/o1-11-problem-five-skeletons.py", "function": "five", "labels": ["fig:cjg-problem-five"], "sha256": "5d6b18a18bf0b1203f67fb83c2d9a1e7a103367ae578cb62fa7e4a4ef7f70f98", "kind": "structure", "alt": "Five skeletons. A: cyclohexa-1,4-diene. B: 2-methylbuta-1,3-diene. C: penta-1,2-diene. D: cyclohexa-1,3-diene. E: limonene, a ring of six with one double bond in it and a branch with another one on the far side."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-problem-five-skeletons", "source": "figs/O1/o1-11-problem-five-skeletons.py", "function": "five", "labels": ["fig:cjg-problem-five"], "sha256": "2783758a9f6705579a15d8f2dc102e62406bf29c07b9372bde49ee26b008d801", "kind": "structure", "alt": "Five skeletons. A: cyclohexa-1,4-diene. B: 2-methylbuta-1,3-diene. C: penta-1,2-diene. D: cyclohexa-1,3-diene. E: limonene, a ring of six with one double bond in it and a branch with another one on the far side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

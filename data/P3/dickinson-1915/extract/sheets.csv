@@ -1,0 +1,37 @@
+page,run,quantity,value,unit
+228,electric,date,1913-01-27,
+228,electric,volts,49.357,V
+228,electric,amperes,4.9289,A
+228,electric,current on,2:52:51.28,h:min:s
+228,electric,current off,2:57:51.29,h:min:s
+228,electric,time of heating,300.01,s
+228,electric,energy,72985,J
+228,electric,rate before,0.00001733,ohm/s
+228,electric,rate after,0.00000160,ohm/s
+228,electric,middle time,2:55:31,h:min:s
+228,electric,start corrected,28.23888,ohm
+228,electric,end corrected,28.74388,ohm
+228,electric,difference,0.50500,ohm
+228,electric,degrees for 0.1 ohm,1.01035,K
+228,electric,rise,5.1023,K
+228,electric,heat capacity,14306,J/K
+228,electric,water,3094.0,g
+228,electric,room,21.3,degree Celsius
+228,electric,jacket,35.5,degree Celsius
+247,combustion,sample,1.4711,g
+247,combustion,fired,1:52:47,h:min:s
+247,combustion,rate before,0.00000788,ohm/s
+247,combustion,rate after,0.000000950,ohm/s
+247,combustion,middle time,1:53:31,h:min:s
+247,combustion,start corrected,27.33500,ohm
+247,combustion,end corrected,27.60609,ohm
+247,combustion,difference,0.27109,ohm
+247,combustion,degrees for 1 ohm,10.0690,K
+247,combustion,rise,2.7296,K
+247,combustion,heat capacity,3412.1,cal/K
+247,combustion,correction,10.8,cal
+247,combustion,heat for 1 gram,6323.8,cal/g
+247,combustion,oxygen,30,atm
+247,combustion,wire,2,cm
+247,combustion,jacket,24.05,degree Celsius
+247,combustion,room,20.3,degree Celsius
