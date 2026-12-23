@@ -218,7 +218,7 @@ In percent of the beginning the lower tubs have 100, 97.5, 93.9 and 89.8 in both
 :::
 
 ::: answer exr:wdg-bend-of-methane
-2. 12.7, 7.3, 4.2, 1.9, 1.0, 0.4, 0.2 and 0.2. The model does well up to about 2006, and then it fails.
+2. 12.7, 7.3, 4.2, 1.9, 1.0, 0.4, 0.2 and 0.2. For 1998 it is 3.0. The model follows the fall from 1985 to 2006 only roughly, and after 2006 it fails.
 :::
 
 ::: solution exr:wdg-bend-of-methane
@@ -236,9 +236,9 @@ In percent of the beginning the lower tubs have 100, 97.5, 93.9 and 89.8 in both
 | 2021 | 15.2 | 0.2 |
 | 2024 | 6.8 | 0.2 |
 
-3. The dots and the line go down together until 2006, with one dot far above the line in 1990. After 2006 the line goes on to zero, and the dots go up.
+3. The dots and the line both go down until 2006. The row of 1985 fits because we began there. The row of 1995 fits well. The row of 2002.5 is a little lower than the line, but single years of that time lie between −4.7 and +4.8 ppb. The row of 1990 lies far above the line, and so does 1998, with 12.1 ppb against 3.0. After 2006 the line goes on to zero, and the dots go up.
 4. More methane came in, or less was destroyed, or both. A model with one constant source cannot grow again. Which of the two it was is still argued about (@sec:wdg-ledger).
-5. A source that rose a little while the sink got stronger would give the same picture. So would a source that rose until 1990 and then fell. The growth is *one* number a year, and it cannot tell a source from a sink. And the row of 1990 does not fit well. A model that fits three rows of four is a good question, not an answer.
+5. A source that rose a little while the sink got stronger would give the same picture. So would a source that rose until 1990 and then fell. The growth is *one* number a year, and it cannot tell a source from a sink. And look at the fit again. One row fits because we began there. Of the other three rows until 2006, one fits well, one roughly, and one does not. That is a good question, not an answer.
 :::
 
 ::: hint exr:wdg-haze-valley

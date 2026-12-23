@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure e2-01-four-boxes from figs/E2/e2-01-boxes.py, function four; fig:wdg-four-boxes -->
-<metadata id="m3-figure">{"name": "e2-01-four-boxes", "source": "figs/E2/e2-01-boxes.py", "function": "four", "labels": ["fig:wdg-four-boxes"], "sha256": "3e4831f8bc53ebb4442d5d5d35fff85cccebba4bca8ef7de276bc30325985b13", "kind": "drawing", "alt": "Four boxes in a row. Air has the sign of a cloud, water that of waves, soil a hatch below a line, and living things a leaf."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-four-boxes", "source": "figs/E2/e2-01-boxes.py", "function": "four", "labels": ["fig:wdg-four-boxes"], "sha256": "8f127f80db6f0ab9e0391fa658145001d0be5f67fa21ee67ddd2a918c594a654", "kind": "drawing", "alt": "Four boxes in a row. Air has the sign of a cloud, water that of waves, soil a hatch below a line, and living things a leaf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

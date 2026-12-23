@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-01-look-here-first from figs/E2/e2-01-boxes.py, function look; fig:wdg-look-here -->
-<metadata id="m3-figure">{"name": "e2-01-look-here-first", "source": "figs/E2/e2-01-boxes.py", "function": "look", "labels": ["fig:wdg-look-here"], "sha256": "3e4831f8bc53ebb4442d5d5d35fff85cccebba4bca8ef7de276bc30325985b13", "kind": "drawing", "alt": "A map of the volume. A wide box, air, lies above three boxes in a row: water, soil and living things. Pairs of arrows go between the air and each of them: rain and vapour, dust and rain, breath in and out. From soil to water goes a river, from soil to life goes food, and an arrow below goes from water to life."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-look-here-first", "source": "figs/E2/e2-01-boxes.py", "function": "look", "labels": ["fig:wdg-look-here"], "sha256": "8f127f80db6f0ab9e0391fa658145001d0be5f67fa21ee67ddd2a918c594a654", "kind": "drawing", "alt": "A map of the volume. A wide box, air, lies above three boxes in a row: water, soil and living things. Pairs of arrows go between the air and each of them: rain and vapour, dust and rain, breath in and out. From soil to water goes a river, from soil to life goes food, and an arrow below goes from water to life."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

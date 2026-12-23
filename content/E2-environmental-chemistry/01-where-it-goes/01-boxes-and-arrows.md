@@ -10,7 +10,7 @@ The earth is large, and it is full of things that differ. No drawing can hold th
 The four boxes with their colours and signs. The cloud is air, the wave is water, the hatch is soil and the leaf is living things. They keep these signs in the whole volume. A drawing.
 :::
 
-What is in a box? For our purpose only one thing: how much of the substance is inside. We call this the *store*. The box "air" may hold 24 mm of water, or five billion tonnes of methane, or four thousand tonnes of mercury. We do not ask where in the air it is.
+What is in a box? For our purpose only one thing: how much of the substance is inside. We call this the *store*. The box "air" may hold 24 mm of water, or five billion tonnes of methane, or about four and a half thousand tonnes of mercury. We do not ask where in the air it is.
 
 An arrow into the box is a *source*. An arrow out of it is a *sink*. A sink is not always a place to which something goes. Methane leaves the air because it burns there, slowly and without a flame, one molecule after another. Its carbon goes on as carbon dioxide. For the account of methane it is gone. So there are two kinds of sinks: the substance moves to another box, or it becomes another substance.
 
@@ -56,7 +56,7 @@ One red dot among a thousand, on the left. On the right a thousand such sheets, 
 
 One in a billion sounds like nothing. How much is it for all the air?
 
-The air presses on each square metre of the ground with the weight of about ten tonnes. This makes about $5.1\times 10^{18}$ kg of air on the whole earth, and with 28.97 g for one mole it is $1.77\times 10^{20}$ mol. One billionth of this is $1.77\times 10^{11}$ mol. A mole of methane has 16.04 g. So 1 ppb of methane, spread evenly in all the air, is
+The air presses on each square metre of the ground with the weight of about ten tonnes. This makes about $5.12\times 10^{18}$ kg of air on the whole earth, and with 28.97 g for one mole it is $1.77\times 10^{20}$ mol. One billionth of this is $1.77\times 10^{11}$ mol. A mole of methane has 16.04 g. So 1 ppb of methane, spread evenly in all the air, is
 
 $$ 1.77\times 10^{11}\ \text{mol} \times 16.04\ \text{g/mol} = 2.84\times 10^{12}\ \text{g}. $$
 
