@@ -1,0 +1,13 @@
+key: arrhenius1887
+type: article
+authors: [Svante Arrhenius]
+title: "On the dissociation of substances dissolved in water"
+journal: Zeitschrift für physikalische Chemie
+volume: 1
+year: 1887
+pages: "631"
+url: https://archive.org/details/moderntheoryofso00jonerich
+open: true
+note: "Read in English in Harry C. Jones (editor), The Modern Theory of Solution, Harper and Brothers, 1899, pages 45 to 54. A table on pages 49 to 52 has the number i from the freezing point and from the conductivity. For sodium chloride it gives 1.90 and 1.82."
+uses:
+  P3/11: "Why a salt lowers the freezing point too much, and the two ways to count its pieces."

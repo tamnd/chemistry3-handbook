@@ -1,0 +1,40 @@
+# P4, chapter 14. The equations of Lotka from x 2, y 1. The reader pushes x once and sees the new loop. The still picture is
+# figs/P4/p4-14-push-the-loop.py: a push of +1 at the time 1.
+inputs:
+  - key: when
+    label: {en: "Moment of the push, <var>t</var>", vi: "Lúc đẩy, <var>t</var>"}
+    min: 0
+    max: 6
+    step: 0.25
+    start: 1
+  - key: push
+    label: {en: "Push on <var>x</var>", vi: "Cú đẩy lên <var>x</var>"}
+    min: -0.3
+    max: 1
+    step: 0.1
+    start: 1
+readout:
+  - key: top
+    label: {en: "Highest <var>x</var> from now on (it was 2.00)", vi: "<var>x</var> cao nhất từ nay về sau (trước là 2,00)"}
+    digits: 2
+  - key: period
+    label: {en: "Time for one round (it was 6.61)", vi: "Thời gian một vòng (trước là 6,61)"}
+    digits: 2
+say:
+  larger:
+    en: "A larger loop, for ever. The mixture never finds the old one again."
+    vi: "Một vòng lớn hơn, mãi mãi. Hỗn hợp không bao giờ tìm lại được vòng cũ."
+  smaller:
+    en: "A smaller loop, for ever. The mixture never finds the old one again."
+    vi: "Một vòng nhỏ hơn, mãi mãi. Hỗn hợp không bao giờ tìm lại được vòng cũ."
+  same:
+    en: "Nearly the old loop."
+    vi: "Gần như là vòng cũ."
+# The numbers come from a second program in Python, with the same steps of 0.01. Steps ten times smaller change the period by 0.00001.
+checks:
+  - in: {when: 2, push: 1}
+    out: {top: 1.7751777975, period: 6.4956792773, say: smaller}
+  - in: {when: 0, push: 1}
+    out: {top: 3.0, period: 7.2587817984, say: larger}
+  - in: {when: 2, push: 0}
+    out: {top: 2.0, period: 6.6084761989, say: same}
