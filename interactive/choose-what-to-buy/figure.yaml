@@ -1,0 +1,69 @@
+# A1, chapter 13. One of the four sources gets better, and the total follows. The still picture is figs/A1/a1-13-price-and-gain.py. The four numbers are invented.
+inputs:
+  - key: step
+    label: {en: "Source: 1 iodine, 2 end point, 3 glass, 4 repeats", vi: "Nguồn: 1 iodine, 2 điểm cuối, 3 thuỷ tinh, 4 lặp lại"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: times
+    label: {en: "How many times better", vi: "Tốt hơn bao nhiêu lần"}
+    min: 1
+    max: 10
+    step: 0.2
+    start: 1
+readout:
+  - key: total
+    label: {en: "Total", vi: "Tổng"}
+    unit: "%"
+    digits: 2
+  - key: gain
+    label: {en: "The bar of the result is shorter by", vi: "Thanh của kết quả ngắn đi"}
+    unit: "%"
+    digits: 0
+  - key: floor
+    label: {en: "Floor: the total without this source", vi: "Mức sàn: tổng khi không có nguồn này"}
+    unit: "%"
+    digits: 2
+say:
+  today:
+    en: "This is today. Choose a source and make it better."
+    vi: "Đây là hiện trạng. Hãy chọn một nguồn và làm cho nó tốt hơn."
+  nothing:
+    en: "Nobody will notice this gain. The source is too small a part of the area."
+    vi: "Sẽ không ai nhận ra phần lợi này. Nguồn này chỉ chiếm một phần quá nhỏ của diện tích."
+  good:
+    en: "This helps, and the source is still the largest one. Go on with it."
+    vi: "Cách này có ích, và nguồn này vẫn là nguồn lớn nhất. Hãy tiếp tục với nó."
+  next:
+    en: "This helps. But another source is the largest one, and the next money belongs there."
+    vi: "Cách này có ích. Nhưng một nguồn khác là lớn nhất, và khoản tiền tiếp theo nên dành cho nó."
+  floor:
+    en: "The curve is flat here: the other three sources make the floor. Stop, and look for another source."
+    vi: "Ở đây đường cong đã phẳng: ba nguồn kia tạo thành mức sàn. Hãy dừng lại và tìm nguồn khác."
+# From a second program (Python): the roots of the sums of the squares, with all digits.
+checks:
+  - in: {step: 2, times: 1}
+    out: {total: 0.7874007874011811, gain: 0.0, floor: 0.5099019513592785, say: today}
+  - in: {step: 2, times: 1.4}
+    out: {total: 0.6660881843928439, gain: 15.406715988782516, floor: 0.5099019513592785, say: good}
+  - in: {step: 2, times: 2}
+    out: {total: 0.5916079783099616, gain: 24.86571162030894, floor: 0.5099019513592785, say: next}
+  - in: {step: 2, times: 4}
+    out: {total: 0.5315072906367325, gain: 32.498506587607814, floor: 0.5099019513592785, say: next}
+  - in: {step: 2, times: 10}
+    out: {total: 0.5134199061197375, gain: 34.79560671836745, floor: 0.5099019513592785, say: floor}
+  - in: {step: 3, times: 10}
+    out: {total: 0.7810889834071404, gain: 0.8015999088434866, floor: 0.7810249675906654, say: nothing}
+  - in: {step: 3, times: 2}
+    out: {total: 0.7826237921249264, gain: 0.6066790067636663, floor: 0.7810249675906654, say: nothing}
+  - in: {step: 1, times: 6}
+    out: {total: 0.7297259759663212, gain: 7.32470837693926, floor: 0.7280109889280518, say: floor}
+  - in: {step: 1, times: 2}
+    out: {total: 0.7433034373659253, gain: 5.600369054849342, floor: 0.7280109889280518, say: next}
+  - in: {step: 1, times: 1.2}
+    out: {total: 0.7697402159170326, gain: 2.2428948213828015, floor: 0.7280109889280518, say: next}
+  - in: {step: 4, times: 2}
+    out: {total: 0.7071067811865476, gain: 10.197348986612543, floor: 0.6782329983125268, say: next}
+  - in: {step: 4, times: 10}
+    out: {total: 0.6794115100585212, gain: 13.714651937176603, floor: 0.6782329983125268, say: floor}

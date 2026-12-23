@@ -1,0 +1,8 @@
+"0.001 mol/L": "0,001 mol/L"
+"12 \\% split": "12 \\% phân li"
+"step": "bước"
+"0.0001 mol/L": "0,0001 mol/L"
+"34 \\% split": "34 \\% phân li"
+"0.00003 mol/L": "0,00003 mol/L"
+"52 \\% split": "52 \\% phân li"
+"Three graphs of the value of each step from 0 to 6, divided by the true value. With 12 percent split it starts at 1.07 and is at 1 after one step. With 34 percent split it goes 1.23, 0.94, 1.02 and settles. With 52 percent split it goes 1.45, 0.71, 1.15, 0.91 and still jumps at the end.": "Ba đồ thị của giá trị ở mỗi bước từ 0 đến 6, chia cho giá trị đúng. Khi 12 phần trăm đã phân li, nó bắt đầu ở 1,07 và về 1 sau một bước. Khi 34 phần trăm đã phân li, nó đi 1,23; 0,94; 1,02 rồi dừng lại. Khi 52 phần trăm đã phân li, nó đi 1,45; 0,71; 1,15; 0,91 và đến cuối vẫn còn nhảy."

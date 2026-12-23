@@ -1,0 +1,48 @@
+# F5, chapter 5. The signal is half a decay with k = 1 and half a decay with k = 2 per nanosecond, 41 points from 0 to 4 ns without error.
+# The reader chooses two constants, and the program chooses the best two heights. The plot has the difference of the two curves.
+# The still picture is in figs/F5/f5-05-models.py.
+inputs:
+  - key: slow
+    label: {en: "Slow constant, per ns", vi: "Hằng số chậm, mỗi ns"}
+    min: 0.6
+    max: 1.5
+    step: 0.05
+    start: 1.2
+  - key: fast
+    label: {en: "Fast constant, per ns", vi: "Hằng số nhanh, mỗi ns"}
+    min: 1.6
+    max: 5
+    step: 0.1
+    start: 2.8
+readout:
+  - key: one
+    label: {en: "Height of the slow one", vi: "Độ cao của phần chậm"}
+    digits: 2
+  - key: two
+    label: {en: "Height of the fast one", vi: "Độ cao của phần nhanh"}
+    digits: 2
+  - key: worst
+    label: {en: "Largest difference, %", vi: "Hiệu lớn nhất, %"}
+    digits: 2
+say:
+  same:
+    en: "This is the true pair, with one half of each."
+    vi: "Đây là cặp thật, mỗi loại một nửa."
+  inside:
+    en: "The whole curve stays in the band. With readings good to 1 percent you cannot tell this pair from the true one."
+    vi: "Cả đường cong nằm trong dải. Với các số đo đúng đến 1 phần trăm, bạn không phân biệt được cặp này với cặp thật."
+  outside:
+    en: "Now the curve leaves the band. Only a pair like this can be refused."
+    vi: "Bây giờ đường cong ra khỏi dải. Chỉ một cặp như thế này mới bị loại."
+# The checks come from another program (Python, 60 digits). The heights 0.80 and 0.20 for 1.2 and 2.8 stand in the text too.
+checks:
+  - in: {slow: 1.2, fast: 2.8}
+    out: {one: 0.8019198620197, two: 0.1975679063853, worst: 0.4351833255827, say: inside}
+  - in: {slow: 1, fast: 2}
+    out: {one: 0.5, two: 0.5, worst: 0, say: same}
+  - in: {slow: 0.9, fast: 1.8}
+    out: {one: 0.3566410081059, two: 0.6414478840225, worst: 0.1911107871621, say: inside}
+  - in: {slow: 1.4, fast: 5}
+    out: {one: 1.001621421662, two: -0.011062927216, worst: 1.591730194075, say: outside}
+  - in: {slow: 1, fast: 5}
+    out: {one: 0.7230848159185, two: 0.3152882158692, worst: 3.879021155733, say: outside}
