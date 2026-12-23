@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure f5-12-lab-practice-server from figs/F5/f5-12-lab.py, function windows; fig:dbs-lab-windows -->
-<metadata id="m3-figure">{"name": "f5-12-lab-practice-server", "source": "figs/F5/f5-12-lab.py", "function": "windows", "labels": ["fig:dbs-lab-windows"], "sha256": "27cc8fa450d63808769f44013785eeea117c9b92dcea28ccbeb191846e95718c", "kind": "apparatus", "alt": "One computer with two windows. In the left window the practice server writes a line for each question, for example 1.0 s, 200, /record/water. In the right window the asking program prints water H2O 18.015 g/mol. The questions go from right to left and the answers from left to right. The cable to the network lies beside the computer and is not plugged in."}</metadata>
+<metadata id="m3-figure">{"name": "f5-12-lab-practice-server", "source": "figs/F5/f5-12-lab.py", "function": "windows", "labels": ["fig:dbs-lab-windows"], "sha256": "8e9d4ada72b54b539fd7c3c27a8153f4a6e3e9fefbed1fa6492c1d057ee868a8", "kind": "apparatus", "alt": "One computer with two windows. In the left window the practice server writes a line for each question, for example 1.0 s, 200, /record/water. In the right window the asking program prints water H2O 18.015 g/mol. The questions go from right to left and the answers from left to right. The cable to the network lies beside the computer and is not plugged in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
