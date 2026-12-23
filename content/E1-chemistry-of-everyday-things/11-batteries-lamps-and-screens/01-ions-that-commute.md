@@ -59,7 +59,7 @@ Now use the phone. A lithium on the carbon side goes over to the oxide side. It 
 
 Both arrive at the oxide side. For each ion that crosses inside, one electron goes round outside. Never more and never less, because no side may collect a charge.
 
-::: figure fig:led-commuting-ions {fig=e1-11-commuting-ions width=1}
+::: figure fig:led-commuting-ions {fig=e1-11-commuting-ions width=1 interactive=commuting-ions}
 Above: the phone is in use. Below: it is charged. Ions go through the liquid, electrons through the wire, and both change direction. The number of ions in the cell is the same in all pictures.
 :::
 

@@ -25,7 +25,7 @@ Ngay các nhà hoá học ở đây cũng không có một tên duy nhất. "Sod
 :::
 
 ::: misconception mis:nam-long-name (Tên khó không phải là dấu hiệu nguy hiểm)
-Một học sinh đi lấy phiếu chống một hoá chất. Bạn ấy nói nó là thành phần chính của mưa acid, và đã có người chết sau khi hít phải nó. Tên nó là dihydrogen monoxide. Bạn có kí không?
+Một học sinh đi xin chữ kí phản đối một hoá chất. Bạn ấy nói nó là thành phần chính của mưa acid, và đã có người chết sau khi hít phải nó. Tên nó là dihydrogen monoxide. Bạn có kí không?
 
 Năm 1997, Nathan Zohner, 14 tuổi, hỏi 50 học sinh ở một trường tại Idaho Falls. Trong đó 43 người bỏ phiếu cấm chất này [@wikipediadhmo2026]. Hãy tháo cái tên bằng dụng cụ của chương này. *Di-hydrogen* là hai hydrogen, *mon-oxide* là một oxygen, và $\ce{H2O}$ là nước. Đúng là có người chết khi hít nước vào phổi, và ta gọi đó là chết đuối. Câu nào của bạn học sinh cũng đúng. Phần còn lại là do cái tên lạ tai.
 

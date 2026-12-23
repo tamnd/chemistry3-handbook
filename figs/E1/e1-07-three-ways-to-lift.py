@@ -16,4 +16,4 @@ ROWS = [["yeast", "carbon dioxide from sugar", "hours", "gluten"],
             "the wall is a thick batter. Beaten egg white: air of the kitchen, it takes some minutes with a whisk, the wall is protein of the egg.")
 def three_ways(c):
     page(c, FULL, H, 0.69)
-    Table(c, ROWS, head=["what lifts", "the gas", "time", "the wall"], widths=(2.6, 5.25, 2.95, 2.4), height=0.85, at=(0.03, 4.1), align=("left", "left", "left", "left"), pad=0.12)
+    Table(c, ROWS, head=["what lifts", "the gas", "time", "the wall"], widths=(2.45, 5.27, 3.15, 2.33), height=0.85, at=(0.03, 4.1), align=("left", "left", "left", "left"), pad=0.12)

@@ -1,0 +1,56 @@
+# E1, chapter 13. Twenty tests of a cream that does nothing, with twenty people each. A computer threw a coin for each answer.
+# The still picture is figs/E1/e1-13-twenty-people-again.py, with all twenty tests.
+inputs:
+  - key: test
+    label: {en: "Test number", vi: "Phép thử số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 2
+readout:
+  - key: people
+    label: {en: "People of 20 who say smoother", vi: "Số người trong 20 người nói mịn hơn"}
+    digits: 0
+  - key: share
+    label: {en: "Share in this test, percent", vi: "Tỉ lệ trong phép thử này, phần trăm"}
+    digits: 0
+  - key: all
+    label: {en: "Share of all answers so far, percent", vi: "Tỉ lệ của mọi câu trả lời đến giờ, phần trăm"}
+    digits: 1
+  - key: low
+    label: {en: "Interval for all so far, from, percent", vi: "Khoảng cho tất cả đến giờ, từ, phần trăm"}
+    digits: 0
+  - key: high
+    label: {en: "Interval for all so far, to, percent", vi: "Khoảng cho tất cả đến giờ, đến, phần trăm"}
+    digits: 0
+say:
+  first:
+    en: "One test with twenty people. The interval is wide. Go to the next test."
+    vi: "Một phép thử với hai mươi người. Khoảng còn rộng. Hãy sang phép thử tiếp theo."
+  lucky:
+    en: "This test would look good on a pack, and the cream does nothing. What if only this test is printed?"
+    vi: "Phép thử này trông rất đẹp trên bao bì, mà loại kem ấy không có tác dụng gì. Nếu chỉ in phép thử này thì sao?"
+  unlucky:
+    en: "A bad day for the same cream. You will not read about this test on the pack."
+    vi: "Một ngày xui của cùng loại kem ấy. Bạn sẽ không đọc thấy phép thử này trên bao bì."
+  plain:
+    en: "Near a half, as a coin does it. Look at the line and at the bar: they move less with each test."
+    vi: "Gần một nửa, như khi tung đồng xu. Hãy nhìn đường và thanh: sau mỗi phép thử chúng thay đổi ít hơn."
+  end:
+    en: "400 answers together: about a half, and the interval is narrow. No lucky test has changed that."
+    vi: "400 câu trả lời gộp lại: khoảng một nửa, và khoảng đã hẹp. Không phép thử may mắn nào thay đổi được điều đó."
+# By hand: test 2 has 15 of 20 = 75 percent, and both tests together 26 of 40 = 65 percent. At the end 205 of 400 = 51.25 percent. The
+# interval is the one of Wilson with 95 percent confidence; for 205 of 400 it is 46 to 56, near the rule of thumb 51 plus or minus 5.
+checks:
+  - in: {test: 1}
+    out: {people: 11, share: 55, all: 55.0, low: 34.20820083075997, high: 74.18049791429071, say: first}
+  - in: {test: 2}
+    out: {people: 15, share: 75, all: 65.0, low: 49.50559699353738, high: 77.86566682895086, say: lucky}
+  - in: {test: 3}
+    out: {people: 7, share: 35, all: 55.0, low: 42.4917145489815, high: 66.90654614623918, say: unlucky}
+  - in: {test: 8}
+    out: {people: 11, share: 55, all: 50.625, low: 42.954717125099286, high: 58.26597407908818, say: plain}
+  - in: {test: 14}
+    out: {people: 13, share: 65, all: 50.714285714285715, low: 44.88835138708591, high: 56.520885313947346, say: lucky}
+  - in: {test: 20}
+    out: {people: 12, share: 60, all: 51.25, low: 46.3629805456242, high: 56.11323785287659, say: end}

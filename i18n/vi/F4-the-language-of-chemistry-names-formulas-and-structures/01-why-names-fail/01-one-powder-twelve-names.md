@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:nam-four-labels có bốn tấm nhãn lấy từ bốn nơi. Hãy đọc chúng, và tìm một từ có mặt trên cả bốn.
 
 ::: figure fig:nam-four-labels {fig=f4-01-four-labels width=1}
-Cùng một chất ở bốn nơi. Các nhãn hiệu là tự đặt ra, nhưng những tấm nhãn kiểu này thì có thật. Nhà bếp nói chất ấy dùng để làm gì, phòng thí nghiệm nói chất ấy là gì.
+Cùng một chất ở bốn nơi. Các nhãn hiệu là do chúng tôi đặt ra, nhưng những tấm nhãn kiểu này thì có thật. Nhà bếp nói chất ấy dùng để làm gì, phòng thí nghiệm nói chất ấy là gì.
 :::
 
 Không có từ nào cả. Nhãn này có chữ "soda", nhãn kia có chữ "bicarbonate", còn gói bánh quy chỉ có một chữ cái và một con số. Nếu chỉ nghe theo từ ngữ, bạn sẽ bảo đây là ba, bốn thứ khác nhau.
