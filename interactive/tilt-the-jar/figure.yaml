@@ -1,0 +1,35 @@
+# S1, chapter 9. The child tilts two closed jars, one with water and one with sand, to the left or to the right. The largest tilt is
+# 24 degrees, less than the slope of a heap of dry sand (about 35 degrees), so the sand does not slide. The still picture is
+# figs/S1/s1-09-tilt-the-jar.py.
+inputs:
+  - key: tilt
+    label: {en: "Tilt the jars", vi: "Nghiêng hai cái lọ"}
+    min: -3
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: flat
+    label: {en: "Flat tops", vi: "Số mặt phẳng ngang"}
+    digits: 0
+say:
+  start:
+    en: "Blue is water, and yellow is sand. Both tops are flat. Guess! Then tilt the jars."
+    vi: "Màu xanh là nước, màu vàng là cát. Cả hai mặt đều phẳng ngang. Hãy đoán! Rồi nghiêng hai cái lọ."
+  left:
+    en: "The jars tilt to the left. The water is flat. The sand tilts with its jar."
+    vi: "Hai cái lọ nghiêng sang trái. Mặt nước vẫn phẳng ngang. Mặt cát nghiêng theo lọ."
+  right:
+    en: "The jars tilt to the right. The water is flat. The sand tilts with its jar."
+    vi: "Hai cái lọ nghiêng sang phải. Mặt nước vẫn phẳng ngang. Mặt cát nghiêng theo lọ."
+checks:
+  - in: {tilt: 0}
+    out: {water: 0, sand: 0, flat: 2, say: start}
+  - in: {tilt: -1}
+    out: {water: 0, sand: 8, flat: 1, say: left}
+  - in: {tilt: -3}
+    out: {water: 0, sand: 24, flat: 1, say: left}
+  - in: {tilt: 2}
+    out: {water: 0, sand: 16, flat: 1, say: right}
+  - in: {tilt: 3}
+    out: {water: 0, sand: 24, flat: 1, say: right}

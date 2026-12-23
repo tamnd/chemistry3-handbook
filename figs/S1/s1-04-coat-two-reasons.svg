@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s1-04-coat-two-reasons from figs/S1/s1-04-coat-two-reasons.py, function coat_two_reasons; fig:wet-coat-two-reasons -->
-<metadata id="m3-figure">{"name": "s1-04-coat-two-reasons", "source": "figs/S1/s1-04-coat-two-reasons.py", "function": "coat_two_reasons", "labels": ["fig:wet-coat-two-reasons"], "sha256": "34da27158430828c6cbf427419f379204bd5caeb690f7523387eb4bbb1f53f9d", "kind": "drawing", "alt": "Two hoops that share a part. In the blue hoop with the word waterproof are a glass and a metal pan. In the orange hoop with the word bends are a violet shirt and a sheet of paper. In the part of both hoops are a green rubber boot and a red plastic sheet."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-coat-two-reasons", "source": "figs/S1/s1-04-coat-two-reasons.py", "function": "coat_two_reasons", "labels": ["fig:wet-coat-two-reasons"], "sha256": "935910d10ac315d1d489ca635ca7cd1d4f1a23ba2aa60ef81374d2b2e9ec325b", "kind": "drawing", "alt": "Two hoops that share a part. In the blue hoop with the word waterproof are a glass and a metal pan. In the orange hoop with the word bends are a violet shirt and a sheet of paper. In the part of both hoops are a green rubber boot and a red plastic sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
