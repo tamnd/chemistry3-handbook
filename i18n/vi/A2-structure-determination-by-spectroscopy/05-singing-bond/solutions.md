@@ -81,7 +81,7 @@ Propan-1-ol, propan-2-ol và methoxyethane. Vùng lõm rộng ở 3346 gạch b�
 
 *Những gì phải có.* Hai alcohol có O-H, rộng, từ 3200 đến 3400, và một C-O. Ether có *hai* liên kết C-O và không có O-H. Cả ba đều có C-H ngay dưới 3000.
 
-*Đường cong gạch bỏ gì.* Ether, vì vùng lõm rộng ở 3346. Ở đây một dải đã gạch bỏ nghi phạm chứ không phải một chỗ trống: ether không thể tạo ra dải ấy.
+*Đường cong gạch bỏ gì.* Ether, vì vùng lõm rộng ở 3346. Ở đây thứ gạch bỏ nghi phạm là một dải, không phải một chỗ trống: ether không thể tạo ra dải ấy.
 
 *Hai alcohol.* Đoạn từ 1040 đến 1060 không có dải sâu nào, và có một dải ở 1112 với hai láng giềng ở 1130 và 1162. Điều đó bênh cho OH ở giữa mạch, tức là propan-2-ol. Chắc đến đâu? Khá chắc, không hơn. Đây là khu rừng, nơi C-C và C-O dao động cùng nhau, và bảng chỉ cho chỗ thường gặp. Dấu vân tay của một chai đã biết thì giải quyết được. (Nó *đúng là* propan-2-ol. Bộ dữ liệu nói thế.)
 :::
@@ -162,7 +162,7 @@ Một vùng lõm rộng mới ở đầu bên trái, một dải nhỏ đi ở 3
 :::
 
 ::: answer exr:ifr-one-hill
-Pent-3-en-2-one, gần 220 nm. C=O của nó cũng nằm thấp hơn trong vùng hồng ngoại. Ngọn đồi nhỏ trong chai cũ: vết của một chất khác có dãy, hoặc một số phân tử đã biến thành đồng phân kia.
+Pent-3-en-2-one, gần 220 nm. C=O của nó cũng nằm thấp hơn trong vùng hồng ngoại. Ngọn đồi nhỏ trong chai cũ: lượng vết của một chất khác có dãy, hoặc một số phân tử đã biến thành đồng phân kia.
 :::
 
 ::: solution exr:ifr-one-hill
@@ -266,7 +266,7 @@ Phổ nói về cả giọt. Trong một giọt có thể có bao nhiêu loại 
 ::: solution exr:ifr-break-the-verdict
 1. Đó là câu "O-H và C=O cộng lại thành COOH." Phổ nói rằng cả hai liên kết có trong *giọt*. Nó không nói rằng chúng nằm trên cùng một nguyên tử carbon. Nó thậm chí không nói rằng chúng nằm trong cùng một phân tử.
 2. Trong acid, O-H trải từ 2500 đến 3300, nằm dưới các dải C-H như ngọn đồi nằm dưới hàng cây. O-H trong báo cáo trải từ 3150 đến 3550, như ở alcohol hoặc ở nước. Chỗ từ 2500 đến 2800 quyết định. Nếu ở đó đường kẻ bằng phẳng thì acid bị gạch bỏ.
-3. *Một ketone bị ẩm:* nước và propanone chẳng hạn. *Một hỗn hợp:* alcohol có vết của một ketone, hoặc mỗi thứ một nửa. *Một chất tinh khiết:* một phân tử có OH và C=O ở xa nhau, như 4-hydroxybutan-2-one, $\ce{CH3-CO-CH2-CH2-OH}$.
+3. *Một ketone bị ẩm:* nước và propanone chẳng hạn. *Một hỗn hợp:* alcohol có lượng vết của một ketone, hoặc mỗi thứ một nửa. *Một chất tinh khiết:* một phân tử có OH và C=O ở xa nhau, như 4-hydroxybutan-2-one, $\ce{CH3-CO-CH2-CH2-OH}$.
 4. Một mẫu khô tách ketone bị ẩm ra khỏi hai mẫu kia: vùng lõm rộng biến mất cùng với nước. Nước nặng thì *không* giúp được, vì nguyên tử hydrogen của nước và của alcohol đều đổi chỗ. Muốn phân biệt hỗn hợp với chất tinh khiết thì hồng ngoại cần một nhân chứng khác giúp. Phổ khối lượng của một hỗn hợp có hơn một ion nặng.
 5. "Mẫu có ít nhất một chất mang O-H và ít nhất một chất mang C=O, và đó có thể là cùng một chất. Acid thì khó có khả năng, vì chỗ từ 2500 đến 2800 để trống." Câu thứ hai chỉ đứng vững khi đã có người nhìn vào chỗ ấy.
 :::

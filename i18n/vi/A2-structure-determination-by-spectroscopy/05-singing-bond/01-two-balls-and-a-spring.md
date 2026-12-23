@@ -17,7 +17,7 @@ Liên kết C=O dao động khoảng $5 \times 10^{13}$ lần trong một giây.
 Không ai thích viết $5{,}1 \times 10^{13}$ nhiều lần mỗi ngày. Vì vậy những người đo loại ánh sáng này đếm thứ khác. Họ đặt sóng dọc theo cây thước và hỏi: có bao nhiêu sóng nằm vừa trong một xentimét? Với ánh sáng 5,83 µm, con số là 1715.
 
 ::: definition def:ifr-wavenumber (Số sóng) {lean="none: định nghĩa của một đại lượng đo được"}
-**Số sóng** $\tilde{\nu}$ của ánh sáng là số sóng của nó trong một xentimét. Với bước sóng $\lambda$ và tần số $\nu$ của ánh sáng trong chân không, và tốc độ ánh sáng $c$,
+**Số sóng** $\tilde{\nu}$ của ánh sáng cho biết có bao nhiêu sóng nằm trong một xentimét. Với bước sóng $\lambda$ và tần số $\nu$ của ánh sáng trong chân không, và tốc độ ánh sáng $c$,
 $$ \tilde{\nu} = \frac{1}{\lambda} = \frac{\nu}{c}. $$ {#eq:ifr-wavenumber}
 Đơn vị của nó là một trên xentimét, cm⁻¹.
 :::

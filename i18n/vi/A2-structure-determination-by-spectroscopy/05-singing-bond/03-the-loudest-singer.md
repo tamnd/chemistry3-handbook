@@ -61,7 +61,7 @@ Ester của *phenol* còn lên cao hơn nữa (@fig:ifr-stiffer-by-oxygen). Nguy
 Một nguyên tử oxygen nằm giữa C=O và một vòng. Nó có thể nhường cặp electron riêng sang trái hoặc sang phải, và phần mà vòng nhận được thì C=O bị thiếu. Bên dưới là nốt của ba láng giềng: một mạch, một oxygen mang mạch, một oxygen mang vòng.
 :::
 
-Bạn có thấy những cách giải thích này nguy hiểm ở chỗ nào không? Chúng ta đã biết kết quả từ trước. Có một tác động hạ nốt xuống và một tác động nâng nốt lên thì chuyện gì cũng giải thích được sau khi đã rồi. Muốn thử cho đáng thì lấy một phân tử mà cả hai bên phải nói dự đoán của mình *trước* khi đo. Trong phần bài tập có những trường hợp như thế.
+Bạn có thấy những cách giải thích này nguy hiểm ở chỗ nào không? Chúng ta đã biết kết quả từ trước. Có một tác động hạ nốt xuống và một tác động nâng nốt lên thì chuyện gì cũng giải thích được khi việc đã rồi. Muốn thử cho đáng thì lấy một phân tử mà cả hai bên phải nói dự đoán của mình *trước* khi đo. Trong phần bài tập có những trường hợp như thế.
 
 ## Một vòng quá nhỏ {#sec:ifr-ring}
 
@@ -71,7 +71,7 @@ Có cách thứ ba để dời dải, và cách này không cần electron của
 Dải của ketone vòng theo số nguyên tử trong vòng. Vòng càng nhỏ thì góc ở nguyên tử carbon càng hẹp, và nốt càng cao.
 :::
 
-Hãy nghĩ lại bằng lò xo. Nguyên tử carbon của C=O còn bị hai láng giềng trong vòng giữ. Khi C=O ngắn lại rồi dài ra, nguyên tử này chạy dọc theo liên kết, và nó ép rồi kéo hai liên kết của vòng. Trong vòng rộng, hai liên kết ấy gần như nằm ngang so với hướng chạy và hầu như không cảm thấy gì. Trong vòng hẹp, chúng chỉ gần theo hướng chạy hơn. Vậy nguyên tử carbon phải làm việc với cả chúng nữa, và cả dao động trở nên cứng hơn. Đó là một phần của lí do. Phần kia là electron trong các liên kết của vòng hẹp được sắp xếp theo cách khác, và điều ấy chúng ta để dành cho Tập Q1.
+Hãy nghĩ lại bằng lò xo. Nguyên tử carbon của C=O còn bị hai láng giềng trong vòng giữ. Khi C=O ngắn lại rồi dài ra, nguyên tử này chạy dọc theo liên kết, và nó ép rồi kéo hai liên kết của vòng. Trong vòng rộng, hai liên kết ấy gần như nằm ngang so với hướng chạy và hầu như không cảm thấy gì. Trong vòng hẹp, chúng hướng gần theo chiều chạy hơn. Vậy nguyên tử carbon phải làm việc với cả chúng nữa, và cả dao động trở nên cứng hơn. Đó là một phần của lí do. Phần kia là electron trong các liên kết của vòng hẹp được sắp xếp theo cách khác, và điều ấy chúng ta để dành cho Tập Q1.
 
 ## Cây thước {#sec:ifr-ruler}
 

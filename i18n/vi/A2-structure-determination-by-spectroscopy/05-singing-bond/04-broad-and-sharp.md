@@ -44,19 +44,19 @@ Acid là một trường hợp riêng. Hai phân tử acid nằm đối đầu n
 
 Còn nước? Nước cũng là O-H. Mẫu nào hơi ướt thì có một vùng lõm rộng ở đầu bên trái, và vùng lõm ấy không phải của chất. Vậy một vùng lõm rộng nói rằng "trên tinh thể có O-H". Nó chưa nói rằng "trong phân tử có O-H". Nước còn có dao động uốn, gần 1595 khi là khí và cao hơn một chút khi là chất lỏng, nên một mẫu ướt có thể có một dải yếu bên cạnh vùng C=O. Đừng tưởng đó là amide. Hãy nhớ điều này cho bài tập cuối cùng của chương.
 
-## Hai cái răng hay một {#sec:ifr-nh}
+## Hai chiếc răng hay một {#sec:ifr-nh}
 
 Nitơ kéo electron yếu hơn oxygen, và các liên kết hydrogen của nó cũng yếu hơn. Vì vậy các dải N-H nằm ở cùng góc ấy nhưng hẹp hơn. Và chúng biết đếm.
 
 Nhóm $\ce{NH2}$ có hai liên kết N-H cạnh nhau, cùng lò xo và cùng khối lượng. Từ @sec:ifr-one-part bạn đã biết hai chiếc xích đu như nhau trên cùng một thanh ngang thì làm gì. Chúng chuyển động cùng nhau, và có hai cách: cả hai liên kết cùng dài ra, hoặc một liên kết dài ra còn liên kết kia ngắn lại. Hai chuyển động này có nốt khác nhau. Vì vậy $\ce{NH2}$ có *hai* dải (@fig:ifr-nh-two-teeth). Nhóm có một N-H thì chỉ có một dải, và nguyên tử nitơ không mang hydrogen thì không có dải nào.
 
 ::: figure fig:ifr-nh-two-teeth {fig=a2-05-nh-two-teeth width=1}
-Đầu bên trái của phổ ethyl 3-amino-4-bromobenzoate, với hai cái răng ở 3471 và 3366 cm⁻¹. Bên dưới là một cái răng của nhóm chỉ có một N-H, tự đặt ở 3330 cm⁻¹ theo [@libretextsirtable2026]. Số đo của đường trên: Chemotion, <https://doi.org/10.14272/ppvxnrmivxwqkp-uhfffaoysa-n/chmo0000630>, do S. Gräßle làm, CC BY 4.0; chúng tôi cắt lấy đoạn từ 3700 đến 2700 cm⁻¹.
+Đầu bên trái của phổ ethyl 3-amino-4-bromobenzoate, với hai chiếc răng ở 3471 và 3366 cm⁻¹. Bên dưới là một chiếc răng của nhóm chỉ có một N-H, tự đặt ở 3330 cm⁻¹ theo [@libretextsirtable2026]. Số đo của đường trên: Chemotion, <https://doi.org/10.14272/ppvxnrmivxwqkp-uhfffaoysa-n/chmo0000630>, do S. Gräßle làm, CC BY 4.0; chúng tôi cắt lấy đoạn từ 3700 đến 2700 cm⁻¹.
 :::
 
-Nước đã cho thấy điều giống như vậy: 3657 khi hai liên kết cùng dãn và 3756 khi chúng dãn ngược nhau. Hai nốt cách nhau 99. Trong @fig:ifr-nh-two-teeth, hai cái răng cách nhau 105. Một chất khác trong cùng bộ sưu tập, 2-amino-5-(trifluoromethyl)pyridine-3-carbonitrile, có hai cái răng ở 3381 và 3336, chỉ cách nhau 45, và bên cạnh có một dải rộng ở 3152. Ở đó, các liên kết hydrogen trong chất rắn làm xáo trộn cặp răng.
+Nước đã cho thấy điều giống như vậy: 3657 khi hai liên kết cùng dãn và 3756 khi chúng dãn ngược nhau. Hai nốt cách nhau 99. Trong @fig:ifr-nh-two-teeth, hai chiếc răng cách nhau 105. Một chất khác trong cùng bộ sưu tập, 2-amino-5-(trifluoromethyl)pyridine-3-carbonitrile, có hai chiếc răng ở 3381 và 3336, chỉ cách nhau 45, và bên cạnh có một dải rộng ở 3152. Ở đó, các liên kết hydrogen trong chất rắn làm xáo trộn cặp răng.
 
-Vậy thám tử đếm răng. Hai cái răng gạch bỏ mọi nghi phạm chỉ có một N-H, và mọi nghi phạm chỉ có O-H. Nhưng nếu chỉ có một cái răng thì hãy cẩn thận: cái thứ hai có thể nấp dưới một O-H rộng.
+Vậy thám tử đếm răng. Hai chiếc răng gạch bỏ mọi nghi phạm chỉ có một N-H, và mọi nghi phạm chỉ có O-H. Nhưng nếu chỉ có một chiếc răng thì hãy cẩn thận: cái thứ hai có thể nấp dưới một O-H rộng.
 
 ::: check chk:ifr-left-end
 1. Một chất rắn có dải ở 3471 và 3366 cm⁻¹. Nó là một trong ba chất này: $\ce{R-NH2}$, $\ce{R2NH}$, $\ce{R-OH}$. Những chất nào bị gạch bỏ?

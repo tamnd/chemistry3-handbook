@@ -75,7 +75,7 @@ Hai đồng phân trong ánh sáng tử ngoại. Chỉ có dãy mới tạo ra n
 
 Lấy phân tử β-carotene và thay đổi một đầu của nó, ở xa dãy. Ngọn đồi không nhúc nhích. Nhân chứng này thấy nhóm mang màu, còn phần kia của phân tử chỉ là chiếc áo khoác. Vì vậy hai chất có cùng nhóm mang màu thì có đường cong gần như nhau, và câu "hai đường cong bằng nhau" chỉ nói rằng hai *dãy* bằng nhau.
 
-Nó cũng nghe thấy những giọng to trước. Một vết thuốc nhuộm trong một chất không màu tạo ra một ngọn đồi, và bạn có thể tưởng ngọn đồi ấy là của chất. Nếu ngọn đồi nhỏ, hãy hỏi ai đang hát.
+Nó cũng nghe thấy những giọng to trước. Một lượng rất nhỏ thuốc nhuộm trong một chất không màu tạo ra một ngọn đồi, và bạn có thể tưởng ngọn đồi ấy là của chất. Nếu ngọn đồi nhỏ, hãy hỏi ai đang hát.
 
 Loại nhóm mang màu thứ ba không phải dãy, cũng không phải vòng. Ion của một số kim loại, trong đó có đồng và nickel, hấp thụ ánh sáng khả kiến bằng những bước nhảy giữa các mức của riêng chúng, và nhờ đó có nhiều tinh thể màu lam và màu lục. Tập I2 nói về chúng.
 
