@@ -308,7 +308,7 @@
     vi: biểu đồ kiểm soát
   forms:
     en: [control charts]
-  home: A1/14-quality
+  home: A1/14-quality/02-the-sample-that-never-changes
   prerequisites: [standard-deviation, bias]
 - id: quality-control-sample
   term:
@@ -316,11 +316,11 @@
     vi: mẫu kiểm soát chất lượng
   forms:
     en: [quality control samples]
-  home: A1/14-quality
+  home: A1/14-quality/02-the-sample-that-never-changes
   prerequisites: [reference-material]
 - id: method-validation
   term:
     en: method validation
     vi: thẩm định phương pháp
-  home: A1/14-quality
+  home: A1/14-quality/01-fit-for-whom
   prerequisites: [recovery, detection-limit, repeatability]
