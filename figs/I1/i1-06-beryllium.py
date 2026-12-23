@@ -44,7 +44,6 @@ def crowd(c, x, y, k, m, r, places, d):
     for z, what, u, _ in sorted(parts, key=lambda t: t[0]):
         if what == "ion":
             c.circle((x, y), k * r, n=60, fill=tint(CATION[m], 0.1), width=1.0)
-            c.label((x, y), rf"\mathrm{{{m}^{{2+}}}}", pos="center", size="footnotesize" if m == "Mg" else "scriptsize", tick=True)
             continue
         cx, cy = x + k * d * u[0], y + k * d * u[1]
         flat = math.hypot(u[0], u[1]) or 1
@@ -73,28 +72,31 @@ def four(c):
         c.text((x, 0.35), STRUT + name, size="footnotesize")
     y = 0.95
     for x, d in ((3.2, 165), (10.2, 211)):
-        c.arrow((x - k * d / 2, y), (x + k * d / 2, y), both=True, width=0.9)
-        c.text((x + k * d / 2 + 0.15, y), STRUT + f"{d} pm", pos="right", gap=0, size="footnotesize")
-    words(c, 5.95, 6.3, ("to the oxygen:", "one scale"), color="muted")
+        c.arrow((x - 2.5, y), (x - 2.5 + k * d, y), both=True, width=0.9)
+        c.text((x - 2.35 + k * d, y), STRUT + f"{d} pm to the oxygen", pos="right", gap=0, size="footnotesize")
+    for m, p, q in (("Be", (3.2, 6.3), (3.2, 4.0)), ("Mg", (8.6, 6.0), (9.85, 4.1))):
+        c.segment((p[0] + (0.2 if m == "Mg" else 0), p[1] - 0.25), q, width=0.8)
+        c.label(p, rf"\mathrm{{{m}^{{2+}}}}", pos="center")
+    c.text((6.0, 6.3), STRUT + "one scale", size="footnotesize", color="muted")
 
 
-@figure("i1-06-beryllium-and-lungs", size=(FULL, 2.3), kind="story",
+@figure("i1-06-beryllium-and-lungs", size=(FULL, 1.95), kind="story",
         alt="Four cards on a line of time. 1930s, Germany and Russia: workers who refine beryllium fall ill. By 1946, United States: a cluster among makers of fluorescent lamps. 1949: the lamp "
             "makers stop using it. About 1950: limits for the air at work.")
 def dust(c):
-    page(c, FULL, 2.3)
-    c.arrow((0.2, 4.1), (13.4, 4.1), width=2.2, color="muted")
+    page(c, FULL, 1.95)
+    c.arrow((0.2, 3.2), (13.4, 3.2), width=2.2, color="muted")
     for i, (when, lines, colour) in enumerate((("1930s", ("Germany, Russia:", "workers who refine", "beryllium fall ill", "in the lungs"), PUSH),
                                                ("by 1946", ("United States:", "a cluster, people", "who make lamps", "with the powder"), PUSH),
                                                ("1949", ("the lamp makers", "stop using it"), MARK), ("about 1950", ("limits for the", "air at work"), MARK))):
         x = 0.25 + 3.32 * i
-        card(c, x, 0.3, x + 3.1, 3.35, fill=tint(colour, 0.93), color=colour, width=0.9)
-        words(c, x + 0.18, 2.85, lines)
-        c.segment((x + 1.55, 3.35), (x + 1.55, 4.1), color=colour, width=1.1)
-        c.circle((x + 1.55, 4.1), 0.15, n=36, fill=colour, width=0.8)
-        c.text((x + 1.55, 4.65), STRUT + when)
-    c.text((3.4, 5.35), STRUT + "what people saw", size="footnotesize", color=PUSH)
-    c.text((10.05, 5.35), STRUT + "what they did", size="footnotesize", color=MARK)
+        card(c, x, 0.3, x + 3.1, 2.45, fill=tint(colour, 0.93), color=colour, width=0.9)
+        words(c, x + 0.18, 2.0, lines)
+        c.segment((x + 1.55, 2.45), (x + 1.55, 3.2), color=colour, width=1.1)
+        c.circle((x + 1.55, 3.2), 0.15, n=36, fill=colour, width=0.8)
+        c.text((x + 1.55, 3.75), STRUT + when)
+    c.text((3.4, 4.45), STRUT + "what people saw", size="footnotesize", color=PUSH)
+    c.text((10.05, 4.45), STRUT + "what they did", size="footnotesize", color=MARK)
 
 
 @figure("i1-06-check-odd-one", size=(NARROW, 2.0), kind="drawing",

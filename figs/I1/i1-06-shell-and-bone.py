@@ -55,6 +55,7 @@ def scales(c):
     page(c, FULL, 2.7)
     t = [(1.0, 1.35), (0.72, 1.75), (0.95, 2.15), (1.35, 2.45), (1.42, 3.4), (1.35, 4.5), (0.9, 4.9), (0.75, 5.4), (1.15, 5.85), (1.62, 5.65), (2.05, 5.85), (2.5, 5.45), (2.35, 4.95),
          (1.95, 4.5), (1.9, 3.4), (1.98, 2.45), (2.4, 2.15), (2.6, 1.75), (2.3, 1.35), (1.65, 1.6)]
+    t = t[4:] + t[:5]
     c.path(t, closed=True, smooth=True, fill="#F3EAD3", width=1.2)
     c.text((1.65, 0.6), STRUT + "a bone", size="footnotesize")
     c.circle((1.75, 3.5), 0.2, color=MARK, width=1.1)
@@ -116,7 +117,7 @@ def box(c):
             for q in three:
                 c.circle(at(q), 0.25, n=40, fill=tint(CA, 0.25), width=0.8)
         c.circle(at((x, y, 0)), 0.27, n=40, fill=OH, width=0.8)
-    c.label(at((0.5, 0, 0)), r"\qty{941.7}{pm}", pos="below", gap=9, size="footnotesize")
+    c.label(at((0.5, 0, 0)), r"\text{941.7 pm}", pos="below", gap=9, size="footnotesize")
     c.text((10.1, 6.4), STRUT + "inside one box", pos="right", gap=0, size="footnotesize", color="muted")
     for i, (n, f, colour) in enumerate(((10, r"Ca^{2+}", tint(CA, 0.25)), (6, r"PO_4^{3-}", PO4), (2, "OH^-", OH))):
         y = 5.55 - 0.85 * i
@@ -165,7 +166,7 @@ def fluoride(c):
     c.label((2.6, low - 0.85), r"\mathrm{+\ 2\,OH^-(aq)}", pos="right", gap=0, size="footnotesize")
     step(c, 3.1, top, low, r"\Delta G = -62.9", width=3, size="")
     c.text((4.1, low + 0.95), STRUT + "in kJ/mol", size="footnotesize", color="muted", pos="right", gap=0)
-    for x, name, colour, up in ((8.6, "fluoride", FLUORIDE, 0), (12.0, "hydroxide", OH, 1)):
+    for x, name, colour, up in ((8.25, "fluoride", FLUORIDE, 0), (11.6, "hydroxide", OH, 1)):
         y = 3.3
         pts = [(x - 1.2, y - 0.25), (x + 1.2, y - 0.25), (x + 0.1, y + 0.62)]
         c.segment((x, 1.35), (x, 5.75), color="muted", width=0.8, dash="dashed")
@@ -186,7 +187,7 @@ def fluoride(c):
         c.label((pts[1][0], pts[1][1] - 0.35), r"\mathrm{Ca^{2+}}", pos="below", gap=2, size="footnotesize")
         c.text((x, 0.9), STRUT + name)
         c.text((x, 0.45), STRUT + ("beside the plane" if up else "in the plane"), size="footnotesize", color=MARK)
-    c.text((10.3, 6.3), STRUT + "dashed: the middle of the channel", size="footnotesize", color="muted")
+    c.text((9.95, 6.3), STRUT + "dashed: the middle of the channel", size="footnotesize", color="muted")
 
 
 @figure("i1-06-calcium-in-a-cell", size=(FULL, 2.7), kind="mechanism",
@@ -220,8 +221,8 @@ def cell(c):
     c.text((7.0, 1.95), STRUT + "gate, closed", size="footnotesize")
     c.text((10.6, 1.0), STRUT + "gate, open", size="footnotesize")
     c.rounded_rect(0.3, 5.75, 6.15, 6.5, 0.1, fill="white", color="muted", width=0.7)
-    c.label((0.45, 6.12), r"\text{outside: about }\qty{1.2e-3}{mol/L}", pos="right", gap=0, size="footnotesize")
-    c.label((0.45, 0.55), r"\text{inside, at rest: about }\qty{1e-7}{mol/L}", pos="right", gap=0, size="footnotesize")
+    c.label((0.45, 6.12), r"\text{outside: about }1.2\times 10^{-3}\ \text{mol/L}", pos="right", gap=0, size="footnotesize")
+    c.label((0.45, 0.55), r"\text{inside, at rest: about }10^{-7}\ \text{mol/L}", pos="right", gap=0, size="footnotesize")
 
 
 @figure("i1-06-check-bone-formula", size=(NARROW, 1.95), kind="drawing",
@@ -247,7 +248,7 @@ def gaps(c):
     hole(cols[2], 1.2)
     c.text((cols[0], 0.42), STRUT + "mass of one mole of the box", pos="right", gap=0, size="footnotesize")
     hole(cols[2], 0.42)
-    c.label((cols[2] + 1.45, 0.42), r"\unit{g/mol}", pos="right", gap=0, size="footnotesize")
+    c.label((cols[2] + 1.45, 0.42), r"\text{g/mol}", pos="right", gap=0, size="footnotesize")
     c.label((9.1, 3.0), r"\mathrm{Ca} = 40.08", pos="right", gap=0, size="footnotesize")
     c.label((9.1, 2.5), r"\mathrm{PO_4} = 94.97", pos="right", gap=0, size="footnotesize")
     c.label((9.1, 2.0), r"\mathrm{OH} = 17.01", pos="right", gap=0, size="footnotesize")

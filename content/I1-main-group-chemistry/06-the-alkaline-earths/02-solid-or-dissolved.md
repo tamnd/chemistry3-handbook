@@ -48,7 +48,7 @@ Fluoride is the close case. Crystal and water nearly cancel, and the order of th
 Why does the crystal of a sulfate care so little about the metal? Look at @fig:ear-size-match.
 
 ::: figure fig:ear-size-match {fig=i1-06-size-match width=1 interactive=match-the-ions}
-A small anion and a large one beside a small and a large metal ion. With the small anion the distance grows by 30 percent, and with the large one by 20. On the website you change both sizes and watch the two bars.
+A small anion and a large one beside a small and a large metal ion. With the small anion the distance grows by 29 percent, and with the large one by 20. On the website you change both sizes and watch the two bars.
 :::
 
 The pull in a crystal goes with one over the distance, and the distance is the *sum* of two sizes. If the anion is small, the metal ion makes up much of this sum. A larger metal then costs the crystal dearly. If the anion is large, the sum is long anyway, and it hardly matters who sits in the middle. Think of two people who hold hands. Whether the second one has long or short fingers matters little when the first one has arms of two metres.
@@ -100,7 +100,7 @@ The most important reason is in the first two rows. A single charge on one side 
 ::: misconception mis:ear-one-trend (One direction for all salts)
 "Solubility gets less down a group." You find this sentence in many notebooks, and for the sulfates it is right. We looked for a study that counts how often learners use it for every salt, and we found none.
 
-@fig:ear-one-trend sets the sentence beside the measured values. Before you foretell a direction, ask about the anion. Is it large or small?
+@fig:ear-one-trend sets the sentence beside the measured values. Before you foretell a direction, ask about the anion, as in @sec:ear-two-roads. Is it large or small?
 :::
 
 ::: figure fig:ear-one-trend {fig=i1-06-misconception-one-trend width=1}

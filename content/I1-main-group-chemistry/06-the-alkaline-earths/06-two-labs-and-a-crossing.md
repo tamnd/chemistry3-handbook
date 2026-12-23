@@ -53,7 +53,7 @@ You also need two light cups of the same kind, larger than 200 mL, a spoon, kitc
 
 :::
 
-**You see** bubbles on every piece, and a foam that falls together again. Some pieces ride up on their bubbles and sink when these let go.
+**What you see.** Bubbles on every piece, and a foam that falls together again. Some pieces ride up on their bubbles and sink when these let go.
 
 **The particles:** a carbonate ion takes two protons from the acid and becomes water and carbon dioxide. The calcium ion goes into the liquid. The protein stays behind as soft flakes.
 
@@ -100,9 +100,10 @@ You need ten minutes in the evening and ten in the morning.
 ::: safety {ghs=none}
 
 - **An adult** is near when you carry the plate, and picks up the pieces if it breaks.
+- **Wear:** you need no safety glasses for a few drops of water. If somebody at the same table works with something else, put them on.
 - **Nothing is heated and nothing is tasted,** not the drops and not the rings.
-- **Over night** the plate stands with a label "experiment, do not touch", where no child and no pet can reach it.
-- **Afterwards** you rinse the plate with water into the sink. It does not go back to the kitchen. Wash your hands.
+- **Over night:** the plate stands with a label "experiment, do not touch", where no child and no pet can reach it.
+- **Throw away:** rinse the plate with water into the sink. It does not go back to the kitchen. Wash your hands.
 - **If something goes wrong,** for example a cut from a broken plate, call an adult at once, and for a deep cut the emergency number of your country. Write the number here before you start: ______
 
 :::
@@ -142,9 +143,9 @@ You need a pencil, a calculator and paper with squares. The work takes 40 minute
 
 1. Compute $\Delta G$ for the dissolving of each solid: ions minus solid. Do not forget that fluoride counts twice.
 2. Divide each result by −5.708. This is the logarithm of the solubility product to the base ten.
-3. Draw a graph with the four metals on one axis and the logarithm on the other, from −12 to +6. Join the points of each salt with a line.
+3. Draw a graph with the four metals on one axis and the logarithm on the other, from −12 to +6. Join the points of the sulfates with a line, and those of the fluorides with another.
 4. Read between which two metals the lines cross.
-5. A solubility product with one anion and one with two anions do not count the same thing. Compute the moles that dissolve in one litre for the four salts of strontium and barium. For which metal does the fluoride overtake the sulfate now?
+5. A solubility product with one anion and one with two anions do not count the same thing. Compute the moles that dissolve in one litre, for the sulfate and the fluoride of strontium and of barium. For which metal does the fluoride overtake the sulfate now?
 
 :::
 

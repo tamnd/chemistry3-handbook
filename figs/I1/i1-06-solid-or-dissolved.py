@@ -23,8 +23,8 @@ def giants(c):
     c.segment((4.4, top - k * LIQUID), (7.4, top - k * LIQUID), width=1.8)
     step(c, 2.1, top, low, "-2634.7", width=3.2, size="")
     step(c, 5.9, top, top - k * LIQUID, "-2623.2", width=3.2, size="")
-    c.text((2.1, 0.55), STRUT + "in the crystal", size="footnotesize")
-    c.text((5.9, 0.55), STRUT + "in the water", size="footnotesize")
+    c.text((2.1, 0.22), STRUT + "in the crystal", size="footnotesize")
+    c.text((5.9, 0.22), STRUT + "in the water", size="footnotesize")
     x, y, r = 11.2, 3.0, 2.2
     c.circle((4.0, low), 0.42, width=1.0, color=MARK)
     for p, q in (((4.08, low + 0.41), (x - 0.75, y + 2.07)), ((4.08, low - 0.41), (x - 0.75, y - 2.07))):
@@ -70,12 +70,12 @@ def roads(c):
 
 
 @figure("i1-06-size-match", size=(FULL, 2.7), kind="drawing",
-        alt="Four pairs of balls that touch, at one scale. Fluoride with a radius of 133 pm beside magnesium and beside barium: the distance of the centres is 207 and 268 pm, 30 "
+        alt="Four pairs of balls that touch, at one scale. Fluoride with a radius of 133 pm beside magnesium and beside barium: the distance of the centres is 207 and 268 pm, 29 "
             "percent more. Sulfate with 230 pm beside the same two ions: 304 and 365 pm, 20 percent more.")
 def match(c):
     page(c, FULL, 2.7)
     k = 0.0074
-    for x0, an, r, name, more in ((0.4, "F^-", FLUORIDE, "small anion", "30"), (6.5, r"SO_4^{2-}", SULFATE, "large anion", "20")):
+    for x0, an, r, name, more in ((0.4, "F^-", FLUORIDE, "small anion", "29"), (6.5, r"SO_4^{2-}", SULFATE, "large anion", "20")):
         d = [r + RADIUS[m] for m in ("Mg", "Ba")]
         assert round(100 * (d[1] / d[0] - 1)) == int(more)
         for i, m in enumerate(("Mg", "Ba")):
@@ -107,7 +107,7 @@ ROWS = (((r"salts of $\mathrm{Na^+}$ and $\mathrm{K^+}$",), "dissolve", ("one ch
             "crystal wins. Fluorides and hydroxides of group 2: magnesium no, barium better; the crystal wins less and less.")
 def table(c):
     page(c, FULL, 3.0)
-    cols = (0.15, 3.6, 5.95, 11.05)
+    cols = (0.15, 3.4, 5.8, 11.05)
     for x, w in zip(cols, ("salts", "in water", "why", "who wins"), strict=True):
         c.text((x, 7.25), STRUT + w, pos="right", gap=0, color="muted", size="footnotesize")
     for i, (salts, does, why, who) in enumerate(ROWS):

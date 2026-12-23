@@ -41,15 +41,15 @@ def ladders(c):
     words(c, 0.05, y0 + 4.55, ("free ions", r"$\mathrm{M^{2+}(g)}$"))
     words(c, 0.05, y0 - 0.72, ("ions in", "water"))
     for i, s in enumerate(TOP):
-        x = 2.15 + 2.85 * i
+        x = 2.0 + 2.85 * i
         top, foot = y0 + k * TOP[s], y0 + k * FOOT[s]
-        step(c, x + 0.35, y0, top, f"+{TOP[s]:.1f}", pos="right", at=0.3, width=2.3)
-        c.segment((x, top), (x + 1.95, top), width=1.7)
-        step(c, x + 1.6, top, foot, "", width=2.3)
-        c.label((x + 1.6, y0 + 0.62 * (top - y0)), f"-{WAY[s]:.1f}", pos="left", gap=4, color=DOWN, size="footnotesize")
-        c.segment((x + 0.9, foot), (x + 2.15, foot), width=2.6, color=CATION[s])
-        c.label((x + 1.55, foot), f"-{-FOOT[s]:.1f}", pos="below", gap=4, size="footnotesize")
-        c.label((x + 0.95, top), rf"\mathrm{{{s}^{{2+}}}}", pos="above", gap=3)
+        step(c, x + 0.2, y0, top, f"+{TOP[s]:.1f}", pos="right", at=0.3, width=2.3)
+        c.segment((x, top), (x + 2.2, top), width=1.7)
+        step(c, x + 1.95, top, foot, "", width=2.3)
+        c.label((x + 1.95, y0 + 0.62 * (top - y0)), f"-{WAY[s]:.1f}", pos="left", gap=4, color=DOWN, size="footnotesize")
+        c.segment((x + 1.3, foot), (x + 2.55, foot), width=2.6, color=CATION[s])
+        c.label((x + 1.92, foot), f"-{-FOOT[s]:.1f}", pos="below", gap=4, size="footnotesize")
+        c.label((x + 1.1, top), rf"\mathrm{{{s}^{{2+}}}}", pos="above", gap=3)
     c.text((13.3, 0.18), STRUT + "in kJ/mol", pos="left", gap=0, size="footnotesize", color="muted")
     c.text((0.05, 0.18), STRUT + "the three heavy metals end at nearly one height", pos="right", gap=0, size="footnotesize", color=MARK)
 

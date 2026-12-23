@@ -79,7 +79,7 @@ def unit(c):
     n = np.array([b[1] - a[1], a[0] - b[0]]) / math.dist(a, b)
     a2, b2 = np.array(a) + 0.75 * n, np.array(b) + 0.75 * n
     c.arrow(a2, b2, both=True, width=0.9)
-    c.label((a2 + b2) / 2, r"\qty{546}{pm}", pos="below", gap=5)
+    c.label((a2 + b2) / 2, r"\text{546 pm}", pos="below", gap=5)
 
 
 @figure("i1-06-problem-kiln", size=(FULL, 3.0), kind="graph",
@@ -101,8 +101,8 @@ def kiln(c):
 
 
 THINGS = (("kettle crust", r"CaCO_3", ("two charges on both sides:", "the crystal wins")), ("chalk", r"CaCO_3", ("the same salt, and an acid", "makes it fizz")),
-          ("plaster", r"CaSO_4\cdot 2\,H_2O", ("large anion: a little dissolves,", "2 g in a litre")), ("eggshell", r"CaCO_3", ("the same salt, with protein", "that stops cracks")),
-          ("bone", r"Ca_{10}(PO_4)_6(OH)_2", ("three charges on phosphate:", "it lasts at pH 7")), ("limestone cliff", r"CaCO_3", ("gives way in a fire at 900 °C,", "and in acid")))
+          ("plaster", r"CaSO_4\cdot 2\,H_2O", ("large anion: 2 g dissolve", "in a litre")), ("eggshell", r"CaCO_3", ("the same salt, with protein", "that stops cracks")),
+          ("bone", r"Ca_{10}(PO_4)_6(OH)_2", ("phosphate, three charges:", "it lasts at pH 7")), ("limestone cliff", r"CaCO_3", ("gives way at 900 °C,", "and in acid")))
 
 
 @figure("i1-06-summary-earths", size=(FULL, 2.7), kind="drawing",

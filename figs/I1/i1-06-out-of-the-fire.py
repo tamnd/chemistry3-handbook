@@ -51,7 +51,7 @@ def cycle(c):
         elif p[1] > 4:
             c.label(p, w, pos="above", gap=3, size="footnotesize")
         else:
-            c.label(p if p[1] < 1 else q, w, pos="left" if p[1] < 1 else "right", gap=4, size="footnotesize")
+            c.label(p if p[1] < 1 else q, w, pos="left" if p[1] < 1 else "right", gap=4 if p[1] < 1 else 9, size="footnotesize")
     c.text((0.1, 7.05), STRUT + "in kJ/mol", pos="right", gap=0, size="footnotesize", color="muted")
 
 
@@ -76,9 +76,9 @@ def burns(c):
     a = x0 + 3.2
     c.polygon([(a, y0), (a + 1.5, y0), (a + 1.5, y0 + 56 * k), (a, y0 + 56 * k)], fill="#FFFFFF", width=0.9)
     c.polygon([(a, y0 + 56 * k), (a + 1.5, y0 + 56 * k), (a + 1.5, y0 + 100 * k), (a, y0 + 100 * k)], fill=tint(GAS, 0.75), color=GAS, width=0.9, dash="dashed")
-    c.label((x0 + 0.75, y0 + 50 * k), r"\qty{100}{g}", pos="center")
-    c.label((a + 0.75, y0 + 28 * k), r"\qty{56}{g}", pos="center")
-    c.label((a + 0.75, y0 + 78 * k), r"\qty{44}{g}", pos="center")
+    c.label((x0 + 0.75, y0 + 50 * k), r"\text{100 g}", pos="center")
+    c.label((a + 0.75, y0 + 28 * k), r"\text{56 g}", pos="center")
+    c.label((a + 0.75, y0 + 78 * k), r"\text{44 g}", pos="center")
     c.arrow((a + 1.6, y0 + 78 * k), (a + 2.9, y0 + 100 * k), color=GAS, width=2)
     c.label((a + 2.45, y0 + 72 * k), r"\mathrm{CO_2}", pos="center")
     c.text((x0 + 0.75, 0.55), STRUT + "limestone", size="footnotesize")
@@ -99,10 +99,9 @@ def gas_wins(c):
         end = min(1800, 1000 * (HEAT[m][0] + 122) / HEAT[m][1])
         c.segment((X(298), Y(energy(m, 298))), (X(end), Y(energy(m, end))), color=STRONG[m], width=2.3)
         c.circle((X(zero), Y(0)), 0.09, n=24, fill="white", color=STRONG[m], width=1.3)
-        c.label((X(zero), Y(0)), f"{zero:.0f}", pos="above right", gap=4, color=STRONG[m], size="footnotesize")
-        mid = (HEAT[m][0] - 62) * 1000 / HEAT[m][1]
-        c.label((X(mid), Y(62)), rf"\mathrm{{{m}}}", pos="above right", gap=4, color=STRONG[m])
-    words(c, 1.6, Y(-60), ("under zero the gas goes out",), color=MARK)
+        c.label((X(end), Y(max(energy(m, end), -111))), rf"\text{{{m}, {zero:.0f} K}}", pos="right", gap=7, color=STRONG[m], size="footnotesize")
+    words(c, 11.25, Y(-40) + 0.55, ("zero at",), color="muted")
+    words(c, 1.6, Y(-95), ("under zero the gas goes out",), color=MARK)
     words(c, 11.25, 6.6, (r"$\mathrm{MCO_3}$", r"$\to \mathrm{MO + CO_2}$", "", "with 1 bar", "of the gas"), color="muted")
 
 
@@ -214,13 +213,13 @@ def gypsum(see, do, symbols):
         see.path([(2.0, y), (3.6, y + 0.35), (5.2, y + 0.1)], color="light", width=1.2)
     see.polygon([(5.6, 4.3), (8.9, 5.5), (8.0, 7.5), (4.9, 6.2)], fill="#C9D2DB", width=0.9)
     see.segment((6.9, 5.9), (8.4, 4.0), width=4.5, color="#8A5A2B")
-    for y0 in (0.75, 6.2):
+    for y0 in (0.45, 6.2):
         for i in range(4):
             x = 1.45 + 2.35 * i
             up = i % 2
             sulfate(do, x, y0 + (0.5 if up else 1.85), 0.52, 45 if up else 20)
-            ball(do, x, y0 + (1.85 if up else 0.5), 0.56, r"Ca^{2+}", CATION["Ca"], size="scriptsize")
-    for j, y in enumerate((3.75, 5.15)):
+            ball(do, x, y0 + (1.85 if up else 0.5), 0.56, "Ca", CATION["Ca"], size="scriptsize")
+    for j, y in enumerate((3.9, 5.15)):
         for i in range(5):
             water(do, 1.2 + 1.9 * i, y, 0.42, 90 if j else -90)
     symbols.label((5, 7.9), r"\mathrm{CaSO_4\cdot 2\,H_2O}", pos="center")
@@ -243,9 +242,9 @@ def order(c):
         h, s = HEAT[m]
         a, b = max(298, 1000 * (h - 195) / s), min(1800, 1000 * (h + 105) / s)
         c.segment((X(a), Y(energy(m, a))), (X(b), Y(energy(m, b))), width=2, color="accent")
-        t = 1000 * (h + 55) / s
-        c.circle((X(t), Y(-55)), 0.24, n=36, fill="white", width=0.9)
-        c.label((X(t), Y(-55)), str((3, 1, 4, 2)[i]), pos="center", size="footnotesize")
+        t = 1000 * (h - 30) / s
+        c.circle((X(t), Y(30)), 0.24, n=36, fill="white", width=0.9)
+        c.label((X(t), Y(30)), str((3, 1, 4, 2)[i]), pos="center", size="footnotesize")
 
 
 assert all(a < b for a, b in itertools.pairwise(1000 * h / s for h, s in HEAT.values()))
