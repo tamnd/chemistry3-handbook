@@ -1,1 +1,0 @@
-- Fixed: F1, large numbers follow one rule: four digits have no sign (2349), and from 10,000 on a comma stands between the thousands. The words that describe the misfit figure of Chapter 7 now give the numbers of the drawing, and the caption of the five blocks says where its dashed line comes from.
