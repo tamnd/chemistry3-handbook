@@ -132,7 +132,7 @@ Tám lớp trong một chồng. (a) Công thức nghĩ như thế này. (b) Trê
 - **Chồng cao hơn 7 mm.** Các nếp gấp bung lên. Ép lại từng nếp bằng cuốn sách, và đọc chiều cao trong lúc sách còn nằm trên chồng. Khi ấy bề dày của bìa sách không tính vào, vì bạn đọc đến mặt dưới của nó.
 - **Không gấp được lần thứ sáu.** Hãy dừng ở năm lần, 32 lớp trong mỗi hình vuông và 128 lớp trong chồng. Điều đó làm gì với số phần trăm của con đường thứ hai?
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 Các quy tắc an toàn của bài thực hành vẫn áp dụng ở đây.
 

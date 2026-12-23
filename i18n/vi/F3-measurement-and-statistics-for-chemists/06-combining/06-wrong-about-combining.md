@@ -27,7 +27,7 @@ Tỉ số của hai thể tích, mỗi thể tích có một vạch tốt đến
 ::: misconception mis:prp-three-readings (Ba số đọc là ba điều chưa chắc riêng rẽ)
 *"Tôi đã đo chiều dài, chiều rộng và chiều cao, vậy tôi có ba độ không đảm bảo độc lập."*
 
-Bạn có ba số đọc và một cái thước. Những gì mắt bạn làm thì mỗi lần một mới, và phần ấy riêng rẽ. Nếu thước dài hơn đúng ra nửa phần trăm thì cả ba số đều ngắn đi nửa phần trăm, và thể tích sai 1,5 phần trăm (@sec:prp-one-cell). Hãy đếm nguyên nhân, đừng đếm số đọc.
+Bạn có ba số đọc và một cái thước. Những gì mắt bạn làm thì mỗi lần một mới, và phần ấy riêng rẽ. Nếu thước dài hơn mức đúng nửa phần trăm thì cả ba số đều ngắn đi nửa phần trăm, và thể tích sai 1,5 phần trăm (@sec:prp-one-cell). Hãy đếm nguyên nhân, đừng đếm số đọc.
 :::
 
 ::: misconception mis:prp-add-all (Cho an toàn thì cộng hết các phần trăm)

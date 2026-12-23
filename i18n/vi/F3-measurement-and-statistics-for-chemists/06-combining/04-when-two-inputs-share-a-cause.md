@@ -112,6 +112,6 @@ Vậy có một bảng số tốt vẫn chưa đủ. Bạn còn phải biết c�
 ::: check chk:when-two-inputs-share-a-cause
 1. Bạn đặt mười quả cân 10 g lên một cái cân. Mỗi quả đúng đến 1 mg. Độ không đảm bảo của 100 g là bao nhiêu nếu mười sai số riêng rẽ? Còn nếu cả mười quả được so với một quả cân chuẩn mà chính nó có độ không đảm bảo 1 mg?
 2. Một thể tích là hiệu của hai số đọc trên cùng một buret. Buret được làm đầy một lần, và mọi vạch của nó đều thấp hơn 0,02 mL. Điều đó làm gì với thể tích?
-3. Bạn tìm khối lượng riêng bằng một cái thước: chiều dài, chiều rộng và chiều cao của một khối. Thước dài hơn đúng ra 0,5 phần trăm. Thể tích lệch bao xa?
+3. Bạn tìm khối lượng riêng bằng một cái thước: chiều dài, chiều rộng và chiều cao của một khối. Thước dài hơn mức đúng 0,5 phần trăm. Thể tích lệch bao xa?
 4. Vì sao đám mây các cặp của Rayleigh không nói được các lần cân chung nguyên nhân *nào*?
 :::

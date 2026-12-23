@@ -30,11 +30,11 @@ Làm sao cho một con số vào một nguyên nhân chỉ chung *một phần*?
 
 Chương 7 viết kết quả ra cho người đọc, và nói điều gì đứng sau dấu ±. Trong Chương 8, hai kết quả gặp nhau, và bạn dùng hiệu cùng độ không đảm bảo của nó để quyết định chúng có khác nhau không. Chương 9 vẽ một đường thẳng qua các điểm, và ở đó độ dốc cùng điểm đầu của đường thẳng có chung mọi số đọc. Trong Chương 12, các nguyên tử trong một bảng trở lại, và trong Chương 13 là một hằng số nổi tiếng phụ thuộc vào luỹ thừa bậc ba của một đường kính.
 
-## Sách khác
+## Những cuốn sách khác
 
 Tài liệu hướng dẫn về độ không đảm bảo có quy tắc tổng quát trong điều 5, và cũng điều ấy có trường hợp chung nguyên nhân [@jcgm2008]. Tài liệu hướng dẫn cho nhà hoá học trình bày bảng tính từng bước trong phụ lục E.2 [@ellison2012]. Tài liệu hướng dẫn đơn giản của NIST có nhiều ví dụ ngắn, mỗi ví dụ kèm một đám đông, và phân tử carbon dioxide là một trong số đó [@possolo2015].
 
-## Để cùng nhau bàn
+## Cùng trao đổi
 
 1. Một báo cáo cho trung bình của mười kết quả từ mười phòng thí nghiệm, và cả mười đã mua cùng một mẫu chuẩn. Có bao nhiêu nguyên nhân riêng rẽ?
 2. Các tác giả năm 1944 làm một dấu ± lớn lên vì họ thấy nó có vẻ quá nhỏ. Như thế có trung thực không? Họ phải viết ra điều gì?

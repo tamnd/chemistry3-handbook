@@ -76,12 +76,12 @@ Trong một ngày có bao nhiêu lít không khí vào ra cơ thể bạn? Hãy 
 Một phân tử có $n$ nguyên tử của một nguyên tố, và tất cả đến từ cùng một lô. Hãy chứng tỏ rằng độ không đảm bảo của phân tử khối lớn gấp $\sqrt{n}$ lần con số của người coi các nguyên tử là riêng rẽ. Tính cả hai con số cho phân tử $\ce{C60}$, với $u = 0{,}00058$ cho một carbon (@lab:prp-one-molecule).
 :::
 
-## Việc của một buổi tối
+## Cho một buổi tối dài
 
 ::: exercise exr:prp-second-temperature {level=3 kind=context}
 Năng lượng $E_\mathrm{a}$ của một phản ứng tìm được từ hai tốc độ, $k_1$ ở nhiệt độ $T_1$ và $k_2$ ở $T_2$:
 $$ E_\mathrm{a} = \frac{R\,\ln(k_2/k_1)}{1/T_1 - 1/T_2}. $$ {#eq:prp-two-rates}
-Mỗi tốc độ tốt đến 5 phần trăm. Tốc độ thứ nhất đo ở 25 °C, và năng lượng thật là 50 kJ/mol. Bạn tìm được nó tốt đến đâu nếu nhiệt độ thứ hai là 35 °C, và tốt đến đâu nếu là 65 °C? Hãy nhìn @fig:prp-problem-second-temperature trước rồi đoán. Sau đó cho cả nhiệt kế cũng sai. Chuyện gì xảy ra nếu cả hai nhiệt độ đều cao quá 1 K, và nếu chỉ nhiệt độ thứ hai cao quá 0,5 K?
+Mỗi tốc độ tốt đến 5 phần trăm. Tốc độ thứ nhất đo ở 25 °C, và năng lượng thật là 50 kJ/mol. Bạn tìm được nó tốt đến đâu nếu nhiệt độ thứ hai là 35 °C, và tốt đến đâu nếu là 65 °C? Hãy nhìn @fig:prp-problem-second-temperature trước rồi đoán. Sau đó cho cả nhiệt kế cũng sai. Chuyện gì xảy ra nếu cả hai nhiệt độ đều cao hơn thật 1 K, và nếu chỉ nhiệt độ thứ hai cao hơn thật 0,5 K?
 :::
 
 ::: figure fig:prp-problem-second-temperature {fig=f3-06-problem-second-temperature width=0.95}

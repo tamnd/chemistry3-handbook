@@ -76,7 +76,7 @@ Mười nghìn chai carbon dioxide mô phỏng, mỗi chai một oxygen. Các đ
 
 Điều này có ý nghĩa gì cho công việc của bạn? Với carbon dioxide thì hoàn toàn không. Không cái cân nào trong cuốn sách này thấy được 0,0016 phần trăm. Với chì thì khác, vì nguyên tử khối của chì phụ thuộc vào mỏ khai thác (@sec:awt-lead). Một phòng thí nghiệm cân chì oxide đến 0,01 phần trăm thì biết số gam rất rõ, còn số mol thì kém rõ hơn 23 lần. Dòng lớn nhất trong bảng thành phần của họ nằm ở bảng tuần hoàn. Muốn làm nó nhỏ đi, chỉ có cách đo các đồng vị của chì trong cái chai ấy.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Hãy lấy glucose, $\ce{C6H12O6}$. Chỗ khác nhau giữa "24 nguyên tử" và "ba nguyên nhân" lớn hơn hay nhỏ hơn so với carbon dioxide? Hãy nói ra trước khi tính.
 - Đường của bạn làm từ mía, và bạn biết điều đó. Khoảng cho carbon có còn là khoảng đúng không? Bạn sẽ tìm gì trong một bài báo?

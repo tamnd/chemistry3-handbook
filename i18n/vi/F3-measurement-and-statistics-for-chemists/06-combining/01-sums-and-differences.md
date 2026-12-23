@@ -82,7 +82,7 @@ Khi $y$ bằng nửa $x$, hiệu tốt đến 0,2 phần trăm. Ở 90 phần tr
 
 ## Cái giá của viên kim cương {#sec:prp-diamond}
 
-Người làm hoá học gặp chuyện này hoài, vì nhiệt của các phản ứng phần lớn được tìm ra như những hiệu. Đây là ví dụ nổi tiếng nhất. Kim cương và than chì đều là carbon. Trong kim cương có nhiều năng lượng hơn bao nhiêu?
+Người làm hoá học gặp chuyện này hết lần này đến lần khác, vì nhiệt của các phản ứng phần lớn được tìm ra như những hiệu. Đây là ví dụ nổi tiếng nhất. Kim cương và than chì đều là carbon. Trong kim cương có nhiều năng lượng hơn bao nhiêu?
 
 Trong nhiệt lượng kế, than chì không biến thành kim cương, nên không ai đo thẳng được lượng nhiệt này. Nhưng cả hai đều cháy. Vì thế các nhà hoá học ở một phòng thí nghiệm quốc gia đốt lần lượt từng thứ trong một bình thép kín rồi đo nhiệt toả ra. Cả hai cho cùng một khí, $\ce{CO2}$. Nếu lúc đầu kim cương có nhiều năng lượng hơn thì nó phải toả nhiều nhiệt hơn (@fig:prp-diamond-levels).
 

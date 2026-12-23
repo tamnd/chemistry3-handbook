@@ -23,7 +23,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:any-formula-by-one-step
-1. $10{,}1^2 = 102{,}01$, nên bước dời là 2,01, tức 2,0 phần trăm. Quy tắc luỹ thừa cho 2 nhân 1 phần trăm.
+1. $10{,}1^2 = 102{,}01$, nên bước là 2,01, tức 2,0 phần trăm. Quy tắc luỹ thừa cho 2 nhân 1 phần trăm.
 2. Chúng tốt như nhau. Một bước 0,02 của pH luôn là hệ số $10^{0{,}02} = 1{,}047$, dù bạn đứng ở đâu.
 3. Sáu lần: một lần cho kết quả, và một lần cho mỗi đại lượng đầu vào.
 4. Kết quả không phụ thuộc vào đại lượng này ở chỗ bạn đang đứng. Có thể nó tự triệt tiêu, hoặc đường cong nằm ngang ở đây. Điều đó không nói rằng ta biết rõ đại lượng ấy.
@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:when-two-inputs-share-a-cause
 1. Với các sai số riêng rẽ thì là $\sqrt{10} \times 1 = 3{,}2$ mg. Với một quả cân chuẩn đứng sau tất cả thì là $10 \times 1 = 10$ mg.
-2. Không có gì. Cả hai số đọc đều thấp quá 0,02 mL, và hiệu thì đúng.
+2. Không có gì. Cả hai số đọc đều thấp hơn đúng ra 0,02 mL, và hiệu thì đúng.
 3. Thể tích sai $3 \times 0{,}5 = 1{,}5$ phần trăm. Cái thước quá dài, nên ba con số của bạn quá nhỏ, và thể tích cũng thế.
 4. Đám mây chỉ cho thấy hai con số đã đi cùng nhau. Mỡ ở khoá có thể gây ra điều này, và một cái cân bị trôi cũng vậy. Muốn biết là cái nào, bạn phải cố ý thay đổi một trong hai.
 :::
@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:wrong-ideas-about-combining
 1. Nếu bạn cần chính thể tích này thì cách đó tốt hơn, vì ba sai số riêng rẽ có thể bù nhau một phần. Nếu bạn muốn so nhiều khối với nhau thì một cái thước tốt hơn, vì sai số của nó biến mất khỏi tỉ số.
 2. Tỉ số của nước muối và nước trong cùng một cái ca (@sec:bud-cancel): vạch tự triệt tiêu. Khối lượng riêng của nước trong ca (@ex:prp-order): khối lượng và thể tích đến từ hai dụng cụ, và không có gì triệt tiêu.
-3. Khi một nguyên nhân đẩy mọi số hạng về cùng một phía. Mười khối lượng cân theo một quả cân chuẩn bị sai là một trường hợp như thế.
+3. Khi một nguyên nhân đẩy mọi số hạng về cùng một phía. Mười quả cân được so với cùng một quả cân chuẩn sai là một trường hợp như thế.
 :::
 
 ## Những bước đầu tiên
@@ -88,7 +88,7 @@ $V = \frac{\pi}{4} d^2 h = 314$ mm³. Đường kính có 1 phần trăm và tí
 :::
 
 ::: solution exr:prp-read-the-pieces
-Các bình phương là 0,0144; 0,1225; 0,0016 và 0,0004, cộng lại là 0,1389. Căn là 0,37 mmol/L. Hình vuông của B chiếm bảy phần tám toàn bộ diện tích. Khi B là 0,175, tổng là 0,22 mmol/L. Phòng thí nghiệm kia đã dịch A xuống chứ không dịch lên. Bước dời đổi dấu và giữ nguyên độ lớn, và bình phương vẫn như cũ.
+Các bình phương là 0,0144; 0,1225; 0,0016 và 0,0004, cộng lại là 0,1389. Căn là 0,37 mmol/L. Hình vuông của B chiếm bảy phần tám toàn bộ diện tích. Khi B là 0,175, tổng là 0,22 mmol/L. Phòng thí nghiệm kia đã dịch A xuống chứ không dịch lên. Bước đổi dấu và giữ nguyên độ lớn, và bình phương vẫn như cũ.
 :::
 
 ## Hai ý cùng một lúc
@@ -98,9 +98,9 @@ Trung bình là $2{,}29887 \pm 0{,}00020$ g, và phần của argon là $1{,}15 
 :::
 
 ::: solution exr:prp-argon-four
-Bốn lần nạp có trung bình 2,29887 g và phân tán 0,00039 g, nên $u = 0{,}00039/\sqrt{4} = 0{,}00020$ g. Theo @eq:prp-argon, $X = (2{,}31017/2{,}29887 - 1) \times 2{,}347 = 1{,}15$ phần trăm. Bước dời cho khối lượng thứ hai là 0,020 và cho khối lượng thứ nhất là 0,004, gộp lại là 0,020 phần trăm. Giá trị ngày nay, 1,18, cách đó 1,4 độ không đảm bảo đo chuẩn.
+Bốn lần nạp có trung bình 2,29887 g và phân tán 0,00039 g, nên $u = 0{,}00039/\sqrt{4} = 0{,}00020$ g. Theo @eq:prp-argon, $X = (2{,}31017/2{,}29887 - 1) \times 2{,}347 = 1{,}15$ phần trăm. Bước cho khối lượng thứ hai là 0,020 và cho khối lượng thứ nhất là 0,004, gộp lại là 0,020 phần trăm. Giá trị ngày nay, 1,18, cách đó 1,4 độ không đảm bảo đo chuẩn.
 
-Làm thế có đúng không? Bạn biết câu trả lời, 1,18, và một lựa chọn đưa bạn đến gần câu trả lời đã biết là một lựa chọn tồi. Nhưng có một lí do mà bạn thấy được không cần đến câu trả lời ấy. Bốn lần nạp từ nitrogen monoxide phân tán 1,8 mg, gần gấp năm lần các lần khác, và hai trong số đó nặng quá khoảng 3 mg. Có thứ gì đó lẫn trong khí này ở vài lần nạp mà không có ở những lần khác. Một báo cáo cẩn thận cho cả hai con số, và nói vì sao bốn lần ấy để ra ngoài.
+Làm thế có đúng không? Bạn biết câu trả lời, 1,18, và một lựa chọn đưa bạn đến gần câu trả lời đã biết là một lựa chọn tồi. Nhưng có một lí do mà bạn thấy được không cần đến câu trả lời ấy. Bốn lần nạp từ nitrogen monoxide phân tán 1,8 mg, gần gấp năm lần các lần khác, và hai trong số đó nặng hơn khoảng 3 mg. Có thứ gì đó lẫn trong khí này ở vài lần nạp mà không có ở những lần khác. Một báo cáo cẩn thận cho cả hai con số, và nói vì sao bốn lần ấy để ra ngoài.
 :::
 
 ::: answer exr:prp-water-in-a-crystal
@@ -138,7 +138,7 @@ Hai số đọc ở giữa đã biến mất. Nếu $r_1$ cao quá thì thể t�
 :::
 
 ::: solution exr:prp-light-that-comes-through
-Với $T = 0{,}90$, $A$ là 0,0458, và bước dời là 0,0024 về cả hai phía: 5,3 phần trăm. Với $T = 0{,}37$, $A$ là 0,432 và bước dời là 0,0059: 1,4 phần trăm. Với $T = 0{,}02$, $A$ là 1,70. Một bước là 0,125 và bước kia là 0,097. Chúng khác nhau hơn một phần năm một chút, nên cách viết trung thực là 1,70, nằm giữa 1,60 và 1,82. Để so sánh, ta lấy một nửa khoảng cách giữa hai đầu, 0,111: 6,5 phần trăm. Khi gần như toàn bộ ánh sáng đi ra, $A$ nhỏ đến nỗi bước dời thành ra lớn so với nó. Khi hầu như không có ánh sáng đi ra thì chính bước dời lớn. Ở giữa là một thung lũng rộng. Hãy pha dung dịch loãng đi, chẳng hạn bốn lần, để hơn một phần ba ánh sáng đi qua. Hệ số 4 đưa thêm một dòng của riêng nó vào bảng thành phần, nhưng một pipet và một bình định mức tốt hơn 6 phần trăm rất nhiều.
+Với $T = 0{,}90$, $A$ là 0,0458, và bước là 0,0024 về cả hai phía: 5,3 phần trăm. Với $T = 0{,}37$, $A$ là 0,432 và bước là 0,0059: 1,4 phần trăm. Với $T = 0{,}02$, $A$ là 1,70. Một bước là 0,125 và bước kia là 0,097. Chúng khác nhau hơn một phần năm một chút, nên cách viết trung thực là 1,70, nằm giữa 1,60 và 1,82. Để so sánh, ta lấy một nửa khoảng cách giữa hai đầu, 0,111: 6,5 phần trăm. Khi gần như toàn bộ ánh sáng đi ra, $A$ nhỏ đến nỗi bước thành ra lớn so với nó. Khi hầu như không có ánh sáng đi ra thì chính bước lớn. Ở giữa là một thung lũng rộng. Hãy pha dung dịch loãng đi, chẳng hạn bốn lần, để hơn một phần ba ánh sáng đi qua. Hệ số 4 đưa thêm một dòng của riêng nó vào bảng thành phần, nhưng một pipet và một bình định mức tốt hơn 6 phần trăm rất nhiều.
 :::
 
 ::: answer exr:prp-which-gas
@@ -165,16 +165,16 @@ Chúng tôi đoán $15 \pm 3$ nhịp thở trong một phút và $0{,}5 \pm 0{,}
 Gọi độ không đảm bảo của một nguyên tử là $u$. Nếu mọi nguyên tử đến từ một lô thì phân tử khối là $n$ lần một con số chưa biết, và độ không đảm bảo của nó là $n\,u$. Nếu các nguyên tử riêng rẽ thì $n$ bình phương cộng lại, và độ không đảm bảo sẽ là $\sqrt{n}\,u$. Tỉ số là $n/\sqrt{n} = \sqrt{n}$. Với $\ce{C60}$, phân tử khối là 720,636. Một lô cho $60 \times 0{,}00058 = 0{,}035$, và các nguyên tử riêng rẽ cho $7{,}75 \times 0{,}00058 = 0{,}0045$. Vậy phân tử càng lớn thì càng cần đặt câu hỏi ấy.
 :::
 
-## Việc của một buổi tối
+## Cho một buổi tối dài
 
 ::: answer exr:prp-second-temperature
 Với 35 °C bạn được $50 \pm 5{,}4$ kJ/mol, và với 65 °C được $50 \pm 1{,}5$ kJ/mol. Hãy dịch $k_2$ đi 5 phần trăm. Khi đó $\ln(k_2/k_1)$ dời 0,05, dù các tốc độ là bao nhiêu. Hai tốc độ gộp lại cho $\sqrt{2} \times 0{,}05 = 0{,}071$. Số này nhân với $R$ rồi chia cho $1/T_1 - 1/T_2$, tức $\qty{1.09e-4}{K^{-1}}$ với 35 °C và $\qty{3.97e-4}{K^{-1}}$ với 65 °C. Vậy khoảng cách lớn gấp bốn làm năng lượng tốt hơn gần bốn lần, với cùng một đồng hồ. Ở 65 °C phản ứng chạy nhanh hơn 11 lần chứ không phải 1,9 lần.
 
-Nếu nhiệt kế cao quá 1 K ở cả hai đầu thì năng lượng chỉ lệch 0,3 kJ/mol, vì *hiệu* của hai nhiệt độ vẫn đúng. Nếu chỉ nhiệt độ thứ hai cao quá 0,5 K thì năng lượng ra thấp hơn 2,3 kJ/mol với 35 °C, và 0,5 kJ/mol với 65 °C. Vậy hãy dùng một nhiệt kế cho cả hai, và chọn hai nhiệt độ cách xa nhau đến mức phản ứng cho phép. Cách xa cũng có giá của nó: ở 65 °C một phản ứng khác có thể lấn át, và không dấu ± nào cho thấy điều đó.
+Nếu nhiệt kế cao hơn thật 1 K ở cả hai đầu thì năng lượng chỉ lệch 0,3 kJ/mol, vì *hiệu* của hai nhiệt độ vẫn đúng. Nếu chỉ nhiệt độ thứ hai cao hơn thật 0,5 K thì năng lượng ra thấp hơn 2,3 kJ/mol với 35 °C, và 0,5 kJ/mol với 65 °C. Vậy hãy dùng một nhiệt kế cho cả hai, và chọn hai nhiệt độ cách xa nhau đến mức phản ứng cho phép. Cách xa cũng có giá của nó: ở 65 °C một phản ứng khác có thể lấn át, và không dấu ± nào cho thấy điều đó.
 :::
 
 ::: hint exr:prp-second-temperature
-Hãy tính bước dời cho một tốc độ. Bạn chỉ cần biết $\ln k$ thay đổi bao nhiêu khi $k$ lớn hơn 5 phần trăm. Với nhiệt kế, hãy đặt các nhiệt độ sai vào công thức, nhưng giữ các tốc độ thật.
+Hãy tính bước cho một tốc độ. Bạn chỉ cần biết $\ln k$ thay đổi bao nhiêu khi $k$ lớn hơn 5 phần trăm. Với nhiệt kế, hãy đặt các nhiệt độ sai vào công thức, nhưng giữ các tốc độ thật.
 :::
 
 ::: answer exr:prp-twenty-fillings
