@@ -8,3 +8,5 @@ year: 2012
 url: https://www.eurachem.org/index.php/publications/guides/quam
 open: true
 note: "Called QUAM. How a chemical laboratory writes a budget, with worked examples. Example A1 is a solution of cadmium, from metal on a balance to a flask of 100 mL."
+uses:
+  A1/13: "The cause and effect diagram, one common bone for all that changes from run to run, and the third below which a source need not be studied in detail (7.2.2, Appendix D, Examples A2 and A3)."
