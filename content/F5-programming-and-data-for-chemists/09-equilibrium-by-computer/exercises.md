@@ -143,13 +143,13 @@ The six numbers of the label, as millimoles of charge in each litre. Invented.
 :::
 
 ::: exercise exr:eqc-lemon-with-soda {level=3 kind=computation}
-Lemon juice is sour because of citric acid, $\ce{H3Cit}$. It can give away three $\ce{H+}$. Baking soda takes them: each $\ce{HCO3-}$ takes one and leaves as $\ce{CO2}$ and water, and its $\ce{Na+}$ stays. The stones are $\ce{H+}$ and $\ce{Cit^{3-}}$. The $\mathrm{p}K_\mathrm{a}$ of citric acid are 2.96, 4.38 and 5.68.
+Lemon juice is sour because of citric acid, $\mathrm{H_3Cit}$. It can give away three $\ce{H+}$. Baking soda takes them: each $\ce{HCO3-}$ takes one and leaves as $\ce{CO2}$ and water, and its $\ce{Na+}$ stays. The stones are $\ce{H+}$ and $\mathrm{Cit^{3-}}$. The $\mathrm{p}K_\mathrm{a}$ of citric acid are 2.96, 4.38 and 5.68.
 
 ::: figure fig:eqc-problem-lemon {fig=f5-09-problem-lemon width=0.95}
 The citric acid without soda, and with one, two and three sodium for each acid. How are the four forms shared out in each glass?
 :::
 
-(a) Write the rows of $\ce{HCit^{2-}}$, $\ce{H2Cit-}$ and $\ce{H3Cit}$, with their constants.
+(a) Write the rows of $\mathrm{HCit^{2-}}$, $\mathrm{H_2Cit^-}$ and $\mathrm{H_3Cit}$, with their constants.
 
 (b) The acid is 0.25 mol/L. What are the totals before any soda, and with one sodium for each acid?
 

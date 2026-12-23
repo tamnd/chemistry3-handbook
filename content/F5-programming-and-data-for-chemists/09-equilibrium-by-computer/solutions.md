@@ -198,19 +198,19 @@ Divide each mass by the mass of one mole, and multiply by the size of the charge
 :::
 
 ::: hint exr:eqc-lemon-with-soda
-Add the constants up from the last $\ce{H+}$ to the first, as in @ex:eqc-two-steps. With two sodium for each acid nearly everything is $\ce{HCit^{2-}}$. Which rule did @ex:eqc-phosphate use for such an ion in the middle?
+Add the constants up from the last $\ce{H+}$ to the first, as in @ex:eqc-two-steps. With two sodium for each acid nearly everything is $\mathrm{HCit^{2-}}$. Which rule did @ex:eqc-phosphate use for such an ion in the middle?
 :::
 
 ::: answer exr:eqc-lemon-with-soda
-(a) $\lg K$: 5.68, 10.06 and 13.02. (b) $\ce{H+}$ 0.75 and $\ce{Cit^{3-}}$ 0.25 mol/L; then $\ce{H+}$ 0.50. (c) $(4.38 + 5.68)/2 = 5.03$. (d) $\ce{H3Cit}$, $\ce{H2Cit-}$, $\ce{HCit^{2-}}$, $\ce{Cit^{3-}}$. (e) The last $\ce{H+}$ is used up.
+(a) $\lg K$: 5.68, 10.06 and 13.02. (b) $\ce{H+}$ 0.75 and $\mathrm{Cit^{3-}}$ 0.25 mol/L; then $\ce{H+}$ 0.50. (c) $(4.38 + 5.68)/2 = 5.03$. (d) $\mathrm{H_3Cit}$, $\mathrm{H_2Cit^-}$, $\mathrm{HCit^{2-}}$, $\mathrm{Cit^{3-}}$. (e) The last $\ce{H+}$ is used up.
 :::
 
 :::: solution exr:eqc-lemon-with-soda
-(a) The rows have one, two and three $\ce{H+}$ and one $\ce{Cit^{3-}}$ each. The constants are 5.68, then $5.68 + 4.38 = 10.06$, then $10.06 + 2.96 = 13.02$.
+(a) The rows have one, two and three $\ce{H+}$ and one $\mathrm{Cit^{3-}}$ each. The constants are 5.68, then $5.68 + 4.38 = 10.06$, then $10.06 + 2.96 = 13.02$.
 
-(b) Each $\ce{H3Cit}$ brings three $\ce{H+}$: $3 \times 0.25 = 0.75$. Each sodium came with an $\ce{HCO3-}$ that took one $\ce{H+}$ away with it, and $0.75 - 0.25 = 0.50$.
+(b) Each $\mathrm{H_3Cit}$ brings three $\ce{H+}$: $3 \times 0.25 = 0.75$. Each sodium came with an $\ce{HCO3-}$ that took one $\ce{H+}$ away with it, and $0.75 - 0.25 = 0.50$.
 
-(c) With two sodium the $\ce{HCit^{2-}}$ is in the middle. It can give an $\ce{H+}$ or take one, and the pH is near the middle of the two constants on its sides.
+(c) With two sodium the $\mathrm{HCit^{2-}}$ is in the middle. It can give an $\ce{H+}$ or take one, and the pH is near the middle of the two constants on its sides.
 
 (d) The figure has the shares.
 
@@ -218,7 +218,7 @@ Add the constants up from the last $\ce{H+}$ to the first, as in @ex:eqc-two-ste
 The four forms of citric acid in the four glasses. The forms that lie next to each other are always there together. Computed.
 :::
 
-(e) At 2.5 sodium half of the last $\ce{H+}$ is still there. $\ce{HCit^{2-}}$ and $\ce{Cit^{3-}}$ are equal, and they hold the pH at 5.7. At 3.0 no $\ce{H+}$ is left to give. The little $\ce{Cit^{3-}}$ that takes an $\ce{H+}$ from the water makes the pH 9.5. It is the same fall, turned round, as at the end of @fig:eqc-drip.
+(e) At 2.5 sodium half of the last $\ce{H+}$ is still there. $\mathrm{HCit^{2-}}$ and $\mathrm{Cit^{3-}}$ are equal, and they hold the pH at 5.7. At 3.0 no $\ce{H+}$ is left to give. The little $\mathrm{Cit^{3-}}$ that takes an $\ce{H+}$ from the water makes the pH 9.5. It is the same fall, turned round, as at the end of @fig:eqc-drip.
 ::::
 
 ::: hint exr:eqc-why-one-power
