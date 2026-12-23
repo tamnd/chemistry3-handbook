@@ -17,7 +17,7 @@ FDA nêu đích danh ý nghĩ này trên trang của họ và nói rằng nó kh
 ::: misconception mis:sun-double-number (Con số gấp đôi, tốt gấp đôi)
 Nếu 30 chặn 97 phần trăm thì 60 chặn bao nhiêu? Có người nói gấp đôi, và thế thì là 194 phần trăm. Có người khác nói chẳng khác gì, vì 97 và 98 phần trăm gần như nhau.
 
-Mỗi bên đúng một nửa. Lớp màng 60 cho ít ánh sáng đi qua hơn hai lần, 1,7 phần trong 100 chứ không phải 3,3. Nhưng điều này đúng với cùng một lớp màng bôi tốt, mà lớp màng chính là điểm yếu. Nửa lượng kem 60, theo quy tắc căn, có con số 7,7. Đủ lượng của loại kem 15 còn hơn thế. Vậy lượng kem trước, con số sau (@sec:sun-through, @sec:sun-half-as-much).
+Mỗi bên đúng một nửa. Lớp màng 60 chỉ cho một nửa lượng ánh sáng ấy đi qua, 1,7 phần trong 100 chứ không phải 3,3. Nhưng điều này đúng với cùng một lớp màng bôi tốt, mà lớp màng chính là điểm yếu. Nửa lượng kem 60, theo quy tắc căn, có con số 7,7. Đủ lượng của loại kem 15 còn hơn thế. Vậy lượng kem trước, con số sau (@sec:sun-through, @sec:sun-half-as-much).
 :::
 
 ::: misconception mis:sun-mirrors (Kem khoáng là những tấm gương)
