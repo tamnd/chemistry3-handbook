@@ -179,7 +179,7 @@ If the relative uncertainty is $r$, then $u(\overline{m}) = r\,\overline{m}$. Pu
 $$ u(x_2) = r\,\frac{\overline{m}}{m_2 - m_1}. $$
 For lithium the fraction is $6.94/1.001 = 6.9$, and for thallium it is $204.38/2.002 = 102$. With $r = 0.001$ the shares are known to 0.007 and to 0.10. The second is nearly worthless: the share of the heavy thallium could be 0.6 or 0.8. In the figure the slopes tell the same story. A thousandth of a large number is wide on an axis that shows only two units.
 
-For $u(x_2) = 0.01$ you need $r = 0.01/102 = 0.0001$. The chemists of the lead story printed three decimals of 207, so they trusted their weighings even further than that. So the fraction $\overline{m}/(m_2 - m_1)$ says how much worse the share is than the weighing. For isotopes one unit apart it is the mass number itself.
+For $u(x_2) = 0.01$ you need $r = 0.01/102 = 0.0001$. Most values of the lead story have two or three decimals, so these chemists trusted their weighings even further than that. So the fraction $\overline{m}/(m_2 - m_1)$ says how much worse the share is than the weighing. For isotopes one unit apart it is the mass number itself.
 :::
 
 ::: answer exr:awt-seller-of-lithium

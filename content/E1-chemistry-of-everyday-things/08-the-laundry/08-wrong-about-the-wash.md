@@ -31,5 +31,5 @@ No. An enzyme is one molecule, a protein. It does not eat, does not grow and has
 ::: misconception mis:lau-always-hot (Hot is not always better)
 A stain does not come out at 40 °C. Does a wash at 90 °C help?
 
-It depends on the stain. Hot water melts hard fat and makes peroxide fast. But it also sets the protein of blood in the fibre, and it stops the enzymes (@sec:lau-warm-not-hot). It takes about five times the energy of a wash at 30 °C, counted for the water. There is one thing that a cool wash without a bleach does not do, and that is to bring down the number of living bacteria (@sec:lau-warmth-costs).
+It depends on the stain. Hot water melts hard fat and makes peroxide fast. But it also sets the protein of blood in the fibre, and it stops the enzymes (@sec:lau-warm-not-hot). It takes about five times the energy of a wash at 30 °C, counted for the water. There is one thing that you cannot expect of a cool wash without a bleach, and that is to bring down the number of living bacteria (@sec:lau-warmth-costs).
 :::

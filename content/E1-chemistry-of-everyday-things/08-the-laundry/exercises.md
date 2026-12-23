@@ -33,7 +33,7 @@ A household washes four times a week. The machine heats 10 L from 15 °C each ti
 ## Two ideas at once
 
 ::: exercise exr:lau-two-towns {level=2 kind=data}
-@fig:lau-exr-towns shows the dose for one wash in two towns. The people of each town do 20 000 washes in a week. How much powder does each town use in a week? How much of it is there for the water and not for the dirt? The second town thinks about a plant that softens its water for everybody. How many tonnes of powder would that save in a year of 52 weeks?
+@fig:lau-exr-towns shows the dose for one wash in two towns. The people of each town do 20,000 washes in a week. How much powder does each town use in a week? How much of it is there for the water and not for the dirt? The second town thinks about a plant that softens its water for everybody. How many tonnes of powder would that save in a year of 52 weeks?
 :::
 
 ::: figure fig:lau-exr-towns {fig=e1-08-prob-two-waters width=1}
@@ -65,13 +65,13 @@ A softener comes into the drum with the last rinse. Tell what would happen to 10
 :::
 
 ::: exercise exr:lau-water-of-a-town {level=2 kind=estimation}
-How much water does a town of 50 000 people use for its laundry in a day? Say what you assume for the people in one household, for the washes in a week, and for the water of a whole wash with its rinses. Give the answer in cubic metres, and in litres for each person.
+How much water does a town of 50,000 people use for its laundry in a day? Say what you assume for the people in one household, for the washes in a week, and for the water of a whole wash with its rinses. Give the answer in cubic metres, and in litres for each person.
 :::
 
 ## An evening each
 
 ::: exercise exr:lau-own-mass {level=3 kind=derivation}
-Show that one gram of an enzyme can cut up more than its own mass of protein. The enzyme has a molar mass $M$. It cuts the stain into pieces with a molar mass $m$, and each cut sets one such piece free. How many cuts must each molecule make before the pieces weigh as much as the enzyme? Put in $M = 27\,000$ and $m = 1100$ g/mol. How long does this take at one cut per second?
+Show that one gram of an enzyme can cut up more than its own mass of protein. The enzyme has a molar mass $M$. It cuts the stain into pieces with a molar mass $m$, and each cut sets one such piece free. How many cuts must each molecule make before the pieces weigh as much as the enzyme? Put in $M = 27{,}000$ and $m = 1100$ g/mol. How long does this take at one cut per second?
 :::
 
 ::: exercise exr:lau-one-cut {level=3 kind=estimation}
@@ -87,7 +87,7 @@ For @exr:lau-above-hundred. Invented curves of two cloths under a lamp that is l
 :::
 
 ::: exercise exr:lau-town-phosphorus {level=3 kind=estimation}
-A town of 100 000 people does one wash for each person in a week. In the old days a dose had 75 g of powder with 25 percent of sodium triphosphate, which is an assumption, and since 2013 a dose has less than 0.5 g of phosphorus. A quarter of the triphosphate is phosphorus. How many tonnes of phosphorus went to the treatment plant in a year before the law, and how many at most after it? Why can the lake below the town still be green?
+A town of 100,000 people does one wash for each person in a week. In the old days a dose had 75 g of powder with 25 percent of sodium triphosphate, which is an assumption, and since 2013 a dose has less than 0.5 g of phosphorus. A quarter of the triphosphate is phosphorus. How many tonnes of phosphorus went to the treatment plant in a year before the law, and how many at most after it? Why can the lake below the town still be green?
 :::
 
 ::: exercise exr:lau-fair-test {level=3 kind=context}

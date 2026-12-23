@@ -16,7 +16,7 @@ The curve $\mathrm{e}^{-kt}$ for the polonium, and what 2, 3, 4 and 5 terms make
 
 Where do the numbers in front come from? The tangent has the same height and the same slope as the curve. A parabola has one more number to choose, so it can have the same *bend* too. With a cube, it can also have the same change of the bend. Ask for all of this at one point, and nothing is left to choose.
 
-::: derivation der:apx-taylor (The terms of $\mathrm{e}^x$)
+::: derivation der:apx-taylor (The terms of $\mathrm{e}^x$) {lean="none: the library Mathlib has this series, and the proofs of this chapter use its first terms"}
 We look for a sum of powers that copies $\mathrm{e}^x$ at $x = 0$:
 <!-- chb:allow U003 pure numbers, or the stiffness of a spring, and not the quantities with these letters elsewhere -->
 $$ p(x) = a_0 + a_1x + a_2x^2 + a_3x^3 + \dots $$
@@ -125,6 +125,11 @@ Take the square. For a small $ax$ the square of the bracket is about $1 - ax$, b
 $$ E \approx D\,a^2x^2\,(1 - ax). $$ {#eq:apx-well}
 <!-- chb:allow U003 pure numbers, or the stiffness of a spring, and not the quantities with these letters elsewhere -->
 The first part is the parabola, with $\tfrac{1}{2}k_\mathrm{s} = Da^2$. The bracket says how wrong it is: by the share $ax$.
+:::
+
+::: lean der:apx-well
+<!-- chb:allow U003 pure numbers, and not the quantities with these letters elsewhere -->
+**A computer checked this.** Lean checked on which side the parabola is wrong. For a stretch the true $E$ lies below the parabola, but above the right side of @eq:apx-well. So the parabola is too high by less than the share $ax$ of itself. When the bond is pressed together, the true $E$ lies above both. The Morse curve went in as it is, and a real bond follows it only roughly. Lean also checked @der:apx-bound, for any number of terms. The sums jump over the true value from one side to the other, and each one misses it by less than the first term that was left out.
 :::
 
 For hydrogen $D = 458$ kJ/mol, and $k_\mathrm{s} = 0.347$ kJ/mol per pm² gives $a = \sqrt{k_\mathrm{s}/2D} = 0.0195$ per picometre. So $ax$ is $x$ divided by 51 pm. A stretch of 5 pm should make the spring wrong by about a tenth, and 10 pm by about a fifth. The table takes the true curve, and not the formula:

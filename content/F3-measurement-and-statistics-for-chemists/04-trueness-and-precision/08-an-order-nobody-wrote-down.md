@@ -57,13 +57,13 @@ The difference between the two rounds against the number of the spot. Each dot i
 
 Did you write "it goes down"? So did we. This is our own look at the numbers. Youden does not mention it, and we do not say that it is real. What follows is how far we got.
 
-**Can it be chance?** We let a program shuffle the 50 differences two million times. Each time it put a straight line through the ten means. A line as steep as the real one, up or down, came 6 times in 10 000. @fig:tru-lab-shuffled has the first three shuffles. The third one goes down too, by 0.28 for each spot, and there it is chance and nothing else. The real points go down by 0.58.
+**Can it be chance?** We let a program shuffle the 50 differences two million times. Each time it put a straight line through the ten means. A line as steep as the real one, up or down, came 6 times in 10,000. @fig:tru-lab-shuffled has the first three shuffles. The third one goes down too, by 0.28 for each spot, and there it is chance and nothing else. The real points go down by 0.58.
 
 ::: figure fig:tru-lab-shuffled {fig=f3-04-lab-shuffled width=1}
 The same 50 differences, simulated in a different way: each one has been given a spot by chance. These are the first three shuffles of our program, and we did not choose them.
 :::
 
-**But we took more than one look.** We had not planned to look at the slope. We looked at seven things. For the bars it was their scatter and a slope from bar to bar. For the spots it was their scatter, the slope from spot to spot, and even numbers against odd ones. For the whole table it was a slope down its lines and one across them. If one of the others had stood out, we would have told you about that one. Seven looks, each with 6 chances in 10 000, give at most $7 \times 6 = 42$ in 10 000, or 4 in 1000. That is the simple upper value. It is a little too high, because some of the seven looks see nearly the same thing. In the same two million shuffles, at least one of the seven looks showed something as rare as this 3 times in 1000.
+**But we took more than one look.** We had not planned to look at the slope. We looked at seven things. For the bars it was their scatter and a slope from bar to bar. For the spots it was their scatter, the slope from spot to spot, and even numbers against odd ones. For the whole table it was a slope down its lines and one across them. If one of the others had stood out, we would have told you about that one. Seven looks, each with 6 chances in 10,000, give at most $7 \times 6 = 42$ in 10,000, or 4 in 1000. That is the simple upper value. It is a little too high, because some of the seven looks see nearly the same thing. In the same two million shuffles, at least one of the seven looks showed something as rare as this 3 times in 1000.
 
 So chance is not a good explanation, and it is not ruled out. Also, seven is only the number of looks that we *computed*. Our eyes had been over the table before.
 

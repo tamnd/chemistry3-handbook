@@ -1,0 +1,58 @@
+# S13, chapter 12. A nucleus and a kind of radiation: the two sums name the new nucleus, first hidden, then shown on the map.
+# The still picture is figs/S13/s13-12-two-sums.py. Decays that are known (IAEA, Live Chart of Nuclides): C-14 beta, K-40 beta, Fr-223 beta
+# (and alpha, very seldom), Ra-226 alpha, Ac-227 beta and alpha, U-238 alpha.
+inputs:
+  - key: who
+    label: {en: "Nucleus: 1 C-14, 2 K-40, 3 Fr-223, 4 Ra-226, 5 Ac-227, 6 U-238", vi: "Hạt nhân: 1 C-14, 2 K-40, 3 Fr-223, 4 Ra-226, 5 Ac-227, 6 U-238"}
+    min: 1
+    max: 6
+    step: 1
+    start: 6
+  - key: kind
+    label: {en: "Radiation: 1 alpha, 2 beta, 3 gamma", vi: "Bức xạ: 1 alpha, 2 beta, 3 gamma"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: show
+    label: {en: "Answer: 0 hidden, 1 shown", vi: "Đáp án: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: a
+    label: {en: "Mass number before", vi: "Số khối trước phân rã"}
+    unit: ""
+    digits: 0
+  - key: z
+    label: {en: "Proton number before", vi: "Số proton trước phân rã"}
+    unit: ""
+    digits: 0
+say:
+  ask:
+    en: "Do the two sums. Which nucleus is left, and in which box of the map? Then show the answer."
+    vi: "Hãy làm hai phép cộng. Còn lại hạt nhân nào, ở ô nào trên bản đồ? Sau đó hiện đáp án."
+  real:
+    en: "The new nucleus is {name}. This decay is known. Change the radiation and foretell again."
+    vi: "Hạt nhân mới là {name}. Phân rã này đã được biết. Hãy đổi loại bức xạ và dự đoán lại."
+  sums:
+    en: "The sums give {name}. But nobody has seen this nucleus decay in this way. The sums tell you what is left, and not whether it happens."
+    vi: "Hai phép cộng cho {name}. Nhưng chưa ai thấy hạt nhân này phân rã theo cách đó. Phép cộng cho biết còn lại gì, không cho biết điều đó có xảy ra hay không."
+  gamma:
+    en: "The nucleus is still {name}. A gamma ray takes only energy away, often right after another decay."
+    vi: "Hạt nhân vẫn là {name}. Tia gamma chỉ mang năng lượng đi, thường ngay sau một phân rã khác."
+# By hand: 238 - 4 = 234 and 92 - 2 = 90, thorium; 14 - 0 = 14 and 6 + 1 = 7, nitrogen; 226 and 88 stay with gamma.
+checks:
+  - in: {who: 6, kind: 1, show: 0}
+    out: {a: 238, z: 92, a2: 234, z2: 90, say: ask}
+  - in: {who: 6, kind: 1, show: 1}
+    out: {a2: 234, z2: 90, say: real}
+  - in: {who: 1, kind: 2, show: 1}
+    out: {a2: 14, z2: 7, say: real}
+  - in: {who: 5, kind: 1, show: 1}
+    out: {a2: 223, z2: 87, say: real}
+  - in: {who: 2, kind: 1, show: 1}
+    out: {a2: 36, z2: 17, say: sums}
+  - in: {who: 4, kind: 3, show: 1}
+    out: {a2: 226, z2: 88, say: gamma}

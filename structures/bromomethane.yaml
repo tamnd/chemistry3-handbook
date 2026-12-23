@@ -1,0 +1,18 @@
+id: bromomethane
+name: bromomethane
+formula: CH3Br
+charge: 0
+smiles: "CBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.5, 0]
+    - [0.5, 0]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-0.967, 0, 0]
+    - [0.967, 0, 0]
+    - [-1.306, -0.422, 0.947]
+    - [-1.306, -0.61, -0.839]
+    - [-1.306, 1.031, -0.108]

@@ -69,7 +69,7 @@ Suppose that a new method has been tried four times and scatters widely, while t
 Four readings with a large scatter and twelve with a small one, simulated from the same true value. The bars are one standard uncertainty of the gap: from the two scatters by themselves, and from one common $s$.
 :::
 
-How bad is it? We let a computer draw such groups 20 000 times, always from the same true value. A good test at the limit of 5 percent should cry "different" in 5 of 100 cases. @fig:two-one-s-for-all has the answer. With one common $s$ it cries in 32 of 100 when the scatter of the small group is ten times that of the large one. In the opposite case, with the large scatter in the large group, it almost never cries, so it would miss a real gap. The test with two scatters stays near 5 each time.
+How bad is it? We let a computer draw such groups 20,000 times, always from the same true value. A good test at the limit of 5 percent should cry "different" in 5 of 100 cases. @fig:two-one-s-for-all has the answer. With one common $s$ it cries in 32 of 100 when the scatter of the small group is ten times that of the large one. In the opposite case, with the large scatter in the large group, it almost never cries, so it would miss a real gap. The test with two scatters stays near 5 each time.
 
 ::: figure fig:two-one-s-for-all {fig=f3-08-one-s-for-all width=0.95}
 False alarms in 100 comparisons of four readings with twelve, when there is no real difference. The numbers on the left compare the scatter of the four with that of the twelve. Simulated.

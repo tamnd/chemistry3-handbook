@@ -16,7 +16,7 @@ An enzyme is a protein that makes one kind of reaction faster and is still there
 One enzyme and one chain in four moments. The picture names the enzyme "scissors", but nothing moves like a blade. The chain is held in the cleft, and there water reacts with it.
 :::
 
-The cleft is why the four enzymes of the box cannot stand in for each other. A cleft for a protein does not hold a piece of starch. @fig:lau-four-enzymes tells which one goes with what. The first three are about dirt. The fourth cuts cellulose, and cotton is cellulose. That sounds like a bad idea. It cuts the loose fuzz that makes an old shirt look grey and full of little balls, and it hardly gets into the thick fibres [@heraamylase2005].
+The cleft is why the four enzymes of the box cannot stand in for each other. A cleft for a protein does not hold a piece of starch. @fig:lau-four-enzymes tells which one goes with what. The first three are about dirt. The fourth cuts cellulose, and cotton is cellulose. That sounds like a bad idea. It cuts the loose fuzz that makes an old shirt look grey and full of little balls [@heraamylase2005].
 
 ::: figure fig:lau-four-enzymes {fig=e1-08-four-scissors width=1}
 Four enzymes, what they cut, and where you meet it. The names end in "-ase", and the front part tells what is cut.
@@ -37,9 +37,9 @@ A washing powder has 0.1 percent of enzyme protein in it or less [@heraprotease2
 ::: example ex:lau-many-cuts (Seventy-five milligrams)
 A dose of 75 g with 0.1 percent has 0.075 g of a protein-cutting enzyme. How much stain can it cut up in half an hour?
 
-**The molecules.** A mole of this enzyme has a mass of about 27 000 g [@heraprotease2007]. So 0.075 g are $0.075/27\,000 = 2.8 \times 10^{-6}$ mol.
+**The molecules.** A mole of this enzyme has a mass of about 27,000 g [@heraprotease2007]. So 0.075 g are $0.075/27{,}000 = 2.8 \times 10^{-6}$ mol.
 
-**The cuts.** We do not know how fast it works in your drum. Let us assume 10 cuts per second for each molecule. This is an assumption, and the next figure shows two others. Half an hour has 1800 s, so each molecule makes 18 000 cuts. Together they make $2.8 \times 10^{-6} \times 18\,000 = 0.050$ mol of cuts.
+**The cuts.** We do not know how fast it works in your drum. Let us assume 10 cuts per second for each molecule. This is an assumption, and the next figure shows two others. Half an hour has 1800 s, so each molecule makes 18,000 cuts. Together they make $2.8 \times 10^{-6} \times 18{,}000 = 0.050$ mol of cuts.
 
 **The stain.** Say that a protein is washed out when it is in pieces of ten amino acids. Such a piece has a mass of about 1100 g per mole. Then 0.050 mol of cuts give $0.050 \times 1100 = \qty{55}{g}$ of pieces.
 
@@ -54,7 +54,7 @@ This is the difference between an enzyme and a surfactant. The surfactant is use
 
 ## Why warm and not hot {#sec:lau-warm-not-hot}
 
-Warm water makes nearly every reaction faster, and an enzyme works faster in it, too. Up to a point. The enzyme is itself a folded chain, and what makes it work is its shape. In hot water the shape gets lost, and a protein that has lost its shape does not find it again. You know this from an egg in a pan.
+Warm water makes nearly every reaction faster, and an enzyme works faster in it, too. Up to a point. The enzyme is itself a folded chain, and what makes it work is its shape. In hot water the shape gets lost, and a protein that has lost its shape hardly ever finds it again in a wash. You know this from an egg in a pan.
 
 So two things run against each other, and the best temperature is not a number that belongs to the enzyme. It depends on how long you wait. @fig:lau-by-warmth shows this with a model that we made up. In the first minute water near 60 °C is ahead. After half an hour it has lost to water near 48 °C, because hardly any enzyme in the hotter water still has its shape.
 

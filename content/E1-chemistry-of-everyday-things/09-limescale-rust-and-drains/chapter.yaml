@@ -1,7 +1,7 @@
 title: Limescale, Rust and Drains
 budget: 40
 concepts: [limescale, chelator]
-figures: [e1-09-kettle-before-and-after, e1-09-ring-of-a-drop, e1-09-stone-falls-out, e1-09-limescale-in-three-views, e1-09-year-in-the-kettle, e1-09-where-stone-sits, e1-09-crust-costs-warmth, e1-09-acid-takes-carbonate, e1-09-marble-is-stone-too, e1-09-stains-of-iron, e1-09-iron-is-held, e1-09-bleach-fixes-rust, e1-09-rust-lifts-paint]
-sims: [stone-calculator]
+figures: [e1-09-kettle-before-and-after, e1-09-ring-of-a-drop, e1-09-stone-falls-out, e1-09-limescale-in-three-views, e1-09-year-in-the-kettle, e1-09-where-stone-sits, e1-09-crust-costs-warmth, e1-09-acid-takes-carbonate, e1-09-marble-is-stone-too, e1-09-stains-of-iron, e1-09-iron-is-held, e1-09-bleach-fixes-rust, e1-09-rust-lifts-paint, e1-09-drain-from-inside, e1-09-why-the-trap-has-water, e1-09-first-the-hand, e1-09-three-kinds-of-drain-cleaner, e1-09-ladder-of-the-house, e1-09-skin-becomes-soap, e1-09-label-of-a-drain-cleaner, e1-09-why-the-lid-stays-shut, e1-09-stain-by-kind, e1-09-which-bottle, e1-09-fat-stone-colour-germs, e1-09-clean-then-disinfect, e1-09-bleach-alone, e1-09-never-in-the-same-bucket, e1-09-words-that-hide-an-acid, e1-09-same-pair-in-the-drain, e1-09-first-bottle, e1-09-if-it-happened, e1-09-lab-ring-frames, e1-09-lab-ring-table, e1-09-cupboard-check, e1-09-problem-five-stains, e1-09-problem-acid-at-the-crystal, e1-09-problem-two-kettles, e1-09-problem-ph-table, e1-09-solution-the-tree, e1-09-solution-poster-without-words, e1-09-summary-kind-not-strength]
+sims: [stone-calculator, stain-finder]
 data: [hardness-classes]
-sources: [dwihardness2026, handbookcalcite, pezzin2013, naturalstone2026, poisoncontrolvinegar2026, ksuredwater, ndsuiron2025, clp2026, ukhsa2024, handbookiron, handbookgoethite]
+sources: [dwihardness2026, handbookcalcite, pezzin2013, naturalstone2026, poisoncontrolvinegar2026, ksuredwater, ndsuiron2025, clp2026, ukhsa2024, handbookiron, handbookgoethite, poisoncontroldrain2026, fda2007, reddy2016, tarun2014, clp2008, poisoncontroloven2026, njbleach2026, epaclean2026, gharpure2020, poisoncontrol2026, poisoncontrolfirstaid2026, buchmuller2020]

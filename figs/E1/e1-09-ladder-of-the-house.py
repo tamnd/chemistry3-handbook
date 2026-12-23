@@ -16,7 +16,7 @@ LOW, HIGH = 2, 11.5                                    # clp2008, Annex I, 3.2.2
 # name, lowest, highest pH, and m for measured or c for computed. fda2007: lemon, vinegar; reddy2016: tap; tarun2014: soap
 THINGS = (("lemon juice", 2.0, 2.6, "m"), ("vinegar", 2.4, 3.4, "m"), ("clean rain", 5.6, 5.6, "c"), ("tap water, one city", 7.15, 7.25, "m"),
           ("baking soda in water", BAKING, BAKING, "c"), ("bath soap, most kinds", 9, 10, "m"),
-          ("washing soda in water", WASHING, WASHING, "c"), ("caustic soda, 1 mol in a litre", STRONG, STRONG, "c"))
+          ("washing soda in water", WASHING, WASHING, "c"), ("caustic soda, 40 g in a litre", STRONG, STRONG, "c"))
 
 
 @figure("e1-09-ladder-of-the-house", size=(FULL, 2.5), kind="graph", aspect="auto",

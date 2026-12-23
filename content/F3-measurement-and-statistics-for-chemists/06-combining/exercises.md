@@ -89,7 +89,7 @@ You may fill a globe 20 times and want the *difference* of two gases. One fillin
 :::
 
 ::: exercise exr:prp-members-that-cannot-be {level=3 kind=data}
-Do the half-life from the beginning of @sec:when-a-slope-is-not-enough with a crowd. Draw 10 000 rate constants from a bell with the middle 0.10 and the standard uncertainty 0.04 per hour, and compute $\ln 2/k$ for each. In a spreadsheet this is `=LN(2)/NORM.INV(RAND(),0.10,0.04)`. Find the mean, the standard deviation, the middle one, and the ends with one sixth on each side. Let the sheet calculate again a few times. Which of the five numbers jump, and why?
+Do the half-life from the beginning of @sec:when-a-slope-is-not-enough with a crowd. Draw 10,000 rate constants from a bell with the middle 0.10 and the standard uncertainty 0.04 per hour, and compute $\ln 2/k$ for each. In a spreadsheet this is `=LN(2)/NORM.INV(RAND(),0.10,0.04)`. Find the mean, the standard deviation, the middle one, and the ends with one sixth on each side. Let the sheet calculate again a few times. Which of the five numbers jump, and why?
 :::
 
 ::: exercise exr:prp-find-three-faults {level=3 kind=context}
