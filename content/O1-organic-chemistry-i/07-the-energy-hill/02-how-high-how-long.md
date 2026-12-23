@@ -33,7 +33,7 @@ How long does half of a substance need to cross a hill of 80 kJ/mol at 25 °C? F
 $$ k = \qty{6.21e12}{1/s} \times e^{-80/2.479} = \qty{6.21e12}{1/s} \times \qty{9.65e-15}{} = \qty{0.060}{1/s}. $$
 The half-life of a reaction of the first order is $\ln 2/k$ (@der:fas-half-life), here $0.693/0.060 = \qty{11.6}{s}$.
 
-Now go up in tens. Each 10 kJ/mol divides $k$ by $e^{10/2.479} = 56.5$, so each half-life is 56.5 times the one before: 11 minutes for 90 kJ/mol, 10 hours for 100, 24 days for 110, and 3.7 years for 120.
+Now go up in tens. Each 10 kJ/mol divides $k$ by $e^{10/2.479} = 56.5$. So each half-life is 56.5 times the one before. It is 11 minutes for 90 kJ/mol, 10 hours for 100, 24 days for 110, and 3.7 years for 120.
 :::
 
 There is a verse in these numbers that is easy to learn. *Eighty, seconds. Ninety, minutes. A hundred, hours. A hundred and ten, weeks. A hundred and twenty, years.* @fig:hil-ladder-of-half-lives goes on in both directions. In the moving picture you set the height and the temperature yourself.
@@ -48,6 +48,12 @@ This explains a habit of the laboratory. A chemist who wants to keep something f
 
 ## Warmth helps the high hill more {#sec:hil-warm-hand}
 
+Ten degrees more, and every reaction gets faster. Do all of them gain the same? @fig:hil-who-has-enough shows who can cross. At each energy it gives the share of the tries that bring at least so much, at 25 and at 35 °C. The two lines start at one point, and to the right they part. For a hill of 50 kJ/mol the warm share is 1.9 times the cold one. For 100 kJ/mol it is 3.7 times as large.
+
+::: figure fig:hil-who-has-enough {fig=o1-07-who-has-enough width=0.9}
+The share of the tries with at least a given energy, $e^{-E/RT}$, at two temperatures. Each step on the axis upwards is a factor of a thousand.
+:::
+
 ::: example ex:hil-warm-hand (Ten degrees)
 In 1935 chemists in London measured how fast iodide changes places with the iodine of 2-iodooctane. From four temperatures they found an activation energy; our own line through their points gives 75.4 kJ/mol [@hughes1935]. What do ten degrees do, from 25 to 35 °C?
 $$ \frac{k_{35}}{k_{25}} = \exp\left(\frac{75.4}{\qty{0.0083145}{}}\left(\frac{1}{298.15} - \frac{1}{308.15}\right)\right) = e^{0.987} = 2.7 $$
@@ -60,7 +66,7 @@ The warmth of a hand makes this reaction nearly three times faster.
 How many times faster a reaction gets from 25 to 35 °C, for four activation energies.
 :::
 
-Now you can take up the two glow sticks of the first page. The light comes from a reaction, one flash at most for each time that it happens. In warm water the reaction goes, let us say, eight times faster than in ice. Then there are eight times as many flashes in each second, and the stick is bright. But the stuff in the stick is used up eight times sooner. @fig:hil-two-sticks draws the light of both against the time. The curves are very different, and the areas under them are the same.
+Now you can take up the two glow sticks of the first page. The light comes from a reaction, one flash at most for each time that it happens. In warm water the reaction goes, let us say, eight times faster than in ice. Then there are eight times as many flashes in each second, and the stick is bright. But the filling of the stick is used up eight times sooner. @fig:hil-two-sticks draws the light of both against the time. The curves do not look alike at all, and the areas under them are the same.
 
 ::: figure fig:hil-two-sticks {fig=o1-07-two-sticks width=1}
 Two sticks with the same filling, computed with rate constants in the ratio 8 to 1. The area under a curve is all the light that the stick gives. It is the same for both.
