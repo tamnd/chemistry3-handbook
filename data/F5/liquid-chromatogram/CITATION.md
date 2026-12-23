@@ -33,6 +33,14 @@ The files of the archive have a decimal comma and a tab. Here they have a decima
 - The authors did not take the areas from these files with a straight floor. They fitted a bell with a tail to the signal at 250 nm.
 - We took the concentrations from the list of samples in the archive.
 
+## Uncertainty
+
+- The files and the page of the record give no uncertainty.
+- From 12 to 15 min the record has no peak. There the signal jumps from one reading to the next with a standard deviation of about 11 counts, when the slow slope is taken away. The peak of the weakest standard is about ten thousand times higher, so the noise is not the problem of these records.
+- The floor is the problem. The area of the weakest standard is more than half as large again with a floor at zero as with a straight floor (Section 6.7 of the book).
+- There is one record for each concentration. So nobody can say from these files how well a second injection repeats the first.
+- With a straight floor from 4.7 to 5.2 min, the four areas for each mg/mL lie within about 4 percent of their mean. This holds the errors of the weighing, of the thinning and of the injection together.
+
 ## Checksums
 
-`SHA256SUMS` has the checksums of the extract. The archive is 233.3 MB, with the MD5 sum 89639fdf24f33899942e3a706f3f190f on the page of the record. `fetch.py` reads only parts of it, so we did not check this sum.
+`SHA256SUMS` has the checksums of the extract, and of the five records of the archive as they came on 24 December 2026. The archive is 233.3 MB, with the MD5 sum 89639fdf24f33899942e3a706f3f190f on the page of the record. `fetch.py` reads only parts of it, so we did not check this sum.

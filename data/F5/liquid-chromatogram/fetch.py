@@ -108,10 +108,15 @@ def area(name):
     return whole - (hi - lo) * (at(lo) + at(hi)) / 2
 
 
-def check():
+def sums():
+    """The checksums of SHA256SUMS. A name without a folder is a record of the archive, which stays outside."""
     with open(os.path.join(HERE, "SHA256SUMS"), encoding="ascii") as f:
-        for line in f:
-            want, name = line.split()
+        return {name: want for want, name in (line.split() for line in f)}
+
+
+def check():
+    for name, want in sums().items():
+        if "/" in name:
             with open(os.path.join(HERE, name), "rb") as g:
                 if hashlib.sha256(g.read()).hexdigest() != want:
                     fault(f"{name}: another checksum")
@@ -127,7 +132,11 @@ def fetch(folder):
         sys.exit("the folder must be empty")
     archive = zipfile.ZipFile(Far(URL))
     for name, there in RECORDS.items():
-        text = extract(archive.read(there).decode("ascii"))
+        source = archive.read(there)
+        got = hashlib.sha256(source).hexdigest()
+        if sums().get(os.path.basename(there)) != got:
+            fault(f"{there}: the checksum is {got}")
+        text = extract(source.decode("ascii"))
         with open(os.path.join(folder, name + ".csv"), "w", encoding="ascii") as f:
             f.write(text)
         kept = os.path.join(HERE, "extract", name + ".csv")
