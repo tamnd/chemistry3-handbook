@@ -101,7 +101,7 @@ Năng lượng của bước nhảy từ mức 1 lên mức 2, chia cho $Z^2$. C
 ::: check chk:other-atoms-other-sizes
 1. Một nguyên tử có kích thước bằng của hydrogen chia cho 3, và có một electron. Năng lượng của nó là bao nhiêu?
 2. Muon nặng hơn, vậy vì sao nguyên tử có muon lại nhỏ hơn?
-3. Hạt nhân deuterium nặng gấp đôi proton. Nguyên tử ấy lớn hơn hay nhỏ hơn hydrogen thường? Chênh nhau có nhiều không?
+3. Hạt nhân deuterium (đơteri) nặng gấp đôi proton. Nguyên tử ấy lớn hơn hay nhỏ hơn hydrogen thường? Chênh nhau có nhiều không?
 4. Với $Z$ nào thì @eq:col-speed cho đúng tốc độ ánh sáng? Bạn nghĩ gì về điều đó?
 :::
 
