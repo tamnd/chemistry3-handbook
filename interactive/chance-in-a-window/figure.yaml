@@ -1,0 +1,47 @@
+# Q1, chapter 2. The chance to find the electron in a window of a box with hard walls, from the square of the function (eq:box-chance). A window that reaches over a wall
+# is cut off at the wall. Places and widths are parts of the length of the box. The still picture is figs/Q1/q1-02-chance-in-a-window.py.
+inputs:
+  - key: j
+    label: {en: "Level", vi: "Mức"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: middle
+    label: {en: "Middle of the window, part of the length", vi: "Tâm cửa sổ, tính theo phần chiều dài"}
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.25
+  - key: width
+    label: {en: "Width of the window, part of the length", vi: "Bề rộng cửa sổ, tính theo phần chiều dài"}
+    min: 0.02
+    max: 1
+    step: 0.01
+    start: 0.2
+readout:
+  - key: chance
+    label: {en: "Chance to find the electron there", vi: "Xác suất tìm thấy electron ở đó"}
+    digits: 3
+  - key: part
+    label: {en: "Part of the box in the window", vi: "Phần của hộp nằm trong cửa sổ"}
+    digits: 3
+say:
+  more:
+    en: "There is a hill in the window. The electron is here more often than the ball would be."
+    vi: "Trong cửa sổ có một ngọn đồi. Electron ở đây thường xuyên hơn quả bóng."
+  less:
+    en: "The window is near a node or near a wall. The electron is here less often than the ball would be."
+    vi: "Cửa sổ ở gần một nút hoặc gần tường. Electron ở đây ít hơn quả bóng."
+  even:
+    en: "Hills and nodes balance in this window. The chance is about the same as for the ball."
+    vi: "Trong cửa sổ này, đồi và nút bù trừ nhau. Xác suất gần bằng xác suất của quả bóng."
+checks:
+  - in: {j: 2, middle: 0.25, width: 0.2}
+    out: {chance: 0.351365345728, part: 0.2, say: more}
+  - in: {j: 1, middle: 0.5, width: 0.34}
+    out: {chance: 0.618937079587, part: 0.34, say: more}
+  - in: {j: 2, middle: 0.5, width: 0.34}
+    out: {chance: 0.205621037066, part: 0.34, say: less}
+  - in: {j: 6, middle: 0.9, width: 0.4}
+    out: {chance: 0.325227557621, part: 0.3, say: even}
