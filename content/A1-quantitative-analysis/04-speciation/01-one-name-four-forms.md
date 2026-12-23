@@ -9,7 +9,7 @@ The question has two good answers, and they do not fit together. The first is: i
 Both speakers are right, because they use the name for two different things. The first means the *substance*. The second means the *particle* (@fig:spc-three-views).
 
 ::: figure fig:spc-three-views {fig=a1-04-three-views-citrate width=1}
-A lemonade with 0.050 mol/L of citric acid. In the middle are 100 of its molecules at pH 3.3: 39 are whole, 59 have lost one proton and 2 have lost two. The water and the partners with the plus charge are left out.
+A lemonade with 0.050 mol/L of citric acid and some sodium citrate, at pH 3.3. In the middle are 100 of its molecules: 39 are whole, 59 have lost one proton and 2 have lost two. The water and the partners with the plus charge are left out.
 :::
 
 ## Substance and form {#sec:spc-substance-form}
@@ -56,7 +56,7 @@ Why should anybody care? Because the forms behave differently, and often only on
 Four forms, four sets of abilities. A form can give as many protons as it has left, and it can take as many as it has lost.
 :::
 
-- *Give and take protons.* The first form can only give, the last can only take. The two in the middle can do both. This is why a solution of a middle form holds its pH in both directions.
+- *Give and take protons.* The first form can only give, the last can only take. The two in the middle can do both. So a solution of a middle form works against an acid and against a base.
 - *Pass through fat.* A skin of oily molecules lets a particle without a charge pass far more easily than an ion. Volume E1 follows a tablet of aspirin through the body with this rule (@sec:pil-wall). Of the four forms, only the whole molecule has no charge. It is the best of the four at this, although its many OH groups like water better than fat.
 - *Hold a metal ion.* A calcium ion has two plus charges, and $\mathrm{Cit^{3-}}$ has three minus charges on groups that can turn towards it. This is the job in the bag for blood. A proton on one of these groups is in the way. In Chapter 7 you will compute how much it is in the way.
 
