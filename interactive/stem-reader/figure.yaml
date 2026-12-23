@@ -2,44 +2,55 @@
 # figs/F4/f4-13-stem-table.py, with the same eight stems. The ninth word has none of them.
 inputs:
   - key: medicine
-    label: {en: "The medicine"}
+    label: {en: "The medicine", vi: "Tên thuốc số"}
     min: 1
     max: 9
     step: 1
     start: 1
   - key: letters
-    label: {en: "Letters behind the cut"}
+    label: {en: "Letters behind the cut", vi: "Số chữ cái sau chỗ cắt"}
     min: 2
     max: 8
     step: 1
     start: 2
 readout:
   - key: letters_left
-    label: {en: "Letters in front of the cut"}
+    label: {en: "Letters in front of the cut", vi: "Số chữ cái trước chỗ cắt"}
     digits: 0
 say:
   short:
     en: "These letters are the end of a stem, but the stem is longer. Move the cut to the left."
+    vi: "Đây là phần cuối của một gốc từ, nhưng gốc từ còn dài hơn. Hãy dời chỗ cắt sang trái."
   long:
     en: "The stem is in here, with letters in front of it that belong to this one medicine. Move the cut to the right."
+    vi: "Gốc từ nằm trong đoạn này, nhưng đứng trước nó còn có những chữ cái của riêng thuốc này. Hãy dời chỗ cắt sang phải."
   s1:
     en: "-olol: a beta blocker, for the heart."
+    vi: "-olol: thuốc chẹn beta, dùng cho tim."
   s2:
     en: "-pril: a medicine that lowers the blood pressure."
+    vi: "-pril: thuốc hạ huyết áp."
   s3:
     en: "-sartan: another family that lowers the blood pressure, in another way."
+    vi: "-sartan: một họ thuốc khác cũng hạ huyết áp, theo cách khác."
   s4:
     en: "-vastatin: a medicine that lowers cholesterol."
+    vi: "-vastatin: thuốc hạ cholesterol."
   s5:
     en: "-prazole: a medicine that makes less acid in the stomach."
+    vi: "-prazole: thuốc làm dạ dày tiết ra ít acid hơn."
   s6:
     en: "-cillin: an antibiotic, against bacteria."
+    vi: "-cillin: thuốc kháng sinh, chống vi khuẩn."
   s7:
     en: "-vir: a medicine against a virus."
+    vi: "-vir: thuốc chống virus."
   s8:
     en: "-caine: it makes one place of the body numb."
+    vi: "-caine: thuốc gây tê một chỗ trên cơ thể."
   none:
     en: "None of the eight stems is in this word. It was cut from a chemical name before the system of stems."
+    vi: "Trong từ này không có gốc từ nào trong tám gốc. Nó được cắt ra từ một tên hoá học, khi chưa có hệ thống gốc từ."
 checks:
   - in: {medicine: 1, letters: 2}
     out: {letters_left: 6, say: short}
