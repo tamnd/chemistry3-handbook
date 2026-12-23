@@ -11,7 +11,7 @@ BALANCE, ASKED = 0.2, 10.0
 
 def error(f):
     """The solid weighs ASKED/f milligrams, so the error in percent is this."""
-    return 100 * BALANCE / (ASKED / f)
+    return 100 * BALANCE * f / ASKED
 
 
 POINTS = ((0.1091, "$\\mathrm{K}$ in $\\mathrm{KB(C_6H_5)_4}$", "right"), (0.2032, "$\\mathrm{Ni}$, organic partner", "right"), (0.2474, "$\\mathrm{Cl^-}$ in $\\mathrm{AgCl}$", "left"),

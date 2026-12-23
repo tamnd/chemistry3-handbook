@@ -20,7 +20,7 @@ def views(c):
     for i in (1, 2):
         c.segment((i * s, 0.2), (i * s, 5.7), color="light", width=0.8)
     top = glass(c, s / 2, 1.2, 2.8, 3.4, 0.8, "#EEF2F7")
-    snow(c, s / 2 - 1.37, 1.23, s / 2 + 1.37, top, 330, 0.075, 8, width=0.3)
+    snow(c, s / 2 - 1.37, 1.23, s / 2 + 1.37, top, 215, 0.075, 8, width=0.3)
     c.text((s / 2, 0.55), STRUT + "white, and nothing to see in it", color="mutedtext")
     a, blocks = 0.34, ((s + 0.7, 3.2, 5, 4), (s + 2.55, 1.75, 4, 4))
     for x, y, nx, ny in blocks:

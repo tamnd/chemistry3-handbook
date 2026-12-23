@@ -15,7 +15,7 @@ def opening(c):
     s = W / 3
     head(c, [(i + 0.5) * s for i in range(3)], 4.95, ("the first second", "a day later", "washed and dry"))
     top = glass(c, 0.5 * s, 0.9, 2.9, 3.4, 0.78, "#EEF2F7")
-    snow(c, 0.5 * s - 1.42, 0.93, 0.5 * s + 1.42, top, 330, 0.075, 5, width=0.3)
+    snow(c, 0.5 * s - 1.42, 0.93, 0.5 * s + 1.42, top, 215, 0.075, 5, width=0.3)
     glass(c, 1.5 * s, 0.9, 2.9, 3.4, 0.78)
     floor_layer(c, 1.5 * s, 0.92, 2.86, 0.42, 3)
     watch_glass(c, 2.5 * s, 1.0, 3.0)

@@ -15,7 +15,7 @@ def growth(s):
 
 def birth(s):
     """The shape of the classical model, exp(-B/ln^2(1 + s)), scaled for the picture."""
-    return 0 if s < 0.05 else 30 * math.exp(-11.0 / math.log(1 + s) ** 2)
+    return 0 if s < 0.05 else 60 * math.exp(-13.0 / math.log(1 + s) ** 2)
 
 
 CROSS = next(k / 100 for k in range(100, 1000) if birth(k / 100) > growth(k / 100))

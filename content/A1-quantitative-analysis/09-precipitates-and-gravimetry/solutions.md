@@ -30,8 +30,8 @@ title: Answers
 :::
 
 ::: answer chk:grv-ratio-to-mass
-1. 35.434 g/mol.
-2. The ratio is 132.734 then, and he finds 35.309 g/mol.
+1. 35.435 g/mol.
+2. The ratio is 132.734 then, and he finds 35.310 g/mol.
 3. 0.40 percent. He computes the chlorine as a difference, and the whole loss falls on it. Chlorine is only a quarter of the solid, so the share is four times as large.
 :::
 
