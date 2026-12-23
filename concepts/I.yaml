@@ -80,14 +80,14 @@
     vi: electron solvate hoá
   forms:
     en: [solvated electrons]
-  home: I1/05-the-alkali-metals
+  home: I1/05-the-alkali-metals/03-the-blue-electron
   prerequisites: [electron]
 - id: crown-ether
   term:
     en: crown ether
   forms:
     en: [crown ethers]
-  home: I1/05-the-alkali-metals
+  home: I1/05-the-alkali-metals/05-a-ring-that-chooses
   prerequisites: [ion]
 - id: superoxide
   term:
@@ -95,7 +95,7 @@
     vi: superoxide
   forms:
     en: [superoxides]
-  home: I1/05-the-alkali-metals
+  home: I1/05-the-alkali-metals/04-three-oxides
   prerequisites: [oxidation-number, bond-order]
 - id: three-centre-bond
   term:
@@ -173,9 +173,10 @@
 - id: critical-element
   term:
     en: critical element
+    vi: nguyên tố thiết yếu có rủi ro nguồn cung
   forms:
     en: [critical elements]
-  home: I1/14-elements-in-the-world
+  home: I1/14-elements-in-the-world/02-what-makes-an-element-critical
   prerequisites: [element]
 
 # I2 Coordination Chemistry

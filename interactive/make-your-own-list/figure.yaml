@@ -1,0 +1,65 @@
+# I1, chapter 14. Twelve elements, three measures from 0 to 10 and three weights from 0 to 3. The mark is the weighted mean. The concentration H is computed from the shares of the
+# countries in 2024 (data/I1/industry-2024), the other two are the marks of the chapter. The still picture is make-your-own-list in figs/I1/i1-14-critical.py.
+inputs:
+  - key: few
+    label: {en: "Weight of: few countries dig it", vi: "Trọng số: ít nước khai thác"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: along
+    label: {en: "Weight of: it comes along with another", vi: "Trọng số: đi kèm một nguyên tố khác"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: hard
+    label: {en: "Weight of: hard to replace", vi: "Trọng số: khó thay thế"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: top
+    label: {en: "Highest mark", vi: "Điểm cao nhất"}
+    digits: 1
+  - key: sulfur
+    label: {en: "Place of sulfur", vi: "Thứ hạng của sulfur"}
+    digits: 0
+  - key: aluminium
+    label: {en: "Place of aluminium", vi: "Thứ hạng của aluminium"}
+    digits: 0
+say:
+  gallium:
+    en: "Gallium stands first with these weights."
+    vi: "Với các trọng số này, gallium đứng đầu."
+  sulfur:
+    en: "Sulfur stands first with these weights. By concentration it was the last one."
+    vi: "Với các trọng số này, sulfur đứng đầu. Xét riêng độ tập trung thì nó đứng cuối."
+  iodine:
+    en: "Iodine stands first with these weights."
+    vi: "Với các trọng số này, iodine đứng đầu."
+  tie:
+    en: "Several elements share the first place. One measure is not enough to put them in order."
+    vi: "Nhiều nguyên tố cùng đứng đầu. Một thước đo không đủ để xếp thứ tự."
+  none:
+    en: "Nothing counts, so there is no order. A list needs somebody who chooses."
+    vi: "Không thước đo nào được tính nên không có thứ tự. Danh sách cần một người lựa chọn."
+# From a second program (Python). By hand for 1, 1, 1: gallium (9.688 + 10 + 6.667)/3 = 8.785.
+checks:
+  - in: {few: 1, along: 1, hard: 1}
+    out: {top: 8.7848888889, sulfur: 2, aluminium: 11, say: gallium}
+  - in: {few: 1, along: 0, hard: 0}
+    out: {top: 9.688, sulfur: 12, aluminium: 6, say: gallium}
+  - in: {few: 1, along: 1, hard: 3}
+    out: {top: 8.1874, sulfur: 1, aluminium: 11, say: sulfur}
+  - in: {few: 0, along: 0, hard: 1}
+    out: {top: 10.0, sulfur: 1, aluminium: 10, say: tie}
+  - in: {few: 0, along: 0, hard: 0}
+    out: {top: 0, sulfur: 1, aluminium: 1, say: none}
+  - in: {few: 1, along: 0, hard: 3}
+    out: {top: 8.81125, sulfur: 4, aluminium: 11, say: iodine}
+  - in: {few: 0, along: 1, hard: 1}
+    out: {top: 10.0, sulfur: 1, aluminium: 11, say: sulfur}
+  - in: {few: 0, along: 1, hard: 0}
+    out: {top: 10.0, sulfur: 1, aluminium: 7, say: tie}

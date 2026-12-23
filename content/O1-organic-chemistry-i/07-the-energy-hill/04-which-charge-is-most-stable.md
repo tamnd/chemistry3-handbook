@@ -52,7 +52,7 @@ One warning belongs to this picture. A larger ion is helped in the gas simply be
 
 ## Why a methyl group helps {#sec:hil-why-methyl-helps}
 
-A methyl group has no free pair and no double bond. What does it have to give? It has C−H bonds, and one of them can stand beside the empty orbital (@fig:hil-neighbour-bond-helps).
+A methyl group has no lone pair and no double bond. What does it have to give? It has C−H bonds, and one of them can stand beside the empty orbital (@fig:hil-neighbour-bond-helps).
 
 ::: figure fig:hil-neighbour-bond-helps {fig=o1-07-neighbour-bond-helps width=1}
 The ethyl cation, seen from the side. A C−H bond of the methyl group stands in line with the empty orbital, and its pair of electrons spreads a little into it.
@@ -93,12 +93,12 @@ Left: what a neighbour saves, for radicals (by the energy to break the C−H bon
 :::
 
 ::: definition def:hil-carbanion (Carbanion)
-A **carbanion** is an ion in which a carbon atom has three neighbours, a free pair of electrons and the charge −1.
+A **carbanion** is an ion in which a carbon atom has three neighbours, a lone pair and the charge −1.
 :::
 
-A carbanion lacks no electrons. Its carbon atom has a full eight, with one free pair and a negative charge that carbon holds badly. What helps it, then? Something that takes the charge over, or holds the pair more tightly. A good measure is the acid strength of the C−H bond that leaves the carbanion behind. A small p$K_\mathrm{a}$ is a stable anion.
+A carbanion lacks no electrons. Its carbon atom has a full eight, with one lone pair and a negative charge that carbon holds badly. What helps it, then? Something that takes the charge over, or holds the pair more tightly. A good measure is the acid strength of the C−H bond that leaves the carbanion behind. A small p$K_\mathrm{a}$ is a stable anion.
 
-- *The kind of orbital.* Methane has a p$K_\mathrm{a}$ of about 60, ethene 44 and ethyne 25 [@openstax2024]. The free pair sits in an sp³, an sp² and an sp orbital. The more s there is in it, the nearer the pair is to the nucleus. From methane to ethyne this is 35 powers of ten, 200 kJ/mol.
+- *The kind of orbital.* Methane has a p$K_\mathrm{a}$ of about 60, ethene 44 and ethyne 25 [@openstax2024]. The lone pair sits in an sp³, an sp² and an sp orbital. The more s there is in it, the nearer the pair is to the nucleus. From methane to ethyne this is 35 powers of ten, 200 kJ/mol.
 - *A neighbour that takes the charge.* In propan-2-one the carbon atom beside the C=O group has a p$K_\mathrm{a}$ of 19.3. The charge goes over to the oxygen atom, which carries it more easily. That is 41 powers of ten better than methane.
 
 And methyl groups? Many books write the ladder of the cations upside down: methyl best, tertiary worst. The argument is that a methyl group pushes electrons to a place that has too many already. We looked for the measurement behind it. In the gas, the energy to take $\ce{H+}$ from an alkane was estimated from the ratio in which two products form; the NIST WebBook has the values [@linstrom2026; @depuy1989]. Methane needs $1744 \pm 3$ kJ/mol, ethane $1758 \pm 8$, and 2-methylpropane $1728 \pm 8$, for each of its two kinds of hydrogen atoms. So ethane is worse than methane, as the books say. But 2-methylpropane, with the most methyl groups, is *better* than methane. The simple ladder does not hold in the gas. In solution these anions take a proton from nearly everything, so their p$K_\mathrm{a}$ values are only estimates.

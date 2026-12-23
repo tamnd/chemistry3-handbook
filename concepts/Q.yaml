@@ -49,31 +49,31 @@
   term:
     en: Schrödinger equation
     vi: phương trình Schrödinger
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/01-from-a-string-to-an-equation
   prerequisites: [wave-function]
 - id: normalization
   term:
     en: normalization
     vi: sự chuẩn hoá
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/02-the-flat-box
   prerequisites: [wave-function]
 - id: particle-in-a-box
   term:
     en: particle in a box
     vi: hạt trong hộp
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/02-the-flat-box
   prerequisites: [schrodinger-equation]
 - id: tunnelling
   term:
     en: tunnelling
     vi: sự xuyên hầm
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/05-through-the-wall
   prerequisites: [schrodinger-equation]
 - id: degeneracy
   term:
     en: degeneracy
     vi: sự suy biến
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/06-rings-and-squares
   prerequisites: [energy-level]
 - id: operator
   term:
@@ -81,7 +81,7 @@
     vi: toán tử
   forms:
     en: [operators]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/02-operators-and-their-own-functions
   prerequisites: [wave-function]
 - id: expectation-value
   term:
@@ -89,13 +89,13 @@
     vi: giá trị kì vọng
   forms:
     en: [expectation values]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/01-what-a-state-says
   prerequisites: [operator, normalization]
 - id: orthogonality
   term:
     en: orthogonality
     vi: tính trực giao
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/02-operators-and-their-own-functions
   prerequisites: [normalization]
 - id: stationary-state
   term:
@@ -103,7 +103,7 @@
     vi: trạng thái dừng
   forms:
     en: [stationary states]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/03-waves-that-travel
   prerequisites: [schrodinger-equation]
 - id: commutator
   term:
@@ -111,13 +111,13 @@
     vi: giao hoán tử
   forms:
     en: [commutators]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/05-what-cannot-be-sharp-together
   prerequisites: [operator]
 - id: uncertainty-principle
   term:
     en: uncertainty principle
     vi: nguyên lí bất định
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/05-what-cannot-be-sharp-together
   prerequisites: [expectation-value]
 - id: harmonic-oscillator
   term:

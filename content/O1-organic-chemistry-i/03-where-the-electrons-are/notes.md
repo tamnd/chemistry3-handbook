@@ -8,7 +8,7 @@ Nearly all $\mathrm{p}K_\mathrm{a}$ values of this chapter are from the digital 
 
 Values above 20 are of another kind. No one can measure them in water, for water itself would react first. They come from chains of comparisons in other liquids, and different books carry different numbers. In this chapter nothing depends on the exact value.
 
-The charge maps come from a calculation that we made for this volume with the free program PySCF [@sun2026]. It gives the field around a molecule. Then small charges are put on the atoms so that they make the same field, as nearly as they can. Such charges are one possible way to write a cloud as a list of numbers, and other ways give other numbers. The set `charges-o1` has them all, with the dipole moments as a test. The same colours, with the same scale, come back in Chapters 8, 10, 13 and 14.
+The charge maps come from a calculation that we made for this volume with the free program PySCF [@sun2026]. It gives the field around a molecule. Then small charges are put on the atoms so that they make the same field, as nearly as they can. Such charges are one possible way to write a cloud as a list of numbers, and other ways give other numbers. The set `charges-o1` has them all, with the dipole moments as a test. The same colours, with the same scale, come back in Chapters 8 and 13.
 
 ## A story that is being rewritten
 

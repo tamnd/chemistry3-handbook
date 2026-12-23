@@ -414,6 +414,7 @@
     en: [dilutions]
   home: F2/05-making-a-solution/03-from-strong-to-weak
   prerequisites: [solution]
+  first_met: S15
 - id: standard-solution
   term:
     en: standard solution
@@ -663,6 +664,7 @@
     en: [mass fractions]
   home: F3/02-the-units-of-chemistry/03-how-much-is-in-it
   prerequisites: []
+  first_met: S15
 - id: histogram
   term:
     en: histogram
@@ -783,6 +785,7 @@
     en: [significant digit]
   home: F3/07-reporting/01-digits-follow-the-doubt
   prerequisites: []
+  first_met: S15
 - id: t-test
   term:
     en: t-test
@@ -1235,3 +1238,219 @@
     en: [incident report, incident reports]
   home: F2/14-when-something-happens/04-tell-the-next-person
   prerequisites: [near-miss]
+
+# F5 Programming and Data for Chemists. The homes are promises until the chapters are written; no Vietnamese term is sure yet.
+- id: token
+  term:
+    en: token
+  forms:
+    en: [tokens]
+  home: F5/01-hello-water/02-one-letter-at-a-time
+  prerequisites: []
+- id: parser
+  term:
+    en: parser
+  forms:
+    en: [parsers]
+  home: F5/01-hello-water/03-the-pile-of-open-brackets
+  prerequisites: [token]
+- id: unit-test
+  term:
+    en: unit test
+  forms:
+    en: [unit tests]
+  home: F5/02-tests/01-eight-green-lamps
+  prerequisites: []
+- id: tolerance
+  term:
+    en: tolerance
+  forms:
+    en: [tolerances]
+  home: F5/02-tests/02-nearly-the-same
+  prerequisites: [unit-test]
+- id: rounding-error
+  term:
+    en: rounding error
+  forms:
+    en: [rounding errors]
+  home: F5/02-tests/02-nearly-the-same
+  prerequisites: [significant-digits]
+- id: metadata
+  term:
+    en: metadata
+  home: F5/03-files-from-instruments/04-what-the-file-does-not-say
+  prerequisites: [raw-data]
+- id: jcamp-dx
+  term:
+    en: JCAMP-DX
+  home: F5/03-files-from-instruments/03-a-spectrum-in-54-characters
+  prerequisites: [metadata]
+- id: lightness
+  term:
+    en: lightness
+  home: F5/04-plots/05-colours-for-all-eyes
+  prerequisites: []
+- id: nonlinear-fit
+  term:
+    en: non-linear fit
+  forms:
+    en: [non-linear fits]
+  home: F5/05-fitting/02-walk-downhill
+  prerequisites: [least-squares]
+- id: starting-values
+  term:
+    en: starting value
+  forms:
+    en: [starting values]
+  home: F5/05-fitting/03-where-you-start
+  prerequisites: [nonlinear-fit]
+- id: false-minimum
+  term:
+    en: false minimum
+  forms:
+    en: [false minima]
+  home: F5/05-fitting/03-where-you-start
+  prerequisites: [nonlinear-fit]
+- id: overfitting
+  term:
+    en: overfitting
+  home: F5/05-fitting/04-two-models-one-curve
+  prerequisites: [least-squares, residual]
+- id: bootstrap
+  term:
+    en: bootstrap
+  home: F5/05-fitting/05-draw-from-your-own-runs
+  prerequisites: [standard-uncertainty]
+- id: baseline
+  term:
+    en: baseline
+  forms:
+    en: [baselines]
+  home: F5/06-peaks/02-the-floor
+  prerequisites: [peak-area]
+- id: perpendicular-drop
+  term:
+    en: perpendicular drop
+  forms:
+    en: [perpendicular drops]
+  home: F5/06-peaks/03-two-that-touch
+  prerequisites: [baseline]
+- id: peak-asymmetry
+  term:
+    en: peak asymmetry
+  home: F5/06-peaks/04-a-peak-with-a-tail
+  prerequisites: [peak-area]
+- id: discrete-fourier-transform
+  term:
+    en: discrete Fourier transform
+  forms:
+    en: [discrete Fourier transforms]
+  home: F5/07-spectra/01-eight-numbers
+  prerequisites: [fourier-transform, complex-number]
+- id: aliasing
+  term:
+    en: aliasing
+  home: F5/07-spectra/03-how-long-and-how-often
+  prerequisites: [discrete-fourier-transform]
+- id: interferogram
+  term:
+    en: interferogram
+  forms:
+    en: [interferograms]
+  home: F5/07-spectra/02-a-mirror-that-moves
+  prerequisites: [discrete-fourier-transform]
+- id: window-function
+  term:
+    en: window function
+  forms:
+    en: [window functions]
+  home: F5/07-spectra/04-a-soft-end
+  prerequisites: [discrete-fourier-transform]
+- id: smoothing
+  term:
+    en: smoothing
+  home: F5/07-spectra/05-noise-and-smoothing
+  prerequisites: [peak-area]
+- id: implicit-method
+  term:
+    en: implicit method
+  forms:
+    en: [implicit methods]
+  home: F5/08-many-reactions/03-look-from-the-end
+  prerequisites: [numerical-solution, stiff-equation]
+- id: step-size-control
+  term:
+    en: step size control
+  home: F5/08-many-reactions/04-a-step-that-chooses-its-length
+  prerequisites: [numerical-solution, tolerance]
+- id: component
+  term:
+    en: component
+  forms:
+    en: [components]
+  home: F5/09-equilibrium-by-computer/01-building-stones
+  prerequisites: [speciation, mass-balance]
+- id: pseudorandom-number
+  term:
+    en: pseudorandom number
+  forms:
+    en: [pseudorandom numbers]
+  home: F5/10-random-molecules/01-chance-from-a-rule
+  prerequisites: []
+- id: random-seed
+  term:
+    en: seed
+  forms:
+    en: [seeds]
+  home: F5/10-random-molecules/01-chance-from-a-rule
+  prerequisites: [pseudorandom-number]
+- id: monte-carlo-method
+  term:
+    en: Monte Carlo method
+  forms:
+    en: [Monte Carlo methods]
+  home: F5/10-random-molecules/02-thirty-copies
+  prerequisites: [pseudorandom-number]
+- id: metropolis-rule
+  term:
+    en: Metropolis rule
+  home: F5/10-random-molecules/05-up-and-down-two-levels
+  prerequisites: [monte-carlo-method]
+- id: adjacency-list
+  term:
+    en: table of neighbours
+  forms:
+    en: [tables of neighbours]
+  home: F5/11-graphs/01-two-lists
+  prerequisites: [molecular-graph]
+- id: ring-count
+  term:
+    en: ring count
+  forms:
+    en: [ring counts]
+  home: F5/11-graphs/04-bonds-minus-atoms
+  prerequisites: [adjacency-list]
+- id: application-programming-interface
+  term:
+    en: application programming interface
+  forms:
+    en: [application programming interfaces]
+  home: F5/12-databases/02-ask-a-small-server
+  prerequisites: []
+- id: checksum
+  term:
+    en: checksum
+  forms:
+    en: [checksums]
+  home: F5/13-one-command/03-a-number-for-a-file
+  prerequisites: []
+- id: version-control
+  term:
+    en: version control
+  home: F5/13-one-command/02-a-history-that-nobody-has-to-remember
+  prerequisites: []
+- id: provenance
+  term:
+    en: provenance
+  home: F5/13-one-command/01-a-folder-that-explains-itself
+  prerequisites: [raw-data, metadata]

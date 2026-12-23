@@ -22,10 +22,10 @@ inputs:
     start: 0
 readout:
   - key: ta
-    label: {en: "Comes through to the outer electrons of A, up to +", vi: "Điện tích lọt tới electron lớp ngoài của A, nhiều nhất +"}
+    label: {en: "Comes through to the outer electrons of A, up to +", vi: "Điện tích cộng lọt tới electron ngoài cùng của A, nhiều nhất +"}
     digits: 0
   - key: tb
-    label: {en: "Comes through to the outer electrons of B, up to +", vi: "Điện tích lọt tới electron lớp ngoài của B, nhiều nhất +"}
+    label: {en: "Comes through to the outer electrons of B, up to +", vi: "Điện tích cộng lọt tới electron ngoài cùng của B, nhiều nhất +"}
     digits: 0
 say:
   hidden:
@@ -36,16 +36,16 @@ say:
     vi: "Đây là cùng một nguyên tố. Hãy chọn nguyên tố khác."
   plus:
     en: "The same shell and the same electrons between. The plus decides: {who} is larger."
-    vi: "Cùng lớp ngoài và cùng số electron ở giữa. Điện tích dương quyết định: {who} lớn hơn."
+    vi: "Cùng lớp ngoài và cùng số electron ở giữa. Điện tích cộng quyết định: {who} lớn hơn."
   shell:
     en: "The same plus comes through. The distance decides: {who} is larger."
-    vi: "Điện tích lọt qua như nhau. Khoảng cách quyết định: {who} lớn hơn."
+    vi: "Điện tích cộng lọt qua như nhau. Khoảng cách quyết định: {who} lớn hơn."
   both:
     en: "The larger atom has more shells, and less plus comes through to its outer electrons: two reasons for one answer. {who} is larger."
-    vi: "Nguyên tử lớn hơn có nhiều lớp hơn, và ít điện tích dương lọt tới electron lớp ngoài hơn: hai lí do cho một câu trả lời. {who} lớn hơn."
+    vi: "Nguyên tử lớn hơn có nhiều lớp hơn, và ít điện tích cộng lọt tới electron ngoài cùng hơn: hai lí do cho một câu trả lời. {who} lớn hơn."
   open:
     en: "More shells, but also more plus that comes through. The questions do not decide. The table says: {who} is larger."
-    vi: "Nhiều lớp hơn, nhưng điện tích lọt qua cũng nhiều hơn. Ba câu hỏi không quyết định được. Bảng số liệu cho biết: {who} lớn hơn."
+    vi: "Nhiều lớp hơn, nhưng điện tích cộng lọt qua cũng nhiều hơn. Ba câu hỏi không quyết định được. Bảng số liệu cho biết: {who} lớn hơn."
   few:
     en: "The questions say one thing and the table another. But the size of this noble gas is hardly known."
     vi: "Ba câu hỏi nói một đằng, bảng số liệu nói một nẻo. Nhưng kích thước của khí hiếm này hầu như chưa được biết rõ."
