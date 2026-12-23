@@ -1,0 +1,12 @@
+# A lone pair of the oxygen atom with the minus sign makes a bond to the carbon atom at the other end of the same ion, and the
+# pair of the C-Br bond leaves with bromine. A ring of five atoms is made.
+id: bromobutanolate-closes
+name: the ion of 4-bromobutan-1-ol closes to a ring
+states:
+  - smiles: "[O-:1][CH2:2][CH2:3][CH2:4][CH2:5][Br:6]"
+    xy: {1: [0.62, 0.95], 2: [-0.35, 1.2], 3: [-1.15, 0.55], 4: [-1.15, -0.5], 5: [-0.25, -1.05], 6: [-0.76, -2.2]}
+    arrows:
+      - {from: 1, to: 1-5}
+      - {from: 5-6, to: 6}
+  - smiles: "[O:1]1[CH2:2][CH2:3][CH2:4][CH2:5]1.[Br-:6]"
+    xy: {1: [0.85, 0], 2: [0.263, 0.809], 3: [-0.688, 0.5], 4: [-0.688, -0.5], 5: [0.263, -0.809], 6: [-0.3, -2.2]}
