@@ -136,5 +136,5 @@ No reader has sent a result yet. These are the causes that we expect.
 
 ## Change one thing
 
-- Use warm water from the tap, 50 °C at most, for a new pinch of starch. Does it still stay cloudy?
-- Let the adult put the *same* solid into two of the five cups and leave one solid out. Do you notice it, or do you find five names?
+- Let the adult take warm water from the tap, 50 °C at most, for a new pinch of starch. Does it still stay cloudy?
+- Let the adult put the *same* solid into two of the five cups and leave one solid out. Do you notice it, or do you find five names? If the double one is table salt, the adult carries both cups of salt water out of the room before the tester comes out of its box.
