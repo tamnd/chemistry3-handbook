@@ -2,7 +2,7 @@
 title: Answers to the test
 ---
 
-These are the answers to the twelve questions of @sec:f3-are-you-ready. The answers to the questions inside a chapter stand at the end of that chapter, with the solutions of its problems.
+These are the answers to the twelve questions of @sec:f3-are-you-ready. The answers to the questions inside a chapter stand at the end of that chapter, and the solutions of the problems have an appendix of their own.
 
 1. Chlorine, because the number of protons names the element. The mass number is $17 + 18 = 35$.
 2. $(76 \times 35 + 24 \times 37)/100 = 35.48$. No single atom has this mass. The value for chlorine in the table is 35.45, because the masses and the shares there are not rounded.
