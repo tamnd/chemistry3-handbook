@@ -1,5 +1,5 @@
 title: Atomic Weights
-budget: 36
+budget: 45
 concepts: [isotopic-abundance, isotope-delta, standard-atomic-weight]
 figures: [f3-12-opening, f3-12-chlorine-again, f3-12-seesaw-of-isotopes, f3-12-one-in-6400, f3-12-three-views-two-hydrogens, f3-12-ratio-against-a-standard, f3-12-delta-ruler, f3-12-delta-to-weight,
   f3-12-interval-of-hydrogen, f3-12-measure-or-nature, f3-12-interval-elements, f3-12-table-changes,
@@ -13,4 +13,4 @@ figures: [f3-12-opening, f3-12-chlorine-again, f3-12-seesaw-of-isotopes, f3-12-o
 sims: []
 data: [usgs-rivers-2000]
 sources: [possolo2015, nistisotopes2015, usgsranges2002, usgsrivers2000,
-  usgsclocks2001, usgsage2007, raynercanham2000, usgsbelt1984, usgslead1995, poisoncontrolbattery2026]
+  usgsclocks2001, usgsage2007, richards1914, richards1919, nobelrichards1914, nobelsoddy1921, aston1922, usgsbelt1984, usgslead1995, poisoncontrolbattery2026]

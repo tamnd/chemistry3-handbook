@@ -5,12 +5,12 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Stefanie Horovitz was born in Warsaw in 1887 and grew up in Vienna. She had a doctorate in organic chemistry. At the Radium Institute she separated lead from the residues of the ore and weighed it to a hundredth of a milligram, together with Otto Hönigschmid. He wrote to Lise Meitner about this work on a Sunday: "we are still sitting in the laboratory at 6 o'clock" [@raynercanham2000, p. 104]. The two also showed that "ionium", which had been taken for an element of its own and had the symbol Io, was an isotope of thorium. After the First World War she went to Warsaw and left chemistry. She and her sister were murdered by the Nazis. The letter that tells of it gives the year 1940 [@raynercanham2000, p. 105].
+Two kinds of lead with two weights: are they two substances? For a meeting in December 1918 Richards wrote an address about the ways in which people had tried to tell them apart. It was not given there, but it was printed. The lines of light looked the same. The melting points were the same. A wire of one lead joined to a wire of the other gave no voltage when the joint was heated. In his laboratory somebody dissolved the salt of a mixed lead and let it crystallise, a thousand times over, and the first crystals and the last solution still had the same atomic weight [@richards1919, p. 8 to 10]. Only the weight told them apart, and the density with it.
 
-Ellen Gleditsch gave Richards his purest leads of uranium. Later she turned the question round. Irène Curie had reported a salt whose chlorine was heavier than usual. Gleditsch and Samdahl found the reason: there was bromide in the sample. She went on to measure chlorine from many minerals, and it had the same atomic weight in all of them [@raynercanham2000, p. 106]. So of two surprising results one was a discovery, and the other was a dirty sample. Both were found by people who weighed once more.
+Hönigschmid and Horovitz then took up another case. "Ionium" was a radioactive substance from uranium ores, and people had given it a name and a symbol of its own. A sample with thorium and ionium together had an atomic weight of 231.51, and pure thorium had 232.12 [@nobelsoddy1921, p. 396]. So ionium was a lighter form of thorium, and the table of the elements lost a name.
 :::
 
-Today the table gives chlorine an interval as well, [35.446, 35.457]. Does this say that Gleditsch was wrong? No. The interval is 0.011 wide, and a difference of this size could easily be hidden in the weighings of her time.
+When the news of the light lead came out, the people at Harvard added a remark. Copper, silver, iron, sodium and chlorine had kept one atomic weight there, whatever the source was [@richards1914]. Today the table gives chlorine an interval, [35.446, 35.457]. Does this say that Harvard was wrong? No. The interval is 0.011 wide, and a difference of this size could easily be hidden in the weighings of that time.
 
 ## Three open questions
 
@@ -24,6 +24,8 @@ And our reasons for the season in the rivers, in @lab:awt-rivers, are guesses. A
 
 The guide behind the opening prints 1.0079837 for the juice and 1.0079813 for the tap water [@possolo2015, example E33]. If you go through @der:awt-from-delta with the deltas that the same guide gives, you get 1.0079843 and 1.0079791. We and a second reader computed them separately. In the computer code of the guide two of its steps seem to exchange the labels of the isotopes. The conclusion is the same with both pairs of numbers: the two glasses differ by more than their uncertainties allow. We print the numbers that you can recompute.
 
+The lecture of Soddy prints 206.46 for the lead from Morogoro and calls it one of the two lowest values [@nobelsoddy1921, p. 396]. The same page has 206.05 as the lowest value of all, and the book of Aston has 206.046. So a zero is missing in the lecture, and we print 206.046.
+
 The guide names papers behind its data, for the juices and for the table with intervals. We know these by title only.
 
 ## Where it goes
@@ -32,7 +34,7 @@ Volume P1, Chapter 4, builds the mass spectrometer that sorted the atoms here. T
 
 ## Other books
 
-The survey of the isotopes in nature is long and rich, and it can be opened anywhere [@usgsranges2002]. It has a chapter for each of twenty elements, with a drawing of all materials on one ruler. The guide on uncertainty has the juice and the carbon dioxide among many other examples [@possolo2015]. For the story of lead read the article on Horovitz, Gleditsch and Hitchins [@raynercanham2000].
+The survey of the isotopes in nature is long and rich, and it can be opened anywhere [@usgsranges2002]. It has a chapter for each of twenty elements, with a drawing of all materials on one ruler. The guide on uncertainty has the juice and the carbon dioxide among many other examples [@possolo2015]. For the story of lead read the address of Richards, which he wrote for people of all sciences [@richards1919].
 
 ## Talk about it
 

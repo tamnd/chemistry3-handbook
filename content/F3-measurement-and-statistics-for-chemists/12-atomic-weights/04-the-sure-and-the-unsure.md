@@ -35,14 +35,14 @@ Now think of a rock with much uranium and hardly any lead. After a thousand mill
 This was once a surprise. For generations chemists had taken it for granted that an element has one atomic weight. Around 1913 the new idea of isotopes said something else: lead from uranium should have a weight near 206, and lead from thorium near 208. Who could measure it well enough to be believed?
 
 ::: experiment xp:awt-lead-of-uranium (One element, two weights)
-In Vienna, Stefanie Horovitz separated lead from the residues of the uranium ore of St. Joachimstal. With Otto Hönigschmid she found its atomic weight by weighing, to a hundredth of a milligram. The result was 206.736. Ordinary lead gave 207.190 in the same laboratory. With ores from other mines they came down to 206.046. At Harvard, Theodore Richards measured lead that Ellen Gleditsch had extracted from uranium ores, and got values down to 206.08. For the other side Ada Hitchins separated lead from a thorium ore for Frederick Soddy, and he reported 207.74 [@raynercanham2000]. @fig:awt-lead-of-1914 has them all.
+Theodore Richards of Harvard was known for the best atomic weights of his time. People from several countries sent him lead from uranium ores, among them Ellen Gleditsch of Norway [@nobelrichards1914]. In 1914 the lead of a Bohemian ore gave him 206.6, and ordinary lead gave 207.19. Gleditsch sent lead from selected crystals of a clean Norwegian mineral, and it had the lowest weight of all his samples, 206.08 [@richards1919]. In Vienna, Otto Hönigschmid and Stefanie Horovitz worked on the same question [@nobelsoddy1921]. The lead of a clean mineral from Morogoro in East Africa gave 206.046 there. For the other side Frederick Soddy had taken lead out of a thorium mineral from Ceylon, and Hönigschmid found 207.77 for it [@aston1922, p. 17 and 18]. @fig:awt-lead-of-1914 has them all.
 :::
 
 ::: figure fig:awt-lead-of-1914 {fig=f3-12-lead-of-1914 width=0.9}
-Lead from different ores, as it was measured from 1914 on. Values: [@raynercanham2000]. We know the papers of that time only through this article.
+Lead from different ores, as it was measured from 1914 on. The four values of Harvard are in [@richards1919, p. 5 and 6], the two of Vienna in [@aston1922, p. 17 and 18].
 :::
 
-A gap of half a unit cannot be blamed on a scale that is good to a thousandth. The atomic weight of lead depends on the mine.
+A gap of a whole unit cannot be blamed on a scale that is good to a thousandth. The atomic weight of lead depends on the mine.
 
 Compare the dots in @fig:awt-lead-of-1914 with the interval of today. What must be in a lead at its ends? At 206.14 at least 83 of 100 atoms are ²⁰⁶Pb, even if all the others are only one unit heavier. (Here we leave out the rare ²⁰⁴Pb.) At 207.94 at least 96 of 100 are ²⁰⁸Pb. These are the leads of uranium and thorium rocks, and hardly anybody has one of them in a bottle. The two lowest dots are even outside. The table makes no promise for the inside of a uranium mineral.
 
