@@ -537,14 +537,14 @@
 - id: diastereotopic
   term:
     en: diastereotopic
-  home: A2/12-two-hands
+  home: A2/12-two-hands/04-two-hydrogens-that-are-not-twins
   prerequisites: [diastereomers, equivalent-nuclei]
 - id: chiral-derivatising-agent
   term:
     en: chiral helper
   forms:
     en: [chiral helpers]
-  home: A2/12-two-hands
+  home: A2/12-two-hands/03-a-helper-with-a-hand
   prerequisites: [enantiomers, diastereomers]
 - id: structure-revision
   term:
