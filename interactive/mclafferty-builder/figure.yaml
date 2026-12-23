@@ -38,10 +38,10 @@ say:
     vi: "Mạch ngắn nhất làm được việc này. Carbon 4 là đầu mạch, và ethene rời đi."
   far:
     en: "The longer chain makes the alkene heavier. The peak of the ion does not move."
-    vi: "Mạch dài hơn làm alkene nặng hơn. Đỉnh của ion không dịch chuyển."
+    vi: "Mạch dài hơn làm alkene nặng hơn. Pic của ion không dịch chuyển."
   near:
     en: "A CH₃ group on carbon 2 stays with the ion. Each one moves the peak up by 14."
-    vi: "Nhóm CH₃ trên carbon 2 ở lại với ion. Mỗi nhóm đẩy đỉnh lên thêm 14."
+    vi: "Nhóm CH₃ trên carbon 2 ở lại với ion. Mỗi nhóm đẩy pic sang phải 14 đơn vị."
 # By hand: CH2=C(OH)- is 43, and H, CH3, OCH3 and C2H5 add 1, 15, 31 and 29. Hexanal: 44 + 56 = 100. Methyl butanoate: 74 + 28 = 102.
 checks:
   - in: {beside: 1, two: 0, far: 2}
