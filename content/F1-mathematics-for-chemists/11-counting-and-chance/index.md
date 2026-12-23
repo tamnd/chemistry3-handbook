@@ -10,7 +10,7 @@ The bacterium *Escherichia coli* is a rod with round ends. A cell that has stopp
 
 You need one line for it. At pH 7.5 a litre has $10^{-7.5}$ mol of them, and so
 
-$$ 1.5\times10^{-15}\ \mathrm{L} \times 10^{-7.5}\ \mathrm{mol/L} \times \const[4]{N_A} = 29. $$
+$$ \qty{1.5}{}\times10^{-15}\ \mathrm{L} \times 10^{-\qty{7.5}{}}\ \mathrm{mol/L} \times \const[4]{N_A} = 29. $$
 
 Twenty-nine! "Free" means that no protein and no buffer holds the ion at this moment. The cell is full of proteins, and all its chemistry runs at this pH. But the ions that make the pH would fit on a hand-written list.
 

@@ -325,7 +325,7 @@ $D = 6$: ring, CHO (192.9 and 10.10) and an acid (166.6 and 13.40). DMSO does no
 ::: solution exr:cld-file-20
 $D = 4$, but only two hydrogen atoms sit on C=C, and they share 3.5 Hz. A ring of furan costs 3, and the CHO at 177.3 and 9.53 costs 1.
 
-*Where the case turns.* The step of 3.5 Hz. It is the step between the protons 3 and 4 of furan (Chapter 8). So positions 2 and 5 carry the groups. The proton at 6.39 has a second small step of 0.8 Hz with three neighbours. This is the CH₃ beside it, over four bonds.
+*Where the case turns.* The step of 3.5 Hz. Neighbours on a ring of benzene share about 8 Hz (Chapter 8), so this is another ring. In a ring of furan the protons 3 and 4 share a step of this size. So positions 2 and 5 carry the groups. The proton at 6.39 has a second small step of 0.8 Hz with three neighbours. This is the CH₃ beside it, over four bonds.
 
 *Rivals.* 1-(Furan-2-yl)ethanone has a ketone and three hydrogen atoms on the ring. Benzene-1,4-diol has two carbon lines.
 

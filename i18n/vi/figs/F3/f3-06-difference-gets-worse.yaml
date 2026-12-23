@@ -1,0 +1,4 @@
+"$y$, in percent of $x$": "$y$, phần trăm của $x$"
+"uncertainty of $x - y$, in percent of it": "độ không đảm bảo của $x - y$, phần trăm của hiệu"
+"$x$ and $y$: 0.1\\%": "$x$ và $y$: 0,1\\%"
+"A curve of the uncertainty of a difference in percent, against the size of the second number in percent of the first. It starts at 0.1, is 0.2 at 50 percent and 1.3 at 90 percent, and shoots up to 14 at 99 percent.": "Đường cong của độ không đảm bảo của một hiệu, tính bằng phần trăm, theo độ lớn của số thứ hai, tính bằng phần trăm của số thứ nhất. Nó bắt đầu ở 0,1, bằng 0,2 ở 50 phần trăm và 1,3 ở 90 phần trăm, rồi vọt lên 14 ở 99 phần trăm."
