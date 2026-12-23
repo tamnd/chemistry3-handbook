@@ -1,7 +1,7 @@
 ---
 title: Đếm một chất khí
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/04-counting-a-gas.md
-source_hash: 1b22e13b
+source_hash: fac99faf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

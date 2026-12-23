@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/solutions.md
-source_hash: b759a434
+source_hash: c9490abb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -192,9 +192,9 @@ Trong khí ấm hơn, các phân tử cách xa nhau hơn, và nhiều phân tử
 :::
 
 ::: solution exr:mol-room-of-one
-Một mol có khối lượng $M$, nên có thể tích $M/\varrho$. Chia thể tích ấy cho $N_\mathrm{A}$ hạt: mỗi hạt được $a^3 = M/(\varrho\,N_\mathrm{A})$. Với nước, $18{,}015/(0{,}997 \times 6{,}022\times10^{23}) = 3{,}00\times10^{-23}$ cm³, và căn bậc ba là $3{,}11\times10^{-8}$ cm. Với sắt, 55,845 và 7,87 cho $2{,}28\times10^{-8}$ cm.
+Một mol có khối lượng $M$, nên có thể tích $M/\rho$. Chia thể tích ấy cho $N_\mathrm{A}$ hạt: mỗi hạt được $a^3 = M/(\rho\,N_\mathrm{A})$. Với nước, $18{,}015/(0{,}997 \times 6{,}022\times10^{23}) = 3{,}00\times10^{-23}$ cm³, và căn bậc ba là $3{,}11\times10^{-8}$ cm. Với sắt, 55,845 và 7,87 cho $2{,}28\times10^{-8}$ cm.
 
-Với chất khí, $M/\varrho$ là thể tích mol, nên $a = (V_\mathrm{m}/N_\mathrm{A})^{1/3}$, và trong đó không có gì phụ thuộc vào loại khí. Với 24 790 cm³ thì được $3{,}45\times10^{-7}$ cm. Ở nước và sắt, khối lập phương chỉ to chừng bằng chính phân tử, vậy các phân tử chạm vào nhau. Ở chất khí, cạnh dài gấp khoảng mười lần. Kiểm tra từ một phía khác: @sec:counting-a-gas đã cho 3,5 nm với nitơ.
+Với chất khí, $M/\rho$ là thể tích mol, nên $a = (V_\mathrm{m}/N_\mathrm{A})^{1/3}$, và trong đó không có gì phụ thuộc vào loại khí. Với 24 790 cm³ thì được $3{,}45\times10^{-7}$ cm. Ở nước và sắt, khối lập phương chỉ to chừng bằng chính phân tử, vậy các phân tử chạm vào nhau. Ở chất khí, cạnh dài gấp khoảng mười lần. Kiểm tra từ một phía khác: @sec:counting-a-gas đã cho 3,5 nm với nitơ.
 :::
 
 ## Cho một buổi tối dài

@@ -1,0 +1,33 @@
+# S13, chapter 9. A place is chosen, Moseley's line gives the root of the frequency, and the root gives the wavelength of the strong line.
+# The ten grey lines are the metals of 1913, from data/P1/moseley-1914. The still picture is figs/S13/s13-09-stretch-the-line.py.
+inputs:
+  - key: place
+    label: {en: "Place", vi: "Vị trí"}
+    min: 19
+    max: 32
+    step: 1
+    start: 21
+readout:
+  - key: root
+    label: {en: "Root of the frequency", vi: "Căn của tần số"}
+    digits: 3
+  - key: wave
+    label: {en: "Wavelength of the strong line", vi: "Bước sóng của vạch mạnh"}
+    unit: nm
+    digits: 3
+say:
+  measured:
+    en: "A metal of the plate of 1913. Its grey line lies under the red one."
+    vi: "Một kim loại trên tấm phim năm 1913. Vạch xám của nó nằm dưới vạch đỏ."
+  foretold:
+    en: "This one is not on the plate. The line tells you where to look."
+    vi: "Nguyên tố này không có trên tấm phim. Đường thẳng cho biết phải tìm ở đâu."
+# By hand. Place 21: 0.0498 x 19.92 = 0.992, its square 0.984, and 0.2998/0.984 = 0.305. Place 29: 0.0498 x 27.92 = 1.390, square
+# 1.933, 0.155 nm (measured 0.1549). Place 32: 0.0498 x 30.92 = 1.540, square 2.371, 0.126 nm.
+checks:
+  - in: {place: 21}
+    out: {root: 0.992, wave: 0.305, say: foretold}
+  - in: {place: 29}
+    out: {root: 1.39, wave: 0.155, say: measured}
+  - in: {place: 32}
+    out: {root: 1.54, wave: 0.126, say: foretold}

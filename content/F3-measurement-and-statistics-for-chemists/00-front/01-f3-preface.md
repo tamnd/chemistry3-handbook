@@ -2,7 +2,7 @@
 title: Preface
 ---
 
-Somebody fills a syringe with water, five times, and empties it into a cup on a kitchen scale. That makes 50 mL, and the display says 50.7 g. One division gives the density of the water: 1.015 g/mL. The table in a book has 0.998. Who is wrong: the table, the scale, the syringe, or the person with the wet sleeves?
+Somebody fills a syringe with water, five times, and empties it into a cup on a kitchen scale. That makes 50 mL, and the display says 50.7 g. One division gives 1.014 g/mL, and with a small correction for the air the density of the water is 1.015 g/mL. The table in a book has 0.998. Who is wrong: the table, the scale, the syringe, or the person with the wet sleeves?
 
 Nobody can say yet. The number came without the one thing that would let us judge it. How far may it be from the truth, before we have to look for a reason? If the answer is "three hundredths", all is well. If it is "one thousandth", then something is wrong, or something is waiting to be found. The digits 1.015 are the same in both cases.
 

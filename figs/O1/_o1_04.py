@@ -7,9 +7,11 @@ arrow, and the strip of turmeric.
 A wrong arrow is drawn with `bent` of _o1 in the colour of the wrong. No record can hold it.
 """
 
+from dataclasses import replace
+
 import numpy as np
 
-from _o1 import RIGHT, STRUT, WRONG, bent, cross, hook, page, state, tint
+from _o1 import RIGHT, STRUT, WRONG, bent, cross, hook, page, put, state, tint
 
 from chb.figlib import molecules
 
@@ -19,6 +21,13 @@ YELLOW, RED = "#F5C518", "#A93226"            # the dye of turmeric in water or 
 
 def step(name):
     return molecules.mechanism(f"mechanisms/{name}.yaml")
+
+
+def part(name, *keep):
+    """The record with only some arrows of its first state (from 1): a drawing where an arrow is missing."""
+    m = step(name)
+    first = m.states[0]
+    return replace(m, states=[replace(first, arrows=[first.arrows[k - 1] for k in keep]), *m.states[1:]])
 
 
 def outer(mol):
@@ -97,5 +106,5 @@ def strip(c, x0, y0, x1, y1, fields):
     return at
 
 
-__all__ = ["RED", "RIGHT", "STRUT", "WRONG", "YELLOW", "bent", "bubble", "cross", "hook", "lone", "middle", "outer", "page", "ring",
+__all__ = ["RED", "RIGHT", "STRUT", "WRONG", "YELLOW", "bent", "bubble", "cross", "hook", "lone", "middle", "outer", "page", "part", "put", "ring",
            "state", "step", "strip", "table", "tint", "under", "way", "words"]

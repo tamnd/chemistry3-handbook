@@ -1,0 +1,43 @@
+# S13, chapter 9. The periodic table up to neodymium, filled cell by cell in the order of the mass or in the order of the proton number.
+# The masses are those of elements.yaml. Technetium has no mass there, because it has no mixture in nature: it stays in its place.
+# The still picture is figs/S13/s13-09-order-by-mass-or-charge.py.
+inputs:
+  - key: order
+    label: {en: "Order: 1 by the mass, 2 by the proton number", vi: "Thứ tự: 1 theo khối lượng, 2 theo số proton"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: filled
+    label: {en: "Cells filled", vi: "Số ô đã điền"}
+    min: 1
+    max: 60
+    step: 1
+    start: 60
+readout:
+  - key: wrong
+    label: {en: "Elements in a wrong place", vi: "Số nguyên tố đứng sai chỗ"}
+    digits: 0
+say:
+  early:
+    en: "By the mass, and no mistake yet. Fill more cells."
+    vi: "Theo khối lượng, và chưa có chỗ nào sai. Hãy điền thêm ô."
+  mass:
+    en: "By the mass. Each red cell holds the element of the place before it or after it."
+    vi: "Theo khối lượng. Mỗi ô đỏ chứa nguyên tố của vị trí ngay trước hoặc ngay sau nó."
+  charge:
+    en: "By the proton number. Each element stands with its family."
+    vi: "Theo số proton. Mỗi nguyên tố đứng cùng họ của mình."
+# By hand. Potassium (39.10) comes before argon (39.95): with 17 cells no mistake, with 18 one (potassium in the place of argon), with
+# 19 two. Nickel (58.69) before cobalt (58.93) makes four, iodine (126.90) before tellurium (127.60) six.
+checks:
+  - in: {order: 1, filled: 17}
+    out: {wrong: 0, say: early}
+  - in: {order: 1, filled: 18}
+    out: {wrong: 1, say: mass}
+  - in: {order: 1, filled: 30}
+    out: {wrong: 4, say: mass}
+  - in: {order: 1, filled: 60}
+    out: {wrong: 6, say: mass}
+  - in: {order: 2, filled: 60}
+    out: {wrong: 0, say: charge}

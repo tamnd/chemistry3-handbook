@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure s13-01-neutral-means-equal from figs/S13/s13-01-neutral-means-equal.py, function neutral; fig:ray-neutral -->
-<metadata id="m3-figure">{"name": "s13-01-neutral-means-equal", "source": "figs/S13/s13-01-neutral-means-equal.py", "function": "neutral", "labels": ["fig:ray-neutral"], "sha256": "41226031df8bb0d23d58b4d2c127910dcc622592ef8e4476ae7600f7449256dd", "kind": "particles", "alt": "Two boxes. The left one has ten plus and ten minus in pairs, and under it stands 10 minus 10 equals 0. The right one has ten plus and nine minus. An arrow shows the tenth minus outside the box, and one plus has no partner. Under it stands 10 minus 9 equals plus 1."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-neutral-means-equal", "source": "figs/S13/s13-01-neutral-means-equal.py", "function": "neutral", "labels": ["fig:ray-neutral"], "sha256": "34af98f4b7bc7a46edcdd0b40715300b68d77572a62bec289316fea7f0c5be83", "kind": "particles", "alt": "Two boxes. The left one has ten plus and ten minus in pairs, and under it stands 10 minus 10 equals 0. The right one has ten plus and nine minus. An arrow shows the tenth minus outside the box, and one plus has no partner. Under it stands 10 minus 9 equals plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

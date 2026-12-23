@@ -31,8 +31,8 @@ The smallest chance that the count can give, for two groups of the same size. Be
 For the fifteen fillings nobody writes the ways down. We count them first, and a computer goes through them.
 
 ::: derivation der:two-count (One way in 6435) {lean="none: a count of the ways to choose; the last step compares numbers of a data file, which its program checks"}
-1. For the first card of the "air" there are 15 choices, for the second 14, and for the seventh 9. That makes $15 \cdot 14 \cdot 13 \cdot 12 \cdot 11 \cdot 10 \cdot 9 = 32\,432\,400$ rows of seven cards.
-2. The order inside a hand does not matter. Seven cards can lie in $7 \cdot 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 5040$ orders. So there are $32\,432\,400/5040 = 6435$ different hands.
+1. For the first card of the "air" there are 15 choices, for the second 14, and for the seventh 9. That makes $15 \cdot 14 \cdot 13 \cdot 12 \cdot 11 \cdot 10 \cdot 9 = 32{,}432{,}400$ rows of seven cards.
+2. The order inside a hand does not matter. Seven cards can lie in $7 \cdot 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 5040$ orders. So there are $32{,}432{,}400/5040 = 6435$ different hands.
 3. If the source makes no difference, each hand is as likely as each other.
 4. The seven fillings from the air are the seven heaviest of all. So no other hand has a gap as large as 0.0106 g. The hand of the seven lightest cards has the largest gap to the other side, and it is 0.0099 g.
 5. The chance of a gap of 0.0106 g or more, to either side, is one in 6435. This is 0.00016, or 0.016 percent.
@@ -79,4 +79,4 @@ One more thing is taken for granted. The cards test the whole label and not only
 4. Five samples of one flour are analysed on Monday and five of another on Tuesday. The five results of Tuesday are the five highest, so $P$ is two in 252. What else could have made the gap?
 :::
 
-Fifteen cards need 6435 deals, and twenty in two tens need 184 756. Today a computer does this while you blink. In 1908 nobody had one, and a chemist in a brewery needed answers from a handful of samples. He found a way without going through the deals.
+Fifteen cards need 6435 deals, and twenty in two tens need 184,756. Today a computer does this while you blink. In 1908 nobody had one, and a chemist in a brewery needed answers from a handful of samples. He found a way without going through the deals.

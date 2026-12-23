@@ -56,7 +56,7 @@ Six folds of one sheet. The square gets smaller, and the number of layers double
 
 **You see:** a sheet that floats when you let it fall, and that has a mass of less than 4 grams (@fig:prp-lab-three-views). The small square from the same sheet feels like a piece of metal.
 
-**The particles:** in aluminium each atom has the room of a cube with an edge of 0.255 nm. So a foil of 15 thousandths of a millimetre is about 59 000 atoms thick. One such thousandth is a micrometre, 1 µm.
+**The particles:** in aluminium each atom has the room of a cube with an edge of 0.255 nm. So a foil of 15 thousandths of a millimetre is about 59,000 atoms thick. One such thousandth is a micrometre, 1 µm.
 
 **The symbols:** the volume of a sheet is its area times its thickness $t$, and the mass is $\rho$ times the volume. So
 $$ t = \frac{m}{\rho\,a\,b}. $$ {#eq:prp-foil}
@@ -120,7 +120,7 @@ Eight layers in a pile. (a) What the formula thinks. (b) What lies on the table:
 These are the causes that we expect, because nobody has sent us a result yet.
 
 - **The scale shows 0.00 g, or it jumps.** Some scales take a slow, small load for a walk of their own zero. Lay the pencil on the pan first, press the button for zero, and then lay the foil on it.
-- **The thickness is off by ten or by a hundred.** The mass is in grams, the density in g/cm³ and the sides in centimetres. Then $t$ comes out in centimetres, and 1 cm is 10 000 µm.
+- **The thickness is off by ten or by a hundred.** The mass is in grams, the density in g/cm³ and the sides in centimetres. Then $t$ comes out in centimetres, and 1 cm is 10,000 µm.
 - **The pile is higher than 7 mm.** The folds spring up. Press each fold with the book again, and read the height while the book lies on the pile. Then the thickness of the cover does not count, because you read to its lower side.
 - **The sixth fold does not go.** Stop at five folds, 32 layers in each square and 128 in the pile. What does this do to the percent of the second road?
 
