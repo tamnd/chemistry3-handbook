@@ -1,0 +1,86 @@
+# A1, chapter 13. Analyses made with dice: four errors for each, added with their signs. The still picture is figs/A1/a1-13-dice-for-a-budget.py, a throw of another computer program.
+inputs:
+  - key: throws
+    label: {en: "Analyses: 1 = ten, 2 = a hundred, 3 = a thousand", vi: "Số phép phân tích: 1 = mười, 2 = một trăm, 3 = một nghìn"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: game
+    label: {en: "Number of the throw", vi: "Lần gieo số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+  - key: iodine
+    label: {en: "Iodine, percent", vi: "Iodine, phần trăm"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.3
+  - key: eye
+    label: {en: "End point, percent", vi: "Điểm cuối, phần trăm"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.6
+  - key: glass
+    label: {en: "Glass, percent", vi: "Thủy tinh, phần trăm"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.1
+  - key: repeats
+    label: {en: "Repeats, percent", vi: "Lặp lại, phần trăm"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.4
+readout:
+  - key: squares
+    label: {en: "Width from the squares", vi: "Độ rộng tính từ các bình phương"}
+    unit: "%"
+    digits: 2
+  - key: heap
+    label: {en: "Width of the heap", vi: "Độ rộng của đống"}
+    unit: "%"
+    digits: 2
+  - key: beyond
+    label: {en: "Analyses beyond the straight sum", vi: "Số phép phân tích vượt quá tổng cộng thẳng"}
+    digits: 0
+say:
+  none:
+    en: "No source has a doubt, so all results are the same. No laboratory is like this."
+    vi: "Không nguồn nào có độ không đảm bảo, nên mọi kết quả đều như nhau. Không phòng thí nghiệm nào như vậy."
+  few:
+    en: "Ten analyses say little about a width. Take the next throw and see how much the heap changes."
+    vi: "Mười phép phân tích nói được rất ít về một độ rộng. Hãy gieo lần khác và xem đống thay đổi bao nhiêu."
+  one:
+    en: "Only one source is left. Now the straight sum and the squares are the same number, and about 32 of 100 results lie beyond it."
+    vi: "Chỉ còn một nguồn. Bây giờ tổng cộng thẳng và các bình phương cho cùng một số, và khoảng 32 trong 100 kết quả nằm ngoài nó."
+  some:
+    en: "A hundred analyses begin to look like the bell, and the two widths come near to each other."
+    vi: "Một trăm phép phân tích bắt đầu giống hình chuông, và hai độ rộng tiến lại gần nhau."
+  many:
+    en: "A thousand analyses follow the bell from the squares. The straight sum of the sources lies further out than this width."
+    vi: "Một nghìn phép phân tích đi theo hình chuông tính từ các bình phương. Tổng cộng thẳng của các nguồn nằm xa hơn độ rộng này."
+# From a second program (Python) with the same rule for the random numbers, written again with whole numbers of 32 bits.
+checks:
+  - in: {throws: 3, game: 1, iodine: 0.3, eye: 0.6, glass: 0.1, repeats: 0.4}
+    out: {squares: 0.7874007874011811, heap: 0.7525399122725317, beyond: 65, say: many}
+  - in: {throws: 3, game: 2, iodine: 0.3, eye: 0.6, glass: 0.1, repeats: 0.4}
+    out: {squares: 0.7874007874011811, heap: 0.8205569093567061, beyond: 94, say: many}
+  - in: {throws: 2, game: 1, iodine: 0.3, eye: 0.6, glass: 0.1, repeats: 0.4}
+    out: {squares: 0.7874007874011811, heap: 0.7787114221992681, beyond: 5, say: some}
+  - in: {throws: 1, game: 1, iodine: 0.3, eye: 0.6, glass: 0.1, repeats: 0.4}
+    out: {squares: 0.7874007874011811, heap: 0.6691653350918197, beyond: 0, say: few}
+  - in: {throws: 1, game: 2, iodine: 0.3, eye: 0.6, glass: 0.1, repeats: 0.4}
+    out: {squares: 0.7874007874011811, heap: 0.8705148267780757, beyond: 1, say: few}
+  - in: {throws: 3, game: 5, iodine: 0.5, eye: 0.5, glass: 0.5, repeats: 0.5}
+    out: {squares: 1.0, heap: 1.0179690142869267, beyond: 52, say: many}
+  - in: {throws: 3, game: 7, iodine: 0.0, eye: 0.6, glass: 0.0, repeats: 0.0}
+    out: {squares: 0.6, heap: 0.6001134619180969, beyond: 326, say: one}
+  - in: {throws: 2, game: 3, iodine: 1.0, eye: 0.0, glass: 0.2, repeats: 0.7}
+    out: {squares: 1.2369316876852983, heap: 1.0593457486404743, beyond: 9, say: some}
+  - in: {throws: 3, game: 1, iodine: 0.0, eye: 0.0, glass: 0.0, repeats: 0.0}
+    out: {squares: 0.0, heap: 0.0, beyond: 0, say: none}

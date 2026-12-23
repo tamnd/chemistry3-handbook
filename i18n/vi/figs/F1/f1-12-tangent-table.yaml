@@ -1,0 +1,6 @@
+"curve": "đường cong"
+"tangent at 0": "tiếp tuyến tại 0"
+"true at 0.10": "đúng tại 0,10"
+"tangent at 0.10": "tiếp tuyến ở 0,10"
+"error": "sai số"
+"A table of five curves, their tangents at zero, the true value and the value of the tangent at 0.10, and the error. The exponential: 1 plus x, 1.1052 and 1.1000, 0.5 percent too low. The logarithm of 1 plus x: x, 0.0953 and 0.1000, 4.9 percent too high. The root: 1 plus half of x, 0.1 percent too high. One over 1 plus x: 1 minus x, 1.0 percent too low. The sine: x, 0.2 percent too high.": "Một bảng có năm đường cong, tiếp tuyến của chúng tại không, giá trị đúng và giá trị của tiếp tuyến ở 0,10, và sai số. Hàm mũ: 1 cộng x, 1,1052 và 1,1000, quá thấp 0,5 phần trăm. Logarit của 1 cộng x: x, 0,0953 và 0,1000, quá cao 4,9 phần trăm. Căn bậc hai: 1 cộng nửa x, quá cao 0,1 phần trăm. Một chia cho 1 cộng x: 1 trừ x, quá thấp 1,0 phần trăm. Sin: x, quá cao 0,2 phần trăm."

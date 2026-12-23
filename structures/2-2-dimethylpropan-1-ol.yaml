@@ -1,0 +1,14 @@
+id: 2-2-dimethylpropan-1-ol
+name: 2,2-dimethylpropan-1-ol
+formula: C5H12O
+charge: 0
+smiles: "CC(C)(C)CO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.789, 0.866]
+    - [-0.289, 0]
+    - [0.211, -0.866]
+    - [-1.155, -0.5]
+    - [0.577, 0.5]
+    - [1.443, 0]
