@@ -1,1 +1,2 @@
 - Added: F5 Chapter 5, "Fitting", in Vietnamese, with its 42 figures and the words of fitting in the glossary.
+- Fixed: the interactive picture of the bag of runs says "độ phân tán" in Vietnamese, as the glossary does.
