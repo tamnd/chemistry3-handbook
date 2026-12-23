@@ -34,10 +34,10 @@ say:
 # with 400 of its functions, in figs/Q1/q1-09-add-a-bump.py with 160.
 checks:
   - in: {h: 1}
-    out: {first: 0.198363, right: 0.180806, miss: -17.5572, say: bump}
+    out: {first: 0.1983631643083466, right: 0.18080596449204467, miss: -17.55719981630194, say: bump}
   - in: {h: -1}
-    out: {first: -0.198363, right: -0.217529, miss: -19.166, say: hole}
+    out: {first: -0.1983631643083466, right: -0.21752919662947517, miss: -19.16603232112857, say: hole}
   - in: {h: 2}
-    out: {first: 0.396726, right: 0.330003, miss: -66.723, say: bump}
+    out: {first: 0.3967263286166932, right: 0.33000336197365054, miss: -66.72296664304267, say: bump}
   - in: {h: 0}
     out: {first: 0, right: 0, miss: 0, say: flat}

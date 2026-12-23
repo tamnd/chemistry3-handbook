@@ -43,6 +43,6 @@ checks:
   - in: {D: 0, b: 0.3}
     out: {shift: 0.3, share: 50, say: equal}
   - in: {D: 2, b: 0.1}
-    out: {shift: 0.0049876, share: 0.24814, say: far}
+    out: {shift: 0.00498756211208895, share: 0.2481404895005368, say: far}
   - in: {D: 0.5, b: 0}
     out: {shift: 0, share: 0, say: still}

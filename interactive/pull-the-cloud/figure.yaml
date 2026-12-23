@@ -33,8 +33,8 @@ say:
 # By hand: at F = 0.03 the dipole is 4.5 times 0.03 = 0.135, the energy is -2.25 times 0.0009 = -0.002025, and 0.135 bohr are 7.1439 pm.
 checks:
   - in: {F: 0.03}
-    out: {dipole: 0.135, energy: -2.025, pm: 7.1439, say: strong}
+    out: {dipole: 0.135, energy: -2.025, pm: 7.143889500000001, say: strong}
   - in: {F: 0.01}
-    out: {dipole: 0.045, energy: -0.225, pm: 2.3813, say: weak}
+    out: {dipole: 0.045, energy: -0.225, pm: 2.3812965, say: weak}
   - in: {F: 0}
     out: {dipole: 0, energy: 0, pm: 0, say: none}
