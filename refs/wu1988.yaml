@@ -1,0 +1,12 @@
+key: wu1988
+type: report
+authors: [Yung Chi Wu, William F. Koch, Richard A. Durst]
+title: "Standard Reference Materials: Standardization of pH Measurements"
+publisher: "National Bureau of Standards, Special Publication 260-53"
+year: 1988
+url: "https://www.nist.gov/system/files/documents/srm/SP260-53.PDF"
+accessed: 2026-12-23
+open: true
+note: "A work of the US government. It holds the certificates of the phthalate buffer 185f and the borax buffer 187c."
+uses:
+  A1/12: "The test of one glass electrode in five buffers, the second test with one buffer and the perfect slope, the resistance of the glass, the hydrogen electrode, the limits of a pH, and the pH of phthalate and borax from 0 to 50 °C."

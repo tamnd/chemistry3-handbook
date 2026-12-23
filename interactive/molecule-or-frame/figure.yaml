@@ -1,0 +1,55 @@
+# I1, chapter 8. An invented element with four electrons for bonds, and its oxide EO2: two double bonds in a small molecule, or four
+# single bonds in a frame. The start has the two prices of carbon, 804 and 327 kJ/mol. For silicon take 638 and 466.
+# The still picture is figs/I1/i1-08-a-gas-and-a-rock.py, two-ways-to-pay.
+inputs:
+  - key: double
+    label: {en: "One double bond to oxygen", vi: "Một liên kết đôi với oxi"}
+    unit: "kJ/mol"
+    min: 400
+    max: 900
+    step: 1
+    start: 804
+  - key: single
+    label: {en: "One single bond to oxygen", vi: "Một liên kết đơn với oxi"}
+    unit: "kJ/mol"
+    min: 200
+    max: 500
+    step: 1
+    start: 327
+readout:
+  - key: molecule
+    label: {en: "Two double bonds bring", vi: "Hai liên kết đôi mang lại"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: frame
+    label: {en: "Four single bonds bring", vi: "Bốn liên kết đơn mang lại"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: gap
+    label: {en: "Lead of the molecule", vi: "Phần hơn của phân tử"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  molecule:
+    en: "The small molecule lies lower. So it is with carbon."
+    vi: "Phân tử nhỏ nằm thấp hơn. Với cacbon cũng vậy."
+  frame:
+    en: "The frame lies lower. So it is with silicon: 638 and 466."
+    vi: "Khung nằm thấp hơn. Với silic cũng vậy: 638 và 466."
+  near:
+    en: "The two ways bring almost the same. This bill is too rough to decide."
+    vi: "Hai cách mang lại gần như nhau. Phép tính này quá thô để quyết định."
+# By hand for carbon: 2 x 804 = 1608, 4 x 327 = 1308, and the lead is 300. The line between near and the others is 60 kJ/mol.
+checks:
+  - in: {double: 804, single: 327}
+    out: {molecule: 1608, frame: 1308, gap: 300, say: molecule}
+  - in: {double: 638, single: 466}
+    out: {molecule: 1276, frame: 1864, gap: -588, say: frame}
+  - in: {double: 700, single: 350}
+    out: {molecule: 1400, frame: 1400, gap: 0, say: near}
+  - in: {double: 900, single: 200}
+    out: {molecule: 1800, frame: 800, gap: 1000, say: molecule}
+  - in: {double: 610, single: 320}
+    out: {molecule: 1220, frame: 1280, gap: -60, say: near}
+  - in: {double: 780, single: 362}
+    out: {molecule: 1560, frame: 1448, gap: 112, say: molecule}

@@ -89,7 +89,7 @@ Lượng các chất trong một chu trình mẫu, tính từng bước nhỏ v�
 Hãy nhìn chỗ trũng. Lúc 16 s, hơn một nửa chất xúc tác đang gắn với A. Nó không mất đi đâu. Nó đang làm việc. Nếu bạn dừng phản ứng ở đó và đi tìm chất xúc tác, bạn sẽ thấy ít hơn lượng đã cho vào. Định nghĩa thì nói về lúc cuối.
 
 ::: pitfall pit:cat-no-part (Chất xúc tác không tham gia phản ứng)
-"Chất xúc tác làm phản ứng nhanh lên mà không tham gia phản ứng." Nhiều cuốn sách từng viết câu này. Một thứ không tham gia thì không thể làm thay đổi tốc độ. Chất xúc tác phản ứng ở một giai đoạn và được tạo lại ở một giai đoạn khác. Nhìn cả chu trình thì nó như chưa hề có chuyện gì; nhìn riêng một giai đoạn thì nó là một chất phản ứng.
+"Chất xúc tác làm phản ứng nhanh lên mà không tham gia phản ứng." Nhiều cuốn sách từng viết câu này. Một thứ không tham gia thì không thể làm thay đổi tốc độ. Chất xúc tác phản ứng ở một giai đoạn và được tạo lại ở một giai đoạn khác. Nhìn cả chu trình thì chất xúc tác vẫn như lúc đầu; nhìn riêng một giai đoạn thì nó là một chất phản ứng.
 :::
 
 ## Không phải lúc nào cũng là chất xúc tác {#sec:cat-role}

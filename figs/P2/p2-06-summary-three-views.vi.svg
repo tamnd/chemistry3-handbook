@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.69pt" height="211.17pt" viewBox="0 0 373.69 211.17">
 <!-- figure p2-06-summary-three-views from figs/P2/p2-06-summary-three-views.py, function summary_three_views; fig:fas-summary-three-views -->
-<metadata id="m3-figure">{"name": "p2-06-summary-three-views", "source": "figs/P2/p2-06-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:fas-summary-three-views"], "sha256": "8be19875a473a2168db72a2b8960a1dd7194c4940017ac072c4f664f580ba45f", "kind": "three-views", "sidecar": "e638fdf576eaec4c1dd2eb08395edf802130a8fdf66d71691ef53b1def7fae32", "alt": "Three columns. The switch: a clear glass before 120 seconds and a blue glass after it. The steps: a slow step makes iodine from two iodide ions, and a fast step gives the iodine to vitamin C and makes two iodide ions again. The law of 2019: the rate is k times the square of the iodide concentration, the time of the switch is c0 divided by k m0 squared, and k follows the equation of Arrhenius."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-summary-three-views", "source": "figs/P2/p2-06-summary-three-views.py", "function": "summary_three_views", "labels": ["fig:fas-summary-three-views"], "sha256": "8be19875a473a2168db72a2b8960a1dd7194c4940017ac072c4f664f580ba45f", "kind": "three-views", "sidecar": "854c0ef9b3f5223b629cd5dc0319644ff27a42109af11b5e93fa96d7c52d9557", "alt": "Three columns. The switch: a clear glass before 120 seconds and a blue glass after it. The steps: a slow step makes iodine from two iodide ions, and a fast step gives the iodine to vitamin C and makes two iodide ions again. The law of 2019: the rate is k times the square of the iodide concentration, the time of the switch is c0 divided by k m0 squared, and k follows the equation of Arrhenius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -337,6 +337,11 @@
 <use xlink:href="#glyph-0-5" x="62.261" y="176.349"/>
 <use xlink:href="#glyph-0-13" x="66.343" y="176.349"/>
 <use xlink:href="#glyph-0-6" x="71.184" y="176.349"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-18" x="78.222" y="176.349"/>
+<use xlink:href="#glyph-0-5" x="80.579" y="176.349"/>
+<use xlink:href="#glyph-0-14" x="84.661" y="176.349"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-28" x="36.228" y="125.866"/>

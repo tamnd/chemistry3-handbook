@@ -1,0 +1,13 @@
+key: mcfarland2022
+type: article
+authors: [Michael J. McFarland, Matt E. Hauer, Aaron Reuben]
+title: "Half of US population exposed to adverse lead levels in early childhood"
+journal: Proceedings of the National Academy of Sciences
+volume: 119
+number: 11
+year: 2022
+doi: 10.1073/pnas.2118631119
+open: false
+note: An estimate of the lead in blood that people living in the United States in 2015 had as small children, from surveys and from the use of leaded petrol. Only the abstract was read, at OpenAlex.
+uses:
+  I1/08: More than 170 million people had over 5 micrograms in a decilitre in their first years.

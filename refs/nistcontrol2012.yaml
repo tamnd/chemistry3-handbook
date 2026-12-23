@@ -1,0 +1,12 @@
+key: nistcontrol2012
+type: web
+title: "NIST/SEMATECH e-Handbook of Statistical Methods, Section 2.3.5.2.1: Example of Shewhart control chart for mass calibrations"
+publisher: National Institute of Standards and Technology
+year: 2012
+doi: 10.18434/M32189
+url: https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3521.htm
+accessed: 2026-12-23
+open: true
+note: The 217 values of a check standard for the kilogram, 1975 to 1988, with the charts and their programs. Also read are Sections 2.2.2, 2.3.5.2.2 and 6.3.2 of the same handbook, about the rules for control charts and the mean with a memory.
+uses:
+  A1/14: "The 217 values of the kilogram, the rules of a control chart with their false alarms, and Shewhart in the 1920s."
