@@ -2,7 +2,7 @@
 title: Ten substances on a table
 ---
 
-Now lay a table. Put one mole of each of ten substances on it. All ten piles have the same number of particles. Do they look the same?
+Imagine a table with one mole of each of ten substances on it. All ten piles have the same number of particles. Do they look the same?
 
 ::: figure fig:tbl-ten-substances {fig=s15-03-ten-substances width=1}
 One mole of ten substances, each as a cube without gaps, all drawn to one scale. Under each cube is its mass. This picture is wrong about the form: a powder has air between its grains, so its heap is larger than the cube.
@@ -16,7 +16,7 @@ The mass is different because the particles have different masses. You know this
 A photograph of one mole of each of four substances: sugar, copper sulfate, salt and water. The labels are Italian, and *saccarosio* is the sugar of the kitchen. Photograph by GloriaBo.
 :::
 
-@fig:tbl-beaker-with-one-mole shows real glasses. The salt stands at about 45 mL on its glass, while our cube of salt has 27 mL. The rest is air between the grains. Look at the second glass too. The label says CuSO₄, and the crystals are blue. What should stand on the label? @sec:tbl-water-inside has the answer.
+@fig:tbl-beaker-with-one-mole shows real glasses. The salt stands at about 45 mL on its glass, while our cube of salt has 27 mL. The rest is air between the grains. Look at the second glass too. It stands beside sugar and water, and yet it is harmful, so nobody puts it on a table at home. The label says CuSO₄, and the crystals are blue. What should stand on the label? @sec:tbl-water-inside has the answer.
 
 There is a gas in no glass, and there is a reason. One mole of a gas needs far more room.
 

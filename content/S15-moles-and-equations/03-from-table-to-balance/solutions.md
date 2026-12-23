@@ -116,7 +116,7 @@ For the third box go back to the moles: 22.0 g/(18.0 g/mol) = 1.22 mol of water.
 ::: solution exr:tbl-who-am-i
 Turn @eq:tbl-amount round. If 0.050 mol has 5.0 g, then one mole has 5.0 g/0.050 mol = 100 g/mol. Salt has 58.44, baking soda 84.01, chalk 100.1 and sugar 342.3. Only chalk fits.
 
-The slip has two digits, so the true value lies between about 98 and 102. That is enough to choose among four powders. It would not be enough to choose among all white powders of the world.
+The slip has two digits, so the true value lies between about 98 and 102. That is enough to choose among four powders. It would not be enough to choose among all white powders of the world. And nobody finds out by tasting.
 :::
 
 ::: answer exr:tbl-ten-to-the-23

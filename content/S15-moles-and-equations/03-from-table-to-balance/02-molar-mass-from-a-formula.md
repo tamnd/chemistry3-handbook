@@ -67,10 +67,10 @@ What one unit of blue copper sulfate adds up to. The five molecules of water are
 The water counts, because it lies on the scale with the rest. The white salt CuSO₄ has 63.55 + 32.06 + 4 × 16.00 = 159.6 g/mol. The blue crystal has 5 × 18.02 g/mol more, and this makes 249.7 g/mol.
 
 ::: figure fig:tbl-copper-sulfate {fig=s15-03-copper-sulfate width=1}
-Copper sulfate with its water, on the left, and without it, on the right. The colour tells you which molar mass belongs to the powder in your hand.
+Copper sulfate with its water, on the left, and without it, on the right. The colour tells you which molar mass belongs to the powder in the jar.
 :::
 
-So a name is not enough. "Copper sulfate" stands for two powders with two molar masses. A good label has the formula with its dot. Chapter 5 finds the number 5 with a scale.
+So a name is not enough. "Copper sulfate" stands for two powders with two molar masses. A good label has the formula with its dot. Copper sulfate does serious damage to the eyes, and it is harmful if swallowed [@pubchem2026]. So in this book it is only in pictures and in sums. Chapter 5 finds the number 5 with a scale.
 
 ::: check chk:molar-mass-from-a-formula
 1. Work out $M$ for ammonia, NH₃, and for iron oxide, Fe₂O₃.

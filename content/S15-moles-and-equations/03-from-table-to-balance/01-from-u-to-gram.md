@@ -19,7 +19,7 @@ Then take a scale that you can buy. It shows grams. How many atoms must lie on i
 One gram is a great many times as much as 1 u. This many times is the number of atoms that you need. It is 6.02 × 10²³, and you know its name: one mole.
 
 ::: figure fig:tbl-one-mole-in-gram {fig=s15-03-one-mole-in-gram width=1}
-One mole of atoms of each kind on a scale in grams. The digits are those of the single atoms. This picture is wrong about the size of the piles: a mole of hydrogen atoms is a gas and needs a balloon.
+One mole of atoms of each kind on a scale in grams. The digits are those of the single atoms. This picture is wrong about the size of the piles: a mole of hydrogen atoms is a gas and needs a closed flask.
 :::
 
 @fig:tbl-why-the-same-number puts both scales side by side. Each atom on the left stands for one mole of atoms on the right. The pile grows by the factor 6.02 × 10²³. The unit grows by the same factor, from u to g. So the number in front of the unit stays.

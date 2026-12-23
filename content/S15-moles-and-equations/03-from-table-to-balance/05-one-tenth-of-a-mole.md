@@ -13,12 +13,12 @@ One mole of sugar is too much for a small scale. So take a tenth of a mole of ea
 Guess first. All four cups get the same number of particles. In which cup do they stand highest, and in which one lowest? Write down your order for salt, sugar, baking soda and water: ______
 
 ::: figure fig:tbl-lab-tenth-setup {fig=s15-03-lab-tenth-setup width=1}
-Four equal cups, a spoon and a pocket scale. A drawing, because nobody has done the lab yet.
+Four equal clear plastic cups, a spoon and a pocket scale. A drawing, because nobody has done the lab yet.
 :::
 
 ::: lab lab:tbl-one-tenth-of-a-mole (One tenth of a mole) {kind=home kit=kitchen,measuring materials="salt 6 g, sugar 35 g, baking-soda 9 g, water 2 mL, pocket-scale 1 piece"}
 
-You need four equal clear cups, a dry spoon, a ruler, a pocket scale with a step of 0.01 g, and about 40 minutes. Look for the largest mass that your scale can carry. It stands on the scale or in its leaflet. The cup and the sugar together must stay under it.
+You need four equal clear plastic cups, a dry spoon, a ruler, a pocket scale with a step of 0.01 g, and about 40 minutes. Look for the largest mass that your scale can carry. It stands on the scale or in its leaflet. The cup and the sugar together must stay under it.
 
 ::: safety
 
@@ -28,9 +28,9 @@ Read this first. The danger is a small battery, and white powders that look alik
 - **How much:** at most 6 g of salt, 35 g of sugar, 9 g of baking soda and 2 mL of water. There is no vinegar on the table and no cleaning product.
 - **Not food:** nobody eats or drinks anything from this lab. Nothing goes back into a packet. The cups have the mark "lab, not food", and they do not go back to the kitchen.
 - **Labels:** three of the cups hold a white powder. Write the name on each cup before you fill it.
-- **Eyes:** safety glasses are not needed, because nothing splashes. When powder gets into an eye, rinse it at once with running water. Take contact lenses out after that, and somebody calls the poison centre while you rinse.
-- **The scale:** a pocket scale can have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
-- **Throw away:** all four cups go into the sink, with water. Wash your hands.
+- **Eyes:** safety glasses are not needed, because nothing splashes. When powder gets into an eye, rinse it at once with running water. Take contact lenses out after that, and somebody calls the poison centre while you rinse. Do not stop until the poison centre tells you to. When nobody is near, rinse for at least 15 minutes first and then call [@poisoncontrol2026].
+- **The scale:** a pocket scale can have a button battery. One that sticks in the throat of a child can do severe damage in two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
+- **Throw away:** what is in the four cups goes into the sink, with much water. The cups stay lab cups, or they go into the bin. Wash your hands.
 - **If something goes wrong:** when a child may have swallowed a battery, call the emergency number of your country at once. Do not make the child vomit. For any other danger, call the emergency number or the poison centre. Write both numbers here before you start: ______
 
 :::
