@@ -112,7 +112,7 @@ Dòng điện của mũi kim trong @sec:to-see-with-a-needle nhỏ đi mười l
 ::: exercise exr:ato-thirteen {level=2 kind=data}
 Đây là mười ba giá trị của @fig:ato-perrin-table, theo đơn vị $10^{22}$: 62; 68,3; 68,8; 65; 69; 75; 60; 64; 68; 62,5; 64; 71; 60 [@perrin1913].
 
-1. Tìm trung bình. Một giá trị riêng lẻ thường cách trung bình bao xa? Nếu chỉ có ngẫu nhiên tác động thì trung bình có độ bất định bao nhiêu?
+1. Tìm trung bình. Một giá trị riêng lẻ thường cách trung bình bao xa? Nếu chỉ có ngẫu nhiên tác động thì trung bình có độ không đảm bảo bao nhiêu?
 2. So trung bình với giá trị ngày nay, 60,2. Có phải do ngẫu nhiên không?
 3. Có người nói: "Đáng lẽ ông ấy nên đo thêm một trăm giá trị nữa. Khi đó trung bình sẽ đúng." Bạn có đồng ý không?
 4. Giả sử không có phân tử nào, và mỗi cách cho một con số khác. Cho nó rơi ngẫu nhiên vào đâu đó giữa $10^{20}$ và $10^{26}$, luỹ thừa nào của mười cũng dễ xảy ra như nhau. Cách thứ nhất cho một giá trị nào đó. Khả năng để cả mười hai cách kia đều nằm trong vòng 1,25 lần giá trị ấy là bao nhiêu? Chỉ cần một con số thô.
@@ -145,6 +145,6 @@ Hãy lấy thước và làm người phụ việc cho Perrin. Các hạt trong 
 
 1. Chọn một vết đi. Tìm tỉ lệ: mười sáu ô của lưới là 50 µm. Đo khoảng cách từ mỗi chấm đến chấm kế tiếp, tính bằng micrômét, rồi lấy trung bình của các bình phương.
 2. Dùng công thức của @lab:ato-perrin. Nước có lẽ ở 18 °C, và khi đó $\eta$ là 0,00105 Pa s. $N_\mathrm{A}$ của bạn là bao nhiêu?
-3. Theo luật ngẫu nhiên cho các bước trên mặt phẳng, một bình phương khoảng cách riêng lẻ lệch đi nhiều bằng chính trung bình của nó. Với chừng 30 khoảng cách, kết quả của bạn có độ bất định bao nhiêu? Muốn được 3 phần trăm thì cần bao nhiêu khoảng cách?
+3. Theo luật ngẫu nhiên cho các bước trên mặt phẳng, một bình phương khoảng cách riêng lẻ lệch đi nhiều bằng chính trung bình của nó. Với chừng 30 khoảng cách, kết quả của bạn có độ không đảm bảo bao nhiêu? Muốn được 3 phần trăm thì cần bao nhiêu khoảng cách?
 4. Giả sử bạn đọc mỗi chấm sai chừng 0,3 µm, về phía nào cũng được. Như vậy trung bình của bình phương lớn lên, nhỏ đi, hay sai số tự triệt tiêu? Thay đổi bao nhiêu?
 :::
