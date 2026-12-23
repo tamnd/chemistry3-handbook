@@ -31,7 +31,7 @@ How do you use it? Lay the three spectra one below the other and ask for each li
 
 ## Ten lines, ten answers {#sec:cnm-linalool}
 
-Try it with a real file. Linalool, 3,7-dimethylocta-1,6-dien-3-ol, is a part of the smell of lavender. Its formula is $\ce{C10H18O}$. It has no mirror, and its carbon spectrum has ten lines (@fig:cnm-dept-traces).
+Try it with a real file. Linalool, 3,7-dimethylocta-1,6-dien-3-ol, is a part of the smell of lavender. Its formula is $\ce{C10H18O}$. It has no mirror, and its carbon spectrum has ten lines (@fig:cnm-dept-traces). The two $\ce{CH3}$ on the double bond look like a pair, but a double bond does not turn. One of them always stands on the side of the long chain, and the other on the side of the hydrogen atom. So they are two kinds.
 
 ::: figure fig:cnm-dept-traces {fig=a2-06-dept-three-traces width=1}
 Linalool asked three times: all carbon atoms, CH only, and up or down. The grey line of the solvent has no hydrogen on its carbon, so it goes too. Measured: record 1138 of the BMRB, by Maria Nesterova, Lawrence Clos, Christopher Stancic, Mark Anderson and John Markley, 500 MHz, in CDCl₃; we took steps of 0.1 ppm and cut the solvent off at the top.
