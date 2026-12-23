@@ -143,7 +143,7 @@ A swimming pool may have at most 0.10 mg/L of a certain substance. The laborator
 (d) How low should the limit of a method be for this question? Give a rule with a reason.
 :::
 
-## Longer problems
+## An evening each
 
 ::: exercise exr:cal-volume-grows {level=3 kind=derivation}
 Somebody puts 50 mL of a sample with $c_0 = 2.0$ mg/L into a beaker and reads it. Then he adds 1 mL of a standard with 100 mg/L, stirs and reads again, four times in all. He never fills up to an equal volume. The slope is $k = 0.040$ L/mg.
