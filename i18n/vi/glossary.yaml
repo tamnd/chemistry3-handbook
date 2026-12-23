@@ -1089,6 +1089,11 @@ entries:
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: delocalization
+    vi: sự giải toả electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: electron domain
     vi: miền electron
     home: P1
