@@ -190,7 +190,7 @@ Khi $E$ lớn hơn không, $\mathrm{e}^{-E/(RT)}$ có thể lớn đến đâu?
 
 ::: solution exr:trn-never-below-a-third
 1. Các trọng số là 1, $x$ và $x$, với $x = \mathrm{e}^{-E/(RT)}$. Với $E > 0$ và nhiệt độ bất kì, số mũ là số âm, nên $x < 1$. Khi ấy $1 + 2x < 3$, và phần $1/(1 + 2x)$ lớn hơn một phần ba.
-2. Với $E = 0$, nó đúng bằng một phần ba: ba thung lũng như nhau. Với $E \gg RT$, trọng số $x$ tiến đến không, và phần ấy tiến đến 1.
+2. Với $E = 0$, nó đúng bằng một phần ba: ba thung lũng như nhau. Với $E \gg RT$, trọng số $x$ tiến đến 0, và phần ấy tiến đến 1.
 3. Một hoặc cả hai dạng gauche có thể nằm *thấp hơn* anti, chẳng hạn vì hai đầu hút nhau. Hoặc có nhiều hơn hai thung lũng khác. Cũng có thể là lỗi của máy đo, nhưng hãy xem lại các giả thiết trước.
 :::
 

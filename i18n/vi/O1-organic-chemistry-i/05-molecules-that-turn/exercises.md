@@ -106,7 +106,7 @@ Một máy đo tìm thấy hai chiếc ghế theo tỉ số 90 trên 10 ở 25 �
 Một phân tử có một dạng anti và hai dạng gauche, và cả hai dạng gauche cao hơn anti cùng một năng lượng $E > 0$.
 
 1. Hãy chứng tỏ rằng phần của anti không bao giờ bằng hoặc nhỏ hơn một phần ba, ở bất kì nhiệt độ nào.
-2. Phần của anti là bao nhiêu khi $E$ bằng không, và khi $E$ lớn hơn $RT$ rất nhiều?
+2. Phần của anti là bao nhiêu khi $E$ bằng 0, và khi $E$ lớn hơn $RT$ rất nhiều?
 3. Có người đo được 30 phần trăm anti trong một phân tử như thế. Hãy nêu hai điều có thể khác với những gì ta đã giả sử.
 :::
 

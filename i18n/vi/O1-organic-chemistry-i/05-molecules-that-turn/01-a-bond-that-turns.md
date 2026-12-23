@@ -21,7 +21,7 @@ Ethane trong một phần ba vòng xoay. Dưới mỗi mô hình là hình vẽ 
 Ở 0°, mỗi nguyên tử hydrogen phía sau đứng khuất sau một nguyên tử phía trước, còn ở 60° thì nguyên tử nào cũng đứng ở một khoảng trống. Ở 120°, bạn lại thấy hình đầu tiên. Một vòng đầy đủ có ba lần che khuất và ba lần xen kẽ.
 
 ::: definition def:trn-conformer (Cấu dạng và cấu dạng bền) {lean="none: tên gọi cho những hình dạng đổi qua lại với nhau"}
-Hai hình dạng của một phân tử là hai **cấu dạng** của nó khi hình này đổi thành hình kia chỉ nhờ xoay quanh các liên kết đơn, không liên kết nào đứt. Một cấu dạng nằm trong một thung lũng của năng lượng, tức là xoay nhẹ về phía nào cũng tốn năng lượng, là một **cấu dạng bền**, tiếng Anh gọi là *conformer*.
+Hai hình dạng của một phân tử là hai **cấu dạng** của nó khi hình này đổi thành hình kia chỉ nhờ xoay quanh các liên kết đơn, không liên kết nào đứt. Một cấu dạng nằm trong một thung lũng của năng lượng, tức là xoay nhẹ về phía nào cũng tốn năng lượng, là một **cấu dạng bền**, tiếng Anh gọi là *conformer*. Có sách gọi nó là đồng phân cấu dạng.
 :::
 
 Ethane có vô số cấu dạng, mỗi góc một cấu dạng. Nó có ba thung lũng, nhưng không phép đo nào phân biệt được chúng, vì mọi nguyên tử hydrogen đều như nhau. Ta nói nó có một cấu dạng bền, dạng xen kẽ.
@@ -48,7 +48,7 @@ Trên ngọn đồi của ethane có ba cặp nguyên tử hydrogen che nhau. Ba
 *Lời giải.* Ba cặp bằng nhau tốn tất cả 12,5 kJ/mol. Một cặp tốn
 $$ \frac{\qty{12.5}{kJ/mol}}{3} = \qty{4.17}{kJ/mol}. $$
 
-*Kiểm tra.* Ở 60° không cặp nào che nhau, và tổng bằng không. Đó là thung lũng của đường cong.
+*Kiểm tra.* Ở 60° không cặp nào che nhau, và tổng bằng 0. Đó là thung lũng của đường cong.
 :::
 
 Trông như một trò ảo thuật, vì ta lấy một con số ra từ một con số. Nó có ích khi ta sang phân tử tiếp theo. Khi một nhóm methyl thay chỗ một nguyên tử hydrogen, có một cặp che nhau là $\ce{CH3}$ với H, và cặp này đắt hơn. Khi hai nhóm methyl che nhau, giá còn cao hơn nữa. @fig:trn-three-prices là cả bảng giá. Ở @sec:trn-butane bạn sẽ thấy giá thứ hai và giá thứ ba từ đâu ra.

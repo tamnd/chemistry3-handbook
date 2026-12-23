@@ -50,7 +50,7 @@ Bảng giá dẫn đến 203 trên 1. Số này hơi ra ngoài khoảng, vậy t
 
 **Điều gì có thể sai?** Tín hiệu nhỏ nổi lên khỏi tiếng ồn được bao nhiêu thì ta đọc diện tích của hai tín hiệu tốt được bấy nhiêu. Năng lượng ấy là của một dung môi ở 172 K, và ta đã dùng nó ở 25 °C như thể nó không đổi. Những bảng thu thập các giá trị như vậy có 7,1 và 7,5 kJ/mol cho nhóm methyl. Chữ số cuối cùng của bạn không chắc chắn.
 
-**Số liệu của bạn loại bỏ điều gì.** "Cú đảo nào cũng có một cú quay về, nên phải là mỗi bên một nửa." Nếu hai phần bằng nhau, hai tín hiệu sẽ lớn bằng nhau ở mọi nhiệt độ. Hình vẽ sẽ có hai đỉnh bằng nhau, và năng lượng sẽ bằng không.
+**Số liệu của bạn loại bỏ điều gì.** "Cú đảo nào cũng có một cú quay về, nên phải là mỗi bên một nửa." Nếu hai phần bằng nhau, hai tín hiệu sẽ lớn bằng nhau ở mọi nhiệt độ. Hình vẽ sẽ có hai đỉnh bằng nhau, và năng lượng sẽ bằng 0.
 
 ## Thay đổi một điều
 
