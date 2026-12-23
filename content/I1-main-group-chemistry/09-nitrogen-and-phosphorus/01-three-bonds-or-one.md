@@ -12,8 +12,8 @@ White phosphorus in three views. In a museum it lies under water, away from the 
 
 White phosphorus is made of molecules $\ce{P4}$. @fig:pho-three-views shows one. Every atom touches the three others, so there are six bonds. Count them once more along the edges: a tetrahedron has six edges and four corners. Each atom has its three bonds and still one pair for itself. Nothing is missing, and nothing is left to join a fifth atom.
 
-::: figure fig:pho-tetrahedron {fig=i1-09-p4-tetrahedron-3d width=0.9}
-The molecule $\ce{P4}$ from two sides. All six edges are 219.9 pm long, and the angle in each corner is 60°.
+::: figure fig:pho-tetrahedron {fig=i1-09-p4-tetrahedron-3d width=0.9 interactive=p4-tetrahedron-3d}
+The molecule $\ce{P4}$ from two sides. All six edges are 219.9 pm long, and the angle in each corner is 60°. In the web edition you can turn it, colour one face and see the four lone pairs.
 :::
 
 The edges are 219.9 pm long [@wikipediaallotropesp2026]. Look at the angle in @fig:pho-tetrahedron. It is 60°. That is narrow for an atom that has about 100° in most of its compounds. Keep this in mind. We come back to the narrow angle in an exercise, and the answer there is a surprise.
@@ -43,8 +43,8 @@ Four free atoms at the top, bound atoms below. Four nitrogen atoms sit lowest as
 
 Now look at your prediction. The difference is 941 kJ, so 900 was the right choice, and the pairs lie lower. This is an enormous step for such a small number of atoms. Burning one mole of carbon gives 394.
 
-::: figure fig:pho-atoms-that-choose {fig=i1-09-atoms-that-choose width=1}
-The same bill for three elements of the group. For each element, the bar shows by how much one form beats the other, for four atoms. Only nitrogen goes for pairs.
+::: figure fig:pho-atoms-that-choose {fig=i1-09-atoms-that-choose width=1 interactive=atoms-that-choose}
+The same bill for three elements of the group. For each element, the bar shows by how much one form beats the other, for four atoms. Only nitrogen goes for pairs. In the web edition you can change the price of the single bond and find where the choice turns over.
 :::
 
 @fig:pho-atoms-that-choose adds arsenic, one row further down. Its vapour has molecules $\ce{As4}$ with the same shape, and the tetrahedron wins there by 300 kJ. So the change comes between the second period and the third, and below that nothing new happens. It is the same border that Chapter 8 found between carbon and silicon.

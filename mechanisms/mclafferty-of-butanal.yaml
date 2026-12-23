@@ -1,0 +1,18 @@
+# The ion of butanal: the hydrogen atom of carbon 4 goes to oxygen over a ring of six atoms, and then ethene leaves. Half arrows, one electron each.
+id: mclafferty-of-butanal
+name: the McLafferty rearrangement of the ion of butanal
+states:
+  - smiles: "[O+:1]=[CH:2][CH2:3][CH2:4][CH2:5][H:6]"
+    xy: {1: [-0.866, 0.5], 2: [-0.866, -0.5], 3: [0, -1], 4: [0.866, -0.5], 5: [0.866, 0.5], 6: [0, 1]}
+    arrows:
+      - {from: 1, to: 1-6, electrons: 1}
+      - {from: 5-6, to: 1-6, electrons: 1}
+      - {from: 5-6, to: 5, electrons: 1}
+  - smiles: "[H:6][O+:1]=[CH:2][CH2:3][CH2:4][CH2:5]"
+    xy: {1: [-0.866, 0.5], 2: [-0.866, -0.5], 3: [0, -1], 4: [0.866, -0.5], 5: [0.866, 0.5], 6: [0, 1]}
+    arrows:
+      - {from: 5, to: 4-5, electrons: 1}
+      - {from: 3-4, to: 4-5, electrons: 1}
+      - {from: 3-4, to: 3, electrons: 1}
+  - smiles: "[H:6][O+:1]=[CH:2][CH2:3].[CH2:4]=[CH2:5]"
+    xy: {1: [-0.866, 0.5], 2: [-0.866, -0.5], 3: [0, -1], 4: [1.5, -0.5], 5: [1.5, 0.5], 6: [0, 1]}
