@@ -38,7 +38,7 @@ Iron is in a solution together with aluminium, and the partner takes both. Now f
 
 This one is a real case from a textbook: fluoride hides aluminium and leaves the iron in solution [@harveyac21prep, Section 7.6]. Tables of masks fill whole pages. Ammonia, thiosulfate, tartrate and oxalate are on them, each with a list of the metals that it holds.
 
-A word on the danger. Fluorides are poisonous when they are swallowed [@pubchem2026], and together with an acid they make hydrofluoric acid. This acid is one of the worst substances in any laboratory, because it goes through the skin and harms the body deep inside. A laboratory that uses fluoride as a mask has rules for it that are written down, and trained people. At home a mask of this kind has no place, and no lab of this book uses one.
+A word on the danger. Fluorides are poisonous when they are swallowed [@pubchem2026], and together with an acid they make hydrofluoric acid. This acid is one of the worst substances in any laboratory, because it goes through the skin and harms the body deep inside [@pubchem2026]. A laboratory that uses fluoride as a mask has rules for it that are written down, and trained people. At home a mask of this kind has no place, and no lab of this book uses one.
 
 A good mask has to pass two tests. It must hold the neighbour *more strongly* than the partner does. And it must not touch the *analyte*. Oxalate fails the second one here, because it binds aluminium and iron alike. A mask that hides both is a curtain in front of the whole stage. Chapter 7 puts numbers to "more strongly".
 
