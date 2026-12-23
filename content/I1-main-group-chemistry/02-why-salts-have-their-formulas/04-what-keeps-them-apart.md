@@ -59,11 +59,13 @@ Where does the 8 come from? The question is how sudden the push is, and you can 
 Three valleys for salt with the exponents 5, 8 and 12. All have their bottom at 282.0 pm. The larger the exponent, the deeper and the narrower the valley.
 :::
 
+@fig:cyc-squeeze-for-exponent shows how it is done. For salt the two numbers of the push are fitted to the measured distance and to how much the crystal gives way under pressure [@decker1965].
+
 ::: figure fig:cyc-squeeze-for-exponent {fig=i1-02-squeeze-for-exponent width=1}
 How a pressed crystal tells the exponent. X-rays measure the distance of the ions while the pressure grows. A drawing without numbers.
 :::
 
-@fig:cyc-squeeze-for-exponent shows how it is done. For salt the two numbers of the push are fitted to the measured distance and to how much the crystal gives way under pressure [@decker1965]. For many crystals the result lies near a value that depends only on the electrons of the ion, as in this table [@libretextsursinus2026].
+For many crystals the result lies near a value that depends only on the electrons of the ion, as in this table [@libretextsursinus2026].
 
 | Ion has the electrons of | Examples | $n$ |
 | --- | --- | --: |

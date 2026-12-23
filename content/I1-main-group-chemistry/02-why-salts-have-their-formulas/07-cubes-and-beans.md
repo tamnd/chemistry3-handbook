@@ -84,10 +84,6 @@ ions along this side. All of them stand in line, and your paper corner tests tha
 
 **The question.** In Section 2.3 the sum over a crystal settled when we took neutral pieces. Can you see this with your own hands? A real crystal has too many ions for an afternoon. A flat one will do, one single layer, like a chessboard that has no end.
 
-::: figure fig:cyc-lab-bean-crystal {fig=i1-02-lab-bean-crystal width=1}
-A flat crystal of 49 beans on squared paper. The three frames cut through beans. A bean on a side of the frame counts one half, and one at a corner counts one quarter.
-:::
-
 ::: lab lab:cyc-sum-with-beans (A crystal of beans) {kind=home kit=kitchen materials="dry-beans 20 g"}
 
 You need squared paper with squares of 2 cm, a pencil in two colours, a calculator, and 25 dark and 24 pale dry beans, for example black beans and white soybeans. Take no kidney beans, because they are poisonous when they are raw. The lab takes about an hour. If you have no beans, or if there is a small child in the room, draw dots in two colours. The sum is the same.
@@ -133,6 +129,10 @@ Read this first. The danger here is small things in small hands.
 8. Now do it wrongly on purpose: count each bean inside or on the frame as a whole bean. What do the three sums do?
 9. Count all beans. Are there 49?
 
+:::
+
+::: figure fig:cyc-lab-bean-crystal {fig=i1-02-lab-bean-crystal width=1}
+A flat crystal of 49 beans on squared paper. The three frames cut through beans. A bean on a side of the frame counts one half, and one at a corner counts one quarter.
 :::
 
 **What you should find.** The third frame gives 1.6105. The next ones, which you need not lay, give 1.6135, 1.6145 and 1.6149. A computer that goes on to 200 steps gets 1.6155, and this number is our own sum. So three frames bring you within 0.3 percent of a plane without an end.
