@@ -1,0 +1,40 @@
+# E1, chapter 3. The pH in the film on a tooth for a number of sweets and a gap between them. One sweet: 7.0 at the start, 5.1 after 7 minutes, 5.5 after 12
+# minutes (means of mankar2024); the line between is ours. The still picture is figs/E1/e1-03-cake-or-ten-sweets.py.
+inputs:
+  - key: n
+    label: {en: "Number of sweets", vi: "Số viên kẹo"}
+    min: 1
+    max: 10
+    step: 1
+    start: 10
+  - key: gap
+    label: {en: "Gap between two sweets, minutes", vi: "Khoảng cách giữa hai viên, phút"}
+    min: 0
+    max: 30
+    step: 1
+    start: 15
+readout:
+  - key: minutes
+    label: {en: "Minutes below pH 5.5", vi: "Số phút dưới pH 5,5"}
+    digits: 0
+  - key: falls
+    label: {en: "Falls of the pH", vi: "Số lần pH tụt xuống"}
+    digits: 0
+say:
+  one:
+    en: "One fall. In this model it does not matter how many sweets are in it."
+    vi: "Một lần tụt. Trong mô hình này, có bao nhiêu viên kẹo trong đó cũng không quan trọng."
+  joined:
+    en: "The next sweet comes before the pH is back over 5.5. The falls run into one long one."
+    vi: "Viên kẹo kế tiếp đến trước khi pH trở lại trên 5,5. Các lần tụt nối thành một lần dài."
+  apart:
+    en: "Each sweet has its own fall below 5.5. The number of sweets counts in full."
+    vi: "Mỗi viên kẹo có một lần tụt riêng dưới 5,5. Số viên kẹo được tính đủ."
+# By hand: one fall is under 5.5 from 7 * (1 - sqrt(1 - 1.5/1.9)) = 3.788 to 12 minutes, that is 8.212 minutes. Ten apart make 82.12; ten with a gap of 5 make 45 + 8.212.
+checks:
+  - in: {n: 10, gap: 0}
+    out: {minutes: 8.211820274, falls: 1, say: one}
+  - in: {n: 10, gap: 5}
+    out: {minutes: 53.211820274, falls: 10, say: joined}
+  - in: {n: 10, gap: 15}
+    out: {minutes: 82.118202742, falls: 10, say: apart}
