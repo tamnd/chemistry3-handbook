@@ -17,14 +17,14 @@ def table():
 
 
 @figure("a2-12-carvone-hsqc", size=(FULL, 3.2), aspect="auto", kind="spectrum",
-        alt="A map with the proton shift across from 2.85 to 2.10 ppm and the carbon shift down from 27 to 48 ppm. Five spots: two at 31.2 ppm, over 2.44 and 2.29 ppm, two at 43.0 "
+        alt="A map with the proton shift across from 2.85 to 2.10 ppm and the carbon shift down from 26 to 48 ppm. Five spots: two at 31.2 ppm, over 2.44 and 2.29 ppm, two at 43.0 "
             "ppm, over 2.58 and 2.35 ppm, and one at 42.2 ppm over 2.68 ppm. Lines join the two spots of each pair.")
 def hsqc(c):
     page(c, FULL, 3.2)
     x0, x1, y0, y1 = 1.4, 11.6, 1.45, 7.45
     carbon, proton, high = table()
     x = lambda v: x0 + (2.85 - v) / 0.75 * (x1 - x0)
-    y = lambda v: y1 - (v - 27.0) / 21.0 * (y1 - y0)
+    y = lambda v: y1 - (v - 26.0) / 22.0 * (y1 - y0)
     dc, dp = np.diff(carbon).mean() / 2, np.diff(proton).mean() / 2
     for k, level in enumerate(LEVELS):
         for i, a in enumerate(carbon):

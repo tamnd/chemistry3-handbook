@@ -21,19 +21,19 @@ def groups(c, d, n, up, front, back):
             "Propane: the same molecule twice. Ethanol: a mirror pair. S 2-bromobutane: two diastereomers.")
 def test(c):
     page(c, FULL, 3.6)
-    at = (1.75, 5.35, 8.6)
-    words(c, at[0], 8.15, "the molecule", "mutedtext")
-    words(c, at[1], 8.15, "X for the one", "mutedtext")
-    words(c, at[2], 8.15, "X for the other", "mutedtext")
+    at = (1.65, 5.2, 8.4)
+    words(c, at[0], 8.03, "the molecule", "mutedtext")
+    words(c, at[1], 8.03, "X for the one", "mutedtext")
+    words(c, at[2], 8.03, "X for the other", "mutedtext")
     for k, (name, n, label, one, two, _) in enumerate(ROWS):
-        y, mol = 6.72 - 2.6 * k, record(name)
+        y, mol = 6.68 - 2.5 * k, record(name)
         up = 1 if mol.xy[n - 1][1] > min(p[1] for p in mol.xy) + 0.1 else -1
         for x, front, back in zip(at, "HXH", "HHX", strict=True):
             d = draw(c, mol, x, y - 0.1 * up, 0.85)
             groups(c, d, n, up, front, back)
-        words(c, at[0], y - 1.36, label)
-        words(c, 11.9, y + 0.2, one, OTHER)
-        words(c, 11.9, y - 0.22, two, OTHER)
+        words(c, 11.7, y + 0.62, label)
+        words(c, 11.7, y + 0.06, one, OTHER)
+        words(c, 11.7, y - 0.36, two, OTHER)
         if k < 2:
-            c.segment((0.2, y - 1.64), (13.2, y - 1.64), color="light", width=0.8)
+            c.segment((0.2, y - 1.2), (13.2, y - 1.2), color="light", width=0.8)
     assert letter(record("2-bromobutane-s"), 2) == "S"

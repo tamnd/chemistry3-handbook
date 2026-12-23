@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a2-12-rotation-against-excess from figs/A2/a2-12-rotation-against-excess.py, function rotation; fig:hnd-rotation -->
-<metadata id="m3-figure">{"name": "a2-12-rotation-against-excess", "source": "figs/A2/a2-12-rotation-against-excess.py", "function": "rotation", "labels": ["fig:hnd-rotation"], "sha256": "cced40289c04a9a18e3b3bdf6f812c3b1f56b61012c408d6bb0bc5b5deb83363", "kind": "graph", "alt": "A graph. Across: the share of the S hand from 0 to 100 percent. Up: the rotation from minus 61 to plus 61 degrees. A straight line rises from corner to corner and is zero at 50 percent. Four marks lie on it at shares of 5, 10, 25 and 40 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a2-12-rotation-against-excess", "source": "figs/A2/a2-12-rotation-against-excess.py", "function": "rotation", "labels": ["fig:hnd-rotation"], "sha256": "21e9a2d08e041cdab095c3d1441969c65738693c15316a9b3ff4320f94cee8f9", "kind": "graph", "alt": "A graph. Across: the share of the S hand from 0 to 100 percent. Up: the rotation from minus 61 to plus 61 degrees. A straight line rises from corner to corner and is zero at 50 percent. Four marks lie on it at shares of 5, 10, 25 and 40 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,45 +193,45 @@
 <use xlink:href="#glyph-0-0" x="48.79" y="33.391"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="79.849" y="155.002"/>
-<use xlink:href="#glyph-1-1" x="84.763" y="155.002"/>
-<use xlink:href="#glyph-1-2" x="88.918" y="155.002"/>
-<use xlink:href="#glyph-1-3" x="93.072" y="155.002"/>
-<use xlink:href="#glyph-1-4" x="95.038" y="155.002"/>
-<use xlink:href="#glyph-1-5" x="99.192" y="155.002"/>
+<use xlink:href="#glyph-1-0" x="78.465" y="158.25"/>
+<use xlink:href="#glyph-1-1" x="83.379" y="158.25"/>
+<use xlink:href="#glyph-1-2" x="87.534" y="158.25"/>
+<use xlink:href="#glyph-1-3" x="91.688" y="158.25"/>
+<use xlink:href="#glyph-1-4" x="93.654" y="158.25"/>
+<use xlink:href="#glyph-1-5" x="97.808" y="158.25"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="55.564" y="136.077"/>
-<use xlink:href="#glyph-1-2" x="60.478" y="136.077"/>
-<use xlink:href="#glyph-1-6" x="64.632" y="136.077"/>
-<use xlink:href="#glyph-1-3" x="68.787" y="136.077"/>
-<use xlink:href="#glyph-1-6" x="70.753" y="136.077"/>
-<use xlink:href="#glyph-1-5" x="74.907" y="136.077"/>
+<use xlink:href="#glyph-1-0" x="106.881" y="146.641"/>
+<use xlink:href="#glyph-1-2" x="111.795" y="146.641"/>
+<use xlink:href="#glyph-1-6" x="115.949" y="146.641"/>
+<use xlink:href="#glyph-1-3" x="120.104" y="146.641"/>
+<use xlink:href="#glyph-1-6" x="122.07" y="146.641"/>
+<use xlink:href="#glyph-1-5" x="126.224" y="146.641"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="95.306" y="117.491"/>
-<use xlink:href="#glyph-1-7" x="100.22" y="117.491"/>
-<use xlink:href="#glyph-1-8" x="104.375" y="117.491"/>
-<use xlink:href="#glyph-1-3" x="108.53" y="117.491"/>
-<use xlink:href="#glyph-1-1" x="110.495" y="117.491"/>
-<use xlink:href="#glyph-1-5" x="114.65" y="117.491"/>
+<use xlink:href="#glyph-1-0" x="131.455" y="132.122"/>
+<use xlink:href="#glyph-1-7" x="136.369" y="132.122"/>
+<use xlink:href="#glyph-1-8" x="140.524" y="132.122"/>
+<use xlink:href="#glyph-1-3" x="144.678" y="132.122"/>
+<use xlink:href="#glyph-1-1" x="146.644" y="132.122"/>
+<use xlink:href="#glyph-1-5" x="150.798" y="132.122"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="135.077" y="98.904"/>
-<use xlink:href="#glyph-1-9" x="139.991" y="98.904"/>
-<use xlink:href="#glyph-1-10" x="144.146" y="98.904"/>
-<use xlink:href="#glyph-1-3" x="148.3" y="98.904"/>
-<use xlink:href="#glyph-1-10" x="150.266" y="98.904"/>
-<use xlink:href="#glyph-1-5" x="154.42" y="98.904"/>
+<use xlink:href="#glyph-1-0" x="157.572" y="118.959"/>
+<use xlink:href="#glyph-1-9" x="162.486" y="118.959"/>
+<use xlink:href="#glyph-1-10" x="166.641" y="118.959"/>
+<use xlink:href="#glyph-1-3" x="170.795" y="118.959"/>
+<use xlink:href="#glyph-1-10" x="172.761" y="118.959"/>
+<use xlink:href="#glyph-1-5" x="176.915" y="118.959"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-11" x="62.449" y="165.538"/>
+<use xlink:href="#glyph-1-11" x="62.449" y="138.986"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="65.112" y="165.538"/>
+<use xlink:href="#glyph-2-0" x="65.112" y="138.986"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-12" x="70.24" y="165.538"/>
+<use xlink:href="#glyph-1-12" x="70.24" y="138.986"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-11" x="306.075" y="52.213"/>

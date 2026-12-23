@@ -3,7 +3,8 @@
 from _a2_12 import FULL, ONE, OTHER, figure, it, page, words
 
 PURE = 61.0                                              # degrees, the size for a pure hand
-READ = (-54.9, -48.8, -30.5, -12.2)
+AT = {-54.9: (0.2, -0.32, "right"), -48.8: (0.75, -0.12, "right"), -30.5: (0.2, -0.27, "right"), -12.2: (0.16, -0.47, "center")}   # where the words stand
+READ = tuple(AT)
 
 
 @figure("a2-12-rotation-against-excess", size=(FULL, 2.9), aspect="auto", kind="graph",
@@ -27,7 +28,8 @@ def rotation(c):
     for a in READ:
         share = 50 * (1 + a / PURE)
         c.circle((x(share), y(a)), 0.1, color="ink", fill="ink")
-        words(c, x(share) + 0.2, y(a) - 0.27, f"{a:.1f}°".replace("-", "−"), pos="right")
+        across, down, side = AT[a]
+        words(c, x(share) + across, y(a) + down, f"{a:.1f}°".replace("-", "−"), pos=side)
     assert [round(50 * (1 - a / PURE)) for a in READ] == [95, 90, 75, 60]
     words(c, x0 + 0.1, y(-PURE) + 0.62, it("R"), ONE, pos="right")
     words(c, x1 - 0.2, y(PURE) - 0.75, it("S"), OTHER, pos="left")
