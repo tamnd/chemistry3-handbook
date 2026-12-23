@@ -9,7 +9,7 @@ Galileo wrote about four pages on three dice. "Long observation" had taught the 
 :::
 
 ::: note {for=history}
-In 1877 Ludwig Boltzmann took seven molecules and gave them seven portions of energy. He found 15 distributions with 1716 ways in all, and the best one has 420. Then he explained the count with an urn full of paper slips with numbers on them [@sharp2015, pp. 1977-1978]. So this volume begins where he began, with bits of paper. The word "complexion" was his name for what we call a way. For him the portions were only a help for counting. You know from Q1 that molecules really have steps.
+In 1877 Ludwig Boltzmann took seven molecules and gave them seven portions of energy. He found 15 distributions with 1716 ways in all, and the best one has 420. Then he explained the count with an urn full of paper slips with numbers on them [@sharp2015, pp. 1977-1978]. So this volume begins where he began, with bits of paper. The word "complexion" was his name for what we call a way. For him the portions were only a help for counting. You know from Q1 that molecules do have steps.
 :::
 
 ::: note {for=history}

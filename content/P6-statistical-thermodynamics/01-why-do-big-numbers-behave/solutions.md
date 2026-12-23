@@ -97,7 +97,7 @@ On average 15, with the spread $\tfrac12\sqrt{30} = 2.7$. This takes each half o
 ::: solution exr:thr-quarter-minute
 *(a)* The sum is 150, so the mean is 7.5. The variance is 7.55.
 
-*(b)* The ratio is 1.01. With 20 intervals it may stray by $\sqrt{2/20} = 0.32$. Pure chance fits very well, but 20 intervals could not show a small deviation.
+*(b)* The ratio is 1.01. With 20 intervals it may stray by $\sqrt{2/20} = 0.32$. Pure chance fits well, but 20 intervals could not show a small deviation.
 
 *(c)* The spread is the root of the mean, so the relative spread is $1/\sqrt{\text{mean}}$. It falls from 52 % to 37 %, by the factor $\sqrt2$.
 :::
@@ -123,7 +123,7 @@ On average 15, with the spread $\tfrac12\sqrt{30} = 2.7$. This takes each half o
 ## An evening each
 
 ::: hint exr:thr-neighbours
-In (a) a square turns from "no dot" to "dot": use @eq:thr-one-move. In (b) write $W(510)/W(500)$ as ten such steps, and take the logarithm of each. In (c) the band to three widths on each side is not quite enough for 99.9 %; take 3.3 widths.
+In (a) a square turns from "no dot" to "dot": use @eq:thr-one-move. In (b) write $W(510)/W(500)$ as ten such steps, and take the logarithm of each. In (c) the band to three widths on each side is a little too narrow for 99.9 %; take 3.3 widths.
 :::
 
 ::: answer exr:thr-neighbours
@@ -161,7 +161,7 @@ Seven white beads in a row have six gaps between them and one free end on each s
 
 *(c)* If the last bead is white, the others are any allowed row of $N-1$. If it is red, the one before it is white, and the rest is any allowed row of $N-2$. From $F_1 = 2$ and $F_2 = 3$ you get 5, 8, 13, 21, 34, 55, 89 and $F_{10} = 144$.
 
-*(d)* $\ln1024/10 - \ln144/10 = 0.693 - 0.497 = 0.196$. The rule costs 0.196 $k$ for each bead. For a very long row it is 0.212 $k$. A rule between neighbours is the simplest kind of interaction, and Chapters 11 and 13 have more of them.
+*(d)* $\ln1024/10 - \ln144/10 = 0.693 - 0.497 = 0.196$. The rule costs 0.196 $k$ for each bead. For a long row it is 0.212 $k$. A rule between neighbours is the simplest kind of interaction, and Chapters 11 and 13 have more of them.
 :::
 
 ::: hint exr:thr-bag

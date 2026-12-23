@@ -16,7 +16,8 @@ You need one sheet of paper, a pencil, a ruler, scissors with round ends, and a 
 - **Small children:** do the lab where no child under six years is in the room. A small child puts a square of paper into the mouth.
 - **The floor:** paper on a smooth floor is slippery. Pick up each square that falls down at once.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
-- **Throw away:** count the squares at the end. All 30 go to the waste paper. If somebody has hurt himself badly, call the emergency number of your country.
+- **Throw away:** count the squares at the end. All 30 go to the waste paper.
+- **Help:** call the emergency number at once when somebody chokes, cannot breathe or bleeds and it does not stop. Write the number here before you begin: ____________.
 
 :::
 

@@ -119,7 +119,7 @@ Ten atoms fly in a box of 1 µm. Estimate how often you find all ten in the left
 
 *(a)* Which share of all looks shows them there?
 
-*(b)* An atom flies about 400 m/s. How long does it need to cross the box? Take this time as the time after which a new look is really new.
+*(b)* An atom flies about 400 m/s. How long does it need to cross the box? Take this time as the time after which a new look is new.
 
 *(c)* How long do you wait? And with 100 atoms?
 :::

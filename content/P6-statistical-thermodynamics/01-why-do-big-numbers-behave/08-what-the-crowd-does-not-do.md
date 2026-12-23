@@ -13,7 +13,7 @@ It was common in the tests of Bennett and Sözbilir with 91 students to read ent
 ::: misconception mis:thr-small-sample (Ten things show what a thousand would)
 You count ten molecules in a computer, and seven are in the left half. Is the left half the better place?
 
-The spread for ten is 1.6, so seven is an ordinary result. It comes, or a larger one, in 17 % of all looks. A small sample does not look like the whole (@mis:cha-small-sample). The title of a paper by Tversky and Kahneman calls the mistake a belief in the "law of small numbers" [@tversky1971]. (We saw only the title and the record.) Before you explain a difference, compute how wide pure chance would be.
+The spread for ten is 1.6, so seven is an ordinary result. It comes, or a larger one, in 17 % of all looks. A small sample does not look like the whole (@mis:cha-small-sample). The title of a paper by Tversky and Kahneman calls the mistake a belief in the "law of small numbers" [@tversky1971]. (We saw only the title and the record.) Before you explain a difference, compute how wide pure chance would be (@sec:thr-how-wide).
 :::
 
 ::: misconception mis:thr-middle (A rule pushes the crowd to the middle)
