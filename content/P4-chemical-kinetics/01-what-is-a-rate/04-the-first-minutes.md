@@ -92,7 +92,7 @@ Where the gas of the tablet is. The upper line is all that was made. The scale s
 How much carbon dioxide can 100 mL of water hold at 25 °C, when pure gas of 1 bar lies on it?
 
 A table gives the Gibbs energies of formation: $-394.36$ kJ/mol for the gas and $-385.98$ for the dissolved one [@wagman1968]. The gas must climb 8.38 kJ/mol to go into the water. At 25 °C, $RT$ is 2.479 kJ/mol, so the climb is 3.38 times as large as $RT$, and the constant of the balance is
-$$ e^{-3.38} = 0.034. $$
+$$ e^{-\qty{3.38}{}} = \qty{0.034}{}. $$
 That is \qty{0.034}{mol/L} at 1 bar. In 100 mL it is 3.4 mmol, or \qty{0.15}{g}.
 
 A tablet that makes 0.50 g in all can hide almost a third of it. And for a short time the water holds even more than this, because a gas that comes out of a liquid must first make bubbles.
