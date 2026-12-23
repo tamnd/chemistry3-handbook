@@ -103,7 +103,7 @@ Left: a wrong frame, with a strong base and a strong acid in one flask. Right: t
 "The acid is used up, for it gives its proton away." Count the protons in the seven frames of @sec:add-seven-frames. Two times a proton goes on, and two times a proton goes off. At the end the ion $\ce{CH3CH2OH2+}$ is there again. And a second thought of this kind: "Every step needs its own reagent." Here seven steps need one acid and one alcohol, in one flask. We know of no study on either of the two.
 :::
 
-There is one more thing to say about the bottle. An acetal has carbon atoms with C-O-C bonds, like an ether, and next to such an oxygen atom sit hydrogen atoms that air can attack. So the rule for the shelf that you know from O1, Chapter 13, holds for acetals too: a date on the bottle, and no old bottles.
+There is one more thing to say about the bottle. An acetal has carbon atoms with C-O-C bonds, like an ether, and next to such an oxygen atom sit hydrogen atoms that air can attack. So the rule for the shelf that you know from O1, Chapter 13, holds for acetals too: a date on the bottle, and no old bottles. With air such liquids can form peroxides, and peroxides can explode.
 
 ::: check chk:add-acetal
 1. @fig:add-check-back has four frames of the way back in the wrong order. Put them in order and give each one its move or the word "proton".
