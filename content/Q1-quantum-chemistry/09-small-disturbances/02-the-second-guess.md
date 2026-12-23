@@ -95,7 +95,7 @@ For the lowest state this is the best guess of Chapter 7 with tiny steps. For a 
 What each state adds to the second order of the lowest level, for the tilt (left) and for the bump of 1 eV in the middle (right). The tilt couples state 1 only to the even states, and the first of them does all the work. The bump couples it only to the odd ones, and here the sum is slower.
 :::
 
-Look at the two sides of @fig:nud-all-others. In the tilted box state 2 gives 1.1505 meV, state 4 gives 0.0015 meV and state 6 nearly nothing. With the narrow bump the parts are 12.2, 3.6 and 1.5 meV for the states 3, 5 and 7. A narrow bump needs a narrow dent in the cloud, and for that you need quick waves. So the sum converges slowly, and one neighbour is not enough: it gives two thirds. The word "near" in "near neighbours matter more" is only half of the rule. The other half is the coupling.
+Look at the two sides of @fig:nud-all-others. In the tilted box state 2 gives 1.1505 meV, state 4 gives 0.0015 meV and state 6 nearly nothing. With the narrow bump the parts are 12.2, 3.6 and 1.4 meV for the states 3, 5 and 7. A narrow bump needs a narrow dent in the cloud, and for that you need quick waves. So the sum converges slowly, and one neighbour is not enough: it gives two thirds. The word "near" in "near neighbours matter more" is only half of the rule. The other half is the coupling.
 
 Some couplings are zero, and you can see it without a computation. The tilt has one sign to the left of the middle and the other sign to the right, if you count from its average. The states 1 and 3 are both the same on the left and on the right. In the product the two halves cancel. So the tilt does not couple 1 with 3. Nothing in this argument needs a number.
 

@@ -1,0 +1,48 @@
+# Q1, chapter 9. Two levels with a gap and a coupling, in eV: the exact shift and the mixture of the lower level.
+# The still picture is figs/Q1/q1-09-gap-closes.py.
+inputs:
+  - key: D
+    label: {en: "Gap, <var>D</var>, in eV", vi: "Khoảng cách hai mức, <var>D</var>, theo eV"}
+    min: 0
+    max: 2
+    step: 0.05
+    start: 0.5
+  - key: b
+    label: {en: "Coupling, <var>b</var>, in eV", vi: "Độ ghép, <var>b</var>, theo eV"}
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.3
+readout:
+  - key: shift
+    label: {en: "Shift of each level", vi: "Độ dời của mỗi mức"}
+    unit: "eV"
+    digits: 3
+  - key: share
+    label: {en: "State 2 in the lower level", vi: "Trạng thái 2 trong mức dưới"}
+    unit: "%"
+    digits: 1
+say:
+  still:
+    en: "No coupling: both levels stay where they are."
+    vi: "Không có độ ghép: hai mức đứng yên."
+  far:
+    en: "The gap is large. The curves start flat, and twice the coupling gives about four times the shift."
+    vi: "Khoảng cách lớn. Hai đường bắt đầu phẳng, và độ ghép gấp đôi cho độ dời gấp khoảng bốn."
+  near:
+    en: "The coupling is no longer small against the gap. The second order is not good here. Use the matrix."
+    vi: "Độ ghép không còn nhỏ so với khoảng cách. Bậc hai không còn tốt ở đây. Hãy dùng ma trận."
+  equal:
+    en: "The levels are equal. The two states mix half and half, however weak the coupling is, and the shift is the coupling itself."
+    vi: "Hai mức bằng nhau. Hai trạng thái trộn nửa nửa, dù độ ghép yếu đến đâu, và độ dời chính là độ ghép."
+# By hand: D = 1.6 and b = 0.6 give the root of 0.64 + 0.36, which is 1. The shift is 0.2, and the share is (1 - 0.8)/2 = 10 percent.
+# D = 0 gives the shift b and half and half. D = 2 and b = 0.1 give the root of 1.01, 1.0049876, and the share (1 - 0.9950372)/2.
+checks:
+  - in: {D: 1.6, b: 0.6}
+    out: {shift: 0.2, share: 10, say: near}
+  - in: {D: 0, b: 0.3}
+    out: {shift: 0.3, share: 50, say: equal}
+  - in: {D: 2, b: 0.1}
+    out: {shift: 0.0049876, share: 0.24814, say: far}
+  - in: {D: 0.5, b: 0}
+    out: {shift: 0, share: 0, say: still}

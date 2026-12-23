@@ -1,0 +1,40 @@
+# Q1, chapter 9. The first level of hydrogen in an electric field: the function along the field, the dipole and the energy.
+# The unit of the field is 5.142e11 V/m. The still picture is figs/Q1/q1-09-pull-the-cloud.py.
+inputs:
+  - key: F
+    label: {en: "Field, <var>F</var>, in units of the field in the atom", vi: "Trường, <var>F</var>, theo đơn vị trường trong nguyên tử"}
+    min: 0
+    max: 0.05
+    step: 0.001
+    start: 0.03
+readout:
+  - key: dipole
+    label: {en: "Dipole", vi: "Lưỡng cực"}
+    unit: "e a₀"
+    digits: 3
+  - key: energy
+    label: {en: "Change of the energy", vi: "Độ thay đổi năng lượng"}
+    unit: "10⁻³ Eh"
+    digits: 2
+  - key: pm
+    label: {en: "The middle of the cloud moves by", vi: "Tâm đám mây dời đi"}
+    unit: "pm"
+    digits: 1
+say:
+  none:
+    en: "No field: the cloud is round and there is no dipole."
+    vi: "Không có trường: đám mây tròn và không có lưỡng cực."
+  weak:
+    en: "The cloud leans against the field. Twice the field gives twice the dipole and four times the energy."
+    vi: "Đám mây nghiêng ngược chiều trường. Trường gấp đôi cho lưỡng cực gấp đôi và năng lượng gấp bốn."
+  strong:
+    en: "This field is enormous. Here the higher orders begin to count, and they are not in this picture."
+    vi: "Trường này rất lớn. Ở đây các bậc cao hơn bắt đầu có vai trò, và chúng không có trong hình này."
+# By hand: at F = 0.03 the dipole is 4.5 times 0.03 = 0.135, the energy is -2.25 times 0.0009 = -0.002025, and 0.135 bohr are 7.1439 pm.
+checks:
+  - in: {F: 0.03}
+    out: {dipole: 0.135, energy: -2.025, pm: 7.1439, say: strong}
+  - in: {F: 0.01}
+    out: {dipole: 0.045, energy: -0.225, pm: 2.3813, say: weak}
+  - in: {F: 0}
+    out: {dipole: 0, energy: 0, pm: 0, say: none}

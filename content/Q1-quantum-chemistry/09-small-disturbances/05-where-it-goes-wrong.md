@@ -73,7 +73,7 @@ $$ E_\mathrm{i} = \tfrac12Z^2 - \tfrac58Z + 0.1577. $$
 Three terms, and the error is half a percent for helium and 0.04 percent for Be²⁺. With the fourth term helium comes out at 24.58 eV. @fig:nud-ions shows the way through the orders.
 
 ::: figure fig:nud-ions {fig=q1-09-helium-ions-again width=1}
-The error of the ionization energy after each order, for helium and four of its ions. Zero order means no push at all. The larger the nuclear charge is, the faster the series comes to its goal.
+The error of the ionization energy in percent after zero, one and two orders, for helium and four of its ions. With no order there is no push at all. The larger the nuclear charge is, the faster the series comes to its goal.
 :::
 
 | Ion | No push | First order | Second order | Third order | Database |

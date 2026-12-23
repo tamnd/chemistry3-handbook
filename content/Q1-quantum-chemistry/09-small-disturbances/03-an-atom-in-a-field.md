@@ -78,7 +78,7 @@ No other neutral atom gives you such a plain number. It is exact for the equatio
 The two walls are worth more than they look. They need the first gap and one average, and nothing else. For an atom that you cannot solve, this is often all you have. Read them the other way round too: the *mean* gap of hydrogen, for a field, is $2/4.5 = 0.444$ hartree or 12.1 eV. That is a bit more than the first gap, and a bit less than the ionization energy. In the data lab this simple thought will order ten atoms.
 
 ::: figure fig:nud-pull {fig=q1-09-pull-the-cloud interactive=pull-the-cloud width=1}
-The atom in three fields. Left: the function along $z$, with and without the field. Middle: the dipole, a straight line. Right: the energy, a parabola.
+Hydrogen in a field of 0.03. Left: the function along $z$, with and without the field. Middle: the dipole, a straight line. Right: the energy, a parabola.
 :::
 
 ## How small is it? {#sec:nud-how-small}
