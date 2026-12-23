@@ -21,7 +21,7 @@ The slips to copy. A long slip is a piece with carbon atoms, and a short one is 
 **Your work.**
 
 1. Lay ethanal and propan-1-amine side by side. Each hand holds one other hand. A double bond is two pairs of hands. Write down how many hands you have on the table.
-2. Move A: open one hand of C=O and put nitrogen there. Nitrogen has a hand too many now. Give one H from nitrogen to oxygen. Draw what lies on the table.
+2. Move A: open one hand of C=O. Carbon has a free hand now, and oxygen has one. Both hands of nitrogen hold an H, so nitrogen lets go one H. This H goes to oxygen, and nitrogen takes the free hand of carbon. Draw what lies on the table.
 3. Move L: take O with both H away. Two hands are free. Join them.
 4. Name the two things on the table. Count the hands once more.
 5. Go back. Which hand must open first, and where does O with its two H go?
@@ -35,7 +35,7 @@ The slips to copy. A long slip is a piece with carbon atoms, and a short one is 
 - **Step 1.** Carbon has 2 free hands, O has 2, N has 2, and each H has 1. These are 8 hands, so 4 pairs.
 - **Step 2.** One molecule lies there. Its carbon atom holds an OH and an N with one H.
 - **Step 4.** Water and the imine. There are 8 hands and 4 pairs, as at the start. No hand is left over.
-- **Step 5.** One hand of C=N opens, O takes this place at carbon, and one H goes to N. Then the C-N hand opens and the second H goes to N.
+- **Step 5.** One hand of C=N opens. O lets go one H, which goes to N, and takes this place at carbon. Then the C-N hand opens, and O lets go its second H, which goes to N too. The second hand of O takes the free hand of carbon, and C=O is back.
 - **Step 6.** One H is missing. The nitrogen atom of morpholine had only one, and it has given it to O.
 - **Step 7.** An H of a $\ce{CH3}$ group beside the middle carbon atom. The free hand of this carbon atom takes the free hand of the middle one, and this makes the C=C of the enamine. The way of @sec:imi-count is the same count.
 

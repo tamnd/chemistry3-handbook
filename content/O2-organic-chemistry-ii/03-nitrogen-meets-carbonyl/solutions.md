@@ -155,7 +155,7 @@ In the last frame water has become $\ce{H3O+}$, and the imine has no charge. So 
 ::: solution exr:imi-way-back
 @fig:imi-answer-back has the frames in order.
 
-1. In D the imine takes a proton. In B water adds to the poor carbon atom, move A. In E there is a plus sign on oxygen, and protons move from O to N. In A the amine leaves with its pair, and the pair of the OH comes down, move L. In C the last proton goes away, and benzaldehyde is there.
+1. In D the imine takes a proton. In B water adds to the poor carbon atom, move A. In E there is a plus sign on oxygen, and protons move from O to N. In A the amine leaves with its pair, and the pair of the OH comes down, move L. In C the amine takes the last proton, and benzaldehyde is there.
 2. Without the proton nitrogen would have to take a full minus sign when water adds. With the proton it only loses its plus sign.
 3. At pH 2 the free part of propan-1-amine is $10^{2 - 10.69} = 2 \times 10^{-9}$. An ammonium ion has no lone pair, so it cannot attack. The way back to the imine is nearly shut, and the taking apart goes on.
 4. The first box has three molecules of the imine and at least three of water. The second one has three of benzaldehyde and three of the amine, and three fewer of water. The equation is $\ce{C6H5CH=NC3H7 + H2O -> C6H5CHO + C3H7NH2}$. With enough acid the amine is $\ce{C3H7NH3+}$, and an $\ce{H3O+}$ is used for each of them.

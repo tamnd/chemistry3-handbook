@@ -90,7 +90,7 @@ The way over two passes at pH 1 and at pH 7. The heights are drawn from the mode
 At pH 1 the first pass is the highest one, because most of the amine sits in a deeper valley with its proton. At pH 7 the second pass is the highest one. At pH 3 both have the same height, and there the slow step changes. In O1 you learned to look for *the* highest pass (@sec:hil-far-and-fast). Here a few drops of acid decide which one it is.
 
 ::: misconception mis:imi-more-acid
-"Acid is a catalyst here, so more acid is always better." It is true above the top and false below it. The bell in @fig:imi-bell has two sides. Ask which partner needs the proton and which one is spoiled by it, as at the start of @sec:imi-top. We looked for a study that counts how many learners think so, and found none.
+"Acid is a catalyst here, so more acid is always better." It is true above the top and false below it. The bell in @fig:imi-bell has two sides. Ask which partner needs the proton and which one is spoiled by it, as at the opening of this section, before @sec:imi-free. We looked for a study that counts how many learners think so, and found none.
 :::
 
 ::: figure fig:imi-check-glasses {fig=o2-03-check-three-glasses width=1}

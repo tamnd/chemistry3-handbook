@@ -5,9 +5,9 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Hugo Schiff wrote about a new row of organic bases in 1866, and the compounds with C=N have his name in many papers to this day [@wikipediaschiffbase2026]. Louis Camille Maillard saw sugars and amino acids turn brown in 1912, and John Hodge brought order into the many ways in 1953 [@wikipediamaillard2026].
+Hugo Schiff wrote about a new row of organic bases in 1864, and the compounds with C=N have his name in many papers to this day [@wikipediaschiffbase2026]. Louis Camille Maillard saw sugars and amino acids turn brown in 1912, and John Hodge brought order into the many ways in 1953 [@wikipediamaillard2026].
 
-The red of the eye was found in the 1870s. Franz Böll saw that the retina is red and that the colour goes away in the light. Wilhelm Kühne followed the colours, from red to orange, to yellow and to none. In the 1930s George Wald found that the dye is retinal. The bond to the protein was proved in the 1960s, and its lysine was found to be number 296 later [@hong2023]. We read this history in a review of 2023 and not in the old papers.
+The red of the eye was found in the 1870s. Franz Boll saw that the retina is red and that the colour goes away in the light. Wilhelm Kühne followed the colours, from red to orange, to yellow and to none. In the 1930s George Wald found vitamin A in the retina, and the dye is its aldehyde, retinal. In 1956 his laboratory found that the bent form is the one that makes the red pigment. The bond to the protein was proved in the 1960s, and its lysine was found to be number 296 later [@hong2023]. We read this history in a review of 2023 and not in the old papers.
 :::
 
 ## Where it is used today

@@ -17,6 +17,13 @@ def glass(c, x, y, w, h, drops=False):
             c.circle((x + u * w, y + r + 0.03), r, color="muted", width=0.7, fill="white")
 
 
+def balance(c, x, low, high):
+    """The two half arrows of a balance, upright."""
+    e, s, w = 0.05, 0.14, 0.085
+    for q, k in ((high, 1), (low, -1)):
+        c.path([(x + k * e, low if k == 1 else high), (x + k * e, q), (x + k * (e + w), q - k * s)], color="ink", width=0.8)
+
+
 @figure("o2-03-three-views-imine", size=(FULL, H), aspect="auto", kind="three-views",
         alt="Three fields. What you see: two glasses with a clear liquid each, and below one glass with a clear liquid and small drops of a second "
             "liquid at the bottom. What the particles do: models of benzaldehyde and of propan-1-amine, and below the imine and a water molecule; "
@@ -40,14 +47,12 @@ def three_views(c):
     words(c, 7.85, 4.35, "propan-1-amine")
     words(c, 5.45, 1.0, "imine")
     words(c, 8.35, 1.0, "water")
-    c.arrow((6.1, 4.0), (6.1, 3.45), width=0.9)
-    c.arrow((6.4, 3.45), (6.4, 4.0), width=0.9)
+    balance(c, 6.25, 3.4, 4.0)
     d = sk(c, "benzaldehyde", 10.55, 5.55, 0.52)
     mark(c, d.at[[a.symbol for a in d.mol.atoms].index("O")], OUT)
     words(c, 11.72, 5.55, "$+$")
-    sk(c, "propan-1-amine", 12.63, 5.4, 0.4)
-    c.arrow((11.2, 4.35), (11.2, 3.6), width=0.9)
-    c.arrow((11.5, 3.6), (11.5, 4.35), width=0.9)
+    sk(c, "propan-1-amine", 12.55, 5.4, 0.38)
+    balance(c, 11.35, 3.6, 4.35)
     sk(c, "imine-benzaldehyde-propylamine", 11.35, 2.55, 0.52)
     words(c, 10.85, 1.2, "$+$")
     words(c, 11.6, 1.2, r"$\mathrm{H_2O}$")
