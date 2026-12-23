@@ -1,0 +1,5 @@
+"the unit is 0.4 mm too wide": "đơn vị rộng quá 0,4 mm"
+"dashed: $\\pm\\,0.7\\ \\mathrm{mm}\\times\\sqrt{n}$": "đứt nét: $\\pm\\,0{,}7\\ \\mathrm{mm}\\times\\sqrt{n}$"
+"Error of the end (mm)": "Sai số của điểm cuối (mm)"
+"Number of thumbs, $n$": "Số ngón cái, $n$"
+"A graph of the error of the end in millimetres against the number of thumbs, from 0 to 60. Twenty grey zigzag lines stay between about minus 15 and plus 15. A dashed pair of curves marks their typical size, 5 millimetres at 60 thumbs. A straight red-brown line climbs to 24.": "Đồ thị sai số của điểm cuối, tính bằng milimét, theo số ngón cái, từ 0 đến 60. Hai mươi đường gấp khúc màu xám nằm trong khoảng từ âm 15 đến dương 15. Một cặp đường cong đứt nét cho thấy độ lớn điển hình của chúng, 5 milimét ở 60 ngón cái. Một đường thẳng màu nâu đỏ đi lên đến 24."
