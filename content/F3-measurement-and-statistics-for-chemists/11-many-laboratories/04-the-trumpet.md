@@ -8,7 +8,7 @@ William Horwitz worked for the Food and Drug Administration of the United States
 
 ::: model mod:man-horwitz (The rule of Horwitz)
 Many laboratories measure the same thing by the same written method. Their single results scatter around their mean by about
-$$ \frac{s_\mathrm{R}}{\text{mean}} = 2^{\,1 - 0.5\log_{10} C}\ \text{percent}, $$ {#eq:man-horwitz}
+$$ \frac{s_\mathrm{R}}{\text{mean}} = 2^{\,1 - \qty{0.5}{}\log_{10} C}\ \text{percent}, $$ {#eq:man-horwitz}
 where $C$ is the mass fraction as a pure number: 1 for a pure substance, $10^{-6}$ for 1 mg in 1 kg.
 
 *What it is.* A curve through the results of many trials. No law of nature is behind it, and nobody has derived the exponent. A trial with half or with twice this scatter is still counted as ordinary [@horwitz2006, pages 1096 and 1097].
@@ -41,7 +41,7 @@ The rule is often drawn like this, and you see why chemists call it the *trumpet
 ## A straight line on the right paper {#sec:man-trumpet-line}
 
 A quantity that doubles for each factor of 100 is a power. We write @eq:man-horwitz once more, with $10^{\log_{10} C} = C$ and $\log_{10}2 = 0.301$:
-$$ 2^{\,1-0.5\log_{10} C} = 2\times 2^{-0.5\log_{10}C} = 2\,C^{-0.5\times 0.301} = 2\,C^{-0.15}. $$
+$$ 2^{\,1-\qty{0.5}{}\log_{10} C} = 2\times 2^{-\qty{0.5}{}\log_{10}C} = 2\,C^{-\qty{0.5}{}\times \qty{0.301}{}} = 2\,C^{-\qty{0.15}{}}. $$
 On axes with logarithms on both sides a power is a straight line, and its exponent is the slope. @fig:man-trumpet-on-logs has the line and the points of four trials.
 
 ::: figure fig:man-trumpet-on-logs {fig=f3-11-trumpet-on-logs width=0.95}

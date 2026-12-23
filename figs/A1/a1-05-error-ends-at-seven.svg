@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-05-error-ends-at-seven from figs/A1/a1-05-error-ends-at-seven.py, function ends; fig:abt-seven -->
-<metadata id="m3-figure">{"name": "a1-05-error-ends-at-seven", "source": "figs/A1/a1-05-error-ends-at-seven.py", "function": "ends", "labels": ["fig:abt-seven"], "sha256": "80cbb156fb73613b5b65da1b75c6abce6bd473e80f9cba95db31d2fb59effaa0", "kind": "graph", "alt": "Three curves with their equivalence points at 25 mL: ammonia with an acid at pH 5.3, hydrochloric acid with a base at pH 7.0, ethanoic acid with a base at pH 8.7. A dashed line at pH 7 goes through the middle one only."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-error-ends-at-seven", "source": "figs/A1/a1-05-error-ends-at-seven.py", "function": "ends", "labels": ["fig:abt-seven"], "sha256": "b8205298aafb25d9dc86dceabcd25354ca5a60119bb68dadf185f8c197d056fd", "kind": "graph", "alt": "Three curves with their equivalence points at 25 mL: ammonia with an acid at pH 5.3, hydrochloric acid with a base at pH 7.0, ethanoic acid with a base at pH 8.7. A dashed line at pH 7 goes through the middle one only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.6pt" height="154.87pt" viewBox="0 0 369.6 154.87">
 <!-- figure a1-06-charges-count-squared from figs/A1/a1-06-charges-count-squared.py, function tiles; fig:act-squared -->
-<metadata id="m3-figure">{"name": "a1-06-charges-count-squared", "source": "figs/A1/a1-06-charges-count-squared.py", "function": "tiles", "labels": ["fig:act-squared"], "sha256": "070d71d0c1adb75b2a5f8b630b212c7709ada2b2620ce49d43b79bdd5be75a0c", "kind": "drawing", "alt": "Three squares made of tiles. An ion with one charge has one tile, an ion with two charges two rows of two, an ion with three charges three rows of three: one, four and nine."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-charges-count-squared", "source": "figs/A1/a1-06-charges-count-squared.py", "function": "tiles", "labels": ["fig:act-squared"], "sha256": "05f4d647fa83b94a71c8c6235db00a885fa374ceb89ca7f88e4ff856a614386e", "kind": "drawing", "alt": "Three squares made of tiles. An ion with one charge has one tile, an ion with two charges two rows of two, an ion with three charges three rows of three: one, four and nine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

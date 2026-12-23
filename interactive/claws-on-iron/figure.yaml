@@ -23,20 +23,20 @@ inputs:
     start: 15
 readout:
   - key: held
-    label: {en: "Places taken by oxalate", vi: "Số vị trí do oxalate chiếm"}
+    label: {en: "Places taken by oxalate", vi: "Số chỗ do oxalate chiếm"}
     unit: ""
     digits: 0
   - key: free
-    label: {en: "Places with water", vi: "Số vị trí có nước"}
+    label: {en: "Places with water", vi: "Số chỗ có nước"}
     unit: ""
     digits: 0
 say:
   water:
     en: "Six water molecules stand round the iron. Each one holds with one atom, and it can leave. Then a piece of rust can join there."
-    vi: "Sáu phân tử nước đứng quanh sắt. Mỗi phân tử giữ sắt bằng một nguyên tử và có thể rời đi. Khi đó một mẩu gỉ có thể gắn vào chỗ ấy."
+    vi: "Sáu phân tử nước đứng quanh sắt. Mỗi phân tử giữ sắt bằng một nguyên tử và có thể rời đi. Khi đó một mẩu gỉ có thể bám vào chỗ ấy."
   some:
     en: "Each oxalate holds with two atoms and takes the places of two water molecules. {free} places still have water, and rust can join there."
-    vi: "Mỗi oxalate giữ sắt bằng hai nguyên tử và thay chỗ hai phân tử nước. Còn {free} vị trí có nước, và gỉ có thể gắn vào đó."
+    vi: "Mỗi oxalate giữ sắt bằng hai nguyên tử và thay chỗ hai phân tử nước. Còn {free} chỗ có nước, và gỉ có thể bám vào đó."
   closed:
     en: "Three oxalates hold with six atoms. Turn the model as you like: no side of the iron has a place for rust."
     vi: "Ba oxalate giữ sắt bằng sáu nguyên tử. Hãy xoay mô hình tuỳ ý: không phía nào của sắt còn chỗ cho gỉ."

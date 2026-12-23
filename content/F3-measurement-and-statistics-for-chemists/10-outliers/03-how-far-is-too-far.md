@@ -41,11 +41,11 @@ A published table may show smaller numbers. Then it asks only on one side, for e
 Are 28.95 and 5.28 too far out? @fig:odd-grubbs-line shows the answer in one picture.
 
 **The 28.95.** All 24 results have the mean 4.280 and $s = 5.297$. So
-$$ G = \frac{28.95 - 4.280}{5.297} = 4.66. $$
+$$ G = \frac{\qty{28.95}{} - \qty{4.280}{}}{\qty{5.297}{}} = \qty{4.66}{}. $$
 The limit for 24 readings is 2.80. The value lies far beyond it.
 
 **The 5.28.** Take the 28.95 out and compute again. The mean of the other 23 is 3.208, and $s = 0.687$. So
-$$ G = \frac{5.28 - 3.208}{0.687} = 3.02. $$
+$$ G = \frac{\qty{5.28}{} - \qty{3.208}{}}{\qty{0.687}{}} = \qty{3.02}{}. $$
 The limit for 23 readings is 2.78. So 5.28 is too far as well, but by less. With the limit for 1 percent, 3.09, it would stay.
 
 **And then?** Without both, the farthest one is 2.2, and it lies only 1.72 standard deviations from the mean. The limit for 22 is 2.76. The heap holds together. We went on after the first value here because the picture shows one after the other, far apart. As a routine it is not a good habit, and the end of this section shows why.

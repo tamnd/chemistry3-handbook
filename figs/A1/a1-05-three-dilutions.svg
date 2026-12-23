@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-05-three-dilutions from figs/A1/a1-05-three-dilutions.py, function dilutions; fig:abt-three-dilutions -->
-<metadata id="m3-figure">{"name": "a1-05-three-dilutions", "source": "figs/A1/a1-05-three-dilutions.py", "function": "dilutions", "labels": ["fig:abt-three-dilutions"], "sha256": "2bd2eb9f3366192c26caf7d7211e6c0c8bc68f546bfb23ad3e089dddf7f115f5", "kind": "graph", "alt": "Three titration curves of a strong acid with cliffs at 25 mL. At 0.1 mol/L the cliff goes from about pH 3 to 11, at 0.01 mol/L from 4 to 10, and at 0.001 mol/L from 5 to 9. All three cross pH 7 at the same place."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-three-dilutions", "source": "figs/A1/a1-05-three-dilutions.py", "function": "dilutions", "labels": ["fig:abt-three-dilutions"], "sha256": "bd17b3449e9e1f41595313e5cbbfc16565ca5da16fc25d9e2d7c597d10131c57", "kind": "graph", "alt": "Three titration curves of a strong acid with cliffs at 25 mL. At 0.1 mol/L the cliff goes from about pH 3 to 11, at 0.01 mol/L from 4 to 10, and at 0.001 mol/L from 5 to 9. All three cross pH 7 at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

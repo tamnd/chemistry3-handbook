@@ -39,7 +39,7 @@ In 1923 Peter Debye and Erich Hückel computed the cloud [@wikipediadebyehuckel2
 
 ::: law law:act-limiting-law (Limiting law of Debye and Hückel) {evidence=lab:act-salt-that-turns lean="none: a law of nature with a measured range"}
 In thin solutions, the activity coefficient of an ion with the charge $z$ is
-$$ \log_{10}\gamma = -A z^2 \sqrt{I/(\qty{1}{mol/L})}, \qquad A = 0.509 \text{ in water at 25 °C.} $$ {#eq:act-limiting}
+$$ \log_{10}\gamma = -A z^2 \sqrt{I/(\qty{1}{mol/L})}, \qquad A = \qty{0.509}{} \text{ in water at 25 °C.} $$ {#eq:act-limiting}
 :::
 
 There is nothing in it about the kind of ion. Sodium, potassium, nitrate: only the charge counts. This is what makes the law so useful, and it cannot go on for ever (@fig:act-limiting-line). It is called a limiting law because it becomes right as $I$ goes to zero. For table salt it is right to 1 percent up to about 0.006 mol/L, and no farther.
@@ -51,7 +51,7 @@ The limiting law for ions with 1, 2 and 3 charges, against the root of the ionic
 ## The rule of Davies {#sec:act-davies}
 
 Cecil W. Davies wanted a rule for the solutions of real laboratories. In 1938 he published one that he had found by trying, and in 1962 he gave it the form of today [@wikipediadavies2026]:
-$$ \log_{10}\gamma = -A z^2 \left( \frac{\sqrt I}{1+\sqrt I} - 0.30\, I \right), \qquad I \text{ in mol/L.} $$ {#eq:act-davies}
+$$ \log_{10}\gamma = -A z^2 \left( \frac{\sqrt I}{1+\sqrt I} - \qty{0.30}{}\, I \right), \qquad I \text{ in mol/L.} $$ {#eq:act-davies}
 
 The rule has two corrections. The $1 + \sqrt I$ under the line comes from theory: ions have a size, so the cloud cannot come nearer than their skin. The $0.30\,I$ comes from no theory. It bends the curve up again, as the measurements do (@fig:act-davies), and 0.30 is the number that fits many salts not too badly.
 
@@ -95,7 +95,7 @@ So count charges, square them, and subtract. For phthalate, the acid form has on
 ::: example ex:act-phthalate (The gap of 1955)
 At half way the flask has 25 mmol/L of the acid form, 25 mmol/L of the base form and 75 mmol/L of plus ions, because the plus charges must balance $25 + 2 \times 25$. So $I = \tfrac12(0.025 + 4 \times 0.025 + 0.075) = 0.100$ mol/L, and the step is 0.107.
 
-$$ \mathrm{pH} = 5.41 - 3 \times 0.107 = 5.09. $$
+$$ \mathrm{pH} = \qty{5.41}{} - 3 \times \qty{0.107}{} = \qty{5.09}{}. $$
 
 Bower and Bates found 5.08.
 :::
@@ -140,7 +140,7 @@ In the salt: $\gamma s \cdot \gamma s = K_\mathrm{sp}$, so $s = 1.342 \times 10^
 
 ::: example ex:act-barium-sulfate (Barium sulfate, with two charges)
 Here $K_\mathrm{sp} = 1.1 \times 10^{-10}$, and the simple sum gives $1.049 \times 10^{-5}$ mol/L in water. In 0.1 mol/L of potassium nitrate the two ions have $\gamma = 0.373$ each:
-$$ s = \frac{1.049 \times 10^{-5}}{0.373} = 2.81 \times 10^{-5} \text{ mol/L.} $$
+$$ s = \frac{\qty{1.049}{} \times 10^{-5}}{\qty{0.373}{}} = \qty{2.81}{} \times 10^{-5} \text{ mol/L.} $$
 
 So 2.7 times as much dissolves. What did you write down?
 :::
