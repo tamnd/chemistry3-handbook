@@ -66,7 +66,7 @@ What if the cook gets it wrong? @fig:bak-who-is-left-over counts particles in th
 Four hydrogencarbonate ions with two, four and six hydrogen ions, after the reaction. The smaller number decides how many molecules of gas there are. The sodium ions and the rest of the acid are not drawn.
 :::
 
-::: figure fig:bak-gas-chooser {fig=e1-07-gas-chooser width=1}
+::: figure fig:bak-gas-chooser {fig=e1-07-gas-chooser width=1 interactive=gas-chooser}
 The gas from 5 g of baking soda with more and more cream of tartar, at 25 °C. The line bends at 11.2 g. After the bend, only the acid that is left over grows.
 :::
 

@@ -88,6 +88,11 @@ entries:
     vi: vật liệu
     home: S1
     source: GDPT 2018
+  - en: fair test
+    vi: thí nghiệm công bằng
+    home: S1
+    source: choice of this project
+    note: a test in which only one thing is different. No textbook was opened for this term yet
   # S2 Water, Ice and Steam
   - en: evaporation
     vi: sự bay hơi

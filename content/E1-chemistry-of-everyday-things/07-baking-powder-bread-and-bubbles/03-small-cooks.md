@@ -86,7 +86,7 @@ In @fig:bak-warm-the-dough you can read what a baker knows by hand. On the left 
 
 The slow side has a use. In a fridge yeast almost stops, but it does not stop completely, and the enzymes of the flour go on cutting. A dough that is made in the evening is ready in the morning, as in @fig:bak-cold-night-dough, and bakers do this for the taste [@wikipediaproofing2026].
 
-::: figure fig:bak-warm-the-dough {fig=e1-07-warm-the-dough width=0.85}
+::: figure fig:bak-warm-the-dough {fig=e1-07-warm-the-dough width=0.85 interactive=warm-the-dough}
 How far the model dough has risen after one, two and three hours, at each temperature from 5 to 50 °C. The model does not count the cells that die on the way, so at the right edge a true dough stands lower.
 :::
 

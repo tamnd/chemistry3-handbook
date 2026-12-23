@@ -48,7 +48,7 @@ Here is also the answer to a question from @sec:bak-two-powders. The late gas of
 
 Watch one bubble. It leaves the wall as a point, and at the top it is a small ball. @fig:bak-watch-one-bubble has five moments of its way.
 
-::: figure fig:bak-watch-one-bubble {fig=e1-07-watch-one-bubble width=0.85}
+::: figure fig:bak-watch-one-bubble {fig=e1-07-watch-one-bubble width=0.85 interactive=watch-one-bubble}
 One bubble at five equal steps of time, as a scheme. It gets wider by the same amount in each step. The larger it is, the faster it climbs, so the pictures move apart.
 :::
 
