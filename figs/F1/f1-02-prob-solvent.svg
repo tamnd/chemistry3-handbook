@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.39pt" height="104.8pt" viewBox="0 0 376.39 104.8">
 <!-- figure f1-02-prob-solvent from figs/F1/f1-02-prob-solvent.py, function prob_solvent; fig:lgs-prob-solvent -->
-<metadata id="m3-figure">{"name": "f1-02-prob-solvent", "source": "figs/F1/f1-02-prob-solvent.py", "function": "prob_solvent", "labels": ["fig:lgs-prob-solvent"], "sha256": "84e4f4e6c55d34d2601951c8ea05ca74d4bca9e3e88c3d34a7eaf9b53feec2bb", "kind": "graph", "alt": "Two rulers of pH that begin at 0. The one for water ends at 14, with the pure solvent in the middle at 7. The one for the solvent S has no numbers after 0. Its middle and its end carry question marks, and it is longer."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-prob-solvent", "source": "figs/F1/f1-02-prob-solvent.py", "function": "prob_solvent", "labels": ["fig:lgs-prob-solvent"], "sha256": "34728870475820e3b11dc029bb9c2bc8b565ecbc589891b08140ba1adb4f8588", "kind": "graph", "alt": "Two rulers of pH that begin at 0. The one for water ends at 14, with the pure solvent in the middle at 7. The one for the solvent S has no numbers after 0. Its middle and its end carry question marks, and it is longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

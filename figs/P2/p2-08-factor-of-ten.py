@@ -34,5 +34,5 @@ def factor_of_ten(c):
         for px, py in places(n, 8 + k):
             c.circle((x + px, py), r, n=14, fill=ACID, color=None)
         c.label((x + SIDE / 2, SIDE), f"\\mathrm{{pH}}\\;{5 - k}", pos="above")
-        c.text((x + SIDE / 2, 0), f"{n:,}" + (" ion" if n == 1 else " ions"), pos="below", tick=True)
+        c.text((x + SIDE / 2, 0), f"{n}" + (" ion" if n == 1 else " ions"), pos="below", tick=True)
     c.view(-0.1, 13.45, -0.6, 3.6)

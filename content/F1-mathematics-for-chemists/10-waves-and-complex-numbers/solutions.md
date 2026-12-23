@@ -34,8 +34,8 @@ title: Solutions
 :::
 
 ::: answer chk:points-in-time
-1. One round is 1,000 Hz, and the window goes from $-500$ to $+500$ Hz. The tone of 300 Hz appears at its place, the tone of 700 Hz at $700 - 1000 = \qty{-300}{Hz}$, and the tone of 1,200 Hz at 200 Hz.
-2. The first shadow does not show the sign, so the line stands for $+300$ or $-300$ Hz. The places are 300 Hz and $-300 + 1000 = \qty{700}{Hz}$. Above 1,000 Hz there are 1,300 Hz, 1,700 Hz and so on.
+1. One round is 1000 Hz, and the window goes from $-500$ to $+500$ Hz. The tone of 300 Hz appears at its place, the tone of 700 Hz at $700 - 1000 = \qty{-300}{Hz}$, and the tone of 1200 Hz at 200 Hz.
+2. The first shadow does not show the sign, so the line stands for $+300$ or $-300$ Hz. The places are 300 Hz and $-300 + 1000 = \qty{700}{Hz}$. Above 1000 Hz there are 1300 Hz, 1700 Hz and so on.
 3. About $1/\qty{0.5}{Hz} = \qty{2}{s}$. But with $\tau = \qty{0.3}{s}$ each line is $1/(\pi \times \qty{0.3}{s}) = \qty{1.1}{Hz}$ wide, and the two melt into one. After 2 s the hum is long dead, so a longer record does not help.
 4. Twice as many readings in the same time make the window twice as wide. The lines stay as sharp as they were. Twice the time with the same $\Delta t$ leaves the window as it is and puts the frequencies half as far apart. The lines get sharper as long as the hum still sounds.
 :::
@@ -43,7 +43,7 @@ title: Solutions
 ## Problems
 
 ::: answer exr:wav-read-tone
-1.5 mV, 0.40 ms, 2,500 Hz. The phase is −45°, or −0.785.
+1.5 mV, 0.40 ms, 2500 Hz. The phase is −45°, or −0.785.
 :::
 
 ::: solution exr:wav-read-tone

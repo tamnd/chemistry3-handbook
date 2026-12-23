@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.7pt" height="88.99pt" viewBox="0 0 385.7 88.99">
 <!-- figure f1-09-prob-arrows from figs/F1/f1-09-prob-arrows.py, function prob_arrows; fig:eig-prob-arrows -->
-<metadata id="m3-figure">{"name": "f1-09-prob-arrows", "source": "figs/F1/f1-09-prob-arrows.py", "function": "prob_arrows", "labels": ["fig:eig-prob-arrows"], "sha256": "8f4f000fd765589dfb5165aa69049ee5313620d22573b339c285d80e6d5248fc", "kind": "drawing", "alt": "Five pairs of a thin arrow and a thick arrow from one point. In the second pair both point up to the right in one line, and the thick one is twice as long. In the fifth pair both point down to the right in one line, and the thick one is a little shorter. In the other three pairs the thick arrow has another direction."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-arrows", "source": "figs/F1/f1-09-prob-arrows.py", "function": "prob_arrows", "labels": ["fig:eig-prob-arrows"], "sha256": "512b5dfa176f65ce4888cbdf953873e99b179195c0e4715ee6dd425cda71cca1", "kind": "drawing", "alt": "Five pairs of a thin arrow and a thick arrow from one point. In the second pair both point up to the right in one line, and the thick one is twice as long. In the fifth pair both point down to the right in one line, and the thick one is a little shorter. In the other three pairs the thick arrow has another direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -46,5 +46,5 @@ def misconception_acid_sea(c):
     c.segment((x(6), 0.55), (x(8.5), 0.55), color=GAS, width=0.8)
     for q in (40000, 14000, 5000, 2000, 1000, 407):
         c.segment((x(ph(q)), 0.47), (x(ph(q)), 0.63), color=GAS, width=1.0)
-        c.text((x(ph(q)), 0.42), f"{q:,}", pos="below", gap=1, color=GAS, tick=True)
+        c.text((x(ph(q)), 0.42), f"{q:,}" if q > 9999 else str(q), pos="below", gap=1, color=GAS, tick=True)
     c.text((x(7.25), -0.35), "µatm of carbon dioxide above the water", pos="center", color=GAS)

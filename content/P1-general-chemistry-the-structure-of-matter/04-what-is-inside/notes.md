@@ -21,7 +21,7 @@ Keep both halves of this. The steps are real. By 1997 a group at Stanford had st
 
 ## Counting in the dark {#sec:nuc-counting-in-the-dark}
 
-How do you test a law from 15° to 150° when the count changes by a factor of 4,000? A person at the microscope cannot count with certainty if there are more than 90 flashes in a minute, or fewer than about 5 [@geiger1913]. That is a factor of 18, and no more.
+How do you test a law from 15° to 150° when the count changes by a factor of 4000? A person at the microscope cannot count with certainty if there are more than 90 flashes in a minute, or fewer than about 5 [@geiger1913]. That is a factor of 18, and no more.
 
 Geiger and Marsden let the source solve the problem. Their glass tube was filled with radon, the gas that radium gives off, and radon is half gone after 3.82 days [@iaealivechart2026]. While the tube was fresh and strong they counted at large angles, where flashes are rare. Then they waited. As the source grew weaker they moved to smaller and smaller angles, for some weeks.
 

@@ -11,8 +11,8 @@ assert [round(misfit(SLOW, h), 1) for h in GUESS] == [7.3, 1.1, 4.8]
 
 
 @figure("f1-07-misfit", size=(FULL, 2.6), kind="graph",
-        alt="Three panels with the differences between reading and curve at six times. For 40 minutes the first four differences are negative, down to minus 11 percent. "
-            "For 56 minutes all are within 2 percent of zero. For 70 minutes the early ones are positive, up to 8 percent. A band shows the misfit: 7.3, 1.1 and 4.8 percent.")
+        alt="Three panels with the differences between reading and curve at six times. For 40 minutes the first four differences are negative, down to minus 12 percent. "
+            "For 56 minutes all are within 2 percent of zero. For 70 minutes the early ones are positive, up to 7 percent. A band shows the misfit: 7.3, 1.1 and 4.8 percent.")
 def misfits(c):
     for i, h in enumerate(GUESS):
         x = 7.0 * i

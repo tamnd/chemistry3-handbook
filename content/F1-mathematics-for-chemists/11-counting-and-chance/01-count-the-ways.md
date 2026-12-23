@@ -75,7 +75,7 @@ Look at the row before the last. From one end to the other the chance of a way c
 
 ## Counting without a tree {#sec:cha-triangle}
 
-A tree for ten places has 1,024 ends. Nobody draws it. We need the number of ways without the picture.
+A tree for ten places has 1024 ends. Nobody draws it. We need the number of ways without the picture.
 
 One idea is to let the molecule grow. Say you want five places with two heavy atoms. Look at the last place only. If its atom is heavy, the first four places must have *one* heavy atom, and we know that there are 4 ways for this. If it is light, the first four must have *two*, and there are 6 ways. Together this gives 10. So each number is the sum of two numbers from the row before. @fig:cha-triangle goes on like this down to ten places. It is called the [triangle of Pascal]{.idx}.
 
@@ -138,7 +138,7 @@ But "about" was the right word. The share of ¹³C is known as $1.06 \pm 0.06$ %
 From the height of M+1 to the number of carbon atoms. The wedge is what the uncertain share of ¹³C does.
 :::
 
-Go on to larger molecules, and something turns around. With 60 carbon atoms 53 % of the molecules have no heavy atom. With 100 it is 34 %, and M+1 is higher than M. A protein with 1,000 carbon atoms has none in only one molecule of 42,000. The chance of a heavy atom at one place is small, but there are so many places that nearly every large molecule has some.
+Go on to larger molecules, and something turns around. With 60 carbon atoms 53 % of the molecules have no heavy atom. With 100 it is 34 %, and M+1 is higher than M. A protein with 1000 carbon atoms has none in only one molecule of 42,000. The chance of a heavy atom at one place is small, but there are so many places that nearly every large molecule has some.
 
 ::: check chk:count-the-ways
 1. In how many ways can three heavy atoms sit on five places? Find the number in the triangle and with the formula.

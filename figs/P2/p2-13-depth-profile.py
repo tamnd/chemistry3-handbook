@@ -23,7 +23,7 @@ def depth_profile(c):
         c.path([a, (b[0], a[1]), b, (a[0], b[1])], closed=True, color=None, fill=tint(ACID, 0.85), layer=BACK)
         for y in range(0, deepest, step):
             c.segment(f(0, -y), f(4, -y), color="muted", width=0.15)
-            c.text((box[0] - 0.12, f(0, -y)[1]), f"{y:,}", pos="left", gap=0)
+            c.text((box[0] - 0.12, f(0, -y)[1]), str(y), pos="left", gap=0)
         for x in range(5):
             c.text((f(x, 0)[0], box[3] + 0.22), str(x), pos="center")
         c.segment(f(0, 0), f(4, 0), width=0.8)
@@ -35,4 +35,4 @@ def depth_profile(c):
         c.label((box[2] + 0.25, box[3] + 0.22), "\\Omega", pos="center")
         if deepest == 1100:
             c.text(f(1.25, -CROSS - 5), "1 at about 460 m", pos="right", gap=0, halo=True)
-        c.text((box[0], box[3] + 0.7), "depth (m), " + ("the first 1,000" if deepest == 1100 else "to the bottom"), pos="right", gap=0)
+        c.text((box[0], box[3] + 0.7), "depth (m), " + ("the first 1000" if deepest == 1100 else "to the bottom"), pos="right", gap=0)

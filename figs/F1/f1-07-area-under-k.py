@@ -18,7 +18,7 @@ assert (PARTS[2], PARTS[4]) == (3.8, 2.8) and abs(AREA + math.log(LEFT[630])) < 
 
 @figure("f1-07-area-under-k", size=(FULL, 2.6), kind="graph",
         alt="Five blocks side by side over the day from 0 to 630 minutes. Their heights are the constant in thousandths per minute. The block from 240 to 330 minutes is the highest with 3.8, "
-            "and the last one is the lowest with 2.8. A dashed line at 3.15 is the constant of the first two hours.")
+            "and the last one is the lowest with 2.8. A dashed line at 3.15 is the constant of the first two hours, from the best line through the first nine readings.")
 def area_under_k(c):
     f = ph.Frame(c, (0, 660), (0, 4.4), box=(0, 0, 18.4, 5.6))
     for r, a, b in zip(RATE, CUTS, CUTS[1:]):

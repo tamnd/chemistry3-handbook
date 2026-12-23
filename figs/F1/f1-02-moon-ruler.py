@@ -9,11 +9,11 @@ LONG = 18.6                                            # units, the length of ea
 
 @figure("f1-02-moon-ruler", size=(FULL, 2.6), kind="drawing",
         alt="Three windows of one ruler. The first is 10 centimetres long and has pH 14 at 1 millimetre, pH 13 at 1 centimetre and "
-            "pH 12 at 10 centimetres. The second is 1,000 kilometres long and has pH 7 near its beginning, pH 6 at "
+            "pH 12 at 10 centimetres. The second is 1000 kilometres long and has pH 7 near its beginning, pH 6 at "
             "100 kilometres and pH 5 at its end. The third is 10 million kilometres long. The Moon and pH 2 are near its "
             "beginning, and pH 1 is at its end.")
 def moon_ruler(c):
-    rows = ((7.4, 100.0, "10 cm", (14, 13, 12)), (3.7, 1e9, "1{,}000 km", (7, 6, 5)), (0.0, 1e13, "10 million km", (2, 1)))
+    rows = ((7.4, 100.0, "10 cm", (14, 13, 12)), (3.7, 1e9, "1000 km", (7, 6, 5)), (0.0, 1e13, "10 million km", (2, 1)))
     for y, end, name, marks in rows:
         c.polygon([(0, y), (LONG, y), (LONG, y + 0.55), (0, y + 0.55)], fill=tint(BLUE, 0.75), color=BLUE, width=0.8)
         for i in range(11):

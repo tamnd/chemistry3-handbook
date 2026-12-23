@@ -21,7 +21,7 @@ def panel(c, keys, top, low, result, colour):
 
 @figure("f1-01-two-slashes", size=(FULL, 1.75), panels=2, kind="drawing",
         alt="Two panels. In the first the keys are 100000 divided by 8.314 times 298.15. The fraction has 298.15 on top, and the result is "
-            "3585920. In the second the product 8.314 times 298.15 is in parentheses. It stands below the line, and the result is 40.3.")
+            "3,586,000. In the second the product 8.314 times 298.15 is in parentheses. It stands below the line, and the result is 40.3.")
 def two_slashes(wrong, right):
     panel(wrong, r"100000 / 8.314 $\times$ 298.15", r"100000 $\times$ 298.15", "8.314", "3,586,000", UNIT)
     panel(right, r"100000 / (8.314 $\times$ 298.15)", "100000", r"8.314 $\times$ 298.15", "40.3", WHOLE)

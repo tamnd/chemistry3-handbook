@@ -1,0 +1,7 @@
+"acid to": "acid đến"
+"base": "base"
+"unknown cup": "cốc chưa biết"
+"9.0": "9,0"
+"Left: a ring of colours with the hue in degrees, red at 0, yellow at 60, green at 120, blue at 240, and an arrow from red at 350 back over purple and blue to yellow at 50, the way of the juice from acid to base. Right: a graph with twelve simulated cups. The hue stays near 355 up to pH 3 and then falls to 51 at pH 12.5. An unknown cup with the hue 161 is read at pH 9.0.": "Bên trái: một vòng màu có ghi góc màu tính bằng độ, đỏ ở 0, vàng ở 60, xanh lục ở 120, xanh lam ở 240, và một mũi tên đi ngược từ đỏ ở 350 qua tím và xanh lam đến vàng ở 50, đó là đường đi của nước bắp cải từ acid sang base. Bên phải: đồ thị của mười hai cốc mô phỏng. Góc màu ở gần 355 cho đến pH 3 rồi giảm xuống 51 ở pH 12,5. Một cốc chưa biết có góc màu 161 được đọc ở pH 9,0."
+"$\\mathrm{pH\\ from\\ paper}$": "$\\text{pH đọc trên giấy}$"
+"$\\mathrm{hue\\ in\\ degrees}$": "$\\text{góc màu tính bằng độ}$"

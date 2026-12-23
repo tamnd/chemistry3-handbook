@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.56pt" height="117.09pt" viewBox="0 0 341.56 117.09">
 <!-- figure f1-02-between-the-marks from figs/F1/f1-02-between-the-marks.py, function between_the_marks; fig:lgs-between-the-marks -->
-<metadata id="m3-figure">{"name": "f1-02-between-the-marks", "source": "figs/F1/f1-02-between-the-marks.py", "function": "between_the_marks", "labels": ["fig:lgs-between-the-marks"], "sha256": "8f4d15ab2817bae56f89e540a4facafdc79a23f50c156fd7d603d423b8cb018f", "kind": "graph", "alt": "One step of the ruler from 1 to 10. The marks of 2, 3, 4 and so on get closer to each other: 2 is at 0.30, 3 at 0.48, 5 at 0.70 and 9 at 0.95. Three equal jumps go from 1 to 2, from 2 to 4 and from 4 to 8. The middle of the step, 0.5, belongs to 3.16."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-between-the-marks", "source": "figs/F1/f1-02-between-the-marks.py", "function": "between_the_marks", "labels": ["fig:lgs-between-the-marks"], "sha256": "578e793f24fc25da6d4ac7da66e7e4a863903424c8216907f8121ee580571352", "kind": "graph", "alt": "One step of the ruler from 1 to 10. The marks of 2, 3, 4 and so on get closer to each other: 2 is at 0.30, 3 at 0.48, 5 at 0.70 and 9 at 0.95. Three equal jumps go from 1 to 2, from 2 to 4 and from 4 to 8. The middle of the step, 0.5, belongs to 3.16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

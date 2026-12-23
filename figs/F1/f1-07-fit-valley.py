@@ -43,7 +43,7 @@ assert len(GOOD) == 2 and len(FAIR) == 1               # two deep places, one ba
 
 
 @figure("f1-07-fit-valley", size=(FULL, 3.3), kind="graph",
-        alt="Left: a map with the half-life of the first step across and that of the second step upwards, both from 20 to 1,500 minutes on logarithmic axes. "
+        alt="Left: a map with the half-life of the first step across and that of the second step upwards, both from 20 to 1500 minutes on logarithmic axes. "
             "A light band runs in an arch and has two dark places, one at 660 and 55 and one at 55 and 660. Right: the six readings with two curves that "
             "lie on each other and pass through them, and a third one for 660 and 90 minutes that runs too low.")
 def fit_valley(c):

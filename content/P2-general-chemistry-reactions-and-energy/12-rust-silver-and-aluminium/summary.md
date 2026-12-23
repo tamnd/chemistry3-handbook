@@ -48,7 +48,7 @@ The first one is a count of electrons, and the second is the first one turned ro
 | Steel in the air of a city | 25 to 50 thousandths of a millimetre in a year |
 | Zinc in the air of a town | 0.7 to 2.1 thousandths of a millimetre in a year |
 | Least voltage to split water | 1.23 V |
-| Charge for 1 kg of aluminium | 2,980 A h |
+| Charge for 1 kg of aluminium | 2980 A h |
 | Energy for it: the least at 1.20 V, a real cell at 4.6 V | 3.6 kWh, 14.4 kWh |
 | Charge for 1 kg of hydrogen | 26,600 A h |
 | Electricity that comes back through hydrogen | about 37 percent |

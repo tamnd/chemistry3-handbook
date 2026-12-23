@@ -1,0 +1,51 @@
+# S13, chapter 8. A walk on the periodic table. The reader chooses the period and the group and sees the cell of the element. Names,
+# masses and places are those of elements.yaml; the classes are those of figs/S13/_s13_08_table.py. The still picture is
+# figs/S13/s13-08-walk-on-the-table.py.
+inputs:
+  - key: p
+    label: {en: "Period", vi: "Chu kì"}
+    min: 1
+    max: 7
+    step: 1
+    start: 4
+  - key: g
+    label: {en: "Group", vi: "Nhóm"}
+    min: 1
+    max: 18
+    step: 1
+    start: 14
+say:
+  metal:
+    en: "A metal. Take one step to the right: the proton number goes up by one."
+    vi: "Một kim loại. Đi một bước sang phải: số proton tăng thêm một."
+  nonmetal:
+    en: "A non-metal. They stand at the top right."
+    vi: "Một phi kim. Các phi kim đứng ở góc trên bên phải."
+  between:
+    en: "Between metal and non-metal. These elements stand along the border."
+    vi: "Ở giữa kim loại và phi kim. Các nguyên tố này đứng dọc theo ranh giới."
+  hydrogen:
+    en: "Hydrogen is a non-metal over a column of metals. It has a colour of its own."
+    vi: "Hydrogen là phi kim nằm trên một cột kim loại. Nó có màu riêng."
+  unseen:
+    en: "Nobody has ever seen a piece of this element. It was made in amounts too small to see."
+    vi: "Chưa ai từng thấy một mẩu của nguyên tố này. Người ta chỉ tạo ra những lượng quá nhỏ để nhìn thấy."
+  row:
+    en: "Fifteen elements belong here. They are printed in a row below the table."
+    vi: "Mười lăm nguyên tố thuộc về chỗ này. Chúng được in thành một hàng bên dưới bảng."
+  empty:
+    en: "No element stands here. This is no gap: there is no whole number left for it."
+    vi: "Không có nguyên tố nào ở đây. Đây không phải là ô trống chờ lấp: không còn số nguyên nào cho nó."
+checks:
+  - in: {p: 4, g: 14}
+    out: {z: 32, say: between}
+  - in: {p: 1, g: 18}
+    out: {z: 2, say: nonmetal}
+  - in: {p: 2, g: 7}
+    out: {z: 0, say: empty}
+  - in: {p: 6, g: 3}
+    out: {z: -1, say: row}
+  - in: {p: 6, g: 4}
+    out: {z: 72, say: metal}
+  - in: {p: 7, g: 18}
+    out: {z: 118, say: unseen}

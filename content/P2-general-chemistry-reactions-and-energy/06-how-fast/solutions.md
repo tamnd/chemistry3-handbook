@@ -87,11 +87,11 @@ From the first to the second bar only A changes. Twice the A gives four times th
 :::
 
 ::: answer exr:fas-two-hours-at-45
-2.8 percent. One percent is left after 9,240 s, or 2.6 hours.
+2.8 percent. One percent is left after 9240 s, or 2.6 hours.
 :::
 
 ::: solution exr:fas-two-hours-at-45
-Two hours are 7,200 s, so $kt = 3.59$ and the part is $e^{-3.59} = 0.028$. For one percent, $e^{-kt} = 0.01$ gives $t = \ln 100/k = 4.605/k$. A check with half-lives: one of them is 23 minutes, so two hours are 5.2 of them, and $2^{-5.2} = 0.027$.
+Two hours are 7200 s, so $kt = 3.59$ and the part is $e^{-3.59} = 0.028$. For one percent, $e^{-kt} = 0.01$ gives $t = \ln 100/k = 4.605/k$. A check with half-lives: one of them is 23 minutes, so two hours are 5.2 of them, and $2^{-5.2} = 0.027$.
 :::
 
 ::: answer exr:fas-three-boxes
@@ -147,7 +147,7 @@ The constant belongs to $r$, and the gas falls twice as fast as $r$. The half-li
 :::
 
 ::: solution exr:fas-mistake-factor-two
-From the small print, $\mathrm{d}[\ce{N2O5}]/\mathrm{d}t = -2k\,[\ce{N2O5}]$. Compare with @eq:fas-first-order-rate: the constant for the fall of the concentration is $2k = \qty{4.98e-4}{1/s}$, and $\ln 2$ divided by it is 1,390 s. This is the value of 1921, too. From now on ask: for which equation, and for the change of what?
+From the small print, $\mathrm{d}[\ce{N2O5}]/\mathrm{d}t = -2k\,[\ce{N2O5}]$. Compare with @eq:fas-first-order-rate: the constant for the fall of the concentration is $2k = \qty{4.98e-4}{1/s}$, and $\ln 2$ divided by it is 1390 s. This is the value of 1921, too. From now on ask: for which equation, and for the change of what?
 :::
 
 ::: answer exr:fas-strong-meetings-in-a-room
@@ -183,7 +183,7 @@ A quarter is left after 384 s, and 3.4 percent after an hour. With order one a q
 :::
 
 ::: solution exr:fas-order-two-tail
-Put $c = c_0/n$ into @eq:fas-second-order: $n/c_0 = 1/c_0 + k_2 t$, so $t = (n - 1)/(k_2 c_0) = (n - 1)\,t_{1/2}$ by @eq:fas-second-half-life. For a quarter, $n = 4$ and $t = 3 \times 128$ s. After 3,600 s, $n = 1 + 3600/128 = 29.1$, and $1/n = 0.034$. With order one the hour has 28 half-lives, and $2^{-28}$ is a few billionths. An order of two has a long tail, because the last particles hardly find each other. (We take the peroxide as constant all the time.)
+Put $c = c_0/n$ into @eq:fas-second-order: $n/c_0 = 1/c_0 + k_2 t$, so $t = (n - 1)/(k_2 c_0) = (n - 1)\,t_{1/2}$ by @eq:fas-second-half-life. For a quarter, $n = 4$ and $t = 3 \times 128$ s. After 3600 s, $n = 1 + 3600/128 = 29.1$, and $1/n = 0.034$. With order one the hour has 28 half-lives, and $2^{-28}$ is a few billionths. An order of two has a long tail, because the last particles hardly find each other. (We take the peroxide as constant all the time.)
 :::
 
 ::: answer exr:fas-iodine-spill

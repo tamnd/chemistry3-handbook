@@ -1,0 +1,7 @@
+# MADE UP by fetch.py from tables. Nobody measured these readings.
+flame,eye,lines_nm,bands
+1,strong yellow,589,
+2,crimson,671 610,
+3,red,461,red
+4,pale yellow with lilac,589 767,
+5,green,589,green
