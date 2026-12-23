@@ -1,0 +1,5 @@
+# invented for Chapter 3 of F5: blanks between the fields, and one field is empty
+time_min  absorbance  note
+0.0       0.120       1
+0.5                   1
+1.0       0.165       2

@@ -3,13 +3,13 @@
 # formula for the laboratories falls below zero, the figure writes 0. The still picture is figs/F3/f3-11-two-sliders.py.
 inputs:
   - key: repeat
-    label: {en: "Scatter inside a laboratory", vi: "Độ tản trong một phòng thí nghiệm"}
+    label: {en: "Scatter inside a laboratory", vi: "Độ phân tán trong một phòng thí nghiệm"}
     min: 1
     max: 10
     step: 0.5
     start: 5
   - key: house
-    label: {en: "Scatter between laboratories", vi: "Độ tản giữa các phòng thí nghiệm"}
+    label: {en: "Scatter between laboratories", vi: "Độ phân tán giữa các phòng thí nghiệm"}
     min: 0
     max: 10
     step: 0.5
@@ -27,13 +27,13 @@ readout:
 say:
   equal:
     en: "All six laboratories are equal, and their means still differ. This comes from the repeats."
-    vi: "Cả sáu phòng thí nghiệm đều như nhau, mà các trung bình vẫn khác nhau. Đó là do các lần đo lặp."
+    vi: "Cả sáu phòng thí nghiệm đều như nhau, mà các trung bình vẫn khác nhau. Đó là do các lần đo lặp lại."
   repeats:
     en: "Most of the scatter comes from the repeats. More repeats would help."
-    vi: "Phần lớn độ tản đến từ các lần đo lặp. Đo lặp thêm sẽ có ích."
+    vi: "Phần lớn độ phân tán đến từ các lần đo lặp lại. Đo lặp lại thêm sẽ có ích."
   houses:
     en: "Most of the scatter comes from the laboratories. More repeats would hardly help."
-    vi: "Phần lớn độ tản đến từ các phòng thí nghiệm. Đo lặp thêm hầu như không giúp được gì."
+    vi: "Phần lớn độ phân tán đến từ các phòng thí nghiệm. Đo lặp lại thêm hầu như không giúp được gì."
 # By hand. The three errors of the repeats have the variances 0.43, 3.203, 1.563, 0.463, 0.09 and 0.27, mean 1.003, so s inside is
 # 1.002 times the first slider. Their means are 0.3, -0.233, 0.333, 0.233, -0.8 and -1.0, with the standard deviation 0.587. With
 # equal laboratories and 4 inside: 4.007 and 2.348, and 5.511 - 16.05/3 = 0.163 has the root 0.404. With 1 and 8 the s of the means

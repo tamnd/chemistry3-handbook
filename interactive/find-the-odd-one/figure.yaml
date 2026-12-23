@@ -1,0 +1,50 @@
+# F5, chapter 3. One changed reading in a column of 133, seen through a window that the reader moves and makes wider. The still
+# picture is figs/F5/f5-03-look.py (f5-03-find-the-odd-one), and the start is its right half.
+inputs:
+  - key: first
+    label: {en: "First reading in the window", vi: "Số đo đầu tiên trong cửa sổ"}
+    min: 1
+    max: 124
+    step: 1
+    start: 30
+  - key: wide
+    label: {en: "Readings in the window", vi: "Số số đo trong cửa sổ"}
+    min: 10
+    max: 133
+    step: 1
+    start: 20
+readout:
+  - key: low
+    label: {en: "Lowest absorbance", vi: "Độ hấp thụ thấp nhất"}
+    digits: 4
+  - key: high
+    label: {en: "Highest absorbance", vi: "Độ hấp thụ cao nhất"}
+    digits: 4
+  - key: share
+    label: {en: "The fault, as a share of the height, %", vi: "Lỗi chiếm bao nhiêu phần chiều cao, %"}
+    digits: 1
+say:
+  out:
+    en: "The changed reading is not in this window. This part of the column is clean."
+    vi: "Số đo bị sửa không nằm trong cửa sổ này. Đoạn này của cột không có lỗi."
+  small:
+    en: "The changed reading is in the window, but the tooth is small. It is easy to miss."
+    vi: "Số đo bị sửa có trong cửa sổ, nhưng chỗ nhô lên rất nhỏ. Rất dễ bỏ sót."
+  seen:
+    en: "One point stands out from the line of the others. That is the changed reading, number 39."
+    vi: "Có một điểm lệch hẳn khỏi hàng của các điểm khác. Đó là số đo bị sửa, số 39."
+# From the file, with a program in Python that has nothing of this model: 0.0045 / (highest - lowest). A window that would go past
+# the last reading is pushed back: 133 with a width of 60 begins at 74.
+checks:
+  - in: {first: 30, wide: 20}
+    out: {low: 0.0841, high: 0.1018, share: 25.42372881356, say: seen}
+  - in: {first: 1, wide: 133}
+    out: {low: 0.0534, high: 0.1598, share: 4.229323308271, say: small}
+  - in: {first: 35, wide: 10}
+    out: {low: 0.0889, high: 0.0973, share: 53.57142857143, say: seen}
+  - in: {first: 20, wide: 60}
+    out: {low: 0.0739, high: 0.126, share: 8.637236084453, say: small}
+  - in: {first: 60, wide: 20}
+    out: {low: 0.1112, high: 0.126, share: 0, say: out}
+  - in: {first: 124, wide: 60}
+    out: {low: 0.1223, high: 0.1598, share: 0, say: out}

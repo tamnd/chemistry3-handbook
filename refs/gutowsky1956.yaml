@@ -1,0 +1,13 @@
+key: gutowsky1956
+type: article
+authors: [H. S. Gutowsky, C. H. Holm]
+title: "Rate Processes and Nuclear Magnetic Resonance Spectra. II. Hindered Internal Rotation of Amides"
+journal: The Journal of Chemical Physics
+volume: 25
+number: 6
+pages: "1228-1234"
+year: 1956
+doi: 10.1063/1.1743184
+accessed: 2026-12-23
+uses:
+  A2/09: "The equations for two places that change, and N,N-dimethylformamide at 17.735 MHz: 3.25 Hz between the methyl lines, which melt at 372 K, and an activation energy of 7 kcal/mol with an error of 3."

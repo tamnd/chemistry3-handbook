@@ -1,0 +1,36 @@
+code: P4
+title: Động hoá học
+description: >-
+  Một viên sủi xèo xèo trong cái cốc trên cân nhà bếp, và con số giảm dần. Đó là một tốc độ, và cái cân giấu mất nửa phút đầu của nó. Từ cái cốc này, tập sách đi đến một bảng số năm 1907, trong đó sản phẩm của phản ứng lại là cái phanh của chính nó, rồi đến một màu cứ sáu giây lại hiện ra và biến mất trong khi không ai chạm vào cốc. Bạn học cách cầm một tờ giấy ghi các con số theo thời gian và tìm trong đó những bước mà các phân tử đi: một hằng số chắc chắn đến đâu, vì sao ấm thì nhanh, một chất không ai nhìn thấy để lại dấu vết thế nào, các phân tử gặp nhau thường xuyên đến đâu, và phản ứng nhanh nhất trong nước là gì. Và bạn học bài học khó của môn này: các con số có thể chấm dứt một câu chuyện, nhưng không bao giờ chứng minh được nó. Trong chương cuối, bạn trở lại với một cái đồng hồ trong bếp nhà mình và phân xử giữa hai câu trả lời đã công bố bằng một thí nghiệm do chính bạn lập kế hoạch.
+slug: chemical-kinetics
+level: undergraduate
+year: 2
+budget: 751                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 652, front and back matter 40, index 1, solutions 58
+prerequisites: [P2, F1]
+math3: [N4]
+phys3: []
+cas: [67]
+units: SI
+lean_lib: P4
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-what-is-a-rate
+  - 02-the-shape-of-a-fading-line
+  - 03-honest-fits
+  - 04-one-step-or-many
+  - 05-why-warm-is-fast
+  - 06-the-ingredient-that-you-never-see
+  - 07-counting-collisions
+  - 08-over-the-pass
+  - 09-a-molecule-alone
+  - 10-chains
+  - 11-helpers
+  - 12-in-a-crowd
+  - 13-faster-than-mixing
+  - 14-back-and-forth
+  - 15-the-clock-again
+source: content/P4-chemical-kinetics/volume.yaml
+source_hash: 3116dc27
+translator: agent:vi-2026-12
+reviewed_by: ""

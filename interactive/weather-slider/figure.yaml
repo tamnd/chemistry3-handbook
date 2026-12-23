@@ -32,22 +32,22 @@ readout:
 say:
   first:
     en: "The first day. All four have 5.00 g."
-    vi: "Ngày đầu tiên. Cả bốn chất đều có 5,00 g."
+    vi: "Ngày đầu tiên. Cả bốn thứ bột đều có 5,00 g."
   gives:
     en: "Below 69 percent washing soda gives its water to the air. The other three stay."
-    vi: "Dưới 69 phần trăm, soda giặt nhường nước cho không khí. Ba chất kia không đổi."
+    vi: "Dưới 69 phần trăm, soda giặt nhường nước cho không khí. Ba thứ kia đứng yên."
   ready:
     en: "Washing soda has lost nine of its ten waters. In this air it loses no more."
     vi: "Soda giặt đã mất chín trong mười phân tử nước. Trong không khí này nó không mất thêm nữa."
   calm:
     en: "Between 69 and 75 percent all four powders hold still."
-    vi: "Từ 69 đến 75 phần trăm, cả bốn chất bột đều không đổi."
+    vi: "Từ 69 đến 75 phần trăm, cả bốn thứ bột đều đứng yên."
   one:
     en: "Above 75 percent table salt drinks. Sugar still waits."
-    vi: "Trên 75 phần trăm, muối ăn hút nước. Đường thì chưa."
+    vi: "Trên 75 phần trăm, muối ăn uống nước. Đường thì chưa."
   two:
     en: "Above 85 percent table salt and sugar both drink."
-    vi: "Trên 85 phần trăm, cả muối ăn và đường đều hút nước."
+    vi: "Trên 85 phần trăm, cả muối ăn lẫn đường đều uống nước."
 # By hand: 5 - 0.00992 * 7 * 24 = 3.33344; 5 * 124.005 / 286.14 = 2.16686; 5 + 0.012 * 7 * 15 = 6.26 and 5 + 0.012 * 7 * 5 = 5.42.
 checks:
   - in: {humidity: 45, days: 7}

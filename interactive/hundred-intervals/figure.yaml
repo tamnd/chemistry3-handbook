@@ -3,13 +3,13 @@
 # with N = 2 and k = 2.
 inputs:
   - key: n
-    label: {en: "Readings of each chemist, <var>N</var>", vi: "Số lần đo của mỗi người, <var>N</var>"}
+    label: {en: "Readings of each chemist, <var>N</var>", vi: "Số lượng số đọc của mỗi người, <var>N</var>"}
     min: 2
     max: 10
     step: 1
     start: 2
   - key: k
-    label: {en: "Factor before the standard uncertainty", vi: "Hệ số nhân với độ không đảm bảo chuẩn"}
+    label: {en: "Factor before the standard uncertainty", vi: "Hệ số nhân với độ không đảm bảo đo chuẩn"}
     min: 1
     max: 13
     step: 0.1
@@ -22,7 +22,7 @@ inputs:
     start: 3
 readout:
   - key: miss
-    label: {en: "Ranges that miss the true value", vi: "Số khoảng trượt giá trị đúng"}
+    label: {en: "Ranges that miss the true value", vi: "Số khoảng trượt giá trị thật"}
     digits: 0
   - key: average
     label: {en: "Average over all games", vi: "Trung bình của mọi ván"}

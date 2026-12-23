@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="164.82pt" viewBox="0 0 378.1 164.82">
 <!-- figure a1-04-sliding-paper from figs/A1/a1-04-sliding-paper.py, function strips; fig:spc-sliding-paper -->
-<metadata id="m3-figure">{"name": "a1-04-sliding-paper", "source": "figs/A1/a1-04-sliding-paper.py", "function": "strips", "labels": ["fig:spc-sliding-paper"], "sha256": "249545ae511e995396fe9fb94dbf5a3a76026487023d50a59c22c4985419fd9a", "kind": "graph", "alt": "Three equal sheets with the two crossing lines of the water. On each lies the same yellow strip with a corner and four arms. In A its corner is at pH 4.76 and the height -1, in B at pH 4.76 and -3, in C at pH 9.25 and -1. A ring marks where the rising arm meets the falling line of the water: pH 2.88, 3.91 and 5.12."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-sliding-paper", "source": "figs/A1/a1-04-sliding-paper.py", "function": "strips", "labels": ["fig:spc-sliding-paper"], "sha256": "9c6ff62397cc2493fda6336d51d29bcfbfceef1d0713c80a8bdf1be601475edb", "kind": "graph", "alt": "Three equal sheets with the two crossing lines of the water. On each lies the same yellow strip with a corner and four arms. In A its corner is at pH 4.76 and the height -1, in B at pH 4.76 and -3, in C at pH 9.25 and -1. A ring marks where the rising arm meets the falling line of the water: pH 2.88, 3.91 and 5.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

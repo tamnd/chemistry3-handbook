@@ -93,7 +93,7 @@ $5.00 \pm 0.04$ mg/L. Three more readings of the unknown help more.
 
 ::: solution exr:fit-read-a-colour
 $\bar{x} = 4$, $\bar{y} = 0.242$, $S_{xx} = 40$ and $S_{xy} = 2.398$. So $B = 0.05995$ L/mg and $A = 0.0022$. The residuals are 0.8, $-3.1$, 4.0, $-1.9$ and 0.2 thousandths, and $u = 0.0032$. The mean signal of the unknown is 0.3017, and $x_0 = 0.2995/0.05995 = 5.00$ mg/L. With $u/B = 0.053$ mg/L,
-$$ u(x_0) = 0.053\sqrt{\frac{1}{3} + \frac{1}{5} + \frac{1.0^2}{40}} = 0.039\ \mathrm{mg/L}. $$
+$$ u(x_0) = \qty{0.053}{}\sqrt{\frac{1}{3} + \frac{1}{5} + \frac{\qty{1.0}{}^2}{40}} = \qty{0.039}{}\ \mathrm{mg/L}. $$
 Two more standards change $\frac{1}{5}$ to $\frac{1}{7}$, and the result is about 0.037. Three more readings change $\frac{1}{3}$ to $\frac{1}{6}$, and it is 0.033. The larger piece is the one to work on.
 :::
 
@@ -147,7 +147,7 @@ Method 2 for the sample with 1 mg/L, in spite of its lower $r^2$. Method 1 for t
 
 ::: solution exr:fit-two-methods
 What counts is $u/B$, the scatter in units of the concentration. Method 1 has $0.0144/0.050 = 0.29$ mg/L, and method 2 has $0.156/1.20 = 0.13$ mg/L. The higher $r^2$ of method 1 comes from its range, which is ten times as long. For one reading at 1 mg/L, @eq:fit-read-back gives
-$$ 0.29\sqrt{1 + \frac{1}{5} + \frac{9^2}{250}} = 0.36\ \mathrm{mg/L} \quad\text{and}\quad 0.13\sqrt{1 + \frac{1}{5}} = 0.14\ \mathrm{mg/L}. $$
+$$ \qty{0.29}{}\sqrt{1 + \frac{1}{5} + \frac{9^2}{250}} = \qty{0.36}{}\ \mathrm{mg/L} \quad\text{and}\quad \qty{0.13}{}\sqrt{1 + \frac{1}{5}} = \qty{0.14}{}\ \mathrm{mg/L}. $$
 At 15 mg/L method 1 gives $0.29\sqrt{1.2 + 25/250} = 0.33$ mg/L. Method 2 has no standard there. You could dilute the sample ten times and read 1.5 mg/L, but then the uncertainty is multiplied by ten too, and it is about 1.5 mg/L.
 :::
 

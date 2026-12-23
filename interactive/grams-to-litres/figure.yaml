@@ -1,0 +1,51 @@
+# S15, chapter 10. A mass of one of five gases as a cube at 25 degrees and 1 bar. Moles are the mass over the molar mass, and litres are the moles
+# times 24.79 L/mol, from the gas constant. The still picture is figs/S15/s15-10-grams-to-litres.py.
+# Gas 1 hydrogen, 2 helium, 3 methane, 4 oxygen, 5 carbon dioxide.
+inputs:
+  - key: gas
+    label: {en: "Gas, 1 to 5", vi: "Khí, 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: mass
+    label: {en: "Mass, g", vi: "Khối lượng, g"}
+    min: 1
+    max: 44
+    step: 1
+    start: 5
+readout:
+  - key: moles
+    label: {en: "Moles, mol", vi: "Số mol, mol"}
+    digits: 3
+  - key: litres
+    label: {en: "Litres at 25 °C and 1 bar", vi: "Số lít ở 25 °C và 1 bar"}
+    digits: 1
+say:
+  less:
+    en: "Less than one mole, so less than 24.8 L."
+    vi: "Chưa đến một mol, nên chưa đến 24,8 L."
+  one:
+    en: "About one mole. It is the same cube for each of the five gases."
+    vi: "Khoảng một mol. Với cả năm khí đều là cùng một khối lập phương ấy."
+  more:
+    en: "More than one mole, so more than 24.8 L."
+    vi: "Hơn một mol, nên hơn 24,8 L."
+# By hand: 44/44.01 is 1.00, and times 24.79 it is 24.8. 4/2.016 is 1.98, and times 24.79 it is 49.2.
+checks:
+  - in: {gas: 5, mass: 1}
+    out: {moles: 0.0227221086117, litres: 0.563271308703, say: less}
+  - in: {gas: 5, mass: 5}
+    out: {moles: 0.113610543058, litres: 2.81635654352, say: less}
+  - in: {gas: 5, mass: 44}
+    out: {moles: 0.999772778914, litres: 24.7839375829, say: one}
+  - in: {gas: 2, mass: 4}
+    out: {moles: 0.999250562078, litres: 24.770992052, say: one}
+  - in: {gas: 1, mass: 4}
+    out: {moles: 1.98412698413, litres: 49.1856553493, say: more}
+  - in: {gas: 1, mass: 44}
+    out: {moles: 21.8253968254, litres: 541.042208842, say: more}
+  - in: {gas: 3, mass: 16}
+    out: {moles: 0.997506234414, litres: 24.7277509187, say: one}
+  - in: {gas: 4, mass: 8}
+    out: {moles: 0.25, litres: 6.19739257401, say: less}

@@ -3,13 +3,13 @@
 # figs/A1/a1-04-bars-must-match.py.
 inputs:
   - key: acid
-    label: {en: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 ethanoic", vi: "Axit: 1 citric, 2 phosphoric, 3 tartaric, 4 ethanoic"}
+    label: {en: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 ethanoic", vi: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 acetic"}
     min: 1
     max: 4
     step: 1
     start: 1
   - key: na
-    label: {en: "Sodium, mmol/L", vi: "Natri, mmol/L"}
+    label: {en: "Sodium, mmol/L", vi: "Sodium, mmol/L"}
     min: 0
     max: 150
     step: 5
@@ -45,7 +45,7 @@ say:
     vi: "Gần rồi, nhưng chưa bằng nhau. Hãy so sánh hai con số và dịch từng bước nhỏ."
   closed:
     en: "The account closes. This is the pH of the glass, to two decimals."
-    vi: "Sổ đã khớp. Đây là pH của cốc, đến hai chữ số thập phân."
+    vi: "Cuốn sổ đã khớp. Đây là pH của cốc, đến hai chữ số thập phân."
 # By hand, 20 mmol/L of sodium with citric acid at pH 2.97: h is 1.0715 mmol/L, the terms are 1, 0.69502, 0.011246 and
 # 0.0000042, the mean charge is 0.71753 / 1.70627 = 0.42053, and 50 times this is 21.026.
 checks:
