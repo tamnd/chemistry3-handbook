@@ -1387,7 +1387,7 @@
   forms:
     en: [Boltzmann factors]
   home: P6/02-the-boltzmann-factor
-  prerequisites: [entropy, energy-level]
+  prerequisites: [microstate, entropy, energy-level]
 - id: boltzmann-distribution
   term:
     en: Boltzmann distribution

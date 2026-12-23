@@ -1248,7 +1248,7 @@ symbols:
     local: true
   - latex: k
     macro: ""
-    meaning: Boltzmann constant; a rate constant is always k(T)
+    meaning: "Boltzmann constant; a rate constant has an index and is k_r"
     concept: ""
     volume: P6
     local: true
@@ -1338,7 +1338,7 @@ symbols:
     local: true
   - latex: \rho
     macro: ""
-    meaning: number of molecules in one volume; a density in g/cm^3 is written in words
+    meaning: number of molecules in one unit of volume; a density in g/cm^3 is written in words
     concept: ""
     volume: P6
     local: true
@@ -1389,4 +1389,46 @@ symbols:
     meaning: diameter of a hard ball
     concept: pair-potential
     volume: P6
+    local: true
+  - latex: A
+    macro: ""
+    meaning: Helmholtz energy
+    concept: helmholtz-energy
+    volume: P6
+    local: true
+  - latex: c
+    macro: ""
+    meaning: speed of light
+    concept: ""
+    volume: P6
+    local: true
+  - latex: q
+    macro: ""
+    meaning: sum over the states of one molecule for one unit of volume
+    concept: ""
+    volume: P6/14-rates-from-counting
+    local: true
+  - latex: g(r)
+    macro: ""
+    meaning: pair distribution function, always with (r)
+    concept: pair-distribution-function
+    volume: P6
+    local: true
+  - latex: Q_\mathrm{r}
+    macro: ""
+    meaning: reaction quotient; Q without the index is a sum over states
+    concept: equilibrium-constant
+    volume: P6
+    local: true
+  - latex: k_\mathrm{r}
+    macro: ""
+    meaning: rate constant at the temperature T, always with this index
+    concept: rate-constant
+    volume: P6/14-rates-from-counting
+    local: true
+  - latex: \theta
+    macro: ""
+    meaning: share of the places of a surface that are taken
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
     local: true
