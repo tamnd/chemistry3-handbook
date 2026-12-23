@@ -1,11 +1,12 @@
 key: stachel1986
 type: report
 authors: [Dina Stachel, Ruth Stavy]
-title: "The Effect of Teaching on the Understanding of the Concepts \"Solid\" and \"Liquid\" by Kindergarten Children"
-publisher: ERIC
-number: ED291557
+title: "The Effect of Teaching on the Understanding of the Concepts 'Solid' and 'Liquid' by Kindergarten Children"
+publisher: Tel-Aviv University, ERIC document ED291557
 year: 1986
 url: https://files.eric.ed.gov/fulltext/ED291557.pdf
 accessed: 2026-12-23
 open: true
-note: 48 kindergarten children in Israel sorted 30 materials. About 65 % sorted the liquids correctly, 50 % the rigid solids, 30 % the solids that are not rigid, and about 20 % put the powders with the solids. The children knew well that sand makes a heap. Read in part.
+note: "Forty-eight children in two kindergartens in Israel, 4 years 11 months to 5 years 11 months old, sorted 21 solids and 9 liquids at the start and at the end of a school year. At the start about 20 percent of the children put powders with the solids; for hard things the text says about 40 percent and the abstract 50 percent. Of the children 83 percent knew whether sand can be piled up, against 33 percent for the other powders. In Hebrew the word for liquid is also the word for pours, as a footnote says."
+uses:
+  S1/09: What kindergarten children say about sand, sugar and honey, and how few of them call a powder solid.
