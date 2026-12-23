@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.28pt" height="194.67pt" viewBox="0 0 361.28 194.67">
 <!-- figure a1-02-closed-vessel from figs/A1/a1-02-closed-vessel.py, function vessel; fig:sep-closed-vessel -->
-<metadata id="m3-figure">{"name": "a1-02-closed-vessel", "source": "figs/A1/a1-02-closed-vessel.py", "function": "vessel", "labels": ["fig:sep-closed-vessel"], "sha256": "8bf482a3774e76b263d6a0d23ed75b6eb0f5441b86badbaba6b9e409c1c39378", "kind": "apparatus", "alt": "Left: a thick vessel cut open. From outside to inside it has a strong jacket, an inner cup of fluoropolymer, and acid with the sample. The lid is held down by a frame, and a relief valve sits in it. Right: ten such vessels from above, in a ring in an oven behind a steel door."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-closed-vessel", "source": "figs/A1/a1-02-closed-vessel.py", "function": "vessel", "labels": ["fig:sep-closed-vessel"], "sha256": "9fe5fad8d7b76a88d43b6719b838675b5685a26c4ce39fe2531075107b3bc57a", "kind": "apparatus", "alt": "Left: a thick vessel cut open. From outside to inside it has a strong jacket, an inner cup of fluoropolymer, and acid with the sample. The lid is held down by a frame, and a relief valve sits in it. Right: ten such vessels from above, in a ring in an oven behind a steel door."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

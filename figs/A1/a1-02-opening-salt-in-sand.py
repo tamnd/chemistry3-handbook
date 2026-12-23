@@ -1,7 +1,7 @@
 """A1, Chapter 2, fig:sep-opening. Salt goes into the sand with one turn of the spoon; the way back is a question."""
 
 import numpy as np
-from _a1_02 import SAND, STRUT, W, bed, box, cup, go, lines, page
+from _a1_02 import STRUT, W, bed, box, cup, go, lines, page
 
 from chb.figlib import FULL, figure
 
@@ -49,4 +49,3 @@ def opening(c):
     lines(c, 6.55, 0.35, ("one grey-yellow powder",), color="mutedtext")
     lines(c, 10.6, 0.35, ("sand",), color="mutedtext")
     lines(c, 12.55, 0.35, ("\\emph{all} the salt",), color="mutedtext")
-    assert SAND

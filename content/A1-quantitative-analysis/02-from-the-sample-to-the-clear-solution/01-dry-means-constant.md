@@ -52,7 +52,7 @@ There is a price. If something else leaves together with the water, the oven cou
 
 The powder is dry, and you put it on the pan of a good balance. The last digit goes up. You wait for it to settle, and it goes up again.
 
-Nothing is wrong with the balance. You are watching water come back out of the air, to a powder with a very large surface (@fig:sep-air-back). The number is different after one minute and after ten, so the result depends on how fast you write.
+Nothing is wrong with the balance. You are watching water come back out of the air, to a powder with a large surface (@fig:sep-air-back). The number is different after one minute and after ten, so the result depends on how fast you write.
 
 ::: figure fig:sep-air-back {fig=a1-02-air-takes-back width=1}
 A gram of dry powder on an open pan, with invented numbers. After ten minutes it is 25 mg heavier, and no analyte has come in.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure a1-02-tablet-and-cat-food from figs/A1/a1-02-tablet-and-cat-food.py, function points; fig:sep-tablet-cat-food -->
-<metadata id="m3-figure">{"name": "a1-02-tablet-and-cat-food", "source": "figs/A1/a1-02-tablet-and-cat-food.py", "function": "points", "labels": ["fig:sep-tablet-cat-food"], "sha256": "aca11fb61befca44663a0dd8183af6e8005e246f853dcdbf8c9b051c77dca3f1", "kind": "graph", "alt": "Eleven points on scales of equal factors: across, the iodine found in the tablets, from 80 to 250 milligrams per kilogram; up, the iodine found in the cat food, from 0.5 to 40. Two dashed lines at 130.9 and 3.23 make a cross. Nine points lie near it. One is right for the tablets and at 0.70 for the cat food. One is at 205 and 30.5."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-tablet-and-cat-food", "source": "figs/A1/a1-02-tablet-and-cat-food.py", "function": "points", "labels": ["fig:sep-tablet-cat-food"], "sha256": "b19c600c1a086ca174378d317350a5b95eb401cdb85877a1d6429c8d03cf21c4", "kind": "graph", "alt": "Eleven points on scales of equal factors: across, the iodine found in the tablets, from 80 to 250 milligrams per kilogram; up, the iodine found in the cat food, from 0.5 to 40. Two dashed lines at 130.9 and 3.23 make a cross. Nine points lie near it. One is right for the tablets and at 0.70 for the cat food. One is at 205 and 30.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -57,7 +57,9 @@ def funnel(c, x, y, h=1.9, half=1.25, sand=0.75, film=None, seed=1, r=0.105, abo
     k = half / h
     c.path([(x - half, y + h), (x - 0.13, y + 0.05), (x - 0.13, y - 0.62), (x + 0.13, y - 0.5), (x + 0.13, y + 0.05), (x + half, y + h)], color=WALL, width=1.3, fill="white")
     top = y + 0.14 + sand * (h - 0.14)
-    a = [(x, y + 0.14), (x + k * (top - y - 0.14), top), (x - k * (top - y - 0.14), top)]
+    rows = math.floor((top - 0.71 * r - y - 0.2) / (1.76 * r))
+    wet = y + 0.2 + rows * 1.76 * r + 0.75 * r                      # the film ends at the grains of the highest row
+    a = [(x, y + 0.14), (x + k * (wet - y - 0.14), wet), (x - k * (wet - y - 0.14), wet)]
     if above:
         t = y + 0.14 + min(1, sand + 0.22) * (h - 0.14)
         c.polygon([(x, y + 0.14), (x + k * (t - y - 0.14), t), (x - k * (t - y - 0.14), t)], fill=above, color=None)

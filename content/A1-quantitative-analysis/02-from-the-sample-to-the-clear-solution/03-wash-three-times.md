@@ -50,7 +50,7 @@ $$ 1 - f^n . $$ {#eq:sep-n-washes}
 For a film of volume $r$ and washes of volume $v$ that mix with it completely, $f = r/(r+v)$. For the first wash of a dry solid, the share is $r/v$.
 :::
 
-In the example $f = 6/26 = 0.23$. Each wash takes away three quarters of what is still there, whatever that is. So the salt goes down fast at first and never quite reaches zero. Drawn as a mass, the curve gets flat. Drawn as a logarithm, it is a straight line, because each wash is one equal step (@fig:sep-share-left).
+In the example $f = 6/26 = 0.23$. Each wash takes away three quarters of what is still there, whatever that is. So the salt goes down fast at first and never reaches zero. Drawn as a mass, the curve gets flat. Drawn as a logarithm, it is a straight line, because each wash is one equal step (@fig:sep-share-left).
 
 ::: figure fig:sep-share-left {fig=a1-02-share-left-line width=1}
 The share that is left after each wash with 20 mL, on a scale of equal factors. From the first wash on, the points lie on a line. A smaller film, or a larger wash, makes it steeper.
@@ -60,7 +60,7 @@ The line answers the practical question: how often? You want 99 percent, so at m
 $$ f^n \le 0.01 \quad\text{gives}\quad n \ge \frac{\log 0.01}{\log f} . $$
 With $f = 0.23$ this is $2/0.64 = 3.1$. There is no tenth of a wash, so take four.
 
-Then is it best to take the water in very many tiny portions? @fig:sep-one-three gives the answer for 60 mL.
+Then is it best to take the water in many tiny portions? @fig:sep-one-three gives the answer for 60 mL.
 
 ::: figure fig:sep-one-three {fig=a1-02-one-wash-three-washes width=1}
 The salt that stays when the same 60 mL are shared into one, two, three or six portions. The step from one to three is worth the work. After that you earn little.

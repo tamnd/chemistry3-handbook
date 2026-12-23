@@ -1,7 +1,7 @@
 """A1, Chapter 2, fig:sep-twin. Two equal portions go through the same steps, and one of them gets a known addition at the start."""
 
 import numpy as np
-from _a1_02 import ANALYTE, STRUT, TITRANT, WATER, W, box, cup, dot, go, grain, page
+from _a1_02 import ANALYTE, STRUT, TITRANT, WATER, box, cup, dot, go, grain, page
 
 from chb.figlib import FULL, figure
 

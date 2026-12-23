@@ -2,7 +2,7 @@
 
 import math
 
-from _a1_02 import ANALYTE, MATRIX, STRUT, TITRANT, WATER, box, go, lines, page, tint
+from _a1_02 import ANALYTE, MATRIX, STRUT, TITRANT, WATER, box, go, lines, page
 
 from chb.figlib import FULL, figure
 
@@ -47,4 +47,3 @@ def answer(c):
     metal(c, 12.35, 3.5, "Mg")
     c.text((12.65, 4.3), STRUT + "Ca", pos="right")
     c.text((12.65, 3.5), STRUT + "Mg", pos="right")
-    assert tint

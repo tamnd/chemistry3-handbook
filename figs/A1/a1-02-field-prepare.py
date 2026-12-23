@@ -1,7 +1,7 @@
 """A1, Chapter 2, fig:sep-field. The strip of the seven verbs with prepare and separate in colour, and what the two mean."""
 
 from _a1 import strip
-from _a1_02 import ANALYTE, GREY, MATRIX, STRUT, W, WATER, cup, go, grain, lines, page
+from _a1_02 import ANALYTE, MATRIX, STRUT, W, WATER, cup, go, grain, page
 
 import numpy as np
 
@@ -38,4 +38,3 @@ def field(c):
     go(c, (9.5, 1.7), (10.6, 1.7))
     c.text((3.2, 0.35), STRUT + "\\emph{all of it} into the solution", color=ANALYTE)
     c.text((10.05, 0.35), STRUT + "\\emph{nobody else} answers", color=ANALYTE)
-    assert GREY and lines

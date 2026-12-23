@@ -66,7 +66,7 @@ So a test with a single sample is not enough. A method is tested with samples th
 
 ## Is anything left to do? {#sec:sep-nothing}
 
-Often the best way is to change nothing in the glass and to ask a better question. In the certificate of Chapter 1, the detector sees calcium by a colour of light that only calcium has. It needs no mask. Good instruments have made many separations unnecessary. They have not made the opening unnecessary: no instrument sees what is still on the filter.
+Often the best way is to change nothing in the glass and to ask a better question. In the certificate of @fig:qst-one-report, the detector sees calcium by a colour of light that only calcium has. It needs no mask. Good instruments have made many separations unnecessary. They have not made the opening unnecessary: no instrument sees what is still on the filter.
 
 ::: check chk:sep-who-interferes
 1. @fig:sep-check-who has three pairs. In which of them does the neighbour answer? What would you do about it?

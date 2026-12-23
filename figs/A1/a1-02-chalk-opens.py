@@ -2,7 +2,7 @@
 
 import math
 
-from _a1_02 import ANALYTE, STRUT, TITRANT, WATER, box, go, lines, page, tint
+from _a1_02 import ANALYTE, TITRANT, WATER, box, go, lines, page, tint
 
 from chb.figlib import FULL, figure
 
@@ -68,4 +68,3 @@ def chalk(c):
     lines(c, 9.9, 5.75, ("\\textbf{into the air}", "carbon dioxide:", "all of the carbon"), pos="right", color="#7F1D1D")
     lines(c, 10.2, 3.65, ("a proton",), pos="right", color=TITRANT)
     proton(c, 10.0, 3.67)
-    assert STRUT

@@ -2,7 +2,7 @@
 
 import math
 
-from _a1_02 import ANALYTE, GREY, STRUT, TITRANT, page
+from _a1_02 import ANALYTE, STRUT, TITRANT, page
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
@@ -34,4 +34,3 @@ def back(c):
         c.text((p[0] + 0.1, p[1] - 0.05), STRUT + f"{round(gain(t))} mg after {t} min", pos="below right", color=ANALYTE)
     c.text(f(4.2, 21.5), STRUT + "open pan", pos="left", color=ANALYTE)
     c.text(f(8.0, 3.2), STRUT + "closed weighing glass", color=TITRANT)
-    assert GREY

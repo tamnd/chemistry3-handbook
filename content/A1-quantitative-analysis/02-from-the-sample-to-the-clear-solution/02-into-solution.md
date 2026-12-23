@@ -21,7 +21,7 @@ $$ \ce{CaCO3 (s) + 2 H+ (aq) -> Ca^2+ (aq) + H2O (l) + CO2 (g)} $$
 Protons open chalk. The calcium goes into the water, all of it. The carbon goes into the air, all of it too.
 :::
 
-Look twice at @fig:sep-chalk, because it has the lesson of this page in it. If calcium is your analyte, this door is perfect. If carbonate is your analyte, the same door has just let it out of the window. Which way is good depends on the question, as everything did in Chapter 1.
+Look twice at @fig:sep-chalk, because it has the lesson of this page in it. If calcium is your analyte, this door is perfect. If carbonate is your analyte, the same door has just let it out of the window. Which way is good depends on the question, as everything did in @sec:qst-four-words.
 
 *Destruction* is for what once was alive. In a leaf, the iron sits inside large molecules, and these do not care much for a little acid. So the leaf itself has to go. In one way it burns to ash in a furnace, and an acid dissolves the ash. In the other way a hot, strong, oxidising acid takes it apart. Its carbon leaves as carbon dioxide, and the metals stay.
 
@@ -54,7 +54,7 @@ The third column says "gas" three times. In an open beaker, whatever turns into 
 The iron that each way brings along by itself, with invented numbers. For a sample with 5000 µg of iron none of this matters. For a sample with 20 µg the last two bars spoil the result.
 :::
 
-So the best door is not the strongest one. Take the gentlest one that opens *all* of the sample for *this* analyte.
+So the best door is not the strongest one. The right door is the gentlest one that opens *all* of the sample for *this* analyte.
 
 And sometimes one does not want all of it. Rain does not dissolve the whole field, and a root does not melt sand. If the question is how much phosphate a plant can reach, then a weak solution that takes only the loose part gives the better answer. To pull a part out of a solid and leave the rest is called [leaching]{.idx}. A total and a leached amount are two different analytes, and the report has to say which one it means.
 

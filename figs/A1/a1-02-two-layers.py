@@ -15,7 +15,7 @@ OIL = "#F6E7A8"
 
 def spots(c, n, x0, y0, x1, y1, seed):
     rng, out = np.random.default_rng(seed), []
-    d = min(0.2, 0.85 * ((x1 - x0) * (y1 - y0) / max(n, 1)) ** 0.5)
+    d = min(0.2, 0.62 * ((x1 - x0) * (y1 - y0) / max(n, 1)) ** 0.5)
     while len(out) < n:
         x, y = rng.uniform(x0 + 0.1, x1 - 0.1), rng.uniform(y0 + 0.1, y1 - 0.1)
         if all((x - a) ** 2 + (y - b) ** 2 > d * d for a, b in out):

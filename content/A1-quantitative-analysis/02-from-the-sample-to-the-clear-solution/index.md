@@ -15,12 +15,12 @@ Then the sand dries on a dark plate, and overnight it gets a white crust.
 Where did this salt come from? It was never lost, and it was never in the glass. It sat in the water between the grains, in corners that no eye could see, and the paper held it back together with the sand (@fig:sep-look-here).
 
 ::: figure fig:sep-look-here {fig=a1-02-look-here-first width=1}
-Look into the corners first. The film between the grains is salt water, as strong as the water in the glass. The picture shows a few ions of very many, and the grains are far too small beside them.
+Look into the corners first. The film between the grains is salt water, as strong as the water in the glass. The picture shows a few of the many ions, and the grains are far too small beside them.
 :::
 
 This is the subject of the chapter. An analysis measures what *arrives* in the flask. It is asked what *was* in the sample. Between the two lie a drying, a grinding, a dissolving, a filtering, a washing, and at each of these steps something can stay behind. Something can also come in: a little calcium from the glass, a little iron from the mill. And no instrument at the end can tell you about it.
 
-In Chapter 1 the bag came home. Now it is opened. The strip of the seven verbs has two fields in colour this time (@fig:sep-field).
+In Chapter 1 the bag came home. Now it is opened. The strip of the seven verbs (@fig:qst-seven) has two fields in colour this time (@fig:sep-field).
 
 ::: figure fig:sep-field {fig=a1-02-field-prepare width=1}
 Two verbs of seven. To prepare is to bring the analyte into a clear solution, all of it. To separate is to see that nobody else answers for it.

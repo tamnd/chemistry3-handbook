@@ -1,6 +1,6 @@
 """A1, Chapter 2, fig:sep-four-doors. Water, acid, fire or oxidising acid, and a melt as four doors, with what each opens and what it costs."""
 
-from _a1_02 import ANALYTE, STRUT, TITRANT, W, go, lines, page, tint
+from _a1_02 import STRUT, TITRANT, W, go, lines, page, tint
 
 from chb.figlib import FULL, figure
 
@@ -25,4 +25,3 @@ def doors(c):
     c.polygon([(0.45, 0.75), (13.0, 0.75), (13.0, 1.2)], fill=tint(TITRANT, 0.45), color=TITRANT, width=0.9)
     c.text((0.45, 0.32), STRUT + "the price: what may leave, and what may come in", pos="right", color=TITRANT)
     go(c, (9.4, 0.32), (12.9, 0.32), color=TITRANT, width=1.1)
-    assert ANALYTE

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-02-chalk-opens from figs/A1/a1-02-chalk-opens.py, function chalk; fig:sep-chalk -->
-<metadata id="m3-figure">{"name": "a1-02-chalk-opens", "source": "figs/A1/a1-02-chalk-opens.py", "function": "chalk", "labels": ["fig:sep-chalk"], "sha256": "fdba25b912cdd1297e0bc7c9be0d53fce251e5692361c94214f694e30d7628b1", "kind": "particles", "alt": "A block of chalk, a regular pattern of calcium ions and carbonate ions, lies in water. Protons come to its corner. Five calcium ions swim in the water. Four molecules of carbon dioxide are in the air, and a fifth one rises to them."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-chalk-opens", "source": "figs/A1/a1-02-chalk-opens.py", "function": "chalk", "labels": ["fig:sep-chalk"], "sha256": "fb0fde90e8a481c26d6624d17f657b436007092d78c013d36f4b547bc06872ef", "kind": "particles", "alt": "A block of chalk, a regular pattern of calcium ions and carbonate ions, lies in water. Protons come to its corner. Five calcium ions swim in the water. Four molecules of carbon dioxide are in the air, and a fifth one rises to them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -225,9 +225,9 @@
 <path fill="#7f1d1d" stroke-width="0.889" stroke="#7f1d1d" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.998, -0.998, 0, 171.156, 50.078)"/>
 <path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 115.14 -139.72 L 142.49 -144.58 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0.982, 0.174, 0.174, -0.982, 138.35, 146.583)"/>
-<path fill="#ffffff" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 278.34 -86.34 C 278.34 -84.25 276.6 -82.55 274.46 -82.55 C 272.31 -82.55 270.57 -84.25 270.57 -86.34 C 270.57 -88.44 272.31 -90.14 274.46 -90.14 C 276.6 -90.14 278.34 -88.44 278.34 -86.34 Z M 278.34 -86.34 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
-<path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 272.5 -86.34 L 276.38 -86.34 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
-<path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 274.46 -88.24 L 274.46 -84.45 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
+<path fill="#ffffff" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 285.25 -86.34 C 285.25 -84.25 283.52 -82.55 281.37 -82.55 C 279.22 -82.55 277.49 -84.25 277.49 -86.34 C 277.49 -88.44 279.22 -90.14 281.37 -90.14 C 283.52 -90.14 285.25 -88.44 285.25 -86.34 Z M 285.25 -86.34 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
+<path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 279.44 -86.34 L 283.3 -86.34 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
+<path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 281.37 -88.24 L 281.37 -84.45 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.712)"/>
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-0" x="18.518" y="172.051"/>
 <use xlink:href="#glyph-0-1" x="22.216" y="172.051"/>
@@ -436,16 +436,16 @@
 <use xlink:href="#glyph-2-7" x="334.772" y="46.441"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="280.081" y="91.575"/>
+<use xlink:href="#glyph-2-1" x="288.367" y="91.575"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-18" x="286.406" y="91.575"/>
-<use xlink:href="#glyph-2-14" x="291.048" y="91.575"/>
+<use xlink:href="#glyph-2-18" x="294.691" y="91.575"/>
+<use xlink:href="#glyph-2-14" x="299.334" y="91.575"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="294.313" y="91.575"/>
-<use xlink:href="#glyph-2-11" x="298.821" y="91.575"/>
-<use xlink:href="#glyph-2-6" x="301.648" y="91.575"/>
-<use xlink:href="#glyph-2-7" x="306.156" y="91.575"/>
+<use xlink:href="#glyph-2-6" x="302.599" y="91.575"/>
+<use xlink:href="#glyph-2-11" x="307.107" y="91.575"/>
+<use xlink:href="#glyph-2-6" x="309.934" y="91.575"/>
+<use xlink:href="#glyph-2-7" x="314.442" y="91.575"/>
 </g>
 </svg>

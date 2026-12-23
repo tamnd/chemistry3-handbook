@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-02-four-doors from figs/A1/a1-02-four-doors.py, function doors; fig:sep-four-doors -->
-<metadata id="m3-figure">{"name": "a1-02-four-doors", "source": "figs/A1/a1-02-four-doors.py", "function": "doors", "labels": ["fig:sep-four-doors"], "sha256": "9f7d8d0e7c80653e937c39513c8012b28f0da5165d1601dce9ba6a720d0ed73d", "kind": "drawing", "alt": "Four doors side by side, each heavier and hotter in colour than the one before. Water opens table salt and sugar. Acid opens chalk, rust and most metals. Fire or an oxidising acid opens food, leaves, all that lived. A melt opens sand, glass and rocks. Below, a wedge grows from left to right: what may be lost or brought in."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-four-doors", "source": "figs/A1/a1-02-four-doors.py", "function": "doors", "labels": ["fig:sep-four-doors"], "sha256": "1a35c5fe65cf5ac6459261c66dac9c138f56340e56740742ab37ca69d8b18cdc", "kind": "drawing", "alt": "Four doors side by side, each heavier and hotter in colour than the one before. Water opens table salt and sugar. Acid opens chalk, rust and most metals. Fire or an oxidising acid opens food, leaves, all that lived. A melt opens sand, glass and rocks. Below, a wedge grows from left to right: what may be lost or brought in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

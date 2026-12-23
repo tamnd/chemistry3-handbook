@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="165.67pt" viewBox="0 0 372.4 165.67">
 <!-- figure a1-02-what-the-door-adds from figs/A1/a1-02-what-the-door-adds.py, function adds; fig:sep-door-adds -->
-<metadata id="m3-figure">{"name": "a1-02-what-the-door-adds", "source": "figs/A1/a1-02-what-the-door-adds.py", "function": "adds", "labels": ["fig:sep-door-adds"], "sha256": "9af661159e9640309662221982a8dbd99386c8459a4a0a52900e92407ae6db56", "kind": "graph", "alt": "Four bars on a scale by tens, in micrograms of iron. Water brings 0.02, acid 0.3, oxidising acid 5, a melt 60. A dashed line at 20 is a sample with little iron; the bar of the oxidising acid is a quarter of it and the bar of the melt is above it. A line at 5000 is a sample with much iron, far above all bars."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-what-the-door-adds", "source": "figs/A1/a1-02-what-the-door-adds.py", "function": "adds", "labels": ["fig:sep-door-adds"], "sha256": "62cb06fa047c2486a495042f141f9db515062fd7255cbc36f2982dc70159d90b", "kind": "graph", "alt": "Four bars on a scale by tens, in micrograms of iron. Water brings 0.02, acid 0.3, oxidising acid 5, a melt 60. A dashed line at 20 is a sample with little iron; the bar of the oxidising acid is a quarter of it and the bar of the melt is above it. A line at 5000 is a sample with much iron, far above all bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,7 +161,7 @@
 <use xlink:href="#glyph-0-13" x="134.877" y="154.225"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="187.063" y="80.414"/>
+<use xlink:href="#glyph-0-14" x="187.063" y="99.117"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="163.864" y="154.225"/>

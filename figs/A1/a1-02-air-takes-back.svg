@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.12pt" height="162.07pt" viewBox="0 0 366.12 162.07">
 <!-- figure a1-02-air-takes-back from figs/A1/a1-02-air-takes-back.py, function back; fig:sep-air-back -->
-<metadata id="m3-figure">{"name": "a1-02-air-takes-back", "source": "figs/A1/a1-02-air-takes-back.py", "function": "back", "labels": ["fig:sep-air-back"], "sha256": "8a5fb664c7cb4c89d5c72b0300a6a657a8c1827e35e65a7a1e7c65746d1f5cc1", "kind": "graph", "alt": "The gain of the mass of one gram of dry powder, in milligrams, against the time in minutes. On an open pan it rises fast at first, to 5 milligrams after one minute and 25 after ten. In a closed weighing glass it stays at zero."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-air-takes-back", "source": "figs/A1/a1-02-air-takes-back.py", "function": "back", "labels": ["fig:sep-air-back"], "sha256": "3083dffed45c2e935667e2cc057b931bf0be7c7fc72fc5afe877770e2e5a0d58", "kind": "graph", "alt": "The gain of the mass of one gram of dry powder, in milligrams, against the time in minutes. On an open pan it rises fast at first, to 5 milligrams after one minute and 25 after ten. In a closed weighing glass it stays at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -49,7 +49,7 @@ A filter with a precipitate keeps 2.5 mL of solution. It is washed with 10 mL of
 
 1. Check the recovery.
 2. Which sentence is wrong, and why?
-3. Name two things that could really have happened.
+3. Name two things that could have happened.
 :::
 
 ::: figure fig:sep-lie {fig=a1-02-problem-lie-two width=1}

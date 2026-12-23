@@ -51,7 +51,7 @@ def mask(c):
         c.text((x + e[0], y + e[1]), r"\small\sffamily F", color="white")
     c.circle((x, y), 0.36, n=34, fill=MATRIX, color="#374151", width=1.0)
     c.text((x, y), r"\small\sffamily Al", color="white")
-    lines(c, 2.5 * s, 0.75, ("(c) the hidden ion, $\\ce{AlF6^3-}$",))
+    lines(c, 2.5 * s, 0.75, ("(c) the hidden ion, AlF$_6^{3-}$",))
     c.circle((1.5, 0.22), 0.12, n=20, fill=ANALYTE, color=None)
     c.text((1.7, 0.22), STRUT + "iron", pos="right", color="mutedtext")
     c.polygon([(3.3, 0.12), (3.5, 0.12), (3.5, 0.32), (3.3, 0.32)], fill=MATRIX, color=None)

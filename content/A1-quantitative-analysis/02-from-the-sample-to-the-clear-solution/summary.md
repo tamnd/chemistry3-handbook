@@ -9,14 +9,14 @@ From the bag to the clear solution. At each gate something can stay behind, and 
 :::
 
 - *Dry* means constant mass. A result needs its basis: on the dry mass, or as received. The two can differ by a factor of five.
-- *Dry one portion, analyse the other one.* The oven cannot say what has left.
-- *Four doors* open a solid: water, acid, fire or an oxidising acid, a melt. Take the gentlest one that opens all of the sample for this analyte.
+- *One portion is dried, and another one is analysed.* The oven cannot say what has left.
+- *Four doors* open a solid: water, acid, fire or an oxidising acid, a melt. The right one is the gentlest that opens all of the sample for this analyte.
 - *A film keeps its share.* A solid that has drained still holds some solution, with the analyte in it.
 - *Washes multiply.* Each one leaves the share $f$, and $n$ of them leave $f^n$. Three small washes beat one large one.
 - *Losses multiply too.* Four steps of 95 percent leave 81.5 percent, and no mean of many repeats brings anything back.
 - *The recovery* is the share of a known addition that comes back. A bad one condemns a method. A good one does not prove it.
 - *The blank* of a method goes through all steps. Take it off first, and then divide by the recovery.
-- *An interference* is steady, so repeats do not show it. Hide the neighbour with a mask, take it out, or ask a question that only the analyte answers.
+- *An interference* is steady, so repeats do not show it. A mask hides the neighbour, a separation takes it out, or the method asks a question that only the analyte answers.
 
 ## What goes wrong, and what helps
 

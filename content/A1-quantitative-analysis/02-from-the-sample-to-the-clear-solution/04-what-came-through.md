@@ -41,7 +41,7 @@ The **recovery** $R$ of a method is the share of a known amount of the analyte t
 $$ R = \frac{\text{found with the addition} - \text{found without it}}{\text{amount that was added}} \times \qty{100}{\percent}. $$ {#eq:sep-recovery}
 :::
 
-In Chapter 1 the letter $R$ was a relative scatter. From here on it is the recovery.
+In @eq:qst-relative the letter $R$ was a relative scatter. From here on it is the recovery.
 
 ::: example ex:sep-spike (How much of the addition comes back?)
 A portion of a sample gives 4.10 mg. An equal portion with 5.00 mg added gives 8.60 mg. (Invented numbers.) What is the recovery, and how much was in the portion?

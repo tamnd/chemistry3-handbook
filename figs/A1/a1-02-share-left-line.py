@@ -41,4 +41,4 @@ def lines_(c):
             v = 100 * left(n, r)
             c.text((p[0] + (0.1 if r == 6 else -0.1), p[1] + 0.02), STRUT + f"{v:.2g}", pos="above right" if r == 6 else "below left", color=colour)
     c.text(f(1.55, 1.42), STRUT + "film of 6 mL", pos="right", color=ANALYTE)
-    c.text(f(1.12, 0.52), STRUT + "film of 2 mL", pos="left", color=TITRANT)
+    c.text(f(2.32, -0.85), STRUT + "film of 2 mL", pos="left", color=TITRANT)

@@ -1,6 +1,6 @@
 """A1, Chapter 2, fig:sep-loss-builder. What is left after each of four steps, for three methods."""
 
-from _a1_02 import ANALYTE, STRUT, TITRANT, W, box, lines, page, tint
+from _a1_02 import ANALYTE, STRUT, TITRANT, W, box, page, tint
 
 from chb.figlib import FULL, figure
 
@@ -38,7 +38,6 @@ def builder(c):
                 c.text((x + 0.27, y0 - 0.02), f"\\footnotesize {steps[j - 1]}", pos="below", color=TITRANT if bad else "mutedtext")
         c.segment((x0 - 0.1, y0), (x0 + 3.55, y0), color="ink", width=0.9)
         c.segment((x0 + 0.54, y0 + 100 * k), (x0 + 3.5, y0 + 100 * k), color="muted", width=0.7, dash="dashed")
-        c.text((x0 + 3.15, y0 + k * values[-1]), STRUT + f"\\textbf{{{values[-1]:.1f}}}", pos="above" if values[-1] < 95 else "below", color="ink")
+        c.text((x0 + 3.15, y0 + k * (values[-1] if values[-1] < 95 else 100)), STRUT + f"\\textbf{{{values[-1]:.1f}}}", pos="above", color="ink")
         c.text((x0 + 1.7, 5.4), STRUT + name)
     c.text((W / 2, 0.15), STRUT + "below the bars: what each step lets pass, \\%", color="mutedtext")
-    assert lines

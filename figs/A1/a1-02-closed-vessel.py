@@ -2,7 +2,7 @@
 
 import math
 
-from _a1_02 import ANALYTE, STRUT, TITRANT, box, lines, page
+from _a1_02 import STRUT, TITRANT, box, lines, page
 
 from chb.figlib import FULL, figure
 
@@ -46,4 +46,3 @@ def vessel(c):
         c.circle((a + r * math.cos(t), b + r * math.sin(t)), 0.18, n=28, fill="#FBE7C6", color="#374151", width=0.7)
     lines(c, a, b, ("ten vessels", "from above"), color="mutedtext")
     c.text((a, 0.2), STRUT + "door of steel", color="mutedtext")
-    assert ANALYTE

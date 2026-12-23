@@ -4,7 +4,7 @@ import csv
 import math
 from pathlib import Path
 
-from _a1_02 import ANALYTE, STRUT, TITRANT, WRONG, go, lines, page
+from _a1_02 import ANALYTE, STRUT, TITRANT, WRONG, lines, page
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
@@ -49,4 +49,3 @@ def points(c):
     q = f(a, b)
     c.text((q[0] - 0.15, f(a, math.log10(14))[1]), STRUT + "130.9", pos="left", color=TITRANT)
     c.text((f(math.log10(235), b)[0], q[1]), STRUT + "3.23", pos="above", color=TITRANT)
-    assert go
