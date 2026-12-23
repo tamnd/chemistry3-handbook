@@ -1,0 +1,3 @@
+- Changed: the home lab of E1 Chapter 8 makes its hard water from calcium lactate and no longer from Epsom salt, because the solid of magnesium dissolves too well for the test at the end (`content/E1-chemistry-of-everyday-things/08-the-laundry/`).
+- Fixed: E1 Chapter 8 says for which clothes and which wash the bacteria were counted, and its large numbers have commas.
+- Safety: calcium lactate, the food additive E327, is a new material for home labs of the first university year (`style/materials.yaml`), with its limit, glasses, gloves and an adult.

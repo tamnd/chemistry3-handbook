@@ -7,7 +7,7 @@ from chb.figlib import FILL, FULL, figure
 
 COLOURS = "real"
 ROWS = (("butter", BUTTER, 1, "surfactants lift it off", "out with the water"), ("blood", BLOOD, 3, "enzymes cut it in pieces", "out with the water"),
-        ("tea", TEA, 4, "bleach breaks its colour", "a rest can stay"), ("sand", SAND, None, "movement shakes it loose", "out with the water"))
+        ("tea", TEA, 4, "bleach breaks its colour", "some can stay"), ("sand", SAND, None, "movement shakes it loose", "out with the water"))
 
 
 def band(c, y, k, words):
@@ -19,7 +19,7 @@ def band(c, y, k, words):
 
 @figure("e1-08-summary-four-stains", size=(FULL, 2.65), kind="drawing",
         alt="At the top a band: builders take calcium out of the water first. Then four rows. Butter: surfactants lift it off. Blood: enzymes cut it. Tea: bleach breaks its "
-            "colour, and a rest can stay. Sand: movement shakes it loose. At the bottom a band: the brightener adds blue light and takes nothing out.")
+            "colour, and some can stay. Sand: movement shakes it loose. At the bottom a band: the brightener adds blue light and takes nothing out.")
 def summary(c):
     page(c, FULL, 2.65)
     band(c, 6.25, 2, "first the water: builders take the calcium away")
