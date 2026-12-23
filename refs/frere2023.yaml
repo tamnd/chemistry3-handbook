@@ -1,0 +1,15 @@
+key: frere2023
+type: article
+authors: [Jean-Marie Frère, Olivier Verlaine, André Matagne]
+title: The measurement of true initial rates is not always absolutely necessary to estimate enzyme kinetic parameters
+journal: Scientific Reports
+volume: 13
+year: 2023
+pages: "15053"
+doi: 10.1038/s41598-023-41805-y
+url: https://www.nature.com/articles/s41598-023-41805-y
+accessed: 2026-12-23
+open: true
+note: "A beta-lactamase and the dye nitrocefin, with the whole records of the runs at Zenodo (doi 10.5281/zenodo.10059024, CC BY 4.0). We read the paper and took 18 runs."
+uses:
+  P4/11: "Whole records of an enzyme at five starts, for the data lab, and the two constants of the paper."

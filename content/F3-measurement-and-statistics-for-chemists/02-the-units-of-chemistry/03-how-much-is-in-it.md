@@ -37,7 +37,7 @@ On a bottle of wine you find a fifth way, "12 % vol". The three letters say what
 
 Which of the six is the best? That depends on what you do with it. A mass fraction is made on a scale, and a concentration is what a pipette takes. So you often have the one and need the other. No new rule is necessary. Between grams and litres of the solution stands the density, between grams and moles stands the molar mass, and both are factors of the second sort from @sec:usi-two-sorts.
 
-::: derivation der:usi-fraction-to-concentration (From the mass fraction to the concentration)
+::: derivation der:usi-fraction-to-concentration (From the mass fraction to the concentration) {lean="none: three factors in one line, in which the units cancel"}
 Take one litre of the solution. Its density $\rho$ says what this litre weighs. The mass fraction says which part of the weight is B. The molar mass $M$ says how many moles that is. In one line, with the name of each thing beside its unit:
 $$ \frac{\rho\ \text{g of solution}}{\text{1 L of solution}}\times\frac{w\ \text{g of B}}{\text{1 g of solution}}\times\frac{\text{1 mol of B}}{M\ \text{g of B}} = \frac{w\rho}{M}\ \frac{\text{mol of B}}{\text{L of solution}}. $$
 The solution leaves in grams, and then B leaves in grams. What is left is the unit of a concentration, so
