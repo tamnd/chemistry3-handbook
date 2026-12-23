@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.46pt" height="194.47pt" viewBox="0 0 351.46 194.47">
 <!-- figure i1-14-phosphorus-one-way from figs/I1/i1-14-where-atoms-go.py, function one_way; fig:cri-phosphorus-one-way -->
-<metadata id="m3-figure">{"name": "i1-14-phosphorus-one-way", "source": "figs/I1/i1-14-where-atoms-go.py", "function": "one_way", "labels": ["fig:cri-phosphorus-one-way"], "sha256": "4f82e2ee5f7277a9513e27a0ba43a9952101d42f0cd4ec95c03d2304d3296b67", "kind": "drawing", "alt": "A stair that goes down: rock on land, soil, river, bottom of the sea. Arrows marked with phosphorus go down from step to step. One dashed arrow goes up from the bottom of the sea to the rock, with the words millions of years."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-phosphorus-one-way", "source": "figs/I1/i1-14-where-atoms-go.py", "function": "one_way", "labels": ["fig:cri-phosphorus-one-way"], "sha256": "a990de725c2d927db76e59cc7fbf8c2bce9628fb85d6931e5898964655ac88f1", "kind": "drawing", "alt": "A stair that goes down: rock on land, soil, river, bottom of the sea. Arrows marked with phosphorus go down from step to step. One dashed arrow goes up from the bottom of the sea to the rock, with the words millions of years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
