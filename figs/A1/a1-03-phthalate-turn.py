@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure, models, molecules
 
 MOL = molecules.structure("structures/hydrogen-phthalate.yaml")
 ACID = 12                                # the number of the acid proton in the record
-SIDES = ((2.4, 0, 0, "from the front"), (6.9, 60, 15, "turned by 60 degrees"), (11.3, 90, 0, "from the side"))
+SIDES = ((3.15, 0, 0, "from the front"), (7.5, 60, 15, "turned by 60 degrees"), (11.4, 90, 0, "from the side"))
 
 
 @figure("a1-03-phthalate-turn", size=(FULL, 2.2), aspect="auto", kind="particles",

@@ -18,7 +18,7 @@ def lie(c):
         c.segment((2.5, 0.56 + 0.56 * i), (11.6, 0.56 + 0.56 * i), color="#D6E4F0", width=0.7)
         c.circle((1.95, 0.56 + 0.57 * i), 0.1, n=18, fill="white", color="muted", width=0.7)
     c.segment((2.35, 0.1), (2.35, 5.1), color="#F0B6B6", width=0.8)
-    for k, t in enumerate(("\\textbf{The acid against sodium carbonate}", "From the jar \"Na$_2$CO$_3\\cdot$H$_2$O\": \\quad 0.1655 g", "Sodium carbonate: \\quad 105.99 g/mol",
+    for k, t in enumerate(("\\textbf{The acid against sodium carbonate}", "From the jar ``Na$_2$CO$_3\\cdot$H$_2$O'': \\quad 0.1655 g", "Sodium carbonate: \\quad 105.99 g/mol",
                            "Acid to the end point: \\quad 26.70 mL", "One carbonate takes two protons.", "$c = 2 \\times 1.5615 \\ \\mathrm{mmol} / 26.70 \\ \\mathrm{mL} = 0.1170$ mol/L",
                            "The maker says 0.1000. The maker is wrong.")):
         c.text((2.55, 4.7 - 0.56 * k), STRUT + t, pos="right", color="ink" if k != 6 else "#1D4ED8")
