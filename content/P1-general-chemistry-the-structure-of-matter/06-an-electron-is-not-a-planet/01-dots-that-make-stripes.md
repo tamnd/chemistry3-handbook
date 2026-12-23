@@ -59,7 +59,7 @@ $$ v = \sqrt{\frac{2 \times \qty{54}{eV}}{\const[5]{m_e}}} = \qty{4.36e6}{m/s}. 
 This is 1.5 percent of the speed of light. The wavelength is
 $$ \lambda = \frac{\const[5]{h}}{\const[5]{m_e} \times \qty{4.36e6}{m/s}} = \qty{167}{pm}. $$
 The grating says at which angle the waves from all rows arrive hill on hill:
-$$ \sin\theta = \frac{\lambda}{d} = \frac{167}{215} = 0.777, \qquad \theta = 51^\circ. $$
+$$ \sin\theta = \frac{\lambda}{d} = \frac{167}{215} = \qty{0.777}{}, \qquad \theta = 51^\circ. $$
 The box found the beam at $50^\circ$.
 :::
 

@@ -1,0 +1,3 @@
+- Added: P1 Chapter 6, An Electron Is Not a Planet, in Vietnamese, with its 43 figures.
+- Changed: P1 Chapter 6, four displayed equations in Sections 6.1, 6.4 and 6.9 write their numbers with `\qty`, so that each language gets its own decimal sign. The values are the same.
+- Fixed: P1 Chapter 6, the graph of the lab in Section 6.8 has its two axis names in upright words, not in the italic of symbols.
