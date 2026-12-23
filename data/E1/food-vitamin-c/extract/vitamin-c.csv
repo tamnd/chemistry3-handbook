@@ -1,0 +1,9 @@
+food,fdc_id,name_in_the_table,mg_per_100_g,samples,min,max
+red pepper,170108,"Peppers, sweet, red, raw",127.7,4,1,210
+kiwi,168153,"Kiwifruit, green, raw",92.7,16,77.4,118
+broccoli,170379,"Broccoli, raw",89.2,19,85.2,93.2
+strawberry,167762,"Strawberries, raw",58.8,9,52.5,69.9
+orange,169097,"Oranges, raw, all commercial varieties",53.2,145,,
+lemon juice,167747,"Lemon juice, raw",38.7,8,32.1,43.3
+tomato,170457,"Tomatoes, red, ripe, raw, year round average",13.7,25,7.8,19.8
+apple,171688,"Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",4.6,3,4,5.5

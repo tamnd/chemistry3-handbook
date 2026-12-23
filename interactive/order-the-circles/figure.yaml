@@ -1,0 +1,59 @@
+# S13, chapter 10. Three elements in an order that the reader chooses, and then the circles to one scale. The radii are those of
+# data/S13/covalent-radii (Cordero and co-authors 2008). The still picture is figs/S13/s13-10-order-the-circles.py.
+inputs:
+  - key: set
+    label: {en: "Set of three elements", vi: "Bộ ba nguyên tố"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: order
+    label: {en: "Order (six are possible)", vi: "Thứ tự (có sáu cách)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: look
+    label: {en: "Show the circles (0 no, 1 yes)", vi: "Hiện các vòng tròn (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: pairs
+    label: {en: "Pairs in the right order, of three (0 until you look)", vi: "Số cặp đúng thứ tự, trong ba cặp (0 khi chưa xem)"}
+    digits: 0
+say:
+  hidden:
+    en: "Choose the order from the largest to the smallest atom. Then show the circles."
+    vi: "Hãy chọn thứ tự từ nguyên tử lớn nhất đến nhỏ nhất. Sau đó hiện các vòng tròn."
+  right:
+    en: "Right. The circles get smaller from left to right. Give the reason for each step, and then take the next set."
+    vi: "Đúng. Các vòng tròn nhỏ dần từ trái sang phải. Hãy nêu lí do cho mỗi bước, rồi chuyển sang bộ tiếp theo."
+  wrong:
+    en: "Not yet. Which pair stands the wrong way round? Is it a step along a row or down a column?"
+    vi: "Chưa đúng. Cặp nào đang bị ngược? Đó là bước dọc theo chu kì hay đi xuống nhóm?"
+  unsure:
+    en: "Right, but one of these pairs you cannot know from the three questions: lithium and aluminium. There the table decides."
+    vi: "Đúng, nhưng có một cặp mà ba câu hỏi không cho biết được: liti và nhôm. Ở đó bảng số liệu quyết định."
+  almost:
+    en: "Potassium is the largest, that is right. The other two are lithium and aluminium. The three questions cannot order this pair; only the table can, and it says 128 and 121 pm."
+    vi: "Kali lớn nhất, điều đó đúng. Còn lại là liti và nhôm. Ba câu hỏi không xếp được cặp này; chỉ bảng số liệu xếp được, và bảng ghi 128 và 121 pm."
+# By hand: K 203, Na 166, Cl 102; Mg 141, Al 121, S 105; Br 120, Cl 102, F 57; K 203, Li 128, Al 121; Ca 176, Be 96, O 66.
+checks:
+  - in: {set: 1, order: 1, look: 0}
+    out: {pairs: 0, say: hidden}
+  - in: {set: 1, order: 4, look: 1}
+    out: {pairs: 3, say: right}
+  - in: {set: 1, order: 1, look: 1}
+    out: {pairs: 1, say: wrong}
+  - in: {set: 2, order: 2, look: 1}
+    out: {pairs: 3, say: right}
+  - in: {set: 3, order: 5, look: 1}
+    out: {pairs: 3, say: right}
+  - in: {set: 4, order: 5, look: 1}
+    out: {pairs: 3, say: unsure}
+  - in: {set: 4, order: 6, look: 1}
+    out: {pairs: 2, say: almost}
+  - in: {set: 5, order: 1, look: 1}
+    out: {pairs: 3, say: right}

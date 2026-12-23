@@ -1,0 +1,50 @@
+# S13, chapter 7. The reader adds one electron after the other, from hydrogen to krypton. The boxes fill in the order of the
+# list, and the line of signs is written below. Chromium and copper stand as they are measured. The still picture is
+# figs/S13/s13-07-fill-to-krypton.py.
+inputs:
+  - key: z
+    label: {en: "Number of electrons", vi: "Số electron"}
+    min: 1
+    max: 36
+    step: 1
+    start: 6
+readout:
+  - key: outer
+    label: {en: "Electrons in the highest shell", vi: "Số electron ở lớp cao nhất"}
+    digits: 0
+  - key: unpaired
+    label: {en: "Electrons without a partner", vi: "Số electron không ghép cặp"}
+    digits: 0
+say:
+  list:
+    en: "The last electron went to the first free place of the list."
+    vi: "Electron cuối cùng vào chỗ trống đầu tiên trong danh sách."
+  full:
+    en: "This subshell is now full. The next electron begins a new one."
+    vi: "Phân lớp này đã đầy. Electron tiếp theo mở một phân lớp mới."
+  chromium:
+    en: "Chromium does not follow the list. The list gives 4 electrons in 3d and 2 in 4s. Measured are 5 and 1."
+    vi: "Crom không theo danh sách. Danh sách cho 4 electron ở 3d và 2 ở 4s. Đo được là 5 và 1."
+  copper:
+    en: "Copper does not follow the list. The list gives 9 electrons in 3d and 2 in 4s. Measured are 10 and 1."
+    vi: "Đồng không theo danh sách. Danh sách cho 9 electron ở 3d và 2 ở 4s. Đo được là 10 và 1."
+# By hand from the list and from the two measured configurations.
+checks:
+  - in: {z: 1}
+    out: {outer: 1, unpaired: 1, say: list}
+  - in: {z: 7}
+    out: {outer: 5, unpaired: 3, say: list}
+  - in: {z: 18}
+    out: {outer: 8, unpaired: 0, say: full}
+  - in: {z: 19}
+    out: {outer: 1, unpaired: 1, say: list}
+  - in: {z: 24}
+    out: {outer: 1, unpaired: 6, say: chromium}
+  - in: {z: 26}
+    out: {outer: 2, unpaired: 4, say: list}
+  - in: {z: 29}
+    out: {outer: 1, unpaired: 1, say: copper}
+  - in: {z: 32}
+    out: {outer: 4, unpaired: 2, say: list}
+  - in: {z: 36}
+    out: {outer: 8, unpaired: 0, say: full}

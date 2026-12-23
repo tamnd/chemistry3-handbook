@@ -218,7 +218,7 @@
     vi: electron
   forms:
     en: [electrons]
-  home: S13/01-smaller-than-an-atom
+  home: S13/01-smaller-than-an-atom/03-the-same-from-any-metal
   prerequisites: [atom]
 - id: alpha-particle
   term:
@@ -288,7 +288,7 @@
   term:
     en: periodic law
     vi: định luật tuần hoàn
-  home: S13/10-trends-you-can-explain
+  home: S13/10-trends-you-can-explain/05-the-periodic-law
   prerequisites: [periodic-table, electron-shell]
 - id: noble-gas
   term:
