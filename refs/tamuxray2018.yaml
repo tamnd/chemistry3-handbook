@@ -1,0 +1,11 @@
+key: tamuxray2018
+type: web
+authors: [Texas A&M University X-ray Diffraction Laboratory]
+title: "Operational Safety Procedure For Bruker QUEST"
+year: 2018
+url: https://xray.tamu.edu/documents/administration/osp_quest.pdf
+open: true
+accessed: 2026-12-23
+note: "We read revision 1.0.0 of 12 January 2018."
+uses:
+  A2/13: "The hazards of a crystal instrument, its doors, lamps and red button."

@@ -1,0 +1,12 @@
+key: bachrachaquatolide2012
+type: web
+authors: [Steven Bachrach]
+title: "Aquatolide - structure revision brought on by computed NMR spectra"
+journal: Computational Organic Chemistry, a blog
+year: 2012
+url: https://comporgchem.com/blog/archives/2453/
+open: true
+accessed: 2026-12-23
+note: "We read the post of 5 December 2012."
+uses:
+  A2/13: "The deviations of the two computed carbon lists of aquatolide."
