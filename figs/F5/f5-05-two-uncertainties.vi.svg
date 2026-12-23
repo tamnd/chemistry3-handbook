@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.71pt" height="122.47pt" viewBox="0 0 375.71 122.47">
 <!-- figure f5-05-two-uncertainties from figs/F5/f5-05-runs.py, function bars; fig:cur-two-uncertainties -->
-<metadata id="m3-figure">{"name": "f5-05-two-uncertainties", "source": "figs/F5/f5-05-runs.py", "function": "bars", "labels": ["fig:cur-two-uncertainties"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "graph", "sidecar": "24fe75d66ba712e09e58d205742f71f568a3c9781312787232015b16d4694137", "alt": "Three bars on a line for K_M from 26 to 36 micromole per litre. The program: 30.2 plus or minus 0.45, a short bar. Whole runs drawn again: 30.2 plus or minus 2.3, five times as long. The authors: 31 plus or minus 3."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-two-uncertainties", "source": "figs/F5/f5-05-runs.py", "function": "bars", "labels": ["fig:cur-two-uncertainties"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "graph", "sidecar": "13ef36ee238e0393c064e6b5d2401208d1de8802fe6af70deff0a74cb4107eb4", "alt": "Three bars on a line for K_M from 26 to 36 micromole per litre. The program: 30.2 plus or minus 0.45, a short bar. Whole runs drawn again: 30.2 plus or minus 2.3, five times as long. The authors: 31 plus or minus 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

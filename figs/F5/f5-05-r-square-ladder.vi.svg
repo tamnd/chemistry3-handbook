@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-05-r-square-ladder from figs/F5/f5-05-models.py, function climb; fig:cur-ladder -->
-<metadata id="m3-figure">{"name": "f5-05-r-square-ladder", "source": "figs/F5/f5-05-models.py", "function": "climb", "labels": ["fig:cur-ladder"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "24e0b3c03c08e840179e4033610e4faddf6b0fed83e7da245991f818013d6247", "alt": "Two plots against the number of free numbers, 2 to 8. Left: the mean r squared climbs from 0.939 to 0.995 and then slowly to 1. Right, on a logarithmic axis: the miss of the forecast. It is 0.34, 0.19 and 0.20 for 2, 3 and 4 free numbers, then 0.62, 2.3, 10.6 and 67."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-r-square-ladder", "source": "figs/F5/f5-05-models.py", "function": "climb", "labels": ["fig:cur-ladder"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "7dfb80074d662ea991541c4d190640ffa85cf8f9dc8cf0ad60574415c49cbed5", "alt": "Two plots against the number of free numbers, 2 to 8. Left: the mean r squared climbs from 0.939 to 0.995 and then slowly to 1. Right, on a logarithmic axis: the miss of the forecast. It is 0.34, 0.19 and 0.20 for 2, 3 and 4 free numbers, then 0.62, 2.3, 10.6 and 67."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

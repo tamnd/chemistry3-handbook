@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f5-05-opening-two-outputs from figs/F5/f5-05-opening.py, function two_outputs; fig:cur-opening -->
-<metadata id="m3-figure">{"name": "f5-05-opening-two-outputs", "source": "figs/F5/f5-05-opening.py", "function": "two_outputs", "labels": ["fig:cur-opening"], "sha256": "7c536eb5c012b505936e719f47c1040815c57b1b726fc2e7d4a816004be573b1", "kind": "drawing", "sidecar": "5043ea875d487bee71bdf316830b54f5e055ba01628dbb155858f560e5fc38f4", "alt": "The same 21 points go into the same program two times. With the start 0.3 it prints k 1.000. With the start 6 it prints k 67084.103. Both sheets look alike, and there is no message on either of them."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-opening-two-outputs", "source": "figs/F5/f5-05-opening.py", "function": "two_outputs", "labels": ["fig:cur-opening"], "sha256": "7c536eb5c012b505936e719f47c1040815c57b1b726fc2e7d4a816004be573b1", "kind": "drawing", "sidecar": "518ce4e9a508b26ae05b1493e37aced4dc4979d04b686626d79f670cddea9c8b", "alt": "The same 21 points go into the same program two times. With the start 0.3 it prints k 1.000. With the start 6 it prints k 67084.103. Both sheets look alike, and there is no message on either of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

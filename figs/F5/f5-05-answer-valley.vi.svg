@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-05-answer-valley from figs/F5/f5-05-problems.py, function valley; fig:cur-answer-valley -->
-<metadata id="m3-figure">{"name": "f5-05-answer-valley", "source": "figs/F5/f5-05-problems.py", "function": "valley", "labels": ["fig:cur-answer-valley"], "sha256": "3e29f853f7ce447835c28891382afd602a6badacacae27774650ec62344aeb9b", "kind": "graph", "sidecar": "9b02828faf517699ca110ab327589c09d2ccbf5ea0c5005880a624ff1b792db7", "alt": "S against k from 0.35 to 1 for three invented points. The walk begins at 0.5, where S is 0.031, and goes to 0.645 and 0.669, where the curve has its lowest place at about 0.003."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-answer-valley", "source": "figs/F5/f5-05-problems.py", "function": "valley", "labels": ["fig:cur-answer-valley"], "sha256": "3e29f853f7ce447835c28891382afd602a6badacacae27774650ec62344aeb9b", "kind": "graph", "sidecar": "c27869e35f95861656a91e9bf23543b0a05197d70d1570e81a5332abfe91ef36", "alt": "S against k from 0.35 to 1 for three invented points. The walk begins at 0.5, where S is 0.031, and goes to 0.645 and 0.669, where the curve has its lowest place at about 0.003."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

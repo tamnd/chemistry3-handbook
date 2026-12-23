@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.51pt" height="90.07pt" viewBox="0 0 351.51 90.07">
 <!-- figure f5-05-check-uncertainty from figs/F5/f5-05-runs.py, function report; fig:cur-check-uncertainty -->
-<metadata id="m3-figure">{"name": "f5-05-check-uncertainty", "source": "figs/F5/f5-05-runs.py", "function": "report", "labels": ["fig:cur-check-uncertainty"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "drawing", "sidecar": "24fe75d66ba712e09e58d205742f71f568a3c9781312787232015b16d4694137", "alt": "A strip torn from an invented report. It says: K_M of the enzyme is 42.70 plus or minus 0.31 micromole per litre, from a fit to all readings, r squared 0.9991."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-check-uncertainty", "source": "figs/F5/f5-05-runs.py", "function": "report", "labels": ["fig:cur-check-uncertainty"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "drawing", "sidecar": "13ef36ee238e0393c064e6b5d2401208d1de8802fe6af70deff0a74cb4107eb4", "alt": "A strip torn from an invented report. It says: K_M of the enzyme is 42.70 plus or minus 0.31 micromole per litre, from a fit to all readings, r squared 0.9991."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-05-pairs-that-agree from figs/F5/f5-05-models.py, function pairs; fig:cur-pairs -->
-<metadata id="m3-figure">{"name": "f5-05-pairs-that-agree", "source": "figs/F5/f5-05-models.py", "function": "pairs", "labels": ["fig:cur-pairs"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "24e0b3c03c08e840179e4033610e4faddf6b0fed83e7da245991f818013d6247", "alt": "Above: four curves for four pairs of constants, which lie on each other as one line. Below: their differences from the true curve, a hundred times larger, inside a grey band of plus and minus 1 percent. The pair 1.2 and 2.8 moves the most, from minus 0.0044 at the start to plus 0.004. The others stay near the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-pairs-that-agree", "source": "figs/F5/f5-05-models.py", "function": "pairs", "labels": ["fig:cur-pairs"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "7dfb80074d662ea991541c4d190640ffa85cf8f9dc8cf0ad60574415c49cbed5", "alt": "Above: four curves for four pairs of constants, which lie on each other as one line. Below: their differences from the true curve, a hundred times larger, inside a grey band of plus and minus 1 percent. The pair 1.2 and 2.8 moves the most, from minus 0.0044 at the start to plus 0.004. The others stay near the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

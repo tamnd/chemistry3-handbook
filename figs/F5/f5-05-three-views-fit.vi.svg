@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="120.99pt" viewBox="0 0 378.07 120.99">
 <!-- figure f5-05-three-views-fit from figs/F5/f5-05-opening.py, function views; fig:cur-three-views -->
-<metadata id="m3-figure">{"name": "f5-05-three-views-fit", "source": "figs/F5/f5-05-opening.py", "function": "views", "labels": ["fig:cur-three-views"], "sha256": "7c536eb5c012b505936e719f47c1040815c57b1b726fc2e7d4a816004be573b1", "kind": "three-views", "sidecar": "5043ea875d487bee71bdf316830b54f5e055ba01628dbb155858f560e5fc38f4", "alt": "Three views of a dye that fades. What you see: three glasses with a red liquid, dark, paler and nearly clear. What the particles do: sixteen molecules, of which ten are still red and six have changed. What the symbols say: points that fall, and a curve through them."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-three-views-fit", "source": "figs/F5/f5-05-opening.py", "function": "views", "labels": ["fig:cur-three-views"], "sha256": "7c536eb5c012b505936e719f47c1040815c57b1b726fc2e7d4a816004be573b1", "kind": "three-views", "sidecar": "518ce4e9a508b26ae05b1493e37aced4dc4979d04b686626d79f670cddea9c8b", "alt": "Three views of a dye that fades. What you see: three glasses with a red liquid, dark, paler and nearly clear. What the particles do: sixteen molecules, of which ten are still red and six have changed. What the symbols say: points that fall, and a curve through them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

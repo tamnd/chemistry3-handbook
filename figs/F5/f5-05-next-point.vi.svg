@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f5-05-next-point from figs/F5/f5-05-models.py, function ahead; fig:cur-next-point -->
-<metadata id="m3-figure">{"name": "f5-05-next-point", "source": "figs/F5/f5-05-models.py", "function": "ahead", "labels": ["fig:cur-next-point"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "24e0b3c03c08e840179e4033610e4faddf6b0fed83e7da245991f818013d6247", "alt": "Eight simulated points of a decay from 0 to 1.75, and five polynomials through them. Between the points all five run close together. After the last point they part: degree 1 falls below zero, degree 2 bends up, degree 3 stays low, and degrees 5 and 7 leave the plot. A cross marks the right value 0.08 at 2.5."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-next-point", "source": "figs/F5/f5-05-models.py", "function": "ahead", "labels": ["fig:cur-next-point"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "7dfb80074d662ea991541c4d190640ffa85cf8f9dc8cf0ad60574415c49cbed5", "alt": "Eight simulated points of a decay from 0 to 1.75, and five polynomials through them. Between the points all five run close together. After the last point they part: degree 1 falls below zero, degree 2 bends up, degree 3 stays low, and degrees 5 and 7 leave the plot. A cross marks the right value 0.08 at 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-05-draw-again from figs/F5/f5-05-runs.py, function draw; fig:cur-draw-again -->
-<metadata id="m3-figure">{"name": "f5-05-draw-again", "source": "figs/F5/f5-05-runs.py", "function": "draw", "labels": ["fig:cur-draw-again"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "drawing", "sidecar": "24fe75d66ba712e09e58d205742f71f568a3c9781312787232015b16d4694137", "alt": "A bag with paper slips that have the numbers of runs on them. An arrow leads from the bag to a slip with 404 on it, and from there to a list where the number is written down. A second arrow leads from the slip back into the bag. After 18 draws an arrow leads from the list to a sheet with new constants, K 33.8 and V 0.601."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-draw-again", "source": "figs/F5/f5-05-runs.py", "function": "draw", "labels": ["fig:cur-draw-again"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "drawing", "sidecar": "13ef36ee238e0393c064e6b5d2401208d1de8802fe6af70deff0a74cb4107eb4", "alt": "A bag with paper slips that have the numbers of runs on them. An arrow leads from the bag to a slip with 404 on it, and from there to a list where the number is written down. A second arrow leads from the slip back into the bag. After 18 draws an arrow leads from the list to a sheet with new constants, K 33.8 and V 0.601."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

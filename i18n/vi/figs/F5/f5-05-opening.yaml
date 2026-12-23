@@ -5,7 +5,7 @@
 "The same 21 points go into the same program two times. With the start 0.3 it prints k 1.000. With the start 6 it prints k 67084.103. Both sheets look alike, and there is no message on either of them.": "Cho chính 21 điểm ấy vào cùng một chương trình hai lần. Với giá trị đầu 0,3, chương trình in ra k 1.000. Với giá trị đầu 6, chương trình in ra k 67084.103. Hai tờ kết quả trông giống nhau, và không tờ nào có thông báo."
 "$\\text{signal}$": "$\\text{tín hiệu}$"
 "$k$ = 1.000: through all the points": "$k$ = 1,000: qua mọi điểm"
-"$k$ = 67,084: on the floor": "$k$ = 67 084: nằm dưới đáy"
+"$k$ = 67,084: on the floor": "$k$ = 67 084: sát đáy"
 "+ computed points": "+ các điểm tính ra"
 "The signal against time from 0 to 4 minutes, 21 points that fall from 1 to nearly zero. The curve for k 1.000 runs through all of them. The curve for k 67,084 falls straight down at the time zero and then lies on the floor, far below the points.": "Tín hiệu theo thời gian từ 0 đến 4 phút, 21 điểm giảm từ 1 xuống gần số không. Đường cong của k bằng 1,000 đi qua mọi điểm. Đường cong của k bằng 67 084 rơi thẳng xuống ngay tại thời điểm không rồi nằm dưới đáy, thấp hơn các điểm rất nhiều."
 "2 min": "2 phút"

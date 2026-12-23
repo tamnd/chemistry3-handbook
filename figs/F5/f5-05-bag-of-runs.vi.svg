@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f5-05-bag-of-runs from figs/F5/f5-05-runs.py, function cloud; fig:cur-bag -->
-<metadata id="m3-figure">{"name": "f5-05-bag-of-runs", "source": "figs/F5/f5-05-runs.py", "function": "cloud", "labels": ["fig:cur-bag"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "graph", "sidecar": "24fe75d66ba712e09e58d205742f71f568a3c9781312787232015b16d4694137", "alt": "A cloud of 300 small dots, K_M from 23 to 36 micromole per litre across and V from 0.48 to 0.62 upwards. The cloud is long and thin and goes from lower left to upper right. In its middle stands a small orange cross with arms of 0.45 and 0.004, which covers only a little of the cloud."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-bag-of-runs", "source": "figs/F5/f5-05-runs.py", "function": "cloud", "labels": ["fig:cur-bag"], "sha256": "253d63a2019b497870bdd37377065f0a0c4cbb8366ce9b77165bc2afa68f001f", "kind": "graph", "sidecar": "13ef36ee238e0393c064e6b5d2401208d1de8802fe6af70deff0a74cb4107eb4", "alt": "A cloud of 300 small dots, K_M from 23 to 36 micromole per litre across and V from 0.48 to 0.62 upwards. The cloud is long and thin and goes from lower left to upper right. In its middle stands a small orange cross with arms of 0.45 and 0.004, which covers only a little of the cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

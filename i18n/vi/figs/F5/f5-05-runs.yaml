@@ -24,7 +24,7 @@
 "noise of the sums": "nhiễu của phép tính"
 "in the report": "trong báo cáo"
 "30 $\\pm$ 2 µmol/L": "30 $\\pm$ 2 µmol/L"
-"what 18 runs carry": "18 lần đo cho phép chừng ấy"
+"what 18 runs carry": "đúng sức 18 lần đo"
 "Above, the number 30.219876543 as a program prints it. The first two digits are blue, and the nine others are grey and crossed out: noise of the arithmetic. Below, what the report says: 30 plus or minus 2 micromole per litre.": "Ở trên là số 30.219876543, đúng như chương trình in ra. Hai chữ số đầu màu xanh, chín chữ số sau màu xám và bị gạch bỏ: nhiễu của phép tính. Ở dưới là điều ghi trong báo cáo: 30 cộng trừ 2 micromol trên lít."
 "Result: $K_\\mathrm{M}$ = 42.70 $\\pm$ 0.31 µmol/L": "Kết quả: $K_\\mathrm{M}$ = 42,70 $\\pm$ 0,31 µmol/L"
 "(fit of the whole law to all the readings, $r^2$ = 0.9991).": "(khớp cả định luật với mọi số đo, $r^2$ = 0,9991)."
