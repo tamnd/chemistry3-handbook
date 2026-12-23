@@ -1,5 +1,5 @@
 title: Tearing Off Electrons
-budget: 32
+budget: 32   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [electron-shell]
 figures:
   - s13-06-eleven-bars-no-words
