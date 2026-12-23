@@ -12,6 +12,7 @@ title: What One Sees in the Bottle
 
 ::: safety {ghs=GHS05,GHS07}
 
+- **Hazard:** the first liquid is a solution of a salt of manganese. The laboratory names its hazards, and nobody gets it on the skin.
 - **Hazard:** the second liquid is a strong base with iodide. A strong base causes severe burns of the skin and serious damage to the eyes [@pubchem2026].
 - **Hazard:** the acid that dissolves the brown flakes is sulfuric acid or another strong acid. It burns skin and eyes as well [@pubchem2026]. Acid and base get hot when they meet. The laboratory hands them out ready for use, and the instructor stands beside the person who adds them.
 - **Hazard:** a full bottle runs over when a liquid goes in, and what runs over is basic. So it stands in a tray.

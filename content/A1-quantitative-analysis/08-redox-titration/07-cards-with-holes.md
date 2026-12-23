@@ -4,7 +4,7 @@ title: Cards with Holes
 
 **Not yet tested by a person.** We planned this game on paper, and nobody has cut the cards.
 
-Can you find a factor without any chemistry, with holes and coins? You need a sheet of thick paper, blunt scissors, a pencil and 24 paper circles as coins. Nothing is mixed, heated or tasted. Paper circles are small, so no child under three years plays with them.
+Can you find a factor without any chemistry, with holes and coins? You need a sheet of thick paper, blunt scissors, a pencil and 24 paper circles as coins. Nothing is mixed, heated or tasted. Paper circles are small, and a small child can choke on one, so no child under six years is in the room. Count the 24 circles at the end, and pick up each one that fell.
 
 ::: lab lab:rdx-electron-cards (Cards with holes) {kind=activity materials=none}
 

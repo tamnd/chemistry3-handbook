@@ -55,7 +55,7 @@ The flask at five moments, from left to right: brown, straw yellow, blue after t
 
 What does the starch do? One of its two kinds of molecule is a long chain in the form of a coil, and the iodine lies in the tunnel inside (@fig:rdx-coil). It lies there as a row of iodine atoms with negative charge, so iodide is needed for it. How the row is built exactly is still under study [@wikipediastarchtest2026]. The colour is strong, and the eye finds it when there are only 20 µmol of iodine in a litre [@wikipediastarchtest2026].
 
-::: figure fig:rdx-coil {fig=a1-08-coil-of-starch width=0.8}
+::: figure fig:rdx-coil {fig=a1-08-coil-of-starch interactive=coil-of-starch width=0.8}
 A piece of a starch chain, wound into a coil, with a row of iodine in the tunnel. You can turn the model. It is a model for the eye, and the places of the atoms are not from a measurement.
 :::
 

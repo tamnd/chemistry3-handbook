@@ -59,7 +59,7 @@ How to choose what you count. The first question that gets a "yes" is often the 
 :::
 
 ::: figure fig:rdx-metals {fig=a1-08-silver-copper-iron-table width=1}
-Five metals and the ways to count them. A filled field is a usual way, and a cross is a way that fails.
+Five metals and the ways to count them. A filled field is a usual way, and a cross is a way that fails. An empty field is a way that few people take.
 :::
 
 Often two ways are open. Copper(II) can be caught by a claw, and it can make iodine from iodide. Then do both! Two methods with nothing in common that give the same number are worth more than ten repeats of one.

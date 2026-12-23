@@ -59,7 +59,7 @@ Two curves that are one idea. On the left ethanoic acid gives protons, and on th
 
 Slide the two pairs of @fig:rdx-jump towards each other and look at the leap. With 0.93 V between them it is 0.61 V. With 0.60 V it is 0.28 V. With 0.30 V there is no cliff any more, only a slope, and the reaction does not even finish.
 
-::: figure fig:rdx-jump {fig=a1-08-jump-by-distance width=1}
+::: figure fig:rdx-jump {fig=a1-08-jump-by-distance interactive=jump-by-distance width=1}
 The jump grows with the distance between the two pairs. In print you see four distances, and on a screen you move the upper pair. Computed for one electron on each side.
 :::
 

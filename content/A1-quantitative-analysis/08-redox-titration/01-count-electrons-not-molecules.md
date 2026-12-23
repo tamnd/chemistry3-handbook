@@ -56,7 +56,7 @@ It holds under one condition. Each middleman must pass on all that he took, and 
 
 @fig:rdx-count-four lets you count through four chains step by step. On paper, use the table: take the first substance, then the last, and divide.
 
-::: figure fig:rdx-count-four {fig=a1-08-count-four-titrations width=1}
+::: figure fig:rdx-count-four {fig=a1-08-count-four-titrations interactive=count-four-titrations width=1}
 Four titrations as rows of electrons. Step through them and count before the number appears. In print you see the last step of each.
 :::
 
