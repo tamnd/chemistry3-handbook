@@ -223,7 +223,7 @@ A factor of 10 at 25 °C is 5.7 kJ/mol.
 :::
 
 ::: solution exr:map-ring-sizes
-1. The logarithms are $-1.9$, 1.1, 3.2, 1.2, $-3.2$, $-2.7$, $-1.7$ and $-1.5$. There is a sharp peak at 5, a deep valley at 8, and then a slow climb.
+1. The logarithms are $-1.9$, 1.1, 3.2, 1.2, $-3.2$, $-2.7$, $-1.7$ and $-1.5$. There is a sharp peak at 5, a wide valley with its lowest point at 8, and then a slow climb.
 2. $RT = \qty{2.48}{kJ/mol}$. For three atoms $\ln(1600/0.0123) = 11.8$, which gives 29. For four and for six the logarithm is 4.8 and 4.7, so 12 for both. For eight it is 14.8, which gives 37. All are in kJ/mol above the ring of five.
 3. *Strain:* large at 3 and 4, small at 5, nearly none at 6. *Meeting:* the best at 3, where both ends are neighbours of one atom, and worse with each bond that can turn. Strain explains why 5 beats 3 and 4. Meeting explains why 5 beats 6. Neither argument by itself puts the peak at 5.
 4. The strain. In a ring of 8 to 10 atoms the hydrogen atoms on the inside press against each other, and the bonds cannot all stand in their best positions. A ring of 13 or 23 atoms has room. What is left is the meeting, and it gets worse only slowly.

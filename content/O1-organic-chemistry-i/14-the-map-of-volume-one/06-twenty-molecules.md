@@ -72,7 +72,7 @@ The products of cards 11 to 20. Two of them have a hand, 3-bromobut-1-ene on car
 | 12 | 2-Bromo-2-methylpropane, nearly nothing else. Bromine is choosy, and the tertiary C-H bond is the weakest. | hill | 12 |
 | 13 | With the peroxide 1-bromopropane, without it 2-bromopropane. What arrives first is a bromine *atom* in one flask and a *proton* in the other. | electrons | 12 |
 | 14 | 2-Chloro-2-methylpropane, by a cation. The O-H group leaves as water after it has got a proton. | charges | 13 |
-| 15 | Phenol gives its proton nearly completely, $K = 1.0 \times 10^{4}$. Ethanol gives very little, $K = 0.013$. In one ion the charge is spread into the ring, and in the other it stays on oxygen. | charges | 3 |
+| 15 | Phenol gives its proton nearly completely, $K = 1.0 \times 10^{4}$. Ethanol gives little, $K = 0.013$. In one ion the charge is spread into the ring, and in the other it stays on oxygen. | charges | 3 |
 | 16 | Two ethers. With acid methanol comes to the crowded carbon atom, which bears most of the plus charge. With methoxide the ion goes to the open one. | charges, shape | 13 |
 | 17 | The same alkene from both, 4-*tert*-butylcyclohexene, and the *cis* bromide is much faster. See below. | shape | 5, 9 |
 | 18 | Butan-1-ol goes to butanoic acid, by way of the aldehyde. Butan-2-ol goes to butan-2-one. 2-Methylpropan-2-ol gives nothing, for its carbon atom has no hydrogen atom to lose. | electrons | 13 |

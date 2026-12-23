@@ -40,7 +40,7 @@ What you would see, what the particles do, and what you write. The page has five
 4-Bromobutan-1-ol with its rich and poor places, a sketch by hand and not a calculation. The sign beside each area says the same as the colour, and the numbers are the three places of the text.
 :::
 
-**Gate 3, charges.** Which place goes first? A proton on oxygen goes very fast, and a carbon atom waits. So first there is a step of a proton, and it gives an alkoxide ion. How much of it? A relative helps. Ethanol has a $\mathrm{p}K_\mathrm{a}$ of 15.9, and water has 14.0. With 1 mol/L of hydroxide, about $10^{14.0-15.9} \approx 0.013$ of the chains have lost their proton. That is one chain in eighty. Is this enough? Yes, if the ion is used up, for then the balance makes new ones.
+**Gate 3, charges.** Which place goes first? A proton on oxygen goes in far less than a second, and a carbon atom waits. So first there is a step of a proton, and it gives an alkoxide ion. How much of it? A relative helps. Ethanol has a $\mathrm{p}K_\mathrm{a}$ of 15.9, and water has 14.0. With 1 mol/L of hydroxide, about $10^{14.0-15.9} \approx 0.013$ of the chains have lost their proton. That is one chain in eighty. Is this enough? Yes, if the ion is used up, for then the balance makes new ones.
 
 **Gate 4, shape.** Now there is a pair on oxygen that is as rich as the hydroxide ion, and it is *tied to its own target*. Four carbon atoms away there is a poor carbon with a bromine atom on it. Can the pair reach it? It must come from behind, on the line of the C-Br bond. Take a model, or turn the one in @fig:map-bite. The chain bends round, the oxygen atom comes in from the far side, and nothing has to be forced. Five atoms stand in a ring, and a ring of five has little strain.
 
