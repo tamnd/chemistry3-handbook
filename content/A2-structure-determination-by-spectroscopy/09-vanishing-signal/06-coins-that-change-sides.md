@@ -8,13 +8,14 @@ Can you melt two heaps into one with nothing but coins and a pencil? In @sec:exh
 
 *Your guess.* A molecule has two places, left and right. You look at it for eight moments and write down where it was. Then you count the moments on the right. You do this for twenty molecules. What is the most frequent count when the molecule hardly ever changes its place: 0 or 8, or 4? And when it can change at every moment? ______
 
-::: lab lab:exh-two-heaps (Two heaps become one) {kind=home kit="Kitchen" adult=true materials="4 coins, paper, a pencil"}
+::: lab lab:exh-two-heaps (Two heaps become one) {kind=home kit=kitchen adult=true materials="coin 4 pieces, paper 3 pieces"}
 
-You need about 40 minutes for one person, and less for two. Squared paper is best.
+You need about 40 minutes for one person, and less for two. You need four coins, three sheets of paper and a pencil. Squared paper is best.
 
 ::: safety
 - **Who:** from 10 years on. With younger children an adult sits at the table.
 - **Small parts:** a small child can swallow a coin and choke on it, so play this away from children under 4 years and keep the coins out of every mouth. Count four coins before you start and four coins when you stop.
+- **Eyes:** you need no safety glasses, because nothing splashes and nobody throws a coin at anybody. Turn the coins in your closed hands and let them drop on the table.
 - **If something goes wrong:** if somebody cannot breathe, cough or speak, call the emergency number at once. If somebody has swallowed a coin and feels well, call a doctor on the same day. Write the emergency number of your country here before you start: ______
 - **Throw away:** nothing but the paper, which goes to the waste paper. The four coins go back into the purse. Then wash your hands.
 :::

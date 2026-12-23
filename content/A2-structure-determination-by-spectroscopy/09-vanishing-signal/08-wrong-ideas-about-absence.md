@@ -19,5 +19,5 @@ Somebody marks one hydrogen of an alcohol with red ink, in thought, and says: "I
 The idea on the left, and what happens on the right. The hydrogens on carbon keep their places. The marked one on oxygen is somewhere in the water.
 :::
 
-For those on carbon it is right. For the one on oxygen it is wrong already after a blink. A formula tells you which *kinds* of atoms sit where. It does not say that they are the same ones as yesterday. A football team keeps its name and its eleven places when a player is replaced. The OH is a place in this sense. The idea feels natural because we draw molecules with fixed lines, and because for the frame of carbon atoms it is nearly always true.
+For those on carbon it is right. For the one on oxygen it is wrong already after a blink (@sec:exh-swap). A formula tells you which *kinds* of atoms sit where. It does not say that they are the same ones as yesterday. A football team keeps its name and its eleven places when a player is replaced. The OH is a place in this sense. The idea feels natural because we draw molecules with fixed lines, and because for the frame of carbon atoms it is nearly always true.
 :::

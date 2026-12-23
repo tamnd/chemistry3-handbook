@@ -16,7 +16,7 @@ Why does this hydrogen wander so far, when the $\ce{OCH3}$ stands still? There a
 
 ## The place is a mean {#sec:exh-mean-place}
 
-The first reason is the **hydrogen bond**. You know from volume P1 that a hydrogen on oxygen holds on to a lone pair of another molecule. The neighbour's pair pushes the electrons of the O-H bond back. The proton stands in a thinner cloud, and Chapter 7 told you what follows: it moves to the left, by several ppm.
+The first reason is the [[hydrogen-bond]]. You know from volume P1 that a hydrogen on oxygen holds on to a lone pair of another molecule. The neighbour's pair pushes the electrons of the O-H bond back. The proton stands in a thinner cloud, and Chapter 7 told you what follows: it moves to the left, by several ppm.
 
 The second reason is speed. A molecule of an alcohol holds on to a neighbour for a short moment only. Then it lets go, and holds on to another one. This happens many million times in a second. The instrument needs a good part of a second to listen to one signal. So it cannot see the free OH and the bound OH apart. It hears the mean of both:
 
