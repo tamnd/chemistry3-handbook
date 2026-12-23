@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: reach
-    label: {en: "Show all oxygen atoms up to this distance, in Å", vi: "Hiện mọi nguyên tử oxy trong khoảng cách này, tính bằng Å"}
+    label: {en: "Show all oxygen atoms up to this distance, in Å", vi: "Hiện mọi nguyên tử oxygen trong khoảng cách này, tính bằng Å"}
     min: 2.5
     max: 5.5
     step: 0.05
@@ -22,7 +22,7 @@ inputs:
     start: 15
 readout:
   - key: count
-    label: {en: "Oxygen atoms up to this distance", vi: "Số nguyên tử oxy trong khoảng cách này"}
+    label: {en: "Oxygen atoms up to this distance", vi: "Số nguyên tử oxygen trong khoảng cách này"}
     unit: ""
     digits: 0
   - key: last
@@ -32,13 +32,13 @@ readout:
 say:
   none:
     en: "No other oxygen atom is so near."
-    vi: "Không có nguyên tử oxy nào khác ở gần đến thế."
+    vi: "Không có nguyên tử oxygen nào khác ở gần đến thế."
   four:
     en: "Four neighbours. Between 2.77 and 4.50 Å no new one comes."
-    vi: "Bốn nguyên tử lân cận. Từ 2,77 đến 4,50 Å không có thêm nguyên tử nào."
+    vi: "Bốn nguyên tử kề bên. Từ 2,77 đến 4,50 Å không có thêm nguyên tử nào."
   more:
     en: "The neighbours of the neighbours. A line joins two oxygen atoms at 2.76 Å."
-    vi: "Các lân cận của lân cận. Mỗi đoạn thẳng nối hai nguyên tử oxy cách nhau 2,76 Å."
+    vi: "Những nguyên tử kề bên của các nguyên tử kề bên. Mỗi đoạn thẳng nối hai nguyên tử oxygen cách nhau 2,76 Å."
 checks:
   - in: {reach: 2.5, turn: 0, tilt: 0}
     out: {count: 0, last: 0, say: none}
