@@ -190,10 +190,10 @@
   prerequisites: [atom]
 - id: proton-number
   term:
-    en: atomic number
+    en: proton number
     vi: số hiệu nguyên tử
   forms:
-    en: [atomic numbers]
+    en: [proton numbers, atomic number, atomic numbers]
   home: S13/03-the-number-that-names/01-count-the-plus
   prerequisites: [atomic-nucleus]
 - id: electron-shell

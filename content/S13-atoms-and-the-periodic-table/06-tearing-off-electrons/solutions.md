@@ -137,7 +137,7 @@ About 18 million J. This brings about 55 litres of water from 20 to 100 °C: man
 :::
 
 ::: hint exr:tea-one-gram
-All eleven electrons of one atom cost 4420 eV, as @ex:tea-share-of-the-bill found. Turn this into joules and multiply by the number of atoms. A kettle of 2000 W uses 2000 J each second. To warm one litre of water from 20 to 100 °C takes about 335 000 J. How many litres can you bring to the boil?
+All eleven electrons of one atom cost 4420 eV, as @ex:tea-share-of-the-bill found. Turn this into joules and multiply by the number of atoms. A kettle of 2000 W uses 2000 J each second. To warm one litre of water from 20 to 100 °C takes about 335,000 J. How many litres can you bring to the boil?
 :::
 
 ::: answer exr:tea-144

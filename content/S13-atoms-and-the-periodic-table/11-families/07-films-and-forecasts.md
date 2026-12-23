@@ -69,4 +69,4 @@ For each row of the table one member is hidden. Its value stands farther down on
 
 The second way always gets the direction right, and it is off each time. Is your hand better? It can be, because an eye may see that the steps change. The density is the hard one. Potassium broke the row, so the last step was too large, from a value that lay too low.
 
-Mendeleev worked like this too, but he used the neighbours on both sides as well (Chapter 9). Two directions are better than one.
+Mendeleev worked like this too, but he used the neighbours on both sides as well (@sec:men-your-forecast). Two directions are better than one.

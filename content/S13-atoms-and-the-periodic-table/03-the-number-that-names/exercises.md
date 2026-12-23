@@ -23,7 +23,7 @@ Draw three particles with ten electrons each: one with the charge −1, one with
 :::
 
 ::: exercise exr:zed-uranium {level=1 kind=computation}
-Uranium in nature is mostly made of two isotopes, uranium-235 and uranium-238. The atomic number of uranium is 92.
+Uranium in nature is mostly made of two isotopes, uranium-235 and uranium-238. The proton number of uranium is 92.
 
 (a) How many neutrons does each of them have?
 
