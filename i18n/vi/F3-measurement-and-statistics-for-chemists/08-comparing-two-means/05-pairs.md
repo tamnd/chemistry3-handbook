@@ -27,7 +27,7 @@ Giả sử có người đưa cho bạn hai hàng số trên hai tờ giấy, kh
 4. @eq:two-welch cho $\nu = 17{,}8$, và máy tính tìm được $P = 0{,}08$.
 5. Khoảng ở mức 95 phần trăm đi từ $-0{,}2$ đến 3,4 h.
 
-Số không nằm trong khoảng. Với độ phân tán lớn như thế, 1,6 giờ có thể là may rủi.
+Số 0 nằm trong khoảng. Với độ phân tán lớn như thế, 1,6 giờ có thể là may rủi.
 :::
 
 Đó là câu hỏi ở phần "Dự đoán". Nếu bạn đã trả lời "có thể là may rủi" thì bạn đúng, với hai tờ giấy ấy. Nhưng chúng không phải là tất cả những gì ta biết.
@@ -61,7 +61,7 @@ Thuốc 2 cho những bệnh nhân này ngủ nhiều hơn, vào khoảng từ 0
 Student chỉ dùng một phía của đường cong. Ông tìm được tỉ lệ khoảng 666 chọi một rằng thuốc 2 tốt hơn. Giá trị $P$ của chúng tôi cho 700 chọi một ở phía ấy, và phần còn lại là do bảng của ông đã làm tròn. Vậy phép thử đầu tiên thuộc loại này vẫn đứng vững sau hơn một trăm năm, chỉ có tên trên các lọ thuốc là khác.
 
 ::: figure fig:two-sleep-differences {fig=f3-08-sleep-differences width=0.95}
-Cùng một chênh lệch qua hai con đường. Trên: mười hiệu và khoảng của trung bình của chúng. Dưới: khoảng mà hai danh sách cho khi không biết các bệnh nhân. Cả hai khoảng có cùng điểm giữa, và chỉ một khoảng chứa số không. Dữ liệu: [@student1908].
+Cùng một chênh lệch qua hai con đường. Trên: mười hiệu và khoảng của trung bình của chúng. Dưới: khoảng mà hai danh sách cho khi không biết các bệnh nhân. Cả hai khoảng có cùng điểm giữa, và chỉ một khoảng chứa số 0. Dữ liệu: [@student1908].
 :::
 
 ## Một cặp lấy đi điều gì {#sec:two-what-a-pair-takes}

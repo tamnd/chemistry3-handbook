@@ -79,7 +79,7 @@ Hai cái máy có chênh lệch 0,1 mL. Trái: lượng nước trong từng cha
 @fig:two-interval-and-verdict có trường hợp này ở hàng đầu, và bốn trường hợp khác. Trường hợp nào cũng có một lời phán và một khoảng. Lời phán bỏ trường hợp 2 và 3 vào cùng một ngăn, dù trường hợp 2 đã cho thấy chênh lệch là nhỏ, còn trường hợp 3 chẳng cho thấy gì. Khoảng thì tách được hai trường hợp ấy.
 
 ::: figure fig:two-interval-and-verdict {fig=f3-08-interval-and-verdict width=1}
-Năm lần so sánh hai máy rót (các con số là tưởng tượng). Các thanh là khoảng ở mức 95 phần trăm. Trong vùng xám, đến 1 mL về mỗi phía, một chênh lệch không đáng kể với ai. Lời phán ở bên phải chỉ biết số không có nằm trong khoảng hay không.
+Năm lần so sánh hai máy rót (các con số là tưởng tượng). Các thanh là khoảng ở mức 95 phần trăm. Trong vùng xám, đến 1 mL về mỗi phía, một chênh lệch không đáng kể với ai. Lời phán ở bên phải chỉ biết số 0 có nằm trong khoảng hay không.
 :::
 
 ## Nên viết gì {#sec:two-what-to-write}

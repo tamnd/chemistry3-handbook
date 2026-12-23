@@ -55,7 +55,7 @@ Lấy hai nhóm có cùng số lượng số đọc từ cùng một hình chuô
 | vô tận | 1,64 | 1,96 | 2,33 | 2,58 | 3,09 |
 :::
 
-Chương trình của chúng tôi đã tính bảng này, và nó khớp với bảng trong sổ tay của NIST, viện tiêu chuẩn của Hoa Kì [@nistttable]. Cũng vậy, giá trị $P$ cho $t = 3{,}250$ và chín bậc tự do là 0,010 ở đó và ở đây. Sổ tay cho khả năng ở một phía của đường cong, nên ở đó hãy tìm một nửa giá trị $P$ của bạn.
+Chương trình của chúng tôi đã tính bảng này, và nó khớp với bảng trong sổ tay của NIST, viện tiêu chuẩn của Hoa Kỳ [@nistttable]. Cũng vậy, giá trị $P$ cho $t = 3{,}250$ và chín bậc tự do là 0,010 ở đó và ở đây. Sổ tay cho khả năng ở một phía của đường cong, nên ở đó hãy tìm một nửa giá trị $P$ của bạn.
 
 Để dùng bảng, hãy đến hàng có $\nu$ của bạn và tìm hai số nằm hai bên giá trị $t$ của bạn. Đầu các cột của chúng là các giới hạn cho $P$. Nếu bạn có $t = 2{,}7$ và $\nu = 8$ thì $P$ nằm giữa 0,05 và 0,02. Phần lớn trường hợp như thế là đủ. Một bảng tính cho chính con số ấy: hàm `T.DIST.2T` với 2,7 và 8 trả lời 0,027.
 

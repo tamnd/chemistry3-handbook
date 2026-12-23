@@ -33,7 +33,7 @@ reviewed_by: ""
 1. Các trung bình là 5,140 và 5,230 g/L, nên chênh lệch là 0,090 g/L. Cả hai nhóm có $s = 0{,}0316$, nên $u = \sqrt{0{,}0316^2/4 + 0{,}0316^2/4} = 0{,}022$ g/L và $t = 4{,}0$. Trong hàng cho 6, số này nằm giữa 3,71 và 5,21, và $P$ nằm giữa 0,01 và 0,002.
 2. $0{,}090 \pm 2{,}45 \cdot 0{,}022$, tức từ 0,035 đến 0,145 g/L ở mức 95 phần trăm.
 3. Gần bằng 8. Mọi điều chưa chắc đến từ chín số đọc, và chúng có tám khoảng cách tự do.
-4. Nhỏ hơn. Số không nằm ngoài khoảng, nên $t$ lớn hơn giới hạn cho 0,05.
+4. Nhỏ hơn. Số 0 nằm ngoài khoảng, nên $t$ lớn hơn giới hạn cho 0,05.
 :::
 
 ::: answer chk:pairs
@@ -45,7 +45,7 @@ reviewed_by: ""
 
 ::: answer chk:what-the-chance-does-not-say
 1. Nếu không có khác biệt nào, một chênh lệch lớn ít nhất bằng chênh lệch này sẽ xuất hiện trong 2 trên 100 thí nghiệm. Một lần lặp thành công thường xuyên đến đâu thì phụ thuộc vào chênh lệch thật và số lượng số đọc, và $P$ không biết những điều đó.
-2. Rằng phép thử không quyết định được. Khoảng chứa số không, và nó cũng chứa 5 mg/L. Vậy cái lọc có thể chẳng làm gì, hoặc có thể là một thành công lớn. Hãy báo cáo chênh lệch kèm theo khoảng của nó, và lấy thêm số đọc.
+2. Rằng phép thử không quyết định được. Khoảng chứa số 0, và nó cũng chứa 5 mg/L. Vậy cái lọc có thể chẳng làm gì, hoặc có thể là một thành công lớn. Hãy báo cáo chênh lệch kèm theo khoảng của nó, và lấy thêm số đọc.
 3. $14 \cdot 0{,}80 = 11{,}2$ lần trúng thật và $6 \cdot 0{,}05 = 0{,}3$ lần giả. Khoảng 11 hoặc 12 lần trúng, và nhiều khả năng nhất là không có lần nào giả.
 4. $0{,}05/10 = 0{,}005$ cho mỗi kim loại. $P$ bằng 0,03 ở trên mức ấy.
 :::
@@ -72,7 +72,7 @@ Câu thứ nhất là (b), câu thứ hai (c), câu thứ ba (d) và câu thứ 
 :::
 
 ::: solution exr:two-read-ranges
-$P$ dưới 0,05 khi số không nằm ngoài khoảng. $P$ chỉ cho biết có thế, và nó xếp (b) với (c), (a) với (d). Với các câu này, bạn còn cần cả vùng xám. Ở (b), cả khoảng nằm bên ngoài vùng ấy, còn ở (c) và (d), cả khoảng nằm bên trong. Ở (a), khoảng đi từ bên này qua hết vùng xám sang bên kia. Chênh lệch nhỏ và chênh lệch lớn mang cả hai dấu đều có thể, nên nghiên cứu này cần thêm mẫu.
+$P$ dưới 0,05 khi số 0 nằm ngoài khoảng. $P$ chỉ cho biết có thế, và nó xếp (b) với (c), (a) với (d). Với các câu này, bạn còn cần cả vùng xám. Ở (b), cả khoảng nằm bên ngoài vùng ấy, còn ở (c) và (d), cả khoảng nằm bên trong. Ở (a), khoảng đi từ bên này qua hết vùng xám sang bên kia. Chênh lệch nhỏ và chênh lệch lớn mang cả hai dấu đều có thể, nên nghiên cứu này cần thêm mẫu.
 :::
 
 ::: answer exr:two-crowds

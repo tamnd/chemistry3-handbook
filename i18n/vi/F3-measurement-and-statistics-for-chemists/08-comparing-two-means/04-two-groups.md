@@ -52,10 +52,10 @@ Mùa hè năm 1892, Rayleigh đã cân năm lần nạp khác với nitơ từ k
 3. @eq:two-welch cho $\nu = 9{,}7$, vậy ta dùng hàng cho 9. Ở đó 2,1 nằm giữa 1,83 và 2,26, và $P$ nằm giữa 0,10 và 0,05. Máy tính cho 0,06.
 4. Khoảng là $-0{,}139 \pm 2{,}26 \cdot 0{,}065$, tức từ $-0{,}29$ đến $+0{,}01$ mg.
 
-Số không nằm trong khoảng, gần một đầu của nó. Các lần cân của hai năm có thể khớp nhau, hoặc có thể khác nhau đến 0,3 mg. Nếu khác nhau thì phép thử không nói được vì sao. Năm 1892, đồng nóng lấy oxygen ra khỏi không khí, còn sau đó là sắt nóng hoặc một hợp chất của sắt. Vậy công việc cũng đã đổi. Dù là gì đi nữa, nó nhỏ so với 10,6 mg mà ta muốn giải thích.
+Số 0 nằm trong khoảng, gần một đầu của nó. Các lần cân của hai năm có thể khớp nhau, hoặc có thể khác nhau đến 0,3 mg. Nếu khác nhau thì phép thử không nói được vì sao. Năm 1892, đồng nóng lấy oxygen ra khỏi không khí, còn sau đó là sắt nóng hoặc một hợp chất của sắt. Vậy công việc cũng đã đổi. Dù là gì đi nữa, nó nhỏ so với 10,6 mg mà ta muốn giải thích.
 :::
 
-@fig:two-two-ranges đặt cả hai khoảng lên cùng một trục. Hãy so bước 3 với bước 4. $P$ lớn hơn 0,05, và số không nằm trong khoảng. Đó không phải là tình cờ, vì cả hai dùng cùng $u$ và cùng $t_{95}$. Khoảng cho bạn biết mọi điều phép thử cho biết, và nó còn cho biết chênh lệch có thể lớn đến đâu.
+@fig:two-two-ranges đặt cả hai khoảng lên cùng một trục. Hãy so bước 3 với bước 4. $P$ lớn hơn 0,05, và số 0 nằm trong khoảng. Đó không phải là tình cờ, vì cả hai dùng cùng $u$ và cùng $t_{95}$. Khoảng cho bạn biết mọi điều phép thử cho biết, và nó còn cho biết chênh lệch có thể lớn đến đâu.
 
 ::: figure fig:two-two-ranges {fig=f3-08-two-ranges width=0.95}
 Hai chênh lệch với khoảng của chúng ở mức 95 phần trăm. Trên: không khí so với hợp chất. Dưới: không khí của mùa đông 1893 so với không khí của mùa hè 1892. Thanh ở dưới không dài hơn chấm của nó bao nhiêu. Dữ liệu: [@rayleigh1894].
