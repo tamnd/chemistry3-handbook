@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-07-can-you-bottle-it from figs/O1/o1-07-can-you-bottle-it.py, function three; fig:hil-can-you-bottle-it -->
-<metadata id="m3-figure">{"name": "o1-07-can-you-bottle-it", "source": "figs/O1/o1-07-can-you-bottle-it.py", "function": "three", "labels": ["fig:hil-can-you-bottle-it"], "sha256": "99169236f563105439290bb740844fecff957501f6a0a82dc654e788b68172d2", "kind": "drawing", "sidecar": "fe5ddfda1900ddd227d0e6a2a7b8829ffface1c616126dfa3defc73327a3681f", "alt": "Three columns. A pass is never seen for itself, its height comes from the rate, and it cannot be bottled. A shallow valley lives some picoseconds and is seen by a flash of light, and it cannot be bottled. A deep valley gives a crystal with measured lengths and angles, and it can be bottled."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-can-you-bottle-it", "source": "figs/O1/o1-07-can-you-bottle-it.py", "function": "three", "labels": ["fig:hil-can-you-bottle-it"], "sha256": "99169236f563105439290bb740844fecff957501f6a0a82dc654e788b68172d2", "kind": "drawing", "sidecar": "1053879515eb73238120207ccad9f24466b0d2525e139c716918eeed39a8daa0", "alt": "Three columns. A pass is never seen for itself, its height comes from the rate, and it cannot be bottled. A shallow valley lives some picoseconds and is seen by a flash of light, and it cannot be bottled. A deep valley gives a crystal with measured lengths and angles, and it can be bottled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -326,20 +326,22 @@
 <use xlink:href="#glyph-0-4" x="218.472" y="19.843"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="160.732" y="107.828"/>
-<use xlink:href="#glyph-0-27" x="165.185" y="107.828"/>
-<use xlink:href="#glyph-0-13" x="169.28" y="107.828"/>
+<use xlink:href="#glyph-0-26" x="159.612" y="107.828"/>
+<use xlink:href="#glyph-0-27" x="164.065" y="107.828"/>
+<use xlink:href="#glyph-0-13" x="168.16" y="107.828"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-34" x="173.948" y="107.828"/>
-<use xlink:href="#glyph-0-13" x="178.599" y="107.828"/>
-<use xlink:href="#glyph-0-9" x="181.027" y="107.828"/>
-<use xlink:href="#glyph-0-31" x="184.862" y="107.828"/>
-<use xlink:href="#glyph-0-4" x="189.378" y="107.828"/>
-<use xlink:href="#glyph-0-13" x="193.858" y="107.828"/>
-<use xlink:href="#glyph-0-35" x="196.286" y="107.828"/>
-<use xlink:href="#glyph-0-16" x="200.381" y="107.828"/>
-<use xlink:href="#glyph-0-36" x="204.996" y="107.828"/>
+<use xlink:href="#glyph-0-34" x="172.828" y="107.828"/>
+<use xlink:href="#glyph-0-13" x="177.479" y="107.828"/>
+<use xlink:href="#glyph-0-9" x="179.907" y="107.828"/>
+<use xlink:href="#glyph-0-8" x="183.742" y="107.828"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-4" x="190.498" y="107.828"/>
+<use xlink:href="#glyph-0-13" x="194.978" y="107.828"/>
+<use xlink:href="#glyph-0-35" x="197.406" y="107.828"/>
+<use xlink:href="#glyph-0-16" x="201.501" y="107.828"/>
+<use xlink:href="#glyph-0-36" x="206.116" y="107.828"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="157.936" y="119.443"/>
