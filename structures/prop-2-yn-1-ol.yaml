@@ -1,0 +1,12 @@
+id: prop-2-yn-1-ol
+name: "prop-2-yn-1-ol"
+formula: C3H4O
+charge: 0
+smiles: "C#CCO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.381, -0.17]
+    - [0.42, 0.105]
+    - [-0.541, 0.38]
+    - [-1.26, -0.315]

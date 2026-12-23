@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-04-error-map from figs/A1/a1-04-error-map.py, function field; fig:spc-error-map -->
-<metadata id="m3-figure">{"name": "a1-04-error-map", "source": "figs/A1/a1-04-error-map.py", "function": "field", "labels": ["fig:spc-error-map"], "sha256": "63f8cd94e83752c23a64b83e3b40365bc6f6ca98b2408b6c0f8450a22c0a593c", "kind": "graph", "alt": "A map with the concentration from 1 to 10^-9 mol/L to the right and the pKa from 0 to 14 up. A green triangle at the left has its corners at pKa 1.3 and 13.4 and its tip near 10^-6 mol/L and pKa 7.4. Four dots for ethanoic acid lie in a row at 4.76: two inside, two outside to the right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-error-map", "source": "figs/A1/a1-04-error-map.py", "function": "field", "labels": ["fig:spc-error-map"], "sha256": "dd04c19990137e983e718638acd08dfc384605c1670f446dea10a5a0e1445442", "kind": "graph", "alt": "A map with the concentration from 1 to 10^-9 mol/L to the right and the pKa from 0 to 14 up. A green triangle at the left has its corners at pKa 1.3 and 13.4 and its tip near 10^-6 mol/L and pKa 7.4. Four dots for ethanoic acid lie in a row at 4.76: two inside, two outside to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

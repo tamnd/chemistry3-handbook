@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-04-short-formula-fails from figs/A1/a1-04-short-formula-fails.py, function fails; fig:spc-short-fails -->
-<metadata id="m3-figure">{"name": "a1-04-short-formula-fails", "source": "figs/A1/a1-04-short-formula-fails.py", "function": "fails", "labels": ["fig:spc-short-fails"], "sha256": "c1321a1b3ff873413f1b90c257dee8aeebe1590440f8bb6e6627c17d4f00f33d", "kind": "graph", "alt": "The pH from 2 to 8 against the concentration, which falls from 1 to 10^-10 mol/L to the right. The curve of the whole line climbs from 2.4 and bends to a level line at 7. The dashed straight line of the short formula leaves it near 10^-4 and goes on through 7 to 7.4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-short-formula-fails", "source": "figs/A1/a1-04-short-formula-fails.py", "function": "fails", "labels": ["fig:spc-short-fails"], "sha256": "ca7b7a300997bbaeb1588715880f1db68ad2f015ed87c4bc7f6e3d425cf5a575", "kind": "graph", "alt": "The pH from 2 to 8 against the concentration, which falls from 1 to 10^-10 mol/L to the right. The curve of the whole line climbs from 2.4 and bends to a level line at 7. The dashed straight line of the short formula leaves it near 10^-4 and goes on through 7 to 7.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

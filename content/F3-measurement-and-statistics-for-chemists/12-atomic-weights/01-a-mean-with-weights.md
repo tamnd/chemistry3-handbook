@@ -55,7 +55,7 @@ Silver has two isotopes, with 106.90509 and 108.90476 u, and its atomic weight i
 *Look first.* Halfway between the masses is 107.905. The atomic weight is a little below, so the light kind has a small majority.
 
 *Solve.* With @eq:awt-share and @eq:awt-share-uncertainty
-$$ x_2 = \frac{107.8682 - 106.90509}{108.90476 - 106.90509} = 0.4816, \qquad u(x_2) = \frac{0.0002}{2.000} = 0.0001. $$
+$$ x_2 = \frac{\qty{107.8682}{} - \qty{106.90509}{}}{\qty{108.90476}{} - \qty{106.90509}{}} = \qty{0.4816}{}, \qquad u(x_2) = \frac{\qty{0.0002}{}}{\qty{2.000}{}} = \qty{0.0001}{}. $$
 
 *Look back.* Of 10,000 silver atoms 4816 are heavy, give or take one. The table lists 0.4816 as well.
 :::
@@ -79,7 +79,7 @@ Hydrogen from the standard water. Each small square is one atom, and there are 6
 :::
 
 Put this on the seesaw. If the arm to the heavy atom is 1 m long, the arm to the light ones is 0.16 mm. The balance point lies almost on top of the light mass:
-$$ A_\mathrm{r} = 1.0078250 + 0.00015574\times 1.0062768 = 1.0079817. $$
+$$ A_\mathrm{r} = \qty{1.0078250}{} + \qty{0.00015574}{}\times \qty{1.0062768}{} = \qty{1.0079817}{}. $$
 So the light atoms make the digits 1.0078, and the few heavy ones decide what comes after. If their number changes by a few in a million, the last digits change, and no others.
 
 That is the whole difference between the two glasses. In a million hydrogen atoms from the juice 158.3 are heavy, and from the tap 153.1, each with an uncertainty of 0.3. @fig:awt-three-views-two-hydrogens puts the glass, the atoms and the number side by side.

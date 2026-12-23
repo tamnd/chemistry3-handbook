@@ -159,5 +159,5 @@ Ba vạch cùng mang số 500 trên một cái ca. Chỉ vạch cho mililít h�
 ## Thay đổi một điều
 
 - Dùng bút chì và băng giấy kẻ một vạch mới trên ca, ở chỗ mà nước đứng khi cân của bạn hiện 500,0 g nước. Bây giờ bạn đã lấy gì ra khỏi bảng thành phần, và đã đưa gì vào?
-- Trước hết hãy cân mười đồng xu hoặc một gói hàng đầy có khối lượng đã biết, rồi dùng hệ số như ở @sec:bud-ten-coins. Hãy nói trước tổng mới. Trẻ nhỏ có thể bị nghẹn vì đồng xu, nên trong phòng không có trẻ dưới sáu tuổi, và không ai cho đồng xu vào miệng. Đếm số đồng xu trước và sau.
+- Trước hết hãy cân mười đồng xu hoặc một gói hàng đầy có khối lượng đã biết, rồi dùng hệ số như ở @sec:bud-ten-coins. Hãy nói trước tổng mới. Trẻ nhỏ có thể bị hóc vì đồng xu, nên trong phòng không có trẻ dưới sáu tuổi, và không ai cho đồng xu vào miệng. Đếm số đồng xu trước và sau.
 - Đổ đến vạch với mắt đặt cao hơn 10 cm, năm lần. Đây là một thay đổi của độ phân tán hay của trung bình?
