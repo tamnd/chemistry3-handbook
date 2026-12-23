@@ -34,7 +34,7 @@ Water runs out of a small hole in a plastic bottle, and a phone films the level 
 
 **Before the lab.** The adult makes one hole, about 3 cm above the foot, where the side is straight. Then the adult dries the place and puts a piece of tape over the hole. Put a long strip of tape on the side of the bottle, a quarter of the way round from the hole, from bottom to top. Mark the height of the hole with 0, and then every centimetre up to 16. If your bottle has no straight side up to 16 cm, take the height that you have, and use a start, its half and its quarter. @fig:fad-lab-bottle-setting shows the marks.
 
-::: figure fig:fad-lab-bottle-setting {fig=p4-02-lab-bottle-setting width=0.9}
+::: figure fig:fad-lab-bottle-setting {fig=p4-02-lab-bottle-setting width=1}
 The bottle in the basin. The marks count from the hole and not from the foot. The camera is at the height of the marks in the middle. It is drawn at one end here, but in the lab it stands in front of the long side of the basin and looks at the marks.
 :::
 

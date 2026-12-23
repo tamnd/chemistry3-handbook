@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p4-02-order-dial from figs/P4/p4-02-order-dial.py, function dial; fig:fad-order-dial -->
-<metadata id="m3-figure">{"name": "p4-02-order-dial", "source": "figs/P4/p4-02-order-dial.py", "function": "dial", "labels": ["fig:fad-order-dial"], "sha256": "c42f714484545ab077012b608ac1af4b52699d9b975c3cb58c2157f21e3b9bbe", "kind": "graph", "alt": "A curve of order three halves that starts at 100 and is at 50 after one half-life and at 30 after two. In grey lie the curves of the orders 0, 1 and 3. All meet at 50 after one half-life. On the right a scale from 0 to 3 has its pointer at 1.5, and below it stands that the second half-life is 1.41 times the first."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-order-dial", "source": "figs/P4/p4-02-order-dial.py", "function": "dial", "labels": ["fig:fad-order-dial"], "sha256": "b74d9b7766cbe30e9361ed407b7596bc6f2d384eec8c92bf4dfe02f0f050d916", "kind": "graph", "alt": "A curve of order three halves that starts at 100 and is at 50 after one half-life and at 30 after two. In grey lie the curves of the orders 0, 1 and 3. All meet at 50 after one half-life. On the right a scale from 0 to 3 has its pointer at 1.5, and below it stands that the second half-life is 1.41 times the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

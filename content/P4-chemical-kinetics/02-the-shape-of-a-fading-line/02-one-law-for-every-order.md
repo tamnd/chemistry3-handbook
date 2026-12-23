@@ -104,7 +104,7 @@ The second half-life is the time from 50 to 25 percent, and not the time from th
 
 A rate has the unit mol/(L s), whatever its law. So $k = r/c^n$ must carry the rest, and the rest is $(\mathrm{mol/L})^{1-n}/\mathrm{s}$. For order one no mole is left in it, only 1/s. For order two it is L/(mol s). When you find a constant in a table with $\mathrm{L^{1/2}\,mol^{-1/2}\,s^{-1}}$, you know the order without a look at the law: $1 - n = -\tfrac{1}{2}$, so $n = \tfrac{3}{2}$.
 
-::: figure fig:fad-unit-of-k {fig=p4-02-unit-of-k width=0.9}
+::: figure fig:fad-unit-of-k {fig=p4-02-unit-of-k width=1}
 The unit of $k$ for five orders. Each half step in the order takes a root of a concentration out of the unit.
 :::
 

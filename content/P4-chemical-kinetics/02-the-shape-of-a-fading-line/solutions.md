@@ -207,7 +207,7 @@ The line is $k' = 0.063 + 5.25\,[\ce{OH-}]_0$, and the power is $1.91\,[\ce{OH-}
 
 Five readings need at least 2.5 minutes, so the two strong solutions are out. (@fig:fad-answer-next-runs.) Of the weak ones, 0.002 and 0.004 have the widest gap, and with runs good to 2 percent both can decide. If you get 0.073 and 0.084, the line with its foot is right in this range. If you get 0.040 and 0.062, the power is. If you get something between, for example 0.055 and 0.072, then both are wrong, and this is the reason for *two* runs. One run would only have picked the better of two wrong laws.
 
-::: figure fig:fad-answer-next-runs {fig=p4-02-answer-next-runs width=0.9}
+::: figure fig:fad-answer-next-runs {fig=p4-02-answer-next-runs width=1}
 For @exr:fad-next-cold-run. The two measured runs at 6 °C, the line and the power. The grey region is too fast for five readings.
 :::
 :::

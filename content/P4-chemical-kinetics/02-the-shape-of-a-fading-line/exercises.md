@@ -15,7 +15,7 @@ Three substances fade. Here are their first two half-lives. What is the order of
 :::
 
 ::: exercise exr:fad-read-the-unit {level=1 kind=derivation}
-A table has these four constants, and somebody forgot the rate laws: $\qty{3.1e-4}{1/s}$; 0.52 L/(mol s); 0.20 $\mathrm{L^{1/2}\,mol^{-1/2}\,s^{-1}}$; $\qty{4.0e-6}{mol/(L s)}$. Give the order of each. Then show, from the units alone, that $k\,c_0^{n-1}\,t_{1/2}$ has no unit for any $n$.
+A table has these four constants, and somebody forgot the rate laws: $\qty{3.1e-4}{1/s}$; 0.52 L/(mol s); 0.20 $\mathrm{L^{1/2}\,mol^{-1/2}\,s^{-1}}$; $\qty{4.0e-6}{mol/(L s)}$. Give the order of each. Then show, from the units only, that $k\,c_0^{n-1}\,t_{1/2}$ has no unit for any $n$.
 :::
 
 ::: exercise exr:fad-down-to-one-percent {level=1 kind=computation}

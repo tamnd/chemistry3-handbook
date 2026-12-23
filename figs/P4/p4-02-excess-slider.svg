@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p4-02-excess-slider from figs/P4/p4-02-excess-slider.py, function slider; fig:fad-excess-slider -->
-<metadata id="m3-figure">{"name": "p4-02-excess-slider", "source": "figs/P4/p4-02-excess-slider.py", "function": "slider", "labels": ["fig:fad-excess-slider"], "sha256": "87755d2c2fff5100379c7b95ba9a24f76bb885efbdb3f3263f6538670c31c826", "kind": "graph", "alt": "A thick curve of A falls from 1 with five times as much B, and a thin true order one lies a little below it. On the right a bar for B is filled to 80 percent, and words say that the constant is 10 percent too small."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-excess-slider", "source": "figs/P4/p4-02-excess-slider.py", "function": "slider", "labels": ["fig:fad-excess-slider"], "sha256": "a003ed43d664d159bb4907aa032063a7ab4ac689c86ec92a5470d5949009da5e", "kind": "graph", "alt": "A thick curve of A falls from 1 with five times as much B, and a thin true order one lies a little below it. On the right a bar for B is filled to 80 percent, and words say that the constant is 10 percent too small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

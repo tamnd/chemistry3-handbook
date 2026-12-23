@@ -66,7 +66,7 @@ Now look at the last row and think of @sec:fad-half-lives. With 1.5 times as muc
 A smooth curve gives a smooth order between one and two for each mixture that is neither equal nor in excess. Before you believe a broken order, write down how much of each partner you put in. If it was "about the same", do the run again with an excess, or with exactly equal amounts.
 :::
 
-::: figure fig:fad-log-of-a-ratio {fig=p4-02-log-of-a-ratio width=0.9}
+::: figure fig:fad-log-of-a-ratio {fig=p4-02-log-of-a-ratio width=1}
 One run with 1.5 times as much B, tested in three ways. The logarithm of A gets flatter and one over A gets steeper, so neither follows its dashed line. The logarithm of B over A does. Computed.
 :::
 
