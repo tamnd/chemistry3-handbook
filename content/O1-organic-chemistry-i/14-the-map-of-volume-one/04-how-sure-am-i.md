@@ -47,7 +47,7 @@ Compare two people. One says: "The product is the inner alkene." The other says:
 
 These are two questions, and they have two answers. In the cold the products cannot go back, and the lower pass decides: 71 % of 3-bromobut-1-ene and 29 % of 1-bromobut-2-ene. In the warm they can go back, and the lower valley decides: 15 % and 85 %.
 
-So you say: "I expect both. In the cold mostly 3-bromobut-1-ene, because the pass to it is lower. In the warm mostly 1-bromobut-2-ene, because it lies lower. I would test it with the mixture from the cold. I would warm it with the acid still in it and look at the shares again." If the shares move from the first pair to the second, the reaction can run back, and your story has lived through a test that could have killed it.
+So you say: "I expect both. In the cold mostly 3-bromobut-1-ene, because the pass to it is lower. In the warm mostly 1-bromobut-2-ene, because it lies lower. I would test it with the mixture from the cold. I would warm it with the acid still in it and look at the shares again." If the shares move from the first pair to the second, the reaction can run back. Then your story has lived through a test that could have killed it.
 
 *Check.* $71 + 29 = 100$ and $15 + 85 = 100$. Without the word "cold" or "warm" the question has no answer.
 :::
