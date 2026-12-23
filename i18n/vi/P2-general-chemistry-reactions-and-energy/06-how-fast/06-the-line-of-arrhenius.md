@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng Arrhenius
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/06-the-line-of-arrhenius.md
-source_hash: 6fa74b83
+source_hash: 42ec1a90
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -73,9 +73,9 @@ Một đường thẳng qua sáu điểm không nói được nhiều nếu ta c
 ::: example ex:fas-blind-prediction (Điểm bị che)
 Đường thẳng qua năm điểm ấm có $E_\mathrm{a} = 103{,}59$ kJ/mol và $\ln A = 31{,}51$, với $A$ tính bằng 1/s. Ở 0 °C, tức là \qty{273.15}{K},
 $$ \frac{E_\mathrm{a}}{R\,T} = \frac{\qty{103590}{J/mol}}{\const[4]{R} \times \qty{273.15}{K}} = \qty{45.61}{}, $$
-nên $\ln k = 31{,}51 - 45{,}61 = -14{,}10$ và $k = \qty{7.5e-7}{1/s}$. Các điểm phân tán quanh đường thẳng của chúng, và điều này làm dự đoán có độ không chắc chắn 8 phần trăm.
+nên $\ln k = 31{,}51 - 45{,}61 = -14{,}10$ và $k = \qty{7.5e-7}{1/s}$. Các điểm phân tán quanh đường thẳng của chúng, và điều này làm dự đoán có độ không đảm bảo 8 phần trăm.
 
-Bây giờ bỏ tay ra. Giá trị đo được là \qty{7.9e-7}{1/s}. Nó cao hơn 5 phần trăm, nằm trong độ không chắc chắn.
+Bây giờ bỏ tay ra. Giá trị đo được là \qty{7.9e-7}{1/s}. Nó cao hơn 5 phần trăm, nằm trong độ không đảm bảo.
 :::
 
 Điểm đo gần nhất cách đó 25 độ, và trên quãng ấy hằng số giảm 43 lần. @fig:fas-blind-prediction cho thấy cả hai giá trị. Một lần đo cần nhiều ngày trong nước đá, còn đường thẳng chỉ cần một phút.

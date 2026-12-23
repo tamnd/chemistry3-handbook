@@ -106,7 +106,7 @@ Với $\ce{2NO2 + F2 -> 2NO2F}$, định luật đo được là $r = k\,[\ce{NO
 :::
 
 ::: exercise exr:fas-iodine-molecules-each-second {level=2 kind=estimation}
-Bạn hoà tan một phần tư viên 500 mg vitamin C vào cốc của mình, và cốc chuyển xanh sau 3 phút. Hãy ước lượng giai đoạn chậm tạo ra bao nhiêu phân tử iodine trong một giây. Vì sao bạn không cần biết thể tích trong cốc? Một người đếm mỗi giây một phân tử. Người ấy cần bao lâu để đếm hết số iodine của một giây?
+Bạn hoà tan một phần tư viên 500 mg vitamin C vào cốc của mình, và cốc chuyển xanh lam sau 3 phút. Hãy ước lượng giai đoạn chậm tạo ra bao nhiêu phân tử iodine trong một giây. Vì sao bạn không cần biết thể tích trong cốc? Một người đếm mỗi giây một phân tử. Người ấy cần bao lâu để đếm hết số iodine của một giây?
 :::
 
 ## Cho một buổi tối dài

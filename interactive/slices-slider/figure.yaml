@@ -1,0 +1,46 @@
+# A1, chapter 10. Equal slices of a coloured liquid stand in a row. Each lets the same share of the light through. The light is
+# multiplied and the absorbance is added. Still picture: figs/A1/a1-10-slices-slider.py.
+inputs:
+  - key: slices
+    label: {en: "Number of slices", vi: "Số lát"}
+    min: 0
+    max: 10
+    step: 1
+    start: 2
+  - key: share
+    label: {en: "One slice lets through, percent", vi: "Mỗi lát cho qua, phần trăm"}
+    min: 30
+    max: 95
+    step: 5
+    start: 80
+readout:
+  - key: light
+    label: {en: "Light that is left", vi: "Ánh sáng còn lại"}
+    unit: "%"
+    digits: 1
+  - key: absorbance
+    label: {en: "Absorbance", vi: "Độ hấp thụ"}
+    unit: ""
+    digits: 3
+say:
+  none:
+    en: "No slice: all the light comes through, and the absorbance is 0. Add one."
+    vi: "Chưa có lát nào: ánh sáng qua hết và độ hấp thụ bằng 0. Hãy thêm một lát."
+  some:
+    en: "One slice more multiplies the light by the same factor and adds the same step to the absorbance."
+    vi: "Thêm một lát thì ánh sáng nhân với cùng một thừa số, còn độ hấp thụ cộng thêm cùng một bậc."
+  little:
+    en: "Less than 1 percent of the light is left. The bars of the light are hard to tell apart now. The stairs are not."
+    vi: "Còn chưa đến 1 phần trăm ánh sáng. Các cột ánh sáng giờ khó phân biệt, còn các bậc thang thì không."
+# By hand: 0.8 x 0.8 = 0.64 and -log 0.64 = 0.194; 0.8^4 = 0.4096; 0.5^10 = 1/1024, which is 0.1 percent, and 10 log 2 = 3.010.
+checks:
+  - in: {slices: 0, share: 80}
+    out: {light: 100, absorbance: 0, say: none}
+  - in: {slices: 2, share: 80}
+    out: {light: 64, absorbance: 0.194, say: some}
+  - in: {slices: 4, share: 80}
+    out: {light: 41, absorbance: 0.388, say: some}
+  - in: {slices: 8, share: 80}
+    out: {light: 16.8, absorbance: 0.775, say: some}
+  - in: {slices: 10, share: 50}
+    out: {light: 0.1, absorbance: 3.01, say: little}

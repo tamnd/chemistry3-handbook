@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này bằng các con số của chương và bằng một chương trình. Chưa ai pha các cốc này. Mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này bằng các con số của chương và bằng một chương trình. Chưa ai pha các cốc này. Mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 

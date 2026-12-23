@@ -89,7 +89,7 @@ Hãy làm phần của bạn trước. Một chương trình đã đi qua đúng
 - **Một lần đo.** Thùng nhận $2{,}88786 \times 15\,682{,}5 = \qty{45288.9}{J}$. Ngọn lửa cho $45\,288{,}9 + 20{,}4 + 28{,}4 - 9{,}2 = \qty{45328.5}{J}$. Chia cho 0,158682 mol thì được 285 656 J/mol ở 30 °C, và 285 818 J/mol ở 25 °C.
 - **Hai loạt.** Loạt I có trung bình 285 756 với $s = 55$ và sai số chuẩn 18. Loạt II có 285 788 với $s = 30$ và 10. (Tất cả tính bằng J/mol.)
 - **Áp suất.** Với phép hiệu chỉnh này $s$ tăng lên, từ 55 lên 66 và từ 30 lên 37. @fig:hea-rossini-runs cho thấy nó kéo các lần đo ra xa nhau thế nào. Một phép hiệu chỉnh tốt phải làm các lần đo khớp nhau hơn. Chính Rossini nhận ra lỗi của mình: vài tháng sau ông viết rằng cách làm ấy không đúng, vì áp suất của ngày hôm đó hầu như không ảnh hưởng gì đến nhiệt này [@rossini1931b]. Ông in các giá trị trung bình mới, và chúng chính là các con số ở trên.
-- **Dây đốt điện.** Sai số của nó là 0,0064 phần trăm ở Loạt I, tức 18 J/mol, và 0,0048 phần trăm ở Loạt II, tức 14 J/mol. Gộp với độ tản mát, Loạt I có sai số chuẩn 26 và Loạt II có 17. Hai loạt chênh nhau 32, và sai số của hiệu ấy là 31. Chúng khớp nhau.
+- **Dây đốt điện.** Sai số của nó là 0,0064 phần trăm ở Loạt I, tức 18 J/mol, và 0,0048 phần trăm ở Loạt II, tức 14 J/mol. Gộp với độ phân tán, Loạt I có sai số chuẩn 26 và Loạt II có 17. Hai loạt chênh nhau 32, và sai số của hiệu ấy là 31. Chúng khớp nhau.
 - **Một con số.** Trung bình tốt nhất là 285 778 với sai số chuẩn 14. Rossini lấy trọng số theo cách riêng và được 285 775. Con số ± 40 của ông bằng khoảng hai lần sai số chuẩn, cộng thêm một ít cho chắc.
 - **Đơn vị jun.** Với 1,0004 bạn được 285 889 (ông in là 285 890). Với 1,000165 bạn được 285 822.
 
@@ -103,9 +103,9 @@ Hãy làm phần của bạn trước. Một chương trình đã đi qua đúng
 Kết quả của năm 1931 theo ba đơn vị, mỗi lần kèm ± 40 J, và giá trị của bảng. Giữa dòng thứ hai và dòng thứ ba không có khí nào được đốt thêm. Chỉ có đơn vị jun thay đổi.
 :::
 
-**Điều mà không phép lặp nào cho thấy.** Mười tám ngọn lửa và 16 lần đo với dây đốt điện, và không lần nào nói được một lời về đơn vị vôn. Tất cả đều dùng chung những vật chuẩn ấy. Thêm một trăm lần đo nữa thì sai số chuẩn sẽ nhỏ đi, còn kết quả vẫn nằm nguyên chỗ cũ. Độ tản mát cho bạn biết về những sai số thay đổi từ lần này sang lần khác. Với những sai số còn lại, bạn phải nghĩ xem mọi lần đo của mình có chung điều gì.
+**Điều mà không phép lặp nào cho thấy.** Mười tám ngọn lửa và 16 lần đo với dây đốt điện, và không lần nào nói được một lời về đơn vị vôn. Tất cả đều dùng chung những vật chuẩn ấy. Thêm một trăm lần đo nữa thì sai số chuẩn sẽ nhỏ đi, còn kết quả vẫn nằm nguyên chỗ cũ. Độ phân tán cho bạn biết về những sai số thay đổi từ lần này sang lần khác. Với những sai số còn lại, bạn phải nghĩ xem mọi lần đo của mình có chung điều gì.
 
-**Điều ta không được nói.** Bảng số liệu không kiểm tra Rossini trọn vẹn. Năm 1939 ông tính lại giá trị ấy từ chính 18 ngọn lửa, và được 285 795 theo jun cũ [@rossini1939]. Khối lượng mol của nước đã là con số mới, và các khí có một phép hiệu chỉnh nhỏ. Theo jun mới, đó là 285 842. Các bảng về sau cũng có những ngọn lửa này trước mắt. Chúng tôi chưa kiểm tra xem họ cho chúng bao nhiêu trọng số.
+**Điều ta chưa thể khẳng định.** Bảng số liệu không kiểm tra Rossini trọn vẹn. Năm 1939 ông tính lại giá trị ấy từ chính 18 ngọn lửa, và được 285 795 theo jun cũ [@rossini1939]. Khối lượng mol của nước đã là con số mới, và các khí có một phép hiệu chỉnh nhỏ. Theo jun mới, đó là 285 842. Các bảng về sau cũng có những ngọn lửa này trước mắt. Chúng tôi chưa kiểm tra xem người lập bảng đã cho chúng bao nhiêu trọng số.
 
 ## Thay đổi một điều
 

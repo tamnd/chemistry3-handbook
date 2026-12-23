@@ -1,7 +1,7 @@
 ---
 title: Entropy và nhiệt
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/03-entropy-and-heat.md
-source_hash: 3784bff7
+source_hash: 6b0c7f53
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một mol nước, tức là một ngụm 18 gam, có bao nhiêu cách sắp x�
 
 ## Một logarit cho phép đếm {#sec:why-log-of-ways}
 
-@sec:why-packets đã để lại một gợi ý. Khi hai vật rắn đứng cạnh nhau, mỗi cách của A đi với mỗi cách của B, và số cách được nhân với nhau: $W = W_\mathrm{A} W_\mathrm{B}$. Logarit biến tích ấy thành tổng, $\ln W = \ln W_\mathrm{A} + \ln W_\mathrm{B}$. Vậy $\ln W$ cư xử như khối lượng hay năng lượng: hai vật cùng nhau có tổng những gì mỗi vật có. Đại lượng này, tính theo đơn vị của nhiệt và nhiệt độ, là **entropy** $S$.
+@sec:why-packets đã để lại một gợi ý. Khi hai vật rắn đứng cạnh nhau, mỗi cách của A đi với mỗi cách của B, và số cách được nhân với nhau: $W = W_\mathrm{A} W_\mathrm{B}$. Logarit biến tích ấy thành tổng, $\ln W = \ln W_\mathrm{A} + \ln W_\mathrm{B}$. Vậy $\ln W$ giống như khối lượng hay năng lượng: hai vật cùng nhau có tổng những gì mỗi vật có. Đại lượng này, tính theo đơn vị của nhiệt và nhiệt độ, là **entropy** $S$.
 
 ::: model mod:why-boltzmann (Entropy đếm số cách)
 Một hệ có $W$ cách sắp xếp, tất cả đều có khả năng như nhau, có entropy
@@ -26,10 +26,10 @@ $$ \Delta S = R \ln 2 = \qty{5.76}{J/(mol K)}. $$
 Số lần tăng là một con số có $1{,}8\times10^{23}$ chữ số. Entropy là một con số viết vừa trên một cái nhãn.
 :::
 
-Con số $2^N$ đếm mọi cách xếp, kể cả những cách mà gần như toàn bộ khí nằm trong một bình. Vậy nó có còn là entropy của một chất khí chiếm đều cả hai bình không? Hãy chỉ đếm cách chia đều. Có $N + 1$ cách chia, từ không có hạt nào trong bình bên trái cho đến cả $N$ hạt, và không cách chia nào có nhiều cách xếp hơn cách chia đều. Vậy riêng cách chia đều đã chiếm ít nhất một phần $N + 1$ của tất cả các cách xếp. Logarit biến phép chia này thành phép trừ, và $\ln W$ chỉ nhỏ đi nhiều nhất là $\ln (N + 1)$. Với một mol, số ấy là 55, còn $\ln 2^N$ là $4{,}2\times10^{23}$. Không phép đo nào nhận ra được sự khác nhau. Cách chia có nhiều cách xếp nhất quyết định entropy, và tất cả các cách chia khác cộng lại cũng không thêm được gì đáng để ý.
+Con số $2^N$ đếm mọi cách sắp xếp, kể cả những cách mà gần như toàn bộ khí nằm trong một bình. Vậy nó có còn là entropy của một chất khí chiếm đều cả hai bình không? Hãy chỉ đếm cách chia đều. Có $N + 1$ cách chia, từ không có hạt nào trong bình bên trái cho đến cả $N$ hạt, và không cách chia nào có nhiều cách sắp xếp hơn cách chia đều. Vậy riêng cách chia đều đã chiếm ít nhất một phần $N + 1$ của tất cả các cách sắp xếp. Logarit biến phép chia này thành phép trừ, và $\ln W$ chỉ nhỏ đi nhiều nhất là $\ln (N + 1)$. Với một mol, số ấy là 55, còn $\ln 2^N$ là $4{,}2\times10^{23}$. Không phép đo nào nhận ra được sự khác nhau. Cách chia có nhiều cách sắp xếp nhất quyết định entropy, và tất cả các cách chia khác cộng lại cũng không thêm được gì đáng để ý.
 
 ::: lean mod:why-boltzmann
-**Máy tính đã kiểm tra điều này.** Lean đã đếm các cách xếp một số chẵn $N$ hạt vào hai nửa bằng nhau. Nó đã kiểm tra rằng không cách chia nào có nhiều cách xếp hơn cách chia đều, và entropy của riêng cách chia đều chỉ kém entropy của tất cả các cách xếp nhiều nhất là $k_\mathrm{B}\ln(N + 1)$. Quy tắc $S = k_\mathrm{B}\ln W$ được đưa vào nguyên như đã có. Chứng minh này không nói rằng quy tắc ấy cho đúng entropy mà ta tìm được bằng nhiệt kế.
+**Máy tính đã kiểm tra điều này.** Lean đã đếm các cách sắp xếp một số chẵn $N$ hạt vào hai nửa bằng nhau. Nó đã kiểm tra rằng không cách chia nào có nhiều cách sắp xếp hơn cách chia đều, và entropy của riêng cách chia đều chỉ kém entropy của tất cả các cách sắp xếp nhiều nhất là $k_\mathrm{B}\ln(N + 1)$. Quy tắc $S = k_\mathrm{B}\ln W$ được đưa vào nguyên như đã có. Chứng minh này không nói rằng quy tắc ấy cho đúng entropy mà ta tìm được bằng nhiệt kế.
 :::
 
 Ở @sec:why-narrow-peak, một hệ đi từ ít cách sang nhiều cách, và khi có rất nhiều hạt thì nó không quay lại. Nói bằng từ mới, đó là một định luật.
@@ -67,7 +67,7 @@ Một gói đã chuyển đi, và số cách tăng gần gấp đôi. Với cả
 Entropy của hai vật rắn 25 chỗ chia nhau 50 gói, với mỗi cách chia. Các đoạn thẳng ngắn chỉ độ dốc. Khi A có 40 gói, đường cong của nó thoải hơn nhiều so với đường cong của B. Ở 25, hai độ dốc bằng nhau, và tổng đạt đỉnh.
 :::
 
-Độ dốc của một đường cong như thế cho biết một vật được thêm bao nhiêu entropy với mỗi jun mà nó nhận vào. Vật lạnh có độ dốc lớn, vật nóng có độ dốc nhỏ. Thang của nhiệt kế được làm sao cho độ dốc này bằng 1 chia cho nhiệt độ tính theo kelvin. Hai vật có cùng nhiệt độ khi độ dốc của chúng bằng nhau. Điều này cũng đúng với hai chất khác nhau có các gói khác cỡ, vì độ dốc đếm jun chứ không đếm gói. Nó chính là thước đo tốt hơn mà @sec:why-equal-temperature đã đòi hỏi.
+Độ dốc của một đường cong như thế cho biết một vật được thêm bao nhiêu entropy với mỗi jun mà nó nhận vào. Vật lạnh có độ dốc lớn, vật nóng có độ dốc nhỏ. Thang của nhiệt kế được chọn sao cho độ dốc này bằng 1 chia cho nhiệt độ tính theo kelvin. Hai vật có cùng nhiệt độ khi độ dốc của chúng bằng nhau. Điều này cũng đúng với hai chất khác nhau có các gói khác cỡ, vì độ dốc đếm jun chứ không đếm gói. Nó chính là thước đo tốt hơn mà @sec:why-equal-temperature đã đòi hỏi.
 
 Vậy một vật ở nhiệt độ $T$ nhận vào một chút nhiệt $q$ thì được thêm entropy
 
@@ -81,7 +81,7 @@ Cà phê của @sec:why-energy-forbids-nothing ở \qty{60}{°C}, căn phòng �
 $$ \frac{\qty{836}{J}}{\qty{293.15}{K}} - \frac{\qty{836}{J}}{\qty{332.65}{K}} = \qty{2.852}{J/K} - \qty{2.513}{J/K} = \qty{0.339}{J/K}. $$
 Đoạn phim giả phải làm mất lại phần entropy này. Theo @eq:why-boltzmann, số cách giảm đi
 $$ e^{(\qty{0.339}{J/K})/k_\mathrm{B}} = e^{\qty{2.5e22}{}}, $$
-lần, một con số có $10^{22}$ chữ số. Để có 100 mặt ngửa, bạn chỉ phải đợi một trường hợp trong một con số có 31 chữ số.
+tức là nhỏ đi chừng ấy lần, và con số này có $10^{22}$ chữ số. Để có 100 mặt ngửa, bạn chỉ phải đợi một trường hợp trong một con số có 31 chữ số.
 :::
 
 Năng lượng ở hai đoạn phim như nhau. Entropy thì không, và chính điều đó khiến một trong hai là phim giả.

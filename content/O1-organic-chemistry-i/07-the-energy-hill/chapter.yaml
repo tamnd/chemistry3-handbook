@@ -1,5 +1,5 @@
 title: The Energy Hill
-budget: 42
+budget: 46   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [energy-profile, carbocation, carbanion, hyperconjugation, hammond-postulate]
 figures:
   - o1-07-opening-glow-sticks
