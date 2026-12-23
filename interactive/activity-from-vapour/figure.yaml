@@ -3,7 +3,7 @@
 # The still picture is figs/P3/p3-10-activity-from-vapour.py.
 inputs:
   - key: row
-    label: {en: "Row of the table", vi: "Hàng của bảng"}
+    label: {en: "Row of the paper", vi: "Hàng trong bài báo"}
     min: 1
     max: 16
     step: 1

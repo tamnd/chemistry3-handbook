@@ -26,14 +26,14 @@ readout:
     digits: 2
 say:
   henry:
-    en: "Nearly all neighbours are acetone. The curve lies on Henry's line, so the coefficient from that line is near 1."
-    vi: "Hầu hết láng giềng là acetone. Đường cong nằm trên đường Henry, nên hệ số tính từ đường này gần bằng 1."
+    en: "Most neighbours are acetone. The curve lies close to Henry's line, so the coefficient from that line is near 1."
+    vi: "Phần lớn láng giềng là acetone. Đường cong nằm sát đường Henry, nên hệ số tính từ đường này gần bằng 1."
   between:
     en: "The curve lies between the two lines. Both coefficients differ from 1, and both describe the same pressure."
     vi: "Đường cong nằm giữa hai đường thẳng. Cả hai hệ số đều khác 1, và cả hai mô tả cùng một áp suất."
   raoult:
-    en: "Nearly all neighbours are chloroform. The curve lies on Raoult's line, so the coefficient from that line is near 1."
-    vi: "Hầu hết láng giềng là chloroform. Đường cong nằm trên đường Raoult, nên hệ số tính từ đường này gần bằng 1."
+    en: "Most neighbours are chloroform. The curve lies close to Raoult's line, so the coefficient from that line is near 1."
+    vi: "Phần lớn láng giềng là chloroform. Đường cong nằm sát đường Raoult, nên hệ số tính từ đường này gần bằng 1."
 # By hand at 0.5: the exponent is -1.217/4 + 0.49267/8 = -0.24267, so 146.55 times 0.78453 is 114.97 mmHg, and Henry's line has 74.
 checks:
   - in: {x: 0.02}
