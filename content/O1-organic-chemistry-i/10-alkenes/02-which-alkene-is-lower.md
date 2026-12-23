@@ -14,7 +14,7 @@ Three alkenes and one alkane. All arrows end at butane, so the lengths of the ar
 
 ## A ruler from two tables {#sec:alk-ruler}
 
-The **heat of hydrogenation** is the change $\Delta H$ when one mole of an alkene takes up one mole of hydrogen. It has a minus sign, because heat comes out. You could measure it. In 1935 George Kistiakowsky and three co-workers did so for the simplest alkenes [@kistiakowsky1935]. But you can also get it from a table of heats of formation, with a pencil.
+The *heat of hydrogenation* is the change $\Delta H$ when one mole of an alkene takes up one mole of hydrogen. It has a minus sign, because heat comes out. You could measure it. In 1935 George Kistiakowsky and three co-workers did so for the simplest alkenes [@kistiakowsky1935]. But you can also get it from a table of heats of formation, with a pencil.
 
 ::: derivation der:alk-heat-from-table (Heat of hydrogenation from a table) {lean="none: a sum of measured heats"}
 Take the law of Hess in the form of @der:hea-formation. The heat of a reaction is the heat of formation of the products minus that of the starting substances. Here there is one product, the alkane:
@@ -40,7 +40,7 @@ The heat that comes out when hydrogen joins, for six alkenes. Computed from heat
 
 ## What one more branch is worth {#sec:alk-branches}
 
-Look for a pattern. Count the alkyl groups on the two carbon atoms of the double bond. Ethene has none, propene and but-1-ene have one, the next three have two. Four larger alkenes in @fig:alk-number-of-branches go on to three and four.
+Look for a pattern. Count the alkyl groups on the two carbon atoms of the double bond. Ethene has none, propene and but-1-ene have one, the next three have two. Four larger alkenes in @fig:alk-number-of-branches join them and go on to three and four.
 
 ::: figure fig:alk-number-of-branches {fig=o1-10-number-of-branches width=1}
 Ten alkenes, sorted by the number of alkyl groups on the double bond. Each dot is one alkene, and the bars show the mean of each group. Computed from heats of formation [@linstrom2026].
@@ -92,7 +92,7 @@ But the factories did not join hydrogen to *all* double bonds. They stopped half
 From oil to a hardened fat, and what came with it. The dates are those of the rules in the United States [@fda2024].
 :::
 
-Such chains are the *trans* fats of the food labels. They raise the LDL cholesterol in the blood, and that is a danger for the heart. The agency for food of the United States decided in 2015 that oil hardened in part is no longer recognised as safe in food, and 1 January 2021 was the last date for the makers [@fda2024]. A difference of a few kilojoules had come to the table of many millions of people.
+Such chains are the *trans* fats of the food labels. They raise the LDL cholesterol in the blood, and that is a danger for the heart. In 2015 the agency for food of the United States decided that oil hardened in part is no longer recognised as safe in food. The last date for the makers was 1 January 2021 [@fda2024]. A difference of a few kilojoules had come to the table of many millions of people.
 
 ::: check chk:alk-order-alkenes
 Put the five alkenes of @fig:alk-check-order in order, from the least heat of hydrogenation to the most. For which two can you not say which is first without a table?

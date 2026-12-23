@@ -8,7 +8,7 @@ Two halves of a ripe avocado, and the doors of two rooms where bananas are made 
 
 Two hard avocados come home from the market. One lies on the shelf. The other one lies in a paper bag, together with a ripe banana. After a few days the one in the bag is soft, and the one on the shelf is not. Many cooks know this trick, and few of them can say why it works. Something came out of the banana.
 
-A laboratory has measured the effect with more care [@chen2017]. The flesh of a fresh avocado gave way to a thin steel rod at a push of 112 newtons. After eight days at 20 °C, 16 newtons were enough. Other avocados had spent the first day in air with a trace of one gas. They were just as soft after *four* days.
+A laboratory has measured the effect with more care [@chen2017]. The flesh of a fresh avocado gave way to a thin steel rod at a push of 112 newtons. After eight days at 20 °C, 16 newtons were enough. Other avocados had spent the first day in air with a trace of one gas. They were equally soft after *four* days.
 
 The gas is ethene, $\ce{C2H4}$. It is one of the smallest molecules that carbon can make, and a banana gives it out all the time. Now look at the doors in @fig:alk-opening. Bananas are picked green and cross the sea at 13 to 14 °C. Then they come into a closed room with ethene in the air, and after a day or two they begin to turn yellow [@gross2016]. Between 10 and 50 parts in a million are enough.
 

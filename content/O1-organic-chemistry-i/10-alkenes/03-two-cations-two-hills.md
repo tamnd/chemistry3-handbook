@@ -15,7 +15,7 @@ So the flask does not ask which *product* is lower. What does it ask?
 ::: example ex:alk-not-the-product (Downhill both ways)
 *Compute the heat of both additions from the heats of formation: propene +20.4, hydrogen bromide −36.3, 2-bromopropane −98.5 and 1-bromopropane −92.0 kJ/mol [@linstrom2026]. Which ratio would come out at 25 °C if the products could change into each other and only the heat counted?*
 
-*Solution.* The start is $20.4 - 36.3 = -15.9$ kJ/mol. To 2-bromopropane it is $-98.5 + 15.9 = -82.6$ kJ/mol, and to 1-bromopropane it is $-92.0 + 15.9 = -76.1$ kJ/mol. Both ways go far down. The difference is 6.5 kJ/mol, and this is a ratio of $e^{6.5/2.48} = 14$ to 1.
+*Solution.* The start is $20.4 - 36.3 = -15.9$ kJ/mol. To 2-bromopropane it is $-98.5 + 15.9 = -82.6$ kJ/mol, and to 1-bromopropane it is $-92.0 + 15.9 = -76.1$ kJ/mol. Both ways go far down. The difference is 6.5 kJ/mol, and this is a ratio of $e^{6.5/2.48} = 14$ to 1. The authors of the heats do not agree well on the two bromides. By their numbers the difference is between 4 and 16 kJ/mol, but always in the same direction.
 
 *Check.* At 290 °C the same difference would give only 4 to 1, and the tubes had 1.2 to 1. So heat is not all that counts. The straight chain can turn into three shapes for each one of the branched molecule, and at high temperature this helps it.
 :::
@@ -28,7 +28,7 @@ What the heights of the products would give, and what was found [@rafsky1922].
 
 ## Two cations {#sec:alk-two-cations}
 
-Follow the pair. The cloud lies over two carbon atoms, and the proton can go to either of them. Suppose that it goes to the end of the chain. Then the middle carbon atom has lost its share, and the plus sign is in the middle: $\ce{CH3-CH+-CH3}$. This is a *secondary* cation, with two alkyl groups at the poor place. Now suppose that the proton goes to the middle. Then the plus sign is at the end: $\ce{CH3-CH2-CH2+}$. This is a *primary* cation, with one alkyl group.
+Follow the pair. The cloud lies over two carbon atoms, and the proton can go to either of them. Suppose that it goes to the end of the chain. Then the middle carbon atom has lost its share, and the plus sign is in the middle: $\ce{CH3-CH^+-CH3}$. This is a *secondary* cation, with two alkyl groups at the poor place. Now suppose that the proton goes to the middle. Then the plus sign is at the end: $\ce{CH3-CH2-CH2+}$. This is a *primary* cation, with one alkyl group.
 
 You know the order from the head of the volume: tertiary, secondary, primary. How large are the steps? In the gas one can measure how much heat comes out when a proton joins a molecule. With ethene it is 680.5 kJ/mol, and a primary cation forms. With propene it is 751.6, and with 2-methylpropene, which gives a tertiary cation, it is 802.1 kJ/mol [@linstrom2026]. So one more alkyl group is worth 71 kJ/mol at first, and then 50.
 

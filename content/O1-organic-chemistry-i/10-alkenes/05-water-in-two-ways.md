@@ -24,7 +24,7 @@ Have you seen this before? In Chapter 4 the same three steps went from the alcoh
 One path, two directions. Which way it runs is not a question of the hills. It depends on the amount of water and on the temperature.
 :::
 
-What then decides the direction? Two molecules become one, so the entropy falls when water joins. The heat goes the other way: new $\sigma$ bonds form, and heat comes out. For ethene, water vapour and ethanol vapour it is $-234 - 52.4 + 241.8 = -44.6$ kJ/mol. So the cold and much water favour the alcohol. Heat, and an alkene that leaves as a gas, favour the way back (@sec:far-heat). This is the reaction of Chapter 9, seen from the other end.
+What then decides the direction? Two molecules become one, so the entropy falls when water joins. The heat goes the other way: new $\sigma$ bonds form, and heat comes out. For ethene, water vapour and ethanol vapour it is $-234 - 52.4 + 241.8 = -44.6$ kJ/mol [@linstrom2026]. So the cold and much water favour the alcohol. Heat, and an alkene that leaves as a gas, favour the way back (@sec:far-heat). This is the reaction of Chapter 9, seen from the other end.
 
 And because a cation is on the way, everything from @sec:alk-moves can happen here too. If the cation has a better neighbour, the OH group can turn up at a place that never had a double bond.
 

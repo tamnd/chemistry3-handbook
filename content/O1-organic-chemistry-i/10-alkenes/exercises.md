@@ -83,7 +83,7 @@ In the molecule $\ce{CH3-O-CH=CH2}$ an oxygen atom with two lone pairs stands be
 :::
 
 ::: exercise exr:alk-if-boron-were-rich {level=3 kind=derivation}
-Suppose that there were an element Q just like boron, with an empty place and a bond to hydrogen, but with an electronegativity of 2.9. Which end of the bond between Q and hydrogen would be the poor one? Where would the hydrogen atom go in 2-methylpropene, if only the charges counted? Which alcohol would you get at the end? Then add the size of the group with Q. Can you still foretell the result?
+Suppose that there were an element Q like boron, with an empty place and a bond to hydrogen, but with an electronegativity of 2.9. Which end of the bond between Q and hydrogen would be the poor one? Where would the hydrogen atom go in 2-methylpropene, if only the charges counted? Which alcohol would you get at the end? Then add the size of the group with Q. Can you still foretell the result?
 :::
 
 ::: exercise exr:alk-two-clouds {level=3 kind=context}

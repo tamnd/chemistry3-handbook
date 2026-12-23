@@ -43,7 +43,7 @@ A bridge that the products asked for, and 48 years until a crystal showed it.
 :::
 
 ::: misconception mis:alk-bridge-as-two (The bridge is one of two drawings)
-*"The bromine atom jumps between the two carbon atoms, and the ring is the average."* Teachers meet this idea, but we have found no study that counts how often. It mixes up two things. Two resonance drawings have all atoms at the same places, and only pairs differ (@def:arr-resonance-arrow). In the ring the bromine atom sits in the middle, over both carbon atoms, and it has a bond to each. An open cation with bromine on one side would have its atoms at other places. So it would be another molecule and not another drawing. The model of @mod:alk-bridge says that the ring is a valley of its own.
+*"The bromine atom jumps between the two carbon atoms, and the ring is the average."* Teachers meet this idea, but we have found no study that counts how often. It mixes up two things. Two resonance drawings have all atoms at the same places, and only pairs differ (@def:arr-resonance-arrow). In the ring the bromine atom sits in the middle, over both carbon atoms, and it has a bond to each. An open cation with bromine on one side would have its atoms at other places. So it would be another molecule and not another drawing. The model in @sec:alk-bridge says that the ring is a valley of its own.
 :::
 
 ## From the form to the hand {#sec:alk-hands}

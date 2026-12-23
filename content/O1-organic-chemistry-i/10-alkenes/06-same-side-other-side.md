@@ -30,7 +30,7 @@ The vapour of the oxide of osmium attacks the eyes, and permanganate feeds a fir
 
 ## The cut {#sec:alk-cut}
 
-Ozone, $\ce{O3}$, goes further than all the others. It takes the $\pi$ bond, and then the $\sigma$ bond too. After a second step, in which one oxygen atom is taken away, each of the two carbon atoms has a new double bond to oxygen. The molecule has been cut in two, just at the place of its double bond. @fig:alk-cut shows how to draw it in one move.
+Ozone, $\ce{O3}$, goes further than all the others. It takes the $\pi$ bond, and then the $\sigma$ bond too. After a second step, in which one oxygen atom is taken away, each of the two carbon atoms has a new double bond to oxygen. The molecule has been cut in two, right at the place of its double bond. @fig:alk-cut shows how to draw it in one move.
 
 ::: figure fig:alk-cut {fig=o1-10-cut-the-double-bond width=1}
 Cut through the double bond and write O on both ends. Lay the pieces together again, and you know where the double bond was.
@@ -41,9 +41,9 @@ By our definition this is not a simple addition, for in the end the partners do 
 ::: example ex:alk-read-pieces (Two pieces)
 *An alkene $\ce{C5H10}$ gives two pieces with ozone: propan-2-one, $\ce{(CH3)2C=O}$, and ethanal, $\ce{CH3-CHO}$. What was the alkene?*
 
-*Solution.* Strike out both oxygen atoms. What is left is $\ce{(CH3)2C=}$ and $\ce{=CH-CH3}$. Lay the open ends together: $\ce{(CH3)2C=CH-CH3}$, and this is 2-methylbut-2-ene.
+*Solution.* Strike out both oxygen atoms. What is left is $\ce{(CH3)2C}$ and $\ce{CH-CH3}$, each with an open double line. Lay the open ends together: $\ce{(CH3)2C=CH-CH3}$, and this is 2-methylbut-2-ene.
 
-*Check.* The pieces have $3 + 2 = 5$ carbon atoms and $6 + 4 = 10$ hydrogen atoms, and the alkene has just as many. The pieces do not tell whether an alkene was *E* or *Z*. Here this does not matter, because one end has two equal groups.
+*Check.* The pieces have $3 + 2 = 5$ carbon atoms and $6 + 4 = 10$ hydrogen atoms, and the alkene has the same number. The pieces do not tell whether an alkene was *E* or *Z*. Here this does not matter, because one end has two equal groups.
 :::
 
 In @fig:alk-puzzle you can do it with your finger.
