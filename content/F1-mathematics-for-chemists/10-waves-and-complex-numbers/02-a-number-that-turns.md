@@ -92,7 +92,7 @@ As a by-product you have the slopes of the two waves. The arrow $\mathrm{i}z$ is
 
 ::: example ex:wav-arrow (Three arrows)
 For $\theta = \pi/3$, which is 60°:
-$$ \mathrm{e}^{\mathrm{i}\pi/3} = \cos 60^\circ + \mathrm{i}\sin 60^\circ = 0.500 + 0.866\,\mathrm{i}. $$
+$$ \mathrm{e}^{\mathrm{i}\pi/3} = \cos 60^\circ + \mathrm{i}\sin 60^\circ = \qty{0.500}{} + \qty{0.866}{}\,\mathrm{i}. $$
 For $\theta = \pi/2$ the arrow points up, and $\mathrm{e}^{\mathrm{i}\pi/2} = \mathrm{i}$. For $\theta = \pi$ it points to the left: $\mathrm{e}^{\mathrm{i}\pi} = -1$. Multiply the first arrow by itself twice, and you are at $3 \times 60^\circ = 180^\circ$, at $-1$ again. You can check it with 0.500 and 0.866.
 :::
 
@@ -110,7 +110,7 @@ This makes it easy to add waves of the same frequency. All their arrows turn at 
 Two waves have the same frequency and the amplitudes 3 and 2. The second is ahead by 60°. What is their sum?
 
 The arrows at the start are $3$ and $2\,\mathrm{e}^{\mathrm{i}\pi/3} = 1.000 + 1.732\,\mathrm{i}$. Their sum is $4.000 + 1.732\,\mathrm{i}$. It has the length
-$$ \sqrt{4.000^2 + 1.732^2} = 4.36, $$
+$$ \sqrt{\qty{4.000}{}^2 + \qty{1.732}{}^2} = \qty{4.36}{}, $$
 and its angle has the tangent $1.732/4.000 = 0.433$, so it is 23.4°. The sum is a wave with the amplitude 4.36, and it is ahead of the first wave by 23.4°. @fig:wav-add-as-arrows shows the arrows and the waves.
 :::
 
@@ -136,7 +136,7 @@ Imagine a child on a merry-go-round, and a friend who runs beside it at the same
 
 ::: example ex:wav-ethanol-offsets (The two tones of ethanol)
 The database gives the places of the two groups as 3.645 ppm and 1.175 ppm [@bmse000297]. The unit ppm is a millionth of the frequency of the spectrometer, here 400.13 MHz, so 1 ppm is 400.13 Hz. For this record the fixed frequency lay at 4.700 ppm. What is left?
-$$ (3.645 - 4.700) \times \qty{400.13}{Hz} = \qty{-422}{Hz}, \qquad (1.175 - 4.700) \times \qty{400.13}{Hz} = \qty{-1410}{Hz}. $$
+$$ (\qty{3.645}{} - \qty{4.700}{}) \times \qty{400.13}{Hz} = \qty{-422}{Hz}, \qquad (\qty{1.175}{} - \qty{4.700}{}) \times \qty{400.13}{Hz} = \qty{-1410}{Hz}. $$
 Both arrows turn with the clock. The nuclei are slower than the instrument that runs along with them.
 :::
 

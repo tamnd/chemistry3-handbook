@@ -1,0 +1,36 @@
+# S15, chapter 3. The same mass of water, salt and sugar, and their moles as bars. The molar masses have three digits, as in a sum of
+# this book: 18.0, 58.4 and 342 g/mol. The still picture is figs/S15/s15-03-pick-a-gram.py, for 10 g.
+inputs:
+  - key: m
+    label: {en: "Mass on each scale", vi: "Khối lượng trên mỗi cân"}
+    unit: "g"
+    min: 1
+    max: 50
+    step: 1
+    start: 10
+readout:
+  - key: water
+    label: {en: "Water", vi: "Nước"}
+    unit: "mol"
+    digits: 2
+  - key: salt
+    label: {en: "Salt", vi: "Muối ăn"}
+    unit: "mol"
+    digits: 3
+  - key: sugar
+    label: {en: "Sugar", vi: "Đường"}
+    unit: "mol"
+    digits: 4
+say:
+  few:
+    en: "The mass is the same three times, and the moles are not. Is there a mass that makes the bars equal? Try it."
+    vi: "Ba khối lượng bằng nhau, còn số mol thì không. Có khối lượng nào làm các cột bằng nhau không? Hãy thử."
+  many:
+    en: "All bars grow by the same factor, so water stays 19 times as high as sugar. For equal bars you need unequal masses."
+    vi: "Mọi cột tăng theo cùng một hệ số, nên cột nước luôn cao gấp 19 lần cột đường. Muốn các cột bằng nhau, cần các khối lượng khác nhau."
+# By hand: 10/18.0 = 0.5556, 10/58.4 = 0.1712, 10/342 = 0.02924. 342/18.0 = 19.
+checks:
+  - in: {m: 10}
+    out: {water: 0.5555555555555556, salt: 0.17123287671232876, sugar: 0.029239766081871343, say: few}
+  - in: {m: 36}
+    out: {water: 2, salt: 0.6164383561643836, sugar: 0.10526315789473684, say: many}
