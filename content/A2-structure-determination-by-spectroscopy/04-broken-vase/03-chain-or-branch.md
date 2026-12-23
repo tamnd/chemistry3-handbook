@@ -1,5 +1,5 @@
 ---
-title: Chains and Branches
+title: Chain or Branch
 ---
 
 You can break one bond on paper and read one gap. Now take whole spectra, and look for the *shape* of the molecule in them.

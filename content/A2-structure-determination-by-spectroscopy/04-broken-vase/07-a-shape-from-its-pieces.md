@@ -17,8 +17,9 @@ You need two players, an adult, five sheets of paper with squares, a pencil, a r
 ::: safety
 
 - **Scissors with children only beside an adult.** In this lab the adult does the cutting. The scissors lie closed on the table when nobody cuts.
-- **If something goes wrong:** wash a small cut with water and cover it. When it is deep or does not stop bleeding, get medical help.
-- **At the end:** close the scissors and put them away, and put the paper into the waste paper.
+- **Eyes:** safety glasses are not needed here, because nothing can splash or fly.
+- **If something goes wrong:** wash a small cut with water and cover it. When it is deep or does not stop bleeding, get medical help, or call the emergency number of your country. Write the number here before you start: ______.
+- **Throw away:** the paper goes into the waste paper. Close the scissors first and put them away.
 
 :::
 
