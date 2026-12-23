@@ -61,7 +61,7 @@ On the left the lines are intervals for 95 percent, and they overlap. The means 
 
 *What is true:* a line belongs to *one* mean. The question is about the difference, and that has an uncertainty of its own. The errors of the two means do not both go to their ends at the same time, so their squares add, and not their lengths. Compute the difference, give it a line, and look where zero is (@eq:rep-clear). Better still, draw this line in the plot.
 
-And even if zero is inside, the two samples need not be the same. You only know that ten readings cannot tell them apart.
+And even if zero is inside, the two samples need not be the same (@sec:plt-touch). You only know that ten readings cannot tell them apart.
 
 We read no study that counts how many people judge in this way. The volume on measurement has more on it (@mis:rep-overlap).
 :::

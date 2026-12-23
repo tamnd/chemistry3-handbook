@@ -99,7 +99,7 @@ In the middle picture of @fig:plt-eyes red and green have become the same brown.
 ::: misconception mis:plt-same-eyes (All eyes see the same colours)
 *The idea:* I can see that the curves are red and green. So everybody can.
 
-*What is true:* one man in twelve or thereabouts cannot rely on it. Often he will not say so, for he has seen plots like this all his life. The cure is no special plot for a few people. A pair of colours that also differ in lightness is good for all: for other eyes, for the old printer, for the bad lamp in the lecture hall.
+*What is true:* one man in twelve or thereabouts cannot rely on it. Often he will not say so, for he has seen plots like this all his life. The cure is no special plot for a few people. A pair of colours that also differ in lightness (@sec:plt-other-eyes) is good for all: for other eyes, for the old printer, for the bad lamp in the lecture hall.
 :::
 
 The picture is a computation, and nobody with other eyes has looked at our figure for us. If you know somebody with such eyes, show it to him or her, and ask.

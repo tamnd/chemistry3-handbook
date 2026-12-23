@@ -61,7 +61,7 @@ This is the freedom, and with it comes a duty. If you choose a window, choose it
 ::: misconception mis:plt-neutral (A plot shows the data as they are)
 *The idea:* the numbers are the numbers, and the plot only makes them visible. Nobody can argue with a plot.
 
-*What is true:* @fig:plt-neutral has the yield of the same five weeks twice, 71, 72, 71, 73 and 74 percent. In one window it looks as if nothing had changed, and in the other like a great step forward. Both are correct. Which one is fair? That depends on something that is in neither of them: by how much does the yield change when nobody does anything? If it scatters by 2 percent from week to week, the left plot is the better one. If it scatters by 0.2, the right one is. So give the scatter with the plot.
+*What is true:* @fig:plt-neutral has the yield of the same five weeks twice, 71, 72, 71, 73 and 74 percent. In one window it looks as if nothing had changed, and in the other like a great step forward. Both are correct. Which one is fair? As in @sec:plt-window, that depends on something that is in neither of them: by how much does the yield change when nobody does anything? If it scatters by 2 percent from week to week, the left plot is the better one. If it scatters by 0.2, the right one is. So give the scatter with the plot.
 
 We looked for a study that counts how many people hold this idea, and we found none.
 :::
@@ -95,7 +95,7 @@ As bars they are twins. As rings they are strangers. Group A is one heap around 
 ::: misconception mis:plt-bar-is-group (A bar with its little line shows the group)
 *The idea:* the bar is the mean, the line is the scatter, and with both of them the group is described.
 
-*What is true:* groups of completely different shape have the same two numbers. A bar with a line hides how many readings there are, whether they form one heap or two, and whether one of them lies far away. Four authors went through 703 papers from the leading quarter of the journals of physiology, all from the first three months of 2014. 85.6 percent of these papers had at least one bar plot for numbers of this kind. In three quarters of the papers the smallest group had only two to six readings [@weissgerber2015]. Two to six rings need no more room than a bar. So show them.
+*What is true:* groups of completely different shape have the same two numbers. A bar with a line hides how many readings there are, whether they form one heap or two, and whether one of them lies far away. Four authors went through 703 papers from the leading quarter of the journals of physiology, all from the first three months of 2014. 85.6 percent of these papers had at least one bar plot for numbers of this kind. In three quarters of the papers the smallest group had only two to six readings [@weissgerber2015]. Two to six rings need no more room than a bar. So show them, as in @sec:plt-few.
 :::
 
 What about equal readings? In group A the 10 occurs twice, and two rings at the same place look like one. Move them aside a little, as in @fig:plt-show-each. The sideways place has no meaning here, so nothing is falsified. Say it in the caption if somebody could misread it.
@@ -109,7 +109,7 @@ And a line? Between points a line says: "in between it goes like this". You may 
 ::: misconception mis:plt-smooth-line (A smooth line makes the points better)
 *The idea:* six points look poor. A smooth curve through all of them looks like science.
 
-*What is true:* a curve that visits each point also visits each error. In @fig:plt-smooth the line on the left has two hills and two valleys. Did the dye come back twice under the lamp? No, the readings scatter a little, and the program drew the scatter as if it were chemistry. The curve on the right was computed for a dye that fades by the same share in each second. It misses the points by a little, and it says something about the dye. If you have no such law, leave the points as they are.
+*What is true:* a curve that visits each point also visits each error. In @fig:plt-smooth the line on the left has two hills and two valleys. Did the dye come back twice under the lamp? No, the readings scatter a little, and the program drew the scatter as if it were chemistry. The curve on the right was computed for a dye that fades by the same share in each second. It misses the points by a little, and it says something about the dye. If you have no such law, leave the points as they are, and show all of them (@sec:plt-few).
 
 We did not find a study on this idea.
 :::
