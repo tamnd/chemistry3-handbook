@@ -24,7 +24,7 @@ Bạn cần @fig:ion-lab-sheet, một cây bút chì, giấy và một máy tín
 
 - **Mối nguy:** các bước không có mối nguy nào, vì bạn chỉ đọc, viết và tính.
 - **Mắt và tay:** không cần kính bảo hộ và găng tay.
-- **Bỏ đi:** các tờ giấy bỏ vào chỗ giấy vụn.
+- **Đổ bỏ:** các tờ giấy bỏ vào chỗ gom giấy vụn.
 - **Nếu dù vậy vẫn có người bị thương:** hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::

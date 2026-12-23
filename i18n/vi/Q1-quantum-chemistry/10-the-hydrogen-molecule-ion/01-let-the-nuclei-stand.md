@@ -23,7 +23,7 @@ Bây giờ đến các con số. Một electron cần chừng $1{,}5 \times 10^{
 Vậy ta chia công việc làm hai.
 
 1. *Đóng đinh hai proton* ở một khoảng cách $R$ nào đó. Khi ấy chỉ electron chuyển động. Hãy tìm năng lượng thấp nhất của nó.
-2. *Cộng thêm lực đẩy* của hai proton, bằng $1/R$ tính theo hartree khi $R$ tính theo bohr. Tổng là một con số, $E(R)$.
+2. *Cộng thêm năng lượng đẩy* của hai proton, bằng $1/R$ tính theo hartree khi $R$ tính theo bohr. Tổng là một con số, $E(R)$.
 
 Rồi nhổ đinh ra, đổi $R$ một chút, và làm lại từ đầu.
 
