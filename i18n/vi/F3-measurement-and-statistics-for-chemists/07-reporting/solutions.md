@@ -45,7 +45,7 @@ reviewed_by: ""
 
 ::: answer chk:close-to-nothing
 1. Kết quả thứ nhất nằm dưới số không chưa đến một độ không đảm bảo đo chuẩn, và không có gì sai với nó. Kết quả thứ hai nằm dưới bốn lần như thế. Ở đó đã xảy ra chuyện gì, chẳng hạn mẫu trắng bị bẩn, và nên có người đi tìm.
-2. Từ −0,8 đến 0,4 mg/L. Bạn có thể nói rằng phép thử không ủng hộ mức hơn 1 mg/L, vì mức ấy nằm trên kết quả bốn độ không đảm bảo đo chuẩn.
+2. Từ −0,8 đến 0,4 mg/L. Bạn có thể nói rằng kết quả này nói ngược lại mức hơn 1 mg/L, vì mức ấy nằm trên kết quả bốn độ không đảm bảo đo chuẩn.
 3. "Nếu có thì từ bao nhiêu trở lên các vị mới tìm thấy?" Bạn cần giá trị cùng độ không đảm bảo của nó, hoặc ít ra là giới hạn của phương pháp.
 4. Trung bình của tất cả là 0,05 mg/L. Với hai số không thì là 0,15, và khi bỏ hai số âm thì là 0,30 mg/L.
 :::
